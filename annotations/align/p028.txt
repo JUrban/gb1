@@ -1,0 +1,26 @@
+# page 28 (block [28]) -- aligned by hand (Claude), 2026-12-23
+# Only the first three manuscript lines are transcribed; everything from line 5 on lies in the final <<GAP>> (token 21).
+# Token 20 "?" is left unassigned: no question mark is written; the sentence simply continues on line 5.
+0 X            # page number "28."
+1 0-11         # "Bemerkungen" underlined (underline = line 2), longhand "II"
+2 X            # underline of "Bemerkungen"
+3 12           # formula; the ink reads A -> (B -> A & B), the transcription has "\lor" instead of "&"
+4 13-19        # Dann aber ist die Formel A->(B->A) entbehrlich; no "?" in the ink
+5 U            # continuation of the sentence: shorthand with longhand "III", ends with "."
+6 U            # shorthand with "III" and "I", ends with "."
+7 U            # shorthand mixed with formulas: "A-bar v B ... A -> B , ... III."
+8 F            # A-bar -> (A -> B)
+9 F            # B -> (A -> B)
+10 F           # (A-bar -> C) -> [(B -> C) -> ((A -> B) -> C)]
+11 F           # ((A -> B) -> C) -> (A-bar -> C)
+12 F           # ((A -> B) -> C) -> (B -> C)
+13 X           # wavy separating rule
+14 U           # formula "A -> A o B" (cancelled mark before it) + brace and first line of a shorthand side note
+15 F           # B -> A o B
+16 U           # formula "(A->C) -> (B->C) -> (A o B -> C)" + second line of the shorthand side note (underlined)
+17 U           # "B" (end of the formula of line 18) + first line of a boxed shorthand note
+18 U           # shorthand + formula "A v B -> A o [B]"
+19 U           # formula "A o B -> A v B" + second line of the boxed shorthand note
+20 U           # shorthand mixed with formulas "A o (A -> B) , ... A v (A -> B)"
+21 U           # shorthand with heavy cancellations and interlinear words
+22 U           # end of the last sentence, small shorthand at the right margin

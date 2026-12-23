@@ -1,0 +1,30 @@
+# page 29 (block [29]) -- aligned by hand (Claude), 2026-12-23
+# tokens 17-18 and 24-25 are the transcriber's "??" (= unread words), token 44 "?" likewise editorial: not ink, left unassigned
+# token 45 = GAP: lines 19-26
+0 X            # page number "(29." cut off at the right page edge
+1 0-4          # Beweis der Unabhängigkeit der Formel
+2 5            # (A -> (A -> B)) -> (A -> B)
+3 X            # overbar of the numeral IV of line 4, segmented separately
+4 6-16         # von den übrigen Formeln I , II , III , IV -- ms has a full stop after IV (no token)
+5! 19-21       # ms: two outlines (look like "durch eine") + "Wertung" + "." + struck-out formula "A -> B" + "A, B, C, ..."; the two leading outlines are the transcriber's "??" (tokens 17-18), the struck-out formula has no token
+6! 22-23       # haben Zahlwerte -- 4 outlines; the last one (small, like "in/im") has no token, it starts the passage the transcriber marked "??"
+7 U            # same baseline as line 6, right of it: brace-like sign + "von 0 bis 1" + three more outlines + "." -- unread ("??" tokens 24-25, editor's note "values in [0,1]")
+8 26-31        # Der ausgezeichnete Wert ist 0 -- ms ends with "." where the transcription has ":"
+9! 32          # ms reads "A -> B = Max((B-A), 0)"; the transcription has "Max((B - A), B)" (last argument wrong)
+10 33          # A & B = Max(A,B)
+11 34          # A v B = Min(A,B)
+12 35          # A ~ B = |A - B|
+13 F           # "Max:" label written over the case brace of lines 14-17
+14 F           # first row of the brace: "(A-B) - A" (the clean image has only the tie and "B) - A"; "(A-" went to line 15)
+15! 36-38      # Beispiel : A -> (B -> A) = ... -- token 38 "A -> (B -> A) = 0?" abridges the ms: after "=" follows "Max:{(A-B)-A, 0-A, 0}" (lines 13,14,16,17) and only then "= 0." (end of line 16); the clean image also contains "(A-" of the brace
+16 F           # cancelled sign + brace, second row "0 - A", and the closing "= 0." (the "= 0" of token 38)
+17 F           # third row of the brace: "0"
+18! 39-43      # ms: "(A -> C) -> ((B -> C) -> (A v B -> C)) auch stets = 0." -- the formula on this line is NOT the one of token 39 "(A->B)->((B->C)->(A->C))" (that one stands on line 22, inside the gap); token 39 kept here because "auch stets = 0" follows it directly
+19 U           # gap: shorthand + "A = 1/2, B = 1," + shorthand (one struck-out sign) + ":"
+20 F           # gap: (A->(A->B)) -> (A->B) = (1 - 1/2) - ((1 - 1/2) - 1/2)
+21 F           # gap: = 1/2 - 0 = 1/2 =/= 0.
+22 F           # gap: opening parenthesis + (A->B) -> ((B->C) -> (A->C))
+23 U           # gap: one shorthand outline + struck-out "A." + "-> (B->C) -> (A->C)"
+24 U           # gap: two shorthand outlines + "(C-A) - (C-B) = B-A"
+25 U           # gap: shorthand mixed with "0", "B >= C >= A"
+26 U           # gap: "C-A." + shorthand + "0," + "B-A >= C-A.)"

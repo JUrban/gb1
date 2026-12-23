@@ -1,0 +1,28 @@
+# page 103 (block [103]) -- aligned by hand (Claude), 2026-12-23
+# NOTE: the transcription of this page stops after the heading "Axiomensystem der
+# Mengenlehre" (line 7); lines 9-24 below it are not transcribed at all (no gap token).
+0 X            # page number "103."
+1 X            # pen curve around the page number
+2 0-7          # ends with the comma after "kategorisch"
+3 8            # single small outline "wenn" at the end of line 2, set slightly lower
+4 U            # shorthand with formulas "A -> F", "A -> not-F", ends with a full stop (gap 9)
+5 U            # starts with struck-out outlines, then shorthand (gap 9)
+6 U            # shorthand sentence, ends with a full stop (gap 9)
+7 10-12        # underlined heading
+8 X            # underline of the heading
+9 U            # two shorthand outlines, then "a e b , a = b ." -- after the end of the transcription
+10 F           # "a = a"
+11 U           # shorthand outline, ",", "ZB", "a =/= a"; on the right the formula "a = b & a = c -> b = c"
+12 F           # big bracket, "a = b & a e c -> b e c"
+13 F           # "b = c & a e b -> a e c"
+14 U           # shorthand sentence ("0-Menge, ...")
+15 U           # shorthand outline + "(a)" ... quotation marks with "M + (a)" and a colon
+16 U           # shorthand
+17 U           # shorthand (continuation of line 16, below its right half)
+18 U           # two shorthand outlines and a full stop; right: struck-out formula with an insertion "& y e a" above
+19 U           # entirely struck out: formula "(x,(x,y))" and shorthand outlines; arrow pointing to line 20
+20 F           # (Ex)(y)(y e x ~ y e a & A(y))
+21 U           # shorthand outline(s) in the left margin
+22 F           # (Ex)(x e a) -> (Ex)(y)[(y e x) ~ (u)(u e a -> y e u)]
+23 U           # one shorthand outline and a colon in the left margin
+24 F           # (Ex)A(x) -> (Ex)(y)[(y e x) ~ (u)(A(u) -> y e u)], cut off at the bottom edge

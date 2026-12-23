@@ -1,0 +1,51 @@
+# page 36 (block [36]) -- aligned by hand (Claude), 2026-12-23
+# Only the heading (line 2) is transcribed; the rest of the page is proof figures (GAP 4, editor's note 5)
+# with one short shorthand remark (lines 15 + 13).  A long vertical stroke separates a left and a right
+# column of figures in the lower half; several segmented lines run across both columns.
+# Not segmented: the last row at the very bottom edge of the page, "a b c d -> w ." (right column) with its bar.
+0 X            # page number "36."
+1 X            # bracket stroke under the page number
+2 0-3          # "Ausschaltung abgeleiteter Obersätze."
+3 F            # r s -> u
+4 F            # a b -> r   |   s t -> v
+5 F            # b c d -> s
+6 F            # u v -> w
+7 X            # inference bar
+8 F            # c d -> t
+9 F            # r s t -> w
+10 F           # r s t -> w
+11 X           # inference bar
+12 F           # a b c d -> w
+13 U           # one shorthand outline, then formula a b -> r; continues line 15 (together perhaps "Statt dessen"), not transcribed
+14 F           # a b c d -> a (right column)
+15 U           # single tall shorthand outline at the left margin, same outline as "Statt" on p. 32 line 22; starts the row of line 13
+16 F           # a b c d -> b
+17 F           # b c d -> s
+18 F           # a b -> r
+19 F           # r s -> u (left column) + an inference bar of the right column
+20 X           # inference bar
+21 F           # a b c d -> r
+22 F           # a b c d -> u
+23 F           # a b c d -> b
+24 F           # b c d -> s
+25 F           # a b c d -> c
+26 F           # c d -> t (left) + piece of the vertical divider + a b c d -> d (right)
+27 F           # s t -> v
+28 F           # b c d -> s
+29 X           # two inference bars (left and right column)
+30 F           # b c d -> v   |   a b c d -> s
+31 F           # a b c d -> u   |   a b c d -> c
+32 F           # a b c d -> d (the d overwritten)
+33 F           # b c d -> v
+34 F           # c d -> t
+35 X           # inference bar
+36 F           # u v -> w   |   a b c d -> t
+37 X           # inference bar
+38 F           # a b c d -> w   |   a b c d -> (its "s" is in the image of line 39)
+39! F          # inference bar fused with: the s of line 38, formula s t -> v, and a struck-out formula a b c d -> t
+40 F           # a b c d -> v
+41 F           # a b c d -> r
+42 F           # a b c d -> s   r s -> u
+43! F          # inference bar fused with parts (b, d -> u) of the formula a b c d -> u
+44! F          # only the letters a and c of a b c d -> u (rest is in line 43)
+45 F           # a b c d -> v   u v -> w

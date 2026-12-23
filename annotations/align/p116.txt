@@ -1,0 +1,24 @@
+# page 116 (block [114, 115, 116]) -- aligned by hand (Claude), 2026-12-23
+# No transcribed token of the block stands on this page: the transcription
+# ends with "Regel:" on p.114 line 7; the whole page lies in gap 51.
+0 X            # page number
+1 U            # flourish of the page number and ONE shorthand outline beside it (keyword / heading?)
+2 F            # "X(b)," written above the struck-out end of line 3 (correction)
+3 F            # struck-out sign, then a = b -> (X)(X(a) -> [struck out, replaced by line 2])
+4 F            # struck-out formula "a = b -> (X)" and a pencil loop; the box overlaps lines 5-8
+5 F            # [ a = b -> (A(a) -> A(b))
+6 F            # -> (nonA(b) -> nonA(a)), pencil arrow at the right
+7 U            # "/ A(c)", one shorthand outline, "nonA(c) ."
+8 F            # a = b -> (X)(X(b) -> X(a))
+9 F            # -> (X)(X(a) ~ X(b)) ]
+10 F           # (X)(X(a) -> X(b)) -> (A(a) -> A(b)), both arrows corrected; box also catches pencil lines
+11 F           # struck-out "A(c) ->" written above line 12
+12 U           # "/ A(c)", one outline, ": a = c ;", 3 outlines
+13 F           # (X)(X(a) -> X(b)) -> (a = a -> a = b), one sign struck out
+14 U           # 3 outlines ":" (X)(X(a) -> X(b)) -> a = b .
+15 U           # 1 outline ":" a = b ~ (X)(X(a) -> X(b)), pencil line at the right
+16 U           # shorthand, ca. 9 outlines with a comma
+17 U           # a = a ,  a = b & a = c -> b = c .  then one shorthand outline and "."
+18 U           # "(" shorthand ca. 9 outlines, then a = b -> (A(a) -> A(b))
+19 U           # underlined shorthand with script A, more outlines, ". )"
+20 U           # shorthand, two sentences ("." and ";" inside)

@@ -1,0 +1,20 @@
+# page 123 (block [123]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "123."
+1! 0-9         # between "wir" and "die" a small sign that looks struck through (no token); last outline (long stroke with dot) = "Möglichkeit"
+2 10           # "zu": single sign at the right end, below the end of line 1
+3 11-13        # two outlines and a dot (token 13 "-")
+4 14-19
+5 20
+6 21-25        # a small blotted/overwritten sign below the line between "zwischen" and "Prädikate" (no token)
+7! 33-35       # interlinear insertion "(Prädikate)" above line 8, with a guide line down to its place; at the left a struck-out longhand false start ("Eig", no token)
+8 26-32,36-42  # a small mark like an asterisk after the first "Prädikate" (no token)
+9! 43          # a struck-out (and underlined) shorthand word at the left, no token; then the formula
+10 44          # manuscript has B(y,x) at the end; the transcription has B(x,y)
+11 45          # manuscript: (x)(y)(B(x,y) ~ A(x)); the transcription token is garbled: "(x)(y)(ABx,y) ~ A(x,y))"
+12 46-59       # "Axiomsystem" in two outlines; last small raised sign = "den"
+13 60-71       # a long dash/underline between "Prädikate." and "Mit"
+14! 72         # a blotted/struck-out sign at the left (no token), then Trans_{x,y} A(x,y) ("Trans" in German script)
+15 73          # a ":" at the right end of the line is not in the transcription
+16 74
+17 75
+18 76

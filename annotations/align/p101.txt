@@ -1,0 +1,19 @@
+# page 101 (block [101]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "101."
+1 0-12         # heading; the arc under the page number intrudes at the top right
+2 13-18
+3 19-29
+4! 30-41       # line ends with one heavily struck-out outline that has no token
+5 42-52        # "in der ausgezeichneten ... Komponente" (52 = transcriber's "?" on Komponente)
+6 53-56
+7 57-65
+8 66-75
+9! 76-77       # "Beispiel:" then gap 78: formula (Ex)(y)(F(x,y) v F(y,x)-bar) and 3 shorthand outlines, not transcribed
+10 F           # gap 78: (Ex)(y)(A(x,x) v A(y,y)-bar v A(x,y) v A(y,x)-bar
+11 F           # gap 78: & B(x,x) v B(y,y)-bar v ... ) with overwritten letters
+12 U           # gap 78: 2-3 shorthand outlines and full stop (same last outline as at the end of line 9)
+13! 79-82      # "Hinzunahme der Identität." then gap 83: formula (Ex)(Ey)(x≠y & (z)(A(x)&A(y) → A(z))), not transcribed
+14 F           # gap 83: bracketed formula [(Ex)(Ey)(A(x) & A(y) & x≠y) → (z)A(z)], with a cancelled symbol
+15 U           # gap 83: shorthand sentence, one outline struck out
+16 U           # gap 83: single shorthand outline in the left margin before line 15
+17 F           # gap 83: (x)(Ey)(A(x) & A(y) → x=y), with a cancelled piece

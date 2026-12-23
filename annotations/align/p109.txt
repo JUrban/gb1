@@ -1,0 +1,33 @@
+# page 109 (block [109]) -- aligned by hand (Claude), 2026-12-23
+# tokens 0, 8, 18 are <<GAP>>; only the two section headings (lines 8, 24/25) are transcribed
+0 X            # page number "109."
+1 X            # flourish under the page number
+2 U            # "3) Pt(a) , 4) Vg(a)" then shorthand in parentheses (ca. 5 outlines)
+3 U            # shorthand (one word underlined) ".)" then "( ... ): ... (a) = 0+(a) .)"
+4 F            # 5) (Ex)[0 e x & (y)(y e x -> ..(y) e x)] with corrections "A(x)&", "A(y)&" written underneath; parts struck out
+5 F            # "A(y)&" -- correction written under the formula of line 4
+6 U            # two shorthand outlines in quotation marks, "." (first outline missing in the clean image)
+7 X            # overline above the numeral "II"
+8! 1-7         # II . Axiome ueber die B-Dinge :   -- extra at the right, not in the tokens: 1 shorthand outline (same outline as "Beziehung" on p.102) + formula Phi(x,y,z)
+9 X            # underline of the heading
+10 U           # shorthand sentence in quotation marks with letters z, x, y; ca. 12 outlines
+11 X           # single cancelled (blotted-out) sign in the margin
+12 F           # Phi(a,b,c) & Phi(a',b',c) -> a=a' & b=b'
+13 U           # ca. 5 shorthand outlines + "A.", the whole line struck out; no tokens
+14 F           # (x)(y)(Ez)Phi(x,y,z), struck out
+15 X           # tiny fragment of the struck-out formula row "(x)(y)[(A(x)vB(x))&(A(y)vB(y)) -> (Ez)(B(z)&Phi(x,y,z))]", which has no line box of its own
+16 X           # large curved arrow / brace in the left margin (drawing; marks a transposition of the formulas)
+17 F           # Phi(a,b,c) -> [(A(a)vB(a)) & (A(b)vB(b)) & B(c)]
+18 F           # (x)(y)((A(x)vB(x) & A(y)vB(y)) -> (Ez)Phi(x,y,z))
+19 F           # Phi(a,b,c) & Phi(a,b,c') -> c=c' .
+20 F           # Phi(a,b,c) & a=a' -> Phi(a',b,c)   (first of three bracketed rows at the right)
+21 U           # shorthand: 1-2 outlines, "=" in quotation marks, 1 outline, "A [outline] B Dinge ."; then second bracketed formula row Phi(a,b,c) & b=b' -> Phi(a,b',c)
+22 X           # overline above the numeral "III"
+23 F           # third bracketed row Phi(a,b,c) & c=c' -> Phi(a,b,c') with wavy line under it; image also catches tops of the shorthand of line 25
+24 9           # III
+25! 10-17      # . Axiome ueber die Gamma-Dinge .  (image starts with the stroke under "III"; "." where token 17 is ":") -- extra at the right, not in the tokens: "Beziehung"-outline, "eta .", 2 underlined outlines, "."
+26 X           # underline of the heading
+27 F           # a eta b -> (A(a) v B(a)) & Gamma(b) .
+28 U           # "(Gamma Dinge)": Gamma + shorthand outline in parentheses, insertion above line 29
+29 U           # "1)" + shorthand, ca. 12 outlines, contains "A-Dinge"
+30 U           # 2 shorthand outlines + "." (end of the sentence of line 29)

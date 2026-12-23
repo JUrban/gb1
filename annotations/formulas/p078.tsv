@@ -1,0 +1,26 @@
+line	kind	content	conf	note
+0	X	78.	H	page number, top left
+1	X		H	curved frame stroke around the page number
+2	F	$(x)(y) A(x,y) \seq (x) A(x,x)$	M	in the last bracket the second x and the closing bracket are run together into one hooked stroke
+3	F	$(x)(y) A(x,y) \seq A(a,b)$	H	b is a looped b; the closing bracket is only a short stroke (looks like a comma); chain continued in l04 and l05
+4	M	$\seq A(a,a)$ ( ~ )	H	continuation of l03; after the formula a shorthand word in round brackets
+5	F	$\seq (x) A(x,x)$ .	H	continuation of l03-l04; full stop at the end
+6	F	$(x)(A(x) \seq B(x)) \seq ((x) A(x) \seq (x) B(x))$	H	
+7	F	$\seq ((Ex) A(x) \seq (Ex) B(x))$	M	line squeezed in between l06 and l08, its arrow placed under the second arrow of l06; the second quantifier is heavily over-inked: reads (Ex), apparently corrected from (x) (a cancelled sign is not excluded)
+8	F	$(x)(A(x) \seq B(x)) \seq (A(a) \seq B(a))$	H	
+9	F	$\cancel{A(a) \seq (x) A(x}$	M	whole line struck out with one horizontal stroke, legible; it breaks off after "A(x" without a closing bracket
+10	F	$A(a) \seq ((x)(A(x) \seq B(x)) \seq B(a))$	H	first premise of the proof figure l10-l13
+11	F	$(x) A(x) \seq A(a)$	H	second premise of the proof figure; rule (l12) below
+12	X		H	horizontal rule = inference line of the proof figure (premises l10 and l11, conclusion l13)
+13	F	$(x) A(x) \seq ((x)(A(x) \seq B(x)) \seq B(a))$	H	conclusion below the rule; the outer opening bracket is a thin oblique stroke. Whole figure: \frac{A(a) \seq ((x)(A(x) \seq B(x)) \seq B(a)) \quad (x) A(x) \seq A(a)}{(x) A(x) \seq ((x)(A(x) \seq B(x)) \seq B(a))}; continued by l14
+14	F	$\seq ((x)(A(x) \seq B(x)) \seq (x) B(x))$	H	continuation of l13, indented; the x in A(x) and B(x) written cursorily
+15	S	~ . — ~ .	H	two shorthand stretches separated by a full stop and a dash
+16	S	~ :	H	shorthand at the left margin ending in a colon, introducing l17
+17	F	$(x)(A(x) \seq B(x)) \& (x)(B(x) \seq C(x))$	H	C is a Latin script capital; consequent in l18
+18	F	$\seq (x)(A(x) \seq C(x))$	H	continuation of l17, indented to the right
+19	F	$(x)(A(x) \seq B(x)) \& (Ex)(A(x) \& C(x))$	H	a stray dot under the first A(x); consequent in l20
+20	F	$\seq (Ex)(B(x) \& C(x))$	H	continuation of l19, indented to the right
+21	F	$(x)(A(x) \seq B) \sim ((Ex) A(x) \seq B)$	H	B without argument; a dot before the equivalence sign; a long curved arrow (l23) runs from the start of this line down to l24
+22	F	$\cancel{\text{?}} (Ex)(A(x) \seq B) \sim ((x) A(x) \seq B)$	M	line begins with a struck-out sign (two horizontal strokes closed by an upright one: an arrow or the start of a bracket), illegible; a second short arrow runs from the start of this line down to l24
+23	X		H	not text: two arrows in the left margin, a long curved one from l21 and a short hooked one from l22, both pointing to the shorthand remark l24
+24	S	~ .	H	shorthand remark to which the arrows from l21 and l22 point; one word struck out with a horizontal stroke and replaced by shorthand written above the line; full stop at the end

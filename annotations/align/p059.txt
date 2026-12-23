@@ -1,0 +1,30 @@
+# page 59 (block [59]) -- aligned by hand (Claude), 2026-12-23
+# only the underlined heading (tokens 2-7) is transcribed; token 0 "blurred" is a remark of the transcriber, not manuscript text (unassigned)
+0 X            # page number "59."
+1 X            # arc drawn around the page number
+2 U            # GAP 1: shorthand with formulas "A(a)", "(x)A(x)", "A v A-bar" (c. 7 outlines), ends with a comma
+3 U            # GAP 1: shorthand, c. 7 outlines, period
+4! 2-3,5-6     # "Regel der ... der gebundenen ... ." (the outlines of 4 and 7 are in line 5); after the period 5 more shorthand outlines that are not transcribed (GAP 8)
+5 4,7          # "Umbenennung" and "Variablen", segmented together with the underline of the heading
+6 U            # GAP 8: insertion sign "F", one shorthand word, then formula "Sum_{n=1}^k phi(n,1) + ... + Sum_{n=1}^k phi(n,100)"
+7 F            # upper limits "100" and "k" of the double sum in line 9
+8 F            # "=" before the double sum in line 9
+9 F            # "Sum_{m=1}^{100} Sum_{n=1}^{k} phi(n,m)"
+10 U           # "Sum_n Sum_n phi(n,n)" followed by one shorthand word and a period
+11 U           # two shorthand outlines and a colon
+12 F           # "Sum_n Sum_n (n+2n)^n" (the dots at the far left are the colon of line 11)
+13 U           # two shorthand outlines
+14 U           # one shorthand outline, then "Sum_n Sum_m (n+2m)^n"
+15 U           # one shorthand outline, then "Sum_n Sum_m (n+2m)^m"
+16 U           # three shorthand outlines
+17 F           # "(x)(x)(A(x) v B(x,x))" with one struck-out sign after A(x)
+18 U           # one small shorthand outline
+19 U           # one shorthand outline and a slash, then "(x)(y)(A(x) v B(x,y))"
+20 U           # one shorthand outline and a slash, then "(x)(y)(A(x) v B(y,x))"
+21 U           # one shorthand outline and a slash, then "(x)(y)(A(x) v B(y,y))."
+22 U           # shorthand word, colon, "A(x)", slash, two more outlines
+23 U           # shorthand with a quoted underlined word and one struck-out word, ends with a colon
+24 U           # shorthand (4 outlines, period), "(x)A(x)", more shorthand, "A" at the end
+25 U           # "Pi(A)" (preceded by a small cancelled sign), shorthand
+26 U           # shorthand, c. 9 outlines
+27 U           # shorthand, end of the paragraph (two cramped rows at the lower right)

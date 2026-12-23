@@ -1,0 +1,30 @@
+# page 71 (block [71]) -- aligned by hand (Claude), 2026-12-23
+# Only the first two sentences are transcribed (tokens 0-21, lines 2-4); from line 5 on
+# the page is untranscribed (token 22 = <<GAP>>, "TBC" in the source).
+0 X            # page number
+1 X            # curved stroke under the page number
+2 0-9
+3 10-14
+4 15-21        # the dot at the line start is the full stop (15) after the closing quotation mark of line 3
+5 U            # ink blot at the left margin, then the first outlines of an interlinear insertion written above line 6
+6 U            # shorthand with Fraktur A; the box also holds the curved bracket that fences the insertion, the end of the insertion and parts of line 7
+7 U            # shorthand under the bracket, continues line 6; ends with a Fraktur B
+8 U            # shorthand sentence with Fraktur A, B
+9 U            # starts with a struck-out passage, then shorthand with "A & C" ... "B & C" (Fraktur)
+10 F           # "A v C  ''  ''  ''  B v C": formulas and three ditto marks (repeating the words of line 9), no shorthand outline
+11 F           # "A-bar  ''  ''  ''  B-bar ." : formulas and ditto marks, no shorthand outline
+12 U           # a single small shorthand sign at the left margin, just above the start of line 13
+13 U           # A(a) + shorthand + B(a), + 2 shorthand words
+14 U           # (x)A(x) + small shorthand sign + (x)B(x).
+15 U           # shorthand sentence with Fraktur A, B; a small struck-out sign near the end
+16 U           # shorthand with Fraktur A
+17 U           # shorthand, continues line 16 to the right
+18 U           # small shorthand sign + A(a)
+19 U           # shorthand + (x)A(x) + shorthand
+20 U           # shorthand sign + (x)A(x) ~ A(a)
+21 U           # shorthand
+22 F           # A(a) -> (x)A(x)
+23 U           # one shorthand outline (the same outline recurs in lines 21, 25, 26)
+24 U           # a small crossed-out sign and a full stop; unsure whether this is text at all
+25 U           # shorthand with A ... A-bar and a parenthesis
+26 U           # shorthand with A-bar, A, "A ~ A-bar"

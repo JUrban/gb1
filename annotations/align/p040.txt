@@ -1,0 +1,27 @@
+# page 40 (block [40]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number
+1 0-2
+2 U            # formula "a_0 -> a_1" and a parenthesis "( <one shorthand outline> 1 )" (inside gap 3)
+3 F            # a_0 a_1 -> a_1/2 , a_1/2 -> a_1 (gap 3)
+4 F            # four sequents with indices 1/2, 1/4, 3/4 (gap 3)
+5 X            # thin pen stroke under the middle of line 4 (plus the cut-off denominator of a_1/2)
+6 F            # four sequents with indices 1/4, 1/8, 3/8, 1/2 (gap 3)
+7 F            # four sequents with indices 1/2, 3/4, 5/8, 7/8 (gap 3)
+8 F            # only a row of dashes "-- - - -" ("and so on") closing the list of formulas
+9 10-12        # right-hand continuation of line 10; a comma stands after "ist" that is not in the tokens
+10! 5-9        # at the right end, lower, the interlinear insertion "Axiom" (first half of token 19, belongs between "unabhängiges" and "system" of line 12)
+11 X           # drawing: arrow diagram (token 4 "diagram" is an editorial supplement)
+12! 16-20      # of token 19 only "system" is on this line, "Axiom" is inserted above (ink in line 10); a fragment of the first outline of line 13 intrudes at the left; the full stop is in line 14
+13! 13-15      # two outlines at the left margin before line 12; unsure whether "die" (15) is fused here or with the first outline of line 12
+14! 21         # long underline stroke under line 12; the only text ink is the full stop
+15! 22-31      # at the left: remains of the crossed-out formula block ("v A", arrows), no tokens
+16 F           # crossed-out (cancelled) formulas "A -> A v B", not in the transcription
+17! 32-35      # at the left: crossed-out formula "A v B" and cancellation strokes, no tokens
+18! 36-37      # at the left a "B" of the crossed-out formula block, no token
+19 38-39
+20 40-41       # full stop after the last formula
+21 42-58
+22! 59         # followed by a struck-out formula "A -> A" without token
+23 60-62
+24 63
+25 64-69

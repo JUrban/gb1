@@ -1,0 +1,29 @@
+# page 46 (block [46]) -- aligned by hand (Claude), 2026-12-23
+# only the first four lines are transcribed; everything from line 5 on lies in the final <<GAP>> (token 43)
+0 X            # page number "46."
+1 0-9          # Um eine provisorische Bezeichnung zu haben, wollen wir schreiben
+2 10-19        # +(A) für „einige Dinge sind A“.  ("für" = long slanted stroke)
+3 31-36,20-30  # left: +(A) ist die Negation von A-quer; right (continuation of line 2, raised, "es gibt" double underlined): Oder: „es gibt Dinge von der Eigenschaft A“
+4! 37-42       # +(A-quer), then FOUR DITTO MARKS standing for "ist die Negation von" (38-41 are not written out), then A
+5 U            # shorthand sentence, first word struck out; ends with full stop
+6 U            # formula "A -> B" followed by a shorthand remark in brackets
+7 F            # "+(A)" = premise of the proof figure +(A) / +(B)
+8 U            # "+(B)" under the inference bar; right: shorthand "es gibt ..." above a bar
+9 U            # shorthand "es gibt ..." under the bar (conclusion of the verbal figure)
+10 U           # full shorthand line with commas
+11 U           # shorthand annotations under a brace of line 10 and above the a/e scheme
+12 U           # letters "a  e" of the square of opposition + shorthand label right of the brace
+13 U           # shorthand word(s) in the left margin
+14 U           # shorthand + "i | o" of the square of opposition, brace, shorthand label
+15 U           # single struck-out shorthand word
+16 F           # A -> B | A -> B-quer
+17 F           # +(A & B) | +(A & B-quer) under the bar
+18 U           # LONGHAND, not shorthand: "barb. cel. dar. ferio" (syllogism mnemonics)
+19 U           # LONGHAND: "ces. camestr. fest. bar."
+20 U           # LONGHAND: "darapt. disam. datisi fel. boc. feriso ( darapti , felapton"
+21 U           # LONGHAND: "bamal. camenes dim. fesap. fresison   bamalip fesapo )"
+22 F           # roman numeral "I" heading the first syllogistic figure
+23 F           # roman numeral "IV." heading the fourth figure
+24 F           # figure schemes row 1: M P | (II) P M | (III) M P | P M (first letters struck out in IV)
+25 F           # row 2: S M | S M | M S | M S, with inference bars
+26 F           # row 3 (conclusions): S P | S P | S P

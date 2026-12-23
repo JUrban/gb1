@@ -1,0 +1,29 @@
+# page 42 (block [42]) -- aligned by hand (Claude), 2026-12-23
+# Unassigned on purpose: 71 "." (no full stop written after "II 3)" on line 9), 107 "implication" (written only as a
+# ditto mark under line 22, not contained in any segmented line), 108 ";" (not in the ink).
+0 X            # page number "42."
+1 0-4          # Nämlich man setzt + the whole chain w-bar = f, ... c-bar = a (one formula token) + "."
+2! 5,7,9-16    # ONE manuscript line split in two by the segmentation: this part holds "Bei", "der", "V wird aber II 3) ableitbar."
+3! 6,8         # lower part of the same manuscript line: only "Hinzunahme" and "Formeln" (descenders) + the underline of the whole sentence
+4 17-31        # Dass die Hinzunahme ... nicht genügen, um II 3)
+5 32           # abzuleiten (line start, left of line 6)
+6 33-45        # , zeigt/scheitert sich, wenn wir unsere Wertung so modifizieren, dass wir
+7 46           # "den", tiny stroke at the left margin
+8 47-60        # Wert c weglassen. Dann nämlich ... stets den
+9 61-70        # Wert w, nicht aber die Formel II 3)   (no final "." in the ink)
+10 72          # formula (A->B)->((A->C)->(A->B&C))
+11! 73-75      # Nämlich setzen wir + formula "A = w" which is not transcribed (gap 76)
+12 U           # "B = a" + brace + shorthand ", so ... wir:" + formula (w->a)->((w->b)->(w->a&b))
+13 F           # "C = b" and a->(b->a&b)
+14 F           # a->(b->f) = a->f = f.
+15 U           # shorthand (5 outlines, last one "Formel") + formula (B->A)->((C->A)->(BvC->A))
+16 U           # shorthand + "A = f, B = a, C = b" + a cancelled outline
+17 U           # one shorthand outline + ":" + formula (a->f)->((b->f)->(avb->f))
+18 F           # = f->(f->(w->f)) = f->(f->f) = f->w = w.
+19 78-86       # Es besteht also in dieser Hinsicht keine Dualität. + long dash
+20! 87-93      # Erwähnung von Lewis. Zweierlei Negation [one struck-out outline without token] -p, ~p
+21 94-101      # -p gewöhnliche Negation, ~p Unmöglichkeit.
+22 102-105     # longhand "strict implication:" + formula; ink reads ~(p & [cancelled sign] -q), transcription has "\sim q"
+23 106         # longhand "material"; the ditto mark for "implication" (107) is not in any line image
+24 109         # a blotted-out sign, then -(p & -q)
+25 110-121     # whole line struck out (all tokens are marked cancelled); last words written lower right

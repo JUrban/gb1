@@ -1,0 +1,25 @@
+# page 96 (block [96]) -- aligned by hand (Claude), 2026-12-23
+# The upper four fifths of the page (lines 1-17) are the TBC gap (token 0): formulas alternating with
+# short shorthand phrases.  The transcribed text is only the last three rows (lines 18, 20, 21).
+0 X            # page number "96."
+1 F            # A(x, u, v) with a curved brace/arrow, written above line 3 (addition to the formula)
+2 U            # one shorthand outline at the left; the rest is the curved stroke leading to line 1
+3 F            # (Ex)(u)(v)(Ey)(Ez)(w) L(x,u,v,y,z,w), one struck-out sign before L
+4 U            # 3-4 shorthand outlines (the first long one is the outline "deduktionsgleich" of p. 85), cf. line 13
+5 F            # (x)(u)(v)((Ey)(Ez)(w) L(x,u,v,y,z,w) -> A(x,u,v))
+6 F            # -> (Ex)(u)(v) A(x,u,v)
+7 U            # one shorthand outline + colon
+8 F            # (Ex)(Eu)(Ev)(Ey)(Ez)(w)(L(x,..,w) & A-bar(x,u,v))
+9 F            # v (Ex)(u1)(v1) A(x,u1,v1)
+10 F           # (Ex)(Eu)(Ev)(Ey)(Ez)(w)(u1)(v1)((L(..w) & A-bar(..)) v A(x,u1,v1))
+11 U           # two shorthand outlines
+12 F           # (Ex)(Ey)(u)(v)(Ez)(w) L(x,u,v,y,z,w), one struck-out sign before (Ez)
+13 U           # 3 shorthand outlines, the same phrase as line 4 ("deduktionsgleich ...")
+14 F           # (Ex)(Ey)(Eu)(Ev)(Ez)(w)(u1)(v1){(L(x,u,v,y,z,w)
+15 X           # heavily struck-out formula "& A(x,u,v)" with a long curved stroke; replaced by line 17
+16 X           # only the negation bar over A(x,y,u,v) of the formula of line 17
+17 F           # & A-bar(x,y,u,v)) v (A x,y,u1,v1)}
+18 1-11        # "So können sukzessiv ... gebracht werden,"
+19 X           # struck-out shorthand (2 outlines) in the left margin before line 18, no tokens
+20 12-23
+21! 24-38      # after "solchen" a comma and a struck-out passage (about 4 outlines) without tokens

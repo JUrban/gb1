@@ -1,0 +1,34 @@
+# page 33 (block [33]) -- aligned by hand (Claude), 2026-12-23
+# The two TBC gaps (tokens 2 and 7) are proof figures; the second one also holds a line with shorthand (line 21).
+0 X            # page number "33."
+1 X            # bracket stroke under the page number
+2! 0-2         # "Beispiel:" followed by the formula a b -> u, which is not transcribed (first row of the proof figure of GAP 2)
+3 F            # c d -> v
+4 F            # p q u v -> w
+5 X            # inference bar
+6 F            # a b c d p q -> w
+7 F            # a b -> u
+8 F            # c d -> v
+9 F            # p q -> p
+10 F           # p q -> q
+11 F           # p q u v -> w
+12 X           # inference bar
+13 F           # a b c d p q -> w .
+14 3-6         # "Vermehrung trivialer Obersätze:"
+15 F           # a b -> r   (GAP 7 starts here); the b touches "Obersätze" of line 14 and is missing in the clean line image
+16 F           # b c -> s
+17 F           # r s -> r
+18 X           # inference bar
+19 F           # a b c -> r
+20! F          # a struck-out sign, then the formula a b c -> r, then a cancelled passage (2 shorthand outlines + formula "a b -> r c"); nothing of it is transcribed
+21 U           # 4 shorthand outlines (first looks like "wir", last like "Schluss..."), then formula a b c -> a; inside GAP 7
+22 F           # a b c -> b
+23 F           # a b -> r
+24 X           # inference bar
+25 F           # a b c -> r
+26 8-9         # "Hier konnte", left start of the row of line 27
+27 10-19       # the last formula reads "a b c -> r" in the manuscript (token 19 has a b -> r)
+28 20-33
+29 34-46
+30! 47-59      # contains the cancelled "eines Kettenschlusses" (56-57) and above it a second cancelled interlinear addition without tokens; the line ends with a full stop (token 59 is "?")
+31 X           # curved arrow drawn under the cancelled words of line 30 (with some of their ink)

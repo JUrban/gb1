@@ -1,0 +1,27 @@
+# page 121 (block [121]) -- aligned by hand (Claude), 2026-12-23
+# Only three short text lines are transcribed (lines 2, 8, 13).  Everything else is formulas, most of them in the
+# two <<GAP>>s (tokens 11, 20), plus two fully struck-out shorthand lines (3, 12) and struck-out formulas (4-6)
+# for which the transcription has neither tokens nor a gap marker.
+0 X            # page number "121."
+1 X            # bracket stroke around the page number
+2 0-5          # Frage der Äquivalenz der verschiedenen Definitionen  (+ a final "." in the ink, not in the tokens)
+3 U            # a whole shorthand line (about 6 outlines, a "." in the middle), completely struck out; not transcribed, no gap marker
+4 F            # struck-out and encircled insertion "& (x) not-Y(x,x)"; the clean line image keeps only fragments
+5 F            # struck-out formula (X)(EY)[(x)(y)(X(x,y) -> Y(x,y)) & Trans(Y)]. with bracket strokes
+6 F            # fragment "(x,x) ->" of the struck-out insertion "(x) not-X(x,x) ->" below line 5
+7 F            # label "F(Y)" (script F) written above the brace of line 9, replacing the struck-out one
+8 6-10         # Es gibt eine Funktion + raised closing quotation mark
+9 X            # struck-out label "F(Y)" (rewritten above = line 7) and the long horizontal brace over the formula of line 11
+10 X           # opening quotation mark (low, at the left margin) belonging to line 8; not in the transcription
+11 F           # (EY)[(x)(Ey)Y(x,y) & (x)(y)(z)(Y(x,y) & Y(x,z) -> y=z ...   (gap 11)
+12 U           # shorthand line (about 5 outlines, ends with ":"), completely struck out: cancelled first wording of line 13; not transcribed
+13! 12-19      # one struck-out outline (no token), then: Existenz der [one outline = the unread "??"] in der Zahlentheorie:
+14 F           # (x)(EY)[F(Y) & (z)(Y(0,z) -> z = x)   (gap 20 from here on)
+15 F           # & (y)(z)(u)(v)(Y(y,u) & Y(z,v)
+16 F           # & Sq(y,z) -> Sq(u,v))]
+17 U           # unsure: two shorthand outlines + ":" (heading of the formula below, crossed by the diagonal cancel strokes); the clean line image keeps only the colon
+18 F           # (X){(Y)[(x)(Y(x) -> X(x)) & (Ex) not-Y(x) ...   crossed out by diagonal strokes
+19 F           # -> (Ex)(not-Y(x) & X(x))] -> (x)X(x)}   crossed out; the box also touches the shorthand heading of line 17 and "Umk. eind." of line 20
+20 F           # interlinear replacement: longhand "Umk. eind.(Y)" (used as a predicate) & (x)(Ey)Y(x,y); the clean image lost most of the longhand
+21 F           # arrow from the margin, (EY){ [struck-out formula] & (Ex)(y) not-Y(y,x) & (Z)[Z(x) &
+22 F           # & (u)(v)[Z(u) & Y(u,v) -> Z(v)) -> (w)Z(w)]

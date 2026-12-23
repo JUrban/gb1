@@ -1,0 +1,26 @@
+line	kind	content	conf	note
+0	X		H	page number '86.' (its flourish is boxed again as line 1)
+1	X		H	page number '86.' with its underlining flourish (same object as line 0); the box also catches the negation bar of the first A of line 3
+2	F		H	segmentation split: this box is only the last term \overline{A_{kk}} of line 3; transcribed on row 3
+3	F	$\overline{A_{11}} \& \overline{A_{22}} \dots \& \overline{A_{kk}}$	H	first line of one long formula running over lines 3-13 (every further line starts with \& , \seq or \lor); only two dots written for the ellipsis; the last term is also boxed separately as line 2; here and below the subscript 2 is written as a small hook
+4	F	$\& (\overline{A_{12}} \lor \overline{A_{23}} \lor A_{13})$	H	
+5	F	$\& (\overline{A_{13}} \lor \overline{A_{32}} \lor A_{12})$	M	first index of the first A is overwritten: a heavy 1, apparently written over a 2 (could also be 2 over 1); read 13
+6	S	~ .	H	short shorthand remark at the right, at the point of the big brace (line 8); preceded by a small double tick
+7	F	$\vdots$	H	vertical continuation dots below line 5; the box holds only the lower two dots, one or two more above it are not boxed
+8	X		H	large curly brace at the right closing lines 3 to 11 (it ends just above the right end of line 13); the shorthand of line 6 stands at its point
+9	F	$\& \overline{A_{12}} \lor \overline{A_{21}} \lor A_{11}$	H	no parentheses written here (unlike lines 4 and 5); below it three vertical continuation dots that are not segmented
+10	F	$\seq (\overline{A_{11}} \& \overline{A_{12}} \& \dots \& \overline{A_{1k}})$	H	arrow at the left margin; each A has its own negation bar; indices of the last A written thick but legible
+11	F	$\lor (\overline{A_{21}} \& \overline{A_{22}} \& \dots \& \overline{A_{2k}})$	H	small stray dash below A_{21}
+12	F	$\vdots$	H	vertical continuation dots between lines 11 and 13 (a further dot stands directly above the \lor of line 13)
+13	F	$\lor (\overline{A_{k1}} \& \overline{A_{k2}} \& \dots \& \overline{A_{kk}})$	H	last line of the long formula
+14	S	~	H	full line of shorthand (with commas, ends with a colon); no letters or numerals seen
+15	M	$A_{1 n_1}$ ~ , $\cancel{A_{2 n_2}, \dots, A_{k n_k}}$	M	one shorthand sign after A_{1 n_1}; everything from A_{2 n_2} to A_{k n_k} is struck out by one long stroke; the indices under the stroke are hard to see (2 n_2 and k n_k are best readings); the ellipsis is written as dashes and dots; a few scattered dots below the line; the box overlaps line 14 above and line 16 below
+16	F	$n_1 \neq 1$	H	written small below the struck-out A_{2 n_2} of line 15; a curved stroke runs from the comma of line 15 around it (looks like an insertion after A_{1 n_1})
+17	M	\cancel{$A_{n_1, n_2}$ ~ ; $A_{n_2, 1}$ ~ , $A_{n_2, n_1}$ ~ .}	M	whole line struck out by one long stroke; one shorthand sign after each formula; indices partly under the stroke (n_1,n_2 / n_2,1 / n_2,n_1 are best readings, the last pair is the least clear); from the semicolon a hooked arrow points down to the condition n_2 \neq n_1, 1 in line 18
+18	F	$\cancel{A_{n_2, n_3}}$ $\cancel{n_2 \neq n_1}, 1$ .	M	one continuous stroke runs from A_{n_2, n_3} across the gap through n_2 \neq n_1 and ends there; the following ', 1.' is not crossed, so it is unclear whether the whole condition or only part of it is meant to be deleted; the arrow from line 17 points at this condition; box overlaps line 17
+19	F	$\cancel{n_3 \neq n_2, n_1, 1}$ .	M	struck out by one stroke that ends in the final 1; stands above the right half of line 20 (boxes overlap)
+20	M	\cancel{\text{?}} ~ $1$ ~ $n_1 = 2$	M	line begins with a scribbled-out word (struck out, illegible); the isolated 1 between shorthand words looks like the numeral 1 (could be a shorthand stroke); n_1 = 2 clear
+21	F		H	segmentation split: this box is only the letter A of A_{12}; transcribed on row 22
+22	M	$A_{12}$ ~ $A_{21}$ ~	M	each formula is followed by one shorthand sign (two different signs); the second index of A_{21} is a short thick stroke, read 1; the A of A_{12} is boxed separately as line 21
+23	M	$A_{2 n_2}$ ~ ; $n_2 \neq 1, 2$ ~ $= 3$	H	one shorthand sign after A_{2 n_2}; after the condition a shorthand phrase that ends in '= 3'
+24	M	$A_{23}$ ~ . $A_{3 n_3}$ ~ . $n_3 \neq 3, 2, 1$ ~	M	one shorthand sign after each A-formula; first index of A_{3 n_3} is a small hook read 3; the last sign of the line (like an 8 with a hook) is taken as shorthand. NOT SEGMENTED: one more line at the very bottom edge, cut through in the page image but complete on the photograph P3060509.JPG: \cancel{~ $A_{k, n_k}$ ~} $A_{32}$ , $A_{31}$ ~ . (the struck-out part hard to read)

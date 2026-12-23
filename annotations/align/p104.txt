@@ -1,0 +1,27 @@
+# page 104 (block [104]) -- aligned by hand (Claude), 2026-12-23
+# GAP 16 = lines 3-7, GAP 31 = lines 10-11, GAP 36 = lines 13-20.
+0 X            # page number "104."
+1 0-6          # "Diese Formel(big hook) ist ableitbar aus dem Aussonderungsaxiom"; no final period visible (token 7 left out); the line image also contains the bracket stroke under the page number
+2 8-15         # "Man hat dazu nur für A(y) einzusetzen :"
+3 U            # formula "(u)(A(u) -> y e u)" + 3 shorthand outlines + ":" (not transcribed, GAP 16); a curved connecting line below
+4 U            # 4-5 shorthand outlines (with the "Formel" hook) + ":" and formula "(Ex)(y)[y e x ~ y e a & (u)(A(u)" (GAP 16)
+5 F            # "-> y e u)]" end of the formula of line 4, written below its right end
+6 F            # "A(a) -> [b e a & (u)(A(u) -> b e u)" (letters overwritten)
+7 F            # "~ (u)(A(u) -> b e u)]"
+8 17-28        # "Mit allem bisherigen kommt man noch nicht über das Endliche hinüber."
+9! 29-30       # a struck-out word (no token) precedes "Unendlichkeitsaxiom:"
+10 F           # "(Ex){(Ey)(z) not(y e z) & y e x)" (GAP 31)
+11 F           # "& (y)(y e x -> (Ez)[(u)(u e z ~ u = y) & (z e x)])}"
+12 32-35       # "Axiome erster Stufe!" in the left margin, underlined (underline = line 13); the dot of "!" is cut off
+13 F           # underline of line 12 + "0 ," = beginning of the row "0, (0), ..." of line 14 (GAP 36)
+14 U           # "(0), ..." then 5 shorthand outlines with a struck-out insertion above the last one, period (GAP 36)
+15 U           # shorthand sentence (c. 9 outlines, one in quotation marks with an insertion above), at the right end a Fraktur capital + period (GAP 36)
+16 U           # struck-out sign, quoted shorthand outline, "a : „(a)“." (GAP 36)
+17 F           # "(a) =/= 0 .   (a) = (b) -> a = b ."
+18 F           # "A(0) & (x)(y)(A(x) & [struck] (z)(z e y ~ z = x) -> A(y)" with "& Z(x)" inserted below
+19 F           # long arrow "->" (continuation of the formula of line 18)
+20 F           # "(Z(a) -> A(a))"
+21 38-40       # "(heuristisch)" written above the line and led by a curved line to the caret after "Dann"
+22 37,41-54    # "Dann [caret] : Wir betrachten die Menge derjenigen Elemente von D(Fraktur), welche die Eigenschaft A"; the line image contains the curved insertion line of line 21
+23 55-62       # "haben. Diese ersetzt die Eigenschaft E(Fraktur)."
+24 X           # lower edge of the leaf, no writing

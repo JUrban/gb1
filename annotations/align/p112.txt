@@ -1,0 +1,22 @@
+# page 112 (block [112]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "112."
+1 0-6          # Es braucht nur noch gefordert zu werden (7 outlines; "noch" = same sign as 2nd outline of line 12, "gefordert zu werden" recurs at the end of line 8)
+2 F            # GAP 7: struck-out formula a=b -> (x)(a eps x -> b eps x)
+3 F            # GAP 7: struck-out formula start a=b ->
+4 F            # a=b & a eps c -> b eps c
+5 F            # a=b & a eta c -> b eta c
+6 U            # GAP 7: "3) a)" + shorthand line
+7 U            # GAP 7: shorthand, continuation of 3a)
+8 U            # GAP 7: "b)" + shorthand, ends "... gefordert zu werden."
+9 U            # GAP 7: "c)" + shorthand with "7)" and "8)", ends with ":"
+10 U           # GAP 7: shorthand with ((x,y),z) ... (x,(y,z)).
+11 X           # horizontal rule (the "-----" of the transcription)
+12 8-20        # Eventuell noch Hinzunahme des Axioms von Neumann: In jede nicht leere Menge
+13 21-35       # a gibt es ein Element, das keine Elemente von a als Elemente enthält.  ("Element" outline 3 times, Latin a twice)
+14 X           # horizontal rule
+15! 36-48      # Definition von [struck-out outline, no token] Ordnungszahlen: Eine Ordnungszahl ist eine Menge a(written above the line), von welcher
+16! 49-62      # starts with a struck-out letter (a?) without token, then b dann und nur dann Element ist, wenn b eine vollzählige echte Teilmenge
+17 63-79       # von a ist ; "Vollzählig" heisst eine Menge, wenn sie zugleich mit jede  (ms. has only ";" for tokens 66-67 ". ;")
+18 80-90       # Element c auch die Elemente von c zu enthalten hat.
+19! 91-98,100-106   # Im Fall der Hinzunahme des Vorhand? genannten Axioms [von] Neumann genügt folgende Definition: Eine Ordnungszahl -- the small sign "von" (token 99) is written here, slightly below the line between "Axioms" and "Neumann", but its ink is missing from this line image (the segmenter gave it to line 20); token 99 left unassigned
+20! 107-121    # ist eine Menge, wenn sie selbst, sowie jedes ihrer Elemente vollzählig ist.  The "<"-like mark above the middle of the line image is the "von" (99) of line 19.  Between "selbst," and "Elemente" 5 outlines for 3 tokens: "so wie" probably two signs, possibly one untranscribed word

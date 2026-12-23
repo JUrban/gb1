@@ -1,0 +1,33 @@
+# page 87 (block [87]) -- aligned by hand (Claude), 2026-12-23
+# Lines 2-15 (upper half of the page) are the leading <<GAP>> (token 0): shorthand mixed with indexed formulas A_{r,s}.
+# The transcribed text starts on line 16.  The segmentation cuts the lower half into many short pieces.
+0 X            # page number "87."
+1 X            # bracket stroke around the page number
+2 U            # shorthand, one cancelled "A"
+3 U            # "A_{r1}, A_{r2}, ... A_{r,r}" + one shorthand outline + "r < k."
+4 U            # "A_{r,s}" + shorthand + "s = r+1."
+5 U            # "A_{r,r+1}" + shorthand, one cancelled outline
+6 U            # "A_{r+1,r}" + one shorthand outline
+7 U            # "A_{r+1,r-1}" + shorthand
+8 X            # two horizontal strokes = negation bars over the first two formulas of line 9
+9 F            # A_{r+1,r-1} v A_{r-1,r} v A_{r+1,r}
+10 U           # two shorthand outlines at the left margin (start of the text line continued in 11)
+11 U           # shorthand + "A_{r+1,r}" + shorthand, ends with "."
+12 U           # shorthand at the left margin (start of the text line continued in 13)
+13 U           # "A_{r+1,r-2}" + shorthand + "A_{r+1,r-1}" + shorthand
+14 U           # shorthand + "A_{r+1,1}, A_{r+1,2}, --, A_{r+1,r+1}" + shorthand
+15 U           # shorthand + ":" + "A_{k,1}, ..., A_{kk}" + shorthand, ends with "."
+16 1-10        # Andrerseits aber: Wäre die Formel ableitbar, so konnte
+17 11-12       # sie auch (continuation of line 16 at the right)
+18 13-16       # auf die Beziehung <   ("auf die" is one fused outline; longhand "<")
+19 17-18       # bei den (line start at the left)
+20 19-21       # Zahlen angewendet werden
+21 22          # ":" alone
+22 23-24       # (x) not-<(x,x) + small raised "ist" at the right
+23 25-31       # erfüllbar. Ebenso (x)(y)(z)(<(x,y) & <(y,z)
+24 32-33       # -> <(x,z))
+25! 34-35      # one heavily struck-out outline (no token), then the two small signs "Es würde"
+26 X           # negation bar of the formula of line 27, segmented separately
+27 36-38       # also folgen (Ex)(y) not-<(x,y)   (its overline is line 26)
+28 52          # closing quotation mark, raised at the end of line 29
+29 39-51       # „Es gibt eine Zahl, zu der es keine grössere gibt.

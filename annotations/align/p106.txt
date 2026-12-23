@@ -1,0 +1,28 @@
+# page 106 (block [106]) -- aligned by hand (Claude), 2026-12-23
+# The upper three quarters of the page (lines 3-20) are untranscribed (token 0 = <<GAP>>,
+# "TBC" in the source); the transcription sets in with the underlined heading of line 21.
+0 X            # vertical mark at the right page edge
+1 X            # page number
+2 X            # curved stroke under the page number
+3 U            # completely struck-out shorthand line (false start), no tokens
+4 U            # shorthand with quotation marks and b, x, y
+5 U            # "(shorthand b(x) = y.)" then the formula (Ez)(z e b & Phi(x,y,z))
+6 U            # 2 shorthand words, ".", a struck-out sign, then (u)(z)(z e b & Phi(x,u,z) -> u = y)
+7 U            # 1st row of the paragraph fenced by the big marginal bracket: shorthand, a struck-out sign, A(x,y,z) (Fraktur), shorthand, "x, y,"
+8 U            # 2nd row of that paragraph, shorthand
+9 U            # 3rd row of that paragraph (the box spans the whole paragraph, the line image holds this row and a piece of the marginal bracket); two small outlines inserted above the line end
+10 U           # 4th row: shorthand with 0, a, y, (y)
+11 U           # 5th row: shorthand with y, (y); a struck-out blot in the middle
+12 U           # 6th row: shorthand with f(y), f(f(y)) ... ": A(y, f(y), f(f(y)))."
+13 U           # mainly the long separating stroke under line 12; the image also holds one shorthand outline (2nd word of the interlinear insertion that starts with line 14) and the closing quotation mark of line 15
+14 U           # 1st small outline of an interlinear insertion written above the junction of lines 15/16
+15 U           # shorthand with quotation marks and x; the arrow head of the marginal bracket stands before it
+16 U           # shorthand, continues line 15 to the right
+17 U           # shorthand with x, y, ends with a closing quotation mark
+18 X           # horizontal stroke under the start of line 17
+19 U           # completely struck-out line (shorthand, ends "z = (y)"), no tokens
+20 U           # struck-out shorthand below the start of line 19, no tokens
+21 1-13        # "Beweise bei Dedekind" underlined
+22! 14-23      # a struck-out word between "nehme" and "den" has no token
+23! 24-35      # the two outlines "Paar" (29) and "Paare" (35) are big C-shaped hooks that start on this line and sweep down into line 24; they are missing from this line image (they are in the image of line 24), and the image is cut inside "dieser"
+24! 36-55      # the image also contains the two big hooks "Paar"/"Paare" of line 23 (before the parenthesis and before "Funktion"); "Funktion" doubly underlined; no separate "!" recognisable inside the parenthesis

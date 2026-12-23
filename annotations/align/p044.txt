@@ -1,0 +1,36 @@
+# page 44 (block [44]) -- aligned by hand (Claude), 2026-12-23
+# Upper half (lines 1-17) = the leading <<GAP>> (token 0, "-formulas"): a proof figure in small Latin letters ("g u v r -> s" ...), no shorthand.
+# Token 29 "," is left unassigned: no comma is written after the first "folgt" (end of line 29).
+0 X            # page number "44."
+1 F            # struck-out formula "k u v w -> r"
+2 F            # g u v r -> s
+3 F            # u v w r f k s -> s (written at the right; the descender of "f" is cut off into line 4)
+4 X            # inference rule, with the cut-off "f" of line 3
+5 F            # g u v w r f k -> s
+6 F            # k u v w -> r, "k u v w" underlined
+7 X            # inference rule
+8 F            # g u v w f k -> s
+9 F            # a b c -> u
+10 F           # c d -> v
+11 F           # d f -> w
+12 F           # "-> k", right part of "g i -> k" (left part in line 13)
+13 F           # "g i" (left part of "g i -> k") + inference rule
+14 F           # a b c d f g i -> s
+15 F           # "h ->", middle of "g h -> f" (rest in line 16)
+16 F           # "g ... f" of "g h -> f" + inference rule
+17 F           # a b c d g h i -> s
+18 X           # separating rule across the page (\hrulefill)
+19 1-6         # Deutung unseres Kalküls als Prädikatenkalkül.
+20 7-9         # Aus dem Mensch-sein
+21 10-12       # folgt das Sterblich-sein (same text line as 20, segmented separately)
+22 X           # a period after "Sterblich-sein" and a small blotted (cancelled?) sign; neither is in the transcription
+23 13          # A -> B (left figure); a cancelled mark before it
+24 14          # A -> B (right figure)
+25 15          # B -> C (left); at the right the inference rule of the right figure
+26 16          # at the left the inference rule under B -> C; right: B-bar -> A-bar
+27 17          # A -> C
+28 X           # stray dot after "A -> C"
+29 20-28       # Wenn aus dem A sein das B sein folgt -- a tiny low sign between "sein" and "das" has no token; no comma at the end
+30 18          # A -> B
+31 19,30-40    # left: overlined A & C -> B & C; right: "und wenn aus dem B sein das C sein folgt,"
+32 41-50       # so folgt aus dem A sein das C sein.

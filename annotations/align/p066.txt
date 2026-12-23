@@ -1,0 +1,29 @@
+# page 66 (block [66]) -- aligned by hand (Claude), 2026-12-23
+# Upper half (lines 2-14) is transcribed; from "Ferner:" (line 15) to the page end everything is in the <<GAP>> (token 58).
+# Line 11 is a shorthand line for which the transcription has neither tokens nor a gap marker.
+0 X            # page number "66."
+1 X            # long pen stroke above the first row (runs into the brace of the proof figure); no text
+2! 0           # flourish around the page number + upper part of the over-/underlined "III"; its lower part is in line 3
+3! 1-8,11-12   # remnant (underline) of "III", then ". 1) Schemata der Konjunktion und Disjunktion"; at the right the two premises (A over B) of the proof figure (token 10, assigned to line 4) and "auch bei" (upper row of the two-row remark right of the brace)
+4! 9-10,13-14  # the comma after "Disjunktion", bar + conclusion "A & B" of the proof figure with its brace, "mehrere Glieder." (lower row of the remark); the premises of token 10 are in the image of line 3
+5! 15-20       # "2) Kettenschluss der Implikation." followed by a long arrow (drawing, no token) pointing to the proof figure
+6 21-23        # "3) A ~ B, A ~ C; B ~ C." -- the manuscript order differs from the transcription (A ~ B, B ~ C, A ~ C)
+7 X            # horizontal separator rule
+8 24-30        # "Nun" underlined, followed by a dot/colon
+9! 31-43       # one small struck-out outline after "der" has no token
+10 44-47
+11 U           # about 5 shorthand outlines + one struck-out outline, ending in a small sign; NOT in the transcription and no gap marker (sits between tokens 47 and 48)
+12! 48-49      # formula, then a struck-out outline (no token), then "auch"
+13 50-54       # formula ". " then two outlines for "Ferner durch Umbenennung" (the first small, the second long)
+14 55          # formula only; the last letter looks like the "b" of line 13, i.e. A(b), transcription has A(c); stray slash at the upper right
+15! 56-57      # only the underlined "Ferner:" is transcribed; the rest of the line (shorthand, formula "A -> B(b)", about 5 more shorthand outlines) is in the gap (58)
+16 U           # gap: interlinear shorthand insertion above a long struck-out passage (shorthand with letters "a", "(b)")
+17 U           # gap: left-margin insertion, shorthand mixed with letters/formula fragment ("y", "B(b)"); box overlaps lines 16 and 18
+18 U           # gap: struck-out marginal note at the left, then a full shorthand line (about 10 outlines, commas)
+19 U           # gap: shorthand with single letters ("c", "b", "a"), about 9 outlines
+20 F           # gap: formula "A* -> B*(a)"
+21 U           # gap: letter "a" + about 6 shorthand outlines, ".", then a struck-out word
+22 F           # gap: struck-out formula "A* -> (x)B*(x)"
+23 U           # gap: start of the shorthand row of line 24 (4 outlines); segmentation splits the row
+24 U           # gap: struck-out outlines and an inserted "... B*(a)" (encircled, below the row), then shorthand with letters "x", "y" and "... x = B*"
+25 U           # gap: formula "A* -> (x)B**(x)" followed by shorthand and the longhand reference "S. 62."

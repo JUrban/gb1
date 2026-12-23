@@ -1,0 +1,34 @@
+# page 76 (block [76]) -- aligned by hand (Claude), 2026-12-23
+# The outline with a dot in front (". ~/") = "Ableitbarkeit" recurs in lines 4, 13 and 15; the
+# outline with a cross + long downstroke in lines 16, 19, 22, 26, 28 ("überführbar ...", cf.
+# "Überführbarkeit" in line 15) belongs to the untranscribed material of GAP 35.
+0 X            # page number "76."
+1 X            # bracket stroke around the page number
+2 0-6          # "Rekapitulation . Dreierlei Arten von Regeln ."  (Rekapitulation underlined)
+3 X            # underline of "Rekapitulation" (with the tail of its downstroke)
+4 7-10         # "1) Einseitige Ableitbarkeit"
+5! X           # a single outline (looks like "zu" + one sign) struck through, written above the "zu" of line 6; no token.  Unsure whether cancelled
+6! 11-14       # "Übergang von A(a,b,c) zu", then the formula "(x)(Ey)(z)A(x,y,z)" which is not transcribed (GAP 15)
+7 F            # ditto mark + "A(a,b) -> B(a,b)"   (GAP 15)
+8 U            # shorthand "zu" + "(Ex)(y)A(x,y) -> (Ex)(y)B(x,y)"   (GAP 15)
+9 F            # "A(a) ~ A(a) double-barred", written small above line 12; the clean image also holds the double bar of line 12   (GAP 15)
+10 U           # 4 shorthand outlines with "." and ":" (the second outline is segmented as line 11)   (GAP 15)
+11 U           # one shorthand outline, the second word of line 10   (GAP 15)
+12 U           # "(x)A(x) ~ (x)A(x) double-barred ," + 2 shorthand outlines + "(Ex)."; the double bar is missing from the clean image (it went into line 9)   (GAP 15)
+13 16-22       # "2.) Gegenseitige Ableitbarkeit „Deduktionsgleichheit ." (the final period has no token)
+14 F           # "A(a,b,c) : (x)(y)(z)A(x,y,z) ."   (GAP 23)
+15 24-34       # "3.) Überführbarkeit . ( Ableitbarkeit der Äquivalenz . )"
+16 U           # "(x)(y)A(x,y)" + shorthand ("überführbar" + short sign) + "(y)(x)A(x,y)"   (GAP 35)
+17 U           # shorthand row, 4-5 outlines ending with "." (its second outline is segmented as line 18)   (GAP 35)
+18 U           # one shorthand outline, the second word of line 17   (GAP 35)
+19 U           # "(x)(A -> B(x))" + shorthand + "A -> (x)B(x)"   (GAP 35)
+20 U           # underlined shorthand remark, 4 outlines; continues in line 21   (GAP 35)
+21 U           # the underline of line 20 with the descenders of two of its outlines + the last outline and "."   (GAP 35)
+22 U           # "(x)(A v B(x))" + shorthand + "A v (x)B(x)" (a struck-out sign before A)   (GAP 35)
+23 U           # shorthand row, upper parts (3 outlines); one row together with line 24   (GAP 35)
+24 U           # shorthand, rest of the row of line 23, ends with "."   (GAP 35)
+25 U           # struck-out "(Ex)" + 3 shorthand outlines + "."   (GAP 35)
+26 U           # 1 shorthand outline + ":" + "(x)(A(x)&B(x))" + shorthand + "(x)A(x)&(x)B(x)"   (GAP 35)
+27 F           # "(Ex)(A(x) v B(x))  ''  ''  (Ex)A(x) v (Ex)B(x)" with ditto marks for the shorthand of line 26   (GAP 35)
+28 U           # "(x)-bar A(x)" + shorthand + "(Ex) A(x)-bar"   (GAP 35)
+29 F           # "(Ex)-bar A(x)  ''  ''  (x) A(x)-bar ." with ditto marks   (GAP 35)

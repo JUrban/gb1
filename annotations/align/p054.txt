@@ -1,0 +1,23 @@
+# page 54 (block [54]) -- aligned by hand (Claude), 2026-12-23
+# lines 14-20 are the "Addition to page 51" (note token 100); their text is transcribed in block [51], tokens 118-158, and is not in this page's token list
+0! 0-12        # page-number stroke at the left edge; of "Ersetzungsregel" (10) only the outline "-regel" is in the line image, the outline "Ersetzungs-" was cut off (its top is the fragment at the upper left of line 1)
+1 13-23        # second row of the right-hand column: "und Konjunktion und Disjunktion. „Beilassung der Negation“."; fragment of line 0 at the top left
+2 U            # one small struck-out outline below line 0, no token
+3 24-30
+4 31-40
+5 41-47
+6 48-52
+7 53-55        # begins with a ditto mark (for "Ersetzbarkeit von")
+8 56-58        # ditto mark, final period
+9! 59-68       # a struck-out word between "sind" and "zum Teile" has no token
+10 69-77
+11 78-88
+12 89-99       # "abgeleitete" underlined
+13 X           # underline of "abgeleitete"
+14 U           # interlinear insertion above line 15 with caret; = block [51] tokens 121-123 "für die Darstellung"
+15 U           # insertion sign "F->", then "Es ist besser, ... die ... wegzulassen, dadurch entsteht" = block [51] tokens 118-120,124,126,128-131 (not in this page's tokens)
+16 U           # middle of the row of line 15 with its underline: "zunächst" and "Formelvariablen" = block [51] tokens 125,127
+17 U           # "ein engerer Bereich, der für verschiedene elementare Theorien ausreicht," = block [51] tokens 132-142
+18 U           # left: two struck-out, underlined words (no token anywhere); right: "zB für die Theorie der Zwischenbeziehung von" = block [51] tokens 143-149
+19 U           # longhand "Huntington, bei der die Existenz-" and below it "-sätze" = block [51] tokens 150-155
+20 U           # rest of the last row: "ausgeschaltet werden" = block [51] tokens 156-157

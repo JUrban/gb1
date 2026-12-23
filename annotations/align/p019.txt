@@ -1,0 +1,24 @@
+# page 19 (block [18, 19]) -- aligned by hand (Claude), 2026-12-23
+# no token of the block is written on this page: tokens 0-38 are all on p. 18 (lines 1-7);
+# the whole page lies in the final GAP (token 39)
+0 X            # page number "19."
+1 U            # one shorthand outline with a raised "2", top left (start of the first text line or a marginal mark)
+2 U            # shorthand with fr.A, fr.B
+3 U            # shorthand with F and formula A->(B->A)
+4 U            # 3 shorthand outlines, ends with "."
+5 U            # shorthand with letters (one struck out), C, D, fr.U, fr.V, F
+6 U            # 2 outlines, ":", formula {(C->(D->C))->(F->V)}->(U->V), ":", 1-2 signs
+7 F            # struck-out formula A->(B->A)->
+8 U            # shorthand ("Einsetzung ...") with letters F, D, V, U; heavily struck-out formula in the middle with C written above
+9 F            # {(C->(F->C))->(F->C)}->(U->C)
+10 U           # shorthand with L, C, formula C->(D->C)
+11 F           # {(L->(F->L))->(F->L)}->(U->L)
+12 U           # segmentation artefact: interlinear insertion (D, G + 2 signs, over a brace) above the start of line 13, plus the struck-out outline and "der Formel" at the right end of line 13
+13 U           # shorthand with L, V, F, U
+14 F           # (L->(F->L))->(F->L); F written above a struck-out U
+15 U           # shorthand ("... Schlußschema :") + formula U->L.
+16 U           # shorthand with U, G, L
+17 U           # formula C->(D->C), 2 shorthand outlines, formula A->(B->A)
+18 U           # struck-out words at the start, shorthand, ":", formula U->(A->(B->A))
+19 U           # shorthand ("... Einsetzung :") + formula (C->(D->C))->(F->(V->F))
+20 U           # shorthand with G, V, formula (V->F); ends with ":"

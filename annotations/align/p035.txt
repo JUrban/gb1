@@ -1,0 +1,30 @@
+# page 35 (block [35]) -- aligned by hand (Claude), 2026-12-23
+# Only the heading and the first sentence are transcribed (tokens 0-23); everything from
+# line 5 on is the worked example that the transcriber skipped (token 24 = <<GAP>>).
+0 X            # page number
+1 X            # curved stroke under the page number
+2! 0-5         # heading; a struck-out sign at the far right end of the line has no token
+3 6-17         # ends with the short dash "eine"
+4! 18-23       # starts with a struck-out word without token; then "evidente Implikationsformel dar. Beispiel."
+5 F            # a b e f -> t
+6 F            # b c d -> s
+7 F            # a b -> r
+8 F            # r s t u -> v
+9 X            # inference stroke above line 10
+10 F           # a b c d e f u -> v (the inference stroke is also inside this box)
+11 F           # A -> (B -> (E -> (F -> T))) : A1 (Fraktur)
+12 F           # B -> (C -> (D -> S)) A2; at the right a second formula A -> (B -> (C -> (D -> (E -> (F -> (U -> V ...
+13 F           # A -> (B -> R) A3; at the right "= K." (end of the formula at the right of line 12) and, at the page edge, the closing brackets of that formula
+14 F           # R -> (S -> (T -> (U -> V))) A4
+15 F           # A : A5, B : A6, C : A7, D : A8, E : A9, F : A10
+16 F           # U : A11
+17 U           # small shorthand sign + A1, ..., A11 + small shorthand sign + V
+18 U           # 4 shorthand words + small sign, continues line 17 to the right
+19 U           # shorthand sentence(s), then "T [sign] A1, A5, A6, A9, A10"
+20 U           # shorthand sign + "S [sign] A2, A7, A8, A9"
+21 U           # shorthand sign + "R [sign] A3, A5, A6"
+22 U           # shorthand word(s) + "V [sign] A4, R, S, T, A11."
+23 U           # shorthand word(s) + ":" + A1 -> (A2 -> .... -> (A11 -> V))
+24 U           # 4 shorthand words + A1 -> (A2 -> (A3 -> (A4 -> K))) + dash + underlined "evidente Implikationsformel" (same two outlines as in line 4); the line image lacks the 4th word (the "Formel" hook) and is cut off at the right after "evidente"
+25 U           # only the full stop that ends the sentence of line 24
+26 F           # an arrow out of the struck-out two-row formula at the foot of the page (the struck-out formula is otherwise not segmented)

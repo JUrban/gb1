@@ -1,0 +1,25 @@
+# page 68 (block [68]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "68."
+1 0-2
+2 3-4,9-16     # "im Sinne der Deutung" (5-8) is added under a brace below "Voraussetzung" -> line 3
+3! 5-8,18-25   # left: the insertion "im Sinne der Deutung"; right: underlined heading. Its first word "Unterscheidung" (17) is split by the segmentation: only the top stroke is here, the body is on line 4
+4! 17          # segmentation fragment of line 3: body of the outline "Unterscheidung" + the long underline of the heading
+5! 26-27       # small struck-out mark at line start; after "Aristoteles" a struck-out formula "(x)(A(x)->B(x)) -> (Ex)A(x)" without tokens
+6 28-43
+7 44-50        # a ":" after "auch" and a final "." are written but not in the tokens
+8 51-53
+9 54-64        # "." after "nicht" and ":" at line end written, not in tokens
+10! 65-76      # one struck-out outline after "Aristoteles", no token
+11 77-81       # "(wie? bei uns.)": a small stroke after "(" has no token
+12 82-88
+13! 89-91      # line starts with a struck-out formula "(Ex)(A -> B(x))" without token; then "Wir werden ableiten"
+14 F           # gap 92: derivation; "(Ex)" corrected above the line
+15 F           # struck-out mark at line start
+16 F
+17 F           # only the horizontal inference bar under line 16
+18 F
+19 F
+20 F
+21 F
+22 F           # left fragment of the last formula line "A-bar v (Ex)B(x) -> (Ex)(A -> B(x))", cut at the page edge
+23 U           # one shorthand outline right of the last formula at the bottom edge, not in the transcription

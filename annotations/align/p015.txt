@@ -1,0 +1,20 @@
+# page 15 (block [15]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number
+1! 0-2         # "Nachtrag:" then formula phi(A,B,C) (first letter overwritten); the formula is not transcribed (gap 2)
+2 F            # (alpha v A v B v C) & (beta v A v nonB v C)   (gap 2)
+3 F            # & (gamma v - - ) ... & (zeta v nonA v nonB v nonC)   (gap 2)
+4 F            # phi(f,f,f) = alpha   (gap 2)
+5 U            # phi(f,w,f) = beta, and right of the brace about 5 shorthand outlines + "." that are not transcribed (gap 2)
+6 U            # phi(w,w,w) = gamma, and right of the brace about 7 shorthand outlines not transcribed (the first two look like "disjunktive Normalform" of line 11) (gap 2)
+7 U            # 3 short outlines + "." continuing the remark at the brace, not transcribed (gap 2)
+8 F            # phi(A,B,C) : psi1(B,C) v A & psi2(B,C) v nonA   (gap 2)
+9 F            # phi(f,B,C) = psi1(B,C)   (gap 2)
+10 F           # phi(w,B,C) = psi2(B,C)   (gap 2)
+11 3-8         # 6 outlines + "." for 5 words; "disjunktive Normalform" = same two outlines as on line 6
+12 X           # horizontal rule
+13! 9-17       # after ":" one struck-out outline without token (same shape as "Einsetzung" on line 14), then "Ausgehen von"
+14 18-24       # "einer identischen Formel . Einsetzung . Schlußschema"
+15 F           # (A -> B) -> (nonB -> nonA)   (gap 25)
+16 F           # (S -> T) -> (nonT -> nonS)   (gap 25)
+17 F           # proof figure S -> T / nonT -> nonS   (gap 25)
+18 F           # proof figure nonT / nonS .   (gap 25)

@@ -23,7 +23,7 @@ import torch.nn.functional as F
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from alignfmt import ROOT, blocks, block_of, line_text, load as load_align  # noqa: E402
-from htr.charset import VOCAB, encode, normalize  # noqa: E402
+from htr.charset import encode, normalize, set_units, vocab_size  # noqa: E402
 from htr.model import CRNN  # noqa: E402
 
 MAX_SPAN = 34          # max tokens on one line
@@ -32,7 +32,8 @@ MAX_SPAN = 34          # max tokens on one line
 def load_model(path, dev="cuda"):
     ck = torch.load(path, map_location="cpu")
     a = ck["args"]
-    m = CRNN(VOCAB, a["width"], a["rnn"], a["layers"], a["drop"], a["hstride"]).to(dev).eval()
+    set_units(ck.get("units"))           # the target scheme belongs to the model
+    m = CRNN(vocab_size(), a["width"], a["rnn"], a["layers"], a["drop"], a["hstride"]).to(dev).eval()
     m.load_state_dict(ck["model"])
     return m
 

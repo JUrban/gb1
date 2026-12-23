@@ -1,0 +1,21 @@
+# page 117 (block [117]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number
+1 X            # flourish around the page number
+2 0-4          # "Entsprechendes Verfahren bei Dedekind ."
+3 9-14         # interlinear insertion „auf x folgt y“ above line 4 (insertion mark after Sq(x,y))
+4 5-8,15-18    # "Bereich Beziehung Sq(x,y)" [insertion mark] ". Eigenname 0 ."
+5 19-27,30     # "Axiome : ... umkehrbar eindeutig ." ; (x)(Ey)Sq(x,y) stands at the right end, above the struck-out formula of line 6 (its replacement)
+6! 28-29       # (x) nonSq(x,0) . then a struck-out formula (x)(x≠0 -> (Ey)Sq(y,x)) without token
+7 31-38        # ( Oder ohne Eigennamen : (Ey)(x) nonSq(x,y) . )
+8 39-44        # underlined heading; the "(y)" below it is an insertion into the formula of line 9
+9 45           # A(0) & (x)(y)(A(x) & Sq(x,y) -> A(y)) -> A(a) .
+10! 46-59      # the clean line image lacks the big hook of "Formel" (54): the segmenter gave it to line 11
+11! 60-65      # image also holds the hook of "Formel" from line 10; one blotted (overwritten) sign after "Definition"
+12! 66-83      # line starts with a struck-out outline without token; ends with script A
+13 84-104      # ends "... , so soll a eine"
+14 105-107     # "Zahl sein “"
+15 108-116     # ". Dazu müssen wir die Variable A binden ."
+16 117-119
+17 120-124
+18 125-126
+19 127-129

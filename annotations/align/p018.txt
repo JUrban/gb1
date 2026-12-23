@@ -1,0 +1,21 @@
+# page 18 (block [18, 19]) -- aligned by hand (Claude), 2026-12-23
+# tokens 0-38 = lines 1-7; everything from line 8 on (and all of p. 19) lies in the final GAP (token 39)
+0 X            # page number "18."
+1 0-3          # und der Formel A->(B->A)
+2 4-11         # kann sowohl fr.A wie fr.B abgeleitet werden.
+3 12-22        # Nämlich man setzt für fr.U ein fr.A, so bekommt man
+4 23           # [fr.A->(fr.B->fr.A)]->fr.A
+5! 24-27,31    # Andrerseits erhält man durch [Einsetzung] fr.A->(fr.B->fr.A): on the page "Einsetzung" (28) stands on this line before the formula, but the segmenter put its ink (joined to the underbrace) into line 6
+6! 28-30       # underbrace with "und A->(B->A)" written below line 5; the line image also holds the outline "Einsetzung" (28) at its upper right
+7 32-38        # und das Schlußschema liefert nun fr.A.
+8 U            # GAP: "und der Formel A->(B->A)" + 3 more outlines
+9 F            # C->(A->(B->A)),
+10 U           # GAP: shorthand with A, formula A->(B->A), B, C
+11 U           # GAP: 2 shorthand outlines + formula (A->(B->A))->{C->(A->(B->A))}
+12 U           # GAP: shorthand sentence
+13 U           # GAP: shorthand + formula C->(A->(B->A))
+14 U           # GAP: shorthand with letters C, B, fr.A, A, fr.B; small interlinear insertion above the middle
+15 F           # fr.A->(fr.B->(fr.A->fr.B))
+16 U           # GAP: shorthand with fr.A->fr.B, fr.U, F; the last outline ("Formel") hangs down into line 17
+17 F           # {fr.A->(fr.B->(fr.A->fr.B))}->(fr.A->fr.B)
+18 U           # GAP: shorthand ("Schlußschema ...") with fr.A->fr.B, fr.A, fr.B

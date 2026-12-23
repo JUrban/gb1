@@ -1,0 +1,21 @@
+# page 115 (block [114, 115, 116]) -- aligned by hand (Claude), 2026-12-23
+# No transcribed token of the block stands on this page: the transcription
+# ends with "Regel:" on p.114 line 7; the whole page lies in gap 51.
+0 X            # page number
+1 U            # shorthand, ca. 11 outlines, one struck out, ends with "."
+2 U            # shorthand, opens with "(", comma in the middle, ends with "."
+3 U            # shorthand with ":" and "." ; second half after a wide space
+4 U            # shorthand, 5 outlines
+5 U            # shorthand, ca. 12 outlines, ends with "."
+6 F            # struck-out sign at the left margin, then (X)(A(X) & B(X)) ~ (X)A(X) & (X)B(X) in Fraktur (right half read approximately)
+7 U            # shorthand, two sentences ending in "." ; second half underlined
+8 U            # 2 outlines "." then, after a wide space, 5 more outlines with ":"
+9 U            # shorthand with two ":"
+10 U           # (X)A(X), 3 outlines, A(A), 2 outlines
+11 U           # A(A(a)), 1 outline, (x)A(A(x)), 2 small outlines
+12 F           # (X)(x)A(X(x))
+13 U           # 3 outlines, A -> A, 3 outlines, (X)(x)(X(x) -> X(x))
+14 U           # 5 small outlines, A A(a), 2 outlines, (X)A(X(a))
+15 U           # 2 outlines, (x)(X)A(X(x)), "." then ca. 6 outlines
+16 U           # shorthand, 6 outlines, underlined, ends with "."
+17 U           # shorthand, ca. 9 outlines, ends with "."

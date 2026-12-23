@@ -15,7 +15,7 @@ from collections import defaultdict
 
 import numpy as np
 
-from htr.charset import ITOS, STOI
+from htr.charset import ITOS
 
 NEG = -1e30
 LETTERS = set("abcdefghijklmnopqrstuvwxyzäöü")
@@ -80,46 +80,67 @@ class Decoder:
         lm += self.alpha * self.lm.logp(c, ctx) + self.beta
         return (lm, nt + 1, (ctx[1], c), "", False)
 
+    def _extend_piece(self, st, prev_char, piece):
+        """Extend a prefix state by one CTC symbol (a character or a multi-letter unit)."""
+        for c in piece:
+            st = self._extend(st, prev_char, c)
+            if st is None:
+                return None
+            prev_char = c
+        return st
+
     def decode(self, lp: np.ndarray, ctx=("<s>", "<s>"), nbest=20):
-        """lp: (T, V) log-probabilities. Returns list of dict(text, score, am, lm) sorted by score."""
+        """lp: (T, V) log-probabilities. Returns list of dict(text, score, am, lm) sorted by score.
+
+        Prefixes are nodes of a trie over CTC symbols (node 0 = empty), so multi-letter
+        units and single characters are handled alike."""
         T, V = lp.shape
-        beam = {"": (0.0, NEG)}
-        info = {"": (0.0, 0, tuple(ctx), "", False)}
+        parent, sym, child = [-1], [0], {}
+        info = [(0.0, 0, tuple(ctx), "", False)]
+        lastch = [None]
+        beam = {0: (0.0, NEG)}
         order = np.argsort(-lp[:, 1:], axis=1)[:, : self.max_chars] + 1
         for t in range(T):
             row = lp[t]
             cands = [int(ci) for ci in order[t] if row[ci] > self.char_floor]
             rb = float(row[0])
             new = defaultdict(lambda: [NEG, NEG])
-            for prefix, (pb, pnb) in beam.items():
+            for node, (pb, pnb) in beam.items():
                 ptot = lse(pb, pnb)
-                n = new[prefix]
+                n = new[node]
                 n[0] = lse(n[0], ptot + rb)
-                last = prefix[-1] if prefix else None
-                if last is not None:
-                    n[1] = lse(n[1], pnb + float(row[STOI[last]]))
-                st = info[prefix]
+                last = sym[node]
+                if node:
+                    n[1] = lse(n[1], pnb + float(row[last]))
+                st = info[node]
                 for ci in cands:
-                    c = ITOS[ci]
-                    p = (pb if c == last else ptot) + float(row[ci])
+                    p = (pb if ci == last else ptot) + float(row[ci])
                     if p <= NEG / 2:
                         continue
-                    np_ = prefix + c
-                    if np_ not in info:
-                        info[np_] = self._extend(st, last, c)
-                    if info[np_] is None:
+                    nn = child.get((node, ci))
+                    if nn is None:
+                        piece = ITOS[ci]
+                        nn = len(parent)
+                        child[(node, ci)] = nn
+                        parent.append(node); sym.append(ci)
+                        info.append(self._extend_piece(st, lastch[node], piece))
+                        lastch.append(piece[-1])
+                    if info[nn] is None:
                         continue
-                    n2 = new[np_]
+                    n2 = new[nn]
                     n2[1] = lse(n2[1], p)
-            scored = sorted(((lse(v[0], v[1]) + info[p][0], p) for p, v in new.items()), reverse=True)[: self.beam]
-            beam = {p: tuple(new[p]) for _, p in scored}
+            scored = sorted(((lse(v[0], v[1]) + info[k][0], k) for k, v in new.items()), reverse=True)[: self.beam]
+            beam = {k: tuple(new[k]) for _, k in scored}
         out = []
-        for p, (pb, pnb) in beam.items():
-            st = self._finish_word(info[p])
+        for node, (pb, pnb) in beam.items():
+            st = self._finish_word(info[node])
             am = lse(pb, pnb)
-            out.append(dict(text=p.strip(), am=am, lm=st[0], score=am + st[0], ctx=st[2]))
+            ps, k = [], node
+            while k > 0:
+                ps.append(ITOS[sym[k]]); k = parent[k]
+            out.append(dict(text="".join(reversed(ps)).strip(), am=am, lm=st[0], score=am + st[0], ctx=st[2]))
         out.sort(key=lambda d: -d["score"])
-        # merge duplicates after strip
+        # the same text can be reached by different symbol sequences: keep the best
         seen, res = {}, []
         for d in out:
             if d["text"] in seen:

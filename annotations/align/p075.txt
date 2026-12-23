@@ -1,0 +1,27 @@
+# page 75 (block [75]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "75."
+1 X            # pen curve around the page number
+2 3-4          # raised insertion "hintereinander" (one outline) above the gap in line 3
+3 0-2,5-9      # starts with a small heavily struck-out blot (no token)
+4! 10          # "ZB:" followed by the formula (Ex)(Ey)(A(x,y) v B(x,y)) of gap 11
+5 F            # (Ey)(A(a,y) v B(a,y)) ~ ((Ey)A(a,y) v (Ey)B(a,y))  (gap 11)
+6 F            # (Ex)(Ey)(A(x,y) v B(x,y)) ~ (Ex)((Ey)A(x,y) v (Ey)B(x,y))  (gap 11)
+7 F            # ~ ((Ex)(Ey)A(x,y) v (Ex)(Ey)B(x,y)).  (gap 11)
+8 12           # single underlined outline "Negation"; its full stop and underline fell into line 9
+9! 13          # at the left the underline of "Negation" and its full stop (13); the rest is a struck-out formula "(x)A(x) ~ (Ex)A" without token
+10 F           # right margin: negated (x)A(x) -> (Ex) not-A(x)  (gap 14)
+11 F           # A(a) -> (Ex)A(x); right: second margin formula  (gap 14)
+12 F           # label "(1b)", not-(Ex)A(x) -> not-A(a); right: third margin formula, label (2b)  (gap 14)
+13 F           # -> (x) not-A(x)  (gap 14)
+14 U           # (x)A(x) -> A(a); right: "(1a), (1b)" + two shorthand outlines  (gap 14)
+15 F           # not-A(a) -> not-(x)A(x); right: not-(Ex)A(x) ~ (x) not-A(x)  (gap 14)
+16 U           # label "(2a)", formula; right: "(2a), (2b)" + the same two shorthand outlines  (gap 14)
+17 U           # one or two shorthand outlines at the left margin, then formulas  (gap 14)
+18 F           # pen arrow at the left; (x) not-A(x) -> not-(Ex) not-not-A(x)  (gap 14)
+19 F           # label "(1b)", -> not-(Ex)A(x)  (gap 14)
+20 U           # "(" + one shorthand outline + A(a) ~ not-not-A(a)  (gap 14)
+21 F           # (Ex)A(x) ~ (Ex) not-not-A(x)  (gap 14)
+22 F           # not-(Ex)A(x) ~ not-(Ex) not-not-A(x) .)  (gap 14)
+23! 15-21      # after the colon the formula not-(x)(Ey)A(x,y) ~ (Ex) not-(Ey) A(x,y) of gap 22
+24 F           # ~ (Ex)(y) not-A(x,y).  (gap 22)
+25 23-32

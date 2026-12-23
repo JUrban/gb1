@@ -1,0 +1,30 @@
+# page 90 (block [90]) -- aligned by hand (Claude), 2026-12-23
+# complete transcription, no gaps.  The substitution table (tokens 72-87) is written to the right of
+# lines 20-23, reached by a long arrow from the end of line 18, so the token order deviates there.
+0 X            # page number "90."
+1 X            # bracket under the page number
+2 0-9          # Abhängigkeit von dem Individuenbereich. Wir kommen für endliche Individuenbereiche
+3 10-18        # zurück auf den Begriff k-zählig identisch.
+4 19-25        # Übergang von der Axiomatik zum Entscheidungsproblem.
+5! 26-28       # Beispiel: Pu(x), Gr(x), Inc(x,y), x = y -- a small struck-out sign (no token) stands before "x = y"
+6 29           # x = x
+7 30           # x = y -> (Pu(x) -> Pu(y))
+8! 31          # only "-> (Gr(x) -> Gr(y))" is written; the antecedent "x = y" of the token is not repeated
+9! 32          # only "-> (Inc(x,z) -> Inc(y,z))" is written, "x = y" not repeated
+10! 33         # only "-> (Inc(z,x) -> Inc(z,y))" is written, "x = y" not repeated
+11 35-36       # A_1, ..., A_k Axiome  (right half of the page, beside the diagram)
+12 X           # struck-out "A_1 ... A_k" (no token) and the drawing = editorial note 34 "projective diagram"
+13 X           # letters under the drawing (labels of its points)
+14 37-39       # S Satz.
+15 40-46       # Zunächst Frage der Beweisbarkeit von S,
+16 47-56       # und zwar im Sinn der Ableitung durch den Prädikatenkalkül.
+17 57-63       # Gleichbedeutend mit der Ableitbarkeit von A_1 & ... & A_k -> S,
+18 64-71       # falls die A_nu keine freien Variablen enthalten.  + arrow leading down to the table
+19! 88-101     # „Abhängigkeit“ in einem weiteren Sinn. Ausschaltung der Bedeutung der Bezeichnungen. -- all on this line in the manuscript, but the outline of "weiteren" (93) is missing from the clean line image (it touches the descender of "freien" from line 18 and was dropped by the segmentation)
+20 102-104,72-75   # left: Also Allgemeingültigkeit von; right (table row 1): statt Pu Variable A(x)
+21! 105,77-79  # left: A_1 & ... & A_k -> S; right (table row 2): "Gr  ditto-mark  B(x)" -- "statt" (76) not written, ditto mark = Variable (78)
+22! 81-83      # table row 3: "Inc  ditto-mark  C(x,y)" -- "statt" (80) not written, ditto mark = Variable (82)
+23! 85-87      # table row 4: "=  ditto-mark  D(x,y)" -- "statt" (84) not written, ditto mark = Variable (86)
+24 U           # about five shorthand outlines, all struck out; not in the transcription
+25 106-115     # Frage der Vollständigkeit unserer Regeln. Nur empirisch ausprobiert.
+26! 116-128    # Wir können in der Tat die Schlüsse der elementaren Geometrie durch den Prädikaten[kalkül -- line image cut off inside token 128; "ausführen." (129-130) is on the same manuscript line at the bottom edge of the scan but outside every segmented box

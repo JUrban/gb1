@@ -1,0 +1,24 @@
+# page 81 (block [81]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "81." plus stray specks at the top edge of the leaf
+1 X            # corner bracket around the page number
+2 U            # gap 0: short shorthand line (3 outlines) at the top left
+3 F            # gap 0: α(a,r,b) & α(b,s,c) -> (Ez) α(a,z,c)
+4 U            # gap 0: full shorthand line (about 9 outlines, the last one cancelled/overwritten)
+5 U            # gap 0: shorthand (about 5 outlines, one comma)
+6 F            # gap 0: (Ex) α(a,x,b) & (Ey) α(b,y,c) -> (Ez) α(a,z,c).
+7 U            # gap 0: shorthand remark in parentheses "( ... : . )", about 7 outlines
+8 X            # underlining below the second half of line 7, no text
+9 1-4
+10 F           # "x =" : start of a small insertion "x = y" (or x≠y) written above the cancelled formula of line 11; not in the transcription
+11 F           # CANCELLED formula, struck through: (x)(y)( Pu(x) & Pu(y) -> (Ez)( Gr(z) & ... ; not in the transcription
+12 F           # end of the cancelled formula of line 11: "Inc(x,z) ))", struck through
+13 5
+14! 6          # placement certain, but the token text deviates from the ink: manuscript has "Pu(x) & Pu(y) -> (Ez)( Inc(x,z) & Inc(y,z) ))", transcription "Pu(x) & Gr(y) -> (Ex)(...)"
+15! F          # interlinear insertion "(z)(u)" with insertion brace, pointing between "(x)(y)" and "(x≠y" of line 16; it IS transcribed, but inside formula token 7, which cannot be split
+16! 7          # the "(z)(u)" of this token is not on this line but on the insertion line 15
+17 8
+18 9
+19 X           # horizontal rule (section separator)
+20 10-20       # line opens with a large square bracket "["
+21 21-26
+22 27-35

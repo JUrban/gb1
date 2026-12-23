@@ -1,0 +1,25 @@
+# page 61 (block [61]) -- aligned by hand (Claude), 2026-12-23
+# the transcription has only the heading and one sentence; the first <<GAP>> (token 2) covers
+# lines 3-18, which contain six lines with untranscribed shorthand (5, 7, 9, 12, 15, 17) besides the formulas
+0 X            # page number "61."
+1 X            # page number again, with the bracket around it (double segmentation)
+2 0-1          # heading, two outlines: Einfachste Ableitung (dot of "Ab-" before the 2nd outline)
+3 F            # (x)(A(x) -> B(x))
+4 F            # (x)(B(x) -> C(x))
+5 U            # four shorthand outlines, then formula A(a) -> B(a)
+6 F            # B(a) -> C(a)
+7 U            # three shorthand outlines
+8 F            # A(a) -> C(a)
+9 U            # shorthand word(s), then formula (x)(A(x) -> C(x))
+10 F           # (x)(A(x) -> B(x))
+11 F           # cancelled sign, then (Ex)(A(x) & C(x))
+12 U           # six shorthand outlines
+13 F           # A(a) -> B(a) ,  A(a) & C(a) -> B(a) & C(a)
+14 F           # B(a) & C(a) -> (Ex)(B(x) & C(x))
+15 U           # cancelled "(Ex)", four shorthand outlines, colon, then formula A(a) & C(a) -> (Ex)(B(x) & C(x))
+16 F           # (Ex)(A(x) & C(x)) -> (Ex)(B(x) & C(x))
+17 U           # five or six shorthand outlines, then formula (Ex)(B(x) & C(x)) and full stop
+18 X           # small cancelled mark in the left margin
+19 3-12        # Aber nicht nur Schlussverfahren, sondern auch Beweisbarkeit der Formeln -- comma after the 4th outline, "Formeln" hook last; the full stop (token 13) is not written
+20 F           # (x)(A(x) -> B(x)) & (x)(B(x) -> C(x)) -> (x)(A(x) -> C(x))
+21 F           # (x)(A(x) -> B(x)) & (Ex)(A(x) & C(x)) -> (Ex)(B(x) & C(x)).

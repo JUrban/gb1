@@ -1,0 +1,20 @@
+# page 114 (block [114, 115, 116]) -- aligned by hand (Claude), 2026-12-23
+# All transcribed tokens of the block (0-50) stand on lines 1-7 of this page;
+# everything after "Regel:" (rest of p.114, all of p.115 and p.116) is gap 51.
+0 X            # page number
+1 0-11         # "... gebundenen Variablen haben ."
+2 12-19        # ends "freien Variablen ."
+3 20-25        # "Nur ein Unterschied : Die Formel"
+4 26           # (x)A(x) -> A(a)
+5 27-39        # "können wir nicht übertragen , weil ... nicht als Argument"
+6 40-48        # "einer Formelvariablen zulassen . Daher etwas andere Auffassung ."
+7! 49-51       # "Regel :" then 4 untranscribed shorthand outlines (same outlines as haben / wir / eine / Formel above) and formula A -> B(A) in Fraktur (gap 51)
+8 U            # shorthand with a script A and a comma, ca. 11 outlines (gap 51)
+9 F            # A -> (X)B(X) (Fraktur)   (gap 51)
+10 U           # 2 outlines, ".", 1 outline, ":", then A -> (X)B(X), 2 small outlines, A -> B(A)   (gap 51)
+11 U           # shorthand, 1 outline "." 5 outlines "."   (gap 51)
+12 U           # shorthand ":" A(A) (Fraktur) shorthand "," 3 outlines   (gap 51)
+13 F           # (X)A(X) [struck-out sign] -> (X)A(X)   (gap 51)
+14 U           # 3 outlines ":" (X)A(X) -> A(A)   (gap 51)
+15 U           # 4 outlines, (EX)A(X) -> (EX)A(X)   (gap 51)
+16 F           # A(A) -> (EX)A(X) .   (gap 51)

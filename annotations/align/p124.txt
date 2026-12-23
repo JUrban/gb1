@@ -1,0 +1,28 @@
+# page 124 (block [124]) -- aligned by hand (Claude), 2026-12-23
+# lines 18-23 are the author's footnote (sign "(+)", referenced at the end of line 13); the transcription has its text as a \footnote on the formula of GAP 10
+# ("Übergang von der zweiten Unendlichkeitsdefinition zur ersten gleichbedeutend mit der Einführung des Begriffs „<“ in der Dedekindschen Zahlentheorie."),
+# but footnotes are not in the token list, so these lines are U here
+0 X            # page number "124."
+1 F            # GAP 0: "[Ord] A(x,y) = (x) A-bar(x,x) & Trans_{x,y} A(x,y) &" ("Ord" left of the box and a struck-out row above it are not segmented)
+2 F            # GAP 0: "F(B, C; A)"
+3 U            # GAP 0: parenthesis with quotation marks: one struck-out sign, "B, C", c. 5 shorthand outlines, "A" - not transcribed (two outlines in the middle are missing from the line image)
+4 X            # long curved connecting stroke below line 2
+5 F            # GAP 0: inserted row "& (x)(y)(x=y v A(x,y) v A(y,x))" with brace; fragments of line 6 at the bottom
+6 F            # GAP 0: "~ Ord_{x,y} A(x,y) & (Ex)B(x) & (Ex)C(x) & (x)(B(x) ~ C-bar(x))"
+7 F            # GAP 0: "& (x)(y)(B(x) & C(y) -> A(x,y)) & (x)(y)(C(x) & A(x,y)"
+8 F            # GAP 0: "-> C(y))"
+9 1-6          # "Definition der Unendlichkeit des Individuenbereichs:"
+10 F           # GAP 7: "(EY)[Ord_{x,y} Y(x,y) & (x)(Ey)Y(x,y)]"
+11 8-9         # "Andere Definition" (same outline for "Definition" as in line 9)
+12 F           # GAP 10: "(EY)(Umkeind_{x,y} Y(x,y) & (x)(Ey)Y(x,y)"
+13 F           # GAP 10: "& (Ey)(x) Y-bar(x,y))" followed by the footnote sign "(+)"
+14! 11-24      # a struck-out word between "ohne" and "Anwendung" has no token
+15! 25-26      # "ausdrücken lässt", followed by a struck-out longhand "(S. 120." without token
+16! 27-28      # "Nämlich statt", then the formula "Umkeind Y(x,y)" which is not transcribed (GAP 29)
+17 U           # GAP 29: one small shorthand outline with colon, then "(x)(y)(u)(v)(Y(x,u) & Y(y,u) & Y(v,x) -> Y(v,y))"
+18 X           # footnote sign "(+)" in the left margin
+19 U           # footnote: interlinear insertion above line 20, partly struck out
+20 U           # footnote, main row: c. 11 shorthand outlines (probably "Übergang von der zweiten Unendlichkeitsdefinition zur ersten ... mit der Einführung des")
+21 U           # footnote: one outline of the row of line 20 and a struck-out word below it
+22 U           # footnote: last outline of the row of line 20 (probably "Begriffs")
+23 U           # footnote, last row: "„<“" + 3-4 shorthand outlines + period (probably "in der Dedekindschen Zahlentheorie.")

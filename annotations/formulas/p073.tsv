@@ -1,0 +1,24 @@
+line	kind	content	conf	note
+0	X	73.	H	page number, top right
+1	X		H	curved frame stroke around the page number
+2	F	$(x)(B \seq A(x)) \seq (B \seq A(a))$	H	A is a script capital, B a Latin capital
+3	F	$(x)(B \seq A(x)) \seq (B \seq (x) A(x))$	H	the x in the first A(x) is written cursorily (blot-like, could be taken for n); a stray dot before the line
+4	F	$\ddagger$ $(x) A(x) \seq A(a)$	M	mark at the start of the line: an upright stroke crossed by two short horizontal strokes (like a double dagger, a re-inked + or an unequal sign) - taken as a marginal reference mark, not as part of the formula; formula itself clear
+5	F	$(B \seq (x) A(x)) \seq (B \seq A(a))$	H	chain continued in l06
+6	F	$\seq (x)(B \seq A(x))$	H	continuation of l05, indented under its second arrow; last x written cursorily
+7	F	$(x)(B \seq A(x)) \sim \cancel{(x)} (B \seq (x) A(x))$	M	after the equivalence sign a heavily struck-out group of two or three signs, probably "(x)"
+8	F	$(x)(B \lor A(x)) \sim (B \lor (x) A(x))$	H	
+9	X		H	horizontal rule separating the two parts of the page
+10	M	~ $(Ex)$ ~	H	line begins with a long oblique stroke (counted as shorthand), then (Ex), then shorthand
+11	M	$(Ex)(B \lor A(x)) \sim (B \lor (Ex) A(x))$ $\}$ ~ !	H	after the formula a closing brace, shorthand and an exclamation mark
+12	S	~	H	
+13	F	$(Ex)(B \seq A(x)) \sim (B \seq (Ex) A(x))$	H	
+14	M	~ . ~ $x$ $\cancel{\text{?}}$ ~ !	M	shorthand with a full stop inside; then a sign like the numeral 6 (taken as shorthand), a small cross of the same shape as the variable x (could also be a cross mark), and directly after it a heavily over-inked small sign (cancelled or corrected, illegible); shorthand; exclamation mark
+15	F	$(x)(Ey)(z)(\frA(x) \& \frB(y,z) \& \frC)$	H	German capitals A, B, C in the handwritten forms used elsewhere in the manuscript; a dotted underline under "(z)" and a stray dot above its closing bracket
+16	F	$(z)(\frA(a) \& \frB(b,z) \& \frC)$	H	first argument of German B is a looped b
+17	F	$\sim (\frA(a) \& \cancel{\frB} (z) \frB(b,z) \& \frC)$	M	after the first conjunction sign a single heavily struck-out letter, apparently a German capital (B, possibly C) begun before the quantifier (z)
+18	F	$\cancel{\text{?}} (Ey)(z)(\frA(a) \& \frB(y,z) \& \frC)$	M	line begins with a struck-out blot of two or three signs (perhaps "(x)"), illegible; a dot inside or after the last German C; marks at the left page edge are not text
+19	F	$\sim (Ey)(\frA(a) \& (z) \frB(y,z) \& \frC)$	H	
+20	F	$\sim (\frA(a) \& (Ey)(z) \frB(y,z) \& \frC)$	H	this segment lies inside the box of l21
+21	F	$(x)(Ey)(z)(\frA(x) \& \frB(y,z) \& \frC) \sim (x)(\frA(x) \& (Ey)(z) \frB(y,z) \& \frC)$	H	long line written small and rising to the right, starting at the left margin; its box also covers l20 above and l22 below, which are entered on their own rows
+22	F	$\sim (x) \frA(x) \& (Ey)(z) \frB(y,z) \& \frC$ .	H	no outer bracket; full stop at the end; last line of the page

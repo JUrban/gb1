@@ -16,3 +16,4 @@ Schiff/
 edition/facsimile/
 models_*.log
 /d*.png
+annotations/snap_*/

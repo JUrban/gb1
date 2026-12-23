@@ -1,0 +1,26 @@
+# page 56 (block [56]) -- aligned by hand (Claude), 2026-12-23
+0! 0-4         # "Es ist zu beweisen:"; the page number "56." (with a stroke) is in the same line image, left
+1 F            # gap 5: Zw(a,b,c) & Zw(b,a,d) -> Zw(c,a,d)
+2 F            # gap 5: Zw(a,b,c) -> Zw(c,b,a)
+3 F            # gap 5: Zw(b,a,d) -> Zw(d,a,b)
+4! 6,8-9       # upper part of a two-level shorthand cluster ("Können ... also ableiten" incl. an insertion written above a struck-out word); which outline is which word is unsure
+5! 7,10-11     # starts with the lower part of the cluster: "wir" (c-hook) + one struck-out outline without token; then formula 10 (written with "c ≠ d") and the comma
+6 12-14        # "so bekommen wir"
+7 15           # formula; manuscript has "c ≠ d"
+8 16-17        # "Hierzu folgendes:" (the colon is not a token)
+9 F            # gap 18: struck-out formula start "d= . Zw(c,b,a) ->"
+10 F           # gap 18
+11 X           # only the negation overbar of the formula in line 12
+12 F           # gap 18
+13 F           # gap 18
+14 X           # only the horizontal inference stroke of the proof figure (between lines 13 and 15)
+15 F           # gap 18
+16 F           # gap 18
+17 F           # gap 18
+18 F           # gap 18
+19 19-34       # "Nunmehr erhalten wir (durch Vertauschung von c und d in (9)):"
+20 F           # gap 35
+21 F           # gap 35, continuation "& a≠d & b≠d & c≠d"
+22 F           # gap 35: "Zw(a,b,c) -> Zw(b,a,c)" with overbar, partly struck/overwritten
+23 F           # gap 35: struck-out formula "a≠b & ... & Zw(b,a,d) -> Zw.."
+24 36-37       # "(durch Kettenschluss": opening bracket not a token; word runs into the page edge

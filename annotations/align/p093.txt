@@ -1,0 +1,26 @@
+# page 93 (block [93]) -- aligned by hand (Claude), 2026-12-23
+# The transcription is only "Beispiel :" + <<GAP>> (token 2); the whole page after the first two signs is untranscribed.
+0 X            # page number "93."
+1 X            # flourish around the page number
+2! 0-1         # "Beispiel :" (same outline + colon as p. 67 line 18); then a struck-out formula start "(x)(y) A..." without token
+3 F            # (x)(y)(A(x,y) & B(x) -> A(x,y)), with two struck-out signs inside   (gap 2)
+4 F            # A(1,2) & B(1) -> A(1,2)   (gap 2)
+5 U            # A_12 & B_1 -> A_12 + 2 shorthand outlines + "."   (gap 2)
+6 U            # A(a,b) & B(a) -> A(a,b) + 1 shorthand outline + "."   (gap 2)
+7 U            # single outline at the left margin (same shape as "Dagegen" on p. 67 line 15); opens the next example   (gap 2)
+8 F            # (Ex)A(x) -> (x)A(x)   (gap 2)
+9 F            # (x)A-bar(x) v (y)A(y)   (gap 2)
+10 F           # (x)(y)(A-bar(x) v A(y))   (gap 2)
+11 U           # A-bar_1 v A_2 + 4 shorthand outlines + "."   (gap 2)
+12 U           # Phi(1) + outline + "," + Phi(2) (a struck-out sign above it) + outline + "."   (gap 2)
+13 F           # (Ex)(Ey)A(x,y), Fraktur A   (gap 2)
+14 U           # shorthand only, c. 7 outlines, ends with ":"   (gap 2)
+15 U           # lower part (descender) of the last outline of line 14, segmented separately   (gap 2)
+16 U           # struck-out sign, A(1,1), then 4 shorthand outlines + "."   (gap 2)
+17 U           # 4 outlines, (x)A(x,x), 2 outlines, ",", 2 outlines   (gap 2)
+18 U           # (Ex)A(x,x), 3 outlines, (Ex)(Ey)A(x,y) "."   (gap 2)
+19 U           # second "Beispiel :" (same outline as line 2), then (Ex)(Ey)(A-bar(x) v A(y)) with a struck-out sign   (gap 2)
+20 U           # 3-4 shorthand outlines, then (Ex)A-bar(x) v (Ey)A(y) ","   (gap 2)
+21 U           # one small shorthand sign, then negated (x)A(x) v (Ex)A(x)   (gap 2)
+22 U           # single shorthand outline left of lines 21/23   (gap 2)
+23 F           # (x)A(x) -> (Ex)A(x)   (gap 2)

@@ -1,0 +1,24 @@
+# page 38 (block [38]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number
+1 0-3          # a ":" stands between "Elemente" and the formula
+2 F            # "a_0 -> a_k :   a_{k+1} -> a_k" (inside gap 4)
+3 U            # one shorthand outline, then "k = 1, 2, 3, ....." (inside gap 4)
+4 X            # drawing: arrow diagram over the points 0 1 2 3 4
+5 X            # same drawing (second box, digits 1-4 of the diagram)
+6! 5-9         # right of the words: formula "a_0 -> a_k } k,n = 1,2,3..." (gap 10), not in tokens
+7 F            # "1)  a_{k+n} -> a_k" (gap 10)
+8! 11-23       # line starts with "*" and a struck-out outline that have no token; only one small outline visible between "Sätze" and "Sätze" for tokens 15-16
+9 24           # single outline in the left margin, read before line 10
+10 25-28
+11! 29-41      # last outline is only "Axiom" of token 41; its second half "system" opens line 12
+12! 42-52      # starts with the outline "system" (2nd half of token 41), then "zu gewinnen."
+13 53-56
+14 57-66       # a small struck-out letter before "die Sätze"
+15 67-76       # small struck-out blot before "schon"
+16 77-91
+17 92-96
+18 X           # long horizontal brace under line 17
+19 F           # "a_0 -> a_1" (gap 97)
+20 F           # "a_{k+1} -> a_k" (gap 97)
+21 F           # "a_0 a_1 -> a_2" (gap 97)
+22 U           # formula "a_0 ... a_{k-1} -> a_k", one shorthand outline, "k = 1, 2, ...." (gap 97)

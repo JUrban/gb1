@@ -1,0 +1,20 @@
+# page 122 (block [122]) -- aligned by hand (Claude), 2026-12-23
+# lines 2-6 = the formula of the initial <<GAP>> (token 0); the crossed-out formula block
+# at the bottom (lines 11-15) has no counterpart in the transcription at all
+0 X            # page number "122."
+1 X            # page number again with the stroke under it (double segmentation)
+2 F            # (EY)[(x) not-Y(x,x) & (cancelled word) "Trans." x,y Y(x,y)  -- "Trans." is longhand inside the formula
+3 F            # & (x)(y)(x = y v Y(x,y) v Y(y,x))
+4 F            # & (U)(V)[(x)(U(x) ~ not-V(x)) & (Ex)U(x) & (Ex)V(x)
+5 F            # & (x)(y)(U(x) & V(y) -> Y(x,y)) & (x)(y)(V(x) & Y(x,y) -> V(y))
+6 F            # -> (Ex)(y)(Y(x,y) ~ V(y)) & (Ey)(x)(Y(x,y) ~ U(x))]
+7 1-13         # Wird noch hinzu genommen (x)(Ey)Y(x,y), so haben wir unendlich - abzählbar-
+8! 14-17       # four ditto marks under the first four outlines of line 7 (= Wird noch hinzu genommen), then a struck-out "(x)(Ey)Y(x,y)" without token
+9 18-19        # (Ex)(y) not-Y(x,y) & (Ex)(y) not-Y(y,x) ,
+10 20-24       # so haben wir Endlichkeit.
+11 F           # crossed out (whole block 11-15 is cancelled by a large X): (EY){ F x,y Y(x,y) & F x,y Y(y,x) & (struck-out term)
+12 F           # crossed out: & (U)(V)[
+13 F           # crossed out: (Ex)U(x) & (Ex)V(x) & (x)(U(x) ~ not-V(x))
+14 F           # crossed out and struck through: ...(U(x) & V(y)) v (V(x) & ... -- part of a first version of line 15
+15 F           # crossed out: -> (Ex)(Ey){Y(x,y) & [(U(x) & V(y)) v (V(x) & U(y))]}])
+16 X           # faint mark at the right margin (show-through), no writing

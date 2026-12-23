@@ -1,0 +1,24 @@
+# page 98 (block [98, 99]) -- aligned by hand (Claude), 2026-12-23
+# All word tokens of the block (0-1, 3-16) are on this page; everything else is inside the two gaps.
+0 X            # page number "98."
+1 0-1          # flourish of the page number + "Beispiel:"
+2 F            # gap 2: "((x)(M(x)->P(x)) & (Ex)(S(x)&M(x))) -> (Ex)(S(x)&P(x))", one struck-out bit
+3 U            # gap 2: one shorthand word + ":" , then a formula "(Ex)(M(x)&P-bar(x)) v (x)(S-bar(x) v M-bar(x)) v (Ex)(...)"
+4 F            # gap 2: "(x)(Ey){ S-bar(x) v M-bar(x) v (M(y)&P-bar(y)) v (S(y)&P(y)) }"
+5 F            # gap 2
+6 F            # gap 2
+7 U            # gap 2: two shorthand outlines + "." + a dash (same outlines as "identische Formel" on p. 85)
+8 3-12         # "auf den" is one outline
+9! 13-16       # after ":" the formula "(x)(y)(z)(Eu)(Ev) A(x,y,z,u,v)" follows, not in the transcription (gap 17)
+10 U           # gap 17; with a word inserted above the line
+11 U           # gap 17: a curly brace fused with one shorthand word of line 10 (segmentation fragment)
+12 U           # gap 17: insertion written under the brace
+13 U           # gap 17: one outline with an insertion tick
+14 U           # gap 17: marginal note right, shorthand + "A(x,y,z,u,v)"
+15 U           # gap 17: one small outline in the left margin
+16 U           # gap 17; contains '"1"'; right end = second line of the marginal note of line 14
+17 U           # gap 17; first word struck out; contains "x,y,z"
+18 U           # gap 17; contains "u,v"; last two words underlined
+19 U           # gap 17; one word struck out, several underlined
+20 U           # gap 17
+21 U           # gap 17; shorthand with number triples "1,1,4", "1,3,1", "1,2,3", "1,3,1"

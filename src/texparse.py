@@ -210,14 +210,14 @@ def _tok_mixed(txt: str, flags: dict) -> list[dict]:
 def _tok_plain(txt: str, flags: dict) -> list[dict]:
     toks = []
     # gap markers
-    pieces = re.split(r"(\bTBC\b|(?<![A-Za-z])['-]formulas?\b|\x01|\x02)", txt)
+    pieces = re.split(r"(\bTBC\b|(?<![A-Za-z])['.-]formulas?\b|\x01|\x02)", txt)
     emph = False
     for pc in pieces:
         if pc is None or pc == "":
             continue
         if pc == "TBC":
             toks.append(dict(k="gap", t="TBC"))
-        elif re.fullmatch(r"['-]formulas?", pc):
+        elif re.fullmatch(r"['.-]formulas?", pc):
             toks.append(dict(k="gap", t="formulas"))
         elif pc == "\x01":
             emph = True

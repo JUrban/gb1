@@ -1,0 +1,20 @@
+# page 7 (block [7]) -- aligned by hand (Claude), 2026-12-23
+0 0-4          # formula, 3 shorthand words, "A"; the page number "7." (no token) is inside the box at the right
+1! 5-7         # begins with a struck-out formula "A v B v C" (no token), then "Ebenso auch A v A."
+2 8
+3 9            # formula token 9 runs on into line 4
+4 F            # continuation of formula token 9: "&(D v B)&(D v C)"
+5 10-15
+6 16-22        # "hat denselben Wahrheitswert wie" written as four ditto marks
+7 23-26
+8 27-39        # vertical stroke after "Negation ."; first outline "Die" is blotted/overwritten
+9! 40-48       # "Normalform:" at the left; at the right a struck-out formula "B & B-quer" (no token) above "A & A-quer"
+10 49-54
+11! 55-63      # struck-out "B &" (no token) at the far right
+12 64-72
+13 73
+14 74
+15 75-78
+16 79,81       # the second "falsch" (under "A-quer & A") lies in this box, clipped at the bottom
+17 80          # first "falsch" (under "B & B-quer")
+18 82-90       # "A,B" written above "beide"

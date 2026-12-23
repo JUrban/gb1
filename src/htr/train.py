@@ -15,7 +15,7 @@ import torch.nn.functional as F
 from torch.utils.data import DataLoader
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from htr.charset import VOCAB, decode, normalize  # noqa: E402
+from htr.charset import decode, load_units, normalize, set_units, units, vocab_size  # noqa: E402
 from htr.data import BucketSampler, LineSet, bernays_items, collate, DEV_PAGES, TEST_PAGES  # noqa: E402
 from htr.metrics import cer, wer  # noqa: E402
 from htr.model import CRNN  # noqa: E402
@@ -77,6 +77,8 @@ def main():
     ap.add_argument("--hstride", type=int, default=2)
     ap.add_argument("--aug", type=float, default=1.0)
     ap.add_argument("--init", default=None)
+    ap.add_argument("--hand-dir", default="align", help="folder below annotations/ with the hand alignments (a snapshot for controlled comparisons)")
+    ap.add_argument("--units", default=None, help="json with BPE merges (src/htr/make_units.py); default: characters")
     ap.add_argument("--extra", action="append", default=[], help="jsonl[:sampling weight per item]")
     ap.add_argument("--no-bernays", action="store_true")
     ap.add_argument("--heldout", default=None, help="comma list of pages to hold out in addition to dev/test (k-fold)")
@@ -94,6 +96,9 @@ def main():
     ap.add_argument("--auto-min-score", type=float, default=None)
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
+    if args.units:                      # before any dataset / worker process is created
+        set_units(load_units(args.units))
+        print("units:", vocab_size() - 1, "symbols")
     torch.manual_seed(args.seed); random.seed(args.seed); np.random.seed(args.seed)
     dev = "cuda"
     if args.mem_frac > 0:
@@ -105,7 +110,7 @@ def main():
         held |= {int(x) for x in args.heldout.split(",")}
     train_items, weights = [], []
     if not args.no_bernays:
-        b = [it for it in bernays_items(auto_dir=args.auto_dir, auto_min_score=args.auto_min_score) if it["page"] not in held]
+        b = [it for it in bernays_items(auto_dir=args.auto_dir, auto_min_score=args.auto_min_score, hand_dir=args.hand_dir) if it["page"] not in held]
         print("bernays lines: hand %d, auto %d" % (sum(not it["auto"] for it in b), sum(it["auto"] for it in b)))
         train_items += b; weights += [1.0] * len(b)
     for spec in args.extra:
@@ -115,10 +120,19 @@ def main():
     dev_items = bernays_items(pages=eval_pages, include_approx=False, include_formula_only=False)
     print(f"train items {len(train_items)}  dev items {len(dev_items)} (pages {eval_pages})", flush=True)
 
-    model = CRNN(VOCAB, args.width, args.rnn, args.layers, args.drop, args.hstride).to(dev)
+    model = CRNN(vocab_size(), args.width, args.rnn, args.layers, args.drop, args.hstride).to(dev)
     if args.init:
         sd = torch.load(args.init, map_location="cpu")["model"]
-        print("init:", model.load_state_dict(sd, strict=False))
+        own = model.state_dict()
+        drop = [k for k, v in sd.items() if k in own and own[k].shape != v.shape]
+        if drop:                                   # e.g. the output layer when the target scheme differs
+            for k in drop:
+                if k.startswith("head.") and own[k].shape[0] > sd[k].shape[0]:
+                    own[k][: sd[k].shape[0]] = sd[k]   # keep the rows of the shared (character) symbols
+                    sd[k] = own[k]
+                else:
+                    del sd[k]
+        print("init:", model.load_state_dict(sd, strict=False), "resized:", drop)
     print("params %.1fM" % (sum(p.numel() for p in model.parameters()) / 1e6))
 
     import cv2
@@ -184,13 +198,13 @@ def main():
             rec.update(dev_cer=c, dev_wer=w)
             if c < best:
                 best = c
-                torch.save(dict(model=model.state_dict(), args=vars(args), dev_cer=c, dev_wer=w), os.path.join(args.out, "best.pt"))
+                torch.save(dict(model=model.state_dict(), args=vars(args), units=units(), dev_cer=c, dev_wer=w), os.path.join(args.out, "best.pt"))
                 with open(os.path.join(args.out, "dev_best.txt"), "w") as f:
                     for h, r in pairs:
                         f.write(f"REF {r}\nHYP {h}\n\n")
         print(json.dumps(rec), flush=True)
         log.write(json.dumps(rec) + "\n"); log.flush()
-    torch.save(dict(model=model.state_dict(), args=vars(args)), os.path.join(args.out, "last.pt"))
+    torch.save(dict(model=model.state_dict(), args=vars(args), units=units()), os.path.join(args.out, "last.pt"))
     print("best dev CER %.4f" % best)
 
 

@@ -1,0 +1,28 @@
+# page 94 (block [94]) -- aligned by hand (Claude), 2026-12-23
+# Only the middle paragraph "Allgemeine Bemerkung ... Erfüllbarkeit." (tokens 1-30) is transcribed.
+# Lines 2-5 belong to gap 0, lines 10-24 to gap 31.
+0 X            # page number "94."
+1 X            # bracket stroke around the page number (image repeats "94.")
+2 F            # (x)(y)(Eu)(Ev)(Ew) A(x,y,u,v,w)  -- gap 0
+3 U            # shorthand row with "k-zähl", commas and one struck-out outline -- gap 0
+4 U            # shorthand row, ends with "." (a "y" written above one outline) -- gap 0
+5 U            # one outline of the row of line 4 (dips below the row), segmented separately
+6 1-9          # "Allgemeine Bemerkung : Wenn eine Formel identisch wahr ist"
+7 U            # one outline (tall downstroke + wave) at the end of the row of line 6, after "wahr ist"; no token for it (looks like "für" fused with "einen") -- transcription seems to lack a word between tokens 9 and 10
+8 10-24        # "mehr als k-zähligen Individuen|bereich, so auch für einen k-zähligen." (top right corner: foot of the outline of line 7)
+9 25-30        # left "1, 2, ..., k"; right "Entsprechender Satz für Erfüllbarkeit."
+10 F           # A(1,2,1,1,1) v A(1,2,2,2,2) (one digit overwritten) -- gap 31
+11 F           # v A(1,2,1,2,2) v A(1,2,2,1,2) v A(1,2,2,2,1)
+12 F           # v A(1,2,1,1,2) v A(1,2,1,2,1) v A(1,2,2,1,1)
+13 F           # A(a,b,a,b,a) -> (Eu)(Ev)(Ew) A(a,b,u,v,w)
+14 U           # shorthand row (8-9 outlines, a period after the third, one outline heavily struck out)
+15 F           # (Eu)(Ev)(Ew) A(a,b,u,v,w)
+16 U           # shorthand with longhand "a, b", ends with "."
+17 U           # shorthand row, 5 outlines
+18 U           # continuation of the row of line 17 at the right: ":" + one outline + "."
+19 U           # underlined shorthand heading with colon (probably "Beispiel:"), left margin
+20 F           # (x)(y) A(x,y) -> (x) A(x,x); top left corner: the colon of the heading of line 19
+21 U           # letter A, struck-out sign, shorthand, "x = z."
+22 U           # one outline + ":" continuing the row of line 21
+23 F           # (z)(Ex)(Ey)( A(x,y)-bar v A(z,z) )
+24 U           # left formula "A(1,1)-bar v A(1,1)", right shorthand (5-6 outlines) ending with "."

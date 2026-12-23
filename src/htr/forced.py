@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import numpy as np
 
-from htr.charset import encode, normalize
+from htr.charset import encode, encode_tokens
 
 NEG = -1e30
 
@@ -46,12 +46,18 @@ def word_spans(lp: np.ndarray, text: str):
     """Align normalised `text` to frames. Returns list of dict(tok, f0, f1, logp) for each
     space-separated token (punctuation stays attached to its word as in the text),
     plus total score. f0/f1 are frame indices (inclusive/exclusive)."""
-    text = normalize(text)
-    ids = encode(text)
+    toks = encode_tokens(text)
+    sp_id = encode(" ")[0]
+    ids, bounds = [], []
+    for k, (tok, e) in enumerate(toks):
+        if k:
+            ids.append(sp_id)
+        bounds.append((len(ids), len(ids) + len(e)))
+        ids += e
     score, fr = viterbi(lp, ids)
     if score <= NEG / 2:
         return None, score
-    # character -> frames
+    # symbol -> frames
     T = lp.shape[0]
     first = np.full(len(ids), -1); last = np.full(len(ids), -1)
     for t, k in enumerate(fr):
@@ -59,15 +65,13 @@ def word_spans(lp: np.ndarray, text: str):
             if first[k] < 0:
                 first[k] = t
             last[k] = t
-    spans, pos = [], 0
-    for tok in text.split(" "):
-        a, b = pos, pos + len(tok)
+    spans = []
+    for (tok, _), (a, b) in zip(toks, bounds):
         f0, f1 = int(first[a]), int(last[b - 1]) + 1
-        # per-token log-prob of the best path through its frames (chars + blanks inside)
+        # per-token log-prob of the best path through its frames (symbols + blanks inside)
         lpv = 0.0
         for t in range(f0, f1):
             k = fr[t]
             lpv += float(lp[t, ids[k]] if k >= 0 else lp[t, 0])
         spans.append(dict(tok=tok, f0=f0, f1=f1, logp=lpv, c0=a, c1=b))
-        pos = b + 1
     return spans, score

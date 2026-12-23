@@ -1,0 +1,23 @@
+# page 80 (block [80]) -- aligned by hand (Claude), 2026-12-23
+# The transcription covers only the heading and the first formula line; everything from line 4 on is in the final gap (token 10).
+0 X            # edge of the leaf / photo border, no writing
+1 X            # page number "80."
+2 0-5          # "Anwendung auf Theorien. Beispiele." (Theorien underlined)
+3 6-9          # "Beziehung a+b=c . α(a,b,c)"
+4 U            # gap 10: „a<c" + shorthand (2 outlines, one of them segmented as line 5) + (Ex)α(a,x,c)
+5 U            # gap 10: one shorthand outline inside line 4 (between „a<c" and the next outline)
+6 F            # gap 10: α(a,b,c) & α(c,d,r) & α(b,d,s), with corrections
+7 U            # gap 10: large brace, "→ α(a,s,r)", then 2-3 shorthand outlines at the right (name of the law)
+8 U            # gap 10: α(a,b,c) → α(b,a,c), then 2 shorthand outlines at the right
+9 F            # gap 10: (x)(y)(Ez)α(x,y,z)
+10 F           # gap 10: a<b & b<c → a<c.
+11 F           # gap 10
+12 F           # gap 10
+13 F           # gap 10
+14 F           # gap 10
+15 F           # gap 10
+16 F           # gap 10
+17 U           # gap 10: shorthand with longhand "d" and "(Ez)"
+18 U           # gap 10: (Ez)α(r,s,z), 2 short shorthand words, (x)(y)(Ez)α(x,y,z), 1 shorthand word, full stop
+19 U           # gap 10: 4 shorthand outlines and a colon
+20 F           # gap 10: (Ez)(α(a,r,b) & α(b,s,c) → α(a,z,c))

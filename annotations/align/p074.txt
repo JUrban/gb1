@@ -1,0 +1,38 @@
+# page 74 (block [74]) -- aligned by hand (Claude), 2026-12-23
+# tokens 0-22 = the first two lines; token 23 = GAP ("TBC") = everything from line 5 to the end of the page:
+# proof figures (formulas) with marginal shorthand remarks, and four shorthand lines (5, 31-34)
+0 X            # corner mark above the page number
+1 X            # page number "74."
+2 X            # flourish under the page number
+3 0-14         # "auf die" and "bei der" each one outline; last outline = "Disjunktion"
+4 15-22
+5 U            # gap: full shorthand line with "," ":" "=" and final "." (8-9 outlines, among them the outlines for Konjunktion and Disjunktion)
+6 F            # gap: (x)(A(x) & B(x)) ~ (x)A(x) & (x)B(x)
+7 F            # gap: struck-out "(x)" then A(a) & B(a) -> A(a)
+8 U            # gap: marginal shorthand remark right of the brace (3-4 outlines, ".")
+9 F            # gap: (x)(A(x) & B(x)) -> (x)A(x); part of the large brace at the right
+10 U           # gap: one shorthand outline at the left, then formula (x)(A(x) & B(x)) -> (x)B(x), underlined (inference line)
+11 U           # gap: formula (x)(A(x) & B(x)) -> (x)A(x) & (x)B(x); at the right a remark in brackets "(.. S.S" (1 shorthand outline + abbreviations), continued on line 12
+12 U           # gap: end of the marginal remark: "| expl. S.)" (longhand abbreviation "expl.")
+13 U           # gap: formula A(a) -> (B(a) -> (A(a) & B(a))) with an overwritten "&"; at the right one shorthand outline with ":" (head of the right-hand column)
+14 F           # gap: right-hand column: (x)A(x) -> A(a)
+15 F           # gap: (x)A(x) -> A(a), underlined (inference line)
+16 F           # gap: (x)A(x) -> (B(a) -> A(a) & B(a)); right-hand column: (x)B(x) -> B(a)
+17 F           # gap: B(a) -> ((x)A(x) -> A(a) & B(a)); right-hand column: (x)A(x) & (x)B(x)
+18 F           # gap: right-hand column: -> A(a) & B(a)
+19 F           # gap: (x)B(x) -> B(a)
+20 F           # gap: right-hand column: (x)(A(x) & B(x))
+21 X           # inference line drawn above line 22 and tip of a bracket; no characters
+22 F           # gap: (x)B(x) -> ((x)A(x) -> A(a) & B(a))
+23 U           # gap: -> (x)A(x) -> (x)(A(x) & B(x)); at the right 2 shorthand outlines with "." (marginal remark)
+24 F           # gap: (x)A(x) & (x)B(x) -> (x)(A(x) & B(x)); rule at the right (underline of the remark of line 23)
+25 F           # gap: struck-out "(x)A(x)", then A(a) v B(a) -> (Ex)A(x) v (Ex)B(x)
+26 F           # gap: (Ex)(A(x) v B(x)) -> (Ex)A(x) v (Ex)B(x)
+27 F           # gap: A(a) -> A(a) v B(a)
+28 F           # gap: (Ex)A(x) -> (Ex)(A(x) v B(x)); part of a brace at the right
+29 F           # gap: (Ex)B(x) -> (Ex)(A(x) v B(x))
+30 F           # gap: (Ex)A(x) v (Ex)B(x) -> (Ex)(A(x) v B(x))
+31 U           # gap: shorthand line with two struck-out outlines and ":" "."; at the right the start of a bracketed remark ending in "!" (rest in line 32)
+32 U           # gap: rest of the bracketed remark "( ... !" at the right of line 31 (one outline + the bracket)
+33 U           # gap: one shorthand outline written below the start of line 31 (insertion)
+34 U           # gap: shorthand sentence with the signs "(x)", "v", "(Ex)", "&" in it (one sign blotted out), final "."

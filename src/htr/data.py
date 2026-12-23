@@ -22,7 +22,7 @@ TEST_PAGES = [25, 45, 64, 85, 91, 113]
 DEV_PAGES = [30, 53, 89, 118]
 
 
-def bernays_items(pages=None, include_approx=True, include_formula_only=True, auto_dir=None, auto_min_score=None):
+def bernays_items(pages=None, include_approx=True, include_formula_only=True, auto_dir=None, auto_min_score=None, hand_dir="align"):
     """Aligned lines of the Bernays manuscript as dicts(img, text, page, line, approx, auto).
 
     Hand alignments (annotations/align) are always preferred.  With auto_dir
@@ -30,8 +30,8 @@ def bernays_items(pages=None, include_approx=True, include_formula_only=True, au
     automatic alignment; auto_min_score drops automatic lines whose score per
     character is below the threshold."""
     items = []
-    hand_pages = {int(f[1:4]) for f in os.listdir(os.path.join(ROOT, "annotations/align")) if f.startswith("p") and f.endswith(".txt")}
-    sources = [("align", p) for p in sorted(hand_pages)]
+    hand_pages = {int(f[1:4]) for f in os.listdir(os.path.join(ROOT, "annotations", hand_dir)) if f.startswith("p") and f.endswith(".txt")}
+    sources = [(hand_dir, p) for p in sorted(hand_pages)]
     if auto_dir:
         adir = os.path.join(ROOT, "annotations", auto_dir)
         if os.path.isdir(adir):
@@ -43,7 +43,7 @@ def bernays_items(pages=None, include_approx=True, include_formula_only=True, au
             continue
         al = load_align(page, sub)
         b = block_of(page)
-        auto = sub != "align"
+        auto = sub != hand_dir
         for lid, a in al.items():
             img = os.path.join(ROOT, f"data/lines/p{page:03d}/l{lid:02d}.png")
             if not os.path.exists(img):

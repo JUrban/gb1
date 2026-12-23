@@ -1,0 +1,24 @@
+# page 102 (block [102]) -- aligned by hand (Claude), 2026-12-23
+# token 0 is <<GAP>>: lines 0-13 (upper two thirds of the page) are not transcribed
+0 F            # A(x) , B(x,y)
+1 X            # page number "102."
+2 U            # formula A(A, B, =) followed by 3 shorthand outlines ("erfuellbar" outline, ".", 2 more)
+3 U            # 1 shorthand outline ("erfuellbar" outline) + formula A(A, B, J)
+4 F            # & (x)J(x,x) & (x)(y)(z)(J(x,y) & ... )
+5 F            # & (x)(y)(A(x) & J(x,y) -> A(y))   (one sign struck out)
+6 F            # & (x)(y)(z)(B(x,y) & J(y,z) -> B(x,z))
+7 F            # & (x)(y)(z)(B(x,z) & J(x,y) -> B(y,z))
+8 U            # shorthand, ca. 12 outlines, with small additions above and below the line
+9 U            # shorthand, ca. 7 outlines, "a, b" written above
+10 U           # shorthand with J(a,b) in the middle
+11 U           # shorthand (ca. 8 outlines, ":" after the first) + formula (x)J(x,x)
+12 F           # & (x)(y)(P(x) & J(x,y)   (continuation of the formula of line 11)
+13 U           # left: 4 shorthand outlines with "?"; right: end of the formula "-> P(y))"
+14 1-9         # Noch einmal erinnern an die Beziehung zur Axiomatik -- manuscript ends with ":" (or ";") where token 9 is "."
+15 U           # NOT in the transcription and no gap marker there (between tokens 9 and 10): ca. 8 outlines, starts with the "Axiom" outline, one struck-out letter
+16 U           # NOT in the transcription (continues line 15): 2-3 outlines, ":", long outline, "=", "erfuellbar" outline, "."
+17 10-15       # Ein Axiomensystem heisst "kategorisch" (quotation marks visible)
+18 16-21       # , wenn von zwei Formeln F, F-bar
+19! 22-35      # line starts with a struck-out formula (two Fraktur letters) without token; then ", die nur die Begriffe der Theorie enthalten , beim vorwahl - lassen"
+20! 36-44      # three struck-out outlines without tokens (line start, after "Grundpraedikate", after "eine"). The box/colour crop also contains the tail of the LAST row ("&F oder A&F-bar ist nicht erfuellbar ." = tokens 51-57); that ink is cut off in the clean line image
+21! 45-51      # erfuellbar ist . Das heisst entweder A[&F]: the line image ends after the first letter of formula 51; the rest of this row (52-57: "oder A&F-bar ist nicht erfuellbar .") lies inside the box of line 20 and is in no clean line image -> 52-57 left unassigned

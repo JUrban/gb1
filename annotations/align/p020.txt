@@ -1,0 +1,21 @@
+# page 20 (block [20]) -- aligned by hand (Claude), 2026-12-23
+# tokens 0 and 32 are <<GAP>>: lines 0-6 (before) and 13-18 (after) are not transcribed
+0 F            # page number "20." + formula {(C->(D->E))->(F->(B->F))}->(A->(B->F)). (inside leading gap)
+1 U            # shorthand (2-3 outlines, ":") + formula A->(B->F)
+2 U            # shorthand only, 5 outlines
+3 U            # formula L->(L->F) + 4 shorthand outlines + ":"
+4 U            # 3 short outlines (incl. "Formel" hook) + Fraktur letter + "."
+5 U            # shorthand mixed with Fraktur letters and formula A->(B->A)
+6 U            # shorthand + Fraktur letters; one letter struck out, correction written above
+7 1-6          # Ausdehnung auf endlich viele Formeln .
+8 7-14         # Ueberlegung , dass endlich viele Formeln ausreichen .
+9 15
+10 16
+11 17-26       # "Aequivalenzen" underlined; manuscript has ":" where token 22 is "."; line ends with "&, v"
+12 27-31       # second "Rechengesetze fuer ..." written under the first, right half of the page
+13 F           # (A->B)~(notA v B); rest of line struck out (shorthand + formula)
+14 F           # (A~B)->(notA~notB); right part struck out (formula)
+15 F           # (A~B)->((A&C)~(B&C)) | right column (A v notA) v B
+16 F           # ->((C&A)~(C&B)) | right column A->(B->A&B); box also covers parts of lines 15,17,18
+17 U           # 2 shorthand outlines with symbols: "... / v , ... / ->" (prob. "ebenso fuer v, ... fuer ->"); inside trailing gap
+18 F           # ((A->B)&(B->A))->(A~B)

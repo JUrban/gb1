@@ -1,0 +1,20 @@
+# page 3 (block [3, 4, 5]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "3."
+1 0-10
+2! 11-15       # the outline "Mathematik" of line 3 touches "beherrscht" and was segmented into this line image (cut off at the bottom edge)
+3! 16-22       # the outline "Mathematik" (first half of token 18) is missing in the clean line image (see line 2); only "Generation" is there
+4 23-28
+5 29-38
+6 39-50
+7 51-65        # small final mark after "Distanz" taken as "haben" (line 8 has exactly 5 outlines for 66-70)
+8 66-71
+9! 72-84       # a struck-out outline between "Grund" and "bestand" has no token
+10! 85-92      # a small struck-out outline between "Logik" and "tatsächlich" has no token
+11 93-104
+12 105-116     # the outline of "und" inside the quotes is overwritten (corrected), not cancelled
+13 117-131
+14 132-135
+15 136-145     # first outline (Allerdings) is blotted; last outline taken as "für die" fused ("die" not separately visible, line 16 starts with "weitere")
+16 146-157
+17 158-169
+18! 170-184    # large insertion sign "L" at the line end (refers to the addition on p. 5, note token 185) has no token

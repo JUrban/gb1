@@ -1,0 +1,22 @@
+# page 79 (block [79]) -- aligned by hand (Claude), 2026-12-23
+# The transcription gives only the heading with rule 1), the bare item numbers "2) ... 6)"
+# and the closing sentence.  The explanation of rule 1 (lines 3-8, GAP 14) and the complete
+# text of rules 2)-6) (lines 9-16; NOT marked by a GAP token) are untranscribed.
+0 X            # page number "79."
+1 X            # flourish under the page number
+2 0-13         # "Zusammenstellung der Regeln. 1) Bindung der freien Variablen durch vorgesetzte Zeichen."
+3 F            # A(a,b)
+4 F            # (x)(Ey) A(x,y); small cancelled mark at the left
+5 U            # shorthand sentence (cancelled sign at the start, one word underlined); inside GAP 14 although the gap is labelled "formulas"
+6 U            # shorthand, continues line 5 (with a semicolon)
+7 F            # (x)(y) A(x,y)
+8 U            # one shorthand sign (probably "für") + formula A(a,b)
+9! 15-16       # only the item number "2)" is transcribed; the rest of the line (c. 9 shorthand outlines, rule 2) is not
+10 U           # end of rule 2 (4 outlines + full stop)
+11 U           # underlined heading outline + colon (looks like "Folgerung:" of p. 85) and a shorthand sentence
+12! 17-18      # only "3)" is transcribed; text of rule 3 (c. 7 outlines) is not
+13! 19-20      # only "4)" is transcribed; text of rule 4 (c. 8 outlines) is not
+14! 21-22      # only "5)" is transcribed; untranscribed: margin word + colon with the brace spanning rules 3-5, and the text of rule 5 (first row)
+15 U           # margin: parenthesised remark in quotation marks (below the margin word of line 14); right: second row of rule 5, starts with a ditto mark
+16! 23-24      # only "6)" is transcribed; untranscribed: 3 outlines + full stop (first two = the outlines of "Bindung der" in line 2)
+17 25-29       # "Hiermit Herstellung der Normalform."

@@ -1,0 +1,25 @@
+# page 82 (block [82]) -- aligned by hand (Claude), 2026-12-23
+# Gap 0 = lines 1-5, gap 11 = lines 7-11; the rest is fully transcribed.
+0 X            # page number
+1 U            # "(x)A(x) -> A(a)", three shorthand outlines, "A -> A."; the curved stroke of the page number is inside this box
+2 U            # "A -> B(a)", then about 7 shorthand outlines with a full stop in the middle
+3 F            # "A -> (x)B(x)" written under the formula of line 2
+4 U            # shorthand sentence beginning "identische Formeln" (same outlines as in line 6), closed by "]"
+5 X            # underline of the first words of line 4 and two dashes
+6 1-10         # Einteilung in deduktionsgleiche Formeln: k-zaehlig identisch.
+7 F            # (x)A(x) v not-A(a)
+8 X            # small blot in the left margin
+9 U            # shorthand remark on the formula of line 7, about 5 outlines and a full stop; the outlines "zaehlig" (twice) and "identisch" of line 6 recur
+10 F
+11 U           # same kind of remark on the formula of line 10 ("zaehlig" twice, "identisch"), with a small mark above its start
+12 12-22       # * Heuristische Ueberlegung (underlined): Da wir ... Praedikatenkalkuels
+13 23-34
+14 35-39,44-50      # the peak of the insertion brace (lines 15/16) reaches into this line after "Anwendung"
+15 40-41       # insertion below line 14, under a brace: "der Formeln"
+16 42-43       # rest of the insertion: "des Praedikatenkalkuels"
+17 51-53
+18 54-64
+19 65-72
+20 73-77
+21! 78-82      # tokens 79-81 "wird ersetzt durch" are not written out: the line has three ditto marks under the words of line 20
+22 83-93       # tokens 94-96 "gesetzt werden !" stand below this line at the very bottom edge of the photograph and are not in any segmented line (only the top of one outline is caught here)

@@ -1,0 +1,21 @@
+# page 125 (block [125]) -- aligned by hand (Claude), 2026-12-23
+# GAP 12 = end of line 4 + lines 5-7, GAP 23 = line 9, GAP 36 = lines 12-15.
+0 X            # page number "125."
+1 X            # bracket stroke around the page number
+2 3-4          # right part of the first row: "Kette" + closing quotation mark; the colon after it has no token
+3 0-2          # left part of the first row: "Begriff der" + opening quotation mark
+4! 5-11        # "b , gehört zu der Kette von a" (comma after b and a small dash-like sign before "von" have no token); then NOT transcribed (GAP 12): 1-2 shorthand outlines + "A(x,y) :"
+5 F            # "K(Fraktur, subscript x,y)(a, b ; A(x,y))"
+6 F            # "~ (X){X(a) & (u)(v)(X(u) & A(u,v) -> X(v))"; subscript "x,y" of line 5 at the top left edge
+7 F            # "-> X(b)}"
+8! 13-22       # "Hauptdefinition von „höchstens abzählbar“ für den Individuenbereich."; a blotted (cancelled?) small sign between "Hauptdefinition" and "von" has no token
+9 F            # "(EY)(Ex)(Eind(u,v) Y(u,v) & (y) K(x,y ; Y(u,v)))" with corrections (GAP 23)
+10 24-28       # "Anzahlen als Eigenschaften von Prädikate" (5 outlines); no final period visible (token 29 left out)
+11 30-35       # "Urleitungsformeln" (underlined, Formel hook) followed by a colon in the manuscript, then "Entsprechende Verallgemeinerung."
+12 U           # crossed-out block (GAP 36): struck row "3 shorthand outlines + (X)(X(A) -> X(B))" (Fraktur X), start "M(A)" of the next row, and 3-4 shorthand outlines at the left of the third row; the line image mixes these rows
+13 F           # "-> [struck-out letters] M(B)" (continues "M(A)" of line 12)
+14 F           # "A(a) -> B(a) , not-A(a) -> not-B(a)"; the cross stroke of the deletion runs through it (ink partly missing in the line image)
+15 F           # "(x)(A(x) ~ B(x))"
+16 37-44       # "Dedekindscher Schnitt, Zahlen der zweiten Zahlenklasse."
+17 45-46       # "Wohlordnung."
+18 47-49       # "Axiomatik Isomorphie."

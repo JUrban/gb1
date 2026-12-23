@@ -1,0 +1,28 @@
+# page 60 (block [60]) -- aligned by hand (Claude), 2026-12-23
+# The transcription gives the closing sentence twice (tokens 90-104 and, in a fuller variant,
+# 105-122); the manuscript has it once (lines 20-23).  The fuller variant 105-122 is assigned
+# (line 22 has three outlines: "Allzeichens eines Seins-"); 90-104 stay unassigned.
+0 X            # page number
+1 0-11         # the box also holds the curved stroke under the page number
+2 12-17
+3 18-20
+4 21-25
+5 26-28        # manuscript reads (x)(Ey)(x<y); the transcription has (x)(Ex)(x<y)
+6 29-34
+7 35-36
+8 37
+9 38-52
+10! 53-55      # a struck-out "a = b" stands between the arrow and "b = a" (no token)
+11 59          # "entnehmen": stands in line 12 between "hieraus" and the formula, segmented separately
+12 56-58,61    # "Sollten wir hieraus" [entnehmen = line 11] + formula; no question mark (token 60) is visible in the ink
+13 62-66,74-75,67-69   # "so würden wir durch Einsetzung", then bracketed "erhalten :" (moved by the arrow of line 14 behind "0 für a"), then "1 für b"; no comma (70) visible
+14 71-73       # the transposition arrow and "0 für a", written below "1 für b"
+15 81-82,76    # left "Wir würden", right the formula (Ex)(x=0) -> 0=1
+16 83-85       # "also bekommen :", continues the left part of line 15
+17 77          # first letter overwritten
+18 86-89,78    # left "0 = 1.", then the vertical divider, right "0 = 0 -> (Ex)(x = 0)"
+19 79-80       # "0 = 0" above the inference stroke, "(Ex)(x = 0)" below (transcribed as overline)
+20 105-106
+21 107-108
+22 109-111     # "Allzeichens eines Seins-" (transcribed "eins")
+23 112-122

@@ -1,0 +1,31 @@
+# page 31 (block [31]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "31."
+1 X            # bracket stroke around the page number
+2! 0-3         # title "Problemstellung von Hertz." (Hertz longhand); the line image lacks the second half of the outline "Problemstellung" (it went into line 3)
+3 X            # underline of the title + the cut-off second half ("-stellung") of "Problemstellung" from line 2
+4 5-18         # "Zunächst Satz: a -> b , a, b „Elemente“ (etwa Ereignisse)."
+5 19-23        # "Regel des Kettenschlusses." + first row "a -> b" of the scheme at the right
+6 24           # "b -> c", underlined (rule of the inference scheme)
+7 25-26        # "a -> c ."
+8 27-28,30-43  # the opening quotation mark before "abgeschlossenen" is segmented separately (line 9)
+9 29           # only the opening quotation mark „ before "abgeschlossenen" (inside line 8)
+10 44-56
+11 57-61       # „Axiomatisches System“.
+12 62-65       # "Endlich viele Elemente." underlined
+13 66-76       # "verschiedene" underlined
+14 77-86
+15 87          # a1 -> a2 , a2 -> a3 , ... , a(n-1) -> an , an -> a1  (the tex source has the full formula; token 87 as listed by show_page.py is cut off after ", a")
+16 88-90       # "vorhanden ist ." followed by a long dash (no token)
+17 91          # "Allgemeinere", written small at the left before/above line 18
+18 92-98       # "Problemstellung. Komplexe als Vorderglieder (a b c) -> d ."
+19 99-103      # "Logisch selbstverständliche Sätze  a b -> a [struck letter] , a b c -> b  usw."
+20 104-111     # "(„triviale“ Sätze.) Unmittelbarer"
+21 112-113     # "Schluss  a b -> c"
+22! 114-115    # line placement certain, but the manuscript clearly reads "a b d -> c ." while token 114 is transcribed as "a b c -> c" (transcription error in the third letter)
+23 116-118     # „Syllogismus“
+24 119         # a b -> r
+25 120         # "b c d -> s" with a struck-out letter at the beginning and one after d
+26 121         # r e f -> t
+27 122         # r s t u -> v (its underline = line 28)
+28 X           # rule (underline) of the inference scheme below line 27
+29 123         # a b c d r e f u -> v

@@ -1,0 +1,22 @@
+# page 62 (block [62]) -- aligned by hand (Claude), 2026-12-23
+0 X            # arc around the page number (the number itself is cut off at the top edge)
+1 0            # heading "Vertauschungsformeln" (two outlines)
+2 F            # GAP 1: "(x)(y)A(x,y) -> (y)A(a,y)"
+3 F            # GAP 1: "(y)A(a,y) -> A(a,b)" (its two letters y were segmented into line 4)
+4 F            # inference stroke under line 3 together with the two "y" of line 3
+5 F            # GAP 1: "(x)(y)A(x,y) -> A(a,b)"
+6 F            # GAP 1: "-> (x)A(x,b)"
+7 F            # GAP 1: "-> (x)A(x,a)"
+8 F            # GAP 1: "-> (y)A(y,a)"
+9 F            # GAP 1: "-> (x)(y)A(y,x)"
+10 U           # GAP 1: shorthand sentence with "x = z", "y = x", "z = y" (the outline of "Umbenennung" recurs here), not transcribed
+11 U           # GAP 1: two shorthand outlines introducing the formula of line 12
+12 F           # GAP 1: "(x)(y)A(x,y) -> (y)(x)A(x,y)"
+13 2,4-15      # "Allgemeine ... über die Aufhebung der ausgezeichneten Rolle der Variablen a in der Regel." ("Bemerkung" is in line 14)
+14 3           # "Bemerkung" with the underline strokes of the heading "Allgemeine Bemerkung"
+15 17-25       # four outlines stand before "a" for the three tokens 17-19; the first, an L-shaped sign with a tick, is probably the addition mark meant by note 16
+16! 26-36      # begins with a struck-out word (no token)
+17 37
+18! 38-48      # between "anderen" and "Variablen" there is one more outline without a token (a second long slash-outline; perhaps "freien") - transcription seems to miss a word
+19 49-56
+20! 57-65      # a cancelled/overwritten sign between "Schema" and "des" has no token

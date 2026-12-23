@@ -1,0 +1,31 @@
+# page 50 (block [50]) -- aligned by hand (Claude subagent), 2026-12-23
+# transcribed are only line 1 (tokens 0-5) and lines 19-21 (tokens 7-18); lines 0, 2-17 lie in GAP 6, lines 21 (formula part) to 28 in GAP 19
+0! F           # mixed image: page number "50." with bracket stroke; the raised final wave of "Möglichkeiten" (token 5, row of line 1); at right "a i i" = first row of the 4-row table of moods (GAP 6)
+1! 0-5         # "Wir bekommen so die 4 Möglichkeiten": after the slash of "Möglichkeiten" a struck-out scribble, the final wave of the word is written raised to the right and lies in the image of line 0
+2 F            # "e i o" (table of moods, GAP 6)
+3 F            # "i a i"
+4 F            # "o a o ."
+5 F            # "IV." and top row of two proof figures: "P-bar -> M-bar", "P -> M"
+6 U            # shorthand + ":" + figure "M-bar -> S-bar / S -> P", brace, shorthand + ":" + "M -> S-bar"
+7 F            # conclusion "S -> P-bar" under the inference bar of the right figure
+8 U            # two struck-out outlines, then shorthand ending ": a e e"
+9 U            # two shorthand outlines, then top row of two figures "P -> M-bar" (the left figure is cancelled)
+10 F           # "+(S & M-bar)" (cancelled, with part of the cancelled row below) and "+(M & S)"
+11 F           # "+" of the cancelled left figure and conclusion "+(S & P-bar)" under the inference bar
+12 U           # shorthand with letters "S, P :" then "+(P & M)"; at the far right a struck-out formula
+13 F           # "M -> S" (with corrections) over the inference bar, start of "+(S"
+14 F           # "& P)" = rest of the conclusion "+(S & P)" of the figure in line 13
+15 U           # parenthesis "( P, M, S + shorthand ... .)"
+16 U           # shorthand ("Wir bekommen ..." outlines as in line 1) ending with "e i o ."
+17 F           # "i a i" written under the "e i o" of line 16 (first "i" partly outside the image)
+18 X           # horizontal rule across the page
+19! 7-15       # "Bei Aristoteles kommen noch Figuren hinzu durch den Schluss", then a struck-out formula (no token); the image also holds the "A" of "A -> B" (token 16) and the inference bar of the figure in line 20
+20! 16-17      # proof figure "A -> B" over "+(A & B)"; its "A" and the bar lie in the image of line 19
+21! 18         # "ZB" (two small outlines), followed by formula "P -> M" (first premise of the example figure) which is NOT in the transcription (GAP 19)
+22 U           # "M -> S", shorthand, "P -> S", shorthand with letter M, "+(P & S),"
+23 U           # shorthand, "+(S & P),", shorthand, upper part of figure "P -> M / M -> S"
+24 U           # rule under the start of line 23; lower part of the figure "-> S / +(S & P)"; longhand in quotes „bamalip“ (not in transcription)
+25 U           # one shorthand outline, last word of the underlined heading of line 26
+26 U           # underlined shorthand heading ":" shorthand, "A -> B : -(A & B-bar)"
+27 U           # at left a slanted longhand word (probably "barbara") and a struck-out figure; shorthand; "-(M & S & P-bar)" (corrected), "-(M & S & P-bar)"
+28 F           # "-(S & M-bar), -(M-bar & S & P-bar) } -(S & P-bar)"

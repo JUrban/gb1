@@ -1,0 +1,29 @@
+# page 95 (block [95]) -- aligned by hand (Claude), 2026-12-23
+# Transcribed: lines 2, 4, 5 and the first word of line 6.  Everything from
+# the rest of line 6 to the end of the page (lines 6-25) is the gap, token 30.
+0 X            # page number
+1 X            # curved stroke under the page number
+2 0-2          # Allgemeine Resultate.
+3 U            # completely struck-out line: two shorthand outlines, "von", longhand "Loewenheim." -- no tokens (cancelled heading, cf. "Satz von Skolem." in line 5)
+4 3-16         # Jede Formel ... All-Zeichen saemtlich; "mit einer" is one outline (V with a small sign above)
+5! 17-27       # "auf das" seems to be one fused outline at the line start, so the split saemtlich | auf between lines 4 and 5 is +-1 word unsure; "Satz von Skolem." underlined, longhand Skolem
+6! 28-29       # only "Hilfsbetrachtung:" (two outlines + colon) at the left is transcribed; after a wide space follows untranscribed "A(x) [2 outlines] = A(x)! [1 outline]" (gap)
+7 X            # long wavy stroke under line 6 (leads the remark of line 6 down to the formula of line 8)
+8 F            # (x)(A(x) -> A(x)) -> (x)A(x)
+9 X            # small blot in the left margin
+10 U           # "deduktionsgleich mit (x)A(x)." -- same outlines as in line 4, underlined; not transcribed
+11 X           # underline of the first word of line 10
+12 U           # one shorthand outline, then the formula (x)(A(x)->A(x)) -> ((x)A(x) -> (x)A(x))
+13 X           # dot in the left margin
+14 U           # shorthand, about 10 outlines, two full stops
+15 U           # shorthand with (x)A(x) at the beginning and at the end
+16 U           # short shorthand line (5 outlines) ending with "Formel", leads to the formula of line 17
+17 F
+18 U           # "A(c)", shorthand, "A(c),", shorthand, "(x)(A(x)->A(x)).", shorthand; begins with a long stroke and a struck-out sign
+19 U           # shorthand, 6 outlines with a comma, ends with "Formel"
+20 X           # heavily struck-out sign below line 19
+21 F           # (Ex)(u)(v) A(x,u,v); the second argument is corrected (letter struck out, u written above)
+22 U           # "deduktionsgleich ... mit" -- shorthand, 4 outlines, same first outline as in lines 4 and 10
+23 F
+24 F           # continuation of the formula of line 23, ends with a comma
+25 U           # shorthand with letter A and the formula A(x,u,v)

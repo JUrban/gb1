@@ -1,0 +1,38 @@
+# page 26 (block [26]) -- aligned by hand (Claude), 2026-12-23
+# Only the upper third (lines 1-14) is transcribed.  Tokens 27-35 ("Inserted from the next page: Ableitung von ... aus ... : <<GAP>>")
+# are physically written on page 27 (its lines 1-6; the big arrow on p. 26 pulls them in after line 14) and are left unassigned here.
+# Lines 15-33 (a further heading "aus (A-bar -> B-bar) -> (B -> A)" with derivations) are in no token and in no <<GAP>> of the block.
+0 X            # page number "26.)"
+1 0-7          # Ableitung von A->A-barbar aus :   [upper half of brace]   sofern man (A->B)->(B-bar->A-bar)
+2 8,13,9-12    # (A->A-bar)->A-bar .  }  zur Verfügung hat.   (brace = token 13; a period after the formula is not in the transcription)
+3 15-17        # long separating rule at the left, then "über abgeleitete Regeln"; the first word of the heading is segmented as line 4
+4 14           # "Bemerkung" + the underline of the whole heading
+5 21,18        # left: B->(A->B); right column: fraktur A -> B
+6 19           # right column: fraktur B -> C, underlined
+7 22,20        # left: (A->B)->(B-bar->A-bar); right column: fraktur A -> C (under the inference rule)
+8 X            # inference rule (the \underline of token 22)
+9 23           # B->(B-bar->A-bar)
+10 24          # A->(A-bar->A-barbar)
+11 X           # fragment: the double bar over the last A of line 12
+12 25          # (A-bar->A-barbar)->A-barbar; the last double bar is cut off into line 11
+13 X           # inference rule (the \underline of token 25) and a stray dot
+14! 26         # "-> A-barbar ." only: the first A of the formula is missing from the line image (it touches the big insertion arrow)
+15 F           # "(B -> A)", right half of the underlined formula of line 16; not in the transcription
+16 U           # underlined heading: shorthand "aus" + formula "(A-bar -> B-bar) ->" (continued in line 15); not in the transcription
+17 U           # four shorthand outlines, ":", formula "B-bar -> (B -> A)", ",", a cancelled "B..."; not in the transcription
+18 X           # fragment: a bar belonging to the overlines of line 19
+19 U           # two/three shorthand outlines, ":", formula "A-barbar -> (A-bar -> A-barbarbar)."
+20 F           # (A-bar -> A-barbarbar) -> (A-barbar -> A)
+21 X           # inference rule
+22 F           # A-barbar -> (A-barbar -> A)
+23 F           # (A-barbar -> (A-barbar -> A)) -> (A-barbar -> A)
+24 X           # inference rule
+25 F           # A-barbar -> A .
+26 U           # shorthand (two/three outlines) + formula "A-barbarbar -> A-bar ."
+27 F           # (A-barbarbar -> A-bar) -> (A -> A-barbar)
+28 X           # inference rule
+29 F           # A -> A-barbar .
+30 U           # formula "(A->B) -> (A-barbar -> B-barbar)" + shorthand remark at the right with longhand "I 4)."
+31 F           # (A-barbar -> B-barbar) -> (B-bar -> A-bar)
+32 X           # inference rule
+33 F           # (A->B) -> (B-bar -> A-bar), cut by the lower page edge

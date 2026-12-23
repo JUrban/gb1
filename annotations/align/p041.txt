@@ -1,0 +1,26 @@
+# page 41 (block [41]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "41."
+1 X            # corner bracket around the page number
+2 0-11
+3 12-18
+4 19,22-25     # premise 1 of the schema, then "Nämlich man hat", then A->(B->A)
+5 20,26        # premise 2 (underlined = inference bar), then A->(B->B)
+6 21,27-30     # conclusion of the schema, then "und so bekommt man"
+7 31
+8 32-42
+9 43-49
+10 50-65
+11 66          # "Formeln" alone at line start, formula 67 follows to its right on line 12
+12 67
+13 68-72
+14 73-78
+15 79-89
+16 X           # underlining of "Nämlich: Wertung" (line 15), no text
+17 F           # gap 90: x->x = f->x = w
+18 U           # gap 90: formulas "x≠y, x≠f ... x->y = y." with two short shorthand words (stroke at start, small sign before x->y)
+19 U           # gap 90: parenthesis, two shorthand words then "x->w = w, w->x = x)"
+20 F           # gap 90: w&x = x∨f = x&x = x∨x = x
+21 U           # gap 90: "f&x = f, w∨x = w." followed by one shorthand word and a full stop
+22 U           # gap 90: "x,y = a,b,c; x≠y ... x&y = f, x∨y = w." with the same two short shorthand words as line 18
+23 91-108
+24 109

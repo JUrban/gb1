@@ -1,0 +1,20 @@
+# page 9 (block [9]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number
+1 0-1          # "Methode fest-zustellen" (festzustellen in two parts)
+2 2-12
+3 13-18
+4 19-23
+5 24-29
+6 30-35        # "ist dieselbe Wahrheitsfunktion wie" written as four ditto marks
+7 36-41        # four ditto marks
+8 42-45
+9 46-48        # "Sheffersches" in longhand
+10 49-52       # A-bar v B-bar   A/B     A-bar dasselbe wie A/A
+11 53-56       # "dasselbe wie" as two ditto marks; a curved separator line runs between the left and right group
+12 57-60       # ditto marks
+13 61-64       # ditto marks
+14 65-67
+15 68-71       # "disjunktive" confirmed by the outline (same as p.10 l.10, p.11 l.2)
+16! 72-76      # line BEGINS with three outlines + "." that are NOT in the transcription: "Ausgezeichnete konjunktive Normalform." (same outlines as line 15, middle word = "konjunktive" as on p.7 l.8, p.10 l.10); then "Entscheidung über die Übereinstimmung zweier"
+17 77-82       # first outline = "durch" (same as p.8 l.8)
+18 83-91

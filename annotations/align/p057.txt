@@ -1,0 +1,23 @@
+# page 57 (block [57]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number
+1 F            # gap 0: a≠b & ... & Zw(b,a,d)
+2 F            # gap 0: -> Zw(b,a,c) ∨ Zw(c,a,d)
+3 F            # gap 0: a≠b & ... & Zw(b,a,d) & not-Zw(b,a,c) -> Zw(c,a,d)
+4 F            # gap 0: Zw(a,b,c) & Zw(b,a,d) -> Zw(c,a,d)
+5 U            # gap 0: shorthand remark in parentheses "( ... )." (about 2-3 outlines), then a long dash
+6 1-12         # the last word's lowest stroke was cut off into line 7
+7! 13          # segmenter fragment below/right of the end of line 6: a low stroke that belongs to the last word(s) of line 6 and the comma
+8 14-20
+9 21-22,24-26  # "Begriffs" hangs below the line and was segmented as line 10
+10 23          # "Begriffs" (tall outline between "des" and "Primformel" of line 9)
+11 27-34
+12 35-40
+13 41
+14 42
+15 43-51
+16 52          # A(r) : r = c  (transcription has the typo "A)r)")
+17 F           # gap 53: a=b -> (a=c -> b=c)
+18 F           # gap 53: A(r) : Zw(r,c,d)
+19 F           # gap 53: a=b -> (Zw(a,c,d) -> Zw(b,c,d))
+20 F           # gap 53: A(r) : Zw(c,r,d)
+21 F           # gap 53: a=b -> (Zw(c,a,d) -> Zw(c,b,d)).

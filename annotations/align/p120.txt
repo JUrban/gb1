@@ -1,0 +1,22 @@
+# page 120 (block [120]) -- aligned by hand (Claude), 2026-12-23
+# Completely transcribed page, no gaps.  Three formula tokens (64, 79, 88) run over two segmented lines each; a token
+# cannot be assigned twice, so the token sits on the line with its beginning and the other line says so.
+0 X            # page number "120." with flourish
+1 0-5
+2 6-8          # three outlines; a stray tick at the far left margin
+3 9            # formula; its last two arguments look like "(x)" (transcription: X(a), Y(a)); a cancelled sign after the first bracket pair
+4 10-23
+5 24-38        # the outline before the last one ("keine?") is blotted/corrected
+6 39-55
+7 X            # stray speck in the left margin
+8 56-57
+9 58-63
+10! 64         # first part of formula 64: "(EY)[ (x) not-Y(x,x) & (x)(y)(z)(Y(x,y) & Y(y,z)"; a struck-out sign after "["; the letter Y of "Y(y,z)" is cut out of the line image; the tail is line 11
+11 F           # tail "-> Y(x,z))" of formula token 64 (cannot be assigned twice), written below the right end of line 10
+12 65
+13 66-78       # the final period (78) stands at the right edge of the row and is cut off in the clean line image
+14! 79         # first part of formula 79; the manuscript reads "(EY){(Ex)(y) not-Y(y,x) & (x)(y)(u)(v)[Y(x,u) & Y(y,u) & Y(v,x) ->", which is NOT what the transcription has ("(x)(y)(z)[Y(x,y) & Y(y,z) -> Y(x,z)]")
+15! 80         # begins with the tail of formula 79 ("-> Y(v,y)]"), then token 80 "& (x)(Ey)Y(x,y)}"
+16! 81-88      # "Abzählbarkeit: (EY)[Umk.-eind.(Y)] & (Ex)(y) not-Y(y,x)"; of formula token 88 only the part up to not-Y(y,x) is here, its rest opens line 17
+17! 89-95      # begins with "& (x)(Ey)Y(x,y) &" = rest of formula token 88 (assigned to line 16), then "vollst. Ind.(Y) für alle X" and a closing "]"; "für alle" is one or two small outlines
+18 96-106      # the line ends with ":" in the manuscript (transcription has ".")

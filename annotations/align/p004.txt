@@ -1,0 +1,22 @@
+# page 4 (block [3, 4, 5]) -- aligned by hand (Claude), 2026-12-23
+# top of the page: list of references (tokens 354-422); bottom: "3) Weitere Gründe ..." (246-291)
+0 354-361      # flourish of the page number "4." intrudes at the left
+1 364-366,362-363   # "W. Stanley-Jevons" at the left, "1847)" (end of the Boole entry) at the right
+2 X            # horizontal rule
+3 367-379
+4 380-389
+5 390-396
+6 397-403      # manuscript reads "1895" (token 400 is "1896"); bracketed side note "Fr. Brentano" at the right
+7! 404         # only the outline at the right (erwähnen, 2nd row of the Brentano note) is text; the long stroke at the left is a horizontal rule
+8 X            # stroke closing the bracket under the Brentano note
+9 405-409
+10 410-416
+11 417
+12 X           # horizontal rule
+13 418-422
+14 246-259
+15 260-269
+16 270-278
+17 279-282
+18 283-291     # continuation of the row of line 17 (written lower at the right): first outline = "müssen", then "." and "Hinweis ... Hertz"
+19 X           # continuation sign (same sign on p. 5 line 8, cf. note token 292)

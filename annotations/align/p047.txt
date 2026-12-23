@@ -1,0 +1,26 @@
+# page 47 (block [47]) -- aligned by hand (Claude subagent), 2026-12-23
+# only the first three text lines are transcribed (tokens 0-40); everything from line 4 on lies in GAP 41
+0 X            # page number "47." with arc
+1 0-12
+2 13-35        # starts with longhand "a, e, i, o"; ends "; auf diese Weise"
+3 36-40        # "erhält man 4·4^3 = 256 Fälle."
+4 U            # shorthand with numeral "15" (+ "Fälle" outline as in line 3); a small cancelled sign at the line start
+5 U            # shorthand with numeral "19" (+ "Fälle"); a struck-out outline at the line end
+6 F            # single longhand letter "P" written above the struck-out letter in line 7 (interlinear correction)
+7 U            # shorthand; struck-out outline at the line start, one struck-out letter in the middle (replaced by the "P" of line 6)
+8 U            # shorthand with one struck-out word; at right a parenthesis "( ... -> !)" (shorthand + arrow)
+9 X            # horizontal curly brace under the parenthesis of line 8
+10 F           # cancelled formulas "A v M, M v B" (struck through by a long stroke)
+11 F           # "A-bar v M, A v M-bar, A-bar v M-bar"
+12 U           # shorthand + formula "A v M", closed by a large bracket
+13 U           # one shorthand word + ":" then formulas "+(A&M), +(A&M-bar), +(A-bar&M), +(A-bar&M-bar)"
+14 U           # shorthand with letters "A, B"
+15 U           # shorthand with "A", "A-bar", "B", "B-bar"
+16 F           # "A v M, A v M-bar, +(A&M), +(A&M-bar)"
+17 F           # "B v M, B v M-bar, +(B&M), +(B&M-bar)"
+18 U           # shorthand with numeral "16"
+19 U           # upper row of a two-row figure: "A v M  =  { A v M   +(A&M) }" + shorthand at the far right; the shorthand between "=" and ":" sits between the rows (image of line 20)
+20 U           # lower row: "B v M", shorthand (with letter M), "+(B&M)  +(B&M)." + shorthand/letters at the far right
+21 U           # only a comma belonging to the shorthand in the middle of rows 19/20
+22 F           # "A, B" (struck through, apparently cancelled together with the unsegmented struck-out shorthand left of it) ". +(A&M)"
+23 U           # "+(B&M-bar)" followed by shorthand

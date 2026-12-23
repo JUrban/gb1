@@ -1,0 +1,31 @@
+# page 69 (block [69]) -- aligned by hand (Claude), 2026-12-23
+# Transcribed prose: lines 3-4 and 18-21.  Lines 5-17 are the "-formulas" gap (token 14); lines 22-26 belong to the
+# second gap, whose marker ".formulas" was tokenised as two word tokens (38 ".", 39 "formulas"): these are not manuscript
+# words and are left unassigned.
+0 X            # page number "69."
+1 X            # bracket/arc around the page number
+2 F            # struck-out "(x)(y)(z)" (cancelled, not in the transcription)
+3 0-5
+4 6-13
+5 U            # gap 14: formula "A(a,b) v not-A(a,b)" and a parenthesis with one shorthand outline + "= A v not-A)"
+6 F            # gap 14: (y)(A(a,y) v not-A(a,y))
+7 F            # gap 14: (x)(y)(A(x,y) v not-A(x,y))
+8 U            # gap 14: one shorthand outline (same outline as "Ebenso" at the start of line 18) + formula (x)(y)(A(x,y) -> (B(x) -> A(x,y)))
+9 F            # gap 14: (x)(y)(z)(A(x) -> (B(y,z) -> A(x)))
+10 U           # gap 14: one shorthand outline + ":" then formula (x)(y)(z)A(x,y,z) -> (y)(z)A(a,y,z)
+11 F           # gap 14: (y)(z)A(a,y,z) -> (z)A(a,b,z)
+12 F           # gap 14: (z)A(a,b,z) -> A(a,b,c)
+13 X           # horizontal inference bar of the proof figure (no symbols)
+14 F           # gap 14: (x)(y)(z)A(x,y,z) -> A(a,b,c)
+15 F           # gap 14: -> (x)A(x,b,c)  (with corrections over the x)
+16 F           # gap 14: -> (z)(x)A(x,b,z)
+17 F           # gap 14: -> (y)(z)(x)A(x,y,z)
+18 15-24       # "Bemerkung über die Dualität" underlined; of the "!" only the stroke is in this image, its dot is at the start of line 19
+19 25-29       # continues the row of line 18 to the right; the dot at the far left is the dot of the "!" (24)
+20! 30-34      # left: a struck-out outline and the formula "A(a) -> B(a)" (not transcribed, belongs to the proof figure below = gap ".formulas"); right: "ersetz von (x) durch (Ex)", the closing ")" is cut off
+21! 35-37      # "und umgekehrt." (second row of the marginal remark); the arrow at the left is a drawing, no token
+22 F           # second gap: (x)A(x) -> A(a)
+23 F           # second gap: inference bar (left); "B(a) -> (Ex)B(x)" with inference bar (right)
+24 F           # second gap: "(x)A(x) -> B(a)" (left), "A(a) -> (Ex)B(x)" (right)
+25 F           # second gap: "(x)A(x) -> (x)B(x)" (left), "(Ex)A(x) -> (Ex)B(x)" (right)
+26 U           # second gap: a full shorthand line (about 14 outlines with letters "a", "x", comma, final period), not transcribed; a further shorthand row below it is cut off by the lower edge of the photograph and is not segmented

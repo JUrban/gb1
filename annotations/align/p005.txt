@@ -1,0 +1,28 @@
+# page 5 (block [3, 4, 5]) -- aligned by hand (Claude), 2026-12-23
+# order on the page: addition to p. 3 (186-240), "Nun 3) S.4" (241-245), continuation of p. 4 (293-344),
+# Literatur (345-352), then 423-492
+0 X            # page number "5."
+1! 186-190,195 # starts with the insertion sign "L" (no token, cf. note 185); one sloping written row was split in two: the tall outline "aristotelische" at the right is in this line image
+2 191-194,196  # rest of the same written row: "Probleme an. Die [aristotelische: in line 1] Logik"
+3! 197-209     # a small crossed-through outline between "hat" and "die" has no token (cancelled word, or a word missing in the transcription) - unsure
+4! 210-219     # struck-out words at the line start have no token
+5 220-229
+6 230-240
+7 244-245      # "S.4" written above the start of line 8
+8! 241-243,293-301   # "Nun 3)", then a connecting stroke and the continuation sign (no token, cf. note 292), then "Die theoretische Logik ... Anregungen."
+9 302-314
+10! 315-332    # after "uns" a struck-out word without token, "einerseits" written above it; "die" (332) not separately visible, may be fused with "über" at the line end
+11 345         # "Literatur" at the left margin
+12! 346-349,333-339  # left: ": Buch von Couturat" ("outurat" is missing in the clean line image, it touches the separating curve); right of the curve: "log[ik] andrerseits in das Wesen der mathematischen"
+13 340-342
+14! 350-351,343-344  # "Behmann Carnap." and, right of the separating curve, a blotted outline + "." taken as "erschafft ." by position only
+15 352
+16 X           # horizontal rule
+17 423-432
+18! 433-442    # a struck-out word after "Eine" has no token
+19 X           # horizontal rule
+20! 443-445    # struck-out words between "I." and "Aussagenkalkül" have no token
+21! 446-451    # struck-out outline before "§ 1."; a struck-out word after "der", "Wahrheits-" written above it
+22 452-457
+23 458-469
+24! 470-492    # a heavily struck-out outline after the opening quotation mark has no token

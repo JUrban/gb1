@@ -1,0 +1,24 @@
+# page 67 (block [67]) -- aligned by hand (Claude), 2026-12-23
+# Tokens 0 and 36 are <<GAP>>.  The transcribed passage (1-35) is lines 13-18; everything above it
+# (lines 0-12, three paragraphs of shorthand with formulas) and below it (rest of 18, 19, 20) is untranscribed.
+0! X           # page number "67."; the image also holds the first small sign of an interlinear insertion above line 1 and a struck-out outline (both untranscribed, gap 0)
+1 U            # shorthand, c. 11 outlines, longhand "a"; top edge: rest of the interlinear insertion (bracketed in after the 6th outline); gap 0
+2 U            # single outline of the row of line 1 (between its 3rd and 4th outline), segmented separately; gap 0
+3 U            # shorthand, c. 11 outlines, ends with ":"; gap 0
+4 U            # 2 outlines + a struck-out outline; start of the row of line 5; gap 0
+5 U            # "von [struck sign] B(a) zu (x)B(x) uebergehen, wo a" -- shorthand with Fraktur formulas; gap 0
+6 U            # shorthand "... x nicht in B(a) vorkommt."; gap 0
+7 U            # parenthesis "( ... , ... !)", 4 outlines; gap 0
+8 U            # shorthand, c. 11 outlines, last three underlined; gap 0
+9 U            # shorthand + "(x)A(x)" , "(y)A(y)" zu "A(a)." (Fraktur A); gap 0
+10 U           # shorthand + formula "(x)A(x) -> A(a)" (Latin script A) + 3 outlines; gap 0
+11 U           # "Uebergang von [struck formula] A(a) zu (Ex)A(x), ... x nicht in A(a)"; NOT the transcribed sentence (no "B ->"); gap 0
+12 U           # "vorkommt, ( ... Voraussetzung ... von a !)"; gap 0
+13 1-5         # Uebergang von B -> A(a) zu B -> (Ex)A(x)
+14 6-18        # "Kettenschluss !" (small sign above the outline); a small sign is inserted above between "Voraussetzung" and "nur" (prob. "wieder")
+15 19-23
+16 24-26
+17 27-33
+18! 34-35      # "Beispiel :" only; the rest of the line -- 1 outline, formula A(a) -> A(a), ".", 3 outlines, ":" -- is NOT transcribed (gap 36)
+19 F           # A(a) -> (Ex)A(x) , (x)A(x) -> A(a)   (gap 36)
+20 U           # 2 outlines + ":" (prob. "Aber nicht:"), then (Ex)A(x) -> A(a) and A(a) -> (x)A(x), both struck through, wavy underline (gap 36)

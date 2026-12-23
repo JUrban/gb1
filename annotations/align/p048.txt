@@ -1,0 +1,29 @@
+# page 48 (block [48]) -- aligned by hand (Claude), 2026-12-23
+# Only two sentences of this page are transcribed: the heading line (tokens 0-4) and the
+# underlined question (6-18).  Everything between them (lines 2-16, 18 = GAP 5) and after
+# the question (rest of line 21, lines 22-24 = GAP 19) is not in the transcription.
+0 X            # page number "48." (only its flourish is left in the line image)
+1 0-4          # "Es bleiben folgende 6 Möglichkeiten" (numeral 6 in longhand)
+2 F            # row of four formulas: A v M, A v M-bar (struck out, mostly missing from the line image), A v M (one letter struck), A v M-bar
+3 F            # B v M-bar, struck-out formula, +(B & M-bar), +(B & M)
+4 U            # shorthand sentence with "A v B", ends with full stop
+5 U            # shorthand sentence with "M v M-bar"
+6 U            # shorthand, a long struck-out passage in the middle
+7 F            # M -> A-bar (struck out), M -> B, M -> A
+8 F            # struck-out formula fragment "B -" below the struck-out formula of line 7
+9 F            # S-bar(?) -> M, +(B & M)
+10 U           # shorthand with substitutions "P/B, S/A-bar"; struck-out sign at the line start
+11 U           # left: formula M -> P (top of the syllogism M->P, S->M / S->P); right: shorthand with "P/A, S/B"
+12 U           # left: formula S -> M; right: two shorthand outlines + colon
+13 F           # S -> P under the inference rule
+14 U           # M -> P, then one shorthand outline in parentheses + ": M -> P" (formulas + 1 shorthand word)
+15 F           # +(S & M) | S&M -> S&P
+16 F           # +(S & P) (an M struck out), +(S & M)
+17! 6-8        # start of the underlined question; first sign is blotted/overwritten; split 6-8 / 9-14 between lines 17 and 19 is by outline count (3 + 6), unsure by +-1
+18 F           # S & P. under the inference rule
+19! 9-14       # continues line 17 (same row, underlined): "... Hauptfiguren noch nicht weitere"; see line 17 for the uncertainty
+20 15          # "Figuren", underlined (second row of the question)
+21! 16-18      # ". abgeleitet werden ?" still belongs to the underlined question; the rest of the line (shorthand with "M ... M-bar, P ... P-bar, S ... S-bar") is NOT transcribed (GAP 19)
+22 U           # shorthand with "A, B / S, P"
+23 U           # shorthand with "P, S"; second half underlined
+24 U           # shorthand; underlined beginning with colon, one struck-out word

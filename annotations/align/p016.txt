@@ -1,0 +1,24 @@
+# page 16 (block [16]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number
+1 0-9
+2 10-13
+3 14-22
+4 23-27
+5 28-30,36,37  # "System von Frege :" + first formula; "aus Begriffsschrift 1879" is written below, left of the formulas
+6 31-34,38     # left: aus "Begriffsschrift" (in quotes), right: second formula
+7 35,39        # left: 1879. , right: third formula
+8 40
+9 41-42
+10 43-54
+11 55-59       # formula, brace (56), right of the brace "Erst spaeter bringen."
+12 60-64
+13 65
+14 66-67
+15 68-73
+16! 74-82      # a struck-out word at the line start has no token
+17 F           # Nicod's axiom in stroke notation (gap 83)
+18 F           # left: column of disjunction formulas, right: long implication formula (gap 83)
+19 F           # continuation of both formulas
+20 F
+21 F
+22 F           # fragment "(" of the last formula row "-> (U -> T)", cut at the page bottom

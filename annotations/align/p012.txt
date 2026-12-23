@@ -1,0 +1,24 @@
+# page 12 (block [12]) -- aligned by hand (Claude), 2026-12-23
+# tokens 0-16 = top two lines, token 17 = GAP (lines 3-16, untranscribed), 18-56 = last three lines
+0 X            # page number "12"
+1 0-6          # eingehen auf den Inhalt der Sätze .
+2 7-16         # ZB Frage , ob die Wahrheit von S_1 folgt .
+3 F            # gap: A(S_1,...,S_n) & B(S_1...S_n) & -
+4 F            # gap: - -- & K(S_1...S_n) --> S_1   (continuation of line 3)
+5 U            # gap: full line of shorthand with commas
+6 U            # gap: short line of shorthand
+7 F            # gap: A(A_1...A_n) & ... & K(A_1...A_n) --> A_1
+8 U            # gap: three outlines, first = "identisch(e)" (same outline as in lines 19, 21), ends with "."
+9 F            # gap: interlinear insertion above the cancelled word of line 10: one Fraktur letter with comma
+10 U           # gap: shorthand with ":"; one word and one Fraktur letter struck out near the end
+11 U           # gap: S_1 + shorthand + "A(...), ..., K(...)"
+12 U           # gap: shorthand
+13 U           # gap: left column of a braced list, "S_1 = <outline>" above a rule, "S_2 . ." below
+14 U           # gap: brace + shorthand with "A, B, ..., K"
+15 U           # gap: "S_n =" (left column of the list) + second shorthand line right of the brace, ends with ","
+16 U           # gap: shorthand, ends with "."; contains "identisch"
+17 27          # interlinear insertion "sich" above line 18 (insertion stroke between "das" and "auf")
+18 18-26,28-31 # Auf diese Weise lässt sich jedes Schlussprinzip , das [sich] auf Sätze im Ganzen
+19! 32-44      # ( ohne ... ) bezieht , durch eine identische Formel darstellen -- the outline "durch" (between "," and "eine") is in the manuscript but missing from the clean line image; final "." is segmented as line 20
+20 45          # only the full stop that ends line 19
+21! 46-56      # struck-out word between "Schlussprinzip" and "darstellen" has no token; the downstroke "für" is in the manuscript but missing from the clean line image

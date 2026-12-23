@@ -1,0 +1,21 @@
+# page 10 (block [10]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "10."
+1 X            # flourish under the page number (page number repeated in the crop)
+2 0-5          # "Zu verifizieren" written as one outline
+3 6
+4 7-10
+5 11
+6 12-17
+7 18-21        # last outline has the same shape as "wie" on lines 4, 6, 12, 13 (transcribed "war")
+8 22-24
+9! 25          # line is: ditto marks (" ") + formula "A -> A v B" + "."; ditto marks and formula are NOT in the transcription, only the final "."
+10 26-34
+11 35-36
+12 37-42       # manuscript formula has a correction; reads "A-bar v B v (C & C-bar)"
+13 43-45
+14 46-54
+15 55-63
+16! 64-68      # after "A-bar v B": two small outlines + a struck-out word, no tokens
+17 69-70       # underbrace below belongs to this formula
+18 71          # crop also shows the underbrace of line 17
+19 72

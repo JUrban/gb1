@@ -1,0 +1,30 @@
+# page 55 (block [55]) -- aligned by hand (Claude), 2026-12-23
+# tokens: 0-18 = heading + definition line; 19 = GAP (axioms A-G and identity axioms, lines 4-15);
+# 20-21 = "Vereinfachungen:"; 22 = GAP (axioms B'-G', lines 18-26)
+0 X            # page number "55."
+1 0-6          # "Huntington" in longhand; the arc at the far right is the flourish under the page number (no text)
+2 F            # struck-out label "(A)" in the left margin (false start), no token
+3 7-18         # Zw(a,b,c) : „b [8-shaped outline = the unread "??"] zwischen a und c“.  "zwischen" = the large loop, same as in "Zwischenbeziehung" on line 1
+4 F            # gap 19: (A) Zw(a,b,c) -> Zw(c,b,a)
+5 F            # gap 19: (B) a/=b & b/=c & c/=a -> {Zw(b,a,c) v Zw(c,a,b)
+6 F            # gap 19: v Zw(a,b,c) v Zw(c,b,a) v Zw(a,c,b) v Zw(b,c,a)}.
+7 F            # gap 19: (C) a/=b & b/=c & c/=a
+8 F            # gap 19: -> (Zw(a,b,c) -> not Zw(a,c,b))
+9 F            # gap 19: (D) Zw(a,b,c) -> a/=b & b/=c & c/=a
+10 F           # gap 19: (G) a/=b & b/=c & c/=d (& a/=c: encircled) & a/=d & b/=d
+11 F           # gap 19: -> {Zw(a,b,c) -> (Zw(a,b,d) v Zw(d,b,c))
+12 U           # gap 19: underlined shorthand heading "[1 outline]: [about 3 outlines]" (not transcribed), then formula a = a at the right
+13 F           # gap 19: a = b -> (a = c -> b = c)
+14 F           # gap 19: a = b -> (Zw(a,c,d) -> Zw(b,c,d))
+15 F           # gap 19: a = b -> (Zw(c,a,d) -> Zw(c,b,d))
+16 20-21       # "Vereinfachungen:" underlined
+17 X           # the underline of line 16 (lower tip of the outline visible), no text
+18 F           # gap 22: (B') a/=b & b/=c & c/=a -> {Zw(b,a,c)
+19 F           # gap 22: v Zw(c,b,a) v Zw(a,c,b)}
+20 F           # fragment: the prime of the label (C') of line 22
+21 F           # gap 22: fragment of line 22: the negation bar and the "Zw" of the negated Zw(a,c,b)
+22 F           # gap 22: (C') Zw(a,b,c) -> not Zw(a,c,b)   (bar and "Zw" of the last term are in the image of line 21, the prime in line 20)
+23 F           # fragment: the negation bar over Zw(a,b,a) of line 24
+24 F           # gap 22: (D') not Zw(a,b,a)
+25 F           # gap 22: (G') a/=d & b/=d & c/=d -> {Zw(a,b,c)
+26 F           # gap 22: -> (Zw(a,b,d) v Zw(d,b,c))}

@@ -1,0 +1,39 @@
+# page 34 (block [34]) -- aligned by hand (Claude), 2026-12-23
+# The page consists of proof figures in Hertz's sentence notation (GAP 0), one short shorthand
+# heading (line 6), the transcribed sentence (lines 22-23) and a further block of proof figures
+# with two shorthand remarks (lines 24-34) which is in no token and in no <<GAP>> of the block.
+0 X            # page number "34."
+1 F            # "a b d -> r" (third letter corrected), gap 0; the bracket stroke of the page number is inside the box
+2 F            # b c d -> s   (gap 0)
+3 F            # r s -> w   (gap 0)
+4 X            # inference rule
+5 F            # a b c d -> w   (gap 0)
+6 U            # two short shorthand outlines + ":" (heading of the second figure), gap 0
+7 F            # a b c d -> a   (gap 0)
+8 F            # a b c d -> b   (gap 0)
+9 F            # a b -> r   (gap 0)
+10 X           # inference rule
+11 F           # a b c d -> r   (gap 0)
+12 F           # a b c d -> b   (gap 0)
+13 F           # a b c d -> c   (gap 0)
+14 F           # a b c d -> d   (gap 0)
+15 F           # b c d -> s   (gap 0)
+16 X           # inference rule
+17 F           # a b c d -> s   (gap 0)
+18 F           # a b c d -> r   (gap 0)
+19 F           # r s -> w, underlined   (gap 0)
+20! X          # inference rule; the clean line image also holds the letter "b" of line 21
+21! F          # a b c d -> w   (gap 0); the letter "b" is missing from the clean line image (it went into line 20)
+22 1-10        # "Lassen wir nun Komplexe im Nachsatz zu, so können"; the last outline is written over a correction
+23 11-15       # "wir einfach so verfahren :", set slightly lower at the right
+24 F           # a b c d -> a   (after the last token, not in the transcription)
+25 F           # a b c d -> b
+26 X           # inference rule
+27 F           # "a b c d -> a b" with a struck-out letter after b; at the right "a b -> r"
+28! U          # struck-out passage: 3-4 shorthand outlines + "a b c d ->" (cancelled, no tokens); then the formula "a b c d -> r"
+29 U           # 3 shorthand outlines + formula "a b c d -> s" (underlined), not transcribed
+30 X           # inference rule
+31 F           # a b c d -> r s
+32 F           # r s -> w
+33! X          # inference rule; the clean line image also holds the letter "b" of line 34
+34! F          # a b c d -> w ,   (the letter "b" is missing from the clean line image, it went into line 33)

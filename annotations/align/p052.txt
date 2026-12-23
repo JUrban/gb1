@@ -1,0 +1,21 @@
+# page 52 (block [52]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "52."
+1 0-11         # Wir koennen ... von 0 Argumente auffassen .
+2 12           # A, A(a), A(a,b,
+3! 13-22       # a tiny mark (looks cancelled) directly after the first "A" has no token; "niedere Variable" underlined
+4 23-28        # A( ) eine niedere als A( , ) usw.
+5 29-38        # "einem" is written above the line between "mit" and "Argument"
+6! 39-43       # small struck-out outline at line start without token; manuscript has "<( , )" where token 40 is only "<"
+7 44-47        # Individuensymbole . Variable .
+8 48-57        # "Primformel": Entweder eine Formelvariable ohne Argumente ,
+9! 58-63       # oder eine Formelvariable mit Argumente . -- the clean line image (data/lines) lacks the "Formel" hook of "Formelvariable" (ink lost in segmentation; visible in the colour crop)
+10 64-71       # Praedikatensymbole mit Argumente . ( ausgefuellte Stellen )
+11 72-81       # between "eine" and "Variable" stands a cancelled outline (long strike line) without token; the segmenter put it into line 12, the clean image of line 11 is free of it
+12 X           # cancelled outline (struck through) belonging to line 11, between "eine" and "Variable"; no token
+13! 82-92      # struck-out word at line start without token, then "Begriff der Formel ( provisorisch , wird spaeter erweitert ) ."
+14! 93-101     # small struck-out sign between "Zusammensetzung" and "von" without token
+15 102-108     # Einsetzung fuer Formelvariablen , fuer Individuenvariablen .
+16 109         # A v notA
+17 110-113     # Durch Einsetzung bekommen wir
+18 114         # A(a) v notA(a); the box also contains a small ink blot far right (not text)
+19 115         # A(a,b) v notA(a,b)

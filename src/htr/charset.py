@@ -2,31 +2,155 @@
 
 Shorthand has no letter case, so targets are lower-cased.  A formula region is
 one placeholder symbol FORMULA; formulas are transcribed separately.
+
+Two target schemes:
+
+* characters (default): one CTC symbol per character;
+* units: characters plus multi-character units learnt by byte-pair encoding on
+  the training vocabulary (`build_units`).  A Gabelsberger outline stands for
+  a whole word, frequent words are single arbitrary signs and prefixes/endings
+  have signs of their own, so "der", "formel", "ung", "sch" as single symbols
+  are closer to what is on the paper than letter-by-letter spelling.  The
+  scheme is a property of a model: `set_units(merges)` is called when a
+  checkpoint is loaded (`autoalign.load_model`) or by `train.py --units`.
+
+Spaces, punctuation, digits and the formula placeholder are always single symbols.
 """
+from __future__ import annotations
+
+import json
 import re
 import unicodedata
+from collections import Counter
 
 FORMULA = "¤"
 BLANK = 0
 CHARS = list(" abcdefghijklmnopqrstuvwxyzäöü0123456789.,:;!?()-„“§/'=+&…") + [FORMULA]
 STOI = {c: i + 1 for i, c in enumerate(CHARS)}
 ITOS = {i + 1: c for i, c in enumerate(CHARS)}
-VOCAB = len(CHARS) + 1
+VOCAB = len(CHARS) + 1          # size of the character scheme; use vocab_size() for the current scheme
+LETTER_RUN = re.compile(r"[a-zäöü]+")
+
+_MERGES: list = []              # BPE merges in order, [[a, b], ...]
+_RANK: dict = {}
+_CACHE: dict = {}
 
 _MAP = {"ß": "ss", "é": "e", "è": "e", "à": "a", "ç": "c", "–": "-", "—": "-", "’": "'", "`": "'", "\"": "“", "ſ": "s",
         "[": "(", "]": ")", "{": "(", "}": ")", "*": "", "|": "", "<": "", ">": "", "·": "."}
 
 
+def vocab_size() -> int:
+    return len(STOI) + 1
+
+
+def units() -> list:
+    return [list(m) for m in _MERGES]
+
+
+def set_units(merges) -> None:
+    """Switch the target scheme: `merges` is a list of BPE merges ([a, b] pairs, in order) or None/[] for characters."""
+    global _MERGES, _RANK
+    for k in [k for k in STOI if len(k) > 1]:
+        del ITOS[STOI[k]]
+        del STOI[k]
+    _MERGES = [tuple(m) for m in (merges or [])]
+    _RANK = {m: i for i, m in enumerate(_MERGES)}
+    _CACHE.clear()
+    for a, b in _MERGES:
+        u = a + b
+        if u not in STOI:
+            i = len(STOI) + 1
+            STOI[u] = i
+            ITOS[i] = u
+
+
 def normalize(s: str) -> str:
     s = unicodedata.normalize("NFC", s).lower()
     s = "".join(_MAP.get(c, c) for c in s)
-    s = "".join(c for c in s if c in STOI)
+    s = "".join(c for c in s if c in STOI and len(c) == 1)
     return re.sub(r"\s+", " ", s).strip()
 
 
+def _bpe(word: str):
+    """Segment a run of letters with the current merges (standard BPE application)."""
+    if not _RANK or len(word) == 1:
+        return list(word)
+    hit = _CACHE.get(word)
+    if hit is not None:
+        return hit
+    parts = list(word)
+    while len(parts) > 1:
+        best, bi = None, -1
+        for i in range(len(parts) - 1):
+            r = _RANK.get((parts[i], parts[i + 1]))
+            if r is not None and (best is None or r < best):
+                best, bi = r, i
+        if best is None:
+            break
+        a, b = parts[bi], parts[bi + 1]
+        out, i = [], 0
+        while i < len(parts):
+            if i < len(parts) - 1 and parts[i] == a and parts[i + 1] == b:
+                out.append(a + b); i += 2
+            else:
+                out.append(parts[i]); i += 1
+        parts = out
+    _CACHE[word] = parts
+    return parts
+
+
+def pieces(s: str):
+    """Normalised text as a list of symbol strings."""
+    s = normalize(s)
+    out, pos = [], 0
+    for m in LETTER_RUN.finditer(s):
+        out += list(s[pos:m.start()])
+        out += _bpe(m.group())
+        pos = m.end()
+    out += list(s[pos:])
+    return out
+
+
 def encode(s: str):
-    return [STOI[c] for c in normalize(s)]
+    return [STOI[p] for p in pieces(s)]
+
+
+def encode_tokens(text: str):
+    """[(token, ids)] for the space-separated tokens of normalised text (spaces themselves not included)."""
+    return [(tok, encode(tok)) for tok in normalize(text).split(" ") if tok]
 
 
 def decode(ids):
     return "".join(ITOS[i] for i in ids if i != BLANK)
+
+
+def build_units(word_counts: dict, n_merges: int, min_count: float = 4.0):
+    """Learn BPE merges from weighted word counts. Returns list of [a, b]."""
+    vocab = {tuple(w): c for w, c in word_counts.items() if LETTER_RUN.fullmatch(w)}
+    merges = []
+    for _ in range(n_merges):
+        pairs = Counter()
+        for sym, c in vocab.items():
+            for a, b in zip(sym, sym[1:]):
+                pairs[(a, b)] += c
+        if not pairs:
+            break
+        (a, b), cnt = max(pairs.items(), key=lambda kv: (kv[1], kv[0]))
+        if cnt < min_count:
+            break
+        merges.append([a, b])
+        new = {}
+        for sym, c in vocab.items():
+            out, i = [], 0
+            while i < len(sym):
+                if i < len(sym) - 1 and sym[i] == a and sym[i + 1] == b:
+                    out.append(a + b); i += 2
+                else:
+                    out.append(sym[i]); i += 1
+            new[tuple(out)] = new.get(tuple(out), 0) + c
+        vocab = new
+    return merges
+
+
+def load_units(path: str):
+    return json.load(open(path, encoding="utf-8"))["merges"]

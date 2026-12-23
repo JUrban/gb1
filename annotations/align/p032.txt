@@ -1,0 +1,30 @@
+# page 32 (block [32]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "32.)"
+1 0-7
+2 8-19         # ends with "Auf" after the full stop
+3 20-24        # left half of the row
+4 25-30        # right half of the same row
+5 31-38
+6 39-52
+7 53
+8 54           # the letter f crosses the bar below and is missing in the clean line image (it went to line 9)
+9 X            # inference bar (the underline of formula 54); carries the detached f of line 8
+10 55
+11 56
+12! 57         # a struck-out formula fragment stands below the r (no token)
+13 58
+14 X           # inference bar (the underline of formula 58)
+15 59
+16 60-65
+17! 66-69      # after "ist" a struck-out outline (no token); same written row as line 18: the first half ("Unter") of the outline "Untersatz" (70) is at the right end of this line image
+18! 70-73      # continuation of the row of line 17; the line image starts in the middle of "Untersatz" (only "-satz"), then "und Obersatz."
+19 81          # "Sätze", written above the cancelled outline of line 21 (insertion)
+20 74-76
+21! 77-80,82-84   # between "trivialer" and "als" a cancelled/overwritten outline (no token), replaced by line 19
+22! 85-86      # "Statt" + only the FIRST row (a b -> c) of the array formula 86
+23! 87         # left: second row of formula 86 "a b d -> c }:" (a struck-out letter after d); right: a b d -> a (87)
+24 88
+25 89
+26 X           # inference bar (the underline of formula 89)
+27 90-91       # the full stop stands far to the right, outside the box
+28! 92-96      # a struck-out sign before "Vermehrung"; after the semicolon a cancelled passage of about 5 outlines (no tokens)

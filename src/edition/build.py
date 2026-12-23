@@ -32,6 +32,19 @@ def align_comments(page, sub):
     return out
 
 
+def image_formulas(page: int):
+    """annotations/formulas/pNNN.tsv: what stands on a line in ordinary notation, read from the image."""
+    path = f"{ROOT}/annotations/formulas/p{page:03d}.tsv"
+    out = {}
+    if os.path.exists(path):
+        for i, ln in enumerate(open(path, encoding="utf-8")):
+            c = ln.rstrip("\n").split("\t")
+            if i == 0 or len(c) < 4 or not c[0].strip().isdigit():
+                continue
+            out[int(c[0])] = dict(kind=c[1].strip(), content=c[2].strip(), conf=c[3].strip(), note=c[4].strip() if len(c) > 4 else "")
+    return out
+
+
 def page_data(page: int, manifest: dict):
     m = manifest[page]
     b = block_of(page)
@@ -122,6 +135,17 @@ def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
             L.append(f"| l{lid:02d} | `{toks[k]['t']}` |")
     else:
         L.append("No transcribed formulas on this page.")
+    imf = image_formulas(page)
+    extra = {lid: r for lid, r in imf.items() if r["kind"] in ("F", "M") and not isinstance((d["al"].get(lid) or {}).get("spec"), list)}
+    if extra:
+        L.append("")
+        L.append("**Read from the image for this edition** (lines that the expert transcription does not cover; shorthand is not read here and is shown as `~`). "
+                 "Confidence: H every symbol clear, M one or two symbols doubtful, L largely uncertain.\n")
+        L.append("| line | content | conf. | remarks |")
+        L.append("|---|---|---|---|")
+        for lid in sorted(extra):
+            r = extra[lid]
+            L.append(f"| l{lid:02d} | `{r['content']}` | {r['conf']} | {r['note'].replace('|', '/')} |")
     L.append("")
     # ---------------- D
     L.append("## D. Diplomatic reading, line by line\n")
@@ -131,7 +155,14 @@ def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
     for l in d["lines"]:
         lid = l["line"]
         a = d["al"].get(lid)
-        if a is None:
+        f_ = imf.get(lid)
+        if f_ is not None and not (a is not None and isinstance(a["spec"], list)):
+            # no transcription for this line: show what was read from the image; shorthand stays unread
+            if f_["kind"] == "X":
+                txt = "— (not text" + (f": {f_['content']}" if f_["content"] else "") + ")"
+            else:
+                txt = f_["content"].replace("~", "⟨…⟩") + f"  \n  <sub>formulas and longhand read from the image, confidence {f_['conf']}; shorthand not read</sub>"
+        elif a is None:
             txt = "⟨not aligned⟩"
         elif a["spec"] == "X":
             txt = "— (not text: page number, rule or stray mark)"

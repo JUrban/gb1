@@ -1,0 +1,27 @@
+# page 27 (block [27]) -- aligned by hand (Claude), 2026-12-23
+# The block of this page holds only the last line (tokens 1-10).  Everything
+# else on the page is a derivation that the transcriber "moved to the previous
+# page": its heading is transcribed in the block of p. 26 (tokens 28-33 there),
+# the proof figures and the shorthand remarks between them are a gap there.
+0 X            # page number
+1 F            # double-barred A: end of the formula "A -> not-not-A" of line 2 (split off by the segmenter)
+2 U            # "Ableitung von (A->A-bar)->A-bar aus A->A-barbar:" -- transcribed, but in the block of p. 26 (tokens 28-33, "Inserted from the next page"), not in this page's token list
+3 F
+4 F            # the long bracket stroke of the left margin is inside this box
+5 F
+6 F
+7 F            # cancelled formula
+8 F
+9 F
+10 F           # partly cancelled formula (crossed by the big X / arrow), carries an insertion mark
+11 U           # struck-out shorthand word in the left margin + cancelled formula "(B -> B-barbar)"; the box also catches pieces of lines 10 and 12
+12 F
+13 U           # one shorthand outline and ":" = end of a struck-out first version of line 15; plus a diagonal cancelling stroke
+14 F
+15 U           # shorthand remark with longhand "I 3)" and ":" (4-5 outlines), not transcribed
+16 F
+17 F
+18 X           # inference bar under line 17
+19 F
+20 U           # "| B [one shorthand outline] (A -> A-barbar)." -- substitution remark, not transcribed
+21 1-10        # Vereinigung von I, II. Importation und Exportation.

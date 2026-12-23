@@ -1,0 +1,25 @@
+# page 22 (block [22]) -- aligned by hand (Claude), 2026-12-23
+# Token 5 is the four-row array "I. { ... }"; its rows are segmented as lines 3,4,5,6 (+ fragment 2).  A token
+# cannot be assigned twice, so the line that carries the label "I." gets the token (!) and the other rows get F.
+0 X            # page number
+1 0-4
+2 F            # fragment of row 1 of token 5: struck-out last letter with the correction "A" written above it
+3 F            # row 1 of the array of token 5: A -> (B -> [A])
+4 F            # row 2 of the array of token 5: (A->(A->B)) -> (A->B)
+5! 5           # label "I." + brace + row 3 (A->(B->C)) -> (B->(A->C)); token 5 is the whole array incl. lines 2,3,4,6
+6 F            # row 4 of the array of token 5; manuscript: (B->C) -> ((A->B) -> (A->C)), transcription has ((A->C) -> (B->C))
+7 6-7,10-11    # left "II." + A&B->A, right "III." + A->AvB (two columns)
+8 8,12         # left A&B->B, right B->AvB
+9 9,13         # left (A->B)->((A->C)->(A->B&C)), right (B->A)->((C->A)->(BvC->A))
+10 14-15
+11 16          # written with ditto dots: ". . .  -> (B->A)"
+12 17          # manuscript ends "(A ~ B))", transcription has "(A \sim C)"
+13 18-19
+14 20-24       # (A->A-bar)->A-bar, three dots, two shorthand outlines (22-23), A -> A-bar-bar
+15 25
+16 26-28
+17 29-30       # continues line 16 on the same row
+18 31-40       # "Axiom" inserted above the first "(Axiom)gruppe"; 2 small outlines more than tokens (function words)
+19 41-49       # the final period (49) sits low at the right end, outside the clean line image
+20 50-65
+21 66-74       # longhand "I"

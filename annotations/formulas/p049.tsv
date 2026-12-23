@@ -1,0 +1,34 @@
+line	kind	content	conf	note
+0	X	49.	H	page number, top right
+1	M	~ a, e, i, o ~ .	H	longhand vowels "a, e, i, o" with commas, between shorthand
+2	X		H	curved frame stroke around the page number
+3	M	$\overline{M} \seq P$ ~ .	H	bar over M only, P without bar; then shorthand and full stop
+4	M	I. ~ . $\cancel{M\ P}$ ~ $P$ ~ $\overline{P}$ ~ . a, a, a	M	"I." underlined; after it a struck-out shorthand word, replaced by the shorthand written below (= l05, tied in by a curved insertion line); then a dot; struck-out longhand (double horizontal stroke) reads "M P" followed by one more stroke that is either a third sign (a?) or only the end of the cancelling line - no arrow visible; a long oblique stroke before P is counted as shorthand; short shorthand hook between P and P-bar; at the right first row "a, a, a" of a table of vowel triples (l04, l06, l07, l08)
+5	S	~	H	shorthand inserted below l04 (belongs after "I.")
+6	F	e, a, e	H	second row of the table of vowel triples at the right (rows: a, a, a / e, a, e / a i i / e i o)
+7	M	~ $P$ ~ $\overline{P}$ ~ . a i i	H	short shorthand signs between P and P-bar and after P-bar (a dot on the base line directly after P-bar may be punctuation or part of the shorthand); at the right third row of the table, written without commas
+8	F	e i o	H	fourth row of the table of vowel triples, without commas
+9	M	II. $\cancel{P \seq M}$ ~	H	Roman numeral II between an over- and an underline; "P -> M" struck out with a double horizontal line but legible; then shorthand
+10	F	$\cancel{\overline{P} \seq M}$ $P \seq M$	M	left: formula struck out with zigzag strokes, reads P-bar -> M (the bar over P is itself crossed by a short vertical tick; middle part hard to see under the strokes); right: top row of the left proof figure, with a rule under it. Left figure (l10-l13) is a column: P->M / rule / M-bar->P-bar / S->M-bar / rule / S->P-bar, i.e. \frac{\frac{P \seq M}{\overline{M} \seq \overline{P}} \quad S \seq \overline{M}}{S \seq \overline{P}}
+11	F	$\overline{M} \seq \overline{P}$ $\overline{M} \seq \overline{P}$	H	left: second row of the left figure (below the rule under P -> M); right: top row of the right figure (l11-l13): \frac{\overline{M} \seq \overline{P} \quad +(S \& \overline{M})}{+(S \& \overline{P})}
+12	F	$S \seq \overline{M}$ $+(S \& \overline{M})$	H	third row of the left figure and second premise of the right figure; a rule under each; "+" is a small cross prefixed to the bracket
+13	F	$S \seq \overline{P}$ . $+(S \& \overline{P})$	H	conclusions of the two figures; full stop after the left one
+14	M	~ $P \seq M$ $P \seq M$	H	shorthand, then the top rows of two proof figures. Left (l14-l16): \frac{P \seq M \quad S \seq \overline{M}}{S \seq \overline{P}}; right (l14, l16, l17): \frac{P \seq M \quad +(S \& \overline{M})}{+(S \& \overline{P})}
+15	F	$S \seq \overline{M}$	H	second premise of the left figure, rule below it; this segment lies inside the box of l16
+16	F	$S \seq \overline{P}$ $+(S \& \overline{M})$ a e e	H	segmentation merged two physical rows: upper row = second premise of the right figure (rule below) and the table row "a e e" at the right (a stray dot above the first a); lower row = conclusion of the left figure
+17	F	$+(S \& \overline{P})$ e a e	H	conclusion of the right figure (rule above); second row of the table of vowel triples at the right (l16-l19: a e e / e a e / a o o / e i o)
+18	F	a o o	M	third row of the table; the two o are written with a small tail at the top right, the middle one could be taken for a d or sigma in isolation
+19	M	~ $M$ ~ $\overline{M}$ ~ . ~ e i o	H	short shorthand sign between M and M-bar; at the right end the last row "e i o" of the table
+20	M	$\cancel{III}$. ~ $S \lor P$ ~	M	Roman numeral between an over- and an underline, cancelled by three short heavy strokes; the underlying strokes look like III (IV or IIII not excluded). Sign between S and P: a tall narrow V / check mark with a knob at the top of the right stroke, about twice the size of the disjunction sign Bernays writes elsewhere; read as the disjunction sign, but it could be a shorthand word sign (same sign in l24 and l28)
+21	M	$\cancel{\text{?}}$ ~ . $(\overline{P} \seq S)$	M	line begins with a cancelled sign (zigzag over two or three slanted strokes, possibly a Roman numeral), illegible; bracketed formula clear: bar over P, S without bar
+22	F	III	H	Roman numeral III (three slanted strokes) between an over- and an underline; its full stop is in l23
+23	F	. $M \seq P$	H	full stop of "III." and first premise of the figure l23-l25: \frac{M \seq P \quad \overline{M} \seq \overline{S}}{S \seq P}
+24	M	$\overline{M} \seq \overline{S}$ $\}$ ~ $M \lor \overline{M}$ ~ .	M	second premise (bars over M and over S), rule below it; a large closing brace spans the three rows of the figure (l23-l25) and is followed by a shorthand remark; in it M, then the tall V-shaped sign as in l20 (disjunction sign or shorthand word sign), then M with bar
+25	F	$S \seq P$	H	conclusion of the figure (rule above)
+26	F	$M \seq P$	H	top row of the first of four proof figures at the foot of the page. Figure A (l26, l27, l29): \frac{M \seq P \quad +(M \& S)}{+(S \& P)}
+27	M	$+(M \& S)$ ~ $P$ ~ $\overline{P}$ ~ :	M	left: second premise of figure A, rule below; the opening bracket is written heavily over an earlier sign (apparently a first "+", rewritten further left). Right: shorthand line containing a struck-out stretch (double horizontal stroke; shorthand, possibly with a letter S in it - illegible), then P, a shorthand sign, P with bar, shorthand, colon
+28	M	$M \seq \overline{P}$ ~ $S \lor P$ ~ :	M	left: top row of figure B (l28, l29, l30): \frac{M \seq \overline{P} \quad +(M \& S)}{+(S \& \overline{P})}; right: shorthand, S, tall V-shaped sign as in l20 (disjunction sign or shorthand word sign), P, shorthand, colon
+29	F	$+(S \& P)$ $+(M \& S)$ $+(M \& P)$ $+(M \& \overline{P})$	H	four items of four different figures on one level: conclusion of figure A; second premise of figure B (rule below); first premise of figure C (l29, l31): \frac{+(M \& P) \quad M \seq S}{+(S \& P)}; first premise of figure D (l29, l31, l32): \frac{+(M \& \overline{P}) \quad M \seq S}{+(S \& \overline{P})}
+30	F	$+(S \& \overline{P})$	H	conclusion of figure B (rule above); this segment lies inside the box of l31
+31	F	$M \seq S$ $+(S \& P)$ $M \seq S$	H	segmentation merged two physical rows: second premise of figure C with its conclusion below the rule, and the second premise of figure D (rule below; conclusion in l32); the box also covers the conclusion of figure B, entered under l30
+32	F	$+(S \& \overline{P})$	H	conclusion of figure D (rule above)

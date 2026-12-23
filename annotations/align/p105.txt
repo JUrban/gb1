@@ -1,0 +1,28 @@
+# page 105 (block [105]) -- aligned by hand (Claude), 2026-12-23
+# Token 0 "YBC" is not written on the page; it is evidently a typo for the gap marker "TBC":
+# lines 1-21 (shorthand + formulas) have no tokens, the transcribed sentence 1-23 is the last three lines.
+0 X            # page number "105."
+1 U            # heading-like shorthand ending in ":"
+2 X            # flourish under the page number
+3 U            # shorthand with a word in quotation marks
+4 U            # only a closing quotation mark that belongs to line 5 (segmentation fragment)
+5 U            # shorthand with a quoted word; at the right a marginal note (shorthand + Phi, epsilon, "=")
+6 U            # shorthand + "Phi(a, b, c)"; its outline "C" is segmented separately as line 7
+7 U            # single big outline belonging to line 6 (same outline as "Paar" in lines 22-24)
+8 U            # "a", "b", "c" mixed with shorthand
+9 F            # "(x)(y)[(Ez) Phi(x,y,z) & (u)(v)(Phi(x,y,u) & Phi(x,y,v)"
+10 F           # "-> u = v)]"
+11 F           # struck-out formula "Phi(x,y,z) & ..."
+12 F           # "Phi(a,b,c) & Phi(d,b,c) -> a = d & b = c", with a correction
+13 F           # struck-out formula "Phi(a,b,c) & Phi(a,d,c) -> b = d"
+14 F           # "(Ex)(y)[y e x ~ (Eu)(Ev)(u e a & v e a & Phi(u,v,y))]"
+15 U           # shorthand; first two outlines struck out; insertion above a brace
+16 U           # shorthand with letters ("b"), ends with "?"
+17 F           # "(Ex){(y)[y e b -> (Eu)(Ev)(u e x & v e x & Phi(u,v,y))]"
+18 F           # "& (u)(u e x -> (Ev)(Ey) Phi(u,v,y) & y e b)"
+19 F           # struck-out formula line + long connecting stroke
+20 F           # "& (x)(y)(u)(v)(w)(x e b & y e b & Phi(u,v,x) & Phi(u,w,y)"
+21 F           # "-> x = y)"
+22 1-14
+23 15-19
+24 20-23

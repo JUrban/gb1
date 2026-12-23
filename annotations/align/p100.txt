@@ -1,0 +1,24 @@
+# page 100 (block [100]) -- aligned by hand (Claude), 2026-12-23
+# The first paragraph (lines 1-8) is gap 0; everything from the underlined heading on is transcribed.
+0 X            # page number "100."
+1 U            # bracket stroke of the page number + one shorthand outline that begins the row of line 2 (gap 0)
+2 U            # two short outlines, then "(Phi(a,b,c), Psi(a,b) [struck sign], X(a))" -- gap 0
+3 U            # shorthand row -- gap 0
+4 U            # one outline, "Phi_1(k,l,m), Psi_1(k,l), X_1(k)", comma, two outlines -- gap 0
+5 U            # shorthand row -- gap 0
+6 U            # shorthand row with a parenthesis "( ... , ... )" -- gap 0
+7 U            # shorthand row -- gap 0
+8 U            # "Phi_1, Psi_1, X_1" + shorthand, ends with "." -- gap 0
+9 1-5          # underlined heading "Satz über Erfüllbarkeit im Endlichen" (followed by a period)
+10 X           # the underline of the heading
+11 6-16
+12 17-29
+13 30,34-46    # "Formel | ist allgemeingültig. (Wir haben bereits bewiesen, dass jede im Endlichen"; 31-33 are inserted below "Formel" (lines 14, 15)
+14! 31         # curly brace under "Formel" of line 13 that brings in the insertion, with the tiny tick "des" at its left end; rest of the insertion is in the image of line 15
+15 32-33,47-55 # insertion "einstelligen Prädikatenkalküls" (under the brace), then "identische Formel des einstelligen Prädikatenkalküls sogar ableitbar ist."
+16 56-62
+17 63-70
+18 71-79       # a period is written after "k" (no token); none visible after Omega (token 79)
+19 80          # "Mögliche", first outline of the row of line 20, segmented separately
+20 81-90       # "Wert|verteilungen 2^k. Einteilung in Klasse. Erfüllbarkeit für+einen (one fused outline, hangs below the row) höchstens"; the period after 2^k has no token
+21! 91-94      # "2^k zähligen Individuen|bereich."; in the clean line image the first outline of "Individuenbereich" is missing (masked out together with the hanging "für einen" of line 20); it is visible in the colour crop

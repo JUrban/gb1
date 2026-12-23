@@ -1,0 +1,32 @@
+# page 72 (block [72]) -- aligned by hand (Claude), 2026-12-23
+# Prose (lines 1-12) is completely transcribed; the lower half of the page
+# (lines 14-28: derivations with two shorthand remarks) is the gap, token 72.
+0 X            # page number
+1 0-11         # Dieser Sachverhalt ... der freien Variablen.
+2 12-16        # Begriff: "deduktionsgleich" (underlined)
+3 21-24        # right half of the row of line 2: "Klasseneinteilung" written as two outlines (same "Klassen" outline as in line 6); the underline of line 2 is inside this box
+4 17-20        # "Art von Uebereinstimmung." added below and bracketed in after line 2
+5 25-26
+6 27-38
+7 39-40
+8 41-51
+9 52-55
+10 60          # interlinear insertion "ableitbare" above the struck-out word of line 11
+11! 56-59,61-66   # a struck-out outline (no token) between "zwei" and "Formeln"; its replacement is line 10
+12! 67-71      # a struck-out outline (no token) after "Also"; the tail of the last outline (Ueberfuehrbarkeit) was cut off into line 13
+13 X           # underline below line 12 + the descender of its last outline
+14 F           # starts with a struck-out sign
+15 F
+16 U           # shorthand remark (about 4 outlines) right of the first derivation, inside a brace
+17 F
+18 U           # second row of the remark of line 16: one shorthand outline + "(Ex)"; the brace is inside this box
+19 F
+20 X           # inference bar under line 19 (a piece of its "(A" is caught too)
+21 F
+22 F           # two formulas side by side (the right one begins a second derivation with (Ex))
+23 F           # two formulas side by side
+24 X           # inference bar
+25 F           # two formulas side by side
+26 F
+27 F
+28 U           # one shorthand outline, then the formula (x)(A(x) & B) ~ (x)A(x) & B

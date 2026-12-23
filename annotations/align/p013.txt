@@ -1,0 +1,27 @@
+# page 13 (block [13]) -- aligned by hand (Claude subagent), 2026-12-23
+# sentence-final periods that the transcription has but that are not written in the manuscript are left unassigned (45, 92, 108, 124)
+0 X            # page number "13"
+1 X            # arc of the page-number circle
+2! 0-5         # "Beispiel: Wenn es" + a struck-out word (no token) with "nur endlich" written above it; the slash of "viele" (6) starts at the right edge of this image, the complete outline is in line 3
+3 6-15         # same manuscript row as line 2; image begins with the slash+hook "viele"
+4 16-19
+5 20-29
+6 X            # horizontal rule between premises and conclusion
+7 30-36
+8! 37-44       # after the Fraktur S a cancelled letter without token; no period (45) written
+9 X            # two cancelled (heavily struck-through) letters in the left margin, one before each of rows 8 and 10; no tokens
+10! 46-56      # after the Fraktur T a cancelled letter without token
+11 57-65
+12 66-70
+13 71-74
+14! 75         # formula preceded by a struck-out "A ->" (no token)
+15 76
+16 77-91       # no period (92) written
+17! 93-107     # "so schneiden sich die Höhen in einem Punkt" (100-107) is written as ditto marks only; no period (108)
+18! 109-123    # "so schneiden sich die Höhen in einem Punkt" (116-123) is written as ditto marks only; no period (124)
+19! 125-133    # TRANSCRIPTION INCOMPLETE: MS reads "... entweder spitzwinklig oder stumpfwinklig oder rechtwinklig." (three -winklig outlines, identical to those of lines 16, 17, 18, and two "oder"); "stumpfwinklig oder" has no tokens
+20 134-142
+21 U           # inside GAP 143: Fraktur S_1 ": Dreieck ist spitzwinklig" (shorthand), at right formula S_1 -> T
+22 U           # inside GAP 143: Fraktur S_2 ": Dreieck ist stumpfwinklig", at right S_2 -> T
+23 U           # inside GAP 143: Fraktur S_3 ": Dreieck ist rechtwinklig", at right S_3 -> T
+24 U           # inside GAP 143: Fraktur T ": die Höhen ... des Dreiecks ... schneiden sich in einem Punkt" (shorthand), at right proof figure (S_1 v S_2 v S_3) over T

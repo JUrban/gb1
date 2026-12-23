@@ -1,0 +1,25 @@
+# page 70 (block [70]) -- aligned by hand (Claude), 2026-12-23
+# The transcription of this page is only "<<GAP>> Entsprechendes für die Äquivalenz."  The underlined heading is line 9.
+# Lines 1-8 = the leading <<GAP>> (token 0, "-formulas"); they are NOT formulas only: lines 2, 3, 6, 8 carry shorthand.
+# Lines 11-20 (the whole text after the heading: formulas and seven full lines of shorthand) are in no token and in no <<GAP>>.
+0 X            # page number "70."
+1 F            # A(a,b,c) -> B(a,b,c)  (fraktur A, B)
+2 U            # full line of shorthand with longhand "x, y, z"
+3 U            # shorthand, about 7 outlines, with a period
+4 F            # struck-out formula "(x) A(a,b,c) -> ..."
+5 F            # (z) A(a,b,z) -> (z) B(a,b,z)
+6 U            # four shorthand outlines at the left margin
+7 F            # (Ey)(z) A(a,y,z) -> (Ey)(z) B(a,y,z)
+8 U            # three shorthand outlines + ":" , then formula (x)(Ey)(z) A(x,y,z) -> (x)(Ey)(z) B(x,y,z)
+9 1-5          # Entsprechendes für die Äquivalenz.  ("für die" is one fused outline; underline = line 10)
+10 X           # underline of the heading of line 9
+11 U           # shorthand "...: .. .." + formula A(a,b,c) ~ B(a,b,c); not in the transcription
+12 U           # shorthand with a parenthesis "( ... )"
+13 U           # three shorthand outlines at the left margin
+14 F           # (x)(Ey)(z) A(x,y,z) ~ (x)(Ey)(z) B(x,y,z)
+15 U           # interlinear insertion: one outline above line 16
+16 U           # shorthand, ends with "."
+17 U           # shorthand with one cancelled outline, ends with "?" (then one more sign)
+18 U           # shorthand, one underlined word, ",", ends with "."
+19 U           # shorthand with "." in the middle and one struck-out word; the outline of "Äquivalenz" recurs here
+20 U           # shorthand with a word in quotation marks, ends with "."
