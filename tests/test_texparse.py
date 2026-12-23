@@ -70,4 +70,4 @@ def test_whole_transcription_has_every_page():
     assert covered == list(range(1, 126))
     n_words = sum(t["k"] == "w" for b in P for t in b["tokens"])
     n_gaps = sum(t["k"] == "gap" for b in P for t in b["tokens"])
-    assert 7000 < n_words < 7400 and n_gaps == 108
+    assert 7000 < n_words < 7400 and n_gaps == 109

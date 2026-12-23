@@ -23,6 +23,6 @@
 19 F           # struck-out formula line + long connecting stroke
 20 F           # "& (x)(y)(u)(v)(w)(x e b & y e b & Phi(u,v,x) & Phi(u,w,y)"
 21 F           # "-> x = y)"
-22 1-14
-23 15-19
+22 1-14         # the big outline "Paare" reaches below the line and is cut in the clean line image
+23 15-19        # lines 23 and 24 are one written line, split by the segmentation
 24 20-23

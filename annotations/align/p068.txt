@@ -9,8 +9,8 @@
 7 44-50        # a ":" after "auch" and a final "." are written but not in the tokens
 8 51-53
 9 54-64        # "." after "nicht" and ":" at line end written, not in tokens
-10! 65-76      # one struck-out outline after "Aristoteles", no token
-11 77-81       # "(wie? bei uns.)": a small stroke after "(" has no token
+10! 65-76      # a heavily inked blot (struck-out or overwritten outline) after "Aristoteles"; unsure whether it has a token
+11 77-81
 12 82-88
 13! 89-91      # line starts with a struck-out formula "(Ex)(A -> B(x))" without token; then "Wir werden ableiten"
 14 F           # gap 92: derivation; "(Ex)" corrected above the line

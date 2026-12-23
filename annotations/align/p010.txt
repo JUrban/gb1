@@ -16,6 +16,6 @@
 14 46-54
 15 55-63
 16! 64-68      # after "A-bar v B": two small outlines + a struck-out word, no tokens
-17 69-70       # underbrace below belongs to this formula
-18 71          # crop also shows the underbrace of line 17
+17 69-70       # the underbrace of this formula was segmented into line 18
+18 71          # line image also contains the underbrace of formula 70 (line 17)
 19 72
