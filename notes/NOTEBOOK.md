@@ -389,3 +389,29 @@ order of sentences from the in-domain language-model text, held-out pages exclud
 the steps.  Purpose: every word in many new contexts, which the 1,141 real training lines
 cannot give (each real line is seen about 80 times in a run).  `b3_hand` keeps running for
 comparison.  The loop model → alignment → bank → model can be repeated with better crops.
+
+### b3 stopped at epoch 80; b4 continues alone
+Dev CER (averaged weights), `b3_hand`: 0.889 (ep 5) … 0.508 (55), 0.470 (60), 0.424 (65), 0.398 (70),
+0.372 (75).  `b4_bank` (from b3's epoch-55 weights; + cut-and-paste lines): 0.456 (5), 0.423 (10),
+0.378 (15) — i.e. 0.378 against b3's 0.398 at the same total number of steps.  The difference is
+within what 61 dev lines can resolve, but b4 contains everything b3 has, so b3 was stopped to give
+b4 the whole GPU (33 s instead of 58 s per 100 steps).
+
+### What the model reads at CER 0.5 (epoch 55), and what that says about decoding
+* Greedy output is a consonant skeleton of the right words: "man ko bebeisen, da n k wert gb dert da"
+  for "man kann beweisen, dass es keine endliche Wertung gibt, der Art dass".
+* First reading of an untranscribed line, p. 74 l5, greedy: "s die rl fr koktio un dejnktio i e formen."
+  — i.e. "… die Regel für Konjunktion und Disjunktion … Formeln."  The review sheet
+  (`src/edition/review.py`) puts Bernays's known outlines of "die", "Regel", "für", "Formeln" next to
+  the line; they match by eye.
+* Dev, language-model decoding (KN trigram, lexicon): greedy WER 0.905 → 0.729; tuned on dev
+  (`src/htr/tune.py`): word bonus 3.0 and a general lexicon cut to the 20k most frequent words
+  (plus all in-domain words): 0.707; beam 96 instead of 32: 0.686 (CER 0.459 → 0.423).  More
+  symbols per frame or a lower pruning floor change nothing: the search is beam-limited.
+* The LM-free scorer (`src/htr/evidence.py`: CTC likelihood of every word of the in-domain
+  candidate vocabulary on the frames of one word position) ranks "kann" first where greedy has
+  "ko".  Scoring whole words tolerates abbreviated outlines better than a frame-pruned character
+  search.  Review sheets therefore list, per position, the reading, the n-best alternatives and
+  the optically best candidate words, each with known outlines.
+* CPU: an unrestricted PyTorch CPU inference used 47 cores of the shared machine for a minute
+  (limit: 20).  Threads are now capped in `src/htr/model.py` (8) and pools reduced.
