@@ -782,3 +782,33 @@ line, unreadable places.
 * Plan: train with these (round 1), realign with the model that has learnt the hand, repeat; rerun
   parse/pages/align whenever the download has grown.  Then the readers of `gbres1` can be
   machine-labelled by a recogniser that knows more than one hand.
+
+### Generality: user's question and what the literature says (23 Dec, ~21:00)
+User: "shouldn't we learn more generally, not just a particular hand? … aren't there suitable
+architectures/methods?"  Agreed aim: **one recogniser trained on several hands**, judged also by how
+it reads a hand it was not trained on (leave-one-hand-out), not a Faulhaber model beside a Bernays
+model.  Searched; notes:
+
+* Heil & Nauwerck, *Handwritten Stenography Recognition and the LION Dataset* (IJDAR 2025; Swedish
+  Melin shorthand, 198 pages of one writer).  Baseline CER 29.8 % / WER 55.1 %.  Gain from (a)
+  **target encodings that approximate a diplomatic transcription** — one symbol per shorthand sign
+  instead of the longhand spelling — and (b) pre-training on synthetic data: CER 24.5–26 %,
+  WER 44.8–48.2 %.  → For Gabelsberger: sch/ch/st/… as single symbols, double consonants once,
+  vowels as written (often implied).  A network asked for the spelling of an abbreviated outline
+  can only memorise the word; asked for the signs it can generalise; the lexicon maps sign
+  sequences back to words and the language model resolves what the script leaves open.  Earlier
+  attempt in this direction here: BPE units (`u1_bpe300`), stopped at epoch 40 for the GPU, never
+  evaluated properly.  The textbooks of `gbres1` state the rules such an encoding needs.
+* Kišš & Hradiš 2024, *Self-supervised Pre-training of Text Recognizers*: in-domain self-supervised
+  pre-training helps with few labels but "struggles to outperform transfer learning from closely
+  related domains".  → labelled Faulhaber first, unlabelled readers second.  (Vogler et al. 2022:
+  masked pre-training helps from 30 transcribed lines.)
+* Writer adaptation: MetaHTR (CVPR 2021; one gradient step on ≤ 16 samples of a new writer, word
+  accuracy 81.3 → 89.2 %), MetaWriter (2025; prompts tuned on a few unlabelled images).  Both
+  meta-train over many writers — not available with two handwritings.  Writer codes: no clear
+  benefit in a Groningen thesis (2022).
+
+Order of work: (1) joint training on all sources (Bernays, Faulhaber, dictionary at the right
+size), with leave-one-hand-out figures; (2) sign-level targets on the same data; (3) self-supervised
+pre-training / machine labels on the `gbres1` readers; (4) per-hand adapters only if (1) shows the
+hands competing.
