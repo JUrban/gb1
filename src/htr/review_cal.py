@@ -26,7 +26,7 @@ from htr.data import DEV_PAGES, TEST_PAGES  # noqa: E402
 
 GROUPS = ("same", "similar", "rejected", "noex")
 GROUP_OF = {"same": "same", "similar": "similar", "different": "rejected", "unclear": "rejected", "formula": "rejected",
-            "notformula": "rejected", "noex": "noex"}
+            "notformula": "rejected", "struck": "rejected", "noex": "noex"}
 
 
 def load_verdicts(vdir):

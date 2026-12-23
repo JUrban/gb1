@@ -92,8 +92,9 @@ def _crop(im, scale):
 
 
 def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int = 3, n_ex: int = 3, scale: float = 1.5,
-          skip_trivial: bool = False):
-    """PIL image of the review sheet for one line record of data/readings/pNNN.json."""
+          skip_trivial: bool = False, per_sheet: int = 7):
+    """Review sheets (list of PIL images; several for a long line) for one line record of data/readings/pNNN.json,
+    or None when `skip_trivial` leaves no position to compare."""
     lid = line["line"]
     f1, f2 = ImageFont.truetype(FONT, 20), ImageFont.truetype(FONT, 15)
     clean = cv2.imread(f"{ROOT}/data/lines/p{page:03d}/l{lid:02d}.png", 0)
@@ -181,12 +182,20 @@ def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int =
         rows.append(row)
     if skip_trivial and n_rows == 0:
         return None
-    Wm = max(r.width for r in rows)
-    out = Image.new("RGB", (Wm, sum(r.height + 4 for r in rows)), "white")
-    y = 0
-    for r in rows:
-        out.paste(r, (0, y)); y += r.height + 4
-    return out
+    n_head = 3 if colour is not None else 2
+    head_rows, tok_rows = rows[:n_head], rows[n_head:]
+    if not tok_rows:
+        tok_rows = [Image.new("RGB", (W, 4), "white")]
+    outs = []
+    for c in range(0, len(tok_rows), per_sheet):          # long lines: several sheets, each with the line on top
+        part = head_rows + tok_rows[c:c + per_sheet]
+        Wm = max(r.width for r in part)
+        out = Image.new("RGB", (Wm, sum(r.height + 4 for r in part)), "white")
+        y = 0
+        for r in part:
+            out.paste(r, (0, y)); y += r.height + 4
+        outs.append(out)
+    return outs
 
 
 def main():
@@ -219,12 +228,13 @@ def main():
                 continue
             if not l.get("spans"):
                 continue
-            im = sheet(page, l, bank, skip_trivial=args.only_comparable)
-            if im is None:
+            ims = sheet(page, l, bank, skip_trivial=args.only_comparable)
+            if ims is None:
                 continue
             os.makedirs(f"{args.out}/p{page:03d}", exist_ok=True)
-            im.save(f"{args.out}/p{page:03d}/l{l['line']:02d}.png")
-            n += 1
+            for j, im in enumerate(ims):
+                im.save(f"{args.out}/p{page:03d}/l{l['line']:02d}" + ("" if len(ims) == 1 else "_" + "abcdefgh"[j]) + ".png")
+            n += len(ims)
         total += n
         if n:
             print(f"p{page:03d}: {n} sheets in {args.out}/p{page:03d}/")
