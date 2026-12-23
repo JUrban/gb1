@@ -80,6 +80,16 @@ class Decoder:
         lm += self.alpha * self.lm.logp(c, ctx) + self.beta
         return (lm, nt + 1, (ctx[1], c), "", False)
 
+    def ctx_after(self, text: str, ctx=("<s>", "<s>")):
+        """Language-model context after a known text (e.g. the transcribed line that
+        precedes an untranscribed one)."""
+        st, prev = (0.0, 0, tuple(ctx), "", False), None
+        for c in text:
+            s2 = self._extend(st, prev, c)
+            if s2 is not None:
+                st, prev = s2, c
+        return self._finish_word(st)[2]
+
     def _extend_piece(self, st, prev_char, piece):
         """Extend a prefix state by one CTC symbol (a character or a multi-letter unit)."""
         for c in piece:

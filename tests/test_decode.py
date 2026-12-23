@@ -75,3 +75,12 @@ if __name__ == "__main__":
     for k, v in list(globals().items()):
         if k.startswith("test_"):
             v(); print("ok", k)
+
+
+def test_ctx_after_known_text():
+    lex = Lexicon(["die", "formel", "ist", "wahr"])
+    lm = ToyLM({"die": 0.2, "formel": 0.2, "ist": 0.2, "wahr": 0.1, ".": 0.2, "<unk>": 1e-4})
+    dec = Decoder(lm, lex)
+    assert dec.ctx_after("die formel") == ("die", "formel")
+    assert dec.ctx_after("ist wahr.") == ("wahr", ".")
+    assert dec.ctx_after("die xyz") == ("die", "<unk>")

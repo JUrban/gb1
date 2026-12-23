@@ -68,7 +68,8 @@ def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=10, workers=10, w
                 if scorer is not None and l["spec"] == "T" and l["text"]:
                     l["evidence"] = scorer.evidence(lp, l["text"])
             page_lps = [lp.cpu().numpy() for lp in lps]
-            results = (page, lines, pool.apply_async(_decode_page, ((page_lps, nbest),)) if pool else None)
+            known = [l["text"] if l["spec"] == "T" else None for l in lines]     # context for the lines that follow
+            results = (page, lines, pool.apply_async(_decode_page, ((page_lps, nbest, known),)) if pool else None)
             _finish(results, mpath, out_dir)
         del model
         torch.cuda.empty_cache()

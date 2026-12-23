@@ -43,12 +43,18 @@ def _init(lm_dir, kw):
 
 
 def _decode_page(args):
-    lps, nbest = args
+    """args = (lps, nbest[, known]); known[i] = transcribed text of line i or None.
+    The language-model context of a line is the best reading of the preceding
+    line, or its transcription where one is given."""
+    lps, nbest = args[0], args[1]
+    known = args[2] if len(args) > 2 else None
     ctx = ("<s>", "<s>")
     out = []
-    for lp in lps:
+    for i, lp in enumerate(lps):
         nb = _DEC.decode(lp, ctx=ctx, nbest=nbest)
-        if nb:
+        if known is not None and known[i]:
+            ctx = _DEC.ctx_after(known[i], ctx)
+        elif nb:
             ctx = nb[0]["ctx"]
         out.append([dict(text=d["text"], score=d["score"], am=d["am"], lm=d["lm"]) for d in nb])
     return out

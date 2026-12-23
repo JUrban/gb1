@@ -40,6 +40,7 @@ Markup rules (strict):
 - `[Wort?]` is a doubtful reading: translate inside the brackets and keep the question mark, e.g. `[word?]`.
 - `~~…~~` (struck out), `_…_` (underlined), `[…]` (supplement): translate inside, keep the marks.
 - `{Ed.: …}` copy unchanged.
+- `[Fußnote:]` becomes `[Footnote:]`.
 - zB = e.g.; dh = i.e.; bzw = resp.; usw = etc.
 
 Terminology (German = English):
