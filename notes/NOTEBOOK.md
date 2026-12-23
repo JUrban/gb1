@@ -321,3 +321,33 @@ The edition pages show these observations in block G, and the transcriber's foot
   snapshot (`annotations/snap_b2`), same schedule and seed as `b2_long`, but 300 BPE merges as
   CTC symbols (dev words then average 2.1 symbols instead of 6.0 characters; 56 % of them are a
   single symbol).  To be compared with `b2_long` at equal steps.
+
+### Units vs characters, first comparison (stopped early)
+`u1_bpe300` against `b2_long` (same data snapshot, schedule, seed), dev CER / WER by epoch
+(100 steps each):
+
+| epoch | 20 | 30 | 40 |
+|---|---|---|---|
+| characters (`b2_long`) | 0.987 / 0.957 | 0.961 / 0.990 | 0.979 / 0.969 |
+| 300 BPE units (`u1_bpe300`) | 0.990 / 0.960 | 0.963 / 0.979 | 0.954 / 0.969 |
+
+No difference that the 61 dev lines could resolve; both were still in the phase in which a CTC
+model emits almost nothing.  `u1` was stopped at epoch 40 to give the GPU to `b3_hand`.  The
+question is not settled: the informative comparison is at low error rates, and it is cheaper to
+make it later by fine-tuning a trained character model with a unit head (the loader keeps the
+character rows of the output layer) than by two more runs from scratch.
+
+### Underfitting, not overfitting (so far)
+`b3_hand` after 1,000 steps: greedy CER on eight training pages 0.870, on the dev pages 0.874
+(same inference path, CPU).  There is no generalisation gap yet; the model is limited by
+optimisation.  With the clean labels the line loss falls much faster than in `b2_long`
+(1.80 after 2,000 steps from the warm start, where `b2_long` was at 2.6 after 6,700), and dev CER
+went 0.889 → 0.857 → 0.831 → 0.811 in the first 2,000 steps.
+
+### Batch dependence of the encoder
+The GroupNorm layers of the encoder take their statistics over the padded width, so a line's
+output depends a little on what it is batched with: 23 of 61 dev lines changed their greedy
+reading between one-line and 16-line batches (CER 0.903 vs 0.896 at that checkpoint).
+Stand-alone inference (`autoalign.line_logprobs`) now runs one line per pass so that a reading is
+a function of the line image alone.  A masked normalisation would remove the effect at the
+source; not changed now because it would invalidate the running model.
