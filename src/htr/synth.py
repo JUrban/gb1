@@ -27,9 +27,10 @@ LINE_H = 96
 
 class SynthLines(Dataset):
     def __init__(self, jsonl="/project/data/ruess/train.jsonl", grades="AB", n=20000, seed=0, max_w=1400,
-                 ab_prob=0.35, words=(1, 12), aug=1.0, freq=None):
+                 ab_prob=0.35, words=(1, 12), aug=1.0, freq=None, max_word_w=420, thick_p=(0.7, 0.25)):
         recs = [json.loads(l) for l in open(jsonl, encoding="utf-8")]
-        recs = [r for r in recs if r["grade"] in grades and 10 <= r["w"] <= 420 and normalize(r["text"])]
+        recs = [r for r in recs if r["grade"] in grades and 10 <= r["w"] <= max_word_w and normalize(r["text"])]
+        self.thick_p = thick_p          # chances of one / two dilations (outlines already at manuscript size need less)
         self.by_word = {}
         for r in recs:
             self.by_word.setdefault(normalize(r["text"]), {}).setdefault(r["kind"], []).append(r)
@@ -97,9 +98,9 @@ class SynthLines(Dataset):
         img = canvas[:, : min(self.max_w, x + 4)].astype(np.uint8)
         img[img < 45] = 0          # faint paper specks of the dictionary scans
         # pen: the manuscript strokes are thicker and softer than the lithographed dictionary
-        if thick < 0.7:
+        if thick < self.thick_p[0]:
             img = cv2.dilate(img, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3)))
-        if thick < 0.25:
+        if thick < self.thick_p[1]:
             img = cv2.dilate(img, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3)))
         img = cv2.GaussianBlur(img, (0, 0), rng.uniform(0.5, 1.0))
         img = np.clip(img.astype(np.float32) * rng.uniform(1.0, 1.5), 0, 255).astype(np.uint8)

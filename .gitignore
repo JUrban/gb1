@@ -18,3 +18,4 @@ models_*.log
 /d*.png
 annotations/snap_*/
 .transkribus.env
+gbres1/*.zip

@@ -721,3 +721,39 @@ lexicon and language model already supply what averaging adds.  Nothing here is 
 of 420 words.  **Not adopted; test pages not touched.**  Three seeds from one epoch-40 snapshot are
 also not very different models.  Conclusion stands: the limit is what the recogniser has seen, and
 more of the same training does not move it.
+
+### New goal: use the book collection `gbres1` to improve the recogniser (23 Dec, late)
+User dropped Transkribus and added `/project/gbres1`: 51 PDFs (6 archives, 654 MB; catalogue
+`gbres1/Gabelsberger-Catalog.md`) — manuals, textbooks 1853–1925, readers, history.  Unpacked to
+`data/gb/pdf` (not in git).  `src/gb_inventory.py`, `src/gb_harvest.py`, `src/gb_read.py`.
+
+What is in them (looked at sample pages; scans are sharp, 1300–1500 px wide behind a low-res layer):
+* **Readers** (Rheingruber 1895, Lesebuch zur Preisschrift 1862/1888, Tromlitz 1886, Igl 1892,
+  Klar–Hübler 1893, Rosenberg's second half): hundreds of pages of running shorthand, **no key**.
+* **Textbooks**: rules in print, example outlines mostly without a printed key next to them;
+  keyed material is limited to abbreviation lists ("nicht = /") and, in Sckell 1901, rows of
+  printed words over rows of outlines.  The embedded text layer is useless on mixed lines.
+* The 1838 reader's "longhand companion" is lithographed *handwriting* (Kurrent), not print.
+* A plain text of Tromlitz's story was not found on the web.
+
+Zero-shot reading of a reader with the production model: fragments are right ("wenn man sich …
+nicht um sie kümmer…"), most lines are not; the n-best posterior is ≥ 0.9 for 80 % of tokens and
+says nothing.  Machine labels from this start would be mostly wrong.
+
+**Why the dictionary never transferred.**  Check on held-out pages: a word seen only as a printed
+dictionary outline is read no better in Bernays's hand than one never seen (7 % of 15 against 13 %
+of 101, raw).  Sheet of 14 words, dictionary outline next to three Bernays crops: the *shapes*
+agree (textbook Gabelsberger), the *size* does not.  Measured on 117 words present in both:
+Bernays / dictionary = height 1.64, width 1.39, stroke 1.70, ink area 2.8.  Both were "normalised
+to text scale 30", but that estimate means different things on a dictionary page and on a
+manuscript page.  Augmentation varies size by ±10 %; synthetic dictionary lines by 0.8–1.15.  So
+the recogniser has always met the dictionary at about 0.6 of the manuscript's size.  Supporting
+observation: book lines (which the segmenter brings to the manuscript's size: component height
+29 against 30) are read best unscaled and worse at 0.75, 0.62, 0.5.
+
+**Fix under test.**  `src/ruess_rescale.py` → `data/ruess/norm_s` (height ×1.6, width ×1.5; after
+it Bernays / dictionary = 1.00 / 0.93 / 1.21), `--synth-jsonl` in `train.py`.  Two runs of the
+production recipe with nothing else changed: `models/b7_scale_s1`, `_s2`.  Yardstick: the three
+seeds of the unchanged recipe (dev raw CER 0.172 / 0.176 / 0.174, raw WER 0.455 / 0.464 / 0.433).
+If the resized dictionary helps, printed material is worth harvesting at this size (the second
+dictionary, keyed textbook rows, then machine-labelled readers); if not, it is not.

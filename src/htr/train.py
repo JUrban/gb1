@@ -96,6 +96,8 @@ def main():
     ap.add_argument("--warmup", type=float, default=0.08)
     ap.add_argument("--synth", type=float, default=0.0, help="probability that a step uses a synthetic batch")
     ap.add_argument("--synth-grades", default="AB")
+    ap.add_argument("--synth-jsonl", default=None, help="dictionary index for synthetic lines (default: data/ruess/train.jsonl); "
+                    "a file of outlines rescaled to the manuscript's size (src/ruess_rescale.py) also switches off most of the thickening")
     ap.add_argument("--mem-frac", type=float, default=0.0)
     ap.add_argument("--bank", default=None, help="word bank directory for cut-and-paste lines (built from training pages only)")
     ap.add_argument("--bank-prob", type=float, default=0.6)
@@ -187,7 +189,8 @@ def main():
                 if w_:
                     freq[w_] = freq.get(w_, 0) + int(p_[1])
         tot_ = sum(freq.values()); freq = {k: v / tot_ for k, v in freq.items()}
-        sds = SynthBatches(bs=args.bs, seed=args.seed, max_px=args.bs * 1300, grades=args.synth_grades, aug=args.aug, freq=freq,
+        skw = dict(jsonl=args.synth_jsonl, max_word_w=640, thick_p=(0.3, 0.0)) if args.synth_jsonl else {}
+        sds = SynthBatches(bs=args.bs, seed=args.seed, max_px=args.bs * 1300, grades=args.synth_grades, aug=args.aug, freq=freq, **skw,
                            bank=args.bank, bank_prob=args.bank_prob, heldout=sorted(held), excluded_lines=sorted(excluded))
         synth_it = iter(DataLoader(sds, batch_size=None, num_workers=6, prefetch_factor=4))
     t0 = time.time()
