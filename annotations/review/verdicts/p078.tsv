@@ -1,0 +1,19 @@
+page	line	pos	reading	verdict	better	note
+78	15	1	vertauschung	same		
+78	15	2	der	same		
+78	15	3	vorderglieder	same		
+78	15	5	entsprechend	similar		matches, but the entsprechend and entsprechende outlines of the row look alike to me; crop cut at the right
+78	15	6	für	same		slanted stroke going below the line with a loop attached at its foot (pos 7), as in the known crops; stretch narrow, the crop cuts the stroke
+78	15	7	die	similar		slanted e-like loop attached to the foot of the stroke of pos 6 (joined, written low); rounder than the known die loops; crop cut at the left
+78	15	8	seinszeichen	same		
+78	16	1	formeln	same		wavy tail cut at the right edge of the crop but visible in the line image
+78	16	2	für	same		slanted stroke going below the line with a small loop attached on its right side (pos 3), like known crop p015_l11_w02; stretch very narrow
+78	16	3	die	similar		small slanted loop attached to the right side of the stroke of pos 2 (joined); stretch very narrow, the crop shows mostly the stroke
+78	16	4	schlussfigur	similar		start (hooked descender, loops) and tall slanted stroke match the single known outline; the final horizontal part is longer and ends in a small zigzag
+78	24	3	der	same		
+78	24	4	normalform	same		
+78	24	5	auf	same		small hook on top of a thick slanted downstroke
+78	24	6	beiden	similar		L-shaped start and loop match the single known outline; the ending differs slightly (closed a-like loop instead of an open squiggle)
+78	24	7	seiten	similar		loop at the lower left and steep rising stroke as in the single (cut) seiten outline, not the flat seien stroke; the ink ends in a small hook that the cut known crop does not show
+78	24	8	der	similar		small raised hook-loop with thick downstroke, smaller and less clearly looped than the der at pos 3
+78	24	9	äquivalenz	same		

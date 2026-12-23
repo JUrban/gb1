@@ -78,3 +78,12 @@ def test_translation_check_rejects_invented_text():
                           "die Regel für Konjunktion und Disjunktion zunächst für Formeln") == "language"
     assert mt.implausible("es gilt ⟨…⟩ die Formel $A$", "the formula $A$ holds") == "structure"          # gap mark dropped
     assert mt.implausible("es gilt ⟨…⟩ die Formel $A$", "there holds ⟨…⟩ the formula $A$") == ""
+
+
+def test_unreviewed_words_of_untranscribed_lines_get_the_measured_correction():
+    from edition import machine
+    assert machine.u_shift(None, 0.8) == 0.8 and machine.u_shift({}, 0.8) == 0.8          # no correction stored: unchanged
+    rc = dict(u_shift=dict(a=0.9, b=0.0))
+    assert 0.5 < machine.u_shift(rc, 0.9) < 0.9                                              # slope < 1 pulls towards 0.5
+    assert abs(machine.u_shift(rc, 0.5) - 0.5) < 1e-9
+    assert machine.u_shift(rc, 0.2) > 0.2

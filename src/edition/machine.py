@@ -16,7 +16,7 @@ expert transcription: block D shows it under the line, block G gives the evidenc
 """
 from __future__ import annotations
 
-import json, os, re, sys
+import json, math, os, re, sys
 from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -89,9 +89,22 @@ def review_data(vdir=None, path=None):
     return _CACHE["review"]
 
 
-def words_of(line, cal=None, page=None):
+def u_shift(rc, p):
+    """Confidence of a word of an untranscribed line that no reader has compared with known
+    outlines.  The calibration comes from lines the expert transcribed; the reviewed sample of
+    untranscribed lines shows how far it carries over (src/htr/review_shift.py), and that
+    relation is applied to the words outside the sample."""
+    sh = (rc or {}).get("u_shift")
+    if not sh:
+        return p
+    q = min(max(p, 1e-3), 1 - 1e-3)
+    return float(1 / (1 + math.exp(-(sh["a"] * math.log(q / (1 - q)) + sh["b"]))))
+
+
+def words_of(line, cal=None, page=None, untranscribed=False):
     """Tokens of the machine reading of a line with calibrated confidence and alternatives.
-    With `page`, a visual review verdict for the token (if any) is applied to the confidence."""
+    With `page`, a visual review verdict for the token (if any) is applied to the confidence;
+    with `untranscribed`, words without a verdict get the correction for untranscribed lines."""
     from htr.review_cal import apply_review, verdict_for
     cal = cal or calibration()
     verdicts, rc = review_data() if page is not None else ({}, None)
@@ -105,6 +118,8 @@ def words_of(line, cal=None, page=None):
         p_machine = p
         if vg is not None and rc is not None:
             p = apply_review(rc, p, vg)
+        elif untranscribed and p < 1.0:
+            p = u_shift(rc, p)
         core, merged = w["tok"].strip(PUNCT), {}
         for a, q in w["alts"]:                    # alternatives that differ only in punctuation or glue a formula are not alternatives
             ac = " ".join(t.strip(PUNCT) for t in a.split() if t.strip(PUNCT) and FORMULA not in t)
@@ -113,6 +128,7 @@ def words_of(line, cal=None, page=None):
         out.append(dict(tok=w["tok"], p=p, cls=conf_class(p), alts=sorted(merged.items(), key=lambda x: -x[1]),
                         drop=sum(q for a, q in w["alts"] if a == "∅"), support=w["support"], in_vocab=w["in_vocab"],
                         review=vg, p_machine=p_machine,
+                        review_better=(verdicts.get((page, line["line"], k)) or {}).get("better", "") if vg else "",
                         review_note=(verdicts.get((page, line["line"], k)) or {}).get("note", "") if vg else ""))
     return out
 
@@ -172,7 +188,7 @@ def load_page(page: int, sub="readings"):
 def proposal(line, cal=None, page=None):
     """dict(text, for_mt, alts, classes, mean_p, n_words) for an untranscribed line, or None when
     the reading is empty or consists of formula placeholders only."""
-    ws = words_of(line, cal, page)
+    ws = words_of(line, cal, page, untranscribed=page is not None)
     real = [w for w in ws if w["tok"] != FORMULA and w["tok"].strip(PUNCT)]
     if not real:
         return None
@@ -261,7 +277,8 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
                  "ranked with a lexicon and a language model. p = calibrated probability that the word is right "
                  "(`reports/calibration.md`); class H ≥ 0.90, M ≥ 0.60, L ≥ 0.30, U < 0.30. "
                  "*review* = verdict of a reader who compared the ink with known outlines of the word without knowing the context "
-                 "(`annotations/review/`, `reports/review.md`): same, similar, rejected, noex (no known outline to compare); it is part of p; "
+                 "(`annotations/review/`, `reports/review.md`): same, similar, rejected (with the candidate whose outlines the reader found closer, if any); it is part of p; "
+                 "an empty cell means that the line was not in the review sample or that no outline of the word is known; "
                  "*optical* = share of the word among all candidate words on its stretch of ink, without language model; "
                  "*parallels* = the same word as transcribed by the expert elsewhere in the manuscript (crop ids), for comparison of the outlines; "
                  "*dictionary* = entry in Ruess's dictionary of Gabelsberger outlines.\n")
@@ -275,7 +292,10 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
                 par, n_par = bank.parallels(core, page) if bank else ([], 0)
                 ref = ruess_ref(core, ridx)[0] if ridx else ""
                 alts = ", ".join(f"{cased(a)} {q:.2f}" for a, q in w["alts"][:3])
-                G.append(f"| l{lid:02d} | {cased(core)} | {w['cls']} | {w['p']:.2f} | {w.get('review') or ''} | {alts} | {w['support']:.2f} | "
+                rv = w.get("review") or ""
+                if rv and w.get("review_better"):          # the reader found the outlines of another candidate closer to the ink
+                    rv += f" (closer: {cased(w['review_better'])})"
+                G.append(f"| l{lid:02d} | {cased(core)} | {w['cls']} | {w['p']:.2f} | {rv} | {alts} | {w['support']:.2f} | "
                          f"{', '.join('`' + x[10:] + '`' for x in par)}{f' ({n_par} in all)' if n_par > len(par) else ''} | {ref} |")
         G.append("")
     # evidence for the expert transcription

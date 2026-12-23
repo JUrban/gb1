@@ -1,0 +1,71 @@
+page	line	pos	reading	verdict	better	note
+49	1	3	hat	same		left-opening hook with tail as in the known outlines; crop also shows formula letters and the final period
+49	3	2	ist	same		small mark high above the line; crop also contains the formula letter P
+49	3	3	zb	similar		looped stem with cross tick matches (bottom loop filled in); a separate small L-shaped hook right of it is not in the single known outline
+49	3	4	zulässig	same		outline matches; the stretch also contains a separate long slanted stroke in front of it (top above the tall letters, foot at the baseline, like the nicht strokes on sheet l20) that the reading does not account for
+49	4	1	i	same		Roman numeral I with serifs, as in the known outlines
+49	4	2	alle	struck		scribble crossed out by a horizontal line
+49	4	3	von	different		ink is the end of the struck scribble, a long sweeping curve with a small hook at its start (looks like an insertion line leading to the words written below the line) and a dot; no compact von mark
+49	4	5	für	similar		most of the stretch is struck-out ink (P ..., double strike line); the only unstruck ink is a plain slanted stroke at the right end that starts at mid height and descends below the line: slant and position of the main stroke of the für outlines, but without the hook at the foot seen in the known crops (those are cut at the edge)
+49	4	7	kann	same		arch; crop includes formula letters P on both sides
+49	4	8	genommen	same		crop includes a barred formula letter at the left
+49	4	9	werden	same		raised c, then period; rest of the crop is formula letters
+49	5	1	erste	same		has the cross tick near the top of the stroke like erste; the erst outlines lack it
+49	5	2	schluss	similar		same start (hooked descender, crossing loop) but more drawn out: a long connecting stroke leads to a small final circle, the known outlines have a large circle right after the loop; possibly a longer ending
+49	7	1	der	different		ink is a z-shaped zigzag joined to a loop with thick downstroke; only the right part resembles der, the joined zigzag in front is not accounted for (another word or two outlines)
+49	7	2	zweiten	similar		looped descender and long rising stroke match; the ink ends in a small hook/squiggle at the top right that the known outlines (one of them cut) do not show
+49	7	4	kann	same		
+49	7	5	auch	same		crop cut at the right
+49	7	6	nur	same		small zigzag below the line at the left of the crop; crop also contains formula P and =
+49	7	8	werden	same		c raised above the baseline (period clearly lower), somewhat lower than in the known outlines
+49	9	1	ii	same		Roman numeral with bar above and below, two strokes (not three as in iii)
+49	9	2	anwendung	same		outline at the right of the crop matches; the left part of the stretch is a struck-out formula
+49	9	3	der	same		
+49	9	4	kontraposition	same		
+49	14	1	wir	similar		c-hook on/below the guide line; narrower and lower than the known outlines
+49	14	2	bekommen	same		same stroke sequence (loop, arch, foot), written narrower than the known outlines
+49	14	3	so	similar		arc with a blob instead of an open loop at its left end; crop also contains formula P -> M
+49	19	1	hier	same		
+49	19	2	kann	same		
+49	19	3	nur	same		
+49	19	6	werden	same		raised c followed by period
+49	19	7	wir	similar		c on the baseline (clearly lower than the raised c of pos 6); crop cut at the right; a bit lower and narrower than the known outlines
+49	19	8	bekommen	same		
+49	19	9	so	same		
+49	20	1	in	different	iii	Roman numeral with bar above and below, three dark strokes written over lighter strokes (overwritten), followed by a period; not the small in mark
+49	20	2	die	same		slanted stem with elongated loop at the top
+49	20	4	von	same		
+49	20	5	b	different		S-shaped longhand letter with top loop and bottom-left hook (the same letter stands before mit on sheet l28), not the capital B of the known outlines; crop cut at the right
+49	20	6	mit	same		
+49	20	8	ist	same		
+49	20	9	nicht	same		plain slanted stroke from above the tall letters down to the baseline; the crop cuts its top
+49	20	11	weil	same		
+49	20	12	sonst	same		
+49	20	13	kein	same		arch ending in a short thick downstroke as in kein; the ein outlines are a flat wave without it
+49	20	14	satz	similar		matches, but the satz and setzt outlines of the row look alike to me (loop at the left, f-shaped looped descender)
+49	20	15	von	same		
+49	20	16	eine	similar		short flat dash as in the known outlines, but it sits higher above the guide line
+49	21	2	formel	similar		long rising arc matches; the end is an angular 2-like zigzag with a foot instead of the smooth turn into a small loop
+49	21	3	auskommt	different		beginning matches, but the ink ends with arch + small foot (like the bekommen outlines) and has no tall final upstroke as in the single known auskommt outline; rest of the crop is a bracketed formula
+49	24	2	auf	formula		stretch covers a barred formula letter and the large curly brace that closes the formula block; no auf outline (hook + slanted downstroke) there
+49	24	3	diese	same		looped stem with cross stroke; narrow crop
+49	24	4	gibt	same		
+49	24	5	auch	same		crop cut at the right
+49	24	6	bei	same		
+49	24	7	vertauschung	same		
+49	24	8	von	same		
+49	24	10	mit	same		crop also shows the end of the preceding formula letter; the mit stroke is cut at the right
+49	24	12	keine	same		rising flat stroke ending in a small zigzag as in keine; not the short dash of eine
+49	24	13	zu	similar	zulassen	stretch covers only the bottom loop of a tall looped stroke that is joined with the ink of pos 14 into one outline; positions 13+14 together look like the known zulassen outlines
+49	24	14	lassen	similar		small loop + 6-shaped loop with top flag match lassen, but they are joined onto the tall looped stroke of pos 13 (one connected outline); crop also contains the start of the next word
+49	27	1	die	different		small cross/plus-shaped mark (two crossing strokes) in front of a bracketed formula, probably a sign; not the looped die outline
+49	27	3	hier	same		hier outline at the right of the crop; the left part of the stretch is formula ink (letter, bracket, underline)
+49	27	4	kann	same		arch at the left; the rest of the crop is the beginning of struck-out ink
+49	27	7	durch	same		
+49	27	9	ersetzt	same		bottom loop of the descender is lost in the cleaned image but visible in the colour crop
+49	27	10	werden	similar		raised c (the guide line is too high at this end of the line: the neighbouring word sits below it); the werden and wird outlines of the row look alike to me, wir sits lower
+49	28	2	ferner	same		crop includes a barred formula letter at the left
+49	28	3	kann	same		
+49	28	5	mit	same		
+49	28	7	das	different		tall z-shaped outline with a large bottom loop reaching far below the line; not the small e-like das mark
+49	28	8	werden	same		raised c, followed by a colon

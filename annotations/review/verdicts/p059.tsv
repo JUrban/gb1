@@ -1,0 +1,17 @@
+page	line	pos	reading	verdict	better	note
+59	13	1	kann	same		sits below the guide line, but the line has only two outlines at different heights
+59	13	2	einerseits	same		
+59	16	1	ebenso	same		
+59	16	2	beim	same		
+59	16	3	allzeichen	same		no full stop visible after the outline
+59	19	2	für	similar		für would be the plain slanted descending stroke at the left of the crop (no hook/loop at the foot as in the known outlines); the stretch also covers the formula (x)(y)(A...
+59	22	1	bemerkung	similar		beginning agrees (double upstroke, zigzag, wave); ending differs: short descender with a thick horizontal foot and a small dash above, instead of the long curved tail of the known outlines
+59	22	3	für	similar		plain slanted stroke descending below the line; no hook/loop at the foot as in the known outlines
+59	22	4	sich	same		
+59	22	5	ist	same		
+59	25	1	dieses	same		framed crop is cut short and shows only an asterisk-like mark and the formula at the left of the stretch; the outline at the right end of the stretch, before token 2 (looped stroke with cross-stroke and small o-loop), matches dieses; judged on the line image
+59	25	4	aber	same		
+59	25	5	keine	same		
+59	25	6	einsetzung	same		
+59	25	7	geht	different		ink is a short thick slanted stroke followed by a tall narrow peak with small loops at its upper right (possibly two outlines); nothing like the single known outline of geht
+59	25	8	bei	same		

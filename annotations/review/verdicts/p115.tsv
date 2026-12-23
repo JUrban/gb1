@@ -1,0 +1,32 @@
+page	line	pos	reading	verdict	better	note
+115	2	1	bindung	same		one known outline; opening parenthesis in crop
+115	2	2	freie	similar		long stroke ends in a short thick down-tick without the rightward tail of the freien outlines; the freie outlines are cut at the right, so the ending cannot be compared
+115	2	3	variablen	same		
+115	2	4	durch	same		crop cuts the tall loop at right; e + tall loop complete in the line image, its long downstroke runs on under the word
+115	2	5	vorgesetzte	same		one known outline, cut at the right: the small cross tick at the upper end of the ink cannot be compared
+115	2	6	allzeichen	same		comma after
+115	2	8	oder	same		thick mark of pos 7 at left edge of crop
+115	2	9	durch	same		crop cuts the tall loop at right, as at pos 4
+115	2	10	vorgesetzte	same		as pos 5 (middle loop smudged; cross tick at upper end not comparable, known outline cut)
+115	5	2	der	same		round loop on top of a short thick stem
+115	5	3	all	same		short tail with blob at right, just below the guide line
+115	5	4	und	same		slender s-squiggle across the guide line
+115	5	5	einszeichen	same		
+115	5	6	auf	same		small curl at top and long diagonal descender
+115	5	8	und	same		slender s-squiggle; top of pos 9 at lower right of crop
+115	5	9	auf	same		small curl at top and long diagonal descender
+115	5	10	disjunktionsglieder	same		one known outline, all parts match; period after
+115	8	1	normalform	same		period after
+115	11	2	und	similar		the stretch covers the formula (x)A(A(x)); only the small slender s-squiggle at its right end is shorthand, and that matches the und outlines
+115	14	1	man	same		
+115	14	2	kann	same		arch as in the kann outlines (the an outlines are flat waves); smaller than the known crops, like all ink of this line
+115	14	3	aber	same		angle open to the right with thick lower stroke; smaller than known crops
+115	14	4	aus	same		s with thick rounded lower bowl; smaller than known crops like the rest of this line
+115	14	6	auch	same		crop misplaced: formula A(a) at left and the tall loop cut at right; hook + tall narrow loop complete in the line image
+115	14	7	die	different		the shorthand ink at the start of the stretch is a long diagonal with a large loop at the bottom and a cross tick at mid height - no loop on top as in die, and not the short curved stroke of wie; it resembles the diese outlines shown on the p116 l16 sheet (candidate dies has no outline to compare); the rest of the stretch is the formula (X)A(X(a))
+115	17	1	es	same		tail with small closed curl just below the guide line; smaller than known crops
+115	17	2	gilt	same		
+115	17	3	nun	same		descending zigzag with thick foot (an outlines are flat waves)
+115	17	4	auch	same		hook + tall narrow loop
+115	17	5	der	unclear		the stretch holds three separate outlines (an e-like loop with wide bottom sweep, a heavy mark with a cross stroke, a long diagonal with an R-like form) but the reading accounts for one; the first is only roughly like der (known: loop on a straight thick stem); the dar outline (hook above an e-like form) is no clear match either
+115	17	6	satz	same		right-hand outline matches satz; the stretch also contains another outline before it (z-like form with loops) that the reading does not account for
