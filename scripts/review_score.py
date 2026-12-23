@@ -38,7 +38,7 @@ def main():
     a = ap.parse_args()
     by_v, better, rows_out = defaultdict(lambda: [0, 0]), Counter(), []
     n_rows = 0
-    for f in sorted(glob.glob(f"{a.verdicts}/verdicts_p*.tsv")):
+    for f in sorted(glob.glob(f"{a.verdicts}/*p[0-9][0-9][0-9].tsv")):
         for r in csv.DictReader(open(f, encoding="utf-8"), delimiter="\t"):
             pg, ln, pos = int(r["page"]), int(r["line"]), int(r["pos"])
             R = json.load(open(f"{a.readings}/p{pg:03d}.json"))
