@@ -878,3 +878,22 @@ from 226 lines (check-line CER 0.68 → 0.61 after five epochs).  So use the str
 * **pair posteriors** (`posteriors`, forward–backward over all monotone alignments at temperature
   0.5): a pair inside a run of well-fitting neighbours is sure even if its own cost is middling.
   `fh_export.py --post P` selects on that with a loose cap on the pair's own cost.
+
+### Alignment round 1: 1,170 Faulhaber training lines (23 Dec, 21:40–21:55)
+* Posterior selection on the first 66 scans with the production model: 314 lines at post ≥ 0.9 /
+  384 at post ≥ 0.8 (cost ≤ 5), against 250 by the cost-and-margin rule.  Helpful, not decisive.
+* The decisive step was the recogniser.  `f1_boot` at **epoch 15** (226 Faulhaber lines seen for
+  a quarter of an hour) aligns all 117 scans very differently: pair cost median 1.57 (production:
+  3.75), **2,408 of 2,746 text lines paired**, 1,392 of them clean and mostly shorthand, 1,332
+  with post ≥ 0.8 and cost ≤ 5.  Where both alignments are sure (505 pairs on the first 66 scans)
+  they agree on **505 of 505**.
+* Export `r1a`: **1,170 training lines (19,569 words) from 86 scans; 162 check lines (2,575 words)
+  from 13 scans**, frozen as `data/fh/check_v1.jsonl` (scan number divisible by 8; never trained
+  on).  By volume: 10001: 91, 10003: 601, 10006: 23, 10015: 617.
+* Reading the check lines (raw CER / WER): production model (has never seen the hand) 0.803 / 0.983;
+  `f1_boot` stopped at epoch 25 (226 lines) 0.586 / 0.912.  On the Bernays dev pages `f1_boot`
+  stayed where the production model is (raw CER 0.183–0.187, production 0.185): 226 lines of
+  another hand neither helped nor hurt.
+* `f1_boot` stopped at epoch 25 (its job was the alignment).  Started **`f2_joint_r1a_s1`**:
+  production recipe, seed 1, plus the 1,170 Faulhaber lines at weight 1 (Bernays lines: 1,744 at
+  weight 1) — the first recogniser trained on two hands.

@@ -31,7 +31,7 @@ Training text: 6,542 words of one hand.
 | manuscript (Bernays) | 109 training pages, one hand | 6,542 words | in use |
 | Ruess dictionary | 14,279 printed outlines with headword | yes, single words | in use — but see next section |
 | `gbres1` (51 books, user, 23 Dec) | textbooks 1834–1925, readers, history | almost none: readers have no key; keyed rows only in a few textbooks | all readers and later textbooks cut into line images (`data/gb/lines`); to be machine-labelled later |
-| `faulhaber` (user's download of the critical online edition, CC BY-SA 4.0, growing) | diary pages in Gabelsberger handwriting, transcription with **manuscript line breaks** | yes, line by line | 123 entries / 66 scans so far: 1,327 text lines, 20,322 words; pipeline `src/fh_*.py` |
+| `faulhaber` (user's download of the critical online edition, CC BY-SA 4.0, growing) | diary pages in Gabelsberger handwriting, transcription with **manuscript line breaks** | yes, line by line | 247 entries / 117 scans so far (1911–1919, 1933): 2,746 text lines, 37,678 words; pipeline `src/fh_*.py` |
 
 ## A flaw found on the way: the dictionary was at the wrong size
 
@@ -45,24 +45,44 @@ two seeds, nothing else changed.
 | run | dev raw CER | dev raw WER |
 |---|---|---|
 | unchanged recipe, three seeds | 0.172 / 0.176 / 0.174 | 0.455 / 0.464 / 0.433 |
-| dictionary at manuscript size, two seeds | *running* | *running* |
+| dictionary at manuscript size, two seeds, at epoch 60 of 150 | 0.202 / 0.196 (baselines at epoch 60: 0.200 / 0.205 / 0.206) | 0.510 / 0.495 (0.495 / 0.505 / 0.479) |
+| dictionary at manuscript size, seed 1, final | *running* | *running* |
 
 ## Faulhaber: from scans to labelled lines
 
 1. `fh_parse.py` — the edition's HTML → text lines per scan, with flags (struck out, added above
    the line, unreadable, tabular) and the share of longhand (27 % of all characters).
-2. `fh_pages.py` — crop the page (dark ground; facing-page sliver and leaf edges), cut lines,
-   normalise like manuscript lines.
+2. `fh_pages.py` — crop the page (dark ground; facing-page sliver and leaf edges) and find the rows.
+   The manuscript's segmenter joins neighbouring rows wherever loops touch, which on these close-set
+   pages is often; the diary pages get their own row finder (row profile after levelling, one row per
+   peak, touching rows cut apart, rows of differing slant treated strip by strip).  On the page used
+   for checking: 28 rows found, 28 in the edition.
 3. `fh_align.py` — per scan a monotone alignment of text lines to line images, scored by the
-   recogniser (cost = how much worse the text explains the image than the free reading, per
-   character).  Works with a recogniser that cannot read the hand, because the text and its order
+   recogniser (how much worse the text explains the image than the free reading, per character),
+   with a check of width against text length, and for every pair the share of all alignments that
+   contain it.  Works with a recogniser that cannot read the hand, because the text and its order
    are known.
-4. `fh_export.py` — keep unambiguous pairs of clean, mostly-shorthand lines; scans with number
-   divisible by 8 are a check set that is never trained on.
+4. `fh_export.py` — keep sure pairs of clean, mostly-shorthand lines; scans with number divisible
+   by 8 are a check set that is never trained on.
 
-| round | recogniser used for alignment | text lines | paired | kept for training | check lines | CER of that recogniser on the check lines |
+| round | recogniser used for alignment | scans | text lines | paired | kept for training | check lines |
 |---|---|---|---|---|---|---|
-| 0 | production (Bernays only) | 1,325 | 802 | 258 (4,829 words) | 34 | 0.66 |
+| 0 | production (Bernays only) | 66 | 1,325 | 776 | 226 (4,463 words) | 26 |
+| 1 | production + 226 Faulhaber lines, 15 epochs | 117 | 2,746 | 2,408 | **1,170 (19,569 words)** | **162 (2,575 words)** |
+
+Where rounds 0 and 1 are both sure of a pair (505 pairs) they name the same text line 505 times.
+Seven training pairs checked by eye against the longhand words in them: seven right.
+
+Reading the 162 check lines (recogniser alone, no language model):
+
+| recogniser | trained on Faulhaber lines | CER | WER |
+|---|---|---|---|
+| production | 0 | 0.803 | 0.983 |
+| bootstrap (`f1_boot`, 25 epochs) | 226 | 0.586 | 0.912 |
+| joint (`f2_joint_r1a_s1`) | 1,170 | *running* | *running* |
+
+The first row is the measure of how little the production model had learnt about the script as
+such: shown the same shorthand system in another hand, it reads one character in five.
 
 ## Plan (see the notebook entry "Generality")
 
