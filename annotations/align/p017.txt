@@ -1,0 +1,21 @@
+# page 17 -- aligned by subagent
+0 X            # page number
+1 0-6          # "Bemerkung: Wenn wir unsere Regeln:"
+2 7-14         # longhand "1."
+3 15-17        # longhand "2."
+4 18-20        # longhand "3."
+5 21-30
+6 31-40        # ends with "?"
+7 41-51        # longhand "(S. 16.)" and "Pr. Math."
+8! 52-63       # struck-out word after "deutliche" (no token); "Interpretation" is written above it
+9 64           # last outline "man" of line 8, segmented separately
+10 65-76       # small cancelled sign with "die" written above, before "Schlussregel"
+11 77-84       # whole line in parentheses
+12 85          # "Weitergehend", first outline of the row of line 13
+13 86-94       # longhand "Nicod"
+14 95-98,102,99-101  # "Schema [struck sign] dazu :", scheme rows A and underlined A|B|C, right "Bedeutung: A -> B&C"
+15 104-108,103,111-112  # "Hier werden A und B ... eliminiert."; the C (103, bottom row of the scheme) stands above the gap
+16 109-110     # "auf einmal", written a little lower inside line 15
+17 113-119,127-131  # "Implikation als Grundzeichen, unser Schema." and, far right, the addition "Darunter kommt U nicht vor" (bracketed to the end of line 18)
+18 120-126
+19 132-139     # cancelled letter inside the formula before U

@@ -1,0 +1,26 @@
+# page 37 -- aligned by subagent
+0 X            # page number
+1 0-12
+2 13-15
+3 16-31
+4 F            # "rs -> u" (inside GAP 32)
+5 F            # "st -> v"
+6 F            # "uv -> w" with inference stroke
+7 F            # "rst -> w"
+8 F            # "ab -> r"
+9 F            # "bcd -> s"
+10 F           # "cd -> t"
+11 X           # inference stroke (horizontal rule) above line 12
+12! 33-37      # line starts with formula "abcd -> w." (GAP 32, not transcribed), then "Vorteil der direkte Fortsetzung."
+13 38-50       # ends ", wenn er" (comma visible, not in transcription)
+14 X           # underline stroke below "Begriff des Satzsystems"
+15 51-70       # ends ", wenn er" again (same outlines as end of line 13)
+16 71-87       # small cancelled blob before "Vorderglied", correction "im" written above
+17! 88-97      # short struck-out word at line start has no token; transcriber's reading "in ab wendnts?" uncertain
+18! 98-106     # two struck-out words at line start have no tokens
+19 107-110
+20! 111-115    # struck-out longhand "ab" before "(" has no token
+21 116-129
+22 130-146     # small cancelled blob before the opening quote
+23 147-157
+24 158-163

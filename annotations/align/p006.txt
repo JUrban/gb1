@@ -1,0 +1,21 @@
+# page 6 -- aligned by subagent
+0 X            # page number
+1 0-7          # "hat A->B den Wert „wahr“."
+2 U            # struck-out draft of the horse example (shorthand with 5), not in the transcription
+3 U            # struck-out interlinear correction belonging to the draft in line 2
+4 U            # "11 Füsse“" = end of the abandoned draft sentence of line 2 (not struck, but no tokens; 21-22 are in line 7)
+5 X            # tiny cancelled mark
+6 U            # second struck-out draft of the example (with 5 ... 8), not in the transcription
+7 8-23         # "(... 5 Füsse) -> (... 11 Füsse)"; "Füsse" twice rewritten above/below a cancelled outline
+8 24-39        # "(... 5 Füsse) -> (... 8 Füsse)"; outline before 8 overwritten
+9 40-49
+10 50-53,60-65 # "Rechengesetze für &, v." and, to the right (bracketed insertion), "A&(B&C) ... (A&B)&C"
+11 104-106,54-59  # marginal "Entsprechend für v" at the far left, then "A&B dieselbe Wahrheitsfunktion wie B&A."
+12 66-73
+13 74-89       # "hat^" is an editorial supplement; the final period is not visible
+14 90-98
+15 99-103
+16 107-120     # two statements side by side: "A & wahr ... A" and "A & falsch ... falsch"
+17! 121-136    # right half: "hat stets den Wert" is written as ditto marks under line 16, then „wahr“
+18 137-139     # struck-out "andere dualistische Methode"
+19 140-153     # longhand "!" and "+, ."

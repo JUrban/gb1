@@ -1,0 +1,28 @@
+# page 53 -- aligned by subagent
+0 X            # page number
+1 0-1
+2 2-3
+3 4
+4! 5-20        # "Individuenvariable" (20) is split: "Individuen" ends line 4, "variable" starts line 5
+5! 21-33       # begins with the second half ("variable") of token 20
+6 34-43
+7 48           # marginal note right of the formula: "sukzessive"
+8 44-47
+9 49-50        # marginal note continued: "Einsetzungen!"
+10 51-56
+11 57
+12 58-68
+13 69-71       # "Axiome" is written raised at the right, above "Formeln" of line 14
+14 72-79
+15 80-83
+16 84-86
+17! 87-88,91   # "1)  Implikation" + a struck-out word that has no token
+19 89-90       # "Für die", written a little lower between "1)" and "Implikation", with underline
+18 105-107     # first entry of the brace list at the right margin
+20 92-104,108-110   # ... "Insbesondere {" + second brace entry "Vertauschung von Vordergliedern"
+21 116-118,111-115  # left: "Ferner Kettenschluss."  right: third brace entry (two rows)
+22 X           # underline stroke
+23! 119-131    # one small (cancelled?) outline before the opening quote has no token
+24 132-144     # final period not visible
+25! 145-156,158-159  # outline of "zwei" (157) was cut off into line 26
+26! 157        # long underline + the outline "zwei" belonging to line 25

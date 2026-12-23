@@ -1,0 +1,21 @@
+# page 89 -- aligned by subagent
+0 0-5
+1 X            # page number
+2 6-20
+3! 21-31       # struck-out outline after the formula has no token; "dann und nur dann" is inserted below the line (inside this box)
+4! 32-38       # at the right an extra formula (Ex)(Phi(x) & Psi(x)) that is not in the transcription
+5 39-49
+6 50-55
+7 56-66
+8 67-81
+9 82-93
+10 94-99
+11 100-112
+12 113-123
+13! 124-126    # left: "Element vorkommt."; right: a parenthetical remark („identisch" ... : ...) that is not in the transcription
+14! 127-136    # one or two further outlines at the line end (start of a cancelled passage?) have no token
+15! 137-140    # first half of the line is heavily struck-out text without tokens, then: . „erfüllbar(keit)."
+16 141-150
+17 151-160
+18 161-175
+19 176-186

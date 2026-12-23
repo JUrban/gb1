@@ -1,0 +1,23 @@
+# page 118 -- aligned by subagent
+# token 49 ("Erst?") left unassigned: line 7 shows only four outlines ("wir haben die Formel"); the uncertain word may stem from the cancelled end of line 6
+0 X            # page number
+1 0-8
+2 9-13
+3 14-19
+4! 20-25       # a struck-out formula "(EX)(x)(A(x))" before the final formula has no token; final period not visible
+5 26-40
+6! 41-48       # after the colon a struck-out passage (about 5 outlines, ending in "Formel") without tokens
+7! 50-53       # four outlines; token 49 "Erst?" has no clear counterpart
+8 54
+9 55-65
+10 66-76
+11 77-81
+12! 89-91      # interlinear insertion "bzw der Erfüllbarkeit"; the image also holds the larger part of "Allgemeingültigkeit" (88) of line 13
+13! 82-88,92-96  # "Allgemeingültigkeit" (88) is cut: only its beginning is in this image, the rest in line 12
+14 97-103
+15 104-113
+16 114-120
+17! 121-125    # cancelled letter before the formula and a struck-out word after it (no tokens); "(x)(y)" below belongs to the formula of line 18
+18 126-127
+19 128-134
+20 135-136

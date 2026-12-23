@@ -1,0 +1,19 @@
+# page 1 -- aligned by subagent
+0 X            # archive stamp "Hs 973:212"
+1 X            # page number
+2 0-12         # ends with "mathematische Logik" (wavy Logik outline)
+3 13-21        # "... symbolische Logik, oder Logik-Kalkül bezeichnet." (ms. has a comma after Logik)
+4 22-33        # "theoretische Logik" underlined; a tiny struck-out sign after the comma (no token)
+5 34-47        # starts with "Analogie" (two dots + Logik wave), period before "In der Tat"
+6! 48-53,58-60 # struck-out word after "logischen" (no token), replaced by insertion line 7
+7 54-57        # insertion below line 6
+8! 61-73       # struck-out sign after "physikalischen"; "Erscheinungen und" (70-71) is written below the line inside this box
+9! 74-86       # struck-out word at the line end without token
+10 87-95
+11! 96-106     # struck-out sign at line start (no token), another cancelled stroke before "schaffen"
+12! 107-119    # blotted mark at the line end, probably a first "an" that is rewritten at the start of line 13
+13! 120-124,126-131  # "logische" (125) is inserted below "Schliessen" and was segmented with line 14
+14 132-133,125 # "hinzusehen ." plus the interlinear insertion "logische" (belongs to line 13)
+15 U           # completely struck-out false start, no tokens (same two outlines as "Dieser Gedanke" at the top of p. 2)
+16 134-143     # ends with struck-out "und Physik"
+17 144-153

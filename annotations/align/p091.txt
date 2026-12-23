@@ -1,0 +1,24 @@
+# page 91 -- aligned by subagent
+# tokens 156-157 ("Dann ist") are two tiny signs written left of line 14, between lines 13 and 14;
+# they lie outside the box of line 14 (the "ist" sign is caught at the bottom edge of box 13) -> left unassigned
+0 X            # page number
+1 0-9
+2 10-18,24-30
+3 19-23        # interlinear insertion "(für jeden Individuenbereich)" below "identisch wahren"
+4 31-45
+5! 46-57       # after ";" a small blotted (cancelled?) sign at the line end without token
+6! 58-71       # starts with a crossed outline that has no token; "y" = bzw (same sign as in line 12)
+7! 72-85       # line starts with a struck-out word (no token)
+8 86-90
+9 91-100
+10 101-117     # "ableitbar" written above a struck-out outline
+11 118-132
+12! 133-145    # after "Variable" a cancelled blot and one small sign (als? / All-) at the line end; transcription possibly lacks a word here
+13! 146-155    # "Allvariable": the outline "variable" starts this line, the "All" part may be the last sign of line 12; stray sign of "Dann ist" at bottom edge
+14 158-166     # underline at right separates the formulas 193/194 written below
+15! 167-172,175-176,193   # segmentation mixes: small underlined insertion top left, beginning of the row "der in der ? ... hinzu", ". )" and at the right formula 193
+16! 173-174    # rest of the same row: "gefügten Beschränkungen" (left part of the row is in box 15)
+17 194
+18 177-185
+19 186-191
+20! 192        # only a tiny fragment of the second formula row, which is cut off at the bottom page edge

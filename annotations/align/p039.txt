@@ -1,0 +1,26 @@
+# page 39 -- aligned by subagent
+# NOTE: the transcription seems to have an eye-skip between two "erfüllt, weil":
+# line 9 ends "... erfüllt, weil <1 sign>", line 10 (formulas a_k, k>=6 and ~10 shorthand signs)
+# ends again "... erfüllt, weil", line 11 starts "sie ja nur ...".  Line 10 has no tokens.
+0 X            # page number
+1 0-11
+2 12-22
+3 23-28
+4 29-39
+5 40-56
+6 57-63
+7 64-85        # "Element" written above a struck-out outline
+8 86-93
+9! 94-97       # formula a_0...a_{k-1} -> a_k, k = 1,...,4 + "erfüllt, weil" + one more sign (die?) at the line end that is not in the transcription
+10 U           # not in the transcription (no gap token): "<sign> a_k dieser Ding gehören .. , für k >= 6 .. auch erfüllt, weil"
+11 98-117
+12 118-126
+13! 127-130    # between "Beispiel." and p/q a struck-out formula without token
+14 132-134     # "von London." (longhand, underlined), left below line 13
+15 131         # p = 0,1,...,q, right below line 13
+16 F           # gap: a_{p/q} -> a_{p'/q'} | p/q < p'/q' ; also contains ~4 shorthand signs (für ... ) not transcribed
+17 F           # gap: a_{3/4} -> a_{7/8}
+18 F           # gap: the index 7/8 of line 17
+19! 136-144    # token 140 "Strichungsverfahren" is two outlines; only the first (heavy) one is in this box, the second (-verfahren) is written lower = line 20
+20 U           # second outline (-verfahren) of token 140, which is assigned to line 19 (a token cannot be given twice)
+21 X           # stray blot

@@ -1,0 +1,20 @@
+# page 64 -- aligned by subagent
+0! 10-14       # box holds the page number "64." (left) AND the right half of the insertion above line 2: "des Allzeichens oder Seinszeichens."
+1 6-9          # left half of the insertion: in „Bereich“ (with insertion curve)
+2 0-5
+3 15-20
+4 21-31
+5 32-39
+6 40-48
+7 49-58
+8! 59-66       # line ends with a heavily struck-out outline that has no token
+9 67-77
+10 78-91
+11 92-105
+12 106-122
+13 123-135
+14 136-145
+15 146-156
+16 157-159
+17 160-163
+18 164-166

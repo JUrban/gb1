@@ -1,0 +1,25 @@
+# page 23 -- aligned by subagent
+0 X            # page number
+1 0-3
+2 4-11
+3 12-17
+4 18-27
+5 28-34
+6 35-39
+7 40
+8 41
+9 42-56        # "usw." written as abbreviation
+10! 57-63      # struck-out word (with arrow) between "ist"/"eine" and "Prämisse" has no token
+11 64-68
+12 69-78
+13 79-81
+14 82-86
+15 87-95
+16 96-100
+17 101-103     # insertion "alle solche Formeln" above the right half of line 18
+18 104-110
+19 X           # long separating stroke under line 18
+20 115-121,111-113   # left: "Aber ... ableitbar"; right (continuation of line 18, fenced off by a curve): "Schlußschema) ableitbar"
+21 X           # the curved fence stroke; the final period (token 114) sits at its end
+22! 122-139    # struck-out word under "Prämissen" has no token (see NOTE 129)
+23 X           # fragment ("Implikations-") of the unsegmented last line "2.) Weglassung ... sind." (tokens 140-156), cut off at the page bottom

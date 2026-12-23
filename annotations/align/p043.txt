@@ -1,0 +1,25 @@
+# page 43 -- aligned by subagent
+0 X            # page number
+1 3-4,6        # segmentation split of the first text line: only the raised outlines "hatten den ... Aristotelischen" ("speziellen" hangs below, is in line 2)
+2 0-2,5,7-11   # rest of the first text line: "Nachträge: Wir ... speziellen ... Beweis so angerichtet, dass"
+3 12-22        # stray dot at far left
+4 23-35
+5 36-42
+6 43-50
+7 51-55        # written to the right of line 6, slightly lower
+8! 56-67       # struck-out word after "Gocklenischen" has no token; "Beweis" written above it (partly cut off at top)
+9 68-73        # trailing dash after the period
+10 74-84       # "als" written above a small cancelled sign (top edge of the line image)
+11! 85-96      # one outline more than tokens: between "nur" and "triviale" stands the same outline as "entweder" on p.37 line 1 -> transcription probably omits "entweder"
+12 97-105      # period after "auftreten" visible, not in transcription
+13 106-113
+14 114-118     # small cancelled blob at line end
+15 119
+16 120
+17 121
+18 122
+19 123-127
+20 128-144     # unread outline after "Axiome" = the two "?" tokens
+21 145
+22! 146-158    # struck-out outline after "Nun" has no token
+23 159-160

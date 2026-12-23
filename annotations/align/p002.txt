@@ -1,0 +1,16 @@
+# page 2 -- aligned by subagent
+0 0-12         # box also contains the page-number circle at the far left; longhand "Descartes"
+1 13-23
+2 24-34
+3 35-47
+4 48-53        # starts with the stroke "nicht"
+5 54-65        # longhand ": 1)"
+6 66-77        # "falsche Vorstellung" struck out after "die"
+7 78-86
+8 87-98        # "können ." at the far left, then the struck-out row "Nun kann ... Geometrie"
+9! 99-111      # struck-out row "oder der Physik ... ist."; the box also holds a third struck-out row without tokens, and the line image is clipped (left/top part cut)
+10 X           # fragment below the third struck-out row, line image practically empty
+11 112-123     # "Abkürzung" = same outline (with dot) as "abkürzen" in line 7
+12 124-133     # ends ", dass"
+13 134-145     # after the comma only three short outlines for "brauchen wir durch das" -- "brauchen" looks doubtful
+14 146-155

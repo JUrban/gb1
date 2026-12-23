@@ -1,0 +1,30 @@
+# page 24 -- aligned by subagent
+0 X            # page number
+1 X            # curved stroke under the page number
+2! 0-10        # small blotted (cancelled) sign between "Der" and "Bereich" without token
+3 11-20
+4 21-23
+5 33           # "können", written raised after IV; the box also holds the top bar of the numeral IV of line 6
+6 24-32
+7 34           # "keine", right end of the same row, written lower
+8! 35-45       # small blotted (cancelled) sign between "allein" and "gebildete" without token
+9 X            # top bar of the numeral V at the end of line 11
+10 X           # top bar of the numeral I of line 11
+11 46-59
+12 60-61
+13 68-74       # continues line 14 to the right; box begins with the top bar of the numeral V (token 67)
+14 62-67
+15 75-81
+16 82-85
+17 86-87
+18 88-94
+19 95-96       # "Beweis durch" added at the left margin, joined by a curved stroke to "Wertung" in line 20
+20 97-100
+21 101
+22 103-106,102 # left: "Ausgezeichneter Wert w."; right: third row of the formula block (u -> f = f)
+23 107-110
+24 111
+25 117-125,112 # left: "Die aus I, II, III, IV"; right: last row of the &,v definition
+26 126-133,113-116   # left: "ableitbaren Formeln ... Wert w."; after the big bracket: "Definition von ~."
+27 134-136
+28 137-141

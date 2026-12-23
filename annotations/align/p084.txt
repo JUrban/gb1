@@ -1,0 +1,22 @@
+# page 84 -- aligned by subagent
+0 X            # page number
+1! 0           # bracket around the page number plus the small first outline "Einer" of line 2
+2 1-9
+3 10-16
+4 17-28
+5 29-43
+6 44-53
+7 54-68
+8 69-81
+9 82-95
+10 96-112
+11 113-127
+12 128-135
+13! 136-138    # "Beispiel:" + first half of formula token 138; formula continues on line 14
+14 F           # second half of formula token 138: "--> (x) A(x)" (with a struck-out "(Ex)")
+15! 139        # first half of formula token 139; continues on line 16
+16 F           # second half of formula token 139: "--> A_1 & A_2"
+17 140-150
+18 151-153
+19 154-168
+20 169-171

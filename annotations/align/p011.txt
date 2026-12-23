@@ -1,0 +1,22 @@
+# page 11 -- aligned by subagent
+0 X            # page number
+1 X            # page-number circle
+2 0-5
+3 6            # formula-only line
+4 7-12
+5 X            # horizontal rule
+6 13-22        # "S, T, ..." in the middle
+7 23-33        # "( ... ) ." then "Wahrheit, Falschheit objektiv bestimmt."
+8 34-39        # small struck-out sign at the line start (no token)
+9 40-52
+10 53-68
+11 69-82
+12 84-85       # "seien Abhängigkeiten" (same dotted outline as "Abhängigkeit" in line 11)
+13 83          # the tiny first outline "Es" of line 12, segmented separately
+14! 86         # first row "A(S1,S2,...Sn)" of the array plus the word "gegeben" right of the brace; token 86 is the whole array incl. lines 15 and 16
+15 F           # rows "B( - - - )" and the dot of the array, part of token 86 (cannot be assigned twice)
+16 F           # last row "C( ---- )" of the array, part of token 86
+17 87-92
+18 93-109      # a descender of "aus diesen" touches "Abhängigkeit" of line 20; a fragment of that outline is at the bottom edge of this line image
+19 117         # raised outline "entlegen" of line 20, segmented separately
+20! 110-116,118-123  # the outline of "Abhängigkeit" (114) is missing in the line image except for its dot (blob went to line 18); gap for "entlegen" (line 19)

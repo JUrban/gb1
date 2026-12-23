@@ -1,0 +1,25 @@
+# page 45 -- aligned by subagent
+0 X            # page number
+1 X            # circle stroke around the page number
+2 0-4
+3! 11-14       # interlinear insertion above the two struck-out outlines of line 4: "steht" / "gibt die"; the comma is written after "gibt die", not between
+4! 5-10,15-20  # two struck-out outlines after "für sich" (replaced by the insertion of line 3) have no tokens
+5 21
+6 22-36
+7 37-54        # "Deutung der" is written above the line (inside this box)
+8! F           # only the negation bar: last symbol of formula token 57, whose other symbols "&, v," are on line 9
+9! 55-58       # formula 57 continues with the bar segmented as line 8; the final period lies outside the box
+10 62          # interlinear insertion "direkt" above line 11
+11 59-61,63-71
+12 72-87
+13 88-96       # a dash follows the final period
+14 97-107      # one small cancelled sign after "Allgemeinheit"
+15! 108-119    # line begins with two struck-out outlines without tokens; "?" (112) is not visible as a sign
+16 120-122
+17 123         # with a final period
+18! 124-130    # struck-out outline(s) at the line start and a cancelled letter before the second formula (no tokens)
+19 131-139     # final period not visible
+20 140-156
+21 157-172
+22 173-180
+23 181-192     # begins with the period (181) that closes the quotation of line 22; final period cut off / not visible

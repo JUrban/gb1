@@ -1,0 +1,23 @@
+# page 97 -- aligned by subagent
+0 X            # page number
+1 0-14         # part of the page-number bracket intrudes at the right end
+2! 15-19       # "vor den Seins[zeichen] stehen." ; the half "-zeichen" of token 17 was segmented into line 3
+3 X            # underline (rule) below line 2, fused with the "-zeichen" part of "Seinszeichen" (token 17)
+4 20-28
+5 29-41
+6! 42-51       # starts with a struck-out formula "(x)A(x).." without token
+7 52-61
+8 62-67
+9! 68-73       # "ist überführt (wie)" (69-71) written as two ditto marks
+10 74-75
+11 76-88
+12 89-103
+13 104-106
+14! 117        # interlinear insertion "Konjunktions-" above the end of line 15 (first half of token 117)
+15! 107-116,118   # "... Jedes [Konjunktions-]glied muss": the "-glied" half of token 117 stands on this line
+16 119-130
+17 131-135
+18 136-140
+19 X           # struck-out formula "A v B-bar v ...", not in transcription
+20 141
+21 142-147

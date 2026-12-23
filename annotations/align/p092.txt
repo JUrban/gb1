@@ -1,0 +1,23 @@
+# page 92 -- aligned by subagent
+0 X            # page number
+1 0-11         # top row up to "dass die"; the hook "Formel" (12) fell into segmented line 2
+2! 13-17,12    # lower right row "keine freien Variablen enthält." ; the big hook at the right end is "Formel" (12) of the row above
+3 18
+4! 19-25       # "A sei ein Ausdruck ohne All- und" + first half "Seins-" of token 26 at the line end
+5! 26          # only the second half "-zeichen." of "Seinszeichen" (dropped below the line end)
+6 27-33
+7 34-40
+8 41-55
+9 56-68        # ends "... von Paaren"; overflow continues below right (in line 10 image)
+10! 75-82,69-73   # main row "Mengenoperationen: ... Komplementmenge." ; upper right, set off by a curved stroke: overflow of line 9 "von Tripeln und so weiter"
+11 74          # only the period after "und so weiter"
+12 83-96
+13 97
+14 98-101
+15 102-110
+16 111-115
+17 116-127
+18 U           # NOT in transcription: "(?) . Ableitbarkeit von A_1 & ... & A_k --> S." (shorthand + formula)
+19! 128-138    # starts with a struck-out word without token
+20 139-152
+21! 153-160    # "Problem der" (158-159) is written as ditto marks; 161-163 "Bzw der Widerspruchsfreiheit" is cut off at the bottom page edge, not segmented

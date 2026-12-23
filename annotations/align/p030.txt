@@ -1,0 +1,20 @@
+# page 30 -- aligned by subagent
+0 X            # page number
+1 0-11         # ink seems to have an extra "von" before "0 bis 1" (not in transcription)
+2 12-13
+3 14-27
+4 28-42        # vertical marginal stroke at the left of lines 3-5 is inside this box
+5! 43-54       # starts with a struck-out word without token
+6 55-65
+7! 66-78       # one extra blotted/cancelled outline after the first comma (no token)
+8 79-89
+9 90-95
+10 96-100
+11! 101-110    # starts with a struck-out word without token
+12 111-121
+13 122-132     # ends "Unter diesen eines" (two outlines)
+14 133-140
+15 141-149
+16! 150-169    # starts with a small blotted/cancelled sign without token
+17 170-179
+18 180-183

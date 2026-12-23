@@ -1,0 +1,165 @@
+"""Train the CTC line recogniser.
+
+Example:
+  python src/htr/train.py --out models/base1 --epochs 150
+Data: hand/auto-aligned Bernays lines (annotations/align) minus dev/test pages,
+plus optional extra JSONL sets (--extra path[:weight]) with fields img,text.
+"""
+from __future__ import annotations
+
+import argparse, json, math, os, random, sys, time
+
+import numpy as np
+import torch
+import torch.nn.functional as F
+from torch.utils.data import DataLoader
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from htr.charset import VOCAB, decode, normalize  # noqa: E402
+from htr.data import BucketSampler, LineSet, bernays_items, collate, DEV_PAGES, TEST_PAGES  # noqa: E402
+from htr.metrics import cer, wer  # noqa: E402
+from htr.model import CRNN  # noqa: E402
+
+ROOT = "/project"
+
+
+def greedy(logits, lens):
+    out = []
+    am = logits.argmax(-1).cpu().numpy()
+    for k in range(am.shape[0]):
+        seq = am[k, : int(lens[k])]
+        prev, ids = 0, []
+        for c in seq:
+            if c != prev and c != 0:
+                ids.append(int(c))
+            prev = c
+        out.append(decode(ids))
+    return out
+
+
+@torch.no_grad()
+def evaluate(model, items, dev, bs=32):
+    model.eval()
+    ds = LineSet(items, train=False)
+    import cv2
+    widths = [cv2.imread(it["img"], 0).shape[1] if "arr" not in it else it["arr"].shape[1] for it in items]
+    dl = DataLoader(ds, batch_sampler=BucketSampler(widths, bs, shuffle=False), collate_fn=collate, num_workers=2)
+    hyp = {}
+    for X, xl, Y, yl, idx in dl:
+        with torch.autocast("cuda", dtype=torch.bfloat16):
+            lg = model(X.to(dev))
+        for i, h in zip(idx.tolist(), greedy(lg.float(), model.out_len(xl))):
+            hyp[i] = h
+    pairs = [(hyp[i], items[i]["text"]) for i in range(len(items))]
+    return cer(pairs), wer(pairs), pairs
+
+
+def load_extra(spec):
+    path, _, w = spec.partition(":")
+    items = [json.loads(l) for l in open(path, encoding="utf-8")]
+    for it in items:
+        it["text"] = normalize(it["text"])
+    items = [it for it in items if it["text"]]
+    return items, float(w) if w else 1.0
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--epochs", type=int, default=150)
+    ap.add_argument("--bs", type=int, default=24)
+    ap.add_argument("--lr", type=float, default=1e-3)
+    ap.add_argument("--wd", type=float, default=1e-2)
+    ap.add_argument("--width", type=int, default=64)
+    ap.add_argument("--rnn", type=int, default=256)
+    ap.add_argument("--layers", type=int, default=3)
+    ap.add_argument("--drop", type=float, default=0.2)
+    ap.add_argument("--hstride", type=int, default=2)
+    ap.add_argument("--aug", type=float, default=1.0)
+    ap.add_argument("--init", default=None)
+    ap.add_argument("--extra", action="append", default=[], help="jsonl[:sampling weight per item]")
+    ap.add_argument("--no-bernays", action="store_true")
+    ap.add_argument("--heldout", default=None, help="comma list of pages to hold out in addition to dev/test (k-fold)")
+    ap.add_argument("--eval-pages", default=None, help="comma list; default: DEV_PAGES")
+    ap.add_argument("--steps-per-epoch", type=int, default=0)
+    ap.add_argument("--seed", type=int, default=0)
+    args = ap.parse_args()
+    os.makedirs(args.out, exist_ok=True)
+    torch.manual_seed(args.seed); random.seed(args.seed); np.random.seed(args.seed)
+    dev = "cuda"
+
+    eval_pages = [int(x) for x in args.eval_pages.split(",")] if args.eval_pages else DEV_PAGES
+    held = set(TEST_PAGES) | set(DEV_PAGES) | set(eval_pages)
+    if args.heldout:
+        held |= {int(x) for x in args.heldout.split(",")}
+    train_items, weights = [], []
+    if not args.no_bernays:
+        b = [it for it in bernays_items() if it["page"] not in held]
+        train_items += b; weights += [1.0] * len(b)
+    for spec in args.extra:
+        items, w = load_extra(spec)
+        train_items += items; weights += [w] * len(items)
+        print(f"extra {spec}: {len(items)} items")
+    dev_items = bernays_items(pages=eval_pages, include_approx=False, include_formula_only=False)
+    print(f"train items {len(train_items)}  dev items {len(dev_items)} (pages {eval_pages})", flush=True)
+
+    model = CRNN(VOCAB, args.width, args.rnn, args.layers, args.drop, args.hstride).to(dev)
+    if args.init:
+        sd = torch.load(args.init, map_location="cpu")["model"]
+        print("init:", model.load_state_dict(sd, strict=False))
+    print("params %.1fM" % (sum(p.numel() for p in model.parameters()) / 1e6))
+
+    import cv2
+    widths = []
+    for it in train_items:
+        if "w" not in it:
+            it["w"] = cv2.imread(it["img"], 0).shape[1]
+        widths.append(it["w"])
+    ds = LineSet(train_items, train=True, aug_strength=args.aug, seed=args.seed)
+    n_ep_items = args.steps_per_epoch * args.bs if args.steps_per_epoch else len(train_items)
+    wsum = np.array(weights) / np.sum(weights)
+    steps_per_epoch = math.ceil(n_ep_items / args.bs)
+    opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.wd)
+    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=args.lr, total_steps=args.epochs * steps_per_epoch + 10, pct_start=0.1)
+    log = open(os.path.join(args.out, "log.jsonl"), "a")
+    json.dump(vars(args), open(os.path.join(args.out, "args.json"), "w"), indent=1)
+    best = 9.9
+    rng = np.random.RandomState(args.seed)
+    t0 = time.time()
+    for ep in range(1, args.epochs + 1):
+        model.train()
+        sel = rng.choice(len(train_items), size=n_ep_items, replace=True, p=wsum) if (args.steps_per_epoch or len(set(weights)) > 1) else rng.permutation(len(train_items))
+        sub = torch.utils.data.Subset(ds, sel.tolist())
+        sampler = BucketSampler([widths[i] for i in sel], args.bs, shuffle=True, seed=ep, max_px=args.bs * 1300)
+        dl = DataLoader(sub, batch_sampler=sampler, collate_fn=collate, num_workers=12, persistent_workers=False)
+        tot = n = 0
+        for X, xl, Y, yl, _ in dl:
+            X = X.to(dev, non_blocking=True)
+            with torch.autocast("cuda", dtype=torch.bfloat16):
+                lg = model(X)
+            lp = F.log_softmax(lg.float(), -1).transpose(0, 1)
+            T = model.out_len(xl).clamp(max=lp.shape[0])
+            loss = F.ctc_loss(lp, Y.to(dev), T, yl, blank=0, zero_infinity=True)
+            opt.zero_grad(set_to_none=True)
+            loss.backward()
+            torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
+            opt.step(); sched.step()
+            tot += loss.item() * X.shape[0]; n += X.shape[0]
+        rec = dict(ep=ep, loss=tot / max(n, 1), lr=sched.get_last_lr()[0], t=time.time() - t0)
+        if ep % 5 == 0 or ep == args.epochs or ep <= 3:
+            c, w, pairs = evaluate(model, dev_items, dev)
+            rec.update(dev_cer=c, dev_wer=w)
+            if c < best:
+                best = c
+                torch.save(dict(model=model.state_dict(), args=vars(args), dev_cer=c, dev_wer=w), os.path.join(args.out, "best.pt"))
+                with open(os.path.join(args.out, "dev_best.txt"), "w") as f:
+                    for h, r in pairs:
+                        f.write(f"REF {r}\nHYP {h}\n\n")
+        print(json.dumps(rec), flush=True)
+        log.write(json.dumps(rec) + "\n"); log.flush()
+    torch.save(dict(model=model.state_dict(), args=vars(args)), os.path.join(args.out, "last.pt"))
+    print("best dev CER %.4f" % best)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,32 @@
+# page 51 -- aligned by subagent
+# tokens 112-157 ("Addition from p. 54": "Es ist besser ... ausgeschaltet werden.") are NOT on this page; the added text is written on page 54
+0 X            # speck inside the page-number circle
+1 X            # page number
+2 F            # "M -> P ... -(M & P-bar)" (GAP 2)
+3! 0-1         # "Ableitung von", then untranscribed formulas "+(S&M) ... +(S&M)" with an unread outline between them (GAP 2)
+4 F            # "+(S & P-bar)  +(S & P-bar)"
+5 F            # "-(M & S & P-bar)"
+6 F            # struck-out formula "(M&S&P-bar) v (M&S&P)"
+7 F            # cancelled "+ A" and an opening bracket (the shorthand that follows it is in no segmented line)
+8 F            # ": -(A & B)   -(A & B)"
+9 F            # "+(A)"
+10 F           # "A"
+11 F           # "+(A & B-bar)   -(A & B-bar)" with inference strokes
+12 F           # "-(A & B) , +(A & B)" with fence curve
+13 F           # "-(A) . )"
+14 F           # "+ A"
+15 3-6,8-12    # left: struck-out "Schlussweise nach Leibniz." (cancelled tokens); right: "des Buches von Hillebrand." ("Erwähnung" itself is in line 16)
+16 7           # "Erwähnung" with the long underline stroke
+17 X           # horizontal separator stroke
+18 13-25
+19 26-37
+20 38-53
+21 54-61       # a "<" stands before "(x,y)" (i.e. "<(x,y)"); formula token 57 lacks it
+22 62-70
+23 71-76
+24 84-87       # marginal "P. 54."
+25 77-81,83    # "Analogie zur algebraischen Identität:"; at far right the marginal shorthand word ("Hinzu") with a pointer stroke
+26! 82         # formula "(x+y)(x-y) = x^2 - y^2" plus pointer strokes and the insertion sign "F"; transcription has typo "(x - 2)"
+27 88
+28 89-109      # "also?" and "ist" are small insertions above the line
+29 110-111

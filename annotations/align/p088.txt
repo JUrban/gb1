@@ -1,0 +1,20 @@
+# page 88 -- aligned by subagent
+0 X            # page number
+1 0-11
+2 12-24
+3 25-34
+4! 35-46      # line starts with a struck-out word (no token), then "zeigen,"
+5 47-61
+6 62-64
+7 65-78        # "Erweiterung der Betrachtung" underlined; 69 is an editorial note
+8 79-90        # no final period visible in the ink
+9 91-101
+10 X           # double underline below "Wertverlauf"
+11 102-115
+12 116-129     # last formula looks like Phi(a) (transcription has \psi(a))
+13 130-134
+14 135-136
+15! 137-138,140-151   # "eindeutig" (139) is inserted below (seg. line 16); above "oder ... falsch" only "den Wert" seems inserted, no separate ink for 2nd "eindeutig" (146)
+16! 152-153,139       # "Ebenso (Ex)Phi(x)" + at right the insertion "eindeutig" (with brace) belonging to line 15
+17 154-167
+18 X           # underline below "Mengentheoretische Deutung"

@@ -1,0 +1,21 @@
+# page 25 -- aligned by subagent
+0 X            # page number
+1 0-14
+2 15-20
+3 21-32
+4 33-41
+5 42
+6! 43-57       # a cancelled outline after "diese" (no token). Transcription suspect: the outline at "die Logik" is identical to "die Negation" of lines 3 and 11; ink order seems "tatsächlich aber nicht die Negation charakterisieren"
+7 58-70        # one cancelled sign at the line start
+8 71-76
+9 77
+10 78          # with a final period
+11 79-96
+12 97-109
+13 110-116
+14 117-118
+15 119-126
+16 127
+17 128
+18 129-140
+19 141-150

@@ -1,0 +1,22 @@
+# page 113 -- aligned by subagent
+0 X            # page number
+1 0-6          # left half of the first written row
+2 7-13         # right half of the first row; a comma-like mark after "Stufe" is not in the transcription
+3 14-23        # left part of the second row
+4 24-29        # right end of the second row ("zweiten" underlined)
+5 30-32
+6 33-46        # "eine Formel" is written above a struck-out outline
+7! 47-57       # line ends with a struck-out outline (no token)
+8 58-70
+9 71-82
+10 83-90
+11! 91-101     # a struck-out outline after "die" (no token)
+12 102-108
+13 109-121
+14 122-131
+15 132-138
+16 139-147
+17 148-153
+18 154-161
+19 162-164
+20 165
