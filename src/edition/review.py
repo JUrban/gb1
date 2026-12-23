@@ -34,7 +34,7 @@ class Bank:
     def __init__(self, path: str, drop_worst: float = 0.3):
         recs = [json.loads(l) for l in open(f"{path}/index.jsonl", encoding="utf-8")]
         thr = float(np.quantile([r["logp_char"] for r in recs], drop_worst)) if recs else 0.0
-        self.path, self.by = path, {}
+        self.path, self.by, self._ex = path, {}, {}
         for r in recs:
             if r["logp_char"] < thr or r.get("approx"):
                 continue
@@ -44,10 +44,45 @@ class Bank:
         for v in self.by.values():
             v.sort(key=lambda r: -r["logp_char"])
 
+    def _consistent(self, recs):
+        """Order crops of one word by how well their shape agrees with the other crops of that word.
+        The alignment score alone lets through a few wrong cuts (a neighbouring outline, a longhand letter);
+        those differ from the rest, the right ones resemble each other."""
+        ims = [self.image(r) for r in recs]
+        keep = [k for k, im in enumerate(ims) if im is not None and im.shape[1] >= 3]
+        if len(keep) < 4:
+            return recs
+        wmed = float(np.median([ims[k].shape[1] for k in keep]))
+        ok = [k for k in keep if 0.6 * wmed <= ims[k].shape[1] <= 1.6 * wmed]
+        if len(ok) < 3:
+            ok = keep
+        W = int(max(ims[k].shape[1] for k in ok))
+        feats = []
+        for k in ok:
+            im = ims[k] if ims[k].mean() < 128 else 255 - ims[k]      # ink bright, background 0
+            canvas = np.zeros((im.shape[0], W), np.float32)
+            canvas[:, : im.shape[1]] = im
+            f = cv2.GaussianBlur(cv2.resize(canvas, (48, 24), interpolation=cv2.INTER_AREA), (0, 0), 1.5).ravel()
+            f = f - f.mean()
+            feats.append(f / (np.linalg.norm(f) + 1e-6))
+        S = np.array(feats) @ np.array(feats).T
+        score = (S.sum(1) - 1) / (len(ok) - 1)
+        order = sorted(range(len(ok)), key=lambda i: -score[i])
+        chosen = [recs[ok[i]] for i in order]
+        return chosen + [r for r in recs if r not in chosen]
+
     def exemplars(self, word: str, n: int = 4, not_page: int | None = None):
-        """Best-aligned crops of the word, from different pages where possible."""
+        """Crops of the word that are well aligned and agree with each other in shape, from different pages where possible."""
+        key = (word.strip(PUNCT), n, not_page)
+        if key not in self._ex:
+            self._ex[key] = self._exemplars(word, n, not_page)
+        return self._ex[key]
+
+    def _exemplars(self, word, n, not_page):
         out, seen = [], set()
         cand = [r for r in self.by.get(word.strip(PUNCT), []) if r["page"] != not_page]
+        if len(cand) > n:
+            cand = self._consistent(cand[:12]) + cand[12:]
         for r in cand:
             if r["page"] in seen:
                 continue

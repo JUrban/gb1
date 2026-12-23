@@ -1,0 +1,106 @@
+page	line	pos	reading	verdict	better	note
+30	1	1	hier	same		
+30	1	2	über	same		
+30	1	4	der	same		
+30	1	6	von	same		
+30	1	7	0	same		digit 0 (longhand), as the known 0 outlines; crop also shows the end of the preceding outline
+30	1	8	bei	different		stretch holds the end of the 0, a v-shaped outline whose right arm ends in a closed loop, and a digit 1; the bei outlines are an open tick with a long flat tail and no loop
+30	1	9	die	same		
+30	1	10	drei	same		
+30	1	12	0	formula		list of numbers 0, 1/2, 1; only its first symbol is the 0 of the known outlines
+30	2	1	genügen	same		
+30	3	1	man	same		
+30	3	2	kann	same		
+30	3	3	beweisen	similar		the single known outline begins with an extra tall looped stroke that the ink lacks (ink has only the two up-strokes); the rest is identical (long stroke, small loop, tail)
+30	3	5	es	similar		short hook just below the guide line, as p022; the other two known outlines sit above the line
+30	3	6	keine	same		
+30	3	7	endliche	same		underlined; ends in the crossed tick of the endliche outlines (the endlich crops are cut at the right)
+30	3	8	wertung	same		
+30	3	9	gibt	same		
+30	3	11	das	same		e-loop below the guide line after a tall stroke, exactly as p060
+30	4	1	die	similar		loop and stem as die, but with a detached small dash under the foot of the stem; margin line in the crop
+30	4	3	der	same		
+30	4	4	und	same		
+30	4	5	i	same		Roman numeral I (longhand); crop also shows the dash and the start of the next numeral
+30	4	7	ii	different	iii	stretch is "I - III )": the numeral before the bracket has three strokes under the bar, not two; the leading "I -" is not accounted for by the reading
+30	4	8	ableitbaren	same		
+30	4	9	formeln	same		
+30	5	3	mit	same		
+30	5	4	der	similar		small loop with stem to the lower right as der, but joined to the top of the right arm of the preceding outline, well above the guide line; stretch very narrow
+30	5	7	formeln	same		
+30	5	8	die	same		
+30	5	9	können	same		wavy stroke above the guide line as p092 and p114 (the p024 crop is mis-cut)
+30	5	10	ausgezeichneten	same		
+30	6	1	nun	same		
+30	6	2	das	different	da	open two-lobed epsilon shape with the waist on the guide line, no closed e-loop as in the das outlines; nearer to da p084 (two lobes) though larger and more open; could also be a longhand letter
+30	6	3	betrachtung	same		
+30	6	4	des	similar		short hook above the guide line, shape and height as the des outlines; the es outlines on sheet l03 look alike
+30	6	6	wird	similar		c-hook whose height lies between the wird outlines (above the guide line) and the wir outlines (on it); cannot separate the two
+30	6	7	eine	same		
+30	6	8	formel	same		
+30	6	10	als	similar		lead-in stroke with loop at the right end as als, but the loop is blotted and filled in
+30	7	1	ausgangsformel	same		ends in the closed hook of ausgangsformel, not the wave of ausgangsformeln
+30	7	3	und	same		crop also shows the preceding formula letter
+30	7	4	ist	same		
+30	7	5	diese	same		
+30	7	6	nicht	same		
+30	7	7	ableitbar	same		
+30	7	8	so	same		
+30	7	9	wird	similar		c-hook above the guide line as wird; the werden outline p002 is nearly the same
+30	7	10	jede	same		
+30	7	12	formel	same		
+30	8	1	ableitbar	same		followed by two dots (colon-like) rather than one
+30	8	2	nämlich	same		
+30	8	5	die	same		
+30	8	6	formel	same		
+30	8	7	und	same		
+30	8	9	eine	same		crop also shows the end of the preceding formula letter
+30	8	10	konjunktive	similar		the konjunktiver outline is nearly identical; the foot of the last stroke cannot be told apart
+30	9	1	normalform	same		
+30	9	2	für	same		
+30	9	4	dann	similar		e-loop with wavy tail; the denn outlines look the same
+30	9	5	ist	same		
+30	10	2	eine	similar		the dash matches eine, but the stretch also covers the script letter before it (formula symbol) that the reading does not account for
+30	10	3	identische	similar		the identischen outlines are indistinguishable from these; crop cut at the right
+30	10	4	formel	same		
+30	11	1	diese	same		stretch begins with a struck-out word; the outline after it is diese
+30	11	2	ist	same		
+30	11	4	ableitbar	same		
+30	11	5	auch	same		with the opening bracket
+30	12	1	ebenso	same		
+30	12	4	also	same		
+30	12	5	ist	same		sits lower against the guide line than the known outlines, as do its neighbours on this line
+30	12	6	mit	same		
+30	12	7	hinzunahme	same		
+30	12	8	von	same		
+30	12	10	auch	same		crop also shows the end of the preceding formula letter
+30	13	1	ableitbar	same		
+30	13	2	ebenso	same		
+30	13	3	jedes	same		
+30	13	5	von	same		
+30	13	6	der	formula		script letter with loop and crossbar (the F-like symbol of the formulas on l08, l10, l12), not the small der loop; the dar outline does not fit either
+30	13	8	eines	same		
+30	14	1	worin	same		
+30	14	3	zwei	same		
+30	14	6	glieder	same		
+30	14	7	auftreten	same		
+30	15	3	diese	same		
+30	15	4	formel	same		
+30	15	5	ist	same		
+30	15	6	ableitbar	same		
+30	15	7	mit	same		crop includes the opening bracket before the outline
+30	16	1	von	same		stretch begins with a heavy blotted or overwritten loop mark that the reading does not account for; the outline after it is von
+30	16	3	wir	similar		c-hook straddling the guide line as the wir outlines; wird differs only by sitting higher
+30	16	5	nun	same		
+30	16	7	und	similar		stretch is mostly formula letters (script A, C, E); the small s between C and E matches und
+30	17	1	sich	same		
+30	17	3	das	different	da	stretch is mostly formula letters; the outline at its right end is a small e-loop with a tail ending in a thick down-tick, as da p002; the das outlines have no such tail
+30	17	4	aber	same		
+30	17	5	ergibt	same		
+30	17	6	sich	same		
+30	17	8	und	same		crop also shows the end of the preceding formula letter
+30	17	9	hieraus	same		
+30	17	10	durch	same		
+30	18	1	einsetzung	same		
+30	18	2	jede	same		
+30	18	3	formel	same		ends in the small closed hook of formel, not the wave of formeln

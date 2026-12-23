@@ -1,0 +1,111 @@
+page	line	pos	reading	verdict	better	note
+45	2	1	alle	same		short stroke with bump and tail below the guide line, as in the alle outlines
+45	2	2	dinge	similar		loop + hump as in the dinge outlines; the ding outlines of the row cannot be told apart from them
+45	2	3	sind	same		first mark is the sind outline; the stretch runs on over the colon and the formula (letter with overbar, v)
+45	3	1	die	similar		interlinear insertion with three separate marks: a large looped b-like sign, an x-like crossed mark, then a small rho-like mark; only the last matches die, the first two are not accounted for by the reading
+45	4	1	die	same		
+45	4	2	formel	same		crop also shows the loop of the preceding die at the left
+45	4	3	die	same		crop is cut: it shows a comma and the left half of the mark; the complete rho-shaped mark is visible in the line image and in the crop of pos 4
+45	4	4	für	same		long slash reaching well below the line; crop also holds the loop of the preceding die
+45	4	6	des	struck		heavily struck-out words with an insertion written above them; no des hook visible
+45	4	7	allgemeine	similar		dot-loop, slash, 2-shape and long horizontal as in allgemeine, but the outline then ends in a long down-left stroke that no known outline has (same form at l07 pos 9); the word is underlined
+45	4	8	der	similar		right mark (tall c with small loop at the top) resembles p079_l17_w02; the known der outlines differ among themselves; left of it a small n-like zigzag with lead-in stroke is not accounted for
+45	4	10	prädikat	same		c, looped stroke and tall stroke with flag as in p051_l20_w12 (only one known outline; its leading blot is absent here)
+45	4	11	vermehrung	similar		wave and descending tail as in the single known outline, but the ink has a crossing loop before the descender
+45	4	12	sein	similar		small tilde with hump above the guide line, then a period; shape and height as sein, but it is only about half as long as the sein tildes of l06, so the short ein cannot be excluded
+45	6	1	aus	similar		S-shaped mark with heavy lower end like p044_l31_w03; the other two aus outlines are cut or look different
+45	6	2	dem	same		2-shaped mark above the guide line
+45	6	3	von	formula		only the faint opening bracket of the formula (thin slash and a dot in the cleaned image); no von outline
+45	6	5	sein	same		the tilde on the right is the sein outline; crop also holds the end of the formula and a short dash after the bracket that is not accounted for
+45	6	6	und	similar		small thin s-like stroke; the und and uns outlines are both close
+45	6	7	zugleich	same		only one known outline
+45	6	9	sein	same		tilde (cut at the right edge) after the formula end and a short dash
+45	6	11	das	same		e-loop below the guide line with the tail of the preceding tall stroke above it, as in p060_l06_w01
+45	6	13	sein	same		long tilde above the line = sein; not the in zigzag, longer and more waved than ein; crop also holds the formula end and a short dash
+45	7	1	bei	same		
+45	7	2	dieser	same		tall stroke with loop at the foot and small hook on the right
+45	7	4	wird	similar		c-shape sitting above the guide line as in the wird outlines; the wir outlines are the same c lying on the line, the ink is between the two but nearer wird
+45	7	5	in	unclear		heavy mark partly overlapped by the bracket line of the interlinear insertion; a zigzag (taller than the in outlines) directly followed by a rho-like loop; the same pair of marks stands at pos 13 and in l03
+45	7	7	schon	same		flag, long descender with narrow loop at the foot (foot visible in the colour crop)
+45	7	8	die	same		
+45	7	9	allgemeine	similar		begins exactly like allgemeine (dot-loop, slash, 2-shape, long horizontal) but ends in a long down-left stroke that neither the allgemeine nor the allgemein outlines have (same form at l04 pos 7)
+45	7	11	nicht	same		crop cuts the top of the slash
+45	7	12	aber	same		
+45	7	13	die	similar		two joined marks: a z-like zigzag (like the in outlines, but larger) and then a rho-like loop; only the rho part matches die, the zigzag is not accounted for
+45	9	1	deutung	same		
+45	9	2	von	same		
+45	11	1	wenn	same		
+45	11	2	wir	same		c-shape lying on the guide line as in the wir outlines
+45	11	3	also	same		
+45	11	6	satz	same		
+45	11	7	im	similar		2-shaped mark standing on the guide line, larger and wider than the im outlines; crop cut at the right
+45	11	8	so	same		crop also shows the end of the preceding 2-shaped mark
+45	11	9	der	similar		upright stem with closed loop at the top, closest to p079_l17_w02; the known der outlines are inconsistent with each other
+45	11	11	bekommen	same		
+45	11	12	in	different		small cup-shaped stroke with a blob at its right end, raised to the top of the line, then a comma; not the zigzag of in, which sits at or just below the guide line; the den outlines (raised hook) are cut and do not clearly match either
+45	12	1	so	same		
+45	12	2	müssen	same		flat oval with lead-in stroke below the guide line; only one known outline
+45	12	3	wir	same		c-shape crossing the guide line
+45	12	6	den	similar		short slightly waved dash above the guide line like p006_l01_w02; the other two den outlines are cut
+45	12	7	implikation	same		
+45	12	8	einer	same		
+45	12	9	ein	similar		flat stroke at the guide line as in ein, but it runs without a break into the looped mark of pos 10 and the crop is cut at the join; it could be the lead-in arm of that outline
+45	12	10	der	similar		loop with crossing tail like p041_l03_w01 (the other der outlines look different); joined on the left to the flat stroke of pos 9; not the deren outlines
+45	12	11	über	similar		small crossed mark as in the über outlines; its horizontal runs on into the following strokes of pos 12; crop cut at the right
+45	12	13	werden	similar		c-shape resting just above the guide line, then a period; cannot be told from the other c-shaped words by shape alone
+45	13	1	wir	similar		c-shape lying wholly above the guide line, whereas the wir outlines straddle it; crop cut at the right
+45	13	4	oder	same		
+45	13	6	mit	same		
+45	13	8	in	formula		the stretch holds a v-shaped symbol (the same v as between the letters of the formulas), a comma and a raised straight bar; no in zigzag; the bar is straighter and higher than the ein outlines
+45	13	9	anwenden	similar		wave, tall narrow loop, then an open c-like curve where the single known outline has a closed loop; the stretch also holds the period and a long dash at the line end
+45	14	1	die	same		
+45	14	3	ist	same		small zigzag above the guide line
+45	14	4	nicht	same		
+45	14	6	weil	same		only one known outline
+45	14	7	die	same		
+45	15	1	die	struck		struck-out words under a long horizontal line; no die mark
+45	15	2	aussagenkalkül	same		crop also shows the end of the struck-out word at the left
+45	15	4	oder	different		a curve leading into a flat horizontal oval (like a lying 6), then a period; the oder outlines are a hook plus an upright loop with a tail (as the ink of l13 pos 4)
+45	15	5	wir	similar		small angular c with flat base at or just below the guide line; smaller and lower than the wir outlines
+45	15	8	die	same		right mark; the c-like mark at the left edge belongs to the previous position
+45	15	9	negation	same		
+45	16	3	von	same		
+45	18	1	über	similar		a small raised crossed mark at the start resembles the über outlines; the rest of the stretch is a word struck out with two lines
+45	18	3	wir	similar		c-shape lying just below the guide line (the line holds formulas with overbars, so the guide line may be high)
+45	18	6	bzw	same		
+45	19	1	so	same		
+45	19	2	erhalten	similar		2-shape with loop and tall slash, closest to p056_l19_w01; the erhält outlines of the row cannot be told apart from the erhalten ones
+45	19	3	wir	same		c-shape crossing the guide line, then a colon
+45	19	4	alle	same		
+45	19	5	dinge	same		
+45	19	6	sind	same		
+45	20	1	das	same		
+45	20	2	ist	same		small zigzag above the guide line
+45	20	3	aber	same		
+45	20	4	nicht	same		
+45	20	5	das	same		
+45	20	8	gegenteil	same		only one known outline; a stroke of the preceding word enters the crop at the left; period follows
+45	20	9	das	similar		the loop is very flat, in the cleaned image almost a plain c (cf. the c-shaped wir marks); not the da outlines
+45	20	10	gegenteil	same		only one known outline
+45	20	11	von	same		crop cut at the right
+45	20	12	alle	similar		low quotation marks, then a flat stroke ending in a blob; lead-in stroke as in alle, but the blob sits at the very end as in the all outlines
+45	20	13	dinge	similar		thick loop + hump; the ding outlines of the row cannot be told apart from the dinge ones
+45	20	14	sind	same		
+45	21	1	einige	similar		the part after the quotation marks (long rising line ending in a small double hump) matches the single einige outline; before the quotation marks the stretch holds another outline (low hook rising into a tall slanted stroke) and a dot that the reading does not account for
+45	21	2	dinge	same		
+45	21	3	sind	same		crop also shows the start of the following slash and dash
+45	21	5	für	same		the long slash reaching below the line; the crop also holds the formula letter with overbar before it
+45	21	6	sich	same		
+45	21	8	bedeutung	same		initial stroke, e-loop and tall rising stroke; followed by a colon rather than a period
+45	22	1	alle	same		after low quotation marks; lead-in stroke, bump and short tail as in alle (the all outlines lack the lead-in stroke)
+45	22	2	dinge	same		
+45	22	3	sind	same		
+45	22	4	in	different		tiny hooked tick far below the guide line at the foot of the following slash (looks like a low comma or quotation mark); not the in zigzag and not the i outlines
+45	22	5	nicht	same		crop cuts the slash; a short dash follows it
+45	23	2	diese	same		stroke with loop at the foot and a small cross tick; no hook on the right as in the dieser outlines
+45	23	3	ist	same		small zigzag above the guide line
+45	23	4	das	same		
+45	23	6	aber	same		
+45	23	7	nicht	same		crop cuts the slash
+45	23	8	das	same		
+45	23	10	die	different		no separate die mark: the stretch covers only the first filled loop of the following long outline, which is joined to its tall stroke (the same long outline at l20 pos 7 begins with the same loop)

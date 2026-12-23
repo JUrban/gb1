@@ -1,0 +1,92 @@
+page	line	pos	reading	verdict	better	note
+53	1	1	aus	similar		small hooked mark at far left resembles the aus outlines (closest p037_l15_w00) but is flatter; the stretch also covers the formula (A -> B)
+53	2	1	bekommen	same		
+53	2	2	wir	same		c-shape sitting on the guide line
+53	4	1	bei	same		preceded by an opening parenthesis; the long tail runs into pos 2
+53	4	2	der	similar		small hooked downstroke attached to the end of the bei tail, like p039_l07_w01; loop not clearly closed; no separate mark above it as in dar
+53	4	4	für	same		
+53	4	5	individuenvariablen	same		
+53	4	6	hat	same		
+53	4	7	man	same		
+53	4	11	eine	same		short dash slightly above the guide line
+53	4	12	jede	similar		jeden outlines are nearly identical (only a taller first stroke); ink height fits jede
+53	4	13	individuen	same		
+53	5	1	variable	similar		tail after the peak is short as in variable; variablen outlines differ only by a longer wavy tail
+53	5	2	in	same		small z-like mark at the guide line matches in (not the long wave of ein); the crop also holds a tall slanted stroke with two cross bars to its left that neither pos 1 nor pos 2 accounts for
+53	5	3	einer	same		
+53	5	5	auf	same		
+53	5	6	eine	same		plain dash above the guide line; not the hooked form of den
+53	5	7	gewisse	same		only one known outline, but all strokes agree
+53	5	8	art	same		crop cuts the top of the tall upstroke
+53	5	9	von	same		crop includes the upstroke of pos 8 at top left; p072_l04_w01 crop is not usable
+53	5	12	ist	similar		tiny mark well above the guide line like the ist outlines; too small to resolve the strokes
+53	6	1	durch	same		crop cuts the tall loop at the right
+53	6	2	einsetzung	same		
+53	6	3	erhält	same		
+53	6	4	man	same		
+53	6	5	in	unclear		stretch shows only the left start of the outline of pos 6; there is no separate mark: a small zigzag that could be in is joined directly to the following strokes
+53	6	7	auch	same		crop cuts the top of the loop
+53	6	9	von	same		crop includes parts of neighbouring outlines
+53	6	10	variablen	same		long wavy tail, followed by a full stop
+53	9	1	einsetzung	similar		wave + loop + downstroke as in the known outlines, but the ink ends in a closed loop with a tail to the right where the known outlines end in a plain left hook (possibly a longer ending); followed by !
+53	10	1	für	same		
+53	10	3	wird	similar		c-shape raised above the guide line as in wird (wir outlines sit on the line); the c-shaped words differ only in height, and the ink is lower than two of the three wird outlines
+53	10	5	eingesetzt	similar		wave + short thick stroke + loop with lower loop as in the known outlines; the final upstroke is about twice as tall; followed by a colon, crop includes the end of pos 4
+53	12	2	elementare	similar		agrees with the single known outline up to the top; the ink ends in a flatter wavy tail to the right instead of a second hump with a short downstroke; elementaren has no known outline to compare
+53	12	3	theorien	same		only one known outline; tall stroke, k-like branch, v and hooked end agree
+53	12	4	werden	similar		c-shape above the guide line, within the range of the werden outlines; c-shaped words (wir/wird/werden) differ only in height
+53	12	5	wir	same		c-shape on the guide line, clearly lower than pos 4
+53	12	6	zunächst	same		
+53	12	7	die	same		crop cuts the loop; the full outline (loop on top, straight slanted stem) is visible in the line image
+53	12	8	formelvariablen	same		crop includes the end of pos 7 at left
+53	12	9	ganz	same		
+53	13	1	ausgangsformel	same		only one known outline, all strokes agree; followed by a colon
+53	13	2	axiome	similar		axiom outline is nearly identical; the tall final loop fits axiome
+53	14	1	formel	same		followed by a comma
+53	14	2	die	same		
+53	14	3	durch	same		crop cuts the tall loop at the right
+53	14	4	einsetzung	same		final downstroke shorter and more slanted than in the known outlines
+53	14	5	aus	same		wide s-shape with hooked top, like p044_l31_w03
+53	14	6	identischen	similar		identische outlines cannot be told apart from these; crop cuts the final crossed loop
+53	14	7	formeln	same		
+53	15	2	schlussschema	similar		same strokes, but written in two parts with a gap, and the ink ends in a clear round loop where the known outlines end in a small hook or blob; followed by a full stop
+53	16	1	abgeleiteten	similar	abgeleitete	after the tall peak the ink ends in a short straight foot as in abgeleitete (p037_l02_w00); the single abgeleiteten outline ends in a wavy hump with a tail
+53	16	2	regeln	same		long wavy tail, followed by a full stop
+53	17	1	1	same		longhand numeral 1 with closing parenthesis, not shorthand; agrees with the known crops
+53	17	2	implikation	same		the stretch also covers a struck-out outline further right that the reading does not account for
+53	20	1	jede	similar		tall slanted stroke with a small loop as in jede, but the ending turns downward (k-like) instead of the open loop with a tail to the right; sits lower than the known outlines
+53	20	2	formel	same		
+53	20	3	i	same		longhand capital I with top and bottom bar (Roman numeral), not shorthand; agrees with the known crops
+53	20	5	entspricht	same		crop includes the end of pos 4 at left
+53	20	6	eine	similar		plain short dash; it sits higher above the guide line than all three known outlines
+53	20	7	regel	same		followed by a full stop
+53	21	1	ferner	same		crop includes a stray dot and the start of the underline of pos 2-3
+53	21	3	schluss	same		underlined twice; crop includes the end of pos 2 at top left and a long blank stretch
+53	21	4	v	different		no V-shaped longhand letter here: the stretch covers blank paper and the left part of a bracketed two-row shorthand note; neither the v nor the iv crops match
+53	21	6	wir	different		ink is a tall slanted stroke joined to an h-like form with a descending tail (end of the bracketed note), not a c-shape; the short hooked tick of wie does not match either
+53	23	1	2	same		longhand numeral 2 with closing parenthesis, not shorthand; agrees with p065_l05_w00
+53	23	2	für	same		thin stroke starting at the guide line, like p065_l04_w02
+53	23	3	konjunktion	same		
+53	23	4	und	similar		small s-like mark crossing the guide line; slimmer than the wide s of aus seen on this page, heavier than the known und outlines
+53	23	5	disjunktion	same		followed by a colon
+53	23	7	gesetze	similar		short thick stroke + loop with lower loop as in the two known outlines; an underline crosses the outline; gesetz has no known outline; crop also shows a stroke with two cross bars at the right edge that neither pos 7 nor pos 8 accounts for
+53	23	8	ersetzungsregeln	same		in quotation marks; the crop starts with the extra stroke with two cross bars left of the opening quote
+53	24	1	3	same		longhand numeral 3 with closing parenthesis, not shorthand; agrees with the known crops
+53	24	2	für	same		
+53	24	3	konjunktion	same		
+53	24	4	und	similar		aus outlines are close; the ink is narrow and upright, which fits und rather than the wide s of aus; uns does not fit
+53	24	5	implikation	same		followed by a colon
+53	24	6	regeln	different	regel	the ink is short and ends in a thick blob right after the peak, as in the regel outlines; the long wavy tail of regeln is missing
+53	24	7	der	same		round e-like loop with stem, like p079_l17_w02
+53	24	8	importation	same		open base without the closed loop of implikation
+53	24	9	und	same		slim zigzag crossing the guide line
+53	25	1	4	same		longhand numeral 4 with closing parenthesis, not shorthand; the known crops show the 4 only
+53	25	2	schema	same		ink faint but all strokes visible
+53	25	3	der	similar		upright form with an open loop on top and a heavy foot; it looks more like the ink read as die on lines 12 and 14 than like the round e-like der of line 24; the row offers no die candidate
+53	25	4	konjunktion	same		
+53	25	5	und	similar		narrow upright mark with only a slight s-curve and a heavy lower end; crop includes the hook of pos 4
+53	25	6	disjunktion	same		followed by a comma
+53	25	7	auch	same		loop wider than in the known outlines
+53	25	8	bei	same		
+53	25	9	mehr	same		
+53	25	10	als	same		

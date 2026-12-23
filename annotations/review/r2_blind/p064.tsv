@@ -1,0 +1,115 @@
+page	line	pos	reading	verdict	better	note
+64	0	1	b	formula		ink is the page number '64.' with a closing flourish (longhand numerals), not the letter B of the known outlines
+64	0	2	des	same		mark itself matches; stretch starts far to the left over blank space (ink there in the colour crop belongs to line 1)
+64	0	3	allzeichen	same		
+64	0	4	oder	same		
+64	0	5	seinszeichen	similar		known outlines of seinszeichen and einszeichen look alike (wavy stroke + small loop + zeichen); cannot separate them
+64	1	1	im	same		larger than the known outlines; crop also shows part of the brace and the opening quotation mark
+64	1	2	bereich	similar		w + narrow rising loop as known; ink has an extra short horizontal tick at the lower right of the loop and is set in quotation marks; stretch also covers the long brace under the heading
+64	2	1	v	formula		longhand Roman numeral: colour crop shows 'IV.'; cleaned image keeps only 'V.' with the rule above it (this part equals known outline p022_l13_w00), the 'I' is lost
+64	2	2	umbenennung	same		matches p066_l13_w04; second known crop (p059_l05_w00) is mis-cut
+64	2	3	der	same		
+64	2	4	gebundenen	same		
+64	2	5	variablen	same		
+64	3	1	regel	same		
+64	3	2	der	same		
+64	3	3	vermehrung	same		only one known outline; stroke sequence matches, final descender has a closed loop on top instead of an open curve; word is underlined
+64	3	4	von	same		
+64	4	1	diese	same		dies has no known outline to compare
+64	4	2	ist	similar		small mark at the right height above the guide line, but flatter/more smeared than the z-like known outlines
+64	4	3	sowohl	same		matches p018_l02_w01; p010_l13_w00 is a different, flatter form
+64	4	4	bei	same		
+64	4	5	einsetzung	similar		body matches; final downstroke ends in a small loop/foot to the right, known outlines end in a plain left hook
+64	4	6	wie	same		
+64	4	7	bei	same		
+64	4	8	umbenennung	similar		body matches p066_l13_w04; final descender ends in a loop/foot to the right instead of the plain hook (same extra foot as on pos 5)
+64	5	2	hinzunahme	same		
+64	5	3	von	same		
+64	5	5	als	same		
+64	5	6	ausgangsformeln	same		
+64	6	1	wenn	same		
+64	6	2	keine	same		arc ends with the small foot to the right as in keine, unlike the plain thick end of kein
+64	6	3	eigenname	same		crop includes the comma
+64	6	4	keine	same		foot at the end as in keine
+64	6	6	und	same		
+64	6	7	keine	same		foot/up-tick at the end as in keine
+64	6	8	axiome	same		
+64	7	2	werden	same		raised c plus comma
+64	7	3	so	same		
+64	7	4	haben	same		
+64	7	5	wir	same		
+64	7	6	den	similar		small tilde high above the guide line; shape as p006_l01_w02 but sits higher; other two known crops are cut or unlike
+64	7	7	rein	unclear		ink: short tick, long straight stroke rising to the right, small step down at the end; the single known outline is a flat/descending wavy stroke of smaller size; slope and proportions differ, leaning different
+64	7	8	prädikatenkalkül	same		
+64	8	2	bemerkung	same		with colon; underlined
+64	8	3	unsere	same		
+64	8	6	des	same		
+64	8	7	prädikatenkalküls	same		
+64	8	8	ist	same		the small z-mark matches; the stretch also covers a following outline that is struck out (crossed through) and not accounted for by the reading
+64	9	1	anderes	same		only one known outline
+64	9	2	als	same		
+64	9	3	die	same		
+64	9	4	des	same		
+64	9	5	aussagenkalküls	same		
+64	9	6	wir	same		c on the guide line as wir, not raised as the wird outlines
+64	9	7	verfahren	same		
+64	9	8	hier	same		
+64	9	9	deduktive	similar		ink lacks the small hook at the bottom of the final thick downstroke that the single known outline shows; deduktiv has no known outline
+64	10	1	der	same		
+64	10	3	ist	same		crop also shows the tail of the previous word and the comma
+64	10	5	wir	same		
+64	10	6	hier	same		
+64	10	7	den	similar		tilde above the guide line, shape as p006_l01_w02 (a little larger and higher); other two known crops are cut or unlike
+64	10	8	begriff	same		
+64	10	9	der	same		
+64	10	10	identische	similar		matches, but the known outlines of identische and identischen cannot be told apart
+64	10	11	formel	same		
+64	10	12	nicht	same		
+64	11	1	in	same		z-like mark below the guide line as in the in outlines
+64	11	2	so	same		lower-left loop is filled to a blob
+64	11	4	weise	same		only one known outline
+64	11	5	das	different		ink is a closed loop on top of a long stem running far down to the lower left (like a slanted p); known das is an e-like loop without such a stem (p097), p060 has a loop below a tall stroke, p114 is a cut crop; fass/aas have no known outline
+64	11	6	können	similar		wavy mark high above the guide line as p092/p114, but with fewer undulations
+64	11	7	aus	similar		small angular s-squiggle on the guide line; thinner and smaller than aus p044; looks like the und marks elsewhere on this page (und not offered in this row)
+64	11	8	vier	same		long rising stroke with small pointed cap as p047_l01_w11, cap at the guide line (vor outlines sit lower); crop includes the mark of pos 7 at left
+64	11	10	kein	same		plain thick end without the foot of keine
+64	11	11	allgemeine	similar		ink ends in a small closed loop after the final wave (cut off at the right edge of the crop, visible in the line image), which the known outlines lack; allgemeinen has no known outline
+64	12	2	ob	similar		small shallow cup on the guide line; the single known outline is a deeper cup with a longer rising right arm
+64	12	3	eine	same		short dash above the guide line, as p094_l06_w03
+64	12	4	formel	same		
+64	12	5	identisch	similar		matches, but the known outlines of identisch and identische cannot be told apart; ink shows no tick at the top of the loop
+64	12	6	ist	same		
+64	12	7	oder	same		
+64	12	8	nicht	same		followed by a period
+64	12	10	ist	same		
+64	12	11	hier	same		
+64	12	12	der	same		
+64	13	2	der	same		
+64	13	4	der	same		
+64	13	5	wahrheitsfunktionen	same		
+64	13	6	nicht	same		
+64	13	7	im	same		
+64	13	11	wir	similar		c of the right shape and size but wholly below the guide line, lower than the known wir outlines
+64	13	12	werden	same		c raised above the guide line as in werden, clearly higher than the c of pos 11
+64	14	1	auf	same		
+64	14	2	diese	similar		f-shape with crossbar as known; lower loop is filled/closed to a thick stroke; crop includes the start of pos 3
+64	14	3	wir	different		tall narrow C reaching far below the guide line, about 1.5-2 times the height of the small round c of the known wir outlines (and of the other wir on this page)
+64	14	4	noch	same		
+64	14	5	des	same		
+64	14	6	einen	similar		same wave-step-tail sequence as the single known outline, but larger, with a higher hump, and on the guide line rather than above it
+64	14	8	kommt	same		only one known outline; crop includes the end of pos 7 at left and the period
+64	15	2	weil	different		short dash ending in a raised blob above the guide line; the single known weil outline is more than twice as long and begins with a c-hook on the guide line, only its right end resembles the ink; el/seil have no known outline
+64	15	3	wir	similar		small c just below the guide line, slightly lower than the known outlines; a dot follows
+64	15	4	uns	same		closed loop at the bottom with a hook on top as uns p058/p068; the aus outline has no loop
+64	15	5	erst	same		
+64	15	6	mit	same		last upstroke carries a hook at its top (see pos 7)
+64	15	7	dem	unclear		stretch only a few pixels wide; the ink there is just the hook on top of the last upstroke of mit, no separate raised 2-like outline as in the known dem crops; possibly fused with mit
+64	15	8	prädikatenkalkül	same		
+64	15	9	und	same		
+64	15	10	einer	different		ink begins with a small loop and a long rising stroke before the final wave + thick downstroke; the known einer outlines consist only of that short final part, so the ink holds more than the reading accounts for; meiner has no known outline
+64	15	11	anwendung	same		
+64	17	1	ableitung	same		
+64	17	2	von	same		
+64	17	3	formeln	same		followed by a period
+64	18	1	abgeleitete	same		has the return stroke with base after the tall upstroke as in abgeleitete, which the abgeleitet outlines lack
+64	18	2	regeln	same		followed by a period

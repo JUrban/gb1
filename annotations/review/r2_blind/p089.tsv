@@ -1,0 +1,125 @@
+page	line	pos	reading	verdict	better	note
+89	0	1	der	same		
+89	0	3	entspricht	same		colour crop shows two short upstrokes after the loop (end of this outline) and a further e-shaped mark (like der) before pos 4; both are missing in the cleaned image
+89	0	5	menge	same		dash before and full stop after the outline in the crop
+89	2	1	der	same		
+89	2	2	konjunktion	same		
+89	2	3	noch	different		ink is a check mark + looped descender; together with the upstrokes under pos 4 it is one outline, the same as at l00 pos 3 / l07 pos 7 / l09 pos 4 (entspricht outlines); nothing like the round noch outlines
+89	2	4	ich	different		stretch holds only the tall final upstroke(s) of the outline begun at pos 3, not a separate small mark like the ich outline
+89	2	5	der	same		
+89	2	6	durch	similar		stretch covers only the start (small loop + tall slanted stroke) of a longer connected, underlined outline in quotation marks (pos 6+7 are one outline); known durch outlines are not very consistent
+89	2	8	der	same		ink faint
+89	2	9	disjunktion	same		start slightly smudged
+89	2	10	die	same		loop faint, dark foot
+89	2	11	einige	different		one connected, underlined outline in quotation marks: small initial hook, long rising stroke + zigzag (this part is like einige), then a large looped descender; clearly more than the einige outline
+89	2	12	menge	same		tail ends in a small tick as at l09 pos 6; no extra wave as in the mengen outlines; closing quotation mark and colon follow
+89	3	2	es	struck		stretch holds the rest of the formula (arrow, Psi(x))) and a struck-out word; no es-like mark of its own
+89	3	3	hier	different		round hook with tail to lower left (retraced), no pointed peak as in all hier outlines (cf. l13 pos 5, l16 pos 1); a detached tilde follows above; hook + tilde look like l05/l11 pos 2-3 (hat, den outlines)
+89	3	4	wahr	similar		stretch holds two outlines: loop + tall upstroke (as wert at l05/l11 pos 4) and the bold c-mark (= wahr outline); reading accounts only for the c-mark. Interlinear insertion under the arc below pos 3-4 (four small outlines like dann, und, nur, dann at l05 pos 6-9) has no token
+89	3	5	wenn	same		
+89	4	2	eine	same		
+89	4	4	von	same		
+89	4	6	ist	same		stretch also runs over the formula (Ex)(Phi(x) & Psi(x)) to the right
+89	5	2	hat	same		hook at the right end is the hat outline; rest of the stretch is formula (~ Psi(x)))
+89	5	3	den	same		
+89	5	4	wert	same		
+89	5	5	wir	different		narrow bold c-hook hanging at/below the guide line, same mark as l11 pos 5 and as the wahr outlines shown there (p094_l06_w06, p008_l07_w04); wir/wird outlines are a wide open C on/above the line
+89	5	6	dann	same		
+89	5	7	und	same		
+89	5	8	nur	same		
+89	5	9	dann	similar		denn outlines not distinguishable from dann outlines
+89	5	10	wenn	same		
+89	6	2	mit	same		
+89	6	4	identisch	same		ending not distinguishable by shape (identische outlines on l13/l14 look the same)
+89	6	5	ist	same		
+89	7	1	einer	same		
+89	7	2	logischen	same		ending -e/-en not distinguishable by shape for me (cf. row l09 pos 2)
+89	7	3	funktion	same		
+89	7	4	von	same		
+89	7	5	zwei	same		
+89	7	7	entspricht	same		
+89	7	8	eine	same		
+89	7	9	menge	same		
+89	7	10	von	same		crop cut at the right
+89	7	11	paaren	same		
+89	8	3	im	same		stretch also holds the end of the formula (b))
+89	8	4	bereich	same		
+89	8	5	der	same		
+89	8	7	1	unclear		small 7-shaped mark (flat top bar + thick downstroke) after a comma-like tick; the 1 of "1, 2, 3" on the same line has a rising flag and a peak, this mark not; cannot tell a numeral 1 from a shorthand hook
+89	8	8	zahlen	same		
+89	8	9	1	formula		longhand numerals "1, 2, 3, ...."; the first one looks like the known 1, the reading accounts only for it
+89	9	1	dieser	same		
+89	9	2	logischen	similar		logische outlines not reliably distinguishable from logischen outlines; short tail to the right after the descender
+89	9	3	funktion	same		ink faint/dotted
+89	9	4	entspricht	same		
+89	9	5	die	same		
+89	9	6	menge	same		
+89	9	7	der	same		
+89	9	8	paare	same		
+89	9	11	bei	same		
+89	10	3	ist	same		
+89	10	4	als	same		
+89	11	2	hat	same		hook at the right end is the hat outline; rest of the stretch is formula (Phi-bar(x,y))
+89	11	3	den	same		
+89	11	4	wert	same		
+89	11	5	wahr	same		
+89	11	6	dann	same		
+89	11	7	und	same		crop narrow
+89	11	8	nur	same		
+89	11	9	dann	same		comma follows
+89	11	10	wenn	same		
+89	11	11	in	similar		z-squiggle at line level, joined to the following der-loop; crop cut at the join; the i outlines are clearly different
+89	11	12	der	same		joined to the preceding squiggle
+89	12	2	menge	same		open pointed first hump as in menge, not the closed thick loop of dinge (cf. pos 6)
+89	12	3	von	same		stretch also holds a Greek letter (phi) before the angle mark, not accounted for by the reading
+89	12	4	paaren	same		
+89	12	5	jedes	same		
+89	12	6	dinge	same		
+89	12	7	mindestens	same		
+89	12	8	einmal	same		
+89	12	9	als	same		
+89	13	1	elemente	similar		element outlines not distinguishable from elemente outlines
+89	13	3	identisch	similar		identische outlines not distinguishable from identisch outlines; opening bracket and quotation marks in the stretch
+89	13	4	heisst	same		
+89	13	5	hier	same		
+89	13	6	für	same		colon before it in the crop
+89	13	7	alle	same		
+89	14	1	begriff	same		
+89	14	2	allgemeingültig	same		in quotation marks
+89	14	4	bzw	same		
+89	14	5	identische	same		ending not distinguishable by shape (identisch outlines on l13 look the same)
+89	14	6	wahr	same		bold c-mark; closing quotation marks after it
+89	14	7	bei	struck		a long horizontal line runs through this outline and on through pos 8; underneath, the check-shaped bei outline is recognisable
+89	14	8	form	struck		struck through by the same horizontal line; underneath an arc with end squiggle as in form/formel, the ending is obscured by the line (looks longer than form)
+89	15	2	erfüllbarkeit	same		in quotation marks; stretch starts with the end of the struck-out passage and a full stop
+89	16	1	hier	same		
+89	16	2	des	different		rising stroke with a z-kink and a tail running on to the right; des/es outlines end in a closed hook curling back, without tail; looks like a stretched z-squiggle (ist/in type) above the line
+89	16	3	die	same		
+89	16	5	nicht	same		
+89	16	7	weiteres	same		
+89	16	9	sondern	same		
+89	17	2	von	same		
+89	17	3	fall	same		
+89	17	4	zu	same		
+89	17	5	fall	same		
+89	17	6	ein	similar		sein outline (p117_l14_w01) not distinguishable from the ein outlines; ink sits on/slightly above the guide line
+89	17	8	entscheidungsproblem	same		
+89	18	1	wenn	same		
+89	18	2	eine	similar		short straight dash as eine, but sitting on the guide line (known eine above it); the neighbouring wenn also sits low
+89	18	3	formel	same		
+89	18	4	allgemeingültig	same		followed by a small dash above a comma (semicolon?)
+89	18	5	so	same		
+89	18	6	ist	same		written high, between the lines
+89	18	7	in	similar		clear z-squiggle on the line, larger and squarer than the known in outlines; ein outlines clearly different
+89	18	8	negation	same		a bold, overwritten small mark at the left edge of the stretch (between pos 7 and this outline) is not accounted for
+89	18	9	nicht	same		
+89	18	11	wenn	same		
+89	18	12	eine	same		
+89	19	1	formel	same		
+89	19	2	erfüllbar	same		
+89	19	3	so	same		
+89	19	4	ist	same		
+89	19	5	es	similar		flat top stroke with a short thick downward hook, more angular than the es outlines; sits at the guide line; er outline clearly different
+89	19	6	gegenteil	same		
+89	19	7	nicht	same		
+89	19	8	allgemeingültig	same		

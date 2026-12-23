@@ -1,0 +1,107 @@
+page	line	pos	reading	verdict	better	note
+91	1	1	wir	same		
+91	1	2	würden	same		
+91	1	3	nun	same		
+91	1	4	entsprechend	same		
+91	1	5	dem	same		
+91	1	6	fall	similar		stem with looped head as in known; head is an open fork and sits lower than in the known outlines
+91	1	7	beim	similar		check-mark + tail + final hook as in the single known outline; first stroke shorter and rounder
+91	1	8	aussagenkalkül	same		
+91	1	9	können	same		wave above the line as p092/p114; p024 crop differs from both
+91	1	10	satz	same		
+91	2	6	die	same		
+91	2	8	wenn	same		c with wavy tail; not the plain c of werden
+91	2	9	formeln	same		a long stroke belonging to the insertion below crosses the crop
+91	2	10	mit	same		
+91	2	12	formeln	same		
+91	3	1	ich	different		stretch is a whole parenthesised insertion with several outlines; none is the small ich hook; reading accounts for one outline only
+91	4	2	der	similar		small loop with short stem; sits higher than the known outlines
+91	4	3	beweis	same		
+91	4	4	dieses	same		
+91	4	7	nur	same		
+91	4	8	für	similar		slanted stroke with a loop at its foot, one joined glyph with pos 9; like p060_l09_w02
+91	4	9	die	similar		thick loop joined to the foot of the stroke of pos 8, below the guide line; crop shows only part of it
+91	4	11	für	similar		same joined glyph as at pos 8/9 (slanted stroke + loop at foot), smaller
+91	4	12	die	similar		thick loop joined to the foot of the stroke of pos 11; crop cut
+91	4	13	wir	same		c straddles the guide line as in wir, not above it as in wird
+91	5	1	das	same		
+91	5	2	entscheidungsproblem	same		
+91	5	4	können	same		
+91	5	5	die	different		after the parenthesis a tall f-shaped outline with long descender loop and cross-stroke; much larger than the small die loop
+91	5	6	auch	same		
+91	5	7	aus	unclear		stretch covers only the left edge of the large outline of pos 8; its small s-shaped initial hook resembles aus but is joined to that outline
+91	5	9	der	similar		small e-loop at the guide line at the crop edge (cut), directly before a long slanted stroke; no mark above it as in dar
+91	6	1	satz	similar		stem with foot loop as in satz, but a zigzag and a bar give extra cross-strokes instead of the single side loop; not the S-curve of s
+91	6	2	bzw	same		
+91	6	5	er	different		parenthesis plus a larger outline (w-shape + loop); known er is a tiny tick
+91	6	6	ist	same		
+91	6	7	aber	same		
+91	6	8	das	same		
+91	6	9	entscheidungsproblem	same		
+91	6	10	für	similar		slanted stroke as in für, but a small hook-shaped mark stands before it at upper left, not accounted for
+91	6	11	solche	same		
+91	7	3	in	same		
+91	7	4	können	same		
+91	7	5	der	same		
+91	7	6	satz	similar		outlines of satz, sätze and setzt cannot be told apart here
+91	7	7	gilt	same		
+91	7	9	jede	same		
+91	7	11	formel	similar		arc with end hook as in formel; a separate small l-shaped mark follows at the right end of the stretch, not accounted for
+91	8	1	endlichen	same		
+91	8	2	identische	similar		identisch outlines cannot be told apart from identische
+91	8	3	ist	similar		small mark above the line at the right height; blurred, z-shape not clear; dot and parenthesis follow
+91	9	2	des	similar		hooked dash as in des but sits lower, touching the guide line
+91	9	4	für	similar		thin slanted stroke with a short thick foot to the right (L-shape), one glyph with pos 5; uf outline (h-shape) is also close
+91	9	5	den	unclear		crop shows only the stem of the glyph of pos 4; its foot is a short thick dash (no loop as in die), far below the guide line
+91	9	8	allgemeine	similar		body matches; final hook as in p095, the known outlines differ among themselves in the ending
+91	10	1	es	similar		small hooked mark just below the guide line as p022; blurred
+91	10	3	mit	same		
+91	10	4	hilfe	same		
+91	10	5	von	same		
+91	10	7	die	similar		small loop with stem at the crop edge (cut), directly before the formel arc
+91	10	8	formel	same		
+91	10	10	und	similar		stretch is mostly a struck-out word with an insertion above it and a comma, not accounted for; the s-shaped mark at its right edge (cut) matches und
+91	10	11	zur	same		
+91	10	12	haben	similar		reversed-c hook with tail to the left as in haben (not the 2-shape of habe); flatter, with a longer top stroke
+91	10	13	man	similar		Z with wavy tail as known; smaller, short top bar
+91	10	14	eine	similar		tiny dash just above the guide line
+91	10	15	solche	same		
+91	11	1	ableitung	same		
+91	11	2	in	similar		z-mark at the crop edge (cut); runs into the loop of pos 3
+91	11	3	der	similar		loop with thick foot, directly attached to the z-mark of pos 2
+91	11	4	für	same		
+91	11	5	keine	same		
+91	11	6	in	similar		small thick mark at the guide line; blurred, part of the ink lost in the cleaned image
+91	11	8	vorkommende	similar		vorkommenden outline cannot be told apart; crop also holds the looped sign of pos 7 at left
+91	11	9	variable	similar		matches p062; ending cannot be told from the variablen outlines shown on l12/l13
+91	11	10	eine	same		short dash above the line, not the longer wave of einen
+91	11	11	einsetzung	same		
+91	12	1	noch	same		
+91	12	2	auch	same		
+91	12	3	eine	similar		short slightly arched dash at the guide line, a bit lower than known
+91	12	4	in	same		
+91	12	7	bzw	same		
+91	12	8	mit	same		
+91	12	10	variablen	similar		variable and variablen outlines cannot be told apart; tail after the h-loop is short
+91	12	11	als	similar		right-hand mark (dash with filled loop) matches als; a blotted or struck mark stands before it in the stretch
+91	13	1	variablen	similar		tail after the h-loop is shorter than in the known variablen outlines
+91	13	2	des	same		compact hook high above the line as p123; the lower mark in the crop belongs to the next line
+91	13	3	schemas	same		
+91	13	4	für	same		
+91	13	6	oder	same		
+91	13	9	werden	similar		small c, sits lower than the known werden outlines
+91	14	2	eine	similar		stretch also holds a formula letter at left; the short dash above the line at right matches eine (not the long wave of ein)
+91	14	3	ableitbare	same		angular end flag as p072, not the wavy ending of ableitbaren
+91	14	4	formel	same		
+91	14	5	die	similar		parenthesis plus a small slanted filled loop as p063; cut at the crop edge
+91	14	6	umkehrung	same		
+91	14	7	ich	different		stretch holds a v-shaped outline with long rising stroke (like the gilt outline on l07) and a separate shallow bowl-shaped stroke, plus underlining; no small ich hook
+91	18	1	i	different		stem with a cross-stroke and thick zigzag foot, like the ink at l06 pos 1; no top and bottom bars as in the longhand I; crop cut narrow
+91	18	2	vorsetzen	same		
+91	18	3	bei	similar		check-mark with tail as in bei; the stroke runs on into the hook of pos 4
+91	18	4	der	unclear		thick c-shaped hook joined to the tail of pos 3, no clearly closed loop; pos 3+4 together look like the beim outline shown in row 6
+91	18	5	einsetzung	same		
+91	18	6	bei	different	beim	check-mark + tail + joined final c-shaped hook as in beim (p041); known bei has no final hook; beide (p006) also has one but a rounded start and lower position
+91	18	7	schlussschema	same		
+91	19	1	bei	similar		check-mark with tail as in bei; faint, sits above the guide line (formula line)
+91	20	1	in	different		fragment of long slanted strokes cut at the lower edge, ink partly lost; not the small z-mark of in
