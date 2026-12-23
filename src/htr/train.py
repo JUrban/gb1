@@ -77,6 +77,7 @@ def main():
     ap.add_argument("--hstride", type=int, default=2)
     ap.add_argument("--aug", type=float, default=1.0)
     ap.add_argument("--init", default=None)
+    ap.add_argument("--ema", type=float, default=0.0, help="decay of an exponential moving average of the weights (0 = off); the average is evaluated and saved")
     ap.add_argument("--hand-dir", default="align", help="folder below annotations/ with the hand alignments (a snapshot for controlled comparisons)")
     ap.add_argument("--units", default=None, help="json with BPE merges (src/htr/make_units.py); default: characters")
     ap.add_argument("--extra", action="append", default=[], help="jsonl[:sampling weight per item]")
@@ -134,6 +135,13 @@ def main():
                     del sd[k]
         print("init:", model.load_state_dict(sd, strict=False), "resized:", drop)
     print("params %.1fM" % (sum(p.numel() for p in model.parameters()) / 1e6))
+    ema = None
+    if args.ema > 0:
+        import copy
+        ema = copy.deepcopy(model).eval()
+        for p_ in ema.parameters():
+            p_.requires_grad_(False)
+    n_upd = 0
 
     import cv2
     widths = []
@@ -189,6 +197,14 @@ def main():
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
             opt.step(); sched.step()
+            if ema is not None:
+                n_upd += 1
+                d = min(args.ema, (1 + n_upd) / (10 + n_upd))
+                with torch.no_grad():
+                    for pe, pm in zip(ema.parameters(), model.parameters()):
+                        pe.mul_(d).add_(pm.detach(), alpha=1 - d)
+                    for be, bm in zip(ema.buffers(), model.buffers()):
+                        be.copy_(bm)
             tot += loss.item() * X.shape[0]; n += X.shape[0]
             src_loss[src][0] += loss.item(); src_loss[src][1] += 1
         rec = dict(ep=ep, loss=round(tot / max(n, 1), 4), lr=sched.get_last_lr()[0], t=round(time.time() - t0),
@@ -196,15 +212,21 @@ def main():
         if ep % args.eval_every == 0 or ep == args.epochs:
             c, w, pairs = evaluate(model, dev_items, dev)
             rec.update(dev_cer=c, dev_wer=w)
+            keep = model
+            if ema is not None:                    # the averaged weights are the model that is kept
+                rec.update(raw_cer=c, raw_wer=w)
+                c, w, pairs = evaluate(ema, dev_items, dev)
+                rec.update(dev_cer=c, dev_wer=w)
+                keep = ema
+            torch.save(dict(model=keep.state_dict(), raw=model.state_dict(), args=vars(args), units=units(), ep=ep), os.path.join(args.out, "last.pt"))
             if c < best:
                 best = c
-                torch.save(dict(model=model.state_dict(), args=vars(args), units=units(), dev_cer=c, dev_wer=w), os.path.join(args.out, "best.pt"))
+                torch.save(dict(model=keep.state_dict(), args=vars(args), units=units(), dev_cer=c, dev_wer=w, ep=ep), os.path.join(args.out, "best.pt"))
                 with open(os.path.join(args.out, "dev_best.txt"), "w") as f:
                     for h, r in pairs:
                         f.write(f"REF {r}\nHYP {h}\n\n")
         print(json.dumps(rec), flush=True)
         log.write(json.dumps(rec) + "\n"); log.flush()
-    torch.save(dict(model=model.state_dict(), args=vars(args), units=units()), os.path.join(args.out, "last.pt"))
     print("best dev CER %.4f" % best)
 
 

@@ -166,6 +166,28 @@ marked as such.
 | 63 l8 | `\frB(x)` (twice) | the manuscript has 𝔄 → 𝔅(a)   𝔅(a) → 𝔄 |
 | 63 | full stop after 'III', dot after 'evt'; '-' at end of l15, ',' at end of l21 | not written; '.' in both places |
 
+## Spot check of the reported contradictions
+
+Eight formula/longhand contradictions reported by the alignment readers were checked by me on the
+colour line crops (`data/linecrops/`), all eight confirmed: p. 4 l6 "Formulaire 1895"; p. 22 l6
+(B→C) → ((A→B) → (A→C)); p. 29 l9 A→B = Max((B−A), 0); p. 31 l22 "a b d → c ."; p. 60 l5
+(x)(Ey)(x<y); p. 63 l8 𝔄 → 𝔅(a), 𝔅(a) → 𝔄; p. 81 l14 (x)(y)(Pu(x) & Pu(y) → (Ez)(Inc(x,z) & Inc(y,z)));
+p. 119 l11 (Ex)(A(x) & Ā(x)).  Reports on formulas and longhand can therefore be relied on;
+reports on shorthand words remain shape comparisons.
+
+## Totals of the hand alignment (all 119 transcribed pages)
+
+| | lines |
+|---|---|
+| with transcribed tokens | 1,340 (311 of them marked approximate) |
+| shorthand, not transcribed (`U`) | 575 |
+| formulas only, not transcribed (`F`) | 604 |
+| not text (`X`: page numbers, rules, strokes) | 286 |
+
+98.8 % of the transcribed word tokens (7,100 of 7,188) are assigned to a line.  The 110 gap marks of the
+transcription therefore stand for about 575 lines of shorthand and 600 lines of formulas, and nine pages
+have untranscribed text without any gap mark (pp. 9, 26, 34, 66, 70, 77, 102, 103, 108).
+
 ## Layout notes that matter for reading order
 * p. 8: two-column layout; "Nur die immer falsche … A & Ā." is written top right and tied by an insertion mark to the end of "… den Wert „wahr“ hat."
 * p. 15 l13: after "Hilfsregel:" one struck-out outline (same shape as "Einsetzung" on l14), a cancelled false start.

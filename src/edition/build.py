@@ -85,6 +85,30 @@ def paragraphs_of_page(block, page):
     return res, par
 
 
+_OBS = None
+
+
+def image_observations(page: int):
+    """Rows of notes/alignment_findings.md that concern the page:
+    [("silent", [page, what]) | ("contra", [where, transcription, image])]."""
+    global _OBS
+    if _OBS is None:
+        _OBS, sec = {}, None
+        for ln in open(f"{ROOT}/notes/alignment_findings.md", encoding="utf-8"):
+            if ln.startswith("## "):
+                sec = "silent" if "silent" in ln else "contra" if "contradicts" in ln else None
+                continue
+            if not sec or not ln.startswith("| ") or ln.startswith("| page") or ln.startswith("|---"):
+                continue
+            cells = [c.strip() for c in ln.strip().strip("|").split("|")]
+            m = re.match(r"(\d+)(?:[–-](\d+))?", cells[0])
+            if not m or len(cells) != (2 if sec == "silent" else 3):
+                continue
+            for p in range(int(m.group(1)), int(m.group(2) or m.group(1)) + 1):
+                _OBS.setdefault(p, []).append((sec, cells))
+    return _OBS.get(page, [])
+
+
 def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
     d = page_data(page, manifest)
     m, b = d["m"], d["block"]
@@ -192,6 +216,9 @@ def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
         de_pars = [render(toks, range(par[i], par[i + 1] if i + 1 < len(par) else n)) for i in idx]
         L.append("Expert working transcription (`PB-MathLog27-30.tex`, status 25.4.26 according to its note for the reader), unchanged except for markup.\n")
         L += [p + "\n" for p in de_pars] if de_pars else ["(no paragraph of the transcription begins on this page)\n"]
+        fns = [f for f in b.get("footnotes", []) if not f["ms"]] if page == b["pages"][0] else []
+        if fns:
+            L.append("Footnotes of the transcriber: " + "; ".join("{Ed.: " + re.sub(r"\\ed[lr]\\?", "", f["t"]).strip() + "} (after “" + render(toks, range(max(0, f["at"] - 3), f["at"])) + "”)" for f in fns) + "\n")
         L.append("## F. English translation\n")
         if en_path and os.path.exists(en_path):
             en = [p for p in re.split(r"\n\s*\n", open(en_path, encoding="utf-8").read().strip()) if p.strip()]
@@ -205,6 +232,18 @@ def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
         L.append("None: nothing is translated without a reading.\n")
     # ---------------- G
     L.append("## G. Evidence and confidence log\n")
+    obs = image_observations(page)
+    if obs:
+        L.append("**Seen in the image during line alignment.** The lines were aligned by a reader that reads the formulas and the longhand "
+                 "and compares shorthand outlines with each other, but does not read Gabelsberger; statements about shorthand words are "
+                 "therefore shape comparisons, not readings (`notes/alignment_findings.md`).\n")
+        for sec, c in obs:
+            if sec == "silent":
+                L.append(f"- not in the transcription: {c[1]}")
+            else:
+                where = re.sub(r"^\d+(?:[–-]\d+)?\s*", "", c[0])
+                L.append(f"- {where + ': ' if where else ''}transcription {c[1]} — image: {c[2]}")
+        L.append("")
     ev = (readings or {}).get(("ev", page))
     if ev:
         L.append(ev)

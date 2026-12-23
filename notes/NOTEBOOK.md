@@ -265,3 +265,59 @@ holes exactly where reading is hardest.  Consequences:
   (variant)" without rules, sub-entries with a dash.  Not extracted yet: the
   headword and its outline are not separated by a ruled column as in Ruess,
   so it needs a headword reader with forced alignment to find the split.
+
+## Day 2, continued: hand alignment of every transcribed page
+
+### What was done
+All 119 pages that have any expert transcription are now aligned line by line by hand
+(`annotations/align/pNNN.txt`, protocol in `annotations/align/README.md`, common brief for the
+readers in `annotations/align/BRIEF.md`).  24 batches of 3–5 pages were given to sub-agents that
+look at the colour line crops and the check sheets; each batch cost 130–190k tokens and 4–9 minutes.
+Every file passes `scripts/check_align.py`.  The readers read formulas and longhand and compare
+shorthand outlines with each other; they do not read Gabelsberger, and word placement rests on
+formulas, punctuation, outline counts and repeated outlines.
+
+Totals: 1,340 lines with transcribed tokens (311 marked approximate), 575 lines of shorthand that
+the transcription does not cover, 604 formula-only lines it does not cover, 286 non-text lines.
+98.8 % of the transcribed word tokens are assigned to a line.
+
+### What it showed (details in `notes/alignment_findings.md`)
+* The 110 gap marks stand for roughly 575 lines of shorthand, not just for formulas: many
+  "-formulas" gaps contain prose.  Nine pages have untranscribed text with no gap mark at all
+  (pp. 9, 26, 34, 66, 70, 77, 102, 103, 108).  This is the material a recogniser has to read; it is
+  about 30 % of all shorthand lines of the manuscript.
+* 73 places where the ink contradicts the transcription, most of them in formulas (e.g. p. 22
+  (B→C) → ((A→B) → (A→C)), p. 29 Max((B−A), 0), p. 60 (x)(Ey)(x<y), p. 81, p. 119, p. 120).
+  I checked eight of them on the crops myself: eight confirmed.  Several are the same places the
+  translation reviewers had flagged on logical grounds (`notes/transcription_doubts.md`), now
+  with evidence from the ink.
+* A few shape-based conjectures for unread or doubtful words, to be tested with the recogniser:
+  p. 29 "?? Wertung" = "durch eine Wertung"; p. 94 a missing "für einen"; p. 101 "weniger?" has
+  the outline of "Bereich"; p. 9 a missing "Ausgezeichnete konjunktive Normalform."; p. 60 "eins"
+  is "Seins-".
+* Segmentation defects that limit the line images: outlines cut between neighbouring lines,
+  interlinear insertions segmented as lines of their own, rows at the lower edge of the
+  photograph missing.
+
+The edition pages show these observations in block G, and the transcriber's footnotes in block E.
+
+### Parser corrections that came out of it
+* `.formulas` (p. 69) and `YBC` (p. 105) are slips for the gap markers; `blurred` alone on a line
+  (p. 59) is a remark.  110 gap marks now.
+* The footnote on p. 124 is Bernays's own (marked ⊕ in the margin of the manuscript); it was
+  dropped with the transcriber's English footnotes.  It is now kept as manuscript text at the end
+  of the block (flag `fn`), translated, and aligned (ll. 20, 22, 23).  The transcriber's own
+  footnotes are kept per block and shown in the edition.
+
+### Recogniser: what changed
+* `b2_long` (26 hand-aligned pages + automatic alignments of the rest) was stopped at epoch 67
+  (dev CER 0.93–0.94 without weight averaging).  Its labels for 90 pages came from the weak `b1`
+  model.  It is replaced by `b3_hand`: every training line from the hand alignment (1,744 lines
+  including formula-only lines), warm start from `b2_long`, and an exponential moving average of
+  the weights (decay 0.999) that is evaluated and saved.  Reason for the average: `b1`'s dev CER
+  fell from 0.96 to 0.78 only while its learning rate decayed, i.e. the raw weights at a high
+  learning rate are far from the best model the run already contains.
+* `u1_bpe300` runs in parallel as a controlled comparison of the target alphabet: same data
+  snapshot (`annotations/snap_b2`), same schedule and seed as `b2_long`, but 300 BPE merges as
+  CTC symbols (dev words then average 2.1 symbols instead of 6.0 characters; 56 % of them are a
+  single symbol).  To be compared with `b2_long` at equal steps.
