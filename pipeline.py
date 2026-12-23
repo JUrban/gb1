@@ -119,6 +119,7 @@ def stage_report(man, out, translate=False, cal_path=None):
               + (" **No calibration file was found: the probabilities are the recogniser's raw scores and are over-confident.**" if cal.get("missing") else "") + "\n"]
         text = []
         for l in R["lines"]:
+            l["_heldout"] = R.get("heldout")
             if l.get("nbest"):
                 ws = machine.words_of(l, cal)
                 dip, plain, alts = machine.markup(ws), machine.for_translation(ws), machine.alternatives(ws)

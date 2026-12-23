@@ -26,6 +26,12 @@ from htr.calibrate import pages_of  # noqa: E402
 from htr.decode import confusion  # noqa: E402
 from htr.metrics import wer  # noqa: E402
 
+def written(text: str) -> str:
+    """The recogniser works in lower case; the language model should see German as it is written."""
+    from edition.machine import cased
+    return " ".join(cased(t) for t in text.split())
+
+
 MODEL = "Qwen/Qwen3-VL-8B-Instruct"
 HEAD = ("Paul Bernays, Vorlesung „Mathematische Logik“, Göttingen, Wintersemester 1929/30. "
         "Stichwortartige Vorlesungsnotizen; ¤ steht für eine Formel.\n\n")
@@ -75,8 +81,8 @@ def add_llm_scores(readings_dir, pages, scorer, out_dir):
         for l in R["lines"]:
             nb = l.get("nbest") or []
             if len(nb) > 1:
-                ctx = " ".join(prev[-2:])
-                for d, s in zip(nb, scorer.logprobs(ctx, [d["text"] for d in nb])):
+                ctx = written(" ".join(prev[-2:]))
+                for d, s in zip(nb, scorer.logprobs(ctx, [written(d["text"]) for d in nb])):
                     d["llm"] = round(s, 3)
             known = l.get("text") if (l.get("spec") == "T" and not R.get("blind")) else None
             best = known or (nb[0]["text"] if nb else l.get("greedy", ""))

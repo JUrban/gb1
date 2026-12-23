@@ -29,11 +29,16 @@ ROOT = "/project"
 WORD = re.compile(r"[a-zäöü]+")
 
 
-def candidate_vocab(extra_ruess=True, min_len=1):
-    """Closed candidate list: word types (normalised) with a source tag."""
+def candidate_vocab(extra_ruess=True, min_len=1, heldout=()):
+    """Closed candidate list: word types (normalised) with a source tag.
+    heldout: manuscript pages whose transcription must not contribute (reading held-out pages blind)."""
     voc = {}
+    held = set(heldout)
     for ln in open(f"{ROOT}/data/lm/bernays_2930.jsonl", encoding="utf-8"):
-        for w in WORD.findall(json.loads(ln)["text"]):
+        r = json.loads(ln)
+        if held & set(r.get("pages", [])):
+            continue
+        for w in WORD.findall(r["text"]):
             voc.setdefault(w, "bernays")
     for w in WORD.findall(open(f"{ROOT}/data/lm/bernays_1927.txt", encoding="utf-8").read()):
         voc.setdefault(w, "bernays1927")

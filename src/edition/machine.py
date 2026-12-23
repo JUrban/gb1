@@ -96,7 +96,10 @@ def words_of(line, cal=None, page=None):
     cal = cal or calibration()
     verdicts, rc = review_data() if page is not None else ({}, None)
     out = []
-    for k, w in enumerate(line_words(line, cal.get("temperature", 1), train_counts(cal.get("applied_heldout", cal.get("heldout", DEV_PAGES + TEST_PAGES)))), 1):
+    held = line.get("_heldout")
+    if held is None:
+        held = DEV_PAGES + TEST_PAGES
+    for k, w in enumerate(line_words(line, cal.get("temperature", 1), train_counts(held)), 1):
         p = 1.0 if w["tok"] == FORMULA or not w["tok"].strip(PUNCT) else apply_cal(cal, w)
         vg = verdict_for(verdicts, page, line["line"], k, w["tok"]) if verdicts and p < 1.0 else None
         p_machine = p
@@ -161,6 +164,8 @@ def load_page(page: int, sub="readings"):
     if not os.path.exists(p):
         return None
     R = json.load(open(p, encoding="utf-8"))
+    for l in R["lines"]:
+        l["_heldout"] = R.get("heldout")          # pages the reading model has not seen (for the frequency feature)
     return {l["line"]: l for l in R["lines"]}, R.get("model", "")
 
 

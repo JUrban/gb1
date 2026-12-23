@@ -60,13 +60,15 @@ def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=20, workers=8, wi
     lines_of = lines_of or page_lines
     name_of = name_of or (lambda p: f"p{p:03d}")
     os.makedirs(out_dir, exist_ok=True)
-    scorer = WordScorer(candidate_vocab()) if with_evidence else None
     by_model = {}
     for p in pages:
         by_model.setdefault(model_for_page(p), []).append(p)
     pool = Pool(workers, initializer=_init, initargs=(lm_dir, dec_kw)) if lm_dir else None
     for mpath, pgs in by_model.items():
         model = load_model(mpath)
+        held = model_heldout(mpath)
+        # candidate words for the optical support: no word may come from the transcription of a page the model has not seen
+        scorer = WordScorer(candidate_vocab(heldout=held)) if with_evidence else None
         pending = []
         for page in pgs:
             lines = lines_of(page)
@@ -81,14 +83,23 @@ def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=20, workers=8, wi
             pending.append(((name_of(page), lines, pool.apply_async(_decode_page, ((page_lps, nbest, known),)) if pool else None), page_lps))
             while len(pending) > 2 * workers:                   # decode several pages at once, keep memory bounded
                 r, pl = pending.pop(0)
-                _finish(r, mpath, out_dir, pl, scorer, blind)
+                _finish(r, mpath, out_dir, pl, scorer, blind, held)
         while pending:
             r, pl = pending.pop(0)
-            _finish(r, mpath, out_dir, pl, scorer, blind)
+            _finish(r, mpath, out_dir, pl, scorer, blind, held)
         del model
         torch.cuda.empty_cache()
     if pool:
         pool.close(); pool.join()
+
+
+def model_heldout(path):
+    """Pages whose transcription the model at `path` has not been trained on (recorded in the checkpoint;
+    checkpoints from before that was recorded are split models: dev and test pages)."""
+    from htr.data import DEV_PAGES, TEST_PAGES
+    ck = torch.load(path, map_location="cpu", weights_only=False)
+    h = ck.get("heldout")
+    return sorted(h) if h is not None else sorted(DEV_PAGES + TEST_PAGES)
 
 
 def spans_px(lp, text, width):
@@ -103,7 +114,7 @@ def spans_px(lp, text, width):
     return [(s_["tok"], int(s_["f0"] * pxf), int(s_["f1"] * pxf), round(s_["logp"] / max(1, len(s_["tok"])), 3)) for s_ in sp]
 
 
-def _finish(results, mpath, out_dir, page_lps=None, scorer=None, blind=False):
+def _finish(results, mpath, out_dir, page_lps=None, scorer=None, blind=False, held=None):
     page, lines, fut = results
     if fut is not None:
         for k, (l, nb) in enumerate(zip(lines, fut.get())):
@@ -119,14 +130,14 @@ def _finish(results, mpath, out_dir, page_lps=None, scorer=None, blind=False):
                     l["spans_ref"] = spans_px(page_lps[k], l["text"], l["w"])   # of the transcription
     for l in lines:
         l.pop("img", None)
-    json.dump(dict(page=page, model=mpath, blind=blind, lines=lines), open(f"{out_dir}/{page}.json", "w"), ensure_ascii=False)
+    json.dump(dict(page=page, model=mpath, blind=blind, heldout=held, lines=lines), open(f"{out_dir}/{page}.json", "w"), ensure_ascii=False)
 
 
 def realign(dir_, pages, model_path):
     """After re-ranking (src/htr/rescore.py): word positions and optical support for the lines
     whose best reading changed."""
     model = load_model(model_path)
-    scorer = WordScorer(candidate_vocab())
+    scorer = WordScorer(candidate_vocab(heldout=model_heldout(model_path)))
     n = 0
     for page in pages:
         f = f"{dir_}/p{page:03d}.json"
