@@ -1,0 +1,7 @@
+{
+ "_comment": "Sharper re-shoots of pages that are out of focus in the P3060xxx series. Quads (TL,TR,BR,BL) are hand-picked in the coordinates of a preview of width `preview_w` after the stated rotation; they only need to enclose the leaf.",
+ "IMG_1216.jpeg":     {"rotate180": true,  "preview_w": 1600, "pages": {"58": [[205,165],[800,190],[765,1058],[108,1030]], "59": [[850,183],[1462,188],[1508,1068],[838,1060]]}},
+ "Vorl29-30p28.jpeg": {"rotate180": false, "preview_w": 1600, "pages": {"28": [[112,148],[768,150],[775,1110],[45,1075]],  "29": [[858,128],[1478,132],[1575,1100],[850,1108]]}},
+ "IMG_1218.jpeg":     {"rotate180": true,  "preview_w": 1500, "pages": {"80": [[133,83],[765,78],[760,1035],[45,1010]],   "81": [[765,78],[1437,95],[1425,1078],[760,1035]]}},
+ "IMG_1219.jpeg":     {"rotate180": true,  "preview_w": 1500, "pages": {"120": [[195,125],[790,150],[768,1040],[122,1005]], "121": [[790,150],[1395,155],[1440,1050],[768,1040]]}}
+}

@@ -1,0 +1,4403 @@
+\documentclass[11pt,bbding,twoside]{book} 
+
+%NOTE MHA 10.11.2019: begin{document} in two different places, deleted the first one
+
+\usepackage{mathpazo}
+
+\usepackage{palatino}
+
+
+\usepackage[ngerman]{babel}
+%need this for äöü
+
+%\usepackage[british]{babel}
+
+\usepackage[utf8]{inputenc}
+%NOTE MHA: mine won't compile right without this
+\usepackage[]{pdfpages}
+
+%the following for writing a small o as in handwriting
+\usepackage{wedn}
+\usepackage[T1]{fontenc}
+
+
+\usepackage[normalem]{ulem}
+
+\usepackage{graphicx}
+
+\newcommand{\putimm}[2]
+{
+    \begin{center}
+    \includegraphics[width=#1cm]{#2}
+    \end{center}
+}
+
+\newfont{\suet}{suet14}
+\newfont{\schwell}{schwell}
+\DeclareTextFontCommand{\textsuet}{\suet}
+\DeclareTextFontCommand{\textschwell}{\schwell}
+
+\usepackage{amssymb}
+\usepackage{proof}
+\usepackage{latexsym}
+\usepackage{amsfonts}
+\usepackage{amsmath}
+% NOTE MHA: added amsmath for some extra effects
+\usepackage{tikz}
+% NOTE MHA: had to add tikz for a couple of diagrams
+
+\usepackage{stmaryrd}
+%added for editorial double-brackets \llbracket and \rrbracket, these are redefined as \edl and \edr
+
+\newcommand{\edl}{$\llbracket$\hskip 1pt }
+\newcommand{\edr}{$\rrbracket$}
+
+
+\newcommand{\noin}{\noindent}
+\newcommand{\hsk}{\hskip 12pt}
+\newcommand{\vsk}{\vskip 4pt \hskip 12pt}
+\newcommand{\npar}{\vskip 4pt \noindent}
+\newcommand{\Npar}{\vskip 6pt \noindent}
+\newcommand{\Vsk}{\vskip 6pt  \hskip 12pt}
+
+\newcommand{\hind}{\hangindent 12pt}
+
+
+
+\newcommand{\frA}{\mathfrak A}
+\newcommand{\frB}{\mathfrak B}
+\newcommand{\frC}{\mathfrak C}
+\newcommand{\frD}{\mathfrak D}
+\newcommand{\frE}{\mathfrak E}
+\newcommand{\frF}{\mathfrak F}
+\newcommand{\frG}{\mathfrak G}
+\newcommand{\frH}{\mathfrak H}
+\newcommand{\frI}{\mathfrak I}
+\newcommand{\frJ}{\mathfrak J}
+\newcommand{\frK}{\mathfrak K}
+\newcommand{\frL}{\mathfrak L}
+\newcommand{\frM}{\mathfrak M}
+\newcommand{\frN}{\mathfrak N}
+\newcommand{\frO}{\mathfrak O}
+\newcommand{\frP}{\mathfrak P}
+\newcommand{\frQ}{\mathfrak Q}
+\newcommand{\frR}{\mathfrak R}
+\newcommand{\frS}{\mathfrak S}
+\newcommand{\frT}{\mathfrak T}
+\newcommand{\frU}{\mathfrak U}
+\newcommand{\frV}{\mathfrak V}
+\newcommand{\frW}{\mathfrak W}
+\newcommand{\frX}{\mathfrak X}
+\newcommand{\frY}{\mathfrak Y}
+\newcommand{\frZ}{\mathfrak Z}
+
+\newcommand{\fra}{\mathfrak a}
+\newcommand{\frb}{\mathfrak b}
+\newcommand{\frc}{\mathfrak c}
+\newcommand{\frd}{\mathfrak d}
+\newcommand{\fre}{\mathfrak e}
+\newcommand{\frf}{\mathfrak f}
+\newcommand{\frg}{\mathfrak g}
+\newcommand{\frh}{\mathfrak h}
+\newcommand{\fri}{\mathfrak i}
+\newcommand{\frj}{\mathfrak j}
+\newcommand{\frk}{\mathfrak k}
+\newcommand{\frl}{\mathfrak l}
+\newcommand{\frm}{\mathfrak m}
+\newcommand{\frn}{\mathfrak n}
+\newcommand{\fro}{\mathfrak o}
+\newcommand{\frp}{\mathfrak p}
+%\newcommand{\frq}{\mathfrak q}
+\newcommand{\frr}{\mathfrak r}
+\newcommand{\frs}{\mathfrak s}
+\newcommand{\frt}{\mathfrak t}
+\newcommand{\fru}{\mathfrak u}
+\newcommand{\frv}{\mathfrak v}
+\newcommand{\frw}{\mathfrak w}
+\newcommand{\frx}{\mathfrak x}
+\newcommand{\fry}{\mathfrak y}
+\newcommand{\frz}{\mathfrak z}
+
+\newcommand{\bew}{\frB\fre\frw}
+\newcommand{\mcK}{{\mathcal K}}
+
+\newcommand{\bra}{\langle}
+\newcommand{\ket}{\rangle}
+
+\newcommand{\dotseq}{\stackrel{\stackrel{\vdots}{ \ }}{\Rightarrow}}
+\newcommand{\nder}{\rightarrow}
+\newcommand{\dotnder}{\stackrel{\stackrel{\vdots}{ \ }}{\rightarrow}}
+
+
+\newcommand{\geqs}{\mbox{\scriptsize $\ \geqslant\ $}}
+\newcommand{\leqs}{\mbox{\scriptsize $\, \leqslant\, $}}
+\newcommand{\eps}{\mbox{$\,\varepsilon\,$}}
+\newcommand{\neps}{\hskip 2pt \varepsilon \hskip -5.2pt / \hskip 1pt}
+\newcommand{\nleqs}{\mbox{\scriptsize $\, \nleqslant\, $}}
+\newcommand{\less}{\mbox{\scriptsize $\, < \, $}}
+\newcommand{\neqs}{\mbox{\scriptsize $\, \neq \, $}}
+\newcommand{\eqs}{\mbox{$\,=\,$}}
+\newcommand{\nparas}{\mbox{\scriptsize $\, \nparallel\, $}}
+
+\newcommand{\him}{\supset}
+\newcommand{\himmih}{\supset \subset}
+\newcommand{\seq}{\rightarrow}
+\newcommand{\nequiv}{\equiv \hskip -10pt / \hskip 4pt}
+
+    
+\newcommand{\mt}{\mbox{\scriptsize $\wedge$}}
+\newcommand{\jn}{\mbox{\scriptsize $\vee$}}
+    
+\newcommand{\et}{\,\&\,}
+
+\newcommand{\Gm}{\Gamma}
+\newcommand{\Dlt}{\Delta}
+    
+\newcommand{\atoi}{\rotatebox[origin=C]{180}{$\iota$}}    
+
+\newcommand{\void}{\hskip 0pt\rotatebox[origin=C]{180}{V}\hskip 3pt } 
+
+\newcommand{\leftrestriction}{\reflectbox{\ensuremath\restriction}} 
+    
+\newcommand{\godef}{= \hskip -12pt _{_{_{_{D\!f}}}}\, }
+    
+    
+\newcommand{\gocat}{\  {\scriptstyle \parallel} \hskip -9pt - \hskip 0.5pt} 
+
+\newcommand{\No}{$N\!\!\stackrel{\small _0}{\scriptstyle =}$\,}
+
+\newcommand{\frege}{^{\mbox{\rotatebox[origin=C]{180}{\Large {\bf `}}}}}
+%a boldface prime of sorts
+
+\newcommand{\curvup}{\hskip 0pt\rotatebox[origin=C]{90}{$\curvearrowright$}\hskip 3pt } 
+
+ \newcommand{\remove}[1]{}
+ 
+ \newcommand{\emptypage}{\shipout\null\stepcounter{page}}
+%command to create an empty page and to add one page to the page counter
+
+\textwidth 4.5in
+\textheight 7.5in
+
+\parskip 4pt
+
+\parindent  0pt
+
+ %NOTE MHA: this is to define the right-sided cases environment i.e. brace on the right
+ \newenvironment{rcases}
+  {\left.\begin{aligned}}
+  {\end{aligned}\right\rbrace}
+
+%left and right margin corrected:
+\let\tmp\oddsidemargin
+\let\oddsidemargin\evensidemargin
+\let\evensidemargin\tmp
+\reversemarginpar
+
+
+
+\begin{document}
+
+
+\pagenumbering{gobble}
+
+
+
+\vskip 50pt
+
+\npar{\Large{\sc  Paul Bernays}  }
+
+\vskip 20pt
+\npar
+{\huge {\it Lectures on  Logic and Foundations}}
+\vskip 20pt \npar
+{\LARGE{\it Volume 1. Lectures in Göttingen, 1927--30:}}
+\vskip 10pt
+\npar
+{\Large {\it Mathematische Logik, Göttingen 1927?}}
+
+\vskip 5pt
+\npar{\Large{\it  Mathematische Logik, Göttingen 1929--30}}
+
+\vskip 70pt
+\npar
+Edited by Jan von Plato
+
+\vfill
+
+\subsubsection*{Note for the reader: {\rm (Status  25.4.26)}}  
+
+Transcription of notes for two  lecture series in Göttingen, 1927? and 1929/30, the latter 125 pages in Gabelsberger shorthand, found in the Bernays archive in Zurich. The former has no separate signum, the latter signum is Hs973:212
+
+\pagebreak
+
+\shipout\null
+
+\pagebreak
+\pagenumbering{roman}
+
+
+
+
+
+\pagebreak
+
+
+\vskip 10pt \subsubsection*{\sc Contents}
+
+Titles in Parts II and III are mostly mine. II has no page numbers, those for III are from the lectures.
+
+\npar
+Part I: Paul Bernays and the birth of mathematical  logic \dotfill 1 
+
+1. Lecture series on logic and foundations \dotfill 3 
+
+2. The place of foundations in mathematics and philosophy \dotfill 3
+
+3. Axiomatic logic \dotfill 3
+
+4. Bernays and intuitionistic logic \dotfill 3 
+
+5. Why was it Gödel who proved the completeness of predicate logic? \dotfill 5 
+
+
+\Npar
+Part II: Lectures on Mathematical Logic, 1927? \dotfill 9
+
+Introduction, Weierstrass, Cantor, Dedekind formalized analysis, set theory, algebra
+
+
+logic begins at page 41
+
+Formalization of inference begins at page 71
+
+$\varepsilon$ at page 81, then consistency of arithmetic with its help 
+
+Formalization of mathematical axioms p 84
+
+Resolution of proofs into threads p 90
+
+Proof of consistency, simplest case  p 104
+
+Analysis pp. 105--108 = the end
+
+
+\Npar
+Part III: Lectures on Mathematical Logic, 1929/30 \dotfill 14 
+
+\npar
+Introduction: Theoretical logic. From propositional to predicate logic \dotfill 1
+
+\npar
+I \ The propositional calculus \dotfill 5
+
+\S\,1 Theory of truth functions \dotfill 5
+
+Sheffer's symbol \dotfill 9
+
+Normal form \dotfill 7
+
+Inference \dotfill 11
+
+Identical formulas \dotfill 13
+
+Formal inferences \dotfill 15
+
+Deductive formulation of propositional calculus. System of 
+
+Frege 1879 \dotfill16
+
+Hertz-systems \dotfill 31
+
+Question about independent axiom system \dotfill 40
+
+Replacement of formulas by rules (right $\&$, left $\lor$) \dotfill 40
+
+Underivability through valuations \dotfill 41
+
+Strict implication \dotfill 42
+
+Interpretation as monadic predicate calculus. Syllogistic \dotfill 44
+
+From propositional to predicate calculus \dotfill 51
+
+Axiomatic system of Huntington, betweenness \dotfill 55
+
+Prime formulas, rule of substitution  \dotfill 57
+
+Rule for existence \dotfill 60
+
+Summary of formulas and rules for predicate calculus \dotfill 63
+
+Derived rules in predicate calculus \dotfill 66
+
+Application to theories. Examples: relational arithmetic, 
+
+geometry  \dotfill 80
+
+Löwenheim's theorem \dotfill 97
+
+Satz über Erfüllbarkeit im Endlichen \dotfill 100
+
+Axiomsysteme der Mengenlehre \dotfill 103
+
+Beweis bei Dedekind \dotfill 106
+
+Begriff: dasjenige welche \dotfill 108
+
+Formulierung der Fragen und Sätze betreffend das Entscheidungsproblem \dotfill 118
+
+References \dotfill
+
+\vfill
+
+\pagebreak
+
+%\shipout\null
+
+%\pagebreak
+
+
+%\shipout\null
+
+\pagenumbering{gobble}
+
+\section*{Part I: Bernays and the birth of mathematical  logic}
+
+\pagebreak
+
+\shipout\null
+
+\pagebreak
+\parskip 0pt
+
+\parindent  12pt
+
+
+\pagenumbering{arabic}
+
+\setcounter{page}{3}
+\subsection*{1. Lecture series on logic and foundations}
+
+\subsection*{2. The place of foundations in mathematics and philosophy}
+
+-the series always begin with a historical view of the situation, Frege, Dedekind, Hilbert
+
+\subsection*{3. Axiomatic logic}
+
+- axioms in groups, quantifier axioms and rules were Bernays' doings
+
+\subsection*{4. Bernays and intuitionistic logic}
+
+When Arend Heyting in 1930 published his  axiomatization of intuitionistic predicate logic, he received a letter of congratulations from Bernays. In the letter, Bernays told that he, too, had figured out an axiomatization of intuitionistic logic after Brouwer's visit to Göttingen in 1925. He told specifically that the axiomatization was one in which the addition of the law of double-negation gave classical logic.
+He had come to the first clear formulation of the axioms and rules of classical predicate logic some time before. Andrei Kolmogorov had also presented an axiomatization of Brouwer's logic the same year but the discovery, published in Russian, went unnoticed for many years. His article treated only implication, negation, and universal and existential quantification.
+
+
+It was a great pity that Bernays did not deem the axiomatization of intuitionistic logic worth publishing. He may have been restrained by the animosity his boss Hilbert bore towards  Brouwer, mostly based on misunderstandigs caused by Brouwer's recklessness.  One  grave misunderstandig was initiated by another Göttinger, Hermann Weyl, whose  endorsement of Brouwer since 1921 is well known. At the same, Weyl  had little idea of the emerging logical treatment of the quantifiers. His book {\it Das Kontinuum} of 1918 proposes a notation for existential quantification such as $A(*,y)$ that is totally defective. What is worse, he claimed that the intuitionists ``don't allow the negation of  universal propositions.'' *check cit.* The reason offered was that such would lead to existential claims by indirect proof! 
+
+Shocking as Weyl's dictum  may seem by today's standards, the argument was accepted by Hilbert and Gödel among others. Bernays didn't care to correct his colleagues Weyl and Hilbert, for who knows what reasons. Gödel kept with  his conviction for at least a decade, thinking that there exist two kinds of negations in intuitionistic logic, one that gives ``the contrary'' to a proposition $A$ and another that claims ``the absurdity'' of $A$. 'cite, this is Bernays* His plain misunderstanding led him to deny that intuitionistic logic is constructive, a claim most forcefully made in his {\it Lecture at Zilsel's} of 1938. Paradoxically, Gödel was led to develop his functional interpretation for erroneous  reasons, an interpretation that has proved its worth as a method for obtaining computational information from mathematical proofs. 
+
+**Bernays notes on intuitionistic logic, Scholtz, ND in HB-lectures**
+
+The first result about intuitionistic logic beyond Heyting's pioneering article of 1930 was Gödel's 1932 theorem  by which intuitionistic logic is not a many-valued logic. Gödel in his 1933 trial lecture on intuitionistic propositional logic ascribes to Heyting the idea that it could be a three-valued logic, with the thought that intuitionism could provide, next to the values true and false of traditional logic, a third one, namely not yet decided. Gödel in 1932 constructed an infinite sequence of formulas $A_i$ of intuitionistic propositional logic such that $A_i$ implies $A_{i+1}$ but not the other way around, thereby showing that no finite-valued logic matches the infinity of inequivalent formulas of intuitionistic propositional logic. 
+
+In Bernays' lectures of 1929/30, there is a detailed treatment of propositional logic that occupies the pages 5--30, or a fifth of the lectures. Bernays gives the axioms in groups, with group I  being the implicational axioms. Group II has the axioms for conjunction and group III those for disjunction. Group IV is for equivalence that can be put, and is put by Bernays, within parentheses, as it is a defined notion. Group V has the axioms of negation, all of them ones for intuitionistic logic, with the sole remaining axiom of double-negation giving  classical logic. -- Now, if we take the axioms I--III, they correspond precisely to what is today called {\it minimal propositional logic,} the subsystem of intuitionistic logic without the {\it ex falso} rule, with the proviso that any one atomic formula can be chosen to play the role of falsity.
+
+Let us recall that Bernays had invented, in his  study of the independence of the propositional axioms of the {\it Principia Mathematica,} the method of valuations with more than two truth values. He had put this method to good use in his {\it Habilitationsschrift} of 1918, showing that one of Russell's propositional axioms in the {\it Principia Mathematica} in fact was a theorem! 
+
+In his 1929/30 lectures, Bernays applies his method to the independence of the axioms of minimal propositional logic. After the proofs of independence, he adds that instead of taking the interval $[0,1]$ as the range of truth-values, it would have sufficed to take just the three values $0, \frac{1}{2}, 1$, then candidly  tells his audience (p.\ 30 written in November 1929):
+
+\vspace*{-3pt}
+$$
+\put(-162, 0){\line(0, 1){50}}
+$$
+
+\vskip -64pt
+\hind
+One can prove that there exists no {\it finite} valuation of the kind that the totality of formulas derivable from  I--IV (or I--III) coincides with the totality of the formulas that give the distinguished value under the valuation.
+
+\npar
+In two-valued classical logic,  more formulas than those derivable in minimal logic obtain the distinguished value, and the same holds for any finite-valued logic.
+
+Bernays could have published an axiomatization of intuitionistic predicate logic in 1925, five years before Heyting, and a much better one in which the axioms have their natural groupings. He could have published Gödel's first result on intuitionistic logic in 1929 if not earlier, three  years before Gödel. 
+
+\subsection*{5. Why was it Gödel who proved the completeness of predicate logic?}
+
+In connection with the English translation of Gödel's 1930 article  {\it Die Vollständigkeit der Axiome des logischen Funktionenkalküls} (The completeness of the axioms of the functional calculus of logic) in the source book {\it From Frege to Gödel,} the editor Jean van Heijenoort entered into an exchange with Gödel about his completeness theorem and to what extent it was anticipated by Thoralf Skolem. The correspondence on this matter is found in the fifth volume of Gödel's {\it Collected Works.} Gödel notes that Skolem in 1922 came very close to proving completeness in the form ``either $A$ is provable or $\overline{A}$ is satisfiable'' but failed to draw the conclusion.
+
+Further light on this matter is shed by Gödel's correspondence with Hao Wang in the said volume. The latter was preparing his introduction to Skolem's {\it Selected Works in Logic} that was published in 1970. Upon reading it, Gödel had a complaint (p.\ 397):
+
+\npar
+
+\hind
+ On p.\ 11 you say that the completeness theorem is attributed to me only because of my attractive treatment. Perhaps it looks this way if the situation is viewed from the present state of logic by a superficial observer. The completeness theorem, mathematically, is indeed an almost trivial consequence of Skolem (1922).
+ 
+ 
+ \npar
+As to why Skolem did not draw this consequence, Gödel says that  ``the inference from Skolem (1922) is definitely non-finitary, and so is any completeness proof  for the predicate calculus.'' What Gödel says here was confirmed six years after his completeness result was published, when Alonzo Church and Alan Turing showed that the ``Entscheidungsproblem'' of predicate logic has a negative answer.  It was, however,  no afterthought on Gödel's part but something he expected  already at the time of working with completeness:
+
+ The introduction to the full doctoral dissertation of 1929 points out that the proof of the completeness theorem is classical and does not give any effective method for finding proofs of  valid formulas. In 1932, when Gödel  presented the result in the seminar on mathematical logic his professor Hans Hahn was conducting, he answered Hahn's question in the matter as follows: ``The theorem gives only a proof of existence, but never a construction of a formal proof.''  (von Plato 2024, p.\ 273). 
+
+Logicians such as Jacques Herbrand and Johann von Neumann expected the answer to the decision problem to be positive. Gödel and Gerhard Gentzen clearly thought otherwise. 
+
+
+In the correspondence with Wang, Gödel singles out the essential component of his completeness proof, the ``infinity lemma''  or what is usually called König's lemma  (p.\ 397). He writes that he omitted it from the publication ``because the infinity lemma seemed to be well known at the time,'' but ``gave a complete proof of it'' in the 1929 dissertation. This is not exactly the case, but König's lemma is explicitly presented as a result in set theory in a talk on complete\-ness Gödel gave some time in 1930: If a finitely branching tree has an infinity of nodes, it has an infinite branch. It can be found in {\it Portrait of Young Gödel,} p.\ ???, but König is not mentioned in this connection.  -- As to the ``complete proof,'' there clearly is no such thing, and Gödel's suggested proof just states the lemma in other terms: Starting from the root, there is at least one step up the tree after which there remain an infinity of nodes in the subtree determined by the step.
+
+Gödel's conclusion from the exchange with Wang was, after some months (p.\ 403):
+\npar
+
+\hind
+I am still {\it perfectly convinced} that the reluctance to use non-finitary concepts and arguments in metamathematics was the primary reason why the completeness proof was not given by Skolem or anybody else before my work.
+
+\npar
+Bernays in the 1929/30 lectures spends a good number of pages on the decision problem of predicate logic. It is clear that he had not taken the step that Gödel took, namely to separate the completeness problem from the decision problem. He just states in a resignated voice that solutions to the problem have been achieved only for some decidable classes of formulas (p.\ ???)
+
+The question of this Section prompts another question: Why was it not Gödel who proved the undecidability of predicate logic? The proof of Church of 1936 is a short argument that reduces undecidability to incompleteness. At the time when Gödel had just found the incompleteness theorem, the summer of 1930, he had an idea of such a connection, writing (von Plato 2020, p.\ 39):
+\npar
+
+\hind
+It follows from 3 especially that one cannot solve the decision problem of the narrower functional calculus even with the ways of inference of abstract set theory known today.
+
+\npar
+The 3 is a result that states:
+\npar
+
+\hind
+3·) There exist formulas of the narrower functional calculus for which, in $S_2, S_3$ (in $S_1$ no such occur), neither their general validity nor the existence of a counterexample can be proved.
+
+\npar
+Here $S_1$ is a system of number theory, $S_2$  the type theory of the {\it Principia Mathematica,} and $S_3$ von Neumann' set theory. Turing's elementary solution, through the undecidability of the halting problem, shows that Gödel's intuition let him astray here.
+\pagebreak
+
+\parskip 0pt
+
+\parindent  0pt
+
+\pagebreak
+
+\shipout\null
+
+\pagebreak
+
+\pagenumbering{gobble}
+
+
+\section*{Mathematical Logic, Göttingen 1927?}
+
+\pagebreak
+
+\shipout\null
+\pagebreak
+
+
+\pagenumbering{arabic}
+\setcounter{page}{11}
+\section*{Mathematische Logik 1927?}
+\begin{center}
+{\it Vorlesung}
+\end{center}
+Wenn von Hilbert jetzt! eine Neubegründung der Mathematik unternommen wurde, so ist der Zustand, der dazu den Antrieb gegeben hat, nicht etwa der, dass in der Handhabung!  der Methoden, die wir in der reinen Mathematik anwenden, Misshelligkeiten oder Unklarheiten herrschen die etwa zur Zeit, als die strengen Methoden in der Analysis noch nicht gefunden waren und ein besonderes mathematisches Taktgefühl dazu gehörte, um die Grenzprozesse in richtiger Weise auszuführen.
+
+\npar
+Heute ist das Verfahren des Schliessens in der Arithmetik und Analysis ein durchaus bestimmtes, scharfes und auch lehrbares, wenigstens soweit es auf das Verständnis und die Kontrolle der einzelnen Schritte ankommt. Und die neueren Untersuchungen über die Grundlagen der Arithmetik sind danach gar nicht Angelegenheiten des mathematischen Betriebs, sondern es handelt sich da um  Fragen des methodischen Abschlusses, welche schon ans Philosophische grenzen, in dem es in Zusammenhang steht mit dem Problem, welcher Art der rein mathematische Erkenntnis ist.
+
+\npar
+Die verstärkte Anregung zur Behandlung dieser Fragen gingen von den Unternehmungen Dedekinds und Freges aus, welche beide zum Ziel hatten, die Grundsätze der Zahlentheorie als Folgerungen aus der allgemeinen Logik abzuleiten. Diese beiden Theorien, in denen der Gedanke des aktual  unendlichen, wie er der Cantorschen Mengenlehre zugrunde liegt, sozusagen auf die Spitze getrieben wurde, erwiesen sich an Hand der berühmten Paradoxien der Mengenlehre als unhaltbar. Der wesentliche mathematische Gedanke der Theorien kommt zwar aufrecht erhalten werden, und es erwischt! so
+
+
+\Npar
+2.
+\npar
+aus der Dedekindschen Theorie das Axiomsystem von Zermelo und \edl aus\edr\ Freges Theorie die Theorie von Russell und Wh. Aber bei dieser Umgestaltung musste das eigentliche methodische Ziel preisgegeben werden. Von der beabsichtigten logischen Herleitung kam man zwar auf die {\it axiomatische Methode.} Allerdings wurde durch die neueren Theorien nicht nur die Zahlentheorie sondern auch die Analysis und Mengenlehre umfasst.
+
+\npar
+Durch diese Entwicklung der Dinge wurde zwar der mathematische Betrieb gar nicht behelligt, aber in prinzipieller Hinsicht verlor die von den Anhängern  des aktual unendlichen vertretene Standpunkt an Gewicht, das heisst diejenige, wonach das Endliche nur einen singularen Zufall, das Unendliche den allgemeinen Fall bildet, und \edl durch\edr\ dessen Betrachtung man erst das rechte  Verständnis des Endlichen gewinnt. 
+
+\npar
+Im Gegensatz zu dieser Auffassung kommt wieder diejenige Ster?? zu Worte, welche das aktual Unendliche ablehnt und einen? auch schon die Anwendung des Unendlichen, die sie in der üblichen Analysis sich findet, zu weit ging. Nämlich in der strengen Analysis ist zwar das unendlich kleine und unendlich grosse eliminiert, aber das Unendliche tritt noch wesentlich auf in dem Operieren mit unendliche Gesamtheiten, und diese Art des Unendlichen ist? es ja auch, die durch die Cantorsche Mengenlehre Ster?? ausgearbeitet wurde. Insbesondere ist hier Kronecker zu nennen.
+
+
+\Npar
+3.
+\npar
+Es herrschte da nun unter den prinzipiell Gesinnten? eine gegenseitige Intoleranz. Die einen lehnen alles das ab, was ihnen nicht vom Standpunkt des endlichen (dem finiten Standpunkt) als ein\-sicht\edl lich?\edr\  erscheint, und zwar scheuen sie sich nicht, die be?? Schlussweisen  zu verpönen.  Die anderen erkennen die methodische Bedeutung  einer Abgrenzung des engeren finiten Schliessens  nicht an, und halten sich gegenüber dem finiten Standpunkt  ?? nur an die Mangel seiner Formulierung. (Allerdings wird auch der finite Standpunkt von verschiedenen Seiten in sehr verschiedene Formen vorgebracht; der eine will mehr der andere weniger als wertig? zulassen) \edl added:  zB Beschränkung auf das Abzählbare. Oder zu Ausschliessung des Auswahlaxioms bei Br Ablehnung des Satzes von dem ausgeschlossenene dritten\edr\ 
+
+\npar
+Nun ist es der Sinn der Hilbertschen Neubegründung, zwischen den beiden entgegen stehenden Richtungen eine Art von Verhältheit? zu schaffen.
+
+\npar
+Diese ist das eine Motiv. Das andere besteht darin, dass die Tendenz der Axiomatik \edl cancelled: wie sie ja vor allem aus den Grundlagen der Geometrie bekannt ist\edr, in der Richtung und in der Auffassung wie sie Hilbert insbesondere in den Grundlagen der Geometrie ausgebildet und nachher auch auf andere Gebiete ausgedehnt hat, in der geltenden Erfüllung noch eines wesentlichen alten? Schrittes bedarf, die in der vorliegenden Neubegründung vollzogen wird.\footnote{\ \edl Added: Ich möchte? hier noch nicht vorgreifen, sondern im Zusammenhang der Darlegung ihnen ausführen, in welchem Sinn dieser der Fall ist.\edr}
+
+\npar
+Was nun den Stand dieser Neubegründung betrifft, so liegt die Methode und der Aufbau schon fest, es sind aber noch wesentliche und schwierige Aufgaben zu lösen, und zwar handelt es sich da um ganz präzise mathematische Probleme. Es soll auch ein Zweck dieser Vorlesung sein, zur Mitarbeit an diese 
+
+\Npar
+4.
+\npar
+Probleme einzurahmen, und sie auch soweit in den Gegenstand hinein zu führen, dass sie zu einer Mitarbeit die nötige Lernheit erhalten.
+
+\npar
+Zuerst muss ich aber ihr genauer als in den bisherigen leitenden Worte darlegen,
+in welchen Sinn eine neue Grundlegung der Arithmetik als erforderlich erscheint, und welches ihre Methode ist. 
+
+\npar
+Die Disposition \edl added: des einleitenden Teiles\edr\ meiner Vorlesung wird etwa folgendes sein:
+
+\vsk
+\hind
+1. Die übliche axiomatische Begründung der Zahlentheorie und Analysis.
+
+\vsk
+\hind
+2. Die Ersetzung der Axiomatik durch die intuitive Begründung.
+
+\hskip 23pt Der finite Standpunkt und philosophische Einwendungen.
+
+\vsk
+\hind
+3. Die logische Theorie von Russell.
+
+\vsk
+\hind
+4. Der methodische Ansatz von Hilbert, seine Beziehung zur Axiomatik. und zur Philosophie der Mathematik.
+
+\edl 1--4 = I\edr
+
+\hrulefill
+
+\npar
+II. Der Aufbau und die Beweise für Widerspruchsfreiheit.
+
+\npar
+Dabei zugleich Entwicklung des notwendigen vom dem Logikkalkül.
+
+\npar
+Der Aufbau wird sich in mehrere Stufen vollziehen. 
+
+\vsk
+1. Die elementare Stufe.
+
+\vsk
+2. Die vollständige Induktion als Schlussprinzip.
+
+\vsk
+3. Die Erweiterung des Schliessens: Allgemeine und partikulare Urteile, ``dasjenige, welches''
+
+\vsk
+4. Höhere Variablen.
+
+\vsk
+5. Neue Grundvariablen. Zweite Zahlenklasse.
+
+\vsk
+6. Das Auswahlprinzip. 
+
+\npar
+\edl added below:\edr
+
+\vsk
+1. Reihen
+
+\vsk
+2. Finite Zahlentheorie
+
+\vsk
+3. Übliche Zahlentheorie
+
+\vsk
+4. Analysis
+
+\vsk
+5. Cantorsche Mengenlehre
+
+\vsk
+6. Zermelosche Mengenlehre
+
+\npar
+---------------------------------------
+
+{\it Weitere Probleme und Ausblicke.}
+
+\Npar
+\hfill 5.
+
+\npar
+1.  Die übliche axiomatische  Begründung der Zahlentheorie und Analysis.
+
+\npar
+\edl Added in the left margin: Einfacher als bei der Geometrie:\edr\ Während man in der Axiomatik der Geometrie auszugehen pflegt von mehrlei Arten von Dingen, brauchen wir in der Zahlentheorie nur {\it ein} System von Dingen, die wir Zahlen nennen. Ferner brauchen wir auch nur eine Grundverknüpfung.
+
+\npar
+Die Wahl dieser fundamentalen Verknüpfung  kann auf verschiedene Weise getroffen werden. (Überhaupt kann man auch nicht sprechen von ``den'' Axiomen der Zahlentheorie.) 
+
+\npar
+Wir nehmen die Beziehung einer Zahl zu einer unmittelbar auf sie folgenden.
+
+\npar
+Dann lauten die Axiome:
+
+\vsk
+\hind
+1) Zu jede Zahl $n$ gibt es eine und nur eine, die auf sie folgt (Bezeichnung $n'$.)
+
+\vsk
+\hind
+2) Es gibt eine und nur eine Zahl, die auf kein Zahl folgt. (Bezeichnung 1.)
+
+\vsk
+\hind
+3) Zwei Zahlen, die auf zwei verschiedene Zahlen folgen, sind verschieden.
+
+\vsk
+\hind
+4) Wenn ein Prädikat auf die Zahl 1 zutrifft und wenn es, falls es auf eine Zahl $n$ zutrifft, auch auf  $n'$ zutrifft, so betrifft es auf alle Zahlen zu.
+
+\npar
+Oder: Wenn eine Menge von Zahlen die 1 enthält und wenn sie mit $n$ zugleich auch stets $n'$ enthält, so enthält sie alle Zahlen. (Prinzip der vollständigen Induktion.)
+
+\npar
+Hierzu mehrere {\it Bemerkungen.}  Die Axiome 1) und 2) stehen je aus zwei Teilen, eine Existenz- und aus einer Eindeutigkeits-Behauptung.
+
+\npar
+Was 2) betrifft, so kann man auch verfahren, dass man 1 nicht als Zeichen für ein durch seine Eigenschaft eindeutig bestimmtes Ding nimmt, sondern die 1 sogleich als ausgezeichnetes Individuum einführt. 
+
+\npar
+Man sagt dann: ``Es gibt eine gewisse Zahl 1, die auf keine Zahl folgt''. In diesen Fall kann dann {\it mit Hilfe des Axioms 4) bewiesen werden,} dass 1 die einzige Zahl von dieser Eigenschaft ist. \edl Addition:\edr\ Statt der Beziehung einer Zahl zur folgenden kann auch eine Grund\-operation (Funktion) genommen werden; dann ist die Eindeutigkeit selbstverständlich.
+
+\Npar
+6.
+\npar
+Bedeutung der Axiome: Von 1) ersichtlich; Wenn 2) weggelassen wird, so bräuchte es überhaupt nur eine Zahl zu geben, die auf sich selbst folgt. Oder auch stückelos?, \edl added above: zu werden\edr\ 1 2.
+
+\npar
+Wenn 3) weggelassen wird, so bräuchte es nur zwei Zahlen zu geben, nämlich auf 2 konnte? wieder 2 folgen. Oder stückelos? zu werden 1 2 3 \dots
+
+\npar
+\edl Added: 3) liefert  die {\it eindeutige Umkehrung der Funktion $n'$.}\edr
+\npar
+Wenn 4) weggelassen wird, so konnten wir folgendes Schema haben:
+
+\vsk
+$\dots -3^1, -2^1, -1^1 \hskip 6pt  0^1, 1^1, 2^1, 3^1 \dots , 1, 2, 3, 4, \dots$
+
+\npar
+Wichtigste Folgerungen : 
+
+\npar
+1. Aus dem Prinzip der vollständigen Induktion und aus 3) ergibt sich die Möglichkeit der rekursiven Definition. ZB Definition von $a + b$. 
+
+\vsk
+$a + 1$ bedeutet $a'$. \ $a + n'$ bedeutet $(a + n)'$.
+
+\npar
+In der Tat : $a$ sei eine Zahl; Wenn nun $n$ die Zahl 1 ist so ist so ist $a + 1$ definiert.
+
+\npar
+Es sei $a + m$ definiert; $k$ sei die auf $m$ folgende Zahl ($m'$). Dann ist nach 3) durch $k$ eindeutig die Zahl $m$ bestimmt, also liefert die Bedingung, dass $a + n'$ mit $(a + n)'$ gleichbedeutend sei für $a + k$ eindeutig den Wert $(a + m)'$. -- (Umgekehrt, setzt man voraus, dass jede Rekursion eine eindeutige Funktion definiert, so folgt daraus 3).)
+
+\npar
+Entsprechende Definition des Produkts ($a \cdot 1$ bedeutet $a$. $a\cdot n'$ bedeutet $a\cdot n + a$.)
+
+\npar
+2. Durch weitere Anwendung der vollständigen Induktion leitet man für die Summe und das Produkt die Rechengesetze. assoziativ, kommutativ, distributiv, wobei das Gleichheits-
+
+\Npar
+7.
+\npar
+zeichen als Zeichen {\it zur Mitteilung} eingeführt wird. (Es soll besagen, dass auf beide Seiten dieselbe Zahl angegeben ist.)
+
+\npar
+Die Gesetze müssen in folgende Reihenfolge abgeleitet werden: (Die in Klammern rechts stehende Variable ist die, nach welcher die vollständige Induktion ausgeführt wird.)
+
+\vsk
+$a + (b + c) = (a + b) +c \hskip 30pt (c)$
+
+\vsk
+$1 + a =  a + 1 \hskip 85pt (a)$
+
+\vsk
+$a + b = b +a \hskip 86pt (a)$
+
+\vsk
+$a \cdot (b + c) = a \cdot b +  a\cdot c \hskip 39pt (c)$
+
+\vsk
+$a \cdot (b \cdot c) = (a \cdot b) \cdot c \hskip 54pt (c)$
+
+\vsk
+$1 \cdot a =  a \cdot 1 \hskip 97pt (a)$
+
+\vsk
+$a' \, b =  a \cdot b + b \hskip 83pt (b)$
+
+\vsk
+$a \cdot b = b \cdot a \hskip 98pt (a)$
+
+\npar
+Hieraus direkt: $(b + c)\, a= b \cdot a +  c\cdot a$
+
+
+\hrulefill
+
+\npar
+Nun Beziehung kleiner -- grösser
+
+\npar
+$a$ heisst kleiner als $b$, bzw $b$ grösser als $a$, wenn es eine Zahl $c$ gibt, so dass
+
+\vsk
+$a + c = b$. \ Bezeichnung:  $a < b$. 
+
+\npar
+Man beweist: Wenn $a < b$ und $b < c$, so $a < c$. Es ist niemals $a <a$.
+
+\npar
+Nämlich \ $1 + c = c + 1 = c'$ und $c'$ ist jedenfalls  von 1 verschieden, also ist jedenfalls nicht $1 < 1$.  Wenn nicht $a < a$ ist, so kann auch nicht $a' < a'$ sein; Denn aus $a' + c = c'$ würde folgen: \ $c + a' = a', (c + a)' = a', c + a = a$, dass heist $a < a$.\footnote{\ Written at the right of this proof: Beweis nach vollständige Induktion.}
+
+
+\hrulefill
+\npar
+Nun beweist man: {\it In jede Zahlenmenge die nicht leer ist, gibt es eine kleinste Zahl.}
+
+\npar
+Zu diese braucht man nämlich nur durch vollständige Induktion nach $n$ den Satz zu beweisen, dass jede Zahlenmenge, welche $n$ enthält, auch eine kleinste Zahl enthält. -- Hieraus folgt insbesondere auch, dass {\it von zwei verschiedene Zahlen immer eine die kleinere} ist. Ganz entsprechend,  wie durch die Addition die Beziehung kleiner -- grösser, wird  durch die Multiplikation  die Beziehung der Teilbarkeit eingeführt. $a$ geht in $b$ auf oder $b$ ist durch $a$ teilbar ($a$ ist Teiler von $b$), wenn es eine Zahl $c$ gibt, so dass  $a \cdot c = b$.
+
+\npar
+$a$ ist stets Teiler von $a$. Wenn $a$ Teiler von $b$ und $b$ Teiler von $c$ ist, so ist $a$ Teiler von $c$. Hier schliesst sich nun die übliche Zahlentheorie mit ihre ganze Reichtum von Gedanken und Probleme ein, den man von so  harmlosen Anfangen? aus gar nicht kennen würde.
+
+\Npar
+8.
+\npar
+Nun noch zwei Bemerkungen: 
+
+\npar
+Erstens: Wenn man die Beziehung $<$ als Grundbeziehung nimmt, so hat man zunächst die folgenden Axiome:
+
+\vsk
+1) Es ist niemals $a < a$.
+
+\vsk
+2) Wenn $a < b$uns $b < c$, so ist $a < c$.
+
+\vsk
+3) Es gibt eine Zahl, und zu jede Zahl gibt es eine grössere.
+
+\vsk
+4) In jede Zahlenmenge gibt es eine kleinste.
+
+\vsk
+\hind
+5) Jede Zahlenmenge, deren sämtliche Zahlen kleiner sind als eine gewisse Zahl, enthält eine grösste Zahl.
+
+\npar
+\edl Added to the right of 4) and 5): und? ??t sind jedesmal? nicht eine leere Zahlenmenge.\edr
+
+\npar
+( 1), 2) gelten für jede geordnete Menge, 3) gilt für jede unendliche geordnete Menge, 4) für jede wohlgeordnete Menge.)
+
+\npar
+Zweitens: Die Beziehung ``$<$'' kann beim Ausgehen von ersten Axiomensystem noch andes eingeführt werden.
+
+[{\it Entweder} durch ``implizite Definition'' das heisst Hinzufügung vonAxiomen ({\it neue Grundbeziehung}). Es ist niemals $a < a$; $a < a',$ wenn $a < b$ und $b < c$ folgt $a < c$.]
+
+\npar
+{\it oder} durch explizite Definition mit Hilfe von Rekursionen.
+
+\npar
+Zu dem läutern? Zwecke is es vorteilhaft, die Zahlenreihe mit 0 beginnen zu lassen.
+
+\npar
+{\bf Aufgabe} : 
+
+\vsk
+1) Wie lauten unsere ersten Axiome, wenn mit 0 beginnen wird?
+
+\vsk
+2) Wie lauten dann die Definitionen für $a + b, a \cdot b, a < b$?
+
+\vsk
+\hind
+3) Wie kann man durch Rekursionen die Funktion $\delta(a,b)$ definieren, welche = 0 ist, wenn $a \leq b$ und sonst gleich $a - b$ ist?
+
+
+\Npar
+9.
+\npar
+Wenden wir uns nun zur Analysis. Die von dem Standpunkt der Anschauung naturgemässe Art, ist hier, zunächst die Grössenlehre zu begründen. Stetige Grössenreihe. Wir haben hier ein System von Dingen, die wir Grössen nennen und eine Verknüpfung.
+
+\npar
+Diese kann wieder auf verschiedene Arten gewählt werden. Wir können hier ausgehen von der Beziehung kleiner, grösser oder wir nehmen die dreigliedrige Beziehung $\alpha + \beta = \gamma$, welche wir als eine einzige, ungetrennte Relation auffassen. Oder aber, {\it wie ich es hier tun möchte,} wir nehmen eine {\it Operation der Zusammensetzung} der Grössen. $\alpha + \beta$ sei das Zeichen dieser Zusammensetzung.
+
+\npar
+Es gelten dann folgende Axiome: 
+
+\vsk
+1) Sind $\alpha$ und $\beta$ zwei Grössen, so ist $\alpha + \beta$ wieder eine Grösse.
+
+
+\vsk
+2) Zusammensetzung  $\alpha + \beta$ ist assoziativ und kommutativ.
+
+
+\vsk
+3) $\alpha$ und  $\alpha + \beta$ sind verschiedene Grössen.
+
+
+\vsk
+\hind
+4) Sind $\alpha$ und $\beta$ verschiedene Grössen, so entsteht entweder $\alpha$ durch Addition von $\beta$ und einer gewissen Grösse, oder $\beta$ durch Addition von $\alpha$ und einer gewissen Grösse.wieder eine Grösse.
+
+\npar
+Definition: Liegt der erste Fall vor, so sagen wir $\alpha$ ist grösser als $\beta$, bzw $\beta$ kleiner als $\alpha$ (umgekehrt im zweiten Fall).
+
+\npar
+In dieser Beziehung sagt 3) dass $\alpha$ niemals $< \alpha$ ist, und 1) und 2) folg, dass wenn $\alpha <  \beta$ und $\beta < \gamma$, dann auch $\alpha < \gamma$ ist und 4) ergibt sich, dass von zwei Grössen eindeutig immer eine die kleinere und eine die grössere ist. Aus 1) folgt weiter, dass es zu jede Grösse eine grössere gibt, das es auch immer eine kleinere gibt, ausser? 5): 
+
+\vsk
+5) Jede Grösse kann aus zwei Grössen zusammengesetzt werden.
+
+\npar
+Nun noch 6. Schnittaxiom ({\it von Dedekind}). Zunächst Definition: Unter einem Schnitt soll eine Einteilung der Grössen in kleineren und grösseren verstanden werden, das heisst eine Einteilung in zwei Klassen, bei der jede Grösse der ersten Klasse kleiner ist als jede Grösse der zweiten Klasse. Nun lautet das Axiom.
+
+\vsk
+\hind
+6) Bei jeden Schnitt gibt es entweder unter denGrössen der ersten Klasse eine grösste oder unter den der zweiten Klasse eine kleinste: oder, kurz gesagt, jeder Schnitt wird durch Grösse erzeugt.
+
+\Npar
+10.
+\npar
+Durch dieses Dedekindsches Axiom wird einerseits die Existenz  ``unendlich kleiner'' Grössen ausgeschaltet. Andrerseits wird dadurch garantiert, dass, beim Ausgehen von einer Einheitsgrösse, jedwede zahlenmässige (durch Gleichungen oder Ungleichungen) bestimm? Grössenverhältnis  auch eine Grösse in unser System entspricht. Diese beiden Bestandteile von dem Inhalt  des Schnittaxioms nennen wir, nach Hilbert, gesondert? zum Ausdruck bringen, wobei es nötig ist, de {\it Anzahlbegriff}, allerdings nur im ganz primitiven, konkreten Sinn, hereinzuziehen?
+
+\vsk
+\hind
+6a) sind $\alpha$ und $\beta$ irgend zwei Grössen, so is ein genügendes ganzes Vielfachs von $\alpha$, das heisst eine Summe
+
+\vsk
+\hskip 12pt $\alpha + \alpha + \dots + \alpha$
+
+\vsk
+\hind
+mit hinreichend viele Glieder, grösser als $\beta$. \ (``Archimedisches Axiom'')
+
+\vsk
+\hind
+6b) Es ist nicht möglich, das System der Grössen, durch Addition idealer Elemente, so zu erweitern, dass (bei passende Definition derAddition) auf einen erweiterten Bereich die Forderungen 1) -- 6a) erfüllt bleiben.
+
+\npar
+Das heisst, es ist in dem System der Grössen keine Stelle mehr frei für ein zu adjungierendes? Ding. (Vollständigkeitsaxiom).
+
+\npar
+Wir können nun dieses Vollständigkeitsaxiom noch weiter zerlegen in zwei Axiome:
+
+\vsk
+\hind
+6$^*$) Jede Grösse kann in eine beliebige vorgeschriebene Anzahl gleich grossen  in der Form
+
+\vsk
+\hskip 12pt $\alpha = \beta + \beta + \dots + \beta$
+
+\vsk
+\hind
+(mit vorgeschriebenen Gliederzahl) zerlegt werden. 
+
+\npar
+ -- Man beweist, dass $\beta$ durch $\alpha$ und die vorgeschriebene Anzahl {\it vollständig bestimmt} ist. 
+
+\npar
+Definition: Ist $m$ die Gliederzahl, so wollen wir sagen, $\beta$ ist das $m$-te Teil von $\alpha$ oder $\alpha$ ist das $m$ fache von $\beta$. Wir bezeichnen die Grösse $\beta$ mit $\frac{\textstyle \alpha}{\textstyle m}$ die Grösse $\alpha$ mit $m \cdot \beta$.
+
+\Npar
+11.\footnote{\ The upper half of this page contains a continuation to page 12.}
+\npar
+Man beweist übrigens folgende Sätze
+
+\vsk
+1) $p\alpha + q\alpha = (p + q)\alpha$
+
+\vsk
+2) $p(\alpha + \beta) = p\cdot \alpha + p\cdot \beta$
+
+\vsk
+3) $p\cdot (q\,\alpha) = (p\cdot q)\cdot \alpha = q\cdot( p\, \alpha)$
+
+\vskip 2pt
+\vsk
+4) $p\cdot (\frac{\textstyle \alpha}{\textstyle n} = \frac{\textstyle p\cdot \alpha}{\textstyle n}$\  (wegen $n\cdot \frac{\textstyle \alpha}{\textstyle n} = \alpha$)
+
+\Npar
+(Entweder einfacher Anzahlbegriff oder Beweis mit vollständige Induktion; diese ist übrigens nur für die dritte Gleichung nötig.)
+
+\vsk
+5) $\frac{\textstyle \alpha}{\textstyle n} + \frac{\textstyle \beta}{\textstyle n} = \frac{\textstyle \alpha + \beta}{\textstyle n}$
+
+\Vsk
+6) $\frac{\textstyle \alpha}{\textstyle m\cdot n} = \frac{\textstyle (\frac{\textstyle \alpha}{\textstyle n})}{\textstyle n}$
+
+\vskip 6pt 
+\vsk
+7) $p \cdot \frac{\textstyle \alpha}{\textstyle m} = q \cdot \frac{\textstyle \alpha}{\textstyle n}$
+
+\Vsk
+dann und nur dann, wenn $n\cdot p = m \cdot q$
+
+
+\vskip 6pt 
+\vsk
+8) $p \cdot \frac{\textstyle \alpha}{\textstyle m} < q \cdot \frac{\textstyle \alpha}{\textstyle n}$
+
+\Vsk
+\hind
+dann und nur dann, wenn $n\cdot p < m \cdot q$ im Sinn der gewöhnlichen Zahlen.
+
+\npar
+(Es ist nur die erste Hälfte bewiesen zu werden, die zweite folgt dann ohne weiteres.)
+
+\Npar
+12.
+\npar
+\edl Four cancelled lines.\edr
+
+\npar
+Wir nennen nun das Paar $(p,m)$ gleich,  kleiner oder grösser als $(q,n)$ je nach dem $p\cdot n$ gleich, kleiner oder grösser als $q\cdot m$ ist im gewöhnlichen Sinn der Zahlen.\footnote{\ The text continues with the upper half of page 11. The rest of page 12 is a continuation of the first half of page 15.}
+
+\npar
+Eine Grösse von der Form  $m \cdot \frac{\textstyle \alpha}{\textstyle n}$ (wo $m$ und $n$ gewöhnliche Zahlen sind) nennen wir mit $\alpha$ kommensurabel. Nun brauchen wir noch das {\it erste Schnittaxiom:}
+
+\vsk
+\hind
+6$^{**}$) Jede Einteilung der mit der Grösse $\alpha$ kommensurablen Grössen in zwei Klassen, welche die Eigenschaft des Schnittes besitzt (das alle Grössen der einen Klasse kleiner sind als jede Grösse der anderen Klasse) wird durch eine Grösse erzeugt, welche entweder die grösste in der ersten oder die kleinste in der zweiten Klasse ist oder aber zwischen den Grössen der ersten und einer der zweiten Klasse liegt.
+
+\npar
+Wie gelangen wir nun von den Grössen zu den Masszahlen? Wir nehmen zunächst eine beliebige Grösse $\alpha$. Jedes geordnetes Zahlenpaar $(m,n)$ entspricht dann eindeutig eine Grösse  $m \cdot \frac{\textstyle \alpha}{\textstyle n}$.\footnote{\ The text continues on page 15.}
+
+\npar
+Es entspricht aber nicht umgekehrt jede Grösse ein Zahlenpaar. Diese ist ja die bekannte Tatsache der Existenz der inkommensurablen Grössen. (Diagonal des Quadrats.) Wir müssen also eine andere Art der zahlenmässigen Darstellung der Grössen suchen, welche gleichmässig für jede mit $\alpha$ kommensurablen und inkommensurablen Grössen gilt. Dieser Gedanke wird mit Hilfe des Axioms 6$^{**}$), in dem wir die schnittartige Einteilung der mit $\alpha$ kommensurablen Grössen betrachten. Wir brauchen dabei  immer nur für jede Teilung die Klasse der kleineren Grössen in Betracht zu ziehen,  und zumZwecke der Eindeutigkeit können wir uns auf solche Einteilungen beschränken, bei denen diese erste Klasse kein letztes Element besitzt. Jeder solchen Klasse entspricht eine Menge von Zahlenpaaren, nämlich diejenige Paare $(m,n)$ für welche $m \cdot \frac{\textstyle \alpha}{\textstyle n}$ zu der betreffenden Klasse gehört. Diese Menge von Paaren hat dann folgende Eigenschaften:\footnote{\ The text continues on page 12.}
+
+\npar
+Sie enthält 1. mindestens ein Paar, 2. nicht alle Paare, 3. keinen grössten Paar, 4. mit jedes Paar auch jedes kleinere. Eine solche Menge nennen wir ``{\it Normalmenge}''.
+
+\npar
+Es gilt dann folgendes: Ist $\beta$ irgend eine Grösse, so bilden die Paare  $(p,m)$, für welche $p \cdot \frac{\textstyle \alpha}{\textstyle m} < \beta$ ist, eine Normalmenge. \edl Added: und zu zwei verschiedene Grössen gehören verschiedene Normalmeng\-en.\edr
+
+\npar
+Umgekehrt gibt es zu jede Normalmenge eine Grösse $\beta$, welche die kleinste unter allen den Grössen ist, welche für jedes Paar $(p,m)$ die Normalmenge die Bedingung
+
+\Vsk
+$p \cdot \frac{\textstyle \alpha}{\textstyle m} < \beta$
+
+\Npar genügt (Beweis mit Hilfe von 6$^{**}$.)
+
+\npar
+Auf diese Weise  entspricht bei Zugrundelegung der {\it Einheits-Grösse} von jede Grösse umkehrbar eindeutig eine Normalmenge von Zahlenpaaren, diese geheisst ihre Masszahl. \edl Added at the bottom: Ferner: Jede 2 Grössenpaare $\alpha, \beta$ entspricht eine Normalmenge, welche das ``Verhältnis'' der Grösse $\beta$ zu $\alpha$ ausdrückt.\edr
+
+\npar
+Nun Definition von Summe und Produkt, zunächst inhaltlich: $M$ und $N$ seien zwei Masszahlen $\beta$ und $\gamma$ die entsprechenden Grössen, dann wird mit der $M + N$ die Masszahl von $\beta + \gamma$ verstanden. Ferner verstehen wir unter $M \cdot N$ die Masszahl Zahl diejenige Grösse $\eta$ (für die Einheit $\alpha$), welche bei  Zugrundelegung der Einheit $\beta$ die Masszahl $N$ hat.
+
+\Npar
+13.
+\npar
+Dass diese Definitionen von den Einheiten ganz unabhängig sind, erkennt man folgendermassen:
+
+\npar
+$M +  N$ ist die Menge aller Paare $(p\cdot n + q \cdot m, m\cdot n)$, wo $(p,m)$ zu $M$ und $(q,n)$ zu $N$ gehören. \edl Added in the right margin: $M$ ist kleiner als $N$ wenn $M$ eine echte Teilmenge von $N$ ist.\edr
+
+\npar
+Ebenso ist $M\cdot N$ die Menge der Paare $(p\cdot q, m\cdot n)$.
+
+\npar
+Die ``eins'' (als reelle Zahl) ist die Menge der Paare $(p,m)$, für welche $p < m$.
+
+\npar
+Die ``zwei''  die Menge der Paare $(p,m)$, für welche $p < 2\cdot m$ ist usw. \edl Added in the right margin: Ebenso Definition von $(\frac{\textstyle m}{\textstyle n})$. $(\frac{\textstyle m}{\textstyle n})$ ist kleiner als $M$ dann und nur dann, wenn $(m,n)$ zu $M$ gehört.\edr
+
+\npar
+Die $\sqrt{2}$ ist die Menge der Paare $p,m$, für welche $p^2 < m^2$ ist.
+
+\Npar
+{\it Das System der positiven reellen Zahlen,} zu dem wir so gelangen, hat folgende Eigenschaften:
+
+\npar 
+1.) Es gibt eine Addition und eine Multiplikation, für welche das assoziative und distributive Gesetz erfüllt sind.
+
+\npar
+2.) $M + N $ und $M$ sind verschieden.
+
+\npar
+3.) Sind $M$ und $N$ verschieden, so hat entweder die Gleichung 
+
+\vsk
+$M + X = N$ oder $N + X = M$
+
+\vsk
+\hind
+
+eine Lösung. (das bewies nicht zugleich sein? \edl could be defective einfach\edr, folgt aus dem vorigen).  \ ----- \ (hierdurch wieder ``$<, >$'' definiert)
+
+\npar
+4.) Es gibt für die Multiplikation eine Einheit $E$ derart, dass
+
+\vsk
+$M \cdot E = M$ ( für jedes $M$) ist.
+
+\npar
+5.) Die Gleichung $M\cdot X = E$ hat für jedes $M$ eine Lösung.
+
+\vsk
+\hind
+Definition $E = (1)$, wenn $M = (n)$, so ist $M + E = (n')$
+
+\vsk
+Wenn $(n)\cdot M = (n)$, so ist $M = \frac{\textstyle 1}{\textstyle n}$
+
+\vsk
+$\frac{\textstyle 1}{\textstyle n}\cdot (k) = \frac{\textstyle k}{\textstyle n}$. Es gilt dann $\frac{\textstyle k'}{\textstyle n}\cdot (k) = \frac{\textstyle k}{\textstyle n} + \frac{\textstyle 1}{\textstyle n},\hskip 6pt (n)\cdot \frac{\textstyle k}{\textstyle n} = (k)$ 
+
+\Npar
+14.
+\vsk
+6.) Für jede Zahl $M$ gibt es ein $k$, so dass $M + X = (k)$ lösbar ist.
+
+\npar
+\edl About ten cancelled lines.\edr
+
+\vsk
+7.) Haben wir eine Normalmenge von Zahlenpaaren $(m,n)$, so gibt es eine reelle Zahl $M$ derart, dass die Paare der Menge in ihrer Gesamtheit übereinstimmen mit die Zahlenpaaren, für welche $\frac{\textstyle m}{\textstyle n}$ kleiner ist als $M$. \edl Several added remarks begin.\edr\ (Diese reelle Zahl ist nämlich die Normalmenge selbst). $M$ ist gleich der kleinsten Zahl, welche grösser ist als alle diese $\frac{\textstyle m}{\textstyle n}$.
+
+\npar
+Loslösung von der Definition und Statu??heit von 1.) -- 7.) als selbstständiges Axiomensystem ?? möglich ! Umgekehrt werden durch die folgenden Betrachtungen dieses Axiomsystem auf eine tiefere? Schicht? von Axiomen, nämlich einen? der Geller?? \edl a name?\edr\ zurückgeführt :
+
+\npar
+(Bei dieser Axiomatik ist wesentlich, dass wir die ganzen Zahlen erst von 1 an nehmem !). 
+
+\npar
+{\it Vorteil Unabhängigkeit von der Art der Einführung der reellen Zahlen !}
+
+\npar
+Diese Einführung der reellen Zahlen entspricht der Dedekindschen Darstellung, wo die reellen Zahlen als Schnitte charakterisiert werden.
+
+\npar
+Von hier aus kann man auch leicht zu den anderen Darstellungen übergehen. Die Darstellung durch aufsteigende Folgen von Brüch\-en  (nach Weierstrass und Cantor) (``Fundamentalreihe'') erhalten wir so; Wir sagen die Folge
+
+\vsk
+$(m_1, n_1)\ , (m_2,n_2), \dots$ 
+
+\npar
+ist eine zu der positiven reellen Zahl $M$ gehörige Fundamentalreihe.
+
+\Npar
+16.
+\npar
+Dann erstens $(m_k,n_k) < (m_{k'}, n_{k'})$
+
+\npar
+Dann zweitens alle Paare $(m_k,n_k)$ in $M$ (als Mengen) vorkommen und dann drittens jedes in $M$ vorkommende Paar $(m,n)$ von einem $(m_k,n_k)$ übertroffen wird.
+
+\npar
+Die Darstellung durch einen Dezimalbruch erhält man unter Hinzunahme der  0 zu den ganzen Zahlen so:
+
+\npar
+ Man nimmt zu einer reellen Zahl $M$ zunächst die grösste positive ganze Zahl $a_0$, für welche $(a_o) < M$ oder falls es solche nicht gibt 0. Dann gibt es ein und nur ein $M_1$, so dass 
+ 
+ \vsk
+ $(a_0) + M_1 = M$. (Im Fall $a_0 = 0 \ . \ M_1 = M$)
+
+\Npar
+20.
+\npar
+\begin{center}
+\S 2.
+\end{center}
+Die Realisierung der Axiomatik durch die intuitive Begründung, \edl cancelled: der finite Standpunkt und die Einwendungen des Finitis\-mus\edr\ logische Begründung der Arithmetik! --. Begründung durch die allgemeine Mengenlehre.
+
+\npar
+Man kann nun mit dieser axiomatischen Begründung in gewisser Beziehung unzufrieden sein. Nämlich die Axiomatik betrifft zwar eine ausreichende Grundlage für die Entwicklung der Theorie, aber sie geht aus von der Annahme eines Systems von Dingen, innerhalb dessen gewisse Verknüpfungen mit bestimmte Eigenschaften bestehen. Ob aber so ein System möglich ist, das bleibt zunächst dahin gestellt. \edl cancelled lines\edr\ Diese Problematik erscheint als ein selbst geschafftes? Leiden. Gerade die nähere Betrachtung unserer Axiome für die gewöhnlichen Zahlen und nachher für die reellen Zahlen dringt uns zu einer direkten und konkreten Behandlung des Gegenstandes.
+
+\npar
+Wir brauchen uns doch nicht in einer so platonischen Distanz zu herleiten und so geheimnisvoll von irgend einem System von Dingen zu reden; ist es nicht viel natürlicher uns die Dinge wirklich zu bilden und  vor zu führen? Wir sollen diesen Gedanken des genaueren an die Zahlentheorie und der Analysis verfolgen.
+
+\npar
+Was zunächst die Zahlentheorie betrifft, so können wir hier ausgehen von irgend einem in vorstellbarer Weise festgelegten Ding 1 und einer Operation des Weitergehens welche wir am! besten als einen Prozess eines {\it Anfügens desselben Ausgangsstanges} wählen. 
+
+\Npar
+21.
+\npar
+Nehmen wir zB für die eins einfach das übliche Symbol 1 und für das Weitergehen das Dahintersetzen von noch einer 1, so bekommen wir als Objekte unserer Theorie die Figuren
+
+\vsk
+1, 11, 111, \dots
+
+\npar
+\edl added: Bemerkung einfügen, dass wir mit den gewöhnlichen Ziffern! nicht auskommen, wenn wir nicht je? neue Verfahren derBezeichnung einführen.\edr{
+
+\npar
+und es scheint, dass wir an die Reihe der so herleiteten Figuren die Axiome der Zahlentheorie uns direkt klar machen können. \edl addition S. 29\edr
+
+\npar
+Passen wir aber hier genau auf, so bemerken wir einen grundsätzlichen Mangel. Nämlich wir gelangen auf der angegebenen Weise gar nicht zu der fertigen Zahlenreihe. Wir können zwar in der Bildung von Figuren
+
+\vsk
+1 1 1 \dots \hskip 30pt (wir wollen sie {\it Zahlzeichen} nennen)
+
+\npar
+beliebig weit gehen. Aber das was uns dann von der Zahlenreihe fehlt ist immer noch unvergleichlich mehr als was wir haben.
+
+TBC
+
+\Npar
+28.
+\npar
+In dieser Vorschrift kommt nun die Bedingung vor, dass es {\it ein Gesetz von bestimmter Art gibt.}
+
+\Npar
+73.
+\npar
+Die Möglichkeit, das Schliessen auf einige aufzählbare Regeln zu bringen, ist auf den ersten Blick sehr überraschend. Wir haben uns schon daran gewöhnt. Zunächst ist das aber wohl ebenso verwunderlich, wie es ist, dass sich die mannigfachen und komplizierten Harmonien in einer Symphonie in Noten aufschreiben lassen.
+
+\npar
+Wir haben hier zu unterscheiden : 
+
+\vsk
+a) die Formen des elementaren Schliessens
+
+\vsk
+b) die Formen des transfiniten Schliessens.
+
+
+\npar
+Das formalisierte elementare Schliessen ist der {\it Aussagenkalkül,} welcher sowohl auf {\it Aussagen} wie auch auf {\it Prädikate} bezogen werden kann.
+
+\npar
+Es handelt sich dabei um folgendes: Wir haben einen elementaren Schluss, zum Beispiel 
+
+\vsk
+$\mathcal A \seq \mathcal B$
+
+\hskip 14pt
+$\mathcal B \seq \mathcal C$
+
+\hskip 13pt
+$\overline{\mathcal A \seq \mathcal C}$
+
+\npar
+So können wir das Prinzip dieses Schliessens als Satz formulieren
+
+\vsk
+
+
+-TBC
+\npar
+\hfill 77.
+
+\npar
+
+TBC
+
+\npar
+Aufgaben: Einerseits zu beweisen, andrerseits durch Normalform zu verifizieren:
+
+\vsk
+$A\seq \overline{\overline{A}}$
+
+\vsk
+$(A \seq B) \seq(\overline{A} \seq \overline{B})$
+
+\npar
+Hat man \ $\frU \seq \frV$
+
+\hskip 49pt $ \frU \seq \frW$ \ so auch $ \frU \seq \frV\,\&\,\frW$
+
+\npar
+Wenn $\frA$ durch $\frB$ ersetzbar ist, so sind $ \frA \seq \frB$ und $ \frB \seq \frA$ logische Formeln und umgekehrt.
+
+\hrulefill
+
+\npar
+Bisher haben wir nur das {\it elementare} Schliessen formalisiert. Nun kommt es auf die Schlussweisen an, bei denen der Unterschied des finiten und transfiniten zur Geltung kommt, sooft man mit unendliche Gesamtheiten zu tun hat.
+
+\npar
+Drei Stadien. 1)) Alle, es gibt. 2)) Dasjenige welches, 3)) Auswahl.
+
+\npar
+{\it Vorstufe}. Regel der Einsetzung für freie Variablen.
+
+\npar
+1)) $(a)A\,a \seq A\,b$
+
+\npar
+``Wirkungsbereich'' eines Operators. {\it Umbenennung der Variablen} innerhalb des Wirkungsbereichs des zugehörigen Operators
+
+\npar
+Umkehrung: Hat man eine Formel
+
+\vsk
+$\frA \seq \frB(a)$, 
+
+\npar
+wo $\frA$ die Variable $a$ nicht als freie Variable enthält, so darf auch
+
+\vsk
+$\frA \seq (a)\frB(a)$ 
+
+\npar
+geschrieben werden.
+
+\npar
+Dual dazu: 
+
+\vsk
+$A\,b \seq (Ea)A\,a$
+
+\npar
+Hat man $\frB(a) \seq \frA$, wo $\frA$ die Variable $a$ nicht als freie Variable
+
+\Npar
+78.
+
+\npar
+enthält, so darf 
+
+\vsk
+$(Ea)\frB(a) \seq \frA$
+
+\npar
+geschrieben werden.
+
+\npar
+{\it Eindeutige Bestimmung von $(a)$ und $(Ea)$ durch diese Forderung!}
+
+\npar
+{\it Bemerkung:} So wie früher dürfen in den Formeln noch {\it freie Variablen als Parameter} auftreten. Ferner dürfen in $\frA$ und $\frB$ auch Operationen mit ihren Wirkungsbereich vorkommen.
+
+
+\npar
+Beispiel der Anwendung: Man habe die Formeln
+
+\vsk
+\hskip 27pt $\frA(a)$
+
+
+\hskip 12pt $\underline{\frA\,a \hskip 2pt  \seq \hskip 10pt (\overline{A} \lor A) \seq \frA(a))}$
+
+\hskip 40pt  $\overline{A} \lor A \seq \frA\,a$
+
+\npar
+Man darf schreiben $\overline{A} \lor A \seq (a)\frA\,a$
+
+\npar
+Davor setzt man $\overline{A} \lor A$, so erhält man, nach dem Schlu\ss schema
+
+\vsk
+ $(a)\frA\,a$
+
+\npar
+Bemerkung: Für die Aussagenvariablen dürfen irgendwelche Formeln eingesetzt werden (mit oder ohne Parameter). 
+
+\npar
+Man habe 
+
+
+TBC
+
+\Npar
+79.
+\npar
+
+\Npar
+80.
+\npar
+
+TBC
+
+\npar
+{\it Bemerkung:} Die Formel und Regel für $(Ea)$ werden beweisbar, wenn wir $(Ea)\frA\,a$ nur als Sprechweise für $\overline{(a)}\,\overline{\frA}\,a$ auffassen. (Im Sinn der Ersetzbarkeit.)
+
+\Npar
+81.
+\npar
+2)) Einführung der Individuen, Formalisierung der Identität. Bisher nur Integration.
+
+\npar
+Die Identität wird formal durch zweierlei charakterisiert
+
+TBC
+
+\npar
+Dann führen wir das Symbol ein \hskip 8pt $\varepsilon_aA\,a$ \edl added below: Motif der Schreibweise\edr\ (``dasjenige Ding, welches die Eigenschaft $A$ besitzt.'') Für dieses gilt
+
+\vsk
+$\underline{A(\varepsilon_aA\,a)}$. \hskip 30pt Motif der Schreibweise.
+
+
+TBC
+
+\Npar
+84.
+\npar
+TBC
+
+\begin{center}
+{\it Formalisierung der mathematischen Axiome.}
+\end{center}
+Zunächst Zahlentheorie. Wir nehmen hier statt der Beziehung des Folgens die Operation $n'$. Dann wird das erste Axiom überflüssig (Existenz und Eindeutigkeit), das heisst, es braucht nicht als Formel aufgestellt zu werden.
+
+\vsk
+$a = b \seq a' = b'$
+
+\npar
+folgt aus dem Geleichheitsaxiome.
+
+\npar
+Bemerkung: Würden wir nur die Reflexivität, Symmetrie, Transitvität der Beziehung fordern, so würden wir diese Formel nicht ableiten können.
+
+\npar
+(Man beweist zunächst \ $(a = b \seq (c = a' \seq c = b'))$ und ersetzt dann $a'$ für $c$ ein.)
+
+\Npar
+85.
+\npar
+Nun führen wir weiter die 0 als individuales Zeichen ein. Das Axiom 2) erhält dann die Form
+
+\vsk
+$a' \neq 0$
+
+\npar
+[Zeichen der {\it Ungleichheit nur als Schreibweise}, zB hier für $\overline{a' = 0}$.] (Schon auf S.\ 83.)
+
+TBC
+
+\Npar
+90.
+\npar
+
+TBC
+
+\npar
+Unterscheidung ``richtig'' \ ``falsch'' \hskip 10pt numerische Primformel. Definition beim auftreten der logischen Zeichen entsprechend wie früher gemäss der Bedeutung der logischen Zeichen. {\bf Entscheidbarkeit.} Die Formel $0 \neq 0$ ist ``falsch''. Wir wollen zeigen: Eine numerische Endformel eines Beweises muss ``richtig'' sein.
+
+\npar
+{\it Erster Schritt.} Auflösung in Faden.  Wir gehen von der Endformel aus rückwärts. Jede Formel geht entweder 1)) aus einer früheren Formel durch Wiederholung oder Einsetzung, oder 2)) aus \edl cancelled: zwei\edr\ frühere Formeln durch  einen Schluss hervor, oder 3)) sie ist ein Axiom oder aus einem solchen durch Einsetzung erhalten.
+
+\npar
+Der Übergang muss schliesslich mit lauter \edl diagram for one and two premisses\edr
+
+Formeln der betreffenden Art enden. Man erhält so einen Stammbaum. (Evt sind dabei gewisse Formeln
+
+\Npar
+91
+\npar
+des Beweises gar nicht benutzt.)
+
+\npar
+Diese Auflösung in Faden ermöglicht uns die Wegschaffung aller Variablen. ({\it Zweiter Schritt}).
+
+\npar
+Nämlich im ersten Fall identifiziert man die oberen Formeln mit der unter? $\vert \ \uparrow$
+
+\npar
+Im zweiten Fall \edl diagram\edr\ 
+
+\npar
+TBC
+
+\npar
+{\it Dritter Schritt:} Wegschaffung von $\delta$.
+
+\npar
+In der Leerstelle von $\delta$ steht ein Funktional?, das keine Variablen enthält. {\it Innerstes} $\delta$ in einem solchen kann? nur ein Zahlzeichen stehen. 
+
+TBC
+
+\Npar
+100.
+\npar
+Hiermit ist der Fall erledigt, dass das $\frA$, zu dem $\varepsilon\frA$ gehört, keine freien Variablen enthält.
+
+TBC
+
+\Npar
+101.
+\npar
+Durch das angegebene Verfahren wird der Beweis in einen solchen umgewandelt, bei welche das letzte $\varepsilon$ nicht mehr benutzt wird. So können der Reihenfolge nach alle $\varepsilon$ beseitigt werden. Damit bekommen wir zugleich einen Wf.-Beweis für das ?? $\varepsilon_a\frA\,a$.
+
+\npar
+
+
+\Npar
+104.
+\npar
+Wir bekommen den Kalkül mit $(a), (Ea)$, wenn wir die Axiome einführen
+
+\vsk
+$A\varepsilon_a(A\,a) \overset{\textstyle \seq}{\leftarrow}(Ea)A\,a$
+
+\vsk
+$A\varepsilon_a(\overline{A}\,a) \overset{\textstyle \seq}{\leftarrow}(a)A\,a$ \hskip 20pt {\it auch ``dasjenige, welches''!}
+
+\hrulefill
+
+\npar
+Wf. Beweis. Einfachster Fall es möge nur ein einzelnes $\varepsilon_a$ auftreten, nämlich in Verbindung mit der Formel $\frA a$.
+
+TBC
+
+\npar
+Jetzt sind sicher die Formeln der ersten und zweiten Art alle richtig. Aber auch die dritten; Denn wenn ?? nach der Induktion ein Zahlzeichen  $\frz_1$ liefert, für das $\frA\frz_1$ in eine richtige Formel übergeht, so ist $\frz_1$ sicher keines der Zahlzeichen die vor $\frz_0$ kommen, $\frz_1$ hat also die Form $\frz_0''''$ (evt auch $\frz_0$) Also wird $\delta(\frz_0\, \frz_1)$ eine richtige Formel.
+
+\Npar
+105.
+\npar
+Wesentlich bei dieser Argumentation ist dass das Ergebnis der Induktion von $\frA\frz$ für ein Zahlzeichen $\frz$ nicht von der Ersetzung für $\varepsilon_a\frA a$ abhängt, weil diese $\varepsilon$ in dem Ausdruck $\frA$ nicht vorkommt.
+
+TBC
+
+\npar
+Hier hat $\varepsilon_b\frB(a,b)$ nicht den Charakter einer Zahl, sondern einer Funktion. Es ergibt sich da allerlei Schwierigkeiten. (Beweis von Ackermann.)
+
+\hrulefill
+
+\npar
+Nun Analysis.
+
+\vfill 
+\pagebreak
+
+\section*{Mathematische Logik 1929/30}
+\hfill (1.
+
+Die Disziplin, von der die Vorlesungen behandeln, wird als mathematische Logik oder auch als symbolische Logik oder Logik-Kalkül bezeichnet. Hilbert hat dafür die Bezeichnung {\it theoretische Logik} gebraucht, durch welche eine Analogie zur theoretischen Physik zum Ausdruck gemacht wird. In der Tat hat diese Disziplin zu dem Sachbereich der logischen Verknüpfungen und logischen Zusammenhänge eine analoge Beziehung wie die theoretische Physik zu dem Sachbereich der physikalischen Erscheinungen und Zusammenhänge.
+
+Diese Art, die Sache anzusehen, ist aber nicht die primäre. Die ursprüngliche Idee besteht vielmehr darin, eine Formelsprache für die logischen Verknüpfungen zu schaffen entsprechend der formalen Sprache, wie sie die Algebra und Analysis für die arithmetischen Beziehungen haben, und an Hand dieser Formelsprache das logische Schliessen in eine Anwendung von Rechenregeln hinzusehen.
+
+Die logische Zeichen-Sprache zusammen mit derjenigen der Mathematik \edl cancelled: und Physik\edr\ sollte eine Art Gesamtsymbolik der allgemeinen gesetzlichen Beziehungen liefern.
+
+2.)
+
+Dieser Gedanke wurde, wie es heisst, schon von Descartes gefasst, und Leibniz hatte bereits die ersten Ansätze zur Durchführung gegeben.
+
+Zu Ende des vorigen Jahrhunderts ist dieses Ziel erreicht worden. Dieser Erfolg ist von den Wissenschaften und insbesondere von der mathematischen Welt freilich nicht allzu freundlich gegrüsst worden.
+
+Diese hatte mehrere Gründe: 
+
+1) Einerseits haben sich wohl manche die \edl cancelled: falsche Vorstel\-lung\edr\ Erwartung gemacht, dass man mit Hilfe eines logischen Kalküls müsse? das logische Schliessen sehr abkürzen und beschleunigen können. \edl Cancelled: Nun kann daraus aber schon der Vergleich mit der Geometrie oder der Physik lernen, dass so etwas nicht zu verlangen ist.\edr\ Eine solche Abkürzung kann aber in Wirklichkeit nur da erwartet werden, wo rein logische Kombinationen von solcher Verwicklung auftreten,  dass wir sie schlecht übersehen. Im allgemeinen, brauchen wir durch das gewohnte Denken meist die logischen Beziehungen sehr rasch überblicken.
+
+\hfill (3.
+
+Ausserdem kann auch ein Kalkül nur dann nützen, wenn man ihn wirklich gut beherrscht.
+
+In unsere Mathematik-Generation ist eine wirkliche Gewohnheit des logischen Kalküls nicht verbreitet.
+
+Unter der jüngeren Mathematikern ist das schon wesentlich anders. Ich will zu meinem Teil mich bemühen, ihnen die mathematische Logik in solcher Weise vertraut zu machen, dass sie dazu nicht eine platonische Distanz haben sondern damit wirklich umgehen können.
+
+2.) Ein zweiter Grund bestand darin, dass die Anfänge der mathematischen Logik tatsächlich etwa schülerisch? waren. Man erfreute sich an gewisse Analogien zur Algebra, die sich ausstellten, indem man ``oder'' ``und'' in parallele setzte mit ``$\cdot$'' und ``+''. Die Leistungen des so entwickelten Kalküls waren aber sehr dürftig.
+
+Allerdings behält dieser Kalkül seine Wichtigkeit als Grundlage für die weitere Entwicklung, aber erst im Zusammenhang mit diesen bekommt er seine eigentliche Bedeutung. -- Diese weiteren Entwicklungen machen den Kalkül erst fähig die mathematischen Schlüsse darzustellen. Übergang von dem ``Aussagenkalkül'' zum ``Prädikatenkalkül'' 
+
+\edl addition on page 5\edr\ 
+
+Hier knüpfen sich grundsätzlich systematische Probleme an. Die aristotelische Logik hat die Systematisierung der Schlüsse nur für einen gewissen engen Bereich durchgeführt. Prädikate mit {\it einem Subjekt}. Urteile sind zweier Form. Die Verfolgung dieser Probleme bringt die theoretische Logik in engsten Zusammenhang mit den Grundlagen der Mathematik und  mit der Mengenlehre.
+
+Nun 3) S. 4 
+
+3) Weitere Gründe: Abweichung von der üblichen Bedeutung der logischen Termini, zu denen man durch einen mathematischen Formalismus gedrängt wird. (Permanenzprinzip.) Ich will die philosophischen Gesichtspunkte hier nicht uns erörtern  müssen?. Hinweis auf Übersetzungen von Hertz. 
+
+\edl Continuation half-way of next page indicated\edr
+
+Die theoretische Logik gibt sehr starke philosophische Anregungen. Insbesondere erscheint das Verhältnis der Logik und Mathematik in einer neuen Licht. Die Deutung der theoretischen Logik liegt zu einem erheblichen Teil darin, dass sie uns einerseits über die log andrerseits in das Wesen der mathematischen Methode neue Einblicke erschafft.
+
+Literatur: Buch von Couturat
+
+Behmann \quad Carnap
+
+Hilbert-Ackermann
+
+-------------------
+
+\edl Top of page 4 has a list of references:\edr
+
+George Boole (The mathem. analysis of Logic 1847)
+
+W. Stanley-Jevons
+
+------------
+
+Schröder Algebra der Logik 1890 , 91, 95 . (Bände)
+
+Frege \ Grundgesetze der Arithmetik 1893, 1903 (Bände)
+
+(Grundlagen der Arithmetik schon 1884)
+
+Peano (Formulaire 1896) \quad \fbox{Fr. Brentano erwähnen}
+
+--------------
+
+Wh. und Russ. Pr. Math.
+
+Lewis \ A survey of symb. logic.
+
+Padoa
+
+---------------
+
+Löwenheim \ Über Möglichkeiten im Relativkalkül
+
+------------------
+
+Grosser Vorteil, dass man ganz ohne Vorkenntnisse auskommt.
+
+Eine Fähigkeit zum mathematischen Denken muss allerdings vorausgesetzt werden.
+
+\hrulefill
+
+I. Aussagenkalkül
+
+\S\,1 Theorie der Wahrheitsfunktionen.
+
+Einführung von $\&, \lor, \seq, \stackrel{\textstyle -}{\ }$ als Wahrheitsfunktionen.
+
+$\seq$ soll eine solche Wahrheitsfunktion sein, dass $A$ und $A \seq B$ nur dann wahr, wenn auch $B$ wahr; das hat \edl sc. heisst\edr\ ``wahr $\seq$ falsch'' hat den Wert falsch, und sonst
+
+6.)
+
+hat $A\seq B$ den Wert ``wahr''.
+
+(Jedes Pferd hat fünf Füsse) $\seq$ (zwei Pferde haben zusammen 11 Füsse)
+
+(Jedes Pferd hat fünf Füsse) $\seq$ (zwei Pferde haben zusammen 8 Füsse)
+
+Diese beiden Implikationen haben den Wert ``wahr''.
+
+Rechengesetze für $\&, \lor$. 
+
+$A\,\&\, B$ dieselbe Wahrheitsfunktion wie $B\,\&\, A$. 
+
+$A\,\&\,(B\,\&\, C)$ dieselbe Wahrheitsfunktion wie $(A\,\&\,B)\,\&\, C$. 
+
+$(A\,\&\,B)\lor C)$ stellt dieselbe Wahrheitsfunktion dar wie $(A\lor C) \,\&\,(B\lor C)$.
+
+Nämlich: Wenn $C$ den Wert wahr \edl hat\edr\, so haben beide Ausdrücke den Wert wahr.
+
+Andernfalls haben beide Ausdrücke denselben Wert wie $A\,\&\, B$.
+
+$(A \lor B)\,\&\,C$ dieselbe Wahrheitsfunktion wie $(\,\&\,B) \lor (A \,\&\,C)$
+
+Entsprechend für $\lor$ 
+
+$A\,\&$ wahr hat denselben Wert wie $A$ \hskip 20pt $A\,\&$ falsch hat stets den Wert falsch
+
+ $A\lor $ falsch hat denselben Wert wie $A$ \hskip 20pt $A\lor$ wahr hat stets den Wert ``wahr''
+ 
+ \edl cancelled: andere dualistische Methode\edr
+ 
+ Zwei Darstellungen für Gesetze! \hskip 18pt Doppelte Art der Analogie zu +, $\cdot$ .
+
+\hfill (7.
+
+$A \,\&\, A$ dieselbe Wahrheitsfunktion als $A$
+
+Ebenso auch $A \lor A$
+
+$(A\,\&\,B\,\&\,C) \lor (B\,\&\,C\,\&\,D)$
+
+$\underline{(A \lor B)} \,\&\, B\,\&\, \underline{(C \lor B)} \,\&\, \underline{(C \lor A)} \,\&\, C\,\&\, (D \lor A)\,\&\, \underline{(D \lor B)} \,\&\, \underline{(D \lor C)}$
+
+$(A \lor B)\,\&\,B$ hat denselben Wahrheitswert wie $B$
+
+$(A \,\&\, B)\lor B$ hat denselben Wahrheitswert wie $B$.
+
+Wir bekommen also $B\,\&\,C\,\&\,A ﬂor D)$
+
+Die Verbindung mit den Gesetzen der Negation für Herstellung der konjunktiven und disjunktiven Normalform:
+
+\hfill $A \,\&\, \overline{A}$ immer falsch, $A \lor \overline{A}$ stets wahr
+
+1) Entfernung  von $\seq, \sim$.
+
+2) Verlegung der Negation auf die einzelnen Variablen
+
+3) Anwendung  der rechten Gesetze für $\&, \lor$.
+
+$A \sim B$
+
+$(A \seq B)\,\&\,(B \seq A)$
+
+$(\overline{A} \lor B)\,\&\,(\overline{B} \lor A)$ konjunktiver Normalform.
+
+$(\overline{A}\,\&\,\overline{B}) \lor (B\,\&\,\overline{B}) \lor (\overline{A}\,\&\, A) \lor (B\,\&\,A)$
+
+\hskip 50pt falsch \hskip 20pt falsch 
+
+$(A \,\&\,B) \lor (\overline{A}\,\&\,\overline{B})$ ``$A,B$ beide wahr oder beide falsch''
+
+8.)
+
+$\hskip 92pt A$
+
+$\hskip 82pt \overbrace{\hskip 30pt}$
+
+\vskip -5pt
+\hskip 65pt wahr \hskip 8pt falsch
+
+\vskip -25pt
+$$
+\put(-100, 0){\line(1,0 ){70}}
+$$
+
+\vskip -10pt\hskip 30pt wahr \hskip 18pt 1 \hskip 25pt 2
+
+\hskip 30pt falsch \hskip 15pt 3 \hskip 25pt 4
+
+
+  \vskip -30pt
+  \hskip 10pt
+  $B \left\{
+  \begin{array}{lr}
+\hskip 1pt
+\\
+\hskip 1pt
+ \end{array}
+  \right. 
+  $
+
+\vskip -42pt 
+$$
+\put(-100, 0){\line(0, 1){40}}\put(-66, 0){\line(0, 1){40}}\put(-30, 0){\line(0, 1){40}}
+$$
+
+\vskip -58pt
+$$
+\put(-100, 0){\line(1,0 ){70}}
+$$
+
+\vskip -18pt
+$$
+\put(-100, 0){\line(1,0 ){70}}
+$$
+
+\hsk
+$A\,\&\,B$ im ersten Feld wahr.
+
+\vsk
+$\overline{A}\,\&\,B$ im zweiten Feld wahr.
+
+\vsk
+$A\,\&\,\overline{B}$ im dritten Feld wahr.
+
+\vsk
+$\overline{A}\,\&\,\overline{B}$ im vierten Feld wahr.
+
+Jede Wahrheitsfunktion von $A, B$ kann durch eine Disjunktion aus den angegebenen vier Wahrheitsfunktionen gebildet werden. Nämlich diejenigen von diese Wahrheitsfunktionen werden in diese Disjunktion als Glieder aufgenommen, für deren zugehöriges Feld die  darstellende Wahrheitsfunktion den Wert ``wahr'' hat. 
+
+\vfill
+
+\pagebreak
+\edl added: Nur die immer falsche Wahrheitsfunktion tritt hier als  nullgliedrige Disjunktion auf. Andere Darstellung $A\,\&\,\overline{A}$.\edr
+
+
+\npar
+Ganz ebenso mit drei Variablen
+
+\vsk
+$A\,\&\,B\,\&\,C$ 
+
+\vsk
+$\overline{A}\,\&\,B\,\&\,C, \ A\,\&\,\overline{B}\,\&\,C, A\,\&\,B\,\&\,\overline{C}$
+
+\vsk
+$A\,\&\,\overline{B}\,\&\,\overline{C}, \ \overline{A}\,\&\,B\,\&\,\overline{C}, \ \overline{A}\,\&\,\overline{B}\,\&\,C, \ \overline{A}\,\&\,\overline{B}\,\&\,\overline{C}$
+
+\npar
+Erstes Feld. Jede Wahrheitsfunktion von $A,B,C$ kann als Disjunktion aus diesen speziellen? Wahrheitsfunktionen dargestellt werden. Disjunktiver Normalform.
+
+$\overline{A\,\&\,B\,\&\,C}$ ist dieselbe  Wahrheitsfunktion wie $\overline{A\,\&\,B} \lor \overline{C}$ 
+
+\hskip 65pt dieselbe  Wahrheitsfunktion wie $\overline{A} \lor \overline{B} \lor \overline{C}$
+
+Ebenso 
+
+$\overline{A\lor B\lor C}$ ist dieselbe  Wahrheitsfunktion wie $\overline{A\lor B} \,\&\, \overline{C}$ 
+
+\hskip 65pt dieselbe  Wahrheitsfunktion wie $\overline{A} \,\&\,  \overline{B} \,\&\,  \overline{C}$
+
+\npar
+Ableitung des einen disjunktiven Gesetzes aus dem anderen.
+
+Übergang von der disjunktiven zur konjunktiven Normalform.
+
+\npar
+\hfill (9.
+\npar
+Methode festzustellen, ob ein Ausdruck den Wert ``wahr'' hat.
+
+\npar
+Frage der Entbehrlichkeit von Symbolen.
+
+Mit $\&, \lor, ^-$ kommt man aus
+
+\vsk
+$A \lor B$ ist dieselbe Wahrheitsfunktion wie $\overline{\overline{A}\,\&\,\overline{B}}$
+
+\vsk
+$A \,\&\, B$ ist dieselbe Wahrheitsfunktion wie $\overline{\overline{A}\lor \overline{B}}$
+
+\vsk
+$A \lor B$ ist dieselbe Wahrheitsfunktion wie $\overline{A}\seq B$
+
+Daher genügt $\lor, ^-; \&,^-; \seq, ^-$ .
+
+
+Sheffersches Symbol.
+
+\vsk
+$\overline{A}\lor \overline{B} \hskip 20pt A\, \vert \,B \hskip 20pt \overline{A}$ dasselbe wie $A \vert A$
+
+\vsk
+$\overline{A}\,\&\, \overline{B} \hskip 20pt A\hskip -1pt \circ\! B \hskip 20pt A \,\&\, B$ dasselbe wie $A \vert B\, {\Big \vert} A \vert B$
+
+\hskip 104pt $A \lor B$ dasselbe wie $A \vert A {\Big \vert} \,B \vert B$
+
+\hskip 104pt $A \seq B$ dasselbe wie $A  {\Big \vert} \,B \vert B$
+
+\npar
+Entwicklung von $(A \lor \overline{A})\,\&\,(B \lor \overline{B})\,\&\,(C \lor \overline{C})$
+
+\npar
+Ausgezeichnete disjunktive Normalform. Entscheidung über die Übereinstimmung zweier durch verschiedene Ausdrücke dargestellte Wahrheitsfunktionen.
+
+``Identische Formel''. ``Identische Äquivalenz''
+
+10.)
+
+Aufgabe: Zu verifizieren, dass
+
+\vsk
+$(A \seq B)\,\&\, (B \seq C) \,\&\,(C \seq A)$
+
+\npar
+dieselbe Wahrheitsfunktion ist wie
+
+\vsk
+$(B \seq A)\,\&\, (C \seq B) \,\&\,(A \seq C)$
+
+\vsk $A \seq B$ ist dieselbe Wahrheitsfunktion wie $\overline{B} \seq \overline{A}$
+
+Anwendung $A\,\&\,B \seq A$ identisch war
+
+sowie auch $\overline{A} \seq \overline{A} \lor \overline{B}$.
+
+\npar
+Herstellung der ausgezeichneten konjunktiven (bzw disjunktiven) Normalform
+
+Beispiel $(\overline{A} \lor B)\,\&\,(\overline{B} \lor C)\,\&\,(\overline{C} \lor A)$
+
+ $\overline{A} \lor B$  ist dieselbe Wahrheitsfunktion wie $\overline{A}\lor B)\,\&\,(C \lor \overline{C})$
+
+\hskip 146pt sowohl wie $\overline{A}\lor B \lor C \ \&\ \overline{A} \lor B  \lor \overline{C}$
+
+\npar
+Bei einer ausgezeichneten disjunktiven bzw konjunktiven normal bilden die komplementaren Glieder die Negation des gegebenen Ausdrucks : ZB
+
+$\overline{A \seq B}$, Negation von $\overline{A} \lor B$
+
+sowie $A\underbrace{\lor B)\,\&\,(A \lor \overline{B})\,\&\,(\overline{A} \lor \overline{B}})$
+
+\hskip 35pt $A\,\&\,(\overline{A} \lor \overline{B})$
+
+\hskip 35pt $(A\,\&\,\overline{A}) \lor (A\,\&\,\overline{B}), \ A\,\&\,\overline{B}$
+
+\hfill (11.
+
+$\overline{A} \lor B$ hat als ausgezeichnete disjunktive Normalform
+
+$(\overline{A}\,\&\,B) \lor (\overline{A}\,\&\,\overline{B}) \lor (A\,\&\,B)$
+
+Der komplementare Ausdruck ist  $A\,\&\,\overline{B}$.
+
+---------
+
+Bedeutung für das Schliessen. $\frS, \frT, \dots $ symbolisch dargestellte Sätze.
+
+(eventuell sprachlich). Wahrheit, Falschheit \ objektiv bestimmt.
+
+Wenn $\frS, \frT$, so $\frA$.
+
+Dann $\frS\,\&\,\frT \seq \frA$ jedenfalls ``wahr'', wenn wir? die Wahrheitswerte eintragen.
+
+Wenn umgekehrt diese? der Fall ist, dann ist jedenfalls, sooft $\frS, \frT$ wahr sind, auch $\frA$ wahr; es braucht aber 
+
+keine eigentliche hypothetische Abhängigkeit zu bestehen.
+
+Es seien Abhängigkeiten 
+
+$\left.
+  \begin{array}{lr}
+\hskip 2pt \frA(\frS_1,\frS_2, \dots \frS_n)
+\\
+\frB( \hskip 7pt - \hskip 7pt - \hskip 7pt -\hskip 7pt )
+\\
+\hskip 5pt \cdot
+\\
+\hskip 2pt \frC( \hskip 7pt - \hskip 7pt - \hskip 7pt -\hskip 7pt )
+  \end{array}
+  \right\} {\rm gegeben}
+  $
+
+
+ZB wenn $\frS_1 \,\&\, \frS_2 \,\&\, \frS_3 \,\&\, \overline{\frS_4}$, so $ \frS_5 \lor \frS_6$
+
+Es ist die Frage, ob man aus diesen etwas über die Wahrheit oder Falschheit eines der Sätze oder über eine Abhängigkeit rein logisch entlegen kann, und zwar ohne weiteres
+
+12.)
+
+eingehen auf den Inhalt der Sätze.
+
+ZB Frage, ob die Wahrheit von $\frS_1$ folgt.
+
+TBC
+
+Auf diese Weise lässt sich jedes Schlussprinzip, das sich auf Sätze im Ganzen (ohne Trennung der Satzbestandteile) bezieht, durch  eine identische Formel darstellen. Dann? auch umgekehrt  für jede identische Formel ein Schlussprinzip darstellen.
+
+\hfill (13. 
+
+Beispiel:  
+
+Wenn es nur endlich viele Primzahlen gibt, so ist die Summe der Rezidualen ganzer Zahlen konvergent.
+
+\underline{Die Summe der Rezidualen ganzer Zahlen ist nicht konvergent.}
+
+Also gibt es unendlich viele Primzahlen.
+
+$\frS$: Es gibt nur endlich viele Primzahlen.
+
+$\frT$: Die Summe der Rezidualen ganzer Zahlen ist konvergent.
+
+\vsk
+$\frS \seq \frT, \overline{\frT}$. Es soll daraus geschlossen werden $\overline{\frS}$. 
+
+In der Tat ist $(A \seq B)\,\&\,\overline{B} \seq \overline{A}$ eine identische Formel:
+
+\vsk
+$\overline{A} \lor B)\,\&\,\overline{B} \seq \overline{A}$
+
+\vsk
+$\overline{A}\,\&\,\overline{B} \seq \overline{A}$
+
+Wenn das Dreieck $\triangle$ spitzwinklig ist, so schneiden sich die Höhen in einem Punkt.
+
+Wenn das Dreieck $\triangle$ stumpfwinklig ist, so schneiden sich die Höhen in einem Punkt.
+
+Wenn das Dreieck $\triangle$ rechtwinklig ist, so schneiden sich die Höhen in einem Punkt.
+
+Das Dreieck $\triangle$ ist entweder spitzwinkilig oder rechtwinklig.
+
+Also  schneiden sich die Höhen in einem Punkt.
+
+TBC
+\npar
+14.)
+
+TBC
+
+Andere Verifikation:
+
+
+
+Schlussprinzip: ``Kontraposition'', disjunktiver Schluss.
+
+\npar
+\hfill (15.
+
+\npar
+Nachtrag:
+
+TBC
+
+Entsprechendes Dual für disjunktive Normalform.
+
+\hrulefill
+
+Formale Ausführung des Schlusses. Hilfsregel: Ausgehen von einer identischen Formel. Einsetzung. Schlu\ss schema
+
+TBC
+\npar
+16.)
+
+Deduktive Gestaltung der Aussagenlogik. Problem der Ableitung aller identischen Formeln aus einigen.
+
+Trennung von Formeln und Regeln. Daher Unübersichtlichkeit.
+
+Ferner Negation nur als  {\it Gegenteil}
+
+System von Frege aus ``Begriffsschrift'' 1879: 
+
+$A \seq (B \seq A)$
+
+$(A \seq (B \seq C)) \seq ((A \seq B) \seq (A \seq C))$
+
+$(A \seq (B \seq C)) \seq ( B \seq (A \seq C))$
+
+$(A \seq B) \seq(\overline{B} \seq \overline{A})$
+
+$A \seq \overline{\overline{A}},  \overline{\overline{A}} \seq A$.
+
+Notwendigkeit der dritten Formel. 
+
+Ersetzbarkeit der drei lauter? durch die eine
+
+$(\overline{B} \seq \overline{A}) \seq(A \seq B)$
+
+
+\vskip -50pt 
+$\hskip 200pt \left.
+  \begin{array}{lr}
+\hskip 1pt
+\\
+\hskip 1pt
+\\
+\hskip 1pt
+  \end{array}
+  \right\} 
+  $
+
+
+\vskip -30pt
+\hskip 230pt Erst  später
+
+ \vskip -4pt
+\hskip 230pt  bringen
+
+
+\vskip 10pt Anderes System von Lukasiew. 
+
+$(A \seq B) \seq ((B \seq C) \seq (A \seq C))$
+
+$A \seq \overline{A} \seq B)$
+
+$(\overline{A} \seq A) \seq A$.
+
+Hinzunahme der Formeln für $\&, \lor$.
+
+System von Wh. u. R., ferner von Nicod
+
+TBC
+
+
+\hfill (17.
+
+Bemerkung: Wenn wir unsere Regeln:
+
+1. Ausgehend von identische Formeln oder Axiome
+
+2. Einsetzung
+
+3. Schlu\ss schema
+
+anwenden und keine Axiome zulassen, so bekommen wir nur identische Formeln. Frage welche Formeln genügen als Ausgangsformeln ?
+
+System von Frege (S. 16) System von Pr. Math.
+
+Bemerkung dazu: Die Formeln haben ihre deutliche Interpretation erst, wenn man die Implikation einführt. Auch die Schlussregel zeichnet die Implikation aus. (Definition der Implikation und Konjunktion.)
+
+Weitergehend in die Richtung des Zusammendrängens. Formel von Nicod
+
+Schema dazu: \hskip 30pt $A$ \hskip 50pt  Bedeutung: $A \seq B\,\&\,C$
+
+\vskip -4pt
+\hskip 84pt $\underline{A \ \vert \ B \ \vert \ C}$
+
+\vskip -4pt
+\hskip 100pt $C$
+
+Hier werden $A$ und $B$ auf einmal eliminiert.
+
+Implikation als Grundzeichen, unser Schema.
+
+Man habe  eg zwei Ausdrücke $\frA, \frB$.  Darunter kommt $\frU$ nicht vor
+
+Man bildet $[\frA \seq (\frB \seq \frU)] \seq \frU$. Aus dieser Formel $\frF$
+
+18.)
+
+und der Formel $A \seq (B \seq A)$ kann sowohl $\frA$ wie $\frB$ abgeleitet werden.
+
+Nämlich man setzt für $\frU$ ein $\frA$, so bekommt man
+
+\vsk
+$[\frA \seq (\frB \seq \frA)] \seq \frA$
+
+
+Andrerseits erhält man durch Einsetzung und $A \seq (B \seq A)$ $\frA \seq (\frB \seq \frA)$
+
+und das Schlu\ss schema liefert nun $\frA$.
+
+
+TBC
+
+20.)
+
+TBC
+
+Ausdehnung auf endlich viele Formeln.
+
+Überlegung, dass endlich viele Formeln ausreichen.
+
+\vsk
+$(A \sim B) \seq (A \seq B)$
+
+\vsk
+$(A \sim B) \seq (B \seq A)$
+
+Nun statt der Ersetzbarkeit {\it Äquivalenzen}. \edl seems like äqfalnzen\edr
+
+Rechengesetze für $\&, \lor$
+
+Rechengesetze für die Negation.
+
+TBC
+
+\hfill (21.
+
+Jedes System der Formeln mit $\seq, ^-$ genügt als Ausgangsformeln.
+\npar
+$S \ {\rm I.} \left\{
+  \begin{array}{lr}
+((A \seq B) \seq C) \seq (\overline{A} \seq C)
+\\
+((A \seq B) \seq C) \seq (B \seq C)
+\\
+(\overline{A} \seq C) \seq [(B \seq C) \seq ((A \seq B) \seq C)]
+  \end{array}
+  \right.
+  $
+
+\npar
+Ferner auch 
+
+\npar
+$S \ {\rm II.} \left\{
+  \begin{array}{lr}
+(A \seq B) \seq ((B\seq C) \seq (A \seq C))
+\\
+A \seq (\overline{A} \seq B)
+\\
+(\overline{A} \seq A) \seq A
+  \end{array}
+  \right.
+  $
+
+\npar
+Bemerkung: Es ist noch nicht ohne weiteres selbstverständlich, dass alle identischen Formeln  in $\seq, ^-$ sich  durch endlich viele {\it von diesen} ableiten lassen. 
+
+Es geht nach demselben? Prinzip, aber etwas mühsamer.
+
+S III. $ A \seq (B \seq A)$
+
+$(A \seq (B \seq C)) \seq ((A \seq B) \seq (A \seq C))$
+
+$(\overline{A} \seq \overline{B}) \seq (B \seq A)$
+
+System für die mit $\seq$ allein ausdrückbaren identischen Formeln:
+
+$ A \seq (B \seq A)$
+
+$(A \seq B) \seq ((B \seq C) \seq (A \seq C))$
+
+$((A \seq B) \seq  A) \seq A$
+
+\npar
+22.)
+
+Nach Gruppen geteiltes System. 
+
+\npar
+${\rm I.} \left\{
+  \begin{array}{lr}
+A \seq (B\seq A)
+\\
+(A \seq (A \seq B)) \seq (A \seq B)
+\\
+(A \seq (B \seq C)) \seq (B \seq (A \seq C))
+
+\\
+(B \seq C) \seq ((A \seq C) \seq (B \seq C))
+  \end{array}
+  \right.
+  $
+
+\npar
+II \hskip 5pt $A\,\&\,B \seq A$
+
+\vsk
+ $A\,\&\,B \seq B$ 
+
+\vsk
+$(A\seq B) \seq ((A \seq C)\seq  (A \seq B \& C))$
+
+ \npar
+ III \hskip 2pt $ A \seq A \lor B$
+ 
+ \vsk
+   $ B \seq A \lor B$
+ 
+ \vsk
+ $(B \seq A) \seq  ((C  \seq A) \seq  (B\lor C \seq A))$
+
+\npar
+IV \hskip 1pt $(A \sim B)\seq (A \seq B)$
+
+\vsk
+ $(A \sim B)\seq (B \seq A)$
+
+\vsk
+$(A \seq B) \seq ((B \seq A) \seq (A \sim C))$
+
+\npar
+V \hskip 2pt $(A \seq B) \seq(\overline{B} \seq \overline{A})$
+
+\vsk
+ $(A \seq \overline{A}) \seq \overline{A}$ \dots or also  $A \seq \overline{\overline{A}}$
+
+\vsk
+ $ \overline{\overline{A}} \seq A$
+
+Folgen der systematischen Anordnung.
+
+Jedes Axiom in einer Axiomgruppe soll von übrigen derselben Axi\-omgruppe und von denen der vorhergehenden Axiomgruppen unabhängig sein. Aber es ist hier im Ganzen auch nur eine Abhängigkeit vorhaben. Nämlich die zweite Formel in I kann aus den übrigen  bewiesen werden.
+
+
+\hfill (23.
+
+Die Formeln I sollen die Implikation als Operation des Schliessens charakterisieren, in Verbindung mit dem Schlu\ss schema.
+
+Regel?. Charakterisierung der ``eigentlichen Implikationsformeln''.
+
+Schlussregel. Man habe  Prämissen der Form
+
+\vsk
+$A$ (Variable allein)
+
+$A \seq B, A \seq (B \seq C)$
+
+$A \seq (B \seq (C \seq D))$
+
+und so weiter. Aber es soll nur nach rechts geklammert werden. Bedeutung !
+
+Normalbeweis: Jede Ausgangsformel ist eine Prämisse
+
+Sonst Wiederholung und Schlu\ss schema.
+
+Die andere Formel lautet $\frE$, die Prämissen $\frP_1, \dots ,\frP_k$,
+
+Dann soll $\frP_1 \seq (\frP_2 \seq \dots \seq (\frP_k \seq \frE))$
+
+eine eigentliche Implikationsformel heissen.
+
+Die Formeln I sind lauter solche eigentlichen Implikationsformeln.
+
+$\frP_1 \seq (\frP_2 \seq \dots \seq (\frP_t \seq \frP_k)$ und I sind auch alle solche Formeln
+
+\hskip 12pt
+$\frP_h \seq (\frP_k \seq \frP_h)$ \hfill nach unseren Regeln (Einsetzung,
+
+\hskip 155pt Schlu\ss schema) ableitbar. Aber es 
+
+sind noch andere Formeln ableitbar
+
+1.) Statt der speziellen Prämissen \edl changed from: Übergangsfor\-meln\edr\ beliebige Formeln, die mit $\seq$ allein gebildet sind.
+
+2.) Weglassung von Prämissen, die im Sinn von 1.) Implikationsformeln sind.
+
+24.)
+
+Der Bereich, der aus I ableitbaren Formeln ist also der kleinste gegenüber unseren Regeln abgeschlossener Bereich, der alle eigentlichen Implikationsformeln enthält.
+
+Durch Hinzunahme der Formeln II, III, IV können keine weiteren, mit Hilfe der Implikation allein gebildete Formeln ableitbar werden als aus I, wohl aber kommen neue Formeln bei Hinzunahme von V. dazu.  Mit Hilfe von I--V können alle mit Hilfe aus der Zeichen $\seq,\&, \lor, \sim,^-$ ausdrückbaren identischen Formeln abgeleitet werden. Zu diesen gehört auch $((A \seq B) \seq A) \seq A$. Diese ist nicht aus I ableitbar.
+
+Beweis durch Wertung: $w, f, u$
+
+\vsk
+$A \seq w = w \hskip 20pt w \seq A = A$
+
+\vsk
+$A \seq A = w \hskip 20pt f \seq A = w$
+
+\vsk
+\hskip 20pt $ u \seq f = f$
+
+\npar
+Ausgezeichneter Wert $w$.
+
+\vsk
+Definition von $\&, \lor$ 
+
+\vsk
+$A \& A =  A \lor A = A$
+
+\vsk
+$A \& w = A \lor f = A$
+
+\vsk
+$A \& f = f, A \lor w = w$
+
+\vsk
+Definition von $\sim$.
+
+
+\npar
+Die aus I,II,III, IV ableitbaren Formeln ergeben alle den Wert $w$. 
+
+Dagegen: $((u \seq f) \seq u) \seq u = (f \seq u) \seq u = w \seq u = u$
+
+Ebenso $A \lor (A \seq B)$. \ $u \lor (u \seq f) = u \lor f = u$.
+
+
+\hfill (25.
+
+Diese ist die Überlegenheit der deduktiven Methode, dass sie gestattet, {\it Teilgebiete abzusondern.}
+
+{\it Bemerkung} über die Axiome V.
+
+Man würde denken, dass es sinngemäss sei, die Negation durch die Sätze des Widerspruchs und ausgeschlossenen dritten einzuführen.
+
+\vsk
+$\overline{A\,\&\,\overline{A}}, A \lor \overline{A}$
+
+Dass diese Formeln aber tatsächlich die Logik nicht charakterisieren, geht daraus hervor, dass sie in identische Formeln übergehen, wenn für  $\overline{A}$ gesetzt wird $A\him A$.\footnote{\ \edl It is intended that each negation is replaced by an implication.\edr} In der Tat ergibt sich dann
+
+\vsk
+$(A\,\&\,(A \seq A)) \seq (A \,\&\,(A \seq A))$
+
+\vsk
+$A \lor (A \seq A)$
+
+Die Erklärung liegt darin, dass wir durch den Strich die Negation nur als das ``Gegenteil'' darstellen, jedoch nicht ausdrücken können, dass etwas {\bf nicht} gelten soll.
+
+Andere Fassung des Satzes vom Widerspruch:
+
+\vsk
+$(A \seq B)\,\&\,(A \seq \overline{B}) \seq \overline{A}$.
+
+Dieses Axiom lässt sich  in zwei Formeln zerlegen
+
+\vsk
+$(A \seq B) \seq (\overline{B} \seq \overline{A})$
+
+\vsk
+$(A \seq  \overline{A}) \seq \overline{A}$
+
+Wenn wir diese beide haben, so brauchen wir noch $\overline{\overline{A}} \seq A$.
+
+Diese kann durch Hinzunahme von $A \lor \overline{A}$ nicht abgeleitet werden.\footnote{\ \edl An error.\edr} 
+
+26.)
+
+Ableitung von $A \seq \overline{\overline{A}}$ aus:   \hskip 15pt sofern man $(A \seq B) \seq (\overline{B} \seq \overline{A})$
+
+\hskip 30pt $(A  \seq \overline{A}) \seq \overline{A})$ \hskip 60pt zur Verfügung hat.
+
+\vskip -35pt\hskip 120pt
+$\left.
+  \begin{array}{lr}
+\hskip 1pt
+\\
+\hskip 1pt
+  \end{array}
+  \right\}
+  $
+
+\vskip -12pt
+
+$$
+\put(-162, 0){\line(1, 0){135}}
+$$
+
+
+\vskip 0pt
+\hskip 170pt
+{\it Bemerkung über abgeleitete Regeln}
+
+\vsk
+\hskip 170pt$\frA \seq \frB$
+
+\vskip -4pt
+\hskip 170pt\hskip 12pt $\underline{\frB \seq \frC}$
+
+\vskip -4pt
+\hskip 170pt\hskip 12pt $\frA \seq \frC$
+
+
+\npar
+\hskip 18pt$B \seq (A \seq B)$
+
+$\underline{(A \seq B) \seq (\overline{B} \seq \overline{A})}$
+
+\hskip 18pt
+$B \seq (\overline{B} \seq \overline{A})$
+
+\vskip 8pt
+$A \seq (\overline{A} \seq \overline{\overline{A}})$
+
+$\underline{\overline{A} \seq \overline{\overline{A}}) \seq \overline{\overline{A}}}$
+
+\hskip 15pt
+$A \seq  \overline{\overline{A}}$
+
+\npar
+\edl Inserted from the next page:\edr
+
+\npar
+Ableitung von  $(A  \seq \overline{A}) \seq \overline{A})$ aus $A \seq \overline{\overline{A}}$ :
+
+-formulas
+
+\npar
+\edl End of insertion.\edr
+
+\npar
+
+\hfill (27.
+
+\npar
+\edl
+Moved to previous page, except for:\edr
+
+
+\npar
+Vereinigung von I, II. Importation und Exportation.
+
+\npar
+28.) \edl unsharp\edr
+
+\npar
+{\it Bemerkungen:} Statt der dritten Formel unter II kann auch genommen werden
+
+\vsk
+$A \seq (B \seq A \lor B)$
+
+Dann aber ist die Formel $A \seq (B \seq A)$ entbehrlich?
+
+
+TBC
+
+
+\npar
+\hfill (29. \edl unsharp\edr
+
+\npar
+Beweis der Unabhängigkeit  der Formel
+
+\vsk
+$(A \seq (A \seq B)) \seq (A \seq B)$
+
+von den übrigen Formeln I, II, III, IV
+
+?? Wertung \edl values in $[0,1]$\edr\ $A, B, C, \dots$ haben Zahlwerte ??
+
+Der ausgezeichnete Wert ist 0:
+
+\vsk
+$A \seq B = {\rm Max}((B - A), B)$
+
+\vsk
+$A \& B = {\rm Max}(A,B)$
+
+\vsk
+$A \lor B = {\rm Min}(A,B)$
+
+\vsk
+$A \sim B = \vert A - B \vert$
+
+Beispiel: $A \seq (B \seq A) = 0?$
+
+\vsk
+$(A \seq B) \seq ((B \seq C) \seq (A \seq C))$ auch stets = 0?
+
+TBC
+
+30.)
+
+Hier würden statt der Werte 0 bis 1 die drei Werte $0, \frac{1}{2}, 1$ genügen.
+
+
+$$
+\put(-162, 0){\line(0, 1){50}}
+$$
+
+\vskip -75pt
+\vsk
+\hind
+Man kann beweisen, dass es keine {\it endliche} Wertung gibt, der Art dass die Gesamtheit der aus I--IV (bzw I--III) ableitbaren Formeln übereinstimmt mit der Gesamtheit derjenigen Formeln die den ausgezeichneten Wert liefern.
+
+Nun wieder Betrachtung des Gesamsystems: Wird eine Formel hinzugenommen als Ausgangsformel, und ist diese nicht ableitbar, so wird jede beliebige Formel ableitbar. Nämlich sei $\frF$ die Formel und $\frN$ eine konjunktive Normalformel für $\frF$. Dann ist
+
+\vsk
+$\frF \sim \frN$ eine identische Formel.
+
+Diese ist jedenfalls ableitbar (auch ohne $\frF$).
+
+Ebenso $\frF \seq \frN$. Also ist mit Hinzunahme von $\frF$ auch $\frN$  ableitbar. Ebenso jedes Konjunktionsglied von $\frF$. Unter diesen eines worin keine zwei entgegengesetzte Glieder auftreten, zB
+\vfill
+\vsk
+$A \lor \overline{B} \lor C \lor E$.  Diese Formel ist ableitbar (mit Hinzunahme von $\frF$). Wir setzen nun $\overline{A}$ für $B$, $A$ für $C$ und $E$ ein, so ergibt sich $A \lor \overline{\overline{A}} \lor A \lor A$ daraus aber ergibt sich $A$ und hieraus durch Einsetzung jede Formel.
+
+
+\hfill (31.
+
+{\it Problemstellung von Hertz.} \edl goes on to p. 40, also Nachträge p. 43--44\edr
+
+
+
+Zunächst  Satz: $a \seq b$, $a, b$ ``Elemente'' (etwa Ereignisse).
+
+Regel des Kettenschlusses.   \hskip 20pt $a \seq b$
+
+\vskip -4pt
+\hskip 152pt $\underline{b \seq c}$
+
+\vskip -4pt
+\hskip 153pt $a \seq c$.
+
+Begriff des ``abgeschlossenen'' Satzsystems. Ein Satzsystem  soll heissen ``abgeschlossen'', wenn es durch Anwendung des Kettenschlusses auf Sätze des Systems nicht erweitert werden kann.
+
+``Axiomatisches System''.  \ {\it Endlich viele Elemente}.
+
+Damit es {\it verschiedene} Axiomsysteme für ein Satzsystem gibt, ist notwendig und hinreichend dass in dem Satzsysteme  ein ``zyklisches''
+
+\vsk
+$a_1 \seq a_2, a_2 \seq a_3, \dots, a_{n-1} \seq a_n, a_n \seq a_1$
+
+\npar
+vorhanden ist. --------
+
+Allgemeinere Problemstellung. Komplexe als Vorderglieder $(a\,b\,c) \seq d$.
+
+Logisch selbstverständliche Sätze \ $a\,b \seq a,\ a\,b\,c \seq b$ usw.
+
+(``triviale'' Sätze.) \ Unmittelbarer Schluss  $a\,b \seq c$
+
+\hskip 194pt $a\,b\,c \seq c$.
+
+``Syllogismus'' 
+
+
+\hskip 27pt $a\, b \seq r$
+
+\vskip -4pt
+\hskip 20pt
+$b\,c\,d \seq s$
+
+
+\vskip -4pt
+\hskip 20pt
+\hskip 1pt $r\,e\,f \seq t$
+
+\vskip -4pt
+\hskip 20pt
+$\underline{\hskip 38pt r\,s\,t\,u \seq v}$
+
+\vskip -4pt
+\hskip 20pt
+$a\,b\,c\,d\,r\,e\,f\,u \seq v$
+
+32.)
+
+$u$ heisst hierbei ``akzessorisches Element''.
+
+Bemerkung: Das doppelt vorkommende $b$ wird nur einmal aufgezählt. Auf die Reihenfolge der Elemente im Komplex kommt es nicht an.
+
+Dieses Schlussfigur ist eine Verallgemeinerung  des Kettenschlusses.
+
+In den? betrachteten Beispiel erhalten wir eine schärfere Konklusion, wenn wir zunächst einsetzen
+
+
+\hskip 27pt $a\, b \seq r$
+
+\vskip -4pt
+\hskip 20pt
+$\underline{\hskip 38pt r\,e\,f \seq t}$
+
+\vskip -4pt
+\hskip 20pt
+$a\,b\,e\,f \seq t$
+
+
+\vskip -4pt
+\hskip 27pt
+$b\,c\,d \seq s$
+
+
+\vskip -4pt
+\hskip 20pt
+\hskip 14pt $a\,b \seq r$
+
+\vskip -4pt
+\hskip 20pt
+$\underline{\hskip 44pt r\,s\,t\,u \seq v}$
+
+\vskip -4pt
+\hskip 20pt
+$a\,b\,c\,d\,e\,f\,u \seq v$
+
+Links steht nicht mehr $r$.
+
+Unter die Prämissen  ist {\it Untersatz und Obersatz.}
+
+Ausschaltung der unmittelbaren Schlüsse bei  Zulassung {\it trivialer Sätze als Ausgangssätze.} 
+
+Statt $\left.
+  \begin{array}{lr}
+a\,b \seq c
+\\
+a\,b\,d \seq c
+  \end{array}
+  \right\} :
+  $
+
+
+\vskip -32pt
+\hskip 80pt 
+\hskip 27pt
+$a\,b\,d \seq a$
+
+
+\vskip -4pt
+\hskip 80pt 
+\hskip 27pt
+$a\,b\,d \seq b$
+
+\vskip -4pt
+\hskip 80pt 
+\hskip 24pt
+$\underline{\hskip 41pt a\,b \seq c}$
+
+\vskip -4pt
+\hskip 80pt 
+\hskip 27pt
+$a\,b\,d \seq c$.
+
+Vermehrung der akzessorischen Elemente; 
+
+\hfill (33.
+
+Beispiel:
+
+TBC
+
+Vermehrung trivialer Obersätze:
+
+TBC
+
+Hier konnte allerdings $a\,b \seq r$ trivial sein. Dann aber ist auch  $a\,b\, \seq r$ ein trivialer Satz, wir brauchen ihn also nicht durch den Syllogismus abzuleiten. Die Beziehung des Syll zum Kettenschluss wird besonders deutlich wenn wir eine solche Normalfrom herstellen, bei der alle Vorderglieder der Untersätze \edl cancelled: eines Kettenschlus\-ses\edr\ übereinliegen?
+
+34.)
+
+TBC
+
+Lassen wir nun Komplexe im Nachsatz zu, so können wir einfach so verfahren:
+
+\hfill (35.
+
+Vergleich mit der positiven Aussagenlogik.
+
+Das Prinzip eines jeden von Hertz zugelassenen Syllogismus stellt sich durch eine evidente Implikationsformel das.Beispiel.
+
+TBC
+
+36.) Ausschaltung abgeleiteter Obersätze.
+
+TBC
+
+\edl fails to do trees, like in Habil-schrift\edr
+
+\hfill (37.
+
+Hier sind die Obersätze sämtlich Axiome, die Untersätze entweder triviale Sätze oder abgeleitete Sätze.
+
+Anderer Normalform: Die Untersätze sind Axiome, diese liegen in der ursprünglichen Anwendung vor.
+
+TBC
+
+Vorteil der direkte Fortsetzung.
+
+{\it Begriff des Satzsystems.} Evidente Sätze. Ein Satz heisst evident wenn er aus einem anderen Satz des Systems durch den unmittelbaren Schluss erhalten wird, oder was dasselbe besagt, wenn er aus einem anderen Satz des Systems  dadurch entsteht, dass man im Vorderglied ein Element hinzufügt.
+
+Existenz eines unabhängigen in ab \edl . can be tra, as on page 54\edr\ wendnts? Axiomsystems.
+
+Satz von der Vermeidbarkeit evidenter Sätze beim Beweis von evidenten? Sätzen.
+
+(Bemerkung: Axiomensystem $A, B, C \dots$
+
+Es sei speziell bei? $A$ und $B$ ableitbar; wir ersetzen $A, B$ durch $A$, ``wenn $A$, si $B$''. Das ist eine triviale Form der Herstellung von Unabhängigkeit. $A \seq B$ ist hier evident, weil $B$ bereits in dem System gilt.)
+
+38.)
+
+Unendlich viele Elemente $a_o,a_1\,a_2,a_3 \dots$
+
+TBC
+
+Das abgeschlossene Satzsystem lautet:
+
+TBC
+
+2) Triviale Sätze die aus Sätze, die aus 1) durch unmittelbare Schluss erhalten werden.
+
+Versuch, durch die Methode des Streichens ein unabhängiges in ab wendnts Axiomsystem zu gewinnen. Jeder Satz $a_0 \seq a_k$ ist von den übrigen, nämlich $a_0 \seq a_{k+l}, a_{k+l} \seq a_k$ abhängig. Es bleiben allein nur übrig die Sätze  $ a_{k+l} \seq a_k$ $k = 1,2,\dots$. Diese liefern aber kein vollständiges Axiomsystem; denn schon $a_0 \seq a_1$ kann aus diesen nicht abgeleitet werden. Wir bekommen aber bei Zulassung evidenter Sätze hier vorliegendes System von unabhängige Axiome
+
+TBC
+
+\hfill (39.
+
+Beweis der Unabhängigkeit; Die Axiome werden gedeutet als Aussagen über den Ding $a$. $a_k$ soll heissen $k$ gehört zur Ding $a$
+
+\vsk
+$a_0 \dots a_{k-1} \seq a_k$ soll heissen: Wenn $a_0 \dots a_{k-1}$ dieser Ding gehören, so muss auch $ \seq a_k$ dazu gehören. 
+
+Nehmen wir ein bestimmtes $k$, zB \edl check earlier\edr\ $k = 5$. Wir wollen zeigen, dass die Bedingung
+
+$a_0 a_1 a_2 a_3 a_4 \seq a_5$ von alle übrigen unabhängig ist.
+
+In der Tat: Es sollen 0, 1, 2, 3, 4 und sonst kein Element zu den Ding gehören dann sind die ersten Axiome wahr?
+
+$a_0 a_1 a_2 a_3 a_4 \seq a_5, k = 1, 2, 3 ,4$ erfüllt, weil  sie ja nur etwas fordert, für den Fall, dass 5 dieser Dinge gehört. Ebenso? sind die Axiome $a_{k+1} \seq a_k$ erfüllt. Aber $a_0 a_1 a_2 a_3 a_4 \seq a_5$ ist nicht erfüllt. 
+
+Anderes Beispiel. $\frac{\textstyle p}{\textstyle q}, \ q = 2^n, n = 0,1,\dots$
+
+\hskip 103pt  $p = 0,1,\dots , q$
+
+von {\it London}.
+
+TBC
+
+Hier bleiben bei dem Strichungsverfahren überhaupt nichts übrig.
+
+40.)
+
+Unabhängiges Axiomensystem.
+
+TBC
+
+
+\hskip 50pt ------ \hskip 10pt ---  \hskip 10pt ---  \hskip 10pt ---  \hskip 10pt ---
+
+\npar
+\edl diagram\edr  \hskip 8pt Frage, ob es immer möglich ist durch Vertauschung? auf die Evidenz? ein unabhängiges Axiomsystem herzustellen.
+
+\hrulefill
+
+Ersetzung  der Formeln II 3), III 3) durch Regeln. Schemata 
+
+\vsk$\frA \seq \frB$ \hskip 46pt $\frB \hskip -1pt \seq \frA$
+
+
+\vskip -4pt
+\hskip 12pt
+$\underline{\frA \seq \frC \hskip 23pt}$ \hskip 28pt $\underline{\frC \seq \frA \hskip 22pt}$
+
+
+\vskip -4pt
+\hskip 12pt
+$\frA \seq \frB\,\&\,\frC$ \hskip 28pt $\frB \lor \frC \seq \frA$
+
+Bei der Disjunktion ist das Schema im Stande, die Formel III 3) zu ersetzen. Nämlich die Formel lautet
+
+\vsk
+$(B \seq A) \seq ((C \seq A) \seq (B \lor C \seq A))$
+
+Es genügt, zu beweisen
+
+\vsk
+ $B \lor C \seq \{(B \seq A) \seq ((C \lor C \seq A) \seq A))\}$
+
+
+\hfill (41.
+
+und dieses gelangt mit Hilfe des Schemas und der Formeln I.
+
+Bei der Konjunktion würde genügen vorliegendes Schema
+
+\vsk
+$\frA \seq (\frA' \seq \frB)$
+
+\hskip 12pt $\underline{\frA \seq (\frA' \seq \frC)\hskip 16pt }$
+
+\hskip 12pt $\frA \seq (\frA' \seq \frB\& \frC)$
+
+Nämlich man hat
+
+\vsk
+$A \seq (B \seq A)$
+
+\hskip 12pt $A \seq (B \seq B)$
+
+und so bekommt man
+
+\vsk
+$A \seq (B \seq A\& B)$
+
+Aus dieser Formel und I erhält man II\,3).
+
+Aber das obige Schema genügt nicht.
+
+Insbesondere entsteht beim ersetzen von II\,3) durch dieses  Schema der Übelstand, dass die Formeln
+
+\vsk
+$(p\&(q \lor r)) \seq (p \&q) \lor (p\& r)$
+
+sowie die dazu duale 
+
+\vsk
+$(p\lor q) \& (p \lor r) \seq p \lor (q\& r)$
+
+nicht mehr abgeleitet werden können.
+
+{\it Nämlich: Wertung} $w,f,a,b,c$. Der ausgezeichnete Wert ist $w$.
+
+TBC
+
+Bemerkung: Die Unabhängigkeit  gilt noch, wenn hinzu genommen wird $w, f$ (wie bei Schröder!)
+
+$A \seq w, f \seq A, w \seq A \lor \overline{A}, A \& \overline{A} \seq f$
+
+42.) 
+
+Nämlich man setzt  $\overline{w} = f, \overline{f} = w, \overline{a} = b, \overline{b} = c, \overline{c} = a$.
+
+{\it Bei Hinzunahme der Formeln} V {\it wird aber} II\,3) {\it ableitbar.}
+
+Dass die Hinzunahme der Formeln des distributiven Gesetzes nicht genügen, um II\,3) abzuleiten, scheitert sich, wenn wir unsere Wertung so modifizieren, dass wir den Wert $c$ weglassen. Dann nämlich liefern die Formeln des distributiven Gesetzes stets den Wert $w$, nicht aber die Formel II\,3).
+
+\vsk
+$(A \seq B) \seq((A \seq C) \seq(A \seq B\,\&\,C))$
+
+\npar
+Nämlich setzen wir
+
+-formulas
+
+
+TBC
+
+Es besteht also in dieser Hinsicht keine Dualität. --------
+
+\npar
+
+Erwähnung von Lewis. Zweierlei Negation $-p, \sim\!p$
+
+$-p$ \edl read this first: Eine dieser\edr\  gewöhnliche Negation, $\sim\!p$ Unmöglichkeit.
+
+strict implication: $\sim\!(p \,\&\sim\!q)$
+
+material implication;  $-(p \,\&-q)$
+
+\edl cancelled: aber auch hiermit bekommen wir nicht die gewöhnliche Bedeutung des hypothetischen Satzes\edr
+
+\hfill (43.
+
+{\it Nachträge:} Wir hatten den speziellen Aristotelischen  Beweis so angerichtet, dass alle Untersätze dasselbe Vorderglied haben wie der zu beweisende Satz.
+
+Beim Gocklenischen Beweis ergibt sich von selbst, dass alle Obersätze dasselbe Hinterglied haben wie der zu beweisende Satz.
+
+Denn bei jeden Schluss stimmt das Hinterglied des Obersatzes mit dem des Schlu\ss satzes überein, und beim Gocklenischen Beweis wird stets nur Obersatz abgeleitet, während die Untersätze Axiome sind.  ---
+
+Man kann den Gocklenischen Beweis so spezialisieren, dass als Untersatz nur Axiome, als Obersatz nur triviale Sätze oder schon abgeleitete Sätze auftreten Allerdings muss man dann akzessorische Elemente zulassen.
+
+Methode des Verfahrens erläutert an einem Beispiel-
+
+Es sind als Axiome gegeben
+
+\vsk
+\hskip 12pt $a\,b\,c \seq u \hskip 25pt g\,h \seq f$
+
+
+\hskip 31pt $c\,d \seq v \hskip 25pt g\,i \seq k$
+
+
+\hskip 29pt $d\,f \seq w \hskip 23pt g\,u\,v\,r \seq s$
+
+
+\hsk
+$k\,u\,v\,w \seq r$
+
+\npar
+Es soll abgeleitet werden \ $a\,b\,c\,d\,g\,h\,i \seq s$
+
+Methode \ man nehme alle Hinterglieder der Axiom ??. Dann hat man zunächst den trivialen Satz
+
+\vsk
+$u\,v\,w\,r\,f\,k\,s \seq s$
+
+\npar
+Nun muss man die Elemente im Vorderglied mit Hilfe der Axiome durch $a\,b\,c\,d\,g\,h\,i$ ersetzen:
+
+44.)
+
+-formulas
+
+
+\hrulefill
+
+Deutung  unseres Kalküls als Prädikatenkalkül.
+
+Aus dem Mensch-sein folgt das Sterblich-sein
+
+
+\vsk$A \seq B$ \hskip 48pt $A \hskip -1pt \seq B$
+
+
+\vskip -4pt
+\hskip 14pt
+$\underline{B \seq C }$ \hskip 47pt $\overline{\overline{B} \seq \overline{A}}$
+
+
+\vskip -4pt
+\hskip 13pt
+$A \seq C$ 
+
+\vsk
+\hskip 23pt $A \seq B$
+
+\vskip -4pt
+\hskip 14pt
+$\overline{A\;\&\,C \seq B\,\&\,C }$
+
+\npar
+Wenn aus dem A sein das B sein forlg, und wenn aus dem B sein das C sein folgt, so folgt aus dem A sein das C sein.
+
+\hfill (45.
+
+Alle Dinge sind: $\overline{A} \lor B$
+
+Die Formel, die für sich steht, gibt die {\it Allgemeinheit} der betreffenden Prädikatverknüpfung an.
+
+\vsk
+$\overline{A} \lor B \ \& \ \overline{B} \lor C \seq \overline{A} \lor C$
+
+\npar
+Aus dem $(\overline{A} \lor B)$-sein und zugleich $(\overline{B} \lor C)$-sein folgt das $(\overline{A} \lor C)$-sein
+
+Bei dieser Lesart wird in der Deutung der Implikation schon die Allgemeinheit aufgenommen, nicht aber in der Deutung von $\&, \lor, ^-$.
+
+Wenn wir also direkt Deutungsfähige Sätze im Sinn der Prädikatendeutung bekommen sollen, so müssen wir vermeiden, dass eine Implikation einer anderen überlegt wird. Statt dessen können wir Schlussregeln benutzen oder Umformungen mit $\&, \lor, ^-$ anwenden. ---
+
+Die Symbolik ist nicht ausreichend, weil die Allgemeinheit einerseits dem Aussagenkalkül unterworfen werden muss?. Wir wollen doch zB die Negation bilden können von
+
+\vsk
+$A \seq B$
+
+\npar
+Bilden wir $\overline{A \seq B}$, bzw $A \, \& \, \overline{B}$, so erhalten wir: alle Dinge sind $A \, \& \, \overline{B}$.
+
+Das ist aber nicht das kontradiktorische Gegenteil. Das Gegenteil von ``alle Dinge sind $A$'' lautet ``einige Dinge sind nicht-$A$'', $\overline{A}$ für sich stehend bedeutet:  ``alle Dinge sind nicht-$A$''. Diese ist das konträre, aber nicht das kontradiktorische Gegenteil.
+
+46.)
+
+Um eine provisorische Bezeichnung zu haben, wollen wir schreiben
+
+\vsk
+$+(A)$ für ´ ´ einige Dinge sind $A$''. Oder: ``{\bf es gibt} Dinge von der Eigenschaft $A$''
+
+\vsk
+$+(A)$ ist die Negation von $\overline{A}$
+
+\hsk
+$+(\overline{A})$ ist die Negation von $A$
+
+TBC
+
+\hfill (47.
+
+Man kann nun bei jedes Schema in jede Zeile einer der vier Möglichkeiten a, e, i, o in Betracht ziehen und zu suchen, ob ein richtiger Schluss auskommt; auf diese Weise erhält man $4\cdot 4^3 = 256$ Fälle.
+
+TBC
+
+48.)
+
+Es bleiben folgende 6 Möglichkeiten
+
+
+TBC
+
+{\it Wie können nun aus diesen Hauptfiguren noch nicht weitere Figuren abgeleitet werden?} 
+
+TBC
+
+\hfill (49.
+
+TBC
+
+50.)
+
+Wir bekommen so die 4 Möglichkeiten
+
+TBC
+
+\hrulefill
+
+Bei Aristoteles kommen noch Figuren hinzu durch den Schluss
+
+\vsk
+\hskip 8pt $A \seq B$
+
+\vskip -4pt
+$\hskip 15pt \overline{+(A\,\&\,B)}$
+
+\npar
+ZB
+
+TBC
+
+
+\hfill (51.
+
+Ableitung von
+
+TBC
+
+\edl cancelled: Schlussweise nach {\it Leibniz.}\edr\ {\it Erwähnung des Buches von Hillebrand.}\footnote{\ Franz Hillebrand (1863--1926), professor in Innsbruck, author of {\it Die neuen Theorien der kategorischen Schlüsse,} Vienna 1891.}
+
+----------------------------------
+
+Hauptmangel der skizzierten Prädikatentheorie: Es fehlt  die explizite Angabe des Subjekts, und daher können auch nicht Beziehungen zwischen mehrere Gegenstände dargestellt werden. 
+
+In der Mathematik haben wir immer mit solche Beziehungen zu tun. Bezeichnung: Prädikat im weiteren Sinn. $<$$(x,y)$ oder auch $x < y$.
+
+Hierdurch wird auch der Übergang vom Aussagenkalkül  zum Prädikatenkalkül seiner formalen Bedeutung nach  klarer.
+
+Analogie zur algebraischen Identität:
+
+\vsk
+$(x + y)(x - 2) = x^2 - y^2$ \edl added: {\it Hinzu\footnote{\ Looks like a mixture of shorthand and Kurrentschrift!} P. 54.}
+
+\vsk
+$(f(a) + g(a))(f(a) - g(a)) = f^2(a) - g^2(a)$
+
+In der Mathematik dieselbe? Bezeichnung für Variablenwerte, also? für variable Funktionen, dabei aber ist die Zahl der Argumente  beliebig.
+
+\edl Addition from  p. 54\edr
+
+Es ist besser für die Darstellung, {\it zunächst die Formelvariablen wegzulassen,} dadurch entsteht ein engerer Bereich, der für verschiedene elementare Theorien ausreicht, zB für die Theorie der Zwischenbeziehung von Huntington, bei der die Existenzsätze ausgeschaltet werden.
+
+52.)
+
+Wir können die Variablenwerte als variable Funktionen von 0 Argumente auffassen.
+
+\vsk
+$A, A(a), A(a,b,$
+
+Notwendigkeit der Unterscheidung $A$ ist eine {\it niedere Variable} als $A(\hskip 4pt)$
+
+\vsk
+$A(\hskip 4pt)$ eine niedere als $A(\hskip 4pt,\hskip 4pt)$ usw.
+
+Formelvariablen mit einem Argument, bzw mit mehrere Argumente.
+
+Prädikatensymbol $<$$(\hskip 4pt , \hskip 4pt)$ mit Argument.
+
+Individuensymbole. Variable.
+
+``Primformel'': Entweder eine Formelvariable ohne Argumente, oder eine Formelvariable mit Argumente. 
+
+Prädikatensymbole mit Argumente. (ausgefüllte Stellen)
+
+Das Argument ist entweder eine Variable oder ein Individensymbol.
+
+Begriff der Formel (provisorisch, wird später erweitert).
+
+Zusammensetzung von Primformeln mit Hilfe der logischen Zeichen.
+
+Einsetzung für Formelvariablen, für Individuenvariablen.
+
+\vsk
+$A\lor \overline{A}$
+
+Durch Einsetzung bekommen wir
+
+\vsk
+$A(a) \lor \overline{A}(a)$
+
+\vsk
+$A(a,b) \lor \overline{A}(a,b)$
+
+
+\hfill (53.
+
+Aus $(A \seq B) \seq (\overline{B} \seq \overline{A(a)})$
+
+bekommen wir
+
+\vsk
+ $(A(a) \seq B(a)) \seq (\overline{B(a)} \seq \overline{A})$
+ 
+ (Bei der Einsetzung für Individuenvariablen hat man dafür zu beachten, dass eine jede Individuenvariable in einer Theorie auf eine gewisse Art von Gegenständen bezogen ist.)
+ 
+ Durch Einsetzung erhält man insbesondere auch Identifikationen von Variablen.
+ 
+ \vsk
+ $<$$(a,b) \,\&\,<$$(b,c) \seq <$$(a,c)$. \hskip 10pt sukzessive Einsetzungen!
+ 
+ für $c$ wird $a$ eingesetzt:
+ 
+ \vsk
+ $<(a,b)\,\&\,<(b,a) \seq <(a,a)$
+ 
+ Bei elementare Theorien werden wir zunächst die Formelvariablen ganz ausschalten.
+ 
+ \vsk
+ Ausgangsformel: Axiome
+ 
+ \hskip 98pt Formeln, die durch Einsetzung aus identische 
+ 
+\hskip 98pt  Formeln entstehen. Schlu\ss schema.
+ 
+
+Abgeleitete Regeln.
+
+{\it 1) Für die Implikation}
+
+Jede Formel I {\small{1) -- 4)}} entspricht eine Regel.
+
+Insbesondere 
+
+{\it Hinzufügung eines Vordergliedes}
+
+{\it Vertauschung von Vordergliedern}
+
+Weglassung doppelt stehender Vorderglieder.
+
+\hskip 40pt Ferner {\bf Kettenschluss}.
+
+2) Für Konjunktion und Disjunktion: {\it Rechengesetze.} ``Ersatzregeln'' !
+
+3) Für Konjunktion und Implikation: Regel der Importation und Exportation.
+
+4) Schema der Konjunktion und Disjunktion,  {\it auch bei mehr als zwei Gliedern.}
+
+54.)
+
+5) Für die Negation: Weglassen doppelter Negation. Ersetzungsregel bei Anwendung und Konjunktion und Disjunktion. ``Beilassung der Negation''.
+
+6) Kontraposition in vier Formeln.
+
+7) Äquivalenz: Zerlegung in Implikationen und umgekehrt.
+
+Symmetrie und Transitivität  (Ersetzungsregeln!)
+
+Ersetzbarkeit von $\frA \sim \frB$ durch $\overline{\frA} \sim \overline{\frB}$
+
+\hskip 89pt  $\frA \sim  \overline{\frB}$ durch $\overline{\frA} \sim \frB$
+
+\hskip 89pt  $\overline{\frA \sim \frB}$ durch $\frA \sim \overline{\frB}$
+
+
+Methodischer Unterschied: Die Regeln sind zum Teile Regeln des gewöhnlichen inhaltlichen Schliessens ihren entspricht eine identische Formel. Hier entgegen? wir aus der identischen Formel umgekehrt die Regel als {\it abgeleitete Regel}, das heisst als Regel des formalen Fortschreitens.
+
+\edl Addition to page 51 is here\edr
+
+
+\hfill (55.
+
+Axiomensystem von Huntington für die Zwischenbeziehung.
+
+\vsk
+$Zw(a,b,c)$ : \ ``$b$ ?? zwischen $a$ und $c$''.
+
+-formulas 
+
+
+\npar
+{\it Vereinfachungen:} 
+
+-formulas
+
+56.)
+
+Es ist zu beweisen:
+
+-formulas
+
+Können wir also ableiten  $Zw(c,b,a)\,\&\, Zw(d,a,b) \seq c \neq d$, so bekommen wir
+
+\vsk
+$Zw(a,b,c)\,\&\,Zw(b,a,d) \seq c \neq d$
+
+Hierzu folgendes
+
+-formulas
+
+Nunmehr erhalten wir (durch Vertauschung von $c$ und $d$ in (9)):
+
+-formulas
+
+durch Kettenschluss
+\hfill (57.
+
+TBC
+
+Wenn wir auch die {\it logischen Gesetze}  dieses Bereichs durch Formeln darstellen wollen, so brauchen wir Formelvariablen mit Argumente.
+
+Erweiterung des Begriffs Primformel: $A, A(b), \dots$
+
+Bemerkung über die Unterscheidung von $A, A(\ ), A(\ , \ )$ \ S. 52
+
+Vorteil der Vereinfachung der Gleichungsaxiome.
+
+$a = a$
+
+$a = b \seq (A(a) \seq A(b))$
+
+Erläuterung der Einsetzungsregeln für $A(a)$ usw. Neutrale Variablen.
+
+\vsk
+$A)r) \ : \ r = c$
+
+-formulas
+
+
+58.) blurred
+
+Nun sind wir aber doch? nicht mit der Formalisierung des Schliessens fertig, denn es fehlt uns das partikulare? Urteil und das allgemeine Urteil  ?? Vorderglied und? das  ?? allgemeine Urteil
+
+TBC
+
+\hfill (59.
+
+ blurred
+ 
+ TBC 
+ {\it Regel der Umbenennung der gebundenen Variablen} 
+ 
+ TBC
+
+
+60.) 
+
+Bei Prädikate mit mehrere Subjekte muss angegeben werden auf welches Subjekt sich das ``alle'' bezieht.
+
+\vsk
+$(x)(a < x)$ \hskip 10pt und \ $(x)(x < a)$
+
+sind ganz verschiedene Aussagen. 
+
+Zusammensetzungen $(x)(Ex)(x < y)$.
+
+Für das All-zeichen Ausgangsformel: $A(a) \seq (Ex)A(x)$\footnote{\ Clearly Seinszeichen is meant.}
+
+\hskip 150pt Regel \hskip 5pt $\frB(a) \seq \frA$
+
+\hskip 185pt $(Ex)\frB(x) \seq \frA$ 
+
+Notwendige Bedingung für die Anwendung: $a$ darf nur an der angegebenen Argumentstelle auftreten.
+
+Beispiel: $a = b \seq b = a$
+
+Sollten wir hieraus entnehmen? $(Ex)(x = b) \seq b = a$ so würden wir durch Einsetzung 1 für $b$, 0 für $a$ erhalten:
+
+\vsk
+$(Ex)(x = 0) \seq 0 = 1$
+
+\hsk
+$c = 0 \seq (Ex)(x = 0)$
+
+\hsk
+$0 = 0 \seq (Ex)(x = 0)$
+
+\hskip 40pt $0 = 0$
+
+\vskip -4pt
+\hskip30pt $\overline{(Ex)(x = 0)}$
+
+Wir würden also bekommen: 0 = 1.
+
+Bezeichnungen: Bereich eines Seins-Zeichens. Variable ``steht frei'' in einem Ausdruck.
+
+Bezeichnungen: Bereich eines Allzeichens eines eins Zeichens. Variable ``steht frei'' in einem Ausdruck.
+
+\hfill (61.
+
+Einfachste Ableitung
+
+-formulas
+
+Aber nicht nur Schlussverfahren, sondern auch Beweisbarkeit der Formeln.
+
+-formulas
+
+62.)
+
+Vertauschungsformeln 
+
+TBC
+
+{\it Allgemeine Bemerkung} über die Aufhebung der ausgezeihneten Rolle der Variablen $a$ in der Regel
+
+--------------
+
+\edl addition somewhere\edr
+
+Nun kann wieder $a$ für $c$ eingesetzt undinnerhalb $(x)\frB\overset{**}{(x)}$ $x$ mit $y$ durch Umbenennung vertauscht werden. So erhalten wir
+
+\vsk
+$\frA \seq (y)\frB(y)$
+
+usw Schema gilt also auch mit einer anderen Varaiblen statt $a$ und einer anderen gebundenen Variable statt $x$.
+
+Dieselbe  Bemerkung gilt für das Schema des Seins-Zeichens. 
+
+\hfill (63.
+
+{\it Übersicht über die Formeln und Regeln}.
+
+I. Identische Formeln des Aussagenkalküls
+
+Schema: \{
+
+\vsk$\frA$
+
+$\underline{\frA \seq \frB}$
+
+$\frB$
+
+
+II. Formeln
+
+\vsk
+$(x)A(x) \seq A(a), A(a) \seq (Ex)A(x)$
+
+Schemata \{ 
+
+\vsk
+$\frA \seq \frB(x) \hskip 20pt \frB(x) \seq \frA$
+
+\vsk
+$\frA \seq (x)\frB(x) \hskip 20pt(Ex) \frB(x) \seq \frA$
+
+Voraussetzung : $a$ darf in die erste Formel nur an der (bzw den) angegebenen Argumentstelle vorkommen.
+
+
+
+III. Einsetzungsregeln. 
+
+Einsetzung für Individuenvariablen : Wieder eine solche Variable oder Eigenname.
+
+Einseetzung für Formelvariablen: Formel, in der die (evt. angegebenen) Argumente die Formelvariablen vorkommen-
+
+(zur genauen Einsetzung Einführung einer neutralen Variablen.)
+
+{\it Begriff der Formel.} {\it Primformel} $A, A(a)$ usw
+
+Prädikatsymbole mit Argumente.
+
+Zusammensetzung durch $\seq, \&,\lor, ^-, \sim$.
+
+Wenn $\frA(a)$ eine Formel ist, die $x$ nicht enthält, so auch $(x)\frA(x)$, $(Ex)\frA(x)$,
+
+
+64.) 
+
+IV. Umbenennung der gebundenen Variablen in ``Bereich'' des Allzeichens oder Seinszeichens. Regel der {\it Vermeidung von Kollisionen.}
+
+Diese ist sowohl bei Einsetzung wie bei Umbenennung zu beachten.
+
+V. Hinzunahme von Axiomen als Ausgangsformeln.
+
+Wenn keine Eigennamen, keine Prädikatsymbole und keine Axiome eingeführt werden, so haben wir den reinen Prädikatenkalkül.
+
+
+
+{\it Methodologische Bemerkung:} Unsere Behandlung des Prädikatenkalküls ist anders als die des Aussagenkalküls. Wir verfahren hier deduktiv. Der Grund dafür ist, dass wir hier den Begriff der identischen Formel nicht in so konkreter Weise fassen können und vor allem kein allgemeines Verfahren besitzen, um fest zu stellen, ob eine Formel identisch  ist oder nicht. Darum ist hier das Studium der Theorie der Wahrheitsfunktionen nicht im gleichen Sinn erfolgreich. Wir werden auf diesen Punkt noch des näheren zur Sprache? kommen.
+
+Vorläufig? wollen wir uns erst mit dem Prädikatenkalkül und seiner Anwendung vertraut machen.
+
+Ableitung von Formeln.
+
+Abgeleitete Regeln.
+
+\hfill (65.
+
+Rekapitulation der abgeleiteten Regeln des Aussagenkalküls:
+
+I \ Ersetzungsregeln
+
+1) Rechnengesetze für $\&, \lor$. $A\,\&\,A$ ersetzbar durch $A$ usw.
+
+2) Negation von$\frA\,\&\,\frB, \frA\lor \frB$ $\overline{\overline{A}}$ ersetzbar durch $A$.
+
+3) Vertauschung der Vorderglieder der Implikation, Importation, Exportation
+
+\hsk
+Ersetzung von $\frA \seq(\frA \seq \frB)$ durch $\frA \seq \frB$.
+
+\hsk
+Ersetzung von $\frA \seq(\frB \& \frC)$ durch $(\frA \seq \frB) \& (\frA \seq \frC)$.
+
+\hsk
+ von $\frA \seq(\frB \lor \frC)$ durch $(\frA \seq \frB) \lor (\frA \seq \frC)$.
+
+
+\hsk
+ von  $\frA \lor \frB \seq \frC$ durch $(\frA \seq \frC) \& (\frB \seq \frC)$.
+
+\vsk
+4) Ersetzung von $\frA \seq \frB$ durch $\overline{\frA} \lor \frB$.
+
+\hsk
+ von $\frA \sim \frB$ durch $(\frA \seq \frB) \& (\frB \seq \frA)$.
+
+\hskip 45pt bzw durch $(\overline{\frA} \lor \frB) \& (\overline{\frB} \lor \frA$.
+
+\hskip 45pt bzw durch $(\frA \& \frB) \lor (\overline{\frA} \& \overline{\frB})$.
+
+\hsk
+Ersetzung von $\frA \sim \frB$ durch $\frB \sim \frA$ Ersetzung von   $\frA \sim \overline{\frB}$ durch $\overline{\frA \sim \frB}$ bzw $\overline{\frA} \sim \frB$
+
+5) Kontraposition $\frA \seq \frB$ die Ersetzung durch $\overline{\frB} \seq \overline{\frA}$ usw.
+
+6) Hinzufügen bzw Weglassen von $\frA \lor \overline{\frA}$, überhaupt einer identisch wahren Formel  als Konjunktionsglied, von  $\frA \,\&\, \overline{\frA}$, überhaupt einer identisch falschen Formel  als Disjunktionsglied
+
+\npar
+II. 1) Hinzufügen von Vordergliedern und Disjunktionsgliedern.
+
+2) Gleichzeitiges Hinzufügen auf beide Seiten einer Implikation:
+
+\hsk
+ eines und selbes Konjunktionsgliedes, 
+ 
+ \hsk
+ eines und selbes Disjunktionsgliedes, 
+ 
+\hsk
+ eines und selbes Implikationsvorgliedes
+
+3) Weglasssen von Konjunktionsgliedern in einer ganzen Formel oder im Hinterglied einer Implikation.
+
+
+66.)
+
+
+III. 1) Schemata der Konjunktion und Disjunktion, $\frac{\overset{\textstyle \frA}{\textstyle \frB}}{\textstyle \frA\,\&\,\frB}$ auch bei mehrere Glieder
+
+2) Kettenschluss der Implikation.
+
+3) $\frA \sim \frB, \frB \sim \frC, \frA \sim \frC$
+
+
+-----------------
+
+Nun abgeleitete Regeln für den Prädikatenkalkül.
+
+Zu den Ausschaltung der ausgezeichneten Rolle von $a$ und von $x$ in den Formeln und Schemata.
+
+\vsk
+$(x)A(x) \seq A(a)$ \ auch
+
+\vsk
+$(x)A(x) \seq A(b)$. \ Ferner durch Umbenennung
+
+\vsk
+$(y)A(y) \seq A(c)$ \ 
+
+{\it Ferner:} 
+
+TBC
+
+\hfill (67.
+
+TBC
+
+Übergang von $\frB \seq \frA(a)$ zu  $\frB \seq (Ex)\frA(x)$ Kettenschluss! Voraussetzung wieder nur: $x$ darf nicht in $\frA(a)$  vorkommen. 
+
+Dagegen ist der Übergang von
+
+\vsk
+ $\frA(a) \seq \frB$ zu  $(Ex)\frA(x) \seq \frB$ 
+ 
+ nur unter der schärferen Voraussetzung zulässig.
+ 
+ Beispiel:
+ 
+ TBC
+
+68.)
+
+Erläuterung zu  $(x)\frA(x) \seq (Ex)\frA(x)$ 
+
+Implizite Voraussetzung im Sinne der Deutung: Der Individuenbereich enthält mindestens ein Ding.
+
+{\it Unterscheidung von der Aristotelischen Voraussetzung beim allgemeinen Urteil.}
+
+Bei Aristoteles folgt aus ``alle $A$ sind $B$'' der Satz ``einige $A$ sind $B$'' 
+
+also auch ``es gibt $A$''
+
+Schematisch dargestellt $(x)(A(x) \seq B(x)) \seq (Ex)B(x)$
+
+Diese Formel gilt aber für uns nicht (Verhütung eines Missverständnisses 
+
+Im Sinne von Aristoteles darf das allgemeine Urteil nicht so dargestellt werden
+
+(bei uns.)
+
+Die von uns gemachte Unterscheidung wünschenswert.
+
+Wir werden ableiten
+
+-formulas
+
+\hfill (69.
+
+Vorsetzen und Weglassen von Allzeichen.
+
+Gewinnung von Formeln aus solchen des Aussagenkalküls.
+
+-formulas
+
+Ebenso für die Seinszeichen. {\it Bemerkung über die Dualität!} Vertauschung der Seiten der Implikation ersetz von $(x)$ durch $(Ex)$ und umgekehrt.
+
+.formulas
+
+70.)
+
+-formulas
+
+{\it Entsprechendes für die Äquivalenz.} 
+
+
+\hfill (71.
+
+$\frA$ heisst in $\frB$ überführbar, wenn $\frA \sim \frB$ beweisbar.
+
+Eigenschaft der ``überführbar''. Reflexiv, symmetrisch, transitiv.
+
+TBC
+
+72.)
+
+Dieser Sachverhalt hängt wesentlich zusammen mit dem Auftrete der freien Variablen.
+
+Begriff: ``{\it deduktionsgleich}'' Art von Übereinstimmung. Klasseneinteilung in deduktionsgleiche. 
+
+Im Aussagenkalkül
+
+gibt es nur zwei Klassen, die der identischen Formeln und die übrigen.
+
+Die identischen Formeln sind einander nicht nur dedutkionsgleich, sondern auch durche einander ersetzbar.
+
+Allgemein: Je zwei ableitbare Formeln sind in einander überführbar.
+
+{\it Also regeln der Überführbarkeit.}
+
+-formulas
+
+\hfill (73.
+
+-formulas
+
+74.)
+
+Verteilung der All und Einszeichen auf die einzelnen Glieder. Ebenso bei der Disjunktion.
+
+Umkehrung : Voranziehen der Allzeichen bzw Einszeichen.
+
+TBC
+
+
+\hfill (75.
+
+Anwendung auf mehrere hinter einander folgenden Allzeichen bzw Seinszeichen.
+
+ZB
+
+-formulas
+
+{\it Negation.}
+
+-formulas
+
+Anwendung auf mehrere voran stehende Zeihen: TBC
+
+Herstellung der Normalform. Voranziehen der All und Seinszeichen.
+
+76.)
+
+{\it Rekapitulation.} Dreierlei Arten von Regeln.
+
+1) Einseitige Ableitbarkeit
+
+Übergang von  $\frA(a,b,c)$ zu  TBC
+
+2.) Gegenseitige Ableitbarkeit ``Deduktionsgleichheit
+
+TBC
+
+3.) Überführbarkeit. (Ableitbarkeit der Äquivalenz.)
+
+TBC
+
+\hfill (77.
+
+Beispiel zur Herstellung der Normalform.
+
+78.)
+
+-formulas
+
+\hfill (79.
+
+Zusammenstellung der Regeln. 1) Bindung der freien Variablen durch vorgesetzte Zeichen.
+
+-formulas
+
+2)
+ 
+ 
+ 3)
+ 
+ 4)
+ 
+ 5)
+ 
+ 6)
+ 
+ Hiermit Herstellung der Normalform.
+ 
+80.) \edl a bit unsharp\edr
+
+Anwendung auf Theorien. Beispiele.
+
+Beziehung  $a + b = c$. \ $\alpha(a,b,c)$
+
+TBC
+
+\hfill (81.
+
+TBC
+
+Geometrische Axiome. ${\it Pu}(x), {\it Gr}(x). {\it Inc}(x,y)$
+
+\vsk
+$(x)(y)({\it Inc}(x,y) \seq {\it Pu}(x)\,\&\,{\it Gr}(y))$
+
+\vsk
+$(x)(y)({\it Pu}(x)\,\&\,{\it Gr}(y) \seq (Ex)({\it Inc}(x,z)\,\&\,{\it Inc}(y,z))$
+
+\vsk
+$(x)(y)(z)(u)(x \neq y \,\&\,{\it Inc}(x,z)\,\&\,{\it Inc}(y,z)$
+
+\hskip 105pt $ \,\&\,{\it Inc}(x,u)\,\&\,{\it Inc}(y,u) \seq z = u$
+
+\vsk
+${\it Zw}(x,y,z). \hskip 30pt {\it Kg}(x,y;u,v)$
+
+------------------
+
+Frage der ``Widerspruchsfreiheit''. $\frA, \overline{\frA}$ nicht beide ableitbar.
+
+\vsk
+Würde? $(x)A(x), (x)(Ey)A(x,y)$ ersetzt durch $A$
+
+allerdings für Variablen mit verschiedene Argumentzahl verschiedene Variablen.
+
+82.)
+
+TBC
+
+----------------
+
+Einteilung in deduktionsgleiche Formeln:  $k$-zählig identisch.
+
+TBC
+
+{\it Heuristische Überlegung}: Da wir die Ausgangsformeln und Schemata des Prädikatenkalküls durch eine Art Grenzübergang aus den Formeln des Aussagenkalküls gewonnen haben, so müssen wir durch Anwendung der Formeln des Prädikatenkalküls auf endliche Individuenbereiche wieder Formeln des Aussagenkalküls zurück bekommen. 
+
+Worin besteht nun die ``Anwendung'' auf endliche Individuenbereiche. ZB zweizählige Bereiche. 1, 2.
+
+\vsk
+$(x)\frA(x)$ wird ersetzt durch $\frA(1)\,\&\,\frA(2)$
+
+\vsk
+$(Ex)\frA(x)$ wird ersetzt durch $\frA(1)\lor \frA(2)$
+
+Ebenso $(y)\frA(y)$ usw. Für $\frA(a)$ kann nach belieb $\frA(1)$ bzw $\frA(2)$ gesetzt werden!
+
+\hfill (83.
+
+Bei Primformeln schreiben wir für $A(1), B(2), B(1,2)$ usw kürzer $A_1, B_2, B_{12}$ usw
+
+Eine Formel des Prädikatenkalküls heisst zweizählig identisch, wenn sie bei jede solche Ersetzung in eine identische Formel übergeht, das heisst identisch in in den? Variablen $A,B,A_1,A_2,B_2$ usw. . . 
+
+Zunächst Beispiel: 
+
+-formulas
+
+Nun allgemeine Überlegung: Betrachtung der Ausgangsformeln und Schemata.
+
+\vsk
+$(x)A(x) \seq A(a)$
+
+\vsk
+$A_1\,\&\,A_2  \seq A_1$
+
+\vsk
+$A_1\,\&\,A_2  \seq A_2$
+
+Bei dem Schema hat man: Es sei $\frA \seq \frB(1), \frA \seq \frB(2)$ zweizählig identisch, so auch  $\frA \seq \frB(1)\,\&\, \frB(2)$
+
+84.)
+
+Einer Einsetzung entspricht nach der Umformung wieder eine Einsetzung. 
+
+Ebenso dem Schlu\ss schema wieder ein Schlu\ss schema.
+
+Es ergibt sich also: Jede im Prädikatenkalkül ableitbare Formel ist zweizählig identisch. Nach der? Methode ergibt sich, dass jede Formel $k$-zählig identisch ist, wenn $k$ eg? eine Anzahl ist. 
+
+Es gilt aber nicht die Umkehrung; Denn es gibt $k$-zählige identische Formeln die nicht $(k + 1)$-zählig identisch, also gewiss nicht ableitbar sind.
+
+Dagegen ist jede $(k + 1)$-zählig identische Formel auch $k$-zählig identisch. Denn die $k$-zählige Umformung entsteht aus der $(k + 1)$-zähligen, in dem für jede Variable, in welcher $k + 1$ als Index vorkommt die Variablen eingesetzt hat, weil  stets anstelle von $(k + 1)$ da Index 1 steht.
+
+Beispiel: $(Ex)(A(x)\,\&\,B(x)\,\&\,(Ex)(A(x)\,\&\,\overline{B(x)}) \seq (x)A(x)$
+
+\vsk
+$(A_1\,\&\,B_1)\! \lor\!  (A_2\,\&\,B_2 \& )\  \& \ (A_1\,\&\,\overline{B_1}) \! \lor \! (A_2\,\&\,\overline{B_2}) \seq A_1\,\&\,A_2$
+
+Diese ist die zweizählige Umformung setzen wir hier für $A_2 \sim A_1$, für $B_2 \sim B_1$, und lassen wir doppelte Konjunktions- und Disjunktionsglieder weg, so bekommen wir gerade die einzählige Umformung.
+
+\hfill (85.
+
+Unsere obige Überlegung zeigt zugleich: Nehmen wir zu den Ausgangsformeln des Prädikatenkalküls noch gewisse $k$-zählig identische Formeln hinzu, so sind die abgeleiteten Formeln wieder $k$-zählig identisch.
+
+Folgerung: Ist eine Formel mit einer $k$-zähligen identischen Formel deduktionsgleich, so ist sie sebst $k$-zählig identisch. 
+
+Weitere Folge: Es gibt unendlich viele verschiedene Klassen von deduktionsgleiche Formeln. Nämlich die $(k+1)$-zählig identischen Formeln bilden nur einen Teil (echten Teil)  der $k$-zählig identischen Formeln. Ist von zwei Formeln die eine  
+$(k+1)$-zählig, die andere aber nur $k$-zählig identisch, so gehören sie zu verschiedenen Klassen.
+
+Begriff ``im endlichen identisch''. Im allgemeinen nicht entscheidbar. 
+
+Aber es gilt der Satz: Jede ableitbare Formel des Prädikatenkalküls ist im endlichen identisch. Der Satz ist nicht umkehrbar. Nur für den einstelligen Prädikatenkalkül.
+
+Diesen Satz über den einstelligen Kalkül werde ich später beweisen.
+
+Dass der allgemeine Satz nicht gilt zeigt sich am einfachsten in folgenden Fall:
+
+\vsk
+$(x)\overline{A(x,x)} \,\&\, (x)(y)(z)(A(x,y) \,\&\, A(y,z) \seq A(x,z))$
+
+\hskip 80pt $ \seq (Ex)(y))\overline{A(x,y)} $
+
+86)
+
+-formulas
+
+\hfill (87.
+
+-formulas
+
+Andrerseits aber: Wäre die Formel ableitbar, so konnte sie auch auf die Beziehung $<$ bei den Zahlen angewendet werden:
+
+\vsk
+$(x)\overline{<\hskip -3pt (x,x)}$ ist erfüllbar. Ebenso $(x)(y)(z)($$<$$(x,y)\, \& <$$(y,z)$
+
+\hskip 200pt $ \seq \, <$$(x,z)$
+
+Es würde also folgen $(Ex)(y)\overline{<\hskip -3pt (x,y)}$
+
+``Es gibt eine Zahl, zu der es keine grössere gibt.''
+
+
+88.)
+
+Es gibt also Formeln, die nur im endlichen allgemein gelten. (Hierbei stillschweigende Voraussetzung, dass die unendliche  Zahlenreihe nicht widerspruchsvoll.)
+
+Man kann auch ohne anschauliche Benutzung der Zahlenreihe als Individuenbereich zeigen, dass die obige im endlichen identische Formel nicht im Prädikatenkalkül abgeleitet werden kann. (Gewissermassen ist hiermit ein Nachweis für die Möglichkeit des Unendlichen gegeben.)
+
+{\it Erweiterung der Betrachtung.} \edl set-theoretical semantics for predicate logic\edr
+
+Deutung der Formeln unter dem Gesichtspunkt der Wahrheitswerte. 
+
+Wert für $A$ entweder ``wahr'' oder ``falsch''.
+
+Was ist Wert für $A(a)$ bei {\it variable a}? {\bf Wertverlauf}.
+
+$a$ durchläuft die Dinge des Individuenbereichs. Für jeden hat $A(a)$ entweder den Wert ``wahr'' oder ``falsch''. ``{\it Logische Funktion}''. $\psi(a)$
+
+Zusammensetzung von logische Funktionen 
+
+$\Phi(a) \,\&\, \Psi(a)$
+
+$\Phi(a) \lor \Psi(a)$ $\overline{\Phi(a)}$
+
+$(x)\Phi(x)$ hat eindeutig den Wert ``wahr'' oder eindeutig den Wert ``falsch''
+
+Ebenso $(Ex)\Phi(x)$
+
+{\it Mengentheoretische Deutung.} Gesamtheit der Dinge, für welche $\Phi$ wahr ist: $\varphi$
+
+
+\hfill (89.
+
+Der Negation entspricht die {\it Komplement-Menge.} 
+
+Der Konjunktion entspricht der ``Durchschnitt'', der Disjunktion die ``Vereinigungsmenge''.
+
+$(x)(\Phi(x) \seq \Psi(x))$ hat den Wert wahr dann und nur dann, wenn $\varphi$ eine Teilmenge von $\psi$ ist.\footnote{\ Added in margin: $(Ex)(\Phi(x)\,\&\,\Psi(x))$}
+
+$(x)(\Phi(x) \sim \Psi(x))$ hat den Wert wahr dann und nur dann, wenn $\varphi$ mit $\psi$ identisch ist.
+
+
+
+Einer logischen Funktion von zwei Argumente entspricht eine Menge von Paaren
+
+ZB $<$$(a,b)$ im Bereich der positiven ganzen Zahlen 1, 2, 3, \dots dieser logischen Funktion entspricht die Menge der Paare $(m,n)$, bei welchen $m$ kleiner ist als $n$.
+
+$(x)(Ey)\Phi(x,y)$ hat den Wert wahr dann und nur dann, wenn in der zugehörigen Menge $\varphi$ von Paaren jedes Ding mindestens einmal als erstes Element vorkommt.
+
+Begriff ``allgemeingültig'', bzw ``identisch wahr'' ``erfüllbarkeit.''
+
+Hier ist die Allgemeingültigkeit nicht ohne weiteres entscheidbar, sondern bildet von Fall zu Fall ein Problem. Entscheidungsproblem.
+
+Wenn eine Formel allgemeingültig ist, so ist ihre Negation nicht erfüllbar, wenn eine Formel erfüllbar ist, so ist ihr Gegenteil nicht allgemeingültig.
+
+
+90.)
+
+Abhängigkeit von dem Individuenbereich. Wir kommen für endliche Individuenbereiche zurück uf den Begriff $k$-zählig identisch.
+
+Übergang von der Axiomatik zum Entscheidungsproblem.
+
+Beispiel:  ${\it Pu}(x), {\it Gr}(x), {\it Inc}(x,y), x = y$
+
+\vsk
+$x = x$
+
+\vsk
+$x = y \seq ({\it Pu}(x) \seq {\it Pu}(y))$
+
+\vsk
+$x = y \seq ({\it Gr}(x) \seq {\it Gr}(y))$
+
+\vsk
+$x = y \seq ({\it Inc}(x,z) \seq {\it Inc}(y,z))$
+
+\vsk
+$x = y \seq ({\it Inc}(z,x) \seq {\it Inc}(z,y))$
+
+\edl projective diagram\edr
+
+$\frA_1, \dots, \frA_k$ Axiome $\frS$ Satz.
+
+Zunächst Frage der Beweisbarkeit von $\frS$, und zwar im Sinn der Ableitung durch den Prädikatenkalkül. Gleichbedeutend mit der Ableitbarkeit von $\frA_1\,\&\, \dots \&\, \frA_k \seq \frS$, falls die $\frA_{\nu}$ keine freien Variablen enthalten.
+
+\vsk 
+statt {\it Pu} Variable $A(x)$
+
+\vsk 
+statt {\it Gr} Variable $B(x)$
+
+\vsk 
+statt {\it Inc} Variable $C(x,y)$
+
+\vsk 
+statt =  Variable $D(x,y)$
+
+``Abhängigkeit'' in einem weiteren Sinn. Ausschaltung der Bedeutung der Bezeichnungen.
+
+Also Allgemeingültigkeit von
+
+\vsk
+$\frA_1\,\&\, \dots \&\, \frA_k \seq \frS$
+
+
+
+Frage der Vollständigkeit unserer Regeln. Nur empirisch ausprobiert.
+
+Wir können in der Tat die Schlüsse der elementaren Geometrie  durch den Prädikatenkalkül ausführen. 
+
+\hfill (91.
+
+Wir würden? nun entsprechend dem Fall beim Aussagenkalkül einen Satz  zu haben wünschen, welches besagt, dass die (für jeden Individuenbereich) identisch wahren Formeln mit den beweisbaren Formeln zusammenfallen. Der Beweis dieses Satzes gelangt nur für die Teilbereiche, für die wir das Entscheidungsproblem lösen können. (Zunächst auch Unschärfe der Fragestellung; bzw transfinite Voraussetzung.) (Bisher ist aber das Entscheidungsproblem nur für solche Bereiche gelöst, in denen der Satz gilt, dass jede beweisbare Formel da? endlichen identisch ist.)
+
+Nachtrag des Beweises für den obigen Satz: Allgemeiner:
+
+Es sei mit Hilfe von $\frA$ doe Formel $\frB$ ableitbar, und zwar hat man eine solche Ableitung, in der für keine in $\frA$ vorkommende Variable eine Einsetzung statt findet, noch auch eine in $\frA$ vorkommende (bzw mit ihn gleichlautende) Variable Allvariable des Schemas für $(x)$ oder $(Ex)$ verwendet wird.
+
+Dann ist $\frA \seq \frB$ eine ableitbare Formel (die Umkehrung gilt {\it ohne der in der? Voraussetzung hinzu gefügten Beschränkungen.})
+
+Voraussetzen bei der Einsetzung, bei das Schlu\ss schema.
+
+Bei den Schritten? für $(x)(Ex)$ 
+
+\vsk
+$\frA \seq (\frS \seq \frT(a)) \hskip 30pt \frA \seq (\frT(a) \seq \frS)$
+
+\hsk
+$\frA \seq (\frS \seq (x)\frT(x)) \hskip 30pt \frT(a) \seq (\frA \seq \frS)$
+
+\hsk
+$(Ex)\frT(x) \seq (\frA \seq \frS)$
+
+\hsk
+$\frA \seq ((Ex)\frT(x) \seq \frS)$
+
+
+
+92.)
+
+Einfachster Fall des Entscheidungsproblems. Wir können immer annehmen, dass die Formel keine freien Variablen enthält.
+
+\vsk
+$(x)(y)(z)\frA(x,y,z) \hskip 30pt \frA(1,2,3)$
+
+$\frA$ sei ein Ausdruck ohne All und Seinszeichen
+
+Rekapitulation: Zwei Wege zum Entscheidungsproblem.
+
+1) Inhaltliche Auffassung des Prädikatenkalküls.
+
+Frage, wenn eine Formel identisch wahr. Logische Funktionen (bzw Mengen). Wir bekommen so eine Art elementare Mengenlehre. Aber auch Mengen von Paaren von Tripeln und so weiter.
+
+Mengenoperationen: Vereinigungsmenge, Durchschnitt, Komple\-ment\-menge.
+
+Aussage: Menge leer, nicht leer, Komplementmenge leer, nicht leer.
+
+\vsk
+$\overline{(Ex)}\Phi(x) \hskip 8pt (Ex)\Phi(x)  \hskip 8pt (x)\Phi(x) \hskip 8pt \overline{(x)}\Phi(x)$
+
+Auswertung der Formeln.
+
+2. Ausgehen von der Axiomatik. $\frA_1, \dots, \frA_k$ Axiome 
+
+Ableitbarkeit von $\frS$.  ${\it Pu}, {\it Gr}, =, {\it Inc}$
+
+An Stelle der Axiome nur solche ohne freie Variablen gesetzt werden.
+
+Statt dessen auch Frage, ob die Formel identisch wahr.
+
+Duale Bezeichnung: Allgemeingültigkeit, Erfüllbarkeit. 
+
+Problem der Abhängigkeit = Problem der Allgemeingültigkeit
+
+Problem der Unabhängigkeit \hskip 4pt$_{\Big \}}$
+
+\vskip -21pt
+\hskip 160pt = Problem der Erfüllbarkeitkeit
+
+\vskip -8pt
+Bzw der Widerspruchsfreiheit
+
+\hfill (93.
+
+Beispiel: 
+
+TBC
+
+94.)
+
+TBC
+
+Allgemeine Bemerkung: Wenn eine Formel identisch wahr ist mehr als $k$-zähligen Individuenbereich, so auch für einen $k$-zähligen.
+
+$1, 2, \dots, k$ Entsprechender Satz für Erfüllbarkeit.
+
+-formulas
+
+\hfill (95.
+
+Allgemeine Resultate.
+
+Jede Formel ist Deduktionsgleich mit einer solchen, wo die vorne stehenden All-Zeichen sämtlich auf das vorne stehende Eins-Zeichen folgen. {\it Satz von Skolem}.
+
+Hilfsbetrachtung: 
+
+TBC
+
+96.)
+
+TBC
+
+So können sukzessiv alle Allzeichen hinter der Seinszeichen gebracht werden, so dass man schliesslich eine Formel von der gewünschten Beschaffenheit erhält.
+
+Duale Auffassung: Jede Formel kann in Hinsicht auf der Erfüllbarkeitgleichgesetzt werden mit einer solchen
+
+\hfill (97.
+
+Formel, in welcher die all und Seinszeichen alle vorne stehen und die Allzeichen sämtlich {\it vor den Seinszeichen stehen}.
+
+
+Folgerung: Satz von Löwenheim. S. 98.
+
+Zerlegung in elementare Formeln. Betrachtung der zuinnerst stehenden Allzeichen und Seinszeichen. 
+
+Der Ausdruck hinter den Allzeichen kann in eine konjunktive, der hinter den Seinszeichen in disjunktive Normalform gebracht werden.
+
+$(x)(\frA(x)\,\&\,\frB)$ ist überführt wie in $(x)\frA(x)\,\&\,\frB$
+
+
+$(x)(\frA(x)\,\&\,\frB(x))$ ist überführt wie in $(x)\frA(x)\,\&\,(x)\frB(x)$
+
+Schliesslich $(x)(A(x) \lor \overline{B(x)} \lor \dots \lor)$
+
+Erleds? Allzeichen. Entsprechend ``Erledigung'' der Seinszeichen. Bestandteil $(Ex)(\overline{A(x)}\,\&\dots )$
+
+In den Formeln für ``barbara'' und ``darii'' liegt eine solche Zerlegung bereits vor.
+
+Nun Überführung der ganzen Formel in konjunktive Normalform. Jedes Konjunktionsglied muss allgemeingültig sein. Das ist notwendig und hinreichend für die Allgemeingültigkeit. Ein Disjunktionsglied aber lässt sich auf die Form bringen.
+
+\vsk
+$(x)(y)\dots (u)(Ev)\frA(x,y,\dots,u,v)$
+
+Damit ist das Problem gelöst.
+
+98.)
+
+Beispiel:
+
+TBC
+
+Anwendung des Skolemschen Hilfssatzes auf den Satz von Löwenheim.
+
+Betrachtung eines Beispiels:
+
+TBC
+
+
+
+100.)
+
+TBC
+
+{\it Satz über Erfüllbarkeit im Endlichen}
+
+Jede Formel des einstelligen Prädikatenkalküls, die überhaupt erfüllbar ist, ist schon im Endlichen erfüllbar. Gleichbedeutend mit: Jede im Endlichen identische Formel des einstelligen Prädikatenkalküls ist allgemeingültig. (Wir haben bereits bewiesen, dass jede im Endlichen identische Formel des einstelligen Prädikatenkalküls sogar {\it ableitbar} ist. Aber mit noch einfachere Überlegung.)
+
+Die vorkommenden Formelvariablen mit einem Argument seien $P, Q, \dots , T$ in der Anzahl $k$ Erfüllung durch Funktionen $\Phi, \Psi, \dots, \Omega$. Mögliche Wertverteilungen $2^k$ Einteilung in Klasse. Erfüllbarkeit für einen höchstens $2^k$ zähligen Individuenbereich.
+
+\hfill (101.
+
+Bericht über die Untersuchung von Ackermann. Fall $(Ex)(y)$ für die Allgemeingültigkeit.
+
+Bemerkung: Wenn eine Formel $(Ex)(y)\frA(x,y)$ für den Bereich von mindestens 4 Individuen allgemeingültig ist, so gilt dasselbe von derjenigen Formel, welche man erhält, wenn man in der ausgezeichneten konjunktive Normalform von $\frA(x,y)$ nur die Komponente? $A(x,x),A(y,y), B(x,x),B(y,y)$ usw beibehält.
+
+Damit Zurückführung auf den Fall des einstelligen Prädikatenkalküls.
+
+Bei weniger? als 4 Individuen stimmt das nicht mehr.
+
+Beispiel: TBC
+
+Hinzunahme der Identität. TBC
+
+102.)
+
+TBC
+
+Noch einmal erinnern an die Beziehung zur Axiomatik.
+
+Ein Axiomensystem heisst ``kategorisch'', wenn von zwei Formeln $\frF, \overline{\frF}$, die nur die Begriffe der Theorie enthalten, beim vorwahl?-lassen der Grundprädikate nur eine in Verbindung mit den Axiomen erfüllbar ist. Das heisst entweder $\frA\,\&\,\frF$ oder $\frA\,\&\,\overline{\frF}$ ist nicht erfüllbar.
+
+\hfill (103.
+
+Das heisst, das System ist kategorisch, wenn TBC
+
+
+{\it Axiomensystem der Mengenlehre}
+
+104.)
+
+Diese Formel ist ableitbar aus dem Aussonderungsaxiom.
+
+Man hat dazu nur für $A(y)$ einzusetzen:
+
+TBC
+
+Mit allem bisherigen kommt man noch nicth über das Endliche hinüber.
+
+Unendlichkeitsaxiom:
+
+
+-formulas
+
+{\it Axiome erster Stufe!}
+
+TBC
+
+Dann (heuristisch): Wir betrachten die Menge derjenigen Elemente von $\frD$, welche die Eigenschaft $A$ haben. Diese ersetzt die Eigenschaft $\frE$.
+
+\hfill (105.
+
+YBC
+
+Funktion von zwei Variablen: Menge, deren Elemente Paare sind, wobei das erste Ding des Paares seinerseits ein Paar ist.
+106.)
+
+TBC
+
+{\it Beweise bei Dedekind}: ``Was sind und was sollen die Zahlen''
+
+Nun weiteres Verrfahren: Man nehme den zu $n$ gehörigen Funktionswert $f(n)$ und bilde das Paar $(n,f(n))$. Die Menge dieser Paare bildet eine Teilmenge der Menge aller Zahlenpaare. (Aussonderungsaxiom!) Sie hat überdies die Eigenschaft einer {\bf Funktion}.
+
+\hfill (107.
+
+Zu jeder Zahl $a$ gehört bei festem $\frA$ eine solche Funktion.
+
+Insbesondere
+
+TBC
+
+108.)
+
+{\it Abzählbarkeit.} {\it Ersetzungsaxiom:}
+
+-formulas
+
+TBC
+
+{\it Begriff: dasjenige welches. ?? Symbol.}
+
+Reduktion auf der {\it ersten Stufe.} Kodifikation des Axiomensystems der Mengenlehre.
+
+\hskip 50pt {\it Vgl. nachher Verbesserung auf S. 111!}
+
+Dreierlei Arten von Gegenstände: 1) Eigentliche Dinge $A$-Dinge.
+
+2) Paare, $B$-Dinge. 3) Mengen, $\Gm$-Dinge.
+
+Bemerkung: Die Paare können Paare von $A$-Dinge oder von $B$-Dinge sein.
+
+Die Mengen können Mengen von $A$-Dinge oder von $B$-Dinge sein.
+
+I.
+
+``{\it Grund-Axiome}'' über die $A$-Dinge. 
+
+TBC
+
+\hfill (109.
+
+TBC
+
+II. {\it Axiome über die B-Dinge:}
+
+TBC
+
+III. {\it Axiome über die $\Gm$-Dinge:}
+
+TBC
+
+110)
+
+\hfill (111.
+
+112.)
+
+Es braucht nur noch gefordert zu werden
+
+TBC
+
+
+---------------------
+
+Eventuell noch Hinzunahme des Axioms von Neumann: In jede nicht leere Menge $a$ gibt es ein Element, das keine Elemente von $a$ als Elemente enthält.
+
+--------------
+
+Definition von Ordnungszahlen: Eine Ordnungszahl ist eine Menge $a$, von welcher $b$ dann und nur dann Element ist, wenn $b$ eine vollzählige echte Teilmenge von $a$ ist.; ``Vollzählig'' heisst eine Menge, wenn sie zugleich mit jede Element $c$ auch die Elemente von $c$ zu enthalten hat. 
+
+Im Fall der Hinzunahme des Vorhand? genannten Axioms von Neumann genügt folgende Definition: Eine Ordnungszahl ist eine Menge, wenn sie selbst, sowie jedes ihrer Elemente vollzählig ist. 
+
+
+\hfill (113.
+
+Überleitung?: Die Mengenlehre hatten wir betrachtet als Anwendung der Logik der ersten Stufe im Zusammenhang mit dem Satz von Löwenheim. Jetzt wollen wir zu der {\it zweiten Stufe} der Logik übergehen.
+
+Ich erinnere an den früheren ??: Wenn aus $\frA$ eine Formel $\frS$ abgeleitet werdenkann, so ist $\frA \seq \frS$ eine ableitbare Formel, falls keine in $\frA$ vorkommenden freien Variablen in der Ableitung von $\frS$ zur Einsetzung oder für das Schema des Allzeichens oder Seinszeichens angewendet ist, insbesondere also wenn $\frA$ kerine freien Variablen enthält.
+
+Auf diesen Satz beruht die Überführung der Frage der Beweisbarkeit eines Satzes einer Thoerie in ein Entscheidungsproblem.
+
+Dabei benutzten wir, dass wir Axiome einer Thoerie der ersten Stufe stets ohne frei Individuenvariablen schreiben können. Treten aber freie Formelvariablen auf, so versagt diese Methode.
+
+
+
+Was dürfte uns gedrängen?, gebundene Formelvariablen einzuführen.
+
+$X, X(\cdot), X(\cdot \cdot)$ usw. Bemerkung über das Weglassen der Argumente bei dem All und Eins-Zeichen.
+
+Beispiel: $a = b \seq (A(a) \seq A(b))$
+
+ $a = b \seq (X(a) \seq X(b))$
+
+
+114.)
+
+Wir müssen nun Regeln für das Operieren mit gebundenen Variablen haben. Analogie zu dem Verfahren bei freien Variablen.
+
+Nur ein Unterschied: Die Formel
+
+\vsk
+$x)A(x) \seq A(a)$
+
+können wir nicht übertragen, weil wir eine freie Formelvariable nicht als Argument einer Formelvariablen zulassen. Daher etwas andere Auffassung.
+
+Regel: 
+
+TBC
+
+\hfill (117.
+
+Entsprechendes Verfahren bei Dedekind. 
+
+Bereich \quad Beziehung $Sq(x,y)$, ``auf $x$ folgt $y$''. Eigenname 0.
+
+Axiome : Die Beziehung $Sq$ ist umkehrbar eindeutig. 
+
+$(x)\overline{Sq(x,0)}$. \quad  $(x)(Ey)Sq(x,y)$
+
+(Oder ohne Eigennamen: $(Ey)(x)\overline{Sq(x,y)}$.)
+
+\npar
+{\it Nur noch Axiom der vollständigen Induktion}
+
+$A(0)\,\&\, (x)(y)(A(x)\,\&\,Sq(x,y) \seq A(y)) \seq A(a)$
+
+\npar
+Dedekind verfährt hier so, dass er diese Formel nicht als Axiom sondern zur Definition des Zahl eins nimmt;
+
+Die Formel besagt zunächst: ``Wenn $a$ eine Zahl ist, so soll diese für alle $A$ gelten;'' Nun nehmen wir die Umkehrung: ``Wenn dieses für alle $A$ gilt, so soll $a$ eine Zahl sein''. Dazu müssen wir {\it die Variable A binden}.
+
+Wir bekommen  
+
+\vsk
+$Z(a) \sim (X)[X(0)\,\&\, (x)(y)(X(x)\,\&\, Sq(x,y) \seq X(y)) \seq X(a)]$
+
+Nun kann man ableiten $Z(0)$
+
+Ferner $(x)(y)(Z(x)\,\&\, Sq(x,y) \seq Z(y))$
+
+bzw. $Z(a)\,\&\, Sq(a,b) \seq Z(b))$.
+
+118.)
+
+Formulierbarkeit der Fragen und Sätze betreffend das Entschei\-dungs\-problem.
+
+\npar
+Die Allgemeingültigkeit der Formel $(x)(A(x) \lor \overline{A(x)}$ wird dargestellt durch die Formel  $(X)(x)(X(x) \lor \overline{X(x)}$
+
+Erfüllbarkeit von $(x)A(x)$ durch $(EX)(x)X(x)$.
+
+Diese beiden Formeln sind {\it beweisbar.} Von der ersten ist das ohne Weiteres klar; von der zweiten  erkennt man es so: Erst? haben wir die Formel 
+
+\hsk
+$(y)A(y) \seq (EX)(x)X(x)$
+
+Für $A(c)$ setzen wir nun ein $A(c) \lor \overline{A(c)}$, dann steht links  $(y)(A(y) \lor \overline{A(y)}$ Die Formel ist aber ableitbar, so dass das Vorderglied weg gelassen werden kann. 
+
+An Stelle der vorigen Behauptung der Allgemeingültigkeit bzw der Erfüllbarkeit haben wir jetzt die {\bf Beweisbarkeit} der entsprechenden Formel mit gebundenen Formelvariablen. 
+
+Wir können jetzt auch den Begriff der {\it Deduktionsgleichheit} entbehren.  
+
+Statt zu sagen $\frA(A,B,a)$ ist deduktionsgleich mit $\frB(A,B,C,a,e)$ haben wir jetzt die Äquivalenz 
+
+\hsk
+ $(X)(Y)(x)\,\frA(X,Y,x) \sim (X)(Y)(Z)(x)(y)\frB(X,Y,Z,x,y)$
+ 
+ 
+ Beispiel: $A$ ist deduktionsgleich mit $A\,\&\,B$
+ 
+ \hsk
+ $(X)X \sim (X)(Y)(X\,\&\,Y)$.
+
+\hfill (119.
+
+\hskip 62pt $(X)X \seq A$
+
+Einsetzung: $(X)X \seq A\,\&\,B$
+
+\hskip 58pt $(X)X \seq (X)(Y)(X\,\&\,Y)$
+
+\hskip 56pt $(X)(Y)(X\,\&\,Y) \seq A\,\&\,B$
+
+\hskip 101pt$A\,\&\,B \seq A$
+
+\hskip 56pt$\overline{(X)(Y)(X\,\&\,Y) \seq A}$
+
+\hskip 132pt $\seq (X)X$
+
+Die Deduktionsgleichheit von $A(a)$ mit $(x)A(x)$ stellt sich dar durch: 
+
+\hsk
+$(X)(x)X(x) \sim (X)(x)X(x)$
+
+Wird also ganz selbstverständlich. Aber wir haben auch die Deduktionsgleichheit von   $(x)A(x)$mit  $(Ex)A(x)$
+
+\hsk
+$(X)(x)X(x) \sim (X)(Ex)X(x)$
+
+Wir wollen? zB ableiten
+
+\hsk
+$(X)(Ex)X(x) \seq (X)(x)X(x)$
+
+\hsk
+$(X)(Ex)X(x) \seq (Ex)A(x)$
+
+\hsk
+$ \seq (Ex)(A(x) \lor \overline{A(x)})$
+
+\hsk
+$(x)(\overline{A(x)} \lor A(x)) \lor (X)(x)X(x)$
+
+bzw $(Ex)(A(x) \lor \overline{A(x)}) \seq (X)(x)X(x)$
+
+Somit ergibt sich durch den Kettenschluss 
+
+\hsk
+$(X)(Ex)X(x) \seq (X)(x)X(x)$
+
+Allgemeineres: $\frA(A,B)$ sei eine Formel in der $A, B$ die einzigen Formelvariablen sind und worin keine freien Individualvariablen auftreten. Wir haben:
+
+\hsk
+$\overline{(X)}(Y)\frA(X,Y) \sim (EX)(EY)\overline{\frA(X,Y)}$
+
+\hsk
+$\overline{(EX)}(EY)\frA(X,Y) \sim (X)(Y)\overline{\frA(X,Y)}$
+
+Damit haben wir die Beziehungen zwischen Erfüllbarkeit und Allgemeingültigkeit. (in der nicht allgemeinen FOrm, sondernmit $\frA$ alsovon Fall zu Fall ausgedrückt.)
+
+
+
+
+
+120.) \edl a bit unsharp\edr
+
+Verallgemeinerung der Fragestellung des Entscheidungsproblems.
+
+formulieren wie folgend
+
+\hsk
+$(X)(EY)(x)(\overline{X(x)} \lor \overline{Y(x)}) \,\&\,(X(a) \o9r Y(a))$
+
+Wir können jetzt unser voriges Problem, ob jede allgemeingültige Formel der ersten Stufe beweisbar ist dahin präzisieren: Wenn eine Formel der ersten Stufe (mit keine? freien Formelvariablen) auf der zweiter Stufe beweisbar ist, ist sie dann auch auf der ersten Stufe beweisbar?
+
+Frage der Endlichkeit und Unendlichkeit.
+
+\hsk
+$(EY)[(x)\,\overline{Y(x,x)} \,\&\,(x)(y)(z)(Y(x,y)\,\&\,Y(y,z) \seq Y(x,z))$
+
+\hskip 150pt $\&\,(x)(Ey)Y(x,y))]$
+
+Andere Darstellung: Es gibt eine umkehrbare Abbildung auf einer echten Teilmenge.
+
+\hsk
+$(EY)\{(Ex)(y)\,\overline{Y(y,x)} \,\&\,(x)(y)(z)[Y(x,y)\,\&\,Y(y,z) \seq Y(x,z)]$
+
+\hskip 150pt $\&\,(x)(Ey)Y(x,y))\}$
+
+Abzählbarkeit:
+
+\hsk
+\hind
+$(EY)[$Umk.\,eind.$(Y)\,\&\,(Ex)(y)\overline{Y(y,x)}\,\&\,(x)(Ey)Y(x,y) \,\&$ vollst. 
+  Ind. $(Y)$ für alle $X$\footnote{\ An arrow points at the bottom of the next page, with the text ***}
+
+Äquivalenz zweier Mengen, alle Formeln für die zugehörige Prädikate.
+
+\hfill (121
+
+Frage der Äquivalenz der verschiedenen Definitionen
+
+Es gibt eine Funktion ''-formula
+
+Existenz der ?? in der Zahlentheorie: 
+
+-formula
+
+122.)
+
+-formula
+
+Wird noch hinzu genommen $(x)(Ey)Y(x,y)$, so haben wir unendlich -- abzählbar-
+
+Wird noch hinzu genommen $(Ex)(y)\overline{Y(x,y)}\,\&\,(Ex)(y)\overline{Y(y,x)}$, so haben wir Endlichkeit.
+
+\hfill (123.
+
+Durch die Einführung der gebundenen Formelvariablen bekommen wir die Möglichkeit zu mannigfaltige Bildungen-
+
+Beziehungen zwischen Dingen des Individuenbereichs:
+
+\hsk
+$(X)(X(a) \seq X(b))$
+
+Beziehung zwischen Prädikate =.
+
+Zunächst auf der ersten Stufe schon Eigenschaften (Prädikate) von Prädikate, Beziehungen zwischen Prädikate.
+
+\hsk
+$(x)(A(x) \seq B(x))$
+
+\hsk
+$(x)(y)(A(x,y) \sim B(x,y))$
+
+\hsk
+$(x)(y)(ABx,y) \sim A(x,y))$
+
+Jedes Axiomsystem der ersten Stufe lässt sich auffassen als eine solche Beziehung zwischen den variablen Prädikate. Mit Hilfe der Identität definierte Eigenschaften von Prädikate.
+
+\hsk
+$\frT\frr\fra\frn\frs_{x,y}A(x,y)$
+
+\hsk
+$\frE\fri\frn\frd_{x,y}A(x,y)$
+
+\hsk
+$\frU\frm\frk\fre\fri\frn\frd_{x,y}A(x,y) \sim \frE\fri\frn\frd_{x,y}A(x,y)\,\&\,\frE\fri\frn\frd_{x,y}A(y,x)$
+
+\hsk
+$\frE\fri\frn\frd_{x,y}A(x,y)\,\&\,(x)(Ey)A(x,y)$
+
+\hskip 50pt $\sim F(x,y)\,A(x,y)$
+
+
+124.)
+
+-formulas
+
+Definition der Unendlichkeit des Individuenbereichs:
+
+-formulas
+
+
+Andere Definition
+
+-formula\footnote{\ Übergang von der zweiten Unendlichkeitsdefinition zur ersten gleichbedeutend mit der Einführung des Begriffs ``$<$'' in der Dedekindschen Zahlentheorie.} 
+
+Die Forderung kann so abgesprochen werden, dass sie sich ohne Anwendung der Identität ausdrücken lässt
+
+Nämlich statt
+
+-formulas
+
+\hfill (125.
+
+Begriff der ``Kette''
+
+$b$ gehört zu der Kette von $a$ 'formulas
+
+Hauptdefinition von ``höchstens abzählbar'' für den Individuenbereich.
+
+-formula
+
+ Anzahlen? als Eigenschaften von Prädikate.
+
+{\it Urleitungsformeln?}. Entsprechende Verrallgemeinerung.
+
+-formulas
+
+Dedekindscher Schnitt, Zahlen der zweiten Zahlenklasse.
+
+Wohlordnung.
+
+Axiomatik Isomorphie.
+
+\pagebreak
+References
+
+A. Troelstra [1990], On the early history of intuitionistic logic, Mathematical logic
+(P. Petkov, editor), Plenum Press, pp. 3--17.
+\end{document}

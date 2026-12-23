@@ -1,0 +1,15 @@
+# third-party / heavy
+rocm-venv/
+.cache/
+data/
+models/
+*.pt
+*.ckpt
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# supplied source material (large binaries; see SOURCES.sha256)
+*.pdf
+PB-Lect*/
+Schiff/
+# keep small compiled reports if explicitly added with -f
