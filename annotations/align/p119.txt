@@ -1,0 +1,28 @@
+# page 119 (block [119]) -- aligned by hand (Claude), 2026-12-23
+# Upper half in two columns separated by a vertical stroke: left a derivation (tokens 0-8), right running text with
+# formulas (tokens 9-43).  The segmented lines 1-10 run across BOTH columns, so most of them carry a left-column
+# formula followed by right-column text; token ranges are given left column first.
+# Transcription vs ink: tokens 43 and 46 have "\lor" where the manuscript clearly has "&": (Ex)(A(x) & A-bar(x)).
+0 X            # page number "119."
+1! 9-12        # left: a struck-out sign and struck-out formula "A -> A&B" (no token); right: Die Deduktionsgleichheit von A(a)
+2! 13-19       # left: struck-out formula "(X)X -> A" with a rule under it (no token); right: mit (x)A(x) stellt sich dar durch:
+3! 0,20,21     # left: (X)X -> A, a following "&B" struck out; right: (X)(x)X(x) ~ (X)(x)X(x) (last X corrected); below its start the outline "Wird" (21) of the next row is cut into this image
+4! 22-25       # also ganz selbstverständlich .  -- starts with a small blotted sign without token; "Wird" (21) is in the image of line 3
+5 1-3,26-32    # left: Einsetzung (outline corrected at the top) : (X)X -> A&B; right: Aber wir haben auch die Deduktionsgleichheit von
+6 4,33-35      # left: (X)X -> (X)(Y)(X&Y); right: (x)A(x) mit (Ex)A(x)
+7! 5,36        # left: (X)(Y)(X&Y) -> A&B; right: (X)(x)X(x) ~ (X)(Ex)X(x); below it fragments of the next row (sign of "wollen", tip of "ableiten")
+8! 6,37-40,41  # left: A&B -> A with inference rule; right: "Wir wollen zB ableiten" (only "Wir", "zB ." are in this image, the rest is cut into line 7 or lost), then (X)(Ex)X(x) -> (X)(x)X(x)
+9 7            # (X)(Y)(X&Y) -> A  (under the inference rule)
+10 8,42        # left: -> (X)X . ; right: (X)(Ex)X(x) -> (Ex)A(x)
+11 43          # -> (Ex)(A(x) & A-bar(x))   [transcription: \lor]
+12 U           # struck-out row without tokens: one shorthand word, ":", formula "(x)(A-bar(x) v A(x)) ->"
+13 44          # (x)(A-bar(x) v A(x)) v (X)(x)X(x)
+14 45-46       # bzw (Ex)(A(x) & A-bar(x)) -> (X)(x)X(x)   [transcription: \lor]
+15 47-53       # Somit ergibt sich durch den Kettenschluss (X)(Ex)X(x) -> (X)(x)X(x) .
+16 54-63       # Allgemeineres: A(A,B) sei eine Formel in der A,B die
+17! 64-73,75-76  # einzigen Formelvariablen ... auftreten.  "haben :" (75-76) of the next row "Wir haben:" is cut into this image at the lower left.  Between "einzigen" and "Formelvariablen" stands one more outline without token (smeared; it resembles "freien" later in the line)
+18 74          # "Wir" only (first outline of the row "Wir haben:")
+19 77          # (X)-bar (Y) A(X,Y) ~ (EX)(EY) A(X,Y)-bar; the connective is overwritten
+20 78          # (EX)-bar (EY) A(X,Y) ~ (X)(Y) A(X,Y)-bar
+21 79-93       # Damit haben wir die Beziehungen zwischen Erfüllbarkeit und Allgemeingültigkeit. (in der nicht allgemeinen
+22 94-104      # Form, sondern mit A also von Fall zu Fall ausgedrückt.)

@@ -1,0 +1,24 @@
+# page 63 (block [63]) -- aligned by hand (Claude), 2026-12-23
+# complete transcription, no gaps.  Unassigned on purpose (ink is in no line image): 17, 38-39, 102; not written in the ms: 45, 70
+0 X            # page number "63."
+1 0-2,4-6      # Übersicht über die [Formeln] und Regeln . -- the hook "Formeln" is not in this line image, it was segmented with the underline (line 2)
+2! 3           # the outline "Formeln" of the title + the long rule that underlines the whole title
+3 7-12         # I . Identische Formeln des Aussagenkalküls
+4! 15          # first premise of the schema: struck-out sign (no token) + Fraktur A
+5 13-14,16     # Schema : { A -> B with the inference rule under it; the conclusion "B" below the rule (token 17) is in NO segmented line
+6 18-20        # II . Formeln
+7 21           # (x)A(x) -> A(a) , A(a) -> (Ex)A(x)
+8! 22-23       # Schemata { A -> B(a)   B(a) -> A -- ms has B(a) twice where token 23 has \frB(x) (transcription wrong)
+9 24           # A -> (x)B(x)   (Ex)B(x) -> A ; a stray downstroke (tail of the brace/"Schemata") at the left edge
+10 25-35,40-43 # Voraussetzung : a darf in die erste Formel nur an der [..] angegebenen Argumentstelle vorkommen . -- curly underbrace below "an der angegebenen" and a clipped trace of "den )" at the bottom edge
+11 36-37       # insertion below line 10 under the underbrace: "( bzw"; its continuation "den )" (tokens 38-39) is not in this image
+12 44,46-47    # III Einsetzungsregeln . -- no full stop after III in the ms (token 45)
+13 48-58       # Einsetzung für Individuenvariablen : Wieder eine solche Variable oder Eigenname .
+14 59-69,71-73 # Einsetzung für Formelvariablen : Formel , in der die ( evt angegebenen ) Argumente -- no dot after "evt" in the ms (token 70)
+15 74-77       # die Formelvariablen vorkommen -- ms ends with "." where the transcription has "-"
+16 78-87       # ( zur genauen Einsetzung Einführung einer neutralen Variablen . )
+17! 88-89,91-94 # Begriff der [Formel] . Prim[formel] A, A(a) usw -- the two "Formel" hooks are cut out into line 18; of token 92 only "Prim" is in this image
+18! 90         # two underlining rules + hook "Formel" (token 90) + hook "-formel" (second half of token 92, which is assigned to line 17)
+19 95-98       # Prädikatsymbole mit Argumente .
+20 99-101      # Zusammensetzung durch ->, &, v, ‾, ~ -- the closing full stop (token 102) is not in this image (it shows as a stray dot at the top of line 21)
+21 103-119     # Wenn A(a) eine Formel ist , die x nicht enthält , so auch (x)A(x) , (Ex)A(x) -- ms ends with "." (transcription ","); stray dot above = full stop of line 20

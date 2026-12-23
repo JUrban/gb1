@@ -1,508 +1,1318 @@
 id	kind	page	lines	after	before	align	text	left	right	machine	note
 U0001	line	1	p001_l15			hand					"completely struck-out false start, no tokens (same two outlines as ""Dieser Gedanke"" at the top of p. 2)"
 U0002	doubtful	2	p002_l07			hand	müsse	Hilfe eines logischen Kalküls	das logische Schliessen sehr		
-U0003	doubtful	3	p003_l10			auto	schülerisch	mathematischen Logik tatsächlich etwa	waren . Man erfreute		
+U0003	doubtful	3	p003_l10			hand	schülerisch	mathematischen Logik tatsächlich etwa	waren . Man erfreute		
 U0004	line	6	p006_l02			hand					struck-out draft of the horse example (shorthand with 5), not in the transcription
 U0005	line	6	p006_l03			hand					struck-out interlinear correction belonging to the draft in line 2
 U0006	line	6	p006_l04			hand					"""11 Füsse“"" = end of the abandoned draft sentence of line 2 (not struck, but no tokens; 21-22 are in line 7)"
 U0007	line	6	p006_l06			hand					second struck-out draft of the example (with 5 ... 8), not in the transcription
-U0008	doubtful	11	p011_l09			hand	wir	wahr “ , wenn	die Wahrheitswerte eintragen .		
-U0009	doubtful	11	p011_l10			hand	diese	eintragen . Wenn umgekehrt	der Fall ist ,		
-U0010	formula	11	p011_l15			hand					"rows ""B( - - - )"" and the dot of the array, part of token 86 (cannot be assigned twice)"
-U0011	formula	11	p011_l16			hand					"last row ""C( ---- )"" of the array, part of token 86"
-U0012	gap	12		p012_l03	p012_l04	auto		von $…$ folgt .	Auf diese Weise lässt		
-U0013	doubtful	12	p012_l17			auto	Dann	identische Formel darstellen .	auch umgekehrt für jede		
-U0014	line	12	p012_l20			auto					auto: no tokens assigned
-U0015	gap	13		p013_l24	p013_end	auto		in einem Punkt .			
-U0016	gap	14		p014_l00	p014_l00	auto			Andere Verifikation : Schlussprinzip		
-U0017	line	14	p014_l03			auto					auto: no tokens assigned
-U0018	line	14	p014_l04			auto					auto: no tokens assigned
-U0019	line	14	p014_l07			auto					auto: no tokens assigned
-U0020	line	14	p014_l09			auto					auto: no tokens assigned
-U0021	line	14	p014_l12			auto					auto: no tokens assigned
-U0022	line	14	p014_l17			auto					auto: no tokens assigned
-U0023	line	14	p014_l18			auto					auto: no tokens assigned
-U0024	gap	15		p015_l01	p015_l01	auto		Nachtrag :	Entsprechendes Dual für disjunktive		
-U0025	gap	15		p015_l18	p015_end	auto		. Einsetzung . Schlußschema			
-U0026	doubtful	16	p016_l10			auto	lauter	. Ersetzbarkeit der drei	durch die eine $…$		
-U0027	gap	16		p016_l22	p016_end	auto		, ferner von Nicod			
-U0028	line	18	p018_l00			auto					auto: no tokens assigned
-U0029	line	18	p018_l06			auto					auto: no tokens assigned
-U0030	line	18	p018_l07			auto					auto: no tokens assigned
-U0031	line	19	p019_l00			auto					auto: no tokens assigned
-U0032	line	19	p019_l01			auto					auto: no tokens assigned
-U0033	gap	19		p019_l20	p019_end	auto		liefert nun $…$ .			
-U0034	gap	20		p020_l00	p020_l00	auto			Ausdehnung auf endlich viele		
-U0035	gap	20		p020_l18	p020_end	auto		für die Negation .			
-U0036	line	26	p026_l00			auto					auto: no tokens assigned
-U0037	line	26	p026_l06			auto					auto: no tokens assigned
-U0038	line	26	p026_l11			auto					auto: no tokens assigned
-U0039	line	26	p026_l18			auto					auto: no tokens assigned
-U0040	gap	26		p026_l33	p026_l33	auto		$…$ aus $…$ :			
-U0041	line	27	p027_l00			auto					auto: no tokens assigned
-U0042	line	27	p027_l01			auto					auto: no tokens assigned
-U0043	line	27	p027_l03			auto					auto: no tokens assigned
-U0044	line	27	p027_l07			auto					auto: no tokens assigned
-U0045	line	27	p027_l09			auto					auto: no tokens assigned
-U0046	line	27	p027_l13			auto					auto: no tokens assigned
-U0047	line	27	p027_l14			auto					auto: no tokens assigned
-U0048	line	27	p027_l15			auto					auto: no tokens assigned
-U0049	line	27	p027_l16			auto					auto: no tokens assigned
-U0050	line	27	p027_l17			auto					auto: no tokens assigned
-U0051	line	27	p027_l18			auto					auto: no tokens assigned
-U0052	line	27	p027_l19			auto					auto: no tokens assigned
-U0053	line	28	p028_l00			auto					auto: no tokens assigned
-U0054	line	28	p028_l02			auto					auto: no tokens assigned
-U0055	line	28	p028_l08			auto					auto: no tokens assigned
-U0056	gap	28		p028_l22	p028_end	auto		Formel $…$ entbehrlich ?			
-U0057	gap	29		p029_l26	p029_end	auto		stets = 0 ?			
-U0058	doubtful	32	p032_l06			auto	den	des Kettenschlusses . In	betrachteten Beispiel erhalten wir		
-U0059	gap	33		p033_l00	p033_l01	auto		Beispiel :	Vermehrung trivialer Obersätze :		
-U0060	gap	33		p033_l03	p033_l04	auto		Vermehrung trivialer Obersätze :	Hier konnte allerdings $…$		
-U0061	gap	34	p034_l00	p034_l00	p034_l01	auto			Lassen wir nun Komplexe		
-U0062	line	34	p034_l00			auto					auto: no tokens assigned
-U0063	line	34	p034_l02			auto					auto: no tokens assigned
-U0064	line	34	p034_l03			auto					auto: no tokens assigned
-U0065	line	34	p034_l05			auto					auto: no tokens assigned
-U0066	line	34	p034_l06			auto					auto: no tokens assigned
-U0067	line	34	p034_l07			auto					auto: no tokens assigned
-U0068	line	34	p034_l08			auto					auto: no tokens assigned
-U0069	line	34	p034_l09			auto					auto: no tokens assigned
-U0070	line	34	p034_l11			auto					auto: no tokens assigned
-U0071	line	34	p034_l12			auto					auto: no tokens assigned
-U0072	line	34	p034_l13			auto					auto: no tokens assigned
-U0073	line	34	p034_l14			auto					auto: no tokens assigned
-U0074	line	34	p034_l15			auto					auto: no tokens assigned
-U0075	line	34	p034_l17			auto					auto: no tokens assigned
-U0076	line	34	p034_l18			auto					auto: no tokens assigned
-U0077	line	34	p034_l19			auto					auto: no tokens assigned
-U0078	line	34	p034_l21			auto					auto: no tokens assigned
-U0079	line	34	p034_l30			auto					auto: no tokens assigned
-U0080	line	34	p034_l31			auto					auto: no tokens assigned
-U0081	line	34	p034_l32			auto					auto: no tokens assigned
-U0082	line	35	p035_l06			auto					auto: no tokens assigned
-U0083	line	35	p035_l07			auto					auto: no tokens assigned
-U0084	line	35	p035_l08			auto					auto: no tokens assigned
-U0085	gap	35	p035_l26	p035_l25	p035_end	auto		das . Beispiel .			
-U0086	line	35	p035_l26			auto					auto: no tokens assigned
-U0087	line	36	p036_l00			auto					auto: no tokens assigned
-U0088	line	36	p036_l01			auto					auto: no tokens assigned
-U0089	line	36	p036_l02			auto					auto: no tokens assigned
-U0090	line	36	p036_l03			auto					auto: no tokens assigned
-U0091	line	36	p036_l05			auto					auto: no tokens assigned
-U0092	line	36	p036_l06			auto					auto: no tokens assigned
-U0093	line	36	p036_l07			auto					auto: no tokens assigned
-U0094	line	36	p036_l08			auto					auto: no tokens assigned
-U0095	line	36	p036_l09			auto					auto: no tokens assigned
-U0096	line	36	p036_l10			auto					auto: no tokens assigned
-U0097	line	36	p036_l11			auto					auto: no tokens assigned
-U0098	line	36	p036_l12			auto					auto: no tokens assigned
-U0099	line	36	p036_l13			auto					auto: no tokens assigned
-U0100	line	36	p036_l14			auto					auto: no tokens assigned
-U0101	line	36	p036_l15			auto					auto: no tokens assigned
-U0102	line	36	p036_l16			auto					auto: no tokens assigned
-U0103	line	36	p036_l17			auto					auto: no tokens assigned
-U0104	line	36	p036_l18			auto					auto: no tokens assigned
-U0105	line	36	p036_l19			auto					auto: no tokens assigned
-U0106	line	36	p036_l20			auto					auto: no tokens assigned
-U0107	line	36	p036_l21			auto					auto: no tokens assigned
-U0108	line	36	p036_l22			auto					auto: no tokens assigned
-U0109	line	36	p036_l23			auto					auto: no tokens assigned
-U0110	line	36	p036_l24			auto					auto: no tokens assigned
-U0111	line	36	p036_l25			auto					auto: no tokens assigned
-U0112	line	36	p036_l26			auto					auto: no tokens assigned
-U0113	line	36	p036_l27			auto					auto: no tokens assigned
-U0114	line	36	p036_l28			auto					auto: no tokens assigned
-U0115	line	36	p036_l30			auto					auto: no tokens assigned
-U0116	line	36	p036_l32			auto					auto: no tokens assigned
-U0117	line	36	p036_l33			auto					auto: no tokens assigned
-U0118	line	36	p036_l34			auto					auto: no tokens assigned
-U0119	line	36	p036_l35			auto					auto: no tokens assigned
-U0120	line	36	p036_l36			auto					auto: no tokens assigned
-U0121	line	36	p036_l37			auto					auto: no tokens assigned
-U0122	gap	36		p036_l38	p036_l38	auto		Ausschaltung abgeleiteter Obersätze .			
-U0123	line	36	p036_l39			auto					auto: no tokens assigned
-U0124	line	36	p036_l40			auto					auto: no tokens assigned
-U0125	line	36	p036_l41			auto					auto: no tokens assigned
-U0126	line	36	p036_l42			auto					auto: no tokens assigned
-U0127	line	36	p036_l43			auto					auto: no tokens assigned
-U0128	line	36	p036_l44			auto					auto: no tokens assigned
-U0129	line	36	p036_l45			auto					auto: no tokens assigned
-U0130	formula	37	p037_l04			hand					"""rs -> u"" (inside GAP 32)"
-U0131	gap	37	p037_l04 p037_l05 p037_l06 p037_l07 p037_l08 p037_l09 p037_l10	p037_l03	p037_l12	hand		ursprünglichen Anwendung vor .	Vorteil der direkte Fortsetzung		
-U0132	formula	37	p037_l05			hand					"""st -> v"""
-U0133	formula	37	p037_l06			hand					"""uv -> w"" with inference stroke"
-U0134	formula	37	p037_l07			hand					"""rst -> w"""
-U0135	formula	37	p037_l08			hand					"""ab -> r"""
-U0136	formula	37	p037_l09			hand					"""bcd -> s"""
-U0137	formula	37	p037_l10			hand					"""cd -> t"""
-U0138	gap	38		p038_l02	p038_l03	auto		Unendlich viele Elemente $…$	Das abgeschlossene Satzsystem lautet		
-U0139	gap	38		p038_l04	p038_l05	auto		abgeschlossene Satzsystem lautet :	2 ) Triviale Sätze		
-U0140	line	38	p038_l19			auto					auto: no tokens assigned
-U0141	gap	38		p038_l22	p038_end	auto		System von unabhängige Axiome			
-U0142	line	39	p039_l10			hand					"not in the transcription (no gap token): ""<sign> a_k dieser Ding gehören .. , für k >= 6 .. auch erfüllt, weil"""
-U0143	doubtful	39	p039_l11			hand	Ebenso	dieser Dinge gehört .	sind die Axiome $…$		
-U0144	formula	39	p039_l16			hand					gap: a_{p/q} -> a_{p'/q'} | p/q < p'/q' ; also contains ~4 shorthand signs (für ... ) not transcribed
-U0145	gap	39	p039_l16 p039_l17 p039_l18	p039_l14	p039_l19	hand		$…$ von London .	Hier bleiben bei dem		
-U0146	formula	39	p039_l17			hand					gap: a_{3/4} -> a_{7/8}
-U0147	formula	39	p039_l18			hand					gap: the index 7/8 of line 17
-U0148	line	39	p039_l20			hand					second outline (-verfahren) of token 140, which is assigned to line 19 (a token cannot be given twice)
-U0149	line	40	p040_l00			auto					auto: no tokens assigned
-U0150	gap	40		p040_l02	p040_l03	auto		Unabhängiges Axiomensystem .	Frage , ob es		
-U0151	doubtful	40	p040_l10			auto	Vertauschung	immer möglich ist durch	auf die Evidenz ein		
-U0152	doubtful	40	p040_l12			auto	Evidenz	durch Vertauschung auf die	ein unabhängiges Axiomsystem herzustellen		
-U0153	gap	41		p041_l22	p041_l22	auto		Wert ist $…$ .	Bemerkung : Die Unabhängigkeit		
-U0154	gap	42		p042_l12	p042_l12	auto		$…$ Nämlich setzen wir	Es besteht also in		
-U0155	gap	42		p042_l12	p042_l12	auto		$…$ Nämlich setzen wir	Es besteht also in		
-U0156	gap	44		p044_l00	p044_l00	auto			Deutung unseres Kalküls als		
-U0157	formula	45	p045_l08			hand					"only the negation bar: last symbol of formula token 57, whose other symbols ""&, v,"" are on line 9"
-U0158	gap	46		p046_l26	p046_end	auto		die Negation von $…$			
-U0159	line	47	p047_l21			auto					auto: no tokens assigned
-U0160	gap	47		p047_l23	p047_end	auto		man $…$ Fälle .			
-U0161	line	48	p048_l00			auto					auto: no tokens assigned
-U0162	line	48	p048_l01			auto					auto: no tokens assigned
-U0163	gap	48		p048_l06	p048_l07	auto		bleiben folgende 6 Möglichkeiten	Wie können nun aus		
-U0164	line	48	p048_l08			auto					auto: no tokens assigned
-U0165	line	48	p048_l09			auto					auto: no tokens assigned
-U0166	line	48	p048_l13			auto					auto: no tokens assigned
-U0167	line	48	p048_l17			auto					auto: no tokens assigned
-U0168	line	48	p048_l18			auto					auto: no tokens assigned
-U0169	gap	48		p048_l24	p048_end	auto		Figuren abgeleitet werden ?			
-U0170	gap	49		p049_l00	p049_end	auto					
-U0171	line	50	p050_l01			auto					auto: no tokens assigned
-U0172	line	50	p050_l02			auto					auto: no tokens assigned
-U0173	line	50	p050_l03			auto					auto: no tokens assigned
-U0174	line	50	p050_l04			auto					auto: no tokens assigned
-U0175	line	50	p050_l07			auto					auto: no tokens assigned
-U0176	gap	50		p050_l10	p050_l11	auto		so die 4 Möglichkeiten	Bei Aristoteles kommen noch		
-U0177	line	50	p050_l13			auto					auto: no tokens assigned
-U0178	line	50	p050_l14			auto					auto: no tokens assigned
-U0179	line	50	p050_l17			auto					auto: no tokens assigned
-U0180	line	50	p050_l20			auto					auto: no tokens assigned
-U0181	line	50	p050_l21			auto					auto: no tokens assigned
-U0182	line	50	p050_l25			auto					auto: no tokens assigned
-U0183	gap	50		p050_l28	p050_end	auto		Schluss $…$ $…$ ZB			
-U0184	formula	51	p051_l02			hand					"""M -> P ... -(M & P-bar)"" (GAP 2)"
-U0185	formula	51	p051_l04			hand					"""+(S & P-bar)  +(S & P-bar)"""
-U0186	gap	51	p051_l04 p051_l05 p051_l06 p051_l07 p051_l08 p051_l09 p051_l10 p051_l11 p051_l12 p051_l13 p051_l14	p051_l03	p051_l15	hand		Ableitung von	Schlussweise nach Leibniz .		
-U0187	formula	51	p051_l05			hand					"""-(M & S & P-bar)"""
-U0188	formula	51	p051_l06			hand					"struck-out formula ""(M&S&P-bar) v (M&S&P)"""
-U0189	formula	51	p051_l07			hand					"cancelled ""+ A"" and an opening bracket (the shorthand that follows it is in no segmented line)"
-U0190	formula	51	p051_l08			hand					""": -(A & B)   -(A & B)"""
-U0191	formula	51	p051_l09			hand					"""+(A)"""
-U0192	formula	51	p051_l10			hand					"""A"""
-U0193	formula	51	p051_l11			hand					"""+(A & B-bar)   -(A & B-bar)"" with inference strokes"
-U0194	formula	51	p051_l12			hand					"""-(A & B) , +(A & B)"" with fence curve"
-U0195	formula	51	p051_l13			hand					"""-(A) . )"""
-U0196	formula	51	p051_l14			hand					"""+ A"""
-U0197	doubtful	51	p051_l28			hand	also	Bezeichnung für Variablenwerte ,	für variable Funktionen ,		
-U0198	doubtful	54	p054_l11			auto	entgegen	identische Formel . Hier	wir aus der identischen		
-U0199	line	55	p055_l00			auto					auto: no tokens assigned
-U0200	line	55	p055_l02			auto					auto: no tokens assigned
-U0201	line	55	p055_l16			auto					auto: no tokens assigned
-U0202	line	55	p055_l17			auto					auto: no tokens assigned
-U0203	line	55	p055_l20			auto					auto: no tokens assigned
-U0204	line	55	p055_l21			auto					auto: no tokens assigned
-U0205	gap	55		p055_l24	p055_l25	auto		und $…$ “ .	Vereinfachungen :		
-U0206	gap	55		p055_l26	p055_end	auto		“ . Vereinfachungen :			
-U0207	gap	56		p056_l01	p056_l01	auto		ist zu beweisen :	Können wir also ableiten		
-U0208	gap	56		p056_l08	p056_l09	auto		wir $…$ Hierzu folgendes	Nunmehr erhalten wir (		
-U0209	gap	56		p056_l23	p056_l23	auto		9 ) ) :	durch Kettenschluss		
-U0210	gap	57		p057_l00	p057_l00	auto			Wenn wir auch die		
-U0211	gap	57		p057_l21	p057_end	auto		Neutrale Variablen . $…$			
-U0212	doubtful	58	p058_l02			auto	doch	Nun sind wir aber	nicht mit der Formalisierung		
-U0213	doubtful	58	p058_l23			auto	und	Urteil ? ? Vorderglied	das ? ? allgemeine		
-U0214	gap	58		p058_l27	p058_end	auto		? ? allgemeine Urteil			
-U0215	line	59	p059_l00			auto					auto: no tokens assigned
-U0216	line	59	p059_l01			auto					auto: no tokens assigned
-U0217	gap	59	p059_l03	p059_l02	p059_l04	auto		blurred	Regel der Umbenennung der		
-U0218	line	59	p059_l03			auto					auto: no tokens assigned
-U0219	line	59	p059_l05			auto					auto: no tokens assigned
-U0220	line	59	p059_l07			auto					auto: no tokens assigned
-U0221	line	59	p059_l08			auto					auto: no tokens assigned
-U0222	line	59	p059_l09			auto					auto: no tokens assigned
-U0223	line	59	p059_l10			auto					auto: no tokens assigned
-U0224	line	59	p059_l11			auto					auto: no tokens assigned
-U0225	line	59	p059_l12			auto					auto: no tokens assigned
-U0226	line	59	p059_l13			auto					auto: no tokens assigned
-U0227	line	59	p059_l14			auto					auto: no tokens assigned
-U0228	line	59	p059_l16			auto					auto: no tokens assigned
-U0229	line	59	p059_l17			auto					auto: no tokens assigned
-U0230	line	59	p059_l18			auto					auto: no tokens assigned
-U0231	line	59	p059_l20			auto					auto: no tokens assigned
-U0232	line	59	p059_l21			auto					auto: no tokens assigned
-U0233	line	59	p059_l22			auto					auto: no tokens assigned
-U0234	line	59	p059_l23			auto					auto: no tokens assigned
-U0235	line	59	p059_l26			auto					auto: no tokens assigned
-U0236	gap	59	p059_l26 p059_l27	p059_l25	p059_end	auto		Umbenennung der gebundenen Variablen			
-U0237	line	59	p059_l27			auto					auto: no tokens assigned
-U0238	line	61	p061_l00			auto					auto: no tokens assigned
-U0239	line	61	p061_l01			auto					auto: no tokens assigned
-U0240	line	61	p061_l03			auto					auto: no tokens assigned
-U0241	line	61	p061_l04			auto					auto: no tokens assigned
-U0242	line	61	p061_l06			auto					auto: no tokens assigned
-U0243	gap	61	p061_l06 p061_l07 p061_l08	p061_l05	p061_l09	auto		Einfachste Ableitung	Aber nicht nur Schlussverfahren		
-U0244	line	61	p061_l07			auto					auto: no tokens assigned
-U0245	line	61	p061_l08			auto					auto: no tokens assigned
-U0246	line	61	p061_l10			auto					auto: no tokens assigned
-U0247	line	61	p061_l18			auto					auto: no tokens assigned
-U0248	gap	61		p061_l21	p061_end	auto		Beweisbarkeit der Formeln .			
-U0249	line	62	p062_l00			auto					auto: no tokens assigned
-U0250	gap	62		p062_l01	p062_l02	auto		Vertauschungsformeln	Allgemeine Bemerkung über die		
-U0251	line	63	p063_l00			auto					auto: no tokens assigned
-U0252	doubtful	64	p064_l14			hand	Sprache	noch des näheren zur	kommen . Vorläufig wollen		
-U0253	doubtful	64	p064_l15			hand	Vorläufig	zur Sprache kommen .	wollen wir uns erst		
-U0254	formula	65	p065_l12			hand					"struck-out ""von A -> B"" (cancelled, not in transcription)"
-U0255	line	65	p065_l26			hand					"struck-out ""4) ..."" (cancelled, not in transcription)"
-U0256	gap	66		p066_l25	p066_end	auto		Umbenennung $…$ Ferner :			
-U0257	gap	67		p067_l00	p067_l00	auto			Übergang von $…$ zu		
-U0258	gap	67		p067_l20	p067_end	auto		zulässig . Beispiel :			
-U0259	gap	68		p068_l23	p068_end	auto		. Wir werden ableiten			
-U0260	gap	69		p069_l07	p069_l08	auto		solchen des Aussagenkalküls .	Ebenso für die Seinszeichen		
-U0261	line	70	p070_l00			auto					auto: no tokens assigned
-U0262	gap	70	p070_l00 p070_l01	p070_l00	p070_l02	auto			Entsprechendes für die Äquivalenz		
-U0263	line	70	p070_l01			auto					auto: no tokens assigned
-U0264	line	70	p070_l03			auto					auto: no tokens assigned
-U0265	line	70	p070_l04			auto					auto: no tokens assigned
-U0266	line	70	p070_l05			auto					auto: no tokens assigned
-U0267	line	70	p070_l06			auto					auto: no tokens assigned
-U0268	line	70	p070_l09			auto					auto: no tokens assigned
-U0269	line	70	p070_l10			auto					auto: no tokens assigned
-U0270	line	70	p070_l12			auto					auto: no tokens assigned
-U0271	line	70	p070_l13			auto					auto: no tokens assigned
-U0272	line	70	p070_l15			auto					auto: no tokens assigned
-U0273	line	70	p070_l16			auto					auto: no tokens assigned
-U0274	line	70	p070_l17			auto					auto: no tokens assigned
-U0275	line	70	p070_l18			auto					auto: no tokens assigned
-U0276	line	70	p070_l19			auto					auto: no tokens assigned
-U0277	line	70	p070_l20			auto					auto: no tokens assigned
-U0278	line	71	p071_l00			auto					auto: no tokens assigned
-U0279	line	71	p071_l01			auto					auto: no tokens assigned
-U0280	line	71	p071_l12			auto					auto: no tokens assigned
-U0281	line	71	p071_l23			auto					auto: no tokens assigned
-U0282	line	71	p071_l24			auto					auto: no tokens assigned
-U0283	gap	71		p071_l26	p071_end	auto		symmetrisch , transitiv .			
-U0284	gap	72		p072_l28	p072_end	auto		regeln der Überführbarkeit .			
-U0285	gap	73		p073_l00	p073_end	auto					
-U0286	line	74	p074_l00			auto					auto: no tokens assigned
-U0287	line	74	p074_l01			auto					auto: no tokens assigned
-U0288	line	74	p074_l02			auto					auto: no tokens assigned
-U0289	line	74	p074_l08			auto					auto: no tokens assigned
-U0290	line	74	p074_l14			auto					auto: no tokens assigned
-U0291	line	74	p074_l15			auto					auto: no tokens assigned
-U0292	line	74	p074_l18			auto					auto: no tokens assigned
-U0293	line	74	p074_l19			auto					auto: no tokens assigned
-U0294	line	74	p074_l20			auto					auto: no tokens assigned
-U0295	line	74	p074_l21			auto					auto: no tokens assigned
-U0296	line	74	p074_l32			auto					auto: no tokens assigned
-U0297	line	74	p074_l33			auto					auto: no tokens assigned
-U0298	gap	74		p074_l34	p074_end	auto		Allzeichen bzw Einszeichen .			
-U0299	line	75	p075_l08			auto					auto: no tokens assigned
-U0300	gap	75		p075_l09	p075_l10	auto		bzw Seinszeichen . ZB	Negation . Anwendung auf		
-U0301	gap	75		p075_l11	p075_l12	auto		. ZB Negation .	Anwendung auf mehrere voran		
-U0302	gap	75		p075_l17	p075_l18	auto		voran stehende Zeihen :	Herstellung der Normalform .		
-U0303	line	75	p075_l21			auto					auto: no tokens assigned
-U0304	gap	76		p076_l11	p076_l12	auto		Übergang von $…$ zu	2 . ) Gegenseitige		
-U0305	gap	76	p076_l18	p076_l17	p076_l19	auto		Gegenseitige Ableitbarkeit „ Deduktionsgleichheit	3 . ) Überführbarkeit		
-U0306	line	76	p076_l18			auto					auto: no tokens assigned
-U0307	gap	76		p076_l29	p076_end	auto		der Äquivalenz . )			
-U0308	line	77	p077_l00			auto					auto: no tokens assigned
-U0309	line	77	p077_l01			auto					auto: no tokens assigned
-U0310	line	77	p077_l02			auto					auto: no tokens assigned
-U0311	line	77	p077_l03			auto					auto: no tokens assigned
-U0312	line	77	p077_l04			auto					auto: no tokens assigned
-U0313	line	77	p077_l05			auto					auto: no tokens assigned
-U0314	line	77	p077_l09			auto					auto: no tokens assigned
-U0315	line	77	p077_l10			auto					auto: no tokens assigned
-U0316	line	77	p077_l11			auto					auto: no tokens assigned
-U0317	line	77	p077_l13			auto					auto: no tokens assigned
-U0318	line	77	p077_l14			auto					auto: no tokens assigned
-U0319	line	77	p077_l16			auto					auto: no tokens assigned
-U0320	line	77	p077_l18			auto					auto: no tokens assigned
-U0321	line	77	p077_l19			auto					auto: no tokens assigned
-U0322	gap	78		p078_l00	p078_end	auto					
-U0323	line	79	p079_l00			auto					auto: no tokens assigned
-U0324	line	79	p079_l01			auto					auto: no tokens assigned
-U0325	gap	79		p079_l13	p079_l14	auto		durch vorgesetzte Zeichen .	2 ) 3 )		
-U0326	line	80	p080_l00			auto					auto: no tokens assigned
-U0327	line	80	p080_l01			auto					auto: no tokens assigned
-U0328	line	80	p080_l02			auto					auto: no tokens assigned
-U0329	line	80	p080_l05			auto					auto: no tokens assigned
-U0330	line	80	p080_l09			auto					auto: no tokens assigned
-U0331	line	80	p080_l10			auto					auto: no tokens assigned
-U0332	line	80	p080_l12			auto					auto: no tokens assigned
-U0333	line	80	p080_l14			auto					auto: no tokens assigned
-U0334	line	80	p080_l16			auto					auto: no tokens assigned
-U0335	line	80	p080_l17			auto					auto: no tokens assigned
-U0336	line	80	p080_l19			auto					auto: no tokens assigned
-U0337	gap	80		p080_l20	p080_end	auto		Beziehung $…$ . $…$			
-U0338	gap	81		p081_l00	p081_l00	auto			Geometrische Axiome . $…$		
-U0339	gap	82		p082_l00	p082_l00	auto			Einteilung in deduktionsgleiche Formeln		
-U0340	gap	82		p082_l03	p082_l04	auto		- zählig identisch .	Heuristische Überlegung : Da		
-U0341	line	82	p082_l08			auto					auto: no tokens assigned
-U0342	gap	83		p083_l14	p083_l14	auto		. Zunächst Beispiel :	Nun allgemeine Überlegung :		
-U0343	doubtful	84	p084_l06			hand	eg	ist , wenn $…$	eine Anzahl ist .		
-U0344	formula	84	p084_l14			hand					"second half of formula token 138: ""--> (x) A(x)"" (with a struck-out ""(Ex)"")"
-U0345	formula	84	p084_l16			hand					"second half of formula token 139: ""--> A_1 & A_2"""
-U0346	gap	86		p086_l00	p086_end	auto					
-U0347	gap	87		p087_l00	p087_l00	auto			Andrerseits aber : Wäre		
-U0348	doubtful	91	p091_l01			hand	würden	Wir	nun entsprechend dem Fall		
-U0349	doubtful	91	p091_l07			hand	da	dass jede beweisbare Formel	endlichen identisch ist .		
-U0350	doubtful	91	p091_l19			hand	Schritten	Schlußschema . Bei den	für $…$ $…$ $…$		
-U0351	line	92	p092_l18			hand					"NOT in transcription: ""(?) . Ableitbarkeit von A_1 & ... & A_k --> S."" (shorthand + formula)"
-U0352	line	93	p093_l00			auto					auto: no tokens assigned
-U0353	line	93	p093_l01			auto					auto: no tokens assigned
-U0354	line	93	p093_l02			auto					auto: no tokens assigned
-U0355	line	93	p093_l04			auto					auto: no tokens assigned
-U0356	line	93	p093_l05			auto					auto: no tokens assigned
-U0357	line	93	p093_l07			auto					auto: no tokens assigned
-U0358	gap	93	p093_l07 p093_l08 p093_l09 p093_l10 p093_l11 p093_l12 p093_l13 p093_l14 p093_l15 p093_l16 p093_l17 p093_l18 p093_l19 p093_l20 p093_l21 p093_l22 p093_l23	p093_l06	p093_end	auto		Beispiel :			
-U0359	line	93	p093_l08			auto					auto: no tokens assigned
-U0360	line	93	p093_l09			auto					auto: no tokens assigned
-U0361	line	93	p093_l10			auto					auto: no tokens assigned
-U0362	line	93	p093_l11			auto					auto: no tokens assigned
-U0363	line	93	p093_l12			auto					auto: no tokens assigned
-U0364	line	93	p093_l13			auto					auto: no tokens assigned
-U0365	line	93	p093_l14			auto					auto: no tokens assigned
-U0366	line	93	p093_l15			auto					auto: no tokens assigned
-U0367	line	93	p093_l16			auto					auto: no tokens assigned
-U0368	line	93	p093_l17			auto					auto: no tokens assigned
-U0369	line	93	p093_l18			auto					auto: no tokens assigned
-U0370	line	93	p093_l19			auto					auto: no tokens assigned
-U0371	line	93	p093_l20			auto					auto: no tokens assigned
-U0372	line	93	p093_l21			auto					auto: no tokens assigned
-U0373	line	93	p093_l22			auto					auto: no tokens assigned
-U0374	line	93	p093_l23			auto					auto: no tokens assigned
-U0375	gap	94		p094_l00	p094_l00	auto			Allgemeine Bemerkung : Wenn		
-U0376	gap	94		p094_l24	p094_end	auto		Satz für Erfüllbarkeit .			
-U0377	line	95	p095_l00			auto					auto: no tokens assigned
-U0378	line	95	p095_l09			auto					auto: no tokens assigned
-U0379	line	95	p095_l13			auto					auto: no tokens assigned
-U0380	gap	95		p095_l25	p095_end	auto		Skolem . Hilfsbetrachtung :			
-U0381	gap	96		p096_l00	p096_l00	auto			So können sukzessiv alle		
-U0382	line	98	p098_l00			auto					auto: no tokens assigned
-U0383	line	98	p098_l01			auto					auto: no tokens assigned
-U0384	gap	98		p098_l03	p098_l04	auto		Beispiel :	Anwendung des Skolemschen Hilfssatzes		
-U0385	line	98	p098_l05			auto					auto: no tokens assigned
-U0386	line	98	p098_l06			auto					auto: no tokens assigned
-U0387	line	98	p098_l07			auto					auto: no tokens assigned
-U0388	line	98	p098_l08			auto					auto: no tokens assigned
-U0389	line	98	p098_l10			auto					auto: no tokens assigned
-U0390	line	98	p098_l11			auto					auto: no tokens assigned
-U0391	line	98	p098_l12			auto					auto: no tokens assigned
-U0392	line	98	p098_l13			auto					auto: no tokens assigned
-U0393	line	98	p098_l14			auto					auto: no tokens assigned
-U0394	line	98	p098_l15			auto					auto: no tokens assigned
-U0395	line	98	p098_l16			auto					auto: no tokens assigned
-U0396	line	98	p098_l18			auto					auto: no tokens assigned
-U0397	line	98	p098_l20			auto					auto: no tokens assigned
-U0398	line	99	p099_l00			auto					auto: no tokens assigned
-U0399	line	99	p099_l02			auto					auto: no tokens assigned
-U0400	line	99	p099_l04			auto					auto: no tokens assigned
-U0401	line	99	p099_l06			auto					auto: no tokens assigned
-U0402	line	99	p099_l07			auto					auto: no tokens assigned
-U0403	line	99	p099_l08			auto					auto: no tokens assigned
-U0404	line	99	p099_l10			auto					auto: no tokens assigned
-U0405	line	99	p099_l12			auto					auto: no tokens assigned
-U0406	line	99	p099_l13			auto					auto: no tokens assigned
-U0407	line	99	p099_l15			auto					auto: no tokens assigned
-U0408	line	99	p099_l18			auto					auto: no tokens assigned
-U0409	line	99	p099_l20			auto					auto: no tokens assigned
-U0410	gap	99	p099_l20 p099_l21 p099_l22	p099_l19	p099_end	auto		Betrachtung eines Beispiels :			
-U0411	line	99	p099_l21			auto					auto: no tokens assigned
-U0412	line	99	p099_l22			auto					auto: no tokens assigned
-U0413	gap	100	p100_l00	p100_l00	p100_l01	auto			Satz über Erfüllbarkeit im		
-U0414	line	100	p100_l00			auto					auto: no tokens assigned
-U0415	doubtful	101	p101_l15			auto	weniger	einstelligen Prädikatenkalküls . Bei	als 4 Individuen stimmt		
-U0416	gap	101		p101_l16	p101_l17	auto		mehr . Beispiel :	Hinzunahme der Identität .		
-U0417	gap	101		p101_l17	p101_end	auto		Hinzunahme der Identität .			
-U0418	gap	102		p102_l00	p102_l00	auto			Noch einmal erinnern an		
-U0419	line	103	p103_l00			auto					auto: no tokens assigned
-U0420	line	103	p103_l01			auto					auto: no tokens assigned
-U0421	line	103	p103_l02			auto					auto: no tokens assigned
-U0422	line	103	p103_l03			auto					auto: no tokens assigned
-U0423	line	103	p103_l06			auto					auto: no tokens assigned
-U0424	line	103	p103_l07			auto					auto: no tokens assigned
-U0425	line	103	p103_l08			auto					auto: no tokens assigned
-U0426	line	103	p103_l10			auto					auto: no tokens assigned
-U0427	line	103	p103_l12			auto					auto: no tokens assigned
-U0428	line	103	p103_l13			auto					auto: no tokens assigned
-U0429	line	103	p103_l17			auto					auto: no tokens assigned
-U0430	gap	103		p103_l19	p103_l20	auto		ist kategorisch , wenn	Axiomensystem der Mengenlehre		
-U0431	line	103	p103_l21			auto					auto: no tokens assigned
-U0432	line	103	p103_l23			auto					auto: no tokens assigned
-U0433	gap	104		p104_l06	p104_l06	auto		für $…$ einzusetzen :	Mit allem bisherigen kommt		
-U0434	gap	104		p104_l11	p104_l12	auto		hinüber . Unendlichkeitsaxiom :	Axiome erster Stufe !		
-U0435	gap	104		p104_l14	p104_l14	auto		Axiome erster Stufe !	Dann ( heuristisch )		
-U0436	line	105	p105_l00			auto					auto: no tokens assigned
-U0437	line	105	p105_l02			auto					auto: no tokens assigned
-U0438	line	105	p105_l04			auto					auto: no tokens assigned
-U0439	line	105	p105_l07			auto					auto: no tokens assigned
-U0440	gap	106	p106_l00	p106_l00	p106_l01	auto			Beweise bei Dedekind :		
-U0441	line	106	p106_l00			auto					auto: no tokens assigned
-U0442	line	107	p107_l00			auto					auto: no tokens assigned
-U0443	line	107	p107_l01			auto					auto: no tokens assigned
-U0444	line	107	p107_l03			auto					auto: no tokens assigned
-U0445	line	107	p107_l06			auto					auto: no tokens assigned
-U0446	line	107	p107_l09			auto					auto: no tokens assigned
-U0447	line	107	p107_l10			auto					auto: no tokens assigned
-U0448	line	107	p107_l14			auto					auto: no tokens assigned
-U0449	line	107	p107_l20			auto					auto: no tokens assigned
-U0450	gap	107	p107_l20 p107_l21	p107_l19	p107_end	auto		solche Funktion . Insbesondere			
-U0451	line	107	p107_l21			auto					auto: no tokens assigned
-U0452	line	108	p108_l00			auto					auto: no tokens assigned
-U0453	gap	108		p108_l03	p108_l04	auto		Abzählbarkeit . Ersetzungsaxiom :	Begriff : dasjenige welches		
-U0454	gap	108		p108_l04	p108_l04	auto		Abzählbarkeit . Ersetzungsaxiom :	Begriff : dasjenige welches		
-U0455	gap	108		p108_l26	p108_end	auto		$…$ - Dinge .			
-U0456	line	109	p109_l00			auto					auto: no tokens assigned
-U0457	gap	109	p109_l00 p109_l01	p109_l00	p109_l02	auto			II . Axiome über		
-U0458	line	109	p109_l01			auto					auto: no tokens assigned
-U0459	line	109	p109_l05			auto					auto: no tokens assigned
-U0460	line	109	p109_l06			auto					auto: no tokens assigned
-U0461	line	109	p109_l07			auto					auto: no tokens assigned
-U0462	line	109	p109_l11			auto					auto: no tokens assigned
-U0463	line	109	p109_l13			auto					auto: no tokens assigned
-U0464	gap	109	p109_l13 p109_l14 p109_l15 p109_l16	p109_l12	p109_l17	auto		über die B-Dinge :	III . Axiome über		
-U0465	line	109	p109_l14			auto					auto: no tokens assigned
-U0466	line	109	p109_l15			auto					auto: no tokens assigned
-U0467	line	109	p109_l16			auto					auto: no tokens assigned
-U0468	line	109	p109_l20			auto					auto: no tokens assigned
-U0469	line	109	p109_l22			auto					auto: no tokens assigned
-U0470	line	109	p109_l24			auto					auto: no tokens assigned
-U0471	line	109	p109_l28			auto					auto: no tokens assigned
-U0472	gap	109	p109_l30	p109_l29	p109_end	auto		$…$ - Dinge :			
-U0473	line	109	p109_l30			auto					auto: no tokens assigned
-U0474	gap	112		p112_l03	p112_l04	auto		noch gefordert zu werden	Eventuell noch Hinzunahme des		
-U0475	doubtful	112	p112_l19			auto	Vorhand	Fall der Hinzunahme des	genannten Axioms von Neumann		
-U0476	doubtful	113	p113_l01			hand	Überleitung		: Die Mengenlehre hatten		
-U0477	doubtful	113	p113_l16			hand	gedrängen	. Was dürfte uns	, gebundene Formelvariablen einzuführen		
-U0478	line	114	p114_l00			auto					auto: no tokens assigned
-U0479	line	114	p114_l04			auto					auto: no tokens assigned
-U0480	line	115	p115_l00			auto					auto: no tokens assigned
-U0481	line	115	p115_l12			auto					auto: no tokens assigned
-U0482	line	116	p116_l00			auto					auto: no tokens assigned
-U0483	line	116	p116_l01			auto					auto: no tokens assigned
-U0484	line	116	p116_l02			auto					auto: no tokens assigned
-U0485	gap	116		p116_l20	p116_end	auto		Auffassung . Regel :			
-U0486	line	117	p117_l01			auto					auto: no tokens assigned
-U0487	doubtful	118				hand	Erst	man es so :	haben wir die Formel		
-U0488	doubtful	119	p119_l07			auto	wollen	mit $…$ $…$ Wir	zB ableiten $…$ $…$		
-U0489	line	120	p120_l00			auto					auto: no tokens assigned
-U0490	doubtful	120	p120_l05			auto	keine	ersten Stufe ( mit	freien Formelvariablen ) auf		
-U0491	line	121	p121_l00			auto					auto: no tokens assigned
-U0492	line	121	p121_l01			auto					auto: no tokens assigned
-U0493	line	121	p121_l06			auto					auto: no tokens assigned
-U0494	line	121	p121_l07			auto					auto: no tokens assigned
-U0495	gap	121		p121_l14	p121_l15	auto		gibt eine Funktion “	Existenz der ? ?		
-U0496	gap	121		p121_l22	p121_end	auto		in der Zahlentheorie :			
-U0497	gap	122	p122_l00	p122_l00	p122_l01	auto			Wird noch hinzu genommen		
-U0498	line	122	p122_l00			auto					auto: no tokens assigned
-U0499	gap	124	p124_l00	p124_l00	p124_l01	auto			Definition der Unendlichkeit des		
-U0500	line	124	p124_l00			auto					auto: no tokens assigned
-U0501	gap	124		p124_l06	p124_l07	auto		Unendlichkeit des Individuenbereichs :	Andere Definition Die Forderung		
-U0502	gap	124		p124_l07	p124_l08	auto		Individuenbereichs : Andere Definition	Die Forderung kann so		
-U0503	gap	124		p124_l23	p124_end	auto		ausdrücken lässt Nämlich statt			
-U0504	gap	125		p125_l04	p125_l04	auto		der Kette von $…$	Hauptdefinition von „ höchstens		
-U0505	gap	125		p125_l08	p125_l09	auto		für den Individuenbereich .	Anzahlen als Eigenschaften von		
-U0506	doubtful	125	p125_l09			auto	Anzahlen	für den Individuenbereich .	als Eigenschaften von Prädikate		
-U0507	gap	125		p125_l11	p125_l12	auto		. Entsprechende Verrallgemeinerung .	Dedekindscher Schnitt , Zahlen		
+U0008	formula	7	p007_l04			hand					"second row of formula token 9: ""&(D v B)&(D v C)"" (in the transcription, but the token is assigned to line 3)"
+U0009	line	8	p008_l12			hand					"one struck-out outline at the left margin (false start above ""Ganz""), no token"
+U0010	doubtful	11	p011_l09			hand	wir	wahr “ , wenn	die Wahrheitswerte eintragen .		
+U0011	doubtful	11	p011_l10			hand	diese	eintragen . Wenn umgekehrt	der Fall ist ,		
+U0012	formula	11	p011_l15			hand					"rows ""B( - - - )"" and the dot of the array, part of token 86 (cannot be assigned twice)"
+U0013	formula	11	p011_l16			hand					"last row ""C( ---- )"" of the array, part of token 86"
+U0014	formula	12	p012_l03			hand					gap: A(S_1,...,S_n) & B(S_1...S_n) & -
+U0015	gap	12	p012_l03 p012_l04 p012_l05 p012_l06 p012_l07 p012_l08 p012_l09 p012_l10 p012_l11 p012_l12 p012_l13 p012_l14 p012_l15 p012_l16	p012_l02	p012_l18	hand		von $…$ folgt .	Auf diese Weise lässt		
+U0016	formula	12	p012_l04			hand					gap: - -- & K(S_1...S_n) --> S_1   (continuation of line 3)
+U0017	line	12	p012_l05			hand					gap: full line of shorthand with commas
+U0018	line	12	p012_l06			hand					gap: short line of shorthand
+U0019	formula	12	p012_l07			hand					gap: A(A_1...A_n) & ... & K(A_1...A_n) --> A_1
+U0020	line	12	p012_l08			hand					"gap: three outlines, first = ""identisch(e)"" (same outline as in lines 19, 21), ends with ""."""
+U0021	formula	12	p012_l09			hand					gap: interlinear insertion above the cancelled word of line 10: one Fraktur letter with comma
+U0022	line	12	p012_l10			hand					"gap: shorthand with "":""; one word and one Fraktur letter struck out near the end"
+U0023	line	12	p012_l11			hand					"gap: S_1 + shorthand + ""A(...), ..., K(...)"""
+U0024	line	12	p012_l12			hand					gap: shorthand
+U0025	line	12	p012_l13			hand					"gap: left column of a braced list, ""S_1 = <outline>"" above a rule, ""S_2 . ."" below"
+U0026	line	12	p012_l14			hand					"gap: brace + shorthand with ""A, B, ..., K"""
+U0027	line	12	p012_l15			hand					"gap: ""S_n ="" (left column of the list) + second shorthand line right of the brace, ends with "","""
+U0028	line	12	p012_l16			hand					"gap: shorthand, ends with "".""; contains ""identisch"""
+U0029	doubtful	12	p012_l21			hand	Dann	identische Formel darstellen .	auch umgekehrt für jede		
+U0030	line	13	p013_l21			hand					"inside GAP 143: Fraktur S_1 "": Dreieck ist spitzwinklig"" (shorthand), at right formula S_1 -> T"
+U0031	gap	13	p013_l21 p013_l22 p013_l23 p013_l24	p013_l20	p013_end	hand		in einem Punkt .			
+U0032	line	13	p013_l22			hand					"inside GAP 143: Fraktur S_2 "": Dreieck ist stumpfwinklig"", at right S_2 -> T"
+U0033	line	13	p013_l23			hand					"inside GAP 143: Fraktur S_3 "": Dreieck ist rechtwinklig"", at right S_3 -> T"
+U0034	line	13	p013_l24			hand					"inside GAP 143: Fraktur T "": die Höhen ... des Dreiecks ... schneiden sich in einem Punkt"" (shorthand), at right proof figure (S_1 v S_2 v S_3) over T"
+U0035	line	14	p014_l01			hand					"heading in shorthand ending with "":"" (c. 5 outlines, incl. the ""ident.""+""Formel"" outlines); inside GAP 0"
+U0036	gap	14	p014_l01 p014_l02 p014_l03 p014_l04 p014_l05 p014_l06 p014_l07 p014_l08 p014_l09 p014_l10	p014_l00	p014_l11	hand			Andere Verifikation : Schlussprinzip		
+U0037	formula	14	p014_l02			hand					((A->D)&(B->D)&(C->D) + one struck-out sign at the end
+U0038	formula	14	p014_l03			hand					continuation &(AvBvC))->D
+U0039	formula	14	p014_l04			hand					(A-bar v D)& with ditto marks
+U0040	formula	14	p014_l05			hand					
+U0041	formula	14	p014_l06			hand					
+U0042	formula	14	p014_l07			hand					-> D
+U0043	formula	14	p014_l08			hand					D&(AvBvC) -> D.
+U0044	line	14	p014_l09			hand					"short shorthand sentence (4-5 outlines, ends with "".""); inside GAP 0"
+U0045	line	14	p014_l10			hand					"longhand annotation with arrows: ""Importat."" / ""Exportat."" -- not in the transcription"
+U0046	line	14	p014_l12			hand					3 shorthand outlines + formula A-bar v B-bar v C; not transcribed (no GAP token here)
+U0047	line	14	p014_l13			hand					2 shorthand outlines + formula (A->B)&B-bar -> A-bar
+U0048	line	14	p014_l14			hand					1 shorthand outline + formula (A->B)->(B-bar->A-bar)
+U0049	line	14	p014_l15			hand					1 shorthand outline + formula (A->D)&(B->D)&(C->D)&(AvBvC)->D
+U0050	line	14	p014_l16			hand					1 shorthand outline + formula (A->D)&(B->D)&(C->D)->(AvBvC->D)
+U0051	line	14	p014_l17			hand					shorthand sentence (c. 7 outlines, one struck out, one underlined); not transcribed
+U0052	formula	15	p015_l02			hand					(alpha v A v B v C) & (beta v A v nonB v C)   (gap 2)
+U0053	gap	15	p015_l02 p015_l03 p015_l04 p015_l05 p015_l06 p015_l07 p015_l08 p015_l09 p015_l10	p015_l01	p015_l11	hand		Nachtrag :	Entsprechendes Dual für disjunktive		
+U0054	formula	15	p015_l03			hand					& (gamma v - - ) ... & (zeta v nonA v nonB v nonC)   (gap 2)
+U0055	formula	15	p015_l04			hand					phi(f,f,f) = alpha   (gap 2)
+U0056	line	15	p015_l05			hand					"phi(f,w,f) = beta, and right of the brace about 5 shorthand outlines + ""."" that are not transcribed (gap 2)"
+U0057	line	15	p015_l06			hand					"phi(w,w,w) = gamma, and right of the brace about 7 shorthand outlines not transcribed (the first two look like ""disjunktive Normalform"" of line 11) (gap 2)"
+U0058	line	15	p015_l07			hand					"3 short outlines + ""."" continuing the remark at the brace, not transcribed (gap 2)"
+U0059	formula	15	p015_l08			hand					phi(A,B,C) : psi1(B,C) v A & psi2(B,C) v nonA   (gap 2)
+U0060	formula	15	p015_l09			hand					phi(f,B,C) = psi1(B,C)   (gap 2)
+U0061	formula	15	p015_l10			hand					phi(w,B,C) = psi2(B,C)   (gap 2)
+U0062	formula	15	p015_l15			hand					(A -> B) -> (nonB -> nonA)   (gap 25)
+U0063	gap	15	p015_l15 p015_l16 p015_l17 p015_l18	p015_l14	p015_end	hand		. Einsetzung . Schlußschema			
+U0064	formula	15	p015_l16			hand					(S -> T) -> (nonT -> nonS)   (gap 25)
+U0065	formula	15	p015_l17			hand					proof figure S -> T / nonT -> nonS   (gap 25)
+U0066	formula	15	p015_l18			hand					proof figure nonT / nonS .   (gap 25)
+U0067	doubtful	16	p016_l10			hand	lauter	. Ersetzbarkeit der drei	durch die eine $…$		
+U0068	formula	16	p016_l17			hand					Nicod's axiom in stroke notation (gap 83)
+U0069	gap	16	p016_l17 p016_l18 p016_l19 p016_l20 p016_l21 p016_l22	p016_l16	p016_end	hand		, ferner von Nicod			
+U0070	formula	16	p016_l18			hand					left: column of disjunction formulas, right: long implication formula (gap 83)
+U0071	formula	16	p016_l19			hand					continuation of both formulas
+U0072	formula	16	p016_l20			hand					
+U0073	formula	16	p016_l21			hand					
+U0074	formula	16	p016_l22			hand					"fragment ""("" of the last formula row ""-> (U -> T)"", cut at the page bottom"
+U0075	line	18	p018_l08			hand					"GAP: ""und der Formel A->(B->A)"" + 3 more outlines"
+U0076	gap	18	p018_l08 p018_l09 p018_l10 p018_l11 p018_l12 p018_l13 p018_l14 p018_l15 p018_l16 p018_l17 p018_l18 p019_l01 p019_l02 p019_l03 p019_l04 p019_l05 p019_l06 p019_l07 p019_l08 p019_l09 p019_l10 p019_l11 p019_l12 p019_l13 p019_l14 p019_l15 p019_l16 p019_l17 p019_l18 p019_l19 p019_l20	p018_l07	p019_end	hand		liefert nun $…$ .			
+U0077	formula	18	p018_l09			hand					C->(A->(B->A)),
+U0078	line	18	p018_l10			hand					GAP: shorthand with A, formula A->(B->A), B, C
+U0079	line	18	p018_l11			hand					GAP: 2 shorthand outlines + formula (A->(B->A))->{C->(A->(B->A))}
+U0080	line	18	p018_l12			hand					GAP: shorthand sentence
+U0081	line	18	p018_l13			hand					GAP: shorthand + formula C->(A->(B->A))
+U0082	line	18	p018_l14			hand					GAP: shorthand with letters C, B, fr.A, A, fr.B; small interlinear insertion above the middle
+U0083	formula	18	p018_l15			hand					fr.A->(fr.B->(fr.A->fr.B))
+U0084	line	18	p018_l16			hand					"GAP: shorthand with fr.A->fr.B, fr.U, F; the last outline (""Formel"") hangs down into line 17"
+U0085	formula	18	p018_l17			hand					{fr.A->(fr.B->(fr.A->fr.B))}->(fr.A->fr.B)
+U0086	line	18	p018_l18			hand					"GAP: shorthand (""Schlußschema ..."") with fr.A->fr.B, fr.A, fr.B"
+U0087	line	19	p019_l01			hand					"one shorthand outline with a raised ""2"", top left (start of the first text line or a marginal mark)"
+U0088	line	19	p019_l02			hand					shorthand with fr.A, fr.B
+U0089	line	19	p019_l03			hand					shorthand with F and formula A->(B->A)
+U0090	line	19	p019_l04			hand					"3 shorthand outlines, ends with ""."""
+U0091	line	19	p019_l05			hand					shorthand with letters (one struck out), C, D, fr.U, fr.V, F
+U0092	line	19	p019_l06			hand					"2 outlines, "":"", formula {(C->(D->C))->(F->V)}->(U->V), "":"", 1-2 signs"
+U0093	formula	19	p019_l07			hand					struck-out formula A->(B->A)->
+U0094	line	19	p019_l08			hand					"shorthand (""Einsetzung ..."") with letters F, D, V, U; heavily struck-out formula in the middle with C written above"
+U0095	formula	19	p019_l09			hand					{(C->(F->C))->(F->C)}->(U->C)
+U0096	line	19	p019_l10			hand					shorthand with L, C, formula C->(D->C)
+U0097	formula	19	p019_l11			hand					{(L->(F->L))->(F->L)}->(U->L)
+U0098	line	19	p019_l12			hand					"segmentation artefact: interlinear insertion (D, G + 2 signs, over a brace) above the start of line 13, plus the struck-out outline and ""der Formel"" at the right end of line 13"
+U0099	line	19	p019_l13			hand					shorthand with L, V, F, U
+U0100	formula	19	p019_l14			hand					(L->(F->L))->(F->L); F written above a struck-out U
+U0101	line	19	p019_l15			hand					"shorthand (""... Schlußschema :"") + formula U->L."
+U0102	line	19	p019_l16			hand					shorthand with U, G, L
+U0103	line	19	p019_l17			hand					formula C->(D->C), 2 shorthand outlines, formula A->(B->A)
+U0104	line	19	p019_l18			hand					"struck-out words at the start, shorthand, "":"", formula U->(A->(B->A))"
+U0105	line	19	p019_l19			hand					"shorthand (""... Einsetzung :"") + formula (C->(D->C))->(F->(V->F))"
+U0106	line	19	p019_l20			hand					"shorthand with G, V, formula (V->F); ends with "":"""
+U0107	formula	20	p020_l00			hand					"page number ""20."" + formula {(C->(D->E))->(F->(B->F))}->(A->(B->F)). (inside leading gap)"
+U0108	gap	20	p020_l00 p020_l01 p020_l02 p020_l03 p020_l04 p020_l05 p020_l06	p020_l00	p020_l07	hand			Ausdehnung auf endlich viele		
+U0109	line	20	p020_l01			hand					"shorthand (2-3 outlines, "":"") + formula A->(B->F)"
+U0110	line	20	p020_l02			hand					shorthand only, 5 outlines
+U0111	line	20	p020_l03			hand					"formula L->(L->F) + 4 shorthand outlines + "":"""
+U0112	line	20	p020_l04			hand					"3 short outlines (incl. ""Formel"" hook) + Fraktur letter + ""."""
+U0113	line	20	p020_l05			hand					shorthand mixed with Fraktur letters and formula A->(B->A)
+U0114	line	20	p020_l06			hand					shorthand + Fraktur letters; one letter struck out, correction written above
+U0115	formula	20	p020_l13			hand					(A->B)~(notA v B); rest of line struck out (shorthand + formula)
+U0116	gap	20	p020_l13 p020_l14 p020_l15 p020_l16 p020_l17 p020_l18	p020_l12	p020_end	hand		für die Negation .			
+U0117	formula	20	p020_l14			hand					(A~B)->(notA~notB); right part struck out (formula)
+U0118	formula	20	p020_l15			hand					(A~B)->((A&C)~(B&C)) | right column (A v notA) v B
+U0119	formula	20	p020_l16			hand					->((C&A)~(C&B)) | right column A->(B->A&B); box also covers parts of lines 15,17,18
+U0120	line	20	p020_l17			hand					"2 shorthand outlines with symbols: ""... / v , ... / ->"" (prob. ""ebenso fuer v, ... fuer ->""); inside trailing gap"
+U0121	formula	20	p020_l18			hand					((A->B)&(B->A))->(A~B)
+U0122	formula	21	p021_l02			hand					row 1 of the array of token 10: ((A->B)->C)->(A-bar->C), preceded by a struck-out sign (no token)
+U0123	formula	21	p021_l04			hand					row 3 of the array of token 10: (A-bar->C)->[(B->C)->((A->B)->C)]
+U0124	formula	21	p021_l07			hand					brace + row 2 of the array of token 13: A->(A-bar->B)
+U0125	formula	21	p021_l08			hand					row 3 of the array of token 13: (A-bar->A)->A
+U0126	formula	22	p022_l02			hand					"fragment of row 1 of token 5: struck-out last letter with the correction ""A"" written above it"
+U0127	formula	22	p022_l03			hand					row 1 of the array of token 5: A -> (B -> [A])
+U0128	formula	22	p022_l04			hand					row 2 of the array of token 5: (A->(A->B)) -> (A->B)
+U0129	formula	22	p022_l06			hand					row 4 of the array of token 5; manuscript: (B->C) -> ((A->B) -> (A->C)), transcription has ((A->C) -> (B->C))
+U0130	formula	26	p026_l15			hand					"""(B -> A)"", right half of the underlined formula of line 16; not in the transcription"
+U0131	gap	26	p026_l15 p026_l16 p026_l17 p026_l19 p026_l20 p026_l22 p026_l23 p026_l25 p026_l26 p026_l27 p026_l29 p026_l30 p026_l31 p026_l33	p026_l14	p026_end	hand		$…$ aus $…$ :			
+U0132	line	26	p026_l16			hand					"underlined heading: shorthand ""aus"" + formula ""(A-bar -> B-bar) ->"" (continued in line 15); not in the transcription"
+U0133	line	26	p026_l17			hand					"four shorthand outlines, "":"", formula ""B-bar -> (B -> A)"", "","", a cancelled ""B...""; not in the transcription"
+U0134	line	26	p026_l19			hand					"two/three shorthand outlines, "":"", formula ""A-barbar -> (A-bar -> A-barbarbar)."""
+U0135	formula	26	p026_l20			hand					(A-bar -> A-barbarbar) -> (A-barbar -> A)
+U0136	formula	26	p026_l22			hand					A-barbar -> (A-barbar -> A)
+U0137	formula	26	p026_l23			hand					(A-barbar -> (A-barbar -> A)) -> (A-barbar -> A)
+U0138	formula	26	p026_l25			hand					A-barbar -> A .
+U0139	line	26	p026_l26			hand					"shorthand (two/three outlines) + formula ""A-barbarbar -> A-bar ."""
+U0140	formula	26	p026_l27			hand					(A-barbarbar -> A-bar) -> (A -> A-barbar)
+U0141	formula	26	p026_l29			hand					A -> A-barbar .
+U0142	line	26	p026_l30			hand					"formula ""(A->B) -> (A-barbar -> B-barbar)"" + shorthand remark at the right with longhand ""I 4)."""
+U0143	formula	26	p026_l31			hand					(A-barbar -> B-barbar) -> (B-bar -> A-bar)
+U0144	formula	26	p026_l33			hand					(A->B) -> (B-bar -> A-bar), cut by the lower page edge
+U0145	formula	27	p027_l01			hand					"double-barred A: end of the formula ""A -> not-not-A"" of line 2 (split off by the segmenter)"
+U0146	line	27	p027_l02			hand					"""Ableitung von (A->A-bar)->A-bar aus A->A-barbar:"" -- transcribed, but in the block of p. 26 (tokens 28-33, ""Inserted from the next page""), not in this page's token list"
+U0147	formula	27	p027_l03			hand					
+U0148	formula	27	p027_l04			hand					the long bracket stroke of the left margin is inside this box
+U0149	formula	27	p027_l05			hand					
+U0150	formula	27	p027_l06			hand					
+U0151	formula	27	p027_l07			hand					cancelled formula
+U0152	formula	27	p027_l08			hand					
+U0153	formula	27	p027_l09			hand					
+U0154	formula	27	p027_l10			hand					partly cancelled formula (crossed by the big X / arrow), carries an insertion mark
+U0155	line	27	p027_l11			hand					"struck-out shorthand word in the left margin + cancelled formula ""(B -> B-barbar)""; the box also catches pieces of lines 10 and 12"
+U0156	formula	27	p027_l12			hand					
+U0157	line	27	p027_l13			hand					"one shorthand outline and "":"" = end of a struck-out first version of line 15; plus a diagonal cancelling stroke"
+U0158	formula	27	p027_l14			hand					
+U0159	line	27	p027_l15			hand					"shorthand remark with longhand ""I 3)"" and "":"" (4-5 outlines), not transcribed"
+U0160	formula	27	p027_l16			hand					
+U0161	formula	27	p027_l17			hand					
+U0162	formula	27	p027_l19			hand					
+U0163	line	27	p027_l20			hand					"""| B [one shorthand outline] (A -> A-barbar)."" -- substitution remark, not transcribed"
+U0164	line	28	p028_l05			hand					"continuation of the sentence: shorthand with longhand ""III"", ends with ""."""
+U0165	gap	28	p028_l05 p028_l06 p028_l07 p028_l08 p028_l09 p028_l10 p028_l11 p028_l12 p028_l14 p028_l15 p028_l16 p028_l17 p028_l18 p028_l19 p028_l20 p028_l21 p028_l22	p028_l04	p028_end	hand		Formel $…$ entbehrlich ?			
+U0166	line	28	p028_l06			hand					"shorthand with ""III"" and ""I"", ends with ""."""
+U0167	line	28	p028_l07			hand					"shorthand mixed with formulas: ""A-bar v B ... A -> B , ... III."""
+U0168	formula	28	p028_l08			hand					A-bar -> (A -> B)
+U0169	formula	28	p028_l09			hand					B -> (A -> B)
+U0170	formula	28	p028_l10			hand					(A-bar -> C) -> [(B -> C) -> ((A -> B) -> C)]
+U0171	formula	28	p028_l11			hand					((A -> B) -> C) -> (A-bar -> C)
+U0172	formula	28	p028_l12			hand					((A -> B) -> C) -> (B -> C)
+U0173	line	28	p028_l14			hand					"formula ""A -> A o B"" (cancelled mark before it) + brace and first line of a shorthand side note"
+U0174	formula	28	p028_l15			hand					B -> A o B
+U0175	line	28	p028_l16			hand					"formula ""(A->C) -> (B->C) -> (A o B -> C)"" + second line of the shorthand side note (underlined)"
+U0176	line	28	p028_l17			hand					"""B"" (end of the formula of line 18) + first line of a boxed shorthand note"
+U0177	line	28	p028_l18			hand					"shorthand + formula ""A v B -> A o [B]"""
+U0178	line	28	p028_l19			hand					"formula ""A o B -> A v B"" + second line of the boxed shorthand note"
+U0179	line	28	p028_l20			hand					"shorthand mixed with formulas ""A o (A -> B) , ... A v (A -> B)"""
+U0180	line	28	p028_l21			hand					shorthand with heavy cancellations and interlinear words
+U0181	line	28	p028_l22			hand					end of the last sentence, small shorthand at the right margin
+U0182	line	29	p029_l07			hand					"same baseline as line 6, right of it: brace-like sign + ""von 0 bis 1"" + three more outlines + ""."" -- unread (""??"" tokens 24-25, editor's note ""values in [0,1]"")"
+U0183	formula	29	p029_l13			hand					"""Max:"" label written over the case brace of lines 14-17"
+U0184	formula	29	p029_l14			hand					"first row of the brace: ""(A-B) - A"" (the clean image has only the tie and ""B) - A""; ""(A-"" went to line 15)"
+U0185	formula	29	p029_l16			hand					"cancelled sign + brace, second row ""0 - A"", and the closing ""= 0."" (the ""= 0"" of token 38)"
+U0186	formula	29	p029_l17			hand					"third row of the brace: ""0"""
+U0187	line	29	p029_l19			hand					"gap: shorthand + ""A = 1/2, B = 1,"" + shorthand (one struck-out sign) + "":"""
+U0188	gap	29	p029_l19 p029_l20 p029_l21 p029_l22 p029_l23 p029_l24 p029_l25 p029_l26	p029_l18	p029_end	hand		stets = 0 ?			
+U0189	formula	29	p029_l20			hand					gap: (A->(A->B)) -> (A->B) = (1 - 1/2) - ((1 - 1/2) - 1/2)
+U0190	formula	29	p029_l21			hand					gap: = 1/2 - 0 = 1/2 =/= 0.
+U0191	formula	29	p029_l22			hand					gap: opening parenthesis + (A->B) -> ((B->C) -> (A->C))
+U0192	line	29	p029_l23			hand					"gap: one shorthand outline + struck-out ""A."" + ""-> (B->C) -> (A->C)"""
+U0193	line	29	p029_l24			hand					"gap: two shorthand outlines + ""(C-A) - (C-B) = B-A"""
+U0194	line	29	p029_l25			hand					"gap: shorthand mixed with ""0"", ""B >= C >= A"""
+U0195	line	29	p029_l26			hand					"gap: ""C-A."" + shorthand + ""0,"" + ""B-A >= C-A.)"""
+U0196	doubtful	32	p032_l06			hand	den	des Kettenschlusses . In	betrachteten Beispiel erhalten wir		
+U0197	formula	33	p033_l03			hand					c d -> v
+U0198	gap	33	p033_l03 p033_l04 p033_l06 p033_l07 p033_l08 p033_l09 p033_l10 p033_l11 p033_l13	p033_l02	p033_l14	hand		Beispiel :	Vermehrung trivialer Obersätze :		
+U0199	formula	33	p033_l04			hand					p q u v -> w
+U0200	formula	33	p033_l06			hand					a b c d p q -> w
+U0201	formula	33	p033_l07			hand					a b -> u
+U0202	formula	33	p033_l08			hand					c d -> v
+U0203	formula	33	p033_l09			hand					p q -> p
+U0204	formula	33	p033_l10			hand					p q -> q
+U0205	formula	33	p033_l11			hand					p q u v -> w
+U0206	formula	33	p033_l13			hand					a b c d p q -> w .
+U0207	formula	33	p033_l15			hand					"a b -> r   (GAP 7 starts here); the b touches ""Obersätze"" of line 14 and is missing in the clean line image"
+U0208	gap	33	p033_l15 p033_l16 p033_l17 p033_l19 p033_l20 p033_l21 p033_l22 p033_l23 p033_l25	p033_l14	p033_l26	hand		Vermehrung trivialer Obersätze :	Hier konnte allerdings $…$		
+U0209	formula	33	p033_l16			hand					b c -> s
+U0210	formula	33	p033_l17			hand					r s -> r
+U0211	formula	33	p033_l19			hand					a b c -> r
+U0212	formula	33	p033_l20			hand					"a struck-out sign, then the formula a b c -> r, then a cancelled passage (2 shorthand outlines + formula ""a b -> r c""); nothing of it is transcribed"
+U0213	line	33	p033_l21			hand					"4 shorthand outlines (first looks like ""wir"", last like ""Schluss...""), then formula a b c -> a; inside GAP 7"
+U0214	formula	33	p033_l22			hand					a b c -> b
+U0215	formula	33	p033_l23			hand					a b -> r
+U0216	formula	33	p033_l25			hand					a b c -> r
+U0217	formula	34	p034_l01			hand					"""a b d -> r"" (third letter corrected), gap 0; the bracket stroke of the page number is inside the box"
+U0218	gap	34	p034_l01 p034_l02 p034_l03 p034_l05 p034_l06 p034_l07 p034_l08 p034_l09 p034_l11 p034_l12 p034_l13 p034_l14 p034_l15 p034_l17 p034_l18 p034_l19 p034_l21	p034_l00	p034_l22	hand			Lassen wir nun Komplexe		
+U0219	formula	34	p034_l02			hand					b c d -> s   (gap 0)
+U0220	formula	34	p034_l03			hand					r s -> w   (gap 0)
+U0221	formula	34	p034_l05			hand					a b c d -> w   (gap 0)
+U0222	line	34	p034_l06			hand					"two short shorthand outlines + "":"" (heading of the second figure), gap 0"
+U0223	formula	34	p034_l07			hand					a b c d -> a   (gap 0)
+U0224	formula	34	p034_l08			hand					a b c d -> b   (gap 0)
+U0225	formula	34	p034_l09			hand					a b -> r   (gap 0)
+U0226	formula	34	p034_l11			hand					a b c d -> r   (gap 0)
+U0227	formula	34	p034_l12			hand					a b c d -> b   (gap 0)
+U0228	formula	34	p034_l13			hand					a b c d -> c   (gap 0)
+U0229	formula	34	p034_l14			hand					a b c d -> d   (gap 0)
+U0230	formula	34	p034_l15			hand					b c d -> s   (gap 0)
+U0231	formula	34	p034_l17			hand					a b c d -> s   (gap 0)
+U0232	formula	34	p034_l18			hand					a b c d -> r   (gap 0)
+U0233	formula	34	p034_l19			hand					r s -> w, underlined   (gap 0)
+U0234	formula	34	p034_l21			hand					"a b c d -> w   (gap 0); the letter ""b"" is missing from the clean line image (it went into line 20)"
+U0235	formula	34	p034_l24			hand					a b c d -> a   (after the last token, not in the transcription)
+U0236	formula	34	p034_l25			hand					a b c d -> b
+U0237	formula	34	p034_l27			hand					"""a b c d -> a b"" with a struck-out letter after b; at the right ""a b -> r"""
+U0238	line	34	p034_l28			hand					"struck-out passage: 3-4 shorthand outlines + ""a b c d ->"" (cancelled, no tokens); then the formula ""a b c d -> r"""
+U0239	line	34	p034_l29			hand					"3 shorthand outlines + formula ""a b c d -> s"" (underlined), not transcribed"
+U0240	formula	34	p034_l31			hand					a b c d -> r s
+U0241	formula	34	p034_l32			hand					r s -> w
+U0242	formula	34	p034_l34			hand					"a b c d -> w ,   (the letter ""b"" is missing from the clean line image, it went into line 33)"
+U0243	formula	35	p035_l05			hand					a b e f -> t
+U0244	gap	35	p035_l05 p035_l06 p035_l07 p035_l08 p035_l10 p035_l11 p035_l12 p035_l13 p035_l14 p035_l15 p035_l16 p035_l17 p035_l18 p035_l19 p035_l20 p035_l21 p035_l22 p035_l23 p035_l24 p035_l25 p035_l26	p035_l04	p035_end	hand		das . Beispiel .			
+U0245	formula	35	p035_l06			hand					b c d -> s
+U0246	formula	35	p035_l07			hand					a b -> r
+U0247	formula	35	p035_l08			hand					r s t u -> v
+U0248	formula	35	p035_l10			hand					a b c d e f u -> v (the inference stroke is also inside this box)
+U0249	formula	35	p035_l11			hand					A -> (B -> (E -> (F -> T))) : A1 (Fraktur)
+U0250	formula	35	p035_l12			hand					B -> (C -> (D -> S)) A2; at the right a second formula A -> (B -> (C -> (D -> (E -> (F -> (U -> V ...
+U0251	formula	35	p035_l13			hand					"A -> (B -> R) A3; at the right ""= K."" (end of the formula at the right of line 12) and, at the page edge, the closing brackets of that formula"
+U0252	formula	35	p035_l14			hand					R -> (S -> (T -> (U -> V))) A4
+U0253	formula	35	p035_l15			hand					A : A5, B : A6, C : A7, D : A8, E : A9, F : A10
+U0254	formula	35	p035_l16			hand					U : A11
+U0255	line	35	p035_l17			hand					small shorthand sign + A1, ..., A11 + small shorthand sign + V
+U0256	line	35	p035_l18			hand					4 shorthand words + small sign, continues line 17 to the right
+U0257	line	35	p035_l19			hand					"shorthand sentence(s), then ""T [sign] A1, A5, A6, A9, A10"""
+U0258	line	35	p035_l20			hand					"shorthand sign + ""S [sign] A2, A7, A8, A9"""
+U0259	line	35	p035_l21			hand					"shorthand sign + ""R [sign] A3, A5, A6"""
+U0260	line	35	p035_l22			hand					"shorthand word(s) + ""V [sign] A4, R, S, T, A11."""
+U0261	line	35	p035_l23			hand					"shorthand word(s) + "":"" + A1 -> (A2 -> .... -> (A11 -> V))"
+U0262	line	35	p035_l24			hand					"4 shorthand words + A1 -> (A2 -> (A3 -> (A4 -> K))) + dash + underlined ""evidente Implikationsformel"" (same two outlines as in line 4); the line image lacks the 4th word (the ""Formel"" hook) and is cut off at the right after ""evidente"""
+U0263	line	35	p035_l25			hand					only the full stop that ends the sentence of line 24
+U0264	formula	35	p035_l26			hand					an arrow out of the struck-out two-row formula at the foot of the page (the struck-out formula is otherwise not segmented)
+U0265	formula	36	p036_l03			hand					r s -> u
+U0266	gap	36	p036_l03 p036_l04 p036_l05 p036_l06 p036_l08 p036_l09 p036_l10 p036_l12 p036_l13 p036_l14 p036_l15 p036_l16 p036_l17 p036_l18 p036_l19 p036_l21 p036_l22 p036_l23 p036_l24 p036_l25 p036_l26 p036_l27 p036_l28 p036_l30 p036_l31 p036_l32 p036_l33 p036_l34 p036_l36 p036_l38 p036_l39 p036_l40 p036_l41 p036_l42 p036_l43 p036_l44 p036_l45	p036_l02	p036_end	hand		Ausschaltung abgeleiteter Obersätze .			
+U0267	formula	36	p036_l04			hand					a b -> r   |   s t -> v
+U0268	formula	36	p036_l05			hand					b c d -> s
+U0269	formula	36	p036_l06			hand					u v -> w
+U0270	formula	36	p036_l08			hand					c d -> t
+U0271	formula	36	p036_l09			hand					r s t -> w
+U0272	formula	36	p036_l10			hand					r s t -> w
+U0273	formula	36	p036_l12			hand					a b c d -> w
+U0274	line	36	p036_l13			hand					"one shorthand outline, then formula a b -> r; continues line 15 (together perhaps ""Statt dessen""), not transcribed"
+U0275	formula	36	p036_l14			hand					a b c d -> a (right column)
+U0276	line	36	p036_l15			hand					"single tall shorthand outline at the left margin, same outline as ""Statt"" on p. 32 line 22; starts the row of line 13"
+U0277	formula	36	p036_l16			hand					a b c d -> b
+U0278	formula	36	p036_l17			hand					b c d -> s
+U0279	formula	36	p036_l18			hand					a b -> r
+U0280	formula	36	p036_l19			hand					r s -> u (left column) + an inference bar of the right column
+U0281	formula	36	p036_l21			hand					a b c d -> r
+U0282	formula	36	p036_l22			hand					a b c d -> u
+U0283	formula	36	p036_l23			hand					a b c d -> b
+U0284	formula	36	p036_l24			hand					b c d -> s
+U0285	formula	36	p036_l25			hand					a b c d -> c
+U0286	formula	36	p036_l26			hand					c d -> t (left) + piece of the vertical divider + a b c d -> d (right)
+U0287	formula	36	p036_l27			hand					s t -> v
+U0288	formula	36	p036_l28			hand					b c d -> s
+U0289	formula	36	p036_l30			hand					b c d -> v   |   a b c d -> s
+U0290	formula	36	p036_l31			hand					a b c d -> u   |   a b c d -> c
+U0291	formula	36	p036_l32			hand					a b c d -> d (the d overwritten)
+U0292	formula	36	p036_l33			hand					b c d -> v
+U0293	formula	36	p036_l34			hand					c d -> t
+U0294	formula	36	p036_l36			hand					u v -> w   |   a b c d -> t
+U0295	formula	36	p036_l38			hand					"a b c d -> w   |   a b c d -> (its ""s"" is in the image of line 39)"
+U0296	formula	36	p036_l39			hand					inference bar fused with: the s of line 38, formula s t -> v, and a struck-out formula a b c d -> t
+U0297	formula	36	p036_l40			hand					a b c d -> v
+U0298	formula	36	p036_l41			hand					a b c d -> r
+U0299	formula	36	p036_l42			hand					a b c d -> s   r s -> u
+U0300	formula	36	p036_l43			hand					inference bar fused with parts (b, d -> u) of the formula a b c d -> u
+U0301	formula	36	p036_l44			hand					only the letters a and c of a b c d -> u (rest is in line 43)
+U0302	formula	36	p036_l45			hand					a b c d -> v   u v -> w
+U0303	formula	37	p037_l04			hand					"""rs -> u"" (inside GAP 32)"
+U0304	gap	37	p037_l04 p037_l05 p037_l06 p037_l07 p037_l08 p037_l09 p037_l10	p037_l03	p037_l12	hand		ursprünglichen Anwendung vor .	Vorteil der direkte Fortsetzung		
+U0305	formula	37	p037_l05			hand					"""st -> v"""
+U0306	formula	37	p037_l06			hand					"""uv -> w"" with inference stroke"
+U0307	formula	37	p037_l07			hand					"""rst -> w"""
+U0308	formula	37	p037_l08			hand					"""ab -> r"""
+U0309	formula	37	p037_l09			hand					"""bcd -> s"""
+U0310	formula	37	p037_l10			hand					"""cd -> t"""
+U0311	formula	38	p038_l02			hand					"""a_0 -> a_k :   a_{k+1} -> a_k"" (inside gap 4)"
+U0312	gap	38	p038_l02 p038_l03	p038_l01	p038_l06	hand		Unendlich viele Elemente $…$	Das abgeschlossene Satzsystem lautet		
+U0313	line	38	p038_l03			hand					"one shorthand outline, then ""k = 1, 2, 3, ....."" (inside gap 4)"
+U0314	formula	38	p038_l07			hand					"""1)  a_{k+n} -> a_k"" (gap 10)"
+U0315	gap	38	p038_l07	p038_l06	p038_l08	hand		abgeschlossene Satzsystem lautet :	2 ) Triviale Sätze		
+U0316	formula	38	p038_l19			hand					"""a_0 -> a_1"" (gap 97)"
+U0317	gap	38	p038_l19 p038_l20 p038_l21 p038_l22	p038_l17	p038_end	hand		System von unabhängige Axiome			
+U0318	formula	38	p038_l20			hand					"""a_{k+1} -> a_k"" (gap 97)"
+U0319	formula	38	p038_l21			hand					"""a_0 a_1 -> a_2"" (gap 97)"
+U0320	line	38	p038_l22			hand					"formula ""a_0 ... a_{k-1} -> a_k"", one shorthand outline, ""k = 1, 2, ...."" (gap 97)"
+U0321	line	39	p039_l10			hand					"not in the transcription (no gap token): ""<sign> a_k dieser Ding gehören .. , für k >= 6 .. auch erfüllt, weil"""
+U0322	doubtful	39	p039_l11			hand	Ebenso	dieser Dinge gehört .	sind die Axiome $…$		
+U0323	formula	39	p039_l16			hand					gap: a_{p/q} -> a_{p'/q'} | p/q < p'/q' ; also contains ~4 shorthand signs (für ... ) not transcribed
+U0324	gap	39	p039_l16 p039_l17 p039_l18	p039_l14	p039_l19	hand		$…$ von London .	Hier bleiben bei dem		
+U0325	formula	39	p039_l17			hand					gap: a_{3/4} -> a_{7/8}
+U0326	formula	39	p039_l18			hand					gap: the index 7/8 of line 17
+U0327	line	39	p039_l20			hand					second outline (-verfahren) of token 140, which is assigned to line 19 (a token cannot be given twice)
+U0328	line	40	p040_l02			hand					"formula ""a_0 -> a_1"" and a parenthesis ""( <one shorthand outline> 1 )"" (inside gap 3)"
+U0329	gap	40	p040_l02 p040_l03 p040_l04 p040_l06 p040_l07 p040_l08	p040_l01	p040_l10	hand		Unabhängiges Axiomensystem .	Frage , ob es		
+U0330	formula	40	p040_l03			hand					a_0 a_1 -> a_1/2 , a_1/2 -> a_1 (gap 3)
+U0331	formula	40	p040_l04			hand					four sequents with indices 1/2, 1/4, 3/4 (gap 3)
+U0332	formula	40	p040_l06			hand					four sequents with indices 1/4, 1/8, 3/8, 1/2 (gap 3)
+U0333	formula	40	p040_l07			hand					four sequents with indices 1/2, 3/4, 5/8, 7/8 (gap 3)
+U0334	formula	40	p040_l08			hand					"only a row of dashes ""-- - - -"" (""and so on"") closing the list of formulas"
+U0335	doubtful	40	p040_l12			hand	Evidenz	durch Vertauschung auf die	ein unabhängiges Axiomsystem herzustellen		
+U0336	doubtful	40	p040_l13			hand	Vertauschung	immer möglich ist durch	auf die Evidenz ein		
+U0337	formula	40	p040_l16			hand					"crossed-out (cancelled) formulas ""A -> A v B"", not in the transcription"
+U0338	formula	41	p041_l17			hand					gap 90: x->x = f->x = w
+U0339	gap	41	p041_l17 p041_l18 p041_l19 p041_l20 p041_l21 p041_l22	p041_l15	p041_l23	hand		Wert ist $…$ .	Bemerkung : Die Unabhängigkeit		
+U0340	line	41	p041_l18			hand					"gap 90: formulas ""x≠y, x≠f ... x->y = y."" with two short shorthand words (stroke at start, small sign before x->y)"
+U0341	line	41	p041_l19			hand					"gap 90: parenthesis, two shorthand words then ""x->w = w, w->x = x)"""
+U0342	formula	41	p041_l20			hand					gap 90: w&x = x∨f = x&x = x∨x = x
+U0343	line	41	p041_l21			hand					"gap 90: ""f&x = f, w∨x = w."" followed by one shorthand word and a full stop"
+U0344	line	41	p041_l22			hand					"gap 90: ""x,y = a,b,c; x≠y ... x&y = f, x∨y = w."" with the same two short shorthand words as line 18"
+U0345	line	42	p042_l12			hand					"""B = a"" + brace + shorthand "", so ... wir:"" + formula (w->a)->((w->b)->(w->a&b))"
+U0346	gap	42	p042_l12 p042_l13 p042_l14 p042_l15 p042_l16 p042_l17 p042_l18	p042_l11	p042_l19	hand		$…$ Nämlich setzen wir	Es besteht also in		
+U0347	gap	42	p042_l12 p042_l13 p042_l14 p042_l15 p042_l16 p042_l17 p042_l18	p042_l11	p042_l19	hand		$…$ Nämlich setzen wir	Es besteht also in		
+U0348	formula	42	p042_l13			hand					"""C = b"" and a->(b->a&b)"
+U0349	formula	42	p042_l14			hand					a->(b->f) = a->f = f.
+U0350	line	42	p042_l15			hand					"shorthand (5 outlines, last one ""Formel"") + formula (B->A)->((C->A)->(BvC->A))"
+U0351	line	42	p042_l16			hand					"shorthand + ""A = f, B = a, C = b"" + a cancelled outline"
+U0352	line	42	p042_l17			hand					"one shorthand outline + "":"" + formula (a->f)->((b->f)->(avb->f))"
+U0353	formula	42	p042_l18			hand					= f->(f->(w->f)) = f->(f->f) = f->w = w.
+U0354	formula	44	p044_l01			hand					"struck-out formula ""k u v w -> r"""
+U0355	gap	44	p044_l01 p044_l02 p044_l03 p044_l05 p044_l06 p044_l08 p044_l09 p044_l10 p044_l11 p044_l12 p044_l13 p044_l14 p044_l15 p044_l16 p044_l17	p044_l00	p044_l19	hand			Deutung unseres Kalküls als		
+U0356	formula	44	p044_l02			hand					g u v r -> s
+U0357	formula	44	p044_l03			hand					"u v w r f k s -> s (written at the right; the descender of ""f"" is cut off into line 4)"
+U0358	formula	44	p044_l05			hand					g u v w r f k -> s
+U0359	formula	44	p044_l06			hand					"k u v w -> r, ""k u v w"" underlined"
+U0360	formula	44	p044_l08			hand					g u v w f k -> s
+U0361	formula	44	p044_l09			hand					a b c -> u
+U0362	formula	44	p044_l10			hand					c d -> v
+U0363	formula	44	p044_l11			hand					d f -> w
+U0364	formula	44	p044_l12			hand					"""-> k"", right part of ""g i -> k"" (left part in line 13)"
+U0365	formula	44	p044_l13			hand					"""g i"" (left part of ""g i -> k"") + inference rule"
+U0366	formula	44	p044_l14			hand					a b c d f g i -> s
+U0367	formula	44	p044_l15			hand					"""h ->"", middle of ""g h -> f"" (rest in line 16)"
+U0368	formula	44	p044_l16			hand					"""g ... f"" of ""g h -> f"" + inference rule"
+U0369	formula	44	p044_l17			hand					a b c d g h i -> s
+U0370	formula	45	p045_l08			hand					"only the negation bar: last symbol of formula token 57, whose other symbols ""&, v,"" are on line 9"
+U0371	line	46	p046_l05			hand					shorthand sentence, first word struck out; ends with full stop
+U0372	gap	46	p046_l05 p046_l06 p046_l07 p046_l08 p046_l09 p046_l10 p046_l11 p046_l12 p046_l13 p046_l14 p046_l15 p046_l16 p046_l17 p046_l18 p046_l19 p046_l20 p046_l21 p046_l22 p046_l23 p046_l24 p046_l25 p046_l26	p046_l04	p046_end	hand		die Negation von $…$			
+U0373	line	46	p046_l06			hand					"formula ""A -> B"" followed by a shorthand remark in brackets"
+U0374	formula	46	p046_l07			hand					"""+(A)"" = premise of the proof figure +(A) / +(B)"
+U0375	line	46	p046_l08			hand					"""+(B)"" under the inference bar; right: shorthand ""es gibt ..."" above a bar"
+U0376	line	46	p046_l09			hand					"shorthand ""es gibt ..."" under the bar (conclusion of the verbal figure)"
+U0377	line	46	p046_l10			hand					full shorthand line with commas
+U0378	line	46	p046_l11			hand					shorthand annotations under a brace of line 10 and above the a/e scheme
+U0379	line	46	p046_l12			hand					"letters ""a  e"" of the square of opposition + shorthand label right of the brace"
+U0380	line	46	p046_l13			hand					shorthand word(s) in the left margin
+U0381	line	46	p046_l14			hand					"shorthand + ""i | o"" of the square of opposition, brace, shorthand label"
+U0382	line	46	p046_l15			hand					single struck-out shorthand word
+U0383	formula	46	p046_l16			hand					A -> B | A -> B-quer
+U0384	formula	46	p046_l17			hand					+(A & B) | +(A & B-quer) under the bar
+U0385	line	46	p046_l18			hand					"LONGHAND, not shorthand: ""barb. cel. dar. ferio"" (syllogism mnemonics)"
+U0386	line	46	p046_l19			hand					"LONGHAND: ""ces. camestr. fest. bar."""
+U0387	line	46	p046_l20			hand					"LONGHAND: ""darapt. disam. datisi fel. boc. feriso ( darapti , felapton"""
+U0388	line	46	p046_l21			hand					"LONGHAND: ""bamal. camenes dim. fesap. fresison   bamalip fesapo )"""
+U0389	formula	46	p046_l22			hand					"roman numeral ""I"" heading the first syllogistic figure"
+U0390	formula	46	p046_l23			hand					"roman numeral ""IV."" heading the fourth figure"
+U0391	formula	46	p046_l24			hand					figure schemes row 1: M P | (II) P M | (III) M P | P M (first letters struck out in IV)
+U0392	formula	46	p046_l25			hand					row 2: S M | S M | M S | M S, with inference bars
+U0393	formula	46	p046_l26			hand					row 3 (conclusions): S P | S P | S P
+U0394	line	47	p047_l04			hand					"shorthand with numeral ""15"" (+ ""Fälle"" outline as in line 3); a small cancelled sign at the line start"
+U0395	gap	47	p047_l04 p047_l05 p047_l06 p047_l07 p047_l08 p047_l10 p047_l11 p047_l12 p047_l13 p047_l14 p047_l15 p047_l16 p047_l17 p047_l18 p047_l19 p047_l20 p047_l21 p047_l22 p047_l23	p047_l03	p047_end	hand		man $…$ Fälle .			
+U0396	line	47	p047_l05			hand					"shorthand with numeral ""19"" (+ ""Fälle""); a struck-out outline at the line end"
+U0397	formula	47	p047_l06			hand					"single longhand letter ""P"" written above the struck-out letter in line 7 (interlinear correction)"
+U0398	line	47	p047_l07			hand					"shorthand; struck-out outline at the line start, one struck-out letter in the middle (replaced by the ""P"" of line 6)"
+U0399	line	47	p047_l08			hand					"shorthand with one struck-out word; at right a parenthesis ""( ... -> !)"" (shorthand + arrow)"
+U0400	formula	47	p047_l10			hand					"cancelled formulas ""A v M, M v B"" (struck through by a long stroke)"
+U0401	formula	47	p047_l11			hand					"""A-bar v M, A v M-bar, A-bar v M-bar"""
+U0402	line	47	p047_l12			hand					"shorthand + formula ""A v M"", closed by a large bracket"
+U0403	line	47	p047_l13			hand					"one shorthand word + "":"" then formulas ""+(A&M), +(A&M-bar), +(A-bar&M), +(A-bar&M-bar)"""
+U0404	line	47	p047_l14			hand					"shorthand with letters ""A, B"""
+U0405	line	47	p047_l15			hand					"shorthand with ""A"", ""A-bar"", ""B"", ""B-bar"""
+U0406	formula	47	p047_l16			hand					"""A v M, A v M-bar, +(A&M), +(A&M-bar)"""
+U0407	formula	47	p047_l17			hand					"""B v M, B v M-bar, +(B&M), +(B&M-bar)"""
+U0408	line	47	p047_l18			hand					"shorthand with numeral ""16"""
+U0409	line	47	p047_l19			hand					"upper row of a two-row figure: ""A v M  =  { A v M   +(A&M) }"" + shorthand at the far right; the shorthand between ""="" and "":"" sits between the rows (image of line 20)"
+U0410	line	47	p047_l20			hand					"lower row: ""B v M"", shorthand (with letter M), ""+(B&M)  +(B&M)."" + shorthand/letters at the far right"
+U0411	line	47	p047_l21			hand					only a comma belonging to the shorthand in the middle of rows 19/20
+U0412	formula	47	p047_l22			hand					"""A, B"" (struck through, apparently cancelled together with the unsegmented struck-out shorthand left of it) "". +(A&M)"""
+U0413	line	47	p047_l23			hand					"""+(B&M-bar)"" followed by shorthand"
+U0414	formula	48	p048_l02			hand					row of four formulas: A v M, A v M-bar (struck out, mostly missing from the line image), A v M (one letter struck), A v M-bar
+U0415	gap	48	p048_l02 p048_l03 p048_l04 p048_l05 p048_l06 p048_l07 p048_l08 p048_l09 p048_l10 p048_l11 p048_l12 p048_l13 p048_l14 p048_l15 p048_l16	p048_l01	p048_l17	hand		bleiben folgende 6 Möglichkeiten	Wie können nun aus		
+U0416	formula	48	p048_l03			hand					B v M-bar, struck-out formula, +(B & M-bar), +(B & M)
+U0417	line	48	p048_l04			hand					"shorthand sentence with ""A v B"", ends with full stop"
+U0418	line	48	p048_l05			hand					"shorthand sentence with ""M v M-bar"""
+U0419	line	48	p048_l06			hand					shorthand, a long struck-out passage in the middle
+U0420	formula	48	p048_l07			hand					M -> A-bar (struck out), M -> B, M -> A
+U0421	formula	48	p048_l08			hand					"struck-out formula fragment ""B -"" below the struck-out formula of line 7"
+U0422	formula	48	p048_l09			hand					S-bar(?) -> M, +(B & M)
+U0423	line	48	p048_l10			hand					"shorthand with substitutions ""P/B, S/A-bar""; struck-out sign at the line start"
+U0424	line	48	p048_l11			hand					"left: formula M -> P (top of the syllogism M->P, S->M / S->P); right: shorthand with ""P/A, S/B"""
+U0425	line	48	p048_l12			hand					left: formula S -> M; right: two shorthand outlines + colon
+U0426	formula	48	p048_l13			hand					S -> P under the inference rule
+U0427	line	48	p048_l14			hand					"M -> P, then one shorthand outline in parentheses + "": M -> P"" (formulas + 1 shorthand word)"
+U0428	formula	48	p048_l15			hand					+(S & M) | S&M -> S&P
+U0429	formula	48	p048_l16			hand					+(S & P) (an M struck out), +(S & M)
+U0430	formula	48	p048_l18			hand					S & P. under the inference rule
+U0431	line	48	p048_l22			hand					"shorthand with ""A, B / S, P"""
+U0432	gap	48	p048_l22 p048_l23 p048_l24	p048_l21	p048_end	hand		Figuren abgeleitet werden ?			
+U0433	line	48	p048_l23			hand					"shorthand with ""P, S""; second half underlined"
+U0434	line	48	p048_l24			hand					shorthand; underlined beginning with colon, one struck-out word
+U0435	gap	49		p049_l00	p049_end	auto					
+U0436	formula	50	p050_l00			hand					"mixed image: page number ""50."" with bracket stroke; the raised final wave of ""Möglichkeiten"" (token 5, row of line 1); at right ""a i i"" = first row of the 4-row table of moods (GAP 6)"
+U0437	formula	50	p050_l02			hand					"""e i o"" (table of moods, GAP 6)"
+U0438	gap	50	p050_l02 p050_l03 p050_l04 p050_l05 p050_l06 p050_l07 p050_l08 p050_l09 p050_l10 p050_l11 p050_l12 p050_l13 p050_l14 p050_l15 p050_l16 p050_l17	p050_l01	p050_l19	hand		so die 4 Möglichkeiten	Bei Aristoteles kommen noch		
+U0439	formula	50	p050_l03			hand					"""i a i"""
+U0440	formula	50	p050_l04			hand					"""o a o ."""
+U0441	formula	50	p050_l05			hand					"""IV."" and top row of two proof figures: ""P-bar -> M-bar"", ""P -> M"""
+U0442	line	50	p050_l06			hand					"shorthand + "":"" + figure ""M-bar -> S-bar / S -> P"", brace, shorthand + "":"" + ""M -> S-bar"""
+U0443	formula	50	p050_l07			hand					"conclusion ""S -> P-bar"" under the inference bar of the right figure"
+U0444	line	50	p050_l08			hand					"two struck-out outlines, then shorthand ending "": a e e"""
+U0445	line	50	p050_l09			hand					"two shorthand outlines, then top row of two figures ""P -> M-bar"" (the left figure is cancelled)"
+U0446	formula	50	p050_l10			hand					"""+(S & M-bar)"" (cancelled, with part of the cancelled row below) and ""+(M & S)"""
+U0447	formula	50	p050_l11			hand					"""+"" of the cancelled left figure and conclusion ""+(S & P-bar)"" under the inference bar"
+U0448	line	50	p050_l12			hand					"shorthand with letters ""S, P :"" then ""+(P & M)""; at the far right a struck-out formula"
+U0449	formula	50	p050_l13			hand					"""M -> S"" (with corrections) over the inference bar, start of ""+(S"""
+U0450	formula	50	p050_l14			hand					"""& P)"" = rest of the conclusion ""+(S & P)"" of the figure in line 13"
+U0451	line	50	p050_l15			hand					"parenthesis ""( P, M, S + shorthand ... .)"""
+U0452	line	50	p050_l16			hand					"shorthand (""Wir bekommen ..."" outlines as in line 1) ending with ""e i o ."""
+U0453	formula	50	p050_l17			hand					"""i a i"" written under the ""e i o"" of line 16 (first ""i"" partly outside the image)"
+U0454	line	50	p050_l22			hand					"""M -> S"", shorthand, ""P -> S"", shorthand with letter M, ""+(P & S),"""
+U0455	gap	50	p050_l22 p050_l23 p050_l24 p050_l25 p050_l26 p050_l27 p050_l28	p050_l21	p050_end	hand		Schluss $…$ $…$ ZB			
+U0456	line	50	p050_l23			hand					"shorthand, ""+(S & P),"", shorthand, upper part of figure ""P -> M / M -> S"""
+U0457	line	50	p050_l24			hand					"rule under the start of line 23; lower part of the figure ""-> S / +(S & P)""; longhand in quotes „bamalip“ (not in transcription)"
+U0458	line	50	p050_l25			hand					one shorthand outline, last word of the underlined heading of line 26
+U0459	line	50	p050_l26			hand					"underlined shorthand heading "":"" shorthand, ""A -> B : -(A & B-bar)"""
+U0460	line	50	p050_l27			hand					"at left a slanted longhand word (probably ""barbara"") and a struck-out figure; shorthand; ""-(M & S & P-bar)"" (corrected), ""-(M & S & P-bar)"""
+U0461	formula	50	p050_l28			hand					"""-(S & M-bar), -(M-bar & S & P-bar) } -(S & P-bar)"""
+U0462	formula	51	p051_l02			hand					"""M -> P ... -(M & P-bar)"" (GAP 2)"
+U0463	formula	51	p051_l04			hand					"""+(S & P-bar)  +(S & P-bar)"""
+U0464	gap	51	p051_l04 p051_l05 p051_l06 p051_l07 p051_l08 p051_l09 p051_l10 p051_l11 p051_l12 p051_l13 p051_l14	p051_l03	p051_l15	hand		Ableitung von	Schlussweise nach Leibniz .		
+U0465	formula	51	p051_l05			hand					"""-(M & S & P-bar)"""
+U0466	formula	51	p051_l06			hand					"struck-out formula ""(M&S&P-bar) v (M&S&P)"""
+U0467	formula	51	p051_l07			hand					"cancelled ""+ A"" and an opening bracket (the shorthand that follows it is in no segmented line)"
+U0468	formula	51	p051_l08			hand					""": -(A & B)   -(A & B)"""
+U0469	formula	51	p051_l09			hand					"""+(A)"""
+U0470	formula	51	p051_l10			hand					"""A"""
+U0471	formula	51	p051_l11			hand					"""+(A & B-bar)   -(A & B-bar)"" with inference strokes"
+U0472	formula	51	p051_l12			hand					"""-(A & B) , +(A & B)"" with fence curve"
+U0473	formula	51	p051_l13			hand					"""-(A) . )"""
+U0474	formula	51	p051_l14			hand					"""+ A"""
+U0475	doubtful	51	p051_l28			hand	also	Bezeichnung für Variablenwerte ,	für variable Funktionen ,		
+U0476	line	54	p054_l02			hand					one small struck-out outline below line 0, no token
+U0477	doubtful	54	p054_l11			hand	entgegen	identische Formel . Hier	wir aus der identischen		
+U0478	line	54	p054_l14			hand					"interlinear insertion above line 15 with caret; = block [51] tokens 121-123 ""für die Darstellung"""
+U0479	line	54	p054_l15			hand					"insertion sign ""F->"", then ""Es ist besser, ... die ... wegzulassen, dadurch entsteht"" = roughly block [51] tokens 118-120,124,126,128-131; one further small sign after ""die"" is unexplained"
+U0480	line	54	p054_l16			hand					"middle of the row of line 15 with its underline: ""zunächst"" and ""Formelvariablen"" = block [51] tokens 125,127"
+U0481	line	54	p054_l17			hand					"""ein engerer Bereich, der für verschiedene elementare Theorien ausreicht,"" = block [51] tokens 132-142"
+U0482	line	54	p054_l18			hand					"left: two struck-out, underlined words (no token anywhere); right: ""zB für die Theorie der Zwischenbeziehung von"" = block [51] tokens 143-149"
+U0483	line	54	p054_l19			hand					"longhand ""Huntington, bei der die Existenz-"" and below it ""-sätze"" = block [51] tokens 150-155"
+U0484	line	54	p054_l20			hand					"rest of the last row: ""ausgeschaltet werden"" = block [51] tokens 156-157"
+U0485	formula	55	p055_l02			hand					"struck-out label ""(A)"" in the left margin (false start), no token"
+U0486	formula	55	p055_l04			hand					gap 19: (A) Zw(a,b,c) -> Zw(c,b,a)
+U0487	gap	55	p055_l04 p055_l05 p055_l06 p055_l07 p055_l08 p055_l09 p055_l10 p055_l11 p055_l12 p055_l13 p055_l14 p055_l15	p055_l03	p055_l16	hand		und $…$ “ .	Vereinfachungen :		
+U0488	formula	55	p055_l05			hand					gap 19: (B) a/=b & b/=c & c/=a -> {Zw(b,a,c) v Zw(c,a,b)
+U0489	formula	55	p055_l06			hand					gap 19: v Zw(a,b,c) v Zw(c,b,a) v Zw(a,c,b) v Zw(b,c,a)}.
+U0490	formula	55	p055_l07			hand					gap 19: (C) a/=b & b/=c & c/=a
+U0491	formula	55	p055_l08			hand					gap 19: -> (Zw(a,b,c) -> not Zw(a,c,b))
+U0492	formula	55	p055_l09			hand					gap 19: (D) Zw(a,b,c) -> a/=b & b/=c & c/=a
+U0493	formula	55	p055_l10			hand					gap 19: (G) a/=b & b/=c & c/=d (& a/=c: encircled) & a/=d & b/=d
+U0494	formula	55	p055_l11			hand					gap 19: -> {Zw(a,b,c) -> (Zw(a,b,d) v Zw(d,b,c))
+U0495	line	55	p055_l12			hand					"gap 19: underlined shorthand heading ""[1 outline]: [about 3 outlines]"" (not transcribed), then formula a = a at the right"
+U0496	formula	55	p055_l13			hand					gap 19: a = b -> (a = c -> b = c)
+U0497	formula	55	p055_l14			hand					gap 19: a = b -> (Zw(a,c,d) -> Zw(b,c,d))
+U0498	formula	55	p055_l15			hand					gap 19: a = b -> (Zw(c,a,d) -> Zw(c,b,d))
+U0499	formula	55	p055_l18			hand					gap 22: (B') a/=b & b/=c & c/=a -> {Zw(b,a,c)
+U0500	gap	55	p055_l18 p055_l19 p055_l20 p055_l21 p055_l22 p055_l23 p055_l24 p055_l25 p055_l26	p055_l16	p055_end	hand		“ . Vereinfachungen :			
+U0501	formula	55	p055_l19			hand					gap 22: v Zw(c,b,a) v Zw(a,c,b)}
+U0502	formula	55	p055_l20			hand					fragment: the prime of the label (C') of line 22
+U0503	formula	55	p055_l21			hand					"gap 22: fragment of line 22: the negation bar and the ""Zw"" of the negated Zw(a,c,b)"
+U0504	formula	55	p055_l22			hand					"gap 22: (C') Zw(a,b,c) -> not Zw(a,c,b)   (bar and ""Zw"" of the last term are in the image of line 21, the prime in line 20)"
+U0505	formula	55	p055_l23			hand					fragment: the negation bar over Zw(a,b,a) of line 24
+U0506	formula	55	p055_l24			hand					gap 22: (D') not Zw(a,b,a)
+U0507	formula	55	p055_l25			hand					gap 22: (G') a/=d & b/=d & c/=d -> {Zw(a,b,c)
+U0508	formula	55	p055_l26			hand					gap 22: -> (Zw(a,b,d) v Zw(d,b,c))}
+U0509	formula	56	p056_l01			hand					gap 5: Zw(a,b,c) & Zw(b,a,d) -> Zw(c,a,d)
+U0510	gap	56	p056_l01 p056_l02 p056_l03	p056_l00	p056_l04	hand		ist zu beweisen :	Können wir also ableiten		
+U0511	formula	56	p056_l02			hand					gap 5: Zw(a,b,c) -> Zw(c,b,a)
+U0512	formula	56	p056_l03			hand					gap 5: Zw(b,a,d) -> Zw(d,a,b)
+U0513	formula	56	p056_l09			hand					"gap 18: struck-out formula start ""d= . Zw(c,b,a) ->"""
+U0514	gap	56	p056_l09 p056_l10 p056_l12 p056_l13 p056_l15 p056_l16 p056_l17 p056_l18	p056_l08	p056_l19	hand		wir $…$ Hierzu folgendes	Nunmehr erhalten wir (		
+U0515	formula	56	p056_l10			hand					gap 18
+U0516	formula	56	p056_l12			hand					gap 18
+U0517	formula	56	p056_l13			hand					gap 18
+U0518	formula	56	p056_l15			hand					gap 18
+U0519	formula	56	p056_l16			hand					gap 18
+U0520	formula	56	p056_l17			hand					gap 18
+U0521	formula	56	p056_l18			hand					gap 18
+U0522	formula	56	p056_l20			hand					gap 35
+U0523	gap	56	p056_l20 p056_l21 p056_l22 p056_l23	p056_l19	p056_l24	hand		9 ) ) :	durch Kettenschluss		
+U0524	formula	56	p056_l21			hand					"gap 35, continuation ""& a≠d & b≠d & c≠d"""
+U0525	formula	56	p056_l22			hand					"gap 35: ""Zw(a,b,c) -> Zw(b,a,c)"" with overbar, partly struck/overwritten"
+U0526	formula	56	p056_l23			hand					"gap 35: struck-out formula ""a≠b & ... & Zw(b,a,d) -> Zw.."""
+U0527	formula	57	p057_l01			hand					gap 0: a≠b & ... & Zw(b,a,d)
+U0528	gap	57	p057_l01 p057_l02 p057_l03 p057_l04 p057_l05	p057_l00	p057_l06	hand			Wenn wir auch die		
+U0529	formula	57	p057_l02			hand					gap 0: -> Zw(b,a,c) ∨ Zw(c,a,d)
+U0530	formula	57	p057_l03			hand					gap 0: a≠b & ... & Zw(b,a,d) & not-Zw(b,a,c) -> Zw(c,a,d)
+U0531	formula	57	p057_l04			hand					gap 0: Zw(a,b,c) & Zw(b,a,d) -> Zw(c,a,d)
+U0532	line	57	p057_l05			hand					"gap 0: shorthand remark in parentheses ""( ... )."" (about 2-3 outlines), then a long dash"
+U0533	formula	57	p057_l17			hand					gap 53: a=b -> (a=c -> b=c)
+U0534	gap	57	p057_l17 p057_l18 p057_l19 p057_l20 p057_l21	p057_l16	p057_end	hand		Neutrale Variablen . $…$			
+U0535	formula	57	p057_l18			hand					gap 53: A(r) : Zw(r,c,d)
+U0536	formula	57	p057_l19			hand					gap 53: a=b -> (Zw(a,c,d) -> Zw(b,c,d))
+U0537	formula	57	p057_l20			hand					gap 53: A(r) : Zw(c,r,d)
+U0538	formula	57	p057_l21			hand					gap 53: a=b -> (Zw(c,a,d) -> Zw(c,b,d)).
+U0539	doubtful	58	p058_l01			hand	doch	Nun sind wir aber	nicht mit der Formalisierung		
+U0540	doubtful	58	p058_l03			hand	und	Urteil ? ? Vorderglied	das ? ? allgemeine		
+U0541	formula	58	p058_l04			hand					struck-out formula A(a) -> ..., then fr.A(a) -> fr.B
+U0542	gap	58	p058_l04 p058_l05 p058_l06 p058_l07 p058_l08 p058_l09 p058_l10 p058_l11 p058_l12 p058_l13 p058_l14 p058_l15 p058_l16 p058_l17 p058_l18 p058_l19 p058_l20 p058_l21 p058_l22 p058_l23 p058_l24 p058_l25 p058_l26 p058_l27	p058_l03	p058_end	hand		? ? allgemeine Urteil			
+U0543	line	58	p058_l05			hand					"shorthand with a, fr.B; ends with "":"""
+U0544	line	58	p058_l06			hand					shorthand with a, fr.A(a), fr.B
+U0545	line	58	p058_l07			hand					"formula fr.A(a) -> fr.B(a) + 3-4 shorthand outlines + "","""
+U0546	line	58	p058_l08			hand					shorthand with a, fr.A a, a, fr.B(a)
+U0547	line	58	p058_l09			hand					underlined outline inserted in the lower middle of line 8
+U0548	line	58	p058_l10			hand					"negated fr.A(a) (overbar), shorthand, "":"", shorthand, a, fr.A(a)."
+U0549	line	58	p058_l11			hand					one outline inserted between lines 10 and 13 (right)
+U0550	line	58	p058_l12			hand					left half of a text row: shorthand, small insertion above the second word
+U0551	line	58	p058_l13			hand					"right half of the same row: underlined outline + 2-3 outlines + ""."""
+U0552	line	58	p058_l14			hand					"start of the marginal note (far left) + ""(x) fr.A(x)"", shorthand, "":"", fr.A(a), struck-out sign, shorthand"
+U0553	line	58	p058_l15			hand					marginal note at the left edge (set off by a bracket), 2nd piece
+U0554	line	58	p058_l16			hand					marginal note, one outline
+U0555	line	58	p058_l17			hand					"right half of a row: (x) fr.A(x) + shorthand + ""."""
+U0556	line	58	p058_l18			hand					marginal note (3rd line) + left half of the row of line 17: shorthand outlines
+U0557	line	58	p058_l19			hand					"marginal note, last lines (shorthand + something like ""= . 5."") cut by the bracket"
+U0558	formula	58	p058_l20			hand					fr.A(a) -> fr.B(a) (two specks of the marginal note at the far left)
+U0559	line	58	p058_l21			hand					2 shorthand outlines + formula (x) fr.A(x) -> (x) fr.B(x)
+U0560	line	58	p058_l22			hand					"3-4 shorthand outlines, "":"", formula A & B -> A"
+U0561	formula	58	p058_l23			hand					(x) A(x) -> A(a)
+U0562	formula	58	p058_l24			hand					two columns: fr.A -> fr.B(a) | fr.U -> (fr.V, corrected) -> fr.B(a)
+U0563	formula	58	p058_l25			hand					fr.A -> (x) fr.B(x) | fr.U & fr.V -> fr.B(a)
+U0564	formula	58	p058_l26			hand					fr.U & fr.V -> (x) fr.B(x)
+U0565	formula	58	p058_l27			hand					fr.U -> (fr.V -> (x) fr.B(x))
+U0566	line	59	p059_l02			hand					"GAP 1: shorthand with formulas ""A(a)"", ""(x)A(x)"", ""A v A-bar"" (c. 7 outlines), ends with a comma"
+U0567	gap	59	p059_l02 p059_l03	p059_l00	p059_l04	hand			Regel der Umbenennung der		
+U0568	line	59	p059_l03			hand					GAP 1: shorthand, c. 7 outlines, period
+U0569	line	59	p059_l06			hand					"GAP 8: insertion sign ""F"", one shorthand word, then formula ""Sum_{n=1}^k phi(n,1) + ... + Sum_{n=1}^k phi(n,100)"""
+U0570	gap	59	p059_l06 p059_l07 p059_l08 p059_l09 p059_l10 p059_l11 p059_l12 p059_l13 p059_l14 p059_l15 p059_l16 p059_l17 p059_l18 p059_l19 p059_l20 p059_l21 p059_l22 p059_l23 p059_l24 p059_l25 p059_l26 p059_l27	p059_l05	p059_end	hand		Umbenennung der gebundenen Variablen			
+U0571	formula	59	p059_l07			hand					"upper limits ""100"" and ""k"" of the double sum in line 9"
+U0572	formula	59	p059_l08			hand					"""="" before the double sum in line 9"
+U0573	formula	59	p059_l09			hand					"""Sum_{m=1}^{100} Sum_{n=1}^{k} phi(n,m)"""
+U0574	line	59	p059_l10			hand					"""Sum_n Sum_n phi(n,n)"" followed by one shorthand word and a period"
+U0575	line	59	p059_l11			hand					two shorthand outlines and a colon
+U0576	formula	59	p059_l12			hand					"""Sum_n Sum_n (n+2n)^n"" (the dots at the far left are the colon of line 11)"
+U0577	line	59	p059_l13			hand					two shorthand outlines
+U0578	line	59	p059_l14			hand					"one shorthand outline, then ""Sum_n Sum_m (n+2m)^n"""
+U0579	line	59	p059_l15			hand					"one shorthand outline, then ""Sum_n Sum_m (n+2m)^m"""
+U0580	line	59	p059_l16			hand					three shorthand outlines
+U0581	formula	59	p059_l17			hand					"""(x)(x)(A(x) v B(x,x))"" with one struck-out sign after A(x)"
+U0582	line	59	p059_l18			hand					one small shorthand outline
+U0583	line	59	p059_l19			hand					"one shorthand outline and a slash, then ""(x)(y)(A(x) v B(x,y))"""
+U0584	line	59	p059_l20			hand					"one shorthand outline and a slash, then ""(x)(y)(A(x) v B(y,x))"""
+U0585	line	59	p059_l21			hand					"one shorthand outline and a slash, then ""(x)(y)(A(x) v B(y,y))."""
+U0586	line	59	p059_l22			hand					"shorthand word, colon, ""A(x)"", slash, two more outlines"
+U0587	line	59	p059_l23			hand					shorthand with a quoted underlined word and one struck-out word, ends with a colon
+U0588	line	59	p059_l24			hand					"shorthand (4 outlines, period), ""(x)A(x)"", more shorthand, ""A"" at the end"
+U0589	line	59	p059_l25			hand					"""Pi(A)"" (preceded by a small cancelled sign), shorthand"
+U0590	line	59	p059_l26			hand					shorthand, c. 9 outlines
+U0591	line	59	p059_l27			hand					shorthand, end of the paragraph (two cramped rows at the lower right)
+U0592	formula	61	p061_l03			hand					(x)(A(x) -> B(x))
+U0593	gap	61	p061_l03 p061_l04 p061_l05 p061_l06 p061_l07 p061_l08 p061_l09 p061_l10 p061_l11 p061_l12 p061_l13 p061_l14 p061_l15 p061_l16 p061_l17	p061_l02	p061_l19	hand		Einfachste Ableitung	Aber nicht nur Schlussverfahren		
+U0594	formula	61	p061_l04			hand					(x)(B(x) -> C(x))
+U0595	line	61	p061_l05			hand					four shorthand outlines, then formula A(a) -> B(a)
+U0596	formula	61	p061_l06			hand					B(a) -> C(a)
+U0597	line	61	p061_l07			hand					three shorthand outlines
+U0598	formula	61	p061_l08			hand					A(a) -> C(a)
+U0599	line	61	p061_l09			hand					shorthand word(s), then formula (x)(A(x) -> C(x))
+U0600	formula	61	p061_l10			hand					(x)(A(x) -> B(x))
+U0601	formula	61	p061_l11			hand					cancelled sign, then (Ex)(A(x) & C(x))
+U0602	line	61	p061_l12			hand					six shorthand outlines
+U0603	formula	61	p061_l13			hand					A(a) -> B(a) ,  A(a) & C(a) -> B(a) & C(a)
+U0604	formula	61	p061_l14			hand					B(a) & C(a) -> (Ex)(B(x) & C(x))
+U0605	line	61	p061_l15			hand					"cancelled ""(Ex)"", four shorthand outlines, colon, then formula A(a) & C(a) -> (Ex)(B(x) & C(x))"
+U0606	formula	61	p061_l16			hand					(Ex)(A(x) & C(x)) -> (Ex)(B(x) & C(x))
+U0607	line	61	p061_l17			hand					five or six shorthand outlines, then formula (Ex)(B(x) & C(x)) and full stop
+U0608	formula	61	p061_l20			hand					(x)(A(x) -> B(x)) & (x)(B(x) -> C(x)) -> (x)(A(x) -> C(x))
+U0609	gap	61	p061_l20 p061_l21	p061_l19	p061_end	hand		Beweisbarkeit der Formeln .			
+U0610	formula	61	p061_l21			hand					(x)(A(x) -> B(x)) & (Ex)(A(x) & C(x)) -> (Ex)(B(x) & C(x)).
+U0611	formula	62	p062_l02			hand					"GAP 1: ""(x)(y)A(x,y) -> (y)A(a,y)"""
+U0612	gap	62	p062_l02 p062_l03 p062_l04 p062_l05 p062_l06 p062_l07 p062_l08 p062_l09 p062_l10 p062_l11 p062_l12	p062_l01	p062_l13	hand		Vertauschungsformeln	Allgemeine Bemerkung über die		
+U0613	formula	62	p062_l03			hand					"GAP 1: ""(y)A(a,y) -> A(a,b)"" (its two letters y were segmented into line 4)"
+U0614	formula	62	p062_l04			hand					"inference stroke under line 3 together with the two ""y"" of line 3"
+U0615	formula	62	p062_l05			hand					"GAP 1: ""(x)(y)A(x,y) -> A(a,b)"""
+U0616	formula	62	p062_l06			hand					"GAP 1: ""-> (x)A(x,b)"""
+U0617	formula	62	p062_l07			hand					"GAP 1: ""-> (x)A(x,a)"""
+U0618	formula	62	p062_l08			hand					"GAP 1: ""-> (y)A(y,a)"""
+U0619	formula	62	p062_l09			hand					"GAP 1: ""-> (x)(y)A(y,x)"""
+U0620	line	62	p062_l10			hand					"GAP 1: shorthand sentence with ""x = z"", ""y = x"", ""z = y"" (the outline of ""Umbenennung"" recurs here), not transcribed"
+U0621	line	62	p062_l11			hand					GAP 1: two shorthand outlines introducing the formula of line 12
+U0622	formula	62	p062_l12			hand					"GAP 1: ""(x)(y)A(x,y) -> (y)(x)A(x,y)"""
+U0623	doubtful	64	p064_l14			hand	Sprache	noch des näheren zur	kommen . Vorläufig wollen		
+U0624	doubtful	64	p064_l15			hand	Vorläufig	zur Sprache kommen .	wollen wir uns erst		
+U0625	formula	65	p065_l12			hand					"struck-out ""von A -> B"" (cancelled, not in transcription)"
+U0626	line	65	p065_l26			hand					"struck-out ""4) ..."" (cancelled, not in transcription)"
+U0627	line	66	p066_l11			hand					about 5 shorthand outlines + one struck-out outline, ending in a small sign; NOT in the transcription and no gap marker (sits between tokens 47 and 48)
+U0628	line	66	p066_l16			hand					"gap: interlinear shorthand insertion above a long struck-out passage (shorthand with letters ""a"", ""(b)"")"
+U0629	gap	66	p066_l16 p066_l17 p066_l18 p066_l19 p066_l20 p066_l21 p066_l22 p066_l23 p066_l24 p066_l25	p066_l15	p066_end	hand		Umbenennung $…$ Ferner :			
+U0630	line	66	p066_l17			hand					"gap: left-margin insertion, shorthand mixed with letters/formula fragment (""y"", ""B(b)""); box overlaps lines 16 and 18"
+U0631	line	66	p066_l18			hand					gap: struck-out marginal note at the left, then a full shorthand line (about 10 outlines, commas)
+U0632	line	66	p066_l19			hand					"gap: shorthand with single letters (""c"", ""b"", ""a""), about 9 outlines"
+U0633	formula	66	p066_l20			hand					"gap: formula ""A* -> B*(a)"""
+U0634	line	66	p066_l21			hand					"gap: letter ""a"" + about 6 shorthand outlines, ""."", then a struck-out word"
+U0635	formula	66	p066_l22			hand					"gap: struck-out formula ""A* -> (x)B*(x)"""
+U0636	line	66	p066_l23			hand					gap: start of the shorthand row of line 24 (4 outlines); segmentation splits the row
+U0637	line	66	p066_l24			hand					"gap: struck-out outlines and an inserted ""... B*(a)"" (encircled, below the row), then shorthand with letters ""x"", ""y"" and ""... x = B*"""
+U0638	line	66	p066_l25			hand					"gap: formula ""A* -> (x)B**(x)"" followed by shorthand and the longhand reference ""S. 62."""
+U0639	line	67	p067_l01			hand					"shorthand, c. 11 outlines, longhand ""a""; top edge: rest of the interlinear insertion (bracketed in after the 6th outline); gap 0"
+U0640	gap	67	p067_l01 p067_l02 p067_l03 p067_l04 p067_l05 p067_l06 p067_l07 p067_l08 p067_l09 p067_l10 p067_l11 p067_l12	p067_l00	p067_l13	hand			Übergang von $…$ zu		
+U0641	line	67	p067_l02			hand					single outline of the row of line 1 (between its 3rd and 4th outline), segmented separately; gap 0
+U0642	line	67	p067_l03			hand					"shorthand, c. 11 outlines, ends with "":""; gap 0"
+U0643	line	67	p067_l04			hand					2 outlines + a struck-out outline; start of the row of line 5; gap 0
+U0644	line	67	p067_l05			hand					"""von [struck sign] B(a) zu (x)B(x) uebergehen, wo a"" -- shorthand with Fraktur formulas; gap 0"
+U0645	line	67	p067_l06			hand					"shorthand ""... x nicht in B(a) vorkommt.""; gap 0"
+U0646	line	67	p067_l07			hand					"parenthesis ""( ... , ... !)"", 4 outlines; gap 0"
+U0647	line	67	p067_l08			hand					shorthand, c. 11 outlines, last three underlined; gap 0
+U0648	line	67	p067_l09			hand					"shorthand + ""(x)A(x)"" , ""(y)A(y)"" zu ""A(a)."" (Fraktur A); gap 0"
+U0649	line	67	p067_l10			hand					"shorthand + formula ""(x)A(x) -> A(a)"" (Latin script A) + 3 outlines; gap 0"
+U0650	line	67	p067_l11			hand					"""Uebergang von [struck formula] A(a) zu (Ex)A(x), ... x nicht in A(a)""; NOT the transcribed sentence (no ""B ->""); gap 0"
+U0651	line	67	p067_l12			hand					"""vorkommt, ( ... Voraussetzung ... von a !)""; gap 0"
+U0652	formula	67	p067_l19			hand					A(a) -> (Ex)A(x) , (x)A(x) -> A(a)   (gap 36)
+U0653	gap	67	p067_l19 p067_l20	p067_l18	p067_end	hand		zulässig . Beispiel :			
+U0654	line	67	p067_l20			hand					"2 outlines + "":"" (prob. ""Aber nicht:""), then (Ex)A(x) -> A(a) and A(a) -> (x)A(x), both struck through, wavy underline (gap 36)"
+U0655	formula	68	p068_l14			hand					"gap 92: derivation; ""(Ex)"" corrected above the line"
+U0656	gap	68	p068_l14 p068_l15 p068_l16 p068_l17 p068_l18 p068_l19 p068_l20 p068_l21 p068_l22 p068_l23	p068_l13	p068_end	hand		. Wir werden ableiten			
+U0657	formula	68	p068_l15			hand					struck-out mark at line start
+U0658	formula	68	p068_l16			hand					
+U0659	formula	68	p068_l17			hand					only the horizontal inference bar under line 16
+U0660	formula	68	p068_l18			hand					
+U0661	formula	68	p068_l19			hand					
+U0662	formula	68	p068_l20			hand					
+U0663	formula	68	p068_l21			hand					
+U0664	formula	68	p068_l22			hand					"left fragment of the last formula line ""A-bar v (Ex)B(x) -> (Ex)(A -> B(x))"", cut at the page edge"
+U0665	line	68	p068_l23			hand					one shorthand outline right of the last formula at the bottom edge, not in the transcription
+U0666	formula	69	p069_l02			hand					"struck-out ""(x)(y)(z)"" (cancelled, not in the transcription)"
+U0667	line	69	p069_l05			hand					"gap 14: formula ""A(a,b) v not-A(a,b)"" and a parenthesis with one shorthand outline + ""= A v not-A)"""
+U0668	gap	69	p069_l05 p069_l06 p069_l07 p069_l08 p069_l09 p069_l10 p069_l11 p069_l12 p069_l14 p069_l15 p069_l16 p069_l17	p069_l04	p069_l18	hand		solchen des Aussagenkalküls .	Ebenso für die Seinszeichen		
+U0669	formula	69	p069_l06			hand					gap 14: (y)(A(a,y) v not-A(a,y))
+U0670	formula	69	p069_l07			hand					gap 14: (x)(y)(A(x,y) v not-A(x,y))
+U0671	line	69	p069_l08			hand					"gap 14: one shorthand outline (same outline as ""Ebenso"" at the start of line 18) + formula (x)(y)(A(x,y) -> (B(x) -> A(x,y)))"
+U0672	formula	69	p069_l09			hand					gap 14: (x)(y)(z)(A(x) -> (B(y,z) -> A(x)))
+U0673	line	69	p069_l10			hand					"gap 14: one shorthand outline + "":"" then formula (x)(y)(z)A(x,y,z) -> (y)(z)A(a,y,z)"
+U0674	formula	69	p069_l11			hand					gap 14: (y)(z)A(a,y,z) -> (z)A(a,b,z)
+U0675	formula	69	p069_l12			hand					gap 14: (z)A(a,b,z) -> A(a,b,c)
+U0676	formula	69	p069_l14			hand					gap 14: (x)(y)(z)A(x,y,z) -> A(a,b,c)
+U0677	formula	69	p069_l15			hand					gap 14: -> (x)A(x,b,c)  (with corrections over the x)
+U0678	formula	69	p069_l16			hand					gap 14: -> (z)(x)A(x,b,z)
+U0679	formula	69	p069_l17			hand					gap 14: -> (y)(z)(x)A(x,y,z)
+U0680	formula	69	p069_l22			hand					second gap: (x)A(x) -> A(a)
+U0681	gap	69	p069_l22 p069_l23 p069_l24 p069_l25 p069_l26	p069_l21	p069_end	hand		$…$ und umgekehrt .			
+U0682	formula	69	p069_l23			hand					"second gap: inference bar (left); ""B(a) -> (Ex)B(x)"" with inference bar (right)"
+U0683	formula	69	p069_l24			hand					"second gap: ""(x)A(x) -> B(a)"" (left), ""A(a) -> (Ex)B(x)"" (right)"
+U0684	formula	69	p069_l25			hand					"second gap: ""(x)A(x) -> (x)B(x)"" (left), ""(Ex)A(x) -> (Ex)B(x)"" (right)"
+U0685	line	69	p069_l26			hand					"second gap: a full shorthand line (about 14 outlines with letters ""a"", ""x"", comma, final period), not transcribed; a further shorthand row below it is cut off by the lower edge of the photograph and is not segmented"
+U0686	formula	70	p070_l01			hand					A(a,b,c) -> B(a,b,c)  (fraktur A, B)
+U0687	gap	70	p070_l01 p070_l02 p070_l03 p070_l04 p070_l05 p070_l06 p070_l07 p070_l08	p070_l00	p070_l09	hand			Entsprechendes für die Äquivalenz		
+U0688	line	70	p070_l02			hand					"full line of shorthand with longhand ""x, y, z"""
+U0689	line	70	p070_l03			hand					shorthand, about 7 outlines, with a period
+U0690	formula	70	p070_l04			hand					"struck-out formula ""(x) A(a,b,c) -> ..."""
+U0691	formula	70	p070_l05			hand					(z) A(a,b,z) -> (z) B(a,b,z)
+U0692	line	70	p070_l06			hand					four shorthand outlines at the left margin
+U0693	formula	70	p070_l07			hand					(Ey)(z) A(a,y,z) -> (Ey)(z) B(a,y,z)
+U0694	line	70	p070_l08			hand					"three shorthand outlines + "":"" , then formula (x)(Ey)(z) A(x,y,z) -> (x)(Ey)(z) B(x,y,z)"
+U0695	line	70	p070_l11			hand					"shorthand ""...: .. .."" + formula A(a,b,c) ~ B(a,b,c); not in the transcription"
+U0696	line	70	p070_l12			hand					"shorthand with a parenthesis ""( ... )"""
+U0697	line	70	p070_l13			hand					three shorthand outlines at the left margin
+U0698	formula	70	p070_l14			hand					(x)(Ey)(z) A(x,y,z) ~ (x)(Ey)(z) B(x,y,z)
+U0699	line	70	p070_l15			hand					interlinear insertion: one outline above line 16
+U0700	line	70	p070_l16			hand					"shorthand, ends with ""."""
+U0701	line	70	p070_l17			hand					"shorthand with one cancelled outline, ends with ""?"" (then one more sign)"
+U0702	line	70	p070_l18			hand					"shorthand, one underlined word, "","", ends with ""."""
+U0703	line	70	p070_l19			hand					"shorthand with ""."" in the middle and one struck-out word; the outline of ""Äquivalenz"" recurs here"
+U0704	line	70	p070_l20			hand					"shorthand with a word in quotation marks, ends with ""."""
+U0705	line	71	p071_l05			hand					ink blot at the left margin, then the first outlines of an interlinear insertion written above line 6
+U0706	gap	71	p071_l05 p071_l06 p071_l07 p071_l08 p071_l09 p071_l10 p071_l11 p071_l12 p071_l13 p071_l14 p071_l15 p071_l16 p071_l17 p071_l18 p071_l19 p071_l20 p071_l21 p071_l22 p071_l23 p071_l24 p071_l25 p071_l26	p071_l04	p071_end	hand		symmetrisch , transitiv .			
+U0707	line	71	p071_l06			hand					shorthand with Fraktur A; the box also holds the curved bracket that fences the insertion, the end of the insertion and parts of line 7
+U0708	line	71	p071_l07			hand					shorthand under the bracket, continues line 6; ends with a Fraktur B
+U0709	line	71	p071_l08			hand					shorthand sentence with Fraktur A, B
+U0710	line	71	p071_l09			hand					"starts with a struck-out passage, then shorthand with ""A & C"" ... ""B & C"" (Fraktur)"
+U0711	formula	71	p071_l10			hand					"""A v C  ''  ''  ''  B v C"": formulas and three ditto marks (repeating the words of line 9), no shorthand outline"
+U0712	formula	71	p071_l11			hand					"""A-bar  ''  ''  ''  B-bar ."" : formulas and ditto marks, no shorthand outline"
+U0713	line	71	p071_l12			hand					a single small shorthand sign at the left margin, just above the start of line 13
+U0714	line	71	p071_l13			hand					A(a) + shorthand + B(a), + 2 shorthand words
+U0715	line	71	p071_l14			hand					(x)A(x) + small shorthand sign + (x)B(x).
+U0716	line	71	p071_l15			hand					shorthand sentence with Fraktur A, B; a small struck-out sign near the end
+U0717	line	71	p071_l16			hand					shorthand with Fraktur A
+U0718	line	71	p071_l17			hand					shorthand, continues line 16 to the right
+U0719	line	71	p071_l18			hand					small shorthand sign + A(a)
+U0720	line	71	p071_l19			hand					shorthand + (x)A(x) + shorthand
+U0721	line	71	p071_l20			hand					shorthand sign + (x)A(x) ~ A(a)
+U0722	line	71	p071_l21			hand					shorthand
+U0723	formula	71	p071_l22			hand					A(a) -> (x)A(x)
+U0724	line	71	p071_l23			hand					one shorthand outline (the same outline recurs in lines 21, 25, 26)
+U0725	line	71	p071_l24			hand					a small crossed-out sign and a full stop; unsure whether this is text at all
+U0726	line	71	p071_l25			hand					shorthand with A ... A-bar and a parenthesis
+U0727	line	71	p071_l26			hand					"shorthand with A-bar, A, ""A ~ A-bar"""
+U0728	formula	72	p072_l14			hand					starts with a struck-out sign
+U0729	gap	72	p072_l14 p072_l15 p072_l16 p072_l17 p072_l18 p072_l19 p072_l21 p072_l22 p072_l23 p072_l25 p072_l26 p072_l27 p072_l28	p072_l12	p072_end	hand		regeln der Überführbarkeit .			
+U0730	formula	72	p072_l15			hand					
+U0731	line	72	p072_l16			hand					shorthand remark (about 4 outlines) right of the first derivation, inside a brace
+U0732	formula	72	p072_l17			hand					
+U0733	line	72	p072_l18			hand					"second row of the remark of line 16: one shorthand outline + ""(Ex)""; the brace is inside this box"
+U0734	formula	72	p072_l19			hand					
+U0735	formula	72	p072_l21			hand					
+U0736	formula	72	p072_l22			hand					two formulas side by side (the right one begins a second derivation with (Ex))
+U0737	formula	72	p072_l23			hand					two formulas side by side
+U0738	formula	72	p072_l25			hand					two formulas side by side
+U0739	formula	72	p072_l26			hand					
+U0740	formula	72	p072_l27			hand					
+U0741	line	72	p072_l28			hand					one shorthand outline, then the formula (x)(A(x) & B) ~ (x)A(x) & B
+U0742	gap	73		p073_l00	p073_end	auto					
+U0743	line	74	p074_l05			hand					"gap: full shorthand line with "","" "":"" ""="" and final ""."" (8-9 outlines, among them the outlines for Konjunktion and Disjunktion)"
+U0744	gap	74	p074_l05 p074_l06 p074_l07 p074_l08 p074_l09 p074_l10 p074_l11 p074_l12 p074_l13 p074_l14 p074_l15 p074_l16 p074_l17 p074_l18 p074_l19 p074_l20 p074_l22 p074_l23 p074_l24 p074_l25 p074_l26 p074_l27 p074_l28 p074_l29 p074_l30 p074_l31 p074_l32 p074_l33 p074_l34	p074_l04	p074_end	hand		Allzeichen bzw Einszeichen .			
+U0745	formula	74	p074_l06			hand					gap: (x)(A(x) & B(x)) ~ (x)A(x) & (x)B(x)
+U0746	formula	74	p074_l07			hand					"gap: struck-out ""(x)"" then A(a) & B(a) -> A(a)"
+U0747	line	74	p074_l08			hand					"gap: marginal shorthand remark right of the brace (3-4 outlines, ""."")"
+U0748	formula	74	p074_l09			hand					gap: (x)(A(x) & B(x)) -> (x)A(x); part of the large brace at the right
+U0749	line	74	p074_l10			hand					gap: one shorthand outline at the left, then formula (x)(A(x) & B(x)) -> (x)B(x), underlined (inference line)
+U0750	line	74	p074_l11			hand					"gap: formula (x)(A(x) & B(x)) -> (x)A(x) & (x)B(x); at the right a remark in brackets ""(.. S.S"" (1 shorthand outline + abbreviations), continued on line 12"
+U0751	line	74	p074_l12			hand					"gap: end of the marginal remark: ""| expl. S.)"" (longhand abbreviation ""expl."")"
+U0752	line	74	p074_l13			hand					"gap: formula A(a) -> (B(a) -> (A(a) & B(a))) with an overwritten ""&""; at the right one shorthand outline with "":"" (head of the right-hand column)"
+U0753	formula	74	p074_l14			hand					gap: right-hand column: (x)A(x) -> A(a)
+U0754	formula	74	p074_l15			hand					gap: (x)A(x) -> A(a), underlined (inference line)
+U0755	formula	74	p074_l16			hand					gap: (x)A(x) -> (B(a) -> A(a) & B(a)); right-hand column: (x)B(x) -> B(a)
+U0756	formula	74	p074_l17			hand					gap: B(a) -> ((x)A(x) -> A(a) & B(a)); right-hand column: (x)A(x) & (x)B(x)
+U0757	formula	74	p074_l18			hand					gap: right-hand column: -> A(a) & B(a)
+U0758	formula	74	p074_l19			hand					gap: (x)B(x) -> B(a)
+U0759	formula	74	p074_l20			hand					gap: right-hand column: (x)(A(x) & B(x))
+U0760	formula	74	p074_l22			hand					gap: (x)B(x) -> ((x)A(x) -> A(a) & B(a))
+U0761	line	74	p074_l23			hand					"gap: -> (x)A(x) -> (x)(A(x) & B(x)); at the right 2 shorthand outlines with ""."" (marginal remark)"
+U0762	formula	74	p074_l24			hand					gap: (x)A(x) & (x)B(x) -> (x)(A(x) & B(x)); rule at the right (underline of the remark of line 23)
+U0763	formula	74	p074_l25			hand					"gap: struck-out ""(x)A(x)"", then A(a) v B(a) -> (Ex)A(x) v (Ex)B(x)"
+U0764	formula	74	p074_l26			hand					gap: (Ex)(A(x) v B(x)) -> (Ex)A(x) v (Ex)B(x)
+U0765	formula	74	p074_l27			hand					gap: A(a) -> A(a) v B(a)
+U0766	formula	74	p074_l28			hand					gap: (Ex)A(x) -> (Ex)(A(x) v B(x)); part of a brace at the right
+U0767	formula	74	p074_l29			hand					gap: (Ex)B(x) -> (Ex)(A(x) v B(x))
+U0768	formula	74	p074_l30			hand					gap: (Ex)A(x) v (Ex)B(x) -> (Ex)(A(x) v B(x))
+U0769	line	74	p074_l31			hand					"gap: shorthand line with two struck-out outlines and "":"" "".""; at the right the start of a bracketed remark ending in ""!"" (rest in line 32)"
+U0770	line	74	p074_l32			hand					"gap: rest of the bracketed remark ""( ... !"" at the right of line 31 (one outline + the bracket)"
+U0771	line	74	p074_l33			hand					gap: one shorthand outline written below the start of line 31 (insertion)
+U0772	line	74	p074_l34			hand					"gap: shorthand sentence with the signs ""(x)"", ""v"", ""(Ex)"", ""&"" in it (one sign blotted out), final ""."""
+U0773	formula	75	p075_l05			hand					(Ey)(A(a,y) v B(a,y)) ~ ((Ey)A(a,y) v (Ey)B(a,y))  (gap 11)
+U0774	gap	75	p075_l05 p075_l06 p075_l07	p075_l04	p075_l08	hand		bzw Seinszeichen . ZB	Negation . Anwendung auf		
+U0775	formula	75	p075_l06			hand					(Ex)(Ey)(A(x,y) v B(x,y)) ~ (Ex)((Ey)A(x,y) v (Ey)B(x,y))  (gap 11)
+U0776	formula	75	p075_l07			hand					~ ((Ex)(Ey)A(x,y) v (Ex)(Ey)B(x,y)).  (gap 11)
+U0777	formula	75	p075_l10			hand					right margin: negated (x)A(x) -> (Ex) not-A(x)  (gap 14)
+U0778	gap	75	p075_l10 p075_l11 p075_l12 p075_l13 p075_l14 p075_l15 p075_l16 p075_l17 p075_l18 p075_l19 p075_l20 p075_l21 p075_l22	p075_l09	p075_l23	hand		. ZB Negation .	Anwendung auf mehrere voran		
+U0779	formula	75	p075_l11			hand					A(a) -> (Ex)A(x); right: second margin formula  (gap 14)
+U0780	formula	75	p075_l12			hand					"label ""(1b)"", not-(Ex)A(x) -> not-A(a); right: third margin formula, label (2b)  (gap 14)"
+U0781	formula	75	p075_l13			hand					-> (x) not-A(x)  (gap 14)
+U0782	line	75	p075_l14			hand					"(x)A(x) -> A(a); right: ""(1a), (1b)"" + two shorthand outlines  (gap 14)"
+U0783	formula	75	p075_l15			hand					not-A(a) -> not-(x)A(x); right: not-(Ex)A(x) ~ (x) not-A(x)  (gap 14)
+U0784	line	75	p075_l16			hand					"label ""(2a)"", formula; right: ""(2a), (2b)"" + the same two shorthand outlines  (gap 14)"
+U0785	line	75	p075_l17			hand					one or two shorthand outlines at the left margin, then formulas  (gap 14)
+U0786	formula	75	p075_l18			hand					pen arrow at the left; (x) not-A(x) -> not-(Ex) not-not-A(x)  (gap 14)
+U0787	formula	75	p075_l19			hand					"label ""(1b)"", -> not-(Ex)A(x)  (gap 14)"
+U0788	line	75	p075_l20			hand					"""("" + one shorthand outline + A(a) ~ not-not-A(a)  (gap 14)"
+U0789	formula	75	p075_l21			hand					(Ex)A(x) ~ (Ex) not-not-A(x)  (gap 14)
+U0790	formula	75	p075_l22			hand					not-(Ex)A(x) ~ not-(Ex) not-not-A(x) .)  (gap 14)
+U0791	formula	75	p075_l24			hand					~ (Ex)(y) not-A(x,y).  (gap 22)
+U0792	gap	75	p075_l24	p075_l23	p075_l25	hand		voran stehende Zeihen :	Herstellung der Normalform .		
+U0793	formula	76	p076_l07			hand					"ditto mark + ""A(a,b) -> B(a,b)""   (GAP 15)"
+U0794	gap	76	p076_l07 p076_l08 p076_l09 p076_l10 p076_l11 p076_l12	p076_l06	p076_l13	hand		Übergang von $…$ zu	2 . ) Gegenseitige		
+U0795	line	76	p076_l08			hand					"shorthand ""zu"" + ""(Ex)(y)A(x,y) -> (Ex)(y)B(x,y)""   (GAP 15)"
+U0796	formula	76	p076_l09			hand					"""A(a) ~ A(a) double-barred"", written small above line 12; the clean image also holds the double bar of line 12   (GAP 15)"
+U0797	line	76	p076_l10			hand					"4 shorthand outlines with ""."" and "":"" (the second outline is segmented as line 11)   (GAP 15)"
+U0798	line	76	p076_l11			hand					one shorthand outline, the second word of line 10   (GAP 15)
+U0799	line	76	p076_l12			hand					"""(x)A(x) ~ (x)A(x) double-barred ,"" + 2 shorthand outlines + ""(Ex).""; the double bar is missing from the clean image (it went into line 9)   (GAP 15)"
+U0800	formula	76	p076_l14			hand					"""A(a,b,c) : (x)(y)(z)A(x,y,z) .""   (GAP 23)"
+U0801	gap	76	p076_l14	p076_l13	p076_l15	hand		Gegenseitige Ableitbarkeit „ Deduktionsgleichheit	3 . ) Überführbarkeit		
+U0802	line	76	p076_l16			hand					"""(x)(y)A(x,y)"" + shorthand (""überführbar"" + short sign) + ""(y)(x)A(x,y)""   (GAP 35)"
+U0803	gap	76	p076_l16 p076_l17 p076_l18 p076_l19 p076_l20 p076_l21 p076_l22 p076_l23 p076_l24 p076_l25 p076_l26 p076_l27 p076_l28 p076_l29	p076_l15	p076_end	hand		der Äquivalenz . )			
+U0804	line	76	p076_l17			hand					"shorthand row, 4-5 outlines ending with ""."" (its second outline is segmented as line 18)   (GAP 35)"
+U0805	line	76	p076_l18			hand					one shorthand outline, the second word of line 17   (GAP 35)
+U0806	line	76	p076_l19			hand					"""(x)(A -> B(x))"" + shorthand + ""A -> (x)B(x)""   (GAP 35)"
+U0807	line	76	p076_l20			hand					underlined shorthand remark, 4 outlines; continues in line 21   (GAP 35)
+U0808	line	76	p076_l21			hand					"the underline of line 20 with the descenders of two of its outlines + the last outline and "".""   (GAP 35)"
+U0809	line	76	p076_l22			hand					"""(x)(A v B(x))"" + shorthand + ""A v (x)B(x)"" (a struck-out sign before A)   (GAP 35)"
+U0810	line	76	p076_l23			hand					shorthand row, upper parts (3 outlines); one row together with line 24   (GAP 35)
+U0811	line	76	p076_l24			hand					"shorthand, rest of the row of line 23, ends with "".""   (GAP 35)"
+U0812	line	76	p076_l25			hand					"struck-out ""(Ex)"" + 3 shorthand outlines + "".""   (GAP 35)"
+U0813	line	76	p076_l26			hand					"1 shorthand outline + "":"" + ""(x)(A(x)&B(x))"" + shorthand + ""(x)A(x)&(x)B(x)""   (GAP 35)"
+U0814	formula	76	p076_l27			hand					"""(Ex)(A(x) v B(x))  ''  ''  (Ex)A(x) v (Ex)B(x)"" with ditto marks for the shorthand of line 26   (GAP 35)"
+U0815	line	76	p076_l28			hand					"""(x)-bar A(x)"" + shorthand + ""(Ex) A(x)-bar""   (GAP 35)"
+U0816	formula	76	p076_l29			hand					"""(Ex)-bar A(x)  ''  ''  (x) A(x)-bar ."" with ditto marks   (GAP 35)"
+U0817	formula	77	p077_l03			hand					(x)(Ey) B(x,y) -> (Ex)(z) C(x,z)   [script capitals]
+U0818	formula	77	p077_l04			hand					(Ex)(y) not-B(x,y) ∨ (Ex)(z) C(x,z)
+U0819	line	77	p077_l05			hand					cancelled: three shorthand outlines struck through with a double line, then a full stop
+U0820	formula	77	p077_l06			hand					(Ex)(y) not-B(x,y) ∨ (Eu)(z) C(u,z)
+U0821	formula	77	p077_l07			hand					(Ex)(y)(Eu)(z)( not-B(x,y) ∨ C(u,z) )
+U0822	line	77	p077_l08			hand					full prose line of shorthand (about 12 outlines, a full stop in the middle, comma near the end)
+U0823	line	77	p077_l09			hand					shorthand mixed with the quantifier symbols (Ex), (y), (Eu), (z); ends with a full stop
+U0824	line	77	p077_l10			hand					short shorthand line (about 4 outlines)
+U0825	formula	77	p077_l11			hand					(Ex)( (y) not-B(x,y) ∨ (z) C(x,z) )
+U0826	line	77	p077_l12			hand					formula (Ex)(y)(z)( not-B(x,y) ∨ C(x,z) ) [an arrow corrected to ∨] followed by about 5 shorthand outlines
+U0827	line	77	p077_l13			hand					shorthand (about 4 outlines), full stop, then a long dash (section break)
+U0828	line	77	p077_l14			hand					"shorthand sentence with a script letter and the ""Formel(n)"" hook, full stop"
+U0829	formula	77	p077_l15			hand					(Ex)(y) A(x,y) -> (y)(Ex) A(x,y); the quantifiers after the arrow are struck out and rewritten above
+U0830	line	77	p077_l16			hand					short shorthand phrase ending with a colon (left margin, introduces line 17)
+U0831	formula	77	p077_l17			hand					(y) A(a,y) -> (y)(Ex) A(x,y)
+U0832	line	77	p077_l18			hand					shorthand (about 5 outlines) ending with a comma
+U0833	formula	77	p077_l19			hand					A(a,b) -> (Ex) A(x,b). with a correction in the last argument
+U0834	gap	78		p078_l00	p078_end	auto					
+U0835	formula	79	p079_l03			hand					A(a,b)
+U0836	gap	79	p079_l03 p079_l04 p079_l05 p079_l06 p079_l07 p079_l08	p079_l02	p079_l09	hand		durch vorgesetzte Zeichen .	2 ) 3 )		
+U0837	formula	79	p079_l04			hand					(x)(Ey) A(x,y); small cancelled mark at the left
+U0838	line	79	p079_l05			hand					"shorthand sentence (cancelled sign at the start, one word underlined); inside GAP 14 although the gap is labelled ""formulas"""
+U0839	line	79	p079_l06			hand					shorthand, continues line 5 (with a semicolon)
+U0840	formula	79	p079_l07			hand					(x)(y) A(x,y)
+U0841	line	79	p079_l08			hand					"one shorthand sign (probably ""für"") + formula A(a,b)"
+U0842	line	79	p079_l10			hand					end of rule 2 (4 outlines + full stop)
+U0843	line	79	p079_l11			hand					"underlined heading outline + colon (looks like ""Folgerung:"" of p. 85) and a shorthand sentence"
+U0844	line	79	p079_l15			hand					margin: parenthesised remark in quotation marks (below the margin word of line 14); right: second row of rule 5, starts with a ditto mark
+U0845	line	80	p080_l04			hand					"gap 10: „a<c"" + shorthand (2 outlines, one of them segmented as line 5) + (Ex)α(a,x,c)"
+U0846	gap	80	p080_l04 p080_l05 p080_l06 p080_l07 p080_l08 p080_l09 p080_l10 p080_l11 p080_l12 p080_l13 p080_l14 p080_l15 p080_l16 p080_l17 p080_l18 p080_l19 p080_l20	p080_l03	p080_end	hand		Beziehung $…$ . $…$			
+U0847	line	80	p080_l05			hand					"gap 10: one shorthand outline inside line 4 (between „a<c"" and the next outline)"
+U0848	formula	80	p080_l06			hand					gap 10: α(a,b,c) & α(c,d,r) & α(b,d,s), with corrections
+U0849	line	80	p080_l07			hand					"gap 10: large brace, ""→ α(a,s,r)"", then 2-3 shorthand outlines at the right (name of the law)"
+U0850	line	80	p080_l08			hand					gap 10: α(a,b,c) → α(b,a,c), then 2 shorthand outlines at the right
+U0851	formula	80	p080_l09			hand					gap 10: (x)(y)(Ez)α(x,y,z)
+U0852	formula	80	p080_l10			hand					gap 10: a<b & b<c → a<c.
+U0853	formula	80	p080_l11			hand					gap 10
+U0854	formula	80	p080_l12			hand					gap 10
+U0855	formula	80	p080_l13			hand					gap 10
+U0856	formula	80	p080_l14			hand					gap 10
+U0857	formula	80	p080_l15			hand					gap 10
+U0858	formula	80	p080_l16			hand					gap 10
+U0859	line	80	p080_l17			hand					"gap 10: shorthand with longhand ""d"" and ""(Ez)"""
+U0860	line	80	p080_l18			hand					gap 10: (Ez)α(r,s,z), 2 short shorthand words, (x)(y)(Ez)α(x,y,z), 1 shorthand word, full stop
+U0861	line	80	p080_l19			hand					gap 10: 4 shorthand outlines and a colon
+U0862	formula	80	p080_l20			hand					gap 10: (Ez)(α(a,r,b) & α(b,s,c) → α(a,z,c))
+U0863	line	81	p081_l02			hand					gap 0: short shorthand line (3 outlines) at the top left
+U0864	gap	81	p081_l02 p081_l03 p081_l04 p081_l05 p081_l06 p081_l07	p081_l00	p081_l09	hand			Geometrische Axiome . $…$		
+U0865	formula	81	p081_l03			hand					gap 0: α(a,r,b) & α(b,s,c) -> (Ez) α(a,z,c)
+U0866	line	81	p081_l04			hand					gap 0: full shorthand line (about 9 outlines, the last one cancelled/overwritten)
+U0867	line	81	p081_l05			hand					gap 0: shorthand (about 5 outlines, one comma)
+U0868	formula	81	p081_l06			hand					gap 0: (Ex) α(a,x,b) & (Ey) α(b,y,c) -> (Ez) α(a,z,c).
+U0869	line	81	p081_l07			hand					"gap 0: shorthand remark in parentheses ""( ... : . )"", about 7 outlines"
+U0870	formula	81	p081_l10			hand					"""x ="" : start of a small insertion ""x = y"" (or x≠y) written above the cancelled formula of line 11; not in the transcription"
+U0871	formula	81	p081_l11			hand					CANCELLED formula, struck through: (x)(y)( Pu(x) & Pu(y) -> (Ez)( Gr(z) & ... ; not in the transcription
+U0872	formula	81	p081_l12			hand					"end of the cancelled formula of line 11: ""Inc(x,z) ))"", struck through"
+U0873	formula	81	p081_l15			hand					"interlinear insertion ""(z)(u)"" with insertion brace, pointing between ""(x)(y)"" and ""(x≠y"" of line 16; it IS transcribed, but inside formula token 7, which cannot be split"
+U0874	line	82	p082_l01			hand					"""(x)A(x) -> A(a)"", three shorthand outlines, ""A -> A.""; the curved stroke of the page number is inside this box"
+U0875	gap	82	p082_l01 p082_l02 p082_l03 p082_l04	p082_l00	p082_l06	hand			Einteilung in deduktionsgleiche Formeln		
+U0876	line	82	p082_l02			hand					"""A -> B(a)"", then about 7 shorthand outlines with a full stop in the middle"
+U0877	formula	82	p082_l03			hand					"""A -> (x)B(x)"" written under the formula of line 2"
+U0878	line	82	p082_l04			hand					"shorthand sentence beginning ""identische Formeln"" (same outlines as in line 6), closed by ""]"""
+U0879	formula	82	p082_l07			hand					(x)A(x) v not-A(a)
+U0880	gap	82	p082_l07 p082_l09 p082_l10 p082_l11	p082_l06	p082_l12	hand		- zählig identisch .	Heuristische Überlegung : Da		
+U0881	line	82	p082_l09			hand					"shorthand remark on the formula of line 7, about 5 outlines and a full stop; the outlines ""zaehlig"" (twice) and ""identisch"" of line 6 recur"
+U0882	formula	82	p082_l10			hand					
+U0883	line	82	p082_l11			hand					"same kind of remark on the formula of line 10 (""zaehlig"" twice, ""identisch""), with a small mark above its start"
+U0884	formula	83	p083_l08			hand					"""((y)A(1,y) v (y)A(2,y)) -> ((Ex)A(x,1) & (Ex)A(x,2))""   (GAP 45)"
+U0885	gap	83	p083_l08 p083_l09 p083_l10 p083_l11 p083_l12 p083_l13 p083_l14	p083_l07	p083_l15	hand		. Zunächst Beispiel :	Nun allgemeine Überlegung :		
+U0886	formula	83	p083_l09			hand					"""(A_11 & A_12) v (A_21 & A_22) -> (A_11 v A_21) & (A_12 v A_22)""   (GAP 45)"
+U0887	line	83	p083_l10			hand					"shorthand sentence, 6-7 outlines ending in ""... identische Formel .""; not transcribed (GAP 45)"
+U0888	formula	83	p083_l11			hand					"""(x)-bar A(x) ~ (Ex) A(x)-bar""   (GAP 45)"
+U0889	formula	83	p083_l12			hand					"""(A_1 & A_2)-bar ~ A_1-bar v A_2-bar""   (GAP 45)"
+U0890	formula	83	p083_l13			hand					"""(x)(A v B(x)) ~ A v (x)B(x)""   (GAP 45)"
+U0891	line	83	p083_l14			hand					"""(A v B_1)&(A v B_2) ~ A v (B_1 & B_2)"" + shorthand ""usw .""   (GAP 45)"
+U0892	doubtful	84	p084_l06			hand	eg	ist , wenn $…$	eine Anzahl ist .		
+U0893	formula	84	p084_l14			hand					"second half of formula token 138: ""--> (x) A(x)"" (with a struck-out ""(Ex)"")"
+U0894	formula	84	p084_l16			hand					"second half of formula token 139: ""--> A_1 & A_2"""
+U0895	gap	86		p086_l00	p086_end	auto					
+U0896	line	87	p087_l02			hand					"shorthand, one cancelled ""A"""
+U0897	gap	87	p087_l02 p087_l03 p087_l04 p087_l05 p087_l06 p087_l07 p087_l09 p087_l10 p087_l11 p087_l12 p087_l13 p087_l14 p087_l15	p087_l00	p087_l16	hand			Andrerseits aber : Wäre		
+U0898	line	87	p087_l03			hand					"""A_{r1}, A_{r2}, ... A_{r,r}"" + one shorthand outline + ""r < k."""
+U0899	line	87	p087_l04			hand					"""A_{r,s}"" + shorthand + ""s = r+1."""
+U0900	line	87	p087_l05			hand					"""A_{r,r+1}"" + shorthand, one cancelled outline"
+U0901	line	87	p087_l06			hand					"""A_{r+1,r}"" + one shorthand outline"
+U0902	line	87	p087_l07			hand					"""A_{r+1,r-1}"" + shorthand"
+U0903	formula	87	p087_l09			hand					A_{r+1,r-1} v A_{r-1,r} v A_{r+1,r}
+U0904	line	87	p087_l10			hand					two shorthand outlines at the left margin (start of the text line continued in 11)
+U0905	line	87	p087_l11			hand					"shorthand + ""A_{r+1,r}"" + shorthand, ends with ""."""
+U0906	line	87	p087_l12			hand					shorthand at the left margin (start of the text line continued in 13)
+U0907	line	87	p087_l13			hand					"""A_{r+1,r-2}"" + shorthand + ""A_{r+1,r-1}"" + shorthand"
+U0908	line	87	p087_l14			hand					"shorthand + ""A_{r+1,1}, A_{r+1,2}, --, A_{r+1,r+1}"" + shorthand"
+U0909	line	87	p087_l15			hand					"shorthand + "":"" + ""A_{k,1}, ..., A_{kk}"" + shorthand, ends with ""."""
+U0910	line	90	p090_l24			hand					about five shorthand outlines, all struck out; not in the transcription
+U0911	doubtful	91	p091_l01			hand	würden	Wir	nun entsprechend dem Fall		
+U0912	doubtful	91	p091_l07			hand	da	dass jede beweisbare Formel	endlichen identisch ist .		
+U0913	doubtful	91	p091_l19			hand	Schritten	Schlußschema . Bei den	für $…$ $…$ $…$		
+U0914	line	92	p092_l18			hand					"NOT in transcription: ""(?) . Ableitbarkeit von A_1 & ... & A_k --> S."" (shorthand + formula)"
+U0915	formula	93	p093_l03			hand					(x)(y)(A(x,y) & B(x) -> A(x,y)), with two struck-out signs inside   (gap 2)
+U0916	gap	93	p093_l03 p093_l04 p093_l05 p093_l06 p093_l07 p093_l08 p093_l09 p093_l10 p093_l11 p093_l12 p093_l13 p093_l14 p093_l15 p093_l16 p093_l17 p093_l18 p093_l19 p093_l20 p093_l21 p093_l22 p093_l23	p093_l02	p093_end	hand		Beispiel :			
+U0917	formula	93	p093_l04			hand					A(1,2) & B(1) -> A(1,2)   (gap 2)
+U0918	line	93	p093_l05			hand					"A_12 & B_1 -> A_12 + 2 shorthand outlines + "".""   (gap 2)"
+U0919	line	93	p093_l06			hand					"A(a,b) & B(a) -> A(a,b) + 1 shorthand outline + "".""   (gap 2)"
+U0920	line	93	p093_l07			hand					"single outline at the left margin (same shape as ""Dagegen"" on p. 67 line 15); opens the next example   (gap 2)"
+U0921	formula	93	p093_l08			hand					(Ex)A(x) -> (x)A(x)   (gap 2)
+U0922	formula	93	p093_l09			hand					(x)A-bar(x) v (y)A(y)   (gap 2)
+U0923	formula	93	p093_l10			hand					(x)(y)(A-bar(x) v A(y))   (gap 2)
+U0924	line	93	p093_l11			hand					"A-bar_1 v A_2 + 4 shorthand outlines + "".""   (gap 2)"
+U0925	line	93	p093_l12			hand					"Phi(1) + outline + "","" + Phi(2) (a struck-out sign above it) + outline + "".""   (gap 2)"
+U0926	formula	93	p093_l13			hand					(Ex)(Ey)A(x,y), Fraktur A   (gap 2)
+U0927	line	93	p093_l14			hand					"shorthand only, c. 7 outlines, ends with "":""   (gap 2)"
+U0928	line	93	p093_l15			hand					lower part (descender) of the last outline of line 14, segmented separately   (gap 2)
+U0929	line	93	p093_l16			hand					"struck-out sign, A(1,1), then 4 shorthand outlines + "".""   (gap 2)"
+U0930	line	93	p093_l17			hand					"4 outlines, (x)A(x,x), 2 outlines, "","", 2 outlines   (gap 2)"
+U0931	line	93	p093_l18			hand					"(Ex)A(x,x), 3 outlines, (Ex)(Ey)A(x,y) "".""   (gap 2)"
+U0932	line	93	p093_l19			hand					"second ""Beispiel :"" (same outline as line 2), then (Ex)(Ey)(A-bar(x) v A(y)) with a struck-out sign   (gap 2)"
+U0933	line	93	p093_l20			hand					"3-4 shorthand outlines, then (Ex)A-bar(x) v (Ey)A(y) "",""   (gap 2)"
+U0934	line	93	p093_l21			hand					one small shorthand sign, then negated (x)A(x) v (Ex)A(x)   (gap 2)
+U0935	line	93	p093_l22			hand					single shorthand outline left of lines 21/23   (gap 2)
+U0936	formula	93	p093_l23			hand					(x)A(x) -> (Ex)A(x)   (gap 2)
+U0937	formula	94	p094_l02			hand					(x)(y)(Eu)(Ev)(Ew) A(x,y,u,v,w)  -- gap 0
+U0938	gap	94	p094_l02 p094_l03 p094_l04 p094_l05	p094_l00	p094_l06	hand			Allgemeine Bemerkung : Wenn		
+U0939	line	94	p094_l03			hand					"shorthand row with ""k-zähl"", commas and one struck-out outline -- gap 0"
+U0940	line	94	p094_l04			hand					"shorthand row, ends with ""."" (a ""y"" written above one outline) -- gap 0"
+U0941	line	94	p094_l05			hand					one outline of the row of line 4 (dips below the row), segmented separately
+U0942	line	94	p094_l07			hand					"one outline (tall downstroke + wave) at the end of the row of line 6, after ""wahr ist""; it has no token. The same outline stands on p. 100 line 20 for tokens ""für einen"", so the transcription seems to lack ""für einen"" between tokens 9 and 10"
+U0943	formula	94	p094_l10			hand					A(1,2,1,1,1) v A(1,2,2,2,2) (one digit overwritten) -- gap 31
+U0944	gap	94	p094_l10 p094_l11 p094_l12 p094_l13 p094_l14 p094_l15 p094_l16 p094_l17 p094_l18 p094_l19 p094_l20 p094_l21 p094_l22 p094_l23 p094_l24	p094_l09	p094_end	hand		Satz für Erfüllbarkeit .			
+U0945	formula	94	p094_l11			hand					v A(1,2,1,2,2) v A(1,2,2,1,2) v A(1,2,2,2,1)
+U0946	formula	94	p094_l12			hand					v A(1,2,1,1,2) v A(1,2,1,2,1) v A(1,2,2,1,1)
+U0947	formula	94	p094_l13			hand					A(a,b,a,b,a) -> (Eu)(Ev)(Ew) A(a,b,u,v,w)
+U0948	line	94	p094_l14			hand					shorthand row (8-9 outlines, a period after the third, one outline heavily struck out)
+U0949	formula	94	p094_l15			hand					(Eu)(Ev)(Ew) A(a,b,u,v,w)
+U0950	line	94	p094_l16			hand					"shorthand with longhand ""a, b"", ends with ""."""
+U0951	line	94	p094_l17			hand					shorthand row, 5 outlines
+U0952	line	94	p094_l18			hand					"continuation of the row of line 17 at the right: "":"" + one outline + ""."""
+U0953	line	94	p094_l19			hand					"underlined shorthand heading with colon (probably ""Beispiel:""), left margin"
+U0954	formula	94	p094_l20			hand					(x)(y) A(x,y) -> (x) A(x,x); top left corner: the colon of the heading of line 19
+U0955	line	94	p094_l21			hand					"letter A, struck-out sign, shorthand, ""x = z."""
+U0956	line	94	p094_l22			hand					"one outline + "":"" continuing the row of line 21"
+U0957	formula	94	p094_l23			hand					(z)(Ex)(Ey)( A(x,y)-bar v A(z,z) )
+U0958	line	94	p094_l24			hand					"left formula ""A(1,1)-bar v A(1,1)"", right shorthand (5-6 outlines) ending with ""."""
+U0959	line	95	p095_l03			hand					"completely struck-out line: two shorthand outlines, ""von"", longhand ""Loewenheim."" -- no tokens (cancelled heading, cf. ""Satz von Skolem."" in line 5)"
+U0960	formula	95	p095_l08			hand					(x)(A(x) -> A(x)) -> (x)A(x)
+U0961	gap	95	p095_l08 p095_l10 p095_l12 p095_l14 p095_l15 p095_l16 p095_l17 p095_l18 p095_l19 p095_l21 p095_l22 p095_l23 p095_l24 p095_l25	p095_l06	p095_end	hand		Skolem . Hilfsbetrachtung :			
+U0962	line	95	p095_l10			hand					"""deduktionsgleich mit (x)A(x)."" -- same outlines as in line 4, underlined; not transcribed"
+U0963	line	95	p095_l12			hand					one shorthand outline, then the formula (x)(A(x)->A(x)) -> ((x)A(x) -> (x)A(x))
+U0964	line	95	p095_l14			hand					shorthand, about 10 outlines, two full stops
+U0965	line	95	p095_l15			hand					shorthand with (x)A(x) at the beginning and at the end
+U0966	line	95	p095_l16			hand					"short shorthand line (5 outlines) ending with ""Formel"", leads to the formula of line 17"
+U0967	formula	95	p095_l17			hand					
+U0968	line	95	p095_l18			hand					"""A(c)"", shorthand, ""A(c),"", shorthand, ""(x)(A(x)->A(x))."", shorthand; begins with a long stroke and a struck-out sign"
+U0969	line	95	p095_l19			hand					"shorthand, 6 outlines with a comma, ends with ""Formel"""
+U0970	formula	95	p095_l21			hand					(Ex)(u)(v) A(x,u,v); the second argument is corrected (letter struck out, u written above)
+U0971	line	95	p095_l22			hand					"""deduktionsgleich ... mit"" -- shorthand, 4 outlines, same first outline as in lines 4 and 10"
+U0972	formula	95	p095_l23			hand					
+U0973	formula	95	p095_l24			hand					continuation of the formula of line 23, ends with a comma
+U0974	line	95	p095_l25			hand					shorthand with letter A and the formula A(x,u,v)
+U0975	formula	96	p096_l01			hand					A(x, u, v) with a curved brace/arrow, written above line 3 (addition to the formula)
+U0976	gap	96	p096_l01 p096_l02 p096_l03 p096_l04 p096_l05 p096_l06 p096_l07 p096_l08 p096_l09 p096_l10 p096_l11 p096_l12 p096_l13 p096_l14 p096_l17	p096_l00	p096_l18	hand			So können sukzessiv alle		
+U0977	line	96	p096_l02			hand					"one shorthand outline at the left (resembles ""Anwendung"" of p. 75 l.3 / p. 80 l.2); the rest is the curved stroke leading to line 1"
+U0978	formula	96	p096_l03			hand					(Ex)(u)(v)(Ey)(Ez)(w) L(x,u,v,y,z,w), one struck-out sign before L
+U0979	line	96	p096_l04			hand					"3-4 shorthand outlines (the first long one is the outline ""deduktionsgleich"" of p. 85), cf. line 13"
+U0980	formula	96	p096_l05			hand					(x)(u)(v)((Ey)(Ez)(w) L(x,u,v,y,z,w) -> A(x,u,v))
+U0981	formula	96	p096_l06			hand					-> (Ex)(u)(v) A(x,u,v)
+U0982	line	96	p096_l07			hand					one shorthand outline + colon
+U0983	formula	96	p096_l08			hand					(Ex)(Eu)(Ev)(Ey)(Ez)(w)(L(x,..,w) & A-bar(x,u,v))
+U0984	formula	96	p096_l09			hand					v (Ex)(u1)(v1) A(x,u1,v1)
+U0985	formula	96	p096_l10			hand					(Ex)(Eu)(Ev)(Ey)(Ez)(w)(u1)(v1)((L(..w) & A-bar(..)) v A(x,u1,v1))
+U0986	line	96	p096_l11			hand					two shorthand outlines
+U0987	formula	96	p096_l12			hand					(Ex)(Ey)(u)(v)(Ez)(w) L(x,u,v,y,z,w), one struck-out sign before (Ez)
+U0988	line	96	p096_l13			hand					"3 shorthand outlines, the same phrase as line 4 (""deduktionsgleich ..."")"
+U0989	formula	96	p096_l14			hand					(Ex)(Ey)(Eu)(Ev)(Ez)(w)(u1)(v1){(L(x,u,v,y,z,w)
+U0990	formula	96	p096_l17			hand					& A-bar(x,y,u,v)) v (A x,y,u1,v1)}
+U0991	formula	98	p098_l02			hand					"gap 2: ""((x)(M(x)->P(x)) & (Ex)(S(x)&M(x))) -> (Ex)(S(x)&P(x))"", one struck-out bit"
+U0992	gap	98	p098_l02 p098_l03 p098_l04 p098_l05 p098_l06 p098_l07	p098_l01	p098_l08	hand		Beispiel :	Anwendung des Skolemschen Hilfssatzes		
+U0993	line	98	p098_l03			hand					"gap 2: one shorthand word + "":"" , then a formula ""(Ex)(M(x)&P-bar(x)) v (x)(S-bar(x) v M-bar(x)) v (Ex)(...)"""
+U0994	formula	98	p098_l04			hand					"gap 2: ""(x)(Ey){ S-bar(x) v M-bar(x) v (M(y)&P-bar(y)) v (S(y)&P(y)) }"""
+U0995	formula	98	p098_l05			hand					gap 2
+U0996	formula	98	p098_l06			hand					gap 2
+U0997	line	98	p098_l07			hand					"gap 2: two shorthand outlines + ""."" + a dash (same outlines as ""identische Formel"" on p. 85)"
+U0998	line	98	p098_l10			hand					gap 17; with a word inserted above the line
+U0999	gap	98	p098_l10 p098_l11 p098_l12 p098_l13 p098_l14 p098_l15 p098_l16 p098_l17 p098_l18 p098_l19 p098_l20 p098_l21 p099_l01 p099_l03 p099_l04 p099_l05 p099_l07 p099_l08 p099_l09 p099_l10 p099_l11 p099_l12 p099_l13 p099_l14 p099_l15 p099_l16 p099_l17 p099_l18 p099_l19 p099_l20 p099_l21 p099_l22	p098_l09	p099_end	hand		Betrachtung eines Beispiels :			
+U1000	line	98	p098_l11			hand					gap 17: a curly brace fused with one shorthand word of line 10 (segmentation fragment)
+U1001	line	98	p098_l12			hand					gap 17: insertion written under the brace
+U1002	line	98	p098_l13			hand					gap 17: one outline with an insertion tick
+U1003	line	98	p098_l14			hand					"gap 17: marginal note right, shorthand + ""A(x,y,z,u,v)"""
+U1004	line	98	p098_l15			hand					gap 17: one small outline in the left margin
+U1005	line	98	p098_l16			hand					"gap 17; contains '""1""'; right end = second line of the marginal note of line 14"
+U1006	line	98	p098_l17			hand					"gap 17; first word struck out; contains ""x,y,z"""
+U1007	line	98	p098_l18			hand					"gap 17; contains ""u,v""; last two words underlined"
+U1008	line	98	p098_l19			hand					gap 17; one word struck out, several underlined
+U1009	line	98	p098_l20			hand					gap 17
+U1010	line	98	p098_l21			hand					"gap 17; shorthand with number triples ""1,1,4"", ""1,3,1"", ""1,2,3"", ""1,3,1"""
+U1011	line	99	p099_l01			hand					"a whole line of shorthand (with ""1 3 2"") that is struck out; right end = flourish of the page number"
+U1012	line	99	p099_l03			hand					"shorthand with ""2"", ""1 1 1"""
+U1013	formula	99	p099_l04			hand					"""u_111 , v_111"""
+U1014	line	99	p099_l05			hand					
+U1015	line	99	p099_l07			hand					
+U1016	line	99	p099_l08			hand					"""u_111 =/= 1,"" + shorthand"
+U1017	line	99	p099_l09			hand					"""v_111 =/= 1"", ""=/= u_111,"" + shorthand"
+U1018	line	99	p099_l10			hand					
+U1019	line	99	p099_l11			hand					"shorthand + ""u_111 ... 2, v_111 ... 3."""
+U1020	line	99	p099_l12			hand					
+U1021	line	99	p099_l13			hand					"""1 1 2"", ""3 3 3"" + shorthand"
+U1022	line	99	p099_l14			hand					
+U1023	line	99	p099_l15			hand					two outlines at the left margin (start of the written line continued in line 16)
+U1024	line	99	p099_l16			hand					
+U1025	line	99	p099_l17			hand					
+U1026	line	99	p099_l18			hand					"contains ""114"""
+U1027	line	99	p099_l19			hand					same written line as line 20 (segmentation split it)
+U1028	line	99	p099_l20			hand					fragment: two outlines from the start of line 19
+U1029	line	99	p099_l21			hand					
+U1030	line	99	p099_l22			hand					
+U1031	line	100	p100_l01			hand					bracket stroke of the page number + one shorthand outline that begins the row of line 2 (gap 0)
+U1032	gap	100	p100_l01 p100_l02 p100_l03 p100_l04 p100_l05 p100_l06 p100_l07 p100_l08	p100_l00	p100_l09	hand			Satz über Erfüllbarkeit im		
+U1033	line	100	p100_l02			hand					"two short outlines, then ""(Phi(a,b,c), Psi(a,b) [struck sign], X(a))"" -- gap 0"
+U1034	line	100	p100_l03			hand					shorthand row -- gap 0
+U1035	line	100	p100_l04			hand					"one outline, ""Phi_1(k,l,m), Psi_1(k,l), X_1(k)"", comma, two outlines -- gap 0"
+U1036	line	100	p100_l05			hand					shorthand row -- gap 0
+U1037	line	100	p100_l06			hand					"shorthand row with a parenthesis ""( ... , ... )"" -- gap 0"
+U1038	line	100	p100_l07			hand					shorthand row -- gap 0
+U1039	line	100	p100_l08			hand					"""Phi_1, Psi_1, X_1"" + shorthand, ends with ""."" -- gap 0"
+U1040	doubtful	101	p101_l08			hand	weniger	einstelligen Prädikatenkalküls . Bei	als 4 Individuen stimmt		
+U1041	formula	101	p101_l10			hand					gap 78: (Ex)(y)(A(x,x) v A(y,y)-bar v A(x,y) v A(y,x)-bar
+U1042	gap	101	p101_l10 p101_l11 p101_l12	p101_l09	p101_l13	hand		mehr . Beispiel :	Hinzunahme der Identität .		
+U1043	formula	101	p101_l11			hand					gap 78: & B(x,x) v B(y,y)-bar v ... ) with overwritten letters
+U1044	line	101	p101_l12			hand					gap 78: 2-3 shorthand outlines and full stop (same last outline as at the end of line 9)
+U1045	formula	101	p101_l14			hand					gap 83: bracketed formula [(Ex)(Ey)(A(x) & A(y) & x≠y) → (z)A(z)], with a cancelled symbol
+U1046	gap	101	p101_l14 p101_l15 p101_l16 p101_l17	p101_l13	p101_end	hand		Hinzunahme der Identität .			
+U1047	line	101	p101_l15			hand					gap 83: shorthand sentence, one outline struck out
+U1048	line	101	p101_l16			hand					gap 83: single shorthand outline in the left margin before line 15
+U1049	formula	101	p101_l17			hand					gap 83: (x)(Ey)(A(x) & A(y) → x=y), with a cancelled piece
+U1050	formula	102	p102_l00			hand					A(x) , B(x,y)
+U1051	gap	102	p102_l00 p102_l02 p102_l03 p102_l04 p102_l05 p102_l06 p102_l07 p102_l08 p102_l09 p102_l10 p102_l11 p102_l12 p102_l13	p102_l00	p102_l14	hand			Noch einmal erinnern an		
+U1052	line	102	p102_l02			hand					"formula A(A, B, =) followed by 3 shorthand outlines (""erfuellbar"" outline, ""."", 2 more)"
+U1053	line	102	p102_l03			hand					"1 shorthand outline (""erfuellbar"" outline) + formula A(A, B, J)"
+U1054	formula	102	p102_l04			hand					& (x)J(x,x) & (x)(y)(z)(J(x,y) & ... )
+U1055	formula	102	p102_l05			hand					& (x)(y)(A(x) & J(x,y) -> A(y))   (one sign struck out)
+U1056	formula	102	p102_l06			hand					& (x)(y)(z)(B(x,y) & J(y,z) -> B(x,z))
+U1057	formula	102	p102_l07			hand					& (x)(y)(z)(B(x,z) & J(x,y) -> B(y,z))
+U1058	line	102	p102_l08			hand					shorthand, ca. 12 outlines, with small additions above and below the line
+U1059	line	102	p102_l09			hand					"shorthand, ca. 7 outlines, ""a, b"" written above"
+U1060	line	102	p102_l10			hand					shorthand with J(a,b) in the middle
+U1061	line	102	p102_l11			hand					"shorthand (ca. 8 outlines, "":"" after the first) + formula (x)J(x,x)"
+U1062	formula	102	p102_l12			hand					& (x)(y)(P(x) & J(x,y)   (continuation of the formula of line 11)
+U1063	line	102	p102_l13			hand					"left: 4 shorthand outlines with ""?""; right: end of the formula ""-> P(y))"""
+U1064	line	102	p102_l15			hand					"NOT in the transcription and no gap marker there (between tokens 9 and 10): ca. 8 outlines, starts with the ""Axiom"" outline, one struck-out letter"
+U1065	line	102	p102_l16			hand					"NOT in the transcription (continues line 15): 2-3 outlines, "":"", long outline, ""="", ""erfuellbar"" outline, ""."""
+U1066	line	103	p103_l04			hand					"shorthand with formulas ""A -> F"", ""A -> not-F"", ends with a full stop (gap 9)"
+U1067	gap	103	p103_l04 p103_l05 p103_l06	p103_l03	p103_l07	hand		ist kategorisch , wenn	Axiomensystem der Mengenlehre		
+U1068	line	103	p103_l05			hand					starts with struck-out outlines, then shorthand (gap 9)
+U1069	line	103	p103_l06			hand					shorthand sentence, ends with a full stop (gap 9)
+U1070	line	103	p103_l09			hand					"two shorthand outlines, then ""a e b , a = b ."" -- after the end of the transcription"
+U1071	formula	103	p103_l10			hand					"""a = a"""
+U1072	line	103	p103_l11			hand					"shorthand outline, "","", ""ZB"", ""a =/= a""; on the right the formula ""a = b & a = c -> b = c"""
+U1073	formula	103	p103_l12			hand					"big bracket, ""a = b & a e c -> b e c"""
+U1074	formula	103	p103_l13			hand					"""b = c & a e b -> a e c"""
+U1075	line	103	p103_l14			hand					"shorthand sentence (""0-Menge, ..."")"
+U1076	line	103	p103_l15			hand					"shorthand outline + ""(a)"" ... quotation marks with ""M + (a)"" and a colon"
+U1077	line	103	p103_l16			hand					shorthand
+U1078	line	103	p103_l17			hand					shorthand (continuation of line 16, below its right half)
+U1079	line	103	p103_l18			hand					"two shorthand outlines and a full stop; right: struck-out formula with an insertion ""& y e a"" above"
+U1080	line	103	p103_l19			hand					"entirely struck out: formula ""(x,(x,y))"" and shorthand outlines; arrow pointing to line 20"
+U1081	formula	103	p103_l20			hand					(Ex)(y)(y e x ~ y e a & A(y))
+U1082	line	103	p103_l21			hand					shorthand outline(s) in the left margin
+U1083	formula	103	p103_l22			hand					(Ex)(x e a) -> (Ex)(y)[(y e x) ~ (u)(u e a -> y e u)]
+U1084	line	103	p103_l23			hand					one shorthand outline and a colon in the left margin
+U1085	formula	103	p103_l24			hand					(Ex)A(x) -> (Ex)(y)[(y e x) ~ (u)(A(u) -> y e u)], cut off at the bottom edge
+U1086	line	104	p104_l03			hand					"formula ""(u)(A(u) -> y e u)"" + 3 shorthand outlines + "":"" (not transcribed, GAP 16); a curved connecting line below"
+U1087	gap	104	p104_l03 p104_l04 p104_l05 p104_l06 p104_l07	p104_l02	p104_l08	hand		für $…$ einzusetzen :	Mit allem bisherigen kommt		
+U1088	line	104	p104_l04			hand					"4-5 shorthand outlines (with the ""Formel"" hook) + "":"" and formula ""(Ex)(y)[y e x ~ y e a & (u)(A(u)"" (GAP 16)"
+U1089	formula	104	p104_l05			hand					"""-> y e u)]"" end of the formula of line 4, written below its right end"
+U1090	formula	104	p104_l06			hand					"""A(a) -> [b e a & (u)(A(u) -> b e u)"" (letters overwritten)"
+U1091	formula	104	p104_l07			hand					"""~ (u)(A(u) -> b e u)]"""
+U1092	formula	104	p104_l10			hand					"""(Ex){(Ey)(z) not(y e z) & y e x)"" (GAP 31)"
+U1093	gap	104	p104_l10 p104_l11	p104_l09	p104_l12	hand		hinüber . Unendlichkeitsaxiom :	Axiome erster Stufe !		
+U1094	formula	104	p104_l11			hand					"""& (y)(y e x -> (Ez)[(u)(u e z ~ u = y) & (z e x)])}"""
+U1095	formula	104	p104_l13			hand					"underline of line 12 + ""0 ,"" = beginning of the row ""0, (0), ..."" of line 14 (GAP 36)"
+U1096	gap	104	p104_l13 p104_l14 p104_l15 p104_l16 p104_l17 p104_l18 p104_l19 p104_l20	p104_l12	p104_l22	hand		Axiome erster Stufe !	Dann ( heuristisch )		
+U1097	line	104	p104_l14			hand					"""(0), ..."" then 5 shorthand outlines with a struck-out insertion above the last one, period (GAP 36)"
+U1098	line	104	p104_l15			hand					shorthand sentence (c. 9 outlines, one in quotation marks with an insertion above), at the right end a Fraktur capital + period (GAP 36)
+U1099	line	104	p104_l16			hand					"struck-out sign, quoted shorthand outline, ""a : „(a)“."" (GAP 36)"
+U1100	formula	104	p104_l17			hand					"""(a) =/= 0 .   (a) = (b) -> a = b ."""
+U1101	formula	104	p104_l18			hand					"""A(0) & (x)(y)(A(x) & [struck] (z)(z e y ~ z = x) -> A(y)"" with ""& Z(x)"" inserted below"
+U1102	formula	104	p104_l19			hand					"long arrow ""->"" (continuation of the formula of line 18)"
+U1103	formula	104	p104_l20			hand					"""(Z(a) -> A(a))"""
+U1104	line	105	p105_l01			hand					"heading-like shorthand ending in "":"""
+U1105	gap	105	p105_l01 p105_l03 p105_l04 p105_l05 p105_l06 p105_l07 p105_l08 p105_l09 p105_l10 p105_l11 p105_l12 p105_l13 p105_l14 p105_l15 p105_l16 p105_l17 p105_l18 p105_l19 p105_l20 p105_l21	p105_l00	p105_l22	hand			Funktion von zwei Variablen		
+U1106	line	105	p105_l03			hand					shorthand with a word in quotation marks
+U1107	line	105	p105_l04			hand					only a closing quotation mark that belongs to line 5 (segmentation fragment)
+U1108	line	105	p105_l05			hand					"shorthand with a quoted word; at the right a marginal note (shorthand + Phi, epsilon, ""="")"
+U1109	line	105	p105_l06			hand					"shorthand + ""Phi(a, b, c)""; its outline ""C"" is segmented separately as line 7"
+U1110	line	105	p105_l07			hand					"single big outline belonging to line 6 (same outline as ""Paar"" in lines 22-24)"
+U1111	line	105	p105_l08			hand					"""a"", ""b"", ""c"" mixed with shorthand"
+U1112	formula	105	p105_l09			hand					"""(x)(y)[(Ez) Phi(x,y,z) & (u)(v)(Phi(x,y,u) & Phi(x,y,v)"""
+U1113	formula	105	p105_l10			hand					"""-> u = v)]"""
+U1114	formula	105	p105_l11			hand					"struck-out formula ""Phi(x,y,z) & ..."""
+U1115	formula	105	p105_l12			hand					"""Phi(a,b,c) & Phi(d,b,c) -> a = d & b = c"", with a correction"
+U1116	formula	105	p105_l13			hand					"struck-out formula ""Phi(a,b,c) & Phi(a,d,c) -> b = d"""
+U1117	formula	105	p105_l14			hand					"""(Ex)(y)[y e x ~ (Eu)(Ev)(u e a & v e a & Phi(u,v,y))]"""
+U1118	line	105	p105_l15			hand					shorthand; first two outlines struck out; insertion above a brace
+U1119	line	105	p105_l16			hand					"shorthand with letters (""b""), ends with ""?"""
+U1120	formula	105	p105_l17			hand					"""(Ex){(y)[y e b -> (Eu)(Ev)(u e x & v e x & Phi(u,v,y))]"""
+U1121	formula	105	p105_l18			hand					"""& (u)(u e x -> (Ev)(Ey) Phi(u,v,y) & y e b)"""
+U1122	formula	105	p105_l19			hand					struck-out formula line + long connecting stroke
+U1123	formula	105	p105_l20			hand					"""& (x)(y)(u)(v)(w)(x e b & y e b & Phi(u,v,x) & Phi(u,w,y)"""
+U1124	formula	105	p105_l21			hand					"""-> x = y)"""
+U1125	line	106	p106_l03			hand					completely struck-out shorthand line (false start), no tokens
+U1126	gap	106	p106_l03 p106_l04 p106_l05 p106_l06 p106_l07 p106_l08 p106_l09 p106_l10 p106_l11 p106_l12 p106_l13 p106_l14 p106_l15 p106_l16 p106_l17 p106_l19 p106_l20	p106_l00	p106_l21	hand			Beweise bei Dedekind :		
+U1127	line	106	p106_l04			hand					shorthand with quotation marks and b, x, y
+U1128	line	106	p106_l05			hand					"""(shorthand b(x) = y.)"" then the formula (Ez)(z e b & Phi(x,y,z))"
+U1129	line	106	p106_l06			hand					"2 shorthand words, ""."", a struck-out sign, then (u)(z)(z e b & Phi(x,u,z) -> u = y)"
+U1130	line	106	p106_l07			hand					"1st row of the paragraph fenced by the big marginal bracket: shorthand, a struck-out sign, A(x,y,z) (Fraktur), shorthand, ""x, y,"""
+U1131	line	106	p106_l08			hand					2nd row of that paragraph, shorthand
+U1132	line	106	p106_l09			hand					3rd row of that paragraph (the box spans the whole paragraph, the line image holds this row and a piece of the marginal bracket); two small outlines inserted above the line end
+U1133	line	106	p106_l10			hand					4th row: shorthand with 0, a, y, (y)
+U1134	line	106	p106_l11			hand					5th row: shorthand with y, (y); a struck-out blot in the middle
+U1135	line	106	p106_l12			hand					"6th row: shorthand with f(y), f(f(y)) ... "": A(y, f(y), f(f(y)))."""
+U1136	line	106	p106_l13			hand					mainly the long separating stroke under line 12; the image also holds one shorthand outline (2nd word of the interlinear insertion that starts with line 14) and the closing quotation mark of line 15
+U1137	line	106	p106_l14			hand					1st small outline of an interlinear insertion written above the junction of lines 15/16
+U1138	line	106	p106_l15			hand					shorthand with quotation marks and x; the arrow head of the marginal bracket stands before it
+U1139	line	106	p106_l16			hand					shorthand, continues line 15 to the right
+U1140	line	106	p106_l17			hand					shorthand with x, y, ends with a closing quotation mark
+U1141	line	106	p106_l19			hand					"completely struck-out line (shorthand, ends ""z = (y)""), no tokens"
+U1142	line	106	p106_l20			hand					struck-out shorthand below the start of line 19, no tokens
+U1143	line	107	p107_l04			hand					"shorthand with ""a+n"" written above a struck-out ""n+a"""
+U1144	gap	107	p107_l04 p107_l05 p107_l06 p107_l07 p107_l08 p107_l09 p107_l10 p107_l11 p107_l12 p107_l13 p107_l14 p107_l15 p107_l16 p107_l17 p107_l18 p107_l19 p107_l21	p107_l03	p107_end	hand		solche Funktion . Insbesondere			
+U1145	line	107	p107_l05			hand					"shorthand, ""(n, f(n))"", parenthesis with shorthand and ""a : A"", shorthand, ""."""
+U1146	line	107	p107_l06			hand					one small struck-out outline below the start of line 5 (cancelled)
+U1147	line	107	p107_l07			hand					"4 outlines, then ""A(x,y,z) : z = y + a"" (last letter overwritten)"
+U1148	line	107	p107_l08			hand					"shorthand with ""a"", a struck-out sign with an outline below it, ""0"", "","", shorthand, ""a.n"" (overwritten)"
+U1149	line	107	p107_l09			hand					"one outline + ""."" (end of the sentence of line 8)"
+U1150	line	107	p107_l10			hand					one underlined outline inserted above lines 11/12 (with a lead-in curve)
+U1151	line	107	p107_l11			hand					"shorthand (outline, comma, outline, sign), "":"" -- left part of a row; the long curve at the right is the lead-in stroke of the insertion of line 10"
+U1152	line	107	p107_l12			hand					"right part of the same row: ""a <= b"", ""."", shorthand with ""a"""
+U1153	line	107	p107_l13			hand					"blot, shorthand with ""b"", ""."", ""a < b ~ (a <= b & a /= b)"""
+U1154	line	107	p107_l14			hand					"one outline + ""."" (left margin)"
+U1155	line	107	p107_l15			hand					"underlined: outline, ""."", shorthand, ""/= 0."""
+U1156	line	107	p107_l16			hand					"shorthand, ""(m, n) < (p, q)"""
+U1157	line	107	p107_l17			hand					"""."", outline, stroke, ""q.m < p.n"""
+U1158	line	107	p107_l18			hand					"underlined shorthand, "":"", ""q.m = p.n"", outline, ""."""
+U1159	line	107	p107_l19			hand					shorthand row (first words underlined), three periods
+U1160	line	107	p107_l21			hand					"parenthesis: shorthand row with one inked-out blot, ""."" before the closing bracket"
+U1161	formula	108	p108_l03			hand					gap 4: (x)[x ε a → (Ey)((z) A(x,z) ~ z=y)], one cancelled symbol
+U1162	gap	108	p108_l03 p108_l04	p108_l01	p108_l05	hand		Abzählbarkeit . Ersetzungsaxiom :	Begriff : dasjenige welches		
+U1163	gap	108	p108_l03 p108_l04	p108_l01	p108_l05	hand		Abzählbarkeit . Ersetzungsaxiom :	Begriff : dasjenige welches		
+U1164	formula	108	p108_l04			hand					gap 4: → (Eu)(v)[v ε u ~ (Ew)(w ε a & A(w,v))]
+U1165	line	108	p108_l10			hand					"three struck-out shorthand outlines (no tokens, no gap token) + the wavy underline, ""gl"" and ""auf"" of line 9"
+U1166	line	108	p108_l15			hand					"shorthand, c. 5 outlines (""von ~ Mengen ...""): NOT in the transcription and no gap token between 94 and 95"
+U1167	line	108	p108_l16			hand					"continuation of line 15: shorthand with „Mengen-Dinge“ and ""A-Dinge"": not in the transcription, no gap token"
+U1168	formula	108	p108_l21			hand					gap 106: a = a , a = b & a = c → b = c.
+U1169	gap	108	p108_l21 p108_l22 p108_l23 p108_l24 p108_l25 p108_l26	p108_l19	p108_end	hand		$…$ - Dinge .			
+U1170	formula	108	p108_l22			hand					gap 106: A(a)&A(b) → { a = b ~ (x)(a ε x ~ b ε x), boxed note a ε b → A(a)&A(b) at the right
+U1171	formula	108	p108_l23			hand					gap 106: a = b ~ (x)(x ε a ~ x ε b)
+U1172	line	108	p108_l24			hand					"gap 106: underlined shorthand heading (""...-Axiome""), ""1) (Ex)(y)(y ε x bar) : „0“."", then struck-out ""2) Pt(a), 3) ..(a)"""
+U1173	formula	108	p108_l25			hand					"gap 106: fragment ""A(x)&"" of a formula inserted below line 24"
+U1174	line	108	p108_l26			hand					"gap 106: struck-out ""4) (Ex) ..."", then ""2)"" + 2-3 shorthand outlines + „a + (b)“."
+U1175	line	109	p109_l02			hand					"""3) Pt(a) , 4) Vg(a)"" then shorthand in parentheses (ca. 5 outlines)"
+U1176	gap	109	p109_l02 p109_l03 p109_l04 p109_l05 p109_l06	p109_l00	p109_l08	hand			II . Axiome über		
+U1177	line	109	p109_l03			hand					"shorthand (one word underlined) "".)"" then ""( ... ): ... (a) = 0+(a) .)"""
+U1178	formula	109	p109_l04			hand					"5) (Ex)[0 e x & (y)(y e x -> ..(y) e x)] with corrections ""A(x)&"", ""A(y)&"" written underneath; parts struck out"
+U1179	formula	109	p109_l05			hand					"""A(y)&"" -- correction written under the formula of line 4"
+U1180	line	109	p109_l06			hand					"two shorthand outlines in quotation marks, ""."" (first outline missing in the clean image)"
+U1181	line	109	p109_l10			hand					shorthand sentence in quotation marks with letters z, x, y; ca. 12 outlines
+U1182	gap	109	p109_l10 p109_l12 p109_l17 p109_l18 p109_l19 p109_l20 p109_l21 p109_l23	p109_l08	p109_l24	hand		über die B-Dinge :	III . Axiome über		
+U1183	formula	109	p109_l12			hand					Phi(a,b,c) & Phi(a',b',c) -> a=a' & b=b'
+U1184	formula	109	p109_l17			hand					Phi(a,b,c) -> [(A(a)vB(a)) & (A(b)vB(b)) & B(c)]
+U1185	formula	109	p109_l18			hand					(x)(y)((A(x)vB(x) & A(y)vB(y)) -> (Ez)Phi(x,y,z))
+U1186	formula	109	p109_l19			hand					Phi(a,b,c) & Phi(a,b,c') -> c=c' .
+U1187	formula	109	p109_l20			hand					Phi(a,b,c) & a=a' -> Phi(a',b,c)   (first of three bracketed rows at the right)
+U1188	line	109	p109_l21			hand					"shorthand: 1-2 outlines, ""="" in quotation marks, 1 outline, ""A [outline] B Dinge .""; then second bracketed formula row Phi(a,b,c) & b=b' -> Phi(a,b',c)"
+U1189	formula	109	p109_l23			hand					third bracketed row Phi(a,b,c) & c=c' -> Phi(a,b,c') with wavy line under it; image also catches tops of the shorthand of line 25
+U1190	formula	109	p109_l27			hand					a eta b -> (A(a) v B(a)) & Gamma(b) .
+U1191	gap	109	p109_l27 p109_l28 p109_l29 p109_l30	p109_l25	p109_end	hand		$…$ - Dinge :			
+U1192	line	109	p109_l28			hand					"""(Gamma Dinge)"": Gamma + shorthand outline in parentheses, insertion above line 29"
+U1193	line	109	p109_l29			hand					"""1)"" + shorthand, ca. 12 outlines, contains ""A-Dinge"""
+U1194	line	109	p109_l30			hand					"2 shorthand outlines + ""."" (end of the sentence of line 29)"
+U1195	formula	112	p112_l02			hand					GAP 7: struck-out formula a=b -> (x)(a eps x -> b eps x)
+U1196	gap	112	p112_l02 p112_l03 p112_l04 p112_l05 p112_l06 p112_l07 p112_l08 p112_l09 p112_l10	p112_l01	p112_l12	hand		noch gefordert zu werden	Eventuell noch Hinzunahme des		
+U1197	formula	112	p112_l03			hand					GAP 7: struck-out formula start a=b ->
+U1198	formula	112	p112_l04			hand					a=b & a eps c -> b eps c
+U1199	formula	112	p112_l05			hand					a=b & a eta c -> b eta c
+U1200	line	112	p112_l06			hand					"GAP 7: ""3) a)"" + shorthand line"
+U1201	line	112	p112_l07			hand					GAP 7: shorthand, continuation of 3a)
+U1202	line	112	p112_l08			hand					"GAP 7: ""b)"" + shorthand, ends ""... gefordert zu werden."""
+U1203	line	112	p112_l09			hand					"GAP 7: ""c)"" + shorthand with ""7)"" and ""8)"", ends with "":"""
+U1204	line	112	p112_l10			hand					GAP 7: shorthand with ((x,y),z) ... (x,(y,z)).
+U1205	doubtful	112	p112_l19			hand	Vorhand	Fall der Hinzunahme des	genannten Axioms von Neumann		
+U1206	doubtful	113	p113_l01			hand	Überleitung		: Die Mengenlehre hatten		
+U1207	doubtful	113	p113_l16			hand	gedrängen	. Was dürfte uns	, gebundene Formelvariablen einzuführen		
+U1208	line	114	p114_l08			hand					shorthand with a script A and a comma, ca. 11 outlines (gap 51)
+U1209	gap	114	p114_l08 p114_l09 p114_l10 p114_l11 p114_l12 p114_l13 p114_l14 p114_l15 p114_l16 p115_l01 p115_l02 p115_l03 p115_l04 p115_l05 p115_l06 p115_l07 p115_l08 p115_l09 p115_l10 p115_l11 p115_l12 p115_l13 p115_l14 p115_l15 p115_l16 p115_l17 p116_l01 p116_l02 p116_l03 p116_l04 p116_l05 p116_l06 p116_l07 p116_l08 p116_l09 p116_l10 p116_l11 p116_l12 p116_l13 p116_l14 p116_l15 p116_l16 p116_l17 p116_l18 p116_l19 p116_l20	p114_l07	p116_end	hand		Auffassung . Regel :			
+U1210	formula	114	p114_l09			hand					A -> (X)B(X) (Fraktur)   (gap 51)
+U1211	line	114	p114_l10			hand					"2 outlines, ""."", 1 outline, "":"", then A -> (X)B(X), 2 small outlines, A -> B(A)   (gap 51)"
+U1212	line	114	p114_l11			hand					"shorthand, 1 outline ""."" 5 outlines "".""   (gap 51)"
+U1213	line	114	p114_l12			hand					"shorthand "":"" A(A) (Fraktur) shorthand "","" 3 outlines   (gap 51)"
+U1214	formula	114	p114_l13			hand					(X)A(X) [struck-out sign] -> (X)A(X)   (gap 51)
+U1215	line	114	p114_l14			hand					"3 outlines "":"" (X)A(X) -> A(A)   (gap 51)"
+U1216	line	114	p114_l15			hand					4 outlines, (EX)A(X) -> (EX)A(X)   (gap 51)
+U1217	formula	114	p114_l16			hand					A(A) -> (EX)A(X) .   (gap 51)
+U1218	line	115	p115_l01			hand					"shorthand, ca. 11 outlines, one struck out, ends with ""."""
+U1219	line	115	p115_l02			hand					"shorthand, opens with ""("", comma in the middle, ends with ""."""
+U1220	line	115	p115_l03			hand					"shorthand with "":"" and ""."" ; second half after a wide space"
+U1221	line	115	p115_l04			hand					shorthand, 5 outlines
+U1222	line	115	p115_l05			hand					"shorthand, ca. 12 outlines, ends with ""."""
+U1223	formula	115	p115_l06			hand					struck-out sign at the left margin, then (X)(A(X) & B(X)) ~ (X)A(X) & (X)B(X) in Fraktur (right half read approximately)
+U1224	line	115	p115_l07			hand					"shorthand, two sentences ending in ""."" ; second half underlined"
+U1225	line	115	p115_l08			hand					"2 outlines ""."" then, after a wide space, 5 more outlines with "":"""
+U1226	line	115	p115_l09			hand					"shorthand with two "":"""
+U1227	line	115	p115_l10			hand					(X)A(X), 3 outlines, A(A), 2 outlines
+U1228	line	115	p115_l11			hand					A(A(a)), 1 outline, (x)A(A(x)), 2 small outlines
+U1229	formula	115	p115_l12			hand					(X)(x)A(X(x))
+U1230	line	115	p115_l13			hand					3 outlines, A -> A, 3 outlines, (X)(x)(X(x) -> X(x))
+U1231	line	115	p115_l14			hand					5 small outlines, A A(a), 2 outlines, (X)A(X(a))
+U1232	line	115	p115_l15			hand					"2 outlines, (x)(X)A(X(x)), ""."" then ca. 6 outlines"
+U1233	line	115	p115_l16			hand					"shorthand, 6 outlines, underlined, ends with ""."""
+U1234	line	115	p115_l17			hand					"shorthand, ca. 9 outlines, ends with ""."""
+U1235	line	116	p116_l01			hand					flourish of the page number and ONE shorthand outline beside it (keyword / heading?)
+U1236	formula	116	p116_l02			hand					"""X(b),"" written above the struck-out end of line 3 (correction)"
+U1237	formula	116	p116_l03			hand					struck-out sign, then a = b -> (X)(X(a) -> [struck out, replaced by line 2])
+U1238	formula	116	p116_l04			hand					"struck-out formula ""a = b -> (X)"" and a pencil loop; the box overlaps lines 5-8"
+U1239	formula	116	p116_l05			hand					[ a = b -> (A(a) -> A(b))
+U1240	formula	116	p116_l06			hand					-> (nonA(b) -> nonA(a)), pencil arrow at the right
+U1241	line	116	p116_l07			hand					"""/ A(c)"", one shorthand outline, ""nonA(c) ."""
+U1242	formula	116	p116_l08			hand					a = b -> (X)(X(b) -> X(a))
+U1243	formula	116	p116_l09			hand					-> (X)(X(a) ~ X(b)) ]
+U1244	formula	116	p116_l10			hand					(X)(X(a) -> X(b)) -> (A(a) -> A(b)), both arrows corrected; box also catches pencil lines
+U1245	formula	116	p116_l11			hand					"struck-out ""A(c) ->"" written above line 12"
+U1246	line	116	p116_l12			hand					"""/ A(c)"", one outline, "": a = c ;"", 3 outlines"
+U1247	formula	116	p116_l13			hand					(X)(X(a) -> X(b)) -> (a = a -> a = b), one sign struck out
+U1248	line	116	p116_l14			hand					"3 outlines "":"" (X)(X(a) -> X(b)) -> a = b ."
+U1249	line	116	p116_l15			hand					"1 outline "":"" a = b ~ (X)(X(a) -> X(b)), pencil line at the right"
+U1250	line	116	p116_l16			hand					shorthand, ca. 9 outlines with a comma
+U1251	line	116	p116_l17			hand					"a = a ,  a = b & a = c -> b = c .  then one shorthand outline and ""."""
+U1252	line	116	p116_l18			hand					"""("" shorthand ca. 9 outlines, then a = b -> (A(a) -> A(b))"
+U1253	line	116	p116_l19			hand					"underlined shorthand with script A, more outlines, "". )"""
+U1254	line	116	p116_l20			hand					"shorthand, two sentences (""."" and "";"" inside)"
+U1255	doubtful	118				hand	Erst	man es so :	haben wir die Formel		
+U1256	doubtful	119	p119_l08			hand	wollen	mit $…$ $…$ Wir	zB ableiten $…$ $…$		
+U1257	line	119	p119_l12			hand					"struck-out row without tokens: one shorthand word, "":"", formula ""(x)(A-bar(x) v A(x)) ->"""
+U1258	doubtful	120	p120_l05			hand	keine	ersten Stufe ( mit	freien Formelvariablen ) auf		
+U1259	formula	120	p120_l11			hand					"tail ""-> Y(x,z))"" of formula token 64 (cannot be assigned twice), written below the right end of line 10"
+U1260	line	121	p121_l03			hand					"a whole shorthand line (about 6 outlines, a ""."" in the middle), completely struck out; not transcribed, no gap marker"
+U1261	formula	121	p121_l04			hand					"struck-out and encircled insertion ""& (x) not-Y(x,x)""; the clean line image keeps only fragments"
+U1262	formula	121	p121_l05			hand					struck-out formula (X)(EY)[(x)(y)(X(x,y) -> Y(x,y)) & Trans(Y)]. with bracket strokes
+U1263	formula	121	p121_l06			hand					"fragment ""(x,x) ->"" of the struck-out insertion ""(x) not-X(x,x) ->"" below line 5"
+U1264	formula	121	p121_l07			hand					"label ""F(Y)"" (script F) written above the brace of line 9, replacing the struck-out one"
+U1265	formula	121	p121_l11			hand					(EY)[(x)(Ey)Y(x,y) & (x)(y)(z)(Y(x,y) & Y(x,z) -> y=z ...   (gap 11)
+U1266	gap	121	p121_l11 p121_l12	p121_l08	p121_l13	hand		gibt eine Funktion “	Existenz der ? ?		
+U1267	line	121	p121_l12			hand					"shorthand line (about 5 outlines, ends with "":""), completely struck out: cancelled first wording of line 13; not transcribed"
+U1268	formula	121	p121_l14			hand					(x)(EY)[F(Y) & (z)(Y(0,z) -> z = x)   (gap 20 from here on)
+U1269	gap	121	p121_l14 p121_l15 p121_l16 p121_l17 p121_l18 p121_l19 p121_l20 p121_l21 p121_l22	p121_l13	p121_end	hand		in der Zahlentheorie :			
+U1270	formula	121	p121_l15			hand					& (y)(z)(u)(v)(Y(y,u) & Y(z,v)
+U1271	formula	121	p121_l16			hand					& Sq(y,z) -> Sq(u,v))]
+U1272	line	121	p121_l17			hand					"unsure: two shorthand outlines + "":"" (heading of the formula below, crossed by the diagonal cancel strokes); the clean line image keeps only the colon"
+U1273	formula	121	p121_l18			hand					(X){(Y)[(x)(Y(x) -> X(x)) & (Ex) not-Y(x) ...   crossed out by diagonal strokes
+U1274	formula	121	p121_l19			hand					"-> (Ex)(not-Y(x) & X(x))] -> (x)X(x)}   crossed out; the box also touches the shorthand heading of line 17 and ""Umk. eind."" of line 20"
+U1275	formula	121	p121_l20			hand					"interlinear replacement: longhand ""Umk. eind.(Y)"" (used as a predicate) & (x)(Ey)Y(x,y); the clean image lost most of the longhand"
+U1276	formula	121	p121_l21			hand					arrow from the margin, (EY){ [struck-out formula] & (Ex)(y) not-Y(y,x) & (Z)[Z(x) &
+U1277	formula	121	p121_l22			hand					& (u)(v)[Z(u) & Y(u,v) -> Z(v)) -> (w)Z(w)]
+U1278	formula	122	p122_l02			hand					"(EY)[(x) not-Y(x,x) & (cancelled word) ""Trans."" x,y Y(x,y)  -- ""Trans."" is longhand inside the formula"
+U1279	gap	122	p122_l02 p122_l03 p122_l04 p122_l05 p122_l06	p122_l00	p122_l07	hand			Wird noch hinzu genommen		
+U1280	formula	122	p122_l03			hand					& (x)(y)(x = y v Y(x,y) v Y(y,x))
+U1281	formula	122	p122_l04			hand					& (U)(V)[(x)(U(x) ~ not-V(x)) & (Ex)U(x) & (Ex)V(x)
+U1282	formula	122	p122_l05			hand					& (x)(y)(U(x) & V(y) -> Y(x,y)) & (x)(y)(V(x) & Y(x,y) -> V(y))
+U1283	formula	122	p122_l06			hand					-> (Ex)(y)(Y(x,y) ~ V(y)) & (Ey)(x)(Y(x,y) ~ U(x))]
+U1284	formula	122	p122_l11			hand					crossed out (whole block 11-15 is cancelled by a large X): (EY){ F x,y Y(x,y) & F x,y Y(y,x) & (struck-out term)
+U1285	formula	122	p122_l12			hand					crossed out: & (U)(V)[
+U1286	formula	122	p122_l13			hand					crossed out: (Ex)U(x) & (Ex)V(x) & (x)(U(x) ~ not-V(x))
+U1287	formula	122	p122_l14			hand					crossed out and struck through: ...(U(x) & V(y)) v (V(x) & ... -- part of a first version of line 15
+U1288	formula	122	p122_l15			hand					crossed out: -> (Ex)(Ey){Y(x,y) & [(U(x) & V(y)) v (V(x) & U(y))]}])
+U1289	formula	124	p124_l01			hand					"GAP 0: ""[Ord] A(x,y) = (x) A-bar(x,x) & Trans_{x,y} A(x,y) &"" (""Ord"" left of the box and a struck-out row above it are not segmented)"
+U1290	gap	124	p124_l01 p124_l02 p124_l03 p124_l05 p124_l06 p124_l07 p124_l08	p124_l00	p124_l09	hand			Definition der Unendlichkeit des		
+U1291	formula	124	p124_l02			hand					"GAP 0: ""F(B, C; A)"""
+U1292	line	124	p124_l03			hand					"GAP 0: parenthesis with quotation marks: one struck-out sign, ""B, C"", c. 5 shorthand outlines, ""A"" - not transcribed (two outlines in the middle are missing from the line image)"
+U1293	formula	124	p124_l05			hand					"GAP 0: inserted row ""& (x)(y)(x=y v A(x,y) v A(y,x))"" with brace; fragments of line 6 at the bottom"
+U1294	formula	124	p124_l06			hand					"GAP 0: ""~ Ord_{x,y} A(x,y) & (Ex)B(x) & (Ex)C(x) & (x)(B(x) ~ C-bar(x))"""
+U1295	formula	124	p124_l07			hand					"GAP 0: ""& (x)(y)(B(x) & C(y) -> A(x,y)) & (x)(y)(C(x) & A(x,y)"""
+U1296	formula	124	p124_l08			hand					"GAP 0: ""-> C(y))"""
+U1297	formula	124	p124_l10			hand					"GAP 7: ""(EY)[Ord_{x,y} Y(x,y) & (x)(Ey)Y(x,y)]"""
+U1298	gap	124	p124_l10	p124_l09	p124_l11	hand		Unendlichkeit des Individuenbereichs :	Andere Definition Die Forderung		
+U1299	formula	124	p124_l12			hand					"GAP 10: ""(EY)(Umkeind_{x,y} Y(x,y) & (x)(Ey)Y(x,y)"""
+U1300	gap	124	p124_l12 p124_l13	p124_l11	p124_l14	hand		Individuenbereichs : Andere Definition	Die Forderung kann so		
+U1301	formula	124	p124_l13			hand					"GAP 10: ""& (Ey)(x) Y-bar(x,y))"" followed by the footnote sign ""(+)"""
+U1302	line	124	p124_l17			hand					"GAP 29: one small shorthand outline with colon, then ""(x)(y)(u)(v)(Y(x,u) & Y(y,u) & Y(v,x) -> Y(v,y))"""
+U1303	gap	124	p124_l17 p124_l19	p124_l16	p124_l20	hand		ausdrücken lässt Nämlich statt	Übergang von der zweiten		
+U1304	line	124	p124_l19			hand					footnote: interlinear insertion above line 20, partly struck out
+U1305	line	124	p124_l21			hand					footnote: one outline of the row of line 20 and a struck-out word below it
+U1306	formula	125	p125_l05			hand					"""K(Fraktur, subscript x,y)(a, b ; A(x,y))"""
+U1307	gap	125	p125_l05 p125_l06 p125_l07	p125_l04	p125_l08	hand		der Kette von $…$	Hauptdefinition von „ höchstens		
+U1308	formula	125	p125_l06			hand					"""~ (X){X(a) & (u)(v)(X(u) & A(u,v) -> X(v))""; subscript ""x,y"" of line 5 at the top left edge"
+U1309	formula	125	p125_l07			hand					"""-> X(b)}"""
+U1310	formula	125	p125_l09			hand					"""(EY)(Ex)(Eind(u,v) Y(u,v) & (y) K(x,y ; Y(u,v)))"" with corrections (GAP 23)"
+U1311	gap	125	p125_l09	p125_l08	p125_l10	hand		für den Individuenbereich .	Anzahlen als Eigenschaften von		
+U1312	doubtful	125	p125_l10			hand	Anzahlen	für den Individuenbereich .	als Eigenschaften von Prädikate		
+U1313	line	125	p125_l12			hand					"crossed-out block (GAP 36): struck row ""3 shorthand outlines + (X)(X(A) -> X(B))"" (Fraktur X), start ""M(A)"" of the next row, and 3-4 shorthand outlines at the left of the third row; the line image mixes these rows"
+U1314	gap	125	p125_l12 p125_l13 p125_l14 p125_l15	p125_l11	p125_l16	hand		. Entsprechende Verrallgemeinerung .	Dedekindscher Schnitt , Zahlen		
+U1315	formula	125	p125_l13			hand					"""-> [struck-out letters] M(B)"" (continues ""M(A)"" of line 12)"
+U1316	formula	125	p125_l14			hand					"""A(a) -> B(a) , not-A(a) -> not-B(a)""; the cross stroke of the deletion runs through it (ink partly missing in the line image)"
+U1317	formula	125	p125_l15			hand					"""(x)(A(x) ~ B(x))"""

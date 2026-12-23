@@ -8,6 +8,7 @@ Markup (shared by the German and English layers of the edition):
   [Wort]         editorial supplement, not written in the manuscript
   _Wort_         underlined in the manuscript
   {Ed.: ...}     editorial note of the transcriber
+  [Fußnote:]     the author's own footnote follows (placed at the end of the page)
 """
 from __future__ import annotations
 
@@ -35,6 +36,8 @@ def render(tokens, idx=None, paragraphs=None, diplomatic=False):
         t = tokens[i]
         if i in par and out:
             out.append(("\n\n", None))
+        if t.get("fn") and not (i > 0 and tokens[i - 1].get("fn")):
+            out.append(("[Fußnote:]", None))      # the author's own footnote
         s = _wrap(t)
         key = None
         if t["k"] in ("w", "p", "m"):

@@ -1,5 +1,6 @@
 # page 12 (block [12]) -- aligned by hand (Claude), 2026-12-23
 # tokens 0-16 = top two lines, token 17 = GAP (lines 3-16, untranscribed), 18-56 = last three lines
+# unassigned on purpose: 40 "durch" and 49 "für" -- written in the ms but their ink is in no line image
 0 X            # page number "12"
 1 0-6          # eingehen auf den Inhalt der Sätze .
 2 7-16         # ZB Frage , ob die Wahrheit von S_1 folgt .
@@ -19,6 +20,6 @@
 16 U           # gap: shorthand, ends with "."; contains "identisch"
 17 27          # interlinear insertion "sich" above line 18 (insertion stroke between "das" and "auf")
 18 18-26,28-31 # Auf diese Weise lässt sich jedes Schlussprinzip , das [sich] auf Sätze im Ganzen
-19! 32-44      # ( ohne ... ) bezieht , durch eine identische Formel darstellen -- the outline "durch" (between "," and "eine") is in the manuscript but missing from the clean line image; final "." is segmented as line 20
+19 32-39,41-44 # ( ohne Trennung der Satzbestandteile ) bezieht , [durch] eine identische Formel darstellen -- the outline "durch" (token 40, between "," and "eine") is written in the ms but missing from the line image (gap visible); the final "." is segmented as line 20
 20 45          # only the full stop that ends line 19
-21! 46-56      # struck-out word between "Schlussprinzip" and "darstellen" has no token; the downstroke "für" is in the manuscript but missing from the clean line image
+21! 46-48,50-56 # Dann auch umgekehrt [für] jede identische Formel ein Schlussprinzip <struck-out word> darstellen . -- the struck-out word has no token; the downstroke "für" (token 49) is written in the ms but missing from the line image

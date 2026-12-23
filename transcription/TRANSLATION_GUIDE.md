@@ -28,6 +28,7 @@ polished lecture would have said.
    * `[…]` without question mark (editorial supplement): translate inside brackets;
    * `_…_` (underlined): translate inside, keep underscores;
    * `{Ed.: …}` (the transcriber's note, usually already English): copy unchanged.
+   * `[Fußnote:]` (the author's own footnote follows; placed at the end of the page): `[Footnote:]`.
 4. **Terminology** of the Hilbert school, as in the glossary below.  Where the
    English equivalent is debatable, give the German in parentheses at its first
    occurrence in a file, e.g. "k-numerically identical (k-zählig identisch)".

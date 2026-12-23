@@ -70,4 +70,20 @@ def test_whole_transcription_has_every_page():
     assert covered == list(range(1, 126))
     n_words = sum(t["k"] == "w" for b in P for t in b["tokens"])
     n_gaps = sum(t["k"] == "gap" for b in P for t in b["tokens"])
-    assert 7000 < n_words < 7400 and n_gaps == 109
+    assert 7000 < n_words < 7400 and n_gaps == 110
+
+
+def test_source_slips_and_footnotes():
+    P = parse(os.path.join(ROOT, "PB-MathLog27-30.tex"))
+    blk = {tuple(b["pages"]): b for b in P}
+    # "YBC" on p. 105 is a typing slip for the gap marker "TBC"
+    assert blk[(105,)]["tokens"][0]["k"] == "gap"
+    # "blurred" alone on a line (p. 59) is a remark of the transcriber, not a word
+    assert blk[(59,)]["tokens"][0] == dict(k="note", t="blurred")
+    # Bernays's own footnote (p. 124) is manuscript text, appended to the block;
+    # the transcriber's English footnotes are kept apart and yield no tokens
+    fn = [t for t in blk[(124,)]["tokens"] if t.get("fn")]
+    assert fn[0]["t"] == "Übergang" and fn[-2]["t"] == "Zahlentheorie"
+    assert not any(t.get("fn") for t in blk[(25,)]["tokens"])
+    assert [f["ms"] for f in blk[(25,)]["footnotes"]] == [False, False]
+    assert sum(f["ms"] for b in P for f in b["footnotes"]) == 1

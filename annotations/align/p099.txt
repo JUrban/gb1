@@ -1,5 +1,6 @@
 # page 99 (block [98, 99]) -- aligned by hand (Claude), 2026-12-23
 # No token of the block is written on this page: the whole page lies inside gap 17 (TBC).
+# Below line 22 there is one more line of shorthand, struck out, that the segmentation did not pick up (no line id).
 0 X            # page number "99."
 1 U            # a whole line of shorthand (with "1 3 2") that is struck out; right end = flourish of the page number
 2 X            # left edge of the leaf, no ink

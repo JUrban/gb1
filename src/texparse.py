@@ -58,6 +58,31 @@ def strip_balanced(s: str, cmd: str, keep=None):
     return "".join(out), found
 
 
+_DE = set("der die das von zur zum mit des und den dem eine einer ist nicht für auf wird".split())
+_EN = set("the is of an at with looks and that are each by professor author meant like added points text error".split())
+
+
+def footnotes(txt: str):
+    """Footnotes of a block: [dict(at, t, ms)].  `at` = number of tokens that precede
+    the footnote mark; `ms` = the footnote is Bernays's own text (a German footnote
+    without editorial brackets), as opposed to a remark of the transcriber."""
+    out, i, key = [], 0, "\\footnote{"
+    while True:
+        j = txt.find(key, i)
+        if j < 0:
+            break
+        k, depth = j + len(key), 1
+        while k < len(txt) and depth:
+            depth += {"{": 1, "}": -1}.get(txt[k], 0)
+            k += 1
+        inner = re.sub(r"^\\\s+", "", txt[j + len(key):k - 1].strip())
+        words = re.findall(r"[A-Za-zÄÖÜäöüß]+", MATH_RE.sub(" ", inner).lower())
+        ms = "\\edl" not in inner and sum(w in _DE for w in words) > sum(w in _EN for w in words)
+        out.append(dict(at=len(tokenize_block(txt[:j])), t=inner, ms=ms))
+        i = k
+    return out
+
+
 def split_pages(lines: list[str]):
     """Yield (page_numbers, text).  A block may cover several manuscript pages
     when the transcriber did not write a marker for every page."""
@@ -167,6 +192,8 @@ def tokenize_block(txt: str) -> list[dict]:
     txt, _ = strip_balanced(txt, "footnote")
     txt = re.sub(r"(?m)^%.*$", "", txt)
     txt = re.sub(r"(?<!\\)%.*", "", txt)
+    # a transcriber's remark on the legibility of the photograph standing alone on a line (p. 59)
+    txt = re.sub(r"(?m)^[ \t]*(blurred|unsharp)[ \t]*$", r"\\edl \1\\edr", txt)
     # emphasis: {\it ...} and \underline{...} outside math -> markers
     txt = re.sub(r"\{\\it\s+([^{}]*)\}", lambda m: " \x01" + m.group(1) + "\x02 ", txt)
     toks: list[dict] = []
@@ -180,7 +207,7 @@ def tokenize_block(txt: str) -> list[dict]:
                 toks += _tok_mixed(inner[len("cancelled:"):], dict(cancelled=True))
             elif low.startswith("added:"):
                 toks += _tok_mixed(inner[len("added:"):], dict(added=True))
-            elif re.match(r"^[a-zäöüß?]{1,12}\??$", inner) and inner.lower() not in ("unsharp",):
+            elif re.match(r"^[a-zäöüß?]{1,12}\??$", inner) and inner.lower() not in ("unsharp", "blurred"):
                 # short German supplement by the editor, e.g. \edl hat\edr
                 toks += _tok_mixed(inner, dict(ed=True))
             else:
@@ -210,12 +237,13 @@ def _tok_mixed(txt: str, flags: dict) -> list[dict]:
 def _tok_plain(txt: str, flags: dict) -> list[dict]:
     toks = []
     # gap markers
-    pieces = re.split(r"(\bTBC\b|(?<![A-Za-z])['.-]formulas?\b|\x01|\x02)", txt)
+    # "YBC" (p. 105) is a typing slip of the source for "TBC"
+    pieces = re.split(r"(\b[TY]BC\b|(?<![A-Za-z])['.-]formulas?\b|\x01|\x02)", txt)
     emph = False
     for pc in pieces:
         if pc is None or pc == "":
             continue
-        if pc == "TBC":
+        if pc in ("TBC", "YBC"):
             toks.append(dict(k="gap", t="TBC"))
         elif re.fullmatch(r"['.-]formulas?", pc):
             toks.append(dict(k="gap", t="formulas"))
@@ -250,7 +278,16 @@ def parse(path: str):
     pages = []
     for pgs, txt in blocks:
         toks = tokenize_block(txt)
-        pages.append(dict(pages=pgs, tokens=toks, raw=txt, par=paragraph_starts(txt, toks),
+        par = paragraph_starts(txt, toks)
+        fns = footnotes(txt)
+        # Bernays's own footnotes are manuscript text: appended to the block (so that
+        # the indices of the other tokens do not depend on them), flagged fn
+        for f in fns:
+            if f["ms"]:
+                if par is not None:
+                    par.append(len(toks))
+                toks += [dict(t, fn=True) for t in tokenize_block(f["t"])]
+        pages.append(dict(pages=pgs, tokens=toks, raw=txt, par=par, footnotes=fns,
                           note="; ".join(PAGE_NOTES[p] for p in pgs if p in PAGE_NOTES) or None))
     return pages
 

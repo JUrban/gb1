@@ -1,12 +1,12 @@
 # page 7 (block [7]) -- aligned by hand (Claude), 2026-12-23
-0 0-4          # formula, 3 shorthand words, "A"; the page number "7." (no token) is inside the box at the right
+0! 0-4         # formula, 3 shorthand words, "A"; the page number "7." with its bracket stroke (no token) is inside the line image at the right
 1! 5-7         # begins with a struck-out formula "A v B v C" (no token), then "Ebenso auch A v A."
 2 8
-3 9            # formula token 9 runs on into line 4
-4 F            # continuation of formula token 9: "&(D v B)&(D v C)"
+3! 9           # first row of formula token 9 "(A v B) & B & (C v B) & (C v A) & C & (D v A)"; the token runs on into line 4
+4 F            # second row of formula token 9: "&(D v B)&(D v C)" (in the transcription, but the token is assigned to line 3)
 5 10-15
 6 16-22        # "hat denselben Wahrheitswert wie" written as four ditto marks
-7 23-26
+7 23-26        # manuscript formula reads "B & C & (A v D)" (token 26 is garbled in the transcription: "A ﬂor D)")
 8 27-39        # vertical stroke after "Negation ."; first outline "Die" is blotted/overwritten
 9! 40-48       # "Normalform:" at the left; at the right a struck-out formula "B & B-quer" (no token) above "A & A-quer"
 10 49-54

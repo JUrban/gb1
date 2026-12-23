@@ -6,12 +6,12 @@
 4 7-10
 5 11
 6 12-17
-7 18-21        # last outline has the same shape as "wie" on lines 4, 6, 12, 13 (transcribed "war")
+7! 18-21       # ink: outline, formula, a short heavy mark, "identisch", a c-shaped stroke = 5 items for 4 tokens; the last stroke has the shape of "wie" on lines 4, 6, 12, 13 (transcribed "war"); unsure which mark is unaccounted for
 8 22-24
 9! 25          # line is: ditto marks (" ") + formula "A -> A v B" + "."; ditto marks and formula are NOT in the transcription, only the final "."
 10 26-34
 11 35-36
-12 37-42       # manuscript formula has a correction; reads "A-bar v B v (C & C-bar)"
+12 37-42       # second formula in the manuscript: "A-bar v B [struck-out )] v (C & C-bar)"; token 42 has "A-bar v B) & (C v C-bar)" (connectives swapped)
 13 43-45
 14 46-54
 15 55-63

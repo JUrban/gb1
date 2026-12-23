@@ -13,8 +13,8 @@
 10 U           # shorthand sentence in quotation marks with letters z, x, y; ca. 12 outlines
 11 X           # single cancelled (blotted-out) sign in the margin
 12 F           # Phi(a,b,c) & Phi(a',b',c) -> a=a' & b=b'
-13 U           # ca. 5 shorthand outlines + "A.", the whole line struck out; no tokens
-14 F           # (x)(y)(Ez)Phi(x,y,z), struck out
+13 X           # cancelled: ca. 5 shorthand outlines + "A.", the whole line struck out (inside the gap, no tokens)
+14 X           # cancelled: formula (x)(y)(Ez)Phi(x,y,z), the whole line struck out (inside the gap, no tokens)
 15 X           # tiny fragment of the struck-out formula row "(x)(y)[(A(x)vB(x))&(A(y)vB(y)) -> (Ez)(B(z)&Phi(x,y,z))]", which has no line box of its own
 16 X           # large curved arrow / brace in the left margin (drawing; marks a transposition of the formulas)
 17 F           # Phi(a,b,c) -> [(A(a)vB(a)) & (A(b)vB(b)) & B(c)]

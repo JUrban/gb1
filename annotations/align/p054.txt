@@ -15,7 +15,7 @@
 12 89-99       # "abgeleitete" underlined
 13 X           # underline of "abgeleitete"
 14 U           # interlinear insertion above line 15 with caret; = block [51] tokens 121-123 "für die Darstellung"
-15 U           # insertion sign "F->", then "Es ist besser, ... die ... wegzulassen, dadurch entsteht" = block [51] tokens 118-120,124,126,128-131 (not in this page's tokens)
+15 U           # insertion sign "F->", then "Es ist besser, ... die ... wegzulassen, dadurch entsteht" = roughly block [51] tokens 118-120,124,126,128-131; one further small sign after "die" is unexplained
 16 U           # middle of the row of line 15 with its underline: "zunächst" and "Formelvariablen" = block [51] tokens 125,127
 17 U           # "ein engerer Bereich, der für verschiedene elementare Theorien ausreicht," = block [51] tokens 132-142
 18 U           # left: two struck-out, underlined words (no token anywhere); right: "zB für die Theorie der Zwischenbeziehung von" = block [51] tokens 143-149

@@ -51,6 +51,43 @@ marked as such.
 | 16 | l17–l22: Nicod's axiom and two formula columns at the page bottom (trailing gap) |
 | 67 | l1–l12: three paragraphs of shorthand with formulas in the leading gap (l11 reads 'Übergang von … 𝔄(a) zu (Ex)𝔄(x)' without '𝔅 →'); l18 after 'Beispiel :' one outline, 𝔄(a)→𝔄(a), '.', three outlines, ':'; l20 two outlines + ':' then two struck-through formulas |
 | 93 | transcription is only 'Beispiel :' + a gap: l5–7, 11, 12, 14–22 shorthand (l19 begins with a second 'Beispiel :'; l7 a marginal outline of the shape of 'Dagegen' on p. 67 l15), l3, 4, 8, 9, 10, 13, 23 formulas |
+| 9 | l16 begins with three outlines + full stop without tokens: they repeat l15 ('Ausgezeichnete disjunktive Normalform.') with the middle outline of 'konjunktive' (compared with p. 7 l8, p. 10 l10, p. 11 l2) — **'Ausgezeichnete konjunktive Normalform.' is missing from the transcription** |
+| 55 | l12 inside the '-formulas' gap is an underlined shorthand heading (one outline, colon, about three outlines) + 'a = a', heading the identity axioms of l13–15; the unread '??' on l3 is one 8-shaped outline between 'b' and 'zwischen' |
+| 74 | everything from l5 down is the gap: l5 a full shorthand sentence; l8, 11, 12 marginal remarks beside the first proof figure (l12 longhand '/ expl. S.)'); l10, 13, 23 formula + one or two outlines; l31–34 the closing shorthand passage (struck-out outlines, a bracketed remark ending in '!', signs (x), ∨, (Ex), &); 18 formula lines |
+| 27 | l15 (remark with longhand 'I 3)' and a colon) and l20 ('/ B [one outline] (A→Ā̄).') are transcribed neither here nor in the p. 26 block; l11, l13 struck-out shorthand; l2 heading 'Ableitung von (A→Ā)→Ā aus A→Ā̄:' is transcribed in the block of p. 26 |
+| 72 | l14–l28 the gap: l16, l18 a two-row shorthand remark with '(Ex)' inside a brace; l28 one outline then (x)(A(x)&B) ~ (x)A(x)&B |
+| 82 | gaps l1–5 and l7–11: l1, 2, 4 formulas with shorthand (l4 begins 'identische Formeln'), l9, l11 short remarks where the outlines 'zählig' and 'identisch' recur; 'gesetzt werden !' stands at the very bottom edge of the photograph, in no segmented line |
+| 95 | l3: a completely struck-out line '[2 outlines] von Löwenheim.' (longhand name), a cancelled heading parallel to 'Satz von Skolem.'; l6 after 'Hilfsbetrachtung:' continues 'A(x) [2 outlines] = A(x)! [1 outline]'; l10, 12, 14–16, 18, 19, 22, 25 shorthand ('deduktionsgleich … mit' recurs in l10, l22) |
+| 33 | both gaps are proof figures (l2–13, l15–25); l21 is shorthand (4 outlines + 'a b c → a'); l20 a cancelled passage; l2 after 'Beispiel:' the formula 'a b → u' |
+| 36 | only the heading is transcribed; proof figures in two columns separated by a vertical stroke; l15/l13 a short remark of 2 outlines before 'a b → r' (first outline = 'Statt' of p. 32 l22); the last row 'a b c d → w .' at the bottom edge is not segmented |
+| 96 | l1–17 the gap: formulas alternating with five short shorthand lines (2, 4, 7, 11, 13); l4 and l13 carry the same phrase beginning with the 'deduktionsgleich' outline of p. 85; l21 after 'solchen' a comma and a struck-out passage of about 4 outlines |
+| 20 | l0–6 leading gap, l13–18 trailing gap; l17 has two shorthand outlines between the symbols |
+| 102 | **l15–16: a full shorthand sentence (about 12 outlines) between 'Axiomatik .' and 'Ein', with no tokens and no gap mark** — starts with the 'Axiom' outline, ends ': … = [erfüllbar outline] .'; l14 ends with ':' or ';' (transcription '.'); l2, 3, 8–11, 13 shorthand in the leading gap |
+| 109 | only the two headings are transcribed; their right halves carry untranscribed material (l8: the 'Beziehung' outline of p. 102 + Φ(x,y,z); l25: the same outline, 'η .', two underlined outlines); l13, l14 fully struck out; l28 '(Γ Dinge)' interlinear insertion |
+| 54 | l14–l20 are the 'Addition to page 51', transcribed in the block of p. 51 (tokens 118–158 'Es ist besser für die Darstellung … ausgeschaltet werden.'); l18 starts with two struck-out, underlined words without token |
+| 59 | only the underlined heading is transcribed; l4 after its period 5 more outlines; first gap = l2–3 (two shorthand lines with A(a), (x)A(x), A ∨ Ā); second gap = rest of l4 and l6–27 (double-sum formulas, (x)(y)(A(x) ∨ B(..)) formulas each preceded by an outline, a shorthand paragraph of about 6 rows) |
+| 62 | first gap = l2–12: formulas, a shorthand sentence on l10 (with x = z, y = x, z = y), two outlines on l11; l18 one more outline between 'anderen' and 'Variablen' without token (perhaps 'freien') |
+| 124 | **l19–l23 are Bernays's own footnote** (circled plus in the margin, referenced at the end of l13); its text is in the source as a \footnote ('Übergang von der zweiten Unendlichkeitsdefinition zur ersten gleichbedeutend mit der Einführung des Begriffs „<“ in der Dedekindschen Zahlentheorie.') which the parser dropped as editorial; gaps: l1–8 (l3 a parenthetical in quotes with 'B, C', about 5 outlines, 'A'), l10, l12–13, end of l16 + l17; l15 struck-out longhand '(S. 120.'; a struck-out row at the very top and 'Ord' are not segmented |
+| 34 | l1–21 the gap: three proof figures + l6 a shorthand heading of two outlines; **l24–34 after 'verfahren:' a further proof figure in no token and no gap**, with two shorthand remarks (l28, l29) |
+| 76 | l6 after 'Übergang von A(a,b,c) zu' the formula (x)(Ey)(z)A(x,y,z); gaps l7–12, l14, l16–29 mix formulas with shorthand (a recurring 'überführbar'-type outline between two formulas; full shorthand rows 17/18, 20/21, 23/24, 25); l5 a single outline above 'zu', apparently struck |
+| 83 | gap = l8–14: l10 a shorthand sentence of 6–7 outlines ending '… identische Formel .', l14 formula + 'usw.'; l7 after 'Zunächst Beispiel :' a struck-out '(x)' and a formula; l16, l17 each begin with a struck-out Fraktur formula |
+| 68 | l14–22 the derivation in the gap; l5, l13 struck-out formulas without token ((x)(A(x)→B(x)) → (Ex)A(x); (Ex)(A → B(x))); l23 one outline right of the last formula at the bottom edge |
+| 98 | l9 after 'Betrachtung eines Beispiels:' the formula (x)(y)(z)(Eu)(Ev) A(x,y,z,u,v); l3, l7 shorthand inside the first gap (l7 two outlines + '.' looking like 'identische Formel' of p. 85); l10–21 shorthand prose with marginal notes and insertions |
+| 99 | lies entirely inside the final gap of the block of p. 98: 19 lines with shorthand; l1 a whole struck-out line; one more struck-out line at the bottom is not segmented |
+| 105 | l1–21 untranscribed shorthand, formulas and struck-out formulas; the transcribed sentence is the last three lines; the source token 'YBC' is evidently a typo for the gap marker 'TBC' |
+| 56 | three gaps of formulas; l9, l23 wholly struck-out formulas; l5 a struck-out outline without token; a colon after 'Hierzu folgendes' (l8) and an opening bracket before 'durch Kettenschluss' (l24) are not in the tokens |
+| 80 | only the heading and 'Beziehung a+b=c . α(a,b,c)' are transcribed; from l4 on: shorthand mixed with formulas on l4, 5, 7, 8, 17, 18, 19, formulas on l6, 9–16, 20 |
+| 101 | l9 after 'Beispiel:' a formula and three outlines; l13 after 'Hinzunahme der Identität.' a formula; l12, 15, 16 shorthand; l4 ends with a heavily struck-out outline |
+| 108 | **l15–l16: a shorthand sentence (about 10 outlines, incl. „Mengen-Dinge“ and 'A-Dinge') between the preceding sentence and 'I.', no tokens and no gap mark**; l10 three struck-out outlines; l19 after '„Grund-Axiome“ über die A-Dinge.' an underlined outline (same as 'Identität' on p. 101), ', ε-' and another outline; l24, l26 shorthand mixed with partly struck-out formulas |
+| 94 | gap 1 = l2–5 (one formula line, three shorthand), gap 2 = l10–24 (seven formula lines, eight shorthand or mixed); **l7: a single outline after 'wahr ist' without token; the same outline (tall downstroke + wave) stands on p. 100 l20 exactly where the transcription has 'für einen'** → p. 94 most likely reads 'identisch wahr ist [für einen] mehr als k-zähligen Individuenbereich' |
+| 100 | gap = l1–8 |
+| 107 | l4–19 and l21 all mix shorthand with formulas; l3 after 'Insbesondere' the formula 𝔄(x,y,z) : z = (y) |
+| 26 | **l15–l33 (two thirds of the page) are in no token and no gap**: an underlined heading 'aus (Ā→B̄)→(B→A)', three shorthand lines with formulas, a remark with longhand 'I 4).', about ten formula rows with inference rules; the passage 'Inserted from the next page: Ableitung von … aus … :' is physically on p. 27 (its l1–6), pulled in by a big arrow after l14 |
+| 44 | l1–17 the leading gap: a proof figure in small Latin letters, no shorthand |
+| 70 | the '-formulas' gap covers l1–8 but l2, 3, 6, 8 carry shorthand (two full lines, two shorter pieces); **l11–l20 after the heading are in no token and no gap**: two formulas with '~' and about eight lines of shorthand |
+| 119 | l12 a struck-out row: one shorthand word, ':', '(x)(Ā(x)∨A(x))→'; l1, l2 begin with struck-out formulas ('A→A&B', '(X)X→A'); l17 one more (smeared) outline between 'einzigen' and 'Formelvariablen' than tokens, resembling 'freien' |
+| 12 | gap = l3–16: two long formulas (l3, 4, 7), shorthand on l5, 6, 8, 10–16; l21 a struck-out word between 'Schlussprinzip' and 'darstellen' |
+| 29 | l7 (same baseline as l6, to the right): unread shorthand containing '… 0 … 1 … .' — the passage behind the second '??' and the editor's note 'values in [0,1]'; l5: the '??' before 'Wertung' stands for two real outlines that look the same as 'durch eine' on p. 12 l19 and 'durch' on p. 63 l20 → probably 'durch eine Wertung'; gap = l19–26, a worked counter-example (A = 1/2, B = 1) and a parenthesised discussion |
 
 ## Places where the ink contradicts the transcription
 
@@ -100,6 +137,34 @@ marked as such.
 | 22 l6 | `(B \seq C) \seq ((A \seq C) \seq (B \seq C))` | clearly legible: (B→C) → ((A→B) → (A→C)) |
 | 22 l12 | ends `(A \sim C)` | the manuscript ends '(A ~ B))' |
 | 22 l18 | — | about two more small outlines than tokens (unsure) |
+| 123 l10 | `… B(x,y)` | the manuscript ends in B(y,x) |
+| 123 l11 | `(x)(y)(ABx,y) \sim A(x,y))` | the manuscript reads (x)(y)(B(x,y) ~ A(x)) |
+| 123 l15 | — | a ':' after Eind_{x,y}A(x,y) not in the transcription |
+| 72 | 'Auftrete', 'dedutkionsgleich', 'durche' | spelling slips of the source |
+| 82 l21 | 'wird ersetzt durch' | three ditto marks |
+| 33 l27 | `a\,b\, \seq r` | clearly 'a b c → r' (the c is missing) |
+| 33 l30 | '?' after 'übereinliegen' | the row ends with a full stop (the '?' is the transcriber's doubt mark) |
+| 52 l6 | `<` | the manuscript has '<( , )' |
+| 7 | `B\&C\&A ﬂor D)` | the manuscript reads B & C & (A ∨ D) |
+| 83 l6 | A,B,A_1,A_2,B_2 | the manuscript has A, B, A_1, B_1, B_2 |
+| 83 l4 | 'in in den ?' | only one 'in' and one tiny sign visible |
+| 10 l9 | only '.' | the line reads ditto marks + formula 'A → A ∨ B' + '.'; ditto marks and formula missing |
+| 10 l12 | `Ā∨B) & (C ∨ C̄)` | the manuscript: Ā ∨ B [struck-out )] ∨ (C & C̄) — connectives swapped in the transcription |
+| 10 l7 | 'war' | the last stroke has the shape of 'wie' on l4, 6, 12, 13 (five ink items for four tokens; unsure) |
+| 10 l16 | — | after 'Ā ∨ B' two small outlines and a struck-out word, no tokens |
+| 68 l7, l9 | — | a ':' after 'auch' and a final '.' (l7), a '.' after 'nicht' and a ':' at line end (l9) are written but not transcribed |
+| 59 | 'blurred' | a transcriber's remark tokenised as a word |
+| 101 l8 | 'weniger?' | the outline has the same shape as 'Bereich' in l3 and l15 (and resembles 'Bericht' in l1) |
+| 100 l18, l20 | — | a period after 'k' (l18) and after '2^k' (l20) without token; the transcribed period after Ω has no visible ink |
+| 119 l11, l14 | `(Ex)(A(x) \lor \overline{A}(x))` (twice) | the ink clearly has '&': (Ex)(A(x) & Ā(x)) |
+| 44 l29 | comma after the first 'folgt' | no comma written |
+| 26 l2 | — | a period after '(A→Ā)→Ā' not in the transcription |
+| 29 l9 | `Max((B - A), B)` | the manuscript reads A → B = Max((B−A), 0) |
+| 29 l13–17 | `A \seq (B \seq A) = 0?` | abridged: the manuscript has A → (B → A) = Max:{(A−B)−A, 0−A, 0} = 0. |
+| 29 l18 | `(A→B)→((B→C)→(A→C))` | the manuscript reads (A → C) → ((B → C) → (A ∨ B → C)) 'auch stets = 0.'; the transcribed formula is literally that of l22, inside the gap |
+| 29 | ':' after 'ist 0'; no '.' after 'IV' | '.' in both places |
+| 63 l8 | `\frB(x)` (twice) | the manuscript has 𝔄 → 𝔅(a)   𝔅(a) → 𝔄 |
+| 63 | full stop after 'III', dot after 'evt'; '-' at end of l15, ',' at end of l21 | not written; '.' in both places |
 
 ## Layout notes that matter for reading order
 * p. 8: two-column layout; "Nur die immer falsche … A & Ā." is written top right and tied by an insertion mark to the end of "… den Wert „wahr“ hat."
@@ -114,3 +179,6 @@ marked as such.
 * p. 41 l4–l6: two columns, the schema's premises and conclusion on the left, running text and formulas on the right.  p. 57 l10: 'Begriffs' hangs below l9 and was segmented separately.
 * p. 104 l21: '(heuristisch)' written above the line and led by a curved line to a caret after 'Dann'.  p. 125: the first row is split into two segments (l3 'Begriff der „', l2 'Kette“').  p. 31 l9 is only the opening quotation mark before 'abgeschlossenen'; l17 'Allgemeinere' written small at the left before l18.
 * p. 16: 'System von Frege :' sits on l5 with the first formula; 'aus „Begriffsschrift“' and '1879' stand left of the formulas on l6, l7.  p. 22 l7–9 two columns (II left, III right).  pp. 38, 40: 'Axiomsystem' is written as two outlines across a line break / with 'Axiom' as an interlinear insertion.  p. 40: the sentence 'Frage, ob … herzustellen.' is spread over five segmented lines (10, 9, 13, 12, 14).
+* p. 32: formula array token spans l22–23; 'Auf die' is a stacked pair of small signs (also p. 74 l3, p. 97 l18, p. 96 l21).  p. 72 l4 'Art von Übereinstimmung.' is an addition bracketed in below; l10 'ableitbare' interlinear above a struck-out outline.  p. 82 l15–16 an insertion under a brace below l14.  p. 123 l7 '(Prädikate)' interlinear above l8.  p. 75 l2 'hintereinander' raised insertion.  p. 7 l4 is the second row of the formula of l3.  p. 68 l3 holds the insertion 'im Sinne der Deutung' written under a brace below l2.
+* p. 119: the upper half is two columns divided by a vertical stroke; segmented lines 1–10 run across both (left-column formula + right-column text).  p. 100 l14–15: 'des einstelligen Prädikatenkalküls' written under 'Formel' of l13 with a curly brace.  p. 107 l1: insertion 'bei festem 𝔄' above l2.  p. 21: 'Bemerkung' stands left of the box of l9, in no line image.  p. 108: 'Ersetzungsaxiom' split between l1 and l2; l9 'Vgl. nachher Verbesserung auf S. 111!'.  p. 56 l4/5: 'Können wir also ableiten' is a two-level cluster with an insertion above a struck-out outline.
+* p. 12 l17: interlinear 'sich' above l18; 'durch' (l19) and 'für' (l21) are written but missing from the clean line images.  p. 63: 'Formeln' of the title cut out with the underline (l2); '(bzw den)' insertion partly lost between l10 and l11.

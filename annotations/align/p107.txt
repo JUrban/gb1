@@ -1,0 +1,25 @@
+# page 107 (block [107]) -- aligned by hand (Claude), 2026-12-23
+# Only the first sentence and the first word of the second ("Insbesondere") are transcribed;
+# everything after it (rest of line 3, lines 4-21) is gap 13.
+0 X            # page number "107."
+1! 5-7         # insertion above line 2, brought in by a long bracket stroke: "bei festem A"; in the clean line image the letter A (token 7) is missing and the top of "festem" is clipped (top edge of the page) -- both are visible in the colour crop
+2 0-4,8-11     # "Zu jeder [Zahl: written above, before a] a gehört | eine solche Funktion."; at the far right the bracket stroke of the page number
+3! 12          # "Insbesondere", then the formula "A(x,y,z) : z = (y)" which is not transcribed (gap 13)
+4 U            # shorthand with "a+n" written above a struck-out "n+a"
+5 U            # shorthand, "(n, f(n))", parenthesis with shorthand and "a : A", shorthand, "."
+6 U            # one small struck-out outline below the start of line 5 (cancelled)
+7 U            # 4 outlines, then "A(x,y,z) : z = y + a" (last letter overwritten)
+8 U            # shorthand with "a", a struck-out sign with an outline below it, "0", ",", shorthand, "a.n" (overwritten)
+9 U            # one outline + "." (end of the sentence of line 8)
+10 U           # one underlined outline inserted above lines 11/12 (with a lead-in curve)
+11 U           # shorthand (outline, comma, outline, sign), ":" -- left part of a row; the long curve at the right is the lead-in stroke of the insertion of line 10
+12 U           # right part of the same row: "a <= b", ".", shorthand with "a"
+13 U           # blot, shorthand with "b", ".", "a < b ~ (a <= b & a /= b)"
+14 U           # one outline + "." (left margin)
+15 U           # underlined: outline, ".", shorthand, "/= 0."
+16 U           # shorthand, "(m, n) < (p, q)"
+17 U           # ".", outline, stroke, "q.m < p.n"
+18 U           # underlined shorthand, ":", "q.m = p.n", outline, "."
+19 U           # shorthand row (first words underlined), three periods
+20 X           # underline below the start of line 19
+21 U           # parenthesis: shorthand row with one inked-out blot, "." before the closing bracket

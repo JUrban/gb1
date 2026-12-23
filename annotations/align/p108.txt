@@ -1,0 +1,28 @@
+# page 108 (block [108]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number "108."
+1! 0-3         # "Abzählbarkeit. [struck-out outline, no token] Ersetzungsaxiom:" -- of "Ersetzungsaxiom" only the second outline ("-axiom", same as in line 19) and the colon are in this line image, the first outline is segmented as line 2; the stroke under the page number intrudes at the left
+2 X            # fragment: first outline ("Ersetzungs-") of token 2 with the underline; the token is assigned to line 1
+3 F            # gap 4: (x)[x ε a → (Ey)((z) A(x,z) ~ z=y)], one cancelled symbol
+4 F            # gap 4: → (Eu)(v)[v ε u ~ (Ew)(w ε a & A(w,v))]
+5 6-14         # "Begriff: dasjenige welches . ?? Symbol." -- the last outline (begins with an overwritten sign) stands for "?? Symbol"
+6 X            # horizontal rule
+7! 15,18       # one written row "Reduktion auf der ersten Stufe. Kodifikation ..." was split in two: this line image has only the outlines "Reduktion" and "ersten"
+8! 16-17,19-26 # rest of that row: "auf der" (small, low), underline with "Stufe .", then "Kodifikation des Axiomensystems der Mengenlehre."
+9! 27-33       # "Vgl. nachher Verbesserung auf S. 111!"; the letters "gl" of Vgl. and the outline "auf" are missing from this line image (segmented into line 10 with the wavy underline)
+10 U           # three struck-out shorthand outlines (no tokens, no gap token) + the wavy underline, "gl" and "auf" of line 9
+11! 34-46      # one struck-out outline between "Dreierlei" and "Arten" has no token
+12 47-62
+13 63-78       # the full stop (79) is not in this line image; it is the upper dot at the right end of line 14
+14! 80-94      # the upper of the two dots at the right end is the full stop (79) of line 13
+15 U           # shorthand, c. 5 outlines ("von ~ Mengen ..."): NOT in the transcription and no gap token between 94 and 95
+16 U           # continuation of line 15: shorthand with „Mengen-Dinge“ and "A-Dinge": not in the transcription, no gap token
+17 95-96       # "I."
+18 X           # underline of "I."
+19! 97-105     # „Grund-Axiome“ über die A-Dinge. -- then, after a space, underlined outline (same as "Identität" on p. 101) + ", ε-" + outline + "." , not transcribed (gap 106)
+20 X           # underline of „Grund-Axiome“
+21 F           # gap 106: a = a , a = b & a = c → b = c.
+22 F           # gap 106: A(a)&A(b) → { a = b ~ (x)(a ε x ~ b ε x), boxed note a ε b → A(a)&A(b) at the right
+23 F           # gap 106: a = b ~ (x)(x ε a ~ x ε b)
+24 U           # gap 106: underlined shorthand heading ("...-Axiome"), "1) (Ex)(y)(y ε x bar) : „0“.", then struck-out "2) Pt(a), 3) ..(a)"
+25 F           # gap 106: fragment "A(x)&" of a formula inserted below line 24
+26 U           # gap 106: struck-out "4) (Ex) ...", then "2)" + 2-3 shorthand outlines + „a + (b)“.
