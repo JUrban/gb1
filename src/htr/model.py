@@ -12,11 +12,16 @@ Design notes
 """
 import math
 
+import os
+
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
 torch.backends.cudnn.enabled = False
+# CPU budget of this project: at most 20 cores in total.  Without a limit PyTorch uses every
+# core of the machine for CPU inference (112 here).
+torch.set_num_threads(min(torch.get_num_threads(), int(os.environ.get("HTR_THREADS", "8"))))
 
 
 class Block(nn.Module):

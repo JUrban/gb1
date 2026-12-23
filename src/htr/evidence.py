@@ -48,10 +48,10 @@ def candidate_vocab(extra_ruess=True, min_len=1):
 
 
 class WordScorer:
-    def __init__(self, vocab: dict, dev="cuda"):
+    def __init__(self, vocab: dict, dev=None):
         self.words = sorted(vocab)
         self.src = vocab
-        self.dev = dev
+        self.dev = dev or ("cuda" if torch.cuda.is_available() else "cpu")
         self.enc = [encode(w) for w in self.words]
         self.maxlen = max(len(e) for e in self.enc)
         self.index = {w: i for i, w in enumerate(self.words)}

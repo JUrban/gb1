@@ -27,6 +27,7 @@ from htr.charset import normalize  # noqa: E402
 from htr.decode import confusion  # noqa: E402
 from htr.evaluate import _decode_page, _init, greedy_text  # noqa: E402
 from htr.evidence import WordScorer, candidate_vocab  # noqa: E402
+from htr.forced import word_spans  # noqa: E402
 
 
 def page_lines(page):
@@ -70,20 +71,36 @@ def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=10, workers=10, w
             page_lps = [lp.cpu().numpy() for lp in lps]
             known = [l["text"] if l["spec"] == "T" else None for l in lines]     # context for the lines that follow
             results = (page, lines, pool.apply_async(_decode_page, ((page_lps, nbest, known),)) if pool else None)
-            _finish(results, mpath, out_dir)
+            _finish(results, mpath, out_dir, page_lps)
         del model
         torch.cuda.empty_cache()
     if pool:
         pool.close(); pool.join()
 
 
-def _finish(results, mpath, out_dir):
+def spans_px(lp, text, width):
+    """Where the tokens of `text` lie on the line image: [(token, x0, x1, log-prob per character)]
+    from a forced alignment of the text to the recogniser's frames."""
+    if not text.strip():
+        return []
+    sp, _ = word_spans(lp, text)
+    if sp is None:
+        return []
+    pxf = width / max(1, lp.shape[0])
+    return [(s_["tok"], int(s_["f0"] * pxf), int(s_["f1"] * pxf), round(s_["logp"] / max(1, len(s_["tok"])), 3)) for s_ in sp]
+
+
+def _finish(results, mpath, out_dir, page_lps=None):
     page, lines, fut = results
     if fut is not None:
-        for l, nb in zip(lines, fut.get()):
+        for k, (l, nb) in enumerate(zip(lines, fut.get())):
             l["nbest"] = nb[:5]
             l["lm_text"] = nb[0]["text"] if nb else ""
             l["confusion"] = confusion(nb)
+            if page_lps is not None:
+                l["spans"] = spans_px(page_lps[k], l["lm_text"], l["w"])        # of the machine reading
+                if l.get("text"):
+                    l["spans_ref"] = spans_px(page_lps[k], l["text"], l["w"])   # of the transcription
     for l in lines:
         l.pop("img", None)
     json.dump(dict(page=page, model=mpath, lines=lines), open(f"{out_dir}/p{page:03d}.json", "w"), ensure_ascii=False, indent=1)
