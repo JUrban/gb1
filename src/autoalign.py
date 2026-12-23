@@ -29,7 +29,14 @@ from htr.model import CRNN  # noqa: E402
 MAX_SPAN = 34          # max tokens on one line
 
 
-def load_model(path, dev="cuda"):
+def default_device():
+    """GPU if there is one (hide it with HIP_VISIBLE_DEVICES= CUDA_VISIBLE_DEVICES= to run on the CPU,
+    e.g. while training jobs fill the GPU memory)."""
+    return "cuda" if torch.cuda.is_available() else "cpu"
+
+
+def load_model(path, dev=None):
+    dev = dev or default_device()
     ck = torch.load(path, map_location="cpu")
     a = ck["args"]
     set_units(ck.get("units"))           # the target scheme belongs to the model
@@ -39,7 +46,7 @@ def load_model(path, dev="cuda"):
 
 
 @torch.no_grad()
-def line_logprobs(model, img_paths, dev="cuda", bs=1):
+def line_logprobs(model, img_paths, dev=None, bs=1):
     """CTC log-probabilities (T, V) for each line image.
 
     One line per forward pass by default: the encoder's GroupNorm layers compute
@@ -47,6 +54,7 @@ def line_logprobs(model, img_paths, dev="cuda", bs=1):
     slightly on what it is batched with (measured on dev: 23 of 61 greedy
     readings changed between bs=1 and bs=16).  bs=1 makes every reading a
     function of the line image alone."""
+    dev = dev or next(model.parameters()).device
     out = [None] * len(img_paths)
     order = sorted(range(len(img_paths)), key=lambda k: cv2.imread(img_paths[k], 0).shape[1])
     for s in range(0, len(order), bs):

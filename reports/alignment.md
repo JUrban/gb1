@@ -60,15 +60,23 @@ or belong to passages that are transcribed in the block of a neighbouring page
   (about 40 are listed in their reports and in the comments of the files).
 * **Not word level.** The alignment says which words are on a line, not where on the line each
   word is. Word positions come later from forced alignment with the recogniser.
-* **Reproducibility (independent second pass).** Nine of the ten dev/test pages (all but
-  p. 85, which is the worked example of the brief) were aligned a second time, blind, by three
-  other readers (`annotations/align2/`; they were told not to open the first-pass files or sheets).
-  `scripts/align_agreement.py`: 1,536 of 1,539 tokens are on the same line in both passes
-  (99.8 %; words 1,201 of 1,203), and 191 of 192 lines have the same kind. The three
-  differences are one small word at a line break (p. 45 "der", p. 91 "da") and a full stop
-  (p. 64). These nine pages are fully transcribed, the easy case; a second pass over a random
-  sample of four partly transcribed pages (26, 33, 100, 104; seed 20261223) is reported below
-  when it is done.
+* **Reproducibility (independent second pass).** Thirteen pages were aligned a second time,
+  blind, by other readers (`annotations/align2/`; they were told not to open the first-pass
+  files, sheets or notes): nine of the ten dev/test pages (all but p. 85, the worked example of
+  the brief), and a random sample of four partly transcribed training pages (26, 33, 100, 104;
+  seed 20261223). `scripts/align_agreement.py`:
+
+  | | pages | tokens on the same line | line kinds equal |
+  |---|---|---|---|
+  | dev/test pages (fully transcribed) | 9 | 1,536 / 1,539 (99.8 %) | 191 / 192 |
+  | partly transcribed pages | 4 | 237 / 237 | 112 / 113 |
+
+  The three token differences are a small word at a line break (p. 45 "der", p. 91 "da") and a
+  full stop (p. 64). On the four gap pages the two passes classify every line the same way
+  (38 with tokens, 19 `U`, 35 `F`, 20 `X`) except one line that is `F` in one pass and `U` in the
+  other (p. 33 l20: a formula followed by a struck-out passage of shorthand). Agreement between
+  two readers who use the same brief and the same visual anchors is not the same as correctness,
+  but it shows that the assignment is determined by the page and not by the reader.
 * **Limits set by the segmentation.** About one line in five is marked approximate. The common
   causes: a struck-out outline that the transcription does not mention; an interlinear
   insertion segmented as a line of its own; an outline cut between two neighbouring line
