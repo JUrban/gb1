@@ -87,3 +87,14 @@ def test_unreviewed_words_of_untranscribed_lines_get_the_measured_correction():
     assert 0.5 < machine.u_shift(rc, 0.9) < 0.9                                              # slope < 1 pulls towards 0.5
     assert abs(machine.u_shift(rc, 0.5) - 0.5) < 1e-9
     assert machine.u_shift(rc, 0.2) > 0.2
+
+
+def test_transkribus_scorer_returns_our_own_figures_for_our_own_reading():
+    import importlib.util, os
+    root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    if not os.path.exists(f"{root}/data/readings_blind_rs/p025.json"):
+        return                                         # derived data not built
+    spec = importlib.util.spec_from_file_location("tk", f"{root}/scripts/transkribus_compare.py")
+    tk = importlib.util.module_from_spec(spec); spec.loader.exec_module(tk)
+    tk.selftest()
+    assert tk.norm("Die Formel ¤ ist, »wahr«.") == ["die", "formel", "ist", "wahr"]

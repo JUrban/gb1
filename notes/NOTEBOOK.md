@@ -651,3 +651,22 @@ ten held-out pages (≈ 1 M Sonnet tokens).  Not started.
   and improving" its services (§6.2.2); the uploader warrants having the rights (§6.2.3, 6.3.1);
   the privacy policy says images of the account-free service are deleted after recognition (§2.2).
   The user decided to go ahead.
+
+### Transkribus: the account-free route is closed (23 Dec, ~14:20–14:50)
+* The try-it endpoint (`…/processing/v1/demo`) answers `403 {"message":"Origin not allowed"}` to
+  a request that does not come from transkribus.org; the production host answers
+  `403 Request forbidden by administrative rules`.  My one upload attempt (page 25, 593 kB) ended
+  in a TLS error before any response.  Decision: do not forge the origin and do not automate a
+  browser against the box — the provider restricted it on purpose and its terms tie use to an
+  account (§ 2.6).  The demo client was removed from the repository again.
+* No open release of the model or its ground truth (searched Zenodo/HF/GitHub again).
+* Current API docs: token via OpenID Connect; both APIs "Scholar plan or above"; uploads "not
+  available through the API yet" — but the server's own interface description
+  (`/TrpServer/rest/application.wadl`, public) lists `POST /uploads`, `PUT /uploads/{id}`,
+  `POST /LA/analyze`, `POST /pylaia/{collId}/{modelId}/recognition` (with `languageModel`, `nBest`,
+  `useExistingLinePolygons`).  `scripts/transkribus_compare.py run` is written against those and
+  is untested until there is an account.
+* Scorer self-test found a real bug before any data: lines were assigned by absolute vertical
+  overlap, and our line boxes overlap their neighbours (WER 0.317 instead of 0.305 for our own
+  reading).  Now overlap over union plus shared width; self-test exact.
+* Needs the user: an account (free plan is enough for the web app; API perhaps).

@@ -217,10 +217,30 @@ The readers are instances of a large general model working on images; one batch 
 sheets costs about 250,000–350,000 tokens.  The sample above cost about 3.3 million.  A second
 wave over the remaining two thirds of the lines was started and stopped after five minutes
 when its cost was questioned; it would have given every word a verdict but was not needed
-for the question the sample answers.  Cheaper routes for a fuller review, none of them
-tried: the same task on a smaller model, validated first on one held-out batch where the
-truth is known; or a small network trained on the word bank to say whether a crop shows a
-given word, calibrated on the 2,164 verdicts collected here.
+for the question the sample answers.  Cheaper routes for a fuller review: the same task on a smaller model (tried on one page,
+below); or a small network trained on the word bank to say whether a crop shows a given
+word, calibrated on the 2,164 verdicts collected here (not tried).
+
+### Smaller models as readers: a one-page trial
+
+One held-out page (p. 91: 106 rows, of which 68 words on exactly placed transcribed lines,
+11 of them wrong), the same brief and sheets, one reader per model
+(`annotations/review/trial/`); the large model's verdicts on that page are from round 2.
+
+| reader | tokens used | same (right / n) | similar | rejected | unclear | NLL: machine only → with verdicts |
+|---|---|---|---|---|---|---|
+| large model | ≈ 250–300 k | 31 / 35 | 23 / 27 | 1 / 4 | 2 / 2 | 0.387 → 0.374 |
+| Sonnet | 101 k | 37 / 42 | 14 / 17 | 3 / 6 | 3 / 3 | 0.387 → 0.411 |
+| Haiku | 107 k | 4 / 4 | 47 / 54 | 1 / 2 | 5 / 8 | 0.387 → 0.412 |
+
+Sonnet gives the same kind of verdicts as the large model (same group for 49 of the 68
+words) and rejects the same three gross errors, but also three right words.  Haiku answers
+"similar" 88 times in 106 and separates nothing; it is not usable for this task.  Sixty-eight
+words cannot rank Sonnet against the large model: the difference in NLL is three words, and
+the weights that turn verdicts into probabilities were fitted on the large model's verdicts,
+this page included.  What the trial does show is that Sonnet is a candidate at about a third
+of the tokens and a lower price per token.  Before its verdicts could enter a confidence it
+needs its own fit on the ten held-out pages (about 1 million Sonnet tokens).  Not started.
 
 ## Limits
 
