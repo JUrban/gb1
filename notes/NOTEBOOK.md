@@ -676,3 +676,30 @@ ten held-out pages (≈ 1 M Sonnet tokens).  Not started.
   and do not say (theirs 13.4 % CER in-domain on 430 k words of training; ours 19.0 % raw /
   15.6 % decoded in-domain on 7 k words) — context, not a comparison.
 * (15:20) Asked the user how to proceed with Transkribus (credentials / own export / skip): answer "ok, lets wait with that".  On hold.
+
+### "Couldn't we do better?" — where the errors come from, and what more data exists (23 Dec, evening)
+User's question.  Breakdown on the ten held-out pages (1,097 scored words; production model):
+
+| word in training text | n | raw network right | after lexicon + language model |
+|---|---|---|---|
+| never | 116 | 0.12 | 0.28 |
+| 1–2 times | 122 | 0.16 | 0.56 |
+| 3–9 times | 211 | 0.42 | 0.64 |
+| 10 times or more | 648 | 0.70 | 0.85 |
+
+* The network recognises word shapes it has met; it does not yet read signs.  Of 292 wrong words,
+  the lexicon contains 277, but for 221 of those the right word is not among the 20 best readings:
+  the limit is the optical model, not the dictionary or the language model.
+* Training text: 6,542 words, 1,386 forms.
+* Count-only forecast (recall per bucket held fixed, counts raised by the 1927 lecture's text, 4,263
+  words): recall 0.716 → 0.737; with twice that 0.749.  Lower bound: assumes no gain in sign reading.
+* Outside data.  Faulhaber edition: 10,729 diary entries, facsimiles and transcriptions both
+  CC BY-SA 4.0 (imprint), no download or API; `robots.txt` disallows `/dokument*.html` for every
+  agent and asks 60 s between requests → not crawled; a bulk export has to be asked for.  No other
+  public Gabelsberger ground truth found (MultiHTR's is inside Transkribus).
+* Same hand: `readme.txt` names photo folders `PBLect34LogKalk` and `PB-Vorl1927?`; neither is in the
+  workspace, nor is `PB-Zurich34-35.tex`.
+* Started: two more seeds of the production recipe (`models/b5_seed2`, `b5_seed3`) for an averaged
+  model; `src/htr/ensemble.py`.  Mechanism check with two near-identical models (production + its
+  failed continuation), dev pages, CPU: decoded WER 0.302 → 0.286, CER 0.153 → 0.152 (61 lines; a
+  handful of words, not evidence yet).
