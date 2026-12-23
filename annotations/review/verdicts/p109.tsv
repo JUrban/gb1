@@ -1,0 +1,19 @@
+page	line	pos	reading	verdict	better	note
+109	2	1	3	same		longhand numeral with bracket, as the known crops
+109	2	3	4	same		longhand numeral with bracket; crop starts with a comma; known crops show the 4 without bracket
+109	2	4	zu	formula		longhand expression (script V with subscript g and (a), parallel to Pt(a) after 3)); no zu outline
+109	2	5	menge	same		opening bracket before the outline; stretch starts in the blank space left of it
+109	2	6	der	same		no hook above (dar outline has one)
+109	29	1	1	same		longhand numeral with bracket
+109	29	2	zu	same		
+109	29	3	jede	similar		the jeden outlines of the row can hardly be told apart from jede; top of the preceding stem at the left edge
+109	29	5	-	similar		short hyphen after the longhand A (right half of the A is inside the crop); known outlines are shorter, dot-like marks at the same height
+109	29	6	dinge	same		
+109	29	7	gibt	same		
+109	29	8	es	similar		small hooked blob; lower and smaller than the known es outlines, thin lead-in stroke hardly visible
+109	29	9	eine	similar		short straight dash; sits higher above the guide line than the known eine outlines (height of the den outlines), no wave visible
+109	29	10	dinge	different		first element is an angular zigzag (top tick, single diagonal, thin sweep up), not the closed loop of the known dinge outlines and of pos 6 and 13 of this line; it looks like the outlines shown for menge on other sheets (no such candidate in this row)
+109	29	11	sein	different		insertion zone: long rising line with a caret hook at its left end (under the superscript (Γα), crossed by its bracket), a comma, and below it a small outline (thin loop + thick wavy base) that is not accounted for; nothing like the falling wave of sein
+109	29	12	diese	similar		right arm of the cross-stroke is a heavy wedge: thicker than in the diese outlines, but no ring or curl as in the dieses outlines; struck-out blob at the left of the crop
+109	29	13	dinge	same		end of the preceding outline at the left edge
+109	29	14	als	same		

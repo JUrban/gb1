@@ -1,0 +1,7 @@
+page	line	pos	reading	verdict	better	note
+93	6	2	usw	similar		framed crop shows only the formula -> A(a,b); the outline at the right end of the stretch (8-like loop with curl over to the right, then period) matches usw.
+93	12	3	falsch	same		crop also holds the end of the formula at left; descender cut at the bottom
+93	15	1	bei	different		ink is a tall steep stroke with a hook at the top and a wavy foot (1/L-like); the bei outlines are a low flat check mark; the other candidates have no known outline
+93	18	2	und	same		small s-mark at the right of the crop; crop/stretch also holds the formula A(x,x)
+93	18	3	erst	same		
+93	18	4	nach	same		outline at the left of the crop; rest of crop/stretch is the formula (Ex)(Ey

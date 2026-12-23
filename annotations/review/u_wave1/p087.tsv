@@ -1,0 +1,9 @@
+page	line	pos	reading	verdict	better	note
+87	3	2	falsch	similar		framed crop shows only formula (dash, dots, A) at the start of the stretch; the outline further right in the stretch (hook + double descender, period after it) clearly matches falsch (p088_l12_w02); stretch also covers formulas before (A v,r) and after (r<k.) it
+87	6	1	falsch	similar		framed crop shows only the formula A v+1,v; the outline at the right end of the stretch clearly matches falsch (p088_l12_w02); falsche outline is a struck crop, not comparable
+87	12	1	ebenso	same		
+87	12	2	ist	same		
+87	15	1	endlich	similar		right outline in crop (curl + e-loop + tail) clearly matches endlich; left of it in the same stretch an extra sign (z/3-like with cross strokes and a dot below) that the reading does not account for
+87	15	2	ergibt	same		
+87	15	3	sich	similar		thick inner curl + long arc down to lower left as in the sich outlines, but the top of the oval is faint/open in the cleaned image; colon follows; stretch also covers the formula A k,1 ...
+87	15	4	falsch	similar		framed crop shows only formula (dash, comma, A kk); the outline at the right end of the stretch (comma after it) matches falsch in the colour crop; its descender is cut off in the cleaned line

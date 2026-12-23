@@ -1,0 +1,8 @@
+page	line	pos	reading	verdict	better	note
+42	12	3	so	same		narrower than the known outlines, flag short
+42	12	5	werden	same		c mark above the mid line at the left; rest of the crop is a colon and formula
+42	15	1	man	same		faint in the cleaned image
+42	15	2	braucht	different		tall multi-stroke outline (4-like part plus tall loop with foot); the two known outlines are small s-like marks above the mid line; the other candidates have no outlines
+42	15	3	das	similar		c-shaped with flat base; smaller and higher than the known outlines, inner loop not visible
+42	15	4	die	similar		small hooked mark, top not a clearly open loop; start of the next arc at the right edge
+42	15	5	formel	same		

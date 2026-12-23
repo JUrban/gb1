@@ -1,0 +1,141 @@
+page	line	pos	reading	verdict	better	note
+110	1	1	für	different		plain straight slanted stroke with a small knob at the foot; every für example has a loop on the lower half; looks like a separator stroke
+110	1	2	wo	formula		longhand capital Gamma (Gamma, hyphen, then the next outline); not the c-shaped wo outline
+110	1	3	dinge	same		crop also shows the Gamma and hyphen that precede the outline
+110	1	4	werden	same		
+110	1	5	im	same		
+110	1	6	folgenden	same		
+110	1	7	menge	same		outline stands between quote marks; the stretch also holds a blotted sign before it that the reading does not account for
+110	1	8	für	different		plain straight slanted stroke, no loop at the foot (as pos 1)
+110	1	10	-	similar		clear hyphen after longhand B (B cut into the crop); the known examples are smaller dots/dashes
+110	1	11	dinge	same		
+110	1	12	paar	same		outline between quote marks; hooked curve with thick point at top right as the single example
+110	3	1	2	similar		numeral blotted (head filled in); the foot stroke looks like 2 rather than 3
+110	3	2	zu	same		
+110	3	3	zwei	same		
+110	3	4	mengen	same		has the small extra wave at the end; underlined
+110	3	5	gibt	same		
+110	3	6	es	similar		small hook; height fits es (the whole line sits high because of the underlines) but its size is nearer the des examples
+110	3	7	eine	same		sits slightly higher than the examples, like everything on this line
+110	3	9	menge	same		underlined; follows directly on another outline under the same underline
+110	3	10	und	same		
+110	3	11	denen	similar		wave with two dips above the guide line like the single example; only one known outline
+110	3	12	durch	similar		start (e-loop + tall loop) matches; the stretch covers only the first part of a longer underlined outline, crop cut at the right
+110	4	1	zu	same		
+110	4	2	einer	same		
+110	4	3	teilmenge	same		
+110	4	4	einer	same		
+110	4	5	menge	same		no extra wave at the end, so not the mengen form
+110	4	6	gehört	same		
+110	4	7	eine	same		
+110	4	9	menge	same		crop also shows the tall stroke of the part written before it, the underline and the full stop
+110	5	2	es	same		
+110	5	3	gibt	same		
+110	5	4	die	same		
+110	5	5	menge	same		
+110	5	7	paare	same		
+110	5	10	wo	same		
+110	5	12	die	same		first mark of the stretch is the die outline; the rest of the stretch is a struck-out longhand formula (A ... B)
+110	6	2	die	similar		stretch holds two marks: a small hook (not accounted for by the reading) and a slanted looped stroke with a cross-tick on the stem; the second is like die example p063_l21_w05 but also like the mark read der at l13 pos 3
+110	6	4	-	similar		hyphen after longhand B (as l01 pos 10); B cut into the crop
+110	6	5	dinge	same		
+110	6	6	durch	similar		e-loop + tall loop match durch; a long stroke sweeping down to the lower left follows that the reading does not account for (partly lost in the cleaned image)
+110	7	1	4	same		numeral 4 with bracket; the examples show the 4 only
+110	7	2	es	same		
+110	7	3	gibt	same		
+110	7	4	die	same		
+110	7	5	menge	same		
+110	7	7	paare	same		
+110	7	10	wo	same		
+110	8	1	3	different		the numeral is a 5 (flag on top, open belly), not a 3
+110	8	2	zu	same		
+110	8	3	jeder	similar		te-shape ending in a short thick stub at lower right; the single jeder example ends in a wider bowl with a blob, the jede examples end without any stub; same ink form at l12 pos 2 and l14 pos 3
+110	8	4	dinge	different		no closed loop at the start: open hook, valley, hump, tail, i.e. the form of the menge outlines on this page (e.g. l07 pos 5), not the looped dinge of l01 and l06
+110	8	5	von	same		
+110	8	6	paaren	same		
+110	8	7	gibt	same		
+110	8	8	es	same		
+110	8	9	den	similar		single-hump wave above the guide line; somewhat larger than the den examples; lacks the thick end hook of the einer marks on l04
+110	9	1	und	same		
+110	9	2	die	same		crop also shows the low quote mark that follows
+110	9	4	menge	same		a quote mark precedes and a full stop follows
+110	9	5	menge	same		bracket before the outline; the mark after it is a star/asterisk rather than a plain quote mark
+110	9	6	der	same		
+110	9	7	ersten	same		
+110	9	8	elemente	same		has the cross-tick at the top as p032_l03_w02; crop also shows the start of the struck-out passage that follows
+110	10	2	der	similar		small hooked stroke with thickened top, loop not clearly open (nearest the blurred example p039_l07_w01); the cleaned image has lost a large outline right after it that the colour crop shows
+110	10	4	6	same		
+110	10	5	sind	same		
+110	10	7	man	unclear		stretch holds a short vertical tick plus an n-shaped mark; the mark has the strokes of the man examples but equally those of a longhand n written like the longhand m just before it
+110	10	8	menge	different	mengen	small extra wave after the hump, before the comma, as in the mengen examples and in the ink at l03 pos 4
+110	10	9	so	same		
+110	10	10	gibt	same		
+110	10	11	es	same		sits just under the guide line like es, not above it like des
+110	10	12	die	similar		slanted looped stroke with a cross-tick on the stem (as l06 pos 2 and l19 pos 13); only example p063_l21_w05 shows such a tick
+110	10	13	menge	same		
+110	11	1	der	struck		heavily scribbled-over blot from which a long insertion line runs; no der outline
+110	11	4	ob	different	wo	large c-shape open to the right with a tail, as the wo example and the wo inks at l05 and l07 pos 10; the ob examples are small u/check shapes; a comma precedes
+110	11	5	der	similar		round e-shaped loop whose end turns to the right; nearest example p085_l16_w01; crop cut at the right
+110	11	9	und	different		the stretch lies under an e-loop and a tall figure-8 outline with a cross-stroke, far larger than the small und mark; stretch probably misplaced (the cleaned image of this inserted line mixes in ink of the neighbouring lines)
+110	12	1	zu	same		stretch also covers the blotted item number and bracket before the outline
+110	12	2	jeder	similar		as l08 pos 3: te-shape ending in a short thick stub; cannot tell jeder from jede with certainty
+110	12	3	menge	same		
+110	12	4	von	same		
+110	12	5	paaren	same		rounded hump after the peak as paaren, not the sharp zigzag of paare
+110	12	7	der	similar		the cleaned image has lost the ink of nearly the whole stretch (the colour crop shows four more outlines there, like gibt, es, die, menge of other rows); the mark at the right edge, cut in the crop, is an upright loop with short stem like der
+110	12	8	paare	same		crop also shows the der mark before and the formula after
+110	13	1	sie	different		loop with top bar as in sie but continuing into a thick descending stem that no sie/s/si example has; same form as l16 pos 1, where it matches the sowie example p041_l13_w00
+110	13	2	die	same		
+110	13	3	der	same		upright, with entry tick at the base of the loop as p029_l08_w00
+110	13	4	paare	same		
+110	14	2	zu	same		
+110	14	3	jede	similar	jeder	same ink form as l08 pos 3 and l12 pos 2 (te-shape ending in a short thick stub at lower right); the jede examples end in an open curve without it
+110	14	4	dinge	different		open hook at the start, no closed loop: the form of the menge outlines (as l08 pos 4 and l12 pos 3)
+110	14	5	von	same		
+110	14	6	paaren	same		
+110	14	8	und	same		crop also shows the end of the formula before the mark
+110	14	9	eg	same		
+110	14	10	einer	same		
+110	14	11	menge	same		no extra end wave, so not mengen
+110	14	13	von	similar		crop is dominated by the neighbouring struck-out sign with a longhand m written above it; the angle-shaped von outline is at the right edge and cut by the crop (complete in the line picture)
+110	15	1	gibt	same		
+110	15	2	es	same		
+110	15	3	die	same		
+110	15	4	menge	same		
+110	15	5	durch	similar		e-loop and tall stroke as durch, but the outline ends in a small arch to the right at the foot that the durch examples lack; not like the darin example
+110	15	6	¤	formula		longhand ((x,y),z) and a comma
+110	15	7	wo	same		
+110	16	1	sie	different	sowie	loop, top bar and descending stem ending in a blob: matches sowie example p041_l13_w00 (the other sowie example has a different shape); crop also shows part of the next, over-inked sign
+110	16	2	den	different		no small den wave: after a heavily over-inked sign the ink is a slanted looped stroke (as die) followed by an open hook-and-hump outline (as the menge outlines), all underlined; the dinge/ding examples are nearer in size but start with a closed loop
+110	16	4	über	different		only an opening quote mark (two small ticks) and, after a blank gap, a comma; no über outline
+110	16	5	wo	same		
+110	16	7	elemente	similar		cannot tell from element: tall final stroke without the cross-tick of p032_l03_w02 (and of the elemente inks at l09 pos 8 and l18 pos 10); crop also shows the end of the formula
+110	16	8	von	same		
+110	16	10	ist	similar		small raised squiggle like the examples but sitting higher above the guide line; follows an over-inked sign, full stop after it
+110	18	1	es	same		stretch also covers a heavily scribbled-out item number before the hook
+110	18	2	gibt	same		
+110	18	3	eine	same		
+110	18	4	menge	same		
+110	18	5	von	same		
+110	18	6	paaren	same		
+110	18	7	wo	same		
+110	18	8	als	same		
+110	18	9	erste	same		has the cross-tick at the top as p105_l23_w00, which the erst examples lack
+110	18	10	elemente	same		with cross-tick at the top as p032_l03_w02
+110	18	11	alle	same		
+110	18	12	von	same		pale smudge below the outline
+110	18	13	0	same		longhand numeral, as the reading says
+110	18	14	verschiedenen	similar		cannot tell from verschiedene: after the tall stroke the ending is one hump with a short tail
+110	18	15	ding	similar		stretch starts with a longhand capital A joined to the outline, and a small low mark follows; the looped outline fits the ding and dinge examples alike
+110	19	1	auftreten	same		stretch also includes the item number 9) before the outline
+110	19	2	und	same		very narrow stretch; small s-mark as und; the crop also catches the start of the large looped outline that follows
+110	19	5	andere	similar		wave ending in a notch and thick downstroke; no loop visible at the junction as in the examples; crop also shows bits of neighbouring ink
+110	19	6	normal	same		
+110	19	7	und	same		
+110	19	8	wo	same		
+110	19	9	für	different		plain straight slanted stroke with a knob at the foot, no loop (as l01 pos 1 and 8)
+110	19	10	jedes	similar		te-shape as the examples; the ending is a flat thick curl rather than a clear round loop, and the crop is cut at the right
+110	19	11	paar	same		
+110	19	13	die	similar		crop mostly shows the end of the formula; the mark is cut at the right edge: a slanted looped stroke with a cross-tick on the stem (as l10 pos 12)
+110	19	14	beziehung	same		
+110	19	16	es	different	steht	tall slanted stroke with a loop at the top and an oval at the foot, as the steht examples; nothing like the small es hook

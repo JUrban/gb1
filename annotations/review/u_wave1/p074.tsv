@@ -1,0 +1,12 @@
+page	line	pos	reading	verdict	better	note
+74	10	1	ebenso	same		ink blurred but all parts agree
+74	31	4	für	different		ink is a Z-like outline (top bar, diagonal, base bar), with an opening bracket before it in the colour crop; für outlines are a steep stroke with a small hook at the foot
+74	31	5	die	different		stretch covers only the right edge of the Z-like outline of pos 4; there is no loop-on-stem outline here or next to it; the Z as a whole is nearer to the bar-stroke-bar shape of the i outlines than to die, but it is one joined Z, not clearly an i
+74	31	6	inhaltlichen	similar		the outlines of inhaltlichen and inhaltliche cannot be told apart (the inhaltlichen crop is cut at its end); ink ends in a small cross like both; exclamation mark at the end of the stretch
+74	34	1	die	same		crop cut on the right, outline complete in the line image
+74	34	2	formeln	same		
+74	34	4	nicht	same		slash and comma; left edge shows the end of the previous outline
+74	34	5	wenn	similar		hook + wave like wenn, but smaller, flatter and lower than the known outlines
+74	34	7	mit	same		stretch starts with the end of a formula; long upstroke cut by the crop
+74	34	9	mit	similar		stretch is mostly the formula (Ex); the outline cut off at its right edge is a V-like shape like the mit outlines (compare pos 7), with a thick dot on top
+74	34	11	sätze	similar		crop cut on both sides and blurred; oval with long slanted stroke into a bottom loop is consistent with sätze; a small knot-like mark before it is not accounted for here

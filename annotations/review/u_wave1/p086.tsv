@@ -1,0 +1,28 @@
+page	line	pos	reading	verdict	better	note
+86	6	1	kann	different		ink is a small N-like zigzag (rise, short drop, second rise); known kann is a single arch ending in a thick downstroke; smaller than known; other candidates have no outline
+86	6	2	identisch	same		zigzag plus tall loop with cross tick as in identisch; no descending tail as in identische/identischen; a separate c-like mark and dot follow at pos 3
+86	14	1	anderen	same		
+86	14	2	falls	same		only one known outline, but the complex shape matches closely
+86	14	3	tat	similar		two tall parallel strokes as in tat, but the right stroke continues into a small hump at bottom right that no known outline has; possibly more ink than the reading accounts for
+86	14	4	wir	similar		c-shape with foot as in wir, but narrower, more upright and sitting lower than the known outlines
+86	14	5	eine	same		short flat dash above the guide line; height and length as known
+86	14	6	wert	same		
+86	14	8	wo	similar		c with long tail to the right like the single known outline, but larger and rounder; tail ends at a dot at the crop edge
+86	14	9	das	same		
+86	14	10	hinterglied	same		matches p043_l04_w11 closely
+86	14	11	falsch	same		matches p088_l12_w02; the other two known crops are wide and contain several words/formula
+86	14	12	das	similar		e-loop as in das, but stretch is narrow (crop cut at right) and the mark sits higher than known; s and es outlines do not fit
+86	14	13	vorderglied	same		crop includes the end of the preceding e-mark at left
+86	14	14	wahr	same		
+86	14	15	ist	similar		small thick raised mark as in ist, but more slanted and higher above the guide line; period follows
+86	20	1	ohne	similar		stretch contains a struck-out scribble at left, then a shallow bowl curve matching ohne (larger and higher than known)
+86	20	3	der	same		loop with thick descending stem; des outlines do not fit
+86	20	6	1	same		longhand digit 1, matches p084_l12_w05; the p053/p076 crops include additional strokes
+86	23	2	wahr	same		wahr mark and semicolon match; stretch also covers longhand u_2 at left and the start of the next u_2 at right
+86	23	3	2	formula		stretch is longhand "≠ 1, 2 ."; the last symbol is a 2 matching known 2 (p082_l19_w04), but "≠ 1," is not accounted for by the reading
+86	23	6	der	similar		loop with thick stem as in der, plus a thin lead-in stroke from the left; smaller and sitting higher than known
+86	23	8	3	similar		longhand "= 3"; the digit 3 matches the 3 of the known crops (which are "3)" with bracket); "=" not accounted for
+86	24	2	wahr	same		wahr mark and period match; crop also shows subscript digits 2 3 of the preceding formula at left
+86	24	4	wahr	same		wahr mark and period match; stretch also covers longhand u_3 at left
+86	24	5	eine	formula		ink is longhand "u_3 ≠ 3,"; no dash-like eine/ein outline present
+86	24	6	aus	different	usw	stretch holds longhand ", 2, 1" and then a shorthand mark (figure-8 loop with arch to the right) that matches the usw outlines (no final dot), not the small s-like aus

@@ -1,0 +1,20 @@
+page	line	pos	reading	verdict	better	note
+116	1	1	anwendung	same		crop also contains the curved rule under the page number
+116	7	1	fall	different		straight diagonal with only a small blob at the top and a faint dot after it; the known fall outlines have a forked double lobe at the top; not the V shape of v either; may be a longhand numeral 1 with period
+116	7	3	einsetzen	same		one known outline; end of the formula at left of crop
+116	16	1	wir	same		c-shape on the guide line
+116	16	2	können	same		wavy stroke high above the guide line
+116	16	3	diese	same		crop cut at right; diagonal with bottom loop and cross stroke
+116	16	4	formel	same		ends in a small hook/loop as formel, without the extra wave of the formeln outlines
+116	16	5	als	same		
+116	16	6	definition	same		
+116	16	8	denn	similar		very close to denn p043_l06_w00 (tall loop, hump, thick tail), but the dann outlines are hardly distinguishable from the denn set
+116	16	9	die	same		loop on top with thick stem to lower left; crop cuts the right edge of the loop
+116	16	10	formeln	same		arch with wavy tail; loop of pos 9 at left of crop
+116	19	1	nach	same		underline in crop; crop cut at right
+116	19	2	der	similar		small thick stem with a hook or filled loop on top; no open loop visible and narrower than the known outlines; underline in crop
+116	19	3	bindung	same		loop with straight descender as in bindung (the binden outline has no descender); descender runs into the underline
+116	19	4	der	same		open loop on a thick stem; underline in crop
+116	19	5	variablen	similar		rising stroke with two peaks and long wavy tail; the variable outlines cannot be told apart from the variablen ones (the ink has the longer tail of variablen); the stretch also includes the formula letter at right and the underline
+116	19	6	als	same		right-hand outline matches als; the left part of the stretch is a heavily struck-out blot
+116	19	9	können	same		wavy stroke high above the guide line; period and closing parenthesis after
