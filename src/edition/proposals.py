@@ -42,7 +42,7 @@ def collect(sub="readings"):
         for lid in sorted(lines):
             if kinds.get(lid) != "U":
                 continue
-            pr = machine.proposal(lines[lid])
+            pr = machine.proposal(lines[lid], page=page)
             if pr is None:
                 continue
             rows.append(dict(id=f"Hs973-212_p{page:03d}_l{lid:02d}", page=page, line=lid, proposal=pr["text"],

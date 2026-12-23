@@ -307,8 +307,29 @@ def main():
         from htr.data import DEV_PAGES, TEST_PAGES
         ctx = dict(machine=True, sub=sub, bank=machine.Bank(), ridx=ruess_index(), en=machine.english(),
                    held_out=set(DEV_PAGES) | set(TEST_PAGES))
+    index = []
     for pg in pages:
         open(f"{ROOT}/edition/pages/p{pg:03d}.md", "w", encoding="utf-8").write(build_page(pg, manifest, ctx=ctx))
+        d = page_data(pg, manifest)
+        kinds = line_kinds(d, image_formulas(pg))
+        cnt = {k: sum(1 for v in kinds.values() if v == k) for k in "TUFX"}
+        mr = machine.page_report(pg, kinds, None, None, sub) if ctx else None
+        cls = {}
+        for pr in (mr["props"].values() if mr else []):
+            for c, n in pr["classes"].items():
+                cls[c] = cls.get(c, 0) + n
+        b = d["block"]
+        state = ("no expert transcription" if b is None or not any(t["k"] in ("w", "m") for t in b["tokens"])
+                 else "transcribed" if not cnt["U"] and not cnt["F"] else "transcribed with gaps")
+        index.append(f"| [{pg}](pages/p{pg:03d}.md) | {state} | {cnt['T']} | {cnt['U']} | {cnt['F']} | {mr['n_prop'] if mr else ''} | "
+                     + " ".join(f"{c} {cls[c]}" for c in "HMLU" if cls.get(c)) + " |")
+    if len(pages) == len(manifest):
+        head = ["# Hs 973:212 — index of pages\n",
+                "Lines: with transcription (T), shorthand without transcription (U), formula lines outside the transcription (F). "
+                "Machine proposals exist for U lines only; their words are counted by confidence class "
+                "(H ≥ 0.90, M ≥ 0.60, L ≥ 0.30, U < 0.30; see `reports/calibration.md`).\n",
+                "| page | state | T | U | F | lines with a machine proposal | proposal words by class |", "|---|---|---|---|---|---|---|"]
+        open(f"{ROOT}/edition/index.md", "w", encoding="utf-8").write("\n".join(head + index) + "\n")
         fj = f"{ROOT}/edition/facsimile/p{pg:03d}.jpg"
         if not os.path.exists(fj):
             im = cv2.imread(f"{ROOT}/data/pages/p{pg:03d}.png")

@@ -78,19 +78,39 @@ def cased(tok: str) -> str:
     return lead + truecase().get(core, core) + trail
 
 
-def words_of(line, cal=None):
-    """Tokens of the machine reading of a line with calibrated confidence and alternatives."""
+def review_data(vdir=None, path=None):
+    """(verdicts, review calibration) of the visual review, or ({}, None) when there is none.
+    Verdicts: annotations/review/verdicts/pNNN.tsv; calibration: models/lm/review_calibration.json."""
+    if "review" not in _CACHE:
+        from htr.review_cal import load_verdicts
+        vdir = vdir or f"{ROOT}/annotations/review/verdicts"
+        path = path or f"{ROOT}/models/lm/review_calibration.json"
+        _CACHE["review"] = (load_verdicts(vdir) if os.path.isdir(vdir) else {}, json.load(open(path)) if os.path.exists(path) else None)
+    return _CACHE["review"]
+
+
+def words_of(line, cal=None, page=None):
+    """Tokens of the machine reading of a line with calibrated confidence and alternatives.
+    With `page`, a visual review verdict for the token (if any) is applied to the confidence."""
+    from htr.review_cal import apply_review, verdict_for
     cal = cal or calibration()
+    verdicts, rc = review_data() if page is not None else ({}, None)
     out = []
-    for w in line_words(line, cal.get("temperature", 1), train_counts(cal.get("applied_heldout", cal.get("heldout", DEV_PAGES + TEST_PAGES)))):
+    for k, w in enumerate(line_words(line, cal.get("temperature", 1), train_counts(cal.get("applied_heldout", cal.get("heldout", DEV_PAGES + TEST_PAGES)))), 1):
         p = 1.0 if w["tok"] == FORMULA or not w["tok"].strip(PUNCT) else apply_cal(cal, w)
+        vg = verdict_for(verdicts, page, line["line"], k, w["tok"]) if verdicts and p < 1.0 else None
+        p_machine = p
+        if vg is not None and rc is not None:
+            p = apply_review(rc, p, vg)
         core, merged = w["tok"].strip(PUNCT), {}
         for a, q in w["alts"]:                    # alternatives that differ only in punctuation or glue a formula are not alternatives
             ac = " ".join(t.strip(PUNCT) for t in a.split() if t.strip(PUNCT) and FORMULA not in t)
             if a != "∅" and ac and ac != core:
                 merged[ac] = merged.get(ac, 0.0) + q
         out.append(dict(tok=w["tok"], p=p, cls=conf_class(p), alts=sorted(merged.items(), key=lambda x: -x[1]),
-                        drop=sum(q for a, q in w["alts"] if a == "∅"), support=w["support"], in_vocab=w["in_vocab"]))
+                        drop=sum(q for a, q in w["alts"] if a == "∅"), support=w["support"], in_vocab=w["in_vocab"],
+                        review=vg, p_machine=p_machine,
+                        review_note=(verdicts.get((page, line["line"], k)) or {}).get("note", "") if vg else ""))
     return out
 
 
@@ -144,10 +164,10 @@ def load_page(page: int, sub="readings"):
     return {l["line"]: l for l in R["lines"]}, R.get("model", "")
 
 
-def proposal(line, cal=None):
+def proposal(line, cal=None, page=None):
     """dict(text, for_mt, alts, classes, mean_p, n_words) for an untranscribed line, or None when
     the reading is empty or consists of formula placeholders only."""
-    ws = words_of(line, cal)
+    ws = words_of(line, cal, page)
     real = [w for w in ws if w["tok"] != FORMULA and w["tok"].strip(PUNCT)]
     if not real:
         return None
@@ -222,7 +242,7 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
     for lid in sorted(lines):
         if kinds.get(lid) != "U":
             continue
-        pr = proposal(lines[lid], cal)
+        pr = proposal(lines[lid], cal, page)
         if pr is None:
             continue
         props[lid] = pr
@@ -235,11 +255,13 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
         G.append("**Machine proposals for untranscribed lines.** Reading of the ink by the recogniser (`reports/recogniser.md`), "
                  "ranked with a lexicon and a language model. p = calibrated probability that the word is right "
                  "(`reports/calibration.md`); class H ≥ 0.90, M ≥ 0.60, L ≥ 0.30, U < 0.30. "
+                 "*review* = verdict of a reader who compared the ink with known outlines of the word without knowing the context "
+                 "(`annotations/review/`, `reports/review.md`): same, similar, rejected, noex (no known outline to compare); it is part of p; "
                  "*optical* = share of the word among all candidate words on its stretch of ink, without language model; "
                  "*parallels* = the same word as transcribed by the expert elsewhere in the manuscript (crop ids), for comparison of the outlines; "
                  "*dictionary* = entry in Ruess's dictionary of Gabelsberger outlines.\n")
-        G.append("| line | word | class | p | alternatives | optical | parallels | dictionary |")
-        G.append("|---|---|---|---|---|---|---|---|")
+        G.append("| line | word | class | p | review | alternatives | optical | parallels | dictionary |")
+        G.append("|---|---|---|---|---|---|---|---|---|")
         for lid, pr in props.items():
             for w in pr["words"]:
                 core = w["tok"].strip(PUNCT)
@@ -248,7 +270,7 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
                 par, n_par = bank.parallels(core, page) if bank else ([], 0)
                 ref = ruess_ref(core, ridx)[0] if ridx else ""
                 alts = ", ".join(f"{cased(a)} {q:.2f}" for a, q in w["alts"][:3])
-                G.append(f"| l{lid:02d} | {cased(core)} | {w['cls']} | {w['p']:.2f} | {alts} | {w['support']:.2f} | "
+                G.append(f"| l{lid:02d} | {cased(core)} | {w['cls']} | {w['p']:.2f} | {w.get('review') or ''} | {alts} | {w['support']:.2f} | "
                          f"{', '.join('`' + x[10:] + '`' for x in par)}{f' ({n_par} in all)' if n_par > len(par) else ''} | {ref} |")
         G.append("")
     # evidence for the expert transcription
