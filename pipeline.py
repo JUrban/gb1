@@ -99,6 +99,24 @@ def stage_read(man, out, model_path, lm_dir, dec_kw, workers=6):
          lines_of=lines_of, name_of=lambda p: p, blind=True)
 
 
+def stage_rescore(man, out, model_path):
+    """Re-rank the 20 readings of every line with the local large language model (src/htr/rescore.py,
+    weights from config/rescore.json), then refresh word positions and optical support of the changed lines."""
+    cfg = f"{HERE}/config/rescore.json"
+    names = [m["name"] for m in man if os.path.exists(f"{out}/readings/{m['name']}.json")]
+    todo = [n for n in names if "rescored" not in json.load(open(f"{out}/readings/{n}.json"))]
+    if not todo or not os.path.exists(cfg):
+        return
+    from htr import rescore
+    from htr.read_pages import realign
+    c = json.load(open(cfg))
+    rescore.add_llm_scores(f"{out}/readings", todo, rescore.Scorer(), f"{out}/readings")
+    print("re-ranked best readings changed:", rescore.apply(f"{out}/readings", todo, c["gamma"], c["delta"]))
+    import gc, torch
+    gc.collect(); torch.cuda.empty_cache()
+    realign(f"{out}/readings", todo, model_path, img_of=lambda name, line: f"{out}/lines/{name}/l{line:02d}.png")
+
+
 def stage_report(man, out, translate=False, cal_path=None):
     from edition import machine
     cal = machine.calibration(cal_path)
@@ -151,6 +169,9 @@ def main():
     r.add_argument("--beam", type=int, default=None)
     r.add_argument("--calibration", default=None, help="default: models/lm/calibration.json")
     r.add_argument("--workers", type=int, default=6)
+    r.add_argument("--no-rescore", action="store_true",
+                   help="skip the re-ranking by the large language model (needs ≈18 GiB of GPU memory); "
+                        "the confidence calibration was fitted on re-ranked readings, so confidences are then approximate")
     a = ap.parse_args()
     photos = sorted(p for p in (glob.glob(os.path.join(a.photos, "*")) if os.path.isdir(a.photos) else glob.glob(a.photos))
                     if p.lower().endswith(IMG_EXT))
@@ -158,6 +179,8 @@ def main():
     man = stage_pages(photos, a.out, a.single, a.rotate180); print("pages", len(man))
     stage_lines(man, a.out); print("lines done")
     stage_read(man, a.out, a.model, None if a.no_lm else a.lm, dict(alpha=a.alpha, beta=a.beta, beam=a.beam), a.workers); print("readings done")
+    if not a.no_rescore and not a.no_lm:
+        stage_rescore(man, a.out, a.model); print("re-ranking done")
     stage_report(man, a.out, a.translate, a.calibration); print("reports in", a.out)
 
 

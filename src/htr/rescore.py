@@ -69,11 +69,16 @@ class Scorer:
         return out
 
 
+def stem(page):
+    """File stem of a reading file: pNNN for a page number of this project, else the name itself (pipeline.py)."""
+    return f"p{page:03d}" if isinstance(page, int) else str(page)
+
+
 def add_llm_scores(readings_dir, pages, scorer, out_dir):
     """Write copies of the reading files with `llm` in every n-best entry."""
     os.makedirs(out_dir, exist_ok=True)
     for pg in pages:
-        f = f"{readings_dir}/p{pg:03d}.json"
+        f = f"{readings_dir}/{stem(pg)}.json"
         if not os.path.exists(f):
             continue
         R = json.load(open(f))
@@ -88,8 +93,8 @@ def add_llm_scores(readings_dir, pages, scorer, out_dir):
             best = known or (nb[0]["text"] if nb else l.get("greedy", ""))
             if best.strip():
                 prev.append(best)
-        json.dump(R, open(f"{out_dir}/p{pg:03d}.json", "w"), ensure_ascii=False)
-        print(f"p{pg:03d}", flush=True)
+        json.dump(R, open(f"{out_dir}/{stem(pg)}.json", "w"), ensure_ascii=False)
+        print(stem(pg), flush=True)
 
 
 def rerank(line, gamma, delta):
@@ -105,7 +110,7 @@ def apply(dir_, pages, gamma, delta):
     when it changes (run read_pages' alignment again if they are needed)."""
     changed = 0
     for pg in pages:
-        f = f"{dir_}/p{pg:03d}.json"
+        f = f"{dir_}/{stem(pg)}.json"
         if not os.path.exists(f):
             continue
         R = json.load(open(f))
@@ -134,7 +139,7 @@ def apply(dir_, pages, gamma, delta):
 def tune(dir_, pages):
     items = []
     for pg in pages:
-        for l in json.load(open(f"{dir_}/p{pg:03d}.json"))["lines"]:
+        for l in json.load(open(f"{dir_}/{stem(pg)}.json"))["lines"]:
             if l.get("spec") == "T" and not l.get("approx") and l.get("nbest"):
                 items.append(l)
     res = []

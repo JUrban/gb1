@@ -133,21 +133,22 @@ def _finish(results, mpath, out_dir, page_lps=None, scorer=None, blind=False, he
     json.dump(dict(page=page, model=mpath, blind=blind, heldout=held, lines=lines), open(f"{out_dir}/{page}.json", "w"), ensure_ascii=False)
 
 
-def realign(dir_, pages, model_path):
+def realign(dir_, pages, model_path, img_of=None):
     """After re-ranking (src/htr/rescore.py): word positions and optical support for the lines
-    whose best reading changed."""
+    whose best reading changed.  img_of(page, line) -> path of the line image (default: this project's)."""
     model = load_model(model_path)
     scorer = WordScorer(candidate_vocab(heldout=model_heldout(model_path)))
+    img_of = img_of or (lambda page, line: f"{ROOT}/data/lines/p{page:03d}/l{line:02d}.png")
     n = 0
     for page in pages:
-        f = f"{dir_}/p{page:03d}.json"
+        f = f"{dir_}/p{page:03d}.json" if isinstance(page, int) else f"{dir_}/{page}.json"
         if not os.path.exists(f):
             continue
         R = json.load(open(f))
         todo = [l for l in R["lines"] if l.get("stale_positions")]
         if not todo:
             continue
-        lps = line_logprobs(model, [f"{ROOT}/data/lines/p{page:03d}/l{l['line']:02d}.png" for l in todo])
+        lps = line_logprobs(model, [img_of(page, l["line"]) for l in todo])
         for l, lp in zip(todo, lps):
             a = lp.cpu().numpy()
             l["spans"] = spans_px(a, l["lm_text"], l["w"])
