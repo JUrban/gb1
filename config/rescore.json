@@ -1,0 +1,13 @@
+{
+ "gamma": 0.45,
+ "delta": 3.0,
+ "model": "Qwen/Qwen3-VL-8B-Instruct",
+ "tuned_on": [
+  30,
+  53,
+  89,
+  118
+ ],
+ "wer_before": 0.3,
+ "wer_after": 0.2619
+}

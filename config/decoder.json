@@ -1,11 +1,12 @@
 {
- "note": "provisional: tuned on the dev pages with checkpoint b4 epoch 35 (src/htr/tune.py); differences between the best settings are within the noise of 420 dev words",
+ "note": "tuned on the dev pages with the split model (src/htr/tune.py); differences between the best settings are within the noise of 420 dev words",
  "best": {
-  "alpha": 0.6,
+  "alpha": 0.9,
   "beta": 1.5,
   "oov_base": -8.0,
   "oov_char": -1.5,
   "general_top": 20000,
   "beam": 96
- }
+ },
+ "tuned_with": "models/b5_bank2/best.pt (split model) on the dev pages; grid in data/eval/tune_split.json: WER 0.298 (alpha 0.9), 0.291 (1.2), 0.291 (1.5), 0.319 (0.6); CER 0.152, 0.159, 0.165, 0.155 - differences of 3-12 words out of 420"
 }
