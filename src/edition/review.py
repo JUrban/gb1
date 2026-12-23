@@ -125,6 +125,7 @@ def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int =
     ev = line.get("evidence_hyp") or line.get("evidence") or []
     EH = int(H * scale)
     n_rows = 0
+    shown = []                                  # (position, token) of the rows on the sheet
     for k, ((tok, x0, x1, _), (a, b)) in enumerate(zip(spans, ext), 1):
         w, p, alts = conf[k - 1] if k - 1 < len(conf) else (tok, None, [])
         cands, have = [(w, p, "reading")], {w.strip(PUNCT)}
@@ -139,10 +140,11 @@ def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int =
                 cands.append((al, q, "optical")); have.add(al)
         cands = cands[:max_cands]
         if skip_trivial:
-            # nothing to compare: formula placeholder, punctuation, or no candidate with a known outline
-            if tok == "¤" or not tok.strip(PUNCT) or not any(bank.exemplars(c[0].strip(PUNCT), 1, not_page=page) for c in cands if c[0].strip(PUNCT)):
+            # nothing to compare: formula placeholder, punctuation, or a reading without a known outline
+            if tok == "¤" or not tok.strip(PUNCT) or not bank.exemplars(w.strip(PUNCT), 1, not_page=page):
                 continue
             n_rows += 1
+        shown.append((k, tok))
         # the ink of this position, enlarged like the known outlines
         ia, ib = max(0, a - 6), min(clean.shape[1], b + 6)
         ink = _crop(clean[:, ia:ib][:, :300], scale)
@@ -195,6 +197,7 @@ def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int =
         for r in part:
             out.paste(r, (0, y)); y += r.height + 4
         outs.append(out)
+    line["_review_rows"] = shown
     return outs
 
 
@@ -210,7 +213,7 @@ def main():
     args = ap.parse_args()
     bank = Bank(args.bank)
     pages = range(1, 126) if args.pages == "all" else [int(x) for x in args.pages.split(",")]
-    total = 0
+    total = rows_total = 0
     for page in pages:
         f = f"{args.readings}/p{page:03d}.json"
         if not os.path.exists(f):
@@ -222,6 +225,7 @@ def main():
             man = {m["page"]: m for m in json.load(open(f"{ROOT}/annotations/pages_manifest.json"))}
             kinds = line_kinds(page_data(page, man), image_formulas(page))
         n = 0
+        template = []
         for l in R["lines"]:
             k = kinds.get(l["line"]) if kinds is not None else l["spec"]
             if args.kind != "all" and k != args.kind:
@@ -235,10 +239,17 @@ def main():
             for j, im in enumerate(ims):
                 im.save(f"{args.out}/p{page:03d}/l{l['line']:02d}" + ("" if len(ims) == 1 else "_" + "abcdefgh"[j]) + ".png")
             n += len(ims)
+            template += [(page, l["line"], k, tok.strip(PUNCT).lower()) for k, tok in l.pop("_review_rows", [])]
         total += n
         if n:
-            print(f"p{page:03d}: {n} sheets in {args.out}/p{page:03d}/")
-    print("sheets:", total)
+            # the reviewer fills the columns verdict, better, note of this table
+            with open(f"{args.out}/p{page:03d}/template.tsv", "w", encoding="utf-8") as f:
+                f.write("page\tline\tpos\treading\tverdict\tbetter\tnote\n")
+                for r in template:
+                    f.write("\t".join(map(str, r)) + "\t\t\t\n")
+            rows_total += len(template)
+            print(f"p{page:03d}: {n} sheets, {len(template)} positions in {args.out}/p{page:03d}/")
+    print("sheets:", total, " positions to review:", rows_total)
 
 
 if __name__ == "__main__":

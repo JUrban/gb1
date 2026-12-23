@@ -45,14 +45,13 @@ outlines of the proposed word and of the other candidates, and give a verdict:
 | `same` | the ink is clearly the same outline as the known outlines of the proposed word |
 | `similar` | probably the same outline (small differences, crop boundaries, or another candidate of the row has outlines you cannot tell apart from these) |
 | `different` | the ink is clearly not the outline of the proposed word |
-| `noex` | no known outline is shown for the proposed word, so it cannot be compared |
 | `struck` | the ink at this position is struck out or overwritten |
 | `formula` | the ink at this position is a formula or longhand symbols, not shorthand |
 | `unclear` | cannot tell (stretch misplaced, ink too faint or lost, known outlines inconsistent with each other) |
 
-If the known outlines of another candidate of the row match the ink (better than those of the
-proposed word, or — on a `noex` row — simply well), write that candidate in the column `better`
-(only words shown in the row; never a word of your own).  If the ink at a position clearly
+If the known outlines of another candidate of the row match the ink better than those of the
+proposed word, write that candidate in the column `better` (only words shown in the row; never
+a word of your own).  If the ink at a position clearly
 contains more outlines than the reading accounts for, or the stretch covers only part of an
 outline, say so in `note`.
 
@@ -61,7 +60,10 @@ Be strict with `same`: it should mean that you would be surprised to be wrong.
 
 ## Output
 
-One TSV file (tab-separated, with this header), one row per numbered position:
+Every page folder holds `template.tsv` with one row per position to review (`line` = the number
+in the sheet's file name, `pos` = the number of the position on the line, `reading` = the
+proposed word).  Copy it, fill the columns `verdict`, `better`, `note`, and write the result to
+the output file you were given.  Keep the header and the rows as they are:
 
 ```
 page	line	pos	reading	verdict	better	note
@@ -71,7 +73,7 @@ page	line	pos	reading	verdict	better	note
 
 ## Rules
 
-* Open only the review sheets of your pages and this brief.  Do **not** open any other file of
+* Open only the review sheets and templates of your pages and this brief.  Do **not** open any other file of
   the project (no transcriptions, no edition pages, no reading files, no notes) — the point of
   the exercise is an independent visual check.
 * Look at every sheet yourself (Read tool on the PNG).  If a sheet is too small to judge a
