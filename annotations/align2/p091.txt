@@ -1,0 +1,22 @@
+# page 91 (block [91]) -- aligned by hand (Claude), independent second pass, 2026-12-23
+0 X            # page number
+1 0-9          # ends with "einen Satz" (the Satz outline recurs on lines 4, 7, 9)
+2 10-18,24-30  # "identisch wahren Formeln" underlined; the insertion of line 3 hangs below it
+3 19-23        # insertion "(für jeden Individuenbereich)" below line 2
+4 31-45
+5! 46-57       # after ";" one more small blotted sign at the line end without token: looks like a false start of the crossed sign that opens line 6
+6! 58-71       # four outlines before ". )" for the three tokens 58-60: the first, a crossed sign, has no token (cancelled sign, or a word missing in the transcription); the second is the "bzw" outline of line 12
+7! 72-84       # the first word is struck out (no token; same outline as "Teilbereiche" on line 4)
+8 85-90
+9 91-100
+10! 101-117    # after the formula B a struck-out word (no token); "ableitbar" (110) is written above it
+11 118-132
+12! 133-145    # after "Variable" (145) a blotted/cancelled sign and one more small outline: either the "All-" of 146 (the token then straddles the line break) or an "als" that the transcription lacks
+13! 146-155    # the first outline is the plain "Variable" outline of lines 11 and 12, so 146 "Allvariable" is at best half here (see line 12); the small mark at the lower left edge of the image is "ist" (157) of the next text line
+14 158-166     # "Dann ist" (156-157) stands left of the box, between lines 13 and 14: "Dann" is in no line image, "ist" only as a stray mark in the image of line 13
+15! 167-172,175-176,193   # mixed box: an insertion above the line start + the start of the text line of 16 up to "hinzu" (heavily re-inked, possibly struck) + ". )" + at the right the formula 193 (preceded by a reference mark); which outline carries which of 167-171 is not clear
+16! 173-174    # "gefügten Beschränkungen" with the underline; the line start and ". )" are in the image of line 15; unsure by one token at the left edge (if the re-inked sign in 15 is a cancellation, 172 belongs here)
+17 194         # formula at the right margin
+18! 177-185    # one sign more than tokens: a small crossed sign (reference mark or cancelled sign) before the first word has no token
+19 186-191     # 191 = the two formulas of the first row, separated by a vertical stroke
+20! 192        # only a fragment (top of the first letter) of the second formula row; the row is cut off by the lower edge of the page image

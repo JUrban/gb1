@@ -1,0 +1,22 @@
+# page 118 (block [118]) -- aligned by hand (Claude), independent second pass, 2026-12-23
+0 X            # page number
+1 0-8
+2 9-13
+3 14-19
+4! 20-25       # between "durch" and the final formula a struck-out formula "(EX)(x)(A(x))" without token; final full stop (25) not visible
+5 26-40
+6! 41-49       # after the colon a struck-through passage (about 4 outlines + "Formel") without tokens; one outline written above it is not struck and is presumably "Erst?" (49) -- unsure
+7! 51,50,52-53 # four outlines; by the repeated outlines of lines 9, 13, 17 they are written "wir haben die Formel" (50/51 in inverted order); no outline for "Erst?" (49) here
+8 54           # formula
+9 55-65
+10 66-76       # a full stop after the formula has no token
+11 77-81
+12! 89-91      # insertion "bzw der Erfüllbarkeit" above line 13; the line image also holds the larger second part of the outline "Allgemeingültigkeit" (88) of line 13
+13! 82-88,92-96  # only the beginning of the outline "Allgemeingültigkeit" (88) is in this line image, the rest was segmented into line 12
+14 97-103
+15 104-113
+16 114-120
+17! 121-125    # between the formula and "haben" one struck-out outline without token; the small "(x)(y)" below the row is an insertion into the formula of line 18 (part of 127)
+18! 126-127    # "Äquivalenz" + formula; its inserted "(x)(y)" (written above "(Z)") lies in the image of line 17
+19 128-134
+20 135-136

@@ -1,0 +1,25 @@
+# page 45 (block [45]) -- independent second pass, aligned by hand (Claude), 2026-12-23
+0 X            # page number "45."
+1 X            # bracket drawn round the page number (same ink as line 0)
+2 0-4
+3! 11-14       # interlinear replacement written above the two struck-out words of line 4; taken as "steht, gibt die" (exact extent unsure, cannot read it)
+4! 5-10,15-20  # two struck-out words after "sich" without tokens (replaced by line 3); a small correction is written below "betreffenden"
+5 21
+6 22-36
+7! 37-53       # a correction is written above "in der Deutung der" inside the line box (not segmented separately)
+8 X            # only the negation bar of formula 57 ("&, v, bar"), segmented apart from line 9; unsure whether X or F is wanted
+9! 54-58       # the bar of formula 57 is cut off as line 8
+10 62          # interlinear insertion "direkt" above line 11
+11 59-61,63-71
+12 72-87       # ends "Statt dessen können"; line 13 starts with the "wir" sign
+13 88-96       # a dash after the full stop
+14! 97-107     # a struck-out sign between "Allgemeinheit" and "einerseits" without token
+15! 108-119    # line starts with two struck-out outlines without tokens
+16 120-122
+17 123         # formula followed by a full stop (not a token)
+18! 124-130    # struck-out word at line start and a struck-out letter before "A & B-bar", no tokens
+19 131-139     # full stop 139 is not visible
+20 140-156
+21 157-172
+22 173-180
+23 181-192     # the full stop 181 stands at the start of this line box

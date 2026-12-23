@@ -1,0 +1,21 @@
+# page 89 (block [89]) -- aligned by hand (Claude), independent second pass, 2026-12-23
+0! 0-5         # line touches the upper image edge: tops cut off and the outline "die" (3), visible in the colour crop, is missing from the clean line image
+1 X            # page number
+2 6-20
+3! 21-31       # after the formula one struck-out outline without token; "dann und nur dann" (26-29) is written below the row and bracketed in before ", wenn"
+4! 32-38       # at the right a further formula "(Ex)(Phi(x) & Psi(x))" that is not in the transcription
+5 39-49
+6 50-55
+7 56-66
+8 67-82
+9 83-94
+10 95-100
+11 101-113
+12 114-124
+13! 125-127    # right half: an added parenthetical remark, „identisch“ + about 7 outlines with a colon ("( „identisch“ .. .. : .. .."), not in the transcription
+14! 128-137    # ends with one struck-out outline without token (further struck-out text to its right is not segmented)
+15! 138-141    # begins with heavily struck-out text (no tokens), then a full stop, then „erfüllbarkeit.“
+16 142-151
+17 152-161
+18 162-176
+19 177-187

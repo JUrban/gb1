@@ -1,0 +1,28 @@
+# page 53 (block [53]) -- aligned by hand (Claude), independent second pass, 2026-12-23
+0 X            # page number
+1 0-1          # "Aus" + formula
+2 2-3          # "bekommen wir", written in the left margin before the formula of line 3
+3 4            # formula; the full stop after it has no token
+4! 5-20        # "(Bei der ... eine jede Individuen-": the compound 20 is broken at the line end, only "Individuen" stands here
+5! 21-33       # begins with "variable", the second half of token 20 (assigned to line 4), followed by one struck-out outline (slash crossed twice) without token
+6 34-43
+7 49           # marginal note "sukzessive" (underlined), right of the formula
+8 44-48        # formula; no full stop clearly visible (48)
+9 50-51        # "Einsetzungen!" below "sukzessive"
+10 52-57
+11 58          # formula
+12 59-69
+13 70-72       # "Ausgangsformel:" and, raised at the right, "Axiome"
+14 73-80
+15 81-84
+16 85-87       # a dot stands before "Abgeleitete"
+17! 88-89,92   # "1)" ... "Implikation", then a struck-out outline without token; "Für die" is segmented as line 19
+19 90-91       # "Für die" (one fused outline) with the underline below "Für die Implikation"
+18 106-108     # top item of the braced list at the right margin
+20 93-105,109-111   # ... "Insbesondere" { middle item "Vertauschung von Vordergliedern"
+21 117-119,112-116  # left: "Ferner Kettenschluss." (underlined); right: bottom item of the braced list, written in two rows
+22 X           # second underline below "Kettenschluss"
+23! 120-132    # between "Rechengesetze." and the opening quotation mark one more outline without token: a slash crossed twice, probably struck out like the one in line 5
+24 133-145     # final full stop (145) not visible
+25 146-157,159-160   # the segmented line holds the whole row "4) ... , auch bei mehr als [..] Gliedern." except one outline
+26 158         # only the underline and the one tall outline cut out of line 25: 5th of the 6 outlines after the comma = "zwei" (same outline as "zwei" on p. 89 line 7)

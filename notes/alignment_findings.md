@@ -88,6 +88,7 @@ marked as such.
 | 119 | l12 a struck-out row: one shorthand word, ':', '(x)(Ā(x)∨A(x))→'; l1, l2 begin with struck-out formulas ('A→A&B', '(X)X→A'); l17 one more (smeared) outline between 'einzigen' and 'Formelvariablen' than tokens, resembling 'freien' |
 | 12 | gap = l3–16: two long formulas (l3, 4, 7), shorthand on l5, 6, 8, 10–16; l21 a struck-out word between 'Schlussprinzip' and 'darstellen' |
 | 29 | l7 (same baseline as l6, to the right): unread shorthand containing '… 0 … 1 … .' — the passage behind the second '??' and the editor's note 'values in [0,1]'; l5: the '??' before 'Wertung' stands for two real outlines that look the same as 'durch eine' on p. 12 l19 and 'durch' on p. 63 l20 → probably 'durch eine Wertung'; gap = l19–26, a worked counter-example (A = 1/2, B = 1) and a parenthesised discussion |
+| 89 | (second-pass reader) l4: at the right a further formula (Ex)(Φ(x) & Ψ(x)) not in the token list (it is the transcriber's footnote 'Added in margin'); l13: the right half is an added parenthetical remark, not struck out and not in the transcription: „identisch“ plus about 7 outlines with a colon; l14/15 struck-out text |
 
 ## Places where the ink contradicts the transcription
 
@@ -187,6 +188,17 @@ reports on shorthand words remain shape comparisons.
 98.8 % of the transcribed word tokens (7,100 of 7,188) are assigned to a line.  The 110 gap marks of the
 transcription therefore stand for about 575 lines of shorthand and 600 lines of formulas, and nine pages
 have untranscribed text without any gap mark (pp. 9, 26, 34, 66, 70, 77, 102, 103, 108).
+| 25 l6 | 'aber tatsächlich die Logik nicht charakterisieren' | (second-pass reader, shape comparison) ink order: tatsächlich, the 'aber' sign, the 'nicht' stroke, an outline identical to 'die Negation' in l3 and l11 of the page, then 'charakterisieren' → possibly 'tatsächlich aber nicht die Negation charakterisieren' (also fits the sense: the formulas become identical when Ā is replaced by A→A); moderate confidence |
+| 25 l4 | 'und ausgeschlossenen' | a small sign like the 'des' before 'Widerspruchs' between 'und' and 'ausgeschlossenen' → possibly 'und des ausgeschlossenen dritten' (low to moderate) |
+| 45 l4 | 'Allgemeinheit der betreffenden' | one more small outline than tokens after 'Allgemeinheit' (resembles 'in') → possibly 'in der betreffenden …' (low) |
+| 45 l15 | 'unterworfen werden muss' (marked ?) | only two outlines between 'Aussagenkalkül' and the full stop |
+| 118 l7 | 'Erst? haben wir die Formel' | (second-pass reader, repeated outlines of l9, 13, 17) the four outlines of l7 are written 'wir haben die Formel'; before it, after the colon of l6, a struck-through passage of about 4 outlines + 'Formel' and one unstruck outline above it (taken as 'Erst?') |
+| 118 l10 | — | the full stop after the formula has no token |
+| 30 l1 | 'statt der Werte 0 bis 1' | (second-pass reader) between 'Werte' and '0' stands the sign that is 'von' elsewhere on these pages → 'statt der Werte von 0 bis 1' |
+| 113 l20 | `a = b \seq (X(a) \seq X(b))` | the manuscript reads a = b → (X)(X(a) → X(b)); the quantifier (X) is missing in the transcription |
+| 91 l12/13 | 'Allvariable' | (second-pass reader) probably 'als Variable': the small outline at the end of l12 looks like the 'als' at the end of p. 30 l6, though it also resembles 'All' on p. 113 l18 |
+| 91 l6, l18 | — | a crossed sign without token at the start of l6 before 'bzw' and before the first word of l18 (skipped word, reference mark or cancellation) |
+| 113 l2 | — | a comma after 'Stufe' not in the transcription |
 
 ## Layout notes that matter for reading order
 * p. 8: two-column layout; "Nur die immer falsche … A & Ā." is written top right and tied by an insertion mark to the end of "… den Wert „wahr“ hat."
@@ -204,3 +216,4 @@ have untranscribed text without any gap mark (pp. 9, 26, 34, 66, 70, 77, 102, 10
 * p. 32: formula array token spans l22–23; 'Auf die' is a stacked pair of small signs (also p. 74 l3, p. 97 l18, p. 96 l21).  p. 72 l4 'Art von Übereinstimmung.' is an addition bracketed in below; l10 'ableitbare' interlinear above a struck-out outline.  p. 82 l15–16 an insertion under a brace below l14.  p. 123 l7 '(Prädikate)' interlinear above l8.  p. 75 l2 'hintereinander' raised insertion.  p. 7 l4 is the second row of the formula of l3.  p. 68 l3 holds the insertion 'im Sinne der Deutung' written under a brace below l2.
 * p. 119: the upper half is two columns divided by a vertical stroke; segmented lines 1–10 run across both (left-column formula + right-column text).  p. 100 l14–15: 'des einstelligen Prädikatenkalküls' written under 'Formel' of l13 with a curly brace.  p. 107 l1: insertion 'bei festem 𝔄' above l2.  p. 21: 'Bemerkung' stands left of the box of l9, in no line image.  p. 108: 'Ersetzungsaxiom' split between l1 and l2; l9 'Vgl. nachher Verbesserung auf S. 111!'.  p. 56 l4/5: 'Können wir also ableiten' is a two-level cluster with an insertion above a struck-out outline.
 * p. 12 l17: interlinear 'sich' above l18; 'durch' (l19) and 'für' (l21) are written but missing from the clean line images.  p. 63: 'Formeln' of the title cut out with the underline (l2); '(bzw den)' insertion partly lost between l10 and l11.
+* p. 53 l18/20/21: the braced list at the right margin is split over three lines; l25/26 one row split.  p. 118 l12: insertion 'bzw der Erfüllbarkeit' above l13.

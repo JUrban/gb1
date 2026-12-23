@@ -3,7 +3,7 @@ from __future__ import annotations
 
 import numpy as np
 
-from htr.charset import encode, encode_tokens
+from htr.charset import STOI, encode_tokens
 
 NEG = -1e30
 
@@ -47,7 +47,7 @@ def word_spans(lp: np.ndarray, text: str):
     space-separated token (punctuation stays attached to its word as in the text),
     plus total score. f0/f1 are frame indices (inclusive/exclusive)."""
     toks = encode_tokens(text)
-    sp_id = encode(" ")[0]
+    sp_id = STOI[" "]
     ids, bounds = [], []
     for k, (tok, e) in enumerate(toks):
         if k:

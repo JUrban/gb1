@@ -1,0 +1,22 @@
+# page 113 (block [113]) -- aligned by hand (Claude), independent second pass, 2026-12-23
+0 X            # page number
+1 0-6          # left half of the first text row
+2 7-13         # right half of the first text row (written slightly lower); the comma at its end is not in the transcription
+3 14-23        # left part of the second text row
+4 24-29        # right end of the second text row; "zweiten" underlined
+5 30-32
+6! 33-46       # between the formulas A and S a struck-out word (no token); "eine Formel" (44-45) is written above it
+7! 47-57       # the last sign of the line, a crossed stroke in darker ink after "falls" (cancelled sign or reference mark), has no token
+8 58-70
+9 71-82        # the raised "oder" (71) at the left edge belongs to this line
+10 83-90
+11! 91-101     # a struck-out word after "die" (no token)
+12 102-108
+13 109-121
+14 122-131
+15 132-138
+16 139-147
+17 148-153     # formula 148 written out as "X , X(.) , X(..)"
+18 154-161
+19 162-164
+20 165         # the manuscript has a quantifier "(X)" before the bracket, a = b -> (X)(X(a) -> X(b)); the transcribed formula lacks it

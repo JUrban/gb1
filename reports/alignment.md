@@ -60,9 +60,15 @@ or belong to passages that are transcribed in the block of a neighbouring page
   (about 40 are listed in their reports and in the comments of the files).
 * **Not word level.** The alignment says which words are on a line, not where on the line each
   word is. Word positions come later from forced alignment with the recogniser.
-* **No independent second pass.** Each page was aligned once. There is no measured
-  inter-annotator agreement. The automatic alignment made earlier with a weak recogniser is not
-  an independent check (its errors were the reason for doing this by hand).
+* **Reproducibility (independent second pass).** Nine of the ten dev/test pages (all but
+  p. 85, which is the worked example of the brief) were aligned a second time, blind, by three
+  other readers (`annotations/align2/`; they were told not to open the first-pass files or sheets).
+  `scripts/align_agreement.py`: 1,536 of 1,539 tokens are on the same line in both passes
+  (99.8 %; words 1,201 of 1,203), and 191 of 192 lines have the same kind. The three
+  differences are one small word at a line break (p. 45 "der", p. 91 "da") and a full stop
+  (p. 64). These nine pages are fully transcribed, the easy case; a second pass over a random
+  sample of four partly transcribed pages (26, 33, 100, 104; seed 20261223) is reported below
+  when it is done.
 * **Limits set by the segmentation.** About one line in five is marked approximate. The common
   causes: a struck-out outline that the transcription does not mention; an interlinear
   insertion segmented as a line of its own; an outline cut between two neighbouring line

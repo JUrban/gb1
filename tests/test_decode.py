@@ -84,3 +84,11 @@ def test_ctx_after_known_text():
     assert dec.ctx_after("die formel") == ("die", "formel")
     assert dec.ctx_after("ist wahr.") == ("wahr", ".")
     assert dec.ctx_after("die xyz") == ("die", "<unk>")
+
+
+def test_forced_alignment_word_spans():
+    from htr.forced import word_spans
+    lp = synth("die formel ist wahr.")
+    spans, score = word_spans(lp, "die formel ist wahr.")
+    assert [s["tok"] for s in spans] == ["die", "formel", "ist", "wahr."]
+    assert all(a["f1"] <= b["f0"] for a, b in zip(spans, spans[1:]))

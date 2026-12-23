@@ -1,0 +1,21 @@
+# page 25 (block [25]) -- independent second pass, aligned by hand (Claude), 2026-12-23
+0 X            # page number "(25."
+1 0-14
+2 15-20        # heading, underlined, longhand "V."
+3 21-32
+4 33-41
+5 42           # formula, as transcribed
+6! 43-57       # a struck-out outline between "diese" and "Formeln" has no token
+7! 58-70       # line starts with a struck-out outline that has no token
+8 71-76
+9 77
+10 78          # formula followed by a full stop (not a token)
+11 79-96
+12 97-109
+13 110-116
+14 117-118
+15 119-126
+16 127
+17 128
+18 129-140
+19 141-150

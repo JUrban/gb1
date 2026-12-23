@@ -1,0 +1,20 @@
+# page 30 (block [30]) -- aligned by hand (Claude), independent second pass, 2026-12-23
+0 X            # page number
+1! 0-11        # one outline more than tokens: between "Werte" (4) and "0" (5) stands the sign that is "von" elsewhere ("Werte von 0 bis 1"); the transcription has no "von" here
+2 12-13
+3 14-27        # "endliche" underlined
+4 28-42        # the vertical stroke at the left edge is a marginal line beside lines 3-5, not text
+5! 43-54       # the first word is struck out (no token)
+6 55-65
+7! 66-78       # after the first comma a blotted (overwritten or cancelled) sign without token
+8 79-89
+9 90-95
+10 96-100
+11! 101-110    # the first word is struck out (no token)
+12 111-121
+13 122-132
+14 133-140
+15 141-149
+16! 150-169    # a blotted (overwritten or cancelled) sign at the line start, before "von" (150), has no token
+17 170-179
+18 180-183
