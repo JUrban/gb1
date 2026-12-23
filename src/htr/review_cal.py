@@ -91,9 +91,39 @@ def rows_from(vdir, rdir, cal):
     return out
 
 
+def all_words(vdir, rdir, cal, pages):
+    """[(p_machine, group or None, ok)] for every word token of the clean transcribed lines of `pages`
+    (reviewed or not): the population on which the two-stage confidence is judged."""
+    verdicts = load_verdicts(vdir)
+    counts = train_counts(DEV_PAGES + TEST_PAGES)
+    out = []
+    for pg in pages:
+        p_ = f"{rdir}/p{pg:03d}.json"
+        if not os.path.exists(p_):
+            continue
+        for l in json.load(open(p_))["lines"]:
+            if l.get("spec") != "T" or l.get("approx") or not l.get("nbest"):
+                continue
+            ws = line_words(l, cal.get("temperature", 1), counts)
+            hyp, ref = [x["tok"] for x in ws], l["text"].split()
+            ok = [False] * len(hyp)
+            for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(a=hyp, b=ref, autojunk=False).get_opcodes():
+                if tag == "equal":
+                    for k in range(i1, i2):
+                        ok[k] = True
+            for k, w in enumerate(ws, 1):
+                if w["tok"] == "¤" or not w["tok"].strip(PUNCT):
+                    continue
+                out.append((apply_cal(cal, w), verdict_for(verdicts, pg, l["line"], k, w["tok"]), ok[k - 1]))
+    return out
+
+
 def main():
+    from htr.calibrate import pages_of, reliability
     ap = argparse.ArgumentParser()
     ap.add_argument("--fit", action="append", required=True, help="VERDICT_DIR:READINGS_DIR[:CALIBRATION.json]")
+    ap.add_argument("--fit-pages", default=None, help="use only these pages for fitting (dev | test | list)")
+    ap.add_argument("--test-pages", default=None, help="evaluate the two-stage confidence on all words of these pages (first --fit source)")
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
     rows = []
@@ -101,6 +131,9 @@ def main():
         parts = spec.split(":")
         cal = json.load(open(parts[2] if len(parts) > 2 else "/project/models/lm/calibration.json"))
         r = rows_from(parts[0], parts[1], cal)
+        if a.fit_pages:
+            keep = set(pages_of(a.fit_pages))
+            r = [x for x in r if x[3] in keep]
         print(f"{spec}: {len(r)} reviewed words")
         rows += r
     X = [_x(p, g) for p, g, _, _ in rows]; y = [float(ok) for _, _, ok, _ in rows]
@@ -132,6 +165,22 @@ def main():
     print("weights:", [round(x, 3) for x in w])
     for g in GROUPS:
         print(f"  {g:9s}: machine confidence 0.5 -> {apply_review(rc, 0.5, g):.2f}   0.8 -> {apply_review(rc, 0.8, g):.2f}   0.9 -> {apply_review(rc, 0.9, g):.2f}")
+    if a.test_pages:
+        parts = a.fit[0].split(":")
+        cal = json.load(open(parts[2] if len(parts) > 2 else "/project/models/lm/calibration.json"))
+        W = all_words(parts[0], parts[1], cal, pages_of(a.test_pages))
+        O = [ok for _, _, ok in W]
+        before = reliability([p for p, _, _ in W], O)
+        after = reliability([apply_review(rc, p, g) for p, g, _ in W], O)
+        by_group = {}
+        for g in list(GROUPS) + [None]:
+            sel = [ok for _, gg, ok in W if gg == g]
+            if sel:
+                by_group[g or "not reviewed"] = dict(n=len(sel), right=round(float(np.mean(sel)), 3))
+        rc["test"] = dict(pages=pages_of(a.test_pages), n=len(W), machine=before, with_review=after, by_verdict=by_group)
+        print(f"test pages {pages_of(a.test_pages)}: {len(W)} words; by verdict: {by_group}")
+        for name, r in (("machine", before), ("with review", after)):
+            print(f"  {name:12s} NLL {r['nll']:.4f}  ECE {r['ece']:.4f}  " + "  ".join(f"{x['cls']}: {x['n']} @ {x['accuracy']}" for x in r["rows"]))
     if a.out:
         json.dump(rc, open(a.out, "w"), indent=1)
 
