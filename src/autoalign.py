@@ -39,8 +39,14 @@ def load_model(path, dev="cuda"):
 
 
 @torch.no_grad()
-def line_logprobs(model, img_paths, dev="cuda", bs=16):
-    """CTC log-probabilities (T, V) for each line image."""
+def line_logprobs(model, img_paths, dev="cuda", bs=1):
+    """CTC log-probabilities (T, V) for each line image.
+
+    One line per forward pass by default: the encoder's GroupNorm layers compute
+    their statistics over the padded width, so the output of a line depends
+    slightly on what it is batched with (measured on dev: 23 of 61 greedy
+    readings changed between bs=1 and bs=16).  bs=1 makes every reading a
+    function of the line image alone."""
     out = [None] * len(img_paths)
     order = sorted(range(len(img_paths)), key=lambda k: cv2.imread(img_paths[k], 0).shape[1])
     for s in range(0, len(order), bs):

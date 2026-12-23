@@ -170,6 +170,18 @@ def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
         for lid in sorted(extra):
             r = extra[lid]
             L.append(f"| l{lid:02d} | `{r['content']}` | {r['conf']} | {r['note'].replace('|', '/')} |")
+    # formula lines outside the transcription, as described by the reader who aligned the page
+    seen = [(lid, d["comments"].get(lid, "")) for lid, a in sorted(d["al"].items())
+            if a["spec"] == "F" and lid not in extra and d["comments"].get(lid, "").strip()]
+    if seen:
+        L.append("")
+        L.append("**Formula lines that the expert transcription does not cover, as noted during line alignment** "
+                 "(plain notation of the reader: `->` implication, `v` or, `&` and, `A-bar`/`Ā` negation, `~` equivalence, `(Ex)` existential quantifier; "
+                 "not a symbol-by-symbol transcription).\n")
+        L.append("| line | note |")
+        L.append("|---|---|")
+        for lid, c in seen:
+            L.append(f"| l{lid:02d} | {re.sub(r'^gap:?\s*', '', c).replace('|', '/')} |")
     L.append("")
     # ---------------- D
     L.append("## D. Diplomatic reading, line by line\n")
