@@ -959,3 +959,18 @@ Also: the production model with the general language model reads the printed rea
 
 23:00: sign-level run `s1_signs_s1` started (production recipe + the 1,170 Faulhaber lines of r1a,
 `--signs`), i.e. the same data as `f2_joint_r1a_s1`.
+
+### Download: third growth (23 Dec, 23:35)
+466 entries (462 diary, 4 supplements = loose sheets, scans one folder deeper), 225 scans, diary
+volumes from 1911 to 1951: **5,004 text lines, 4,602 clean, 66,788 words**.  New: 09265 (1945),
+10018–10029 (1939–1951; line pitch 70–74 px in 1947/49 against 55–58 before: the old man writes
+larger).  `fh_pages.py` reads the deeper folders; `fh_export.is_dev` takes the scan number from the
+file name (unchanged for the diary volumes: the 162 lines of `check_v1` are all still check lines).
+
+Interim figures of the joint run (`f2_joint_r1a_s1`, 1,170 Faulhaber lines):
+* Bernays dev at epoch 60: raw CER 0.194 (three baseline runs at epoch 60: 0.200 / 0.205 / 0.206);
+* Faulhaber check lines at epoch 60: raw CER 0.447, decoded WER 0.749 (bootstrap 0.586 / 0.850;
+  production 0.803 / —);
+* printed reader (Rheingruber) with the general language model: share of raw words that are real
+  words 0.634 against 0.588 for the production model; lines such as "gibt wo im kein mangel droht
+  freigebig ist …" begin to appear, still far from usable machine labels.

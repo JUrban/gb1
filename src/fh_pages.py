@@ -292,7 +292,7 @@ if __name__ == "__main__":
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--sub", default="lines", help="folder under data/fh for the line images")
     a = ap.parse_args()
-    scans = sorted(glob.glob(f"{SRC}/scans/*/*.jpg"))
+    scans = sorted(glob.glob(f"{SRC}/scans/*/*.jpg") + glob.glob(f"{SRC}/scans/*/*/*.jpg"))      # diary volumes; supplements lie one level deeper
     todo = [s for s in scans if not os.path.exists(f"{ROOT}/data/fh/{a.sub}/{os.path.relpath(s, SRC + '/scans')[:-4]}/index.json")]
     n = 0
     with Pool(a.workers) as pool:

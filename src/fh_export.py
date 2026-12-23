@@ -6,13 +6,15 @@ Scans whose number is divisible by 8 are never trained on (check set, same in ev
 A pair is kept when its text line is clean (nothing struck out, added above, unreadable), not
 mostly longhand, and the alignment is unambiguous: cost below --cost and both margins above --margin.
 """
-import argparse, json, os, sys
+import argparse, json, os, re, sys
 
 ROOT = "/project"
 
 
 def is_dev(scan):
-    return int(scan.split("/")[1]) % 8 == 0
+    """scan: path under scans/ without extension, e.g. 10003/00008 or 05754/BB_05754_0019s/BB_05754_0020s (supplement)."""
+    d = re.sub(r"\D", "", scan.split("/")[-1])
+    return int(d[-5:] or 1) % 8 == 0
 
 
 if __name__ == "__main__":
