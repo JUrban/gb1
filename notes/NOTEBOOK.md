@@ -812,3 +812,52 @@ Order of work: (1) joint training on all sources (Bernays, Faulhaber, dictionary
 size), with leave-one-hand-out figures; (2) sign-level targets on the same data; (3) self-supervised
 pre-training / machine labels on the `gbres1` readers; (4) per-hand adapters only if (1) shows the
 hands competing.
+
+### Sign-level targets implemented; Faulhaber lines re-cut (23 Dec, 21:00–21:30)
+**Sign-level targets** (`src/htr/signs.py`, `train.py --signs`).  Words are reduced to what the
+shorthand writes before they become targets: doubled consonants once, ck→k, tz→z, dt→t, th→t, ph→f,
+ie→i, lengthening h (before a consonant or at the end) dropped, aa/ee/oo→a/e/o; sch, ch, st, sp, pf,
+ng, qu, au, ei, eu, äu are single output symbols (unit mechanism of the BPE trial).  The 200 most
+frequent German words keep their spelling (they are Sigel, and in/ihn, den/denn, das/dass differ
+exactly in what the rules remove).  The scheme is stored in the checkpoint; evaluation compares the
+raw reading with the reduced reference; the decoder searches over keys, sums the language-model
+probability over the words sharing a key, and expands the best key sequence to words with the word
+trigram (`Members`).  Numbers:
+* training text: 472 of 1,342 word forms change, 1,097 of 5,647 word tokens;
+* lexicon: 263,826 words → 254,946 keys; 7,466 keys shared by several words;
+* cost of the ambiguity, measured with a "perfect recogniser" on the four dev pages
+  (`src/htr/signs_check.py`): WER 1.0 % against 0.35 % for spelling (the latter are words missing
+  from the lexicon).  So at most ~0.7 % of the words are lost to the script's own ambiguity — small
+  against the 30 % we are trying to reduce.
+Not trained yet (GPU busy).  Test added (27/27 pass).
+
+**Faulhaber lines, second cut.**  Looked at a page with the boxes drawn: the manuscript segmenter
+(ridges + stroke groups) joined neighbouring rows wherever loops touch — on Faulhaber's close-set
+pages that is often; a training "line" with two rows of writing and one row of text is poison.
+New line finder in `fh_pages.py`: shear that makes the row profile most peaked → profile of ink
+pixels → pitch from the autocorrelation (first strong peak, not the double) → one row per peak,
+boundary at the minimum between peaks → stroke groups with ≥ 20 % of their ink on both sides of a
+boundary are cut there → rows still taller than 1.35 × pitch go through the same procedure alone,
+and if they do not part (rows of differing slant), through a strip-wise variant.  Checked by eye on
+scan 10003/00007: 28 rows found, 28 in the edition, including a block of three tight rows that
+both earlier versions merged.  Whole download: 1,895 line images (ridge version: 2,117, many of
+them fragments or doubles); the line count equals the edition's on 10 of the 46 pages of volume
+10003, mostly within ±3.  One page (10003/00060, a visitors' list on dark paper with rules) is not
+handled; left.  Earlier cut kept in `data/fh/lines_ridge` for comparison.
+
+Alignment round 0 with the new lines: 776 of 1,325 text lines paired; export 220 training lines
+(4,329 words) + 26 check lines.  Diagnostic on six pages where the counts agree: the true pair's
+cost is 3.5–4.7 (median), a wrong pair's 5.6–6.0, the true pair is the best in its row for about
+half the lines — weak for a single line, usable in a chain.  This is what a recogniser that knows
+the hand will change; hence the bootstrap run below.
+
+**Dictionary at manuscript size: interim.**  At epoch 60 the two runs are where the three baseline
+runs were (dev raw CER 0.202 / 0.196 against 0.200 / 0.205 / 0.206; WER 0.510 / 0.495 against
+0.495 / 0.505 / 0.479).  No sign of an effect on the overall figure.  Seed 2 stopped at epoch 60
+to free half the GPU; seed 1 runs to the end for the per-bucket comparison (words known only from
+the dictionary).
+
+**Bootstrap run `f1_boot`** (started 21:27): production model continued for 40 epochs at lr 2e-4
+with the 220 Faulhaber lines at weight 2 next to the usual data.  Purpose: a recogniser that reads
+Faulhaber well enough to realign (round 1), and a first look at what a second hand does to the
+Bernays dev figures.

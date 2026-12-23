@@ -67,6 +67,7 @@ class Decoder:
         self.alpha, self.beta, self.beam = alpha, beta, beam
         self.oov_base, self.oov_char = oov_base, oov_char
         self.char_floor, self.max_chars = char_floor, max_chars
+        self.members = None             # sign-level scheme: htr.signs.Members (keys -> words), set by load_decoder
 
     # --- prefix state: (lm_score, n_tokens, ctx(tuple of 2), partial, partial_is_oov)
     def _finish_word(self, st):
@@ -107,6 +108,9 @@ class Decoder:
         """Language-model context after a known text (e.g. the transcribed line that
         precedes an untranscribed one)."""
         st, prev = (0.0, 0, tuple(ctx), "", False), None
+        if self.members is not None:
+            from htr.signs import reduce_text
+            text = reduce_text(text)
         for c in text:
             s2 = self._extend(st, prev, c)
             if s2 is not None:
@@ -183,6 +187,10 @@ class Decoder:
                 ps.append(ITOS[sym[k]]); k = parent[k]
             out.append(dict(text="".join(reversed(ps)).strip(), am=am, lm=st[0], score=am + st[0], ctx=st[2]))
         out.sort(key=lambda d: -d["score"])
+        if self.members is not None:     # keys -> words (the language model chooses among words written alike)
+            for d in out:
+                d["keys"] = d["text"]
+                d["text"] = self.members.expand(d["text"], ctx)
         # the same text can be reached by different symbol sequences: keep the best
         seen, res = {}, []
         for d in out:
@@ -235,6 +243,14 @@ def load_decoder(lm_dir: str, **override):
     from lm.ngram import Mix
     kw = decoder_settings(lm_dir, **override)
     top = kw.pop("general_top", None)
+    from htr.charset import signs_on
+    if signs_on():
+        from htr.signs import Members, reduce_word
+        mem = Members(Mix.load(f"{lm_dir}/lm.pkl"), lexicon_words(lm_dir, top))
+        gen = general_only(lm_dir)
+        dec = Decoder(mem, Lexicon(mem.keys(), {k for k, v in mem.members.items() if all(w in gen for w in v)}), **kw)
+        dec.members = mem
+        return dec
     return Decoder(Mix.load(f"{lm_dir}/lm.pkl"), Lexicon(lexicon_words(lm_dir, top), general_only(lm_dir)), **kw)
 
 

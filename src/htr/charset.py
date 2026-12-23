@@ -32,6 +32,7 @@ VOCAB = len(CHARS) + 1          # size of the character scheme; use vocab_size()
 LETTER_RUN = re.compile(r"[a-zäöü]+")
 
 _MERGES: list = []              # BPE merges in order, [[a, b], ...]
+_SIGNS = False                  # sign-level targets (htr/signs.py): words are reduced to what the shorthand writes
 _RANK: dict = {}
 _CACHE: dict = {}
 
@@ -47,9 +48,15 @@ def units() -> list:
     return [list(m) for m in _MERGES]
 
 
-def set_units(merges) -> None:
-    """Switch the target scheme: `merges` is a list of BPE merges ([a, b] pairs, in order) or None/[] for characters."""
-    global _MERGES, _RANK
+def signs_on() -> bool:
+    return _SIGNS
+
+
+def set_units(merges, signs: bool = False) -> None:
+    """Switch the target scheme: `merges` is a list of BPE merges ([a, b] pairs, in order) or None/[] for characters;
+    `signs` additionally reduces every word to its sign-level key before it is encoded (htr/signs.py)."""
+    global _MERGES, _RANK, _SIGNS
+    _SIGNS = bool(signs)
     for k in [k for k in STOI if len(k) > 1]:
         del ITOS[STOI[k]]
         del STOI[k]
@@ -103,6 +110,9 @@ def pieces(s: str):
     """Normalised text as a list of symbol strings."""
     s = normalize(s)
     out, pos = [], 0
+    if _SIGNS:
+        from htr.signs import reduce_text
+        s = reduce_text(s)
     for m in LETTER_RUN.finditer(s):
         out += list(s[pos:m.start()])
         out += _bpe(m.group())

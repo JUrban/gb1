@@ -13,7 +13,10 @@ def run(model_path, data, lm=None, model=None):
     items = [json.loads(l) for l in open(data, encoding="utf-8")]
     model = model or E.load_model(model_path)
     lps = [x.cpu().numpy() for x in E.line_logprobs(model, [it["img"] for it in items])]
-    pairs = [(E.greedy_text(lp), it["text"]) for lp, it in zip(lps, items)]
+    from htr.charset import signs_on
+    from htr.signs import reduce_text
+    rr = reduce_text if signs_on() else (lambda t: t)
+    pairs = [(E.greedy_text(lp), rr(it["text"])) for lp, it in zip(lps, items)]
     res = dict(n=len(items), greedy_cer=round(cer(pairs), 4), greedy_wer=round(wer(pairs), 4))
     if lm:
         E._init(lm, {})

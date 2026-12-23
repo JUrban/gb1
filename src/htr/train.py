@@ -15,7 +15,7 @@ import torch.nn.functional as F
 from torch.utils.data import DataLoader
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from htr.charset import decode, load_units, normalize, set_units, units, vocab_size  # noqa: E402
+from htr.charset import decode, load_units, normalize, set_units, signs_on, units, vocab_size  # noqa: E402
 from htr.data import BucketSampler, LineSet, bernays_items, collate, DEV_PAGES, TEST_PAGES  # noqa: E402
 from htr.metrics import cer, wer  # noqa: E402
 from htr.model import CRNN  # noqa: E402
@@ -50,7 +50,10 @@ def evaluate(model, items, dev, bs=32):
             lg = model(X.to(dev), xl)
         for i, h in zip(idx.tolist(), greedy(lg.float(), model.out_len(xl))):
             hyp[i] = h
-    pairs = [(hyp[i], items[i]["text"]) for i in range(len(items))]
+    ref = (lambda t: t)
+    if signs_on():                       # a sign-level model is scored against the sign-level form of the transcription
+        from htr.signs import reduce_text as ref
+    pairs = [(hyp[i], ref(items[i]["text"])) for i in range(len(items))]
     return cer(pairs), wer(pairs), pairs
 
 
@@ -80,6 +83,7 @@ def main():
     ap.add_argument("--ema", type=float, default=0.0, help="decay of an exponential moving average of the weights (0 = off); the average is evaluated and saved")
     ap.add_argument("--hand-dir", default="align", help="folder below annotations/ with the hand alignments (a snapshot for controlled comparisons)")
     ap.add_argument("--units", default=None, help="json with BPE merges (src/htr/make_units.py); default: characters")
+    ap.add_argument("--signs", action="store_true", help="sign-level targets (src/htr/signs.py) instead of spelling")
     ap.add_argument("--extra", action="append", default=[], help="jsonl[:sampling weight per item]")
     ap.add_argument("--no-bernays", action="store_true")
     ap.add_argument("--all-pages", action="store_true",
@@ -105,7 +109,11 @@ def main():
     ap.add_argument("--auto-min-score", type=float, default=None)
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
-    if args.units:                      # before any dataset / worker process is created
+    if args.signs:                      # sign-level targets: reduced spelling + single symbols for single signs
+        from htr.signs import MERGES
+        set_units(MERGES, signs=True)
+        print("sign-level targets:", vocab_size() - 1, "symbols")
+    elif args.units:                    # before any dataset / worker process is created
         set_units(load_units(args.units))
         print("units:", vocab_size() - 1, "symbols")
     torch.manual_seed(args.seed); random.seed(args.seed); np.random.seed(args.seed)
@@ -240,10 +248,10 @@ def main():
                 c, w, pairs = evaluate(ema, dev_items, dev)
                 rec.update(dev_cer=c, dev_wer=w)
                 keep = ema
-            torch.save(dict(model=keep.state_dict(), raw=model.state_dict(), args=vars(args), units=units(), ep=ep, heldout=sorted(held), excluded_lines=sorted(excluded)), os.path.join(args.out, "last.pt"))
+            torch.save(dict(model=keep.state_dict(), raw=model.state_dict(), args=vars(args), units=units(), signs=signs_on(), ep=ep, heldout=sorted(held), excluded_lines=sorted(excluded)), os.path.join(args.out, "last.pt"))
             if c < best:
                 best = c
-                torch.save(dict(model=keep.state_dict(), args=vars(args), units=units(), dev_cer=c, dev_wer=w, ep=ep, heldout=sorted(held), excluded_lines=sorted(excluded)), os.path.join(args.out, "best.pt"))
+                torch.save(dict(model=keep.state_dict(), args=vars(args), units=units(), signs=signs_on(), dev_cer=c, dev_wer=w, ep=ep, heldout=sorted(held), excluded_lines=sorted(excluded)), os.path.join(args.out, "best.pt"))
                 with open(os.path.join(args.out, "dev_best.txt"), "w") as f:
                     for h, r in pairs:
                         f.write(f"REF {r}\nHYP {h}\n\n")

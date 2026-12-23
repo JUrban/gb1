@@ -67,8 +67,11 @@ def run(model_path, pages, lm_dir=None, dec_kw=None, nbest=20, workers=8, model=
         it["greedy"] = greedy_text(lp)
     res = dict(n_lines=len(items), n_clean=sum(not it["approx"] for it in items))
     clean = [it for it in items if not it["approx"]]
-    res["greedy_cer"] = cer([(it["greedy"], it["text"]) for it in clean])
-    res["greedy_wer"] = wer([(it["greedy"], it["text"]) for it in clean])
+    from htr.charset import signs_on
+    from htr.signs import reduce_text
+    rr = reduce_text if signs_on() else (lambda t: t)      # raw reading of a sign-level model: compared in its own terms
+    res["greedy_cer"] = cer([(it["greedy"], rr(it["text"])) for it in clean])
+    res["greedy_wer"] = wer([(it["greedy"], rr(it["text"])) for it in clean])
     if lm_dir:
         by_page = {}
         for it, lp in zip(items, lps):

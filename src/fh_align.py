@@ -81,6 +81,7 @@ def main():
     ap.add_argument("--scans", default=None)
     ap.add_argument("--skip", type=float, default=2.5)
     ap.add_argument("--show", type=int, default=0)
+    ap.add_argument("--lines", default="lines", help="folder under data/fh with the line images (fh_pages.py --sub)")
     a = ap.parse_args()
     from autoalign import line_logprobs, load_model
     from htr.charset import encode
@@ -90,7 +91,7 @@ def main():
     out = open(f"{ROOT}/data/fh/align_{a.tag}.jsonl", "w", encoding="utf-8")
     t0 = time.time(); n_pairs = 0
     for s in scans:
-        f = f"{ROOT}/data/fh/lines/{s}/index.json"
+        f = f"{ROOT}/data/fh/{a.lines}/{s}/index.json"
         if s not in texts or not os.path.exists(f):
             continue
         I = json.load(open(f))

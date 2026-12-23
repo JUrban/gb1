@@ -98,3 +98,26 @@ def test_transkribus_scorer_returns_our_own_figures_for_our_own_reading():
     tk = importlib.util.module_from_spec(spec); spec.loader.exec_module(tk)
     tk.selftest()
     assert tk.norm("Die Formel ¤ ist, »wahr«.") == ["die", "formel", "ist", "wahr"]
+
+
+def test_sign_level_keys_and_their_expansion():
+    from htr import charset
+    from htr.signs import Members, reduce_text, reduce_word
+    assert reduce_word("allgemeinen") == "algemeinen" and reduce_word("wahrheit") == "warheit"
+    assert reduce_word("beziehung") == "bezihung" and reduce_word("mathematik") == "matematik"
+    assert reduce_word("ihn") == "ihn" and reduce_word("dass") == "dass"          # frequent words keep their spelling
+    assert reduce_text("die zahl, (stücke)") == "die zal, (stüke)"
+    try:
+        from htr.signs import MERGES
+        charset.set_units(MERGES, signs=True)
+        assert charset.pieces("schnell stehen") == ["sch", "n", "e", "l", " ", "st", "e", "h", "e", "n"]
+    finally:
+        charset.set_units(None)
+    assert charset.pieces("schnell") == list("schnell")
+
+    class LM:                                  # "wahr" is likelier than "war" after "ist"
+        def logp(self, w, ctx=()):
+            return {("wahr", "ist"): -1.0, ("war", "ist"): -5.0}.get((w, ctx[-1] if ctx else ""), -3.0 if w in ("war",) else -4.0)
+    m = Members(LM(), ["war", "wahr", "ist", "satz"])
+    assert m.members["war"] == ["war", "wahr"] or sorted(m.members["war"]) == ["wahr", "war"]
+    assert m.expand("satz ist war") == "satz ist wahr"

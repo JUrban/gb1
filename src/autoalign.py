@@ -39,7 +39,7 @@ def load_model(path, dev=None):
     dev = dev or default_device()
     ck = torch.load(path, map_location="cpu")
     a = ck["args"]
-    set_units(ck.get("units"))           # the target scheme belongs to the model
+    set_units(ck.get("units"), signs=ck.get("signs", False))           # the target scheme belongs to the model
     m = CRNN(vocab_size(), a["width"], a["rnn"], a["layers"], a["drop"], a["hstride"]).to(dev).eval()
     m.load_state_dict(ck["model"])
     return m
