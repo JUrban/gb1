@@ -1,0 +1,25 @@
+page	line	pos	reading	verdict	better	note
+29	7	1	tun	different		tall double zigzag with a wavy tail at the foot; the single known outline (smooth loop, slanted stroke, h-like foot) has no zigzags
+29	7	2	von	same		
+29	7	3	0	same		digit 0, agrees with the known digit outlines
+29	7	5	1	same		digit 1; a bit of the preceding symbol at the left edge
+29	7	7	der	similar		small hook, loop not visibly open; sits higher than the known outlines
+29	19	1	dagegen	same		only one known outline, close match
+29	19	2	sätze	similar		stem with bottom loop agrees; loop at upper left small/filled and an extra short cross stroke at the right of the stem
+29	19	3	man	same		
+29	19	6	so	same		crop also holds a struck-out mark to the right
+29	19	7	ergibt	same		leading check stroke present (unlike the gibt outlines); struck-out mark at left edge of crop
+29	19	8	sich	same		colon follows
+29	25	1	oder	same		
+29	25	2	den	same		
+29	25	3	wert	same		
+29	25	4	0	same		digit 0 followed by a comma
+29	25	5	oder	same		
+29	25	6	es	similar		hook just below the mid line as in es (not raised like des); an extra dot stands above the hook
+29	25	7	ist	similar		small raised squiggle; a little wider and closer to the mid line than the known outlines
+29	25	9	und	similar		stretch covers mostly formula ink (> A with a mark below, comma); the und-like s mark is at the right edge of the crop
+29	25	10	der	same		und mark of stretch 9 at left edge of crop
+29	25	11	ausdruck	same		
+29	25	12	hat	same		
+29	25	13	den	same		
+29	25	14	wert	same		

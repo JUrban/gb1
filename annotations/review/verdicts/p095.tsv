@@ -1,0 +1,26 @@
+page	line	pos	reading	verdict	better	note
+95	10	1	deduktionsgleich	same		only one known outline; all parts agree (two loops, rise to knot at the top, narrow rising loops); crop cut at right
+95	10	2	mit	same		final upstroke longer than in the known outlines
+95	16	1	in	same		z-mark; the whole left part of this line sits lower relative to the guide line than the known outlines
+95	16	2	dem	same		
+95	16	3	wir	similar		same C-shape with thick foot, but somewhat larger and reaching lower than the known outlines
+95	16	4	in	similar		z-like mark as in the in outlines (not the i outlines); joined to the loop of pos 5 and cut at the crop edge
+95	16	5	der	same		slanted loop with thick stem as p039_l07_w01; joined to the mark of pos 4
+95	16	6	formel	same		ends in hook with dot, no end wave as in the formeln outlines
+95	19	1	ebenso	same		
+95	19	2	ergibt	same		
+95	19	3	sich	same		comma follows
+95	19	5	die	similar		slanted loop with heavily inked (blotted, possibly retouched) stem, like die p063_l21_w05; a separate short bar directly above it is not accounted for (the i outlines have a top bar but also a foot bar, absent here; not the in outlines)
+95	19	6	formel	same		part of the mark of pos 5 in crop
+95	22	2	ich	different		ink is a long slanted narrow loop crossing the guide line; the ich outline is a small 1-like tick above it; stretches 1+2 together look like the deduktionsgleich outline shown on l10 (p072_l02_w01), pos 2 being its final rising loop
+95	22	3	ist	similar		small z-like mark as in the ist outlines, but sitting right on the guide line, lower than the known outlines
+95	22	4	mit	same		
+95	25	1	ableitbar	similar		long rising stroke ending in a thick knot as known; the knot looks like a narrow loop with thick downstroke (no flag), leading dot not seen; cleaned image speckled
+95	25	2	gesetzen	similar		tick + knot + descender loop agree with the one known outline, but its horizontal tail to the right is not visible in the ink (lower loop faint); comma present
+95	25	4	die	similar		framed crop badly cut (stretch very narrow); in the colour crop a small loop with thick stem like the die outlines stands against the upstroke of the next outline
+95	25	5	formelvariablen	same		cleaned image speckled, colour crop clear
+95	25	7	mit	similar		V-shape with thick left stroke as mit, but with a small flag at the top of the right stroke that the known outlines lack; crop also holds the formula letter A
+95	25	8	drei	same		flag of previous outline in crop corner
+95	25	10	nicht	same		
+95	25	11	in	similar		small z-like mark at the guide line; small and blurred, sits slightly higher than the known outlines
+95	25	14	kommen	similar		arch + end hook agree with the single known outline, but the ink has a long lead-in stroke from below and a distinct v-dip before the arch (more than the known outline shows); thin vertical line crosses the end; period follows; other candidates have no known outline

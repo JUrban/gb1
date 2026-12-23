@@ -1,0 +1,95 @@
+page	line	pos	reading	verdict	better	note
+111	0	1	beziehung	same		judged from the line image: the framed crop is cut short and shows only the longhand heading IV. (bar and dot; the rest is lost in the cleaned image); the outline at the right end of the stretch matches beziehung
+111	0	2	s	different		stretch holds only a tiny raised curl at its right edge (part of a quotation mark?); no s outline, and not zu
+111	0	3	a	different		stretch holds only the raised curl and the low opening quotation mark; nothing like the A-shaped outlines
+111	0	5	ein	different	eins	wave ends in a closed loop at the right and sits above the guide line, as in eins; the ein outlines have no loop (ink is shorter than both)
+111	0	7	mit	same		
+111	0	8	einem	same		slanted stroke at upper left belongs to the preceding outline
+111	0	9	nicht	formula		Gamma-like sign: slanted stem with a serifed horizontal bar at the top, followed by a short dash (same sign-plus-dash pattern as A- on other lines); not the plain slanted stroke of nicht
+111	0	10	die	different		ink is a slanted loop joined to a hump with tail (the shape of the dinge outlines on other sheets of this page), much larger than die; crop also holds the dash, a full stop and the bracket of the page number
+111	3	1	1	same		longhand numeral 1 with closing bracket
+111	3	2	wenn	same		
+111	3	3	alle	same		
+111	3	4	elemente	same		with the cross-stroke at the top of the final upstroke, as in p032_l03_w02
+111	3	5	einer	similar		cannot tell it apart from the second einen outline (p008_l25_w02)
+111	3	6	menge	same		
+111	3	10	zu	same		crop cut at the right; the upper part of the stroke is in the next crop
+111	3	11	einem	same		
+111	3	12	und	same		sits slightly lower than the known outlines
+111	3	13	dem	similar		2-like mark as in dem, but sitting on the guide line; the known dem outlines sit clearly above it
+111	4	1	die	same		
+111	4	2	wir	similar		epsilon-like: small upper bowl plus thick lower bowl; the known wir outlines are a single c-curve
+111	4	3	an	different		plain short straight dash on the guide line (like the hyphen at pos 11); the known an outlines are wavy and thicker and lie lower
+111	4	4	beziehung	same		
+111	4	5	haben	similar		same hook shape but it sits higher (around the guide line); the known haben hooks hang below it
+111	4	6	so	same		
+111	4	7	gehört	same		
+111	4	8	zu	same		plain stroke with bottom loop, no joined hump as in zum; a struck/overwritten blot with a longhand m above it follows at the right edge
+111	4	11	-	similar		short dash on the guide line, a little longer than the known marks; the crop is mostly the right half of a longhand A
+111	4	12	dinge	same		
+111	7	1	formel	same		ink blot before the outline, colon after it
+111	11	1	2	same		longhand numeral 2 with closing bracket
+111	11	2	wird	same		sits higher than the known outlines; the wird and werden outlines look alike (cf. line 18 pos 10)
+111	11	3	der	same		
+111	11	5	einer	same		
+111	11	6	menge	same		
+111	11	7	von	same		crop cuts the angle at the right edge; complete in the line image
+111	11	8	paaren	same		crop also holds the preceding von
+111	11	9	von	same		
+111	11	10	eine	different		ink is a longer outline: a wavy horizontal stroke running into a tall h-like loop; far more than the short dash of eine
+111	11	11	dinge	similar	dingen	after the hump there is an extra small wavelet before the tail, as in the dingen outline; the dinge outlines (and the other dinge on this page) end right after the hump
+111	11	13	die	same		sits lower than the known outlines (end of line); comma before it
+111	12	1	zu	same		stretch too narrow: the crop shows only the lower-left part with the loop; the rest of the stroke is in the next crop
+111	12	2	in	different	einem	a long thin rising stroke that starts on the preceding zu stroke runs into a 2-like curl, as in einem (cf. line 3 pos 11); crop also holds the upper part of zu
+111	12	4	dinge	same		crop also holds the right half of a longhand A
+111	12	6	die	similar		about half the size of the known outlines; slant and loop-on-stem shape as in die
+111	12	7	beziehung	same		the stretch also contains an epsilon-like outline and a dash before it (same shapes as line 4 pos 2-3) that the reading does not account for
+111	12	8	haben	similar		same hook shape but it sits higher than the known haben hooks; the struck-out blot at the right edge is not part of it
+111	12	9	und	same		struck-out blot at the left edge of the crop; the mark sits slightly low
+111	12	11	jedes	same		
+111	12	12	dieser	same		
+111	12	13	dinge	same		
+111	13	1	nur	similar		same strokes (hook, then thick downstroke) but narrower and sitting higher than the known outlines
+111	13	2	in	similar		thick z-like mark as in in, but it is the start of a longer outline (joined to a long rising stroke); crop cut at the right
+111	13	3	einen	different		long rising stroke from a z-like start, ending in a 2-like curl at upper right (the stroke-plus-curl shape of the einem outlines on other sheets), not the wavy tilde of einen
+111	13	4	paare	same		crop also holds the end curl of the preceding outline
+111	13	5	als	same		
+111	13	7	element	same		long plain final upstroke without the cross-stroke seen in elemente on line 3; the two elemente outlines of this row are cut at the top and otherwise look like element
+111	13	8	auf	same		matches the 2nd and 3rd known outlines (small hook on a long slanted stroke); no foot as in the 1st outline or in uf
+111	13	9	so	same		struck-out blot at the right edge of the crop
+111	13	10	gehört	same		the stretch begins with a struck-out blot
+111	13	11	zum	different	zu	plain stroke with bottom loop as in zu; the small raised 2-like mark to its right is detached (same mark as line 3 pos 13), not the joined hump of zum; the reading accounts for only one of the two marks
+111	14	2	ein	same		
+111	14	4	dinge	same		crop also holds the right half of a longhand A
+111	14	5	¤	formula		longhand looped letter (b- or l-like) with comma
+111	14	6	si	different		small flat loop whose top bar runs to the right into a c-shaped stroke (the stretch covers only the left part of that outline); the known si is a larger loop under a high arc; not i either
+111	14	8	die	same		
+111	14	9	dinge	same		
+111	14	10	des	same		raised above the guide line as in des (the es outlines sit on it)
+111	14	11	nach	similar		check-mark start and slanted loop as in nach; crop cut at the right and the outline continues into the next stretch
+111	14	14	die	different	dingen	two-part outline (slanted loop, then a taller narrow loop with a small foot wave), far larger than die; dingen is closer (loop, rise, wavelet) but not a sure match: its second element is a low round hump
+111	14	15	dinge	same		
+111	14	16	sind	same		comma below it
+111	15	1	welche	same		
+111	15	2	zu	same		narrow crop; lower part with the loop shown
+111	15	4	der	different		alpha-like shape: flat loop at the left running into a thick crossing downstroke at the right; not the loop-on-stem form of der; may be a longhand letter
+111	15	5	wir	similar		epsilon-like with two bowls, as at line 4 pos 2; the known wir outlines are a single c-curve
+111	15	7	steht	same		
+111	16	2	axiom	similar		cannot tell the axiom and axiome outlines apart; the stretch starts with a separate dash, and in the colour crop an outline between the opening bracket and the dash is missing from the cleaned line
+111	18	1	nachträge	similar		only one known outline: same check-mark, tall loop and zigzag end, but the end zigzag is wider in the ink; underlined heading like the known one
+111	18	2	1	same		longhand numeral 1 with closing bracket
+111	18	3	ausschaltung	same		
+111	18	4	der	similar		smaller than the known outlines and with a small tick to the left at mid-stem that they lack
+111	18	6	dinge	same		preceded by a dash (after a longhand B) and followed by a full stop
+111	18	7	das	same		e-shaped outline cut at the right edge of the crop, complete in the line image; it sits above the next outline
+111	18	8	paar	same		only one known outline; crop also holds the e of das and quotation marks
+111	18	10	wird	similar		c-mark above the line; cannot tell the wird and werden outlines apart; crop also holds the end of a bracketed formula
+111	20	1	als	same		
+111	20	2	die	same		
+111	20	3	menge	same		the stretch also covers a long bracketed formula after the outline (and the end of die at the left)
+111	21	1	3	different	2	numeral with looped head and base stroke like the 2) outlines, followed by the bracket; not a 3
+111	21	2	die	same		
+111	21	3	identität	same		
+111	21	4	kann	same		
+111	21	6	werden	same		the wird outlines shown on another sheet look the same
+111	21	7	durch	same		matches the 1st and 2nd known outlines (loop plus tall slanted loop); the 3rd known outline is a different shape; colon after it
