@@ -122,6 +122,31 @@ def _finish(results, mpath, out_dir, page_lps=None, scorer=None, blind=False):
     json.dump(dict(page=page, model=mpath, blind=blind, lines=lines), open(f"{out_dir}/{page}.json", "w"), ensure_ascii=False)
 
 
+def realign(dir_, pages, model_path):
+    """After re-ranking (src/htr/rescore.py): word positions and optical support for the lines
+    whose best reading changed."""
+    model = load_model(model_path)
+    scorer = WordScorer(candidate_vocab())
+    n = 0
+    for page in pages:
+        f = f"{dir_}/p{page:03d}.json"
+        if not os.path.exists(f):
+            continue
+        R = json.load(open(f))
+        todo = [l for l in R["lines"] if l.get("stale_positions")]
+        if not todo:
+            continue
+        lps = line_logprobs(model, [f"{ROOT}/data/lines/p{page:03d}/l{l['line']:02d}.png" for l in todo])
+        for l, lp in zip(todo, lps):
+            a = lp.cpu().numpy()
+            l["spans"] = spans_px(a, l["lm_text"], l["w"])
+            l["evidence_hyp"] = scorer.evidence(lp, l["lm_text"]) if l["lm_text"].strip() else []
+            l.pop("stale_positions")
+            n += 1
+        json.dump(R, open(f, "w"), ensure_ascii=False)
+    print("realigned lines:", n)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default=None)
@@ -139,8 +164,12 @@ def main():
                     help="do not use the transcription of a line as language-model context for the next one "
                          "(for evaluation: every line is read as if its neighbours were unread too)")
     ap.add_argument("--workers", type=int, default=8)
+    ap.add_argument("--realign", action="store_true", help="only refresh positions and optical support of re-ranked lines in --out")
     args = ap.parse_args()
     pages = list(range(1, 126)) if args.pages == "all" else [int(x) for x in args.pages.split(",")]
+    if args.realign:
+        realign(args.out, pages, args.model)
+        return
     if args.folds:
         F = json.load(open(args.folds))
         mfp = lambda p: F["models"][F["page_model"][str(p)]]
