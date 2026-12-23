@@ -1,0 +1,508 @@
+id	kind	page	lines	after	before	align	text	left	right	machine	note
+U0001	line	1	p001_l15			hand					"completely struck-out false start, no tokens (same two outlines as ""Dieser Gedanke"" at the top of p. 2)"
+U0002	doubtful	2	p002_l07			hand	müsse	Hilfe eines logischen Kalküls	das logische Schliessen sehr		
+U0003	doubtful	3	p003_l10			auto	schülerisch	mathematischen Logik tatsächlich etwa	waren . Man erfreute		
+U0004	line	6	p006_l02			hand					struck-out draft of the horse example (shorthand with 5), not in the transcription
+U0005	line	6	p006_l03			hand					struck-out interlinear correction belonging to the draft in line 2
+U0006	line	6	p006_l04			hand					"""11 Füsse“"" = end of the abandoned draft sentence of line 2 (not struck, but no tokens; 21-22 are in line 7)"
+U0007	line	6	p006_l06			hand					second struck-out draft of the example (with 5 ... 8), not in the transcription
+U0008	doubtful	11	p011_l09			hand	wir	wahr “ , wenn	die Wahrheitswerte eintragen .		
+U0009	doubtful	11	p011_l10			hand	diese	eintragen . Wenn umgekehrt	der Fall ist ,		
+U0010	formula	11	p011_l15			hand					"rows ""B( - - - )"" and the dot of the array, part of token 86 (cannot be assigned twice)"
+U0011	formula	11	p011_l16			hand					"last row ""C( ---- )"" of the array, part of token 86"
+U0012	gap	12		p012_l03	p012_l04	auto		von $…$ folgt .	Auf diese Weise lässt		
+U0013	doubtful	12	p012_l17			auto	Dann	identische Formel darstellen .	auch umgekehrt für jede		
+U0014	line	12	p012_l20			auto					auto: no tokens assigned
+U0015	gap	13		p013_l24	p013_end	auto		in einem Punkt .			
+U0016	gap	14		p014_l00	p014_l00	auto			Andere Verifikation : Schlussprinzip		
+U0017	line	14	p014_l03			auto					auto: no tokens assigned
+U0018	line	14	p014_l04			auto					auto: no tokens assigned
+U0019	line	14	p014_l07			auto					auto: no tokens assigned
+U0020	line	14	p014_l09			auto					auto: no tokens assigned
+U0021	line	14	p014_l12			auto					auto: no tokens assigned
+U0022	line	14	p014_l17			auto					auto: no tokens assigned
+U0023	line	14	p014_l18			auto					auto: no tokens assigned
+U0024	gap	15		p015_l01	p015_l01	auto		Nachtrag :	Entsprechendes Dual für disjunktive		
+U0025	gap	15		p015_l18	p015_end	auto		. Einsetzung . Schlußschema			
+U0026	doubtful	16	p016_l10			auto	lauter	. Ersetzbarkeit der drei	durch die eine $…$		
+U0027	gap	16		p016_l22	p016_end	auto		, ferner von Nicod			
+U0028	line	18	p018_l00			auto					auto: no tokens assigned
+U0029	line	18	p018_l06			auto					auto: no tokens assigned
+U0030	line	18	p018_l07			auto					auto: no tokens assigned
+U0031	line	19	p019_l00			auto					auto: no tokens assigned
+U0032	line	19	p019_l01			auto					auto: no tokens assigned
+U0033	gap	19		p019_l20	p019_end	auto		liefert nun $…$ .			
+U0034	gap	20		p020_l00	p020_l00	auto			Ausdehnung auf endlich viele		
+U0035	gap	20		p020_l18	p020_end	auto		für die Negation .			
+U0036	line	26	p026_l00			auto					auto: no tokens assigned
+U0037	line	26	p026_l06			auto					auto: no tokens assigned
+U0038	line	26	p026_l11			auto					auto: no tokens assigned
+U0039	line	26	p026_l18			auto					auto: no tokens assigned
+U0040	gap	26		p026_l33	p026_l33	auto		$…$ aus $…$ :			
+U0041	line	27	p027_l00			auto					auto: no tokens assigned
+U0042	line	27	p027_l01			auto					auto: no tokens assigned
+U0043	line	27	p027_l03			auto					auto: no tokens assigned
+U0044	line	27	p027_l07			auto					auto: no tokens assigned
+U0045	line	27	p027_l09			auto					auto: no tokens assigned
+U0046	line	27	p027_l13			auto					auto: no tokens assigned
+U0047	line	27	p027_l14			auto					auto: no tokens assigned
+U0048	line	27	p027_l15			auto					auto: no tokens assigned
+U0049	line	27	p027_l16			auto					auto: no tokens assigned
+U0050	line	27	p027_l17			auto					auto: no tokens assigned
+U0051	line	27	p027_l18			auto					auto: no tokens assigned
+U0052	line	27	p027_l19			auto					auto: no tokens assigned
+U0053	line	28	p028_l00			auto					auto: no tokens assigned
+U0054	line	28	p028_l02			auto					auto: no tokens assigned
+U0055	line	28	p028_l08			auto					auto: no tokens assigned
+U0056	gap	28		p028_l22	p028_end	auto		Formel $…$ entbehrlich ?			
+U0057	gap	29		p029_l26	p029_end	auto		stets = 0 ?			
+U0058	doubtful	32	p032_l06			auto	den	des Kettenschlusses . In	betrachteten Beispiel erhalten wir		
+U0059	gap	33		p033_l00	p033_l01	auto		Beispiel :	Vermehrung trivialer Obersätze :		
+U0060	gap	33		p033_l03	p033_l04	auto		Vermehrung trivialer Obersätze :	Hier konnte allerdings $…$		
+U0061	gap	34	p034_l00	p034_l00	p034_l01	auto			Lassen wir nun Komplexe		
+U0062	line	34	p034_l00			auto					auto: no tokens assigned
+U0063	line	34	p034_l02			auto					auto: no tokens assigned
+U0064	line	34	p034_l03			auto					auto: no tokens assigned
+U0065	line	34	p034_l05			auto					auto: no tokens assigned
+U0066	line	34	p034_l06			auto					auto: no tokens assigned
+U0067	line	34	p034_l07			auto					auto: no tokens assigned
+U0068	line	34	p034_l08			auto					auto: no tokens assigned
+U0069	line	34	p034_l09			auto					auto: no tokens assigned
+U0070	line	34	p034_l11			auto					auto: no tokens assigned
+U0071	line	34	p034_l12			auto					auto: no tokens assigned
+U0072	line	34	p034_l13			auto					auto: no tokens assigned
+U0073	line	34	p034_l14			auto					auto: no tokens assigned
+U0074	line	34	p034_l15			auto					auto: no tokens assigned
+U0075	line	34	p034_l17			auto					auto: no tokens assigned
+U0076	line	34	p034_l18			auto					auto: no tokens assigned
+U0077	line	34	p034_l19			auto					auto: no tokens assigned
+U0078	line	34	p034_l21			auto					auto: no tokens assigned
+U0079	line	34	p034_l30			auto					auto: no tokens assigned
+U0080	line	34	p034_l31			auto					auto: no tokens assigned
+U0081	line	34	p034_l32			auto					auto: no tokens assigned
+U0082	line	35	p035_l06			auto					auto: no tokens assigned
+U0083	line	35	p035_l07			auto					auto: no tokens assigned
+U0084	line	35	p035_l08			auto					auto: no tokens assigned
+U0085	gap	35	p035_l26	p035_l25	p035_end	auto		das . Beispiel .			
+U0086	line	35	p035_l26			auto					auto: no tokens assigned
+U0087	line	36	p036_l00			auto					auto: no tokens assigned
+U0088	line	36	p036_l01			auto					auto: no tokens assigned
+U0089	line	36	p036_l02			auto					auto: no tokens assigned
+U0090	line	36	p036_l03			auto					auto: no tokens assigned
+U0091	line	36	p036_l05			auto					auto: no tokens assigned
+U0092	line	36	p036_l06			auto					auto: no tokens assigned
+U0093	line	36	p036_l07			auto					auto: no tokens assigned
+U0094	line	36	p036_l08			auto					auto: no tokens assigned
+U0095	line	36	p036_l09			auto					auto: no tokens assigned
+U0096	line	36	p036_l10			auto					auto: no tokens assigned
+U0097	line	36	p036_l11			auto					auto: no tokens assigned
+U0098	line	36	p036_l12			auto					auto: no tokens assigned
+U0099	line	36	p036_l13			auto					auto: no tokens assigned
+U0100	line	36	p036_l14			auto					auto: no tokens assigned
+U0101	line	36	p036_l15			auto					auto: no tokens assigned
+U0102	line	36	p036_l16			auto					auto: no tokens assigned
+U0103	line	36	p036_l17			auto					auto: no tokens assigned
+U0104	line	36	p036_l18			auto					auto: no tokens assigned
+U0105	line	36	p036_l19			auto					auto: no tokens assigned
+U0106	line	36	p036_l20			auto					auto: no tokens assigned
+U0107	line	36	p036_l21			auto					auto: no tokens assigned
+U0108	line	36	p036_l22			auto					auto: no tokens assigned
+U0109	line	36	p036_l23			auto					auto: no tokens assigned
+U0110	line	36	p036_l24			auto					auto: no tokens assigned
+U0111	line	36	p036_l25			auto					auto: no tokens assigned
+U0112	line	36	p036_l26			auto					auto: no tokens assigned
+U0113	line	36	p036_l27			auto					auto: no tokens assigned
+U0114	line	36	p036_l28			auto					auto: no tokens assigned
+U0115	line	36	p036_l30			auto					auto: no tokens assigned
+U0116	line	36	p036_l32			auto					auto: no tokens assigned
+U0117	line	36	p036_l33			auto					auto: no tokens assigned
+U0118	line	36	p036_l34			auto					auto: no tokens assigned
+U0119	line	36	p036_l35			auto					auto: no tokens assigned
+U0120	line	36	p036_l36			auto					auto: no tokens assigned
+U0121	line	36	p036_l37			auto					auto: no tokens assigned
+U0122	gap	36		p036_l38	p036_l38	auto		Ausschaltung abgeleiteter Obersätze .			
+U0123	line	36	p036_l39			auto					auto: no tokens assigned
+U0124	line	36	p036_l40			auto					auto: no tokens assigned
+U0125	line	36	p036_l41			auto					auto: no tokens assigned
+U0126	line	36	p036_l42			auto					auto: no tokens assigned
+U0127	line	36	p036_l43			auto					auto: no tokens assigned
+U0128	line	36	p036_l44			auto					auto: no tokens assigned
+U0129	line	36	p036_l45			auto					auto: no tokens assigned
+U0130	formula	37	p037_l04			hand					"""rs -> u"" (inside GAP 32)"
+U0131	gap	37	p037_l04 p037_l05 p037_l06 p037_l07 p037_l08 p037_l09 p037_l10	p037_l03	p037_l12	hand		ursprünglichen Anwendung vor .	Vorteil der direkte Fortsetzung		
+U0132	formula	37	p037_l05			hand					"""st -> v"""
+U0133	formula	37	p037_l06			hand					"""uv -> w"" with inference stroke"
+U0134	formula	37	p037_l07			hand					"""rst -> w"""
+U0135	formula	37	p037_l08			hand					"""ab -> r"""
+U0136	formula	37	p037_l09			hand					"""bcd -> s"""
+U0137	formula	37	p037_l10			hand					"""cd -> t"""
+U0138	gap	38		p038_l02	p038_l03	auto		Unendlich viele Elemente $…$	Das abgeschlossene Satzsystem lautet		
+U0139	gap	38		p038_l04	p038_l05	auto		abgeschlossene Satzsystem lautet :	2 ) Triviale Sätze		
+U0140	line	38	p038_l19			auto					auto: no tokens assigned
+U0141	gap	38		p038_l22	p038_end	auto		System von unabhängige Axiome			
+U0142	line	39	p039_l10			hand					"not in the transcription (no gap token): ""<sign> a_k dieser Ding gehören .. , für k >= 6 .. auch erfüllt, weil"""
+U0143	doubtful	39	p039_l11			hand	Ebenso	dieser Dinge gehört .	sind die Axiome $…$		
+U0144	formula	39	p039_l16			hand					gap: a_{p/q} -> a_{p'/q'} | p/q < p'/q' ; also contains ~4 shorthand signs (für ... ) not transcribed
+U0145	gap	39	p039_l16 p039_l17 p039_l18	p039_l14	p039_l19	hand		$…$ von London .	Hier bleiben bei dem		
+U0146	formula	39	p039_l17			hand					gap: a_{3/4} -> a_{7/8}
+U0147	formula	39	p039_l18			hand					gap: the index 7/8 of line 17
+U0148	line	39	p039_l20			hand					second outline (-verfahren) of token 140, which is assigned to line 19 (a token cannot be given twice)
+U0149	line	40	p040_l00			auto					auto: no tokens assigned
+U0150	gap	40		p040_l02	p040_l03	auto		Unabhängiges Axiomensystem .	Frage , ob es		
+U0151	doubtful	40	p040_l10			auto	Vertauschung	immer möglich ist durch	auf die Evidenz ein		
+U0152	doubtful	40	p040_l12			auto	Evidenz	durch Vertauschung auf die	ein unabhängiges Axiomsystem herzustellen		
+U0153	gap	41		p041_l22	p041_l22	auto		Wert ist $…$ .	Bemerkung : Die Unabhängigkeit		
+U0154	gap	42		p042_l12	p042_l12	auto		$…$ Nämlich setzen wir	Es besteht also in		
+U0155	gap	42		p042_l12	p042_l12	auto		$…$ Nämlich setzen wir	Es besteht also in		
+U0156	gap	44		p044_l00	p044_l00	auto			Deutung unseres Kalküls als		
+U0157	formula	45	p045_l08			hand					"only the negation bar: last symbol of formula token 57, whose other symbols ""&, v,"" are on line 9"
+U0158	gap	46		p046_l26	p046_end	auto		die Negation von $…$			
+U0159	line	47	p047_l21			auto					auto: no tokens assigned
+U0160	gap	47		p047_l23	p047_end	auto		man $…$ Fälle .			
+U0161	line	48	p048_l00			auto					auto: no tokens assigned
+U0162	line	48	p048_l01			auto					auto: no tokens assigned
+U0163	gap	48		p048_l06	p048_l07	auto		bleiben folgende 6 Möglichkeiten	Wie können nun aus		
+U0164	line	48	p048_l08			auto					auto: no tokens assigned
+U0165	line	48	p048_l09			auto					auto: no tokens assigned
+U0166	line	48	p048_l13			auto					auto: no tokens assigned
+U0167	line	48	p048_l17			auto					auto: no tokens assigned
+U0168	line	48	p048_l18			auto					auto: no tokens assigned
+U0169	gap	48		p048_l24	p048_end	auto		Figuren abgeleitet werden ?			
+U0170	gap	49		p049_l00	p049_end	auto					
+U0171	line	50	p050_l01			auto					auto: no tokens assigned
+U0172	line	50	p050_l02			auto					auto: no tokens assigned
+U0173	line	50	p050_l03			auto					auto: no tokens assigned
+U0174	line	50	p050_l04			auto					auto: no tokens assigned
+U0175	line	50	p050_l07			auto					auto: no tokens assigned
+U0176	gap	50		p050_l10	p050_l11	auto		so die 4 Möglichkeiten	Bei Aristoteles kommen noch		
+U0177	line	50	p050_l13			auto					auto: no tokens assigned
+U0178	line	50	p050_l14			auto					auto: no tokens assigned
+U0179	line	50	p050_l17			auto					auto: no tokens assigned
+U0180	line	50	p050_l20			auto					auto: no tokens assigned
+U0181	line	50	p050_l21			auto					auto: no tokens assigned
+U0182	line	50	p050_l25			auto					auto: no tokens assigned
+U0183	gap	50		p050_l28	p050_end	auto		Schluss $…$ $…$ ZB			
+U0184	formula	51	p051_l02			hand					"""M -> P ... -(M & P-bar)"" (GAP 2)"
+U0185	formula	51	p051_l04			hand					"""+(S & P-bar)  +(S & P-bar)"""
+U0186	gap	51	p051_l04 p051_l05 p051_l06 p051_l07 p051_l08 p051_l09 p051_l10 p051_l11 p051_l12 p051_l13 p051_l14	p051_l03	p051_l15	hand		Ableitung von	Schlussweise nach Leibniz .		
+U0187	formula	51	p051_l05			hand					"""-(M & S & P-bar)"""
+U0188	formula	51	p051_l06			hand					"struck-out formula ""(M&S&P-bar) v (M&S&P)"""
+U0189	formula	51	p051_l07			hand					"cancelled ""+ A"" and an opening bracket (the shorthand that follows it is in no segmented line)"
+U0190	formula	51	p051_l08			hand					""": -(A & B)   -(A & B)"""
+U0191	formula	51	p051_l09			hand					"""+(A)"""
+U0192	formula	51	p051_l10			hand					"""A"""
+U0193	formula	51	p051_l11			hand					"""+(A & B-bar)   -(A & B-bar)"" with inference strokes"
+U0194	formula	51	p051_l12			hand					"""-(A & B) , +(A & B)"" with fence curve"
+U0195	formula	51	p051_l13			hand					"""-(A) . )"""
+U0196	formula	51	p051_l14			hand					"""+ A"""
+U0197	doubtful	51	p051_l28			hand	also	Bezeichnung für Variablenwerte ,	für variable Funktionen ,		
+U0198	doubtful	54	p054_l11			auto	entgegen	identische Formel . Hier	wir aus der identischen		
+U0199	line	55	p055_l00			auto					auto: no tokens assigned
+U0200	line	55	p055_l02			auto					auto: no tokens assigned
+U0201	line	55	p055_l16			auto					auto: no tokens assigned
+U0202	line	55	p055_l17			auto					auto: no tokens assigned
+U0203	line	55	p055_l20			auto					auto: no tokens assigned
+U0204	line	55	p055_l21			auto					auto: no tokens assigned
+U0205	gap	55		p055_l24	p055_l25	auto		und $…$ “ .	Vereinfachungen :		
+U0206	gap	55		p055_l26	p055_end	auto		“ . Vereinfachungen :			
+U0207	gap	56		p056_l01	p056_l01	auto		ist zu beweisen :	Können wir also ableiten		
+U0208	gap	56		p056_l08	p056_l09	auto		wir $…$ Hierzu folgendes	Nunmehr erhalten wir (		
+U0209	gap	56		p056_l23	p056_l23	auto		9 ) ) :	durch Kettenschluss		
+U0210	gap	57		p057_l00	p057_l00	auto			Wenn wir auch die		
+U0211	gap	57		p057_l21	p057_end	auto		Neutrale Variablen . $…$			
+U0212	doubtful	58	p058_l02			auto	doch	Nun sind wir aber	nicht mit der Formalisierung		
+U0213	doubtful	58	p058_l23			auto	und	Urteil ? ? Vorderglied	das ? ? allgemeine		
+U0214	gap	58		p058_l27	p058_end	auto		? ? allgemeine Urteil			
+U0215	line	59	p059_l00			auto					auto: no tokens assigned
+U0216	line	59	p059_l01			auto					auto: no tokens assigned
+U0217	gap	59	p059_l03	p059_l02	p059_l04	auto		blurred	Regel der Umbenennung der		
+U0218	line	59	p059_l03			auto					auto: no tokens assigned
+U0219	line	59	p059_l05			auto					auto: no tokens assigned
+U0220	line	59	p059_l07			auto					auto: no tokens assigned
+U0221	line	59	p059_l08			auto					auto: no tokens assigned
+U0222	line	59	p059_l09			auto					auto: no tokens assigned
+U0223	line	59	p059_l10			auto					auto: no tokens assigned
+U0224	line	59	p059_l11			auto					auto: no tokens assigned
+U0225	line	59	p059_l12			auto					auto: no tokens assigned
+U0226	line	59	p059_l13			auto					auto: no tokens assigned
+U0227	line	59	p059_l14			auto					auto: no tokens assigned
+U0228	line	59	p059_l16			auto					auto: no tokens assigned
+U0229	line	59	p059_l17			auto					auto: no tokens assigned
+U0230	line	59	p059_l18			auto					auto: no tokens assigned
+U0231	line	59	p059_l20			auto					auto: no tokens assigned
+U0232	line	59	p059_l21			auto					auto: no tokens assigned
+U0233	line	59	p059_l22			auto					auto: no tokens assigned
+U0234	line	59	p059_l23			auto					auto: no tokens assigned
+U0235	line	59	p059_l26			auto					auto: no tokens assigned
+U0236	gap	59	p059_l26 p059_l27	p059_l25	p059_end	auto		Umbenennung der gebundenen Variablen			
+U0237	line	59	p059_l27			auto					auto: no tokens assigned
+U0238	line	61	p061_l00			auto					auto: no tokens assigned
+U0239	line	61	p061_l01			auto					auto: no tokens assigned
+U0240	line	61	p061_l03			auto					auto: no tokens assigned
+U0241	line	61	p061_l04			auto					auto: no tokens assigned
+U0242	line	61	p061_l06			auto					auto: no tokens assigned
+U0243	gap	61	p061_l06 p061_l07 p061_l08	p061_l05	p061_l09	auto		Einfachste Ableitung	Aber nicht nur Schlussverfahren		
+U0244	line	61	p061_l07			auto					auto: no tokens assigned
+U0245	line	61	p061_l08			auto					auto: no tokens assigned
+U0246	line	61	p061_l10			auto					auto: no tokens assigned
+U0247	line	61	p061_l18			auto					auto: no tokens assigned
+U0248	gap	61		p061_l21	p061_end	auto		Beweisbarkeit der Formeln .			
+U0249	line	62	p062_l00			auto					auto: no tokens assigned
+U0250	gap	62		p062_l01	p062_l02	auto		Vertauschungsformeln	Allgemeine Bemerkung über die		
+U0251	line	63	p063_l00			auto					auto: no tokens assigned
+U0252	doubtful	64	p064_l14			hand	Sprache	noch des näheren zur	kommen . Vorläufig wollen		
+U0253	doubtful	64	p064_l15			hand	Vorläufig	zur Sprache kommen .	wollen wir uns erst		
+U0254	formula	65	p065_l12			hand					"struck-out ""von A -> B"" (cancelled, not in transcription)"
+U0255	line	65	p065_l26			hand					"struck-out ""4) ..."" (cancelled, not in transcription)"
+U0256	gap	66		p066_l25	p066_end	auto		Umbenennung $…$ Ferner :			
+U0257	gap	67		p067_l00	p067_l00	auto			Übergang von $…$ zu		
+U0258	gap	67		p067_l20	p067_end	auto		zulässig . Beispiel :			
+U0259	gap	68		p068_l23	p068_end	auto		. Wir werden ableiten			
+U0260	gap	69		p069_l07	p069_l08	auto		solchen des Aussagenkalküls .	Ebenso für die Seinszeichen		
+U0261	line	70	p070_l00			auto					auto: no tokens assigned
+U0262	gap	70	p070_l00 p070_l01	p070_l00	p070_l02	auto			Entsprechendes für die Äquivalenz		
+U0263	line	70	p070_l01			auto					auto: no tokens assigned
+U0264	line	70	p070_l03			auto					auto: no tokens assigned
+U0265	line	70	p070_l04			auto					auto: no tokens assigned
+U0266	line	70	p070_l05			auto					auto: no tokens assigned
+U0267	line	70	p070_l06			auto					auto: no tokens assigned
+U0268	line	70	p070_l09			auto					auto: no tokens assigned
+U0269	line	70	p070_l10			auto					auto: no tokens assigned
+U0270	line	70	p070_l12			auto					auto: no tokens assigned
+U0271	line	70	p070_l13			auto					auto: no tokens assigned
+U0272	line	70	p070_l15			auto					auto: no tokens assigned
+U0273	line	70	p070_l16			auto					auto: no tokens assigned
+U0274	line	70	p070_l17			auto					auto: no tokens assigned
+U0275	line	70	p070_l18			auto					auto: no tokens assigned
+U0276	line	70	p070_l19			auto					auto: no tokens assigned
+U0277	line	70	p070_l20			auto					auto: no tokens assigned
+U0278	line	71	p071_l00			auto					auto: no tokens assigned
+U0279	line	71	p071_l01			auto					auto: no tokens assigned
+U0280	line	71	p071_l12			auto					auto: no tokens assigned
+U0281	line	71	p071_l23			auto					auto: no tokens assigned
+U0282	line	71	p071_l24			auto					auto: no tokens assigned
+U0283	gap	71		p071_l26	p071_end	auto		symmetrisch , transitiv .			
+U0284	gap	72		p072_l28	p072_end	auto		regeln der Überführbarkeit .			
+U0285	gap	73		p073_l00	p073_end	auto					
+U0286	line	74	p074_l00			auto					auto: no tokens assigned
+U0287	line	74	p074_l01			auto					auto: no tokens assigned
+U0288	line	74	p074_l02			auto					auto: no tokens assigned
+U0289	line	74	p074_l08			auto					auto: no tokens assigned
+U0290	line	74	p074_l14			auto					auto: no tokens assigned
+U0291	line	74	p074_l15			auto					auto: no tokens assigned
+U0292	line	74	p074_l18			auto					auto: no tokens assigned
+U0293	line	74	p074_l19			auto					auto: no tokens assigned
+U0294	line	74	p074_l20			auto					auto: no tokens assigned
+U0295	line	74	p074_l21			auto					auto: no tokens assigned
+U0296	line	74	p074_l32			auto					auto: no tokens assigned
+U0297	line	74	p074_l33			auto					auto: no tokens assigned
+U0298	gap	74		p074_l34	p074_end	auto		Allzeichen bzw Einszeichen .			
+U0299	line	75	p075_l08			auto					auto: no tokens assigned
+U0300	gap	75		p075_l09	p075_l10	auto		bzw Seinszeichen . ZB	Negation . Anwendung auf		
+U0301	gap	75		p075_l11	p075_l12	auto		. ZB Negation .	Anwendung auf mehrere voran		
+U0302	gap	75		p075_l17	p075_l18	auto		voran stehende Zeihen :	Herstellung der Normalform .		
+U0303	line	75	p075_l21			auto					auto: no tokens assigned
+U0304	gap	76		p076_l11	p076_l12	auto		Übergang von $…$ zu	2 . ) Gegenseitige		
+U0305	gap	76	p076_l18	p076_l17	p076_l19	auto		Gegenseitige Ableitbarkeit „ Deduktionsgleichheit	3 . ) Überführbarkeit		
+U0306	line	76	p076_l18			auto					auto: no tokens assigned
+U0307	gap	76		p076_l29	p076_end	auto		der Äquivalenz . )			
+U0308	line	77	p077_l00			auto					auto: no tokens assigned
+U0309	line	77	p077_l01			auto					auto: no tokens assigned
+U0310	line	77	p077_l02			auto					auto: no tokens assigned
+U0311	line	77	p077_l03			auto					auto: no tokens assigned
+U0312	line	77	p077_l04			auto					auto: no tokens assigned
+U0313	line	77	p077_l05			auto					auto: no tokens assigned
+U0314	line	77	p077_l09			auto					auto: no tokens assigned
+U0315	line	77	p077_l10			auto					auto: no tokens assigned
+U0316	line	77	p077_l11			auto					auto: no tokens assigned
+U0317	line	77	p077_l13			auto					auto: no tokens assigned
+U0318	line	77	p077_l14			auto					auto: no tokens assigned
+U0319	line	77	p077_l16			auto					auto: no tokens assigned
+U0320	line	77	p077_l18			auto					auto: no tokens assigned
+U0321	line	77	p077_l19			auto					auto: no tokens assigned
+U0322	gap	78		p078_l00	p078_end	auto					
+U0323	line	79	p079_l00			auto					auto: no tokens assigned
+U0324	line	79	p079_l01			auto					auto: no tokens assigned
+U0325	gap	79		p079_l13	p079_l14	auto		durch vorgesetzte Zeichen .	2 ) 3 )		
+U0326	line	80	p080_l00			auto					auto: no tokens assigned
+U0327	line	80	p080_l01			auto					auto: no tokens assigned
+U0328	line	80	p080_l02			auto					auto: no tokens assigned
+U0329	line	80	p080_l05			auto					auto: no tokens assigned
+U0330	line	80	p080_l09			auto					auto: no tokens assigned
+U0331	line	80	p080_l10			auto					auto: no tokens assigned
+U0332	line	80	p080_l12			auto					auto: no tokens assigned
+U0333	line	80	p080_l14			auto					auto: no tokens assigned
+U0334	line	80	p080_l16			auto					auto: no tokens assigned
+U0335	line	80	p080_l17			auto					auto: no tokens assigned
+U0336	line	80	p080_l19			auto					auto: no tokens assigned
+U0337	gap	80		p080_l20	p080_end	auto		Beziehung $…$ . $…$			
+U0338	gap	81		p081_l00	p081_l00	auto			Geometrische Axiome . $…$		
+U0339	gap	82		p082_l00	p082_l00	auto			Einteilung in deduktionsgleiche Formeln		
+U0340	gap	82		p082_l03	p082_l04	auto		- zählig identisch .	Heuristische Überlegung : Da		
+U0341	line	82	p082_l08			auto					auto: no tokens assigned
+U0342	gap	83		p083_l14	p083_l14	auto		. Zunächst Beispiel :	Nun allgemeine Überlegung :		
+U0343	doubtful	84	p084_l06			hand	eg	ist , wenn $…$	eine Anzahl ist .		
+U0344	formula	84	p084_l14			hand					"second half of formula token 138: ""--> (x) A(x)"" (with a struck-out ""(Ex)"")"
+U0345	formula	84	p084_l16			hand					"second half of formula token 139: ""--> A_1 & A_2"""
+U0346	gap	86		p086_l00	p086_end	auto					
+U0347	gap	87		p087_l00	p087_l00	auto			Andrerseits aber : Wäre		
+U0348	doubtful	91	p091_l01			hand	würden	Wir	nun entsprechend dem Fall		
+U0349	doubtful	91	p091_l07			hand	da	dass jede beweisbare Formel	endlichen identisch ist .		
+U0350	doubtful	91	p091_l19			hand	Schritten	Schlußschema . Bei den	für $…$ $…$ $…$		
+U0351	line	92	p092_l18			hand					"NOT in transcription: ""(?) . Ableitbarkeit von A_1 & ... & A_k --> S."" (shorthand + formula)"
+U0352	line	93	p093_l00			auto					auto: no tokens assigned
+U0353	line	93	p093_l01			auto					auto: no tokens assigned
+U0354	line	93	p093_l02			auto					auto: no tokens assigned
+U0355	line	93	p093_l04			auto					auto: no tokens assigned
+U0356	line	93	p093_l05			auto					auto: no tokens assigned
+U0357	line	93	p093_l07			auto					auto: no tokens assigned
+U0358	gap	93	p093_l07 p093_l08 p093_l09 p093_l10 p093_l11 p093_l12 p093_l13 p093_l14 p093_l15 p093_l16 p093_l17 p093_l18 p093_l19 p093_l20 p093_l21 p093_l22 p093_l23	p093_l06	p093_end	auto		Beispiel :			
+U0359	line	93	p093_l08			auto					auto: no tokens assigned
+U0360	line	93	p093_l09			auto					auto: no tokens assigned
+U0361	line	93	p093_l10			auto					auto: no tokens assigned
+U0362	line	93	p093_l11			auto					auto: no tokens assigned
+U0363	line	93	p093_l12			auto					auto: no tokens assigned
+U0364	line	93	p093_l13			auto					auto: no tokens assigned
+U0365	line	93	p093_l14			auto					auto: no tokens assigned
+U0366	line	93	p093_l15			auto					auto: no tokens assigned
+U0367	line	93	p093_l16			auto					auto: no tokens assigned
+U0368	line	93	p093_l17			auto					auto: no tokens assigned
+U0369	line	93	p093_l18			auto					auto: no tokens assigned
+U0370	line	93	p093_l19			auto					auto: no tokens assigned
+U0371	line	93	p093_l20			auto					auto: no tokens assigned
+U0372	line	93	p093_l21			auto					auto: no tokens assigned
+U0373	line	93	p093_l22			auto					auto: no tokens assigned
+U0374	line	93	p093_l23			auto					auto: no tokens assigned
+U0375	gap	94		p094_l00	p094_l00	auto			Allgemeine Bemerkung : Wenn		
+U0376	gap	94		p094_l24	p094_end	auto		Satz für Erfüllbarkeit .			
+U0377	line	95	p095_l00			auto					auto: no tokens assigned
+U0378	line	95	p095_l09			auto					auto: no tokens assigned
+U0379	line	95	p095_l13			auto					auto: no tokens assigned
+U0380	gap	95		p095_l25	p095_end	auto		Skolem . Hilfsbetrachtung :			
+U0381	gap	96		p096_l00	p096_l00	auto			So können sukzessiv alle		
+U0382	line	98	p098_l00			auto					auto: no tokens assigned
+U0383	line	98	p098_l01			auto					auto: no tokens assigned
+U0384	gap	98		p098_l03	p098_l04	auto		Beispiel :	Anwendung des Skolemschen Hilfssatzes		
+U0385	line	98	p098_l05			auto					auto: no tokens assigned
+U0386	line	98	p098_l06			auto					auto: no tokens assigned
+U0387	line	98	p098_l07			auto					auto: no tokens assigned
+U0388	line	98	p098_l08			auto					auto: no tokens assigned
+U0389	line	98	p098_l10			auto					auto: no tokens assigned
+U0390	line	98	p098_l11			auto					auto: no tokens assigned
+U0391	line	98	p098_l12			auto					auto: no tokens assigned
+U0392	line	98	p098_l13			auto					auto: no tokens assigned
+U0393	line	98	p098_l14			auto					auto: no tokens assigned
+U0394	line	98	p098_l15			auto					auto: no tokens assigned
+U0395	line	98	p098_l16			auto					auto: no tokens assigned
+U0396	line	98	p098_l18			auto					auto: no tokens assigned
+U0397	line	98	p098_l20			auto					auto: no tokens assigned
+U0398	line	99	p099_l00			auto					auto: no tokens assigned
+U0399	line	99	p099_l02			auto					auto: no tokens assigned
+U0400	line	99	p099_l04			auto					auto: no tokens assigned
+U0401	line	99	p099_l06			auto					auto: no tokens assigned
+U0402	line	99	p099_l07			auto					auto: no tokens assigned
+U0403	line	99	p099_l08			auto					auto: no tokens assigned
+U0404	line	99	p099_l10			auto					auto: no tokens assigned
+U0405	line	99	p099_l12			auto					auto: no tokens assigned
+U0406	line	99	p099_l13			auto					auto: no tokens assigned
+U0407	line	99	p099_l15			auto					auto: no tokens assigned
+U0408	line	99	p099_l18			auto					auto: no tokens assigned
+U0409	line	99	p099_l20			auto					auto: no tokens assigned
+U0410	gap	99	p099_l20 p099_l21 p099_l22	p099_l19	p099_end	auto		Betrachtung eines Beispiels :			
+U0411	line	99	p099_l21			auto					auto: no tokens assigned
+U0412	line	99	p099_l22			auto					auto: no tokens assigned
+U0413	gap	100	p100_l00	p100_l00	p100_l01	auto			Satz über Erfüllbarkeit im		
+U0414	line	100	p100_l00			auto					auto: no tokens assigned
+U0415	doubtful	101	p101_l15			auto	weniger	einstelligen Prädikatenkalküls . Bei	als 4 Individuen stimmt		
+U0416	gap	101		p101_l16	p101_l17	auto		mehr . Beispiel :	Hinzunahme der Identität .		
+U0417	gap	101		p101_l17	p101_end	auto		Hinzunahme der Identität .			
+U0418	gap	102		p102_l00	p102_l00	auto			Noch einmal erinnern an		
+U0419	line	103	p103_l00			auto					auto: no tokens assigned
+U0420	line	103	p103_l01			auto					auto: no tokens assigned
+U0421	line	103	p103_l02			auto					auto: no tokens assigned
+U0422	line	103	p103_l03			auto					auto: no tokens assigned
+U0423	line	103	p103_l06			auto					auto: no tokens assigned
+U0424	line	103	p103_l07			auto					auto: no tokens assigned
+U0425	line	103	p103_l08			auto					auto: no tokens assigned
+U0426	line	103	p103_l10			auto					auto: no tokens assigned
+U0427	line	103	p103_l12			auto					auto: no tokens assigned
+U0428	line	103	p103_l13			auto					auto: no tokens assigned
+U0429	line	103	p103_l17			auto					auto: no tokens assigned
+U0430	gap	103		p103_l19	p103_l20	auto		ist kategorisch , wenn	Axiomensystem der Mengenlehre		
+U0431	line	103	p103_l21			auto					auto: no tokens assigned
+U0432	line	103	p103_l23			auto					auto: no tokens assigned
+U0433	gap	104		p104_l06	p104_l06	auto		für $…$ einzusetzen :	Mit allem bisherigen kommt		
+U0434	gap	104		p104_l11	p104_l12	auto		hinüber . Unendlichkeitsaxiom :	Axiome erster Stufe !		
+U0435	gap	104		p104_l14	p104_l14	auto		Axiome erster Stufe !	Dann ( heuristisch )		
+U0436	line	105	p105_l00			auto					auto: no tokens assigned
+U0437	line	105	p105_l02			auto					auto: no tokens assigned
+U0438	line	105	p105_l04			auto					auto: no tokens assigned
+U0439	line	105	p105_l07			auto					auto: no tokens assigned
+U0440	gap	106	p106_l00	p106_l00	p106_l01	auto			Beweise bei Dedekind :		
+U0441	line	106	p106_l00			auto					auto: no tokens assigned
+U0442	line	107	p107_l00			auto					auto: no tokens assigned
+U0443	line	107	p107_l01			auto					auto: no tokens assigned
+U0444	line	107	p107_l03			auto					auto: no tokens assigned
+U0445	line	107	p107_l06			auto					auto: no tokens assigned
+U0446	line	107	p107_l09			auto					auto: no tokens assigned
+U0447	line	107	p107_l10			auto					auto: no tokens assigned
+U0448	line	107	p107_l14			auto					auto: no tokens assigned
+U0449	line	107	p107_l20			auto					auto: no tokens assigned
+U0450	gap	107	p107_l20 p107_l21	p107_l19	p107_end	auto		solche Funktion . Insbesondere			
+U0451	line	107	p107_l21			auto					auto: no tokens assigned
+U0452	line	108	p108_l00			auto					auto: no tokens assigned
+U0453	gap	108		p108_l03	p108_l04	auto		Abzählbarkeit . Ersetzungsaxiom :	Begriff : dasjenige welches		
+U0454	gap	108		p108_l04	p108_l04	auto		Abzählbarkeit . Ersetzungsaxiom :	Begriff : dasjenige welches		
+U0455	gap	108		p108_l26	p108_end	auto		$…$ - Dinge .			
+U0456	line	109	p109_l00			auto					auto: no tokens assigned
+U0457	gap	109	p109_l00 p109_l01	p109_l00	p109_l02	auto			II . Axiome über		
+U0458	line	109	p109_l01			auto					auto: no tokens assigned
+U0459	line	109	p109_l05			auto					auto: no tokens assigned
+U0460	line	109	p109_l06			auto					auto: no tokens assigned
+U0461	line	109	p109_l07			auto					auto: no tokens assigned
+U0462	line	109	p109_l11			auto					auto: no tokens assigned
+U0463	line	109	p109_l13			auto					auto: no tokens assigned
+U0464	gap	109	p109_l13 p109_l14 p109_l15 p109_l16	p109_l12	p109_l17	auto		über die B-Dinge :	III . Axiome über		
+U0465	line	109	p109_l14			auto					auto: no tokens assigned
+U0466	line	109	p109_l15			auto					auto: no tokens assigned
+U0467	line	109	p109_l16			auto					auto: no tokens assigned
+U0468	line	109	p109_l20			auto					auto: no tokens assigned
+U0469	line	109	p109_l22			auto					auto: no tokens assigned
+U0470	line	109	p109_l24			auto					auto: no tokens assigned
+U0471	line	109	p109_l28			auto					auto: no tokens assigned
+U0472	gap	109	p109_l30	p109_l29	p109_end	auto		$…$ - Dinge :			
+U0473	line	109	p109_l30			auto					auto: no tokens assigned
+U0474	gap	112		p112_l03	p112_l04	auto		noch gefordert zu werden	Eventuell noch Hinzunahme des		
+U0475	doubtful	112	p112_l19			auto	Vorhand	Fall der Hinzunahme des	genannten Axioms von Neumann		
+U0476	doubtful	113	p113_l01			hand	Überleitung		: Die Mengenlehre hatten		
+U0477	doubtful	113	p113_l16			hand	gedrängen	. Was dürfte uns	, gebundene Formelvariablen einzuführen		
+U0478	line	114	p114_l00			auto					auto: no tokens assigned
+U0479	line	114	p114_l04			auto					auto: no tokens assigned
+U0480	line	115	p115_l00			auto					auto: no tokens assigned
+U0481	line	115	p115_l12			auto					auto: no tokens assigned
+U0482	line	116	p116_l00			auto					auto: no tokens assigned
+U0483	line	116	p116_l01			auto					auto: no tokens assigned
+U0484	line	116	p116_l02			auto					auto: no tokens assigned
+U0485	gap	116		p116_l20	p116_end	auto		Auffassung . Regel :			
+U0486	line	117	p117_l01			auto					auto: no tokens assigned
+U0487	doubtful	118				hand	Erst	man es so :	haben wir die Formel		
+U0488	doubtful	119	p119_l07			auto	wollen	mit $…$ $…$ Wir	zB ableiten $…$ $…$		
+U0489	line	120	p120_l00			auto					auto: no tokens assigned
+U0490	doubtful	120	p120_l05			auto	keine	ersten Stufe ( mit	freien Formelvariablen ) auf		
+U0491	line	121	p121_l00			auto					auto: no tokens assigned
+U0492	line	121	p121_l01			auto					auto: no tokens assigned
+U0493	line	121	p121_l06			auto					auto: no tokens assigned
+U0494	line	121	p121_l07			auto					auto: no tokens assigned
+U0495	gap	121		p121_l14	p121_l15	auto		gibt eine Funktion “	Existenz der ? ?		
+U0496	gap	121		p121_l22	p121_end	auto		in der Zahlentheorie :			
+U0497	gap	122	p122_l00	p122_l00	p122_l01	auto			Wird noch hinzu genommen		
+U0498	line	122	p122_l00			auto					auto: no tokens assigned
+U0499	gap	124	p124_l00	p124_l00	p124_l01	auto			Definition der Unendlichkeit des		
+U0500	line	124	p124_l00			auto					auto: no tokens assigned
+U0501	gap	124		p124_l06	p124_l07	auto		Unendlichkeit des Individuenbereichs :	Andere Definition Die Forderung		
+U0502	gap	124		p124_l07	p124_l08	auto		Individuenbereichs : Andere Definition	Die Forderung kann so		
+U0503	gap	124		p124_l23	p124_end	auto		ausdrücken lässt Nämlich statt			
+U0504	gap	125		p125_l04	p125_l04	auto		der Kette von $…$	Hauptdefinition von „ höchstens		
+U0505	gap	125		p125_l08	p125_l09	auto		für den Individuenbereich .	Anzahlen als Eigenschaften von		
+U0506	doubtful	125	p125_l09			auto	Anzahlen	für den Individuenbereich .	als Eigenschaften von Prädikate		
+U0507	gap	125		p125_l11	p125_l12	auto		. Entsprechende Verrallgemeinerung .	Dedekindscher Schnitt , Zahlen		

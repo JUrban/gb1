@@ -79,6 +79,8 @@ def load(page: int, subdir: str = "align"):
         m = re.search(r"score/char\s+(-?\d+(?:\.\d+)?)", comment)
         if m:
             rec["score"] = float(m.group(1))
+        elif comment.strip():
+            rec["comment"] = comment.strip()
         out[lid] = rec
     return out
 

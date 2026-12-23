@@ -159,9 +159,12 @@ def main():
         sampler = BucketSampler([widths[i] for i in sel], args.bs, shuffle=True, seed=ep, max_px=args.bs * 1300)
         dl = DataLoader(sub, batch_sampler=sampler, collate_fn=collate, num_workers=12, persistent_workers=False)
         tot = n = 0
+        src_loss = {"line": [0.0, 0], "word": [0.0, 0], "synth": [0.0, 0]}
         for X, xl, Y, yl, _ in dl:
+            src = "line" if X.shape[3] >= 450 else "word"
             if synth_it is not None and rng.rand() < args.synth:
                 X, xl, Y, yl, _ = next(synth_it)
+                src = "synth"
             X = X.to(dev, non_blocking=True)
             with torch.autocast("cuda", dtype=torch.bfloat16):
                 lg = model(X, xl)
@@ -173,7 +176,9 @@ def main():
             torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
             opt.step(); sched.step()
             tot += loss.item() * X.shape[0]; n += X.shape[0]
-        rec = dict(ep=ep, loss=tot / max(n, 1), lr=sched.get_last_lr()[0], t=time.time() - t0)
+            src_loss[src][0] += loss.item(); src_loss[src][1] += 1
+        rec = dict(ep=ep, loss=round(tot / max(n, 1), 4), lr=sched.get_last_lr()[0], t=round(time.time() - t0),
+                   **{"loss_" + k: round(v[0] / v[1], 3) for k, v in src_loss.items() if v[1]})
         if ep % args.eval_every == 0 or ep == args.epochs:
             c, w, pairs = evaluate(model, dev_items, dev)
             rec.update(dev_cer=c, dev_wer=w)

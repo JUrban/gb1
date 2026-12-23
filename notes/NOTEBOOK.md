@@ -187,3 +187,54 @@ holes exactly where reading is hardest.  Consequences:
 4. k-fold models so that every page gets an out-of-fold reading (independent
    check of the expert transcription; readings of gaps and pp. 28–29).
 5. Edition pages in the HANDOFF seven-block layout.
+
+## Day 2 (2026-12-23)
+
+### Corrections to earlier statements
+* **Parser**: six page markers with a trailing remark or text on the same line
+  (`28.) \edl unsharp\edr`, `\hfill (29. …`, `36.) Ausschaltung …`,
+  `58.) blurred`, `80.) …`, `120.) …`) were not recognised, so pp. 27–29,
+  35–36, 57–58, 79–80, 119–120 were merged into multi-page blocks.  Fixed in
+  `src/texparse.py` (the transcriber's remark is kept as a page note):
+  119 blocks, every page 1–125 has its own block except [3–5], [18–19],
+  [98–99], [114–116].  Consequently **pp. 28 and 29 are not untranscribed**:
+  they carry 17 and 25 words plus formulas (and a `TBC` each).  The German
+  and English page files were re-split (117 files, checker clean); the
+  automatic alignments of the 11 affected pages were redone.
+* **How much is untranscribed?**  108 `TBC` gaps, and all of them but 3 lie on
+  pages that were not hand-aligned.  Pages with no transcribed word at all:
+  49, 73, 78, 86, 110, 111 (p. 110/111: a numbered list of statements about
+  "Γ-Dinge", pairs `(x,y)` and `x ε y` in shorthand - continuous prose, not
+  just formulas); a further 20 pages have fewer than 15 words.  The gaps are
+  therefore the main thing the recogniser is needed for in task (A).
+
+### Recogniser: why b2 "did not learn"
+* b2 (first attempt, 1,400 steps) and two 1,000-step diagnostics (no dropout,
+  light augmentation; one with a coarser frame rate) all sat at loss ≈3.4–3.6
+  per character, dev CER ≈0.99.  Augmented samples rendered and inspected:
+  fine.  Per-source losses (now logged: `loss_line`, `loss_word`,
+  `loss_synth`) fall together, slowly.
+* Looking back at b1's log: loss 3.37 at step 1,000, 2.89 at 1,600, 2.29 at
+  3,000, dev CER 0.99 → 0.78, **still falling steadily when I stopped it**.
+  All runs so far were simply an order of magnitude too short; nothing was
+  wrong with the data.  → run `b2_long`: 30,000 steps (≈2.7 h), lr 4e-4,
+  dropout 0.1, hand + auto lines, dictionary words, 20 % synthetic lines.
+  Lesson: decide the step budget from the loss curve, not from the epoch count.
+
+### Built while the GPU trains
+* `src/edition/build.py` → `edition/pages/pNNN.md`, all 125 pages in the
+  seven-block layout (G still a placeholder; D uses hand alignment where it
+  exists, automatic alignment otherwise and says so).
+* `src/htr/read_pages.py` (greedy reading, lexicon+LM n-best, per-word
+  alternatives) and `src/htr/evidence.py` (LM-free posterior of the
+  transcribed word among ~11k candidate words = sign evidence).
+* `src/edition/unresolved.py` → `transcription/unresolved.tsv`: 108 gaps,
+  28 words the transcriber marked doubtful, untranscribed lines/formulas with
+  manuscript locations (to be refined after re-alignment).
+* `pipeline.py` (photographs → pages → lines → readings → report, for any
+  folder of photographs) and `src/mt.py` (local DE→EN with glossary and a
+  structural check; chrF evaluation against the reviewed translation).
+* LM rebuilt with 584k tokens of German Wikipedia logic/mathematics text:
+  dev perplexity 94.2 → 89.7, dev OOV 2.0 % → 1.6 %.
+* Second-pass review of the whole English layer by four independent readers
+  (changes logged in `transcription/review/batchN.tsv`).
