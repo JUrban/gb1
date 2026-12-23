@@ -757,3 +757,28 @@ production recipe with nothing else changed: `models/b7_scale_s1`, `_s2`.  Yards
 seeds of the unchanged recipe (dev raw CER 0.172 / 0.176 / 0.174, raw WER 0.455 / 0.464 / 0.433).
 If the resized dictionary helps, printed material is worth harvesting at this size (the second
 dictionary, keyed textbook rows, then machine-labelled readers); if not, it is not.
+
+### Faulhaber's diaries arrive (23 Dec, ~20:30)
+User put a download of the critical online edition into `/project/faulhaber` (their download, still
+growing; CC BY-SA 4.0 for scans and transcriptions; not in git).  At this moment: 123 entries, 66
+scans (1500 × 2160), catalogue of 10,912 entries.  This is what the readers lack: **Gabelsberger
+handwriting with an expert transcription that marks every manuscript line break** (`span.lb`), page
+breaks inside an entry, longhand words (27 % of the characters!), deletions, additions above the
+line, unreadable places.
+
+* `src/fh_parse.py`: HTML → text lines per scan.  123 entries → 1,327 lines, 1,209 clean (nothing
+  struck out / added above / unreadable / tabular), 20,322 words.
+* `src/fh_pages.py`: scan → page crop → line images.  Crop: dark ground by closing along the edge
+  direction; then the facing page's sliver and the leaf edges are cut off at the widest ink-free band
+  in the outer sixth.  Checked on five scans by eye.  66 scans → 2,117 line images (the segmenter
+  splits and merges more here than on Bernays's pages).
+* `src/fh_align.py`: per scan, monotone alignment of text lines to line images; cost of a pair =
+  (best path − CTC of the text) per character, from the *production* model, which cannot read this
+  hand (check lines: CER 0.66) — but the text is known and the order is fixed, and that is enough:
+  on the two scans looked at, pairs run down the diagonal.  802 of 1,325 text lines paired; cost
+  quartiles 3.2 / 3.8 / 4.4.
+* `src/fh_export.py`: clean, < 40 % longhand, cost ≤ 4.0, both margins ≥ 0.3 → **258 training lines
+  (4,829 words) + 34 check lines** (scans with number divisible by 8 are never trained on).
+* Plan: train with these (round 1), realign with the model that has learnt the hand, repeat; rerun
+  parse/pages/align whenever the download has grown.  Then the readers of `gbres1` can be
+  machine-labelled by a recogniser that knows more than one hand.

@@ -1,0 +1,36 @@
+"""Aligned Faulhaber lines -> training and check files.
+
+    python src/fh_export.py --tag r0 [--cost 4.0 --margin 0.3 --longhand 0.4]
+
+Scans whose number is divisible by 8 are never trained on (check set, same in every round).
+A pair is kept when its text line is clean (nothing struck out, added above, unreadable), not
+mostly longhand, and the alignment is unambiguous: cost below --cost and both margins above --margin.
+"""
+import argparse, json, os, sys
+
+ROOT = "/project"
+
+
+def is_dev(scan):
+    return int(scan.split("/")[1]) % 8 == 0
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--tag", default="r0")
+    ap.add_argument("--cost", type=float, default=4.0)
+    ap.add_argument("--margin", type=float, default=0.3)
+    ap.add_argument("--longhand", type=float, default=0.4)
+    a = ap.parse_args()
+    R = [json.loads(l) for l in open(f"{ROOT}/data/fh/align_{a.tag}.jsonl", encoding="utf-8")]
+    keep = [r for r in R if r["clean"] and r["longhand"] < a.longhand and r["cost"] <= a.cost and min(r["m_img"], r["m_txt"]) >= a.margin
+            and len(r["text"]) >= 3]
+    tr = [r for r in keep if not is_dev(r["scan"])]
+    dv = [r for r in keep if is_dev(r["scan"])]
+    for name, rows in (("train", tr), ("dev", dv)):
+        with open(f"{ROOT}/data/fh/{name}_{a.tag}.jsonl", "w", encoding="utf-8") as f:
+            for r in rows:
+                f.write(json.dumps(dict(img=r["img"], text=r["text"], w=r["w"]), ensure_ascii=False) + "\n")
+    w = lambda rows: sum(len(r["text"].split()) for r in rows)
+    print(f"{len(R)} pairs -> train {len(tr)} lines / {w(tr)} words from {len({r['scan'] for r in tr})} scans; "
+          f"check {len(dv)} lines / {w(dv)} words from {len({r['scan'] for r in dv})} scans")

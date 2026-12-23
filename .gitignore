@@ -19,3 +19,4 @@ models_*.log
 annotations/snap_*/
 .transkribus.env
 gbres1/*.zip
+faulhaber/
