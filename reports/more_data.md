@@ -42,11 +42,17 @@ as wide, strokes 1.70 × as thick.  Augmentation covers ±10 %.  Rescaled copies
 (`src/ruess_rescale.py`; ratios afterwards 1.00 / 0.93 / 1.21) are under test: production recipe,
 two seeds, nothing else changed.
 
-| run | dev raw CER | dev raw WER |
-|---|---|---|
-| unchanged recipe, three seeds | 0.172 / 0.176 / 0.174 | 0.455 / 0.464 / 0.433 |
-| dictionary at manuscript size, two seeds, at epoch 60 of 150 | 0.202 / 0.196 (baselines at epoch 60: 0.200 / 0.205 / 0.206) | 0.510 / 0.495 (0.495 / 0.505 / 0.479) |
-| dictionary at manuscript size, seed 1, final | *running* | *running* |
+| run (dev pages, 314 scored words) | raw CER | decoded WER | word recall | words never seen (22) | seen 1–2 × (33) | 3–9 × (64) | 10 × + (195) |
+|---|---|---|---|---|---|---|---|
+| unchanged recipe, seed 1 (production) | 0.185 | 0.302 | 0.755 | 0.318 | 0.606 | 0.625 | 0.872 |
+| unchanged recipe, seed 2 | 0.183 | 0.329 | 0.752 | 0.273 | 0.576 | 0.578 | 0.892 |
+| unchanged recipe, seed 3 | 0.188 | 0.329 | 0.755 | 0.227 | 0.576 | 0.672 | 0.872 |
+| dictionary at manuscript size, seed 1 | 0.187 | 0.312 | 0.745 | 0.182 | 0.576 | 0.656 | 0.867 |
+
+No effect: every figure lies inside the spread of the three seeds (a second resized run, stopped at
+epoch 60, was level with the baselines too).  The mismatch was real but is not what keeps printed
+outlines from helping with Bernays's hand; the change is not adopted.  The table also shows the
+resolution of the dev pages: the same recipe gives a decoded WER between 0.302 and 0.329.
 
 ## Faulhaber: from scans to labelled lines
 

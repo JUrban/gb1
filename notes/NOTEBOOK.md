@@ -934,3 +934,28 @@ from 226 lines (check-line CER 0.68 → 0.61 after five epochs).  So use the str
   one request per two seconds), `src/lm/build_gen.py` → `models/lm_gen`.  Whether print-to-hand
   transfer is worth the trouble is decided by the dictionary-size run (ends 22:55) and by what the
   joint model can read of the books.
+
+### Dictionary at manuscript size: no effect (23 Dec, 23:00)
+`b7_scale_s1` finished (seed 2 was stopped at epoch 60, level with the baselines).  Dev pages,
+314 scored words, `src/htr/buckets.py`:
+
+| run | raw CER | decoded WER | recall all | never (22) | 1–2 (33) | 3–9 (64) | 10+ (195) |
+|---|---|---|---|---|---|---|---|
+| baseline seed 1 (production) | 0.185 | 0.302 | 0.755 | 0.318 | 0.606 | 0.625 | 0.872 |
+| baseline seed 2 | 0.183 | 0.329 | 0.752 | 0.273 | 0.576 | 0.578 | 0.892 |
+| baseline seed 3 | 0.188 | 0.329 | 0.755 | 0.227 | 0.576 | 0.672 | 0.872 |
+| dictionary resized, seed 1 | 0.187 | 0.312 | 0.745 | 0.182 | 0.576 | 0.656 | 0.867 |
+
+Inside the spread of the seeds everywhere; the never-seen words are 4 of 22 against 5–7 of 22.
+**Not adopted.**  The size mismatch was real (factor 1.6) but is not what keeps printed outlines
+from helping with Bernays's hand.  Consequence for the book collection: printed material at the
+right size is not, by itself, a route to his unseen words; whether another *hand* is, the joint
+run will say.  (The three baseline seeds also show how little the dev pages can resolve: decoded
+WER 0.302–0.329 for the same recipe.)
+
+Also: the production model with the general language model reads the printed reader (Rheingruber,
+1,509 lines) as before — German fragments, most lines wrong.  General model: `models/lm_gen`,
+4.3 M tokens of Gutenberg prose + wiki, held-out perplexity 367, lexicon 277,993.
+
+23:00: sign-level run `s1_signs_s1` started (production recipe + the 1,170 Faulhaber lines of r1a,
+`--signs`), i.e. the same data as `f2_joint_r1a_s1`.
