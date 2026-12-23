@@ -15,7 +15,7 @@ model nor its training data are published elsewhere (searched again today).
 
 | route | outcome |
 |---|---|
-| the "Try this model" box on the model's public page (no account; five tries per visitor; shows half of a page's lines, at most ten) | its endpoint answers requests that do not come from Transkribus's own web page with `403 Origin not allowed`.  One upload of page 25 was attempted before that was known; the connection was closed during the handshake and nothing was received by the server as far as can be told.  The restriction was not worked around (no forged origin, no automated browser). |
+| the "Try this model" box on the model's public page (no account; five tries per visitor; shows half of a page's lines, at most ten) | its endpoint answers requests that do not come from Transkribus's own web page with `403 Origin not allowed`.  One upload of page 25 was attempted before that was known; the connection was closed during the handshake and nothing was received by the server as far as can be told.  The restriction was not worked around: no forged origin, and the box was not driven through an automated browser either (considered, and not done). |
 | programmatic access with an account | prepared (`scripts/transkribus_compare.py run`); needs an account.  Current documentation says API access needs the "Scholar" plan or above, an older help page says the server's REST interface is open to every account; which holds for a free account can only be seen by trying. |
 | by hand in the web app with a free account (50 credits a month; this needs 6–12) | possible at any time; the export is scored with `scripts/transkribus_compare.py score DIR`. |
 
@@ -49,6 +49,21 @@ Our recogniser under exactly this scoring (the row the Transkribus figures will 
 Stated in advance: ours should be far ahead overall, because it knows this writer; the open
 question is the last column — whether a model trained on other writers reads words that
 ours has never met.
+
+## What can be said without running it
+
+Only published figures, on different material, so this is context and not a comparison:
+
+| | training material | error on its own held-out material |
+|---|---|---|
+| `Gabelsberger_natural` | ≈ 430,000 words, several writers | 13.4 % CER on its validation set (same writers as its training) |
+| ours | ≈ 7,000 words of this one writer, plus dictionary outlines | 19.0 % CER raw, 15.6 % after lexicon and language model (six unseen pages of the same writer) |
+
+Both figures are for writers the model knows.  What matters for this manuscript is the other
+case, a model meeting a hand it was not trained on; the model's authors say results on other
+manuscripts "vary in quality", and a study of the same project reports that general
+Gabelsberger models transfer poorly to new hands (noted in `notes/NOTEBOOK.md`, prior art).
+How poorly, on Bernays's hand, is exactly what the run would show.
 
 ## To run it
 

@@ -670,3 +670,8 @@ ten held-out pages (≈ 1 M Sonnet tokens).  Not started.
   overlap, and our line boxes overlap their neighbours (WER 0.317 instead of 0.305 for our own
   reading).  Now overlap over union plus shared width; self-test exact.
 * Needs the user: an account (free plan is enough for the web app; API perhaps).
+* (15:00) Using the try-it box through a real browser, as a visitor would, was considered as a
+  last account-free route and not done.  With that, every route that does not need an account
+  is closed; the comparison waits for one.  Added to the report what the published figures do
+  and do not say (theirs 13.4 % CER in-domain on 430 k words of training; ours 19.0 % raw /
+  15.6 % decoded in-domain on 7 k words) — context, not a comparison.
