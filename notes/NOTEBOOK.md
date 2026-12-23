@@ -415,3 +415,41 @@ b4 the whole GPU (33 s instead of 58 s per 100 steps).
   the optically best candidate words, each with known outlines.
 * CPU: an unrestricted PyTorch CPU inference used 47 cores of the shared machine for a minute
   (limit: 20).  Threads are now capped in `src/htr/model.py` (8) and pools reduced.
+
+### b4 → b5; decoding, calibration and review tooling (23 Dec, 10:10–10:50)
+* `b4_bank` reached dev CER 0.271 / WER 0.621 (raw reading, averaged weights) at epoch 40 and was
+  stopped there.  Training-page CER of the same weights at epoch 30: 0.194 against dev 0.315 — the
+  model now fits the training lines better than new ones, so more variety matters again.
+* `b5_bank2` continues from b4's epoch-40 weights with (i) a word bank rebuilt from those weights
+  (`data/wordbank_b4a`: median alignment score −0.68 per character instead of −1.81; cuts next to
+  formulas fixed; over-wide crops next to formulas dropped), (ii) augmentation strength 0.8 with
+  erased vertical bands.  Dev CER: 0.290 (5), 0.265 (10), 0.259 (15), 0.237 (20), 0.232 (25),
+  0.231 (30).  The two changes are not separated (one GPU; b4 was not kept running next to it).
+* Averaging the output over small variations of the line image (vertical shift ±3 px, thicker and
+  thinner strokes, blur) does not help: dev CER 0.285 alone, 0.286–0.293 with averaging.  Dropped.
+* Decoder on dev with b4/epoch 35–40 (`src/htr/tune.py`; language-model context = the transcription
+  of the preceding line): WER 0.395–0.417 for every setting tried (LM weight 0.6–1.0, word bonus
+  1.5–3, general lexicon cut to 20k or 60k words, penalty for general-only words 0/−2/−4, unigram
+  look-ahead on/off).  Only the beam matters (32 → 96: about −2 points).  The differences between the
+  rest are below what 420 dev words resolve; no further tuning.  Settings: `config/decoder.json`.
+* Read blind (context = own best reading of the preceding line), dev: raw CER 0.285 / WER 0.645,
+  with lexicon and LM CER 0.233 / WER 0.412.
+* Words the recogniser has never seen in its training lines are almost never read correctly:
+  8.0 % of the dev word tokens are of an unseen type, 20 % of them are read correctly, against 66 %
+  of the seen ones; of the unseen-type words the recogniser *outputs*, 9 % are right.  The
+  recogniser is so far a reader of Bernays's vocabulary, not of Gabelsberger in general.
+* Confidence calibration (`src/htr/calibrate.py`), leave-one-page-out on the dev pages, 380 tokens,
+  negative log-likelihood per token: raw n-best posterior 1.26 (class "≥0.9" holds 274 tokens of
+  which 78 % are right), temperature + isotonic 0.58, logistic regression on posterior + optical
+  support 0.47, the same + training frequency of the word + agreement with the raw reading 0.43
+  (H: 104 tokens, 89 % right; M: 169, 78 %; L: 51, 55 %; U: 56, 7 %).  The test pages have been
+  read into files with this provisional model but not looked at.
+* `pipeline.py read` runs from a raw photograph to the per-page report with calibrated classes
+  (checked on the photograph that holds pp. 88/89; the photograph's checksum is unchanged).
+* Rehearsal with b4: 586 untranscribed lines get a proposal, e.g. p. 20 l2 "das bekommen wir durch
+  Einsetzung.", p. 96 l4 "ist [deduktionsgleich?] mit", p. 115 l1 "es ergeben sich ganz diele Regeln
+  [wie?] Kalkül mit Individuenvariablen."  The optical check of the transcription flags the
+  ditto-mark lines of p. 9 ("ist dieselbe Wahrheitsfunktion wie" is written as ditto marks).
+* Pilot of a visual review (annotations/review/BRIEF.md): readers compare the ink at each word
+  position with known outlines of the proposed word, blind to the transcription, on the four dev
+  pages; scored with `scripts/review_score.py`.  Running.

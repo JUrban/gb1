@@ -82,6 +82,9 @@ def main():
     ap.add_argument("--units", default=None, help="json with BPE merges (src/htr/make_units.py); default: characters")
     ap.add_argument("--extra", action="append", default=[], help="jsonl[:sampling weight per item]")
     ap.add_argument("--no-bernays", action="store_true")
+    ap.add_argument("--all-pages", action="store_true",
+                    help="production model: train on every transcribed line, dev and test pages included; "
+                         "its quality cannot be measured on held-out pages (use the split model's figures as a lower bound)")
     ap.add_argument("--heldout", default=None, help="comma list of pages to hold out in addition to dev/test (k-fold)")
     ap.add_argument("--eval-pages", default=None, help="comma list; default: DEV_PAGES")
     ap.add_argument("--steps-per-epoch", type=int, default=0)
@@ -109,6 +112,8 @@ def main():
     held = set(TEST_PAGES) | set(DEV_PAGES) | set(eval_pages)
     if args.heldout:
         held |= {int(x) for x in args.heldout.split(",")}
+    if args.all_pages:                  # production model: nothing is held out (the dev figures it logs are in-sample)
+        held = {int(x) for x in args.heldout.split(",")} if args.heldout else set()
     train_items, weights = [], []
     if not args.no_bernays:
         b = [it for it in bernays_items(auto_dir=args.auto_dir, auto_min_score=args.auto_min_score, hand_dir=args.hand_dir) if it["page"] not in held]
@@ -218,10 +223,10 @@ def main():
                 c, w, pairs = evaluate(ema, dev_items, dev)
                 rec.update(dev_cer=c, dev_wer=w)
                 keep = ema
-            torch.save(dict(model=keep.state_dict(), raw=model.state_dict(), args=vars(args), units=units(), ep=ep), os.path.join(args.out, "last.pt"))
+            torch.save(dict(model=keep.state_dict(), raw=model.state_dict(), args=vars(args), units=units(), ep=ep, heldout=sorted(held)), os.path.join(args.out, "last.pt"))
             if c < best:
                 best = c
-                torch.save(dict(model=keep.state_dict(), args=vars(args), units=units(), dev_cer=c, dev_wer=w, ep=ep), os.path.join(args.out, "best.pt"))
+                torch.save(dict(model=keep.state_dict(), args=vars(args), units=units(), dev_cer=c, dev_wer=w, ep=ep, heldout=sorted(held)), os.path.join(args.out, "best.pt"))
                 with open(os.path.join(args.out, "dev_best.txt"), "w") as f:
                     for h, r in pairs:
                         f.write(f"REF {r}\nHYP {h}\n\n")
