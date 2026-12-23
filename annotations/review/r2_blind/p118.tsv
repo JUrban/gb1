@@ -1,0 +1,87 @@
+page	line	pos	reading	verdict	better	note
+118	1	2	der	same		
+118	1	4	und	same		
+118	1	5	sätze	same		
+118	1	7	das	similar		small light e-loop sitting above the guide line, smaller and higher than the known das (p097); dass has no outline to compare
+118	1	8	entscheidungsproblem	same		known crops are cut at the right; the visible part agrees stroke for stroke
+118	2	1	die	same		
+118	2	2	allgemeingültigkeit	same		
+118	2	3	der	same		
+118	2	4	formel	same		
+118	3	1	wird	same		
+118	3	2	dargestellt	similar		e, short stroke, tall looped stroke with base agree; the final tall upstroke of both known dargestellt outlines is absent in the ink (closest to dargestellte p011, but without its wavy tail)
+118	3	3	durch	similar		e-loop + tall narrow rising loop as in p035; first loop more open and separate than in the known outlines; crop cut at right
+118	3	4	die	similar		very narrow stretch; small loop-on-stem mark with heavy foot in darker ink written over the end of the previous outline, on the guide line; smaller than the known die
+118	3	5	formel	same		crop also contains the start of the following formula
+118	4	1	erfüllbarkeit	same		
+118	4	2	von	same		
+118	4	4	durch	same		stretch also covers formula A(x) on the left and a struck-out formula on the right; the isolated outline in the middle is the durch shape
+118	5	1	diese	same		
+118	5	2	beiden	same		only one known outline; crop cut at right
+118	5	3	formeln	same		
+118	5	4	sind	same		
+118	5	5	beweisbar	same		underlined
+118	5	6	von	similar		crop cut short, shows only the left tip; the whole angle shape (visible in the crop of pos 7) agrees with von
+118	5	7	der	same		crop also contains the von outline on the left, the two are written touching
+118	5	8	ersten	same		
+118	5	9	ist	same		
+118	5	10	das	same		
+118	5	12	weiteres	same		only one known outline
+118	6	1	von	similar		crop cut at right; angle shape as von, joined to the next mark
+118	6	2	der	similar		light loop with a heavy dot at the foot, attached to the von outline that fills the left of the crop
+118	6	3	zweiten	similar		big lower loop + long rising stroke ending in a heavy hook; zweite/zweiter outlines cannot be told apart from zweiten; known crops are cut at the right so the end hook cannot be compared; crop includes a blotted mark at right
+118	6	5	man	same		
+118	6	6	es	similar		tiny hook just below the guide line; known es outlines vary in height
+118	6	7	so	same		the first outline of the stretch is the so shape; the stretch goes on over a colon and a long struck-out passage
+118	7	1	wir	same		
+118	7	2	haben	similar		hook open to the left with tail, on the guide line; the hat outlines look the same
+118	7	3	die	same		
+118	7	4	formeln	different	formel	arch ends in one short hook with heavy end, as in formel; the wavy tail of all three formeln outlines is absent (a period follows)
+118	9	1	für	same		
+118	9	3	setzt	same		crop includes the (c) of the formula on the left
+118	9	4	wir	same		
+118	9	5	nun	same		
+118	9	6	ein	same		
+118	9	9	dann	same		
+118	9	10	steht	same		
+118	9	11	links	same		only one known outline
+118	10	2	diese	similar		stretch also covers the end of the formula and a period; f-outline with closed top loop and short crossbar followed by specks; diesen cannot be excluded
+118	10	3	formel	same		
+118	10	4	ist	same		
+118	10	5	aber	same		
+118	10	6	ableitbar	same		
+118	10	7	das	different		ink here is a flat oval loop joined to an e-loop, more than the single e of das; a separate plain e-loop (das-like) follows and is shown at the start of the pos 8 crop; three outlines between the comma and the line end, the reading accounts for two; da and a do not fit either
+118	10	8	vorderglied	same		crop starts with a separate e-loop that is not part of the vorderglied outline
+118	11	1	s	different		ink is a longer multi-part outline (a-like loop, two short strokes, closed loop with a wavy flag on top), not the single sign of s
+118	11	2	werden	different		c-shape runs on into a joined downward hook with heavy end; the known werden outlines are a plain c above the guide line; ink sits on the guide line
+118	13	1	an	same		
+118	13	2	stelle	similar		only one known outline; tall looped stroke + wavy base agree; the known crop has an extra crossing stroke at top left
+118	13	3	der	same		
+118	13	4	kann	similar		stretch begins with a struck-out blot; the outline after it has the arch with heavy right leg of kann, but with an extra hump at the foot, a long thin lead-in stroke from below and a dot above
+118	13	6	der	same		
+118	13	7	alle	different		stretch covers only the first elements (dot-loop + slash) of one long outline; the colour crop shows it running on far to the right (the cleaned image lost that part) and it looks like the outline at l02 pos 2 of this page; not a standalone alle
+118	13	9	wir	same		
+118	13	10	mit	same		
+118	13	11	der	similar		small blotted mark with hooked top and short stem on the guide line; the den outline (hook above the line, no stem) fits less
+118	14	1	der	similar		light loop with a heavy dot at the foot, compact and upright; not the flat hook of des
+118	14	3	formel	same		
+118	14	4	mit	same		
+118	14	6	formelvariablen	same		
+118	15	1	wir	same		
+118	15	2	können	similar		double wave above the guide line as p092/p114; the einen outline is very close
+118	15	3	mit	same		
+118	15	4	auch	same		
+118	15	5	den	similar		short tilde above the guide line like p006, shorter and higher than the ein outlines; the known den outlines differ among themselves (p007 is a hook)
+118	15	6	begriff	same		
+118	15	7	der	same		
+118	16	2	zu	different		narrow stretch on the left part of the second outline of the line, which has a closed loop at the TOP and a lead-in stroke (f-like); the zu shape (slanted stroke with loop at the bottom) is the first outline of the line, under stretch 1
+118	16	5	ist	same		stretch also covers the end of the formula; the small mark above the line is the ist shape
+118	16	6	deduktionsgleich	same		only one known outline; crop cut at right
+118	16	7	mit	same		
+118	17	2	wir	same		the c at the right of the crop; a separate hook open to the left (like the mark at l07 pos 2) stands just before it, after the struck-out word, and has no row
+118	17	3	mit	same		
+118	17	4	die	same		
+118	19	1	beispiel	same		
+118	19	3	ist	same		crop includes part of the formula letter on the left
+118	19	4	deduktionsgleich	same		only one known outline
+118	19	5	mit	same		

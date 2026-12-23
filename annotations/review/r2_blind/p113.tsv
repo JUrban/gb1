@@ -1,0 +1,108 @@
+page	line	pos	reading	verdict	better	note
+113	1	2	die	same		crop also shows the colon before the outline
+113	1	3	menge	different	mengenlehre	after the menge-like zigzag and long stroke the ink continues with two small waves, as in the mengenlehre outlines; crop also shows the preceding loop at left
+113	1	5	wir	similar		c-shape; smaller and lower relative to the guide line than the known outlines
+113	2	1	als	same		
+113	2	2	anwendung	same		
+113	2	3	der	same		
+113	2	4	logik	same		
+113	2	5	der	same		
+113	2	6	ersten	same		
+113	2	7	stufe	same		comma present as in the known outline
+113	3	1	im	same		ink faint
+113	3	3	mit	same		
+113	3	4	dem	unclear		stretch very narrow; ink is only a small thick hook fused to the top of the preceding stroke, cannot be compared with the 2-shaped known outlines
+113	3	5	satz	similar		pronounced loop at top left; satz and sätze outlines cannot be told apart here; crop includes the preceding hook at top left
+113	3	6	von	same		
+113	3	9	mit	same		
+113	3	10	sollen	similar		shorter than known outlines: one small loop and one hump
+113	4	1	wir	similar		narrow crop; c sits between the heights of the wir and wird outlines
+113	4	2	zur	same		
+113	4	5	der	similar		thick, nearly filled loop; crop includes parts of neighbouring ink
+113	5	1	logik	same		
+113	6	2	an	same		on the guide line as the an outlines (den outlines sit higher)
+113	6	3	den	same		raised above the guide line
+113	6	6	wenn	same		
+113	6	7	aus	same		
+113	7	1	abgeleitet	same		
+113	7	2	werden	different	wenn	c followed by a second arch with a downstroke; a plain c does not account for it; wenn (c plus tail) is closer but not a sure match
+113	7	4	so	same		
+113	7	5	ist	same		raised above the guide line
+113	7	7	eine	similar		short dash at the right end matches; the stretch also contains a large looped outline to the left that the reading does not account for
+113	7	8	ableitbar	similar		leading dot and rising stroke as ableitbar; the thick final stroke has a short foot to the right, a little like the ableitbare outline
+113	7	9	formel	same		comma present
+113	7	10	falls	same		stretch also contains a heavily overwritten or struck mark at the right, not accounted for by the reading
+113	8	1	keine	same		thin end with small tail as keine, not the blunt end of kein
+113	8	2	in	similar		sits slightly above the guide line, a little higher than the known in outlines
+113	8	4	vorkommende	same		crop includes part of the preceding sign at left
+113	8	5	freie	similar		line ends with a short return tick (<); the single known freie outline is cut at the crop edge; same ink shape as l10 pos 5 read freien
+113	8	6	variablen	similar	variable	after the peak one small loop and a short end, as in variable p117_l15_w05; known variablen show a longer two-wave tail; difference is small
+113	8	7	in	similar		crop cut at right; small mark is joined to the following loop
+113	8	8	der	similar		loop joined to the preceding small mark, which is included in the crop
+113	8	9	ableitung	same		
+113	8	10	von	same		
+113	8	12	zur	same		crop includes the preceding sign at top left
+113	8	13	einsetzung	same		
+113	9	1	oder	same		
+113	9	2	für	same		crop cut at right; diagonal stroke joined to the following loop as in p060_l09_w02
+113	9	3	das	same		as p060_l06_w01
+113	9	4	schema	similar		looped descender and hump match; ink ends in a short thick tail where the known outlines show a clearer small end loop
+113	9	5	des	same		
+113	9	7	oder	same		
+113	9	8	seinszeichen	similar		seinszeichen and einszeichen outlines cannot be told apart; last part of the ink is rounder (loops) than the angular end of the known outlines
+113	9	10	ist	same		raised above the guide line; comma present
+113	9	11	in	similar		crop cut at right; mark sits just below the guide line and is joined to the following outline
+113	10	1	also	same		
+113	10	2	wenn	same		
+113	10	4	keine	same		
+113	10	5	freien	similar		end tick present as in freien outlines; freie outline is cut at the crop edge so the two cannot be separated; same ink shape as l08 pos 5 and l14 pos 2 and 8 read freie
+113	10	6	variablen	similar		after the peak one small loop and a short end; known variablen outlines show a longer two-wave tail
+113	10	7	enthält	same		period present
+113	11	1	auf	same		
+113	11	2	diese	same		cross tick only on the left of the stem; no thick tick of dieser
+113	11	3	satz	same		
+113	11	4	erhält	similar		final rising stroke is short and carries a small cross tick and dot at its top, not seen in the known outlines
+113	11	5	die	same		crop includes the start of the struck-out word that follows
+113	11	7	der	same		
+113	11	8	frage	same		
+113	11	9	der	same		
+113	11	10	beweisbarkeit	same		
+113	11	11	es	similar		longer wavy stroke ending in a round loop; known es outlines are shorter with a hooked end
+113	12	2	einer	same		
+113	12	4	in	same		
+113	12	5	ein	same		on the guide line, unlike the raised den outlines
+113	12	6	entscheidungsproblem	same		period present
+113	13	3	werden	similar		c with comma; c sits lower than the known werden outlines
+113	13	5	wir	same		
+113	13	6	axiome	same		tall final loop as axiome, not the short end of axiom
+113	13	8	der	same		
+113	13	9	ersten	same		
+113	13	10	stufe	same		stretch also contains a separate 8-like outline to the right, not accounted for by the reading; tail of the preceding outline at top left
+113	14	1	ein	same		
+113	14	2	freie	similar		line ends with a faint short return tick; freie and freien outlines cannot be separated (known freie cut at the crop edge)
+113	14	3	individuenvariablen	similar		first part matches well; after the peak the ending has one loop and a short end, shorter than the wavy tail of the known outlines
+113	14	4	schreiben	same		
+113	14	5	können	same		period present
+113	14	7	aber	same		
+113	14	8	freie	similar		crop cut at right; line ends with a return tick (<); freie and freien outlines cannot be separated
+113	14	9	formelvariablen	same		two-wave tail as in the known outlines
+113	15	1	auf	same		comma present
+113	15	2	so	same		
+113	15	4	diese	same		
+113	15	5	methode	same		period present
+113	16	1	wir	same		
+113	16	3	aus	similar		8-like mark with closed lower loop; known outlines are more s-like
+113	16	5	gebundenen	same		
+113	16	6	formelvariablen	similar	formelvariable	after the peak one small loop and a short end as in formelvariable p114_l05_w08; known formelvariablen (and the ink at l14 pos 9) show a longer two-wave tail; difference is small
+113	17	2	usw	same		stretch starts too far left and also covers the formula X(..) before the sign
+113	17	3	bemerkung	same		
+113	17	4	über	same		
+113	17	5	das	same		
+113	17	6	weglassen	same		
+113	18	1	der	similar	da	thin loop with a heavy dot at the foot; the heavy foot is closer to da p084_l12_w03 than to the plain der loops; uncertain
+113	18	2	argumente	same		
+113	18	3	beim	same		
+113	18	4	als	same		
+113	18	5	aus	same		
+113	18	6	seinszeichen	same		period present
+113	19	1	beispiel	same		stretch also covers the longhand formula a = b after the colon

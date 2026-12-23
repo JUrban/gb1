@@ -1,0 +1,95 @@
+page	line	pos	reading	verdict	better	note
+25	1	1	diese	same		
+25	1	2	ist	same		
+25	1	3	die	same		
+25	1	4	über	similar		cross-shaped stroke like the known outlines, but the stretch covers only the first stroke of a longer connected outline that continues under pos 5
+25	1	6	der	same		
+25	1	7	deduktive	same		
+25	1	8	methode	similar		same stroke sequence (hook, upstroke, horizontal, e-loop) but the downstroke before the horizontal is much shorter, so the e-loop sits high instead of on the base line; crop includes the comma
+25	1	10	sie	same		small loop with flat flag, not the large arched loop of si
+25	1	13	diesen	different		ink is a small f-like stroke followed by a closed o-loop and then an e-loop with descending tail (one connected outline spanning pos 13-14); no final wave as in the known outlines, and much smaller
+25	1	14	den	different		ink is an e-loop with descending tail, the end of the outline begun under pos 13, plus full stop; not the small high wave of den; denn does not fit either
+25	2	1	bemerkung	same		
+25	2	2	über	same		crop cut, only the right edge shows; whole cross-shaped outline visible in the line image and in the crop of pos 3
+25	2	3	die	same		crop also contains the outline of pos 2 at left
+25	2	4	axiome	similar		cannot tell from axiom outline of the same row; final rise of the ink is low
+25	2	5	iv	different		longhand roman numeral under an overline: ink shows a single V (small dot before it, full stop after), the known outlines show IV
+25	3	1	man	same		
+25	3	2	würden	similar		würde outline of the same row cannot be told apart
+25	3	4	das	similar		small e-loop with a horizontal base stroke; smaller and lower than known outlines; not like da
+25	3	5	es	similar		hook shape fits; sits just below the guide line as in p022_l20_w01, the other two known outlines sit above it
+25	3	9	die	similar		small stem with loop, about half the size of known outlines; crop cut at right (rest visible at left edge of pos 10 crop)
+25	3	10	negation	same		crop includes the small mark of pos 9 at left
+25	3	11	durch	same		
+25	4	1	die	same		crop cut at right
+25	4	2	sätze	same		
+25	4	3	des	same		
+25	4	5	und	same		
+25	4	6	des	same		
+25	6	1	das	same		
+25	6	2	diese	same		
+25	6	3	sätze	struck		heavily overwritten or blotted outline with doubled strokes; underlying strokes (loop upper left, long descender, crossbar) resemble sätze, not sie
+25	6	4	formeln	same		
+25	6	6	aber	same		
+25	6	7	nicht	same		
+25	6	8	die	same		
+25	6	9	negation	same		crop includes the mark of pos 8 at left
+25	6	11	geht	same		only one known outline
+25	6	12	das	different	da	small loop with an S-shaped descending tail ending in a blob, like da p084_l12_w03; not the plain e-loop of das
+25	7	1	sie	same		crop also contains a struck-out blot to the left of the outline
+25	7	2	in	same		
+25	7	3	identische	similar		identischen outlines of the same row cannot be told apart; crop cut at right
+25	7	4	formeln	same		
+25	7	6	wenn	same		
+25	7	7	für	same		stroke hangs from the guide line downwards as in p065_l04_w02
+25	7	9	gesetzt	same		only one known outline; crop includes part of the formula at left
+25	7	10	werden	same		small c raised above the guide line
+25	8	1	in	similar		small squiggle joined to the following outline; crop cut at right
+25	8	2	der	same		matches p041_l03_w01 including the entry stroke from the left; joined to the squiggle of pos 1
+25	8	3	tat	same		
+25	8	4	ergibt	same		
+25	8	5	sich	same		
+25	8	6	dann	similar		denn outlines of the same row cannot be told apart
+25	11	1	die	same		
+25	11	4	darin	similar		only one known outline; loop of the ink is rounder; crop includes comma
+25	11	6	wir	similar		c-hook, smaller and a little lower than known outlines
+25	11	7	durch	same		
+25	11	8	den	similar		short wavy mark above the guide line as in p006_l01_w02; hook of des cannot be fully excluded; crop includes end of pos 7
+25	11	10	die	same		
+25	11	11	negation	same		
+25	11	12	nur	same		
+25	11	13	als	same		
+25	11	14	das	similar		plain e-loop but small and below the guide line; comma or dot at right edge
+25	12	1	darstellen	same		only one known outline
+25	12	2	es	different		ink is a large outline (slanted stroke with crossbar joined to a big loop), cut at the right edge; not the small hook of es and not like s
+25	12	3	nicht	same		crop includes end of pos 2 at left
+25	12	5	einen	similar		wave above the guide line matches the known outline; below it a short horizontal mark with a blob that the reading does not account for, then comma
+25	12	7	etwas	same		crop includes double underline of the next position
+25	12	9	soll	same		
+25	13	1	andere	similar		cannot tell from anderen: tail descends below the guide line and ends in a small hook to the right
+25	13	3	des	same		
+25	13	5	von	different		ink is a closed oval loop with a short down-hook at its right (like a longhand a); known outlines are a base stroke with a rising curve and no loop; o has no known outline
+25	15	1	dieses	same		
+25	15	2	axiom	similar		axiome outlines of the same row cannot be told apart
+25	15	3	lässt	same		only one known outline
+25	15	4	sich	same		
+25	15	5	in	same		
+25	15	6	zwei	same		loop at lower left with long rising stroke, closest to p092_l06_w01 and p006_l07_w06
+25	15	7	formeln	same		
+25	18	1	wenn	similar		smaller and more angular than known outlines
+25	18	2	wir	similar		c-hook on the guide line, height fits wir rather than the higher wird; smaller than known outlines
+25	18	3	diese	same		
+25	18	4	beiden	different	beide	ink ends in a c-hook with a short flat tail like beide p006_l13_w08; the final downward wave of the beiden outline is missing
+25	18	5	haben	similar		hook without base stroke (not habe); hat outlines cannot be told apart; crop includes comma
+25	18	6	so	same		
+25	18	7	aus	similar		small thick s-shape, sits higher than known outlines; not auch
+25	18	8	wir	similar		c-hook hanging below the guide line, lower than known outlines
+25	18	9	noch	same		
+25	19	1	diese	same		
+25	19	2	kann	same		
+25	19	3	durch	same		
+25	19	4	hinzunahme	same		
+25	19	5	von	same		crop cut at right; whole outline visible in the line image
+25	19	7	nicht	similar		stretch starts over the barred A of the formula (pos 6); the slanted stroke at the right edge of the crop, partly cut, fits nicht
+25	19	8	abgeleitet	same		
+25	19	9	werden	similar		c-hook with its lower end on the guide line, slightly lower than known outlines but raised relative to the neighbouring words; full stop follows
