@@ -1,0 +1,11 @@
+{
+ "note": "provisional: tuned on the dev pages with checkpoint b4 epoch 35 (src/htr/tune.py); differences between the best settings are within the noise of 420 dev words",
+ "best": {
+  "alpha": 0.6,
+  "beta": 1.5,
+  "oov_base": -8.0,
+  "oov_char": -1.5,
+  "general_top": 20000,
+  "beam": 96
+ }
+}

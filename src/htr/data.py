@@ -103,6 +103,12 @@ def augment(img: np.ndarray, rng: random.Random, strength: float = 1.0) -> np.nd
     f = np.clip(f * rng.uniform(0.75, 1.3), 0, 1) ** rng.uniform(0.7, 1.4)
     if rng.random() < 0.3 * s:
         f = f + np.random.RandomState(rng.randrange(1 << 30)).normal(0, 0.03, f.shape).astype(np.float32)
+    # erase narrow vertical bands (parts of outlines, never a whole word): only for strength > 0.5,
+    # so that runs made with the earlier default are reproducible
+    if s > 0.5 and rng.random() < 0.5 * s:
+        for _ in range(rng.randint(1, 3)):
+            x0 = rng.randrange(max(1, nw - 4))
+            f[:, x0:x0 + rng.randint(4, 14)] = 0
     return (np.clip(f, 0, 1) * 255).astype(np.uint8)
 
 

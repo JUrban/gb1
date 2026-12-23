@@ -56,25 +56,43 @@ class WordScorer:
         self.maxlen = max(len(e) for e in self.enc)
         self.index = {w: i for i, w in enumerate(self.words)}
 
+    def _targets(self):
+        if getattr(self, "Y", None) is None:
+            L = torch.tensor([len(e) for e in self.enc])
+            Y = torch.zeros(len(self.enc), self.maxlen, dtype=torch.long)
+            for k, e in enumerate(self.enc):
+                Y[k, : len(e)] = torch.tensor(e)
+            self.Y, self.L = Y.to(self.dev), L.to(self.dev)
+        return self.Y, self.L
+
     @torch.no_grad()
     def score(self, lp: torch.Tensor, lead: str = "", trail: str = "", chunk=8192):
         """lp: (T, V) log-probs of the word's frames (torch, on device).
         Returns CTC log-likelihood of lead+word+trail for every candidate (numpy)."""
         T = lp.shape[0]
+        Y0, L0 = self._targets()
         le, tr = encode(lead) if lead else [], encode(trail) if trail else []
-        out = np.full(len(self.words), -1e9, dtype=np.float64)
-        idx = [i for i, e in enumerate(self.enc) if len(e) + len(le) + len(tr) <= T]
+        N = Y0.shape[0]
+        if le or tr:                       # punctuation written with the word: part of the target
+            Y = torch.zeros(N, len(le) + self.maxlen + len(tr), dtype=torch.long, device=self.dev)
+            if le:
+                Y[:, : len(le)] = torch.tensor(le, device=self.dev)
+            Y[:, len(le): len(le) + self.maxlen] = Y0
+            rows = torch.arange(N, device=self.dev)
+            for j, t in enumerate(tr):
+                Y[rows, len(le) + L0 + j] = t
+            L = L0 + len(le) + len(tr)
+        else:
+            Y, L = Y0, L0
+        out = np.full(N, -1e9, dtype=np.float64)
+        idx = torch.nonzero(L <= T)[:, 0]
+        lp = lp.to(self.dev).float()
         for s in range(0, len(idx), chunk):
             ii = idx[s:s + chunk]
-            tg = [le + self.enc[i] + tr for i in ii]
-            B = len(tg)
-            yl = torch.tensor([len(t) for t in tg])
-            Y = torch.zeros(B, int(yl.max()), dtype=torch.long)
-            for k, t in enumerate(tg):
-                Y[k, : len(t)] = torch.tensor(t)
-            l = F.ctc_loss(lp[:, None, :].expand(T, B, lp.shape[1]), Y.to(self.dev), torch.full((B,), T), yl.to(self.dev),
+            B = len(ii)
+            l = F.ctc_loss(lp[:, None, :].expand(T, B, lp.shape[1]), Y[ii], torch.full((B,), T), L[ii],
                            blank=0, reduction="none", zero_infinity=False)
-            out[ii] = (-l).double().cpu().numpy()
+            out[ii.cpu().numpy()] = (-l).double().cpu().numpy()
         return out
 
     def evidence(self, lp_line: torch.Tensor, text: str, pad=2, topk=5):

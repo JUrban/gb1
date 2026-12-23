@@ -52,7 +52,7 @@ def page_lines(page):
     return out
 
 
-def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=10, workers=8, with_evidence=True):
+def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=20, workers=8, with_evidence=True, blind=False):
     os.makedirs(out_dir, exist_ok=True)
     scorer = WordScorer(candidate_vocab()) if with_evidence else None
     by_model = {}
@@ -61,6 +61,7 @@ def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=10, workers=8, wi
     pool = Pool(workers, initializer=_init, initargs=(lm_dir, dec_kw)) if lm_dir else None
     for mpath, pgs in by_model.items():
         model = load_model(mpath)
+        pending = []
         for page in pgs:
             lines = page_lines(page)
             lps = line_logprobs(model, [l["img"] for l in lines])
@@ -69,9 +70,14 @@ def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=10, workers=8, wi
                 if scorer is not None and l["spec"] == "T" and l["text"]:
                     l["evidence"] = scorer.evidence(lp, l["text"])
             page_lps = [lp.cpu().numpy() for lp in lps]
-            known = [l["text"] if l["spec"] == "T" else None for l in lines]     # context for the lines that follow
-            results = (page, lines, pool.apply_async(_decode_page, ((page_lps, nbest, known),)) if pool else None)
-            _finish(results, mpath, out_dir, page_lps, scorer)
+            known = [l["text"] if l["spec"] == "T" and not blind else None for l in lines]     # context for the lines that follow
+            pending.append(((page, lines, pool.apply_async(_decode_page, ((page_lps, nbest, known),)) if pool else None), page_lps))
+            while len(pending) > 2 * workers:                   # decode several pages at once, keep memory bounded
+                r, pl = pending.pop(0)
+                _finish(r, mpath, out_dir, pl, scorer, blind)
+        while pending:
+            r, pl = pending.pop(0)
+            _finish(r, mpath, out_dir, pl, scorer, blind)
         del model
         torch.cuda.empty_cache()
     if pool:
@@ -90,23 +96,23 @@ def spans_px(lp, text, width):
     return [(s_["tok"], int(s_["f0"] * pxf), int(s_["f1"] * pxf), round(s_["logp"] / max(1, len(s_["tok"])), 3)) for s_ in sp]
 
 
-def _finish(results, mpath, out_dir, page_lps=None, scorer=None):
+def _finish(results, mpath, out_dir, page_lps=None, scorer=None, blind=False):
     page, lines, fut = results
     if fut is not None:
         for k, (l, nb) in enumerate(zip(lines, fut.get())):
-            l["nbest"] = nb[:5]
+            l["nbest"] = [dict(text=d["text"], score=round(d["score"], 3), am=round(d["am"], 3), lm=round(d["lm"], 3)) for d in nb]
             l["lm_text"] = nb[0]["text"] if nb else ""
             l["confusion"] = confusion(nb)
             if page_lps is not None:
                 l["spans"] = spans_px(page_lps[k], l["lm_text"], l["w"])        # of the machine reading
-                if scorer is not None and l["spec"] != "T" and l["lm_text"].strip():
+                if scorer is not None and l["lm_text"].strip():
                     # LM-free ranking of the candidate vocabulary on each word position of the machine reading
                     l["evidence_hyp"] = scorer.evidence(torch.from_numpy(page_lps[k]).to(scorer.dev), l["lm_text"])
                 if l.get("text"):
                     l["spans_ref"] = spans_px(page_lps[k], l["text"], l["w"])   # of the transcription
     for l in lines:
         l.pop("img", None)
-    json.dump(dict(page=page, model=mpath, lines=lines), open(f"{out_dir}/p{page:03d}.json", "w"), ensure_ascii=False, indent=1)
+    json.dump(dict(page=page, model=mpath, blind=blind, lines=lines), open(f"{out_dir}/p{page:03d}.json", "w"), ensure_ascii=False)
 
 
 def main():
@@ -116,12 +122,16 @@ def main():
     ap.add_argument("--pages", default="all")
     ap.add_argument("--lm", default=f"{ROOT}/models/lm")
     ap.add_argument("--out", default=f"{ROOT}/data/readings")
-    ap.add_argument("--alpha", type=float, default=0.6)
-    ap.add_argument("--beta", type=float, default=1.5)
-    ap.add_argument("--beam", type=int, default=32)
-    ap.add_argument("--oov-base", type=float, default=-8.0)
-    ap.add_argument("--oov-char", type=float, default=-1.5)
+    ap.add_argument("--alpha", type=float, default=None, help="decoder settings default to models/lm/decoder.json")
+    ap.add_argument("--beta", type=float, default=None)
+    ap.add_argument("--beam", type=int, default=None)
+    ap.add_argument("--oov-base", type=float, default=None)
+    ap.add_argument("--oov-char", type=float, default=None)
     ap.add_argument("--no-lm", action="store_true")
+    ap.add_argument("--blind", action="store_true",
+                    help="do not use the transcription of a line as language-model context for the next one "
+                         "(for evaluation: every line is read as if its neighbours were unread too)")
+    ap.add_argument("--workers", type=int, default=8)
     args = ap.parse_args()
     pages = list(range(1, 126)) if args.pages == "all" else [int(x) for x in args.pages.split(",")]
     if args.folds:
@@ -130,7 +140,7 @@ def main():
     else:
         mfp = lambda p: args.model
     kw = dict(alpha=args.alpha, beta=args.beta, beam=args.beam, oov_base=args.oov_base, oov_char=args.oov_char)
-    read(pages, mfp, None if args.no_lm else args.lm, kw, args.out)
+    read(pages, mfp, None if args.no_lm else args.lm, kw, args.out, workers=args.workers, blind=args.blind)
 
 
 if __name__ == "__main__":

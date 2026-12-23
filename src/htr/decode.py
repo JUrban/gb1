@@ -188,6 +188,46 @@ class Decoder:
         return res[:nbest]
 
 
+DEFAULTS = dict(alpha=0.6, beta=1.5, beam=32, oov_base=-8.0, oov_char=-1.5, general_top=None)
+
+
+def lexicon_words(lm_dir: str, general_top=None, freq_list="/project/data/ext/freq/de_full.txt"):
+    """Words of the lexicon.  `general_top` keeps, of the words that are known only from the
+    general frequency list, the N most frequent (None = all); words from the manuscript's
+    domain (Bernays transcriptions, logic articles, dictionary) are always kept."""
+    import json
+    lex = json.load(open(f"{lm_dir}/lexicon.json"))
+    if general_top is None:
+        return set(lex)
+    rank = {}
+    for i, ln in enumerate(open(freq_list, encoding="utf-8")):
+        q = ln.split()
+        if len(q) == 2:
+            rank.setdefault(q[0].lower().replace("ß", "ss"), i)
+    return {w for w, src in lex.items() if src != ["general"] or rank.get(w, 10 ** 9) < general_top}
+
+
+def decoder_settings(lm_dir: str, **override):
+    """Tuned settings (config/decoder.json, written by src/htr/tune.py; a decoder.json next to the
+    language model takes precedence) over the defaults; explicit values win."""
+    import json, os
+    kw = dict(DEFAULTS)
+    f = f"{lm_dir}/decoder.json"
+    if not os.path.exists(f):
+        f = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "config", "decoder.json")
+    if os.path.exists(f):
+        kw.update({k: v for k, v in json.load(open(f)).get("best", {}).items() if k in kw or k in ("max_chars", "char_floor", "lookahead")})
+    kw.update({k: v for k, v in override.items() if v is not None})
+    return kw
+
+
+def load_decoder(lm_dir: str, **override):
+    from lm.ngram import Mix
+    kw = decoder_settings(lm_dir, **override)
+    top = kw.pop("general_top", None)
+    return Decoder(Mix.load(f"{lm_dir}/lm.pkl"), Lexicon(lexicon_words(lm_dir, top)), **kw)
+
+
 def confusion(nbest, temperature=1.0, max_alts=4):
     """Token-level alternatives of the 1-best from the n-best list.
     Returns list of (token, posterior, [(alt, posterior), ...])."""

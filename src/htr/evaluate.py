@@ -17,7 +17,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from autoalign import line_logprobs, load_model  # noqa: E402
 from htr.charset import ITOS  # noqa: E402
 from htr.data import DEV_PAGES, TEST_PAGES, bernays_items  # noqa: E402
-from htr.decode import Decoder, Lexicon, confusion  # noqa: E402
+from htr.decode import confusion, load_decoder  # noqa: E402
 from htr.metrics import cer, wer  # noqa: E402
 from lm.ngram import Mix  # noqa: E402
 
@@ -37,9 +37,7 @@ def greedy_text(lp):
 
 def _init(lm_dir, kw):
     global _DEC
-    lm = Mix.load(f"{lm_dir}/lm.pkl")
-    lex = Lexicon(json.load(open(f"{lm_dir}/lexicon.json")).keys())
-    _DEC = Decoder(lm, lex, **kw)
+    _DEC = load_decoder(lm_dir, **(kw or {}))
 
 
 def _decode_page(args):
@@ -96,17 +94,18 @@ def main():
     ap.add_argument("--model", required=True)
     ap.add_argument("--pages", default="dev")
     ap.add_argument("--lm", default=None)
-    ap.add_argument("--alpha", type=float, default=0.6)
-    ap.add_argument("--beta", type=float, default=1.5)
-    ap.add_argument("--beam", type=int, default=32)
-    ap.add_argument("--oov-base", type=float, default=-8.0)
-    ap.add_argument("--oov-char", type=float, default=-1.5)
+    ap.add_argument("--alpha", type=float, default=None, help="default: models/lm/decoder.json, else built-in")
+    ap.add_argument("--beta", type=float, default=None)
+    ap.add_argument("--beam", type=int, default=None)
+    ap.add_argument("--oov-base", type=float, default=None)
+    ap.add_argument("--oov-char", type=float, default=None)
     ap.add_argument("--out", default=None)
     args = ap.parse_args()
     pages = DEV_PAGES if args.pages == "dev" else TEST_PAGES if args.pages == "test" else [int(x) for x in args.pages.split(",")]
     kw = dict(alpha=args.alpha, beta=args.beta, beam=args.beam, oov_base=args.oov_base, oov_char=args.oov_char)
     res, items = run(args.model, pages, args.lm, kw)
-    res.update(model=args.model, pages=pages, decoder=kw if args.lm else None)
+    from htr.decode import decoder_settings
+    res.update(model=args.model, pages=pages, decoder=decoder_settings(args.lm, **kw) if args.lm else None)
     print(json.dumps({k: (round(v, 4) if isinstance(v, float) else v) for k, v in res.items()}))
     if args.out:
         os.makedirs(os.path.dirname(args.out), exist_ok=True)

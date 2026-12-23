@@ -1,19 +1,29 @@
-"""Calibrate the per-word confidence of the decoder on held-out pages.
+"""Calibrate the per-word confidence of machine readings on held-out pages.
 
-The decoder's "posterior" of a word is its share of the n-best probability mass.
-That number is over-confident (the n-best list is short and its entries are
-correlated).  Here it is mapped to an honest probability of being correct:
+Input: reading files of pages that the recogniser was not trained on
+(`read_pages.py --blind`, so that no transcription is used as context).
 
-  1. temperature T on the n-best scores, chosen to minimise the negative
-     log-likelihood of word correctness on the calibration pages;
-  2. isotonic regression (pool-adjacent-violators) from the tempered posterior
-     to the observed frequency of correct words.
+Two signals are available for every word of a reading:
 
-A word of the 1-best reading counts as correct if the word-level edit alignment
-with the reference line maps it onto an identical reference word.
+  posterior   share of the n-best probability mass (optical model + lexicon + language model);
+              over-confident as it stands, because the n-best list is short and its entries
+              are correlated;
+  support     optical support without any language model: the probability of the word among
+              all words of the candidate vocabulary, on the frames of its position
+              (src/htr/evidence.py); 0 for a word outside that vocabulary.
 
-  python src/htr/calibrate.py --model M --fit dev  --out models/lm/calibration.json
-  python src/htr/calibrate.py --model M --test test --cal models/lm/calibration.json   # reliability table
+Methods (chosen by leave-one-page-out cross-validation on the fitting pages):
+
+  raw        the posterior as it is
+  isotonic   temperature on the n-best scores + isotonic regression (pool adjacent violators)
+  logistic   logistic regression on logit(tempered posterior), log support, "is in the
+             candidate vocabulary", "is a word" (not a formula placeholder or punctuation)
+
+A word of the reading counts as correct if the word-level edit alignment with the
+reference line maps it onto an identical reference token.
+
+  python src/htr/calibrate.py --readings data/readings_blind --fit dev --test test --out models/lm/calibration.json
+  python src/htr/calibrate.py --readings data/readings_blind --fit dev,test --out models/lm/calibration.json   # final refit
 """
 from __future__ import annotations
 
@@ -24,23 +34,43 @@ import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from htr.data import DEV_PAGES, TEST_PAGES  # noqa: E402
 from htr.decode import confusion  # noqa: E402
-from htr.evaluate import run  # noqa: E402
+
+CLASSES = (("H", 0.90), ("M", 0.60), ("L", 0.30), ("U", 0.0))
+TEMPS = (1, 2, 3, 5, 8, 12, 20)
 
 
-def word_records(items, temperature=1.0):
-    """[(posterior, correct)] for every word of the 1-best reading of clean lines."""
+def conf_class(p: float) -> str:
+    return next(c for c, lo in CLASSES if p >= lo)
+
+
+def line_words(line, temperature=1.0):
+    """Features of every token of the 1-best reading of a line: [dict(tok, post, support, in_vocab, is_word)]."""
+    cn = confusion(line.get("nbest") or [], temperature=temperature)
+    ev = line.get("evidence_hyp") or []
     out = []
-    for it in items:
-        if it["approx"] or not it.get("nbest"):
-            continue
-        cn = confusion(it["nbest"], temperature=temperature)
-        hyp, ref = [w for w, _, _ in cn], it["text"].split()
-        ok = [False] * len(hyp)
-        for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(a=hyp, b=ref, autojunk=False).get_opcodes():
-            if tag == "equal":
-                for k in range(i1, i2):
-                    ok[k] = True
-        out += [(p, o) for (_, p, _), o in zip(cn, ok)]
+    for k, (w, p, alts) in enumerate(cn):
+        e = ev[k] if k < len(ev) and ev[k].get("tok") == w else {}
+        out.append(dict(tok=w, post=float(p), support=float(e.get("support", 0.0)), in_vocab=bool(e.get("in_vocab", False)),
+                        is_word=e.get("kind") == "word" if e else any(c.isalpha() for c in w), alts=alts))
+    return out
+
+
+def records(readings_dir, pages, temperature=1.0):
+    """[(page, features, correct)] for the words of clean transcribed lines."""
+    out = []
+    for pg in pages:
+        R = json.load(open(f"{readings_dir}/p{pg:03d}.json"))
+        for l in R["lines"]:
+            if l.get("spec") != "T" or l.get("approx") or not l.get("nbest"):
+                continue
+            ws = line_words(l, temperature)
+            hyp, ref = [w["tok"] for w in ws], l["text"].split()
+            ok = [False] * len(hyp)
+            for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(a=hyp, b=ref, autojunk=False).get_opcodes():
+                if tag == "equal":
+                    for k in range(i1, i2):
+                        ok[k] = True
+            out += [(pg, w, o) for w, o in zip(ws, ok)]
     return out
 
 
@@ -61,64 +91,117 @@ def pav(x, y):
     return [b[1] for b in blocks], [b[2] for b in blocks]
 
 
-def apply_cal(cal, p):
-    xs, ys = cal["x"], cal["y"]
-    k = int(np.searchsorted(xs, p, side="left"))
-    return float(ys[min(k, len(ys) - 1)])
+def _x(w):
+    p = min(max(w["post"], 1e-4), 1 - 1e-4)
+    return [1.0, np.log(p / (1 - p)), np.log(w["support"] + 1e-3), float(w["in_vocab"]), float(w["is_word"])]
 
 
-def reliability(recs, cal=None, bins=(0, .3, .6, .9, 1.0001)):
+def fit_logistic(X, y, l2=1.0, iters=200):
+    X, y = np.asarray(X, float), np.asarray(y, float)
+    w = np.zeros(X.shape[1])
+    R = l2 * np.eye(X.shape[1]); R[0, 0] = 0
+    for _ in range(iters):                      # Newton steps on the penalised log-likelihood
+        p = 1 / (1 + np.exp(-X @ w))
+        g = X.T @ (p - y) + R @ w
+        H = (X * (p * (1 - p))[:, None]).T @ X + R + 1e-6 * np.eye(X.shape[1])
+        step = np.linalg.solve(H, g)
+        w -= step
+        if np.abs(step).max() < 1e-7:
+            break
+    return w.tolist()
+
+
+def fit(method, recs_by_T):
+    """recs_by_T: {T: [(page, feat, ok)]}.  Returns the calibration dict."""
+    def nll_T(T):
+        r = recs_by_T[T]
+        p = np.clip([w["post"] for _, w, _ in r], 1e-4, 1 - 1e-4); o = np.array([ok for _, _, ok in r], float)
+        return float(-(o * np.log(p) + (1 - o) * np.log(1 - p)).mean())
+    if method == "raw":
+        return dict(method="raw", temperature=1)
+    T = min(recs_by_T, key=nll_T)
+    r = recs_by_T[T]
+    if method == "isotonic":
+        xs, ys = pav([w["post"] for _, w, _ in r], [float(ok) for _, _, ok in r])
+        return dict(method="isotonic", temperature=T, x=xs, y=ys)
+    return dict(method="logistic", temperature=T, w=fit_logistic([_x(w) for _, w, _ in r], [float(ok) for _, _, ok in r]),
+                features=["1", "logit posterior", "log(support+1e-3)", "in candidate vocabulary", "is a word"])
+
+
+def apply_cal(cal, w) -> float:
+    """Calibrated probability that the token `w` (dict from line_words at cal['temperature']) is correct."""
+    if cal["method"] == "raw":
+        return w["post"]
+    if cal["method"] == "isotonic":
+        k = int(np.searchsorted(cal["x"], w["post"], side="left"))
+        return float(cal["y"][min(k, len(cal["y"]) - 1)])
+    return float(1 / (1 + np.exp(-float(np.dot(cal["w"], _x(w))))))
+
+
+def reliability(P, O):
+    P, O = np.asarray(P, float), np.asarray(O, float)
     rows = []
-    P = np.array([apply_cal(cal, p) if cal else p for p, _ in recs]); O = np.array([o for _, o in recs], float)
-    for a, b in zip(bins, bins[1:]):
-        m = (P >= a) & (P < b)
-        rows.append(dict(range=f"{a:.1f}-{min(b, 1.0):.1f}", n=int(m.sum()), mean_conf=float(P[m].mean()) if m.any() else None,
-                         accuracy=float(O[m].mean()) if m.any() else None))
-    ece = sum(r["n"] * abs(r["mean_conf"] - r["accuracy"]) for r in rows if r["n"]) / max(1, len(recs))
-    return rows, ece, float(O.mean())
+    for (c, lo), hi in zip(CLASSES, (1.0001, 0.90, 0.60, 0.30)):
+        m = (P >= lo) & (P < hi)
+        rows.append(dict(cls=c, range=f"{lo:.2f}-{min(hi, 1.0):.2f}", n=int(m.sum()), mean_conf=round(float(P[m].mean()), 3) if m.any() else None,
+                         accuracy=round(float(O[m].mean()), 3) if m.any() else None))
+    ece = sum(r["n"] * abs(r["mean_conf"] - r["accuracy"]) for r in rows if r["n"]) / max(1, len(P))
+    pc = np.clip(P, 1e-4, 1 - 1e-4)
+    nll = float(-(O * np.log(pc) + (1 - O) * np.log(1 - pc)).mean())
+    return dict(rows=rows, ece=round(float(ece), 4), nll=round(nll, 4), accuracy=round(float(O.mean()), 4), n=int(len(P)))
+
+
+def evaluate(cal, readings_dir, pages):
+    r = records(readings_dir, pages, cal["temperature"])
+    return reliability([apply_cal(cal, w) for _, w, _ in r], [ok for _, _, ok in r])
+
+
+def pages_of(s):
+    out = []
+    for part in s.split(","):
+        out += DEV_PAGES if part == "dev" else TEST_PAGES if part == "test" else [int(part)]
+    return out
 
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--model", required=True)
-    ap.add_argument("--lm", default="/project/models/lm")
-    ap.add_argument("--fit", default=None)
+    ap.add_argument("--readings", required=True)
+    ap.add_argument("--fit", default="dev")
     ap.add_argument("--test", default=None)
-    ap.add_argument("--cal", default=None)
+    ap.add_argument("--method", default=None, help="raw | isotonic | logistic (default: chosen by cross-validation)")
     ap.add_argument("--out", default=None)
-    ap.add_argument("--alpha", type=float, default=0.6)
-    ap.add_argument("--beta", type=float, default=1.5)
     a = ap.parse_args()
-    pg = lambda s: DEV_PAGES if s == "dev" else TEST_PAGES if s == "test" else [int(x) for x in s.split(",")]
-    kw = dict(alpha=a.alpha, beta=a.beta)
-    if a.fit:
-        _, items = run(a.model, pg(a.fit), a.lm, kw)
-        best = None
-        for T in (1, 2, 3, 5, 8, 12, 20):
-            r = word_records(items, T)
-            p = np.clip(np.array([x for x, _ in r]), 1e-4, 1 - 1e-4); o = np.array([y for _, y in r], float)
-            nll = float(-(o * np.log(p) + (1 - o) * np.log(1 - p)).mean())
-            print(f"T={T:<3} words {len(r)}  NLL {nll:.4f}")
-            if best is None or nll < best[0]:
-                best = (nll, T, r)
-        _, T, r = best
-        xs, ys = pav([p for p, _ in r], [float(o) for _, o in r])
-        cal = dict(temperature=T, x=xs, y=ys, n=len(r), pages=pg(a.fit), model=a.model, decoder=kw)
-        rows, ece, acc = reliability(r, cal)
-        print(f"chosen T={T}; word accuracy {acc:.3f}; after calibration ECE {ece:.3f}")
-        if a.out:
-            json.dump(cal, open(a.out, "w"), indent=1)
+    fit_pages = pages_of(a.fit)
+    by_T = {T: records(a.readings, fit_pages, T) for T in TEMPS}
+    report = dict(fit_pages=fit_pages, n_fit=len(by_T[1]))
+    # leave-one-page-out cross-validation of the three methods
+    cv = {}
+    for m in ("raw", "isotonic", "logistic"):
+        P, O = [], []
+        for held in fit_pages:
+            tr = {T: [x for x in r if x[0] != held] for T, r in by_T.items()}
+            cal = fit(m, tr)
+            te = [x for x in by_T[cal["temperature"]] if x[0] == held]
+            P += [apply_cal(cal, w) for _, w, _ in te]; O += [ok for _, _, ok in te]
+        cv[m] = reliability(P, O)
+        print(f"cross-validation {m:9s} NLL {cv[m]['nll']:.4f}  ECE {cv[m]['ece']:.4f}  " +
+              "  ".join(f"{r['cls']}: {r['n']} @ {r['accuracy']}" for r in cv[m]["rows"]))
+    method = a.method or min(cv, key=lambda m: cv[m]["nll"])
+    cal = fit(method, by_T)
+    cal.update(pages=fit_pages, n=len(by_T[1]), cv=cv, readings=a.readings)
+    print(f"method: {method} (temperature {cal['temperature']}); word accuracy on the fitting pages {cv[method]['accuracy']:.3f}")
     if a.test:
-        cal = json.load(open(a.cal))
-        _, items = run(a.model, pg(a.test), a.lm, kw)
-        r = word_records(items, cal["temperature"])
-        raw_rows, raw_ece, acc = reliability(word_records(items, 1.0))
-        rows, ece, acc = reliability(r, cal)
-        print(f"word accuracy {acc:.3f}; ECE raw {raw_ece:.3f} -> calibrated {ece:.3f}")
-        for row in rows:
-            print(row)
-        if a.out and not a.fit:
-            json.dump(dict(rows=rows, ece=ece, raw_ece=raw_ece, accuracy=acc, raw_rows=raw_rows), open(a.out, "w"), indent=1)
+        tp = pages_of(a.test)
+        report["test_pages"] = tp
+        report["test"] = evaluate(cal, a.readings, tp)
+        report["test_raw"] = evaluate(dict(method="raw", temperature=1), a.readings, tp)
+        print(f"test pages {tp}: accuracy {report['test']['accuracy']:.3f}  NLL raw {report['test_raw']['nll']:.4f} -> {report['test']['nll']:.4f}  "
+              f"ECE raw {report['test_raw']['ece']:.4f} -> {report['test']['ece']:.4f}")
+        for r in report["test"]["rows"]:
+            print("  ", r)
+        cal["test"] = report
+    if a.out:
+        json.dump(cal, open(a.out, "w"), indent=1)
 
 
 if __name__ == "__main__":

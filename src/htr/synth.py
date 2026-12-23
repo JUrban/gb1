@@ -152,6 +152,9 @@ class SynthBatches(torch.utils.data.IterableDataset):
             yield collate(items[:n])
 
 
+FORMULA_TOK = "¤"
+
+
 class BankLines:
     """Cut-and-paste lines in Bernays's own hand: word crops from the word bank
     (training pages only) arranged in the order of real sentences from the
@@ -163,10 +166,25 @@ class BankLines:
         recs = [json.loads(l) for l in open(f"{bank}/index.jsonl", encoding="utf-8")]
         if min_logp is None:        # relative to the bank: drop the worst-aligned crops (the scale of the scores depends on the model)
             min_logp = float(np.quantile([r["logp_char"] for r in recs], drop_worst))
-        self.bank = {}
+        # A word crop next to a formula can contain formula ink (the placeholder has no extent of its own).
+        # Such a crop is used only if it is not wider than the word usually is.
+        toks = {(r["page"], r["line"], r["k"]): r["tok"] for r in recs}
+        nxt = lambda r: any(toks.get((r["page"], r["line"], r["k"] + d), "").startswith(FORMULA_TOK) for d in (-1, 1))
+        free = {}
+        for r in recs:
+            if not nxt(r):
+                free.setdefault(r["tok"], []).append(r["x1"] - r["x0"])
+        per_char = float(np.quantile([(r["x1"] - r["x0"]) / max(1, len(r["tok"])) for r in recs if not nxt(r)], 0.85))
+        self.bank, self.n_dropped_wide = {}, 0
         for r in recs:
             if r["logp_char"] < min_logp or (r["x1"] - r["x0"]) < 6 or r.get("approx"):
                 continue
+            if nxt(r) and not r["tok"].startswith(FORMULA_TOK):
+                w = r["x1"] - r["x0"]
+                ref = 1.4 * float(np.median(free[r["tok"]])) + 8 if len(free.get(r["tok"], ())) >= 2 else per_char * len(r["tok"]) + 12
+                if w > ref:
+                    self.n_dropped_wide += 1
+                    continue
             self.bank.setdefault(r["tok"], []).append(f"{bank}/img/{r['id']}.png")
         self.sents = [s for s in (sentences or []) if len(s) >= 1]
         self.ruess = ruess

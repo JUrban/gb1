@@ -17,26 +17,12 @@ from multiprocessing import Pool
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from autoalign import line_logprobs, load_model  # noqa: E402
 from htr.data import DEV_PAGES, TEST_PAGES, bernays_items  # noqa: E402
-from htr.decode import Decoder, Lexicon  # noqa: E402
+from htr.decode import Decoder, Lexicon, lexicon_words  # noqa: E402
 from htr.metrics import cer, wer  # noqa: E402
 from lm.ngram import Mix  # noqa: E402
 
 ROOT = "/project"
 _G = {}
-
-
-def lexicon_words(lm_dir: str, general_top: int | None):
-    """Words of the lexicon; `general_top` keeps only the N most frequent of the
-    words that are known from the general frequency list alone (None = all)."""
-    lex = json.load(open(f"{lm_dir}/lexicon.json"))
-    if general_top is None:
-        return set(lex)
-    rank = {}
-    for i, ln in enumerate(open(f"{ROOT}/data/ext/freq/de_full.txt", encoding="utf-8")):
-        p = ln.split()
-        if len(p) == 2:
-            rank.setdefault(p[0].lower().replace("ß", "ss"), i)
-    return {w for w, src in lex.items() if src != ["general"] or rank.get(w, 10 ** 9) < general_top}
 
 
 def _job(a):
