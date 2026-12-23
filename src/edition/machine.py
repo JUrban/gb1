@@ -21,7 +21,8 @@ from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from alignfmt import ROOT, blocks  # noqa: E402
-from htr.calibrate import apply_cal, conf_class, line_words  # noqa: E402
+from htr.calibrate import apply_cal, conf_class, line_words, train_counts  # noqa: E402
+from htr.data import DEV_PAGES, TEST_PAGES  # noqa: E402
 
 FORMULA = "¤"
 PUNCT = ".,:;!?()„“"
@@ -81,9 +82,14 @@ def words_of(line, cal=None):
     """Tokens of the machine reading of a line with calibrated confidence and alternatives."""
     cal = cal or calibration()
     out = []
-    for w in line_words(line, cal.get("temperature", 1)):
+    for w in line_words(line, cal.get("temperature", 1), train_counts(cal.get("applied_heldout", cal.get("heldout", DEV_PAGES + TEST_PAGES)))):
         p = 1.0 if w["tok"] == FORMULA or not w["tok"].strip(PUNCT) else apply_cal(cal, w)
-        out.append(dict(tok=w["tok"], p=p, cls=conf_class(p), alts=[(a, q) for a, q in w["alts"] if a != "∅"],
+        core, merged = w["tok"].strip(PUNCT), {}
+        for a, q in w["alts"]:                    # alternatives that differ only in punctuation or glue a formula are not alternatives
+            ac = " ".join(t.strip(PUNCT) for t in a.split() if t.strip(PUNCT) and FORMULA not in t)
+            if a != "∅" and ac and ac != core:
+                merged[ac] = merged.get(ac, 0.0) + q
+        out.append(dict(tok=w["tok"], p=p, cls=conf_class(p), alts=sorted(merged.items(), key=lambda x: -x[1]),
                         drop=sum(q for a, q in w["alts"] if a == "∅"), support=w["support"], in_vocab=w["in_vocab"]))
     return out
 
@@ -161,3 +167,109 @@ def transcription_evidence(line):
         if e["rank"] is not None and e["rank"] > 3 and e["support"] < 0.05:
             weak.append(dict(word=e["word"], rank=e["rank"], support=e["support"], better=[(a, q) for a, q in e["alts"][:3]]))
     return len(words), sum(1 for e in words if e.get("rank") == 1), weak
+
+
+# ---------------------------------------------------------------- page report for the edition
+class Bank:
+    """Word crops of transcribed lines (src/htr/wordbank.py): parallel occurrences of a word."""
+
+    def __init__(self, path=None, drop_worst=0.3):
+        import numpy as np
+        path = path or next((p for p in (f"{ROOT}/data/wordbank_all", f"{ROOT}/data/wordbank") if os.path.exists(f"{p}/index.jsonl")), None)
+        self.by = {}
+        if path is None:
+            return
+        recs = [json.loads(l) for l in open(f"{path}/index.jsonl", encoding="utf-8")]
+        thr = float(np.quantile([r["logp_char"] for r in recs], drop_worst)) if recs else 0.0
+        for r in recs:
+            core = r["tok"].strip(PUNCT)
+            if core and r["logp_char"] >= thr and not r.get("approx"):
+                self.by.setdefault(core, []).append(r)
+        for v in self.by.values():
+            v.sort(key=lambda r: -r["logp_char"])
+
+    def parallels(self, word, not_page=None, n=3):
+        out, seen = [], set()
+        for r in self.by.get(word.strip(PUNCT), []):
+            if r["page"] == not_page or r["page"] in seen:
+                continue
+            out.append(r["id"]); seen.add(r["page"])
+            if len(out) == n:
+                break
+        return out, len(self.by.get(word.strip(PUNCT), []))
+
+
+def english(path=None):
+    """{(page, line): English of the proposal} from transcription/machine_readings.tsv, if translated."""
+    import csv
+    path = path or f"{ROOT}/transcription/machine_readings.tsv"
+    if not os.path.exists(path):
+        return {}
+    return {(int(r["page"]), int(r["line"])): r.get("english", "") for r in csv.DictReader(open(path, encoding="utf-8"), delimiter="\t") if r.get("english")}
+
+
+def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub="readings", held_out=False, en=None):
+    """kinds: {line: 'T' | 'U' | 'F' | 'X'}.  Returns None when the page has not been read, else
+    dict(d={line: [markdown lines]}, e=[...], f=[...], g=[...], n_prop=int)."""
+    from edition.lexicon import ruess_ref
+    got = load_page(page, sub)
+    if got is None:
+        return None
+    lines, model = got
+    cal = calibration()
+    D, E, Fb, G = {}, [], [], []
+    props = {}
+    for lid in sorted(lines):
+        if kinds.get(lid) != "U":
+            continue
+        pr = proposal(lines[lid], cal)
+        if pr is None:
+            continue
+        props[lid] = pr
+        D[lid] = [f"  \n  <sub>machine proposal (not part of the transcription): {pr['text']}</sub>"]
+        E.append(f"- l{lid:02d}: {pr['text']}")
+        t = (en or {}).get((page, lid))
+        if t:
+            Fb.append(f"- l{lid:02d}: {t}")
+    if props:
+        G.append("**Machine proposals for untranscribed lines.** Reading of the ink by the recogniser (`reports/recogniser.md`), "
+                 "ranked with a lexicon and a language model. p = calibrated probability that the word is right "
+                 "(`reports/calibration.md`); class H ≥ 0.90, M ≥ 0.60, L ≥ 0.30, U < 0.30. "
+                 "*optical* = share of the word among all candidate words on its stretch of ink, without language model; "
+                 "*parallels* = the same word as transcribed by the expert elsewhere in the manuscript (crop ids), for comparison of the outlines; "
+                 "*dictionary* = entry in Ruess's dictionary of Gabelsberger outlines.\n")
+        G.append("| line | word | class | p | alternatives | optical | parallels | dictionary |")
+        G.append("|---|---|---|---|---|---|---|---|")
+        for lid, pr in props.items():
+            for w in pr["words"]:
+                core = w["tok"].strip(PUNCT)
+                if w["tok"] == FORMULA or not core:
+                    continue
+                par, n_par = bank.parallels(core, page) if bank else ([], 0)
+                ref = ruess_ref(core, ridx)[0] if ridx else ""
+                alts = ", ".join(f"{cased(a)} {q:.2f}" for a, q in w["alts"][:3])
+                G.append(f"| l{lid:02d} | {cased(core)} | {w['cls']} | {w['p']:.2f} | {alts} | {w['support']:.2f} | "
+                         f"{', '.join('`' + x[10:] + '`' for x in par)}{f' ({n_par} in all)' if n_par > len(par) else ''} | {ref} |")
+        G.append("")
+    # evidence for the expert transcription
+    n_w = n_1 = 0
+    weak = []
+    for lid in sorted(lines):
+        if kinds.get(lid) != "T":
+            continue
+        a, b, wk = transcription_evidence(lines[lid])
+        n_w += a; n_1 += b
+        weak += [(lid, x) for x in wk]
+    if n_w:
+        how = ("The recogniser was not trained on this page." if held_out else
+               "The recogniser was trained on these very lines, so agreement is weak evidence; a transcribed word that it still "
+               "does not find is worth a second look (wrong line, different wording, or simply a hard outline).")
+        G.append(f"**Optical check of the transcription.** {n_1} of {n_w} transcribed words are the optically best candidate "
+                 f"at their position among {'the candidate vocabulary'} (no language model). {how}\n")
+        if weak:
+            G.append("| line | transcribed | rank | optically better candidates |")
+            G.append("|---|---|---|---|")
+            for lid, x in weak[:40]:
+                G.append(f"| l{lid:02d} | {cased(x['word'])} | {x['rank']} | {', '.join(f'{cased(a)} {q:.2f}' for a, q in x['better'])} |")
+            G.append("")
+    return dict(d=D, e=E, f=Fb, g=G, n_prop=len(props), props=props, model=model)

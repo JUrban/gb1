@@ -13,6 +13,7 @@ import json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from alignfmt import ROOT, block_of, load as load_align  # noqa: E402
+from edition import machine  # noqa: E402
 from edition.german import render  # noqa: E402
 from edition.export_de import block_name  # noqa: E402
 
@@ -109,7 +110,23 @@ def image_observations(page: int):
     return _OBS.get(page, [])
 
 
-def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
+def line_kinds(d, imf):
+    """What each segmented line is: T transcribed, U shorthand without transcription, F formula only, X not text."""
+    kinds = {}
+    for l in d["lines"]:
+        lid = l["line"]
+        a = d["al"].get(lid)
+        f_ = imf.get(lid)
+        if a is not None:
+            kinds[lid] = "T" if isinstance(a["spec"], list) else a["spec"]
+        elif f_ is not None:
+            kinds[lid] = {"M": "U", "F": "F", "X": "X"}.get(f_["kind"], "U")
+        else:
+            kinds[lid] = "U" if not d["al"] else None
+    return kinds
+
+
+def build_page(page: int, manifest: dict, readings: dict | None = None, ctx: dict | None = None) -> str:
     d = page_data(page, manifest)
     m, b = d["m"], d["block"]
     toks = b["tokens"] if b else []
@@ -188,6 +205,9 @@ def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
     L.append("Wording of the expert transcription placed on the manuscript lines. "
              "`⟨…⟩` not transcribed; `[Wort?]` doubtful; `~~…~~` struck out; `[…]` editorial supplement; `_…_` underlined; `$…$` formula.\n")
     rd = (readings or {}).get(page, {})
+    ctx = ctx or {}
+    mr = machine.page_report(page, line_kinds(d, imf), ctx.get("bank"), ctx.get("ridx"), ctx.get("sub", "readings"),
+                             held_out=page in ctx.get("held_out", ()), en=ctx.get("en")) if ctx.get("machine") else None
     for l in d["lines"]:
         lid = l["line"]
         a = d["al"].get(lid)
@@ -211,9 +231,8 @@ def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
             note = ""
         flag = "!" if (a and a["approx"]) else ""
         L.append(f"- **l{lid:02d}{flag}** {txt}" + (f"  \n  <sub>note: {note}</sub>" if note else ""))
-        r = rd.get(str(lid)) or rd.get(lid)
-        if r:
-            L.append(f"  \n  <sub>machine reading (out-of-fold): {r}</sub>")
+        if mr and lid in mr["d"]:
+            L += mr["d"][lid]
     lost = [k for k, t in enumerate(toks) if t["k"] in ("w", "m") and not t.get("ed") and k not in tok_line] if len(b["pages"] if b else []) == 1 else []
     if lost:
         L.append(f"\nTranscribed but not located on a segmented line: " + render(toks, lost))
@@ -231,6 +250,9 @@ def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
         fns = [f for f in b.get("footnotes", []) if not f["ms"]] if page == b["pages"][0] else []
         if fns:
             L.append("Footnotes of the transcriber: " + "; ".join("{Ed.: " + re.sub(r"\\ed[lr]\\?", "", f["t"]).strip() + "} (after “" + render(toks, range(max(0, f["at"] - 3), f["at"])) + "”)" for f in fns) + "\n")
+        if mr and mr["e"]:
+            L.append("Machine proposals for the untranscribed lines (see block G; `[Wort?]` doubtful, `⟨Wort?⟩` very doubtful, `¤` a formula):\n")
+            L += mr["e"] + [""]
         L.append("## F. English translation\n")
         if en_path and os.path.exists(en_path):
             en = [p for p in re.split(r"\n\s*\n", open(en_path, encoding="utf-8").read().strip()) if p.strip()]
@@ -240,8 +262,16 @@ def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
             L.append("(not yet translated)\n")
     else:
         L.append("No expert transcription.\n")
+        if mr and mr["e"]:
+            L.append("Machine proposals (see block G; `[Wort?]` doubtful, `⟨Wort?⟩` very doubtful, `¤` a formula):\n")
+            L += mr["e"] + [""]
         L.append("## F. English translation\n")
-        L.append("None: nothing is translated without a reading.\n")
+        if not (mr and mr["f"]):
+            L.append("None: nothing is translated without a reading.\n")
+    if mr and mr["f"]:
+        L.append("Machine translation of the machine proposals above. Words of class U are left out as `⟨…⟩`; "
+                 "`[word?]` renders a doubtful reading. This is only as good as the proposal it translates.\n")
+        L += mr["f"] + [""]
     # ---------------- G
     L.append("## G. Evidence and confidence log\n")
     obs = image_observations(page)
@@ -256,11 +286,10 @@ def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
                 where = re.sub(r"^\d+(?:[–-]\d+)?\s*", "", c[0])
                 L.append(f"- {where + ': ' if where else ''}transcription {c[1]} — image: {c[2]}")
         L.append("")
-    ev = (readings or {}).get(("ev", page))
-    if ev:
-        L.append(ev)
-    else:
-        L.append("Pending: per-word optical evidence from recognisers that were not trained on this page.\n")
+    if mr and mr["g"]:
+        L += mr["g"]
+    elif not mr:
+        L.append("Pending: machine readings for this page.\n")
     return "\n".join(L) + "\n"
 
 
@@ -269,9 +298,17 @@ def main():
     manifest = {m["page"]: m for m in json.load(open(f"{ROOT}/annotations/pages_manifest.json"))}
     os.makedirs(f"{ROOT}/edition/pages", exist_ok=True)
     os.makedirs(f"{ROOT}/edition/facsimile", exist_ok=True)
-    pages = [int(x) for x in sys.argv[1:]] or sorted(manifest)
+    argv = [x for x in sys.argv[1:] if not x.startswith("--")]
+    sub = next((x.split("=", 1)[1] for x in sys.argv[1:] if x.startswith("--readings=")), "readings")
+    pages = [int(x) for x in argv] or sorted(manifest)
+    ctx = {}
+    if os.path.isdir(f"{ROOT}/data/{sub}"):
+        from edition.lexicon import ruess_index
+        from htr.data import DEV_PAGES, TEST_PAGES
+        ctx = dict(machine=True, sub=sub, bank=machine.Bank(), ridx=ruess_index(), en=machine.english(),
+                   held_out=set(DEV_PAGES) | set(TEST_PAGES))
     for pg in pages:
-        open(f"{ROOT}/edition/pages/p{pg:03d}.md", "w", encoding="utf-8").write(build_page(pg, manifest))
+        open(f"{ROOT}/edition/pages/p{pg:03d}.md", "w", encoding="utf-8").write(build_page(pg, manifest, ctx=ctx))
         fj = f"{ROOT}/edition/facsimile/p{pg:03d}.jpg"
         if not os.path.exists(fj):
             im = cv2.imread(f"{ROOT}/data/pages/p{pg:03d}.png")

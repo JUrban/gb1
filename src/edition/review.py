@@ -69,7 +69,7 @@ def _text(d, xy, s, font, fill=0):
     d.text(xy, s, fill=fill, font=font)
 
 
-def sheet(page: int, line: dict, bank: Bank, max_alts: int = 3):
+def sheet(page: int, line: dict, bank: Bank, max_alts: int = 2, max_cands: int = 4, n_ex: int = 3):
     """PIL image of the review sheet for one line record of data/readings/pNNN.json."""
     lid = line["line"]
     f1, f2 = ImageFont.truetype(FONT, 20), ImageFont.truetype(FONT, 15)
@@ -99,27 +99,31 @@ def sheet(page: int, line: dict, bank: Bank, max_alts: int = 3):
     ev = line.get("evidence_hyp") or line.get("evidence") or []
     for k, (tok, x0, x1, _) in enumerate(spans, 1):
         w, p, alts = conf[k - 1] if k - 1 < len(conf) else (tok, None, [])
-        cands = [(w, p, "reading")] + [(a, q, "n-best") for a, q in alts if a != "∅"][:max_alts]
+        cands, have = [(w, p, "reading")], {w.strip(PUNCT)}
+        for a, q in alts:                      # other readings of the n-best list (single words only)
+            ac = a.strip(PUNCT)
+            if a != "∅" and " " not in a and "¤" not in a and ac and ac not in have and len(cands) <= max_alts:
+                cands.append((ac, q, "n-best")); have.add(ac)
         # words of the candidate vocabulary that fit this position best optically (no language model)
         e = ev[k - 1] if k - 1 < len(ev) and ev[k - 1].get("tok") == tok else None
-        have = {c[0].strip(PUNCT) for c in cands}
         for a, q in (e or {}).get("alts", [])[:4]:
-            if a not in have and q > 0.03:
+            if a not in have and q > 0.05 and len(cands) < max_cands:
                 cands.append((a, q, "optical")); have.add(a)
+        cands = cands[:max_cands]
         cells = []
         for word, q, src in cands:
             core = word.strip(PUNCT)
-            ex = bank.exemplars(core, 4, not_page=page) if core and core != "¤" else []
+            ex = bank.exemplars(core, n_ex, not_page=page) if core and core != "¤" else []
             ims = [bank.image(r) for r in ex]
-            wid = 210 + sum(max(min(i.shape[1], 220), 118) + 8 for i in ims)
-            cell = Image.new("RGB", (max(wid, 330), 96 + 22), "white")
+            wid = 170 + sum(max(min(i.shape[1], 220), 118) + 8 for i in ims)
+            cell = Image.new("RGB", (max(wid, 250), 96 + 22), "white")
             dc = ImageDraw.Draw(cell)
-            _text(dc, (4, 24), word[:20], f1)
+            _text(dc, (4, 24), word[:15], f1)
             _text(dc, (4, 52), f"{src}" + (f"  {q:.2f}" if q is not None else ""), f2, fill=(90, 90, 90))
             note = "formula" if core == "¤" else ("no known outline" if core and not ex else ("" if core else "punctuation"))
             if note:
                 _text(dc, (4, 74), note, f2, fill=(150, 80, 0))
-            x = 210
+            x = 170
             for r, im in zip(ex, ims):
                 im = im[:, :220]
                 cell.paste(Image.fromarray(255 - im).convert("RGB"), (x, 0))

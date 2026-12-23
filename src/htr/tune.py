@@ -17,7 +17,7 @@ from multiprocessing import Pool
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from autoalign import line_logprobs, load_model  # noqa: E402
 from htr.data import DEV_PAGES, TEST_PAGES, bernays_items  # noqa: E402
-from htr.decode import Decoder, Lexicon, lexicon_words  # noqa: E402
+from htr.decode import Decoder, Lexicon, general_only, lexicon_words  # noqa: E402
 from htr.metrics import cer, wer  # noqa: E402
 from lm.ngram import Mix  # noqa: E402
 
@@ -28,7 +28,7 @@ _G = {}
 def _job(a):
     k, cfg = a
     lex_key = cfg["general_top"]
-    kw = {x: cfg[x] for x in ("alpha", "beta", "oov_base", "oov_char", "beam", "max_chars", "char_floor", "lookahead")}
+    kw = {x: cfg[x] for x in ("alpha", "beta", "oov_base", "oov_char", "beam", "max_chars", "char_floor", "lookahead", "gen_pen")}
     dec = Decoder(_G["lm"], _G["lex"][lex_key], **kw)
     ctx = dec.ctx_after(_G["prev"][k]) if _G["prev"][k] else ("<s>", "<s>")
     nb = dec.decode(_G["lps"][k], ctx=ctx, nbest=1)
@@ -48,6 +48,7 @@ def main():
     ap.add_argument("--oov-char", default="-1.5")
     ap.add_argument("--general-top", default="20000,60000,all")
     ap.add_argument("--beam", default="32")
+    ap.add_argument("--gen-pen", default="0", help="score added to words that only the general frequency list knows")
     ap.add_argument("--lookahead", default="0", help="1 = prune with the best unigram completion of the unfinished word")
     ap.add_argument("--max-chars", default="5", help="symbols considered per frame")
     ap.add_argument("--char-floor", default="1e-3", help="minimum posterior of a symbol to be considered at a frame")
@@ -60,14 +61,15 @@ def main():
     _G["prev"] = [items[k - 1]["text"] if k and items[k - 1]["page"] == items[k]["page"] else None for k in range(len(items))]
     _G["lm"] = Mix.load(f"{args.lm}/lm.pkl")
     tops = [None if x == "all" else int(x) for x in args.general_top.split(",")]
-    _G["lex"] = {t: Lexicon(lexicon_words(args.lm, t)) for t in tops}
+    gen = general_only(args.lm)
+    _G["lex"] = {t: Lexicon(lexicon_words(args.lm, t), gen) for t in tops}
     print("lexicon sizes:", {str(t): len(_G["lex"][t].words) for t in tops}, flush=True)
     clean = [k for k, it in enumerate(items) if not it["approx"]]
     import math
     fl = lambda s_: [float(x) for x in s_.split(",")]
-    grid = [dict(alpha=a, beta=b, oov_base=ob, oov_char=oc, general_top=t, beam=int(bm), max_chars=int(mc), char_floor=math.log(cf), lookahead=int(la))
-            for a, b, ob, oc, t, bm, mc, cf, la in itertools.product(fl(args.alpha), fl(args.beta), fl(args.oov_base), fl(args.oov_char), tops,
-                                                                     fl(args.beam), fl(args.max_chars), fl(args.char_floor), fl(args.lookahead))]
+    grid = [dict(alpha=a, beta=b, oov_base=ob, oov_char=oc, general_top=t, beam=int(bm), max_chars=int(mc), char_floor=math.log(cf), lookahead=int(la), gen_pen=gp)
+            for a, b, ob, oc, t, bm, mc, cf, la, gp in itertools.product(fl(args.alpha), fl(args.beta), fl(args.oov_base), fl(args.oov_char), tops,
+                                                                         fl(args.beam), fl(args.max_chars), fl(args.char_floor), fl(args.lookahead), fl(args.gen_pen))]
     for t in tops:
         if any(g["lookahead"] for g in grid):
             _G["lex"][t].set_lookahead(_G["lm"])

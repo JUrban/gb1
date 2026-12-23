@@ -17,7 +17,9 @@ Methods (chosen by leave-one-page-out cross-validation on the fitting pages):
   raw        the posterior as it is
   isotonic   temperature on the n-best scores + isotonic regression (pool adjacent violators)
   logistic   logistic regression on logit(tempered posterior), log support, "is in the
-             candidate vocabulary", "is a word" (not a formula placeholder or punctuation)
+             candidate vocabulary", "is a word" (not a formula placeholder or punctuation),
+             log(1 + number of occurrences of the word in the lines the recogniser was trained on),
+             "the raw reading without lexicon has the same token"
 
 A word of the reading counts as correct if the word-level edit alignment with the
 reference line maps it onto an identical reference token.
@@ -43,27 +45,50 @@ def conf_class(p: float) -> str:
     return next(c for c, lo in CLASSES if p >= lo)
 
 
-def line_words(line, temperature=1.0):
-    """Features of every token of the 1-best reading of a line: [dict(tok, post, support, in_vocab, is_word)]."""
+_COUNTS = {}
+PUNCT = ".,:;!?()„“"
+
+
+def train_counts(heldout):
+    """How often each word occurs in the transcribed lines the recogniser was trained on
+    (all transcribed lines except those of the pages in `heldout`)."""
+    key = tuple(sorted(heldout))
+    if key not in _COUNTS:
+        from collections import Counter
+        from htr.data import bernays_items
+        c = Counter()
+        for it in bernays_items(include_approx=True, include_formula_only=False):
+            if it["page"] not in key:
+                c.update(t.strip(PUNCT) for t in it["text"].split())
+        _COUNTS[key] = c
+    return _COUNTS[key]
+
+
+def line_words(line, temperature=1.0, counts=None):
+    """Features of every token of the 1-best reading of a line:
+    [dict(tok, post, support, in_vocab, is_word, freq, greedy, alts)]."""
     cn = confusion(line.get("nbest") or [], temperature=temperature)
     ev = line.get("evidence_hyp") or []
+    greedy = set((line.get("greedy") or "").split())
     out = []
     for k, (w, p, alts) in enumerate(cn):
         e = ev[k] if k < len(ev) and ev[k].get("tok") == w else {}
         out.append(dict(tok=w, post=float(p), support=float(e.get("support", 0.0)), in_vocab=bool(e.get("in_vocab", False)),
-                        is_word=e.get("kind") == "word" if e else any(c.isalpha() for c in w), alts=alts))
+                        is_word=e.get("kind") == "word" if e else any(c.isalpha() for c in w),
+                        freq=int(counts.get(w.strip(PUNCT), 0)) if counts is not None else 0, greedy=w in greedy, alts=alts))
     return out
 
 
-def records(readings_dir, pages, temperature=1.0):
+def records(readings_dir, pages, temperature=1.0, heldout=None):
     """[(page, features, correct)] for the words of clean transcribed lines."""
+    counts = train_counts(heldout if heldout is not None else DEV_PAGES + TEST_PAGES)
     out = []
     for pg in pages:
         R = json.load(open(f"{readings_dir}/p{pg:03d}.json"))
         for l in R["lines"]:
             if l.get("spec") != "T" or l.get("approx") or not l.get("nbest"):
                 continue
-            ws = line_words(l, temperature)
+            ws = line_words(l, temperature, counts)
             hyp, ref = [w["tok"] for w in ws], l["text"].split()
             ok = [False] * len(hyp)
             for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(a=hyp, b=ref, autojunk=False).get_opcodes():
@@ -91,9 +116,14 @@ def pav(x, y):
     return [b[1] for b in blocks], [b[2] for b in blocks]
 
 
+FEATURES = ["1", "logit posterior", "log(support+1e-3)", "in candidate vocabulary", "is a word",
+            "log(1 + occurrences in the training transcription)", "raw reading (no lexicon) has the same token"]
+
+
 def _x(w):
     p = min(max(w["post"], 1e-4), 1 - 1e-4)
-    return [1.0, np.log(p / (1 - p)), np.log(w["support"] + 1e-3), float(w["in_vocab"]), float(w["is_word"])]
+    return [1.0, np.log(p / (1 - p)), np.log(w["support"] + 1e-3), float(w["in_vocab"]), float(w["is_word"]),
+            np.log1p(w.get("freq", 0)), float(w.get("greedy", False))]
 
 
 def fit_logistic(X, y, l2=1.0, iters=200):
@@ -125,7 +155,7 @@ def fit(method, recs_by_T):
         xs, ys = pav([w["post"] for _, w, _ in r], [float(ok) for _, _, ok in r])
         return dict(method="isotonic", temperature=T, x=xs, y=ys)
     return dict(method="logistic", temperature=T, w=fit_logistic([_x(w) for _, w, _ in r], [float(ok) for _, _, ok in r]),
-                features=["1", "logit posterior", "log(support+1e-3)", "in candidate vocabulary", "is a word"])
+                features=FEATURES)
 
 
 def apply_cal(cal, w) -> float:

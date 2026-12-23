@@ -30,8 +30,10 @@ def lse(a, b):
 
 
 class Lexicon:
-    def __init__(self, words):
+    def __init__(self, words, general=()):
+        """general: the words that are known only from the general frequency list (no domain source)."""
         self.words = set(words)
+        self.general = set(general) & self.words
         pre = set()
         for w in self.words:
             for i in range(1, len(w) + 1):
@@ -56,8 +58,9 @@ class Lexicon:
 
 class Decoder:
     def __init__(self, lm, lexicon: Lexicon, alpha=0.6, beta=1.5, beam=32, oov_base=-8.0, oov_char=-1.5,
-                 char_floor=math.log(1e-3), max_chars=5, lookahead=False):
+                 char_floor=math.log(1e-3), max_chars=5, lookahead=False, gen_pen=0.0):
         self.lm, self.lex = lm, lexicon
+        self.gen_pen = gen_pen          # added to the score of a word that no domain source knows (<= 0)
         self.lookahead = bool(lookahead)
         if self.lookahead:
             lexicon.set_lookahead(lm)
@@ -72,6 +75,8 @@ class Decoder:
             return st
         if part in self.lex.words and not oov:
             lm += self.alpha * self.lm.logp(part, ctx)
+            if self.gen_pen and part in self.lex.general:
+                lm += self.gen_pen
             ctx = (ctx[1], part)
         else:
             if not oov:      # valid prefix but not a word
@@ -188,7 +193,12 @@ class Decoder:
         return res[:nbest]
 
 
-DEFAULTS = dict(alpha=0.6, beta=1.5, beam=32, oov_base=-8.0, oov_char=-1.5, general_top=None)
+DEFAULTS = dict(alpha=0.6, beta=1.5, beam=32, oov_base=-8.0, oov_char=-1.5, general_top=None, gen_pen=0.0)
+
+
+def general_only(lm_dir: str):
+    import json
+    return {w for w, src in json.load(open(f"{lm_dir}/lexicon.json")).items() if src == ["general"]}
 
 
 def lexicon_words(lm_dir: str, general_top=None, freq_list="/project/data/ext/freq/de_full.txt"):
@@ -225,7 +235,7 @@ def load_decoder(lm_dir: str, **override):
     from lm.ngram import Mix
     kw = decoder_settings(lm_dir, **override)
     top = kw.pop("general_top", None)
-    return Decoder(Mix.load(f"{lm_dir}/lm.pkl"), Lexicon(lexicon_words(lm_dir, top)), **kw)
+    return Decoder(Mix.load(f"{lm_dir}/lm.pkl"), Lexicon(lexicon_words(lm_dir, top), general_only(lm_dir)), **kw)
 
 
 def confusion(nbest, temperature=1.0, max_alts=4):
