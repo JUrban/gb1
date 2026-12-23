@@ -58,9 +58,9 @@ def translate(rows):
     from mt import Translator
     todo = [r for r in rows if re.search(r"[A-Za-zÄÖÜäöü]{2,}", r["_mt"].replace("⟨…⟩", ""))]
     tr = Translator()
-    outs = tr.translate_paragraphs([r["_mt"] for r in todo])
-    for r, o in zip(todo, outs):
-        r["english"] = "" if "{MT failed check}" in o else o.replace("\n", " ").strip()
+    outs, flags = tr.translate_paragraphs([r["_mt"] for r in todo])
+    for r, o, fl in zip(todo, outs, flags):
+        r["english"] = "" if fl else o.replace("\n", " ").strip()
     return rows
 
 
