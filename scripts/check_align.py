@@ -10,8 +10,11 @@ from alignfmt import load, block_of, line_text, ROOT
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 
 
-def check(page: int, render: bool = True):
-    al = load(page)
+def check(page: int, render: bool = True, sub: str = "align"):
+    """sub: folder below annotations/ ("align" = the working alignment; another
+    name for an independent second pass, whose sheets go to data/align_preview_<sub>)."""
+    prev = "align_preview" if sub == "align" else f"align_preview_{sub}"
+    al = load(page, sub)
     if al is None:
         print(f"p{page:03d}: no alignment file"); return False
     b = block_of(page)
@@ -64,7 +67,7 @@ def check(page: int, render: bool = True):
         y = 0
         for r in rows:
             sheet.paste(r, (0, y)); y += r.size[1]
-        os.makedirs(f"{ROOT}/data/align_preview", exist_ok=True)
+        os.makedirs(f"{ROOT}/data/{prev}", exist_ok=True)
         # split into parts of at most ~1250 px height at row boundaries (keeps them legible when viewed)
         parts, cur, hsum = [], [], 0
         for r in rows:
@@ -73,20 +76,24 @@ def check(page: int, render: bool = True):
             cur.append(r); hsum += r.size[1]
         if cur:
             parts.append(cur)
-        for old_f in os.listdir(f"{ROOT}/data/align_preview"):
+        for old_f in os.listdir(f"{ROOT}/data/{prev}"):
             if old_f.startswith(f"p{page:03d}_"):
-                os.remove(f"{ROOT}/data/align_preview/{old_f}")
+                os.remove(f"{ROOT}/data/{prev}/{old_f}")
         for k, part in enumerate(parts, 1):
             sh = Image.new("L", (W, sum(r.size[1] for r in part)), 255)
             y = 0
             for r in part:
                 sh.paste(r, (0, y)); y += r.size[1]
-            sh.save(f"{ROOT}/data/align_preview/p{page:03d}_{k}.png")
-        print(f"p{page:03d}: check sheets:", " ".join(f"data/align_preview/p{page:03d}_{k}.png" for k in range(1, len(parts) + 1)))
+            sh.save(f"{ROOT}/data/{prev}/p{page:03d}_{k}.png")
+        print(f"p{page:03d}: check sheets:", " ".join(f"data/{prev}/p{page:03d}_{k}.png" for k in range(1, len(parts) + 1)))
     print(f"p{page:03d}: {'OK' if ok else 'PROBLEMS'}; lines {len(al)}; tokens assigned {len(used)}/{n}")
     return ok
 
 
 if __name__ == "__main__":
-    for a in sys.argv[1:]:
-        check(int(a))
+    args = sys.argv[1:]
+    sub = "align"
+    if "--dir" in args:
+        k = args.index("--dir"); sub = args[k + 1]; del args[k:k + 2]
+    for a in args:
+        check(int(a), sub=sub)

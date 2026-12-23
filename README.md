@@ -40,11 +40,16 @@ transcription/TRANSLATION_GUIDE.md   rules + glossary of the translation
 transcription/review/        log of the second-pass review of the translation
 transcription/lexicon.tsv, occurrences.tsv   cumulative outline lexicon (crop ids Hs973-212_pNNN_lLL_wKK)
 transcription/unresolved.tsv gaps, doubtful words, untranscribed lines, with machine proposals
-annotations/                 page manifest, line alignments (hand: align/, automatic: align_auto/), formulas read from images
+annotations/                 page manifest; line alignments (hand: align/ — all 119 transcribed pages; independent second pass of the dev/test pages: align2/;
+                             automatic: align_auto/); formulas read from images (formulas/)
 pipeline.py                  photographs → pages → lines → readings → report (any manuscript)
 src/                         all code (see below)
 notes/NOTEBOOK.md            lab notebook
-reports/                     results
+notes/alignment_findings.md  what the line alignment showed: untranscribed text, places where ink and transcription differ
+notes/transcription_doubts.md  doubts about the expert transcription raised by the translation review
+reports/                     results (alignment.md, translation_review.md, …)
+scripts/                     validators and viewers (check_align.py, align_agreement.py, show_page.py, check_translation.py, run_tests.py)
+tests/                       unit tests of parser and decoder
 ```
 
 `data/` and `models/` are derived and not in git; `SOURCES.sha256` pins the inputs.
@@ -56,7 +61,7 @@ reports/                     results
 | pages | `src/pages.py`, `src/build_pages.py` | find the sheet in the photograph, remove perspective, split the spread at the gutter |
 | ink + lines | `src/ink.py`, `src/segment.py`, `src/lines.py` | ink extraction on blue-ink/grey paper, ridge-based line segmentation, deskewed line images at a fixed text scale |
 | transcription | `src/texparse.py` | parse the expert's LaTeX into page blocks of tokens (words, formulas, gaps, doubtful/cancelled marks) |
-| alignment | `src/alignfmt.py`, `src/autoalign.py`, `annotations/align/` | which words stand on which manuscript line: 26 pages by hand, the rest by dynamic programming over CTC span likelihoods |
+| alignment | `src/alignfmt.py`, `src/autoalign.py`, `annotations/align/` | which words stand on which manuscript line: all 119 transcribed pages by hand (`reports/alignment.md`); `src/autoalign.py` does the same automatically by dynamic programming over CTC span likelihoods, for new material |
 | dictionary | `src/ruess*.py` | 14.6k entries of the Ruess shorthand dictionary → (outline image, German word) pairs, headwords read by a local vision-language model and checked against alphabetical order |
 | recogniser | `src/htr/` | CNN + Conformer-style encoder + CTC on line images; formulas are a single placeholder class |
 | language model | `src/lm/`, `src/lmtext.py`, `src/fetch_dewiki.py` | Kneser–Ney trigram on Bernays's own prose + German logic/mathematics text; lexicon |
