@@ -72,6 +72,74 @@ next to the known outlines at the same scale, a guide line at mid-height through
 rows only for positions where something can be compared, long lines split over several sheets,
 verdict `struck` added.
 
+## Round 2: dev and test pages, split model, second sheet layout
+
+Ten readers, one page each; readings of the split model with re-ranking, made blind; known
+outlines from the training pages only.  1,056 positions (every word of a transcribed line that
+has a known outline).  Verdicts: `annotations/review/r2_blind/`; all tables match their
+templates (`scripts/review_check.py`).  Cost: 190–300 thousand tokens and 10–14 minutes per
+page.
+
+Machine word = transcription, by verdict (851 positions on lines whose alignment is not
+approximate; `reports/data/review_r2_score.json`):
+
+| verdict | n | right | dev pages | test pages |
+|---|---|---|---|---|
+| same | 622 | 0.91 | 221/238 | 345/384 |
+| similar | 173 | 0.74 | 32/40 | 96/133 |
+| different | 37 | 0.14 | 3/16 | 2/21 |
+| formula | 6 | 0 | 0/3 | 0/3 |
+| unclear | 13 | 0.69 | 0/2 | 9/11 |
+
+Inside each class of the machine confidence the verdict still separates (test pages):
+H: same 234/247, similar 55/64; M: same 101/125, similar 38/63, rejected 5/23; L: same 10/12,
+similar 3/6, rejected 4/8.  Words without a known outline are not reviewed; they are right
+in 43 % of the cases and the machine confidence already knows it (all 45 words of class U on
+the test pages are of this kind).
+
+### Held-out check of the two-stage confidence
+
+Review stage fitted on the dev pages (machine calibration also from dev), applied to all 691
+words of the test pages (`reports/data/review_dev_to_test.json`):
+
+| | NLL per word | H | M | L | U |
+|---|---|---|---|---|---|
+| machine confidence | 0.448 | 319 words, 92.5 % right | 254, 68.1 % | 73, 45.2 % | 45, 15.6 % |
+| with review | 0.427 | 334, 94.3 % | 230, 69.1 % | 50, 36.0 % | 77, 20.8 % |
+
+The gain is real but modest — much smaller than in the pilot (0.394 → 0.316), where the
+recogniser was weaker and its remaining errors were easier to see.  What the better
+recogniser still gets wrong is to a large part invisible to a comparison of shapes: endings
+that the outline does not write (the readers answer `similar`), and short marks that differ
+only in height.
+
+In that run `unclear` counted as a rejection, as fixed after the pilot (0 of 4 right).  On
+the test pages 9 of 11 `unclear` words were right, so `unclear` is now treated as no
+verdict.  With that change the same dev → test evaluation gives NLL 0.413, H 338 words at
+94.1 % (`reports/data/review_dev_to_test_posthoc.json`); this second figure was obtained
+after looking at the test pages and is not a held-out result.
+
+### The review stage that is used
+
+Fitted on all ten pages (838 reviewed words; `models/lm/review_calibration.json`); leave one
+page out over the reviewed words: NLL 0.397 → 0.348.
+
+| verdict group | words | right | machine confidence 0.5 → | 0.8 → | 0.9 → |
+|---|---|---|---|---|---|
+| same | 622 | 0.91 | 0.76 | 0.88 | 0.93 |
+| similar | 173 | 0.74 | 0.52 | 0.72 | 0.81 |
+| rejected (different, struck, formula) | 43 | 0.12 | 0.09 | 0.20 | 0.29 |
+
+### What the readers reported
+
+Stretches that hold more ink than the reading accounts for (a neighbouring outline, part of
+a formula, struck-out ink); one outline split over two positions; ink lost in the cleaned
+line image; pairs they cannot separate by shape (identisch/identische/identischen,
+variable/variablen, satz/sätze/setzt, wir/wird/werden, dann/denn, des/es); a handful of
+wrongly cut known outlines (von, das, können, den, 0).  For the next round the known outlines
+are chosen by mutual agreement of shape instead of alignment score alone
+(`Bank._consistent`), which removes the reported ones.
+
 ## Limits
 
 * The readers are a model, not palaeographers; their `same` is right nine times in ten, not
