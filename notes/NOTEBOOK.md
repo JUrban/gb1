@@ -897,3 +897,22 @@ from 226 lines (check-line CER 0.68 → 0.61 after five epochs).  So use the str
 * `f1_boot` stopped at epoch 25 (its job was the alignment).  Started **`f2_joint_r1a_s1`**:
   production recipe, seed 1, plus the 1,170 Faulhaber lines at weight 1 (Bernays lines: 1,744 at
   weight 1) — the first recogniser trained on two hands.
+
+### Download grows again; round 1b; a language model for the diaries (23 Dec, 21:55–22:20)
+* Download: 401 entries, 184 scans, volumes 10000–10016, years 1911–1921 and 1932–1935:
+  **4,484 text lines, 4,125 clean, 60,404 words**.  Longhand share by volume: 10003 (1918/19) 0.23,
+  10015 (1933–35) 0.35, 10016 0.30.  Line images 2,789 for 2,641 text lines in 10015.
+* Alignment `r1b` with `f1_boot` at epoch 25: 4,055 pairs; export (post ≥ 0.8, cost ≤ 5):
+  **2,010 training lines / 32,838 words from 144 scans**; 286 lines on check scans (the frozen
+  `check_v1` keeps its 162; none of them is in the training file).  Pairs that both r1a and r1b
+  are sure of: 2,203, same text line in all 2,203.  Not used yet: the joint run under way has the
+  1,170 lines of r1a; the next one takes everything aligned by then.
+* `src/lm/build_fh.py` → `models/lm_fh`: trigram on the diaries' text of the non-check scans
+  (8,132 sentences, 66,960 tokens) + wiki sample + frequency list; weights tuned on the check scans'
+  text (perplexity 224; 4.5 % of the check words are not in the lexicon).  With it the check lines
+  can be scored after decoding as well: `f1_boot` raw CER 0.586 / WER 0.912 → decoded WER 0.850
+  (CER 0.644 — a language model cannot help a reading this poor).
+* Plan for the GPU: 22:55 (when the dictionary-size run ends) sign-level targets on the same data as
+  the joint run (clean comparison of the target scheme); ~00:35 (joint run ends) a run with all
+  Faulhaber lines, aligned by the joint model.
+* 30 tests pass (three new ones for the Faulhaber chain).
