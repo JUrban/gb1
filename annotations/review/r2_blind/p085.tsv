@@ -1,0 +1,120 @@
+page	line	pos	reading	verdict	better	note
+85	1	1	unsere	same		
+85	1	3	überlegung	same		
+85	1	4	zeigen	same		
+85	1	5	zugleich	same		crop also holds the colon and a struck-out sign to the right
+85	1	7	wir	same		
+85	1	8	zu	same		
+85	1	9	den	same		
+85	1	10	ausgangsformeln	same		
+85	2	1	des	same		
+85	2	2	prädikatenkalküls	same		
+85	2	3	noch	same		
+85	2	4	gewisse	same		only one known outline; gewissen has none to compare
+85	2	6	zählig	same		
+85	2	7	identische	same		
+85	2	8	formeln	same		
+85	2	9	hinzu	similar		matches p041_l23_w06 (2-shape + looped downstroke); the other known outline p051_l25_w04 is a different, longer outline
+85	2	10	so	same		
+85	2	11	sind	same		
+85	2	12	die	same		
+85	3	1	abgeleitete	same		
+85	3	2	formeln	same		
+85	3	3	die	different		ink is an epsilon-like sign (open top arc, small middle loop, bottom arc), larger than die; not the loop-with-stem of die and not the closed e-shape of das; possibly a longhand/formula symbol
+85	3	5	-	unclear		no separate hyphen visible; the short stretch lies on the k-like longhand sign (with a short bar at its foot) that runs into zaehlig
+85	3	6	zählig	same		
+85	3	7	in	similar		small flat mark at the guide line, two near-horizontal strokes; flatter and slightly higher than the z-like known outlines
+85	3	8	identische	similar		final element is a rounder l-like loop ending on the line, without the narrow crossed loop of the known outlines; identischen outlines not distinguishable from identische
+85	4	2	ist	same		
+85	4	3	eine	same		
+85	4	4	formel	same		
+85	4	5	mit	same		
+85	4	6	einer	similar		wavy mark with end hook attached to the top of the upstroke of mit, high above the guide line; wave+hook as einer, not the plain dash of eine nor the wave+loop of eines
+85	4	8	-	unclear		no separate hyphen visible; the short stretch lies on the k-like longhand sign (with a short bar at its foot) that runs into zaehlig
+85	4	9	zählig	same		
+85	4	10	identische	similar		identischen outlines not distinguishable from identische
+85	4	11	formel	same		ends in a small loop as formel, no wavy tail as formeln
+85	5	1	so	same		
+85	5	2	ist	same		
+85	5	3	sie	same		small 6-shape below the guide line as sie; si outline is larger and higher
+85	5	6	-	unclear		no separate hyphen visible; the short stretch lies on the k-like longhand sign (with a short bar at its foot) that runs into zaehlig
+85	5	7	zählig	same		
+85	5	8	identisch	same		
+85	7	4	gibt	same		
+85	7	5	unendlich	same		
+85	7	6	viele	same		
+85	7	8	von	same		
+85	7	10	formeln	same		
+85	8	1	nämlich	same		
+85	8	2	die	same		
+85	8	4	identische	similar		stretch also covers the zaehlig-like outline (with formula above) before it; the right-hand outline matches, identisch outlines not distinguishable from identische
+85	8	5	formeln	same		
+85	8	6	bilden	same		
+85	8	7	nur	same		
+85	8	8	können	similar		two-hump wave above the guide line as p092_l01_w05/p114_l05_w00; p024_l05_w00 looks different; short mark
+85	8	9	teil	same		
+85	8	11	teil	same		inside parentheses; crop includes the closing bracket
+85	9	1	der	similar		small loop with short stem at the guide line, closest to p079_l17_w02; known outlines of der differ among themselves; shape also close to die
+85	9	3	-	same		small dash right of the k-like sign, at the height of the known hyphens
+85	9	4	zählig	same		
+85	9	5	identische	same		
+85	9	6	formeln	same		
+85	9	7	ist	similar		flatter and longer than the compact z of the known outlines, z-kink visible at right end; height above guide line fits
+85	9	8	von	same		
+85	9	9	zwei	same		
+85	9	10	formeln	same		
+85	9	11	die	same		
+85	9	12	eine	same		
+85	9	15	die	same		
+85	10	1	andere	similar		wave + narrow loop + small cross stroke; closest to p114_l06_w05, known outlines vary
+85	10	2	aber	same		
+85	10	3	nur	same		
+85	10	5	-	unclear		no separate hyphen visible; the short stretch lies on the k-like longhand sign (with a short bar at its foot) that runs into zaehlig
+85	10	6	zählig	same		
+85	10	7	identisch	same		
+85	10	8	so	same		
+85	10	11	zu	same		
+85	11	1	begriff	same		
+85	11	2	im	same		crop includes the opening quotation mark
+85	11	3	endlichen	same		
+85	11	4	identische	similar		identisch outlines not distinguishable from identische; closing quotation mark and full stop follow
+85	11	5	im	similar		stretch holds two outlines: a slanted sign with loop/cross stroke (possibly struck) and then the 2-shaped outline that matches im; the first sign is not accounted for
+85	11	7	nicht	same		
+85	12	1	aber	same		
+85	12	2	es	similar		hook mark at/just below the guide line; shape of es and des outlines is the same, they differ only in height; ink sits low like es p022_l20_w01
+85	12	3	gilt	same		
+85	12	4	der	similar		e-like small loop at the guide line as p079_l17_w02; known outlines of der differ among themselves
+85	12	5	satz	similar		top-left loop + bar + looped descender; fits satz p043_l03_w09 and equally the setzt outlines, not distinguishable
+85	12	6	jede	same		
+85	12	7	ableitbare	same		angular hook at the end of the rising stroke as in the known outline (unlike the soft end of ableiten); ink has a leading dot that the single known crop lacks
+85	12	8	formel	same		
+85	12	9	des	same		
+85	12	10	prädikatenkalküls	same		
+85	12	11	ist	same		
+85	12	12	im	same		
+85	12	13	endlichen	same		
+85	13	1	identisch	similar		identische outlines not distinguishable from identisch
+85	13	2	der	similar		e-like small loop at the guide line as p079_l17_w02; known outlines of der differ among themselves
+85	13	3	satz	same		
+85	13	4	ist	same		
+85	13	5	nicht	same		
+85	13	7	nur	same		
+85	13	8	für	similar		slanted stroke with small foot, mostly below the guide line, as p060_l09_w02; crop shows only its lower part, the top of the same stroke falls into position 9
+85	13	9	den	different		no separate mark here: the stretch shows only the upper end of the slanted stroke of position 8; no small tilde like den between it and the next outline
+85	13	10	einstelligen	same		
+85	13	11	prädikatenkalkül	same		ends in a hook without the final loop of praedikatenkalkuels
+85	14	2	satz	similar		loop + bar + looped descender as satz; the long insertion (caret) line starts at its foot and overlaps the outline; satt/saat have no outline to compare
+85	14	3	in	different	an	stretch holds two marks: a c-shaped mark high above the line and a small hat/wedge just above the guide line; neither is the flat z-like in below the line; the wedge resembles the an outline p043_l13_w04 (not p003_l11_w02); the c-mark is not accounted for
+85	14	4	mit	similar		V-shape as mit, crossed by the insertion line at its foot; small flag at the top of the upstroke
+85	14	5	beweisen	similar		double hook + loop with tail match; the tall initial loop of the known outline is missing as a separate stroke (only a small flag at the top of the upstroke of mit, which may be shared)
+85	15	1	den	similar		wavy dash above the guide line, a little longer and heavier than the den outlines
+85	15	2	einstelligen	same		
+85	15	3	kalkül	same		
+85	16	1	das	same		e-shape as p097_l21_w02; dass has no outline to compare
+85	16	2	der	similar		small loop with short stem at the guide line as p079_l17_w02; known outlines of der differ among themselves
+85	16	3	allgemeine	same		
+85	16	4	satz	same		
+85	16	5	nicht	same		
+85	16	6	gilt	same		
+85	16	7	zeigen	same		zeige has no outline to compare
+85	16	8	entweder	unclear		stretch holds several outlines: a looped sign with an insertion line and small writing above the line, then a rising stroke with hook and two loops, then a further hook with long descender; only the middle group resembles entweder, but it has two loops (known: one) and no check mark at its start

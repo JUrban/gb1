@@ -16,6 +16,25 @@ formulas in ordinary notation.  This repository contains
 Working notes with every experiment, dead end and decision are in
 `notes/NOTEBOOK.md`; reports with the numbers are in `reports/`.
 
+## Where things stand
+
+* The expert transcription covers about 70 % of the shorthand lines.  All of it
+  is placed on the manuscript lines by hand (`reports/alignment.md`),
+  normalized, translated and reviewed (`reports/translation_review.md`).
+* The remaining ≈ 575 lines of shorthand are read by a recogniser trained on the
+  transcribed lines of this manuscript.  On pages it has never seen it gets
+  **about seven words in ten right** (test pages, scored once: word error rate
+  0.31, character error rate 0.156; `reports/recogniser.md`).
+* Every machine-read word carries a calibrated probability.  On the test pages
+  92 % of the words marked H are right, 70 % of M, 45 % of L, 16 % of U
+  (`reports/calibration.md`).  U words are never translated; L words are
+  printed `[Wort?]`.  A second, independent check compares the ink of each
+  word with known outlines of the same word (`reports/review.md`).
+* The recogniser knows Bernays's vocabulary, not Gabelsberger's system: a word
+  it has not met in the transcribed lines is right about one time in four.
+  The machine readings are proposals for a reader who knows shorthand, not a
+  finished transcription.
+
 ## Ground rules of the edition
 
 1. Nothing is translated that has not been read.  Unread spans stay `⟨…⟩`.
@@ -47,9 +66,15 @@ src/                         all code (see below)
 notes/NOTEBOOK.md            lab notebook
 notes/alignment_findings.md  what the line alignment showed: untranscribed text, places where ink and transcription differ
 notes/transcription_doubts.md  doubts about the expert transcription raised by the translation review
-reports/                     results (alignment.md, translation_review.md, …)
-scripts/                     validators and viewers (check_align.py, align_agreement.py, show_page.py, check_translation.py, run_tests.py)
-tests/                       unit tests of parser and decoder
+transcription/machine_readings.tsv   machine proposals for the untranscribed lines: reading, classes, alternatives, English
+annotations/review/          brief and verdicts of the visual review of machine readings
+annotations/examine/         lines left out of training because their wording is in question; conjectures tested on them
+config/                      decoder and re-ranking settings (chosen on the dev pages)
+reports/                     results: recogniser.md, calibration.md, review.md, pipeline.md, alignment.md,
+                             translation_review.md, doubtful_words.md; numbers behind them in reports/data/
+scripts/                     final_sequence.sh (the steps from the trained model to the edition), validators and
+                             viewers (check_align.py, align_agreement.py, review_check.py, review_score.py, run_tests.py, …)
+tests/                       unit tests of parser, decoder and the confidence chain
 ```
 
 `data/` and `models/` are derived and not in git; `SOURCES.sha256` pins the inputs.
@@ -65,15 +90,19 @@ tests/                       unit tests of parser and decoder
 | dictionary | `src/ruess*.py` | 14.6k entries of the Ruess shorthand dictionary → (outline image, German word) pairs, headwords read by a local vision-language model and checked against alphabetical order |
 | recogniser | `src/htr/` | CNN + Conformer-style encoder + CTC on line images; formulas are a single placeholder class |
 | language model | `src/lm/`, `src/lmtext.py`, `src/fetch_dewiki.py` | Kneser–Ney trigram on Bernays's own prose + German logic/mathematics text; lexicon |
-| decoding | `src/htr/decode.py`, `src/htr/read_pages.py` | lexicon + LM prefix beam search, n-best, per-word alternatives with posteriors |
+| decoding | `src/htr/decode.py`, `src/htr/read_pages.py`, `src/htr/tune.py` | lexicon + LM prefix beam search, n-best, per-word alternatives with posteriors |
+| re-ranking | `src/htr/rescore.py` | a local large language model chooses among the 20 readings the recogniser found for a line |
 | evidence | `src/htr/evidence.py`, `src/htr/forced.py`, `src/htr/wordbank.py` | forced alignment → word crops; LM-free optical support of a given word |
+| confidence | `src/htr/calibrate.py`, `src/htr/score.py` | calibrated probability per word from posterior, optical support and training frequency; held-out scoring |
+| visual review | `src/edition/review.py`, `src/htr/review_cal.py` | sheets that put the ink of each word next to known outlines; verdicts move the confidence |
+| examination | `src/htr/compare.py`, `src/edition/doubtful.py` | likelihood of alternative wordings of a line; optical evidence for the transcriber's doubtful words |
 | translation | `src/mt.py`, `scripts/check_translation.py` | German → English with glossary; structural check that formulas/gaps/doubt marks survive |
 | edition | `src/edition/` | page files, lexicon, unresolved table |
 
 ## Use on new photographs
 
 ```
-python pipeline.py read --photos FOLDER --out OUT --model models/final/best.pt --lm models/lm [--translate]
+python pipeline.py read --photos FOLDER --out OUT [--translate]
 ```
 
 writes `OUT/<photo>_{L,R}.md` per page (line-by-line reading, alternatives,
@@ -81,14 +110,19 @@ confidence classes H/M/L/U, running German text and, with `--translate`, a
 machine translation in which unreliable words are left out, not guessed).
 The recogniser is trained on one writer; for another hand, align a few
 transcribed pages (`annotations/align/README.md`) and fine-tune
-(`src/htr/train.py --init`).
+(`src/htr/train.py --init`).  What has to be redone for other material is
+described in `reports/pipeline.md`.
 
 ## Reproducing
 
 Environment: Python 3.12 venv with PyTorch (ROCm build for the AMD GPU used
 here; nothing is AMD-specific except that MIOpen is switched off in
 `src/htr/model.py`), OpenCV, PyMuPDF, transformers.  The order of the steps
-and the exact commands of every run are recorded in `notes/NOTEBOOK.md`.
+and the exact commands of every run are recorded in `notes/NOTEBOOK.md`;
+`scripts/final_sequence.sh` holds the steps from the trained model to the
+edition.  Dev pages 30, 53, 89, 118 and test pages 25, 45, 64, 85, 91, 113 were
+fixed before the first model was trained; the test pages were scored once.
+`python scripts/run_tests.py` runs the unit tests.
 
 ## Sources
 
