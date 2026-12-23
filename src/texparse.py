@@ -29,6 +29,10 @@ END_MARK = "References"
 PAGE_RE = re.compile(r"^\s*(?:\\npar\s*)?(?:\\hfill\s*)?\(?\s*(\d{1,3})\s*\.?\s*\)?\.?\s*$")
 
 
+PAGE_RE2 = re.compile(r"^\s*(?:\\npar\s*)?(?:\\hfill\s*)?\(?\s*(\d{2,3})\s*\.\)?(?=\s|\\)(.*)$")
+PAGE_NOTES: dict = {}       # page -> transcriber's remark on the page marker line ("unsharp", "blurred")
+
+
 def strip_balanced(s: str, cmd: str, keep=None):
     """Remove (or transform) every \\cmd{...} with balanced braces."""
     out, i, found = [], 0, []
@@ -59,6 +63,21 @@ def split_pages(lines: list[str]):
     when the transcriber did not write a marker for every page."""
     blocks, cur, cur_pg, last = [], [], None, 0
     for ln in lines:
+        # page marker followed by a remark or by text on the same line:
+        #   "28.) \edl unsharp\edr", "\hfill (29. \edl unsharp\edr", "58.) blurred", "36.) Ausschaltung ..."
+        m2 = PAGE_RE2.match(ln)
+        if m2 and int(m2.group(1)) == last + 1 and last >= 9 and not PAGE_RE.match(ln):
+            n = int(m2.group(1))
+            rest = m2.group(2)
+            remark = re.fullmatch(r"\s*(?:\\edl\s*(.*?)\\edr\\?|(blurred|unsharp))\s*", rest)
+            if cur_pg is not None:
+                blocks.append((cur_pg, "\n".join(cur)))
+            cur_pg, cur, last = n, [], n
+            if remark:
+                PAGE_NOTES[n] = (remark.group(1) or remark.group(2)).strip()
+            elif rest.strip():
+                cur.append(rest)
+            continue
         m = PAGE_RE.match(ln)
         if m:
             n = int(m.group(1))
@@ -231,7 +250,8 @@ def parse(path: str):
     pages = []
     for pgs, txt in blocks:
         toks = tokenize_block(txt)
-        pages.append(dict(pages=pgs, tokens=toks, raw=txt, par=paragraph_starts(txt, toks)))
+        pages.append(dict(pages=pgs, tokens=toks, raw=txt, par=paragraph_starts(txt, toks),
+                          note="; ".join(PAGE_NOTES[p] for p in pgs if p in PAGE_NOTES) or None))
     return pages
 
 

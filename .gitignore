@@ -13,3 +13,5 @@ __pycache__/
 PB-Lect*/
 Schiff/
 # keep small compiled reports if explicitly added with -f
+edition/facsimile/
+models_*.log

@@ -118,10 +118,12 @@ class SynthLines(Dataset):
 
 class SynthBatches(torch.utils.data.IterableDataset):
     """Endless stream of collated synthetic batches; all lines of a batch have a similar
-    number of words (little padding)."""
+    number of words (little padding).  Sources: dictionary lines (SynthLines) and, if a
+    word bank is given, cut-and-paste lines in Bernays's hand (BankLines)."""
 
-    def __init__(self, bs=24, seed=0, max_px=24 * 1300, **kw):
+    def __init__(self, bs=24, seed=0, max_px=24 * 1300, bank=None, bank_prob=0.6, heldout=(), aug=1.0, **kw):
         self.bs, self.seed, self.max_px, self.kw = bs, seed, max_px, kw
+        self.bank, self.bank_prob, self.heldout, self.aug = bank, bank_prob, tuple(heldout), aug
         self.ds = None
 
     def __iter__(self):
@@ -129,20 +131,137 @@ class SynthBatches(torch.utils.data.IterableDataset):
         info = torch.utils.data.get_worker_info()
         wid = info.id if info else 0
         if self.ds is None:
-            self.ds = SynthLines(seed=self.seed * 97 + wid, **self.kw)
+            self.ds = SynthLines(seed=self.seed * 97 + wid, aug=self.aug, **self.kw)
+            self.bl = BankLines(self.bank, lm_sentences(self.heldout), self.ds, aug=self.aug) if self.bank else None
         rng = random.Random(self.seed * 7919 + wid)
         nprng = np.random.RandomState(self.seed * 31 + wid)
         lo, hi = self.ds.nw
         while True:
+            src = self.bl if (self.bl is not None and rng.random() < self.bank_prob) else self.ds
             k = rng.randint(lo, hi)
-            self.ds.nw = (max(lo, k - 1), min(hi, k + 1))
+            src.nw = (max(lo, k - 1), min(hi, k + 1))
             items = []
             for _ in range(self.bs):
-                img, text = self.ds.make(rng, nprng)
-                if self.ds.aug > 0:
-                    img = augment(img, rng, self.ds.aug * 0.7)
+                img, text = src.make(rng, nprng)
+                if self.aug > 0:
+                    img = augment(img, rng, self.aug * (0.7 if src is self.ds else 1.0))
                 items.append((torch.from_numpy(img.astype(np.float32) / 255.0)[None], torch.tensor(encode(text), dtype=torch.long), -1))
-            self.ds.nw = (lo, hi)
+            src.nw = (lo, hi)
             W = max(x.shape[2] for x, _, _ in items)
             n = max(4, min(self.bs, self.max_px // max(W, 1)))
             yield collate(items[:n])
+
+
+class BankLines:
+    """Cut-and-paste lines in Bernays's own hand: word crops from the word bank
+    (training pages only) arranged in the order of real sentences from the
+    language-model text; words without a crop are taken from the Ruess
+    dictionary outlines, or skipped (the target text contains exactly what is drawn)."""
+
+    def __init__(self, bank="/project/data/wordbank", sentences=None, ruess: SynthLines | None = None, min_logp=-1.2,
+                 words=(1, 12), max_w=1400, aug=1.0, seed=0, ruess_prob=0.5):
+        recs = [json.loads(l) for l in open(f"{bank}/index.jsonl", encoding="utf-8")]
+        self.bank = {}
+        for r in recs:
+            if r["logp_char"] < min_logp or (r["x1"] - r["x0"]) < 6:
+                continue
+            self.bank.setdefault(r["tok"], []).append(f"{bank}/img/{r['id']}.png")
+        self.sents = [s for s in (sentences or []) if len(s) >= 1]
+        self.ruess = ruess
+        self.nw, self.max_w, self.aug, self.ruess_prob = words, max_w, aug, ruess_prob
+        self.cache = {}
+        self.toks = sorted(self.bank)
+        cnt = np.array([len(self.bank[t]) for t in self.toks], float)
+        self.p = np.sqrt(cnt) / np.sqrt(cnt).sum()
+
+    def _img(self, path):
+        im = self.cache.get(path)
+        if im is None:
+            im = cv2.imread(path, 0)
+            if len(self.cache) < 40000:
+                self.cache[path] = im
+        return im
+
+    def _ruess_word(self, word, rng):
+        if self.ruess is None or word not in self.ruess.by_word:
+            return None
+        kinds = self.ruess.by_word[word]
+        kind = "ab" if ("ab" in kinds and rng.random() < 0.5) else ("ol" if "ol" in kinds else next(iter(kinds)))
+        r = rng.choice(kinds[kind])
+        im = self.ruess._img(r["img"])
+        if im is None:
+            return None
+        im = im.copy(); im[im < 45] = 0
+        im = cv2.dilate(im, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3)))
+        im = cv2.GaussianBlur(im, (0, 0), 0.8)
+        dy = int(round(float(np.clip(r.get("dy", 0.0), -14, 14)) * 0.8))
+        out = np.zeros_like(im)
+        a0, a1 = max(0, dy), min(LINE_H, LINE_H + dy)
+        out[a0:a1] = im[a0 - dy:a1 - dy]
+        return out
+
+    def make(self, rng: random.Random, nprng: np.random.RandomState):
+        k = rng.randint(*self.nw)
+        if self.sents and rng.random() < 0.8:
+            s = rng.choice(self.sents)
+            a = rng.randrange(0, max(1, len(s) - k + 1))
+            want = s[a:a + k]
+        else:
+            want = [self.toks[i] for i in nprng.choice(len(self.toks), size=k, p=self.p)]
+        canvas = np.zeros((LINE_H, self.max_w), np.float32)
+        x = rng.randint(2, 10)
+        texts = []
+        for tok in want:
+            pieces = []
+            if tok in self.bank and not (self.ruess is not None and rng.random() < 0.1 and tok in self.ruess.by_word):
+                pieces.append((self._img(rng.choice(self.bank[tok])), tok))
+            else:
+                core = tok.strip(".,:;!?()„“")
+                lead, trail = tok[: len(tok) - len(tok.lstrip("(„"))], tok[len(tok.rstrip(".,:;!?)“")):]
+                im = self._img(rng.choice(self.bank[core])) if core in self.bank else None
+                if im is None and core and rng.random() < self.ruess_prob:
+                    im = self._ruess_word(core, rng)
+                if im is None:
+                    continue
+                pieces.append((im, core))
+                # attach punctuation glyphs when we have them (no space in the text)
+                for ch in trail:
+                    if ch in self.bank:
+                        pieces.append((self._img(rng.choice(self.bank[ch])), "\x00" + ch))
+            for im, txt in pieces:
+                if im is None:
+                    continue
+                w = im.shape[1]
+                if x + w + 2 > self.max_w:
+                    break
+                dy = int(round(rng.uniform(-2.5, 2.5)))
+                a0, a1 = max(0, dy), min(LINE_H, LINE_H + dy)
+                canvas[a0:a1, x:x + w] = np.maximum(canvas[a0:a1, x:x + w], im[a0 - dy:a1 - dy].astype(np.float32))
+                glue = txt.startswith("\x00")
+                if glue and texts:
+                    texts[-1] += txt[1:]
+                else:
+                    texts.append(txt.lstrip("\x00"))
+                x += w + int(rng.uniform(0, 16) if rng.random() > 0.1 else rng.uniform(16, 50))
+        if not texts:
+            return self.make(rng, nprng)
+        img = canvas[:, : min(self.max_w, x + 4)].astype(np.uint8)
+        return img, " ".join(texts)
+
+
+def lm_sentences(heldout_pages):
+    """Written-token sequences (space separated; punctuation attached) from the in-domain text, excluding held-out pages."""
+    out = []
+    for ln in open("/project/data/lm/bernays_2930.jsonl", encoding="utf-8"):
+        r = json.loads(ln)
+        if set(r["pages"]) & set(heldout_pages):
+            continue
+        for para in r["text"].split("\n"):
+            t = para.split()
+            if t:
+                out.append(t)
+    for para in open("/project/data/lm/bernays_1927.txt", encoding="utf-8"):
+        t = para.split()
+        if t:
+            out.append(t)
+    return out

@@ -32,12 +32,12 @@ def viterbi(lp: np.ndarray, ids: list[int]):
         k = st.argmax(0)
         dp = st[k, np.arange(S)] + lp[t, ext]
         bp[t] = k
-    s = S - 1 if dp[S - 1] >= dp[S - 2] else S - 2
+    s = int(S - 1 if dp[S - 1] >= dp[S - 2] else S - 2)
     score = float(dp[s])
     path = np.zeros(T, dtype=np.int64)
     for t in range(T - 1, -1, -1):
         path[t] = s
-        s -= bp[t, s]
+        s -= int(bp[t, s])
     out = np.where(path % 2 == 1, path // 2, -1)
     return score, out
 

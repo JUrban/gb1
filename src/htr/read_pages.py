@@ -1,0 +1,116 @@
+"""Read manuscript pages with a trained recogniser: the reusable core of the pipeline.
+
+For every segmented line of a page:
+  greedy      raw CTC reading (optical model only)
+  nbest       lexicon + language-model beam search, with optical and LM scores kept apart
+  confusion   per-word alternatives with posteriors
+and, where an expert transcription is aligned to the line,
+  evidence    per-word optical support of the transcribed word (no language model)
+
+  python src/htr/read_pages.py --model models/X/best.pt --pages 85,91 [--lm models/lm]
+  python src/htr/read_pages.py --folds models/folds.json --pages all      # out-of-fold model per page
+
+Output: data/readings/pNNN.json
+"""
+from __future__ import annotations
+
+import argparse, json, os, sys
+from multiprocessing import Pool
+
+import numpy as np
+import torch
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from alignfmt import ROOT, block_of, line_text, load as load_align  # noqa: E402
+from autoalign import line_logprobs, load_model  # noqa: E402
+from htr.charset import normalize  # noqa: E402
+from htr.decode import confusion  # noqa: E402
+from htr.evaluate import _decode_page, _init, greedy_text  # noqa: E402
+from htr.evidence import WordScorer, candidate_vocab  # noqa: E402
+
+
+def page_lines(page):
+    L = json.load(open(f"{ROOT}/data/lines/p{page:03d}.json"))["lines"]
+    al, src = load_align(page, "align"), "hand"
+    if al is None:
+        al, src = load_align(page, "align_auto"), "auto"
+    b = block_of(page)
+    out = []
+    for l in L:
+        lid = l["line"]
+        a = (al or {}).get(lid)
+        rec = dict(line=lid, img=f"{ROOT}/data/lines/p{page:03d}/l{lid:02d}.png", w=l["w"], spec=None, text=None, align=src if al else None)
+        if a is not None:
+            if isinstance(a["spec"], list):
+                rec["spec"] = "T"
+                rec["text"] = normalize(line_text(b, a["spec"]))
+                rec["approx"] = bool(a["approx"])
+            else:
+                rec["spec"] = a["spec"]
+        out.append(rec)
+    return out
+
+
+def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=10, workers=10, with_evidence=True):
+    os.makedirs(out_dir, exist_ok=True)
+    scorer = WordScorer(candidate_vocab()) if with_evidence else None
+    by_model = {}
+    for p in pages:
+        by_model.setdefault(model_for_page(p), []).append(p)
+    pool = Pool(workers, initializer=_init, initargs=(lm_dir, dec_kw)) if lm_dir else None
+    for mpath, pgs in by_model.items():
+        model = load_model(mpath)
+        for page in pgs:
+            lines = page_lines(page)
+            lps = line_logprobs(model, [l["img"] for l in lines])
+            for l, lp in zip(lines, lps):
+                l["greedy"] = greedy_text(lp.cpu().numpy())
+                if scorer is not None and l["spec"] == "T" and l["text"]:
+                    l["evidence"] = scorer.evidence(lp, l["text"])
+            page_lps = [lp.cpu().numpy() for lp in lps]
+            results = (page, lines, pool.apply_async(_decode_page, ((page_lps, nbest),)) if pool else None)
+            _finish(results, mpath, out_dir)
+        del model
+        torch.cuda.empty_cache()
+    if pool:
+        pool.close(); pool.join()
+
+
+def _finish(results, mpath, out_dir):
+    page, lines, fut = results
+    if fut is not None:
+        for l, nb in zip(lines, fut.get()):
+            l["nbest"] = nb[:5]
+            l["lm_text"] = nb[0]["text"] if nb else ""
+            l["confusion"] = confusion(nb)
+    for l in lines:
+        l.pop("img", None)
+    json.dump(dict(page=page, model=mpath, lines=lines), open(f"{out_dir}/p{page:03d}.json", "w"), ensure_ascii=False, indent=1)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--model", default=None)
+    ap.add_argument("--folds", default=None, help="json: {\"models\": {name: path}, \"page_model\": {page: name}}")
+    ap.add_argument("--pages", default="all")
+    ap.add_argument("--lm", default=f"{ROOT}/models/lm")
+    ap.add_argument("--out", default=f"{ROOT}/data/readings")
+    ap.add_argument("--alpha", type=float, default=0.6)
+    ap.add_argument("--beta", type=float, default=1.5)
+    ap.add_argument("--beam", type=int, default=32)
+    ap.add_argument("--oov-base", type=float, default=-8.0)
+    ap.add_argument("--oov-char", type=float, default=-1.5)
+    ap.add_argument("--no-lm", action="store_true")
+    args = ap.parse_args()
+    pages = list(range(1, 126)) if args.pages == "all" else [int(x) for x in args.pages.split(",")]
+    if args.folds:
+        F = json.load(open(args.folds))
+        mfp = lambda p: F["models"][F["page_model"][str(p)]]
+    else:
+        mfp = lambda p: args.model
+    kw = dict(alpha=args.alpha, beta=args.beta, beam=args.beam, oov_base=args.oov_base, oov_char=args.oov_char)
+    read(pages, mfp, None if args.no_lm else args.lm, kw, args.out)
+
+
+if __name__ == "__main__":
+    main()

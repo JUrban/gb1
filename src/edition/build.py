@@ -1,0 +1,205 @@
+"""Build the page-by-page edition (HANDOFF §4): edition/pages/pNNN.md
+
+Blocks: A source, B facsimile, C formulas, D diplomatic reading (by manuscript
+line), E normalized German, F English, G evidence and confidence log.
+
+Inputs: page manifest, line segmentation, line alignments (hand, else
+automatic), expert transcription tokens, English translation files and - when
+present - machine readings (data/readings/pNNN.json, see src/htr/read_pages.py).
+"""
+from __future__ import annotations
+
+import json, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+from alignfmt import ROOT, block_of, load as load_align  # noqa: E402
+from edition.german import render  # noqa: E402
+from edition.export_de import block_name  # noqa: E402
+
+SIGNUM = "ETH-Bibliothek Zürich, Hs 973:212"
+TITLE = "Paul Bernays, *Mathematische Logik*, lecture manuscript, Göttingen, winter semester 1929/30"
+
+
+def align_comments(page, sub):
+    path = f"{ROOT}/annotations/{sub}/p{page:03d}.txt"
+    out = {}
+    if os.path.exists(path):
+        for ln in open(path, encoding="utf-8"):
+            body, _, c = ln.partition("#")
+            body = body.strip()
+            if body and c.strip():
+                out[int(body.split()[0].rstrip("!"))] = c.strip()
+    return out
+
+
+def page_data(page: int, manifest: dict):
+    m = manifest[page]
+    b = block_of(page)
+    lines = json.load(open(f"{ROOT}/data/lines/p{page:03d}.json"))["lines"]
+    al, src = load_align(page, "align"), "hand"
+    if al is None:
+        al, src = load_align(page, "align_auto"), "auto"
+    comments = align_comments(page, "align" if src == "hand" else "align_auto") if al else {}
+    return dict(m=m, block=b, lines=lines, al=al or {}, src=src if al else None, comments=comments)
+
+
+def token_pages(block):
+    """token index -> page, from the alignments of all pages of the block."""
+    out = {}
+    for pg in block["pages"]:
+        al = load_align(pg, "align") or load_align(pg, "align_auto") or {}
+        for lid, a in al.items():
+            if isinstance(a["spec"], list):
+                for k in a["spec"]:
+                    out[k] = pg
+    return out
+
+
+def paragraphs_of_page(block, page):
+    """Indices of the block's paragraphs that begin on `page`."""
+    par = block.get("par") or [0]
+    n = len(block["tokens"])
+    if len(block["pages"]) == 1:
+        return list(range(len(par))), par
+    tp = token_pages(block)
+    res, last = [], block["pages"][0]
+    for i, a in enumerate(par):
+        b_ = par[i + 1] if i + 1 < len(par) else n
+        pg = next((tp[k] for k in range(a, b_) if k in tp), last)
+        last = pg
+        if pg == page:
+            res.append(i)
+    return res, par
+
+
+def build_page(page: int, manifest: dict, readings: dict | None = None) -> str:
+    d = page_data(page, manifest)
+    m, b = d["m"], d["block"]
+    toks = b["tokens"] if b else []
+    L = []
+    L.append(f"# Hs 973:212, p. {page}\n")
+    # ---------------- A
+    side = {"L": "left leaf", "R": "right leaf", "S": "single leaf", "M": "leaf of a re-shot spread"}.get(m["side"], m["side"])
+    L.append("## A. Source\n")
+    L.append(f"- Manuscript: {TITLE}; {SIGNUM}.")
+    L.append(f"- Manuscript page: {page}.")
+    L.append(f"- Photograph: `{m['photo']}` ({side})" + (f"; replaces the blurred `{m['superseded_photo']}`" if m.get("superseded_photo") else "") + ".")
+    L.append(f"- Derived image: `{m['image']}` (perspective-corrected, {m['size'][0]}×{m['size'][1]} px; original photograph untouched). Crop ids: `Hs973-212_p{page:03d}_lLL_wKK` (line, word).")
+    cond = []
+    if m.get("sharpness", 999) < 150:
+        cond.append(f"soft focus (sharpness score {m['sharpness']:.0f}; median of all pages ≈197)")
+    n_x = sum(1 for a in d["al"].values() if a["spec"] == "X")
+    n_u = sum(1 for a in d["al"].values() if a["spec"] in ("U", "F"))
+    cond.append(f"{len(d['lines'])} segmented lines")
+    if d["src"]:
+        cond.append(f"line alignment: {'checked by hand' if d['src'] == 'hand' else 'automatic (about 9 in 10 words on the correct line; line breaks below are approximate)'}")
+    if n_u:
+        cond.append(f"{n_u} line(s) without transcription")
+    L.append("- Condition and layout: " + "; ".join(cond) + ".")
+    if b is None or not any(t["k"] in ("w", "m") for t in toks):
+        L.append("- **No expert transcription exists for this page.**")
+    elif len(b["pages"]) > 1:
+        L.append(f"- The expert transcription runs pp. {b['pages'][0]}–{b['pages'][-1]} without page breaks; the division between pages follows the line alignment.")
+    L.append("")
+    # ---------------- B
+    L.append("## B. Facsimile\n")
+    L.append(f"![Hs 973:212 p. {page}](../facsimile/p{page:03d}.jpg)\n")
+    L.append(f"Segmented lines with their numbers: [overlay](../facsimile/p{page:03d}_lines.jpg).\n")
+    # token -> line of this page
+    tok_line = {}
+    for lid, a in d["al"].items():
+        if isinstance(a["spec"], list):
+            for k in a["spec"]:
+                tok_line[k] = lid
+    # ---------------- C
+    L.append("## C. Formulas\n")
+    forms = [(tok_line[k], k) for k in sorted(tok_line) if toks[k]["k"] == "m"]
+    if forms:
+        L.append("Copied from the expert transcription (LaTeX), in manuscript order; not yet re-checked symbol by symbol against the image unless noted.\n")
+        L.append("| line | formula |")
+        L.append("|---|---|")
+        for lid, k in sorted(forms):
+            L.append(f"| l{lid:02d} | `{toks[k]['t']}` |")
+    else:
+        L.append("No transcribed formulas on this page.")
+    L.append("")
+    # ---------------- D
+    L.append("## D. Diplomatic reading, line by line\n")
+    L.append("Wording of the expert transcription placed on the manuscript lines. "
+             "`⟨…⟩` not transcribed; `[Wort?]` doubtful; `~~…~~` struck out; `[…]` editorial supplement; `_…_` underlined; `$…$` formula.\n")
+    rd = (readings or {}).get(page, {})
+    for l in d["lines"]:
+        lid = l["line"]
+        a = d["al"].get(lid)
+        if a is None:
+            txt = "⟨not aligned⟩"
+        elif a["spec"] == "X":
+            txt = "— (not text: page number, rule or stray mark)"
+        elif a["spec"] in ("U", "F"):
+            txt = "⟨…⟩ " + ("formula, not transcribed" if a["spec"] == "F" else "shorthand, not transcribed")
+        else:
+            txt = render(toks, a["spec"])
+        note = d["comments"].get(lid, "")
+        if note.startswith("score/char") or note.startswith("auto:"):
+            note = ""
+        flag = "!" if (a and a["approx"]) else ""
+        L.append(f"- **l{lid:02d}{flag}** {txt}" + (f"  \n  <sub>note: {note}</sub>" if note else ""))
+        r = rd.get(str(lid)) or rd.get(lid)
+        if r:
+            L.append(f"  \n  <sub>machine reading (out-of-fold): {r}</sub>")
+    lost = [k for k, t in enumerate(toks) if t["k"] in ("w", "m") and not t.get("ed") and k not in tok_line] if len(b["pages"] if b else []) == 1 else []
+    if lost:
+        L.append(f"\nTranscribed but not located on a segmented line: " + render(toks, lost))
+    L.append("")
+    # ---------------- E / F
+    name = block_name(b["pages"]) if b else None
+    en_path = f"{ROOT}/transcription/en/{name}.md" if name else None
+    L.append("## E. Normalized German\n")
+    if b and any(t["k"] in ("w", "m") for t in toks):
+        idx, par = paragraphs_of_page(b, page)
+        n = len(toks)
+        de_pars = [render(toks, range(par[i], par[i + 1] if i + 1 < len(par) else n)) for i in idx]
+        L.append("Expert working transcription (`PB-MathLog27-30.tex`, status 25.4.26 according to its note for the reader), unchanged except for markup.\n")
+        L += [p + "\n" for p in de_pars] if de_pars else ["(no paragraph of the transcription begins on this page)\n"]
+        L.append("## F. English translation\n")
+        if en_path and os.path.exists(en_path):
+            en = [p for p in re.split(r"\n\s*\n", open(en_path, encoding="utf-8").read().strip()) if p.strip()]
+            L.append("Translation of block E; `{Tr.: …}` are translator's notes. Nothing is supplied for untranscribed spans.\n")
+            L += [en[i] + "\n" for i in idx if i < len(en)] if idx else ["(see the page on which the paragraph begins)\n"]
+        else:
+            L.append("(not yet translated)\n")
+    else:
+        L.append("No expert transcription.\n")
+        L.append("## F. English translation\n")
+        L.append("None: nothing is translated without a reading.\n")
+    # ---------------- G
+    L.append("## G. Evidence and confidence log\n")
+    ev = (readings or {}).get(("ev", page))
+    if ev:
+        L.append(ev)
+    else:
+        L.append("Pending: per-word optical evidence from recognisers that were not trained on this page.\n")
+    return "\n".join(L) + "\n"
+
+
+def main():
+    import cv2
+    manifest = {m["page"]: m for m in json.load(open(f"{ROOT}/annotations/pages_manifest.json"))}
+    os.makedirs(f"{ROOT}/edition/pages", exist_ok=True)
+    os.makedirs(f"{ROOT}/edition/facsimile", exist_ok=True)
+    pages = [int(x) for x in sys.argv[1:]] or sorted(manifest)
+    for pg in pages:
+        open(f"{ROOT}/edition/pages/p{pg:03d}.md", "w", encoding="utf-8").write(build_page(pg, manifest))
+        fj = f"{ROOT}/edition/facsimile/p{pg:03d}.jpg"
+        if not os.path.exists(fj):
+            im = cv2.imread(f"{ROOT}/data/pages/p{pg:03d}.png")
+            f = 1500 / im.shape[0]
+            cv2.imwrite(fj, cv2.resize(im, None, fx=f, fy=f, interpolation=cv2.INTER_AREA), [cv2.IMWRITE_JPEG_QUALITY, 82])
+            ov = cv2.imread(f"{ROOT}/data/seg_preview/p{pg:03d}.jpg")
+            if ov is not None:
+                cv2.imwrite(f"{ROOT}/edition/facsimile/p{pg:03d}_lines.jpg", ov, [cv2.IMWRITE_JPEG_QUALITY, 75])
+    print("pages written", len(pages))
+
+
+if __name__ == "__main__":
+    main()
