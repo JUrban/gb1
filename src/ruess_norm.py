@@ -35,7 +35,27 @@ def norm_one(args):
     im = cv2.imread(f"{ROOT}/data/ruess/entries/{e['id']}_{kind}.png", 0)
     if im is None:
         return None
-    box = e[kind]["box"]
+    box = list(e[kind]["box"])
+    # --- clean: drop rule residues and isolated specks, recrop
+    n, lab, st, _ = cv2.connectedComponentsWithStats((im > 40).astype(np.uint8), connectivity=8)
+    H0 = im.shape[0]
+    rule = [i for i in range(1, n) if st[i, 2] <= 5 and (st[i, 3] >= 0.8 * H0 or st[i, 3] > 45)]
+    main = [i for i in range(1, n) if i not in rule and st[i, 4] >= 12]
+    if not main:
+        return None
+    keep = set(main)
+    for i in range(1, n):
+        if i in rule or i in keep:
+            continue
+        gap = min(max(st[j, 0] - (st[i, 0] + st[i, 2]), st[i, 0] - (st[j, 0] + st[j, 2]), 0) for j in main)
+        if gap <= 14 and st[i, 4] >= 3:
+            keep.add(i)
+    m = np.isin(lab, list(keep))
+    ys, xs = np.nonzero(m)
+    y0, y1, x0, x1 = max(0, ys.min() - 2), min(H0, ys.max() + 3), max(0, xs.min() - 2), min(im.shape[1], xs.max() + 3)
+    md = cv2.dilate(m.astype(np.uint8), np.ones((3, 3), np.uint8))
+    im = (im * md)[y0:y1, x0:x1]
+    box[0] += int(x0); box[1] += int(y0)
     f = NORM_SCALE / scale
     h, w = im.shape
     nw, nh = max(4, int(round(w * f))), max(4, int(round(h * f)))

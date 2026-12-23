@@ -177,6 +177,9 @@ def _tok_mixed(txt: str, flags: dict) -> list[dict]:
     for m in MATH_RE.finditer(txt):
         toks += _tok_plain(txt[pos:m.start()], flags)
         body = clean_math(m.group(1) or m.group(2))
+        # emphasis markers set by tokenize_block must not leak into formulas
+        body = re.sub(r" ?\x01", r"{\\it ", body)
+        body = re.sub(r"\x02 ?", "}", body)
         core = re.sub(r"\\(?:left|right|begin|end|hskip|vskip|line|array|textstyle)\b\.?(?:\{[^}]*\})?", "", body)
         if body and "\\put" not in body and re.search(r"[A-Za-z0-9]", core):
             toks.append(dict(k="m", t=body, **flags))
@@ -228,8 +231,25 @@ def parse(path: str):
     pages = []
     for pgs, txt in blocks:
         toks = tokenize_block(txt)
-        pages.append(dict(pages=pgs, tokens=toks, raw=txt))
+        pages.append(dict(pages=pgs, tokens=toks, raw=txt, par=paragraph_starts(txt, toks)))
     return pages
+
+
+def paragraph_starts(txt: str, toks: list[dict]):
+    """Token indices at which a new paragraph of the transcription starts (without
+    changing the token list, whose indices are used by the line alignments).
+    Returns None if the paragraph-wise tokenisation does not reproduce the block's tokens."""
+    paras = re.split(r"\n\s*\n|\\[nN]par\b", txt)
+    starts, acc = [], []
+    for p in paras:
+        t = tokenize_block(p)
+        if not t:
+            continue
+        starts.append(len(acc))
+        acc += t
+    if [(a["k"], a["t"]) for a in acc] == [(a["k"], a["t"]) for a in toks]:
+        return starts
+    return None
 
 
 if __name__ == "__main__":
