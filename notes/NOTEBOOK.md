@@ -142,3 +142,48 @@ holes exactly where reading is hardest.  Consequences:
 * `src/autoalign.py`: DP alignment of page transcription to lines using CTC
   span likelihoods (to align the remaining ~95 pages once a model exists;
   accuracy will be measured against the hand alignments).
+
+### Results and decisions, later on day 1
+
+* **Label quality of the dictionary pairs** (by eye, random samples of 40):
+  grade A 40/40 headwords read correctly; grade B 40/40 suffixes read
+  correctly and all resolved words are plausible German (the chosen prefix
+  cannot be verified from the crop alone).  Grade C not used for training.
+* **Run b0** (314 hand-aligned lines, lr 1e-3): no learning in 500 steps, loss
+  rising at peak lr → stopped.
+* **Overfit check**: 32 lines, no augmentation/dropout → loss 3.0 → 0.016 in
+  150 steps.  Model and loss are sound; the difficulty is generalising /
+  discovering alignments from 314 lines.
+* **Run b1** (314 lines + dictionary words 50/50, lr 3e-4, 2,800 of 4,000
+  steps, stopped early to free the GPU): dev CER 0.80, WER 0.98.  Useless as a
+  reader, but:
+* **Automatic alignment with b1** (`src/autoalign.py`, default parameters, no
+  tuning): on the 10 held-out hand-aligned pages 89.2 % of word/formula tokens
+  land on the correct line (per page 0.61–0.98; worst p. 118, which has
+  cancelled passages and interlinear insertions), 54 % of clean lines are
+  exactly right.  The monotone DP with CTC span scores is far more robust than
+  the recogniser itself.  → round-1 automatic alignment of the 93 pages
+  without hand alignment: 1,928 lines (`annotations/align_auto/`), 1,611 kept
+  at score/char ≥ −6.  They add ≈3,600 words to the 2,082 hand-aligned
+  training words; the rest of the 7,183 transcribed words is in dev/test.
+  The later pages are formula-heavy, so the gain is 1.7×, not 5×.
+* **Run b2** (started): hand + auto lines, dictionary words (A/B, full and
+  abbreviated forms), 30 % synthetic lines composed from dictionary outlines
+  (`src/htr/synth.py`).
+* **Translation layer**: `transcription/de/*.md` (expert transcription as
+  marked-up German, 111 page blocks) and `transcription/en/*.md` (English,
+  by six sub-agents under `transcription/TRANSLATION_GUIDE.md`; structure
+  machine-checked by `scripts/check_translation.py`: paragraphs, formulas,
+  gaps, struck-out/doubtful spans identical; I compared pp. 39 and 85 by
+  hand).  Translators' `{Tr.: …}` notes mark places where the German as
+  transcribed is ungrammatical — further candidates for misreadings (e.g.
+  p. 39 "den Ding / zur Ding", where a feminine noun such as "Menge" would fit).
+
+### Next
+1. Word crops by forced alignment (`src/htr/wordbank.py`) → outline lexicon
+   and cut-and-paste synthetic lines in Bernays's own hand.
+2. Re-align with the better model (EM), tune DP parameters on dev pages only.
+3. Lexicon + LM decoding, tuned on dev; report on test once.
+4. k-fold models so that every page gets an out-of-fold reading (independent
+   check of the expert transcription; readings of gaps and pp. 28–29).
+5. Edition pages in the HANDOFF seven-block layout.

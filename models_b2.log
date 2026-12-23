@@ -1,3 +1,4 @@
 bernays lines: hand 314, auto 1611
 extra data/ruess/train_AB.jsonl:0.04: 10945 items
 train items 12870  dev items 61 (pages [30, 53, 89, 118])
+params 10.0M
