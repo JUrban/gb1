@@ -34,6 +34,9 @@ def main():
     ap.add_argument("--heldout", default=",".join(map(str, DEV_PAGES + TEST_PAGES)))
     ap.add_argument("--out", default=f"{ROOT}/models/lm")
     ap.add_argument("--general-vocab", type=int, default=250000)
+    ap.add_argument("--weights-from", default=None,
+                    help="info.json of an earlier build: take its interpolation weights instead of tuning them on the dev pages "
+                         "(for the production model, which holds nothing out: --heldout '' --weights-from models/lm/info.json)")
     args = ap.parse_args()
     held = {int(x) for x in args.heldout.split(",") if x}
     os.makedirs(args.out, exist_ok=True)
@@ -91,6 +94,14 @@ def main():
     models, names = [m_dom], ["bernays"]
     if wiki:
         models.append(KN(3).train(wiki, vocab)); names.append("wiki")
+    if args.weights_from:
+        wf = json.load(open(args.weights_from))
+        mix = Mix(models, wf["weights"], unigram, wf["unigram_weight"])
+        mix.save(f"{args.out}/lm.pkl")
+        json.dump(dict(heldout=sorted(held), dev_perplexity=None, weights=wf["weights"], unigram_weight=wf["unigram_weight"], names=names,
+                       lexicon=len(lex), weights_from=args.weights_from), open(f"{args.out}/info.json", "w"))
+        print("weights taken from", args.weights_from, wf["weights"], wf["unigram_weight"])
+        return
     # interpolation weights by grid search on dev perplexity
     best = None
     grid = [0.2, 0.35, 0.5, 0.65, 0.8]

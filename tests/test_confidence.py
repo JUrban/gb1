@@ -1,0 +1,69 @@
+"""Tests of the confidence chain: calibration, review stage, markup of proposals."""
+import math, os, sys
+
+import numpy as np
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
+from htr import calibrate, review_cal  # noqa: E402
+from edition import machine  # noqa: E402
+
+
+def test_pav_is_monotone_and_pools_violators():
+    xs, ys = calibrate.pav([0.1, 0.2, 0.3, 0.4], [0, 1, 0, 1])
+    assert ys == sorted(ys)
+    assert abs(ys[1] - 0.5) < 1e-9 and len(xs) == 3          # the violating pair (1, 0) is pooled
+
+
+def test_logistic_recovers_a_separable_signal():
+    rng = np.random.RandomState(0)
+    x = rng.normal(size=400)
+    y = (rng.uniform(size=400) < 1 / (1 + np.exp(-(2 * x - 0.5)))).astype(float)
+    w = calibrate.fit_logistic(np.stack([np.ones(400), x], 1), y, l2=0.01)
+    assert abs(w[1] - 2) < 0.5 and abs(w[0] + 0.5) < 0.4
+
+
+def test_classes():
+    assert [calibrate.conf_class(p) for p in (0.95, 0.9, 0.89, 0.6, 0.59, 0.3, 0.29, 0.0)] == list("HHMMLLUU")
+
+
+def test_reliability_counts_every_word_once():
+    P = [0.95, 0.7, 0.4, 0.1, 0.92]
+    r = calibrate.reliability(P, [1, 1, 0, 0, 1])
+    assert sum(row["n"] for row in r["rows"]) == 5 and r["rows"][0]["n"] == 2 and r["accuracy"] == 0.6
+
+
+def test_line_words_features():
+    line = dict(greedy="die formeln gint", nbest=[dict(text="die formeln gilt", score=-1.0), dict(text="die formel gilt", score=-2.0)],
+                evidence_hyp=[dict(tok="die", kind="word", support=0.9, in_vocab=True), dict(tok="formeln", kind="word", support=0.5, in_vocab=True),
+                              dict(tok="gilt", kind="word", support=0.1, in_vocab=True)])
+    ws = calibrate.line_words(line, 1.0, {"die": 100, "formeln": 7})
+    assert [w["tok"] for w in ws] == ["die", "formeln", "gilt"]
+    assert ws[0]["greedy"] and not ws[2]["greedy"]            # "gilt" is not in the raw reading
+    assert ws[1]["freq"] == 7 and ws[2]["freq"] == 0
+    assert ws[1]["post"] < ws[0]["post"]                      # the n-best list disagrees about "formeln"
+    assert ws[1]["alts"][0][0] == "formel"
+
+
+def test_verdict_only_for_the_reviewed_word():
+    v = {(74, 5, 3): dict(reading="regel", verdict="same", better="", note="")}
+    assert review_cal.verdict_for(v, 74, 5, 3, "regel") == "same"
+    assert review_cal.verdict_for(v, 74, 5, 3, "Regel,") == "same"     # punctuation and case do not matter
+    assert review_cal.verdict_for(v, 74, 5, 3, "regeln") is None       # another word now stands there
+    assert review_cal.verdict_for(v, 74, 5, 4, "regel") is None
+
+
+def test_review_moves_confidence_in_the_right_direction():
+    rc = dict(w=[0.9, 0.8, 0.1, -3.0, -0.5])
+    p = 0.8
+    assert review_cal.apply_review(rc, p, "same") > p > review_cal.apply_review(rc, p, "rejected")
+    assert review_cal.apply_review(rc, p, None) == p and review_cal.apply_review(None, p, "same") == p
+
+
+def test_markup_and_translation_text():
+    machine._CACHE["tc"] = {"regel": "Regel"}
+    ws = [dict(tok="die", cls="H", p=0.95, alts=[]), dict(tok="regel", cls="M", p=0.7, alts=[("regeln", 0.2)]),
+          dict(tok="für", cls="L", p=0.4, alts=[]), dict(tok="konto", cls="U", p=0.1, alts=[]),
+          dict(tok="unt", cls="U", p=0.1, alts=[]), dict(tok="¤", cls="H", p=1.0, alts=[])]
+    assert machine.markup(ws) == "die Regel [für?] ⟨konto?⟩ ⟨unt?⟩ ¤"
+    assert machine.for_translation(ws) == "die Regel [für?] ⟨…⟩ ¤"      # unreliable words are one gap, never text
+    assert "Regel 0.70 (or: regeln 0.20)" in machine.alternatives(ws)
