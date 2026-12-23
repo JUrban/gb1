@@ -45,6 +45,10 @@ code runs on the CPU (threads capped by `HTR_THREADS`, default 8).
 
 ## What the recogniser can and cannot do
 
+* The confidences were calibrated on lines of this manuscript that an expert had transcribed.
+  On its untranscribed lines a review of a sample suggests they are a few points too high
+  (`reports/review.md`); the edition corrects for that, `pipeline.py read` on a new
+  photograph does not (there is no review of a new page).
 * It was trained on **one hand** (Bernays, 1929/30) and on the vocabulary of one subject.
   On words that occur in its training lines it is right three times in four; on word types
   it has never seen, about one time in four (test pages; see the recogniser report).  It reads this manuscript's
