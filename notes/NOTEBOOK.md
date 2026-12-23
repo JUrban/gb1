@@ -524,3 +524,29 @@ b4 the whole GPU (33 s instead of 58 s per 100 steps).
 * Started: production model `b6_all` (b5 → 40 more epochs on all transcribed lines except the 31
   under examination) and, in parallel, `b6_check` — the same recipe with the dev and test pages
   still held out, to see on dev whether continuing the training this way does any harm.
+
+### Review round 2 on the held-out pages; two-stage confidence tested (23 Dec, 12:05–12:25)
+* Calibration refitted on dev + test (1,143 words), leave one page out: H 438 words, 93.6 % right;
+  M 464, 77.2 %; L 167, 52.7 %; U 74, 17.6 %; NLL 0.420.  This is `models/lm/calibration.json`.
+* Ten readers, one held-out page each, second sheet layout, blind readings of the split model
+  with re-ranking: 1,056 positions, 190–300k tokens and 10–14 min per page.  Machine word right
+  by verdict: same 566/622 = 0.91, similar 128/173 = 0.74, different 5/37, formula 0/6,
+  unclear 9/13.
+* Review stage fitted on dev, applied to test (all 691 words): NLL 0.448 → 0.427; H 319 words at
+  92.5 % → 334 at 94.3 %; M 68.1 % → 69.1 %; L 45.2 % → 36.0 % (50 words); U 45 words at 15.6 %
+  right → 77 at 20.8 %.  A modest gain, far below the pilot's (0.394 → 0.316): the better
+  recogniser's remaining errors are mostly endings and short marks, which a comparison of shapes
+  cannot settle either.  Within a machine class the verdict still separates clearly
+  (M: same 101/125, similar 38/63, rejected 5/23).
+* Post hoc: `unclear` was counted as a rejection (pilot: 0/4 right), on the test pages 9 of 11
+  unclear words are right → `unclear` is now no verdict.  Same evaluation with that change: NLL
+  0.413 (not a held-out number).  Final review stage fitted on all ten pages
+  (`models/lm/review_calibration.json`): same 0.8 → 0.88, similar 0.8 → 0.72, rejected 0.8 → 0.20.
+* Reviewers named wrongly cut reference crops (von, das, können, den, 0).  Known outlines are
+  now chosen by mutual agreement of shape among the best-aligned crops of a word; the named
+  crops are gone (checked by eye on a comparison sheet).
+* Why review the untranscribed lines at all if the gain is modest: it is the only evidence
+  about those lines.  The calibration comes from lines the expert transcribed; whether it
+  carries over to the lines the expert left out can only be seen by comparing how often the
+  readers confirm words there and here.
+* `pipeline.py read` now includes the re-ranking stage (`--no-rescore` to skip it).
