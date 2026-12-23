@@ -37,12 +37,30 @@ class Lexicon:
             for i in range(1, len(w) + 1):
                 pre.add(w[:i])
         self.prefixes = pre
+        self.best = None
+
+    def set_lookahead(self, lm):
+        """best[prefix] = highest unigram log-probability of a word that starts with the prefix."""
+        if self.best is None:
+            best = {}
+            for w in self.words:
+                u = lm.logp(w, ())
+                for i in range(1, len(w) + 1):
+                    q = w[:i]
+                    if best.get(q, -1e9) < u:
+                        best[q] = u
+            self.best = best
+            self.unk = lm.logp("<unk>", ())
+        return self
 
 
 class Decoder:
     def __init__(self, lm, lexicon: Lexicon, alpha=0.6, beta=1.5, beam=32, oov_base=-8.0, oov_char=-1.5,
-                 char_floor=math.log(1e-3), max_chars=5):
+                 char_floor=math.log(1e-3), max_chars=5, lookahead=False):
         self.lm, self.lex = lm, lexicon
+        self.lookahead = bool(lookahead)
+        if self.lookahead:
+            lexicon.set_lookahead(lm)
         self.alpha, self.beta, self.beam = alpha, beta, beam
         self.oov_base, self.oov_char = oov_base, oov_char
         self.char_floor, self.max_chars = char_floor, max_chars
@@ -90,6 +108,14 @@ class Decoder:
                 st, prev = s2, c
         return self._finish_word(st)[2]
 
+    def _ahead(self, st):
+        """What an unfinished word is expected to gain when it is finished (used for pruning only):
+        the language-model score of the likeliest word with this prefix, and the word bonus."""
+        if st is None or not st[3]:
+            return 0.0
+        u = self.lex.unk if st[4] else self.lex.best.get(st[3], self.lex.unk)
+        return self.alpha * u + self.beta
+
     def _extend_piece(self, st, prev_char, piece):
         """Extend a prefix state by one CTC symbol (a character or a multi-letter unit)."""
         for c in piece:
@@ -107,6 +133,7 @@ class Decoder:
         T, V = lp.shape
         parent, sym, child = [-1], [0], {}
         info = [(0.0, 0, tuple(ctx), "", False)]
+        la = [0.0]
         lastch = [None]
         beam = {0: (0.0, NEG)}
         order = np.argsort(-lp[:, 1:], axis=1)[:, : self.max_chars] + 1
@@ -134,12 +161,13 @@ class Decoder:
                         child[(node, ci)] = nn
                         parent.append(node); sym.append(ci)
                         info.append(self._extend_piece(st, lastch[node], piece))
+                        la.append(self._ahead(info[-1]) if self.lookahead else 0.0)
                         lastch.append(piece[-1])
                     if info[nn] is None:
                         continue
                     n2 = new[nn]
                     n2[1] = lse(n2[1], p)
-            scored = sorted(((lse(v[0], v[1]) + info[k][0], k) for k, v in new.items()), reverse=True)[: self.beam]
+            scored = sorted(((lse(v[0], v[1]) + info[k][0] + la[k], k) for k, v in new.items()), reverse=True)[: self.beam]
             beam = {k: tuple(new[k]) for _, k in scored}
         out = []
         for node, (pb, pnb) in beam.items():
