@@ -85,10 +85,17 @@ def main():
     ap.add_argument("--seed", type=int, default=0)
     ap.add_argument("--eval-every", type=int, default=5)
     ap.add_argument("--warmup", type=float, default=0.08)
+    ap.add_argument("--synth", type=float, default=0.0, help="probability that a step uses a synthetic batch")
+    ap.add_argument("--synth-grades", default="AB")
+    ap.add_argument("--mem-frac", type=float, default=0.0)
+    ap.add_argument("--auto-dir", default=None, help="annotations/<dir> with automatic alignments for pages without hand alignment")
+    ap.add_argument("--auto-min-score", type=float, default=None)
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
     torch.manual_seed(args.seed); random.seed(args.seed); np.random.seed(args.seed)
     dev = "cuda"
+    if args.mem_frac > 0:
+        torch.cuda.set_per_process_memory_fraction(args.mem_frac)
 
     eval_pages = [int(x) for x in args.eval_pages.split(",")] if args.eval_pages else DEV_PAGES
     held = set(TEST_PAGES) | set(DEV_PAGES) | set(eval_pages)
@@ -96,7 +103,8 @@ def main():
         held |= {int(x) for x in args.heldout.split(",")}
     train_items, weights = [], []
     if not args.no_bernays:
-        b = [it for it in bernays_items() if it["page"] not in held]
+        b = [it for it in bernays_items(auto_dir=args.auto_dir, auto_min_score=args.auto_min_score) if it["page"] not in held]
+        print("bernays lines: hand %d, auto %d" % (sum(not it["auto"] for it in b), sum(it["auto"] for it in b)))
         train_items += b; weights += [1.0] * len(b)
     for spec in args.extra:
         items, w = load_extra(spec)
@@ -127,6 +135,19 @@ def main():
     json.dump(vars(args), open(os.path.join(args.out, "args.json"), "w"), indent=1)
     best = 9.9
     rng = np.random.RandomState(args.seed)
+    synth_it = None
+    if args.synth > 0:
+        from htr.synth import SynthBatches
+        freq = {}
+        for ln in open(f"{ROOT}/data/ext/freq/de_full.txt", encoding="utf-8"):
+            p_ = ln.split()
+            if len(p_) == 2 and p_[1].isdigit():
+                w_ = normalize(p_[0])
+                if w_:
+                    freq[w_] = freq.get(w_, 0) + int(p_[1])
+        tot_ = sum(freq.values()); freq = {k: v / tot_ for k, v in freq.items()}
+        sds = SynthBatches(bs=args.bs, seed=args.seed, max_px=args.bs * 1300, grades=args.synth_grades, aug=args.aug, freq=freq)
+        synth_it = iter(DataLoader(sds, batch_size=None, num_workers=6, prefetch_factor=4))
     t0 = time.time()
     for ep in range(1, args.epochs + 1):
         model.train()
@@ -136,6 +157,8 @@ def main():
         dl = DataLoader(sub, batch_sampler=sampler, collate_fn=collate, num_workers=12, persistent_workers=False)
         tot = n = 0
         for X, xl, Y, yl, _ in dl:
+            if synth_it is not None and rng.rand() < args.synth:
+                X, xl, Y, yl, _ = next(synth_it)
             X = X.to(dev, non_blocking=True)
             with torch.autocast("cuda", dtype=torch.bfloat16):
                 lg = model(X, xl)

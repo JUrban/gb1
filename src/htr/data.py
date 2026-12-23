@@ -22,18 +22,28 @@ TEST_PAGES = [25, 45, 64, 85, 91, 113]
 DEV_PAGES = [30, 53, 89, 118]
 
 
-def bernays_items(pages=None, include_approx=True, include_formula_only=True):
-    """Aligned lines of the Bernays manuscript as dicts(img, text, page, line, approx)."""
+def bernays_items(pages=None, include_approx=True, include_formula_only=True, auto_dir=None, auto_min_score=None):
+    """Aligned lines of the Bernays manuscript as dicts(img, text, page, line, approx, auto).
+
+    Hand alignments (annotations/align) are always preferred.  With auto_dir
+    (e.g. "align_auto") pages without a hand alignment are taken from the
+    automatic alignment; auto_min_score drops automatic lines whose score per
+    character is below the threshold."""
     items = []
-    adir = os.path.join(ROOT, "annotations/align")
-    for f in sorted(os.listdir(adir)):
-        if not (f.startswith("p") and f.endswith(".txt")):
-            continue
-        page = int(f[1:4])
+    hand_pages = {int(f[1:4]) for f in os.listdir(os.path.join(ROOT, "annotations/align")) if f.startswith("p") and f.endswith(".txt")}
+    sources = [("align", p) for p in sorted(hand_pages)]
+    if auto_dir:
+        adir = os.path.join(ROOT, "annotations", auto_dir)
+        if os.path.isdir(adir):
+            for f in sorted(os.listdir(adir)):
+                if f.startswith("p") and f.endswith(".txt") and int(f[1:4]) not in hand_pages:
+                    sources.append((auto_dir, int(f[1:4])))
+    for sub, page in sources:
         if pages is not None and page not in pages:
             continue
-        al = load_align(page)
+        al = load_align(page, sub)
         b = block_of(page)
+        auto = sub != "align"
         for lid, a in al.items():
             img = os.path.join(ROOT, f"data/lines/p{page:03d}/l{lid:02d}.png")
             if not os.path.exists(img):
@@ -44,9 +54,11 @@ def bernays_items(pages=None, include_approx=True, include_formula_only=True):
                     continue
                 if a["approx"] and not include_approx:
                     continue
-                items.append(dict(img=img, text=txt, page=page, line=lid, approx=a["approx"]))
-            elif a["spec"] == "F" and include_formula_only:
-                items.append(dict(img=img, text="¤", page=page, line=lid, approx=True))
+                if auto and auto_min_score is not None and a.get("score", 0.0) < auto_min_score:
+                    continue
+                items.append(dict(img=img, text=txt, page=page, line=lid, approx=a["approx"] or auto, auto=auto, score=a.get("score")))
+            elif a["spec"] == "F" and include_formula_only and not auto:
+                items.append(dict(img=img, text="¤", page=page, line=lid, approx=True, auto=False, score=None))
     return items
 
 

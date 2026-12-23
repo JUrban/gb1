@@ -95,12 +95,13 @@ class SynthLines(Dataset):
         if not texts:
             return self.make(rng, nprng)
         img = canvas[:, : min(self.max_w, x + 4)].astype(np.uint8)
+        img[img < 45] = 0          # faint paper specks of the dictionary scans
         # pen: the manuscript strokes are thicker and softer than the lithographed dictionary
         if thick < 0.7:
             img = cv2.dilate(img, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3)))
         if thick < 0.25:
             img = cv2.dilate(img, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3)))
-        img = cv2.GaussianBlur(img, (0, 0), rng.uniform(0.6, 1.2))
+        img = cv2.GaussianBlur(img, (0, 0), rng.uniform(0.5, 1.0))
         img = np.clip(img.astype(np.float32) * rng.uniform(1.0, 1.5), 0, 255).astype(np.uint8)
         return img, " ".join(texts)
 
@@ -113,3 +114,35 @@ class SynthLines(Dataset):
         x = torch.from_numpy(img.astype(np.float32) / 255.0)[None]
         y = torch.tensor(encode(text), dtype=torch.long)
         return x, y, -1
+
+
+class SynthBatches(torch.utils.data.IterableDataset):
+    """Endless stream of collated synthetic batches; all lines of a batch have a similar
+    number of words (little padding)."""
+
+    def __init__(self, bs=24, seed=0, max_px=24 * 1300, **kw):
+        self.bs, self.seed, self.max_px, self.kw = bs, seed, max_px, kw
+        self.ds = None
+
+    def __iter__(self):
+        from htr.data import collate
+        info = torch.utils.data.get_worker_info()
+        wid = info.id if info else 0
+        if self.ds is None:
+            self.ds = SynthLines(seed=self.seed * 97 + wid, **self.kw)
+        rng = random.Random(self.seed * 7919 + wid)
+        nprng = np.random.RandomState(self.seed * 31 + wid)
+        lo, hi = self.ds.nw
+        while True:
+            k = rng.randint(lo, hi)
+            self.ds.nw = (max(lo, k - 1), min(hi, k + 1))
+            items = []
+            for _ in range(self.bs):
+                img, text = self.ds.make(rng, nprng)
+                if self.ds.aug > 0:
+                    img = augment(img, rng, self.ds.aug * 0.7)
+                items.append((torch.from_numpy(img.astype(np.float32) / 255.0)[None], torch.tensor(encode(text), dtype=torch.long), -1))
+            self.ds.nw = (lo, hi)
+            W = max(x.shape[2] for x, _, _ in items)
+            n = max(4, min(self.bs, self.max_px // max(W, 1)))
+            yield collate(items[:n])

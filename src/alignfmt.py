@@ -60,19 +60,26 @@ def parse_spec(spec: str):
     return idx
 
 
-def load(page: int):
-    path = os.path.join(ROOT, f"annotations/align/p{page:03d}.txt")
+def load(page: int, subdir: str = "align"):
+    """Alignment of a page from annotations/<subdir>/pNNN.txt (None if absent).
+    Automatic alignments carry `score` (CTC log-likelihood ratio per character, <= 0)."""
+    path = os.path.join(ROOT, f"annotations/{subdir}/p{page:03d}.txt")
     if not os.path.exists(path):
         return None
     out = {}
     for ln in open(path, encoding="utf-8"):
-        ln = ln.split("#")[0].strip()
-        if not ln:
+        body, _, comment = ln.partition("#")
+        body = body.strip()
+        if not body:
             continue
-        lid, spec = ln.split(None, 1)
+        lid, spec = body.split(None, 1)
         approx = lid.endswith("!")
         lid = int(lid.rstrip("!"))
-        out[lid] = dict(spec=parse_spec(spec), approx=approx)
+        rec = dict(spec=parse_spec(spec), approx=approx)
+        m = re.search(r"score/char\s+(-?\d+(?:\.\d+)?)", comment)
+        if m:
+            rec["score"] = float(m.group(1))
+        out[lid] = rec
     return out
 
 

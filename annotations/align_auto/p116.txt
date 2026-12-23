@@ -1,0 +1,22 @@
+# page 116 -- automatic alignment (src/autoalign.py, model b1_hand16_ruess)
+0 U   # auto: no tokens assigned
+1 U   # auto: no tokens assigned
+2 U   # auto: no tokens assigned
+3 32-32   # score/char -1.93
+4 33-33   # score/char -0.82
+5 34-34   # score/char -1.73
+6 35-35   # score/char -2.59
+7 36-36   # score/char -1.94
+8 37-37   # score/char -5.43
+9 38-38   # score/char -0.30
+10 39-39   # score/char -4.06
+11 40-40   # score/char -0.56
+12 41-41   # score/char -2.04
+13 42-42   # score/char -5.51
+14 43-43   # score/char -6.53
+15 44-44   # score/char -3.66
+16 45-45   # score/char -6.36
+17 46-46   # score/char -3.21
+18 47-47   # score/char -3.39
+19 48-48   # score/char -19.39
+20 49-51   # score/char -4.95
