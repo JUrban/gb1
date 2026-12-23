@@ -491,3 +491,36 @@ b4 the whole GPU (33 s instead of 58 s per 100 steps).
   0.1760 (120), 0.1756 (125), **0.1718 (130)**, 0.1718 (135), 0.1737 (140), 0.1733 (145).
   `best.pt` = epoch 130 (averaged weights), dev CER 0.172 / WER 0.455 (raw reading).
   This is the split model: it has never seen the dev and test pages.
+
+### Split model evaluated: dev, then the test pages once (23 Dec, 11:55–12:10)
+* Decoder on dev with b5 (`data/eval/tune_split*.json`): WER 0.319 (LM weight 0.6), 0.298 (0.9),
+  0.291 (1.2), 0.291 (1.5); CER 0.155, 0.152, 0.159, 0.165.  Chosen: 0.9, word bonus 1.5, beam 96
+  (`config/decoder.json`); the differences are 3–12 words of 420.
+* Dev pages read blind (`data/readings_blind`): raw CER 0.186 / WER 0.455; with lexicon and
+  n-gram model CER 0.153 / WER 0.300; best of the 20 readings per line (oracle) WER 0.236;
+  12 of 61 lines exact; recall 0.75 for word types seen in training, 0.33 for unseen ones.
+* **Re-ranking with a large language model** (`src/htr/rescore.py`; local Qwen3-VL-8B used as a
+  text model; it scores each of the 20 readings of a line as German text after the two preceding
+  lines; score' = score + γ·log P + δ·words).  On dev: WER 0.300 → 0.262 at γ 0.45, δ 3 (all of
+  the eight best grid points lie between 0.262 and 0.271; the weights are chosen on the same
+  pages, so the dev figure is optimistic).  90 of 160 best readings change on dev+test.  The
+  model can only choose among readings the recogniser proposed.
+* Settings committed (3efc89d), **then** the six test pages were scored, once:
+
+  | | raw reading | + lexicon, n-gram | + re-ranking (the system) | oracle 20-best |
+  |---|---|---|---|---|
+  | dev (61 lines, 420 words) CER / WER | 0.186 / 0.455 | 0.153 / 0.300 | 0.147 / 0.262 | – / 0.236 |
+  | **test (99 lines, 778 words) CER / WER** | 0.190 / 0.490 | 0.162 / 0.341 | **0.156 / 0.312** | – / 0.280 |
+
+  Test, system: 23 of 99 lines exact; recall 0.76 for seen word types (638 words), 0.27 for
+  unseen ones (86 words); per page WER 0.24 (p. 25) … 0.38 (p. 45).
+* **Calibration fitted on dev, applied to test** (`reports/data/calibration_dev_to_test.json`;
+  778 − 32 punctuation/formula tokens): H 330 words, 92.4 % right (mean confidence 0.943); M 293,
+  70.3 % (0.792); L 78, 44.9 % (0.471); U 45, 15.6 % (0.156).  ECE 0.046, NLL 0.443 (raw
+  posterior: 0.214, 1.394).  Class M is nine points too optimistic on the test pages; the
+  calibration that is used from here on is refitted on dev and test together.
+* For comparison (other script, other data, so only the order of magnitude): the LION paper on
+  Swedish Melin shorthand reports CER 24.5–29.8 %, WER 44.8–55.1 %.
+* Started: production model `b6_all` (b5 → 40 more epochs on all transcribed lines except the 31
+  under examination) and, in parallel, `b6_check` — the same recipe with the dev and test pages
+  still held out, to see on dev whether continuing the training this way does any harm.
