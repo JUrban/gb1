@@ -8,7 +8,8 @@ kinds
   formula    manuscript line with an untranscribed formula (alignment spec F)
 
 Locations come from the line alignments (hand: exact; auto: approximate).
-The column `machine` is filled from data/readings when present (see src/htr/read_pages.py).
+The column `machine` holds the machine proposals for the untranscribed shorthand lines of the entry, with the
+edition's confidence markup (src/edition/machine.py; the same text as in transcription/machine_readings.tsv).
 """
 from __future__ import annotations
 
@@ -85,6 +86,8 @@ def collect():
 
 
 def main():
+    from edition import machine
+    sub = next((x.split("=", 1)[1] for x in sys.argv[1:] if x.startswith("--readings=")), "readings")
     rows = collect()
     rd = {}
     for r in rows:
@@ -92,11 +95,13 @@ def main():
         for lid in r["lines"].split():
             pg, ln = int(lid[1:4]), int(lid[6:8])
             if pg not in rd:
-                p = f"{ROOT}/data/readings/p{pg:03d}.json"
-                rd[pg] = {l["line"]: l for l in json.load(open(p))["lines"]} if os.path.exists(p) else {}
+                got = machine.load_page(pg, sub)
+                rd[pg] = got[0] if got else {}
             l = rd[pg].get(ln)
-            if l and r["kind"] in ("gap", "line") and l.get("lm_text"):
-                ms.append(f"{lid}: {l['lm_text']}")
+            if l and r["kind"] in ("gap", "line") and l.get("spec") == "U":
+                pr = machine.proposal(l, page=pg)          # with confidence markup: [Wort?] doubtful, ⟨Wort?⟩ very doubtful
+                if pr:
+                    ms.append(f"{lid}: {pr['text']}")
         r["machine"] = " | ".join(ms)
     cols = ["id", "kind", "page", "lines", "after", "before", "align", "text", "left", "right", "machine", "note"]
     os.makedirs(f"{ROOT}/transcription", exist_ok=True)
