@@ -7,7 +7,8 @@ against the line images found by the segmenter (which merges and splits lines no
 recogniser scores every pair: cost = (best-path log-probability - CTC log-probability of the text)
 per character of text, i.e. how much worse the text explains the image than the recogniser's own
 free reading.  A monotone alignment (Needleman-Wunsch; an unmatched line costs `--skip`) picks
-the pairs.  Written per pair: the cost and the margin to the next-best text line for that image
+the pairs.  A pair whose image is much wider or narrower than its text needs pays extra (--width).
+Written per pair: the cost and the margin to the next-best text line for that image
 and to the next-best image for that text line.  Output: data/fh/align_TAG.jsonl.
 """
 import argparse, glob, json, os, sys, time
@@ -18,6 +19,9 @@ import torch.nn.functional as F
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = "/project"
+
+
+PX_SHORT, PX_LONG = 8.4, 17.9      # width in the line image per character of shorthand / longhand (fit on 231 sure pairs; sd of log ratio 0.25)
 
 
 def texts_by_scan():
@@ -80,6 +84,7 @@ def main():
     ap.add_argument("--tag", default="r0")
     ap.add_argument("--scans", default=None)
     ap.add_argument("--skip", type=float, default=2.5)
+    ap.add_argument("--width", type=float, default=6.0, help="weight of the width check (0 = off)")
     ap.add_argument("--show", type=int, default=0)
     ap.add_argument("--lines", default="lines", help="folder under data/fh with the line images (fh_pages.py --sub)")
     a = ap.parse_args()
@@ -101,6 +106,11 @@ def main():
         lps = [x.float().cpu() for x in line_logprobs(model, [l["img"] for l in L])]
         enc = [encode(t["text"]) for t in Tx]
         C = pair_costs(lps, enc)
+        if a.width:                      # a line as wide as the page does not hold three words, and the reverse
+            nch = np.array([len(t["text"]) for t in Tx], np.float64)
+            lg = np.array([t["longhand"] / max(1, len(t["raw"])) for t in Tx]) * nch
+            want = PX_SHORT * (nch - lg) + PX_LONG * lg
+            C = C + a.width * np.maximum(0.0, np.abs(np.log(np.array([l["w"] for l in L], np.float64)[:, None] / want[None, :])) - 0.4).astype(np.float32)
         pairs = nw(C, a.skip)
         for i, j in pairs:
             row, colm = np.delete(C[i], j), np.delete(C[:, j], i)
