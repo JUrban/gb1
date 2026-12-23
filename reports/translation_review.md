@@ -56,3 +56,42 @@ One reader noticed that the relation sign "<" was missing in the German of
 pp. 87 and 89.  The cause was this project's LaTeX parser (formula spans
 without letters or digits were dropped).  Fixed for pp. 51, 52, 53, 87, 89
 (tokens, hand alignments, German and English page files).
+
+## The machine translator used for new readings (`src/mt.py`)
+
+The English layer of the transcribed text was made and reviewed by readers (above).  For
+text that the pipeline reads itself — the untranscribed lines of this manuscript, or a new
+page — a local model translates (the same 8-billion-parameter model that re-ranks the
+readings; nothing leaves the machine).  It was measured on the ten held-out pages by
+translating the marked-up German of `transcription/de/` and comparing with the reviewed
+English (`python src/mt.py --eval`; character n-gram F-score, 1.0 = identical):
+
+| pages | paragraphs | chrF | rejected by the check |
+|---|---|---|---|
+| dev 30, 53, 89, 118 | 51 | 0.83, 0.83, 0.82, 0.88 | 0 |
+| test 25, 45, 64, 85, 91, 113 | 60 | 0.82, 0.81, 0.78, 0.88, 0.62, 0.65 | 1 |
+| all ten | 111 | 0.79 (mean of pages) | 1 |
+
+The two low pages (91, 113) are low mostly because the reviewed English carries long
+translator's notes that the machine is told not to write.
+
+**A failure found by this evaluation and closed.**  On the first run, page 64 scored 0.51:
+after the two-word heading "Ableitung von Formeln." the model did not translate but went on
+writing — two thousand characters of German about derivations, none of it in the
+manuscript.  This is exactly what the edition must not contain, and the structural check
+did not catch it (no formula, gap or doubt mark was affected).  Three guards were added
+and tested (`tests/test_confidence.py::test_translation_check_rejects_invented_text`):
+
+* the room for the answer is tied to the length of the source (1.6 × its tokens);
+* an answer is cut at the first blank line (one paragraph in, one paragraph out);
+* an answer is rejected if it is far longer or shorter than its source, or if it is
+  German rather than English; a rejected paragraph is retried once and otherwise stays in
+  German, marked `{MT failed check}`.
+
+After that: page 64 0.78, page 45 0.76 → 0.81, mean 0.76 → 0.79.  The one remaining
+rejection is correct behaviour: the model dropped the doubt mark of "[gedrängen?]", and the
+paragraph was left untranslated instead.
+
+What the check cannot see: a wrong word of the right length in English.  The machine
+English of a proposed reading is therefore never better than the German reading above it,
+and the edition prints the two together with the confidence marks.

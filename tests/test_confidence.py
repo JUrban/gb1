@@ -67,3 +67,14 @@ def test_markup_and_translation_text():
     assert machine.markup(ws) == "die Regel [für?] ⟨konto?⟩ ⟨unt?⟩ ¤"
     assert machine.for_translation(ws) == "die Regel [für?] ⟨…⟩ ¤"      # unreliable words are one gap, never text
     assert "Regel 0.70 (or: regeln 0.20)" in machine.alternatives(ws)
+
+
+def test_translation_check_rejects_invented_text():
+    import mt
+    src = "Ableitung von Formeln."
+    assert mt.implausible(src, "Derivation of formulas.") == ""
+    assert mt.implausible(src, "Der Begriff der Ableitung ist der zentrale Begriff der Beweistheorie. " * 3) == "length"
+    assert mt.implausible("die Regel für Konjunktion und Disjunktion zunächst für Formeln",
+                          "die Regel für Konjunktion und Disjunktion zunächst für Formeln") == "language"
+    assert mt.implausible("es gilt ⟨…⟩ die Formel $A$", "the formula $A$ holds") == "structure"          # gap mark dropped
+    assert mt.implausible("es gilt ⟨…⟩ die Formel $A$", "there holds ⟨…⟩ the formula $A$") == ""

@@ -54,6 +54,29 @@ def feats(t: str):
             Counter(re.findall(r"\{Ed\.:[^}]*\}", t)))
 
 
+GERMAN = set("der die das und ist nicht ein eine einer einem wir für von mit den dem des auch sich wenn dass wird werden durch auf zu als oder man bei aus nach wie nur noch kann haben hat sind es im gibt jede jeder zwei".split())
+ENGLISH = set("the of and is not a an we for with to that this by are be as or one if it on which from can has have then also there each every two".split())
+
+
+def implausible(src: str, out: str) -> str:
+    """Why `out` cannot be accepted as a translation of `src` ('' = acceptable).
+
+    structure  formulas, gap marks, doubt marks or editorial notes are not preserved
+    length     far longer or shorter than the source (a model that goes on writing has left the text)
+    language   the output is German (the model continued the text instead of translating it)
+    """
+    if feats(out) != feats(src):
+        return "structure"
+    ls, lo = len(src), len(out)
+    if lo > 2.2 * ls + 25 or lo < 0.35 * ls - 8:
+        return "length"
+    words = re.findall(r"[A-Za-zÄÖÜäöüß]+", re.sub(r"\$[^$]*\$|\{[^}]*\}", " ", out).lower())
+    de, en = sum(w in GERMAN for w in words), sum(w in ENGLISH for w in words)
+    if len(words) >= 5 and de > en:
+        return "language"
+    return ""
+
+
 class Translator:
     def __init__(self, model: str = MODEL, device: str = "cuda"):
         import torch
@@ -70,10 +93,13 @@ class Translator:
                  {"role": "user", "content": [{"type": "text", "text": extra + p}]}] for p in paras]
         inp = self.proc.apply_chat_template(msgs, tokenize=True, add_generation_prompt=True, return_dict=True,
                                             return_tensors="pt", padding=True).to(self.device)
+        # room for a translation of the longest paragraph of the batch, not for an essay
+        n_src = max(len(self.proc.tokenizer(p, add_special_tokens=False)["input_ids"]) for p in paras)
         with self.torch.no_grad():
-            out = self.model.generate(**inp, max_new_tokens=int(inp["input_ids"].shape[1] * 0 + max(64, 3 * max(len(p) for p in paras) // 2)),
-                                      do_sample=False)
-        return [t.strip().replace("\n", " ") for t in self.proc.batch_decode(out[:, inp["input_ids"].shape[1]:], skip_special_tokens=True)]
+            out = self.model.generate(**inp, max_new_tokens=max(24, int(1.6 * n_src) + 8), do_sample=False)
+        # one paragraph in, one paragraph out: anything after a blank line is not translation
+        return [re.split(r"\n\s*\n", t.strip())[0].replace("\n", " ").strip()
+                for t in self.proc.batch_decode(out[:, inp["input_ids"].shape[1]:], skip_special_tokens=True)]
 
     def translate_paragraphs(self, paras, bs=8):
         res, flags = [None] * len(paras), [""] * len(paras)
@@ -82,13 +108,15 @@ class Translator:
             idx = order[s:s + bs]
             for i, t in zip(idx, self._gen([paras[i] for i in idx])):
                 res[i] = t
-        bad = [i for i in range(len(paras)) if feats(res[i]) != feats(paras[i])]
+        bad = [i for i in range(len(paras)) if implausible(paras[i], res[i])]
         for i in bad:                                           # one retry, alone, with a reminder
-            t = self._gen([paras[i]], "Keep every $...$ formula, ⟨…⟩ and [..?] exactly as often as in the source.\n\n")[0]
-            if feats(t) == feats(paras[i]):
+            t = self._gen([paras[i]], "Translate only the following text into English, nothing else. "
+                                      "Keep every $...$ formula, ⟨…⟩ and [..?] exactly as often as in the source.\n\n")[0]
+            why = implausible(paras[i], t)
+            if not why:
                 res[i] = t
             else:
-                res[i], flags[i] = paras[i] + " {MT failed check}", "failed"
+                res[i], flags[i] = paras[i] + " {MT failed check}", why
         return res, flags
 
     def translate(self, text: str) -> str:
