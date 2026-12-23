@@ -64,20 +64,66 @@ def translate(rows):
     return rows
 
 
+def feats(t: str):
+    """What a translation must preserve: formula placeholders, unread gaps, doubt marks."""
+    import re
+    return (t.count("¤"), t.count("⟨…⟩"), len(re.findall(r"\[[^\]\[]*\?\]", t)))
+
+
+def export_for_translation(rows, path):
+    """id, German as it may be translated (words of class U are already replaced by ⟨…⟩)."""
+    import re
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter="\t")
+        w.writerow(["id", "german"])
+        for r in rows:
+            if re.search(r"[A-Za-zÄÖÜäöü]{2,}", r["_mt"].replace("⟨…⟩", "")):
+                w.writerow([r["id"], r["_mt"]])
+
+
+def import_english(rows, path):
+    """Take translations from a TSV (id, english).  A translation is accepted only if the proposal
+    it was made for is unchanged in structure: same number of ¤, ⟨…⟩ and [..?]."""
+    en = {r["id"]: r["english"] for r in csv.DictReader(open(path, encoding="utf-8"), delimiter="\t") if r.get("english")}
+    ok = bad = 0
+    for r in rows:
+        t = en.get(r["id"])
+        if t is None:
+            continue
+        if feats(t) == feats(r["_mt"]):
+            r["english"] = t.strip(); ok += 1
+        else:
+            bad += 1
+            print("  structure differs, not taken:", r["id"], "|", r["_mt"], "|", t)
+    print(f"translations taken: {ok}; rejected: {bad}")
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--readings", default="readings")
-    ap.add_argument("--translate", action="store_true")
+    ap.add_argument("--translate", action="store_true", help="translate with the local model (src/mt.py)")
+    ap.add_argument("--export-mt", default=None, help="write id + German to be translated to this TSV")
+    ap.add_argument("--import-english", default=None, help="TSV with id + english (checked structurally)")
     ap.add_argument("--out", default=f"{ROOT}/transcription/machine_readings.tsv")
     a = ap.parse_args()
     rows = collect(a.readings)
+    if a.export_mt:
+        export_for_translation(rows, a.export_mt)
     if a.translate:
         translate(rows)
+    elif a.import_english:
+        import_english(rows, a.import_english)
     elif os.path.exists(a.out):                     # keep translations of unchanged proposals
         old = {r["id"]: r for r in csv.DictReader(open(a.out, encoding="utf-8"), delimiter="\t")}
         for r in rows:
             o = old.get(r["id"])
             if o and o["proposal"] == r["proposal"]:
+                r["english"] = o.get("english", "")
+    if a.import_english and os.path.exists(a.out):  # keep earlier translations of unchanged proposals that the import does not cover
+        old = {r["id"]: r for r in csv.DictReader(open(a.out, encoding="utf-8"), delimiter="\t")}
+        for r in rows:
+            o = old.get(r["id"])
+            if not r["english"] and o and o["proposal"] == r["proposal"]:
                 r["english"] = o.get("english", "")
     with open(a.out, "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, COLS, delimiter="\t", extrasaction="ignore")
