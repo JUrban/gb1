@@ -53,7 +53,10 @@ train_check) # the same recipe with the dev and test pages held out: does contin
   ;;
 read_all)    # every page with the production model and the language model that includes all transcribed text
   $PY src/htr/wordbank.py --model $PROD --pages all --out data/wordbank_all
-  $PY src/htr/read_pages.py --model $PROD --pages all --lm models/lm_all --out data/readings
+  $PY src/htr/read_pages.py --model $PROD --pages all --lm models/lm_all --out data/readings_ngram
+  # re-ranking with the weights chosen on dev (config/rescore.json), then positions and optical support of the changed lines
+  $PY src/htr/rescore.py --readings data/readings_ngram --out data/readings --pages all
+  $PY src/htr/read_pages.py --model $PROD --pages all --out data/readings --realign
   ;;
 conjectures) # alternative wordings of lines under examination, scored by a model that has not seen those lines
   $PY src/htr/compare.py --model $PROD --table annotations/examine/conjectures.tsv --out reports/data/conjectures.json
