@@ -168,7 +168,10 @@ def main():
     wsum = np.array(weights) / np.sum(weights)
     steps_per_epoch = math.ceil(n_ep_items / args.bs)
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.wd)
-    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=args.lr, total_steps=args.epochs * steps_per_epoch + 10, pct_start=args.warmup)
+    # the bucket sampler makes a few more batches than items/bs (wide lines go into smaller batches): leave room,
+    # and never step past the end of the schedule (run b5 died that way two epochs before its end)
+    total_steps = int(args.epochs * steps_per_epoch * 1.03) + 10
+    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=args.lr, total_steps=total_steps, pct_start=args.warmup)
     log = open(os.path.join(args.out, "log.jsonl"), "a")
     json.dump(vars(args), open(os.path.join(args.out, "args.json"), "w"), indent=1)
     best = 9.9
@@ -210,7 +213,9 @@ def main():
             opt.zero_grad(set_to_none=True)
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
-            opt.step(); sched.step()
+            opt.step()
+            if sched.last_epoch < total_steps - 1:
+                sched.step()
             if ema is not None:
                 n_upd += 1
                 d = min(args.ema, (1 + n_upd) / (10 + n_upd))

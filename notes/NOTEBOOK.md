@@ -483,3 +483,11 @@ b4 the whole GPU (33 s instead of 58 s per 100 steps).
   (it may only choose among readings the recogniser found).  Not evaluated yet: the GPU is taken.
 * b5 dev CER/WER (raw): 0.210/0.529 (50), 0.200/0.495 (60), 0.197/0.498 (70), 0.188/0.469 (80),
   0.182/0.471 (85).
+
+### b5 ended (23 Dec, 11:52)
+* `b5_bank2` stopped in epoch 149 of 150 with a scheduler error (the bucket sampler makes slightly
+  more than 100 batches per epoch, so the one-cycle schedule ran out of steps two epochs early;
+  fixed in `train.py`).  Nothing is lost: the learning rate was ≈0 and the dev curve flat —
+  0.1760 (120), 0.1756 (125), **0.1718 (130)**, 0.1718 (135), 0.1737 (140), 0.1733 (145).
+  `best.pt` = epoch 130 (averaged weights), dev CER 0.172 / WER 0.455 (raw reading).
+  This is the split model: it has never seen the dev and test pages.
