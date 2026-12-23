@@ -16,6 +16,7 @@ python pipeline.py read --photos FOLDER --out OUT [--model models/final/best.pt]
 | pages | `OUT/pages/<photo>_{L,R,S}.png`, `OUT/pages.json` | the sheet is found in the photograph, perspective removed, a spread split at the gutter (`--single` for single leaves, `--rotate180` for upside-down shots) |
 | lines | `OUT/lines/<page>/lNN.png`, `<page>.json`, `<page>_lines.jpg` | ink extraction (blue ink on grey paper), ridge-based line segmentation, every line deskewed and scaled to 96 px height |
 | readings | `OUT/readings/<page>.json` | per line: raw reading of the recogniser; 20-best readings with lexicon and language model (optical and language score kept apart); where each word stands; for each word its optical support among all candidate words without language model |
+| re-ranking | the same files, marked `rescored` | a large language model chooses among the 20 readings of each line (it cannot add a word); skipped with `--no-rescore` |
 | report | `OUT/<page>.md` | line-by-line reading with confidence classes and alternatives, running German text, optionally English |
 
 Each stage is skipped when its output exists.  The photographs are only read
@@ -27,16 +28,17 @@ on pages the recogniser has not seen (`src/htr/calibrate.py`).  Formulas are not
 formula region is the single symbol `¤`.
 
 One spread (two pages, about 45 lines) takes about 20 s on the GPU plus 8 CPU processes for
-the search.  Without a GPU, hide it (`HIP_VISIBLE_DEVICES= CUDA_VISIBLE_DEVICES=`) and the same
+the search, and about a minute more for loading the language model and re-ranking.  Without a GPU, hide it (`HIP_VISIBLE_DEVICES= CUDA_VISIBLE_DEVICES=`) and the same
 code runs on the CPU (threads capped by `HTR_THREADS`, default 8).
 
 ## Parts and where they come from
 
 | part | file | trained / built from |
 |---|---|---|
-| recogniser | `models/final/best.pt` (CNN + Conformer-style encoder + CTC, 10 M parameters) | 1,340 hand-aligned lines of this manuscript, Ruess dictionary outlines, cut-and-paste lines from word crops (`src/htr/train.py`) |
+| recogniser | `models/final/best.pt` (CNN + Conformer-style encoder + CTC, 10 M parameters) | 1,141 hand-aligned lines with text on 109 pages of this manuscript (the ten dev and test pages are not in it), Ruess dictionary outlines, cut-and-paste lines from word crops (`src/htr/train.py`) |
 | lexicon, language model | `models/lm/` | Bernays's transcribed text (1927 lecture, 1929/30 pages), German Wikipedia articles on logic and mathematics, a general frequency list (`src/lm/build.py`) |
 | decoder settings | `config/decoder.json` | tuned on the dev pages (`src/htr/tune.py`) |
+| re-ranking | `config/rescore.json`; a local large language model (8 billion parameters, ≈ 18 GiB of GPU memory) | weights of the combination chosen on the dev pages (`src/htr/rescore.py`) |
 | calibration | `models/lm/calibration.json` | dev and test pages read blind (`src/htr/calibrate.py`) |
 | candidate vocabulary for optical support | built at run time | word types of the Bernays transcriptions and the dictionary headwords (`src/htr/evidence.py`) |
 | translation | local vision-language model with glossary and structural check (`src/mt.py`) | `transcription/TRANSLATION_GUIDE.md` |
@@ -44,9 +46,8 @@ code runs on the CPU (threads capped by `HTR_THREADS`, default 8).
 ## What the recogniser can and cannot do
 
 * It was trained on **one hand** (Bernays, 1929/30) and on the vocabulary of one subject.
-  On words that occur in its training lines it is right about two times in three before the
-  language model and the confidence filter; on word types it has never seen it is right about
-  one time in five (dev pages; see the recogniser report).  It reads this manuscript's
+  On words that occur in its training lines it is right three times in four; on word types
+  it has never seen, about one time in four (test pages; see the recogniser report).  It reads this manuscript's
   vocabulary; it has not learnt Gabelsberger's system in general.
 * The confidence model knows this: "does the word occur in the training transcription" is one
   of its inputs, so unseen words are rarely printed without a question mark.
@@ -83,14 +84,7 @@ python src/texparse.py                         # expert transcription -> tokens 
 python scripts/check_align.py all              # validate the hand alignments (annotations/align)
 python src/lmtext.py && python src/lm/build.py # language model, lexicon
 python src/htr/train.py ...                    # recogniser (exact calls in notes/NOTEBOOK.md)
-python src/htr/wordbank.py --model M           # word crops by forced alignment
-python src/htr/tune.py --model M --out config/decoder.json
-python src/htr/read_pages.py --model M --pages 30,53,89,118,25,45,64,85,91,113 --blind --out data/readings_blind
-python src/htr/calibrate.py --readings data/readings_blind --fit dev --test test --out models/lm/calibration.json
-python src/htr/score.py --readings data/readings_blind --pages test
-python src/htr/read_pages.py --model M --pages all             # data/readings
-python src/edition/proposals.py [--translate]                  # transcription/machine_readings.tsv
-python src/edition/lexicon.py                                  # lexicon.tsv, occurrences.tsv, contact sheets
-python src/edition/unresolved.py                               # unresolved.tsv
-python src/edition/build.py                                    # edition/pages/pNNN.md, edition/index.md
+bash scripts/final_sequence.sh                 # lists the steps from the trained model to the edition:
+                                               #   tune, read_blind, rescore_dev, test, calibrate, bank_split,
+                                               #   adopt_split, read_all, examine, review_sheets, edition
 ```
