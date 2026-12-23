@@ -85,6 +85,9 @@ def main():
     ap.add_argument("--all-pages", action="store_true",
                     help="production model: train on every transcribed line, dev and test pages included; "
                          "its quality cannot be measured on held-out pages (use the split model's figures as a lower bound)")
+    ap.add_argument("--exclude-lines", default=None,
+                    help="TSV with columns page, line: lines that are not used for training, so that the model's reading "
+                         "of them is independent of their transcription (annotations/examine/lines.tsv)")
     ap.add_argument("--heldout", default=None, help="comma list of pages to hold out in addition to dev/test (k-fold)")
     ap.add_argument("--eval-pages", default=None, help="comma list; default: DEV_PAGES")
     ap.add_argument("--steps-per-epoch", type=int, default=0)
@@ -114,9 +117,15 @@ def main():
         held |= {int(x) for x in args.heldout.split(",")}
     if args.all_pages:                  # production model: nothing is held out (the dev figures it logs are in-sample)
         held = {int(x) for x in args.heldout.split(",")} if args.heldout else set()
+    excluded = set()
+    if args.exclude_lines:
+        import csv
+        excluded = {(int(r["page"]), int(r["line"])) for r in csv.DictReader(open(args.exclude_lines, encoding="utf-8"), delimiter="\t")}
+        print("excluded lines:", len(excluded))
     train_items, weights = [], []
     if not args.no_bernays:
-        b = [it for it in bernays_items(auto_dir=args.auto_dir, auto_min_score=args.auto_min_score, hand_dir=args.hand_dir) if it["page"] not in held]
+        b = [it for it in bernays_items(auto_dir=args.auto_dir, auto_min_score=args.auto_min_score, hand_dir=args.hand_dir)
+             if it["page"] not in held and (it["page"], it["line"]) not in excluded]
         print("bernays lines: hand %d, auto %d" % (sum(not it["auto"] for it in b), sum(it["auto"] for it in b)))
         train_items += b; weights += [1.0] * len(b)
     for spec in args.extra:
@@ -176,7 +185,7 @@ def main():
                     freq[w_] = freq.get(w_, 0) + int(p_[1])
         tot_ = sum(freq.values()); freq = {k: v / tot_ for k, v in freq.items()}
         sds = SynthBatches(bs=args.bs, seed=args.seed, max_px=args.bs * 1300, grades=args.synth_grades, aug=args.aug, freq=freq,
-                           bank=args.bank, bank_prob=args.bank_prob, heldout=sorted(held))
+                           bank=args.bank, bank_prob=args.bank_prob, heldout=sorted(held), excluded_lines=sorted(excluded))
         synth_it = iter(DataLoader(sds, batch_size=None, num_workers=6, prefetch_factor=4))
     t0 = time.time()
     for ep in range(1, args.epochs + 1):
@@ -223,10 +232,10 @@ def main():
                 c, w, pairs = evaluate(ema, dev_items, dev)
                 rec.update(dev_cer=c, dev_wer=w)
                 keep = ema
-            torch.save(dict(model=keep.state_dict(), raw=model.state_dict(), args=vars(args), units=units(), ep=ep, heldout=sorted(held)), os.path.join(args.out, "last.pt"))
+            torch.save(dict(model=keep.state_dict(), raw=model.state_dict(), args=vars(args), units=units(), ep=ep, heldout=sorted(held), excluded_lines=sorted(excluded)), os.path.join(args.out, "last.pt"))
             if c < best:
                 best = c
-                torch.save(dict(model=keep.state_dict(), args=vars(args), units=units(), dev_cer=c, dev_wer=w, ep=ep, heldout=sorted(held)), os.path.join(args.out, "best.pt"))
+                torch.save(dict(model=keep.state_dict(), args=vars(args), units=units(), dev_cer=c, dev_wer=w, ep=ep, heldout=sorted(held), excluded_lines=sorted(excluded)), os.path.join(args.out, "best.pt"))
                 with open(os.path.join(args.out, "dev_best.txt"), "w") as f:
                     for h, r in pairs:
                         f.write(f"REF {r}\nHYP {h}\n\n")

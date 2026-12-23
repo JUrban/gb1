@@ -121,8 +121,9 @@ class SynthBatches(torch.utils.data.IterableDataset):
     number of words (little padding).  Sources: dictionary lines (SynthLines) and, if a
     word bank is given, cut-and-paste lines in Bernays's hand (BankLines)."""
 
-    def __init__(self, bs=24, seed=0, max_px=24 * 1300, bank=None, bank_prob=0.6, heldout=(), aug=1.0, **kw):
+    def __init__(self, bs=24, seed=0, max_px=24 * 1300, bank=None, bank_prob=0.6, heldout=(), aug=1.0, excluded_lines=(), **kw):
         self.bs, self.seed, self.max_px, self.kw = bs, seed, max_px, kw
+        self.excluded = {tuple(x) for x in excluded_lines}      # (page, line): no crops of these lines are pasted
         self.bank, self.bank_prob, self.heldout, self.aug = bank, bank_prob, tuple(heldout), aug
         self.ds = None
 
@@ -132,7 +133,7 @@ class SynthBatches(torch.utils.data.IterableDataset):
         wid = info.id if info else 0
         if self.ds is None:
             self.ds = SynthLines(seed=self.seed * 97 + wid, aug=self.aug, **self.kw)
-            self.bl = BankLines(self.bank, lm_sentences(self.heldout), self.ds, aug=self.aug) if self.bank else None
+            self.bl = BankLines(self.bank, lm_sentences(self.heldout), self.ds, aug=self.aug, exclude=self.excluded) if self.bank else None
         rng = random.Random(self.seed * 7919 + wid)
         nprng = np.random.RandomState(self.seed * 31 + wid)
         lo, hi = self.ds.nw
@@ -162,8 +163,9 @@ class BankLines:
     dictionary outlines, or skipped (the target text contains exactly what is drawn)."""
 
     def __init__(self, bank="/project/data/wordbank", sentences=None, ruess: SynthLines | None = None, min_logp=None,
-                 words=(1, 12), max_w=1400, aug=1.0, seed=0, ruess_prob=0.5, drop_worst=0.3):
+                 words=(1, 12), max_w=1400, aug=1.0, seed=0, ruess_prob=0.5, drop_worst=0.3, exclude=()):
         recs = [json.loads(l) for l in open(f"{bank}/index.jsonl", encoding="utf-8")]
+        exclude = set(exclude)
         if min_logp is None:        # relative to the bank: drop the worst-aligned crops (the scale of the scores depends on the model)
             min_logp = float(np.quantile([r["logp_char"] for r in recs], drop_worst))
         # A word crop next to a formula can contain formula ink (the placeholder has no extent of its own).
@@ -177,7 +179,7 @@ class BankLines:
         per_char = float(np.quantile([(r["x1"] - r["x0"]) / max(1, len(r["tok"])) for r in recs if not nxt(r)], 0.85))
         self.bank, self.n_dropped_wide = {}, 0
         for r in recs:
-            if r["logp_char"] < min_logp or (r["x1"] - r["x0"]) < 6 or r.get("approx"):
+            if r["logp_char"] < min_logp or (r["x1"] - r["x0"]) < 6 or r.get("approx") or (r["page"], r["line"]) in exclude:
                 continue
             if nxt(r) and not r["tok"].startswith(FORMULA_TOK):
                 w = r["x1"] - r["x0"]
