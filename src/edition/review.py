@@ -91,7 +91,8 @@ def _crop(im, scale):
     return out
 
 
-def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int = 3, n_ex: int = 3, scale: float = 1.5):
+def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int = 3, n_ex: int = 3, scale: float = 1.5,
+          skip_trivial: bool = False):
     """PIL image of the review sheet for one line record of data/readings/pNNN.json."""
     lid = line["line"]
     f1, f2 = ImageFont.truetype(FONT, 20), ImageFont.truetype(FONT, 15)
@@ -122,6 +123,7 @@ def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int =
     conf = line.get("confusion") or []
     ev = line.get("evidence_hyp") or line.get("evidence") or []
     EH = int(H * scale)
+    n_rows = 0
     for k, ((tok, x0, x1, _), (a, b)) in enumerate(zip(spans, ext), 1):
         w, p, alts = conf[k - 1] if k - 1 < len(conf) else (tok, None, [])
         cands, have = [(w, p, "reading")], {w.strip(PUNCT)}
@@ -135,6 +137,11 @@ def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int =
             if al not in have and q > 0.05 and len(cands) < max_cands:
                 cands.append((al, q, "optical")); have.add(al)
         cands = cands[:max_cands]
+        if skip_trivial:
+            # nothing to compare: formula placeholder, punctuation, or no candidate with a known outline
+            if tok == "¤" or not tok.strip(PUNCT) or not any(bank.exemplars(c[0].strip(PUNCT), 1, not_page=page) for c in cands if c[0].strip(PUNCT)):
+                continue
+            n_rows += 1
         # the ink of this position, enlarged like the known outlines
         ia, ib = max(0, a - 6), min(clean.shape[1], b + 6)
         ink = _crop(clean[:, ia:ib][:, :300], scale)
@@ -172,6 +179,8 @@ def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int =
             dr.line([(x - 8, 6), (x - 8, EH + 14)], fill=(190, 190, 190), width=1)
         dr.line([(0, EH + 28), (row.width, EH + 28)], fill=(225, 225, 225), width=1)
         rows.append(row)
+    if skip_trivial and n_rows == 0:
+        return None
     Wm = max(r.width for r in rows)
     out = Image.new("RGB", (Wm, sum(r.height + 4 for r in rows)), "white")
     y = 0
@@ -187,20 +196,39 @@ def main():
     ap.add_argument("--pages", required=True)
     ap.add_argument("--kind", default="U", help="U untranscribed lines, T transcribed lines, all")
     ap.add_argument("--out", default=f"{ROOT}/data/review")
+    ap.add_argument("--only-comparable", action="store_true",
+                    help="rows only for word positions where a candidate has a known outline; lines without such a position get no sheet")
     args = ap.parse_args()
     bank = Bank(args.bank)
-    for page in [int(x) for x in args.pages.split(",")]:
-        R = json.load(open(f"{args.readings}/p{page:03d}.json"))
-        os.makedirs(f"{args.out}/p{page:03d}", exist_ok=True)
+    pages = range(1, 126) if args.pages == "all" else [int(x) for x in args.pages.split(",")]
+    total = 0
+    for page in pages:
+        f = f"{args.readings}/p{page:03d}.json"
+        if not os.path.exists(f):
+            continue
+        R = json.load(open(f))
+        kinds = None
+        if args.kind == "U":                       # the edition's notion of an untranscribed shorthand line
+            from edition.build import image_formulas, line_kinds, page_data
+            man = {m["page"]: m for m in json.load(open(f"{ROOT}/annotations/pages_manifest.json"))}
+            kinds = line_kinds(page_data(page, man), image_formulas(page))
         n = 0
         for l in R["lines"]:
-            if args.kind != "all" and l["spec"] != args.kind:
+            k = kinds.get(l["line"]) if kinds is not None else l["spec"]
+            if args.kind != "all" and k != args.kind:
                 continue
             if not l.get("spans"):
                 continue
-            sheet(page, l, bank).save(f"{args.out}/p{page:03d}/l{l['line']:02d}.png")
+            im = sheet(page, l, bank, skip_trivial=args.only_comparable)
+            if im is None:
+                continue
+            os.makedirs(f"{args.out}/p{page:03d}", exist_ok=True)
+            im.save(f"{args.out}/p{page:03d}/l{l['line']:02d}.png")
             n += 1
-        print(f"p{page:03d}: {n} sheets in {args.out}/p{page:03d}/")
+        total += n
+        if n:
+            print(f"p{page:03d}: {n} sheets in {args.out}/p{page:03d}/")
+    print("sheets:", total)
 
 
 if __name__ == "__main__":

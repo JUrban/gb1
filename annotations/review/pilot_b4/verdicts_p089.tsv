@@ -1,0 +1,153 @@
+page	line	pos	reading	verdict	better	note
+89	0	1	der	same		
+89	0	2	ungut	noex		
+89	0	3	unter	different		ink is check + descending-loop stroke + tall narrow loop (the last part is visible in the colour crop but cut off in the cleaned line): the same three-part outline as the entspricht exemplars on sheet l07 row 7 and as l02 pos 3; unter exemplars cover only the first check element
+89	0	4	komplemente	noex		colour crop shows a small der-like loop between pos 3 and pos 4 that is missing from the cleaned line and has no token
+89	0	5	menge.	same		period visible; a short dash joins it to pos 4
+89	2	1	der	same		
+89	2	2	konjunktion	same		
+89	2	3	noch	different		ink is check + descending-loop stroke + tall narrow loop (same group as l00 pos 3; matches the entspricht exemplars of sheet l07), not the round loop of the noch exemplars; bar covers only the check; the underline of the line above crosses the top
+89	2	4	der	same		
+89	2	5	durch	similar		opening quotes, then loop + tall upstroke as in exemplars p054/p081, but the stroke runs on without a break into pos 6 (one underlined word in quotes)
+89	2	6	ute,	noex		continuation of the same underlined outline (descender, then small loop with a cross tick), then closing quotes and a comma-like tick; unter exemplars do not fit
+89	2	7	der	same		faint but clear
+89	2	8	disjunktion	same		
+89	2	9	die	same		loop faint in the cleaned line, clear in the colour crop
+89	2	10	„ablegen	noex		opening quotes + wavy rising stroke + peaks + descending loop; underlined together with pos 11; einige exemplars lack the final descending loop
+89	2	11	menge.	same		followed by a raised mark (closing quotes?) and a dot; the bar also runs under the page-number bracket arc
+89	3	1	¤	formula		bar is only a tick at the left edge; the formula fills the left third of the line
+89	3	2	bei	unclear		ink is a struck-through, overwritten blob (deleted word); shape cannot be compared
+89	3	3	heu	noex		ink under the bar is a thick double hook; hinzu exemplars do not fit; between bars 3 and 4 a tilde above and three small outlines below a long curved (insertion?) stroke have no token
+89	3	4	schrie	noex		several outlines here: loop + tall upstroke and a dark c-shaped stroke above the curved stroke, a wenn-like outline below it
+89	3	5	für	similar		bar sits between the foot of a long hooked stroke and a short slanted stroke; the short slanted stroke fits the für exemplars
+89	3	6	wenn	same		
+89	4	1	bde	noex		ink: long stem with a thin left hook and an oval loop at the upper right (phi-like); the same shape stands at l06 pos 1 and unlabelled in l12; bei exemplars do not fit
+89	4	2	eine	same		
+89	4	3	teilng	noex		tall angular stroke with flat base running into a 2 + hump group; that second half resembles the menge exemplars of other sheets
+89	4	4	von	same		
+89	4	5	fall	similar		stem with three-pronged head (hooked cup + dark right arm); exemplars have a thick prong + hooked arm; same shape as l06 pos 3
+89	4	6	ist.	same		period visible; the formula (Ex)(..&..) at the right end of the line has no bar/token
+89	5	1	¤	formula		bar is only a tick at the left edge
+89	5	2	hat	same		
+89	5	3	den	same		short hooked tilde, same size as exemplars; clearly shorter than the ein waves
+89	5	4	wert	same		
+89	5	5	wir	similar		c-shape with heavy dark lower stroke and thin top; wird exemplars are indistinguishable from wir; same ink shape as l11 pos 5 and l14 pos 6 (read wahr there, whose exemplars are heavy like this ink)
+89	5	6	dann	same		closed loop + tail
+89	5	7	und	same		
+89	5	8	nur	same		
+89	5	9	dann,	same		comma visible
+89	5	10	wenn	same		open curve + tail
+89	6	1	auf	different		ink: long stem with a thin left hook and an oval loop at the upper right (phi-like, same shape as l04 pos 1 and the unlabelled ink in l12); auf exemplars are an unforked stem with an S-curled top
+89	6	2	mit	same		
+89	6	3	fall	similar		stem with three-pronged head (hooked cup + dark right arm); exemplars have a thick prong + hooked arm; same shape as l04 pos 5
+89	6	4	identisch	same		
+89	6	5	ist.	same		period visible
+89	7	1	einer	same		
+89	7	2	logischen	similar		logische exemplars are nearly identical; rightward end tail present as in logischen p003/p002
+89	7	3	funktion	same		
+89	7	4	von	same		
+89	7	5	zwei	same		
+89	7	6	argumenten	noex		ink matches the argumente exemplars closely (zigzag + tall rising stroke with flat top hook); no outline of argumenten to compare the ending
+89	7	7	entspricht	same		
+89	7	8	eine	same		
+89	7	9	menge	similar		first element is a narrow closed loop; the ding exemplars (loop + hump, one of them 2 + hump) fit about as well
+89	7	10	von	same		
+89	7	11	paaren	noex		large C-curve from below rising to a double hump; cf. the paare exemplars on sheet l09 (same curve, single peak)
+89	8	1	b	noex	zb	the whole ink (tall stroke with bottom loop + short L-stroke) equals zb exemplar p011_l17_w00; the bar covers only the L-stroke; between bars 1 and 2 a <-shaped outline (like the von exemplars) and longhand (a, b) have no token
+89	8	2	im	same		
+89	8	3	bereich	same		
+89	8	4	der	same		
+89	8	5	frostig	noex		large outline: big C-curve, small hump, A-like peak with descender
+89	8	6	1	similar		flag + thick downstroke (1 or 7 like); a comma-like tick stands before it; bar is a tiny tick left of the ink
+89	8	7	zahlen	same		the trailing longhand 1, 2, 3, .... has no token
+89	9	1	dieser	same		
+89	9	2	logischen	similar		logische exemplars are nearly identical; rightward end tail present as in the logischen exemplars
+89	9	3	funktion	same		
+89	9	4	entspricht	same		
+89	9	5	die	same		
+89	9	6	menge	similar		2 + hump + hooked foot; the first element is heavier and more closed than in the exemplars (cf. ding exemplars on sheet l12)
+89	9	7	der	same		
+89	9	8	paare	similar		big C-curve + peak + short wave as in the exemplars; the lower part of the curve is cut off in the cleaned line (visible in the colour crop)
+89	9	9	¤	formula		longhand (m, n); bar is only a tick left of it
+89	9	10	,	punct		
+89	9	11	weibel	noex		two outlines here: a cup with long rising tail ending thick (resembles the weil exemplar, also the bei exemplars of other sheets) and, after a gap, a curl + loop + wavy tail; the second one seems unaccounted for
+89	10	1	gegen	noex		ink: 2 + two humps; the eg exemplars do not fit
+89	10	2	kleiner	noex		
+89	10	3	ist	same		
+89	10	4	als	same		after it a further small outline (2 + hump + tail) stands before the period and has no token: word missing in the reading
+89	10	5	.	punct		
+89	11	1	¤	formula		bar is only a tick at the left edge
+89	11	2	hat	same		
+89	11	3	ein	unclear	den	short hooked tilde/dash of the same size as the den exemplars and close to l05 pos 3 (read den); the ein exemplars are either a tiny dash or waves twice as long; the eine dashes are shorter and flat
+89	11	4	wert	same		
+89	11	5	wer	noex		c-shape with heavy dark lower stroke, like the wir exemplars of this row; same ink shape as l05 pos 5 (read wir) and l14 pos 6 (read wahr)
+89	11	6	dann	same		closed loop + tail; touches the und squiggle of pos 7
+89	11	7	und	same		
+89	11	8	nur	same		
+89	11	9	dann,	same		comma visible
+89	11	10	wenn	same		
+89	11	11	in	similar		z-squiggle as in the exemplars but about twice as wide and joined to the loop of pos 12
+89	11	12	der	similar		loop + dark foot joined to pos 11; loop larger and more slanted than in the exemplars (der exemplar p039_l07_w01 seems to show the same joined pair)
+89	12	1	zu	same		a short slanted tick right after it has no bar
+89	12	2	inherigen	noex		ink: long horizontal stroke running into a zigzag
+89	12	3	menge	same		between pos 3 and pos 4 a phi-like forked stem (same shape as l04 pos 1 and l06 pos 1) has no token
+89	12	4	von	same		
+89	12	5	paaren	noex		large C-curve rising to a double hump, as l07 pos 11; lower part cut off in the cleaned line
+89	12	6	jedes	same		final small circle present (absent in the jede exemplars)
+89	12	7	ding	similar		filled lying loop + hump + hooked foot; the dinge exemplars are equally close
+89	12	8	endete	noex	mindestens	the ink (2-flourish, narrow V, loop, 6-loop, rising tail ending in a small curl) matches the single mindestens exemplar p068_l02_w05 very closely; endete has no outline to compare
+89	12	9	mal	noex		bar only under the final filled loop; the wave + hump before it seems to belong to the same outline
+89	12	10	als	same		
+89	12	11	erstes	noex		ink: 8-like figure with long rising tail ending in a small circle
+89	13	1	elemente	similar		the element exemplars are equally close (no visible difference)
+89	13	2	vorkommt.identi	noex		the bar spans two separate outlines with a period and a wide gap between them: long slanted stroke + hump + 2-hook, period, then (after a bracket stroke with a dot) an outline that looks like the identisch exemplars of sheet l06, followed by a raised quote-like mark
+89	13	3	heisst	similar		ink (2 + stroke + flat o) is the same as exemplar p071_l02_w01; the other two exemplars end in a tall looped stroke
+89	13	4	hier	same		after it a colon, a long slanted stroke and a small looped outline have no token
+89	13	5	ereignen	noex		beginning heavily overwritten; the outline runs to the right edge of the crop
+89	14	1	begriffe	noex		
+89	14	2	allgemeingültig	same		stands between quotation marks
+89	14	3	,	punct		small tick just before the outline of pos 4
+89	14	4	baze	noex		ink: small cup + long descender with open loop below (y-like), cut at the bottom; some resemblance to the dazu exemplars (loop + looped descender) but the first element is an open cup; zu exemplars do not fit
+89	14	5	identisch	same		opening quotes before it; identische/identischen exemplars are very close; final cross tick as in identisch p084/p090
+89	14	6	wahr“	same		heavy lower stroke + thin top as in the exemplars; closing quotes visible
+89	14	7	bei	similar		cup + long rising tail as in the exemplars, but crossed by a long horizontal stroke that runs on through pos 8 (strike-through?)
+89	14	8	form	similar		arc + 2-hook as in the exemplars, crossed by the same horizontal stroke; a further small loop/squiggle follows the hook
+89	15	1	erfüllbar	similar		the quoted outline matches the exemplars (check, stem, wavy stroke, dark hook) but a long rising stroke is added after the hook, which the exemplars lack; the bar also covers a long struck-through passage and a period to the left, which have no token
+89	16	1	hier	same		
+89	16	2	des	different		ink is a z-like zigzag (rise, short back-stroke, tail to the right), not the hook with curled end of the des and es exemplars; closer to the z-squiggle of the ist/in exemplars on other sheets
+89	16	3	die	same		
+89	16	4	allgemeinheit	noex		the first half (blob, tick, 2, long wave) equals the first half of the allgemeingültig exemplars of sheet l14; then two peaks and a long flat rising stroke
+89	16	5	nicht	same		
+89	16	6	o	noex		ink: small hook + long shallow arc to the right; bar is only a tick under its left end
+89	16	7	weiteres	same		only one exemplar, but all parts agree (c, rising stroke, peak, curl)
+89	16	8	entscheidbar,	noex		begins with check + descending loop like the entspricht exemplars (sheet l07) and ends with the dark angular hook seen at the end of the erfüllbar exemplars (sheet l15); comma visible
+89	16	9	der	different	oder	two joined elements: a fat rounded stroke at the left and a loop with dark stem (the loop alone would fit der); the two-part shape is closer to the oder exemplars (cup + loop), although the left element is filled and joined from its top; bar sits under the left element
+89	17	1	bildet	noex		
+89	17	2	von	same		
+89	17	3	fall	same		
+89	17	4	zu	same		
+89	17	5	fall	same		
+89	17	6	ein	similar		long wave as ein p102/p039; the sein exemplars are indistinguishable
+89	17	7	problem	similar		the probleme exemplar is equally close; a raised dot follows the outline (not in the reading)
+89	17	8	anschein	noex		begins with check + descending loop like the entspricht exemplars (sheet l07), then an 8-like looped figure
+89	17	9	probe.	noex	problem	same outline as pos 7 (large C + u + final upstroke), matching the problem (and probleme) exemplars; probe has no outline to compare; period visible
+89	18	1	wenn	same		faint
+89	18	2	eine	same		
+89	18	3	formel	same		
+89	18	4	allgemeingültig	same		a raised dot/dash and a comma-like tick follow it (semicolon?), not in the reading
+89	18	5	so	same		
+89	18	6	is	noex	ist	small raised z-squiggle exactly as in the ist exemplars; bar is only a tick below it
+89	18	7	ein	different	in	ink is an angular z, not a dash or wave; shape as in the in exemplars (but larger); a heavily overwritten blot follows before pos 8 and has no token
+89	18	8	negation	same		
+89	18	9	nicht	same		
+89	18	10	fall,	different		ink is check (cut off at the bottom of the cleaned line, visible in the colour crop) + stem + wavy stroke + dark angular hook: the build of the erfüllbar exemplars on sheets l15/l19, not the short forked head of fall; comma visible
+89	18	11	wenn	same		a short dash after it has no token
+89	19	1	formel	same		
+89	19	2	erfüllbar,	same		comma visible
+89	19	3	so	same		
+89	19	4	ist	same		
+89	19	5	es	similar		tiny 7-like hook as exemplar p022_l20_w01; very small mark
+89	19	6	g	noex		ink: n-like double stroke with descending right leg; bar is only a tick
+89	19	7	teils	noex		ink: tall steep stroke, from its foot a long stroke to the right ending in a dark blob
+89	19	8	nicht	same		
+89	19	9	allgemein	different	allgemeingültig	the ink has the second element (peak + tall rising stroke with dark top) exactly as in the allgemeingültig exemplars; the allgemein exemplar ends after the long wave; period visible

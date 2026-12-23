@@ -1,0 +1,113 @@
+page	line	pos	reading	verdict	better	note
+53	1	1	S¤	formula		small s-like mark at line start, then a longhand formula (letters, arrows, overbars, parentheses)
+53	2	1	bekommen	same		
+53	2	2	wir	same		c-shaped hook, slanted like the wir outlines
+53	3	1	¤	formula		whole line is a longhand formula; bar is only a stub under the final dot
+53	4	1	(beider	noex		opening parenthesis visible; the der outlines (optical candidate) do not fit the ink
+53	4	2	setzung	noex		ink (long horizontal stroke + small loop + descending hook) resembles the einsetzung outlines shown on sheets l06/l14; einsetzung is not offered in this row
+53	4	3	für	same		
+53	4	4	individuenvaria	same		
+53	4	5	hat	same		
+53	4	6	man	same		
+53	4	7	auf	same		
+53	4	8	rich,	noex		comma visible after the outline
+53	4	9	dass	same		das outlines look identical; the two cannot be separated by shape
+53	4	10	eine	same		one ein outline (p105_l24_w00) is the same short dash
+53	4	11	jede	same		
+53	4	12	individuen	same		
+53	5	1	variable	same		short ending as in the variable outlines (variablen outlines have a longer wavy tail)
+53	5	2	in	same		unassigned ink between pos 1 and 2: a tall slanted stroke with a knot of small cross strokes in its upper half (word missing in the reading, or a deleted word)
+53	5	3	einer	same		
+53	5	4	theorie	noex		ink resembles the theorien outline shown on sheet l12
+53	5	5	auf	same		
+53	5	6	eine	same		one ein outline (p105_l24_w00) is the same short dash
+53	5	7	gewisse	same		only one exemplar, but a close match
+53	5	8	art	same		
+53	5	9	von	same		
+53	5	10	gegenstand	noex		
+53	5	11	bezeigen	noex		
+53	5	12	er	noex	ist	ink is a tiny raised z-like squiggle that matches the ist outlines (er itself cannot be compared); a dot and a closing parenthesis follow in the ink and are not in the reading
+53	6	1	durch	same		the durche outline looks identical
+53	6	2	setzung	noex	einsetzung	bar covers only loop + descender; together with the wavy stroke to its left (under no bar) the ink matches the einsetzung outlines
+53	6	3	erhält	same		
+53	6	4	man	same		
+53	6	5	noch	different		ink is a short upstroke joined to a small closed loop with an exit tail (resembles the jede outline shown on sheet l04), not the open round arc of the noch outlines; no other candidate of the row has an outline
+53	6	6	auch	same		
+53	6	7	editionen	noex		
+53	6	8	von	same		bar is a stub at the left edge of the outline
+53	6	9	variablen.	same		long wavy tail as in the variablen outlines; period visible
+53	7	1	zisch	noex		bar covers only the right half of one connected outline
+53	8	1	¤	formula		line is a longhand formula; bar is a stub to the right of it; the long curved stroke at the right end is not part of the formula
+53	9	1	einsetzen.	similar		descender ends in a closed loop as in the einsetzen outline (the einsetzung outlines end in a plain hook), but the ink adds a tail to the right; only one exemplar; the mark after the word is an exclamation mark, not a period
+53	10	1	für	same		
+53	10	2	¤	formula		a single longhand letter c; bar is a stub
+53	10	3	werden	similar		c-shaped hook, larger and thinner than the werden outlines; the wird outlines are c-shaped too and cannot be separated by shape
+53	10	4	¤	formula		a single longhand letter a; bar is a stub
+53	10	5	eingesetzt:	same		only one exemplar, but a close match; colon visible
+53	11	1	¤	formula		whole line is a longhand formula; bar is a stub right of the ink
+53	12	1	bei	same		
+53	12	2	elementare	same		only one exemplar, but a close match
+53	12	3	theorien	same		only one exemplar, but a close match
+53	12	4	werden	similar		raised c-shaped hook; the c-shaped outlines of werden / wir / wird cannot be separated by shape from the crops
+53	12	5	wir	similar		c-shaped hook on the line, rounder and with a flatter base than the wir outlines; the wird outlines fit at least as well
+53	12	6	die	different	diese	ink is a tall f-like stroke with a lower loop and a short cross stroke / tail at mid height, as in the diese outlines (upper loop not closed in the ink), not the small looped stroke of die
+53	12	7	die	same		bar is a stub at the left edge of the outline
+53	12	8	formelvariablen	same		
+53	12	9	ga	noex		ink is a small hook (short horizontal stroke, then a short thick downstroke); the two outlines shown for a are inconsistent with each other and neither fits
+53	12	10	aushalten.	noex		period visible
+53	13	1	ausgangsformel	same		only one exemplar, but a close match; a colon follows the outline in the ink and is not in the reading
+53	13	2	axiome	same		the axiom outlines look the same; the two cannot be separated by shape
+53	14	1	formel,	same		comma visible
+53	14	2	die	same		
+53	14	3	durch	same		
+53	14	4	einsetzung	same		
+53	14	5	und	similar		small s-shaped mark, a little wider and heavier at the foot than the und outlines; the aus outlines look much the same
+53	14	6	identische	similar		two of the three identische crops are cut at the right; the identisch and identischen outlines look the same
+53	14	7	formeln	same		
+53	15	1	sich.	different		ink is a larger multi-stroke outline (wavy start, tall looped upstroke, then a 2-like ending with tail), not the single oval loop of the sich outlines; the nach outlines do not fit either; period visible
+53	15	2	schlussschema.	same		period visible
+53	16	1	abgeleiteten	same		only one exemplar, but a close match including the leading dot
+53	16	2	regeln.	same		period visible
+53	17	1	1)implikation	noex		1) visible; the outline after it resembles the implikation outlines shown on sheet l24; a struck-through outline further right is not in the reading
+53	18	1	¤	notformula		ink is two shorthand outlines above an underline, no longhand symbols; bar is a stub right of the ink
+53	19	1	¤	notformula		the only ink is one shorthand-looking outline (tall stroke + small loop) sitting on a long horizontal rule; no longhand symbols (the rule itself might be an inference line); bar is a stub right of the ink
+53	20	1	die	different		ink is a crossed slanted stroke joined to a small loop (resembles the jede outline shown on sheet l04), not the single looped stroke of the die outlines; the i outlines do not fit either; bar is a stub
+53	20	2	formel	same		
+53	20	3	¤	formula		a longhand capital I with serifs (Roman numeral); bar is a stub
+53	20	4	1	same		ink is 1 with closing parenthesis; the ink that follows (a dash, digit 4, closing parenthesis) has no position in the reading
+53	20	5	entspricht	same		
+53	20	6	eine	same		
+53	20	7	regel.	same		ends in a small loop as in the regel outlines (regeln outlines end in a wavy tail); period visible
+53	20	8	insignien	noex		bar spans a brace and several overlapping outlines of a marginal note (more ink than one word)
+53	21	1	ferner	same		
+53	21	2	esche.werden¤	noex		bar spans a double-underlined outline with period and, far to the right, three marginal outlines (several words); no formula visible
+53	23	1	3)	different	2	digit has one bowl and an angular base like the 2 outlines (cf. p065_l21_w00), not the two bowls of the 3 outlines; closing parenthesis present
+53	23	2	für	same		
+53	23	3	konjunktion	same		
+53	23	4	und	same		
+53	23	5	disjunktion	same		a colon follows the outline in the ink and is not in the reading
+53	23	6	rechengesetze	same		outline is underlined; a colon follows in the ink and is not in the reading
+53	23	7	ersetz	noex		ink resembles the ersetzen outlines but lacks their final tail to the right; unassigned ink before it: an outline with two cross strokes (between pos 6 and 7) and a low opening quotation mark
+53	23	8	regeln“.	same		closing quotation marks visible; the final mark is an exclamation mark, not a period
+53	24	1	3)	same		
+53	24	2	für	same		
+53	24	3	konjunktion	same		
+53	24	4	und	same		narrow like the und outlines (the aus outlines are wider)
+53	24	5	implikation:	same		colon visible
+53	24	6	regel	same		
+53	24	7	der	same		
+53	24	8	imperation	noex		ends like the implikation outline of pos 5 (tall hooked upstroke) but begins with a larger loop
+53	24	9	und	same		
+53	24	10	pration	noex		ends like the implikation outline of pos 5 (tall hooked upstroke) but begins with an extra wavy stroke
+53	25	1	4)	same		closing parenthesis present
+53	25	2	scherge	noex	schema	ink (f-like stroke with lower loop, bump, small end blob) matches the schema outlines
+53	25	3	der	same		
+53	25	4	konjunktion	same		
+53	25	5	und	same		
+53	25	6	disjunktion,	same		comma visible
+53	25	7	auch	same		
+53	25	8	bei	same		
+53	25	9	mehr	same		
+53	25	10	als	same		
+53	25	11	hadar.	noex		period visible; the deren outlines do not fit; in the colour crop an S-like outline with a descender loop stands between pos 10 and 11, but it is missing from the cleaned line and has no position (it is the ink of sheet l26)
+53	26	1	s.	unclear		the two exemplars are inconsistent (plain S vs looped hook); ink is an S-curve with a bottom loop and a long rising diagonal stroke, lying on a long underline; no period next to it; this ink belongs inside line 25 (between its pos 10 and 11)

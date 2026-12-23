@@ -1,0 +1,142 @@
+page	line	pos	reading	verdict	better	note
+30	1	1	hier	same		
+30	1	2	über	similar		matches exemplar p063_l01_w01 (s-stroke with cross-bar); the other two exemplars are plain lines, so the exemplars are inconsistent
+30	1	3	mat	noex		ink is one long slanted stroke with a small loop at the foot; not like the tat exemplars (double stroke)
+30	1	4	der	same		
+30	1	5	werte	noex		same outline recurs at pos 12
+30	1	6	von	same		
+30	1	7	6	different		ink is a closed slanted oval (0-like), without the open top stroke of the 6 exemplars
+30	1	8	bei	different		ink ends in a closed loop; bei exemplars end in a flat straight stroke; candidate bis has no outline to compare
+30	1	9	ie	noex		ink looks like a figure 1 (stroke with flag); not like the die exemplars
+30	1	10	die	same		
+30	1	11	drei	same		only one exemplar, but it matches closely
+30	1	12	werte	noex		same outline as pos 5, here with a dot above
+30	1	13	¤1	formula		digits and a fraction separated by commas
+30	2	1	genügen.	similar		stroke + crossed element + arch match the single exemplar; ink has a wavy tail after the arch that the (cut) exemplar does not show; period visible
+30	3	1	man	same		
+30	3	2	kann	same		
+30	3	3	beweisen,	similar		double upstroke + rising stroke with small loop and tail match; the single exemplar starts with an extra tall looped stroke that the ink lacks (possibly neighbouring ink in the crop); comma visible
+30	3	4	dass	same		das and dass exemplars are indistinguishable in shape
+30	3	5	es	same		
+30	3	6	keine	same		an underlined outline between bars 6 and 7 has no token: word missing in the reading
+30	3	7	wertung	same		
+30	3	8	gibt,	same		comma visible
+30	3	9	der	different		ink is an e-like loop joined to a tall V-shaped stroke rising far above the line; the tall stroke lies between bars 9 and 10 and is not accounted for
+30	3	10	das	same		das and dass exemplars are indistinguishable in shape
+30	4	1	die	similar		rho-shape matches; an extra short dash sits below the outline
+30	4	2	gesamt	noex		same outline as l05 pos 4 (read gesehen there)
+30	4	3	der	same		
+30	4	4	aus	similar		small s-squiggle fits the aus and the und exemplars about equally; cannot separate them
+30	4	5	i	same		Roman numeral I with bars; the following dash and overlined numeral (IV-like) have no token
+30	4	6	.	punct		
+30	4	7	)	punct		the preceding opening parenthesis, y-like sign and barred Roman numerals (between bars 6 and 7) have no token
+30	4	8	ableitbaren	similar		dot + rising stroke + hump with tail as in the single exemplar; clearly more than the small end-hook of the ableiten exemplars
+30	4	9	formeln	same		
+30	5	1	¤	unclear		ink is a struck-through / smeared scribble (looks like a deletion); neither a clear formula nor readable shorthand
+30	5	2	mat	noex		ink = small cross + long horizontal lead-in + W-like double stroke with tall upstroke
+30	5	3	mit	similar		V-shape matches; ink has an extra thick hook at the top of the right stroke not seen in the exemplars
+30	5	4	gesehen	noex		same outline as l04 pos 2 (read gesamt there; gesamt is also a candidate here, without outline)
+30	5	5	der	different		ink is e-loop + tall stroke + hump (eh-like), much larger than the der outline; the bar covers only the first loop
+30	5	6	formeln	same		
+30	5	7	die	same		
+30	5	8	einen	similar		small raised wave; the einen and denen exemplars both look like this
+30	5	9	ausgezeichneter	same		
+30	5	10	wert	same		
+30	5	11	stift.	noex		period visible
+30	6	1	nun	same		
+30	6	2	das	different		ink is epsilon-shaped (open upper arc, knot in the middle, open lower bowl), not a closed e-loop; none of das/dass/da fits
+30	6	3	trachten	noex		
+30	6	4	des	same		
+30	6	5	gesamtsystems:	noex		colon visible
+30	6	6	wird	similar	werden	c-shape matches wird, but a small distinct dot sits below it as in all three werden exemplars (wird exemplars have none); if the dot is only a speck, wird stands
+30	6	7	eine	same		
+30	6	8	formel	same		
+30	6	9	hinzugenommen	noex		
+30	6	10	als	same		slightly blotted
+30	7	1	ausgangsformel,	same		comma visible
+30	7	2	¤	formula		single script / Fraktur-like capital
+30	7	3	und	same		
+30	7	4	ist	same		
+30	7	5	diese	same		
+30	7	6	nicht	same		
+30	7	7	ableitbar,	same		comma visible
+30	7	8	so	same		
+30	7	9	werde	noex	wird	proposed word has no exemplar; ink is a plain raised c, identical to the wird exemplars and without the lower mark of the werden exemplars
+30	7	10	jede	same		
+30	7	11	berg	noex		ink = looped start + several slanted upstrokes; not like the bei exemplars
+30	7	12	formel	same		
+30	8	1	ableitbar.	same		followed by two dots (colon-like) where the reading has a period
+30	8	2	nämlich	same		
+30	8	3	sei	similar		plain long line as in the single exemplar (a line also appears among the über exemplars on l01); after it an f-like sign with cross-stroke, between bars 3 and 4, has no token
+30	8	4	die	similar		rho-shape with a thick cross-tick on the stem that the die exemplars do not have
+30	8	5	formel	same		
+30	8	6	und	same		
+30	8	7	¤	formula		script / Fraktur-like capital with flourish
+30	8	8	eine	same		
+30	8	9	konjunktive	similar	konjunktiver	body is the same in all konjunktiv* exemplars; ink ends in a short thick foot without the wavy tail of the konjunktive exemplar, closest to the single konjunktiver exemplar (weak: one exemplar each, and the konjunktiven exemplars differ among themselves)
+30	9	1	normalform	same		
+30	9	2	für	same		
+30	9	3	¤.	formula		single f-like sign with cross-stroke and hooked top, then a dot; the same sign recurs on l08 (no token), l10, l11, l12, l13, l16
+30	9	4	dann	same		
+30	9	5	ist	similar		tiny raised mark, too small to be sure
+30	10	1	eine	same		three signs before this position (f-like sign, wave/tilde, script capital) have no token
+30	10	2	identische	similar	identischen	last tall loop has a short tail to the right as in identischen exemplars p072_l06_w07 and p016_l01_w08; the identische exemplars are all cut off at exactly that point
+30	10	3	formel.	same		period visible
+30	11	1	e	noex		bar sits at the edge of a struck-through scribble (deleted word); nothing like the sie exemplars
+30	11	2	diese	same		
+30	11	3	ist	similar		tiny raised mark
+30	11	4	die	different		ink is a z-like zigzag joined to a loop with a long thick descender, much larger than the die outline; not the diese outline either
+30	11	5	ableitbar	same		
+30	11	6	(auch	same		opening parenthesis visible
+30	11	7	o	noex		ink is a shallow bowl-shaped curve; after it an f-like sign and a closing parenthesis have no token
+30	11	8	.	punct		
+30	12	1	ebenso	same		
+30	12	2	¤.	formula		f-like sign, arrow, script capital, period
+30	12	3	also	same		first exemplar crop (p022_l14_w03) contains mostly neighbouring ink
+30	12	4	ist	same		
+30	12	5	mit	same		
+30	12	6	hazel	noex		ink = 2-shaped curl + tall stroke with descender loop + hump; the part after the curl resembles the zum exemplars but the leading curl is extra; same outline as l15 pos 7
+30	12	7	von	same		
+30	12	8	¤	formula		f-like sign with cross-stroke
+30	12	9	auch	same		the script capital after it (end of line) has no token
+30	13	1	ableitbar.	same		period visible
+30	13	2	ebenso	same		
+30	13	3	jedes	same		
+30	13	4	konjunktionsgli	noex		label truncated on the sheet; two separate ink groups under the bar, the second (crossed stroke + loop) looks like the glieder exemplars shown on l14
+30	13	5	von	same		
+30	13	6	¤.	formula		f-like sign, then period
+30	13	7	unten	noex		
+30	13	8	eines	same		
+30	14	1	worin	noex		
+30	14	2	ken	noex	kein	proposed word has no exemplar; ink is an arch ending in a small hook and matches the kein exemplars
+30	14	3	zwei	same		
+30	14	4	entgegensetzung	noex		two ink groups under the bar
+30	14	5	lieder	noex	glieder	proposed word has no exemplar; ink (crossed stroke + loop) matches both glieder exemplars
+30	14	6	auftreten,	same		only one exemplar, cut at the bottom, but it matches; comma visible
+30	14	7	z	noex	zb	proposed word has no exemplar; ink is a slanted stroke with bottom loop followed by a separate raised hook, as in zb exemplar p011_l17_w00 (the zu exemplars have no hook); bar is tiny and sits left of the ink
+30	15	1	¤	formula		script capitals joined by v-signs, one with overbar; bar is only a tick at the left edge; a dot follows before pos 2
+30	15	2	diese	same		
+30	15	3	formel	same		
+30	15	4	ist	same		
+30	15	5	ableitbar	same		
+30	15	6	mit	same		an opening parenthesis before it has no token
+30	15	7	sz	noex		ink = 2-shaped curl + tall stroke with descender loop + hump; same outline as l12 pos 6; not like the satz exemplars
+30	16	1	von	same		a heavy blot-like sign before it, and after it an f-like sign with a small subscript mark, a closing parenthesis and a period, have no token
+30	16	2	wir	same		
+30	16	3	setze	noex		ink (flat-topped hook with left loop and descender loop) resembles the satz exemplars shown on l15
+30	16	4	nun	same		
+30	16	5	¤,	formula		script capitals, but between them two long slanted strokes (like the für exemplars on l09), a small s-squiggle (like the und exemplars) and a wave before the final comma: possibly shorthand words inside the formula span
+30	16	6	si	noex		
+30	17	1	sich	same		
+30	17	2	¤	formula		script capitals joined by v-signs; bar is only a tick at the left edge
+30	17	3	das	different		e-loop with an added thick hooked foot at lower right; das/dass exemplars are a plain e; ink matches the da exemplars shown on l06 (not a candidate on this sheet)
+30	17	4	aber	same		
+30	17	5	ergibt	same		
+30	17	6	sich	same		
+30	17	7	¤	formula		script capital
+30	17	8	und	same		
+30	17	9	¤	formula		letter-like sign of two stacked bowls with a cross-stroke; shorthand cannot be fully ruled out
+30	17	10	durch	similar		matches exemplars p081_l21_w03 and p054_l08_w01; exemplar p065_l14_w01 is only a fragment; outline is also close to auch
+30	18	1	einsetzung	same		
+30	18	2	jede	same		
+30	18	3	formel.	same		period visible
