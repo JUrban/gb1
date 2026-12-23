@@ -65,6 +65,17 @@ NLL 0.420, ECE 0.018.
 Where a reader has compared the ink with known outlines of the word, the verdict moves the
 confidence (`reports/review.md`).
 
+## Untranscribed lines
+
+The calibration above is from lines the expert transcribed.  A review of a sample of the
+untranscribed lines (1,108 word positions; `reports/review.md`) shows slightly worse verdicts
+for words of the same machine confidence, i.e. the confidences are a little too high there:
+class H ≈ 0.91 expected right instead of 0.94, M 0.755, L 0.49, U 0.18.  In the edition a
+word of an untranscribed line carries either its two-stage confidence (if it was in the
+sample) or the machine confidence passed through the measured relation
+logit p′ = 0.86 · logit p + 0.04.  Proposed words by class after that:
+H 936, M 1,309, L 520, U 317 (588 lines).
+
 ## Limits — read before trusting an "H"
 
 * **The untranscribed lines are not a random sample.**  The calibration is fitted on lines

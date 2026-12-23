@@ -580,3 +580,36 @@ b4 the whole GPU (33 s instead of 58 s per 100 steps).
 * Out-of-sample doubtful words: würden? (p. 91) supported; Überleitung? (p. 113) read by the
   recogniser on its own; Sprache? (p. 64) not supported (optically "sprechen"); da? (p. 91) not
   supported; Vorläufig?, Schritten?, gedrängen? are words the recogniser has never met.
+
+### All pages re-ranked; end-to-end run; translation check; review of untranscribed lines (23 Dec, 12:55–13:50)
+* Re-ranking of all 125 pages with the local LLM: 495 lines changed their best reading; realigned
+  with the production model (`data/readings`).
+* **End-to-end** `pipeline.py read --translate` on the raw photograph of pp. 110–111 (never
+  transcribed): pages, lines, readings, re-ranking (21 lines changed), German, English; 205
+  supplied files unchanged (`scripts/check_sources.py`; the photograph folder's name contains a
+  character that a text file does not keep, the checker finds it by pattern).
+* **Translation model on held-out pages** (`src/mt.py --eval`): chrF 0.76.  Page 64 scored 0.51
+  because after a two-word heading the model wrote 2,000 characters of German of its own.  The
+  structural check could not see that.  Added: answer length tied to source length, cut at the
+  first blank line, rejection of answers that are too long/short or German.  After: 0.79, page 64
+  0.78; the one rejected paragraph is a dropped doubt mark (left in German, as designed).
+* **Review of untranscribed lines.**  Sample fixed before looking: six pages without
+  transcription in full + every third line elsewhere = 269 sheets, 1,108 positions, 12 readers.
+  Verdicts: same 747, similar 237, different 84, formula 16, struck 13, unclear 11.
+  Compared with held-out pages for the same machine class: H rejected 3.5 % vs 0 %, M 10.5 % vs
+  9.4 %, L 26 % vs 12 %.  Expected right from verdicts: H 0.91 (machine 0.935), M 0.755 (0.776),
+  L 0.49, U 0.18.  Correction for unreviewed words of untranscribed lines:
+  logit p' = 0.86 logit p + 0.04.
+* **Artefact:** readers rejected 9 of 23 "für" (bare stroke; the three outlines shown had a loop
+  at the foot).  The bank's 64 crops show the bare stroke is the usual form; the outlines shown
+  came from the 12 best-aligned crops (joined form).  Set aside those 9 (`annotations/review/void.tsv`).
+  Free check whether this is general, on held-out pages: rejections whose outlines would be
+  replaced with a pool of 40 are right 1/14, others 4/23 → not general; nothing else set aside.
+* **Budget.**  I started a second wave (16 readers, the remaining 1,408 positions) on my own
+  initiative; the user pointed out the cost; stopped all 16 after about five minutes, nothing
+  kept from them.  The sample answers the calibration question; full coverage was not needed.
+  Agent spend on review today ≈ 2.5 M (round 2) + 3.3 M (sample) tokens plus the aborted start.
+  Cheaper routes if more review is wanted: smaller model validated on a held-out batch; or a
+  local verifier network trained on the word bank and calibrated on the 2,164 verdicts.
+* Edition built: 125 pages; proposals for 588 lines (H 936, M 1,309, L 520, U 317), English for
+  539; lexicon 1,480 forms; unresolved 1,317 items.

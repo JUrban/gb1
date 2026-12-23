@@ -1,12 +1,12 @@
 page	line	pos	reading	verdict	better	note
-110	1	1	für	different		plain straight slanted stroke with a small knob at the foot; every für example has a loop on the lower half; looks like a separator stroke
+110	1	1	für	unclear		set aside: known outlines shown were the rarer form of für (see reports/review.md); reader's verdict: different (plain straight slanted stroke with a small knob at the foot; every für example has a loop on the lower half; looks like a separator stroke)
 110	1	2	wo	formula		longhand capital Gamma (Gamma, hyphen, then the next outline); not the c-shaped wo outline
 110	1	3	dinge	same		crop also shows the Gamma and hyphen that precede the outline
 110	1	4	werden	same		
 110	1	5	im	same		
 110	1	6	folgenden	same		
 110	1	7	menge	same		outline stands between quote marks; the stretch also holds a blotted sign before it that the reading does not account for
-110	1	8	für	different		plain straight slanted stroke, no loop at the foot (as pos 1)
+110	1	8	für	unclear		set aside: known outlines shown were the rarer form of für (see reports/review.md); reader's verdict: different (plain straight slanted stroke, no loop at the foot (as pos 1))
 110	1	10	-	similar		clear hyphen after longhand B (B cut into the crop); the known examples are smaller dots/dashes
 110	1	11	dinge	same		
 110	1	12	paar	same		outline between quote marks; hooked curve with thick point at top right as the single example
@@ -133,7 +133,7 @@ page	line	pos	reading	verdict	better	note
 110	19	6	normal	same		
 110	19	7	und	same		
 110	19	8	wo	same		
-110	19	9	für	different		plain straight slanted stroke with a knob at the foot, no loop (as l01 pos 1 and 8)
+110	19	9	für	unclear		set aside: known outlines shown were the rarer form of für (see reports/review.md); reader's verdict: different (plain straight slanted stroke with a knob at the foot, no loop (as l01 pos 1 and 8))
 110	19	10	jedes	similar		te-shape as the examples; the ending is a flat thick curl rather than a clear round loop, and the crop is cut at the right
 110	19	11	paar	same		
 110	19	13	die	similar		crop mostly shows the end of the formula; the mark is cut at the right edge: a slanted looped stroke with a cross-tick on the stem (as l10 pos 12)

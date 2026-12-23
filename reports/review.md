@@ -140,6 +140,88 @@ wrongly cut known outlines (von, das, können, den, 0).  For the next round the 
 are chosen by mutual agreement of shape instead of alignment score alone
 (`Bank._consistent`), which removes the reported ones.
 
+## Untranscribed lines: a sample, and what it says about the confidences
+
+The lines the recogniser is needed for are the ones the expert left out.  Nobody knows what
+stands there, so the calibration cannot be checked on them.  What can be compared is the
+review: twelve readers were given 269 sheets of untranscribed lines — all such lines of the
+six pages without any transcription (49, 73, 78, 86, 110, 111) and every third line elsewhere
+(lines with (7·page + 13·line) mod 3 = 0; `data/review_us/plan.json`) — 1,108 word positions
+on 64 pages.  Tables: `annotations/review/u_wave1/`; all match their templates
+(`scripts/review_check.py`).
+
+| verdict | same | similar | different | formula | struck | unclear |
+|---|---|---|---|---|---|---|
+| positions | 747 | 237 | 84 | 16 | 13 | 11 |
+
+In 22 rows the reader named another candidate on the sheet whose outlines fit the ink better
+(e.g. p. 110 l11 ob → wo, l16 sie → sowie; p. 86 l24 aus → usw.; p. 46 l11 Formel → Form);
+the edition prints it beside the verdict ("rejected (closer: …)").
+
+**Do words of the same machine confidence get the same verdicts as on pages where the truth
+is known?**  (`src/htr/review_shift.py`, `reports/data/review_shift.json`)
+
+| machine class | | words reviewed | same | similar | rejected |
+|---|---|---|---|---|---|
+| H | held-out transcribed pages | 403 | 0.84 | 0.16 | 0.00 |
+| H | untranscribed sample | 483 | 0.81 | 0.15 | 0.035 |
+| M | held-out | 352 | 0.67 | 0.24 | 0.09 |
+| M | untranscribed | 455 | 0.63 | 0.27 | 0.105 |
+| L | held-out | 82 | 0.56 | 0.32 | 0.12 |
+| L | untranscribed | 147 | 0.46 | 0.28 | 0.26 |
+
+The share of words that could be compared at all (a known outline exists) is the same, 0.80
+and 0.82.  The verdicts are a little worse on the untranscribed lines in every class: these
+lines are harder (more formulas, insertions, struck-out ink), and the confidences are
+somewhat too high there.  Translating verdicts into probabilities with the review stage
+fitted on the held-out pages gives the expected share of right words:
+
+| machine class | mean machine confidence | expected right, from the verdicts | right on held-out pages |
+|---|---|---|---|
+| H | 0.935 | 0.91 | 0.94 |
+| M | 0.776 | 0.755 | 0.75 |
+| L | 0.48 | 0.49 | 0.54 |
+| U | 0.17 | 0.18 | 0.15 |
+
+So an "H" on an untranscribed line means about 91 %, not 94 %.  For the two thirds of the
+untranscribed lines outside the sample, the relation between machine confidence and
+two-stage confidence in the sample (logit p′ = 0.86 · logit p + 0.04: 0.95 → 0.93,
+0.90 → 0.87, 0.80 → 0.77) is applied to every word without a verdict
+(`machine.u_shift`); a word then needs a machine confidence of 0.92 to be printed as H.
+For words that have no known outline this is an assumption, not a measurement.
+
+Caveat: "expected right" rests on the readers' verdicts meaning the same on these lines as on
+the held-out pages.  That cannot be checked without a transcription.
+
+### An artefact of the sheets, found through the readers' notes
+
+Seven readers independently wrote that the ink read as *für* is "a plain slanted stroke
+without the loop at the foot that all three known outlines show"; 9 of 23 *für* were
+rejected and 4 left unclear, against 0 of 12 on the held-out pages (where all 12 were right).
+The word bank explains it (`reports/figures/fuer_bank.png`, the 48 most typical of its 64
+crops of *für*): the usual form is the bare stroke; the three outlines shown on the sheets
+were taken from the 12 best-aligned crops, which happen to be the form joined to a
+following word.  The readers were right about the shapes and the sheets were wrong about
+the word.  The nine rejections are set aside (`annotations/review/void.tsv`; the rows stay,
+as "no verdict", with the reader's note), and the generator can now choose the outlines
+among more crops (`review.py --pool 40`).
+
+Is this a general problem?  A check that costs nothing, on the held-out pages: rejected
+words whose three outlines would be replaced under the larger pool were right 1 time in 14,
+the others 4 in 23.  So rejections made against outlines that would be replaced are no less
+reliable in general, and only *für* is set aside.
+
+### Cost, and what was not done
+
+The readers are instances of a large general model working on images; one batch of about 25
+sheets costs about 250,000–350,000 tokens.  The sample above cost about 3.3 million.  A second
+wave over the remaining two thirds of the lines was started and stopped after five minutes
+when its cost was questioned; it would have given every word a verdict but was not needed
+for the question the sample answers.  Cheaper routes for a fuller review, none of them
+tried: the same task on a smaller model, validated first on one held-out batch where the
+truth is known; or a small network trained on the word bank to say whether a crop shows a
+given word, calibrated on the 2,164 verdicts collected here.
+
 ## Limits
 
 * The readers are a model, not palaeographers; their `same` is right nine times in ten, not

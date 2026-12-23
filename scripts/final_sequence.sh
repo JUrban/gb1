@@ -73,11 +73,15 @@ examine)     # wordings in question: only lines on the dev and test pages are ex
 review_sheets) # sheets for the visual review of the proposals for untranscribed lines
   $PY src/edition/review.py --readings data/readings --bank data/wordbank_prod0 --pages all --kind U --only-comparable --out data/review_u
   ;;
-edition)
-  $PY src/edition/proposals.py
+edition)     # verdicts of the review sample -> confidences -> proposals (+ English, local model) -> edition
+  $PY scripts/review_merge.py
+  $PY src/htr/review_shift.py --write
+  $PY src/edition/proposals.py --translate
   $PY src/edition/lexicon.py --bank data/wordbank_prod0
   $PY src/edition/unresolved.py
+  $PY src/edition/doubtful.py --readings=readings
   $PY src/edition/build.py
+  $PY scripts/check_sources.py
   ;;
 *)
   grep -E '^[a-z_]+\)' "$0" | sed 's/)\s*#/\t/'

@@ -31,7 +31,12 @@ PUNCT = ".,:;!?()„“"
 
 
 class Bank:
-    def __init__(self, path: str, drop_worst: float = 0.3):
+    def __init__(self, path: str, drop_worst: float = 0.3, pool: int = 12):
+        # pool: how many of the best-aligned crops of a word compete for being shown as its known outline.
+        # 12 was used for the review sheets of round 2 and of the untranscribed lines; it can pick a minority
+        # form of a frequent word (für: the 12 best-aligned crops are mostly the form joined to a following
+        # word, the usual form is a bare stroke).  The second look at rejected words uses 40.
+        self.pool = pool
         recs = [json.loads(l) for l in open(f"{path}/index.jsonl", encoding="utf-8")]
         thr = float(np.quantile([r["logp_char"] for r in recs], drop_worst)) if recs else 0.0
         self.path, self.by, self._ex = path, {}, {}
@@ -82,7 +87,7 @@ class Bank:
         out, seen = [], set()
         cand = [r for r in self.by.get(word.strip(PUNCT), []) if r["page"] != not_page]
         if len(cand) > n:
-            cand = self._consistent(cand[:12]) + cand[12:]
+            cand = self._consistent(cand[:self.pool]) + cand[self.pool:]
         for r in cand:
             if r["page"] in seen:
                 continue
@@ -127,7 +132,7 @@ def _crop(im, scale):
 
 
 def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int = 3, n_ex: int = 3, scale: float = 1.5,
-          skip_trivial: bool = False, per_sheet: int = 7):
+          skip_trivial: bool = False, per_sheet: int = 7, only=None):
     """Review sheets (list of PIL images; several for a long line) for one line record of data/readings/pNNN.json,
     or None when `skip_trivial` leaves no position to compare."""
     lid = line["line"]
@@ -174,6 +179,8 @@ def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int =
             if al not in have and q > 0.05 and len(cands) < max_cands:
                 cands.append((al, q, "optical")); have.add(al)
         cands = cands[:max_cands]
+        if only is not None and k not in only:    # a second look at chosen positions only
+            continue
         if skip_trivial:
             # nothing to compare: formula placeholder, punctuation, or a reading without a known outline
             if tok == "¤" or not tok.strip(PUNCT) or not bank.exemplars(w.strip(PUNCT), 1, not_page=page):
@@ -245,9 +252,19 @@ def main():
     ap.add_argument("--out", default=f"{ROOT}/data/review")
     ap.add_argument("--only-comparable", action="store_true",
                     help="rows only for word positions where a candidate has a known outline; lines without such a position get no sheet")
+    ap.add_argument("--rows", help="TSV with columns page, line, pos: sheets for these positions only (a second look)")
+    ap.add_argument("--n-ex", type=int, default=3, help="known outlines shown for the reading")
+    ap.add_argument("--pool", type=int, default=12, help="best-aligned crops of a word among which the known outlines are chosen")
     args = ap.parse_args()
-    bank = Bank(args.bank)
+    bank = Bank(args.bank, pool=args.pool)
     pages = range(1, 126) if args.pages == "all" else [int(x) for x in args.pages.split(",")]
+    only = None
+    if args.rows:
+        import csv
+        only = {}
+        for r in csv.DictReader(open(args.rows, encoding="utf-8"), delimiter="\t"):
+            only.setdefault((int(r["page"]), int(r["line"])), set()).add(int(r["pos"]))
+        args.kind = "all"
     total = rows_total = 0
     for page in pages:
         f = f"{args.readings}/p{page:03d}.json"
@@ -265,9 +282,10 @@ def main():
             k = kinds.get(l["line"]) if kinds is not None else l["spec"]
             if args.kind != "all" and k != args.kind:
                 continue
-            if not l.get("spans"):
+            if not l.get("spans") or (only is not None and (page, l["line"]) not in only):
                 continue
-            ims = sheet(page, l, bank, skip_trivial=args.only_comparable)
+            ims = sheet(page, l, bank, skip_trivial=args.only_comparable, n_ex=args.n_ex,
+                        only=None if only is None else only[(page, l["line"])])
             if ims is None:
                 continue
             os.makedirs(f"{args.out}/p{page:03d}", exist_ok=True)

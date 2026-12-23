@@ -10,11 +10,11 @@ These are independent statements (dev and test pages; split model).  Summary: wo
 
 | page, line | transcribed | judgement | support | rank | optically best candidates | free reading at that place |
 |---|---|---|---|---|---|---|
-| p. 64, l14 | Sprache? | not supported | 0.000 | 4 | sprechen 1.00, sprühen 0.00, sprich 0.00, sprache 0.00, sporn 0.00 | einen sprchen kommt |
-| p. 64, l15 | Vorläufig? | word unknown to the recogniser | 0.000 |  | verleger 0.82, vorleser 0.18, vorlage 0.00, verlegung 0.00, verlor 0.00 | vorlegen el |
+| p. 64, l14 | Sprache? | not supported | 0.000 | 4 | sprechen 1.00, sprühen 0.00, sprich 0.00, sprache 0.00, sporn 0.00 | einen sprich kommt |
+| p. 64, l15 | Vorläufig? | word unknown to the recogniser | 0.000 |  | verleger 0.82, vorleser 0.18, vorlage 0.00, verlegung 0.00, verlor 0.00 | vorlegen weil |
 | p. 91, l01 | würden? | supported | 0.851 | 1 | würden 0.85, waren 0.10, werden 0.03, würde 0.02, ware 0.00 | würden |
 | p. 91, l07 | da? | not supported | 0.000 | 26 | i 0.71, b 0.21, r 0.05, w 0.01, e 0.01 | ∅ |
-| p. 91, l19 | Schritten? | word unknown to the recogniser | 0.000 |  | sekte 0.72, schemen 0.10, see 0.09, speer 0.06, setter 0.01 | sekte |
+| p. 91, l19 | Schritten? | word unknown to the recogniser | 0.000 |  | sekte 0.72, schemen 0.10, see 0.09, speer 0.06, setter 0.01 | scheme |
 | p. 113, l01 | Überleitung? | plausible | 0.000 |  | ableitung 1.00, herleitung 0.00, leitung 0.00, überlegung 0.00, leistung 0.00 | überleitung |
 | p. 113, l16 | gedrängen? | word unknown to the recogniser | 0.000 |  | gedränge 1.00, gedrängt 0.00, drängen 0.00, gudrun 0.00, gering 0.00 | wir füll aus gedränge gebundenen |
 
@@ -68,25 +68,25 @@ Lines in full (transcription / free reading):
 * p. 40, l13: vertauschung auf die  
   → vertauschung auf die
 * p. 51, l28: in der mathematik dieselbe? bezeichnung für variablenwerte, also für variable funktionen, dabei aber ist die zahl der argumente  
-  → in der mathematik dieselbe? bezeichnung für variablenwerte, für variable funktionen, dabei aber ist die in der argumente
+  → in der mathematik dieselbe bezeichnung für variablenwerte, für variable funktionen, dabei aber ist die an der argumente
 * p. 54, l11: hier entgegen wir aus der identischen formel umgekehrt die regel als  
   → hier entgegen wir aus der identischen formel umgekehrt die regel als
 * p. 58, l01: nun sind wir aber doch nicht mit der formalisierung des schliessens  
   → nun sind wir aber doch nicht mit der formalisierung des schliessens
 * p. 58, l03: allgemeine urteil?? vorderglied und das?? allgemeine urteil  
-  → allgemeine urteil? vorderglied und das?? allgemeine urteil.
+  → allgemeine urteil? vorderglied und das? allgemeine urteil
 * p. 64, l14: auf diesen punkt noch des näheren zur sprache kommen.  
-  → auf diese wir noch des einen sprchen kommt.
+  → auf diese wir noch des einen sprich kommt.
 * p. 64, l15: vorläufig wollen wir uns erst mit dem prädikatenkalkül und seiner anwendung  
-  → vorlegen el wir uns erst mit dem prädikatenkalkül und seiner anwendung
+  → vorlegen weil wir uns erst mit dem prädikatenkalkül und seiner anwendung
 * p. 84, l06: identisch ist, wenn ¤ eg eine anzahl ist.  
   → identisch ist, wenn ¤ eg eine anzahl ist.
 * p. 91, l01: wir würden nun entsprechend dem fall beim aussagenkalkül einen satz  
   → wir würden nun entsprechend dem fall beim aussagenkalkül können satz
 * p. 91, l07: bereiche gelöst, in denen der satz gilt, dass jede beweisbare formel da  
-  → libereichegeleis, in können der satz gilt, dass jede beweib formel
+  → libereiche geleistet, in können der satz gilt, dass jede beweib formel
 * p. 91, l19: bei den schritten für ¤  
-  → bei sekte ¤
+  → bei scheme ¤
 * p. 101, l08: bei weniger als 4 individuen stimmt das nicht mehr.  
   → bei weniger als 4 individuen stimmt das nicht mehr.
 * p. 112, l19: im fall der hinzunahme des vorhand genannten axioms neumann genügt folgende definition: eine ordnungszahl  
