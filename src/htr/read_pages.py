@@ -52,7 +52,7 @@ def page_lines(page):
     return out
 
 
-def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=10, workers=10, with_evidence=True):
+def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=10, workers=8, with_evidence=True):
     os.makedirs(out_dir, exist_ok=True)
     scorer = WordScorer(candidate_vocab()) if with_evidence else None
     by_model = {}
@@ -71,7 +71,7 @@ def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=10, workers=10, w
             page_lps = [lp.cpu().numpy() for lp in lps]
             known = [l["text"] if l["spec"] == "T" else None for l in lines]     # context for the lines that follow
             results = (page, lines, pool.apply_async(_decode_page, ((page_lps, nbest, known),)) if pool else None)
-            _finish(results, mpath, out_dir, page_lps)
+            _finish(results, mpath, out_dir, page_lps, scorer)
         del model
         torch.cuda.empty_cache()
     if pool:
@@ -90,7 +90,7 @@ def spans_px(lp, text, width):
     return [(s_["tok"], int(s_["f0"] * pxf), int(s_["f1"] * pxf), round(s_["logp"] / max(1, len(s_["tok"])), 3)) for s_ in sp]
 
 
-def _finish(results, mpath, out_dir, page_lps=None):
+def _finish(results, mpath, out_dir, page_lps=None, scorer=None):
     page, lines, fut = results
     if fut is not None:
         for k, (l, nb) in enumerate(zip(lines, fut.get())):
@@ -99,6 +99,9 @@ def _finish(results, mpath, out_dir, page_lps=None):
             l["confusion"] = confusion(nb)
             if page_lps is not None:
                 l["spans"] = spans_px(page_lps[k], l["lm_text"], l["w"])        # of the machine reading
+                if scorer is not None and l["spec"] != "T" and l["lm_text"].strip():
+                    # LM-free ranking of the candidate vocabulary on each word position of the machine reading
+                    l["evidence_hyp"] = scorer.evidence(torch.from_numpy(page_lps[k]).to(scorer.dev), l["lm_text"])
                 if l.get("text"):
                     l["spans_ref"] = spans_px(page_lps[k], l["text"], l["w"])   # of the transcription
     for l in lines:

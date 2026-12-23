@@ -42,7 +42,7 @@ def lexicon_words(lm_dir: str, general_top: int | None):
 def _job(a):
     k, cfg = a
     lex_key = cfg["general_top"]
-    kw = {x: cfg[x] for x in ("alpha", "beta", "oov_base", "oov_char", "beam")}
+    kw = {x: cfg[x] for x in ("alpha", "beta", "oov_base", "oov_char", "beam", "max_chars", "char_floor")}
     dec = Decoder(_G["lm"], _G["lex"][lex_key], **kw)
     ctx = dec.ctx_after(_G["prev"][k]) if _G["prev"][k] else ("<s>", "<s>")
     nb = dec.decode(_G["lps"][k], ctx=ctx, nbest=1)
@@ -61,7 +61,9 @@ def main():
     ap.add_argument("--oov-base", default="-8,-14")
     ap.add_argument("--oov-char", default="-1.5")
     ap.add_argument("--general-top", default="20000,60000,all")
-    ap.add_argument("--beam", type=int, default=32)
+    ap.add_argument("--beam", default="32")
+    ap.add_argument("--max-chars", default="5", help="symbols considered per frame")
+    ap.add_argument("--char-floor", default="1e-3", help="minimum posterior of a symbol to be considered at a frame")
     args = ap.parse_args()
     pages = DEV_PAGES if args.pages == "dev" else TEST_PAGES if args.pages == "test" else [int(x) for x in args.pages.split(",")]
     model = load_model(args.model)
@@ -74,9 +76,11 @@ def main():
     _G["lex"] = {t: Lexicon(lexicon_words(args.lm, t)) for t in tops}
     print("lexicon sizes:", {str(t): len(_G["lex"][t].words) for t in tops}, flush=True)
     clean = [k for k, it in enumerate(items) if not it["approx"]]
-    grid = [dict(alpha=a, beta=b, oov_base=ob, oov_char=oc, general_top=t, beam=args.beam)
-            for a, b, ob, oc, t in itertools.product([float(x) for x in args.alpha.split(",")], [float(x) for x in args.beta.split(",")],
-                                                     [float(x) for x in args.oov_base.split(",")], [float(x) for x in args.oov_char.split(",")], tops)]
+    import math
+    fl = lambda s_: [float(x) for x in s_.split(",")]
+    grid = [dict(alpha=a, beta=b, oov_base=ob, oov_char=oc, general_top=t, beam=int(bm), max_chars=int(mc), char_floor=math.log(cf))
+            for a, b, ob, oc, t, bm, mc, cf in itertools.product(fl(args.alpha), fl(args.beta), fl(args.oov_base), fl(args.oov_char), tops,
+                                                                 fl(args.beam), fl(args.max_chars), fl(args.char_floor))]
     jobs = [(k, cfg) for cfg in grid for k in range(len(items))]
     with Pool(args.workers) as pool:          # forked: the model outputs, LM and lexicons are shared
         outs = pool.map(_job, jobs, chunksize=4)

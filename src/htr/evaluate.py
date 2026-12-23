@@ -60,7 +60,7 @@ def _decode_page(args):
     return out
 
 
-def run(model_path, pages, lm_dir=None, dec_kw=None, nbest=20, workers=10, model=None):
+def run(model_path, pages, lm_dir=None, dec_kw=None, nbest=20, workers=8, model=None):
     model = model or load_model(model_path)
     items = bernays_items(pages=pages, include_approx=True, include_formula_only=False)
     items.sort(key=lambda it: (it["page"], it["line"]))

@@ -96,28 +96,35 @@ def sheet(page: int, line: dict, bank: Bank, max_alts: int = 3):
         _text(d, (6 + x0, clean.shape[0] + 12), str(k), f2, fill=col)
     rows.append(lim)
     conf = line.get("confusion") or []
+    ev = line.get("evidence_hyp") or line.get("evidence") or []
     for k, (tok, x0, x1, _) in enumerate(spans, 1):
         w, p, alts = conf[k - 1] if k - 1 < len(conf) else (tok, None, [])
-        cands = [(w, p)] + [(a, q) for a, q in alts if a != "∅"][:max_alts]
+        cands = [(w, p, "reading")] + [(a, q, "n-best") for a, q in alts if a != "∅"][:max_alts]
+        # words of the candidate vocabulary that fit this position best optically (no language model)
+        e = ev[k - 1] if k - 1 < len(ev) and ev[k - 1].get("tok") == tok else None
+        have = {c[0].strip(PUNCT) for c in cands}
+        for a, q in (e or {}).get("alts", [])[:4]:
+            if a not in have and q > 0.03:
+                cands.append((a, q, "optical")); have.add(a)
         cells = []
-        for word, q in cands:
+        for word, q, src in cands:
             core = word.strip(PUNCT)
             ex = bank.exemplars(core, 4, not_page=page) if core and core != "¤" else []
             ims = [bank.image(r) for r in ex]
-            wid = 210 + sum(min(i.shape[1], 220) + 8 for i in ims)
+            wid = 210 + sum(max(min(i.shape[1], 220), 118) + 8 for i in ims)
             cell = Image.new("RGB", (max(wid, 330), 96 + 22), "white")
             dc = ImageDraw.Draw(cell)
-            label = f"{word}" + (f"  {q:.2f}" if q is not None else "")
-            _text(dc, (4, 30), label[:22], f1)
+            _text(dc, (4, 24), word[:20], f1)
+            _text(dc, (4, 52), f"{src}" + (f"  {q:.2f}" if q is not None else ""), f2, fill=(90, 90, 90))
             note = "formula" if core == "¤" else ("no known outline" if core and not ex else ("" if core else "punctuation"))
             if note:
-                _text(dc, (4, 58), note, f2, fill=(120, 120, 120))
+                _text(dc, (4, 74), note, f2, fill=(150, 80, 0))
             x = 210
             for r, im in zip(ex, ims):
                 im = im[:, :220]
                 cell.paste(Image.fromarray(255 - im).convert("RGB"), (x, 0))
                 _text(dc, (x, 98), r["id"][10:], f2, fill=(90, 90, 90))
-                x += im.shape[1] + 8
+                x += max(im.shape[1], 118) + 8
             cells.append(cell)
         row = Image.new("RGB", (max(W, 50 + sum(c.width + 14 for c in cells)), 96 + 26), "white")
         dr = ImageDraw.Draw(row)
