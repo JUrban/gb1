@@ -453,3 +453,33 @@ b4 the whole GPU (33 s instead of 58 s per 100 steps).
 * Pilot of a visual review (annotations/review/BRIEF.md): readers compare the ink at each word
   position with known outlines of the proposed word, blind to the transcription, on the four dev
   pages; scored with `scripts/review_score.py`.  Running.
+
+### Visual review pilot; conjecture tests; preparations (23 Dec, 10:50–11:20)
+* **Pilot result** (four independent readers, one per dev page, blind to the transcription;
+  verdicts in `annotations/review/pilot_b4/`, scores in `reports/data/review_pilot_score.json`).
+  380 reviewed positions on clean lines.  Share of machine words that agree with the expert
+  transcription, by verdict: `same` 190/209 = 0.91, `similar` 28/39 = 0.72, `different` 2/19,
+  `unclear` 0/4, word judged to be a formula 0/7, `noex` (no known outline to compare) 12/72 = 0.17.
+  So a reader who cannot read shorthand separates right from wrong proposals by comparing shapes.
+  The suggestions in the column `better` are not useful as readings (7 of 19 equal the
+  transcription); they are kept as notes only.
+* **Review stage of the confidence** (`src/htr/review_cal.py`): logit p' = a·logit p + b[verdict],
+  leave-one-page-out on the dev pages: NLL per word 0.394 → 0.316.  A rejected word with machine
+  confidence 0.8 goes to 0.14; a confirmed one from 0.8 to 0.89.  This is the only use made of the
+  verdicts: they move confidences, they never change a reading.
+* Reviewers needed ≈250–330k tokens per page and enlarged nearly every crop themselves.  Second
+  sheet layout: per position an enlarged crop of the ink beside the known outlines at the same
+  scale, a guide line at mid-height (short words differ by height and position), rows only where
+  something can be compared, long lines split over several sheets, new verdict `struck`.
+  With the rehearsal readings (b4) the untranscribed lines of the whole manuscript give 635 sheets.
+* **Conjectures on dev pages** (`src/htr/compare.py`, likelihood of alternative wordings under
+  the recogniser, which has not seen these pages): p. 30 l1 "der Werte von 0 bis 1" beats the
+  transcription's wording by 28.7 nats (control wording −40.9); p. 89 l7 "Argumenten" +3.1 over
+  "Argumente"; p. 118 l7 "wir haben die Formel" over "haben wir die Formel" by 61.9 nats.  Test-page
+  cases wait for the final split model.
+* Production language model `models/lm_all` (text of the dev and test pages included,
+  interpolation weights taken from the split build) for reading the untranscribed lines.
+* `src/htr/rescore.py`: re-ranking of the 20-best lists with the local large language model
+  (it may only choose among readings the recogniser found).  Not evaluated yet: the GPU is taken.
+* b5 dev CER/WER (raw): 0.210/0.529 (50), 0.200/0.495 (60), 0.197/0.498 (70), 0.188/0.469 (80),
+  0.182/0.471 (85).
