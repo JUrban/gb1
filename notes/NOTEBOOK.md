@@ -916,3 +916,21 @@ from 226 lines (check-line CER 0.68 → 0.61 after five epochs).  So use the str
   the joint run (clean comparison of the target scheme); ~00:35 (joint run ends) a run with all
   Faulhaber lines, aligned by the joint model.
 * 30 tests pass (three new ones for the Faulhaber chain).
+
+### Side checks while the GPU is busy (23 Dec, 22:20)
+* **How much do the sign rules touch?**  Dev pages, production model, raw reading: of 1,770
+  letters in scored words only 45 are ones the rules remove (doubled consonant, lengthening h, e of
+  ie …); they are wrong 27 % of the time against 18 % for the rest.  44 of 314 words are changed by
+  the rules; those words are wrong 68 % of the time against 30 % (but they are also the longer and
+  rarer words).  Expectation for the sign-level run is therefore modest: the rules remove a small
+  number of unreadable letters; any larger gain would have to come from the network no longer
+  being rewarded for knowing words by heart.
+* Smoke test of `--signs` (six steps from the usual snapshot): 70 symbols, output layer resized
+  with the letter rows kept, scoring path (raw against reduced reference, decoding through
+  `Members`, table by exposure) runs end to end.
+* Book collection: 43,566 line images are cut (11 books).  To label them by machine a language
+  model is needed that is not about logic: fetching ~150 public-domain German prose works from
+  Project Gutenberg (`src/lm/fetch_gutenberg.py`; its robots.txt only excludes the search pages;
+  one request per two seconds), `src/lm/build_gen.py` → `models/lm_gen`.  Whether print-to-hand
+  transfer is worth the trouble is decided by the dictionary-size run (ends 22:55) and by what the
+  joint model can read of the books.
