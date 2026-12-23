@@ -21,10 +21,14 @@ if __name__ == "__main__":
     ap.add_argument("--cost", type=float, default=4.0)
     ap.add_argument("--margin", type=float, default=0.3)
     ap.add_argument("--longhand", type=float, default=0.4)
+    ap.add_argument("--post", type=float, default=0.0, help="select by pair posterior >= this instead of the margins")
     a = ap.parse_args()
     R = [json.loads(l) for l in open(f"{ROOT}/data/fh/align_{a.tag}.jsonl", encoding="utf-8")]
-    keep = [r for r in R if r["clean"] and r["longhand"] < a.longhand and r["cost"] <= a.cost and min(r["m_img"], r["m_txt"]) >= a.margin
-            and len(r["text"]) >= 3]
+    if a.post:      # sure by the alignment as a whole (fh_align posteriors), with a loose cap on the pair's own cost
+        keep = [r for r in R if r["clean"] and r["longhand"] < a.longhand and r.get("post", 0) >= a.post and r["cost"] <= a.cost and len(r["text"]) >= 3]
+    else:
+        keep = [r for r in R if r["clean"] and r["longhand"] < a.longhand and r["cost"] <= a.cost and min(r["m_img"], r["m_txt"]) >= a.margin
+                and len(r["text"]) >= 3]
     tr = [r for r in keep if not is_dev(r["scan"])]
     dv = [r for r in keep if is_dev(r["scan"])]
     for name, rows in (("train", tr), ("dev", dv)):

@@ -7,7 +7,8 @@ against the line images found by the segmenter (which merges and splits lines no
 recogniser scores every pair: cost = (best-path log-probability - CTC log-probability of the text)
 per character of text, i.e. how much worse the text explains the image than the recogniser's own
 free reading.  A monotone alignment (Needleman-Wunsch; an unmatched line costs `--skip`) picks
-the pairs.  A pair whose image is much wider or narrower than its text needs pays extra (--width).
+the pairs; the share of all alignments that contain a pair (forward-backward, --temp) says how
+sure it is given its neighbours.  A pair whose image is much wider or narrower than its text needs pays extra (--width).
 Written per pair: the cost and the margin to the next-best text line for that image
 and to the next-best image for that text line.  Output: data/fh/align_TAG.jsonl.
 """
@@ -78,12 +79,49 @@ def nw(C, skip):
     return pairs[::-1]
 
 
+def posteriors(C, skip, T):
+    """P[i, j] = share of all monotone alignments (weighted exp(-cost / T)) that pair image i with text j.
+    A pair inside a run of well-fitting neighbours is sure even when its own cost is middling."""
+    N, M = C.shape
+    c = np.where(np.isfinite(C), C, 1e3) / T
+    sk = skip / T
+    F_ = np.full((N + 1, M + 1), -np.inf); B_ = np.full((N + 2, M + 2), -np.inf)
+    F_[0, 0] = 0.0
+    for i in range(N + 1):
+        for j in range(M + 1):
+            if i == 0 and j == 0:
+                continue
+            v = []
+            if i and j:
+                v.append(F_[i - 1, j - 1] - c[i - 1, j - 1])
+            if i:
+                v.append(F_[i - 1, j] - sk)
+            if j:
+                v.append(F_[i, j - 1] - sk)
+            F_[i, j] = np.logaddexp.reduce(v)
+    B_[N, M] = 0.0
+    for i in range(N, -1, -1):
+        for j in range(M, -1, -1):
+            if i == N and j == M:
+                continue
+            v = []
+            if i < N and j < M:
+                v.append(B_[i + 1, j + 1] - c[i, j])
+            if i < N:
+                v.append(B_[i + 1, j] - sk)
+            if j < M:
+                v.append(B_[i, j + 1] - sk)
+            B_[i, j] = np.logaddexp.reduce(v)
+    return np.exp(F_[:N, :M] - c + B_[1:N + 1, 1:M + 1] - F_[N, M])
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default=f"{ROOT}/models/final/best.pt")
     ap.add_argument("--tag", default="r0")
     ap.add_argument("--scans", default=None)
     ap.add_argument("--skip", type=float, default=2.5)
+    ap.add_argument("--temp", type=float, default=0.5, help="temperature of the pair posteriors")
     ap.add_argument("--width", type=float, default=6.0, help="weight of the width check (0 = off)")
     ap.add_argument("--show", type=int, default=0)
     ap.add_argument("--lines", default="lines", help="folder under data/fh with the line images (fh_pages.py --sub)")
@@ -112,13 +150,14 @@ def main():
             want = PX_SHORT * (nch - lg) + PX_LONG * lg
             C = C + a.width * np.maximum(0.0, np.abs(np.log(np.array([l["w"] for l in L], np.float64)[:, None] / want[None, :])) - 0.4).astype(np.float32)
         pairs = nw(C, a.skip)
+        P = posteriors(C, a.skip, a.temp)
         for i, j in pairs:
             row, colm = np.delete(C[i], j), np.delete(C[:, j], i)
             rec = dict(scan=s, line=L[i]["line"], img=L[i]["img"], w=L[i]["w"], entry=Tx[j]["entry"], k=Tx[j]["k"], text=Tx[j]["text"],
                        clean=bool(Tx[j]["clean"]), longhand=round(Tx[j]["longhand"] / max(1, len(Tx[j]["raw"])), 2),
                        cost=round(float(C[i, j]), 3), m_img=round(float(row.min() - C[i, j]) if row.size and np.isfinite(row.min()) else 9.0, 3),
                        m_txt=round(float(colm.min() - C[i, j]) if colm.size and np.isfinite(colm.min()) else 9.0, 3),
-                       n_img=len(L), n_txt=len(Tx), px_per_char=round(L[i]["w"] / max(1, len(Tx[j]["text"])), 1))
+                       post=round(float(P[i, j]), 3), n_img=len(L), n_txt=len(Tx), px_per_char=round(L[i]["w"] / max(1, len(Tx[j]["text"])), 1))
             out.write(json.dumps(rec, ensure_ascii=False) + "\n"); n_pairs += 1
         if a.show:
             a.show -= 1

@@ -861,3 +861,20 @@ the dictionary).
 with the 220 Faulhaber lines at weight 2 next to the usual data.  Purpose: a recogniser that reads
 Faulhaber well enough to realign (round 1), and a first look at what a second hand does to the
 Bernays dev figures.
+
+### Faulhaber download doubled (23 Dec, 21:35); alignment by posteriors
+User: "we now got some more faulhaber data".  Now 247 entries, 117 scans in six volumes (10000,
+10001, 10003 of 1911–1919; 10006, 10014; 10015 of 1933): **2,746 text lines, 2,520 clean, 37,678
+words** — 5.8 × the manuscript's training text.  `fh_parse.py` (all) and `fh_pages.py` (51 new
+scans → 1,464 line images) rerun.  Volume 10015: 1,357 line images for 1,368 text lines.
+
+Checked seven selected training pairs by eye against their longhand words (Cramer-Klett, Protokoll
+der Konf., ad vesperum, St Ludwig … Frl Huber, Min. Hoffmann … Marien): all seven right.
+
+Round-0 yield is the bottleneck (226 of ~1,200 lines), and the bootstrap learns the hand slowly
+from 226 lines (check-line CER 0.68 → 0.61 after five epochs).  So use the structure harder:
+* width check in the pair cost (`--width`): expected width = 8.4 px × shorthand characters + 17.9 px
+  × longhand characters (fit on 231 sure pairs; sd of the log ratio 0.25); beyond ±0.4 costs extra;
+* **pair posteriors** (`posteriors`, forward–backward over all monotone alignments at temperature
+  0.5): a pair inside a run of well-fitting neighbours is sure even if its own cost is middling.
+  `fh_export.py --post P` selects on that with a loose cap on the pair's own cost.
