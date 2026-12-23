@@ -46,8 +46,8 @@ No omission, addition, glossary deviation or formula change was found.
 
 ## What the review cannot tell
 The readers compared English with the *transcribed German*.  Whether the
-German is what Bernays wrote is a separate question; the readers listed some
-70 places where grammar or context suggests a misreading
+German is what Bernays wrote is a separate question; the readers listed
+63 places where grammar or context suggests a misreading
 (`notes/transcription_doubts.md`).  Those are conjectures without sign
 evidence and nothing was changed on their account.
 

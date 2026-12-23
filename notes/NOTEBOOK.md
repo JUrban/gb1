@@ -238,3 +238,30 @@ holes exactly where reading is hardest.  Consequences:
   dev perplexity 94.2 → 89.7, dev OOV 2.0 % → 1.6 %.
 * Second-pass review of the whole English layer by four independent readers
   (changes logged in `transcription/review/batchN.tsv`).
+
+### Related work looked up (for expectations and ideas)
+* Heil & Nauwerck, "Handwritten Stenography Recognition and the LION Dataset"
+  (arXiv 2308.07799; IJDAR): Swedish Melin shorthand (Astrid Lindgren's
+  drafts), CTC line recogniser.  Baseline test CER 29.8 %, WER 55.1 %; with
+  synthetic pre-training and stenography-specific target encodings CER
+  24.5–26 %, WER 44.8–48.2 %.  → realistic order of magnitude for a
+  single-writer shorthand corpus; an in-domain lexicon/LM should matter a lot
+  at such CERs.  Idea to test later: a "written-form" target encoding for
+  German (single letter for doubled consonants, no lengthening h, ck→k, tz→z,
+  ie→i …) with the lexicon mapping back to orthography, as a pronunciation
+  lexicon does in speech recognition.
+* Transkribus hosts a public Gabelsberger model ("Gabelsberger_natural",
+  MultiHTR project, Univ. Freiburg; 30.7k lines / 430k words from Faulhaber's
+  diaries, Austrian Council of Ministers minutes, Carl Schmitt's diaries;
+  validation CER 13.4 %).  It runs only inside Transkribus (cloud service,
+  account needed), so it is not used here: sending the manuscript images to
+  an external service is the owner's decision.  It would be the natural
+  independent comparison for our readings.  The training data are not
+  published as line-level ground truth as far as I could find.
+* Schiff's dictionary **is** in the project folder (`Schiff/`, 130 PDFs, 243
+  scan pages; J. Schiff, *Stenographisches Wörterbuch, System Gabelsberger,
+  mit Wiener und Dresdener Schreibweisen*, Wien 1888) - HANDOFF §3 lists it as
+  missing.  Layout: three columns per page, running entries "headword outline
+  (variant)" without rules, sub-entries with a dash.  Not extracted yet: the
+  headword and its outline are not separated by a ruled column as in Ruess,
+  so it needs a headword reader with forced alignment to find the split.
