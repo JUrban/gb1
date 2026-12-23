@@ -1,0 +1,20 @@
+# page 85 (block [85]) -- aligned by hand (Claude), 2026-12-23
+0 X            # page number
+1 0-10
+2 11-24
+3 25-32
+4 33-46
+5 47-55
+6 63           # interlinear insertion "verschiedene" above line 7
+7 56-62,64-68        # a struck-out "k" of line 8 intrudes slightly
+8 69-83               # "(k+1)" written above the cancelled k
+9 84-101
+10 102-116
+11 117-128
+12 129-142
+13 143-156
+14 157-158,163-167
+15 159-162     # insertion below line 14
+16 168-181
+17 182
+18 183
