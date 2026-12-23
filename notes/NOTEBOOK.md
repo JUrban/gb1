@@ -703,3 +703,21 @@ User's question.  Breakdown on the ten held-out pages (1,097 scored words; produ
   model; `src/htr/ensemble.py`.  Mechanism check with two near-identical models (production + its
   failed continuation), dev pages, CPU: decoded WER 0.302 → 0.286, CER 0.153 → 0.152 (61 lines; a
   handful of words, not evidence yet).
+
+### Averaging three seeds: no gain after decoding (23 Dec, night)
+`b5_seed2`, `b5_seed3`: the production recipe with seeds 2 and 3 (150 epochs, 85 min each, side by
+side).  Singly they match the production model (dev CER 0.176 / 0.174 against 0.172 in training's
+own evaluation).  Averaged frame probabilities of the three, four dev pages, 61 exactly placed lines
+(420 words; one point of WER is four words):
+
+| | raw CER | raw WER | decoded CER | decoded WER |
+|---|---|---|---|---|
+| production model | 0.186 | 0.455 | 0.153 | 0.300 |
+| average of three | 0.178 | 0.440 | 0.156 | 0.305 |
+
+Decoded, at other language-model weights (single → averaged WER): ×0.6 0.326 → 0.300; ×0.8
+0.312 → 0.295; ×1.0 0.300 → 0.305; ×1.3 0.293 → 0.288.  The raw reading improves a little, the
+lexicon and language model already supply what averaging adds.  Nothing here is outside the noise
+of 420 words.  **Not adopted; test pages not touched.**  Three seeds from one epoch-40 snapshot are
+also not very different models.  Conclusion stands: the limit is what the recogniser has seen, and
+more of the same training does not move it.
