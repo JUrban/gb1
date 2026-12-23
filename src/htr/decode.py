@@ -1,0 +1,165 @@
+"""CTC prefix beam search with a word lexicon and an n-gram language model.
+
+The optical model proposes; the lexicon and language model only rank what the
+optical model supports (HANDOFF: "context can rank sign-supported candidates;
+it cannot substitute for sign evidence").  Every hypothesis keeps its optical
+score separately from its language score, so both are reported.
+
+Output per line: n-best list with scores, and a per-token confusion list
+(alternatives with posterior probabilities).
+"""
+from __future__ import annotations
+
+import math
+from collections import defaultdict
+
+import numpy as np
+
+from htr.charset import ITOS, STOI
+
+NEG = -1e30
+LETTERS = set("abcdefghijklmnopqrstuvwxyzäöü")
+
+
+def lse(a, b):
+    if a < b:
+        a, b = b, a
+    if b <= NEG / 2:
+        return a
+    return a + math.log1p(math.exp(b - a))
+
+
+class Lexicon:
+    def __init__(self, words):
+        self.words = set(words)
+        pre = set()
+        for w in self.words:
+            for i in range(1, len(w) + 1):
+                pre.add(w[:i])
+        self.prefixes = pre
+
+
+class Decoder:
+    def __init__(self, lm, lexicon: Lexicon, alpha=0.6, beta=1.5, beam=32, oov_base=-8.0, oov_char=-1.5,
+                 char_floor=math.log(1e-3), max_chars=5):
+        self.lm, self.lex = lm, lexicon
+        self.alpha, self.beta, self.beam = alpha, beta, beam
+        self.oov_base, self.oov_char = oov_base, oov_char
+        self.char_floor, self.max_chars = char_floor, max_chars
+
+    # --- prefix state: (lm_score, n_tokens, ctx(tuple of 2), partial, partial_is_oov)
+    def _finish_word(self, st):
+        lm, nt, ctx, part, oov = st
+        if not part:
+            return st
+        if part in self.lex.words and not oov:
+            lm += self.alpha * self.lm.logp(part, ctx)
+            ctx = (ctx[1], part)
+        else:
+            if not oov:      # valid prefix but not a word
+                lm += self.oov_base + self.oov_char * len(part)
+            lm += self.alpha * self.lm.logp("<unk>", ctx)
+            ctx = (ctx[1], "<unk>")
+        return (lm + self.beta, nt + 1, ctx, "", False)
+
+    def _extend(self, st, prev_char, c):
+        lm, nt, ctx, part, oov = st
+        if c in LETTERS:
+            part2 = part + c
+            if oov:
+                return (lm + self.oov_char, nt, ctx, part2, True)
+            if part2 in self.lex.prefixes:
+                return (lm, nt, ctx, part2, False)
+            return (lm + self.oov_base + self.oov_char * len(part2), nt, ctx, part2, True)
+        if c == " ":
+            if prev_char in (None, " "):
+                return None
+            return self._finish_word(st)
+        st = self._finish_word(st)
+        lm, nt, ctx, _, _ = st
+        lm += self.alpha * self.lm.logp(c, ctx) + self.beta
+        return (lm, nt + 1, (ctx[1], c), "", False)
+
+    def decode(self, lp: np.ndarray, ctx=("<s>", "<s>"), nbest=20):
+        """lp: (T, V) log-probabilities. Returns list of dict(text, score, am, lm) sorted by score."""
+        T, V = lp.shape
+        beam = {"": (0.0, NEG)}
+        info = {"": (0.0, 0, tuple(ctx), "", False)}
+        order = np.argsort(-lp[:, 1:], axis=1)[:, : self.max_chars] + 1
+        for t in range(T):
+            row = lp[t]
+            cands = [int(ci) for ci in order[t] if row[ci] > self.char_floor]
+            rb = float(row[0])
+            new = defaultdict(lambda: [NEG, NEG])
+            for prefix, (pb, pnb) in beam.items():
+                ptot = lse(pb, pnb)
+                n = new[prefix]
+                n[0] = lse(n[0], ptot + rb)
+                last = prefix[-1] if prefix else None
+                if last is not None:
+                    n[1] = lse(n[1], pnb + float(row[STOI[last]]))
+                st = info[prefix]
+                for ci in cands:
+                    c = ITOS[ci]
+                    p = (pb if c == last else ptot) + float(row[ci])
+                    if p <= NEG / 2:
+                        continue
+                    np_ = prefix + c
+                    if np_ not in info:
+                        info[np_] = self._extend(st, last, c)
+                    if info[np_] is None:
+                        continue
+                    n2 = new[np_]
+                    n2[1] = lse(n2[1], p)
+            scored = sorted(((lse(v[0], v[1]) + info[p][0], p) for p, v in new.items()), reverse=True)[: self.beam]
+            beam = {p: tuple(new[p]) for _, p in scored}
+        out = []
+        for p, (pb, pnb) in beam.items():
+            st = self._finish_word(info[p])
+            am = lse(pb, pnb)
+            out.append(dict(text=p.strip(), am=am, lm=st[0], score=am + st[0], ctx=st[2]))
+        out.sort(key=lambda d: -d["score"])
+        # merge duplicates after strip
+        seen, res = {}, []
+        for d in out:
+            if d["text"] in seen:
+                continue
+            seen[d["text"]] = 1
+            res.append(d)
+        return res[:nbest]
+
+
+def confusion(nbest, temperature=1.0, max_alts=4):
+    """Token-level alternatives of the 1-best from the n-best list.
+    Returns list of (token, posterior, [(alt, posterior), ...])."""
+    import difflib
+    if not nbest:
+        return []
+    sc = np.array([d["score"] for d in nbest]) / temperature
+    post = np.exp(sc - sc.max()); post /= post.sum()
+    best = nbest[0]["text"].split()
+    slots = [defaultdict(float) for _ in best]
+    for d, p in zip(nbest, post):
+        hyp = d["text"].split()
+        sm = difflib.SequenceMatcher(a=best, b=hyp, autojunk=False)
+        for tag, i1, i2, j1, j2 in sm.get_opcodes():
+            if tag == "equal":
+                for k in range(i2 - i1):
+                    slots[i1 + k][best[i1 + k]] += p
+            elif tag == "replace":
+                if i2 - i1 == j2 - j1:
+                    for k in range(i2 - i1):
+                        slots[i1 + k][hyp[j1 + k]] += p
+                else:
+                    alt = " ".join(hyp[j1:j2])
+                    for k in range(i1, i2):
+                        slots[k][alt if k == i1 else "∅"] += p
+            elif tag == "delete":
+                for k in range(i1, i2):
+                    slots[k]["∅"] += p
+            # insertions are attached to no slot
+    out = []
+    for w, s in zip(best, slots):
+        alts = sorted(((a, q) for a, q in s.items() if a != w), key=lambda x: -x[1])[:max_alts]
+        out.append((w, float(s.get(w, 0.0)), [(a, float(q)) for a, q in alts if q > 0.02]))
+    return out

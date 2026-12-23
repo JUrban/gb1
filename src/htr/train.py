@@ -47,7 +47,7 @@ def evaluate(model, items, dev, bs=32):
     hyp = {}
     for X, xl, Y, yl, idx in dl:
         with torch.autocast("cuda", dtype=torch.bfloat16):
-            lg = model(X.to(dev))
+            lg = model(X.to(dev), xl)
         for i, h in zip(idx.tolist(), greedy(lg.float(), model.out_len(xl))):
             hyp[i] = h
     pairs = [(hyp[i], items[i]["text"]) for i in range(len(items))]
@@ -72,7 +72,7 @@ def main():
     ap.add_argument("--wd", type=float, default=1e-2)
     ap.add_argument("--width", type=int, default=64)
     ap.add_argument("--rnn", type=int, default=256)
-    ap.add_argument("--layers", type=int, default=3)
+    ap.add_argument("--layers", type=int, default=6)
     ap.add_argument("--drop", type=float, default=0.2)
     ap.add_argument("--hstride", type=int, default=2)
     ap.add_argument("--aug", type=float, default=1.0)
@@ -83,6 +83,8 @@ def main():
     ap.add_argument("--eval-pages", default=None, help="comma list; default: DEV_PAGES")
     ap.add_argument("--steps-per-epoch", type=int, default=0)
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--eval-every", type=int, default=5)
+    ap.add_argument("--warmup", type=float, default=0.08)
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
     torch.manual_seed(args.seed); random.seed(args.seed); np.random.seed(args.seed)
@@ -120,7 +122,7 @@ def main():
     wsum = np.array(weights) / np.sum(weights)
     steps_per_epoch = math.ceil(n_ep_items / args.bs)
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.wd)
-    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=args.lr, total_steps=args.epochs * steps_per_epoch + 10, pct_start=0.1)
+    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=args.lr, total_steps=args.epochs * steps_per_epoch + 10, pct_start=args.warmup)
     log = open(os.path.join(args.out, "log.jsonl"), "a")
     json.dump(vars(args), open(os.path.join(args.out, "args.json"), "w"), indent=1)
     best = 9.9
@@ -136,7 +138,7 @@ def main():
         for X, xl, Y, yl, _ in dl:
             X = X.to(dev, non_blocking=True)
             with torch.autocast("cuda", dtype=torch.bfloat16):
-                lg = model(X)
+                lg = model(X, xl)
             lp = F.log_softmax(lg.float(), -1).transpose(0, 1)
             T = model.out_len(xl).clamp(max=lp.shape[0])
             loss = F.ctc_loss(lp, Y.to(dev), T, yl, blank=0, zero_infinity=True)
@@ -146,7 +148,7 @@ def main():
             opt.step(); sched.step()
             tot += loss.item() * X.shape[0]; n += X.shape[0]
         rec = dict(ep=ep, loss=tot / max(n, 1), lr=sched.get_last_lr()[0], t=time.time() - t0)
-        if ep % 5 == 0 or ep == args.epochs or ep <= 3:
+        if ep % args.eval_every == 0 or ep == args.epochs:
             c, w, pairs = evaluate(model, dev_items, dev)
             rec.update(dev_cer=c, dev_wer=w)
             if c < best:

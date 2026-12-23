@@ -86,3 +86,59 @@ holes exactly where reading is hardest.  Consequences:
    and calibrated confidences.
 5. Apply to all pages incl. the gaps; produce the edition (German + English)
    with uncertainty shown; package as a reusable CLI.
+
+## Day 1, continued (2026-12-23)
+
+### Split (fixed before any model was trained)
+* test pages 25, 45, 64, 85, 91, 113; dev pages 30, 53, 89, 118 (`src/htr/data.py`).
+  Test pages are not used for tuning anything; the language model and lexicon
+  exclude the transcription of dev and test pages.
+
+### Line alignment (transcription ↔ segmented lines)
+* Format, protocol and worked example: `annotations/align/README.md`; validator
+  and visual check sheets: `scripts/check_align.py`.
+* 26 pages aligned by hand (1 by me, 25 by five sub-agents following the README;
+  every page validated and viewed as check sheets; I re-checked p. 88 line by
+  line): 514 text lines, 3,575 words.  Train 16 pages / 314 lines / 2,082
+  words; dev 4 pages / 82 lines (61 clean); test 6 pages / 118 lines (99 clean).
+* By-product: `notes/transcription_doubts.md`, 30-odd places where ink and
+  transcription seem to disagree (unverified; e.g. a probable eye-skip on p. 39).
+
+### Ruess dictionary → (outline, word) pairs
+* `src/ruess.py`: per-page deskew (rotation from vertical-rule sharpness),
+  frame/row comb, rule template fit by matching rule peaks.  Two bugs found on
+  the way: rotation sign was inverted (rules became *more* tilted), and the
+  skew score was dominated by the page-edge shadow.  After fixing: 300 of 302
+  pages have ≥4 of 5 rules matched.
+* `src/ruess_entries.py`: 14,645 entries cut into headword / outline /
+  abbreviation crops.
+* `src/ruess_read.py`: headwords (Latin cursive) read with a local VLM
+  (Qwen3-VL-8B, ≈3.4 entries/s).  `src/ruess_lexicon.py` resolves "– suffix"
+  rows (Abend / – stunde → Abendstunde) with a word list and alphabetical
+  order (longest non-decreasing subsequence of full headwords) and grades
+  each pair A/B (confirmed) / C (plausible) / D (rejected).  On the first
+  5,984 entries: A 2,457, B 1,446, C 1,093, D 988.  Label accuracy of A/B not
+  yet measured by eye — TODO before relying on it.
+* `src/ruess_norm.py`: outlines normalised to the manuscript's line geometry.
+
+### Recogniser
+* ROCm findings: LSTM layers cost 2–10 s per step here, and MIOpen needs a
+  20–40 s search for every new input shape.  Decision: MIOpen off
+  (`torch.backends.cudnn.enabled=False`), CNN + Conformer-style encoder
+  (rotary attention + depthwise conv) + CTC, one frame per 2 px.
+* Run b0 (314 Bernays lines only, lr 1e-3): stuck on the CTC blank plateau
+  for 500 steps and the loss rose at peak lr → stopped.  Run b1: lr 3e-4,
+  dictionary words mixed in 50/50 as short-sequence curriculum.
+
+### Language model and decoder
+* `src/lmtext.py`, `src/lm/`: interpolated Kneser–Ney trigram on Bernays's
+  own text (1927 lecture + 1929/30 pages not held out; 13k tokens) with a
+  general German unigram floor.  Dev perplexity 94; dev OOV rate against the
+  250k-word lexicon 2.0 %; 5.4 % of dev words never occur in the in-domain text.
+* `src/htr/decode.py`: CTC prefix beam search with lexicon and LM applied at
+  word ends, OOV words allowed at a cost, n-best + per-word alternatives with
+  posteriors.  `tests/test_decode.py` checks, among others, that a clear
+  optical reading is not overridden by the language model.
+* `src/autoalign.py`: DP alignment of page transcription to lines using CTC
+  span likelihoods (to align the remaining ~95 pages once a model exists;
+  accuracy will be measured against the hand alignments).
