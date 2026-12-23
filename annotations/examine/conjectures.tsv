@@ -1,0 +1,27 @@
+page	line	label	text
+9	16	transcription	Entscheidung über die Übereinstimmung zweier
+9	16	conjecture (three more outlines at the start)	Ausgezeichnete konjunktive Normalform. Entscheidung über die Übereinstimmung zweier
+9	16	control (wrong adjective)	Ausgezeichnete disjunktive Normalform. Entscheidung über die Übereinstimmung zweier
+25	6	transcription	dass diese Formeln aber tatsächlich die Logik nicht charakterisieren, geht daraus hervor, dass
+25	6	conjecture (word order, Negation)	dass diese Formeln tatsächlich aber nicht die Negation charakterisieren, geht daraus hervor, dass
+25	6	control (transcribed order, Negation)	dass diese Formeln aber tatsächlich die Negation nicht charakterisieren, geht daraus hervor, dass
+29	5	transcription	Wertung ¤
+29	5	conjecture	durch eine Wertung ¤
+29	5	control	für eine Wertung ¤
+30	1	transcription	hier würden statt der Werte 0 bis 1 die drei Werte ¤
+30	1	conjecture (von)	hier würden statt der Werte von 0 bis 1 die drei Werte ¤
+30	1	control (für)	hier würden statt der Werte für 0 bis 1 die drei Werte ¤
+60	22	transcription	Allzeichens eines eins
+60	22	conjecture	Allzeichens eines Seins-
+60	22	control	Allzeichens eines Allzeichens
+89	7	transcription	einer logischen Funktion von zwei Argumente entspricht eine Menge von Paaren
+89	7	machine reading	einer logischen Funktion von zwei Argumenten entspricht eine Menge von Paaren
+91	13	transcription	Allvariable des Schemas für ¤ oder ¤ verwendet wird.
+91	13	conjecture	als Variable des Schemas für ¤ oder ¤ verwendet wird.
+91	13	control	Variable des Schemas für ¤ oder ¤ verwendet wird.
+101	8	transcription	Bei weniger als 4 Individuen stimmt das nicht mehr.
+101	8	conjecture (outline of Bereich)	Bei Bereich als 4 Individuen stimmt das nicht mehr.
+101	8	control	Bei mehr als 4 Individuen stimmt das nicht mehr.
+118	7	transcription	haben wir die Formel
+118	7	conjecture (order)	wir haben die Formel
+118	7	control	haben die Formel
