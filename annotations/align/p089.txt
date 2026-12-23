@@ -7,15 +7,15 @@
 5 39-49
 6 50-55
 7 56-66
-8 67-81
-9 82-93
-10 94-99
-11 100-112
-12 113-123
-13! 124-126    # left: "Element vorkommt."; right: a parenthetical remark („identisch" ... : ...) that is not in the transcription
-14! 127-136    # one or two further outlines at the line end (start of a cancelled passage?) have no token
-15! 137-140    # first half of the line is heavily struck-out text without tokens, then: . „erfüllbar(keit)."
-16 141-150
-17 151-160
-18 161-175
-19 176-186
+8 67-82
+9 83-94
+10 95-100
+11 101-113
+12 114-124
+13! 125-127    # left: "Element vorkommt."; right: a parenthetical remark („identisch" ... : ...) that is not in the transcription
+14! 128-137    # one or two further outlines at the line end (start of a cancelled passage?) have no token
+15! 138-141    # first half of the line is heavily struck-out text without tokens, then: . „erfüllbar(keit)."
+16 142-151
+17 152-161
+18 162-176
+19 177-187

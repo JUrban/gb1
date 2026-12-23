@@ -21,12 +21,12 @@
 18 13-25
 19 26-37
 20 38-53
-21 54-61       # a "<" stands before "(x,y)" (i.e. "<(x,y)"); formula token 57 lacks it
-22 62-70
-23 71-76
-24 84-87       # marginal "P. 54."
-25 77-81,83    # "Analogie zur algebraischen Identität:"; at far right the marginal shorthand word ("Hinzu") with a pointer stroke
-26! 82         # formula "(x+y)(x-y) = x^2 - y^2" plus pointer strokes and the insertion sign "F"; transcription has typo "(x - 2)"
-27 88
-28 89-109      # "also?" and "ist" are small insertions above the line
-29 110-111
+21 54-62       # a "<" stands before "(x,y)" (i.e. "<(x,y)"); formula token 57 lacks it
+22 63-71
+23 72-77
+24 85-88       # marginal "P. 54."
+25 78-82,84    # "Analogie zur algebraischen Identität:"; at far right the marginal shorthand word ("Hinzu") with a pointer stroke
+26! 83         # formula "(x+y)(x-y) = x^2 - y^2" plus pointer strokes and the insertion sign "F"; transcription has typo "(x - 2)"
+27 89
+28 90-110      # "also?" and "ist" are small insertions above the line
+29 111-112

@@ -39,3 +39,89 @@ corrections.  Line ids refer to `data/seg_preview/pNNN.jpg`.
 | 51 | – | formula 82 has "(x - 2)"; manuscript reads (x−y). Formula 57 lacks the leading "<" of "<(x,y)" |
 | 51 | – | tokens 112-157 ("Addition from p. 54 … ausgeschaltet werden.") are written on p. 54, not on p. 51 |
 | 65 | – | manuscript has "und von Disjunktionsgliedern" (second "von" missing); "durch" written as ditto mark on lines 9 and 14; token 167 "Weglasssen" is a typo |
+
+## From the second-pass review of the translation (2026-12-23)
+
+Observations of the four second readers while comparing German and English.
+These are **conjectures from grammar and context only** — no sign evidence yet.
+They are listed so that the recogniser's optical evidence can be consulted at
+exactly these places (`src/htr/evidence.py`: does the outline support the
+transcribed word or the conjectured one?).  Nothing has been changed in the text.
+
+| page | transcribed | conjecture / remark |
+|---|---|---|
+| 1 | "in eine Anwendung von Rechenregeln hinzusehen" | verb does not fit |
+| 2 | "brauchen wir … überblicken" | "können"? |
+| 3–5 | "Übersetzungen von Hertz" | "Untersuchungen"? |
+| 3–5 | "Die Deutung der theoretischen Logik" | "Bedeutung"? |
+| 3–5 | "Urteile sind zweier Form"; "hier nicht uns erörtern müssen?"; "über die log" (breaks off) | corrupt |
+| 7 | "rechten Gesetze" | "Rechengesetze"? |
+| 8 | "die darstellende Wahrheitsfunktion" | "darzustellende"? |
+| 8 | "des einen disjunktiven Gesetzes aus dem anderen" | "distributiven"? |
+| 10 | "identisch war" | "wahr" |
+| 10 | "konjunktiven normal" | "Normalform" |
+| 11 | "rein logisch entlegen kann" | "entnehmen"? |
+| 13 | "Rezidualen" | "Reziproken"? |
+| 13 | "entweder spitzwinkilig oder rechtwinklig" | the case "stumpfwinklig" of the premises is missing |
+| 16 | "[lauter?]" | "letzten"? |
+| 17 | "Man habe eg zwei Ausdrücke" | "eg" |
+| 18–19 | "durch Einsetzung und $A \seq (B \seq A)$" | "aus"? |
+| 22 | "Abhängigkeit vorhaben" | "vorhanden"? |
+| 22 | English words "… or also" inside the German | transcriber's slip |
+| 23 | "Die andere Formel lautet $\frE$" | "Endformel"? |
+| 23 | "und I sind auch alle solche Formeln" | "Aus I"? |
+| 24 | "mit Hilfe aus der Zeichen" | corrupt |
+| 25 | "die Logik nicht charakterisieren" | "die Negation"? (also noted by the alignment reader) |
+| 30 | "jedes Konjunktionsglied von $\frF$" | $\frN$? |
+| 32 | "Unter die Prämissen ist Untersatz und Obersatz" | ungrammatical |
+| 33 | "übereinliegen?" | |
+| 35 | "stellt sich … das" | "dar"? |
+| 37, 38 | "in ab … wendnts"; "Es sei speziell bei? $A$ und $B$ ableitbar"; "si $B$" | corrupt |
+| 38, 41 | "hier vorliegendes System"; "vorliegendes Schema" | "folgendes"? |
+| 39 | "den Ding / zur Ding / dieser Ding" | a feminine noun, e.g. "Menge"? |
+| 40 | "durch [Vertauschung?] auf die [Evidenz?]" | "Verzicht auf die Evidenz"? |
+| 41 | "dieses gelangt" | "gelingt"? |
+| 42 | "scheitert sich" | "zeigt sich"? |
+| 43 | "angerichtet" | "eingerichtet"? |
+| 45 | "überlegt"; "einerseits" | "ihrerseits"? |
+| 47 | "zu suchen, ob … auskommt" | |
+| 48 | "Wie können … noch nicht weitere Figuren" | |
+| 54 | "bei Anwendung und Konjunktion" | "auf"? |
+| 54 | "Beilassung"; "ihren entspricht"; "[entgegen?]" | "entnehmen"? |
+| 58 | "… Urteil?? Vorderglied [und?] das?? allgemeine Urteil" | whole sentence doubtful |
+| 60 | "Für das All-zeichen Ausgangsformel" followed by $A(a) \seq (Ex)A(x)$ | "Seinszeichen" expected |
+| 60, 74, 95, 113 | "Eins-Zeichen", "Einszeichen", "eines eins Zeichens" | "Seins-Zeichen" (the outlines of "eins" and "Seins" may be close; to be tested) |
+| 63 | "in die erste Formel"; "Argumente die Formelvariablen vorkommen" | case / missing word |
+| 66 | "Zu den Ausschaltung" | "der"? |
+| 69 | "ersetz" (truncated); stray ". formulas" | |
+| 84 | "[eg?]" | "irgend"? |
+| 84 | "Nach der? Methode" | "derselben"? |
+| 84 | "weil stets … da Index 1 steht" | "in welcher stets … der Index 1 steht"? |
+| 91 | "gelangt" | "gelingt"? |
+| 91 | "[da?] endlichen identisch" | "im"? |
+| 91 | "Variable Allvariable des Schemas" | "als Variable"? |
+| 91 | "Voraussetzen bei der Einsetzung" | "Voransetzen"? |
+| 94 | "identisch wahr ist mehr als $k$-zähligen Individuenbereich" | preposition missing ("für einen"?) |
+| 96 | "hinter der Seinszeichen" | "die/das" |
+| 97 | "ist überführt wie in" (twice) | "überführbar in"? |
+| 97 | "Erleds? Allzeichen" | "Erledigung der Allzeichen"? |
+| 97 | "Ein Disjunktionsglied aber lässt sich …" | "Konjunktionsglied"? |
+| 100 | "Aber mit noch einfachere Überlegung" | "mit" doubtful |
+| 102 | "beim vorwahl? - lassen der Grundprädikate" | corrupt |
+| 112 | "[Vorhand?] genannten" | "vorhin / vorher"? |
+| 113 | "Was dürfte uns [gedrängen?]" | "Das dürfte uns drängen"? |
+| 117 | "zur Definition des Zahl eins" | "des Zahlbegriffs"? |
+| 124 | "kann so abgesprochen werden" | "ausgesprochen"? |
+| 125 | "Urleitungsformeln?" | |
+
+Formulas that look defective in the transcription (typing slips, unbalanced
+parentheses; reproduced verbatim in the edition): p. 6 `(A\,\&\,B)\lor C)`,
+`(\,\&\,B) \lor (A \,\&\,C)`; p. 7 `B\,\&\,C\,\&\,A ﬂor D)`; p. 10 ¶10, ¶14;
+p. 16 `A \seq \overline{A} \seq B)`; p. 22 group I fourth and group IV third
+formula; p. 25 `A\him A`; p. 29 `{\rm Max}((B - A), B)`; p. 33 repeated `a\,b \seq r`; p. 39 stray `\seq` before `a_k`; p. 40 last formula; p. 51 `(x + y)(x - 2) = x^2 - y^2`; p. 53 arguments `(a)` swapped; p. 57 `A)r)`; p. 60 `(x)(Ex)(x < y)`; p. 65 missing `)`;
+p. 81 quantifier `(Ex)` binding `z`, `Gr(y)`; p. 84 stray `\&`; p. 85 `(Ex)(y))`;
+p. 88 `\psi(a)` beside Φ/Ψ; p. 105 "YBC"; pp. 114–116 `x)A(x)`; p. 120 `\o9r`.
+
+One reviewer remark was a bug of this project, not of the transcription: the
+relation sign `$<$` had been dropped by `src/texparse.py` (formula spans without
+letters or digits were discarded) on pp. 51, 52, 53, 87, 89.  Fixed.

@@ -200,7 +200,7 @@ def _tok_mixed(txt: str, flags: dict) -> list[dict]:
         body = re.sub(r" ?\x01", r"{\\it ", body)
         body = re.sub(r"\x02 ?", "}", body)
         core = re.sub(r"\\(?:left|right|begin|end|hskip|vskip|line|array|textstyle)\b\.?(?:\{[^}]*\})?", "", body)
-        if body and "\\put" not in body and re.search(r"[A-Za-z0-9]", core):
+        if body and "\\put" not in body and re.search(r"[A-Za-z0-9<>=+*/|]", core):
             toks.append(dict(k="m", t=body, **flags))
         pos = m.end()
     toks += _tok_plain(txt[pos:], flags)
