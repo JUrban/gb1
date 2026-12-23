@@ -613,3 +613,41 @@ b4 the whole GPU (33 s instead of 58 s per 100 steps).
   local verifier network trained on the word bank and calibrated on the 2,164 verdicts.
 * Edition built: 125 pages; proposals for 588 lines (H 936, M 1,309, L 520, U 317), English for
   539; lexicon 1,480 forms; unresolved 1,317 items.
+
+### Smaller models as readers: one-page trial (23 Dec, ~14:10)
+The user allowed a cautious look at cheaper models.  One held-out page (p. 91; 106 rows, of which
+68 words on exactly placed transcribed lines, 11 of them wrong), same brief and sheets, one
+reader each; earlier verdicts of the large model for comparison.
+| reader | tokens | same (right/n) | similar | rejected | unclear | NLL machine → with verdicts |
+|---|---|---|---|---|---|---|
+| large model (round 2) | ≈ 250–300 k | 31/35 | 23/27 | 1/4 | 2/2 | 0.387 → 0.374 |
+| Sonnet | 101 k | 37/42 | 14/17 | 3/6 | 3/3 | 0.387 → 0.411 |
+| Haiku | 107 k | 4/4 | 47/54 | 1/2 | 5/8 | 0.387 → 0.412 |
+Sonnet gives the same kind of verdicts as the large model (same group for 49 of 68 words) and
+rejects the same three gross errors (ich, ich, i), but also three right words; Haiku answers
+"similar" 88 times in 106 and separates nothing.  68 words cannot rank Sonnet against the large
+model (the NLL difference is three words; the stage-two weights were fitted on the large model's
+verdicts, this page included).  Conclusion: Sonnet is a candidate, at roughly a third of the
+tokens and a lower price per token; before use it needs its own verdict→probability fit on the
+ten held-out pages (≈ 1 M Sonnet tokens).  Not started.
+
+### Transkribus comparison: protocol, written before any output was seen (23 Dec, ~14:20)
+* Model: public `Gabelsberger_natural` (id 119053, PyLaia; 430 k words of other writers).
+* Route: the "Try this model" box on the model's public page (no account).  Used as offered to
+  a visitor: five images; only the lines the box shows without sign-up (half of a page's lines,
+  at most ten); no retries after a refusal.  `scripts/transkribus_demo.py`.
+* Pages: the first five test pages, 25, 45, 64, 85, 91 (rectified page images, JPEG).
+  Layout analysis is Transkribus's own; its lines are assigned to ours by vertical overlap.
+* Scored: lines with an exactly placed expert transcription, among those returned.  Same
+  normalisation for both systems: lower case, ß→ss, punctuation stripped, formula placeholders
+  dropped.  Measures: WER, CER, word recall (share of the transcription's words found, in order;
+  not hurt by whatever a system writes for formula ink), and recall on word types our recogniser
+  never saw in training.
+* Expectation, stated in advance: our recogniser was trained on 109 other pages of this very
+  hand, the Transkribus model on other writers, so ours should be far ahead overall; the open
+  question is whether a general model reads words that ours has never seen (where ours is right
+  about one time in four).
+* Terms read before sending: uploads are licensed to the provider "for the purpose of providing
+  and improving" its services (§6.2.2); the uploader warrants having the rights (§6.2.3, 6.3.1);
+  the privacy policy says images of the account-free service are deleted after recognition (§2.2).
+  The user decided to go ahead.

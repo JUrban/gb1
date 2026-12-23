@@ -1,0 +1,107 @@
+page	line	pos	reading	verdict	better	note
+91	1	1	wir	same		
+91	1	2	würden	same		
+91	1	3	nun	same		
+91	1	4	entsprechend	same		
+91	1	5	dem	same		
+91	1	6	fall	same		
+91	1	7	beim	same		
+91	1	8	aussagenkalkül	same		
+91	1	9	können	same		
+91	1	10	satz	same		
+91	2	6	die	same		
+91	2	8	wenn	same		
+91	2	9	formeln	same		
+91	2	10	mit	same		
+91	2	12	formeln	same		
+91	3	1	ich	different		stretch is a whole parenthesised phrase with several outlines, not one short word
+91	4	2	der	same		
+91	4	3	beweis	same		
+91	4	4	dieses	same		
+91	4	7	nur	same		
+91	4	8	für	similar		long stroke with loop at its foot; loop matches p060 example only, may include a joined outline
+91	4	9	die	unclear		crop is the low loop at the foot of the preceding stroke; lower and differently placed than die examples
+91	4	11	für	similar		long stroke with loop at its foot, as at pos 8
+91	4	12	die	unclear		stretch is again the stroke-with-loop group; loop sits far lower than die examples
+91	4	13	wir	same		
+91	5	1	das	same		
+91	5	2	entscheidungsproblem	same		
+91	5	4	können	same		
+91	5	5	die	different		opening bracket plus long outline with deep descender; much larger than die
+91	5	6	auch	same		crop also includes the bracket
+91	5	7	aus	unclear		stretch covers only part of a larger neighbouring outline
+91	5	9	der	unclear		small loop with descender; seems to be part of a larger outline
+91	6	1	satz	formula		looks like a symbol with cross strokes (like a section sign), not the satz outline
+91	6	2	bzw	same		
+91	6	5	er	different		bracket plus a whole outline; far more than the tiny er example
+91	6	6	ist	same		
+91	6	7	aber	same		
+91	6	8	das	same		
+91	6	9	entscheidungsproblem	same		
+91	6	10	für	similar		extra small mark before the long stroke
+91	6	11	solche	same		
+91	7	3	in	same		
+91	7	4	können	same		
+91	7	5	der	same		
+91	7	6	satz	similar		satz, saetze and setzt examples hardly distinguishable
+91	7	7	gilt	same		
+91	7	9	jede	same		
+91	7	11	formel	similar		stretch holds an extra outline after the formel shape
+91	8	1	endlichen	same		
+91	8	2	identische	similar		identisch examples cannot be told apart from identische
+91	8	3	ist	similar		stretch also holds dot and closing bracket
+91	9	2	des	same		
+91	9	4	für	different	uf	stroke has a hooked foot like the uf example
+91	9	5	den	different		crop shows the lower part of the preceding stroke, not the small high den mark
+91	9	8	allgemeine	similar		ink somewhat shorter than examples; colon included
+91	10	1	es	same		
+91	10	3	mit	same		
+91	10	4	hilfe	same		
+91	10	5	von	same		
+91	10	7	die	similar		crop includes start of next outline
+91	10	8	formel	similar		smaller than examples; crop includes the preceding loop
+91	10	10	und	similar		stretch also covers struck-out/overwritten material and comma before the small mark
+91	10	11	zur	same		
+91	10	12	haben	same		
+91	10	13	man	same		
+91	10	14	eine	similar		
+91	10	15	solche	same		
+91	11	1	ableitung	same		
+91	11	2	in	similar		small mark cut at crop edge
+91	11	3	der	unclear		stretch holds a small flat mark plus a blotted loop; more than a plain der
+91	11	4	für	same		
+91	11	5	keine	same		
+91	11	6	in	same		
+91	11	8	vorkommende	similar		stretch holds a large extra loop with descender before the vorkommende-like part
+91	11	9	variable	same		
+91	11	10	eine	similar		
+91	11	11	einsetzung	same		
+91	12	1	noch	same		
+91	12	2	auch	same		
+91	12	3	eine	similar		
+91	12	4	in	same		
+91	12	7	bzw	same		
+91	12	8	mit	same		
+91	12	10	variablen	similar		ending slightly shorter than variablen examples; variable not separable
+91	12	11	als	similar		struck blot precedes the als-like outline in the stretch
+91	13	1	variablen	similar		ending looks shorter than in variablen examples
+91	13	2	des	same		
+91	13	3	schemas	same		
+91	13	4	für	same		
+91	13	6	oder	same		
+91	13	9	werden	same		
+91	14	2	eine	similar		only the small dash fits; stretch also holds a formula letter
+91	14	3	ableitbare	similar		dot before outline as in ableitbaren example
+91	14	4	formel	same		
+91	14	5	die	similar		crop includes bracket
+91	14	6	umkehrung	same		
+91	14	7	ich	different		outline plus curve and underlining; not the ich shape
+91	18	1	i	formula		symbol with cross strokes and blot, unlike Roman I examples
+91	18	2	vorsetzen	same		
+91	18	3	bei	same		
+91	18	4	der	similar		
+91	18	5	einsetzung	same		
+91	18	6	bei	different	beim	long stroke ends in a c-like hook as in the beim example
+91	18	7	schlussschema	same		
+91	19	1	bei	similar		sits higher than the examples
+91	20	1	in	different		fragment at the page edge, apparently longhand/part of another line

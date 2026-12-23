@@ -1,0 +1,107 @@
+page	line	pos	reading	verdict	better	note
+91	1	1	wir	similar		small C-shaped mark, same height as outlines
+91	1	2	würden	similar		mark sits high above the middle line, as in the outline
+91	1	3	nun	similar		wavy stroke below middle
+91	1	4	entsprechend	same		long multi-stroke word; ink matches p097_l11_w02 closely
+91	1	5	dem	similar		
+91	1	6	fall	similar		
+91	1	7	beim	similar		flat wide stroke with upturned end
+91	1	8	aussagenkalkül	similar		
+91	1	9	können	similar		wavy mark above middle line
+91	1	10	satz	similar		
+91	2	6	die	similar		loop shape as in p063_l21_w05
+91	2	8	wenn	similar		small hook-loop; reading score low (0.30)
+91	2	9	formeln	same		arch with hook; ink also contains a long stroke below (neighbouring bracket line)
+91	2	10	mit	similar		
+91	2	12	formeln	same		arch with hook as in known outlines
+91	3	1	ich	different		stretch covers the whole phrase (several words); ich outline is one short stroke
+91	4	2	der	similar		
+91	4	3	beweis	similar		ink starts with a cut-off stroke at left edge
+91	4	4	dieses	similar		
+91	4	7	nur	similar		small wavy form
+91	4	8	für	similar		diagonal with loop at bottom
+91	4	9	die	unclear		stretch very small; ink cut at left edge
+91	4	11	für	similar		
+91	4	12	die	unclear		crop cut at left edge; only partial strokes visible
+91	4	13	wir	similar		C-shape with hook
+91	5	1	das	similar		e-shape
+91	5	2	entscheidungsproblem	same		long multi-stroke word matches p090_l04_w05
+91	5	4	können	similar		wavy mark above middle line
+91	5	5	die	similar		ink includes the arc of a neighbouring parenthesis; loop matches die outlines
+91	5	6	auch	similar		
+91	5	7	aus	unclear		crop cut at left edge; two strokes visible
+91	5	9	der	similar		
+91	6	1	satz	similar		reading score low (0.32); ink crop also shows part of a previous stroke
+91	6	2	bzw	similar		y-shape with loop
+91	6	5	er	unclear		known outline of the (er reading is a tiny mark and cannot be compared; ink is an arc plus loop
+91	6	6	ist	similar		
+91	6	7	aber	similar		chevron
+91	6	8	das	similar		e-shape
+91	6	9	entscheidungsproblem	similar		stretch cut at left edge
+91	6	10	für	similar		diagonal stroke with loop
+91	6	11	solche	similar		
+91	7	3	in	similar		small flat mark
+91	7	4	können	similar		wavy mark above middle line
+91	7	5	der	similar		
+91	7	6	satz	similar		
+91	7	7	gilt	similar		rising stroke with w-shape
+91	7	9	jede	similar		loop shape
+91	7	11	formel	similar		arch with hook; a further stroke at the far right
+91	8	1	endlichen	similar		short wavy mark
+91	8	2	identische	similar		identische and identisch outlines look alike; no clear preference
+91	8	3	ist	similar		small mark, but ink also contains a bracket stroke and a dot
+91	9	2	des	similar		small hook
+91	9	4	für	similar		loop at bottom of descending stroke
+91	9	5	den	unclear		stretch tiny; ink cut at left edge; known den outlines are small marks
+91	9	8	allgemeine	similar		dash plus wavy stroke, as in p083_l15_w01
+91	10	1	es	similar		small flat stroke with hook
+91	10	3	mit	similar		
+91	10	4	hilfe	similar		
+91	10	5	von	similar		small hook
+91	10	7	die	unclear		crop cut at right edge; stretch small
+91	10	8	formel	similar		arch with hook; a further stroke at left
+91	10	10	und	unclear		ink cluttered with several strokes; compact und outlines do not match clearly
+91	10	11	zur	similar		
+91	10	12	haben	similar		small hook with tail
+91	10	13	man	similar		
+91	10	14	eine	similar		short dash
+91	10	15	solche	similar		
+91	11	1	ableitung	unclear		ink covers several strokes and a separate mark at bottom right; no clear match
+91	11	2	in	similar		small flat mark
+91	11	3	der	similar		elements match the loop-and-tail outlines of der (p041_l03_w01, p079_l17_w02)
+91	11	4	für	similar		diagonal stroke
+91	11	5	keine	similar		flat arc with hook
+91	11	6	in	similar		small flat mark
+91	11	8	vorkommende	similar		arch with hook as in p032_l02_w03
+91	11	9	variable	similar		
+91	11	10	eine	similar		short dash
+91	11	11	einsetzung	similar		wavy line with hook at right
+91	12	1	noch	similar		open bowl with tail
+91	12	2	auch	similar		slanted loop
+91	12	3	eine	similar		short dash
+91	12	4	in	similar		short dash
+91	12	7	bzw	similar		ink includes a bracket stroke before the y-shape
+91	12	8	mit	similar		diagonal with a dot to the right (punctuation)
+91	12	10	variablen	similar		variablen and variable outlines look alike
+91	12	11	als	similar		two small loops
+91	13	1	variablen	similar		
+91	13	2	des	similar		crop also shows part of a lower mark
+91	13	3	schemas	similar		
+91	13	4	für	similar		diagonal stroke
+91	13	6	oder	similar		
+91	13	9	werden	similar		C-shape with tail; a dot below (punctuation)
+91	14	2	eine	different		ink is a loop with a tail, not a flat dash as in known eine outlines
+91	14	3	ableitbare	similar		long rising stroke with hook at right
+91	14	4	formel	same		arch with hook, matches p068_l09_w01
+91	14	5	die	similar		ink includes a bracket arc and a long line below
+91	14	6	umkehrung	similar		ink includes a long line below (neighbouring line)
+91	14	7	ich	unclear		crop contains several strokes including a long line; stretch likely covers neighbouring material
+91	18	1	i	unclear		crop cut at left edge
+91	18	2	vorsetzen	similar		
+91	18	3	bei	similar		
+91	18	4	der	similar		small loop
+91	18	5	einsetzung	similar		ink includes a dot at right (punctuation)
+91	18	6	bei	similar		
+91	18	7	schlussschema	similar		
+91	19	1	bei	similar		short rising stroke; crop faint
+91	20	1	in	unclear		ink faint and tall; known in outlines are flat dashes
