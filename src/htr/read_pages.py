@@ -52,7 +52,13 @@ def page_lines(page):
     return out
 
 
-def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=20, workers=8, with_evidence=True, blind=False):
+def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=20, workers=8, with_evidence=True, blind=False,
+         lines_of=None, name_of=None):
+    """lines_of(page) -> [dict(line, img, w[, spec, text])] (default: the Bernays pages of this project);
+    name_of(page) -> file stem of the output (default pNNN).  With these two the function reads any
+    segmented page (pipeline.py)."""
+    lines_of = lines_of or page_lines
+    name_of = name_of or (lambda p: f"p{p:03d}")
     os.makedirs(out_dir, exist_ok=True)
     scorer = WordScorer(candidate_vocab()) if with_evidence else None
     by_model = {}
@@ -63,15 +69,16 @@ def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=20, workers=8, wi
         model = load_model(mpath)
         pending = []
         for page in pgs:
-            lines = page_lines(page)
-            lps = line_logprobs(model, [l["img"] for l in lines])
+            lines = lines_of(page)
+            lps = line_logprobs(model, [l["img"] for l in lines]) if lines else []
             for l, lp in zip(lines, lps):
+                l.setdefault("spec", None); l.setdefault("text", None)
                 l["greedy"] = greedy_text(lp.cpu().numpy())
                 if scorer is not None and l["spec"] == "T" and l["text"]:
                     l["evidence"] = scorer.evidence(lp, l["text"])
             page_lps = [lp.cpu().numpy() for lp in lps]
             known = [l["text"] if l["spec"] == "T" and not blind else None for l in lines]     # context for the lines that follow
-            pending.append(((page, lines, pool.apply_async(_decode_page, ((page_lps, nbest, known),)) if pool else None), page_lps))
+            pending.append(((name_of(page), lines, pool.apply_async(_decode_page, ((page_lps, nbest, known),)) if pool else None), page_lps))
             while len(pending) > 2 * workers:                   # decode several pages at once, keep memory bounded
                 r, pl = pending.pop(0)
                 _finish(r, mpath, out_dir, pl, scorer, blind)
@@ -112,7 +119,7 @@ def _finish(results, mpath, out_dir, page_lps=None, scorer=None, blind=False):
                     l["spans_ref"] = spans_px(page_lps[k], l["text"], l["w"])   # of the transcription
     for l in lines:
         l.pop("img", None)
-    json.dump(dict(page=page, model=mpath, blind=blind, lines=lines), open(f"{out_dir}/p{page:03d}.json", "w"), ensure_ascii=False)
+    json.dump(dict(page=page, model=mpath, blind=blind, lines=lines), open(f"{out_dir}/{page}.json", "w"), ensure_ascii=False)
 
 
 def main():

@@ -14,7 +14,9 @@ Stages (each one writes its result below OUT and is skipped when the result exis
   4 report    OUT/<page>.md                     line-by-line reading with confidences, running German text,
                                                 optional English translation (machine, flagged as such)
 
-Confidence classes used in the report (posterior of the word among the n-best readings):
+Confidence classes used in the report (probability that the word is right, calibrated on
+held-out pages from the n-best posterior, the language-model-free optical support of the word,
+and whether the recogniser has seen the word in training; src/htr/calibrate.py):
 
   H  >= 0.90   printed plainly
   M  >= 0.60   printed plainly, alternatives listed
@@ -82,54 +84,24 @@ def stage_lines(man, out):
         json.dump(dict(page=m["name"], scale=float(seg["scale"]), lines=recs), open(f"{d}.json", "w"))
 
 
-def stage_read(man, out, model_path, lm_dir, dec_kw, nbest=20):
-    from autoalign import line_logprobs, load_model
-    from htr.decode import Decoder, Lexicon, confusion
-    from htr.evaluate import greedy_text
-    from lm.ngram import Mix
-    os.makedirs(f"{out}/readings", exist_ok=True)
+def stage_read(man, out, model_path, lm_dir, dec_kw, workers=6):
+    """Raw reading, lexicon + language-model n-best, word positions and language-model-free optical
+    support of every word (src/htr/read_pages.py)."""
+    from htr.read_pages import read
     todo = [m for m in man if not os.path.exists(f"{out}/readings/{m['name']}.json") and os.path.exists(f"{out}/lines/{m['name']}.json")]
     if not todo:
         return
-    model = load_model(model_path)
-    dec = None
-    if lm_dir:
-        dec = Decoder(Mix.load(f"{lm_dir}/lm.pkl"), Lexicon(json.load(open(f"{lm_dir}/lexicon.json")).keys()), **dec_kw)
-    for m in todo:
-        L = json.load(open(f"{out}/lines/{m['name']}.json"))["lines"]
-        lps = line_logprobs(model, [f"{out}/lines/{m['name']}/l{l['line']:02d}.png" for l in L]) if L else []
-        ctx = ("<s>", "<s>")
-        res = []
-        for l, lp in zip(L, lps):
-            lp = lp.cpu().numpy()
-            rec = dict(line=l["line"], greedy=greedy_text(lp))
-            if dec is not None:
-                nb = dec.decode(lp, ctx=ctx, nbest=nbest)
-                if nb:
-                    ctx = nb[0]["ctx"]
-                rec["nbest"] = [dict(text=d["text"], score=round(d["score"], 2), am=round(d["am"], 2), lm=round(d["lm"], 2)) for d in nb[:5]]
-                rec["words"] = [dict(w=w, p=round(p, 3), alts=[(a, round(q, 3)) for a, q in alts]) for w, p, alts in confusion(nb)]
-            res.append(rec)
-        json.dump(dict(page=m["name"], model=model_path, lines=res), open(f"{out}/readings/{m['name']}.json", "w"), ensure_ascii=False, indent=1)
+
+    def lines_of(name):
+        L = json.load(open(f"{out}/lines/{name}.json"))["lines"]
+        return [dict(line=l["line"], img=f"{out}/lines/{name}/l{l['line']:02d}.png", w=l["w"]) for l in L]
+    read([m["name"] for m in todo], lambda p: model_path, lm_dir, dec_kw, f"{out}/readings", workers=workers,
+         lines_of=lines_of, name_of=lambda p: p, blind=True)
 
 
-def render_line(words):
-    """(diplomatic string with confidence markup, translatable string, alternatives list)"""
-    dip, plain, alts = [], [], []
-    for w in words:
-        c = conf_class(w["p"])
-        if c in "HM":
-            dip.append(w["w"]); plain.append(w["w"])
-        elif c == "L":
-            dip.append(f"[{w['w']}?]"); plain.append(f"[{w['w']}?]")
-        else:
-            dip.append(f"⟨{w['w']}?⟩"); plain.append("⟨…⟩")
-        if c != "H" and w["alts"]:
-            alts.append(f"{w['w']} {w['p']:.2f} / " + " / ".join(f"{a} {q:.2f}" for a, q in w["alts"]))
-    return " ".join(dip), " ".join(plain), alts
-
-
-def stage_report(man, out, translate=False):
+def stage_report(man, out, translate=False, cal_path=None):
+    from edition import machine
+    cal = machine.calibration(cal_path)
     tr = None
     if translate:
         from mt import Translator
@@ -142,20 +114,22 @@ def stage_report(man, out, translate=False):
         md = [f"# {m['name']}  (photograph `{m['photo']}`, side {m['side']})\n",
               f"![page]({m['image']})\n", f"Segmented lines: [overlay](lines/{m['name']}_lines.jpg)\n",
               "## Reading, line by line\n",
-              "`[Wort?]` doubtful (posterior 0.3–0.6), `⟨Wort?⟩` unreliable (< 0.3), `¤` formula region.\n"]
+              "Plain words: class H or M (calibrated probability of being right ≥ 0.6); `[Wort?]` doubtful (0.3–0.6); "
+              "`⟨Wort?⟩` unreliable (< 0.3); `¤` formula region (formulas are not read)."
+              + (" **No calibration file was found: the probabilities are the recogniser's raw scores and are over-confident.**" if cal.get("missing") else "") + "\n"]
         text = []
         for l in R["lines"]:
-            if "words" in l:
-                dip, plain, alts = render_line(l["words"])
-                text.append(plain)
+            if l.get("nbest"):
+                ws = machine.words_of(l, cal)
+                dip, plain, alts = machine.markup(ws), machine.for_translation(ws), machine.alternatives(ws)
             else:
-                dip, alts = l["greedy"], []
-                text.append(l["greedy"])
-            md.append(f"- **l{l['line']:02d}** {dip}  \n  <sub>optical only: `{l['greedy']}`" + ("; alternatives: " + "; ".join(alts) if alts else "") + "</sub>")
-        german = " ".join(t for t in text if t)
-        md += ["", "## Running German text (machine reading)\n", german + "\n"]
+                dip, plain, alts = l["greedy"], "", ""
+            text.append(plain)
+            md.append(f"- **l{l['line']:02d}** {dip}  \n  <sub>optical only: `{l['greedy']}`" + (f"; {alts}" if alts else "") + "</sub>")
+        german = "\n".join(t for t in text if t.strip())
+        md += ["", "## Running German text (machine reading; unreliable words left out as ⟨…⟩)\n", german.replace("\n", " ") + "\n"]
         if tr is not None:
-            md += ["## English (machine translation of the machine reading; unread words are left out)\n", tr.translate(german) + "\n"]
+            md += ["## English (machine translation of the machine reading)\n", tr.translate(german.replace("\n", " ")) + "\n"]
         open(f"{out}/{m['name']}.md", "w", encoding="utf-8").write("\n".join(md) + "\n")
 
 
@@ -171,17 +145,19 @@ def main():
     r.add_argument("--single", action="store_true", help="every photograph shows one leaf (no gutter split)")
     r.add_argument("--rotate180", action="store_true")
     r.add_argument("--translate", action="store_true")
-    r.add_argument("--alpha", type=float, default=0.6)
-    r.add_argument("--beta", type=float, default=1.5)
-    r.add_argument("--beam", type=int, default=32)
+    r.add_argument("--alpha", type=float, default=None, help="decoder settings default to config/decoder.json")
+    r.add_argument("--beta", type=float, default=None)
+    r.add_argument("--beam", type=int, default=None)
+    r.add_argument("--calibration", default=None, help="default: models/lm/calibration.json")
+    r.add_argument("--workers", type=int, default=6)
     a = ap.parse_args()
     photos = sorted(p for p in (glob.glob(os.path.join(a.photos, "*")) if os.path.isdir(a.photos) else glob.glob(a.photos))
                     if p.lower().endswith(IMG_EXT))
     print(f"{len(photos)} photographs")
     man = stage_pages(photos, a.out, a.single, a.rotate180); print("pages", len(man))
     stage_lines(man, a.out); print("lines done")
-    stage_read(man, a.out, a.model, None if a.no_lm else a.lm, dict(alpha=a.alpha, beta=a.beta, beam=a.beam)); print("readings done")
-    stage_report(man, a.out, a.translate); print("reports in", a.out)
+    stage_read(man, a.out, a.model, None if a.no_lm else a.lm, dict(alpha=a.alpha, beta=a.beta, beam=a.beam), a.workers); print("readings done")
+    stage_report(man, a.out, a.translate, a.calibration); print("reports in", a.out)
 
 
 if __name__ == "__main__":
