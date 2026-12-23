@@ -1,6 +1,7 @@
 # Comparison with the public Transkribus model — prepared, not yet run
 
-Date: 2026-12-23.  **No result yet: nothing has been recognised by Transkribus.**  This page
+Date: 2026-12-23.  **No result yet: nothing has been recognised by Transkribus.**  On hold by
+the owner's decision of the same day; it needs a Transkribus account.  This page
 says what was tried, why it stopped, and what is ready.
 
 ## The model

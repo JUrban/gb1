@@ -675,3 +675,4 @@ ten held-out pages (≈ 1 M Sonnet tokens).  Not started.
   is closed; the comparison waits for one.  Added to the report what the published figures do
   and do not say (theirs 13.4 % CER in-domain on 430 k words of training; ours 19.0 % raw /
   15.6 % decoded in-domain on 7 k words) — context, not a comparison.
+* (15:20) Asked the user how to proceed with Transkribus (credentials / own export / skip): answer "ok, lets wait with that".  On hold.
