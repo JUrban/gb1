@@ -68,10 +68,10 @@ notes/alignment_findings.md  what the line alignment showed: untranscribed text,
 notes/transcription_doubts.md  doubts about the expert transcription raised by the translation review
 transcription/machine_readings.tsv   machine proposals for the untranscribed lines: reading, classes, alternatives, English
 annotations/review/          brief and verdicts of the visual review of machine readings
-annotations/examine/         lines left out of training because their wording is in question; conjectures tested on them
+annotations/examine/         lines whose wording is in question, and alternative wordings to weigh (reports/conjectures.md, doubtful_words.md)
 config/                      decoder and re-ranking settings (chosen on the dev pages)
 reports/                     results: recogniser.md, calibration.md, review.md, pipeline.md, alignment.md,
-                             translation_review.md, doubtful_words.md; numbers behind them in reports/data/
+                             translation_review.md, doubtful_words.md, conjectures.md; numbers behind them in reports/data/
 scripts/                     final_sequence.sh (the steps from the trained model to the edition), validators and
                              viewers (check_align.py, align_agreement.py, review_check.py, review_score.py, run_tests.py, …)
 tests/                       unit tests of parser, decoder and the confidence chain

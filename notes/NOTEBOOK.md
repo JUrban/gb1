@@ -550,3 +550,33 @@ b4 the whole GPU (33 s instead of 58 s per 100 steps).
   carries over to the lines the expert left out can only be seen by comparing how often the
   readers confirm words there and here.
 * `pipeline.py read` now includes the re-ranking stage (`--no-rescore` to skip it).
+
+### Production model decided; a mistake in the examination set-up found and corrected (23 Dec, 12:45–13:00)
+* `b6_check` (b5 + 40 epochs, dev/test held out) ended at dev CER 0.1786 / WER 0.476 against b5's
+  0.1718 / 0.455; curve 0.182, 0.185, 0.176, 0.181, 0.181, 0.182, 0.181, 0.179.  Rule set at epoch
+  25: adopt `b6_all` only if the check run ends ≤ 0.172.  → **the split model b5 is the production
+  model** (`models/final/best.pt`).  All 125 pages read with it (`data/readings_ngram_b5`, language
+  model with all transcribed text), then re-ranked (`data/readings`).
+  Lesson: a second one-cycle from averaged weights is a perturbation, not a continuation; to add
+  data to a converged model use a small constant learning rate, or plan the final run from the
+  start.
+* **Mistake:** `b6_all` was also meant to examine 31 doubtful lines "out of sample" (they are
+  left out of its training).  The first report showed rare words of those lines ("schülerisch",
+  "Evidenz", "Vertauschung") with optical support 1.000 — too good for unseen lines (unseen word
+  types are right 27–33 % of the time).  Cause: `b6_all` starts from b5, which was trained on 24
+  of the 31 lines.  Excluding a line from fine-tuning does not undo that.  Consequences:
+  - `compare.py` follows the `--init` chain and calls a line unseen only if no ancestor saw it;
+  - doubtful words and conjectures are examined out of sample only on the ten held-out pages,
+    with the split model: 7 of 27 doubtful words, 5 of 9 conjecture lines;
+  - the rest is reported as "no independent test" (`reports/doubtful_words.md`,
+    `reports/conjectures.md`).  A clean test needs a model trained from scratch without those
+    lines (≈ 8 GPU hours); not done.
+* Out-of-sample conjecture tests (split model): p. 25 l6 "…tatsächlich aber nicht die Negation
+  charakterisieren…" beats the transcription "…aber tatsächlich die Logik nicht charakterisieren…"
+  by 317 nats (control with only "Negation" exchanged: −247); p. 30 l1 "der Werte von 0 bis 1"
+  +38.9 (control "für": −45.8); p. 118 l7 "wir haben die Formel" +90.7 over "haben wir die Formel";
+  p. 89 l7 "Argumenten" +3.3 (nothing); p. 91 l13: neither "Allvariable" (−37.6) nor the
+  conjecture "als Variable" (−54.1) but plain "Variable" fits best.
+* Out-of-sample doubtful words: würden? (p. 91) supported; Überleitung? (p. 113) read by the
+  recogniser on its own; Sprache? (p. 64) not supported (optically "sprechen"); da? (p. 91) not
+  supported; Vorläufig?, Schritten?, gedrängen? are words the recogniser has never met.

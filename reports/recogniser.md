@@ -116,14 +116,32 @@ real line seen).
 * The gap that remains to the oracle (test 0.312 against 0.280) is small: the main limit is
   that the right reading is not among the 20, i.e. the recogniser, not the language model.
 
-## The production model
+## The production model is the split model
 
-The untranscribed lines of the edition are read by `models/final/best.pt`: the split model
-trained for 40 more epochs on all transcribed lines, including the dev and test pages and
-excluding 31 lines that are under examination (doubtful words, conjectures;
-`annotations/examine/lines.tsv`).  It has no held-out pages, so no number on this page is
-measured on it.  To see whether continuing the training in this way does harm, the same
-recipe was run with the dev and test pages still held out (`b6_check`): see the notebook.
+The plan was to read the untranscribed lines with a model trained further on all transcribed
+lines, dev and test pages included (`b6_all`, 40 more epochs).  Such a model has no held-out
+pages, so the same recipe was run in parallel with the dev and test pages still held out
+(`b6_check`), with the rule, fixed while both were running, that the new model is adopted only
+if the check run ends at or below the split model's dev error:
+
+| | dev CER / WER (raw reading) |
+|---|---|
+| split model `b5_bank2` | 0.172 / 0.455 |
+| `b6_check` after 40 more epochs | 0.179 / 0.476 |
+
+Restarting the learning-rate cycle moved the model away from where it was and 40 epochs did
+not bring it back.  The 10 % more lines that `b6_all` has seen are unlikely to make up for
+that, and nothing could show it.  So `models/final/best.pt` **is** the split model: every
+number on this page is a number of the model that produced the edition's machine readings.
+
+A second purpose of `b6_all` failed for a reason worth recording: it was meant to weigh
+wordings of 31 doubtful lines "out of sample", because those lines were left out of its
+training.  But it starts from weights that had been trained on 24 of them for hundreds of
+epochs; leaving a line out of fine-tuning does not make a network forget it (it reproduces
+rare words of those lines with probability 1.00).  Only lines on the ten held-out pages can
+be examined independently, and for those the split model is the right tool
+(`reports/doubtful_words.md`, `reports/conjectures.md`; `src/htr/compare.py` now follows a
+model's ancestry before it calls a line unseen).
 
 ## Reproduce
 

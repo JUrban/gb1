@@ -43,12 +43,43 @@ def loglik(lp: torch.Tensor, text: str) -> float:
     return float(-l)
 
 
+SPLIT_DEFAULT = [25, 45, 64, 85, 91, 113, 30, 53, 89, 118]
+
+
+def lineage(model_path):
+    """The checkpoint and the checkpoints it was initialised from, as far as they can be found.
+    A model has "not seen" a line only if none of its ancestors was trained on it: fine-tuning
+    without a line does not make a network forget it."""
+    out, p, seen = [], model_path, set()
+    while p and p not in seen:
+        seen.add(p)
+        if not os.path.exists(p):
+            out.append((p, None))              # ancestor no longer on disk: every model of this project used the default split
+            break
+        ck = torch.load(p, map_location="cpu", weights_only=False)
+        out.append((p, ck))
+        init = (ck.get("args") or {}).get("init")
+        p = None if not init else init if os.path.isabs(init) else os.path.join(ROOT, init)
+    return out
+
+
+def _unseen(ck, page, line):
+    if ck is None:
+        return page in SPLIT_DEFAULT
+    held = ck.get("heldout")
+    if page in set(SPLIT_DEFAULT if held is None else held):
+        return True
+    return [page, line] in [list(x) for x in (ck.get("excluded_lines") or [])]
+
+
 def held_out(model_path, page, line):
-    ck = torch.load(model_path, map_location="cpu")
-    if page in set(ck.get("heldout", [25, 45, 64, 85, 91, 113, 30, 53, 89, 118])):
-        return "page held out"
-    if [page, line] in [list(x) for x in ck.get("excluded_lines", [])]:
-        return "line held out"
+    chain = lineage(model_path)
+    if all(_unseen(ck, page, line) for _, ck in chain):
+        ck = chain[0][1]
+        held = ck.get("heldout") if ck else None
+        return "page held out" if page in set(SPLIT_DEFAULT if held is None else held) else "line held out"
+    if _unseen(chain[0][1], page, line):
+        return "SEEN by the model this one was initialised from (the likelihoods favour the training label)"
     return "IN TRAINING (the likelihoods favour the training label)"
 
 

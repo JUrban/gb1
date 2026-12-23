@@ -6,8 +6,9 @@
 # PROD  = model that reads the untranscribed lines for the edition.  It is the split model: the
 #         attempt to train it further on all pages (train_prod / train_check) did not pass its
 #         check (dev CER 0.179 against 0.172), see notes/NOTEBOOK.md.
-# EXAM  = model trained on all transcribed lines except those under examination
-#         (annotations/examine/lines.tsv); used only to weigh wordings of those lines.
+# EXAM  = the candidate production model (all pages; lines under examination left out of its
+#         last 40 epochs).  It is NOT an out-of-sample model for those lines: it starts from the
+#         split model, which was trained on them.  Kept only to document that.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 PY=rocm-venv/bin/python
@@ -63,11 +64,11 @@ read_all)    # every page with the production model and the language model that 
   $PY src/htr/rescore.py --readings data/readings_ngram_b5 --out data/readings --pages all
   $PY src/htr/read_pages.py --model $PROD --pages all --out data/readings --realign
   ;;
-examine)     # lines under examination, read and weighed by a model that has not seen them
-  PAGES=$(tail -n +2 annotations/examine/lines.tsv | cut -f1 | sort -un | paste -sd,)
-  $PY src/htr/read_pages.py --model $EXAM --pages $PAGES --lm models/lm_all --out data/readings_examine
-  $PY src/htr/compare.py --model $EXAM --table annotations/examine/conjectures.tsv --out reports/data/conjectures.json
-  $PY src/edition/doubtful.py --readings=readings_examine
+examine)     # wordings in question: only lines on the dev and test pages are examined out of sample (split model)
+  $PY src/htr/compare.py --model $EXAM  --table annotations/examine/conjectures.tsv --out reports/data/conjectures.json
+  $PY src/htr/compare.py --model $SPLIT --table annotations/examine/conjectures.tsv --out reports/data/conjectures_split.json
+  $PY scripts/conjectures_report.py
+  $PY src/edition/doubtful.py --readings=readings
   ;;
 review_sheets) # sheets for the visual review of the proposals for untranscribed lines
   $PY src/edition/review.py --readings data/readings --bank data/wordbank_prod0 --pages all --kind U --only-comparable --out data/review_u
