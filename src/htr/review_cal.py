@@ -25,7 +25,9 @@ from htr.calibrate import PUNCT, apply_cal, fit_logistic, line_words, train_coun
 from htr.data import DEV_PAGES, TEST_PAGES  # noqa: E402
 
 GROUPS = ("same", "similar", "rejected", "noex")
-GROUP_OF = {"same": "same", "similar": "similar", "different": "rejected", "unclear": "rejected", "formula": "rejected",
+# `unclear` is no verdict: in the pilot it went with the rejected words (0 of 4 right), in round 2 it did not
+# (0 of 2 right on the dev pages, 9 of 11 on the test pages), so it leaves the machine confidence as it is.
+GROUP_OF = {"same": "same", "similar": "similar", "different": "rejected", "formula": "rejected",
             "notformula": "rejected", "struck": "rejected", "noex": "noex"}
 
 
