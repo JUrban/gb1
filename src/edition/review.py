@@ -69,74 +69,108 @@ def _text(d, xy, s, font, fill=0):
     d.text(xy, s, fill=fill, font=font)
 
 
-def sheet(page: int, line: dict, bank: Bank, max_alts: int = 2, max_cands: int = 4, n_ex: int = 3):
+def extents(spans, width):
+    """Stretch of the line that each token covers, for display: from the middle of the gap to the
+    previous token to the middle of the gap to the next one (the recogniser's own spans are the
+    frames where it emits the token, which for a formula is a single frame)."""
+    out = []
+    for k, (_, x0, x1, _) in enumerate(spans):
+        a = 0 if k == 0 else (spans[k - 1][2] + x0) // 2
+        b = width if k == len(spans) - 1 else (x1 + spans[k + 1][1]) // 2
+        out.append((max(0, min(a, x0)), min(width, max(b, x1))))
+    return out
+
+
+def _crop(im, scale):
+    """uint8 ink-bright crop -> RGB image, black on white, enlarged, with a faint line at mid-height
+    (all crops are cut from height-normalised lines, so the line shows the height of an outline)."""
+    out = Image.fromarray(255 - im).convert("RGB")
+    if scale != 1:
+        out = out.resize((max(1, int(out.width * scale)), int(out.height * scale)), Image.LANCZOS)
+    ImageDraw.Draw(out).line([(0, out.height // 2), (out.width, out.height // 2)], fill=(215, 225, 240), width=1)
+    return out
+
+
+def sheet(page: int, line: dict, bank: Bank, max_alts: int = 1, max_cands: int = 3, n_ex: int = 3, scale: float = 1.5):
     """PIL image of the review sheet for one line record of data/readings/pNNN.json."""
     lid = line["line"]
     f1, f2 = ImageFont.truetype(FONT, 20), ImageFont.truetype(FONT, 15)
     clean = cv2.imread(f"{ROOT}/data/lines/p{page:03d}/l{lid:02d}.png", 0)
     crop_p = f"{ROOT}/data/linecrops/p{page:03d}/l{lid:02d}.jpg"
     colour = Image.open(crop_p).convert("RGB") if os.path.exists(crop_p) else None
+    H = clean.shape[0]
     W = max(1200, clean.shape[1] + 20)
     rows = []
     head = Image.new("RGB", (W, 30), "white")
-    _text(ImageDraw.Draw(head), (6, 4), f"p{page:03d} l{lid:02d}   (colour crop, then the cleaned line with the positions of the machine reading)", f1)
+    _text(ImageDraw.Draw(head), (6, 4), f"p{page:03d} l{lid:02d}   colour crop; cleaned line with the stretch of each token; then one row per token", f1)
     rows.append(head)
     if colour is not None:
         if colour.width > W:
             colour = colour.resize((W, int(colour.height * W / colour.width)))
         rows.append(colour)
     spans = line.get("spans") or []
-    lim = Image.new("RGB", (W, clean.shape[0] + 34), "white")
+    ext = extents(spans, clean.shape[1])
+    lim = Image.new("RGB", (W, H + 34), "white")
     lim.paste(Image.fromarray(255 - clean).convert("RGB"), (6, 0))
     d = ImageDraw.Draw(lim)
-    for k, (tok, x0, x1, _) in enumerate(spans, 1):
+    for k, ((tok, x0, x1, _), (a, b)) in enumerate(zip(spans, ext), 1):
         col = (200, 0, 0) if k % 2 else (0, 0, 200)
-        y = clean.shape[0] + 3 + 5 * (k % 2)
-        d.line([(6 + x0, y), (6 + max(x1, x0 + 4), y)], fill=col, width=3)
-        _text(d, (6 + x0, clean.shape[0] + 12), str(k), f2, fill=col)
+        y = H + 3 + 5 * (k % 2)
+        d.line([(6 + a + 2, y), (6 + max(b - 2, a + 6), y)], fill=col, width=3)
+        _text(d, (6 + a + 2, H + 12), str(k), f2, fill=col)
     rows.append(lim)
     conf = line.get("confusion") or []
     ev = line.get("evidence_hyp") or line.get("evidence") or []
-    for k, (tok, x0, x1, _) in enumerate(spans, 1):
+    EH = int(H * scale)
+    for k, ((tok, x0, x1, _), (a, b)) in enumerate(zip(spans, ext), 1):
         w, p, alts = conf[k - 1] if k - 1 < len(conf) else (tok, None, [])
         cands, have = [(w, p, "reading")], {w.strip(PUNCT)}
-        for a, q in alts:                      # other readings of the n-best list (single words only)
-            ac = a.strip(PUNCT)
-            if a != "∅" and " " not in a and "¤" not in a and ac and ac not in have and len(cands) <= max_alts:
+        for al, q in alts:                     # other readings of the n-best list (single words only)
+            ac = al.strip(PUNCT)
+            if al != "∅" and " " not in al and "¤" not in al and ac and ac not in have and len(cands) <= max_alts:
                 cands.append((ac, q, "n-best")); have.add(ac)
         # words of the candidate vocabulary that fit this position best optically (no language model)
         e = ev[k - 1] if k - 1 < len(ev) and ev[k - 1].get("tok") == tok else None
-        for a, q in (e or {}).get("alts", [])[:4]:
-            if a not in have and q > 0.05 and len(cands) < max_cands:
-                cands.append((a, q, "optical")); have.add(a)
+        for al, q in (e or {}).get("alts", [])[:4]:
+            if al not in have and q > 0.05 and len(cands) < max_cands:
+                cands.append((al, q, "optical")); have.add(al)
         cands = cands[:max_cands]
+        # the ink of this position, enlarged like the known outlines
+        ia, ib = max(0, a - 6), min(clean.shape[1], b + 6)
+        ink = _crop(clean[:, ia:ib][:, :300], scale)
         cells = []
         for word, q, src in cands:
             core = word.strip(PUNCT)
-            ex = bank.exemplars(core, n_ex, not_page=page) if core and core != "¤" else []
-            ims = [bank.image(r) for r in ex]
-            wid = 170 + sum(max(min(i.shape[1], 220), 118) + 8 for i in ims)
-            cell = Image.new("RGB", (max(wid, 250), 96 + 22), "white")
+            ex = bank.exemplars(core, n_ex if src == "reading" else 2, not_page=page) if core and core != "¤" else []
+            ims = [_crop(bank.image(r)[:, :200], scale) for r in ex]
+            wid = 190 + sum(max(i.width, 120) + 8 for i in ims)
+            cell = Image.new("RGB", (max(wid, 260), EH + 22), "white")
             dc = ImageDraw.Draw(cell)
-            _text(dc, (4, 24), word[:15], f1)
-            _text(dc, (4, 52), f"{src}" + (f"  {q:.2f}" if q is not None else ""), f2, fill=(90, 90, 90))
+            _text(dc, (4, 30), word[:16], f1)
+            if len(word) > 16:
+                _text(dc, (4, 54), word[16:32], f1)
+            _text(dc, (4, 82), f"{src}" + (f"  {q:.2f}" if q is not None else ""), f2, fill=(90, 90, 90))
             note = "formula" if core == "¤" else ("no known outline" if core and not ex else ("" if core else "punctuation"))
             if note:
-                _text(dc, (4, 74), note, f2, fill=(150, 80, 0))
-            x = 170
+                _text(dc, (4, 104), note, f2, fill=(150, 80, 0))
+            x = 190
             for r, im in zip(ex, ims):
-                im = im[:, :220]
-                cell.paste(Image.fromarray(255 - im).convert("RGB"), (x, 0))
-                _text(dc, (x, 98), r["id"][10:], f2, fill=(90, 90, 90))
-                x += max(im.shape[1], 118) + 8
+                cell.paste(im, (x, 0))
+                _text(dc, (x, EH + 2), r["id"][10:], f2, fill=(90, 90, 90))
+                x += max(im.width, 120) + 8
             cells.append(cell)
-        row = Image.new("RGB", (max(W, 50 + sum(c.width + 14 for c in cells)), 96 + 26), "white")
+        row = Image.new("RGB", (max(W, 60 + ink.width + 30 + sum(c.width + 14 for c in cells)), EH + 30), "white")
         dr = ImageDraw.Draw(row)
-        _text(dr, (6, 34), f"{k}", f1, fill=(200, 0, 0) if k % 2 else (0, 0, 200))
-        x = 44
+        col = (200, 0, 0) if k % 2 else (0, 0, 200)
+        _text(dr, (6, EH // 2 - 12), f"{k}", f1, fill=col)
+        row.paste(ink, (44, 0))
+        dr.rectangle([43, 0, 44 + ink.width, EH], outline=col, width=1)
+        _text(dr, (44, EH + 4), "ink at this position", f2, fill=col)
+        x = 44 + ink.width + 24
         for c in cells:
             row.paste(c, (x, 0)); x += c.width + 14
-            dr.line([(x - 8, 6), (x - 8, 110)], fill=(190, 190, 190), width=1)
+            dr.line([(x - 8, 6), (x - 8, EH + 14)], fill=(190, 190, 190), width=1)
+        dr.line([(0, EH + 28), (row.width, EH + 28)], fill=(225, 225, 225), width=1)
         rows.append(row)
     Wm = max(r.width for r in rows)
     out = Image.new("RGB", (Wm, sum(r.height + 4 for r in rows)), "white")
