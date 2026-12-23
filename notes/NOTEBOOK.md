@@ -351,3 +351,41 @@ reading between one-line and 16-line batches (CER 0.903 vs 0.896 at that checkpo
 Stand-alone inference (`autoalign.line_logprobs`) now runs one line per pass so that a reading is
 a function of the line image alone.  A masked normalisation would remove the effect at the
 source; not changed now because it would invalidate the running model.
+
+### Auxiliary data: lines only vs lines + dictionary words + synthetic lines
+`b3_linesonly` (same start and schedule as `b3_hand`, but only Bernays lines) against `b3_hand`
+(64 % of the steps on Bernays lines, 16 % Ruess dictionary words, 20 % synthetic lines from
+Ruess outlines); dev CER by epoch:
+
+| epoch | 5 | 10 | 15 | 20 | 25 |
+|---|---|---|---|---|---|
+| `b3_hand` | 0.889 | 0.857 | 0.831 | 0.811 | 0.773 |
+| `b3_linesonly` | 0.892 | 0.863 | 0.815 | 0.762 | 0.721 |
+
+At equal steps the lines-only run is about five epochs ahead; at equal numbers of *Bernays-line*
+steps `b3_hand` is ahead (0.656 after 2,560 line steps against 0.721 after 2,500).  So the
+auxiliary material does carry information about his hand, it is just a less efficient use of a
+step than a real line.  Lines-only was stopped at epoch 25 (dev set too small to say more, and
+the open question — which of the two overfits first — is better answered with the next step).
+
+### Second-pass check of the alignment
+Nine dev/test pages aligned again, blind, by other readers: 1,536 of 1,539 tokens on the same
+line (99.8 %), 191 of 192 line kinds equal (`scripts/align_agreement.py`, `reports/alignment.md`).
+A random sample of four partly transcribed pages is being repeated as well.
+
+### Word bank from forced alignment, and cut-and-paste lines
+Already at dev CER 0.70 (epoch 35 of `b3_hand`) the forced alignment of a transcribed line puts
+the words on the right outlines (inspected on pp. 60 and 100: repeated words get the same
+outline, e.g. "Subjekte"/"Subjekt", "angegeben" twice).  Alignment with known text needs much
+less than recognition does.  First bank from the epoch-50 weights, training pages only:
+6,413 crops of 1,847 token types (`data/wordbank_b3a`).  The best-scored crops of a frequent
+word are consistent (formel, nicht, Aussagenkalkül, wir, Formeln, also, Regel inspected); the
+worst-scored third contains misalignments and is dropped; crops next to formulas used to
+swallow part of the formula because the formula placeholder is emitted on a single frame — the
+cut next to a formula is now the gap nearest to the word.
+
+`b4_bank`: `b3_hand`'s epoch-55 weights, plus cut-and-paste lines (real crops arranged in the
+order of sentences from the in-domain language-model text, held-out pages excluded) in 28 % of
+the steps.  Purpose: every word in many new contexts, which the 1,141 real training lines
+cannot give (each real line is seen about 80 times in a run).  `b3_hand` keeps running for
+comparison.  The loop model → alignment → bank → model can be repeated with better crops.

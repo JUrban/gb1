@@ -1,0 +1,37 @@
+# page 26 (block [26]) -- aligned by hand (Claude), independent second pass, 2026-12-23
+# tokens 27-35 ("Inserted from the next page: Ableitung von ... aus ...: <gap>") are written on p. 27 -> not assigned
+# everything below the insertion arrow (lines 15-33) is not in the token list
+0 X            # page number "26."
+1 0-7          # ". Ableitung von A->A'' aus :" ... "sofern man (A->B)->(B'->A')"
+2 8,13,9-12    # "(A->A')->A' ." , brace (13) , "zur Verfügung hat ."
+3 15-17        # "über abgeleitete Regeln"; the image also holds the long dividing rule drawn across the page
+4 14           # "Bemerkung" (segmented apart from the rest of the heading) with the underline of the heading
+5 21,18        # left B->(A->B), right fraktur A->B
+6 19           # fraktur B->C (its underline is in the image of line 7)
+7 22,20        # left (A->B)->(B'->A'), right fraktur A->C under its bar
+8 X            # inference bar under line 7 (the \underline of token 22)
+9 23
+10 24
+11 X           # detached double overline of the last A of line 12 (part of token 25)
+12 25          # its last A lost the double overline to line 11
+13 X           # inference bar (the \underline of token 25) and the full stop after token 26
+14! 26         # image shows only "-> A''"; the first A of the formula is in neither line image
+15 F           # "(B->A)": right half of the underlined heading of line 16
+16 U           # shorthand "aus" + "(A'->B')->", underlined: heading "aus (A'->B')->(B->A)"
+17 U           # shorthand (4 outlines) ": B'->(B->A) ," + a struck-out "B..."
+18 X           # stray piece of the overline of the last A'' of line 19
+19 U           # shorthand (2 outlines) ": A''->(A'->A'')."
+20 F           # (A'->A'')->(A''->A)
+21 X           # inference bar
+22 F           # A''->(A''->A)
+23 F           # (A->(A''->A)) -> (A''->A)
+24 X           # inference bar (with bits of the neighbouring formulas)
+25 F           # A''->A .
+26 U           # shorthand (2 outlines) + "A'''->A' ."
+27 F           # (A'''->A')->(A->A'')
+28 X           # inference bar (with the opening parenthesis of line 27)
+29 F           # A->A''
+30 U           # (A->B)->(A''->B'') followed by a shorthand remark ending "I 4)."
+31 F           # (A''->B'')->(B'->A')
+32 X           # inference bar
+33 F           # (A->B)->(B'->A'), cut at the lower edge of the photograph

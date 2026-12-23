@@ -158,12 +158,14 @@ class BankLines:
     language-model text; words without a crop are taken from the Ruess
     dictionary outlines, or skipped (the target text contains exactly what is drawn)."""
 
-    def __init__(self, bank="/project/data/wordbank", sentences=None, ruess: SynthLines | None = None, min_logp=-1.2,
-                 words=(1, 12), max_w=1400, aug=1.0, seed=0, ruess_prob=0.5):
+    def __init__(self, bank="/project/data/wordbank", sentences=None, ruess: SynthLines | None = None, min_logp=None,
+                 words=(1, 12), max_w=1400, aug=1.0, seed=0, ruess_prob=0.5, drop_worst=0.3):
         recs = [json.loads(l) for l in open(f"{bank}/index.jsonl", encoding="utf-8")]
+        if min_logp is None:        # relative to the bank: drop the worst-aligned crops (the scale of the scores depends on the model)
+            min_logp = float(np.quantile([r["logp_char"] for r in recs], drop_worst))
         self.bank = {}
         for r in recs:
-            if r["logp_char"] < min_logp or (r["x1"] - r["x0"]) < 6:
+            if r["logp_char"] < min_logp or (r["x1"] - r["x0"]) < 6 or r.get("approx"):
                 continue
             self.bank.setdefault(r["tok"], []).append(f"{bank}/img/{r['id']}.png")
         self.sents = [s for s in (sentences or []) if len(s) >= 1]
@@ -242,7 +244,7 @@ class BankLines:
                     texts[-1] += txt[1:]
                 else:
                     texts.append(txt.lstrip("\x00"))
-                x += w + int(rng.uniform(0, 16) if rng.random() > 0.1 else rng.uniform(16, 50))
+                x += w + int(rng.uniform(3, 26) if rng.random() > 0.1 else rng.uniform(26, 60))
         if not texts:
             return self.make(rng, nprng)
         img = canvas[:, : min(self.max_w, x + 4)].astype(np.uint8)

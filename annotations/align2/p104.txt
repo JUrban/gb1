@@ -1,0 +1,26 @@
+# page 104 (block [104]) -- aligned by hand (Claude), independent second pass, 2026-12-23
+0 X            # page number "104."
+1! 0-6         # image also holds the bracket of the page number and a struck-out sign between "ableitbar" and "aus"; no full stop visible after "Aussonderungsaxiom" (token 7 left unassigned)
+2 8-15
+3 U            # "(u)(A(u) -> y e u)" + three shorthand outlines + ":" (gap 16)
+4 U            # shorthand (4 outlines, ":") + "(Ex)(y)[y e x ~ y e a & (u)(A(u)" (gap 16)
+5 F            # "-> y e u)]": end of the formula of line 4, written below its right end
+6 F            # A(a) -> [b e a & (u)(A(u) -> b e u)
+7 F            # ~ (u)(A(u) -> b e u)]
+8 17-28
+9! 29-30       # a struck-out outline before "Unendlichkeitsaxiom :" has no token
+10 F           # (Ex){(Ey)(z) not(y e z) & y e x)   (gap 31)
+11 F           # & (y)(y e x -> (Ez)[(u)(u e z ~ u = y) & (z e x)])}
+12 32-35       # "Axiome erster Stufe !"
+13 F           # underline of line 12 and "0 ," = start of the list "0, (0), ..." of line 14 (gap 36)
+14 U           # "(0), ..." + shorthand (5 outlines)
+15 U           # shorthand with a quoted word and an interlinear addition; fraktur D at the right end
+16 U           # struck-out sign, quoted shorthand, "a : ,,(a)'' ."
+17 F           # (a) =/= 0 .   (a) = (b) -> a = b .
+18 F           # A(0) & (x)(y)[A(x) & (z)(z e y ~ z = x) -> A(y)] with "& Z(x)" inserted below
+19 F           # long arrow "->" leading to line 20
+20 F           # (Z(a) -> A(a))
+21 38-40       # "(heuristisch)" written above the line start, led in by a swoosh after "Dann"
+22 37,41-54    # "Dann" , swoosh of the insertion (line 21) , ": Wir betrachten ... Eigenschaft A"
+23 55-62
+24 X           # lower edge of the leaf, no writing

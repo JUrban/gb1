@@ -1,0 +1,33 @@
+# page 33 (block [33]) -- aligned by hand (Claude), independent second pass, 2026-12-23
+0 X            # page number "33."
+1 X            # bracket stroke around the page number
+2! 0-1         # "Beispiel:" + formula "a b -> u" = first premise of the untranscribed figure (gap 2)
+3 F            # c d -> v
+4 F            # p q u v -> w
+5 X            # inference bar
+6 F            # a b c d p q -> w
+7 F            # a b -> u
+8 F            # c d -> v
+9 F            # p q -> p
+10 F           # p q -> q
+11 F           # p q u v -> w
+12 X           # inference bar
+13 F           # a b c d p q -> w .
+14 3-6         # "Vermehrung trivialer Obersätze :"
+15 F           # a b -> r
+16 F           # b c -> s
+17 F           # r s -> r
+18 X           # inference bar
+19 F           # a b c -> r
+20 U           # (cancelled?) sign + "a b c -> r", then a struck-out passage: shorthand + "a b -> r" + c (all in gap 7)
+21 U           # four shorthand outlines + "a b c -> a" (gap 7)
+22 F           # a b c -> b
+23 F           # a b -> r
+24 X           # inference bar
+25 F           # a b c -> r
+26 8-9         # "Hier konnte"
+27 10-19       # token 19 is written "a b c -> r" in the manuscript (transcription: a b -> r)
+28 20-33       # a colon-like pair of dots before "abzuleiten" has no token
+29 34-46
+30! 47-59      # two layers of struck-out outlines (lower row and a cancelled interlinear replacement) for only two cancelled tokens 56-57; the final mark is a full stop (token 59 is "?")
+31 X           # curved arrow drawn under the cancelled words of line 30

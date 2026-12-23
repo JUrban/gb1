@@ -25,6 +25,7 @@ from htr.forced import word_spans  # noqa: E402
 
 ROOT = "/project"
 PX_PER_FRAME = 2
+FORMULA = "¤"
 
 
 def cut_columns(img: np.ndarray, spans, px=PX_PER_FRAME):
@@ -39,8 +40,11 @@ def cut_columns(img: np.ndarray, spans, px=PX_PER_FRAME):
         # prefer a real gap; among minima take the one closest to the middle
         m = seg.min()
         cand = np.nonzero(seg <= m + 0.15)[0]
-        mid = (hi - lo) / 2
-        cuts.append(lo + int(cand[np.argmin(np.abs(cand - mid))]))
+        # a formula is one placeholder symbol whose emission can lie anywhere inside it,
+        # so next to a formula the cut is the gap nearest to the word, not the middle one
+        fa, fb = a["tok"].startswith(FORMULA), b["tok"].startswith(FORMULA)
+        target = 0 if (fb and not fa) else (hi - lo) if (fa and not fb) else (hi - lo) / 2
+        cuts.append(lo + int(cand[np.argmin(np.abs(cand - target))]))
     cuts.append(W)
     return cuts
 

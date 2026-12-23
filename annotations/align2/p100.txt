@@ -1,0 +1,24 @@
+# page 100 (block [100]) -- aligned by hand (Claude), independent second pass, 2026-12-23
+# lines 1-8 = untranscribed opening passage (gap 0)
+0 X            # page number "100."
+1! U           # bracket under the page number + a long rising stroke with hook that looks like the first shorthand outline of the row of line 2 (untranscribed)
+2 U            # shorthand + Phi(a,b,c), Psi(a,b), X(a)
+3 U
+4 U            # shorthand + Phi_1(k,l,m), Psi_1(k,l), X_1(k)
+5 U
+6 U
+7 U
+8 U            # Phi_1, Psi_1, X_1 + shorthand
+9 1-5          # heading "Satz über Erfüllbarkeit im Endlichen" (a full stop follows, no token)
+10 X           # underline of the heading
+11 6-16
+12 17-29
+13 30,34-46    # "des einstelligen Prädikatenkalküls" (31-33) is inserted from below: brace = line 14, words at the start of line 15
+14! 31         # insertion brace pointing up between "Formel" and "ist" of line 13; the only text in this image is the tiny tick "des" at its lower left
+15 32-33,47-55 # starts with the inserted "einstelligen Prädikatenkalküls" (under the brace of line 14; belongs after "Formel" of line 13)
+16 56-62
+17 63-70
+18 71-78       # a full stop after k has no token; no full stop visible after Omega (token 79 left unassigned)
+19! 80         # first outline of the row of line 20, segmented apart; unsure whether "Mögliche" is this outline alone or also the first outline of line 20
+20 81-90       # a full stop after 2^k has no token; "für" written low between "Erfüllbarkeit" and "einen"
+21 91-94       # lower edge of the photograph cuts the line ("Individuen-" partly lost)
