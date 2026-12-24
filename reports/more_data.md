@@ -119,10 +119,12 @@ lines are added to the training data.  Bernays's four dev pages (314 scored word
 | Bernays only, seed 3 | 0.188 | 0.329 | 0.236 | 0.755 | 0.227 | 0.576 | 0.672 | 0.872 |
 | + 1,170 Faulhaber lines, seed 1 | 0.180 | 0.281 | 0.207 | 0.796 | 0.364 | 0.606 | 0.688 | 0.913 |
 | + 2,697 Faulhaber lines, seed 1 | 0.172 | 0.286 | 0.219 | 0.780 | 0.227 | 0.545 | 0.734 | 0.897 |
+| + 2,697 Faulhaber lines, seed 2 | 0.170 | 0.281 | 0.219 | 0.780 | 0.273 | 0.576 | 0.703 | 0.897 |
 
-On these four pages both two-hand runs are ahead of all three Bernays-only runs after decoding;
-the raw reading improves with the amount of Faulhaber data (0.185 → 0.180 → 0.172).  The pages
-are too few to rank the two-hand runs against each other (one word is 0.3 points).
+On these four pages all three two-hand runs are ahead of all three Bernays-only runs, before and
+after decoding; the raw reading improves with the amount of Faulhaber data (0.185 → 0.180 →
+0.172), and the second seed of the larger run repeats the first (0.170, 0.281).  The pages are
+too few to rank the two-hand runs against each other (one word is 0.3 points).
 
 **Test pages.**  The candidate was fixed before looking: the two-hand model with the most data.
 Six test pages, read blind, 99 lines, 778 tokens; paired bootstrap over lines
@@ -205,11 +207,18 @@ pre-training).
 | Bernays + dictionary | 0.185 | 0.803 |
 | Bernays + 1,170 Faulhaber lines + dictionary | 0.180 | 0.379 |
 | Bernays + 2,697 Faulhaber lines + dictionary | 0.172 | 0.311 |
-| 2,697 Faulhaber lines + dictionary, no Bernays material | *running* | *running* |
+| 2,697 Faulhaber lines + dictionary, no Bernays material | 0.611 | 0.238 |
 
 The first row is a recogniser of one hand; the third reads two hands with one set of weights and
-is better at the first hand than the specialist was.  The last row will say how much of the
-reading carries over to a hand that was never seen.
+is better at the first hand than the specialist was.
+
+The first and last rows are the honest measure of generality: a recogniser reads a hand it has
+never seen at a character error of 0.6–0.8, in either direction.  One training hand does not make
+a reader of the script, and two hands make a reader of those two.  That agrees with the
+literature on writer-independent recognition, where independence comes from the number of
+writers.  What the second hand does buy is a better reader of the first, and a model that needs
+only a few transcribed pages of a third hand to be brought to it (the diaries went from 0.80 to
+0.59 with 226 lines and to 0.38 with 1,170).
 
 ## What is next
 

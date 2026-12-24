@@ -1148,3 +1148,29 @@ and posteriors as before.  Round 4 (`--reuse r3`, model `f2_joint_r2_s1`) runnin
 Plan: `f2_joint_r3_s1` (6,709 lines) starts when the GPU is free, as queued; a run with the
 round-4 lines follows in the second slot.  Together with the earlier runs that gives the curve
 0 / 1,170 / 2,697 / 6,709 / ~25,000 Faulhaber lines.
+
+### Second seed of the two-hand recipe; a model that never saw Bernays (24 Dec, 10:05)
+Both runs of 07:15 finished at 10:02.
+
+| run | Bernays dev: raw CER | decoded WER | decoded CER | oracle WER | recall | Faulhaber check: raw CER | decoded WER |
+|---|---|---|---|---|---|---|---|
+| two hands r2, seed 1 (candidate) | 0.172 | 0.286 | 0.145 | 0.219 | 0.780 | 0.311 | 0.545 |
+| two hands r2, seed 2 | 0.170 | 0.281 | 0.139 | 0.219 | 0.780 | 0.324 | 0.565 |
+| Faulhaber r2 + dictionary only, from scratch (`f4_fhonly_r2_s1`) | 0.611 | 0.831 | 0.546 | 0.795 | 0.401 | 0.238 | 0.435 |
+
+* **The gain repeats.**  Two seeds of the two-hand recipe: raw CER 0.172 / 0.170, decoded WER
+  0.286 / 0.281, against 0.185 / 0.183 / 0.188 and 0.302 / 0.329 / 0.329 for the three
+  Bernays-only seeds.  The two groups do not overlap on either figure.
+* **Leave one hand out.**  A recogniser that has seen Faulhaber and the dictionary but no line of
+  Bernays reads Bernays at a raw CER of 0.61 (40 % of the words after decoding with the logic
+  language model).  The reverse direction (Bernays-trained, reading Faulhaber) was 0.80.  With
+  **one** training hand the reading does not carry over to a new hand to a useful degree — which
+  is what the literature says about writer independence (it comes from many writers), and it
+  bounds what can be claimed: the two-hand model is a reader of *these two* hands, plus whatever
+  general features the second hand taught it.  For a third hand it would need a few transcribed
+  pages of that hand, as it did here.
+* The Faulhaber-only model is clearly the better diary reader (0.238 against 0.311): in the joint
+  runs the diary lines share the batches with Bernays, the word bank and the dictionary.  For the
+  alignment of new diary pages a diary specialist would therefore pair more lines; noted for the
+  next round (the sure pairs have agreed between all rounds, so this is a matter of yield, not of
+  correctness).
