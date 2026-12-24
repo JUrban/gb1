@@ -974,3 +974,15 @@ Interim figures of the joint run (`f2_joint_r1a_s1`, 1,170 Faulhaber lines):
 * printed reader (Rheingruber) with the general language model: share of raw words that are real
   words 0.634 against 0.588 for the production model; lines such as "gibt wo im kein mangel droht
   freigebig ist …" begin to appear, still far from usable machine labels.
+
+### Alignment round 2 (24 Dec, 00:10)
+With the joint run's state at epoch 110: 4,549 pairs of 5,004 text lines; pair cost falls further.
+Sure pairs shared with round 1b: 3,803, same text line in 3,799 (four differ).
+Selected (post ≥ 0.8, cost ≤ 5, clean): 2,294 training lines at longhand < 0.4; **2,697 lines /
+41,612 words at longhand < 0.6** (taken: Bernays writes names and Latin in longhand too);
+3,128 with no limit on longhand.  From 180 scans, 14 volumes (10015: 1,419, 10003: 634,
+10016: 261, 10001: 102, 09265: 67, supplements 79, 1947–51: 118).  371 lines fall on check scans;
+`check_v1` (162 lines) stays the yardstick, a larger `check_v2` can be cut from these later.
+
+Next run `f2_joint_r2_s1`: production recipe + these 2,697 lines at weight 0.75 (so that about
+half of the real lines drawn are Faulhaber's), queued to start when `f2_joint_r1a_s1` ends.

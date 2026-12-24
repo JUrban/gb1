@@ -20,8 +20,8 @@ boot)          # production model continued with the Faulhaber lines of round $2
   $PY src/htr/train.py --out models/f1_boot_$2 --init models/final/best.pt --epochs 40 --bs 24 --lr 2e-4 --wd 0.01 --drop 0.1 --aug 0.8 --ema 0.999 \
      --extra data/ruess/train_AB.jsonl:0.03 --extra data/fh/train_$2.jsonl:2.0 --steps-per-epoch 100 --seed 1 --eval-every 5 --warmup 0.05 \
      --synth 0.35 --mem-frac 0.6 --bank data/wordbank_b4a --bank-prob 0.8 ;;
-joint)         # production recipe + Faulhaber lines of round $2, seed $3
-  $PY src/htr/train.py --out models/f2_joint_$2_s$3 $RECIPE --extra data/ruess/train_AB.jsonl:0.03 --extra data/fh/train_$2.jsonl:1.0 --seed $3 ;;
+joint)         # production recipe + Faulhaber lines of round $2, seed $3 [, weight per line $4, default 1]
+  $PY src/htr/train.py --out models/f2_joint_$2_s$3 $RECIPE --extra data/ruess/train_AB.jsonl:0.03 --extra data/fh/train_$2.jsonl:${4:-1.0} --seed $3 ;;
 signs)         # production recipe with sign-level targets, seed $2 [extra arguments]
   s=$2; shift 2; $PY src/htr/train.py --out models/s1_signs_s$s $RECIPE --extra data/ruess/train_AB.jsonl:0.03 --signs --seed $s "$@" ;;
 score)         # $2 = model: dev figures, by exposure, and the Faulhaber check lines
