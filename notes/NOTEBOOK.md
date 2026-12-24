@@ -2436,3 +2436,35 @@ pages, fold hygiene, report with denominators):
 
 Shared definitions of the candidate schemes: `data/agents/_shared/schemes.py` (r0 spelling, r1 silent
 letters, r2 vowels as one class, r3 consonant skeleton, r4 r2 without inflection ending).
+
+## Decoder: what the temperature does; known context (24 Dec, 23:48)
+
+Both on folds 0 and 1 (351 lines, 2,154 tokens), replayed with the parity tuner; the first readings of
+"config" equal the stored blind readings on all 351 lines (`check_replay.py`).
+
+**Frame power, sequence power, gate** (the third review's question; its `ctc-powers.patch` applied to a
+copy of the decoder, `S/kit3/run_tune_powers.py`; tree untouched):
+
+| setting | word errors | against config (line bootstrap) | by fold |
+|---|---|---|---|
+| config: frame power 0.5 (gate follows) | 630 = 29.25 %, CER 11.85 % | | |
+| frame power 1, power 0.5 after summing paths, gate 0.5 | 645, CER 12.79 % | +0.70 (-0.35 .. +1.71) | +5 / +10 |
+| no power at all, gate 0.5 | 640, CER 12.04 % | +0.46 (-0.75 .. +1.59) | +4 / +6 |
+| frame power 0.5, gate 1 | 634, CER 12.32 % | +0.19 (-0.64 .. +1.00) | +13 / -9 |
+| frame power 0.5, gate 0.3 | 630 | 0 | 0 / 0 |
+| frame power 0.6 | 616, CER 11.71 % | -0.65 (-1.40 .. +0.09) | -11 / -3 |
+| frame power 0.6, beta 1.0 | 612, CER 11.79 % | -0.84 (-1.69 .. 0.00); page groups -1.63 .. -0.12 | -11 / -7 |
+
+The power applied to each frame is not the same as weighting the recogniser less against the
+language model: the latter (power after summing) is 15 errors and a point of character error worse
+than the former, in both folds. Flattening per frame favours readings whose probability is spread
+over many alignments, and that is what helps; the character gate does nothing measurable. None of
+the intervals excludes zero except frame 0.6 + beta 1.0 by page groups. The patch is not applied to
+the tree: the tree's setting is the better of the two kinds, and the options are not needed.
+Frame power 0.6 with beta 1.0 remains the candidate for the five-fold decision.
+
+**Known context** (`cv_tune.py`, set `{"_context": "known"}`: the context of a line is the
+transcription of the row before it, where there is one): 630 -> 626 (-0.19 points, 95 % -0.38 ..
+-0.04). Two words of trigram context across the line break are worth four words in 2,154. If rows
+next to transcribed rows are to be read better than blind ones, it will not come from the n-gram
+context; a model that sees the sentence on both sides is a different experiment (not run).
