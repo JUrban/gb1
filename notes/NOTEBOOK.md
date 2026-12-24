@@ -1929,3 +1929,39 @@ right only where the word alignment maps it onto an equal reference token.
 
 **A1** at epoch 35 of 150: raw CER 0.168 on the dev pages - where the joint runs from the old start
 ended after 150 epochs (0.163-0.167).
+
+## Retrieval as a third proposer, measured as a union; averaging over shifts does nothing (24 Dec, 15:46)
+
+**Agent "retrieval2" (Opus)** answered the second review's two questions with the new decoder and
+`lm_best` (`f2_joint_r2_s1`, 96 word errors of 420 - the same count as my own run; on the old readings its
+code returns the earlier study's 84 / 67 / 60 exactly).
+
+*Union.* The first readings lack 60 letter words. With the same spans and up to 10 alternatives per
+position the right word is offered by the 20 readings for 12, by CTC over the lexicon for 19, by encoder
+retrieval from the word bank for 29, by any of them for 36 (shuffled labels: 3); 24 are offered by nobody.
+Oracle word errors of 420 under one rule set: 20 readings 76, + lexicon 65, + retrieval 56, all three 52.
+Retrieval saves 13 on top of readings + lexicon, of which about 10 are real; the lexicon 2-4 on top of
+readings + retrieval. Words that never occur in training (16) are reachable only through the lexicon (6);
+for the 44 words that have a crop the lexicon finds nothing retrieval misses.
+
+*Confidence flag* ("the word is not among the five nearest spellings of its own span"): 27 of 47 flagged
+words are wrong (57 %; earlier 70 %, when 31 of 40 hits were simply words without a crop), against 8 % of
+the rest. At the same budget the existing calibrator finds 21 of 47 (difference +0.13, 95 % interval -0.04
+to 0.24: not established). Flag first with the calibrator as tie-break: 20 / 27 / 29 / 38 wrong among 30 /
+47 / 57 / 100 shown, against 16 / 21 / 25 / 34 for the calibrator alone. Among words that have a crop the
+flag is right 17 times in 24. A feature for the calibration when it is refitted on fold readings.
+
+So the headroom is real - a chooser that picked perfectly from the three sources would leave 52 errors
+instead of 96 - and the chooser is the open part: CTC cannot be it (the earlier study), the ink comparator
+neither (above). Candidates are the LLM re-ranking over a word network and the recogniser itself once it
+is better. Parked until the fold readings exist.
+
+**Averaging the recogniser's output over small vertical shifts and stretches of the line** (the paste test
+suggested margins are fragile; `scratchpad/tta/tta.py`; shifts of 3 rows, vertical stretch 0.94 / 1.06, new
+decoder, `lm_best`): raw CER gets slightly worse for all three models (0.164 -> 0.167-0.171, 0.163 ->
+0.166-0.169, 0.176 -> 0.176-0.179) and the word errors move without direction (87 -> 90-92, 96 -> 93-97,
+107 -> 102-105). The shifted copies are simply read worse. Dropped; the sensitivity to position is a
+matter for training.
+
+**A1** at epoch 55 of 150: raw CER 0.142 on the dev pages (0.163 at 40, 0.146 at 45). No model before
+was below 0.162.
