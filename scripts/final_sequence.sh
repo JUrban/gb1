@@ -17,6 +17,14 @@ PROD=${PROD:-models/final/best.pt}
 EXAM=${EXAM:-models/b6_all/last.pt}
 DEV=30,53,89,118
 TEST=25,45,64,85,91,113
+# Language models and reading folders.  The defaults are the ones of the edition of 23 Dec 2026; a later
+# chain sets them (see reports/more_data.md), e.g.
+#   SPLIT=models/NEW/best.pt PROD=models/NEW/best.pt LM=models/lm_best2 LM_ALL=models/lm_best_all BLIND=data/readings_blind_NEW NGRAM=data/readings_ngram_NEW
+LM=${LM:-models/lm}                    # has not seen the dev and test pages
+LM_ALL=${LM_ALL:-models/lm_all}        # all transcribed text: for the untranscribed lines of the edition
+BLIND=${BLIND:-data/readings_blind}    # dev and test pages, read blind
+NGRAM=${NGRAM:-data/readings_ngram_b5} # all pages before re-ranking
+READINGS=${READINGS:-data/readings}    # all pages, as used by the edition
 export HTR_THREADS=${HTR_THREADS:-8}
 
 case "${1:-}" in
@@ -25,20 +33,20 @@ tune)        # decoder settings on the dev pages
       --out data/eval/tune_split.json
   ;;
 read_blind)  # dev and test pages, no transcription used as context
-  $PY src/htr/read_pages.py --model $SPLIT --pages $DEV,$TEST --blind --out data/readings_blind
+  $PY src/htr/read_pages.py --model $SPLIT --pages $DEV,$TEST --blind --lm $LM --out $BLIND
   ;;
 rescore_dev) # large language model re-ranks the 20-best lists; weights chosen on dev
-  $PY src/htr/rescore.py --readings data/readings_blind --out data/readings_blind_rs --pages $DEV,$TEST --tune dev
-  $PY src/htr/read_pages.py --model $SPLIT --pages $DEV,$TEST --out data/readings_blind_rs --realign
+  $PY src/htr/rescore.py --readings $BLIND --out ${BLIND}_rs --pages $DEV,$TEST --tune dev
+  $PY src/htr/read_pages.py --model $SPLIT --pages $DEV,$TEST --lm $LM --out ${BLIND}_rs --realign
   ;;
 test)        # run once: calibration fitted on dev, evaluated on test; recognition scores of the test pages
-  R=${2:-data/readings_blind}
+  R=${2:-$BLIND}
   $PY src/htr/score.py --readings $R --pages dev  --out reports/data/score_dev.json
   $PY src/htr/score.py --readings $R --pages test --out reports/data/score_test.json
   $PY src/htr/calibrate.py --readings $R --fit dev --test test --out reports/data/calibration_dev_to_test.json
   ;;
 calibrate)   # the calibration that is used: fitted on dev and test pages together
-  R=${2:-data/readings_blind}
+  R=${2:-$BLIND}
   $PY src/htr/calibrate.py --readings $R --fit $DEV,$TEST --out models/lm/calibration.json
   ;;
 train_prod)  # candidate production model: same recipe, all pages, lines under examination left out
@@ -59,10 +67,10 @@ train_check) # the same recipe with the dev and test pages held out: does contin
       --seed 2 --mem-frac ${MEMFRAC:-0.46} --extra data/ruess/train_AB.jsonl:0.03 --synth 0.35 --bank data/wordbank_b5 --bank-prob 0.8
   ;;
 read_all)    # every page with the production model and the language model that includes all transcribed text
-  $PY src/htr/read_pages.py --model $PROD --pages all --lm models/lm_all --out data/readings_ngram_b5
+  $PY src/htr/read_pages.py --model $PROD --pages all --lm $LM_ALL --out $NGRAM
   # re-ranking with the weights chosen on dev (config/rescore.json), then positions and optical support of the changed lines
-  $PY src/htr/rescore.py --readings data/readings_ngram_b5 --out data/readings --pages all
-  $PY src/htr/read_pages.py --model $PROD --pages all --out data/readings --realign
+  $PY src/htr/rescore.py --readings $NGRAM --out $READINGS --pages all
+  $PY src/htr/read_pages.py --model $PROD --pages all --lm $LM_ALL --out $READINGS --realign
   ;;
 examine)     # wordings in question: only lines on the dev and test pages are examined out of sample (split model)
   $PY src/htr/compare.py --model $EXAM  --table annotations/examine/conjectures.tsv --out reports/data/conjectures.json
