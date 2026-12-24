@@ -1810,3 +1810,34 @@ fold readings and, once, to the test pages.
 Adopted: `src/htr/decode.py` has `temp` and `final_space`; `config/decoder.json` "best" = alpha 0.9,
 beta 1.5, beam 192, look-ahead, 10 symbols, temp 0.5, no final space (the old values under "previous").
 Fixed on the way: `buckets.py` passed the whole settings file as decoder arguments.
+
+## Pre-training on the diaries finished; second dictionary extracted (24 Dec, 15:06)
+
+**`p1_fh_r6z_s1`** (10 M, no Bernays material, 49,275 diary lines at 1.35 x + the Ruess dictionary, 200
+epochs = 21,600 optimiser steps, 2 h 44 min; the last ten epochs idle because of the schedule defect
+noted above). Final checkpoint, raw reading without language model:
+
+| read | CER | WER |
+|---|---|---|
+| Faulhaber check lines (`check_v1z`, 162 lines, scans never trained on) | **0.162** | 0.410 |
+| the diary specialist on 2,697 lines (`f4_fhonly_r2_s1`, `check_v1`) | 0.238 | |
+| the two-hand models (`f2_joint_r2/r3`) | 0.31 / 0.30 | |
+| Bernays dev pages, never seen | 0.572 | |
+| Schmitt check lines, never seen | 0.514 | 0.865 |
+
+Eighteen times more lines of the same hand take that hand from 0.238 to 0.162. For hands it has not seen
+it moves little: Schmitt 0.543 -> 0.514, Bernays about 0.57 (the 2,697-line specialist: 0.48-0.49 on
+other Bernays lines at the old size, not comparable line for line). One hand, however much of it, does
+not make a general reader; the question A1 answers is whether it makes a better start for Bernays.
+
+**A1 started 15:02**: production recipe (150 epochs, word bank, dictionary) from this checkpoint with the
+diary lines mixed in at weight 0.04 (`models/f2_joint_a1_p1r6z_s1`), alone on the GPU.
+
+**Schiff's dictionary (agent "schiff", Opus)**, from the scans in `/project/Schiff`: 18,833 outline
+records from 16,851 headword entries; **8,845 pairs of grade A/B** (8,204 distinct words, 4,876 of them
+not among the Ruess A/B words; 511 Vienna and 516 Dresden forms marked). Checked by eye by the agent:
+1 wrong word in 167 random A/B pairs, 4 wrong outline cuts; 0 wrong in 109 reference entries (thresholds
+were set looking at these, so slightly optimistic). About 31 of the book's 280 pages are missing from the
+scans (Hofmann to Lehrerstelle). No OCR engine: headwords were read with character models fitted on 767
+hand-labelled rows. Of 30 words compared with Ruess about 24 have the same shape. Files: `data/schiff/`
+(`train_AB_s.jsonl` for `--extra`, `train_s.jsonl` for `--synth-jsonl`). Not used in training yet.
