@@ -1030,3 +1030,39 @@ Page 30 read blind with `s1_signs_r1a_s1`: readings come out in words, with n-be
 confusion sets and word spans as before ("man kann beweisen, dass es keine endliche wertung gibt,
 der das" for "… gibt, der art dass").  So the later stages (re-ranking, calibration, review sheets,
 edition) get the same kind of input as from a spelling model.
+
+### The larger pair of runs; what the dev pages can and cannot tell (24 Dec, 07:30)
+(Session was cut off around 02:00; both runs finished by themselves.  GPU idle 04:30–07:15.)
+
+| run | Faulhaber lines | Bernays dev: raw CER | decoded WER | decoded CER | oracle WER | recall | Faulhaber check: raw CER | decoded WER |
+|---|---|---|---|---|---|---|---|---|
+| Bernays only, seeds 1–3 | 0 | 0.185 / 0.183 / 0.188 | 0.302 / 0.329 / 0.329 | 0.153 / 0.163 / 0.156 | 0.241 / 0.241 / 0.236 | 0.755 / 0.752 / 0.755 | 0.803 | — |
+| two hands, spelling | 1,170 | 0.180 | 0.281 | 0.149 | 0.207 | 0.796 | 0.379 | 0.658 |
+| two hands, sign-level | 1,170 | (0.168) | 0.271 | 0.134 | 0.181 | 0.793 | (0.353) | 0.612 |
+| two hands, spelling | 2,697 | **0.172** | 0.286 | 0.145 | 0.219 | 0.780 | **0.311** | **0.545** |
+| two hands, sign-level | 2,697 | (0.170) | 0.305 | 0.147 | 0.212 | 0.777 | (0.313) | 0.553 |
+
+(raw figures in brackets are counted on the shortened forms and not comparable with the others)
+
+* **Second hand: yes.**  All four two-hand runs beat the mean of the Bernays-only runs after
+  decoding (WER 0.286 on average against 0.320; recall 0.787 against 0.754), three of the four beat
+  the best of them.  Raw CER on the manuscript falls with the amount of Faulhaber data:
+  0.185 → 0.180 → 0.172.
+* **More Faulhaber lines: clear on the diaries** (raw CER 0.379 → 0.311, decoded WER 0.658 → 0.545
+  on 2,575 words), **not resolvable on the four dev pages** after decoding (0.281 → 0.286).
+* **Sign-level targets: no reliable difference.**  Ahead with 1,170 lines (0.271 / 0.281; diaries
+  0.612 / 0.658), behind or level with 2,697 (0.305 / 0.286; diaries 0.553 / 0.545).  The hint of
+  01:45 did not repeat.  Kept in the code, not adopted: the simpler scheme is as good.
+* `tune.py` is not aware of the sign scheme (it builds its own decoder); its figures for a
+  sign-level model (WER 0.317–0.343) are not valid — guarded now with an error.  For the spelling
+  two-hand model (1,170 lines) the grid says alpha 1.2 / beta 3.0: WER 0.269 against 0.281 at the
+  production settings — four words; settings left as they are.
+* The dev pages (314 scored words, one word = 0.3 points) cannot rank the four two-hand models.
+  **Rule fixed before looking at the test pages:** the candidate is the two-hand model in the
+  production's own scheme with the most data, `f2_joint_r2_s1` (best raw CER on the manuscript,
+  best figures on the diaries).  It is read blind on the six test pages once and compared with the
+  production model's stored figures for the same stage (`reports/data/score_test_ngram.json`:
+  raw CER 0.190, WER 0.341, recall of seen words 0.737, of unseen 0.244).
+* Started 07:15: `f2_joint_r2_s2` (second seed of the candidate's recipe) and `f4_fhonly_r2_s1`
+  (no Bernays line, no Bernays word image, no earlier model: Faulhaber lines + dictionary from
+  scratch — read on the Bernays dev pages this is the leave-one-hand-out figure).

@@ -55,6 +55,9 @@ def main():
     args = ap.parse_args()
     pages = DEV_PAGES if args.pages == "dev" else TEST_PAGES if args.pages == "test" else [int(x) for x in args.pages.split(",")]
     model = load_model(args.model)
+    from htr.charset import signs_on
+    if signs_on():
+        sys.exit("tune.py builds its decoder for spelling targets; a sign-level model needs htr.decode.load_decoder (Members) - not supported here")
     items = bernays_items(pages=pages, include_approx=True, include_formula_only=False)
     items.sort(key=lambda it: (it["page"], it["line"]))
     _G["lps"] = [x.cpu().numpy() for x in line_logprobs(model, [it["img"] for it in items])]
