@@ -1875,3 +1875,57 @@ each read with its adapted language model as soon as it is trained; then the lar
 550 nominal epochs, about 59,000 steps). Fold readings first because they unblock the work that needs
 930 lines instead of 61: re-tuning of decoder, re-ranking and calibration, the verifier, the comparison of
 training options.
+
+## The reviewer's ink comparator and the paste test; smaller checks (24 Dec, 15:29)
+
+**Agent "verifier" (Opus)** took the second review's two proposals to our data.
+
+*Learned ink comparator* (57 weights on regional gradient and ink-distribution distances, fitted with our
+page folds; 3,038 word-bank queries, gallery and weights from the other folds):
+
+| first choice | right of 3,038 | true spelling has 1-2 examples (482) |
+|---|---|---|
+| nearest example by ink descriptors | 1,717 (56.5 %) | 210 |
+| + learned comparator | 1,837 (60.5 %) | 238 |
+| encoder retrieval (our recogniser's features), top 1 | **2,184 (71.9 %)** | 314 |
+| encoder shortlist re-ordered by the comparator alone | 1,703 (56.1 %) | 257 |
+| encoder + comparator, two fitted weights | 2,178 (71.7 %) | 316 |
+
+The reviewer's gain is real on his own shortlist, in all five folds, but stays far below the encoder, and
+on top of the encoder it adds nothing (17 fixed, 23 spoiled). On the dev pages the combinations move the
+encoder's result by -1 to +7 words of 359. Closed as a negative result: the recogniser's own features are
+the better comparator. (Optimistic throughout: bank crops were cut with the true text by a recogniser
+that saw those pages.)
+
+*Paste test*: at 29 dev places where the decoder's first choice is wrong, both words have bank crops and
+the untouched line's CTC score prefers the wrong word, a real crop of the right word was pasted into the
+span. The preference turned to the right word in 88 of 106 pasted images (22 of 29 places on average over
+crops); pasting the wrong word kept it wrong in 136 of 137. The right word's disadvantage in the original
+ink is 7.8 nats (median), pasting gains 18.9. Controls: re-pasting the same word where the reading is
+right keeps the preference in 732 of 751 images at a cost of 0.3 nats; with crops from other dev lines,
+never seen in training, the right word wins in 19 of 22 images. Moving a disputed word's ink by 3 rows
+changes the score by about 2 nats, and at 8 of 29 places such a harmless edit alone flips the preference:
+small margins are fragile. At 20 of 28 places the original ink scores nearer to the pasted wrong word than
+to the pasted right one.
+
+Reading: the recogniser is not deaf to the ink at its error places - shown a typical outline of the right
+word it reads it. What it gets wrong are Bernays's untypical outlines of a word and truly close pairs
+(dass/das). That points to variation the training has not covered (more pre-training, more hands,
+augmentation of position and size) and to context, not to another way of comparing the same pixels. It
+also supports the temperature: margins of a few nats are within what a three-row shift does.
+
+**Schmitt's geometry** for the model that knows Faulhaber at 1.35 x unsheared (200 check lines, raw CER):
+zoom 1.0 / 1.2 / 1.35 at no shear 0.517 / 0.519 / 0.530; shear -0.15 / 0 / +0.15 / +0.30 at zoom 1.0:
+0.510 / 0.517 / 0.533 / 0.575. So Schmitt's lines as cut are already like the enlarged Faulhaber lines in
+size and slant, and for a set with the sheared diary lines they need the same shear (+0.3) and no zoom.
+The 0.51 is the hand, not the geometry.
+
+**Truecasing table.** The first review's concern confirmed and closed: the table the LLM re-ranking sees
+the readings through was built from all pages, the held-out ones included. Rebuilt without the dev and
+test pages 12 of 20,015 entries change (weglassung, individuenvariable, importation, ...), so the effect
+on earlier figures is negligible; `TRUECASE_HELDOUT` sets the pages for fold readings. The other concern
+(calibration "matches a token anywhere in the line") does not hold: `calibrate.records` counts a word as
+right only where the word alignment maps it onto an equal reference token.
+
+**A1** at epoch 35 of 150: raw CER 0.168 on the dev pages - where the joint runs from the old start
+ended after 150 epochs (0.163-0.167).
