@@ -2034,3 +2034,42 @@ pages). Known weakness of this order: the two arms differ in network size *and* 
 lines, slant matched, text repaired, print and second dictionary), so a difference between them is not
 attributed; a 10 M run on the new data would separate the two (4.4 h) and follows if the difference is
 large enough to matter.
+
+## A1: fine-tuning from the diary pre-training is the big step (24 Dec, 16:52)
+
+`models/f2_joint_a1_p1r6z_s1`: the production recipe (150 epochs of about 105 steps, word bank, dictionary,
+diary lines `train_r6z` mixed in at weight 0.04), started from `p1_fh_r6z_s1` instead of the old start.
+1 h 45 min alone on the GPU. Dev pages (61 scored lines, 420 tokens, 2,671 characters):
+
+| model | raw CER | raw WER | decoded word errors (new decoder, `lm_best2`) | oracle of 20 |
+|---|---|---|---|---|
+| `b5_bank2` (production) | 0.176 | | 107 (25.5 %) | 71 |
+| `f2_joint_r2_s1` (two hands, old start) | 0.163 | | 96 (22.9 %) | 65 |
+| `p2_ft_jr2_s1` | 0.164 | | 87 (20.7 %) | 67 |
+| **A1, checkpoint chosen on the dev pages (as for all the others)** | **0.101** | 0.314 | **73 (17.4 %)**, CER 0.071 | 44 |
+| A1, last checkpoint (no selection) | 0.100 | 0.321 | 76 (18.1 %) | 42 |
+| A1, old language model `models/lm` | | | 79 | 46 |
+
+Curve of the raw CER: 0.219 after 5 epochs, 0.168 after 35 (where the old start ended after 150), 0.142
+after 55, 0.108 after 100, 0.099-0.103 over the last 20. Decoded word recall by how often the word occurs
+in training (never / 1-2 / 3-9 / 10+): 0.41 / 0.77 / 0.86 / 0.94; for `f2_joint_r3_s1` it was 0.32 / 0.64 /
+0.73 / 0.91 (old decoder). The gain is largest for the rare words - what a recogniser that knows the script
+better should show.
+
+Other hands, raw CER: Faulhaber check (`check_v1z`) 0.184 (the pre-trained model itself 0.162, the old
+two-hand models 0.30); Schmitt, never seen, 0.496 (0.514 before fine-tuning, 0.557 for the old two-hand
+model).
+
+Where this stands against the morning: the production chain read the dev pages at 30.0 % word error
+before re-ranking and 26.2 % after (tuned on those pages). Now 17.4-18.1 % before re-ranking: decoder and
+language model 28.5 -> 23.0 % averaged over three older recognisers, the pre-trained start a further
+20.7 -> 17.4 %. All of it on the four development pages, on which the decoder settings and the checkpoint
+were chosen; the test pages are still closed, and the fold readings will give the figure on 930 lines.
+
+Re-ranking for the production model's new readings (`b5_bank2`, 107 errors): 97 with weights chosen on
+these pages, 101 with weights chosen on the other three. It helps a weaker recogniser more than a better
+one (`p2`: 87 -> 81 / 87).
+
+**Large pre-training started 16:47** (`models/p1_big_r7zs_h_s1`, 29.5 M, 94,424 items: 69,641 diary lines
+sheared and harmonised, 8,845 + 14,279 dictionary outlines at 0.03, 1,659 printed rows; 110 steps per
+epoch, 62 s per epoch, 550 epochs: about 9.5 h).

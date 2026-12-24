@@ -1,6 +1,6 @@
 # More data, more hands
 
-Started 2026-12-23, results as of 2026-12-24, 15:15 (the sections "24 December" below are the newest).  Question: the recogniser read 72 % of the
+Started 2026-12-23, results as of 2026-12-24, 17:00 (the sections "24 December" below are the newest).  Question: the recogniser read 72 % of the
 words on unseen pages of the manuscript; can more material make it better, and more general?
 Lab notes: `notes/NOTEBOOK.md`; commands of every run: `scripts/more_data_runs.sh`.
 
@@ -33,6 +33,11 @@ Lab notes: `notes/NOTEBOOK.md`; commands of every run: `scripts/more_data_runs.s
   and one test-page reading will confirm or correct it.  Pre-training on 49,275 diary lines reads the
   diary hand at 0.162 character error (0.238 with 2,697 lines) but an unseen third hand hardly better:
   generality needs more hands, not more of one.
+* 24 December, 17:00: **pre-training on the diaries, then fine-tuning on the manuscript, is the big
+  step for the recogniser.**  The same recipe started from the diary-trained network reads the
+  development pages at 10.0 % raw character error instead of 16.3 %, and at 17.4 % word error after
+  decoding (73 of 420; 18.1 % without choosing the checkpoint on those pages).  The chain stood at
+  30.0 % before and 26.2 % after re-ranking this morning.  Development pages only; test pages closed.
 
 ## Where the recogniser is weak
 
@@ -392,11 +397,37 @@ Ruess's lacks), 1,659 rows of printed shorthand with their text.
 * The rescue of rare words in the cut-and-paste lines groups by the word without its punctuation
   and applies every check before choosing (423 forms gain a crop).
 
+### Pre-train on the diaries, fine-tune on the manuscript
+
+The production recipe (150 epochs, word bank, dictionary; diary lines mixed in at a low weight) was run
+once more, started from the network pre-trained on 49,275 diary lines instead of the old start
+(`models/f2_joint_a1_p1r6z_s1`, 1 h 45 min).  Development pages, new decoder, normalised language model:
+
+| model | raw character error | word errors of 420 after decoding | truth among 20 readings (errors left) |
+|---|---|---|---|
+| `b5_bank2` (production) | 0.176 | 107 (25.5 %) | 71 |
+| `f2_joint_r2_s1` (two hands, old start) | 0.163 | 96 (22.9 %) | 65 |
+| `p2_ft_jr2_s1` | 0.164 | 87 (20.7 %) | 67 |
+| **pre-trained start, checkpoint chosen on these pages like the others** | **0.101** | **73 (17.4 %)** | 44 |
+| pre-trained start, last checkpoint | 0.100 | 76 (18.1 %) | 42 |
+
+After 35 of its 150 epochs the run was where the old start ended.  Words that never occur in the
+training pages are read right 41 % of the time (32 % before), words seen once or twice 77 % (64 %),
+3-9 times 86 % (73 %), ten times or more 94 % (91 %): the gain is largest where the recogniser has to
+know the script and not the word.  It also reads the diary check lines at 0.184 (0.30 for the old
+two-hand models) and Schmitt, whom it never saw, at 0.496.
+
+What a chooser can still add on top was measured three ways on the readings of the best older model
+(87 errors): the local 8 B language model, 81 with weights tuned on these pages and 87 with weights
+chosen on the other three; Sonnet and Opus given the 20 readings of every line in page order and
+nothing else, 84 and 82.  The best reading in each list would leave 67.  After the decoder change the
+choice among 20 whole-line readings is no longer where the errors are; they are in what the
+recogniser offers.
+
 ### Running
 
-Fine-tuning on the manuscript from the diary pre-training (started 15:02, the first result of the
-pre-train-then-fine-tune path); after it the large network on all 69,641 diary lines, both
-dictionaries and the printed rows.  The cross-validation harness is in the repository
+The large network (29.5 M) on all 69,641 diary lines with slant matched and text repaired, both
+dictionaries and the printed rows (started 16:47, about 9.5 h), then its fine-tuning, then the folds.  The cross-validation harness is in the repository
 (`scripts/cv.py`) with a language model per fold; fold readings come next and will carry the tuning of
 re-ranking and calibration, and the comparison of training options, on 930 lines instead of 61.
 

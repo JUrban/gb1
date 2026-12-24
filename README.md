@@ -43,6 +43,13 @@ Working notes with every experiment, dead end and decision are in
   (decoded CER 0.162 → 0.143; word error 0.341 → 0.329, not secured by 778 tokens) and reads diary
   pages it has never seen at a character error of 0.31 instead of 0.80.  The edition below was
   made with the earlier recogniser and has not been regenerated.
+* **24 Dec 2026, later: a much better reader is on the bench, not yet in the edition.**  Three
+  changes, measured on the four development pages (420 words; the test pages are read once, at the
+  end): the decoder trusts the recogniser's certainty less and uses a correctly normalised language
+  model (word error 28.5 % → 23.0 %, averaged over three recognisers), and the recogniser is first
+  trained on 49,275 lines of Faulhaber's diaries and then on the manuscript (→ 17.4 %; raw
+  character error 16.3 % → 10.0 %).  This morning's chain stood at 30.0 % before and 26.2 % after
+  re-ranking on the same pages.  Details and caveats: `reports/more_data.md`.
 * The recogniser knows Bernays's vocabulary, not Gabelsberger's system: a word
   it has not met in the transcribed lines is right about one time in four.
   The machine readings are proposals for a reader who knows shorthand, not a
