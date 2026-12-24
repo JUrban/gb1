@@ -101,7 +101,8 @@ def rerank(line, gamma, delta):
     nb = line.get("nbest") or []
     if len(nb) < 2 or "llm" not in nb[0]:
         return nb
-    return sorted(nb, key=lambda d: -(d["score"] + gamma * d["llm"] + delta * len(d["text"].split())))
+    # score0 = the decoder's own score; "score" already holds an earlier re-ranking once apply() has run
+    return sorted(nb, key=lambda d: -(d.get("score0", d["score"]) + gamma * d["llm"] + delta * len(d["text"].split())))
 
 
 def apply(dir_, pages, gamma, delta):
@@ -148,7 +149,7 @@ def tune(dir_, pages):
             pairs = [(rerank(l, g, dl)[0]["text"], l["text"]) for l in items]
             res.append((round(wer(pairs), 4), g, dl))
     res.sort()
-    base = wer([(l["nbest"][0]["text"], l["text"]) for l in items])
+    base = wer([(max(l["nbest"], key=lambda d: d.get("score0", d["score"]))["text"], l["text"]) for l in items])
     print(f"lines {len(items)}  WER without rescoring {base:.4f}")
     for r in res[:8]:
         print("  WER %.4f  gamma %.2f  delta %.1f" % r)
