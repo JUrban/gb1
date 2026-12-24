@@ -30,7 +30,7 @@ class Doc(HTMLParser):
 
     @staticmethod
     def _new():
-        return dict(raw=[], flags=set(), longhand=0)
+        return dict(raw=[], flags=set(), longhand=0, chars=0)
 
     def _in(self, *names):
         return any(n in c for _, c in self.stack for n in names)
@@ -39,7 +39,11 @@ class Doc(HTMLParser):
         raw = re.sub(r"\s+", " ", "".join(self.cur["raw"])).strip()
         raw = re.sub(r"\s+([,.;:!?])", r"\1", raw)
         if raw or self.cur["flags"]:
-            self.pages[-1].append(dict(raw=raw, flags=sorted(self.cur["flags"]), longhand=self.cur["longhand"]))
+            # share of the line's characters written in longhand, counted without white space: the edition's
+            # markup is indented inside the spans, and counting that indentation made lines look far more
+            # longhand than they are (found 24 Dec 2026).  "longhand" stays a count on the scale of len(raw).
+            lh = self.cur["longhand"] / max(1, self.cur["chars"])
+            self.pages[-1].append(dict(raw=raw, flags=sorted(self.cur["flags"]), longhand=int(round(lh * len(raw))), lh=round(lh, 3)))
         self.cur = self._new()
 
     def handle_starttag(self, tag, attrs):
@@ -94,8 +98,10 @@ class Doc(HTMLParser):
         if self._in("line-through", "above"):
             return                              # struck-out words and words written above the line: not in the line's text
         self.cur["raw"].append(data)
+        n = len(re.sub(r"\s+", "", data))
+        self.cur["chars"] += n
         if self._in("longhand"):
-            self.cur["longhand"] += len(data.strip())
+            self.cur["longhand"] += n
 
 
 def norm_text(raw):

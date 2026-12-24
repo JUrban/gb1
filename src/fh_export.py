@@ -24,8 +24,24 @@ if __name__ == "__main__":
     ap.add_argument("--margin", type=float, default=0.3)
     ap.add_argument("--longhand", type=float, default=0.4)
     ap.add_argument("--post", type=float, default=0.0, help="select by pair posterior >= this instead of the margins")
+    ap.add_argument("--out-tag", default=None, help="name of the files written (default: the alignment's tag)")
+    ap.add_argument("--stored-share", action="store_true", help="use the longhand share stored in the alignment file (as before 24 Dec 2026)")
     a = ap.parse_args()
     R = [json.loads(l) for l in open(f"{ROOT}/data/fh/align_{a.tag}.jsonl", encoding="utf-8")]
+    if not a.stored_share:      # the share of longhand comes from the current parse of the edition, not from the alignment file
+        cur = {}
+        for e in json.load(open(f"{ROOT}/data/fh/entries.json", encoding="utf-8")):
+            for s, p in zip(e["scans"], e["pages"]):
+                for i, l in enumerate(p):
+                    cur[(s[len("scans/"):-4], e["id"], i)] = l
+        n = 0
+        for r in R:
+            l = cur.get((r["scan"], r["entry"], r["k"]))
+            if l is not None and l["text"] == r["text"] and "lh" in l:
+                r["longhand"] = l["lh"]; n += 1
+            else:
+                r["longhand"] = 9.0                      # text line no longer in the edition as it was aligned: not exported
+        print(f"longhand share refreshed for {n} of {len(R)} pairs")
     if a.post:      # sure by the alignment as a whole (fh_align posteriors), with a loose cap on the pair's own cost
         keep = [r for r in R if r["clean"] and r["longhand"] < a.longhand and r.get("post", 0) >= a.post and r["cost"] <= a.cost and len(r["text"]) >= 3]
     else:
@@ -34,7 +50,7 @@ if __name__ == "__main__":
     tr = [r for r in keep if not is_dev(r["scan"])]
     dv = [r for r in keep if is_dev(r["scan"])]
     for name, rows in (("train", tr), ("dev", dv)):
-        with open(f"{ROOT}/data/fh/{name}_{a.tag}.jsonl", "w", encoding="utf-8") as f:
+        with open(f"{ROOT}/data/fh/{name}_{a.out_tag or a.tag}.jsonl", "w", encoding="utf-8") as f:
             for r in rows:
                 f.write(json.dumps(dict(img=r["img"], text=r["text"], w=r["w"]), ensure_ascii=False) + "\n")
     w = lambda rows: sum(len(r["text"].split()) for r in rows)

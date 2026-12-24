@@ -1200,3 +1200,25 @@ Test-set discipline from here: the test pages have now been read with one altern
 next and last reading will be with **the model trained on the largest diary set** (fixed now, by
 that rule, not by any figure on the test pages); the r3 and r4 runs are compared on the dev pages
 and the Faulhaber check lines only.
+
+### A flaw in my own filter: the longhand share was inflated (24 Dec, 10:10)
+Asked why only about half of the clean diary lines become training lines.  Not the aligner (of
+12,531 pairs of round 3 only 71 fail the posterior and 52 the cost limit): **3,883 pairs were
+dropped as "mostly longhand"**.  The measure divided the characters inside the edition's
+`longhand` spans by the length of the line — but counted the indentation of the HTML inside those
+spans (a span that contains another tag is broken over several indented lines).  Shares above 1
+(up to 5.5) gave it away.  Example: "16 h Dr med. Verh. Tettenweis, wird dorthin schreiben. Wieder
+nach Tirol" measured 0.78; it is 0.49.
+
+Fix (`src/fh_parse.py`): white space is not counted on either side; new field `lh` (share), test
+added.  Clean lines measured ≥ 0.6: 32 % before, 19 % now; mean share 0.52 → 0.36.
+Consequences:
+* `fh_export.py` takes the share from the current parse instead of the alignment file: round 3
+  gives **8,219 training lines / 122,477 words** instead of 6,709 from the same alignment
+  (`train_r3b.jsonl`; 6,634 of the 6,709 are in it).  The run `f2_joint_r3_s1`, training since
+  10:06, uses the 6,709 — a valid point on the curve, only smaller than it could have been.
+* The width model of the aligner had been fitted with the inflated share.  Refit on 10,830 sure
+  pairs: 6.9 px per shorthand character, 21.1 per longhand character, sd of the log ratio 0.16
+  (old constants: 0.23).  In the code for the next alignment; the round-4 alignment now running
+  still uses the old ones, which costs yield, not correctness.
+* Earlier rounds (r0–r2) had the same loss; nothing in them is wrong, they are smaller.

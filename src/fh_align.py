@@ -22,7 +22,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 ROOT = "/project"
 
 
-PX_SHORT, PX_LONG = 8.4, 17.9      # width in the line image per character of shorthand / longhand (fit on 231 sure pairs; sd of log ratio 0.25)
+PX_SHORT, PX_LONG = 6.9, 21.1      # width in the line image per character of shorthand / longhand (fit on 10,830 sure pairs of round 3
+                                   # with the corrected longhand share; sd of log ratio 0.16.  Until 24 Dec 2026: 8.4 / 17.9)
 
 
 def texts_by_scan():
@@ -160,8 +161,8 @@ def main():
     old = {}
     if a.reuse:
         meta = json.load(open(f"{ROOT}/data/fh/align_{a.reuse}.meta.json"))
-        assert os.path.realpath(meta["model"]) == os.path.realpath(a.model) and (meta["skip"], meta["temp"], meta["width"]) == (a.skip, a.temp, a.width), \
-            "the earlier alignment was made with another model or other settings"
+        assert os.path.realpath(meta["model"]) == os.path.realpath(a.model) and (meta["skip"], meta["temp"], meta["width"]) == (a.skip, a.temp, a.width) \
+            and meta.get("px", [8.4, 17.9]) == [PX_SHORT, PX_LONG], "the earlier alignment was made with another model or other settings"
         for ln in open(f"{ROOT}/data/fh/align_{a.reuse}.jsonl", encoding="utf-8"):
             r = json.loads(ln)
             old.setdefault(r["scan"], []).append(r)
@@ -196,7 +197,7 @@ def main():
     with open(f"{ROOT}/data/fh/align_{a.tag}.jsonl", "w", encoding="utf-8") as out:
         for r in allr:
             out.write(json.dumps(r, ensure_ascii=False) + "\n")
-    json.dump(dict(model=a.model, skip=a.skip, temp=a.temp, width=a.width, lines=a.lines), open(f"{ROOT}/data/fh/align_{a.tag}.meta.json", "w"))
+    json.dump(dict(model=a.model, skip=a.skip, temp=a.temp, width=a.width, lines=a.lines, px=[PX_SHORT, PX_LONG]), open(f"{ROOT}/data/fh/align_{a.tag}.meta.json", "w"))
     print(f"{len(scans)} scans: {len(todo)} aligned, {len({r['scan'] for r in kept})} copied from {a.reuse}; {len(allr)} pairs ({time.time() - t0:.0f} s)")
 
 

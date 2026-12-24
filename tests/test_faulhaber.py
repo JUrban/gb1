@@ -15,10 +15,21 @@ def test_markup_gives_lines_pages_and_flags():
     d = fh_parse.Doc(); d.feed(html); d.close()
     pages = [[l for l in p] for p in d.pages]
     assert [len(p) for p in pages] == [2, 1]
-    assert pages[0][0]["raw"] == "Erste Zeile mit Huber" and pages[0][0]["longhand"] == 5 and not pages[0][0]["flags"]
+    assert pages[0][0]["raw"] == "Erste Zeile mit Huber" and abs(pages[0][0]["lh"] - 5 / 18) < 0.002 and not pages[0][0]["flags"]
     assert pages[0][1]["raw"] == "zweite Zeile" and pages[0][1]["flags"] == ["deleted"]       # struck-out word left out, line flagged
     assert pages[1][0]["raw"] == "dritte Zeile"                                               # the page note is not text
     assert fh_parse.norm_text("Um ½ 3 Uhr") == "um 1/2 3 uhr"
+
+
+def test_indentation_inside_the_markup_is_not_counted_as_longhand():
+    """The edition's files are indented inside the spans; that white space is no writing (a line once measured 5.5)."""
+    html = ('<html><body><div class="doc-text"><span class="longhand">16\n                    <span class="super">h</span>\n'
+            '            Dr\n            \n            Tettenweis,</span>\n            \n            wird dorthin schreiben. Wieder nach\n'
+            '            <span class="longhand">Tirol</span></div></body></html>')
+    d = fh_parse.Doc(); d.feed(html); d.close()
+    l = d.pages[0][0]
+    assert l["raw"] == "16 h Dr Tettenweis, wird dorthin schreiben. Wieder nach Tirol"
+    assert abs(l["lh"] - 21 / 52) < 0.002 and abs(l["longhand"] / len(l["raw"]) - l["lh"]) < 0.02
 
 
 def test_rows_of_a_drawn_page_are_found_and_touching_rows_parted():
