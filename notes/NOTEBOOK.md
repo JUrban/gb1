@@ -1222,3 +1222,23 @@ Consequences:
   (old constants: 0.23).  In the code for the next alignment; the round-4 alignment now running
   still uses the old ones, which costs yield, not correctness.
 * Earlier rounds (r0–r2) had the same loss; nothing in them is wrong, they are smaller.
+
+### Sixth growth of the download; helper agents (24 Dec, 10:35)
+Download: 5,802 entries (3 skipped), 2,011 scans: **57,106 text lines, 53,275 clean, 696,281
+words**; 470 new scans cut into 13,476 line images.
+
+The user suggested running a few Sonnet/Opus agents on side tasks.  Seven started (briefs in the
+session; each writes only to `data/agents/NAME/`, no code changes, no GPU, tool-call budget set):
+
+| agent | model | task |
+|---|---|---|
+| methods | Opus | literature: what would lower word error in exactly this setup (pre-train/fine-tune, capacity, semi-supervised, decoder, synthesis, published shorthand HTR) |
+| sources | Sonnet | further Gabelsberger hands with transcriptions (editions, data sets, keyed books); report only, no downloads |
+| audit | Opus | defects in the data path, mixture, geometry, decoder and scoring that cost accuracy (like the longhand measure) |
+| lesebibliothek | Sonnet | key for the 1838 shorthand reader from its longhand companion volume (both in `gbres1`) |
+| readers | Sonnet | texts printed in the shorthand readers: Tromlitz's story, the pieces in Rheingruber |
+| logic_texts | Sonnet | public-domain German texts on logic and foundations, 1870–1935, for the language model |
+| errors | Sonnet | every wrong word on the dev pages classified; scoring artefacts; inconsistencies in the training transcription |
+
+Their findings are claims to be verified here before anything is adopted (texts by alignment cost,
+audit findings by a check, language-model text by dev perplexity and WER).
