@@ -2167,3 +2167,19 @@ something running if the large run should fail in the night. Chain `scratchpad/a
 the large run, then fine-tunes it (`models/f2_joint_b1_bigr7_s1`) and scores it on the dev pages.
 The fold models have a 100-epoch schedule, A1 itself 150 (0.108 against 0.100 raw CER on dev at those
 points of A1's own curve): the fold figures will be slightly pessimistic for A1.
+
+## Local re-ranking on the new model's readings (24 Dec, 17:44)
+
+Qwen 8B log-probabilities for A1's 20 readings on the dev pages (CPU, 1,853 s): 73 word errors without,
+68 at the best of 60 weight pairs on these pages (three different pairs give 68), 70 with the old
+weights of `config/rescore.json`, and **82** when the pair is chosen on three pages and applied to the
+fourth - worse than not re-ranking. With punctuation ignored 54 -> 52 at the best pair. The spread over
+the grid is 68 to 132. So on 61 lines the weights cannot be chosen; whether re-ranking is kept at all is
+decided on the folds (930 lines). For that the fold readings get LLM scores on the CPU as they arrive
+(`scratchpad/llm/folds_watch.sh` -> `data/cv/a1_lmb_rs`; only the scored lines, about 24 s a line on 16
+threads; the truecasing table leaves out the fold's pages). The script was checked on dev page 89: 280
+scores identical to the ones computed before.
+
+Side by side on A1's readings (dev pages, 73 without a chooser): Qwen at its best pair 68, Opus picking
+whole lines 66, Opus picking words 68, best of 20 44. All three choosers are within a few words of each
+other and far from the lists' content.
