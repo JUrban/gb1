@@ -1841,3 +1841,37 @@ were set looking at these, so slightly optimistic). About 31 of the book's 280 p
 scans (Hofmann to Lehrerstelle). No OCR engine: headwords were read with character models fitted on 767
 hand-labelled rows. Of 30 words compared with Ruess about 24 have the same shape. Files: `data/schiff/`
 (`train_AB_s.jsonl` for `--extra`, `train_s.jsonl` for `--synth-jsonl`). Not used in training yet.
+
+## Slant confirmed with a second model; data for the large run; folds prepared (24 Dec, 15:17)
+
+**Slant.** The normalise agent's finding re-measured with a model it did not use: `p1_fh_r6z_s1` (diary
+lines only, upright hand) reads the Bernays dev lines at raw CER 0.565 as they are, and at 0.514 / 0.505 /
+0.496 / 0.502 when they are sheared by -0.15 / -0.25 / -0.35 / -0.50 (made as upright as the diary); with
++0.15 it gets worse (0.625). So the slant difference costs a model of one hand about 6-7 points on the
+other, the optimum is flat between 0.25 and 0.5, and I take 0.30. `src/fh_shear.py` writes a sheared copy
+of a cut (`data/fh/lines_zs` = 1.35 x and shear +0.30, 107,705 line images, 70 s); `fh_export --sub
+lines_zs` gives the same pairs on them.
+
+**Data for the large pre-training**: `data/fh/train_r7zs_h.jsonl` = round 7 (69,641 lines) on the sheared
+images with the harmonised text (parser faults repaired; sample of the change log read: fractions,
+alternatives, dots as described); plus `data/schiff/train_AB_s.jsonl` (8,845 outlines) and the Ruess
+dictionary at weight 0.03, and the printed rows `data/gbk/train_r0.jsonl` (1,060) and
+`lesebib_train_r0.jsonl` (599) at weight 1. All five files checked: 96 px high, ink bright, texts in the
+alphabet; sample sheet looked at. Check file on sheared images: `data/fh/check_v1zs.jsonl`.
+Not in it: Schmitt (NC-ND; a three-hand line is a separate, later comparison at the 10 M size).
+
+**Folds.** `scripts/cv.py` and `config/folds.json` are in the repository now. Language models per fold:
+the five base models rebuilt (typing errors corrected on reading the text, so the old lm_f0/lm_f1 no
+longer matched), and on each fold's lexicon the adapted model (`cv.py lm-adapted K` -> `models/cv/lmb_fK`),
+each checked: none of the 1,165-1,261 words credited to the notes comes from a held-out page. Reading and
+scoring tested end to end with a stand-in model on two pages.
+
+**A1 so far** (pre-trained start, 40 s per epoch): raw CER on the dev pages 0.219 / 0.252 / 0.206 at
+epochs 5 / 10 / 15; the joint runs from the old start stood at 0.30-0.33 / 0.28-0.29 / 0.29-0.31 there.
+
+**Queue on the GPU** (one job at a time; two only halve each other): A1 until about 16:45; if its last
+three evaluations reach 0.172 or better, the five folds with its recipe at 100 epochs (about 67 min each),
+each read with its adapted language model as soon as it is trained; then the large pre-training (29.5 M,
+550 nominal epochs, about 59,000 steps). Fold readings first because they unblock the work that needs
+930 lines instead of 61: re-tuning of decoder, re-ranking and calibration, the verifier, the comparison of
+training options.
