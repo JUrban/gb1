@@ -1533,3 +1533,28 @@ squeezing a run into the 13 GB left, which could take the finishing run down):
   line), ready mid-afternoon; start model for the fine-tuning arms and the folds.
 - large arm `p1_big_r6z_s1`: 29.5 M, masked normalisation, auxiliary CTC, batch 16, 400 epochs (about 10
   views), into the evening.
+
+## Agents: line cutting, printed rows (24 Dec, 12:12)
+
+**Line cutting of the manuscript (agent "segment", Opus) — a negative result worth having.** Of the 989
+training lines with text, 99 have a cutting defect named by the people who aligned them, 153 with a
+geometric detector added (15 %). Of the 243 lines flagged approximate only 78 have a cutting defect; 128
+have struck-out or untranscribed writing, which no cut repairs. The Faulhaber row finder is worse on this
+manuscript (page 53: 27 lines merged into 16). A repair pass over the present lines changes 111 text
+lines; on the development pages raw character error is 20.59 % with the old cut and 20.81 % with the new
+(difference -0.11 to +0.68 points): no gain, a large one is excluded. **Not re-cutting.** Left for a
+controlled test (same seeds, folds): `data/agents/segment/train_actions.tsv` — 51 lines to drop (11 have
+ditto marks in the image but full words in the text), 97 at half weight, 15 with a neighbour's ink masked,
+12 with a new image. A hint from seven hand-picked lines: the small marginal writing of the brace list on
+page 53 reads better enlarged 1.4 x (24 -> 15 edits on 31 characters) while ordinary lines get worse —
+size again, this time within the manuscript.
+
+**Printed shorthand with known text (agent "print", Opus).** Tromlitz 1886 (pp. 7-87): 1,663 rows cut,
+all 22 chapters aligned, 1,170 rows sure (22,378 words; 1,060 training, 110 check). Evidence: cost per
+character 2.22 against 5.02 for a control (chapter k with the text of k+2); the selection rule passes
+1,433 real rows and 4 of 1,663 control rows; at 348 visibly short rows the text ends exactly at a paragraph
+end in 91.7 %. Lesebibliothek 1838, verse: 702 of 1,047 verses sure (599 / 103). Files in `data/gbk/`.
+No label was checked by a person; expect a word too many or too few at some row ends.
+My check of the sizes: Tromlitz rows have 7.9 px per character, the verse 19.1, Faulhaber 10.1 before and
+13.6 after the correction, Bernays 13.1. The printed rows therefore wait for the normalisation agent's
+factors and go into the second generation, not into the runs starting now.
