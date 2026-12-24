@@ -9,7 +9,7 @@ import argparse, glob, itertools, json, math, os, re, sys
 from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from htr.charset import normalize  # noqa: E402
+from htr.charset import normalize, fix_typos  # noqa: E402
 from htr.data import DEV_PAGES, TEST_PAGES  # noqa: E402
 from lm.ngram import KN, Mix, perplexity, tokenize  # noqa: E402
 
@@ -19,7 +19,7 @@ ROOT = "/project"
 def sentences(text):
     out = []
     for ln in text.split("\n"):
-        ln = normalize(ln)
+        ln = fix_typos(normalize(ln))       # typing errors of the transcription (annotations/typos.tsv)
         if not ln:
             continue
         for s in re.split(r"(?<=[.!?:;])\s+", ln):
