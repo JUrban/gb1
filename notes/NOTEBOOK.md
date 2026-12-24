@@ -2301,3 +2301,42 @@ Reading of it: (1) the recogniser is the limit, most of all on words it has not 
 (2) the endings are a class of their own: a fifth of the errors, the stem is right, and grammar
 decides - a job for the language side (the trigram sees two words back; the re-ranker sees the
 sentence but only chooses among 20 whole lines); (3) a tenth of the errors are punctuation and case.
+
+## Three cheap checks on two folds: nothing to gain beside the recogniser (24 Dec, 23:08)
+
+Run on the CPU while the card trains; all on folds 0 and 1 (351 lines, 2,154 tokens).
+
+**Decoder settings** (`cv_tune.py a1 --lm adapted --folds 0,1`, `data/cv/tune_a1_f01.json`):
+
+| setting | word errors | against config (95 %) |
+|---|---|---|
+| config (temperature 0.5, alpha 0.9, beta 1.5) | 632 = 29.34 % | |
+| temperature 0.6 | 617 | -0.70 points (-1.49 .. +0.05) |
+| temperature 0.6, beta 1.0 | 614 | -0.84 (-1.71 .. +0.00) |
+| temperature 0.65 / 0.7 | 619 / 621 | -0.60 / -0.51, intervals include 0 |
+| temperature 0.6, alpha 0.8 | 620 | -0.56 (-1.39 .. +0.24) |
+| alpha 0.7 / beta 1.0 alone | 624 / 629 | intervals include 0 |
+| best of 20 readings (config) | 425 = 19.73 % | |
+
+The surface is flat between temperature 0.5 and 0.7; fold 0 liked 0.6 more than fold 1 does. At most
+0.7-0.8 points, not yet secured; decided on five folds.
+
+**Variants of single words that the handwriting supports about as well** (`S/variants/build.py`): for
+every word of the first reading, lexicon words within two letters and the same word with another
+punctuation mark, scored optically in the word's frames against the word read. Idea: 90 of the 120
+near misses differ only in the ending, so offer the endings to the language model. Ceiling on fold 0:
+of 151 one-for-one substitutions the transcribed word is among such variants for 53 with no optical
+limit at all, for 25 within 3 nats and 37 within 8 - while 697 of 786 rightly read words then have
+variants too (25 per word on average). The optical gap between the word read and the right ending
+is not small after all (median -3.1 nats, a quarter beyond -9): the recogniser is confidently wrong,
+it does not hesitate. A perfect chooser would gain at most 2-3 points and a real one a fraction, at
+the risk of spoiling right words. Not pursued; no language-model time spent.
+
+**Reading each line nine times** (plain, thicker, thinner, 3 px up and down, 6 % taller and flatter,
+shear +-0.06; `S/tta/make_lp.py`) and averaging the frame posteriors, fold 0, raw reading: plain
+CER 15.89 % / WER 45.35 %; mean of probabilities 15.98 / 45.63; mean of log-probabilities 16.07 /
+45.54; single views 15.5-16.9. No gain: the views make the same mistakes.
+
+Together with the error table above: decoder, chooser and inference tricks are each worth a point or
+less from here. What is left is the recogniser's knowledge of this hand and script - the pre-training
+now running - and material in Bernays's hand, of which all that is transcribed is already used.
