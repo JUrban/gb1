@@ -1655,3 +1655,45 @@ readings exist.
   is above the Q-quantile. On `wordbank_b4a`: forms with a crop 972 -> 1,500 at Q = 0.05 (1,393 at 0.10).
 - `--line-actions data/agents/segment/train_actions.tsv`: 51 lines dropped, 102 re-weighted, 27 with a
   masked or re-cut image (the cutting audit's list).
+
+## A third hand: Schmitt's diaries; composed words (24 Dec, 12:55)
+
+**Schmitt (agent "schmitt", Opus).** Parser for the TEI, row finder and alignment as for Faulhaber, all in
+`data/agents/schmitt/src`, products in `data/sc/` (CC BY-NC-ND: local only, and models trained with it are
+kept apart from models without it). 279 openings, 506 page sides, 13,417 text lines (163,767 words), 9,987
+clean; 13,042 rows found; 9,452 pairs, 7,897 with posterior >= 0.8. **`train_s0`: 4,479 lines, 78,252
+words; `check_s0`: 620 lines from 53 page sides** (never trained on). By manuscript: diary 19618 2,396
+lines, work book 19601 1,464, calendar 19712 580, sheets 39. Checks: of 20 random sure pairs 18 confirmed
+by names, dates or foreign words, none seen wrong; images of 18 sides against the text of other sides give
+0 sure pairs against 376 with the right text. Weak spots: side notes in 19601 cut together with the main
+row; extra rows from print on the calendar pages. The editors add full stops and commas that are not on
+the paper (same question as for Faulhaber: the conventions agent). 1,237 further sure pairs are left out
+only because the editors marked a word unclear or corrected.
+
+**How well is a hand read that no model has seen?** Schmitt check lines, raw character error, no language model:
+
+| model | trained on | Schmitt check | 
+|---|---|---|
+| `b5_bank2` | Bernays | 0.683 |
+| `f2_joint_r2_s1` | Bernays + 2,697 Faulhaber lines | 0.557 |
+| `f2_joint_r3_s1` | Bernays + 6,709 Faulhaber lines | 0.555 |
+| `f4_fhonly_r2_s1` | 2,697 Faulhaber lines | 0.543 |
+| `p1_fh_r6z_s1` at epoch 35 of 200 | 49,275 Faulhaber lines | 0.540 |
+
+Two hands instead of one take an unseen third hand from 0.68 to about 0.55; twenty times more lines of the
+same second hand add nothing to that (0.543 -> 0.540 so far). This is the clearest statement yet of what
+generality needs: more hands, not more of one hand. (Caveat: the Schmitt images are at the size their own
+scale estimate gives; the size factor is not yet set.) The same snapshot reads the Faulhaber check lines at
+0.263 (zoomed) after 35 epochs; the joint models stand at 0.30-0.31, the diary specialist at 0.238.
+
+**Composed words (agent "compose", Opus).** Of the words on the development pages that the training
+transcription lacks (38 types), 74 % are an inflected form (41 %), a compound (10 %) or a derivation (23 %)
+of a seen word; in the 1927 lecture 59 %, in the logic texts 51 %. From forced-alignment parts of the
+writer's own outlines (5,687 stems, endings, affixes) the agent composed 1,001 unseen words (1,930 images
+accepted of 3,578) into `data/agents/compose/bank_ext` (the old 3,508 crops unchanged). Control on 250
+words that do exist, composed from other words only: the two-hand recogniser ranks the intended word first
+for 56 % of the composed images against 77 % of real ones (top five 86 / 91 %); the diary-only model, which
+never saw the manuscript, cannot tell composed from real (19 % first for both). Inflection endings are the
+weak part (49 % first), compounds the strong one (83 %). By eye 33 of 40 plausible. Only 145 of the 1,001
+words occur in the sentences used for cut-and-paste lines; the rest appear in the 20 % of lines made of
+random words. For folds the extension must be rebuilt per fold (donor pages). Untested in training.
