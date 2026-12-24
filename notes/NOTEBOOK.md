@@ -1174,3 +1174,29 @@ Both runs of 07:15 finished at 10:02.
   alignment of new diary pages a diary specialist would therefore pair more lines; noted for the
   next round (the sure pairs have agreed between all rounds, so this is a matter of yield, not of
   correctness).
+
+### Whole chain with the two-hand model: re-ranking measured (24 Dec, 10:10)
+Local Qwen3-VL-8B re-ranks the 20-best lists of `f2_joint_r2_s1`; gamma and delta tuned on the dev
+pages as for production (0.30 / 2.0; production 0.45 / 3.0; dev WER 0.286 → 0.264, production
+0.300 → 0.262).  Test pages, both chains complete (99 lines, 778 tokens, paired bootstrap):
+
+| test pages, after re-ranking | production chain | two-hand chain | difference | 95 % interval | better in |
+|---|---|---|---|---|---|
+| CER | 0.156 | 0.140 | −0.016 | −0.031 … −0.002 | 98 % |
+| WER | 0.312 | 0.307 | −0.005 | −0.033 … +0.021 | 63 % |
+| recall, words seen (638) | 0.760 | 0.771 | | | |
+| recall, words not seen (86) | 0.267 | 0.302 | | | |
+| lines exact | 23 | 21 | | | |
+
+**Honest reading:** ten per cent fewer wrong characters at the end of the chain, secured; in whole
+words the two chains are level (four words of 778).  The re-ranker takes back most of the
+recogniser's word-level lead: it was already repairing, from context, part of what the better
+recogniser now gets right by itself (the n-gram stage gained 1.2 points, the full chain 0.5).  So
+the model with 2,697 diary lines is a better recogniser but not yet a noticeably better edition.
+The lever left is the amount of diary data: raw CER 0.185 → 0.180 → 0.172 for 0 / 1,170 / 2,697
+lines, and 6,709 (training since 10:06) and about 25,000 (alignment running) are next.
+
+Test-set discipline from here: the test pages have now been read with one alternative model.  The
+next and last reading will be with **the model trained on the largest diary set** (fixed now, by
+that rule, not by any figure on the test pages); the r3 and r4 runs are compared on the dev pages
+and the Faulhaber check lines only.

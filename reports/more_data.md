@@ -10,7 +10,8 @@ Lab notes: `notes/NOTEBOOK.md`; commands of every run: `scripts/more_data_runs.s
   line-by-line transcription — is the material that helps.  Trained on both hands, the recogniser
   makes 11–12 % fewer character errors on Bernays's held-out test pages (decoded CER 0.162 → 0.143,
   95 % interval of the difference −0.032 … −0.006); word error falls from 0.341 to 0.329, which
-  778 test tokens cannot secure.
+  778 test tokens cannot secure.  At the end of the whole chain (after re-ranking) the character
+  error is 0.156 → 0.140 and the word error 0.312 → 0.307: level in words.
 * It also becomes a reader of the script and not only of one hand: on diary pages it never trained
   on, character error falls from 0.80 (production model) to 0.31.
 * Printed material did not help: resizing the dictionary outlines to the manuscript's size changed
@@ -141,8 +142,22 @@ Six test pages, read blind, 99 lines, 778 tokens; paired bootstrap over lines
 | recall of words not seen (86) | 0.244 | 0.279 | | |
 
 The improvement is secured for characters and points the same way for words, where it is small.
-The oracle says the right line is among the twenty candidates more often, which is what the
-re-ranking stage can use (not measured yet).
+
+**The whole chain.**  With the re-ranking stage on top (local language model choosing among the
+twenty candidates, its two weights tuned on the dev pages for each recogniser;
+`reports/data/paired_test_b5_vs_f2r2_rs.json`):
+
+| test pages, end of chain | production | two hands | difference | 95 % interval |
+|---|---|---|---|---|
+| CER | 0.156 | 0.140 | −0.016 | −0.031 … −0.002 |
+| WER | 0.312 | 0.307 | −0.005 | −0.033 … +0.021 |
+| recall of words seen in training (638) | 0.760 | 0.771 | | |
+| recall of words not seen (86) | 0.267 | 0.302 | | |
+
+Ten per cent fewer wrong characters, secured; in whole words the two chains are level (four words
+of 778).  The re-ranker was already repairing from context part of what the better recogniser now
+reads by itself, so most of the word-level lead is taken back.  With 2,697 diary lines the result
+is a better recogniser, not yet a noticeably better edition.
 
 ## Targets that follow the script instead of the spelling
 
