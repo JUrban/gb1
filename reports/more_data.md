@@ -1,6 +1,6 @@
 # More data, more hands
 
-Started 2026-12-23, results as of 2026-12-24, 17:00 (the sections "24 December" below are the newest).  Question: the recogniser read 72 % of the
+Started 2026-12-23, results as of 2026-12-24, 17:50 (the sections "24 December" below are the newest).  Question: the recogniser read 72 % of the
 words on unseen pages of the manuscript; can more material make it better, and more general?
 Lab notes: `notes/NOTEBOOK.md`; commands of every run: `scripts/more_data_runs.sh`.
 
@@ -424,10 +424,35 @@ nothing else, 84 and 82.  The best reading in each list would leave 67.  After t
 choice among 20 whole-line readings is no longer where the errors are; they are in what the
 recogniser offers.
 
-### Running
+Repeated on the new model's readings (73 errors; the best reading in each list would leave 44): the
+local model 68 at its best weights and 82 when the weights are chosen on three pages and applied to
+the fourth; Opus picking whole lines 66 (7 lines better, none worse); Opus replacing single words by
+alternatives the recogniser offers 68.  A context reader held to the candidates does no harm and
+recovers about a quarter of what the lists hold; whether re-ranking stays in the chain is decided on
+the folds, not on 61 lines.
 
-The large network (29.5 M) on all 69,641 diary lines with slant matched and text repaired, both
-dictionaries and the printed rows (started 16:47, about 9.5 h), then its fine-tuning, then the folds.  The cross-validation harness is in the repository
+Ten of the 73 errors are tokens that differ only in an attached punctuation mark, seven are missed
+stand-alone marks or numerals.  Counting letters, digits and formula marks only (407 tokens) the new
+model makes 55 errors, **13.5 %**; the production model with the old decoder made 103, 25.3 %.
+
+### The large network did not train as configured
+
+The 29.5 M network (12 layers) on all 69,641 diary lines sat on the first plateau of the CTC loss for
+30 epochs (loss 2.8; the 10 M network was at 1.1 by then) and wrote only the commonest vowels.  The
+data were checked and are sound (the trained 10 M model reads random rows of the new file at 14 %
+character error).  Started again with its convolutional layers taken from the trained 10 M diary
+model and the twelve encoder layers fresh, it left the plateau after five epochs and was at 1.59
+after ten (the 10 M network: 2.26).  A variant with half the learning rate and everything fresh was
+stopped at epoch 7, before it could show anything.  33 minutes of GPU were lost; the configuration
+should have been watched for 20 minutes before a 9-hour run was queued on it.
+
+### Running (17:50)
+
+* The large pre-training in its repaired form (`models/p1_big_r7zs_h_cnn_s1`, 550 epochs), then its
+  fine-tuning on the manuscript.  Expected around noon on 25 December.
+* Beside it the five folds of the new recipe (100 epochs each, 930 scored lines in all), each read
+  with its own language model when trained; expected by about 04:00.  They give the figure that the
+  61 development lines cannot, the decoder settings, the decision on re-ranking and a new calibration.  The cross-validation harness is in the repository
 (`scripts/cv.py`) with a language model per fold; fold readings come next and will carry the tuning of
 re-ranking and calibration, and the comparison of training options, on 930 lines instead of 61.
 
