@@ -1088,3 +1088,26 @@ hundred errors) and not secured by 778 tokens.  All ten held-out pages together:
 0.159 → 0.144 (interval −0.026 … −0.004), decoded WER 0.326 → 0.314 (−0.033 … +0.008).
 The better oracle (0.280 → 0.251) is room for the re-ranking stage, to be measured when the GPU
 is free.
+
+### The books cannot be labelled by machine yet (24 Dec, 07:45)
+Printed reader (Rheingruber, 1,509 lines), general language model, four recognisers:
+
+| recogniser | share of raw words that are words |
+|---|---|
+| production | 0.588 |
+| dictionary at manuscript size (`b7_scale_s1`) | 0.587 |
+| two hands, 2,697 lines | 0.627 |
+| two hands, sign-level | 0.643 |
+
+Word agreement between the decoded readings of any two of them: 0.38–0.46.  Lines of four or more
+words on which the two-hand spelling and sign-level models agree exactly: **2 of 1,509**, one of
+them nonsense.  Each model gets other fragments right ("gibt wo ihm kein mangel droht freigebig …",
+"… und teilt mit der sein brot"); none reads a line.  So: no usable machine labels from the books
+today, by confidence or by agreement.  The dictionary at the right size does not help with print
+lines either.  What `gbres1` has given: the size finding (real, without effect), the rules behind
+the sign-level targets (tested, neutral), 43,566 line images and a general language model waiting
+for a recogniser that reads print.  Open ways to use it: (a) a few hundred keyed rows from the
+textbooks as a print test set and seed; (b) known texts — the readers print poems and proverbs,
+alignment as for the diaries would work if the texts were identified; (c) self-supervised
+pre-training, which the literature rates below transfer from a related labelled source — and that
+source is now there.  None of them is cheap; the diaries are.

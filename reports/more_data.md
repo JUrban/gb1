@@ -178,16 +178,56 @@ code (`--signs`, decoder support, tests) and is not adopted.  Why so little: on 
 45 of 1,770 letters are ones the rules remove — the shorthand's economy lies less in silent
 letters than in abbreviation, which no spelling rule captures.
 
-## Plan (see the notebook entry "Generality")
+## The book collection (`gbres1`)
 
-1. One recogniser trained jointly on all sources; figures on Bernays's dev pages by exposure
-   bucket, on the Faulhaber check lines, and leave-one-hand-out.
-2. Sign-level targets (one symbol per shorthand sign, after Heil & Nauwerck's result on another
-   shorthand) on the same data.
-3. Readers of `gbres1`: machine labels from the joint recogniser, or self-supervised pre-training.
+Fifty-one books: Gabelsberger's manuals, textbooks from 1853 to 1925, readers, histories.  They are
+almost entirely shorthand without a key.  What was tried:
 
-## Sources of the Faulhaber material
+* **Dictionary outlines at the manuscript's size** (the books showed the mismatch): no effect, above.
+* **Machine labels.**  43,566 line images are cut from eleven readers and textbooks
+  (`src/gb_harvest.py`), a general language model was built for them (`models/lm_gen`: 4.3 M
+  tokens of public-domain prose from Project Gutenberg and the wiki sample).  A printed reader of
+  1,509 lines was read by four recognisers: 59–64 % of the raw words are words at all, two
+  recognisers agree on 38–46 % of the decoded words, and on two lines out of 1,509 in full.
+  Nothing there can serve as a label yet.
+* **The rules of the system**, as stated in the textbooks, went into the sign-level targets: tested,
+  neutral.
 
-Kritische Online-Edition der Tagebücher Michael Kardinal von Faulhabers (1911–1952),
-https://www.faulhaber-edition.de — scans and transcriptions CC BY-SA 4.0.  The files are the
-user's download and are not part of this repository.
+So the books have not improved the recogniser.  They remain prepared material for a recogniser
+that reads print, and three ways to get there are noted in the notebook (keyed textbook rows,
+identifying the readers' texts and aligning them as was done for the diaries, self-supervised
+pre-training).
+
+## How general is it now?
+
+| trained on | reads Bernays (dev pages, raw CER) | reads Faulhaber (check lines, raw CER) |
+|---|---|---|
+| Bernays + dictionary | 0.185 | 0.803 |
+| Bernays + 1,170 Faulhaber lines + dictionary | 0.180 | 0.379 |
+| Bernays + 2,697 Faulhaber lines + dictionary | 0.172 | 0.311 |
+| 2,697 Faulhaber lines + dictionary, no Bernays material | *running* | *running* |
+
+The first row is a recogniser of one hand; the third reads two hands with one set of weights and
+is better at the first hand than the specialist was.  The last row will say how much of the
+reading carries over to a hand that was never seen.
+
+## What is next
+
+1. More diary pages: the download stands at 466 entries of about 10,900; on the diaries' side the
+   error is still falling fast with every doubling, and the manuscript's raw error has followed
+   (0.185 → 0.180 → 0.172).  The chain is incremental: `scripts/more_data_runs.sh faulhaber TAG MODEL`.
+2. Measure the re-ranking stage with the two-hand model (its 20-best lists contain the right line
+   more often), then decide on installing it as the production model; the edition is unchanged so far.
+3. A second seed of the two-hand recipe and the model without Bernays material are training.
+
+## Sources
+
+* Kritische Online-Edition der Tagebücher Michael Kardinal von Faulhabers (1911–1952),
+  https://www.faulhaber-edition.de — scans and transcriptions CC BY-SA 4.0.  The files are the
+  user's download and are not part of this repository; neither are the line images and training
+  files derived from them (`data/fh/`).  A model trained on them should be passed on with this
+  attribution.
+* `gbres1`: scans of printed Gabelsberger books, 1824–1925 (user's collection).
+* Project Gutenberg, 150 public-domain German prose works (language-model text only;
+  `src/lm/fetch_gutenberg.py` lists how they were chosen).
+* R. Heil, M. Nauwerck, *Handwritten Stenography Recognition and the LION Dataset*, IJDAR 28 (2025).

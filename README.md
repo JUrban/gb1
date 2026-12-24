@@ -37,6 +37,12 @@ Working notes with every experiment, dead end and decision are in
   rather than 94 %); the edition's confidences are corrected for that.
   Proposals: 588 lines, 3,082 words — H 936, M 1,309, L 520, U 317
   (`transcription/machine_readings.tsv`, with machine English for 539 lines).
+* **Since 24 Dec 2026: a recogniser trained on two hands** (`reports/more_data.md`).  With 2,697
+  lines of Cardinal Faulhaber's diaries (same shorthand, expert transcription with line breaks)
+  added to the training data it makes 11–12 % fewer character errors on Bernays's test pages
+  (decoded CER 0.162 → 0.143; word error 0.341 → 0.329, not secured by 778 tokens) and reads diary
+  pages it has never seen at a character error of 0.31 instead of 0.80.  The edition below was
+  made with the earlier recogniser and has not been regenerated.
 * The recogniser knows Bernays's vocabulary, not Gabelsberger's system: a word
   it has not met in the transcribed lines is right about one time in four.
   The machine readings are proposals for a reader who knows shorthand, not a
@@ -78,7 +84,7 @@ transcription/machine_readings.tsv   machine proposals for the untranscribed lin
 annotations/review/          brief and verdicts of the visual review of machine readings
 annotations/examine/         lines whose wording is in question, and alternative wordings to weigh (reports/conjectures.md, doubtful_words.md)
 config/                      decoder and re-ranking settings (chosen on the dev pages)
-reports/                     results: recogniser.md, calibration.md, review.md, pipeline.md, alignment.md,
+reports/                     results: recogniser.md, more_data.md (second hand, books, sign-level targets), calibration.md, review.md, pipeline.md, alignment.md,
                              translation_review.md, doubtful_words.md, conjectures.md; numbers behind them in reports/data/
 scripts/                     final_sequence.sh (the steps from the trained model to the edition), validators and
                              viewers (check_align.py, align_agreement.py, review_check.py, review_score.py, run_tests.py, …)
@@ -142,3 +148,7 @@ fixed before the first model was trained; the test pages were scored once.
   to HANDOFF.md §3; not yet used); Gabelsberger 1834; Weizmann 1915.
 * German Wikipedia articles on logic and mathematics (language-model text only),
   a German word-frequency list (lexicon only).
+* For the two-hand recogniser: the Kritische Online-Edition der Tagebücher Michael Kardinal von
+  Faulhabers (1911–1952), https://www.faulhaber-edition.de (scans and transcriptions CC BY-SA 4.0;
+  `faulhaber/`, not in the repository); printed Gabelsberger books 1824–1925 (`gbres1/`);
+  public-domain German prose from Project Gutenberg (general language model only).
