@@ -74,9 +74,11 @@ resolution of the dev pages: the same recipe gives a decoded WER between 0.302 a
 | round | recogniser used for alignment | scans | text lines | paired | kept for training | check lines |
 |---|---|---|---|---|---|---|
 | 0 | production (Bernays only) | 66 | 1,325 | 776 | 226 (4,463 words) | 26 |
-| 1 | production + 226 Faulhaber lines, 15 epochs | 117 | 2,746 | 2,408 | **1,170 (19,569 words)** | **162 (2,575 words)** |
+| 1 | production + 226 Faulhaber lines, 15 epochs | 117 | 2,746 | 2,408 | 1,170 (19,569 words) | **162 (2,575 words), frozen as the check set** |
+| 2 | two-hand model (1,170 lines), epoch 110 | 225 | 5,004 | 4,549 | **2,697 (41,612 words)** | — |
 
-Where rounds 0 and 1 are both sure of a pair (505 pairs) they name the same text line 505 times.
+Where two rounds are both sure of a pair they name the same text line: rounds 0 and 1 in 505 of
+505 pairs, rounds 1 and 2 in 3,799 of 3,803.
 Seven training pairs checked by eye against the longhand words in them: seven right.
 
 Reading the 162 check lines (recogniser alone, no language model):
@@ -85,10 +87,28 @@ Reading the 162 check lines (recogniser alone, no language model):
 |---|---|---|---|
 | production | 0 | 0.803 | 0.983 |
 | bootstrap (`f1_boot`, 25 epochs) | 226 | 0.586 | 0.912 |
-| joint (`f2_joint_r1a_s1`) | 1,170 | *running* | *running* |
+| two hands (`f2_joint_r1a_s1`) | 1,170 | 0.379 | 0.774 (after decoding with a diary language model: 0.658) |
+| two hands (`f2_joint_r2_s1`) | 2,697 | *running* | *running* |
 
 The first row is the measure of how little the production model had learnt about the script as
 such: shown the same shorthand system in another hand, it reads one character in five.
+
+## A second hand helps with the first
+
+Production recipe, same seed, same lexicon and language model; the only change is that Faulhaber
+lines are added to the training data.  Bernays's four dev pages (314 scored words):
+
+| run | raw CER | decoded WER | 20-best oracle WER | word recall | never seen (22) | 1–2 × (33) | 3–9 × (64) | 10 × + (195) |
+|---|---|---|---|---|---|---|---|---|
+| Bernays only, seed 1 (production) | 0.185 | 0.302 | 0.241 | 0.755 | 0.318 | 0.606 | 0.625 | 0.872 |
+| Bernays only, seed 2 | 0.183 | 0.329 | 0.241 | 0.752 | 0.273 | 0.576 | 0.578 | 0.892 |
+| Bernays only, seed 3 | 0.188 | 0.329 | 0.236 | 0.755 | 0.227 | 0.576 | 0.672 | 0.872 |
+| + 1,170 Faulhaber lines, seed 1 | 0.180 | 0.281 | 0.207 | 0.796 | 0.364 | 0.606 | 0.688 | 0.913 |
+| + 2,697 Faulhaber lines, seed 1 | *running* | | | | | | | |
+
+Word recall after decoding rises by four points (13 words), outside the spread of the three
+Bernays-only runs; the raw reading improves only slightly.  It is one seed on four pages, so the
+larger run, a second seed and, at the end, the six test pages have to confirm it.
 
 ## Plan (see the notebook entry "Generality")
 

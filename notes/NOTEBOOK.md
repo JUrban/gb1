@@ -986,3 +986,19 @@ Selected (post ≥ 0.8, cost ≤ 5, clean): 2,294 training lines at longhand < 0
 
 Next run `f2_joint_r2_s1`: production recipe + these 2,697 lines at weight 0.75 (so that about
 half of the real lines drawn are Faulhaber's), queued to start when `f2_joint_r1a_s1` ends.
+
+### First two-hand recogniser: better on Bernays (24 Dec, 00:40)
+`f2_joint_r1a_s1` = production recipe, seed 1, + 1,170 Faulhaber lines.  Bernays dev pages
+(314 scored words), all decoded with the same lexicon and language model:
+
+| run | raw CER | decoded WER | 20-best oracle WER | recall all | never (22) | 1–2 (33) | 3–9 (64) | 10+ (195) |
+|---|---|---|---|---|---|---|---|---|
+| Bernays only, seed 1 (production) | 0.185 | 0.302 | 0.241 | 0.755 | 0.318 | 0.606 | 0.625 | 0.872 |
+| Bernays only, seed 2 | 0.183 | 0.329 | 0.241 | 0.752 | 0.273 | 0.576 | 0.578 | 0.892 |
+| Bernays only, seed 3 | 0.188 | 0.329 | 0.236 | 0.755 | 0.227 | 0.576 | 0.672 | 0.872 |
+| **+ 1,170 Faulhaber lines, seed 1** | **0.180** | **0.281** | **0.207** | **0.796** | 0.364 | 0.606 | 0.688 | 0.913 |
+
+Decoded WER and recall are outside the spread of the three Bernays-only seeds (recall +4 points =
+13 words); raw CER only just.  One seed; the larger run and a second seed have to confirm.
+Faulhaber check lines: raw CER 0.379 / WER 0.774, decoded WER 0.658 (production: raw CER 0.803).
+`f2_joint_r2_s1` (2,697 Faulhaber lines at weight 0.75) started 00:35.
