@@ -1,0 +1,22 @@
+# Typing errors in the transcription (PB-MathLog27-30.tex stays as it is; this table corrects the labels the
+# recogniser is trained on).  Only forms that are no words and whose correction is beyond doubt; uncertain
+# readings of the editors (marked "?") and abbreviations are left alone.  wrong<TAB>right<TAB>first place (page.line)
+ausgezeihneten	ausgezeichneten	62.13
+dedutkionsgleich	deduktionsgleich	72.8
+durche	durch	72.9
+einseetzung	einsetzung	63.14
+erfüllbarkeitkeit	erfüllbarkeit	92.21
+erfüllbarkeitgleichgesetzt	erfüllbarkeit gleichgesetzt	96.21
+forlg	folgt	44.29
+individensymbol	individuensymbol	52.11
+nicth	nicht	104.8
+normalfrom	normalform	33.30
+rechnengesetze	rechengesetze	65.4
+spitzwinkilig	spitzwinklig	13.19
+undinnerhalb	und innerhalb	62.15
+varaiblen	variablen	62.18
+verrallgemeinerung	verallgemeinerung	125.11
+verrfahren	verfahren	106.22
+weglasssen	weglassen	65.25
+sondernmit	sondern mit	119.22
+alsovon	also von	119.22

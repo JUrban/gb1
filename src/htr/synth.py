@@ -19,7 +19,7 @@ import numpy as np
 import torch
 from torch.utils.data import Dataset
 
-from htr.charset import encode, normalize
+from htr.charset import encode, fix_typos, normalize
 from htr.data import augment
 from htr.aug2 import augment2, thickness
 
@@ -182,6 +182,10 @@ class BankLines:
         self.geom, self.off = geom, {}
         recs = [json.loads(l) for l in open(f"{bank}/index.jsonl", encoding="utf-8")]
         recs = [r for r in recs if r["page"] not in set(heldout)]      # no crops of held-out pages, whatever the bank was built from
+        for r in recs:                       # typing errors of the transcription (annotations/typos.tsv); a crop whose
+            t = fix_typos(r["tok"])          # correction is two words stays out (it would be drawn as one)
+            r["tok"] = t if " " not in t else r["tok"]
+        recs = [r for r in recs if fix_typos(r["tok"]) == r["tok"]]
         exclude = set(exclude)
         if min_logp is None:        # relative to the bank: drop the worst-aligned crops (the scale of the scores depends on the model)
             min_logp = float(np.quantile([r["logp_char"] for r in recs], drop_worst))

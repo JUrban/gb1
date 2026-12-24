@@ -161,3 +161,17 @@ def test_a_rare_word_keeps_its_best_crop_when_asked():
         assert "menge" not in old.bank and "wahrheitsfunktion" not in old.bank
         assert "menge" in new.bank and "wahrheitsfunktion" not in new.bank and new.n_rescued == 1
         assert new.bank["und"] == old.bank["und"]
+
+
+def test_typing_errors_of_the_transcription_are_corrected_in_the_labels():
+    import re
+    from htr.charset import fix_typos
+    from htr.data import bernays_items
+    ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..")
+    assert fix_typos("noch nicth über") == "noch nicht über"
+    assert fix_typos("eingesetzt undinnerhalb ¤") == "eingesetzt und innerhalb ¤"
+    assert fix_typos("nichts, nicht.") == "nichts, nicht."            # whole words only
+    wrong = {ln.split("\t")[0] for ln in open(os.path.join(ROOT, "annotations", "typos.tsv"), encoding="utf-8") if "\t" in ln and not ln.startswith("#")}
+    assert len(wrong) == 19
+    for it in bernays_items(pages=[62, 104, 119]):
+        assert not wrong & set(re.findall(r"[a-zäöüß]+", it["text"])), it["text"]

@@ -13,7 +13,7 @@ from torch.utils.data import Dataset, Sampler
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from alignfmt import load as load_align, block_of, line_text, ROOT  # noqa: E402
-from htr.charset import encode, normalize  # noqa: E402
+from htr.charset import fix_typos, encode, normalize  # noqa: E402
 
 LINE_H = 96
 
@@ -49,7 +49,7 @@ def bernays_items(pages=None, include_approx=True, include_formula_only=True, au
             if not os.path.exists(img):
                 continue
             if isinstance(a["spec"], list):
-                txt = normalize(line_text(b, a["spec"]))
+                txt = fix_typos(normalize(line_text(b, a["spec"])))
                 if not txt:
                     continue
                 if a["approx"] and not include_approx:

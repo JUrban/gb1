@@ -19,6 +19,7 @@ Spaces, punctuation, digits and the formula placeholder are always single symbol
 from __future__ import annotations
 
 import json
+import os
 import re
 import unicodedata
 from collections import Counter
@@ -76,6 +77,25 @@ def normalize(s: str) -> str:
     s = "".join(_MAP.get(c, c) for c in s)
     s = "".join(c for c in s if c in STOI and len(c) == 1)
     return re.sub(r"\s+", " ", s).strip()
+
+
+_TYPOS = None
+
+
+def fix_typos(s: str) -> str:
+    """Normalised text with the typing errors of the transcription corrected (annotations/typos.tsv)."""
+    global _TYPOS
+    if _TYPOS is None:
+        _TYPOS = {}
+        p = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "annotations", "typos.tsv")
+        if os.path.exists(p):
+            for ln in open(p, encoding="utf-8"):
+                f = ln.rstrip("\n").split("\t")
+                if len(f) >= 2 and not ln.startswith("#"):
+                    _TYPOS[f[0]] = f[1]
+    if not _TYPOS:
+        return s
+    return re.sub(r"[a-zäöüß]+", lambda m: _TYPOS.get(m.group(0), m.group(0)), s)
 
 
 def _bpe(word: str):
