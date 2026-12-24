@@ -11,7 +11,7 @@ ink bright on black.
 """
 from __future__ import annotations
 
-import json
+import json, re
 import random
 
 import cv2
@@ -196,28 +196,39 @@ class BankLines:
         per_char = float(np.quantile([(r["x1"] - r["x0"]) / max(1, len(r["tok"])) for r in recs if not nxt(r)], 0.85))
         # rare_floor: the score cut is relative to all crops, and the recogniser that scored them knows rare
         # words least, so the cut removes most crops of the forms seen once (56 % of them against 16 % of the
-        # frequent ones: data/agents/advice_kit/REPORT.md).  With rare_floor = a lower quantile, a form that
-        # would be left without any crop keeps its best one if that is above the lower quantile.
-        rescued = set()
-        if rare_floor is not None:
-            floor2 = float(np.quantile([r["logp_char"] for r in recs], rare_floor))
-            ok = lambda r: (r["x1"] - r["x0"]) >= 6 and not r.get("approx") and (r["page"], r["line"]) not in exclude
-            best = {}
-            for r in recs:
-                if ok(r) and (r["tok"] not in best or r["logp_char"] > best[r["tok"]]["logp_char"]):
-                    best[r["tok"]] = r
-            rescued = {r["id"] for r in best.values() if floor2 <= r["logp_char"] < min_logp}
-        self.n_rescued = len(rescued)
-        self.bank, self.n_dropped_wide = {}, 0
-        for r in recs:
-            if (r["logp_char"] < min_logp and r["id"] not in rescued) or (r["x1"] - r["x0"]) < 6 or r.get("approx") or (r["page"], r["line"]) in exclude:
-                continue
+        # frequent ones: data/agents/advice_kit/REPORT.md).  With rare_floor = a lower quantile, a word that
+        # would be left without any crop keeps its best one that passes every other check and lies above the
+        # lower quantile.  "Word" = the first run of letters, so that "menge," does not count as a new form
+        # when "menge" has crops (both points from an outside reader's review).
+        def geom_ok(r):
+            if (r["x1"] - r["x0"]) < 6 or r.get("approx") or (r["page"], r["line"]) in exclude:
+                return False
             if nxt(r) and not r["tok"].startswith(FORMULA_TOK):
                 w = r["x1"] - r["x0"]
                 ref = 1.4 * float(np.median(free[r["tok"]])) + 8 if len(free.get(r["tok"], ())) >= 2 else per_char * len(r["tok"]) + 12
                 if w > ref:
-                    self.n_dropped_wide += 1
-                    continue
+                    return None             # too wide next to a formula (counted)
+            return True
+        stem = lambda t: (re.search(r"[a-zäöüß]+", t.lower()) or re.match(r".*", t)).group(0)
+        rescued = set()
+        if rare_floor is not None:
+            floor2 = float(np.quantile([r["logp_char"] for r in recs], rare_floor))
+            have = {stem(r["tok"]) for r in recs if r["logp_char"] >= min_logp and geom_ok(r)}
+            best = {}
+            for r in recs:
+                k = stem(r["tok"])
+                if k not in have and floor2 <= r["logp_char"] < min_logp and geom_ok(r) and (k not in best or r["logp_char"] > best[k]["logp_char"]):
+                    best[k] = r
+            rescued = {r["id"] for r in best.values()}
+        self.n_rescued = len(rescued)
+        self.rescued = sorted(rescued)
+        self.bank, self.n_dropped_wide = {}, 0
+        for r in recs:
+            if (r["logp_char"] < min_logp and r["id"] not in rescued) or (r["x1"] - r["x0"]) < 6 or r.get("approx") or (r["page"], r["line"]) in exclude:
+                continue
+            if geom_ok(r) is None:
+                self.n_dropped_wide += 1
+                continue
             self.off[f"{bank}/img/{r['id']}.png"] = 0.45 * float(np.clip(off.get(f"{r['page']}_{r['line']}", 0.0), -12, 12))
             self.bank.setdefault(r["tok"], []).append(f"{bank}/img/{r['id']}.png")
         self.sents = [s for s in (sentences or []) if len(s) >= 1]
