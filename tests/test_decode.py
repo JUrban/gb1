@@ -142,3 +142,22 @@ def test_word_crops_of_held_out_pages_are_not_used():
         assert sum(len(v) for v in full.bank.values()) == 9
         paths = [p for v in part.bank.values() for p in v]
         assert len(paths) == 6 and not any("_p008_" in p for p in paths)
+
+
+def test_a_rare_word_keeps_its_best_crop_when_asked():
+    """The score cut is relative to all crops and removes most crops of words seen once; --bank-rare keeps
+    the best crop of a form that would otherwise have none, if it is above a lower quantile."""
+    import tempfile, json as _json
+    from htr.synth import BankLines
+    with tempfile.TemporaryDirectory() as d:
+        recs = [dict(id=f"x_p007_l01_w{k:02d}", tok="und", page=7, line=1, k=k, x0=0, x1=40, logp_char=-0.1 - 0.01 * k, approx=False) for k in range(8)]
+        recs += [dict(id="x_p007_l02_w00", tok="menge", page=7, line=2, k=0, x0=0, x1=60, logp_char=-0.9, approx=False),      # rare, mediocre
+                 dict(id="x_p007_l03_w00", tok="wahrheitsfunktion", page=7, line=3, k=0, x0=0, x1=90, logp_char=-5.0, approx=False)]  # rare, bad
+        with open(os.path.join(d, "index.jsonl"), "w", encoding="utf-8") as f:
+            for r in recs:
+                f.write(_json.dumps(r) + "\n")
+        old = BankLines(d, [["und"]], None)
+        new = BankLines(d, [["und"]], None, rare_floor=0.05)
+        assert "menge" not in old.bank and "wahrheitsfunktion" not in old.bank
+        assert "menge" in new.bank and "wahrheitsfunktion" not in new.bank and new.n_rescued == 1
+        assert new.bank["und"] == old.bank["und"]

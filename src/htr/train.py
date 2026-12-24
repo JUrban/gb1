@@ -137,6 +137,13 @@ def main():
     ap.add_argument("--exclude-lines", default=None,
                     help="TSV with columns page, line: lines that are not used for training, so that the model's reading "
                          "of them is independent of their transcription (annotations/examine/lines.tsv)")
+    ap.add_argument("--line-actions", default=None,
+                    help="tsv with columns page, line, action, file_or_box (e.g. data/agents/segment/train_actions.tsv): "
+                         "drop = leave the line and its word crops out; weightX = sampling weight times X; mask / reimage = "
+                         "use the image named in the fourth column (relative to the tsv) instead of the line image")
+    ap.add_argument("--bank-rare", type=float, default=None,
+                    help="word bank: a word form whose crops all fall below the score cut keeps its best crop if that is above "
+                         "this quantile of all scores (e.g. 0.05); default: such forms get no crop (56 %% of the forms seen once)")
     ap.add_argument("--heldout", default=None, help="comma list of pages to hold out in addition to dev/test (k-fold)")
     ap.add_argument("--eval-pages", default=None, help="comma list; default: DEV_PAGES")
     ap.add_argument("--steps-per-epoch", type=int, default=0)
@@ -197,14 +204,37 @@ def main():
         import csv
         excluded = {(int(r["page"]), int(r["line"])) for r in csv.DictReader(open(args.exclude_lines, encoding="utf-8"), delimiter="\t")}
         print("excluded lines:", len(excluded))
+    line_w, line_img = {}, {}
+    if args.line_actions:
+        import csv
+        base = os.path.dirname(os.path.abspath(args.line_actions))
+        for r in csv.DictReader(open(args.line_actions, encoding="utf-8"), delimiter="\t"):
+            key, act = (int(r["page"]), int(r["line"])), r["action"]
+            for part in act.split("+"):
+                if part == "drop":
+                    excluded.add(key)
+                elif part.startswith("weight"):
+                    line_w[key] = float(part[len("weight"):])
+                elif part in ("mask", "reimage"):
+                    f = os.path.join(base, r["file_or_box"].split()[0])
+                    assert os.path.exists(f), f
+                    line_img[key] = f
+                else:
+                    raise ValueError(f"unknown action {part!r} in {args.line_actions}")
+        print("line actions: %d dropped, %d re-weighted, %d with another image" % (
+            sum(1 for r in csv.DictReader(open(args.line_actions, encoding="utf-8"), delimiter="\t") if "drop" in r["action"]), len(line_w), len(line_img)))
     train_items, weights = [], []
     if not args.no_bernays:
         b = [it for it in bernays_items(auto_dir=args.auto_dir, auto_min_score=args.auto_min_score, hand_dir=args.hand_dir)
              if it["page"] not in held and (it["page"], it["line"]) not in excluded]
         print("bernays lines: hand %d, auto %d" % (sum(not it["auto"] for it in b), sum(it["auto"] for it in b)))
         fonly = [it["text"].strip() == "¤" for it in b]
+        for it in b:
+            if (it["page"], it["line"]) in line_img:
+                it["img"] = line_img[(it["page"], it["line"])]
         train_items += b
-        weights += [args.formula_weight if fo else (args.approx_weight if it["approx"] else 1.0) for it, fo in zip(b, fonly)]
+        weights += [(args.formula_weight if fo else (args.approx_weight if it["approx"] else 1.0)) * line_w.get((it["page"], it["line"]), 1.0)
+                    for it, fo in zip(b, fonly)]
         print("bernays lines with text %d, formula only %d (sampling weight %.2f), flagged approximate %d (weight %.2f)" % (
             len(b) - sum(fonly), sum(fonly), args.formula_weight, sum(bool(it["approx"]) and not fo for it, fo in zip(b, fonly)), args.approx_weight))
     for spec in args.extra:
@@ -268,7 +298,7 @@ def main():
         tot_ = sum(freq.values()); freq = {k: v / tot_ for k, v in freq.items()}
         skw = dict(jsonl=args.synth_jsonl, max_word_w=640, thick_p=(0.3, 0.0)) if args.synth_jsonl else {}
         sds = SynthBatches(bs=args.bs, seed=args.seed, max_px=args.bs * 1300, grades=args.synth_grades, aug=args.aug, freq=freq, **skw,
-                           bank=args.bank, bank_prob=args.bank_prob, heldout=sorted(held), excluded_lines=sorted(excluded),
+                           bank=args.bank, bank_prob=args.bank_prob, heldout=sorted(held), excluded_lines=sorted(excluded), bank_rare=args.bank_rare,
                            aug_set=args.aug_set, geom=args.synth_geom, offsets=args.bank_offsets)
         synth_it = iter(DataLoader(sds, batch_size=None, num_workers=6, prefetch_factor=4))
     t0 = time.time()
