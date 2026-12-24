@@ -86,6 +86,8 @@ def main():
     ap.add_argument("--signs", action="store_true", help="sign-level targets (src/htr/signs.py) instead of spelling")
     ap.add_argument("--extra", action="append", default=[], help="jsonl[:sampling weight per item]")
     ap.add_argument("--no-bernays", action="store_true")
+    ap.add_argument("--approx-weight", type=float, default=1.0,
+                    help="sampling weight of manuscript lines whose transcription is flagged approximate (image and text do not match fully)")
     ap.add_argument("--all-pages", action="store_true",
                     help="production model: train on every transcribed line, dev and test pages included; "
                          "its quality cannot be measured on held-out pages (use the split model's figures as a lower bound)")
@@ -137,7 +139,9 @@ def main():
         b = [it for it in bernays_items(auto_dir=args.auto_dir, auto_min_score=args.auto_min_score, hand_dir=args.hand_dir)
              if it["page"] not in held and (it["page"], it["line"]) not in excluded]
         print("bernays lines: hand %d, auto %d" % (sum(not it["auto"] for it in b), sum(it["auto"] for it in b)))
-        train_items += b; weights += [1.0] * len(b)
+        train_items += b; weights += [args.approx_weight if it["approx"] else 1.0 for it in b]
+        if args.approx_weight != 1.0:
+            print("lines flagged approximate: %d of %d, sampling weight %.2f" % (sum(bool(it["approx"]) for it in b), len(b), args.approx_weight))
     for spec in args.extra:
         items, w = load_extra(spec)
         train_items += items; weights += [w] * len(items)

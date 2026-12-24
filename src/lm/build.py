@@ -5,7 +5,7 @@
 In-domain text of the held-out pages (default: dev + test pages) is excluded,
 so that recognition results on those pages are honest.
 """
-import argparse, json, math, os, re, sys
+import argparse, glob, itertools, json, math, os, re, sys
 from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -37,6 +37,9 @@ def main():
     ap.add_argument("--weights-from", default=None,
                     help="info.json of an earlier build: take its interpolation weights instead of tuning them on the dev pages "
                          "(for the production model, which holds nothing out: --heldout '' --weights-from models/lm/info.json)")
+    ap.add_argument("--more", action="append", default=[], metavar="NAME:DIR",
+                    help="a further text component: a folder of plain-text files (e.g. logic:data/agents/logic_texts/text); "
+                         "its trigram model joins the mixture and its words (seen twice or more) the lexicon")
     args = ap.parse_args()
     held = {int(x) for x in args.heldout.split(",") if x}
     os.makedirs(args.out, exist_ok=True)
@@ -94,6 +97,27 @@ def main():
     models, names = [m_dom], ["bernays"]
     if wiki:
         models.append(KN(3).train(wiki, vocab)); names.append("wiki")
+    more = []
+    for spec in args.more:
+        nm, d = spec.split(":", 1)
+        ss = []
+        for f in sorted(glob.glob(os.path.join(d if os.path.isabs(d) else f"{ROOT}/{d}", "*.txt"))):
+            ss += sentences(re.sub(r"(?<=[.!?;:]) ", "\n", open(f, encoding="utf-8", errors="replace").read()))
+        more.append((nm, ss))
+        print(f"more text {nm}: {len(ss)} sentences, {sum(map(len, ss))} tokens")
+    if more:        # the vocabulary grows by the new components' words, so the earlier models are trained again on it
+        for nm, ss in more:
+            c = Counter(w for s_ in ss for w in s_)
+            add((w for w, n in c.items() if n >= 2), nm)
+        json.dump({w: sorted(s_) for w, s_ in lex.items()}, open(f"{args.out}/lexicon.json", "w"), ensure_ascii=False)
+        print("lexicon with the further components", len(lex))
+        vocab = set(lex) | set(".,:;!?()-„“§/'=+&…¤") | {str(d) for d in range(10)}
+        m_dom = KN(3).train(dom + dom27, vocab)
+        models, names = [m_dom], ["bernays"]
+        if wiki:
+            models.append(KN(3).train(wiki, vocab)); names.append("wiki")
+        for nm, ss in more:
+            models.append(KN(3).train(ss, vocab)); names.append(nm)
     if args.weights_from:
         wf = json.load(open(args.weights_from))
         mix = Mix(models, wf["weights"], unigram, wf["unigram_weight"])
@@ -108,15 +132,17 @@ def main():
     for a in grid:
         for u in [0.02, 0.05, 0.1, 0.2]:
             if len(models) == 2:
-                w = [a * (1 - u), (1 - a) * (1 - u)]
-            else:
-                w = [1 - u]
-            mix = Mix(models, w, unigram, u)
-            pp = perplexity(mix, dev)
-            if best is None or pp < best[0]:
-                best = (pp, w, u)
-            if len(models) == 1:
-                continue
+                ws = [[a * (1 - u), (1 - a) * (1 - u)]]
+            elif len(models) == 1:
+                ws = [[1 - u]]
+            else:                                   # in-domain share a, the rest divided among the other components in tenths
+                k = len(models) - 1
+                parts = [p_ for p_ in itertools.product(range(11), repeat=k) if sum(p_) == 10]
+                ws = [[a * (1 - u)] + [(1 - a) * (1 - u) * x / 10 for x in p_] for p_ in parts]
+            for w in ws:
+                pp = perplexity(Mix(models, w, unigram, u), dev)
+                if best is None or pp < best[0]:
+                    best = (pp, w, u)
     pp, w, u = best
     print("dev perplexity %.1f  weights %s  unigram %.2f" % (pp, dict(zip(names, [round(x, 3) for x in w])), u))
     for nm, m in zip(names, models):

@@ -1284,3 +1284,32 @@ volume is most of that gap.
 Started on this: `scripts/more_data_runs2.sh` (pre-train / fine-tune / joint).  First, cheap arm:
 the existing two-hand model fine-tuned on Bernays alone (production mixture without diary lines,
 learning rate 4e-5, 40 epochs) → `models/p2_ft_jr2_s1`, in the free GPU slot.
+
+### More agent reports: logic texts, the 1838 reader, the printed readers (24 Dec, 10:55)
+**Logic texts** (Sonnet, 21 tool calls).  42 public-domain works, 21 MB; the core set
+(`data/agents/logic_texts/text`, 28 works: Frege, Schröder, Dedekind, Hilbert, Hausdorff, Weyl,
+Husserl, Bolzano, Wittgenstein, Poincaré in German, …) is 2.07 M tokens in our tokenisation.
+Authors dead by 1955 only; Deutsches Textarchiv not used (robots.txt).  Checked here:
+`src/lm/build.py --more logic:DIR` (new option: further trigram components, tenths-grid over the
+mixture weights) → `models/lm_logic`: **dev perplexity 88.1 → 79.3**; weights bernays 0.784,
+logic 0.176, wiki 0.02 (wiki alone 677, logic alone 535).  Lexicon 263,826 → 273,158.  Whether
+this lowers word error is to be decoded (the comparison was started and stopped again: I was
+above the 20-core budget with two trainings, the alignment, and the agents' own runs).
+
+**1838 reader** (Sonnet, 125 tool calls).  Key for 26 pieces (Gabelsberger's own poem, 19 poems by
+Klopstock, Herder, Goethe, Voß and others, a closing prose piece) covering shorthand pages 8–13
+and 15–94; the texts were transcribed from the handwritten longhand volume in one pass —
+unverified, to be confirmed by alignment.
+
+**Printed readers** (Sonnet, 89 tool calls).  The full text of Tromlitz's story (31,650 words,
+OCR of an 1881 edition) with the start page of each of the 22 chapters in the shorthand edition
+of 1886 (PDF 7–87): about 2,000 printed shorthand rows with known text, without line breaks.  In
+the other readers only a handful of poems; the two "Lesebuch zur Preisschrift" volumes have a
+printed table of contents (titles and authors), texts mostly not fetched.
+
+Both keys went to an Opus agent ("print"): whole-row cutting of the printed pages (the manuscript
+segmenter fragments printed rows: 21–37 "lines" on pages of 25 rows), a stream aligner for prose,
+cost and margin per row against a control with the wrong chapter, export with a check set.
+
+**Fine-tuning arm, first sign.**  `p2_ft_jr2_s1` (two-hand model → Bernays mixture alone, lr 4e-5):
+dev raw CER 0.172 at the start, 0.167 / 0.165 / 0.165 at epochs 5 / 10 / 15.
