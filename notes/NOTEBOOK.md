@@ -1611,3 +1611,47 @@ words. Shape retrieval as a source of line readings: oracle 80 -> 76 against 79 
 concerns noted, unmeasured: calibration matches a token anywhere in the line; the truecasing table is
 built from all pages, test pages included (to check). Decoder patch waits for the decoder agent's report;
 then one joint re-tuning with `lm_best`.
+
+## Large run stopped again; retrieval as a second proposer; two training options (24 Dec, 12:55)
+
+**GPU decision.** The two pre-training runs side by side simply halved each other (84 s and 112 s per
+epoch; in units of the 10 M network 51.5 lines/s together against 52 alone: no gain from sharing).
+Everything downstream waits for the fast arm, and the large arm would also have fixed data conventions
+that four agents are still examining (transcription conventions, size factors, printed rows, the second
+dictionary). Stopped the large run at 12:36 after 8 epochs (log kept in
+`models/_stopped_p1_big_r6z_s1_1236`); the fast arm alone needs 47 s per epoch and ends about 15:00.
+Rule from now on: one training job at a time unless a job is short; order by how much the next decision
+depends on it.
+
+**Retrieval of outlines (agent "retrieval", Opus; the outside reader's main proposal).**
+- Descriptors, training pages with blocks held out (3,323 queries): same spelling in the first five for
+  75 % with the outside reader's histograms, 81 % with local CNN frames, **91 % with the recogniser's
+  encoder features** (whitened, pooled over the span); same word family with the exact spelling removed:
+  48 / 59 / 78 %. For words with one or two exemplars 48 % against 79 %. Optimistic: the recogniser has
+  seen these pages and the crops were cut with the true text.
+- Spans from the best path match the true word for 99 % of words read right and 75 % of words read wrong.
+- Development pages, nothing of the transcription used: of 359 letter words 59 are in none of the 20
+  readings; retrieval has the true word among its first 10 for **27 of the 59** (CTC score on the same
+  span over the same bank words: 18; over the 20,000-word lexicon: 13; shuffled labels: 3).
+- But the recogniser cannot confirm them: of 37 right substitutions **none** beats the current reading on
+  the full-line CTC score (median 11.5 nats worse); with the language model 3 do.
+- Oracle over a word network (any combination of slots), 420 tokens: 84 errors with the 20 readings,
+  **60 with 10 retrieved words per span** (67 with CTC-scored lexicon words, 77 with shuffled labels).
+  As a plain list with single substitutions the advantage disappears (76 against 75).
+- First choice: 123 now; with retrieval scored by CTC + LM 115, and the same 115 from lexicon words
+  without retrieval: no gain that can be credited to retrieval.
+- Across sources: the dictionary has the right headword among the first ten for 49 % of the words it
+  holds, the second hand for 83 % — but of the *missing* words they find 2 of 21 and 7 of 23.
+- By-product: a reading that is not among the five nearest spellings of its own span is wrong 70 % of the
+  time (40 of the 72 wrong words caught by 57 flags); the rest are wrong 11 % of the time. A candidate
+  feature for the calibration of the edition's confidence marks; not yet compared with the present one.
+Conclusion: retrieval is a real second proposer (it reaches words the lists lack, as the outside reader
+expected), and worthless with the present recogniser as its only judge. A pipeline stage needs a word
+network handed to the LLM re-ranker, or a verifier, fitted on out-of-fold readings. Parked until the fold
+readings exist.
+
+**Two training options** (`80f5cd0`), both untested in training:
+- `--bank-rare Q`: a word form whose crops all fall below the bank's score cut keeps its best crop if it
+  is above the Q-quantile. On `wordbank_b4a`: forms with a crop 972 -> 1,500 at Q = 0.05 (1,393 at 0.10).
+- `--line-actions data/agents/segment/train_actions.tsv`: 51 lines dropped, 102 re-weighted, 27 with a
+  masked or re-cut image (the cutting audit's list).
