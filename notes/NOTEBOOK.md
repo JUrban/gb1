@@ -2356,3 +2356,41 @@ now running - and material in Bernays's hand, of which all that is transcribed i
   the labelled material in this hand would grow from 7,183 to about 11,800 words. Given that words
   never seen in this hand are read right 43 % of the time and words seen ten times 91 %, this is the
   input most likely to move the result. To be put to the user.
+
+## Third outside review: what was taken, first results (24 Dec, 23:27)
+
+`advice/Bernays-third-review.md` and its kit (extracted to `data/agents/advice_kit3`, all code read before
+anything was run; the kit's own tests give the output its `tests.txt` lists; its public profile of the
+folds reproduces byte for byte). The review agrees with keeping A1 as the reference, finishing the
+folds and letting the large run go on. Its points, in the order worked:
+
+1. **A missed word may be read right elsewhere on the page** (its main proposal: a reader that looks up
+   other occurrences). Its diagnostic on the blind readings of folds 0 and 1 (`profile_folds.py
+   --readings data/cv/a1_lmb`, strictly alphabetic tokens): 226 tokens are unseen in the fold's training
+   pages; 105 are read right, 20 more are in another of the line's 20 readings, 101 are in none. 51 of
+   the 226 have the same spelling on another line of the same page group - but of the tokens not read
+   right, another line's first reading in the group contains the spelling for **8** (5 on the same
+   page), and another line's 20 readings for 15. That is 0.4 points of word error at most (0.7 with
+   all 20 readings, and membership can be accidental). By the review's own rule ("if the spelling is
+   absent everywhere, stop extending the cache") the look-up reader is not built: a word the model
+   cannot read on one line it mostly cannot read on the next.
+2. **The tuner did not replay the reading path** (it took typo-corrected text and skipped rows without
+   text, whose readings give the context of the next line; hence 328 against 327 on fold 0). The kit's
+   patch is applied (commit d1179e0): fold 0 now replays to 327 errors with all 186 first readings
+   identical to the stored ones (`check_replay.py`). Earlier grid figures (notebook above) were made
+   with the old replay; differences between settings stand, levels move by a word.
+3. **`cv_rescore.py` skipped missing pages and unscored lines silently.** Patch applied: it now stops.
+   The two-fold figure (630 -> 614 nested) is unchanged under the checks.
+4. **Calibration feature "raw reading has the same token"** fired for the token anywhere in the line.
+   `calibrate.py --greedy aligned` asks for the same place. Folds 0+1, leave-one-page-out: NLL 0.4437
+   against 0.4446, ECE 0.0090 against 0.0077 - no difference; chosen at the five-fold refit.
+5. **What the decoder's temperature does** (frame power against a power after summing paths against the
+   character gate; the kit's `ctc-powers.patch`): running on folds 0 and 1 with a patched COPY of the
+   decoder (the tree's decoder is in the fingerprint of the fold readings still being made).
+6. **Assisted reading** (rows next to transcribed rows are the edition's real task; 575 untranscribed
+   rows on fold pages): a first measure - context of a line = transcription of the row before - is
+   prepared (`cv_tune.py`, a set with `"_context": "known"`) and runs after 5.
+
+Also taken: report the reading list of page 4 apart and keep the inclusive figure; use the last
+checkpoint, not one chosen on the development pages; if the large model wins, a 10 M run on the same
+data before size is credited.
