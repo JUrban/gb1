@@ -2097,3 +2097,23 @@ no harm when held to the candidates, and still recovers a quarter of what the li
 one run each, 61 lines. As a stage of the toolchain it would be an optional, paid one (about 90,000 tokens
 per four pages); not adopted, noted as an option for the user. Qwen's scores for the same readings are
 being computed on the CPU for the like-for-like figure.
+
+## Word error with punctuation ignored; the worst lines looked at (24 Dec, 17:25)
+
+Ten of A1's 73 word errors on the dev pages are tokens that differ only in an attached punctuation mark
+and seven are missed stand-alone marks or numerals. Counting only letters, digits and formula marks
+(407 tokens): A1 55 errors = **13.5 %** (last checkpoint 53 = 13.0 %); the production model with the old
+decoder and language model 103 = 25.3 %; `p2_ft_jr2_s1` with temperature 0.5 and the old language model
+83 = 20.4 %. Both figures are reported from now on; the edition's text is judged by the second.
+
+Sheet of the nine lines with three or more errors (`scratchpad/a1_worst.png`, dev pages only): no cropping
+or segmentation fault in eight of them. What they show instead:
+* numerals and roman numerals in longhand inside the text ("i 1) - 4)", "(bzw i - iii)", "1, 2, 3, ...")
+  are read badly, and the transcription is not uniform about them: "0, 1/2, 1" at the end of 30.1 is a
+  formula mark in the reference, "1, 2, 3, ..." in 89.8 is text;
+* interlinear insertions (the two "ist" above the line in 89.18) are missed;
+* 53.21 is a line whose right end is two short lines written one above the other - the one real
+  segmentation case;
+* compounds written apart or together ("hinzu genommen" / "hinzugenommen", "weg gelassen") cost two errors
+  each although nothing is misread.
+None of this points to a fault that could be repaired outside the recogniser.
