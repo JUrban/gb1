@@ -1965,3 +1965,34 @@ matter for training.
 
 **A1** at epoch 55 of 150: raw CER 0.142 on the dev pages (0.163 at 40, 0.146 at 45). No model before
 was below 0.162.
+
+## Re-ranking after the new decoder; what is left of the errors; language models rebuilt (24 Dec, 16:18)
+
+**LLM re-ranking on top of the new decoder** (`p2_ft_jr2_s1`, dev pages read blind with the new settings
+and `lm_best`: 87 word errors of 420; LLM scores computed on the CPU in float32 because the GPU is taken,
+32 min for the four pages on 19 cores). Grid over gamma and delta, always starting from the decoder's own
+score (`rescore.py` used the already re-ranked score when tuned a second time: fixed):
+
+| | word errors of 420 |
+|---|---|
+| no re-ranking | 87 |
+| best weights on these pages (gamma 0.25, delta 1.5) | 81 |
+| the old weights (0.45, 3.0) | 90 |
+| weights chosen on the other three pages, page by page | 87 |
+
+With the old decoder the same stage took the production model from 126 to 110 (tuned on the dev pages).
+Most of what the LLM added is now done by the decoder and the normalised language model; what it still
+adds is within noise on 61 lines. The 20 readings contain a better line for 20 more words (oracle 67), so
+the room is there and this chooser does not find it. To be settled on the fold readings (930 lines).
+
+**The 87 errors by kind** (word alignment): another word 31; word missed 13; near miss of at most two
+letters 10 (formeln/formel, logischen/logische, menge/mengen: endings); only the punctuation attached to
+the word differs 10; punctuation or figure missed 8; word inserted 4; formula sign missed, inserted or
+confused 5; rest 6. So about a fifth of the word errors are punctuation, and one "error" is a typing
+error of the transcription on a dev page ("gesamsystems:", read as "gesamtsystems:"), left as it is.
+
+**Language models rebuilt with the typing errors corrected**: `models/lm_logic2` + `models/lm_best2`
+(dev and test pages held out; same 87 errors for `p2`), and for the edition `models/lm_logic_all` +
+`models/lm_best_all` (all pages). `models/lm_best` stays in place for the comparisons made with it today.
+
+**A1** at epoch 100 of 150: raw CER 0.108, raw WER 0.340 on the dev pages.
