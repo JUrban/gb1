@@ -2137,3 +2137,33 @@ both are full-length runs, the loser is stopped:
 * `models/p1_big_r7zs_h_lr2_s1`: everything fresh, half the learning rate (2e-4), warm-up 5 %.
 What decides: the training loss after 6-10 epochs (the 10 M network was at 2.5 after 8 and 2.3 after 10).
 The chain is stopped; a new one is started on the winner.
+
+## Large network: starting the convolutional layers from the trained small one ends the plateau (24 Dec, 17:37)
+
+First ruled out that the new training file is at fault: 80 random rows of `train_r7z`, `train_r7zs` and
+`train_r7zs_h` read with the trained 10 M diary model give CER 0.120 / 0.144 / 0.144 - images and texts
+belong together, and the shear costs that model 2.4 points on lines it was trained on unsheared.
+
+Training loss of the two variants, side by side at half speed:
+
+| epoch | 1 | 3 | 4 | 5 | 6 | 7 | 10 |
+|---|---|---|---|---|---|---|---|
+| stuck run (all fresh, lr 4e-4) | 6.88 | 4.61 | | 3.17 | | | 2.90, then 2.8 to epoch 30 |
+| convolutional layers from `p1_fh_r6z_s1` | 3.74 | 3.13 | 3.07 | 2.64 | 2.18 | 1.98 | **1.59** |
+| all fresh, lr 2e-4, warm-up 5 % | 7.25 | 5.30 | 5.01 | 4.29 | 3.19 | 3.15 | stopped at 7 |
+| for comparison: the 10 M network, all fresh | 3.94 | 3.14 | | 2.90 | | | 2.26 |
+
+The first variant is through after five epochs and learns faster than the 10 M network did; it is kept
+(`models/p1_big_r7zs_h_cnn_s1`, 550 epochs, memory share 0.47). The second was stopped at epoch 7 to give
+the GPU back, before its warm-up was over: whether half the learning rate alone would have been enough is
+**not** answered. What is shown is only that twelve fresh layers on fresh convolutions did not find the
+alignment in 3,300 steps and that they find it within 550 steps on trained convolutions.
+
+**Folds started beside it (17:34)**: `scratchpad/folds_a1.sh`, A1's recipe with 100 epochs from
+`p1_fh_r6z_s1/last.pt`, memory share 0.45, each fold read on the CPU when trained (`data/cv/a1_lmb`).
+Two jobs halve each other, so the total is the same as one after the other; this order gives the fold
+readings (decoder tuning, calibration, the 930-line figure) around 05:40 instead of noon and keeps
+something running if the large run should fail in the night. Chain `scratchpad/after_big_v6.sh` waits for
+the large run, then fine-tunes it (`models/f2_joint_b1_bigr7_s1`) and scores it on the dev pages.
+The fold models have a 100-epoch schedule, A1 itself 150 (0.108 against 0.100 raw CER on dev at those
+points of A1's own curve): the fold figures will be slightly pessimistic for A1.
