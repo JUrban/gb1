@@ -49,7 +49,11 @@ Working notes with every experiment, dead end and decision are in
   model (word error 28.5 % → 23.0 %, averaged over three recognisers), and the recogniser is first
   trained on 49,275 lines of Faulhaber's diaries and then on the manuscript (→ 17.4 %; raw
   character error 16.3 % → 10.0 %).  This morning's chain stood at 30.0 % before and 26.2 % after
-  re-ranking on the same pages.  Details and caveats: `reports/more_data.md`.
+  re-ranking on the same pages.  **Caveat (22:53):** those four pages are easier than the
+  manuscript.  Cross-validation over the other pages (two of five folds in, 351 lines, each read by
+  a model that never saw it) gives about 29 % word error for the new reader; the old chain cannot
+  be measured that way, so old against new is settled by one reading of the test pages (old:
+  34.1 %).  Details: `reports/more_data.md`.
 * The recogniser knows Bernays's vocabulary, not Gabelsberger's system: a word
   it has not met in the transcribed lines is right about one time in four.
   The machine readings are proposals for a reader who knows shorthand, not a

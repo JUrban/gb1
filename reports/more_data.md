@@ -1,6 +1,6 @@
 # More data, more hands
 
-Started 2026-12-23, results as of 2026-12-24, 17:46 (the sections "24 December" below are the newest).  Question: the recogniser read 72 % of the
+Started 2026-12-23, results as of 2026-12-24, 22:53 (the sections "24 December" below are the newest).  Question: the recogniser read 72 % of the
 words on unseen pages of the manuscript; can more material make it better, and more general?
 Lab notes: `notes/NOTEBOOK.md`; commands of every run: `scripts/more_data_runs.sh`.
 
@@ -446,15 +446,54 @@ after ten (the 10 M network: 2.26).  A variant with half the learning rate and e
 stopped at epoch 7, before it could show anything.  33 minutes of GPU were lost; the configuration
 should have been watched for 20 minutes before a 9-hour run was queued on it.
 
-### Running (17:46)
+### Unseen pages in general: about 29 %, and the development pages are easy
 
-* The large pre-training in its repaired form (`models/p1_big_r7zs_h_cnn_s1`, 550 epochs), then its
-  fine-tuning on the manuscript.  Expected around noon on 25 December.
-* Beside it the five folds of the new recipe (100 epochs each, 930 scored lines in all), each read
-  with its own language model when trained; expected by about 04:00.  They give the figure that the
-  61 development lines cannot, the decoder settings, the decision on re-ranking and a new calibration.  The cross-validation harness is in the repository
-(`scripts/cv.py`) with a language model per fold; fold readings come next and will carry the tuning of
-re-ranking and calibration, and the comparison of training options, on 930 lines instead of 61.
+The four development pages are 61 lines.  To measure on more, the same recipe is trained five times,
+each time without a fifth of the manuscript's pages (and without their words in the language model and
+the word bank), and each fifth is read by the model that never saw it (`scripts/cv.py`; 930 scored
+lines in all; the six test pages are in no fold).  Two of the five folds are in:
+
+| fold | lines | words | raw character error | raw word error | decoded character error | decoded word error |
+|---|---|---|---|---|---|---|
+| 0 | 186 | 1,076 | 15.9 % | 45.4 % | 12.6 % | 30.4 % |
+| 1 | 165 | 1,078 | 14.7 % | 42.3 % | 11.1 % | 28.1 % |
+| both | 351 | 2,154 | 15.3 % | 43.8 % | 11.9 % | **29.3 %** |
+
+So the new recipe reads an unseen page of this manuscript with about 29 % word error, not 17 %.  The
+17.4 % above is true of the four development pages, which are easier than the average page: on
+development page 89, which is in fold 0, the fold model makes 24 errors and the model above 20 (of
+132), so the fold models are not much weaker; the other pages are harder.  Page 4 alone (a reading
+list in Latin script with English titles, not shorthand) has 64 % and a sixth of fold 0's errors;
+pages 3, 5, 60, 104 and 108 are between 30 and 43 %.  With punctuation ignored fold 0 is at 25.5 %.
+
+This changes how every figure in this report is to be read.  All development-page figures, old and
+new, are flattered by the same pages, so the order of the models stands, but the level does not
+carry over.  The old chain cannot be run on the folds (its starting model was trained on every
+page), so the like-for-like comparison of old and new is the single reading of the six test pages,
+where the old chain had 34.1 % (32.9 % for the two-hand model).
+
+What the folds have settled so far, on two folds:
+
+* The decoder's flattening of the recogniser's certainty is right in kind; on fold 0 its best value
+  is 0.6-0.7 instead of 0.5 (316 against 328 errors, interval of the difference −2.1 … −0.3 points).
+  The size of the general word list and the price of unknown words make no difference.  Nothing is
+  changed before all five folds are in.
+* Re-ranking with the local language model, with its two weights chosen on the other fold: 630 → 614
+  errors (−0.7 points, 95 % interval −1.8 … +0.2).  Same direction on both folds, not yet secured.
+  The old weights are outside the good region and are re-fitted either way.
+* Confidence: fitted on fold 0 and tested page by page, the calibrated probability is close to the
+  truth (expected calibration error 0.017; raw 0.140).  Words marked high are right 94 % of the
+  time, medium 78 %, low 43 %.
+
+### Running (24 December, 22:53)
+
+* The large pre-training in its repaired form (`models/p1_big_r7zs_h_cnn_s1`): epoch 194 of 550,
+  loss 0.50 and falling; ends about 07:00 on 25 December, its fine-tuning on the manuscript about
+  11:00.
+* Folds 2-4 of the new recipe, one after the other beside it; the last is read by about 04:10.  Then:
+  the figure on 930 lines, the decoder settings, the decision on re-ranking, the calibration.
+* After that the choice between the 10 M and the 29.5 M model is written down, and only then are the
+  test pages read, once.
 
 ## What is next (as of 23 December; superseded by the sections above)
 
