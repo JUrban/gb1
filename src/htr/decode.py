@@ -72,9 +72,11 @@ def close_ctx(ctx):
 
 class Decoder:
     def __init__(self, lm, lexicon: Lexicon, alpha=0.6, beta=1.5, beam=32, oov_base=-8.0, oov_char=-1.5,
-                 char_floor=math.log(1e-3), max_chars=5, lookahead=False, gen_pen=0.0):
+                 char_floor=math.log(1e-3), max_chars=5, lookahead=False, gen_pen=0.0, final_space=True, temp=1.0):
         self.lm, self.lex = lm, lexicon
+        self.temp = temp                # optical log-probabilities are multiplied by this (< 1: less trust in the recogniser's certainty)
         self.gen_pen = gen_pen          # added to the score of a word that no domain source knows (<= 0)
+        self.final_space = bool(final_space)    # False: a reading may not end in a space (see decode)
         self.lookahead = bool(lookahead)
         if self.lookahead:
             lexicon.set_lookahead(lm)
@@ -156,6 +158,9 @@ class Decoder:
 
         Prefixes are nodes of a trie over CTC symbols (node 0 = empty), so multi-letter
         units and single characters are handled alike."""
+        if self.temp != 1.0:
+            lp = lp * self.temp
+            lp = lp - np.logaddexp.reduce(lp, axis=1, keepdims=True)     # a constant per frame: only char_floor sees it
         T, V = lp.shape
         parent, sym, child = [-1], [0], {}
         info = [(0.0, 0, tuple(ctx), "", False)]
@@ -195,6 +200,11 @@ class Decoder:
                     n2[1] = lse(n2[1], p)
             scored = sorted(((lse(v[0], v[1]) + info[k][0] + la[k], k) for k, v in new.items()), reverse=True)[: self.beam]
             beam = {k: tuple(new[k]) for _, k in scored}
+        # A reading that ends in a space says "another word follows here" without naming it.  Its text is
+        # listed without the space, so it used to win with the score of a line it does not contain, over
+        # the readings that do name the last word.  No training target ends in a space.
+        if not self.final_space:
+            beam = {k: v for k, v in beam.items() if lastch[k] != " "} or beam
         out = []
         for node, (pb, pnb) in beam.items():
             st = self._finish_word(info[node])
@@ -251,8 +261,8 @@ def decoder_settings(lm_dir: str, **override):
     if not os.path.exists(f):
         f = os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), "config", "decoder.json")
     if os.path.exists(f):
-        kw.update({k: v for k, v in json.load(open(f)).get("best", {}).items() if k in kw or k in ("max_chars", "char_floor", "lookahead")})
-    kw.update({k: v for k, v in override.items() if v is not None})
+        kw.update({k: v for k, v in json.load(open(f)).get("best", {}).items() if k in kw or k in ("max_chars", "char_floor", "lookahead", "final_space", "temp")})
+    kw.update({k: v for k, v in override.items() if v is not None})     # None = "not given"; for all words pass general_top=10**9
     return kw
 
 

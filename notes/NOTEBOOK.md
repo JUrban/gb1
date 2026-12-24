@@ -1697,3 +1697,116 @@ never saw the manuscript, cannot tell composed from real (19 % first for both). 
 weak part (49 % first), compounds the strong one (83 %). By eye 33 of 40 plausible. Only 145 of the 1,001
 words occur in the sentences used for cut-and-paste lines; the rest appear in the 20 % of lines made of
 random words. For folds the extension must be rebuilt per fold (donor pages). Untested in training.
+
+## The whole Faulhaber download; second outside review; three more agent reports (24 Dec, 14:56)
+
+**Round 7 = everything.** The download is complete: 10,897 entries, 114,000 text lines (105,533 clean),
+1,383,343 words, 4,293 scans. The 1,497 new scans were cut at both sizes and aligned on the GPU with
+`--reuse r6` (7 min next to the training run). `align_r7.jsonl`: 101,275 pairs from 4,286 scans;
+**`train_r7` / `train_r7z`: 69,641 lines, 953,749 words from 3,749 scans**; not trained on: 9,551 lines
+from 509 scans (scan numbers divisible by 8). The frozen check sets `check_v1` / `check_v1z` stay the
+yardstick. The pre-training run in progress uses r6z; r7z goes into the next one.
+
+**Second outside review** (`advice/Bernays-follow-up.md` with a kit; it read the public commits up to
+abd54f1). Its three implementation checks, each confirmed here before changing anything:
+
+| point | what I found | done |
+|---|---|---|
+| a large checkpoint passed to a recipe without size flags is loaded into the default 10 M network; `strict=False` hides it | true: with `--rnn 256 --layers 6` only 40 % of the parameters of the 29.5 M checkpoint load | `train.py` takes the architecture from the start model unless flags say otherwise, prints the share loaded, and stops on tensors that do not fit (`--partial-init` to allow) |
+| the schedule assumes `steps-per-epoch` batches, wide lines make more | true: 108 batches instead of 100 on the zoomed diary lines (41 % wider than 1,300 px), so the learning rate reaches its minimum early: in `p1_fh_r6z_s1` it is 3e-8 at epoch 190 of 200 and the last ten epochs or so are idle | the schedule now counts the batches the sampler makes |
+| the scoring arm names the unzoomed check file | true | `score` takes the check file, default `check_v1z` |
+| fold language models built with `build_adapted.py` could keep words of held-out pages | not the case for the harness (`cv.py lm` builds with `build.py --heldout` and asserts that no lexicon word is credited to held-out text); it will matter when `lm_best` is rebuilt per fold | noted for the decoder package |
+| rare-crop rescue keys on the raw token and chooses before the width check | true | rescue now groups by the word without punctuation and applies every check first: 972 -> 1,395 forms with a crop (423 rescued; before 530 by the looser count) |
+
+Sheet of 40 rescued crops read by eye: labels plausible throughout, no wrong-word crop seen; visible
+flaws are crops with attached punctuation or quotation marks, one struck-through word ("vergleich"), one
+longhand name ("Peano"), and two typing errors in the labels ("nicth", "weglasssen") - which led to:
+
+**Typing errors in the transcription.** Listing the 140 word forms of the training pages that no other
+text source knows and reading them in their lines gave 19 certain typing errors (nicth, normalfrom,
+varaiblen, ausgezeihneten, einseetzung, weglasssen, verrfahren, dedutkionsgleich, undinnerhalb, ...).
+`annotations/typos.tsv` corrects them in the training labels and in word-bank crops (18 lines; none on a
+development page; the table was made from training pages only and test pages were not inspected). The
+source snapshot is untouched. Not touched: readings the editors marked uncertain ("wendnts?", "erleds?",
+"urleitungsformeln?") and abbreviations. One observation for the edition, not a correction: on p. 13 the
+transcription has "die Summe der Rezidualen ganzer Zahlen ist nicht konvergent" three times; the
+mathematics suggests "Reziproken", but that is the kind of guess the handoff rules forbid without sign
+evidence, so it is only flagged here for a reader of the signs. The language model still contains the
+typing errors as words; they go when it is rebuilt.
+
+The review's main recommendation - keep the 10 M pre-training, bring forward a verifier that decides
+between the incumbent word and retrieved or lexicon alternatives with a small learned ink comparator -
+is with an agent ("verifier", Opus): the comparator on our word bank with our folds, and the paste
+diagnostic (does the recogniser's preference react when a real crop of the other word is pasted in).
+
+**Conventions (agent "conventions", Opus).** The diary edition is close to diplomatic; punctuation is in
+the ink in both hands (the Bernays-only model fires at 26 % of diary commas and 31 % of stops against 1 %
+at unmarked gaps; by eye a mark at 20 of 20 transcribed marks). Abbreviations in the diary are longhand
+(90 %). So no stripping and no expanding. The real defects are ours, in the parser: alternative readings
+`<a|b>` joined into one word (476 lines of r7), fractions glued to figures, "½11" -> "1/211" (1,014
+lines), words written below the line included (41). `data/agents/conventions/harmonise.py` repairs them:
+2,223 of 69,642 lines of r7 change; `train_r7_h` / `train_r7z_h` are ready. Uncertain readings of the
+editors are unmarked in our text and fit the ink much worse (-3.4 against -1.0 per character, 20 words).
+Nothing trained on it.
+
+**Cross-hand geometry (agent "normalise", Opus).** Main stroke direction 38 degrees from the vertical in
+Bernays, 14 in Faulhaber; ink height 53 px against 40. Cross-reading (a model of one hand reading the
+other), raw CER:
+
+| reading | as is | size | slant | both |
+|---|---|---|---|---|
+| `b5_bank2` -> Faulhaber check | .752 | .704 | .714 | .672 |
+| `f4_fhonly` -> Bernays (200 new lines) | .494 | .428 | .433 | .382 |
+
+So the 1.35 holds and a shear of +0.25 comes on top (95 % intervals of the extra step exclude zero in
+both directions). One factor per source beats every per-page estimate; choosing the zoom per page or per
+line at reading time does not help on the dev pages (.162 -> .169 / .156). Stroke thickness, contrast,
+gamma, vertical shift: no effect. For a new hand: zoom = 53 / median ink height of running lines (1.32
+for Faulhaber, 1.20 for Schmitt). Whether this helps a model trained on both hands is untested: the
+augmentation already shears by +-0.14.
+
+## Decoder: less trust in the recogniser's certainty (24 Dec, 15:05)
+
+**Agent "decoder" (Opus)**, on where the right word is lost on the dev pages (four recognisers):
+only 6 of 420 tokens cannot be spelled from the active lexicon, and a larger lexicon makes things worse
+(481 -> 496-500 word errors summed over four). Of 109-115 wrong tokens per recogniser 29-36 are in the 20
+readings but not chosen, 19-29 appear only with a much wider search, 54-59 in no list; at 67-70 of 76-78
+error places the right text has the lower optical score. So the recogniser is too sure of wrong readings,
+and the remedy that works is to multiply its log-probabilities by 0.5 before decoding (with look-ahead,
+beam 192, 10 symbols per frame): summed over four recognisers 481 -> 438, with the values chosen on the
+other three pages 439; per recogniser -10.5 errors (95 % interval -17 to -4). Merging the lists of three
+recognisers adds a step that is not beyond noise on 61 lines (106 -> 96). No gain: `lm_logic`, a wider
+beam alone, forced diversity of the list, other penalties for unknown words. A C++ port of the decoder
+(`data/agents/decoder/fast.cpp`, identical lists in its checks) brings 1.6 s per line back to 0.1 s; not
+adopted yet.
+
+**My own check** (`scratchpad/dec/verify.py`: own inference, own scoring; the agent's "production" and
+"T 0.5" figures reproduce exactly), word errors of 420, with the first review's final-space fix added:
+
+| settings | `b5_bank2` | `f2_joint_r2_s1` | `p2_ft_jr2_s1` | sum | oracle of 20 |
+|---|---|---|---|---|---|
+| previous, `models/lm` | 120 | 123 | 116 | 359 | 95 / 87 / 83 |
+| + no reading may end in a space | 121 | 121 | 114 | 356 | 94 / 86 / 83 |
+| first review's kit (that, 10 symbols, floor 1e-4) | 123 | 116 | 112 | 351 | 91 / 79 / 83 |
+| temperature 0.5, look-ahead, beam 192, 10 symbols | 113 | 110 | 106 | 329 | 76 / 68 / 67 |
+| the same + no final space | 113 | 106 | 102 | **321** | 76 / 68 / 67 |
+| temperature 0.6 / 0.7 + no final space | 112 / 117 | 105 / 106 | 108 / 110 | 325 / 333 | |
+| previous, `models/lm_best` | 112 | 117 | 117 | 346 | 89 / 84 / 84 |
+| **new settings, `models/lm_best`** | 107 | 96 | 87 | **290** | 71 / 65 / 67 |
+
+So decoding alone takes the three recognisers from 28.5 % to 23.0 % word error on the dev pages
+(359 -> 290 of 1,260), the best single figure from 27.6 % to 20.7 %, and the truth is in the 20 readings
+more often (oracle 83 -> 67). The correctly normalised language model matters much more once the optical
+scores are tempered (321 -> 290) than before (359 -> 346). Checked for leaks: in both lexicons none of the
+1,358 words credited to the notes is absent from the allowed pages; `lm_best` holds out dev and test
+pages and its mixture weights were fitted by cross-validation on training records.
+
+Caveats. The temperature and the other settings were chosen on these four pages (the leave-one-page-out
+choice is stable, the size of the gain is still optimistic), and the three recognisers read the same 61
+lines. The gain is before the LLM re-ranking, whose weights and the calibration were made for the old
+score scale; whether re-ranking still adds as much on top is not measured. Confirmation belongs to the
+fold readings and, once, to the test pages.
+
+Adopted: `src/htr/decode.py` has `temp` and `final_space`; `config/decoder.json` "best" = alpha 0.9,
+beta 1.5, beam 192, look-ahead, 10 symbols, temp 0.5, no final space (the old values under "previous").
+Fixed on the way: `buckets.py` passed the whole settings file as decoder arguments.

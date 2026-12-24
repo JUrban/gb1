@@ -59,8 +59,7 @@ if __name__ == "__main__":
     ap.add_argument("--out", default=None)
     a = ap.parse_args()
     pages = dict(dev=DEV_PAGES, test=TEST_PAGES, all=DEV_PAGES + TEST_PAGES)[a.pages]
-    kw = json.load(open(f"{a.lm}/decoder.json")) if a.lm and os.path.exists(f"{a.lm}/decoder.json") else None
-    t = table(a.model, pages, a.lm, kw)
+    t = table(a.model, pages, a.lm, None)      # load_decoder reads a decoder.json next to the language model itself
     print(json.dumps(t["scores"]))
     print(f"{'occurrences':12s} {'words':>6s} {'raw':>6s} {'decoded':>8s}")
     for k, r in t["buckets"].items():
