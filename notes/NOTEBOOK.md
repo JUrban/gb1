@@ -2235,3 +2235,13 @@ its lexicon does not hold ("padoa" becomes an empty line). Over the fold, though
 better than the decoded one in only 15 of 186 lines, worth 15 words if one always knew which (327 -> 312),
 while decoding as a whole takes 488 errors to 327. A rule that keeps the raw reading is not worth building;
 longhand lines are a category to report apart.
+
+## Calibration on folds prepared (24 Dec, 20:03)
+
+The fold readings carry no word evidence (switched off in `cv.py read`), and `calibrate.py` counted word
+frequencies for one fixed set of held-out pages. Added: `cv.py evidence ARM NAME` (optical support of
+every word of the first reading, from the model that held the page out, candidate vocabulary without
+that model's held-out pages) and per-page counts in `calibrate.py` (the reading file records the
+held-out pages). Tried on fold 0 alone (1,053 words, leave-one-page-out): logistic NLL 0.442, ECE 0.017
+(raw posterior 0.811 / 0.140); classes H 392 words 94.4 % right, M 392 at 77.8 %, L 212 at 42.5 %,
+U 57 at 35.1 %. The fit for the chain is made on all five folds. Tests 36/36.
