@@ -105,7 +105,12 @@ class Doc(HTMLParser):
 
 
 def norm_text(raw):
-    sys.path.insert(0, f"{ROOT}/src")
+    """Text of a diary line in the recogniser's alphabet.  Known faults, repaired afterwards on the exported
+    files by data/agents/conventions/harmonise.py (which rebuilds this function's output to find the lines,
+    so its behaviour must not change under it): a fraction is glued to a neighbouring figure ("½11" ->
+    "1/211"), and alternative readings <a|b> arrive joined from the markup."""
+    if f"{ROOT}/src" not in sys.path:           # was inserted on every call: millions of calls took hours
+        sys.path.insert(0, f"{ROOT}/src")
     from htr.charset import normalize
     t = raw.replace("½", "1/2").replace("¼", "1/4").replace("¾", "3/4").replace("»", "„").replace("«", "“").replace("‚", ",").replace("‘", "'")
     return normalize(t)
