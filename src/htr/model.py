@@ -148,10 +148,10 @@ class CRNN(nn.Module):
 
     def __init__(self, vocab: int, width: int = 64, rnn: int = 256, layers: int = 6, drop: float = 0.2, hstride: int = 2,
                  heads: int = 4, kernel: int = 9, norm: str = "group", inter=(), self_cond: bool = False,
-                 sdepth: float = 0.0, mask_ratio: float = 0.0, mask_span: int = 12):
+                 sdepth: float = 0.0, mask_ratio: float = 0.0, mask_span: int = 12, shortcut: bool = False):
         """norm: "group" (old) or "masked" (padding-independent).  inter: encoder layers (1-based) whose output
         also goes through norm + head for an auxiliary CTC loss; self_cond: feed those predictions back into the
-        encoder.  Training only: sdepth = drop probability of the last layer (linear from the first);
+        encoder; shortcut: a CTC head of its own on the front end's output (training only).  Training only: sdepth = drop probability of the last layer (linear from the first);
         mask_ratio / mask_span = share of frames replaced by a learned token, in spans of up to mask_span frames."""
         super().__init__()
         if norm not in ("group", "masked"):
@@ -190,6 +190,7 @@ class CRNN(nn.Module):
             nn.init.zeros_(self.cond.weight); nn.init.zeros_(self.cond.bias)
         else:
             self.cond = None
+        self.short = nn.Conv1d(rnn, vocab, 3, padding=1) if shortcut else None
         if mask_ratio > 0:
             self.mask_tok = nn.Parameter(torch.zeros(rnn))
 
@@ -227,7 +228,7 @@ class CRNN(nn.Module):
         return ((t >= s[..., None]) & (t < e[..., None]) & on[..., None]).any(1)
 
     def features(self, x, xl=None, out=None):
-        """out: a list that receives the logits of the intermediate layers."""
+        """out: a list that receives the logits of the shortcut (if any) and of the intermediate layers."""
         f = self.frontend(x, xl)                   # B, C, 6, T
         b, c, h, t = f.shape
         f = f.permute(0, 3, 1, 2).reshape(b, t, c * h)
@@ -236,6 +237,9 @@ class CRNN(nn.Module):
         if xl is not None:
             T = self.out_len(xl).to(f.device)
             mask = torch.arange(t, device=f.device)[None, :] < T[:, None]
+        if self.short is not None and out is not None:
+            g = f if mask is None else f * mask[..., None]
+            out.append(self.short(g.transpose(1, 2)).transpose(1, 2))
         if self.training and self.mask_ratio > 0:
             lens = torch.full((b,), t, device=f.device) if xl is None else T
             f = torch.where(self.span_mask(lens, t)[..., None], self.mask_tok.to(f.dtype), f)
@@ -267,6 +271,7 @@ class CRNN(nn.Module):
 CONFIGS = {
     "base": dict(width=64, rnn=256, layers=6, heads=4),
     "m20": dict(width=64, rnn=384, layers=8, heads=6),
+    "m30": dict(width=64, rnn=384, layers=12, heads=6),
     "m35": dict(width=64, rnn=512, layers=8, heads=8),
 }
 
@@ -276,4 +281,5 @@ def build_model(vocab, a):
     inter = [int(s) for s in (a.get("inter") or "").split(",") if s.strip()]
     return CRNN(vocab, a["width"], a["rnn"], a["layers"], a["drop"], a["hstride"], heads=a.get("heads", 4),
                 kernel=a.get("kernel", 9), norm=a.get("norm", "group"), inter=inter, self_cond=a.get("self_cond", False),
-                sdepth=a.get("sdepth", 0.0), mask_ratio=a.get("mask_ratio", 0.0), mask_span=a.get("mask_span", 12))
+                sdepth=a.get("sdepth", 0.0), mask_ratio=a.get("mask_ratio", 0.0), mask_span=a.get("mask_span", 12),
+                shortcut=a.get("shortcut", 0.0) > 0)

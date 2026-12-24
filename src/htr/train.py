@@ -69,14 +69,17 @@ def compute_loss(model, X, xl, Y, yl, args):
     if args.cr > 0:                                # CR-CTC: two views of every line (span masks and dropout differ)
         X, xl, yl, Y = torch.cat([X, X]), torch.cat([xl, xl]), torch.cat([yl, yl]), torch.cat([Y, Y])
     with torch.autocast("cuda", dtype=torch.bfloat16):
-        lg, mid = model(X, xl, with_inter=True) if args.inter else (model(X, xl), [])
+        lg, mid = model(X, xl, with_inter=True) if args.inter or args.shortcut > 0 else (model(X, xl), [])
     lp = F.log_softmax(lg.float(), -1).transpose(0, 1)
     T = model.out_len(xl).clamp(max=lp.shape[0])
     ctc = line_loss(lp, Y, T, yl)
     loss = ctc
+    short = mid.pop(0) if args.shortcut > 0 else None
     if mid:                                        # intermediate CTC (Lee & Watanabe 2021)
         aux = sum(line_loss(F.log_softmax(z.float(), -1).transpose(0, 1), Y, T, yl) for z in mid) / len(mid)
         loss = (1 - args.inter_w) * loss + args.inter_w * aux
+    if short is not None:                          # CTC shortcut on the front end (Retsinas et al. 2024)
+        loss = loss + args.shortcut * line_loss(F.log_softmax(short.float(), -1).transpose(0, 1), Y, T, yl)
     if args.cr > 0 or args.ctc_smooth > 0:
         valid = (torch.arange(lp.shape[0], device=lp.device)[:, None] < T.to(lp.device)[None, :]).float()
         per = yl.to(lp.device).clamp(min=1).float()
@@ -154,6 +157,7 @@ def main():
     ap.add_argument("--norm", choices=["group", "masked"], default="group", help="masked: a line's output does not depend on its padding")
     ap.add_argument("--inter", default=None, help="comma list of encoder layers (1-based) with an auxiliary CTC loss, e.g. 2,4")
     ap.add_argument("--inter-w", type=float, default=0.3, help="share of the auxiliary CTC losses in the total")
+    ap.add_argument("--shortcut", type=float, default=0.0, help="weight of a CTC loss on the front end's output (paper: 0.1)")
     ap.add_argument("--self-cond", action="store_true", help="feed the intermediate predictions back into the encoder (needs --inter)")
     ap.add_argument("--sdepth", type=float, default=0.0, help="stochastic depth: drop probability of the last encoder layer")
     ap.add_argument("--mask-ratio", type=float, default=0.0, help="share of encoder input frames hidden in training")
