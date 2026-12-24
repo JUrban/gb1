@@ -1,6 +1,6 @@
 # More data, more hands
 
-Started 2026-12-23, results as of 2026-12-24 midday (the section "24 December" below is the newest).  Question: the recogniser read 72 % of the
+Started 2026-12-23, results as of 2026-12-24, 15:15 (the sections "24 December" below are the newest).  Question: the recogniser read 72 % of the
 words on unseen pages of the manuscript; can more material make it better, and more general?
 Lab notes: `notes/NOTEBOOK.md`; commands of every run: `scripts/more_data_runs.sh`.
 
@@ -25,6 +25,14 @@ Lab notes: `notes/NOTEBOOK.md`; commands of every run: `scripts/more_data_runs.s
   times more diary lines in the *old* training recipe the manuscript is read no better: the recipe's
   15,000 steps are now the limit, not the data.  Two long pre-training runs on all diary lines are
   under way; nothing below about them is a result yet.
+* 24 December, afternoon: **the largest single gain so far is in the decoder, not in the recogniser.**
+  The recogniser is too sure of its wrong readings; halving its log-probabilities before the search,
+  not letting a reading end in a space, and the correctly normalised language model take three
+  recognisers from 28.5 % to 23.0 % word error on the development pages (the best one from 27.6 % to
+  20.7 %), before re-ranking.  Chosen on those four pages, so the size is optimistic; fold readings
+  and one test-page reading will confirm or correct it.  Pre-training on 49,275 diary lines reads the
+  diary hand at 0.162 character error (0.238 with 2,697 lines) but an unseen third hand hardly better:
+  generality needs more hands, not more of one.
 
 ## Where the recogniser is weak
 
@@ -308,7 +316,91 @@ followed by fine-tuning on the manuscript and by five-fold reading of its pages:
 The test pages stay closed until one arm has been chosen on the development pages and the folds, and
 that choice is written in the notebook first.
 
-## What is next (as of 23 December; superseded by the section above)
+## 24 December, afternoon: the decoder, the complete diaries, a third hand
+
+### The decoder trusted the recogniser too much
+
+A study of where the right word is lost on the development pages (four recognisers) found that the
+lexicon is not the problem: 6 of 420 tokens cannot be spelled from it, and a larger lexicon makes
+things worse.  Of 109-115 wrong tokens per recogniser about 30 are among the 20 readings but not
+chosen, 20-30 appear only with a much wider search, and 55-60 in no list; at nine error places in ten
+the right text has the *lower* optical score.  The recogniser is confident where it is wrong, and
+the remedy is to trust it less: its log-probabilities are multiplied by 0.5 before the search (with a
+look-ahead over the lexicon, beam 192, ten symbols per frame).  Together with the rule that a reading
+may not end in a space, and re-measured with independent code:
+
+| settings | `b5_bank2` (production) | `f2_joint_r2_s1` | `p2_ft_jr2_s1` | truth among 20 readings (errors left) |
+|---|---|---|---|---|
+| previous, old language model | 120 | 123 | 116 | 95 / 87 / 83 |
+| temperature 0.5, look-ahead, no final space | 113 | 106 | 102 | 76 / 68 / 67 |
+| the same, correctly normalised language model | **107** | **96** | **87** | 71 / 65 / 67 |
+
+(word errors of 420 on the development pages).  The normalised language model is worth 13 errors
+under the old settings and 31 under the new ones, summed over the three: once the optical scores are
+tempered, the language model decides more, and its defects cost more.  None of the words either
+lexicon credits to the notes comes from a held-out page.  The values were chosen on these four pages
+(each leave-one-page-out choice gives the same ones), and the figures are before the LLM re-ranking,
+whose weights and whose calibration belong to the old score scale and have to be redone.  These are
+the new default settings (`config/decoder.json`); decoding takes 1.6 s per line instead of 0.1.
+
+### All of the diaries, and what they do
+
+The download is complete: 4,293 scans, 114,000 text lines, 1.38 million words.  Aligned as round 7:
+**69,641 training lines with 953,749 words**, 9,551 more on scans kept out of training.  Three faults
+of our own parser were found in the targets and repaired (alternative readings of one outline joined
+into one word, 476 lines; fractions glued to figures, 1,014 lines; words written below the line
+included, 41); the edition itself turned out to be close to diplomatic: punctuation and abbreviations
+are in the ink, so nothing is stripped or expanded.  The two hands differ in slant as well as in size
+(main strokes 38 degrees from the vertical in Bernays, 14 in Faulhaber); a model of one hand reads the
+other 4-6 points better when the slant is matched, in both directions and with two different models,
+so the diary lines for the next run are sheared by 0.3 on top of the factor 1.35.
+
+A 10 M network trained on 49,275 diary lines alone, read without language model:
+
+| lines of | character error |
+|---|---|
+| Faulhaber, scans never trained on | 0.162 (0.238 with 2,697 lines; 0.30-0.31 for the two-hand models) |
+| Bernays, never seen | 0.57 (0.50 with the slant matched) |
+| Schmitt, never seen | 0.51 |
+
+### A third hand, and how general the models are
+
+Carl Schmitt's diaries (TEI edition, CC BY-NC-ND: kept local, and models trained with them are kept
+apart) give 4,479 aligned training lines and 620 check lines.  No model has trained on them, which
+makes them the first honest test of generality:
+
+| model | trained on | Schmitt check lines, character error |
+|---|---|---|
+| `b5_bank2` | Bernays | 0.683 |
+| `f2_joint_r2_s1` | Bernays + 2,697 Faulhaber lines | 0.557 |
+| `f4_fhonly_r2_s1` | 2,697 Faulhaber lines | 0.543 |
+| `p1_fh_r6z_s1` | 49,275 Faulhaber lines | 0.514 |
+
+A second hand brings an unseen third from 0.68 to about 0.55; eighteen times more of that second hand
+adds three points.  For a reader of the script, the number of hands counts.  Further material now on
+disk and going into the next pre-training: 8,845 outlines from Schiff's dictionary (4,876 words that
+Ruess's lacks), 1,659 rows of printed shorthand with their text.
+
+### Smaller repairs
+
+* 19 typing errors in the transcription (nicth, normalfrom, varaiblen, ...) are corrected in the
+  training labels through a table; the source file is untouched.
+* Training now takes its architecture from the start model and refuses tensors that do not fit (a large
+  checkpoint given to the small recipe used to be loaded with most of its encoder reset, silently);
+  the learning-rate schedule counts the batches really made (wide lines made 8 % more than assumed,
+  so the last epochs of the pre-training ran at a learning rate of zero).
+* The rescue of rare words in the cut-and-paste lines groups by the word without its punctuation
+  and applies every check before choosing (423 forms gain a crop).
+
+### Running
+
+Fine-tuning on the manuscript from the diary pre-training (started 15:02, the first result of the
+pre-train-then-fine-tune path); after it the large network on all 69,641 diary lines, both
+dictionaries and the printed rows.  The cross-validation harness is in the repository
+(`scripts/cv.py`) with a language model per fold; fold readings come next and will carry the tuning of
+re-ranking and calibration, and the comparison of training options, on 930 lines instead of 61.
+
+## What is next (as of 23 December; superseded by the sections above)
 
 1. More diary pages: the download stands at 466 entries of about 10,900; on the diaries' side the
    error is still falling fast with every doubling, and the manuscript's raw error has followed
