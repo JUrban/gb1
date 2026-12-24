@@ -124,3 +124,21 @@ def test_every_module_on_the_reading_path_can_be_imported():
     for name in ("autoalign", "fh_align", "fh_export", "fh_pages", "fh_parse", "htr.decode", "htr.evaluate", "htr.read_pages",
                  "htr.score", "htr.rescore", "htr.buckets", "htr.eval_jsonl", "htr.paired", "htr.train", "lm.build"):
         importlib.import_module(name)
+
+
+def test_word_crops_of_held_out_pages_are_not_used():
+    """Cross-validation holds out pages that the word bank was built from: their crops must go too
+    (found by the cross-validation harness, 24 Dec 2026: 634 of 3,508 crops for one fold)."""
+    import tempfile, json as _json
+    from htr.synth import BankLines
+    with tempfile.TemporaryDirectory() as d:
+        recs = [dict(id=f"x_p{p:03d}_l01_w{k:02d}", tok=t, page=p, line=1, k=k, x0=0, x1=40, logp_char=-0.5, approx=False)
+                for p in (7, 8, 9) for k, t in enumerate(("und", "die", "menge"))]
+        with open(os.path.join(d, "index.jsonl"), "w", encoding="utf-8") as f:
+            for r in recs:
+                f.write(_json.dumps(r) + "\n")
+        full = BankLines(d, [["und"]], None, min_logp=-9)
+        part = BankLines(d, [["und"]], None, min_logp=-9, heldout=(8,))
+        assert sum(len(v) for v in full.bank.values()) == 9
+        paths = [p for v in part.bank.values() for p in v]
+        assert len(paths) == 6 and not any("_p008_" in p for p in paths)

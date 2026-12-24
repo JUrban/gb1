@@ -134,7 +134,7 @@ class SynthBatches(torch.utils.data.IterableDataset):
         wid = info.id if info else 0
         if self.ds is None:
             self.ds = SynthLines(seed=self.seed * 97 + wid, aug=self.aug, **self.kw)
-            self.bl = BankLines(self.bank, lm_sentences(self.heldout), self.ds, aug=self.aug, exclude=self.excluded) if self.bank else None
+            self.bl = BankLines(self.bank, lm_sentences(self.heldout), self.ds, aug=self.aug, exclude=self.excluded, heldout=self.heldout) if self.bank else None
         rng = random.Random(self.seed * 7919 + wid)
         nprng = np.random.RandomState(self.seed * 31 + wid)
         lo, hi = self.ds.nw
@@ -164,8 +164,9 @@ class BankLines:
     dictionary outlines, or skipped (the target text contains exactly what is drawn)."""
 
     def __init__(self, bank="/project/data/wordbank", sentences=None, ruess: SynthLines | None = None, min_logp=None,
-                 words=(1, 12), max_w=1400, aug=1.0, seed=0, ruess_prob=0.5, drop_worst=0.3, exclude=()):
+                 words=(1, 12), max_w=1400, aug=1.0, seed=0, ruess_prob=0.5, drop_worst=0.3, exclude=(), heldout=()):
         recs = [json.loads(l) for l in open(f"{bank}/index.jsonl", encoding="utf-8")]
+        recs = [r for r in recs if r["page"] not in set(heldout)]      # no crops of held-out pages, whatever the bank was built from
         exclude = set(exclude)
         if min_logp is None:        # relative to the bank: drop the worst-aligned crops (the scale of the scores depends on the model)
             min_logp = float(np.quantile([r["logp_char"] for r in recs], drop_worst))

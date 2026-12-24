@@ -19,8 +19,14 @@ finetune)      # $2 = name, $3 = pre-trained model, $4 = seed, $5 = learning rat
 joint)         # $2 = Faulhaber round, $3 = seed, $4 = weight per line: the production recipe with the second hand mixed in (as in more_data_runs.sh)
   $PY src/htr/train.py --out models/f2_joint_$2_s$3 --init models/b4_bank/ep40_snapshot.pt --epochs 150 --lr 4e-4 --warmup 0.02 $COMMON $BANK \
      --extra data/ruess/train_AB.jsonl:0.03 --extra data/fh/train_$2.jsonl:$4 --seed $3 ;;
+pretrain2)     # $2 = Faulhaber file tag, $3 = seed, $4 = epochs: as pretrain, fewer dictionary-only steps (the diary set is large now)
+  $PY src/htr/train.py --out models/p1_fh_$2_s$3 --no-bernays --epochs ${4:-200} --lr 4e-4 --warmup 0.05 ${COMMON/--synth 0.35/--synth 0.25} \
+     --extra data/ruess/train_AB.jsonl:0.03 --extra data/fh/train_$2.jsonl:1.0 --seed $3 ;;
+joint2)        # $2 = name, $3 = start model, $4 = seed, $5 = epochs, $6 = Faulhaber file:weight: the production recipe, start model and length free
+  $PY src/htr/train.py --out models/f2_joint_$2_s$4 --init $3 --epochs $5 --lr 4e-4 --warmup 0.02 $COMMON $BANK \
+     --extra data/ruess/train_AB.jsonl:0.03 --extra $6 --seed $4 ;;
 score)         # $2 = model: dev figures by exposure, and the Faulhaber check lines
   $PY src/htr/buckets.py --model $2 --pages dev --lm models/lm --out reports/data/buckets_dev_$(basename $(dirname $2)).json
   $PY src/htr/eval_jsonl.py --model $2 --data data/fh/check_v1.jsonl --lm models/lm_fh ;;
-*) echo "usage: $0 pretrain ROUND SEED [EPOCHS] | finetune NAME MODEL SEED LR EPOCHS FILE:WEIGHT|none | joint ROUND SEED WEIGHT | score MODEL" ;;
+*) echo "usage: $0 pretrain ROUND SEED [EPOCHS] | pretrain2 TAG SEED [EPOCHS] | joint2 NAME MODEL SEED EPOCHS FILE:WEIGHT | finetune NAME MODEL SEED LR EPOCHS FILE:WEIGHT|none | joint ROUND SEED WEIGHT | score MODEL" ;;
 esac
