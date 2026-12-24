@@ -2208,3 +2208,30 @@ Consequences:
 * The decoder settings were chosen on the four easy pages; `cv_tune.py` on the folds is now the place to
   choose them (running on fold 0 as a first look: temperature, weights, size of the general word list,
   out-of-vocabulary cost).
+
+## Fold 0: a first look at the decoder settings; page 4 is longhand (24 Dec, 19:57)
+
+`cv_tune.py a1 --lm adapted --folds 0` (186 lines, 1,076 tokens; the tool's first run on real folds; its
+"config" figure, 328 errors, agrees with the reading's 327 within one word):
+
+| setting changed | word errors | against config (95 % interval, paired over lines) |
+|---|---|---|
+| config (temperature 0.5, alpha 0.9, beta 1.5) | 328 = 30.5 % | |
+| temperature 0.4 / 0.6 / 0.7 / 1.0 | 341 / **316** / 317 / 342 | +1.2 (-0.3..+2.8) / -1.1 (-2.1..-0.3) / -1.0 (-2.3..+0.2) / +1.3 (-0.6..+3.2) |
+| alpha 0.7 / 1.1 | 318 / 333 | -0.9 (-2.2..+0.2) / +0.5 |
+| beta 1.0 / 2.0 | 324 / 333 | -0.4 / +0.5 |
+| general word list 50,000 / 100,000 | 327 / 328 | none |
+| out-of-vocabulary base -6 / -10 | 329 / 328 | none |
+| best of 20 readings (config) | 217 = 20.2 % | |
+
+On this fold the flattening still pays against none (342 -> 328) but its best value is 0.6-0.7, not 0.5,
+and the size of the general word list and the price of unknown words do nothing. No setting is changed
+on one fold; the grid is run on all five when they are there.
+
+Page 4 (64 % word error) is not shorthand: it is a reading list in Latin script with English titles
+("george boole (the mathem. analysis of logic", "w. stanley-jevons 1847", "padoa"). The recogniser gets
+some of it ("lewis", "padoa", "frege grund gesetze der aritbmatik") and the decoder then removes what
+its lexicon does not hold ("padoa" becomes an empty line). Over the fold, though, the raw reading is
+better than the decoded one in only 15 of 186 lines, worth 15 words if one always knew which (327 -> 312),
+while decoding as a whole takes 488 errors to 327. A rule that keeps the raw reading is not worth building;
+longhand lines are a category to report apart.
