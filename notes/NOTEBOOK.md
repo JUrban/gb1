@@ -2073,3 +2073,27 @@ one (`p2`: 87 -> 81 / 87).
 **Large pre-training started 16:47** (`models/p1_big_r7zs_h_s1`, 29.5 M, 94,424 items: 69,641 diary lines
 sheared and harmonised, 8,845 + 14,279 dictionary outlines at 0.03, 1,659 printed rows; 110 steps per
 epoch, 62 s per epoch, 550 epochs: about 9.5 h).
+
+## The same chooser test on the new model's readings (24 Dec, 17:12)
+
+Repeated with A1's readings (73 word errors on the dev pages, best of 20 would leave 44), again blind and
+with one file only, in two forms (`data/agents/chooser/a1_lines.txt`, `a1_words.txt`):
+
+| what Opus was given | word errors | scored lines changed |
+|---|---|---|
+| nothing (first reading) | 73 | |
+| the 20 readings of each line, pick one | **66** | 11: 7 better, 0 worse, 4 unchanged in errors |
+| the first reading with alternatives per word (from the 20 readings and from the word's outline alone), replace words only by offered ones | 68 | 11: 6 better, 1 worse, 4 unchanged |
+
+All replacements of the second form were among the offered alternatives (checked). Of 30 words that are
+simply the wrong word in the first reading, the right word is among the offered alternatives for 17; the
+chooser found 5 of them. The one loss is a grammar correction of a place where Bernays's transcription
+has the ungrammatical form ("bei elementare theorien") - the shorthand leaves endings off, and a reader
+who restores them is not reading. Examples of gains: "den wert wahr dann und nur dann" for "wert wie",
+"ist ihr gegenteil" for "ist es gegenteil", "so dass das vorderglied".
+
+Reading: with a better recogniser the context reader gains somewhat more (7 of 73 against 5 of 87), does
+no harm when held to the candidates, and still recovers a quarter of what the lists hold. Small counts,
+one run each, 61 lines. As a stage of the toolchain it would be an optional, paid one (about 90,000 tokens
+per four pages); not adopted, noted as an option for the user. Qwen's scores for the same readings are
+being computed on the CPU for the like-for-like figure.
