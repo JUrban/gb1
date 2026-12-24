@@ -2468,3 +2468,40 @@ transcription of the row before it, where there is one): 630 -> 626 (-0.19 point
 -0.04). Two words of trigram context across the line break are worth four words in 2,154. If rows
 next to transcribed rows are to be read better than blind ones, it will not come from the n-gram
 context; a model that sees the sentence on both sides is a different experiment (not run).
+
+## First agent back: what is on the paper for unseen words (25 Dec, 23:55)
+
+`data/agents/eyes/REPORT.md` (Opus, vision; 103 word images of folds 0 and 1 with printed dictionary
+outlines and the writer's related words beside them; the agent knew each word, so it describes ink,
+it does not read; unchecked by anyone else).
+
+* Unseen words are ordinary textbook shorthand. For 64 unseen words (no short form, no guess) the stem
+  consonants are all on the paper; 28 match the printed dictionary outline. Missed words look like
+  the ones that were read.
+* Vowels: ei/eu (20 of 20), ü and mostly o are visibly marked; a inside a word never (19 of 22
+  unmarked); i weak or not visible. Of 72 vowels other than e, 41 marked, 31 not.
+* Endings are the irregular part: of 51 in unseen words 32 are written, 15 missing in whole or part.
+  39 of the 145 unseen-and-wrong tokens have the right stem and a wrong ending - some outlines really
+  are identical (beweis / beweise), in others the ending is on the paper and was lost.
+* 14 of 52 sampled misses are not failures to read shorthand: 5 Latin longhand, 7 where the decoder's
+  word fits the same ink, 2 typing errors of the transcription (nicth, forlg).
+* **The raw reading gets written consonants wrong.** Unseen words with 4+ consonant signs (206): the
+  spelling is in the raw reading for 22 %, the consonant skeleton for 35 %. Words seen 10+ times:
+  84 % either way.
+
+So the hypothesis is half right. The target does ask for what the paper does not show (endings,
+a, part of i), and a written-form target with optional endings removes that part. But two thirds of
+the unseen words fail on signs that are plainly there: the recogniser has learned word shapes of
+this hand, not its signs. That is a second hypothesis of its own (H2), with its own cures: keep the
+sign reading learned on 69,641 diary lines while adapting to the hand (more diary lines in the
+fine-tuning mix than the present 4 %; lower learning rate for, or freezing of, the layers above the
+convolutional front end), and keep the encoder from using the whole word (word crops repeated ~450
+times each by the word bank; unlimited attention span).
+
+Prepared for the written-form test: `train.py --scheme r2|r3|r4` (commit 8d31916); the vowel class is
+written as the letter e, so the spelling-trained start model keeps its output layer. Decoding from
+perfectly read keys through the fold lexicon gives the sentence back (r2, r3; r4 loses endings as
+designed). 37 tests pass.
+
+Running on the CPU: does the diary model (49,275 lines of one hand) read diary words it never saw?
+(`S/transfer/fh_unseen.py`, 1,500 lines of round 7 that are not in its training file).
