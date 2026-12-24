@@ -1,0 +1,106 @@
+"""Decoder settings compared on the fold readings: every scored line of the training pages is decoded by the model
+of the fold that held its page out, with that fold's language model.
+
+  rocm-venv/bin/python scripts/cv_tune.py ARM [--lm adapted] [--folds 0,1,2,3,4] [--workers 10] \
+       --set name1='{"temp":0.5}' --set name2='{"temp":0.6,"alpha":1.0}' [--out data/cv/tune_ARM.json]
+
+Each --set overrides config/decoder.json "best"; the set "config" (nothing overridden) is always run.  The
+log-probabilities of a fold are computed once and kept in data/cv/_lp/ARM_fK.pkl.  Lines flagged approximate are
+decoded (they give the context of the next line) but not scored, as in src/htr/evaluate.py.  Output: word and
+character errors per set and fold, and a paired bootstrap over lines of every set against "config".
+--model-override PATH reads all folds with one checkpoint (harness tests only; arms named _test*).
+"""
+from __future__ import annotations
+
+import argparse, json, os, pickle, sys
+from multiprocessing import Pool
+
+import numpy as np
+
+ROOT = "/project"
+sys.path.insert(0, f"{ROOT}/src"); sys.path.insert(0, f"{ROOT}/scripts")
+import cv  # noqa: E402
+
+
+def fold_lps(arm, k, override=None):
+    f = f"{ROOT}/data/cv/_lp/{arm}_f{k}.pkl"
+    if os.path.exists(f):
+        return pickle.load(open(f, "rb"))
+    from autoalign import line_logprobs, load_model
+    from htr.data import bernays_items
+    path = override or f"{cv.MODELS}/{arm}_f{k}/last.pt"
+    if not override:
+        cv.check_model(path, k)
+    items = bernays_items(pages=cv.fold(k), include_approx=True, include_formula_only=False)
+    items.sort(key=lambda it: (it["page"], it["line"]))
+    lps = line_logprobs(load_model(path), [it["img"] for it in items])
+    rows = [dict(page=it["page"], line=it["line"], approx=bool(it["approx"]), text=it["text"], lp=lp.cpu().numpy().astype(np.float32))
+            for it, lp in zip(items, lps)]
+    os.makedirs(os.path.dirname(f), exist_ok=True)
+    pickle.dump(rows, open(f, "wb"))
+    return rows
+
+
+def decode_fold(rows, lm_dir, kw, workers):
+    import editdistance
+    import htr.evaluate as E
+    by_page = {}
+    for r in rows:
+        by_page.setdefault(r["page"], []).append(r)
+    with Pool(min(workers, len(by_page)), initializer=E._init, initargs=(lm_dir, kw)) as pool:
+        outs = pool.map(E._decode_page, [([r["lp"] for r in v], 20) for v in by_page.values()])
+    res = []
+    for v, o in zip(by_page.values(), outs):
+        for r, nb in zip(v, o):
+            if r["approx"]:
+                continue
+            ref, hyp = r["text"].split(), (nb[0]["text"] if nb else "")
+            res.append(dict(page=r["page"], line=r["line"], n=len(ref), nc=len(r["text"]), err=editdistance.eval(hyp.split(), ref),
+                            cerr=editdistance.eval(hyp, r["text"]), orc=min((editdistance.eval(d["text"].split(), ref) for d in nb), default=len(ref)),
+                            hyp=hyp))
+    return res
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("arm"); ap.add_argument("--lm", default="adapted", choices=["base", "adapted"])
+    ap.add_argument("--folds", default="0,1,2,3,4"); ap.add_argument("--workers", type=int, default=10)
+    ap.add_argument("--set", action="append", default=[], metavar="NAME=JSON"); ap.add_argument("--out", default=None)
+    ap.add_argument("--model-override", default=None)
+    a = ap.parse_args()
+    if a.model_override and not a.arm.startswith("_test"):
+        sys.exit("--model-override is for arms named _test*")
+    os.chdir(ROOT)
+    folds = [int(x) for x in a.folds.split(",")]
+    sets = {"config": {}}
+    for s in a.set:
+        name, _, js = s.partition("=")
+        sets[name] = json.loads(js)
+    res = {name: {} for name in sets}
+    for k in folds:
+        rows = fold_lps(a.arm, k, a.model_override)
+        lm_dir = f"{cv.MODELS}/lmb_f{k}" if a.lm == "adapted" else cv.lm_dir(k)
+        for name, kw in sets.items():
+            res[name][k] = decode_fold(rows, lm_dir, kw, a.workers)
+            r = res[name][k]
+            print(f"fold {k} {name:14s} lines {len(r):4d}  WER {100 * sum(x['err'] for x in r) / sum(x['n'] for x in r):6.2f}  "
+                  f"CER {100 * sum(x['cerr'] for x in r) / sum(x['nc'] for x in r):6.2f}  oracle-20 WER {100 * sum(x['orc'] for x in r) / sum(x['n'] for x in r):6.2f}", flush=True)
+    print()
+    rng = np.random.default_rng(0)
+    base = [x for k in folds for x in res["config"][k]]
+    N, NC = sum(x["n"] for x in base), sum(x["nc"] for x in base)
+    for name in sets:
+        r = [x for k in folds for x in res[name][k]]
+        line = f"{name:14s} word errors {sum(x['err'] for x in r):5d} / {N} = {100 * sum(x['err'] for x in r) / N:5.2f} %   CER {100 * sum(x['cerr'] for x in r) / NC:5.2f} %   oracle-20 {100 * sum(x['orc'] for x in r) / N:5.2f} %"
+        if name != "config":
+            d = np.array([x["err"] - y["err"] for x, y in zip(r, base)], float); n = np.array([x["n"] for x in base], float)
+            idx = rng.integers(0, len(d), (4000, len(d)))
+            bs = 100 * d[idx].sum(1) / n[idx].sum(1)
+            line += f"   against config: {100 * d.sum() / N:+.2f} points (95 % {np.percentile(bs, 2.5):+.2f} .. {np.percentile(bs, 97.5):+.2f})"
+        print(line)
+    if a.out:
+        json.dump(dict(arm=a.arm, lm=a.lm, sets=sets, lines={n: {str(k): v for k, v in r.items()} for n, r in res.items()}), open(a.out, "w"), ensure_ascii=False)
+
+
+if __name__ == "__main__":
+    main()
