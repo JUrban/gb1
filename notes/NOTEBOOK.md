@@ -1002,3 +1002,22 @@ Decoded WER and recall are outside the spread of the three Bernays-only seeds (r
 13 words); raw CER only just.  One seed; the larger run and a second seed have to confirm.
 Faulhaber check lines: raw CER 0.379 / WER 0.774, decoded WER 0.658 (production: raw CER 0.803).
 `f2_joint_r2_s1` (2,697 Faulhaber lines at weight 0.75) started 00:35.
+
+### Sign-level targets: as good or better after decoding (24 Dec, 01:45)
+`s1_signs_r1a_s1`: same data, seed and recipe as `f2_joint_r1a_s1`, targets = sign-level keys.
+Decoded with the same lexicon and language model (through `Members`), decoder settings untouched
+(they were tuned for a spelling model).
+
+| | Bernays dev: decoded WER | decoded CER | 20-best oracle WER | recall | never (22) | 1–2 (33) | 3–9 (64) | 10+ (195) | Faulhaber check: decoded WER | decoded CER |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Bernays only, three seeds | 0.302 / 0.329 / 0.329 | 0.153 / 0.163 / 0.156 | 0.241 / 0.241 / 0.236 | 0.755 / 0.752 / 0.755 | .32 / .27 / .23 | .61 / .58 / .58 | .63 / .58 / .67 | .87 / .89 / .87 | — | — |
+| two hands, spelling | 0.281 | 0.149 | 0.207 | 0.796 | 0.364 | 0.606 | 0.688 | 0.913 | 0.658 | 0.414 |
+| two hands, sign-level | **0.271** | **0.134** | **0.181** | 0.793 | 0.273 | 0.667 | 0.719 | 0.897 | **0.612** | **0.391** |
+
+Reading: against the spelling model the sign-level one is ahead on WER, CER and the oracle on the
+manuscript and on both figures on the diaries; word recall is equal (0.793 / 0.796; they trade
+words between the buckets — 22 never-seen words cannot be resolved).  The clearest difference is
+the oracle: the right line is among the 20 best more often (0.181 against 0.207), which is what
+the re-ranking stage lives on.  Raw readings are not comparable across the schemes (0.168 is
+counted on the shortened forms).  One seed each; the next pair of runs (2,697 Faulhaber lines,
+spelling running since 00:35, sign-level started 01:42) repeats the comparison.

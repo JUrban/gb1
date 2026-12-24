@@ -110,6 +110,34 @@ Word recall after decoding rises by four points (13 words), outside the spread o
 Bernays-only runs; the raw reading improves only slightly.  It is one seed on four pages, so the
 larger run, a second seed and, at the end, the six test pages have to confirm it.
 
+## Targets that follow the script instead of the spelling
+
+Gabelsberger does not write everything German spelling writes: a doubled consonant is written
+once, the lengthening h and the e of "ie" are not written, ck, tz, dt, th, ph are one sign each, and
+sch, ch, st, sp, pf, ng, qu and the diphthongs have signs of their own.  A recogniser trained to
+output the spelling has to know the word to produce letters that are not on the paper.  With
+`--signs` (`src/htr/signs.py`) it is trained to output what is written; the decoder searches over
+these written forms, adds up the language model's probability over the words that share a form
+(war / wahr), and lets the word trigram choose among them.  The 200 most frequent words keep their
+spelling: they are written with fixed short forms, and many of them differ exactly in what the
+rules remove (in / ihn, das / dass).  The idea follows Heil & Nauwerck's result for Swedish Melin
+shorthand (IJDAR 2025), where targets close to a diplomatic transcription beat spelling.
+
+What the scheme costs before any image is read: decoding a perfect sign sequence of the dev pages
+gives WER 1.0 % (spelling: 0.35 %, the words missing from the lexicon), so about 0.7 % of the words
+are lost to forms that the script itself does not tell apart.
+
+Same data (Bernays + 1,170 Faulhaber lines), same seed, same decoder settings:
+
+| targets | Bernays dev: decoded WER | decoded CER | 20-best oracle WER | word recall | Faulhaber check: decoded WER | decoded CER |
+|---|---|---|---|---|---|---|
+| spelling | 0.281 | 0.149 | 0.207 | 0.796 | 0.658 | 0.414 |
+| sign-level | 0.271 | 0.134 | 0.181 | 0.793 | 0.612 | 0.391 |
+
+Ahead on five of six figures and level on the sixth, on both hands; clearest in the oracle, i.e. the
+right line is among the 20 candidates more often.  One seed each, so this is an indication; the
+comparison is being repeated with 2,697 Faulhaber lines.
+
 ## Plan (see the notebook entry "Generality")
 
 1. One recogniser trained jointly on all sources; figures on Bernays's dev pages by exposure
