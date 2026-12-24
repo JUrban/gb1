@@ -2394,3 +2394,45 @@ folds and letting the large run go on. Its points, in the order worked:
 Also taken: report the reading list of page 4 apart and keep the inclusive figure; use the last
 checkpoint, not one chosen on the development pages; if the large model wins, a 10 M run on the same
 data before size is credited.
+
+## Change of direction: reading from the system, not from more of this hand (24 Dec, 23:43)
+
+The user's objection to the last entries: asking for more Bernays pages is no plan if there are none;
+a person learns this script from far less and what he learns carries over. Fair. What I have done
+since the 23rd buys accuracy with data (diary pre-training) and tunes around the recogniser. The
+numbers say the recogniser recognises word shapes: words seen 10+ times 91 %, never seen 43 %.
+
+Fourth outside review (`advice/Bernays-1927-review.md`, kit read in full, extracted to
+`data/agents/advice_kit4`). It is about the 1927 photographs (95 of 304 unseen tokens of folds 0+1
+occur in the 1927 text; 180 in neither that text nor another line of the page group). Its audit on
+the fold readings (`audit_readings.py`, one explicit alignment): 1,880 letter tokens; first reading
+right 1,466; right in another of the 20 readings 112; in none 302 - and of those 302 **the raw
+reading without lexicon has 15 right**. Unseen: 304, first reading right 129, in none of the 20: 148,
+raw reading right 12. So the search is not hiding readable words: the optical model does not spell
+unfamiliar outlines. Unseen words that occur in the 1927 text (which is in the language model) are
+read right 62 % of the time (59 of 95), those in neither source 34 % (62 of 180): for unseen words
+the prior carries the reading.
+
+Working hypothesis (to be tested, not assumed): the target is wrong. The spelling holds letters the
+script does not write - vowels shown by position or not at all, dropped endings, short forms,
+abbreviated affixes. Asked for the spelling, the network has to know the word; asked for what is on
+the paper, with a lexicon from words to written forms (a pronunciation lexicon, in speech terms), it
+could read an outline it never met, and the same reader would serve another hand. The earlier
+"sign-level" test covered silent letters only (45 of 1,770 letters) and my own note then said the
+economy of the script is in abbreviation; I did not follow that up.
+
+Seven Opus agents started (each: own folder under `data/agents/`, CPU only, two threads, no test
+pages, fold hygiene, report with denominators):
+
+| agent | question |
+|---|---|
+| eyes | by looking at ~100 word images with the textbook rules: what is on the paper for unseen words (signs, vowels, endings, short forms)? |
+| units | which letters carry the unseen-word deficit; ambiguity of written-form keys; decoding the existing posteriors in keys without training |
+| written | which letters have ink, measured from alignments on 69k diary lines; are the regularities rules, and do they carry over to Bernays? |
+| sigel | the textbooks' short forms, affix and vowel rules as tables; how much of Bernays's text they touch |
+| probe | small heads on features of a recogniser that never saw Bernays: which target scheme learns the new hand from the least data and reads unseen words (learning curves) |
+| transfer_lit | literature with evidence on abbreviated scripts, transcript/signal mismatch, compositional and few-shot reading; five costed experiments |
+| exam | builds a blind exam (90 words, 8 candidates, reference outlines) to test a vision-language model as the judge the optical model cannot be; a reader agent takes it afterwards |
+
+Shared definitions of the candidate schemes: `data/agents/_shared/schemes.py` (r0 spelling, r1 silent
+letters, r2 vowels as one class, r3 consonant skeleton, r4 r2 without inflection ending).
