@@ -93,10 +93,10 @@ def main():
     print("lexicon", len(lex))
 
     vocab = set(lex) | set(".,:;!?()-„“§/'=+&…¤") | {str(d) for d in range(10)}
-    m_dom = KN(3).train(dom + dom27, vocab)
+    m_dom = KN(3).train(dom + dom27, vocab, len(vocab) + 2)
     models, names = [m_dom], ["bernays"]
     if wiki:
-        models.append(KN(3).train(wiki, vocab)); names.append("wiki")
+        models.append(KN(3).train(wiki, vocab, len(vocab) + 2)); names.append("wiki")
     more = []
     for spec in args.more:
         nm, d = spec.split(":", 1)
@@ -112,12 +112,12 @@ def main():
         json.dump({w: sorted(s_) for w, s_ in lex.items()}, open(f"{args.out}/lexicon.json", "w"), ensure_ascii=False)
         print("lexicon with the further components", len(lex))
         vocab = set(lex) | set(".,:;!?()-„“§/'=+&…¤") | {str(d) for d in range(10)}
-        m_dom = KN(3).train(dom + dom27, vocab)
+        m_dom = KN(3).train(dom + dom27, vocab, len(vocab) + 2)
         models, names = [m_dom], ["bernays"]
         if wiki:
-            models.append(KN(3).train(wiki, vocab)); names.append("wiki")
+            models.append(KN(3).train(wiki, vocab, len(vocab) + 2)); names.append("wiki")
         for nm, ss in more:
-            models.append(KN(3).train(ss, vocab)); names.append(nm)
+            models.append(KN(3).train(ss, vocab, len(vocab) + 2)); names.append(nm)
     if args.weights_from:
         wf = json.load(open(args.weights_from))
         mix = Mix(models, wf["weights"], unigram, wf["unigram_weight"])

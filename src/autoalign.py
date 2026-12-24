@@ -24,7 +24,7 @@ import torch.nn.functional as F
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from alignfmt import ROOT, blocks, block_of, line_text, load as load_align  # noqa: E402
 from htr.charset import encode, normalize, set_units, vocab_size  # noqa: E402
-from htr.model import CRNN  # noqa: E402
+from htr.model import build_model  # noqa: E402
 
 MAX_SPAN = 34          # max tokens on one line
 
@@ -46,7 +46,7 @@ def load_model(path, dev=None):
     ck = torch.load(path, map_location="cpu")
     a = ck["args"]
     set_units(ck.get("units"), signs=ck.get("signs", False))           # the target scheme belongs to the model
-    m = CRNN(vocab_size(), a["width"], a["rnn"], a["layers"], a["drop"], a["hstride"]).to(dev).eval()
+    m = build_model(vocab_size(), a).to(dev).eval()
     m.load_state_dict(ck["model"])
     return m
 
@@ -67,8 +67,11 @@ def line_logprobs(model, img_paths, dev=None, bs=1, pad=None):
     In training every line carries blank padding up to the width of its batch; read alone it
     carried at most 15 px, a condition the model never met.  With `pad` blank columns appended
     the raw dev CER of five models fell by 0.6-1.4 points (code audit, 24 Dec 2026:
-    data/agents/audit, pad.log); 320 px is the value tried there, set pad=0 for the old behaviour."""
-    pad = PAD if pad is None else pad
+    data/agents/audit, pad.log); 320 px is the value tried there, set pad=0 for the old behaviour.
+
+    Models trained with --norm masked ignore padding: none is added and bs may be raised freely."""
+    if pad is None:
+        pad = 0 if getattr(model, "masked", False) else PAD
     dev = dev or next(model.parameters()).device
     out = [None] * len(img_paths)
     order = sorted(range(len(img_paths)), key=lambda k: cv2.imread(img_paths[k], 0).shape[1])

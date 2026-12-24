@@ -1425,7 +1425,7 @@ options with tests), `conventions` (differences between the two transcriptions: 
 abbreviations, numerals; a harmonised diary text), `schiff` (the second dictionary, 16,000 entries, unused
 so far). Still out from the first wave: `schmitt`, `print`, `decoder`.
 
-## Outside advice; alignment moved to the GPU; seventh download (24 Dec, 11:45)
+## Outside advice; alignment moved to the GPU; seventh download (24 Dec, 11:37)
 
 **Advice from an outside reader** (`/project/advice`: `reader1.md`, `Reading-Bernays.pdf`, a kit of
 diagnostic scripts written against commit 5b2c284 without our data or models). Read `reader1.md` myself;
@@ -1477,3 +1477,59 @@ the next generation.
   larger network (26-30 M) with padding-independent normalisation, same data, longer schedule.
 - Fine-tuning on Bernays follows from both; selection among arms on the development pages and the folds;
   the test pages are read once, with the arm chosen and written down beforehand.
+
+## Round 5/6 of the diary alignment; language model was not normalised; model options (24 Dec, 11:58)
+
+**Alignment, whole collection.** Round 5 (model `f4_fhonly_r2_s1`, four GPU processes, 18 min): 64,756
+pairs from 2,479 scans, cost quartiles 0.12 / 0.35 / 0.70 (round 3: 0.16 / 0.40 / 0.78), 64,124 with
+posterior >= 0.8. Lines sure in rounds 3 and 5: 12,242, same text in 12,241. Round 6 = round 5 plus the 315
+scans of the seventh download (`--reuse r5`, 5 min): 72,879 pairs from 2,790 scans.
+Export (posterior >= 0.8, cost <= 5, longhand < 0.6): **`train_r6` / `train_r6z`: 49,275 lines, 677,598
+words** from 2,441 scans (r5: 43,192 / 592,067); not trained on: 6,812 lines from 335 scans. `r6z` = the
+same pairs with the images cut at 1.35 x (median width 1,259 px against 935). The frozen check set at that
+size is `check_v1z.jsonl` (162 lines). Against the 989 Bernays text lines this is 50 times the material.
+
+**Language model (agent "lm", checked by me).** The mixture was not a probability distribution: each
+Kneser-Ney component spread its floor over its OWN vocabulary (1,963 words for the notes) while the
+decoder asks about 264,000. Summing P(w | context) over the lexicon gives 5.3 after "die menge", 4.4 at a
+sentence start, 9.5 after "ist nicht" for `models/lm`; 0.97 / 0.91 / 0.97 for the agent's `models/lm_best`
+(my own check). Every word not in the notes got nearly the same score, which hid what the other components
+know. The dev perplexities published so far (88.1, 79.3) are therefore not perplexities.
+Fixed in `ngram.py` / `build.py` (`vocab_size`); new `src/lm/build_adapted.py`, `clean.py`.
+`lm_best`: notes + 1927 lecture, the 1929/30 pages again as their own component, one background from
+Wikipedia and all 42 logic works with formulas turned into the placeholder, once-seen background trigrams
+pruned, background unigrams adapted to the notes. Perplexity by leaving pages out (107 pages, 9,207
+tokens, one vocabulary): `lm` 141.4, `lm_logic` 127.4, **`lm_best` 108.4** (+0.161 ± 0.024 nats per
+token); with the neighbouring pages added per page 103.2. Dev decoding with `f2_joint_r2_s1` at the present
+weights: WER 0.293 / 0.300 / **0.279**, CER 0.137 / 0.136 / 0.134 — 6 words of 420, and at one other weight
+setting the old model is ahead, so the decoding gain is not established; the perplexity gain is.
+Did not help: 4-grams, modified Kneser-Ney, per-work weights, 10.8 M tokens of general prose, back-off
+instead of mixing, a character model for unknown words (20.9 against 26.9 nats, no decoding gain).
+To do: re-tune alpha, beta and the unknown-word penalty for the new score scale on fold readings, not on
+four pages; then the page-wise variant. `models/lm` stays the production model until then.
+
+**Model options (agent "model", stage 1; reviewed and applied).** `--norm masked`: group-norm statistics
+over a line's own columns, padding kept at zero; `--inter 4,8`: auxiliary CTC after encoder layers;
+`--heads`; `build_model` rebuilds a model from its checkpoint (the only two places that construct the
+network use it). With the options off the old checkpoint gives bit-identical outputs; with `masked` a line
+reads the same alone, batched or padded. My GPU smoke tests (90 steps, batch 12, zoomed diary lines, card
+shared with a training run):
+
+| network | normalisation | s per step | loss after 90 steps |
+|---|---|---|---|
+| 10 M (present) | group | about 0.50 | 3.14 |
+| 10 M | masked | about 0.63 | 3.14 |
+| 29.5 M (384 x 12, 6 heads, inter 4,8) | group | about 0.62 | 4.50 |
+| 29.5 M | masked | about 0.82 | 3.40 |
+
+All run under ROCm with bf16 autocast. Memory: the present network at batch 24 on the zoomed lines does not
+fit in 10.5 GB (agent's count: 11.9 GiB of activations); the 29.5 M one needs about 20 GiB at batch 24,
+fits in 10.5 GB at batch 12. My first smoke test asked for more memory than was physically free and failed
+with the card full; the running training was not hit, but a test must never be allowed more than is free.
+
+**GPU plan, revised.** Two long runs side by side once `f2_joint_r3_s1` ends (waiting for that instead of
+squeezing a run into the 13 GB left, which could take the finishing run down):
+- fast arm `p1_fh_r6z_s1`: present 10 M network and code, 200 epochs at batch 24 (about 8 views per diary
+  line), ready mid-afternoon; start model for the fine-tuning arms and the folds.
+- large arm `p1_big_r6z_s1`: 29.5 M, masked normalisation, auxiliary CTC, batch 16, 400 epochs (about 10
+  views), into the evening.

@@ -30,7 +30,7 @@ class KN:
         self.ctx_types = [Counter() for _ in range(order)]   # number of distinct continuations per context
         self.vocab = set()
 
-    def train(self, sents, vocab=None):
+    def train(self, sents, vocab=None, vocab_size=None):
         n = self.n
         raw = [Counter() for _ in range(n)]
         for s in sents:
@@ -51,7 +51,9 @@ class KN:
                 self.ctx_tot[k][g[:-1]] += v
                 self.ctx_types[k][g[:-1]] += 1
         self.vocab = {g[0] for g in self.c[0]}
-        self.V = len(self.vocab) + 1
+        # vocab_size: size of the vocabulary shared by all components of a mixture.  With each component's own size the
+        # probabilities of a component sum to far more than 1 over the lexicon (every word it never saw got 1/2000).
+        self.V = vocab_size or len(self.vocab) + 1
         return self
 
     def p(self, w, ctx=()):

@@ -18,7 +18,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from htr.charset import decode, load_units, normalize, set_units, signs_on, units, vocab_size  # noqa: E402
 from htr.data import BucketSampler, LineSet, bernays_items, collate, DEV_PAGES, TEST_PAGES  # noqa: E402
 from htr.metrics import cer, wer  # noqa: E402
-from htr.model import CRNN  # noqa: E402
+from htr.model import CONFIGS, build_model  # noqa: E402
 
 ROOT = "/project"
 
@@ -55,6 +55,40 @@ def evaluate(model, items, dev, bs=32):
         from htr.signs import reduce_text as ref
     pairs = [(hyp[i], ref(items[i]["text"])) for i in range(len(items))]
     return cer(pairs), wer(pairs), pairs
+
+
+def line_loss(lp, Y, T, yl):
+    return F.ctc_loss(lp, Y, T, yl, blank=0, zero_infinity=True)
+
+
+def compute_loss(model, X, xl, Y, yl, args):
+    """(total loss, plain CTC loss of the output layer).  The second is what the log reports, so that
+    curves of runs with different options stay comparable.  Y, X on the device; xl, yl on the CPU.
+
+    All terms are per target symbol like F.ctc_loss(reduction="mean")."""
+    if args.cr > 0:                                # CR-CTC: two views of every line (span masks and dropout differ)
+        X, xl, yl, Y = torch.cat([X, X]), torch.cat([xl, xl]), torch.cat([yl, yl]), torch.cat([Y, Y])
+    with torch.autocast("cuda", dtype=torch.bfloat16):
+        lg, mid = model(X, xl, with_inter=True) if args.inter else (model(X, xl), [])
+    lp = F.log_softmax(lg.float(), -1).transpose(0, 1)
+    T = model.out_len(xl).clamp(max=lp.shape[0])
+    ctc = line_loss(lp, Y, T, yl)
+    loss = ctc
+    if mid:                                        # intermediate CTC (Lee & Watanabe 2021)
+        aux = sum(line_loss(F.log_softmax(z.float(), -1).transpose(0, 1), Y, T, yl) for z in mid) / len(mid)
+        loss = (1 - args.inter_w) * loss + args.inter_w * aux
+    if args.cr > 0 or args.ctc_smooth > 0:
+        valid = (torch.arange(lp.shape[0], device=lp.device)[:, None] < T.to(lp.device)[None, :]).float()
+        per = yl.to(lp.device).clamp(min=1).float()
+    if args.ctc_smooth > 0:                        # KL(P || uniform) per frame: penalty on over-confident frames
+        kl = (lp.exp() * lp).sum(-1) + math.log(lp.shape[-1])
+        loss = loss + args.ctc_smooth * ((kl * valid).sum(0) / per).mean()
+    if args.cr > 0:                                # each view predicts the other's (detached) frame distributions
+        a, b = lp.chunk(2, 1)
+        kl = (b.detach().exp() * (b.detach() - a)).sum(-1) + (a.detach().exp() * (a.detach() - b)).sum(-1)
+        h = a.shape[1]
+        loss = loss + args.cr * 0.5 * ((kl * valid[:, :h]).sum(0) / per[:h]).mean()
+    return loss, ctc
 
 
 def load_extra(spec):
@@ -112,6 +146,25 @@ def main():
     ap.add_argument("--bank-prob", type=float, default=0.6)
     ap.add_argument("--auto-dir", default=None, help="annotations/<dir> with automatic alignments for pages without hand alignment")
     ap.add_argument("--auto-min-score", type=float, default=None)
+    # ---- model and loss options (all off by default; stored in the checkpoint's args, see model.build_model)
+    ap.add_argument("--config", choices=sorted(CONFIGS), default=None,
+                    help="named size (width, rnn, layers, heads); flags given explicitly win over it")
+    ap.add_argument("--heads", type=int, default=4)
+    ap.add_argument("--kernel", type=int, default=9, help="kernel of the depthwise convolution in the encoder (frames)")
+    ap.add_argument("--norm", choices=["group", "masked"], default="group", help="masked: a line's output does not depend on its padding")
+    ap.add_argument("--inter", default=None, help="comma list of encoder layers (1-based) with an auxiliary CTC loss, e.g. 2,4")
+    ap.add_argument("--inter-w", type=float, default=0.3, help="share of the auxiliary CTC losses in the total")
+    ap.add_argument("--self-cond", action="store_true", help="feed the intermediate predictions back into the encoder (needs --inter)")
+    ap.add_argument("--sdepth", type=float, default=0.0, help="stochastic depth: drop probability of the last encoder layer")
+    ap.add_argument("--mask-ratio", type=float, default=0.0, help="share of encoder input frames hidden in training")
+    ap.add_argument("--mask-span", type=int, default=12, help="longest hidden span in frames (1 frame = 2 px)")
+    ap.add_argument("--ctc-smooth", type=float, default=0.0, help="weight of KL(output || uniform); summed over frames, so keep it small (0.001-0.01)")
+    ap.add_argument("--cr", type=float, default=0.0, help="CR-CTC consistency weight (paper: 0.2); every line is read twice, so halve --bs")
+    ap.add_argument("--device", default="cuda", help="cpu for tests")
+    ap.add_argument("--workers", type=int, default=12, help="data loader processes")
+    known, _ = ap.parse_known_args()
+    if known.config:
+        ap.set_defaults(**CONFIGS[known.config])
     args = ap.parse_args()
     os.makedirs(args.out, exist_ok=True)
     if args.signs:                      # sign-level targets: reduced spelling + single symbols for single signs
@@ -122,7 +175,7 @@ def main():
         set_units(load_units(args.units))
         print("units:", vocab_size() - 1, "symbols")
     torch.manual_seed(args.seed); random.seed(args.seed); np.random.seed(args.seed)
-    dev = "cuda"
+    dev = args.device
     if args.mem_frac > 0:
         torch.cuda.set_per_process_memory_fraction(args.mem_frac)
 
@@ -154,14 +207,14 @@ def main():
     dev_items = bernays_items(pages=eval_pages, include_approx=False, include_formula_only=False)
     print(f"train items {len(train_items)}  dev items {len(dev_items)} (pages {eval_pages})", flush=True)
 
-    model = CRNN(vocab_size(), args.width, args.rnn, args.layers, args.drop, args.hstride).to(dev)
+    model = build_model(vocab_size(), vars(args)).to(dev)
     if args.init:
         sd = torch.load(args.init, map_location="cpu")["model"]
         own = model.state_dict()
         drop = [k for k, v in sd.items() if k in own and own[k].shape != v.shape]
         if drop:                                   # e.g. the output layer when the target scheme differs
             for k in drop:
-                if k.startswith("head.") and own[k].shape[0] > sd[k].shape[0]:
+                if k.startswith("head.") and own[k].shape[0] > sd[k].shape[0] and own[k].shape[1:] == sd[k].shape[1:]:
                     own[k][: sd[k].shape[0]] = sd[k]   # keep the rows of the shared (character) symbols
                     sd[k] = own[k]
                 else:
@@ -216,7 +269,7 @@ def main():
         sel = rng.choice(len(train_items), size=n_ep_items, replace=True, p=wsum) if (args.steps_per_epoch or len(set(weights)) > 1) else rng.permutation(len(train_items))
         sub = torch.utils.data.Subset(ds, sel.tolist())
         sampler = BucketSampler([widths[i] for i in sel], args.bs, shuffle=True, seed=ep, max_px=args.bs * 1300)
-        dl = DataLoader(sub, batch_sampler=sampler, collate_fn=collate, num_workers=12, persistent_workers=False)
+        dl = DataLoader(sub, batch_sampler=sampler, collate_fn=collate, num_workers=args.workers, persistent_workers=False)
         tot = n = 0
         src_loss = {"line": [0.0, 0], "word": [0.0, 0], "synth": [0.0, 0]}
         for X, xl, Y, yl, _ in dl:
@@ -225,11 +278,7 @@ def main():
                 X, xl, Y, yl, _ = next(synth_it)
                 src = "synth"
             X = X.to(dev, non_blocking=True)
-            with torch.autocast("cuda", dtype=torch.bfloat16):
-                lg = model(X, xl)
-            lp = F.log_softmax(lg.float(), -1).transpose(0, 1)
-            T = model.out_len(xl).clamp(max=lp.shape[0])
-            loss = F.ctc_loss(lp, Y.to(dev), T, yl, blank=0, zero_infinity=True)
+            loss, ctc = compute_loss(model, X, xl, Y.to(dev), yl, args)
             opt.zero_grad(set_to_none=True)
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
@@ -244,8 +293,9 @@ def main():
                         pe.mul_(d).add_(pm.detach(), alpha=1 - d)
                     for be, bm in zip(ema.buffers(), model.buffers()):
                         be.copy_(bm)
-            tot += loss.item() * X.shape[0]; n += X.shape[0]
-            src_loss[src][0] += loss.item(); src_loss[src][1] += 1
+            ctc = ctc.item()
+            tot += ctc * X.shape[0]; n += X.shape[0]
+            src_loss[src][0] += ctc; src_loss[src][1] += 1
         rec = dict(ep=ep, loss=round(tot / max(n, 1), 4), lr=sched.get_last_lr()[0], t=round(time.time() - t0),
                    **{"loss_" + k: round(v[0] / v[1], 3) for k, v in src_loss.items() if v[1]})
         if ep % args.eval_every == 0 or ep == args.epochs:
