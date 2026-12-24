@@ -2340,3 +2340,19 @@ CER 15.89 % / WER 45.35 %; mean of probabilities 15.98 / 45.63; mean of log-prob
 Together with the error table above: decoder, chooser and inference tricks are each worth a point or
 less from here. What is left is the recogniser's knowledge of this hand and script - the pre-training
 now running - and material in Bernays's hand, of which all that is transcribed is already used.
+
+## What could still teach the recogniser this hand (24 Dec, 23:10)
+
+* The composed word bank (`data/agents/compose/bank_ext`, 1,930 images of 1,001 words built from parts
+  of Bernays's own words) cannot be judged on the folds as it is: it holds words absent from the whole
+  manuscript, so of the 304 never-seen letter words of folds 0 and 1 it covers 2. A fold test needs
+  the composition repeated on each fold's training pages (the agent's report says so too). Not started:
+  the reachable classes are inflected forms, compounds and derivations, and inflection is where the
+  composed images are weakest.
+* Other shorthand in Bernays's hand: two web searches (ETH Hs 973, e-manuscripta) found no public scans
+  of further lecture manuscripts. The supplier's `readme.txt` names photographs of two more lectures
+  (`PB-Vorl1927?`, `PBLect34LogKalk`) that are not in this folder. The 1927 lecture is transcribed in
+  `PB-MathLog27-30.tex` (4,644 words, used so far only as language-model text): with its photographs
+  the labelled material in this hand would grow from 7,183 to about 11,800 words. Given that words
+  never seen in this hand are read right 43 % of the time and words seen ten times 91 %, this is the
+  input most likely to move the result. To be put to the user.
