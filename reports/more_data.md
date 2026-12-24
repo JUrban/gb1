@@ -1,6 +1,6 @@
 # More data, more hands
 
-Started 2026-12-23, results as of 2026-12-24, 17:50 (the sections "24 December" below are the newest).  Question: the recogniser read 72 % of the
+Started 2026-12-23, results as of 2026-12-24, 17:46 (the sections "24 December" below are the newest).  Question: the recogniser read 72 % of the
 words on unseen pages of the manuscript; can more material make it better, and more general?
 Lab notes: `notes/NOTEBOOK.md`; commands of every run: `scripts/more_data_runs.sh`.
 
@@ -446,7 +446,7 @@ after ten (the 10 M network: 2.26).  A variant with half the learning rate and e
 stopped at epoch 7, before it could show anything.  33 minutes of GPU were lost; the configuration
 should have been watched for 20 minutes before a 9-hour run was queued on it.
 
-### Running (17:50)
+### Running (17:46)
 
 * The large pre-training in its repaired form (`models/p1_big_r7zs_h_cnn_s1`, 550 epochs), then its
   fine-tuning on the manuscript.  Expected around noon on 25 December.
