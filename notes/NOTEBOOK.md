@@ -2020,3 +2020,17 @@ gets the same five words. So after the decoder change the chooser is not the lim
 do not hold the answer often enough, and what the lists hold is decided by the recogniser. The effort
 goes to the recogniser (A1 and the large run) and, later, to candidates per word instead of per line.
 One call each, under a minute, about 90,000 tokens each.
+
+## Queue reordered: the large run before the folds (24 Dec, 16:21)
+
+Reason: the afternoon's measurements say the recogniser is the lever (the chooser is not, a larger
+lexicon is not, averaging over shifts is not), and A1 shows how much a pre-trained start is worth. The
+folds serve decoder tuning, calibration and the comparison of arms - and they should be run with the arm
+that wins, which is not known before the large model has been fine-tuned. So after A1: large pre-training
+(29.5 M, `train_r7zs_h` + both dictionaries + printed rows, 550 nominal epochs, about 9 h), then its
+fine-tuning with the production recipe (`models/f2_joint_b1_bigr7_s1`, about 3 h), then the folds
+(`scratchpad/next.sh`, by default A1's recipe; to be replaced once the two arms can be compared on the dev
+pages). Known weakness of this order: the two arms differ in network size *and* in data (41 % more diary
+lines, slant matched, text repaired, print and second dictionary), so a difference between them is not
+attributed; a 10 M run on the new data would separate the two (4.4 h) and follows if the difference is
+large enough to matter.
