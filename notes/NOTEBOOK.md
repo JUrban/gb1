@@ -2245,3 +2245,30 @@ that model's held-out pages) and per-page counts in `calibrate.py` (the reading 
 held-out pages). Tried on fold 0 alone (1,053 words, leave-one-page-out): logistic NLL 0.442, ECE 0.017
 (raw posterior 0.811 / 0.140); classes H 392 words 94.4 % right, M 392 at 77.8 %, L 212 at 42.5 %,
 U 57 at 35.1 %. The fit for the chain is made on all five folds. Tests 36/36.
+
+## Two folds in; re-ranking on folds (24 Dec, 22:53)
+
+Fold 1 finished at 21:44 (2 h 5 min, sharing the card) and was read; fold 2 is at epoch 55 of 100.
+
+| fold | lines | tokens | raw CER | raw WER | decoded CER | decoded WER |
+|---|---|---|---|---|---|---|
+| 0 | 186 | 1,076 | 15.92 | 45.35 | 12.59 | 30.39 |
+| 1 | 165 | 1,078 | 14.69 | 42.30 | 11.13 | 28.11 |
+| both | 351 | 2,154 | 15.29 | 43.83 | 11.85 | **29.25** |
+
+Fold 1 confirms fold 0: the figure for pages the model has not seen is about 29 %, not the 17 % of the
+four development pages.
+
+Re-ranking with the local language model (`scripts/cv_rescore.py a1_lmb_rs`, scores computed on CPU):
+
+| lines | none | best pair, chosen where scored | nested choice | against none (95 %) |
+|---|---|---|---|---|
+| fold 0, 186 lines (pairs chosen on the other pages) | 327 | 303 (gamma 0.5, delta 1.5) | 312 | -1.39 points (-3.06 .. +0.29), P 0.94 |
+| folds 0+1, 351 lines (pair chosen on the other fold) | 630 | 599 (gamma 0.3, delta 1.0) | 614 | -0.74 points (-1.76 .. +0.24), P 0.92 |
+
+The gain is in the same direction on both folds and about 0.7-1.4 points; the interval still includes
+zero. The surface is flat near its best (599-601 for six pairs, gamma 0.25-0.5, delta 0.5-1.5) and bad
+far from it (worst pair 882), so the old weights (gamma 0.45, delta 3.0) need re-fitting either way.
+Decision when all five folds are scored.
+
+Large pre-training: epoch 194 of 550, loss 0.496 (was 0.593 at 114), still falling.
