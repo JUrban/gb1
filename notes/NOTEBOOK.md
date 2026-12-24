@@ -1242,3 +1242,45 @@ session; each writes only to `data/agents/NAME/`, no code changes, no GPU, tool-
 
 Their findings are claims to be verified here before anything is adopted (texts by alignment cost,
 audit findings by a check, language-model text by dev perplexity and WER).
+
+### First agent reports: sources, errors, methods (24 Dec, 10:35)
+Reports in `data/agents/NAME/REPORT.md` (not in git; the points that matter are copied here).
+
+**Sources** (Sonnet, 50 tool calls).  A third hand with a line-level transcription exists and is
+public: **Carl Schmitt's war diaries 1943–45** (carlschmitt.bio; TEI with `<lb/>` per manuscript
+line, longhand words tagged, scans per opening; text CC BY-NC-ND 4.0, repository on GitLab).
+13,276 line breaks in four manuscripts by my count.  Other leads need a person: Gödel's "Max
+Phil" notebooks (scans at the IAS, transcriptions on HAL behind a bot check), the ground truth of
+the Transkribus Gabelsberger models (30,691 lines, unpublished; MultiHTR Freiburg), Husserl
+(transcriptions for registered users).  The agent admitted a slip: a handful of calls to the
+GitLab API before it read that host's robots.txt, which disallows the API.  Not repeated; I
+fetched the two public repositories with `git clone` (5 MB text, 338 MB scans) into
+`data/ext/schmitt/`.  Licence consequence: derived data stays local; a model trained with it is
+kept apart from the ones trained without (so that a model free of NC-ND material always exists).
+An Opus agent is adapting the Faulhaber chain to this edition (openings on squared paper, tiny
+writing, 20–30 words per line): parser, line cutting, first alignment; no training.
+
+**Errors** (Sonnet, 16 tool calls; dev pages only).  120 wrong words of 420 after decoding, 111
+after re-ranking.  Exposure is the strongest factor: 17 % wrong among words seen five times or
+more in training, 47 % for 1–4 times, 73 % for unseen.  Only 4 of 35 wrong content words have the
+right word anywhere among the 20 candidates: **the optical model is the limit, not the choice
+among candidates**.  19 errors sit in six lines of marginal notes and a brace list on page 53
+(line cutting).  Punctuation accounts for up to 19 errors (WER without it: 0.248 / 0.225).  No
+re-weighting rule worth adopting.  Training targets: 34 editorial "?" inside targets, 8 wide
+images with targets of one to three characters, a quarter of the lines flagged approximate and
+used — to be checked against the alignment files before anything is changed.
+
+**Methods** (Opus, 49 tool calls).  Ranked: (1) pre-train on all of the second hand (with or
+without the first), then fine-tune on the first at a learning rate of 3e-5–5e-5; (2) a character
+or sub-word n-gram language model beside the word model, n-best lists merged; (3) auxiliary CTC
+loss / masking / then 20–30 M parameters; (4) a small ensemble with pooled n-best lists;
+(5) self-training on the 588 unlabelled lines; (6) wider n-best and tuned fusion; (7) synthetic
+lines aimed at unseen words.  Not now: TrOCR-size models, handwriting synthesis.  Two points
+taken at once: the test set cannot rank gains of 1–2 points (standard error about 1.7), so
+cross-validation over pages is needed for the small effects; and the public Transkribus model for
+Faulhaber reports 12 % validation CER from 20,000 lines where ours had 24 % from 2,700 — data
+volume is most of that gap.
+
+Started on this: `scripts/more_data_runs2.sh` (pre-train / fine-tune / joint).  First, cheap arm:
+the existing two-hand model fine-tuned on Bernays alone (production mixture without diary lines,
+learning rate 4e-5, 40 epochs) → `models/p2_ft_jr2_s1`, in the free GPU slot.

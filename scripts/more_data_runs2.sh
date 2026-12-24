@@ -1,0 +1,26 @@
+#!/bin/bash
+# Runs with the large Faulhaber sets (from 24 Dec 2026): pre-train on the second hand, fine-tune on the first.
+# Continues scripts/more_data_runs.sh (kept apart because that file must not be edited while a run started
+# from it is still going: bash reads a script as it executes it).
+set -e
+cd /project
+PY=rocm-venv/bin/python
+COMMON="--bs 24 --wd 0.01 --drop 0.1 --aug 0.8 --ema 0.999 --steps-per-epoch 100 --eval-every 5 --synth 0.35 --mem-frac 0.6"
+BANK="--bank data/wordbank_b4a --bank-prob 0.8"
+
+case "$1" in
+pretrain)      # $2 = Faulhaber round, $3 = seed, $4 = epochs (default 150): second hand + dictionary, from scratch, no Bernays material
+  $PY src/htr/train.py --out models/p1_fh_$2_s$3 --no-bernays --epochs ${4:-150} --lr 4e-4 --warmup 0.05 $COMMON \
+     --extra data/ruess/train_AB.jsonl:0.03 --extra data/fh/train_$2.jsonl:1.0 --seed $3 ;;
+finetune)      # $2 = name, $3 = pre-trained model, $4 = seed, $5 = learning rate, $6 = epochs, $7 = Faulhaber file:weight (or "none")
+  EX=""; [ "$7" != "none" ] && EX="--extra $7"
+  $PY src/htr/train.py --out models/p2_ft_$2_s$4 --init $3 --epochs $6 --lr $5 --warmup 0.05 $COMMON $BANK \
+     --extra data/ruess/train_AB.jsonl:0.03 $EX --seed $4 ;;
+joint)         # $2 = Faulhaber round, $3 = seed, $4 = weight per line: the production recipe with the second hand mixed in (as in more_data_runs.sh)
+  $PY src/htr/train.py --out models/f2_joint_$2_s$3 --init models/b4_bank/ep40_snapshot.pt --epochs 150 --lr 4e-4 --warmup 0.02 $COMMON $BANK \
+     --extra data/ruess/train_AB.jsonl:0.03 --extra data/fh/train_$2.jsonl:$4 --seed $3 ;;
+score)         # $2 = model: dev figures by exposure, and the Faulhaber check lines
+  $PY src/htr/buckets.py --model $2 --pages dev --lm models/lm --out reports/data/buckets_dev_$(basename $(dirname $2)).json
+  $PY src/htr/eval_jsonl.py --model $2 --data data/fh/check_v1.jsonl --lm models/lm_fh ;;
+*) echo "usage: $0 pretrain ROUND SEED [EPOCHS] | finetune NAME MODEL SEED LR EPOCHS FILE:WEIGHT|none | joint ROUND SEED WEIGHT | score MODEL" ;;
+esac
