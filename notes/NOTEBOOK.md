@@ -2098,7 +2098,7 @@ one run each, 61 lines. As a stage of the toolchain it would be an optional, pai
 per four pages); not adopted, noted as an option for the user. Qwen's scores for the same readings are
 being computed on the CPU for the like-for-like figure.
 
-## Word error with punctuation ignored; the worst lines looked at (24 Dec, 17:25)
+## Word error with punctuation ignored; the worst lines looked at (24 Dec, 17:08)
 
 Ten of A1's 73 word errors on the dev pages are tokens that differ only in an attached punctuation mark
 and seven are missed stand-alone marks or numerals. Counting only letters, digits and formula marks
