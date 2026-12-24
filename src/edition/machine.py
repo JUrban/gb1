@@ -38,13 +38,26 @@ def calibration(path=None):
 
 def truecase():
     """lower-case form -> usual written form (German capitalises nouns; the recogniser works in lower case).
-    Learnt from the expert transcription and the logic/mathematics articles, sentence-initial words ignored."""
-    if "tc" in _CACHE:
+    Learnt from the expert transcription and the logic/mathematics articles, sentence-initial words ignored.
+
+    The LLM re-ranking sees the readings through this table, so a word that only a held-out page has would
+    reach it with the transcription's capital letter and its wrong rivals without one: the table leaves out
+    the development and test pages (before 24 Dec 2026 it was built from all pages; pointed out by an outside
+    reader).  For fold readings set TRUECASE_HELDOUT to the fold's pages (comma-separated, test pages
+    included); for the edition of pages that have no transcription the choice makes no difference."""
+    if "tc" in _CACHE:                  # a table set by hand (tests)
         return _CACHE["tc"]
-    f = f"{ROOT}/data/lm/truecase.json"
+    env = os.environ.get("TRUECASE_HELDOUT")
+    held = sorted({int(x) for x in env.split(",") if x}) if env is not None else sorted(DEV_PAGES + TEST_PAGES)
+    key = ("tc", tuple(held))
+    if key in _CACHE:
+        return _CACHE[key]
+    import hashlib
+    tag = "" if held == sorted(DEV_PAGES + TEST_PAGES) else "_" + hashlib.sha1(",".join(map(str, held)).encode()).hexdigest()[:8]
+    f = f"{ROOT}/data/lm/truecase_held{tag}.json"
     if os.path.exists(f):
-        _CACHE["tc"] = json.load(open(f, encoding="utf-8"))
-        return _CACHE["tc"]
+        _CACHE[key] = json.load(open(f, encoding="utf-8"))
+        return _CACHE[key]
     cnt = {}
 
     def feed(words):
@@ -57,7 +70,8 @@ def truecase():
             else:
                 prev_end = w in (".", ":", "!", "?", "„", "(") or not w.strip()
     for b in blocks():
-        feed([t["t"] for t in b["tokens"] if t["k"] in ("w", "p")])
+        if not set(b["pages"]) & set(held):
+            feed([t["t"] for t in b["tokens"] if t["k"] in ("w", "p")])
     p = f"{ROOT}/data/ext/dewiki/articles.jsonl"
     if os.path.exists(p):
         for ln in open(p, encoding="utf-8"):
@@ -68,7 +82,7 @@ def truecase():
         if form != low and n >= 2:
             tc[low] = form
     json.dump(tc, open(f, "w", encoding="utf-8"), ensure_ascii=False)
-    _CACHE["tc"] = tc
+    _CACHE[key] = tc
     return tc
 
 
