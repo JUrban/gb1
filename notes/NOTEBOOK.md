@@ -1111,3 +1111,14 @@ textbooks as a print test set and seed; (b) known texts — the readers print po
 alignment as for the diaries would work if the texts were identified; (c) self-supervised
 pre-training, which the literature rates below transfer from a related labelled source — and that
 source is now there.  None of them is cheap; the diaries are.
+
+### Download: fourth growth, by far the largest (24 Dec, 08:20)
+User: "we now got some more faulhaber data".  2,012 entries (2,008 diary, 4 supplements), 511
+scans, 20 volumes: **13,891 text lines, 12,895 clean, 181,597 words** — 28 × the manuscript's
+training text.  286 new scans cut into 7,978 line images.  Alignment round 3 with the two-hand
+model `f2_joint_r2_s1` started on the CPU (the GPU holds the second seed and the Faulhaber-only
+run until about 10:00, then the re-ranking measurement).
+
+Small checks meanwhile (dev pages): averaging the outputs of the two two-hand models: decoded WER
+0.276 (singly 0.286 / 0.281) — nothing; decoder weights re-tuned for `f2_joint_r2_s1`: best
+0.283 at alpha 1.2 / beta 3.0 against 0.286 at the production setting — one word; left alone.
