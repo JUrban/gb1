@@ -1021,3 +1021,12 @@ the oracle: the right line is among the 20 best more often (0.181 against 0.207)
 the re-ranking stage lives on.  Raw readings are not comparable across the schemes (0.168 is
 counted on the shortened forms).  One seed each; the next pair of runs (2,697 Faulhaber lines,
 spelling running since 00:35, sign-level started 01:42) repeats the comparison.
+
+### Pipeline check with a sign-level model (24 Dec, 02:00)
+`read_pages.py` crashed with a sign-level model (KeyError 67): its decoder workers are started
+before the model is loaded and therefore knew only the letters.  Fixed: the checkpoint's target
+scheme is read first (`autoalign.scheme_of`) and handed to the workers (`evaluate._init(..., scheme)`).
+Page 30 read blind with `s1_signs_r1a_s1`: readings come out in words, with n-best lists,
+confusion sets and word spans as before ("man kann beweisen, dass es keine endliche wertung gibt,
+der das" for "… gibt, der art dass").  So the later stages (re-ranking, calibration, review sheets,
+edition) get the same kind of input as from a spelling model.

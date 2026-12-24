@@ -35,8 +35,13 @@ def greedy_text(lp):
     return "".join(out).strip()
 
 
-def _init(lm_dir, kw):
+def _init(lm_dir, kw, scheme=None):
+    """Worker start-up.  scheme = (units, signs) of the model whose outputs will be decoded; needed
+    when the workers are started before the model is loaded (they would otherwise decode in letters)."""
     global _DEC
+    if scheme is not None:
+        from htr.charset import set_units
+        set_units(scheme[0], signs=scheme[1])
     _DEC = load_decoder(lm_dir, **(kw or {}))
 
 

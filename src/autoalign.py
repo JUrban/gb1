@@ -35,6 +35,12 @@ def default_device():
     return "cuda" if torch.cuda.is_available() else "cpu"
 
 
+def scheme_of(path):
+    """(units, signs) of a checkpoint: the target scheme its outputs are written in."""
+    ck = torch.load(path, map_location="cpu")
+    return ck.get("units"), bool(ck.get("signs", False))
+
+
 def load_model(path, dev=None):
     dev = dev or default_device()
     ck = torch.load(path, map_location="cpu")

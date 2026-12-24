@@ -63,7 +63,11 @@ def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=20, workers=8, wi
     by_model = {}
     for p in pages:
         by_model.setdefault(model_for_page(p), []).append(p)
-    pool = Pool(workers, initializer=_init, initargs=(lm_dir, dec_kw)) if lm_dir else None
+    from autoalign import scheme_of
+    schemes = {m: scheme_of(m) for m in by_model}
+    assert len({json.dumps(v) for v in schemes.values()}) == 1, "models with different target schemes in one run"
+    scheme = next(iter(schemes.values()))
+    pool = Pool(workers, initializer=_init, initargs=(lm_dir, dec_kw, scheme)) if lm_dir else None
     for mpath, pgs in by_model.items():
         model = load_model(mpath)
         held = model_heldout(mpath)
