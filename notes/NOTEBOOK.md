@@ -2183,3 +2183,28 @@ scores identical to the ones computed before.
 Side by side on A1's readings (dev pages, 73 without a chooser): Qwen at its best pair 68, Opus picking
 whole lines 66, Opus picking words 68, best of 20 44. All three choosers are within a few words of each
 other and far from the lists' content.
+
+## Fold 0 of the new recipe: the dev pages are easier than the manuscript (24 Dec, 19:53)
+
+Fold 0 trained (100 epochs, 2 h 3 min beside the large run) and read with its own language model: 28
+pages held out, 186 scored lines, 1,076 tokens.
+
+| | raw CER | raw WER | decoded CER | decoded WER | decoded WER, punctuation ignored |
+|---|---|---|---|---|---|
+| fold 0, held-out pages | 15.9 % | 45.4 % | 12.6 % | **30.4 %** | 25.5 % |
+| A1 on the four dev pages | 10.0 % | 31.4 % | 7.1 % | 17.4 % | 13.5 % |
+
+Dev page 89 lies in this fold: the fold model makes 24 word errors on it, A1 20 (of 132) - so the fold
+model is a little weaker than A1 (fewer pages, a language model without the fold's text, 100 epochs),
+but that is not what makes the difference. The pages do: 3, 4 and 5 (the opening of the lecture: 34 %,
+64 %, 30 %), 60 (37 %), 104 (36 %), 108 (43 %), against 18 % on page 89. Page 4 alone carries 56 of
+the fold's 327 errors and has a raw CER of 0.31.
+
+Consequences:
+* The dev pages flatter every figure reported so far, old chain and new alike. What the new chain is
+  worth on the manuscript is the fold total (930 lines) and then the one test read - the old chain's
+  test figures (word error 34.1 % and 32.9 %) are the like-for-like comparison, since a fold baseline of the
+  old chain cannot be had cleanly (its start model had seen all training pages).
+* The decoder settings were chosen on the four easy pages; `cv_tune.py` on the folds is now the place to
+  choose them (running on fold 0 as a first look: temperature, weights, size of the general word list,
+  out-of-vocabulary cost).
