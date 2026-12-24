@@ -151,13 +151,31 @@ def main():
     ap.add_argument("--reuse", default=None, help="tag of an earlier alignment made with the same model and settings: scans whose "
                                                   "line images and text lines are unchanged are copied, only the others are aligned")
     ap.add_argument("--workers", type=int, default=6)
+    ap.add_argument("--shard", default=None, metavar="K/N", help="align every N-th scan starting with the K-th (0-based) and write "
+                                                                  "align_TAG.partK.jsonl: run N such processes side by side, then --merge N")
+    ap.add_argument("--merge", type=int, default=0, help="join the N part files of a sharded run into align_TAG.jsonl and stop")
     a = ap.parse_args()
+    if a.merge:
+        rows = []
+        for k in range(a.merge):
+            rows += [json.loads(l) for l in open(f"{ROOT}/data/fh/align_{a.tag}.part{k}.jsonl", encoding="utf-8")]
+        rows.sort(key=lambda r: (r["scan"], r["line"]))
+        with open(f"{ROOT}/data/fh/align_{a.tag}.jsonl", "w", encoding="utf-8") as out:
+            for r in rows:
+                out.write(json.dumps(r, ensure_ascii=False) + "\n")
+        json.dump(dict(model=a.model, skip=a.skip, temp=a.temp, width=a.width, lines=a.lines, px=[PX_SHORT, PX_LONG]), open(f"{ROOT}/data/fh/align_{a.tag}.meta.json", "w"))
+        print(f"merged {a.merge} parts: {len(rows)} pairs from {len({r['scan'] for r in rows})} scans")
+        return
     from multiprocessing import get_context
     pool = get_context("fork").Pool(a.workers)       # before the model is loaded: the workers need no model
     from autoalign import line_logprobs, load_model
     from htr.charset import encode
     texts = texts_by_scan()
     scans = a.scans.split(",") if a.scans else sorted(texts)
+    part = ""
+    if a.shard:
+        k, n = map(int, a.shard.split("/"))
+        scans, part = scans[k::n], f".part{k}"
     old = {}
     if a.reuse:
         meta = json.load(open(f"{ROOT}/data/fh/align_{a.reuse}.meta.json"))
@@ -194,10 +212,11 @@ def main():
             print(f"  {k + 1} of {len(todo)} scans ({time.time() - t0:.0f} s)", flush=True)
     pool.close()
     allr = sorted(kept + new, key=lambda r: (r["scan"], r["line"]))
-    with open(f"{ROOT}/data/fh/align_{a.tag}.jsonl", "w", encoding="utf-8") as out:
+    with open(f"{ROOT}/data/fh/align_{a.tag}{part}.jsonl", "w", encoding="utf-8") as out:
         for r in allr:
             out.write(json.dumps(r, ensure_ascii=False) + "\n")
-    json.dump(dict(model=a.model, skip=a.skip, temp=a.temp, width=a.width, lines=a.lines, px=[PX_SHORT, PX_LONG]), open(f"{ROOT}/data/fh/align_{a.tag}.meta.json", "w"))
+    if not part:
+        json.dump(dict(model=a.model, skip=a.skip, temp=a.temp, width=a.width, lines=a.lines, px=[PX_SHORT, PX_LONG]), open(f"{ROOT}/data/fh/align_{a.tag}.meta.json", "w"))
     print(f"{len(scans)} scans: {len(todo)} aligned, {len({r['scan'] for r in kept})} copied from {a.reuse}; {len(allr)} pairs ({time.time() - t0:.0f} s)")
 
 

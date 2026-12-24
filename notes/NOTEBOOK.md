@@ -1313,3 +1313,27 @@ cost and margin per row against a control with the wrong chapter, export with a 
 
 **Fine-tuning arm, first sign.**  `p2_ft_jr2_s1` (two-hand model → Bernays mixture alone, lr 4e-5):
 dev raw CER 0.172 at the start, 0.167 / 0.165 / 0.165 at epochs 5 / 10 / 15.
+
+### Seventh growth of the download; more cores, more agents (24 Dec, 11:00)
+User: "we now got some more faulhaber data; also, you can use another 8 sonnet/opus agents until
+my further notice", and "you can use 40 more cores and 60GB RAM more" → limits now 60 cores,
+about 140 GB.
+
+Download: 7,164 entries (3 skipped), 2,484 scans, 30 volumes: **71,136 text lines, 66,177 clean,
+864,113 words**; 473 new scans cut into 13,095 line images.
+
+Alignment at this size: the single process spent its time in the recogniser's forward pass on
+three CPU threads (4.3 s per scan; the GPU's memory is taken by two trainings).  New:
+`fh_align.py --shard K/N` and `--merge N`.  **Round 5**: all 2,484 scans, ten processes, the
+diary specialist `f4_fhonly_r2_s1` as aligner (check CER 0.238 against 0.311 for the joint
+model), corrected longhand share, refitted width model.  The half-finished round 4 (joint model,
+old width constants, one process, 65 minutes in) was stopped: superseded.
+
+Agents started (the first three reported earlier are done; audit, schmitt and print still run):
+
+| agent | model | task |
+|---|---|---|
+| decoder | Opus | where the right word is lost: reachability under `general_top`, beam and n-best size, the logic-text language model against the current one (leave-one-page-out weights), dev pages only |
+| cv | Opus | cross-validation harness over the manuscript's pages (five folds, test pages untouched, per-fold language model, no leak through the word bank or checkpoint selection); validated on the CPU, training left to me |
+| sources2 | Sonnet | what the first search did not check: shorthand editions of well-known literature, books with keys, Gödel one step further, Ministerrat minutes |
+| lesebuch | Sonnet | texts of the pieces listed in the printed contents of the 1862 and 1888 readers |
