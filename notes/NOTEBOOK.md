@@ -2273,7 +2273,7 @@ Decision when all five folds are scored.
 
 Large pre-training: epoch 194 of 550, loss 0.496 (was 0.593 at 114), still falling.
 
-## Where the fold errors are (24 Dec, 23:05)
+## Where the fold errors are (24 Dec, 22:56)
 
 `fold_errors.py` (scratchpad) on the readings of folds 0 and 1 (351 lines, 2,154 tokens; it counts a
 replaced block as max(reference, reading) words, which gives 642 where the scorer has 630).
