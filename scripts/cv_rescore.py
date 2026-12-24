@@ -33,24 +33,41 @@ def main():
     a = ap.parse_args()
     folds = json.load(open(f"{ROOT}/config/folds.json"))["folds"]
     ks = [int(x) for x in a.folds.split(",")]
+    if len(ks) != len(set(ks)) or set(ks) - {f["fold"] for f in folds}:
+        sys.exit("duplicate or unknown folds")
     group, err, ntok = [], [], []                      # per scored line: its group (fold, or page with one fold), errors per grid point
     for f in folds:
         if f["fold"] not in ks:
             continue
+        start = len(err)
         for pg in f["pages"]:
             p = f"{ROOT}/data/cv/{a.name}/p{pg:03d}.json"
             if not os.path.exists(p):
-                continue
-            for l in json.load(open(p))["lines"]:
+                sys.exit(f"missing reading: {p}")
+            reading = json.load(open(p))
+            if not reading.get("blind") or reading.get("page") != f"p{pg:03d}":
+                sys.exit(f"wrong page or non-blind reading: {p}")
+            seen = set()
+            for l in reading["lines"]:
+                if l["line"] in seen:
+                    sys.exit(f"duplicate line in {p}")
+                seen.add(l["line"])
                 nb = l.get("nbest") or []
-                if l.get("spec") != "T" or l.get("approx") or not nb:
+                if l.get("spec") != "T" or l.get("approx") or not l.get("text"):
                     continue
-                if len(nb) > 1 and "llm" not in nb[0]:
-                    continue                           # not scored yet
+                if not nb or (len(nb) > 1 and any(d.get("llm") is None for d in nb)):
+                    sys.exit(f"incomplete scores: {p} line {l['line']}")
+                if any("score0" in d for d in nb):
+                    sys.exit(f"already re-ranked: {p} line {l['line']}")
                 ref = l["text"].split()
                 group.append(pg if len(ks) == 1 else f["fold"])
                 err.append([editdistance.eval((rerank(l, g, d) or nb)[0]["text"].split(), ref) for g, d in GRID])
                 ntok.append(len(ref))
+        actual = len(err) - start, sum(ntok[start:])
+        if actual != (f["scored_lines"], f["scored_tokens"]):
+            sys.exit(f"fold {f['fold']}: unexpected line/token counts {actual}")
+    if len(set(group)) < 2:
+        sys.exit("nested comparison requires two or more groups")
     E, G, N = np.array(err), np.array(group), np.array(ntok)
     if not len(E):
         sys.exit("no scored lines")
