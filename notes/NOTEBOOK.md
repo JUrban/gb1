@@ -1424,3 +1424,56 @@ extension), `model` (padding-independent normalisation, intermediate CTC, 20 M /
 options with tests), `conventions` (differences between the two transcriptions: added punctuation,
 abbreviations, numerals; a harmonised diary text), `schiff` (the second dictionary, 16,000 entries, unused
 so far). Still out from the first wave: `schmitt`, `print`, `decoder`.
+
+## Outside advice; alignment moved to the GPU; seventh download (24 Dec, 11:45)
+
+**Advice from an outside reader** (`/project/advice`: `reader1.md`, `Reading-Bernays.pdf`, a kit of
+diagnostic scripts written against commit 5b2c284 without our data or models). Read `reader1.md` myself;
+its points and what I do with each:
+
+1. *The step budget hides the value of the diary lines.* At 15,000 steps a diary line is seen 70 times in
+   r1a, 42 in r2, 18 in r3, and about 4 with the whole collection in the joint recipe (7 in the
+   pre-training script). About 30 views would take 66,000 steps. **Accepted**: the joint arm with the
+   whole collection is dropped from the first generation; pre-training gets a long schedule (below).
+2. *Network size*: 10 M is right for 1,744 lines, probably small for 30,000+; Kišš & Hradiš (arXiv
+   2503.22513) did best at about 29 M for 9,000-147,000 lines. Flags that give 26-30 M exist already.
+   **Accepted** for a second, larger pre-training run, together with the padding-independent
+   normalisation (the "model" agent is asked to deliver that first).
+3. *Five folds without the test pages*, including the word-bank leak and the need for a start model
+   without Bernays. Same conclusions as our cross-validation harness reached this morning (leak fixed in
+   `ac9e7d0`).
+4. *Pass on all 96 readings*: with the decoder agent.
+5. *A vision-language model as a second reader*, its readings admitted only as candidates that must earn
+   their place on the ink. Not started: it needs the GPU that the pre-training runs occupy. Open.
+6. *Matching outlines across hands* (retrieval). New agent "retrieval" tests it end to end on the
+   development pages, together with the PDF's main proposal (outline retrieval within the writer's hand).
+7. *Vowel height may be blurred* by centring lines on ink mass and by pasted crops: passed to the
+   "augment" agent as a measurement (baseline wander against ink centre).
+8. *More hands*: Schmitt is in progress; contact with the Erlangen/Mainz project is the user's decision.
+   Wording point (dictionary weight is per entry, about 20 % of real draws): correct, to fix in the report.
+
+The kit's audits of the decoder (gates, readings with a higher ink score that are absent from the lists)
+go to a new agent "advice_kit", which reads each script before running it and keeps to the development pages.
+
+**Alignment.** The ten CPU processes of round 5 would have needed about 85 minutes each under the present
+machine load (0.75 s per line, measured). Stopped them after 27 minutes and restarted as four processes on
+the GPU slot left free by the fine-tuning run: 0.05 s per line, 200 scans per shard in 410 s. Lesson: the
+reading step belongs on the GPU whenever a slot is free.
+
+**Cores.** Twice above the 60-core limit (89 and 85 by `ps`): the re-cut's 20 workers used two cores each
+(OpenCV threads), and eleven agents at 4-6 threads leave nothing for my own jobs. Now: OpenCV/BLAS threads
+pinned to 1 in my workers, all agents told to keep to 3 threads, re-cut restarted with 5 workers. 59 after.
+
+**Seventh download** (user, 11:33): 8,175 entries, 80,546 text lines, 74,817 clean, 983,039 words; 2,796
+scans (was 2,484). New scans cut; round 6 = round 5 + the new scans (`--reuse r5`), then the training file
+`train_r6z` at 1.35 ×. This is the snapshot the first pre-training generation uses; later downloads go to
+the next generation.
+
+**Plan for the GPU, written before the runs.**
+- Slot 2: `p1_fh_r6z_s1`, present 10 M network and code, diary + dictionary only, from scratch, 300 epochs
+  (30,000 steps, about 12 views per diary line). A snapshot around epoch 100 serves as an early start
+  model for fine-tuning trials; the cross-validation folds start from its final `last.pt`.
+- Slot 1 (when `f2_joint_r3_s1` ends and the model patch has passed its tests and a GPU smoke test): the
+  larger network (26-30 M) with padding-independent normalisation, same data, longer schedule.
+- Fine-tuning on Bernays follows from both; selection among arms on the development pages and the folds;
+  the test pages are read once, with the arm chosen and written down beforehand.
