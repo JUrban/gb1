@@ -1996,3 +1996,27 @@ error of the transcription on a dev page ("gesamsystems:", read as "gesamtsystem
 `models/lm_best_all` (all pages). `models/lm_best` stays in place for the comparisons made with it today.
 
 **A1** at epoch 100 of 150: raw CER 0.108, raw WER 0.340 on the dev pages.
+
+## A much stronger language model as chooser gains as little (24 Dec, 16:20)
+
+To see whether the chooser or the candidates are the limit, two agents (Opus and Sonnet) were given the 20
+readings of every line of the four dev pages in page order, with the score differences, and nothing else
+(`data/agents/chooser/dev_candidates.txt`; no transcription, no tools beyond reading that file; they may
+only pick a candidate). Readings of `p2_ft_jr2_s1`, new decoder, `lm_best`; 61 scored lines, 420 tokens:
+
+| chooser | word errors |
+|---|---|
+| the decoder's first reading | 87 |
+| local Qwen 8B log-probabilities, weights tuned on these pages / chosen on the other three | 81 / 87 |
+| Sonnet picks | 84 (16 scored lines changed: 4 better, 1 worse, 11 no change in errors) |
+| Opus picks | 82 (15 changed: 5 better, 1 worse, 9 no change) |
+| best candidate in each list (oracle) | 67 |
+
+The changes are sensible German ("so wird jede beliebige formel" for "so werden ...", "der entsprechenden
+formel", "weggelassen werden" for "gelassen werden"), and most of them leave the error count where it was,
+because the word that is wrong in the line is right in none of the 20 candidates or the candidates differ
+in a second place. A reader with far more knowledge of the language and the subject than the 8B model
+gets the same five words. So after the decoder change the chooser is not the limit: whole-line lists of 20
+do not hold the answer often enough, and what the lists hold is decided by the recogniser. The effort
+goes to the recogniser (A1 and the large run) and, later, to candidates per word instead of per line.
+One call each, under a minute, about 90,000 tokens each.
