@@ -86,6 +86,9 @@ def main():
     ap.add_argument("--signs", action="store_true", help="sign-level targets (src/htr/signs.py) instead of spelling")
     ap.add_argument("--extra", action="append", default=[], help="jsonl[:sampling weight per item]")
     ap.add_argument("--no-bernays", action="store_true")
+    ap.add_argument("--formula-weight", type=float, default=1.0,
+                    help="sampling weight of manuscript lines that hold a formula only (target '¤'): 755 of the 1,744 lines, "
+                         "so at 1.0 they take 43 %% of the draws from the manuscript")
     ap.add_argument("--approx-weight", type=float, default=1.0,
                     help="sampling weight of manuscript lines whose transcription is flagged approximate (image and text do not match fully)")
     ap.add_argument("--all-pages", action="store_true",
@@ -139,9 +142,11 @@ def main():
         b = [it for it in bernays_items(auto_dir=args.auto_dir, auto_min_score=args.auto_min_score, hand_dir=args.hand_dir)
              if it["page"] not in held and (it["page"], it["line"]) not in excluded]
         print("bernays lines: hand %d, auto %d" % (sum(not it["auto"] for it in b), sum(it["auto"] for it in b)))
-        train_items += b; weights += [args.approx_weight if it["approx"] else 1.0 for it in b]
-        if args.approx_weight != 1.0:
-            print("lines flagged approximate: %d of %d, sampling weight %.2f" % (sum(bool(it["approx"]) for it in b), len(b), args.approx_weight))
+        fonly = [it["text"].strip() == "¤" for it in b]
+        train_items += b
+        weights += [args.formula_weight if fo else (args.approx_weight if it["approx"] else 1.0) for it, fo in zip(b, fonly)]
+        print("bernays lines with text %d, formula only %d (sampling weight %.2f), flagged approximate %d (weight %.2f)" % (
+            len(b) - sum(fonly), sum(fonly), args.formula_weight, sum(bool(it["approx"]) and not fo for it, fo in zip(b, fonly)), args.approx_weight))
     for spec in args.extra:
         items, w = load_extra(spec)
         train_items += items; weights += [w] * len(items)

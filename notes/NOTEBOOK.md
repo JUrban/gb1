@@ -1374,3 +1374,53 @@ check scans); metrics, `paired.py`, EMA and schedule checked and clean.
    some diary targets; augmentation seeds repeat every epoch.  Noted, not yet fixed.
 6. Dev figures are optimistic (checkpoint, decoder and re-ranking weights all chosen on the same
    61 lines) — known; the cross-validation harness is the answer.
+
+## Fine-tuning after joint training is level; size correction wired in; second wave of agents (24 Dec, 11:25)
+
+**Fine-tuning arm (c), small-data version.** `p2_ft_jr2_s1` = `f2_joint_r2_s1` trained 40 more epochs on
+the manuscript mixture alone (no diary lines, lr 4e-5). Development pages, new reading code, same decoder:
+
+| model | raw CER | decoded CER | decoded WER | oracle WER |
+|---|---|---|---|---|
+| `f2_joint_r2_s1` | 0.163 | 0.137 | 0.293 | 0.207 |
+| `p2_ft_jr2_s1` | 0.164 | 0.134 | 0.276 | 0.198 |
+
+Raw reading unchanged; 7 fewer word errors of 420 after decoding, which is inside the noise of four pages
+(file `reports/data/buckets_dev_p2_ft_jr2_s1.json`). Reading: when the joint run already gives the manuscript
+most of the weight, a fine-tuning pass adds nothing measurable. It says nothing yet about pre-training on
+50,000 diary lines, which is the case the method is meant for.
+
+**Size correction.** `lines.py: line_image(zoom=)`, `fh_pages.py --zoom` (rows and line numbers unchanged, so
+alignments carry over), `fh_export.py --sub DIR` (same pairs, images of another cut). Factor 1.35 from the
+audit's three measures (stroke-group height 1.45, ink height 1.35, pixels per character 1.30); the
+"normalise" agent is asked to confirm or correct it.
+
+**Formula-only lines.** `train.py --formula-weight` (default 1.0 = old behaviour). Counted myself: 1,744
+training lines, 755 formula-only, 989 with text, of which 243 flagged approximate. Untested; a candidate for
+the cross-validation harness.
+
+**Agents returned.**
+- *Lesebuch 1862/1888* (Sonnet): 10 distinct pieces with text, 4 exact. Goes to the print chain.
+- *Sources, second search* (Sonnet): Ganghofer war diaries 1915-17 (Monacensia, 88 images, transcription
+  with line breaks, public domain, but the image path is disallowed by robots.txt: a person must fetch);
+  Jungmann council diary (Innsbruck, CC BY-SA, no scans online); several shorthand prints at the BSB
+  (Spielhagen, Halm, Leo XIII, prayer books; Albrecht's key with its printed textbook); Gödel behind bot
+  checks; SLUB Dresden's collection blocks crawlers. The agent fetched one disallowed image before it read
+  the rule and deleted it unviewed (its report lists the slips). Nothing downloaded by me; list goes to the user.
+- *Cross-validation harness* (Opus): `data/agents/cv/cv.py`, five folds of 14-28 pages (930 scored lines,
+  5,425 tokens: 13 × the development set), test pages in no fold. Found a real leak for any held-out run:
+  `--heldout` does not remove word-bank crops of the held-out pages (634 of 3,508 for fold 0); the harness
+  filters the bank per fold. Needs a pre-trained model that never saw the manuscript and its `last.pt`.
+  One arm = 5 fine-tuning runs, about 4 GPU hours in sequence. Validated on CPU for fold 0 only.
+
+**Second wave (user: "you can add 8 more opus research agents").** Eight Opus agents, each with its own
+directory under `data/agents/`, no GPU, 4-6 threads, no edits to existing files: `lm` (language model by
+cross-validated perplexity: locality, components, character model for unknown words), `segment` (what the
+manuscript's line cutting costs; a better cut; carrying the hand alignment over), `normalise` (what makes
+the sources look alike to the model: size, slant, stroke width; a scale estimate valid across hands;
+test-time zoom), `augment` (which augmentations destroy distinctions of the shorthand system; sensitivity
+curves; a patch), `compose` (unseen words built from parts of the writer's own outlines, as a word-bank
+extension), `model` (padding-independent normalisation, intermediate CTC, 20 M / 35 M configurations, as
+options with tests), `conventions` (differences between the two transcriptions: added punctuation,
+abbreviations, numerals; a harmonised diary text), `schiff` (the second dictionary, 16,000 entries, unused
+so far). Still out from the first wave: `schmitt`, `print`, `decoder`.

@@ -256,7 +256,7 @@ def one(job):
     from segment import clean_mask, components, text_scale
     from ink import darkness, ink_mask
     from lines import line_image
-    scan, sub = job
+    scan, sub, zoom = job
     rel = os.path.relpath(scan, f"{SRC}/scans")[:-4]
     out = f"{ROOT}/data/fh/{sub}/{rel}"
     os.makedirs(out, exist_ok=True)
@@ -277,13 +277,13 @@ def one(job):
         return rel, 0
     res = []
     for k, L in enumerate(sorted(seg["lines"], key=lambda l: (l.y0 + l.y1) / 2)):
-        img, geom = line_image(seg, L)
-        if img is None or img.shape[1] < 60:
+        img, geom = line_image(seg, L, zoom=zoom)
+        if img is None or img.shape[1] < 60 * zoom:
             continue
         cv2.imwrite(f"{out}/l{k:02d}.png", img)
         res.append(dict(line=k, img=f"{out}/l{k:02d}.png", w=int(img.shape[1]), bbox=[geom["x0"], geom["y0"], geom["x1"], geom["y1"]]))
     json.dump(dict(scan=rel, crop=[int(x0), int(y0), int(x1), int(y1)], size=[int(page.shape[1]), int(page.shape[0])],
-                   scale=round(float(seg["scale"]), 2), pitch=seg.get("pitch"), shear=seg.get("shear"), lines=res), open(f"{out}/index.json", "w"))
+                   scale=round(float(seg["scale"]), 2), zoom=zoom, pitch=seg.get("pitch"), shear=seg.get("shear"), lines=res), open(f"{out}/index.json", "w"))
     return rel, len(res)
 
 
@@ -291,11 +291,15 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("--workers", type=int, default=6)
     ap.add_argument("--sub", default="lines", help="folder under data/fh for the line images")
+    ap.add_argument("--zoom", type=float, default=1.0,
+                    help="enlargement of the line images on top of the scale normalisation.  At 1.0 the diary lines come out at about "
+                         "0.7 of the size of the manuscript's lines (ink height 40 against 54 px: code audit of 24 Dec 2026); 1.35 "
+                         "matches them.  The rows and their numbers do not depend on it, so alignments carry over (fh_export --sub)")
     a = ap.parse_args()
     scans = sorted(glob.glob(f"{SRC}/scans/*/*.jpg") + glob.glob(f"{SRC}/scans/*/*/*.jpg"))      # diary volumes; supplements lie one level deeper
     todo = [s for s in scans if not os.path.exists(f"{ROOT}/data/fh/{a.sub}/{os.path.relpath(s, SRC + '/scans')[:-4]}/index.json")]
     n = 0
     with Pool(a.workers) as pool:
-        for rel, k in pool.imap_unordered(one, [(s, a.sub) for s in todo]):
+        for rel, k in pool.imap_unordered(one, [(s, a.sub, a.zoom) for s in todo]):
             n += k
     print(f"{len(scans)} scans, {len(todo)} new, {n} new lines")

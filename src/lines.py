@@ -21,7 +21,9 @@ LINE_H = 96
 NORM_SCALE = 30.0
 
 
-def line_image(seg: dict, L, pad: int = 6):
+def line_image(seg: dict, L, pad: int = 6, zoom: float = 1.0):
+    """zoom: extra enlargement on top of the scale normalisation, for a hand whose `text_scale` does not
+    correspond to the same sign size as the manuscript's (Faulhaber's diaries: 1.35, see fh_pages.py)."""
     lab, st, d, scale = seg["lab"], seg["stats"], seg["darkness"], seg["scale"]
     x0, y0, x1, y1 = max(0, L.x0 - pad), max(0, L.y0 - pad), L.x1 + pad, L.y1 + pad
     sub_lab = lab[y0:y1, x0:x1]
@@ -38,7 +40,7 @@ def line_image(seg: dict, L, pad: int = 6):
         A = np.stack([cx, np.ones_like(cx)], 1) * w[:, None]
         slope = np.linalg.lstsq(A, cy * w, rcond=None)[0][0]
         ang = float(np.degrees(np.arctan(np.clip(slope, -0.2, 0.2))))
-    f = NORM_SCALE / scale
+    f = NORM_SCALE / scale * zoom
     h, w_ = img.shape
     M = cv2.getRotationMatrix2D((w_ / 2, h / 2), ang, f)
     # new canvas

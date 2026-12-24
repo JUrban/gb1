@@ -25,6 +25,8 @@ if __name__ == "__main__":
     ap.add_argument("--longhand", type=float, default=0.4)
     ap.add_argument("--post", type=float, default=0.0, help="select by pair posterior >= this instead of the margins")
     ap.add_argument("--out-tag", default=None, help="name of the files written (default: the alignment's tag)")
+    ap.add_argument("--sub", default=None, help="write the pairs with the line images of another cut of the same rows "
+                                                "(data/fh/SUB, e.g. lines_z made with fh_pages.py --zoom): same row numbers, other size")
     ap.add_argument("--stored-share", action="store_true", help="use the longhand share stored in the alignment file (as before 24 Dec 2026)")
     a = ap.parse_args()
     R = [json.loads(l) for l in open(f"{ROOT}/data/fh/align_{a.tag}.jsonl", encoding="utf-8")]
@@ -47,6 +49,19 @@ if __name__ == "__main__":
     else:
         keep = [r for r in R if r["clean"] and r["longhand"] < a.longhand and r["cost"] <= a.cost and min(r["m_img"], r["m_txt"]) >= a.margin
                 and len(r["text"]) >= 3]
+    if a.sub:
+        idx, miss = {}, 0
+        for r in keep:
+            if r["scan"] not in idx:
+                f = f"{ROOT}/data/fh/{a.sub}/{r['scan']}/index.json"
+                idx[r["scan"]] = {l["line"]: l for l in json.load(open(f))["lines"]} if os.path.exists(f) else {}
+            l = idx[r["scan"]].get(r["line"])
+            if l is None:
+                r["img"] = None; miss += 1
+            else:
+                r["img"], r["w"] = l["img"], l["w"]
+        keep = [r for r in keep if r["img"]]
+        print(f"line images taken from {a.sub}: {len(keep)} pairs ({miss} without an image there)")
     tr = [r for r in keep if not is_dev(r["scan"])]
     dv = [r for r in keep if is_dev(r["scan"])]
     for name, rows in (("train", tr), ("dev", dv)):
