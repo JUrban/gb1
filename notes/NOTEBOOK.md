@@ -1612,7 +1612,7 @@ concerns noted, unmeasured: calibration matches a token anywhere in the line; th
 built from all pages, test pages included (to check). Decoder patch waits for the decoder agent's report;
 then one joint re-tuning with `lm_best`.
 
-## Large run stopped again; retrieval as a second proposer; two training options (24 Dec, 12:55)
+## Large run stopped again; retrieval as a second proposer; two training options (24 Dec, 12:43)
 
 **GPU decision.** The two pre-training runs side by side simply halved each other (84 s and 112 s per
 epoch; in units of the 10 M network 51.5 lines/s together against 52 alone: no gain from sharing).
