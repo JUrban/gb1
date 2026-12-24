@@ -2074,7 +2074,7 @@ one (`p2`: 87 -> 81 / 87).
 sheared and harmonised, 8,845 + 14,279 dictionary outlines at 0.03, 1,659 printed rows; 110 steps per
 epoch, 62 s per epoch, 550 epochs: about 9.5 h).
 
-## The same chooser test on the new model's readings (24 Dec, 17:12)
+## The same chooser test on the new model's readings (24 Dec, 17:05)
 
 Repeated with A1's readings (73 word errors on the dev pages, best of 20 would leave 44), again blind and
 with one file only, in two forms (`data/agents/chooser/a1_lines.txt`, `a1_words.txt`):
