@@ -1133,3 +1133,18 @@ With `f2_joint_r2_s1`: 12,531 of 13,891 text lines paired; pair cost quartiles 0
 Queued: `f2_joint_r3_s1` = production recipe + these lines at weight 0.36 (about half of the real
 lines drawn are then Faulhaber's, as in the r2 run, so that the comparison shows the effect of
 *variety*, not of share); starts when the GPU is free.
+
+### Download: fifth growth (24 Dec, 09:40) — alignment made incremental
+4,452 entries (2 skipped: page count differs from the scans), 1,541 scans, 28 volumes:
+**42,656 text lines, 40,028 clean, 521,783 words** (80 × the manuscript's training text).
+1,030 new scans cut into 27,259 line images.
+
+`fh_align.py` restructured for this scale: the cost matrices, alignment and posteriors of a scan
+run in worker processes (`--workers`); `--reuse TAG` copies the scans whose line images and text
+lines are unchanged from an earlier alignment made with the same model and settings (recorded in
+`align_TAG.meta.json`) and aligns only the rest.  Check: three scans give the same 70 pairs, costs
+and posteriors as before.  Round 4 (`--reuse r3`, model `f2_joint_r2_s1`) running on the CPU.
+
+Plan: `f2_joint_r3_s1` (6,709 lines) starts when the GPU is free, as queued; a run with the
+round-4 lines follows in the second slot.  Together with the earlier runs that gives the curve
+0 / 1,170 / 2,697 / 6,709 / ~25,000 Faulhaber lines.

@@ -115,6 +115,29 @@ def posteriors(C, skip, T):
     return np.exp(F_[:N, :M] - c + B_[1:N + 1, 1:M + 1] - F_[N, M])
 
 
+def solve(job):
+    """One scan: costs, alignment, posteriors -> records.  Runs in a worker process (CPU only)."""
+    s, L, Tx, lps, enc, skip, temp, width = job
+    torch.set_num_threads(1)
+    C = pair_costs([torch.from_numpy(x) for x in lps], enc)
+    if width:                            # a line as wide as the page does not hold three words, and the reverse
+        nch = np.array([len(t["text"]) for t in Tx], np.float64)
+        lg = np.array([t["longhand"] / max(1, len(t["raw"])) for t in Tx]) * nch
+        want = PX_SHORT * (nch - lg) + PX_LONG * lg
+        C = C + width * np.maximum(0.0, np.abs(np.log(np.array([l["w"] for l in L], np.float64)[:, None] / want[None, :])) - 0.4).astype(np.float32)
+    pairs = nw(C, skip)
+    P = posteriors(C, skip, temp)
+    recs = []
+    for i, j in pairs:
+        row, colm = np.delete(C[i], j), np.delete(C[:, j], i)
+        recs.append(dict(scan=s, line=L[i]["line"], img=L[i]["img"], w=L[i]["w"], entry=Tx[j]["entry"], k=Tx[j]["k"], text=Tx[j]["text"],
+                         clean=bool(Tx[j]["clean"]), longhand=round(Tx[j]["longhand"] / max(1, len(Tx[j]["raw"])), 2),
+                         cost=round(float(C[i, j]), 3), m_img=round(float(row.min() - C[i, j]) if row.size and np.isfinite(row.min()) else 9.0, 3),
+                         m_txt=round(float(colm.min() - C[i, j]) if colm.size and np.isfinite(colm.min()) else 9.0, 3),
+                         post=round(float(P[i, j]), 3), n_img=len(L), n_txt=len(Tx), px_per_char=round(L[i]["w"] / max(1, len(Tx[j]["text"])), 1)))
+    return s, recs
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", default=f"{ROOT}/models/final/best.pt")
@@ -123,49 +146,58 @@ def main():
     ap.add_argument("--skip", type=float, default=2.5)
     ap.add_argument("--temp", type=float, default=0.5, help="temperature of the pair posteriors")
     ap.add_argument("--width", type=float, default=6.0, help="weight of the width check (0 = off)")
-    ap.add_argument("--show", type=int, default=0)
     ap.add_argument("--lines", default="lines", help="folder under data/fh with the line images (fh_pages.py --sub)")
+    ap.add_argument("--reuse", default=None, help="tag of an earlier alignment made with the same model and settings: scans whose "
+                                                  "line images and text lines are unchanged are copied, only the others are aligned")
+    ap.add_argument("--workers", type=int, default=6)
     a = ap.parse_args()
+    from multiprocessing import get_context
+    pool = get_context("fork").Pool(a.workers)       # before the model is loaded: the workers need no model
     from autoalign import line_logprobs, load_model
     from htr.charset import encode
-    model = load_model(a.model)
     texts = texts_by_scan()
     scans = a.scans.split(",") if a.scans else sorted(texts)
-    out = open(f"{ROOT}/data/fh/align_{a.tag}.jsonl", "w", encoding="utf-8")
-    t0 = time.time(); n_pairs = 0
+    old = {}
+    if a.reuse:
+        meta = json.load(open(f"{ROOT}/data/fh/align_{a.reuse}.meta.json"))
+        assert os.path.realpath(meta["model"]) == os.path.realpath(a.model) and (meta["skip"], meta["temp"], meta["width"]) == (a.skip, a.temp, a.width), \
+            "the earlier alignment was made with another model or other settings"
+        for ln in open(f"{ROOT}/data/fh/align_{a.reuse}.jsonl", encoding="utf-8"):
+            r = json.loads(ln)
+            old.setdefault(r["scan"], []).append(r)
+    todo, kept = [], []
     for s in scans:
         f = f"{ROOT}/data/fh/{a.lines}/{s}/index.json"
         if s not in texts or not os.path.exists(f):
             continue
-        I = json.load(open(f))
-        L, Tx = I["lines"], [t for t in texts[s] if len(t["text"]) >= 1]
+        L, Tx = json.load(open(f))["lines"], [t for t in texts[s] if len(t["text"]) >= 1]
         if not L or not Tx:
             continue
-        lps = [x.float().cpu() for x in line_logprobs(model, [l["img"] for l in L])]
-        enc = [encode(t["text"]) for t in Tx]
-        C = pair_costs(lps, enc)
-        if a.width:                      # a line as wide as the page does not hold three words, and the reverse
-            nch = np.array([len(t["text"]) for t in Tx], np.float64)
-            lg = np.array([t["longhand"] / max(1, len(t["raw"])) for t in Tx]) * nch
-            want = PX_SHORT * (nch - lg) + PX_LONG * lg
-            C = C + a.width * np.maximum(0.0, np.abs(np.log(np.array([l["w"] for l in L], np.float64)[:, None] / want[None, :])) - 0.4).astype(np.float32)
-        pairs = nw(C, a.skip)
-        P = posteriors(C, a.skip, a.temp)
-        for i, j in pairs:
-            row, colm = np.delete(C[i], j), np.delete(C[:, j], i)
-            rec = dict(scan=s, line=L[i]["line"], img=L[i]["img"], w=L[i]["w"], entry=Tx[j]["entry"], k=Tx[j]["k"], text=Tx[j]["text"],
-                       clean=bool(Tx[j]["clean"]), longhand=round(Tx[j]["longhand"] / max(1, len(Tx[j]["raw"])), 2),
-                       cost=round(float(C[i, j]), 3), m_img=round(float(row.min() - C[i, j]) if row.size and np.isfinite(row.min()) else 9.0, 3),
-                       m_txt=round(float(colm.min() - C[i, j]) if colm.size and np.isfinite(colm.min()) else 9.0, 3),
-                       post=round(float(P[i, j]), 3), n_img=len(L), n_txt=len(Tx), px_per_char=round(L[i]["w"] / max(1, len(Tx[j]["text"])), 1))
-            out.write(json.dumps(rec, ensure_ascii=False) + "\n"); n_pairs += 1
-        if a.show:
-            a.show -= 1
-            print(f"== {s}: {len(L)} image lines, {len(Tx)} text lines, {len(pairs)} pairs")
-            for i, j in pairs:
-                print(f"  img {i:2d} <- txt {j:2d}  cost {C[i, j]:5.2f}  w={L[i]['w']:4d}  {Tx[j]['text'][:70]}")
-    out.close()
-    print(f"{len(scans)} scans, {n_pairs} pairs ({time.time() - t0:.0f} s)")
+        o = old.get(s)
+        if o and o[0]["n_img"] == len(L) and o[0]["n_txt"] == len(Tx):
+            kept += o
+        else:
+            todo.append((s, L, Tx))
+    model = load_model(a.model) if todo else None
+    t0 = time.time()
+
+    def jobs():
+        for s, L, Tx in todo:
+            lps = [x.float().cpu().numpy() for x in line_logprobs(model, [l["img"] for l in L])]
+            yield (s, [dict(line=l["line"], img=l["img"], w=l["w"]) for l in L], Tx, lps, [encode(t["text"]) for t in Tx], a.skip, a.temp, a.width)
+
+    new = []
+    for k, (s, recs) in enumerate(pool.imap_unordered(solve, jobs(), chunksize=1)):
+        new += recs
+        if (k + 1) % 200 == 0:
+            print(f"  {k + 1} of {len(todo)} scans ({time.time() - t0:.0f} s)", flush=True)
+    pool.close()
+    allr = sorted(kept + new, key=lambda r: (r["scan"], r["line"]))
+    with open(f"{ROOT}/data/fh/align_{a.tag}.jsonl", "w", encoding="utf-8") as out:
+        for r in allr:
+            out.write(json.dumps(r, ensure_ascii=False) + "\n")
+    json.dump(dict(model=a.model, skip=a.skip, temp=a.temp, width=a.width, lines=a.lines), open(f"{ROOT}/data/fh/align_{a.tag}.meta.json", "w"))
+    print(f"{len(scans)} scans: {len(todo)} aligned, {len({r['scan'] for r in kept})} copied from {a.reuse}; {len(allr)} pairs ({time.time() - t0:.0f} s)")
 
 
 if __name__ == "__main__":
