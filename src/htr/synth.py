@@ -21,13 +21,15 @@ from torch.utils.data import Dataset
 
 from htr.charset import encode, normalize
 from htr.data import augment
+from htr.aug2 import augment2, thickness
 
 LINE_H = 96
 
 
 class SynthLines(Dataset):
     def __init__(self, jsonl="/project/data/ruess/train.jsonl", grades="AB", n=20000, seed=0, max_w=1400,
-                 ab_prob=0.35, words=(1, 12), aug=1.0, freq=None, max_word_w=420, thick_p=(0.7, 0.25)):
+                 ab_prob=0.35, words=(1, 12), aug=1.0, freq=None, max_word_w=420, thick_p=(0.7, 0.25), geom=1):
+        self.geom = geom                # 2: size and slant vary per line, only slightly per word; see data/agents/augment/REPORT.md
         recs = [json.loads(l) for l in open(jsonl, encoding="utf-8")]
         recs = [r for r in recs if r["grade"] in grades and 10 <= r["w"] <= max_word_w and normalize(r["text"])]
         self.thick_p = thick_p          # chances of one / two dilations (outlines already at manuscript size need less)
@@ -64,6 +66,8 @@ class SynthLines(Dataset):
         base_shift = rng.uniform(-4, 4)
         slope = rng.uniform(-0.012, 0.012)
         thick = rng.random()
+        if self.geom == 2:
+            line_s, line_sh = rng.uniform(0.88, 1.12), rng.uniform(-0.1, 0.1)
         for wi in ws:
             word = self.words[wi]
             kinds = self.by_word[word]
@@ -77,6 +81,8 @@ class SynthLines(Dataset):
             # per-word jitter: scale, shear
             s = rng.uniform(0.8, 1.15)
             sh = rng.uniform(-0.15, 0.15)
+            if self.geom == 2:
+                s, sh = line_s * rng.uniform(0.93, 1.07), line_sh + rng.uniform(-0.05, 0.05)
             h, w = im.shape
             nw = int(w * s + abs(sh) * h) + 2
             M = np.array([[s, sh * s, max(0.0, -sh * s * h)], [0, s, (1 - s) * h / 2]], np.float32)
@@ -98,6 +104,9 @@ class SynthLines(Dataset):
         img = canvas[:, : min(self.max_w, x + 4)].astype(np.uint8)
         img[img < 45] = 0          # faint paper specks of the dictionary scans
         # pen: the manuscript strokes are thicker and softer than the lithographed dictionary
+        if self.geom == 2:         # one or two dilations close small loops: thicken by a fraction of a pixel instead
+            img = thickness(img, rng.uniform(0.0, 1.6 if self.thick_p[0] > 0.5 else 0.6))
+            thick = 1.0
         if thick < self.thick_p[0]:
             img = cv2.dilate(img, cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3)))
         if thick < self.thick_p[1]:
@@ -122,7 +131,8 @@ class SynthBatches(torch.utils.data.IterableDataset):
     number of words (little padding).  Sources: dictionary lines (SynthLines) and, if a
     word bank is given, cut-and-paste lines in Bernays's hand (BankLines)."""
 
-    def __init__(self, bs=24, seed=0, max_px=24 * 1300, bank=None, bank_prob=0.6, heldout=(), aug=1.0, excluded_lines=(), **kw):
+    def __init__(self, bs=24, seed=0, max_px=24 * 1300, bank=None, bank_prob=0.6, heldout=(), aug=1.0, excluded_lines=(), aug_set=1, geom=1, offsets=None, **kw):
+        self.aug_set, self.geom, self.offsets = aug_set, geom, offsets
         self.bs, self.seed, self.max_px, self.kw = bs, seed, max_px, kw
         self.excluded = {tuple(x) for x in excluded_lines}      # (page, line): no crops of these lines are pasted
         self.bank, self.bank_prob, self.heldout, self.aug = bank, bank_prob, tuple(heldout), aug
@@ -133,8 +143,9 @@ class SynthBatches(torch.utils.data.IterableDataset):
         info = torch.utils.data.get_worker_info()
         wid = info.id if info else 0
         if self.ds is None:
-            self.ds = SynthLines(seed=self.seed * 97 + wid, aug=self.aug, **self.kw)
-            self.bl = BankLines(self.bank, lm_sentences(self.heldout), self.ds, aug=self.aug, exclude=self.excluded, heldout=self.heldout) if self.bank else None
+            self.ds = SynthLines(seed=self.seed * 97 + wid, aug=self.aug, geom=self.geom, **self.kw)
+            self.bl = BankLines(self.bank, lm_sentences(self.heldout), self.ds, aug=self.aug, exclude=self.excluded, heldout=self.heldout,
+                                geom=self.geom, offsets=self.offsets) if self.bank else None
         rng = random.Random(self.seed * 7919 + wid)
         nprng = np.random.RandomState(self.seed * 31 + wid)
         lo, hi = self.ds.nw
@@ -146,7 +157,7 @@ class SynthBatches(torch.utils.data.IterableDataset):
             for _ in range(self.bs):
                 img, text = src.make(rng, nprng)
                 if self.aug > 0:
-                    img = augment(img, rng, self.aug * (0.7 if src is self.ds else 1.0))
+                    img = (augment2 if self.aug_set == 2 else augment)(img, rng, self.aug * (0.7 if src is self.ds else 1.0))
                 items.append((torch.from_numpy(img.astype(np.float32) / 255.0)[None], torch.tensor(encode(text), dtype=torch.long), -1))
             src.nw = (lo, hi)
             W = max(x.shape[2] for x, _, _ in items)
@@ -164,7 +175,11 @@ class BankLines:
     dictionary outlines, or skipped (the target text contains exactly what is drawn)."""
 
     def __init__(self, bank="/project/data/wordbank", sentences=None, ruess: SynthLines | None = None, min_logp=None,
-                 words=(1, 12), max_w=1400, aug=1.0, seed=0, ruess_prob=0.5, drop_worst=0.3, exclude=(), heldout=()):
+                 words=(1, 12), max_w=1400, aug=1.0, seed=0, ruess_prob=0.5, drop_worst=0.3, exclude=(), heldout=(), geom=1, offsets=None):
+        # offsets: json {page_line: px} with the height of each source line's writing line relative to its ink centre
+        # (data/agents/augment/baseline.py); the estimates are noisy, so 0.45 of the offset is taken out
+        off = json.load(open(offsets)) if (geom == 2 and offsets) else {}
+        self.geom, self.off = geom, {}
         recs = [json.loads(l) for l in open(f"{bank}/index.jsonl", encoding="utf-8")]
         recs = [r for r in recs if r["page"] not in set(heldout)]      # no crops of held-out pages, whatever the bank was built from
         exclude = set(exclude)
@@ -189,6 +204,7 @@ class BankLines:
                 if w > ref:
                     self.n_dropped_wide += 1
                     continue
+            self.off[f"{bank}/img/{r['id']}.png"] = 0.45 * float(np.clip(off.get(f"{r['page']}_{r['line']}", 0.0), -12, 12))
             self.bank.setdefault(r["tok"], []).append(f"{bank}/img/{r['id']}.png")
         self.sents = [s for s in (sentences or []) if len(s) >= 1]
         self.ruess = ruess
@@ -202,6 +218,9 @@ class BankLines:
         im = self.cache.get(path)
         if im is None:
             im = cv2.imread(path, 0)
+            d = int(round(self.off.get(path, 0.0)))
+            if im is not None and d:
+                im = cv2.warpAffine(im, np.float32([[1, 0, 0], [0, 1, -d]]), (im.shape[1], im.shape[0]))
             if len(self.cache) < 40000:
                 self.cache[path] = im
         return im
@@ -258,7 +277,7 @@ class BankLines:
                 w = im.shape[1]
                 if x + w + 2 > self.max_w:
                     break
-                dy = int(round(rng.uniform(-2.5, 2.5)))
+                dy = int(round(rng.uniform(-2.5, 2.5) if self.geom == 1 else rng.uniform(-1.0, 1.0)))
                 a0, a1 = max(0, dy), min(LINE_H, LINE_H + dy)
                 canvas[a0:a1, x:x + w] = np.maximum(canvas[a0:a1, x:x + w], im[a0 - dy:a1 - dy].astype(np.float32))
                 glue = txt.startswith("\x00")

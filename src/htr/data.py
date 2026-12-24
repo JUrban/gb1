@@ -113,10 +113,11 @@ def augment(img: np.ndarray, rng: random.Random, strength: float = 1.0) -> np.nd
 
 
 class LineSet(Dataset):
-    def __init__(self, items, train: bool, aug_strength: float = 1.0, seed: int = 0):
+    def __init__(self, items, train: bool, aug_strength: float = 1.0, seed: int = 0, aug_set: int = 1):
         self.items = items
         self.train = train
         self.aug = aug_strength
+        self.aug_set, self.epoch, self.seed = aug_set, 0, seed      # aug_set 2: htr/aug2.py; set .epoch before each epoch
         self.rng = random.Random(seed)
         self.cache = {}
 
@@ -135,7 +136,14 @@ class LineSet(Dataset):
         it = self.items[i]
         img = self.load(it)
         if self.train and self.aug > 0:
-            img = augment(img, random.Random(self.rng.randrange(1 << 30) ^ (i * 7919)), self.aug)
+            if self.aug_set == 2:
+                from htr.aug2 import augment2
+                # epoch and worker enter the seed: the workers are forked anew every epoch with the same state
+                info = torch.utils.data.get_worker_info()
+                key = (self.seed, self.epoch, info.id if info else 0, self.rng.randrange(1 << 30), i)
+                img = augment2(img, random.Random(hash(key)), self.aug)
+            else:
+                img = augment(img, random.Random(self.rng.randrange(1 << 30) ^ (i * 7919)), self.aug)
         x = torch.from_numpy(img.astype(np.float32) / 255.0)[None]
         y = torch.tensor(encode(it["text"]), dtype=torch.long)
         return x, y, i

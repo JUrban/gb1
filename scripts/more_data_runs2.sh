@@ -26,7 +26,7 @@ pretrain3)     # $2 = Faulhaber file tag, $3 = seed, $4 = epochs: the larger net
                # auxiliary CTC after layers 4 and 8, batch 16 (about 20 GiB at batch 24: does not fit beside a second run)
   $PY src/htr/train.py --out models/p1_big_$2_s$3 --no-bernays --epochs ${4:-400} --lr 4e-4 --warmup 0.03 --bs 16 --wd 0.01 --drop 0.1 --aug 0.8 \
      --ema 0.999 --steps-per-epoch 100 --eval-every 5 --synth 0.25 --mem-frac ${MEMFRAC:-0.5} \
-     --norm masked --rnn 384 --layers 12 --heads 6 --inter 4,8 --inter-w 0.3 \
+     --norm masked --rnn 384 --layers 12 --heads 6 --inter 4,8 --inter-w 0.3 ${EXTRA:-} \
      --extra data/ruess/train_AB.jsonl:0.03 --extra data/fh/train_$2.jsonl:1.0 --seed $3 ;;
 joint2)        # $2 = name, $3 = start model, $4 = seed, $5 = epochs, $6 = Faulhaber file:weight: the production recipe, start model and length free
   $PY src/htr/train.py --out models/f2_joint_$2_s$4 --init $3 --epochs $5 --lr 4e-4 --warmup 0.02 $COMMON $BANK \

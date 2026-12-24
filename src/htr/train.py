@@ -116,6 +116,9 @@ def main():
     ap.add_argument("--drop", type=float, default=0.2)
     ap.add_argument("--hstride", type=int, default=2)
     ap.add_argument("--aug", type=float, default=1.0)
+    ap.add_argument("--aug-set", type=int, default=1, choices=(1, 2), help="2: augmentation of src/htr/aug2.py (coherent changes only), seeded per epoch")
+    ap.add_argument("--synth-geom", type=int, default=1, choices=(1, 2), help="2: synthetic lines with size and slant per line, less vertical jitter, sub-pixel thickening")
+    ap.add_argument("--bank-offsets", default=None, help="json with the height of the writing line of each source line (with --synth-geom 2)")
     ap.add_argument("--init", default=None)
     ap.add_argument("--ema", type=float, default=0.0, help="decay of an exponential moving average of the weights (0 = off); the average is evaluated and saved")
     ap.add_argument("--hand-dir", default="align", help="folder below annotations/ with the hand alignments (a snapshot for controlled comparisons)")
@@ -239,7 +242,7 @@ def main():
         if "w" not in it:
             it["w"] = cv2.imread(it["img"], 0).shape[1]
         widths.append(it["w"])
-    ds = LineSet(train_items, train=True, aug_strength=args.aug, seed=args.seed)
+    ds = LineSet(train_items, train=True, aug_strength=args.aug, seed=args.seed, aug_set=args.aug_set)
     n_ep_items = args.steps_per_epoch * args.bs if args.steps_per_epoch else len(train_items)
     wsum = np.array(weights) / np.sum(weights)
     steps_per_epoch = math.ceil(n_ep_items / args.bs)
@@ -265,11 +268,13 @@ def main():
         tot_ = sum(freq.values()); freq = {k: v / tot_ for k, v in freq.items()}
         skw = dict(jsonl=args.synth_jsonl, max_word_w=640, thick_p=(0.3, 0.0)) if args.synth_jsonl else {}
         sds = SynthBatches(bs=args.bs, seed=args.seed, max_px=args.bs * 1300, grades=args.synth_grades, aug=args.aug, freq=freq, **skw,
-                           bank=args.bank, bank_prob=args.bank_prob, heldout=sorted(held), excluded_lines=sorted(excluded))
+                           bank=args.bank, bank_prob=args.bank_prob, heldout=sorted(held), excluded_lines=sorted(excluded),
+                           aug_set=args.aug_set, geom=args.synth_geom, offsets=args.bank_offsets)
         synth_it = iter(DataLoader(sds, batch_size=None, num_workers=6, prefetch_factor=4))
     t0 = time.time()
     for ep in range(1, args.epochs + 1):
         model.train()
+        ds.epoch = ep
         sel = rng.choice(len(train_items), size=n_ep_items, replace=True, p=wsum) if (args.steps_per_epoch or len(set(weights)) > 1) else rng.permutation(len(train_items))
         sub = torch.utils.data.Subset(ds, sel.tolist())
         sampler = BucketSampler([widths[i] for i in sel], args.bs, shuffle=True, seed=ep, max_px=args.bs * 1300)
