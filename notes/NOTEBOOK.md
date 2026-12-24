@@ -1122,3 +1122,14 @@ run until about 10:00, then the re-ranking measurement).
 Small checks meanwhile (dev pages): averaging the outputs of the two two-hand models: decoded WER
 0.276 (singly 0.286 / 0.281) — nothing; decoder weights re-tuned for `f2_joint_r2_s1`: best
 0.283 at alpha 1.2 / beta 3.0 against 0.286 at the production setting — one word; left alone.
+
+### Alignment round 3 (24 Dec, 09:00)
+With `f2_joint_r2_s1`: 12,531 of 13,891 text lines paired; pair cost quartiles 0.16 / 0.40 / 0.78
+(round 0: 3.2 / 3.8 / 4.4 — the recogniser now knows the hand).  Sure pairs shared with round 2:
+4,393, same text line in all 4,393.  Export (post ≥ 0.8, cost ≤ 5, clean, longhand < 0.6):
+**6,709 training lines / 104,278 words from 440 scans** (10003: 1,965; 10015: 1,424; 10001: 1,140;
+10004: 721; 10000: 479; 10002: 425; 10016: 262; the rest 293); 909 lines on check scans, none of
+`check_v1` in the training file.  That is 16 × the manuscript's training text.
+Queued: `f2_joint_r3_s1` = production recipe + these lines at weight 0.36 (about half of the real
+lines drawn are then Faulhaber's, as in the r2 run, so that the comparison shows the effect of
+*variety*, not of share); starts when the GPU is free.
