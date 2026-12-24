@@ -2117,3 +2117,23 @@ or segmentation fault in eight of them. What they show instead:
 * compounds written apart or together ("hinzu genommen" / "hinzugenommen", "weg gelassen") cost two errors
   each although nothing is misread.
 None of this points to a fault that could be repaired outside the recogniser.
+
+## The large pre-training was stuck; stopped after 30 epochs, two variants started (24 Dec, 17:20)
+
+The 29.5 M run (12 layers, width 384, started 16:47) did not get past the first plateau of the CTC loss:
+loss 3.17 after 5 epochs, 2.83 after 12, and 2.76-2.82 for every epoch from 12 to 30 at the full learning
+rate; raw CER on the Bernays dev pages 0.81 and flat. The 10 M network on the diary lines was at 1.96
+after 12 epochs and 1.11 after 30. Read on the CPU with the epoch-30 checkpoint, the diary check lines
+come out as "e  e  i i e i e ei e a e e" (CER 0.77): the network writes the commonest vowels and spaces,
+i.e. it has learned how many signs there are, not which. The earlier attempt with this network (stopped
+after 8 epochs for other reasons at 12:36) had never shown that it trains - my omission: a 9-hour run was
+queued on a configuration whose first 20 minutes had not been looked at. 33 minutes of GPU lost. Folder kept as
+`models/_stuck_p1_big_r7zs_h_s1_1720`.
+
+Two variants started 17:19, side by side (each half speed) until one of them clearly leaves the plateau;
+both are full-length runs, the loser is stopped:
+* `models/p1_big_r7zs_h_cnn_s1`: the convolutional front end (13.6 % of the parameters) starts from the
+  trained 10 M diary model `p1_fh_r6z_s1`, the twelve encoder layers start fresh; learning rate as before.
+* `models/p1_big_r7zs_h_lr2_s1`: everything fresh, half the learning rate (2e-4), warm-up 5 %.
+What decides: the training loss after 6-10 epochs (the 10 M network was at 2.5 after 8 and 2.3 after 10).
+The chain is stopped; a new one is started on the winner.
