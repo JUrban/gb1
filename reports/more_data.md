@@ -1,8 +1,22 @@
-# More data, more hands — work in progress
+# More data, more hands
 
-Started 2026-12-23.  Question: the recogniser reads 72 % of the words on unseen pages of the
-manuscript; can more material make it better, and more general?  This report is updated as results
-come in; the lab notes are in `notes/NOTEBOOK.md`.
+Started 2026-12-23, results as of 2026-12-24 morning.  Question: the recogniser read 72 % of the
+words on unseen pages of the manuscript; can more material make it better, and more general?
+Lab notes: `notes/NOTEBOOK.md`; commands of every run: `scripts/more_data_runs.sh`.
+
+**In short**
+
+* A second handwriting in the same shorthand — Cardinal Faulhaber's diaries with the edition's
+  line-by-line transcription — is the material that helps.  Trained on both hands, the recogniser
+  makes 11–12 % fewer character errors on Bernays's held-out test pages (decoded CER 0.162 → 0.143,
+  95 % interval of the difference −0.032 … −0.006); word error falls from 0.341 to 0.329, which
+  778 test tokens cannot secure.
+* It also becomes a reader of the script and not only of one hand: on diary pages it never trained
+  on, character error falls from 0.80 (production model) to 0.31.
+* Printed material did not help: resizing the dictionary outlines to the manuscript's size changed
+  nothing, and the books of `gbres1` have no keys; they wait for a recogniser good enough to label
+  them.
+* Targets that follow the script instead of the spelling (sign-level) made no reliable difference.
 
 ## Where the recogniser is weak
 
@@ -88,7 +102,7 @@ Reading the 162 check lines (recogniser alone, no language model):
 | production | 0 | 0.803 | 0.983 |
 | bootstrap (`f1_boot`, 25 epochs) | 226 | 0.586 | 0.912 |
 | two hands (`f2_joint_r1a_s1`) | 1,170 | 0.379 | 0.774 (after decoding with a diary language model: 0.658) |
-| two hands (`f2_joint_r2_s1`) | 2,697 | *running* | *running* |
+| two hands (`f2_joint_r2_s1`) | 2,697 | 0.311 | 0.686 (after decoding: 0.545) |
 
 The first row is the measure of how little the production model had learnt about the script as
 such: shown the same shorthand system in another hand, it reads one character in five.
@@ -104,11 +118,29 @@ lines are added to the training data.  Bernays's four dev pages (314 scored word
 | Bernays only, seed 2 | 0.183 | 0.329 | 0.241 | 0.752 | 0.273 | 0.576 | 0.578 | 0.892 |
 | Bernays only, seed 3 | 0.188 | 0.329 | 0.236 | 0.755 | 0.227 | 0.576 | 0.672 | 0.872 |
 | + 1,170 Faulhaber lines, seed 1 | 0.180 | 0.281 | 0.207 | 0.796 | 0.364 | 0.606 | 0.688 | 0.913 |
-| + 2,697 Faulhaber lines, seed 1 | *running* | | | | | | | |
+| + 2,697 Faulhaber lines, seed 1 | 0.172 | 0.286 | 0.219 | 0.780 | 0.227 | 0.545 | 0.734 | 0.897 |
 
-Word recall after decoding rises by four points (13 words), outside the spread of the three
-Bernays-only runs; the raw reading improves only slightly.  It is one seed on four pages, so the
-larger run, a second seed and, at the end, the six test pages have to confirm it.
+On these four pages both two-hand runs are ahead of all three Bernays-only runs after decoding;
+the raw reading improves with the amount of Faulhaber data (0.185 → 0.180 → 0.172).  The pages
+are too few to rank the two-hand runs against each other (one word is 0.3 points).
+
+**Test pages.**  The candidate was fixed before looking: the two-hand model with the most data.
+Six test pages, read blind, 99 lines, 778 tokens; paired bootstrap over lines
+(`src/htr/paired.py`, `reports/data/paired_test_b5_vs_f2r2.json`):
+
+| | production (Bernays only) | two hands | difference | 95 % interval |
+|---|---|---|---|---|
+| raw CER | 0.190 | 0.169 | −0.021 | −0.032 … −0.010 |
+| decoded CER | 0.162 | 0.143 | −0.019 | −0.032 … −0.006 |
+| raw WER | 0.490 | 0.470 | −0.019 | −0.050 … +0.012 |
+| decoded WER | 0.341 | 0.329 | −0.012 | −0.037 … +0.013 |
+| 20-best oracle WER | 0.280 | 0.251 | −0.030 | |
+| recall of words seen in training (638) | 0.737 | 0.752 | | |
+| recall of words not seen (86) | 0.244 | 0.279 | | |
+
+The improvement is secured for characters and points the same way for words, where it is small.
+The oracle says the right line is among the twenty candidates more often, which is what the
+re-ranking stage can use (not measured yet).
 
 ## Targets that follow the script instead of the spelling
 
@@ -134,9 +166,17 @@ Same data (Bernays + 1,170 Faulhaber lines), same seed, same decoder settings:
 | spelling | 0.281 | 0.149 | 0.207 | 0.796 | 0.658 | 0.414 |
 | sign-level | 0.271 | 0.134 | 0.181 | 0.793 | 0.612 | 0.391 |
 
-Ahead on five of six figures and level on the sixth, on both hands; clearest in the oracle, i.e. the
-right line is among the 20 candidates more often.  One seed each, so this is an indication; the
-comparison is being repeated with 2,697 Faulhaber lines.
+With 2,697 Faulhaber lines the comparison was repeated:
+
+| targets | Faulhaber lines | Bernays dev: decoded WER | decoded CER | oracle WER | recall | Faulhaber check: decoded WER |
+|---|---|---|---|---|---|---|
+| spelling | 2,697 | 0.286 | 0.145 | 0.219 | 0.780 | 0.545 |
+| sign-level | 2,697 | 0.305 | 0.147 | 0.212 | 0.777 | 0.553 |
+
+The lead of the first pair did not repeat.  **No reliable difference**; the scheme stays in the
+code (`--signs`, decoder support, tests) and is not adopted.  Why so little: on the dev pages only
+45 of 1,770 letters are ones the rules remove — the shorthand's economy lies less in silent
+letters than in abbreviation, which no spelling rule captures.
 
 ## Plan (see the notebook entry "Generality")
 

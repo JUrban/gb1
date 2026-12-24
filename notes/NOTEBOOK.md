@@ -1066,3 +1066,25 @@ edition) get the same kind of input as from a spelling model.
 * Started 07:15: `f2_joint_r2_s2` (second seed of the candidate's recipe) and `f4_fhonly_r2_s1`
   (no Bernays line, no Bernays word image, no earlier model: Faulhaber lines + dictionary from
   scratch — read on the Bernays dev pages this is the leave-one-hand-out figure).
+
+### Test pages, once: the two-hand model against the production model (24 Dec, 07:50)
+Candidate fixed beforehand: `f2_joint_r2_s1`.  Six test pages read blind (`read_pages.py --blind`,
+same lexicon, language model and decoder settings as the production figures), 99 lines, 778 tokens;
+paired bootstrap over lines, 10,000 resamples (`src/htr/paired.py`).
+
+| test pages | production (Bernays only) | two hands (2,697 Faulhaber lines) | difference | 95 % interval | share of resamples better |
+|---|---|---|---|---|---|
+| raw CER | 0.190 | 0.169 | −0.021 | −0.032 … −0.010 | 1.000 |
+| decoded CER | 0.162 | 0.143 | −0.019 | −0.032 … −0.006 | 0.998 |
+| raw WER | 0.490 | 0.470 | −0.019 | −0.050 … +0.012 | 0.879 |
+| decoded WER | 0.341 | 0.329 | −0.012 | −0.037 … +0.013 | 0.807 |
+| 20-best oracle WER | 0.280 | 0.251 | −0.030 | | |
+| recall, words seen in training (638) | 0.737 | 0.752 | | | |
+| recall, words not seen (86) | 0.244 (21) | 0.279 (24) | | | |
+
+**The gain is real at the level of characters** (11–12 % fewer errors, interval clear of zero) and
+shows in every word-level figure, but at the level of words it is small (four points of every
+hundred errors) and not secured by 778 tokens.  All ten held-out pages together: decoded CER
+0.159 → 0.144 (interval −0.026 … −0.004), decoded WER 0.326 → 0.314 (−0.033 … +0.008).
+The better oracle (0.280 → 0.251) is room for the re-ranking stage, to be measured when the GPU
+is free.
