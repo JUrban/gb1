@@ -2272,3 +2272,32 @@ far from it (worst pair 882), so the old weights (gamma 0.45, delta 3.0) need re
 Decision when all five folds are scored.
 
 Large pre-training: epoch 194 of 550, loss 0.496 (was 0.593 at 114), still falling.
+
+## Where the fold errors are (24 Dec, 23:05)
+
+`fold_errors.py` (scratchpad) on the readings of folds 0 and 1 (351 lines, 2,154 tokens; it counts a
+replaced block as max(reference, reading) words, which gives 642 where the scorer has 630).
+
+| kind | errors | share |
+|---|---|---|
+| other word | 228 | 35.5 % |
+| near miss, 1-2 letters (mostly endings: konjunktiven/konjunktive, probleme/problem, variable/variablen) | 120 | 18.7 % |
+| missed word | 77 | 12.0 % |
+| inserted word | 75 | 11.7 % |
+| punctuation or case only | 56 | 8.7 % |
+| missed mark or number | 41 | 6.4 % |
+| mark or number misread | 29 | 4.5 % |
+| inserted mark | 16 | 2.5 % |
+
+Letter words read right (punctuation ignored), by how often the word occurs in that fold's training
+pages: never 43.1 % (173 wrong of 304), 1-2 times 70.1 % (83 of 278), 3-9 times 83.6 % (62 of 379),
+ten or more 90.8 % (85 of 919). Only 27 letter words are outside the decoder's lexicon (none read
+right); the lexicon is not the limit. Of 425 wrong letter words the right word is somewhere in the 20
+readings for 134 and absent for 291: two thirds of the errors are in what the recogniser offers.
+Worst pages: 4 (64 %, longhand), 56, 47, 55, 108, 51, 44, 3, 60.
+
+Reading of it: (1) the recogniser is the limit, most of all on words it has not seen in this hand
+(a fifth of the letter words, two fifths of their errors) - the case the larger pre-training is for;
+(2) the endings are a class of their own: a fifth of the errors, the stem is right, and grammar
+decides - a job for the language side (the trigram sees two words back; the re-ranker sees the
+sentence but only chooses among 20 whole lines); (3) a tenth of the errors are punctuation and case.
