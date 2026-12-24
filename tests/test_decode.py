@@ -82,8 +82,32 @@ def test_ctx_after_known_text():
     lm = ToyLM({"die": 0.2, "formel": 0.2, "ist": 0.2, "wahr": 0.1, ".": 0.2, "<unk>": 1e-4})
     dec = Decoder(lm, lex)
     assert dec.ctx_after("die formel") == ("die", "formel")
-    assert dec.ctx_after("ist wahr.") == ("wahr", ".")
+    assert dec.ctx_after("ist wahr.") == ("<s>", "<s>")       # a sentence mark ends the sentence: the next line starts a new one
+    assert dec.ctx_after("ist wahr. die formel") == ("die", "formel")
+    assert dec.ctx_after("wahr, die") == (",", "die")         # a comma does not
     assert dec.ctx_after("die xyz") == ("die", "<unk>")
+
+
+def test_a_sentence_mark_inside_a_line_starts_a_new_sentence():
+    """After ". " the next word is scored as the first word of a sentence, not as a continuation of "."."""
+    import htr.decode as D
+
+    class CtxLM:
+        def __init__(self): self.seen = []
+        def logp(self, w, ctx):
+            self.seen.append((w, tuple(ctx))); return -1.0
+
+    lex = Lexicon(["wahr", "die"])
+    lm = CtxLM(); dec = Decoder(lm, lex)
+    assert dec.ctx_after("wahr. die") == (D.close_ctx(("<s>", "die")))
+    assert ("die", ("<s>", "<s>")) in lm.seen
+    old = D.SENT_RESET
+    try:
+        D.SENT_RESET = False
+        lm2 = CtxLM(); dec2 = Decoder(lm2, lex)
+        assert dec2.ctx_after("wahr. die") == (".", "die") and ("die", ("wahr", ".")) in lm2.seen
+    finally:
+        D.SENT_RESET = old
 
 
 def test_forced_alignment_word_spans():
@@ -92,3 +116,11 @@ def test_forced_alignment_word_spans():
     spans, score = word_spans(lp, "die formel ist wahr.")
     assert [s["tok"] for s in spans] == ["die", "formel", "ist", "wahr."]
     assert all(a["f1"] <= b["f0"] for a, b in zip(spans, spans[1:]))
+
+
+def test_every_module_on_the_reading_path_can_be_imported():
+    """A misplaced line once broke src/autoalign.py for some minutes while the other tests still passed."""
+    import importlib
+    for name in ("autoalign", "fh_align", "fh_export", "fh_pages", "fh_parse", "htr.decode", "htr.evaluate", "htr.read_pages",
+                 "htr.score", "htr.rescore", "htr.buckets", "htr.eval_jsonl", "htr.paired", "htr.train", "lm.build"):
+        importlib.import_module(name)

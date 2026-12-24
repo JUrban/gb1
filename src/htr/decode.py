@@ -56,6 +56,20 @@ class Lexicon:
         return self
 
 
+# The language model is trained on text split into sentences after . ! ? : ; so that in its counts such a
+# mark is always followed by the end of the sentence.  Carrying (word, ".") on as the context of the next
+# word charged that word about 5 nats (log P(die | formel .) = -8.0 against -3.1 at a sentence start), and
+# the decoder dropped sentence marks to avoid it.  Found by the code audit of 24 Dec 2026; SENT_RESET = False
+# restores the old behaviour.
+SENT_END = ".!?:;"
+SENT_RESET = True
+
+
+def close_ctx(ctx):
+    """Context handed to the next line: a new sentence if the line ended with a sentence mark."""
+    return ("<s>", "<s>") if SENT_RESET and ctx[1] in SENT_END else ctx
+
+
 class Decoder:
     def __init__(self, lm, lexicon: Lexicon, alpha=0.6, beta=1.5, beam=32, oov_base=-8.0, oov_char=-1.5,
                  char_floor=math.log(1e-3), max_chars=5, lookahead=False, gen_pen=0.0):
@@ -98,7 +112,10 @@ class Decoder:
         if c == " ":
             if prev_char in (None, " "):
                 return None
-            return self._finish_word(st)
+            st = self._finish_word(st)
+            if SENT_RESET and prev_char in SENT_END:      # the sentence is over: the next word starts a new one
+                return (st[0], st[1], ("<s>", "<s>"), st[3], st[4])
+            return st
         st = self._finish_word(st)
         lm, nt, ctx, _, _ = st
         lm += self.alpha * self.lm.logp(c, ctx) + self.beta
@@ -115,7 +132,7 @@ class Decoder:
             s2 = self._extend(st, prev, c)
             if s2 is not None:
                 st, prev = s2, c
-        return self._finish_word(st)[2]
+        return close_ctx(self._finish_word(st)[2])
 
     def _ahead(self, st):
         """What an unfinished word is expected to gain when it is finished (used for pruning only):
@@ -185,7 +202,7 @@ class Decoder:
             ps, k = [], node
             while k > 0:
                 ps.append(ITOS[sym[k]]); k = parent[k]
-            out.append(dict(text="".join(reversed(ps)).strip(), am=am, lm=st[0], score=am + st[0], ctx=st[2]))
+            out.append(dict(text="".join(reversed(ps)).strip(), am=am, lm=st[0], score=am + st[0], ctx=close_ctx(st[2])))
         out.sort(key=lambda d: -d["score"])
         if self.members is not None:     # keys -> words (the language model chooses among words written alike)
             for d in out:

@@ -1337,3 +1337,40 @@ Agents started (the first three reported earlier are done; audit, schmitt and pr
 | cv | Opus | cross-validation harness over the manuscript's pages (five folds, test pages untouched, per-fold language model, no leak through the word bank or checkpoint selection); validated on the CPU, training left to me |
 | sources2 | Sonnet | what the first search did not check: shorthand editions of well-known literature, books with keys, Gödel one step further, Ministerrat minutes |
 | lesebuch | Sonnet | texts of the pieces listed in the printed contents of the 1862 and 1888 readers |
+
+### Code audit: two inference defects fixed, a size mismatch and a skewed mixture found (24 Dec, 11:10)
+Opus agent, 38 tool calls; report `data/agents/audit/REPORT.md` with scripts and logs.  No leak of
+dev, test or Faulhaber check material found (word banks, LM text, init checkpoint ancestry,
+check scans); metrics, `paired.py`, EMA and schedule checked and clean.
+
+1. **Reading one line per pass was not the condition of training** (`autoalign.line_logprobs`):
+   in training a line carries blank padding up to its batch's width and the GroupNorm layers
+   average over it; read alone it carried at most 15 px.  With 320 blank columns appended the raw
+   dev CER of five models falls by 0.6–1.4 points (pooled 0.180 → 0.170).  This is why the "dev
+   CER" in the training logs was always better than in the reports.  **Fixed** (PAD = 320).
+2. **The decoder never closed a sentence** (`decode.py`): the language model is trained on text
+   split after . ! ? : ; — carried on as context, a mark cost the next word about 5 nats, and the
+   decoder dropped marks.  **Fixed** (context reset after a sentence mark; SENT_RESET).  On the
+   Faulhaber check: CER 0.368 → 0.361, WER 0.601 → 0.596.
+   Both fixes checked here with the candidate `f2_joint_r2_s1` on dev: raw CER 0.1715 → 0.1625,
+   decoded CER 0.1453 → 0.1367, oracle WER 0.217 → 0.207, decoded WER 0.286 → 0.293 (three words;
+   the decoder weights were tuned with the defects in place and are to be re-tuned — the decoder
+   agent has that).  Tests: 33 pass (the test of `ctx_after` now expects the reset; an import
+   test added after I broke `autoalign.py` for five minutes with a misplaced line — the agents
+   using it were told).
+3. **Faulhaber line images are about 0.7 × the size of Bernays's** (median stroke-group height 22
+   against 32 px, ink height 40 against 54, 10.1 against 13.1 px per character): `text_scale`
+   does not mean the same on the two hands.  Models care: Bernays-only models read the diaries
+   better enlarged (CER 0.80 → 0.72), the diary-only model reads Bernays better shrunk (0.61 →
+   0.52).  So this morning's leave-one-hand-out figure was pessimistic by about nine points, and
+   the joint models had to learn two sizes.  **To do before the large runs:** cut the diary lines
+   at 1.35 ×.
+4. **The mixture is not what I wrote**: 755 of the 1,744 Bernays lines are formula-only (target
+   "¤").  "About half of the real lines are Faulhaber's" holds only counting those; among lines
+   with text the diaries had 67 % (r2 run) and 71 % (r3 run), by characters 82–85 %.  Option to
+   weight formula-only lines to be added; effect untested.
+5. `rescore.py --tune` on already re-ranked readings would count the LLM score twice (not the
+   case in today's runs); `buckets.py` crashes with `models/lm_fh`; `$ % † °` are dropped from
+   some diary targets; augmentation seeds repeat every epoch.  Noted, not yet fixed.
+6. Dev figures are optimistic (checkpoint, decoder and re-ranking weights all chosen on the same
+   61 lines) — known; the cross-validation harness is the answer.

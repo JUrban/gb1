@@ -51,22 +51,31 @@ def load_model(path, dev=None):
     return m
 
 
+PAD = 320      # blank columns appended to every line at inference (see line_logprobs)
+
+
 @torch.no_grad()
-def line_logprobs(model, img_paths, dev=None, bs=1):
+def line_logprobs(model, img_paths, dev=None, bs=1, pad=None):
     """CTC log-probabilities (T, V) for each line image.
 
     One line per forward pass by default: the encoder's GroupNorm layers compute
     their statistics over the padded width, so the output of a line depends
     slightly on what it is batched with (measured on dev: 23 of 61 greedy
     readings changed between bs=1 and bs=16).  bs=1 makes every reading a
-    function of the line image alone."""
+    function of the line image alone.
+
+    In training every line carries blank padding up to the width of its batch; read alone it
+    carried at most 15 px, a condition the model never met.  With `pad` blank columns appended
+    the raw dev CER of five models fell by 0.6-1.4 points (code audit, 24 Dec 2026:
+    data/agents/audit, pad.log); 320 px is the value tried there, set pad=0 for the old behaviour."""
+    pad = PAD if pad is None else pad
     dev = dev or next(model.parameters()).device
     out = [None] * len(img_paths)
     order = sorted(range(len(img_paths)), key=lambda k: cv2.imread(img_paths[k], 0).shape[1])
     for s in range(0, len(order), bs):
         idx = order[s:s + bs]
         ims = [cv2.imread(img_paths[k], 0) for k in idx]
-        W = (max(im.shape[1] for im in ims) + 15) // 16 * 16
+        W = (max(im.shape[1] for im in ims) + 15) // 16 * 16 + pad
         X = torch.zeros(len(ims), 1, 96, W)
         for k, im in enumerate(ims):
             X[k, 0, :, : im.shape[1]] = torch.from_numpy(im.astype(np.float32) / 255.0)
