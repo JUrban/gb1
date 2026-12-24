@@ -124,6 +124,10 @@ def main():
     ap.add_argument("--hand-dir", default="align", help="folder below annotations/ with the hand alignments (a snapshot for controlled comparisons)")
     ap.add_argument("--units", default=None, help="json with BPE merges (src/htr/make_units.py); default: characters")
     ap.add_argument("--signs", action="store_true", help="sign-level targets (src/htr/signs.py) instead of spelling")
+    ap.add_argument("--scheme", default=None, choices=["r1", "r2", "r3", "r4"],
+                    help="written-form targets (src/htr/signs.py): r1 = --signs; r2 vowels as one class, r3 consonant skeleton, "
+                         "r4 r2 without inflection ending.  r2-r4 keep the letters as output symbols (no merged units), so a "
+                         "start model trained on spelling fits")
     ap.add_argument("--extra", action="append", default=[], help="jsonl[:sampling weight per item]")
     ap.add_argument("--no-bernays", action="store_true")
     ap.add_argument("--formula-weight", type=float, default=1.0,
@@ -196,7 +200,10 @@ def main():
         if taken:
             print("architecture taken from the start model:", taken, flush=True)
     os.makedirs(args.out, exist_ok=True)
-    if args.signs:                      # sign-level targets: reduced spelling + single symbols for single signs
+    if args.scheme and args.scheme != "r1":     # written-form targets beyond silent letters: plain letters as symbols
+        set_units([], signs=args.scheme)
+        print(f"written-form targets, scheme {args.scheme}:", vocab_size() - 1, "symbols")
+    elif args.signs or args.scheme:     # sign-level targets: reduced spelling + single symbols for single signs
         from htr.signs import MERGES
         set_units(MERGES, signs=True)
         print("sign-level targets:", vocab_size() - 1, "symbols")

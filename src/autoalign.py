@@ -38,7 +38,7 @@ def default_device():
 def scheme_of(path):
     """(units, signs) of a checkpoint: the target scheme its outputs are written in."""
     ck = torch.load(path, map_location="cpu")
-    return ck.get("units"), bool(ck.get("signs", False))
+    return ck.get("units"), ck.get("signs", False)       # signs: False, True (scheme r1) or a scheme name
 
 
 def load_model(path, dev=None):

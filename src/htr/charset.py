@@ -19,6 +19,7 @@ Spaces, punctuation, digits and the formula placeholder are always single symbol
 from __future__ import annotations
 
 import json
+import sys
 import os
 import re
 import unicodedata
@@ -33,7 +34,8 @@ VOCAB = len(CHARS) + 1          # size of the character scheme; use vocab_size()
 LETTER_RUN = re.compile(r"[a-zäöü]+")
 
 _MERGES: list = []              # BPE merges in order, [[a, b], ...]
-_SIGNS = False                  # sign-level targets (htr/signs.py): words are reduced to what the shorthand writes
+_SIGNS = False                  # sign-level targets (htr/signs.py): words are reduced to what the shorthand writes;
+                                # True = the original scheme (r1), or the name of another written-form scheme ("r2", ...)
 _RANK: dict = {}
 _CACHE: dict = {}
 
@@ -49,15 +51,20 @@ def units() -> list:
     return [list(m) for m in _MERGES]
 
 
-def signs_on() -> bool:
+def signs_on():
+    """False, True (scheme r1) or the name of a written-form scheme: truthy when targets are written forms."""
     return _SIGNS
 
 
 def set_units(merges, signs: bool = False) -> None:
     """Switch the target scheme: `merges` is a list of BPE merges ([a, b] pairs, in order) or None/[] for characters;
-    `signs` additionally reduces every word to its sign-level key before it is encoded (htr/signs.py)."""
+    `signs` additionally reduces every word to its sign-level key before it is encoded (htr/signs.py): True for the
+    original scheme (silent letters), or the name of a written-form scheme ("r2", "r3", "r4")."""
     global _MERGES, _RANK, _SIGNS
-    _SIGNS = bool(signs)
+    _SIGNS = signs if isinstance(signs, str) and signs not in ("", "r1") else bool(signs)
+    if _SIGNS or "htr.signs" in sys.modules:
+        import htr.signs as _sg
+        _sg.set_scheme(_SIGNS)
     for k in [k for k in STOI if len(k) > 1]:
         del ITOS[STOI[k]]
         del STOI[k]

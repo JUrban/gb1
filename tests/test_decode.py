@@ -175,3 +175,23 @@ def test_typing_errors_of_the_transcription_are_corrected_in_the_labels():
     assert len(wrong) == 19
     for it in bernays_items(pages=[62, 104, 119]):
         assert not wrong & set(re.findall(r"[a-zäöüß]+", it["text"])), it["text"]
+
+
+def test_written_form_schemes():
+    """src/htr/signs.py: the schemes beyond silent letters; frequent words keep their spelling; r1 stays the default."""
+    from htr import charset, signs
+    try:
+        for name, key in {"r1": "warheitsfunktion", "r2": "werhetsfenkten", "r3": "wrhtsfnktn"}.items():
+            signs.set_scheme(name)
+            assert signs.reduce_word("wahrheitsfunktion") == key
+        signs.set_scheme("r2")
+        assert signs.reduce_word("nicht") == "nicht" and signs.reduce_text("die aussage, nicht") == "die esege, nicht"
+        charset.set_units([], signs="r3")
+        assert charset.signs_on() == "r3" and signs.scheme() == "r3" and charset.vocab_size() == charset.VOCAB
+        assert charset.encode("aussage") == charset.encode("esg")
+        charset.set_units([], signs=True)
+        assert charset.signs_on() is True and signs.scheme() == "r1"
+    finally:
+        charset.set_units([], signs=False)
+        signs.set_scheme("r1")
+    assert charset.signs_on() is False and signs.scheme() == "r1"

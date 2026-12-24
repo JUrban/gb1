@@ -49,16 +49,83 @@ def keep_words() -> set:
     return _KEEP
 
 
-def reduce_word(w: str) -> str:
-    """w: a run of lower-case letters (ß already written ss)."""
-    if len(w) <= 2 or w in keep_words():
-        return w
+# ---------------------------------------------------------------- written-form schemes
+# r1 is the scheme above (silent letters).  The others go further, as hypotheses about what the script shows:
+#   r2  r1, then every run of vowels becomes ONE vowel symbol (the script shows a vowel by the position or shape of the
+#       next consonant, or not at all; which vowel it is, the lexicon and the language model decide)
+#   r3  consonant skeleton: r1, then vowels dropped; a vowel run at the start of a word stays as the vowel symbol
+#   r4  r2 after removing one inflection ending where the rest is itself a word ("probleme" and "problem" share a key)
+# The vowel symbol is the letter "e": no new output symbol is needed, a recogniser pre-trained on spelling keeps its
+# output layer, and every tool that expects lower-case letters keeps working.  Same definitions as
+# data/agents/_shared/schemes.py (studies of 24/25 Dec 2026), which writes the vowel symbol as "V".
+SCHEMES = ("r1", "r2", "r3", "r4")
+VOWEL = "e"
+_SCHEME = "r1"
+_VRUN = re.compile(r"[aeiouäöü]+")
+_END = ("en", "em", "er", "es", "e", "n", "s")
+_FORMS: set | None = None
+
+
+def set_scheme(name) -> None:
+    """Choose the written-form scheme for reduce_word (True / None = r1, the original sign-level targets)."""
+    global _SCHEME
+    name = "r1" if name in (True, None, "", False) else str(name)
+    if name not in SCHEMES:
+        raise ValueError(f"unknown written-form scheme {name!r}; known: {SCHEMES}")
+    _SCHEME = name
+
+
+def scheme() -> str:
+    return _SCHEME
+
+
+def _forms() -> set:
+    """Word forms of the general frequency list (first 300,000 lines): does a stem exist on its own?"""
+    global _FORMS
+    if _FORMS is None:
+        _FORMS = set()
+        f = f"{ROOT}/data/ext/freq/de_full.txt"
+        if os.path.exists(f):
+            with open(f, encoding="utf-8") as fh:
+                for k, ln in enumerate(fh):
+                    if k >= 300000:
+                        break
+                    p = ln.split()
+                    if p:
+                        _FORMS.add(p[0].lower().replace("ß", "ss"))
+    return _FORMS
+
+
+def _strip_ending(w: str) -> str:
+    for e in _END:
+        if w.endswith(e) and len(w) - len(e) >= 3 and w[: len(w) - len(e)] in _forms():
+            return w[: len(w) - len(e)]
+    return w
+
+
+def _r1(w: str) -> str:
     s = w.replace("ck", "k").replace("tz", "z").replace("dt", "t").replace("ph", "f").replace("th", "t")
     s = _DOUBLE.sub(r"\1", s)
     s = s.replace("ie", "i")
     s = _H.sub(r"\1", s)
     s = _VV.sub(lambda m: m.group()[0], s)
     return s
+
+
+def reduce_word(w: str) -> str:
+    """w: a run of lower-case letters (ß already written ss).  The key of the word in the current scheme."""
+    if len(w) <= 2 or w in keep_words():
+        return w
+    if _SCHEME == "r1":
+        return _r1(w)
+    if _SCHEME == "r2":
+        return _VRUN.sub(VOWEL, _r1(w))
+    if _SCHEME == "r4":
+        st = _strip_ending(w)
+        return _VRUN.sub(VOWEL, st if len(st) <= 2 or st in keep_words() else _r1(st))
+    s = _r1(w)                                   # r3
+    m = _VRUN.match(s)
+    return (VOWEL if m else "") + _VRUN.sub("", s[m.end():] if m else s)
 
 
 _RUN = re.compile(r"[a-zäöü]+")
