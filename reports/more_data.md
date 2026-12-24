@@ -1,6 +1,6 @@
 # More data, more hands
 
-Started 2026-12-23, results as of 2026-12-24 morning.  Question: the recogniser read 72 % of the
+Started 2026-12-23, results as of 2026-12-24 midday (the section "24 December" below is the newest).  Question: the recogniser read 72 % of the
 words on unseen pages of the manuscript; can more material make it better, and more general?
 Lab notes: `notes/NOTEBOOK.md`; commands of every run: `scripts/more_data_runs.sh`.
 
@@ -18,6 +18,13 @@ Lab notes: `notes/NOTEBOOK.md`; commands of every run: `scripts/more_data_runs.s
   nothing, and the books of `gbres1` have no keys; they wait for a recogniser good enough to label
   them.
 * Targets that follow the script instead of the spelling (sign-level) made no reliable difference.
+* 24 December: an audit and several focused studies found defects that cost accuracy for free
+  (lines read without the padding they were trained with; a language model whose probabilities
+  summed to 4-10 instead of 1; diary lines at 0.7 of the manuscript's size; a decoder that let a
+  reading end in an unnamed word), and the diary material grew to 49,275 aligned lines.  With 2.5
+  times more diary lines in the *old* training recipe the manuscript is read no better: the recipe's
+  15,000 steps are now the limit, not the data.  Two long pre-training runs on all diary lines are
+  under way; nothing below about them is a result yet.
 
 ## Where the recogniser is weak
 
@@ -235,7 +242,73 @@ writers.  What the second hand does buy is a better reader of the first, and a m
 only a few transcribed pages of a third hand to be brought to it (the diaries went from 0.80 to
 0.59 with 226 lines and to 0.38 with 1,170).
 
-## What is next
+## 24 December: defects found, the diaries at scale, what is running
+
+### Defects that cost accuracy, found by review and fixed
+
+| defect | how it was found | effect of the fix (development pages, two-hand model) |
+|---|---|---|
+| A line was read alone with at most 15 px of blank padding; in training every line carries padding up to its batch's width, and the normalisation layers average over it | code audit | raw character error 0.172 -> 0.163 with 320 blank columns appended (five models: 0.6-1.4 points each) |
+| After a full stop inside a line the decoder scored the next word as a continuation of the sentence | code audit | diary check lines: CER 0.368 -> 0.361; manuscript: within noise |
+| The language model was not a probability distribution: each component spread its floor over its own small vocabulary, so P(w given context) summed to 4.4-9.5 over the lexicon and every word outside the notes got nearly the same score | language-model study, confirmed by summing | rebuilt model `models/lm_best`: perplexity by leaving pages out 141 -> 108; decoded WER 0.293 -> 0.279 (6 words of 420: not secured) |
+| The share of longhand in a diary line was inflated by the markup's indentation; a third of the clean lines were excluded instead of a fifth | yield analysis | 22 % more training lines from the same alignment |
+| Diary line images came out at about 0.7 of the manuscript's size (the scale estimate does not mean the same on the two hands) | code audit | models read the other hand 8-9 points better at the matched size; all diary lines re-cut at 1.35 x |
+| A reading could end in a space ("another word follows") and keep the score of a line it does not contain | audit with an outside reader's kit | with a wider per-frame gate: 123 -> 116 word errors; not yet adopted (weights to be re-tuned together with the new language model) |
+| Held-out pages' word crops stayed in the cut-and-paste lines (no effect on the standard split; a leak in any fold run) | cross-validation harness | fixed before the first fold run |
+
+Negative results of the same day: re-cutting the manuscript's lines does not help (raw character error
+20.6 % old against 20.8 % new cut; of the 243 lines flagged approximate only 78 have a cutting defect);
+fine-tuning the two-hand model on the manuscript alone is level (raw CER 0.163 -> 0.164); a character
+model for unknown words, 4-grams and more general prose do nothing for the language model; recombining
+readings across the 20-best list gives nothing.
+
+An audit of where right readings are lost (development pages, 123 word errors): for 117 the recogniser
+itself scores the wrong reading higher, for 81 by more than 10 nats; about 11 are recoverable by search.
+The optical model is where the room is.
+
+### The diaries at scale
+
+The user's download reached 8,175 entries with 80,546 transcribed lines (983,039 words) on 2,796 scans.
+Reading the scans on the GPU and aligning them to the edition's lines takes 23 minutes for everything.
+
+| alignment round | scans | pairs | sure training lines | words |
+|---|---|---|---|---|
+| 2 | 225 | | 2,697 | |
+| 3 (corrected longhand filter) | 511 | 12,531 | 8,219 | 122,477 |
+| 6 | 2,790 | 72,879 | **49,275** | **677,598** |
+
+Of the lines sure in rounds 3 and 5, 12,241 of 12,242 carry the same text: the alignment is stable under
+a change of model.  6,812 lines from 335 scans are never trained on.
+
+### More diary lines in the old recipe do not help the manuscript
+
+`f2_joint_r3_s1` is the production recipe with 6,709 diary lines instead of 2,697, same 15,000 steps
+(each diary line seen about 18 times instead of 42).  Same reading code and decoder for both:
+
+| | Bernays dev: raw CER | decoded CER | decoded WER | best of 20 (WER) | diary check lines: raw CER | decoded WER |
+|---|---|---|---|---|---|---|
+| 2,697 diary lines (`f2_joint_r2_s1`) | 0.163 | 0.137 | 0.293 | 0.207 | 0.311 | 0.536 |
+| 6,709 diary lines (`f2_joint_r3_s1`) | 0.164 | 0.140 | 0.279 | 0.188 | 0.298 | 0.519 |
+
+Level on the manuscript (the word figures differ by 6 words of 420), a little better on the diaries —
+while a model trained on 2,697 diary lines *alone*, seeing each about a hundred times, reads the check
+lines at 0.238.  The joint recipe is short of steps for this much material, as an outside reader of the
+repository had worked out from the sampling weights.  The consequence is a change of method, not more
+of the same.
+
+### What is running (no results yet)
+
+Pre-training on all 49,275 diary lines at the corrected size, without any Bernays material, to be
+followed by fine-tuning on the manuscript and by five-fold reading of its pages:
+
+* fast arm: the present 10 M network and code, 20,000 steps;
+* large arm: 29.5 M parameters, padding-independent normalisation, an auxiliary CTC loss, the revised
+  augmentation, 40,000 steps at batch 16.
+
+The test pages stay closed until one arm has been chosen on the development pages and the folds, and
+that choice is written in the notebook first.
+
+## What is next (as of 23 December; superseded by the section above)
 
 1. More diary pages: the download stands at 466 entries of about 10,900; on the diaries' side the
    error is still falling fast with every doubling, and the manuscript's raw error has followed

@@ -70,7 +70,8 @@ by the language model, not by the ink.  (`reports/data/error_types_dev_test.json
 * Training lines: every line of the 109 training pages that the hand alignment
   (`reports/alignment.md`) assigns to words of the expert transcription — 1,141 lines with
   text, 1,744 with the formula-only lines.
-* Auxiliary data: single outlines from the Ruess dictionary (3 % of the sampling weight);
+* Auxiliary data: single outlines from the Ruess dictionary (sampling weight 0.03 per entry against 1 per
+  manuscript line: with 14,279 entries about 20 % of the draws that are not synthetic);
   synthetic lines pasted from outlines; and **cut-and-paste lines**: word images cut from the
   training lines by forced alignment (6.4 thousand crops of 1.8 thousand word forms, worst third
   dropped), arranged in the order of sentences of the in-domain text.  35 % of the steps use a

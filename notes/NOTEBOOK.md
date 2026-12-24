@@ -1558,3 +1558,56 @@ No label was checked by a person; expect a word too many or too few at some row 
 My check of the sizes: Tromlitz rows have 7.9 px per character, the verse 19.1, Faulhaber 10.1 before and
 13.6 after the correction, Bernays 13.1. The printed rows therefore wait for the normalisation agent's
 factors and go into the second generation, not into the runs starting now.
+
+## Round 3 in the old recipe: level on the manuscript; the long runs start (24 Dec, 12:35)
+
+`f2_joint_r3_s1` (production recipe + 6,709 diary lines at 0.36, i.e. the set with the inflated longhand
+filter, 150 epochs), new reading code, `models/lm`:
+
+| | dev raw CER | raw WER | decoded CER | decoded WER | oracle | recall never / 1-2 / 3-9 / 10+ (decoded) | diary check raw CER | decoded WER |
+|---|---|---|---|---|---|---|---|---|
+| `f2_joint_r2_s1` | 0.1625 | 0.429 | 0.137 | 0.293 | 0.207 | | 0.3105 | 0.536 |
+| `f2_joint_r3_s1` | 0.1640 | 0.426 | 0.140 | 0.279 | 0.188 | 0.32 / 0.64 / 0.73 / 0.91 | 0.2975 | 0.519 |
+
+Raw reading of the manuscript unchanged, lists a little better (oracle 0.207 -> 0.188, 8 words), diaries
+1.3 points better. The diary-only model with 2,697 lines stands at 0.238 on the same check lines: the
+joint recipe does not give the diary lines enough views (18 here), exactly the outside reader's point 1.
+No further joint runs of this kind.
+
+**Long runs started** (both from scratch, diary lines `train_r6z` 49,275 + dictionary, no Bernays):
+- 12:18 `p1_fh_r6z_s1`: 10 M, old normalisation and augmentation, batch 24, 200 epochs, memory share 0.45.
+  47 s per epoch alone, 84 s beside the other run. Ends about 17:00.
+- 12:21 `p1_big_r6z_s1`: 29.5 M (384 x 12, 6 heads), `--norm masked --inter 4,8 --aug-set 2 --synth-geom 2`,
+  batch 16, 400 epochs, memory share 0.5. 112 s per epoch beside the other run. Loss after 3 epochs 3.76.
+  Card: 26.6 of 31.9 GB in use; the two runs divide the GPU's time, there is no gain from sharing any more.
+Scripts frozen as copies in the scratchpad so that `scripts/more_data_runs2.sh` can still be edited.
+
+**Augmentation audit (agent "augment", Opus; patch applied, options off by default).** What the models
+rely on, measured by distorting development lines: contrast of thick and thin strokes (redrawing every
+stroke at one width costs 6.5 points), but not absolute thickness or darkness. They also depend on things
+without meaning: the size of the whole line (0.8 x costs +2.2 to +4.4 points), slant (+3.9 for 0.2), clean
+margins (neighbour ink 8 px deep +2.1, 16 px +4.9). Risky in the old augmentation: the double dilation of
+a quarter of the dictionary lines closes loops (+2.1 to +2.8), and independent size and slant for each
+pasted dictionary word (neighbouring one-sign words can differ by 1.44 while small and middle signs differ
+by about 2). The outside reader's hunch about the writing line: it wanders 2.8 px (sd) against the ink
+centre, the writer's own scatter within a line is 4.4 px and the smallest meaningful step about 10-13 px:
+no re-normalisation needed; but in cut-and-paste lines neighbouring words sit 9.1 px apart in height
+against 6.3 in real lines, from the source lines' different offsets (`--bank-offsets` corrects part).
+New: `--aug-set 2` (whole-line changes only: size 0.78-1.25, shear, shift, slow stretch, baseline drift,
+spacing, neighbour ink at one edge, fading; seeds per epoch), `--synth-geom 2`. Untested in training
+until the large arm, which uses both; a clean comparison (old / set 2 / set 2 + offsets, two seeds) is
+for the folds. Bernays does not visibly shade for "a" (AUC 0.46; the printed dictionary 0.86).
+
+**Decoder audit with the outside reader's kit (agent "advice_kit", Opus).** Development pages,
+`f2_joint_r2_s1`, 123 word errors: for 117 the wrong reading has the higher CTC score (81 by more than 10
+nats); recoverable by search about 11: 7 where the per-frame gate blocks a repair that would win, 3 from a
+new flaw (a reading ending in a space keeps the score of a line it does not contain; 6 of 87 first
+choices), 1 never found by the beam. Patch (gate 10 symbols / 1e-4, no final space): 123 -> 116 errors,
+oracle of 20 from 87 to 79, time 10 -> 26 s; `b5_bank2` gets 3 errors worse; chosen on the same 420 tokens.
+The kit's own figures: list oracle 87, with path switching at shared words 85, pooled with `b5_bank2` 77.
+Word bank: only 232 of the 694 word forms seen once have a usable crop; the 30 % score cut removes 56 % of
+the clean crops of once-seen forms against 16 % of frequent ones — the bank starves exactly the rare
+words. Shape retrieval as a source of line readings: oracle 80 -> 76 against 79 for random decoys. Two
+concerns noted, unmeasured: calibration matches a token anywhere in the line; the truecasing table is
+built from all pages, test pages included (to check). Decoder patch waits for the decoder agent's report;
+then one joint re-tuning with `lm_best`.
