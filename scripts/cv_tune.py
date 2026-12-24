@@ -4,7 +4,8 @@ of the fold that held its page out, with that fold's language model.
   rocm-venv/bin/python scripts/cv_tune.py ARM [--lm adapted] [--folds 0,1,2,3,4] [--workers 10] \
        --set name1='{"temp":0.5}' --set name2='{"temp":0.6,"alpha":1.0}' [--out data/cv/tune_ARM.json]
 
-Each --set overrides config/decoder.json "best"; the set "config" (nothing overridden) is always run.  The
+Each --set overrides config/decoder.json "best"; the set "config" (nothing overridden) is always run.  A set may
+hold "_context": "known": the context of a line is then the transcription of the row before it (assisted reading).  The
 log-probabilities of a fold are computed once and kept in data/cv/_lp/ARM_fK.full-v1.pkl. All segmented lines give
 blind context. Only nonempty, non-approximate transcriptions are scored, as in cv.py read + score. Output: word and
 character errors per set and fold, and a paired bootstrap over lines of every set against "config".
@@ -57,8 +58,12 @@ def decode_fold(rows, lm_dir, kw, workers, scheme):
     by_page = {}
     for r in rows:
         by_page.setdefault(r["page"], []).append(r)
+    kw = dict(kw)
+    # "_context": "known" is not a decoder setting: the language-model context of a line is then the TRANSCRIPTION of the
+    # row before it where there is one (assisted reading, as the edition reads rows next to transcribed ones), not its reading
+    known = kw.pop("_context", "blind") == "known"
     with Pool(min(workers, len(by_page)), initializer=E._init, initargs=(lm_dir, kw, scheme)) as pool:
-        outs = pool.map(E._decode_page, [([r["lp"] for r in v], 20) for v in by_page.values()])
+        outs = pool.map(E._decode_page, [([r["lp"] for r in v], 20) + (([r["text"] for r in v],) if known else ()) for v in by_page.values()])
     res = []
     for v, o in zip(by_page.values(), outs):
         for r, nb in zip(v, o):

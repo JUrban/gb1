@@ -66,16 +66,23 @@ def train_counts(heldout):
 
 def line_words(line, temperature=1.0, counts=None):
     """Features of every token of the 1-best reading of a line:
-    [dict(tok, post, support, in_vocab, is_word, freq, greedy, alts)]."""
+    [dict(tok, post, support, in_vocab, is_word, freq, greedy, greedy_at, alts)]."""
     cn = confusion(line.get("nbest") or [], temperature=temperature)
     ev = line.get("evidence_hyp") or []
-    greedy = set((line.get("greedy") or "").split())
+    graw = (line.get("greedy") or "").split()
+    greedy = set(graw)
+    # the same token at the same place of the raw reading (the set test also fires for a repeated word elsewhere in the line)
+    at = [False] * len(cn)
+    for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(a=[w for w, _, _ in cn], b=graw, autojunk=False).get_opcodes():
+        if tag == "equal":
+            for k in range(i1, i2):
+                at[k] = True
     out = []
     for k, (w, p, alts) in enumerate(cn):
         e = ev[k] if k < len(ev) and ev[k].get("tok") == w else {}
         out.append(dict(tok=w, post=float(p), support=float(e.get("support", 0.0)), in_vocab=bool(e.get("in_vocab", False)),
                         is_word=e.get("kind") == "word" if e else any(c.isalpha() for c in w),
-                        freq=int(counts.get(w.strip(PUNCT), 0)) if counts is not None else 0, greedy=w in greedy, alts=alts))
+                        freq=int(counts.get(w.strip(PUNCT), 0)) if counts is not None else 0, greedy=w in greedy, greedy_at=at[k], alts=alts))
     return out
 
 
@@ -122,10 +129,12 @@ FEATURES = ["1", "logit posterior", "log(support+1e-3)", "in candidate vocabular
             "log(1 + occurrences in the training transcription)", "raw reading (no lexicon) has the same token"]
 
 
-def _x(w):
+def _x(w, aligned=False):
+    """aligned: the raw reading has the token at the same place (calibrations fitted before 25 Dec 2026 ask only
+    whether it has the token anywhere in the line; the calibration file records which, key "greedy")."""
     p = min(max(w["post"], 1e-4), 1 - 1e-4)
     return [1.0, np.log(p / (1 - p)), np.log(w["support"] + 1e-3), float(w["in_vocab"]), float(w["is_word"]),
-            np.log1p(w.get("freq", 0)), float(w.get("greedy", False))]
+            np.log1p(w.get("freq", 0)), float(w.get("greedy_at" if aligned else "greedy", False))]
 
 
 def fit_logistic(X, y, l2=1.0, iters=200):
@@ -143,7 +152,7 @@ def fit_logistic(X, y, l2=1.0, iters=200):
     return w.tolist()
 
 
-def fit(method, recs_by_T):
+def fit(method, recs_by_T, aligned=False):
     """recs_by_T: {T: [(page, feat, ok)]}.  Returns the calibration dict."""
     def nll_T(T):
         r = recs_by_T[T]
@@ -156,8 +165,8 @@ def fit(method, recs_by_T):
     if method == "isotonic":
         xs, ys = pav([w["post"] for _, w, _ in r], [float(ok) for _, _, ok in r])
         return dict(method="isotonic", temperature=T, x=xs, y=ys)
-    return dict(method="logistic", temperature=T, w=fit_logistic([_x(w) for _, w, _ in r], [float(ok) for _, _, ok in r]),
-                features=FEATURES)
+    return dict(method="logistic", temperature=T, w=fit_logistic([_x(w, aligned) for _, w, _ in r], [float(ok) for _, _, ok in r]),
+                features=FEATURES, greedy="aligned" if aligned else "set")
 
 
 def apply_cal(cal, w) -> float:
@@ -167,7 +176,7 @@ def apply_cal(cal, w) -> float:
     if cal["method"] == "isotonic":
         k = int(np.searchsorted(cal["x"], w["post"], side="left"))
         return float(cal["y"][min(k, len(cal["y"]) - 1)])
-    return float(1 / (1 + np.exp(-float(np.dot(cal["w"], _x(w))))))
+    return float(1 / (1 + np.exp(-float(np.dot(cal["w"], _x(w, cal.get("greedy") == "aligned"))))))
 
 
 def reliability(P, O):
@@ -202,6 +211,8 @@ def main():
     ap.add_argument("--test", default=None)
     ap.add_argument("--method", default=None, help="raw | isotonic | logistic (default: chosen by cross-validation)")
     ap.add_argument("--out", default=None)
+    ap.add_argument("--greedy", default="set", choices=["set", "aligned"],
+                    help="logistic feature 'raw reading has the same token': anywhere in the line (set, as before) or at the same place")
     a = ap.parse_args()
     fit_pages = pages_of(a.fit)
     by_T = {T: records(a.readings, fit_pages, T) for T in TEMPS}
@@ -212,14 +223,14 @@ def main():
         P, O = [], []
         for held in fit_pages:
             tr = {T: [x for x in r if x[0] != held] for T, r in by_T.items()}
-            cal = fit(m, tr)
+            cal = fit(m, tr, a.greedy == "aligned")
             te = [x for x in by_T[cal["temperature"]] if x[0] == held]
             P += [apply_cal(cal, w) for _, w, _ in te]; O += [ok for _, _, ok in te]
         cv[m] = reliability(P, O)
         print(f"cross-validation {m:9s} NLL {cv[m]['nll']:.4f}  ECE {cv[m]['ece']:.4f}  " +
               "  ".join(f"{r['cls']}: {r['n']} @ {r['accuracy']}" for r in cv[m]["rows"]))
     method = a.method or min(cv, key=lambda m: cv[m]["nll"])
-    cal = fit(method, by_T)
+    cal = fit(method, by_T, a.greedy == "aligned")
     cal.update(pages=fit_pages, n=len(by_T[1]), cv=cv, readings=a.readings)
     print(f"method: {method} (temperature {cal['temperature']}); word accuracy on the fitting pages {cv[method]['accuracy']:.3f}")
     if a.test:
