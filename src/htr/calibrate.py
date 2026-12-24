@@ -80,11 +80,13 @@ def line_words(line, temperature=1.0, counts=None):
 
 
 def records(readings_dir, pages, temperature=1.0, heldout=None):
-    """[(page, features, correct)] for the words of clean transcribed lines."""
-    counts = train_counts(heldout if heldout is not None else DEV_PAGES + TEST_PAGES)
+    """[(page, features, correct)] for the words of clean transcribed lines.
+    The word counts are those of the lines the reading model was trained on: `heldout` if given, else the pages the
+    reading file records as held out (fold readings differ from page to page), else the dev and test pages."""
     out = []
     for pg in pages:
         R = json.load(open(f"{readings_dir}/p{pg:03d}.json"))
+        counts = train_counts(heldout if heldout is not None else (R.get("heldout") or DEV_PAGES + TEST_PAGES))
         for l in R["lines"]:
             if l.get("spec") != "T" or l.get("approx") or not l.get("nbest"):
                 continue

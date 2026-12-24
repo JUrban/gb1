@@ -6,6 +6,7 @@
   $P $C lm-adapted K                                        -> models/cv/lmb_fK (as models/lm_best, on the fold's lexicon; checked)
   $P $C train-cmd ARM K --init CKPT [train.py options]      -> prints the command; run it on the GPU
   $P $C read ARM K [--lm adapted] [--tag T]                 -> data/cv/ARM[_T]/pNNN.json, fold_K.json
+  $P $C evidence ARM NAME [--folds 0,1]                     -> word evidence added to data/cv/NAME/pNNN.json (for calibrate.py)
   $P $C score ARM
   $P $C compare ARM1 ARM2                                   (differences are ARM2 - ARM1)
 
@@ -337,6 +338,41 @@ def cmd_read(a):
     print(f"fold {a.k}: {len(pages)} pages read into {out} in {time.time() - t:.0f} s")
 
 
+def cmd_evidence(a):
+    """Word evidence (optical support of every word of the first reading among the candidate vocabulary, without a
+    language model) for fold readings, as src/htr/calibrate.py needs it.  Every page gets it from the model that
+    held it out; the candidate vocabulary leaves out the pages that model's checkpoint records as held out."""
+    import torch
+    from autoalign import line_logprobs, load_model
+    from htr.evidence import WordScorer, candidate_vocab
+    from htr.read_pages import model_heldout, spans_px
+    torch.set_num_threads(a.threads)
+    d = f"{READINGS}/{a.name}"
+    n = 0
+    for k in (int(x) for x in a.folds.split(",")):
+        mp = f"{MODELS}/{a.arm}_f{k}/last.pt"
+        check_model(mp, k)
+        held = model_heldout(mp)
+        assert set(fold(k)) <= set(held), f"fold {k}: the model did not hold out its fold"
+        model = load_model(mp)
+        scorer = WordScorer(candidate_vocab(heldout=held))
+        for pg in fold(k):
+            f = f"{d}/p{pg:03d}.json"
+            if not os.path.exists(f):
+                continue
+            R = json.load(open(f))
+            assert R["model"] == mp and R["blind"], f"{f} was not read by the model of fold {k}"
+            todo = [l for l in R["lines"] if (l.get("lm_text") or "").strip()]
+            lps = line_logprobs(model, [f"{ROOT}/data/lines/p{pg:03d}/l{l['line']:02d}.png" for l in todo]) if todo else []
+            for l, lp in zip(todo, lps):
+                l["spans"] = spans_px(lp.cpu().numpy(), l["lm_text"], l["w"])
+                l["evidence_hyp"] = scorer.evidence(lp, l["lm_text"]) or []
+                n += 1
+            json.dump(R, open(f + ".tmp", "w"), ensure_ascii=False); os.replace(f + ".tmp", f)
+        print(f"fold {k}: evidence written", flush=True)
+    print("lines with evidence:", n)
+
+
 # ---------------------------------------------------------------- scores
 FIELDS = (("raw", "greedy"), ("decoded", "lm_text"))
 
@@ -441,6 +477,8 @@ def main():
     p.add_argument("--stand-in", default=None, help="test only: read with this checkpoint"); p.add_argument("--pages", default=None, help="test only")
     p.add_argument("--lm", default="base", choices=["base", "adapted"], help="adapted: models/cv/lmb_fK (lm-adapted K)")
     p.add_argument("--tag", default=None, help="readings go to data/cv/ARM_TAG (score and compare take that name)")
+    p = sp.add_parser("evidence"); p.add_argument("arm"); p.add_argument("name", help="folder under data/cv with that arm's readings")
+    p.add_argument("--folds", default="0,1,2,3,4"); p.add_argument("--threads", type=int, default=8)
     p = sp.add_parser("score"); p.add_argument("arm")
     p = sp.add_parser("compare"); p.add_argument("a"); p.add_argument("b"); p.add_argument("--n", type=int, default=10000)
     a, rest = ap.parse_known_args()
@@ -449,7 +487,8 @@ def main():
     if a.cmd == "train-cmd":
         cmd_train(a, rest)
     else:
-        {"folds": cmd_folds, "lm": cmd_lm, "lm-adapted": cmd_lm_adapted, "read": cmd_read, "score": cmd_score, "compare": cmd_compare}[a.cmd](a)
+        {"folds": cmd_folds, "lm": cmd_lm, "lm-adapted": cmd_lm_adapted, "read": cmd_read, "evidence": cmd_evidence, "score": cmd_score,
+         "compare": cmd_compare}[a.cmd](a)
 
 
 if __name__ == "__main__":
