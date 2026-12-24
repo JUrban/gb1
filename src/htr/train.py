@@ -176,10 +176,25 @@ def main():
     ap.add_argument("--cr", type=float, default=0.0, help="CR-CTC consistency weight (paper: 0.2); every line is read twice, so halve --bs")
     ap.add_argument("--device", default="cuda", help="cpu for tests")
     ap.add_argument("--workers", type=int, default=12, help="data loader processes")
+    ap.add_argument("--partial-init", action="store_true",
+                    help="allow a start model of another architecture (tensors that do not fit start fresh); without it that is an error")
     known, _ = ap.parse_known_args()
     if known.config:
         ap.set_defaults(**CONFIGS[known.config])
     args = ap.parse_args()
+    if args.init:
+        # A start model brings its architecture with it.  Before 24 Dec 2026 a 29.5 M checkpoint passed to a recipe without
+        # the size flags was loaded into the default 10 M network: load_state_dict(strict=False) kept what fitted and the
+        # rest of the encoder started fresh, without a word (pointed out by an outside reader of the repository).
+        ca = torch.load(args.init, map_location="cpu").get("args", {})
+        given = {a_.split("=")[0] for a_ in sys.argv[1:] if a_.startswith("--")}
+        taken = {}
+        for k, flag in (("width", "--width"), ("rnn", "--rnn"), ("layers", "--layers"), ("heads", "--heads"), ("kernel", "--kernel"),
+                        ("hstride", "--hstride"), ("norm", "--norm"), ("inter", "--inter"), ("self_cond", "--self-cond"), ("shortcut", "--shortcut")):
+            if flag not in given and not (known.config and k in CONFIGS[known.config]) and k in ca and getattr(args, k, None) != ca[k]:
+                taken[k] = ca[k]; setattr(args, k, ca[k])
+        if taken:
+            print("architecture taken from the start model:", taken, flush=True)
     os.makedirs(args.out, exist_ok=True)
     if args.signs:                      # sign-level targets: reduced spelling + single symbols for single signs
         from htr.signs import MERGES
@@ -256,7 +271,14 @@ def main():
                     sd[k] = own[k]
                 else:
                     del sd[k]
-        print("init:", model.load_state_dict(sd, strict=False), "resized:", drop)
+        res = model.load_state_dict(sd, strict=False)
+        fresh = [k for k in own if k not in sd]
+        n_all = sum(v.numel() for v in own.values()); n_fresh = sum(own[k].numel() for k in fresh)
+        print("init:", res, "resized:", drop)
+        print("start model: %.1f %% of the parameters loaded; starting fresh: %s" % (100 * (1 - n_fresh / n_all), fresh[:8] + (["..."] if len(fresh) > 8 else [])), flush=True)
+        dropped = [k for k in drop if k not in sd]
+        if (dropped or [k for k in fresh if not k.startswith(("cond.", "mask_tok", "short."))]) and not args.partial_init:
+            raise SystemExit("the start model does not fit this architecture (see above); give the size flags of the start model, or --partial-init")
     print("params %.1fM" % (sum(p.numel() for p in model.parameters()) / 1e6))
     ema = None
     if args.ema > 0:
@@ -279,6 +301,16 @@ def main():
     opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.wd)
     # the bucket sampler makes a few more batches than items/bs (wide lines go into smaller batches): leave room,
     # and never step past the end of the schedule (run b5 died that way two epochs before its end)
+    # Wide lines make batches of fewer than --bs lines (max_px), so an epoch has more optimiser steps than
+    # n_ep_items / bs: 108 instead of 100 on the diary lines cut at 1.35 x.  Counting them here keeps the
+    # learning-rate curve on the whole run instead of ending it early (before: last 5 % at the minimum).
+    if args.steps_per_epoch or len(set(weights)) > 1:
+        _w = np.asarray(weights, dtype=float); _rng = np.random.RandomState(0)
+        _n = [len(list(BucketSampler([widths[i] for i in _rng.choice(len(train_items), size=n_ep_items, replace=True, p=_w / _w.sum())],
+                                     args.bs, shuffle=True, seed=k, max_px=args.bs * 1300))) for k in range(3)]
+        if max(_n) > steps_per_epoch:
+            print(f"optimiser steps per epoch: about {max(_n)} (nominal {steps_per_epoch})", flush=True)
+            steps_per_epoch = max(_n)
     total_steps = int(args.epochs * steps_per_epoch * 1.03) + 10
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=args.lr, total_steps=total_steps, pct_start=args.warmup)
     log = open(os.path.join(args.out, "log.jsonl"), "a")

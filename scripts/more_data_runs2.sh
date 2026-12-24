@@ -31,8 +31,9 @@ pretrain3)     # $2 = Faulhaber file tag, $3 = seed, $4 = epochs: the larger net
 joint2)        # $2 = name, $3 = start model, $4 = seed, $5 = epochs, $6 = Faulhaber file:weight: the production recipe, start model and length free
   $PY src/htr/train.py --out models/f2_joint_$2_s$4 --init $3 --epochs $5 --lr 4e-4 --warmup 0.02 $COMMON $BANK \
      --extra data/ruess/train_AB.jsonl:0.03 --extra $6 --seed $4 ;;
-score)         # $2 = model: dev figures by exposure, and the Faulhaber check lines
+score)         # $2 = model [$3 = check file]: dev figures by exposure, and the Faulhaber check lines
   $PY src/htr/buckets.py --model $2 --pages dev --lm models/lm --out reports/data/buckets_dev_$(basename $(dirname $2)).json
-  $PY src/htr/eval_jsonl.py --model $2 --data data/fh/check_v1.jsonl --lm models/lm_fh ;;
+  # $3 = check file of the diary lines: check_v1z (cut at 1.35 x) for models trained on the zoomed lines (train_rNz), check_v1 otherwise
+  $PY src/htr/eval_jsonl.py --model $2 --data data/fh/${3:-check_v1z}.jsonl --lm models/lm_fh ;;
 *) echo "usage: $0 pretrain ROUND SEED [EPOCHS] | pretrain2 TAG SEED [EPOCHS] | pretrain3 TAG SEED [EPOCHS] | joint2 NAME MODEL SEED EPOCHS FILE:WEIGHT | finetune NAME MODEL SEED LR EPOCHS FILE:WEIGHT|none | joint ROUND SEED WEIGHT | score MODEL" ;;
 esac
