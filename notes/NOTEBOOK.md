@@ -3877,3 +3877,31 @@ tokens; `data/ms1927/align/train_p1_11.jsonl`, sampling weight 1 like any row of
 to arm C on the same blocks.  Expectation: three to eight points better than arm C there.  The same
 question for the reader is the gallery experiment above; the two answers together say where transcribing
 part of a notebook pays.
+
+## Gallery experiment: outlines from the notebook itself did not help the reader (04:20)
+
+| pages 13, 20, 21, 90; 575 reference words | errors | per block 13 / 20 / 21 / 90 |
+|---|---|---|
+| G0: gallery of 1929/30 (1,166 spellings) | 149 = **25.9 %** | 31.9 / 27.1 / 25.4 / 15.7 |
+| G1: the same plus 1927 outlines (1,555 spellings) | 159 = **27.7 %** | 31.2 / 41.9 / 18.3 / 5.9 |
+| recogniser, first reading (arm P) | 225 = 39.1 % | 44.4 / 41.4 / 38.1 / 28.4 |
+
+Readers of G1: 145k and 173k tokens, logs clean; 44 outlines left open (G0: 34).
+
+* **By the rule written beforehand** (G1 better by three points or the 1927 gallery is not worth building
+  for the readers): it is not better; expectation (four to nine points) wrong.
+* **The words whose spelling G1 adds** (46 of the 575): G0 finds 72 % of them, G1 70 %.  Words in neither
+  gallery: 54 and 55 %.  Words in both: 88 and 86 %.  The reader did not need the labelled example to read
+  these words; it reads them from their signs either way.  That fits the curve of 02:17 (flat from eight
+  pages on): once the reader has the hand, more labelled outlines add little, also when they come from
+  the very notebook.
+* **What the table mostly shows is the difference between two readings of the same page.**  The pair of
+  pages read by one agent went 101 -> 130 errors (page 20: 55 -> 85, the G1 reader left 37 outlines open
+  there), the other pair 48 -> 29.  Word by word: 46 reference words found only by the G0 reading, 34 only
+  by the G1 reading; one of the two has 504 of 575 = 87.7 %, each alone 81.7 and 79.7 %.  Two independent
+  image-only readings of a page differ in one word of seven, and an effect of a few points cannot be seen
+  with one reader per arm and 575 words.  A design that could see it needs the same pages read several
+  times per arm.
+* Consequence for reading the rest of 1927 and 1934: no gallery building per notebook is needed for the
+  readers; the 1929/30 gallery serves.  And the spread between two readings is itself usable: a second
+  look that has both in front of it has six points to gain over the better one.
