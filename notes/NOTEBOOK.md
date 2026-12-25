@@ -4747,3 +4747,33 @@ excerpt, nothing else differs between the two models; recogniser, rows and raw l
 two runs.  73 of 679 rows changed their words, one row uses a new entry, and the later blocks' reference
 holds **one** token of the 25 new words (he predicted fewer than ten).  So L1's 780 against 777 is the
 trigram moving 73 rows by chance, not vocabulary.
+
+## Plan X1p: train on the chain's own readings instead of a transcription (07:10; nothing run yet)
+
+**Why.**  X1 (training now) asks what eleven *transcribed* pages of a notebook give the recogniser.  The
+78 other pages of 1927 and the whole 1934 notebook have no transcription.  What the chain can always
+have is its own reading of the first pages.  A human reader who has worked through ten pages of a new
+notebook reads the eleventh better without anyone correcting him; X1p asks whether the recogniser does.
+
+**Material.**  `scripts/ms1927/chain_rows.py data/ms1927/C data/ms1927/align/chain_p1_11.jsonl`: the
+rows of page images 1-11 as arm C's two passes left them, every row with three or more words, no row
+chosen by a reference: 232 rows, 2,596 tokens.  (X1 has 202 rows, 2,170 words, placed by alignment
+to the transcription.)  On the 180 rows that stand in both sets, 283 of 2,125 words differ = 13.3 %
+(after the text pass alone it would be 19.2 %); 52 of the 232 rows have no aligned text at all (struck
+rows, insertions, rows the alignment left out).
+
+**Run.**  X1's command with the one `--extra` changed (`chain_p1_11.jsonl:1.0` in place of
+`train_p1_11.jsonl:1.0`), model `models/f2_joint_a1cp_p1r6z_s1`, same seed, 150 epochs; then
+`pipeline.py read` with the plain decoder (`lm_best_all_no27`) into `data/ms1927/X1p`.  Nothing of
+the 1927 transcription is in this model, so it is clean for every 1927 page.
+
+**Score.**  The ten later blocks as for X1 (1,420 words; arm C 777 errors; without blocks 12 and 14:
+364 of 848).  Blocks 1-10 are not a test (the model was trained on a reading of those rows).
+
+**Rule before the run.**  X1p is run only if X1 is at least 2 points better than arm C on the 1,420
+words (28 errors); if the transcription does not help this recipe, a noisy copy of it will not.
+
+**Expectation.**  Half of X1's gain or more (labels 13 % off on words, and the wrong words are the
+ones the recogniser most needs); less than a third would say that label noise at this level undoes
+the benefit and that only confident rows should be used.  If it holds, the next step is the cheap
+version over more pages: text pass only (10,000 reader tokens a page, labels 19 % off).
