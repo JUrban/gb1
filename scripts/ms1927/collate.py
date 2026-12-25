@@ -753,6 +753,30 @@ WHAT = dict(insert="added", delete="taken out", replace="read differently", stru
             move="moved", new="added", keep="checked and left")
 
 
+SECOND_FROM = 4          # symbols: from this length a formula that a second reader typed differently is printed as doubtful
+
+
+def second_reading_section(A):
+    """Lines for the page: what a second, independent reading of the formulas said (none if there was no such reading)."""
+    sr = A.get("second_formula_reading")
+    if not sr:
+        return []
+    cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
+    long_ = [t for t in A["tokens"] if not t["struck"] and t.get("second") is not None and len(fnorm(t["text"]) or ()) >= SECOND_FROM]
+    other = [t for t in long_ if not t["second"]["same"]]; extra = sr.get("formulas_only_the_second_reader_has") or []
+    out = [f"**The formulas, read a second time** ({sr['by']}; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed "
+           f"every formula of this page from the photograph without seeing the reading above.  Of the {len(long_)} formulas of {SECOND_FROM} or more symbols "
+           f"the two readings are the same, symbol for symbol, at {len(long_) - len(other)}"
+           + (f"; the other {len(other)} are printed as doubtful in the running text, and the second reading is given here." if other else ".")
+           + (f"  {len(extra)} formulas only the second reader has are listed below the table." if extra else ""), ""]
+    if other:
+        out += ["| row | first reading (printed) | second reading |", "|---|---|---|"]
+        out += [f"| l{t['row']:02d} | {cell(t['text'])} | {cell(t['second']['text']) if t['second']['text'] else 'no formula typed at this place'} |" for t in other] + [""]
+    if extra:
+        out += ["Only in the second reading: " + "; ".join(f"l{x['row']:02d} {cell(x['text'])}" for x in extra) + ".", ""]
+    return out
+
+
 def collated_text(tokens, word_at, struck=False):
     """The running text of a collated page.  A word of the earlier reading keeps its mark; a word or formula from the
     collator is printed plain from certainty 80, as `[…?]` below; an outline seen and not read is ⟨…⟩.  A word of the
@@ -771,6 +795,9 @@ def collated_text(tokens, word_at, struck=False):
         elif t.get("cert") is not None:
             sure = t["cert"] >= 80
             if x.startswith("$"):
+                second = t.get("second")                    # scripts/ms1927/formula_check.py
+                if second is not None and not second["same"] and len(fnorm(x) or ()) >= SECOND_FROM:
+                    sure = False                            # a second reader typed it otherwise, or typed none
                 piece = x if sure else f"[{x} ?]"
             elif not x.strip("?.,;:!()"):
                 piece = "⟨…⟩"
@@ -849,7 +876,7 @@ def cmd_edition(args):
                   f"they show in the running text there." if there else "")
                + (f"  The running text below also holds rows of {', '.join(link(x) for x in A['changed_by_the_collation_of'])}, taken in at the writer's mark, with the changes of that page's collation."
                   if A.get("changed_by_the_collation_of") else ""), "",
-               "| row | what | where | text | certainty | what the collator saw | |", "|---|---|---|---|---|---|---|"] + table + [""]
+               "| row | what | where | text | certainty | what the collator saw | |", "|---|---|---|---|---|---|---|"] + table + [""] + second_reading_section(A)
         path = f"{args.dir}/{e['file']}"; doc = open(path, encoding="utf-8").read()
         heading = HEADING.search(doc)
         if not heading:
@@ -874,6 +901,10 @@ def cmd_edition(args):
         open(path, "w", encoding="utf-8").write(head.rstrip("\n") + "\n\n" + "\n".join(sec) + "\n" + "\n".join(tail))
         e["collated"] = dict(applied=applied, formulas=fm, formula_marks_left=left, doubts=sum(v for (op, st), v in cnt.items() if st == "doubt only, not applied"),
                              not_placed=sum(v for (op, st), v in cnt.items() if st == "could not be placed"))
+        e.pop("formulas_second", None)
+        if A.get("second_formula_reading"):                      # scripts/ms1927/formula_check.py
+            lf = [t["second"]["same"] for t in A["tokens"] if not t["struck"] and t.get("second") is not None and len(fnorm(t["text"]) or ()) >= SECOND_FROM]
+            e["formulas_second"] = dict(by=A["second_formula_reading"]["by"], compared=len(lf), same=sum(lf), doubtful=len(lf) - sum(lf))
         # Keep the original denominator even when upgrading an already collated
         # manifest. The running text can include several tokens inside one formula.
         if all(k in e for k in "HMLU"):

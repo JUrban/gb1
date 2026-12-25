@@ -360,3 +360,28 @@ def test_inline_formula_is_opaque_to_strikes_and_spacing():
         assert extract("⟨…⟩ ~~aus~~ ⟨…⟩  .") == "⟨…⟩."
         assert extract("~~alles~~") == ""
         assert extract(r"$a\$  ~~b$ ~~weg~~ .") == r"$a\$  ~~b$."
+
+
+def test_a_long_formula_that_a_second_reader_typed_otherwise_is_printed_as_doubtful():
+    tok = lambda text, **kw: dict(dict(text=text, row=1, k=None, struck=False, cert=92), **kw)
+    same = tok("$(x)(A(x) \\to B(x))$", second=dict(text="$(x) (A(x) \\to B(x))$", same=True))
+    other = tok("$(x)(A(x) \\to B(x))$", second=dict(text="$(y)(A(y) \\to B(y))$", same=False))
+    none = tok("$(x)(A(x) \\to B(x))$", second=dict(text=None, same=False))
+    short = tok("$\\mathfrak{F}$", second=dict(text="$F$", same=False))
+    unread = tok("$(x)(A(x) \\to B(x))$")
+    text = lambda t: C.collated_text([t], lambda _: None)
+    assert text(same) == "$(x)(A(x) \\to B(x))$" and text(unread) == "$(x)(A(x) \\to B(x))$"
+    assert text(other) == "[$(x)(A(x) \\to B(x))$?]" and text(none) == "[$(x)(A(x) \\to B(x))$?]"
+    assert text(short) == "$\\mathfrak{F}$"              # a single capital: the second reader's alphabet is no evidence
+
+
+def test_the_second_reading_is_paired_with_the_first_row_by_row():
+    import formula_check as F
+    tok = lambda text, row, **kw: dict(dict(text=text, row=row, k=None, struck=False, cert=90), **kw)
+    first = [tok("wenn", 1), tok("$a + b = c$", 1), tok("und", 1), tok("$(x) A(x)$", 1), tok("$n'$", 2), tok("$a \\to b$", 3, struck=True)]
+    second = [tok("$(x) A(x)$", 1), tok("$a + b = d$", 1)][::-1] + [tok("$m$", 4)]
+    cnt, extra = F.compare(first, second, "P")
+    assert first[1]["second"] == dict(text="$a + b = d$", same=False) and first[3]["second"] == dict(text="$(x) A(x)$", same=True)
+    assert first[4]["second"] == dict(text=None, same=False) and "second" not in first[5] and "second" not in first[0]
+    assert extra == [dict(pg="P", row=4, text="$m$")] and cnt[("4-10", "same")] == 1 and cnt[("4-10", "different")] == 1
+

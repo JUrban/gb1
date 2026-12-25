@@ -8498,3 +8498,47 @@ of 1934 is read, as agreed with the adviser (`parallel.md`).
   (`scripts/ms1927/indicators.py`), as for the 72 pages of 1927, with the same expectations: text readers
   change 55 to 75 % of the rows; image readers list at least 80 % of the rows. The chain is frozen: no
   setting is changed for 1934, and nothing of 1934 is used to change it.
+
+## Second formula reading done on the 54 pages; H13 registered: what the agreement is worth on this notebook (25 Dec 2026, 21:01; H13 not run yet)
+
+**The run (H12's rule).** 27 Sonnet readers (`claude-sonnet-5-6`, two pages each, sheet
+`config/formula_reader.md`, packets of the collation without the collator's answers): **2,588,327 tokens,
+47.9k a page** (68.6k to 121.8k a reader), 1,612 tool calls, all 27 tool logs clean (`S/la/logcheck.py`:
+no path outside the own folder).  New code: `scripts/ms1927/formula_check.py` applies the second reading to
+the run's own lists, pairs the formulas of the two readings row by row and writes a field `second` on every
+formula of the collated lists; `collate.py edition` prints a formula of four or more symbols as doubtful
+when the second reader typed it otherwise or typed none, and lists both readings under the collator's table
+(two tests; 149 of 149 pass).
+
+| symbols | formulas of the collator on the 54 pages | the second reader has the same | another | none |
+|---|---|---|---|---|
+| 1 to 3 | 382 | 336 | 37 | 9 |
+| 4 to 10 | 338 | 282 (83 %) | 48 | 8 |
+| 11 or more | 314 | 226 (72 %) | 82 | 6 |
+
+68 formulas only the second reader has.  On the eight pages of 1929/30 the same pair of readers agreed at
+31 of 41 and 23 of 30: the same rates.
+
+**Against the draft on held-back blocks, in sums** (`S/h2/fsec.py`; the nine later blocks, which lie on
+pages of the edition; formulas the scorer pairs with a formula of the key).  Four or more symbols: the two
+readings agree at 26, and 19 of those are symbol for symbol as the draft has them (4 to 10 symbols: 18 of
+21; 11 or more: 1 of 5); they disagree at 3, and 2 of those are as the draft has them.  The seven agreed
+formulas that differ from the draft differ by two to four symbols each (22 symbols of 224 over the 26).
+So on this notebook the draft does not show agreement sorting right from wrong, on very few formulas.  On
+1929/30 I could look: there 13 of the 16 agreed formulas that differed from the finished transcription
+were its typing or its slips.  Here I may not look.
+
+**H13, design.**  One Opus judge is shown, for each formula of four or more symbols on those blocks where
+the collator's reading differs from the draft (7 agreed with the second reader, 1 not), the enlarged row
+with the rows above and below, the notation sheets, and two typed forms A and B: the draft's and the
+reading's, both written in the scorer's normal form so that no typing habit tells them apart, the order
+drawn by seed.  The judge says which the ink shows sign for sign: A, B, neither, or cannot tell.  Six
+controls: agreed formulas that equal the draft, set beside a copy in which the script has changed one
+letter or dropped one bracket.  Built and scored by script; I see sums only.
+**Expectation:** the controls are told apart at 5 of 6 or more (if not, the judge's answers count for
+nothing); of the 7 agreed formulas the ink shows the reading's form at 4 or more, as on 1929/30.
+**Rule:** the page note states both figures as measured in any case.  If the ink shows the reading's form
+at 4 or more of the 7, the note says that agreed formulas were right at about nine in ten on both
+manuscripts; if it shows the draft's at 4 or more, the note says three in four, and says that on this
+notebook two readers agreeing is weak evidence for a long formula.  Nothing in the chain changes either
+way; the mark stays as H12 set it.
