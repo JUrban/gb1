@@ -60,3 +60,20 @@ in total per candidate, agreeing language-only winner on both rows and no
 order dependence above 0.001 nat. Check the actual GPU path separately.
 This is a numerical and throughput test, with no change in HTR weights
 or choice of text benchmark.
+
+[Benchmark driver](prefix_trial.py) · [Experimental helper](prefix_trial.cpp)
+
+Keep this binary separate from the pipeline helper. For the timing test, use
+the same g++ flags and library paths as above, with the following replacement
+source and output. The driver fixes the order of the 40 forward readings and
+sends the same candidates through the new mode again in reverse order.
+On this host both timing passes share a machine with ongoing GPU and CPU jobs,
+bound to the same two cores. Load and the seven synthetic calls are outside
+the forward timing.
+
+```bash
+g++ -std=c++17 -O3 -Wall -Wextra -I"$L/include" -I"$L/ggml/include" "$D/prefix_trial.cpp" \
+  -L"$B" -Wl,-rpath,"$B" -lllama -o "$WORK/prefix-helper"
+python -B "$D/prefix_trial.py" --helper "$WORK/prefix-helper" --gguf "$GGUF" \
+  --source "$RUN/readings" --table "$DATA/lm/truecase_held.json" --out "$WORK/prefix-test"
+```
