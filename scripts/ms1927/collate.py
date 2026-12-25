@@ -464,17 +464,19 @@ def mixed_reading(pages, pagetoks, read_pages):
         for t in pagetoks[n]:
             if t["struck"]:
                 continue
+            # The words may be read here at a layout mark but photographed on another page.
+            inspected = (t.get("pg") or n) in read_pages
             for part in re.findall(r"\$[^$]*\$|[^$]+", t["text"]):
                 if part.startswith("$") and len(part) > 1:
                     f = fnorm(part)
                     if f:
-                        H.append(("m", tuple(f), part, n in read_pages))
+                        H.append(("m", tuple(f), part, inspected))
                 else:
                     for piece in re.split(r"(¤)", part):
                         if piece == "¤":
-                            H.append(("m", ("¤",), "¤", n in read_pages))
+                            H.append(("m", ("¤",), "¤", inspected))
                         else:
-                            H += [("w", w, w, n in read_pages) for w in S.words(piece)]
+                            H += [("w", w, w, inspected) for w in S.words(piece)]
     return H
 
 
@@ -579,12 +581,17 @@ def tally(b, ED, minc, verbose=False):
         for e in ED[n]:
             if e["op"] == "keep" or e["cert"] < minc:
                 continue
-            one = dict(B0); one.update({m: T for m, T in apply_pages({n: [e]})[0].items() if m in pg}); d = errs(b, one, "nocancel")[0] - c0
+            alone, _, placed = apply_pages({n: [e]})
+            # A source and its holder can belong to different blocks. Attribute the
+            # isolated effect once, in the block whose running text contains it.
+            if placed.get(e["src"], n) not in pg:
+                continue
+            one = dict(B0); one.update({m: T for m, T in alone.items() if m in pg}); d = errs(b, one, "nocancel")[0] - c0
             kinds[e["op"]]["repairs" if d < 0 else "breaks" if d > 0 else "no change in the count"] += 1
             fix += -d if d < 0 else 0; harm += d if d > 0 else 0
             if verbose and d:
                 notes.append(f"   [{'+' if d > 0 else ''}{d}] block {b} r{e['row']:02d} {e['op']} {e['where']} '{e['text'][:60]}' ({e['cert']}) {e['seen'][:90]}")
-    fs = formulas(b, A, set(read)); f = fs[0] if fs else {}
+    fs = formulas(b, A, set(ED)); f = fs[0] if fs else {}
     c = dict(e0=e0, e1=e1, N=N, c0=c0, c1=c1, Nc=Nc, fix=fix, harm=harm, pages=len(read), of=len(pg), fn=f.get("n", 0), fx=f.get("exact", 0), foff=f.get("off", 0),
              fun=f.get("unread", 0), falpha=f.get("alphabet", 0), fsym=f.get("symbols", 0), fwrong=f.get("wrong", 0), f1=f.get("off by 1", 0), f2=f.get("off by 2", 0), f3=f.get("off by 3 or more", 0),
              fextra=f.get("extra", 0), skipped=sum(nap.values()), skipped_moves=nap["move"],

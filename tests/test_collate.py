@@ -133,3 +133,39 @@ def test_what_was_added_to_words_goes_with_them_when_they_are_moved():
     assert [t["text"] for t in out] == ["kopf", "rest", "bleibt", "oben", "ist", "aber", "ersichtlich", "weg", "dazu"] and not sk
     out, sk = C.apply(T, E[:3] + [dict(E[3], where="2")], {0, 1, 2})                  # only word 2 moved: the word added before the row stays
     assert [t["text"] for t in out] == ["kopf", "ist", "aber", "rest", "bleibt", "oben", "ersichtlich", "weg", "dazu"] and not sk
+
+
+def test_mixed_coverage_follows_the_photographed_page_including_marks_and_words():
+    T = [dict(pg="B", row=2, k=1, text="eins¤", struck=False),
+         dict(pg="B", row=2, k=2, text="$x$", struck=False),
+         dict(row=3, k=1, text="zwei", struck=False)]
+    for pages, expected in [({"A"}, [False, False, False, True]), ({"B"}, [True, True, True, False]),
+                            ({"A", "B"}, [True]*4)]:
+        assert [x[3] for x in C.mixed_reading(["A"], {"A": T}, pages)] == expected
+
+
+def test_a_formula_in_another_block_is_scored_once_without_a_dummy_packet():
+    from unittest.mock import patch
+    with patch.object(C, "a", C.Ctx()), patch.object(C, "page_rows", return_value={1}):
+        a = C.a
+        a.run = a.lists_of = "synthetic"
+        a.names = ["A", "B"]
+        a.mapping = {"A": 1, "B": 2}
+        a.nums = [1, 2]
+        a.lists = {"A": [dict(pg="B", row=1, k=1, text="¤", struck=False)],
+                   "B": [dict(pg="B", row=2, k=1, text="eins", struck=False)]}
+        a.holders = {"B": ["A"]}
+        a.refnc = {1: "¤", 2: "eins"}
+        a.ref = [dict(page=n, text=a.refnc[n]) for n in a.nums]
+        a.fkey = {"1": [("m", "x")], "2": [("w", "eins")]}
+        assert C.tally(1, {"A": []}, 0)[0]["fn"] == 0
+        assert C.tally(1, {"B": []}, 0)[0]["fun"] == 1
+        for ED in ({"B": [edit(1, "formula", "1", "$x$")]},
+                   {"A": [], "B": [edit(1, "formula", "1", "$x$")]}):
+            first, a_kinds, _ = C.tally(1, ED, 0)
+            second, b_kinds, _ = C.tally(2, ED, 0)
+            assert first["fn"] == first["fx"] == 1
+            assert second["fn"] == 0
+            assert first["edits"] + second["edits"] == 1
+            assert sum(a_kinds["formula"].values()) == 1
+            assert sum(b_kinds["formula"].values()) == 0
