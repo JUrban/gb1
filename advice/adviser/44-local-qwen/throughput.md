@@ -62,7 +62,7 @@ RAM at 21:14:01 UTC, leaving the GPU process and its two requests
 running. The Linux resident-page check found **349,634,560 of
 349,634,560** token bytes and **15,360,348,160 of 15,360,348,160**
 per-layer bytes present. The GPU server's disk read counter remained
-at 7,587,917,824 bytes from 21:14:09 through 21:17:29 UTC. The CPU
+at 7,587,917,824 bytes from 21:14:34 through 21:23:44 UTC. The CPU
 comparison process continued to read the same GGUF. Over the same
 period GPU activity was frequently above 60 percent.
 
@@ -113,3 +113,32 @@ strict mapping validation and a fixed cap per invocation. I tested
 the live measurement and a one-second hold of one MiB, plus an
 eight-page temporary file with a simulated server exit. The latter
 verified both release and unchanged file bytes.
+
+### Ten minutes after the two ranges were resident
+
+[Five consecutive two-minute windows](sustained-counts.json) starting
+at server second 23050 cover 1,069.87 of 1,200 possible slot-seconds.
+Their combined estimate is **65.48 observed tokens per wall second**
+or 36.72 per covered slot-second. The individual wall rates were
+57.03, 68.53, 67.64, 69.56 and 64.66. The first is also the last
+window of the table above. This is one continuous run.
+
+For a separate machine check I sampled the R9700 busy percentage,
+the holder's Linux `VmLck` and the GPU server's `read_bytes` every
+five seconds from 21:14:09 through 21:24:09 UTC. Across 121 samples
+the median busy percentage was 67 (range 42 to 79) and the holder
+stayed at 15,341,780 KiB. I previously gave 21:14:09 as the start
+of a flat read counter. The complete series shows 112 KiB read by
+21:14:34 and another 12 KiB by 21:23:49. The total increase was
+124 KiB. This counter measures disk reads attributed to the process.
+It cannot tell which weights were read.
+
+At 21:20:34 UTC I also began protecting already resident parts of the
+separate CPU reader's weights with a memory guard. Do not treat the
+last windows as a test of the GPU holder alone. For a replication
+compare identical cached prompts, batch sizes and output lengths,
+and track other loads and disk reads in both conditions.
+
+```bash
+python -B "$D/throughput.py" "$PRIVATE/server.log" --start 23050 --width 120 --end 23650
+```
