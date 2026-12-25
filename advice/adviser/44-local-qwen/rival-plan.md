@@ -128,3 +128,54 @@ The two local run IDs are `q4-rival-text` and `q4-rival-image`.
 The order counts always A and always B mean the spelling changed
 when the options traded places. Only selecting the rival in both
 orders permits a substitution.
+
+## Result on 16 development pages
+
+**The image arm clears the threshold for a control experiment.**
+The unchanged Qwen draft had 188 errors on 545 tokens. With the
+image, the rule changed six scored rows and saved four errors.
+Text alone changed six too, with a net saving of one. The two arms
+changed just three of the same scored rows. [Full counts](rival-counts.json).
+
+| Rule | Errors on 97 rows | Helped | Harmed | Changed with no effect |
+|---|---:|---:|---:|---:|
+| Unchanged near-context reading | 188 | 0 | 0 | 0 |
+| More votes than draft | 192 | 2 | 6 | 10 |
+| Qwen text, both orders | 187 | 3 | 2 | 1 |
+| Qwen with the enlarged row, both orders | 184 | 5 | 1 | 0 |
+
+In physical run order (3–4, 26–28, 55–56, 60, 103–108, 114–115)
+text saved 0, 0, 0, 0, 1, 0 errors. With the image the savings
+were 1, 0, 0, 2, 1, 0. The image arm captured five of eight
+possible gains and incurred one of 33 possible harms. It just
+met the four-error threshold. The 184 errors tie the [distant
+continuation](next.md), a separate prior reading of the same data.
+
+| Decision over both orders, all 170 contests | Text | With image |
+|---|---:|---:|
+| Retain draft twice | 84 | 57 |
+| Select rival twice | 23 | 16 |
+| Abstain twice | 16 | 37 |
+| Abstain once | 27 | 43 |
+| Always A, so the spelling changed | 8 | 7 |
+| Always B, so the spelling changed | 12 | 10 |
+
+Across the 170 rows, 11 substitutions coincided. Presenting an
+image increased abstention in at least one order from 43 to 80.
+Changes in caution could explain the gain even if the reader
+never used the disputed strokes. Keep the image intervention
+experimental until an image of another row has been tested.
+
+The R9700 ran all 680 requests together in 2,482.7 seconds, with
+two workers, no retries and no failed replies. Summed request times
+were 1,993.90 seconds for text and 2,935.59 seconds with images.
+The respective prompt counts were 75,544 and 425,956, with 63,942
+and 88,244 generated tokens. These totals exclude the earlier
+generation of the drafts. Frozen replay matched all requests and
+the two separate run receipts cover the 340 replies in each arm.
+To compare your own aggregate output after replay use
+
+```bash
+python -B "$D/rival_eval.py" --data "$DATA" --source "$NEXT" --packet "$PACKET" --out "$PICKS" > "$PICKS/replay.log"
+sed -n '/^{$/,$p' "$PICKS/replay.log" | diff -u "$D/rival-counts.json" -
+```

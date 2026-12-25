@@ -1,0 +1,71 @@
+{
+  "arms": {
+    "text": {
+      "scores": {
+        "rows": 97,
+        "initial": 188,
+        "errors": 187,
+        "changed": 6,
+        "helped": 3,
+        "harmed": 2,
+        "neutral": 1,
+        "saved_by_run": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "order": {
+        "failed": 0,
+        "prompt_tokens": 75544,
+        "completion_tokens": 63942,
+        "seconds": 1993.9,
+        "one_unsure": 27,
+        "both_draft": 84,
+        "both_unsure": 16,
+        "both_rival": 23,
+        "always_B": 12,
+        "always_A": 8
+      },
+      "qualified": false
+    },
+    "image": {
+      "scores": {
+        "rows": 97,
+        "initial": 188,
+        "errors": 184,
+        "changed": 6,
+        "helped": 5,
+        "harmed": 1,
+        "neutral": 0,
+        "saved_by_run": [
+          1,
+          0,
+          0,
+          2,
+          1,
+          0
+        ]
+      },
+      "order": {
+        "failed": 0,
+        "prompt_tokens": 425956,
+        "completion_tokens": 88244,
+        "seconds": 2935.59,
+        "both_unsure": 37,
+        "one_unsure": 43,
+        "both_draft": 57,
+        "both_rival": 16,
+        "always_B": 10,
+        "always_A": 7
+      },
+      "qualified": true
+    }
+  },
+  "same_change": 11,
+  "same_change_scored": 3,
+  "retries": 0
+}

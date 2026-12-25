@@ -12,6 +12,8 @@ The optional `pipeline.py local` command runs prepared layout, text and image pa
 
 [H5 result](collation.md) · Qwen added three errors and the optical search added two. Even the best allowed insertion could save just four. [Plan](collation-plan.md) · [Independent check of rejected edits and formula coverage](h5-review.md)
 
+[One disputed word in both orders](rival-plan.md#result-on-16-development-pages) · Images reduced errors from 188 to 184. Text alone reached 187. A wrong-image control is due before adoption.
+
 [Optical choice between Qwen readings](optical.md) · Correct and rotated strips both yielded 185 errors. Distant context alone yielded 184.
 
 [Direct GGUF re-ranking](gguf-plan.md) · The transferred coefficients raised word errors from 76 to 79. [Proposed review selection](risk-plan.md) uses the frozen scores only.
