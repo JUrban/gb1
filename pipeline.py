@@ -111,22 +111,48 @@ def stage_read(man, out, model_path, lm_dir, dec_kw, workers=6):
          lines_of=lines_of, name_of=lambda p: p, blind=True)
 
 
-def stage_rescore(man, out, model_path):
+def stage_rescore(man, out, model_path, gguf=None):
     """Re-rank the 20 readings of every line with the local large language model (src/htr/rescore.py,
     weights from config/rescore.json), then refresh word positions and optical support of the changed lines."""
     cfg = f"{HERE}/config/rescore.json"
     names = [m["name"] for m in man if os.path.exists(f"{out}/readings/{m['name']}.json")]
-    todo = [n for n in names if "rescored" not in json.load(open(f"{out}/readings/{n}.json"))]
-    if not todo or not os.path.exists(cfg):
+    todo, prior, realign_pages = [], [], []
+    for name in names:
+        with open(f"{out}/readings/{name}.json", encoding="utf-8") as file:
+            item = json.load(file)
+        if "rescored" in item:
+            prior.append(item["rescored"])
+            if any(row.get("stale_positions") for row in item["lines"]):
+                realign_pages.append(name)
+        else:
+            todo.append(name)
+    if not names or not os.path.exists(cfg) or (not gguf and not (todo or realign_pages)):
         return
     from htr import rescore
     from htr.read_pages import realign
     c = json.load(open(cfg))
-    rescore.add_llm_scores(f"{out}/readings", todo, rescore.Scorer(), f"{out}/readings")
-    print("re-ranked best readings changed:", rescore.apply(f"{out}/readings", todo, c["gamma"], c["delta"]))
-    import gc, torch
-    gc.collect(); torch.cuda.empty_cache()
-    realign(f"{out}/readings", todo, model_path, img_of=lambda name, line: f"{out}/lines/{name}/l{line:02d}.png")
+    if gguf:
+        from htr.gguf import Scorer
+        if not all(x.get("backend") == "llama.cpp" for x in prior):
+            raise ValueError("A different ranker has already been applied. Use a fresh output directory")
+        with Scorer(cache=f"{out}/rank_gguf", **gguf) as reader:
+            if not all(x.get("reader_sha256") == reader.reader_sha256 and x.get("gamma") == c["gamma"]
+                       and x.get("delta") == c["delta"] for x in prior):
+                raise ValueError("Stored readings have different GGUF provenance or weights")
+            print("Experimental GGUF ranking uses transferred weights and unvalidated calibration.")
+            rescore.add_llm_scores(f"{out}/readings", todo, reader, f"{out}/readings")
+    elif todo:
+        if any(x.get("backend") == "llama.cpp" for x in prior):
+            raise ValueError("Use the original GGUF scorer or a fresh output directory")
+        rescore.add_llm_scores(f"{out}/readings", todo, rescore.Scorer(), f"{out}/readings")
+    if todo:
+        print("re-ranked best readings changed:", rescore.apply(f"{out}/readings", todo, c["gamma"], c["delta"]))
+    if realign_pages or todo:
+        import gc, torch
+        gc.collect()
+        torch.cuda.empty_cache()
+        realign(f"{out}/readings", realign_pages + todo, model_path,
+                img_of=lambda name, line: f"{out}/lines/{name}/l{line:02d}.png")
 
 
 def written_text(out, sub, name, cal, cache=None):
@@ -199,6 +225,9 @@ def stage_report(man, out, translate=False, cal_path=None, sub="readings"):
               "`⟨Wort?⟩` unreliable (< 0.3); `¤` formula region (formulas are not read)."
               + (" **No calibration file was found: the probabilities are the recogniser's raw scores and are over-confident.**" if cal.get("missing") else "") + "\n"]
         text = []
+        if R.get("rescored", {}).get("backend") == "llama.cpp":
+            md.append("**Experimental GGUF ranking.** The scoring weights were fitted on a different model. "
+                      "Treat these confidence marks as provisional.\n")
         if R.get("local_reader"):
             md.append("**Experimental local Qwen reading.** The marks use another reader's calibration. "
                       "Treat them as provisional until measured on local answers. "
@@ -456,6 +485,10 @@ def main():
     r.add_argument("--rescore", action="store_true", default=bool(D["rescore"]),
                    help="re-rank the 20 readings of a line with the local large language model (needs about 18 GiB of GPU memory); "
                         "the weights in config/rescore.json and the calibration must have been made for the recogniser in use")
+    r.add_argument("--rescore-gguf", metavar="MODEL", help="experimental local GGUF re-ranking using the configured coefficients")
+    r.add_argument("--gguf-helper", metavar="EXE", help="path to the local gguf-logprobs executable")
+    r.add_argument("--gguf-layers", type=int, default=0, help="layers to offload for GGUF ranking (default CPU)")
+    r.add_argument("--gguf-threads", type=int, default=12, help="GGUF ranking threads")
     r.add_argument("--no-rescore", action="store_true", help="never re-rank (the default with the current recogniser)")
     q = sub.add_parser("passes", help="the two reading passes on readings made by `read` (reports/corrector.md)",
                        description="layout: whole pages with numbered rows for a reader who records what is struck out and what belongs "
@@ -496,14 +529,21 @@ def main():
         else:
             stage_passes_apply(man, a.out, a.translate)
         return
+    if bool(a.rescore_gguf) != bool(a.gguf_helper):
+        ap.error("Use --rescore-gguf MODEL and --gguf-helper EXE together")
+    if a.rescore_gguf and (a.no_lm or a.no_rescore):
+        ap.error("GGUF ranking needs the decoder and cannot be combined with --no-lm or --no-rescore")
     photos = sorted(p for p in (glob.glob(os.path.join(a.photos, "*")) if os.path.isdir(a.photos) else glob.glob(a.photos))
                     if p.lower().endswith(IMG_EXT))
     print(f"{len(photos)} photographs")
     man = stage_pages(photos, a.out, a.single, a.rotate180); print("pages", len(man))
     stage_lines(man, a.out); print("lines done")
     stage_read(man, a.out, a.model, None if a.no_lm else a.lm, dict(alpha=a.alpha, beta=a.beta, beam=a.beam), a.workers); print("readings done")
-    if a.rescore and not a.no_rescore and not a.no_lm:
-        stage_rescore(man, a.out, a.model); print("re-ranking done")
+    if (a.rescore or a.rescore_gguf) and not a.no_rescore and not a.no_lm:
+        gguf = (dict(gguf=a.rescore_gguf, helper=a.gguf_helper, threads=a.gguf_threads, layers=a.gguf_layers)
+                if a.rescore_gguf else None)
+        stage_rescore(man, a.out, a.model, gguf)
+        print("re-ranking done")
     stage_report(man, a.out, a.translate, a.calibration); print("reports in", a.out)
 
 

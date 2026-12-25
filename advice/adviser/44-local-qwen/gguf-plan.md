@@ -11,3 +11,21 @@ Score the candidate's actual tokens under Qwen4 Q5_K_M. At each position take th
 ## Evaluation
 
 Use the original 61 clean lines and 420 reference tokens. Verify the 76 errors of the unmodified recogniser. Transfer the existing weights unchanged, 0.45 times the language-model log probability and a bonus of 3 per word, plus the decoder score. Follow existing rounding, retaining first order on ties. Compare to language score alone without the decoder or word bonus and to the best possible error by choosing a candidate separately on each reference row. Report errors, gains, harms, pages, gross word changes, timing and margins, including the number of near ties for the transferred combined score within 0.01 score units. No fitting. My prediction is that this transfer saves at least three absolute errors, but falls short of a six-error improvement. Require at least six fewer errors and more pages improved than harmed to try these same weights on a fresh development subset. The old expansion decision on the prompt-based trial remains closed. The best possible candidate is a diagnostic only.
+
+## Building the helper
+
+Use the [pinned llama.cpp build](runtime.md) at revision 5090ef2882aa8c665218b633b840ef48afd186c0, including its shared libraries. The client starts a private child process with a binary stdin stream of byte-counted prefix and continuation pairs. It requests every relevant output logit in a causal forward pass, without sampling. It does not expose a server. Scores in separate requests have separate model state. Here L points to the pinned source tree, B to its build's `bin` directory, WORK to a private directory and GGUF to the verified Q5_K_M file.
+
+```bash
+umask 077
+g++ -std=c++17 -O3 -Wall -Wextra -I"$L/include" -I"$L/ggml/include" scripts/gguf_logprobs.cpp \
+  -L"$B" -Wl,-rpath,"$B" -lllama -o "$WORK/gguf-logprobs"
+D=advice/adviser/44-local-qwen
+python -B "$D/rank_reader.py" --source "$RUN/readings" --table "$DATA/lm/truecase_held.json" \
+  --gguf "$GGUF" --helper "$WORK/gguf-logprobs" --out "$RANK"
+sha256sum "$RANK/frozen.json" > "$RANK/answers.sha256"
+```
+
+The optional pipeline interface for a fresh run is `python pipeline.py read --photos DIR --out NEW --rescore-gguf "$GGUF" --gguf-helper "$WORK/gguf-logprobs"`. The device default for this extra model is CPU, with 12 threads. Give `--gguf-layers 99` for full HIP offload only when the GPU has room. A running llama-server holds a separate copy. Give each configuration its own output directory. Successful ranking refreshes the optical positions of changed lines. The former Transformers path remains available, and no default changes. Transfer of the historical calibration to these scores is untested.
+
+The helper handles a maximum of 1,024 input tokens including the prefix and all but the final continuation token. The final token receives its probability from the preceding position. Longer inputs fail explicitly. The cache stores digests, token counts and summed probabilities, with model and helper hashes in `rank_gguf/reader.json`. The library build and driver version should also be recorded separately since a binary hash cannot identify a dynamically loaded library. Replay uses `htr.gguf.Scorer.replay` without executing the helper.

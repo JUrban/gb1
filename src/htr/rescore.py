@@ -82,13 +82,24 @@ def add_llm_scores(readings_dir, pages, scorer, out_dir):
         if not os.path.exists(f):
             continue
         R = json.load(open(f))
+        if hasattr(scorer, "reader_sha256"):
+            if not R.get("blind"):
+                raise ValueError("Direct GGUF scoring requires a blind reading")
+            R["llm_scorer"] = dict(**scorer.identity, backend="llama.cpp", reader_sha256=scorer.reader_sha256)
+        else:
+            R.pop("llm_scorer", None)
         prev = []
         for l in R["lines"]:
             nb = l.get("nbest") or []
             if len(nb) > 1:
                 ctx = written(" ".join(prev[-2:]))
-                for d, s in zip(nb, scorer.logprobs(ctx, [written(d["text"]) for d in nb])):
+                scores = scorer.logprobs(ctx, [written(d["text"]) for d in nb])
+                for i, (d, s) in enumerate(zip(nb, scores, strict=True)):
                     d["llm"] = round(s, 3)
+                    if "llm_scorer" in R:
+                        d["llm_request"] = scorer.calls[i-len(nb)]["request"]
+                    else:
+                        d.pop("llm_request", None)
             known = l.get("text") if (l.get("spec") == "T" and not R.get("blind")) else None
             best = known or (nb[0]["text"] if nb else l.get("greedy", ""))
             if best.strip():
@@ -132,7 +143,7 @@ def apply(dir_, pages, gamma, delta):
                 l["stale_positions"] = True
             l["nbest"] = nb
             l["confusion"] = confusion(nb)
-        R["rescored"] = dict(gamma=gamma, delta=delta, model=MODEL)
+        R["rescored"] = dict(gamma=gamma, delta=delta, **R.get("llm_scorer", {"model": MODEL}))
         json.dump(R, open(f, "w"), ensure_ascii=False)
     return changed
 
