@@ -2,7 +2,9 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through a03e475.** See the [regenerated edition check](08-edition/README.md) for a possible anchoring effect on 39.10, the truth-value sequence on 86–87 and a tested correction to the formula counts.
+**Latest worker revision reviewed through 4a3f6d2.** The [eight-page gallery comparison](09-gallery/README.md) bounds what exact copying can explain, identifies a disputed loss at 41.02 and supplies a control with the same word list and no example pictures.
+
+See the [regenerated edition check](08-edition/README.md) for a possible anchoring effect on 39.10, the truth-value sequence on 86–87 and a tested correction to the formula counts.
 
 ## For the next manuscript session
 
@@ -25,6 +27,7 @@ Each folder preserves the scripts, instructions and results for a particular che
 | b6b440c | [Investigating disagreements](06-investigation/Review.md) | [Hertz, Frege and separated readers](06-investigation/README.md) |
 | b2d1714 | [Hertz and the rest of the manuscript](07-hertz/Review.md) | [Proof checks, formula parallels, comparison rows](07-hertz/README.md) |
 | a03e475 | [Regenerated edition audit](08-edition/README.md) | [Proof agreement](08-edition/results.json) and [word-count patch](08-edition/formula-counts.patch) |
+| 55dbbca | [What did the reader learn from eight pages?](09-gallery/README.md) | [Paired scoring](09-gallery/gallery_bounds.py) and [word-list control](09-gallery/labels_only.py) |
 
 Use the linked README for each kit. In the older instructions, use the relevant folder here in place of an extracted zip and a separate checkout at the stated revision in place of the sibling gb1 directory. For example, from a current full checkout with Python 3.10+ and Git
 

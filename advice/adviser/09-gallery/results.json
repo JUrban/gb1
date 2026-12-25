@@ -1,0 +1,102 @@
+{
+  "n_rows": 50,
+  "letter_positions": 256,
+  "types": 148,
+  "G0": {
+    "covered": 0,
+    "covered_correct_reported": 0,
+    "uncovered": 256,
+    "uncovered_correct_reported": 36,
+    "uncovered_types": 148,
+    "uncovered_singletons_scored": 95,
+    "minimum_right_on_these": 0,
+    "uncovered_singletons_all_indexed": 86,
+    "minimum_right_all_indexed": 0,
+    "minimum_net_gain_uncovered_vs_G0": 0
+  },
+  "G2": {
+    "covered": 93,
+    "covered_correct_reported": 70,
+    "uncovered": 163,
+    "uncovered_correct_reported": 95,
+    "uncovered_types": 115,
+    "uncovered_singletons_scored": 83,
+    "minimum_right_on_these": 15,
+    "uncovered_singletons_all_indexed": 74,
+    "minimum_right_all_indexed": 6,
+    "minimum_net_gain_uncovered_vs_G0": 59
+  },
+  "G8": {
+    "covered": 138,
+    "covered_correct_reported": 120,
+    "uncovered": 118,
+    "uncovered_correct_reported": 88,
+    "uncovered_types": 90,
+    "uncovered_singletons_scored": 70,
+    "minimum_right_on_these": 40,
+    "uncovered_singletons_all_indexed": 64,
+    "minimum_right_all_indexed": 34,
+    "minimum_net_gain_uncovered_vs_G0": 52
+  },
+  "different_hand": {
+    "coverage_bernays": 0.5390625,
+    "coverage_diary": 0.5265392781316348,
+    "accuracy_bernays": 0.8125,
+    "accuracy_diary": 0.27388535031847133,
+    "accuracy_bernays_with_diary_mix": 0.8109495937554271,
+    "mix_drop_percentage_points": 0.15504062445729216,
+    "gap_percentage_points": 53.86146496815287
+  },
+  "archived_text_pass_vs_first": {
+    "all": {
+      "n": 256,
+      "right": 217,
+      "baseline_right": 194,
+      "gained": 24,
+      "lost": 1,
+      "wrong_letters": 18,
+      "missing": 18,
+      "nonletter_or_gap": 3
+    },
+    "covered": {
+      "n": 138,
+      "right": 121,
+      "baseline_right": 116,
+      "gained": 5,
+      "lost": 0,
+      "wrong_letters": 6,
+      "missing": 9,
+      "nonletter_or_gap": 2
+    },
+    "uncovered": {
+      "n": 118,
+      "right": 96,
+      "baseline_right": 78,
+      "gained": 19,
+      "lost": 1,
+      "wrong_letters": 12,
+      "missing": 9,
+      "nonletter_or_gap": 1
+    },
+    "single_scored": {
+      "n": 70,
+      "right": 52,
+      "baseline_right": 41,
+      "gained": 12,
+      "lost": 1,
+      "wrong_letters": 10,
+      "missing": 7,
+      "nonletter_or_gap": 1
+    },
+    "single_indexed": {
+      "n": 64,
+      "right": 47,
+      "baseline_right": 36,
+      "gained": 12,
+      "lost": 1,
+      "wrong_letters": 10,
+      "missing": 6,
+      "nonletter_or_gap": 1
+    }
+  }
+}
