@@ -6506,3 +6506,33 @@ whole and kept by this presentation 18 (69 %), others 10.  No rule is made from 
 the only pages off the development set that have a transcription and the chain's full reading, and a
 rule fitted to them could not be tested.  What can be done without a new measurement is on the side of
 presentation: the page files print H and M alike although M words are wrong twice as often.
+
+## Plan W1: the running text of a page in the writer's order (13:41; free: code only)
+
+**Found while measuring the marks.**  Each page file ends with "Running German text", the thing a reader
+reads first.  `stage_report` builds it from the rows in the order of the row finder, with nothing of the
+layout record applied: struck rows are in it, insertions stand where they were written, text for another
+page stays on the wrong page.  The layout section above it has the writer's order, with struck words
+marked; the presentation that scores best (layout applied, struck text left out: `SUB_layout_survive`)
+is printed nowhere.  Measured, the same readings in the three presentations:
+
+| | blocks 1-10 | six later blocks |
+|---|---|---|
+| rows in the row finder's order (the running text as printed today) | 22.9 % | 45.1 % |
+| layout applied, struck text kept | 15.8 % | 24.0 % |
+| layout applied, struck text left out | 14.7 % | 21.4 % |
+
+So the published pages give their reader a running text about twice as wrong as the chain's result.
+
+**Change.**  `stage_report` builds the running text (and with it the translation) from the
+`SUB_layout_survive` reading when the page has a layout record: rows in the writer's order, every word
+traced through `layout_sources` to the row it was read in, so that it keeps its mark (`[Wort?]`, or left
+out as unread).  If a traced word is not the word that stands at that place in the reading (a stale
+record), the page falls back to today's text and says so.  The line-by-line list and the layout section
+stay as they are.
+
+**Check, before the published pages are touched.**  Reports regenerated for scratch copies of the two
+measured runs (LAY, C10_TL2); the running text of each page file scored with `score1927.py`.
+**Expectation:** within half a point of 14.7 % and 21.4 % (the difference being the few words left out
+as unread).  **Rule:** inside that and all tests passing: N20's reports are regenerated from its unchanged
+readings and the twenty pages republished; outside: not published, cause found first.
