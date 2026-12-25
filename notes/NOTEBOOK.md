@@ -8344,3 +8344,41 @@ only the draft's 5 to 10, both 15 to 20; controls: at most 2 of 20 "only the cha
 text-only pass for endings is built and tried on the development blocks; if it is 5 or fewer, endings
 are not where the chain errs and no pass is built. In either case the count goes into the table of
 section 2h, and the edition's README says how endings are treated.
+
+### 25 Dec 2026, 20:36: H11 result: at the ending-only places the draft's form is mostly not possible German
+
+Two Opus judges, text only (73,523 tokens together; logs clean). The passages were rebuilt with punctuation
+and formula marks from the token lists before the run (the plain ones had neither); 17 controls on the
+held-back sheet instead of the registered 20 (no more suitable words among the places both agree on).
+
+| | development blocks (H1's 36 "ending" places) | held-back blocks (43 places) |
+|---|---|---|
+| only the chain's form is possible | 24 (23 at certainty 80+) | **31** (30) |
+| only the draft's form | 2 (2) | **4** (4) |
+| both | 10 | 8 |
+| controls: only the true form / only the changed form | 15 / 0 | 16 / 1 (below 80) |
+
+Held-back, against the verdicts of the judges of the ink: where the ink was said to show the chain's form
+(22): grammar chain 15, both 5, draft 2; the draft's form (6): chain 4, both 1, draft 1; **not shown (15):
+chain 12, both 2, draft 1**.
+
+*Against what I wrote before:* I expected 12 to 20 for the chain and 5 to 10 for the draft; it is 31 and
+4. The development answers, which I may read, show why: the draft leaves endings as the shorthand has
+them or abbreviates ("in jede zahlenmenge gibt es", "die wesentliche mathematische gedanke … konnten",
+"folg", "is", "von zwei verschiedene zahlen"); it is a working draft, not a text. The two places for the
+draft there are real errors of the chain's mood or infinitive (gewinne for gewinnt, sein for sei).
+*Rule:* 4 is under 5: endings are not where the chain errs; no pass for endings is built.
+*Caution:* the passage is the chain's reading, so where the chain misread a neighbouring word its ending
+agrees with its own mistake; and the chain's text pass is a model of the judge's kind. The controls
+(31 of 32) say the judge can tell a true ending from a changed one; they do not test that caution.
+
+*What it does to the sums of section 2h.* Of the 20 places the ink left open, 15 are endings by this
+rule, and grammar gives 12 of them to the chain, 1 to the draft. The upper figure for the chain's own
+errors (56 of 1,812) took all 20 as possibly the chain's: with these 12 out it is 44 (2.4 %); the lower
+figure stays 31 (1.7 %). Three kinds of evidence now point the same way: judges of the ink (1927),
+grammar without ink (1927 endings), and a finished transcription (1929/30: at most 7 to 10 of 361, 2 to
+3 %). None is a person who reads the script.
+
+Adviser's cc79e0f read: their reconstruction gives the same 361 words (97, 70, 117, 77) and the same ten
+edits between the two orders of page 53; their table puts the archived image reader at 32 and Qwen 2048
+at 45 of 361 in the transcription's order, against 29 here before the layout step. Nothing to add.

@@ -118,6 +118,12 @@ little: at the places the judges put on this reading the word carried a doubt ma
 against one word in fifty overall, and since 25 December a word that the image reader looked at and called
 unsure is printed as doubtful whatever its class.
 
+**Endings.**  The shorthand often does not write the ending of a word.  This edition prints the ending
+that the sentence asks for; the working transcription mostly leaves the word as the outline has it.  43 of
+the 142 places where the two have different words differ in the ending only, and a judge of the grammar
+who saw no image found this reading's form the only possible one at 31 of them, the transcription's at 4
+(`reports/ms1927.md`, section 2h).  A printed ending is therefore the editor's, not the writer's ink.
+
 **Against a finished transcription.**  The 1929/30 manuscript has one.  On four of its pages that no stage of
 the chain had seen, the chain as used here differs at 18 of 361 words (5 %); looked at one by one, 4 are
 misread or missing words, 6 are endings, 8 are word division or typing.  Of 38 formulas 30 are right, 3
