@@ -16,9 +16,10 @@ step of the pipeline (`passes`).
 
 ```
 python pipeline.py read   --photos FOLDER --out OUT [--translate]       # photographs -> readings, reports
-python pipeline.py passes text  --out OUT                               # material for the reader of the text
+python pipeline.py passes layout --out OUT                              # material for the reader of the page layout
+python pipeline.py passes text  --out OUT                               # material for the reader of the text (writer's order if there is a layout record)
 python pipeline.py passes look  --out OUT --gallery GALLERY             # material for the reader of the images
-python pipeline.py passes apply --out OUT [--translate]                 # corrected readings, reports rewritten
+python pipeline.py passes apply --out OUT [--translate]                 # corrected readings, layout record applied, reports rewritten
 ```
 
 | stage | output | what happens |
@@ -40,9 +41,9 @@ with an `INSTRUCTIONS.md` that says what the reader gets and what answer file it
 
 | step | folder | the reader sees | the reader writes |
 |---|---|---|---|
-| `passes text` | `OUT/passes/text` | per row: the raw reading, the first reading, up to eight alternatives; the whole page as context | per row a strict correction (supported by the alternatives or the raw reading) and a best guess |
-| `passes look` | `OUT/passes/look` | the page text after the text pass; colour crops of the rows (sheets of five and single rows); a gallery of labelled outlines of the same hand | per row the final reading, each change with what was seen and a certainty |
 | `passes layout` | `OUT/passes/layout` | each page whole, rows framed and numbered, the halves enlarged, the row strips; the current reading as numbered words | per page what is struck out, which rows or words are insertions or pieces of another row and where they are read, blocks for other pages, the writer's page number |
+| `passes text` | `OUT/passes/text` | per row: the raw reading, the first reading, up to eight alternatives; the whole page as context; with a layout record the rows in the writer's order, each with a note on what the record knows | per row a strict correction (supported by the alternatives or the raw reading) and a best guess |
+| `passes look` | `OUT/passes/look` | the page text after the text pass; colour crops of the rows (sheets of five and single rows); a gallery of labelled outlines of the same hand | per row the final reading, each change with what was seen and a certainty |
 | `passes apply` | `OUT/readings_corrected`, `OUT/readings_corrected_layout_*`, `OUT/<page>.md` | - | - (merges the answers, attaches confidences from the passes' own calibration on folds, applies the layout record, rewrites the reports) |
 
 Pages are numbered 001, 002, ... in the order of `OUT/pages.json`; `OUT/passes/pages.json` maps the numbers
@@ -75,8 +76,8 @@ three to four errors in a thousand words.  Keeping the image pass only on the fi
 the text reader was least sure of a change gives a little over half of the image pass's gain.  What was
 tried to make the chain learn the notebook from its eleven transcribed pages and did not help: their text
 in the decoder, and a sheet of the recogniser's observed confusions for the text reader.  **Layout step** (`pipeline.py passes layout --out OUT`, then `passes apply` again; instruction
-`config/layout.md`, code `scripts/layout_pass.py`; it can follow the reading passes or stand alone on the
-first readings).  A reader gets every page whole, with the rows framed and numbered and the
+`config/layout.md`, code `scripts/layout_pass.py`; it comes before the reading passes, and can also follow
+them or stand alone on the first readings).  A reader gets every page whole, with the rows framed and numbered and the
 current reading as numbered words, and records what is struck out, which rows or words are insertions and
 where they are to be read, which frames are pieces of another row's line, which blocks belong to another
 page, and the writer's page number.  `apply` writes the same words in four presentations
@@ -85,7 +86,11 @@ written ~~so~~) and adds a section "The page as written" to each page report.  T
 reading it was made for: `apply` warns when the rows have changed since, and
 `scripts/layout_pass.py carry RUN NEW_OUT --from OLD_OUT --sub SUB` re-addresses a record to another
 reading of the same rows (same frames; word positions through an alignment of the two readings), so a
-page's layout is read once.  On 1927 it removes a
+page's layout is read once; `passes text` and `passes apply` do this by themselves.  **With a record, the
+text reader gets the rows in the writer's order** (`scripts/layout_text.py`, `config/corrector_order.md`:
+every row once, where it is read, a block for another page on that page): on nine reworked 1927 pages
+329 word errors against 349, 355 and 353 for three runs in page order (1,112 words, layout step applied
+in all; `reports/ms1927.md`, section 2c).  On 1927 it removes a
 third of the chain's errors on the reworked pages and little on pages without insertions
 (`reports/ms1927.md`, section 2c).
 

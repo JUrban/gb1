@@ -5247,3 +5247,15 @@ image -> apply (record carried to the final reading).  To do: (1) build it into 
 *corrected* reading; in the new order the layout reader is shown the recogniser's first reading.  Plan
 for that test follows before it is run.  (3) Whether the image pass gains from the order too is open;
 its sheets are per page and its reader sees the ink, so I expect less.
+
+## The new order in `pipeline.py` (08:16)
+
+`passes text` looks for a layout record (`OUT/passes/layout/answers`), carries it to the first readings
+if it was made on another reading, and then writes the page files in the writer's order
+(`layout_text.make`); otherwise as before.  `passes look` and `passes apply` sort the answers back to
+their pages first (`OUT/passes/text_routed`); `passes apply` carries the record to the reading it
+applies it to (`OUT/passes/layout_on_SUB`).  Tests for sorting back and for the carry on files; 69/69.
+End to end on a fresh run folder (`data/ms1927/C10_TL2`: `passes layout`, the nine carried records put
+in as its answers, `passes text`, the reader's answers, `passes apply`): the page files and the
+instruction are byte for byte what the reader had, and the blocks score 51 | 91 45 78 33 60 22, 329 / 207
+(struck words removed 301 / 207), the figures of the hand-run arm.  `reports/pipeline.md` updated.
