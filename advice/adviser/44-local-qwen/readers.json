@@ -145,5 +145,10 @@
     "model": "cv/a1_f2/last.pt",
     "language_model": "cv/lmb_f2",
     "checkpoint_on_disk_sha256": "1879f7e513fbef92da01df1e46d3e1266e2a38b235d31684ed60a1763b56ee08"
+  },
+  "forward-rank-control": {
+    "model": "frozen Qwen4 choices",
+    "protocol": "exact rank permutation by page and list size",
+    "inference": false
   }
 }
