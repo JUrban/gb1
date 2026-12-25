@@ -200,9 +200,28 @@ With punctuation and case ignored (the eye does not follow the transcription's p
 6. Rows shown one by one, without their page, are read much worse (31–35 % on 14 rows of the *abundant*
    test, `reports/investigation.md`): the page is part of what such a reader reads with.
 
-What this says about the question: the larger part of the reading can be done by a reader that brings its
-knowledge of the script, the language and the subject and gets only about a thousand labelled outlines of
-the hand.  How few outlines suffice has not been measured yet.
+### How many labelled outlines it needs
+
+Pages 41–43 (285 words) read four times with the same sheets and instructions and a different key to the
+hand; one run each, plan in the notebook before the runs.
+
+| key to the hand | spellings | word errors (punctuation ignored) | right: word in the gallery | right: word not in the gallery |
+|---|---|---|---|---|
+| none: the rules of the script only | 0 | 81.1 % (212 outlines left open) | – | 14 % |
+| 2 transcribed pages | 129 | 37.2 % | 75 % | 58 % |
+| 8 transcribed pages | 273 | 18.9 % | 87 % | 75 % |
+| 78 transcribed pages | 979 | 16.1 % | 88 % | 71 % |
+| trained recogniser A1 + language model | – | 26.0 % | | (never seen in training: 39 %) |
+
+Without labelled outlines the reader cannot read the hand, and it says so instead of inventing a page.  Two
+pages bring it to 37 %, eight pages to 19 %, below the recogniser that was trained on all pages outside the
+fold and 49,000 diary lines; the remaining seventy pages add about three points, which three pages cannot
+secure.  With eight pages it reads three of four words for which it has no example: it reads from the signs,
+which is the transfer the recogniser lacks.
+
+What this says about the question: most of the reading can be done by a reader that brings the script, the
+language and the subject and gets a few hundred labelled outlines of the hand, about eight transcribed
+pages.  Not yet tested on another hand; the Faulhaber and Schmitt check lines would allow that.
 
 ## Confidence of a corrected word
 

@@ -68,7 +68,8 @@ Working notes with every experiment, dead end and decision are in
 * **25 Dec 2026: how much of the reading needs training on this hand?**  A reader that was never trained on
   it and gets only the row images of a page and about a thousand labelled outlines reads at 17 % word error
   (punctuation ignored) on two sets of pages; the trained recogniser has 31 % and 26 % there, and the two
-  make different mistakes.  As a second witness it helps the text pass (−2 to −5 points) but adds little
+  make different mistakes.  The labelled outlines of eight transcribed pages are enough for that (19 % on
+  three pages; 37 % with two pages; 81 % with none).  As a second witness it helps the text pass (−2 to −5 points) but adds little
   once the look-again pass is there, so the edition keeps the two-pass chain (`reports/corrector.md`,
   section "A reader without training on this hand").  A case study of the method on one word:
   the transcription's *evident* on pages 37–40 is Hertz's *abundant* (`reports/investigation.md`).

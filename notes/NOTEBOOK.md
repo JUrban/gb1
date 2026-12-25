@@ -3249,3 +3249,40 @@ Look-again pass: seven Opus readers (18, 13, 11, 9, 12, 10, 11 pages; 96 to 105 
 gallery of all transcribed pages except the test pages (1,171 spellings), `config/look_again_known.md`.
 Running.
 
+## Eight transcribed pages are enough for the untrained reader to pass the trained recogniser (25 Dec, 02:24)
+
+Plan of 02:17 carried out: pages 41-43 (50 scored rows, 291 tokens, 285 words), same sheets, same
+instructions, one Opus reader per arm (58, 62, 92 tool calls; 124,000, 145,000, 165,000 tokens; logs clean).
+
+| key to the hand | spellings / crops | as scored | punctuation ignored | outlines left open (75 rows) |
+|---|---|---|---|---|
+| none (rules of the script only) | 0 | 273 = 93.8 % | 231 = 81.1 % | 212 |
+| 2 transcribed pages (3, 5) | 129 / 172 | 130 = 44.7 % | 106 = 37.2 % | 56 |
+| 8 transcribed pages (3, 5-11) | 273 / 459 | 67 = 23.0 % | 54 = 18.9 % | 17 |
+| 78 pages (all outside the fold) | 979 / 1,790 | 63 = 21.6 % | 46 = 16.1 % | 12 |
+| trained recogniser A1 + LM (for comparison) | all transcribed pages outside the fold + 49,000 diary lines | 84 = 28.9 % | 74 = 26.0 % | |
+
+Right words by whether the word has an example in the arm's gallery (letter words; punctuation ignored):
+
+| key | word in the gallery | word not in the gallery |
+|---|---|---|
+| none | - | 36 of 256 = 14 % |
+| 2 pages | 70 of 93 = 75 % | 95 of 163 = 58 % |
+| 8 pages | 120 of 138 = 87 % | 88 of 118 = 75 % |
+| 78 pages | 185 of 211 = 88 % | 32 of 45 = 71 % |
+
+1. Without any labelled outline of this hand the reader reads next to nothing and says so (212 gaps): the
+   rules of the script and knowledge of the subject do not open the hand.  The reader does not hallucinate a
+   page; it leaves it open.
+2. The curve is steep at the start and flat after: 81 % -> 37 % with two pages, -> 19 % with eight, -> 16 %
+   with seventy-eight.  Three pages are a small sample (10 words = 3.5 points): the last step is within
+   noise, the first two are not.
+3. With eight pages the reader gets three of four words right for which it has **no** example (75 %; the
+   recogniser, trained on all pages outside the fold, has 39 % on words it has not seen in training on these
+   pages): it reads new words from their signs, which is the transfer the recogniser lacks.
+4. So for a new hand: transcribe about eight pages, cut the outlines (the word bank was cut by the
+   recogniser's alignment here; for a new hand without a recogniser that step needs another aligner or a
+   person marking words), and this reader is at the level that here took a trained network 100 pages and
+   49,000 lines of another hand.  Not tested: another hand.  The check lines of Faulhaber and Schmitt with
+   their transcriptions would allow that test without new data.
+
