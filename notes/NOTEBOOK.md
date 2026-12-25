@@ -4326,3 +4326,64 @@ Scored exactly as arm P (`S/ms1927_C_after.sh`).
 * X1 started by itself at 06:27 (A1c's recipe + the 202 aligned rows of pages 1-11); arm C's 777 / 1,420
   on blocks 12, 13, 14, 16, 20, 21, 78, 90, 91, 104 is the figure it has to beat (expectation written
   before: 3 to 8 points).
+
+## 1927: the recogniser as second witness is as good as a second image reader (exploratory, part 1; 06:35)
+
+Plan of 04:37, part 1.  Pages 13, 20, 21, 90 (575 reference words).  A = the image reading G0, B = arm C's
+first reading with its letters before the dictionary and its weak words, named as the network's;
+`scripts/eye2.py`, `config/look_two.md` unchanged; the order of A and B swapped on one page of each
+reader.  Two Opus readers (158k and 153k tokens, 56 and 52 tool calls, logs clean), 3 outlines left open.
+
+| 575 reference words | word errors | not found |
+|---|---|---|
+| recogniser, arm C | 222 = 38.6 % | 157 = 27.3 % |
+| image reading G0 | 149 = 25.9 % | 101 = 17.6 % |
+| second look, two image readings (04:28) | 125 = 21.7 % | 72 = 12.5 % |
+| **second look, image reading + recogniser** | **119 = 20.7 %** | **69 = 12.0 %** |
+
+Per block (errors): 13: 39/144, 20: 48/203, 21: 27/126, 90: 5/102 (two image readings: 45, 52, 23, 5).
+**Expectation (11-15 % not found; "about as good a second witness as a second reader"): met.**  A page
+costs one image reading (80k tokens) and the second look (78k) in place of two readings and the second
+look (235k).  The reader followed the image reader on 57 of 104 rows, the network on 3, took both on 16,
+mixed them on 15 and wrote its own on 13: the network decides little by itself, but its letters and its
+never skipping ink make the reader look again.
+
+What it did not repair: the two passages every reader passed over.  The end of the heading of page 20 is
+still missing (the network had only two of its words), and of the balloon on page 21 the reader now has a
+line more but not the clause.  Ink that no witness names stays unread; that is the other worker's point
+(kit 15), and the blind check of six flagged rows is running.
+
+Part 2 (pages 1-11, A = arm E's reading, B = arm C) started at once with the same instructions, six Opus
+readers; the three image readers of the planned pass run at the same time on their own copy.
+
+**Text pass alone on arm C** (interim figure; one Opus reader, 115k tokens, 9 tool calls, log clean; 199
+of 300 rows changed): blocks 1-10 **602 / 2,209 = 27.3 %** (first reading 37.7 %), not found 401 = 18.2 %
+(28.1 %); blocks 1-4 290 / 1,108 = 26.2 %.  Kept as `data/ms1927/C/readings_text`.
+
+## The "stopped too soon" screen on pages not yet seen: it finds deletions (06:36)
+
+Addition to the exploratory plan (entry on kits 13-15, 05:14), run as written.  Rule of the other worker's
+kit 15 on pages 1-11: arm C's first reading has four or more words beyond the image-only reader's (arm E).
+**6 flags on 300 rows** (10 with a rule of three).  The six flagged rows and six rows drawn with seed 15
+from the unflagged rows of four words or more went, each with the rows above and below, to one fresh Opus
+reader with the 1929/30 gallery and no reading of anyone (36 rows; 202k tokens, 52 tool calls, log clean),
+asked for the reading, whether ink is struck out, where the row ends and whether ink belongs to a
+neighbouring row.
+
+| | rows | what they are, by the fresh reader | errors, fresh reading in place of arm E's | not found |
+|---|---|---|---|---|
+| flagged | 6 | 3 struck out wholly, 1 struck out from 28 % on, 1 a row ending at 26 % whose strip holds a framed insertion of its neighbours, 1 a full row with one open outline | 0 | +2 |
+| control | 6 | 2 plain, 4 with one outline struck | -1 | -1 |
+
+**None of the six flags is text the image reader passed over.**  Expectation ("at most a third are
+passed-over text ... the fresh reader gains words on those; nothing on the controls"): the first half
+holds trivially, the gain did not come (two words lost on the flagged rows, one gained on the controls).
+With the four pages of that entry: 10 flags on 404 rows, 1 passed-over passage, 7 deletions, 1 insertion of a
+neighbour, 1 long row.  The rule is a detector of struck-out rows, on which the recogniser writes words and
+the image reader rightly writes nothing; as a queue for rereading it is not worth a reader.  The two
+passages that were passed over (heading end, balloon) were both layout: ink that belongs to a row but lies
+at its far end or in a neighbour's strip.  What would find them is the question the fresh reader answered
+well here without being asked for readings: where does the row end, and whose is the ink at the edge
+(it named the framed insertion of 2.18-20, the margin note behind the brace at 8.08-10, the insertion
+above 11.25).  A layout pass of that kind before the reading is the next thing to try on this problem;
+not started.
