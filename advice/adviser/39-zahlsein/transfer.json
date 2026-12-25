@@ -1,0 +1,1105 @@
+{
+  "pages": 85,
+  "missing": {
+    "eine": [
+      [
+        1,
+        10,
+        6
+      ],
+      [
+        3,
+        7,
+        10
+      ],
+      [
+        8,
+        8,
+        4
+      ],
+      [
+        37,
+        22,
+        10
+      ],
+      [
+        52,
+        8,
+        2
+      ],
+      [
+        84,
+        6,
+        5
+      ],
+      [
+        92,
+        8,
+        2
+      ],
+      [
+        101,
+        2,
+        2
+      ]
+    ],
+    "das": [
+      [
+        2,
+        13,
+        9
+      ],
+      [
+        11,
+        6,
+        2
+      ],
+      [
+        114,
+        1,
+        5
+      ]
+    ]
+  },
+  "selected": 390,
+  "any": {
+    "other_pairs": 36,
+    "other_auc": 0.72992,
+    "tests": {
+      "seinszeichen": {
+        "base": 24,
+        "extended": 5,
+        "pairs": 114,
+        "auc": 0.99123,
+        "true_positive": 4,
+        "false_positive": 0
+      },
+      "eines": {
+        "base": 41,
+        "extended": 9,
+        "pairs": 363,
+        "auc": 0.98623,
+        "true_positive": 7,
+        "false_positive": 0
+      },
+      "akzessorisches": {
+        "base": 1,
+        "extended": 1,
+        "pairs": 1,
+        "auc": 1.0,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "allgemeineres": {
+        "base": 1,
+        "extended": 1,
+        "pairs": 1,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 1
+      },
+      "anderes": {
+        "base": 7,
+        "extended": 1,
+        "pairs": 7,
+        "auc": 0.85714,
+        "true_positive": 0,
+        "false_positive": 1
+      },
+      "ausdrucks": {
+        "base": 4,
+        "extended": 1,
+        "pairs": 4,
+        "auc": 0.75,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "aussagenkalküls": {
+        "base": 2,
+        "extended": 5,
+        "pairs": 10,
+        "auc": 0.6,
+        "true_positive": 3,
+        "false_positive": 0
+      },
+      "axioms": {
+        "base": 3,
+        "extended": 1,
+        "pairs": 3,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 1
+      },
+      "bereichs": {
+        "base": 5,
+        "extended": 1,
+        "pairs": 5,
+        "auc": 0.4,
+        "true_positive": 0,
+        "false_positive": 1
+      },
+      "das": {
+        "base": 3,
+        "extended": 31,
+        "pairs": 92,
+        "auc": 0.58696,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "dass": {
+        "base": 31,
+        "extended": 25,
+        "pairs": 762,
+        "auc": 0.60892,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "dieses": {
+        "base": 17,
+        "extended": 6,
+        "pairs": 101,
+        "auc": 0.9604,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "es": {
+        "base": 1,
+        "extended": 37,
+        "pairs": 37,
+        "auc": 0.75676,
+        "true_positive": 10,
+        "false_positive": 0
+      },
+      "entscheidungsproblems": {
+        "base": 4,
+        "extended": 2,
+        "pairs": 7,
+        "auc": 1.0,
+        "true_positive": 2,
+        "false_positive": 2
+      },
+      "entsprechendes": {
+        "base": 1,
+        "extended": 3,
+        "pairs": 3,
+        "auc": 0.0,
+        "true_positive": 0,
+        "false_positive": 1
+      },
+      "erstes": {
+        "base": 2,
+        "extended": 2,
+        "pairs": 4,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 0
+      },
+      "etwas": {
+        "base": 1,
+        "extended": 4,
+        "pairs": 4,
+        "auc": 1.0,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "falls": {
+        "base": 9,
+        "extended": 1,
+        "pairs": 9,
+        "auc": 0.55556,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "folgendes": {
+        "base": 1,
+        "extended": 1,
+        "pairs": 1,
+        "auc": 0.0,
+        "true_positive": 1,
+        "false_positive": 1
+      },
+      "gesetzes": {
+        "base": 3,
+        "extended": 3,
+        "pairs": 9,
+        "auc": 0.77778,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "individuenbereichs": {
+        "base": 4,
+        "extended": 3,
+        "pairs": 11,
+        "auc": 0.27273,
+        "true_positive": 1,
+        "false_positive": 2
+      },
+      "jedes": {
+        "base": 16,
+        "extended": 9,
+        "pairs": 142,
+        "auc": 0.59859,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "kalküls": {
+        "base": 3,
+        "extended": 4,
+        "pairs": 6,
+        "auc": 0.16667,
+        "true_positive": 0,
+        "false_positive": 2
+      },
+      "konjunktions": {
+        "base": 5,
+        "extended": 1,
+        "pairs": 5,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 0
+      },
+      "paares": {
+        "base": 3,
+        "extended": 1,
+        "pairs": 2,
+        "auc": 0.5,
+        "true_positive": 0,
+        "false_positive": 1
+      },
+      "prädikatenkalküls": {
+        "base": 5,
+        "extended": 7,
+        "pairs": 35,
+        "auc": 0.68571,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "satzsystems": {
+        "base": 2,
+        "extended": 2,
+        "pairs": 2,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 0
+      },
+      "schemas": {
+        "base": 8,
+        "extended": 1,
+        "pairs": 5,
+        "auc": 0.4,
+        "true_positive": 0,
+        "false_positive": 2
+      },
+      "schliessens": {
+        "base": 2,
+        "extended": 2,
+        "pairs": 4,
+        "auc": 0.5,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "subjekts": {
+        "base": 1,
+        "extended": 1,
+        "pairs": 1,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 0
+      },
+      "systems": {
+        "base": 11,
+        "extended": 3,
+        "pairs": 30,
+        "auc": 0.8,
+        "true_positive": 3,
+        "false_positive": 5
+      },
+      "unabhängiges": {
+        "base": 1,
+        "extended": 1,
+        "pairs": 1,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 1
+      },
+      "unseres": {
+        "base": 2,
+        "extended": 1,
+        "pairs": 2,
+        "auc": 1.0,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "verfahrens": {
+        "base": 3,
+        "extended": 1,
+        "pairs": 3,
+        "auc": 1.0,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "weiteres": {
+        "base": 2,
+        "extended": 3,
+        "pairs": 6,
+        "auc": 0.5,
+        "true_positive": 3,
+        "false_positive": 1
+      },
+      "welches": {
+        "base": 4,
+        "extended": 2,
+        "pairs": 8,
+        "auc": 1.0,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "zeichens": {
+        "base": 3,
+        "extended": 1,
+        "pairs": 3,
+        "auc": 1.0,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "zugehöriges": {
+        "base": 1,
+        "extended": 1,
+        "pairs": 1,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 1
+      }
+    }
+  },
+  "wide": {
+    "other_pairs": 11,
+    "other_auc": 0.87273,
+    "tests": {
+      "seinszeichen": {
+        "base": 24,
+        "extended": 5,
+        "pairs": 114,
+        "auc": 0.99123,
+        "true_positive": 4,
+        "false_positive": 0
+      },
+      "eines": {
+        "base": 39,
+        "extended": 9,
+        "pairs": 345,
+        "auc": 0.98551,
+        "true_positive": 7,
+        "false_positive": 0
+      },
+      "akzessorisches": {
+        "base": 1,
+        "extended": 1,
+        "pairs": 1,
+        "auc": 1.0,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "allgemeineres": {
+        "base": 1,
+        "extended": 1,
+        "pairs": 1,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 1
+      },
+      "anderes": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "ausdrucks": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "aussagenkalküls": {
+        "base": 2,
+        "extended": 5,
+        "pairs": 10,
+        "auc": 0.6,
+        "true_positive": 3,
+        "false_positive": 0
+      },
+      "axioms": {
+        "base": 3,
+        "extended": 1,
+        "pairs": 3,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 1
+      },
+      "bereichs": {
+        "base": 1,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "das": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "dass": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "dieses": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "es": {
+        "base": 0,
+        "extended": 17,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 6,
+        "false_positive": 0
+      },
+      "entscheidungsproblems": {
+        "base": 2,
+        "extended": 1,
+        "pairs": 2,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 2
+      },
+      "entsprechendes": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "erstes": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "etwas": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "falls": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "folgendes": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "gesetzes": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "individuenbereichs": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "jedes": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "kalküls": {
+        "base": 2,
+        "extended": 3,
+        "pairs": 2,
+        "auc": 0.5,
+        "true_positive": 0,
+        "false_positive": 1
+      },
+      "konjunktions": {
+        "base": 4,
+        "extended": 1,
+        "pairs": 4,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 0
+      },
+      "paares": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "prädikatenkalküls": {
+        "base": 2,
+        "extended": 3,
+        "pairs": 6,
+        "auc": 0.5,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "satzsystems": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "schemas": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "schliessens": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "subjekts": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "systems": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "unabhängiges": {
+        "base": 1,
+        "extended": 1,
+        "pairs": 1,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 1
+      },
+      "unseres": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "verfahrens": {
+        "base": 1,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "weiteres": {
+        "base": 1,
+        "extended": 3,
+        "pairs": 3,
+        "auc": 1.0,
+        "true_positive": 3,
+        "false_positive": 0
+      },
+      "welches": {
+        "base": 1,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "zeichens": {
+        "base": 0,
+        "extended": 0,
+        "pairs": 0,
+        "auc": null,
+        "true_positive": 0,
+        "false_positive": 0
+      },
+      "zugehöriges": {
+        "base": 1,
+        "extended": 1,
+        "pairs": 1,
+        "auc": 1.0,
+        "true_positive": 1,
+        "false_positive": 1
+      }
+    }
+  },
+  "key_examples": [
+    {
+      "key": [
+        2,
+        6,
+        94,
+        9
+      ],
+      "word": "eines",
+      "wide": true,
+      "ratio": 1.805
+    },
+    {
+      "key": [
+        3,
+        1,
+        9,
+        3
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.7914
+    },
+    {
+      "key": [
+        5,
+        23,
+        207,
+        5
+      ],
+      "word": "sein",
+      "wide": true,
+      "ratio": 0.7798
+    },
+    {
+      "key": [
+        9,
+        2,
+        15,
+        2
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.6241
+    },
+    {
+      "key": [
+        11,
+        18,
+        205,
+        14
+      ],
+      "word": "eines",
+      "wide": true,
+      "ratio": 1.0862
+    },
+    {
+      "key": [
+        22,
+        19,
+        266,
+        7
+      ],
+      "word": "sein",
+      "wide": true,
+      "ratio": 0.6517
+    },
+    {
+      "key": [
+        30,
+        13,
+        187,
+        9
+      ],
+      "word": "eines",
+      "wide": true,
+      "ratio": 1.6689
+    },
+    {
+      "key": [
+        31,
+        8,
+        63,
+        4
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.7342
+    },
+    {
+      "key": [
+        31,
+        13,
+        109,
+        5
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.7312
+    },
+    {
+      "key": [
+        33,
+        27,
+        131,
+        3
+      ],
+      "word": "sein",
+      "wide": true,
+      "ratio": 0.8784
+    },
+    {
+      "key": [
+        33,
+        28,
+        151,
+        0
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.7196
+    },
+    {
+      "key": [
+        35,
+        3,
+        15,
+        2
+      ],
+      "word": "eines",
+      "wide": true,
+      "ratio": 1.3505
+    },
+    {
+      "key": [
+        37,
+        13,
+        108,
+        5
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.8002
+    },
+    {
+      "key": [
+        37,
+        16,
+        146,
+        12
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.7835
+    },
+    {
+      "key": [
+        39,
+        5,
+        81,
+        2
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.6865
+    },
+    {
+      "key": [
+        47,
+        2,
+        35,
+        11
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.7687
+    },
+    {
+      "key": [
+        52,
+        11,
+        150,
+        7
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.7218
+    },
+    {
+      "key": [
+        53,
+        18,
+        203,
+        1
+      ],
+      "word": "eines",
+      "wide": true,
+      "ratio": 1.3906
+    },
+    {
+      "key": [
+        60,
+        21,
+        231,
+        1
+      ],
+      "word": "eines",
+      "wide": true,
+      "ratio": 1.4751
+    },
+    {
+      "key": [
+        65,
+        23,
+        331,
+        0
+      ],
+      "word": "eines",
+      "wide": true,
+      "ratio": 0.9265
+    },
+    {
+      "key": [
+        65,
+        24,
+        335,
+        0
+      ],
+      "word": "eines",
+      "wide": true,
+      "ratio": 1.1345
+    },
+    {
+      "key": [
+        68,
+        2,
+        37,
+        6
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.7118
+    },
+    {
+      "key": [
+        68,
+        9,
+        135,
+        8
+      ],
+      "word": "eines",
+      "wide": true,
+      "ratio": 1.2052
+    },
+    {
+      "key": [
+        75,
+        3,
+        11,
+        6
+      ],
+      "word": "seinszeichen",
+      "wide": true,
+      "ratio": 1.3616
+    },
+    {
+      "key": [
+        84,
+        3,
+        22,
+        4
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.8437
+    },
+    {
+      "key": [
+        88,
+        5,
+        77,
+        6
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.6973
+    },
+    {
+      "key": [
+        89,
+        17,
+        279,
+        5
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.6364
+    },
+    {
+      "key": [
+        96,
+        18,
+        356,
+        7
+      ],
+      "word": "seinszeichen",
+      "wide": true,
+      "ratio": 1.0501
+    },
+    {
+      "key": [
+        97,
+        1,
+        7,
+        6
+      ],
+      "word": "seinszeichen",
+      "wide": true,
+      "ratio": 1.6102
+    },
+    {
+      "key": [
+        97,
+        5,
+        53,
+        10
+      ],
+      "word": "seinszeichen",
+      "wide": true,
+      "ratio": 1.9858
+    },
+    {
+      "key": [
+        97,
+        7,
+        72,
+        3
+      ],
+      "word": "seinszeichen",
+      "wide": true,
+      "ratio": 1.6572
+    },
+    {
+      "key": [
+        97,
+        16,
+        227,
+        1
+      ],
+      "word": "sein",
+      "wide": true,
+      "ratio": 0.7912
+    },
+    {
+      "key": [
+        97,
+        17,
+        247,
+        0
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.7294
+    },
+    {
+      "key": [
+        102,
+        17,
+        276,
+        0
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.7421
+    },
+    {
+      "key": [
+        105,
+        24,
+        370,
+        0
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 1.0768
+    },
+    {
+      "key": [
+        112,
+        13,
+        143,
+        3
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.7372
+    },
+    {
+      "key": [
+        114,
+        3,
+        38,
+        1
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.8009
+    },
+    {
+      "key": [
+        118,
+        9,
+        151,
+        5
+      ],
+      "word": "ein",
+      "wide": true,
+      "ratio": 0.7723
+    }
+  ]
+}

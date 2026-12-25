@@ -65,7 +65,7 @@ def measure(mask):
 
 
 def extract(job):
-    rec, boxes, folder = job
+    rec, boxes, folder, measure_all = job
     cv2.setNumThreads(1)
     rgb = from_original(rec)
     if folder:
@@ -82,7 +82,7 @@ def extract(job):
             or bounds != [x, y, x + w, y + h]
         ):
             raise ValueError(f"moved sign {address}")
-        if address in ALL:
+        if address in ALL or measure_all:
             mask = seg["lab"][y : y + h, x : x + w] == c
             if mask.sum() != area:
                 raise ValueError("partial sign")
@@ -151,7 +151,12 @@ def run(path, folder, jobs):
     addrs = ALL + NUMBER + CONTEXT
     photos = {rec["page"]: rec for rec in manifest()}
     tasks = [
-        (photos[p], {a: k[where[a], 4:].tolist() for a in addrs if a[0] == p}, folder)
+        (
+            photos[p],
+            {a: k[where[a], 4:].tolist() for a in addrs if a[0] == p},
+            folder,
+            False,
+        )
         for p in sorted({a[0] for a in addrs})
     ]
     with ProcessPoolExecutor(max_workers=jobs) as pool:
