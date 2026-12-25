@@ -1,0 +1,64 @@
+{
+  "first": {
+    "contests": 170,
+    "rows": 68,
+    "scored": 68,
+    "helpful": 8,
+    "harmful": 33,
+    "neutral": 27,
+    "reachable": 8
+  },
+  "three": {
+    "contests": 301,
+    "rows": 68,
+    "scored": 126,
+    "helpful": 12,
+    "harmful": 69,
+    "neutral": 45,
+    "reachable": 11
+  },
+  "all": {
+    "contests": 315,
+    "rows": 68,
+    "scored": 137,
+    "helpful": 13,
+    "harmful": 76,
+    "neutral": 48,
+    "reachable": 12
+  },
+  "limit": 1,
+  "switch": {
+    "rows": 97,
+    "initial": 188,
+    "errors": 213,
+    "changed": 68,
+    "helped": 8,
+    "harmed": 33,
+    "neutral": 27,
+    "saved_by_run": [
+      -7,
+      -5,
+      -1,
+      -4,
+      -8,
+      0
+    ]
+  },
+  "vote": {
+    "rows": 97,
+    "initial": 188,
+    "errors": 192,
+    "changed": 18,
+    "helped": 2,
+    "harmed": 6,
+    "neutral": 10,
+    "saved_by_run": [
+      -1,
+      -1,
+      0,
+      -1,
+      -1,
+      0
+    ]
+  }
+}

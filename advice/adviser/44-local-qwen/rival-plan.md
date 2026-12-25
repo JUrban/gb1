@@ -77,3 +77,20 @@ D=advice/adviser/44-local-qwen
 (cd "$D" && python -B -m unittest -q test_rival)
 python -B "$D/rival.py" --data "$DATA" --source "$NEXT" --out "$RIVAL"
 ```
+
+## Selection before the GPU run
+
+The first contest meets the threshold exactly. [Baseline scorer](rival_score.py)
+and [counts](rival-baseline.json). Changing to the top rival would help
+eight scored rows, harm 33 and leave 27 unchanged. Always switching
+would increase errors from 188 to 213. The vote rule made 18 changes,
+helping two and harming six for 192 errors. Among the 68 scored rows
+with contests, permitting three positions makes 11 rows reachable.
+Trying every proposed position raises this to 12.
+
+Proceed with the first contest alone on **all 170 rows**, each presented
+four ways. Freeze 680 replies. For replication use
+
+```bash
+python -B "$D/rival_score.py" --data "$DATA" --source "$NEXT" --out "$RIVAL"
+```
