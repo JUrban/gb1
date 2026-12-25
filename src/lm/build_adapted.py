@@ -158,7 +158,11 @@ def main():
     else:
         lex = json.load(open(f"{a.lexicon_from}/lexicon.json"))
         d30 = [s for _, ss in recs for s in ss]
-        d27 = sentences(open(f"{ROOT}/data/lm/bernays_1927.txt", encoding="utf-8").read())
+        from sources27 import lecture_1927, without_1927
+        d27 = sentences(lecture_1927())
+        if without_1927():                                               # the lexicon given must have been built without it too
+            assert not any(v == ["b1927"] for v in lex.values()), "the lexicon credits words to the 1927 lecture alone"
+            lex = {w: [x for x in v if x != "b1927"] for w, v in lex.items()}
         for w in {w for s in d30 for w in s if WORD.fullmatch(w)}:       # with --heldout '': words of the pages the lexicon was built without
             if "b2930" not in lex.get(w, []):
                 lex[w] = sorted(set(lex.get(w, [])) | {"b2930"})
@@ -176,7 +180,9 @@ def main():
         info = dict(names=["dom", "dom30", "bg"], beta=a.beta, vocabulary=V, below_floor=len(neg), background_tokens=sum(map(len, bg)))
     mix.save(f"{a.out}/lm.pkl")
     json.dump(lex, open(f"{a.out}/lexicon.json", "w"), ensure_ascii=False)
-    json.dump(dict(info, heldout=sorted(held), weights=mix.w, unigram_weight=mix.uw, lexicon=len(lex), dev_perplexity=None), open(f"{a.out}/info.json", "w"))
+    import sources27
+    json.dump(dict(info, heldout=sorted(held), weights=mix.w, unigram_weight=mix.uw, lexicon=len(lex), dev_perplexity=None,
+                   with_1927=not sources27.without_1927()), open(f"{a.out}/info.json", "w"))
 
 
 def page_mix(base, recs, page, own=None):

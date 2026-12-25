@@ -1,0 +1,13 @@
+{
+ "note": "Defaults of pipeline.py: the parts of the chain that was measured on 25 Dec 2026 (reports/corrector.md). Paths are relative to the repository; models are not in git (see README). Re-ranking by the local language model is off: its weights (config/rescore.json) were chosen for the previous recogniser and decoder.",
+ "model": "models/f2_joint_a1_p1r6z_s1/last.pt",
+ "lm": "models/lm_best_all",
+ "calibration": "config/calibration_a1.json",
+ "rescore": false,
+ "fallback": {
+  "model": "models/final/best.pt",
+  "lm": "models/lm",
+  "calibration": "models/lm/calibration.json",
+  "rescore": true
+ }
+}

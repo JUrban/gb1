@@ -40,7 +40,8 @@ def candidate_vocab(extra_ruess=True, min_len=1, heldout=()):
             continue
         for w in WORD.findall(r["text"]):
             voc.setdefault(w, "bernays")
-    for w in WORD.findall(open(f"{ROOT}/data/lm/bernays_1927.txt", encoding="utf-8").read()):
+    from sources27 import lecture_1927
+    for w in WORD.findall(lecture_1927()):
         voc.setdefault(w, "bernays1927")
     if extra_ruess and os.path.exists(f"{ROOT}/data/ruess/pairs.jsonl"):
         for ln in open(f"{ROOT}/data/ruess/pairs.jsonl", encoding="utf-8"):

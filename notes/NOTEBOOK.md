@@ -3495,3 +3495,56 @@ label, and for *Ding* page-39 crops were among them.  An image reader comparing 
 shown *Menge* under the label *Ding*.  Disputed labels are now listed in `config/label_doubts.json` and
 left out of galleries.
 
+
+## The pipeline reads photographs with the measured chain; rehearsal of the reading passes (03:16)
+
+Until today `pipeline.py read` still used the chain of the first edition (recogniser `models/final`,
+`models/lm`, re-ranking by the local language model, the calibration fitted for that chain).  Changed:
+
+* `config/pipeline.json` names the parts: A1, `models/lm_best_all`, `config/calibration_a1.json`, no
+  re-ranking; the previous chain is the fallback when A1 is not on disk.
+* `config/calibration_a1.json`: fitted on A1's blind fold readings (75 pages, 3,192 words; the evidence
+  of folds 0 and 2 was computed for it this night).  Leave-one-page-out: NLL 0.440, ECE 0.010; classes
+  H 1,191 words 93 % right, M 1,220 80 %, L 660 45 %, U 121 27 %.  The old calibration on the same readings:
+  NLL 0.468, ECE 0.028, and its class "unreliable" is right half the time (156 words, 49 %).
+* `pipeline.py passes text | look | apply`: the two reading passes on any output of `read` (page numbers by
+  position in the manifest, row crops cut from the page images with the margins of `data/linecrops`,
+  the builders of `scripts/correct.py` and `scripts/look_again.py`, reports rewritten from the corrected
+  readings).
+
+**Rehearsal** (not a test: the development pages were used to choose decoder settings).  Four photographs
+from `photos/PB-Lect29-30` (the metadata-free copies): pages 30|31, 52|53, 88|89, 118|119.  The pipeline's
+page images and rows are identical to the project's (same boxes on all eight pages), so rows are scored
+against the transcription of the same row.  Language model for this run `models/lm_best` (without the dev
+and test pages); gallery without these eight pages and the test pages (1,123 spellings).
+
+| | dev pages 30, 53, 89, 118 (420 words) | facing pages, in A1's training (312 words) |
+|---|---|---|
+| `read` | 76 = 18.1 % | 14 = 4.5 % |
+| text pass + image pass (`passes apply`) | **39 = 9.3 %** | 23 = 7.4 % |
+
+Per dev page after the passes: 16/117, 7/81, 10/132, 6/90.  One text reader (90k tokens, 7 tool calls),
+two image readers (159k and 143k tokens, 42 and 43 calls); all three logs clean.  On rows the recogniser
+was trained on the passes cost nine words: a reader "corrects" about three words in a hundred of a reading
+that was right.  That is the price of the passes where the first reading is already near the truth, and
+an argument for gating changes by the recogniser's own confidence when it is that high.
+
+## The 1927 lecture inside the models; what a clean read needs (03:16)
+
+The other worker's note `advice/adviser/12-transfer` is right and I had only half of it: besides the
+language model, **the recogniser itself has seen the 1927 transcription**: cut-and-paste training lines
+take their word order from sentences of the in-domain text, and 176 of the 339 sequences are 1927
+(4,644 of 11,135 tokens).  Checked here against the checkpoint's own arguments: A1 was fine-tuned with word
+bank, bank probability 0.8, synthetic share 0.35; its start model `p1_fh_r6z_s1` (diary only) was trained
+without a word bank, so without such templates.  Further places: lexicon and domain trigram
+(`src/lm/build.py`, `build_adapted.py`) and the candidate vocabulary of the optical support
+(`src/htr/evidence.py`).  Not affected: the diary pre-training, the dictionary lines.
+
+Done about it:
+* `src/sources27.py`: one switch (`GB_NO_1927=1`) through which all four places read the 1927 text;
+  language models record `with_1927`, readings record `lm_with_1927` and `vocab_with_1927`.
+* `src/htr/train.py --synth-no-1927`.  **A1c** = A1's recipe with that one difference (same start
+  model, seed, word bank; arguments compared: only the output name, the switch and a memory cap differ)
+  is training as `models/f2_joint_a1c_p1r6z_s1`, started 03:19, next to the large pre-training.
+* Remaining dependency, stated: the word bank's crops were cut by a recogniser (b4a) that had 1927
+  templates; this can move a cut by a few pixels, it cannot put a 1927 word into a crop.

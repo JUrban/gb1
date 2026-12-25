@@ -185,6 +185,8 @@ def main():
     ap.add_argument("--mem-frac", type=float, default=0.0)
     ap.add_argument("--bank", default=None, help="word bank directory for cut-and-paste lines (built from training pages only)")
     ap.add_argument("--bank-prob", type=float, default=0.6)
+    ap.add_argument("--synth-no-1927", action="store_true",
+                    help="cut-and-paste lines take no sentence of the 1927 lecture as template (for a recogniser to be tested on the 1927 photographs)")
     ap.add_argument("--auto-dir", default=None, help="annotations/<dir> with automatic alignments for pages without hand alignment")
     ap.add_argument("--auto-min-score", type=float, default=None)
     # ---- model and loss options (all off by default; stored in the checkpoint's args, see model.build_model)
@@ -395,7 +397,7 @@ def main():
         skw = dict(jsonl=args.synth_jsonl, max_word_w=640, thick_p=(0.3, 0.0)) if args.synth_jsonl else {}
         sds = SynthBatches(bs=args.bs, seed=args.seed, max_px=args.bs * 1300, grades=args.synth_grades, aug=args.aug, freq=freq, **skw,
                            bank=args.bank, bank_prob=args.bank_prob, heldout=sorted(held), excluded_lines=sorted(excluded), bank_rare=args.bank_rare,
-                           aug_set=args.aug_set, geom=args.synth_geom, offsets=args.bank_offsets)
+                           aug_set=args.aug_set, geom=args.synth_geom, offsets=args.bank_offsets, with_1927=not args.synth_no_1927)
         synth_it = iter(DataLoader(sds, batch_size=None, num_workers=6, prefetch_factor=4))
     t0 = time.time()
     for ep in range(1, args.epochs + 1):

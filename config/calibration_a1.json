@@ -1,0 +1,213 @@
+{
+ "method": "logistic",
+ "temperature": 2,
+ "w": [
+  0.7509954750265392,
+  0.15822807616022022,
+  0.24553354439975028,
+  -1.564624525739149,
+  0.5222802706902412,
+  0.13019457793476982,
+  1.1856568798422547
+ ],
+ "features": [
+  "1",
+  "logit posterior",
+  "log(support+1e-3)",
+  "in candidate vocabulary",
+  "is a word",
+  "log(1 + occurrences in the training transcription)",
+  "raw reading (no lexicon) has the same token"
+ ],
+ "greedy": "set",
+ "pages": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  8,
+  9,
+  10,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  24,
+  26,
+  27,
+  28,
+  29,
+  33,
+  34,
+  35,
+  36,
+  37,
+  41,
+  42,
+  43,
+  44,
+  46,
+  47,
+  48,
+  50,
+  51,
+  55,
+  56,
+  57,
+  58,
+  59,
+  60,
+  61,
+  75,
+  76,
+  77,
+  79,
+  80,
+  81,
+  82,
+  83,
+  84,
+  87,
+  88,
+  89,
+  90,
+  92,
+  93,
+  94,
+  95,
+  96,
+  103,
+  104,
+  105,
+  106,
+  107,
+  108,
+  109,
+  112,
+  114,
+  115,
+  116,
+  120,
+  121,
+  122,
+  123,
+  124,
+  125
+ ],
+ "n": 3192,
+ "cv": {
+  "raw": {
+   "rows": [
+    {
+     "cls": "H",
+     "range": "0.90-1.00",
+     "n": 2244,
+     "mean_conf": 0.989,
+     "accuracy": 0.869
+    },
+    {
+     "cls": "M",
+     "range": "0.60-0.90",
+     "n": 604,
+     "mean_conf": 0.769,
+     "accuracy": 0.591
+    },
+    {
+     "cls": "L",
+     "range": "0.30-0.60",
+     "n": 315,
+     "mean_conf": 0.479,
+     "accuracy": 0.324
+    },
+    {
+     "cls": "U",
+     "range": "0.00-0.30",
+     "n": 29,
+     "mean_conf": 0.246,
+     "accuracy": 0.069
+    }
+   ],
+   "ece": 0.1349,
+   "nll": 0.8232,
+   "accuracy": 0.7553,
+   "n": 3192
+  },
+  "isotonic": {
+   "rows": [
+    {
+     "cls": "H",
+     "range": "0.90-1.00",
+     "n": 67,
+     "mean_conf": 0.92,
+     "accuracy": 0.851
+    },
+    {
+     "cls": "M",
+     "range": "0.60-0.90",
+     "n": 2563,
+     "mean_conf": 0.83,
+     "accuracy": 0.819
+    },
+    {
+     "cls": "L",
+     "range": "0.30-0.60",
+     "n": 418,
+     "mean_conf": 0.474,
+     "accuracy": 0.55
+    },
+    {
+     "cls": "U",
+     "range": "0.00-0.30",
+     "n": 144,
+     "mean_conf": 0.16,
+     "accuracy": 0.167
+    }
+   ],
+   "ece": 0.0205,
+   "nll": 0.4665,
+   "accuracy": 0.7553,
+   "n": 3192
+  },
+  "logistic": {
+   "rows": [
+    {
+     "cls": "H",
+     "range": "0.90-1.00",
+     "n": 1191,
+     "mean_conf": 0.939,
+     "accuracy": 0.93
+    },
+    {
+     "cls": "M",
+     "range": "0.60-0.90",
+     "n": 1220,
+     "mean_conf": 0.79,
+     "accuracy": 0.797
+    },
+    {
+     "cls": "L",
+     "range": "0.30-0.60",
+     "n": 660,
+     "mean_conf": 0.459,
+     "accuracy": 0.452
+    },
+    {
+     "cls": "U",
+     "range": "0.00-0.30",
+     "n": 121,
+     "mean_conf": 0.218,
+     "accuracy": 0.273
+    }
+   ],
+   "ece": 0.0096,
+   "nll": 0.4403,
+   "accuracy": 0.7553,
+   "n": 3192
+  }
+ },
+ "readings": "data/cv/a1_lmb",
+ "note": "Confidence calibration for recogniser A1 with the n-gram decoder of config/decoder.json ('best'), without re-ranking: fitted on its blind fold readings (75 pages, 3,192 words; scripts/cv.py read + evidence, src/htr/calibrate.py). Leave-one-page-out: NLL 0.440, ECE 0.010; classes H 1,191 @ 0.93, M 1,220 @ 0.80, L 660 @ 0.45, U 121 @ 0.27. The calibration of the previous chain (models/lm/calibration.json) gives NLL 0.468, ECE 0.028 on the same readings and calls 'unreliable' a class that is right half the time."
+}

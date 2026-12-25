@@ -87,10 +87,10 @@ def read(pages, model_for_page, lm_dir, dec_kw, out_dir, nbest=20, workers=8, wi
             pending.append(((name_of(page), lines, pool.apply_async(_decode_page, ((page_lps, nbest, known),)) if pool else None), page_lps))
             while len(pending) > 2 * workers:                   # decode several pages at once, keep memory bounded
                 r, pl = pending.pop(0)
-                _finish(r, mpath, out_dir, pl, scorer, blind, held)
+                _finish(r, mpath, out_dir, pl, scorer, blind, held, lm_dir)
         while pending:
             r, pl = pending.pop(0)
-            _finish(r, mpath, out_dir, pl, scorer, blind, held)
+            _finish(r, mpath, out_dir, pl, scorer, blind, held, lm_dir)
         del model
         torch.cuda.empty_cache()
     if pool:
@@ -118,7 +118,7 @@ def spans_px(lp, text, width):
     return [(s_["tok"], int(s_["f0"] * pxf), int(s_["f1"] * pxf), round(s_["logp"] / max(1, len(s_["tok"])), 3)) for s_ in sp]
 
 
-def _finish(results, mpath, out_dir, page_lps=None, scorer=None, blind=False, held=None):
+def _finish(results, mpath, out_dir, page_lps=None, scorer=None, blind=False, held=None, lm_dir=None):
     page, lines, fut = results
     if fut is not None:
         for k, (l, nb) in enumerate(zip(lines, fut.get())):
@@ -134,7 +134,10 @@ def _finish(results, mpath, out_dir, page_lps=None, scorer=None, blind=False, he
                     l["spans_ref"] = spans_px(page_lps[k], l["text"], l["w"])   # of the transcription
     for l in lines:
         l.pop("img", None)
-    json.dump(dict(page=page, model=mpath, blind=blind, heldout=held, lines=lines), open(f"{out_dir}/{page}.json", "w"), ensure_ascii=False)
+    import sources27
+    lm_info = json.load(open(f"{lm_dir}/info.json")) if lm_dir and os.path.exists(f"{lm_dir}/info.json") else {}
+    json.dump(dict(page=page, model=mpath, blind=blind, heldout=held, lm=lm_dir, lm_with_1927=lm_info.get("with_1927", True),
+                   vocab_with_1927=not sources27.without_1927(), lines=lines), open(f"{out_dir}/{page}.json", "w"), ensure_ascii=False)
 
 
 def realign(dir_, pages, model_path, img_of=None):

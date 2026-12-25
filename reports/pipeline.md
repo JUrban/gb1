@@ -3,12 +3,22 @@
 What goal (B) of the task asked for: a reusable chain that takes photographs of a manuscript in
 Gabelsberger shorthand and returns what is written, with alternatives and confidences instead of
 confident guesses.  This file says what the chain consists of, how to run it, and what has to be
-redone for other material.  Numbers are in `reports/recogniser.md` and `reports/calibration.md`.
+redone for other material.  Numbers are in `reports/recogniser.md`, `reports/calibration.md` and
+`reports/corrector.md`.
+
+**State of 25 Dec 2026.**  `read` uses the chain that the edition uses: recogniser A1, the n-gram decoder with
+the settings "best" of `config/decoder.json`, the calibration fitted on A1's blind fold readings, no
+re-ranking (`config/pipeline.json`; the previous chain is its `fallback` and is taken when the A1 file is not
+on disk).  The two reading passes that brought the word errors of the test pages from 23 % to 11 % are now a
+step of the pipeline (`passes`).
 
 ## Run it
 
 ```
-python pipeline.py read --photos FOLDER --out OUT [--model models/final/best.pt] [--translate]
+python pipeline.py read   --photos FOLDER --out OUT [--translate]       # photographs -> readings, reports
+python pipeline.py passes text  --out OUT                               # material for the reader of the text
+python pipeline.py passes look  --out OUT --gallery GALLERY             # material for the reader of the images
+python pipeline.py passes apply --out OUT [--translate]                 # corrected readings, reports rewritten
 ```
 
 | stage | output | what happens |
@@ -16,11 +26,48 @@ python pipeline.py read --photos FOLDER --out OUT [--model models/final/best.pt]
 | pages | `OUT/pages/<photo>_{L,R,S}.png`, `OUT/pages.json` | the sheet is found in the photograph, perspective removed, a spread split at the gutter (`--single` for single leaves, `--rotate180` for upside-down shots) |
 | lines | `OUT/lines/<page>/lNN.png`, `<page>.json`, `<page>_lines.jpg` | ink extraction (blue ink on grey paper), ridge-based line segmentation, every line deskewed and scaled to 96 px height |
 | readings | `OUT/readings/<page>.json` | per line: raw reading of the recogniser; 20-best readings with lexicon and language model (optical and language score kept apart); where each word stands; for each word its optical support among all candidate words without language model |
-| re-ranking | the same files, marked `rescored` | a large language model chooses among the 20 readings of each line (it cannot add a word); skipped with `--no-rescore` |
+| re-ranking | the same files, marked `rescored` | only with `--rescore`: a large language model chooses among the 20 readings of each line (it cannot add a word).  Off by default: its weights were chosen for the previous recogniser, and the text pass below does the same job better |
 | report | `OUT/<page>.md` | line-by-line reading with confidence classes and alternatives, running German text, optionally English |
 
 Each stage is skipped when its output exists.  The photographs are only read
 (`SOURCES.sha256` pins the supplied files; checked after a run).
+
+### The reading passes
+
+The recogniser's reading is corrected twice by a reader that is not part of this program: an agent with
+file access to one folder (in this project a Claude Opus sub-agent), or a person.  Each step writes a folder
+with an `INSTRUCTIONS.md` that says what the reader gets and what answer file it writes per page.
+
+| step | folder | the reader sees | the reader writes |
+|---|---|---|---|
+| `passes text` | `OUT/passes/text` | per row: the raw reading, the first reading, up to eight alternatives; the whole page as context | per row a strict correction (supported by the alternatives or the raw reading) and a best guess |
+| `passes look` | `OUT/passes/look` | the page text after the text pass; colour crops of the rows (sheets of five and single rows); a gallery of labelled outlines of the same hand | per row the final reading, each change with what was seen and a certainty |
+| `passes apply` | `OUT/readings_corrected`, `OUT/<page>.md` | - | - (merges the answers, attaches confidences from the passes' own calibration on folds, rewrites the reports) |
+
+Pages are numbered 001, 002, ... in the order of `OUT/pages.json`; `OUT/passes/pages.json` maps the numbers
+to the page names.  The gallery is made from a word bank of the hand
+(`scripts/look_again.py gallery -1 DIR --ban PAGES`: at most four crops per spelling, none from the banned
+pages, none whose label is disputed, `config/label_doubts.json`).  Without transcribed pages of the hand
+there is no gallery, and the image reader loses most of its value: with no examples a reader got 81 %
+of the words of three pages wrong, with examples from two pages 37 %, from eight pages 19 %
+(`notes/NOTEBOOK.md`, 25 Dec).
+
+**Rehearsal on photographs (25 Dec 2026).**  Four photographs of the 1929/30 manuscript that show the four
+development pages (30, 53, 89, 118) and their facing pages, taken from the metadata-free copies in
+`photos/`, through `read`, `passes text` (one reader), `passes look` (two readers, gallery without these
+eight pages and the test pages) and `passes apply`:
+
+| | development pages (the recogniser has not seen them), 420 words | facing pages (in its training), 312 words |
+|---|---|---|
+| `read` | 76 errors, 18.1 % | 14, 4.5 % |
+| after both passes | **39 errors, 9.3 %** | 23, 7.4 % |
+
+The pipeline's rows are the rows of the project (same code, same boxes), so each row is scored against
+the transcription of the same row.  The development pages were used to choose decoder settings, so the
+first figure is not a test figure; the test pages gave 23.4 % and 10.9 % with the same chain
+(`reports/corrector.md`).  The second column shows what the passes cost where the recogniser is nearly
+right already (lines it was trained on): the readers change about three words in a hundred for the worse.
+Three readers, 392,000 tokens; about seven minutes from photographs to reports.
 
 Confidence classes: H ≥ 0.90, M ≥ 0.60, L ≥ 0.30 (printed `[Wort?]`), U < 0.30 (printed
 `⟨Wort?⟩`, left out of the running text and never translated).  The probability is calibrated
@@ -35,11 +82,12 @@ code runs on the CPU (threads capped by `HTR_THREADS`, default 8).
 
 | part | file | trained / built from |
 |---|---|---|
-| recogniser | `models/final/best.pt` (CNN + Conformer-style encoder + CTC, 10 M parameters) | 1,141 hand-aligned lines with text on 109 pages of this manuscript (the ten dev and test pages are not in it), Ruess dictionary outlines, cut-and-paste lines from word crops (`src/htr/train.py`) |
-| lexicon, language model | `models/lm/` | Bernays's transcribed text (1927 lecture, 1929/30 pages), German Wikipedia articles on logic and mathematics, a general frequency list (`src/lm/build.py`) |
-| decoder settings | `config/decoder.json` | tuned on the dev pages (`src/htr/tune.py`) |
-| re-ranking | `config/rescore.json`; a local large language model (8 billion parameters, ≈ 18 GiB of GPU memory) | weights of the combination chosen on the dev pages (`src/htr/rescore.py`) |
-| calibration | `models/lm/calibration.json` | dev and test pages read blind (`src/htr/calibrate.py`) |
+| recogniser | `models/f2_joint_a1_p1r6z_s1/last.pt` (A1; CNN + Conformer-style encoder + CTC, 10 M parameters) | pre-training on 49,275 lines of another writer's diary (Faulhaber edition) and dictionary outlines, then the hand-aligned lines of 109 pages of this manuscript (the ten dev and test pages are not in it), dictionary outlines, cut-and-paste lines from word crops with sentences of the 1929/30 and 1927 transcriptions as templates (`src/htr/train.py`) |
+| lexicon, language model | `models/lm_best_all/` | Bernays's transcribed text (1927 lecture, 1929/30 pages), texts on logic of the time, German Wikipedia articles on logic and mathematics, a general frequency list (`src/lm/build.py`, `build_adapted.py`) |
+| decoder settings | `config/decoder.json` ("best") | chosen on the dev pages, then confirmed on three folds of the training pages (`scripts/cv.py`) |
+| calibration | `config/calibration_a1.json` | A1's fold models reading their held-out pages: 75 pages, 3,192 words; leave-one-page-out ECE 0.010; classes H 1,191 words 93 % right, M 1,220 80 %, L 660 45 %, U 121 27 % (`src/htr/calibrate.py`) |
+| reading passes | `config/corrector.md`, `config/look_again.md`, `config/corrector_calibration.json`, `config/look_again_calibration.json` | instructions and confidences from the same folds (`reports/corrector.md`) |
+| previous chain (`fallback`) | `models/final/best.pt`, `models/lm`, `models/lm/calibration.json`, `config/rescore.json` | as described in `reports/recogniser.md`; re-ranking by a local large language model (≈ 18 GiB of GPU memory) |
 | candidate vocabulary for optical support | built at run time | word types of the Bernays transcriptions and the dictionary headwords (`src/htr/evidence.py`) |
 | translation | local vision-language model with glossary and structural check (`src/mt.py`) | `transcription/TRANSLATION_GUIDE.md` |
 
@@ -49,6 +97,11 @@ code runs on the CPU (threads capped by `HTR_THREADS`, default 8).
   On its untranscribed lines a review of a sample suggests they are a few points too high
   (`reports/review.md`); the edition corrects for that, `pipeline.py read` on a new
   photograph does not (there is no review of a new page).
+* **Material that the language model or the recogniser has seen as text is not a test.**  The transcription
+  of the 1927 lecture is in the lexicon, the language model, the candidate vocabulary and, as sentence
+  templates of cut-and-paste lines, in the recogniser.  For reading the photographs of that lecture as a
+  test, everything is built with `GB_NO_1927=1` (`src/sources27.py`; language models and readings record
+  it) and a recogniser trained with `--synth-no-1927`.
 * It was trained on **one hand** (Bernays, 1929/30) and on the vocabulary of one subject.
   On words that occur in its training lines it is right three times in four; on word types
   it has never seen, about one time in four (test pages; see the recogniser report).  It reads this manuscript's

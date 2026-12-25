@@ -131,8 +131,9 @@ class SynthBatches(torch.utils.data.IterableDataset):
     number of words (little padding).  Sources: dictionary lines (SynthLines) and, if a
     word bank is given, cut-and-paste lines in Bernays's hand (BankLines)."""
 
-    def __init__(self, bs=24, seed=0, max_px=24 * 1300, bank=None, bank_prob=0.6, heldout=(), aug=1.0, excluded_lines=(), aug_set=1, geom=1, offsets=None, bank_rare=None, **kw):
-        self.aug_set, self.geom, self.offsets, self.bank_rare = aug_set, geom, offsets, bank_rare
+    def __init__(self, bs=24, seed=0, max_px=24 * 1300, bank=None, bank_prob=0.6, heldout=(), aug=1.0, excluded_lines=(), aug_set=1, geom=1, offsets=None, bank_rare=None,
+                 with_1927=True, **kw):
+        self.aug_set, self.geom, self.offsets, self.bank_rare, self.with_1927 = aug_set, geom, offsets, bank_rare, with_1927
         self.bs, self.seed, self.max_px, self.kw = bs, seed, max_px, kw
         self.excluded = {tuple(x) for x in excluded_lines}      # (page, line): no crops of these lines are pasted
         self.bank, self.bank_prob, self.heldout, self.aug = bank, bank_prob, tuple(heldout), aug
@@ -144,7 +145,7 @@ class SynthBatches(torch.utils.data.IterableDataset):
         wid = info.id if info else 0
         if self.ds is None:
             self.ds = SynthLines(seed=self.seed * 97 + wid, aug=self.aug, geom=self.geom, **self.kw)
-            self.bl = BankLines(self.bank, lm_sentences(self.heldout), self.ds, aug=self.aug, exclude=self.excluded, heldout=self.heldout,
+            self.bl = BankLines(self.bank, lm_sentences(self.heldout, self.with_1927), self.ds, aug=self.aug, exclude=self.excluded, heldout=self.heldout,
                                 geom=self.geom, offsets=self.offsets, rare_floor=self.bank_rare) if self.bank else None
         rng = random.Random(self.seed * 7919 + wid)
         nprng = np.random.RandomState(self.seed * 31 + wid)
@@ -321,8 +322,10 @@ class BankLines:
         return img, " ".join(texts)
 
 
-def lm_sentences(heldout_pages):
-    """Written-token sequences (space separated; punctuation attached) from the in-domain text, excluding held-out pages."""
+def lm_sentences(heldout_pages, with_1927=True):
+    """Written-token sequences (space separated; punctuation attached) from the in-domain text, excluding held-out pages.
+    with_1927=False leaves out the transcription of the 1927 lecture: a recogniser that is to be tested on the 1927
+    photographs must not have seen its sentences as templates of cut-and-paste lines."""
     out = []
     for ln in open("/project/data/lm/bernays_2930.jsonl", encoding="utf-8"):
         r = json.loads(ln)
@@ -332,7 +335,10 @@ def lm_sentences(heldout_pages):
             t = para.split()
             if t:
                 out.append(t)
-    for para in open("/project/data/lm/bernays_1927.txt", encoding="utf-8"):
+    from sources27 import lecture_1927
+    if not with_1927:
+        return out
+    for para in lecture_1927().split("\n"):
         t = para.split()
         if t:
             out.append(t)

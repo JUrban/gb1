@@ -52,7 +52,8 @@ def main():
                 dev += sentences(r["text"])
             continue
         dom += sentences(r["text"])
-    dom27 = sentences(open(f"{ROOT}/data/lm/bernays_1927.txt", encoding="utf-8").read())
+    from sources27 import lecture_1927, without_1927
+    dom27 = sentences(lecture_1927())
     wiki = []
     wp = f"{ROOT}/data/ext/dewiki/articles.jsonl"
     if os.path.exists(wp):
@@ -123,7 +124,7 @@ def main():
         mix = Mix(models, wf["weights"], unigram, wf["unigram_weight"])
         mix.save(f"{args.out}/lm.pkl")
         json.dump(dict(heldout=sorted(held), dev_perplexity=None, weights=wf["weights"], unigram_weight=wf["unigram_weight"], names=names,
-                       lexicon=len(lex), weights_from=args.weights_from), open(f"{args.out}/info.json", "w"))
+                       lexicon=len(lex), weights_from=args.weights_from, with_1927=not without_1927()), open(f"{args.out}/info.json", "w"))
         print("weights taken from", args.weights_from, wf["weights"], wf["unigram_weight"])
         return
     # interpolation weights by grid search on dev perplexity
@@ -155,7 +156,8 @@ def main():
     indom = set(w for s in dom + dom27 for w in s)
     print("dev words %d  OOV wrt lexicon %.1f%%  not in in-domain text %.1f%%" % (len(dw), 100 * len(oov) / len(dw), 100 * sum(t not in indom for t in dw) / len(dw)))
     print("OOV examples:", sorted(set(oov))[:40])
-    json.dump(dict(heldout=sorted(held), dev_perplexity=pp, weights=w, unigram_weight=u, names=names, lexicon=len(lex)), open(f"{args.out}/info.json", "w"))
+    json.dump(dict(heldout=sorted(held), dev_perplexity=pp, weights=w, unigram_weight=u, names=names, lexicon=len(lex), with_1927=not without_1927()),
+              open(f"{args.out}/info.json", "w"))
 
 
 if __name__ == "__main__":

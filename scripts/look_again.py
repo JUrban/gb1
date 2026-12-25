@@ -126,7 +126,7 @@ def build(a, pages, readings, known):
     for p in pages:
         d = json.load(open(f"{readings}/p{p:03d}.json"))
         assert d["blind"] != known, f"page {p}: a blind reading shows no transcription, another reading must"
-        src = lambda li: f"{ROOT}/data/linecrops/p{p:03d}/l{li:02d}.jpg"
+        src = lambda li: f"{getattr(a, 'crops', None) or ROOT + '/data/linecrops'}/p{p:03d}/l{li:02d}.jpg"
         crops = [int(l["line"]) for l in d["lines"] if os.path.exists(src(int(l["line"])))]
         os.makedirs(f"{a.out}/rows/p{p:03d}", exist_ok=True)
         for li in crops:
@@ -491,6 +491,7 @@ if __name__ == "__main__":
     s.add_argument("--ban", help="further pages to leave out (the test pages always are)")
     s = sub.add_parser("make-pages"); s.add_argument("readings"); s.add_argument("out"); s.add_argument("stage1", nargs="+")
     s.add_argument("--pages", required=True); s.add_argument("--gallery"); s.add_argument("--per-sheet", type=int, default=5); s.add_argument("--known", action="store_true")
+    s.add_argument("--crops", help="folder with the row crops pNNN/lLL.jpg (default: data/linecrops)")
     s.add_argument("--eye", nargs="+", help="answer folders of the independent reader (scripts/eye.py): its row is shown as the line `eye`")
     s = sub.add_parser("make"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("out"); s.add_argument("stage1", nargs="+")
     s.add_argument("--pages", required=True); s.add_argument("--gallery"); s.add_argument("--per-sheet", type=int, default=5)
