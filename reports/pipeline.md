@@ -105,11 +105,15 @@ and vision projector first. For example, after `passes text` and before `passes 
 directory prepared as above and run
 
 ```bash
+python pipeline.py local text --out OUT --check-context --reasoning-budget 2048 --preserve-formula-spacing
 python pipeline.py local text --out OUT --jobs 2 --reasoning-budget 2048 --preserve-formula-spacing
 python pipeline.py local text --out OUT --jobs 2 --reasoning-budget 2048 --preserve-formula-spacing --verify-cache
 ```
 
-The second command verifies completed answers offline. For optional layout and image review, run
+The first command checks that each text request fits in one slot on the running server, including
+the answer and reasoning allowance. It generates no replies. If any request is too large it lists the
+affected groups and exits with an error. The second runs the reader and the third verifies completed
+answers offline. For optional layout and image review, run
 `local layout` and `local look` immediately after preparing the corresponding stage. Check layout findings
 before using them to rearrange rows. The [four-page development results](../advice/adviser/44-local-qwen/budget.md)
 give a first indication of text accuracy. Local confidence values remain provisional. An image confirmation

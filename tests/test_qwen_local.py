@@ -313,3 +313,44 @@ def test_unbound_historical_cache_cannot_acquire_a_model_claim():
             local.run("text", folder, server, profile=profile)
         assert not server.sent
         assert not (folder / "local/reader.json").exists()
+
+
+def test_text_context_is_a_no_write_no_inference_preflight():
+    class Tokenizer:
+        model = local.ALIAS
+        reasoning_budget = 512
+        window = 3221
+
+        def check(self):
+            pass
+
+        def request(self, route, body=None):
+            if route == "/props":
+                return {"default_generation_settings": {"n_ctx": self.window}}
+            if route == "/apply-template":
+                assert local.decode(body)["max_tokens"] == 3112
+                return dict(prompt="formatted synthetic text")
+            if route == "/tokenize":
+                assert local.decode(body) == dict(content="formatted synthetic text",
+                                                   add_special=True, parse_special=True)
+                return dict(tokens=list(range(109)))
+            raise AssertionError("unexpected generation request")
+
+    with tempfile.TemporaryDirectory() as d:
+        folder = fixture(d)
+        before = {p: p.read_bytes() for p in folder.rglob("*") if p.is_file()}
+        server = Tokenizer()
+        plan = local.check_text_context(folder, server)
+        assert plan["pages"] == 1 and plan["target_rows"] == 7 and plan["requests"] == 2
+        assert plan["prompt_tokens"] == 218 and plan["minimum_spare"] == 0
+        assert not plan["oversized_requests"]
+        server.window -= 1
+        plan = local.check_text_context(folder, server, [7], "group")
+        assert plan["minimum_spare"] == -1
+        assert plan["oversized_requests"] == ["text/group/p007/0", "text/group/p007/1"]
+        assert before == {p: p.read_bytes() for p in folder.rglob("*") if p.is_file()}
+        assert not (folder / "local").exists()
+        with raises(ValueError):
+            local.check_text_context(folder, server, [7, 7])
+        with raises(ValueError):
+            local.Ask(server, None).text_size(images=["unused"])

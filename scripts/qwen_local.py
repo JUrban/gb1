@@ -127,6 +127,20 @@ class Ask:
                            max_tokens=max_tokens + budget)
         return encoded(request)
 
+    def text_size(self, **request):
+        """Use the server's own chat template and tokenizer. No generation or cache access."""
+        if request["images"]:
+            raise ValueError("Text sizing cannot count visual tokens")
+        body = self.body(**request)
+        prompt = self.server.request("/apply-template", body)["prompt"]
+        if not isinstance(prompt, str) or not prompt:
+            raise ValueError("Local server returned an invalid chat template")
+        content = encoded(dict(content=prompt, add_special=True, parse_special=True))
+        tokens = self.server.request("/tokenize", content)["tokens"]
+        if not isinstance(tokens, list) or not tokens or any(type(i) is not int for i in tokens):
+            raise ValueError("Local server returned invalid token IDs")
+        return hashlib.sha256(body).hexdigest(), len(tokens), decode(body)["max_tokens"]
+
     def __call__(self, *, system, prompt, images, schema, max_tokens, tag):
         body = self.body(system=system, prompt=prompt, images=images, schema=schema,
                          max_tokens=max_tokens, tag=tag)
@@ -236,16 +250,49 @@ def read_one(folder, stage, page, server, context, preserve_spacing=False, reade
     return record
 
 
-def run(stage, folder, server, pages=None, context="page", jobs=1, preserve_spacing=False, profile=None):
-    if jobs < 1 or jobs > 8:
-        raise ValueError("Use one to eight simultaneous pages")
-    if stage != "text" and (context != "page" or preserve_spacing):
-        raise ValueError("Context and formula spacing apply only to text passes")
+def selected_pages(folder, pages):
     available = {int(f.stem[1:]) for f in (folder / "pages").glob("p[0-9][0-9][0-9].txt")}
     if pages is None:
         pages = sorted(available)
     if not pages or len(set(pages)) != len(pages) or not set(pages) <= available:
         raise ValueError(f"Missing, empty or duplicate page selection in {folder}")
+    return pages
+
+
+def check_text_context(folder, server, pages=None, context="page"):
+    """Count all planned requests including the generation reserve, before starting a pass."""
+    from qwen_text import text_groups
+    pages = selected_pages(folder, pages)
+    server.check()
+    window = server.request("/props")["default_generation_settings"]["n_ctx"]
+    if type(window) is not int or window <= 0:
+        raise ValueError("Local server did not report a positive per-slot context")
+    instructions = (folder / "INSTRUCTIONS.md").read_text(encoding="utf-8")
+    reader = Ask(server, None)
+    longest = total = calls = nrows = required = 0
+    overflow = []
+    for p in pages:
+        text = (folder / "pages" / f"p{p:03d}.txt").read_text(encoding="utf-8")
+        for targets, req in text_groups(text, instructions, p, context):
+            _, n, limit = reader.text_size(**req)
+            nrows += len(targets)
+            calls += 1
+            total += n
+            longest = max(longest, n)
+            required = max(required, n + limit)
+            if n + limit > window:
+                overflow.append(req["tag"])
+    return dict(pages=len(pages), target_rows=nrows, requests=calls, prompt_tokens=total,
+                longest_prompt=longest, context_per_slot=window, required=required,
+                minimum_spare=window-required, oversized_requests=overflow)
+
+
+def run(stage, folder, server, pages=None, context="page", jobs=1, preserve_spacing=False, profile=None):
+    if jobs < 1 or jobs > 8:
+        raise ValueError("Use one to eight simultaneous pages")
+    if stage != "text" and (context != "page" or preserve_spacing):
+        raise ValueError("Context and formula spacing apply only to text passes")
+    pages = selected_pages(folder, pages)
     server.check()
     binding = bind_reader(folder, stage, server, context, preserve_spacing, profile)
     start = time.monotonic()
@@ -269,8 +316,11 @@ def arguments(parser):
     parser.add_argument("--preserve-formula-spacing", action="store_true",
                         help="text only: keep detached punctuation after formula markers")
     parser.add_argument("--reasoning-budget", type=int, default=0, help="optional extra inference tokens per request (default off)")
-    parser.add_argument("--verify-cache", action="store_true",
-                        help="offline check of completed local answers against inputs and cache, no writes")
+    check = parser.add_mutually_exclusive_group()
+    check.add_argument("--verify-cache", action="store_true",
+                       help="offline check of completed local answers against inputs and cache, no writes")
+    check.add_argument("--check-context", action="store_true",
+                       help="text only, count exact prompt and output budgets on the server without generation")
     parser.add_argument("--port", type=int, default=PORT, help="llama-server on 127.0.0.1 only")
     parser.add_argument("--reader-profile", type=Path, help="private run identity JSON with verified model hashes")
     parser.add_argument("--alias", default=ALIAS, help="expected llama-server model name")
@@ -280,6 +330,14 @@ def main(a):
     pages = [int(p) for p in a.pages.split(",")] if a.pages is not None else None
     client = VerifyCache if a.verify_cache else Server
     server = client(a.port, a.alias, reasoning_budget=a.reasoning_budget)
+    if a.check_context:
+        if a.step != "text":
+            raise ValueError("--check-context supports prepared text passes only")
+        report = check_text_context(a.out / "passes/text", server, pages, a.context)
+        print(json.dumps(report, indent=2))
+        if report["oversized_requests"]:
+            raise SystemExit("Some requests exceed the active context window")
+        return
     profile = decode(a.reader_profile.read_bytes()) if a.reader_profile else None
     run(a.step, a.out / "passes" / a.step, server, pages, a.context, a.jobs, a.preserve_formula_spacing, profile)
 

@@ -34,12 +34,17 @@ python pipeline.py passes layout --out "$RUN"
 python pipeline.py local layout --out "$RUN" --jobs 2
 # Inspect layout answers before allowing them to change reading order.
 python pipeline.py passes text --out "$RUN"
+python pipeline.py local text --out "$RUN" --check-context
 python pipeline.py local text --out "$RUN" --jobs 2
 python pipeline.py passes look --out "$RUN" --gallery "$GALLERY"
 python pipeline.py local look --out "$RUN" --jobs 2
 # Inspect edits and evidence before applying.
 python pipeline.py passes apply --out "$RUN"
 ```
+
+Use the same page selection, context mode and reasoning budget for the check and the read. The check calls the loopback server's `/apply-template` and `/tokenize` endpoints and compares each request plus its output allowance with the per-slot context from `/props`. A negative `minimum_spare` means at least one request is too large. It neither writes to the pass nor checks model file identity. It covers prepared text requests only. Keep the server and settings fixed and use `--verify-cache` separately after generation.
+
+On the [four-page pilot](budget.md) with a 2,048-token reasoning allowance, the check matched all 17 recorded prompt lengths. The 76 target rows required 81,964 input tokens across requests. The largest request needed 9,860 tokens including the output allowance, leaving 6,524 in the 16,384-token slot. Recheck on your own build.
 
 Layout and image review can both be omitted. Prepare a gallery excluded from the evaluation split. For a subset, prepare the subset into a fresh run or give `local` the matching `--pages 1,3,7` list of manifest positions. Selecting target pages does not make a mixed manuscript blind. Text prepared in writer order can contain rows from other pages. Formula-only lines remain context. Formula recognition is out of scope.
 

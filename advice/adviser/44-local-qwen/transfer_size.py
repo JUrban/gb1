@@ -5,18 +5,8 @@ from pathlib import Path
 
 from transfer import require, sha, decode, order
 from transfer_qwen import Client, groups
-from qwen_local import Ask, encoded
+from qwen_local import Ask
 from qwen_text import text_groups
-
-
-def size(reader, request):
-    require(not request["images"], "text only")
-    body = reader.body(**request)
-    text = reader.server.request("/apply-template", body)["prompt"]
-    data = encoded(dict(content=text, add_special=True, parse_special=True))
-    ids = reader.server.request("/tokenize", data)["tokens"]
-    require(ids and all(type(i) is int for i in ids), "server returned invalid length")
-    return sha(body), len(ids), decode(body)["max_tokens"]
 
 
 def calibrate(reader, folder):
@@ -25,7 +15,7 @@ def calibrate(reader, folder):
     for p in (30, 53, 89, 118):
         page = (folder / f"pages/p{p:03d}.txt").read_text(encoding="utf-8")
         for _, req in text_groups(page, prompt, p):
-            digest, count, _ = size(reader, req)
+            digest, count, _ = reader.text_size(**req)
             info = decode((folder / "local/requests" / (digest + ".json")).read_bytes())
             require(info["sha256"] == digest and info["usage"]["prompt_tokens"] == count,
                     "historical prompt length mismatch")
@@ -51,7 +41,7 @@ def measure(reader, folder, digest):
             raw = (folder / "readings" / (key + ".json")).read_bytes()
             require(sha(raw) == seal[key], "changed optical input")
             for _, req in groups(key, decode(raw)):
-                _, count, ceiling = size(reader, req)
+                _, count, ceiling = reader.text_size(**req)
                 lengths.append(count)
                 limits.append(count+ceiling)
                 retries.append(count+ceiling+4096-req["max_tokens"])
