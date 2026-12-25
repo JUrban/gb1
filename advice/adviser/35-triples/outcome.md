@@ -9,7 +9,7 @@
 | 99.18 | … die Tripel von **1 1 4 bis k k k**. |
 | 99.21 | … weil sonst die Formel **k-zählig identisch** wäre. |
 
-**Keep identisch.** The top seven labelled matches to the disputed sign are all forms of *identisch*. Compare [82.06](../../../annotations/align/p082.txt), including the exact expression *k-zählig identisch*, and 100.12, whose line contains **both** *erfüllbar* and *identische*. Those final two controls give .704 and .983 cosine to the disputed component. On 99.17 the first three labelled matches are *erfüllbar*, including both examples from 100. The two words have very different long strokes.
+**Keep identisch.** The top eight labelled matches to the disputed sign are all forms of *identisch*. Compare [82.06](../../../annotations/align/p082.txt), including the exact expression *k-zählig identisch*, and 100.12, whose line contains **both** *erfüllbar* and *identische*. Those final two controls give .704 and .983 cosine to the disputed component. On 99.17 the first three labelled matches are *erfüllbar*, including both examples from 100. The two words have very different long strokes.
 
 **Flag the argument separately.** The definition on [83.03–04](../../../transcription/de/p083.md) requires truth under every substitution of the relevant size. Stopping the construction gives one finite satisfying interpretation. Bernays may be speaking of the truth of the formula with the functions already fixed or may have slipped. Without a change in what *identisch* means, *erfüllbar* is what this step establishes. This is a useful stress test for a reasoner trained to make the reasoning consistent at all costs. The machine here was right to resist the most natural emendation.
 
