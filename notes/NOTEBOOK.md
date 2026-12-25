@@ -2919,3 +2919,32 @@ Side results of the same hour:
 - A1 (split model, last checkpoint) is reading all pages except the test pages on the CPU for the edition
   (`data/readings_ngram_a1`, language model `models/lm_best_all`).
 
+## The arm for the one test read, written down before it (25 Dec, 01:10)
+
+The six test pages (25, 45, 64, 85, 91, 113) have not been read by anything of the new chain.  They are read
+now, once, with this arm, chosen on the folds and fixed here before any of it runs:
+
+1. **Recogniser**: A1, `models/f2_joint_a1_p1r6z_s1/last.pt` (the last checkpoint: no choice of checkpoint on the
+   development pages, as in the folds), decoder `config/decoder.json` ("best"), language model `models/lm_best2`
+   (development and test pages held out), read blind:
+   `read_pages.py --model ... --pages 30,53,89,118,25,45,64,85,91,113 --blind --lm models/lm_best2 --out data/readings_blind_a1`.
+2. **Text pass**: one Opus reader, instructions `config/corrector.md` (v1, unchanged), page files from
+   `correct.py pages data/readings_blind_a1` (blind: no row is shown with its transcription), the ten pages in
+   one folder, the same prompt as for the folds.
+3. **Image pass**: two Opus readers (pages 25, 30, 45, 53, 64 and 85, 89, 91, 113, 118), instructions
+   `config/look_again.md` unchanged, material from `look_again.py make-pages`, gallery from
+   `look_again.py gallery -1 --ban 30,53,89,118` (1,171 spellings from the word bank; no development or test page).
+4. **Score**: `correct.py score-pages data/readings_blind_a1 --pages 25,45,64,85,91,113` for the recogniser,
+   the text pass (strict) and the image pass (final).  The figure of the arm is the word error of the image
+   pass on the test pages; the development pages are scored the same way as a side figure.  The old chain's
+   reading of the same pages (`data/readings_blind`, 34.1 % by `score.py`) is scored by the same script for the
+   like-for-like comparison.
+
+Whatever comes out is the figure; no second run, no repair of single answers.  Fold expectation for
+orientation: recogniser 29 %, text pass 19 %, image pass 15 %, on pages of average difficulty; the four
+development pages are easier than average (A1 17-18 %).
+
+Not waited for: the large pre-training with written-form targets (ends about 07:00) and the w3 fold.  If one
+of them gives a better recogniser later, it will be judged on the folds (3,247 tokens, four times the test
+pages); the test pages are spent with this reading.
+

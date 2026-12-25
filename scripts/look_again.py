@@ -3,8 +3,9 @@ The reader gets, per page, the recogniser's readings, the reading after the text
 (sheets of five labelled rows and the single rows) and a gallery of labelled outlines of the same hand from pages
 the fold model has not seen.  Instructions: config/look_again.md.  Results: reports/corrector.md.
 
-    look_again.py gallery FOLD OUT_DIR
+    look_again.py gallery FOLD OUT_DIR [--ban PAGES]          (FOLD -1: no fold; the test pages are always left out)
     look_again.py make ARM FOLD OUT_DIR STAGE1_ANSWERS... --pages 3,4,5 [--gallery DIR]
+    look_again.py make-pages READINGS OUT_DIR STAGE1_ANSWERS... --pages 3,4,5 [--gallery DIR] [--known]
     look_again.py merge STAGE2_ANSWERS OUT_DIR STAGE1_ANSWERS...
     look_again.py calibrate ARM "STAGE1/f{fold}" "STAGE2/f{fold}" [--out F]
     look_again.py apply READINGS OUT_DIR --stage1 DIR... --stage2 DIR... [--pages ...]
@@ -35,7 +36,7 @@ def gallery_choice(records, banned_pages, per_word=4):
 def gallery(a):
     import cv
     from htr.data import TEST_PAGES
-    ban = set(cv.fold(a.fold)) | set(TEST_PAGES)
+    ban = set(TEST_PAGES) | ({int(x) for x in a.ban.split(",")} if a.ban else set()) | (set(cv.fold(a.fold)) if a.fold >= 0 else set())
     recs = [json.loads(ln) for ln in open(f"{BANK}/index.jsonl", encoding="utf-8")]
     os.makedirs(a.out, exist_ok=True)
     ix = {}
@@ -45,15 +46,19 @@ def gallery(a):
             assert int(re.search(r"_p(\d+)_", f).group(1)) not in ban
             shutil.copyfile(f"{BANK}/img/{f}", f"{a.out}/{f}")
     json.dump(ix, open(f"{a.out}/index.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    print(f"fold {a.fold}: {len(ix)} spellings, {sum(map(len, ix.values()))} crops ->", a.out)
+    print(f"{len(ix)} spellings, {sum(map(len, ix.values()))} crops, none from {len(ban)} banned pages ->", a.out)
 
 
-def page_text(page, lines, ans, has_image):
-    """Text file of a page for the image reader: raw, first, alternatives 2-5, the text pass's reading and guess."""
+def page_text(page, lines, ans, has_image, known=False):
+    """Text file of a page for the image reader: raw, first, alternatives 2-5, the text pass's reading and guess.
+    With `known` (never for a blind reading), rows the editors transcribed show their transcription instead."""
     out, n = [f"PAGE {page:03d}", ""], 0
     for l in lines:
         li = int(l["line"])
         first = l.get("lm_text")
+        if known and l.get("spec") == "T" and (l.get("text") or "").strip():
+            out += [f"row {li:02d}", f"  known : {l['text']}", ""]
+            continue
         if first is None or not (l.get("nbest") or first.strip()):
             out += [f"row {li:02d}   [not read by the recogniser]" + ("" if has_image(li) else "  (no image)"), ""]
             continue
@@ -78,10 +83,20 @@ def page_text(page, lines, ans, has_image):
 
 
 def make(a):
-    from PIL import Image, ImageDraw, ImageFont
+    """material for pages of a fold (read blind by the fold's model)"""
     import cv
     pages = [int(x) for x in a.pages.split(",")]
     assert all(p in cv.fold(a.fold) for p in pages), "pages must belong to the fold (its model has not seen them)"
+    build(a, pages, f"{ROOT}/data/cv/{a.arm}", known=False)
+
+
+def make_pages(a):
+    """material for pages of any readings folder; --known shows transcribed rows with their transcription"""
+    build(a, [int(x) for x in a.pages.split(",")], a.readings, known=a.known)
+
+
+def build(a, pages, readings, known):
+    from PIL import Image, ImageDraw, ImageFont
     ans, _ = load_answers(a.stage1)
     for d in ("pages", "sheets", "rows", "answers"):
         os.makedirs(f"{a.out}/{d}", exist_ok=True)
@@ -91,14 +106,14 @@ def make(a):
         font = ImageFont.load_default()
     W, n_rows, n_sheets = 1560, 0, 0
     for p in pages:
-        d = json.load(open(f"{ROOT}/data/cv/{a.arm}/p{p:03d}.json"))
-        assert d["blind"], f"page {p} was not read blind"
+        d = json.load(open(f"{readings}/p{p:03d}.json"))
+        assert d["blind"] != known, f"page {p}: a blind reading shows no transcription, another reading must"
         src = lambda li: f"{ROOT}/data/linecrops/p{p:03d}/l{li:02d}.jpg"
         crops = [int(l["line"]) for l in d["lines"] if os.path.exists(src(int(l["line"])))]
         os.makedirs(f"{a.out}/rows/p{p:03d}", exist_ok=True)
         for li in crops:
             shutil.copyfile(src(li), f"{a.out}/rows/p{p:03d}/r{li:02d}.jpg")
-        text, n = page_text(p, d["lines"], ans, lambda li: li in crops)
+        text, n = page_text(p, d["lines"], ans, lambda li: li in crops, known)
         open(f"{a.out}/pages/p{p:03d}.txt", "w", encoding="utf-8").write(text)
         n_rows += n
         for s in range(0, len(crops), a.per_sheet):
@@ -347,7 +362,10 @@ def calibrate(a):
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
-    s = sub.add_parser("gallery"); s.add_argument("fold", type=int); s.add_argument("out")
+    s = sub.add_parser("gallery"); s.add_argument("fold", type=int, help="fold whose pages are left out; -1: none"); s.add_argument("out")
+    s.add_argument("--ban", help="further pages to leave out (the test pages always are)")
+    s = sub.add_parser("make-pages"); s.add_argument("readings"); s.add_argument("out"); s.add_argument("stage1", nargs="+")
+    s.add_argument("--pages", required=True); s.add_argument("--gallery"); s.add_argument("--per-sheet", type=int, default=5); s.add_argument("--known", action="store_true")
     s = sub.add_parser("make"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("out"); s.add_argument("stage1", nargs="+")
     s.add_argument("--pages", required=True); s.add_argument("--gallery"); s.add_argument("--per-sheet", type=int, default=5)
     s = sub.add_parser("merge"); s.add_argument("stage2"); s.add_argument("out"); s.add_argument("stage1", nargs="+")
@@ -356,4 +374,4 @@ if __name__ == "__main__":
     s = sub.add_parser("apply"); s.add_argument("readings"); s.add_argument("out"); s.add_argument("--stage1", nargs="+", required=True); s.add_argument("--stage2", nargs="+", required=True)
     s.add_argument("--pages", default="all"); s.add_argument("--cal", default=f"{ROOT}/config/look_again_calibration.json")
     a = ap.parse_args()
-    {"gallery": gallery, "make": make, "merge": merge, "calibrate": calibrate, "apply": apply}[a.cmd](a)
+    {"gallery": gallery, "make": make, "make-pages": make_pages, "merge": merge, "calibrate": calibrate, "apply": apply}[a.cmd](a)

@@ -310,11 +310,22 @@ def score(a):
 
     torch.set_num_threads(2)
     core = lambda w: re.sub(r"[^a-zäöü]", "", w.lower())
-    L = cv.arm_lines(a.arm)[a.fold][1]
+    if getattr(a, "readings", None):             # any blind reading: its transcribed lines, selected as in the folds
+        from htr.paired import lines_of
+        pages = [int(x) for x in a.pages.split(",")]
+        heads = [json.load(open(f"{a.readings}/p{p:03d}.json")) for p in pages]
+        assert all(h["blind"] for h in heads), "only a blind reading can be scored"
+        L = lines_of(a.readings, pages)
+        held = sorted({q for h in heads for q in (h.get("heldout") or [])})
+        assert set(pages) <= set(held), "the reading model has seen some of these pages"
+        a.arm, a.fold, a.only = "-", "-", None
+    else:
+        L = cv.arm_lines(a.arm)[a.fold][1]
+        held = sorted(set(cv.fold(a.fold)) | set(TEST_PAGES))
     if a.only:                                   # e.g. the rows a replay left to read
         keep = {tuple(k) for k in json.load(open(a.only))}
         L = {k: v for k, v in L.items() if (k[0], int(k[1])) in keep}
-    cnt = train_counts(sorted(set(cv.fold(a.fold)) | set(TEST_PAGES)))
+    cnt = train_counts(held)
     lpf = f"/project/data/cv/_lp/{a.arm.split('_')[0]}_f{a.fold}.full-v1.pkl"        # written by cv_tune.py
     lp = {(r["page"], int(r["line"])): r["lp"] for r in pickle.load(open(lpf, "rb"))["rows"]} if os.path.exists(lpf) else {}
     ans, bad = load_answers(a.dirs)
@@ -528,6 +539,7 @@ if __name__ == "__main__":
     s.add_argument("--n", type=int, default=120); s.add_argument("--seed", type=int, default=0)
     s = sub.add_parser("score"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("label"); s.add_argument("dirs", nargs="+"); s.add_argument("--out")
     s.add_argument("--only", help="JSON list of [page, row]: score these rows only")
+    s = sub.add_parser("score-pages"); s.add_argument("readings"); s.add_argument("label"); s.add_argument("dirs", nargs="+"); s.add_argument("--pages", required=True); s.add_argument("--out")
     s = sub.add_parser("changes"); s.add_argument("score"); s.add_argument("dirs", nargs="+")
     s = sub.add_parser("pages"); s.add_argument("readings"); s.add_argument("out"); s.add_argument("--pages", default="all"); s.add_argument("--alts", type=int, default=8)
     s.add_argument("--known", action="store_true", help="show transcribed rows with their transcription (never for a blind reading)")
@@ -536,4 +548,4 @@ if __name__ == "__main__":
     s = sub.add_parser("calibrate"); s.add_argument("arm"); s.add_argument("dirs", nargs="+", help="answer folders; {fold} is replaced by the fold number")
     s.add_argument("--folds", default="0,1,2"); s.add_argument("--field", default="strict"); s.add_argument("--out")
     a = ap.parse_args()
-    dict(make=make, examples=examples, score=score, changes=changes, calibrate=calibrate, pages=pages, apply=apply)[a.cmd](a)
+    {"make": make, "examples": examples, "score": score, "score-pages": score, "changes": changes, "calibrate": calibrate, "pages": pages, "apply": apply}[a.cmd](a)
