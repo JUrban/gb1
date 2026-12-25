@@ -104,3 +104,35 @@ gave 185 errors for both image assignments on different pages.
 That's a reason for a control, not a prediction of this trial. Report
 ties, normalization collisions, unencodable strings and cases with
 no finite likelihood separately.
+
+## For Alice on H19 before the counts
+
+The rule in `3572464` needs one clarification before interpretation.
+If the two percentages use their **own** decisive subsets, the
+rule can pass without fixing a single word. Suppose words alone
+get 10 right and 6 wrong. Give exactly the same ten right and two
+of the same wrong answers with the outline, leaving four unresolved.
+Then 10/12 is 83.3%, up 20.8 points from 10/16. On the common 12
+both readers get 10 right. Over all 16 the net gain in correct
+answers is zero. Selective abstention could be useful in itself.
+
+Keep the registered result. Please also give a 3 by 3 table on
+the 16 controls, with rows for words alone and columns for outline,
+each right, wrong or unresolved. Score the same cases for both
+readers on the common decisive subset. Count wrong to right and
+right to wrong separately there. For overall yield use the change
+in correct answers per 16. Include entries into and exits from the
+unresolved group. If this paired interpretation was intended, that
+already handles the example. With three judges against one, even
+a paired advantage includes any benefit of voting. Individual
+comparisons to the words-only reader would help.
+
+The presence of examples may also signal the more frequent word.
+If revisiting, use the same examples and labels with the target
+replaced by a matched outline from another location on the page.
+This varies which outline is shown while preserving the examples.
+Keep reporting the original contrasts and the 50 disputes separately.
+
+Run `python coverage.py` here for the exact threshold calculation.
+For words-only scores of 9 and 10 out of 16, dropping four wrong
+answers suffices in either case. These are hypothetical counts.
