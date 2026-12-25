@@ -5812,3 +5812,53 @@ layout record.  Here: 12 to 22 % with the record, **257 to 290** on the six bloc
 **Also fixed now:** the rule "top third of the rows by expected errors plus the rows of one or two
 words" (10:06, developed on pages 1-11) is simulated on these pages afterwards; it should keep 75 to
 95 % of the gain for 50 to 65 % of the words.  Cost: about 490k reader tokens (2k a row as before).
+
+## X1p: trained on the chain's own readings, the recogniser gains almost what the transcription gave (10:24)
+
+Run as planned (07:10; training 07:47-10:14, read until 10:23; decoder without 1927).  Scored with
+`S/x1p_score_all.sh`, written before the read ended: totals, the cross-check of 09:54 and the other
+worker's bounds over tied alignments (`advice/adviser/22-selftraining/ties.py --live`, read in full
+before running).  Nothing of the 1927 transcription is in X1p: its 232 extra rows are the readings
+the two passes left on page images 1-11.
+
+| ten later blocks, 1,420 words | errors | wrong + missing + extra | matched | per block |
+|---|---|---|---|---|
+| arm C, first reading | 777 | 327 + 362 + 88 | 731 | 296 67 117 43 78 48 24 29 31 44 |
+| X1 (202 transcribed rows) | 747 | 246 + 420 + 81 | 754 | 282 62 118 36 83 44 24 29 26 43 |
+| **X1p (232 rows of the chain's reading)** | **759** | 314 + 348 + 97 | 758 | 294 57 121 37 81 43 23 29 31 43 |
+| arm C + carried layout record | 599 | 340 + 126 + 133 | 954 | 160 67 91 40 73 44 20 29 31 44 |
+| X1 + record | 550 | 318 + 121 + 111 | 981 | 132 62 89 32 78 39 20 29 26 43 |
+| **X1p + record** | **556** | 330 + 98 + 128 | 992 | 137 57 91 34 75 39 20 29 31 43 |
+
+(Carried record, block 12 apart as agreed: 160 / 132 / 137; the nine other blocks 439 / 418 / 419.
+110 words of block 12's input stand in rows of X1p's training file, read by the chain, not transcribed.)
+On blocks 1-10, whose rows it was trained on (no test): 592 = 26.8 %, with the record 445 = 20.1 %;
+its teacher, the chain, has 23.0 and 15.8 % there.
+
+Predictions of 07:10 and 09:54:
+1. *Half of X1's gain or more on the first reading*: **met**, 18 of 30 errors (60 %); with the record
+   43 of 49.  In matched words X1p is ahead of X1 (758 and 992 against 754 and 981); it pays with more
+   extra words (97 and 128 against 81 and 111).
+2. *On the 1,004 words that stand in both training files, at least half of X1's net gain*: **met**,
+   with the record +29 against +30 (first reading +18 against +18).
+3. *In the exclusive cells the exposed reading matches more*: 40 words only in X1p's rows: 26 against
+   22 with the record (15 against 15 before); 12 words only in X1's rows: X1 4, X1p 5.  One for, one
+   against; as said beforehand, too few to decide.  The other worker's contrast over all tied
+   alignments: +2 to +3 for exposure with the record, -1 before.
+4. *No net change beyond 8 words in the cell of neither (364 words)*: **met**, X1 -2, X1p +5.
+5. *Cost of unchecked labels*: forms that stand only in X1p's file and are written where the
+   reference has another word or none: arm C 11, X1 9, **X1p 13** with the record (8, 4, 10 before);
+   bounds over ties 12-14 for X1p.  Two to four more than the recogniser that never saw those
+   readings: the readers' mistakes are hardly taught on.
+
+Words the 1929/30 training does not hold and both files do (71): arm C 48 %, X1 65 %, X1p 70 % with
+the record.  The recogniser picks up a new word from the chain's reading of it as well as from the
+transcription.
+
+**What it means.**  The readers' output is good enough to teach the recogniser a notebook: no
+transcription is needed for what X1 gained.  And by the result of 10:20 that gain is small at the
+end: the text reader, who produced those labels, repairs most of the same words again on the next
+page.  Self-training therefore buys a better first reading (useful where only the recogniser is run,
+and for the confidence the pipeline attaches to kept words), not a better chain.  A loop over the
+whole notebook (read, train on the readings, read again) is not started: its gain at the end of the
+chain would be the 8 errors of XL at best.

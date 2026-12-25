@@ -65,6 +65,20 @@ Working notes with every experiment, dead end and decision are in
   structure (all 24 struck rows, 38 of 42 moved rows, both links between pages), and a text reader who
   gets the rows in the writer's order makes fewer errors than three runs in page order (329 against
   349, 355, 353 on 1,112 words; rule and control set before the runs).
+* **What pages of the same notebook teach, and which part of the chain reads new words**
+  (`reports/ms1927.md`, 2b; every run with its plan written first).  Trained with the 202 transcribed
+  rows of pages 1-11, the recogniser reads later pages 2.1 points better (777 → 747 errors of 1,420
+  words), and the gain lies in words that occur in those rows.  Trained with the chain's *own* reading
+  of the same pages instead, no transcription at all, it gains almost the same (759; with the layout
+  record 556 against 550).  Given to the decoder or to the reader as notes, the pages gain nothing.
+  And the text reader absorbs most of such a gain: after the text pass the better recogniser is 8
+  errors ahead of 1,112 words, not 43.  Words that are in no training text are a fifth of new material;
+  the recogniser matches 35-49 % of them, the text reader, who sees no image, lifts that to 66-77 %,
+  and the image reader adds mostly known words.  After the whole chain they are 22 % of the text and
+  46 % of the unmatched words, and a new word "confirmed" by the image reader is right 71 times in 100.
+  The recogniser cannot check them (its fit to the ink does not separate right from wrong among the
+  words the readers changed); a second reader who saw neither proposal nor recogniser can (85-91 %
+  right where the two agree, half where they differ).
 * Every machine-read word carries a probability that follows from its history (kept from the
   recogniser, changed by the first reader, confirmed or changed by the second), calibrated on
   transcribed pages read blind: 95 % of the words in class H are right, 80 % of M.  U words are
