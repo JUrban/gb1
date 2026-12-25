@@ -60,7 +60,11 @@ Working notes with every experiment, dead end and decision are in
   by three readers with the frozen instruction, from 46.0 % to 39.0 %, and to 30.4 % once a chain of
   insertions over three pages, which the readers had recorded, is followed (a change made after
   scoring; both figures in the report).  The two page blocks that every earlier table set aside as
-  "not aligned" were this chain.
+  "not aligned" were this chain.  The record is read once per page and carried to any other reading of
+  the same rows, and it now comes *first*: a reader shown only the recogniser's words finds the same
+  structure (all 24 struck rows, 38 of 42 moved rows, both links between pages), and a text reader who
+  gets the rows in the writer's order makes fewer errors than three runs in page order (329 against
+  349, 355, 353 on 1,112 words; rule and control set before the runs).
 * Every machine-read word carries a probability that follows from its history (kept from the
   recogniser, changed by the first reader, confirmed or changed by the second), calibrated on
   transcribed pages read blind: 95 % of the words in class H are right, 80 % of M.  U words are
