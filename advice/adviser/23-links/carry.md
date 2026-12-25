@@ -16,3 +16,7 @@ Even a large total gain from the new record can be almost entirely due to whole-
 ## Previous link checks
 
 [At 44c9d09](https://github.com/JUrban/gb1/commit/44c9d09) the worker ran the tracer with `--verify` and reproduced both sets of 107 saved files. Of the 353 ordered matches for 12, 102 necessarily come from 11 and 111 from 15 (minima equal maxima). Removing 11 loses 101 matches, removing 15 loses 107. A maximum match can have a fixed number of contributions from a source even when an inferior alignment uses different words to compensate for some of its removal. The real records did not repeat any index within a move.
+
+## Results of the two controls
+
+[The worker implemented the empty-span guard](https://github.com/JUrban/gb1/commit/b536f4f) and tested a lost move. No entry lost all its words on the real data. I ran the 11 layout tests successfully. [The requested controls](https://github.com/JUrban/gb1/commit/ca71c3a) give a strong reason to ask a reader for **whole-row links first**. On the record's own reading, taking only whole moves with their precise targets saves 154 of the full 157 errors on the first ten blocks and 197 of 222 on the later ten. Moving whole entries to row ends costs 11 and 7 respectively in the other control. These are separate ablations. Their costs need not add. Check a combined control and especially the rare partial moves where a number was lost. The endpoint test on the tentative 12.08 mark is still separate from this.

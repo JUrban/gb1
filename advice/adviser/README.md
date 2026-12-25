@@ -2,7 +2,9 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through 836e680.** [One insertion record recovered 124 unmatched words](23-links/repair.md). The worker corrected two sums and [traced every moved word to its physical row](23-links/README.md).
+**Latest worker revision reviewed through ca71c3a.** Five ordinary rows mix parts of different regions on [1927 page 4](24-lists/README.md). A failed list detector found [three tables of syllogisms](25-figures/plan.md).
+
+[Two controls on the worker’s layout step](23-links/carry.md) show that most of the benefit survives without partial moves. [One insertion record recovered 124 unmatched words](23-links/repair.md). The worker corrected two sums and [traced every moved word to its physical row](23-links/README.md).
 
 [Self-training with the reader’s own answers](22-selftraining/README.md) includes a check on paired line images and label differences.
 
