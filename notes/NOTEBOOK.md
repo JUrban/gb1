@@ -2875,3 +2875,47 @@ M (0.60+) 1,114, predicted 75.0 %, right 74.3 %; L (0.30+) 130, predicted 50.1 %
 text can carry honest H / M / L marks: no corrected word reaches class H (the best corrected category is 78 %
 right), which is the right reading of "restored by knowledge, not read with certainty".
 
+## The second look confirmed on three folds: 29.3 % -> 19.4 % -> 15.1 % (25 Dec, 01:06)
+
+Eight Opus image readers on the pages the pilot had not used (two groups of fold 0, all of folds 1 and 2),
+instructions `config/look_again.md` unchanged, one run per group, each on top of the Opus text pass of its fold.
+All nine tool logs (pilot included): no file outside the reader's own folder.  Scored with `correct.py score`
+on the merged answers (`look_again.py merge`); paired totals by `total.py` (scratch).
+
+| word errors (strict) | fold 0 (1,076) | fold 1 (1,078) | fold 2 (1,093) | all (3,247 tokens, 540 lines, 70 pages) |
+|---|---|---|---|---|
+| recogniser A1 (lexicon + language model) | 327 = 30.39 % | 303 = 28.11 % | 321 = 29.37 % | 951 = 29.29 % |
+| + text pass (Opus) | 205 = 19.05 % | 204 = 18.92 % | 221 = 20.22 % | 630 = 19.40 % |
+| + image pass (Opus) | 155 = 14.41 % | 175 = 16.23 % | 161 = 14.73 % | **491 = 15.12 %** |
+
+Image pass against text pass: -4.28 points (page bootstrap, 95 %: -5.46..-3.19); lines better 111, worse 17;
+pages better 48, worse 4, same 18.  Against the recogniser: -14.17 points (-16.86..-11.77).  On folds 1 and 2
+alone, which were never used to develop either pass: 425 = 19.58 % -> 336 = 15.48 %.  Without page 4 (the
+literature page with much longhand): 19.09 % -> 15.04 % (-4.05; -5.15..-3.03), so the gain is not that page.
+
+Tokens the image pass changed against the text pass: 140 made right, 17 spoiled, 91 wrong before and after.
+Of the 17 spoiled, 8 are punctuation or a ditto mark written as the manuscript has it where the transcription
+writes the words out (wie -> „, ist -> „, wollen -> wollen,), the rest endings and short words
+(einsetzung -> einsetzungen, axiome -> axiom, wir -> werden, den -> einen).  Recall of never-seen words on fold 0:
+41 % (recogniser) -> 79 % (text) -> 84.5 % (image); folds 1 and 2: 44 % -> 70 % -> 77 %.
+
+What the nine readers agree on (their own words, summarised): the image decides (a) whether a word is there at
+all - missing words, surplus words, struck-out ink, formula letters read as words; (b) longhand: names, years,
+numerals, page numbers; (c) long technical words, whose outlines are distinctive, and short words with a sign
+of their own, by comparison with the gallery.  It does not decide endings (mostly not written) and pairs that
+share one sign in this hand (wird/werden, hat/haben, das/dass, bilden/binden).  Open conventions they met:
+ditto marks, struck-out words, an ink line cut into two row strips.
+
+Cost (the agents' own token totals): 2.32 million tokens for 75 pages = 31,000 per page for the image pass, on
+top of about 11,000 per page for the text pass.
+
+Side results of the same hour:
+- **Key decoding does not help** (agent report `data/agents/units/REPORT.md`, folds 0 and 1, nothing trained):
+  decoding A1's posteriors to written-form keys and letting the language model choose the word gives 634 (r2)
+  and 677 (r3) word errors of 2,154 against 630, and fewer unseen words right (123 and 105 of 304 against 131).
+  In the raw reading of unseen words consonants are wrong as often as vowels (22.5 % and 25.5 %), endings are
+  26 % of the gap: the deficit is not "vowels and endings".  With perfect keys the language model would pick the
+  right unseen word in 91 % (r1) to 66 % (r4).  This says nothing yet about *training* on keys (the w3 run).
+- A1 (split model, last checkpoint) is reading all pages except the test pages on the CPU for the edition
+  (`data/readings_ngram_a1`, language model `models/lm_best_all`).
+
