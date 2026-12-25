@@ -1,5 +1,8 @@
 """Synthetic numbered marks only. No packets, images, manuscripts or key."""
+from argparse import ArgumentParser
 from collections import Counter
+from contextlib import nullcontext
+from unittest.mock import patch
 import itertools
 import json
 from pathlib import Path
@@ -50,4 +53,8 @@ def census(n):
 
 
 if __name__ == "__main__":
-    print(json.dumps({n: census(n) for n in (1, 2, 3)}, indent=2))
+    parser = ArgumentParser(description=__doc__)
+    parser.add_argument("--legacy", action="store_true", help="use the original within-row pairing")
+    opt = parser.parse_args()
+    with patch.object(F, "pair_by_mark", F.pair) if opt.legacy else nullcontext():
+        print(json.dumps({n: census(n) for n in (1, 2, 3)}, indent=2))

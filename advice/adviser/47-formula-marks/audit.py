@@ -30,7 +30,7 @@ def deletions(edits, skipped):
     return {k for k, ops in commands.items() if ops == ["delete"]}
 
 
-def counts(a, b, holder, read, marks, deleted):
+def counts(a, b, holder, read, marks, deleted, legacy=False):
     first, second = F.formulas_by_row(a, holder), F.formulas_by_row(b, holder)
     totals = Counter()
     for pg, row in sorted(set(first) | set(second)):
@@ -38,11 +38,12 @@ def counts(a, b, holder, read, marks, deleted):
             continue
         left, right = first[pg, row], second[pg, row]
         def addresses(values, tokens):
-            raw = [(pg, row, tokens[idx].get("k")) for idx, _, _ in values]
+            raw = [(pg, row, tokens[idx].get("k")) for idx, *_ in values]
             n = Counter(raw)
             return [k if type(k[2]) is int and n[k] == 1 and k in marks else None for k in raw]
         la, rb = addresses(left, a), addresses(right, b)
-        for i, j in F.pair(left, right):
+        match = F.pair if legacy else F.pair_by_mark
+        for i, j in match(left, right):
             if i is None:
                 totals["extra"] += 1
                 continue
@@ -65,7 +66,7 @@ def counts(a, b, holder, read, marks, deleted):
     return totals
 
 
-def audit(run, applied, dirs, mapping):
+def audit(run, applied, dirs, mapping, legacy=False):
     C = F.C
     C.setup(run, mapping)
     raw = C.all_edits(dirs)
@@ -84,7 +85,7 @@ def audit(run, applied, dirs, mapping):
             total["missing_applied"] += 1
             continue
         first = json.loads(path.read_bytes())["tokens"]
-        total.update(counts(first, second[name], name, set(edits), marks, deleted))
+        total.update(counts(first, second[name], name, set(edits), marks, deleted, legacy))
     return dict(sorted(total.items()))
 
 
@@ -94,5 +95,6 @@ if __name__ == "__main__":
     p.add_argument("applied", type=Path)
     p.add_argument("dirs")
     p.add_argument("--map", required=True)
+    p.add_argument("--legacy", action="store_true", help="use the original within-row pairing")
     opt = p.parse_args()
-    print(json.dumps(audit(opt.run, opt.applied, [x for x in opt.dirs.split(",") if x], opt.map), indent=2))
+    print(json.dumps(audit(opt.run, opt.applied, [x for x in opt.dirs.split(",") if x], opt.map, opt.legacy), indent=2))

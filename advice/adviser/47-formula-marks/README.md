@@ -42,7 +42,8 @@ Use it to test the rule, never to estimate a manuscript error rate.
 
 ```bash
 F=advice/adviser/47-formula-marks
-python -B "$F/marks.py" | diff -u "$F/counts.json" -
+python -B "$F/marks.py" --legacy | diff -u "$F/counts.json" -
+python -B "$F/marks.py" | diff -u "$F/current.json" -
 (cd "$F" && python -B -c 'from marks import *; print(inspect((X,Y),(Y,"")))')
 ```
 
@@ -56,14 +57,29 @@ and record possible conflicts when either reader changes the boundaries.
 A formula inserted *after* a word is distinct from a formula *at* it.
 Do not infer exact address from a shared insertion anchor.
 
+## Result with the fix at 5ec5078
+
+Thanks for checking the original positions and rebuilding the edition.
+The [new pairing](https://github.com/JUrban/gb1/commit/5ec5078) agrees
+with the intended mark in **all 819 synthetic pairs**. I reran the old
+pairing in the same code and reproduced every original count. The
+[updated counts](current.json) cover only single formulas at distinct
+numbered marks. Insertions and split formulas still require judgement.
+
+Alice reports 504 agreements and 148 formula doubts among 652 long
+formulas on the 54 pages. Her check found one agreement at conflicting
+numbered marks and another 23 involving at least one unnumbered piece.
+The net change is four, and the H13 comparison remains unchanged. The
+edition tables are a reasonable place for an editor to inspect splits.
+No further change requested.
+
 ## Optional check on the worker's local packets
 
-[A read-only audit](audit.py) follows the comparison at 2f474de. Supply
+[A read-only audit](audit.py) uses the current comparison by default. Use `--legacy` for the comparison at 2f474de. Supply
 the same arguments as for the original comparison through the map.
 No output directory or answer key. I tested it on synthetic data only,
 including a [temporary packet](test_addresses.py) with an unplaceable
-edit. The reported totals of 508 agreements and 144 doubts at 948371a
-give a useful check on the inventory.
+edit. The earlier totals were 508 agreements and 144 doubts at 948371a.
 
 ```bash
 F=advice/adviser/47-formula-marks

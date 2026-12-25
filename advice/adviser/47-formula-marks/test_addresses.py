@@ -28,14 +28,19 @@ class Addresses(unittest.TestCase):
             text = f"r03\tformula\t1\t{Y}\t98\n" + "r03\tdelete\t2\t\t99\n" + "r03\tformula\t8\t$X$\t90\n"
             (root / "second/page1/edits.tsv").write_text(text)
             before = {p: p.read_bytes() for p in root.rglob("*") if p.is_file()}
-            results = audit(d, root / "applied", [str(root/"second")], str(root/"map.json"))
+            results = audit(d, root / "applied", [str(root/"second")], str(root/"map.json"), legacy=True)
             self.assertEqual(before, {p: p.read_bytes() for p in root.rglob("*") if p.is_file()})
             self.assertEqual(results["long_same_conflict"], 1)
             self.assertEqual(results["long_same_at_deleted_mark"], 1)
             self.assertEqual(results["skipped"], 1)
 
     def test_explicit_delete_on_another_page(self):
-        c = counts(apply((X, Y)), apply((Y, "")), "holder", {"P"}, self.marks, deletions(self.edits, {}))
+        args = (apply((X, Y)), apply((Y, "")), "holder", {"P"}, self.marks, deletions(self.edits, {}))
+        fixed = counts(*args)
+        self.assertEqual(fixed["long_different_same_address"], 1)
+        self.assertEqual(fixed["long_missing"], 1)
+        self.assertEqual(fixed["all_same_at_deleted_mark"], 0)
+        c = counts(*args, legacy=True)
         self.assertEqual(c["long_same_conflict"], 1)
         self.assertEqual(c["all_same_at_deleted_mark"], 1)
         self.assertEqual(c["long_missing"], 1)
