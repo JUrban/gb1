@@ -6154,3 +6154,62 @@ repaired before the whole notebook is read: a cancelled page must not take a lin
 
 Text pass prepared by `passes text` (instruction byte for byte this morning's): 491 rows, two Opus
 readers (pages 17-27: 223 rows; 28-38: 268 rows), launched 12:52.
+
+## N20, text pass done; image pass started (12:59)
+
+Two Opus readers: 152k tokens (pages 17-27, 223 rows, 151 changed in the strict reading) and 183k
+(pages 28-38, 268 rows, 176 changed); 335k = 16.7k a page (17k this morning); 21 and 29 tool calls, logs
+clean.  **Rows changed 327 of 491 = 67 %** (expected 55 to 75 %; nine pages this morning 67 %).  Both
+report the same split as this morning's reader: technical words and names restored from the raw letters
+(Normalmenge, Dualbruch, Wesenserkenntnis; Kette, Inbegriff, Gleichzähligkeit, Cantor, Frege), short
+words and symbols not; the struck drafts of pages 28-30 mostly left as first read.
+`passes look` with the 1929/30 gallery (instruction and gallery byte for byte this morning's): 491 rows,
+106 sheets.  Seven Opus readers launched 12:59, three pages each, the last one two.
+
+## The user's question: is the local GPU still needed? (12:59)
+
+Asked today, with the remark that the other worker uses none.  My answer, from figures already in
+`reports/ms1927.md` (section 2b, blocks 1-10, 2,209 words, before the layout step existed):
+
+| route | word errors | Opus tokens a page |
+|---|---|---|
+| recogniser alone | 37.7 % | 0 |
+| recogniser + text reader | 27.3 % | 10k |
+| recogniser + text + image reader | 23.0 % | 66k |
+| image-only reader, no recogniser | 25.7 % | 65k |
+| two image-only readings + a third reader, no recogniser (four pages) | 21.7 % | about 234k |
+| the same with the recogniser as one of the two witnesses (four pages) | 20.7 % | about 154k |
+
+* To run the chain no GPU is needed (the recogniser reads on the CPU); the GPU is for training it.
+* The readers do most of the work, and a chain without the recogniser reaches the same level at two to
+  three times the tokens.  What the recogniser buys is the 10k-token text pass that gets as far as a
+  65k-token image-only reading, the word positions (gallery crops, carrying a layout record from one
+  reading to another) and the confidence marks.
+* More training has stopped paying at the end of the chain (arm XL this morning: 43 errors ahead at
+  first reading, 8 after the text pass).  So: the recogniser stays as the frozen, cheap first stage; no
+  further GPU experiments after the fine-tune that is running; work goes into the reader stages.
+* Not measured: a chain without recogniser that has the layout step (the layout record is tied to the
+  rows and word positions of a reading).  About 1M tokens on the nine later pages; offered to the user,
+  not started.
+
+## The other worker's folders 31 to 39 (12:59)
+
+Read for me by one Opus agent (144k tokens; it read the nine folders and ran nothing; summary in
+`S/adv31/report.md`), the packet scripts of 32 and 36 read by me.  What I take from them:
+* 31 (letter-shape check of a reader's proposed word: AUC 0.465 on 483 changed words, right and wrong
+  edits equally often in the top tenth) agrees with my two closed attempts (optical fit of final words
+  0.54; unread ink 0.50).  Three independent tries, one answer: the ink statistics we have do not tell a
+  right reader edit from a wrong one.  Its advice "keep reading every row" is what the row-rule test
+  found this morning.
+* 33 (neighbouring signs find a parallel line: 65 hits on 532 rows against 180 for a text search; for
+  words missed by the first reading 6 to 9 rows against 7) is a retrieval tool for an uncertain phrase,
+  not yet a gain over searching the text.
+* 32, 35, 36, 38, 39 are proposals on single places of the 1929/30 edition (Vermeidung against Vermehrung
+  in two headings; row ends on 99; f((y)) against f(f(y)) on 106 and two overwritten letters on 107;
+  brackets on 114-116; Zahlseins on 117).  They are doubts about the transcription or readings of gaps,
+  and by the rule of this project they are settled on the ink by a reader who does not know the
+  proposal.  The packets the other worker prepared for that (`plates.py`, `gap.py`, `blind99.py`,
+  `reader36.py`: crops under shuffled tags, key kept apart) are sound as far as I have read them; they
+  import a helper chain from folders 16 and 32 that I have not read to the end.  **Queued after the
+  20-page run**: one blind reader on the four packets (about 22 small images), results into
+  `notes/transcription_doubts.md`; the transcription itself is not changed.
