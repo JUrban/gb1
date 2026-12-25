@@ -59,8 +59,9 @@ class Invalid(Exception):
 
 
 class Client(Server):
-    def __init__(self, replay=False):
-        super().__init__(PORT, ALIAS, reasoning_budget=BUDGET)
+    def __init__(self, replay=False, timeout=600):
+        require(type(timeout) is int and timeout > 0, "positive transport timeout required")
+        super().__init__(PORT, ALIAS, timeout=timeout, reasoning_budget=BUDGET)
         self.replay = replay
 
     def request(self, route, body=None):
@@ -165,7 +166,7 @@ def process(key, raw, expected, folder, server):
     return digests
 
 
-def run(source, digest, out, mode):
+def run(source, digest, out, mode, timeout=600):
     start = time.monotonic()
     seal = (source / "sealed.json").read_bytes()
     require(sha(seal) == digest, "wrong optical seal")
@@ -186,7 +187,7 @@ def run(source, digest, out, mode):
     print("Validated", total, "rows,", targets, "targets,", calls, "requests", flush=True)
     if mode == "plan":
         return
-    server = Client(mode == "replay")
+    server = Client(mode == "replay", timeout=timeout)
     settings = dict(model=ALIAS, input_sha256=digest, prompt=sha(template().encode()),
                     budget=BUDGET, spacing=True, context="page", n_alts=8,
                     targets=targets, calls=calls, batch=5)
@@ -213,5 +214,7 @@ if __name__ == "__main__":
     parser.add_argument("--source", type=Path, required=True)
     parser.add_argument("--digest", required=True)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--timeout", type=int, default=600,
+                        help="loopback socket timeout in seconds, unrelated to generation limits")
     a = parser.parse_args()
-    run(a.source, a.digest, a.out, a.mode)
+    run(a.source, a.digest, a.out, a.mode, timeout=a.timeout)

@@ -1,0 +1,122 @@
+[
+  {
+    "start_sec": 18960,
+    "duration_sec": 300,
+    "tokens": 22066.067,
+    "slot_seconds": 538.897,
+    "longest_interval_sec": 3.354,
+    "coverage": 0.8982,
+    "tokens_per_slot_second": 40.947,
+    "observed_tokens_per_second": 73.554
+  },
+  {
+    "start_sec": 19260,
+    "duration_sec": 300,
+    "tokens": 16077.916,
+    "slot_seconds": 531.795,
+    "longest_interval_sec": 5.654,
+    "coverage": 0.8863,
+    "tokens_per_slot_second": 30.233,
+    "observed_tokens_per_second": 53.593
+  },
+  {
+    "start_sec": 19560,
+    "duration_sec": 300,
+    "tokens": 13631.097,
+    "slot_seconds": 524.414,
+    "longest_interval_sec": 8.227,
+    "coverage": 0.874,
+    "tokens_per_slot_second": 25.993,
+    "observed_tokens_per_second": 45.437
+  },
+  {
+    "start_sec": 19860,
+    "duration_sec": 300,
+    "tokens": 19096.568,
+    "slot_seconds": 532.688,
+    "longest_interval_sec": 7.785,
+    "coverage": 0.8878,
+    "tokens_per_slot_second": 35.849,
+    "observed_tokens_per_second": 63.655
+  },
+  {
+    "start_sec": 20160,
+    "duration_sec": 300,
+    "tokens": 18952.912,
+    "slot_seconds": 504.057,
+    "longest_interval_sec": 9.1,
+    "coverage": 0.8401,
+    "tokens_per_slot_second": 37.601,
+    "observed_tokens_per_second": 63.176
+  },
+  {
+    "start_sec": 20460,
+    "duration_sec": 300,
+    "tokens": 15296.277,
+    "slot_seconds": 537.157,
+    "longest_interval_sec": 5.896,
+    "coverage": 0.8953,
+    "tokens_per_slot_second": 28.476,
+    "observed_tokens_per_second": 50.988
+  },
+  {
+    "start_sec": 20760,
+    "duration_sec": 300,
+    "tokens": 9966.356,
+    "slot_seconds": 515.687,
+    "longest_interval_sec": 4.95,
+    "coverage": 0.8595,
+    "tokens_per_slot_second": 19.326,
+    "observed_tokens_per_second": 33.221
+  },
+  {
+    "start_sec": 21060,
+    "duration_sec": 300,
+    "tokens": 5902.818,
+    "slot_seconds": 557.602,
+    "longest_interval_sec": 16.015,
+    "coverage": 0.9293,
+    "tokens_per_slot_second": 10.586,
+    "observed_tokens_per_second": 19.676
+  },
+  {
+    "start_sec": 21360,
+    "duration_sec": 300,
+    "tokens": 6659.929,
+    "slot_seconds": 494.311,
+    "longest_interval_sec": 12.0,
+    "coverage": 0.8239,
+    "tokens_per_slot_second": 13.473,
+    "observed_tokens_per_second": 22.2
+  },
+  {
+    "start_sec": 21660,
+    "duration_sec": 300,
+    "tokens": 5862.319,
+    "slot_seconds": 557.303,
+    "longest_interval_sec": 8.143,
+    "coverage": 0.9288,
+    "tokens_per_slot_second": 10.519,
+    "observed_tokens_per_second": 19.541
+  },
+  {
+    "start_sec": 21960,
+    "duration_sec": 300,
+    "tokens": 2156.14,
+    "slot_seconds": 527.771,
+    "longest_interval_sec": 10.508,
+    "coverage": 0.8796,
+    "tokens_per_slot_second": 4.085,
+    "observed_tokens_per_second": 7.187
+  },
+  {
+    "start_sec": 22260,
+    "duration_sec": 300,
+    "tokens": 2021.187,
+    "slot_seconds": 513.388,
+    "longest_interval_sec": 36.964,
+    "coverage": 0.8556,
+    "tokens_per_slot_second": 3.937,
+    "observed_tokens_per_second": 6.737
+  }
+]

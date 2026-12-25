@@ -75,6 +75,23 @@ class TransferQwen(unittest.TestCase):
             with self.assertRaises(ValueError):
                 q.process(*args, q.Client(True))
 
+    def test_timeout_does_not_change_cache_or_success_policy(self):
+        for value in (0, -1, True):
+            with self.assertRaises(ValueError):
+                q.Client(timeout=value)
+        raw = q.encoded(fixture())
+        with TemporaryDirectory() as d, redirect_stdout(StringIO()):
+            path = Path(d)
+            args = ("A018", raw, q.sha(raw), path)
+            with patch.object(q.Server, "request", side_effect=TimeoutError):
+                with self.assertRaises(TimeoutError):
+                    q.process(*args, q.Client())
+            self.assertFalse(list(path.rglob("*.json")))
+            sealed = q.process(*args, Mock())
+            client = q.Client(replay=True, timeout=2400)
+            self.assertEqual(client.timeout, 2400)
+            self.assertEqual(sealed, q.process(*args, client))
+
     def test_validation(self):
         raw = q.encoded(fixture())
         with TemporaryDirectory() as d, redirect_stdout(StringIO()):
