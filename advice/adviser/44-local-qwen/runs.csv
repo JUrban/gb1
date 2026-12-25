@@ -64,3 +64,4 @@ ink-46,geometry-46,../46-unassigned/audit.py,5735678,1929-30,unowned ink on 119 
 a1-restore,a1-fold2,../46-unassigned/restore.py,5ccd3f7,1929-30,five strips for 124.03 including the rotated control,,ink-46,../46-unassigned/README.md
 a1-restore-repeat,a1-fold2,../46-unassigned/restore.py,34560c8,1929-30,second CPU replay of the same five strips,,ink-46,../46-unassigned/README.md
 a1-restore-ranks,rank-46,../46-unassigned/restore.py,34560c8,1929-30,word ranks on verified CPU repeats,,a1-restore a1-restore-repeat,../46-unassigned/README.md
+q4-formula-agreement,formula-agreement,h2/agreement.py,184219a,1929-30,forced and identical lists with shifted row controls,,q4-h2-large q4-guide-text q4-guide-illustrated,h2/agreement.md

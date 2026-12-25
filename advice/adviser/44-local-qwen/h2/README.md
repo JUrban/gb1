@@ -88,3 +88,7 @@ The [same-row H6 comparison](h6.md) uses ten different examples,
 a different question and expert positions. The [automatic position
 check](optical-plan.md) uses A1 predictions. Neither result enters the
 table above.
+
+[Agreement between prompts](agreement.md) also failed as a review
+criterion. Of 24 longer expressions shared unambiguously between the
+text and enlarged presentations, eleven matched the key in order.

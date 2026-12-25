@@ -127,5 +127,9 @@
   "rank-46": {
     "model": "Lowercase word ranks in two identical five-strip runs",
     "inference": false
+  },
+  "formula-agreement": {
+    "model": "Ordered intersection of frozen Qwen4 expressions",
+    "inference": false
   }
 }
