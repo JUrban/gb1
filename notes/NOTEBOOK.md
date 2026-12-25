@@ -9450,3 +9450,27 @@ rest are mostly the key's typing and its slips, as H12 found), so nothing here s
 than another.  A casting vote would have to be tried on pages with a key and with all three readings,
 which means the whole chain on more pages of 1929/30 (0.7 million tokens for four photographs): not
 now.  The mark stays what it is.
+
+## H15d registered: the blind third look on the 1934 reading, as a sealed addendum (25 Dec 2026, 23:12)
+
+*Why now.*  The 1934 reading is frozen (chain v2) for the comparison with the adviser's reader, and
+it stays so: not a file of `data/ms1934/edition` is touched.  But the eight letter questions of that
+reading (41 marked formulas) can be put to blind judges now, before either side has seen the other's
+text, and the verdicts kept sealed beside the frozen reading.  At the comparison they are then a
+prediction made in advance: at those places the adviser's reader, a witness of another kind, either has
+the judged letter or not.  That is the test of stage 10 that I cannot make on 1927, where no second
+chain exists.
+
+*Design.*  `letters.py packet --blind` on the 1934 run folder and its collated lists, as on 1927: the
+judges (Opus, `config/letter_judge_blind.md`) get the photographs of the rows, the two candidates and
+reference rows of other pages; nothing typed about the rows.  Three judges, about 170,000 tokens.
+Verdicts by the rule of stage 10.  Output in `data/ms1934/letters_v3` (not in git); here only counts
+and a sha256 list, no letter and no text, as agreed for 1934.
+
+*Expected.*  Seven or eight questions can be asked; verdicts in at least six; at least one goes to the
+second reader's letter and would change the letter in about two dozen formulas (I looked at four rows
+of one page earlier and said so then, without naming the pair).
+
+*What follows.*  Nothing changes in the frozen reading.  After the comparison freeze: count, at the
+places asked, how often the adviser's reading has the judged letter; and a v3 view of the 1934 text
+may then be built from the frozen lists and these verdicts.
