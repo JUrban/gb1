@@ -88,5 +88,15 @@
     "protocol": "compare strict replies with displayed and full candidates",
     "inference": false,
     "supersedes": "q4-visible"
+  },
+  "triage-analysis": {
+    "model": "frozen Qwen4 requests",
+    "protocol": "two-thirds by displayed disagreement and by length",
+    "inference": false
+  },
+  "page-cost-analysis": {
+    "model": "frozen Qwen4 and correct_a1_blind_v1 archive",
+    "protocol": "row, consecutive block and page cost",
+    "inference": false
   }
 }

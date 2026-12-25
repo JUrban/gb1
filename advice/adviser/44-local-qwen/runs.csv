@@ -56,3 +56,5 @@ q4-choice-both,choice-agreement,choice_eval.py,958dfbc,1929-30,agreement by deco
 q4-visible-v2,visibility-analysis,visibility.py,3ce9eec,1929-30,displayed and hidden alternatives on two experiments,,q4-b2048 q4-near q4-far,visibility.md
 q4-control-image,qwen4-q5,rival_control.py,7f4149a,1929-30,replication on the correct enlarged row in a fresh cache,256,q4-near,rival-control.md
 q4-control-rotated,qwen4-q5,rival_control.py,7f4149a,1929-30,half rotation of enlarged rows on the same page,256,q4-near,rival-control.md
+q4-page-cost,page-cost-analysis,page_cost.py,bf0bb9d,1929-30,word distance on the four familiar pages,,a1-dev q4-page q4-b512 q4-b2048,page-cost.md
+q4-triage,triage-analysis,triage_eval.py,f0c1428,1929-30,disagreement and length with exact uniform control,,q4-b2048 q4-near q4-far,triage.md
