@@ -46,6 +46,19 @@ def infix(ref, hyp):
     return e, prev.index(e)
 
 
+def not_found(ref, hyp):
+    """Reference words that do not occur in the reading in order: len(ref) minus the longest common subsequence.
+    Unlike the error count it is not raised by words the reading has and the transcription leaves out (struck-out ink,
+    marginal notes, ink shown in two row strips)."""
+    prev = [0] * (len(hyp) + 1)
+    for x in ref:
+        cur = [0]
+        for j, y in enumerate(hyp, 1):
+            cur.append(prev[j - 1] + 1 if x == y else max(prev[j], cur[j - 1]))
+        prev = cur
+    return len(ref) - prev[-1]
+
+
 def row_text(l):
     c = l.get("corrected")
     if c is not None:
@@ -102,7 +115,7 @@ def main():
     keep = None
     if a.blocks:
         lo, hi = map(int, a.blocks.split("-")); keep = set(range(lo, hi + 1))
-    rows, E, N = [], 0, 0
+    rows, E, N, M = [], 0, 0, 0
     for k, b in enumerate(ref):
         r = words(b["text"])
         nxt = nums[k + 1] if k + 1 < len(nums) else b["page"] + 2
@@ -114,14 +127,16 @@ def main():
         own = any(mapping.get(n) == b["page"] for n in pages)        # the page that carries the block's number was found
         counted = len(r) >= a.min_words and own and not miss and (keep is None or b["page"] in keep)
         e = infix(r, hyp)[0] if (own and not miss) else None
-        rows.append(dict(block=b["page"], words=len(r), pages=pages, hyp_words=len(hyp), errors=e, counted=bool(counted)))
+        nf = not_found(r, hyp) if e is not None else None
+        rows.append(dict(block=b["page"], words=len(r), pages=pages, hyp_words=len(hyp), errors=e, not_found=nf, counted=bool(counted)))
         if counted:
-            E += e; N += len(r)
+            E += e; N += len(r); M += nf
         print(f"  block {b['page']:3d}: {len(r):3d} words; pages {','.join(pages) or '-':40s} reading {len(hyp):4d} words; errors "
-              + (f"{e:3d} = {100 * e / max(len(r), 1):5.1f} %" if e is not None else "  -") + ("" if counted else "   (not counted)"))
-    print(f"{a.sub}: {sum(x['counted'] for x in rows)} blocks counted, {N} reference words, {E} errors = {100 * E / max(N, 1):.1f} %")
+              + (f"{e:3d} = {100 * e / max(len(r), 1):5.1f} %; not found {nf:3d} = {100 * nf / max(len(r), 1):5.1f} %" if e is not None else "  -") + ("" if counted else "   (not counted)"))
+    print(f"{a.sub}: {sum(x['counted'] for x in rows)} blocks counted, {N} reference words, {E} errors = {100 * E / max(N, 1):.1f} %; "
+          f"reference words not found {M} = {100 * M / max(N, 1):.1f} %")
     if a.json:
-        json.dump(dict(sub=a.sub, blocks=rows, words=N, errors=E), open(a.json, "w"), indent=1)
+        json.dump(dict(sub=a.sub, blocks=rows, words=N, errors=E, not_found=M), open(a.json, "w"), indent=1)
 
 
 if __name__ == "__main__":

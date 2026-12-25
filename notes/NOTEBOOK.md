@@ -4092,3 +4092,13 @@ Limits: one reader on most pages; no judge on the thirteen; 56 transcribed pages
 (42,000 tokens a page would give one).  The raw letters exist for all 75 fold pages, so a cheaper first
 pass is possible: places where the raw letters are far from the transcribed word and near another word
 of the lexicon; not built.
+
+## "Not found" is now in the scorer; four figures corrected (04:58)
+
+`scripts/score1927.py` prints, next to the errors of the plan, the reference words not found (reference
+length minus longest common subsequence with the words read on the block's pages).  The figures given
+since 04:28 came from Python's difflib, which is not an exact matcher: on pages 13, 20, 21, 90 the exact
+counts are recogniser 162 (was 163), reading 1 101 (105), reading 2 113 (117), second look **72 = 12.5 %**
+(75 = 13.0 %); blocks 1-10: recogniser 598 = 27.1 % (599), image-only reader 357 = 16.2 % (same).  Errors
+unchanged for every arm (820, 567, 1,584, 149, 159, 125, 225).  Report corrected, with a line under repairs.
+The expectations of the exploratory plan (04:37) were written against 13.0 %; they stand as written.
