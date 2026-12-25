@@ -102,7 +102,7 @@ def decode(root, out):
 
 
 def ranks(texts):
-    hits = [{w for w in WORDS if re.search(r"(?<!\w)" + re.escape(w) + r"(?!\w)", s)} for s in texts]
+    hits = [{w for w in WORDS if re.search(r"(?<!\w)" + re.escape(w.lower()) + r"(?!\w)", s.lower())} for s in texts]
     return {w: next((i for i, words in enumerate(hits, 1) if w in words), None) for w in WORDS}, next(
         (i for i, words in enumerate(hits, 1) if {"bestimmen", "einen"} <= words), None)
 

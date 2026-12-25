@@ -1,0 +1,87 @@
+{
+  "original": {
+    "greedy": "„¤ schanitt für ordnung ¤“)",
+    "first": "¤ schnitt für ordnung ¤)",
+    "rank": {
+      "bestimmen": null,
+      "liefern": null,
+      "einen": null,
+      "Schnitt": 1,
+      "für": 1,
+      "auf": null,
+      "Ordnung": 1
+    },
+    "joint": null,
+    "angle": -0.946,
+    "top": 6,
+    "width": 679
+  },
+  "c39": {
+    "greedy": "„¤ timen schanitt für ordnung ¤“)",
+    "first": "¤ im schnitt für ordnung ¤ )",
+    "rank": {
+      "bestimmen": null,
+      "liefern": null,
+      "einen": null,
+      "Schnitt": 1,
+      "für": 1,
+      "auf": null,
+      "Ordnung": 1
+    },
+    "joint": null,
+    "angle": -0.791,
+    "top": 4,
+    "width": 678
+  },
+  "c47": {
+    "greedy": "h„¤ können schnittfür ordnung ¤“)",
+    "first": "¤ einen schnitt für ordnung ¤ )",
+    "rank": {
+      "bestimmen": null,
+      "liefern": null,
+      "einen": 1,
+      "Schnitt": 1,
+      "für": 1,
+      "auf": null,
+      "Ordnung": 1
+    },
+    "joint": null,
+    "angle": -0.965,
+    "top": 6,
+    "width": 679
+  },
+  "both": {
+    "greedy": "nicht „¤ timen enen schuanitt für ordnung ¤“)",
+    "first": "nicht „¤ in einen schnitt für ordnung ¤ )",
+    "rank": {
+      "bestimmen": null,
+      "liefern": null,
+      "einen": 1,
+      "Schnitt": 1,
+      "für": 1,
+      "auf": null,
+      "Ordnung": 1
+    },
+    "joint": null,
+    "angle": -0.814,
+    "top": 4,
+    "width": 679
+  },
+  "rotated": {
+    "greedy": "„¤ denen schunitt für ordnung ¤“)",
+    "first": "¤ einen schnitt für ordnung ¤ )",
+    "rank": {
+      "bestimmen": null,
+      "liefern": null,
+      "einen": 1,
+      "Schnitt": 1,
+      "für": 1,
+      "auf": null,
+      "Ordnung": 1
+    },
+    "joint": null,
+    "angle": -0.814,
+    "top": 3,
+    "width": 679
+  }
+}

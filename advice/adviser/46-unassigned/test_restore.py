@@ -40,6 +40,10 @@ class Restoring(unittest.TestCase):
         self.assertEqual(joint, 3)
         self.assertIsNone(ranks(["bestimmen", "einen"])[1])
 
+    def test_recognizer_lowercase(self):
+        rank, _ = ranks(["schnitt für ordnung", "Durchschnitt auf anordnung"])
+        self.assertEqual((rank["Schnitt"], rank["Ordnung"]), (1, 1))
+
     def test_seal_before_report(self):
         with TemporaryDirectory() as work:
             folder = Path(work)
