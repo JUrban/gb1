@@ -4213,3 +4213,26 @@ would not help on the earlier lecture; the misses are in what the network sees. 
 says of the new words ("the evidence from the image was not enough"), now measured, and it points the
 same way as everything else this night: the gain is in the reading of signs (image reader, examples of
 the hand), not in the language model.  Script `letters_had_it.py` in the scratch folder; nothing changed.
+
+## The other hand again: is it the crowding?  Plan, before the run (05:18)
+
+The image-only reader had 74 % word errors on two pages of Faulhaber's diary (02:43), against 19 % on
+Bernays with a gallery of the same size; resolution and rendering were ruled out (02:52).  Left entangled:
+crowding (19 words on a line, written close), short forms, an unpredictable text, the hand.  The other
+worker's proposal (`advice/adviser/09-gallery`): show the same ink cut at word boundaries and pulled
+apart, next to the full row, with cuts fixed without the reference.
+
+* Same 25 lines (scans 10003/00032 and 00040, 471 words), same 50 half rows, same gallery (651 spellings,
+  931 crops from scans 00029-00031), same instructions, one Opus reader, same budget, same scorer.
+* New: under every half row the same ink once more, cut between words and spread with white gutters
+  (`eye_fh.py make --spread MODEL`).  The cuts come from the diary recogniser's own reading of the line
+  (its raw letters aligned to the image: where it puts spaces); the reference is not used and the reader
+  does not see the recogniser's letters.  One paragraph in the instructions says what the second strip is
+  and that a cut can be wrong.
+* What the cuts bring in: a model trained on 49,000 lines of this hand decides where words end.  So this
+  tests whether word separation is what the reader lacks, not whether it could find the words unaided.
+
+**Expectation.**  Word errors between 58 and 70 % (from 73.9 %); words with a gallery example right in
+50-65 % (from 40 %), words without in 13-25 % (from 13 %).  Under 50 % errors would mean crowding was the
+main obstacle; 70 % or more that it was not, and what is left is the hand, the short forms and the text.
+One run; whatever comes out is reported.
