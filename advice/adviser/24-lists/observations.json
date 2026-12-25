@@ -1,0 +1,16 @@
+{
+  "pos27": ["p005_0", "p008_0", "p009_0"],
+  "pos29": [],
+  "n27": 16,
+  "n29": 27,
+  "notes": {
+    "27": "Excluding p004. The separating marks on the three genuine lists are parentheses.",
+    "29": "I inspected all 27 boxed proposals before looking at their template scores. No four consecutive boxes read as 1, 2, 3, 4. Many genuine columns of aligned formulae.",
+    "p034_0": "Repeated a in a column, many with the same four letters and a rightward arrow.",
+    "p040_0": "Fractions include digits. The framed components do not count up from one.",
+    "p046_0": "Roman I and II over parallel syllogisms.",
+    "p049_0": "Repeated letters in triples. See also p049_1 and p050_0.",
+    "p050_1": "Repeated plus signs.",
+    "p072_0": "Left parentheses before a variable."
+  }
+}
