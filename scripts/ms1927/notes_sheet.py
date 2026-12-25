@@ -40,7 +40,7 @@ def main():
             elif tag == "replace" and i2 - i1 == j2 - j1:
                 for x, y in zip(h[i1:i2], r[j1:j2]):
                     wrong[x][y] += 1; missed[y][x] += 1
-            elif tag in ("replace", "delete"):
+            elif tag in ("replace", "insert"):                         # unequal replacement, or reference words with nothing read
                 for y in r[j1:j2]: missed[y]["(other)"] += 1
         for tag, i1, i2, j1, j2 in difflib.SequenceMatcher(a=g, b=r, autojunk=False).get_opcodes():
             if tag == "replace" and i2 - i1 == j2 - j1:

@@ -4694,3 +4694,18 @@ difference in convention, and the edition should carry struck text as struck, no
 with corrections is read better whole than in row strips, by a reader asked for the layout first.  A
 layout pass needs the regions found without a reference; the other worker's kit 18 computes shared ink
 between strips for that.  Not built yet.
+
+## The other worker's checks of the last hour: taken (07:04)
+
+* **Counts of the blind grouping** (his commit de4cdbd, edits in my entry of 06:53, in the doubts file and
+  in `reports/hertz_checks.md`): ten *Frage* outlines, not eleven; ten other *disjunktiv-* adjectives.
+  He is right, I had counted the query among the controls.  The conclusions stand.
+* **The notes builder left out pure omissions** (`advice/adviser/20-notes`): a reference word with nothing
+  read in its place is an `insert` of the alignment, and my last branch tested `delete`.  Fixed; test
+  `tests/test_notes_sheet.py` (52 tests pass).  The sheet given to the T1 reader was built before the fix
+  and stays the sheet of that run; rebuilt, section 3 changes in a dozen of its fifty entries (frequent
+  words that were left out come in: "diese", "wenn", "werden", "oder").  T1's outcome is not affected by
+  a rerun I do not make: the notes were not adopted.
+* His forecast for remembered word pairs on 1929/30 (at most 25 of 720 first-pass errors reachable by
+  the section-1 pairs, fewer than 75 by all pairs) is in line with what T1 showed on 1927: 20 changes
+  touched by the notes, no errors fewer.
