@@ -3175,3 +3175,42 @@ of 25 Dec 01:12, now a fold): the target scheme is not where the words are lost.
 not trained.  One thing not tested: whether a skeleton as the `raw` line serves the text pass better than
 the spelled raw reading (that would cost a text pass of Opus on the pilot pages; left).
 
+## Confirmation: the eye helps the text pass, the stack does not beat the present chain; the edition is read with A (25 Dec, 02:17)
+
+Confirmation pages (fold 2: 1, 2, 16, 17, 18, 41, 42, 43; 110 rows, 695 tokens, 682 words).  Readers: Opus;
+text pass 11 tool calls (94,000 tokens), look-again 78 tool calls (248,000 tokens); logs clean.
+
+| | as scored | punctuation ignored | never-seen right |
+|---|---|---|---|
+| recogniser A1 + LM | 201 = 28.9 % | 180 = 26.4 % | 41.7 % |
+| eye alone | 153 = 22.0 % | 118 = 17.3 % | 66.1 % |
+| A: recogniser -> text | 121 = 17.4 % | 105 = 15.4 % | 71.3 % |
+| A: recogniser -> text -> look | 89 = 12.8 % | 72 = 10.6 % | |
+| B: recogniser + eye -> text | 106 = 15.3 % | 87 = 12.8 % | 73.0 % |
+| C: recogniser + eye -> text -> look | 86 = 12.4 % | 66 = 9.7 % | 79.1 % |
+
+* B against A's text pass: -2.16 points (page bootstrap -3.51..-1.01); rows better 19, worse 4.  Pilot: -4.7.
+  The second witness helps the text pass on fresh pages too, by less than on the pilot.
+* C against A's two passes: -0.43 points (page bootstrap -5.57..+2.74); rows better 8, worse 11.  Per page
+  A/B/C: 1: 11/11/10, 2: 14/20/19, 16: 9/9/9, 17: 12/16/17, 18: 2/1/1, 41: 9/11/9, 42: 18/19/5, 43: 14/19/16.
+  One page carries the whole difference (42: 18 -> 5); three pages are worse.  Pilot and confirmation
+  together: A 149 of 1,141 = 13.1 %, C 140 = 12.3 %.
+* Rule of 02:04: C needed 82 errors or fewer; it has 86.  **The edition is read with chain A** (recogniser ->
+  text pass -> look again), at half of C's price.
+
+What stands from this arm:
+1. A reader that was never trained on this hand, given the row images of a page and a gallery of about a
+   thousand labelled outlines, reads at 17 % word error (punctuation ignored) on two sets of pages
+   (17.4 %, 17.3 %); the recogniser trained on 49,000 diary lines and this manuscript has 31.4 % and 26.4 %
+   there.  Never-seen words right 66-69 % against 38-42 %.
+2. Its mistakes are different ones: a right word in one of the two readings for 88.6-90.1 % of the words.
+3. That difference is worth 2-5 points to the text pass, but the look-again pass already recovers most of
+   it: looking at the ink once, late and aimed at the doubtful places, does about as much as an independent
+   full reading before plus the same look after.
+4. Sonnet cannot be the eye (57 %).
+
+Open in this direction (the user's question was what a reader needs when there is no more data of the hand):
+how the eye's figure falls with the size of the gallery (1,000 / 300 / 100 / no labelled outlines), and a
+chain with no trained recogniser at all (eye -> look).  That is the measure of how transferable this is to
+a hand with little transcription.
+
