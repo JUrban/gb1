@@ -9008,3 +9008,30 @@ The estimate before the run was "about 11 million Opus tokens"; the Opus part ca
 anything of theirs on 1934 and will not until they say their side is frozen too.  The comparison
 should be by original position (p001 … p063); positions 24 and 42 have no reading on my side beyond
 the recogniser's, and 22/26, 23/27, 46/50, 47/51 are repeats.
+
+## The attribution defect fixed after the freeze; what it changed (25 Dec 2026, 22:27)
+
+As announced to the adviser (their `confidence-audit.md`).  `correct.word_marks` now gives a changed word
+the kind and certainty of the declaration whose new wording holds it **and** whose old wording holds
+the word it replaces; only when no declaration fits both does the first one holding the new word
+count, as before.  `correct.declarations` builds the list with the old wording; the image pass
+(`look_again.marks2`) asks only whether the text pass changed a word and needed no change.  Test:
+`test_two_words_corrected_to_the_same_word_keep_their_own_certainty` (their case, the fallback, and the
+old three-part declarations); 157 of 157 pass.
+
+What it changed, measured with the old and the new rule side by side:
+
+| | words | words whose class changes | predicted errors after the text pass |
+|---|---|---|---|
+| 1934 (61 pages) | 10,285 | 5 | 15.29 % → 15.29 % |
+| 1927 N79 (72 pages) | 13,038 | 5 | 14.90 % → 14.91 % |
+| 1927 N20 (20 pages) | 4,474 | 3 | 14.93 % → 14.93 % |
+
+(All tokens of the rows, formula marks included, hence the slightly different level from the 15.1 % of
+the run's own table.)  The calibration table refitted on the same fold answers
+(`data/correct/a1_lmb/text_v1_opus`, folds 0 to 2): the table of the reading is **unchanged cell for cell**
+and its leave-one-fold-out check reads as before (H 93.4 / 93.4, M 75.0 / 74.3, L 50.1 / 48.5); in the
+table for guesses one token of 3,174 moved from "raw 75-89" to "conjecture 50-74".
+`config/corrector_calibration.json` carries the refitted table and says so.  Nothing printed in the
+1927 edition or the frozen 1934 reading changes: their marks come from the image pass.  The defect
+was real and small; the fix is in so that it cannot grow with a reader that repeats itself more.

@@ -1,5 +1,5 @@
 {
- "note": "Probability that a word of the corrected text is right, by where it comes from (scripts/correct.py calibrate). Fitted on fold readings of arm a1_lmb, folds 0-2, corrector = Opus with config/corrector.md (text only). 'strict' is the reading; 'best' gives the probability of a conjecture offered as a guess. Leave-one-fold-out check of 'strict': class H 93.4 % predicted / 93.4 % right, M 75.0 / 74.3, L 50.1 / 48.5 (3,172 tokens).",
+ "note": "Probability that a word of the corrected text is right, by where it comes from (scripts/correct.py calibrate). Fitted on fold readings of arm a1_lmb, folds 0-2, corrector = Opus with config/corrector.md (text only). 'strict' is the reading; 'best' gives the probability of a conjecture offered as a guess. Leave-one-fold-out check of 'strict': class H 93.4 % predicted / 93.4 % right, M 75.0 / 74.3, L 50.1 / 48.5 (3,172 tokens). Refitted 25 Dec 2026 after correct.word_marks was fixed (a changed word now takes the declaration that also names the word it replaces): 'strict' is unchanged cell for cell; in 'best' one token of 3,174 moved from 'raw s75-89' to 'conjecture s50-74'.",
  "strict": {
   "arm": "a1_lmb",
   "field": "strict",
@@ -132,24 +132,24 @@
     "p": 0.5695
    },
    "conjecture s50-74": {
-    "n": 26,
-    "right": 11,
-    "p": 0.4366
+    "n": 27,
+    "right": 12,
+    "p": 0.4548
    },
    "conjecture s75-89": {
     "n": 9,
     "right": 6,
-    "p": 0.579
+    "p": 0.5834
    },
    "conjecture s90+": {
     "n": 2,
     "right": 2,
-    "p": 0.5843
+    "p": 0.5917
    },
    "conjecture s<50": {
     "n": 14,
     "right": 4,
-    "p": 0.3565
+    "p": 0.3599
    },
    "ending s50-74": {
     "n": 11,
@@ -189,22 +189,22 @@
    "raw s50-74": {
     "n": 30,
     "right": 16,
-    "p": 0.5655
+    "p": 0.5652
    },
    "raw s75-89": {
-    "n": 86,
-    "right": 59,
-    "p": 0.6861
+    "n": 85,
+    "right": 58,
+    "p": 0.6825
    },
    "raw s90+": {
     "n": 69,
     "right": 53,
-    "p": 0.7596
+    "p": 0.7594
    },
    "raw s<50": {
     "n": 4,
     "right": 1,
-    "p": 0.5407
+    "p": 0.5396
    },
    "undeclared s?": {
     "n": 60,
@@ -214,10 +214,10 @@
   },
   "kinds": {
    "alt": 0.7292,
-   "conjecture": 0.4803,
+   "conjecture": 0.4896,
    "ending": 0.6559,
    "kept": 0.8908,
-   "raw": 0.6861,
+   "raw": 0.6845,
    "undeclared": 0.694
   }
  }

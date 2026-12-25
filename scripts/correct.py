@@ -222,7 +222,7 @@ def corrected_line(l, v, cal, page_seen=True):
     cf = l.get("confusion") or []
     aligned = len(cf) == len(first)
     conf = [c[1] for c in cf] if aligned else None
-    decl = [(normalize(str(c.get("to") or "")).split(), c.get("kind") or "?", c.get("sure")) for c in v.get("changes") or []]
+    decl = declarations(v)
 
     def words(field, table):
         final = clean(v.get(field) or v.get("strict") or " ".join(first)).split()
@@ -441,11 +441,22 @@ def changes(a):
         print(f"{g[0]:10s} {g[1]:12s} {t[0]:14d} {t[1]:6d} {100 * t[1] / t[0]:4.0f}% {t[2]:8d} {t[3]:12d}")
 
 
+def declarations(v):
+    """[(tokens of the new wording, kind, certainty, tokens of the old wording)] of a corrector's answer for a row."""
+    from htr.charset import normalize
+    return [(normalize(str(c.get("to") or "")).split(), c.get("kind") or "?", c.get("sure"), normalize(str(c.get("from") or "")).split())
+            for c in (v or {}).get("changes") or []]
+
+
 def word_marks(first, conf, final, declared):
     """Every token of the corrected row with where it comes from: [(token, category, word of the first reading)].
     category: 'kept <bucket of the recogniser's posterior>' or '<kind> <bucket of the stated certainty>'.
     first, final: token lists; conf: the recogniser's posterior per token of first (or None);
-    declared: [(tokens of the new wording, kind, certainty)] from the corrector's answer."""
+    declared: [(tokens of the new wording, kind, certainty, tokens of the old wording)] from the corrector's answer
+    (the old wording may be left out).  A changed word takes the kind and certainty of the declaration whose new
+    wording holds it and whose old wording holds the word it replaces; only when no declaration fits both does the
+    first one whose new wording holds it count.  (Before 25 Dec 2026 the first such declaration always won, so that
+    of two different words corrected to the same word the second carried the certainty of the first.)"""
     out = []
     for i, j in pairs(first, final):
         if j is None:
@@ -457,10 +468,10 @@ def word_marks(first, conf, final, declared):
             out.append((bt, "kept " + b, ft))
             continue
         kind, sure = "undeclared", None
-        for to, k, sv in declared:
-            if bt in to:
-                kind, sure = k, sv
-                break
+        hold = [d for d in declared if bt in d[0]]
+        both = [d for d in hold if ft is not None and len(d) > 3 and ft in d[3]]
+        if both or hold:
+            kind, sure = (both or hold)[0][1:3]
         b = ("s?" if not isinstance(sure, (int, float)) else "s90+" if sure >= 90 else "s75-89" if sure >= 75
              else "s50-74" if sure >= 50 else "s<50")
         out.append((bt, f"{kind} {b}", ft))
@@ -481,7 +492,7 @@ def fold_marks(arm, k, dirs, field="strict"):
         conf = [c[1] for c in cf] if len(cf) == len(first) else None
         v = ans.get((key[0], int(key[1]))) or {}
         final = clean(v.get(field) or v.get("strict") or " ".join(first)).split()
-        decl = [(normalize(str(c.get("to") or "")).split(), c.get("kind") or "?", c.get("sure")) for c in v.get("changes") or []]
+        decl = declarations(v)
         ref = r["text"].split()
         f2r = {j: i for i, j in pairs(ref, final) if j is not None}
         for j, (tok, cat, _) in enumerate(word_marks(first, conf, final, decl)):

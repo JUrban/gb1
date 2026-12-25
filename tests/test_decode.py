@@ -258,6 +258,22 @@ def test_second_pass_and_calibration_tools():
     assert wm == [("die", "kept p95+", "die"), ("mengen", "raw s75-89", "dinge"), ("sind", "kept p<50", "sind"), ("hier", "undeclared s?", None)]
 
 
+def test_two_words_corrected_to_the_same_word_keep_their_own_certainty():
+    """The other worker's case (advice/adviser/44-local-qwen/confidence-audit.md): two declarations end in the same
+    word.  Each changed word takes the declaration that also names the word it replaces; without an old wording, or
+    when the old wording settles nothing, the first declaration holding the new word counts, as before."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    import correct
+    first, final = "der satz den sinn".split(), "die satz die sinn".split()
+    decl = [(["die"], "raw", 95, ["der"]), (["die"], "context", 40, ["den"])]
+    wm = correct.word_marks(first, None, final, decl)
+    assert [c for _, c, _ in wm] == ["raw s90+", "kept p?", "context s<50", "kept p?"]
+    assert [c for _, c, _ in correct.word_marks(first, None, final, [d[:3] for d in decl])] == ["raw s90+", "kept p?", "raw s90+", "kept p?"]
+    assert [c for _, c, _ in correct.word_marks(first, None, final, [(["die"], "raw", 95, ["das"]), (["die"], "context", 40, ["dem"])])][2] == "raw s90+"
+    d = correct.declarations({"changes": [{"from": "Der", "to": "die", "kind": "raw", "sure": 95}]})
+    assert d == [(["die"], "raw", 95, ["der"])] and correct.declarations(None) == []
+
+
 def test_ditto_marks_are_spelled_out():
     """look_again.expand_dittos: a run of marks takes the words of the row above; anything unclear stays."""
     sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
