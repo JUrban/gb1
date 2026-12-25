@@ -230,7 +230,7 @@ def stage_report(man, out, translate=False, cal_path=None, sub="readings"):
                       "Treat these confidence marks as provisional.\n")
         if R.get("local_reader"):
             md.append("**Experimental local Qwen reading.** The marks use another reader's calibration. "
-                      "Treat them as provisional until measured on local answers. "
+                      "Treat them as provisional. The historical table overestimated accuracy on some local edits. "
                       "Local image confirmations do not raise a word's mark.\n")
         elif R.get("corrector"):
             md.append("The readings below went through the reading passes (`pipeline.py passes`, `reports/corrector.md`): the recogniser's reading was "
@@ -344,7 +344,7 @@ def _layout_for(out, sub):
     return dst
 
 
-def _text_answers(out):
+def _text_answers(out, origins=None):
     """Folder with the text pass's answers page by page.  Page files in the writer's order (a layout record was there
     when `passes text` ran) can show a row on another page than its own; those answers are sorted back first."""
     import argparse as ap
@@ -356,7 +356,9 @@ def _text_answers(out):
     if os.path.isdir(f"{d}_routed"):
         shutil.rmtree(f"{d}_routed")
     if glob.glob(f"{d}/answers/p*.json"):
-        layout_text.route(ap.Namespace(dest=d, answers=f"{d}_routed"))
+        routed = layout_text.route(ap.Namespace(dest=d, answers=f"{d}_routed"))
+        if origins is not None:
+            origins.update(routed)
     return f"{d}_routed"
 
 
@@ -440,7 +442,8 @@ def stage_passes_apply(man, out, translate=False):
     import correct, look_again
     pages = stage_passes_prepare(man, out)
     d = f"{out}/passes"
-    t, k2 = _text_answers(out), f"{d}/look/answers"
+    origins = {}
+    t, k2 = _text_answers(out, origins), f"{d}/look/answers"
     if not glob.glob(f"{t}/p*.json"):                      # no reading pass: the layout record alone, on the first readings
         assert _apply_layout(out, "readings"), f"no answers of the text pass in {t} and none of the layout step in {d}/layout/answers"
         stage_report(man, out, translate, defaults()["calibration"], sub="readings")
@@ -452,12 +455,15 @@ def stage_passes_apply(man, out, translate=False):
                                       local_look=local_look, cal=f"{HERE}/config/look_again_calibration.json"))
     else:
         correct.apply(ap.Namespace(readings=f"{d}/readings", out=f"{d}/corrected", dirs=[t], pages="all", cal=f"{HERE}/config/corrector_calibration.json"))
+    from scripts.qwen_sources import local_sources
+    sources = local_sources(d, pages, origins)
     os.makedirs(f"{out}/readings_corrected", exist_ok=True)
     for k, name in pages.items():
         R = json.load(open(f"{d}/corrected/p{k}.json", encoding="utf-8"))
-        local = [step for step in ("layout", "text", "look") if os.path.isfile(f"{d}/{step}/local/pages/p{k}.json")]
+        local = list(dict.fromkeys(source["stage"] for source in sources[k]))
         if local:
             R["local_reader"] = {"passes": local, "calibration": "unvalidated"}
+            R["local_sources"] = sources[k]
         json.dump(R, open(f"{out}/readings_corrected/{name}.json", "w", encoding="utf-8"), ensure_ascii=False)
     lay = _apply_layout(out, "readings_corrected")
     stage_report(man, out, translate, defaults()["calibration"], sub="readings_corrected")

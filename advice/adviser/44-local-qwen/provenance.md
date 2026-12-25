@@ -122,3 +122,30 @@ input and output lists. Counts can lag a concurrent publication.
 still requires verification of the **actual** files, image geometry
 and offline replay. Two projections of the same model replies do not
 count as independent readers.
+
+### Following a local correction back to its physical page
+
+A text packet can contain another page's line under a key such as
+`p011.02`. In a two-page test, the local reader corrected it on page
+12. Before the fix, `passes apply` wrote the new reading to page 11
+but attached the local-reader flag only to page 12. The confidence
+warning disappeared precisely where it was needed.
+
+The [router](../../../scripts/layout_text.py) now remembers the
+packet number for each accepted answer key. In the corrected JSON,
+[local_sources](../../../scripts/qwen_sources.py) lists the pass, packet
+number, local alias, answer and original answer digests, and, for
+bound runs, the reader digest. A moved response has `routed_rows`
+listing its physical row numbers. A packet accepted unchanged has
+`matches_local_answer` true. A subsequent change anywhere in the
+packet sets it false for the entire packet. The digest covers the
+compact JSON encoding used by the local reader. An explicit empty
+submission still counts on its own page. Unsubmitted rows and ignored
+keys create no cross-page attribution.
+
+Keep the pass folder to recover the full profile and use offline
+verification before relying on its contents. These links describe
+inputs to application. They do not establish which individual words
+survived image review or later editing. The [synthetic regression](../../../tests/test_qwen_sources.py)
+checks both corrected pages and the rendered confidence warning,
+including changes after inference and a nonlocal submission.

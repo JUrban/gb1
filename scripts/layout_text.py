@@ -195,6 +195,7 @@ def make(a):
 def route(a):
     keys = json.load(open(f"{a.dest}/keys.json"))
     out, strange, submitted = {}, [], set()
+    origins = {}
     for f in sorted(os.listdir(f"{a.dest}/answers")):
         m = re.fullmatch(r"p(\d{3})\.json", f)
         if not m:
@@ -207,6 +208,7 @@ def route(a):
                 strange.append(f"{f}: {key}"); continue
             page, row = (key[1:4], key[5:]) if key.startswith("p") else (m.group(1), key)
             out.setdefault(page, {})[row] = v
+            origins[(page, row)] = m.group(1)
     os.makedirs(a.answers, exist_ok=True)
     # passes look treats a file as an answer. Keep explicit empty submissions and moved
     # rows, but do not turn every unanswered page in keys.json into an empty submission.
@@ -215,6 +217,8 @@ def route(a):
         json.dump(dict(page=int(page), rows=out.get(page, {})), open(f"{a.answers}/p{page}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"answers for {sum(len(v) for v in out.values())} rows sorted to {len(pages)} pages -> {a.answers}"
           + (f"; {len(strange)} keys that no page file has, left out: {', '.join(strange[:8])}" if strange else ""))
+
+    return origins
 
 
 def main():
