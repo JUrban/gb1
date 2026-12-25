@@ -75,6 +75,31 @@ between 4 and 8; both readers say so and neither decides them by the mathematics
 for the edition that is a reconstruction, to be printed as one.  Isolated crops of the denominators of rows
 4, 6 and 7 (the proposed next test) have not been made.
 
+## 1b. The denominators of rows 40.04, 40.06 and 40.07 as isolated digits (25 Dec 2026)
+
+The test the review proposed.  Two agents, so that the judge never sees a formula: the first (Opus, 27 tool
+calls, log clean) got the three row images and cut out the denominator digit of every fraction, without
+numerator, bar or neighbours, all enlarged by the same factor, shuffled, with a key of positions that it
+kept and no reading written down anywhere; it found 7, 9 and 8 fractions, the counts both full-row readers
+had given.  The second (Opus, 9 tool calls, log clean) got only the 24 cuts and was asked which digit the
+ink shows, with every alternative the ink allows.
+
+| | cuts | isolated digit = the two full-row readers |
+|---|---|---|
+| denominators on which both full-row readers agree | 22 | **22 of 22** (six 2, seven 4, nine 8); nine of them with the other of 4/8 named as possible |
+| 40.07, second premise of the rule concluding 5/8 (`a_3/?`) | 1 | "8, or 4", sure 62: pale top, a foot widening like a filled lower loop, "faint ink left of the crossing could be the corner of a 4" |
+| 40.07, conclusion of the second sequent (`a_5/8 → a_3/?`) | 1 | "8, or 4", sure 62: filled in, broad foot, no sharp left corner, no loop visible |
+
+Without knowing where any cut came from, the reader named three cuts as "really open": exactly these two
+and the pale 8 of the first 5/8 of the same row.  The third 3/4 of row 40.07 (first premise of the third
+sequent) is read 4 (sure 78).
+
+So the two places stay open in the ink, and in isolation they lean to 8, not to 4.  The proof needs 3/4 at
+both (section 1 and the review's search: with the other slots as read, only 3/4 fits the first).  For the
+edition: **3/4 is printed as a reconstruction at both places, with the note that the digit is blotted and
+that by its shape alone it would rather be taken for an 8.**  A reader who sees the whole formula reads the
+pattern; a reader who sees the digit alone reads the blot.  Both are recorded.
+
 ## 2. What the unaided reader could not do
 
 It named no shorthand word (every outline is left open, with a description of its form), which agrees with
@@ -173,6 +198,5 @@ singular).  Row 89.12 cannot be used the same way: page 89 is a development page
 
 ## 3. Still to do
 
-* 40.07: the two open denominators as isolated crops next to clear 4s and 8s of rows 4, 6 and 7.
 * 121.13 (the unknown noun), 120.13 (*umkehrbar eindeutige*), 124.03: the `transfer` packet, with a gallery.
 * 40.25 / 41.09 (the page turn) and 86-87 as one argument.
