@@ -247,6 +247,16 @@ five.  And a confirmation by the image reader does not make a restored word cert
 changed and the image reader confirmed is right in 79 %, so no restored word reaches class H.  The gain of
 the second look is in its corrections, not in its confirmations.
 
+*How a check finds its word (measured on 25 Dec after a point of the second worker).*  A check of the
+image reader is given to every token of the row that is spelled like a word of the check, so a judgment on
+one "der" also marks a second "der".  Without formula marks, 48 of the 822 fold tokens that carry a check
+have a spelling that occurs more often on the row than it was checked (26 tokens, 1.0 % of all, hold a
+judgment made for another occurrence); in the production readings 93 of 1,242 (51 tokens, 1.3 %).  A
+stricter rule (the checked phrase found once as a run of tokens, or the word unique on the row) moves 39
+of 3,211 fold tokens to another category and leaves the leave-one-fold-out result where it was (log loss
+0.3383 against 0.3386; class H 95.2 % predicted / 94.6 % right against 95.3 / 94.8).  The rule is
+therefore unchanged.
+
 ## Into the edition
 
 `correct.py pages READINGS DIR [--known]` writes the page files for any readings folder (with `--known` the

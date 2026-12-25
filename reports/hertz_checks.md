@@ -260,7 +260,50 @@ used, certainty 78).  Row 19: the transcription's "Strichungsverfahren" against 
 "Betrachtungsverfahren" (certainty 62; *Strichung* is not in the gallery, and the transcription's word
 is the one that fits the striking-out of formulas in rows 16 to 18).  Neither is entered as a doubt.
 
+## 2e. Three open places on pages 120 to 124 (25 Dec 2026; plan in the notebook before the run)
+
+**Material.**  Two Opus readers, each alone, the image-only reading of `config/eye.md` on eight rows around
+each place (120.09-16, 121.09-16, 124.00-07): row images and a gallery without pages 120, 121, 124 and the
+test pages (1,146 spellings), no reading of any kind, no word suggested.  For rows 120.13, 121.12, 121.13
+and 124.03 they gave every outline with its signs and the gallery words compared.  95,000 and 106,000
+tokens; logs clean.
+
+**Result.**  The two readings are alike word for word on all 24 rows (on the 1927 pages two such readings
+differ in one word of seven).
+
+| row | transcription / chain | both blind readers |
+|---|---|---|
+| 120.13 | andere Darstellung: es gibt eine umkehrbare Abbildung auf einer echten Teilmenge. | andere darstellung : es gibt eine umkehrbar eindeutige abbildung auf eine echte teilmenge . |
+| 121.12 | (struck out, not transcribed) | zb in der zahlentheorie existenz der summe : |
+| 121.13 | Existenz der ?? in der Zahlentheorie: | existenz der summe in der zahlentheorie : |
+| 124.03 | (not transcribed; chain: „¤, ¤ liefern einen Schnitt [auf?] Ordnung ¤“) | ( „ ¤ bestimmen einen schnitt *bezüglich* / *für die* ordnung ¤ “ ) |
+
+* **120.13**: two outlines where the transcription has one word; each matches its labelled example
+  (*umkehrbar* and *eindeutig*, both from row 117.05), certainties 93/92 and 96/92.  The chain had read the
+  same on the folds, and the transcription itself has "umk. eind." in longhand three rows further down.
+  The endings (*eine echte* against *einer echten*) are not evidence: *echte* has no example.
+* **121.13**: the outline the transcriber left open is *Summe* for both (92 and 90; both labelled examples,
+  from page 13, match), and both read the same word in the struck-out first wording of the heading in
+  row 12.  The formula that follows states, for every x, a relation Y with Y(0, z) only for z = x.
+* **124.03, the verb**: both readers *bestimmen* (85, 78), compared with *bestimmt* and *stimmt*; the
+  chain's image reader had taken it for *liefern* (86).  **Two judges** then got the row and labelled
+  outlines of fourteen verbs (*liefern* three times, *liefert*, *bestimmt*, *bestimmtes*, *stimmt*,
+  *besteht*, *bestehen*, *bilden*, *bildet*, *ergeben*, *ergibt*, *haben*, *erhalten*, *liegen*) in different
+  orders, with no reading named: both put *bestimmt* first (82, 88) and *bestehen* second; *liefern* is in
+  neither's first four.  The reviewer's conjecture *bilden* is not supported either.
+* **124.03, the small word before *Ordnung***: open.  Recogniser and text pass *für*, the chain's image
+  reader *auf* (58), the blind readers *bezüglich* (45) and *für die* (48), the judges *für die* (68) and
+  an abbreviation in *bez-* (45).
+
+**Control, thinner than planned.**  Five of the seven transcribed rows of page 120 in the packet are
+formulas; the two with words (120.09 and the first word of 120.16) were read as transcribed, six words
+of six.  So the planned criterion "about 80 % on the control rows" rests on six words.  What carries the
+three entries is the agreement of independent readings and, for the verb, the judges.
+
+The three places are entered among the checked doubts and appear on the edition's pages 120, 121 and 124;
+the transcription and the chain's proposal are unchanged.
+
 ## 3. Still to do
 
-* 121.13 (the unknown noun), 120.13 (*umkehrbar eindeutige*), 124.03: the `transfer` packet, with a gallery.
+* 124.03: the small word before *Ordnung*.
 * 40.25 / 41.09 (the page turn) and 86-87 as one argument.

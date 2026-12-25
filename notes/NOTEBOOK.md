@@ -4009,3 +4009,30 @@ A = image reading, B = arm C's recogniser.
    not found).  **Expectation: 10 to 14 % not found, and fewer than the planned chain.**
 
 Opus readers, two pages each.  Both measures are given (errors as in the plan, reference words not found).
+
+## Three open places of pages 120-124: Summe, umkehrbar eindeutige, bestimmen (04:41)
+
+Two blind Opus readers (95k and 106k tokens, logs clean), alike word for word on all 24 rows.
+121.13: the outline the transcriber left open is *Summe* (92, 90; gallery examples from page 13), also in
+the struck-out first wording of row 12.  120.13: *umkehrbar eindeutige Abbildung*, two outlines, where
+the transcription has *umkehrbare*.  124.03: *bestimmen einen Schnitt*, not the chain's *liefern*; two
+judges with labelled outlines of fourteen verbs (45k and 50k tokens) both put *bestimmt* first, *liefern*
+not in the first four.  The small word before *Ordnung* stays open (five readers, four answers).
+Expectation: 121.13 named alike with probability one half (it was); "Schnitt" confirmed (yes); the
+control was thinner than planned (six words, all right), which is said in the report
+(`reports/hertz_checks.md` 2e).  Three rows added to the checked doubts; they show on the edition's pages.
+
+## How the image reader's checks attach to repeated words: measured, left as it is (04:41)
+
+Reviewer's point: `marks2` gives a check to every token of the row that is spelled like a word of the
+check.  Counted without formula marks: on the folds 822 tokens carry a check, 48 of them (5.8 %) have a
+spelling that occurs more often on the row than it was checked, 26 tokens (1.0 % of all 2,736) hold a
+judgment made for another occurrence; in the production readings 93 of 1,242 (7.5 %), 51 tokens (1.3 % of
+3,963), 24 of them words of four letters or more.  On the folds a "confirmed" word is right in 80.4 % of
+the unique cases (422/525) and 70.0 % of the repeated ones (21/30).
+
+A stricter rule (the checked phrase found once as a run of tokens, or the word unique on the row; else no
+check) moves 39 of 3,211 fold tokens to another category.  Leave-one-fold-out: log loss per token 0.3386
+with the present rule, 0.3383 with the stricter one; class H predicted 95.3 % / right 94.8 % against 95.2 /
+94.6.  No measurable difference, so rule and calibration stay as they are; the scripts are
+`marks2_ambig.py` and `marks2_rule.py` in the scratch folder.
