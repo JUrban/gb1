@@ -1,0 +1,47 @@
+{
+  "correct": 9,
+  "confusion": {
+    "auf": {
+      "auf": 2,
+      "für": 2
+    },
+    "der": {
+      "auf": 1,
+      "die": 2,
+      "der": 1
+    },
+    "die": {
+      "die": 3,
+      "auf": 1
+    },
+    "für": {
+      "für": 3,
+      "auf": 1
+    }
+  },
+  "cases": {
+    "jpeg": {
+      "scores": {
+        "auf": 0.52008,
+        "der": 0.40421,
+        "die": 0.50499,
+        "für": 0.56514
+      },
+      "winner": "für",
+      "false_matches": 7,
+      "anchor": 0.58496
+    },
+    "original": {
+      "scores": {
+        "auf": 0.54872,
+        "der": 0.42997,
+        "die": 0.53008,
+        "für": 0.58097
+      },
+      "winner": "für",
+      "false_matches": 5,
+      "anchor": 0.60161
+    }
+  },
+  "qualified": false
+}
