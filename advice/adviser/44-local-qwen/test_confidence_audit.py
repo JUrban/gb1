@@ -18,6 +18,19 @@ class Confidence(unittest.TestCase):
         self.assertEqual((a["correct"], b["correct"]), (False, True))
         self.assertEqual((a["reversed_sure"], b["reversed_sure"]), (55, 55))
 
+    def test_phrase_boundary(self):
+        # The declarations partition the input exactly. Token alignment may cross that boundary.
+        items = declarations([change("a", "t", "alt", 90), change("b c", "t", "ending", 55)])
+        before = ["a", "b", "c"]
+        after = ["t", "t"]
+        self.assertEqual(items[0][3]+items[1][3], before)
+        self.assertEqual(items[0][0]+items[1][0], after)
+        drop, left, right = events(before, after, None, items)
+        self.assertEqual(drop["kind"], "deleted")
+        self.assertEqual([x["preferred_category"] for x in (left, right)], ["ending s50-74"]*2)
+        self.assertEqual([x["category"] for x in (left, right)], ["alt s90+"]*2)
+        self.assertFalse(left["addressed"] or right["addressed"])
+
     def test_insertion_and_deletion(self):
         x, = events(["a"], ["a", "b"], ["a"], declarations([change("", "b", "raw", 90)]))
         self.assertEqual(x["kind"], "inserted")

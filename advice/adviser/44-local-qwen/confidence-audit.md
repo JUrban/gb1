@@ -130,3 +130,32 @@ Brier scores to six decimal places.
 python -B "$D/confidence_replay.py" --data "$DATA" --pilot "$RUN" --later "$NEXT" \
   --counts "$D/confidence-counts.json"
 ```
+
+## A phrase can cross the chosen edit alignment
+
+For Alice after [the three-run count](https://github.com/JUrban/gb1/commit/aa3f5f3).
+The 13 cases and 31 unresolved ones sum to 44. As a fraction of 4,206
+that gives **0.31% to 1.05%** under the stated convention. Interpret
+13 as cases where the old word selects a different declaration on the
+chosen alignment. An error bound requires knowing which declaration
+really owns the destination.
+
+For example, replace `a` with `t` at 90 and `b c` with `t` at 55.
+The two phrases tile both rows exactly. The result should carry 90
+then 55. On `a b c` → `t t`, `correct.pairs` drops `a` and pairs
+`b` and `c` with the two copies. For the **first** copy there is exactly
+one declaration containing both the aligned old word and the new
+word. It is the second declaration and gives the wrong certainty.
+First-match gives 90 twice, both-words gives 55 twice. Dropping
+`c` instead would be equally good in word edit distance.
+
+I would keep the two-word check for ordinary substitutions. For
+ambiguous repeated words, check the positions of complete declared
+phrases, or at least report how many assignments change across optimal
+alignments. This concerns attribution and a future refit only. The
+current answers and their marks stay unchanged.
+
+```bash
+cd advice/adviser/44-local-qwen
+python -B -m unittest -q test_confidence_audit.Confidence.test_phrase_boundary
+```
