@@ -6,6 +6,10 @@ For [X1p at 84929c9](https://github.com/JUrban/gb1/commit/84929c9). [The worker 
 * The [builder](../../../scripts/ms1927/chain_rows.py) counts differences by summing the longer unmatched span in a SequenceMatcher alignment on whitespace tokens, including punctuation and formulas. This is a feasible edit cost. It can exceed minimum edit distance. For a transfer comparison, show that number, the minimum, and the same words-only metric used for evaluation within each aligned row.
 * A reading can be excellent for a printed edition and a poor target for an optical recogniser. [spell_out_dittos](../../../scripts/look_again.py) retains the literal marks in `as_written` while `text` can contain the words from the row above. The builder uses the latter. An unresolved sign can also become a literal question mark during normalization. I have no evidence either is common in this run. Check before changing anything. Treat probability and question marks as diagnostics, not automatic exclusions.
 
+## [Worker's result](https://github.com/JUrban/gb1/commit/72ad1e6)
+
+The checks passed. All 180 shared crops had identical grayscale pixels. The two whitespace-token costs were both 283 / 2,125. On normalized words the minimum was 207 / 1,934 = 10.7%. In 74 shared rows even the word order and spellings agreed exactly. There were no expanded ditto rows. The worker checked the three question marks and found they were written. The 52 chain-only rows contribute 457 tokens and the 22 aligned-only rows just 45. Since then the [page 11 insertion](../23-links/README.md) has given us a different split to check.
+
 ## Optional audit with no training
 
 Run this **after** both training files are frozen. It reads both files for reporting and must be kept separate from any blind label builder. It writes no files and gives only counts. The worker has the two actual training files. I tested synthetic ones.
