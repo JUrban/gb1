@@ -3371,3 +3371,36 @@ errors with punctuation and case ignored: greedy 189 of 471 = 40.1 %, with lexic
 146 = 31.0 % (the language model's mixture weights were tuned on the check scans' text, which favours it a
 little).
 
+## The untrained reader on another hand: result (02:43)
+
+One Opus reader, 53 tool calls, 156k tokens, log clean (no path outside its folder).  All 50 half rows
+answered.  Scored per written line (the two halves joined), punctuation and case ignored, 471 words:
+
+| | word errors | words right |
+|---|---|---|
+| untrained reader, gallery from 3 diary pages (1,222 words) | 348 = 73.9 % (p. 32: 76.7 %, p. 40: 70.7 %) | 129 = 27 % |
+| diary recogniser `p1_fh_r6z_s1`, greedy | 189 = 40.1 % | |
+| diary recogniser with lexicon and language model | 146 = 31.0 % | 333 = 71 % |
+
+Of the 471 words the reader has 129 right, 132 wrong, 154 left open, 56 missing; of the 261 it wrote out,
+49 % are right.  Words whose spelling is in the gallery (248): 40 % right (recogniser 82 %); the others
+(223): 13 % (recogniser 58 %).  Right in both 119, only the recogniser 214, only the reader 10, neither 128.
+The reader said so itself: 37 of 50 rows with a stated certainty under 50, two at 75 or more.
+
+**The result on Bernays does not carry over as it stands.**  There the same kind of reader, with a gallery
+from eight pages (about the same amount of transcribed text), had 81 % of the words right and was ahead of
+the trained recogniser (words in the gallery 87 %, others 75 %); here it has 27 % and adds ten words to what
+the recogniser has.  What differs, and which of it is the cause, is not settled by this run:
+
+1. **Size of the writing in the image.**  A diary word is about 65 px wide in the scan (19 words on a line
+   of 1,230 px), a Bernays word about 150 px (9 words on 1,350 px); the diary strips are enlargements.
+2. **Rendering.**  The diary strips are the recogniser's line images (ink map, neighbouring lines cut in),
+   the Bernays strips are colour crops of the photograph.
+3. **The text.**  A diary (names, errands, abbreviations) against lecture notes on logic with a small
+   vocabulary that the reader knows and can predict.
+4. **The hand.**
+
+Control for 1 (and partly 2), next: the Bernays pages 41-43 with the eight-page gallery again, rows and
+gallery reduced to the diary's size of writing and enlarged back.  If the reader stays near its 19 %, size
+is not the reason; if it falls towards the diary figure, it is.
+
