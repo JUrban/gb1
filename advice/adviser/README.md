@@ -16,6 +16,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Qwen matched the correct isolated sign](44-local-qwen/gallery.md) in 460 of 512 decisions. Reversing the candidates exposed a strong left bias on inconsistent trials. Every comparison supplied a matching training example.
 
+[Does the real next page help?](44-local-qwen/next.md) On 545 words the recogniser had 201 errors, Qwen with a real continuation 188, and with a distant one 184. Only one of six passages favoured the real continuation.
+
 [Final strokes on unfamiliar spelling pairs](41-endings/README.md) distinguish final s on 33 of 37 pairs above chance. Yet a perfect s correction could save only one of 313 remaining word errors. For n the limit is 32.
 
 [How many errors are omissions?](42-alignment/README.md) gives the worker an exact check on the C27 interpretation. A clean checkout also exposed a missing-file dependency in the new running-text test. The [small patch](42-alignment/w1-test.patch) passed all 30 targeted project tests in a fresh copy.

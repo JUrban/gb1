@@ -1,0 +1,331 @@
+{
+  "total": {
+    "rows": 97,
+    "tokens": 545,
+    "first": 201,
+    "near_strict": 188,
+    "near_best": 188,
+    "far_strict": 184,
+    "far_best": 184
+  },
+  "pages": {
+    "3": {
+      "rows": 13,
+      "tokens": 118,
+      "first": 40,
+      "near_strict": 40,
+      "near_best": 40,
+      "far_strict": 40,
+      "far_best": 40
+    },
+    "4": {
+      "rows": 15,
+      "tokens": 88,
+      "first": 56,
+      "near_strict": 55,
+      "near_best": 55,
+      "far_strict": 55,
+      "far_best": 55
+    },
+    "26": {
+      "rows": 10,
+      "tokens": 21,
+      "first": 3,
+      "near_strict": 3,
+      "near_best": 3,
+      "far_strict": 1,
+      "far_best": 1
+    },
+    "27": {
+      "rows": 1,
+      "tokens": 7,
+      "first": 2,
+      "near_strict": 2,
+      "near_best": 2,
+      "far_strict": 2,
+      "far_best": 2
+    },
+    "28": {
+      "rows": 3,
+      "tokens": 19,
+      "first": 2,
+      "near_strict": 2,
+      "near_best": 2,
+      "far_strict": 2,
+      "far_best": 2
+    },
+    "55": {
+      "rows": 3,
+      "tokens": 16,
+      "first": 7,
+      "near_strict": 7,
+      "near_best": 7,
+      "far_strict": 7,
+      "far_best": 7
+    },
+    "56": {
+      "rows": 5,
+      "tokens": 19,
+      "first": 10,
+      "near_strict": 10,
+      "near_best": 10,
+      "far_strict": 8,
+      "far_best": 8
+    },
+    "60": {
+      "rows": 22,
+      "tokens": 87,
+      "first": 32,
+      "near_strict": 27,
+      "near_best": 27,
+      "far_strict": 24,
+      "far_best": 24
+    },
+    "103": {
+      "rows": 3,
+      "tokens": 10,
+      "first": 2,
+      "near_strict": 2,
+      "near_best": 2,
+      "far_strict": 2,
+      "far_best": 2
+    },
+    "104": {
+      "rows": 7,
+      "tokens": 50,
+      "first": 18,
+      "near_strict": 18,
+      "near_best": 18,
+      "far_strict": 18,
+      "far_best": 18
+    },
+    "105": {
+      "rows": 3,
+      "tokens": 19,
+      "first": 5,
+      "near_strict": 4,
+      "near_best": 4,
+      "far_strict": 4,
+      "far_best": 4
+    },
+    "106": {
+      "rows": 1,
+      "tokens": 10,
+      "first": 1,
+      "near_strict": 1,
+      "near_best": 1,
+      "far_strict": 1,
+      "far_best": 1
+    },
+    "107": {
+      "rows": 1,
+      "tokens": 8,
+      "first": 3,
+      "near_strict": 2,
+      "near_best": 2,
+      "far_strict": 3,
+      "far_best": 3
+    },
+    "108": {
+      "rows": 4,
+      "tokens": 30,
+      "first": 13,
+      "near_strict": 10,
+      "near_best": 10,
+      "far_strict": 12,
+      "far_best": 12
+    },
+    "114": {
+      "rows": 6,
+      "tokens": 43,
+      "first": 7,
+      "near_strict": 5,
+      "near_best": 5,
+      "far_strict": 5,
+      "far_best": 5
+    },
+    "115": {}
+  },
+  "formula_edits": {
+    "near_strict_added": 1,
+    "near_strict_removed": 0,
+    "near_strict_moved": 0,
+    "near_best_added": 1,
+    "near_best_removed": 0,
+    "near_best_moved": 0,
+    "far_strict_added": 0,
+    "far_strict_removed": 0,
+    "far_strict_moved": 0,
+    "far_best_added": 0,
+    "far_best_removed": 0,
+    "far_best_moved": 0
+  },
+  "comparisons": {
+    "strict": {
+      "near_vs_far": {
+        "saved": -4,
+        "helped": 5,
+        "harmed": 8,
+        "ties": 84,
+        "gross_saved": 6,
+        "gross_cost": 10
+      },
+      "near_vs_first": {
+        "saved": 13,
+        "helped": 14,
+        "harmed": 4,
+        "ties": 79,
+        "gross_saved": 17,
+        "gross_cost": 4
+      },
+      "far_vs_first": {
+        "saved": 17,
+        "helped": 17,
+        "harmed": 5,
+        "ties": 75,
+        "gross_saved": 23,
+        "gross_cost": 6
+      },
+      "by_position": {
+        "earlier": {
+          "rows": 68,
+          "far": 121,
+          "near": 122,
+          "saved": -1,
+          "helped": 3,
+          "harmed": 3,
+          "ties": 62,
+          "gross_saved": 3,
+          "gross_cost": 4
+        },
+        "last_five": {
+          "rows": 29,
+          "far": 63,
+          "near": 66,
+          "saved": -3,
+          "helped": 2,
+          "harmed": 5,
+          "ties": 22,
+          "gross_saved": 3,
+          "gross_cost": 6
+        }
+      },
+      "saved_by_run": [
+        0,
+        -2,
+        -2,
+        -3,
+        3,
+        0
+      ],
+      "tokens_by_run": [
+        206,
+        47,
+        35,
+        87,
+        127,
+        43
+      ],
+      "ci95_wer_points": [
+        -3.7313432835820897,
+        0.9881422924901185
+      ],
+      "qualified": false
+    },
+    "best": {
+      "near_vs_far": {
+        "saved": -4,
+        "helped": 5,
+        "harmed": 8,
+        "ties": 84,
+        "gross_saved": 6,
+        "gross_cost": 10
+      },
+      "near_vs_first": {
+        "saved": 13,
+        "helped": 14,
+        "harmed": 4,
+        "ties": 79,
+        "gross_saved": 17,
+        "gross_cost": 4
+      },
+      "far_vs_first": {
+        "saved": 17,
+        "helped": 17,
+        "harmed": 5,
+        "ties": 75,
+        "gross_saved": 23,
+        "gross_cost": 6
+      },
+      "by_position": {
+        "earlier": {
+          "rows": 68,
+          "far": 121,
+          "near": 122,
+          "saved": -1,
+          "helped": 3,
+          "harmed": 3,
+          "ties": 62,
+          "gross_saved": 3,
+          "gross_cost": 4
+        },
+        "last_five": {
+          "rows": 29,
+          "far": 63,
+          "near": 66,
+          "saved": -3,
+          "helped": 2,
+          "harmed": 5,
+          "ties": 22,
+          "gross_saved": 3,
+          "gross_cost": 6
+        }
+      },
+      "saved_by_run": [
+        0,
+        -2,
+        -2,
+        -3,
+        3,
+        0
+      ],
+      "tokens_by_run": [
+        206,
+        47,
+        35,
+        87,
+        127,
+        43
+      ],
+      "ci95_wer_points": [
+        -3.7313432835820897,
+        0.9881422924901185
+      ],
+      "qualified": false
+    }
+  },
+  "usage": {
+    "near": {
+      "calls": 48,
+      "images": 0,
+      "prompt_tokens": 207447,
+      "cached_tokens": 140623,
+      "prefill_tokens": 66824,
+      "generated_tokens": 92281,
+      "median_generation_tps": 34.35,
+      "median_seconds": 64.68,
+      "retries": 0
+    },
+    "far": {
+      "calls": 48,
+      "images": 0,
+      "prompt_tokens": 207293,
+      "cached_tokens": 138294,
+      "prefill_tokens": 68999,
+      "generated_tokens": 100855,
+      "median_generation_tps": 34.28,
+      "median_seconds": 68.77,
+      "retries": 0
+    }
+  }
+}
