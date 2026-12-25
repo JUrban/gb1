@@ -45,3 +45,29 @@ new test on another development set, with no production change yet.
 
 The GPU queue gives the independent notebook reading priority. No
 notebook material or predictions enter this study.
+
+## Projection audit
+
+The [reader](rival_control.py) reuses the [original](rival_read.py)
+requests with the same two spellings, question and image processing.
+The control changes only the rendered JPEG in the request body.
+The 170 originals have 170 distinct rendered digests. The wrong row
+is 3 to 23 detector positions away, with a median distance of 10.
+No substitute is among the two adjacent rows of text on either side.
+The [tests](test_rival_control.py) check every list length from 2
+through 100, both orders, correspondence to the source JPEG, and
+the rejection of missing, repeated and inconsistent orders.
+
+Use the same isolated packet as in the paired run and an empty private
+directory for the new replies. The service is only needed for `read`.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_rival_control)
+python -B "$D/rival_control.py" prepare --packet "$PACKET" --out "$CONTROL"
+python -B "$D/rival_control.py" read --packet "$PACKET" --out "$CONTROL"
+sha256sum "$CONTROL/frozen.json" > "$CONTROL/answers.sha256"
+python -B "$D/rival_control.py" replay --packet "$PACKET" --out "$CONTROL"
+sha256sum -c "$CONTROL/answers.sha256"
+```
