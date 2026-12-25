@@ -30,3 +30,19 @@ sha256sum -c "$RUN/preference.sha256"
 ```
 
 The scorer recreates the input sheets and request bodies and checks their digests, the identity labels and the spelling split. The support decision uses the unrounded threshold. Published thresholds are rounded to six decimal places.
+
+## Results
+
+[Aggregate counts](preference-counts.json) · [Reader](sign_preference.py) · [Scoring code](sign_score.py)
+
+The combined method correctly accepted 84 of 144 with a true match offered and falsely accepted 10 of 144 without one. Both predictions held and **both application criteria failed** (required 100 or more correct and at most seven false accepts when absent). It made one wrong choice on the match-present trials. The other 59 there were 53 cases without support and six with competing support.
+
+| Method | Calibration matches supported / 256 | Evaluation matches supported / 144 | Nonmatches supported / 288 | Correct accepts | Wrong accepts, present | Wrong accepts, absent |
+|---|---:|---:|---:|---:|---:|---:|
+| Qwen digit preference | 83 | 40 | 9 | 38 | 3 | 7 |
+| Writer features | 69 | 48 | 9 | 45 | 2 | 7 |
+| Combined | 153 | 90 | 12 | 84 | 1 | 10 |
+
+All three methods supported six of 256 calibration nonmatches. The unit in the three support columns is a pair of signs. The three acceptance columns concern a choice between two exemplars with exactly one supported. The combination recovered many more correct matches than either input alone at the preassigned calibration rule. Its extra false accepts still argue against changing any reading automatically.
+
+All 1,888 one-token calls finished in 967.8 seconds on the local R9700. The top 20 alternatives included both digits on every call, so there was no censoring. The scorer verified every rendered image and request digest and the split by spelling. The 144 evaluation spellings had already appeared in earlier tests. The result is a development comparison.

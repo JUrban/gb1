@@ -1,0 +1,65 @@
+{
+  "censored": 0,
+  "results": {
+    "qwen": {
+      "threshold": 6.378981,
+      "calibration_true": 83,
+      "calibration_false": 6,
+      "support_true": 40,
+      "support_false": 9,
+      "qualified": false,
+      "present": {
+        "correct": 38,
+        "wrong": 3,
+        "neither": 101,
+        "competing": 2
+      },
+      "absent": {
+        "correct": 0,
+        "wrong": 7,
+        "neither": 136,
+        "competing": 1
+      }
+    },
+    "writer": {
+      "threshold": 1.479025,
+      "calibration_true": 69,
+      "calibration_false": 6,
+      "support_true": 48,
+      "support_false": 9,
+      "qualified": false,
+      "present": {
+        "correct": 45,
+        "wrong": 2,
+        "neither": 94,
+        "competing": 3
+      },
+      "absent": {
+        "correct": 0,
+        "wrong": 7,
+        "neither": 136,
+        "competing": 1
+      }
+    },
+    "combined": {
+      "threshold": 1.385716,
+      "calibration_true": 153,
+      "calibration_false": 6,
+      "support_true": 90,
+      "support_false": 12,
+      "qualified": false,
+      "present": {
+        "correct": 84,
+        "wrong": 1,
+        "neither": 53,
+        "competing": 6
+      },
+      "absent": {
+        "correct": 0,
+        "wrong": 10,
+        "neither": 133,
+        "competing": 1
+      }
+    }
+  }
+}
