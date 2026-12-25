@@ -79,3 +79,25 @@ python -B "$D/forward2.py" replay --packet "$PACKET" --out "$OUT"
 sha256sum --quiet -c "$PRIVATE/inputs.sha256"
 sha256sum --quiet -c "$OUT/answers.sha256"
 ```
+
+### Position control and scoring
+
+[Scorer](forward2_eval.py) · [Enumeration and failure tests](test_forward2_eval.py)
+
+Read the original option number from the verified cache. Different
+numbers can result in the same string after the spacing repair. For a
+stratum of size *n*, with *f* occurrences of a rank, its probability at
+each destination is *f/n*. Give a destination without a reference zero
+cost at every rank. Its rank still contributes to the distribution.
+Add all scored nontargets' first errors once. Keep the sum rational
+until reporting. The test checks exact equality with complete
+enumeration for 363 rank lists of lengths one to five. A separate
+example holds different pages and unequal list sizes apart.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_forward2 test_forward2_eval test_choice test_choice_eval)
+sha256sum --quiet -c "$PRIVATE/inputs.sha256"
+sha256sum --quiet -c "$OUT/answers.sha256"
+python -B "$D/forward2_eval.py" --data "$DATA" --packet "$PACKET" --out "$OUT" >"$OUT/counts.json"
+sha256sum --quiet -c "$OUT/answers.sha256"
+```
