@@ -79,7 +79,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [5735678](https://github.com/JUrban/gb1/commit/5735678).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [df2be17](https://github.com/JUrban/gb1/commit/df2be17).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+
+[Two columns on 119](51-columns/README.md) Following the collator's specified order and physical rows changed 14/24 exact formulas to 21/24 with identical symbols. Only two of 5,040 orders fit both local proofs. [An address check](51-columns/README.md#a-small-audit-for-the-next-run) flags 12 of 92 published pages for review.
 
 [Which letter can a proof really recover?](50-substitution/README.md) On 53 the substitution direction and four visible arguments leave one valid pair among 70. On 118 both dummy letters work. [Six long formulas to check before scoring H12](50-substitution/README.md#what-to-measure-with-h12) account for 15 of 17 symbol differences in long formulas on four clean H10 pages.
 
