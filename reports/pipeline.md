@@ -50,7 +50,12 @@ to the page names.  The gallery is made from a word bank of the hand
 pages, none whose label is disputed, `config/label_doubts.json`).  Without transcribed pages of the hand
 there is no gallery, and the image reader loses most of its value: with no examples a reader got 81 %
 of the words of three pages wrong, with examples from two pages 37 %, from eight pages 19 %
-(`notes/NOTEBOOK.md`, 25 Dec).
+(`notes/NOTEBOOK.md`, 25 Dec).  This holds for Bernays's hand, whose words stand apart and are written
+large, and it carries to his earlier notebook (26 % with the 1929/30 gallery, `reports/ms1927.md`).  It
+does not carry to another writer as it stands: on two pages of Faulhaber's diary a reader with a gallery
+from three diary pages had 74 % of the words wrong, and 80 % when the same ink was also shown cut into
+words; a recogniser trained on that hand reads the same lines with 31 %.  For another hand the passes
+need a trained recogniser first.
 
 **Rehearsal on photographs (25 Dec 2026).**  Four photographs of the 1929/30 manuscript that show the four
 development pages (30, 53, 89, 118) and their facing pages, taken from the metadata-free copies in
