@@ -59,3 +59,17 @@ The example assumes the first identity names run `astra-1927-v1`. A second ident
   The two `q4-prefix-` runs have a separate two-thread profile and an
   experimental binary for a numerical check on two beams. They never
   supply replacement scores for the main run.
+
+### Transfer to 1927 and 1934
+
+The [transfer protocol](transfer.md) uses new A1c weights and the
+language model with the 1927 source excluded. Use physical IDs starting
+with A for 1927 and B for 1934. For each year, `a1c-YEAR-v1` identifies
+the initial readings. Its page receipt binds the actual line images.
+`q4-YEAR-v1` identifies Qwen's replies for the page and has that
+page's A1c receipt as parent. The two descendants ending in `-strict`
+and `-best` materialize the supported and conjectural layers of **one**
+inference pass. Count a shared reply once when measuring cost or
+independent support. Neither output is a revision of Astra's text.
+The per-row status distinguishes fallback and context from a validated
+decision. All registry rows describe procedures, including queued jobs.

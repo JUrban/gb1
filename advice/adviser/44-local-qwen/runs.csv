@@ -42,3 +42,9 @@ q4-rival-text,qwen4-q5,rival_read.py,3262d0b,1929-30,word contest in both orders
 q4-rival-image,qwen4-q5,rival_read.py,3262d0b,1929-30,word contest in both orders with enlarged strip,256,q4-near,rival-plan.md
 a1c-1927-v1,a1c-transfer,transfer.py,1cedfa1,1927,blind optical and beam on 110 physical leaves,,,transfer.md
 a1c-1934-v1,a1c-transfer,transfer.py,1cedfa1,1934,blind optical and beam on 63 physical pages,,,transfer.md
+q4-1927-v1,qwen4-q5,transfer_qwen.py,4958c65,1927,neutral page context with detached spacing guard,2048,a1c-1927-v1,transfer.md
+q4-1927-v1-strict,qwen4-q5,transfer_qwen.py,4958c65,1927,supported reading from the shared replies,2048,q4-1927-v1,transfer.md
+q4-1927-v1-best,qwen4-q5,transfer_qwen.py,4958c65,1927,conjectural reading from the shared replies,2048,q4-1927-v1,transfer.md
+q4-1934-v1,qwen4-q5,transfer_qwen.py,4958c65,1934,neutral page context with detached spacing guard,2048,a1c-1934-v1,transfer.md
+q4-1934-v1-strict,qwen4-q5,transfer_qwen.py,4958c65,1934,supported reading from the shared replies,2048,q4-1934-v1,transfer.md
+q4-1934-v1-best,qwen4-q5,transfer_qwen.py,4958c65,1934,conjectural reading from the shared replies,2048,q4-1934-v1,transfer.md
