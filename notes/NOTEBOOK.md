@@ -7089,3 +7089,46 @@ transcription, mostly formulas) is read with it.  Cost of the three pilots: abou
 separately" (handoff, highest-value follow-up), "a mathematically sound replacement can erase a writer's
 mistake" (so the editor proposes and the ink decides), and their warning that the cut measure hides
 invented stretches (so H1 counts by item, not by block score).
+
+## H1 pilot: three judges; a reversed control added before the rest is run (17:20)
+
+Packets: `S/h2/h1_build.py` (209 places for nine judges: all 85 "two different words", all 28 "part of
+the other", 36 of the 72 endings drawn by seed, 60 controls), brief `S/h2/brief_h1.md` (decide from the ink,
+the sentence must not decide; answers A / B / same / neither / lost; the exam primer's section on the script).
+**Change against the plan:** the controls are of one kind only: places where the finished reading
+equals the reference and the recogniser's first reading had another word (that word is the decoy).  The
+1929/30 control of the plan was left out at first; it is added now, see below.
+
+Three judges run (71 places, 302,527 Opus tokens = 4.3k a place, tool logs: no path outside their folders):
+
+| kind | places | reading | reference / decoy | same | neither |
+|---|---|---|---|---|---|
+| control (truth = reading = reference) | 25 | 22 | 1 | 2 | 0 |
+| two different words | 26 | 20 | 5 | 0 | 1 |
+| one part of the other | 8 | 8 | 0 | 0 | 0 |
+| ending or umlaut only | 12 | 8 | 0 | 4 | 0 |
+
+Controls with certainty 70 or more: 20 of 20 right.  My guess for the 85 (reference 35-55, reading 20-35)
+is wrong in direction: the judges side with the reading three times in four.  Among the 20 are *lernheit* →
+*orientierung*, *ausgeschaltet* → *ausgeschlossen*, *nennen* → *können*, *nun* → *ferner*; among the 5 for the
+reference *verpönen* (reading *verwerfen*), *überhaupt* (*es*), *kam* (*kommt*).  Three of the 20
+(*partikulare* → *cantorsche*, *urteile* → *mengenlehre*, *dem* → *logik*) are not two readings of the same
+ink: they come from the list on page 4 that the reading has in another order, so the alignment pairs words of
+different rows.  Such pairs say "order", not "misreading", and have to be counted apart.
+
+**Why I do not yet believe the 3 : 1.**  The control cannot show one bias: a judge who, shown two
+words, leans to the one that is good German and has clean labelled outlines of the very word.  The reading's
+words are of that kind (written by language models, mostly words of the 1929/30 vocabulary); the reference's
+doubtful words are not.  In the controls truth and that leaning point the same way.
+
+**Reversed control (written before it is run).**  Places on the 1929/30 pages of folds 1 and 2 where the
+finished chain of 25 December (text pass + image pass on the fold model's reading) has another word than the
+transcription: 78 such places in 2,171 tokens (so "another word" is 3.6 % of the tokens there; the rest of
+the 15 % is endings, punctuation, numbers, missing and extra words).  50 of them drawn by seed, plus 16
+ordinary controls, same sheets (gallery of the fold: no crop from the fold's pages), three judges
+(`S/h2/h1r_build.py`).  The 1929/30 transcription is the better one of the two, and the readers' words there
+are of the same kind as on 1927.  *Expectation if the judge is sound:* it sides with the transcription in at
+least 60 % of the decided places.  *If it sides with the chain in 60 % or more,* the judge leans to the
+chain's kind of word (or that transcription is wrong as often, which I cannot tell apart), and H1 gives no
+estimate of the misreading rate: then the places go to a reader who is shown no candidate at all.
+Between the two: report as undecided.  The remaining six 1927 judges wait for this.
