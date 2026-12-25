@@ -54,3 +54,5 @@ q4-choice-forward,qwen4-cpu-choice,choice.py,e1d8dfa,1929-30,all displayed candi
 q4-choice-reverse,qwen4-cpu-choice,choice.py,e1d8dfa,1929-30,all displayed candidates in reverse order,0,a1-dev a1-fold0,choice-plan.md
 q4-choice-both,choice-agreement,choice_eval.py,958dfbc,1929-30,agreement by decoded text,,q4-choice-forward q4-choice-reverse,choice-plan.md
 q4-visible-v2,visibility-analysis,visibility.py,3ce9eec,1929-30,displayed and hidden alternatives on two experiments,,q4-b2048 q4-near q4-far,visibility.md
+q4-control-image,qwen4-q5,rival_control.py,7f4149a,1929-30,replication on the correct enlarged row in a fresh cache,256,q4-near,rival-control.md
+q4-control-rotated,qwen4-q5,rival_control.py,7f4149a,1929-30,half rotation of enlarged rows on the same page,256,q4-near,rival-control.md

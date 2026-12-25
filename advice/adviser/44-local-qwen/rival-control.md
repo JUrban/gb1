@@ -71,3 +71,7 @@ sha256sum "$CONTROL/frozen.json" > "$CONTROL/answers.sha256"
 python -B "$D/rival_control.py" replay --packet "$PACKET" --out "$CONTROL"
 sha256sum -c "$CONTROL/answers.sha256"
 ```
+
+Run IDs `q4-control-image` and `q4-control-rotated` use the reader at
+`7f4149a`. Both derive their text from `q4-near`. Neither uses the
+earlier word contest answers. Their common seal covers the full set.
