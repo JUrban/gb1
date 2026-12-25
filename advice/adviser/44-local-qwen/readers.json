@@ -199,5 +199,10 @@
     "model": "frozen Qwen4 H15c decisions",
     "protocol": "two orders, identical prompts and conditional permutations",
     "inference": false
+  },
+  "stretch-ceiling": {
+    "model": "frozen Qwen4 and A1 fold 2 choices",
+    "protocol": "word inventory, line and recombination limits",
+    "inference": false
   }
 }
