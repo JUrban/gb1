@@ -1,0 +1,97 @@
+{
+  "candidates": 1728,
+  "unique_requests": 1726,
+  "candidate_tokens": 19606,
+  "rows": 87,
+  "scored": 61,
+  "reference_tokens": 420,
+  "margins": {
+    "language_all": {
+      "minimum": 0.031,
+      "median": 1.2
+    },
+    "combined_all": {
+      "minimum": 0.013,
+      "median": 0.936
+    },
+    "language_scored": {
+      "minimum": 0.053,
+      "median": 1.316
+    },
+    "combined_scored": {
+      "minimum": 0.013,
+      "median": 0.947
+    }
+  },
+  "near_ties": {
+    "language_all": 0,
+    "combined_all": 0,
+    "language_scored": 0,
+    "combined_scored": 0
+  },
+  "changed": {
+    "language_all": 66,
+    "combined_all": 45,
+    "language_scored": 44,
+    "combined_scored": 26
+  },
+  "errors": {
+    "first": 76,
+    "language": 94,
+    "combined": 79,
+    "oracle": 42
+  },
+  "by_page": {
+    "30": {
+      "first": 21,
+      "language": 25,
+      "combined": 20,
+      "oracle": 9
+    },
+    "53": {
+      "first": 19,
+      "language": 29,
+      "combined": 24,
+      "oracle": 13
+    },
+    "89": {
+      "first": 21,
+      "language": 24,
+      "combined": 20,
+      "oracle": 12
+    },
+    "118": {
+      "first": 15,
+      "language": 16,
+      "combined": 15,
+      "oracle": 8
+    }
+  },
+  "against_first": {
+    "language": {
+      "saved": -18,
+      "helped": 7,
+      "harmed": 24,
+      "ties": 30,
+      "gross_saved": 10,
+      "gross_cost": 28
+    },
+    "combined": {
+      "saved": -3,
+      "helped": 10,
+      "harmed": 10,
+      "ties": 41,
+      "gross_saved": 13,
+      "gross_cost": 16
+    },
+    "oracle": {
+      "saved": 34,
+      "helped": 26,
+      "harmed": 0,
+      "ties": 35,
+      "gross_saved": 34,
+      "gross_cost": 0
+    }
+  },
+  "qualified": false
+}

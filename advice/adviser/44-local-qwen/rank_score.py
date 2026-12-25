@@ -1,6 +1,7 @@
 """Offline-only validation and aggregate evaluation of the GGUF ranker's candidates."""
 from argparse import ArgumentParser
-from collections import Counter
+from collections import Counter, defaultdict
+from statistics import median
 import json
 from pathlib import Path
 import tarfile
@@ -35,6 +36,7 @@ def evaluate(source, data, dest):
     read_initial(source, refs)
     errors = {m: {} for m in ("first", "language", "combined", "oracle")}
     ties, changes, sizes, rows = Counter(), Counter(), Counter(), 0
+    gaps = defaultdict(list)
     for p, rows_in, _ in inputs(source):
         orig = decode((data / f"readings_blind_a1/p{p:03d}.json").read_bytes())
         require(orig["blind"] is True and "rescored" not in orig and orig["page"] == f"p{p:03d}",
@@ -51,8 +53,10 @@ def evaluate(source, data, dest):
             choices, margins = rank(beam, calls)
             require(choices["first"] == row["lm_text"], "Unmatched baseline")
             for m, diff in margins.items():
+                gaps[m+"_all"].append(diff)
                 ties[m+"_all"] += int(diff <= .01)
                 if key in refs:
+                    gaps[m+"_scored"].append(diff)
                     ties[m+"_scored"] += int(diff <= .01)
                 changes[m+"_all"] += int(choices[m] != choices["first"])
             if key not in refs:
@@ -73,6 +77,7 @@ def evaluate(source, data, dest):
     losses = sum(d["first"] < d["combined"] for d in per_page.values())
     return dict(candidates=len(scorer.calls), unique_requests=len({c["request"] for c in scorer.calls}),
                 candidate_tokens=sum(c["tokens"] for c in scorer.calls), rows=rows, scored=61, reference_tokens=420,
+                margins={k: dict(minimum=min(v), median=median(v)) for k, v in gaps.items()},
                 near_ties=ties, changed=changes, errors=totals, by_page=per_page,
                 against_first={m: compare(errors["first"], d) for m, d in errors.items() if m != "first"},
                 qualified=totals["combined"] <= 70 and wins > losses)

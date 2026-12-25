@@ -103,3 +103,37 @@ sequence gave the same seven total differences to seven decimal places.
 The cause of the numerical change remains open. Neither variant supplies
 scores to the 12-thread run. This test says nothing about which of the
 two winners is a better reading.
+
+## Result of the independent CPU pass
+
+[Counts](rank-counts.json) · [Evaluator](rank_score.py) · [Registry](runs.csv)
+
+The transferred weights failed the six-error threshold. They cost
+**three** word errors on balance. My prediction of at least three
+saved was wrong. There is no case here for using the old coefficients
+on fresh pages. These are familiar development rows.
+
+| Choice on each line | 30 | 53 | 89 | 118 | Errors / 420 | Rows helped / harmed / tied | Errors saved / added |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A1 first | 21 | 19 | 21 | 15 | 76 | – | – |
+| Qwen log probability alone | 25 | 29 | 24 | 16 | 94 | 7 / 24 / 30 | 10 / 28 |
+| Decoder plus transferred weights | 20 | 24 | 20 | 15 | 79 | 10 / 10 / 41 | 13 / 16 |
+| Best in beam given the reference | 9 | 13 | 12 | 8 | 42 | 26 / 0 / 35 | 34 / 0 |
+
+The combined score picked a different line on 45/87 rows and 26/61
+scored rows. The LM alone changed 66 and 44 respectively. No first
+and second candidate were within 0.01 by either score. Minimum
+and median margins were 0.013 and 0.936 combined, 0.031 and 1.200
+for language alone. On scored rows the corresponding pairs were
+0.013 and 0.947, 0.053 and 1.316. This excludes a rounded tie as
+an explanation for the result. It does not imply stability across
+different inference kernels.
+
+Run `q4-rank-cpu` took 3,268 seconds for 1,728 candidates, 1,726
+unique requests and 19,606 continuation tokens, with other jobs
+active. Only 61/87 lines have clean keys. The first scoring pass
+used a6ad344. A second offline replay with margin summaries recovered
+every original aggregate and verified the unchanged seal. The 42-error
+floor is a limit on choosing among these complete lines with perfect
+knowledge of the answers. It leaves 34 possible improvements over A1,
+but none of that potential is a measured gain for the ranker.

@@ -90,3 +90,38 @@ The coverage ceiling sums the smaller of the mark count and reference
 formula count in each scored row. Rows with zero marks still contribute
 all missed formulas. Wrong-row images are paired by physical order before
 any row is filtered for reference availability.
+
+## Result
+
+[Counts](slot-counts.json) · [Score](slot_score.py) · [Run IDs](../runs.csv)
+
+The larger presentation gave **five exact expressions out of 42**,
+one more than the thumbnail. It fell short of both the prediction
+of two and the adoption requirement of three. It beat the wrong
+image by five and reduced total symbol edits by 20. Keep the
+existing setting. In particular these data do not establish that
+increasing image size will improve a full transcription.
+
+| Strip | Exact on 30 / 53 / 89 / 118 | Exact | Other reading | Missing | Extra | Abstained | Symbol edits / 306 |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Thumbnail | 1 / 1 / 1 / 1 | 4 | 27 | 11 | 0 | 5 | 155 |
+| Enlarged | 1 / 1 / 1 / 2 | 5 | 22 | 15 | 0 | 9 | 135 |
+| Different enlarged strip | 0 / 0 / 0 / 0 | 0 | 24 | 18 | 0 | 12 | 333 |
+
+The 61 clean rows included 32 without formulas. A1 proposed 36 marks.
+Even a perfect reading at each proposed position could match at most
+36 of 42. One reference expression was on an entirely unmarked row.
+The other five missing positions were on rows with too few marks.
+The 25 rows with equal nonzero counts had 33 positions. Fixed-position
+and sequence matches agreed there at 4, 5 and 0 respectively. Ignoring
+letter style produced no additional exact matches overall. Eleven
+other marked rows with 16 more positions have no score here.
+
+All 117 requests completed in 730.2 seconds with two local slots,
+no retries and no failed replies. The predicted visual token deltas
+matched measured prompt deltas for all 39 triples. Prompt tokens
+rose from 20,495 to 54,225. Aggregate output tokens were 18,096,
+18,726 and 19,131 respectively. Enlargement used about 6.46 times
+the original visual token count. The unrelated-strip
+control suggests some dependence on the image, with few exact
+recoveries. It cannot say which parts of the image were used.
