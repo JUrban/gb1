@@ -95,6 +95,17 @@ Working notes with every experiment, dead end and decision are in
   count fixed beforehand, so the estimate for these pages is the one measured there: about one word
   in four to five wrong.  The layout step found two cancelled pages and two insertions that belong
   to other pages, each recorded from both ends by readers who did not see each other's pages.
+* **The rest of that notebook, and a test nothing was built on** (`edition/ms1927/`, now 92 pages;
+  `reports/ms1927.md`, 2f).  The same frozen chain on the 72 page images that were left, ten loose
+  leaves included: 49 reader sessions, 7.3 million Opus tokens (101,000 a page), every reader log
+  clean.  Nine transcribed passages on these pages had been kept from everything; scored the old way
+  (a block of the transcription is one unbroken passage) they gave 35 % word errors where 17 to 26 %
+  was predicted.  Five of the nine blocks turned out to be two passages with untranscribed rows of
+  formulas, once three pages, between them; scored piece by piece (`scripts/score1927.py --cuts`) the
+  nine blocks have 12 %, and the six earlier test blocks 18 % instead of 24 %.  Both measures are
+  given with every estimate: about one word in six wrong on transcribed passages, about one in four
+  when everything the editors left out is counted too.  The confidence marks promised 88.5 % right on
+  those fifteen blocks and 88.6 % were.
 * Every machine-read word carries a probability that follows from its history (kept from the
   recogniser, changed by the first reader, confirmed or changed by the second), calibrated on
   transcribed pages read blind: 95 % of the words in class H are right, 80 % of M.  U words are
