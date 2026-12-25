@@ -3,6 +3,8 @@ from argparse import ArgumentParser
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 from pathlib import Path
+from io import BytesIO
+from PIL import Image
 import sys
 import time
 
@@ -53,7 +55,29 @@ class Reader(Server):
         return response
 
 
-def study(data, dest):
+def presentation(raw, arm):
+    if arm not in ("original", "at", "large"):
+        raise ValueError("Invalid arm")
+    if arm == "original":
+        return PROMPT, raw
+    prompt = PROMPT.replace(chr(92), "@") + """
+For safe JSON transport, replace EVERY TeX command backslash with @ as in the conventions above.
+Do not use any backslashes. For example @Phi and @overline{X}. Keep all other symbols as written."""
+    if arm == "large":
+        with Image.open(BytesIO(raw)) as im:
+            ratio = min(2, 3072 / im.width)
+            shown = im.resize((round(im.width * ratio), round(im.height * ratio)), Image.Resampling.BICUBIC)
+        output = BytesIO()
+        shown.save(output, format="PNG")
+        raw = output.getvalue()
+    return prompt, raw
+
+
+def restore(values, arm):
+    return values if arm == "original" else [s.replace("@", chr(92)) for s in values]
+
+
+def study(data, dest, arm):
     dest.mkdir(exist_ok=True)
     server = Reader(PORT, ALIAS)
     server.check()
@@ -62,13 +86,14 @@ def study(data, dest):
         num, (p, i) = case
         raw = image(data, p, i)
         digest = sha256(raw).hexdigest()
+        prompt, shown = presentation(raw, arm)
         ask = Ask(server, dest / "requests")
         marker = dest / "retries" / (digest + ".json")
         for ceiling in (1024, 2048):
             if ceiling == 1024 and marker.exists():
                 continue
             try:
-                reply = ask(system=SYSTEM, prompt=PROMPT, images=[raw], schema=SCHEMA,
+                reply = ask(system=SYSTEM, prompt=prompt, images=[shown], schema=SCHEMA,
                             max_tokens=ceiling, tag=f"strip/{num:03d}")
                 break
             except Truncated:
@@ -79,7 +104,7 @@ def study(data, dest):
         if set(reply) != {"expressions"} or not isinstance(values, list) or not all(
                 isinstance(s, str) and s.strip() for s in values):
             raise ValueError(f"Malformed expression list on strip {num}")
-        return dict(page=p, row=i, digest=digest, call=ask.calls[0], expressions=values)
+        return dict(page=p, row=i, digest=digest, call=ask.calls[0], expressions=restore(values, arm), arm=arm)
 
     started = time.monotonic()
     with ThreadPoolExecutor(max_workers=2) as pool:
@@ -92,5 +117,6 @@ if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, required=True)
     parser.add_argument("--out", type=Path, required=True)
+    parser.add_argument("--arm", choices=("original", "at", "large"), default="original")
     args = parser.parse_args()
-    study(args.data, args.out)
+    study(args.data, args.out, args.arm)

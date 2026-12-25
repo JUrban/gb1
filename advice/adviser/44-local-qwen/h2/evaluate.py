@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 import re
 
-from read import PAGES, decode, names, image
+from read import PAGES, decode, names, image, restore
 from symbols import compare
 
 ROOT = Path(__file__).resolve().parents[4]
@@ -51,12 +51,16 @@ def verify(data, run):
     if sha256(raw).hexdigest() != (run / "answers.sha256").read_text().split()[0]:
         raise ValueError("Frozen answer digest mismatch")
     rows = decode(raw)
+    arms = {r.get("arm", "original") for r in rows}
+    if len(arms) != 1 or not arms <= {"original", "at", "large"}:
+        raise ValueError("Mixed or unknown presentation arms")
+    arm, = arms
     for result, key in zip(rows, names(), strict=True):
         if (result["page"], result["row"]) != key or result["digest"] != sha256(image(data, *key)).hexdigest():
             raise ValueError("Row or image mismatch")
         digest = result["call"]["sha256"]
         record = decode((run / f"requests/{digest}.json").read_bytes())
-        if record["sha256"] != digest or record["answer"]["expressions"] != result["expressions"]:
+        if record["sha256"] != digest or restore(record["answer"]["expressions"], arm) != result["expressions"]:
             raise ValueError("Mismatched cache record")
     return rows
 
@@ -86,6 +90,8 @@ def evaluate(data, run):
     rows = verify(data, run)
     refs = references(ROOT / "annotations/formulas")
     result = summary(rows, refs)
+    result["nonprinting_expressions"] = sum(not s.isprintable() for r in rows
+                                           if (r["page"], r["row"]) in refs for s in r["expressions"])
     result["retries"] = len(list((run / "retries").glob("*.json")))
     result["output_tokens"] = sum(row["call"]["usage"]["completion_tokens"] for row in rows)
     return result

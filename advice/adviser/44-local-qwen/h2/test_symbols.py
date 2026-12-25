@@ -54,3 +54,23 @@ class SyntheticRows(unittest.TestCase):
         self.assertEqual(result["totals"]["all"]["edits"], 2)
         self.assertEqual(result["totals"]["empty_reference"]["extra"], 1)
         self.assertEqual(result["totals"]["formula_high"]["missing"], 1)
+
+
+class Encoding(unittest.TestCase):
+    def test_scale_and_roundtrip(self):
+        from read import presentation, restore, PROMPT, Image, BytesIO
+        for width, expected in ((1700, 3072), (400, 800)):
+            f = BytesIO()
+            Image.new("RGB", (width, 150), "white").save(f, format="JPEG")
+            raw = f.getvalue()
+            self.assertEqual(presentation(raw, "original"), (PROMPT, raw))
+            at, unchanged = presentation(raw, "at")
+            self.assertNotIn(chr(92), at)
+            self.assertEqual(unchanged, raw)
+            large, shown = presentation(raw, "large")
+            self.assertEqual(large, at)
+            with Image.open(BytesIO(shown)) as im:
+                self.assertEqual(im.width, expected)
+                self.assertEqual(im.height, round(150*expected/width))
+        self.assertEqual(restore(["@bar{X}@seq Y"], "at"), [r"\bar{X}\seq Y"])
+        self.assertEqual(restore(["@bar{X}"], "original"), ["@bar{X}"])
