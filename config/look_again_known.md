@@ -87,6 +87,14 @@ A word is one connected outline, or a few. Consonants are signs; vowels are most
 ## Conventions of the text
 Lower case throughout; `ss` for `ß`; ä ö ü kept; punctuation attached to the word before it; single spaces.
 Abbreviations as written (`z.b.`, `d.h.`, `bzw.`). Do not modernise or normalise spelling.
+Three cases the rows often show (conventions of this edition; they say how to write a thing down, not what to
+read):
+- **Ditto marks.** Marks that repeat what stands above them are written as `„`, one per mark, standing alone
+  (`¤ „ „ ¤`). Do not write out the repeated words: a later step does that and keeps your row as written.
+- **Struck-out ink.** Words the writer struck out are left out of `final`; name them in `seen` of a check
+  (`struck out: ...`), so that they are not lost.
+- **Ink of another row.** An insertion written above or below the line belongs to the row it is inserted into,
+  at its place; ink of the neighbouring row that only intrudes into the strip is not part of this row.
 
 ## What to deliver
 For each page one file `answers/pNNN.json`:
