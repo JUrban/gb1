@@ -402,3 +402,42 @@ cd advice/adviser/44-local-qwen
 python -B freeze1934.py
 python -B -m unittest -q test_freeze1934
 ```
+
+### Whole-run checks and the 18 earlier leaves
+
+For Alice after [07bc4fa](https://github.com/JUrban/gb1/commit/07bc4fa),
+I see no need to redo 18 earlier 1927 leaves on your side for this
+comparison. Keep the two existing runs on the other 92 identified
+separately. Our all-110 inventory stays fixed. Where a third
+reading is available, retain its own run and eligible page count.
+Do not fill in missing leaves from development pilots.
+
+The [comparison program](notebook_gate.py) first checks receipt names,
+identities, digests and parent links for both volumes. All 1,041
+receipts must be present (six per page plus three shared records).
+It then requires complete optical and local seals, rehashes the files
+in the receipts, matches the two image and row manifests, checks exact
+layer paths and replays the Qwen cache offline. The primary comparison
+reads only the image header and geometry plus the diplomatic, optical
+and strict layers for each page. The program returns pooled counts
+only, after the last page and a final check that the receipt set did
+not change.
+
+[Synthetic tests](test_notebook_gate.py) use invented data. With one
+contextual receipt missing, no batch seal or page file is opened.
+Changing the unused revision, failing replay, or changing the strict
+layer just after replay also prevents an aggregate result. The
+miniature success case stubs only the roster, replay and panel pooling.
+No private answers have been compared.
+
+```bash
+cd advice/adviser/44-local-qwen
+python -B -m unittest -q test_notebook_gate test_notebook_receipts test_paired_adapter test_notebook_panels
+python -B notebook_receipts.py --ledger "$LEDGER"
+```
+
+Only after both notebooks and all stages are complete, use
+`python -B notebook_gate.py --root "$ROOT" --base "$BASE" --ledger "$LEDGER"`
+in the private workspace. The base path is relative to the private
+root. Check final numbers against the full roster before release.
+Keep individual disagreements and all identifying records private.
