@@ -116,6 +116,9 @@ def build(a, pages, readings, known):
         text, n = page_text(p, d["lines"], ans, lambda li: li in crops, known)
         open(f"{a.out}/pages/p{p:03d}.txt", "w", encoding="utf-8").write(text)
         n_rows += n
+        if known:                                   # the sheets show the rows to be read; known rows stay in rows/ as examples
+            skip = {int(l["line"]) for l in d["lines"] if l.get("spec") == "T" and (l.get("text") or "").strip()}
+            crops = [li for li in crops if li not in skip]
         for s in range(0, len(crops), a.per_sheet):
             part, ims = crops[s: s + a.per_sheet], []
             for li in part:
@@ -131,7 +134,7 @@ def build(a, pages, readings, known):
                 dr.line([(0, y - 7), (W, y - 7)], fill=(200, 200, 200))
             sheet.save(f"{a.out}/sheets/p{p:03d}_rows{part[0]:02d}-{part[-1]:02d}.jpg", quality=92)
             n_sheets += 1
-    text = open(f"{ROOT}/config/look_again.md", encoding="utf-8").read()
+    text = open(f"{ROOT}/config/look_again{'_known' if known else ''}.md", encoding="utf-8").read()
     if a.gallery:
         shutil.copytree(a.gallery, f"{a.out}/gallery", dirs_exist_ok=True, copy_function=shutil.copyfile)
         n = len(json.load(open(f"{a.gallery}/index.json", encoding="utf-8")))
