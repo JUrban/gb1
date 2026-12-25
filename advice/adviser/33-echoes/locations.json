@@ -1,0 +1,2716 @@
+{
+  "other_folds": {
+    "component_2": {
+      "rows": {
+        "hit": 65,
+        "registered": 62,
+        "weak": 55,
+        "strong": 42,
+        "ambiguous": 0,
+        "weak_unique": 55,
+        "strong_unique": 42
+      },
+      "misses": {
+        "first": {
+          "rows": 6,
+          "positions": 7
+        },
+        "first_registered": {
+          "rows": 5,
+          "positions": 6
+        },
+        "first_direct": {
+          "rows": 4,
+          "positions": 4
+        },
+        "first_unique": {
+          "rows": 4,
+          "positions": 4
+        },
+        "five": {
+          "rows": 1,
+          "positions": 1
+        },
+        "five_registered": {
+          "rows": 0,
+          "positions": 0
+        },
+        "five_direct": {
+          "rows": 0,
+          "positions": 0
+        },
+        "five_unique": {
+          "rows": 0,
+          "positions": 0
+        }
+      },
+      "cases": [
+        {
+          "row": [
+            8,
+            21
+          ],
+          "position": 2,
+          "example": [
+            6,
+            10
+          ],
+          "pair": [
+            1,
+            6
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              222,
+              100
+            ],
+            [
+              223,
+              104
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            21
+          ],
+          "position": 2,
+          "example": [
+            6,
+            15
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              222,
+              200
+            ],
+            [
+              223,
+              201
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            21
+          ],
+          "position": 2,
+          "example": [
+            6,
+            11
+          ],
+          "pair": [
+            1,
+            4
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              222,
+              116
+            ],
+            [
+              223,
+              122
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 2,
+          "example": [
+            6,
+            11
+          ],
+          "pair": [
+            1,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              224,
+              116
+            ],
+            [
+              229,
+              122
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 2,
+          "example": [
+            6,
+            11
+          ],
+          "pair": [
+            2,
+            4
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": false,
+          "aligned": [
+            [
+              224,
+              116
+            ],
+            [
+              229,
+              122
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 3,
+          "example": [
+            6,
+            11
+          ],
+          "pair": [
+            2,
+            4
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              224,
+              116
+            ],
+            [
+              229,
+              122
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 2,
+          "example": [
+            6,
+            10
+          ],
+          "pair": [
+            1,
+            5
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              224,
+              100
+            ],
+            [
+              229,
+              104
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 2,
+          "example": [
+            6,
+            10
+          ],
+          "pair": [
+            2,
+            6
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": false,
+          "aligned": [
+            [
+              224,
+              100
+            ],
+            [
+              229,
+              104
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 3,
+          "example": [
+            6,
+            10
+          ],
+          "pair": [
+            2,
+            6
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              224,
+              100
+            ],
+            [
+              229,
+              104
+            ]
+          ]
+        },
+        {
+          "row": [
+            96,
+            18
+          ],
+          "position": 8,
+          "example": [
+            97,
+            7
+          ],
+          "pair": [
+            8,
+            7
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": false,
+          "aligned": [
+            [
+              360,
+              81
+            ],
+            [
+              350,
+              75
+            ]
+          ]
+        },
+        {
+          "row": [
+            1,
+            16
+          ],
+          "position": 8,
+          "example": [
+            5,
+            6
+          ],
+          "pair": [
+            7,
+            5
+          ],
+          "registered": false,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              186,
+              63
+            ],
+            [
+              179,
+              58
+            ]
+          ]
+        },
+        {
+          "row": [
+            16,
+            2
+          ],
+          "position": 1,
+          "example": [
+            69,
+            4
+          ],
+          "pair": [
+            0,
+            2
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              19,
+              21
+            ],
+            [
+              20,
+              19
+            ]
+          ]
+        },
+        {
+          "row": [
+            122,
+            10
+          ],
+          "position": 1,
+          "example": [
+            51,
+            20
+          ],
+          "pair": [
+            1,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              234,
+              170
+            ],
+            [
+              235,
+              172
+            ]
+          ]
+        },
+        {
+          "row": [
+            122,
+            10
+          ],
+          "position": 1,
+          "example": [
+            6,
+            13
+          ],
+          "pair": [
+            0,
+            6
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              232,
+              155
+            ],
+            [
+              234,
+              162
+            ]
+          ]
+        }
+      ]
+    },
+    "component_3": {
+      "rows": {
+        "hit": 85,
+        "registered": 83,
+        "weak": 76,
+        "strong": 57,
+        "ambiguous": 4,
+        "weak_unique": 76,
+        "strong_unique": 56
+      },
+      "misses": {
+        "first": {
+          "rows": 9,
+          "positions": 10
+        },
+        "first_registered": {
+          "rows": 9,
+          "positions": 10
+        },
+        "first_direct": {
+          "rows": 6,
+          "positions": 6
+        },
+        "first_unique": {
+          "rows": 6,
+          "positions": 6
+        },
+        "five": {
+          "rows": 1,
+          "positions": 1
+        },
+        "five_registered": {
+          "rows": 1,
+          "positions": 1
+        },
+        "five_direct": {
+          "rows": 0,
+          "positions": 0
+        },
+        "five_unique": {
+          "rows": 0,
+          "positions": 0
+        }
+      },
+      "cases": [
+        {
+          "row": [
+            27,
+            21
+          ],
+          "position": 5,
+          "example": [
+            53,
+            24
+          ],
+          "pair": [
+            4,
+            7
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              238,
+              265
+            ],
+            [
+              247,
+              274
+            ],
+            [
+              239,
+              263
+            ]
+          ]
+        },
+        {
+          "row": [
+            27,
+            21
+          ],
+          "position": 5,
+          "example": [
+            53,
+            24
+          ],
+          "pair": [
+            5,
+            8
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              238,
+              265
+            ],
+            [
+              247,
+              274
+            ],
+            [
+              239,
+              263
+            ]
+          ]
+        },
+        {
+          "row": [
+            90,
+            16
+          ],
+          "position": 7,
+          "example": [
+            66,
+            8
+          ],
+          "pair": [
+            7,
+            4
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              170,
+              59
+            ],
+            [
+              175,
+              66
+            ],
+            [
+              178,
+              67
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            21
+          ],
+          "position": 2,
+          "example": [
+            6,
+            15
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              223,
+              201
+            ],
+            [
+              221,
+              193
+            ],
+            [
+              226,
+              202
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 2,
+          "example": [
+            6,
+            11
+          ],
+          "pair": [
+            1,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              225,
+              115
+            ],
+            [
+              224,
+              116
+            ],
+            [
+              229,
+              122
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 2,
+          "example": [
+            6,
+            11
+          ],
+          "pair": [
+            2,
+            4
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": false,
+          "aligned": [
+            [
+              225,
+              115
+            ],
+            [
+              224,
+              116
+            ],
+            [
+              229,
+              122
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 3,
+          "example": [
+            6,
+            11
+          ],
+          "pair": [
+            2,
+            4
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              225,
+              115
+            ],
+            [
+              224,
+              116
+            ],
+            [
+              229,
+              122
+            ]
+          ]
+        },
+        {
+          "row": [
+            96,
+            18
+          ],
+          "position": 8,
+          "example": [
+            97,
+            7
+          ],
+          "pair": [
+            8,
+            7
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              360,
+              81
+            ],
+            [
+              350,
+              75
+            ],
+            [
+              353,
+              79
+            ]
+          ]
+        },
+        {
+          "row": [
+            41,
+            2
+          ],
+          "position": 10,
+          "example": [
+            29,
+            4
+          ],
+          "pair": [
+            9,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              17,
+              32
+            ],
+            [
+              21,
+              42
+            ],
+            [
+              18,
+              37
+            ]
+          ]
+        },
+        {
+          "row": [
+            82,
+            13
+          ],
+          "position": 5,
+          "example": [
+            97,
+            12
+          ],
+          "pair": [
+            5,
+            1
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              165,
+              188
+            ],
+            [
+              160,
+              183
+            ],
+            [
+              166,
+              184
+            ]
+          ]
+        },
+        {
+          "row": [
+            82,
+            16
+          ],
+          "position": 0,
+          "example": [
+            92,
+            7
+          ],
+          "pair": [
+            0,
+            3
+          ],
+          "registered": true,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              188,
+              83
+            ],
+            [
+              187,
+              85
+            ],
+            [
+              190,
+              88
+            ]
+          ]
+        },
+        {
+          "row": [
+            122,
+            10
+          ],
+          "position": 1,
+          "example": [
+            51,
+            20
+          ],
+          "pair": [
+            1,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              234,
+              170
+            ],
+            [
+              235,
+              172
+            ],
+            [
+              233,
+              164
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "other_pages": {
+    "component_2": {
+      "rows": {
+        "hit": 74,
+        "registered": 71,
+        "weak": 63,
+        "strong": 47,
+        "ambiguous": 0,
+        "weak_unique": 63,
+        "strong_unique": 47
+      },
+      "misses": {
+        "first": {
+          "rows": 10,
+          "positions": 15
+        },
+        "first_registered": {
+          "rows": 9,
+          "positions": 12
+        },
+        "first_direct": {
+          "rows": 5,
+          "positions": 5
+        },
+        "first_unique": {
+          "rows": 5,
+          "positions": 5
+        },
+        "five": {
+          "rows": 2,
+          "positions": 4
+        },
+        "five_registered": {
+          "rows": 1,
+          "positions": 1
+        },
+        "five_direct": {
+          "rows": 1,
+          "positions": 1
+        },
+        "five_unique": {
+          "rows": 1,
+          "positions": 1
+        }
+      },
+      "cases": [
+        {
+          "row": [
+            8,
+            21
+          ],
+          "position": 2,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            1,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              221,
+              56
+            ],
+            [
+              226,
+              63
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            21
+          ],
+          "position": 2,
+          "example": [
+            6,
+            10
+          ],
+          "pair": [
+            1,
+            6
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              222,
+              100
+            ],
+            [
+              223,
+              104
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            21
+          ],
+          "position": 2,
+          "example": [
+            6,
+            15
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              222,
+              200
+            ],
+            [
+              223,
+              201
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 2,
+          "example": [
+            6,
+            11
+          ],
+          "pair": [
+            1,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              224,
+              116
+            ],
+            [
+              229,
+              122
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 2,
+          "example": [
+            6,
+            11
+          ],
+          "pair": [
+            2,
+            4
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": false,
+          "aligned": [
+            [
+              224,
+              116
+            ],
+            [
+              229,
+              122
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 3,
+          "example": [
+            6,
+            11
+          ],
+          "pair": [
+            2,
+            4
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              224,
+              116
+            ],
+            [
+              229,
+              122
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 0,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              224,
+              59
+            ],
+            [
+              229,
+              62
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 2,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              224,
+              59
+            ],
+            [
+              229,
+              62
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 2,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            2,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": false,
+          "aligned": [
+            [
+              224,
+              59
+            ],
+            [
+              229,
+              62
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 3,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            2,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              224,
+              59
+            ],
+            [
+              229,
+              62
+            ]
+          ]
+        },
+        {
+          "row": [
+            9,
+            7
+          ],
+          "position": 1,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "registered": false,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              73,
+              58
+            ],
+            [
+              69,
+              53
+            ]
+          ]
+        },
+        {
+          "row": [
+            9,
+            7
+          ],
+          "position": 1,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "registered": false,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              73,
+              58
+            ],
+            [
+              69,
+              53
+            ]
+          ]
+        },
+        {
+          "row": [
+            9,
+            7
+          ],
+          "position": 2,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "registered": false,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              73,
+              58
+            ],
+            [
+              69,
+              53
+            ]
+          ]
+        },
+        {
+          "row": [
+            9,
+            7
+          ],
+          "position": 2,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            2,
+            3
+          ],
+          "registered": false,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              73,
+              58
+            ],
+            [
+              69,
+              53
+            ]
+          ]
+        },
+        {
+          "row": [
+            9,
+            7
+          ],
+          "position": 3,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            2,
+            3
+          ],
+          "registered": false,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              73,
+              58
+            ],
+            [
+              69,
+              53
+            ]
+          ]
+        },
+        {
+          "row": [
+            84,
+            19
+          ],
+          "position": 1,
+          "example": [
+            34,
+            22
+          ],
+          "pair": [
+            1,
+            0
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              308,
+              119
+            ],
+            [
+              299,
+              114
+            ]
+          ]
+        },
+        {
+          "row": [
+            96,
+            18
+          ],
+          "position": 8,
+          "example": [
+            97,
+            7
+          ],
+          "pair": [
+            8,
+            7
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": false,
+          "aligned": [
+            [
+              360,
+              81
+            ],
+            [
+              350,
+              75
+            ]
+          ]
+        },
+        {
+          "row": [
+            17,
+            7
+          ],
+          "position": 2,
+          "example": [
+            16,
+            5
+          ],
+          "pair": [
+            1,
+            1
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              59,
+              41
+            ],
+            [
+              68,
+              43
+            ]
+          ]
+        },
+        {
+          "row": [
+            41,
+            6
+          ],
+          "position": 2,
+          "example": [
+            18,
+            3
+          ],
+          "pair": [
+            1,
+            8
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              67,
+              35
+            ],
+            [
+              63,
+              45
+            ]
+          ]
+        },
+        {
+          "row": [
+            41,
+            6
+          ],
+          "position": 2,
+          "example": [
+            18,
+            3
+          ],
+          "pair": [
+            2,
+            9
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              67,
+              35
+            ],
+            [
+              63,
+              45
+            ]
+          ]
+        },
+        {
+          "row": [
+            122,
+            10
+          ],
+          "position": 1,
+          "example": [
+            51,
+            20
+          ],
+          "pair": [
+            1,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              234,
+              170
+            ],
+            [
+              235,
+              172
+            ]
+          ]
+        },
+        {
+          "row": [
+            122,
+            10
+          ],
+          "position": 1,
+          "example": [
+            6,
+            13
+          ],
+          "pair": [
+            0,
+            6
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              232,
+              155
+            ],
+            [
+              234,
+              162
+            ]
+          ]
+        },
+        {
+          "row": [
+            123,
+            8
+          ],
+          "position": 6,
+          "example": [
+            125,
+            10
+          ],
+          "pair": [
+            6,
+            2
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              68,
+              136
+            ],
+            [
+              60,
+              134
+            ]
+          ]
+        },
+        {
+          "row": [
+            125,
+            10
+          ],
+          "position": 2,
+          "example": [
+            123,
+            13
+          ],
+          "pair": [
+            2,
+            7
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              136,
+              159
+            ],
+            [
+              134,
+              156
+            ]
+          ]
+        },
+        {
+          "row": [
+            125,
+            10
+          ],
+          "position": 4,
+          "example": [
+            123,
+            13
+          ],
+          "pair": [
+            3,
+            8
+          ],
+          "registered": true,
+          "after_five": true,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              136,
+              159
+            ],
+            [
+              134,
+              156
+            ]
+          ]
+        },
+        {
+          "row": [
+            125,
+            10
+          ],
+          "position": 2,
+          "example": [
+            123,
+            8
+          ],
+          "pair": [
+            2,
+            6
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              136,
+              68
+            ],
+            [
+              134,
+              60
+            ]
+          ]
+        },
+        {
+          "row": [
+            125,
+            10
+          ],
+          "position": 4,
+          "example": [
+            123,
+            8
+          ],
+          "pair": [
+            3,
+            7
+          ],
+          "registered": true,
+          "after_five": true,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              136,
+              68
+            ],
+            [
+              134,
+              60
+            ]
+          ]
+        }
+      ]
+    },
+    "component_3": {
+      "rows": {
+        "hit": 91,
+        "registered": 88,
+        "weak": 80,
+        "strong": 63,
+        "ambiguous": 4,
+        "weak_unique": 80,
+        "strong_unique": 62
+      },
+      "misses": {
+        "first": {
+          "rows": 17,
+          "positions": 23
+        },
+        "first_registered": {
+          "rows": 16,
+          "positions": 20
+        },
+        "first_direct": {
+          "rows": 12,
+          "positions": 15
+        },
+        "first_unique": {
+          "rows": 12,
+          "positions": 14
+        },
+        "five": {
+          "rows": 5,
+          "positions": 8
+        },
+        "five_registered": {
+          "rows": 4,
+          "positions": 5
+        },
+        "five_direct": {
+          "rows": 2,
+          "positions": 3
+        },
+        "five_unique": {
+          "rows": 2,
+          "positions": 3
+        }
+      },
+      "cases": [
+        {
+          "row": [
+            90,
+            16
+          ],
+          "position": 7,
+          "example": [
+            66,
+            8
+          ],
+          "pair": [
+            7,
+            4
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              170,
+              59
+            ],
+            [
+              175,
+              66
+            ],
+            [
+              178,
+              67
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            21
+          ],
+          "position": 2,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            1,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              223,
+              62
+            ],
+            [
+              221,
+              56
+            ],
+            [
+              226,
+              63
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 0,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": false,
+          "both": true,
+          "aligned": [
+            [
+              225,
+              57
+            ],
+            [
+              224,
+              59
+            ],
+            [
+              229,
+              62
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 2,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              225,
+              57
+            ],
+            [
+              224,
+              59
+            ],
+            [
+              229,
+              62
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 2,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            2,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": false,
+          "aligned": [
+            [
+              225,
+              57
+            ],
+            [
+              224,
+              59
+            ],
+            [
+              229,
+              62
+            ]
+          ]
+        },
+        {
+          "row": [
+            8,
+            22
+          ],
+          "position": 3,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            2,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              225,
+              57
+            ],
+            [
+              224,
+              59
+            ],
+            [
+              229,
+              62
+            ]
+          ]
+        },
+        {
+          "row": [
+            9,
+            7
+          ],
+          "position": 1,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "registered": false,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              78,
+              65
+            ],
+            [
+              73,
+              58
+            ],
+            [
+              69,
+              53
+            ]
+          ]
+        },
+        {
+          "row": [
+            9,
+            7
+          ],
+          "position": 1,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "registered": false,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              78,
+              65
+            ],
+            [
+              73,
+              58
+            ],
+            [
+              69,
+              53
+            ]
+          ]
+        },
+        {
+          "row": [
+            9,
+            7
+          ],
+          "position": 2,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "registered": false,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              78,
+              65
+            ],
+            [
+              73,
+              58
+            ],
+            [
+              69,
+              53
+            ]
+          ]
+        },
+        {
+          "row": [
+            9,
+            7
+          ],
+          "position": 2,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            2,
+            3
+          ],
+          "registered": false,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              78,
+              65
+            ],
+            [
+              73,
+              58
+            ],
+            [
+              69,
+              53
+            ]
+          ]
+        },
+        {
+          "row": [
+            9,
+            7
+          ],
+          "position": 3,
+          "example": [
+            10,
+            6
+          ],
+          "pair": [
+            2,
+            3
+          ],
+          "registered": false,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              78,
+              65
+            ],
+            [
+              73,
+              58
+            ],
+            [
+              69,
+              53
+            ]
+          ]
+        },
+        {
+          "row": [
+            96,
+            18
+          ],
+          "position": 8,
+          "example": [
+            97,
+            7
+          ],
+          "pair": [
+            8,
+            7
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              360,
+              81
+            ],
+            [
+              350,
+              75
+            ],
+            [
+              353,
+              79
+            ]
+          ]
+        },
+        {
+          "row": [
+            16,
+            5
+          ],
+          "position": 2,
+          "example": [
+            17,
+            7
+          ],
+          "pair": [
+            1,
+            1
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              41,
+              59
+            ],
+            [
+              43,
+              68
+            ],
+            [
+              44,
+              67
+            ]
+          ]
+        },
+        {
+          "row": [
+            17,
+            7
+          ],
+          "position": 2,
+          "example": [
+            16,
+            5
+          ],
+          "pair": [
+            1,
+            1
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              59,
+              41
+            ],
+            [
+              68,
+              43
+            ],
+            [
+              67,
+              44
+            ]
+          ]
+        },
+        {
+          "row": [
+            41,
+            2
+          ],
+          "position": 10,
+          "example": [
+            29,
+            4
+          ],
+          "pair": [
+            9,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              17,
+              32
+            ],
+            [
+              21,
+              42
+            ],
+            [
+              18,
+              37
+            ]
+          ]
+        },
+        {
+          "row": [
+            42,
+            6
+          ],
+          "position": 4,
+          "example": [
+            17,
+            1
+          ],
+          "pair": [
+            3,
+            2
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              85,
+              9
+            ],
+            [
+              86,
+              11
+            ],
+            [
+              84,
+              10
+            ]
+          ]
+        },
+        {
+          "row": [
+            81,
+            21
+          ],
+          "position": 1,
+          "example": [
+            82,
+            20
+          ],
+          "pair": [
+            1,
+            2
+          ],
+          "registered": true,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              304,
+              226
+            ],
+            [
+              294,
+              220
+            ],
+            [
+              306,
+              228
+            ]
+          ]
+        },
+        {
+          "row": [
+            82,
+            13
+          ],
+          "position": 5,
+          "example": [
+            97,
+            12
+          ],
+          "pair": [
+            5,
+            1
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              165,
+              188
+            ],
+            [
+              160,
+              183
+            ],
+            [
+              166,
+              184
+            ]
+          ]
+        },
+        {
+          "row": [
+            82,
+            16
+          ],
+          "position": 0,
+          "example": [
+            92,
+            7
+          ],
+          "pair": [
+            0,
+            3
+          ],
+          "registered": true,
+          "after_five": true,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              188,
+              83
+            ],
+            [
+              187,
+              85
+            ],
+            [
+              190,
+              88
+            ]
+          ]
+        },
+        {
+          "row": [
+            122,
+            7
+          ],
+          "position": 2,
+          "example": [
+            41,
+            23
+          ],
+          "pair": [
+            2,
+            6
+          ],
+          "registered": true,
+          "after_five": true,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              164,
+              308
+            ],
+            [
+              168,
+              316
+            ],
+            [
+              169,
+              317
+            ]
+          ]
+        },
+        {
+          "row": [
+            122,
+            7
+          ],
+          "position": 3,
+          "example": [
+            41,
+            23
+          ],
+          "pair": [
+            2,
+            6
+          ],
+          "registered": true,
+          "after_five": true,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              164,
+              308
+            ],
+            [
+              168,
+              316
+            ],
+            [
+              169,
+              317
+            ]
+          ]
+        },
+        {
+          "row": [
+            122,
+            10
+          ],
+          "position": 1,
+          "example": [
+            51,
+            20
+          ],
+          "pair": [
+            1,
+            3
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              234,
+              170
+            ],
+            [
+              235,
+              172
+            ],
+            [
+              233,
+              164
+            ]
+          ]
+        },
+        {
+          "row": [
+            123,
+            8
+          ],
+          "position": 2,
+          "example": [
+            120,
+            6
+          ],
+          "pair": [
+            2,
+            12
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": false,
+          "unique": false,
+          "both": false,
+          "aligned": [
+            [
+              70,
+              94
+            ],
+            [
+              64,
+              87
+            ],
+            [
+              62,
+              90
+            ]
+          ]
+        },
+        {
+          "row": [
+            123,
+            13
+          ],
+          "position": 7,
+          "example": [
+            125,
+            10
+          ],
+          "pair": [
+            7,
+            2
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              152,
+              135
+            ],
+            [
+              159,
+              136
+            ],
+            [
+              156,
+              134
+            ]
+          ]
+        },
+        {
+          "row": [
+            125,
+            10
+          ],
+          "position": 2,
+          "example": [
+            123,
+            13
+          ],
+          "pair": [
+            2,
+            7
+          ],
+          "registered": true,
+          "after_five": false,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              135,
+              152
+            ],
+            [
+              136,
+              159
+            ],
+            [
+              134,
+              156
+            ]
+          ]
+        },
+        {
+          "row": [
+            125,
+            10
+          ],
+          "position": 4,
+          "example": [
+            123,
+            13
+          ],
+          "pair": [
+            3,
+            8
+          ],
+          "registered": true,
+          "after_five": true,
+          "direct": true,
+          "unique": true,
+          "both": true,
+          "aligned": [
+            [
+              135,
+              152
+            ],
+            [
+              136,
+              159
+            ],
+            [
+              134,
+              156
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
