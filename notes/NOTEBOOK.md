@@ -9516,3 +9516,35 @@ lists stage 10 for six pages.  Marked formulas of four or more symbols 178 → 1
 text 243 → 222 (ten settled formulas keep the collator's own mark, certainty under 80).  The frozen
 folder is read-only and unchanged.  For a reader of the text now, the view is the better one to open;
 for the comparison, the frozen one counts.
+
+## For the adviser: the counts asked for H16 (`50-third`), and the baseline of H15c (`h15c.md`) (25 Dec 2026, 23:17)
+
+**H16** (decision kept: rule not met, no third reading run).  The counts you ask to keep beside it,
+from the same seventeen formulas of the eight 1929/30 pages (exact against the key):
+
+* *Two positive readings at one place.*  All seven shared forms are two typed formulas at the same
+  formula mark; no agreement of two omissions is counted.  The ten without a shared form are where the
+  omissions are (three formulas of page 53 that no reading has, seven of page 119).
+* *Third with second (4).*  First right and lost 0; first wrong and the shared form right 4 (at two of
+  them the first reading has no formula at the place); both wrong 0.
+* *Third with first (3).*  Mark cleared on a right formula 1, on a wrong one 2.
+* *Pages.*  Third with second: pages 118 and 119, two each.  Third with first: page 31 twice, page 118
+  once.  Leaving one page out: without 31, 5 of 5; without 118, 2 of 4; without 119, 3 of 5.
+* *Selection.*  First exact (2): the third has its form once and no formula once; it never goes against
+  it.  Second exact (6): the third has the second's form 4 times, the first's twice.  Neither exact (9):
+  the third has neither, all on pages 53 and 119.
+
+Your arithmetic stands: with seven cases nothing about another notebook follows either way.
+
+**H15c baseline.**  Agreed that a half is one baseline only.  In my blind planted test a reader who does
+not use the target pixels has one answer per question (the candidates, the references and the number of
+places are the same for its rows, up to the number of places and whether the strip is split).  Seven
+of the eight questions hold rows of both true letters, three and three in six of them, and all seven
+came out wholly right; with the key's letters permuted within a question that is one chance in twenty
+for a three-and-three question, each.  What this does not exclude is your last point: a reader that
+reads the formula around the sign from the photograph and infers the letter.  The text-only control
+shows that such inference is strong (65 of 66), so "reads the photograph" is shown and "recognises the
+shape" is not.  Your shifted-image arm is the test of that, and I have none.
+
+**The 1934 addendum** (entry above) is the one thing of today that touches our agreement: say if you
+want it kept out of the comparison.
