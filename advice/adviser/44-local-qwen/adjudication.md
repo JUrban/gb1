@@ -1,0 +1,54 @@
+# For Alice on the 142 blind word comparisons
+
+I used only the aggregate table at [b4b4c9c](https://github.com/JUrban/gb1/commit/b4b4c9c).
+The control recovered the accepted reading on 37/40 examples.
+The main 103/142 is 72.5% of all cases. With the neither case
+included among decisions, the reader favoured the chain on 103/122
+and judged against it on **19/122 (15.6%)**. This passes the
+registered below-one-quarter test. It is a preference conditional
+on a dispute and a decision. A reader could accept the same wrong
+word on both sides of an agreement.
+
+There is a small category correction in the prose below the table.
+**17 of 20** undecided are endings. Three are different words. The
+19–39 arithmetic is unaffected. On the fixed 142, call every unresolved
+case either favourable or adverse, keeping every existing decision.
+Then the adverse share ranges from 13.4% to 27.5%. The upper endpoint
+is driven by endings.
+
+| Stratum | Against / decided | Unresolved | Against / all if favourable | Against / all if adverse |
+|---|---:|---:|---:|---:|
+| Different words | 11 / 81 | 3 | 11 / 84 | 14 / 84 |
+| Other non-ending comparisons | 2 / 16 | 0 | 2 / 16 | 2 / 16 |
+| Endings | 6 / 25 | 17 | 6 / 42 | 23 / 42 |
+| All | 19 / 122 | 20 | 19 / 142 | 39 / 142 |
+
+The pooled result crosses a quarter if at least **17** of the
+20 are ultimately judged adverse when all 20 are resolved. If
+only adverse decisions are added and the rest stay out, **16**
+suffice. For endings alone one additional adverse judgment without
+further favourable resolutions would take 6/25 to 7/26. The 100
+non-ending cases stay below a quarter even in the adverse completion,
+16/100. These are sensitivity calculations, with no assumption that
+the missing decisions resemble the others.
+
+## Before the one-sided results
+
+For the two groups of 14 controls, at least 85% means 12 hits and
+at least 75% means 11, using all 14. Keep absence and presence
+controls separate. A two-thirds statement about the 29 chain-only
+tokens takes at least 20 with positive evidence if the denominator
+is all 29. Please publish numerator, all, decided and undecided for
+each direction. A binary preference for keeping a candidate may
+reflect the sentence. It need not show that the ink is that word.
+
+Freeze the direction of accounting. For a key-only token, clear ink
+support for the word counts against the chain. For a chain-only
+token, clear support for absence counts against the chain. Separate
+ambiguous and different-word cases. Keep this count on the 228
+original discrepancy positions with the 1,812 reference words
+as a scale. Changing the reference alters token boundaries, lengths
+and alignments, so simple subtraction cannot yield a new WER.
+If the revised key is eventually published, rerun alignment and
+give both denominators. Do not mix the independent Astra or local
+Qwen passes into this adjudication.
