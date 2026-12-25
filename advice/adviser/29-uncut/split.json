@@ -1,0 +1,226 @@
+{
+  "common": {
+    "offers": 2700,
+    "hits": 11,
+    "pairs": 11,
+    "rows": 11,
+    "types": 3,
+    "novel": 0,
+    "fold_hits": [
+      6,
+      2,
+      3
+    ],
+    "visited": 540
+  },
+  "known": {
+    "offers": 2700,
+    "hits": 32,
+    "pairs": 31,
+    "rows": 30,
+    "types": 24,
+    "novel": 0,
+    "fold_hits": [
+      12,
+      10,
+      10
+    ],
+    "visited": 540
+  },
+  "known_supported": {
+    "offers": 1095,
+    "hits": 24,
+    "pairs": 23,
+    "rows": 22,
+    "types": 21,
+    "novel": 0,
+    "fold_hits": [
+      7,
+      9,
+      8
+    ],
+    "visited": 354
+  },
+  "supported": {
+    "offers": 2113,
+    "hits": 22,
+    "pairs": 21,
+    "rows": 20,
+    "types": 21,
+    "novel": 3,
+    "fold_hits": [
+      7,
+      9,
+      6
+    ],
+    "visited": 423
+  },
+  "auto0": {
+    "offers": 2700,
+    "hits": 9,
+    "pairs": 9,
+    "rows": 9,
+    "types": 9,
+    "novel": 0,
+    "fold_hits": [
+      1,
+      5,
+      3
+    ],
+    "visited": 540
+  },
+  "auto1": {
+    "offers": 2700,
+    "hits": 16,
+    "pairs": 16,
+    "rows": 16,
+    "types": 16,
+    "novel": 1,
+    "fold_hits": [
+      3,
+      9,
+      4
+    ],
+    "visited": 540
+  },
+  "auto2": {
+    "offers": 2700,
+    "hits": 24,
+    "pairs": 23,
+    "rows": 22,
+    "types": 23,
+    "novel": 1,
+    "fold_hits": [
+      6,
+      11,
+      7
+    ],
+    "visited": 540
+  },
+  "auto3": {
+    "offers": 2700,
+    "hits": 24,
+    "pairs": 23,
+    "rows": 22,
+    "types": 23,
+    "novel": 3,
+    "fold_hits": [
+      7,
+      10,
+      7
+    ],
+    "visited": 540
+  },
+  "auto4": {
+    "offers": 2700,
+    "hits": 26,
+    "pairs": 25,
+    "rows": 24,
+    "types": 24,
+    "novel": 3,
+    "fold_hits": [
+      7,
+      11,
+      8
+    ],
+    "visited": 540
+  },
+  "auto5": {
+    "offers": 2700,
+    "hits": 23,
+    "pairs": 22,
+    "rows": 21,
+    "types": 22,
+    "novel": 3,
+    "fold_hits": [
+      7,
+      9,
+      7
+    ],
+    "visited": 540
+  },
+  "swap0": {
+    "offers": 2700,
+    "hits": 4,
+    "pairs": 4,
+    "rows": 4,
+    "types": 3,
+    "novel": 0,
+    "fold_hits": [
+      2,
+      1,
+      1
+    ],
+    "visited": 540
+  },
+  "swap1": {
+    "offers": 2700,
+    "hits": 12,
+    "pairs": 12,
+    "rows": 12,
+    "types": 12,
+    "novel": 1,
+    "fold_hits": [
+      3,
+      7,
+      2
+    ],
+    "visited": 540
+  },
+  "swap2": {
+    "offers": 2700,
+    "hits": 20,
+    "pairs": 19,
+    "rows": 18,
+    "types": 19,
+    "novel": 1,
+    "fold_hits": [
+      6,
+      9,
+      5
+    ],
+    "visited": 540
+  },
+  "swap3": {
+    "offers": 2700,
+    "hits": 23,
+    "pairs": 22,
+    "rows": 21,
+    "types": 22,
+    "novel": 3,
+    "fold_hits": [
+      7,
+      9,
+      7
+    ],
+    "visited": 540
+  },
+  "swap4": {
+    "offers": 2700,
+    "hits": 25,
+    "pairs": 24,
+    "rows": 23,
+    "types": 24,
+    "novel": 3,
+    "fold_hits": [
+      7,
+      10,
+      8
+    ],
+    "visited": 540
+  },
+  "swap5": {
+    "offers": 2700,
+    "hits": 23,
+    "pairs": 22,
+    "rows": 21,
+    "types": 22,
+    "novel": 3,
+    "fold_hits": [
+      7,
+      9,
+      7
+    ],
+    "visited": 540
+  }
+}
