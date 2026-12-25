@@ -396,13 +396,14 @@ def verdict(q, A, share=0.8, minc=60):
 
 
 def cmd_apply(argv):
-    """The verdicts into the lists: letters.py apply KEY.json ANSWERS LISTS [LISTS ...] --by MODEL [--skip Q,Q]
+    """The verdicts into the lists: letters.py apply KEY.json ANSWERS LISTS [LISTS ...] --by MODEL [--skip Q,Q --why TEXT]
     ANSWERS: folder that holds the judges' folders (each with answers.tsv).  A letter is taken over when four fifths
     of the rows of its question went to one candidate at certainty 60 or more, and then only in those rows: a row
     that went the other way, or was not decided, keeps both readings and its mark.  The lists are changed in place:
     token["third"] = {looks: [...], settles, was}, list["third_look"] = {by, questions}."""
     key = json.load(open(argv[0], encoding="utf-8")); ans = argv[1]; by = argv[argv.index("--by") + 1] if "--by" in argv else "?"
-    skip = {int(x) for x in argv[argv.index("--skip") + 1].split(",")} if "--skip" in argv else set()
+    skip = {int(x) for x in argv[argv.index("--skip") + 1].split(",") if x} if "--skip" in argv else set()
+    why = argv[argv.index("--why") + 1] if "--why" in argv else "verdict not applied"
     dirs = [x for x in argv[2:] if os.path.isdir(x) and x != ans]
     A = answers_of(sorted(f"{ans}/{d}" for d in os.listdir(ans) if os.path.isdir(f"{ans}/{d}")))
     where = {f[:-5]: d for d in dirs for f in os.listdir(d) if f.endswith(".json")}; T = collections.Counter()
@@ -416,7 +417,7 @@ def cmd_apply(argv):
         qs = []
         for q in [q for q in key if q["page"] == name]:
             w, n_for, n, detail = verdict(q, A)
-            if q["q"] in skip: w, detail = None, "verdict for a letter without reference rows, not applied: " + detail
+            if q["q"] in skip: w, detail = None, f"{why}: " + detail
             u, v = q["collator"], q["second"]; places = 0
             for r in q["rows"]:
                 a = A.get((q["q"], r["row"])); mine = bool(w and a and a[0].upper() in ("A", "B") and q["label"][a[0].upper()] == w and a[1] >= 60)

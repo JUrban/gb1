@@ -9312,3 +9312,31 @@ reading that depends on neither of the first two.
   question has fewer than two such rows, the marks come back and the page's table says so.  Below 85 %:
   stage 10 is taken out of the edition (all marks back, the verdicts kept in the table as an untested
   third reading) and the chain's name goes back to v2 for the edition.
+
+## H15c, planted test without the typed row: 44 of 44 right; the 1927 questions go to blind judges (25 Dec 2026, 23:00)
+
+Three Opus judges, 187,488 tokens, logs clean.  The same 46 rows as the first test; the judge had the row
+images, the two candidates, the number of places and the reference rows, and **nothing typed about the
+row**.
+
+| | rows | decided | right |
+|---|---|---|---|
+| scored (key not in doubt) | 44 | 44 | 44 |
+| page 120 row 3 (the key's "r" is a slip of typing) | 1 | "neither": no c or r seen | |
+| page 11 row 8 (key 𝔄, candidates A / 𝔄) | 1 | the German one, "open at top ... could also be a German U" | |
+
+43 of the 45 decided rows at certainty 90 or more.  *Expected:* three quarters decided, 85 % right; found
+all decided, all right, where a reader without the image has an even chance.  *Rule:* met.  With the
+typed row the test could be passed without the photograph (65 of 66); without it the judge has only the
+photograph and passes as well.  So the judge can tell these letters apart from the ink, and the typed
+row is not needed.  **Stage 10 is from now on the blind form** (`letters.py packet --blind`,
+`config/letter_judge_blind.md`).
+
+Limits that stay: rows of one manuscript, pairs chosen by me, one judge a row, references from the key.
+And a judge who reads the row from the image can still use the formula around the sign, as a person
+would; what is excluded is the first reader's typing.
+
+**Now:** the eleven questions of the 1927 edition in this form: 43 rows in ten questions (question 9 has
+no row in which the pair stands nowhere else and is not asked), four judges.  The rule stands as
+registered: a first-round verdict stays only where the blind judge gives the same letter at four fifths
+of the question's rows at certainty 60 or more; otherwise the marks come back.
