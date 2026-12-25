@@ -5957,3 +5957,35 @@ six blocks: text + image pass + layout, struck removed      242 / 144           
 Every figure falls by two (block 1 or block 20), no difference between two readings changes.  From
 here on figures are computed with the repaired reference; where one is set beside an older figure the
 older one is restated.
+
+## Plan: a vote over three layout records (no reader, no tokens; 10:36; nothing computed yet)
+
+**Why.**  The layout record is the step with the largest gain per token (pages 1-10: 507 to 350 for
+25k tokens a page), and single records differ: on block 14 three readers gave 78, 50 and 63 errors,
+on page 21 they differ by five.  Three independent records exist for the nine later pages:
+O1 (Opus, shown the corrected reading; `S/layout_all`), O2 (Opus, shown the first reading, the record
+the chain's order produces; `S/layout_first`), S (Sonnet, shown what O1 was shown; `S/layout_son_all`).
+Does a vote give a better record than one reader?
+
+**Rule of the vote, fixed here.**  Every record is first carried to the same reading (the chain's final
+reading of the nine pages, `C10_TL2/readings_all_look`), then, row by row:
+* struck: the whole row if two records strike the whole row; otherwise a word is struck if two
+  records strike it (a whole-row strike counts for each of its words);
+* role and place: two entries agree if they have the same kind (moved = insertion or piece; apart;
+  heading), the same target page and row, and their word sets overlap by half or more (Jaccard; an
+  entry without words is the whole row).  An entry on which two records agree is taken, in the form of
+  the first of O2, O1, S that has it;
+* **primary variant (vote + O2):** entries of O2 without agreement are kept where no agreed entry
+  covers their words; **strict variant:** entries without agreement are dropped (the row stays);
+* page number, continuation, marks, order: the value two records share, otherwise O2's.
+
+**Measure.**  Six blocks 12 13 14 16 20 21 with each of the three records and the two votes applied to
+the same final reading (O1 stands at 270 / 242 without struck words with 22 pages of records; here each
+record is cut to the nine pages); block 10 beside them.
+
+**Expectation.**  O2 245 to 258 (it was 23 better than O1 on seven blocks after the text pass, almost
+all in block 14); S 265 to 290; the primary vote within 10 of the best single record, 245 to 262.
+That the vote beats the best single record by more than 10 I hold unlikely (one in five).
+**Rule.**  Two more layout readers and the vote enter the chain only if the primary vote is 15 or
+more below O2, the record the chain has anyway.  Otherwise one record stays, and rows on which the
+records disagree are kept as the candidate for marking layout as uncertain in the edition.
