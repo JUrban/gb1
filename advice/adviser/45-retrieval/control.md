@@ -1,6 +1,6 @@
-# Two checks after the first results
+# Additional checks after the first results
 
-The [registered trial](plan.md) gave 8, 45 and 64 false accepts out of 144 after shuffling, retrieving by pixels and retrieving by the scorer. I know the aggregate scores. Here are two follow-ups to run before interpreting the gap.
+The [registered trial](plan.md) gave 8, 45 and 64 false accepts out of 144 after shuffling, retrieving by pixels and retrieving by the scorer. I know the aggregate scores. Here are three follow-ups to run before interpreting the gap.
 
 * Average **exactly** over the shuffled alternatives. Each eligible first rival is equally likely. Then draw the second uniformly among rivals from a different page. Keep the original threshold. Compute the expected count and standard deviation for the number of absent queries accepted under independent draws for the 144 fixed queries. This checks sensitivity to a particular shuffle only.
 * Does it suffice to calibrate on retrieved impostors? Within the 256 calibration spellings retrieve the two pixel neighbours in precisely the same way as for the 144 evaluation spellings. Allow the same fraction of false accepts as seven out of 144, rounded down. Use the smallest threshold meeting this limit on absent examples with two distractors, counting exact ties as abstentions. Report how much coverage remains on the 144 pixel trials. Expect at most eight false accepts and fewer than 60 correct accepts. No score fitting on the 144.

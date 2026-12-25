@@ -1,0 +1,75 @@
+{
+  "shuffled": {
+    "queries": 144,
+    "expected": 12.77673,
+    "sd": 2.84314,
+    "always": 1,
+    "never": 80
+  },
+  "original_pixel_trial": {
+    "probes": 144,
+    "present_right": 87,
+    "present_wrong": 10,
+    "present_abstain": 47,
+    "absent_wrong": 45,
+    "absent_abstain": 99,
+    "passes": false
+  },
+  "background": 756,
+  "absolute": {
+    "cut": 0.91318173,
+    "allowed": 12,
+    "calibration": {
+      "probes": 256,
+      "present_right": 67,
+      "present_wrong": 5,
+      "present_abstain": 184,
+      "absent_wrong": 12,
+      "absent_abstain": 244
+    },
+    "evaluation": {
+      "probes": 144,
+      "present_right": 47,
+      "present_wrong": 2,
+      "present_abstain": 95,
+      "absent_wrong": 9,
+      "absent_abstain": 135,
+      "passes": false
+    }
+  },
+  "local": {
+    "cut": 0.0796812,
+    "allowed": 12,
+    "calibration": {
+      "probes": 256,
+      "present_right": 74,
+      "present_wrong": 3,
+      "present_abstain": 179,
+      "absent_wrong": 12,
+      "absent_abstain": 244
+    },
+    "evaluation": {
+      "probes": 144,
+      "present_right": 55,
+      "present_wrong": 1,
+      "present_abstain": 88,
+      "absent_wrong": 3,
+      "absent_abstain": 141,
+      "passes": false
+    }
+  },
+  "local_vs_absolute": {
+    "present_right": {
+      "gained": 13,
+      "lost": 5
+    },
+    "present_wrong": {
+      "gained": 0,
+      "lost": 1
+    },
+    "absent_wrong": {
+      "gained": 1,
+      "lost": 7
+    }
+  }
+}

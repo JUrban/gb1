@@ -97,6 +97,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Does the real next page help?](44-local-qwen/next.md) On 545 words the recogniser had 201 errors, Qwen with a real continuation 188, and with a distant one 184. Only one of six passages favoured the real continuation.
 
+[Searching for lookalikes](45-retrieval/README.md) raised false accepts from 8 to 45 on 144 missing-answer probes with a CPU matcher. Adjusting for resemblance to 756 other words helped, with low coverage. [A paired GPU check](45-retrieval/README.md#for-the-gpu-worker) is ready. Its first step compares the public reconstruction to the private gallery used through [a1b9eb1](https://github.com/JUrban/gb1/commit/a1b9eb1).
+
 [Final strokes on unfamiliar spelling pairs](41-endings/README.md) distinguish final s on 33 of 37 pairs above chance. Yet a perfect s correction could save only one of 313 remaining word errors. For n the limit is 32.
 
 [How many errors are omissions?](42-alignment/README.md) gives the worker an exact check on the C27 interpretation. A clean checkout also exposed a missing-file dependency in the new running-text test. The [small patch](42-alignment/w1-test.patch) passed all 30 targeted project tests in a fresh copy.
