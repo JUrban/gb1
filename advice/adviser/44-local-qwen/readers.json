@@ -204,5 +204,10 @@
     "model": "frozen Qwen4 and A1 fold 2 choices",
     "protocol": "word inventory, line and recombination limits",
     "inference": false
+  },
+  "stretch-paired": {
+    "model": "frozen Qwen4 fold 2 choices",
+    "protocol": "whole lines against recombined guarded stretches",
+    "inference": false
   }
 }
