@@ -4,6 +4,10 @@
 
 This is an experimental reader for prepared pipeline passes. See the [registered comparison](plan.md) and [scorer](score.md). The worker's corrected [N72 plan](https://github.com/JUrban/gb1/commit/a4bac0b) supersedes the older count in our coordination note. No 1927 material enters this trial.
 
+[Spacing and constrained edits](patch.md) · [Wrong-strip control](foil.md) · [Inference budget trial](budget-plan.md)
+
+Use `--preserve-formula-spacing` on a fresh local text pass to keep originally detached punctuation after ¤. For reproducing the first trial leave the option off. Local image confirmations no longer confer extra confidence in `passes apply`. The control found 58 of 79 confirmed spans were also confirmed on other strips.
+
 ## Run on your own photographs
 
 Use a fresh private output directory, a [local llama-server](runtime.md) on 127.0.0.1 port 18765 serving `gb1-qwen4-q5` with its vision projector, and the same Python environment as the pipeline. After [preparing the recogniser readings](../../../reports/pipeline.md), the workflow is

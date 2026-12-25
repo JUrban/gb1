@@ -25,3 +25,7 @@ sha256sum "$RUN"/page/patches/answers/p*.json > "$RUN/patch.sha256"
 python "$D/score.py" --readings "$RUN/readings" --text "$RUN/page/patches/answers" --out "$RUN/patch.json"
 sha256sum -c "$RUN/patch.sha256"
 ```
+
+## Optional pipeline guard
+
+Use `python pipeline.py local text --out "$RUN" --preserve-formula-spacing` on a fresh prepared pass. This applies the same narrow boundary rule to both strict and best, including when a formula occurs more than once in the row. It does nothing when marker counts differ, the punctuation character changes or the marker is embedded in a word. It leaves raw model responses untouched. There is no change to default scores or to published material. Offline replay from the original 51 cached requests reproduced all original answers with the default settings, and gave the three strict totals above when the option was enabled in fresh answer folders.

@@ -2,31 +2,18 @@
 from argparse import ArgumentParser
 import json
 from pathlib import Path
-import re
 import tarfile
 
 import score
 
-DETACHED = re.compile(r"(?<!\S)¤ ([.,;:!?])(?=\s|$)")
-JOINED = re.compile(r"(?<!\S)¤([.,;:!?])(?=\s|$)")
+from qwen_text import restore_spacing as restore
 
 
-def restore(first, value):
-    if first.count("¤") != value.count("¤"):
-        return value
-    marks = {first.count("¤", 0, m.start()): m[1] for m in DETACHED.finditer(first)}
-
-    def separated(m):
-        idx = value.count("¤", 0, m.start())
-        return "¤ " + m[1] if marks.get(idx) == m[1] else m[0]
-    return JOINED.sub(separated, value)
-
-
-def sensitivity(run):
+def sensitivity(run, arms=("page", "group", "ink")):
     with tarfile.open(score.ARCHIVE) as ar:
         refs, _, _ = score.snapshot(ar, "text")
     result = {}
-    for arm in ("page", "group", "ink"):
+    for arm in arms:
         answers, _ = score.parse_answers(score.read_pages(run / arm / "passes/text/answers", "text"), "text")
         before = after = changed = 0
         for key, row in refs.items():

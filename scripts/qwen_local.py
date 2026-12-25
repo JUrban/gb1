@@ -137,7 +137,7 @@ class Ask:
         return record["answer"]
 
 
-def read_one(folder, stage, page, server, context):
+def read_one(folder, stage, page, server, context, preserve_spacing=False):
     fn = f"p{page:03d}.json"
     out = folder / "answers" / fn
     stats = folder / "local" / "pages" / fn
@@ -146,7 +146,7 @@ def read_one(folder, stage, page, server, context):
     ask = Ask(server, folder / "local" / "requests")
     if stage == "text":
         import qwen_text
-        answer = qwen_text.read_page(folder, page, ask, context)
+        answer = qwen_text.read_page(folder, page, ask, context, preserve_spacing)
     elif stage == "layout":
         import qwen_layout
         answer = qwen_layout.read_page(folder, page, ask)
@@ -167,11 +167,11 @@ def read_one(folder, stage, page, server, context):
     return record
 
 
-def run(stage, folder, server, pages=None, context="page", jobs=1):
+def run(stage, folder, server, pages=None, context="page", jobs=1, preserve_spacing=False):
     if jobs < 1 or jobs > 8:
         raise ValueError("Use one to eight simultaneous pages")
-    if stage != "text" and context != "page":
-        raise ValueError("Only a text pass has a group control")
+    if stage != "text" and (context != "page" or preserve_spacing):
+        raise ValueError("Context and formula spacing apply only to text passes")
     available = {int(f.stem[1:]) for f in (folder / "pages").glob("p[0-9][0-9][0-9].txt")}
     if pages is None:
         pages = sorted(available)
@@ -180,7 +180,7 @@ def run(stage, folder, server, pages=None, context="page", jobs=1):
     server.check()
     start = time.monotonic()
     with concurrent.futures.ThreadPoolExecutor(max_workers=jobs) as pool:
-        results = list(pool.map(lambda p: read_one(folder, stage, p, server, context), pages))
+        results = list(pool.map(lambda p: read_one(folder, stage, p, server, context, preserve_spacing), pages))
     calls = [c for result in results for c in result["calls"]]
     print(f"{stage}: {len(results)} pages, {len(calls)} requests including cached, "
           f"{time.monotonic()-start:.1f} s wall time. Answers in {folder}/answers")
@@ -193,6 +193,8 @@ def arguments(parser):
     parser.add_argument("--pages", help="comma-separated prepared page numbers (default all)")
     parser.add_argument("--context", choices=("page", "group"), default="page", help="group is the text ablation")
     parser.add_argument("--jobs", type=int, default=1, help="concurrent pages, match server slots")
+    parser.add_argument("--preserve-formula-spacing", action="store_true",
+                        help="text only: keep detached punctuation after formula markers")
     parser.add_argument("--reasoning-budget", type=int, default=0, help="optional extra inference tokens per request (default off)")
     parser.add_argument("--port", type=int, default=PORT, help="llama-server on 127.0.0.1 only")
     parser.add_argument("--alias", default=ALIAS, help="expected llama-server model name")
@@ -200,7 +202,8 @@ def arguments(parser):
 
 def main(a):
     pages = [int(p) for p in a.pages.split(",")] if a.pages is not None else None
-    run(a.step, a.out / "passes" / a.step, Server(a.port, a.alias, reasoning_budget=a.reasoning_budget), pages, a.context, a.jobs)
+    server = Server(a.port, a.alias, reasoning_budget=a.reasoning_budget)
+    run(a.step, a.out / "passes" / a.step, server, pages, a.context, a.jobs, a.preserve_formula_spacing)
 
 
 if __name__ == "__main__":

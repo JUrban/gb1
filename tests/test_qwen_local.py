@@ -240,3 +240,16 @@ def test_budget_is_opt_in_bound_to_request_and_caches_only_final_output():
             assert body["max_tokens"] == 2600 + budget
         assert len(list(cache.glob("*.json"))) == 3
         assert all("discard-this-field" not in f.read_text() for f in cache.glob("*.json"))
+
+
+def test_spacing_repair_is_explicit_and_ordinal():
+    assert text.restore_spacing("¤ . ¤, wort", "¤. ¤, ding") == "¤ . ¤, ding"
+    assert text.restore_spacing("¤ . ¤ ,", "¤. ¤.") == "¤ . ¤."
+    assert text.restore_spacing("¤ . ¤ ,", "¤.") == "¤."
+    assert text.restore_spacing("¤ .", "¤,") == "¤,"
+    assert text.restore_spacing("¤ .", "wort¤.") == "wort¤."
+    item = {"03": dict(strict="dann ¤.", best="und ¤.", changes=[])}
+    first = {"03": "dann ¤ ."}
+    assert text.checked(item, first)["03"]["strict"] == "dann ¤."
+    cleaned = text.checked(item, first, preserve_spacing=True)["03"]
+    assert cleaned == dict(strict="dann ¤ .", best="und ¤ .", changes=[])

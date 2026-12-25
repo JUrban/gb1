@@ -14,6 +14,22 @@ FIRST = re.compile(r"^  first *: *([^\n]*)$", re.M)
 BATCH = 5
 
 
+DETACHED = re.compile(r"(?<!\S)¤ ([.,;:!?])(?=\s|$)")
+JOINED = re.compile(r"(?<!\S)¤([.,;:!?])(?=\s|$)")
+
+
+def restore_spacing(first, value):
+    """Preserve detached punctuation after ¤ when only this boundary has been closed."""
+    if first.count("¤") != value.count("¤"):
+        return value
+    marks = {first.count("¤", 0, m.start()): m[1] for m in DETACHED.finditer(first)}
+
+    def separated(m):
+        idx = value.count("¤", 0, m.start())
+        return "¤ " + m[1] if marks.get(idx) == m[1] else m[0]
+    return JOINED.sub(separated, value)
+
+
 def fields(properties):
     return {"type": "object", "properties": properties, "required": list(properties),
             "additionalProperties": False}
@@ -40,7 +56,7 @@ def page_rows(text, page):
     return blocks
 
 
-def checked(reply, targets):
+def checked(reply, targets, preserve_spacing=False):
     if not isinstance(reply, dict) or set(reply) != set(targets):
         raise ValueError("Expected exactly the requested row keys")
     answer = {}
@@ -62,12 +78,14 @@ def checked(reply, targets):
             if not isinstance(s, str) or not s.isprintable() or len(s) > max(160, 3 * len(first)):
                 raise ValueError(f"Malformed {field} on {key}")
             clean[field] = " ".join(s.lower().replace("ß", "ss").split()) or clean.get("strict", first)
+            if preserve_spacing:
+                clean[field] = restore_spacing(first, clean[field])
         if clean["strict"] != first or clean["best"] != first:
             answer[key] = dict(clean, changes=row["changes"])
     return answer
 
 
-def read_page(folder: Path, page: int, ask, context="page"):
+def read_page(folder: Path, page: int, ask, context="page", preserve_spacing=False):
     text = (folder / "pages" / f"p{page:03d}.txt").read_text(encoding="utf-8")
     blocks = page_rows(text, page)
     instructions = (folder / "INSTRUCTIONS.md").read_text(encoding="utf-8")
@@ -96,5 +114,5 @@ Correct only the target rows. Never output commentary in a reading."""
         prompt = shown.rstrip() + "\n\nReturn just these rows in order: " + ", ".join(group)
         reply = ask(system=system, prompt=prompt, images=[], schema=fields(dict.fromkeys(group, row)),
                     max_tokens=2600, tag=f"text/{context}/p{page:03d}/{i//BATCH}")
-        answers.update(checked(reply, target))
+        answers.update(checked(reply, target, preserve_spacing))
     return {"page": page, "rows": answers}
