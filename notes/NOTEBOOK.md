@@ -3705,7 +3705,7 @@ Per block, arm P: 1: 26.0, 2: 33.3, 3: 44.0, 4: 41.8, 6: 38.1, 7: 33.5, 8: 41.0,
   the mapping is not what costs.)
 * **Confidence on new material** (pages 1-9, 20, 90; words read, right by alignment): H 1,087 words 87 %
   right, M 739 65 %, L 431 40 %, U 114 24 %.  On the 1929/30 folds the same calibration gives 93 / 80 / 45
-  / 27: it is optimistic by six to fifteen points on the earlier lecture, most in class M.
+  / 27: it is optimistic by three to fifteen points on the earlier lecture, most in class M.
 * **Where the words are lost** (same pages, reference words found): words the recogniser saw ten times or
   more in training 85 %, one to nine times 71 %, never 46 % (501 of 2,254 words: 22 % of this text is
   vocabulary the recogniser never saw; on the 1929/30 folds the never-seen words are read at 43 %).  Only

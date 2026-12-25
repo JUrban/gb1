@@ -29,6 +29,13 @@ Working notes with every experiment, dead end and decision are in
   outlines.  On pages no part of the chain had seen it gets **about six words in seven right**:
   word error 15.1 % across three cross-validation folds (3,247 words), 10.9 % on the six test pages,
   which were read once (the chain of 23 Dec 2026: 34.1 %; `reports/recogniser.md`).
+* **A different notebook, read from photographs alone** (first read of the 61 photographs of the 1927
+  lecture, 25 Dec 2026, plan fixed beforehand; `reports/ms1927.md`): the recogniser's first reading has
+  37 % word errors on manuscript pages 1-10 and 44 % over all transcribed pages (24 % on unseen pages of
+  1929/30); a reader working from the row images and a gallery of 1929/30 outlines alone, with no
+  recogniser, has 26 % on pages 1-5.  A quarter of the words of the earlier lecture occur in no training
+  row; of those the recogniser finds 44 %, the image-only reader 67 %.  The full chain on these pages is
+  still running.
 * Every machine-read word carries a probability that follows from its history (kept from the
   recogniser, changed by the first reader, confirmed or changed by the second), calibrated on
   transcribed pages read blind: 95 % of the words in class H are right, 80 % of M.  U words are
