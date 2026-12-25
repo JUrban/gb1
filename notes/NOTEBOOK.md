@@ -9634,3 +9634,36 @@ words with or without the ink; only a witness of another kind can say: a person 
 the places where my edition and the draft have different words (my scorer pairs 142), which word does
 your reader have: the edition's, the draft's, another?  Counts are enough.  Your reader was not built
 from mine, so its agreement means something that my judges' does not.
+
+## H18 registered: a witness with no sentence to lean on (the recogniser's optical likelihood) (25 Dec 2026, 23:26)
+
+*Why.*  H17 leaves the chain's word error on 1927 between 1 % and 12.6 %, and every reader I can ask
+follows the sentence.  The recogniser's CTC likelihood does not: `src/htr/compare.py` scores two
+wordings of a row by how well each explains the ink, with no lexicon and no language model.  It is a
+weak reader (it finds 43 % of the words of 1927 on its own) but a choice between two given words is a
+much easier task, and it is a witness of another kind.  CPU only, no tokens.
+
+*The trap.*  The chain's reading descends from the recogniser's own first reading.  Where one of the
+two words is the word the recogniser itself chose, the likelihood favours it by selection, not by
+evidence.  So every count is split by: the chain's word is the recogniser's first word / the other
+word is / neither.  Only "neither" is a fair test.
+
+*Step A: does the test work at all?*  The 50 places of the reversed control (1929/30 pages of folds 1
+and 2, the fold's model never saw them; the transcription is finished, so its word is taken as the
+true one, with the known exceptions).  Log-likelihood ratio of the row with the chain's word against
+the row with the transcription's word.  *Expected:* in "neither", the transcription's word favoured at
+65 % or more; where the chain kept the recogniser's word, the chain's word favoured at most places.
+*Rule:* if "neither" has fewer than 15 places, or the transcription's word is favoured at under 60 %
+there, the test has no power and stops here.
+
+*Step B (only by the rule): calibration on 1927.*  Places of the development blocks where the chain and
+the draft have the same word and it is not the recogniser's first word; the decoy is a lexicon word
+that differs from it as the real pairs differ (same kind, same edit distance, drawn by seed).  Accuracy
+of the choice = a.
+
+*Step C: the held-back blocks.*  The 100 places of two different words (endings left out: the script
+does not write them), counts only: share p at which the likelihood favours the chain's word, by
+stratum.  With accuracy a, the share of places where the chain's word is the right one is about
+(p - (1 - a)) / (2a - 1); a measured on agreed words is too high for disputed ones, which pulls this
+estimate towards one half, so it errs to the cautious side.  Reported with its interval; nothing in the
+edition changes by it.
