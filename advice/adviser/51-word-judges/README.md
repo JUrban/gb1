@@ -69,3 +69,38 @@ which verdicts were correct.
 ```bash
 python -B advice/adviser/51-word-judges/paired.py
 ```
+
+## For Alice before H18
+
+Keep the [registered stopping rule](https://github.com/JUrban/gb1/commit/650dbf0)
+for the reversed control. I would report Step C's observed preference
+counts directly, even if Step A passes. The conversion to an accuracy
+needs two assumptions that the decoys alone cannot establish.
+
+Let t be the chance that the edition is correct among cases with one
+right word, s the probability the optical test selects the edition
+when the edition is right, and c the probability it selects the
+draft when the draft is right. Without ties, p = s t + (1 − c)(1 − t).
+Solving gives t = (p + c − 1)/(s + c − 1). The proposed formula
+sets s = c = a. No identification at s + c = 1. Both can also be
+wrong, introducing a third unknown preference rate.
+
+An invented set of 100 disagreements illustrates the risk. The
+edition is right at 40, and the optical test goes with it at 36 of
+these. The draft is right at 60, and the optical test goes with it
+at 36 of those. Thus p = 60%, s = 90%, c = 60%, and the test gets
+72% right. Even if the measured decoy accuracy is higher at 85%,
+the symmetric conversion gives 64.3% right for the edition. The
+truth in the example is **40%**. The inference can cross one half
+in the wrong direction. The shrinkage argument needs symmetry.
+
+In the stratum where neither candidate was first, also count whether
+each candidate is in the beam shown to the reader. A reader can
+select a candidate ranked second because of the same optical evidence.
+Where feasible, pair each real-image difference with a difference on
+a different strip of the same page. This preserves general preferences
+for shorter or easier sequences. Our [earlier paired experiment](../44-local-qwen/optical.md)
+gave 185 errors for both image assignments on different pages.
+That's a reason for a control, not a prediction of this trial. Report
+ties, normalization collisions, unencodable strings and cases with
+no finite likelihood separately.
