@@ -75,3 +75,19 @@ sha256sum -c "$CONTROL/answers.sha256"
 Run IDs `q4-control-image` and `q4-control-rotated` use the reader at
 `7f4149a`. Both derive their text from `q4-near`. Neither uses the
 earlier word contest answers. Their common seal covers the full set.
+
+## Offline comparison
+
+[Evaluator](rival_control_eval.py) · [Threshold and pairing tests](test_rival_control_eval.py)
+The evaluator checks both seals, reconstructs all requests against
+the source data and verifies the earlier 184-error arm. Compare the
+two interventions directly on each row. Count agreement on whether
+to edit independently of any changes to the individual A, B and X
+decisions. Use the same `DATA`, `NEXT`, `PACKET` and earlier `PICKS`
+as in the [original experiment](rival-plan.md).
+
+```bash
+(cd "$D" && python -B -m unittest -q test_rival_control_eval test_rival_eval)
+python -B "$D/rival_control_eval.py" --data "$DATA" --source "$NEXT" \
+    --packet "$PACKET" --prior "$PICKS" --out "$CONTROL"
+```

@@ -9,13 +9,13 @@ from rival_read import study, CONDITIONS, decode
 from rival_score import key, compare, require
 
 
-def orders(calls, contests):
+def orders(calls, contests, arms=CONDITIONS):
     by_id = {(r["page"], r["row"], r["condition"], r["reverse"]): r for r in calls}
-    expected = {(*k, a, v) for k in contests for a in CONDITIONS for v in (False, True)}
+    expected = {(*k, a, v) for k in contests for a in arms for v in (False, True)}
     require(len(by_id) == len(calls) and set(by_id) == expected, "Order pair missing or repeated")
     selected = {}
     stats = {}
-    for arm in CONDITIONS:
+    for arm in arms:
         selected[arm] = set()
         totals = Counter()
         for k, proposal in contests.items():
