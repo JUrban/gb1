@@ -231,3 +231,35 @@ def test_second_output_layer_and_outside_schemes():
     except ValueError:
         pass
     assert signs.scheme() == "r1"
+
+
+def test_corrector_tools():
+    """scripts/correct.py and correct_api.py: alignment, letter alternatives from frame posteriors, grouping of
+    page files, and the conversion of a model reply into answer files."""
+    import tempfile
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    import correct, correct_api
+    assert correct.pairs("a b c".split(), "a x c d".split()) == [(0, 0), (1, 1), (2, 2), (None, 3)]
+    # frames: 'd' sure | 'a' weak with rival 'e' | blank with 'l' nearly written | 'l' weak, no rival | 'e' sure
+    V = VOCAB; P = np.full((5, V), 1e-6)
+    d, a, e, l = (STOI[c] for c in "dael")
+    P[0, d] = 0.99; P[1, a] = 0.5; P[1, e] = 0.4; P[2, 0] = 0.55; P[2, l] = 0.44; P[3, l] = 0.5; P[3, 0] = 0.45; P[4, e] = 0.99
+    P /= P.sum(1, keepdims=True)
+    assert correct.raw_with_alternatives(np.log(P)) == "d[a|e]l?e"      # the near-letter equals its neighbour: not shown
+    P[2, l] = 1e-6; P[2, STOI["s"]] = 0.44; P /= P.sum(1, keepdims=True)
+    assert correct.raw_with_alternatives(np.log(P)) == "d[a|e](s)l?e"
+    with tempfile.TemporaryDirectory() as t:
+        for p in (3, 4, 5, 24, 26):
+            open(f"{t}/p{p:03d}.txt", "w").write(f"PAGE {p:03d}\n")
+        g = correct_api.groups(t, 2)
+        assert [[p for p, _ in x] for x in g] == [[3, 4], [5], [24], [26]]
+        system, user = correct_api.build_request(g[0], "INSTRUCTIONS", "EXAMPLES")
+        assert system[0]["text"] == "INSTRUCTIONS\n\nEXAMPLES" and system[0]["cache_control"] == {"type": "ephemeral"}
+        assert "PAGE 003" in user and "PAGE 004" in user and "PAGE 005" not in user
+    reply = {"pages": [{"page": 3, "rows": [{"row": "7", "strict": "a b", "best": "a c", "changes": [{"from": "x", "to": "b", "kind": "raw", "sure": 80, "why": ""}]},
+                                            {"row": "09", "strict": "", "best": "", "changes": []}]},
+                       {"page": 99, "rows": [{"row": "01", "strict": "q", "best": "q", "changes": []}]}]}
+    files = correct_api.to_answer_files(reply, [3, 4])
+    assert sorted(files) == [3, 4] and files[4] == {"page": 4, "rows": {}}
+    assert list(files[3]["rows"]) == ["07"] and files[3]["rows"]["07"]["best"] == "a c"
+    assert correct_api.SCHEMA["properties"]["pages"]["items"]["additionalProperties"] is False
