@@ -4966,3 +4966,12 @@ Open: the image pass should be told about struck ink (its instruction says nothi
 reader's says "left out"); the layout record should come *before* the image pass, so that a reader
 sees an insertion together with the row it belongs to; rows that hold two lines, and ink that no row
 holds (the readers' remarks), go back to the segmentation.
+
+## Plan: the layout step with the smaller reader (07:32; nothing run yet)
+
+The step needs eyes and care, not the script.  Three Sonnet readers get the same three folders as the
+Opus readers of the test (fresh copies without answers, same instruction, same brief).  Scored with the
+applier as it is now (follows chains), answers of pages 1-9 as before, on the ten later blocks and
+block 10: Opus 431 / 252 on the later blocks (as read 653 / 476), block 10 44.  Expectation: at least two
+thirds of the gain in errors (505 or fewer on the later blocks); the chain over pages 11, 12, 15 is the
+hard part and I do not expect it to be found whole (block 12 above 120 errors).
