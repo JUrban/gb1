@@ -26,3 +26,5 @@ q4-h3,qwen4-q5,editor.py,ab1c436,1929-30,text-only flags,2048,q4-near,editor.md
 q4-h5,qwen4-q5,collation.py,a0749b9,1929-30,actual and rotated pairs,512,q4-near,collation-plan.md
 astra-1927-v1,astra,astra-independent-v1,4877874,1927,diplomatic,,,parallel.md
 astra-1934-v1,astra,astra-independent-v1,4877874,1934,diplomatic,,,parallel.md
+a1-context-check,a1-fold0,optical.py,2a5ea52,1929-30,whole-line CTC actual and rotated,,q4-near q4-far,optical.md
+a1-insert-check,a1-fold0,optical.py,2a5ea52,1929-30,whole-line CTC one added word,,q4-near,optical-plan.md

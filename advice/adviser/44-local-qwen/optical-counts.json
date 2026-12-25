@@ -1,0 +1,155 @@
+{
+  "word_errors": {
+    "first": 201,
+    "near": 188,
+    "far": 184,
+    "actual": 185,
+    "rotated": 185,
+    "fallback": 190,
+    "oracle": 178
+  },
+  "eligible": 213,
+  "scored": 97,
+  "tokens": 545,
+  "differences_all": 53,
+  "differences_scored": 22,
+  "actual_vs": {
+    "near": {
+      "saved": 3,
+      "helped": 5,
+      "harmed": 3,
+      "ties": 89,
+      "gross_saved": 6,
+      "gross_cost": 3
+    },
+    "far": {
+      "saved": -1,
+      "helped": 2,
+      "harmed": 3,
+      "ties": 92,
+      "gross_saved": 3,
+      "gross_cost": 4
+    },
+    "rotated": {
+      "saved": 0,
+      "helped": 4,
+      "harmed": 5,
+      "ties": 88,
+      "gross_saved": 6,
+      "gross_cost": 6
+    },
+    "fallback": {
+      "saved": 5,
+      "helped": 6,
+      "harmed": 3,
+      "ties": 88,
+      "gross_saved": 8,
+      "gross_cost": 3
+    },
+    "first": {
+      "saved": 16,
+      "helped": 16,
+      "harmed": 5,
+      "ties": 76,
+      "gross_saved": 21,
+      "gross_cost": 5
+    }
+  },
+  "qualified": false,
+  "run_errors": [
+    {
+      "pages": [
+        3,
+        4
+      ],
+      "errors": {
+        "first": 96,
+        "near": 95,
+        "far": 95,
+        "actual": 94,
+        "rotated": 97,
+        "fallback": 94,
+        "oracle": 93
+      }
+    },
+    {
+      "pages": [
+        26,
+        27,
+        28
+      ],
+      "errors": {
+        "first": 7,
+        "near": 7,
+        "far": 5,
+        "actual": 5,
+        "rotated": 7,
+        "fallback": 7,
+        "oracle": 5
+      }
+    },
+    {
+      "pages": [
+        55,
+        56
+      ],
+      "errors": {
+        "first": 17,
+        "near": 17,
+        "far": 15,
+        "actual": 17,
+        "rotated": 15,
+        "fallback": 17,
+        "oracle": 15
+      }
+    },
+    {
+      "pages": [
+        60
+      ],
+      "errors": {
+        "first": 32,
+        "near": 27,
+        "far": 24,
+        "actual": 25,
+        "rotated": 24,
+        "fallback": 27,
+        "oracle": 24
+      }
+    },
+    {
+      "pages": [
+        103,
+        104,
+        105,
+        106,
+        107,
+        108
+      ],
+      "errors": {
+        "first": 42,
+        "near": 37,
+        "far": 40,
+        "actual": 39,
+        "rotated": 37,
+        "fallback": 40,
+        "oracle": 36
+      }
+    },
+    {
+      "pages": [
+        114,
+        115
+      ],
+      "errors": {
+        "first": 7,
+        "near": 5,
+        "far": 5,
+        "actual": 5,
+        "rotated": 5,
+        "fallback": 5,
+        "oracle": 5
+      }
+    }
+  ]
+}
