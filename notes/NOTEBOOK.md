@@ -9421,3 +9421,32 @@ six, step 2 is run; otherwise it is not, and the count is reported.
 marked formula.  Where it has the form of one of the two readings, that form is printed plain and the
 vote stands in the page's table; where it has neither, the mark stays.  Checked on the held-back blocks
 in aggregate as H13 was.
+
+## H16, step 1: the rule is not met; no third formula reading is run (25 Dec 2026, 23:11)
+
+On the eight 1929/30 pages (`S/h16_vote.py`, readings of H12, no reader run): 71 formulas of four or more
+symbols; collator and Sonnet agree at 54 and differ at 17.  With the Opus second reading as third voice:
+
+| the third voice has | formulas | the shared form is the key's | right as written |
+|---|---|---|---|
+| Sonnet's form | 4 | 4 | 4 |
+| the collator's form | 3 | 1 | 1 |
+| neither | 10 | | |
+
+The shared form is right at 5 of 7 (71 %).  *Rule:* 85 % and at least six cases: **not met; step 2 is not
+run.**  *Expected:* a shared form at about half (7 of 17: fewer) and right at three quarters (71 %).
+
+What the cases are.  The two misses are both on page 31 and both are the two Opus readings together
+against Sonnet and the key: a struck first letter kept ("a b c d → s" for "b c d → s") and an inference
+line not typed as an underline; H12's look at the photograph had put both down as the readers' mistakes.
+So the collator and a second reader of its own model can share a mistake that the reader of the other
+model does not make.  The ten without a shared form are three formulas of page 53 that no reading has
+at the place and seven of page 119, whose two columns the rows run across.
+
+Not to be made of it: "two blind readers of different models, 4 of 4" is four cases chosen after
+looking.  Over all 71 formulas each pair of readers shares a form about as often and is the key's about
+as often (collator and Opus 57, 41 the key's; collator and Sonnet 54, 40; Opus and Sonnet 58, 44; the
+rest are mostly the key's typing and its slips, as H12 found), so nothing here says one pair is better
+than another.  A casting vote would have to be tried on pages with a key and with all three readings,
+which means the whole chain on more pages of 1929/30 (0.7 million tokens for four photographs): not
+now.  The mark stays what it is.
