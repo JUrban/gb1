@@ -3905,3 +3905,18 @@ Readers of G1: 145k and 173k tokens, logs clean; 44 outlines left open (G0: 34).
 * Consequence for reading the rest of 1927 and 1934: no gallery building per notebook is needed for the
   readers; the 1929/30 gallery serves.  And the spread between two readings is itself usable: a second
   look that has both in front of it has six points to gain over the better one.
+
+## Plan: a second look that has two readings (written before it is run, 04:22)
+
+Two image-only readings of pages 13, 20, 21, 90 exist (the G0 and G1 readers); they differ in one word of
+seven and one of them is right on 87.7 % of the reference words.  A third reader (Opus, new agents, two
+pages each) gets both readings as A and B (order swapped on pages 20 and 90, no indication which reader is
+which, each reader's certainty and doubt list), the row images and the 1929/30 gallery, and gives the text
+of every row (`scripts/eye2.py`, instructions `config/look_two.md` with the script section of
+`config/eye.md`).  No recogniser's reading is in the folder.  Measure as before on the 575 words.
+
+Baselines: the two readings 25.9 % and 27.7 %; the better of the two per page (not available to a reader)
+123 errors = 21.4 %.  **Expectation: 18 to 23 %.**  Below 21.4 % means the second look does more than choose
+a reading per page.  Cost of this chain per page: two readings (about 80,000 tokens each here) plus the
+second look; it is the chain with no trained recogniser, to be set against the recogniser's chain on pages
+1-10 when arm C is in.
