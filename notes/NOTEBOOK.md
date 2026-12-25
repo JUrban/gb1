@@ -4839,3 +4839,64 @@ distance, and 207 of 1,934 = 10.7 % by the scorer's words (punctuation and formu
 absolute gains first, not their ratio; the row sets differ (74 of 254 rows), so a difference
 between X1 and X1p is not the cost of label errors alone; if they diverge, his paired design (the
 same 180 images, only the targets exchanged) is the diagnostic.
+
+## Layout step, development run: 507 -> 396 errors on pages 1-10 with no word changed (07:24)
+
+Two Opus readers (pages 1-6: 146k tokens, 68 tool calls; pages 7-11: 126k, 40; both logs "outside
+paths: none"), 25k tokens a page.  They looked at the framed overview, its halves and single strips,
+and wrote per page what is struck, what is an insertion and where it goes, and the row order.
+Applied to the chain's reading (`S/layout_score.sh`, blocks 1-10, 2,209 words):
+
+| presentation | errors | words not found |
+|---|---|---|
+| as read (the chain) | 507 = 23.0 % | 305 = 13.8 % |
+| insertions and row order applied, nothing removed | **396 = 17.9 %** | **247 = 11.2 %** |
+| struck words removed, rows in place | 488 = 22.1 % | 319 = 14.4 % |
+| both | 373 = 16.9 % | 260 = 11.8 % |
+
+Per block (errors as read -> moved -> both): 33 31 31; 32 20 20; 51 31 41; 127 85 74; 36 23 22;
+45 39 39; 47 44 27; 46 33 29; 90 90 90.  No block is worse with the moves alone.
+
+My expectation (insertions 0-30 errors, struck 15-35) was wrong by a factor of four on the moves:
+111 errors and 58 missing words were words standing in another place than the transcription has them.
+The count of 07:17 ("71 extra words in rows that are mostly extra") saw one half of each such pair
+and none of the pieces.  The reviewer's bound of 07:07 says the same from the other side: his best
+order by moves within three rows gave 402 errors and 266 not found; the reader's record gives 396
+and 247 without the answers.  Struck text is a different matter: the transcription keeps the struck
+clause of page 3 (row 14, rewritten as row 15: removing it costs 10 errors) and leaves out the struck
+rows of pages 4 and 8 (removing them saves 11 and 17).  So the edition must carry struck text as
+struck, and scores are given for both presentations.
+
+What the readers found and the answer format could not say (their remarks; all taken into the
+instruction and the applier before the test, `config/layout.md`, `scripts/layout_pass.py`, tests):
+* **frames that are pieces of another row's line**, cut apart by the segmentation (page 7 row 33
+  belongs in row 32 after word 9; page 8 row 23, page 10 row 7): new role "piece";
+* **part of a row** being the insertion (page 1 row 4, page 5 row 2): word positions on an entry;
+* **links to other pages**: a line runs from the foot of page 10 over the fold to row 15 of page 11,
+  and rows 1-13 of page 11 are a block headed "zu S. 12" that belongs to page 12; page 11 row 13 ends
+  in a reference "Einschaltung s. 15".  That is very likely why block 10 does not move (90 errors, 42
+  of its words missing) and why block 12 has 255 of 401 words not found.  New: the writer's page
+  number, targets on another page, marks that call for text from another page.
+
+## Plan: test of the layout step on the later pages (07:24; nothing of it read yet)
+
+Instruction and applier are frozen with this commit.  Run `data/ms1927/LAY`: the chain's reading for
+page images 1-11, the text pass's reading (T0a) for the later ones.  Three Opus readers with the
+revised instruction: pages 12-16; pages 78, 90, 91, 104; and pages 10, 11, 20, 21 (10 and 11 again
+because of the links over the fold; 20 and 21 are the two known cases).  Answers of pages 1-9 stay
+those of the development run.  Baseline, errors / not found: block 13 46/14 of 144 words, 16 37/25
+of 67, 78 20/17 of 70, 90 12/10 of 102, 91 28/? of 56, 104 39/15 of 80; block 12 259/255 of 401,
+block 14 113/56 of 171; block 20 65/51 of 203, block 21 34/26 of 126; block 10 90/39 of 260.
+
+Expectations, with moves applied and nothing removed unless said:
+1. the six blocks nobody has looked at for layout (13, 16, 78, 90, 91, 104; 519 words, 182 errors):
+   8 to 30 errors fewer; no block worse by more than 2;
+2. block 12: at least 50 fewer words not found, if the block of page 11 is found and placed; otherwise
+   no change;
+3. block 14, struck words removed as well: at least 15 errors fewer (the reviewer saw a deletion of
+   more than a quarter page there);
+4. blocks 20 and 21 (99 errors): 8 to 25 fewer;
+5. block 10 (development): 60 errors or fewer.
+The later blocks cover only part of their pages and their reading is the text pass alone, so the gain
+can be smaller than on pages 1-10; a gain under 8 errors in (1) would mean the development pages were
+unusually full of insertions.

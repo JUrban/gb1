@@ -46,3 +46,24 @@ def test_insertion_into_an_insertion_stays():
            dict(row=5, role="insertion", target=dict(row=1, after_word=0), sure="sure")]
     t = lp.present(LINES, ans, False, True)
     assert t[1] == "p q a b c d e" and t[2] == "x y" and t[5] == ""
+
+
+def test_part_of_a_row_and_a_piece():
+    ans = [dict(row=4, words=[2], role="insertion", target=dict(row=1, after_word=5), sure="sure"),
+           dict(row=5, role="piece", target=dict(row=4, after_word=0), sure="sure")]
+    t = lp.present(LINES, ans, False, True)
+    assert t[1] == "a b c d e weiter" and t[4] == "p q und" and t[5] == ""
+
+
+def test_block_goes_to_its_mark_on_another_page():
+    A = dict(name="A", lines=[dict(line=0, lm_text="11"), dict(line=1, lm_text="zu s. 12"), dict(line=2, lm_text="eins zwei"), dict(line=3, lm_text="text a")],
+             rows=[dict(row=1, role="insertion", target=dict(page="12"), continues=[2], sure="probable")], marks=[], number="11", order=None)
+    B = dict(name="B", lines=[dict(line=0, lm_text="vor dem zeichen danach"), dict(line=1, lm_text="ende")], rows=[],
+             marks=[dict(row=0, after_word=3, from_page="11", sure="sure")], number="12.", order=None)
+    t, notes = lp.present_run([A, B], False, True)
+    assert t["A"] == {0: "11", 1: "", 2: "", 3: "text a"} and t["B"][0] == "vor dem zeichen zu s. 12 eins zwei danach" and not notes
+    B["marks"] = []
+    t, notes = lp.present_run([A, B], False, True)
+    assert t["B"] == {0: "vor dem zeichen danach", 1: "ende zu s. 12 eins zwei"} and len(notes) == 1
+    t, notes = lp.present_run([A], False, True)                 # the other page is not there: nothing moves
+    assert t["A"][1] == "zu s. 12" and len(notes) == 1

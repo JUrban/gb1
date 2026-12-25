@@ -14,7 +14,9 @@ OUT/answers/.  Pages are numbered by their position in RUN/pages.json, as in the
     PREFIX_nostruck struck words removed, rows left where they stand
     PREFIX_survive  struck words removed and insertions put at their targets
 (default PREFIX = SUB + "_layout").  Each row keeps its `layout` entry.  Entries the reader called unsure are
-kept in the record and not applied.
+kept in the record and not applied.  Moves reach across pages: an insertion whose target is another page (by the
+number the writer gave it, `page_number` in that page's answers) goes to the mark recorded there, or to that
+page's end.
 """
 import argparse, json, os, sys
 
@@ -89,85 +91,140 @@ def used(e):
     return e.get("sure") in ("sure", "probable")
 
 
-def present(lines, ans, struck, moves):
-    """New row texts {line: text} for one presentation.  ans: the answer file's rows, already filtered to the applied ones."""
-    toks = {l["line"]: row_text(l).split() for l in lines}
-    gone = {k: set() for k in toks}                                 # positions (1-based) removed from a row
+def _digits(x):
+    d = "".join(ch for ch in str(x if x is not None else "") if ch.isdigit())
+    return d.lstrip("0") or ("0" if d else "")
+
+
+def present_run(pages, struck, moves):
+    """One presentation of a run.  pages: [dict(name, lines, rows (applied entries), marks, number, order)], in the run's
+    order.  Returns ({name: {line: text}}, notes).  Words are removed (struck) or moved (insertions, pieces); none is changed.
+    A move is left out, with a note, when its target does not exist, is itself moved away as a whole, or is another page
+    that is not among `pages`."""
+    notes = []
+    toks = {(P["name"], l["line"]): row_text(l).split() for P in pages for l in P["lines"]}
+    gone = {k: set() for k in toks}
     if struck:
-        for e in ans:
-            r = e.get("row")
-            if r not in toks or "struck" not in e:
-                continue
-            gone[r] = set(range(1, len(toks[r]) + 1)) if e["struck"] == "all" else {int(i) for i in e["struck"] if 1 <= int(i) <= len(toks[r])}
-    kept = {r: [(i, t) for i, t in enumerate(ts, 1) if i not in gone[r]] for r, ts in toks.items()}
-    out = {r: [t for _, t in kt] for r, kt in kept.items()}
+        for P in pages:
+            for e in P["rows"]:
+                k = (P["name"], e.get("row"))
+                if k in toks and "struck" in e:
+                    gone[k] |= set(range(1, len(toks[k]) + 1)) if e["struck"] == "all" else {int(x) for x in e["struck"] if 1 <= int(x) <= len(toks[k])}
+    taken = {k: set() for k in toks}                              # positions moved away from a row
+    ins = {}                                                      # (name, line) -> [(after position, sequence number, [tokens])]
     if moves:
-        ins = [e for e in ans if e.get("role") == "insertion" and isinstance(e.get("target"), dict) and e["target"].get("row") in toks and e.get("row") in toks]
-        sources = set()
-        for e in ins:
-            sources |= {e["row"], *[c for c in e.get("continues") or [] if c in toks]}
-        plan = {}
-        for e in ins:
-            tr = e["target"]["row"]
-            if tr in sources:                                       # an insertion into an insertion: left where it stands
-                continue
-            rows = [e["row"]] + [c for c in e.get("continues") or [] if c in toks]
-            plan.setdefault(tr, []).append((int(e["target"].get("after_word") or 0), rows))
-        moved = set()
-        for tr, items in plan.items():
-            new = []; items = sorted(items, key=lambda x: x[0])
+        by_number = {}
+        for P in pages:
+            if P.get("number"):
+                by_number.setdefault(_digits(P["number"]), P)
+        cand = []
+        for P in pages:
+            for e in P["rows"]:
+                if e.get("role") in ("insertion", "piece") and isinstance(e.get("target"), dict) and (P["name"], e.get("row")) in toks:
+                    cand.append((P, e))
+        whole = set()                                             # rows that leave as a whole
+        for P, e in cand:
+            if not e.get("words"):
+                whole |= {(P["name"], r) for r in [e["row"]] + list(e.get("continues") or []) if (P["name"], r) in toks}
+        used_marks = set(); seq = 0
+        for P, e in cand:
+            t = e["target"]; src = (P["name"], e["row"])
+            if t.get("page") is not None and t.get("row") is None:
+                Q = by_number.get(_digits(t["page"]))
+                if Q is None or Q is P:
+                    notes.append(f"{P['name']} row {e['row']}: target page {t['page']} is not among the pages; left in place"); continue
+                m = next((m for i, m in enumerate(Q["marks"]) if (Q["name"], i) not in used_marks and (Q["name"], m.get("row")) in toks
+                          and (m.get("from_page") is None or not P.get("number") or _digits(m["from_page"]) == _digits(P["number"]))), None)
+                if m is not None:
+                    used_marks.add((Q["name"], Q["marks"].index(m))); tgt = (Q["name"], m["row"]); after = int(m.get("after_word") or 0)
+                else:
+                    last = max(l["line"] for l in Q["lines"]); tgt = (Q["name"], last); after = 10 ** 6
+                    notes.append(f"{P['name']} row {e['row']}: no mark found on page {t['page']}; put at its end")
+            else:
+                tgt = (P["name"], t.get("row")); after = int(t.get("after_word") or 0)
+            if tgt not in toks or tgt in whole or tgt == src:
+                notes.append(f"{P['name']} row {e['row']}: target {tgt[1]} missing or itself moved; left in place"); continue
+            if e.get("words"):
+                pos = [int(x) for x in e["words"] if 1 <= int(x) <= len(toks[src])]
+                seqt = [toks[src][x - 1] for x in pos if x not in gone[src] and x not in taken[src]]
+                taken[src] |= set(pos)
+            else:
+                seqt = []
+                for r in [e["row"]] + list(e.get("continues") or []):
+                    k = (P["name"], r)
+                    if k not in toks:
+                        continue
+                    seqt += [w for x, w in enumerate(toks[k], 1) if x not in gone[k] and x not in taken[k]]
+                    taken[k] |= set(range(1, len(toks[k]) + 1))
+            ins.setdefault(tgt, []).append((after, seq, seqt)); seq += 1
+    out = {}
+    for P in pages:
+        rows = {}
+        for l in P["lines"]:
+            k = (P["name"], l["line"]); pend = sorted(ins.get(k, [])); new = []
             def flush(upto):
-                while items and items[0][0] <= upto:
-                    _, rows = items.pop(0)
-                    for r in rows:
-                        if r not in moved:
-                            new.extend(out[r]); moved.add(r)
+                while pend and pend[0][0] <= upto:
+                    new.extend(pend.pop(0)[2])
             flush(0)
-            for i, t in kept[tr]:
-                new.append(t); flush(i)
-            flush(10 ** 6)
-            out[tr] = new
-        for r in moved:                                             # a moved row is never a target (skipped above)
-            out[r] = []
-    return {r: " ".join(ts) for r, ts in out.items()}
+            for x, w in enumerate(toks[k], 1):
+                if x not in gone[k] and x not in taken[k]:
+                    new.append(w)
+                flush(x)
+            flush(10 ** 7)
+            rows[l["line"]] = " ".join(new)
+        out[P["name"]] = rows
+    return out, notes
+
+
+def present(lines, ans, struck, moves):
+    """One page alone (tests and simple use): {line: text}."""
+    return present_run([dict(name="p", lines=lines, rows=ans, marks=[], number=None, order=None)], struck, moves)[0]["p"]
 
 
 def apply(a):
     pre = a.to or a.sub + "_layout"
-    done = n = 0; cnt = dict(struck_all=0, struck_part=0, insertion=0, apart=0, heading=0, unsure=0, order=0)
+    cnt = dict(struck_all=0, struck_part=0, insertion=0, piece=0, other_page=0, apart=0, heading=0, unsure=0, order=0, marks=0)
+    pages = []; raw = {}
     for k, name in chosen(a.run, a):
         f, g = f"{a.run}/{a.sub}/{name}.json", f"{a.out}/answers/p{k:03d}.json"
         if not os.path.exists(f):
             continue
-        R = json.load(open(f, encoding="utf-8")); n += 1
+        R = json.load(open(f, encoding="utf-8"))
         A = json.load(open(g, encoding="utf-8")) if os.path.exists(g) else None
-        done += A is not None
         rows = [e for e in (A or {}).get("rows", []) if isinstance(e, dict) and isinstance(e.get("row"), int)]
-        ans = [e for e in rows if used(e)]
         for e in rows:
             if not used(e):
                 cnt["unsure"] += 1; continue
             if e.get("struck") == "all": cnt["struck_all"] += 1
             elif e.get("struck"): cnt["struck_part"] += 1
             if e.get("role") in cnt: cnt[e["role"]] += 1
-        cnt["order"] += bool((A or {}).get("order"))
-        by = {e["row"]: e for e in rows}
-        for tag, (st, mv) in (("layers", (False, True)), ("nostruck", (True, False)), ("survive", (True, True))):
-            new = present(R["lines"], ans, st, mv)
-            order = (A or {}).get("order") if mv else None
+            cnt["other_page"] += isinstance(e.get("target"), dict) and e["target"].get("page") is not None and e["target"].get("row") is None
+        marks = [m for m in (A or {}).get("marks") or [] if isinstance(m, dict) and used(m)]
+        cnt["marks"] += len(marks); cnt["order"] += bool((A or {}).get("order"))
+        pages.append(dict(name=name, lines=R["lines"], rows=[e for e in rows if used(e)], marks=marks, number=(A or {}).get("page_number"), order=(A or {}).get("order")))
+        raw[name] = (R, A, g, {e["row"]: e for e in rows})
+    done = sum(A is not None for _, A, _, _ in raw.values())
+    for tag, (st, mv) in (("layers", (False, True)), ("nostruck", (True, False)), ("survive", (True, True))):
+        texts, notes = present_run(pages, st, mv)
+        os.makedirs(f"{a.run}/{pre}_{tag}", exist_ok=True)
+        for P in pages:
+            R, A, g, by = raw[P["name"]]
             out = json.loads(json.dumps(R))
             for l in out["lines"]:
-                l["corrected"] = dict(l.get("corrected") or {}, text=new[l["line"]])
+                l["corrected"] = dict(l.get("corrected") or {}, text=texts[P["name"]][l["line"]])
                 l["corrected"].pop("emptied", None)
                 if l["line"] in by:
                     l["layout"] = by[l["line"]]
+            order = P["order"] if mv else None
             if order and sorted(order) == sorted(l["line"] for l in out["lines"]):
                 pos = {r: i for i, r in enumerate(order)}
                 out["lines"].sort(key=lambda l: pos[l["line"]]); out["layout_order"] = order
             out["layout"] = dict(answers=g if A is not None else None, presentation=tag)
-            os.makedirs(f"{a.run}/{pre}_{tag}", exist_ok=True)
-            json.dump(out, open(f"{a.run}/{pre}_{tag}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False)
-    print(f"layout answers for {done} of {n} pages; applied: {cnt} -> {a.run}/{pre}_layers|nostruck|survive")
+            json.dump(out, open(f"{a.run}/{pre}_{tag}/{P['name']}.json", "w", encoding="utf-8"), ensure_ascii=False)
+        if tag == "survive":
+            for n in notes:
+                print("  note:", n)
+    print(f"layout answers for {done} of {len(pages)} pages; applied: {cnt} -> {a.run}/{pre}_layers|nostruck|survive")
 
 
 def main():

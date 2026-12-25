@@ -48,8 +48,23 @@ caret, a line or arrow leading into the text). Find both ends. If rows form one 
 their own order and inserted together. If text written above struck words replaces them, record both: the
 struck words, and the insertion at that place.
 
+**Piece.** The program that cut the rows sometimes frames part of a line on its own: the right end of a line,
+a word in the left margin before it, an underlined stretch in its middle. Such a frame is not the writer's
+insertion, but it has to be read at its place in the other row: record it as a piece of that row.
+
+**Another page.** A block can belong to another page ("zu S. 12" at its head, an arrow or line running over the
+fold, a sign with a page number). Record it as an insertion whose target is that page, by the number the
+writer gave the page. The other end looks like a reference in the text ("Einschaltung s. S. 15", a sign with a
+number): record such a place as a mark. If the running text of the page does not go on at the top of the next
+page, say where it goes on.
+
 **Set apart.** A heading, a page or section number alone on a row, a framed or bracketed note without a place
-in the running text, a list or scheme beside the text. These stay where they are; record the role.
+in the running text, a list or scheme beside the text. These stay where they are; record the role. A frame
+that holds no writing of its own (a rule, an underline, the edge of the sheet, a reference sign alone) is also
+set apart.
+
+No entry is needed for an insertion that the reading already has at its place inside a row, nor for a blotted
+letter or sign for which the reading has no word.
 
 **Order.** Only where rows are to be read in another order than their numbers for a reason other than an
 insertion: two columns, a block written sideways, frames numbered against the order of writing.
@@ -68,25 +83,44 @@ clearly has no word for the struck ink, give an empty list and say so.
 One file per page, `answers/pNNN.json`:
 
 ```json
-{"page": 9,
+{"page": 9, "page_number": "9",
  "rows": [
   {"row": 2, "struck": "all", "sure": "sure", "seen": "one line through the whole row"},
   {"row": 19, "struck": [6, 7, 8, 9], "sure": "probable", "seen": "second half crossed by a long stroke"},
   {"row": 10, "role": "insertion", "target": {"row": 4, "after_word": 5}, "continues": [11, 12],
    "sure": "probable", "seen": "circled cross before row 10 and after the fifth outline of row 4"},
+  {"row": 6, "words": [3, 4], "role": "insertion", "target": {"row": 5, "after_word": 6},
+   "sure": "probable", "seen": "only these two words are small and below the line, under a caret after the sixth outline of row 5"},
+  {"row": 23, "role": "piece", "target": {"row": 24, "after_word": 1}, "sure": "sure",
+   "seen": "underlined stretch of the line of row 24, framed on its own"},
+  {"row": 1, "role": "insertion", "target": {"page": "12"}, "continues": [2, 3, 4], "sure": "probable",
+   "seen": "block behind a bracket, headed 'zu S. 12'"},
   {"row": 0, "role": "heading", "sure": "sure", "seen": "centred, underlined"},
   {"row": 16, "role": "apart", "sure": "sure", "seen": "bracketed note in the left margin, no mark"}
  ],
+ "marks": [{"row": 13, "after_word": 7, "from_page": "15", "sure": "probable",
+            "seen": "words 8-10 are a reference 'Einschaltung s. 15'"}],
+ "continues_at": null,
  "order": null,
  "remarks": "anything about the page that the entries do not say"}
 ```
 
-- `row`: the number in the frame. `struck`: `"all"` or a list of word positions from `pNNN.txt`.
-- `role`: `"insertion"` (with `target`: the row it belongs to and the word position after which it is to be
-  read, 0 for before the first word; `continues`: further rows of the same insertion, in reading order),
-  `"heading"` or `"apart"`. A row can have both `struck` and `role`.
+- `page_number`: the number the writer put on the page (usually in a top corner, in ordinary figures), as a
+  string; `null` if there is none.
+- `row`: the number in the frame. A row can have several entries. `struck`: `"all"` or a list of word
+  positions from `pNNN.txt`; an empty list if the reading has no word for the struck ink.
+- `role`: `"insertion"`, `"piece"`, `"heading"` or `"apart"`. An insertion or a piece has a `target`: on the
+  same page `{"row": R, "after_word": K}` (the word position after which it is to be read, 0 for before the
+  first word); on another page `{"page": "N"}` with the writer's page number. `continues`: further rows of
+  the same insertion, in reading order. `words`: give it when only some words of the row are meant; without
+  it the whole row is meant.
+- `marks`: places on this page where text from another page is called for: the row, the word position after
+  which that text is to be read, and `from_page`, the page it comes from, if the mark says so.
+- `continues_at`: `null`, or `{"page": "N", "row": R}` if the running text goes on somewhere else than at
+  the top of the next page (R is only known if you have that page).
 - `sure`: `"sure"`, `"probable"` or `"unsure"`. `seen`: what on the page made you decide, in a few words.
-- `order`: `null`, or the row numbers of the page in reading order (all of them).
+- `order`: `null`, or the row numbers of the page in reading order (all of them). Do not use it for what an
+  insertion or a piece says already; a row that is one half of a line with another row is a piece.
 - Rows without an entry are ordinary text in place.
 
 When all pages are done, end with one line per page: how many rows struck wholly, partly, inserted, set apart.
