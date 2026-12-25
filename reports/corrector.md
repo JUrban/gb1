@@ -256,6 +256,44 @@ category, its probability and what it replaced.  `src/edition/machine.py` uses s
 proposals: class H and M plain, L as `[word?]`, U as `⟨word?⟩`; the replaced reading is listed as an
 alternative; a conjecture from sense alone is listed as *guess from sense* and is never the reading.
 
+### The edition run (25 Dec 2026)
+
+Reading: A1 (split model, last checkpoint) with the language model of all transcribed text,
+`data/readings_ngram_a1`.  Rows to read: 724 on 84 pages (575 untranscribed shorthand rows on 78 pages, and
+all rows of pages 49, 73, 78, 86, 110 and 111, which have no alignment).  Transcribed rows are shown to the
+readers as known text, formula rows and non-text rows as one context line (`config/corrector_known.md`,
+`config/look_again_known.md`); the chain was chosen by the rule fixed before the confirmation run (section
+"A reader without training on this hand").
+
+| | readers | rows | result | tokens |
+|---|---|---|---|---|
+| text pass | 6 (Opus) | 724 shown | 332 rows changed; 527 changes: alt 195, raw 212, ending 40, conjecture 80 | 493,000 |
+| look-again pass | 7 (Opus) | 660 examined | checks: 617 confirmed, 385 corrected, 6 reverted, 32 unsure | 1,469,000 |
+
+All answer files were checked against the page files (every page answered, every listed row a row to read);
+the readers' tool logs show no path outside their folders (one loaded a system font to label its own crops).
+Result (`data/readings_a1c`, step `corrected` of `scripts/final_sequence.sh`): 708 of the 724 rows carry a
+reading, 454 differ from the recogniser's first reading.  597 lines have a proposal, 3,308 words: class H
+1,766, M 1,489, L 53, none U (edition of 23 Dec: 588 lines, 3,082 words: 936 / 1,309 / 520 / 317).
+
+Rows without text of their own.  The image readers returned 42 rows empty: 27 struck out in the manuscript,
+the others an underline, a bracket, or an insertion that belongs to a neighbouring row and was read there.
+Such a row gets no proposal; its page lists it in block G with what stood there before and the reader's
+note (for a struck-out row usually the struck words).  The first version of `apply` ignored an empty answer
+and would have printed struck-out text as a reading; found when the readers' reports named the rows.
+
+Limits of this run.  (1) Nothing on these rows can be scored: they are the rows nobody has transcribed.
+The level to expect is that of the folds (15 % word error), probably somewhat worse, since rows an expert
+left open are not a random sample.  (2) The probabilities come from transcribed rows read blind; the
+correction for untranscribed rows is the one measured for the earlier chain's proposals, and the new
+proposals have had no independent review.  Words of class M (80 % right on the folds) are printed plain: in
+a line of eight words one or two can be wrong without any mark.  (3) The English of the proposals was made
+by a language model (Sonnet) from the exported German with the edition's translation guide and passed the
+structure check (formulas, gaps and doubt marks preserved) for all 597 lines; the local translator of the
+pipeline (`proposals.py --translate`) was not used because the GPU was taken.  (4) One run; the readers are
+commercial models; their answers and the translated lines are archived in
+`reports/correct_a1_edition_v1.tar.gz`.
+
 ## What is left after both passes (491 errors on the folds)
 
 | kind | errors | |

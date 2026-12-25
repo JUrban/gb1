@@ -21,29 +21,32 @@ Working notes with every experiment, dead end and decision are in
 * The expert transcription covers about 70 % of the shorthand lines.  All of it
   is placed on the manuscript lines by hand (`reports/alignment.md`),
   normalized, translated and reviewed (`reports/translation_review.md`).
-* The remaining ≈ 575 lines of shorthand are read by a recogniser trained on the
-  transcribed lines of this manuscript.  On pages it has never seen it gets
-  **about seven words in ten right** (test pages, scored once: word error rate
-  0.31, character error rate 0.156; `reports/recogniser.md`).
-* Every machine-read word carries a calibrated probability.  On the test pages
-  92 % of the words marked H are right, 70 % of M, 45 % of L, 16 % of U
-  (`reports/calibration.md`).  U words are never translated; L words are
-  printed `[Wort?]`.  A second, independent check compares the ink of a
-  word with known outlines of the same word (`reports/review.md`); it was
-  run on the held-out pages and on a sample of the untranscribed lines
-  (1,108 words, the six pages without any transcription in full).
-* On the untranscribed lines themselves nothing can be scored.  The sample
-  review indicates that the confidences are slightly too high there (H ≈ 91 %
-  rather than 94 %); the edition's confidences are corrected for that.
-  Proposals: 588 lines, 3,082 words — H 936, M 1,309, L 520, U 317
-  (`transcription/machine_readings.tsv`, with machine English for 539 lines).
+* The remaining ≈ 575 lines of shorthand are read by a chain of three readers (in the edition
+  since 25 Dec 2026; `reports/corrector.md`): a recogniser pre-trained on Cardinal Faulhaber's
+  diaries and then on the transcribed lines of this manuscript; a reader with knowledge of German
+  and logic (a large language model) who corrects its reading from the text alone; and a second such
+  reader who checks the result against the image of the line with a gallery of this hand's known
+  outlines.  On pages no part of the chain had seen it gets **about six words in seven right**:
+  word error 15.1 % across three cross-validation folds (3,247 words), 10.9 % on the six test pages,
+  which were read once (the chain of 23 Dec 2026: 34.1 %; `reports/recogniser.md`).
+* Every machine-read word carries a probability that follows from its history (kept from the
+  recogniser, changed by the first reader, confirmed or changed by the second), calibrated on
+  transcribed pages read blind: 95 % of the words in class H are right, 80 % of M.  U words are
+  never translated; L words are printed `[Wort?]`.
+* On the untranscribed lines themselves nothing can be scored.  A review of a sample of the
+  earlier chain's proposals (`reports/review.md`) showed its confidences slightly too high there;
+  the same correction is applied to the new ones, which have not yet had a review of their own.
+  Proposals: 597 lines, 3,308 words — H 1,766, M 1,489, L 53
+  (`transcription/machine_readings.tsv`, with machine English for all 597 lines).  32 further lines
+  are, according to the reader who checked the image, struck out in the manuscript or without ink
+  of their own; they get no proposal and are listed on their page with what was read there.
+  (Edition of 23 Dec, earlier chain: 588 lines, 3,082 words — H 936, M 1,309, L 520, U 317.)
 * **Since 24 Dec 2026: a recogniser trained on two hands** (`reports/more_data.md`).  With 2,697
   lines of Cardinal Faulhaber's diaries (same shorthand, expert transcription with line breaks)
   added to the training data it makes 11–12 % fewer character errors on Bernays's test pages
   (decoded CER 0.162 → 0.143; word error 0.341 → 0.329, not secured by 778 tokens) and reads diary
-  pages it has never seen at a character error of 0.31 instead of 0.80.  The edition below was
-  made with the earlier recogniser and has not been regenerated.
-* **24 Dec 2026, later: a much better reader is on the bench, not yet in the edition.**  Three
+  pages it has never seen at a character error of 0.31 instead of 0.80.
+* **24 Dec 2026, later: a much better reader** (in the edition since 25 Dec)**.**  Three
   changes, measured on the four development pages (420 words; the test pages are read once, at the
   end): the decoder trusts the recogniser's certainty less and uses a correctly normalised language
   model (word error 28.5 % → 23.0 %, averaged over three recognisers), and the recogniser is first
@@ -64,7 +67,9 @@ Working notes with every experiment, dead end and decision are in
   this hand's known outlines, brings the folds to 15.1 %.  No additional training data is involved.
   **The six test pages, read once with this chain fixed beforehand: 10.9 % word error, where the chain
   of 23 Dec had 34.1 %** (new recogniser alone 23.4 %, text pass 13.4 %).  The test pages are easier
-  than the average page; the fold figure is the level to expect elsewhere.  Not yet in the edition.
+  than the average page; the fold figure is the level to expect elsewhere.  The edition's
+  untranscribed lines were read with this chain on 25 Dec (1.96 million tokens of the larger
+  language model for 84 pages).
 * **25 Dec 2026: how much of the reading needs training on this hand?**  A reader that was never trained on
   it and gets only the row images of a page and about a thousand labelled outlines reads at 17 % word error
   (punctuation ignored) on two sets of pages; the trained recogniser has 31 % and 26 % there, and the two
