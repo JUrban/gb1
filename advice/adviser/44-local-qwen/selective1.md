@@ -147,3 +147,15 @@ python -B scripts/reader_ledger.py --root "$ROOT" --ledger "$LEDGER" verify
 python -B "$D/selective1_eval.py" --packet "$PACKET" --out "$SHORT" \
     --gpu "$FULL" --data "$DATA" >"$SHORT/counts.json"
 ```
+
+### CPU checkpoint before the GPU comparison
+
+The sequential CPU loop finished 44 calls in 4,564.8 seconds
+on 25 December. Replay selected **36 of 71** groups for the
+half-budget arm. The two orders and their plan have separate
+receipts. No paired outcomes were computed at this checkpoint.
+
+| File | SHA-256 |
+|---|---|
+| `frozen.json` | `54db2ef4aaefa58238c1893c791f5a147a2a662c1b1b308267792b6a07fe6fa8` |
+| `plan.json` | `cf7e186dbaca1620a031012f79120a4e69c5c1d532f4a514bb514a5a24361254` |

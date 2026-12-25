@@ -205,6 +205,11 @@
     "protocol": "word inventory, line and recombination limits",
     "inference": false
   },
+  "omit-paired": {
+    "model": "frozen Qwen4 fold 2 choices",
+    "protocol": "paired changes after deleting the default instruction",
+    "inference": false
+  },
   "stretch-paired": {
     "model": "frozen Qwen4 fold 2 choices",
     "protocol": "whole lines against recombined guarded stretches",
