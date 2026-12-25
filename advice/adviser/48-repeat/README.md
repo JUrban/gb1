@@ -40,3 +40,60 @@ Check against explicit enumeration of every ordered alignment on
 small synthetic examples. Reproduce the repository pairer's cost
 and compare both tie directions. Do not use any notebook answer,
 image, target formula or grade.
+
+## A tie that survives reversal
+
+[Exact ranges](pair_range.py) · [Enumeration](test_pair_range.py)
+
+Take three consecutive copies of the five-symbol expression `a+b=c`
+in one photograph, each at a different location. Suppose its second
+reader agrees with the first and third copies and doubts the middle
+one. The other photograph has just one copy. There are three optimal
+alignments, each costing two gaps.
+
+| Pair the single copy to | Agreed matches on first side | Doubtful matches on first side | All matches on first side |
+|---|---:|---:|---:|
+| Last copy, production tie order | 1/2 | 0/1 | 1/3 |
+| First copy, reverse both lists | 1/2 | 0/1 | 1/3 |
+| Middle copy, also optimal | 0/2 | 1/1 | 1/3 |
+
+Two opposite tie rules can thus give the same answer and still miss
+a change in the comparison by class. A similarity pairing alone cannot
+locate the right copy.
+
+I enumerated all **1,600 ordered pairs** of lists of lengths zero
+through three over three items. Two items have identical long symbols
+and opposite second-reader flags. The third is a distinct short
+formula. Complete alignment enumeration and the dynamic program agreed
+on minimum cost, number of optimal paths and the extrema for each
+side and the pooled counts. There were 602 pairs with multiple
+optima. In 320 at least one class count varied across optima. In
+176 at least one varying class count was identical in the two tie
+directions. These deliberately repetitive lists illustrate a risk.
+They give no estimate of its frequency on a real page.
+
+The main calculation keeps the previous and current rows of the
+alignment matrix. At each cell it finds the minimum cost, discards
+strictly worse incoming edges and carries the minimum and maximum
+of each count independently across the remaining edges. This also
+gives pooled bounds even if the left and right extrema cannot occur
+together. The program checks the costs of both production tie
+directions exactly and stops on a discrepancy.
+
+```bash
+cd advice/adviser/48-repeat
+python -B -m unittest -q test_pair_range
+python -B test_pair_range.py
+python -B pair_range.py "$LEFT" "$RIGHT"
+```
+
+For the optional last command use one JSON list per photograph of
+the **same page**, in reading order. Make each element an object
+with `symbols` (nonempty string list from `formula_check.symbols`)
+and `same` (the Boolean from that photograph's second comparison,
+or null for missing status). Include the short formulas, omit the
+struck ones and keep both input files private. The result contains
+counts only. For two independent page alignments add the respective
+lower counts, upper counts and denominators before division. A zero
+denominator gives no proportion. If H14 uses a different alignment
+cost or excludes unpaired expressions, keep this result separate.
