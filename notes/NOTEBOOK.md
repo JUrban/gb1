@@ -8009,3 +8009,39 @@ word is taken at more than 40 % of the decided places: single words are still th
 next pass is aimed at the kind that fails most. If at 25 % or less: single words are at the level of the
 draft itself, and the remaining work is what no count shows (struck text, additions, capitals not on the
 sheets) and the comparison with the adviser's independent reading. In between: no conclusion, say so.
+
+### 25 Dec 2026, 19:42: H7, first part scored; second part (words only one side has) registered
+
+*First part, the 142 places of word against word* (eight Opus judges, 720,136 tokens, all logs clean; one
+judge tried once to load an image library that is not installed, against the brief, nothing came of it; one
+noted that the brief speaks of example sheets that are not in the folder; counts only):
+
+| held-back blocks, after the second pass | places | the chain's word | the key's word | ink does not show which | neither |
+|---|---|---|---|---|---|
+| two different words | 84 | 70 (83 %) | 10 | 3 | 1 |
+| one word a part of the other | 16 | 14 | 2 | 0 | 0 |
+| same stem, other ending | 42 | 19 | 6 | 17 | 0 |
+| **all** | **142** | **103 (73 %)** | **18 (13 %)** | **20** | **1** |
+| controls (true word against the recogniser's first word) | 40 | 37 true (92 %) | 2 decoy | 1 | 0 |
+
+By group: blocks 12-21 60 / 12 / 12 / 1 of 85; blocks 73-105 43 / 6 / 8 / 0 of 57. At certainty 85 and more:
+the chain's word 64, the key's 6 (controls 24 of 25). Both expectations met (controls 92 %; two different
+words 83 % for the chain, as on the development blocks, 84 %); endings "not shown" at 40 %.
+
+*Reading.* By the rule written before: the key's word or neither at 19 of 122 decided places (16 %), under
+25 %: **single words are not the chain's problem; at these places the working transcription is the one
+that is usually off.** Of the 142 word-against-word differences the judges put 19 on the chain; counting
+the 20 undecided endings against it as well, 39. That is 1.0 % to 2.2 % of the 1,812 words. The judges are
+readers of the same kind as the chain's, so this is agreement of a second look with the first and no
+proof; the controls say the look is right nine times in ten where the truth is known.
+
+*Second part (H7b), registered now.* The other 86 differences are words only one side has: 57 the key has
+and the reading lacks, 29 the reading has and the key lacks. Same judges' sheets; the two candidates are
+the few words around the place with and without the word; the question is whether there is ink for it,
+not struck. Controls of both kinds, 14 each: a word both have (it is there), and a frequent short word put
+between two words both have (it is not there). Five Opus judges, 114 sheets, about 450k tokens.
+Expectation: controls 85 % right on each kind (below 75 % on either: void). No expectation for the 57 (a
+passed-over word and a word the transcriber supplied look alike from here); for the 29, ink there at two
+thirds or more (the chain reads ink the draft leaves out). The 57 decide what the chain's real rate of
+omission is, and whether a pass for passed-over words is the next step (if the ink has the word at more
+than half of them) or not.
