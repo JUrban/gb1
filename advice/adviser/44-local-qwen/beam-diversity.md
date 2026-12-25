@@ -69,3 +69,48 @@ D=advice/adviser/44-local-qwen
 python -B "$D/beam_diversity.py" --data "$DATA" --packet "$PACKET" --out "$PRIVATE/diverse.json"
 sha256sum "$PRIVATE/diverse.json"
 ```
+
+## Result on the 25 development pages
+
+[Score](beam_eval.py) · [Counts](beam-diversity-counts.json) · [Tests](test_beam_eval.py)
+
+**Keep Top.** Cover supplied seven previously absent word occurrences
+on net, but improved the best achievable line in only four rows
+and worsened it in six. Those are four word errors saved and six
+lost, two pages better and three worse. The threshold failed. No
+new reader run for either reordered list.
+
+| Eligible list | Word tokens shown | Choices displaced | Earlier Qwen answers retained | Best rank retained | Any best retained |
+|---|---:|---:|---:|---:|---:|
+| Top | 17,576 | 0 | 334 | 146 | 146 |
+| Cover | 17,641 | 415 | 332 | 143 | 144 |
+| Spread | 17,594 | 928 | 329 | 140 | 142 |
+
+The token counts refer only to whitespace-delimited candidate text
+after spacing repair on 334 eligible rows. Each condition has 3,006
+entries. The last two columns count 162 eligible scored rows and use
+the first or any tied minimum from the full deduplicated list.
+Among 32 exact Qwen choices in those rows, Cover dropped none and
+Spread dropped one. Spread saved eight and lost twelve errors,
+improving four pages and worsening four.
+
+| Minimum over available lines | Errors | Exact rows | Absent occurrences | Multiplicity deficit |
+|---|---:|---:|---:|---:|
+| Top | 217 | 78 | 171 | 178 |
+| Cover | 219 | 78 | 164 | 170 |
+| Spread | 221 | 76 | 176 | 181 |
+| All distinct | 201 | 82 | 158 | 163 |
+
+The second table counts all 189 scored rows including the 27 fixed
+ones. Removing near-duplicates costs two attainable errors relative
+to the raw beam's 199. Sixteen of the 18-error gap therefore remain
+accessible after deduplication. Showing more different words can
+still miss useful combinations of them. These are selection limits
+on the same answers as before. No measured Qwen score changed.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_beam_diversity test_beam_eval test_segments)
+python -B "$D/beam_eval.py" --data "$DATA" --packet "$PACKET" --out "$OUT" \
+    --roster "$PRIVATE/diverse.json" > "$PRIVATE/beam.json"
+cmp "$D/beam-diversity-counts.json" "$PRIVATE/beam.json"
+```
