@@ -201,7 +201,8 @@ def stage_report(man, out, translate=False, cal_path=None, sub="readings"):
         text = []
         if R.get("local_reader"):
             md.append("**Experimental local Qwen reading.** The marks use another reader's calibration. "
-                      "Treat them as provisional until measured on local answers.\n")
+                      "Treat them as provisional until measured on local answers. "
+                      "Local image confirmations do not raise a word's mark.\n")
         elif R.get("corrector"):
             md.append("The readings below went through the reading passes (`pipeline.py passes`, `reports/corrector.md`): the recogniser's reading was "
                       "corrected by a reader of the text and, where the row was looked at, by a reader of the image.  The confidence of a word comes from "
@@ -417,8 +418,9 @@ def stage_passes_apply(man, out, translate=False):
         print("reports rewritten from", f"{out}/readings", "with the layout record")
         return
     if glob.glob(f"{k2}/p*.json"):
+        local_look = {int(k) for k in pages if os.path.isfile(f"{d}/look/local/pages/p{k}.json")}
         look_again.apply(ap.Namespace(readings=f"{d}/readings", out=f"{d}/corrected", stage1=[t], stage2=[k2], pages="all",
-                                      cal=f"{HERE}/config/look_again_calibration.json"))
+                                      local_look=local_look, cal=f"{HERE}/config/look_again_calibration.json"))
     else:
         correct.apply(ap.Namespace(readings=f"{d}/readings", out=f"{d}/corrected", dirs=[t], pages="all", cal=f"{HERE}/config/corrector_calibration.json"))
     os.makedirs(f"{out}/readings_corrected", exist_ok=True)

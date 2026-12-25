@@ -169,7 +169,8 @@ def test_all_three_prepared_passes_apply_to_a_private_fixture():
                 ])
             else:
                 answer = dict(page=1, rows={"00": dict(final="eine aussage", checks=[]),
-                                            "01": dict(final="zweiter satz", checks=[])})
+                                            "01": dict(final="zweiter satz", checks=[
+                                                dict(word="satz", verdict="confirmed", to="", seen="loop", sure=99)])})
             return dict(choices=[dict(finish_reason="stop", message=dict(content=json.dumps(answer)))])
 
     with tempfile.TemporaryDirectory() as root:
@@ -196,5 +197,13 @@ def test_all_three_prepared_passes_apply_to_a_private_fixture():
         assert result["local_reader"] == {"passes": ["layout", "text", "look"], "calibration": "unvalidated"}
         assert result["lines"][0]["corrected"]["text"] == "eine aussage"
         assert result["lines"][0]["corrected"]["looked"]
+        assert result["lines"][1]["corrected"]["words"][1]["cat"].endswith("| unchecked")
+        saved = json.loads((d / "passes/look/answers/p001.json").read_text())
+        assert saved["rows"]["01"]["checks"][0]["verdict"] == "confirmed"
+        # Ordinary image readers keep their existing calibration behaviour.
+        import look_again
+        table = json.loads((Path(pipeline.HERE) / "config/look_again_calibration.json").read_text())
+        manual = look_again.corrected_line2(rows[1], None, saved["rows"]["01"], table)
+        assert manual["words"][1]["cat"].endswith("| confirmed 85+")
         assert "Experimental local Qwen reading" in (d / "A.md").read_text()
         assert "corrected" not in json.loads((d / "readings/A.json").read_text())["lines"][0]

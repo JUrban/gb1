@@ -1,0 +1,75 @@
+{
+  "checks": {
+    "targets": 80,
+    "different_images": 80,
+    "accepted_reading_changed": 5,
+    "generated_reading_changed": 7,
+    "row_no_original_checks": 1,
+    "row_no_foil_checks": 0,
+    "span_original": 79,
+    "span_wrong": 71,
+    "span_both": 58,
+    "high_span_original": 72,
+    "high_span_wrong": 69,
+    "high_span_both": 55,
+    "complete_original": 79,
+    "complete_wrong": 71,
+    "complete_both": 0
+  },
+  "aligned_errors": 77,
+  "foil_errors": 75,
+  "aligned_vs_wrong": {
+    "saved": -2,
+    "helped": 0,
+    "harmed": 2,
+    "ties": 59,
+    "gross_saved": 0,
+    "gross_cost": 2
+  },
+  "aligned_vs_text": {
+    "wins": 0,
+    "losses": 1,
+    "ties": 60,
+    "delta_word_errors": 1,
+    "word_edits": {
+      "total": 1,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0
+    },
+    "formula_changes": {
+      "added": 0,
+      "removed": 0,
+      "moved": 0
+    },
+    "rows_with_formula_changes": 0
+  },
+  "wrong_vs_text": {
+    "wins": 1,
+    "losses": 0,
+    "ties": 60,
+    "delta_word_errors": -1,
+    "word_edits": {
+      "total": 2,
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0
+    },
+    "formula_changes": {
+      "added": 0,
+      "removed": 0,
+      "moved": 0
+    },
+    "rows_with_formula_changes": 0
+  },
+  "inference": {
+    "calls": 29,
+    "images": 109,
+    "prompt_tokens": 48590,
+    "cached_tokens": 17545,
+    "prefill_tokens": 31045,
+    "generated_tokens": 11249,
+    "median_generation_tps": 37.39,
+    "median_seconds": 12.282
+  }
+}

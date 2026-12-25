@@ -390,6 +390,14 @@ def apply(a):
     a1, b1 = load_answers(a.stage1)
     a2, b2 = load_answers(a.stage2)
     assert not b1 and not b2, "unreadable answer files"
+    # Local Qwen often confirms the same word against a different strip (study 44).
+    # Retain the original check in the answer file, but give no confirmation
+    # credit when applying another reader's calibration. Preserve unsure and edits.
+    local_look = getattr(a, "local_look", set())
+    if local_look:
+        for key, row in a2.items():
+            if key[0] in local_look:
+                a2[key] = dict(row, checks=[c for c in row.get("checks") or [] if c.get("verdict") != "confirmed"])
     seen = {int(re.search(r"p(\d+)\.json", f).group(1)) for d in a.stage1 for f in glob.glob(f"{d}/p*.json")}
     want = None if a.pages == "all" else {int(x) for x in a.pages.split(",")}
     os.makedirs(a.out, exist_ok=True)
