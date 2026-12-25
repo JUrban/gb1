@@ -5121,3 +5121,34 @@ worth more the better the reading (124 < 137 < 157), i.e. passes and layout help
 this order: (a) when X1 and X1p have read, score them as planned and then also with the carried record
 (block 12 apart for X1p); (b) the image pass *after* the layout step on the later pages, where no image
 pass has been run: design to be written before the run.
+
+## Controls on the layout record: rows against word numbers (07:54)
+
+The other worker's note (`advice/adviser/23-links/carry.md`, 4ba8604) made two points on the carry plan.
+(1) A partial move whose words vanish in the new reading must not turn into a move of the whole row:
+the carry code drops such a move with a note and keeps it under `carried_without` (tested); no real
+entry was affected.  (2) Compare with a **row-only control**, because a large total can be due to
+whole-row moves alone.  Run (scratch script `layout_controls.py`; errors / not found, insertions placed,
+drafts kept):
+
+| reading | blocks | as read | full record | partial moves and strikes dropped | whole-row moves at the end of the target row |
+|---|---|---|---|---|---|
+| record's own | 1-10 | 507 / 305 | 350 / 246 | 353 / 247 | 361 / 252 |
+| record's own | later | 653 / 476 | 431 / 252 | 456 / 270 | 438 / 255 |
+| text pass (carried) | 1-10 | 602 / 401 | 465 / 352 | 468 / 353 | 466 / 352 |
+| text pass (carried) | later | 653 / 476 | 444 / 260 | 466 / 276 | 451 / 263 |
+| first reading (carried) | 1-10 | 832 / 621 | 708 / 579 | 710 / 579 | 710 / 580 |
+| first reading (carried) | later | 777 / 595 | 599 / 399 | 617 / 411 | 609 / 403 |
+
+The records hold 34 whole-row moves (32 with an interior cut), 18 partial moves, 21 partial strikes, 5
+marks.  With struck words removed the row-only control scores 325 / 248 on blocks 1-10 of the record's
+own reading (full 327 / 259) and 434 / 270 on the later blocks (full 401 / 252).
+
+**Reading.**  He is right: about nine tenths of the gain is the identity of rows (157 -> 154 of the
+errors taken off on blocks 1-10, 222 -> 197 on the later blocks); interior cuts are worth 7 to 11 errors,
+partial moves 3 to 25.  The carry result of the entry above therefore shows that the *record* survives a
+change of reading, and says little about the alignment of word positions: rows alone would have given
+708 -> 710 and 599 -> 617 on the first reading.  Where the word numbers matter is the later pages (the
+pieces of pages 12-16 and 21), and there the carried addresses keep 18 of the 25 errors' worth on the
+first reading (617 -> 599).  A blinded hand check of cuts where two readings disagree, as he proposes,
+would be the direct test; with 3 to 25 errors at stake it is not where the chain loses most.
