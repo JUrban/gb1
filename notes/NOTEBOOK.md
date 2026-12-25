@@ -6629,3 +6629,21 @@ of its photograph); text 7 readers (ten or eleven pages, in the writer's order, 
 place); image 24 readers of three pages.  Everything else as in the plan above, including the ten blind
 blocks and the expectations (cost now 6.2 to 6.8M).  The run folder keeps the name `data/ms1927/N79`
 with the 117-page list; only the 72 are read.
+
+## N79: first reading of the ten leaves, the blind blocks before any reader, layout readers started (13:57)
+
+* The ten photographs with two leaves were read with the clean recogniser on eight CPU threads
+  (`S/c_sup.sh`, 13:49 to 13:54, `data/ms1927/C_sup`, 20 page images; the card stayed at 57 MiB).
+  The run folder `data/ms1927/N79` links the 117 page images, their rows and arm C's readings (the
+  leaves' from `C_sup`).  `passes layout` made 72 page files; its instruction file is byte for byte
+  this morning's, and every reader folder's page files equal the run folder's.
+* **The blind blocks at first reading**, scored before any reader was started
+  (`scripts/score1927.py data/ms1927/N79 --sub readings --map data/ms1927/mapping_all.json`;
+  `S/n79/score_first.json`): nine blocks of 30 words or more, 711 reference words, **341 errors =
+  48.0 %**, 183 words not found (25.7 %).  By block: 73: 137 of 219; 78: 24 of 70; 81: 23 of 34; 84: 16
+  of 66; 90: 29 of 102; 91: 31 of 56; 101: 12 of 36; 104: 44 of 80; 105: 25 of 48.  (My plan said ten
+  blocks and 805 words: block 85 has 27 words and is under the scorer's limit of 30, like 80 with 19 and
+  100 with 14; the count of the plan was from memory.)  The expectation of the plan, in numbers: 0.35 to
+  0.55 of 341 is **119 to 188 errors** with the layout record applied and struck text kept.
+* Layout readers a to i (pages 39-47, 50-73 and three leaves) launched at 13:57; j to r follow when
+  these are back.
