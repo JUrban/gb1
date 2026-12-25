@@ -69,8 +69,9 @@ def main():
             continue
         ops, e = trace(r, hyp)
         c = collections.Counter(o[0] for o in ops)
-        first = min(o[2] for o in ops if o[2] is not None); last = max(o[2] for o in ops if o[2] is not None)
-        tot.update(c); tot["words"] += len(r); tot["errors"] += e; tot["outside the window"] += len(hyp) - (last - first + 1)
+        # With no shared word, the earliest optimum is the empty window (all deletions).
+        used = c["="] + c["s"] + c["x"]
+        tot.update(c); tot["words"] += len(r); tot["errors"] += e; tot["outside the window"] += len(hyp) - used
         per = collections.Counter(where[o[2]][:2] for o in ops if o[0] == "x")
         size = {w[:2]: w[2] for w in where}
         for key, x in sorted(per.items()):
