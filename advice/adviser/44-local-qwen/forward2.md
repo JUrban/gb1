@@ -101,3 +101,22 @@ sha256sum --quiet -c "$OUT/answers.sha256"
 python -B "$D/forward2_eval.py" --data "$DATA" --packet "$PACKET" --out "$OUT" >"$OUT/counts.json"
 sha256sum --quiet -c "$OUT/answers.sha256"
 ```
+
+### Page support correction before examining scores
+
+All 25 replies were saved and replayed. The scorer at `02ed154`
+stopped on its assumption of at least one scored row on **every**
+page. Its output file was empty. Checking only reference support
+confirmed that one of 25 has no clean nonempty reference. The total
+remains 1,093 tokens. Keep this page in the inference costs, the rank
+control and the 25-page bootstrap. Give it zero weight and zero
+change in the word totals and report it separately from tied pages.
+Keep the original conditions including the page win/loss comparison.
+
+[Resampling](page_bootstrap.py) keeps the original 10,000 draws, seed
+and percentile convention. Only a whole draw with no reference words
+is undefined. Replace any such draw with another from the same
+random stream and report their count. [Tests](test_page_bootstrap.py)
+compare the original function when all draws have words, exercise
+redraws with a two-page population and reject inconsistent support.
+No new answers or alternate selections.

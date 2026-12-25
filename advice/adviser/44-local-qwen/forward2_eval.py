@@ -9,7 +9,7 @@ from pathlib import Path
 import sys
 
 from forward2 import PAGES, choice, decode, design, prepared, require, run, sources
-from fold1 import bootstrap
+from page_bootstrap import bootstrap
 from score import word_edits
 from summary import compare
 
@@ -103,14 +103,16 @@ def evaluate(packet, out, data):
     mean += sum(v for k, v in first.items() if k not in costs)
     delta = compare(first, final)
     saved = [sum(first[k]-final[k] for k in first if k[0] == p) for p in PAGES]
-    require(sum(saved) == delta["saved"] and all(sizes[p] for p in PAGES), "page support mismatch")
+    require(sum(saved) == delta["saved"] and set(sizes) <= set(PAGES), "page support mismatch")
     improved = sum(s > 0 for s in saved)
     worsened = sum(s < 0 for s in saved)
     margin = mean-sum(final.values())
-    ci = bootstrap(saved, [sizes[p] for p in PAGES])
+    weights = [sizes[p] for p in PAGES]
+    ci, redraws = bootstrap(saved, weights)
     return dict(pages=len(PAGES), coverage=counts, usage=usage, scored=len(first), tokens=sum(sizes.values()),
                 first=sum(first.values()), errors=sum(final.values()), delta=delta,
-                better_pages=improved, worse_pages=worsened, unchanged_pages=saved.count(0),
+                better_pages=improved, worse_pages=worsened, unchanged_pages=saved.count(0)-weights.count(0),
+                unscored_pages=weights.count(0), empty_resamples=redraws,
                 saved_points=round(100*sum(saved)/sum(sizes.values()), 4), ci95=[round(v, 4) for v in ci],
                 control=dict(groups=strata, constant_rank_targets=fixed, mean_fraction=str(mean),
                              expected=round(float(mean), 4), advantage=round(float(margin), 4)),
