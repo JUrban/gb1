@@ -132,3 +132,18 @@ before looking at real choices or scores.
   Use elapsed times from the original reader logs. Summing times
   from successful cache entries misses failed attempts and ignores
   overlapping GPU calls.
+
+### Paired evaluation
+
+[Scorer](selective1_eval.py) · [Checks](test_selective1_eval.py)
+
+After both readers have finished and the raw records have been
+archived, verify the corresponding input and output files, then
+replay and score. Do not copy the full ledger to a public location.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_selective1_eval test_selective1_full test_selective1 test_page_bootstrap)
+python -B scripts/reader_ledger.py --root "$ROOT" --ledger "$LEDGER" verify
+python -B "$D/selective1_eval.py" --packet "$PACKET" --out "$SHORT" \
+    --gpu "$FULL" --data "$DATA" >"$SHORT/counts.json"
+```
