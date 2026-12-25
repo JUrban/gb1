@@ -108,6 +108,11 @@ def build(a, pages, readings, known):
     except Exception:
         font = ImageFont.load_default()
     W, n_rows, n_sheets = 1560, 0, 0
+    eye_ans = None
+    if getattr(a, "eye", None):
+        import eye as eye_mod
+        eye_ans, bad = load_answers(a.eye)
+        assert not bad, "unreadable eye answer files"
     for p in pages:
         d = json.load(open(f"{readings}/p{p:03d}.json"))
         assert d["blind"] != known, f"page {p}: a blind reading shows no transcription, another reading must"
@@ -117,6 +122,8 @@ def build(a, pages, readings, known):
         for li in crops:
             shutil.copyfile(src(li), f"{a.out}/rows/p{p:03d}/r{li:02d}.jpg")
         text, n = page_text(p, d["lines"], ans, lambda li: li in crops, known)
+        if eye_ans is not None:                     # the independent reader's row, as one more line (scripts/eye.py)
+            text = eye_mod.with_eye(text, {r: eye_mod.eye_text(v) for (pg, r), v in eye_ans.items() if pg == p})[0]
         open(f"{a.out}/pages/p{p:03d}.txt", "w", encoding="utf-8").write(text)
         n_rows += n
         if known:                                   # the sheets show the rows to be read; known rows stay in rows/ as examples
@@ -137,7 +144,7 @@ def build(a, pages, readings, known):
                 dr.line([(0, y - 7), (W, y - 7)], fill=(200, 200, 200))
             sheet.save(f"{a.out}/sheets/p{p:03d}_rows{part[0]:02d}-{part[-1]:02d}.jpg", quality=92)
             n_sheets += 1
-    text = open(f"{ROOT}/config/look_again{'_known' if known else ''}.md", encoding="utf-8").read()
+    text = open(f"{ROOT}/config/look_again{'_eye' if eye_ans is not None else ''}{'_known' if known else ''}.md", encoding="utf-8").read()
     if a.gallery:
         shutil.copytree(a.gallery, f"{a.out}/gallery", dirs_exist_ok=True, copy_function=shutil.copyfile)
         n = len(json.load(open(f"{a.gallery}/index.json", encoding="utf-8")))
@@ -467,8 +474,10 @@ if __name__ == "__main__":
     s.add_argument("--ban", help="further pages to leave out (the test pages always are)")
     s = sub.add_parser("make-pages"); s.add_argument("readings"); s.add_argument("out"); s.add_argument("stage1", nargs="+")
     s.add_argument("--pages", required=True); s.add_argument("--gallery"); s.add_argument("--per-sheet", type=int, default=5); s.add_argument("--known", action="store_true")
+    s.add_argument("--eye", nargs="+", help="answer folders of the independent reader (scripts/eye.py): its row is shown as the line `eye`")
     s = sub.add_parser("make"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("out"); s.add_argument("stage1", nargs="+")
     s.add_argument("--pages", required=True); s.add_argument("--gallery"); s.add_argument("--per-sheet", type=int, default=5)
+    s.add_argument("--eye", nargs="+", help="answer folders of the independent reader (scripts/eye.py)")
     s = sub.add_parser("merge"); s.add_argument("stage2"); s.add_argument("out"); s.add_argument("stage1", nargs="+")
     s.add_argument("--dittos", help="spell out ditto marks from the row above; needs the first readings: ARM:FOLD or a readings folder")
     s = sub.add_parser("calibrate"); s.add_argument("arm"); s.add_argument("stage1", help="text-pass answers; {fold} is replaced"); s.add_argument("stage2", help="image-pass answers; {fold} is replaced")
