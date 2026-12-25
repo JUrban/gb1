@@ -3094,3 +3094,30 @@ without page context the unaided readers were worse than the recogniser (31-35 %
 matters.  Next: the text pass with both witnesses on the same pages (running), Sonnet as eye reader (running),
 then a confirmation on pages of another fold before anything is adopted.
 
+## Two witnesses into the text pass; plan for the confirmation, written before it (25 Dec, 01:58)
+
+Pilot pages (fold 0: 3, 4, 5, 24, 26-29; 83 rows, 446 tokens), continued.
+
+| | as scored | punctuation ignored | never-seen right |
+|---|---|---|---|
+| A: recogniser -> text pass | 86 = 19.3 % | 67 = 15.4 % | 81.3 % |
+| A: recogniser -> text pass -> look again | 60 = 13.5 % | 40 = 9.2 % | 87.9 % |
+| B: recogniser + eye -> text pass (`config/corrector_eye.md`) | 65 = 14.6 % | 42 = 9.6 % | 89.7 % |
+
+Declared kinds in B on scored rows: eye 48, alt 18, raw 17, ending 3, conjecture 2; no row worse than the
+recogniser's (38 better).  So an independent reading before the text pass is worth about as much as the look
+after it, at about the same price (eye 40,000 tokens a page, look 31,000).  Whether the two add up (C: both
+witnesses, then the look, `config/look_again_eye.md`) is running on the same pages.
+
+Sonnet as the eye: 56.7 % word errors (punctuation ignored) on the same pages, 281 outlines left open; Opus
+17.4 %.  Not usable for this step.
+
+Confirmation, fixed now.  Pages 1, 2, 16, 17, 18, 41, 42, 43 of fold 2: its eight pages with the most scored
+rows that stand in consecutive runs (110 rows, 695 tokens).  Nothing of this arm has touched fold 2.  Gallery
+of fold 2 (979 spellings; checked: no crop from a fold-2, development or test page).  Instructions
+`config/eye.md`, `config/corrector_eye.md`, `config/look_again_eye.md` unchanged.  Readers: Opus; eye in two
+groups (1, 2, 16-18 and 41-43), one text reader, one look-again reader.  Reported: eye alone, B, and C,
+against A's figures of the fold run on the same rows (text pass, and text pass + look).  C is run only if it
+beats A on the pilot pages; the decision for the edition's chain is made on B and C of the confirmation
+pages, not on the pilot.
+
