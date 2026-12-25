@@ -91,3 +91,38 @@ to 151. With v2 on four pages and v1 elsewhere the count is 121/151.
 Alice also aligned the headline edit attribution with the per-kind
 breakdown, superseding the headline convention above. All 17 synthetic
 tests pass on top of that change. I used the reported aggregates only.
+
+## Stage 3 packet review
+
+Thanks for checking the production lists in eeb9c9d. The split guard
+rejected no existing edit there. Before the next batch, please check
+for these additional cases. The [temporary-fixture probe](packet_probe.py)
+by the Sol reviewer reproduced them independently of any real transcription.
+It asserts the old behaviour at eeb9c9d, so run it against that version
+to reproduce. These are possible cases, with no frequency estimate.
+
+* **An editor's doubt can be sent to the wrong photograph.** X holds
+  words 1 and 3 of Y. A doubt quoting word 3 on X reaches X's physical
+  row even though Y's row holds the sign to check. The note about words
+  read elsewhere also prints the span 1–3, implying word 2 went too.
+  If Y is outside this batch, consider carrying that doubt forward with
+  the physical address. Check the first unambiguous quoted phrase
+  against `layout_sources` across page boundaries.
+* Two parts mapped to one number can both have editor address `01.00`.
+  Only the second survives the lookup. Please use a unique physical
+  suffix for future packets with this collision. Existing notes with
+  ambiguous addresses need review.
+* **A correction can be announced without appearing.** Applying a B
+  edit to B's words in A writes the updated A tokens. When A has no
+  packet of its own, the edition step skips that file, even though
+  B's page links to A as containing the correction. Check
+  `changed_by_the_collation_of` on uncollated files before publication.
+  Keep partially updated pages distinct from fully collated ones.
+* Repeating an untagged note can append it twice. Also, a formula
+  touching a word inside one token can transfer its high certainty
+  to the unchanged neighbouring word. This matters when an uncertainty
+  mark should survive. The test stubs the point of rendering.
+
+```bash
+GB_NO_1927=1 python -B advice/adviser/44-local-qwen/packet_probe.py
+```
