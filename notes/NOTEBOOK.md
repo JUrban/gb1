@@ -6213,3 +6213,40 @@ Read for me by one Opus agent (144k tokens; it read the nine folders and ran not
   import a helper chain from folders 16 and 32 that I have not read to the end.  **Queued after the
   20-page run**: one blind reader on the four packets (about 22 small images), results into
   `notes/transcription_doubts.md`; the transcription itself is not changed.
+
+## N20 result: twenty untranscribed pages read; every expectation held (13:08)
+
+Seven Opus image readers, launched 12:59, the last report 13:06: 180k, 193k, 184k, 197k, 180k, 175k, 175k
+tokens (1,286k; 64.3k a page against 61k this morning), 40 to 49 tool calls each, all seven logs clean.
+1,061 checks: 615 confirmed, 388 corrected, 10 reverted, 48 unsure (4.5 %; this morning 245 / 153 / 2 / 27
+of 427).  `passes apply` (answers routed, layout record carried and applied, reports written), then
+`scripts/ms1927/publish_pages.py` into `edition/ms1927/` (20 page files, index, `pages.json`).
+
+| | nine measured pages | twenty new pages | expected |
+|---|---|---|---|
+| first reading: words, predicted errors | 1,791, 23.8 % | 4,221, 23.5 % | |
+| text pass: rows changed (run's count / readers' count) | 67 % / 62 % | 72 % / 67 % | 55 to 75 % |
+| after the text pass: mean p, predicted errors | 0.851, 14.9 % | 0.854, 14.6 % | |
+| image pass: rows listed | 86 % | 433 of 475 = 91 % | at least 80 % |
+| image pass: unsure checks | 6.3 % | 4.5 % | 4 to 9 % |
+| after both passes: words, mean p, predicted errors | 1,832, 0.877, 12.3 % | 4,397, 0.869, 13.1 % | 0.86 to 0.89; 11 to 14 % |
+| H / M / L / U after both passes | 56.9 40.8 2.1 0.2 | 55.0 41.7 2.6 0.7 | |
+
+* **Expectation: met on every count; all fourteen reader logs clean.  Rule: the pages are given out with
+  the nine pages' measured error as the estimate** (24 %; 21 % with the chain's own layout record), and
+  the remaining 58 pages are put to the user: about 6.4M tokens at the 111k a page measured here.
+* A slip of mine in the entry on the text pass: I set the readers' own count of changed rows (327 of 491
+  = 67 %) beside this morning's figure by the run's count (159 of 236 = 67 %).  Like with like: 72 %
+  against 67 % by the run's count, 67 % against 62 % (151 of 244) by the readers' count.  Both inside
+  the expected range; the new pages were changed somewhat more often.
+* Page 28's 16 reference words: 2 errors at first reading, 1 after the text pass, 0 after the image
+  pass.  Not a test.
+* Cost: layout 595k (29.7k a page), text 335k (16.7k), image 1,286k (64.3k); 2,215k in all = 110.8k a
+  page (expected 2.0 to 2.3M).  Wall-clock 12:47 to 13:06 for the three reader stages.
+* Per page the predicted errors run from 9.7 % (page 18) to 17.2 % (page 29, a cancelled page); no reader
+  stands out from its neighbours (checks per page 43 to 61, corrected share 24 to 48 %, the highest on
+  the cancelled pages 28-30).
+* What the run showed to be missing is listed in the report (2d): duplicate page numbers, lines the row
+  finder misses and no answer format can add, ink of another sheet set apart but kept, struck text
+  treated unevenly by the image readers.  None was changed during the run.  First repair: a cancelled
+  page must not take a link.

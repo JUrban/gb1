@@ -87,6 +87,14 @@ Working notes with every experiment, dead end and decision are in
   worse than that one record.  The image pass took 329 → 270 errors, as expected
   beforehand; a rule for giving it only the doubtful rows, chosen on the development pages, did no
   better than random rows on these and was dropped.
+* **Twenty pages of the 1927 notebook that nobody has transcribed** (`edition/ms1927/`;
+  `reports/ms1927.md`, 2d).  The same chain, nothing changed, on pages 17-19 and 22-38 of the
+  photographs: 4,397 words in 458 rows, for 2.2 million Opus tokens (111,000 a page) and nineteen
+  minutes of reading.  They cannot be scored.  What the run says about itself (rows the readers
+  changed, checks confirmed and corrected, confidences) lies beside the nine measured pages on every
+  count fixed beforehand, so the estimate for these pages is the one measured there: about one word
+  in four to five wrong.  The layout step found two cancelled pages and two insertions that belong
+  to other pages, each recorded from both ends by readers who did not see each other's pages.
 * Every machine-read word carries a probability that follows from its history (kept from the
   recogniser, changed by the first reader, confirmed or changed by the second), calibrated on
   transcribed pages read blind: 95 % of the words in class H are right, 80 % of M.  U words are
