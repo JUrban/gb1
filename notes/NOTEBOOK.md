@@ -4387,3 +4387,40 @@ well here without being asked for readings: where does the row end, and whose is
 (it named the framed insertion of 2.18-20, the margin note behind the brace at 8.08-10, the insertion
 above 11.25).  A layout pass of that kind before the reading is the next thing to try on this problem;
 not started.
+
+## 1927 pages 1-11: image reading + recogniser, settled by a second look: 22.2 % (exploratory, part 2; 06:41)
+
+Plan of 04:37, part 2, run as written.  A = arm E's image-only reading, B = arm C's first reading (letters
+before the dictionary, weak words), order swapped on every second page; `config/look_two.md` unchanged; six
+Opus readers, two pages each (814k tokens together = 74k a page; 31 to 53 tool calls; all six logs clean).
+300 rows, 11 outlines left open.  Readings in `data/ms1927/TWN11`.
+
+| blocks 1-10, 2,209 words | word errors | not found |
+|---|---|---|
+| recogniser, arm C | 832 = 37.7 % | 621 = 28.1 % |
+| arm C after the text pass | 602 = 27.3 % | 401 = 18.2 % |
+| image-only reader, arm E | 567 = 25.7 % | 357 = 16.2 % |
+| **second look with E and C** | **490 = 22.2 %** | **297 = 13.4 %** |
+
+Blocks 1-4: 252 / 1,108 = 22.7 % (E 286), not found 169 (210); blocks 6-10: 238 / 1,101 = 21.6 % (E 281),
+128 (147).  Per block (E -> second look, errors): 1: 40 -> 27, 2: 43 -> 36, 3: 82 -> 70, 4: 121 -> 119,
+6: 42 -> 32, 7: 79 -> 57, 8: 35 -> 34, 9: 43 -> 34, 10: 82 -> 81.  No block got worse.
+
+**Expectation (10-14 % not found): met at 13.4 %.**  The second half, "fewer than the planned chain", waits
+for the image pass on arm C.
+
+Where the words came from (exact matching against the reference, 2,209 words): 1,503 stood in both
+witnesses and stayed; 340 came from the image reader alone; **40 were taken from the network** where the
+image reader had not had them (zustand, grenzen, axiomsystem, herleitung, anhängern, arithmetik,
+auszugehen ...); **29 are the second look's own**, in neither witness (misshelligkeiten, unklarheiten,
+lehrbares, beabsichtigten, formulierung, ungetrennte ...), and only 2 of those stand letter for letter in
+the network's raw letters, though the readers name the raw letters as what set them on several.  Lost: 9
+words a witness had.  Not taken: 44 words only the network had (unternehmungen, ausgearbeitet, einsicht,
+kommutativ ...).  244 words nobody has.  Rows: image reader followed on 178, network on 4, both 47, mixed
+39, own 32.
+
+Against the other worker's choice bounds (kit 13, arm P as donor: taking the better whole row 489 errors,
+the better span 450): the second look lands at the row bound, 490, with arm C as donor.  It does not
+choose perfectly (44 network words left, 9 lost), but it adds 29 words neither had, which no choice rule
+can.  The size of the step, 3.5 points of errors and 2.8 of words not found over the image reader, is what
+one more witness plus one more look buys on pages 1-11; on the four other pages it was 5.2 and 5.6 points.
