@@ -8606,3 +8606,21 @@ pairing (checked by rebuilding the sheet with the same seed: same items, same si
 changed).  Edition, note, README, report 2j and the provenance record rebuilt with the new figures.
 Not taken: their wish for a separate record of possible conflicts when a reader changes the boundaries;
 the page's table shows both readings where they differ, which serves the reader of the page.
+
+## 1934: first reading two thirds done; layout readers start on the pages already read (25 Dec 2026, 21:17)
+
+The first reading (recogniser A1c with the language model, CPU, started 20:46) runs at about one page a
+minute; 42 of 63 pages are read.  Its own figures on the first 41 pages: 941 rows, 5,717 words, mean p
+0.755, **predicted errors 24.5 %** (the 20 untranscribed pages of 1927: 23.5 %), classes H/M/L/U 41.5 /
+32.7 / 20.7 / 5.2 %.  So the recogniser stands on this manuscript about where it stood on 1927.
+
+**One departure from the order of the scope entry, none from the chain:** the layout readers of pages 1 to
+41 (ten readers, groups a to j of `S/m34/groups.json`: five pages, then four each, the two sides of an
+opening with one reader) start now, before the first reading of pages 42 to 63 is done.  A layout
+reader's folder depends on its own pages only; when `passes layout` has been run over all 63 pages I
+compare the readers' page files with it byte for byte.  Instruction file identical to that of the 72
+pages of 1927; prompt word for word (folder and page list differ).  Expected, as on 1927: 25k to 30k
+tokens a page, every log clean, 63 valid answer files.  Text readers: 7 of nine consecutive pages; image
+readers: 21 of three pages; then editors (7 of nine pages) and collators (32, two pages each), then the
+second formula reading on pages with a formula of eleven or more symbols.  All 1934 text stays in
+`data/ms1934` (not in git) until the comparison freeze.
