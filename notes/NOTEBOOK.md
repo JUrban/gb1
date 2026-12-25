@@ -7481,3 +7481,32 @@ addressed to a row frame in which nothing had been read had no place to go (14 o
 after the row above; a row that is no frame of the page stays an error, so your 165 cases are still all
 rejected (`apply(tokens, edits, rows)`, test added).  Ten more edits apply off development; the counts do not
 move (281 → 242, formulas 88 of 160): those rows lie outside the transcribed stretches.
+
+## H6 registered: does a sheet of typed example rows teach a formula reader the writer's alphabets? (18:18; nothing run yet)
+
+*Why.*  Off development the largest single kind of formula difference was the alphabet of a capital (30 of
+72 formulas not symbol for symbol).  The writer draws two alphabets of capitals, and both look ornate to a
+reader who has not seen them side by side (looked at on training pages of 1929/30: the plain capitals are a
+cursive Latin script, the German ones a Kurrent hand).  A person who edits this hand learns the two from a
+page or two that has a transcription.  The adviser registered the same question for the local reader
+(`advice/adviser/44-local-qwen/h2/primer-plan.md`); this is the Opus reader's side, on other pages.
+
+*Material (1929/30 only; no test page, nothing of 1927 or 1934).*  Rows with a clean alignment that hold a
+formula: 417 rows, 573 formulas on 113 pages.  Pages ranked by the number of German capitals in their
+formulas; the first twelve are 65, 11, 23, 54, 30, 40, 41, 18, 63, 67, 17, 90.  Odd ranks are the targets
+(65, 23, 30, 41, 63, 17: every such row, 46 rows, 76 formulas), even ranks the pool for the sheet, from
+which ten rows are taken by greedy cover of letters-with-alphabet and signs (all 26 covered).  Rule fixed
+before any row was cut; the sheet was looked at by me, the target rows were not read by me against their key.
+
+*Arms.*  Four Opus readers, 23 rows each.  Every reader gets the enlarged row and the row's transcribed words
+with a numbered mark at each formula, and types the formulas.  Arm A: the notation paragraph of the
+collation brief plus one sentence that the writer uses more than one alphabet.  Arm B: the same and the
+sheet (ten rows as images, and how an editor typed each).  Tools: `S/h2/h6_build.py`, `h6_score.py`,
+briefs `S/h2/brief_h6.md`, `brief_h6_sheet.md`; comparison by `src/formulas.py` with the file's macros
+written out.
+
+*Expectation.*  A: about 60 % symbol for symbol, most of the rest in the alphabet of a letter.  B: 85 % or
+more.  *Rule.*  If B is at least 10 points above A symbol for symbol and has at most half of A's
+alphabet-only differences, the sheet goes into the collation packet for every further page and the pages
+already collated get their formula rows read again with it; otherwise the sheet is dropped and the edition
+says that the alphabet of capitals in its formulas is not to be relied on.  Cost expected: about 250k tokens.
