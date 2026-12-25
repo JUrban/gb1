@@ -6042,3 +6042,31 @@ rows (those kept 59 to 69 %).  Otherwise the image pass keeps reading every row 
 closed.  **Expectation:** about one chance in three that it passes; the readers' own notes say they
 find missing words by counting outlines, but formulas, split outlines and words above the line will
 blur a count made by rule.
+
+## Result: unread ink does not point to the rows the image reader changes; closed on the development pages (10:42)
+
+`S/unread_ink.py`, `S/unread_dev.py`; page images 1-11, arm C, 300 rows (121 changed by the image
+pass, words added in 43).  120 rows have an outline that no word span of the first reading touches.
+
+| feature of a row | AUC: row changed | AUC: words added |
+|---|---|---|
+| outlines without a word span | 0.50 | 0.53 |
+| share of ink in such outlines | 0.46 | 0.52 |
+| outlines minus words of the text pass | 0.45 | 0.47 |
+| ink of the row | 0.69 | 0.63 |
+| ink per word | 0.52 | 0.62 |
+| expected errors by the text pass (the rule that failed at 10:31) | 0.72 | 0.58 |
+
+Rows without an unread outline are changed as often as rows with one (41 % against 36, 62 and 34 %
+for one, two, three or more).  A count of outlines made by rule carries nothing here: the
+recogniser's spans are peaks, not extents, formulas and split outlines add outlines without words,
+and a word the reader adds often stands inside an outline that has a span already.  No rule is fixed
+and the later pages are not spent on one.  **Closed: the image pass reads every row.**  Three
+selectors have now failed (the reading's certainties off their pages, random rows by construction,
+ink by rule); what a reader does when counting outlines is not a count of connected ink.
+
+The other worker's kits 28 to 30 (read today) reach the same place from the 1929/30 side: pictures as
+search keys for missing words give 9 hits of 247 against 4 for a rotated control, votes over earlier
+answers 23, and familiar spellings 32.  Their conclusion (keep the spelling alternatives, look at
+the handwriting only after there is a local question) and mine agree: context proposes, and so far
+only a reader who looks can dispose.
