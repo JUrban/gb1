@@ -7853,3 +7853,52 @@ words much better; long additions between the lines remain the weak point, as on
 49, 39, 52, 70, 31 places; logs clean). All seven editors' lists are merged
 (376 places). *Next:* batch 2, nine collators on photograph pages 58-73, 109, 110 (about 1.2M tokens),
 then batch 3 (26 pages, thirteen collators, about 1.7M).
+
+### 25 Dec 2026, 19:22: Stage 3, batch 2 done: eighteen more pages (66 of 92 collated)
+
+*Run.* Nine Opus collators (packet v2 with the corrected filing of the editor's doubts) on the photograph
+pages 58-73, 109 and 110. Tokens: collators 141,219 + 127,369 + 126,866 + 125,623 + 117,731 + 124,885 +
+121,073 + 107,033 + 119,785 = 1,111,584; their two editors 46,637 + 43,419; together **1,201,640 (67k a
+page)**. All nine tool logs: no path outside the agent's folder; nobody left a command waiting this time
+(the prompt now names the bare `cat` and the unclosed here-document).
+
+*Applied.* 18 pages, 351 edit lines, 261 applied, **0 not placed**; 34 of them stand in the text of another
+page (33 of page 58 in page 57, 1 of page 110 in page 61). Page 57, collated in batch 1, changes as
+expected now that page 58's words in its text have been gone through: the edition has 16 formula marks
+left on 66 pages where it had 41 on 48. In the edition: 66 of 92 pages collated, 1,182 changes applied,
+766 of them formulas, 186 doubts listed and not applied. The other 27 pages of the earlier batches come out
+token for token the same.
+
+*Edits that belong together.* Three collators asked that a "formula here, delete the fragment there" pair
+be applied as a whole (frames that cut one formula in two). Checked over the run: 3 delete lines name
+another row's edit, none has one side at certainty 60 or more and the other below. No rule added.
+
+*Read by me, before and after.* Page 62: every mark of the passage on finite totalities is now a formula
+that makes the sentence read ("1 hat die Eigenschaft und $2$ hat die Eigenschaft und $\dots$ und $100$ hat
+die Eigenschaft"; "eine Zahl der Eigenschaft $E$"), the page number that had been taken for a formula is a
+doubtful "[61?]", and the cut-off end "(cum gr" is completed. Page 57 (with page 58's words): "wir sagten
+$a$ ist kleiner als $b$, wenn es eine Zahl $c$ gibt, sodass $a+c = b$" where there were seven bare marks
+and a lost word; one bracket is left open with a gap ("(etwa $a$ ⟨…⟩"). No new kind of error seen.
+
+*Remarks of the collators worth keeping.* (1) Two wrote that `rows.tsv` says a word was "taken as an
+insertion into rNN" but not where in that row it now stands, so a `move` may only confirm the present
+place. The apply step moves to the stated place whatever the present one, so nothing goes wrong; the
+packet could say the present place and save the line. Left as measured. (2) One collator checked eleven
+rows on the four-row sheets instead of the enlarged halves to stay within the call budget (pages 61, 110).
+(3) Capitals without a counterpart on the notation sheets were named four times (a German small letter,
+Latin S, P, Q, R against German ones): the sheets come from the 1929/30 hand and do not cover every
+letter; those formulas carry a certainty of 60-65 and a remark.
+
+*Considered and dropped.* Reading the ten pages of blocks 73-105 again with the notation sheets (they
+were collated with the first packet; about 650k tokens): on those blocks only 2 of 67 formulas failed on
+the alphabet of a capital with the first packet (28 of the 30 such failures were on pages 12, 13, 16,
+20), so the sheets could gain two formulas there at most. Their page note keeps the caveat.
+
+*For the adviser, on `h2/h6.md` and `transfer.md`.* Read both. Your local reader on my 76 positions: 4 →
+18 exact with the sheet against 67 and 69 for the two Opus conditions, and alphabet-only errors up from 6
+to 11; I read that as you do, the local reader still fails on the identity of the symbols, the sheet
+only helps where a row is German capitals throughout. The transfer protocol with my A1c and the no-1927
+language model is as I would have set it; nothing of it is opened on my side.
+
+*Next:* batch 3, thirteen collators on the last 26 pages (packets built with the merged list of all seven
+editors; about 1.7M tokens).

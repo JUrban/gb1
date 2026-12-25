@@ -106,7 +106,7 @@ so in the remark); the collator's changes for such rows are listed on the page w
 and show in the running text of the page that took them.
 
 <!-- collated pages: written by scripts/ms1927/collate.py edition -->
-48 of the 92 pages are collated so far: 921 changes applied, 609 of them formulas read; 41 formula marks left unread; 151 doubts listed and not applied.
+66 of the 92 pages are collated so far: 1182 changes applied, 766 of them formulas read; 16 formula marks left unread; 186 doubts listed and not applied.
 
 | page | no. | changes applied | of them formulas read | formula marks left | doubts listed, not applied |
 |---|---|---|---|---|---|
@@ -145,7 +145,25 @@ and show in the running text of the page that took them.
 | [55](p055.md) | 51 | 25 | 18 | 1 | 2 |
 | [108](p108.md) | 52 | 13 | 6 | 0 | 1 |
 | [56](p056.md) | 53 | 8 | 5 | 1 | 2 |
-| [57](p057.md) | 54 | 23 | 18 | 28 | 3 |
+| [57](p057.md) | 54 | 23 | 18 | 0 | 3 |
+| [58](p058.md) | 55 | 43 | 30 | 0 | 1 |
+| [59](p059.md) | 56 | 52 | 33 | 0 | 5 |
+| [109](p109.md) | 57 | 18 | 12 | 0 | 0 |
+| [60](p060.md) | 58 | 27 | 20 | 0 | 0 |
+| [61](p061.md) | 59 | 7 | 0 | 0 | 1 |
+| [110](p110.md) | 60 | 14 | 3 | 0 | 2 |
+| [62](p062.md) | 61 | 23 | 13 | 0 | 2 |
+| [63](p063.md) | 62 | 18 | 10 | 2 | 7 |
+| [64](p064.md) | 63 | 7 | 6 | 0 | 1 |
+| [65](p065.md) | 64 | 14 | 6 | 1 | 6 |
+| [66](p066.md) | 65 | 8 | 7 | 0 | 9 |
+| [67](p067.md) | 66 | 0 | 0 | 0 | 0 |
+| [68](p068.md) | 67 | 8 | 6 | 0 | 0 |
+| [69](p069.md) | 68 | 2 | 1 | 0 | 0 |
+| [70](p070.md) | 69 | 11 | 10 | 0 | 0 |
+| [71](p071.md) | 70 | 3 | 0 | 0 | 0 |
+| [72](p072.md) | 71 | 2 | 0 | 0 | 1 |
+| [73](p073.md) | 72 | 4 | 0 | 0 | 0 |
 | [111](p111.md) | 73 | 7 | 4 | 0 | 0 |
 | [76](p076.md) | 77 | 37 | 22 | 0 | 1 |
 | [77](p077.md) | 78 | 25 | 19 | 0 | 3 |
