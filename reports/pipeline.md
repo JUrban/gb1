@@ -57,6 +57,25 @@ from three diary pages had 74 % of the words wrong, and 80 % when the same ink w
 words; a recogniser trained on that hand reads the same lines with 31 %.  For another hand the passes
 need a trained recogniser first.
 
+**On a notebook the chain has nothing from (25 Dec 2026, `reports/ms1927.md`).**  The photographs of the
+1927 lecture, same hand, two to three years earlier, read with a recogniser, word list, language model
+and gallery that had seen nothing of that notebook; plan and expectations written before the run.
+
+| manuscript pages 1-10, 2,209 words | word errors | words not found | reader tokens per page |
+|---|---|---|---|
+| `read` | 37.7 % | 28.1 % | 0 |
+| + `passes text` | 27.3 % | 18.2 % | 10,000 |
+| + `passes look` | 23.0 % | 13.8 % | 66,000 |
+
+Of the words the recogniser never met in training it finds 43 %, the text reader 70 %, the chain 75 %.
+The text pass is the cheap stage and the one that reads new words; two separate runs of it differ by
+three to four errors in a thousand words.  Keeping the image pass only on the fifth of the rows where
+the text reader was least sure of a change gives a little over half of the image pass's gain.  What was
+tried to make the chain learn the notebook from its eleven transcribed pages and did not help: their text
+in the decoder, and a sheet of the recogniser's observed confusions for the text reader.  Places with
+corrections (a heading revised twice, a framed note across four rows) are not read well row by row; a
+reader given the uncut region and asked for the layout first reads them.
+
 **Rehearsal on photographs (25 Dec 2026).**  Four photographs of the 1929/30 manuscript that show the four
 development pages (30, 53, 89, 118) and their facing pages, taken from the metadata-free copies in
 `photos/`, through `read`, `passes text` (one reader), `passes look` (two readers, gallery without these
