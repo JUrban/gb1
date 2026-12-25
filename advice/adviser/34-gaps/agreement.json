@@ -1,0 +1,1180 @@
+{
+  "forward": {
+    "top": {
+      "size": 10,
+      "compared": 10,
+      "pairs": 7,
+      "triples": 4,
+      "details": [
+        {
+          "rank": 1,
+          "q": [
+            106,
+            11
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 2,
+          "q": [
+            70,
+            12
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 3,
+          "q": [
+            99,
+            16
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 4,
+          "q": [
+            106,
+            9
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 5,
+          "q": [
+            66,
+            19
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 6,
+          "q": [
+            107,
+            8
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 7,
+          "q": [
+            71,
+            13
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 8,
+          "q": [
+            100,
+            3
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 9,
+          "q": [
+            99,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 10,
+          "q": [
+            95,
+            19
+          ],
+          "pair": true,
+          "triple": false
+        }
+      ]
+    },
+    "all": {
+      "size": 50,
+      "compared": 50,
+      "pairs": 21,
+      "triples": 11,
+      "details": [
+        {
+          "rank": 1,
+          "q": [
+            106,
+            11
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 2,
+          "q": [
+            70,
+            12
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 3,
+          "q": [
+            99,
+            16
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 4,
+          "q": [
+            106,
+            9
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 5,
+          "q": [
+            66,
+            19
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 6,
+          "q": [
+            107,
+            8
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 7,
+          "q": [
+            71,
+            13
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 8,
+          "q": [
+            100,
+            3
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 9,
+          "q": [
+            99,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 10,
+          "q": [
+            95,
+            19
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 11,
+          "q": [
+            99,
+            9
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 12,
+          "q": [
+            77,
+            13
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 13,
+          "q": [
+            82,
+            4
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 14,
+          "q": [
+            47,
+            18
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 15,
+          "q": [
+            103,
+            5
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 16,
+          "q": [
+            116,
+            16
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 17,
+          "q": [
+            100,
+            8
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 18,
+          "q": [
+            115,
+            7
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 19,
+          "q": [
+            81,
+            5
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 20,
+          "q": [
+            79,
+            5
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 21,
+          "q": [
+            98,
+            20
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 22,
+          "q": [
+            70,
+            13
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 23,
+          "q": [
+            74,
+            5
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 24,
+          "q": [
+            99,
+            8
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 25,
+          "q": [
+            99,
+            7
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 26,
+          "q": [
+            70,
+            3
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 27,
+          "q": [
+            77,
+            8
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 28,
+          "q": [
+            54,
+            17
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 29,
+          "q": [
+            12,
+            16
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 30,
+          "q": [
+            99,
+            5
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 31,
+          "q": [
+            48,
+            4
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 32,
+          "q": [
+            48,
+            5
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 33,
+          "q": [
+            20,
+            4
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 34,
+          "q": [
+            94,
+            3
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 35,
+          "q": [
+            107,
+            15
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 36,
+          "q": [
+            74,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 37,
+          "q": [
+            12,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 38,
+          "q": [
+            35,
+            18
+          ],
+          "pair": true,
+          "triple": true
+        },
+        {
+          "rank": 39,
+          "q": [
+            72,
+            16
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 40,
+          "q": [
+            48,
+            23
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 41,
+          "q": [
+            115,
+            16
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 42,
+          "q": [
+            96,
+            11
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 43,
+          "q": [
+            28,
+            22
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 44,
+          "q": [
+            20,
+            2
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 45,
+          "q": [
+            102,
+            15
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 46,
+          "q": [
+            87,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 47,
+          "q": [
+            66,
+            23
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 48,
+          "q": [
+            46,
+            11
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 49,
+          "q": [
+            98,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 50,
+          "q": [
+            109,
+            28
+          ],
+          "pair": false,
+          "triple": false
+        }
+      ]
+    }
+  },
+  "reverse": {
+    "top": {
+      "size": 10,
+      "compared": 10,
+      "pairs": 0,
+      "triples": 0,
+      "details": [
+        {
+          "rank": 1,
+          "q": [
+            81,
+            5
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 2,
+          "q": [
+            66,
+            19
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 3,
+          "q": [
+            99,
+            18
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 4,
+          "q": [
+            47,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 5,
+          "q": [
+            103,
+            11
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 6,
+          "q": [
+            107,
+            8
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 7,
+          "q": [
+            112,
+            8
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 8,
+          "q": [
+            18,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 9,
+          "q": [
+            94,
+            16
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 10,
+          "q": [
+            66,
+            16
+          ],
+          "pair": false,
+          "triple": false
+        }
+      ]
+    },
+    "all": {
+      "size": 54,
+      "compared": 54,
+      "pairs": 2,
+      "triples": 0,
+      "details": [
+        {
+          "rank": 1,
+          "q": [
+            81,
+            5
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 2,
+          "q": [
+            66,
+            19
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 3,
+          "q": [
+            99,
+            18
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 4,
+          "q": [
+            47,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 5,
+          "q": [
+            103,
+            11
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 6,
+          "q": [
+            107,
+            8
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 7,
+          "q": [
+            112,
+            8
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 8,
+          "q": [
+            18,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 9,
+          "q": [
+            94,
+            16
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 10,
+          "q": [
+            66,
+            16
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 11,
+          "q": [
+            103,
+            14
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 12,
+          "q": [
+            71,
+            17
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 13,
+          "q": [
+            100,
+            5
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 14,
+          "q": [
+            98,
+            20
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 15,
+          "q": [
+            95,
+            16
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 16,
+          "q": [
+            94,
+            3
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 17,
+          "q": [
+            71,
+            7
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 18,
+          "q": [
+            47,
+            4
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 19,
+          "q": [
+            70,
+            3
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 20,
+          "q": [
+            112,
+            6
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 21,
+          "q": [
+            12,
+            16
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 22,
+          "q": [
+            115,
+            1
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 23,
+          "q": [
+            100,
+            6
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 24,
+          "q": [
+            20,
+            4
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 25,
+          "q": [
+            99,
+            21
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 26,
+          "q": [
+            115,
+            5
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 27,
+          "q": [
+            107,
+            4
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 28,
+          "q": [
+            74,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 29,
+          "q": [
+            107,
+            19
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 30,
+          "q": [
+            103,
+            18
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 31,
+          "q": [
+            19,
+            13
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 32,
+          "q": [
+            98,
+            7
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 33,
+          "q": [
+            66,
+            11
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 34,
+          "q": [
+            95,
+            22
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 35,
+          "q": [
+            107,
+            15
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 36,
+          "q": [
+            77,
+            10
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 37,
+          "q": [
+            19,
+            1
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 38,
+          "q": [
+            28,
+            22
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 39,
+          "q": [
+            20,
+            2
+          ],
+          "pair": true,
+          "triple": false
+        },
+        {
+          "rank": 40,
+          "q": [
+            107,
+            21
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 41,
+          "q": [
+            94,
+            17
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 42,
+          "q": [
+            66,
+            23
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 43,
+          "q": [
+            12,
+            8
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 44,
+          "q": [
+            19,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 45,
+          "q": [
+            67,
+            8
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 46,
+          "q": [
+            72,
+            16
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 47,
+          "q": [
+            96,
+            13
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 48,
+          "q": [
+            76,
+            25
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 49,
+          "q": [
+            81,
+            2
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 50,
+          "q": [
+            98,
+            12
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 51,
+          "q": [
+            76,
+            17
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 52,
+          "q": [
+            61,
+            7
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 53,
+          "q": [
+            87,
+            2
+          ],
+          "pair": false,
+          "triple": false
+        },
+        {
+          "rank": 54,
+          "q": [
+            74,
+            8
+          ],
+          "pair": false,
+          "triple": false
+        }
+      ]
+    }
+  },
+  "extra": [
+    {
+      "q": [
+        107,
+        8
+      ],
+      "prediction": [
+        "so",
+        "bekommen",
+        "wir"
+      ],
+      "exact": true
+    },
+    {
+      "q": [
+        81,
+        5
+      ],
+      "prediction": [
+        "exportation",
+        "und",
+        "importation"
+      ],
+      "exact": true
+    }
+  ]
+}
