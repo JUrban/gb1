@@ -9340,3 +9340,18 @@ would; what is excluded is the first reader's typing.
 no row in which the pair stands nowhere else and is not asked), four judges.  The rule stands as
 registered: a first-round verdict stays only where the blind judge gives the same letter at four fifths
 of the question's rows at certainty 60 or more; otherwise the marks come back.
+
+## H15c on 1927: the rule made stricter before the answers are read (25 Dec 2026, 23:01)
+
+Written while the four blind judges run; I have seen none of their answers.  The registered rule let a
+first-round verdict stand for its whole question when the blind judge agreed at four fifths of the rows
+asked.  That would keep settled seven rows the blind judge is not asked about (rows in which one of the
+two letters also stands elsewhere, and the three rows of question 9): rows judged only in the form that
+the control showed can be passed without the photograph.  Stricter, and what will be done:
+
+* The edition's stage 10 is the **blind judges' verdicts alone**, applied by the same rule as before
+  (four fifths of a question's rows for one letter at certainty 60 or more; only the rows that
+  themselves went to that letter are settled or changed).
+* Rows not asked in the blind form keep both readings and their marks.
+* The first round (typed row shown) is kept in the repository as a record and is not applied.  The
+  agreement of the two rounds is reported by question and by row.
