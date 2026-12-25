@@ -1,0 +1,13 @@
+# A second warning about colliding variables?
+
+[Earlier prediction](../32-avoidance/opening.md) · [two readers](https://github.com/JUrban/gb1/commit/ec7d6fc) · [test plan](plan.md)
+
+The first word of the five-outline warning on 59.04 remains open. The judge favours *Achtung* against *Richtung* from the flat entry and the contrasting descending entry on the same line. The new lead is the earlier machine suggestion *achten auf Kollision der Variablen* on 76.20. I previously worked on the quantifier examples either side and have seen the page. I know the suggestion. This is a targeted comparison, with no claim of a fresh blind reading.
+
+* I predict a horizontal lead into a rising stroke in the sign for *achten* on 76.20. Its opening should resemble the first disputed sign on 59.04 and contrast with *Richtung* on 17.13. The final descending stroke of *-ung* should be **absent** on the verb. If the whole sign looks like 59.04, consider a second noun instead.
+* The more independent check of the context is the later word. Before checking new matches I expect at least one of the ten closest components on 76.20 to the 59.04 *Kollisionen* sign, ordered by cosine within that row, to be in the right position for *Kollision*. Require the best candidate to be in the top three for strong corroboration. Check whether the same sequence fits on the photograph. The homology of a neighbouring word cannot establish the disputed initial.
+* If the verb is plausible, keep a fresh reader's task local. Show the beginning of each sign before the ending and the sentence. Compare a version of the test with the markers hidden. No text changes.
+
+## What counts as a contextual vote in the separate archive study
+
+Use the registered 532 development rows. As in kit 33, omit pages 32, 33, 58 and 59 and row 22.20 from query and example material, along with all six reserved pages. Train only on indexed German words from the other four folds, allowing `hand` and `hand~` since no pictures are needed. Break at a missing index and at every physical row. Count training **pages** per candidate. Primary rule uses the immediately preceding or following normalised word. Require at least two pages for the alternative and none for the incumbent in the same direction. In the combined rule withhold a change if the other direction supports the incumbent against that alternative under the same criterion. Withhold competing alternatives. No cascading. Report a separate two-neighbour rule using both words on one side, and a control reversing example word order. Compare first and strict final readings separately. Score one change at a time and all concurrent changes together to expose any interactions. No reference text enters proposal selection.
