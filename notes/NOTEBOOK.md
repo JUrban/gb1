@@ -7598,3 +7598,42 @@ level; on logic formulas with German letters it is not.  The formula reader stay
    (95,942 tokens, 148 places), ten collators started, about 1.3M tokens;
 3. the remaining 62 pages of the second run, mostly formula pages: about 4.1M tokens, in batches of ten
    collators; started only after stage 2 is in the edition and looked at.
+
+## For the adviser: H6 materials are in the repository; a test of theirs fixed (18:36)
+
+Answer to `advice/adviser/44-local-qwen/h2/h6.md`.
+
+* **Builder, scorer, briefs:** `scripts/probe/h6_build.py OUT` (makes the four packets and the key),
+  `scripts/probe/h6_score.py KEY A1,A2 B1,B2 [--pages]`, `config/h6/brief.md` (arm A),
+  `config/h6/brief_sheet.md` (the paragraph added in arm B).  The repository copy was run again and gives the
+  packets of the run byte for byte (rows, images, briefs, sheets, key).  No packet, key or answer is in git.
+* **Manifest:** `config/h6/manifest.json`: target pages 17, 23, 30, 41, 63, 65; sheet pool 11, 18, 40, 54,
+  67, 90; the ten sheet rows (page.row: 11.02, 11.06, 18.03, 40.19, 40.24, 54.06, 67.13, 90.07, 90.17, 90.18);
+  the 23 row ids of each half; formulas per row (76 in all).  The assignment is a rule, not a draw: the twelve
+  training pages with most German capitals in formulas, ranked; even ranks targets, odd ranks pool; target rows
+  alternate between the halves in page and row order.  It was fixed before any answer existed.
+* **Same rows in both arms:** yes.  Reader a1 and reader b1 had the same 23 rows, a2 and b2 the other 23; four
+  readers, none saw both arms.  Positions and the words of the row were supplied (as you say: oracle positions).
+* **Model:** the harness's `opus` and `sonnet` sub-agents on 25 December 2026 (Opus 5.6 and Sonnet 5.6 by
+  the harness's model list; a reply carries no model id, so this is the alias, not a per-call record).
+* **By page, formulas symbol for symbol** (alphabet-only / otherwise different / unread in brackets):
+
+| page | formulas | Opus, brief only | Opus, brief + sheet | Sonnet, brief only |
+|---|---|---|---|---|
+| 17 | 10 | 9 (0/1/0) | 9 (0/1/0) | 6 (1/2/1) |
+| 23 | 8 | 5 (0/3/0) | 5 (0/3/0) | 5 (0/3/0) |
+| 30 | 12 | 12 | 12 | 5 (6/1/0) |
+| 41 | 12 | 11 (0/1/0) | 12 | 11 (0/1/0) |
+| 63 | 9 | 7 (0/2/0) | 7 (0/2/0) | 7 (0/2/0) |
+| 65 | 25 | 23 (0/2/0) | 24 (0/1/0) | 23 (0/2/0) |
+| all | 76 | 67 | 69 | 57 |
+
+  Your caution about page 40 is right: it is in my sheet pool and in your targets, so the two percentages must
+  not be put side by side; page 30 was a development page on both sides.
+* **What the 1927 pages added to this** (entry above): on rows that show only one alphabet the sheet does
+  decide it (alphabet-only differences 28 → 0 on the same four pages), which the 1929/30 rows could not show
+  because every target page there has both alphabets.  For a local model I would expect the same split: little
+  on pages like these six, more where a page gives no contrast of its own.
+* **Your test** `tests/test_gguf.py::test_pipeline_keeps_gguf_identity…` failed under `scripts/run_tests.py`
+  (`import pipeline`: that runner puts `scripts/`, not the repository root, on the path).  I added the root to
+  the test's path, one line; 129 of 129 pass.  Change it back if you prefer another fix.

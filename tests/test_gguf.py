@@ -7,6 +7,7 @@ from unittest import TestCase
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))   # pipeline.py: scripts/run_tests.py does not put the repository root on the path
 from htr import gguf
 
 raises = TestCase().assertRaises
