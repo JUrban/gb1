@@ -9070,3 +9070,54 @@ transcription and whose score would measure nothing (the briefs and the notation
 them).  What they were good for is in the reports: the development figures and the six held-back blocks
 on pages 12 to 21.  1929/30 likewise stays at the eight benchmark pages.  If a clean reading of the
 whole notebook by one chain is wanted for the comparison of the two workers, that is the price.
+
+## H15 registered: many doubtful formulas are one question about one letter; a third look at that letter (25 Dec 2026, 22:35; nothing run yet)
+
+**What was seen** (counts from the collated lists, `S/letter_pairs.py`; no reader).  Where the collator and
+the second formula reader differ on a formula of four or more symbols, the difference is often one
+letter typed one way by the first and another way by the second, again and again on the same page:
+
+| | doubtful formulas | letter pairs with 3+ places on one page | pages | doubtful formulas that hold such a pair |
+|---|---|---|---|---|
+| 1927 edition (54 pages read twice) | 148 | 12 | 9 | 60 |
+| 1934 (58 pages read twice) | 178 | 8 | 6 | 41 |
+
+On 1927 the pairs are two German capitals (6), one letter in two alphabets (5), two other letters (1);
+on 1934 a Greek against a Latin letter (3, on three pages, 62 places in 27 formulas), two German capitals
+(2), one letter in two alphabets (1), two other letters (2).  After the freeze I looked at one sheet of
+four rows of position 63 of 1934: the sign in question stands, in the same form, in a longhand
+abbreviation in one of those rows.  A person who reads the notebook settles such a letter once, from
+the notebook itself.  The chain cannot: each collator has two pages and sheets made from other
+notebooks, and nobody compares.  (Which letters, and which reader I think is right, stays out of this
+file until the comparison freeze.  The frozen 1934 reading is not touched.)
+
+**The stage** (a candidate tenth stage, "letters").  From the two readings: every pair of letters typed
+differently at three or more places of one page is one question.  A judge (Opus, sees images) gets for
+each question: the rows of the places, enlarged as the collators had them, with the formulas of the row
+as typed and the letter in question replaced by ☐; the two candidates named in an order drawn at
+random, not whose they are; and as reference up to three rows for each candidate from other pages of the
+same manuscript where both readers typed that letter (the manuscript's own agreed alphabet), the letter
+marked.  The judge answers for every row: first candidate, second, another letter, cannot tell;
+certainty; what was seen (also whether the sign occurs in a longhand word of the page).  A letter is
+taken over when four fifths of the rows of a question are decided for one candidate at certainty 60 or
+more; a formula that then equals the other reading loses its doubt mark; the page's table records the
+third look and both earlier readings stay in it.
+
+**Test before any use: planted questions on 1929/30** (finished transcription; rows of the six test
+pages never used; the judges are not told that a key exists).  Eight questions, each with up to six
+rows whose formula holds one of the two letters by the key (never both), references from other pages:
+
+1. f or φ (Latin against Greek; φ has only four rows, two of them as references)
+2. c or r
+3. 𝔅 or 𝔖   4. ℭ or 𝔈   5. 𝔄 or 𝔘 (two German capitals, both in the key)
+6. 𝔄 or 𝔎 (𝔎 does not occur in this manuscript: references for one side only, as with the hooked
+   capital of the 1927 notebook)
+7. 𝔖 or S   8. 𝔅 or B (one letter, two alphabets)
+
+Three judges, about 70,000 tokens each.  *Expected:* at least four fifths of the rows decided; of the
+decided rows 90 % right on the questions with references for both letters, 85 % on c/r and f/φ, four of
+five on question 6.  *Rule:* if 85 % or more of all decided rows are right and no question with
+references for both letters has more than one decided row wrong, the stage is run on the twelve
+questions of the 1927 edition (about 0.3 million tokens) and offered for 1934 after the comparison
+freeze; otherwise it is not used and the doubt marks stay the chain's last word on those formulas.
+A judge's verdict where no key exists stays a third reading, printed as such, not a correction.
