@@ -6023,3 +6023,22 @@ struck as a whole by two records or more, and 4 struck words stand in one record
   (700k tokens), so 232 mixes the two.
 * What stays of the idea: the 19 moves that only one record has are places where layout is uncertain;
   they can be marked as such in an edition.  Not built.
+
+## Plan: choose the rows for the image pass from the image, by ink the first reading left unread (10:41; nothing computed yet)
+
+**Why.**  The image pass is the dearest step (61k of about 103k reader tokens a page) and what it mostly
+adds is words that are in no reading (10:31).  The reading's certainties cannot point to those; ink
+that no word of the first reading accounts for might.  No reader, no tokens.
+
+**Design.**  For every row: the ink of the normalised row image cut into outlines at white gaps (the
+segmenter's rule, a gap of 0.32 of the text scale); the first reading's word spans laid over them;
+features: outlines not covered by any span, outlines minus words read, share of ink outside all
+spans.  Development on page images 1-11 only (arm C; rows the image pass changed, rows where it added
+words; the simulation of 10:06).  One rule is then fixed, written here with its threshold, and
+tested once on the nine later pages with the simulation of 10:31.
+**Criterion, fixed now:** on the later pages the rule keeps 85 % or more of the image pass's gain with
+60 % or less of the words, and lies 10 points or more above the mean of four random draws of as many
+rows (those kept 59 to 69 %).  Otherwise the image pass keeps reading every row and the question is
+closed.  **Expectation:** about one chance in three that it passes; the readers' own notes say they
+find missing words by counting outlines, but formulas, split outlines and words above the line will
+blur a count made by rule.
