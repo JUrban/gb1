@@ -1,0 +1,499 @@
+#!/usr/bin/env python
+"""Two passes after the reading chain: an editor who reads the text for sense, and a collator who checks the
+reading row by row against the enlarged photograph (layout, passed-over words, formulas).
+
+    collate.py editor-packet RUN OUT (--numbers 1-11 | --names A,B) [--sub SUB] [--map M] [--append]
+    collate.py packet RUN OUT (--numbers 3,7 | --names A,B) [--editor PLACES.tsv --editor-rows ROWS.json] [--map M] [--gallery G]
+    collate.py apply RUN DIR[,DIR...] --out OUT_DIR [--min 60] [--map M]
+    collate.py score RUN DIR[,DIR...] --blocks 3,4,7,8 [--min 60] [-v] [--map M]          (evaluator: opens the answer key)
+    collate.py score-plan PLAN.json DIR[,DIR...] [--min 60]                             (evaluator: counts only, no word printed)
+
+`editor-packet` writes OUT/text.md (the running text of the pages, one row a line with an id) and OUT_rows.json;
+the editor's brief is config/editor.md; the editor writes OUT/places.tsv.  `packet` writes for each page
+OUT/pageNNN/{overview.jpg, sheet_*.png, rows/rNN_a|b.png, rows.tsv} and OUT/sigla.png; the collator's brief is
+config/collation.md; the collator writes OUT/pageNNN/edits.tsv.  `apply` carries the edits into the running text
+through the word addresses of the layout record and writes one token list per page.  RUN is a folder of
+`pipeline.py read` whose pages went through the passes (readings_corrected and its _layout_marked /
+_layout_survive forms).  Nothing but `score` and `score-plan` opens a transcription.
+
+Measured on the 1927 notebook (notes/NOTEBOOK.md, 25 December 2026, plan H): the editor's places lie at a real
+disagreement three times in four; the collator repaired a fifth of the disagreements on pages with layout
+trouble, left clean pages alone and read nine formulas in ten symbol for symbol.  Opus for both; Sonnet as
+collator broke as much as it repaired."""
+from __future__ import annotations
+
+import argparse, collections, glob, json, os, re, sys
+
+HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path[:0] = [os.path.join(HERE, "scripts"), os.path.join(HERE, "src")]
+import score1927 as S                                    # noqa: E402
+from formulas import fnorm, dist                         # noqa: E402
+
+FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
+SIGLA = ("der die das den dem des ein eine einer einen und oder aber auch nicht nur noch nun so dass wenn als wie in an auf aus bei "
+         "mit nach von vor zu zur zum für über unter durch ist sind war wird werden kann hat haben sei es er sie wir man sich dies "
+         "diese dieser hier da dann also ja nämlich zb dh bzw etwa kein keine alle jede mehr schon sehr").split()
+core = lambda t: re.sub(r"[^a-zäöü]", "", t.lower())
+
+
+def page_numbers(path):
+    j = json.load(open(path))
+    return {**j.get("pages", {}), **j.get("recovered", {})} if "pages" in j else j
+
+
+class Ctx:
+    """The run being worked on; `key` is filled by the evaluator's commands only."""
+    run = None; mapping = {}; names = []; ref = []; nums = []; refnc = {}; fkey = {}
+
+
+a = Ctx()
+
+
+def setup(run, mapfile, key=False, lo=None, hi=None):
+    a.run = run; a.mapping = page_numbers(mapfile)
+    a.names = [m["name"] for m in json.load(open(f"{run}/pages.json"))]
+    if key:
+        a.ref, a.refnc, a.fkey = answer_key()
+        a.nums = [b["page"] for b in a.ref]
+
+
+def answer_key():
+    """(blocks as scripts/ref1927.py makes them, their text without the words the transcription marks as cancelled,
+    mixed word / formula tokens per block).  Evaluator only."""
+    import ref1927
+    from lmtext import toks_to_text
+    from texparse import tokenize_block
+    src = open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read().split("\n")
+    i0 = next(i for i, l in enumerate(src) if l.strip().startswith(r"\section*{Mathematische Logik 1927?}"))
+    i1 = next(i for i, l in enumerate(src) if l.strip().startswith(r"\section*{Mathematische Logik 1929/30}"))
+    body = "\n".join(src[i0 + 1:i1]); chunks, pos, page = [], 0, 1
+    for m in ref1927.MARK.finditer(body):
+        chunks.append((page, body[pos:m.start()])); page, pos = int(m.group(1)), m.end()
+    chunks.append((page, body[pos:]))
+    ref, nc, fk = [], {}, {}
+    for page, chunk in chunks:
+        full, keep, mixed = [], [], []
+        for p in re.split(r"\\[nN]par\b", chunk):
+            toks = tokenize_block(p)
+            full.append(toks_to_text(toks)); keep.append(toks_to_text([t for t in toks if not t.get("cancelled")]))
+            mixed += [["m" if t["k"] == "m" else "w", t["t"]] for t in toks if not (t.get("ed") or t["k"] in ("gap", "note") or t.get("cancelled"))]
+        ref.append(dict(page=page, text="\n".join(t for t in full if t))); nc[page] = "\n".join(t for t in keep if t); fk[str(page)] = mixed
+    return ref, nc, fk
+
+
+# ---------------------------------------------------------------------------------------------- packets
+
+def editor_packet(args):
+    mapping = page_numbers(args.map); names = [m["name"] for m in json.load(open(f"{args.run}/pages.json"))]
+    lo, hi = map(int, args.numbers.split("-")) if args.numbers else (0, -1)
+    pages = sorted((n for n in names if mapping.get(n) is not None and (lo <= mapping[n] <= hi or n in (args.names or "").split(","))), key=lambda n: mapping[n])
+    os.makedirs(args.out, exist_ok=True)
+    rp = f"{args.out}_rows.json"
+    rows = json.load(open(rp, encoding="utf-8")) if args.append and os.path.exists(rp) else []
+    with open(f"{args.out}/text.md", "a" if args.append else "w", encoding="utf-8") as f:
+        for n in pages:
+            f.write(f"\n## Page {mapping[n]} of the notebook\n\n")
+            for li, l in enumerate(json.load(open(f"{args.run}/{args.sub}/{n}.json", encoding="utf-8"))["lines"]):
+                t = " ".join(S.row_text(l).split())
+                if t:
+                    rid = f"{mapping[n]:02d}.{li:02d}"
+                    f.write(f"`{rid}` {t}\n"); rows.append(dict(id=rid, name=n, li=li, line=l["line"], text=t, run=args.run))
+    json.dump(rows, open(rp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print(len(pages), "pages", len(rows), "rows in all,", sum(len(r["text"].split()) for r in rows), "tokens")
+
+
+def packet(args):
+    from PIL import Image, ImageDraw, ImageFont, ImageOps
+    mapping = page_numbers(args.map); names = [m["name"] for m in json.load(open(f"{args.run}/pages.json"))]
+    want = [int(x) for x in (args.numbers or "").split(",") if x] + [mapping[n] for n in (args.names or "").split(",") if n]
+    os.makedirs(args.out, exist_ok=True); f18 = ImageFont.truetype(FONT, 20); f16 = ImageFont.truetype(FONT, 17)
+    doubts = collections.defaultdict(list)
+    if args.editor:
+        rows = {r["id"]: r for r in json.load(open(args.editor_rows, encoding="utf-8"))}
+        for line in open(args.editor, encoding="utf-8"):
+            f = [x.strip() for x in line.rstrip("\n").split("\t")]
+            if len(f) >= 4 and f[0] in rows:
+                doubts[(rows[f[0]]["name"], rows[f[0]]["li"])].append(f)
+    index = []
+    for num in want:
+        for name in [n for n in names if mapping.get(n) == num]:
+            pid = f"page{num:03d}" + ("" if sum(1 for n in names if mapping.get(n) == num) == 1 else "_" + name[-1])
+            d = f"{args.out}/{pid}"; os.makedirs(f"{d}/rows", exist_ok=True)
+            pg = Image.open(f"{args.run}/pages/{name}.png").convert("L")
+            boxes = {l["line"]: l["bbox"] for l in json.load(open(f"{args.run}/lines/{name}.json"))["lines"]}
+            rc = json.load(open(f"{args.run}/readings_corrected/{name}.json", encoding="utf-8"))["lines"]
+            mk = json.load(open(f"{args.run}/readings_corrected_layout_marked/{name}.json", encoding="utf-8"))["lines"]
+            sv = json.load(open(f"{args.run}/readings_corrected_layout_survive/{name}.json", encoding="utf-8"))["lines"]
+            where = {}                                       # (row, word) -> (row of the running text it stands in, struck)
+            for l in mk:
+                toks = S.row_text(l).split(); src = l.get("layout_sources") or []
+                if len(src) == len(toks):
+                    for t, s in zip(toks, src):
+                        where[(s[1], s[2])] = (l["line"], t.startswith("~~"))
+            ed = collections.defaultdict(list)               # the editor's doubts, at the physical row of the first word
+            for li, l in enumerate(sv):
+                for f in doubts.get((name, li), []):
+                    toks = S.row_text(l).split(); src = l.get("layout_sources") or []
+                    pc = [core(t) for t in f[1].replace("^", " ").split() if core(t)]; cs = [core(t) for t in toks]; row = l["line"]
+                    for s0 in range(len(cs)):
+                        if pc and cs[s0] == pc[0] and len(src) == len(toks):
+                            row = src[s0][1]; break
+                    ed[row].append(f"'{f[1]}': {f[2]}" + (f", expected: {f[3]}" if f[3] not in ("-", "?", "") else "") + f" ({f[5] if len(f) > 5 else ''})")
+            ov = pg.copy(); dr = ImageDraw.Draw(ov)
+            for r, (x0, y0, x1, y1) in boxes.items():
+                dr.rectangle((x0, y0, x1, y1), outline=110, width=2); dr.text((max(0, x0 - 46), y0 + 4), f"r{r:02d}", fill=0, font=f18)
+            ov.resize((1400, int(ov.height * 1400 / ov.width)), Image.LANCZOS).save(f"{d}/overview.jpg", quality=85)
+            rows_ = []
+            with open(f"{d}/rows.tsv", "w", encoding="utf-8") as f:
+                f.write("row\tcurrent reading, words numbered\twhat was done with the row\teditor's doubts\n")
+                for l in rc:
+                    r = l["line"]
+                    if r not in boxes:
+                        continue
+                    toks = S.row_text(l).split(); out = []; moved = collections.defaultdict(list); struck = []
+                    for k, t in enumerate(toks, 1):
+                        w = where.get((r, k))
+                        if w and w[1]:
+                            struck.append(k)
+                        if w and w[0] != r:
+                            moved[w[0]].append(k)
+                        out.append(f"{k}:" + (f"~~{t}~~" if w and w[1] else t))
+                    note = []
+                    if struck:
+                        note.append(f"words {struck[0]}-{struck[-1]} taken as struck out" if len(struck) > 1 else f"word {struck[0]} taken as struck out")
+                    for tr, ks in moved.items():
+                        note.append(f"words {ks[0]}-{ks[-1]} taken as an insertion into r{tr:02d}" if len(ks) > 1 else f"word {ks[0]} taken as an insertion into r{tr:02d}")
+                    f.write(f"r{r:02d}\t{' '.join(out) if out else '(nothing read)'}\t{'; '.join(note)}\t{' || '.join(ed.get(r, []))}\n")
+                    rows_.append(r)
+            for s0 in range(0, len(rows_), 4):               # sheets of four rows
+                ims = []
+                for r in rows_[s0:s0 + 4]:
+                    x0, y0, x1, y1 = boxes[r]
+                    im = pg.crop((max(0, x0 - 12), max(0, y0 - 10), min(pg.width, x1 + 12), min(pg.height, y1 + 10)))
+                    sc = min(1.5, 1380 / im.width); ims.append((r, ImageOps.autocontrast(im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS), cutoff=1)))
+                can = Image.new("L", (1480, sum(im.height + 16 for _, im in ims) + 8), 255); dr = ImageDraw.Draw(can); y = 6
+                for r, im in ims:
+                    dr.text((6, y + im.height // 2 - 10), f"r{r:02d}", fill=0, font=f18); can.paste(im, (80, y)); dr.rectangle((78, y - 2, 81 + im.width, y + im.height + 1), outline=150, width=1); y += im.height + 16
+                can.save(f"{d}/sheet_{rows_[s0]:02d}-{rows_[min(s0 + 3, len(rows_) - 1)]:02d}.png")
+            for r in rows_:                                  # every row enlarged, in two overlapping halves
+                x0, y0, x1, y1 = boxes[r]; w = x1 - x0
+                for k, (u, v) in enumerate([(x0, x1)] if w < 700 else [(x0, x0 + int(w * 0.55)), (x0 + int(w * 0.45), x1)]):
+                    im = pg.crop((max(0, u - 12), max(0, y0 - 14), min(pg.width, v + 12), min(pg.height, y1 + 14)))
+                    sc = min(2.4, 1450 / im.width)
+                    ImageOps.autocontrast(im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS), cutoff=1).save(f"{d}/rows/r{r:02d}_{'ab'[k]}.png")
+            index.append(dict(pid=pid, name=name, number=num, rows=len(rows_), doubts=sum(len(v) for v in ed.values())))
+            print(pid, name, len(rows_), "rows,", index[-1]["doubts"], "editor's doubts")
+    GIX = json.load(open(f"{args.gallery}/index.json", encoding="utf-8")); cells = []     # the writer's frequent short words
+    for w in SIGLA:
+        ims = []
+        for f in GIX.get(w, [])[:2]:
+            g = Image.open(f"{args.gallery}/{f}").convert("L"); bb = g.point(lambda v: 255 if v > 70 else 0).getbbox()
+            g = ImageOps.invert(g.crop(bb) if bb else g); sc = min(1.8, 125 / max(g.width, 1), 88 / max(g.height, 1))
+            ims.append(g.resize((max(1, int(g.width * sc)), max(1, int(g.height * sc))), Image.LANCZOS))
+        if ims:
+            cells.append((w, ims))
+    CW, CH, per = 290, 130, 5
+    can = Image.new("L", (CW * per, CH * -(-len(cells) // per)), 255); dr = ImageDraw.Draw(can)
+    for i, (w, ims) in enumerate(cells):
+        x, y = (i % per) * CW, (i // per) * CH; dr.text((x + 6, y + 4), w, fill=0, font=f16); xx = x + 8
+        for e_ in ims:
+            can.paste(e_, (xx, y + 30)); xx += e_.width + 14
+        dr.rectangle((x, y, x + CW - 1, y + CH - 1), outline=200)
+    can.save(f"{args.out}/sigla.png")
+    brief = f"{HERE}/config/collation.md"
+    if os.path.exists(brief):
+        open(f"{args.out}/BRIEF.md", "w", encoding="utf-8").write(open(brief, encoding="utf-8").read())
+    json.dump(index, open(f"{args.out}_index.json", "w"), indent=1)
+
+
+# ---------------------------------------------------------------------------------------------- edits
+
+
+def base(name):
+    out = []
+    for l in json.load(open(f"{a.run}/readings_corrected_layout_marked/{name}.json", encoding="utf-8"))["lines"]:
+        toks = S.row_text(l).split(); src = l.get("layout_sources") or []
+        for i, t in enumerate(toks):
+            s = src[i] if len(src) == len(toks) else [name, l["line"], None]
+            st = t.startswith("~~")
+            out.append(dict(text=t.strip("~") if st else t, row=s[1], k=s[2], struck=st))
+    return out
+
+def read_edits(d):
+    E = collections.defaultdict(list)
+    for f in sorted(glob.glob(f"{d}/page*/edits.tsv")):
+        num = int(re.search(r"page(\d+)", f).group(1)); name = next(n for n in a.names if a.mapping.get(n) == num)
+        for ln, line in enumerate(open(f, encoding="utf-8")):
+            p = [x.strip() for x in line.rstrip("\n").split("\t")]
+            m = re.match(r"r(\d+)$", p[0]) if p else None
+            if not m or len(p) < 3:
+                continue
+            p += [""] * (6 - len(p))
+            try:
+                cert = int(float(re.sub(r"[^0-9.]", "", p[4]) or 0))
+            except ValueError:
+                cert = 0
+            E[name].append(dict(row=int(m.group(1)), op=p[1].lower(), where=p[2], text=p[3], cert=cert, seen=p[5], src=f"{os.path.basename(d)}/{os.path.basename(os.path.dirname(f))}:{ln + 1}"))
+    return E
+
+def new_toks(text, row):
+    """Tokens of an edit's text.  Text between ~~ and ~~ is struck-out writing (the notation of rows.tsv): it is kept
+    as struck tokens, so it is shown as such and never counted as text."""
+    out = []
+    for i, seg in enumerate(text.split("~~")):
+        out += [dict(text=t, row=row, k=None, struck=bool(i % 2), new=True) for t in re.findall(r"\$[^$]*\$|\S+", seg)]
+    return out
+
+def apply(tokens, edits):
+    T = [dict(t) for t in tokens]; skipped = []
+    def find(row, k):
+        for i, t in enumerate(T):
+            if t["row"] == row and t["k"] == k:
+                return i
+        return None
+    def after_index(row, k):
+        """index after which to insert: the token (row, k), followed by tokens already inserted there."""
+        if k == 0:
+            ix = [i for i, t in enumerate(T) if t["row"] == row and t["k"] is not None]
+            return (min(ix) - 1) if ix else None
+        i = find(row, k)
+        while i is None and k > 1:
+            k -= 1; i = find(row, k)
+        if i is None:
+            return None
+        while i + 1 < len(T) and T[i + 1].get("new") and T[i + 1]["row"] == row and T[i + 1].get("anchor") == (row, k):
+            i += 1
+        return i
+    for e in edits:
+        r, op = e["row"], e["op"]; ints = [int(x) for x in re.findall(r"\d+", e["where"])]
+        tgt = re.search(r"r(\d+)\s*[:,]\s*(\d+)", e["where"] if op == "new" else e["text"])
+        if op in ("keep",) or not ints and op != "new":
+            continue
+        if op == "insert":
+            i = after_index(r, ints[0])
+            if i is None:
+                skipped.append(e); continue
+            nt = new_toks(e["text"], r)
+            for t in nt:
+                t["anchor"] = (r, ints[0])
+            T[i + 1:i + 1] = nt
+        elif op == "new":
+            if not tgt:
+                skipped.append(e); continue
+            i = after_index(int(tgt.group(1)), int(tgt.group(2)))
+            if i is None:
+                skipped.append(e); continue
+            nt = new_toks(e["text"], int(tgt.group(1)))
+            for t in nt:
+                t["anchor"] = (int(tgt.group(1)), int(tgt.group(2)))
+            T[i + 1:i + 1] = nt
+        else:
+            ks = list(range(ints[0], (ints[1] if len(ints) > 1 and ints[1] >= ints[0] else ints[0]) + 1))
+            idx = [i for i in (find(r, k) for k in ks) if i is not None]
+            if not idx:
+                skipped.append(e); continue
+            if op == "delete":
+                for i in sorted(idx, reverse=True):
+                    del T[i]
+            elif op == "struck":
+                for i in idx:
+                    T[i]["struck"] = True
+            elif op == "valid":
+                for i in idx:
+                    T[i]["struck"] = False
+            elif op == "formula":
+                i = idx[0]; t = T[i]; f = e["text"] if e["text"].startswith("$") else f"${e['text']}$"
+                txt = t["text"].replace("¤", f" {f} ", 1) if "¤" in t["text"] else f
+                parts = re.findall(r"\$[^$]*\$|\S+", txt)
+                T[i:i + 1] = [dict(t, text=parts[0])] + [dict(text=x, row=r, k=None, struck=t["struck"], new=True, anchor=(r, t["k"])) for x in parts[1:]]
+            elif op == "replace":
+                first = min(idx); st = T[first]["struck"]; kk = T[first]["k"]
+                nt = new_toks(e["text"], r)
+                for t in nt:
+                    t["struck"] = st or t["struck"]; t["anchor"] = (r, kk)
+                if nt:
+                    nt[0]["k"] = kk; nt[0].pop("new", None)
+                for i in sorted(idx, reverse=True):
+                    del T[i]
+                T[first:first] = nt
+            elif op == "move":
+                if not tgt:
+                    skipped.append(e); continue
+                mv = [T[i] for i in sorted(idx)]
+                for i in sorted(idx, reverse=True):
+                    del T[i]
+                i = after_index(int(tgt.group(1)), int(tgt.group(2)))
+                if i is None:
+                    skipped.append(e); T.extend(mv); continue
+                T[i + 1:i + 1] = mv
+            else:
+                skipped.append(e)
+    return T, skipped
+
+def wordlist(T):
+    return S.words(" ".join(re.sub(r"\$[^$]*\$", "¤", t["text"]) for t in T if not t["struck"]))
+
+def block_pages(b):
+    k = a.nums.index(b); nxt = a.nums[k + 1] if k + 1 < len(a.nums) else b + 2
+    return sorted((n for n in a.names if a.mapping.get(n) is not None and b <= a.mapping[n] < max(nxt, b + 1)), key=lambda n: a.mapping[n])
+
+def errs(b, pagetoks, key="full"):
+    r = S.words(next(x for x in a.ref if x["page"] == b)["text"] if key == "full" else a.refnc[b])
+    hyp = [w for n in block_pages(b) for w in wordlist(pagetoks[n])]
+    return S.pieces(r, hyp, 2, 15)[0], len(r)
+
+def formulas(b, pagetoks, read_pages):
+    if str(b) not in a.fkey:
+        return None
+    R = []
+    for k_, t in a.fkey[str(b)]:
+        if k_ == "m":
+            n = fnorm(t)
+            if n:
+                R.append(("m", tuple(n), t))
+        else:
+            R += [("w", w, w) for w in S.words(t)]
+    H = []
+    for n in block_pages(b):
+        for t in pagetoks[n]:
+            if t["struck"]:
+                continue
+            for part in re.findall(r"\$[^$]*\$|[^$]+", t["text"]):
+                if part.startswith("$") and len(part) > 1:
+                    f = fnorm(part)
+                    if f:
+                        H.append(("m", tuple(f), part, n in read_pages))
+                else:
+                    for piece in re.split(r"(¤)", part):
+                        if piece == "¤":
+                            H.append(("m", ("¤",), "¤", n in read_pages))
+                        else:
+                            H += [("w", w, w, n in read_pages) for w in S.words(piece)]
+    c = lambda x, y: 2 if x[0] != y[0] else (0 if x[1] == y[1] else 1)
+    n_, m_ = len(R), len(H); D = [[0] * (m_ + 1)]
+    for i in range(1, n_ + 1):
+        row = [i] + [0] * m_
+        for j in range(1, m_ + 1):
+            row[j] = min(D[-1][j - 1] + c(R[i - 1], H[j - 1]), D[-1][j] + 1, row[j - 1] + 1)
+        D.append(row)
+    j = min(range(m_ + 1), key=lambda q: D[n_][q]); i = n_; pr = []
+    while i > 0:
+        if j > 0 and D[i][j] == D[i - 1][j - 1] + c(R[i - 1], H[j - 1]):
+            pr.append((i - 1, j - 1)); i -= 1; j -= 1
+        elif j > 0 and D[i][j] == D[i][j - 1] + 1:
+            pr.append((None, j - 1)); j -= 1
+        else:
+            pr.append((i - 1, None)); i -= 1
+    last = max([i for i, j in pr if i is not None and j is not None and H[j][3]] + [-1]); first = min([i for i, j in pr if i is not None and j is not None and H[j][3]] + [10 ** 9])
+    st = collections.Counter(); notes = []
+    for i, j in pr:
+        if i is not None and first <= i <= last and R[i][0] == "m":
+            st["n"] += 1
+            if j is not None and H[j][0] == "m" and H[j][1] != ("¤",):
+                d = dist(list(R[i][1]), list(H[j][1])); st["exact" if d == 0 else "off"] += 1
+                if d:
+                    notes.append(f"      TeX: {R[i][2]}  |  read: {H[j][2]}")
+            else:
+                st["unread"] += 1; notes.append(f"      TeX: {R[i][2]}  |  read: -")
+    return st, notes
+
+
+# ---------------------------------------------------------------------------------------------- commands
+
+def all_edits(dirs):
+    ED = collections.defaultdict(list)
+    for d in dirs:
+        for n, es in read_edits(d).items():
+            ED[n] += es
+    return ED
+
+
+def cmd_apply(args):
+    setup(args.run, args.map)
+    ED = all_edits(args.dirs.split(",")); os.makedirs(args.out, exist_ok=True)
+    for n, es in ED.items():
+        T, skipped = apply(base(n), [e for e in es if e["cert"] >= args.min])
+        json.dump(dict(page=n, min_certainty=args.min, edits=es, not_applicable=[e["src"] for e in skipped],
+                       tokens=[dict(text=t["text"], struck=t["struck"], row=t["row"], k=t["k"], new=bool(t.get("new"))) for t in T]),
+                  open(f"{args.out}/{n}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+        print(n, len(es), "edits,", sum(1 for e in es if e["cert"] >= args.min and e["op"] != "keep"), "applied,", len(skipped), "not applicable")
+
+
+def tally(b, ED, minc, verbose=False):
+    """One block: counts before and after (both keys), repairs and breaks of single edits, formulas."""
+    pg = block_pages(b); B0 = {n: base(n) for n in pg}; read = [n for n in pg if n in ED]; A = dict(B0); notes = []
+    for n in read:
+        A[n], _ = apply(B0[n], [e for e in ED[n] if e["cert"] >= minc])
+    e0, N = errs(b, B0); e1, _ = errs(b, A); c0, Nc = errs(b, B0, "nocancel"); c1, _ = errs(b, A, "nocancel")
+    fix = harm = 0; kinds = collections.defaultdict(collections.Counter)
+    for n in read:
+        for e in ED[n]:
+            if e["op"] == "keep" or e["cert"] < minc:
+                continue
+            one = dict(B0); one[n], _ = apply(B0[n], [e]); d = errs(b, one, "nocancel")[0] - c0
+            kinds[e["op"]]["repairs" if d < 0 else "breaks" if d > 0 else "no change in the count"] += 1
+            fix += -d if d < 0 else 0; harm += d if d > 0 else 0
+            if verbose and d:
+                notes.append(f"   [{'+' if d > 0 else ''}{d}] block {b} r{e['row']:02d} {e['op']} {e['where']} '{e['text'][:60]}' ({e['cert']}) {e['seen'][:90]}")
+    fs = formulas(b, A, set(read))
+    c = dict(e0=e0, e1=e1, N=N, c0=c0, c1=c1, Nc=Nc, fix=fix, harm=harm, pages=len(read), of=len(pg), fn=fs[0]["n"] if fs else 0, fx=fs[0]["exact"] if fs else 0,
+             foff=fs[0]["off"] if fs else 0, fun=fs[0]["unread"] if fs else 0, edits=sum(1 for n in read for e in ED[n] if e["op"] != "keep" and e["cert"] >= minc))
+    return c, kinds, notes + (fs[1] if verbose and fs else [])
+
+
+def line(tag, c):
+    return (f"{tag}: pages collated {c['pages']}; disagreements {c['e0']} -> {c['e1']} of {c['N']} ({100 * c['e0'] / max(c['N'], 1):.1f} % -> {100 * c['e1'] / max(c['N'], 1):.1f} %); "
+            f"key without cancelled words {c['c0']} -> {c['c1']} of {c['Nc']}; single edits repaired {c['fix']}, broken {c['harm']}; edits applied {c['edits']}; "
+            f"formulas {c['fx']} of {c['fn']} symbol for symbol, {c['foff']} off, {c['fun']} unread")
+
+
+def cmd_score(args):
+    blocks = [int(x) for x in args.blocks.split(",")]
+    setup(args.run, args.map, key=True); ED = all_edits(args.dirs.split(",")); tot = collections.Counter(); K = collections.defaultdict(collections.Counter)
+    for b in blocks:
+        c, kinds, notes = tally(b, ED, args.min, args.v); print(line(f"block {b}", c)); tot.update(c)
+        for k, v in kinds.items():
+            K[k].update(v)
+        if notes:
+            print("\n".join(notes))
+    print(line("ALL", tot))
+    for k, v in K.items():
+        print(f"   {k:8s}", dict(v))
+
+
+def cmd_score_plan(args):
+    """PLAN.json: {block: {run, map, pages}}.  Prints sums over groups of blocks only."""
+    plan = json.load(open(args.plan)); G = collections.defaultdict(collections.Counter); K = collections.defaultdict(collections.Counter)
+    key = None
+    for b, v in sorted(plan.items(), key=lambda x: int(x[0])):
+        setup(os.path.join(HERE, "data/ms1927", v["run"]), os.path.join(HERE, v["map"]))
+        if key is None:
+            key = answer_key()
+        a.ref, a.refnc, a.fkey = key; a.nums = [x["page"] for x in a.ref]
+        c, kinds, _ = tally(int(b), all_edits([d for d in args.dirs.split(",") if d]), args.min)
+        for g in (v.get("group", "blocks"), "all"):
+            G[g].update(c)
+        for k, x in kinds.items():
+            K[k].update(x)
+    for g, c in G.items():
+        print(line(g, c))
+    for k, v in K.items():
+        print(f"   {k:8s}", dict(v))
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    sub = ap.add_subparsers(dest="cmd", required=True); M = os.path.join(HERE, "annotations/ms1927/mapping.json")
+    p = sub.add_parser("editor-packet"); p.add_argument("run"); p.add_argument("out"); p.add_argument("--numbers"); p.add_argument("--names")
+    p.add_argument("--sub", default="readings_corrected_layout_survive"); p.add_argument("--map", default=M); p.add_argument("--append", action="store_true"); p.set_defaults(f=editor_packet)
+    p = sub.add_parser("packet"); p.add_argument("run"); p.add_argument("out"); p.add_argument("--numbers"); p.add_argument("--names"); p.add_argument("--editor"); p.add_argument("--editor-rows")
+    p.add_argument("--map", default=M); p.add_argument("--gallery", default=os.path.join(HERE, "data/ms1927/gallery")); p.set_defaults(f=packet)
+    p = sub.add_parser("apply"); p.add_argument("run"); p.add_argument("dirs"); p.add_argument("--out", required=True); p.add_argument("--min", type=int, default=60); p.add_argument("--map", default=M); p.set_defaults(f=cmd_apply)
+    p = sub.add_parser("score"); p.add_argument("run"); p.add_argument("dirs"); p.add_argument("--blocks", required=True); p.add_argument("--min", type=int, default=60)
+    p.add_argument("-v", action="store_true"); p.add_argument("--map", default=M); p.set_defaults(f=cmd_score)
+    p = sub.add_parser("score-plan"); p.add_argument("plan"); p.add_argument("dirs"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_score_plan)
+    args = ap.parse_args(); args.f(args)
+
+
+if __name__ == "__main__":
+    main()
