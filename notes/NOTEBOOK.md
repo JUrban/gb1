@@ -7961,3 +7961,51 @@ packets. One count of the entry above corrected in place: the doubtful capital s
 running text (the 79 counted the page files, where a formula can appear twice). Neither German K nor R is
 used anywhere in the supplied transcription source (both stand only in the list of macro definitions), so
 the transcription gives no hint which of the two the writer's hooked capital is.
+
+### 25 Dec 2026, 19:38: What is left after the second pass, and a blind adjudication of it (registered before the run)
+
+*Why.* The goal check says, rightly, that 12.9 % of the words still differ from the transcription and asks
+what can be done about the gaps. Before spending on any of them I took the remainder apart.
+
+*What the remainder is made of* (held-back blocks, after the second pass, key without cancelled words: 228
+of 1,812; counts only, by the scorer's own alignment): **142 places where a word stands against another
+word** (84 two different words, 42 the same stem with another ending, 16 one word a part of the other)
+and **86 words that one side has and the other lacks**. So five in eight of the differences are single
+words read differently, not passages missing or misplaced. On the development pages, where I may read them,
+the same kinds look like this (key || reading): "is || ist", "ster || stark", "be || bewährtesten",
+"verhältheit || vergleich", "lernheit || orientierung", "stückelos || zyklisches zb" (the key is a working
+draft and holds unresolved outlines spelled out), "neueren || neuen", "worte || wort", "unendliche ||
+unendlichen" (endings, which the script often does not write), and real differences of reading ("verpönen
+|| verwerfen", "rechte || richtige", "kam || kommt").
+
+*A check with data in hand, no new cost: can a second look rescue the collators' low-certainty readings?*
+Pages 12, 13, 16, 20 were collated twice. Of 32 edit lines the second collation gave below certainty 60,
+12 are also in the first collation's list; applying those 12 moves the count from 113 to 112 of 813, and
+applying all 32 leaves it at 113. **The listed doubts are not where the remainder is**; a pass over them
+is not worth its cost. They stay listed.
+
+*So the question that decides everything else: at the 142 places, who is right?* On the development
+blocks, before the second pass, judges who saw the ink and both words without knowing whose is whose chose
+the chain's word at 71 of 85 places of two different words (the key's at 13), and the true word at 55 of 60
+controls (the decoy once). That was a preference on pages the chain was built on. Now the same on the
+held-back blocks, after the second pass.
+
+*Design (H7).* `h7_build.py` (scratch; the H1 builder with the collated lists of the fifteen blocks as the
+reading): every place where the scorer pairs a word of the reading with a different word of the key (142),
+plus 40 controls (the reading equals the key and the recogniser's first reading had another word at the same
+place: the decoy), shuffled, sides swapped at random, 8 Opus judges with 22-23 sheets each (the row with its
+neighbours, labelled outlines of both words from the 1929/30 gallery, the brief of H1 unchanged). I see
+counts by kind and by group of blocks only; no place of these blocks is listed to me.
+
+*Expectation.* Controls: the true word at 85 % or more (if below 80 %, the judges cannot be used and the
+result is void). Two different words: the chain's word at 60 % or more of the decided places (it was 84 %
+on the development blocks; the second pass has since changed some of the chain's weakest places, so the
+places left may be harder). Endings: "the ink does not show which" at a third or more.
+
+*What follows from it.* The share where the judges take the key's word or neither is the estimate of the
+chain's real single-word errors among these places; with the 86 missing-or-surplus words counted fully
+against the chain it gives an upper estimate of the real error rate on the held-back blocks. If the key's
+word is taken at more than 40 % of the decided places: single words are still the chain's problem, and the
+next pass is aimed at the kind that fails most. If at 25 % or less: single words are at the level of the
+draft itself, and the remaining work is what no count shows (struck text, additions, capitals not on the
+sheets) and the comparison with the adviser's independent reading. In between: no conclusion, say so.
