@@ -4975,3 +4975,29 @@ applier as it is now (follows chains), answers of pages 1-9 as before, on the te
 block 10: Opus 431 / 252 on the later blocks (as read 653 / 476), block 10 44.  Expectation: at least two
 thirds of the gain in errors (505 or fewer on the later blocks); the chain over pages 11, 12, 15 is the
 hard part and I do not expect it to be found whole (block 12 above 120 errors).
+
+## Layout step with Sonnet readers: the pages yes, the links between pages no (07:38)
+
+Three Sonnet readers, same folders (fresh copies), instruction and brief as the Opus readers of the
+test: 138k, 102k and 115k tokens (81, 64, 65 tool calls; logs "outside paths: none").  Scored in a
+separate run folder (`data/ms1927/LAY_son`), answers of pages 1-9 as before, applier as it is now.
+
+| blocks | words | as read | Opus record | Sonnet record |
+|---|---|---|---|---|
+| six fresh blocks (13, 16, 78, 90, 91, 104) | 519 | 182 / 88 | 174 / 85 | 182 / 88 |
+| block 12 | 401 | 259 / 255 | 89 / 48 | 273 / 255 |
+| block 14 | 171 | 113 / 56 | 79 / 48 | 63 / 44 |
+| blocks 20, 21 | 329 | 99 / 77 | 89 / 71 | 94 / 71 |
+| the ten later blocks | 1,420 | 653 / 476 | 431 / 252 | 612 / 458 |
+| block 10 | 260 | 90 / 39 | 44 / 38 | 90 / 39 |
+
+Expectation: two thirds of the gain in errors (505 or fewer): **not met (612; 41 of Opus's 222)**; block
+12 above 120: yes, and it is 14 errors worse than as read.  The Sonnet reader of pages 10/11 saw the
+line over the fold and both reference signs and wrote them into the remarks and the marks, and did not
+record the block of page 11 as text for page 12; so the block of page 15 was put into a row that stays
+on page 11, and nothing reached page 12.  Within a page it is as good on blocks 14 (better: 63 against
+79) and 20 and finds nothing on 16, 78 and 21 where Opus found four errors each.  Tokens are the same
+as Opus's (355k against 361k), so the saving is the price per token only.  **The layout reader stays
+Opus.**  Two things to keep: readers differ on the same page (block 14), so a second record of pages
+with many entries may pay; and a record whose marks call for text that no entry supplies is detectably
+incomplete, which the applier could report.
