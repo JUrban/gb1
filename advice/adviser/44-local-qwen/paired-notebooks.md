@@ -118,3 +118,28 @@ without any manuscript files.
 cd advice/adviser/44-local-qwen
 python -B -m unittest -q test_paired_regions
 ```
+
+### Synthetic checks of the content counters
+
+[Content counters](paired_content.py) · [Checks](test_paired_content.py)
+
+These functions have no file interface. The eventual adapter must
+supply only the diplomatic text, disposition and confidence plus the
+two local layers and their status. Map every ancillary nontext role
+explicitly before use. Report unknown dispositions for resolution.
+No reader's notes or conjectures are needed. Check material with
+unsupported syntax separately. The excluded word counts are lexical
+runs present in the projection. The length of an illegible span is
+unknown. Component flags overlap, so use the `excluded` union when
+computing coverage. Parse each input region separately to avoid
+joining unmatched formula boundaries across two regions.
+
+The synthetic page includes a split, a merge, an additional region,
+a discard, a gap and cancellation together, two low-confidence
+regions, a fallback, and both kinds of one-sided blank. A separate
+edit-distance implementation agreed on all 961 short sequence pairs.
+
+```bash
+cd advice/adviser/44-local-qwen
+python -B -m unittest -q test_paired_regions test_paired_content
+```
