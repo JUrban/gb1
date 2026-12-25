@@ -29,3 +29,11 @@ sha256sum "$RANK/frozen.json" > "$RANK/answers.sha256"
 The optional pipeline interface for a fresh run is `python pipeline.py read --photos DIR --out NEW --rescore-gguf "$GGUF" --gguf-helper "$WORK/gguf-logprobs"`. The device default for this extra model is CPU, with 12 threads. Give `--gguf-layers 99` for full HIP offload only when the GPU has room. A running llama-server holds a separate copy. Give each configuration its own output directory. Successful ranking refreshes the optical positions of changed lines. The former Transformers path remains available, and no default changes. Transfer of the historical calibration to these scores is untested.
 
 The helper handles a maximum of 1,024 input tokens including the prefix and all but the final continuation token. The final token receives its probability from the preceding position. Longer inputs fail explicitly. The cache stores digests, token counts and summed probabilities, with model and helper hashes in `rank_gguf/reader.json`. The library build and driver version should also be recorded separately since a binary hash cannot identify a dynamically loaded library. Replay uses `htr.gguf.Scorer.replay` without executing the helper.
+
+[Evaluation](rank_score.py) first replays the projected candidates against the frozen digests, then checks the original beam order and scores and the reference archive. It needs no model or inference process.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_rank_score)
+python -B "$D/rank_score.py" --data "$DATA" --source "$RUN/readings" --out "$RANK"
+sha256sum -c "$RANK/answers.sha256"
+```
