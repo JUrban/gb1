@@ -28,8 +28,8 @@ astra-1927-v1,astra,astra-independent-v1,4877874,1927,diplomatic,,,parallel.md
 astra-1934-v1,astra,astra-independent-v1,4877874,1934,diplomatic,,,parallel.md
 a1-context-check,a1-fold0,optical.py,2a5ea52,1929-30,whole-line CTC actual and rotated,,q4-near q4-far,optical.md
 a1-insert-check,a1-fold0,optical.py,2a5ea52,1929-30,whole-line CTC one added word,,q4-near,collation.md
-q4-guide-text,qwen4-q5,h2/primer.py,57f9931,1929-30,notation examples as text,0,,h2/primer-plan.md
-q4-guide-illustrated,qwen4-q5,h2/primer.py,57f9931,1929-30,notation examples with matching handwriting,0,,h2/primer-plan.md
+q4-guide-text,qwen4-q5,h2/primer.py,57f9931,1929-30,notation examples as text,0,,h2/README.md
+q4-guide-illustrated,qwen4-q5,h2/primer.py,57f9931,1929-30,notation examples with matching handwriting,0,,h2/README.md
 q4-rank-cpu,qwen4-cpu-likelihood,rank_reader.py,70cd4dd,1929-30,all blind A1 candidates,,a1-dev,gguf-plan.md
 q4-h6-brief,qwen4-q5,h2/marked.py,0a0b9f9,1929-30,marked formulas with supplied words and positions,512,,h2/h6.md
 q4-h6-sheet,qwen4-q5,h2/marked.py,0a0b9f9,1929-30,marked formulas with supplied words and positions plus notation sheets,512,,h2/h6.md

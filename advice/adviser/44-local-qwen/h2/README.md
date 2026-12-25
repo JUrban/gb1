@@ -36,3 +36,55 @@ Among the 112 rows with at least one marked expression, the entire concatenated 
 **Failures.** The at-sign arm stopped and resumed twice. Two blank entries on one strip were retained and charged as individual errors. Two strips needed the single allowed retry. One exhausted it on 110.08. The enlarged arm had three blank entries including one on a scored row, and one exhausted retry on 111.11. Both failed rows have zero marked reference expressions. Their empty fallback can undercount extras. The failures remain in the reports. For the new arms, successful responses generated 6,153 and 6,049 tokens. The at-sign arm took about 229 seconds from first start to final freeze excluding the two pauses for handling exceptions, the enlarged run 276.2 seconds. Raw model replies were never repaired or regenerated to rescue a score.
 
 The other worker’s [97/113 result](https://github.com/JUrban/gb1/commit/cd0376c) used different material, a different reader, a different reference and its own alignment and normalisation procedure. It should be evaluated on its own terms. A comparison of reader quality needs common images, a common reference version, fixed symbol rules, and counts of output expressions as well as recovered ones.
+
+## The text examples helped more than the illustrated guide
+
+[Registered comparison](primer-plan.md) · [Reader](primer.py) · [Offline scorer](primer_score.py) · [Paired inputs and counts by page](primer-counts.json)
+
+For Alice, keep the guide treatments separate across readers. On these
+five development pages Qwen4 had to locate the expressions itself.
+Adding the picture of the five examples to their typed labels lost
+**13 exact expressions** and cost **307 more symbol edits**. It cut
+the extras from 75 to 45, but missed 15 more reference expressions.
+The illustrated guide failed all three expansion criteria.
+
+| Same 96 labelled rows | Exact / 125 | Emitted | Missing | Replaced | Extra | Symbol edits / 1,316 |
+|---|---:|---:|---:|---:|---:|---:|
+| Larger strips, previous run without examples | 22 | 350 | 11 | 92 | 236 | 762 |
+| Five text examples | 27 | 180 | 20 | 78 | 75 | 589 |
+| Same text plus example images | 14 | 135 | 35 | 76 | 45 | 896 |
+
+Against the previous run the text examples gained five exact expressions
+and cut 173 symbol edits. This is a useful candidate for a repeat. The
+older prompt also differs in instructions. Its earlier failed row
+111.11 had an empty reference and an empty fallback, which may have
+suppressed some extra guesses. The matched text and illustrated arms
+used identical words. Their only difference was the added image.
+
+The common formula normalizer gave 22, 27 and 14 exact in table order.
+Ignoring letter styles gave 24, 28 and 15. Thus the loss with pictures
+does not disappear on ignoring alphabets. Neither new arm emitted a
+whole guide expression verbatim after normalization. There were no
+blank or nonprinting entries in the new scored outputs. Fewer output
+expressions did not mean fewer symbols. The illustrated reader produced
+1,881 symbols on scored rows against 1,540 with text examples.
+
+| Page | Previous exact | Text exact | Illustrated exact |
+|---|---:|---:|---:|
+| 40 | 0 | 0 | 0 |
+| 73 | 4 | 7 | 6 |
+| 86 | 0 | 3 | 4 |
+| 110 | 14 | 11 | 4 |
+| 111 | 4 | 6 | 0 |
+
+All 234 new requests finished on the R9700 in 372.5 seconds with
+no retries or failures. Both arms include 117 target strips. The
+21 unlabelled strips on page 40 remain unscored in every presentation.
+The text arm produced 2,576 completion tokens, the illustrated arm
+2,902. The scorer replayed both arms and verified the older baseline.
+Run IDs are `q4-guide-text` and `q4-guide-illustrated`.
+
+The [same-row H6 comparison](h6.md) uses ten different examples,
+a different question and expert positions. The [automatic position
+check](optical-plan.md) uses A1 predictions. Neither result enters the
+table above.
