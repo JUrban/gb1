@@ -7510,3 +7510,55 @@ more.  *Rule.*  If B is at least 10 points above A symbol for symbol and has at 
 alphabet-only differences, the sheet goes into the collation packet for every further page and the pages
 already collated get their formula rows read again with it; otherwise the sheet is dropped and the edition
 says that the alphabet of capitals in its formulas is not to be relied on.  Cost expected: about 250k tokens.
+
+## H6 result: the readers do not confuse the alphabets on 1929/30 rows; they did on 1927 pages 12 to 16, and a judge with the sheet sides with the transcription (18:23)
+
+Four Opus readers, 264,757 tokens, logs clean.  76 formulas of 46 rows (1929/30 pages 17, 23, 30, 41, 63, 65):
+
+| | symbol for symbol | differ only in the alphabet of a letter | differ otherwise | unread |
+|---|---|---|---|---|
+| A: brief only | 67 (88 %) | 0 | 9 | 0 |
+| B: brief + sheet of ten typed rows | 69 (91 %) | 0 | 7 | 0 |
+
+Formula by formula: 67 right in both, 2 right only with the sheet, 7 different in both, none right only
+without it.  My expectation for A (about 60 %, the rest in the alphabet) was wrong: there is not one
+alphabet-only difference in 152 readings.  By the registered rule (B at least 10 points above A, half the
+alphabet-only differences) the sheet has not earned its place.  I looked at the 16 differences (training
+pages): four are real misreadings (a German E read as S, B or plain C; two index letters), the others are
+typing conventions or the edge of the frame (a closing bracket the key lacks and the reader has, and the
+reverse; a bare bar; slanted strokes typed as `/`; an inference figure typed whole where the key has one
+line).  So on this writer's logic formulas an Opus reader given the row and its words is right about nine
+times in ten, and about 95 times in 100 when typing conventions are set aside.
+
+**Then why 30 alphabet-only differences off development?**  Counts of capitals per block (key | collators):
+block 12: 7 plain | 7 German; block 13: 32 plain | 37 German, 3 plain; block 16: 9 plain | 24 German;
+block 14: 7 plain | 9 plain; in the later blocks both alphabets on both sides.  Two different collators
+(pages 12-13 and page 16) typed German where the key has plain M, N, E.  Either the draft key types German
+letters plain there, or both collators took an ornate Latin hand for the German one.  A blind judge decided
+(Opus, 57,456 tokens, log clean): given the two sheets of H6 (both alphabets with their typed forms) and the
+row sheets of pages 12, 13, 16 that hold those formulas (32 rows chosen by script from the collators' edit
+lists; the judge was not told what anybody had typed; I see counts only), for every capital in a formula:
+**65 plain, 0 German, 8 unsure** (the unsure: 5 E, 3 M that are struck or cramped; certainty of the plain
+ones about 70, and the judge notes that all M and all N are of one form, so these are two judgements, not
+62).  M and N do not occur on the sheets; the judge went by the manner of the hand.
+
+So the key stands and the collators were wrong, and wrong in the way the sheet is meant to prevent: on a page
+that shows only one of the two alphabets a reader has nothing to compare with, while every target page of
+H6 shows both (which is why H6 could not see the problem: a flaw of my design, the pages were chosen for
+having many German capitals).  Arm A of H6 also had a sentence the collation brief lacks ("The writer uses
+more than one alphabet … type each letter in the alphabet it is written in").
+
+**Decision, and where it departs from the registered rule.**  The rule says drop the sheet.  I keep it,
+on three grounds stated so that they can be disputed: it did no harm in H6 (69 against 67); it costs two
+images in a packet of sixty; and the one judge who had it decided the case the collators got wrong.  That is
+an argument, not a measurement, so the measurement is registered now:
+
+*Test.*  Pages 12, 13, 16, 20 (the pages of collators 1 and 3) are collated again by two new Opus collators
+with packet v2 = the same packet plus the two sheets and `notation.md`, and the brief plus a paragraph on
+the sheets (the editor's doubts as before).  Counts only, same scorer.  *Before (v1):* blocks 12, 13, 16,
+20 together: words 138 → 118 of 813 (key without cancelled words 130 → 110), repaired 22, broken 3;
+formulas 31 of 82 symbol for symbol, 28 more differ only in the alphabet, 9 otherwise, 14 unread.  *Expectation:*
+alphabet-only differences fall from 28 to 5 or fewer; words end within 8 of the v1 result (this is also the
+first measurement of how far two collations of the same pages agree).  *Rule:* if alphabet-only differences
+at least halve and the word count is not worse by more than 8, v2 is the packet for all further pages;
+otherwise v1 stays and the edition says the alphabet of capitals is unreliable.  About 270k tokens.

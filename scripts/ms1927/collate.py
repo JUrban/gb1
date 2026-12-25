@@ -4,7 +4,9 @@ reading row by row against the enlarged photograph (layout, passed-over words, f
 
     collate.py editor-packet RUN OUT (--numbers 1-11 | --names A,B) [--sub SUB] [--map M] [--append]
     collate.py packet RUN OUT (--numbers 3,7 | --names A,B) [--editor PLACES.tsv --editor-rows ROWS.json] [--map M] [--gallery G]
+                      [--notation config/notation]
     collate.py apply RUN DIR[,DIR...] --out OUT_DIR [--min 60] [--map M]
+    collate.py edition RUN EDITION_DIR --applied OUT_DIR [--note FILE]     (page files of a published folder get the collated text)
     collate.py score RUN DIR[,DIR...] --blocks 3,4,7,8 [--min 60] [-v] [--map M]          (evaluator: opens the answer key)
     collate.py score-plan PLAN.json DIR[,DIR...] [--min 60]                             (evaluator: counts only, no word printed)
 
@@ -202,7 +204,13 @@ def packet(args):
     can.save(f"{args.out}/sigla.png")
     brief = f"{HERE}/config/collation.md"
     if os.path.exists(brief):
-        open(f"{args.out}/BRIEF.md", "w", encoding="utf-8").write(open(brief, encoding="utf-8").read())
+        text = open(brief, encoding="utf-8").read()
+        if args.notation:                                    # sheets of typed example rows of the same writer
+            import shutil
+            for f in ("notation_1.png", "notation_2.png", "notation.md"):
+                shutil.copy(f"{args.notation}/{f}", args.out)
+            text += open(f"{HERE}/config/collation_notation.md", encoding="utf-8").read()
+        open(f"{args.out}/BRIEF.md", "w", encoding="utf-8").write(text)
     json.dump(index, open(f"{args.out}_index.json", "w"), indent=1)
 
 
@@ -216,7 +224,7 @@ def base(name):
         for i, t in enumerate(toks):
             s = src[i] if len(src) == len(toks) else [name, l["line"], None]
             st = t.startswith("~~")
-            out.append(dict(text=t.strip("~") if st else t, row=s[1], k=s[2], struck=st))
+            out.append(dict(text=t.strip("~") if st else t, row=s[1], k=s[2], struck=st, pg=s[0]))
     return out
 
 def read_edits(d):
@@ -248,12 +256,12 @@ def page_rows(name):
     return {l["line"] for l in json.load(open(f"{a.run}/lines/{name}.json"))["lines"]}
 
 
-def new_toks(text, row):
+def new_toks(text, row, cert=None):
     """Tokens of an edit's text.  Text between ~~ and ~~ is struck-out writing (the notation of rows.tsv): it is kept
     as struck tokens, so it is shown as such and never counted as text."""
     out = []
     for i, seg in enumerate(text.split("~~")):
-        out += [dict(text=t, row=row, k=None, struck=bool(i % 2), new=True) for t in re.findall(r"\$[^$]*\$|\S+", seg)]
+        out += [dict(text=t, row=row, k=None, struck=bool(i % 2), new=True, cert=cert) for t in re.findall(r"\$[^$]*\$|\S+", seg)]
     return out
 
 def apply(tokens, edits, rows=()):
@@ -292,7 +300,7 @@ def apply(tokens, edits, rows=()):
             i = after_index(r, ints[0])
             if i is None:
                 skipped.append(e); continue
-            nt = new_toks(e["text"], r)
+            nt = new_toks(e["text"], r, e["cert"])
             for t in nt:
                 t["anchor"] = (r, ints[0])
             T[i + 1:i + 1] = nt
@@ -302,7 +310,7 @@ def apply(tokens, edits, rows=()):
             i = after_index(int(tgt.group(1)), int(tgt.group(2)))
             if i is None:
                 skipped.append(e); continue
-            nt = new_toks(e["text"], int(tgt.group(1)))
+            nt = new_toks(e["text"], int(tgt.group(1)), e["cert"])
             for t in nt:
                 t["anchor"] = (int(tgt.group(1)), int(tgt.group(2)))
             T[i + 1:i + 1] = nt
@@ -311,7 +319,7 @@ def apply(tokens, edits, rows=()):
             idx = [i for i in (find(r, k) for k in ks) if i is not None]
             if not idx and op == "formula" and r in rows and not any(t["row"] == r for t in T) and T:      # a formula row nobody had read
                 i = after_index(r, 0); f = e["text"] if e["text"].startswith("$") else f"${e['text']}$"
-                T[i + 1:i + 1] = [dict(text=x, row=r, k=None, struck=False, new=True, anchor=(r, 0)) for x in re.findall(r"\$[^$]*\$|\S+", f)]
+                T[i + 1:i + 1] = [dict(text=x, row=r, k=None, struck=False, new=True, anchor=(r, 0), cert=e["cert"]) for x in re.findall(r"\$[^$]*\$|\S+", f)]
                 continue
             if not idx:
                 skipped.append(e); continue
@@ -320,18 +328,18 @@ def apply(tokens, edits, rows=()):
                     del T[i]
             elif op == "struck":
                 for i in idx:
-                    T[i]["struck"] = True
+                    T[i]["struck"] = True; T[i]["by"] = "struck"
             elif op == "valid":
                 for i in idx:
-                    T[i]["struck"] = False
+                    T[i]["struck"] = False; T[i]["by"] = "valid"
             elif op == "formula":
                 i = idx[0]; t = T[i]; f = e["text"] if e["text"].startswith("$") else f"${e['text']}$"
                 txt = t["text"].replace("¤", f" {f} ", 1) if "¤" in t["text"] else f
                 parts = re.findall(r"\$[^$]*\$|\S+", txt)
-                T[i:i + 1] = [dict(t, text=parts[0])] + [dict(text=x, row=r, k=None, struck=t["struck"], new=True, anchor=(r, t["k"])) for x in parts[1:]]
+                T[i:i + 1] = [dict(t, text=parts[0], cert=e["cert"])] + [dict(text=x, row=r, k=None, struck=t["struck"], new=True, anchor=(r, t["k"]), cert=e["cert"]) for x in parts[1:]]
             elif op == "replace":
                 first = min(idx); st = T[first]["struck"]; kk = T[first]["k"]
-                nt = new_toks(e["text"], r)
+                nt = new_toks(e["text"], r, e["cert"])
                 for t in nt:
                     t["struck"] = st or t["struck"]; t["anchor"] = (r, kk)
                 if nt:
@@ -343,7 +351,7 @@ def apply(tokens, edits, rows=()):
                 if not tgt:
                     skipped.append(e); continue
                 before_move = T.copy()
-                mv = [T[i] for i in sorted(idx)]
+                mv = [dict(T[i], by="move") for i in sorted(idx)]
                 for i in sorted(idx, reverse=True):
                     del T[i]
                 i = after_index(int(tgt.group(1)), int(tgt.group(2)))
@@ -474,7 +482,9 @@ def cmd_apply(args):
     for n, es in ED.items():
         T, skipped = apply(base(n), [e for e in es if e["cert"] >= args.min], page_rows(n))
         json.dump(dict(page=n, min_certainty=args.min, edits=es, not_applicable=[e["src"] for e in skipped],
-                       tokens=[dict(text=t["text"], struck=t["struck"], row=t["row"], k=t["k"], new=bool(t.get("new"))) for t in T]),
+                       run=os.path.basename(os.path.abspath(args.run)),
+                       tokens=[{k: v for k, v in dict(text=t["text"], struck=t["struck"], row=t["row"], k=t["k"], pg=t.get("pg"), new=bool(t.get("new")), cert=t.get("cert"), by=t.get("by")).items()
+                                if v not in (None, False) or k in ("text", "struck", "row", "k")} for t in T]),
                   open(f"{args.out}/{n}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
         print(n, len(es), "edits,", sum(1 for e in es if e["cert"] >= args.min and e["op"] != "keep"), "applied,", len(skipped), "not applicable")
 
@@ -546,14 +556,117 @@ def cmd_score_plan(args):
         print(f"   {k:8s}", dict(v))
 
 
+RT_MARK = "## Running German text"
+CO_MARK = "## Collated against the photograph"
+NOTE_TAG = "> **Collated against the photograph"
+WHAT = dict(insert="added", delete="taken out", replace="read differently", struck="struck out on the paper", valid="not struck out on the paper", formula="formula read",
+            move="moved", new="added", keep="checked and left")
+
+
+def collated_text(tokens, word_at):
+    """The running text of a collated page.  A word of the earlier reading keeps its mark; a word or formula from the
+    collator is printed plain from certainty 80, as `[…?]` below; an outline seen and not read is ⟨…⟩."""
+    from edition import machine
+    parts = []
+    for t in tokens:
+        if t["struck"]:
+            continue
+        x = t["text"]
+        if t.get("cert") is not None:
+            sure = t["cert"] >= 80
+            if x.startswith("$"):
+                piece = x if sure else f"[{x} ?]"
+            elif not x.strip("?.,;:!()"):
+                piece = "⟨…⟩"
+            else:
+                piece = machine.cased(x) if sure else f"[{machine.cased(x)}?]"
+        else:
+            w = word_at(t)
+            piece = machine.for_translation([w]) if w is not None else ("¤" if x == "¤" else machine.cased(x))
+        if piece and not (piece == "⟨…⟩" and parts and parts[-1] == "⟨…⟩"):
+            parts.append(piece)
+    return re.sub(r"\s+([,.;:!?)“])", r"\1", " ".join(parts))
+
+
+def cmd_edition(args):
+    """Carry the pages of APPLIED (collate.py apply) into the published folder DIR: every such page of DIR/pages.json
+    gets a section that lists what the collator did, and its running text is replaced by the collated one."""
+    sys.path.insert(0, HERE)
+    import pipeline
+    from edition import machine
+    cal = machine.calibration(pipeline.defaults()["calibration"]); run = os.path.basename(os.path.abspath(args.run))
+    note = open(args.note, encoding="utf-8").read().strip() if args.note else ""
+    pages = json.load(open(f"{args.dir}/pages.json")); rows_of = {}; n = 0
+
+    def marks(pg):
+        if pg not in rows_of:
+            rows, bp = {}, f"{args.run}/readings_corrected/{pg}.json"
+            R = json.load(open(bp, encoding="utf-8")) if os.path.exists(bp) else {"lines": []}
+            for l in R["lines"]:
+                l["_heldout"] = R.get("heldout")
+                toks, c = S.row_text(l).split(), l.get("corrected") or {}
+                ws = machine.words_of(l, cal) if (c.get("words") or (not c and l.get("nbest"))) else None
+                rows[l["line"]] = ws if ws is not None and [w["tok"] for w in ws] == toks else [dict(tok=t, cls="M") for t in toks]
+            rows_of[pg] = rows
+        return rows_of[pg]
+
+    for e in pages:
+        ap = f"{args.applied}/{e['name']}.json"
+        if e.get("run") != run or not os.path.exists(ap):
+            continue
+        A = json.load(open(ap, encoding="utf-8"))
+        assert A.get("run", run) == run, f"{ap} was made from run {A.get('run')}"
+
+        def word_at(t, name=e["name"]):
+            ws = marks(t.get("pg") or name).get(t["row"]) or []
+            w = ws[t["k"] - 1] if t.get("k") and 0 < t["k"] <= len(ws) else None
+            return w if w is not None and w["tok"] == t["text"] else None
+
+        text = collated_text(A["tokens"], word_at)
+        na = set(A.get("not_applicable", [])); mn = A.get("min_certainty", 60); cnt = collections.Counter(); table = []
+        for ed in A["edits"]:
+            st = "left as it was" if ed["op"] == "keep" else "could not be placed" if ed["src"] in na else "doubt only, not applied" if ed["cert"] < mn else "applied"
+            cnt[(ed["op"], st)] += 1
+            cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
+            table.append(f"| l{ed['row']:02d} | {WHAT.get(ed['op'], ed['op'])} | {cell(ed['where'])} | {cell(ed['text']) if ed['text'] else ''} | {ed['cert']} | {cell(ed['seen'])} | {st} |")
+        applied = sum(v for (op, st), v in cnt.items() if st == "applied"); fm = cnt[("formula", "applied")]
+        left = sum(1 for t in A["tokens"] if not t["struck"] and "¤" in t["text"])
+        sec = [f"{CO_MARK} (editor and collator passes)", "",
+               f"A reader of the text alone listed the places that cannot be right as they stand; a second reader then went through every row of this page with the enlarged photograph, "
+               f"the reading and those doubts, and wrote down what the paper shows otherwise (`scripts/ms1927/collate.py`, `config/editor.md`, `config/collation.md`).  "
+               f"{applied} changes were applied, {fm} of them formulas read in place of a formula mark" + (f"; {left} formula marks are left unread" if left else "") + ".  "
+               f"Changes below certainty {mn} are listed as doubts and not applied.  Rows and word positions are those of the list at the top of this page (`r08:13` in a target is word 13 of row l08).", "",
+               "| row | what | where | text | certainty | what the collator saw | |", "|---|---|---|---|---|---|---|"] + table + [""]
+        path = f"{args.dir}/{e['file']}"; doc = open(path, encoding="utf-8").read()
+        head = doc[:doc.index(RT_MARK)]
+        if CO_MARK in head:
+            head = head[:head.index(CO_MARK)]
+        if note and NOTE_TAG not in head:                       # one more paragraph in the statement on top of the page
+            lines = head.split("\n"); last = max(i for i, ln in enumerate(lines[:12]) if ln.startswith(">"))
+            lines[last + 1:last + 1] = ["> " + ln if ln.strip() else ">" for ln in note.split("\n")]
+            head = "\n".join(lines)
+        tail = [f"{RT_MARK} (machine reading, collated against the photograph; unreliable words left out as ⟨…⟩)", "",
+                "In the writer's order, with the collator's changes of the section above: formulas as the collator typed them (`$…$`, LaTeX), `¤` for a formula not read, "
+                "`[…?]` for a word or formula read with less certainty, struck-out text left out.", "", text, ""]
+        open(path, "w", encoding="utf-8").write(head.rstrip("\n") + "\n\n" + "\n".join(sec) + "\n" + "\n".join(tail))
+        e["collated"] = dict(applied=applied, formulas=fm, formula_marks_left=left, doubts=sum(v for (op, st), v in cnt.items() if st == "doubt only, not applied"),
+                             not_placed=sum(v for (op, st), v in cnt.items() if st == "could not be placed"))
+        e["words"] = len(text.split()); n += 1
+        print(f"{e['file']}: {applied} changes applied ({fm} formulas), {e['collated']['doubts']} doubts, {left} formula marks left")
+    json.dump(pages, open(f"{args.dir}/pages.json", "w"), indent=1, ensure_ascii=False)
+    print(n, "pages of", args.dir, "carry the collated text")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True); M = os.path.join(HERE, "annotations/ms1927/mapping.json")
     p = sub.add_parser("editor-packet"); p.add_argument("run"); p.add_argument("out"); p.add_argument("--numbers"); p.add_argument("--names")
     p.add_argument("--sub", default="readings_corrected_layout_survive"); p.add_argument("--map", default=M); p.add_argument("--append", action="store_true"); p.set_defaults(f=editor_packet)
     p = sub.add_parser("packet"); p.add_argument("run"); p.add_argument("out"); p.add_argument("--numbers"); p.add_argument("--names"); p.add_argument("--editor"); p.add_argument("--editor-rows")
-    p.add_argument("--map", default=M); p.add_argument("--gallery", default=os.path.join(HERE, "data/ms1927/gallery")); p.set_defaults(f=packet)
+    p.add_argument("--map", default=M); p.add_argument("--gallery", default=os.path.join(HERE, "data/ms1927/gallery"))
+    p.add_argument("--notation", help="folder with notation_1.png, notation_2.png, notation.md (config/notation): added to the packet with a paragraph of the brief"); p.set_defaults(f=packet)
     p = sub.add_parser("apply"); p.add_argument("run"); p.add_argument("dirs"); p.add_argument("--out", required=True); p.add_argument("--min", type=int, default=60); p.add_argument("--map", default=M); p.set_defaults(f=cmd_apply)
+    p = sub.add_parser("edition"); p.add_argument("run"); p.add_argument("dir"); p.add_argument("--applied", required=True); p.add_argument("--note"); p.set_defaults(f=cmd_edition)
     p = sub.add_parser("score"); p.add_argument("run"); p.add_argument("dirs"); p.add_argument("--blocks", required=True); p.add_argument("--min", type=int, default=60)
     p.add_argument("-v", action="store_true"); p.add_argument("--map", default=M); p.set_defaults(f=cmd_score)
     p = sub.add_parser("score-plan"); p.add_argument("plan"); p.add_argument("dirs"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_score_plan)
