@@ -5989,3 +5989,37 @@ That the vote beats the best single record by more than 10 I hold unlikely (one 
 **Rule.**  Two more layout readers and the vote enter the chain only if the primary vote is 15 or
 more below O2, the record the chain has anyway.  Otherwise one record stays, and rows on which the
 records disagree are kept as the candidate for marking layout as uncertain in the edition.
+
+## Result: a vote over three layout records is worse than the chain's own record (10:39)
+
+`S/layout_vote.py`, rule as fixed at 10:36, run once.  The three records carried to the chain's final
+reading of the nine pages, cut to those pages; repaired reference (O1 was 270 before the repair).
+
+| record applied to the final reading | six blocks, errors / not found | per block 12 13 14 16 20 21 | block 10 | struck removed |
+|---|---|---|---|---|
+| O1: Opus, shown a corrected reading | 268 / 141 | 72 41 70 17 48 20 | 42 | 240 |
+| **O2: Opus, shown the first reading** (the chain's own) | **232 / 123** | 70 41 32 17 48 24 | 45 | **202** |
+| S: Sonnet | 452 / 349 | 259 41 49 25 50 28 | 88 | 441 |
+| vote, O2 where no two agree (primary) | 250 / 131 | 70 41 50 17 48 24 | 45 | 221 |
+| vote, strict | 273 / 144 | 70 41 70 17 51 24 | 45 | 244 |
+
+The records agree on 34 moves; 5, 6 and 8 moves stand in one record only (O2, O1, S); 24 rows are
+struck as a whole by two records or more, and 4 struck words stand in one record only.
+
+* **Expectation for the vote (within 10 of the best single record): missed, it is 18 worse.  Rule
+  (15 or more below O2): not met; one record stays.**  The whole difference is block 14: on the page
+  where three insertions meet, O1 and the Sonnet record agree on a placement that the transcription
+  does not have, and outvote the record that has it (32 errors with O2, 50 with the vote, 70 with O1).
+  A majority of readers is not evidence at such a junction; what O2 has there and the others lack is
+  not something a count of records can find.
+* O2 245 to 258 expected: it is better, 232.  S 265 to 290 expected: 452, and that expectation was a
+  slip of mine: the Sonnet record has no links between pages (in the report since 24 Dec), so blocks
+  10 and 12 stay unassembled; inside pages it is comparable (blocks 13 to 21: 193 against 198 for O1).
+* **By-product, the figure for the chain as it is shipped.**  The order adopted at 08:20 makes the
+  layout record from the first reading; that record is O2.  With it the final reading of the six
+  blocks has 232 errors of 1,110 words (20.9 %), 202 without struck words (18.2 %), against 268 and
+  240 with the record made on a corrected reading.  One reservation: in this run the text reader
+  was given the rows in the order of O1's record; a run with O2 at every stage has not been made
+  (700k tokens), so 232 mixes the two.
+* What stays of the idea: the 19 moves that only one record has are places where layout is uncertain;
+  they can be marked as such in an edition.  Not built.

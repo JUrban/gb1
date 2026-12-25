@@ -82,7 +82,9 @@ Working notes with every experiment, dead end and decision are in
 * **The complete chain on pages it was not developed on** (`reports/ms1927.md`, 2c).  Nine later pages of
   the 1927 notebook, the chain in its present order (layout record, text pass in the writer's order,
   image pass on every row): word errors 58 % at first reading → 24 %, 22 % without struck words (the
-  development pages 1-10 stand at 16 and 15 %).  The image pass took 329 → 270 errors, as expected
+  development pages 1-10 stand at 16 and 15 %); with the layout record that this order itself produces,
+  made from the recogniser's first reading, 21 and 18 %.  A majority vote over three layout records is
+  worse than that one record.  The image pass took 329 → 270 errors, as expected
   beforehand; a rule for giving it only the doubtful rows, chosen on the development pages, did no
   better than random rows on these and was dropped.
 * Every machine-read word carries a probability that follows from its history (kept from the
