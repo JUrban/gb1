@@ -5329,3 +5329,25 @@ better than none (20 to 25 units on seven pages), which agrees with the scores. 
 records it differs by 4 units and prefers the *old* one, on pages 14 and 15 by 6 units, where the
 transcription prefers the new one by 28 errors.  Two plausible orders of noisy text are beyond a
 trigram; it is no arbiter between records.  Not pursued.
+
+## Preparation for the label-quality question: the recogniser's own confident rows are poor labels (08:25)
+
+If X1p (training on the chain's readings of pages 1-11, 10.7 % label word errors) helps, the cheapest
+continuation would be labels that cost no reader: rows of the 96 other page images that the recogniser
+itself is sure of.  Checked what such labels would be worth before planning anything (scratch script
+`conf_rows.py`; first reading of arm C against the 180 aligned rows of pages 1-11 that have three or
+more words; word probabilities from the 1929/30 calibration):
+
+| rule on a row's words | aligned rows that pass | label word errors | rows it would give on pages 12-107 |
+|---|---|---|---|
+| every row | 180 | 26.8 % | 1,627 (16,167 words) |
+| mean probability 0.80 or more | 69 | 21.4 % | 600 (6,787 words) |
+| every word 0.60 or more | 8 | 13.6 % | 109 (774 words) |
+| every word 0.80 or more | 0 | - | 22 |
+
+The filter hardly purifies: whole rows in which every word is safe are rare (a row has ten words and
+one doubtful word is enough), and a mean lets the wrong words through.  Single words of class H are 87 %
+right on this notebook (report, section 3c) and are the short frequent words the recogniser reads well
+anyway.  So a no-reader variant would train on labels with 13 to 21 % errors that are the model's own
+mistakes; I do not queue it.  If self-training is to be extended, the labels have to come from the
+reading passes (text pass alone: one reader, 16k tokens a page), on pages that are not scored.
