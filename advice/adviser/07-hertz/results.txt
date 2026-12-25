@@ -1,0 +1,57 @@
+39, true indices 0..4, arrows indexed by conclusion
+prefix rule k=1..4 true consequent, k=5 false, k=6..12 false antecedent
+indices of broken prefix rules [5]
+depth 1, 3 points, 3 explicit independence witnesses. Closure checked.
+depth 2, 5 points, 7 explicit independence witnesses. Closure checked.
+depth 3, 9 points, 15 explicit independence witnesses. Closure checked.
+  (0, 1) -> 1/2    1/2 -> 1
+  (0, 1/2) -> 1/4    1/4 -> 1/2
+  (1/2, 1) -> 3/4    3/4 -> 1
+  (0, 1/4) -> 1/8    1/8 -> 1/4
+  (1/4, 1/2) -> 3/8    3/8 -> 1/2
+  (1/2, 3/4) -> 5/8    5/8 -> 3/4
+  (3/4, 1) -> 7/8    7/8 -> 1
+Single change at 40.04 keeps closure but makes the 1/2 gate redundant.
+1440 proposals, 1440 give the right closure, 3 also independent
+Conditioning on 40.03 leaves 720 candidates, same three survivors
+Allowed extra premises by position among survivors
+  1/2: ['1']
+  1/4: ['1/2']
+  3/4: ['1']
+  1/8: ['1/4']
+  3/8: ['1', '1/2', '3/4']
+  5/8: ['3/4']
+  7/8: ['1']
+depth 4, 17 points, 31 explicit independence witnesses. Closure checked.
+depth 5, 33 points, 63 explicit independence witnesses. Closure checked.
+n=1 total with source 0, also transitive 0, instead with 4-variable condition 0
+n=2 total with source 2, also transitive 2, instead with 4-variable condition 0
+n=3 total with source 78, also transitive 33, instead with 4-variable condition 0
+n=4 total with source 9122, also transitive 804, instead with 4-variable condition 0
+wfabc failures by formula, first counterexample {'II3': (24, [('wab', 'f')]), 'III3': (0, []), 'D1': (6, [('abc', 'f')]), 'D2': (6, [('abc', 'a')])}
+wfab failures by formula, first counterexample {'II3': (6, [('wab', 'f')]), 'III3': (0, []), 'D1': (0, []), 'D2': (0, [])}
+44 replace s, get fgkruvw -> s
+44 replace r, get fgkuvw -> s
+44 replace uvwk, get abcdfgi -> s
+44 replace f, get abcdghi -> s
+121 addition first counterexample none on the tested inputs
+121 multiplication first counterexample [(0, 0)]
+121 identity first counterexample [(1, 0)]
+121 constant first counterexample [(0, 0)]
+k=1: 1 strict partial orders, 0 extensions checked
+k=2: 3 strict partial orders, 1 extensions checked
+k=3: 19 strict partial orders, 13 extensions checked
+k=4: 219 strict partial orders, 219 extensions checked
+86.05 first index 1: fails on 0 transitive relations if loops allowed
+86.05 first index 2: fails on 4 transitive relations if loops allowed
+fold0 26 pages 186 rows 1076 tokens [327, 205, 155]
+fold1 20 pages 165 rows 1078 tokens [303, 204, 175]
+fold2 24 pages 189 rows 1093 tokens [321, 221, 161]
+test 6 pages 99 rows 778 tokens [182, 104, 85]
+Lexical spans against the working text 245 in 191 rows
+Counts by span type and persistence [(('1:1', '001'), 25), (('1:1', '011'), 69), (('1:1', '101'), 1), (('1:1', '111'), 75), (('gap', '001'), 4), (('gap', '011'), 3), (('gap', '111'), 14), (('multi', '001'), 16), (('multi', '011'), 15), (('multi', '111'), 23)]
+111 working side with a whole phrase elsewhere 60 / 112
+111 image side with a whole phrase elsewhere 60 / 112
+all working side with a whole phrase elsewhere 132 / 245
+all image side with a whole phrase elsewhere 113 / 245
+Page pairs with a repeated argument pattern 71

@@ -1,0 +1,7 @@
+Fold coverage, total/answer/scored pages {'opus_0': [28, 28, 26], 'sonnet_0': [28, 28, 26], 'opus_1': [22, 22, 20], 'sonnet_1': [22, 22, 20], 'opus_2': [25, 25, 24]}
+Discrepancies in responses vs scores []
+961 alignments match minimum edits.
+19-line derivation accepted and altered conclusion rejected.
+Metrics, unseen counts, ditto example and finite logic checks reproduced.
+60 cases. Keep PRIVATE.json and the project away from readers.
+Packet separation, all-case scoring and shuffled focus image paths verified with fixtures.

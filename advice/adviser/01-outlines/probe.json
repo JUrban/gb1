@@ -1,0 +1,1163 @@
+{
+  "corpus": {
+    "training_items": 1744,
+    "literal_formula": 755,
+    "clean_words_with_formula": 1282,
+    "clean_lines_with_repeated_token": 159,
+    "F": 603,
+    "clean_with_letters": 732,
+    "approx_indexed": 272,
+    "clean_word_tokens": 4305,
+    "holdout_1": {
+      "total": 4305,
+      "novel": 650,
+      "related": 184,
+      "1927_exact": 150,
+      "repeat_other_line": 94,
+      "two_known_parts": 35,
+      "union": 348
+    },
+    "holdout_5": {
+      "total": 4305,
+      "novel": 760,
+      "related": 212,
+      "1927_exact": 188,
+      "repeat_other_line": 189,
+      "two_known_parts": 37,
+      "union": 447
+    },
+    "example_forms": [
+      [
+        1,
+        3,
+        "symbolische",
+        [
+          "symbolisch"
+        ]
+      ],
+      [
+        1,
+        10,
+        "ursprüngliche",
+        [
+          "ursprünglichen"
+        ]
+      ],
+      [
+        1,
+        17,
+        "sollte",
+        [
+          "sollten"
+        ]
+      ],
+      [
+        2,
+        1,
+        "hatte",
+        [
+          "hatten"
+        ]
+      ],
+      [
+        2,
+        2,
+        "vorigen",
+        [
+          "voriges"
+        ]
+      ],
+      [
+        2,
+        5,
+        "hatte",
+        [
+          "hatten"
+        ]
+      ],
+      [
+        2,
+        7,
+        "müsse",
+        [
+          "müssen"
+        ]
+      ],
+      [
+        3,
+        1,
+        "kalkül",
+        [
+          "kalküls"
+        ]
+      ],
+      [
+        3,
+        5,
+        "mathematikern",
+        [
+          "mathematik"
+        ]
+      ],
+      [
+        3,
+        5,
+        "anders",
+        [
+          "andere",
+          "anderen",
+          "anderer",
+          "anderes"
+        ]
+      ],
+      [
+        3,
+        11,
+        "gewisse",
+        [
+          "gewiss",
+          "gewissen"
+        ]
+      ],
+      [
+        3,
+        11,
+        "analogien",
+        [
+          "analogie"
+        ]
+      ],
+      [
+        3,
+        12,
+        "setzte",
+        [
+          "setzt"
+        ]
+      ],
+      [
+        3,
+        15,
+        "kalkül",
+        [
+          "kalküls"
+        ]
+      ],
+      [
+        3,
+        15,
+        "seine",
+        [
+          "sein",
+          "seiner"
+        ]
+      ]
+    ]
+  },
+  "sheet": {
+    "crops": 1362,
+    "types": 240,
+    "pages": 101,
+    "same_word": {
+      "geometry": {
+        "top1": {
+          "hits": 89,
+          "n": 1350,
+          "fraction": 0.0659
+        },
+        "top5": {
+          "hits": 306,
+          "n": 1350,
+          "fraction": 0.2267
+        },
+        "top10": {
+          "hits": 468,
+          "n": 1350,
+          "fraction": 0.3467
+        },
+        "query_types": 237,
+        "median_gallery_types": 240,
+        "macro_top5": 0.1966,
+        "uniform_top1": 0.0042
+      },
+      "normalized_shape": {
+        "top1": {
+          "hits": 817,
+          "n": 1350,
+          "fraction": 0.6052
+        },
+        "top5": {
+          "hits": 1055,
+          "n": 1350,
+          "fraction": 0.7815
+        },
+        "top10": {
+          "hits": 1113,
+          "n": 1350,
+          "fraction": 0.8244
+        },
+        "query_types": 237,
+        "median_gallery_types": 240,
+        "macro_top5": 0.7668,
+        "uniform_top1": 0.0042
+      },
+      "shape_size": {
+        "top1": {
+          "hits": 801,
+          "n": 1350,
+          "fraction": 0.5933
+        },
+        "top5": {
+          "hits": 1084,
+          "n": 1350,
+          "fraction": 0.803
+        },
+        "top10": {
+          "hits": 1150,
+          "n": 1350,
+          "fraction": 0.8519
+        },
+        "query_types": 237,
+        "median_gallery_types": 240,
+        "macro_top5": 0.788,
+        "uniform_top1": 0.0042
+      },
+      "shape_size_position": {
+        "top1": {
+          "hits": 754,
+          "n": 1350,
+          "fraction": 0.5585
+        },
+        "top5": {
+          "hits": 1051,
+          "n": 1350,
+          "fraction": 0.7785
+        },
+        "top10": {
+          "hits": 1114,
+          "n": 1350,
+          "fraction": 0.8252
+        },
+        "query_types": 237,
+        "median_gallery_types": 240,
+        "macro_top5": 0.7605,
+        "uniform_top1": 0.0042
+      }
+    },
+    "other_ending": {
+      "geometry": {
+        "top1": {
+          "hits": 7,
+          "n": 292,
+          "fraction": 0.024
+        },
+        "top5": {
+          "hits": 43,
+          "n": 292,
+          "fraction": 0.1473
+        },
+        "top10": {
+          "hits": 82,
+          "n": 292,
+          "fraction": 0.2808
+        },
+        "query_types": 53,
+        "median_gallery_types": 239,
+        "macro_top5": 0.1663,
+        "uniform_top1": 0.0055
+      },
+      "normalized_shape": {
+        "top1": {
+          "hits": 169,
+          "n": 292,
+          "fraction": 0.5788
+        },
+        "top5": {
+          "hits": 218,
+          "n": 292,
+          "fraction": 0.7466
+        },
+        "top10": {
+          "hits": 237,
+          "n": 292,
+          "fraction": 0.8116
+        },
+        "query_types": 53,
+        "median_gallery_types": 239,
+        "macro_top5": 0.7467,
+        "uniform_top1": 0.0055
+      },
+      "shape_size": {
+        "top1": {
+          "hits": 174,
+          "n": 292,
+          "fraction": 0.5959
+        },
+        "top5": {
+          "hits": 228,
+          "n": 292,
+          "fraction": 0.7808
+        },
+        "top10": {
+          "hits": 243,
+          "n": 292,
+          "fraction": 0.8322
+        },
+        "query_types": 53,
+        "median_gallery_types": 239,
+        "macro_top5": 0.7772,
+        "uniform_top1": 0.0055,
+        "by_query": {
+          "abgeleitet": {
+            "relatives": [
+              "abgeleitete"
+            ],
+            "top5": {
+              "hits": 6,
+              "n": 6,
+              "fraction": 1.0
+            }
+          },
+          "abgeleitete": {
+            "relatives": [
+              "abgeleitet"
+            ],
+            "top5": {
+              "hits": 4,
+              "n": 4,
+              "fraction": 1.0
+            }
+          },
+          "ableitbar": {
+            "relatives": [
+              "ableitbare"
+            ],
+            "top5": {
+              "hits": 4,
+              "n": 6,
+              "fraction": 0.6667
+            }
+          },
+          "ableitbare": {
+            "relatives": [
+              "ableitbar"
+            ],
+            "top5": {
+              "hits": 2,
+              "n": 2,
+              "fraction": 1.0
+            }
+          },
+          "allgemeine": {
+            "relatives": [
+              "allgemeinen"
+            ],
+            "top5": {
+              "hits": 3,
+              "n": 6,
+              "fraction": 0.5
+            }
+          },
+          "allgemeinen": {
+            "relatives": [
+              "allgemeine"
+            ],
+            "top5": {
+              "hits": 1,
+              "n": 3,
+              "fraction": 0.3333
+            }
+          },
+          "andere": {
+            "relatives": [
+              "anderen"
+            ],
+            "top5": {
+              "hits": 3,
+              "n": 7,
+              "fraction": 0.4286
+            }
+          },
+          "anderen": {
+            "relatives": [
+              "andere"
+            ],
+            "top5": {
+              "hits": 4,
+              "n": 4,
+              "fraction": 1.0
+            }
+          },
+          "argument": {
+            "relatives": [
+              "argumente"
+            ],
+            "top5": {
+              "hits": 4,
+              "n": 4,
+              "fraction": 1.0
+            }
+          },
+          "argumente": {
+            "relatives": [
+              "argument"
+            ],
+            "top5": {
+              "hits": 7,
+              "n": 7,
+              "fraction": 1.0
+            }
+          },
+          "aussagenkalkül": {
+            "relatives": [
+              "aussagenkalküls"
+            ],
+            "top5": {
+              "hits": 2,
+              "n": 2,
+              "fraction": 1.0
+            }
+          },
+          "aussagenkalküls": {
+            "relatives": [
+              "aussagenkalkül"
+            ],
+            "top5": {
+              "hits": 5,
+              "n": 5,
+              "fraction": 1.0
+            }
+          },
+          "axiom": {
+            "relatives": [
+              "axiome"
+            ],
+            "top5": {
+              "hits": 2,
+              "n": 3,
+              "fraction": 0.6667
+            }
+          },
+          "axiome": {
+            "relatives": [
+              "axiom"
+            ],
+            "top5": {
+              "hits": 7,
+              "n": 7,
+              "fraction": 1.0
+            }
+          },
+          "beziehung": {
+            "relatives": [
+              "beziehungen"
+            ],
+            "top5": {
+              "hits": 8,
+              "n": 8,
+              "fraction": 1.0
+            }
+          },
+          "beziehungen": {
+            "relatives": [
+              "beziehung"
+            ],
+            "top5": {
+              "hits": 7,
+              "n": 7,
+              "fraction": 1.0
+            }
+          },
+          "diese": {
+            "relatives": [
+              "diesen",
+              "dieser",
+              "dieses"
+            ],
+            "top5": {
+              "hits": 3,
+              "n": 4,
+              "fraction": 0.75
+            }
+          },
+          "diesen": {
+            "relatives": [
+              "diese",
+              "dieser",
+              "dieses"
+            ],
+            "top5": {
+              "hits": 5,
+              "n": 5,
+              "fraction": 1.0
+            }
+          },
+          "dieser": {
+            "relatives": [
+              "diese",
+              "diesen",
+              "dieses"
+            ],
+            "top5": {
+              "hits": 6,
+              "n": 7,
+              "fraction": 0.8571
+            }
+          },
+          "dieses": {
+            "relatives": [
+              "diese",
+              "diesen",
+              "dieser"
+            ],
+            "top5": {
+              "hits": 6,
+              "n": 6,
+              "fraction": 1.0
+            }
+          },
+          "ding": {
+            "relatives": [
+              "dinge"
+            ],
+            "top5": {
+              "hits": 6,
+              "n": 6,
+              "fraction": 1.0
+            }
+          },
+          "dinge": {
+            "relatives": [
+              "ding"
+            ],
+            "top5": {
+              "hits": 5,
+              "n": 6,
+              "fraction": 0.8333
+            }
+          },
+          "eine": {
+            "relatives": [
+              "einen",
+              "eines"
+            ],
+            "top5": {
+              "hits": 1,
+              "n": 6,
+              "fraction": 0.1667
+            }
+          },
+          "einen": {
+            "relatives": [
+              "eine",
+              "eines"
+            ],
+            "top5": {
+              "hits": 1,
+              "n": 4,
+              "fraction": 0.25
+            }
+          },
+          "eines": {
+            "relatives": [
+              "eine",
+              "einen"
+            ],
+            "top5": {
+              "hits": 3,
+              "n": 8,
+              "fraction": 0.375
+            }
+          },
+          "element": {
+            "relatives": [
+              "elemente"
+            ],
+            "top5": {
+              "hits": 3,
+              "n": 5,
+              "fraction": 0.6
+            }
+          },
+          "elemente": {
+            "relatives": [
+              "element"
+            ],
+            "top5": {
+              "hits": 4,
+              "n": 8,
+              "fraction": 0.5
+            }
+          },
+          "endlich": {
+            "relatives": [
+              "endliche",
+              "endlichen"
+            ],
+            "top5": {
+              "hits": 1,
+              "n": 3,
+              "fraction": 0.3333
+            }
+          },
+          "endliche": {
+            "relatives": [
+              "endlich",
+              "endlichen"
+            ],
+            "top5": {
+              "hits": 4,
+              "n": 4,
+              "fraction": 1.0
+            }
+          },
+          "endlichen": {
+            "relatives": [
+              "endlich",
+              "endliche"
+            ],
+            "top5": {
+              "hits": 5,
+              "n": 5,
+              "fraction": 1.0
+            }
+          },
+          "erst": {
+            "relatives": [
+              "ersten"
+            ],
+            "top5": {
+              "hits": 3,
+              "n": 3,
+              "fraction": 1.0
+            }
+          },
+          "ersten": {
+            "relatives": [
+              "erst"
+            ],
+            "top5": {
+              "hits": 5,
+              "n": 6,
+              "fraction": 0.8333
+            }
+          },
+          "formel": {
+            "relatives": [
+              "formeln"
+            ],
+            "top5": {
+              "hits": 4,
+              "n": 5,
+              "fraction": 0.8
+            }
+          },
+          "formeln": {
+            "relatives": [
+              "formel"
+            ],
+            "top5": {
+              "hits": 5,
+              "n": 6,
+              "fraction": 0.8333
+            }
+          },
+          "identisch": {
+            "relatives": [
+              "identische",
+              "identischen"
+            ],
+            "top5": {
+              "hits": 6,
+              "n": 6,
+              "fraction": 1.0
+            }
+          },
+          "identische": {
+            "relatives": [
+              "identisch",
+              "identischen"
+            ],
+            "top5": {
+              "hits": 6,
+              "n": 6,
+              "fraction": 1.0
+            }
+          },
+          "identischen": {
+            "relatives": [
+              "identisch",
+              "identische"
+            ],
+            "top5": {
+              "hits": 7,
+              "n": 7,
+              "fraction": 1.0
+            }
+          },
+          "jede": {
+            "relatives": [
+              "jedes"
+            ],
+            "top5": {
+              "hits": 7,
+              "n": 7,
+              "fraction": 1.0
+            }
+          },
+          "jedes": {
+            "relatives": [
+              "jede"
+            ],
+            "top5": {
+              "hits": 4,
+              "n": 6,
+              "fraction": 0.6667
+            }
+          },
+          "logische": {
+            "relatives": [
+              "logischen"
+            ],
+            "top5": {
+              "hits": 7,
+              "n": 7,
+              "fraction": 1.0
+            }
+          },
+          "logischen": {
+            "relatives": [
+              "logische"
+            ],
+            "top5": {
+              "hits": 6,
+              "n": 6,
+              "fraction": 1.0
+            }
+          },
+          "menge": {
+            "relatives": [
+              "mengen"
+            ],
+            "top5": {
+              "hits": 2,
+              "n": 5,
+              "fraction": 0.4
+            }
+          },
+          "mengen": {
+            "relatives": [
+              "menge"
+            ],
+            "top5": {
+              "hits": 3,
+              "n": 4,
+              "fraction": 0.75
+            }
+          },
+          "prädikatenkalkül": {
+            "relatives": [
+              "prädikatenkalküls"
+            ],
+            "top5": {
+              "hits": 5,
+              "n": 5,
+              "fraction": 1.0
+            }
+          },
+          "prädikatenkalküls": {
+            "relatives": [
+              "prädikatenkalkül"
+            ],
+            "top5": {
+              "hits": 6,
+              "n": 6,
+              "fraction": 1.0
+            }
+          },
+          "regel": {
+            "relatives": [
+              "regeln"
+            ],
+            "top5": {
+              "hits": 1,
+              "n": 6,
+              "fraction": 0.1667
+            }
+          },
+          "regeln": {
+            "relatives": [
+              "regel"
+            ],
+            "top5": {
+              "hits": 5,
+              "n": 8,
+              "fraction": 0.625
+            }
+          },
+          "variable": {
+            "relatives": [
+              "variablen"
+            ],
+            "top5": {
+              "hits": 7,
+              "n": 8,
+              "fraction": 0.875
+            }
+          },
+          "variablen": {
+            "relatives": [
+              "variable"
+            ],
+            "top5": {
+              "hits": 6,
+              "n": 7,
+              "fraction": 0.8571
+            }
+          },
+          "wahrheitsfunktion": {
+            "relatives": [
+              "wahrheitsfunktionen"
+            ],
+            "top5": {
+              "hits": 7,
+              "n": 8,
+              "fraction": 0.875
+            }
+          },
+          "wahrheitsfunktionen": {
+            "relatives": [
+              "wahrheitsfunktion"
+            ],
+            "top5": {
+              "hits": 3,
+              "n": 3,
+              "fraction": 1.0
+            }
+          },
+          "zahl": {
+            "relatives": [
+              "zahlen"
+            ],
+            "top5": {
+              "hits": 1,
+              "n": 4,
+              "fraction": 0.25
+            }
+          },
+          "zahlen": {
+            "relatives": [
+              "zahl"
+            ],
+            "top5": {
+              "hits": 0,
+              "n": 5,
+              "fraction": 0.0
+            }
+          }
+        }
+      },
+      "shape_size_position": {
+        "top1": {
+          "hits": 161,
+          "n": 292,
+          "fraction": 0.5514
+        },
+        "top5": {
+          "hits": 213,
+          "n": 292,
+          "fraction": 0.7295
+        },
+        "top10": {
+          "hits": 231,
+          "n": 292,
+          "fraction": 0.7911
+        },
+        "query_types": 53,
+        "median_gallery_types": 239,
+        "macro_top5": 0.7381,
+        "uniform_top1": 0.0055
+      }
+    },
+    "bare_other_ending": {
+      "top1": {
+        "hits": 141,
+        "n": 231,
+        "fraction": 0.6104
+      },
+      "top5": {
+        "hits": 180,
+        "n": 231,
+        "fraction": 0.7792
+      },
+      "top10": {
+        "hits": 191,
+        "n": 231,
+        "fraction": 0.8268
+      },
+      "median_gallery_types": 238
+    },
+    "supplied_choice": {
+      "formel formeln": {
+        "hits": 8,
+        "n": 11,
+        "fraction": 0.7273,
+        "by_form": {
+          "formel": {
+            "hits": 3,
+            "n": 5,
+            "fraction": 0.6
+          },
+          "formeln": {
+            "hits": 5,
+            "n": 6,
+            "fraction": 0.8333
+          }
+        }
+      },
+      "identisch identische identischen": {
+        "hits": 6,
+        "n": 19,
+        "fraction": 0.3158,
+        "by_form": {
+          "identisch": {
+            "hits": 4,
+            "n": 6,
+            "fraction": 0.6667
+          },
+          "identische": {
+            "hits": 0,
+            "n": 6,
+            "fraction": 0.0
+          },
+          "identischen": {
+            "hits": 2,
+            "n": 7,
+            "fraction": 0.2857
+          }
+        }
+      },
+      "variable variablen": {
+        "hits": 11,
+        "n": 15,
+        "fraction": 0.7333,
+        "by_form": {
+          "variable": {
+            "hits": 5,
+            "n": 8,
+            "fraction": 0.625
+          },
+          "variablen": {
+            "hits": 6,
+            "n": 7,
+            "fraction": 0.8571
+          }
+        }
+      },
+      "satz sätze": {
+        "hits": 7,
+        "n": 16,
+        "fraction": 0.4375,
+        "by_form": {
+          "satz": {
+            "hits": 4,
+            "n": 8,
+            "fraction": 0.5
+          },
+          "sätze": {
+            "hits": 3,
+            "n": 8,
+            "fraction": 0.375
+          }
+        }
+      },
+      "das dass": {
+        "hits": 3,
+        "n": 13,
+        "fraction": 0.2308,
+        "by_form": {
+          "das": {
+            "hits": 2,
+            "n": 7,
+            "fraction": 0.2857
+          },
+          "dass": {
+            "hits": 1,
+            "n": 6,
+            "fraction": 0.1667
+          }
+        }
+      },
+      "wir wird werden": {
+        "hits": 7,
+        "n": 22,
+        "fraction": 0.3182,
+        "by_form": {
+          "wir": {
+            "hits": 2,
+            "n": 7,
+            "fraction": 0.2857
+          },
+          "wird": {
+            "hits": 2,
+            "n": 7,
+            "fraction": 0.2857
+          },
+          "werden": {
+            "hits": 3,
+            "n": 8,
+            "fraction": 0.375
+          }
+        }
+      },
+      "in im": {
+        "hits": 14,
+        "n": 14,
+        "fraction": 1.0,
+        "by_form": {
+          "in": {
+            "hits": 7,
+            "n": 7,
+            "fraction": 1.0
+          },
+          "im": {
+            "hits": 7,
+            "n": 7,
+            "fraction": 1.0
+          }
+        }
+      },
+      "dann denn": {
+        "hits": 6,
+        "n": 11,
+        "fraction": 0.5455,
+        "by_form": {
+          "dann": {
+            "hits": 4,
+            "n": 6,
+            "fraction": 0.6667
+          },
+          "denn": {
+            "hits": 2,
+            "n": 5,
+            "fraction": 0.4
+          }
+        }
+      },
+      "des es": {
+        "hits": 7,
+        "n": 15,
+        "fraction": 0.4667,
+        "by_form": {
+          "des": {
+            "hits": 2,
+            "n": 8,
+            "fraction": 0.25
+          },
+          "es": {
+            "hits": 5,
+            "n": 7,
+            "fraction": 0.7143
+          }
+        }
+      },
+      "für nicht": {
+        "hits": 4,
+        "n": 11,
+        "fraction": 0.3636,
+        "by_form": {
+          "für": {
+            "hits": 2,
+            "n": 6,
+            "fraction": 0.3333
+          },
+          "nicht": {
+            "hits": 2,
+            "n": 5,
+            "fraction": 0.4
+          }
+        }
+      },
+      "ist in": {
+        "hits": 10,
+        "n": 15,
+        "fraction": 0.6667,
+        "by_form": {
+          "ist": {
+            "hits": 5,
+            "n": 8,
+            "fraction": 0.625
+          },
+          "in": {
+            "hits": 5,
+            "n": 7,
+            "fraction": 0.7143
+          }
+        }
+      },
+      "zahl zahlen": {
+        "hits": 7,
+        "n": 9,
+        "fraction": 0.7778,
+        "by_form": {
+          "zahl": {
+            "hits": 2,
+            "n": 4,
+            "fraction": 0.5
+          },
+          "zahlen": {
+            "hits": 5,
+            "n": 5,
+            "fraction": 1.0
+          }
+        }
+      },
+      "regel regeln": {
+        "hits": 14,
+        "n": 14,
+        "fraction": 1.0,
+        "by_form": {
+          "regel": {
+            "hits": 6,
+            "n": 6,
+            "fraction": 1.0
+          },
+          "regeln": {
+            "hits": 8,
+            "n": 8,
+            "fraction": 1.0
+          }
+        }
+      },
+      "beziehung beziehungen": {
+        "hits": 15,
+        "n": 15,
+        "fraction": 1.0,
+        "by_form": {
+          "beziehung": {
+            "hits": 8,
+            "n": 8,
+            "fraction": 1.0
+          },
+          "beziehungen": {
+            "hits": 7,
+            "n": 7,
+            "fraction": 1.0
+          }
+        }
+      }
+    },
+    "one_shot": {
+      "same_word": {
+        "queries": 1350,
+        "mean_top5": 0.634,
+        "mean_top1": 0.4353
+      },
+      "other_ending": {
+        "queries": 292,
+        "mean_top5": 0.6259,
+        "mean_top1": 0.4195
+      }
+    }
+  }
+}

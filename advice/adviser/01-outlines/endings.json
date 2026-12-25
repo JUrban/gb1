@@ -1,0 +1,158 @@
+{
+  "tail": {
+    "by_pair": {
+      "formel": {
+        "support_families": 6,
+        "auc": 1.0,
+        "short": 5,
+        "long": 6
+      },
+      "regel": {
+        "support_families": 6,
+        "auc": 1.0,
+        "short": 4,
+        "long": 2
+      },
+      "beziehung": {
+        "support_families": 6,
+        "auc": 0.2857,
+        "short": 8,
+        "long": 7
+      },
+      "menge": {
+        "support_families": 6,
+        "auc": 1.0,
+        "short": 3,
+        "long": 1
+      },
+      "variable": {
+        "support_families": 6,
+        "auc": 0.8929,
+        "short": 7,
+        "long": 4
+      },
+      "zahl": {
+        "support_families": 6,
+        "auc": 1.0,
+        "short": 3,
+        "long": 4
+      },
+      "wahrheitsfunktion": {
+        "support_families": 6,
+        "auc": 0.25,
+        "short": 8,
+        "long": 1
+      }
+    },
+    "macro_auc": 0.7755,
+    "swap_tail": {
+      "hits": 14,
+      "n": 128,
+      "fraction": 0.1094
+    }
+  },
+  "whole": {
+    "by_pair": {
+      "formel": {
+        "support_families": 6,
+        "auc": 0.8333,
+        "short": 5,
+        "long": 6
+      },
+      "regel": {
+        "support_families": 6,
+        "auc": 1.0,
+        "short": 4,
+        "long": 2
+      },
+      "beziehung": {
+        "support_families": 6,
+        "auc": 0.375,
+        "short": 8,
+        "long": 7
+      },
+      "menge": {
+        "support_families": 6,
+        "auc": 0.0,
+        "short": 3,
+        "long": 1
+      },
+      "variable": {
+        "support_families": 6,
+        "auc": 0.7857,
+        "short": 7,
+        "long": 4
+      },
+      "zahl": {
+        "support_families": 6,
+        "auc": 1.0,
+        "short": 3,
+        "long": 4
+      },
+      "wahrheitsfunktion": {
+        "support_families": 6,
+        "auc": 0.25,
+        "short": 8,
+        "long": 1
+      }
+    },
+    "macro_auc": 0.6063,
+    "swap_tail": {
+      "hits": 40,
+      "n": 128,
+      "fraction": 0.3125
+    }
+  },
+  "left": {
+    "by_pair": {
+      "formel": {
+        "support_families": 6,
+        "auc": 0.4,
+        "short": 5,
+        "long": 6
+      },
+      "regel": {
+        "support_families": 6,
+        "auc": 1.0,
+        "short": 4,
+        "long": 2
+      },
+      "beziehung": {
+        "support_families": 6,
+        "auc": 0.2143,
+        "short": 8,
+        "long": 7
+      },
+      "menge": {
+        "support_families": 6,
+        "auc": 0.0,
+        "short": 3,
+        "long": 1
+      },
+      "variable": {
+        "support_families": 6,
+        "auc": 0.3571,
+        "short": 7,
+        "long": 4
+      },
+      "zahl": {
+        "support_families": 6,
+        "auc": 0.3333,
+        "short": 3,
+        "long": 4
+      },
+      "wahrheitsfunktion": {
+        "support_families": 6,
+        "auc": 0.125,
+        "short": 8,
+        "long": 1
+      }
+    },
+    "macro_auc": 0.3471,
+    "swap_tail": {
+      "hits": 108,
+      "n": 128,
+      "fraction": 0.8438
+    }
+  }
+}

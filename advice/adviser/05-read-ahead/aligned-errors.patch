@@ -1,0 +1,159 @@
+--- a/scripts/cv_errors.py
++++ b/scripts/cv_errors.py
+@@ -4,10 +4,10 @@
+ 
+   rocm-venv/bin/python scripts/cv_errors.py NAME [--lm-prefix models/cv/lmb_f] [--out file.json]
+ 
+-NAME is a folder under data/cv (readings of `cv.py read`).  A replaced block counts as max(reference, reading)
+-words, so the total can exceed the scorer's edit distance by a few words.
++NAME is a folder under data/cv (readings of `cv.py read`). Raw error types use minimum word edits.
++Letter recall and candidate availability share a separate punctuation-insensitive alignment.
+ """
+-import argparse, collections, difflib, json, re, sys
++import argparse, collections, json, re, sys
+ 
+ sys.path.insert(0, "/project/src"); sys.path.insert(0, "/project/scripts")
+ import cv  # noqa: E402
+@@ -31,10 +31,43 @@
+     return d[-1]
+ 
+ 
++def pairs(ref, hyp):
++    """Minimum unit edit alignment. Break ties by most exact matches, then diagonal, delete, insert."""
++    m, n = len(ref), len(hyp)
++    step = [[None] * (n + 1) for _ in range(m + 1)]
++    prev = [(j, 0) for j in range(n + 1)]
++    for i, x in enumerate(ref, 1):
++        curr = [(i, 0)]
++        for j, y in enumerate(hyp, 1):
++            eq = x == y
++            cost, neg, op = min((prev[j-1][0] + (not eq), prev[j-1][1] - eq, 0),
++                                (prev[j][0] + 1, prev[j][1], 1),
++                                (curr[-1][0] + 1, curr[-1][1], 2))
++            curr.append((cost, neg))
++            step[i][j] = op
++        prev = curr
++    i, j = m, n
++    path = []
++    while i or j:
++        op = step[i][j] if i and j else (1 if i else 2)
++        path.append((i - 1 if op != 2 else None, j - 1 if op != 1 else None))
++        i -= op != 2
++        j -= op != 1
++    return path[::-1]
++
++
++def hits(ref, hyp):
++    """Positions in the original reference, after matching nonempty cores one-to-one."""
++    ids = [idx for idx, w in enumerate(ref) if core(w)]
++    rc = [core(ref[idx]) for idx in ids]
++    hc = [c for c in map(core, hyp) if c]
++    return {ids[i] for i, j in pairs(rc, hc) if i is not None and j is not None and rc[i] == hc[j]}
++
++
+ A = cv.arm_lines(a.name)
+ kinds = collections.Counter(); byfreq = collections.defaultdict(lambda: [0, 0]); inlex = collections.defaultdict(lambda: [0, 0])
+ offered = collections.Counter(); ex = collections.defaultdict(list); ntok = 0; perpage = collections.defaultdict(lambda: [0, 0])
+-latin = collections.Counter()
++diagnostics = collections.Counter()
+ for k, (m, L) in sorted(A.items()):
+     held = sorted(set(cv.fold(k)) | set(TEST_PAGES))
+     cnt = train_counts(held)
+@@ -43,46 +76,44 @@
+     for key, r in sorted(L.items()):
+         ref, hyp = r["text"].split(), (r.get("lm_text") or "").split()
+         ntok += len(ref)
+-        alts = set()
+-        for nb in r.get("nbest") or []:
+-            alts.update(nb["text"].split())
+-        altc = {core(w) for w in alts}
+-        ops = difflib.SequenceMatcher(None, ref, hyp, autojunk=False).get_opcodes()
+-        okmask = [False] * len(ref)
+-        for tag, i1, i2, j1, j2 in ops:
+-            if tag == "equal":
+-                for i in range(i1, i2):
+-                    okmask[i] = True
++        nbest = [nb["text"].split() for nb in (r.get("nbest") or [])[:20]]
++        if (nbest[0] if nbest else []) != hyp:
++            raise ValueError(f"{key}: 1-best differs from the first proposal")
++        ok = hits(ref, hyp)
++        reachable = set().union(*(hits(ref, h) for h in nbest))
++        first_any = {core(w) for w in hyp}
++        all_any = {core(w) for h in nbest for w in h}
++        for ri, hi in pairs(ref, hyp):
++            rw = ref[ri] if ri is not None else None
++            hw = hyp[hi] if hi is not None else None
++            if rw == hw:
+                 continue
+-            rs, hs = ref[i1:i2], hyp[j1:j2]
+-            n = max(len(rs), len(hs))                      # word errors of this block as jiwer counts them
+-            perpage[key[0]][0] += n
+-            for t in range(n):
+-                rw, hw = (rs[t] if t < len(rs) else None), (hs[t] if t < len(hs) else None)
+-                if rw is None:
+-                    kd = "inserted word" if core(hw) else "inserted mark"
+-                elif hw is None:
+-                    kd = "missed word" if re.search(r"[a-zäöüß]", rw.lower()) else "missed mark or number"
+-                elif core(rw) == core(hw):
+-                    kd = "punctuation or case only"
+-                elif not re.search(r"[a-zäöüß]", rw.lower()):
+-                    kd = "mark or number misread"
+-                else:
+-                    d = lev(core(rw), core(hw))
+-                    kd = "near miss (1-2 letters)" if d <= 2 and len(core(rw)) >= 4 else "other word"
+-                kinds[kd] += 1
+-                if len(ex[kd]) < 400:
+-                    ex[kd].append((rw, hw, key))
+-                if rw is not None and core(rw) and re.search(r"[a-zäöüß]", rw.lower()) and kd != "punctuation or case only":
+-                    offered["right word in the 20 readings" if (rw in alts or core(rw) in altc) else "not offered"] += 1
++            perpage[key[0]][0] += 1
++            if rw is None:
++                kd = "inserted word" if re.search(r"[a-zäöüß]", core(hw)) else "inserted mark or number"
++            elif hw is None:
++                kd = "missed word" if re.search(r"[a-zäöüß]", core(rw)) else "missed mark or number"
++            elif core(rw) == core(hw):
++                kd = "punctuation or case only"
++            elif not re.search(r"[a-zäöüß]", core(rw)):
++                kd = "mark or number misread"
++            else:
++                d = lev(core(rw), core(hw))
++                kd = "near miss (1-2 letters)" if d <= 2 and len(core(rw)) >= 4 else "other word"
++            kinds[kd] += 1
++            if len(ex[kd]) < 400:
++                ex[kd].append((rw, hw, key))
+         for i, rw in enumerate(ref):
+             c = core(rw)
+             if not c or not re.search(r"[a-zäöüß]", c):
+                 continue
+             n = cnt.get(c, cnt.get(rw.lower(), 0)) if hasattr(cnt, "get") else 0
+             b = "never" if n == 0 else "1-2" if n <= 2 else "3-9" if n <= 9 else "10+"
+-            # an error that is only punctuation counts as read for this table
+-            good = okmask[i] or any(core(h) == c for h in hyp)
++            good = i in ok
++            if not good:
++                offered["aligned hit in 20" if i in reachable else "no aligned hit in 20"] += 1
++                diagnostics["old anywhere credit lost"] += c in first_any
++                diagnostics["spelling present in 20 but unaligned"] += c in all_any and i not in reachable
+             byfreq[b][0] += good; byfreq[b][1] += 1
+             il = "in the decoder's lexicon" if c in lexc else "not in the lexicon"
+             inlex[il][0] += good; inlex[il][1] += 1
+@@ -100,7 +131,8 @@
+ print("\nby whether the decoder could have written the word")
+ for b, (g, n) in inlex.items():
+     print(f"  {b:26s} {g:5d} of {n:5d} = {100 * g / max(n, 1):5.1f} %   wrong: {n - g}")
+-print("\nword errors on letter words:", dict(offered))
++print("\nmissed reference letter tokens:", dict(offered), dict(diagnostics))
++assert sum(offered.values()) == sum(n - g for g, n in byfreq.values())
+ print("\nworst pages:", sorted(((round(100 * e / max(n, 1), 1), p, e, n) for p, (e, n) in perpage.items()), reverse=True)[:12])
+ for kd in ("near miss (1-2 letters)", "other word", "missed word"):
+     c = collections.Counter((r, h) for r, h, _ in ex[kd])
+@@ -118,7 +150,8 @@
+ print()
+ for name, t in tot2.items():
+     print(f"{name:36s} word errors {t[0]:4d} / {t[1]:4d} = {100 * t[0] / max(t[1], 1):5.2f} %    punctuation ignored {t[2]:4d} / {t[3]:4d} = {100 * t[2] / max(t[3], 1):5.2f} %")
++assert tot == tot2["all lines"][0], "raw alignment disagrees with edit distance"
+ if a.out:
+-    json.dump(dict(kinds=dict(kinds), by_frequency={b: byfreq[b] for b in byfreq}, in_lexicon={b: v for b, v in inlex.items()}, offered=dict(offered),
++    json.dump(dict(kinds=dict(kinds), by_frequency={b: byfreq[b] for b in byfreq}, in_lexicon={b: v for b, v in inlex.items()}, offered=dict(offered), diagnostics=dict(diagnostics),
+                    parts={n: t for n, t in tot2.items()}, examples={k: [(r, h, list(key)) for r, h, key in v] for k, v in ex.items()}),
+               open(a.out, "w"), ensure_ascii=False, indent=1)

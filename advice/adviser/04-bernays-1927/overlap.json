@@ -1,0 +1,1314 @@
+{
+  "local_or_1927": {
+    "two": {
+      "unknown": 304,
+      "local": 62,
+      "both": 33,
+      "only_local": 29,
+      "only_1927": 62,
+      "neither": 180,
+      "neither_has_spelling_relative": 48
+    },
+    "five": {
+      "unknown": 750,
+      "local": 164,
+      "both": 55,
+      "only_local": 109,
+      "only_1927": 137,
+      "neither": 449,
+      "neither_has_spelling_relative": 108
+    }
+  },
+  "lm_whitespace_tokens": 4644,
+  "lm_letter_tokens": 4110,
+  "center_artifacts": 6,
+  "blocks": 32,
+  "blocks_with_letters": 31,
+  "gap_markers": 15,
+  "folds": [
+    {
+      "letters": 933,
+      "buckets": [
+        174,
+        132,
+        186,
+        441
+      ],
+      "newly_covered": 61,
+      "unseen_types": 155,
+      "newly_covered_types": 45,
+      "transitions": [
+        [
+          113,
+          39,
+          16,
+          6
+        ],
+        [
+          0,
+          69,
+          54,
+          9
+        ],
+        [
+          0,
+          0,
+          134,
+          52
+        ],
+        [
+          0,
+          0,
+          0,
+          441
+        ]
+      ],
+      "illustrative_net_hits": 32.74,
+      "illustrative_recall_points": 3.509
+    },
+    {
+      "letters": 947,
+      "buckets": [
+        130,
+        146,
+        193,
+        478
+      ],
+      "newly_covered": 34,
+      "unseen_types": 112,
+      "newly_covered_types": 28,
+      "transitions": [
+        [
+          96,
+          27,
+          7,
+          0
+        ],
+        [
+          0,
+          93,
+          53,
+          0
+        ],
+        [
+          0,
+          0,
+          143,
+          50
+        ],
+        [
+          0,
+          0,
+          0,
+          478
+        ]
+      ],
+      "illustrative_net_hits": 20.85,
+      "illustrative_recall_points": 2.202
+    },
+    {
+      "letters": 972,
+      "buckets": [
+        171,
+        149,
+        212,
+        440
+      ],
+      "newly_covered": 40,
+      "unseen_types": 155,
+      "newly_covered_types": 33,
+      "transitions": [
+        [
+          131,
+          29,
+          10,
+          1
+        ],
+        [
+          0,
+          95,
+          53,
+          1
+        ],
+        [
+          0,
+          0,
+          151,
+          61
+        ],
+        [
+          0,
+          0,
+          0,
+          440
+        ]
+      ],
+      "illustrative_net_hits": 24.07,
+      "illustrative_recall_points": 2.477
+    },
+    {
+      "letters": 971,
+      "buckets": [
+        153,
+        145,
+        187,
+        486
+      ],
+      "newly_covered": 32,
+      "unseen_types": 129,
+      "newly_covered_types": 26,
+      "transitions": [
+        [
+          121,
+          23,
+          8,
+          1
+        ],
+        [
+          0,
+          91,
+          54,
+          0
+        ],
+        [
+          0,
+          0,
+          123,
+          64
+        ],
+        [
+          0,
+          0,
+          0,
+          486
+        ]
+      ],
+      "illustrative_net_hits": 21.78,
+      "illustrative_recall_points": 2.243
+    },
+    {
+      "letters": 851,
+      "buckets": [
+        122,
+        98,
+        175,
+        456
+      ],
+      "newly_covered": 25,
+      "unseen_types": 101,
+      "newly_covered_types": 19,
+      "transitions": [
+        [
+          97,
+          16,
+          9,
+          0
+        ],
+        [
+          0,
+          57,
+          41,
+          0
+        ],
+        [
+          0,
+          0,
+          123,
+          52
+        ],
+        [
+          0,
+          0,
+          0,
+          456
+        ]
+      ],
+      "illustrative_net_hits": 17.21,
+      "illustrative_recall_points": 2.022
+    }
+  ],
+  "source_groups": {
+    "prose_pilot": {
+      "markers": [
+        1,
+        2,
+        3,
+        4,
+        20
+      ],
+      "letters": 1042,
+      "unflagged": 992,
+      "two": {
+        "letters": 1880,
+        "buckets": [
+          304,
+          278,
+          379,
+          919
+        ],
+        "newly_covered": 46,
+        "unseen_types": 267,
+        "newly_covered_types": 37,
+        "transitions": [
+          [
+            258,
+            37,
+            9,
+            0
+          ],
+          [
+            0,
+            240,
+            38,
+            0
+          ],
+          [
+            0,
+            0,
+            352,
+            27
+          ],
+          [
+            0,
+            0,
+            0,
+            919
+          ]
+        ],
+        "illustrative_net_hits": 20.71,
+        "illustrative_recall_points": 1.101
+      },
+      "five": {
+        "letters": 4674,
+        "buckets": [
+          750,
+          670,
+          953,
+          2301
+        ],
+        "newly_covered": 86,
+        "unseen_types": 652,
+        "newly_covered_types": 72,
+        "transitions": [
+          [
+            664,
+            74,
+            12,
+            0
+          ],
+          [
+            0,
+            588,
+            82,
+            0
+          ],
+          [
+            0,
+            0,
+            896,
+            57
+          ],
+          [
+            0,
+            0,
+            0,
+            2301
+          ]
+        ],
+        "illustrative_net_hits": 40.0,
+        "illustrative_recall_points": 0.856
+      },
+      "two_unflagged": {
+        "letters": 1880,
+        "buckets": [
+          304,
+          278,
+          379,
+          919
+        ],
+        "newly_covered": 45,
+        "unseen_types": 267,
+        "newly_covered_types": 36,
+        "transitions": [
+          [
+            259,
+            38,
+            7,
+            0
+          ],
+          [
+            0,
+            242,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            353,
+            26
+          ],
+          [
+            0,
+            0,
+            0,
+            919
+          ]
+        ],
+        "illustrative_net_hits": 19.83,
+        "illustrative_recall_points": 1.055
+      },
+      "five_unflagged": {
+        "letters": 4674,
+        "buckets": [
+          750,
+          670,
+          953,
+          2301
+        ],
+        "newly_covered": 84,
+        "unseen_types": 652,
+        "newly_covered_types": 70,
+        "transitions": [
+          [
+            666,
+            74,
+            10,
+            0
+          ],
+          [
+            0,
+            592,
+            78,
+            0
+          ],
+          [
+            0,
+            0,
+            897,
+            56
+          ],
+          [
+            0,
+            0,
+            0,
+            2301
+          ]
+        ],
+        "illustrative_net_hits": 38.58,
+        "illustrative_recall_points": 0.825
+      }
+    },
+    "first_ten": {
+      "markers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "letters": 2154,
+      "unflagged": 2101,
+      "two": {
+        "letters": 1880,
+        "buckets": [
+          304,
+          278,
+          379,
+          919
+        ],
+        "newly_covered": 66,
+        "unseen_types": 267,
+        "newly_covered_types": 51,
+        "transitions": [
+          [
+            238,
+            53,
+            13,
+            0
+          ],
+          [
+            0,
+            192,
+            85,
+            1
+          ],
+          [
+            0,
+            0,
+            324,
+            55
+          ],
+          [
+            0,
+            0,
+            0,
+            919
+          ]
+        ],
+        "illustrative_net_hits": 35.2,
+        "illustrative_recall_points": 1.872
+      },
+      "five": {
+        "letters": 4674,
+        "buckets": [
+          750,
+          670,
+          953,
+          2301
+        ],
+        "newly_covered": 134,
+        "unseen_types": 652,
+        "newly_covered_types": 107,
+        "transitions": [
+          [
+            616,
+            108,
+            26,
+            0
+          ],
+          [
+            0,
+            497,
+            172,
+            1
+          ],
+          [
+            0,
+            0,
+            794,
+            159
+          ],
+          [
+            0,
+            0,
+            0,
+            2301
+          ]
+        ],
+        "illustrative_net_hits": 74.48,
+        "illustrative_recall_points": 1.594
+      },
+      "two_unflagged": {
+        "letters": 1880,
+        "buckets": [
+          304,
+          278,
+          379,
+          919
+        ],
+        "newly_covered": 63,
+        "unseen_types": 267,
+        "newly_covered_types": 49,
+        "transitions": [
+          [
+            241,
+            52,
+            11,
+            0
+          ],
+          [
+            0,
+            195,
+            82,
+            1
+          ],
+          [
+            0,
+            0,
+            326,
+            53
+          ],
+          [
+            0,
+            0,
+            0,
+            919
+          ]
+        ],
+        "illustrative_net_hits": 33.57,
+        "illustrative_recall_points": 1.786
+      },
+      "five_unflagged": {
+        "letters": 4674,
+        "buckets": [
+          750,
+          670,
+          953,
+          2301
+        ],
+        "newly_covered": 130,
+        "unseen_types": 652,
+        "newly_covered_types": 104,
+        "transitions": [
+          [
+            620,
+            106,
+            24,
+            0
+          ],
+          [
+            0,
+            503,
+            166,
+            1
+          ],
+          [
+            0,
+            0,
+            800,
+            153
+          ],
+          [
+            0,
+            0,
+            0,
+            2301
+          ]
+        ],
+        "illustrative_net_hits": 71.9,
+        "illustrative_recall_points": 1.538
+      }
+    },
+    "first_ten_plus_20": {
+      "markers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        20
+      ],
+      "letters": 2355,
+      "unflagged": 2294,
+      "two": {
+        "letters": 1880,
+        "buckets": [
+          304,
+          278,
+          379,
+          919
+        ],
+        "newly_covered": 72,
+        "unseen_types": 267,
+        "newly_covered_types": 57,
+        "transitions": [
+          [
+            232,
+            58,
+            14,
+            0
+          ],
+          [
+            0,
+            191,
+            86,
+            1
+          ],
+          [
+            0,
+            0,
+            316,
+            63
+          ],
+          [
+            0,
+            0,
+            0,
+            919
+          ]
+        ],
+        "illustrative_net_hits": 37.66,
+        "illustrative_recall_points": 2.003
+      },
+      "five": {
+        "letters": 4674,
+        "buckets": [
+          750,
+          670,
+          953,
+          2301
+        ],
+        "newly_covered": 147,
+        "unseen_types": 652,
+        "newly_covered_types": 118,
+        "transitions": [
+          [
+            603,
+            120,
+            26,
+            1
+          ],
+          [
+            0,
+            492,
+            177,
+            1
+          ],
+          [
+            0,
+            0,
+            776,
+            177
+          ],
+          [
+            0,
+            0,
+            0,
+            2301
+          ]
+        ],
+        "illustrative_net_hits": 80.16,
+        "illustrative_recall_points": 1.715
+      },
+      "two_unflagged": {
+        "letters": 1880,
+        "buckets": [
+          304,
+          278,
+          379,
+          919
+        ],
+        "newly_covered": 69,
+        "unseen_types": 267,
+        "newly_covered_types": 55,
+        "transitions": [
+          [
+            235,
+            57,
+            12,
+            0
+          ],
+          [
+            0,
+            194,
+            83,
+            1
+          ],
+          [
+            0,
+            0,
+            318,
+            61
+          ],
+          [
+            0,
+            0,
+            0,
+            919
+          ]
+        ],
+        "illustrative_net_hits": 36.03,
+        "illustrative_recall_points": 1.917
+      },
+      "five_unflagged": {
+        "letters": 4674,
+        "buckets": [
+          750,
+          670,
+          953,
+          2301
+        ],
+        "newly_covered": 143,
+        "unseen_types": 652,
+        "newly_covered_types": 115,
+        "transitions": [
+          [
+            607,
+            118,
+            24,
+            1
+          ],
+          [
+            0,
+            498,
+            171,
+            1
+          ],
+          [
+            0,
+            0,
+            782,
+            171
+          ],
+          [
+            0,
+            0,
+            0,
+            2301
+          ]
+        ],
+        "illustrative_net_hits": 77.57,
+        "illustrative_recall_points": 1.66
+      }
+    },
+    "early14": {
+      "markers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "letters": 2923,
+      "unflagged": 2858,
+      "two": {
+        "letters": 1880,
+        "buckets": [
+          304,
+          278,
+          379,
+          919
+        ],
+        "newly_covered": 78,
+        "unseen_types": 267,
+        "newly_covered_types": 59,
+        "transitions": [
+          [
+            226,
+            57,
+            20,
+            1
+          ],
+          [
+            0,
+            181,
+            89,
+            8
+          ],
+          [
+            0,
+            0,
+            298,
+            81
+          ],
+          [
+            0,
+            0,
+            0,
+            919
+          ]
+        ],
+        "illustrative_net_hits": 43.43,
+        "illustrative_recall_points": 2.31
+      },
+      "five": {
+        "letters": 4674,
+        "buckets": [
+          750,
+          670,
+          953,
+          2301
+        ],
+        "newly_covered": 160,
+        "unseen_types": 652,
+        "newly_covered_types": 123,
+        "transitions": [
+          [
+            590,
+            118,
+            40,
+            2
+          ],
+          [
+            0,
+            475,
+            187,
+            8
+          ],
+          [
+            0,
+            0,
+            721,
+            232
+          ],
+          [
+            0,
+            0,
+            0,
+            2301
+          ]
+        ],
+        "illustrative_net_hits": 92.48,
+        "illustrative_recall_points": 1.979
+      },
+      "two_unflagged": {
+        "letters": 1880,
+        "buckets": [
+          304,
+          278,
+          379,
+          919
+        ],
+        "newly_covered": 75,
+        "unseen_types": 267,
+        "newly_covered_types": 57,
+        "transitions": [
+          [
+            229,
+            56,
+            18,
+            1
+          ],
+          [
+            0,
+            184,
+            86,
+            8
+          ],
+          [
+            0,
+            0,
+            300,
+            79
+          ],
+          [
+            0,
+            0,
+            0,
+            919
+          ]
+        ],
+        "illustrative_net_hits": 41.8,
+        "illustrative_recall_points": 2.223
+      },
+      "five_unflagged": {
+        "letters": 4674,
+        "buckets": [
+          750,
+          670,
+          953,
+          2301
+        ],
+        "newly_covered": 156,
+        "unseen_types": 652,
+        "newly_covered_types": 120,
+        "transitions": [
+          [
+            594,
+            117,
+            37,
+            2
+          ],
+          [
+            0,
+            481,
+            181,
+            8
+          ],
+          [
+            0,
+            0,
+            728,
+            225
+          ],
+          [
+            0,
+            0,
+            0,
+            2301
+          ]
+        ],
+        "illustrative_net_hits": 89.68,
+        "illustrative_recall_points": 1.919
+      }
+    },
+    "late": {
+      "markers": [
+        73,
+        77,
+        78,
+        79,
+        80,
+        81,
+        84,
+        85,
+        90,
+        91,
+        100,
+        101,
+        104,
+        105
+      ],
+      "letters": 771,
+      "unflagged": 768,
+      "two": {
+        "letters": 1880,
+        "buckets": [
+          304,
+          278,
+          379,
+          919
+        ],
+        "newly_covered": 17,
+        "unseen_types": 267,
+        "newly_covered_types": 13,
+        "transitions": [
+          [
+            287,
+            14,
+            3,
+            0
+          ],
+          [
+            0,
+            242,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            357,
+            22
+          ],
+          [
+            0,
+            0,
+            0,
+            919
+          ]
+        ],
+        "illustrative_net_hits": 11.43,
+        "illustrative_recall_points": 0.608
+      },
+      "five": {
+        "letters": 4674,
+        "buckets": [
+          750,
+          670,
+          953,
+          2301
+        ],
+        "newly_covered": 41,
+        "unseen_types": 652,
+        "newly_covered_types": 32,
+        "transitions": [
+          [
+            709,
+            38,
+            3,
+            0
+          ],
+          [
+            0,
+            585,
+            85,
+            0
+          ],
+          [
+            0,
+            0,
+            895,
+            58
+          ],
+          [
+            0,
+            0,
+            0,
+            2301
+          ]
+        ],
+        "illustrative_net_hits": 27.09,
+        "illustrative_recall_points": 0.58
+      },
+      "two_unflagged": {
+        "letters": 1880,
+        "buckets": [
+          304,
+          278,
+          379,
+          919
+        ],
+        "newly_covered": 17,
+        "unseen_types": 267,
+        "newly_covered_types": 13,
+        "transitions": [
+          [
+            287,
+            14,
+            3,
+            0
+          ],
+          [
+            0,
+            242,
+            36,
+            0
+          ],
+          [
+            0,
+            0,
+            357,
+            22
+          ],
+          [
+            0,
+            0,
+            0,
+            919
+          ]
+        ],
+        "illustrative_net_hits": 11.43,
+        "illustrative_recall_points": 0.608
+      },
+      "five_unflagged": {
+        "letters": 4674,
+        "buckets": [
+          750,
+          670,
+          953,
+          2301
+        ],
+        "newly_covered": 41,
+        "unseen_types": 652,
+        "newly_covered_types": 32,
+        "transitions": [
+          [
+            709,
+            38,
+            3,
+            0
+          ],
+          [
+            0,
+            585,
+            85,
+            0
+          ],
+          [
+            0,
+            0,
+            895,
+            58
+          ],
+          [
+            0,
+            0,
+            0,
+            2301
+          ]
+        ],
+        "illustrative_net_hits": 27.09,
+        "illustrative_recall_points": 0.58
+      }
+    },
+    "all": {
+      "markers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        20,
+        21,
+        28,
+        73,
+        77,
+        78,
+        79,
+        80,
+        81,
+        84,
+        85,
+        90,
+        91,
+        100,
+        101,
+        104,
+        105
+      ],
+      "letters": 4104,
+      "unflagged": 4010,
+      "two": {
+        "letters": 1880,
+        "buckets": [
+          304,
+          278,
+          379,
+          919
+        ],
+        "newly_covered": 95,
+        "unseen_types": 267,
+        "newly_covered_types": 73,
+        "transitions": [
+          [
+            209,
+            66,
+            23,
+            6
+          ],
+          [
+            0,
+            162,
+            107,
+            9
+          ],
+          [
+            0,
+            0,
+            277,
+            102
+          ],
+          [
+            0,
+            0,
+            0,
+            919
+          ]
+        ],
+        "illustrative_net_hits": 53.59,
+        "illustrative_recall_points": 2.85
+      },
+      "five": {
+        "letters": 4674,
+        "buckets": [
+          750,
+          670,
+          953,
+          2301
+        ],
+        "newly_covered": 192,
+        "unseen_types": 652,
+        "newly_covered_types": 151,
+        "transitions": [
+          [
+            558,
+            134,
+            50,
+            8
+          ],
+          [
+            0,
+            405,
+            255,
+            10
+          ],
+          [
+            0,
+            0,
+            674,
+            279
+          ],
+          [
+            0,
+            0,
+            0,
+            2301
+          ]
+        ],
+        "illustrative_net_hits": 116.65,
+        "illustrative_recall_points": 2.496
+      },
+      "two_unflagged": {
+        "letters": 1880,
+        "buckets": [
+          304,
+          278,
+          379,
+          919
+        ],
+        "newly_covered": 92,
+        "unseen_types": 267,
+        "newly_covered_types": 71,
+        "transitions": [
+          [
+            212,
+            65,
+            21,
+            6
+          ],
+          [
+            0,
+            162,
+            107,
+            9
+          ],
+          [
+            0,
+            0,
+            277,
+            102
+          ],
+          [
+            0,
+            0,
+            0,
+            919
+          ]
+        ],
+        "illustrative_net_hits": 52.51,
+        "illustrative_recall_points": 2.793
+      },
+      "five_unflagged": {
+        "letters": 4674,
+        "buckets": [
+          750,
+          670,
+          953,
+          2301
+        ],
+        "newly_covered": 188,
+        "unseen_types": 652,
+        "newly_covered_types": 148,
+        "transitions": [
+          [
+            562,
+            134,
+            46,
+            8
+          ],
+          [
+            0,
+            405,
+            255,
+            10
+          ],
+          [
+            0,
+            0,
+            674,
+            279
+          ],
+          [
+            0,
+            0,
+            0,
+            2301
+          ]
+        ],
+        "illustrative_net_hits": 115.03,
+        "illustrative_recall_points": 2.461
+      }
+    }
+  }
+}

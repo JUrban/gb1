@@ -1,0 +1,246 @@
+row	start0	kind	stages	working	image	other_working	other_image	shorter_working	shorter_image	raw_working	raw_image
+3.05	1	1:1	111	der	den	1.02 1.05 1.06 1.08 1.11	2.03 5.06 5.24 6.01 6.09			unter der jüngeren mathematikern ist das schon wesentlich anders.	unter den jüngeren mathematikern ist das schon wesentlich anders.
+3.11	3	1:1	011	gewisse	gewissen	53.05	5.03	84.08	84.08	erfreute sich an gewisse analogien zur algebra, die sich ausstellten,	erfreute sich an gewissen analogien zur algebra, die sich herausstellten,
+3.11	9	1:1	001	ausstellten	herausstellten					erfreute sich an gewisse analogien zur algebra, die sich ausstellten,	erfreute sich an gewissen analogien zur algebra, die sich herausstellten,
+3.12	0	multi	111	indem	in dem		31.14 37.24 84.10	120.17		indem man „oder“ „und“ in parallele setzte mit	in dem man „oder“ „und“ in parallele setzte mit
+3.14	2	1:1	111	dürftig	übrig		38.14 39.19			aber sehr dürftig.	aber sehr übrig.
+3.16	0	multi	111	weitere entwicklung	weiteren entwickelungen					weitere entwicklung, aber erst im zusammenhang mit diesen bekommt er seine	weiteren entwickelungen, aber erst im zusammenhang mit diesen bekommt er seine
+4.00	0	1:1	001	george	georges					george boole (the mathem. analysis of logic	georges boole (the mathem. analysis of logic
+4.09	1	1:1	011	und	u	1.07 1.08 1.12 2.01 2.03	16.16			wh. und russ. pr. math.	wh. u. russ. pr. math.
+4.14	1	multi	011	weitere gründe	weiterer grund					3) weitere gründe: abweichung von der üblichen bedeutung der logischen termini,	3) weiterer grund: abweichung von der üblichen bedeutung der logischen termini,
+4.15	4	1:1	111	einen	den	5.03 8.25 94.08 100.20	2.03 3.17 5.06 5.24 6.01	3.01 3.09 9.02 12.21 18.03		zu denen man durch einen mathematischen formalismus gedrängt wird.	zu denen man durch den mathematischen formalismus gedrängt wird.
+4.17	2	multi	001	uns erörtern	unerörtert					hier nicht uns erörtern	hier nicht unerörtert
+4.18	0	1:1	101	müssen	lassen	82.14 114.01 117.15	21.11 34.22 84.19 102.19			müssen?. hinweis auf übersetzungen von hertz.	lassen. hinweis auf die von hertz
+4.18	3	1:1	111	übersetzungen	die		1.02 1.04 1.08 1.09 1.10			müssen?. hinweis auf übersetzungen von hertz.	lassen. hinweis auf die von hertz
+5.05	9	1:1	111	engsten	lauten					die verfolgung dieser probleme bringt die theoretische logik in engsten	die verfolgung dieser probleme bringt die theoretische logik in lauten
+5.09	4	1:1	111	der	von	1.02 1.05 1.06 1.08 1.11	1.02 1.13 2.00 2.03 2.12			insbesondere erscheint das verhältnis der logik und mathematik in einer neuen licht.	insbesondere erscheint das verhältnis von logik und mathematik in einem neuen licht.
+5.09	9	1:1	011	einer	einem	10.14 15.14 22.18 47.01 53.05	13.16 13.17 13.18 13.20 37.15	3.01 3.09 9.02 12.21 18.03	3.01 3.09 9.02 12.21 18.03	insbesondere erscheint das verhältnis der logik und mathematik in einer neuen licht.	insbesondere erscheint das verhältnis von logik und mathematik in einem neuen licht.
+5.11	0	1:1	011	literatur	natur					literatur	natur
+5.13	0	1:1	011	methode	gebilde	9.01 38.11 43.13 43.20 84.05				methode neue einblicke	gebilde neue einblicke
+24.03	4	1:1	001	abgeschlossener	abgeschlossene		38.06	31.08	31.08	kleinste gegenüber unseren regeln abgeschlossener bereich, der alle eigentlichen	kleinste gegenüber unseren regeln abgeschlossene bereich, der alle eigentlichen
+24.06	6	1:1	111	iv	¤	22.10 29.04 30.04				durch hinzunahme der formeln ii, iii, iv	durch hinzunahme der formeln ii, iii, ¤
+24.13	4	multi	011	aus der	unserer	54.11 84.10	90.25		17.17 120.04	können alle mit hilfe aus der zeichen	können alle mit hilfe unserer zeichen
+24.14	4	1:1	111	v	¤	22.13 42.02				mit hilfe von i - v	mit hilfe von i ¤
+24.25	5	gap	111	iv		22.10 29.04 30.04				die aus i, ii, iii, iv ¤	die aus i, ii, iii ¤
+26.01	4	1:1	001	sofern	sooft		11.10			ableitung von ¤ aus: sofern man ¤	ableitung von ¤ aus: sooft man ¤
+28.01	0	1:1	111	bemerkungen	bemerkung		17.01 17.08 26.04 32.02 37.20	17.01 17.08 26.04 32.02 37.20		bemerkungen: statt der dritten formel unter ii kann auch genommen werden	bemerkung. statt der dritten formel unter ii kann auch genommen werden
+29.04	7	1:1	111	iv	¤	22.10 24.06 24.25 30.04				von den übrigen formeln i, ii, iii, iv	von den übrigen formeln i, ii, iii, ¤.
+55.01	5	multi	011	zwischenbeziehung	zwischen beziehung					axiomensystem von huntington für die zwischenbeziehung.	axiomensystem von huntington für die zwischen beziehung.
+55.03	2	gap	001		liegt		5.10 97.12			¤ : „¤ ?? zwischen ¤ und ¤ “.	¤ ¤ liegt zwischen ¤ und ¤
+56.08	0	1:1	111	hierzu	hinzu		41.23 50.19 51.25 122.07 122.08			hierzu folgendes	hinzu folgendes:
+57.06	7	1:1	111	bereichs	bereiches			5.03 24.02 24.03 60.21 89.08	5.03 24.02 24.03 60.21 89.08 82.19	wenn wir auch die logischen gesetze dieses bereichs durch formeln darstellen wollen	wenn wir auch die logischen gesetze dieses bereiches durch formeln darstellen wollen,
+57.08	5	1:1	011	argumente	argumenten	51.28 52.01 52.05 52.08 52.09		52.05 52.06 52.11 100.17 114.05	52.05 52.06 52.11 100.17 114.05	so brauchen wir formelvariablen mit argumente.	so brauchen wir formelvariablen mit argumenten.
+57.11	6	multi	111	s 52						bemerkung über die unterscheidung von ¤ s. 52	bemerkung über die unterscheidung von ¤ .
+57.12	4	1:1	011	gleichungsaxiome	gleichheitsaxiome					vorteil der vereinfachung der gleichungsaxiome.	vorteil der vereinfachung der gleichheitsaxiome.
+57.15	2	1:1	011	einsetzungsregeln	einsetzungsregel	63.12				erläuterung der einsetzungsregeln für ¤ usw. neutrale variablen.	erläuterung der einsetzungsregel für ¤ usw. neutrale variable.
+57.15	7	1:1	011	variablen	variable	7.11 8.13 53.06 59.05 62.13	23.06 51.28 52.01 52.03 52.07			erläuterung der einsetzungsregeln für ¤ usw. neutrale variablen.	erläuterung der einsetzungsregel für ¤ usw. neutrale variable.
+58.03	2	multi	011	vorderglied	im vordergliede	37.16 43.03 43.22 118.10			37.16 43.22	allgemeine urteil?? vorderglied und das?? allgemeine urteil	allgemeine urteil im vordergliede und das negierte allgemeine urteil.
+58.03	5	gap	011		negierte					allgemeine urteil?? vorderglied und das?? allgemeine urteil	allgemeine urteil im vordergliede und das negierte allgemeine urteil.
+60.01	1	1:1	011	prädikate	prädikaten	5.04 120.18 123.06 123.07 123.08		51.20	51.20	bei prädikate mit mehrere subjekte muss angegeben werden auf welches subjekt sich	¤ bei prädikaten mit mehreren subjekten muss angegeben werden auf welches subjekt sich
+60.01	3	multi	011	mehrere subjekte	mehreren subjekten					bei prädikate mit mehrere subjekte muss angegeben werden auf welches subjekt sich	¤ bei prädikaten mit mehreren subjekten muss angegeben werden auf welches subjekt sich
+60.06	2	multi	011	all zeichen	allzeichen	95.04	69.03 74.04 75.03 96.18 97.01			für das all-zeichen ausgangsformel: ¤	für das allzeichen ausgangsformel: ¤
+60.09	3	gap	111	die		1.02 1.04 1.08 1.09 1.10				notwendige bedingung für die anwendung: ¤ darf nur an der angegebenen argumentstelle auftreten.	notwendige bedingung für anwendung: ¤ darf nur an der angegebenen argumentstelle auftreten.
+60.12	0	1:1	111	sollten	wollten					sollten wir hieraus ¤	wollten wir hieraus ¤
+60.13	4	1:1	001	einsetzung	einsetzungen	15.14 17.03 18.06 23.18 30.18	53.09		15.14 17.03 18.06 23.18 30.18	so würden wir durch einsetzung erhalten: 1 für ¤	so würden wir durch einsetzungen erhalten: ¤ für ¤
+60.22	2	1:1	011	eins	seins	95.05 117.11	62.20		5.23 22.19 33.27 44.20 44.21	allzeichens eines eins	allzeichens eines seins
+61.02	1	1:1	001	ableitung	ableitungen	8.25 16.01 26.01 51.03 90.16			8.25 16.01 26.01 51.03 90.16	einfachste ableitung	einfachste ableitungen
+89.07	5	1:1	111	argumente	argumenten	51.28 52.01 52.05 52.08 52.09		52.05 52.06 52.11 100.17 114.05	52.05 52.06 52.11 100.17 114.05	einer logischen funktion von zwei argumente entspricht eine menge von paaren	einer logischen funktion von zwei argumenten entspricht eine menge von paaren
+89.11	10	gap	111	in		1.05 1.13 2.11 3.03 3.07				¤ hat den wert wahr dann und nur dann, wenn in der	¤ hat den wert wahr dann und nur dann, wenn der
+89.19	2	gap	111	ist		1.09 2.02 2.03 3.03 3.05				formel erfüllbar ist, so ist ihr gegenteil nicht allgemeingültig.	formel erfüllbar, so ist ihr gegenteil nicht allgemeingültig.
+90.03	1	1:1	111	uf	auf		4.18 7.11 8.04 12.01 12.18			zurück uf den begriff ¤ - zählig identisch.	zurück auf den begriff ¤ -zählig identisch.
+90.14	1	1:1	111	satz	sätze	31.04 33.28 37.13 37.15 37.16	11.06 11.20 12.01 12.18 31.10			¤ satz.	¤ sätze.
+90.16	3	1:1	111	sinn	sinne	51.21	68.03 68.10		51.21	und zwar im sinn der ableitung durch den prädikatenkalkül.	und zwar im sinne der ableitung durch den prädikatenkalkül.
+90.17	2	gap	111	der		1.02 1.05 1.06 1.08 1.11				gleichbedeutend mit der ableitbarkeit von ¤ ,	gleichbedeutend mit ableitbarkeit von ¤ ,
+90.20	3	multi	001	statt pu	¤					also allgemeingültigkeit von statt pu variable ¤	also allgemeingültigkeit von ¤ variable ¤
+90.25	7	1:1	001	ausprobiert	ausprobieren					frage der vollständigkeit unserer regeln. nur empirisch ausprobiert.	frage der vollständigkeit unserer regeln. nur empirisch ausprobieren.
+104.08	6	1:1	111	nicth	nicht		1.09 2.04 3.04 3.07 4.17			mit allem bisherigen kommt man noch nicth über das endliche hinüber.	mit allem bisherigen kommt man noch nicht über das endliche hinaus.
+104.08	10	1:1	001	hinüber	hinaus					mit allem bisherigen kommt man noch nicth über das endliche hinüber.	mit allem bisherigen kommt man noch nicht über das endliche hinaus.
+104.12	0	1:1	001	axiome	axiom	17.02 17.05 37.01 37.03 38.17	22.18 43.20 117.08 117.10	22.18 43.20 117.08 117.10		axiome erster stufe!	axiom erster stufe!
+104.21	0	1:1	111	heuristisch	heuristische		82.12			(heuristisch)	(heuristische)
+104.22	0	1:1	001	dann	denn	3.01 5.24 11.09 11.10 23.13	38.15 43.06 58.02 84.07 84.10			dann: wir betrachten die menge derjenigen elemente von ¤ , welche die eigenschaft ¤	denn: wir betrachten die menge derjenigen elemente von ¤, welche die eigenschaft ¤
+104.23	0	1:1	111	haben	hat	1.12 2.05 3.07 6.07 6.08	1.04 1.05 5.03 5.24 6.01			haben. diese ersetzt die eigenschaft ¤ .	hat. diese besitzt die eigenschaft ¤.
+104.23	2	1:1	011	ersetzt	besitzt	81.21 82.20 82.21				haben. diese ersetzt die eigenschaft ¤ .	hat. diese besitzt die eigenschaft ¤.
+106.21	0	1:1	111	beweise	beweis		24.19 29.01 37.18 39.01 43.02	24.19 29.01 37.18 39.01 43.02		beweise bei dedekind: „was sind und was sollen die zahlen“	beweis bei dedekind: „was sind und was sollen die zahlen“
+108.13	7	1:1	011	dinge	dingen	39.11 46.02 46.03 88.11 88.17	123.04	39.02 39.04 39.07 68.02 89.12	39.02 39.04 39.07 68.02 89.12	bemerkung: die paare können paare von ¤ - dinge oder von ¤ - dinge sein	bemerkung: die paare können paare von ¤ dingen oder von ¤ dingen sein
+108.13	11	1:1	111	dinge	dingen	39.11 46.02 46.03 88.11 88.17	123.04	39.02 39.04 39.07 68.02 89.12	39.02 39.04 39.07 68.02 89.12	bemerkung: die paare können paare von ¤ - dinge oder von ¤ - dinge sein	bemerkung: die paare können paare von ¤ dingen oder von ¤ dingen sein
+108.17	0	1:1	111	i	¤	5.20 22.21 23.01 23.15 23.16				i.	¤.
+112.01	2	gap	111		dann		3.01 5.24 11.09 11.10 23.13			es braucht nur noch gefordert zu werden	es braucht dann nur noch gefordert zu werden
+112.12	8	1:1	011	jede	jeder	8.08 8.19 12.21 23.10 30.07	38.12 107.02			eventuell noch hinzunahme des axioms von neumann: in jede nicht leere menge	eventuell noch hinzunahme des axioms von neumann: in jeder nicht leeren menge
+112.12	10	1:1	111	leere	leeren			92.12	92.12	eventuell noch hinzunahme des axioms von neumann: in jede nicht leere menge	eventuell noch hinzunahme des axioms von neumann: in jeder nicht leeren menge
+112.13	6	multi	011	keine elemente	kein element		39.07			¤ gibt es ein element, das keine elemente von ¤ als elemente enthält.	¤ gibt es ein element, das kein element von ¤ als element enthält.
+112.13	11	1:1	111	elemente	element	31.04 31.12 32.03 32.28 38.01	32.01 37.16 39.07 89.13	32.01 37.16 39.07 89.13		¤ gibt es ein element, das keine elemente von ¤ als elemente enthält.	¤ gibt es ein element, das kein element von ¤ als element enthält.
+112.17	11	1:1	011	jede	jedem	8.08 8.19 12.21 23.10 30.07				von ¤ ist.; „vollzählig“ heisst eine menge, wenn sie zugleich mit jede	von ¤ ist; „vollzählig“ heisst eine menge, wenn sie zugleich mit jedem
+112.18	8	1:1	011	enthalten	elementen	90.18 102.19			32.01 37.16 39.07 89.13	element ¤ auch die elemente von ¤ zu enthalten hat.	element ¤ auch die elemente von ¤ zu elementen hat.
+114.01	8	gap	111		den		2.03 3.17 5.06 5.24 6.01			wir müssen nun regeln für das operieren mit gebundenen variablen haben.	wir müssen nun regeln für das operieren mit den gebundenen variablen haben.
+114.06	6	1:1	111	auffassung	fassung	92.07 96.21				einer formelvariablen zulassen. daher etwas andere auffassung.	einer formelvariablen zulassen. daher etwas andere fassung.
+8.04	8	1:1	011	nullgliedrige	eingliedrige					¤ im ersten feld wahr. tritt hier als nullgliedrige disjunktion auf.	¤ im ersten feld wahr. tritt hier als eingliedrige disjunktion auf.
+8.11	1	1:1	011	diese	die	1.05 1.09 2.05 3.17 6.09	1.02 1.04 1.08 1.09 1.10			in diese disjunktion als glieder aufgenommen, für deren	in die disjunktion als glied aufgenommen, für deren
+8.11	4	1:1	111	glieder	glied	10.15 30.14 66.04 74.03				in diese disjunktion als glieder aufgenommen, für deren	in die disjunktion als glied aufgenommen, für deren
+8.13	2	1:1	111	mit	bei	1.16 2.06 3.12 3.16 5.04	10.14 24.11 32.21 33.30 37.21			ganz ebenso mit drei variablen zugehöriges feld die darstellende wahrheitsfunktion	ganz ebenso bei drei variablen zugehöriges feld die darstellende wahrheitsfunktion
+8.19	0	multi	001	erstes feld	8 felder					erstes feld. jede wahrheitsfunktion von ¤ kann als disjunktion aus diesen speziellen?	8 felder. jede wahrheitsfunktion von ¤ kann als disjunktion aus diesen zu
+8.19	11	1:1	111	speziellen	zu	23.22 43.02	1.06 1.08 1.11 2.02 3.06	37.21		erstes feld. jede wahrheitsfunktion von ¤ kann als disjunktion aus diesen speziellen?	8 felder. jede wahrheitsfunktion von ¤ kann als disjunktion aus diesen zu
+8.20	3	1:1	111	disjunktiver	disjunktive	14.18	9.15 11.02 15.11 97.07			wahrheitsfunktionen dargestellt werden. disjunktiver normalform.	wahrheitsfunktionen dargestellt werden. disjunktive normalform.
+8.25	3	1:1	111	disjunktiven	distributiven	7.08 10.10 10.14	42.04 42.08			ableitung des einen disjunktiven gesetzes aus dem anderen.	ableitung des einen distributiven gesetzes aus dem anderen.
+9.02	3	gap	111		immer		7.09 8.03 40.10 51.20 92.01			, ob ein ausdruck den wert „wahr“ hat.	, ob ein ausdruck immer den wert „wahr“ habe.
+9.02	6	1:1	001	hat	habe	1.04 1.05 5.03 5.24 6.01	17.18 23.05			, ob ein ausdruck den wert „wahr“ hat.	, ob ein ausdruck immer den wert „wahr“ habe.
+9.06	1	multi	001	ist dieselbe wahrheitsfunktion wie						¤ ist dieselbe wahrheitsfunktion wie ¤	¤ „ „ „ „ ¤
+9.07	1	multi	001	ist dieselbe wahrheitsfunktion wie						¤ ist dieselbe wahrheitsfunktion wie ¤	¤ „ „ „ „ ¤
+9.09	0	1:1	001	sheffersches	sheffers					sheffersches symbol.	sheffers symbol.
+9.11	1	multi	001	dasselbe wie	¤					¤ dasselbe wie ¤	¤ ¤ „ „ ¤
+9.12	1	multi	001	dasselbe wie						¤ dasselbe wie ¤	¤ „ „ ¤
+9.13	1	multi	111	dasselbe wie						¤ dasselbe wie ¤	¤ „ „ ¤
+9.17	3	1:1	011	dargestellte	dargestellter	11.06		8.20 51.19 68.08 68.10 118.03	8.20 51.19 68.08 68.10 118.03	durch verschiedene ausdrücke dargestellte wahrheitsfunktionen.	durch verschiedene ausdrücke dargestellter wahrheitsfunktionen.
+10.02	1	gap	001	zu		1.06 1.08 1.11 2.02 3.06				aufgabe: zu verifizieren, dass	aufgabe: verifizieren, dass
+10.08	0	1:1	111	sowie	also	41.13 112.20	7.07 13.07 13.20 22.14 24.02			sowie auch ¤	also auch ¤
+10.13	0	1:1	111	sowohl	also	18.02	7.07 13.07 13.20 22.14 24.02			sowohl wie ¤	also wie ¤
+10.17	0	1:1	111	sowie	also	41.13 112.20	7.07 13.07 13.20 22.14 24.02			sowie ¤	also ¤
+33.14	0	1:1	011	vermehrung	vermeidung	32.28				vermehrung trivialer obersätze:	vermeidung trivialer obersätze:
+33.26	1	1:1	011	konnte	könnte	87.16				hier konnte	hier könnte
+37.03	0	1:1	111	anderer	andere		8.05 14.11 23.12 23.20 114.06			anderer normalform: die untersätze sind axiome, diese liegen in der ursprünglichen anwendung vor.	andere normalform: die untersätze sind axiome . diese liegt in der ursprünglichen anordnung vor.
+37.03	7	1:1	111	liegen	liegt		5.10 97.12			anderer normalform: die untersätze sind axiome, diese liegen in der ursprünglichen anwendung vor.	andere normalform: die untersätze sind axiome . diese liegt in der ursprünglichen anordnung vor.
+37.03	11	1:1	011	anwendung	anordnung	1.13 7.12 10.07 31.10 54.00	22.17			anderer normalform: die untersätze sind axiome, diese liegen in der ursprünglichen anwendung vor.	andere normalform: die untersätze sind axiome . diese liegt in der ursprünglichen anordnung vor.
+37.13	3	1:1	011	evidente	abundante	35.04				begriff des satzsystems. evidente sätze. ein satz heisst evident wenn er	begriff des satzsystems. abundante sätze. ein satz heisst abundant, wenn er
+37.13	8	1:1	011	evident	abundant					begriff des satzsystems. evidente sätze. ein satz heisst evident wenn er	begriff des satzsystems. abundante sätze. ein satz heisst abundant, wenn er
+37.15	7	1:1	001	den	einen	2.03 3.17 5.06 5.24 6.01	4.15 5.03 8.25 94.08 100.20		3.01 3.09 9.02 12.21 18.03	aus einem anderen satz des systems durch den unmittelbaren schluss erhalten wird, oder was dasselbe besagt, wenn er	aus einem anderen satz des systems durch einen unmittelbaren schluss erhalten werden, oder was dasselbe besagt, wenn er
+37.15	11	1:1	111	wird	werden	1.02 1.05 4.15 30.06 30.07	2.11 5.18 8.10 8.20 13.11			aus einem anderen satz des systems durch den unmittelbaren schluss erhalten wird, oder was dasselbe besagt, wenn er	aus einem anderen satz des systems durch einen unmittelbaren schluss erhalten werden, oder was dasselbe besagt, wenn er
+37.19	0	1:1	011	evidenten	inabundanten					evidenten? sätzen.	inabundanten sätzen.
+37.21	2	multi	111	speziell bei	zb		10.15 11.17 12.02 30.14 39.05			es sei speziell bei? ¤ und ¤ ableitbar; wir ersetzen ¤ durch	es sei zb ¤ aus ¤ ableitbar; wir ersetzen ¤ , ¤ durch
+37.21	5	1:1	111	und	aus	1.07 1.08 1.12 2.01 2.03	8.08 8.19 8.25 9.04 11.18			es sei speziell bei? ¤ und ¤ ableitbar; wir ersetzen ¤ durch	es sei zb ¤ aus ¤ ableitbar; wir ersetzen ¤ , ¤ durch
+37.22	3	1:1	111	si	so		3.13 6.13 11.08 11.17 13.03			¤ , „wenn ¤ , si ¤ “. das ist eine triviale form der herstellung	¤ , „wenn ¤ , so ¤ “. das ist eine triviale form der herstellung
+37.23	5	1:1	011	evident	abundant					von unabhängigkeit. ¤ ist hier evident, weil ¤ bereits	von unabhängigkeit. ¤ ist hier abundant, weil ¤ bereits
+44.29	3	1:1	011	a	¤	4.10 47.02 49.06 49.16 49.17				wenn aus dem a sein das b sein forlg	wenn aus dem ¤ sein das ¤ sein folgt
+44.29	6	1:1	011	b	¤	109.08				wenn aus dem a sein das b sein forlg	wenn aus dem ¤ sein das ¤ sein folgt
+44.29	8	1:1	011	forlg	folgt		12.02 68.06 117.03			wenn aus dem a sein das b sein forlg	wenn aus dem ¤ sein das ¤ sein folgt
+44.31	5	1:1	011	b	¤	109.08				¤ und wenn aus dem b sein das c sein folgt,	¤ und wenn aus dem ¤ sein das ¤ sein folgt,
+44.31	8	1:1	111	c	¤					¤ und wenn aus dem b sein das c sein folgt,	¤ und wenn aus dem ¤ sein das ¤ sein folgt,
+44.32	4	multi	111	a sein	¤					so folgt aus dem a sein das c sein.	so folgt aus dem ¤ das ¤ sein.
+44.32	7	1:1	111	c	¤					so folgt aus dem a sein das c sein.	so folgt aus dem ¤ das ¤ sein.
+47.01	4	1:1	011	jedes	jedem	6.07 6.08 12.18 21.01 22.18		8.08 8.19 12.21 23.10 30.07		man kann nun bei jedes schema in jede zeile einer der vier möglichkeiten	man kann nun bei jedem schema in jeder zeile einer der vier möglichkeiten
+47.01	7	1:1	011	jede	jeder	8.08 8.19 12.21 23.10 30.07	38.12 107.02			man kann nun bei jedes schema in jede zeile einer der vier möglichkeiten	man kann nun bei jedem schema in jeder zeile einer der vier möglichkeiten
+47.02	0	multi	111	a e i o	¤					a, e, i, o in betracht ziehen und zu suchen, ob ein richtiger schluss auskommt; auf diese weise	¤ in betracht ziehen und zusehen, ob ein richtiger schluss herauskommt; auf diese weise
+47.02	8	multi	111	zu suchen	zusehen					a, e, i, o in betracht ziehen und zu suchen, ob ein richtiger schluss auskommt; auf diese weise	¤ in betracht ziehen und zusehen, ob ein richtiger schluss herauskommt; auf diese weise
+47.02	14	1:1	011	auskommt	herauskommt	5.17				a, e, i, o in betracht ziehen und zu suchen, ob ein richtiger schluss auskommt; auf diese weise	¤ in betracht ziehen und zusehen, ob ein richtiger schluss herauskommt; auf diese weise
+51.15	0	multi	111	schlussweise nach leibniz	schluss ¤					schlussweise nach leibniz. des buches von hillebrand.	schluss ¤ . des buches von hillebrand.
+51.16	0	1:1	111	erwähnung	warnung	42.20				erwähnung	warnung
+51.18	0	1:1	011	hauptmangel	hauptmängel					hauptmangel der skizzierten prädikatentheorie: es fehlt die explizite angabe des subjekts,	hauptmängel der skizzierten prädikatentheorie: es fehlt die explizite angabe des subjekts,
+51.19	7	multi	111	mehrere gegenstände	mehreren gegenständen					und daher können auch nicht beziehungen zwischen mehrere gegenstände dargestellt werden.	und daher können auch nicht beziehungen zwischen mehreren gegenständen dargestellt werden.
+51.20	7	1:1	011	solche	solchen	2.11 5.23 23.15 23.17 33.29	69.04 95.04 96.21			in der mathematik haben wir immer mit solche beziehungen zu tun. bezeichnung: prädikat im	in der mathematik haben wir immer mit solchen beziehungen zu tun. bezeichnung: prädikate im
+51.20	12	1:1	011	prädikat	prädikate		5.04 60.01 120.18 123.06 123.07			in der mathematik haben wir immer mit solche beziehungen zu tun. bezeichnung: prädikat im	in der mathematik haben wir immer mit solchen beziehungen zu tun. bezeichnung: prädikate im
+51.25	4	1:1	001	hinzu	siehe	41.23 50.19 122.07 122.08				analogie zur algebraischen identität: hinzu	analogie zur algebraischen identität: siehe
+51.28	3	gap	111	dieselbe		6.10 6.11 6.12 6.15 7.00				in der mathematik dieselbe? bezeichnung für variablenwerte, also für variable funktionen, dabei aber ist die zahl der argumente	in der mathematik bezeichnung für variable werte, für variable funktionen, dabei aber ist die zahl der argumente
+51.28	6	multi	001	variablenwerte also	variable werte					in der mathematik dieselbe? bezeichnung für variablenwerte, also für variable funktionen, dabei aber ist die zahl der argumente	in der mathematik bezeichnung für variable werte, für variable funktionen, dabei aber ist die zahl der argumente
+84.05	2	1:1	011	der	derselben	1.02 1.05 1.06 1.08 1.11	22.18			identisch. nach der? methode ergibt sich, dass jede formel ¤ - zählig	identisch. nach derselben methode ergibt sich, dass jede solche formel ¤ - zählig
+84.05	8	gap	011		solche		2.11 5.23 23.15 23.17 33.29			identisch. nach der? methode ergibt sich, dass jede formel ¤ - zählig	identisch. nach derselben methode ergibt sich, dass jede solche formel ¤ - zählig
+84.06	4	gap	111	eg		17.18				identisch ist, wenn ¤ eg eine anzahl ist.	identisch ist, wenn ¤ eine anzahl ist.
+84.07	10	1:1	011	zählige	zählig		82.06 90.03	82.06 90.03		es gilt aber nicht die umkehrung; denn es gibt ¤ - zählige identische formeln	es gilt aber nicht die umkehrung; denn es gibt ¤ - zählig identische formeln
+84.10	10	multi	011	in dem	indem	31.14 37.24	3.12		120.17	denn die ¤ - zählige umformung entsteht aus der ¤ - zähligen, in dem für jede	denn die ¤-zählige umformung entsteht aus der ¤ zähligen, indem für jede
+84.11	8	1:1	001	variablen	variable	7.11 8.13 53.06 57.15 59.05	23.06 51.28 52.01 52.03 52.07			variable, in welcher ¤ als index vorkommt die variablen eingesetzt hat, weil stets	variable, in welcher ¤ als index vorkommt, die variable eingesetzt werden, wo stets
+84.11	10	multi	001	hat weil	werden wo					variable, in welcher ¤ als index vorkommt die variablen eingesetzt hat, weil stets	variable, in welcher ¤ als index vorkommt, die variable eingesetzt werden, wo stets
+84.12	3	1:1	011	da	der	2.11 82.12	1.02 1.05 1.06 1.08 1.11			anstelle von ¤ da index 1 steht.	anstelle von ¤ der index 1 steht.
+84.17	9	multi	111		¤ ein					diese ist die zweizählige umformung setzen wir hier für ¤ ,	diese ist die zweizählige umformung setzen wir hier für ¤ ein ¤,
+87.16	7	1:1	011	konnte	könnte	33.26				andrerseits aber: wäre die formel ableitbar, so konnte	andrerseits aber: wäre die formel ableitbar, so könnte
+87.23	0	1:1	111	erfüllbar	erfüllt	89.18 89.19 100.11 100.12 102.21	39.09 39.12			erfüllbar. ebenso ¤	erfüllt. ebenso ¤
+87.27	1	1:1	111	folgen	folgt	22.16 95.05	12.02 44.21 44.31 44.32 68.06			also folgen ¤	also folgt ¤
+88.09	6	multi	001	variable a	variablem ¤	117.15				was ist wert für ¤ bei variable a? wertverlauf.	was ist wert für ¤ bei variablem ¤? wertverlauf.
+88.13	2	1:1	111	logische	logischen	1.14 1.16 2.07 2.12 92.08	1.06 1.07 1.11 2.06 2.14	11.20 31.19	11.20 31.19	zusammensetzung von logische funktionen ¤	zusammensetzung von logischen funktionen ¤
+92.01	0	multi	001	einfachster fall	einfachste fälle					einfachster fall des entscheidungsproblems. wir können immer annehmen, dass die	einfachste fälle des entscheidungsproblems . wir können immer annehmen, dass die
+92.08	1	1:1	001	wenn	wann	3.01 5.24 6.13 11.08 11.09				frage, wenn eine formel identisch wahr. logische funktionen (bzw mengen).	frage, wann eine formel identisch wahr. logische funktion (bzw menge).
+92.08	7	1:1	111	funktionen	funktion	51.28 52.01 88.13 100.18	88.12 89.07 89.09 105.22 106.24	88.12 89.07 89.09 105.22 106.24		frage, wenn eine formel identisch wahr. logische funktionen (bzw mengen).	frage, wann eine formel identisch wahr. logische funktion (bzw menge).
+92.08	9	1:1	111	mengen	menge	108.12 108.14 120.18	89.00 89.07 89.09 89.12 104.22			frage, wenn eine formel identisch wahr. logische funktionen (bzw mengen).	frage, wann eine formel identisch wahr. logische funktion (bzw menge).
+92.12	5	1:1	011	komplementmenge	komplementärmenge					aussage: menge leer, nicht leer, komplementmenge leer, nicht leer.	aussage: menge leer, nicht leer, komplementärmenge leer, nicht leer.
+92.15	1	1:1	111	ausgehen	ausgehend	15.13	17.02			2. ausgehen von der axiomatik. ¤ axiome	2. ausgehend von der axiomatik. ¤ axiome
+92.17	0	multi	011	an stelle	anstelle	118.13	84.12			an stelle der axiome nur solche ohne freie variablen gesetzt werden.	anstelle der axiome können solche ohne freie variablen gesetzt werden.
+92.17	4	1:1	111	nur	können	2.11 3.01 5.03 5.23 8.03	2.08 3.08 24.05 24.13 34.22			an stelle der axiome nur solche ohne freie variablen gesetzt werden.	anstelle der axiome können solche ohne freie variablen gesetzt werden.
+92.20	1	1:1	011	bezeichnung	beziehung	1.04 46.01 51.20 51.28	1.06 33.29 80.03 87.18 102.14			duale bezeichnung: allgemeingültigkeit, erfüllbarkeit. problem der abhängigkeit = problem der allgemeingültigkeit	duale beziehung: allgemeingültigkeit, erfüllbarkeit. problem der abhängigkeit ¤ problem der allgemeingültigkeit
+95.02	0	1:1	111	allgemeine	allgemeinere	58.03 62.13 68.10 83.15 94.06	31.17	72.11 88.01		allgemeine resultate.	allgemeinere resultate.
+95.04	9	multi	001	vorne stehenden all zeichen	voranstehenden allzeichen					jede formel ist deduktionsgleich mit einer solchen, wo die vorne stehenden all-zeichen sämtlich	jede formel ist deduktionsgleich mit einer solchen, wo die voranstehenden allzeichen sämtlich
+96.18	2	1:1	011	sukzessiv	sukzessive		53.07			so können sukzessiv alle allzeichen hinter der seinszeichen gebracht werden,	so können sukzessive alle allzeichen hinter die seinszeichen gebracht werden,
+96.18	6	1:1	111	der	die	1.02 1.05 1.06 1.08 1.11	1.02 1.04 1.08 1.09 1.10			so können sukzessiv alle allzeichen hinter der seinszeichen gebracht werden,	so können sukzessive alle allzeichen hinter die seinszeichen gebracht werden,
+1.02	5	multi	001	vorlesungen behandeln	vorlesung handeln soll					die disziplin, von der die vorlesungen behandeln, wird als mathematische logik	die disziplin, von der die vorlesung handeln soll, wird als mathematische logik
+1.03	6	multi	111	logik kalkül	logikkalkül					oder auch als symbolische logik oder logik-kalkül bezeichnet.	oder auch als symbolische logik oder logikkalkül bezeichnet.
+1.05	6	multi	111	gemacht wird	gebracht werden		96.18 97.07			analogie zur theoretischen physik zum ausdruck gemacht wird. in der tat hat diese	analogie zur theoretischen physik zum ausdruck gebracht werden. in der tat hat diese
+1.10	3	1:1	001	besteht	bestand	42.19 82.18	3.09			die ursprüngliche idee besteht vielmehr darin, eine formelsprache	die ursprüngliche idee bestand vielmehr darin, eine formelsprache
+1.14	0	1:1	001	hinzusehen	umzusetzen					hinzusehen. logische	umzusetzen. logische
+1.16	2	multi	111	zeichen sprache	zeichensprache					die logische zeichen-sprache zusammen mit derjenigen der mathematik und physik	die logische zeichensprache zusammen mit derjenigen der mathematik
+1.16	9	multi	111	und physik						die logische zeichen-sprache zusammen mit derjenigen der mathematik und physik	die logische zeichensprache zusammen mit derjenigen der mathematik
+2.03	4	multi	011	den wissenschaften	der wissenschaftlichen					dieser erfolg ist von den wissenschaften und insbesondere von der mathematischen welt freilich	dieser erfolg ist von der wissenschaftlichen und insbesondere von der mathematischen welt freilich
+2.04	2	multi	011	freundlich gegrüsst	freudig begrüsst					nicht allzu freundlich gegrüsst worden.	nicht allzu freudig begrüsst worden.
+2.05	0	1:1	011	diese	dies	1.05 1.09 3.17 6.09 8.10				diese hatte mehrere gründe: 1) einerseits haben sich wohl manche	dies hatte mehrere gründe: 1) einerseits hat sich wohl mancher
+2.05	6	1:1	111	haben	hat	1.12 3.07 6.07 6.08 6.09	1.04 1.05 5.03 5.24 6.01			diese hatte mehrere gründe: 1) einerseits haben sich wohl manche	dies hatte mehrere gründe: 1) einerseits hat sich wohl mancher
+2.05	9	1:1	011	manche	mancher					diese hatte mehrere gründe: 1) einerseits haben sich wohl manche	dies hatte mehrere gründe: 1) einerseits hat sich wohl mancher
+2.06	1	multi	011	falsche vorstellung						die falsche vorstellung erwartung gemacht, dass man mit hilfe eines logischen	die erwartung gemacht, dass man mit hilfe eines logischen
+2.08	3	1:1	001	daraus	uns	13.11 30.17	4.17 5.10 58.02 68.09 68.11			können. nun kann daraus aber schon der vergleich mit der geometrie	können. nun kann uns aber schon der vergleich mit der geometrie
+2.13	5	multi	001	allgemeinen brauchen wir	gewöhnlichen gebrauch werden					wir sie schlecht übersehen. im allgemeinen, brauchen wir durch das	wir sie schlecht übersehen. im gewöhnlichen gebrauch werden durch das
+2.14	8	1:1	011	überblicken	überblickt					gewohnte denken meist die logischen beziehungen sehr rasch überblicken.	gewohnte denken meist die logischen beziehungen sehr rasch überblickt.
+14.18	0	1:1	011	schlussprinzip	schlussprinzipien	12.18 12.21				schlussprinzip: „kontraposition“, disjunktiver schluss.	schlussprinzipien: „kontraposition“, disjunktiver schluss.
+15.11	0	1:1	001	entsprechendes	entsprechend	70.09 117.02	1.11 6.11 97.11	1.11 6.11 97.11 125.11		entsprechendes dual für disjunktive normalform.	entsprechend dual für die disjunktive normalform.
+15.11	3	gap	001		die		1.02 1.04 1.08 1.09 1.10			entsprechendes dual für disjunktive normalform.	entsprechend dual für die disjunktive normalform.
+16.03	6	multi	111	unübersichtlichkeit	und übersichtlichkeit					trennung von formeln und regeln. daher unübersichtlichkeit.	trennung von formeln und regeln. daher und übersichtlichkeit.
+16.10	0	1:1	111	notwendigkeit	entbehrlichkeit	52.03	9.03			notwendigkeit der dritten formel. ersetzbarkeit der drei lauter durch die eine	entbehrlichkeit der dritten formel. ersetzbarkeit der drei letzten durch die eine
+16.10	7	1:1	011	lauter	letzten	23.15				notwendigkeit der dritten formel. ersetzbarkeit der drei lauter durch die eine	entbehrlichkeit der dritten formel. ersetzbarkeit der drei letzten durch die eine
+16.11	2	1:1	001	später	zuletzt	52.13				¤ erst später bringen	¤ erst zuletzt bringen.
+17.02	1	1:1	111	ausgehend	ausgehen		15.13 92.15			1. ausgehend von identische formeln oder axiome	1. ausgehen von identischen formeln oder axiomen
+17.02	3	1:1	011	identische	identischen	9.18 12.19 12.21 13.13 30.10	15.14 16.01 21.10 21.16 24.15	10.07 65.19 65.20 82.06 83.03	10.07 65.19 65.20 82.06 83.03	1. ausgehend von identische formeln oder axiome	1. ausgehen von identischen formeln oder axiomen
+17.02	6	1:1	011	axiome	axiomen	37.01 37.03 38.17 39.01 39.08	102.20	22.18 43.20 117.08 117.10	22.18 43.20 117.08 117.10	1. ausgehend von identische formeln oder axiome	1. ausgehen von identischen formeln oder axiomen
+17.07	6	1:1	011	von	der	1.02 1.13 2.00 2.03 2.12	1.02 1.05 1.06 1.08 1.11			system von frege (s. 16) system von pr. math.	system von frege (s. 16.) system der pr. math.
+17.12	0	1:1	111	weitergehend	weitergehen					weitergehend	weitergehen
+17.13	1	1:1	011	die	der	1.02 1.04 1.08 1.09 1.10	1.02 1.05 1.06 1.08 1.11			in die richtung des zusammendrängens. formel von nicod	in der richtung des zusammendrängens. formel von nicod
+17.17	5	1:1	011	darunter	darin		1.10 3.09 5.10			implikation als grundzeichen, unser schema. darunter kommt ¤ nicht vor	implikation als grundzeichen, unser schema. darin kommt ¤ nicht vor
+17.18	2	1:1	001	eg	irgend					man habe eg zwei ausdrücke ¤ .	man habe irgend zwei ausdrücke ¤
+17.19	1	1:1	001	bildet	bilde	89.17 106.24	106.23			man bildet ¤ . aus dieser formel ¤	man bilde ¤ . aus dieser formel ¤
+18.03	2	1:1	011	setzt	setze	42.01				nämlich man setzt für ¤ ein ¤ , so bekommt man	nämlich man setze für ¤ ein ¤ , so bekommt man
+41.02	2	1:1	011	gelangt	gelingt					und dieses gelangt mit hilfe des schemas und der formeln i.	und dieses gelingt mit hilfe des schemas und der formeln i.
+41.03	5	1:1	011	vorliegendes	folgendes	38.17	56.08		120.02 48.01 112.19	bei der konjunktion würde genügen vorliegendes schema	bei der konjunktion würde genügen folgendes schema
+41.13	0	1:1	011	sowie	und	10.08 10.17 112.20	1.07 1.08 1.12 2.01 2.03			sowie die dazu duale ¤	und die dazu duale ¤
+41.23	4	gap	111		auch		1.03 3.01 5.24 7.01 10.08			bemerkung: die unabhängigkeit gilt noch, wenn hinzu genommen wird ¤ (wie bei schröder!)	bemerkung: die unabhängigkeit gilt auch noch, wenn hinzugenommen werden ¤ (bei schröder!)
+41.23	6	multi	001	hinzu genommen wird	hinzugenommen werden					bemerkung: die unabhängigkeit gilt noch, wenn hinzu genommen wird ¤ (wie bei schröder!)	bemerkung: die unabhängigkeit gilt auch noch, wenn hinzugenommen werden ¤ (bei schröder!)
+41.23	10	gap	001	wie		1.08 1.12 2.00 6.10 6.11				bemerkung: die unabhängigkeit gilt noch, wenn hinzu genommen wird ¤ (wie bei schröder!)	bemerkung: die unabhängigkeit gilt auch noch, wenn hinzugenommen werden ¤ (bei schröder!)
+42.01	0	1:1	011	nämlich	indem	6.13 8.10 18.03 22.20 30.08	3.12		120.17	nämlich man setzt ¤ .	indem man setzt ¤
+42.06	0	1:1	111	scheitert	zeigt					, scheitert sich, wenn wir unsere wertung so modifizieren, dass wir	, zeigt sich, wenn wir unsere wertung so modifizieren, dass wir
+42.19	1	1:1	111	besteht	steht	1.10 82.18	32.16 60.23 84.12 118.09			es besteht also in dieser hinsicht keine dualität.	es steht also in dieser hinsicht keine dualität.
+42.25	0	multi	111	aber auch hiermit bekommen wir nicht die gewöhnliche bedeutung des hypothetischen satzes						aber auch hiermit bekommen wir nicht die gewöhnliche bedeutung des hypothetischen satzes	
+43.01	0	1:1	001	hatten	¤					hatten den aristotelischen	¤ den aristotelischen
+43.02	2	1:1	111	speziellen	zu	8.19 23.22	1.06 1.08 1.11 2.02 3.06	37.21		nachträge: wir speziellen beweis so angerichtet, dass	nachträge: wir zu beweis so eingerichtet, dass
+43.02	5	1:1	111	angerichtet	eingerichtet					nachträge: wir speziellen beweis so angerichtet, dass	nachträge: wir zu beweis so eingerichtet, dass
+43.04	1	1:1	011	gocklenischen	goklenischen					beim gocklenischen beweis ergibt sich von selbst, dass alle obersätze dasselbe hinterglied	beim goklenischen beweis ergibt sich von selbst, dass alle obersätze dasselbe hinterglied
+43.05	0	1:1	111	haben	hat	1.12 2.05 3.07 6.07 6.08	1.04 1.05 5.03 5.24 6.01			haben wie der zu beweisende satz.	hat wie der zu beweisende satz.
+43.06	2	1:1	011	jeden	jedem	35.03 88.11				denn bei jeden schluss stimmt das hinterglied des	denn bei jedem schluss stimmt das hinterglied des
+43.10	3	1:1	011	gocklenischen	goklenischen					man kann den gocklenischen beweis so spezialisieren, dass als untersatz	man kann den goklenischen beweis so spezialisieren, dass als untersätze
+43.10	9	1:1	001	untersatz	untersätze	32.18	33.30 37.01 37.03			man kann den gocklenischen beweis so spezialisieren, dass als untersatz	man kann den goklenischen beweis so spezialisieren, dass als untersätze
+43.20	6	multi	111	axiom	axiome zusammen	22.18 117.08 117.10				methode man nehme alle hinterglieder der axiom??. dann hat man zunächst den trivialen satz	methode man nehme alle hinterglieder der axiome zusammen. dann hat man zunächst den trivialen satz
+75.02	0	multi	111	hinter einander	hintereinander					hinter einander	hintereinander
+75.03	3	1:1	111	folgenden	folgende		48.01 112.19	120.02	120.02	anwendung auf mehrere folgenden allzeichen bzw seinszeichen.	anwendung auf mehrere folgende allzeichen bzw seinszeichen.
+77.02	1	1:1	111	zur	für	1.05 2.01 3.11 8.26 26.02	1.11 1.12 3.15 5.03 6.10			beispiel zur herstellung der normalform.	beispiel für herstellung der normalform.
+80.02	3	1:1	111	beispiele	beispiel		10.11 13.02 29.15 32.06 35.04	10.11 13.02 29.15 32.06 35.04		anwendung auf theorien. beispiele.	anwendung auf theorien. beispiel.
+81.20	3	multi	111		¤ und					frage der „widerspruchsfreiheit“. ¤ nicht beide ableitbar.	(frage der „widerspruchsfreiheit“. ¤ und ¤ nicht beide ableitbar.
+81.21	0	gap	111	würde		41.03 87.25				würde? ¤ ersetzt durch ¤	¤ ersetzen durch ¤
+81.21	2	1:1	111	ersetzt	ersetzen	82.20 82.21 104.23	37.21 40.21 41.10 43.23		69.20	würde? ¤ ersetzt durch ¤	¤ ersetzen durch ¤
+81.22	2	1:1	111	variablen	variable	7.11 8.13 53.06 57.15 59.05	23.06 51.28 52.01 52.03 52.07			allerdings für variablen mit verschiedene argumentzahl verschiedene variablen.	allerdings für variable mit verschiedener argumentzahl verschiedene variablen.
+81.22	4	1:1	011	verschiedene	verschiedener	9.17 31.13 60.04				allerdings für variablen mit verschiedene argumentzahl verschiedene variablen.	allerdings für variable mit verschiedener argumentzahl verschiedene variablen.
+82.15	2	gap	111		des		2.02 3.04 3.13 8.25 10.15			der formeln	der formeln des
+82.16	0	gap	111	des		2.02 3.04 3.13 8.25 10.15				des prädikatenkalküls	prädikatenkalküls
+82.17	0	multi	011	zurück bekommen	zurückbekommen					zurück bekommen.	zurückbekommen.
+82.19	0	multi	011	zb zweizählige bereiche	z b zweizähliger bereich					zb zweizählige bereiche. 1, 2.	z.b. zweizähliger bereich. 1, 2.
+82.22	7	1:1	111	belieb	belieben					ebenso ¤ usw. für ¤ kann nach belieb ¤ bzw ¤	ebenso ¤ usw. für ¤ kann nach belieben ¤ bzw ¤
+120.02	0	1:1	011	formulieren	formeln		16.02 16.03 16.15 17.02 17.06			formulieren wie folgend	formeln wie folgende
+120.02	2	1:1	011	folgend	folgende		48.01 112.19			formulieren wie folgend	formeln wie folgende
+120.04	2	1:1	111	jetzt	mit	118.13 118.15 118.17	1.16 2.06 3.12 3.16 5.04			wir können jetzt unser voriges problem, ob jede allgemeingültige formel der ersten stufe	wir können mit unser früheres problem, ob jede allgemeingültige formel der ersten stufe
+120.04	4	1:1	111	voriges	früheres					wir können jetzt unser voriges problem, ob jede allgemeingültige formel der ersten stufe	wir können mit unser früheres problem, ob jede allgemeingültige formel der ersten stufe
+120.05	11	gap	011	keine		11.11 17.05 24.07 30.03 30.14		38.15 39.07		beweisbar ist dahin präzisieren: wenn eine formel der ersten stufe (mit keine freien	beweisbar ist dahin präzisieren: wenn eine formel der ersten stufe (mit freien
+120.06	3	1:1	111	zweiter	zweiten	3.09	8.05 118.06 124.20 125.16			formelvariablen) auf der zweiter stufe beweisbar ist, ist sie dann auch auf der ersten stufe	formelvariablen) auf der zweiten stufe beweisbar ist, ist sie dann auch auf der ersten stufe
+120.13	5	multi	111	umkehrbare	umkehrbar eindeutige			117.05	117.05	andere darstellung: es gibt eine umkehrbare abbildung auf einer echten teilmenge.	andere darstellung: es gibt eine umkehrbar eindeutige abbildung auf eine echte teilmenge.
+120.13	8	multi	111	einer echten	eine echte					andere darstellung: es gibt eine umkehrbare abbildung auf einer echten teilmenge.	andere darstellung: es gibt eine umkehrbar eindeutige abbildung auf eine echte teilmenge.
+120.18	3	multi	111	alle formeln	als formel					äquivalenz zweier mengen, alle formeln für die zugehörige prädikate.	äquivalenz zweier mengen, als formel für die zugehörigen prädikate:
+120.18	7	1:1	011	zugehörige	zugehörigen		89.12			äquivalenz zweier mengen, alle formeln für die zugehörige prädikate.	äquivalenz zweier mengen, als formel für die zugehörigen prädikate:
+122.07	2	multi	001	hinzu genommen	hinzugenommen	41.23	30.06			wird noch hinzu genommen ¤ , so haben wir unendlich - abzählbar -	wird noch hinzugenommen ¤ , so haben wir unendlich abzählbar.
+123.03	0	1:1	011	mannigfaltige	mannigfaltigen					mannigfaltige bildungen -	mannigfaltigen bildungen.
+123.06	2	1:1	111	prädikate	prädikaten	5.04 60.01 120.18 125.10		51.20	51.20	beziehung zwischen prädikate =.	beziehung zwischen prädikaten.
+123.08	8	1:1	111	prädikate	prädikaten	5.04 60.01 120.18 125.10		51.20	51.20	zunächst auf der ersten stufe schon eigenschaften von prädikate, beziehungen zwischen prädikate.	zunächst auf der ersten stufe schon eigenschaften von prädikaten , beziehungen zwischen prädikaten.
+123.08	11	1:1	011	prädikate	prädikaten	5.04 60.01 120.18 125.10		51.20	51.20	zunächst auf der ersten stufe schon eigenschaften von prädikate, beziehungen zwischen prädikate.	zunächst auf der ersten stufe schon eigenschaften von prädikaten , beziehungen zwischen prädikaten.
+123.12	1	1:1	111	axiomsystem	axiomensystem	38.11 38.15 40.12	37.20 40.01 55.01 102.17 103.07			jedes axiomsystem der ersten stufe lässt sich auffassen als eine solche beziehung zwischen den	jedes axiomensystem der ersten stufe lässt sich auffassen als eine solche beziehung zwischen den
+123.13	1	1:1	011	prädikate	prädikaten	5.04 60.01 120.18 125.10		51.20	51.20	variablen prädikate. mit hilfe der identität definierte eigenschaften von prädikate.	variablen prädikaten. - mit hilfe der identität definierte eigenschaften von prädikaten.
+123.13	9	1:1	111	prädikate	prädikaten	5.04 60.01 120.18 125.10		51.20	51.20	variablen prädikate. mit hilfe der identität definierte eigenschaften von prädikate.	variablen prädikaten. - mit hilfe der identität definierte eigenschaften von prädikaten.
+124.09	0	1:1	111	definition	definitionen	17.11 24.23 24.26 112.15 112.19	121.02		17.11 24.23 24.26 112.15 112.19	definition der unendlichkeit des individuenbereichs:	definitionen der unendlichkeit des individuenbereichs:
+125.10	4	1:1	111	prädikate	prädikaten	5.04 60.01 120.18 123.06 123.07		51.20	51.20	anzahlen als eigenschaften von prädikate	anzahlen als eigenschaften von prädikaten
+125.11	0	multi	011	urleitungsformeln	hinaus formeln					urleitungsformeln?. entsprechende verrallgemeinerung.	hinaus formeln. entsprechende verallgemeinerung.
+125.11	2	1:1	011	verrallgemeinerung	verallgemeinerung		32.05 120.01			urleitungsformeln?. entsprechende verrallgemeinerung.	hinaus formeln. entsprechende verallgemeinerung.

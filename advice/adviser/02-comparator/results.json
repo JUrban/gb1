@@ -1,0 +1,474 @@
+{
+  "all": {
+    "queries": 1362,
+    "in_ten": 1029,
+    "base": 682,
+    "fixed3": {
+      "correct": 568,
+      "fixed": 62,
+      "spoiled": 176,
+      "other_wrong": 269
+    },
+    "global": {
+      "correct": 717,
+      "fixed": 71,
+      "spoiled": 36,
+      "other_wrong": 138
+    },
+    "regional": {
+      "correct": 750,
+      "fixed": 106,
+      "spoiled": 38,
+      "other_wrong": 184
+    },
+    "pair": {
+      "correct": 757,
+      "fixed": 111,
+      "spoiled": 36,
+      "other_wrong": 181
+    },
+    "unseen_for_fit": {
+      "correct": 751,
+      "fixed": 105,
+      "spoiled": 36,
+      "other_wrong": 181
+    },
+    "ridge": {
+      "correct": 731,
+      "fixed": 98,
+      "spoiled": 49,
+      "other_wrong": 206
+    },
+    "agree": {
+      "correct": 731,
+      "fixed": 57,
+      "spoiled": 8,
+      "other_wrong": 29
+    }
+  },
+  "bare_queries": {
+    "queries": 1130,
+    "in_ten": 873,
+    "base": 597,
+    "fixed3": {
+      "correct": 494,
+      "fixed": 54,
+      "spoiled": 157,
+      "other_wrong": 214
+    },
+    "global": {
+      "correct": 624,
+      "fixed": 60,
+      "spoiled": 33,
+      "other_wrong": 106
+    },
+    "regional": {
+      "correct": 642,
+      "fixed": 79,
+      "spoiled": 34,
+      "other_wrong": 144
+    },
+    "pair": {
+      "correct": 651,
+      "fixed": 85,
+      "spoiled": 31,
+      "other_wrong": 144
+    },
+    "unseen_for_fit": {
+      "correct": 648,
+      "fixed": 82,
+      "spoiled": 31,
+      "other_wrong": 140
+    },
+    "ridge": {
+      "correct": 634,
+      "fixed": 81,
+      "spoiled": 44,
+      "other_wrong": 165
+    },
+    "agree": {
+      "correct": 640,
+      "fixed": 50,
+      "spoiled": 7,
+      "other_wrong": 27
+    }
+  },
+  "unavailable": {
+    "queries": 104,
+    "in_ten": 0,
+    "base": 0,
+    "fixed3": {
+      "correct": 0,
+      "fixed": 0,
+      "spoiled": 0,
+      "other_wrong": 40
+    },
+    "global": {
+      "correct": 0,
+      "fixed": 0,
+      "spoiled": 0,
+      "other_wrong": 27
+    },
+    "regional": {
+      "correct": 0,
+      "fixed": 0,
+      "spoiled": 0,
+      "other_wrong": 38
+    },
+    "pair": {
+      "correct": 0,
+      "fixed": 0,
+      "spoiled": 0,
+      "other_wrong": 41
+    },
+    "unseen_for_fit": {
+      "correct": 0,
+      "fixed": 0,
+      "spoiled": 0,
+      "other_wrong": 33
+    },
+    "ridge": {
+      "correct": 0,
+      "fixed": 0,
+      "spoiled": 0,
+      "other_wrong": 40
+    },
+    "agree": {
+      "correct": 0,
+      "fixed": 0,
+      "spoiled": 0,
+      "other_wrong": 10
+    }
+  },
+  "one_two": {
+    "queries": 334,
+    "in_ten": 236,
+    "base": 132,
+    "fixed3": {
+      "correct": 103,
+      "fixed": 9,
+      "spoiled": 38,
+      "other_wrong": 85
+    },
+    "global": {
+      "correct": 138,
+      "fixed": 20,
+      "spoiled": 14,
+      "other_wrong": 42
+    },
+    "regional": {
+      "correct": 161,
+      "fixed": 41,
+      "spoiled": 12,
+      "other_wrong": 51
+    },
+    "pair": {
+      "correct": 163,
+      "fixed": 44,
+      "spoiled": 13,
+      "other_wrong": 47
+    },
+    "unseen_for_fit": {
+      "correct": 166,
+      "fixed": 43,
+      "spoiled": 9,
+      "other_wrong": 48
+    },
+    "ridge": {
+      "correct": 134,
+      "fixed": 21,
+      "spoiled": 19,
+      "other_wrong": 68
+    },
+    "agree": {
+      "correct": 145,
+      "fixed": 18,
+      "spoiled": 5,
+      "other_wrong": 7
+    }
+  },
+  "three_plus": {
+    "queries": 924,
+    "in_ten": 793,
+    "base": 550,
+    "fixed3": {
+      "correct": 465,
+      "fixed": 53,
+      "spoiled": 138,
+      "other_wrong": 144
+    },
+    "global": {
+      "correct": 579,
+      "fixed": 51,
+      "spoiled": 22,
+      "other_wrong": 69
+    },
+    "regional": {
+      "correct": 589,
+      "fixed": 65,
+      "spoiled": 26,
+      "other_wrong": 95
+    },
+    "pair": {
+      "correct": 594,
+      "fixed": 67,
+      "spoiled": 23,
+      "other_wrong": 93
+    },
+    "unseen_for_fit": {
+      "correct": 585,
+      "fixed": 62,
+      "spoiled": 27,
+      "other_wrong": 100
+    },
+    "ridge": {
+      "correct": 597,
+      "fixed": 77,
+      "spoiled": 30,
+      "other_wrong": 98
+    },
+    "agree": {
+      "correct": 586,
+      "fixed": 39,
+      "spoiled": 3,
+      "other_wrong": 12
+    }
+  },
+  "folds": [
+    {
+      "queries": 411,
+      "in_ten": 287,
+      "base": 200,
+      "fixed3": {
+        "correct": 167,
+        "fixed": 18,
+        "spoiled": 51,
+        "other_wrong": 81
+      },
+      "global": {
+        "correct": 219,
+        "fixed": 26,
+        "spoiled": 7,
+        "other_wrong": 42
+      },
+      "regional": {
+        "correct": 223,
+        "fixed": 32,
+        "spoiled": 9,
+        "other_wrong": 65
+      },
+      "pair": {
+        "correct": 224,
+        "fixed": 33,
+        "spoiled": 9,
+        "other_wrong": 64
+      },
+      "unseen_for_fit": {
+        "correct": 222,
+        "fixed": 31,
+        "spoiled": 9,
+        "other_wrong": 62
+      },
+      "ridge": {
+        "correct": 216,
+        "fixed": 28,
+        "spoiled": 12,
+        "other_wrong": 78
+      },
+      "agree": {
+        "correct": 220,
+        "fixed": 22,
+        "spoiled": 2,
+        "other_wrong": 11
+      }
+    },
+    {
+      "queries": 263,
+      "in_ten": 216,
+      "base": 129,
+      "fixed3": {
+        "correct": 110,
+        "fixed": 17,
+        "spoiled": 36,
+        "other_wrong": 51
+      },
+      "global": {
+        "correct": 135,
+        "fixed": 12,
+        "spoiled": 6,
+        "other_wrong": 26
+      },
+      "regional": {
+        "correct": 148,
+        "fixed": 23,
+        "spoiled": 4,
+        "other_wrong": 30
+      },
+      "pair": {
+        "correct": 150,
+        "fixed": 24,
+        "spoiled": 3,
+        "other_wrong": 30
+      },
+      "unseen_for_fit": {
+        "correct": 148,
+        "fixed": 23,
+        "spoiled": 4,
+        "other_wrong": 32
+      },
+      "ridge": {
+        "correct": 148,
+        "fixed": 27,
+        "spoiled": 8,
+        "other_wrong": 29
+      },
+      "agree": {
+        "correct": 142,
+        "fixed": 14,
+        "spoiled": 1,
+        "other_wrong": 4
+      }
+    },
+    {
+      "queries": 232,
+      "in_ten": 174,
+      "base": 128,
+      "fixed3": {
+        "correct": 97,
+        "fixed": 5,
+        "spoiled": 36,
+        "other_wrong": 46
+      },
+      "global": {
+        "correct": 125,
+        "fixed": 9,
+        "spoiled": 12,
+        "other_wrong": 26
+      },
+      "regional": {
+        "correct": 129,
+        "fixed": 14,
+        "spoiled": 13,
+        "other_wrong": 32
+      },
+      "pair": {
+        "correct": 130,
+        "fixed": 15,
+        "spoiled": 13,
+        "other_wrong": 30
+      },
+      "unseen_for_fit": {
+        "correct": 129,
+        "fixed": 13,
+        "spoiled": 12,
+        "other_wrong": 32
+      },
+      "ridge": {
+        "correct": 128,
+        "fixed": 12,
+        "spoiled": 12,
+        "other_wrong": 30
+      },
+      "agree": {
+        "correct": 129,
+        "fixed": 5,
+        "spoiled": 4,
+        "other_wrong": 4
+      }
+    },
+    {
+      "queries": 263,
+      "in_ten": 207,
+      "base": 138,
+      "fixed3": {
+        "correct": 116,
+        "fixed": 11,
+        "spoiled": 33,
+        "other_wrong": 41
+      },
+      "global": {
+        "correct": 147,
+        "fixed": 15,
+        "spoiled": 6,
+        "other_wrong": 25
+      },
+      "regional": {
+        "correct": 155,
+        "fixed": 25,
+        "spoiled": 8,
+        "other_wrong": 27
+      },
+      "pair": {
+        "correct": 156,
+        "fixed": 27,
+        "spoiled": 9,
+        "other_wrong": 28
+      },
+      "unseen_for_fit": {
+        "correct": 156,
+        "fixed": 27,
+        "spoiled": 9,
+        "other_wrong": 27
+      },
+      "ridge": {
+        "correct": 148,
+        "fixed": 19,
+        "spoiled": 9,
+        "other_wrong": 33
+      },
+      "agree": {
+        "correct": 147,
+        "fixed": 9,
+        "spoiled": 0,
+        "other_wrong": 3
+      }
+    },
+    {
+      "queries": 193,
+      "in_ten": 145,
+      "base": 87,
+      "fixed3": {
+        "correct": 78,
+        "fixed": 11,
+        "spoiled": 20,
+        "other_wrong": 50
+      },
+      "global": {
+        "correct": 91,
+        "fixed": 9,
+        "spoiled": 5,
+        "other_wrong": 19
+      },
+      "regional": {
+        "correct": 95,
+        "fixed": 12,
+        "spoiled": 4,
+        "other_wrong": 30
+      },
+      "pair": {
+        "correct": 97,
+        "fixed": 12,
+        "spoiled": 2,
+        "other_wrong": 29
+      },
+      "unseen_for_fit": {
+        "correct": 96,
+        "fixed": 11,
+        "spoiled": 2,
+        "other_wrong": 28
+      },
+      "ridge": {
+        "correct": 91,
+        "fixed": 12,
+        "spoiled": 8,
+        "other_wrong": 36
+      },
+      "agree": {
+        "correct": 93,
+        "fixed": 7,
+        "spoiled": 1,
+        "other_wrong": 7
+      }
+    }
+  ]
+}

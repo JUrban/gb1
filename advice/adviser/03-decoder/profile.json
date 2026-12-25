@@ -1,0 +1,597 @@
+{
+  "gaps_on_fold_pages": {
+    "rows": {
+      "untranscribed": 575,
+      "any_T": 515,
+      "earlier_T_only": 292,
+      "later_T_only": 106,
+      "both": 117,
+      "neither": 60,
+      "within_three": 168
+    },
+    "consecutive_U_run_counts": {
+      "1": 126,
+      "2": 36,
+      "3": 20,
+      "4": 12,
+      "5": 6,
+      "6": 10,
+      "7": 4,
+      "8": 2,
+      "9": 2,
+      "10": 2,
+      "11": 1,
+      "12": 2,
+      "15": 2,
+      "16": 2
+    }
+  },
+  "recurring_unseen_types": 75,
+  "repeat_examples": {
+    "feld": [
+      [
+        8,
+        4
+      ],
+      [
+        8,
+        5
+      ],
+      [
+        8,
+        6
+      ],
+      [
+        8,
+        7
+      ],
+      [
+        8,
+        13
+      ]
+    ],
+    "denselben": [
+      [
+        6,
+        14
+      ],
+      [
+        6,
+        16
+      ],
+      [
+        7,
+        5
+      ],
+      [
+        7,
+        6
+      ]
+    ],
+    "einstelligen": [
+      [
+        100,
+        11
+      ],
+      [
+        100,
+        15
+      ],
+      [
+        100,
+        15
+      ],
+      [
+        101,
+        7
+      ]
+    ],
+    "eigenschaften": [
+      [
+        123,
+        8
+      ],
+      [
+        123,
+        13
+      ],
+      [
+        125,
+        10
+      ]
+    ],
+    "kalkül": [
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        15
+      ],
+      [
+        3,
+        17
+      ]
+    ],
+    "paare": [
+      [
+        105,
+        22
+      ],
+      [
+        108,
+        13
+      ],
+      [
+        108,
+        13
+      ]
+    ],
+    "umformung": [
+      [
+        84,
+        2
+      ],
+      [
+        84,
+        10
+      ],
+      [
+        84,
+        17
+      ]
+    ],
+    "arithmetik": [
+      [
+        4,
+        4
+      ],
+      [
+        4,
+        5
+      ]
+    ],
+    "b": [
+      [
+        44,
+        29
+      ],
+      [
+        44,
+        31
+      ]
+    ],
+    "beweisende": [
+      [
+        43,
+        3
+      ],
+      [
+        43,
+        5
+      ]
+    ]
+  },
+  "development": {
+    "changed_references": 0,
+    "corrected_tokens": 420,
+    "follows_X": 4,
+    "follows_skipped_row": 4,
+    "formulas": 38,
+    "letters": 314,
+    "lines": 61,
+    "novel_1927": 8,
+    "novel_either": 8,
+    "novel_even_one_page_held": 22,
+    "novel_near_also_1927": 0,
+    "novel_near_clean": 0,
+    "novel_near_earlier": 0,
+    "novel_near_two_donors": 0,
+    "novel_page_clean": 0,
+    "novel_same_chunk_other_line": 0,
+    "novel_same_page_other_line": 0,
+    "one_two": 31,
+    "original_tokens": 420,
+    "ten_plus": 195,
+    "three_nine": 66,
+    "zero": 22,
+    "novel_pct": 7.01,
+    "dev_mix_miss_pct": 13.07
+  },
+  "development_with_fold_exclusions": {
+    "corrected_tokens": 420,
+    "follows_X": 4,
+    "follows_skipped_row": 4,
+    "formulas": 38,
+    "letters": 314,
+    "lines": 61,
+    "novel_1927": 10,
+    "novel_either": 10,
+    "novel_even_one_page_held": 22,
+    "one_two": 32,
+    "original_tokens": 420,
+    "ten_plus": 189,
+    "three_nine": 68,
+    "zero": 25,
+    "novel_pct": 7.96,
+    "dev_mix_miss_pct": 13.68
+  },
+  "folds": [
+    {
+      "changed_references": 1,
+      "corrected_tokens": 1076,
+      "follows_F": 10,
+      "follows_U": 7,
+      "follows_X": 25,
+      "follows_skipped_row": 42,
+      "formulas": 92,
+      "letters": 780,
+      "lines": 186,
+      "novel_1927": 54,
+      "novel_either": 58,
+      "novel_even_one_page_held": 112,
+      "novel_near_also_1927": 25,
+      "novel_near_clean": 23,
+      "novel_near_earlier": 15,
+      "novel_near_two_donors": 6,
+      "novel_page_clean": 15,
+      "novel_same_chunk_other_line": 29,
+      "novel_same_page_other_line": 18,
+      "one_two": 97,
+      "original_tokens": 1076,
+      "ten_plus": 403,
+      "three_nine": 150,
+      "zero": 130,
+      "novel_pct": 16.67,
+      "dev_mix_miss_pct": 18.49
+    },
+    {
+      "changed_references": 1,
+      "corrected_tokens": 1078,
+      "follows_F": 6,
+      "follows_U": 5,
+      "follows_X": 19,
+      "follows_skipped_row": 30,
+      "formulas": 100,
+      "letters": 787,
+      "lines": 165,
+      "novel_1927": 25,
+      "novel_either": 42,
+      "novel_even_one_page_held": 92,
+      "novel_near_also_1927": 5,
+      "novel_near_clean": 19,
+      "novel_near_earlier": 13,
+      "novel_near_two_donors": 8,
+      "novel_page_clean": 19,
+      "novel_same_chunk_other_line": 22,
+      "novel_same_page_other_line": 20,
+      "one_two": 113,
+      "original_tokens": 1078,
+      "ten_plus": 420,
+      "three_nine": 158,
+      "zero": 96,
+      "novel_pct": 12.2,
+      "dev_mix_miss_pct": 16.51
+    },
+    {
+      "changed_references": 1,
+      "corrected_tokens": 1093,
+      "follows_F": 13,
+      "follows_U": 6,
+      "follows_X": 22,
+      "follows_skipped_row": 41,
+      "formulas": 81,
+      "letters": 828,
+      "lines": 189,
+      "novel_1927": 32,
+      "novel_either": 49,
+      "novel_even_one_page_held": 111,
+      "novel_near_also_1927": 6,
+      "novel_near_clean": 18,
+      "novel_near_earlier": 10,
+      "novel_near_two_donors": 7,
+      "novel_page_clean": 14,
+      "novel_same_chunk_other_line": 23,
+      "novel_same_page_other_line": 17,
+      "one_two": 111,
+      "original_tokens": 1093,
+      "ten_plus": 401,
+      "three_nine": 188,
+      "zero": 128,
+      "novel_pct": 15.46,
+      "dev_mix_miss_pct": 18.29
+    },
+    {
+      "changed_references": 3,
+      "corrected_tokens": 1099,
+      "follows_F": 6,
+      "follows_U": 9,
+      "follows_X": 21,
+      "follows_skipped_row": 36,
+      "formulas": 98,
+      "letters": 792,
+      "lines": 198,
+      "novel_1927": 25,
+      "novel_either": 50,
+      "novel_even_one_page_held": 89,
+      "novel_near_also_1927": 7,
+      "novel_near_clean": 26,
+      "novel_near_earlier": 15,
+      "novel_near_two_donors": 19,
+      "novel_page_clean": 24,
+      "novel_same_chunk_other_line": 32,
+      "novel_same_page_other_line": 29,
+      "one_two": 106,
+      "original_tokens": 1099,
+      "ten_plus": 444,
+      "three_nine": 139,
+      "zero": 103,
+      "novel_pct": 13.01,
+      "dev_mix_miss_pct": 16.57
+    },
+    {
+      "changed_references": 6,
+      "corrected_tokens": 1082,
+      "follows_F": 4,
+      "follows_U": 3,
+      "follows_X": 16,
+      "follows_skipped_row": 23,
+      "formulas": 166,
+      "letters": 726,
+      "lines": 192,
+      "novel_1927": 20,
+      "novel_either": 39,
+      "novel_even_one_page_held": 67,
+      "novel_near_also_1927": 3,
+      "novel_near_clean": 19,
+      "novel_near_earlier": 14,
+      "novel_near_two_donors": 8,
+      "novel_page_clean": 17,
+      "novel_same_chunk_other_line": 22,
+      "novel_same_page_other_line": 19,
+      "one_two": 79,
+      "original_tokens": 1079,
+      "ten_plus": 421,
+      "three_nine": 140,
+      "zero": 86,
+      "novel_pct": 11.85,
+      "dev_mix_miss_pct": 15.67
+    }
+  ],
+  "all_folds": {
+    "changed_references": 12,
+    "corrected_tokens": 5428,
+    "follows_F": 39,
+    "follows_U": 30,
+    "follows_X": 103,
+    "follows_skipped_row": 172,
+    "formulas": 537,
+    "letters": 3913,
+    "lines": 930,
+    "novel_1927": 156,
+    "novel_either": 238,
+    "novel_even_one_page_held": 471,
+    "novel_near_also_1927": 46,
+    "novel_near_clean": 105,
+    "novel_near_earlier": 67,
+    "novel_near_two_donors": 48,
+    "novel_page_clean": 89,
+    "novel_same_chunk_other_line": 128,
+    "novel_same_page_other_line": 103,
+    "one_two": 506,
+    "original_tokens": 5425,
+    "ten_plus": 2089,
+    "three_nine": 775,
+    "zero": 543,
+    "novel_pct": 13.88,
+    "dev_mix_miss_pct": 17.14
+  },
+  "fold0_without_page4": {
+    "changed_references": 1,
+    "corrected_tokens": 988,
+    "follows_F": 10,
+    "follows_U": 7,
+    "follows_X": 22,
+    "follows_skipped_row": 39,
+    "formulas": 92,
+    "letters": 722,
+    "lines": 171,
+    "novel_1927": 49,
+    "novel_either": 50,
+    "novel_even_one_page_held": 90,
+    "novel_near_also_1927": 21,
+    "novel_near_clean": 16,
+    "novel_near_earlier": 11,
+    "novel_near_two_donors": 6,
+    "novel_page_clean": 10,
+    "novel_same_chunk_other_line": 22,
+    "novel_same_page_other_line": 13,
+    "one_two": 88,
+    "original_tokens": 988,
+    "ten_plus": 387,
+    "three_nine": 141,
+    "zero": 106,
+    "novel_pct": 14.68,
+    "dev_mix_miss_pct": 17.42
+  },
+  "fold0_without_opening": {
+    "changed_references": 1,
+    "corrected_tokens": 803,
+    "follows_F": 10,
+    "follows_U": 7,
+    "follows_X": 20,
+    "follows_skipped_row": 37,
+    "formulas": 88,
+    "letters": 568,
+    "lines": 147,
+    "novel_1927": 28,
+    "novel_either": 29,
+    "novel_even_one_page_held": 48,
+    "novel_near_also_1927": 5,
+    "novel_near_clean": 3,
+    "novel_near_earlier": 2,
+    "novel_near_two_donors": 3,
+    "novel_page_clean": 2,
+    "novel_same_chunk_other_line": 6,
+    "novel_same_page_other_line": 3,
+    "one_two": 73,
+    "original_tokens": 803,
+    "ten_plus": 320,
+    "three_nine": 118,
+    "zero": 57,
+    "novel_pct": 10.04,
+    "dev_mix_miss_pct": 15.17
+  },
+  "fold0_page89": {
+    "changed_references": 0,
+    "corrected_tokens": 132,
+    "follows_X": 1,
+    "follows_skipped_row": 1,
+    "formulas": 9,
+    "letters": 104,
+    "lines": 14,
+    "novel_1927": 5,
+    "novel_either": 5,
+    "novel_even_one_page_held": 4,
+    "novel_near_also_1927": 0,
+    "novel_near_clean": 0,
+    "novel_near_earlier": 0,
+    "novel_near_two_donors": 0,
+    "novel_page_clean": 0,
+    "novel_same_chunk_other_line": 0,
+    "novel_same_page_other_line": 0,
+    "one_two": 14,
+    "original_tokens": 132,
+    "ten_plus": 63,
+    "three_nine": 22,
+    "zero": 5,
+    "novel_pct": 4.81,
+    "dev_mix_miss_pct": 12.53
+  },
+  "page4_reference_list": {
+    "changed_references": 0,
+    "corrected_tokens": 52,
+    "follows_X": 3,
+    "follows_skipped_row": 3,
+    "formulas": 0,
+    "letters": 29,
+    "lines": 10,
+    "novel_1927": 2,
+    "novel_either": 5,
+    "novel_even_one_page_held": 13,
+    "novel_near_also_1927": 2,
+    "novel_near_clean": 5,
+    "novel_near_earlier": 2,
+    "novel_near_two_donors": 0,
+    "novel_page_clean": 5,
+    "novel_same_chunk_other_line": 5,
+    "novel_same_page_other_line": 5,
+    "one_two": 6,
+    "original_tokens": 52,
+    "ten_plus": 5,
+    "three_nine": 5,
+    "zero": 13,
+    "novel_pct": 44.83,
+    "dev_mix_miss_pct": 34.66
+  },
+  "page4_lower": {
+    "changed_references": 0,
+    "corrected_tokens": 36,
+    "follows_skipped_row": 0,
+    "formulas": 0,
+    "letters": 29,
+    "lines": 5,
+    "novel_1927": 3,
+    "novel_either": 3,
+    "novel_even_one_page_held": 9,
+    "novel_near_also_1927": 2,
+    "novel_near_clean": 2,
+    "novel_near_earlier": 2,
+    "novel_near_two_donors": 0,
+    "novel_page_clean": 0,
+    "novel_same_chunk_other_line": 2,
+    "novel_same_page_other_line": 0,
+    "one_two": 3,
+    "original_tokens": 36,
+    "ten_plus": 11,
+    "three_nine": 4,
+    "zero": 11,
+    "novel_pct": 37.93,
+    "dev_mix_miss_pct": 28.97
+  },
+  "changed_lines": [
+    [
+      44,
+      29,
+      "wenn aus dem a sein das b sein forlg",
+      "wenn aus dem a sein das b sein folgt"
+    ],
+    [
+      52,
+      11,
+      "das argument ist entweder eine variable oder ein individensymbol.",
+      "das argument ist entweder eine variable oder ein individuensymbol."
+    ],
+    [
+      62,
+      13,
+      "allgemeine über die aufhebung der ausgezeihneten rolle der variablen ¤ in der regel",
+      "allgemeine über die aufhebung der ausgezeichneten rolle der variablen ¤ in der regel"
+    ],
+    [
+      62,
+      15,
+      "nun kann wieder ¤ für ¤ eingesetzt undinnerhalb ¤",
+      "nun kann wieder ¤ für ¤ eingesetzt und innerhalb ¤"
+    ],
+    [
+      63,
+      14,
+      "einseetzung für formelvariablen: formel, in der die (evt angegebenen) argumente",
+      "einsetzung für formelvariablen: formel, in der die (evt angegebenen) argumente"
+    ],
+    [
+      65,
+      4,
+      "1) rechnengesetze für ¤ . ¤ ersetzbar durch ¤ usw.",
+      "1) rechengesetze für ¤ . ¤ ersetzbar durch ¤ usw."
+    ],
+    [
+      65,
+      25,
+      "3) weglasssen von konjunktionsgliedern in einer ganzen formel oder im hinterglied einer implikation.",
+      "3) weglassen von konjunktionsgliedern in einer ganzen formel oder im hinterglied einer implikation."
+    ],
+    [
+      72,
+      8,
+      "die identischen formeln sind einander nicht nur dedutkionsgleich, sondern auch",
+      "die identischen formeln sind einander nicht nur deduktionsgleich, sondern auch"
+    ],
+    [
+      72,
+      9,
+      "durche einander ersetzbar.",
+      "durch einander ersetzbar."
+    ],
+    [
+      104,
+      8,
+      "mit allem bisherigen kommt man noch nicth über das endliche hinüber.",
+      "mit allem bisherigen kommt man noch nicht über das endliche hinüber."
+    ],
+    [
+      119,
+      22,
+      "form, sondernmit ¤ alsovon fall zu fall ausgedrückt.)",
+      "form, sondern mit ¤ also von fall zu fall ausgedrückt.)"
+    ],
+    [
+      125,
+      11,
+      "urleitungsformeln?. entsprechende verrallgemeinerung.",
+      "urleitungsformeln?. entsprechende verallgemeinerung."
+    ]
+  ]
+}

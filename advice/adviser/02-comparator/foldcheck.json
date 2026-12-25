@@ -1,0 +1,37 @@
+{
+  "source": "1929/30 training blocks only",
+  "word_types": 1358,
+  "tokens": 5756,
+  "groups": [
+    {
+      "first_page": 1,
+      "last_page": 25,
+      "potential_stale_b2930_tags": 366,
+      "occurrences": 546
+    },
+    {
+      "first_page": 26,
+      "last_page": 50,
+      "potential_stale_b2930_tags": 151,
+      "occurrences": 211
+    },
+    {
+      "first_page": 51,
+      "last_page": 75,
+      "potential_stale_b2930_tags": 149,
+      "occurrences": 205
+    },
+    {
+      "first_page": 76,
+      "last_page": 100,
+      "potential_stale_b2930_tags": 117,
+      "occurrences": 165
+    },
+    {
+      "first_page": 101,
+      "last_page": 125,
+      "potential_stale_b2930_tags": 120,
+      "occurrences": 151
+    }
+  ]
+}

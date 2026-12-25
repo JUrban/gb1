@@ -1,0 +1,80 @@
+{
+  "formel formeln": {
+    "n": 86,
+    "majority": 42,
+    "left": 62,
+    "both": 65
+  },
+  "identisch identische identischen": {
+    "n": 27,
+    "majority": 2,
+    "left": 19,
+    "both": 16
+  },
+  "variable variablen": {
+    "n": 28,
+    "majority": 16,
+    "left": 9,
+    "both": 16
+  },
+  "satz sätze": {
+    "n": 26,
+    "majority": 4,
+    "left": 17,
+    "both": 15
+  },
+  "das dass": {
+    "n": 57,
+    "majority": 34,
+    "left": 51,
+    "both": 53
+  },
+  "wir wird werden": {
+    "n": 88,
+    "majority": 55,
+    "left": 68,
+    "both": 73
+  },
+  "von vom": {
+    "n": 93,
+    "majority": 92,
+    "left": 92,
+    "both": 92
+  },
+  "in im": {
+    "n": 73,
+    "majority": 50,
+    "left": 53,
+    "both": 62
+  },
+  "dann denn": {
+    "n": 17,
+    "majority": 12,
+    "left": 14,
+    "both": 14
+  },
+  "des es": {
+    "n": 84,
+    "majority": 37,
+    "left": 76,
+    "both": 79
+  },
+  "würde würden": {
+    "n": 4,
+    "majority": 2,
+    "left": 3,
+    "both": 3
+  },
+  "für nicht": {
+    "n": 95,
+    "majority": 58,
+    "left": 59,
+    "both": 75
+  },
+  "ist in": {
+    "n": 116,
+    "majority": 66,
+    "left": 87,
+    "both": 105
+  }
+}

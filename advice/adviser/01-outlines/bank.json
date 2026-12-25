@@ -1,0 +1,32 @@
+{
+  "geometry": false,
+  "rows": 6436,
+  "logp_p30": -0.292,
+  "by_type": {
+    "1–1": {
+      "available": 694,
+      "nonapprox": 532,
+      "also_score": 283
+    },
+    "2–2": {
+      "available": 232,
+      "nonapprox": 219,
+      "also_score": 145
+    },
+    "3–9": {
+      "available": 316,
+      "nonapprox": 313,
+      "also_score": 276
+    },
+    "10+": {
+      "available": 104,
+      "nonapprox": 104,
+      "also_score": 102
+    },
+    "all": {
+      "available": 1346,
+      "nonapprox": 1168,
+      "also_score": 806
+    }
+  }
+}

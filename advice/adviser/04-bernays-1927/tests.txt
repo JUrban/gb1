@@ -1,0 +1,5 @@
+225 small alignments match exhaustive minimum edit and maximum match counts.
+Source inventory and two-fold frequency bins match.
+2 folds, synthetic blank and perfect readings: 2154 official tokens, 1880 letter tokens, 95 unseen with 1927 support.
+5 folds, synthetic blank and perfect readings: 5425 official tokens, 4674 letter tokens, 192 unseen with 1927 support.
+Non-blind fixture rejected.

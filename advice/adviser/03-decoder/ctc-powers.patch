@@ -1,0 +1,62 @@
+--- a/src/htr/decode.py
++++ b/src/htr/decode.py
+@@ -72,9 +72,12 @@
+ 
+ class Decoder:
+     def __init__(self, lm, lexicon: Lexicon, alpha=0.6, beta=1.5, beam=32, oov_base=-8.0, oov_char=-1.5,
+-                 char_floor=math.log(1e-3), max_chars=5, lookahead=False, gen_pen=0.0, final_space=True, temp=1.0):
++                 char_floor=math.log(1e-3), max_chars=5, lookahead=False, gen_pen=0.0, final_space=True, temp=1.0,
++                 outer_power=1.0, gate_temp=None):
+         self.lm, self.lex = lm, lexicon
+         self.temp = temp                # optical log-probabilities are multiplied by this (< 1: less trust in the recogniser's certainty)
++        self.outer_power = outer_power  # after summing paths, never in the CTC recurrence
++        self.gate_temp = gate_temp      # None ties the character floor to the acoustic frame power
+         self.gen_pen = gen_pen          # added to the score of a word that no domain source knows (<= 0)
+         self.final_space = bool(final_space)    # False: a reading may not end in a space (see decode)
+         self.lookahead = bool(lookahead)
+@@ -158,19 +161,25 @@
+ 
+         Prefixes are nodes of a trie over CTC symbols (node 0 = empty), so multi-letter
+         units and single characters are handled alike."""
++        gate_lp = lp
++        if self.gate_temp is not None and self.gate_temp != 1.0:
++            gate_lp = lp * self.gate_temp
++            gate_lp = gate_lp - np.logaddexp.reduce(gate_lp, axis=1, keepdims=True)
+         if self.temp != 1.0:
+             lp = lp * self.temp
+             lp = lp - np.logaddexp.reduce(lp, axis=1, keepdims=True)     # a constant per frame: only char_floor sees it
++        if self.gate_temp is None:
++            gate_lp = lp
+         T, V = lp.shape
+         parent, sym, child = [-1], [0], {}
+         info = [(0.0, 0, tuple(ctx), "", False)]
+         la = [0.0]
+         lastch = [None]
+         beam = {0: (0.0, NEG)}
+-        order = np.argsort(-lp[:, 1:], axis=1)[:, : self.max_chars] + 1
++        order = np.argsort(-gate_lp[:, 1:], axis=1)[:, : self.max_chars] + 1
+         for t in range(T):
+             row = lp[t]
+-            cands = [int(ci) for ci in order[t] if row[ci] > self.char_floor]
++            cands = [int(ci) for ci in order[t] if gate_lp[t, ci] > self.char_floor]
+             rb = float(row[0])
+             new = defaultdict(lambda: [NEG, NEG])
+             for node, (pb, pnb) in beam.items():
+@@ -198,7 +207,7 @@
+                         continue
+                     n2 = new[nn]
+                     n2[1] = lse(n2[1], p)
+-            scored = sorted(((lse(v[0], v[1]) + info[k][0] + la[k], k) for k, v in new.items()), reverse=True)[: self.beam]
++            scored = sorted(((self.outer_power * lse(v[0], v[1]) + info[k][0] + la[k], k) for k, v in new.items()), reverse=True)[: self.beam]
+             beam = {k: tuple(new[k]) for _, k in scored}
+         # A reading that ends in a space says "another word follows here" without naming it.  Its text is
+         # listed without the space, so it used to win with the score of a line it does not contain, over
+@@ -208,7 +217,7 @@
+         out = []
+         for node, (pb, pnb) in beam.items():
+             st = self._finish_word(info[node])
+-            am = lse(pb, pnb)
++            am = self.outer_power * lse(pb, pnb)
+             ps, k = [], node
+             while k > 0:
+                 ps.append(ITOS[sym[k]]); k = parent[k]

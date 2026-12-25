@@ -1,0 +1,133 @@
+{
+  "frequency": {
+    "0": {
+      "never": {
+        "n": 174,
+        "first": 72,
+        "strict": 138,
+        "best": 142,
+        "absent": 32
+      },
+      "10+": {
+        "n": 441,
+        "first": 400,
+        "strict": 415,
+        "best": 416,
+        "absent": 19
+      },
+      "1-9": {
+        "n": 318,
+        "first": 252,
+        "strict": 277,
+        "best": 278,
+        "absent": 35
+      }
+    },
+    "all": {
+      "never": {
+        "n": 475,
+        "first": 204,
+        "strict": 348,
+        "best": 352,
+        "absent": 116
+      },
+      "10+": {
+        "n": 1359,
+        "first": 1211,
+        "strict": 1254,
+        "best": 1259,
+        "absent": 77
+      },
+      "1-9": {
+        "n": 1018,
+        "first": 796,
+        "strict": 870,
+        "best": 873,
+        "absent": 123
+      }
+    },
+    "1": {
+      "10+": {
+        "n": 478,
+        "first": 427,
+        "strict": 438,
+        "best": 441,
+        "absent": 28
+      },
+      "never": {
+        "n": 130,
+        "first": 57,
+        "strict": 91,
+        "best": 92,
+        "absent": 35
+      },
+      "1-9": {
+        "n": 339,
+        "first": 257,
+        "strict": 288,
+        "best": 290,
+        "absent": 42
+      }
+    },
+    "2": {
+      "10+": {
+        "n": 440,
+        "first": 384,
+        "strict": 401,
+        "best": 402,
+        "absent": 30
+      },
+      "never": {
+        "n": 171,
+        "first": 75,
+        "strict": 119,
+        "best": 118,
+        "absent": 49
+      },
+      "1-9": {
+        "n": 361,
+        "first": 287,
+        "strict": 305,
+        "best": 305,
+        "absent": 46
+      }
+    }
+  },
+  "ditto": {
+    "9.06": {
+      "source": 5,
+      "original": "¤ wie ¤",
+      "proposal": "¤ ist dieselbe wahrheitsfunktion wie ¤",
+      "before": 3,
+      "after": 0
+    },
+    "9.07": {
+      "source": 5,
+      "original": "¤ ist ein ¤",
+      "proposal": "¤ ist dieselbe wahrheitsfunktion wie ¤",
+      "before": 3,
+      "after": 0
+    },
+    "9.11": {
+      "source": 10,
+      "original": "¤ ¤ und ¤",
+      "proposal": "¤ dasselbe wie ¤",
+      "before": 2,
+      "after": 0
+    },
+    "9.12": {
+      "source": 10,
+      "original": "¤ und ¤",
+      "proposal": "¤ dasselbe wie ¤",
+      "before": 2,
+      "after": 0
+    },
+    "9.13": {
+      "source": 10,
+      "original": "¤ . ¤",
+      "proposal": "¤ dasselbe wie ¤",
+      "before": 2,
+      "after": 0
+    }
+  }
+}

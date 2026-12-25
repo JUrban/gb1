@@ -1,0 +1,9 @@
+All hidden-word marginals and prefix scores agree with exhaustive enumeration.
+1 spellings, 1 crops
+Training gallery sample accepted and held-out page rejected.
+Fixture packets exclude gold fields, controls come from other pages, scoring rejects incomplete responses.
+Public context profile reproduced.
+Repeated-word deletion stress test, folds 0+1: 58 actual deletions, frequency table misses before 0, after 58.
+961 short sequence pairs match minimum edit counts. Position, alternative, punctuation and empty-reading checks pass.
+48 known/hidden-context outputs match independent prefix decodes with gb1's decoder. Target changes cannot affect their own predictions. Stale baseline rejected.
+Old and aligned greedy features work with their saved calibration formats.

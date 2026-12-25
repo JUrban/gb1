@@ -1,0 +1,11 @@
+Every assignment for n = 2 through 12 checked (16376 assignments). Equivalent families. Every rule in the prefix version independently falsifiable.
+k=1: conclusion true
+k=2: conclusion true
+k=3: conclusion true
+k=4: conclusion true
+k=5: COUNTEREXAMPLE
+k=6: antecedent false
+k=7: antecedent false
+k=8: antecedent false
+k=9: antecedent false
+All downward implications hold: True

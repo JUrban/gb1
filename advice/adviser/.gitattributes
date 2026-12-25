@@ -1,0 +1,5 @@
+# Preserve empty final TSV fields, CSV line endings and patch context lines.
+*.pdf binary
+*.patch -whitespace
+*.csv whitespace=cr-at-eol
+*.tsv whitespace=-blank-at-eol

@@ -1,0 +1,61 @@
+# After retrieval, learn when to change a reading
+
+Follow-up to [JUrban/gb1 at abd54f1](https://github.com/JUrban/gb1/tree/abd54f16949d03bddfe88a4e4370568ccb0d0325), covering [13 commits since 5b2c284](https://github.com/JUrban/gb1/compare/5b2c284...abd54f1).
+
+**I would keep the 10M pretraining run and bring forward the verifier.** Build it on CPU while the GPU produces the fold models. Keep the 29.5M model in the research plan. The immediate question is whether a small model can recognize a good alternative when the recognizer that made the error confidently disagrees.
+
+## What changed my recommendation
+
+The [retrieval study](https://github.com/JUrban/gb1/blob/abd54f1/notes/NOTEBOOK.md#L1626-L1651) tested the central proposal in the earlier report. On four development pages, 59 of 359 alphabetic words were missing from all twenty lines. Retrieval found 27 of these in its top ten, versus 18 with CTC on the same bank, 13 with CTC on the lexicon and three with shuffled labels. I would keep the encoder as a candidate generator.
+
+I would withdraw my earlier recommendation to use full-line CTC as the deciding test for a new word. **Zero of 37 correct substitutions** won that comparison. The incumbent was selected partly by this same score, and the sample is conditioned on errors. The 11.5-nat median disadvantage tells us that a hard veto will kill the useful proposals. It cannot establish what a separate reader could see in the same pixels. Keep the score as a feature and match the scoring of the incumbent and challengers, including spaces, normalization and padding.
+
+| Development comparison, 420 tokens | Errors | Interpretation |
+|---|---:|---|
+| Current first choice | 123 | Baseline in the retrieval study |
+| First choice with extra lexicon words or with retrieval | 115 either way | No incremental gain from retrieval yet |
+| Word network oracle from existing hypotheses | 84 | Allows combining slots |
+| Same oracle with CTC lexicon proposals | 67 | Strong control for more choices |
+| Same oracle with retrieval | 60 | Seven fewer errors than that control |
+
+The last comparison is 1.67 percentage points of potential extra room relative to the lexicon oracle. It is an aggregate gap between two different candidate sets. **Measure the union next.** Report how many positions are solvable only by retrieval, only by the lexicon, by both and by neither. The overlap is missing. Also report the union oracle with the same segmentation rules, number of alternatives and scoring budget. Do not mix the 87-error whole-line oracle, the 84-error word-network oracle and the 60-error expanded network. Those represent different search spaces.
+
+The [bank and search audit](https://github.com/JUrban/gb1/blob/abd54f1/notes/NOTEBOOK.md#L1601-L1613) found 232 usable crops among 694 singleton forms. That supersedes my public proxy of 283. Audit a random sample of the newly recovered rare crops before treating them as positives for training. Check accepted images and actual paste counts per normalized type. The implementation rescues raw tokens including attached punctuation. It also picks a winner before the formula-neighbor width check, so a valid runner-up can be missed.
+
+## A new experiment on the published handwriting
+
+I tested whether a **57-weight comparison rule shared across all spellings** can choose better from a fixed ten. Reproduction code and all counts are included. Five contiguous groups span pages 1–25 through 101–125. The ten standard development and test pages never supply queries or examples. In each fold the other four groups supply both training pairs and the gallery. The shortlist contains the ten distinct spellings with the nearest visual example. The example stays fixed for each spelling. For learning the rule, an example cannot retrieve from its own page.
+
+| First-choice method | All 1,362 crops | One or two gallery examples, 334 crops |
+|---|---:|---:|
+| Closest example | 682 (50.1%) | 132 (39.5%) |
+| Learned weights on whole-crop comparisons | 717 (52.6%) | 138 (41.3%) |
+| Learned regional comparisons | 750 (55.1%) | 161 (48.2%) |
+| Regional comparisons plus size and position | **757 (55.6%)** | **163 (48.8%)** |
+| Same rule with the target spelling excluded from fitting | 751 (55.1%) | 166 (49.7%) |
+| Kernel ridge classifier on the gallery | 731 (53.7%) | 134 (40.1%) |
+
+The full pair model gained **24, 21, 2, 18 and 10** correct choices by group. It fixed 111 wrong first choices and spoiled 36 correct ones. Another 181 changes exchanged one error for another. Requiring agreement with kernel ridge fixed 57, spoiled eight and made 29 wrong-to-wrong changes. That is only 57 correct among 94 changes, even with agreement. Do not auto-accept on this rule. On queries without attached punctuation the pair result was 651/1,130 versus 597/1,130.
+
+**Why the result interests me.** Compare gradients and ink distribution in eight regions, at three normalizations. Learn how much each discrepancy matters by ranking a true match against its real lookalikes. Training requires no new annotation. A nuisance difference in the margin need not receive the same weight as a difference at a join. Simply giving all three views equal weight reduced the score to 568. Nearly all of the learned gain remained when the rule had never trained on the target spelling, even as a negative. This last analysis uses a separate fit for each held-out group of spellings, with gallery examples still allowed. It tests transfer of the similarity rule to new classes. It cannot invent an absent spelling.
+
+**Limits.** The contact sheets are a small, favorable sample, selected and cut with help from the transcription and a model that saw training pages. Some cells have been resized. There are 104 queries with no support and 1,029 with the answer in the top ten. The gallery counts refer to sheet examples, not manuscript word frequency. The fold layout differs from the worker's. Kernel parameters were explored on these sheets. All comparisons are exploratory. This is a fixed-shortlist crop result, with no measured WER gain and no comparison yet to encoder retrieval on blind spans.
+
+## The next experiment I would run
+
+1. **Keep the worker's existing encoder shortlist.** For every eligible predicted slot, include the incumbent, the best lexicon alternatives and the retrieval candidates. Preserve the source of each. Use identical crop generation and support selection at fit and application time. Spend a fixed budget on boundary perturbations for each candidate. Keep a separate missing-evidence flag. An unsupported incumbent may still be right.
+2. **Fit a shared ink comparator.** Start with the small model supplied here, trained afresh on the fold's own pages. Try the same regional comparisons on a local CNN feature map before the Conformer. For a stronger successor, use a small network comparing two spatial feature maps, trained on real nearest-rival pairs. Use a second set of hard pairs from Faulhaber with separate writer calibration. Reuse the comparison task across hands before assuming that absolute outlines match.
+3. **Separate error detection from replacement.** For each slot predict three outcomes, namely incumbent correct, best alternative correct, and neither correct. Use all blind examples, including unchanged, unsupported and all-wrong sets. Build features from retrieval rank and margin, pair margin, agreement across cuts, local sample count, position-aligned greedy agreement, length change, CTC difference and the two-sided language score. Begin with regularized multinomial logistic regression. A change with symmetric word loss has expected benefit P(alternative correct) minus P(incumbent correct). If both probabilities are low, show the alternatives for review. Negations, quantifiers and variable names deserve a separate high-cost analysis.
+4. **Evaluate on unseen pages.** Fit the decision model on out-of-fold predictions. For an unbiased estimate of the full stack use nested splits or a fresh outer block excluded from every training step, including the upstream recognizers used to create fitting examples. Ordinary cross-fitting is useful for development. A meta-model trained on the same scored slots can look artificially strong. Freeze the pipeline before the six test pages. Report fixes, spoiled correct words, wrong-to-wrong edits, whole-line WER and review yield at a fixed budget. Count outcomes on intact lines after recombining accepted edits.
+
+**A cheap win to test now.** The retrieval study flagged 40 of 72 errors in 57 inspections when the current word was missing from the nearest five. Measure precision at exactly 57 flags against the existing calibrator, then measure how many extra errors are found by combining them. Split by whether the incumbent is in the bank. A missing word is guaranteed to fail the nearest-five check when it has no exemplar. The most useful feature might be disagreement *conditional on having support*. Test this on folds before changing the edition's confidence marks.
+
+**A higher-risk diagnostic.** Select disputed words with examples for both readings. Keep the rest of the line fixed, paste an actual Bernays example of A into the span, then one of B, and recompute the full-line score difference A versus B. Repeat with several exemplars and same-word re-pastes. If the sign of the preference almost never responds to a legible swap, measuring a more precise CTC sum cannot solve that class of errors. If it responds well, the two controlled scores give a local scale against which to judge the original. Check seams, width and writing-line position, include untouched controls, and use this for diagnosis before using synthetic data as supervision.
+
+## Three implementation checks before spending GPU time
+
+* **Protect the large checkpoint.** [The fine-tuning script](https://github.com/JUrban/gb1/blob/abd54f1/scripts/more_data_runs2.sh#L15-L30) constructs the default six-layer, 256-wide, four-head model even when passed the large checkpoint. [Training](https://github.com/JUrban/gb1/blob/abd54f1/src/htr/train.py#L247-L260) removes mismatched tensors and loads with strict=False. Much of the transformer would start fresh. This prospective issue does not affect a matching 10M-to-10M transfer. For the posted large configuration pass `--config m30 --norm masked --inter 4,8` or construct from saved architecture arguments. Log the fraction of encoder parameters loaded and fail on unplanned differences. Compare heads and normalization explicitly since shape checks alone miss them. For the zoomed diary benchmark select `check_v1z.jsonl` explicitly. The current score arm still names the original cut.
+* **Check the fold vocabulary.** [build_adapted.py](https://github.com/JUrban/gb1/blob/abd54f1/src/lm/build_adapted.py#L142-L165) filters the text but trusts an existing vocabulary, retains old b2930 source tags and only adds new ones. Pass a fold-specific `--lexicon-from` and `--base`. In my illustrative five blocks, a reused standard vocabulary would retain 366, 151, 149, 117 and 120 unsupported manuscript tags respectively. Some spellings also occur in independent sources. The numbers quantify exposure to a risk, with no evidence that the worker used the wrong vocabulary. Check [buckets.py](https://github.com/JUrban/gb1/blob/abd54f1/src/htr/buckets.py#L30-L43) too. Its default counts exclude only standard dev and test pages. Pass the actual exclusion list when measuring novelty on fold pages.
+* **Count optimizer steps.** The [scheduler](https://github.com/JUrban/gb1/blob/abd54f1/src/htr/train.py#L275-L327) allows about 3% more steps than the nominal batch count, then stays near its minimum. [Wide lines consume extra batches](https://github.com/JUrban/gb1/blob/abd54f1/src/htr/data.py#L167-L198). At 1.35× zoom, check the actual updates per epoch, first epoch at the minimum learning rate, and real diary images per epoch before allocating the next long run. No restart is warranted from this observation alone.
+
+I reviewed the public diff, reproduced the crop and vocabulary experiments and ran selected parser and decoder tests. The worker's original checkpoints, full line images, blind lists, fold harness and retrieval code were unavailable. The development numbers in the first section are the worker's reports.

@@ -1,0 +1,11 @@
+# Testable predictions after reading Hertz, fixed before examining any p. 38–40 manuscript images
+
+These hypotheses use the public transcription and annotations, the p. 37 archived text corrections and Hertz's 1923 paper, part II. They are for directing fresh visual checks only. The alignment notes contain partial human readings. These pages are not untouched benchmark material.
+
+* p. 37, rows 13, 17–19 and 23. The repeated technical root is likely **abund-**, with **in-** in rows 17 and 19. In particular, try “Satz von der Vermeidbarkeit abundanter Sätze beim Beweis von inabundanten Sätzen.” The existing models have already suggested these terms.
+* p. 38, row 11. Seek a match to the p. 37 row 17 outline for **inabundantes**, between “unabhängiges” and “Axiom…”. Check the initial dots and possible prefix against the positive forms. In row 16 or 17, after “bei Zulassung”, expect **abundanter**. Inspect both words together. Endings are lower-confidence hypotheses.
+* p. 39, rows 9–12. A gap between two occurrences of “erfüllt, weil” has a constrained mathematical role. Cases k=1 through 4 are true because a_k holds. The other cases k≥6 hold because their antecedents include a_5, which fails. Seek a word indicating the corresponding members before a_k and a switch to k≥6. Compare repetitions of “Ding(e)” with the real possibilities “Menge” or “Klasse” in this hand. No exact missing prose claimed.
+* p. 40, rows 9–13. Test **“durch Verzicht auf die Inabundanz”** against “durch Verzicht auf die Evidenz”, “durch Vertauschung auf die Evidenz” and an open alternative. The repository has already suggested Verzicht. My extrapolation from Hertz and pp. 37–39 is Inabundanz. If a reader can identify only “Evidenz”, record it as such. Also check for a negative prefix on an alternative root. Keep the question open.
+* Negative control. Do not propagate this replacement to p. 35 “evidente Implikationsformel” or unrelated uses. Examine samples of genuine evident and unrelated matched words before judging.
+
+Do not give this note to the first visual reader. Save their visual description and rankings before showing any proposals. A plausible mathematical reading is never sufficient to certify the ink.

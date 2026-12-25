@@ -1,0 +1,6 @@
+Default behaviour identical on 24 synthetic lines.
+All 40 small CTC tests agree with exhaustive path sums.
+Same gate and LM, winner with frame power 0.5 = ba , with post-sum power 0.5 = b
+Mocked replay passes all six rows to the decoder, scores two and refreshes the cache on model change.
+Synthetic fold 0 passes replay, rejects a changed hypothesis and recovers the 29 planted repeat opportunities.
+Mocked nested scoring rejects missing files and incomplete LLM scores, accepts the two complete groups.
