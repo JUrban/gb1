@@ -1,0 +1,97 @@
+--- a/src/htr/train.py
++++ b/src/htr/train.py
+@@ -179,6 +179,8 @@
+     ap.add_argument("--eval-every", type=int, default=5)
+     ap.add_argument("--warmup", type=float, default=0.08)
+     ap.add_argument("--synth", type=float, default=0.0, help="probability that a step uses a synthetic batch")
++    ap.add_argument("--exclude-1927", action="store_true",
++                    help="omit the 1927 lecture from synthetic bank templates (also use a clean start and decoder)")
+     ap.add_argument("--synth-grades", default="AB")
+     ap.add_argument("--synth-jsonl", default=None, help="dictionary index for synthetic lines (default: data/ruess/train.jsonl); "
+                     "a file of outlines rescaled to the manuscript's size (src/ruess_rescale.py) also switches off most of the thickening")
+@@ -394,7 +396,7 @@
+         tot_ = sum(freq.values()); freq = {k: v / tot_ for k, v in freq.items()}
+         skw = dict(jsonl=args.synth_jsonl, max_word_w=640, thick_p=(0.3, 0.0)) if args.synth_jsonl else {}
+         sds = SynthBatches(bs=args.bs, seed=args.seed, max_px=args.bs * 1300, grades=args.synth_grades, aug=args.aug, freq=freq, **skw,
+-                           bank=args.bank, bank_prob=args.bank_prob, heldout=sorted(held), excluded_lines=sorted(excluded), bank_rare=args.bank_rare,
++                           bank=args.bank, bank_prob=args.bank_prob, exclude_1927=args.exclude_1927, heldout=sorted(held), excluded_lines=sorted(excluded), bank_rare=args.bank_rare,
+                            aug_set=args.aug_set, geom=args.synth_geom, offsets=args.bank_offsets)
+         synth_it = iter(DataLoader(sds, batch_size=None, num_workers=6, prefetch_factor=4))
+     t0 = time.time()
+--- a/src/htr/synth.py
++++ b/src/htr/synth.py
+@@ -131,7 +131,8 @@
+     number of words (little padding).  Sources: dictionary lines (SynthLines) and, if a
+     word bank is given, cut-and-paste lines in Bernays's hand (BankLines)."""
+ 
+-    def __init__(self, bs=24, seed=0, max_px=24 * 1300, bank=None, bank_prob=0.6, heldout=(), aug=1.0, excluded_lines=(), aug_set=1, geom=1, offsets=None, bank_rare=None, **kw):
++    def __init__(self, bs=24, seed=0, max_px=24 * 1300, bank=None, bank_prob=0.6, heldout=(), aug=1.0, excluded_lines=(), aug_set=1, geom=1, offsets=None, bank_rare=None, exclude_1927=False, **kw):
++        self.exclude_1927 = exclude_1927
+         self.aug_set, self.geom, self.offsets, self.bank_rare = aug_set, geom, offsets, bank_rare
+         self.bs, self.seed, self.max_px, self.kw = bs, seed, max_px, kw
+         self.excluded = {tuple(x) for x in excluded_lines}      # (page, line): no crops of these lines are pasted
+@@ -144,7 +145,7 @@
+         wid = info.id if info else 0
+         if self.ds is None:
+             self.ds = SynthLines(seed=self.seed * 97 + wid, aug=self.aug, geom=self.geom, **self.kw)
+-            self.bl = BankLines(self.bank, lm_sentences(self.heldout), self.ds, aug=self.aug, exclude=self.excluded, heldout=self.heldout,
++            self.bl = BankLines(self.bank, lm_sentences(self.heldout, exclude_1927=self.exclude_1927), self.ds, aug=self.aug, exclude=self.excluded, heldout=self.heldout,
+                                 geom=self.geom, offsets=self.offsets, rare_floor=self.bank_rare) if self.bank else None
+         rng = random.Random(self.seed * 7919 + wid)
+         nprng = np.random.RandomState(self.seed * 31 + wid)
+@@ -321,7 +322,7 @@
+         return img, " ".join(texts)
+ 
+ 
+-def lm_sentences(heldout_pages):
++def lm_sentences(heldout_pages, *, exclude_1927=False):
+     """Written-token sequences (space separated; punctuation attached) from the in-domain text, excluding held-out pages."""
+     out = []
+     for ln in open("/project/data/lm/bernays_2930.jsonl", encoding="utf-8"):
+@@ -332,6 +333,8 @@
+             t = para.split()
+             if t:
+                 out.append(t)
++    if exclude_1927:
++        return out
+     for para in open("/project/data/lm/bernays_1927.txt", encoding="utf-8"):
+         t = para.split()
+         if t:
+--- a/src/lm/build.py
++++ b/src/lm/build.py
+@@ -33,6 +33,8 @@
+     ap = argparse.ArgumentParser()
+     ap.add_argument("--heldout", default=",".join(map(str, DEV_PAGES + TEST_PAGES)))
+     ap.add_argument("--out", default=f"{ROOT}/models/lm")
++    ap.add_argument("--exclude-1927", action="store_true",
++                    help="omit the 1927 lecture from both the lexicon and the domain trigram")
+     ap.add_argument("--general-vocab", type=int, default=250000)
+     ap.add_argument("--weights-from", default=None,
+                     help="info.json of an earlier build: take its interpolation weights instead of tuning them on the dev pages "
+@@ -52,7 +54,7 @@
+                 dev += sentences(r["text"])
+             continue
+         dom += sentences(r["text"])
+-    dom27 = sentences(open(f"{ROOT}/data/lm/bernays_1927.txt", encoding="utf-8").read())
++    dom27 = [] if args.exclude_1927 else sentences(open(f"{ROOT}/data/lm/bernays_1927.txt", encoding="utf-8").read())
+     wiki = []
+     wp = f"{ROOT}/data/ext/dewiki/articles.jsonl"
+     if os.path.exists(wp):
+@@ -122,7 +124,7 @@
+         wf = json.load(open(args.weights_from))
+         mix = Mix(models, wf["weights"], unigram, wf["unigram_weight"])
+         mix.save(f"{args.out}/lm.pkl")
+-        json.dump(dict(heldout=sorted(held), dev_perplexity=None, weights=wf["weights"], unigram_weight=wf["unigram_weight"], names=names,
++        json.dump(dict(heldout=sorted(held), exclude_1927=args.exclude_1927, dev_perplexity=None, weights=wf["weights"], unigram_weight=wf["unigram_weight"], names=names,
+                        lexicon=len(lex), weights_from=args.weights_from), open(f"{args.out}/info.json", "w"))
+         print("weights taken from", args.weights_from, wf["weights"], wf["unigram_weight"])
+         return
+@@ -155,7 +157,7 @@
+     indom = set(w for s in dom + dom27 for w in s)
+     print("dev words %d  OOV wrt lexicon %.1f%%  not in in-domain text %.1f%%" % (len(dw), 100 * len(oov) / len(dw), 100 * sum(t not in indom for t in dw) / len(dw)))
+     print("OOV examples:", sorted(set(oov))[:40])
+-    json.dump(dict(heldout=sorted(held), dev_perplexity=pp, weights=w, unigram_weight=u, names=names, lexicon=len(lex)), open(f"{args.out}/info.json", "w"))
++    json.dump(dict(heldout=sorted(held), exclude_1927=args.exclude_1927, dev_perplexity=pp, weights=w, unigram_weight=u, names=names, lexicon=len(lex)), open(f"{args.out}/info.json", "w"))
+ 
+ 
+ if __name__ == "__main__":

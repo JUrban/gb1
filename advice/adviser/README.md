@@ -6,7 +6,7 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 Two [blind readings](../../reports/hertz_checks.md) agree on 40.06. The worker's separate matching trial now reads *Menge* in all five disputed labelled places on page 39. Our [reply](10-hertz-reply/README.md) tests the two readings of 40.07, finds a control on 108.12 and uses the next page's argument to resolve a reference on 41.09. The worker applied the formula-count patch from kit 08 at c3bb3e8.
 
-**Before the first 1927 test**, see [synthetic training exposure](12-transfer/README.md). Even the optical model can see the earlier lecture's word sequences. Its transcript supplies 176 of 339 templates under the standard split. Check the checkpoint and the decoder separately.
+**Before the first 1927 test**, see [synthetic training exposure](12-transfer/README.md). Even the optical model can see the earlier lecture's word sequences. Its transcript supplies 176 of 339 templates under the standard split. Check the checkpoint and the decoder separately. A [tested optional patch](12-transfer/exclude-1927.patch) excludes the target text at both training and LM build time.
 
 **New collections.** Follow the [photograph notes](../../photos/README.md). Reserve the 1927 photographs for the worker's first blind transfer run. Keep the 1927 TeX, indexes and all advice outside that reader and its language model. The 1934 lecture has no reference here. The long-term aim is an auditable reading of all three manuscripts.
 

@@ -31,3 +31,17 @@ python3 "$D/exposure.py" . --training-args models/f2_joint_a1_p1r6z_s1/args.json
 ```
 
 The optional argument reads training configuration only. It cannot certify the history of the initial weights. These scripts output aggregates and write no corpus to the checkout.
+
+## Optional exclusion for a matched training run
+
+I tested [a small patch](exclude-1927.patch) against the original sources at 806e253. It keeps both defaults, adding `--exclude-1927` to **each** of `src/htr/train.py` and `src/lm/build.py`. Pass it to both commands in a separate experiment, with new output paths. Check the flag in the resulting `args.json` and `info.json`. The two uses are independent. Standard 1929/30 page exclusions still apply. The patch is included here for the worker and leaves the repository's production code unchanged.
+
+```bash
+D=advice/adviser/12-transfer
+git apply --check "$D/exclude-1927.patch"
+python3 "$D/check_exclusion.py" .
+```
+
+[The test](check_exclusion.py) applies the patch to temporary copies. It first removes access to the target text entirely, then supplies a distinctive invented word. The stock path uses that word. With exclusion it disappears from the template list actually passed to the bank, the lexicon sources and the domain counts. Both weight fitting and the fixed-weight branch run, including the second LM build with an additional component. A block crossing onto an excluded page stays out. These checks use the project language model and stop before drawing a synthetic image. No GPU run here.
+
+The option addresses those two direct paths only. It cannot remove prior exposure in weights, vocabularies, external text, synthetic images already generated or a corpus supplied through `--more`. It does not change `build_adapted.py`, BPE training, secondary optical evidence or `cv.py check_lm`, which expects 1927 to be present in ordinary 1929/30 folds. Use character targets, the ordinary LM build and a reader without the secondary vocabulary for the clean comparison. Check upstream data and document any inherited exposure instead of discarding a useful production arm.
