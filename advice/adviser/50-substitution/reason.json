@@ -1,0 +1,267 @@
+{
+  "53": {
+    "tautologies": [
+      "0000",
+      "0110",
+      "1001",
+      "1111"
+    ],
+    "falsifying_values": {
+      "0000": [],
+      "0001": [
+        "0010",
+        "0011"
+      ],
+      "0010": [
+        "1100",
+        "1110"
+      ],
+      "0011": [
+        "0010",
+        "0110",
+        "1110"
+      ],
+      "0100": [
+        "1001",
+        "1011"
+      ],
+      "0101": [
+        "0010",
+        "0011",
+        "1011"
+      ],
+      "0110": [],
+      "0111": [
+        "0010",
+        "0110"
+      ],
+      "1000": [
+        "1000",
+        "1001"
+      ],
+      "1001": [],
+      "1010": [
+        "1000",
+        "1100",
+        "1110"
+      ],
+      "1011": [
+        "0110",
+        "1110"
+      ],
+      "1100": [
+        "1000",
+        "1001",
+        "1011"
+      ],
+      "1101": [
+        "0011",
+        "1011"
+      ],
+      "1110": [
+        "1000",
+        "1100"
+      ],
+      "1111": []
+    },
+    "no_count": {
+      "pairs": 256,
+      "growth_only": 65,
+      "both_tautologies": 16,
+      "both_and_growth": [
+        "0000/0110",
+        "0000/1001",
+        "0000/1111",
+        "0110/1111",
+        "1001/1111"
+      ]
+    },
+    "four_arguments": {
+      "pairs": 70,
+      "growth_only": 13,
+      "both_tautologies": 6,
+      "both_and_growth": [
+        "0000/1111"
+      ]
+    }
+  },
+  "118": {
+    "gives_line_10": {
+      "ccc": true,
+      "ccr": false,
+      "crc": false,
+      "crr": false,
+      "rcc": false,
+      "rcr": false,
+      "rrc": false,
+      "rrr": true
+    },
+    "free_in_consequent": {
+      "xx": [],
+      "xy": [
+        "y"
+      ],
+      "yx": [
+        "x"
+      ],
+      "yy": []
+    },
+    "outer_close": {
+      "2": {
+        "key_balanced": false,
+        "reading_balanced": true,
+        "only_difference": true
+      },
+      "3": {
+        "key_balanced": false,
+        "reading_balanced": true,
+        "only_difference": true
+      },
+      "10": {
+        "key_balanced": false,
+        "reading_balanced": true,
+        "only_difference": true
+      }
+    }
+  },
+  "key": {
+    "53.01_03": [
+      "0001",
+      "1110"
+    ],
+    "53.08_to_11": {
+      "replace": [
+        "c",
+        "a"
+      ],
+      "replacements": 2,
+      "exact": true
+    },
+    "118.08": "xx",
+    "118.09": "ccc",
+    "118.10_after_balancing": true,
+    "30.13": [
+      "FRF"
+    ]
+  },
+  "reading": {
+    "53.01_03": [
+      "0000",
+      "1111"
+    ],
+    "53.08_to_11": {
+      "replace": [
+        "c",
+        "a"
+      ],
+      "replacements": 2,
+      "exact": true
+    },
+    "118.08": "yy",
+    "118.09": "rrr",
+    "118.10_after_balancing": true,
+    "30.13": [
+      "FRF"
+    ]
+  },
+  "exploratory_length": {
+    "1-3": {
+      "exact": 18,
+      "changed": 0,
+      "missing": 0,
+      "extra": 0,
+      "symbol_edits": 0,
+      "review": []
+    },
+    "4-10": {
+      "exact": 5,
+      "changed": 1,
+      "missing": 0,
+      "extra": 1,
+      "symbol_edits": 5,
+      "review": [
+        [
+          89,
+          8,
+          9,
+          0,
+          4,
+          4
+        ],
+        [
+          118,
+          9,
+          2,
+          4,
+          4,
+          1
+        ]
+      ]
+    },
+    "11+": {
+      "exact": 7,
+      "changed": 7,
+      "missing": 0,
+      "extra": 0,
+      "symbol_edits": 17,
+      "review": [
+        [
+          53,
+          1,
+          2,
+          18,
+          13,
+          5
+        ],
+        [
+          53,
+          3,
+          1,
+          24,
+          29,
+          5
+        ],
+        [
+          118,
+          2,
+          5,
+          16,
+          17,
+          1
+        ],
+        [
+          118,
+          3,
+          6,
+          19,
+          20,
+          1
+        ],
+        [
+          118,
+          8,
+          1,
+          19,
+          19,
+          2
+        ],
+        [
+          118,
+          9,
+          7,
+          12,
+          12,
+          2
+        ],
+        [
+          118,
+          10,
+          1,
+          16,
+          17,
+          1
+        ]
+      ]
+    }
+  }
+}
