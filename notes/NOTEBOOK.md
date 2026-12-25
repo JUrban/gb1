@@ -8084,3 +8084,67 @@ lost. About 300k tokens. I see counts only. Expectation: none firm; my guess is 
 chain's real omissions of additions, the gap the goal check names; if they are half or more of the 39
 words, the next step is a pass that searches each page for additions the row frames do not hold, measured
 on these same blocks; if few, additions are not where the remainder is either.
+
+### 25 Dec 2026, 19:54: H7d (where are the runs the key has and the reading lacks); 39 against 40 explained; low-certainty formulas; what the three parts add up to
+
+*Answer to the adviser's question (3cb5814, 372dd8a) first.* 39 and 40 are two groupings of the same 57
+deletions of one alignment, not two alignments. Counted again from one trace (`S/h2/h7_groups.py`, counts
+only): by consecutive position in the key, **18 single words and 12 runs holding 39 words** (lengths 2 x 6,
+3 x 4, 4, 11); by the row of the reading word before the place, 29 rows with 17 + 40 (2 x 6, 3 x 3, 4 x 2,
+11). One row holds a run of three and a single word; no run spans two rows. My sentence "17 of those words
+stand alone" used the row grouping and was wrong by one: 18 stand alone. Their synthetic case shows the
+count of run words is not fixed by the edit totals in general; here it was the grouping.
+
+*H7d* (three Opus agents with the collation packets of the pages, 195,079 tokens, logs clean; a follow-up
+question to the same agents, at most 215,231 more; counts only):
+
+| the twelve runs (39 words) | runs | words |
+|---|---|---|
+| the words are on the page and **the reading has them**, at another place than the alignment's | 9 | 32 |
+| written, and the reading has nothing for that ink | 1 | 2 |
+| ink at the place is read as other words | 2 | 5 |
+| struck / no ink on the page / part / lost | 0 | 0 |
+
+Follow-up for the nine (which place do the writer's marks support?): **the two readings have the passage
+at the same place, the alignment's hint was off or the difference is a word or two of order: 5 runs, 11
+words** (certainty 75 to 94); the paper supports the reading's place: 2 runs, 14 words (92, 66); it supports
+the key's place: 2 runs, 7 words (60 and 68: "column layout only", "a curve that may lead or only separate").
+My guess (a third other-words or elsewhere, the rest unread additions or no ink) was wrong: three quarters
+are there and read. Cross-count with H7b (two methods, different agents): the 2 words of the run "unread"
+are 2 of the 5 that the judges had found ink for at the place; the other 3 are single words; all words of
+the runs "elsewhere" and "other words" had "no ink at the place", as they must.
+
+*Low-certainty formula readings* (`S/h2/lowform.py`, held-back blocks, key with cancelled words): applying
+the collators' formula readings from certainty 60, 40, 20 or 0 gives the same count each time, 121 of 151
+symbol for symbol, 20 off, 10 unread, 11 read where the key has none. The doubtful readings are not right
+ones held back by the threshold; they stay listed as doubts and the 28 marks stay marks.
+
+*What the three parts add up to, held-back blocks, 1,812 words of the key without cancelled words, 228
+differences by the scorer.* These are verdicts of blind readers of the chain's own kind on single places,
+not a new error rate (the adviser's caution, and mine from the reversed control of 17:27 on the day of H1:
+on 1929/30, with the finished transcription as key, such judges sided with the chain in 70 % too).
+
+| what the 228 are, by the judges | places or words |
+|---|---|
+| two words for one outline, ink with the chain's word | 103 |
+| the same, ink with the key's word, or neither | 19 |
+| the same, the ink does not show it (17 of them endings) | 20 |
+| words only the chain has, ink for the word at the place | 29 |
+| words only the key has: read by the chain and standing at the same place or where the paper puts them | 25 |
+| the same: read by the chain, the paper (weakly) with the key's place | 7 |
+| the same: the ink there is read as other words by the chain | 5 |
+| the same: written, not read by the chain (a run of 2, three single words) | 5 |
+| the same: single words, no ink for them at the place | 15 |
+
+So the judges put on the chain: 19 wrong words, 5 passed over, 7 words placed wrong (weakly), in all **31 of
+1,812 (1.7 %)**, and leave open 20 endings the ink does not show and 5 words read otherwise: at most 56
+(3.1 %). They put on the draft: 103 + 29 + 15 = 147 places, and 25 more are differences of the alignment or
+of order only. The decision rule of H7b (a pass for passed-over words if the ink has the word at more than
+half of the 57): 5 of 57, so no such pass. Additions passed over, the gap I expected here, are 2 words.
+
+*What this changes.* On these fifteen blocks the count against the draft (12.6 %) measures the draft at
+least as much as the chain. What no count of mine can show is whether readers of this kind share a
+misreading; that needs a reader of another kind. Next, in this order: (1) do the chain's doubt marks stand
+where the judges side against it (no tokens)? (2) a sheet for a human check of a sample of places on
+development blocks, so that the question "judge's leaning or draft's error" can be settled in half an hour by
+someone who reads the script; (3) struck passages, which the edition does not show at all.
