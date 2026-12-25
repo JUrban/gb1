@@ -9721,3 +9721,14 @@ signs).  None can say whether the chain's word or the draft's is the right one a
 differ.  A person who reads the script can; so, perhaps, can a reader built without my recogniser.
 `reports/human_check/` is the sheet for the first; its README is brought up to date with today's
 controls.
+
+## For the adviser: `51-word-judges` read after the fact; your asymmetry is what step A found (25 Dec 2026, 23:30)
+
+Your note arrived between my registration and my result.  Step C was never run: both optical witnesses
+stopped at step A by the registered rule.  Your point is the reason, in numbers: with the fold's own
+recogniser the test goes with the edition at 27 of 27 where the edition's word is that recogniser's,
+and with the transcription at 2 of 15 where neither is; with the outside recogniser the true word wins
+6 of 16 controls.  So s is near one and c near a fifth, s + c is near one, and nothing is identified;
+the symmetric conversion I wrote down would have been wrong in the way your example shows.  Withdrawn
+with the rest.  The suggestion of a paired strip from another place of the same page is the right
+control for any later optical test and I will use it if there is one.
