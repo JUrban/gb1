@@ -2,9 +2,10 @@
 """Which reference words one 1927 reading gains against another, by where its recogniser could have seen the word written.
 
     word_gain.py [--sub readings] [--blocks 12,13,14,16,20,21,78,90,91,104] [--base C] [--old] [--stems]
-                 RUN[:ROWS.jsonl] [RUN[:ROWS.jsonl] ...]
+                 RUN[@SUB][:ROWS.jsonl] [RUN[@SUB][:ROWS.jsonl] ...]
 
-RUN is a folder under data/ms1927 (X1, X1p, ...), ROWS the file of training rows its recogniser was given on top of the
+RUN is a folder under data/ms1927 (X1, X1p, ...), SUB its folder of readings when it is not --sub (also for --base, so
+that two stages of one run can be compared), ROWS the file of training rows its recogniser was given on top of the
 common recipe (one JSON object with "text" per line).  --old adds the 1929/30 training text as one more place where a word
 may stand.  Every reference word of the blocks falls into one class by the places that hold it; per class the table gives
 the words matched by the base and by every run, and for every pair of readings the words only one of the two matched.
@@ -93,9 +94,11 @@ def tally(blocks, sources, stems=False):
 
 
 def load_blocks(runs, sub, want):
+    """runs: names as given, RUN or RUN@SUB.  -> [(block, reference words, {name: words of the reading})]"""
+    at = {r: (r.split("@") + [sub])[:2] for r in runs}
     m = json.load(open(f"{ROOT}/annotations/ms1927/mapping.json")); m = m.get("pages", m)
     ref = json.load(open(f"{P}/reference.json", encoding="utf-8")); nums = [b["page"] for b in ref]
-    names = [x["name"] for x in json.load(open(f"{P}/{runs[0]}/pages.json"))]
+    names = [x["name"] for x in json.load(open(f"{P}/{at[runs[0]][0]}/pages.json"))]
     out = []
     for k, b in enumerate(ref):
         if b["page"] not in want:
@@ -104,9 +107,9 @@ def load_blocks(runs, sub, want):
         pages = sorted((n for n in names if m.get(n) is not None and b["page"] <= m[n] < max(nxt, b["page"] + 1)), key=lambda n: m[n])
         hyps = {}
         for r in runs:
-            ws = [page_words(f"{P}/{r}", sub, n) for n in pages]
+            ws = [page_words(f"{P}/{at[r][0]}", at[r][1], n) for n in pages]
             if any(w is None for w in ws):
-                sys.exit(f"{r}/{sub}: no reading for a page of block {b['page']}")
+                sys.exit(f"{'/'.join(at[r])}: no reading for a page of block {b['page']}")
             hyps[r] = [w for page in ws for w in page]
         out.append((b["page"], words(b["text"]), hyps))
     return out
@@ -130,7 +133,7 @@ def main():
     print(f"{a.sub}, blocks {a.blocks}: {tot[runs[0]]['words']} reference words")
     for r in runs:
         c = tot[r]
-        print(f"  {r:6s} errors {c['s'] + c['d'] + c['x']:4d} = {c['s']} wrong + {c['d']} missing + {c['x']} extra; matched {c['=']}")
+        print(f"  {r:8s} errors {c['s'] + c['d'] + c['x']:4d} = {c['s']} wrong + {c['d']} missing + {c['x']} extra; matched {c['=']}")
     print("  per block, matched: " + "; ".join(f"{p}: " + " ".join(str(sum(matched(r, h[x])[0])) for x in runs) for p, r, h in B))
     pairs = list(itertools.combinations(runs, 2))
     print("\n| the word stands in | words | " + " | ".join(f"{r} matches" for r in runs) + " | "

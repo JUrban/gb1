@@ -5562,3 +5562,44 @@ readers' mistakes; if X1p writes such a form later where the reference has anoth
 than X1 does, that is the cost of training on unchecked readings: counted (extra and wrong words of
 X1p that are among the 151 forms, against the same count for X1), reported whichever way it falls.
 Blocks and the per-block matched counts are printed by the tool and kept.
+
+## Who reads the words the recogniser has never seen: the text reader (09:56; evaluator only, no new run)
+
+`word_gain.py` now also compares stages of one run (`RUN@SUB`).  Words of the reference by whether
+the 1929/30 training text holds them, and for those it does not hold, whether it holds a word that
+differs only in a simple ending.  Layout record applied at every stage; matched by the scorer's
+alignment.
+
+Blocks 1-10 (2,209 words; arm C's first reading, then the text pass, then the image pass):
+
+| the word | words | first reading | after the text pass | after the image pass |
+|---|---|---|---|---|
+| stands in the 1929/30 training text | 1,726 | 81.4 % | 87.0 % | 92.0 % |
+| does not; a related form does | 124 | 49.2 % | 76.6 % | 78.2 % |
+| does not; new stem | 337 | 41.2 % | 70.3 % | 76.6 % |
+| does not; shorter than five letters | 22 | 36 % | 41 % | 50 % |
+| errors (wrong + missing + extra) | | 708 = 493 + 103 + 112 | 465 = 263 + 103 + 99 | 350 = 194 + 61 + 95 |
+
+Ten later blocks (1,420 words; text pass only): known words 74.8 -> 79.2 %, related form seen 49.4 ->
+67.1 %, new stem 34.9 -> 66.1 %; errors 599 -> 444.
+
+* **The text reader is the step that reads new words.**  It sees no image: it has the recogniser's
+  letters, the alternatives and the page as text.  It takes never-seen words from 41-49 % to 70-77 % on
+  pages 1-10 and from 35-49 % to 66-67 % on the later blocks: 137 of its 230 newly matched words on
+  pages 1-10 and 84 of 131 on the later blocks are words the recogniser had never seen written, which
+  are a fifth of all words.  This is the part of the chain that does what a human reader does with a
+  word he has not met: spell it out and ask what word of the language it can be here.
+* **The image reader is the step for known words.**  With a gallery of labelled outlines from 1929/30
+  it adds 86 known words (87 -> 92 %) and 26 new ones (71 -> 77 %): it has outlines to compare for
+  the first kind and none for the second.
+* **What is left.**  After all three steps on pages 1-10: 138 known words unmatched of 1,726 and 117
+  new words of 483.  New words are 22 % of the text and 46 % of the unmatched words.  For them the
+  chain has a reading from letters and context and no check against the ink.  A check would need an
+  outline for a word nobody has labelled: put together from the stem of a related form and an ending
+  (what the other worker is testing on gallery search in kit 28), or from the signs of the script.
+  That is where a test with the image reader would go next; it costs reader tokens and waits for
+  X1p's score.
+* For X1 this puts the 2.1 points in proportion: training on the notebook's rows lifts new words
+  that occur in them from 46 to 60 % before any reader; the text reader lifts all new words to
+  66-70 % without a transcription.  Whether the two add is the question of the complete chain on a
+  better first reading (not yet run).
