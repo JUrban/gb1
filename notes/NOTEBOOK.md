@@ -4074,3 +4074,21 @@ leaves blind readings that can be mined for places where several independent rea
 transcription**; the 57 confident disagreements of the chain (`substitutions.json`) are the same kind of
 list.  A systematic pass over them (two judges with labelled outlines per place, the recogniser's fold
 score of the two candidates as a third witness) is the next step for the transcribed text.
+
+## Blind readings against the transcription: thirteen new places (04:54)
+
+The image-only readings of earlier experiments lay only in the scratch folder.  Archived as
+`reports/witnesses_eye_readings.json` (1,063 rows, 15 readers, every arm named).  `scripts/witnesses.py find`
+aligns them with the transcribed rows and, for each word a reader has otherwise, looks at the raw letters
+of the fold's recogniser under that word (no dictionary, no language model, page not in training):
+118 places on 369 rows, 29 endings.  Rule fixed before entering: every reader of the row agrees on
+another word and the raw letters are nearer to it (0.10) or three readers agree: 21 places, thirteen new
+content words on pages 1, 2, 5, 17, 26, 41, 42, 43 ("zum Ausdruck gebracht" for "gemacht", "freudig
+begrüsst" for "freundlich gegrüsst", "zeigt sich" for "scheitert sich", "eingerichtet" for "angerichtet",
+"Axiome zusammen" where the transcriber had "Axiom??").  Entered among the checked doubts, shown on the
+edition's pages; report `reports/witnesses.md`.
+
+Limits: one reader on most pages; no judge on the thirteen; 56 transcribed pages have no image-only reading
+(42,000 tokens a page would give one).  The raw letters exist for all 75 fold pages, so a cheaper first
+pass is possible: places where the raw letters are far from the transcribed word and near another word
+of the lexicon; not built.

@@ -21,6 +21,11 @@ Working notes with every experiment, dead end and decision are in
 * The expert transcription covers about 70 % of the shorthand lines.  All of it
   is placed on the manuscript lines by hand (`reports/alignment.md`),
   normalized, translated and reviewed (`reports/translation_review.md`).
+* **Where blind readers agree against the transcription** (`reports/witnesses.md`,
+  `notes/transcription_doubts.md`): 35 places on 18 pages have been put to readers who were not told the
+  transcription's wording; in 34 they read another word, tested each in a way its entry names ("abundant" for "evident", "Menge"
+  for "Ding", "zum Ausdruck gebracht" for "gemacht", "zeigt sich" for "scheitert sich").  They are
+  shown at the head of block D of their page; the transcription and its translation are not changed.
 * The remaining ≈ 573 lines of shorthand are read by a chain of three readers (in the edition
   since 25 Dec 2026; `reports/corrector.md`): a recogniser pre-trained on Cardinal Faulhaber's
   diaries and then on the transcribed lines of this manuscript; a reader with knowledge of German

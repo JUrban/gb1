@@ -1,0 +1,10257 @@
+{
+"readers": {
+"f0_a": {
+"note": "Opus, gallery of all pages outside fold 0",
+"rows": 93
+},
+"f0_b": {
+"note": "Opus, gallery of all pages outside fold 0",
+"rows": 106
+},
+"f0_a_sonnet": {
+"note": "Sonnet, same material as f0_a",
+"rows": 93
+},
+"f0_b_sonnet": {
+"note": "Sonnet, same material as f0_b",
+"rows": 106
+},
+"f2_a": {
+"note": "Opus, gallery of all pages outside fold 2",
+"rows": 95
+},
+"f2_b": {
+"note": "Opus, gallery of all pages outside fold 2 (979 spellings)",
+"rows": 75
+},
+"g8": {
+"note": "Opus, gallery of eight pages (273 spellings)",
+"rows": 75
+},
+"g2": {
+"note": "Opus, gallery of two pages (129 spellings)",
+"rows": 75
+},
+"g0": {
+"note": "Opus, no gallery",
+"rows": 75
+},
+"g8_labels": {
+"note": "Opus, the 273 spellings as a list without images",
+"rows": 75
+},
+"g8_degraded": {
+"note": "Opus, eight-page gallery, rows and gallery reduced to the diary scans' resolution",
+"rows": 75
+},
+"p39": {
+"note": "Opus, gallery without page 39 (1,158 spellings)",
+"rows": 22
+},
+"t120_a": {
+"note": "Opus, rows 120.09-16, 121.09-16, 124.00-07, gallery without those pages",
+"rows": 24
+},
+"t120_b": {
+"note": "Opus, the same material as t120_a",
+"rows": 24
+},
+"fh_eye3": {
+"note": "Opus, pages 32 and 40 (651 spellings)",
+"rows": 50
+}
+},
+"rows": [
+{
+"reader": "f0_a",
+"page": 3,
+"row": 0,
+"reading": "3.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 1,
+"reading": "ausserdem kann auch ein kalkül nur dann ⟨?:z-f-r⟩, wenn man",
+"sure": 65,
+"doubt": [
+"ausserdem",
+"auch"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 2,
+"reading": "ihn wirklich ⟨?:f-t⟩ ⟨?:l-g-…-t⟩.",
+"sure": 50,
+"doubt": [
+"ihn",
+"wirklich"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 3,
+"reading": "in unserer mathematik ⟨?:m-n-t⟩ ist eine wirkliche ⟨?:ge-…-t⟩",
+"sure": 55,
+"doubt": [
+"unserer",
+"wirkliche"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 4,
+"reading": "des logischen kalküls nicht ⟨?:h-t⟩.",
+"sure": 65,
+"doubt": [
+"des"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 5,
+"reading": "⟨?:h-r⟩ eine ⟨?:st-l⟩ mathematik ist das schon wesentlich anders.",
+"sure": 65,
+"doubt": [
+"anders"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 6,
+"reading": "ich will zu meinem teil mit ⟨?:b-…-h-n⟩, indem die mathematischen ⟨?:l-g-…⟩",
+"sure": 45,
+"doubt": [
+"ich",
+"will",
+"meinem",
+"teil",
+"indem"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 7,
+"reading": "in solcher weise ⟨?⟩ ⟨?:t-r-ch-n⟩, dass sie dazu nicht eine ⟨?:f-r-sch⟩ ⟨?:d-s-sch⟩ haben",
+"sure": 55,
+"doubt": [
+"sie",
+"haben"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 8,
+"reading": "sondern damit wirklich umgehen können.",
+"sure": 75,
+"doubt": [
+"wirklich",
+"umgehen"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 9,
+"reading": "2.) ein zweiter grund bestand darin, dass die ⟨?:r-n⟩ die",
+"sure": 70,
+"doubt": [
+"bestand"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 10,
+"reading": "mathematische logik tatsächlich etwas spielerisch ⟨?:n-n⟩. man",
+"sure": 60,
+"doubt": [
+"tatsächlich",
+"etwas",
+"spielerisch"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 11,
+"reading": "ergötzte sich an gewissen analogien zur algebra, die sich ⟨?⟩ ⟨?:st-l-t⟩,",
+"sure": 65,
+"doubt": [
+"ergötzte",
+"zur",
+"algebra"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 12,
+"reading": "indem man „ oder “ „ und “ in parallele setzte mit",
+"sure": 70,
+"doubt": [
+"parallele",
+"setzte",
+"und"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 13,
+"reading": "„ · “ und „ + “. die ⟨?:ein-…-n⟩ in so ⟨?:ent-…-t⟩ kalkülen können",
+"sure": 45,
+"doubt": [
+"in",
+"so",
+"können"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 14,
+"reading": "aber sehr ⟨?:…-t⟩.",
+"sure": 55,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 15,
+"reading": "allerdings behält dieser kalkül seine ⟨?:w-ch-t-keit⟩ als ⟨?:h-…-n⟩ ⟨?:st-d⟩",
+"sure": 55,
+"doubt": [
+"allerdings",
+"behält",
+"seine"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 16,
+"reading": "weiteren entwicklungen, aber erst im zusammenhang mit diesen bekommt er seine",
+"sure": 75,
+"doubt": [
+"entwicklungen",
+"diesen",
+"bekommt"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 17,
+"reading": "eigentliche bedeutung. – diese weiteren entwicklungen machen den kalkül erst fähig",
+"sure": 75,
+"doubt": [
+"diese",
+"machen",
+"fähig"
+]
+},
+{
+"reader": "f0_a",
+"page": 3,
+"row": 18,
+"reading": "die mathematischen schlüsse darzustellen. übergang vom „ aussagenkalkül zum prädikatenkalkül “",
+"sure": 82,
+"doubt": [
+"darzustellen"
+]
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 0,
+"reading": "4. Georges Boole ( The mathem. analysis of Logic",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 1,
+"reading": "W. Stanley Jevons 1847)",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 2,
+"reading": "",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 3,
+"reading": "Schröder algebra der logik 1890, 91, 95. ( bände )",
+"sure": 82,
+"doubt": [
+"algebra",
+"bände"
+]
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 4,
+"reading": "Frege grundgesetze der arithmetik 1893, 1903 ( bände )",
+"sure": 85,
+"doubt": [
+"bände"
+]
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 5,
+"reading": "( grundlagen der arithmetik schon 1884)",
+"sure": 82,
+"doubt": [
+"schon"
+]
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 6,
+"reading": "Peano ( Formulaire 1895) Fr. Brentano",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 7,
+"reading": "wien",
+"sure": 55,
+"doubt": [
+"wien"
+]
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 8,
+"reading": "",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 9,
+"reading": "Wh. u. Russ. Pr. Math.",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 10,
+"reading": "Lewis A survey of symb. logic.",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 11,
+"reading": "Padoa",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 12,
+"reading": "",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 13,
+"reading": "Löwenheim über möglichkeiten im relativkalkül.",
+"sure": 78,
+"doubt": [
+"relativkalkül"
+]
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 14,
+"reading": "3) weiterer grund: abweichung von der üblichen bedeutung der logischen termini,",
+"sure": 72,
+"doubt": [
+"abweichung",
+"von",
+"der",
+"termini"
+]
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 15,
+"reading": "zu denen man durch mathematische formalisierung gedrängt wird.",
+"sure": 68,
+"doubt": [
+"durch",
+"formalisierung",
+"gedrängt"
+]
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 16,
+"reading": "( ⟨?:…-n-ung⟩ ⟨?:ph-…⟩.) ich will die philosophischen gesichtspunkte",
+"sure": 55,
+"doubt": [
+"ich",
+"will",
+"gesichtspunkte"
+]
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 17,
+"reading": "hier nicht ⟨?:aus⟩ ⟨?:n-…-t⟩",
+"sure": 45,
+"doubt": [
+"hier"
+]
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 18,
+"reading": "lassen. hinweis auf buch von Hertz",
+"sure": 60,
+"doubt": [
+"lassen",
+"hinweis",
+"auf",
+"buch"
+]
+},
+{
+"reader": "f0_a",
+"page": 4,
+"row": 19,
+"reading": "⟨?⟩",
+"sure": 20,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 0,
+"reading": "5.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 1,
+"reading": "⟨?⟩ hier knüpfen sich grundsätzliche systematische",
+"sure": 60,
+"doubt": [
+"knüpfen",
+"grundsätzliche"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 2,
+"reading": "probleme an. die aristotelische logik",
+"sure": 82,
+"doubt": [
+"aristotelische"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 3,
+"reading": "hat ⟨?⟩ die systematik der schlüsse nur ⟨?:t-n⟩ gewissen ⟨?:…-n⟩ bereich durchgeführt.",
+"sure": 60,
+"doubt": [
+"hat",
+"gewissen",
+"bereich"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 4,
+"reading": "prädikate mit einem subjekt. ⟨?:ein-…⟩ in dieser form.",
+"sure": 60,
+"doubt": [
+"prädikate",
+"dieser"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 5,
+"reading": "die verfolgung dieser probleme bringt die theoretische logik in direkten",
+"sure": 72,
+"doubt": [
+"verfolgung",
+"bringt",
+"direkten"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 6,
+"reading": "zusammenhang mit den grundlagen der mathematik und mit der mengenlehre.",
+"sure": 78,
+"doubt": [
+"den",
+"mengenlehre"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 7,
+"reading": "S. 4",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 8,
+"reading": "zu 3) ⟨?⟩ die theoretische logik gibt sehr ⟨?:w-r-…⟩ philosophische anregungen.",
+"sure": 65,
+"doubt": [
+"zu",
+"sehr",
+"anregungen"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 9,
+"reading": "insbesondere erscheint das verhältnis von logik und mathematik in einem neuen licht.",
+"sure": 70,
+"doubt": [
+"erscheint",
+"verhältnis",
+"einem",
+"neuen",
+"licht"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 10,
+"reading": "die bedeutung der theoretischen logik liegt zum ⟨?:…-n⟩ teil darin, dass sie uns ⟨?:…-s-…⟩ von",
+"sure": 60,
+"doubt": [
+"bedeutung",
+"zum",
+"teil",
+"uns",
+"von"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 11,
+"reading": "⟨?⟩",
+"sure": 20,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 12,
+"reading": ": ⟨?⟩ von Couturat ⟨?:l-…⟩ ⟨?:…-s-…⟩ von der weise der mathematischen",
+"sure": 45,
+"doubt": [
+"von",
+"der",
+"weise"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 13,
+"reading": "⟨?:…-d⟩ neue ⟨?:ein-d-…⟩",
+"sure": 35,
+"doubt": [
+"neue"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 14,
+"reading": "Behmann Carnap. begriffe.",
+"sure": 60,
+"doubt": [
+"begriffe"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 15,
+"reading": "Hilbert - Ackermann.",
+"sure": 93,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 16,
+"reading": "",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 17,
+"reading": "grosser vorteil, dass man ganz ohne vorkenntnisse auskommt.",
+"sure": 75,
+"doubt": [
+"grosser",
+"vorteil",
+"vorkenntnisse"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 18,
+"reading": "eine fähigkeit zum mathematischen denken was allerdings vorausgesetzt wird.",
+"sure": 72,
+"doubt": [
+"fähigkeit",
+"was",
+"allerdings"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 19,
+"reading": "",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 20,
+"reading": "I. aussagenkalkül",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 21,
+"reading": "⟨?⟩ § 1. theorie der wahrheitsfunktionen.",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 22,
+"reading": "erläuterung von ¤ als wahrheitsfunktionen.",
+"sure": 75,
+"doubt": [
+"erläuterung"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 23,
+"reading": "¤ soll eine solche wahrheitsfunktion sein, dass ¤ und ¤ nur",
+"sure": 78,
+"doubt": [
+"solche"
+]
+},
+{
+"reader": "f0_a",
+"page": 5,
+"row": 24,
+"reading": "dann wahr, wenn auch B wahr; das hat „ wahr ¤ falsch “ den wert falsch, und sonst",
+"sure": 68,
+"doubt": [
+"das"
+]
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 0,
+"reading": "24.",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 1,
+"reading": "24.",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 2,
+"reading": "der bereich, der aus I. ableitbaren formeln ist also der",
+"sure": 65,
+"doubt": [
+"bereich",
+"also",
+"der"
+]
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 3,
+"reading": "⟨?:…-n-d-t⟩ ⟨?:…-n⟩ unserer regeln. abgeschlossener bereich, der alle eigentlichen",
+"sure": 62,
+"doubt": [
+"unserer",
+"abgeschlossener",
+"bereich"
+]
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 4,
+"reading": "implikationsformeln enthält.",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 5,
+"reading": "können",
+"sure": 50,
+"doubt": [
+"können"
+]
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 6,
+"reading": "durch hinzunahme der formeln II, III, IV",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 7,
+"reading": "keine",
+"sure": 65,
+"doubt": [
+"keine"
+]
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 8,
+"reading": "weiteren, mit hilfe der implikation allein gebildeten formeln abgeleitet werden",
+"sure": 82,
+"doubt": [
+"werden"
+]
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 9,
+"reading": "",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 10,
+"reading": "",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 11,
+"reading": "als aus I, wohl aber kommen neue formeln bei hinzunahme von V.",
+"sure": 80,
+"doubt": [
+"kommen",
+"neue"
+]
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 12,
+"reading": "dazu.",
+"sure": 82,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 13,
+"reading": "V können alle mit hilfe unserer zeichen",
+"sure": 72,
+"doubt": [
+"können"
+]
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 14,
+"reading": "mit hilfe von I – V",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 15,
+"reading": "¤ ausdrückbaren identischen formeln abgeleitet werden.",
+"sure": 78,
+"doubt": [
+"ausdrückbaren"
+]
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 16,
+"reading": "zu diesen gehört auch",
+"sure": 75,
+"doubt": [
+"auch"
+]
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 17,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 18,
+"reading": "diese ist nicht aus I. ableitbar.",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 19,
+"reading": "beweis durch",
+"sure": 75,
+"doubt": [
+"durch"
+]
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 20,
+"reading": "wertung: ¤ ¤ ¤",
+"sure": 82,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 21,
+"reading": "¤ ¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 22,
+"reading": "ausgezeichneter wert w. ¤",
+"sure": 82,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 23,
+"reading": "definition von ¤ ¤",
+"sure": 82,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 24,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 25,
+"reading": "die aus I, II, III, IV ¤",
+"sure": 82,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 26,
+"reading": "ableitbaren formeln ergeben alle den wert w. definition von ¤.",
+"sure": 75,
+"doubt": [
+"ergeben"
+]
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 27,
+"reading": "dagegen: ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_a",
+"page": 24,
+"row": 28,
+"reading": "ebenso ¤. ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 0,
+"reading": "26.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 1,
+"reading": "ableitung von ¤ aus : sooft man ¤",
+"sure": 85,
+"doubt": [
+"sooft"
+]
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 2,
+"reading": "¤ zur verfügung hat .",
+"sure": 80,
+"doubt": [
+"verfügung"
+]
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 3,
+"reading": "bemerkung über abgeleitete regeln",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 4,
+"reading": "bemerkung über abgeleitete regeln",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 5,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 6,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 7,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 8,
+"reading": "",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 9,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 10,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 11,
+"reading": "¤",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 12,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 13,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 14,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 15,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 16,
+"reading": "aus ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 17,
+"reading": "leitet man zunächst ab : ¤",
+"sure": 60,
+"doubt": [
+"leitet",
+"ab"
+]
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 18,
+"reading": "¤",
+"sure": 40,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 19,
+"reading": "daraus durch einsetzung : ¤ .",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 20,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 21,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 22,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 23,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 24,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 25,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 26,
+"reading": "durch einsetzung daraus ¤ .",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 27,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 28,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 29,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 30,
+"reading": "¤ mit hilfe von I 4) .",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 31,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 32,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 26,
+"row": 33,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 0,
+"reading": "27.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 1,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 2,
+"reading": "ableitung von ¤ aus ¤ :",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 3,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 4,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 5,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 6,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 7,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 8,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 9,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 10,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 11,
+"reading": "¤ ergibt : ¤",
+"sure": 35,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 12,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 13,
+"reading": "ergibt : ¤",
+"sure": 40,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 14,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 15,
+"reading": "anwendung von I 3) und schlussschema ergibt :",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 16,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 17,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 18,
+"reading": "",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 19,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 20,
+"reading": "für ¤ einzusetzen ¤ .",
+"sure": 55,
+"doubt": [
+"einzusetzen"
+]
+},
+{
+"reader": "f0_b",
+"page": 27,
+"row": 21,
+"reading": "vereinigung von I , II . importation und exportation .",
+"sure": 65,
+"doubt": [
+"vereinigung",
+"importation",
+"exportation"
+]
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 0,
+"reading": "28.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 1,
+"reading": "bemerkung . statt der dritten formel unter II kann auch genommen werden",
+"sure": 85,
+"doubt": [
+"werden"
+]
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 2,
+"reading": "",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 3,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 4,
+"reading": "dann aber ist die formel ¤ entbehrlich",
+"sure": 78,
+"doubt": [
+"entbehrlich"
+]
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 5,
+"reading": "ausserdem würde die duale beziehung zu III verloren gehen .",
+"sure": 70,
+"doubt": [
+"ausserdem",
+"würde",
+"verloren",
+"gehen"
+]
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 6,
+"reading": "beziehung von III zu dem früher betrachteten system S I .",
+"sure": 75,
+"doubt": [
+"früher"
+]
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 7,
+"reading": "ersetzen wir ¤ durch ¤ , so bekommen wir aus III .",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 8,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 9,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 10,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 11,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 12,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 13,
+"reading": "",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 14,
+"reading": "¤ dazu die entsprechenden drei formeln für v .",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 15,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 16,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 17,
+"reading": "¤ ⟨?⟩ ⟨?:b-s⟩ verknüpfungen in den kalkül !",
+"sure": 40,
+"doubt": [
+"verknüpfungen",
+"in",
+"den",
+"kalkül"
+]
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 18,
+"reading": "es ergibt sich ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 19,
+"reading": "¤ ⟨?⟩ ⟨?:b-s⟩ verknüpfungen in den kalkül !",
+"sure": 40,
+"doubt": [
+"verknüpfungen",
+"in",
+"den",
+"kalkül"
+]
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 20,
+"reading": "hat man ¤ , so bekommt man ¤",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 21,
+"reading": "genügen zwei „oder“-verknüpfungen unseren formeln , so sind diese ⟨?⟩ ⟨?⟩ alle",
+"sure": 45,
+"doubt": [
+"genügen",
+"verknüpfungen",
+"unseren",
+"diese"
+]
+},
+{
+"reader": "f0_b",
+"page": 28,
+"row": 22,
+"reading": "⟨?:e-s⟩ ⟨?:v-r-h-s⟩",
+"sure": 15,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 0,
+"reading": "2",
+"sure": 40,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 1,
+"reading": "beweis der unabhängigkeit der formel",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 2,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 3,
+"reading": "",
+"sure": 50,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 4,
+"reading": "von den übrigen formeln I , II , III , IV .",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 5,
+"reading": "durch eine wertung . ¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 6,
+"reading": "haben zahlwerte im",
+"sure": 75,
+"doubt": [
+"zahlwerte"
+]
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 7,
+"reading": "intervall von 0 bis 1 einschliesslich der grenzen .",
+"sure": 78,
+"doubt": [
+"intervall",
+"einschliesslich"
+]
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 8,
+"reading": "der ausgezeichnete wert ist 0 .",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 9,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 10,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 11,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 12,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 13,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 14,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 15,
+"reading": "beispiel : ¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 16,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 17,
+"reading": "0",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 18,
+"reading": "¤ auch stets = 0 .",
+"sure": 75,
+"doubt": [
+"auch",
+"stets"
+]
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 19,
+"reading": "dagegen setzt man ¤ , so ergibt sich :",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 20,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 21,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 22,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 23,
+"reading": "entweder hat ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 24,
+"reading": "den wert ¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 25,
+"reading": "oder den wert 0 , oder es ist ¤ , und der ausdruck hat den wert",
+"sure": 75,
+"doubt": [
+"es",
+"ist"
+]
+},
+{
+"reader": "f0_b",
+"page": 29,
+"row": 26,
+"reading": "¤ . dann aber ergibt der gesamtausdruck 0 , da ¤ . )",
+"sure": 78,
+"doubt": [
+"gesamtausdruck"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 0,
+"reading": "(3.",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 1,
+"reading": "⟨?⟩ 2 ist ⟨?⟩ ein ⟨?⟩ in der ⟨?:f-r⟩, wenn man",
+"sure": 25,
+"doubt": [
+"ist",
+"ein",
+"wenn",
+"man"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 2,
+"reading": "in ⟨?⟩ nicht ⟨?⟩.",
+"sure": 25,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 3,
+"reading": "in ⟨?⟩ ⟨?⟩ ⟨?⟩ 2 — ⟨?⟩ ⟨?⟩",
+"sure": 10,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 4,
+"reading": "in ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩.",
+"sure": 10,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 5,
+"reading": "⟨?⟩ — ⟨?⟩ ⟨?⟩ in das schon ⟨?⟩ ⟨?⟩.",
+"sure": 20,
+"doubt": [
+"schon"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 6,
+"reading": "in ⟨?⟩ zu ⟨?⟩ ⟨?⟩ ⟨?⟩ auch ⟨?⟩, man die ⟨?⟩ ⟨?⟩",
+"sure": 15,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 7,
+"reading": "in ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩, das es das nicht — ⟨?⟩ ⟨?⟩,",
+"sure": 15,
+"doubt": [
+"das",
+"nicht"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 8,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ n.",
+"sure": 5,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 9,
+"reading": "2.) ein zweiter ⟨?:t-e⟩ ⟨?:t-e⟩ er, das die ⟨?:f-r⟩ das",
+"sure": 30,
+"doubt": [
+"zweiter"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 10,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ so ⟨?⟩ . man",
+"sure": 10,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 11,
+"reading": "⟨?⟩ sich ein ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩, die sich ⟨?⟩ ⟨?⟩,",
+"sure": 15,
+"doubt": [
+"sich",
+"die"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 12,
+"reading": "in ⟨?⟩ man „oder“ „⟨?⟩“ in ⟨?⟩ ⟨?⟩ ⟨?⟩",
+"sure": 20,
+"doubt": [
+"oder"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 13,
+"reading": "„ „ „ . die ⟨?⟩ es so ⟨?⟩ ⟨?⟩ n",
+"sure": 15,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 14,
+"reading": "aber sehr ⟨?⟩.",
+"sure": 30,
+"doubt": [
+"sehr",
+"aber"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 15,
+"reading": "⟨?⟩ ⟨?⟩ dieser ⟨?⟩ so ⟨?⟩ als ⟨?⟩ ⟨?⟩",
+"sure": 15,
+"doubt": [
+"dieser",
+"als"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 16,
+"reading": "⟨?⟩ ⟨?⟩, aber ⟨?⟩ im ⟨?⟩ ⟨?⟩ ⟨?⟩ so",
+"sure": 15,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 17,
+"reading": "⟨?⟩ ⟨?⟩. — ⟨?⟩ ⟨?⟩ ⟨?⟩ — ⟨?⟩ ⟨?⟩",
+"sure": 5,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 3,
+"row": 18,
+"reading": "die ⟨?⟩ ⟨?⟩. ⟨?⟩ „⟨?⟩“ „⟨?⟩“ ⟨?⟩",
+"sure": 5,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 0,
+"reading": "4. Georges Boole (The mathem. analysis of Logic",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 1,
+"reading": "W. Stanley Jevons 1847)",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 2,
+"reading": "",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 3,
+"reading": "Schröder ⟨?⟩ der logik 1890, 91, 95. (⟨?:t-e⟩)",
+"sure": 60,
+"doubt": [
+"der",
+"logik"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 4,
+"reading": "Frege grundgesetze der arithmetik 1893, 1903 (⟨?:t-e⟩)",
+"sure": 55,
+"doubt": [
+"grundgesetze",
+"der",
+"arithmetik"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 5,
+"reading": "(⟨?⟩ der arithmetik schon 1884)",
+"sure": 40,
+"doubt": [
+"der",
+"arithmetik",
+"schon"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 6,
+"reading": "Peano (Formulaire 1895) Fr. Brentano",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 7,
+"reading": "⟨?:e-n⟩",
+"sure": 40,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 8,
+"reading": "",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 9,
+"reading": "Wh. u. Russ. Pr. Math.",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 10,
+"reading": "Lewis A survey of symb. logic.",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 11,
+"reading": "Padoa",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 12,
+"reading": "",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 13,
+"reading": "Löwenheim ⟨?⟩ ⟨?⟩ ⟨?⟩.",
+"sure": 40,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 14,
+"reading": "3) ⟨?⟩ ⟨?:t-e⟩: ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ die logische ⟨?⟩,",
+"sure": 15,
+"doubt": [
+"die",
+"logische"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 15,
+"reading": "⟨?⟩ man ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩.",
+"sure": 10,
+"doubt": [
+"man"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 16,
+"reading": "(Chrysipp.) in ⟨?⟩ die ⟨?⟩ ⟨?⟩",
+"sure": 20,
+"doubt": [
+"Chrysipp",
+"die",
+"in"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 17,
+"reading": "hier ⟨?⟩, ⟨?⟩",
+"sure": 25,
+"doubt": [
+"hier"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 18,
+"reading": "⟨?⟩. ⟨?⟩ ⟨?⟩ von Hertz",
+"sure": 40,
+"doubt": [
+"von"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 4,
+"row": 19,
+"reading": "⟨?⟩",
+"sure": 20,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 0,
+"reading": "(5.",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 1,
+"reading": "⟨?⟩ hier ⟨?⟩ sich ⟨?:t-e-…⟩ ⟨?⟩ ⟨?⟩. die ⟨?⟩ logik",
+"sure": 20,
+"doubt": [
+"hier",
+"sich",
+"die",
+"logik"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 2,
+"reading": "⟨?⟩. die ⟨?⟩ logik",
+"sure": 30,
+"doubt": [
+"die",
+"logik"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 3,
+"reading": "⟨?⟩ ⟨?⟩ die ⟨?⟩) die schluss ⟨?⟩ ⟨?⟩ ⟨?⟩ in ⟨?⟩ ⟨?⟩.",
+"sure": 12,
+"doubt": [
+"die",
+"schluss",
+"in"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 4,
+"reading": "prädikate ⟨?⟩ in ⟨?⟩. ⟨?⟩ in ⟨?⟩.",
+"sure": 20,
+"doubt": [
+"prädikate",
+"in"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 5,
+"reading": "die entwicklung dieser ⟨?⟩ ⟨?⟩ die ⟨?⟩ logik in ⟨?⟩",
+"sure": 20,
+"doubt": [
+"entwicklung",
+"dieser",
+"logik",
+"die"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 6,
+"reading": "zusammenhänge ⟨?⟩ ⟨?⟩ die ⟨?⟩ ⟨?⟩ ⟨?⟩.",
+"sure": 15,
+"doubt": [
+"zusammenhänge",
+"die"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 7,
+"reading": "S. 4",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 8,
+"reading": "zu 3) S. 4 ⟨?⟩ die ⟨?⟩ logik gibt ⟨?⟩ ⟨?⟩ Chrysipp ⟨?⟩.",
+"sure": 25,
+"doubt": [
+"zu",
+"gibt",
+"logik",
+"Chrysipp"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 9,
+"reading": "⟨?⟩ ⟨?⟩ das ⟨?⟩ von logik und mathematik ⟨?⟩ ⟨?⟩.",
+"sure": 35,
+"doubt": [
+"das",
+"von",
+"logik",
+"und",
+"mathematik"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 10,
+"reading": "die ⟨?⟩ die ⟨?⟩ logik ⟨?⟩ dieser ⟨?⟩ ⟨?⟩, das so ⟨?⟩ ⟨?⟩",
+"sure": 20,
+"doubt": [
+"logik",
+"dieser",
+"das",
+"so"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 11,
+"reading": "⟨?⟩",
+"sure": 30,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 12,
+"reading": ": ⟨?⟩ von Couturat ⟨?⟩ axiome ⟨?⟩ ⟨?⟩ die ⟨?⟩",
+"sure": 30,
+"doubt": [
+"von",
+"axiome",
+"die"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 13,
+"reading": "⟨?⟩ ist ⟨?⟩",
+"sure": 20,
+"doubt": [
+"ist"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 14,
+"reading": "Behmann Carnap. ⟨?⟩.",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 15,
+"reading": "Hilbert-Ackermann.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 16,
+"reading": "",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 17,
+"reading": "⟨?⟩, das man ⟨?⟩ ein ⟨?⟩ ⟨?⟩.",
+"sure": 25,
+"doubt": [
+"das",
+"man",
+"ein"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 18,
+"reading": "— ⟨?⟩ ⟨?⟩ ein ⟨?⟩ als ⟨?⟩ ⟨?⟩.",
+"sure": 12,
+"doubt": [
+"ein",
+"als"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 19,
+"reading": "",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 20,
+"reading": "I. aussagenkalkül",
+"sure": 75,
+"doubt": [
+"aussagenkalkül"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 21,
+"reading": "⟨?⟩ § 1. ⟨?⟩ die wahrheitsfunktionen.",
+"sure": 55,
+"doubt": [
+"wahrheitsfunktionen",
+"die"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 22,
+"reading": "⟨?⟩ von ¤ als wahrheitsfunktionen.",
+"sure": 60,
+"doubt": [
+"von",
+"als",
+"wahrheitsfunktionen"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 23,
+"reading": "¤ „ — als wahrheitsfunktion ¤, das ¤ und ¤",
+"sure": 35,
+"doubt": [
+"als",
+"wahrheitsfunktion",
+"das",
+"und"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 5,
+"row": 24,
+"reading": "⟨?⟩ ¤, ⟨?⟩ ¤; das es „¤ → ⟨?⟩“ ⟨?⟩, ⟨?⟩",
+"sure": 15,
+"doubt": [
+"das",
+"es"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 0,
+"reading": "24.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 1,
+"reading": "24.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 2,
+"reading": "die ⟨?⟩, die aus I. abgeleiteten formeln ist also die",
+"sure": 40,
+"doubt": [
+"die",
+"aus",
+"abgeleiteten",
+"formeln",
+"ist",
+"also"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 3,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ regeln . ⟨?⟩ aus ⟨?⟩, die ⟨?⟩ ⟨?⟩",
+"sure": 15,
+"doubt": [
+"regeln",
+"aus",
+"die"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 4,
+"reading": "implikationsformeln ⟨?⟩.",
+"sure": 35,
+"doubt": [
+"implikationsformeln"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 5,
+"reading": "⟨?⟩",
+"sure": 30,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 6,
+"reading": "durch hinzunahme der formeln II, III, IV",
+"sure": 55,
+"doubt": [
+"durch",
+"hinzunahme",
+"der"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 7,
+"reading": "keine",
+"sure": 60,
+"doubt": [
+"keine"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 8,
+"reading": "⟨?⟩, ⟨?⟩ die ⟨?⟩ ein ⟨?⟩ formeln abgeleitet werden",
+"sure": 30,
+"doubt": [
+"die",
+"ein",
+"formeln",
+"abgeleitet",
+"werden"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 9,
+"reading": "",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 10,
+"reading": "",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 11,
+"reading": "als aus I, ⟨?⟩ von ⟨?⟩ ⟨?⟩ formeln bei hinzunahme von V.",
+"sure": 35,
+"doubt": [
+"als",
+"aus",
+"von",
+"formeln",
+"bei",
+"hinzunahme"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 12,
+"reading": "⟨?:…⟩.",
+"sure": 20,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 13,
+"reading": "V ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ zeichen",
+"sure": 20,
+"doubt": [
+"zeichen"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 14,
+"reading": "⟨?⟩ von I — V",
+"sure": 55,
+"doubt": [
+"von"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 15,
+"reading": "¤ ⟨?⟩ ⟨?⟩ formeln abgeleitet werden.",
+"sure": 45,
+"doubt": [
+"formeln",
+"abgeleitet",
+"werden"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 16,
+"reading": "zb ⟨?⟩, ⟨?⟩ die",
+"sure": 15,
+"doubt": [
+"zb",
+"die"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 17,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 18,
+"reading": "ist nicht aus I. ableitbar.",
+"sure": 55,
+"doubt": [
+"ist",
+"nicht",
+"aus",
+"ableitbar"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 19,
+"reading": "beweis durch",
+"sure": 35,
+"doubt": [
+"beweis",
+"durch"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 20,
+"reading": "⟨?⟩: ¤",
+"sure": 55,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 21,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 22,
+"reading": "ausgezeichneter wert w. ¤",
+"sure": 55,
+"doubt": [
+"ausgezeichneter",
+"wert"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 23,
+"reading": "⟨?⟩ von ¤",
+"sure": 55,
+"doubt": [
+"von"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 24,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 25,
+"reading": "die aus I, II, III, IV ¤",
+"sure": 45,
+"doubt": [
+"die",
+"aus"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 26,
+"reading": "abgeleiteten formeln ⟨?⟩ alle den wert w.) ⟨?⟩ von ¤",
+"sure": 35,
+"doubt": [
+"abgeleiteten",
+"formeln",
+"alle",
+"den",
+"wert",
+"von"
+]
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 27,
+"reading": "⟨?:e-n⟩: ¤",
+"sure": 65,
+"doubt": []
+},
+{
+"reader": "f0_a_sonnet",
+"page": 24,
+"row": 28,
+"reading": "⟨?⟩ ¤",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 0,
+"reading": "26.)",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 1,
+"reading": "ableitung von ¤ ⟨?:s⟩ : ⟨?⟩ man ¤",
+"sure": 40,
+"doubt": [
+"ableitung",
+"man"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 2,
+"reading": "¤ ⟨?:s-…⟩ .",
+"sure": 45,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 3,
+"reading": "bemerkung über ⟨?:ab-l-t⟩ ⟨?:n-m⟩",
+"sure": 35,
+"doubt": [
+"bemerkung",
+"über"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 4,
+"reading": "bemerkung über ⟨?:ab-l-t⟩ ⟨?:n-m⟩",
+"sure": 35,
+"doubt": [
+"bemerkung",
+"über"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 5,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 6,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 7,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 8,
+"reading": "",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 9,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 10,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 11,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 12,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 13,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 14,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 15,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 16,
+"reading": "⟨?:s⟩ ¤",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 17,
+"reading": "⟨?:n⟩ hinzu ⟨?:k⟩ : ¤",
+"sure": 40,
+"doubt": [
+"hinzu"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 18,
+"reading": "¤",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 19,
+"reading": "das ⟨?:d-l-n-g⟩ : ¤",
+"sure": 40,
+"doubt": [
+"das"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 20,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 21,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 22,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 23,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 24,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 25,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 26,
+"reading": "⟨?:d-l-n-g⟩ das ¤",
+"sure": 40,
+"doubt": [
+"das"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 27,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 28,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 29,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 30,
+"reading": "¤ vgl von ¤ 4).",
+"sure": 45,
+"doubt": [
+"vgl",
+"von"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 31,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 32,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 26,
+"row": 33,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 0,
+"reading": "27.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 1,
+"reading": "¤ :",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 2,
+"reading": "ableitung von ¤ aus ¤ :",
+"sure": 65,
+"doubt": [
+"ableitung",
+"aus"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 3,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 4,
+"reading": "¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 5,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 6,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 7,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 8,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 9,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 10,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 12,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 14,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 16,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 17,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 19,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 11,
+"reading": "¤",
+"sure": 55,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 13,
+"reading": "¤",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 15,
+"reading": "anwendung von ¤ 3) und schlussschema ergibt :",
+"sure": 55,
+"doubt": [
+"anwendung",
+"und",
+"schlussschema",
+"ergibt"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 18,
+"reading": "",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 20,
+"reading": "für ¤ eingesetzt ¤ .",
+"sure": 50,
+"doubt": [
+"für",
+"eingesetzt"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 27,
+"row": 21,
+"reading": "⟨?:r-n-g⟩ von I, II. ⟨?:ü-…-t⟩ , ⟨?:…-n-t⟩ .",
+"sure": 30,
+"doubt": [
+"von"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 0,
+"reading": "28.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 1,
+"reading": "bemerkung. lässt das ¤ formel ¤ kann ⟨?⟩ werden",
+"sure": 45,
+"doubt": [
+"bemerkung",
+"lässt",
+"das",
+"werden"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 2,
+"reading": "",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 3,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 4,
+"reading": "dann aber ⟨?⟩ formel ¤ ⟨?:…-b⟩",
+"sure": 40,
+"doubt": [
+"dann",
+"aber"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 5,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ beziehung zu III ⟨?⟩ noch.",
+"sure": 25,
+"doubt": [
+"beziehung",
+"zu",
+"noch"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 6,
+"reading": "beziehung von III zu ⟨?⟩ ⟨?⟩ so ist ¤ .",
+"sure": 30,
+"doubt": [
+"beziehung",
+"zu",
+"so",
+"ist"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 7,
+"reading": "ersetzen wir ¤ durch ¤, so bekommen wir ¤ .",
+"sure": 70,
+"doubt": [
+"ersetzen",
+"bekommen"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 8,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 9,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 10,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 11,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 12,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 15,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 13,
+"reading": "",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 14,
+"reading": "¤ dazu entsprechende das formeln für ¤.",
+"sure": 35,
+"doubt": [
+"dazu",
+"entsprechende",
+"das",
+"formeln",
+"für"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 16,
+"reading": "¤ das formeln für ¤.",
+"sure": 35,
+"doubt": [
+"das",
+"formeln",
+"für"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 17,
+"reading": "¤ ⟨?⟩ ⟨?:b-s⟩ ⟨?:r-…-l⟩ ist ein ⟨?⟩!",
+"sure": 20,
+"doubt": [
+"ist",
+"ein"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 18,
+"reading": "es ergibt sich ¤",
+"sure": 55,
+"doubt": [
+"es",
+"ergibt",
+"sich"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 19,
+"reading": "¤ ⟨?⟩ ⟨?:b-s⟩ ⟨?:r-…-l⟩ ist ein ⟨?⟩!",
+"sure": 25,
+"doubt": [
+"ist",
+"ein"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 20,
+"reading": "hat man ¤, so ⟨?⟩ man ¤",
+"sure": 65,
+"doubt": [
+"hat"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 21,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ von formel, so ist ⟨?⟩ ⟨?⟩ also",
+"sure": 25,
+"doubt": [
+"von",
+"formel",
+"so",
+"ist",
+"also"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 28,
+"row": 22,
+"reading": "⟨?⟩ also ⟨?⟩",
+"sure": 15,
+"doubt": [
+"also"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 0,
+"reading": "29.",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 1,
+"reading": "beweis der unabhängigkeit der formel",
+"sure": 85,
+"doubt": [
+"der"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 2,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 3,
+"reading": "¤",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 4,
+"reading": "von den übrigen formeln ¤ .",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 5,
+"reading": "durch die ⟨?:w-t-…⟩. ¤",
+"sure": 30,
+"doubt": [
+"durch",
+"die"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 6,
+"reading": "hat ⟨?⟩ wert ⟨?⟩",
+"sure": 25,
+"doubt": [
+"hat",
+"wert"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 7,
+"reading": "⟨?⟩ von 0 bis 1 einschliesslich der grenzen.",
+"sure": 50,
+"doubt": [
+"bis",
+"einschliesslich",
+"der",
+"grenzen"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 8,
+"reading": "der ausgezeichnete wert ist 0.",
+"sure": 75,
+"doubt": [
+"der",
+"ist"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 9,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 10,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 11,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 12,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 14,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 16,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 17,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 20,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 21,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 22,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 13,
+"reading": "max :",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 15,
+"reading": "⟨?⟩ : ¤",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 18,
+"reading": "¤ durch ¤ .",
+"sure": 55,
+"doubt": [
+"durch"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 19,
+"reading": "denn setzt man ¤ so ergibt sich :",
+"sure": 70,
+"doubt": [
+"denn",
+"setzt",
+"ergibt",
+"sich"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 23,
+"reading": "⟨?⟩ ¤ hat ¤",
+"sure": 40,
+"doubt": [
+"hat"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 24,
+"reading": "den wert ¤",
+"sure": 65,
+"doubt": [
+"den",
+"wert"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 25,
+"reading": "⟨?⟩ den wert 0, ⟨?⟩ ¤, ⟨?⟩ hat den wert",
+"sure": 30,
+"doubt": [
+"den",
+"wert",
+"hat"
+]
+},
+{
+"reader": "f0_b_sonnet",
+"page": 29,
+"row": 26,
+"reading": "¤. dann aber ⟨?⟩ der wert ⟨?⟩ 0, da ¤.)",
+"sure": 35,
+"doubt": [
+"dann",
+"aber",
+"der",
+"wert",
+"da"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 0,
+"reading": "hs 973:212",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 1,
+"reading": "1.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 2,
+"reading": "die disziplin, von der die vorlesung handeln soll, wird als mathematische logik",
+"sure": 88,
+"doubt": [
+"soll"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 3,
+"reading": "oder auch als symbolische logik, ⟨?⟩ oder logik kalkül bezeichnet.",
+"sure": 80,
+"doubt": [
+"kalkül"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 4,
+"reading": "hilbert hat dafür die bezeichnung theoretische logik gebraucht, durch welche eine",
+"sure": 82,
+"doubt": [
+"gebraucht",
+"welche"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 5,
+"reading": "analogie zur theoretischen physik zum ausdruck gebracht wird. in der tat hat diese",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 6,
+"reading": "disziplin zu dem sachbereich der logischen eine analoge beziehung",
+"sure": 72,
+"doubt": [
+"sachbereich",
+"analoge",
+"der"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 7,
+"reading": "verknüpfungen und logischen phänomene",
+"sure": 58,
+"doubt": [
+"verknüpfungen",
+"phänomene"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 8,
+"reading": "wie die theoretische physik zu dem sachbereich der physikalischen erscheinungen und phänomene.",
+"sure": 72,
+"doubt": [
+"sachbereich",
+"erscheinungen",
+"phänomene"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 9,
+"reading": "diese ⟨?:r-t⟩, die ⟨?:s-ch⟩ ⟨?:n-…-s-n⟩, ist aber nicht die primäre,",
+"sure": 45,
+"doubt": [
+"diese",
+"primäre"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 10,
+"reading": "die ursprüngliche idee ⟨?:f-r-n⟩ in darin, eine formelsprache",
+"sure": 55,
+"doubt": [
+"idee",
+"in",
+"darin"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 11,
+"reading": "für die logischen verknüpfungen zu schaffen entsprechend der formelsprache,",
+"sure": 70,
+"doubt": [
+"die",
+"verknüpfungen",
+"schaffen"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 12,
+"reading": "wie sie die algebra und analysis für die arithmetischen beziehungen hat, und",
+"sure": 68,
+"doubt": [
+"die",
+"arithmetischen",
+"hat"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 13,
+"reading": "an hand dieser formelsprache das logische schliessen in eine anwendung von rechenregeln",
+"sure": 80,
+"doubt": [
+"anwendung",
+"rechenregeln"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 14,
+"reading": "umzusetzen.",
+"sure": 55,
+"doubt": [
+"umzusetzen"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 15,
+"reading": "",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 16,
+"reading": "die logische zeichensprache zusammen mit derjenigen der mathematik",
+"sure": 80,
+"doubt": [
+"derjenigen"
+]
+},
+{
+"reader": "f2_a",
+"page": 1,
+"row": 17,
+"reading": "sollte eine art gesamtsymbolik der allgemeinen gesetzlichen beziehungen ⟨?:b-…-n⟩.",
+"sure": 65,
+"doubt": [
+"sollte",
+"gesamtsymbolik",
+"der",
+"gesetzlichen"
+]
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 0,
+"reading": "2.) dieser gedanke wurde, wie es heisst, schon von descartes gefasst,",
+"sure": 85,
+"doubt": [
+"wurde"
+]
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 1,
+"reading": "und leibniz hat bereits die ersten ansätze zur durchführung gegeben.",
+"sure": 85,
+"doubt": [
+"leibniz",
+"hat"
+]
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 2,
+"reading": "zu ende des vorigen jahrhunderts ist dieses ziel erreicht worden.",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 3,
+"reading": "dieser erfolg ist von der wissenschaftlichen und insbesondere von der mathematischen welt freilich",
+"sure": 66,
+"doubt": [
+"erfolg",
+"wissenschaftlichen",
+"insbesondere",
+"freilich"
+]
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 4,
+"reading": "nicht allzu freudig begrüsst worden.",
+"sure": 78,
+"doubt": [
+"allzu",
+"begrüsst"
+]
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 5,
+"reading": "dies hat mehrere gründe: 1) einerseits hat sich wohl mancher",
+"sure": 82,
+"doubt": [
+"hat",
+"mancher"
+]
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 6,
+"reading": "die erwartung gemacht, dass man mit hilfe eines logischen",
+"sure": 80,
+"doubt": [
+"erwartung",
+"gemacht"
+]
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 7,
+"reading": "kalküls ⟨?:s⟩ das logische schliessen sehr abkürzen und beschleunigen",
+"sure": 68,
+"doubt": [
+"sehr",
+"abkürzen",
+"beschleunigen"
+]
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 8,
+"reading": "können.)",
+"sure": 65,
+"doubt": [
+"können"
+]
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 9,
+"reading": "",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 10,
+"reading": "",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 11,
+"reading": "eine solche abkürzung kann aber in wirklichkeit nur dort erwartet werden,",
+"sure": 78,
+"doubt": [
+"abkürzung",
+"dort",
+"erwartet"
+]
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 12,
+"reading": "wo ⟨?:n-n⟩ logische ⟨?:f-r-…-ch⟩ von solcher ⟨?:n-t-r-ung⟩ auftreten, dass",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 13,
+"reading": "wir sie schlecht übersehen. im gewöhnlichen gebrauch werden durch das",
+"sure": 60,
+"doubt": [
+"schlecht",
+"gewöhnlichen",
+"gebrauch",
+"durch",
+"das"
+]
+},
+{
+"reader": "f2_a",
+"page": 2,
+"row": 14,
+"reading": "gewohnte denken meist die logischen beziehungen sehr rasch ⟨?:…-r-t⟩.",
+"sure": 52,
+"doubt": [
+"gewohnte",
+"denken",
+"meist",
+"rasch"
+]
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 0,
+"reading": "16.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 1,
+"reading": "deduktive gestaltung der aussagenlogik. problem der ableitung aller identischen",
+"sure": 88,
+"doubt": [
+"gestaltung"
+]
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 2,
+"reading": "formeln aus einigen.",
+"sure": 82,
+"doubt": [
+"einigen"
+]
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 3,
+"reading": "trennung von formeln und regeln. doch und ⟨?:…-lich⟩.",
+"sure": 50,
+"doubt": [
+"doch"
+]
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 4,
+"reading": "ferner negation nur als gegenteil",
+"sure": 72,
+"doubt": [
+"ferner",
+"gegenteil"
+]
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 5,
+"reading": "system von frege: ¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 6,
+"reading": "aus „begriffsschrift“ ¤",
+"sure": 85,
+"doubt": [
+"aus"
+]
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 7,
+"reading": "1879. ¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 8,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 9,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 10,
+"reading": "entbehrlichkeit der dritten formel. ersetzbarkeit der drei letzten durch eine",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 11,
+"reading": "¤ erst ⟨?:z⟩ ⟨?:p-…-n⟩.",
+"sure": 50,
+"doubt": [
+"erst"
+]
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 12,
+"reading": "anderes system von lukasiew. ¤",
+"sure": 80,
+"doubt": [
+"anderes"
+]
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 13,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 14,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 15,
+"reading": "hinzunahme der formeln für &, v.",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 16,
+"reading": "system von wh. u. r., ferner von nicod",
+"sure": 88,
+"doubt": [
+"ferner"
+]
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 17,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 18,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 19,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 20,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 21,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 16,
+"row": 22,
+"reading": "¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 0,
+"reading": "17.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 1,
+"reading": "bemerkung: wenn wir unsere regeln:",
+"sure": 78,
+"doubt": [
+"unsere"
+]
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 2,
+"reading": "1. ausgehen von identischer formel oder axiomen",
+"sure": 85,
+"doubt": [
+"axiomen"
+]
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 3,
+"reading": "2. einsetzung",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 4,
+"reading": "3. schlussschema",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 5,
+"reading": "verwenden und einige axiome zulassen, so bekommen wir nur",
+"sure": 82,
+"doubt": [
+"verwenden",
+"einige"
+]
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 6,
+"reading": "identische formeln. frage, welche formeln genügen als ausgangsformeln?",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 7,
+"reading": "system von frege (s. 16.) system der pr. math.",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 8,
+"reading": "bemerkung dazu: die formeln haben ihre deutliche ⟨?:…-tion⟩ erst ⟨?⟩, wenn man",
+"sure": 55,
+"doubt": [
+"ihre",
+"deutliche",
+"erst"
+]
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 9,
+"reading": "man",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 10,
+"reading": "die implikation einführt. auch die schlussregel zeichnet die implikation aus.",
+"sure": 80,
+"doubt": [
+"einführt",
+"zeichnet"
+]
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 11,
+"reading": "(definition der implikation und konjunktion.)",
+"sure": 75,
+"doubt": [
+"definition",
+"und"
+]
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 12,
+"reading": "weitergehen",
+"sure": 55,
+"doubt": [
+"weitergehen"
+]
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 13,
+"reading": "in der richtung des ⟨?:z-…-s⟩. formel von nicod",
+"sure": 72,
+"doubt": [
+"richtung"
+]
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 14,
+"reading": "schema dazu: ¤ bedeutung: ¤",
+"sure": 82,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 15,
+"reading": "hier wird ¤ und ¤ eliminiert.",
+"sure": 82,
+"doubt": [
+"eliminiert"
+]
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 16,
+"reading": "⟨?:t-…⟩",
+"sure": 50,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 17,
+"reading": "implikation als grundzeichen, unser schema. darin kommt ¤ vor",
+"sure": 75,
+"doubt": [
+"darin",
+"vor"
+]
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 18,
+"reading": "man habe irgend zwei ausdrücke ¤, ¤.",
+"sure": 72,
+"doubt": [
+"habe",
+"irgend"
+]
+},
+{
+"reader": "f2_a",
+"page": 17,
+"row": 19,
+"reading": "man bilde ¤. aus dieser formel ¤",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 0,
+"reading": "18.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 1,
+"reading": "und der formel ¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 2,
+"reading": "kann sowohl ¤ wie ¤ abgeleitet werden.",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 3,
+"reading": "nämlich man setze für ¤ ein ¤, so bekommt man",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 4,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 5,
+"reading": "andrerseits erhält man durch einsetzung ¤",
+"sure": 72,
+"doubt": [
+"einsetzung",
+"erhält"
+]
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 6,
+"reading": "aus ¤",
+"sure": 85,
+"doubt": [
+"aus"
+]
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 7,
+"reading": "und das schlussschema liefert nun ¤.",
+"sure": 82,
+"doubt": [
+"nun"
+]
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 8,
+"reading": "aus der formel ¤ erhalten wir ferner",
+"sure": 82,
+"doubt": [
+"erhalten"
+]
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 9,
+"reading": "¤,",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 10,
+"reading": "indem wir für ¤ einsetzen ¤ und für ¤ einsetzen ¤,",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 11,
+"reading": "ergibt sich ¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 12,
+"reading": "und nun braucht nur noch das schlussschema angewendet zu werden.",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 13,
+"reading": "setzen wir nun in der formel ¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 14,
+"reading": "für ¤ und ¤ ein: ¤, und setzen wir für ¤ ein: ¤, so ergibt sich",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 15,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 16,
+"reading": "andrerseits ergibt die einsetzung von ¤ für ¤ in ¤ die formel",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 17,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_a",
+"page": 18,
+"row": 18,
+"reading": "das schlussschema liefert ¤, und da ¤ schon abgeleitet ist, auch ¤.",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 0,
+"reading": "41.",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 1,
+"reading": "41.",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 2,
+"reading": "und dieses gelingt mit hilfe des schemas und der formeln I.",
+"sure": 80,
+"doubt": [
+"gelingt"
+]
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 3,
+"reading": "bei der konjunktion würde genügen folgendes schema",
+"sure": 60,
+"doubt": [
+"würde",
+"genügen"
+]
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 4,
+"reading": "¤ nämlich man hat ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 5,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 6,
+"reading": "¤, so bekommt man",
+"sure": 85,
+"doubt": [
+"bekommt"
+]
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 7,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 8,
+"reading": "aus dieser formel und I erhält man II 3).",
+"sure": 85,
+"doubt": [
+"aus"
+]
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 9,
+"reading": "aber das obige schema genügt nicht.",
+"sure": 80,
+"doubt": [
+"obige"
+]
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 10,
+"reading": "insbesondere entsteht beim ersetzen von II 3) durch dieses schema der übelstand, dass die",
+"sure": 80,
+"doubt": [
+"beim",
+"ersetzen",
+"übelstand"
+]
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 11,
+"reading": "formeln",
+"sure": 93,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 12,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 13,
+"reading": "⟨?:s-t⟩ die dazu duale ¤",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 14,
+"reading": "nicht mehr abgeleitet werden können.",
+"sure": 85,
+"doubt": [
+"werden",
+"können"
+]
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 15,
+"reading": "nämlich: wertung ¤. der ausgezeichnete wert ist w.",
+"sure": 70,
+"doubt": [
+"nämlich"
+]
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 16,
+"reading": "",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 17,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 18,
+"reading": "für ¤ ist ¤.",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 19,
+"reading": "(insbesondere stets ¤)",
+"sure": 80,
+"doubt": [
+"insbesondere"
+]
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 20,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 21,
+"reading": "¤. kommutativ.",
+"sure": 70,
+"doubt": [
+"kommutativ"
+]
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 22,
+"reading": "für ¤ ist ¤.",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 23,
+"reading": "bemerkung: die unabhängigkeit gilt auch noch, wenn hinzugenommen wird w, f (wie bei schröder!)",
+"sure": 78,
+"doubt": [
+"wie",
+"schröder"
+]
+},
+{
+"reader": "f2_b",
+"page": 41,
+"row": 24,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 0,
+"reading": "42.",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 1,
+"reading": "⟨?:n-m-n⟩ man setzt ¤.",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 2,
+"reading": "bei hinzunahme der formeln V2 wird aber II 3) ableitbar.",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 3,
+"reading": "bei hinzunahme der formeln V2 wird aber II 3) ableitbar.",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 4,
+"reading": "dass die hinzunahme der formeln des distributiven gesetzes nicht genügen, um II 3)",
+"sure": 80,
+"doubt": [
+"distributiven",
+"genügen"
+]
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 5,
+"reading": "abzuleiten,",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 6,
+"reading": "zeigt sich, wenn wir unsere wertung so modifizieren, dass wir",
+"sure": 82,
+"doubt": [
+"modifizieren"
+]
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 7,
+"reading": "den",
+"sure": 70,
+"doubt": [
+"den"
+]
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 8,
+"reading": "wert c weglassen. dann nehmen ⟨?:…-f-…-n⟩ die formeln des distributiven gesetzes stets den",
+"sure": 75,
+"doubt": [
+"nehmen",
+"distributiven"
+]
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 9,
+"reading": "wert w, nicht aber die formel II 3)",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 10,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 11,
+"reading": "nämlich setzen wir ¤",
+"sure": 82,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 12,
+"reading": "¤, so bekommen wir: ¤",
+"sure": 80,
+"doubt": [
+"bekommen"
+]
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 13,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 14,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 15,
+"reading": "man beachte, dass die formel ¤",
+"sure": 78,
+"doubt": [
+"beachte"
+]
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 16,
+"reading": "bei der entsprechenden einsetzung ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 17,
+"reading": "ergibt: ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 18,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 19,
+"reading": "es besteht also in dieser hinsicht keine dualität. —",
+"sure": 78,
+"doubt": [
+"besteht",
+"in",
+"dieser",
+"hinsicht"
+]
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 20,
+"reading": "erwähnung von Lewis. zweierlei negation ¤",
+"sure": 82,
+"doubt": [
+"zweierlei"
+]
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 21,
+"reading": "¤ gewöhnliche negation, ¤ unmöglichkeit.",
+"sure": 82,
+"doubt": [
+"unmöglichkeit"
+]
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 22,
+"reading": "strict implication: ¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 23,
+"reading": "material",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 24,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 42,
+"row": 25,
+"reading": "",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 0,
+"reading": "43.",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 1,
+"reading": "⟨?:f-n⟩ ein zu aristotelischen",
+"sure": 40,
+"doubt": [
+"ein",
+"zu",
+"aristotelischen"
+]
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 2,
+"reading": "⟨?:n-t-n⟩: wird ⟨?:f-n⟩ ein zu aristotelischen beweis so eingerichtet, dass",
+"sure": 55,
+"doubt": [
+"wird",
+"ein",
+"zu",
+"aristotelischen",
+"eingerichtet"
+]
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 3,
+"reading": "alle untersätze dasselbe vorderglied haben wie der zu beweisende satz.",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 4,
+"reading": "beim goclenischen beweis ergibt sich von selbst, dass alle obersätze dasselbe hinterglied",
+"sure": 82,
+"doubt": [
+"beim",
+"goclenischen",
+"selbst"
+]
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 5,
+"reading": "haben wie der zu beweisende satz.",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 6,
+"reading": "denn bei jedem schluss stimmt das hinterglied des",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 7,
+"reading": "obersatzes mit dem des schlusssatzes",
+"sure": 82,
+"doubt": [
+"dem"
+]
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 8,
+"reading": "überein, und beim goclenischen beweis wird stets nur obersatz abgeleitet,",
+"sure": 70,
+"doubt": [
+"goclenischen",
+"nur"
+]
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 9,
+"reading": "während die untersätze axiome sind. —",
+"sure": 85,
+"doubt": [
+"während"
+]
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 10,
+"reading": "man kann den goclenischen beweis so spezialisieren, dass als untersätze",
+"sure": 80,
+"doubt": [
+"goclenischen",
+"spezialisieren"
+]
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 11,
+"reading": "nur axiome, als obersätze nur entweder triviale sätze oder schon abgeleitete sätze",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 12,
+"reading": "auftreten. allerdings muss man dann akzessorische elemente zulassen.",
+"sure": 82,
+"doubt": [
+"akzessorische"
+]
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 13,
+"reading": "⟨?:t-n-d⟩ des ⟨?:…-verfahrens⟩ ⟨?:b-r-n⟩ einem beispiel.",
+"sure": 50,
+"doubt": [
+"einem",
+"beispiel"
+]
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 14,
+"reading": "es sind als axiome gegeben",
+"sure": 80,
+"doubt": [
+"sind"
+]
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 15,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 16,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 17,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 18,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 19,
+"reading": "es soll abgeleitet werden ¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 20,
+"reading": "⟨?:t-n-d⟩ man nehme alle hinterglieder der axiome zusammen. dann hat man zunächst den trivialen satz",
+"sure": 80,
+"doubt": [
+"nehme",
+"zusammen",
+"zunächst",
+"den"
+]
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 21,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 22,
+"reading": "nun muss man die elemente im vorderglied mit hilfe der axiome durch ¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "f2_b",
+"page": 43,
+"row": 23,
+"reading": "ersetzen:",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 0,
+"reading": "41.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 1,
+"reading": "41.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 2,
+"reading": "und dieses gelingt mit hilfe des schemas und der formeln I.",
+"sure": 65,
+"doubt": [
+"dieses",
+"gelingt",
+"hilfe",
+"schemas"
+]
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 3,
+"reading": "bei der konjunktion & genügt folgendes schema",
+"sure": 85,
+"doubt": [
+"schema"
+]
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 4,
+"reading": "¤ nämlich man hat ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 5,
+"reading": "¤ ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 6,
+"reading": "¤ , so bekommt man",
+"sure": 80,
+"doubt": [
+"so"
+]
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 7,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 8,
+"reading": "aus dieser formel und I erhält man II 3).",
+"sure": 85,
+"doubt": [
+"aus",
+"dieser"
+]
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 9,
+"reading": "aber das ⟨?:l-cht-r⟩ schema genügt nicht.",
+"sure": 80,
+"doubt": [
+"schema"
+]
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 10,
+"reading": "insbesondere entsteht beim ersetzen von II 3) durch dieses schema der übelstand, dass die",
+"sure": 60,
+"doubt": [
+"entsteht",
+"ersetzen",
+"dieses",
+"schema",
+"übelstand"
+]
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 11,
+"reading": "formeln",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 12,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 13,
+"reading": "⟨?:s-r⟩ die dazu duale ¤",
+"sure": 70,
+"doubt": [
+"duale"
+]
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 14,
+"reading": "nicht mehr abgeleitet werden können.",
+"sure": 80,
+"doubt": [
+"werden",
+"können"
+]
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 15,
+"reading": "nämlich: wertung ¤ . der ausgezeichnete wert ist ¤.",
+"sure": 75,
+"doubt": [
+"nämlich",
+"wertung"
+]
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 16,
+"reading": "",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 17,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 18,
+"reading": "für ¤ ist ¤.",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 19,
+"reading": "(insbesondere stets ¤)",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 20,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 21,
+"reading": "¤. kommutativ.",
+"sure": 75,
+"doubt": [
+"kommutativ"
+]
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 22,
+"reading": "für ¤ ist ¤.",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 23,
+"reading": "bemerkung: die unabhängigkeit gilt auch noch, wenn hinzugenommen wird ¤ (wie bei schröder!)",
+"sure": 60,
+"doubt": [
+"bemerkung",
+"unabhängigkeit",
+"gilt",
+"noch",
+"hinzugenommen",
+"schröder"
+]
+},
+{
+"reader": "g8",
+"page": 41,
+"row": 24,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 0,
+"reading": "42.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 1,
+"reading": "⟨?:n-m-n⟩ man setzt ¤.",
+"sure": 65,
+"doubt": [
+"setzt"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 2,
+"reading": "bei hinzunahme der formeln ¤ wird aber II 3) ableitbar.",
+"sure": 75,
+"doubt": [
+"hinzunahme",
+"ableitbar"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 3,
+"reading": "",
+"sure": 45,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 4,
+"reading": "dass die hinzunahme der formeln des distributiven gesetzes nicht genügen, um II 3)",
+"sure": 70,
+"doubt": [
+"hinzunahme",
+"distributiven",
+"genügen",
+"um"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 5,
+"reading": "abzuleiten,",
+"sure": 75,
+"doubt": [
+"abzuleiten"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 6,
+"reading": "zeigt sich, wenn wir unsere wertung so modifizieren, dass wir",
+"sure": 75,
+"doubt": [
+"unsere",
+"modifizieren"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 7,
+"reading": "den",
+"sure": 65,
+"doubt": [
+"den"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 8,
+"reading": "wert ¤ weglassen. dann nehmen offenbar die formeln des distributiven gesetzes stets den",
+"sure": 70,
+"doubt": [
+"weglassen",
+"nehmen",
+"offenbar",
+"distributiven"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 9,
+"reading": "wert ¤ , nicht aber die formel II 3)",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 10,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 11,
+"reading": "nämlich setzen wir ¤",
+"sure": 75,
+"doubt": [
+"setzen"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 12,
+"reading": "¤ , so ⟨?:w-cht⟩ wird: ¤",
+"sure": 60,
+"doubt": [
+"so",
+"wird"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 13,
+"reading": "¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 14,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 15,
+"reading": "man beachte dass die formel ¤",
+"sure": 70,
+"doubt": [
+"beachte"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 16,
+"reading": "bei der entsprechenden einsetzung ¤",
+"sure": 80,
+"doubt": [
+"einsetzung"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 17,
+"reading": "ergibt: ¤",
+"sure": 70,
+"doubt": [
+"ergibt"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 18,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 19,
+"reading": "es besteht also in dieser hinsicht keine dualität.",
+"sure": 70,
+"doubt": [
+"besteht",
+"also",
+"hinsicht",
+"dualität"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 20,
+"reading": "⟨?:…-t-ung⟩ von Lewis. zweierlei negation ¤",
+"sure": 70,
+"doubt": [
+"zweierlei"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 21,
+"reading": "¤ gewöhnliche negation, ¤ unmöglich.",
+"sure": 60,
+"doubt": [
+"gewöhnliche",
+"unmöglich"
+]
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 22,
+"reading": "strict implication: ¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 23,
+"reading": "material „",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 24,
+"reading": "¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 42,
+"row": 25,
+"reading": "",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 0,
+"reading": "43.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 1,
+"reading": "⟨?:f-…⟩ ⟨?⟩ ⟨?:…-satz⟩",
+"sure": 15,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 2,
+"reading": "⟨?:r-l-s⟩: wird ⟨?:f-…⟩ ein ⟨?:z⟩ ⟨?:n-s-f-…-satz⟩ beweis so eingerichtet, dass",
+"sure": 40,
+"doubt": [
+"wird",
+"beweis",
+"eingerichtet"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 3,
+"reading": "alle untersatz dasselbe vorderglied hat wie der zu beweisende satz.",
+"sure": 65,
+"doubt": [
+"alle",
+"untersatz",
+"dasselbe",
+"vorderglied",
+"beweisende"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 4,
+"reading": "beim kanonischen beweis ergibt sich von selbst, dass alle obersatz dasselbe hinterglied",
+"sure": 55,
+"doubt": [
+"kanonischen",
+"ergibt",
+"von",
+"selbst",
+"alle",
+"obersatz",
+"dasselbe",
+"hinterglied"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 5,
+"reading": "hat wie der zu beweisende satz.",
+"sure": 80,
+"doubt": [
+"beweisende"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 6,
+"reading": "dann bei jedem schluss stimmt das hinterglied des",
+"sure": 75,
+"doubt": [
+"schluss",
+"stimmt",
+"hinterglied"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 7,
+"reading": "obersatzes mit dem des schlusssatzes",
+"sure": 75,
+"doubt": [
+"obersatzes",
+"schlusssatzes"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 8,
+"reading": "überein, und beim kanonischen beweis wird stets nur ein obersatz abgeleitet,",
+"sure": 60,
+"doubt": [
+"überein",
+"kanonischen",
+"ein",
+"obersatz"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 9,
+"reading": "während die untersatz axiome sind.",
+"sure": 60,
+"doubt": [
+"während",
+"untersatz",
+"axiome"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 10,
+"reading": "man kann den kanonischen beweis so spezialisieren, dass als untersatz",
+"sure": 50,
+"doubt": [
+"kanonischen",
+"spezialisieren",
+"als",
+"untersatz"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 11,
+"reading": "nur axiome, als obersatz nur entweder triviale satz oder schon abgeleitete satz",
+"sure": 60,
+"doubt": [
+"axiome",
+"obersatz",
+"entweder",
+"triviale"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 12,
+"reading": "auftreten. allerdings muss man dann überschüssige elemente zulassen.",
+"sure": 55,
+"doubt": [
+"auftreten",
+"allerdings",
+"muss",
+"überschüssige",
+"elemente",
+"zulassen"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 13,
+"reading": "methode des verfahrens ⟨?:b-r-t⟩ einem beispiel.",
+"sure": 45,
+"doubt": [
+"methode",
+"verfahrens",
+"einem",
+"beispiel"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 14,
+"reading": "es sind als axiome gegeben",
+"sure": 60,
+"doubt": [
+"axiome",
+"gegeben"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 15,
+"reading": "¤ ¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 16,
+"reading": "¤ ¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 17,
+"reading": "¤ ¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 18,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 19,
+"reading": "es soll abgeleitet werden ¤",
+"sure": 75,
+"doubt": [
+"soll",
+"werden"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 20,
+"reading": "methode man nimmt alle hinterglieder der axiome zusammen. dann hat man ⟨?:z⟩ den trivialen satz",
+"sure": 55,
+"doubt": [
+"methode",
+"nimmt",
+"alle",
+"hinterglieder",
+"axiome",
+"zusammen",
+"trivialen"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 21,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 22,
+"reading": "nun muss man die elemente im vorderglied mit hilfe der axiome durch ¤",
+"sure": 60,
+"doubt": [
+"nun",
+"muss",
+"elemente",
+"vorderglied",
+"hilfe",
+"axiome"
+]
+},
+{
+"reader": "g8",
+"page": 43,
+"row": 23,
+"reading": "ersetzen:",
+"sure": 75,
+"doubt": [
+"ersetzen"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 0,
+"reading": "41.",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 1,
+"reading": "41.",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 2,
+"reading": "und dieses ⟨?:ge-l-t⟩ mit hilfe des schemas und der formeln I.",
+"sure": 55,
+"doubt": [
+"dieses",
+"hilfe",
+"schemas",
+"der"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 3,
+"reading": "bei der ⟨?:m-…-n-t⟩ ⟨?:s-t⟩ genügt folgendes schema",
+"sure": 50,
+"doubt": [
+"bei",
+"der",
+"genügt",
+"folgendes",
+"schema"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 4,
+"reading": "¤ nämlich man hat ¤",
+"sure": 50,
+"doubt": [
+"nämlich",
+"hat"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 5,
+"reading": "¤ ¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 6,
+"reading": "¤ , so erhält man",
+"sure": 80,
+"doubt": [
+"erhält"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 7,
+"reading": "¤",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 8,
+"reading": "aus dieser formel und I ⟨?:h-…-t⟩ man II 3).",
+"sure": 60,
+"doubt": [
+"aus",
+"dieser"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 9,
+"reading": "aber das ⟨?:…-l⟩ schema genügt nicht.",
+"sure": 65,
+"doubt": [
+"schema",
+"genügt"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 10,
+"reading": "insbesondere ⟨?⟩ beim ersetzen von II 3) durch dieses schema die ⟨?:st-…⟩, dass die",
+"sure": 55,
+"doubt": [
+"beim",
+"ersetzen",
+"durch",
+"schema"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 11,
+"reading": "formel",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 12,
+"reading": "¤",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 13,
+"reading": "⟨?⟩ die dazu duale ¤",
+"sure": 55,
+"doubt": [
+"dazu",
+"duale"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 14,
+"reading": "nicht mehr abgeleitet werden.",
+"sure": 65,
+"doubt": [
+"mehr",
+"abgeleitet",
+"werden"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 15,
+"reading": "nämlich : 5 werte w, f, a, b, c. der ausgezeichnete wert ist w.",
+"sure": 60,
+"doubt": [
+"nämlich",
+"5",
+"ausgezeichnete"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 16,
+"reading": "",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 17,
+"reading": "¤",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 18,
+"reading": "für ¤ ist ¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 19,
+"reading": "(insbesondere stets ¤)",
+"sure": 80,
+"doubt": [
+"stets"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 20,
+"reading": "¤",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 21,
+"reading": "¤ kommutativ.",
+"sure": 55,
+"doubt": [
+"kommutativ"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 22,
+"reading": "für ¤ ist ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 23,
+"reading": "bemerkung : die ⟨?⟩ ⟨?⟩ ⟨?⟩ sich, wenn hinzugefügt wird w, f (⟨?⟩ ⟨?:b-…⟩ ⟨?:…-e⟩!)",
+"sure": 35,
+"doubt": [
+"bemerkung",
+"sich",
+"hinzugefügt",
+"wird"
+]
+},
+{
+"reader": "g2",
+"page": 41,
+"row": 24,
+"reading": "¤",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 0,
+"reading": "42.",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 1,
+"reading": "⟨?:n-…-n⟩ man setzt ¤",
+"sure": 70,
+"doubt": [
+"setzt"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 2,
+"reading": "bei hinzufügung der formeln ¤ wird aber II 3) ableitbar.",
+"sure": 65,
+"doubt": [
+"hinzufügung",
+"wird",
+"ableitbar"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 3,
+"reading": "hinzufügung der formeln ¤ wird aber II 3) ableitbar.",
+"sure": 65,
+"doubt": [
+"hinzufügung",
+"wird",
+"ableitbar"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 4,
+"reading": "dass die hinzufügung der formeln des distributiven gesetzes nicht genügen, um II 3)",
+"sure": 55,
+"doubt": [
+"hinzufügung",
+"distributiven",
+"gesetzes",
+"genügen",
+"um"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 5,
+"reading": "abzuleiten,",
+"sure": 70,
+"doubt": [
+"abzuleiten"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 6,
+"reading": "zeigt sich, wenn wir ⟨?:s-…⟩ werte so modifizieren, dass wir",
+"sure": 60,
+"doubt": [
+"zeigt",
+"modifizieren"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 7,
+"reading": "einen",
+"sure": 60,
+"doubt": [
+"einen"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 8,
+"reading": "wert c weglassen. dann nämlich ⟨?⟩ die formeln des distributiven gesetzes stets den",
+"sure": 55,
+"doubt": [
+"c",
+"weglassen",
+"nämlich",
+"distributiven",
+"gesetzes",
+"stets"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 9,
+"reading": "wert w, nicht aber die formel II 3)",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 10,
+"reading": "¤",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 11,
+"reading": "nämlich setzen wir ¤",
+"sure": 65,
+"doubt": [
+"nämlich",
+"setzen"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 12,
+"reading": "¤ , so erhalten wir : ¤",
+"sure": 75,
+"doubt": [
+"erhalten",
+"wir"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 13,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 14,
+"reading": "¤",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 15,
+"reading": "man ⟨?⟩ dass die formel ¤",
+"sure": 60,
+"doubt": [
+"man",
+"dass"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 16,
+"reading": "bei der ⟨?:…-l-…-d⟩ einsetzung ¤",
+"sure": 60,
+"doubt": [
+"bei",
+"einsetzung"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 17,
+"reading": "⟨?:…-t⟩ : ¤",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 18,
+"reading": "¤",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 19,
+"reading": "es ⟨?⟩ ⟨?⟩ ⟨?:…-f-r⟩ ⟨?:h-…⟩ ⟨?:k-n⟩ dualität. —",
+"sure": 30,
+"doubt": [
+"es",
+"dualität"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 20,
+"reading": "⟨?:…-ung⟩ von Lewis. zweierlei negation ¤",
+"sure": 55,
+"doubt": [
+"zweierlei",
+"negation"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 21,
+"reading": "¤ gewöhnliche negation, ¤ unmöglich.",
+"sure": 50,
+"doubt": [
+"gewöhnliche",
+"negation",
+"unmöglich"
+]
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 22,
+"reading": "strict implication : ¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 23,
+"reading": "material „",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 24,
+"reading": "¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 42,
+"row": 25,
+"reading": "",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 0,
+"reading": "43.",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 1,
+"reading": "⟨?⟩ einen zu ⟨?:…-s-…-tz⟩",
+"sure": 35,
+"doubt": [
+"einen",
+"zu"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 2,
+"reading": "⟨?⟩ : wir ⟨?⟩ einen zu ⟨?:…-s-…-tz⟩ beweis so einrichten, dass",
+"sure": 45,
+"doubt": [
+"zu",
+"beweis",
+"einrichten"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 3,
+"reading": "alle obersätze dasselbe vorderglied haben wie der zu beweisende satz.",
+"sure": 60,
+"doubt": [
+"alle",
+"obersätze",
+"dasselbe",
+"vorderglied",
+"haben",
+"wie",
+"beweisende"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 4,
+"reading": "beim ⟨?:…-n-…-g⟩ beweis lässt sich ⟨?:…-s-t⟩, dass alle untersätze dasselbe hinterglied",
+"sure": 50,
+"doubt": [
+"beim",
+"beweis",
+"lässt",
+"alle",
+"untersätze",
+"dasselbe",
+"hinterglied"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 5,
+"reading": "haben wie der zu beweisende satz.",
+"sure": 68,
+"doubt": [
+"haben",
+"wie",
+"beweisende"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 6,
+"reading": "dann bei jedem schluss stimmt das hinterglied des",
+"sure": 58,
+"doubt": [
+"bei",
+"jedem",
+"schluss",
+"stimmt",
+"hinterglied"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 7,
+"reading": "untersatzes mit dem des schlusssatzes",
+"sure": 70,
+"doubt": [
+"untersatzes",
+"schlusssatzes"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 8,
+"reading": "überein, und beim ⟨?:…-n-…-g⟩ beweis wird stets nur untersatz abgeleitet,",
+"sure": 60,
+"doubt": [
+"überein",
+"beim",
+"beweis",
+"wird",
+"stets",
+"untersatz",
+"abgeleitet"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 9,
+"reading": "während die obersätze axiome sind. —",
+"sure": 62,
+"doubt": [
+"während",
+"obersätze",
+"axiome",
+"sind"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 10,
+"reading": "man kann einen ⟨?:…-n-…-g⟩ beweis so ⟨?⟩, dass als obersatz",
+"sure": 65,
+"doubt": [
+"einen",
+"beweis",
+"obersatz"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 11,
+"reading": "nur axiome, als untersatz nur entweder ⟨?:t-r⟩ satz oder schon abgeleiteter satz",
+"sure": 62,
+"doubt": [
+"axiome",
+"untersatz",
+"entweder",
+"oder",
+"abgeleiteter"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 12,
+"reading": "auftritt. ⟨?:…-l⟩ ⟨?⟩ man dasselbe ⟨?⟩ ⟨?:…-t⟩ ⟨?⟩.",
+"sure": 30,
+"doubt": [
+"auftritt",
+"dasselbe"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 13,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?:v-…-s⟩ ⟨?:b-…⟩ ⟨?⟩ ⟨?⟩.",
+"sure": 15,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 14,
+"reading": "es sind als axiome gegeben",
+"sure": 60,
+"doubt": [
+"es",
+"sind",
+"axiome",
+"gegeben"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 15,
+"reading": "¤ ¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 16,
+"reading": "¤ ¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 17,
+"reading": "¤ ¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 18,
+"reading": "¤",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 19,
+"reading": "es soll abgeleitet werden ¤",
+"sure": 70,
+"doubt": [
+"es",
+"abgeleitet",
+"werden"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 20,
+"reading": "⟨?⟩ man ⟨?⟩ alle hinterglieder der axiome zu. dann hat man ⟨?⟩ einen ⟨?:t-r⟩ satz",
+"sure": 50,
+"doubt": [
+"alle",
+"hinterglieder",
+"axiome",
+"zu",
+"hat",
+"einen"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 21,
+"reading": "¤",
+"sure": 98,
+"doubt": []
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 22,
+"reading": "nun ⟨?⟩ man die ⟨?:…-t⟩ im vorderglied mit hilfe der axiome durch ¤",
+"sure": 55,
+"doubt": [
+"nun",
+"im",
+"vorderglied",
+"hilfe",
+"axiome",
+"durch"
+]
+},
+{
+"reader": "g2",
+"page": 43,
+"row": 23,
+"reading": "ersetzen :",
+"sure": 68,
+"doubt": [
+"ersetzen"
+]
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 0,
+"reading": "41.",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 1,
+"reading": "41.",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 2,
+"reading": "aus ⟨?:h-s⟩ ⟨?:-n-t⟩ ⟨?⟩ ⟨?⟩ ⟨?:g-r-s⟩ aus den formeln ¤ .",
+"sure": 35,
+"doubt": [
+"aus",
+"aus",
+"den"
+]
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 3,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?:g-r-s⟩",
+"sure": 5,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 4,
+"reading": "¤ ⟨?⟩ ⟨?:m-n⟩ ¤",
+"sure": 50,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 5,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 6,
+"reading": "¤ , so ⟨?:erh-⟩ man",
+"sure": 35,
+"doubt": [
+"so",
+"man"
+]
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 7,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 8,
+"reading": "⟨?:aus-…⟩ formel aus ¤ ⟨?:-t⟩ ⟨?:m-n⟩ ¤ .",
+"sure": 40,
+"doubt": [
+"aus"
+]
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 9,
+"reading": "von ⟨?⟩ ⟨?⟩ ⟨?:g-r-n⟩ ⟨?:…-t⟩ für .",
+"sure": 20,
+"doubt": [
+"von",
+"für"
+]
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 10,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?:…-och⟩ von ¤ ⟨?⟩ ⟨?⟩ ⟨?:g-r-n⟩ die ⟨?⟩ , dass die",
+"sure": 25,
+"doubt": [
+"die",
+"dass"
+]
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 11,
+"reading": "formeln",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 12,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 13,
+"reading": "⟨?⟩ die auch ⟨?⟩ ¤",
+"sure": 25,
+"doubt": [
+"die",
+"auch"
+]
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 14,
+"reading": "für ⟨?:m-n⟩ ⟨?:…-t⟩ ⟨?⟩ .",
+"sure": 30,
+"doubt": [
+"für"
+]
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 15,
+"reading": "⟨?⟩ : ⟨?⟩ werte ¤ . der ausgezeichnete wert ist w .",
+"sure": 60,
+"doubt": [
+"werte",
+"ausgezeichnete",
+"der"
+]
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 16,
+"reading": "",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 17,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 18,
+"reading": "für ¤ ist ¤ .",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 19,
+"reading": "( ⟨?⟩ ⟨?⟩ ¤ )",
+"sure": 65,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 20,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 21,
+"reading": "¤ . ⟨?⟩ .",
+"sure": 65,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 22,
+"reading": "für ¤ ist ¤ .",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 23,
+"reading": "anmerkung : die ⟨?:aus⟩ ⟨?:…-t⟩ ⟨?:-t⟩ ⟨?⟩ ⟨?⟩ , wenn ⟨?:…-t⟩ ⟨?⟩ w , f ( ⟨?⟩ ⟨?⟩ ⟨?:g-…⟩ ! )",
+"sure": 12,
+"doubt": [
+"anmerkung",
+"die",
+"wenn"
+]
+},
+{
+"reader": "g0",
+"page": 41,
+"row": 24,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 0,
+"reading": "42.",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 1,
+"reading": "⟨?⟩ ⟨?:m-n⟩ auch ¤ .",
+"sure": 35,
+"doubt": [
+"auch"
+]
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 2,
+"reading": "⟨?⟩ ⟨?:erf-…-t⟩ die formeln ¤ ⟨?⟩ von ¤ ⟨?⟩ .",
+"sure": 45,
+"doubt": [
+"die",
+"von"
+]
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 3,
+"reading": "",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 4,
+"reading": "dass die ⟨?:erf-…-t⟩ die formeln ⟨?⟩ ⟨?⟩ ⟨?⟩ für ⟨?⟩ , ⟨?⟩ ¤",
+"sure": 30,
+"doubt": [
+"dass",
+"für"
+]
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 5,
+"reading": ", ⟨?⟩ ⟨?:…-t⟩ ,",
+"sure": 15,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 6,
+"reading": ", ⟨?:g-…-t⟩ ⟨?⟩ , wenn man ⟨?⟩ werte so ⟨?⟩ , dass man",
+"sure": 30,
+"doubt": [
+"wenn",
+"man",
+"werte",
+"so",
+"dass",
+"man"
+]
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 7,
+"reading": "⟨?:n⟩",
+"sure": 20,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 8,
+"reading": "wert ⟨?⟩ ⟨?⟩ . ⟨?:e-n⟩ ⟨?⟩ ⟨?⟩ die formeln ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?:n⟩",
+"sure": 30,
+"doubt": [
+"wert"
+]
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 9,
+"reading": "wert w , für ⟨?⟩ die formel ¤",
+"sure": 50,
+"doubt": [
+"wert",
+"für"
+]
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 10,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 11,
+"reading": "⟨?⟩ auch man ¤",
+"sure": 30,
+"doubt": [
+"auch",
+"man"
+]
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 12,
+"reading": "¤ , so ⟨?:erh-…⟩ man : ¤",
+"sure": 50,
+"doubt": [
+"so",
+"man"
+]
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 13,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 14,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 15,
+"reading": "⟨?:m-n⟩ ⟨?:…-t⟩ dass die formel ¤",
+"sure": 50,
+"doubt": [
+"dass"
+]
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 16,
+"reading": "⟨?⟩ die ⟨?⟩ ⟨?:…-och⟩ ¤ , ¤ , ¤",
+"sure": 35,
+"doubt": [
+"die"
+]
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 17,
+"reading": "⟨?⟩ : ¤",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 18,
+"reading": "¤ .",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 19,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ .",
+"sure": 5,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 20,
+"reading": "⟨?:…-ung⟩ von Lewis . ⟨?⟩ negationen ¤ , ¤",
+"sure": 50,
+"doubt": [
+"von",
+"negationen"
+]
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 21,
+"reading": "¤ ⟨?⟩ negation , ¤ ⟨?⟩ ⟨?⟩ .",
+"sure": 40,
+"doubt": [
+"negation"
+]
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 22,
+"reading": "strict implication : ¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 23,
+"reading": "material",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 24,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 42,
+"row": 25,
+"reading": "",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 0,
+"reading": "43.",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 1,
+"reading": "⟨?⟩",
+"sure": 10,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 2,
+"reading": "satz : man kann in jedem ⟨?⟩ ⟨?⟩ ⟨?⟩ so ⟨?⟩ ⟨?⟩ , dass",
+"sure": 30,
+"doubt": [
+"satz",
+"man",
+"kann",
+"in",
+"jedem",
+"so",
+"dass"
+]
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 3,
+"reading": "ein ⟨?:s-t-…⟩ ⟨?:och⟩ ⟨?:e-n⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ die ⟨?⟩ ⟨?:och⟩ .",
+"sure": 20,
+"doubt": [
+"ein",
+"die"
+]
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 4,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?:v-…⟩ , dass ein ⟨?:…-och⟩ ⟨?:e-n⟩ ⟨?⟩",
+"sure": 18,
+"doubt": [
+"dass",
+"ein"
+]
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 5,
+"reading": "⟨?⟩ ⟨?⟩ die ⟨?⟩ ⟨?:och⟩ .",
+"sure": 20,
+"doubt": [
+"die"
+]
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 6,
+"reading": "⟨?:e-n⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ dass ⟨?⟩ ist",
+"sure": 15,
+"doubt": [
+"dass",
+"ist"
+]
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 7,
+"reading": "⟨?:…-och-s⟩ ⟨?⟩ ist ⟨?⟩",
+"sure": 12,
+"doubt": [
+"ist"
+]
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 8,
+"reading": "⟨?⟩ , ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?:…-och⟩ ⟨?:…-t⟩ ,",
+"sure": 4,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 9,
+"reading": "⟨?⟩ die ⟨?:s-t-…⟩ ⟨?:och⟩ ⟨?⟩ ⟨?⟩ . —",
+"sure": 12,
+"doubt": [
+"die"
+]
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 10,
+"reading": "⟨?:m-n⟩ ⟨?⟩ in ⟨?⟩ ⟨?⟩ so ⟨?⟩ , dass ein ⟨?:s-t-…⟩ ⟨?:och⟩",
+"sure": 25,
+"doubt": [
+"in",
+"so",
+"dass",
+"ein"
+]
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 11,
+"reading": "⟨?⟩ ⟨?⟩ , ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?:och⟩ ⟨?⟩ ⟨?:…-t⟩ ⟨?:och⟩",
+"sure": 4,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 12,
+"reading": "⟨?⟩ . ⟨?⟩ ⟨?⟩ ⟨?:m-n⟩ ⟨?:e-n⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ .",
+"sure": 4,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 13,
+"reading": "⟨?⟩ ist ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ .",
+"sure": 12,
+"doubt": [
+"ist"
+]
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 14,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩",
+"sure": 4,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 15,
+"reading": "¤ ¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 16,
+"reading": "¤ ¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 17,
+"reading": "¤ ¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 18,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 19,
+"reading": "ist ⟨?⟩ ⟨?:…-t⟩ ⟨?⟩ ¤",
+"sure": 30,
+"doubt": [
+"ist"
+]
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 20,
+"reading": "⟨?⟩ ⟨?:m-n⟩ ⟨?⟩ ein ⟨?⟩ die ⟨?⟩ ⟨?⟩ . ⟨?:e-n⟩ ⟨?⟩ ⟨?:m-n⟩ ⟨?⟩ in ⟨?⟩ ⟨?:och⟩",
+"sure": 12,
+"doubt": [
+"ein",
+"die",
+"in"
+]
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 21,
+"reading": "¤",
+"sure": 96,
+"doubt": []
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 22,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?:m-n⟩ die ⟨?⟩ ⟨?⟩ ⟨?⟩ die elemente ⟨?⟩ ¤",
+"sure": 18,
+"doubt": [
+"die",
+"die",
+"elemente"
+]
+},
+{
+"reader": "g0",
+"page": 43,
+"row": 23,
+"reading": "⟨?:…-och-n⟩ :",
+"sure": 15,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 0,
+"reading": "41.",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 1,
+"reading": "41.",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 2,
+"reading": "aus ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ist ⟨?:g-…-s⟩ aus den formeln I.",
+"sure": 30,
+"doubt": [
+"aus",
+"aus",
+"den"
+]
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 3,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?:g-…-s⟩",
+"sure": 50,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 4,
+"reading": "¤ ⟨?⟩ ⟨?⟩ ) ¤",
+"sure": 65,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 5,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 6,
+"reading": "¤ ⟨?⟩ ⟨?⟩ ⟨?⟩",
+"sure": 65,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 7,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 8,
+"reading": "⟨?⟩ aus I und ⟨?⟩ II 3).",
+"sure": 30,
+"doubt": [
+"aus",
+"und"
+]
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 9,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?:g-…-s⟩ ⟨?⟩ ⟨?⟩.",
+"sure": 50,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 10,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ von II 3) ⟨?⟩ ⟨?⟩ ⟨?:g-…-s⟩ die ⟨?⟩ , dass die",
+"sure": 35,
+"doubt": [
+"von",
+"die",
+"dass",
+"die"
+]
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 11,
+"reading": "formeln",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 12,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 13,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ¤",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 14,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?:ab-…-t⟩ ⟨?⟩.",
+"sure": 50,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 15,
+"reading": "⟨?⟩ : ⟨?⟩ werte = ¤. der ausgezeichnete wert ist w.",
+"sure": 60,
+"doubt": [
+"ausgezeichnete"
+]
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 16,
+"reading": "",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 17,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 18,
+"reading": "für ¤ ist ¤.",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 19,
+"reading": "( ⟨?⟩ ⟨?⟩ ¤ )",
+"sure": 65,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 20,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 21,
+"reading": "¤. ⟨?⟩.",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 22,
+"reading": "für ¤ ist ¤.",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 23,
+"reading": "⟨?⟩ : die ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩, wenn ⟨?⟩ ⟨?⟩ w, f ( ⟨?⟩ ⟨?⟩ ⟨?⟩ ! )",
+"sure": 35,
+"doubt": [
+"die",
+"wenn"
+]
+},
+{
+"reader": "g8_labels",
+"page": 41,
+"row": 24,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 0,
+"reading": "42.",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 1,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ¤.",
+"sure": 65,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 2,
+"reading": "⟨?⟩ erfüllt die formeln V₂ ⟨?⟩ ⟨?⟩ II 3) ⟨?⟩ .",
+"sure": 40,
+"doubt": [
+"erfüllt"
+]
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 3,
+"reading": "erfüllt die formeln V₂ ⟨?⟩ ⟨?⟩ II 3) ⟨?⟩ .",
+"sure": 40,
+"doubt": [
+"erfüllt"
+]
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 4,
+"reading": "dass die erfüllt die formeln ist ⟨?⟩ ⟨?⟩ für ⟨?⟩ , ⟨?⟩ II 3)",
+"sure": 25,
+"doubt": [
+"dass",
+"die",
+"erfüllt",
+"ist"
+]
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 5,
+"reading": ", ⟨?⟩ ⟨?⟩ ,",
+"sure": 50,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 6,
+"reading": ", ⟨?⟩ ⟨?⟩ , wenn wir ⟨?⟩ werte ⟨?⟩ ⟨?⟩ , dass wir",
+"sure": 40,
+"doubt": [
+"wenn",
+"wir",
+"dass",
+"wir"
+]
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 7,
+"reading": "⟨?⟩",
+"sure": 50,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 8,
+"reading": "wert ⟨?⟩ ⟨?⟩. ⟨?⟩ ⟨?⟩ ⟨?⟩ die formeln ist ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩",
+"sure": 35,
+"doubt": [
+"ist"
+]
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 9,
+"reading": "wert w, für ⟨?⟩ die formel II 3)",
+"sure": 50,
+"doubt": [
+"die"
+]
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 10,
+"reading": "¤",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 11,
+"reading": "⟨?⟩ ⟨?⟩ wir ¤",
+"sure": 40,
+"doubt": [
+"wir"
+]
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 12,
+"reading": "¤ , ⟨?⟩ ⟨?⟩ ⟨?⟩ : ¤",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 13,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 14,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 15,
+"reading": "⟨?⟩ ⟨?⟩ dass die formel ¤",
+"sure": 50,
+"doubt": [
+"dass"
+]
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 16,
+"reading": "⟨?⟩ die ⟨?⟩ ⟨?⟩ ¤",
+"sure": 45,
+"doubt": [
+"die"
+]
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 17,
+"reading": "⟨?⟩ : ¤",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 18,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 19,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩. —",
+"sure": 50,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 20,
+"reading": "⟨?⟩ von Lewis. ⟨?⟩ negation ¤",
+"sure": 45,
+"doubt": [
+"von",
+"negation"
+]
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 21,
+"reading": "¤ ⟨?⟩ negation, ¤ ⟨?⟩ ⟨?⟩.",
+"sure": 45,
+"doubt": [
+"negation"
+]
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 22,
+"reading": "strict implication: ¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 23,
+"reading": "material",
+"sure": 93,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 24,
+"reading": "¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 42,
+"row": 25,
+"reading": "",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 0,
+"reading": "43.",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 1,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩",
+"sure": 40,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 2,
+"reading": "⟨?⟩ : ⟨?⟩ ⟨?⟩ ist ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩, dass",
+"sure": 30,
+"doubt": [
+"ist",
+"dass"
+]
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 3,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?:o-ch⟩ ein ⟨?⟩ ⟨?⟩ ⟨?⟩ die ⟨?⟩ ⟨?:o-ch⟩.",
+"sure": 30,
+"doubt": [
+"ein",
+"die"
+]
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 4,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩, dass ⟨?⟩ ⟨?⟩ ein ⟨?⟩",
+"sure": 30,
+"doubt": [
+"dass",
+"ein"
+]
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 5,
+"reading": "⟨?⟩ ⟨?⟩ die ⟨?⟩ ⟨?:o-ch⟩.",
+"sure": 40,
+"doubt": [
+"die"
+]
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 6,
+"reading": "ein ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ dass ⟨?⟩ ist",
+"sure": 25,
+"doubt": [
+"ein",
+"dass",
+"ist"
+]
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 7,
+"reading": "⟨?⟩ ⟨?⟩ ist ⟨?⟩",
+"sure": 35,
+"doubt": [
+"ist"
+]
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 8,
+"reading": "⟨?⟩, ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?:ab-…-t⟩,",
+"sure": 40,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 9,
+"reading": "⟨?⟩ die ⟨?⟩ ⟨?:o-ch⟩ ⟨?⟩ ⟨?⟩. —",
+"sure": 35,
+"doubt": [
+"die"
+]
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 10,
+"reading": "⟨?⟩ ⟨?⟩ ist ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩, dass ⟨?⟩ ⟨?⟩ ⟨?:o-ch⟩",
+"sure": 30,
+"doubt": [
+"ist",
+"dass"
+]
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 11,
+"reading": "⟨?⟩ ⟨?⟩, ⟨?⟩ ⟨?⟩ ⟨?:o-ch⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?:o-ch⟩ ⟨?⟩ ⟨?⟩ ⟨?:ab-…-t⟩ ⟨?:o-ch⟩",
+"sure": 40,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 12,
+"reading": "⟨?⟩ ⟨?⟩. ⟨?⟩ ⟨?⟩ ⟨?⟩ ein ⟨?⟩ ⟨?⟩ ⟨?⟩.",
+"sure": 30,
+"doubt": [
+"ein"
+]
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 13,
+"reading": "⟨?⟩ ist ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩.",
+"sure": 35,
+"doubt": [
+"ist"
+]
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 14,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩",
+"sure": 45,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 15,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 16,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 17,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 18,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 19,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?:ab-…-t⟩ ⟨?⟩ ¤",
+"sure": 45,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 20,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ die ⟨?⟩ ⟨?⟩. ein ⟨?⟩ ⟨?⟩ ⟨?⟩ ist ⟨?⟩ ⟨?:o-ch⟩",
+"sure": 25,
+"doubt": [
+"die",
+"ein",
+"ist"
+]
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 21,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 22,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?⟩ die ⟨?⟩ ⟨?⟩ ⟨?⟩ ⟨?⟩ die ⟨?⟩ ⟨?⟩ ¤",
+"sure": 30,
+"doubt": [
+"die",
+"die"
+]
+},
+{
+"reader": "g8_labels",
+"page": 43,
+"row": 23,
+"reading": "⟨?⟩ :",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 0,
+"reading": "41.",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 1,
+"reading": "",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 2,
+"reading": "und zwar gelingt mit hilfe des schemas und der formeln I .",
+"sure": 55,
+"doubt": [
+"zwar",
+"gelingt"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 3,
+"reading": "bei der konjunktion ; genügt folgendes schema",
+"sure": 55,
+"doubt": [
+"bei",
+"der",
+";"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 4,
+"reading": "¤ nämlich man hat ¤ .",
+"sure": 70,
+"doubt": [
+"nämlich"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 5,
+"reading": "¤ ¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 6,
+"reading": "¤ , so bekommt man",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 7,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 8,
+"reading": "aus dieser formel und I erhält man II 3) .",
+"sure": 65,
+"doubt": [
+"aus",
+"dieser"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 9,
+"reading": "aber das obige schema genügt nicht .",
+"sure": 75,
+"doubt": [
+"obige"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 10,
+"reading": "insbesondere entsteht beim ersatz von II 3) durch dieses schema der übelstand , dass die",
+"sure": 60,
+"doubt": [
+"entsteht",
+"übelstand"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 11,
+"reading": "formeln",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 12,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 13,
+"reading": "sowie die dazu duale ¤",
+"sure": 60,
+"doubt": [
+"sowie"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 14,
+"reading": "nicht mehr abgeleitet werden können .",
+"sure": 75,
+"doubt": [
+"mehr",
+"können"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 15,
+"reading": "nämlich : wertung ¤ . der ausgezeichnete wert ist w .",
+"sure": 65,
+"doubt": [
+"wertung"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 16,
+"reading": "",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 17,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 18,
+"reading": "für ¤ ist ¤ .",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 19,
+"reading": "( insbesondere stets ¤ )",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 20,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 21,
+"reading": "¤ . kommutativ .",
+"sure": 75,
+"doubt": [
+"kommutativ"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 22,
+"reading": "für ¤ ist ¤ .",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 23,
+"reading": "bemerkung : die unabhängigkeit ⟨?:…-t⟩ auch noch , wenn hinzugenommen werden w , f ( die beiden schemata ! )",
+"sure": 50,
+"doubt": [
+"bemerkung",
+"noch",
+"werden",
+"schemata"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 41,
+"row": 24,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 0,
+"reading": "42.",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 1,
+"reading": "⟨?:n-m⟩ man setzt ¤ .",
+"sure": 65,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 2,
+"reading": "bei der ¤ wird aber II 3) ableitbar .",
+"sure": 40,
+"doubt": [
+"bei",
+"der",
+"ableitbar"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 3,
+"reading": "hinzunahme formeln",
+"sure": 55,
+"doubt": [
+"hinzunahme"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 4,
+"reading": "dass die hinzunahme der formeln des distributiven gesetzes nicht genügen , um II 3)",
+"sure": 65,
+"doubt": [
+"hinzunahme",
+"genügen",
+"um"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 5,
+"reading": "abzuleiten",
+"sure": 70,
+"doubt": [
+"abzuleiten"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 6,
+"reading": ", zeigt sich , wenn wir unsere wertung so modifizieren , dass wir",
+"sure": 70,
+"doubt": [
+"unsere",
+"modifizieren"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 7,
+"reading": "den",
+"sure": 70,
+"doubt": [
+"den"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 8,
+"reading": "wert c weglassen . dann nämlich liefern die formeln des distributiven gesetzes stets den",
+"sure": 65,
+"doubt": [
+"weglassen",
+"liefern"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 9,
+"reading": "wert w , nicht aber die formel II 3)",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 10,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 11,
+"reading": "nämlich setzen wir ¤",
+"sure": 72,
+"doubt": [
+"setzen"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 12,
+"reading": "¤ , so berechnen wir : ¤",
+"sure": 55,
+"doubt": [
+"berechnen"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 13,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 14,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 15,
+"reading": "man ⟨?:b-…-t⟩ dass die formel ¤",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 16,
+"reading": "bei der entsprechenden einsetzung ¤",
+"sure": 80,
+"doubt": [
+"einsetzung"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 17,
+"reading": "ergibt : ¤",
+"sure": 70,
+"doubt": [
+"ergibt"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 18,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 19,
+"reading": "es besteht also in dieser hinsicht keine dualität .",
+"sure": 80,
+"doubt": [
+"hinsicht"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 20,
+"reading": "⟨?:…-ung⟩ von Lewis . zweierlei negation ¤",
+"sure": 65,
+"doubt": [
+"zweierlei"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 21,
+"reading": "¤ gewöhnliche negation , ¤ unmöglich .",
+"sure": 70,
+"doubt": [
+"unmöglich"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 22,
+"reading": "strict implication : ¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 23,
+"reading": "material",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 24,
+"reading": "¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 42,
+"row": 25,
+"reading": "auch ⟨?⟩ bekommen wir nicht die gewöhnliche bedeutung des ⟨?⟩",
+"sure": 50,
+"doubt": [
+"auch",
+"bekommen"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 0,
+"reading": "43",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 1,
+"reading": "⟨?:f-…⟩ ⟨?:n⟩ ⟨?:…-s-…-tz⟩",
+"sure": 15,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 2,
+"reading": "⟨?:…-st-…⟩ : wird dieser beweis so eingerichtet , dass",
+"sure": 45,
+"doubt": [
+"wird",
+"dieser",
+"eingerichtet"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 3,
+"reading": ". alle untersätze dasselbe vorderglied haben wie der zu beweisende satz .",
+"sure": 72,
+"doubt": [
+"alle",
+"dasselbe"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 4,
+"reading": "beim goklenischen beweis ergibt sich von selbst , dass alle obersätze dasselbe hinterglied",
+"sure": 60,
+"doubt": [
+"goklenischen",
+"ergibt",
+"selbst"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 5,
+"reading": "haben wie der zu beweisende satz .",
+"sure": 82,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 6,
+"reading": "denn bei jedem schluss stimmt das hinterglied des",
+"sure": 72,
+"doubt": [
+"denn",
+"stimmt"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 7,
+"reading": "obersatzes mit dem des schlusssatzes",
+"sure": 82,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 8,
+"reading": "überein , und beim goklenischen beweis wird stets nur obersatz abgeleitet ,",
+"sure": 60,
+"doubt": [
+"goklenischen",
+"beweis"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 9,
+"reading": "während die untersätze axiome sind .",
+"sure": 80,
+"doubt": [
+"axiome"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 10,
+"reading": "man kann den goklenischen beweis so ⟨?:z-…-s-n⟩ , dass untersatz",
+"sure": 55,
+"doubt": [
+"den",
+"goklenischen"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 11,
+"reading": "nur axiome , als obersatz nur entweder trivialer satz oder schon abgeleiteter satz",
+"sure": 72,
+"doubt": [
+"trivialer"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 12,
+"reading": "auftritt . allerdings muss man dann ⟨?:…-sch-s-…-sch⟩ elemente zulassen .",
+"sure": 55,
+"doubt": [
+"auftritt",
+"muss",
+"elemente",
+"zulassen"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 13,
+"reading": "methode des verfahrens erläutert einem beispiel .",
+"sure": 40,
+"doubt": [
+"methode",
+"verfahrens",
+"erläutert",
+"einem"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 14,
+"reading": "es sind als axiome gegeben",
+"sure": 80,
+"doubt": [
+"axiome"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 15,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 16,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 17,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 18,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 19,
+"reading": "es soll abgeleitet werden ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 20,
+"reading": "methode man nimmt alle hinterglieder der axiome . dann hat man zu den trivialen satz",
+"sure": 50,
+"doubt": [
+"methode",
+"nimmt",
+"zu",
+"den",
+"trivialen"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 21,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 22,
+"reading": "nur muss man die elemente im vorderglied mit hilfe der axiome durch ¤",
+"sure": 65,
+"doubt": [
+"nur",
+"muss",
+"elemente",
+"im"
+]
+},
+{
+"reader": "g8_degraded",
+"page": 43,
+"row": 23,
+"reading": "ersetzen :",
+"sure": 82,
+"doubt": []
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 0,
+"reading": "(39.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 1,
+"reading": "beweis der unabhängigkeit ; die axiome werden gedeutet als aussagen über eine",
+"sure": 85,
+"doubt": [
+"werden",
+"gedeutet"
+]
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 2,
+"reading": "menge a . ¤ soll heissen k gehört zur menge a",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 3,
+"reading": "¤ soll heissen : wenn ¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 4,
+"reading": "zur menge gehören , so muss auch ¤ dazu gehören .",
+"sure": 90,
+"doubt": [
+"dazu"
+]
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 5,
+"reading": "nehmen wir ein bestimmtes k , zb ¤ . wir wollen zeigen , dass die bedingung",
+"sure": 82,
+"doubt": [
+"bestimmtes"
+]
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 6,
+"reading": "¤ von allen übrigen unabhängig ist .",
+"sure": 85,
+"doubt": [
+"allen"
+]
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 7,
+"reading": "in der tat : es sollen 0 , 1 , 2 , 3 , 4 und sonst keine elemente zu der menge",
+"sure": 75,
+"doubt": [
+"in der",
+"zu der"
+]
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 8,
+"reading": "gehören dann sind die ersten axiome bis",
+"sure": 78,
+"doubt": [
+"bis"
+]
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 9,
+"reading": "¤ , ¤ erfüllt , weil das",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 10,
+"reading": "betreffende ¤ zur menge gehört und die für ¤ sind auch erfüllt , weil",
+"sure": 75,
+"doubt": [
+"betreffende",
+"gehört"
+]
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 11,
+"reading": "sie ja nur etwas fordern , für den fall , dass 5 zur menge gehört . ebenso sind die axiome",
+"sure": 75,
+"doubt": [
+"ja",
+"fordern",
+"gehört"
+]
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 12,
+"reading": "¤ erfüllt . aber ¤ ist nicht erfüllt .",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 13,
+"reading": "anderes beispiel . ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 14,
+"reading": "von london .",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 15,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 16,
+"reading": "¤ für ¤ also zb",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 17,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 18,
+"reading": "¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 19,
+"reading": "hier bleibt bei dem betrachtungsverfahren überhaupt nichts übrig .",
+"sure": 62,
+"doubt": [
+"hier",
+"bleibt",
+"dem",
+"nichts"
+]
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 20,
+"reading": "verfahren",
+"sure": 60,
+"doubt": [
+"verfahren"
+]
+},
+{
+"reader": "p39",
+"page": 39,
+"row": 21,
+"reading": "",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 120,
+"row": 9,
+"reading": "frage der endlichkeit und unendlichkeit .",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 120,
+"row": 10,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 120,
+"row": 11,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 120,
+"row": 12,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 120,
+"row": 13,
+"reading": "andere darstellung : es gibt eine umkehrbar eindeutige abbildung auf eine echte teilmenge .",
+"sure": 82,
+"doubt": [
+"echte"
+]
+},
+{
+"reader": "t120_a",
+"page": 120,
+"row": 14,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 120,
+"row": 15,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 120,
+"row": 16,
+"reading": "abzählbarkeit : ¤",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 121,
+"row": 9,
+"reading": "funktion “ ¤",
+"sure": 60,
+"doubt": [
+"funktion"
+]
+},
+{
+"reader": "t120_a",
+"page": 121,
+"row": 10,
+"reading": "„ es gibt eine funktion",
+"sure": 55,
+"doubt": [
+"funktion"
+]
+},
+{
+"reader": "t120_a",
+"page": 121,
+"row": 11,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 121,
+"row": 12,
+"reading": "zb in der zahlentheorie existenz der summe :",
+"sure": 75,
+"doubt": [
+"zahlentheorie"
+]
+},
+{
+"reader": "t120_a",
+"page": 121,
+"row": 13,
+"reading": "existenz der summe in der zahlentheorie :",
+"sure": 82,
+"doubt": [
+"zahlentheorie"
+]
+},
+{
+"reader": "t120_a",
+"page": 121,
+"row": 14,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 121,
+"row": 15,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 121,
+"row": 16,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 124,
+"row": 0,
+"reading": "124.",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 124,
+"row": 1,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 124,
+"row": 2,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 124,
+"row": 3,
+"reading": "( „ ¤ bestimmen einen schnitt bezüglich ordnung ¤ “ )",
+"sure": 60,
+"doubt": [
+"bezüglich",
+"bestimmen"
+]
+},
+{
+"reader": "t120_a",
+"page": 124,
+"row": 4,
+"reading": "¤",
+"sure": 50,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 124,
+"row": 5,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 124,
+"row": 6,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_a",
+"page": 124,
+"row": 7,
+"reading": "¤",
+"sure": 92,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 120,
+"row": 9,
+"reading": "frage der endlichkeit und unendlichkeit .",
+"sure": 90,
+"doubt": [
+"der"
+]
+},
+{
+"reader": "t120_b",
+"page": 120,
+"row": 10,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 120,
+"row": 11,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 120,
+"row": 12,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 120,
+"row": 13,
+"reading": "andere darstellung : es gibt eine umkehrbar eindeutige abbildung auf eine echte teilmenge .",
+"sure": 82,
+"doubt": [
+"abbildung",
+"echte"
+]
+},
+{
+"reader": "t120_b",
+"page": 120,
+"row": 14,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 120,
+"row": 15,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 120,
+"row": 16,
+"reading": "abzählbarkeit : ¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 121,
+"row": 9,
+"reading": "funktion “ ¤",
+"sure": 60,
+"doubt": [
+"funktion"
+]
+},
+{
+"reader": "t120_b",
+"page": 121,
+"row": 10,
+"reading": "„ es gibt eine funktion",
+"sure": 50,
+"doubt": [
+"es",
+"gibt",
+"eine",
+"funktion"
+]
+},
+{
+"reader": "t120_b",
+"page": 121,
+"row": 11,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 121,
+"row": 12,
+"reading": "zb in der zahlentheorie existenz der summe :",
+"sure": 70,
+"doubt": [
+"existenz",
+"in der"
+]
+},
+{
+"reader": "t120_b",
+"page": 121,
+"row": 13,
+"reading": "existenz der summe in der zahlentheorie :",
+"sure": 80,
+"doubt": [
+"existenz",
+"in der"
+]
+},
+{
+"reader": "t120_b",
+"page": 121,
+"row": 14,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 121,
+"row": 15,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 121,
+"row": 16,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 124,
+"row": 0,
+"reading": "124.",
+"sure": 97,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 124,
+"row": 1,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 124,
+"row": 2,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 124,
+"row": 3,
+"reading": "( „ ¤ bestimmen einen schnitt für die ordnung ¤ “ )",
+"sure": 60,
+"doubt": [
+"bestimmen",
+"für die",
+"ordnung"
+]
+},
+{
+"reader": "t120_b",
+"page": 124,
+"row": 4,
+"reading": "¤",
+"sure": 40,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 124,
+"row": 5,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 124,
+"row": 6,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "t120_b",
+"page": 124,
+"row": 7,
+"reading": "¤",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 0,
+"reading": "⟨?⟩ ⟨?⟩ ⟨?:f-r-m⟩, habe: ob das zu partei eine ⟨?:m-r-ung⟩ beim",
+"sure": 25,
+"doubt": [
+"habe",
+"zu",
+"partei",
+"eine",
+"beim"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 1,
+"reading": "(⟨?:h-s⟩ wenn das so ⟨?:f-r-t⟩ ist aber ich glaube nicht ⟨?⟩ hr. ⟨?:st-a-m-n⟩).",
+"sure": 40,
+"doubt": [
+"so",
+"ist",
+"glaube",
+"hr."
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 2,
+"reading": "⟨?⟩ frage, \"weil er macht bei eisner ein ⟨?:w⟩\"! er ⟨?:s-nd⟩ ⟨?⟩ das ⟨?⟩",
+"sure": 30,
+"doubt": [
+"frage",
+"macht",
+"ein",
+"er",
+"das"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 3,
+"reading": "jahren wegen noch einer und sehr ⟨?:ein-f-r-n⟩, das mir willkommen",
+"sure": 40,
+"doubt": [
+"jahren",
+"noch",
+"einer",
+"und",
+"willkommen"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 4,
+"reading": "⟨?⟩ für ⟨?⟩ ⟨?⟩ ⟨?⟩ – er ⟨?⟩",
+"sure": 15,
+"doubt": [
+"für",
+"er"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 5,
+"reading": "⟨?:ge-s⟩. \"das ⟨?:g-h-t⟩ mir nicht – im anderen fall gebe so ich das ⟨?⟩.",
+"sure": 40,
+"doubt": [
+"anderen",
+"fall",
+"gebe",
+"so"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 6,
+"reading": "⟨?:m⟩ ⟨?⟩ ⟨?:b⟩ und 1-2 jahre ⟨?⟩ ⟨?:h-s⟩ bleiben. wegen ⟨?⟩ ⟨?:b-e-n-f⟩",
+"sure": 30,
+"doubt": [
+"jahre",
+"bleiben",
+"wegen"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 7,
+"reading": "sehr ich hat, ich kein nichts ⟨?⟩ weil ich das anderen ⟨?:ge-w-r⟩. ⟨?:w-r-t⟩ –",
+"sure": 20,
+"doubt": [
+"sehr",
+"ich",
+"hat",
+"kein",
+"nichts",
+"anderen"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 8,
+"reading": "– soll ein ⟨?:aus-w-nd⟩, aber das ⟨?:f-r-n-i-g⟩",
+"sure": 35,
+"doubt": [
+"soll",
+"ein"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 9,
+"reading": "⟨?⟩ kein ⟨?:ein-l-st⟩. wenn sie geld ⟨?⟩ ... ⟨?⟩ ⟨?:sch-r⟩.",
+"sure": 30,
+"doubt": [
+"kein",
+"wenn",
+"geld"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 10,
+"reading": "12 10 beim zahn",
+"sure": 65,
+"doubt": [
+"zahn"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 11,
+"reading": "8 der eine ⟨?:w-st⟩ ⟨?:christ-l⟩.",
+"sure": 20,
+"doubt": [
+"8",
+"der",
+"eine"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 12,
+"reading": "| v. kirchen staat, noch düsterer ⟨?:s-ch-n⟩,",
+"sure": 50,
+"doubt": [
+"staat",
+"noch",
+"düsterer"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 13,
+"reading": "⟨?⟩ kopf, dazu die post.",
+"sure": 35,
+"doubt": [
+"kopf",
+"dazu",
+"die",
+"post"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 14,
+"reading": "feierl. verwahrg",
+"sure": 60,
+"doubt": [
+"verwahrg"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 15,
+"reading": "eingelegt gegen aufhebung der geistl. schulaufsicht (aufsicht über ⟨?:g-h⟩",
+"sure": 60,
+"doubt": [
+"gegen",
+"aufhebung",
+"aufsicht",
+"über"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 16,
+"reading": "partei ⟨?:ge-f-r-t⟩ einer, nicht das wort ⟨?⟩,",
+"sure": 40,
+"doubt": [
+"partei",
+"einer",
+"wort"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 17,
+"reading": "das ⟨?:s-t⟩ ⟨?⟩ ⟨?:nd-s⟩ überhaupt so gesagt hätte.",
+"sure": 45,
+"doubt": [
+"überhaupt",
+"so",
+"hätte"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 18,
+"reading": "herr ⟨?:un-n⟩. mann ⟨?⟩ ⟨?:auf-w⟩ nachdem gestr. ⟨?⟩ über ⟨?⟩ in",
+"sure": 25,
+"doubt": [
+"herr",
+"mann",
+"nachdem",
+"über",
+"in"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 19,
+"reading": "⟨?⟩ ⟨?:ge-st-nd⟩ ⟨?⟩ das ⟨?:b-l-g⟩ wegen ⟨?:d-n⟩ –",
+"sure": 15,
+"doubt": [
+"das",
+"wegen"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 20,
+"reading": "⟨?:b-l-g⟩ zum das mal schreiben kein. dazu ⟨?⟩ das ⟨?⟩ ⟨?:ge-w-l⟩",
+"sure": 20,
+"doubt": [
+"zum",
+"mal",
+"schreiben",
+"kein",
+"dazu",
+"das"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 21,
+"reading": ", ⟨?:v-r-s⟩ ⟨?⟩ mann er einen zum was im ⟨?⟩ dann.",
+"sure": 25,
+"doubt": [
+"mann",
+"er",
+"einen",
+"zum",
+"was",
+"im",
+"dann"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 22,
+"reading": "ich danke gott, dass ⟨?:un-nd-s-nd⟩ es ⟨?:st⟩ ⟨?⟩!",
+"sure": 45,
+"doubt": [
+"danke",
+"dass",
+"es"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 23,
+"reading": "(sehr ist ⟨?⟩ gut ⟨?⟩, dann das er ⟨?⟩ ⟨?⟩ ist ein grossen",
+"sure": 25,
+"doubt": [
+"sehr",
+"ist",
+"gut",
+"dann",
+"er",
+"ist",
+"ein",
+"grossen"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 24,
+"reading": "⟨?⟩ ⟨?:f-e-s-t-a-g⟩. das in im ⟨?⟩ ⟨?⟩,",
+"sure": 15,
+"doubt": [
+"das",
+"in",
+"im"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 32,
+"row": 25,
+"reading": "wird kommen ⟨?:v-r-n⟩ ⟨?:ge-w-n⟩, und ⟨?⟩ ⟨?⟩ mann wird im v. schon ⟨?:ge-w⟩ ⟨?⟩",
+"sure": 20,
+"doubt": [
+"wird",
+"kommen",
+"und",
+"mann",
+"im",
+"schon"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 0,
+"reading": "⟨?⟩ mir erzbischof v. ⟨?:b-m-l-ch⟩ ⟨?:ein-s⟩.",
+"sure": 45,
+"doubt": [
+"mir",
+"erzbischof"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 1,
+"reading": "wenn das bischof ⟨?:f⟩ ⟨?⟩ ... wenn aber das ⟨?⟩ ... im ⟨?:m-a-n-u-s-p⟩. kein: das ⟨?⟩",
+"sure": 45,
+"doubt": [
+"bischof",
+"kein"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 2,
+"reading": "⟨?⟩ wieder ⟨?⟩ wenn die lage ⟨?:p-r⟩ ⟨?:s-l⟩ eine ⟨?:ung⟩. wird ⟨?:n-s-nd-n⟩\" .. ob das ⟨?:k-ü-n-s-t⟩. ⟨?⟩ in ihm?",
+"sure": 25,
+"doubt": [
+"wieder",
+"wenn",
+"lage",
+"eine",
+"wird",
+"in",
+"ihm"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 3,
+"reading": "⟨?⟩ nicht, schon in eisn. über wegen ⟨?⟩ ⟨?:h⟩, aber wenn ⟨?⟩ ⟨?:l-ung⟩ ...",
+"sure": 35,
+"doubt": [
+"schon",
+"in",
+"eisn.",
+"über",
+"wegen"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 4,
+"reading": "⟨?⟩ will im 10⟨?⟩, ⟨?⟩ im ⟨?⟩. – ⟨?:v-b⟩ er ⟨?:h-nd-s⟩ beim ein ⟨?⟩?",
+"sure": 20,
+"doubt": [
+"will",
+"er",
+"beim",
+"ein"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 5,
+"reading": "die ⟨?:s-l⟩ ⟨?:l-g⟩ v. ⟨?:n-ch-m⟩ ⟨?⟩ ich ⟨?⟩. ⟨?:m-r⟩ über ich ist weiss dann ⟨?⟩",
+"sure": 15,
+"doubt": [
+"die",
+"ich",
+"über",
+"ist",
+"weiss",
+"dann"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 6,
+"reading": "⟨?:v-r-ch⟩ ⟨?⟩ ⟨?⟩ und ⟨?:ge-w⟩ auch bischof schulte",
+"sure": 60,
+"doubt": [
+"und"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 7,
+"reading": "⟨?:a-s-t-r-n⟩. das hat er auch schon ⟨?⟩.",
+"sure": 55,
+"doubt": [
+"das",
+"hat"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 8,
+"reading": "| auf statt dann friedhof. ⟨?⟩ es, ⟨?⟩ im ⟨?:k-n-d-l⟩",
+"sure": 30,
+"doubt": [
+"auf",
+"statt",
+"dann",
+"es"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 9,
+"reading": "⟨?⟩ ⟨?⟩ angepöbelt v. milit. ⟨?:d-st⟩ ⟨?:w-ch⟩ ⟨?:b-m-t⟩ –",
+"sure": 40,
+"doubt": [
+"angepöbelt"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 10,
+"reading": "| h. klinger ⟨?:w-g⟩ ⟨?⟩ ⟨?:b-l⟩ gebe (ohne einen ⟨?⟩ ⟨?:sch-f-t⟩ mir über ⟨?⟩",
+"sure": 25,
+"doubt": [
+"klinger",
+"gebe",
+"ohne",
+"einen",
+"mir",
+"über"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 11,
+"reading": "zu partei), ich ein ⟨?:p-n-a-k⟩ ⟨?:b-l⟩ ⟨?:f-r⟩ ⟨?⟩ es ⟨?⟩ ⟨?:b-r-ü-n⟩",
+"sure": 25,
+"doubt": [
+"zu",
+"ich",
+"ein",
+"es"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 12,
+"reading": "| ⟨?⟩ ⟨?:f-r-g⟩. übersieht ⟨?:w-g⟩ ein nachmittags klinger für ⟨?:b-l⟩ gebe.",
+"sure": 30,
+"doubt": [
+"übersieht",
+"ein",
+"nachmittags",
+"klinger",
+"für",
+"gebe"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 13,
+"reading": "aber trommler: sie ⟨?:m-r⟩ zum ⟨?:w-r-f⟩ das ⟨?⟩ und ⟨?:sch-r⟩:",
+"sure": 35,
+"doubt": [
+"aber",
+"trommler",
+"sie",
+"zum",
+"das"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 14,
+"reading": "– gräfin moy – ich soll ein enklin,",
+"sure": 55,
+"doubt": [
+"ich",
+"enklin"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 15,
+"reading": "⟨?⟩ v. wilhelm ⟨?⟩. nego, weil ich das",
+"sure": 60,
+"doubt": [
+"nego",
+"das"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 16,
+"reading": "⟨?⟩ konf. ⟨?:n-ch-d⟩, ⟨?⟩",
+"sure": 25,
+"doubt": [
+"konf."
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 17,
+"reading": "⟨?:g-l⟩ ⟨?:f-l⟩ ⟨?:st⟩ bei komm. v. ⟨?:f-r-m-u-n-g⟩ ⟨?⟩ und mit ⟨?⟩ ⟨?:s-f-r-t⟩ ⟨?:sch-nd-s⟩.",
+"sure": 30,
+"doubt": [
+"bei",
+"komm.",
+"v.",
+"mit"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 18,
+"reading": "graf seinsheim: ⟨?:b-n⟩ ⟨?:n-m⟩ ⟨?⟩ v.",
+"sure": 60,
+"doubt": [
+"seinsheim"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 19,
+"reading": "⟨?:h-t-s⟩, soll auf antwort warten, ich weiss aber nicht auf was antwort.",
+"sure": 75,
+"doubt": [
+"antwort",
+"weiss"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 20,
+"reading": "3/4 1 ⟨?:m-r⟩ wir zur wahl –",
+"sure": 55,
+"doubt": [
+"wir",
+"zur",
+"wahl"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 21,
+"reading": "in ⟨?⟩ ⟨?:n-m-nd⟩ im wahllokal.",
+"sure": 50,
+"doubt": [
+"in",
+"im",
+"wahllokal"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 22,
+"reading": "⟨?⟩ thalmaier",
+"sure": 80,
+"doubt": [
+"thalmaier"
+]
+},
+{
+"reader": "fh_eye3",
+"page": 40,
+"row": 23,
+"reading": "denkt ⟨?:b-n-m⟩ bei ⟨?⟩ ⟨?:s-l⟩, ⟨?:z-r-t⟩ ⟨?:m-n-nd⟩ das ⟨?:sch-st⟩.",
+"sure": 25,
+"doubt": [
+"denkt",
+"bei",
+"das"
+]
+}
+]
+}

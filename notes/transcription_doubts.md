@@ -128,9 +128,13 @@ letters or digits were discarded) on pp. 51, 52, 53, 87, 89.  Fixed.
 
 ## Checked against the ink by independent readers (25 Dec 2026)
 
-Status: each place was read by two model readers who saw only anonymous row images and a gallery of this
-hand's outlines, and by two model judges who compared the ink with candidate words given in opposite
-orders (`reports/investigation.md`).  Still not checked by a human reader of Gabelsberger; not applied.
+Status: every place was read by model readers who were not told the transcription's wording; how it was
+tested stands in the last column.  Three kinds of test occur: two readers of anonymous row images and two
+judges who compared the ink with candidate words given in opposite orders (`reports/investigation.md`);
+blind readers and judges with labelled outlines (`reports/hertz_checks.md`); and, for the rows marked
+"blind witnesses", the agreement of readings that earlier experiments left behind: image-only readers of
+the page and the raw letters of a recogniser that had not seen the page (`reports/witnesses.md`).  Still not
+checked by a human reader of Gabelsberger; not applied.
 
 | page | row | transcription | reading supported by the ink | evidence |
 |---|---|---|---|---|
@@ -144,6 +148,19 @@ orders (`reports/investigation.md`).  Still not checked by a human reader of Gab
 | 39 | 4 | dieser Ding gehören | dieser Menge gehören | the same test (the weakest of the five: hook reduced, second choice *Dinge*); grammar |
 | 39 | 7 | sonst kein Element zu den Ding | … zu der Menge (the article not examined) | the same test |
 | 39 | 11 | dass 5 dieser Dinge gehört | dass 5 dieser Menge [an]gehört | the same test; no plural ending seen |
+| 1 | 2 | von der die Vorlesungen behandeln | von der die Vorlesung handeln soll | blind witnesses (`reports/witnesses.md`): image-only reader (certainty 88); raw letters of the fold's recogniser "hundel soll" |
+| 1 | 5 | zum Ausdruck gemacht wird | zum Ausdruck gebracht wird | blind witnesses (`reports/witnesses.md`): image-only reader (88); raw letters "gebracht" |
+| 1 | 13–14 | das Schliessen in eine Anwendung von Rechenregeln hinzusehen. Logische | das logische Schliessen in eine Anwendung von Rechenregeln umzusetzen | blind witnesses (`reports/witnesses.md`): image-only reader (row 13: 80; "umzusetzen" 55 and marked doubtful); raw letters "mizetzen" |
+| 2 | 3 | von den Wissenschaften und insbesondere von der mathematischen Welt | von der wissenschaftlichen und insbesondere von der mathematischen Welt | blind witnesses (`reports/witnesses.md`): image-only reader (66); raw letters "von der wissjeln" |
+| 2 | 4 | nicht allzu freundlich gegrüsst worden | nicht allzu freudig begrüsst worden | blind witnesses (`reports/witnesses.md`): image-only reader (78); raw letters "freidinge begrüsst" |
+| 2 | 13 | Im allgemeinen, brauchen wir durch das | im gewöhnlichen Gebrauch werden durch das | blind witnesses (`reports/witnesses.md`): image-only reader (60); raw letters "agewoönlichen" for the first word, unclear for the next two |
+| 5 | 9 | das Verhältnis der Logik und Mathematik in einer neuen Licht | das Verhältnis von Logik und Mathematik in einem neuen Licht | blind witnesses (`reports/witnesses.md`): image-only reader (70), the Sonnet reader too; raw letters "von" |
+| 17 | 17 | darunter kommt ¤ nicht vor | darin kommt ¤ nicht vor | blind witnesses (`reports/witnesses.md`): image-only reader (75); raw letters "dari" |
+| 26 | 1 | sofern man ¤ | sooft man ¤ | blind witnesses (`reports/witnesses.md`): image-only reader (85); the chain's image reader the same; raw letters "simt" |
+| 41 | 23 | die Unabhängigkeit gilt noch, wenn | die Unabhängigkeit gilt auch noch, wenn | blind witnesses (`reports/witnesses.md`): three image-only readers have "auch noch"; raw letters "gilt auch noch" |
+| 42 | 6 | scheitert sich, wenn wir unsere Wertung so modifizieren | zeigt sich, wenn wir unsere Wertung so modifizieren | blind witnesses (`reports/witnesses.md`): three image-only readers of three; raw letters "zeiget" |
+| 43 | 2 | wir speziellen Beweis so angerichtet, dass | … Beweis so eingerichtet, dass | blind witnesses (`reports/witnesses.md`): three image-only readers of three ("eingerichtet", and "wird" for "wir"); raw letters "ein gerchte"; the words before *Beweis* are read by no two alike |
+| 43 | 20 | alle Hinterglieder der Axiom??. | alle Hinterglieder der Axiome zusammen. | blind witnesses (`reports/witnesses.md`): the place the transcriber left open: two of three image-only readers and raw letters "axiome zusammen" |
 | 41 | 3 | Bei der Konjunktion würde genügen vorliegendes Schema | … würde genügen folgendes Schema | five blind readings of the page made earlier (four image-only readers with four different galleries, and the chain's fold reading) all have *folgendes*; two judges with labelled outlines: the outline is that of *folgendes* 56.08 (wide round bowl and hook after the stem), not that of the words in *vor-* (`reports/hertz_checks.md`, 2f) |
 | 38 | 17 | hier vorliegendes System von unabhängige Axiome | hier folgendes System … | the only other *vorliegendes* of the transcription: both judges, asked which labels they would doubt from the shape alone, named this one as the outline of *folgendes* (2f); not read blind in its context |
 | 41 | 2 | und dieses gelangt mit Hilfe des Schemas | und dieses gelingt mit Hilfe des Schemas | the same five blind readings all have *gelingt* (three of the four image-only readers mark it doubtful); no labelled example of either word exists, so no judge (2f) |
