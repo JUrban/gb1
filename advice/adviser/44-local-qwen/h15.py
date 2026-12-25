@@ -119,7 +119,10 @@ def one(out, client, job):
 
 
 def study(packet, out, mode):
-    jobs = cases(packet)
+    return execute(cases(packet), PACKET, out, mode)
+
+
+def execute(jobs, packet_id, out, mode):
     if mode == "prepare":
         client = VerifyCache(PORT, ALIAS)
         reader = Ask(client, out)
@@ -138,7 +141,7 @@ def study(packet, out, mode):
     start = time.monotonic()
     with ThreadPoolExecutor(max_workers=2) as pool:
         rows = list(pool.map(lambda job: one(out, client, job), jobs))
-    freeze = dict(packet=PACKET, model=ALIAS, responses=rows)
+    freeze = dict(packet=packet_id, model=ALIAS, responses=rows)
     if mode == "read":
         save_new(path, freeze)
     if path.read_bytes() != encoded(freeze) + b"\n":
