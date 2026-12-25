@@ -401,6 +401,19 @@ def test_the_provenance_record_names_the_stages_each_page_went_through():
     assert R["pages"][2]["stages"][-1] == "formulas_second" and R["pages"][2]["collation_packet"] == "v2" and R["pages"][2]["formulas_second"]["doubtful"] == 1
 
 
+def test_a_page_taken_out_of_the_run_is_credited_with_no_later_stage():
+    """The other worker's check (advice/adviser/44-local-qwen): a page stopped after layout must not carry text and image."""
+    import json, tempfile
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    import provenance as P
+    with tempfile.TemporaryDirectory() as d:
+        json.dump([dict(name="A_L", file="p001.md", run="R", collated=dict(applied=3)), dict(name="A_R", file="p002.md", run="R")], open(d + "/pages.json", "w"))
+        facts = dict(results="x", last_stage={"A_R": dict(stage="layout", why="second photograph of A_L")})
+        R = P.record(d, facts, dict(name="chain", stages=[]), "abc", "2026-12-25")
+    assert R["pages"][0]["stages"][-1] == "collation" and "stopped_after" not in R["pages"][0]
+    assert R["pages"][1]["stages"] == ["rows", "first_reading", "layout"] and R["pages"][1]["stopped_after"]["why"].startswith("second") and "last_stage" not in R
+
+
 def test_a_formula_is_compared_with_the_second_reading_at_its_own_mark():
     """The other worker's case (advice/adviser/47-formula-marks): the second reader deletes mark 2 and types at mark 1
     what the collator typed at mark 2.  Neither formula of the collator is confirmed."""

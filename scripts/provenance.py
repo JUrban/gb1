@@ -6,7 +6,8 @@ and which stages every page went through.  So that results of different chains a
 
 DIR holds `pages.json` (one entry per page: name, file, run; `collated` and `formulas_second` where those stages
 were run).  FACTS.json is written by hand from the notebook: per run and stage the number of readers, the tokens
-and the date.  The chain's definition (stages, models, briefs) is copied in from config/chain.json, so the record
+and the date; `last_stage` = {page name: {stage, why}} for a page taken out of the run after a stage (a second
+photograph, a blank back), so that no later stage is credited to it.  The chain's definition (stages, models, briefs) is copied in from config/chain.json, so the record
 stays true when the chain moves on.
 """
 from __future__ import annotations
@@ -22,7 +23,12 @@ def stages_of(e, facts):
         out += ["editor", "collation"]
     if e.get("formulas_second"):
         out += ["formulas_second"]
-    return [s for s in out if s not in (facts.get("stages_not_run") or [])]
+    out = [s for s in out if s not in (facts.get("stages_not_run") or [])]
+    last = (facts.get("last_stage") or {}).get(e["name"])    # a page taken out of the run after that stage
+    if last:
+        assert last["stage"] in out, f"{e['name']}: last stage {last['stage']} is not a stage of this page"
+        out = out[:out.index(last["stage"]) + 1]
+    return out
 
 
 def record(d, facts, chain, commit, today):
@@ -30,13 +36,15 @@ def record(d, facts, chain, commit, today):
     v1 = set(facts.get("first_packet_pages") or [])
     for e in pages:
         p = dict(file=e.get("file"), name=e["name"], run=e.get("run"), stages=stages_of(e, facts))
+        if e["name"] in (facts.get("last_stage") or {}):
+            p["stopped_after"] = facts["last_stage"][e["name"]]
         if e.get("collated"):
             p["collation_packet"] = "v1 (without the notation sheets)" if e["name"] in v1 else "v2"
         if e.get("formulas_second"):
             p["formulas_second"] = e["formulas_second"]
         out.append(p)
     return dict(chain=chain["name"], chain_definition=chain, code_commit=commit, written=today,
-                **{k: v for k, v in facts.items() if k not in ("first_packet_pages", "stages_not_run")}, pages=out)
+                **{k: v for k, v in facts.items() if k not in ("first_packet_pages", "stages_not_run", "last_stage")}, pages=out)
 
 
 def main():
