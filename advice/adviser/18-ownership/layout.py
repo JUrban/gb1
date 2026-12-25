@@ -38,7 +38,7 @@ def valid(rows, js):
     return actual == {i: rect(l) for i, l in rows.items()}
 
 
-def geometry(rows, stats, scale, size, padx=PAD_X, pady=PAD_Y):
+def presentation(rows, stats, scale, size, padx=PAD_X, pady=PAD_Y):
     w, h = size
     owner = {c: i for i, l in rows.items() for c in l.cc}
     if len(owner) != sum(len(l.cc) for l in rows.values()):
@@ -68,6 +68,14 @@ def geometry(rows, stats, scale, size, padx=PAD_X, pady=PAD_Y):
         copies += area * (len(shown) - 1)
         if len(shown) > 1:
             repeat += area
+    return owner, visible, mass, repeat, copies
+
+
+def geometry(rows, stats, scale, size, padx=PAD_X, pady=PAD_Y):
+    w = size[0]
+    owner, visible, mass, repeat, copies = presentation(
+        rows, stats, scale, size, padx, pady
+    )
     pairs = []
     for i, j in itertools.combinations(sorted(rows), 2):
         both = [
@@ -101,6 +109,8 @@ def geometry(rows, stats, scale, size, padx=PAD_X, pady=PAD_Y):
 def measure(job):
     idx, path, check = job
     rgb, seg, rows = read(path)
+    if list(rows) != list(range(len(rows))):
+        raise ValueError(f"nonconsecutive line IDs at {idx}")
     if check and not valid(rows, json.loads(check.read_text())):
         raise ValueError(f"line rectangles differ at manuscript page {idx}")
     scale = float(seg["scale"])
