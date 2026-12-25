@@ -20,3 +20,19 @@ class Collation(unittest.TestCase):
             self.assertEqual(decision(dict(answer, **change), 2), "invalid")
         self.assertEqual(decision(dict(answer, word=""), 2), "abstain")
         self.assertEqual(decision(dict(answer, sure=79), 2), "unsure")
+
+
+class InsertionScore(unittest.TestCase):
+    def test_ceiling(self):
+        from collation_score import best_error, edits
+        words = ["a", "b"]
+        for i in range(3):
+            ref = words[:i] + ["ist"] + words[i:]
+            self.assertEqual(best_error(ref, words), 0)
+            proposal = dict(word="ist", after=i, seen="curve", sure=90)
+            self.assertEqual(edits(words, proposal), (ref, "accept"))
+            self.assertEqual(edits(words, dict(proposal, sure=70)), (words, "unsure"))
+        self.assertEqual(best_error(["a", "unbekannt", "b"], words), 1)
+        self.assertEqual(best_error(["a", "ist", "die", "b"], words), 1)
+        self.assertEqual(edits(words, None), (words, "failed"))
+        self.assertEqual(words, ["a", "b"])

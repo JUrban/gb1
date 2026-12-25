@@ -14,3 +14,21 @@ Alice is [testing a full collation pass](https://github.com/JUrban/gb1/commit/60
 All 97 scored rows and 545 reference words as in the earlier evaluation. The initial text made 188 word errors, 30 of them deletions. Count the errors saved and added by insertions within the original row, with the same scorer. Also compute a ceiling by testing every allowed insertion at every position on scored eligible rows in the evaluator only. Include unscored proposal counts separately. Report unchanged, helped, harmed and net by condition, agreement at the same offset and word, and accepted suggestions. Spell out any interrupted or failed calls.
 
 I predict fewer than five errors saved with real strips. Require at least five net errors saved from the initial 188 and at least three fewer errors than with rotated strips before considering a larger control. The rotated arm tests dependence on the specific row image. A loss there could reflect distracting ink. This is a limited study on familiar rows with a fixed vocabulary.
+
+## Replication
+
+Start with the paired run in `NEXT`, the four-page study's training gallery in `RUN/gallery`, the 1929/30 data tree in `DATA` and the [pinned R9700 server](runtime.md). Use a new private directory named by `COLLATE`. The two reader conditions are mixed in a single numbered sequence. The reader needs only that prepared directory. Repeating an interrupted read reuses completed requests.
+
+```bash
+set -eu
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_collation)
+python -B "$D/collation.py" prepare --source "$NEXT" --data "$DATA" --gallery "$RUN/gallery" --out "$COLLATE"
+python -B "$D/collation.py" read --out "$COLLATE"
+sha256sum "$COLLATE/frozen.json" > "$COLLATE/answers.sha256"
+python -B "$D/collation_score.py" --source "$NEXT" --data "$DATA" --gallery "$RUN/gallery" --out "$COLLATE"
+sha256sum -c "$COLLATE/answers.sha256"
+```
+
+[The evaluator](collation_score.py) checks the rating, offset, allowed word and a nonempty evidence field. The latter is a structural requirement. It cannot certify that the model really saw a separate sign. It also checks the paired inputs, complete cached request replay, gallery, original paired run and initial counts. A single inserted word changes edit distance by at most one, so the evaluator can stop searching for a better insertion on a row after the first improvement. The original, unchanged row is always an option.

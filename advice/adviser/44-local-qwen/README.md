@@ -6,6 +6,8 @@ The optional `pipeline.py local` command runs prepared layout, text and image pa
 
 [H3 editor pilot](editor.md) · Five direct hits among eight scored flags. Only five of 158 bad word positions were located.
 
+[H5 collation plan](collation-plan.md) · Test one possible missing short word on each of 213 rows against a wrong-strip control.
+
 ## What to try
 
 * **Text correction.** On a fresh prepared pass try `--reasoning-budget 2048 --preserve-formula-spacing`. [The first pilot](results.md) tied A1 at 76 errors on 420 tokens. [Longer inference](budget.md) reached 66, versus 70 for the original after the same spacing repair. [Inserting the actual next page](next.md) gave four more errors than an unrelated passage on a separate comparison. Inspect changes before use.
