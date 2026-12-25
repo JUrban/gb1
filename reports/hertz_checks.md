@@ -95,9 +95,10 @@ and the pale 8 of the first 5/8 of the same row.  The third 3/4 of row 40.07 (fi
 sequent) is read 4 (sure 78).
 
 So the two places stay open in the ink, and in isolation they lean to 8, not to 4.  The proof needs 3/4 at
-both (section 1 and the review's search: with the other slots as read, only 3/4 fits the first).  For the
-edition: **3/4 is printed as a reconstruction at both places, with the note that the digit is blotted and
-that by its shape alone it would rather be taken for an 8.**  A reader who sees the whole formula reads the
+both (section 1 and the review's search: with the other slots as read, only 3/4 fits the first).  In the
+edition (`annotations/formulas/p040.tsv`, shown on `edition/pages/p040.md`) rows 40.02 to 40.07 now stand as
+the two readers read them, and **3/4 is printed as a reconstruction `[4]` at both places, with the note
+that the digit is blotted and that by its shape alone it would rather be taken for an 8.**  A reader who sees the whole formula reads the
 pattern; a reader who sees the digit alone reads the blot.  Both are recorded.
 
 ## 2. What the unaided reader could not do

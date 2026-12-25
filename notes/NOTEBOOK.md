@@ -3801,5 +3801,8 @@ of rows 40.04, 40.06, 40.07 out of the row images (key of positions kept apart, 
 agent saw only the cuts.  22 of 22 denominators on which the two full-row readers agree are read the same
 in isolation.  The two open ones of 40.07 are "8, or 4" at 62 both, and are (with one pale 8 of the same
 row) the only cuts the reader calls really open.  In isolation they lean to 8; the proof needs 3/4.  The
-edition gets 3/4 as a reconstruction with that note (`reports/hertz_checks.md` section 1b).  128,000 tokens
+edition has rows 40.02-40.07 as the two readers read them (`annotations/formulas/p040.tsv`, new), with 3/4 as
+a reconstruction `[4]` and that note (`reports/hertz_checks.md` section 1b).  604 formula rows on 80 pages
+have no reading from the image so far (7 pages have one); two blind readers per row would cost about
+13,000 tokens a row.  128,000 tokens
 for the two agents.
