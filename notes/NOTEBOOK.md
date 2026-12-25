@@ -3668,3 +3668,53 @@ leaves out that a reader could supply.
   leaves (numbers in `annotations/ms1927/mapping.json`, "recovered") are read in a supplementary run per
   arm; figures with and without them are given side by side.
 * `pipeline.py passes --only NAMES` for running the passes on some pages of a run.
+
+## 1927 photographs, first figures: arm P (first reading) and arm E (image-only reader) (03:40)
+
+Run as planned (commits 09d725c, 365f1a2, e6814f4).  Arm P read 107 pages, 2,697 rows, in 15 minutes next to
+two trainings (03:20-03:35); language model and candidate words without 1927 (recorded in every readings
+file).  Arm E: two Opus readers, pages 1-3 (202k tokens, 54 tool calls) and 4-5 (179k, 48), both logs clean;
+38 outlines left open on 127 rows.
+
+**A scorer bug, found after the first figure and before anything else was done with it.**  The first run of
+`scripts/score1927.py` gave arm P 1,649 errors of 3,557 = 46.4 %.  Looking at which reference words are
+outside the lexicon I found reference tokens like "analysiswährend", "ackermannnun": the reference text of a
+block has one paragraph per line, and the normalisation dropped the line break without a space, gluing the
+last word of a paragraph to the first of the next (86 places).  Fixed (paragraphs are normalised one by
+one; the reference now has its 4,110 words); the control on the four 1929/30 pages is unchanged (91 = 91,
+42 against 43).  All figures below are with the fix; the figure before it is the one just named.
+
+| words only; errors / reference words | all counted blocks (19 blocks) | blocks 1-10 | blocks 1-4 (pages 1-5) |
+|---|---|---|---|
+| arm P: A1 + language model without 1927, first reading | 1,584 / 3,629 = **43.6 %** | 820 / 2,209 = **37.1 %** | 415 / 1,108 = 37.5 % |
+| arm E: image-only reader with the 1929/30 gallery | - | - | 286 / 1,108 = **25.8 %** |
+
+Per block, arm P: 1: 26.0, 2: 33.3, 3: 44.0, 4: 41.8, 6: 38.1, 7: 33.5, 8: 41.0, 9: 29.4, 10: 44.6, 12: 72.3,
+13: 44.4, 14: 70.2, 16: 52.2, 20: 41.4, 21: 38.1, 78: 32.9, 90: 28.4, 91: 50.0, 104: 53.8.  Arm E: 1: 17.3,
+2: 21.7, 3: 33.1, 4: 28.1.
+
+* **Against the expectations written down:** arm P was expected two to five points under arm C's 35-45 %;
+  37.1 % on blocks 1-10 is inside that, 43.6 % over all blocks is at its upper edge.  Arm E 25.8 %
+  (expected 20-30 %).  Class H right in 87 % (expected 85 % or more).
+* **Blocks 12 and 14 are not reading errors alone.**  Block 12 has 401 reference words and page 12 has 229
+  words read: placed freely in the whole reading, the block lies on pages 10 to 12 (61 % there).  The page
+  marker of the transcription does not stand where the sheet's number does.  Block 14 (70 %) lies on page 15
+  by the same diagnostic.  The measure of the plan charges this to the reading; without these two blocks
+  arm P stands at 1,174 / 3,057 = 38.4 %.  (Free placement of every block: 45.5 % over all blocks of 30
+  words or more including those on lost leaves, 37.0 % on blocks 1-10: the same as with the mapping, so
+  the mapping is not what costs.)
+* **Confidence on new material** (pages 1-9, 20, 90; words read, right by alignment): H 1,087 words 87 %
+  right, M 739 65 %, L 431 40 %, U 114 24 %.  On the 1929/30 folds the same calibration gives 93 / 80 / 45
+  / 27: it is optimistic by six to fifteen points on the earlier lecture, most in class M.
+* **Where the words are lost** (same pages, reference words found): words the recogniser saw ten times or
+  more in training 85 %, one to nine times 71 %, never 46 % (501 of 2,254 words: 22 % of this text is
+  vocabulary the recogniser never saw; on the 1929/30 folds the never-seen words are read at 43 %).  Only
+  1.3 % of the reference words are outside the decoder's lexicon (and several of those are slips of the
+  transcription: "ausgeschlossenene", "nehmem", "transitvität").
+* **The image-only reader is ahead of the trained recogniser's first reading by twelve points on new pages
+  of this hand** (25.8 % against 37.5 % on the same 1,108 words), with no training at all and 2,269
+  labelled word images from the other notebook as its only key.  On 1929/30 pages the two were closer
+  (eye 16-19 %, recogniser 24-26 % words only).  Cost: 76,000 tokens a page on this dense prose.
+
+Still to come under the plan: arm C (A1c, training until about 06:20) with the two passes on pages 1-10;
+the ten recovered leaves (supplementary run started 03:37).

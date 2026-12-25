@@ -27,7 +27,7 @@ LETTER = re.compile(r"[a-zäöü]")
 
 def words(text):
     out = []
-    for t in normalize(text).split():
+    for t in " ".join(normalize(x) for x in text.split("\n")).split():      # line by line: normalize() drops the line break itself
         t = re.sub(r"[^a-zäöü0-9]", "", t)
         if LETTER.search(t):
             out.append(t)
