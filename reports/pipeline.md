@@ -82,9 +82,25 @@ Each stage is skipped when its output exists.  The photographs are only read
 
 ### The reading passes
 
-The recogniser's reading is corrected twice by a reader that is not part of this program: an agent with
-file access to one folder (in this project a Claude Opus sub-agent), or a person.  Each step writes a folder
-with an `INSTRUCTIONS.md` that says what the reader gets and what answer file it writes per page.
+Each stage prepares a private folder with an `INSTRUCTIONS.md` describing the inputs and expected answer
+files. A person or an agent with access to that folder can supply the answers. The historical measurements
+below used external readers.
+
+An [experimental local Qwen4 reader](../advice/adviser/44-local-qwen/README.md) can also answer a prepared
+pass on the same host. Start the [loopback server](../advice/adviser/44-local-qwen/runtime.md) with the model
+and vision projector first. For example, after `passes text` and before `passes look`, use a fresh output
+directory prepared as above and run
+
+```bash
+python pipeline.py local text --out OUT --jobs 2 --reasoning-budget 2048 --preserve-formula-spacing
+python pipeline.py local text --out OUT --jobs 2 --reasoning-budget 2048 --preserve-formula-spacing --verify-cache
+```
+
+The second command verifies completed answers offline. For optional layout and image review, run
+`local layout` and `local look` immediately after preparing the corresponding stage. Check layout findings
+before using them to rearrange rows. The [four-page development results](../advice/adviser/44-local-qwen/budget.md)
+give a first indication of text accuracy. Local confidence values remain provisional. An image confirmation
+alone adds no confidence credit for this reader following the [wrong-strip check](../advice/adviser/44-local-qwen/foil.md).
 
 | step | folder | the reader sees | the reader writes |
 |---|---|---|---|

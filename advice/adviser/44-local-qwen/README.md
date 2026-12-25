@@ -36,6 +36,10 @@ The server returns constrained JSON. An invalid structure or truncation fails th
 
 Rerun an interrupted command unchanged. Every pass has a private `local/requests/` cache keyed by the SHA-256 of the entire request, plus `local/pages/` containing timings and an answer digest. A completed page must match on replay. An existing answer without provenance is never overwritten. Keep server build, model, projector and settings fixed throughout a run. Their identities beyond the alias are **not** in the request hash. A cached reply failing layout or evidence validation is available for inspection. Use a fresh run for a changed protocol.
 
+### Verify saved answers without the GPU
+
+Rerun the same `local` command with `--verify-cache`. No server, credentials or model are needed. It rebuilds the exact requests, runs the same answer validators, and compares the resulting decisions and provenance with the saved files. A missing page, missing request or conflicting result fails verification. The checker never fills a gap. It checks consistency of the local files, and cannot authenticate the original weights or establish accuracy. For the original pilot, 117 cached requests reproduced 27 completed page records across the five text conditions, image review and the three successful layout pages. Restrict layout verification to `--pages 1,2,3` there because position 4 failed.
+
 ## Four-page comparison
 
 Use a checkout with the private 1929/30 data and the pinned recogniser output. Start with a new directory outside the checkout. The text stage does not see images. The `group` control changes only the visible page context. Each request addresses up to five eligible rows. Keep image review on the page arm only. The geometry check has its own manifest numbered 1 to 4, outside both text arms.

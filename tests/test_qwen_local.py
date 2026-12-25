@@ -253,3 +253,28 @@ def test_spacing_repair_is_explicit_and_ordinal():
     assert text.checked(item, first)["03"]["strict"] == "dann ¤."
     cleaned = text.checked(item, first, preserve_spacing=True)["03"]
     assert cleaned == dict(strict="dann ¤ .", best="und ¤ .", changes=[])
+
+
+def test_verify_cache_never_connects_or_recovers_missing_files():
+    with tempfile.TemporaryDirectory() as root:
+        folder = fixture(root)
+        server = Fake()
+        offline = local.VerifyCache(local.PORT, server.model)
+        live = local.run("text", folder, server)
+
+        def snapshot():
+            return {p: (p.stat().st_mtime_ns, p.read_bytes()) for p in folder.rglob("*") if p.is_file()}
+
+        with patch.object(local.http.client, "HTTPConnection") as ctor:
+            before = snapshot()
+            assert local.run("text", folder, offline) == live
+            assert snapshot() == before
+            with raises(FileNotFoundError):
+                local.run("text", folder, offline, context="group")
+            assert snapshot() == before
+            (folder / "answers/p007.json").unlink()
+            missing = snapshot()
+            with raises(FileNotFoundError):
+                local.run("text", folder, offline)
+            assert snapshot() == missing
+            ctor.assert_not_called()

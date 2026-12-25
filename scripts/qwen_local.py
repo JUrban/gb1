@@ -88,6 +88,16 @@ class Server:
             raise ValueError(f"Expected local model alias {self.model}")
 
 
+class VerifyCache(Server):
+    """Recreate completed pages in memory without a server or any cache writes."""
+
+    def check(self):
+        pass
+
+    def request(self, route, body=None):
+        raise FileNotFoundError("No matching cached request for this input and configuration")
+
+
 class Ask:
     """One reader page. Reuse exactly matching completed requests after an interruption."""
 
@@ -141,6 +151,8 @@ def read_one(folder, stage, page, server, context, preserve_spacing=False):
     fn = f"p{page:03d}.json"
     out = folder / "answers" / fn
     stats = folder / "local" / "pages" / fn
+    if isinstance(server, VerifyCache) and not (stats.is_file() and out.is_file()):
+        raise FileNotFoundError(f"Cannot verify incomplete local page {fn}")
     if out.exists() and not stats.is_file():
         raise FileExistsError(f"Existing answer has no local provenance: {out}")
     ask = Ask(server, folder / "local" / "requests")
@@ -163,6 +175,8 @@ def read_one(folder, stage, page, server, context, preserve_spacing=False):
             if decode(path.read_bytes()) != obj:
                 raise ValueError(f"{path}: inputs or answers changed, use a fresh pass folder")
         else:
+            if isinstance(server, VerifyCache):
+                raise FileNotFoundError(f"Missing verification file {path}")
             save_new(path, obj)
     return record
 
@@ -182,6 +196,9 @@ def run(stage, folder, server, pages=None, context="page", jobs=1, preserve_spac
     with concurrent.futures.ThreadPoolExecutor(max_workers=jobs) as pool:
         results = list(pool.map(lambda p: read_one(folder, stage, p, server, context, preserve_spacing), pages))
     calls = [c for result in results for c in result["calls"]]
+    if isinstance(server, VerifyCache):
+        print(f"Verified {stage}: {len(results)} completed pages, {len(calls)} cached requests offline")
+        return results
     print(f"{stage}: {len(results)} pages, {len(calls)} requests including cached, "
           f"{time.monotonic()-start:.1f} s wall time. Answers in {folder}/answers")
     return results
@@ -196,13 +213,16 @@ def arguments(parser):
     parser.add_argument("--preserve-formula-spacing", action="store_true",
                         help="text only: keep detached punctuation after formula markers")
     parser.add_argument("--reasoning-budget", type=int, default=0, help="optional extra inference tokens per request (default off)")
+    parser.add_argument("--verify-cache", action="store_true",
+                        help="offline check of completed local answers against inputs and cache, no writes")
     parser.add_argument("--port", type=int, default=PORT, help="llama-server on 127.0.0.1 only")
     parser.add_argument("--alias", default=ALIAS, help="expected llama-server model name")
 
 
 def main(a):
     pages = [int(p) for p in a.pages.split(",")] if a.pages is not None else None
-    server = Server(a.port, a.alias, reasoning_budget=a.reasoning_budget)
+    client = VerifyCache if a.verify_cache else Server
+    server = client(a.port, a.alias, reasoning_budget=a.reasoning_budget)
     run(a.step, a.out / "passes" / a.step, server, pages, a.context, a.jobs, a.preserve_formula_spacing)
 
 
