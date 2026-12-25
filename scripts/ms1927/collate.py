@@ -27,7 +27,7 @@ import argparse, collections, glob, json, os, re, sys
 HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path[:0] = [os.path.join(HERE, "scripts"), os.path.join(HERE, "src")]
 import score1927 as S                                    # noqa: E402
-from formulas import fnorm, dist                         # noqa: E402
+from formulas import fnorm, dist, macros_of, expand, plain_letters   # noqa: E402
 
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 SIGLA = ("der die das den dem des ein eine einer einen und oder aber auch nicht nur noch nun so dass wenn als wie in an auf aus bei "
@@ -63,7 +63,7 @@ def answer_key():
     import ref1927
     from lmtext import toks_to_text
     from texparse import tokenize_block
-    src = open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read().split("\n")
+    whole = open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read(); macros = macros_of(whole); src = whole.split("\n")
     i0 = next(i for i, l in enumerate(src) if l.strip().startswith(r"\section*{Mathematische Logik 1927?}"))
     i1 = next(i for i, l in enumerate(src) if l.strip().startswith(r"\section*{Mathematische Logik 1929/30}"))
     body = "\n".join(src[i0 + 1:i1]); chunks, pos, page = [], 0, 1
@@ -76,7 +76,7 @@ def answer_key():
         for p in re.split(r"\\[nN]par\b", chunk):
             toks = tokenize_block(p)
             full.append(toks_to_text(toks)); keep.append(toks_to_text([t for t in toks if not t.get("cancelled")]))
-            mixed += [["m" if t["k"] == "m" else "w", t["t"]] for t in toks if not (t.get("ed") or t["k"] in ("gap", "note") or t.get("cancelled"))]
+            mixed += [["m", expand(t["t"], macros)] if t["k"] == "m" else ["w", t["t"]] for t in toks if not (t.get("ed") or t["k"] in ("gap", "note") or t.get("cancelled"))]
         ref.append(dict(page=page, text="\n".join(t for t in full if t))); nc[page] = "\n".join(t for t in keep if t); fk[str(page)] = mixed
     return ref, nc, fk
 
@@ -220,9 +220,14 @@ def base(name):
     return out
 
 def read_edits(d):
-    E = collections.defaultdict(list)
+    """{page name: edits} of one packet folder; the page is named by the packet's index file when there is one."""
+    E = collections.defaultdict(list); ip = d.rstrip("/") + "_index.json"
+    index = {e["pid"]: e["name"] for e in json.load(open(ip))} if os.path.exists(ip) else {}
     for f in sorted(glob.glob(f"{d}/page*/edits.tsv")):
-        num = int(re.search(r"page(\d+)", f).group(1)); name = next(n for n in a.names if a.mapping.get(n) == num)
+        pid = os.path.basename(os.path.dirname(f)); num = int(re.search(r"page(\d+)", pid).group(1))
+        name = index.get(pid) or next((n for n in a.names if a.mapping.get(n) == num), None)
+        if name not in a.names:                              # a packet of another run
+            continue
         for ln, line in enumerate(open(f, encoding="utf-8")):
             p = [x.strip() for x in line.rstrip("\n").split("\t")]
             m = re.match(r"r(\d+)$", p[0]) if p else None
@@ -344,19 +349,21 @@ def errs(b, pagetoks, key="full"):
     hyp = [w for n in block_pages(b) for w in wordlist(pagetoks[n])]
     return S.pieces(r, hyp, 2, 15)[0], len(r)
 
-def formulas(b, pagetoks, read_pages):
-    if str(b) not in a.fkey:
-        return None
+def mixed_key(b):
     R = []
     for k_, t in a.fkey[str(b)]:
         if k_ == "m":
-            n = fnorm(t)
-            if n:
-                R.append(("m", tuple(n), t))
+            f = fnorm(t)
+            if f:
+                R.append(("m", tuple(f), t))
         else:
             R += [("w", w, w) for w in S.words(t)]
+    return R
+
+
+def mixed_reading(pages, pagetoks, read_pages):
     H = []
-    for n in block_pages(b):
+    for n in pages:
         for t in pagetoks[n]:
             if t["struck"]:
                 continue
@@ -371,32 +378,61 @@ def formulas(b, pagetoks, read_pages):
                             H.append(("m", ("¤",), "¤", n in read_pages))
                         else:
                             H += [("w", w, w, n in read_pages) for w in S.words(piece)]
-    c = lambda x, y: 2 if x[0] != y[0] else (0 if x[1] == y[1] else 1)
-    n_, m_ = len(R), len(H); D = [[0] * (m_ + 1)]
-    for i in range(1, n_ + 1):
-        row = [i] + [0] * m_
-        for j in range(1, m_ + 1):
+    return H
+
+
+def align_mixed(R, H):
+    """Pairs (i, j) of a global alignment of two lists of words and formulas; a formula against a formula costs
+    the share of its symbols that differ, so that of two neighbouring formulas the nearer one is its partner."""
+    def c(x, y):
+        if x[0] != y[0]:
+            return 2.0
+        if x[0] == "w":
+            return 0.0 if x[1] == y[1] else 1.0
+        return 0.6 if y[1] == ("¤",) else dist(list(x[1]), list(y[1])) / max(len(x[1]), len(y[1]), 1)
+    n, m = len(R), len(H); D = [[float(j) for j in range(m + 1)]]
+    for i in range(1, n + 1):
+        row = [float(i)] + [0.0] * m
+        for j in range(1, m + 1):
             row[j] = min(D[-1][j - 1] + c(R[i - 1], H[j - 1]), D[-1][j] + 1, row[j - 1] + 1)
         D.append(row)
-    j = min(range(m_ + 1), key=lambda q: D[n_][q]); i = n_; pr = []
-    while i > 0:
-        if j > 0 and D[i][j] == D[i - 1][j - 1] + c(R[i - 1], H[j - 1]):
+    i, j, pr = n, m, []
+    while i or j:
+        if i and j and abs(D[i][j] - (D[i - 1][j - 1] + c(R[i - 1], H[j - 1]))) < 1e-9:
             pr.append((i - 1, j - 1)); i -= 1; j -= 1
-        elif j > 0 and D[i][j] == D[i][j - 1] + 1:
+        elif j and abs(D[i][j] - (D[i][j - 1] + 1)) < 1e-9:
             pr.append((None, j - 1)); j -= 1
         else:
             pr.append((i - 1, None)); i -= 1
-    last = max([i for i, j in pr if i is not None and j is not None and H[j][3]] + [-1]); first = min([i for i, j in pr if i is not None and j is not None and H[j][3]] + [10 ** 9])
+    return pr[::-1]
+
+
+def formulas(b, pagetoks, read_pages):
+    """Formulas of the key of block b against the reading.  The key's words and formula places are found in the
+    reading as the word measure finds them (up to three pieces, scripts/score1927.py `pieces`, a formula counting
+    as one mark); inside each piece every formula of the key gets its partner.  Counted: formulas on collated
+    pages (n), symbol for symbol the same (exact), different (off; `alphabet`: the same once every letter is put
+    in the plain alphabet), no formula read at that place (unread), and symbols (symbols, wrong)."""
+    if str(b) not in a.fkey:
+        return None
+    R = mixed_key(b); H = mixed_reading(block_pages(b), pagetoks, read_pages)
+    pos = lambda X: [x[1] if x[0] == "w" else "¤" for x in X]
     st = collections.Counter(); notes = []
-    for i, j in pr:
-        if i is not None and first <= i <= last and R[i][0] == "m":
-            st["n"] += 1
-            if j is not None and H[j][0] == "m" and H[j][1] != ("¤",):
-                d = dist(list(R[i][1]), list(H[j][1])); st["exact" if d == 0 else "off"] += 1
-                if d:
-                    notes.append(f"      TeX: {R[i][2]}  |  read: {H[j][2]}")
-            else:
-                st["unread"] += 1; notes.append(f"      TeX: {R[i][2]}  |  read: -")
+    for rf, rt, hf, ht, _ in S.pieces(pos(R), pos(H), 2, 15)[1]:
+        for i, j in align_mixed(R[rf:rt], H[hf:ht]):
+            if i is None or R[rf + i][0] != "m":
+                continue
+            r = R[rf + i]; h = H[hf + j] if j is not None else None
+            if h is not None and not h[3]:                       # that place is on a page nobody collated
+                continue
+            st["n"] += 1; st["symbols"] += len(r[1])
+            if h is None or h[0] != "m" or h[1] == ("¤",):
+                st["unread"] += 1; st["wrong"] += len(r[1]); notes.append(f"      TeX: {r[2]}  |  read: -"); continue
+            d = dist(list(r[1]), list(h[1])); st["wrong"] += d; st["exact" if d == 0 else "off"] += 1
+            if d:
+                st["alphabet"] += dist(plain_letters(r[1]), plain_letters(h[1])) == 0
+                st["off by " + ("1" if d == 1 else "2" if d == 2 else "3 or more")] += 1
+                notes.append(f"      TeX: {r[2]}  |  read: {h[2]}")
     return st, notes
 
 
@@ -437,16 +473,18 @@ def tally(b, ED, minc, verbose=False):
             fix += -d if d < 0 else 0; harm += d if d > 0 else 0
             if verbose and d:
                 notes.append(f"   [{'+' if d > 0 else ''}{d}] block {b} r{e['row']:02d} {e['op']} {e['where']} '{e['text'][:60]}' ({e['cert']}) {e['seen'][:90]}")
-    fs = formulas(b, A, set(read))
-    c = dict(e0=e0, e1=e1, N=N, c0=c0, c1=c1, Nc=Nc, fix=fix, harm=harm, pages=len(read), of=len(pg), fn=fs[0]["n"] if fs else 0, fx=fs[0]["exact"] if fs else 0,
-             foff=fs[0]["off"] if fs else 0, fun=fs[0]["unread"] if fs else 0, edits=sum(1 for n in read for e in ED[n] if e["op"] != "keep" and e["cert"] >= minc))
+    fs = formulas(b, A, set(read)); f = fs[0] if fs else {}
+    c = dict(e0=e0, e1=e1, N=N, c0=c0, c1=c1, Nc=Nc, fix=fix, harm=harm, pages=len(read), of=len(pg), fn=f.get("n", 0), fx=f.get("exact", 0), foff=f.get("off", 0),
+             fun=f.get("unread", 0), falpha=f.get("alphabet", 0), fsym=f.get("symbols", 0), fwrong=f.get("wrong", 0), f1=f.get("off by 1", 0), f2=f.get("off by 2", 0), f3=f.get("off by 3 or more", 0),
+             edits=sum(1 for n in read for e in ED[n] if e["op"] != "keep" and e["cert"] >= minc))
     return c, kinds, notes + (fs[1] if verbose and fs else [])
 
 
 def line(tag, c):
     return (f"{tag}: pages collated {c['pages']}; disagreements {c['e0']} -> {c['e1']} of {c['N']} ({100 * c['e0'] / max(c['N'], 1):.1f} % -> {100 * c['e1'] / max(c['N'], 1):.1f} %); "
             f"key without cancelled words {c['c0']} -> {c['c1']} of {c['Nc']}; single edits repaired {c['fix']}, broken {c['harm']}; edits applied {c['edits']}; "
-            f"formulas {c['fx']} of {c['fn']} symbol for symbol, {c['foff']} off, {c['fun']} unread")
+            f"formulas {c['fx']} of {c['fn']} symbol for symbol, {c['foff']} off (by one symbol {c['f1']}, two {c['f2']}, more {c['f3']}; only in the alphabet of a letter {c['falpha']}), "
+            f"{c['fun']} unread; symbols wrong {c['fwrong']} of {c['fsym']}")
 
 
 def cmd_score(args):

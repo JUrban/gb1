@@ -6,21 +6,59 @@ Used to compare a formula read from a photograph with the formula of a transcrip
 Unified: spacing commands, \\cdot and \\times, the ways of writing dots, arrows, primes, Fraktur letters, bars,
 "and" / "or" / "not" signs.  Kept: every letter, digit, bracket, index and exponent sign, and **grouping braces
 around more than one symbol** (a bar or an exponent over "A or B" is not the same formula as one over "A").
-Punctuation between formulas (, . ; :) belongs to the sentence and is dropped."""
+Punctuation between formulas (, . ; :) belongs to the sentence and is dropped.
+
+    macros_of(tex_source) -> {name: body}      expand(tex, macros) -> tex
+
+A transcription types formulas with its own shorthand (`\\frA` for a German capital A, `\\seq` for the arrow of a
+sequent, `\\geqs` ...).  `macros_of` reads the commands without arguments that the file defines before
+`\\begin{document}`, `expand` writes them out, so that a formula of the key is compared as what it prints.
+
+    plain_letters(symbols) -> symbols           the same formula with every letter in the plain alphabet
+
+Which alphabet a capital stands in (plain, German, script) is a choice of the person typing as much as of the
+writer; a count "right but for the alphabet of a letter" is given beside the strict one."""
 import re
 
-SYN = [(r"\\(?:hskip|vskip)\s*-?\d+(?:\.\d+)?\s*pt", " "), (r"\\(?:textstyle|displaystyle|left|right|quad|qquad|,|;|!|:)(?![a-zA-Z])", " "), (r"\\ ", " "), (r"~", " "),
-       (r"\\(?:mathfrak|frak|mathfr)\s*\{?\s*([A-Za-z])\s*\}?", r" FR\1 "), (r"\\(?:mathrm|mathit|text|mbox|rm|it)\b", " "),
+SYN = [(r"\\(?:hskip|vskip)\s*-?\d+(?:\.\d+)?\s*pt", " "), (r"\\(?:textstyle|displaystyle|left|right|quad|qquad)(?![a-zA-Z])", " "), (r"\\[,;!:>]", " "), (r"\\ ", " "), (r"~", " "),
+       (r"\\(?:mathfrak|frak|mathfr)\s*\{?\s*([A-Za-z])\s*\}?", r" FR\1 "), (r"\\(?:mathcal|mathscr|cal)\s*\{?\s*([A-Za-z])\s*\}?", r" SC\1 "), (r"\\(?:mathrm|mathit|text|mbox|rm|it)\b", " "),
        (r"\\(?:cdot|times)(?![a-zA-Z])", " · "), (r"\\(?:ldots|cdots|dots)(?![a-zA-Z])|\.\.\.|…", " … "), (r"\\(?:to|rightarrow|longrightarrow|Rightarrow)(?![a-zA-Z])|→", " → "),
        (r"\\supset(?![a-zA-Z])", " ⊃ "), (r"\\(?:vee|lor)(?![a-zA-Z])|∨", " ∨ "), (r"\\(?:wedge|land)(?![a-zA-Z])|\\&|∧", " & "),
        (r"\\(?:neq|ne)(?![a-zA-Z])|\\not\s*=|≠", " ≠ "), (r"\\(?:leq|le)(?![a-zA-Z])|≤", " ≤ "), (r"\\(?:geq|ge)(?![a-zA-Z])|≥", " ≥ "),
        (r"\\(?:overline|bar)(?![a-zA-Z])", " ‾ "), (r"\^\s*\{?\s*\\prime\s*\}?|′", "'"), (r"\\(?:sim|neg|lnot)(?![a-zA-Z])|¬", " ¬ "), (r"\\equiv(?![a-zA-Z])", " ≡ "),
-       (r"\\varepsilon(?![a-zA-Z])", r"\\epsilon"), (r"\\varphi(?![a-zA-Z])", r"\\phi"), (r"\\lt(?![a-zA-Z])", "<"), (r"\\gt(?![a-zA-Z])", ">"), (r"\\in(?![a-zA-Z])", " ∈ ")]
+       (r"\\varepsilon(?![a-zA-Z])", r"\\epsilon"), (r"\\varphi(?![a-zA-Z])", r"\\phi"), (r"\\lt(?![a-zA-Z])", "<"), (r"\\gt(?![a-zA-Z])", ">"), (r"\\in(?![a-zA-Z])", " ∈ "),
+       (r"\\(?:scriptsize|scriptstyle|small|footnotesize|normalsize)(?![a-zA-Z])", " "), (r"\\geqslant(?![a-zA-Z])", " ≥ "), (r"\\leqslant(?![a-zA-Z])", " ≤ "),
+       (r"\\(?:vert|mid)(?![a-zA-Z])", " | "), (r"\\gets(?![a-zA-Z])", r" \\leftarrow "), (r"\\(?:lbrace|\{)", " ⦃ "), (r"\\(?:rbrace|\})", " ⦄ ")]
+STYLES = ("\\mathcal", "\\mathscr", "\\cal", "\\mathbf", "\\bf", "\\mathsf", "\\mathbb", "\\boldsymbol")
+
+
+def macros_of(source):
+    """{name: body} of the commands without arguments defined before \\begin{document} (or in the whole text)."""
+    head = source.split("\\begin{document}", 1)[0]; out = {}
+    for m in re.finditer(r"^\\newcommand\{\\([A-Za-z]+)\}\{", head, flags=re.M):
+        i = m.end(); depth = 1; j = i
+        while j < len(head) and depth:
+            depth += (head[j] == "{" and head[j - 1] != "\\") - (head[j] == "}" and head[j - 1] != "\\"); j += 1
+        out[m.group(1)] = head[i:j - 1]
+    return out
+
+
+def expand(tex, macros, rounds=4):
+    for _ in range(rounds):
+        new = re.sub(r"\\([A-Za-z]+)", lambda m: (" " + macros[m.group(1)] + " ") if m.group(1) in macros else m.group(0), tex)
+        if new == tex:
+            break
+        tex = new
+    return tex
+
+
+def plain_letters(symbols):
+    return [t[2:] if t[:2] in ("FR", "SC") and len(t) == 3 else t for t in symbols if t not in STYLES]
 def fnorm(tex):
     s = tex.replace("$", " ")
     for a, b in SYN:
         s = re.sub(a, b, s)
-    toks = re.findall(r"FR[A-Za-z]|\\[a-zA-Z]+|[^\s]", s)
+    toks = re.findall(r"FR[A-Za-z]|SC[A-Za-z]|\\[a-zA-Z]+|[^\s]", s)
     toks = [t for t in toks if t not in (",", ".", ";", ":")]           # punctuation between formulas is the sentence's
     # braces: a pair around a single symbol (or nothing) is typing; a pair around more is scope and stays
     while True:

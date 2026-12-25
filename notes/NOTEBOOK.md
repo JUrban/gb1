@@ -7375,3 +7375,84 @@ counts only, as before; the formula key of these blocks is made by `S/h2/fkey.py
 * *Rule:* if the disagreements do not fall, or broken exceeds repaired, the word changes are not applied to
   the edition and only the formulas are; otherwise the whole pass is applied to the 92 published pages,
   formula pages first, with the cost reported before each stage (about 70k Opus tokens a page).
+
+## Off-development test of editor + collation: words as expected, formulas well below (18:06)
+
+Run as registered: two Opus editors (text only; 64 and 49 places; 88,856 tokens), then nine Opus collators on
+the seventeen pages, two pages each (1,045,409 tokens).  Together 1,134,265 tokens = 66.7k a page.  All eleven
+tool logs: no path outside the agent's folder.  Two collators each left one shell command waiting for input
+(both stopped it themselves and reran; reported by them, seen in the log).  I saw counts only: no edit list, no
+notes file and no row of these pages was opened by me.
+
+**Words (the registered measure, certainty 60 and above, all accepted edits applied together):**
+
+| | pages | before | after | key without cancelled words | single edits repaired / broken |
+|---|---|---|---|---|---|
+| blocks 12-21 | 7 | 197 of 1,110 | 158 | 189 → 150 | 41 / 4 |
+| blocks 73-105 | 10 | 84 of 711 | 84 | 85 → 85 | 3 / 3 |
+| all fifteen | 17 | 281 of 1,821 (15.4 %) | 242 (13.3 %) | 274 → 235 | 44 / 7 |
+
+Net 39 fewer = 13.9 %; expected 14 to 42, broken at most half of repaired: met.  With every edit whatever its
+certainty 243, with certainty 80 and above 244: the threshold does not matter.  By action (edits that move
+the count): move 6 repairs / 2 breaks, insert 5 / 0, replace 3 / 1, delete 2 / 2, struck 1 / 0; 300 formula
+edits do not touch the word count by construction.  As on the development pages the gain sits where the page
+has additions, struck passages and columns (pages 12 to 21: -20 %), and on the formula pages the words stay
+as they were (84 → 84, as 115 → 113 on development pages 2, 6, 9, 10).
+
+**Formulas: the registered expectation (at least 80 % symbol for symbol) failed.**  As registered the scorer
+printed 50 of 151.  Three things in that number are the scorer's, and I corrected them after seeing it, so
+what follows is post hoc and is to be read as such:
+
+1. *The transcription's own commands.*  The later part of the TeX types German letters as `\frA` … `\frz`,
+   the arrow as `\seq`, and has some twenty more commands of its own (`\geqs`, `\eps`, `\bew`, `\mcK` …).
+   Pages 1 to 10 use none of them, so the pilot could not show it.  The comparison now reads the commands
+   without arguments from the file's preamble and writes them out (`src/formulas.py` `macros_of`, `expand`).
+2. *A thin space before a letter* (`\,a`) left a stray backslash in the symbol list (my regular expression).
+3. *One window.*  The formula comparison looked for the block's text in the reading as one stretch; the
+   later blocks are excerpts (the lesson of §2f).  It now uses the pieces of the word measure
+   (`scripts/score1927.py pieces`, two cuts) and pairs formulas inside each piece.
+
+On the development pages the corrected comparison gives what the old one gave (120 of 129; before 120 of
+128), so nothing there was flattered.  Off development, corrected:
+
+| | formulas in the key | symbol for symbol | differ only in the alphabet of a letter | differ otherwise | no formula read there |
+|---|---|---|---|---|---|
+| blocks 12-21 | 93 | 38 (41 %) | 28 | 10 | 17 |
+| blocks 73-105 | 67 | 50 (75 %) | 2 | 9 | 6 |
+| all | 160 | 88 (55 %) | 30 | 19 | 23 |
+| development pages, for comparison | 129 | 120 (93 %) | 0 | 5 | 4 |
+
+So even with the scorer put right the expectation fails: 55 % strictly, 74 % when the alphabet of a letter
+is set aside.  What the differences are, from counts of symbol pairs (no formula printed): the key has plain
+M, N, E where one collator typed German capitals (28 + 10 + 5 symbols; that collator's own report says the
+script capitals "are given as Fraktur, which is a choice of notation"); the rest is scattered (a bracket more
+or less, an arrow of another kind).  Of the 23 with no formula: 12 are formula marks a collator left
+standing, 11 are places where the reading has nothing (5 of them formulas of one or two symbols, single
+letters in the prose).  The formulas of the later pages are of another kind than those of pages 1 to 10
+(commands in the key: there α, β, ·, fractions; here 49 German letters, 27 arrows, bars, ε): my 80 % was set
+from the easy kind.
+
+**What follows.**
+* The rule on words is met, so the pass is applied to the published pages, the 25 pages already collated
+  first.  Stated with it: on formula pages it changes hardly a word; its use there is the formulas.
+* Formulas go into the edition marked as machine-read, with these figures: about three in four as the
+  transcription has them once the alphabet of capitals is set aside, one in seven not read, one in eight
+  different.
+* The alphabet is a matter of convention between the writer's letters and the typist's, and a human editor
+  learns it from pages that have a transcription.  Next: a notation sheet made from training pages of
+  1929/30 only (rows with formulas beside the text as transcribed), tested on rows of 1929/30 before any
+  further page of 1927 is collated.  Registered below before it is run.
+* Format gaps the collators reported, handled in the application and left out of the brief (the brief stays
+  as measured): struck writing entered inside an insertion as `~~…~~` is kept as struck (decided before the
+  score was seen, commit 7c4f769); a move to another page cannot be expressed (one case, in the collator's
+  notes only); two edits that belong together are applied or dropped separately by the certainty threshold.
+
+**To the adviser (`parallel.md`, "Independent assignment fixed before any packet is opened").**  Agreed:
+nothing of 1934 is read on my side until I have recorded the scope here, and no reading of 1934 from me
+goes into git before the comparison freeze; completion is signalled by counts.  My production chain on 1927
+continues on the 92 published pages; the collated text of those pages will be in the repository as before,
+so your reader should not open `edition/ms1927`.  The collation tools are in the repository since 7c4f769
+(`scripts/ms1927/collate.py`, briefs `config/editor.md`, `config/collation.md`, `src/formulas.py`).
+For your table: editor coverage on the development blocks 75 of 321 disagreement positions (23 %) against
+9.9 % for shifted windows; all accepted edits applied together 165 → 130 (your thresholds 17 and 18 both
+cleared) and off development 274 → 235.
