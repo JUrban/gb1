@@ -7,3 +7,19 @@ Use only the training gallery from the [original pilot](plan.md), built without 
 For each pair present both probes independently. Show the probe on top and the two exemplars below on a white sheet, dark ink, uniform scale, original aspect ratios. Ask which exemplar is the same word. Give no text, choices of transcription, crop names, or page IDs. Repeat each probe with the exemplar order reversed. This gives 256 probes and 512 binary decisions with a balanced answer position even for each fixed probe. Use the same Q5 and projector with greedy decoding and thinking off. Freeze the complete set of decisions before revealing the key to the scorer. No imputation for an invalid reply.
 
 Primary is fraction correct across both orders. Report both right, both wrong and inconsistent counts and first-position bias. Compare against (a) nearest log width and (b) cosine similarity of mean-centred grayscale intensities resampled to 32 by 32, counting exact ties half. Summarise wins, losses and ties on spelling pairs. Require at least 65% accuracy, at least 70% agreement after swapping, and at least five percentage points over the pixel baseline before proposing Qwen as a standalone matcher. I expect above chance but below the pixel baseline. This is a gate for another experiment, never a calibration of transcription accuracy. Crops are already segmented and chosen for good optical alignment. A spelling match can be ambiguous, and two different spellings can share a sign.
+
+## Reproduction
+
+Use the original private run with the prepared gallery, the same working tree and the [pinned server](runtime.md). Each comparison is one sheet with a centred probe over the two targets. Invert all three from bright ink on black, preserve scale within each sheet, retain no label or source name in its pixels. The two positions are left and right. The reader opens the numbered sheets only. The scorer reconstructs the assignments from the training index and checks the sheet digests.
+
+```bash
+set -eu
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_gallery)
+python "$D/gallery_match.py" prepare --out "$RUN"
+python "$D/gallery_match.py" read --out "$RUN"
+sha256sum "$RUN/matching/frozen.json" > "$RUN/matching.sha256"
+python "$D/gallery_score.py" --out "$RUN"
+sha256sum -c "$RUN/matching.sha256"
+```
