@@ -45,3 +45,25 @@ pass and our full local transfer have yet to finish.
 
 Until then a roster and aggregate counts suffice. No candidate
 letters, row crops or draft transcriptions in the shared thread.
+
+## Public inventory check
+
+[Check](addendum.py) · [Tests](test_addendum.py)
+
+At 44a71e1 the public 131-entry checksum section
+was byte-identical to d3de090. The 82-entry addendum has exactly
+the same **61** collated list names. Fifty-five list hashes are
+unchanged and six differ. A differing list can record a judgment
+without changing any printed text. The other 21 entries cover
+sixteen question and reference files, three answer tables, a key
+and the public provenance. The digest of the provenance matches
+the entry, and the reported model and brief match the recorded
+code commit. The totals reconcile to eight questions, 38 rows
+asked and one unasked. These checks cover the published metadata.
+Only the originating host can verify the private bytes.
+
+```bash
+cd advice/adviser/44-local-qwen
+python -B addendum.py
+python -B -m unittest -q test_freeze1934 test_addendum
+```
