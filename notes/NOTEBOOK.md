@@ -3121,3 +3121,36 @@ against A's figures of the fold run on the same rows (text pass, and text pass +
 beats A on the pilot pages; the decision for the edition's chain is made on B and C of the confirmation
 pages, not on the pilot.
 
+## The two witnesses and the look add up on the pilot pages; the eye on fresh pages (25 Dec, 02:05)
+
+Pilot pages (fold 0; 83 rows, 446 tokens, 436 words), chain C = recogniser + eye -> text pass -> look again
+(`config/look_again_eye.md`; one Opus reader, 79 tool calls, log clean, 236,000 tokens):
+
+| | as scored | punctuation ignored |
+|---|---|---|
+| A: recogniser -> text | 86 = 19.3 % | 67 = 15.4 % |
+| A: recogniser -> text -> look | 60 = 13.5 % | 40 = 9.2 % |
+| B: recogniser + eye -> text | 65 = 14.6 % | 42 = 9.6 % |
+| C: recogniser + eye -> text -> look | 54 = 12.1 % | 35 = 8.0 % |
+
+C against A's two passes: -1.35 points (bootstrap over the eight pages -2.39..-0.24); rows better 8, worse 3.
+Per page A/B/C: 3: 13/11/12, 4: 16/18/14, 5: 8/9/6, 24: 18/18/17, 26: 2/1/1, 27: 0/2/0, 28: 1/1/1,
+29: 2/5/3.  So they add up, but by little: the look already finds most of what the eye brings.  C costs
+about twice A per page (eye 40,000 + text 12,000 + look 30,000 tokens against 12,000 + 30,000).
+
+Confirmation pages (fold 2: 1, 2, 16, 17, 18, 41, 42, 43; 110 rows, 695 tokens, 682 words), first half:
+the eye alone.  Two Opus readers (64 and 79 tool calls, logs clean, 188,000 + 147,000 tokens = 42,000 a
+page), 170 rows read, 33 outlines left open.
+
+| | as scored | punctuation ignored | never-seen right |
+|---|---|---|---|
+| recogniser A1 + LM | 201 = 28.9 % | 180 = 26.4 % | 41.7 % |
+| eye alone | 153 = 22.0 % | 118 = 17.3 % | 66.1 % |
+| A: recogniser -> text | 121 = 17.4 % | 105 = 15.4 % | 71.3 % |
+| A: recogniser -> text -> look | 89 = 12.8 % | 72 = 10.6 % | |
+
+Every page better than the recogniser (words only, recogniser/eye: 21/14, 42/31, 10/8, 28/18, 5/1, 18/10,
+30/18, 26/18).  Both right 484, only recogniser 33, only eye 87, neither 78: a right word in at least one
+witness for 88.6 % (pilot 90.1 %).  The pilot's figure for the eye (17.4 %) is repeated on pages the arm had
+not touched (17.3 %).  The text pass with both witnesses on these pages is running; C follows.
+
