@@ -20,3 +20,6 @@ annotations/snap_*/
 .transkribus.env
 gbres1/*.zip
 faulhaber/
+
+# credentials for pushing (never commit)
+.git-credentials*
