@@ -7,3 +7,18 @@ Before scoring the first local image answers, register a negative control for th
 * Predict that at least half the confirmed spans still receive a confirmation on the wrong strip, and that aligned images save fewer than five errors versus the wrong strips. If no confirmations are emitted the first prediction is unevaluable. Persistence is evidence that the check can survive reassignment. It cannot prove the model ignored every image. Repeated outlines, text redundancy, conservative editing, different image sizes and nondeterminism can all matter.
 
 This test is distinct from the original question of whether an additional review improves the reading. The manual and production instructions should treat even a high-certainty reason as a proposal until verified.
+
+Run this only on a fresh output directory from the designated pilot, after freezing the original answers. The client first replays the original request hashes and answers offline. It reuses the same model alias and rendering environment, then asks the server about the reassigned strips. The synthetic tests exercise the permutation, duplicate handling, certainty cutoff and paired counts.
+
+```bash
+set -eu
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_foil)
+python "$D/foil.py" --out "$RUN"
+sha256sum "$RUN"/foil/answers/p*.json > "$RUN/foil.sha256"
+python "$D/foil_score.py" --out "$RUN"
+sha256sum -c "$RUN/foil.sha256"
+```
+
+The check diagnostic uses the original generated replies including proposals subsequently rejected by the validator. It excludes empty confirmed spans. The complete comparison includes all check fields, irrespective of JSON field order. The word error counts use the accepted readings. Once the [selector](followup-plan.md) has also run, `python "$D/summary.py" --out "$RUN"` reports counts, paired differences and timings for the original arms.
