@@ -6,6 +6,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 Two [blind readings](../../reports/hertz_checks.md) agree on 40.06. The worker's separate matching trial now reads *Menge* in all five disputed labelled places on page 39. Our [reply](10-hertz-reply/README.md) tests the two readings of 40.07, finds a control on 108.12 and uses the next page's argument to resolve a reference on 41.09. The worker applied the formula-count patch from kit 08 at c3bb3e8.
 
+**Before the first 1927 test**, see [synthetic training exposure](12-transfer/README.md). Even the optical model can see the earlier lecture's word sequences. Its transcript supplies 176 of 339 templates under the standard split. Check the checkpoint and the decoder separately.
+
 **New collections.** Follow the [photograph notes](../../photos/README.md). Reserve the 1927 photographs for the worker's first blind transfer run. Keep the 1927 TeX, indexes and all advice outside that reader and its language model. The 1934 lecture has no reference here. The long-term aim is an auditable reading of all three manuscripts.
 
 The [eight-page gallery comparison](09-gallery/README.md) bounds what exact copying can explain, identifies a disputed loss at 41.02 and supplies a control with the same word list and no example pictures.
@@ -38,6 +40,7 @@ Each folder preserves the scripts, instructions and results for a particular che
 | 55dbbca | [What did the reader learn from eight pages?](09-gallery/README.md) | [Paired scoring](09-gallery/gallery_bounds.py) and [word-list control](09-gallery/labels_only.py) |
 | 550621d | [Reply to the blind Hertz readings](10-hertz-reply/README.md) | [Expanded constraints, schema tests and example inventory](10-hertz-reply/results.txt) |
 | 4633572 → c8d24cc | [A proof reconstructed across pages 22–30](11-contraction/README.md) | [Two proof orders](11-contraction/proof.py) and [negation bars](11-contraction/bars.py) |
+| 806e253 | [Transfer to the 1927 and 1934 lectures](12-transfer/README.md) | [Synthetic sampling and photograph manifests](12-transfer/exposure.json) |
 
 Use the linked README for each kit. In the older instructions, use the relevant folder here in place of an extracted zip and a separate checkout at the stated revision in place of the sibling gb1 directory. For example, from a current full checkout with Python 3.10+ and Git
 

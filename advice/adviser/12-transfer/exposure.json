@@ -1,0 +1,50 @@
+{
+  "sampler": {
+    "source": "example recipe, not a checkpoint inspection",
+    "held_2930": [
+      25,
+      30,
+      45,
+      53,
+      64,
+      85,
+      89,
+      91,
+      113,
+      118
+    ],
+    "synth_probability": 0.35,
+    "bank_probability": 0.8,
+    "uses_external_units": null,
+    "bank_sequence_pool_2930": 163,
+    "bank_sequence_pool_1927": 176,
+    "pool_share_1927": 0.5191740412979351,
+    "bank_first_attempt_1927": 0.4153392330383481,
+    "batch_size": 24,
+    "expected_1927_first_attempts_per_step": 2.7910796460176988
+  },
+  "manifests": {
+    "PB-Lect29-30": {
+      "files": 68,
+      "orientation_tags": {
+        "1": 64,
+        "3": 4
+      }
+    },
+    "PB-Lect34LogKalk": {
+      "files": 33,
+      "orientation_tags": {
+        "1": 32,
+        "6": 1
+      }
+    },
+    "PB-Vorl1927": {
+      "files": 61,
+      "orientation_tags": {
+        "1": 49,
+        "3": 12
+      }
+    }
+  },
+  "unique_copy_hashes": 162
+}
