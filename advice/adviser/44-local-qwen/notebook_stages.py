@@ -38,7 +38,7 @@ def report(manifest, record):
     return result
 
 
-def example():
+def example(with_stops=True):
     """Simulate a folder with 63 positions and collation only on the 61 retained."""
     sys.path.insert(0, str(Path(__file__).resolve().parents[3]/"scripts"))
     import provenance
@@ -48,7 +48,9 @@ def example():
              for i, item in enumerate(manifest, 1)]
     with TemporaryDirectory() as d:
         (Path(d)/"pages.json").write_text(json.dumps(pages))
-        record = provenance.record(d, {}, {"name": "synthetic"}, "fixture", "2026-12-25")
+        stops = {manifest[i-1]["name"]: dict(stage="layout", why="fixture") for i in OMIT["alice_61"]}
+        facts = dict(last_stage=stops) if with_stops else {}
+        record = provenance.record(d, facts, {"name": "synthetic"}, "fixture", "2026-12-25")
     return report(manifest, record)
 
 
@@ -56,8 +58,9 @@ if __name__ == "__main__":
     p = ArgumentParser(description=__doc__)
     p.add_argument("--manifest", type=Path)
     p.add_argument("--provenance", type=Path)
+    p.add_argument("--omit-stops", action="store_true", help="synthetic control without last_stage facts")
     a = p.parse_args()
-    if bool(a.manifest) != bool(a.provenance):
+    if bool(a.manifest) != bool(a.provenance) or (a.manifest and a.omit_stops):
         p.error("provide both files, or neither to run the synthetic example")
-    counts = report(json.loads(a.manifest.read_bytes()), json.loads(a.provenance.read_bytes())) if a.manifest else example()
+    counts = report(json.loads(a.manifest.read_bytes()), json.loads(a.provenance.read_bytes())) if a.manifest else example(not a.omit_stops)
     print(json.dumps(counts, indent=2))

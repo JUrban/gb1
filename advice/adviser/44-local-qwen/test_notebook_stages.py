@@ -1,6 +1,6 @@
 """A count of 61 alone cannot detect a page swap."""
 import unittest
-from notebook_stages import BASE, report
+from notebook_stages import BASE, report, example
 
 
 class Stages(unittest.TestCase):
@@ -27,3 +27,12 @@ class Stages(unittest.TestCase):
         self.pages[0] = self.pages[1]
         with self.assertRaises(ValueError):
             self.check()
+
+    def test_explicit_stops(self):
+        old = example(with_stops=False)
+        revised = example()
+        for stage in ("text", "image"):
+            self.assertEqual(old[stage], dict(present=63, extra=2, absent=0))
+            self.assertEqual(revised[stage], dict(present=61, extra=0, absent=0))
+        for stage in (*BASE, "editor", "collation"):
+            self.assertEqual(old[stage], revised[stage])

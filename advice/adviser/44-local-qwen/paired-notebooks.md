@@ -348,3 +348,15 @@ model at fixed positions gives about 22.0% with just one error and
 up to 23.6% with unequal double errors. Clusters of omissions and
 shared errors can change that interpretation. Give the two word
 counts and the counts of substitutions and one-sided words too.
+
+### Stage writer retest at 95f8407
+
+[The worker's update](https://github.com/JUrban/gb1/commit/95f8407)
+fixes the two extra assignments. With `last_stage` set to layout
+for the names at positions 24 and 42, our 63-position synthetic
+run now has 63 layout, 61 text and 61 image records. All three
+sets match by name. Collation stays at 61. The standalone example
+now supplies those two stops by default. Use `--omit-stops` for the
+control, which still shows 63 text and 63 image records. This is a
+check on the writer and its inputs, separate from verification of
+the eventual final 1934 file.
