@@ -6999,3 +6999,93 @@ page file in the order of the page list (the writer's order), under a heading wi
 number and a link to the page file; 92 pages, about 16,600 tokens, the folder's note on top.  Nothing is
 read again or changed.  Not in it: links between the two runs (page 31 holds an insertion for page 21,
 which is not in the folder), and the pages 1 to 16, 20, 21, which have a transcription.
+
+## Stock-taking after the owner's question "this is still quite bad, right?" and plan H (17:12; nothing run yet)
+
+**The question.**  The owner does not accept "about one word in six wrong" as a result, asks what a human
+would do better, and whether I have used what the other worker found.  Fair: I reported the figure and
+stopped.  What I did since: read the other worker's index and handoff again, my own earlier agent reports
+(exam, sigel, eyes, written, units), and then, for the first time, **read the remaining disagreements
+of the finished chain word by word** on the development blocks of 1927 (blocks 1-10, run LAY,
+running text; `S/h2/anatomy.py`, `S/h2/classify.py`; cut measure with two cuts: 321 of 2,207 words).
+
+**What the 321 are (classes by rule, text only, no judgement of the ink):**
+
+| class | count | share | examples (reference → reading) |
+|---|---|---|---|
+| ending or umlaut only | 72 | 22 % | jede→jeder, ihre→ihrem, ganze→ganzen, kein→keine, diesen→diesem, bräuchte→brauchte |
+| one is part of the other: compounds, spacing, typing slips of the reference | 28 | 9 % | vonaxiomen→axiomen, dengrössen→grössen, taktgefühl→(takt) gefühl, dass→sodass |
+| runs of three or more missing words | 46 | 14 % | a list of contents in another order, two clauses the reading lacks |
+| runs of three or more extra words | 24 | 7 % | marginal notes the transcription leaves out |
+| single missing / extra word | 66 | 21 % | many beside a compound written in two parts, or a word moved |
+| two different words | 85 | 26 % | lernheit→orientierung, verhältheit→vergleich, erwischt→erwuchs, einzurahmen→anzuregen, kennen→ahnen, wertig→berechtigt; but also kam→kommt, immer→stets, liegt→ist |
+
+Three things I had not seen while I looked only at totals:
+
+1. **The 1927 transcription is a working draft, not a finished edition.**  It has words that are not German
+   (*Lernheit*, *Verhältheit*, *stückelos*, *einzurahmen* for what the sentence needs as *anzuregen*), typing
+   slips (*vonaxiomen*, *andes*, *is*, *heist*), and it writes the bare word where the shorthand leaves the
+   ending out (*zu jede Zahl*, *mit ihre ganze Reichtum*); the TeX itself marks some of these with "?".
+   The readers of the chain write grammatical German.  So an unknown part of the "errors" is the reference,
+   and another part is a difference of convention (ending as written or as German needs it).  I have been
+   reporting distance to this draft as if it were the error of the reading.  How much of the 14.5 % is
+   misreading is not known; from the table it could be anywhere between about 3 % and 8 % of the words.
+2. **Nothing in the chain reads the formulas.**  Every formula is printed as ¤.  For a lecture on logic
+   that is the larger hole, and no word-error figure shows it.  Earlier checks on the 1929/30 pages showed
+   that an Opus reader reads formula rows symbol for symbol (pages 27, 40, 41).
+3. **No stage reads for sense.**  Rows like "schematisch Tat wir:" (published page 70) stand in the edition
+   although any reader of German sees that they cannot be right.  The other worker's whole line of work
+   (Hertz, the triples of 99, the recursion of 106) is exactly this: the argument says what must stand
+   there, the strokes decide.  My chain has the second half only.
+
+**What the earlier experiments already settled** (so that plan H does not repeat them): with the right word
+among eight candidates and a sheet of outlines an Opus judge picks it in 94 % (text alone 81 %), Sonnet 89 %:
+*judging is strong, proposing is weak*; certain context does not help the text reader; more recogniser
+training does not reach the end of the chain; votes over readers of the same kind add nothing; an image
+reader asked to "check" a given row confirms too easily.
+
+**Plan H.**  Four steps; each has a pilot on development material before anything is spent at scale.
+Readers are Opus agents in folders of their own, as before; no GPU; the 1927 answer key, the TeX and the
+advice folder are in no reader's folder.
+
+*H1. Who is right where reading and reference differ?*  (measurement; also the test of a judge stage.)
+Items: every substitution of the table on blocks 1-10 (185).  A judge gets the row strip with its
+neighbours, the sentence with the place marked, the two words in shuffled order without saying whose they
+are, labelled outlines of each word from the 1929/30 gallery where there are any, and answers: first,
+second, the ink does not decide (endings), neither (with its own reading), cannot find the place.
+Controls mixed in, same form: (a) 40 places of the 1929/30 development pages (30, 53, 89, 118) where the
+rehearsal chain differs from the published-quality transcription; (b) 30 places where reading and reference agree,
+paired with the recogniser's strongest other word.  Expectation: controls (a) transcription chosen in at
+least 80 % of the decided ones, (b) the agreed word in at least 90 %.  *Rule:* below 70 % on (a) the judge
+is no instrument and H1 gives no estimate.  If it holds: the share of the 185 where the judge sides with the
+reading, with the reference, with neither, gives the first estimate of the true misreading rate, and
+every place where the judge sides with the reading goes into `notes/transcription_doubts.md` (the
+transcription is not touched).  My guess, written before the run: of the 85 "two different words" the
+judge sides with the reference in 35-55, with the reading in 20-35; of the 72 endings "the ink does not
+decide" in at least 30.
+
+*H2. Formulas.*  The image reader's brief gets a section: write each ¤ and each formula row as it stands,
+in plain TeX.  Pilot on 1927 pages 4-10 (formulas of the TeX as key, compared symbol by symbol after
+normalising; scorer to be written and tested on the three 1929/30 control pages first).
+Expectation: at least 70 % of the formulas of a block found with every symbol right; if under 50 %, a
+separate formula reader with enlarged crops is tried before anything is published.
+
+*H3. An editor's pass.*  A reader with the whole running text of a notebook (17,000 words fit in one
+context) lists the places where the German or the mathematics does not hold, each with what it expects
+and why; no word is changed on that ground alone (HANDOFF: context ranks, it does not replace sign
+evidence).  Each listed place then goes to an image judge as in H1, the editor's candidates shuffled among
+the current word and one distractor.  Pilot on pages 1-11 (development): how many of the listed places are
+real disagreements with the reference, how many of the 85 are listed, how often the reference's word is
+among the candidates.  Expectation: precision at least 50 %, recall of the 85 at least 30 %.
+
+*H4. If H1 shows the judge decides:* a judge stage for every word the chain marks M or lower, candidates
+from the text reader (asked for alternatives), the recogniser's lists and the editor.  Design after H1.
+
+After the pilots: the edition of 1927 is redone with what held, and the 1934 manuscript (63 pages, no
+transcription, mostly formulas) is read with it.  Cost of the three pilots: about 1.5-2M Opus tokens.
+
+**Taken from the other worker for this plan:** prediction from the argument before looking (their folders 07,
+11, 35, 36), "count omitted lines, wrong placement, struck text, expansions and ordinary substitutions
+separately" (handoff, highest-value follow-up), "a mathematically sound replacement can erase a writer's
+mistake" (so the editor proposes and the ink decides), and their warning that the cut measure hides
+invented stretches (so H1 counts by item, not by block score).
