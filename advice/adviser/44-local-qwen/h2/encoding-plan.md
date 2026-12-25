@@ -22,3 +22,7 @@ for dir in "$H2" "$H2-at" "$H2-large"; do
     sha256sum -c "$dir/answers.sha256"
 done
 ```
+
+## Protocol exception during B, before scoring either new arm
+
+The reader stopped on shuffled strip 33 because two of the seven returned array elements were blank strings. The request produced a syntactically valid reply and was cached before validation. Keep the reply as supplied. Resume from that cache with **no regeneration**. Retain all blank entries, count and disclose them and score each empty token sequence as one unmatchable symbol. Thus a blank entry can incur a replacement or extra expression, never a match. Keep other schema checks and reject blank references. This conservative exception is applied uniformly on replay. The first run had no such entries. Reader times for a resumed run exclude the first attempt unless listed separately.

@@ -52,8 +52,11 @@ def align(ref, hyp):
     return Counter(exact=-m, replaced=r, missing=d, extra=x)
 
 
-def compare(expected, observed):
+def compare(expected, observed, count_invalid=False):
     sequences = [[tokens(x) for x in group] for group in (expected, observed)]
+    if count_invalid:
+        # Unique unmatchable token. Never turn a malformed response into a free omission.
+        sequences[1] = [item if item else (object(),) for item in sequences[1]]
     if not all(item for group in sequences for item in group):
         raise ValueError("Empty mathematical stretch")
     ref, hyp = sequences

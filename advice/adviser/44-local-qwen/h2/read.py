@@ -102,7 +102,7 @@ def study(data, dest, arm):
                 save_new(marker, {"retry": digest})
         values = reply["expressions"]
         if set(reply) != {"expressions"} or not isinstance(values, list) or not all(
-                isinstance(s, str) and s.strip() for s in values):
+                isinstance(s, str) for s in values):
             raise ValueError(f"Malformed expression list on strip {num}")
         return dict(page=p, row=i, digest=digest, call=ask.calls[0], expressions=restore(values, arm), arm=arm)
 

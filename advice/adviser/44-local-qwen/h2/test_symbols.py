@@ -74,3 +74,11 @@ class Encoding(unittest.TestCase):
                 self.assertEqual(im.height, round(150*expected/width))
         self.assertEqual(restore(["@bar{X}@seq Y"], "at"), [r"\bar{X}\seq Y"])
         self.assertEqual(restore(["@bar{X}"], "original"), ["@bar{X}"])
+
+
+class Malformed(unittest.TestCase):
+    def test_blank_output_costs_an_error(self):
+        result = compare(["X", "Y"], ["X", "", "Y", "  "], count_invalid=True)
+        self.assertEqual((result["exact"], result["edits"], result["extra"]), (2, 2, 2))
+        with self.assertRaises(ValueError):
+            compare([""], [""], count_invalid=True)

@@ -7,7 +7,7 @@ from pathlib import Path
 import re
 
 from read import PAGES, decode, names, image, restore
-from symbols import compare
+from symbols import compare, tokens
 
 ROOT = Path(__file__).resolve().parents[4]
 
@@ -74,7 +74,7 @@ def summary(rows, refs):
             unlabelled += 1
             continue
         kind, conf, expected, clean = refs[key]
-        measured = compare(expected, row["expressions"])
+        measured = compare(expected, row["expressions"], count_invalid=True)
         labels = ["all", "kind_" + kind, "confidence_" + conf, "page_" + str(key[0])]
         labels.append("clean_boundary" if clean else "unclear_boundary")
         if kind == "F" and conf == "H":
@@ -90,6 +90,9 @@ def evaluate(data, run):
     rows = verify(data, run)
     refs = references(ROOT / "annotations/formulas")
     result = summary(rows, refs)
+    result["invalid_expressions"] = sum(not tokens(s) for r in rows for s in r["expressions"])
+    result["invalid_on_scored_rows"] = sum(not tokens(s) for r in rows
+                                           if (r["page"], r["row"]) in refs for s in r["expressions"])
     result["nonprinting_expressions"] = sum(not s.isprintable() for r in rows
                                            if (r["page"], r["row"]) in refs for s in r["expressions"])
     result["retries"] = len(list((run / "retries").glob("*.json")))
