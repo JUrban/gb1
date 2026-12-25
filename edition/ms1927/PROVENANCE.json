@@ -74,9 +74,9 @@
    },
    {
     "id": "letters_third",
-    "what": "where the first and the second reading of the formulas have different letters at three or more places of one page, a judge is shown the rows with the letter blanked, the two candidates without whose they are, and rows of other pages where both readers typed each; a letter is taken over when four fifths of the rows go to one candidate at certainty 60 or more, and a formula that then differs in nothing else is printed plain",
+    "what": "where the first and the second reading of the formulas have different letters at three or more places of one page, a judge is shown the photographs of the rows and nothing typed about them (config/letter_judge_blind.md), the two candidates without whose they are, and rows of other pages where both readers typed each; only rows are asked in which neither letter stands at another place; a letter is taken over when four fifths of the rows go to one candidate at certainty 60 or more, and then only in the rows that went to it; a formula that then differs in nothing else is printed plain",
     "model": "claude-opus-5-6",
-    "brief": "config/letter_judge.md",
+    "brief": "config/letter_judge_blind.md",
     "questions_per_judge": 3,
     "by": "scripts/ms1927/letters.py",
     "since": "gb1 chain v3"
@@ -87,7 +87,7 @@
    "gb1 chain v3": "v2 and stage 10, the third look at single letters (25 December 2026, H15 in notes/NOTEBOOK.md). Nothing in stages 1 to 9 changed."
   }
  },
- "code_commit": "8b9c9e3d008d7115ff8e4e2212dbb761510637fe",
+ "code_commit": "2974fafcd634322f98cd074257a2a60999092fcd",
  "written": "2026-12-25",
  "results": "edition/ms1927: machine reading of 92 pages of the 1927 notebook that have no transcription",
  "source": "photos/PB-Vorl1927 (metadata-free copies of the photographs)",
@@ -156,8 +156,8 @@
     },
     "letters_third": {
      "readers": 4,
-     "tokens": 220400,
-     "note": "eleven questions on eight pages; the test of the stage on planted questions (four judges, 253,699 tokens) is not counted here"
+     "tokens": 213712,
+     "note": "ten questions on eight pages, the judge not shown the typed row; not counted here: the tests on planted questions (eight readers, 482,329 tokens) and a first round in which the typed row was shown (four judges, 220,400 tokens; kept in annotations/ms1927/letters_round1, not applied)"
     }
    }
   }
@@ -1812,8 +1812,8 @@
     "by": "claude-sonnet-5-6",
     "compared": 24,
     "same": 10,
-    "doubtful": 5,
-    "settled_by_third_look": 9
+    "doubtful": 6,
+    "settled_by_third_look": 8
    }
   },
   {
@@ -1933,8 +1933,8 @@
     "by": "claude-sonnet-5-6",
     "compared": 12,
     "same": 6,
-    "doubtful": 1,
-    "settled_by_third_look": 5
+    "doubtful": 4,
+    "settled_by_third_look": 2
    }
   },
   {
@@ -2029,8 +2029,8 @@
     "by": "claude-sonnet-5-6",
     "compared": 20,
     "same": 11,
-    "doubtful": 0,
-    "settled_by_third_look": 9
+    "doubtful": 1,
+    "settled_by_third_look": 8
    }
   }
  ]
