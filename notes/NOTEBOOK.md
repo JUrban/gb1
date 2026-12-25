@@ -5785,3 +5785,30 @@ Struck words removed: 301 (TL) and 288 (XL).  As read, without the record: 548 a
   it is done, but no reader tokens go into testing recogniser variants downstream unless one of them
   is ahead by much more than X1.  The image pass of the complete chain runs on arm C's text pass,
   the chain that needs nothing from the notebook.
+
+## Plan: the image pass on the nine later pages, the chain in its new order run to the end (10:21; nothing run yet)
+
+**Why.**  The order adopted at 08:20 (layout record, text pass in the writer's order, image pass,
+apply) has been run and scored up to the text pass.  The image pass, the dearest step, has so far
+only been run on pages 1-11 and in the old order.  Before the chain is used on pages without a
+transcription its last step has to be measured where it was not developed, and the program has to be
+run through once as shipped.
+
+**Run.**  Run folder `data/ms1927/C10_TL2` (arm C's first reading; the layout record of
+`S/layout_all` carried; text pass in the writer's order, the answers of 08:05).  `pipeline.py passes
+look --gallery data/ms1927/gallery` has built the material: 9 pages, 244 rows, 52 sheets; the
+instruction file is byte for byte that of the first image pass (06:44), the gallery the same 2,270
+outlines from 1929/30 only.  Three Opus readers on a scratch copy away from the answer key, pages
+010-012, 013-015 and 016, 020, 021 (80, 80 and 84 rows), with the brief of the first image pass word
+for word (pages and folder names changed).  Then `passes apply` and the scorer.  Nothing is tuned.
+
+**Score.**  Blocks 12, 13, 14, 16, 20, 21 (1,112 words) with the layout record applied: text pass
+329 / 207, struck words removed 301; as read 548.  Block 10 beside them (text pass 51; these two
+pages were development pages of the layout step and had an image pass before: 44).
+
+**Expectation.**  On pages 1-10 the image pass took 16 % off the errors as read and 25 % with the
+layout record.  Here: 12 to 22 % with the record, **257 to 290** on the six blocks; as read 470 to
+510.  New words gain less than known ones, as on pages 1-10 (entry of 09:56).
+**Also fixed now:** the rule "top third of the rows by expected errors plus the rows of one or two
+words" (10:06, developed on pages 1-11) is simulated on these pages afterwards; it should keep 75 to
+95 % of the gain for 50 to 65 % of the words.  Cost: about 490k reader tokens (2k a row as before).
