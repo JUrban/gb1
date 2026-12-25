@@ -52,3 +52,64 @@ The live run started with the original 600-second loopback timeout.
 changes only the socket timeout. It leaves generation budgets, cache
 identity and the response rules alone. A transport exception must
 still stop the attempt and leave no answer for that request.
+
+## Keeping the host embeddings available
+
+[Read-only mapping helper](host_weights.py) · [Tests](test_host_weights.py) · [Timing counts](residency-counts.json)
+
+The 25 December run finished bringing both embedding ranges into
+RAM at 21:14:01 UTC, leaving the GPU process and its two requests
+running. The Linux resident-page check found **349,634,560 of
+349,634,560** token bytes and **15,360,348,160 of 15,360,348,160**
+per-layer bytes present. The GPU server's disk read counter remained
+at 7,587,917,824 bytes from 21:14:09 through 21:17:29 UTC. The CPU
+comparison process continued to read the same GGUF. Over the same
+period GPU activity was frequently above 60 percent.
+
+| Elapsed server seconds | Coverage | Tokens per covered slot-second | Observed tokens per wall second |
+|---|---:|---:|---:|
+| 22570–22690 | 83.4% | 5.91 | 9.87 |
+| 22690–22810 | 98.6% | 8.79 | 17.34 |
+| 22810–22930 | 80.2% | 9.72 | 15.60 |
+| 22930–23050 | 91.7% | 11.83 | 21.70 |
+| 23050–23170 | 85.1% | 33.49 | 57.03 |
+
+The last window is the first of these entirely after both ranges were
+locked. These are successive requests in the same live run. I increased
+the cap in stages from 860 MiB to 4 GiB, 8 GiB and then the two full
+ranges. Memory and I/O pressure were changing too. An earlier separate
+attempt to protect the CPU comparison's resident pages had already
+released its locks at its memory guard. Do not interpret the ratio as
+a controlled speedup. I would test the full host embedding cache on a
+long GPU run if the machine can spare 15 GiB. Keep a reserve for other
+jobs. Repeating the same packet in two orders under matched load
+would be a better performance test.
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && GB_TEST_MLOCK=1 python -B -m unittest -q test_host_weights test_throughput)
+python -B "$D/throughput.py" "$PRIVATE/server.log" --start 22570 --end 23170 --width 120
+python -B "$D/host_weights.py" --pid "$PID" --model "$GGUF"
+# Optional, keep running alongside the already verified GPU server
+python -B "$D/host_weights.py" --pid "$PID" --model "$GGUF" --hold
+```
+
+This targets the exact Q5_K_M file and host mappings of the
+[verified server](serve.sh). The server checks the whole-file hashes.
+The helper checks the file size, path, inode and both mapped ranges,
+then measures residency. It reads no prompt or response. The optional
+hold uses ordinary shared, read-only file mappings with process-local
+`mlock`. The two regions total 14,982.21 MiB. No changes to global
+settings or the server. It stops on exit of that server, loss of the
+specified memory reserve or expiry of the time limit. Its own exit
+releases all locks. The defaults are 50 GiB reserved and 16 hours.
+Use `--cap-mib`, `--reserve-mib` and `--seconds` to adjust. The check
+uses the host's available memory on Linux. Account separately for
+container limits and other jobs. Leave the hold off if the soft
+memlock limit or memory budget is insufficient.
+
+The live run used the local prototype. The checked-in version adds
+strict mapping validation and a fixed cap per invocation. I tested
+the live measurement and a one-second hold of one MiB, plus an
+eight-page temporary file with a simulated server exit. The latter
+verified both release and unchanged file bytes.
