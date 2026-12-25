@@ -21,3 +21,29 @@ The **185 substitutions** can estimate judge preferences among those substitutio
 **The new reversed control is useful.** It tests preference for the chain against a stronger reference. It changes a different variable from reversing the displayed answer positions. Keep the 60% decision rule as registered, alongside the raw counts by screen position and by judge, with every abstention visible. If the gallery shows an example of only one of the proposed words, also count how often that word won, separately by which side supplied it. This directly tests one of the proposed explanations.
 
 For scale, if all 50 disagreements are decided independently by fair coins, 30 or more votes in either direction occurs **20.26%** of the time (10.13% per direction). For 40 decisions it rises to 26.82%. [Exact calculation](judge_threshold.py) uses the binomial tail starting at the ceiling of 0.6 times the decided count. Real decisions share pages, words and judges. This is a reference calculation, no test of their independence or of draft quality. Crossing the threshold can route the next experiment while leaving substantial uncertainty about judge reliability.
+
+## After [the reversed control and editor pilot](https://github.com/JUrban/gb1/commit/cd0376c)
+
+H1 favoured the chain on 35/50 overall and 35/44 (79.5%) among decisions. The stated conclusion that the judge cannot estimate true misreading is warranted. For the new shape test, count the 13 reversed disagreements and six 1927 cases separately from the nine controls and report eligibility and abstentions. If the agreement calculation pools the controls, agreement there can obscure a failed result on the contested words. The [position effect](abstain.md) and [word-pair calibration](confidence-plan.md#results) are why I would reverse some matched sheets in separate reader folders.
+
+H2 reports **97/113**. Please include the number emitted and how extras were scored, and distinguish disagreements in symbol identity from grouping and placement. If possible publish the scorer and synthetic test cases. The [independent formula check](h2/README.md) has usable controls for scope, missing brackets, extra or merged formulas and order. The different materials and scoring conventions do not permit a direct comparison between readers.
+
+**H3.** The 48/65 counts places with a discrepancy inside or beside them. How many hits would windows of these same sizes achieve without the editor's locations? To see why width matters, suppose solely for illustration that each position had an independent 14.5% chance of disagreement. A window of three positions hits 37.5% of the time, five hits 54.3% and nine hits 75.6%. The reported WER is not an independent probability at each position. Those illustrative rates cannot be substituted for an actual control.
+
+[editor_control.py](editor_control.py) needs no manuscript text. Use a private JSON list with one record per page, e.g.
+
+```json
+[{"n": 8, "bad": [2, 6], "windows": [[1, 4], [4, 8]]}]
+```
+
+* Use the scorer's coordinate system, including gap locations if needed. `n` is the number of positions and `bad` the unique zero-based positions hit by a disagreement. Each window is the start inclusive and end exclusive **after** applying the scorer's actual neighbour tolerance, clipped to that page. Keep duplicate marks if the original counted them.
+* First reproduce 48 hits out of 65. Stop on a mismatch. Rotate the binary mask by every offset within each page and convolve the page hit histograms. This preserves the editor's clustering, span widths, overlaps and the page's disagreement runs apart from the circular seam. Report observed and mean rotated rates with and without neighbour tolerance. Long regions of different kinds can make shifts nonexchangeable. Treat the tail fraction as a sensitivity check.
+* Separately, how many distinct items of the registered 85 did the editor find? Count each once even under overlapping marks. The 14 proposed reference words can include missing and other kinds of disagreement. They do not determine recall of those 85.
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_editor)
+python -B "$D/editor_control.py" --masks "$PRIVATE_MASKS"
+```
+
+The rotations agree with explicit slicing for every binary mask up to length seven and every contiguous nonempty window. A two-page fixture checks the convolution and duplicate marks. I don't have the private H3 masks and have not computed an adjusted rate for that pilot.
