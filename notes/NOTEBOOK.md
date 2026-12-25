@@ -9933,3 +9933,43 @@ for your condition without the target.  `MANIFEST.json` and the README certify t
 test or development page, no other notebook, no gallery outline from the target's own page).  Keys and
 my judges' answers stay with me, sha256 in the README, until your digest is in.  The doubts file and
 this notebook name some of the places with their words: a blind reader must get the folders only.
+
+## H19 step B on 1927: the controls fall short of the bar; no measure taken (25 Dec 2026, 23:56)
+
+Six Opus judges, 140 places of the held-back blocks (84 different, 16 part, 40 controls), outline and
+gallery only, 408,927 tokens; tool logs: outside paths none.  Counts only (`S/h19b_score.py`).
+
+| | true or chain's word | decoy or draft's | same, neither, lost |
+|---|---|---|---|
+| 40 controls | 31 | 7 | 2 |
+| 84 different | 64 | 10 | 10 |
+| 16 part | 12 | 3 | 1 |
+
+*Rule (written before the run):* under 85 % of the decided controls true means the form does not
+carry over to this notebook and no count is reported as a measure.  **31 of 38 is 82 %: not met.**
+*Expected* 90 %: wrong.  The tallies at the differences (the chain's word at 76 of the 89 decided, 85 %)
+stand above as what was observed and are used for nothing.
+
+What can be said of the failure from structure alone (no word looked at): the seven wrong controls are
+spread over places with and without gallery outlines of either word; none is among the ten true words
+of nine letters or more; the pages read in the first run have 11 of 15 right, the others 20 of 23.  By
+certainty: 12 to 1 at 90 and over, 8 to 2 at 75 to 89, 11 to 4 below.  The judge is less sure of
+itself here and less often right: another pen and paper, a gallery from the other manuscript, and a
+cut placed by a recogniser that never saw this notebook.
+
+Against the earlier verdicts at the same 100 places: where this judge chose the chain's word (76), the
+judges with photograph and typed row had chosen it at 72 and the text-only readers at 72; where it
+chose the draft's (13), they had chosen the draft's at 6 and at 2.  Three kinds of reader prefer the
+chain's word at 85 to 91 % of what they decide on this notebook, and none of them has passed a control
+that would let the share be read as the chain being right.
+
+*What would make it a measure (H19e, registered here):* the judge's two rates on this notebook, from
+planted pairs on the development blocks (1 to 10), where I may look: places where chain and draft agree
+on a word of a pair at which they differ elsewhere in those blocks, the other candidate being the
+pair's other word; 33 with the draft's kind of word true, 33 with the chain's kind; three Opus judges,
+about 200,000 tokens.  (On this notebook a place cannot be drawn from the draft alone: the draft has no
+rows, so the place is where the chain has the same word.)  *Expected:* 80 to 85 % in both directions.
+*Rule:* with s the share right when the chain's kind is true and c when the draft's kind is true, the
+share of the held-back differences at which the chain is right is (p + c - 1)/(s + c - 1), p = 76/89,
+reported with the interval that the three binomial errors give, and only if s + c is at least 1.5; if
+it is less, the judge cannot separate the two on this notebook and the question stays with a person.
