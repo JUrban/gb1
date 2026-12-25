@@ -14,7 +14,7 @@ import argparse, collections, glob, json, os, re, shutil, sys
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "src"))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from correct import load_answers
+from correct import CONTEXT_ONLY, load_answers
 
 ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 BANK = f"{ROOT}/data/wordbank_b4a"
@@ -58,6 +58,9 @@ def page_text(page, lines, ans, has_image, known=False):
         first = l.get("lm_text")
         if known and l.get("spec") == "T" and (l.get("text") or "").strip():
             out += [f"row {li:02d}", f"  known : {l['text']}", ""]
+            continue
+        if known and l.get("spec") in CONTEXT_ONLY:
+            out += [f"row {li:02d}", f"  {CONTEXT_ONLY[l['spec']]} : {(first or '').strip() or '¤'}", ""]
             continue
         if first is None or not (l.get("nbest") or first.strip()):
             out += [f"row {li:02d}   [not read by the recogniser]" + ("" if has_image(li) else "  (no image)"), ""]
@@ -117,7 +120,7 @@ def build(a, pages, readings, known):
         open(f"{a.out}/pages/p{p:03d}.txt", "w", encoding="utf-8").write(text)
         n_rows += n
         if known:                                   # the sheets show the rows to be read; known rows stay in rows/ as examples
-            skip = {int(l["line"]) for l in d["lines"] if l.get("spec") == "T" and (l.get("text") or "").strip()}
+            skip = {int(l["line"]) for l in d["lines"] if (l.get("spec") == "T" and (l.get("text") or "").strip()) or l.get("spec") in CONTEXT_ONLY}
             crops = [li for li in crops if li not in skip]
         for s in range(0, len(crops), a.per_sheet):
             part, ims = crops[s: s + a.per_sheet], []

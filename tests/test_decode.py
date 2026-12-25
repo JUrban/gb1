@@ -320,7 +320,7 @@ def test_corrector_in_the_edition():
          dict(line=3, spec="F", text="", lm_text=None)]
     text, n, k = correct.page_file(dict(blind=False, lines=L), 7, known=True)
     assert (n, k) == (1, 1) and "row 01\n  known : die menge ist leer" in text and "  raw   : di mnge sind" in text
-    assert "  alt 2 : die menge sind" in text and "row 03   [not read by the recogniser" in text
+    assert "  alt 2 : die menge sind" in text and "row 03\n  formula : ¤" in text      # a formula row: context, not read
     text, n, k = correct.page_file(dict(blind=True, lines=L), 7)
     assert (n, k) == (2, 0) and "known" not in text and "  raw   : die menge ist ler" in text       # blind: the reading, never the truth
     try:
@@ -383,6 +383,6 @@ def test_corrector_tools():
     assert correct_api.to_answer_files(good, [3, 4], {3: {"07"}, 4: {"00"}})[1] == []
     assert correct_api.to_answer_files(good, [3, 4], {3: {"08"}, 4: {"00"}})[1] == ["page 3: row 07 is not in the page file"]
     with tempfile.TemporaryDirectory() as t:
-        open(f"{t}/p.txt", "w").write("PAGE 003\n\nrow 00\n  raw   : x\n\nrow 12\n  first : y\n\nrow 13\n  known : z\n")
+        open(f"{t}/p.txt", "w").write("PAGE 003\n\nrow 00\n  raw   : x\n  first : x\n\nrow 12\n  first : y\n\nrow 13\n  known : z\n\nrow 14\n  formula : ¤\n")
         assert correct_api.page_rows(f"{t}/p.txt") == {"00", "12"}
     assert correct_api.SCHEMA["properties"]["pages"]["items"]["additionalProperties"] is False

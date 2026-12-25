@@ -11,6 +11,8 @@ was most probably written.
 `pNNN.txt` lists the rows of one page in order. Consecutive rows usually continue one another (a sentence runs
 over several rows); some rows are headings, marginal notes, page numbers or formulas only. For each row:
 
+- `formula :` and `other   :` a row that holds only a formula (`¤`), or no text at all (a page number,
+  a rule). It is shown so that you see where it stands. It is not read: do not list it in your answer.
 - `known :` some rows have already been transcribed by the editors of the notes. For such a row you get only
   this line: it is the text of the row and it is certain. It is your context. Do not change it and do not list
   the row in your answer. The other rows are the ones to read:

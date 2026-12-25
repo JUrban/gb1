@@ -30,6 +30,8 @@ images of this folder and to write or check your answer files; scripts and crops
     line: it is the text of the row and it is certain. Do not check it, do not change it and do not list it in
     your answer. It is your context, and its image (in `rows/`) shows how this writer writes exactly these
     words on this page: use it like the gallery.
+  - `formula :` and `other   :` a row that holds only a formula (`¤`), or no text at all (a page number,
+    a rule). It is shown so that you see where it stands. It is not read: do not list it in your answer.
 - `sheets/pNNN_rowsAA-BB.jpg`: the images of the rows of a page that are to be read (the `known` rows are not on
   the sheets), five to a sheet, each with its row number in red at the left. A strip is cut generously: ink of the row above or below can intrude at its upper or lower edge;
   the row meant runs through the middle of the strip.

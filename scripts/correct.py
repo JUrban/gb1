@@ -165,10 +165,14 @@ def reading_pages(folder, pages="all"):
     return [(p, f) for p, f in got if want is None or p in want]
 
 
+CONTEXT_ONLY = {"F": "formula", "X": "other  "}     # line kinds (src/edition/build.py) that the production pass does not read
+
+
 def page_file(d, page, known=False, n_alts=8):
     """Text of the page file of a reading (src/htr/read_pages.py).  With `known`, the rows the editors transcribed
     are shown with their transcription instead of the recogniser's reading; that needs a reading that is not blind
-    (a blind reading is the test of the method: its transcription must not reach the corrector).
+    (a blind reading is the test of the method: its transcription must not reach the corrector).  Rows that are
+    only a formula or are not text (page numbers, rules) are then shown as one line of context and not read.
     Returns (text, rows to read, rows known)."""
     assert not (known and d.get("blind")), "a blind reading must not show transcribed rows"
     out, n, k = [f"PAGE {page:03d}", ""], 0, 0
@@ -176,6 +180,9 @@ def page_file(d, page, known=False, n_alts=8):
         if known and l.get("spec") == "T" and (l.get("text") or "").strip():
             out += [f"row {int(l['line']):02d}", f"  known : {l['text']}", ""]
             k += 1
+            continue
+        if known and l.get("spec") in CONTEXT_ONLY:           # a formula row or a row that is not text: context only
+            out += [f"row {int(l['line']):02d}", f"  {CONTEXT_ONLY[l['spec']]} : {(l.get('lm_text') or '').strip() or '¤'}", ""]
             continue
         block, read = row_block(l, n_alts=n_alts)
         out += block

@@ -97,14 +97,15 @@ def build_request(group, instructions, examples=None):
 
 
 def page_rows(page_file):
-    """The two-digit row numbers a page file shows for reading (rows given as `known` are not to be answered)."""
+    """The two-digit row numbers a page file shows for reading (rows given as `known`, `formula` or `other`
+    are context and not to be answered)."""
     rows, cur = set(), None
     for line in open(page_file, encoding="utf-8"):
         m = re.match(r"row (\d+)\b", line)
         if m:
-            cur = f"{int(m.group(1)):02d}"; rows.add(cur)
-        elif cur and re.match(r"\s+known\s*:", line):
-            rows.discard(cur)
+            cur = f"{int(m.group(1)):02d}"
+        elif cur and re.match(r"\s+first\s*:", line):      # only a row with a reading can be answered
+            rows.add(cur)
     return rows
 
 
