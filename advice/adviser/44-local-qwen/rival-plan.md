@@ -61,3 +61,19 @@ Require at least four fewer errors than the unchanged draft, at least
 two fewer than the vote rule and more physical runs helped than harmed.
 The image arm must additionally beat text alone by at least two errors
 before a further test of the image is justified.
+
+## Frozen construction
+
+The [projection](rival.py) produced 170 top contests on 213 eligible
+rows. Taking up to three gives 301. There are 315 possible word positions
+with a supported rival. The [alignment test](test_rival.py) enumerated
+all paths through each of 961 synthetic pairs, then compared the union
+of the cheapest paths to the dynamic program position by position.
+All matched. No contest has been compared with its answer key yet.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_rival)
+python -B "$D/rival.py" --data "$DATA" --source "$NEXT" --out "$RIVAL"
+```
