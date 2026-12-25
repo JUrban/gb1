@@ -6742,3 +6742,44 @@ morning's); seven Opus readers, ten or eleven pages each (232 to 293 rows), laun
 has 24 readers where noon had 7: the run will come to about 7.3M tokens, above the 6.2 to 6.8M of the
 plan (my estimate went by the words of the first reading; the later pages have many rows of formulas
 with few words, and a reader's cost goes more by rows and pages than by words).
+
+## N79, text pass done; image readers started (14:14)
+
+Seven Opus readers, launched 14:06, all back by 14:11: **1,012,985 tokens** (157k, 152k, 156k, 153k,
+114k, 152k, 124k), 8 to 14 tool calls, every tool log clean.  72 answer files; 1,007 answered rows
+sorted back to their pages.  `passes look` made 386 sheets for 1,771 rows; its instruction file and
+the gallery are byte for byte this morning's.  A text-only result was applied and kept apart
+(`readings_text_only`) before any image answer existed.
+
+**Rows changed, reader by reader** (from `readings_text_only`, `S/n79/stage_stats.py text`):
+
+| reader | pages | rows | changed | rows with three or more words: changed |
+|---|---|---|---|---|
+| 1 | 39-47, 50 | 219 | 71 % | 151 of 183 = 83 % |
+| 2 | 51-59, leaf 52 | 238 | 70 % | 155 of 187 = 83 % |
+| 3 | 60-67, leaves 57, 60 | 242 | 65 % | 145 of 179 = 81 % |
+| 4 | 68-76, leaves 73, 76 | 241 | 69 % | 153 of 193 = 79 % |
+| 5 | 77-84, leaves 81, 84 | 249 | **36 %** | 75 of 108 = 69 % |
+| 6 | 85-93, leaf 92 | 233 | 69 % | 153 of 184 = 83 % |
+| 7 | 94-102, leaves 101, 105 | 277 | **38 %** | 88 of 120 = 73 % |
+| all | | 1,699 | 59.0 % | 920 of 1,154 = 79.7 % |
+
+(Page numbers in the table are positions of the page images; "leaf 52" is the leaf with the writer's
+page 52.)  **Expectation (55 to 75 % of the rows): met for the stage and for five readers, missed for
+readers 5 and 7.**  Their pages are the formula pages: more than half of their rows have fewer than three
+words (141 of 249, 157 of 277; the other readers 36 to 63 of about 240), and a row that is a formula
+has nothing to change.  The second column of percentages is a measure I add after seeing the result,
+not the one I set: on rows with words these two readers changed 69 and 73 %, the others 79 to 83 %.
+So they were not idle, and they were somewhat more reserved, on pages where words stand between
+formulas without a sentence around them.  By the rule a reader that changes almost nothing is not
+counted as read; that is not the case here, and I count the pages as read.  Readers 5 and 7 hold seven
+of the nine blind blocks (78, 81, 84 and 101, 104, 105; 85 is under the limit), so the score will show
+what their work is worth.
+
+The run's own figures after the text pass: 11,643 words, mean mark 0.855, 14.5 % predicted misread
+(first reading: 11,765 words, 0.769, 23.1 %).  The nine blind blocks, rows in the order of the row
+finder and nothing of the layout record applied: 341 → 278 errors of 711 (48.0 → 39.1 %), words not
+found 183 → 107.
+
+Image stage: 24 Opus readers of three pages in one shared copy (`S/n79/look`, own `work_X/` each);
+the first twelve launched 14:14, the others as these come back.
