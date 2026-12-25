@@ -4056,3 +4056,21 @@ misread.
 * The transcription writes compounds apart as the shorthand does ("vor zu führen"); a measure on characters
   without spaces would not count those.  Not added now: one measure change at a time, and this one would
   touch every figure.
+
+## Page 41: "folgendes Schema"; "das obige Schema" is the one of page 40 (04:48)
+
+Reviewer's editorial question.  Recomputed the valuation of 41.17-22: the rule of page 40 never leads from
+w to another value (0 of 125), the rule displayed on page 41 does (12 of 625), A -> (B -> A & B) is f at
+(a, b), the distributive laws fail at 6 of 125: his table reproduced, so the valuation argues against the
+rule of page 40 and "das obige Schema" points there.  The word pointing forward in 41.03 is "folgendes",
+not "vorliegendes": five earlier blind readings of the page agree, and two judges (42k tokens each) find
+the outline to be that of *folgendes* 56.08; both also say the transcription's only other "vorliegendes"
+(38.17) is the same outline.  41.02 "gelingt" in all five readings.  Three rows added to the checked doubts,
+a translator's note on the referent; `reports/hertz_checks.md` 2f.  Lead: 22.16 "Folgen" looks like a
+word in *vor-* to both judges.
+
+What made this cheap: the blind readings were already there.  **Every experiment on transcribed pages
+leaves blind readings that can be mined for places where several independent readers agree against the
+transcription**; the 57 confident disagreements of the chain (`substitutions.json`) are the same kind of
+list.  A systematic pass over them (two judges with labelled outlines per place, the recogniser's fold
+score of the two candidates as a third witness) is the next step for the transcribed text.

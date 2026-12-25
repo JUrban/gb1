@@ -303,7 +303,46 @@ three entries is the agreement of independent readings and, for the verb, the ju
 The three places are entered among the checked doubts and appear on the edition's pages 120, 121 and 124;
 the transcription and the chain's proposal are unchanged.
 
+## 2f. Page 41: "folgendes Schema", and which schema "das obige" is (25 Dec 2026)
+
+The reviewer's question (`advice/adviser/10-hertz-reply`): row 41.09 says "Aber das obige Schema genügt
+nicht", directly after a displayed schema has been used with success.  Which schema?
+
+**The computation, redone.**  The valuation of rows 41.17-22 (values w, f, a, b, c; w designated; x → x =
+f → x = w, otherwise x → y = y; w & x = x & x = x, f & x = f, two different of a, b, c give f; dually for ∨):
+
+| rule | premises w, conclusion not w |
+|---|---|
+| p. 40, rows 9-13: from X → B and X → C infer X → B & C | 0 of 125 |
+| p. 41, rows 4-6: from X → (Y → B) and X → (Y → C) infer X → (Y → B & C) | 12 of 625 |
+
+The formula A → (B → A & B) of row 41.08 has the value f for A = a, B = b; both distributive laws fail at
+6 of 125 places; modus ponens preserves w.  This is the reviewer's table, reproduced.  So the valuation
+shows that the distributive laws cannot be derived with the rule of page 40, and it does not fit the rule
+displayed on page 41: **"das obige Schema" is the schema of page 40**, and "dieses Schema" in row 10 the same.
+
+**The word that points forward, row 41.03.**  The transcription has "würde genügen vorliegendes Schema".
+Page 41 has been read blind five times in earlier experiments (image-only readers with the full, the
+eight-page, the two-page and the diary gallery; the chain on its fold): all five have "folgendes Schema".
+Two judges then got the row and 27 labelled outlines of 22 words in *folg-*, *vor-* and *lieg-* (different
+orders; told that a label can be wrong): for both the outline is the one labelled *folgendes* (56.08) and
+equally the one labelled *vorliegendes* (38.17), which they named as a label they would doubt: after the
+stem the *folg-* words have a wide round bowl and a small hook, the *vor-* words a short straight
+downstroke with a sharp angle.  42,000 tokens each; logs clean.
+
+With "folgendes" the passage reads: for the conjunction the following schema would suffice (rows 4-6);
+it yields II 3); but the above one (page 40) does not suffice, as the valuation shows.
+
+Entered among the checked doubts: 41.03 and 38.17 (the transcription's only other "vorliegendes": "hier
+vorliegendes System von unabhängige Axiome", before a displayed system), and 41.02 "gelangt" against the
+five readers' "gelingt" (no labelled example, so no judge).  The translation of page 41 has the
+referent as a translator's note.
+
+**A lead, not checked.**  Both judges also doubted the label of 22.16 "Folgen [der systematischen
+Anordnung]": by its shape the outline belongs to the *vor-* group.
+
 ## 3. Still to do
 
 * 124.03: the small word before *Ordnung*.
+* 22.16: the first word of the heading "Folgen der systematischen Anordnung" (see 2f).
 * 40.25 / 41.09 (the page turn) and 86-87 as one argument.
