@@ -42,7 +42,8 @@ with an `INSTRUCTIONS.md` that says what the reader gets and what answer file it
 |---|---|---|---|
 | `passes text` | `OUT/passes/text` | per row: the raw reading, the first reading, up to eight alternatives; the whole page as context | per row a strict correction (supported by the alternatives or the raw reading) and a best guess |
 | `passes look` | `OUT/passes/look` | the page text after the text pass; colour crops of the rows (sheets of five and single rows); a gallery of labelled outlines of the same hand | per row the final reading, each change with what was seen and a certainty |
-| `passes apply` | `OUT/readings_corrected`, `OUT/<page>.md` | - | - (merges the answers, attaches confidences from the passes' own calibration on folds, rewrites the reports) |
+| `passes layout` | `OUT/passes/layout` | each page whole, rows framed and numbered, the halves enlarged, the row strips; the current reading as numbered words | per page what is struck out, which rows or words are insertions or pieces of another row and where they are read, blocks for other pages, the writer's page number |
+| `passes apply` | `OUT/readings_corrected`, `OUT/readings_corrected_layout_*`, `OUT/<page>.md` | - | - (merges the answers, attaches confidences from the passes' own calibration on folds, applies the layout record, rewrites the reports) |
 
 Pages are numbered 001, 002, ... in the order of `OUT/pages.json`; `OUT/passes/pages.json` maps the numbers
 to the page names.  The gallery is made from a word bank of the hand
@@ -73,12 +74,15 @@ The text pass is the cheap stage and the one that reads new words; two separate 
 three to four errors in a thousand words.  Keeping the image pass only on the fifth of the rows where
 the text reader was least sure of a change gives a little over half of the image pass's gain.  What was
 tried to make the chain learn the notebook from its eleven transcribed pages and did not help: their text
-in the decoder, and a sheet of the recogniser's observed confusions for the text reader.  **Layout step** (`scripts/layout_pass.py make|apply RUN OUT`, instruction `config/layout.md`; not yet a
-`passes` step of `pipeline.py`).  A reader gets every page whole, with the rows framed and numbered and the
+in the decoder, and a sheet of the recogniser's observed confusions for the text reader.  **Layout step** (`pipeline.py passes layout --out OUT`, then `passes apply` again; instruction
+`config/layout.md`, code `scripts/layout_pass.py`; it can follow the reading passes or stand alone on the
+first readings).  A reader gets every page whole, with the rows framed and numbered and the
 current reading as numbered words, and records what is struck out, which rows or words are insertions and
 where they are to be read, which frames are pieces of another row's line, which blocks belong to another
-page, and the writer's page number.  `apply` writes the same words in three presentations
-(`SUB_layout_layers`: moved; `_nostruck`: struck words removed; `_survive`: both).  On 1927 it removes a
+page, and the writer's page number.  `apply` writes the same words in four presentations
+(`SUB_layout_layers`: moved; `_nostruck`: struck words removed; `_survive`: both; `_marked`: moved, struck words
+written ~~so~~) and adds a section "The page as written" to each page report.  The record is tied to the
+reading it was made for: `apply` warns when the rows have changed since.  On 1927 it removes a
 third of the chain's errors on the reworked pages and little on pages without insertions
 (`reports/ms1927.md`, section 2c).
 

@@ -13,6 +13,7 @@ OUT/answers/.  Pages are numbered by their position in RUN/pages.json, as in the
     PREFIX_layers   insertions put at their targets, nothing removed
     PREFIX_nostruck struck words removed, rows left where they stand
     PREFIX_survive  struck words removed and insertions put at their targets
+    PREFIX_marked   as layers, the struck words written ~~so~~ (for reports)
 (default PREFIX = SUB + "_layout").  Each row keeps its `layout` entry.  Entries the reader called unsure are
 kept in the record and not applied.  Moves reach across pages: an insertion whose target is another page (by the
 number the writer gave it, `page_number` in that page's answers) goes to the mark recorded there, or to that
@@ -33,6 +34,11 @@ def row_text(l):
     return l.get("lm_text", l.get("greedy", ""))
 
 
+def fingerprint(lines):
+    import hashlib
+    return hashlib.sha1("\n".join(f"{l['line']}|{row_text(l)}" for l in lines).encode("utf-8")).hexdigest()[:16]
+
+
 def chosen(run, a):
     names = [p["name"] for p in json.load(open(f"{run}/pages.json"))]
     num = {n: k for k, n in enumerate(names, 1)}
@@ -49,7 +55,7 @@ def make(a):
     font = ImageFont.load_default(size=44)
     for d in ("pages", "rows", "answers"):
         os.makedirs(f"{a.out}/{d}", exist_ok=True)
-    meta = {}
+    meta = {}; prints = {}
     for k, name in chosen(a.run, a):
         f = f"{a.run}/{a.sub}/{name}.json"
         if not os.path.exists(f):
@@ -79,11 +85,13 @@ def make(a):
         for tag, (u, v) in (("top", (0, int(0.56 * H))), ("bottom", (int(0.44 * H), H))):
             h = over.crop((0, u, W, v)); h.resize((int(W * s2), int((v - u) * s2))).save(f"{a.out}/pages/p{k:03d}_{tag}.jpg", quality=85)
         open(f"{a.out}/pages/p{k:03d}.txt", "w", encoding="utf-8").write("\n".join(txt) + "\n")
-        meta[f"{k:03d}"] = name
+        meta[f"{k:03d}"] = name; prints[name] = fingerprint(R["lines"])
     import shutil
     shutil.copyfile(f"{HERE}/config/layout.md", f"{a.out}/INSTRUCTIONS.md")
     old = json.load(open(f"{a.out}/pages.json")) if os.path.exists(f"{a.out}/pages.json") else {}
     old.update(meta); json.dump(old, open(f"{a.out}/pages.json", "w"), indent=1)
+    mf = json.load(open(f"{a.out}/made_from.json")) if os.path.exists(f"{a.out}/made_from.json") else dict(rows={})
+    mf["sub"] = a.sub; mf["rows"].update(prints); json.dump(mf, open(f"{a.out}/made_from.json", "w"), indent=1)
     print(f"layout step: {len(meta)} pages -> {a.out} (answers go to {a.out}/answers/pNNN.json)")
 
 
@@ -99,6 +107,7 @@ def _digits(x):
 def present_run(pages, struck, moves):
     """One presentation of a run.  pages: [dict(name, lines, rows (applied entries), marks, number, order)], in the run's
     order.  Returns ({name: {line: text}}, notes).  Words are removed (struck) or moved (insertions, pieces); none is changed.
+    struck="mark" keeps the struck words and writes them as ~~word~~.
     A move whose target row itself moves travels with that row (a block for page 12 that calls for a block from page 15).
     A move is left out, with a note, when its target does not exist, leads back to itself, or is another page that is
     not among `pages`."""
@@ -160,6 +169,12 @@ def present_run(pages, struck, moves):
                         whole[r] = mv
                 ins.setdefault(tgt, []).append((after, seq, mv)); seq += 1
 
+    def keep(k, x):
+        return struck == "mark" or x not in gone[k]
+
+    def word(k, x):
+        return f"~~{toks[k][x - 1]}~~" if struck == "mark" and x in gone[k] else toks[k][x - 1]
+
     def render(k):
         """Words of row k where they stand now, with everything that is to be read inside it."""
         pend = sorted(ins.get(k, []), key=lambda x: x[:2]); new = []
@@ -167,14 +182,14 @@ def present_run(pages, struck, moves):
             while pend and pend[0][0] <= upto:
                 mv = pend.pop(0)[2]
                 if mv["kind"] == "words":
-                    new.extend(toks[mv["src"]][x - 1] for x in mv["pos"] if x not in gone[mv["src"]])
+                    new.extend(word(mv["src"], x) for x in mv["pos"] if keep(mv["src"], x))
                 else:
                     for r in mv["rows"]:
                         new.extend(render(r))
         flush(0)
         for x, w in enumerate(toks[k], 1):
-            if x not in gone[k] and x not in taken[k]:
-                new.append(w)
+            if keep(k, x) and x not in taken[k]:
+                new.append(word(k, x))
             flush(x)
         flush(10 ** 7)
         return new
@@ -211,7 +226,12 @@ def apply(a):
         pages.append(dict(name=name, lines=R["lines"], rows=[e for e in rows if used(e)], marks=marks, number=(A or {}).get("page_number"), order=(A or {}).get("order")))
         raw[name] = (R, A, g, {e["row"]: e for e in rows})
     done = sum(A is not None for _, A, _, _ in raw.values())
-    for tag, (st, mv) in (("layers", (False, True)), ("nostruck", (True, False)), ("survive", (True, True))):
+    made = json.load(open(f"{a.out}/made_from.json")) if os.path.exists(f"{a.out}/made_from.json") else {}
+    stale = [P["name"] for P in pages if raw[P["name"]][1] is not None and P["name"] in made.get("rows", {})
+             and made["rows"][P["name"]] != fingerprint(P["lines"])]
+    if stale:
+        print(f"  ! the layout record of {len(stale)} pages was made for another reading of their rows; word positions may be off: {', '.join(stale[:6])}")
+    for tag, (st, mv) in (("layers", (False, True)), ("nostruck", (True, False)), ("survive", (True, True)), ("marked", ("mark", True))):
         texts, notes = present_run(pages, st, mv)
         os.makedirs(f"{a.run}/{pre}_{tag}", exist_ok=True)
         for P in pages:
@@ -231,7 +251,8 @@ def apply(a):
         if tag == "survive":
             for n in notes:
                 print("  note:", n)
-    print(f"layout answers for {done} of {len(pages)} pages; applied: {cnt} -> {a.run}/{pre}_layers|nostruck|survive")
+    print(f"layout answers for {done} of {len(pages)} pages; applied: {cnt} -> {a.run}/{pre}_layers|nostruck|survive|marked")
+    return done
 
 
 def main():

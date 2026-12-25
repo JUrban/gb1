@@ -166,6 +166,22 @@ def stage_report(man, out, translate=False, cal_path=None, sub="readings"):
                 dip, plain, alts = l.get("greedy", ""), "", ""
             text.append(plain)
             md.append(f"- **l{l['line']:02d}** {dip}  \n  <sub>optical only: `{l.get('greedy', '')}`" + (f"; {alts}" if alts else "") + "</sub>")
+        lp = f"{out}/{sub}_layout_marked/{m['name']}.json"
+        if os.path.exists(lp) and json.load(open(lp)).get("layout", {}).get("answers"):
+            L = json.load(open(lp, encoding="utf-8"))
+            def what(e):
+                t = e.get("target") or {}
+                where = (f"page {t['page']}" if t.get("page") is not None and t.get("row") is None else f"l{t.get('row', 0):02d} after word {t.get('after_word', 0)}")
+                bits = (["struck out" if e.get("struck") == "all" else "partly struck out"] if e.get("struck") else
+                        ["struck ink that the reading has no word for"] if e.get("struck") == [] else []) \
+                    + ([f"{e['role']}, read in {where}" if e.get("role") in ("insertion", "piece") else e["role"]] if e.get("role") else [])
+                return ", ".join(bits) + ("" if e.get("sure") in ("sure", "probable") else " (unsure: not applied)") + (f": {e['seen']}" if e.get("seen") else "")
+            md += ["", "## The page as written (layout step)\n",
+                   "A reader who looked at the whole page recorded what is struck out and what belongs where (`passes layout`, "
+                   "`config/layout.md`).  Below, the same words in the writer's order: insertions and pieces of lines at their place, "
+                   "struck words ~~so~~.  No word was changed; the confidence marks of the list above are not repeated here.\n"]
+            md += [f"- **l{l['line']:02d}** " + ((l.get('corrected') or {}).get('text') or "*(read elsewhere or empty)*").replace("~~ ~~", " ")
+                   + (f"  \n  <sub>{what(l['layout'])}</sub>" if l.get("layout") else "") for l in L["lines"]]
         german = "\n".join(t for t in text if t.strip())
         md += ["", "## Running German text (machine reading; unreliable words left out as ⟨…⟩)\n", german.replace("\n", " ") + "\n"]
         if tr is not None:
@@ -245,6 +261,30 @@ def stage_passes_look(man, out, gallery=None, per_sheet=5):
                      [int(k) for k in done], f"{out}/passes/readings", known=False)
 
 
+def stage_passes_layout(man, out):
+    """Material for the reader of the page layout (config/layout.md): OUT/passes/layout/{INSTRUCTIONS.md, pages, rows,
+    answers}.  That reader need not know the script: it records what is struck out, which rows or words are insertions
+    and where they are to be read, which frames are pieces of another row's line, and what belongs to another page.
+    Works from OUT/readings_corrected if the reading passes were applied, else from OUT/readings; `passes apply` must
+    be run again afterwards."""
+    import argparse as ap
+    sys.path.insert(0, os.path.join(HERE, "scripts"))
+    import layout_pass
+    sub = "readings_corrected" if os.path.isdir(f"{out}/readings_corrected") else "readings"
+    layout_pass.make(ap.Namespace(run=out, out=f"{out}/passes/layout", sub=sub, only=",".join(m["name"] for m in man), pages=None))
+
+
+def _apply_layout(out, sub):
+    """The layout record applied to OUT/SUB (scripts/layout_pass.py): OUT/SUB_layout_{layers,nostruck,survive,marked}."""
+    import argparse as ap
+    sys.path.insert(0, os.path.join(HERE, "scripts"))
+    import layout_pass
+    if not glob.glob(f"{out}/passes/layout/answers/p*.json"):
+        return False
+    layout_pass.apply(ap.Namespace(run=out, out=f"{out}/passes/layout", sub=sub, only=None, pages=None, to=None))
+    return True
+
+
 def stage_passes_apply(man, out, translate=False):
     """Readings with the passes' result (OUT/readings_corrected/<page>.json) and the page reports rewritten from them.
     With answers of both passes the image reader's text counts where it listed a row; with the text pass alone, that."""
@@ -254,7 +294,11 @@ def stage_passes_apply(man, out, translate=False):
     pages = stage_passes_prepare(man, out)
     d = f"{out}/passes"
     t, k2 = f"{d}/text/answers", f"{d}/look/answers"
-    assert glob.glob(f"{t}/p*.json"), f"no answers of the text pass in {t}"
+    if not glob.glob(f"{t}/p*.json"):                      # no reading pass: the layout record alone, on the first readings
+        assert _apply_layout(out, "readings"), f"no answers of the text pass in {t} and none of the layout step in {d}/layout/answers"
+        stage_report(man, out, translate, defaults()["calibration"], sub="readings")
+        print("reports rewritten from", f"{out}/readings", "with the layout record")
+        return
     if glob.glob(f"{k2}/p*.json"):
         look_again.apply(ap.Namespace(readings=f"{d}/readings", out=f"{d}/corrected", stage1=[t], stage2=[k2], pages="all",
                                       cal=f"{HERE}/config/look_again_calibration.json"))
@@ -264,8 +308,9 @@ def stage_passes_apply(man, out, translate=False):
     for k, name in pages.items():
         R = json.load(open(f"{d}/corrected/p{k}.json", encoding="utf-8"))
         json.dump(R, open(f"{out}/readings_corrected/{name}.json", "w", encoding="utf-8"), ensure_ascii=False)
+    lay = _apply_layout(out, "readings_corrected")
     stage_report(man, out, translate, defaults()["calibration"], sub="readings_corrected")
-    print("reports rewritten from", f"{out}/readings_corrected")
+    print("reports rewritten from", f"{out}/readings_corrected" + (" with the layout record" if lay else ""))
 
 
 def main():
@@ -292,10 +337,12 @@ def main():
     r.add_argument("--no-rescore", action="store_true", help="never re-rank (the default with the current recogniser)")
     q = sub.add_parser("passes", help="the two reading passes on readings made by `read` (reports/corrector.md)",
                        description="text: page files for a reader that sees only text.  look: sheets, rows and gallery for a reader that sees the "
-                                   "images; needs the text pass's answers.  apply: readings with the passes' result and the reports rewritten.  "
+                                   "images; needs the text pass's answers.  layout: whole pages with numbered rows for a reader who records "
+                                   "what is struck out and what belongs where (config/layout.md).  apply: readings with the passes' result and "
+                                   "the reports rewritten.  "
                                    "The readers are not part of this program: an agent with file access to the folder, or a person, writes the "
                                    "answer files that the folder's INSTRUCTIONS.md describes.")
-    q.add_argument("step", choices=["text", "look", "apply"])
+    q.add_argument("step", choices=["text", "look", "layout", "apply"])
     q.add_argument("--out", required=True, help="the output folder of `read`")
     q.add_argument("--gallery", help="look: folder of labelled outlines of this hand (scripts/look_again.py gallery)")
     q.add_argument("--per-sheet", type=int, default=5)
@@ -316,6 +363,8 @@ def main():
             stage_passes_text(man, a.out)
         elif a.step == "look":
             stage_passes_look(man, a.out, a.gallery, a.per_sheet)
+        elif a.step == "layout":
+            stage_passes_layout(man, a.out)
         else:
             stage_passes_apply(man, a.out, a.translate)
         return
