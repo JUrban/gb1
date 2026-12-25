@@ -3331,7 +3331,7 @@ has not been checked on untranscribed rows; the report names it as a limit.  A t
 on the bar in a history like `K+ | unchecked`: shown as `K+ → unchecked` now.
 
 The user asked for pushes after commits and supplied a credentials file in the project folder (ignored by
-git; the repository's local helper reads only that file).  `git push origin master` works since 02:35.
+git; the repository's local helper reads only that file).  `git push origin master` works since 02:30.
 
 Next in the direction of the user's question: the untrained reader on another hand (Faulhaber check pages
 with a gallery cut from a few other diary pages), which needs word crops for that hand first.
