@@ -2590,3 +2590,56 @@ decoder's confidence, "none of these" allowed; (3) cheaper judges on the same sh
 Code since the last entry: `train.py --aux2 SCHEME@LAYER` (second output layer for the written
 form while the top layer keeps the spelling), schemes definable in `config/schemes.json`,
 `--lr-mult`; 38 tests pass (commit dbb602f).
+
+## The read-ahead trial: an Opus reader halves the word errors on 20 blind lines (25 Dec, 00:19)
+
+Protocol and scorer of the fifth review's kit, unchanged. 20 lines (10 per fold, folds 0 and 1, chosen
+by the kit's fixed seed without regard to correctness), 147 reference tokens, A1's first reading has
+29 word errors; 12 letter words of the reference occur nowhere in A1's 20 readings. Readers: Opus
+agents, each with its own copy of its packet outside the project folder; one reader for the first
+attempt, then per fold one reader with the true next two rows and one with two rows of another page
+(same folder names in both), each going on to the look-again stage (A1's alternatives, the row
+again, a gallery of the writer's word images from that fold's training pages). All ten answer files
+were stored before anything was scored. The tool logs show that every reader opened only its own
+folder (and the permitted python for cropping).
+
+| stage | word errors | lines better / worse | words gained / lost | spellings outside A1's lists: proposed / right |
+|---|---|---|---|---|
+| A1, first reading | 29 (19.7 %) | | | |
+| first attempt (row, two rows before, A1's first and raw readings) | 20 | 7 / 1 | 6 / 0 | 4 / 4 |
+| + two rows of another page | 19 | 7 / 1 | 7 / 0 | 4 / 4 |
+| + the true next two rows | 17 | 8 / 0 | 8 / 0 | 5 / 5 |
+| look again, after other-page rows | 14 | 9 / 1 | 14 / 1 | 7 / 7 |
+| look again, after the true rows | **13 (8.8 %)** | 10 / 0 | 13 / 0 | **8 / 8 of 12** |
+
+What was corrected: zur verfügung (A1 dropped zur), jeder zahl (an insertion above the line), paare
+(A1: vor), wollen (alle), zwischenbeziehung (zwei beziehung), einen (können), können (a formula
+mark), syll (soll), stellt (stellen), vier (vor), ii (i). What stayed wrong: endings that the
+reference has and the ink does not show (bemerkungen, zugelassenen, jedes), and "zu enthalten hat".
+
+Reading: (1) the effect of the reader is large and clean - 10 lines better, none worse (sign test
+p = 0.002), and every one of the eight words it wrote that A1 had not offered is right; (2) the
+continuation itself adds little: true rows against other-page rows is 17 against 19 and 13 against
+14, which is nothing on 20 lines; (3) the look-again stage with the gallery adds as much as the
+first attempt. The limits are the review's own: 20 lines, one model as reader, readers kept apart by
+instruction only, and seven of the lines were already right.
+
+Together with the exam this changes the plan. The knowledge that lets a human read a word never
+seen before - German, the mathematics, what the sentence must say - is available in a large
+model, and A1's raw reading plus its alternatives carry enough of the ink for that knowledge to
+find the word. The earlier re-ranking with a local 8 B model gained 0.7 points; the difference is the
+strength of the model and the freedom to write a word outside the list.
+
+Running now, to see whether this holds at scale and what the cheapest form is:
+* whole fold 0 (28 pages, 186 scored lines, A1 327 errors) corrected from text alone - raw, first
+  and nine alternative readings of every row, page by page, no images - by three Opus and three
+  Sonnet agents; each change declared as alt / raw / ending / conjecture, rows given as "strict"
+  (sign-supported changes and grammatical endings) and "best" (conjectures included);
+  `S/pc/score.py` scores both, also behind an optical gate (the fold model's own CTC score of the
+  new row against the first reading), with a page bootstrap and recall of unseen words;
+* the exam sheets read by Sonnet and Haiku;
+* rank of the true word among all 64,418 lexicon words by ink alone (`S/judge/lex_rank.py`).
+
+Rule kept: context ranks sign-supported candidates, it does not replace sign evidence. In the
+trial every change had to name what is seen; in the text-only run "strict" needs support in the raw
+reading or an alternative, and the optical gate is the recogniser's check of the proposal.
