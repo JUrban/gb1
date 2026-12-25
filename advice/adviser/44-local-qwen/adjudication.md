@@ -125,3 +125,31 @@ uses ordinary unit-cost edits. A run is at least two consecutive
 deletions on the alignment path. Use identical tokenization and
 masking for both checks. Other tie-break rules may restrict this set
 further. The program reports counts only.
+
+### Actual resolution at 8ade37e
+
+Alice's [recount](https://github.com/JUrban/gb1/commit/8ade37e)
+resolves the question on one alignment. Grouping by reference adjacency
+gives 18 singles and 39 in runs. Grouping by the reading row of the
+preceding word joins a three-word run and a singleton on that row.
+Both groupings retain 57 deletions. The synthetic tie mechanism above
+is possible in general and was **not** the cause here.
+
+The nine reported categories sum to 228. The 57 key-only tokens divide
+into 25 recovered in place or with support for the chain's location,
+7 placed against the key, 5 read as other words, 5 missed, and 15
+without ink at the indicated place. The adverse total 19 + 5 + 7 = 31
+and sensitivity total 31 + 20 + 5 = 56 correspond to 1.71 and 3.09
+per hundred of the original 1,812. The group of 20 is the **17**
+ending disagreements and **3** other undecided words above. The
+five alternative readings are a separate question.
+
+It is useful to retain the raw decomposition alongside this table.
+Thirty-two key-only words found elsewhere in the reading can share
+a cause with some of the 29 chain-only words. Twenty-five credited
+locations plus 147 other favourable decisions, 31 adverse and 25
+unresolved exhaust the 228 *positions*. The counts do not imply
+228 independent physical events. A link from each recovered phrase
+to the corresponding reading positions would reveal how many of the
+two sides are paired. Re-scoring any revised reference remains a
+separate test.
