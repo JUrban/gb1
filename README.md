@@ -60,8 +60,11 @@ Working notes with every experiment, dead end and decision are in
   German and logic restores them: cross-validated word error 29.3 % → 19.4 % on three folds (3,247
   words, each page read by a model that never saw it; instructions fixed on the first fold, 28.7 % →
   19.6 % on the other two), and words the recogniser never met in training are right in 73 % instead
-  of 43 %.  No additional training data is involved.  Not yet in the edition; the test pages are
-  still unread by this chain.
+  of 43 %.  A second reader that checks the doubtful places against the row images, with a gallery of
+  this hand's known outlines, brings the folds to 15.1 %.  No additional training data is involved.
+  **The six test pages, read once with this chain fixed beforehand: 10.9 % word error, where the chain
+  of 23 Dec had 34.1 %** (new recogniser alone 23.4 %, text pass 13.4 %).  The test pages are easier
+  than the average page; the fold figure is the level to expect elsewhere.  Not yet in the edition.
 * The recogniser knows Bernays's vocabulary, not Gabelsberger's system: a word
   it has not met in the transcribed lines is right about one time in four.
   The machine readings are proposals for a reader who knows shorthand, not a

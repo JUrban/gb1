@@ -137,6 +137,26 @@ words, surplus words, struck-out ink, formula letters read as words), longhand (
 long technical words and short words with a sign of their own.  It does not decide endings, which the
 writer mostly leaves out, or pairs that share one sign in this hand (wird / werden, hat / haben, das / dass).
 
+## The test pages
+
+The six test pages had been read by nothing of the new chain.  The arm (A1 with the last checkpoint, the text
+pass and the image pass, all instructions unchanged) was written into the notebook and committed before the
+read; the read was made once and nothing was repaired.
+
+| six test pages, 99 lines, 778 tokens | word errors | never-seen words right |
+|---|---|---|
+| old chain: `b5_bank2`, lexicon + language model | 265 = 34.06 % | 26.7 % |
+| old chain, re-ranked by the local language model | 243 = 31.23 % | 27.9 % |
+| new recogniser A1, lexicon + language model | 182 = 23.39 % | 46.5 % |
+| + text pass (Opus, strict) | 104 = 13.37 % | 81.4 % |
+| + image pass (Opus) | **85 = 10.93 %** | 82.6 % |
+
+Every one of the six pages improves at both steps (image pass against text pass: −2.44 points, page bootstrap
+−3.51 … −1.41).  The four development pages in the same run: 30.00 % (old chain), 18.10 % (A1), 12.38 % (text),
+10.24 % (image).  The test pages are easier than the average page (A1: 23.4 % here, 29.3 % on the folds), so
+the level to expect on an arbitrary page is the fold figure of 15 %; the relative gain is the same (a factor
+of about one half on top of A1).  Answers: `reports/correct_a1_blind_v1.tar.gz`.
+
 ## Confidence of a corrected word
 
 `correct.py calibrate` and `look_again.py calibrate` give every token of the result a category and the share

@@ -2976,3 +2976,36 @@ of known signs in a new combination, and the recovery is done by knowledge of th
 never-seen words right 43 % -> 73 %) and by looking again with a hypothesis in mind (image pass: -> 79 %), which
 is how a human reader of this hand works.  A change of the recogniser's target is not where the gain is.
 
+## The test read: 34.1 % -> 10.9 % word error on the six test pages (25 Dec, 01:33)
+
+Run once, as written down in the entry of 01:10, nothing repaired.  Blind reading by A1 (last checkpoint) at
+01:22, one Opus text reader (10 pages, 211 rows), two Opus image readers (5 pages each); all three tool logs
+show no file outside the reader's folder.  The text reader set its `kind` labels by a helper script and gave
+one certainty per row instead of per word; that touches the labels, not the text, and stays as it is.
+Scores by `correct.py score-pages` (the same lines and the same word edit distance for every column).
+
+| six test pages, 99 lines, 778 tokens | word errors | never-seen words right |
+|---|---|---|
+| old chain: `b5_bank2`, lexicon + language model | 265 = 34.06 % | 26.7 % |
+| old chain, re-ranked by the local language model | 243 = 31.23 % | 27.9 % |
+| new recogniser A1, lexicon + language model | 182 = 23.39 % | 46.5 % |
+| + text pass (Opus, strict) | 104 = 13.37 % | 81.4 % |
+| + image pass (Opus) = **the arm** | **85 = 10.93 %** | 82.6 % |
+
+Arm against A1 alone: -12.47 points (page bootstrap over the six pages: -13.94..-10.20); image pass against
+text pass: -2.44 (-3.51..-1.41).  Per page (tokens; A1 -> text -> image): 25: 119; 12 -> 6 -> 4.  45: 138;
+38 -> 24 -> 19.  64: 133; 34 -> 17 -> 16.  85: 160; 37 -> 18 -> 16.  91: 101; 25 -> 14 -> 10.  113: 127; 36 -> 25 -> 20.
+Every page improves at both steps.
+
+The four development pages, same run (61 lines, 420 tokens): old chain 126 = 30.00 % (re-ranked 110 = 26.19 %);
+A1 76 = 18.10 %; text pass 52 = 12.38 %; image pass 43 = 10.24 %.
+
+How to read it.  The like-for-like figure against the old chain is 34.1 % -> 10.9 % on the same six pages: two
+thirds of the word errors are gone.  A third of that comes from the new recogniser (pre-trained on the diaries;
+34.1 -> 23.4), two thirds from the two readers with knowledge (23.4 -> 10.9), which use no training data at all.
+The test pages are easier than the average page (A1 has 23.4 % here and 29.3 % on the folds), so the level to
+expect on an arbitrary page is the fold figure, 15.1 %, not 10.9 %; the relative gain is the same in both
+(folds: 29.3 -> 15.1, a factor 0.52; test: 23.4 -> 10.9, a factor 0.47).
+
+The test pages are now spent.  Answers and score files: `reports/correct_a1_blind_v1.tar.gz`.
+
