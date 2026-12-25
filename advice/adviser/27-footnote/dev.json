@@ -1,0 +1,46 @@
+{
+  "counts": {
+    "ink": 417905,
+    "deleted": 31573,
+    "components": 5,
+    "wide": 2,
+    "pages": 1,
+    "removed_pages": 1,
+    "wide_pages": 1,
+    "flagged_pages": 1,
+    "flags": 2
+  },
+  "candidates": {
+    "3": {
+      "scale": 54.0,
+      "ink": 417905,
+      "deleted": 31573,
+      "components": 5,
+      "wide": 2,
+      "flags": [
+        {
+          "id": 1,
+          "box": [
+            0,
+            0,
+            2174,
+            112
+          ],
+          "span": 2174,
+          "ink": 19138
+        },
+        {
+          "id": 2,
+          "box": [
+            1130,
+            1347,
+            1043,
+            201
+          ],
+          "span": 1043,
+          "ink": 10534
+        }
+      ]
+    }
+  }
+}

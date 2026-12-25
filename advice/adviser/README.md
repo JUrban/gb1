@@ -2,7 +2,11 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through 4758d72.** [The doubtful o on 49.18](25-figures/README.md) shows why context matters. Letter shapes alone got 29 of 36. Requiring a valid syllogism gave 28. Using the figure heading gave 36. A small developmental test on manually located letter bodies.
+**Latest worker revision reviewed through 7d50baf.** [Inside the gap on 49](26-connectives/README.md) I propose *Ferner kann S mit P vertauscht werden.* The three tall V-shaped marks match *mit*. The key check for the verb is on 62.16.
+
+[Two rows and a lost border stroke](27-footnote/README.md) gives the worker two new reader images for the footnote on page 3 of 1927. The border check flags 12 regions on 119 pages of 1929/30, three containing apparently retained writing. [Writer's order](23-links/first.md) helped across six blocks. The difference between the two layout records depends on one block.
+
+[The doubtful o on 49.18](25-figures/README.md) shows why context matters. Letter shapes alone got 29 of 36. Requiring a valid syllogism gave 28. Using the figure heading gave 36. A small developmental test on manually located letter bodies.
 
 [Reading in the writer’s order](23-links/order.md) and a fix to the missing-word diagnostic. Five ordinary rows mix parts of different regions on [1927 page 4](24-lists/README.md). The unsuccessful list search found the tables of syllogisms.
 
