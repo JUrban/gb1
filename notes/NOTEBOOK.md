@@ -5351,3 +5351,34 @@ right on this notebook (report, section 3c) and are the short frequent words the
 anyway.  So a no-reader variant would train on labels with 13 to 21 % errors that are the model's own
 mistakes; I do not queue it.  If self-training is to be extended, the labels have to come from the
 reading passes (text pass alone: one reader, 16k tokens a page), on pages that are not scored.
+
+## Where whole runs of words go missing: two lines in one frame, not ink cut off (08:29; diagnosis, nothing changed)
+
+After the layout step the later blocks still miss 116 words, 70 of them in 13 runs of three or more
+(`error_kinds.py --missing`); blocks 1-10 miss 61, 24 in runs.  Two candidate causes checked.
+
+1. **Ink outside the band.**  The row image for the recogniser is a band of 96 pixels at normalised
+   scale, centred on the row's ink (`src/lines.py`); what lies outside is not shown.  Measured for every
+   row (scratch script `lost_ink.py`, the code of `line_image` up to the crop): 1927, 107 pages, 2,697
+   rows: **4.4 % of all ink** outside the band, 67 rows (2.5 %) lose more than 15 % of theirs and hold 82 %
+   of the loss; 1929/30, 119 pages without the test pages: 1.7 %, 29 rows.  By part of the notebook: pages
+   1-11 2.1 %, 12-21 4.1 %, the rest 4.8 %.  Looked at the worst (page images 14 and 29): they are the
+   **strokes of a crossing-out**, a large X over a struck block or a whole page, which the row finder
+   takes for a row as high as the block.  That "row" reads as two or three garbage words and swallows the
+   struck lines its strokes touch.  It is not lost text; it is struck text and a sign of it that the row
+   finder could report by itself (a frame many times the row height whose ink is thin long strokes).
+   The rows next to the missing runs lose almost nothing this way (0 to 13 %).
+2. **Two lines in one frame.**  Development case, page 3 (block 3, nine words): frame 10 is a footnote in
+   a drawn loop with two lines of small writing; the recogniser reads the upper one, and the lower
+   ("bei Br. ...") is in no reading, also after the image pass, whose instruction asks to check the
+   words that are there.  The later cases have the same shape by their numbers (frames 180 to 220 high
+   where the page's rows are 130, read as a single formula sign or as half a line: page 16 row 10, page
+   88 rows 5 and 6, page 14 row 21); I have not opened those pages for this, so that they stay a test.
+
+**What it is worth and how it could be done.**  At most about 1 % of the words on pages 1-10 and 3 to
+4 % on the later blocks.  Two routes, neither started: (a) the layout reader already notes such frames
+in its remarks ("frames mix two lines"); a field for it would let the pipeline cut the frame at the
+valley of its ink profile and read both halves, only where a reader has said so (a geometric detector
+alone would also cut fractions and indices); (b) tell the image reader to add a line of writing that
+the reading lacks entirely.  (a) needs a new version of the layout instruction and readers; it goes on
+the list behind the trainings' results.
