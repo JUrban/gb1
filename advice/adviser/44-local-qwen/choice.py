@@ -8,10 +8,10 @@ import time
 
 ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "scripts"))
-from next_pages import PILOT, TARGETS, eligible, require
-from next_read import NOTE
 from qwen_local import Ask, Server, save_new, encoded, decode
 from qwen_text import page_rows, fields, FIRST, restore_spacing
+from next_pages import PILOT, TARGETS, eligible, require
+from next_read import NOTE
 
 MODEL = "gb1-qwen4-q5-cpu-choice"
 ARMS = ("forward", "reverse")
@@ -28,6 +28,11 @@ keyed by the requested row IDs. The value for each row must be its chosen option
 
 def design(packet, page, arm):
     require(page in [*PILOT, *TARGETS] and arm in ARMS, "wrong task")
+    return render(packet, page, arm, continuation=page in TARGETS)
+
+
+def render(packet, page, arm, *, continuation):
+    require(arm in ARMS, "wrong list order")
     original = (packet / "INSTRUCTIONS.md").read_text(encoding="utf-8")
     require(original == (ROOT / "config/corrector.md").read_text(encoding="utf-8"),
             "wrong instructions")
@@ -57,7 +62,7 @@ def design(packet, page, arm):
         rendered.append("\n".join(lines))
         answers[key] = {"type": "string", "enum": list(options[key])}
     require(first and len(first) == len(targets), "invalid targets")
-    if page in TARGETS:
+    if continuation:
         extra = (packet / f"continuations/p{page:03d}.txt").read_text(encoding="utf-8")
         require(bool(extra) and len(extra) <= 960, "missing or excessive continuation")
         rendered.append(NOTE + "\n" + extra)
@@ -104,7 +109,11 @@ class Client(Server):
 
 
 def answer(packet, out, page, arm, server):
-    first, options, req = design(packet, page, arm)
+    return send(design(packet, page, arm), out, page, arm, server)
+
+
+def send(designed, out, page, arm, server):
+    first, options, req = designed
     request = sha256(encoded(req)).hexdigest()
     reader = Ask(server, out / arm / "requests")
     result, failures, status = first, [], "unresolved"

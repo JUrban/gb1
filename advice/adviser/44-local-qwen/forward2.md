@@ -51,3 +51,31 @@ interval (seed 4441) for percentage points saved. Use all clean
 nonempty references and ordinary word edit distance. Report descriptive
 results even if the decision fails. No new reader learns anything from
 this trial during the notebook comparison.
+
+### Reproduction of the reader
+
+[Preparation and inference](forward2.py) · [Synthetic checks](test_forward2.py)
+
+The packet contains 25 requests with 334 decisions, at most 11,719
+prompt characters. The shared prompt builder and transport also
+replayed the entire earlier 40-request trial against its original
+cache. Use the same [CPU server and alias](choice-plan.md#procedure),
+with accelerator visibility disabled in that process only. Make
+independent private directories. Run preparation separately from
+inference and verify the packet checksums before and after the latter.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_choice test_choice_eval test_forward2)
+python -B "$D/forward2.py" stage --packet "$PACKET" --data "$DATA"
+sha256sum "$PACKET"/{INSTRUCTIONS.md,sources.json,pages/*.txt} >"$PRIVATE/inputs.sha256"
+for mode in plan read
+do
+  python -B "$D/forward2.py" "$mode" --packet "$PACKET" --out "$OUT" || exit 1
+done
+sha256sum "$OUT/frozen.json" >"$OUT/answers.sha256"
+python -B "$D/forward2.py" replay --packet "$PACKET" --out "$OUT"
+sha256sum --quiet -c "$PRIVATE/inputs.sha256"
+sha256sum --quiet -c "$OUT/answers.sha256"
+```
