@@ -5639,3 +5639,37 @@ gives every word a probability; a row's expected errors are the sum of 1 - p ove
   expected errors plus the rows of one or two words" is the rule to use (a bit over half the cost
   for six sevenths of the gain); it is developed on these pages and untested elsewhere.  Other rules
   tried on the same rows and worse: number of words below 0.75, lowest word probability.
+
+## The chain's new words are "confirmed" too easily; plan for a check by the recogniser's own frames (10:09)
+
+**Found** (scratch script `final_words.py`, evaluator; pages 1-10 after the whole chain, struck words
+removed; a word is right when the scorer's alignment pairs it with an equal reference word; "new" = the
+word the chain wrote is not in the 1929/30 training text):
+
+| how the final word came about | known words, right | new words, right |
+|---|---|---|
+| kept by the text reader (p high), not looked at | 1,154, 94.9 % | 133, 89.5 % |
+| kept (p lower), not looked at | 152, 90.8 % | 60, 86.7 % |
+| changed by the text reader, confirmed by the image reader | 117, 84.6 % | **173, 71.1 %** |
+| changed by the image reader | 119, 79.8 % | 54, 64.8 % |
+| all | 1,715, 92.0 % | 477, 76.5 % |
+
+Of the 112 wrong new words 50 were proposed by the text reader and confirmed by the image reader, and
+19 were written by the image reader.  For a word without a labelled outline "confirmed" means that
+the outline did not contradict it, and that is right seven times in ten.
+
+**Plan (free, development pages; nothing run yet).**  The recogniser's frames are a witness nobody
+asks at this point.  For every row of pages 1-11 the final text is force-aligned to arm C's
+recogniser output (`htr.forced.word_spans`), and each word gets a fit: the log-probability of its
+best path through its frames minus that of the frames' own best symbols, per symbol of the word
+(0 = the recogniser would have written exactly this; very negative = the ink, as the recogniser
+sees it, says something else).  No lexicon, no language model, works for words the recogniser has
+never seen.  Question: within one category of the table, does the fit separate right from wrong?
+Measured by the area under the curve (0.5 = no information) per category and for all changed words.
+
+**Expectation.**  For words changed by a reader (the two lower rows, 463 words): AUC 0.65 to 0.75.
+The recogniser is itself poor on new words, so a right new word often fits badly; but a wrong
+proposal should fit worse.  **Rule.**  AUC of 0.70 or more on the changed words: the fit goes into
+the calibration of final words as a second factor (and is confirmed on the 1929/30 folds, where the
+chain's readings are archived, before the pipeline uses it).  Below 0.60: dropped.  Between: tried
+once more with the posterior among the candidate list (`htr.evidence`) plus the word itself.
