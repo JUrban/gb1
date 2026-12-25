@@ -60,3 +60,7 @@ q4-page-cost,page-cost-analysis,page_cost.py,bf0bb9d,1929-30,word distance on th
 q4-triage,triage-analysis,triage_eval.py,f0c1428,1929-30,disagreement and length with exact uniform control,,q4-b2048 q4-near q4-far,triage.md
 q4-h10-cost,h10-cost-analysis,h10_cost.py,cc79e0f,1929-30,word-only reference and interrupted page 53 order,,a1-dev q4-page q4-b512 q4-b2048,page-cost.md
 sign-124-03,shape-45,../45-ordnung/compare45.py,c0090f2,1929-30,disputed outline and 16 known short signs,,,../45-ordnung/README.md
+ink-46,geometry-46,../46-unassigned/audit.py,5735678,1929-30,unowned ink on 119 development pages,,,../46-unassigned/README.md
+a1-restore,a1-fold2,../46-unassigned/restore.py,5ccd3f7,1929-30,five strips for 124.03 including the rotated control,,ink-46,../46-unassigned/README.md
+a1-restore-repeat,a1-fold2,../46-unassigned/restore.py,34560c8,1929-30,second CPU replay of the same five strips,,ink-46,../46-unassigned/README.md
+a1-restore-ranks,rank-46,../46-unassigned/restore.py,34560c8,1929-30,word ranks on verified CPU repeats,,a1-restore a1-restore-repeat,../46-unassigned/README.md
