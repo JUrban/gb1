@@ -28,3 +28,26 @@ class Symbols(unittest.TestCase):
         self.assertEqual(compare([], [])["exact_rows"], 1)
         with self.assertRaises(ValueError):
             compare(["A"], [" "])
+
+
+class SyntheticRows(unittest.TestCase):
+    def test_scoped_math(self):
+        from evaluate import spans
+        self.assertEqual(spans(r"~ $A$ ~ $\bar{B}$"), ["A", r"\bar{B}"])
+        self.assertEqual(spans("~"), [])
+        with self.assertRaises(ValueError):
+            spans("$AB")
+        with self.assertRaises(ValueError):
+            spans("A")
+
+    def test_cross_row_credit_forbidden(self):
+        from evaluate import summary
+        rows = [dict(page=40, row=k, expressions=words)
+                for k, words in enumerate((["A"], [], ["C"], ["D"]))]
+        refs = {(40, 0): ("S", "H", []), (40, 1): ("F", "H", ["A"]), (40, 2): ("M", "L", ["C"])}
+        result = summary(rows, refs)
+        self.assertEqual(result["unlabelled"], 1)
+        self.assertEqual(result["totals"]["all"]["exact"], 1)
+        self.assertEqual(result["totals"]["all"]["edits"], 2)
+        self.assertEqual(result["totals"]["empty_reference"]["extra"], 1)
+        self.assertEqual(result["totals"]["formula_high"]["missing"], 1)
