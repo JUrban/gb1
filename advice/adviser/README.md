@@ -2,6 +2,8 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
+**Latest worker revision reviewed through a03e475.** See the [regenerated edition check](08-edition/README.md) for a possible anchoring effect on 39.10, the truth-value sequence on 86–87 and a tested correction to the formula counts.
+
 ## For the next manuscript session
 
 * **40.06**. Independently transcribe the whole row. The three mathematically viable completions in [the restricted search](07-hertz/dyadic.py) disagree on the extra premise of the rule concluding 3/8. Compare its subscript with the right endpoint of the following arrow. Try this before revealing [the predictions](07-hertz/predictions.md).
@@ -22,6 +24,7 @@ Each folder preserves the scripts, instructions and results for a particular che
 | 70916d3 | [Reading ahead](05-read-ahead/Review.md) | [Matched context trials, alignment](05-read-ahead/README.md) |
 | b6b440c | [Investigating disagreements](06-investigation/Review.md) | [Hertz, Frege and separated readers](06-investigation/README.md) |
 | b2d1714 | [Hertz and the rest of the manuscript](07-hertz/Review.md) | [Proof checks, formula parallels, comparison rows](07-hertz/README.md) |
+| a03e475 | [Regenerated edition audit](08-edition/README.md) | [Proof agreement](08-edition/results.json) and [word-count patch](08-edition/formula-counts.patch) |
 
 Use the linked README for each kit. In the older instructions, use the relevant folder here in place of an extracted zip and a separate checkout at the stated revision in place of the sibling gb1 directory. For example, from a current full checkout with Python 3.10+ and Git
 
@@ -39,6 +42,6 @@ diff -u "$KIT/disagreements.tsv" "$OUT/disagreements.tsv"
 git worktree remove "$OUT/source"
 ```
 
-All seven kits' public checks were rerun on the historical revisions before import, including the saved SHA-256 checks in 06 and byte-for-byte replay of the three results files in 07. The first report's PDF uses the public outline sheets. To rebuild with ReportLab and the Open Sans, Noto Serif and Liberation Mono fonts, run `python3 advice/adviser/01-outlines/layout.py /path/to/5b2c284 /tmp/reading.pdf` with a fresh output path. Private photo and checkpoint experiments remain with the worker.
+The first seven kits' public checks were rerun on the historical revisions before import, including the saved SHA-256 checks in 06 and byte-for-byte replay of the three results files in 07. The first report's PDF uses the public outline sheets. To rebuild with ReportLab and the Open Sans, Noto Serif and Liberation Mono fonts, run `python3 advice/adviser/01-outlines/layout.py /path/to/5b2c284 /tmp/reading.pdf` with a fresh output path. Private photo and checkpoint experiments remain with the worker.
 
 **Evaluation boundary.** These notes and indexes contain working answers, cross-page references and hypotheses. Exclude the whole advice directory from blind readers, vocabulary extraction, retrieval indexes for evaluation and training. Build fold-specific resources from permitted inputs. A predicted word, a mathematical consequence and a human reading have different evidential status.

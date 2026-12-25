@@ -1,0 +1,96 @@
+{
+  "edition": {
+    "n_rows": 597,
+    "words": 3308,
+    "classes": {
+      "H": 1766,
+      "L": 53,
+      "M": 1489
+    },
+    "bare_formula_cells": 44,
+    "affected_rows": 40,
+    "affected_pages": 25,
+    "only_placeholder_rows": [],
+    "cells_with_placeholder": {
+      "¤": 44,
+      "¤-": 4,
+      "¤-dinge": 1,
+      "¤falsch": 1
+    },
+    "without_bare_placeholders": {
+      "H": 1766,
+      "L": 52,
+      "M": 1446
+    },
+    "remaining": 3264
+  },
+  "proof_roles": {
+    "b2d1714": {
+      "rows": 14,
+      "slots": 18,
+      "exact_rows": 12,
+      "edits": 2,
+      "mismatches": {
+        "86.22": [
+          "TF",
+          "F"
+        ],
+        "87.07": [
+          "F",
+          ""
+        ]
+      }
+    },
+    "working_tree": {
+      "rows": 14,
+      "slots": 18,
+      "exact_rows": 14,
+      "edits": 0,
+      "mismatches": {}
+    }
+  },
+  "review_examples": [
+    [
+      39,
+      10,
+      "betreffenden ¤ zur ding gehören und die für ¤ sind auch erfüllt, weil",
+      "unsure",
+      "same outline as in the known rows 02, 04, 11 of this page (there read ding); taken alone it looks like menge of the gallery"
+    ],
+    [
+      39,
+      20,
+      "verfahren",
+      "confirmed",
+      "gallery form of verfahren; it is the same ink as the second part of strichungsverfahren in known row 19"
+    ],
+    [
+      106,
+      12,
+      "zugehörigen funktionswerte ¤ in der beziehung stehen: ¤ .",
+      "unsure",
+      "outline looks like the short steht; plural only from the grammar"
+    ],
+    [
+      124,
+      3,
+      "(„¤, ¤ liefern einen schnitt auf ordnung ¤ “)",
+      "corrected",
+      "bracket, quote, struck letter, B, C, then the verb as gallery liefern, then einen"
+    ],
+    [
+      124,
+      3,
+      "(„¤, ¤ liefern einen schnitt auf ordnung ¤ “)",
+      "corrected",
+      "stroke with the hook of auf (p. 115 row 05); für is a plain slash; sense would allow für"
+    ],
+    [
+      124,
+      3,
+      "(„¤, ¤ liefern einen schnitt auf ordnung ¤ “)",
+      "confirmed",
+      "letter, closing quote, bracket"
+    ]
+  ]
+}

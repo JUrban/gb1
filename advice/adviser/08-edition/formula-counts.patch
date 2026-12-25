@@ -1,0 +1,39 @@
+--- a/src/edition/machine.py
++++ b/src/edition/machine.py
+@@ -216,10 +216,17 @@
+     return " ".join(parts)
+ 
+ 
++def nonword(tok: str) -> bool:
++    """Skip punctuation and formula placeholders including '¤.' or '„¤“' in word statistics.
++    Preserve the reader's markup in the running text and translation input.
++    """
++    return tok.strip(PUNCT) in ("", FORMULA)
++
++
+ def alternatives(words, max_alts=3) -> str:
+     out = []
+     for w in words:
+-        if w["tok"] == FORMULA or w["cls"] == "H" or not w["tok"].strip(PUNCT):
++        if nonword(w["tok"]) or w["cls"] == "H":
+             continue
+         alts = ", ".join(f"{cased(a)} {q:.2f}" for a, q in w["alts"][:max_alts])
+         if w.get("guess"):                         # the corrector's conjecture from sense: not read from the signs
+@@ -242,7 +249,7 @@
+     """dict(text, for_mt, alts, classes, mean_p, n_words) for an untranscribed line, or None when
+     the reading is empty or consists of formula placeholders only."""
+     ws = words_of(line, cal, page, untranscribed=page is not None)
+-    real = [w for w in ws if w["tok"] != FORMULA and w["tok"].strip(PUNCT)]
++    real = [w for w in ws if not nonword(w["tok"])]
+     if not real:
+         return None
+     return dict(text=markup(ws), for_mt=for_translation(ws), alts=alternatives(ws), words=ws,
+@@ -364,7 +371,7 @@
+         for lid, pr in props.items():
+             for w in pr["words"]:
+                 core = w["tok"].strip(PUNCT)
+-                if w["tok"] == FORMULA or not core:
++                if nonword(w["tok"]):
+                     continue
+                 par, n_par = bank.parallels(core, page) if bank else ([], 0)
+                 ref = ruess_ref(core, ridx)[0] if ridx else ""
