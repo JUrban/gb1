@@ -497,6 +497,8 @@ def mixed_key(b):
 
 
 def mixed_reading(pages, pagetoks, read_pages):
+    """Words and formulas of the block in reading order.  The fourth field says whether the page the ink is on was
+    collated: a row read into another page's text (at the writer's mark) is judged by its own page, not its holder."""
     H = []
     for n in pages:
         for t in pagetoks[n]:
@@ -609,10 +611,12 @@ def tally(b, ED, minc, verbose=False):
     """One block: counts before and after (both keys), repairs and breaks of single edits, formulas."""
     lists = run_lists(); pg = block_pages(b); B0 = {n: lists[n] for n in pg}; read = [n for n in pg if n in ED]; A = dict(B0); notes = []
     rel = [n for n in ED if n in pg or any(h in pg for h in a.holders.get(n, []))]      # collated pages with words in this block's texts
-    nap = collections.Counter(); out, sk, _ = apply_pages({n: ED[n] for n in rel}, minc)
+    nap = collections.Counter(); out, sk, there = apply_pages({n: ED[n] for n in rel}, minc)
     A.update({n: T for n, T in out.items() if n in pg})
     for n in read:
         nap.update(e["op"] for e in sk.get(n, []))
+    here = lambda n, e, th: th.get(e["src"], n) in pg            # an edit is counted in the block whose text it changes
+    done = sum(1 for n in rel for e in ED[n] if e["op"] != "keep" and e["cert"] >= minc and here(n, e, there) and e not in sk.get(n, []))
     e0, N = errs(b, B0); e1, _ = errs(b, A); c0, Nc = errs(b, B0, "nocancel"); c1, _ = errs(b, A, "nocancel")
     fix = harm = 0; kinds = collections.defaultdict(collections.Counter)
     for n in rel:
@@ -633,7 +637,7 @@ def tally(b, ED, minc, verbose=False):
     c = dict(e0=e0, e1=e1, N=N, c0=c0, c1=c1, Nc=Nc, fix=fix, harm=harm, pages=len(read), of=len(pg), fn=f.get("n", 0), fx=f.get("exact", 0), foff=f.get("off", 0),
              fun=f.get("unread", 0), falpha=f.get("alphabet", 0), fsym=f.get("symbols", 0), fwrong=f.get("wrong", 0), f1=f.get("off by 1", 0), f2=f.get("off by 2", 0), f3=f.get("off by 3 or more", 0),
              fextra=f.get("extra", 0), skipped=sum(nap.values()), skipped_moves=nap["move"],
-             edits=sum(1 for n in read for e in ED[n] if e["op"] != "keep" and e["cert"] >= minc) - sum(nap.values()))
+             edits=done)
     return c, kinds, notes + (fs[1] if verbose and fs else [])
 
 

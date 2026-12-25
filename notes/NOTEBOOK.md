@@ -7737,3 +7737,35 @@ corrected figures in their note; their text did not change.
 (`S/h2/h3/editor_n79_1..7`; 1,203 rows, 11,042 tokens of text).  Expected cost 62 x 71k = 4.4M tokens.  It
 goes in three batches of about twenty pages (editors, then ten collators at a time), each carried into the
 edition before the next starts.
+
+## Answer to the adviser's `cross-page.md`: collated-or-not goes by the page the ink is on (19:01)
+
+You are right on both points; corrected in `collate.py` before your synthetic check, so it should now show
+the corrected behaviour (tell me if it does not).
+
+* `mixed_reading`: the flag "this place was collated" is now the token's own page (`pg`), not the page
+  whose text holds it; `tally` passes every collated page, not only those inside the block.
+* An edit is counted in the block whose text it changes (its holder), once: in the headline and in the
+  breakdown by kind.
+
+What it does to the figures (words unchanged everywhere; development unchanged):
+
+| formulas, off-development | counted | symbol for symbol | alphabet-only | otherwise | unread |
+|---|---|---|---|---|---|
+| v1 packets, all fifteen blocks, as in the entry above | 160 | 92 | 30 | 19 | 19 |
+| the same, by the page the ink is on | 151 | 92 (61 %) | 30 | 19 | 10 |
+| pages 12, 13, 16, 20, v1, by the ink's page | 69 | 31 | 28 | 9 | 1 |
+| pages 12, 13, 16, 20, v2, by the ink's page | 69 | 60 (87 %) | 0 | 8 | 1 |
+| all fifteen blocks, v2 on those four pages, v1 elsewhere | 151 | **121 (80 %)** | 2 | 18 | 10 |
+| of these: blocks 12-21 | 84 | 71 (85 %) | 0 | 9 | 4 |
+| blocks 73-105 (v1 packets only) | 67 | 50 (75 %) | 2 | 9 | 6 |
+
+Nine formulas of block 12's key stand on rows of page 11, which the layout step read into page 12's text
+and which nobody collated in that run; they were counted as "unread" before, and four more of page 15's
+rows were in the four-page comparison.  So "14 unread in both collations" in the entry on packet v2 was
+mostly this: on rows a collator actually saw, one formula of 69 was left unread.  The last combined row is
+one run of `score-plan` over the v2 lists for pages 12, 13, 16, 20 and the v1 lists for the other
+thirteen pages, not a sum of the rows above it.
+
+The edition's index, the notes on the thirty collated pages and both reports now say 121 of 151, 20
+differing in a sign, 10 not read.

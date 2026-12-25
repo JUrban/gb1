@@ -49,8 +49,8 @@ recogniser was trained on, held out of its training, the chain goes 29.3 % → 1
 **The second pass** (stages 7 to 9), measured on seventeen pages of fifteen blocks the chain was not built on,
 counts only: words that differ from the transcription 281 → 235 of 1,821 (15.4 % → 12.9 %), 47 words
 repaired and 4 broken by single changes; all of the gain on pages with additions and struck passages
-(17.7 % → 13.6 %), none on pages of formulas.  It is the first stage that reads formulas: 121 of 160 typed
-symbol for symbol as the transcription has them, 20 differing in a sign, 19 not read.  It costs about 70,000
+(17.7 % → 13.6 %), none on pages of formulas.  It is the first stage that reads formulas: 121 of 151 typed
+symbol for symbol as the transcription has them, 20 differing in a sign, 10 not read.  It costs about 70,000
 tokens a page, as much as the chain's image stage.  A Sonnet collator kept none of the gain (one pilot, two
 pages), and on logic formulas a Sonnet reader typed 57 of 76 right against Opus 67.
 

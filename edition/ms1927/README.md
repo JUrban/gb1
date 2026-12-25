@@ -90,10 +90,10 @@ What it is worth, on the same fifteen blocks (seventeen pages, counts only, noth
 the person who built the pass): words that differ from the transcription 281 → 235 of 1,821 (15.4 % →
 12.9 %); single changes that repaired a word 47, that broke one 4.  The gain is on pages with additions
 and struck passages (the writer's 12 to 21: 197 → 151); on pages of formulas the words stay as they were
-(84 → 84).  Formulas: of 160 in those blocks 121 were typed symbol for symbol as the transcription has
-them, 20 differ in a sign, 19 were not read (four of the seventeen pages collated a second time, with the
-sheets of the writer's notation, which the other thirteen did not have; without the sheets it was 92, and
-30 more that differed only in the alphabet of a capital).  Two collations of the same four pages agreed on
+(84 → 84).  Formulas: of 151 on the collated pages of those blocks 121 were typed symbol for symbol as the
+transcription has them (80 %), 20 differ in a sign, 10 were not read (four of the seventeen pages collated a
+second time, with the sheets of the writer's notation, which the other thirteen did not have; without the
+sheets it was 92, and 30 more that differed only in the alphabet of a capital).  Two collations of the same four pages agreed on
 what they removed, struck, moved and read differently (43 of 49 such changes) and on the word count (113
 and 113), but only half of what one of them added was added by the other (8 of 17 insertions): an added
 small word is the least certain kind of change.  Where a blind judge was asked to choose between this
