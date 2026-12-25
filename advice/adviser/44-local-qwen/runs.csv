@@ -107,3 +107,8 @@ q4-forward2-retained,beam-assessment,beam_eval.py,79e3a0d,1929-30,whole-line cei
 q4-omit,qwen4-cpu-choice,no_default.py,4b4e421,1929-30,forward whole-line choice without the default instruction on fold 2,0,a1-forward2,default.md
 q4-omit-paired,omit-paired,no_default_eval.py,f42313c,1929-30,word changes after default instruction removal,,a1-forward2 q4-forward2 q4-omit,default.md
 sol-h19,sol-outlines,h19_packet.py,04113db,1929-30,one independent outline reading in mixed order on the original sheets,,,h19.md
+q4-h19-gallery-forward,qwen4-q5,h19_read.py,b46dc92,1929-30,outline example panels alone original order on all 132 items,0,,h19.md
+q4-h19-gallery-reverse,qwen4-q5,h19_read.py,b46dc92,1929-30,outline example panels alone swapped order on all 132 items,0,,h19.md
+q4-h19-target-forward,qwen4-q5,h19_read.py,b46dc92,1929-30,outline and example panels original order on all 132 items,0,,h19.md
+q4-h19-target-reverse,qwen4-q5,h19_read.py,b46dc92,1929-30,outline and example panels swapped order on all 132 items,0,,h19.md
+q4-full2,qwen4-q5,full2.py,4535b4d,1929-30,conditional full-page strict GPU comparison on fold 2,2048,a1-forward2,full2.md
