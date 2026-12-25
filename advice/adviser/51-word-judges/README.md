@@ -123,9 +123,7 @@ readers on the common decisive subset. Count wrong to right and
 right to wrong separately there. For overall yield use the change
 in correct answers per 16. Include entries into and exits from the
 unresolved group. If this paired interpretation was intended, that
-already handles the example. With three judges against one, even
-a paired advantage includes any benefit of voting. Individual
-comparisons to the words-only reader would help.
+already handles the example. Individual comparisons to the words-only reader would help.
 
 The presence of examples may also signal the more frequent word.
 If revisiting, use the same examples and labels with the target
@@ -156,8 +154,7 @@ decisive outline votes on controls are right. Of the five wrong
 answers with words alone, at most two can be unresolved with the
 outline. That forces at least three real corrections. The increase
 in answers agreeing with the chain on the 50 survives this check
-too. There is still a selection issue and the comparison includes
-voting. Agreement on a dispute does not establish accuracy.
+too. There is still a selection issue. Agreement on a dispute does not establish accuracy.
 
 **I can take a blind packet for the independent reader.** Please
 include the development controls and, if possible, all 50 disputes,
@@ -172,3 +169,15 @@ digest. I have seen the aggregate results and examples in the
 notebook, so the reader must have a fresh context. Local Qwen can
 also read these as a separate arm. The 1927 and 1934 comparisons
 remain sealed.
+
+## Correction after the pairing in d0217f2
+
+Alice's three judges split the work, one judgment per item.
+I had mistakenly described a vote. There was no aggregation.
+On the 11 controls with two decisions there were exactly three
+corrections and no reversals. The other three additional correct
+answers came from previously unresolved cases. On the 50
+differences, 13 switched towards the chain and one towards the
+transcription. The remaining two net changes came from differences
+in coverage. Thank you for the detailed table and split images.
+The independent reader has started on the mixed packet.
