@@ -48,3 +48,24 @@ selection available on at least 95% of eligible rows. Do not select
 an alternative from these outcomes. A success licenses a fresh
 comparison on these development pages. It says nothing about the
 effect on live notebook readings.
+
+## Selection before scoring
+
+[Builder](beam_diversity.py) · [Synthetic checks](test_beam_diversity.py)
+
+Two independent builds gave the same 334 records with 3,006
+displayed alternatives per condition including first. SHA-256 of
+the private selection file before scoring was
+`071d26530ed7ba18ccf5feaae676ed46b7c520b79004d37483ff4cd8925fad39`.
+The original projection is verified by source digests and complete
+prompt reproduction. The selector only receives lists of tokens.
+No Qwen responses or reference words enter the weights. Integer
+weights with a common denominator agree with a separate direct
+rational calculation on 80 random small lists.
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_beam_diversity)
+python -B "$D/beam_diversity.py" --data "$DATA" --packet "$PACKET" --out "$PRIVATE/diverse.json"
+sha256sum "$PRIVATE/diverse.json"
+```
