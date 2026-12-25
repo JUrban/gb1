@@ -5496,3 +5496,31 @@ folder with the unchanged rows reproduces arm C's reading of the page row for ro
   overview was not run (reader tokens are held until X1p is scored).  The border alert (12 places on
   119 pages of 1929/30, three with writing) is read and agreed: the cleaner stays, the places belong
   on the layout reader's sheet.
+
+## X1, two additions: which words gained, and X1 with the adapted decoder (09:52)
+
+**Which words** (scratch script `x1_words2.py`; reference words of the ten later blocks after the
+layout step, by whether the 1929/30 training text holds the word and whether X1's 202 rows hold it):
+
+| the word stands in | words | arm C finds | X1 finds | newly found / lost |
+|---|---|---|---|---|
+| 1929/30 training and the 1927 rows | 938 | 82.5 % | 84.8 % | 44 / 23 |
+| 1929/30 training only | 177 | 70.1 % | 69.5 % | 12 / 13 |
+| the 1927 rows only | 78 | 46.2 % | **60.3 %** | 14 / 3 |
+| neither | 227 | 38.3 % | 38.8 % | 17 / 16 |
+
+Both rows with a gain are words of the 202 rows; both rows without are words outside them.  The gain
+per word is largest where the model had never seen the word written before those rows (+14 points
+on 78 words), and a word it has seen a few times in this notebook is still far from one it knows from
+1929/30 (60 against 85 %).  The two rows without the 1927 rows show the noise of the comparison: 12/13
+and 17/16 words change sides with no net effect.  **305 of the 1,420 words (21 %) were never seen
+written by the model in either source and are found at 38 to 46 %; they hold 181 of the 367 words that
+X1 still misses after the layout step.**  That is the largest single block of loss on new material.
+
+**X1 with the decoder that was given the text of pages 1-10** (`data/ms1927/X1L`, read 09:44-09:51;
+the head of each reading names the model and the part file): ten later blocks 742 errors = 52.3 %
+(not found 567), per block 282 61 118 35 82 42 24 29 26 43; with the carried layout record 544 = 38.3 %.
+Planned at 06:48: "the two gains add up to within 10 errors", i.e. 777 - 30 + 3 = 750: met (742).  The
+decoder's text adds 5 errors' worth on top of X1, as little as it added on arm C.  On blocks 1-10,
+where both the rows and the text have been seen (no test): 399 = 18.1 %, with the layout record
+259 = 11.7 %.
