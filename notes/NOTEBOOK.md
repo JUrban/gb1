@@ -5319,3 +5319,13 @@ variance, larger than anything the reading shown could explain, and it argues fo
 pages where several insertions meet at one place, or for a way to choose between two orders without
 the transcription (idea, not run: the text reader already sees the rows in order and is told to say
 where the order makes no sense; its remarks could be collected).
+
+## Can the language model choose between two layout records?  No (08:24; side check, no reader, no reference)
+
+Trigram log-probability (the decoder's model, built without 1927) of the words in order, text-pass
+reading of the nine pages, scratch script `lm_order.py`: pages 10-16 as read -7611.2, old record
+-7586.5, new record -7590.9; pages 20-21 -2623.9, -2614.6, -2614.0.  The model sees that a record is
+better than none (20 to 25 units on seven pages), which agrees with the scores.  Between the two
+records it differs by 4 units and prefers the *old* one, on pages 14 and 15 by 6 units, where the
+transcription prefers the new one by 28 errors.  Two plausible orders of noisy text are beyond a
+trigram; it is no arbiter between records.  Not pursued.
