@@ -1,0 +1,18 @@
+1	x01	B	95	tall slanted stroke through small loop with cross-stroke at base line, as b1-b3; both places alike
+1	x02	B	95	tall slanted stroke through small loop with cross-stroke at base line, as b1-b3
+1	x03	B	95	tall slanted stroke through small loop with cross-stroke at base line, as b1-b3; same sign in the line below
+1	x04	B	95	tall slanted stroke through small loop with cross-stroke at base line, as b1-b3
+1	x05	B	95	tall slanted stroke through small loop with cross-stroke at base line, as b1-b3, clear cross-stroke
+1	x06	A	96	open curl with bowl right and descender, no ascender, as a1, a2
+4	x01	B	95	L-like stroke with small hook at top, on the base line, no lower loop, as b1-b3
+4	x02	A	93	cross-stroke in the middle and curled loop below, as E in a1-a3
+4	x03	A	91	cross-stroke in the middle and curled loop below, as E in a1-a3
+4	x04	B	96	L-like stroke with small hook at top, on the base line, no lower loop, as b1-b3; both places
+4	x05	A	94	cross-stroke in the middle and curled loop below, as E in a1-a3
+4	x06	B	96	L-like stroke with small hook at top, on the base line, no lower loop, as b1-b3; both places
+7	x01	B	96	closed oval with right down-stroke and foot, no cross-bar, as b1-b3
+7	x02	A	97	Latin A with left entry hook, pointed top and cross-bar, as a1-a3; both places (argument of the second looks like b, not c)
+7	x03	B	96	closed oval with right down-stroke and foot, no cross-bar, as b1-b3; both places
+7	x04	A	96	Latin A with left entry hook, pointed top and cross-bar, as a1-a3
+7	x05	other	80	German capital U (\mathfrak{U}): hook at top left, bowl open at the top, right down-stroke with foot; like the U of Umkeind in q4 ref a2, not the closed oval of b1-b3
+7	x06	A	97	Latin A with left entry hook, pointed top and cross-bar, as a1-a3

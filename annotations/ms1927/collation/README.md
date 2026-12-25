@@ -27,6 +27,8 @@ To build the published pages again (CPU only, no reader):
     F=annotations/ms1927/formulas_second                      # the second reading of the formulas: adds a field to the lists
     python scripts/ms1927/formula_check.py data/ms1927/N79 /tmp/a79 $(paste -sd, $F/n79_dirs.txt) --map $D/edition_map.json --out /tmp/a79 --by claude-sonnet-5-6
     python scripts/ms1927/formula_check.py data/ms1927/N20 /tmp/a20 $(paste -sd, $F/n20_dirs.txt) --map $D/edition_map.json --out /tmp/a20 --by claude-sonnet-5-6
+    L=annotations/ms1927/letters                              # the third look at single letters: changes the lists in place
+    python scripts/ms1927/letters.py apply $L/KEY.json $L /tmp/a79 /tmp/a20 --by claude-opus-5-6
     V1=$(cat $D/n79_v1_names.txt)
     python scripts/ms1927/collate.py edition data/ms1927/N79 edition/ms1927 --applied /tmp/a79 --note edition/ms1927/note_collated.txt --skip $V1
     python scripts/ms1927/collate.py edition data/ms1927/N79 edition/ms1927 --applied /tmp/a79 --note edition/ms1927/note_collated_v1.txt --only $V1

@@ -25,7 +25,8 @@
     "text": {"readers": 7, "tokens": 1012985},
     "image": {"readers": 24, "tokens": 4312728},
     "editor+collation": {"readers": "7 editors and 28 collators for 62 pages (4,237,534 tokens, packet v2); 2 editors and 9 collators for the ten pages that carry held-back blocks, together with seven pages of another run (1,134,265 tokens for the seventeen, packet v1)", "tokens": 5371799},
-    "formulas_second": {"readers": 25, "pages": 50, "tokens": 2403843}
+    "formulas_second": {"readers": 25, "pages": 50, "tokens": 2403843},
+    "letters_third": {"readers": 4, "tokens": 220400, "note": "eleven questions on eight pages; the test of the stage on planted questions (four judges, 253,699 tokens) is not counted here"}
    }
   }
  },

@@ -9,6 +9,7 @@ and rows of the same manuscript where both readers typed each candidate.
                                                             (--one-sided: one candidate without reference rows)
     letters.py score KEY.json FOLDER [FOLDER ...]           judges' answers against the key of the planted test
     letters.py packet OUT KEY.json RUN:LISTS [...]          the stage: one question per letter pair and page, key apart
+    letters.py apply KEY.json ANSWERS LISTS [...] --by M    the verdicts into the lists (token["third"], list["third_look"])
 
 LISTS are folders of collated token lists with the second reading (collate.py apply, then formula_check.py).
 Test pages of 1929/30 are never used.
@@ -145,41 +146,7 @@ def strips(pg, box, wide=True):
     return out
 
 
-BRIEF = """# Which letter is it?
-
-Two readers typed the formulas of a manuscript from photographs (lecture notes on mathematical logic in German,
-about 1930, one writer; the prose is in shorthand, the formulas in ordinary writing).  At some places they typed
-different letters.  Each folder `q1`, `q2`, ... is one such question about one pair of letters.
-
-In a question folder:
-
-* `question.md` names the two candidates, **A** and **B**, in LaTeX (`\\mathfrak{A}` is a German capital as this
-  writer forms it by hand, `\\mathcal{A}` a script capital, a bare letter is Latin writing, `\\phi` Greek), and lists
-  the rows `x01`, `x02`, ...  For each row it gives the row as typed, with **☐ at every place of the letter in
-  question** (all ☐ of one row are the same letter).  The German words of a row are typed from shorthand; they only
-  help you to find the formulas.
-* `rows/x01_a.png` (and `x01_b.png` when the row is wide: two overlapping halves) show the row, enlarged.
-* `refs.md` lists reference rows `a1`, `a2`, ... for candidate A and `b1`, ... for B, with images `refs/a1.png`:
-  rows **from other pages of the same manuscript in which both readers typed that letter**; in the typed text the
-  letter is marked ⟦ ⟧.  A candidate may have no reference rows: then it stands nowhere where the readers agree.
-
-For every row decide **from the ink** which letter stands at ☐.  Find the sign in the row image, compare it with the
-signs marked in the reference rows of both candidates, and look whether the same sign stands in a word written out
-in ordinary letters in the row.  The answer may differ from row to row: both letters can occur in the manuscript.
-Do not decide by what the mathematics would want, or by which letter is more usual in logic.  A reference row was
-typed by readers and can be wrong; if a reference contradicts the others, say so.
-
-Write `answers.tsv` in this folder (the folder that holds this file), tab-separated, one line per row, no header:
-
-    question <TAB> row <TAB> A | B | other | ? <TAB> certainty 0-100 <TAB> what you saw, in a few words
-
-`other`: the sign is neither candidate (name the letter in the last column).  `?`: it cannot be told.  Certainty is
-how sure you are of this row's answer.  Answer every row of every question.
-
-Open nothing outside this folder.  No network, no sub-agents, no changes to anything but `answers.tsv` (and scratch
-files of your own in this folder).  Never leave a command waiting for input; never end a command with a bare `cat`
-or an unclosed here-document.
-"""
+BRIEF = open(f"{HERE}/config/letter_judge.md", encoding="utf-8").read()      # the judge's brief, word for word
 
 PLAN = [  # (letter, letter, rows questioned of each, reference rows of each)
     ("f", "\\phi", (5, 1), (3, 2)), ("c", "r", (3, 3), (3, 3)), ("FRB", "FRS", (3, 3), (3, 3)), ("FRC", "FRE", (3, 3), (3, 3)),
@@ -367,6 +334,74 @@ def cmd_packet(argv):
     print(len(key), "questions in", nj, "folders; key ->", keyfile)
 
 
+def verdict(q, A, share=0.8, minc=60):
+    """('collator' | 'second' | None, rows for the winner or the larger side, rows, detail) of one question of the key"""
+    c = collections.Counter()
+    for r in q["rows"]:
+        a = A.get((q["q"], r["row"]))
+        v = a[0].upper() if a else "-"
+        if v in ("A", "B") and a[1] >= minc: c[q["label"][v]] += 1
+        elif v in ("A", "B"): c["below the certainty asked"] += 1
+        else: c["no answer" if a is None else "neither or cannot tell"] += 1
+    n = len(q["rows"]); win = [w for w in ("collator", "second") if n and c[w] >= share * n]
+    detail = ", ".join(f"{k} {v}" for k, v in sorted(c.items()))
+    return (win[0] if win else None), (c[win[0]] if win else max(c["collator"], c["second"])), n, detail
+
+
+def cmd_apply(argv):
+    """The verdicts into the lists: letters.py apply KEY.json ANSWERS LISTS [LISTS ...] --by MODEL [--skip Q,Q]
+    ANSWERS: folder that holds the judges' folders (each with answers.tsv).  A letter is taken over when four fifths
+    of the rows of its question went to one candidate at certainty 60 or more.  The lists are changed in place:
+    token["third"] = {looks: [...], settles, was}, list["third_look"] = {by, questions}."""
+    key = json.load(open(argv[0], encoding="utf-8")); ans = argv[1]; by = argv[argv.index("--by") + 1] if "--by" in argv else "?"
+    skip = {int(x) for x in argv[argv.index("--skip") + 1].split(",")} if "--skip" in argv else set()
+    dirs = [x for x in argv[2:] if os.path.isdir(x) and x != ans]
+    A = answers_of(sorted(f"{ans}/{d}" for d in os.listdir(ans) if os.path.isdir(f"{ans}/{d}")))
+    where = {f[:-5]: d for d in dirs for f in os.listdir(d) if f.endswith(".json")}; T = collections.Counter()
+    for name in sorted({q["page"] for q in key}):
+        if name not in where:
+            print("no list for", name); continue
+        path = f"{where[name]}/{name}.json"; D = json.load(open(path, encoding="utf-8")); toks = D["tokens"]
+        for t in toks:                                       # start from the two readings as they were
+            if t.get("third"):
+                t["text"] = t["third"].get("was") or t["text"]; del t["third"]
+        qs = []
+        for q in [q for q in key if q["page"] == name]:
+            w, n_for, n, detail = verdict(q, A)
+            if q["q"] in skip: w, detail = None, "verdict for a letter without reference rows, not applied: " + detail
+            u, v = q["collator"], q["second"]; places = 0
+            for r in q["rows"]:
+                for e in r["tokens"]:
+                    t = toks[e["k"]]; places += len(e["places"])
+                    t.setdefault("third", dict(looks=[]))["looks"].append(dict(question=q["q"], collator=tex_of(u), second=tex_of(v), judged=w, places=e["places"], u=u, v=v))
+            qs.append(dict(question=q["q"], collator=tex_of(u), second=tex_of(v), judged=w, rows=n, places=places, detail=detail,
+                           references=f"{q['references'][next(L_ for L_ in 'AB' if q['label'][L_] == 'collator')]} for `{tex_of(u)}`, {q['references'][next(L_ for L_ in 'AB' if q['label'][L_] == 'second')]} for `{tex_of(v)}`", **{"for": n_for}))
+            T["questions"] += 1; T[f"for the {w}" if w else "not settled"] += 1
+        for t in toks:
+            th = t.get("third")
+            if not th: continue
+            a, b = fnorm(t["text"]), fnorm(t["second"]["text"] or ""); a2, b2 = list(a), list(b); text = t["text"]; ok = True
+            for k in th["looks"]:
+                if not k["judged"]: continue
+                u, v = k["u"], k["v"]; win = u if k["judged"] == "collator" else v
+                for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+                    if op == "replace" and i2 - i1 == j2 - j1:
+                        for d in range(i2 - i1):
+                            if a[i1 + d] == u and b[j1 + d] == v: a2[i1 + d] = b2[j1 + d] = win
+                if k["judged"] == "second":                  # the printed formula takes the second reader's letter at those places
+                    m = re.fullmatch(r"(\s*\$)(.*)(\$\s*)", text, re.S)
+                    new, n = swap(typed(m.group(2)), u, lambda x: tex_of(v), set(k["places"])) if m else (None, 0)
+                    if m and fnorm(new).count(v) == fnorm(text).count(v) + len(k["places"]): text = m.group(1) + new + m.group(3)
+                    else: ok = False
+            for k in th["looks"]:
+                k.pop("u"); k.pop("v")
+            if text != t["text"]: th["was"] = t["text"]; t["text"] = text; T["formulas with a letter changed"] += 1
+            th["settles"] = bool(ok and a2 == b2 and any(k["judged"] for k in th["looks"])); T["formulas looked at"] += 1; T["formulas settled"] += th["settles"]
+        D["third_look"] = dict(by=by, questions=qs)
+        json.dump(D, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print(dict(T))
+
+
 def answers_of(folders):
     A = {}
     for f in folders:
@@ -414,4 +449,5 @@ if __name__ == "__main__":
     elif cmd == "planted": cmd_planted(sys.argv[2:])
     elif cmd == "score": cmd_score(sys.argv[2:])
     elif cmd == "packet": cmd_packet(sys.argv[2:])
+    elif cmd == "apply": cmd_apply(sys.argv[2:])
     else: sys.exit(__doc__)

@@ -1,0 +1,222 @@
+[
+{
+"q": 1,
+"row": "x01",
+"truth": "A",
+"letter": "FRC",
+"other": "FRE",
+"page": 41,
+"line": 5,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 1,
+"row": "x02",
+"truth": "A",
+"letter": "FRC",
+"other": "FRE",
+"page": 40,
+"line": 20,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 1,
+"row": "x03",
+"truth": "B",
+"letter": "FRE",
+"other": "FRC",
+"page": 104,
+"line": 23,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 1,
+"row": "x04",
+"truth": "B",
+"letter": "FRE",
+"other": "FRC",
+"page": 23,
+"line": 13,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 1,
+"row": "x05",
+"truth": "B",
+"letter": "FRE",
+"other": "FRC",
+"page": 123,
+"line": 16,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 2,
+"row": "x01",
+"truth": "B",
+"letter": "FRB",
+"other": "FRS",
+"page": 54,
+"line": 6,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 2,
+"row": "x02",
+"truth": "B",
+"letter": "FRB",
+"other": "FRS",
+"page": 63,
+"line": 9,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 2,
+"row": "x03",
+"truth": "A",
+"letter": "FRS",
+"other": "FRB",
+"page": 11,
+"line": 8,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 2,
+"row": "x04",
+"truth": "A",
+"letter": "FRS",
+"other": "FRB",
+"page": 11,
+"line": 10,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 2,
+"row": "x05",
+"truth": "A",
+"letter": "FRS",
+"other": "FRB",
+"page": 11,
+"line": 9,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 3,
+"row": "x01",
+"truth": "A",
+"letter": "FRA",
+"other": "A",
+"page": 63,
+"line": 21,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 3,
+"row": "x02",
+"truth": "A",
+"letter": "FRA",
+"other": "A",
+"page": 83,
+"line": 20,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 3,
+"row": "x03",
+"truth": "B",
+"letter": "A",
+"other": "FRA",
+"page": 11,
+"line": 2,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 3,
+"row": "x04",
+"truth": "A",
+"letter": "FRA",
+"other": "A",
+"page": 54,
+"line": 8,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 3,
+"row": "x05",
+"truth": "B",
+"letter": "A",
+"other": "FRA",
+"page": 10,
+"line": 12,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 4,
+"row": "x01",
+"truth": "B",
+"letter": "c",
+"other": "r",
+"page": 42,
+"line": 8,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 4,
+"row": "x02",
+"truth": "A",
+"letter": "r",
+"other": "c",
+"page": 43,
+"line": 21,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 4,
+"row": "x03",
+"truth": "B",
+"letter": "c",
+"other": "r",
+"page": 42,
+"line": 1,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 4,
+"row": "x04",
+"truth": "A",
+"letter": "r",
+"other": "c",
+"page": 41,
+"line": 13,
+"judge": "j1",
+"refs_both": false
+},
+{
+"q": 4,
+"row": "x05",
+"truth": "B",
+"letter": "c",
+"other": "r",
+"page": 31,
+"line": 7,
+"judge": "j1",
+"refs_both": false
+}
+]

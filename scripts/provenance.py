@@ -23,6 +23,8 @@ def stages_of(e, facts):
         out += ["editor", "collation"]
     if e.get("formulas_second"):
         out += ["formulas_second"]
+    if e.get("formulas_third"):
+        out += ["letters_third"]
     out = [s for s in out if s not in (facts.get("stages_not_run") or [])]
     last = (facts.get("last_stage") or {}).get(e["name"])    # a page taken out of the run after that stage
     if last:
