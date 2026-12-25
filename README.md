@@ -196,7 +196,10 @@ transcription/machine_readings.tsv   machine proposals for the untranscribed lin
 annotations/review/          brief and verdicts of the visual review of machine readings
 annotations/row_boxes.json   the row boxes behind every page.row number (2,954 rows); `scripts/row_boxes.py check` compares an installation with them
 annotations/examine/         lines whose wording is in question, and alternative wordings to weigh (reports/conjectures.md, doubtful_words.md)
-config/                      decoder and re-ranking settings (chosen on the dev pages)
+config/                      decoder and re-ranking settings (chosen on the dev pages); the readers' briefs; chain.json: the reading chain
+                             by name (gb1 chain v2), stage by stage with its model
+*/PROVENANCE.json            in every folder of results (scripts/provenance.py): which chain and models made it, when, at what cost,
+                             and the stages each page went through, so that results of other chains can be compared with it
 reports/                     results: recogniser.md, more_data.md (second hand, books, sign-level targets), calibration.md, review.md, pipeline.md, alignment.md,
                              translation_review.md, doubtful_words.md, conjectures.md; numbers behind them in reports/data/
 scripts/                     final_sequence.sh (the steps from the trained model to the edition), validators and
