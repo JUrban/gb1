@@ -4914,7 +4914,7 @@ with the applier of commit 55ba0d2 (`S/layout_score.sh data/ms1927/LAY readings_
 | block 14 | 171 | 113 / 56 | 107 / 48 | 107 / 48 |
 | blocks 20, 21 (the known cases) | 329 | 99 / 77 | 89 / 71 | 77 / 71 |
 | block 10 (development, read again) | 260 | 90 / 39 | 53 / 38 | 53 / 38 |
-| all ten later blocks | 1,420 | 653 / 476 | 554 / 367 | 537 / 371 |
+| all ten later blocks | 1,420 | 653 / 476 | 554 / 367 | 545 / 371 |
 
 Against what I wrote at 07:24: (1) six fresh blocks 8 to 30 errors fewer, none worse: **8, none worse**
 (the lower edge; blocks 13, 90, 91, 104 do not move, 16 and 78 gain 4 each); (2) block 12 at least 50
@@ -4941,7 +4941,7 @@ belongs to (tests `test_chain_over_three_pages`, `test_insertion_into_an_inserti
 | block 12 | 401 | 259 / 255 | 184 / 163 | **89 / 48** | 78 / 48 |
 | block 14 | 171 | 113 / 56 | 107 / 48 | 79 / 48 | 72 / 48 |
 | block 10 | 260 | 90 / 39 | 53 / 38 | 44 / 38 | 44 / 38 |
-| all ten later blocks | 1,420 | 653 / 476 = 46.0 / 33.5 % | 554 / 367 | **431 / 252 = 30.4 / 17.7 %** | 402 / 256 |
+| all ten later blocks | 1,420 | 653 / 476 = 46.0 / 33.5 % | 554 / 367 | **431 / 252 = 30.4 / 17.7 %** | 401 / 252 |
 | blocks 1-10 (development) | 2,209 | 507 / 305 = 23.0 / 13.8 % | 359 / 246 | **350 / 246 = 15.8 / 11.1 %** | 327 / 259 = 14.8 / 11.7 % |
 | all 19 | 3,629 | 1,160 / 781 = 32.0 / 21.5 % | 913 / 613 | **781 / 498 = 21.5 / 13.7 %** | 728 / 511 |
 
@@ -4956,7 +4956,7 @@ Reading.
   (507 -> 350).  So "the development pages are unusually full of insertions" is half true: they are the
   pages Bernays reworked, and so are 11-15.
 * Struck text: the transcription keeps some of it (page 3, the heading of page 20 in part) and leaves
-  out other (pages 4, 8, 20).  Removing it gains on balance (350 -> 327, 431 -> 402) and loses found
+  out other (pages 4, 8, 20).  Removing it gains on balance (350 -> 327, 431 -> 401) and loses found
   words (246 -> 259).  The edition has to show struck text as struck; both figures are reported.
 * Cost: 25-28k reader tokens a page, less than half of the image pass, and it reads no shorthand.
 * It is the largest step since the reading passes and changes no word.  What reads a page like a
@@ -5011,3 +5011,33 @@ of the words that counted as missing were on the page and read, in another place
 mostly recognition again: a wrong word in 8.8 % of the places.  Extra words are concentrated in blocks
 4 and 8 (30 and 28): the two lists side by side on page 4 that the first record could give only as an
 approximate row order, and the struck rows of page 8.
+
+## The other worker's review of the layout result: two sums corrected, his three checks run (07:44)
+
+`advice/adviser/23-links/review.md` (commit f844d4c).
+* **Two totals were wrong** (my sums by hand, in report and notebook): the frozen test with struck words
+  removed is 545 / 371 on the ten later blocks, not 537 / 371; the chained version with struck words
+  removed is 401 / 252, not 402 / 256.  Corrected in both places; every other total recomputed from the
+  per-block figures and found right (554/367, 359/246, 913/613, 881/630; 431/252, 350/246, 781/498,
+  327/259, 728/511).
+* **"Fresh" blocks.**  He had marked layout changes on pages 16 and 78 by eye for his detector test; the
+  readers did not have his marks; those are the two of the six blocks that gain.  Wording in the report
+  changed to "neither I nor the readers had examined".
+* **Where the ink travels** (his suggestion, now in the applier: every word of a presentation carries
+  the page, row and position it stood at; the texts are built from the locations and checked: no word
+  lost or doubled; `layout_sources` in the output rows; test `test_every_word_keeps_its_location`).
+  Block 12's input after the layout step: 221 scored words from page image 12, **114 from page image
+  11, 130 from page image 15**.  110 of them stand in rows of the X1p training file (the chain's own
+  reading of those rows), none in rows of the X1 file (the alignment had left the block of page 11
+  unlabelled).  His prediction (at least 70 words from physical page 11, some in X1p rows): yes.
+  Consequence for the runs in training: X1 and X1p are scored as planned, on the physical pages; any
+  figure that combines X1p with the layout step gives block 12 apart, as reading of rows the model was
+  trained on (pseudo-labels, no transcription), and the later blocks without imported rows separately.
+* **One missing entry.**  He predicted that the Sonnet record holds the request on page 12 without the
+  shipment from page 11 and that supplying that one entry recovers at least 75 missing words of block
+  12.  The Sonnet record has the mark on page 12 (row 8, from page 11, called "unsure") and the block of
+  page 15 for page 11, and no entry for the block of page 11.  With that one entry copied from the
+  Opus record and nothing else changed: block 12 from 273 / 255 to 159 / 131 (**124 words recovered**),
+  block 10 from 90 to 45 errors.  So a record can be repaired at its broken link, and the applier's
+  note "a mark calls for text from page N; no entry of that page supplies it" says where: a second
+  reader needs only the two ends.

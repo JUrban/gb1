@@ -104,10 +104,12 @@ def _digits(x):
     return d.lstrip("0") or ("0" if d else "")
 
 
-def present_run(pages, struck, moves):
+def present_run(pages, struck, moves, sources=False):
     """One presentation of a run.  pages: [dict(name, lines, rows (applied entries), marks, number, order)], in the run's
     order.  Returns ({name: {line: text}}, notes).  Words are removed (struck) or moved (insertions, pieces); none is changed.
-    struck="mark" keeps the struck words and writes them as ~~word~~.
+    struck="mark" keeps the struck words and writes them as ~~word~~.  With sources=True a third value gives, for
+    every word of the result, where it stood: {name: {line: [(page name, line, word position), ...]}}.  The result is
+    built from these locations and checked: every word of the reading appears exactly once, or not at all if struck.
     A move whose target row itself moves travels with that row (a block for page 12 that calls for a block from page 15).
     A move is left out, with a note, when its target does not exist, leads back to itself, or is another page that is
     not among `pages`."""
@@ -197,19 +199,26 @@ def present_run(pages, struck, moves):
             while pend and pend[0][0] <= upto:
                 mv = pend.pop(0)[2]
                 if mv["kind"] == "words":
-                    new.extend(word(mv["src"], x) for x in mv["pos"] if keep(mv["src"], x))
+                    new.extend((mv["src"], x) for x in mv["pos"] if keep(mv["src"], x))
                 else:
                     for r in mv["rows"]:
                         new.extend(render(r))
         flush(0)
         for x, w in enumerate(toks[k], 1):
             if keep(k, x) and x not in taken[k]:
-                new.append(word(k, x))
+                new.append((k, x))
             flush(x)
         flush(10 ** 7)
         return new
 
-    out = {P["name"]: {l["line"]: ("" if (P["name"], l["line"]) in whole else " ".join(render((P["name"], l["line"])))) for l in P["lines"]} for P in pages}
+    src = {P["name"]: {l["line"]: ([] if (P["name"], l["line"]) in whole else render((P["name"], l["line"]))) for l in P["lines"]} for P in pages}
+    placed = [loc for rows in src.values() for locs in rows.values() for loc in locs]
+    every = {(k, x) for k, ts in toks.items() for x in range(1, len(ts) + 1)}
+    dropped = {(k, x) for k in toks for x in gone[k]} if struck is True else set()
+    assert len(placed) == len(set(placed)) and set(placed) == every - dropped, "the layout step lost or doubled a word"
+    out = {n: {line: " ".join(word(k, x) for k, x in locs) for line, locs in rows.items()} for n, rows in src.items()}
+    if sources:
+        return out, notes, {n: {line: [(k[0], k[1], x) for k, x in locs] for line, locs in rows.items()} for n, rows in src.items()}
     return out, notes
 
 
@@ -247,7 +256,7 @@ def apply(a):
     if stale:
         print(f"  ! the layout record of {len(stale)} pages was made for another reading of their rows; word positions may be off: {', '.join(stale[:6])}")
     for tag, (st, mv) in (("layers", (False, True)), ("nostruck", (True, False)), ("survive", (True, True)), ("marked", ("mark", True))):
-        texts, notes = present_run(pages, st, mv)
+        texts, notes, srcs = present_run(pages, st, mv, sources=True)
         os.makedirs(f"{a.run}/{pre}_{tag}", exist_ok=True)
         for P in pages:
             R, A, g, by = raw[P["name"]]
@@ -255,6 +264,7 @@ def apply(a):
             for l in out["lines"]:
                 l["corrected"] = dict(l.get("corrected") or {}, text=texts[P["name"]][l["line"]])
                 l["corrected"].pop("emptied", None)
+                l["layout_sources"] = srcs[P["name"]][l["line"]]          # where each word of this row stood: page, row, position
                 if l["line"] in by:
                     l["layout"] = by[l["line"]]
             order = P["order"] if mv else None

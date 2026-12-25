@@ -105,3 +105,12 @@ def test_repeated_position_or_row_does_not_duplicate_ink():
     assert t == {0: "ziel ein ein", 1: "zwei", 2: "drei"}
     t = lp.present(lines, [dict(move, continues=[2, 1, 2])], False, True)
     assert t == {0: "ziel ein ein zwei drei", 1: "", 2: ""}
+
+def test_every_word_keeps_its_location():
+    used = [e for e in ANS if lp.used(e)]
+    P = [dict(name="p", lines=LINES, rows=used, marks=[], number=None, order=None)]
+    t, _, src = lp.present_run(P, True, True, sources=True)
+    toks = {l["line"]: lp.row_text(l).split() for l in LINES}
+    for line, locs in src["p"].items():
+        assert t["p"][line] == " ".join(toks[r][x - 1] for _, r, x in locs)
+    assert src["p"][1] == [("p", 1, 1), ("p", 1, 3), ("p", 2, 1), ("p", 2, 2), ("p", 5, 1), ("p", 5, 2), ("p", 1, 4), ("p", 1, 5)]
