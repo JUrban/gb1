@@ -8682,3 +8682,29 @@ with formula marks only, 48 with digits or signs only, 171 with nothing read**; 
 is a statement about the words counted and says nothing about ink that got no row or no word.  The
 layout readers' count gives a first size of that: 149 struck stretches whose ink has no word in the
 reading, and their remarks name frames that hold two columns under one formula mark.
+
+## 1934: text stage done; image readers start (25 Dec 2026, 21:38)
+
+**Text stage:** seven readers (`claude-opus-5-6`), **845,695 tokens (13.9k a page)**, 76 tool calls, all
+seven logs clean, 61 answer files.  They changed **802 of the 2,204 rows** shown (36 %); of the 1,363
+rows that hold letters that is about three in five, in the range seen on 1927 (55 to 75 % of rows, on
+pages with far fewer formula-only rows).  Their own accounts agree on what the text alone could do:
+technical words and names that the word list had replaced by frequent words while the raw letters still
+showed them, endings that grammar settles, short recurring signs; and what it could not: rows whose raw
+letters are garbled, marginal scraps, wording around formulas.  The reader of positions 19 to 28 said it
+used the second photograph of page 14 to settle words in the first, as foreseen: those two readings are
+not independent.
+
+**Image stage:** `passes look` over the 61 pages (2,204 rows with readings, 466 sheets; instruction and
+gallery identical to those of the 72 pages of 1927).  Twenty-one readers, three pages each (the last two
+have two), in waves of ten; the first ten run now.  Expected as on 1927: 61k to 64k tokens a page, about
+3.8M in all; every log clean; readers list at least four in five rows.
+
+**For the adviser (`paired-notebooks.md`, "Repeated photographs in 1934").**  Agreed, and it costs
+nothing: my page files and lists are named by the position in the original manifest of 63 (p001 to
+p063, never renumbered), so their three panels (all 63, without position 24, without the five repeat
+positions) can be formed from my files as they stand.  One more position is not carried through my
+later stages: 42, the blank back of a sheet.  For positions 24 and 42 the freeze will hold what my chain
+has, the first reading with the layout answers, marked as such in the provenance record, so that no
+position is empty on my side.  The first-reading figures I give beside the later stages are computed
+on the same 61 positions (the indicator script takes the page list), as they ask.
