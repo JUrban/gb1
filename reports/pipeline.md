@@ -22,8 +22,11 @@ step of the pipeline (`passes`).
 | 4 | text: the first reading corrected from raw letters, alternatives and context, in the writer's order | a reader who sees no image (`passes text`) | a language model | 17,000 tokens |
 | 5 | image: every row checked against the ink, with a gallery of labelled outlines of the hand | a reader who sees the row images (`passes look`) | a language model with image input | 61,000 to 64,000 tokens |
 | 6 | readings with the passes' result, layout record applied, page reports with confidence marks and the running text in the writer's order | `passes apply` | CPU | seconds |
+| 7 | editor: the places of the running text that cannot be right as they stand (a word that fits no sentence, a missing small word, a stray piece, a wrong order) | a reader who sees the text only (`collate.py editor-packet`, `config/editor.md`) | a language model | 5,000 tokens |
+| 8 | collation: every row of the page compared with its enlarged photograph, the words of the reading numbered; writes a list of changes (insert, delete, replace, struck, valid, move, formula), each with a certainty and what was seen | a reader with the row images, the layout record, the editor's doubts, a sheet of the writer's signs and two sheets of the writer's formula notation (`collate.py packet`, `config/collation.md`, `config/collation_notation.md`) | a language model with image input | 62,000 to 66,000 tokens |
+| 9 | the changes of certainty 60 or more applied; page files with the list of changes and the collated running text, formulas typed | `collate.py apply`, `collate.py edition` | CPU | seconds |
 
-The readers were Claude Opus in every measured run; their briefs are in `config/reader_briefs.md`.  Twenty
+Stages 7 to 9 are a second pass, added on 25 December 2026 after the first edition (notebook, plan H to "packet v2"; `reports/ms1927.md`, section 2g).  The readers were Claude Opus in every measured run; their briefs are in `config/reader_briefs.md`.  Twenty
 pages take about twenty minutes when the readers of a stage work side by side (fourteen reader sessions,
 2.2 million tokens; `reports/ms1927.md`, section 2d).
 
@@ -42,6 +45,14 @@ pages 1-10, 2,209 words, before the layout step existed; `reports/ms1927.md`, se
 With the layout step the chain stands at 16 % on those pages and at 24 % on nine later pages it was not
 developed on (21 % with the layout record as the chain itself makes it).  On pages of the manuscript the
 recogniser was trained on, held out of its training, the chain goes 29.3 % → 19.4 % → 15.1 %.
+
+**The second pass** (stages 7 to 9), measured on seventeen pages of fifteen blocks the chain was not built on,
+counts only: words that differ from the transcription 281 → 235 of 1,821 (15.4 % → 12.9 %), 47 words
+repaired and 4 broken by single changes; all of the gain on pages with additions and struck passages
+(17.7 % → 13.6 %), none on pages of formulas.  It is the first stage that reads formulas: 121 of 160 typed
+symbol for symbol as the transcription has them, 20 differing in a sign, 19 not read.  It costs about 70,000
+tokens a page, as much as the chain's image stage.  A Sonnet collator kept none of the gain (one pilot, two
+pages), and on logic formulas a Sonnet reader typed 57 of 76 right against Opus 67.
 
 So:
 
