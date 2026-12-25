@@ -2,6 +2,8 @@
 
 The optional `pipeline.py local` command runs prepared layout, text and image passes on a local GPU. On this host the [R9700 server](runtime.md) runs Qwen4-35B-A3B Q5_K_M and the F16 projector in two slots. All results below are on historical 1929/30 development data or the training gallery. No 1927 or 1934 material enters these trials.
 
+[H2 formula pilot](h2/README.md) · 27 of 190 marked expressions were recovered exactly. Inspect JSON escapes before scoring TeX.
+
 ## What to try
 
 * **Text correction.** On a fresh prepared pass try `--reasoning-budget 2048 --preserve-formula-spacing`. [The first pilot](results.md) tied A1 at 76 errors on 420 tokens. [Longer inference](budget.md) reached 66, versus 70 for the original after the same spacing repair. [Inserting the actual next page](next.md) gave four more errors than an unrelated passage on a separate comparison. Inspect changes before use.

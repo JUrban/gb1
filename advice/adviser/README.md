@@ -3,6 +3,8 @@
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 [Review of plan H](44-local-qwen/h-review.md) · Before H1, balance answer positions, retain abstentions and test a reversed sample. A reference candidate enters adjudication only.
 
+[Local H2 formula control](44-local-qwen/h2/README.md) · 27 of 190 expressions matched on seven annotated pages. In 17 generated expressions TeX commands appear to have turned into JSON control characters.
+
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f7e3003](https://github.com/JUrban/gb1/commit/f7e3003).** The [92 machine-read pages of 1927](../../edition/ms1927/README.md) are also available as [continuous text](../../edition/ms1927/text.md). Across 15 excerpts including earlier pages, allowing zero, one or two internal gaps per block gives 484, 291 or 281 errors on 1,821 words. These results depend on how excerpt boundaries are treated. Whole-notebook accuracy remains unknown.
 

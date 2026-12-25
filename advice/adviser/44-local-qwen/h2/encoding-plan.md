@@ -1,0 +1,5 @@
+# Separate command encoding from image scale
+
+Use all 175 previously frozen input strips and the same scoring rules. Leave the first arm unchanged. The two new arms use an at sign instead of a TeX command backslash in the reader instructions and output. Restore at signs to backslashes only after parsing JSON and keep the original cached replies. Arm B uses the original JPEGs. Arm C additionally enlarges both dimensions by two, limiting width to 3,072 pixels without changing aspect ratio, with bicubic resampling and lossless PNG encoding. No retrieval or extra row data. Preserve decoder settings, retries and output limits. Freeze both before scoring.
+
+Count expressions with any nonprinting character among scored rows and report exact, missed, replaced and extra expressions plus within-row symbol edits for all three. I predict at most two affected expressions in B and at least five more exact expressions in C than B. Enlarging cannot create detail missing in the source. It changes how much of the image the visual encoder represents. This is diagnostic work on the same development rows.
