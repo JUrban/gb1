@@ -6783,3 +6783,116 @@ found 183 → 107.
 
 Image stage: 24 Opus readers of three pages in one shared copy (`S/n79/look`, own `work_X/` each);
 the first twelve launched 14:14, the others as these come back.
+
+## Result N79: 72 pages read; the blind test as I set it is missed, and the miss is in the measure (14:31)
+
+**Image stage.**  24 Opus readers of three pages, launched 14:14 to 14:20, all back by 14:26:
+**4,312,728 tokens** (134k to 230k a reader, 59.9k a page), 51 to 81 tool calls, 34 to 61 images opened
+by each reader; every tool log clean (two strings my check flagged were a crop inside the reader's own
+folder and a word in a report), no reader touched another's pages.  72 answer files, all valid; 2,970
+checks: confirmed 61.9 %, corrected 32.8 %, reverted 0.7 %, **unsure 4.6 %** (by reader 1.0 to 12.1 %).
+`passes apply`: 1,719 rows carry a corrected reading, 1,325 of them from the image pass, 3 left empty;
+layout applied as after the text pass (112 rows struck whole, 61 partly, 64 insertions, 154 pieces,
+6 blocks on another page).
+
+**The whole run: 7,288,047 tokens** (layout 1.96M, text 1.01M, image 4.31M; 101k a page, noon 111k a
+page), 49 reader sessions, 49 clean logs, 72 of 72 pages through every stage.  No GPU (57 MiB at every
+check).
+
+**Expectations, one by one.**
+
+| | expected | found | |
+|---|---|---|---|
+| text readers change | 55-75 % of the rows | 59.0 % (two readers 36 and 38 %) | met for the stage, missed for two readers |
+| image readers list | at least 80 % of the rows | 77.1 % (nine readers 47-75 %) | **missed** |
+| checks left unsure | 4-9 % | 4.6 % | met |
+| mean mark after both passes | 0.86-0.89 | 0.880 | met |
+| predicted misread | 11-14 % | 12.0 % | met |
+| reader logs | all clean | 49 of 49 | met |
+| cost | 6.2-6.8M | 7.29M | **missed** (said before the image stage: about 7.3M) |
+| blind blocks, layout applied, struck text kept | 119-188 errors (0.35-0.55 of 341) | **246 = 34.6 %** (0.72) | **missed** |
+| right, of the words read that are not extra | 85-92 % | **76.5 %** | **missed** |
+
+The rows-listed miss is the one I had named as likeliest: the nine readers under 80 % have the formula
+pages (112, 76-84, 90-102 and their leaves).  On rows with three or more words (a measure added after
+the fact, as for the text readers) every reader lists 88 to 100 %, all together 95.2 %.  No reader
+"lists few rows" in the sense of the rule, and all 72 pages count as read.  The cost miss is my
+estimate: I priced by words, and a reader's cost goes by pages and rows.
+
+**The blind test.**  Nine blocks of 30 words or more (711 words; block 85 has 27 and is not counted;
+the plan's "ten blocks, 805 words" was from memory).  By stage, rows in the row finder's order unless
+said:
+
+| | errors | | words not found |
+|---|---|---|---|
+| first reading | 341 | 48.0 % | 183 |
+| after the text pass | 278 | 39.1 % | 107 |
+| after the image pass | 261 | 36.7 % | 81 |
+| layout applied, struck text kept (the measure I set) | **246** | **34.6 %** | 71 |
+
+Outside the range, on the bad side, and by a lot.  By block the result splits in two: blocks 78, 84,
+90, 101 have 15.7, 12.1, 5.9 and 19.4 %; blocks 73, 81, 91, 104, 105 have 52.1, 52.9, 48.2, 40.0 and
+47.9 %.  Nothing in between.
+
+**Why (looked at without reading a word: `S/n79/profile.py` prints one mark per step of the
+alignment).**  In each of the five bad blocks the marks fall in two runs: one stretch of 25 to 115
+words nearly all right, and one stretch nearly all wrong or missing.  The scorer searches a block as
+ONE unbroken window of the reading ("untranscribed rows in the middle of a block count as extra
+words").  These five blocks are not one passage.  Scored with one cut allowed (`S/n79/segscore.py`:
+the block may be cut in up to K places, each piece is searched as its own window later in the reading,
+and reading words between two pieces are free only if at least 15 are skipped), the pieces are found at:
+
+| block | piece 1 | piece 2 | between them |
+|---|---|---|---|
+| 73 | words 1-105: image 111 rows 2-15 (9 errors) | words 106-219: image 76 rows 6-28 (18 errors) | three whole pages (writer's 74, 75, 76) |
+| 81 | words 1-16: image 113 rows 2-3 | words 17-31: image 113 row 22 | 67 words of the reading |
+| 91 | words 1-32: image 88 rows 2-5 | words 33-56: image 88 rows 11-13 | 65 words |
+| 104 | words 1-29: image 99 rows 1-6 | words 30-80: image 99 rows 19-22 | 98 words |
+| 105 | words 1-27: image 117 rows 1-3 | words 28-48: image 117 rows 8-11 | 32 words |
+
+So the editors transcribed the prose of these pages and left out what stands between (formula rows
+with their few words; for block 73 three pages), and the transcription file gives the two passages as
+one block.  The one-window measure then has to throw one passage away whole: block 73 alone costs 105
+"errors" for a passage that the reading has with 9.  The four good blocks are one passage each; for
+them one cut or three change nothing (11, 8, 6, 7 errors at every K).
+
+**The same nine blocks, piece by piece** (K = 1; post-hoc, made after the result was seen; the
+pre-registered figure is the 246 above):
+
+| | errors | |
+|---|---|---|
+| first reading | 229 | 32.2 % |
+| after the text pass | 146 | 20.5 % |
+| after the image pass | 104 | 14.6 % |
+| layout applied, struck text kept | **85** | **12.0 %** |
+
+K = 2 gives 84, K = 3 gives 84.  The smallest gap that counts as a cut: 5, 10, 15, 25 words all give
+85; 40 gives 90; 80 gives 120 (then the cuts of blocks 91 and 105 are no longer allowed).  By block,
+first reading -> end: 73: 78 -> 27 (12.3 %); 78: 24 -> 11; 81: 15 -> 10 (29.4 %); 84: 16 -> 8;
+90: 29 -> 6; 91: 20 -> 5; 101: 12 -> 7; 104: 24 -> 7; 105: 11 -> 4.  The ratio to the first reading is
+0.37, inside the range I had set for the ratio; that cannot count as the expectation met, because the
+measure was chosen after the miss.  What it can count as: the reason of the miss is shown block by
+block, with a measure that leaves the four unbroken blocks exactly where they were.
+
+**The marks on these blocks, piece by piece** (`S/n79/conf_seg.py`; 702 words of the reading):
+right 90.9 %, mean mark 0.885 (the marks promise 2.3 points LESS than was found).  High 411 words,
+94.9 % right; medium 278 words, 86.7 %; `[Wort?]` 13 words, 7 right.  12 words stand where the
+transcription has none; without them 92.5 % right.  Words of the transcription that the reading lacks:
+21 of 711.  (With the one-window measure the same table says 75.3 % right against 0.885 promised; that
+is the thrown-away passages again, not the marks.)
+
+**What I take from it.**
+1. The measure of `scripts/score1927.py` is wrong for transcription blocks that are excerpts, and it
+   errs against the reading by a factor of three here.  It needs the cut as an option, with a test,
+   and the earlier figures (nine development pages, six blocks of this morning) need a second look
+   with it: if any of those blocks is two passages, the 24 / 21 % I have been quoting is too high in
+   the same way.  Next step, before anything is published with an estimate.
+2. I wrote an expectation on a measure whose assumption (one block, one passage) I had not checked on
+   the blocks it was to be applied to.  The profile of marks would have shown it on the first reading,
+   before any reader ran.  Rule from now: before an expectation is set on a block score, look at the
+   shape of the alignment at first reading.
+3. On formula pages the chain does not read worse than on prose pages: 12.0 % on the blind blocks
+   (prose passages of formula pages) against 21 % quoted for the earlier blocks.  That is unexpected
+   in the good direction and must be checked against item 1 before it is believed.
+4. The blind blocks are now looked at in aggregate (marks per word, no word read by me).  They stay
+   unread by me, but they are no longer untouched: the cut measure was designed on them.
