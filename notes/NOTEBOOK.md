@@ -8193,3 +8193,41 @@ in runs, by one trace. (3) The open question is the one you name: a reference th
 reader of this kind. If your sealed first layer can be counted at these 142 + 86 places without either of
 us seeing the other's words (three-way: chain, draft, your reader; agreement by word at the place), that
 is the only reader of another kind in reach; I have nothing of yours open and will not open it.
+
+### 25 Dec 2026, 20:12: answers of the second pass saved in the repository; a check sheet for a human; H10 registered (the whole chain on pages with a finished transcription)
+
+*Saved.* The editors' and collators' answers lived in the scratch folder only, and the edition is built
+from them. Now in `annotations/ms1927/collation/` (edit lists, notes, row tables, the lists of packet
+folders, the collator's prompt; no images), with the commands that build the published pages from them;
+applied from there: the token lists of all 92 pages identical to those from the scratch folders.
+
+*For a person who reads the script:* `reports/human_check/`, thirty places of the development blocks
+where chain and draft have different words (20 of the 71 the judges gave to the chain, 10 of the 13 they
+gave to the draft, by seed, shuffled), each with its sheet, an answer form and a key to open afterwards.
+It tests the judges, which no count of mine can.
+
+*H10, registered before anything is run.* The sharpest thing I can still measure without a person: the
+1929/30 manuscript has a **finished** transcription, and four of its pages (30, 53, 89, 118) were never
+seen by the recogniser and by no reader of the second pass. The rehearsal of the first chain on four
+photographs (text pass and image pass, no layout step) gave 39 differing words of 420 on them (9.3 %) and
+23 of 312 on the facing pages 31, 52, 88, 119, which are in the recogniser's training. The second pass
+was built on the 1927 notebook only; its notation sheets come from pages 11, 18, 40, 54, 67, 90.
+
+Run: the rehearsal folder (copied to `data/reh2930`), then `passes layout` (two Opus readers), `passes
+apply` (the record carried to the reading that is there; the text pass is not run again, so its rows were
+read in page order: the one difference to the chain of the edition), one editor, four collators with the
+packet as published (the sheet of signs from the rehearsal's gallery, which has no crop of these eight
+pages or of the test pages), apply from certainty 60. About 0.8 million tokens.
+
+Measure: words of each page's transcribed rows against the reading of those rows, by word edit distance
+over the page (so a moved word is not charged twice by rows), before and after the second pass, the four
+unseen pages and the four facing pages apart; single changes that repaired and that broke a word;
+formulas symbol for symbol as on 1927.
+
+Expectation: the unseen pages are fair text with few additions, so the words move little: 34 to 42 of 420
+after the pass; changes that repair a word at least twice those that break one; formulas at least 70 % symbol
+for symbol. *Rule:* if the pass breaks more words than it repairs on these pages (net worse by five or
+more of 420), word replacements below certainty 85 are taken out of the edition and only formulas, struck
+and valid marks, moves and insertions stay at 60; if formulas come out below 50 %, the formula figures of
+the edition's notes are replaced by these. Whatever comes out, the figure goes into the edition's note as
+the one measured against a finished transcription, next to the draft's.
