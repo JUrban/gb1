@@ -1,0 +1,55 @@
+# Do short Qwen choices identify useful full requests on different pages?
+
+## Decision before preparing any new answers
+
+The [retrospective selector](selective-choice.md#results-on-the-same-20-pages)
+passed its thresholds, with only two fewer errors than full strict
+across the 20 familiar pages. Test **that exact rule** on all 22
+1929/30 development pages of historical blind A1 + LMB fold 1. Its
+known baseline is 303 errors on 165 scored rows with 1,078 tokens.
+The machine has the blind projections for folds 0, 1 and 2. Fold 1
+is disjoint both from the 20 pages and from the separate forward-only
+study on fold 2, which is still running. Neither its result nor any
+choice on it affects this plan.
+
+The earlier [unqualified full-page pilot](followup-plan.md) stays
+closed. Its zero-reasoning follow-up, and the patch experiment, will
+not run. The GPU comparator here is the later strict reader with 2,048
+reasoning tokens and guarded spacing. This is a new development test.
+No reserved inputs or other notebooks. No next passage for either
+reader. No reference, previous answer, continuation, or training
+example in any request.
+
+1. Prepare one common set of page packets. Use the same CPU Qwen4
+   short prompt, marked first option and eight alternatives at most.
+   Alternate the order of the forward and reverse calls between
+   pages. Keep the existing length retry and first fallback. Check
+   all reply hashes and replay locally.
+2. Before GPU replies or scores, freeze the rank of the full calls
+   (groups of five targets or the page remainder). Count differences
+   of decoded strings under reversal. Descend by count, then ascend
+   by physical page and group index. Keep half rounded up. Freeze the
+   same three controls by displayed disagreement, length and forward
+   switches. Untargeted rows retain first. Include pages without any
+   eligible rows in coverage.
+3. After the notebooks and the queued displaced-image control, run
+   every full group using two GPU slots. Neither the full calls nor
+   their prompts see the short choices. Freeze all answers and replay
+   them offline. For each rank, take strict for every target in a
+   selected group and forward everywhere else. Score once. Charge
+   all calls required for each policy, including retries, counting
+   both short orders for the primary and forward only for controls.
+4. Predict at least two fewer word errors than forward and no more
+   than two extra versus full. Require both, at least 35% less total
+   generation than full, lower errors than the exact mean uniform
+   half and at least two fewer errors than the best of the three
+   controls. Also require at least ten fewer errors than optical
+   first. Use integer counts for decisions. No choosing a different
+   rank if this fails.
+5. Report paired gross gains and costs, page wins and losses, prompt
+   and generated tokens, separate measured run times and failures.
+   Report the exact uniform subset tail with ties and paired
+   bootstrap intervals for percentage points saved over forward and
+   full (10,000 whole-page draws, seed 4441, descriptive only).
+   Adjacent pages are dependent. Even success would warrant a timed
+   scheduling experiment, not a change to the running readers.
