@@ -45,3 +45,31 @@ at least four times the page rate, and no fallbacks in either arm.
 Use exact integer comparisons. These are engineering thresholds
 on this panel, without a claim of statistical equivalence.
 Do not replace an existing default or alter the notebook runs.
+
+## Preparation
+
+[Full reader](full2.py) · [Retry and replay checks](test_full2.py)
+
+The GPU template gives 76 requests, 296,347 prompt tokens and
+5,038 for the longest. With the full 6,144-token retry, even that
+request fits a 16,384-token slot. Both readers target the same 334
+rows in the same order within each page and agree on every first
+reading. No answers were generated in preflight.
+
+Use the same [packet](forward2.md) and server as for the
+[GPU comparison](forward2-gpu.md). Run the second part only after
+the previous serving check qualifies.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_full2 test_selective1_full test_choice)
+python -B "$D/full2.py" size --packet "$PACKET" --out "$FULL"
+```
+
+```bash
+python -B "$D/full2.py" read --packet "$PACKET" --out "$FULL"
+sha256sum "$FULL/frozen.json" > "$FULL/answers.sha256"
+python -B "$D/full2.py" replay --packet "$PACKET" --out "$FULL"
+sha256sum --quiet -c "$FULL/answers.sha256"
+```
