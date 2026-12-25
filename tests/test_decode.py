@@ -195,3 +195,39 @@ def test_written_form_schemes():
         charset.set_units([], signs=False)
         signs.set_scheme("r1")
     assert charset.signs_on() is False and signs.scheme() == "r1"
+
+
+def test_second_output_layer_and_outside_schemes():
+    """A second output layer on a middle encoder layer; its targets are the written form of the spelling targets.
+    A model without it is unchanged (same parameters, same forward result as before the option existed)."""
+    import torch
+    from htr import charset, signs
+    from htr.model import build_model
+    from htr.train import second_targets
+    a = dict(width=16, rnn=32, layers=4, drop=0.0, hstride=2, heads=2)
+    torch.manual_seed(0)
+    plain = build_model(charset.vocab_size(), a)
+    torch.manual_seed(0)
+    two = build_model(charset.vocab_size(), dict(a, aux2_layer=2))
+    assert plain.head2 is None and [k for k in two.state_dict() if k not in plain.state_dict()] == ["head2.weight", "head2.bias"]
+    two.load_state_dict(plain.state_dict(), strict=False)
+    x, xl = torch.rand(2, 1, 96, 256), torch.tensor([256, 200])
+    plain.eval(); two.eval()
+    with torch.no_grad():
+        y0 = plain(x, xl)
+        y1, mid, z2 = two(x, xl, with_aux2=True)
+    assert torch.allclose(y0, y1, atol=1e-5) and mid == [] and z2.shape == y1.shape
+    texts = ["die wahrheitsfunktion, nicht", "aussage"]
+    ids = [charset.encode(t) for t in texts]
+    Y, yl = torch.tensor(sum(ids, [])), torch.tensor([len(i) for i in ids])
+    Y2, yl2 = second_targets(Y, yl, "r3")
+    assert charset.decode(Y2.tolist()) == "die wrhtsfnktn, nicht" + "esg" and yl2.tolist() == [21, 3]
+    Y0, yl0 = second_targets(Y, yl, "r0")
+    assert Y0.tolist() == Y.tolist() and yl0.tolist() == yl.tolist()
+    assert signs.reduce_word("aussage", "r0") == "aussage" and signs.scheme() == "r1"
+    try:
+        signs.set_scheme("no-such-scheme")
+        raise AssertionError("an undefined scheme was accepted")
+    except ValueError:
+        pass
+    assert signs.scheme() == "r1"

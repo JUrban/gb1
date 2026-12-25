@@ -58,20 +58,58 @@ def keep_words() -> set:
 # The vowel symbol is the letter "e": no new output symbol is needed, a recogniser pre-trained on spelling keeps its
 # output layer, and every tool that expects lower-case letters keeps working.  Same definitions as
 # data/agents/_shared/schemes.py (studies of 24/25 Dec 2026), which writes the vowel symbol as "V".
+#
+# Further schemes can be defined outside this file, in config/schemes.json:
+#   {"NAME": {"module": "path/to/file.py", "call": "function", "kwargs": {...}, "strip": "characters to remove"}}
+# NAME's key of a word is function(word, **kwargs) with the listed characters removed; it has to consist of the letters
+# a-z ä ö ü.  The function decides everything itself (also which frequent words keep their spelling).  This is how a
+# rule-based form from the textbooks, or a form learned from alignments, is tried without touching this file.
+# "r0" is the spelling itself (for controls).
 SCHEMES = ("r1", "r2", "r3", "r4")
 VOWEL = "e"
 _SCHEME = "r1"
+_EXT: dict = {}
 _VRUN = re.compile(r"[aeiouäöü]+")
 _END = ("en", "em", "er", "es", "e", "n", "s")
 _FORMS: set | None = None
+
+
+def _external(name: str):
+    """word -> key for a scheme of config/schemes.json (loaded once, results cached)."""
+    fn = _EXT.get(name)
+    if fn is None:
+        import functools
+        import importlib.util
+        import json
+        cfg = {}
+        if os.path.exists(f"{ROOT}/config/schemes.json"):
+            cfg = json.load(open(f"{ROOT}/config/schemes.json", encoding="utf-8"))
+        if name not in cfg:
+            raise ValueError(f"unknown written-form scheme {name!r}; known: {SCHEMES + ('r0',)} and {sorted(cfg)} of config/schemes.json")
+        c = cfg[name]
+        path = c["module"] if os.path.isabs(c["module"]) else f"{ROOT}/{c['module']}"
+        spec = importlib.util.spec_from_file_location(f"_scheme_{name}", path)
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        call, kw = getattr(mod, c["call"]), c.get("kwargs") or {}
+        drop = str.maketrans(c.get("map") or {}) | str.maketrans("", "", c.get("strip") or "")
+
+        @functools.lru_cache(maxsize=None)
+        def fn(w, _call=call, _kw=kw, _drop=drop):
+            k = _call(w, **_kw).translate(_drop)
+            if not k or not _RUN.fullmatch(k):
+                raise ValueError(f"scheme {name}: key {k!r} of {w!r} is not a run of the letters a-z ä ö ü")
+            return k
+        _EXT[name] = fn
+    return fn
 
 
 def set_scheme(name) -> None:
     """Choose the written-form scheme for reduce_word (True / None = r1, the original sign-level targets)."""
     global _SCHEME
     name = "r1" if name in (True, None, "", False) else str(name)
-    if name not in SCHEMES:
-        raise ValueError(f"unknown written-form scheme {name!r}; known: {SCHEMES}")
+    if name not in SCHEMES and name != "r0":
+        _external(name)                          # raises if it is not defined
     _SCHEME = name
 
 
@@ -112,15 +150,21 @@ def _r1(w: str) -> str:
     return s
 
 
-def reduce_word(w: str) -> str:
-    """w: a run of lower-case letters (ß already written ss).  The key of the word in the current scheme."""
+def reduce_word(w: str, scheme: str | None = None) -> str:
+    """w: a run of lower-case letters (ß already written ss).  The key of the word in the current scheme, or in the
+    scheme named."""
+    sc = scheme or _SCHEME
+    if sc == "r0":
+        return w
+    if sc not in SCHEMES:
+        return _external(sc)(w)
     if len(w) <= 2 or w in keep_words():
         return w
-    if _SCHEME == "r1":
+    if sc == "r1":
         return _r1(w)
-    if _SCHEME == "r2":
+    if sc == "r2":
         return _VRUN.sub(VOWEL, _r1(w))
-    if _SCHEME == "r4":
+    if sc == "r4":
         st = _strip_ending(w)
         return _VRUN.sub(VOWEL, st if len(st) <= 2 or st in keep_words() else _r1(st))
     s = _r1(w)                                   # r3
@@ -131,9 +175,9 @@ def reduce_word(w: str) -> str:
 _RUN = re.compile(r"[a-zäöü]+")
 
 
-def reduce_text(text: str) -> str:
-    """Normalised text with every word replaced by its key."""
-    return _RUN.sub(lambda m: reduce_word(m.group()), text)
+def reduce_text(text: str, scheme: str | None = None) -> str:
+    """Normalised text with every word replaced by its key (current scheme, or the scheme named)."""
+    return _RUN.sub(lambda m: reduce_word(m.group(), scheme), text)
 
 
 class Members:

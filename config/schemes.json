@@ -1,0 +1,10 @@
+{
+ "b1": {
+  "_about": "Textbook form by the rules of the Gabelsberger Verkehrsschrift of 1902 (Systemurkunde), as tables and code written by a study agent on 24/25 Dec 2026 and not checked by a reader of the script: short forms (Sigel), affix signs, unstressed e not written, h only where the rules keep it; mono: a/e and au/u inside a stem merged (this hand seems to write without pen pressure). Marks for raised and lowered signs are dropped.",
+  "module": "data/agents/sigel/written_form.py",
+  "call": "key",
+  "kwargs": {"mono": true},
+  "strip": "^_{}",
+  "map": {"ō": "o"}
+ }
+}

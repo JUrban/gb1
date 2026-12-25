@@ -61,6 +61,21 @@ def line_loss(lp, Y, T, yl):
     return F.ctc_loss(lp, Y, T, yl, blank=0, zero_infinity=True)
 
 
+AUX2 = [0.0, 0]                                    # sum and count of the second output's loss since the last log line
+
+
+def second_targets(Y, yl, scheme):
+    """Targets of the second output: every line's text (read back from its spelling targets) in the written form."""
+    from htr.charset import encode
+    from htr.signs import reduce_text
+    ids, out, lens, p = Y.tolist(), [], [], 0
+    for n in yl.tolist():
+        t = encode(reduce_text(decode(ids[p:p + n]), scheme))
+        p += n
+        out += t; lens.append(len(t))
+    return torch.tensor(out, dtype=torch.long), torch.tensor(lens)
+
+
 def compute_loss(model, X, xl, Y, yl, args):
     """(total loss, plain CTC loss of the output layer).  The second is what the log reports, so that
     curves of runs with different options stay comparable.  Y, X on the device; xl, yl on the CPU.
@@ -68,12 +83,21 @@ def compute_loss(model, X, xl, Y, yl, args):
     All terms are per target symbol like F.ctc_loss(reduction="mean")."""
     if args.cr > 0:                                # CR-CTC: two views of every line (span masks and dropout differ)
         X, xl, yl, Y = torch.cat([X, X]), torch.cat([xl, xl]), torch.cat([yl, yl]), torch.cat([Y, Y])
+    z2 = None
     with torch.autocast("cuda", dtype=torch.bfloat16):
-        lg, mid = model(X, xl, with_inter=True) if args.inter or args.shortcut > 0 else (model(X, xl), [])
+        if getattr(args, "aux2_layer", 0):
+            lg, mid, z2 = model(X, xl, with_aux2=True)
+        else:
+            lg, mid = model(X, xl, with_inter=True) if args.inter or args.shortcut > 0 else (model(X, xl), [])
     lp = F.log_softmax(lg.float(), -1).transpose(0, 1)
     T = model.out_len(xl).clamp(max=lp.shape[0])
     ctc = line_loss(lp, Y, T, yl)
     loss = ctc
+    if z2 is not None:                             # second output: the same lines in the written form of the words
+        Y2, yl2 = second_targets(Y, yl, args.aux2_scheme)
+        aux2 = line_loss(F.log_softmax(z2.float(), -1).transpose(0, 1), Y2.to(Y.device), T, yl2)
+        loss = loss + args.aux2_w * aux2
+        AUX2[0] += float(aux2); AUX2[1] += 1
     short = mid.pop(0) if args.shortcut > 0 else None
     if mid:                                        # intermediate CTC (Lee & Watanabe 2021)
         aux = sum(line_loss(F.log_softmax(z.float(), -1).transpose(0, 1), Y, T, yl) for z in mid) / len(mid)
@@ -180,6 +204,14 @@ def main():
     ap.add_argument("--cr", type=float, default=0.0, help="CR-CTC consistency weight (paper: 0.2); every line is read twice, so halve --bs")
     ap.add_argument("--device", default="cuda", help="cpu for tests")
     ap.add_argument("--workers", type=int, default=12, help="data loader processes")
+    ap.add_argument("--lr-mult", default=None, metavar="PREFIX:M,...",
+                    help="learning-rate multipliers by parameter-name prefix, e.g. 'layers:0.1,head:0.1' (adapt the hand in the "
+                         "front end, keep what the upper layers learned elsewhere); 0 freezes; first matching prefix wins")
+    ap.add_argument("--aux2", default=None, metavar="SCHEME@LAYER",
+                    help="second output layer on encoder layer LAYER, trained with CTC on the written form of the words in "
+                         "SCHEME (src/htr/signs.py, config/schemes.json; r0 = the spelling again, as a control), while the top "
+                         "layer keeps the spelling; e.g. b1@4")
+    ap.add_argument("--aux2-w", type=float, default=0.3, help="weight of the second output's loss (added to the total)")
     ap.add_argument("--partial-init", action="store_true",
                     help="allow a start model of another architecture (tensors that do not fit start fresh); without it that is an error")
     known, _ = ap.parse_known_args()
@@ -200,6 +232,15 @@ def main():
         if taken:
             print("architecture taken from the start model:", taken, flush=True)
     os.makedirs(args.out, exist_ok=True)
+    args.aux2_scheme, args.aux2_layer = None, 0
+    if args.aux2:
+        if args.signs or args.scheme or args.cr > 0:
+            raise SystemExit("--aux2 goes with spelling targets on the top layer (not with --signs, --scheme, --cr)")
+        args.aux2_scheme, _, lay = args.aux2.partition("@")
+        args.aux2_layer = int(lay)
+        from htr.signs import reduce_text as _rt
+        print(f"second output on layer {args.aux2_layer}: scheme {args.aux2_scheme}, weight {args.aux2_w}; e.g.",
+              repr(_rt("die widerspruchsfreiheit der axiome", args.aux2_scheme)), flush=True)
     if args.scheme and args.scheme != "r1":     # written-form targets beyond silent letters: plain letters as symbols
         set_units([], signs=args.scheme)
         print(f"written-form targets, scheme {args.scheme}:", vocab_size() - 1, "symbols")
@@ -284,7 +325,7 @@ def main():
         print("init:", res, "resized:", drop)
         print("start model: %.1f %% of the parameters loaded; starting fresh: %s" % (100 * (1 - n_fresh / n_all), fresh[:8] + (["..."] if len(fresh) > 8 else [])), flush=True)
         dropped = [k for k in drop if k not in sd]
-        if (dropped or [k for k in fresh if not k.startswith(("cond.", "mask_tok", "short."))]) and not args.partial_init:
+        if (dropped or [k for k in fresh if not k.startswith(("cond.", "mask_tok", "short.", "head2."))]) and not args.partial_init:
             raise SystemExit("the start model does not fit this architecture (see above); give the size flags of the start model, or --partial-init")
     print("params %.1fM" % (sum(p.numel() for p in model.parameters()) / 1e6))
     ema = None
@@ -305,7 +346,23 @@ def main():
     n_ep_items = args.steps_per_epoch * args.bs if args.steps_per_epoch else len(train_items)
     wsum = np.array(weights) / np.sum(weights)
     steps_per_epoch = math.ceil(n_ep_items / args.bs)
-    opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.wd)
+    max_lr = args.lr
+    if args.lr_mult:                    # parameter groups with their own share of the learning rate
+        mult = [(a.split(":")[0], float(a.split(":")[1])) for a in args.lr_mult.split(",") if a.strip()]
+        groups, frozen = {}, 0
+        for name, p_ in model.named_parameters():
+            m = next((v for pre, v in mult if name.startswith(pre)), 1.0)
+            if m == 0:
+                p_.requires_grad_(False); frozen += p_.numel()
+            else:
+                groups.setdefault(m, []).append(p_)
+        ms = sorted(groups)
+        opt = torch.optim.AdamW([dict(params=groups[m], lr=args.lr * m) for m in ms], lr=args.lr, weight_decay=args.wd)
+        max_lr = [args.lr * m for m in ms]
+        print("learning-rate multipliers:", {m: f"{sum(p_.numel() for p_ in groups[m]) / 1e6:.2f}M" for m in ms},
+              f"frozen {frozen / 1e6:.2f}M", flush=True)
+    else:
+        opt = torch.optim.AdamW(model.parameters(), lr=args.lr, weight_decay=args.wd)
     # the bucket sampler makes a few more batches than items/bs (wide lines go into smaller batches): leave room,
     # and never step past the end of the schedule (run b5 died that way two epochs before its end)
     # Wide lines make batches of fewer than --bs lines (max_px), so an epoch has more optimiser steps than
@@ -319,7 +376,7 @@ def main():
             print(f"optimiser steps per epoch: about {max(_n)} (nominal {steps_per_epoch})", flush=True)
             steps_per_epoch = max(_n)
     total_steps = int(args.epochs * steps_per_epoch * 1.03) + 10
-    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=args.lr, total_steps=total_steps, pct_start=args.warmup)
+    sched = torch.optim.lr_scheduler.OneCycleLR(opt, max_lr=max_lr, total_steps=total_steps, pct_start=args.warmup)
     log = open(os.path.join(args.out, "log.jsonl"), "a")
     json.dump(vars(args), open(os.path.join(args.out, "args.json"), "w"), indent=1)
     best = 9.9
@@ -376,6 +433,9 @@ def main():
             src_loss[src][0] += ctc; src_loss[src][1] += 1
         rec = dict(ep=ep, loss=round(tot / max(n, 1), 4), lr=sched.get_last_lr()[0], t=round(time.time() - t0),
                    **{"loss_" + k: round(v[0] / v[1], 3) for k, v in src_loss.items() if v[1]})
+        if AUX2[1]:
+            rec["loss_aux2"] = round(AUX2[0] / AUX2[1], 3)
+            AUX2[0], AUX2[1] = 0.0, 0
         if ep % args.eval_every == 0 or ep == args.epochs:
             c, w, pairs = evaluate(model, dev_items, dev)
             rec.update(dev_cer=c, dev_wer=w)

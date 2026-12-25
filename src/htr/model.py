@@ -148,8 +148,10 @@ class CRNN(nn.Module):
 
     def __init__(self, vocab: int, width: int = 64, rnn: int = 256, layers: int = 6, drop: float = 0.2, hstride: int = 2,
                  heads: int = 4, kernel: int = 9, norm: str = "group", inter=(), self_cond: bool = False,
-                 sdepth: float = 0.0, mask_ratio: float = 0.0, mask_span: int = 12, shortcut: bool = False):
-        """norm: "group" (old) or "masked" (padding-independent).  inter: encoder layers (1-based) whose output
+                 sdepth: float = 0.0, mask_ratio: float = 0.0, mask_span: int = 12, shortcut: bool = False, aux2: int = 0):
+        """aux2: encoder layer (1-based, 0 = none) with a SECOND output layer of its own, for a second target (the written
+        form of the words, while the top layer keeps the spelling); used in training and for inspection, not by the decoder.
+        norm: "group" (old) or "masked" (padding-independent).  inter: encoder layers (1-based) whose output
         also goes through norm + head for an auxiliary CTC loss; self_cond: feed those predictions back into the
         encoder; shortcut: a CTC head of its own on the front end's output (training only).  Training only: sdepth = drop probability of the last layer (linear from the first);
         mask_ratio / mask_span = share of frames replaced by a learned token, in spans of up to mask_span frames."""
@@ -167,6 +169,9 @@ class CRNN(nn.Module):
             raise ValueError("kernel must be odd")
         self.masked = norm == "masked"
         self.inter, self.sdepth, self.mask_ratio, self.mask_span = inter, sdepth, mask_ratio, mask_span
+        if not 0 <= aux2 <= layers:
+            raise ValueError(f"layer of the second output ({aux2}) must lie between 1 and {layers}")
+        self.aux2 = aux2
         w = width
         self.hstride = hstride
         s2 = (2, 2) if hstride == 4 else (2, 1)
@@ -191,6 +196,7 @@ class CRNN(nn.Module):
         else:
             self.cond = None
         self.short = nn.Conv1d(rnn, vocab, 3, padding=1) if shortcut else None
+        self.head2 = nn.Linear(rnn, vocab) if aux2 else None
         if mask_ratio > 0:
             self.mask_tok = nn.Parameter(torch.zeros(rnn))
 
@@ -227,8 +233,9 @@ class CRNN(nn.Module):
         t = torch.arange(T, device=dev)[None, None]
         return ((t >= s[..., None]) & (t < e[..., None]) & on[..., None]).any(1)
 
-    def features(self, x, xl=None, out=None):
-        """out: a list that receives the logits of the shortcut (if any) and of the intermediate layers."""
+    def features(self, x, xl=None, out=None, out2=None):
+        """out: a list that receives the logits of the shortcut (if any) and of the intermediate layers;
+        out2: a list that receives the logits of the second output layer (if the model has one)."""
         f = self.frontend(x, xl)                   # B, C, 6, T
         b, c, h, t = f.shape
         f = f.permute(0, 3, 1, 2).reshape(b, t, c * h)
@@ -250,6 +257,8 @@ class CRNN(nn.Module):
                 f = f + on * (lay(f, mask) - f)
             else:
                 f = lay(f, mask)
+            if i == self.aux2 and out2 is not None:
+                out2.append(self.head2(self.drop(self.norm(f))))
             if i in self.inter and (out is not None or self.cond is not None):
                 z = self.head(self.drop(self.norm(f)))
                 if out is not None:
@@ -258,12 +267,15 @@ class CRNN(nn.Module):
                     f = f + self.cond(z.float().softmax(-1))
         return self.norm(f)
 
-    def forward(self, x, xl=None, with_inter=False):
-        """B, T, V (logits); with_inter=True: (logits, [logits of the intermediate layers])."""
-        if not with_inter:
+    def forward(self, x, xl=None, with_inter=False, with_aux2=False):
+        """B, T, V (logits); with_inter=True: (logits, [logits of the intermediate layers]);
+        with_aux2=True: (logits, [logits of the intermediate layers], logits of the second output layer)."""
+        if not with_inter and not with_aux2:
             return self.head(self.drop(self.features(x, xl)))
-        out = []
-        f = self.features(x, xl, out)
+        out, out2 = [], []
+        f = self.features(x, xl, out, out2 if with_aux2 else None)
+        if with_aux2:
+            return self.head(self.drop(f)), out, out2[0]
         return self.head(self.drop(f)), out
 
 
@@ -282,4 +294,4 @@ def build_model(vocab, a):
     return CRNN(vocab, a["width"], a["rnn"], a["layers"], a["drop"], a["hstride"], heads=a.get("heads", 4),
                 kernel=a.get("kernel", 9), norm=a.get("norm", "group"), inter=inter, self_cond=a.get("self_cond", False),
                 sdepth=a.get("sdepth", 0.0), mask_ratio=a.get("mask_ratio", 0.0), mask_span=a.get("mask_span", 12),
-                shortcut=a.get("shortcut", 0.0) > 0)
+                shortcut=a.get("shortcut", 0.0) > 0, aux2=int(a.get("aux2_layer") or 0))
