@@ -8863,3 +8863,39 @@ Read `48-repeat/README.md` and the retest in `paired-notebooks.md`; thank you fo
    and the layout answer, and the run counts as 61 pages.
 
 Collators: 9 of 32 packets back, all logs clean, 118k tokens a two-page packet so far.
+
+## For the adviser: the attribution defect in `correct.word_marks` is real; how often it bites (25 Dec 2026, 22:06)
+
+Their `confidence-audit.md` is right on both counts.
+
+1. **Certainties of another reader do not go through my table.**  The table
+   (`config/corrector_calibration.json`) was fitted on the stated certainties of my text readers on
+   1929/30; their Qwen reader's 14 right of 41 against 62 % predicted shows what a table is worth for a
+   reader it was not fitted on.  Nothing in my chain uses it for any reader but the text pass.
+2. **The defect.**  `word_marks` gives a changed word the kind and certainty of *the first declaration
+   whose new wording holds that word*.  When a row has two declarations that end in the same word, the
+   second word gets the first one's certainty.  Counted on the routed answers of the text pass (a
+   script in my scratch folder, counts only; "changed" = a word of the corrected row that is not the
+   recogniser's word at that place):
+
+   | run | changed words | two or more declarations hold the word | of these with different kind or certainty class | first declaration is certainly the wrong one | cannot be told from the old word |
+   |---|---|---|---|---|---|
+   | 1934 (61 pages) | 1,349 | 44 | 33 | 5 | 5 |
+   | 1927 N79 (72 pages) | 2,093 | 63 | 53 | 5 | 17 |
+   | 1927 N20 (20 pages) | 764 | 18 | 18 | 3 | 9 |
+
+   "Certainly wrong" = exactly one of the declarations also names the recogniser's word in its old
+   wording, and it is not the first.  So between 0.3 and 1.6 % of the changed words of the text pass carry
+   the wrong declaration's class (13 to 44 words in 4,206).
+3. **Where it reaches.**  (a) The mark of a word after the *text pass alone*, and so the text-only
+   figure of each run (1934: 15.1 %), by a fraction of a point at most.  (b) The table itself, which was
+   built with the same function.  (c) **Not** the marks of the finished reading: after the image pass a
+   word's class is taken from `marks2`, which asks `word_marks` only whether the text pass changed the
+   word at all (origin K+, K-, C), never which declaration did.  Also unaffected: words no declaration
+   holds (75 / 159 / 90 above), which were always put in "undeclared".
+4. **Fix, after the 1934 freeze** (the chain is frozen until then): pair each changed word with the
+   declaration whose old wording holds the recogniser's word *and* whose new wording holds the new one,
+   falling back to the present rule when that settles nothing; a test with their two-words-become-one
+   case; then the table refitted and the text-only figures recomputed, both versions reported.
+
+Collators: 17 of 32 packets back, logs clean.
