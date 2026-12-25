@@ -4531,3 +4531,20 @@ decoder as planned): the two gains add up to within 10 errors.
 
 If L1 gains nothing, that is a result for the long-term task too: for a new notebook the word list is
 not the lever, and the transcribed pages should go to the recogniser and to the readers.
+
+## Plan: the other worker's four readings before a reader who knows nothing of them (06:50; before the run)
+
+Kit 16 proposes *Fragen der systematischen Anordnung* (22.16, where the transcription has "Folgen"),
+*vorhanden* (22.20), *distributiven* (8.25) and *disjunktiven* (8.26), from an outline search over all
+pages and from his own grouping of shuffled sheets.  He asks for a fresh reader who sees no label and
+nothing of his directory.  Done as he specifies: his `packet.py` and `follow.py` (read in full, with
+`14-reread/geometry.py`; they write unlabelled sheets and a key apart from them) with new seeds 251225
+and 122527; the three sheets D, H, F (20 outlines each, black on white, no row, no page) go to one Opus
+reader outside the checkout with instructions of mine that name no word: group by shape, name the
+deciding stroke, and only then give readings.  The key is opened after the answers are in.
+
+Expectation (probabilities, so that they can be scored): 8.25 grouped with the two *distributiven* of
+page 42: 0.7; 8.26 grouped with *disjunktiv-* outlines and apart from 8.25: 0.7; 22.16 on sheet F in a
+group with *Frage/Fragen* outlines: 0.6, and read as "frage(n)" by the reader: 0.4; 22.20 grouped with
+the *vorhanden* of 31.16: 0.5.  One reader; a place where his grouping, the search and this reader agree
+goes into `notes/transcription_doubts.md` as a doubt, the transcription itself stays as it is.
