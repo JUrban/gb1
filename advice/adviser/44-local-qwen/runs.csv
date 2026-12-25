@@ -102,3 +102,5 @@ q4-h15c-paired,letters-blind,h15c_eval.py,11ddd22,1929-30,blind choice with exac
 q4-forward2-parts,stretch-ceiling,segments.py,7883137,1929-30,word coverage and attainable errors between shared words,,a1-forward2 q4-forward2,segments.md
 q4-stretch,qwen4-cpu-choice,stretch.py,1ed1e70,1929-30,one choice per variable stretch between shared words on fold 2,0,a1-forward2,stretch.md
 q4-stretch-paired,stretch-paired,stretch_eval.py,6ecd402,1929-30,word changes after segment choice,,a1-forward2 q4-forward2 q4-stretch,stretch.md
+a1-forward2-diverse,beam-choices,beam_diversity.py,4109130,1929-30,rank selection for three displayed lists,,a1-forward2,beam-diversity.md
+q4-forward2-retained,beam-assessment,beam_eval.py,79e3a0d,1929-30,whole-line ceilings and retention of earlier Qwen choices,,a1-forward2-diverse q4-forward2,beam-diversity.md

@@ -209,5 +209,15 @@
     "model": "frozen Qwen4 fold 2 choices",
     "protocol": "whole lines against recombined guarded stretches",
     "inference": false
+  },
+  "beam-choices": {
+    "model": "A1 fold 2 hypotheses",
+    "protocol": "first nine, weighted word coverage and spread",
+    "inference": false
+  },
+  "beam-assessment": {
+    "model": "frozen Qwen4 and A1 fold 2 choices",
+    "protocol": "word inventory and retention of rank, text and exact answers",
+    "inference": false
   }
 }
