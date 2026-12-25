@@ -1,0 +1,5 @@
+# How often would we have to look at discarded ink?
+
+The footnote on 1927 page 3 loses a long stroke with small attachments. I want to try a conservative **review flag** on the 119 non-test pages from 1929/30. Leave the other 1927 pages and the next notebook alone. Compare all raw components deleted by the current cleaner, those that are at least eight local scales wide and twice as wide as high, and those of this second group that have a left-to-right ink path of at least six scales and are at least one scale high. Scale is computed as usual after cleaning. The last condition aims to avoid a simple rule. A path can climb or descend one pixel per horizontal step. Fit no word model.
+
+I expect at most 12 flagged pages under this last condition and at least one real case of contact with writing. Inspect the flagged regions before suggesting a change to the cleaner. Report unevaluable, mixed and false alarms separately. Count opportunities for review conditional on this detector, with no recall or performance claim. The two-line split itself requires an identified passage.

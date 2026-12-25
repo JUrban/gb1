@@ -1,0 +1,297 @@
+{
+  "selected_raw_ids": [
+    139,
+    140,
+    141,
+    142,
+    144,
+    145,
+    146,
+    147,
+    149,
+    150,
+    152,
+    153,
+    155,
+    158,
+    159,
+    161,
+    162,
+    163,
+    164,
+    166,
+    167,
+    168,
+    169
+  ],
+  "extra": [
+    [
+      1679,
+      1347,
+      94,
+      36,
+      944
+    ],
+    [
+      2079,
+      1361,
+      49,
+      69,
+      1166
+    ]
+  ],
+  "methods": {
+    "row10": {
+      "cut": 1337,
+      "lines": [
+        {
+          "pixels": 13207,
+          "retained": 10885,
+          "marks": 14,
+          "complete": 11,
+          "worst": 0.0,
+          "incomplete": {
+            "141": 0.9824,
+            "155": 0.0,
+            "158": 0.0
+          },
+          "unscored_ink": 6268
+        },
+        {
+          "pixels": 7520,
+          "retained": 1310,
+          "marks": 11,
+          "complete": 2,
+          "worst": 0.0,
+          "incomplete": {
+            "159": 0.6703,
+            "162": 0.0,
+            "163": 0.0,
+            "164": 0.0,
+            "166": 0.0,
+            "167": 0.0,
+            "168": 0.0,
+            "touch1": 0.0,
+            "touch2": 0.0
+          },
+          "unscored_ink": 454
+        }
+      ]
+    },
+    "both": {
+      "cut": 1337,
+      "lines": [
+        {
+          "pixels": 13207,
+          "retained": 12759,
+          "marks": 14,
+          "complete": 12,
+          "worst": 0.7088,
+          "incomplete": {
+            "141": 0.9824,
+            "158": 0.7088
+          },
+          "unscored_ink": 6268
+        },
+        {
+          "pixels": 7520,
+          "retained": 5254,
+          "marks": 11,
+          "complete": 8,
+          "worst": 0.0,
+          "incomplete": {
+            "159": 0.6703,
+            "touch1": 0.0,
+            "touch2": 0.0
+          },
+          "unscored_ink": 862
+        }
+      ]
+    },
+    "bodies": {
+      "cut": 1337,
+      "lines": [
+        {
+          "pixels": 13207,
+          "retained": 12759,
+          "marks": 14,
+          "complete": 12,
+          "worst": 0.7088,
+          "incomplete": {
+            "141": 0.9824,
+            "158": 0.7088
+          },
+          "unscored_ink": 392
+        },
+        {
+          "pixels": 7520,
+          "retained": 5254,
+          "marks": 11,
+          "complete": 8,
+          "worst": 0.0,
+          "incomplete": {
+            "159": 0.6703,
+            "touch1": 0.0,
+            "touch2": 0.0
+          },
+          "unscored_ink": 448
+        }
+      ]
+    },
+    "flat": {
+      "cut": 79.2,
+      "lines": [
+        {
+          "pixels": 13207,
+          "retained": 11806,
+          "marks": 14,
+          "complete": 13,
+          "worst": 0.0,
+          "incomplete": {
+            "158": 0.0
+          },
+          "unscored_ink": 0
+        },
+        {
+          "pixels": 7520,
+          "retained": 5646,
+          "marks": 11,
+          "complete": 9,
+          "worst": 0.0,
+          "incomplete": {
+            "touch1": 0.0,
+            "touch2": 0.0
+          },
+          "unscored_ink": 1401
+        }
+      ]
+    },
+    "rule": {
+      "cut": 73.12,
+      "lines": [
+        {
+          "pixels": 13207,
+          "retained": 11512,
+          "marks": 14,
+          "complete": 12,
+          "worst": 0.0,
+          "incomplete": {
+            "142": 0.0,
+            "149": 0.0
+          },
+          "unscored_ink": 0
+        },
+        {
+          "pixels": 7520,
+          "retained": 5646,
+          "marks": 11,
+          "complete": 9,
+          "worst": 0.0,
+          "incomplete": {
+            "touch1": 0.0,
+            "touch2": 0.0
+          },
+          "unscored_ink": 1695
+        }
+      ]
+    },
+    "restore": {
+      "cut": 73.12,
+      "lines": [
+        {
+          "pixels": 13207,
+          "retained": 11512,
+          "marks": 14,
+          "complete": 12,
+          "worst": 0.0,
+          "incomplete": {
+            "142": 0.0,
+            "149": 0.0
+          },
+          "unscored_ink": 0
+        },
+        {
+          "pixels": 7520,
+          "retained": 7520,
+          "marks": 11,
+          "complete": 11,
+          "worst": 1.0,
+          "incomplete": {},
+          "unscored_ink": 1931
+        }
+      ]
+    },
+    "both_rules": {
+      "cut": 0.41,
+      "lines": [
+        {
+          "pixels": 13207,
+          "retained": 13207,
+          "marks": 14,
+          "complete": 14,
+          "worst": 1.0,
+          "incomplete": {},
+          "unscored_ink": 0
+        },
+        {
+          "pixels": 7520,
+          "retained": 5646,
+          "marks": 11,
+          "complete": 9,
+          "worst": 0.0,
+          "incomplete": {
+            "touch1": 0.0,
+            "touch2": 0.0
+          },
+          "unscored_ink": 0
+        }
+      ]
+    },
+    "both_restored": {
+      "cut": 0.41,
+      "lines": [
+        {
+          "pixels": 13207,
+          "retained": 13207,
+          "marks": 14,
+          "complete": 14,
+          "worst": 1.0,
+          "incomplete": {},
+          "unscored_ink": 0
+        },
+        {
+          "pixels": 7520,
+          "retained": 7520,
+          "marks": 11,
+          "complete": 11,
+          "worst": 1.0,
+          "incomplete": {},
+          "unscored_ink": 236
+        }
+      ]
+    },
+    "to_reader": {
+      "cut": null,
+      "lines": [
+        {
+          "pixels": 13207,
+          "retained": 13207,
+          "marks": 14,
+          "complete": 14,
+          "worst": 1.0,
+          "incomplete": {},
+          "unscored_ink": 0
+        },
+        {
+          "pixels": 7520,
+          "retained": 7520,
+          "marks": 11,
+          "complete": 11,
+          "worst": 1.0,
+          "incomplete": {},
+          "unscored_ink": 236
+        }
+      ]
+    }
+  }
+}
