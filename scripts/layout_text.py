@@ -196,21 +196,26 @@ def make(a):
 
 def route(a):
     keys = json.load(open(f"{a.dest}/keys.json"))
-    out, strange = {}, []
+    out, strange, submitted = {}, [], set()
     for f in sorted(os.listdir(f"{a.dest}/answers")):
         m = re.fullmatch(r"p(\d{3})\.json", f)
         if not m:
             continue
         A = json.load(open(f"{a.dest}/answers/{f}", encoding="utf-8"))
+        if m.group(1) in keys:
+            submitted.add(m.group(1))
         for key, v in (A.get("rows") or {}).items():
             if key not in keys.get(m.group(1), []):
                 strange.append(f"{f}: {key}"); continue
             page, row = (key[1:4], key[5:]) if key.startswith("p") else (m.group(1), key)
             out.setdefault(page, {})[row] = v
     os.makedirs(a.answers, exist_ok=True)
-    for page in sorted(set(out) | set(keys)):
+    # passes look treats a file as an answer. Keep explicit empty submissions and moved
+    # rows, but do not turn every unanswered page in keys.json into an empty submission.
+    pages = set(out) | submitted
+    for page in sorted(pages):
         json.dump(dict(page=int(page), rows=out.get(page, {})), open(f"{a.answers}/p{page}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"answers for {sum(len(v) for v in out.values())} rows sorted to {len(set(out) | set(keys))} pages -> {a.answers}"
+    print(f"answers for {sum(len(v) for v in out.values())} rows sorted to {len(pages)} pages -> {a.answers}"
           + (f"; {len(strange)} keys that no page file has, left out: {', '.join(strange[:8])}" if strange else ""))
 
 

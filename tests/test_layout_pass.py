@@ -193,3 +193,21 @@ def test_carry_refuses_other_rows_and_keeps_the_record_on_the_same_ones():
     assert json.load(open(f"{new}/answers/p001.json"))["rows"][0]["target"] == dict(row=0, after_word=2)
     assert lp.apply(argparse.Namespace(run=run, out=new, sub="b", only=None, pages=None, to=None)) == 1
     assert json.load(open(f"{run}/b_layout_layers/P1.json"))["lines"][0]["corrected"]["text"] == "eins neu rand zwei drei"
+
+
+def test_partial_routing_does_not_invent_answers_for_missing_pages():
+    import argparse, json, tempfile, layout_text as lt
+    from pathlib import Path
+    with tempfile.TemporaryDirectory() as d:
+        dest, output = Path(d) / "text", Path(d) / "routed"
+        answers = dest / "answers"
+        answers.mkdir(parents=True)
+        (dest / "keys.json").write_text(json.dumps({"010": ["01"], "011": ["00"], "012": ["p011.02"], "013": []}))
+        (answers / "p012.json").write_text(json.dumps({"page": 12, "rows": {"p011.02": {"best": "eins"}}}))
+        (answers / "p013.json").write_text(json.dumps({"page": 13, "rows": {}}))
+        lt.route(argparse.Namespace(dest=dest, answers=output))
+        # passes look uses the existence of files to decide which page images to send.
+        assert not (output / "p010.json").exists()
+        assert json.loads((output / "p011.json").read_text())["rows"] == {"02": {"best": "eins"}}
+        assert json.loads((output / "p012.json").read_text())["rows"] == {}
+        assert json.loads((output / "p013.json").read_text())["rows"] == {}
