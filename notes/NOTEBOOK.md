@@ -6324,3 +6324,35 @@ Repaired reference: ten later blocks (1,418 words) arm C 775, X1 745, X1p 757; b
 **Rule:** nothing downstream (no reader tokens, no new calibration) unless b1 is at 705 or below on the
 ten later blocks, five points better than arm C.  At 775 or above the development gain did not carry
 to the other notebook.
+
+## The other worker's single places, read blind by one reader (13:24)
+
+Queued this morning from their folders 32, 35 and 36.  I read their four packet scripts in full and ran
+none of them: `S/advb/build.py` takes the crop boxes and prompt texts out of the scripts as data
+(`ast.literal_eval`), cuts the crops from our `data/pages/pNNN.png` (their `from_original` reproduces
+those images) with a seed of my own, and writes the keys to a folder the reader cannot see.  No test page
+among the eleven pages used.  One Opus reader, told no word and no proposal, each stage answered in a
+file before the next was opened: 95,907 tokens, 35 tool calls, 4 minutes; tool log "outside paths: none".
+The reader said itself that folder listings showed it the file names of later stages early, and that
+from the second packet on it recognised outlines seen in earlier packets.
+
+What it gave (table with the evidence: `notes/transcription_doubts.md`, last section):
+
+* **106.12: f((y)), not f(f(y)); 107.07 z = y + b; 107.08 b · n**, each letter b over an earlier a.  The
+  reader counted parentheses on the enlarged crops and picked the two altered letters out of nine
+  shuffled ones.  These rows are not transcribed; the wrong readings were in my own alignment notes of
+  23 Dec, which I have corrected (and the two edition pages that print them).  The other worker was right
+  on all three, and had them from the argument before looking.
+* **The heading word of 32.28 and 33.14** (transcribed *Vermehrung*; proposed *Vermeidung*): one word with
+  the margin note on 58 and an outline in the untranscribed line 59.04; beginning like *Vermeidbarkeit*
+  37.18, unlike the two *mehr*.  Shape evidence for the proposal, not a reading: the reader could not
+  read the word.  Entered as open.
+* **58 → 59:** the margin note ends in a reference mark and "S. 59.", the mark stands again on 59, and
+  the note's three signs close the line 59.04.  Found by the reader without being told.
+* **99.17/18/21:** "4 … k", "114 … kkk", "k …" confirmed; the two word groups (*erfüllbar*, *identisch*)
+  as the other worker has them; the joining sign "oder" for the reader, *bis* for the other worker.
+* **99.12** (*trivialen* or *Tripeln*): the reader's shapes lean to *trivialen*, the argument to
+  *Tripeln*; open.
+
+One thing the other worker could not use and I can prepare without looking at it: the transcription's
+only *Vermeidung* (with *Kollisionen* beside it) stands in row 3 of page 64, a test page.  Plan below.

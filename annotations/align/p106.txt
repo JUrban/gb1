@@ -13,7 +13,7 @@
 9 U            # 3rd row of that paragraph (the box spans the whole paragraph, the line image holds this row and a piece of the marginal bracket); two small outlines inserted above the line end
 10 U           # 4th row: shorthand with 0, a, y, (y)
 11 U           # 5th row: shorthand with y, (y); a struck-out blot in the middle
-12 U           # 6th row: shorthand with f(y), f(f(y)) ... ": A(y, f(y), f(f(y)))."
+12 U           # 6th row: shorthand with f(y), f((y)) ... ": A(y, f(y), f((y)))." -- doubled parentheses, no second f inside (blind reading of 25 Dec 2026; this note had f(f(y)) before); (y) also stands alone in rows 10, 11 and at 107.03
 13 U           # mainly the long separating stroke under line 12; the image also holds one shorthand outline (2nd word of the interlinear insertion that starts with line 14) and the closing quotation mark of line 15
 14 U           # 1st small outline of an interlinear insertion written above the junction of lines 15/16
 15 U           # shorthand with quotation marks and x; the arrow head of the marginal bracket stands before it
