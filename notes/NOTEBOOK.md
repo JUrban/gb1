@@ -5059,3 +5059,37 @@ approximate row order, and the struck rows of page 8.
   neither real record contains such a case (no note printed); scores unchanged (781 / 498).
 Both of his predictions hold (at least 70 words of block 12 from physical page 11: 114; one supplied
 entry recovers at least 75 missing words: 124).
+
+## Plan: carry a layout record over to another reading of the same rows (07:47; nothing run yet)
+
+**Why.**  A layout record names rows and word positions of the reading the reader was shown.  Any
+re-read changes word counts in some rows, and then the positions are off (the applier warns).  That
+blocks three things: the image pass *after* the layout step (the order I think is right: a reader should
+see an insertion together with the row it belongs to); scoring X1 and X1p with the layout step (their
+first readings differ from arm C's); and reuse in general: a new record costs 25-28k Opus tokens a page,
+while the page itself has not changed.  What is struck, what is an insertion and where it goes is a fact
+about the ink; only the addresses of the words depend on the reading.
+
+**Tool.**  `layout_pass.py carry OLD_OUT RUN NEW_OUT --sub NEW_SUB`: same page, same row frames (refused
+otherwise).  Per row, the words the reader was shown (kept in `OLD_OUT/pages/pNNN.txt`) are aligned
+with the words of the new reading; every new word gets an owner among the old positions (equal words:
+the same; a replaced stretch: in proportion; an added word: the word before it); a set of old positions
+becomes the set of new words they own, an "after word k" becomes the cut after the last new word owned
+by a position up to k.  Whole-row entries (struck "all", insertions with continuing rows, order, marks'
+rows, page numbers) are copied.  No reference is used anywhere; a record carried to its own reading must
+be the same record.
+
+**Check and expectations** (scores only; no reader, no tokens).  The Opus record of the 22 pages was
+made on the chain reading for pages 1-11 and on the text pass's reading (T0a) for the later ones.
+1. Carried to the reading it was made from: identical presentations (350 / 246 on blocks 1-10, 431 / 252
+   on the ten later blocks).
+2. Blocks 1-10, carried to the text pass's reading (602 errors as read) and to the recogniser's first
+   reading (832 errors): the layout step took 157 errors off the chain reading (507 -> 350).  I expect
+   120 to 170 off the text pass's reading and 100 to 170 off the first reading (fewer there, because a
+   moved row that is read badly gains less from standing in the right place).
+3. Ten later blocks, carried from the text pass's reading (653 -> 431, 222 off) to the first reading
+   (777 errors): 150 to 230 off; block 12 alone from 259 to 130 or fewer.
+If 2 and 3 hold, the carried record is good enough to put the layout step before the image pass and to
+score X1 and X1p with it (block 12 apart for X1p, as agreed with the reviewer).  If the gain collapses
+on the first reading, the alignment of positions is the weak point and I look at the rows where it
+fails before anything else.
