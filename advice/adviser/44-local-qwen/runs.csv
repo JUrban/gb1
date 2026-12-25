@@ -85,3 +85,11 @@ q4-confidence-refit,edit-confidence-audit,confidence_replay.py,3d921de,1929-30,p
 q4-forward2-paired,forward-transport,forward2_gpu_eval.py,b62acc8,1929-30,agreement and timing across CPU and GPU,,q4-forward2 q4-forward2-gpu,forward2-gpu.md
 q4-compact-size,prompt-sizing,compact.py,8315a24,1929-30,full options vs frames and replacements,,a1-dev a1-fold0 a1-forward2,compact.md
 q4-h6-letters,letter-ceiling,h2/repeated_letters.py,3e7c89c,1929-30,one common letter pair per formula,,q4-h6-brief q4-h6-sheet,h2/repeated-letters.md
+q4-h15-text-forward,qwen4-q5,h15.py,71cfb32,1929-30,planted letters text forward on both development panels,0,,h15.md
+q4-h15-text-reverse,qwen4-q5,h15.py,71cfb32,1929-30,planted letters text reverse on both development panels,0,,h15.md
+q4-h15-own-forward,qwen4-q5,h15.py,71cfb32,1929-30,planted letters own forward on both development panels,0,,h15.md
+q4-h15-own-reverse,qwen4-q5,h15.py,71cfb32,1929-30,planted letters own reverse on both development panels,0,,h15.md
+q4-h15-shift-forward,qwen4-q5,h15.py,71cfb32,1929-30,planted letters shift forward on both development panels,0,,h15.md
+q4-h15-shift-reverse,qwen4-q5,h15.py,71cfb32,1929-30,planted letters shift reverse on both development panels,0,,h15.md
+q4-h15-examples-forward,qwen4-q5,h15.py,71cfb32,1929-30,planted letters examples forward on both development panels,0,,h15.md
+q4-h15-examples-reverse,qwen4-q5,h15.py,71cfb32,1929-30,planted letters examples reverse on both development panels,0,,h15.md
