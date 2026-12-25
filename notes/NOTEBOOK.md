@@ -3159,3 +3159,19 @@ taken if on the confirmation pages it has at least one point less word error (as
 passes (89 errors = 12.8 %), i.e. 82 errors or fewer of 695; otherwise the edition is read with A, which
 costs half.  B is not a candidate by itself (same price as A, no better on the pilot).
 
+## Consonant-skeleton targets, one fold: no gain (25 Dec, 02:10)
+
+Arm `w3`: A1's fold recipe with targets of scheme r3 (the reduced spelling the shorthand writes), fold 0,
+100 epochs from the diary pre-training, read blind with the fold's adapted language model.
+
+| fold 0 (186 lines, 1,076 tokens) | decoded CER | decoded WER |
+|---|---|---|
+| A1 (German spelling as target) | 12.59 % | 30.39 % |
+| w3 (skeleton as target) | 14.68 % | 30.86 % |
+
+Never-seen words right 35.1 %, words seen 10 times or more 90.7 %: the same picture as A1.  This is the
+third test of "let the network write what the script writes" (sign targets on 23 Dec, the two agent studies
+of 25 Dec 01:12, now a fold): the target scheme is not where the words are lost.  The other four folds are
+not trained.  One thing not tested: whether a skeleton as the `raw` line serves the text pass better than
+the spelled raw reading (that would cost a text pass of Opus on the pilot pages; left).
+
