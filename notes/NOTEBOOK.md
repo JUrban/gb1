@@ -3806,3 +3806,11 @@ a reconstruction `[4]` and that note (`reports/hertz_checks.md` section 1b).  60
 have no reading from the image so far (7 pages have one); two blind readers per row would cost about
 13,000 tokens a row.  128,000 tokens
 for the two agents.
+
+## Row 40.25: a single C, and one bracket too many in the ink (03:59)
+
+Question of the second worker.  Two blind formula readers (ten anonymous formula rows each, different
+order, "repair nothing") both read `B v C -> {(B -> A) -> ((C -> A) -> A))}`: one C where the transcription
+has "C v C", four opening and five closing brackets.  On the eight formulas of 40.20, 40.24 and 41.04-41.07
+both agree with the transcription in every symbol.  The reviewer's reconstruction is what is on the paper.
+`reports/hertz_checks.md` section 2c, `notes/transcription_doubts.md`.  145,000 tokens.

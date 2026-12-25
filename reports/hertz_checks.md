@@ -197,6 +197,33 @@ examples from other pages the two nouns are separable by the ink, which is what 
 (section 2a) rests on.  Singular and plural of *Ding* are not separable this way (one example of the
 singular).  Row 89.12 cannot be used the same way: page 89 is a development page and has no cut outlines.
 
+## 2c. Row 40.25: one C or "C v C"? (25 Dec 2026)
+
+The review asked (`advice/adviser/10-hertz-reply`, "One extra disjunction on 40.25?") whether the working
+line really has a repeated C in the innermost hypothesis and an unmatched bracket, as the transcription
+prints it: `B v C -> {(B -> A) -> ((C v C -> A) -> A))}`.  Two readers (Claude Opus, separate agents, logs
+clean, 70,000 and 75,000 tokens) each got the same ten formula rows as anonymous crops in a different order
+(40.20, 40.24, 40.25, 41.04 to 41.07, and 27.05, 27.10, 38.07 as rows read before), with the instruction to
+write what the ink has and to repair nothing: no balancing of brackets, no removing of a doubled letter.
+
+| row | transcription | first reader | second reader |
+|---|---|---|---|
+| 40.24 | `(B -> A) -> ((C -> A) -> (B v C -> A))` | the same (96) | the same (95) |
+| **40.25** | `B v C -> {(B -> A) -> ((C v C -> A) -> A))}` | `B v C -> {(B -> A) -> ((C -> A) -> A))}` (80) | the same as the first reader (85) |
+| 40.20, 41.04 to 41.07 (eight formulas) | | every symbol as transcribed | every symbol as transcribed |
+| 27.05, 38.07 | | as the earlier readers had them (`A -> (A -> B) -> (A -> -B)`; index `k+n`, the second reader `k+<n or 1>`) | |
+
+Both readers, independently: **a single C** in the innermost hypothesis, and **four opening against five
+closing brackets**: after the last A two round closing brackets and then the curly one; the opening `{` and
+the `(` before B are written over each other.  So the reconstruction of the review,
+`(B v C) -> ((B -> A) -> ((C -> A) -> A))`, is what the ink has, up to one surplus closing bracket that is
+the writer's.  The "C v" of the transcription is not on the paper.  Entered in
+`notes/transcription_doubts.md`; the transcription itself is not changed.
+
+The same packet answers part of the question on 41.09: rows 41.04 to 41.06 are read as the rule with a pair
+of shared antecedents, `A -> (A' -> B)`, `A -> (A' -> C)` / `A -> (A' -> B & C)` in Fraktur, as transcribed.
+Which schema "das obige Schema" of 41.09 points to is a question about the argument, not about the ink.
+
 ## 3. Still to do
 
 * 121.13 (the unknown noun), 120.13 (*umkehrbar eindeutige*), 124.03: the `transfer` packet, with a gallery.
