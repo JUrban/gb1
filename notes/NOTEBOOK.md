@@ -9763,3 +9763,67 @@ decided controls **and** at least 15 points more than the words-only reader ther
 on the 50 are reported as the first sentence-free verdict on chain against transcription, and step B
 puts the 142 places and 40 controls of the 1927 held-back blocks to judges in the same form (eight
 judges, about 450,000 tokens), counts only.  If not, the form has no power and stops here.
+
+## H19 step A: the judge without a sentence passes its controls and sides with the chain against the finished transcription (25 Dec 2026, 23:41)
+
+Three Opus judges (outline and gallery crops only) and one words-only reader, 229,165 tokens; tool
+logs: outside paths none.  `S/h19a_score.py`.
+
+| | outline only | the two words only | photograph and sentence (earlier) |
+|---|---|---|---|
+| 16 controls: true word / decoy / undecided | 14 / 0 / 2 | 8 / 5 / 3 | |
+| 50 differences: chain's word / transcription's / same or neither | 40 / 6 / 4 | 26 / 19 / 5 | 35 / 9 / 6 |
+
+By certainty at the 50: at 90 and over the chain's word 18 times and the transcription's never; 75 to 89:
+12 and 3; 60 to 74: 9 and 3.  At all 35 places where the judges with the sentence chose the chain's
+word, the judges without it chose it too.
+
+*Rule:* 14 of 14 decided controls, 38 points over the words-only reader: the form counts as reading
+the ink.  *Expected* at the 50: the transcription's word at 55 to 65 %.  **Wrong: 13 %.**
+
+So on 1929/30 the lean to the chain's word is not the sentence (H17's finding for 1927 does not carry
+over here): it is there with nothing but the outline.  Two readings of that, which this test cannot
+tell apart:
+
+1. *The transcription is not the truth at most of these places.*  The reversed control assumed it was.
+   The pages are development pages, so I read the 19 places decided at 88 or over.  One is a fault of
+   my own pairing (both texts have "(bzw disjunktiven)"; the pairing matched the chain's second word
+   with the transcription's first).  Three carry the transcriber's own question mark at the word.  At
+   several the chain's word is the one that makes the mathematics or the idiom: "Ableitung des einen
+   distributiven Gesetzes aus dem anderen" (transcription: disjunktiven), "zum Ausdruck gebracht"
+   (gemacht), "Entbehrlichkeit der dritten Formel. Ersetzbarkeit der drei letzten durch die eine"
+   (Notwendigkeit ... lauter), "duale Beziehung: Allgemeingültigkeit, Erfüllbarkeit" (Bezeichnung).  At
+   others both make a sentence (bei/mit, der/von, können/nur, also/sowie three times), and at one the
+   transcription's is the grammatical one (zur/für Herstellung).
+2. *The judge is the chain's own eye.*  The chain's last word comes from a stage in which the same model
+   looks at the row with the same gallery.  The 50 places are selected for that stage having differed
+   from the transcription; the controls are selected for it having been right.  A judge of the same
+   make repeats both.
+
+**Step B on 1927 is not run in the registered form.**  This departs from the letter of the rule (the
+controls passed), and I say so: under reading 1 and under reading 2 the judges would choose the chain's
+word at about nine places in ten, so 450,000 tokens would buy a count that decides nothing.  First the
+two readings have to be pulled apart on 1929/30, where I may look.
+
+## H19c and H19d registered (25 Dec 2026, 23:41)
+
+*H19c: is it the word pair?*  For the pairs of words (chain's h, transcription's t) at which the chain
+and the transcription differ on the fold pages, take **other** places of the same pages where the
+transcription has t, and places where it has h, drawn at random from the transcription alone (the
+chain's reading plays no part in the draw), and show the outline with the same two candidates.  33
+places with t true and 33 with h true, three Opus judges, about 200,000 tokens.  *Expected:* the true
+word at 85 % of the decided places in both directions.  *Rule:* a direction under 75 % means the judge
+prefers one word of such pairs whatever the ink (gallery crops unequal in number or quality), and its
+verdicts for that kind of word are void.  If both are at 85 % or over, a preference at the level of
+the word is excluded; what remains of reading 2 is an error tied to the single outline, which only a
+reader of another make can test.
+
+*H19d: what does the sentence say when it is the transcription's own?*  H17's readers saw the chain's
+row.  Here two text-only readers get the 50 places: one inside the chain's row, one inside the
+transcription's row with the transcription's rows above and below.  About 70,000 tokens.
+*Expected:* each reader prefers the word of the text it is given (chain's row: chain's word at 80 %;
+transcription's rows: transcription's word at 70 %).  *What is done with it:* a place where the outline
+judge (certainty 75 or over, no sentence) and the reader inside the transcription's own text both
+choose the chain's word goes on a list of places of the 1929/30 transcription to be looked at again by
+a person; the list and the sheets go into the repository, the sheets without the key, so that the
+adviser's reader, which is of another make, can judge them blind.
