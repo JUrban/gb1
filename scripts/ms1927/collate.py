@@ -181,7 +181,7 @@ def packet(args):
                     im = pg.crop((max(0, u - 12), max(0, y0 - 14), min(pg.width, v + 12), min(pg.height, y1 + 14)))
                     sc = min(2.4, 1450 / im.width)
                     ImageOps.autocontrast(im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS), cutoff=1).save(f"{d}/rows/r{r:02d}_{'ab'[k]}.png")
-            index.append(dict(pid=pid, name=name, number=num, rows=len(rows_), doubts=sum(len(v) for v in ed.values())))
+            index.append(dict(pid=pid, name=name, number=num, run=os.path.basename(os.path.abspath(args.run)), rows=len(rows_), doubts=sum(len(v) for v in ed.values())))
             print(pid, name, len(rows_), "rows,", index[-1]["doubts"], "editor's doubts")
     GIX = json.load(open(f"{args.gallery}/index.json", encoding="utf-8")); cells = []     # the writer's frequent short words
     for w in SIGLA:
@@ -222,12 +222,14 @@ def base(name):
 def read_edits(d):
     """{page name: edits} of one packet folder; the page is named by the packet's index file when there is one."""
     E = collections.defaultdict(list); ip = d.rstrip("/") + "_index.json"
-    index = {e["pid"]: e["name"] for e in json.load(open(ip))} if os.path.exists(ip) else {}
+    index = {e["pid"]: e["name"] for e in json.load(open(ip)) if "run" not in e or not a.run or e["run"] == os.path.basename(a.run.rstrip("/"))} if os.path.exists(ip) else {}
+    other = {e["pid"] for e in json.load(open(ip))} - set(index) if os.path.exists(ip) else set()       # pages of a packet made from another run
     for f in sorted(glob.glob(f"{d}/page*/edits.tsv")):
         pid = os.path.basename(os.path.dirname(f)); num = int(re.search(r"page(\d+)", pid).group(1))
         name = index.get(pid) or next((n for n in a.names if a.mapping.get(n) == num), None)
-        if name not in a.names:                              # a packet of another run
+        if pid in other or name not in a.names:              # a packet of another run
             continue
+        E[name] += []                                        # collated, even if the list stays empty
         for ln, line in enumerate(open(f, encoding="utf-8")):
             p = [x.strip() for x in line.rstrip("\n").split("\t")]
             m = re.match(r"r(\d+)$", p[0]) if p else None
@@ -241,6 +243,11 @@ def read_edits(d):
             E[name].append(dict(row=int(m.group(1)), op=p[1].lower(), where=p[2], text=p[3], cert=cert, seen=p[5], src=f"{os.path.basename(d)}/{os.path.basename(os.path.dirname(f))}:{ln + 1}"))
     return E
 
+def page_rows(name):
+    """The numbers of the row frames of a page."""
+    return {l["line"] for l in json.load(open(f"{a.run}/lines/{name}.json"))["lines"]}
+
+
 def new_toks(text, row):
     """Tokens of an edit's text.  Text between ~~ and ~~ is struck-out writing (the notation of rows.tsv): it is kept
     as struck tokens, so it is shown as such and never counted as text."""
@@ -249,7 +256,9 @@ def new_toks(text, row):
         out += [dict(text=t, row=row, k=None, struck=bool(i % 2), new=True) for t in re.findall(r"\$[^$]*\$|\S+", seg)]
     return out
 
-def apply(tokens, edits):
+def apply(tokens, edits, rows=()):
+    """(tokens after the edits, edits that could not be applied).  `rows`: the row frames of the page; text for one of
+    them in which nothing was read is placed after the row above.  A row that is not among them is no address."""
     T = [dict(t) for t in tokens]; skipped = []
     def find(row, k):
         for i, t in enumerate(T):
@@ -258,6 +267,11 @@ def apply(tokens, edits):
         return None
     def after_index(row, k):
         """index after which to insert: the token (row, k), followed by tokens already inserted there."""
+        if row in rows and not any(t["row"] == row for t in T):      # a frame in which nothing was read: after the row above
+            above = [t["row"] for t in T if t["row"] < row]
+            if above:
+                return max(i for i, t in enumerate(T) if t["row"] == max(above))
+            return -1 if T else None
         if k == 0:
             ix = [i for i, t in enumerate(T) if t["row"] == row and t["k"] is not None]
             return (min(ix) - 1) if ix else None
@@ -295,6 +309,10 @@ def apply(tokens, edits):
         else:
             ks = list(range(ints[0], (ints[1] if len(ints) > 1 and ints[1] >= ints[0] else ints[0]) + 1))
             idx = [i for i in (find(r, k) for k in ks) if i is not None]
+            if not idx and op == "formula" and r in rows and not any(t["row"] == r for t in T) and T:      # a formula row nobody had read
+                i = after_index(r, 0); f = e["text"] if e["text"].startswith("$") else f"${e['text']}$"
+                T[i + 1:i + 1] = [dict(text=x, row=r, k=None, struck=False, new=True, anchor=(r, 0)) for x in re.findall(r"\$[^$]*\$|\S+", f)]
+                continue
             if not idx:
                 skipped.append(e); continue
             if op == "delete":
@@ -412,7 +430,9 @@ def formulas(b, pagetoks, read_pages):
     reading as the word measure finds them (up to three pieces, scripts/score1927.py `pieces`, a formula counting
     as one mark); inside each piece every formula of the key gets its partner.  Counted: formulas on collated
     pages (n), symbol for symbol the same (exact), different (off; `alphabet`: the same once every letter is put
-    in the plain alphabet), no formula read at that place (unread), and symbols (symbols, wrong)."""
+    in the plain alphabet), no formula read at that place (unread), symbols (symbols, wrong), and formulas the
+    reading has at places where the key has none (extra).  Every formula of the key is counted, whether or not
+    a neighbour was found: leaving a formula out cannot shorten the count."""
     if str(b) not in a.fkey:
         return None
     R = mixed_key(b); H = mixed_reading(block_pages(b), pagetoks, read_pages)
@@ -420,6 +440,8 @@ def formulas(b, pagetoks, read_pages):
     st = collections.Counter(); notes = []
     for rf, rt, hf, ht, _ in S.pieces(pos(R), pos(H), 2, 15)[1]:
         for i, j in align_mixed(R[rf:rt], H[hf:ht]):
+            if j is not None and H[hf + j][0] == "m" and H[hf + j][1] != ("¤",) and H[hf + j][3] and (i is None or R[rf + i][0] != "m"):
+                st["extra"] += 1                                 # a formula read where the key has none
             if i is None or R[rf + i][0] != "m":
                 continue
             r = R[rf + i]; h = H[hf + j] if j is not None else None
@@ -450,7 +472,7 @@ def cmd_apply(args):
     setup(args.run, args.map)
     ED = all_edits(args.dirs.split(",")); os.makedirs(args.out, exist_ok=True)
     for n, es in ED.items():
-        T, skipped = apply(base(n), [e for e in es if e["cert"] >= args.min])
+        T, skipped = apply(base(n), [e for e in es if e["cert"] >= args.min], page_rows(n))
         json.dump(dict(page=n, min_certainty=args.min, edits=es, not_applicable=[e["src"] for e in skipped],
                        tokens=[dict(text=t["text"], struck=t["struck"], row=t["row"], k=t["k"], new=bool(t.get("new"))) for t in T]),
                   open(f"{args.out}/{n}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
@@ -460,15 +482,17 @@ def cmd_apply(args):
 def tally(b, ED, minc, verbose=False):
     """One block: counts before and after (both keys), repairs and breaks of single edits, formulas."""
     pg = block_pages(b); B0 = {n: base(n) for n in pg}; read = [n for n in pg if n in ED]; A = dict(B0); notes = []
+    nap = collections.Counter()
     for n in read:
-        A[n], _ = apply(B0[n], [e for e in ED[n] if e["cert"] >= minc])
+        A[n], sk = apply(B0[n], [e for e in ED[n] if e["cert"] >= minc], page_rows(n))
+        nap.update(e["op"] for e in sk)
     e0, N = errs(b, B0); e1, _ = errs(b, A); c0, Nc = errs(b, B0, "nocancel"); c1, _ = errs(b, A, "nocancel")
     fix = harm = 0; kinds = collections.defaultdict(collections.Counter)
     for n in read:
         for e in ED[n]:
             if e["op"] == "keep" or e["cert"] < minc:
                 continue
-            one = dict(B0); one[n], _ = apply(B0[n], [e]); d = errs(b, one, "nocancel")[0] - c0
+            one = dict(B0); one[n], _ = apply(B0[n], [e], page_rows(n)); d = errs(b, one, "nocancel")[0] - c0
             kinds[e["op"]]["repairs" if d < 0 else "breaks" if d > 0 else "no change in the count"] += 1
             fix += -d if d < 0 else 0; harm += d if d > 0 else 0
             if verbose and d:
@@ -476,15 +500,16 @@ def tally(b, ED, minc, verbose=False):
     fs = formulas(b, A, set(read)); f = fs[0] if fs else {}
     c = dict(e0=e0, e1=e1, N=N, c0=c0, c1=c1, Nc=Nc, fix=fix, harm=harm, pages=len(read), of=len(pg), fn=f.get("n", 0), fx=f.get("exact", 0), foff=f.get("off", 0),
              fun=f.get("unread", 0), falpha=f.get("alphabet", 0), fsym=f.get("symbols", 0), fwrong=f.get("wrong", 0), f1=f.get("off by 1", 0), f2=f.get("off by 2", 0), f3=f.get("off by 3 or more", 0),
-             edits=sum(1 for n in read for e in ED[n] if e["op"] != "keep" and e["cert"] >= minc))
+             fextra=f.get("extra", 0), skipped=sum(nap.values()), skipped_moves=nap["move"],
+             edits=sum(1 for n in read for e in ED[n] if e["op"] != "keep" and e["cert"] >= minc) - sum(nap.values()))
     return c, kinds, notes + (fs[1] if verbose and fs else [])
 
 
 def line(tag, c):
     return (f"{tag}: pages collated {c['pages']}; disagreements {c['e0']} -> {c['e1']} of {c['N']} ({100 * c['e0'] / max(c['N'], 1):.1f} % -> {100 * c['e1'] / max(c['N'], 1):.1f} %); "
-            f"key without cancelled words {c['c0']} -> {c['c1']} of {c['Nc']}; single edits repaired {c['fix']}, broken {c['harm']}; edits applied {c['edits']}; "
+            f"key without cancelled words {c['c0']} -> {c['c1']} of {c['Nc']}; single edits repaired {c['fix']}, broken {c['harm']}; edits applied {c['edits']}, not applicable {c['skipped']} (moves {c['skipped_moves']}); "
             f"formulas {c['fx']} of {c['fn']} symbol for symbol, {c['foff']} off (by one symbol {c['f1']}, two {c['f2']}, more {c['f3']}; only in the alphabet of a letter {c['falpha']}), "
-            f"{c['fun']} unread; symbols wrong {c['fwrong']} of {c['fsym']}")
+            f"{c['fun']} unread; symbols wrong {c['fwrong']} of {c['fsym']}; formulas read where the key has none {c['fextra']}")
 
 
 def cmd_score(args):

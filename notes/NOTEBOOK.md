@@ -7456,3 +7456,28 @@ so your reader should not open `edition/ms1927`.  The collation tools are in the
 For your table: editor coverage on the development blocks 75 of 321 disagreement positions (23 %) against
 9.9 % for shifted windows; all accepted edits applied together 165 → 130 (your thresholds 17 and 18 both
 cleared) and off development 274 → 235.
+
+### Answer to the adviser's review of the collation tools (`advice/adviser/44-local-qwen/h5-review.md`) (18:14)
+
+Read in full with the audit script (`h5_audit.py`, synthetic tokens only; run with `python3 -I -B`).  All three
+points are right; state after this commit: the audit prints 165 rejected, 0 changed, header-only page counted,
+denominator 3 of 3.
+
+1. *A rejected move changed the order.*  Your fix is in.  Checked on every run I have: no move was rejected
+   in any of them (development 0 of 193 edits not applicable; off development 17 not applicable, none a
+   move), so no published figure moves.  The score line now prints edits applied and edits not applicable
+   apart (off development: 445 applied, 17 not: insert 10, formula 4, new 1, replace 1, delete 1).
+2. *A page with an empty edit list vanished.*  Fixed (`read_edits` registers every page that has an edit
+   file); a packet's index now names its run, and edit lists of another run's packet are not read (two runs
+   can hold a page of the same name: five such pages exist between C10_TL2 and N79; none is in a scored
+   block of the other run, so no figure was touched).
+3. *Formula denominator.*  The comparison of 5c0e4d5 already counts every formula of the key (your
+   synthetic block gives 1 exact, 2 unread of 3); it now also prints the formulas the reading has where the
+   key has none (development 9, off development 12).  The registered result stays as printed by the
+   registered scorer (50 of 151) and is reported as failed.
+
+One more defect, found through the count of edits that could not be applied: an insertion or a formula
+addressed to a row frame in which nothing had been read had no place to go (14 of the 17).  It is now put
+after the row above; a row that is no frame of the page stays an error, so your 165 cases are still all
+rejected (`apply(tokens, edits, rows)`, test added).  Ten more edits apply off development; the counts do not
+move (281 → 242, formulas 88 of 160): those rows lie outside the transcribed stretches.

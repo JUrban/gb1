@@ -64,3 +64,33 @@ def test_rejected_move_leaves_the_exact_prior_order_including_insertions():
         result, skipped = C.apply(toks(*BASE), prior + [bad])
         assert skipped == [bad]
         assert result == expected
+
+
+def test_every_formula_of_the_key_is_counted_and_a_page_without_edits_is_still_collated(tmp_path=None):
+    import tempfile
+    from unittest.mock import patch
+    with patch.object(C, "a", C.Ctx()), patch.object(C, "block_pages", return_value=["one"]):
+        C.a.fkey = {"1": [("m", "u"), ("w", "eins"), ("m", "v"), ("w", "zwei"), ("m", "w")]}
+        rows = [dict(row=1, k=k, text=x, struck=False) for k, x in enumerate(["eins", "$v$", "zwei"], 1)]
+        st, _ = C.formulas(1, {"one": rows}, {"one"})
+        assert (st["n"], st["exact"], st["unread"], st["extra"]) == (3, 1, 2, 0)
+        C.a.fkey = {"1": [("w", "eins"), ("m", "v"), ("w", "zwei"), ("w", "drei"), ("w", "vier"), ("w", "fuenf")]}
+        rows = [dict(row=1, k=k, text=x, struck=False) for k, x in enumerate(["eins", "$v$", "zwei", "$z$", "drei", "vier", "fuenf"], 1)]
+        st, _ = C.formulas(1, {"one": rows}, {"one"})
+        assert (st["n"], st["exact"], st["unread"], st["extra"]) == (1, 1, 0, 1)
+    with tempfile.TemporaryDirectory() as root, patch.object(C, "a", C.Ctx()):
+        C.a.names = ["one"]; C.a.mapping = {"one": 1}
+        os.makedirs(os.path.join(root, "page001"))
+        open(os.path.join(root, "page001", "edits.tsv"), "w").write("row\top\twhere\ttext\tcert\tseen\n")
+        assert C.all_edits([root]) == {"one": []}
+
+
+def test_text_for_a_row_in_which_nothing_was_read_goes_after_the_row_above():
+    base = toks((3, "wenn von"), (6, "ab gilt"))
+    frames = {1, 2, 3, 4, 5, 6}
+    T, skipped = C.apply(base, [edit(5, "insert", "after 0", "und so"), edit(4, "formula", "1", "a = b"), edit(1, "insert", "after 0", "erstens")], frames)
+    assert text(T) == "erstens wenn von $a = b$ und so ab gilt" and not skipped
+    T, skipped = C.apply(base, [edit(3, "formula", "7", "a = b")], frames)  # a row with words, but no such word: still refused
+    assert text(T) == "wenn von ab gilt" and len(skipped) == 1
+    T, skipped = C.apply(base, [edit(9, "insert", "after 0", "und"), edit(3, "move", "1", "after r09:1")], frames)   # no such frame
+    assert text(T) == "wenn von ab gilt" and len(skipped) == 2
