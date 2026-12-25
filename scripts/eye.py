@@ -41,7 +41,7 @@ def eye_text(v):
 def make(a):
     import look_again
     pages = [int(x) for x in a.pages.split(",")]
-    args = types.SimpleNamespace(stage1=[], out=a.out, per_sheet=a.per_sheet, gallery=a.gallery)
+    args = types.SimpleNamespace(stage1=[], out=a.out, per_sheet=a.per_sheet, gallery=a.gallery, crops=getattr(a, "crops", None))
     look_again.build(args, pages, a.readings, a.known)
     shutil.rmtree(f"{a.out}/pages")                 # they hold the recogniser's readings: not for this reader
     text = open(f"{ROOT}/config/eye.md", encoding="utf-8").read()
@@ -129,6 +129,7 @@ if __name__ == "__main__":
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("make"); s.add_argument("readings"); s.add_argument("out"); s.add_argument("--pages", required=True)
     s.add_argument("--gallery"); s.add_argument("--per-sheet", type=int, default=5); s.add_argument("--known", action="store_true")
+    s.add_argument("--crops", help="folder with the row crops pNNN/lLL.jpg (default: data/linecrops); for pages read by pipeline.py: OUT/passes/linecrops")
     s = sub.add_parser("answers"); s.add_argument("out"); s.add_argument("eye", nargs="+")
     s = sub.add_parser("pages"); s.add_argument("page_files"); s.add_argument("out"); s.add_argument("eye", nargs="+"); s.add_argument("--pages", default="all")
     a = ap.parse_args()

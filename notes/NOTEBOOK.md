@@ -3654,3 +3654,17 @@ place where the paper is not what the mathematics wants (27.05: first B without 
 missing).  Formula rows can be read; the edition prints `¤` for them, which is now the largest thing it
 leaves out that a reader could supply.
 
+
+## Addition to the plan of the 1927 read, before any reading has been looked at (03:30)
+
+* **Arm E ("eye").**  Suggested by the other worker and the cleanest arm there is: a Claude Opus reader that
+  gets the row images of manuscript pages 1 to 5 (`scripts/eye.py make`, instructions `config/eye.md`
+  unchanged) and the gallery of 1929/30 outlines (1,166 spellings, 2,269 crops; no test page, no disputed
+  label), and nothing from the recogniser.  Two readers (pages 1-3, pages 4-5).  Scored with the same
+  measure on blocks 1 to 4 (1,149 reference words).  Expectation: 20 to 30 % word errors (16-19 % on
+  1929/30 pages with galleries of 8 to 78 pages).
+* **Repaired page finder.**  `src/pages.py second_leaf` (commit 9941fae): 118 pages instead of 107 on these
+  photographs; the 117 comparable page images of 1929/30 are byte-identical to before.  The ten recovered
+  leaves (numbers in `annotations/ms1927/mapping.json`, "recovered") are read in a supplementary run per
+  arm; figures with and without them are given side by side.
+* `pipeline.py passes --only NAMES` for running the passes on some pages of a run.
