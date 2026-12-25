@@ -66,3 +66,31 @@ from conjectures. Review the regions where both readings agree as well
 as where they disagree. Preserve abstentions. Neither the agreement
 rate nor one reader's preference is a measured transcription error
 rate. This registration fixes the first three machine layers only.
+
+### Optical reproduction
+
+At `1cedfa1`, use the separate packet index containing only physical
+IDs mapped to `rows`, `image_sha256` and `geometry_sha256`. Geometry is
+the default Python JSON encoding of the ordered array of
+`{"line": int, "bbox": [int, ...]}` objects. Recompute the manifest
+independently and check both digests before decoding. The decoder uses
+the fixed shared German frequency list for its general-word cutoff.
+Eight decoder workers use the repository settings including beam 192.
+The handoff between processes uses relative paths from the same directory.
+
+```bash
+umask 077
+export PYTHONHASHSEED=0 GB_NO_1927=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+unset GB_1927_PART
+D=advice/adviser/44-local-qwen
+python -B "$D/transfer.py" stage --data /project/data --manifest "$PACKET_INDEX" \
+    --folder "$PRIVATE/images"
+# Compare the printed digest with the independently verified copy.
+python -B "$D/transfer.py" optical --models /project/models --folder "$PRIVATE/images" \
+    --digest "$VERIFIED_DIGEST" --out "$PRIVATE/optical"
+```
+
+The two A1c run IDs in [the registry](runs.csv) include a projection
+per page. Raw decoder internals (including scores and spans) stay
+behind the projection. No evidence vocabulary or transcription lookup
+is needed. The global digest is for all pages in the prescribed order.

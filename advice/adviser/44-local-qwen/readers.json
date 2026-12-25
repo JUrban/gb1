@@ -44,5 +44,17 @@
     "gpu_layers": 0,
     "threads": 2,
     "protocol": "supplied continuation log probabilities"
+  },
+  "a1c-transfer": {
+    "model": "f2_joint_a1c_p1r6z_s1/last.pt",
+    "weights_sha256": "da9f1266577728fef7d2af606bbd9dae68585eddc8bbacd89cdb6ef2cd7c562a",
+    "language_model": "lm_best_all_no27",
+    "lm_sha256": "e7dcd066220f94705d3d43905db2a15f75f16d5233e06503e55136ba787a0541",
+    "lexicon_sha256": "14a15d87d595159f4efa21412b92f22c5885ed5567b1f7d45bf34dfad6e81535",
+    "decoder_sha256": "ec1cbb8daffe44766231c91e26079ff83a6fb7b71f34a51f5eb52787e7c7cd65",
+    "frequency_sha256": "a5fc13f4efaaf70fd9226d11295fd3cd4c2264852ee1fad22c0abaf64acec8dc",
+    "device": "cpu",
+    "beam": 192,
+    "nbest": 20
   }
 }
