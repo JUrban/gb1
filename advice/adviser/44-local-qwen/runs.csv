@@ -94,3 +94,7 @@ q4-h15-shift-reverse,qwen4-q5,h15.py,71cfb32,1929-30,planted letters shift rever
 q4-h15-examples-forward,qwen4-q5,h15.py,71cfb32,1929-30,planted letters examples forward on both development panels,0,,h15.md
 q4-h15-examples-reverse,qwen4-q5,h15.py,71cfb32,1929-30,planted letters examples reverse on both development panels,0,,h15.md
 q4-h15-paired,letters-paired,h15_eval.py,8ecaee5,1929-30,paired row and question changes across both development panels,,q4-h15-text-forward q4-h15-text-reverse q4-h15-own-forward q4-h15-own-reverse q4-h15-shift-forward q4-h15-shift-reverse q4-h15-examples-forward q4-h15-examples-reverse,h15.md
+q4-h15c-bare-forward,qwen4-q5,h15c.py,28cf5a1,1929-30,blind letter identification bare forward on both development panels,0,,h15c.md
+q4-h15c-bare-reverse,qwen4-q5,h15c.py,28cf5a1,1929-30,blind letter identification bare reverse on both development panels,0,,h15c.md
+q4-h15c-guide-forward,qwen4-q5,h15c.py,28cf5a1,1929-30,blind letter identification guide forward on both development panels,0,,h15c.md
+q4-h15c-guide-reverse,qwen4-q5,h15c.py,28cf5a1,1929-30,blind letter identification guide reverse on both development panels,0,,h15c.md
