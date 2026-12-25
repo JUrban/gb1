@@ -32,6 +32,12 @@ place), and one word in twenty-five of the transcription was missing.  The secti
 in each page file shows what the layout reader took as struck or moved; look there first when a sentence
 does not run.  An earlier version of this page said the marks were too optimistic by a factor of two;
 that compared the misreadings the marks predict with all errors, those of place included.
+**Where to read.**  Each page file ends with the running German text in the writer's order: insertions
+at their place, text that belongs to another page on that page, struck-out text left out.  Measured on
+the transcribed pages, this is the best form the chain has (21 % word errors on the later blocks, where
+the same words in the order of the rows, struck text included, have 45 %).  The list of rows above it is
+for checking a word against the photograph.
+
 Formulas are not read; `¤` stands where one is.  Endings are mostly not written in this shorthand and were
 decided by grammar.
 

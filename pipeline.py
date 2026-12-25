@@ -128,6 +128,56 @@ def stage_rescore(man, out, model_path):
     realign(f"{out}/readings", todo, model_path, img_of=lambda name, line: f"{out}/lines/{name}/l{line:02d}.png")
 
 
+def written_text(out, sub, name, cal, cache=None):
+    """The running text of a page in the writer's order, or (None, why) when it cannot be given.
+
+    Source: OUT/SUB_layout_survive/NAME.json (scripts/layout_pass.py): the layout record applied, insertions and
+    pieces of lines at their place, text for another page on that page, struck-out text left out.  Every word is
+    traced through `layout_sources` to the row and position it was read at in OUT/SUB and keeps the mark it has
+    there (`[Wort?]`, or left out as unread).  A traced word that is not the word standing at that place means the
+    record belongs to another reading of the rows: then nothing is returned, and the caller keeps the row order.
+    Returns ([text of each row with text, in the writer's order], None)."""
+    from edition import machine
+    sys.path.insert(0, f"{HERE}/scripts")
+    import layout_pass
+    path = f"{out}/{sub}_layout_survive/{name}.json"
+    if not os.path.exists(path):
+        return None, "no layout record"
+    L = json.load(open(path, encoding="utf-8"))
+    if not (L.get("layout") or {}).get("answers"):
+        return None, "no layout record"
+    cache = {} if cache is None else cache
+
+    def base(pg):
+        if pg not in cache:
+            rows, bp = {}, f"{out}/{sub}/{pg}.json"
+            R = json.load(open(bp, encoding="utf-8")) if os.path.exists(bp) else {"lines": []}
+            for l in R["lines"]:
+                l["_heldout"] = R.get("heldout")
+                toks, c = layout_pass.row_text(l).split(), l.get("corrected") or {}
+                ws = machine.words_of(l, cal) if (c.get("words") or (not c and l.get("nbest"))) else None
+                if ws is None or [w["tok"] for w in ws] != toks:           # a row without marks: its words are printed plain
+                    ws = [dict(tok=t, cls="M") for t in toks]
+                rows[l["line"]] = ws
+            cache[pg] = rows
+        return cache[pg]
+
+    out_rows = []
+    for l in L["lines"]:
+        toks, src = layout_pass.row_text(l).split(), l.get("layout_sources") or []
+        if len(src) != len(toks):
+            return None, f"row {l['line']}: {len(toks)} words, {len(src)} sources"
+        ws = []
+        for tok, (pg, row, pos) in zip(toks, src):
+            b = base(pg).get(row) or []
+            if not 0 < pos <= len(b) or b[pos - 1]["tok"] != tok:
+                return None, f"row {l['line']}: '{tok}' is not word {pos} of row {row} on {pg} in {sub}"
+            ws.append(b[pos - 1])
+        if ws:
+            out_rows.append(machine.for_translation(ws))
+    return out_rows, None
+
+
 def stage_report(man, out, translate=False, cal_path=None, sub="readings"):
     from edition import machine
     cal = machine.calibration(cal_path)
@@ -135,6 +185,7 @@ def stage_report(man, out, translate=False, cal_path=None, sub="readings"):
     if translate:
         from mt import Translator
         tr = Translator()
+    wcache = {}
     for m in man:
         p = f"{out}/{sub}/{m['name']}.json"
         if not os.path.exists(p):
@@ -182,8 +233,15 @@ def stage_report(man, out, translate=False, cal_path=None, sub="readings"):
                    "struck words ~~so~~.  No word was changed; the confidence marks of the list above are not repeated here.\n"]
             md += [f"- **l{l['line']:02d}** " + ((l.get('corrected') or {}).get('text') or "*(read elsewhere or empty)*").replace("~~ ~~", " ")
                    + (f"  \n  <sub>{what(l['layout'])}</sub>" if l.get("layout") else "") for l in L["lines"]]
-        german = "\n".join(t for t in text if t.strip())
-        md += ["", "## Running German text (machine reading; unreliable words left out as ⟨…⟩)\n", german.replace("\n", " ") + "\n"]
+        written, why = written_text(out, sub, m["name"], cal, wcache)
+        if written is None and why != "no layout record":
+            print(f"  ! {m['name']}: running text left in the order of the rows ({why})")
+        german = "\n".join(t for t in (text if written is None else written) if t.strip())
+        md += ["", "## Running German text (machine reading; unreliable words left out as ⟨…⟩)\n"]
+        if written is not None:
+            md.append("In the writer's order, by the layout record of the section above: insertions and pieces of lines at their place, "
+                      "text that belongs to another page on that page, struck-out text left out.\n")
+        md.append(german.replace("\n", " ") + "\n")
         if tr is not None:
             md += ["## English (machine translation of the machine reading)\n", tr.translate(german.replace("\n", " ")) + "\n"]
         open(f"{out}/{m['name']}.md", "w", encoding="utf-8").write("\n".join(md) + "\n")

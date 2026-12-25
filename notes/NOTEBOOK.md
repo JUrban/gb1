@@ -6536,3 +6536,24 @@ measured runs (LAY, C10_TL2); the running text of each page file scored with `sc
 **Expectation:** within half a point of 14.7 % and 21.4 % (the difference being the few words left out
 as unread).  **Rule:** inside that and all tests passing: N20's reports are regenerated from its unchanged
 readings and the twenty pages republished; outside: not published, cause found first.
+
+## Result W1: the page files now end with the text in the writer's order (13:43)
+
+`pipeline.written_text` (new) and `stage_report`; two tests; `S/w1/check.py` regenerates the reports of
+a measured run in a scratch copy and scores the running text of the page files.
+
+| running text of the page file | blocks 1-10 | six later blocks |
+|---|---|---|
+| before (the unapplied reading) | 505 = 22.9 % | 501 = 45.1 % |
+| now | 331 = 15.0 % | 238 = 21.4 % |
+| the reading with the record applied, struck text out | 325 = 14.7 % | 238 = 21.4 % |
+
+Expected: within half a point of 14.7 and 21.4.  Met (0.3 and 0.0; the six words are words left out as
+unread).  Check of the old text from page files that existed (C10_TL2, four blocks with files): 49.1 %.
+No page fell back to the row order; tests 86 of 86.  **Rule applied:** N20's reports regenerated from its
+unchanged readings (above the running text all twenty files identical to before; the section itself
+changed in all twenty), republished to `edition/ms1927`, index and report updated.
+
+This costs nothing and halves the error of what a reader of a page file reads first.  It was there to be
+seen since the layout step existed; I looked at the scores of the reading files and not at the page a
+reader gets.

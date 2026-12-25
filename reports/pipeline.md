@@ -21,7 +21,7 @@ step of the pipeline (`passes`).
 | 3 | layout: what is struck out, what is inserted where, what belongs to another page | a reader who sees the whole page with numbered rows (`passes layout`) | a language model with image input | 25,000 to 30,000 tokens |
 | 4 | text: the first reading corrected from raw letters, alternatives and context, in the writer's order | a reader who sees no image (`passes text`) | a language model | 17,000 tokens |
 | 5 | image: every row checked against the ink, with a gallery of labelled outlines of the hand | a reader who sees the row images (`passes look`) | a language model with image input | 61,000 to 64,000 tokens |
-| 6 | readings with the passes' result, layout record applied, page reports with confidence marks | `passes apply` | CPU | seconds |
+| 6 | readings with the passes' result, layout record applied, page reports with confidence marks and the running text in the writer's order | `passes apply` | CPU | seconds |
 
 The readers were Claude Opus in every measured run; their briefs are in `config/reader_briefs.md`.  Twenty
 pages take about twenty minutes when the readers of a stage work side by side (fourteen reader sessions,

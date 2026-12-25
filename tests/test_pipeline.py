@@ -47,3 +47,38 @@ def test_disputed_labels_not_in_gallery():
             dict(id="c", page=25, line=1, k=0, tok="ding", logp_char=0.0)]
     got = look_again.gallery_choice(recs, banned_pages={25})
     assert [r["id"] for r in got["ding"]] == ["b"], got
+
+
+def _written_run(tmp, first_row="eins zwei drei"):
+    """A run folder with one page: row 2 is an insertion into row 0, row 1 is struck out."""
+    def row(n, toks, ps):
+        return dict(line=n, corrected=dict(text=" ".join(toks), words=[dict(tok=t, p=p, cat="K- | confirmed 85+", alts=[]) for t, p in zip(toks, ps)]))
+    base = [row(0, first_row.split(), [0.95, 0.95, 0.95]), row(1, ["weg", "damit"], [0.9, 0.9]),
+            row(2, ["einschub"], [0.45]), row(3, ["vier", "fünf"], [0.95, 0.1])]
+    os.makedirs(f"{tmp}/r"); os.makedirs(f"{tmp}/r_layout_survive")
+    json.dump(dict(lines=base), open(f"{tmp}/r/A.json", "w"))
+    surv = [dict(line=0, corrected=dict(text="eins einschub zwei drei"), layout_sources=[["A", 0, 1], ["A", 2, 1], ["A", 0, 2], ["A", 0, 3]]),
+            dict(line=1, corrected=dict(text=""), layout_sources=[]),
+            dict(line=2, corrected=dict(text=""), layout_sources=[]),
+            dict(line=3, corrected=dict(text="vier fünf"), layout_sources=[["A", 3, 1], ["A", 3, 2]])]
+    json.dump(dict(lines=surv, layout=dict(answers="x", presentation="survive")), open(f"{tmp}/r_layout_survive/A.json", "w"))
+
+
+def test_running_text_follows_the_writer_and_keeps_each_words_mark():
+    import tempfile
+    import pipeline
+    with tempfile.TemporaryDirectory() as tmp:
+        _written_run(tmp)
+        rows, why = pipeline.written_text(tmp, "r", "A", {})
+        assert why is None
+        assert [r.lower() for r in rows] == ["eins [einschub?] zwei drei", "vier ⟨…⟩"]      # struck row gone, insertion in place, marks kept
+        assert pipeline.written_text(tmp, "r", "B", {}) == (None, "no layout record")
+
+
+def test_running_text_refuses_a_record_made_for_another_reading():
+    import tempfile
+    import pipeline
+    with tempfile.TemporaryDirectory() as tmp:
+        _written_run(tmp, first_row="eins zwo drei")              # the reading changed after the record was applied
+        rows, why = pipeline.written_text(tmp, "r", "A", {})
+        assert rows is None and "zwei" in why
