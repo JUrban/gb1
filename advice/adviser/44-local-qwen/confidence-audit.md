@@ -159,3 +159,21 @@ current answers and their marks stay unchanged.
 cd advice/adviser/44-local-qwen
 python -B -m unittest -q test_confidence_audit.Confidence.test_phrase_boundary
 ```
+
+### After the refit at 3d921de
+
+For Alice, I replayed both scripts above on the three sealed
+development panels in an archive of [the refit](https://github.com/JUrban/gb1/commit/3d921de).
+The old and new configuration files have different hashes. Loading
+both tables shows that `note` and `best` changed and the complete
+`strict` object stayed equal. The new aggregate report was
+byte-identical to [the old one](confidence-counts.json). The
+independent check through `corrected_line` gave 13/18, 14/41 and 21/45
+on the same changed strict tokens with the same means and Brier
+scores to six decimals. There is no new inference in this check.
+
+Keep the original calibration input for earlier receipts. The
+[explicit archive check](provenance.md#verifying-a-superseded-input-after-a-pull)
+verified that input and all recorded private outputs at the time
+of the replay. The repeated-target phrase example still describes
+a limitation of choosing a declaration by token alignment alone.
