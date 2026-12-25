@@ -1,0 +1,168 @@
+{
+  "withhold": {
+    "donors": [
+      "10.8.0",
+      "10.17.0"
+    ],
+    "all": {
+      "n": 4225,
+      "before": {
+        "agree": 853,
+        "disagree": 121,
+        "abstain": 3251
+      },
+      "after": {
+        "agree": 853,
+        "disagree": 121,
+        "abstain": 3251
+      },
+      "gained": [],
+      "lost": [],
+      "new_disagreement": []
+    },
+    "also": {
+      "n": 13,
+      "before": {
+        "agree": 3,
+        "disagree": 0,
+        "abstain": 10
+      },
+      "after": {
+        "agree": 3,
+        "disagree": 0,
+        "abstain": 10
+      },
+      "gained": [],
+      "lost": [],
+      "new_disagreement": []
+    }
+  },
+  "relabel": {
+    "donors": [
+      "10.8.0",
+      "10.17.0"
+    ],
+    "all": {
+      "n": 4225,
+      "before": {
+        "agree": 853,
+        "disagree": 121,
+        "abstain": 3251
+      },
+      "after": {
+        "agree": 855,
+        "disagree": 121,
+        "abstain": 3249
+      },
+      "gained": [
+        "13.20.0",
+        "68.7.0"
+      ],
+      "lost": [],
+      "new_disagreement": []
+    },
+    "also": {
+      "n": 13,
+      "before": {
+        "agree": 3,
+        "disagree": 0,
+        "abstain": 10
+      },
+      "after": {
+        "agree": 5,
+        "disagree": 0,
+        "abstain": 8
+      },
+      "gained": [
+        "13.20.0",
+        "68.7.0"
+      ],
+      "lost": [],
+      "new_disagreement": []
+    }
+  },
+  "controls": [
+    {
+      "donors": [
+        "13.7.0",
+        "13.20.0"
+      ],
+      "all": {
+        "n": 4223,
+        "before": {
+          "agree": 853,
+          "disagree": 121,
+          "abstain": 3249
+        },
+        "after": {
+          "agree": 851,
+          "disagree": 121,
+          "abstain": 3251
+        },
+        "gained": [],
+        "lost": [
+          "84.4.3",
+          "88.1.2"
+        ],
+        "new_disagreement": []
+      },
+      "also": {
+        "n": 11,
+        "before": {
+          "agree": 3,
+          "disagree": 0,
+          "abstain": 8
+        },
+        "after": {
+          "agree": 1,
+          "disagree": 0,
+          "abstain": 10
+        },
+        "gained": [],
+        "lost": [
+          "84.4.3",
+          "88.1.2"
+        ],
+        "new_disagreement": []
+      }
+    },
+    {
+      "donors": [
+        "84.4.3",
+        "84.8.6"
+      ],
+      "all": {
+        "n": 4223,
+        "before": {
+          "agree": 852,
+          "disagree": 121,
+          "abstain": 3250
+        },
+        "after": {
+          "agree": 852,
+          "disagree": 121,
+          "abstain": 3250
+        },
+        "gained": [],
+        "lost": [],
+        "new_disagreement": []
+      },
+      "also": {
+        "n": 11,
+        "before": {
+          "agree": 2,
+          "disagree": 0,
+          "abstain": 9
+        },
+        "after": {
+          "agree": 2,
+          "disagree": 0,
+          "abstain": 9
+        },
+        "gained": [],
+        "lost": [],
+        "new_disagreement": []
+      }
+    }
+  ]
+}
