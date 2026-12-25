@@ -8762,3 +8762,50 @@ certainty).  Endings mostly rest on grammar, as on 1927.
 55-63; 1,757 rows, 10,075 tokens in all), brief `config/editor.md`, prompt of the rehearsal on 1929/30
 word for word, with the page clause saying which pages a packet holds (and, for the third, that pages 26
 and 27 show the sheets of 22 and 23 again).  Seven Opus editors run now.
+
+## 1934: editors done; one more opening was photographed twice, and it gives a repeat measurement (H14 registered) (25 Dec 2026, 21:53)
+
+**Editors:** seven (`claude-opus-5-6`), 439 places listed (56, 57, 73, 72, 90, 45, 46; by their own counts
+mostly wrong words, then missing and surplus words), logs and tokens below.
+
+**A second photograph I had not found.**  The editor of positions 46 to 54 reported that 46/50 and 47/51
+read almost alike.  I looked at the photographs: IMG_1255 and IMG_1257 show the same opening (the sheet
+numbered 33 with its facing page).  A search over all 63 positions for pairs of readings that share word
+pairs finds exactly the known repeats and this one: 46/50 share 93 % and 47/51 share 91 % of their pairs
+of neighbouring words (of three letters or more); 22/26 71 %, 22/24 51 %, 23/27 48 %; every other pair
+of positions is below 25 %.  My earlier look had compared 44/45 with 50/51 (both carry the number 33 or
+34) and rightly found them different; I had not compared 46/47.
+
+**Decision: both photographs of this opening stay in the run to the end.**  The rule of the 1927 notebook
+would leave the second one out of collation.  But this pair is the one thing on this manuscript that can
+be measured: positions 46/47 and 50/51 went through layout, text and image stages with **different
+readers at every stage** (layout readers l and m, text readers t5 and t6, image readers o and p/q), from
+different photographs, none knowing of the other.  Cost of carrying the repeat through collation and
+the second formula reading: about 0.25M tokens.
+
+**H14, registered before any count beyond the word-pair overlap above (which I have seen).**
+*Design.*  (A) After the image pass: align the two readings of each page as word sequences in their own
+reading order (struck words and formula marks left out) and count same / different / only in one.
+(B) After collation: pair the formulas of the two photographs by likeness in reading order; count those
+of four or more symbols that are the same symbol for symbol.  The editor sees no formulas, and the two
+openings have different collators, so the formula readings are independent.  (C) After the second
+formula reading: split the formulas of each photograph into agreed (collator and second reader the
+same) and doubtful, and count for each class how many are the same as the other photograph's collator
+reading.  Words after collation are given too, but they are **not** independent: one editor saw both
+readings and listed the places where they differ.
+*What it can and cannot say.*  Two readings that differ cannot both be right, so half the rate of
+difference is a lower bound on the mean error of the two; agreement proves nothing by itself, since both
+can share an error (same recogniser, same models).  It is two pages, one of them mostly formulas.
+*Expectation.*  (A) The run's own figure is 12.6 % predicted word errors; if the two readings' errors
+were independent they would differ at about 23 % of the words, if wholly shared at 0 %; I expect 8 to
+18 %.  (B) On 1927 four formulas in five were right as the collator typed them; I expect 55 to 75 % of
+the formulas of 4+ symbols to be the same across the photographs.  (C) Agreed formulas the same across
+photographs at 80 % or more, doubtful ones at half or less.
+*Decision rule.*  (A) above 25 %: the page statement of 1934 says that the run's own figure is too
+favourable here.  (C) agreed formulas below 70 %: the statement may not carry over "about nine in ten"
+from 1927 and 1929/30 and says what was found instead; 80 % or more: it says the repeat is consistent
+with it.  Whatever comes out is printed in the freeze record and on the four pages.
+
+**For the adviser:** the repeat positions are now 22/24/26, 23/27 and **46/50, 47/51**; their third panel
+("without repeats") should leave out these nine positions if it is to hold each sheet once (22, 23, 46,
+47 kept as the first photographs would make it 58 + 0: their choice).  Position 42 is a blank back.
