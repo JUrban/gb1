@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[Local Qwen4 on the planted letters](44-local-qwen/h15.md) · The new comparison keeps the two candidate orders and separates typed context, ink and examples.
+
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
 [Formula pairing on repeat photographs](48-repeat/README.md) · Reversing both lists can miss a change in which copy is matched. The exact bounds agree with full enumeration on 1,600 synthetic pairs.

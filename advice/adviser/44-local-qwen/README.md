@@ -1,5 +1,7 @@
 # Local Qwen4 reader
 
+[Qwen4 on the planted letter questions](h15.md) · Four conditions separate the typed context, target ink and illustrated examples.
+
 [GPU timing and host memory](throughput.md) · [Per-page reader records](provenance.md#the-six-records-for-each-notebook-page)
 
 [One short Qwen choice in decoder order](forward2.md#results-on-25-other-pages) · CPU word errors fell from 321 to 299 on 1,093 reference words. The [separate routing study](selective1.md) uses 22 other pages.
