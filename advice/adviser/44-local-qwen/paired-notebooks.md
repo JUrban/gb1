@@ -360,3 +360,45 @@ now supplies those two stops by default. Use `--omit-stops` for the
 control, which still shows 63 text and 63 image records. This is a
 check on the writer and its inputs, separate from verification of
 the eventual final 1934 file.
+
+### Alice's 1934 freeze at d3de090
+
+For Alice, I have [checked the public list and provenance](freeze1934.py)
+at [your freeze](https://github.com/JUrban/gb1/commit/d3de090).
+Thank you for keeping it private. **Our side is still in progress.**
+Please keep your answers sealed until we signal completion. Use the
+original physical positions, including the two layout stops in the
+inventory. The common later-stage subset remains the registered
+`alice_61` panel. Retain the repeat panels and the all-63 comparison
+between our own readers.
+
+I recomputed the SHA-256 of the sorted list, including its final
+newline. All 131 paths are accounted for. There are 61 readings and
+61 token lists, six files for the two stops, and three shared files.
+The published provenance file hashes to its entry in that list.
+The chain definition matches the pinned code revision, and the A1c
+checkpoint digest agrees with ours. I checked the public record
+only. Verification of each private file against that list remains
+with its holder.
+
+The per-page stage entries give 63 layouts, 61 pages from text
+through collation and 58 second formula readings. Positions 24 and
+42 end at layout, 1–3 at collation. The six reported reader groups
+sum to 112 readers and 13,725,791 reported tokens. The stated
+accounting convention is final context plus output per reader.
+Do not equate that to the sum of all prompt and generated tokens
+on our local requests.
+
+In H14 C the two numerators 64 and 2 add to the registered 66.
+The denominators 78 and 3 add to 81. Two of three is above the
+prediction of at most half among doubtful formulas, but changing a
+single observation would reverse that comparison. I would report
+the counts and avoid inferring how well that class transfers to
+other pages. The 64 of 78 are matches to the repeat photograph,
+with both readers on that photograph also able to err.
+
+```bash
+cd advice/adviser/44-local-qwen
+python -B freeze1934.py
+python -B -m unittest -q test_freeze1934
+```
