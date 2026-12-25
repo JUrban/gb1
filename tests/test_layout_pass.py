@@ -211,3 +211,68 @@ def test_partial_routing_does_not_invent_answers_for_missing_pages():
         assert json.loads((output / "p011.json").read_text())["rows"] == {"02": {"best": "eins"}}
         assert json.loads((output / "p012.json").read_text())["rows"] == {}
         assert json.loads((output / "p013.json").read_text())["rows"] == {}
+
+
+def _two_pages_numbered_33():
+    old = dict(name="old", number="033.", lines=[dict(line=0, lm_text="cancelled")],
+               rows=[dict(row=0, struck="all")], marks=[], order=None)
+    new = dict(name="new", number="33", lines=[dict(line=0, lm_text="before after")],
+               rows=[], marks=[dict(row=0, after_word=1, from_page="40")], order=None)
+    extra = dict(name="extra", number="40", lines=[dict(line=0, lm_text="inserted")],
+                 rows=[dict(row=0, role="insertion", target=dict(page="33"))], marks=[], order=None)
+    return old, new, extra
+
+
+def test_reused_number_ignores_a_cancelled_page_in_both_orders():
+    import layout_text as lt
+    old, new, extra = _two_pages_numbered_33()
+    for pages in ([old, new, extra], [new, old, extra]):
+        for struck in (False, True, "mark"):
+            words, notes, origins = lp.present_run(pages, struck, True, sources=True)
+            assert words["new"][0] == "before inserted after" and not words["extra"][0]
+            assert origins["new"][0][1] == ("extra", 0, 1)
+            assert not notes
+        assert lt.stream(pages)[0]["new"] == [("new", 0), ("extra", 0)]
+        assert lt.notes_for(pages, {"old": 29, "new": 35, "extra": 42})["extra", 0] == ["insertion: read on page 035"]
+
+
+def test_ambiguous_number_does_not_move_or_claim_a_destination():
+    import layout_text as lt
+    old, new, extra = _two_pages_numbered_33()
+    old["rows"] = [dict(row=0, struck=[])]
+    for pages in ([old, new, extra], [new, old, extra]):
+        words, notes = lp.present_run(pages, False, True)
+        assert words["extra"][0] == "inserted"
+        assert any("ambiguous" in note for note in notes)
+        assert "read on page" not in lt.notes_for(pages, {"old": 29, "new": 35, "extra": 42})["extra", 0][0]
+
+
+def test_cancelled_only_and_unreadable_numbers_are_not_targets():
+    old, new, extra = _two_pages_numbered_33()
+    assert lp.present_run([old, extra], False, True)[0]["extra"][0] == "inserted"
+    new["number"] = "?"
+    extra["rows"][0]["target"]["page"] = "?"
+    assert lp.present_run([new, extra], False, True)[0]["extra"][0] == "inserted"
+
+
+def test_explicit_cancellation_survives_carry_and_both_loaders():
+    import argparse, json, tempfile, layout_text as lt
+    from pathlib import Path
+    old, new, extra = _two_pages_numbered_33()
+    old.update(rows=[], cancelled=True)  # a page number or other stray ink can survive the strike
+    with tempfile.TemporaryDirectory() as td:
+        root = Path(td)
+        (root / "layout/answers").mkdir(parents=True)
+        (root / "reading").mkdir()
+        (root / "pages.json").write_text(json.dumps([dict(name=P["name"]) for P in (old, new, extra)]))
+        for i, P in enumerate((old, new, extra), 1):
+            (root / "reading" / (P["name"] + ".json")).write_text(json.dumps(dict(lines=P["lines"])))
+            A = dict(page_number=P["number"], rows=[dict(e, sure="sure") for e in P["rows"]],
+                     marks=[dict(m, sure="sure") for m in P["marks"]], cancelled=P.get("cancelled", False))
+            record, _ = lp.carry_record(A, {0: ["x"]}, {0: ["x"]})
+            (root / "layout/answers" / f"p{i:03}.json").write_text(json.dumps(record))
+        pages, nums = lt.load(td, "reading", str(root / "layout"))
+        assert lt.notes_for(pages, nums)["extra", 0] == ["insertion: read on page 002"]
+        lp.apply(argparse.Namespace(run=td, out=str(root / "layout"), sub="reading", only=None, pages=None, to=None))
+        new_out = json.loads((root / "reading_layout_layers/new.json").read_text())
+        assert new_out["lines"][0]["corrected"]["text"] == "before inserted after"

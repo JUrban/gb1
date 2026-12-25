@@ -110,6 +110,28 @@ def _digits(x):
     return d.lstrip("0") or ("0" if d else "")
 
 
+def destination_pages(pages):
+    """Resolve writer numbers once for the reader's notes and the assembled text.
+
+    The writer can reuse a cancelled leaf's number. Only row-level cancellation of
+    every detected row or an explicit page flag excludes it. Do not guess from a
+    low word count, free-text remarks, or which candidate was photographed first.
+    """
+    live, excluded = {}, set()
+    for P in pages:
+        number = _digits(P.get("number"))
+        if not number:
+            continue
+        struck = {e["row"] for e in P["rows"] if e.get("struck") == "all"}
+        if P.get("cancelled") is True or all(l["line"] in struck for l in P["lines"]):
+            excluded.add(number)
+            continue
+        live.setdefault(number, []).append(P)
+    problems = {n: "cancelled or empty" for n in excluded if n not in live}
+    problems.update({n: "ambiguous" for n, choices in live.items() if len(choices) > 1})
+    return {n: choices[0] for n, choices in live.items() if len(choices) == 1}, problems
+
+
 def present_run(pages, struck, moves, sources=False):
     """One presentation of a run.  pages: [dict(name, lines, rows (applied entries), marks, number, order)], in the run's
     order.  Returns ({name: {line: text}}, notes).  Words are removed (struck) or moved (insertions, pieces); none is changed.
@@ -133,10 +155,7 @@ def present_run(pages, struck, moves, sources=False):
     whole = {}                                                    # row that leaves as a whole -> its move
     used_marks = set()
     if moves:
-        by_number = {}
-        for P in pages:
-            if P.get("number"):
-                by_number.setdefault(_digits(P["number"]), P)
+        by_number, problems = destination_pages(pages)
         seq = 0
         for P in pages:
             for e in P["rows"]:
@@ -145,7 +164,10 @@ def present_run(pages, struck, moves, sources=False):
                     continue
                 t = e["target"]
                 if t.get("page") is not None and t.get("row") is None:
-                    Q = by_number.get(_digits(t["page"]))
+                    number = _digits(t["page"])
+                    Q = by_number.get(number)
+                    if number in problems:
+                        notes.append(f"{P['name']} row {e['row']}: target page {t['page']} is {problems[number]}; left in place"); continue
                     if Q is None or Q is P:
                         notes.append(f"{P['name']} row {e['row']}: target page {t['page']} is not among the pages; left in place"); continue
                     m = next((m for i, m in enumerate(Q["marks"]) if (Q["name"], i) not in used_marks and (Q["name"], m.get("row")) in toks
@@ -253,7 +275,8 @@ def apply(a):
             cnt["other_page"] += isinstance(e.get("target"), dict) and e["target"].get("page") is not None and e["target"].get("row") is None
         marks = [m for m in (A or {}).get("marks") or [] if isinstance(m, dict) and used(m)]
         cnt["marks"] += len(marks); cnt["order"] += bool((A or {}).get("order"))
-        pages.append(dict(name=name, lines=R["lines"], rows=[e for e in rows if used(e)], marks=marks, number=(A or {}).get("page_number"), order=(A or {}).get("order")))
+        pages.append(dict(name=name, lines=R["lines"], rows=[e for e in rows if used(e)], marks=marks, number=(A or {}).get("page_number"),
+                          cancelled=(A or {}).get("cancelled") is True, order=(A or {}).get("order")))
         raw[name] = (R, A, g, {e["row"]: e for e in rows})
     done = sum(A is not None for _, A, _, _ in raw.values())
     made = json.load(open(f"{a.out}/made_from.json")) if os.path.exists(f"{a.out}/made_from.json") else {}

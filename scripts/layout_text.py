@@ -37,7 +37,8 @@ def load(run, sub, out):
             raise SystemExit(f"{name}: the layout record was made for another reading of these rows; carry it over first (layout_pass.py carry)")
         rows = [e for e in A.get("rows", []) if isinstance(e, dict) and isinstance(e.get("row"), int) and lp.used(e)]
         marks = [m for m in A.get("marks") or [] if isinstance(m, dict) and lp.used(m)]
-        pages.append(dict(name=name, lines=lines, rows=rows, marks=marks, number=A.get("page_number"), order=A.get("order")))
+        pages.append(dict(name=name, lines=lines, rows=rows, marks=marks, number=A.get("page_number"),
+                          cancelled=A.get("cancelled") is True, order=A.get("order")))
         num[name] = k
     return pages, num
 
@@ -95,10 +96,7 @@ def notes_for(pages, num, name_of=None):
     """{row key: [note, ...]} from the records' entries and marks.  A row named in a note is a row of the same page;
     name_of(row key of the note, row key named) gives how it is written (make: by the key under which it is shown)."""
     toks = {(P["name"], l["line"]): lp.row_text(l).split() for P in pages for l in P["lines"]}
-    by_number = {}
-    for P in pages:
-        if P.get("number"):
-            by_number.setdefault(lp._digits(P["number"]), P)
+    by_number, _ = lp.destination_pages(pages)
     N = {}
 
     def say(k, text):
