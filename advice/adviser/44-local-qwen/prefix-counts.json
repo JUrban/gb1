@@ -1,0 +1,29 @@
+{
+  "synthetic": {
+    "max_abs": 1.3334241863667575,
+    "mean_abs": 0.41481998145674204,
+    "above_limit": 4,
+    "cold_seconds": 11.1333,
+    "warm_seconds": 10.0006
+  },
+  "0": {
+    "max_abs": 0.8495894261185075,
+    "mean_abs": 0.3828226202099595,
+    "above_limit": 13,
+    "cold_seconds": 106.7233,
+    "warm_seconds": 13.1919,
+    "max_order_effect": 0.0,
+    "same_winner": false
+  },
+  "1": {
+    "max_abs": 2.086986303324153,
+    "mean_abs": 1.0547111064690653,
+    "above_limit": 20,
+    "cold_seconds": 145.557,
+    "warm_seconds": 58.5692,
+    "max_order_effect": 0.0,
+    "same_winner": true
+  },
+  "ratio": 3.5155578718832348,
+  "eligible": false
+}

@@ -77,3 +77,29 @@ g++ -std=c++17 -O3 -Wall -Wextra -I"$L/include" -I"$L/ggml/include" "$D/prefix_t
 python -B "$D/prefix_trial.py" --helper "$WORK/prefix-helper" --gguf "$GGUF" \
   --source "$RUN/readings" --table "$DATA/lm/truecase_held.json" --out "$WORK/prefix-test"
 ```
+
+## Throughput result on the R9700 host, using CPU only
+
+**Do not substitute the faster scores.** Reusing the prefix reduced
+forward time on the two beams from 252.28 to 71.76 seconds (3.52×).
+It changed the language-only winner of the first row. Both reverse runs
+returned exactly the same scores as forward reuse. Candidate order
+does not explain the discrepancy.
+
+| Input | Candidates | Mean absolute difference in nats | Maximum | Over 0.1 | Same language-only winner |
+|---|---:|---:|---:|---:|---|
+| Synthetic | 7 | 0.415 | 1.333 | 4 | — |
+| First beam | 20 | 0.383 | 0.850 | 13 | No |
+| Second beam | 20 | 1.055 | 2.087 | 20 | Yes |
+
+[Machine-readable counts](prefix-counts.json). All prefix and continuation
+token counts agreed. These comparisons used the two-thread
+`q4-prefix-cold` and `q4-prefix-warm` profiles. Timing is descriptive
+on a shared machine and excludes load. The prefix route scores token
+one without any continuation in the forward pass. Later tokens use a
+separate pass on a copy of that state. A private synthetic check that
+saved and reloaded the full sequence instead of copying to a second
+sequence gave the same seven total differences to seven decimal places.
+The cause of the numerical change remains open. Neither variant supplies
+scores to the 12-thread run. This test says nothing about which of the
+two winners is a better reading.
