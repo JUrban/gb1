@@ -19,6 +19,10 @@ from segment import clean_mask, components, text_scale
 def read(path):
     cv2.setNumThreads(1)
     rgb = np.asarray(Image.open(path).convert("RGB"))
+    return prepare(rgb)
+
+
+def prepare(rgb):
     mask = clean_mask(ink_mask(darkness(rgb)))
     lab, stats, _, keep = components(mask)
     return {
