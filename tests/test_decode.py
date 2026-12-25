@@ -280,6 +280,17 @@ def test_ditto_marks_are_spelled_out():
     assert c["words"][2] == dict(tok="dieselbe", cat="repeated", p=0.63, first="„") and c["words"][0]["tok"] == "¤"
 
 
+def test_second_witness_line():
+    """scripts/eye.py: the eye reader's row is added to the text pass's page file after `raw`, and only there."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    import eye
+    page = "PAGE 007\n\nrow 01\n  known : a b\n\nrow 02\n  raw   : di mnge\n  first : die dinge\n\nrow 03\n  raw   : x\n  first : y\n"
+    text, n, m = eye.with_eye(page, {1: "a b", 2: "die menge ⟨?:s-n-d⟩"})
+    assert (n, m) == (2, 1) and "  raw   : di mnge\n  eye   : die menge ⟨?:s-n-d⟩\n  first : die dinge" in text
+    assert text.count("eye   :") == 1 and "known : a b\n\nrow 02" in text
+    assert eye.eye_text({"reading": " x "}) == "x" and eye.eye_text("junk") == ""
+
+
 def test_two_pass_marks():
     """scripts/look_again.py: where each token of a row comes from after the image pass, and the entry written
     into a reading line."""
