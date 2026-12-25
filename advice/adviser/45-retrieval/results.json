@@ -1,0 +1,115 @@
+{
+  "fingerprints": {
+    "pairs": {
+      "assignments": "4575e6360d6b157bb2373a45f046001052c25a4cf386950d08a59af913d49ce9",
+      "pixels": "a214986d20d3f31234a72a04493a15063a84fee356506077abef3b5a2ed64e78"
+    },
+    "triples": {
+      "assignments": "e861e2fd8594d99563d26936fbc5b11071f44cc0ff402dfd09e962afd5546453",
+      "pixels": "8f72c1a8c7be6b937494990f1e5147559068144053d3f4ae041506671d2e91d2"
+    }
+  },
+  "binary": {
+    "probes": 256,
+    "width": 128.0,
+    "pixels": 164.0,
+    "fixed3": 228.0,
+    "fixed3_over_pixels_by_pair": {
+      "win": 60,
+      "loss": 8,
+      "tie": 60
+    },
+    "threshold": 0.85282675,
+    "distractors_over": 6,
+    "correct_over": 123
+  },
+  "triples": {
+    "intact": {
+      "probes": 144,
+      "present_right": 88,
+      "present_wrong": 2,
+      "present_abstain": 54,
+      "absent_wrong": 15,
+      "absent_abstain": 129,
+      "passes": false
+    },
+    "clipped": {
+      "probes": 144,
+      "present_right": 79,
+      "present_wrong": 1,
+      "present_abstain": 64,
+      "absent_wrong": 14,
+      "absent_abstain": 130,
+      "passes": false
+    }
+  },
+  "hindsight_limit": {
+    "intact": {
+      "probes": 144,
+      "present_right": 72,
+      "present_wrong": 1,
+      "present_abstain": 71,
+      "absent_wrong": 7,
+      "absent_abstain": 137,
+      "passes": false
+    },
+    "clipped": {
+      "probes": 144,
+      "present_right": 66,
+      "present_wrong": 1,
+      "present_abstain": 77,
+      "absent_wrong": 7,
+      "absent_abstain": 137,
+      "passes": false
+    }
+  },
+  "retrieval": {
+    "eligible": 144,
+    "pool_min": 2,
+    "pool_median": 35.0,
+    "pool_max": 44,
+    "counts": {
+      "shuffled": {
+        "probes": 144,
+        "present_right": 88,
+        "present_wrong": 1,
+        "present_abstain": 55,
+        "absent_wrong": 8,
+        "absent_abstain": 136,
+        "passes": false
+      },
+      "pixels": {
+        "probes": 144,
+        "present_right": 87,
+        "present_wrong": 10,
+        "present_abstain": 47,
+        "absent_wrong": 45,
+        "absent_abstain": 99,
+        "passes": false
+      },
+      "fixed3": {
+        "probes": 144,
+        "present_right": 83,
+        "present_wrong": 22,
+        "present_abstain": 39,
+        "absent_wrong": 64,
+        "absent_abstain": 80,
+        "passes": false
+      }
+    },
+    "changes_vs_shuffle": {
+      "pixels": {
+        "added": 38,
+        "removed": 1,
+        "both": 7,
+        "neither": 98
+      },
+      "fixed3": {
+        "added": 56,
+        "removed": 0,
+        "both": 8,
+        "neither": 80
+      }
+    }
+  }
+}
