@@ -4825,3 +4825,17 @@ insertions moved between 0 and 30 fewer (I do not know where the transcription p
 *Test, to be written down with its expectation after the development run and before any test page is
 read:* the nine later pages nobody has examined for layout (12-16, 78, 90, 91, 104) with the text
 pass's reading (T0a); pages 20 and 21 separately, as the known cases.
+
+## The reviewer's audit of the two training files, before X1p starts (07:19)
+
+`advice/adviser/22-selftraining/audit.py data/ms1927/C align/train_p1_11.jsonl align/chain_p1_11.jsonl`
+(read first; counts only).  It passes: both files hold only rows of page images 1-11; the 180 shared
+rows have identical pixels and widths; the chain labels are the scorer's readings of those rows; no
+row has a ditto mark spelled out; 3 rows hold a question mark (written ones).  Sets: 180 shared, 22
+only aligned (45 tokens, short rows), 52 only chain (457 tokens).  Label difference on the shared
+rows by his three measures: 283 of 2,125 tokens by my builder's count, the same 283 as minimum edit
+distance, and 207 of 1,934 = 10.7 % by the scorer's words (punctuation and formula marks aside);
+74 of the 180 rows have the same words.  His points taken for the report of the runs: the two
+absolute gains first, not their ratio; the row sets differ (74 of 254 rows), so a difference
+between X1 and X1p is not the cost of label errors alone; if they diverge, his paired design (the
+same 180 images, only the targets exchanged) is the diagnostic.

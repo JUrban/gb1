@@ -127,11 +127,8 @@ def present(lines, ans, struck, moves):
                 new.append(t); flush(i)
             flush(10 ** 6)
             out[tr] = new
-        for r in moved:
-            if r not in plan:
-                out[r] = []
-        for r in moved & set(plan):                                  # cannot happen (targets that are sources were skipped)
-            pass
+        for r in moved:                                             # a moved row is never a target (skipped above)
+            out[r] = []
     return {r: " ".join(ts) for r, ts in out.items()}
 
 
