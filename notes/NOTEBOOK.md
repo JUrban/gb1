@@ -5434,3 +5434,27 @@ that is what the large pre-training (fine-tune b1, queued behind X1p) is for, an
 1929/30 folds first.  (3) X1 is read a second time now with the decoder that was given the text of
 pages 1-10 (`data/ms1927/X1L`; planned at 06:48: "the two gains add up to within 10 errors", i.e.
 about 750 errors).
+
+## Plan: can the recogniser read the two lines of the footnote when each gets its own band? (09:44; nothing run yet)
+
+The other worker took up the diagnosis of 08:29 (kit `advice/adviser/27-footnote`, read in full): on
+development page 3 the lower line of the footnote is spread over frames 10 and 12, and two of its signs
+hang on a pen stroke that the border cleaner removes before rows are formed.  Their script
+`divide.py` builds two 96-pixel bands from hand-marked components of that one place.  That is an upper
+bound for any automatic split, and it asks the question that comes first: is the small writing readable
+by the recogniser at all once it stands alone in a band?
+
+**Run.**  A scratch copy of arm C's rows of page image 3 (`IMG_1091_R`), with the images of rows 10
+and 12 replaced by the two bands (upper line in 10, lower in 12, row 11 untouched), read with arm C's
+recogniser and decoder (A1c, no 1927).  Block 3 is scored as always; arm C has it at the figure printed
+by the scorer today (see the result entry).  Free: one page, no reader.
+
+**Expectation.**  The upper band reads as row 10 did, give or take two words.  Of the nine words of
+the lower line the recogniser finds two to five: the band is scaled by the page's writing size and the
+footnote is written smaller, so its signs arrive at perhaps two thirds of the size the model knows.
+
+**Rule.**  Four or more of the nine found: an automatic split (no hand marking; frames much taller
+than the page's rows whose ink falls into two levels) is worth building, developed on the 1929/30
+folds and 1927 pages 1-11 and tested on the later blocks.  One or none: the same two bands enlarged
+(the `zoom` of `line_image`) are tried once before the route is dropped.  In between: recorded, not
+pursued now.  One case decides nothing about how often; it decides whether to build.
