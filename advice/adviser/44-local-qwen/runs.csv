@@ -82,3 +82,4 @@ q4-selective1-full,qwen4-q5,selective1_full.py,ea11d8d,1929-30,all full strict g
 q4-selective1-score,selective-analysis,selective1_eval.py,7bd11e8,1929-30,fold 1 fixed half and all controls,,q4-selective1-ranks q4-selective1-full q4-selective1-forward q4-selective1-reverse,selective1.md
 q4-forward2-gpu,qwen4-q5,forward2_gpu.py,8746df8,1929-30,one numbered list in decoder order on fold 2 at two GPU slots,0,a1-forward2,forward2-gpu.md
 q4-confidence-refit,edit-confidence-audit,confidence_replay.py,3d921de,1929-30,production word attribution and refitted table,,q4-confidence-audit,confidence-audit.md
+q4-forward2-paired,forward-transport,forward2_gpu_eval.py,b62acc8,1929-30,agreement and timing across CPU and GPU,,q4-forward2 q4-forward2-gpu,forward2-gpu.md

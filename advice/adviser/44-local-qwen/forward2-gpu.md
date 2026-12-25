@@ -71,3 +71,19 @@ python -B "$D/forward2_gpu.py" replay --packet "$PACKET" --out "$GPU"
 sha256sum --quiet -c "$GPU/answers.sha256"
 sha256sum --quiet -c "$PRIVATE/inputs.sha256"
 ```
+
+### Paired scoring
+
+[Scorer](forward2_gpu_eval.py) · [Threshold and resumption tests](test_forward2_gpu_eval.py)
+
+Check each raw ledger entry before scoring. The numerator for
+agreement includes matching changes and matching first choices.
+`cpu_only` counts CPU switches when GPU kept first and `gpu_only`
+the converse. `different_switches` counts two different changes to
+the same initial string. A positive paired saving favours the GPU.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_forward2_gpu_eval test_forward2_gpu)
+python -B "$D/forward2_gpu_eval.py" --packet "$PACKET" --original "$CPU" \
+    --accelerated "$GPU" --data "$DATA" >"$GPU/counts.json"
+```

@@ -170,5 +170,10 @@
     "model": "frozen Qwen4 CPU choices",
     "protocol": "four fixed ranks from two orders and the displayed beam",
     "inference": false
+  },
+  "forward-transport": {
+    "model": "frozen Qwen4 choices on CPU and GPU",
+    "protocol": "paired assignment and cost comparison on fold 2",
+    "inference": false
   }
 }
