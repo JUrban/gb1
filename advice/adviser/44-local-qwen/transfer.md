@@ -127,3 +127,41 @@ which can keep the first reading unchanged. Transport errors or
 changed files interrupt the job for recovery. Never count them
 as successful transcription. Any claim about correctness still
 requires a separate adjudication.
+
+## First optical pass and Qwen preflight
+
+The two A1c runs at `1cedfa1` finished together in 2,243.1 seconds
+on CPU. Independently staging the page image and geometry hashes
+twice reproduced the same 5,018 line-image digests and manifest.
+Every projection passed the blind source, line identity, width and
+beam checks. All 173 page receipts verified privately. No candidate
+texts were opened for inspection.
+
+| Notebook | Pages | Proposed rows | Qwen text targets | Context only | Requests | Prompt tokens | Longest prompt |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1927 | 110 | 2,755 | 2,262 | 493 | 496 | 2,814,973 | 7,792 |
+| 1934 | 63 | 2,263 | 1,363 | 900 | 300 | 1,896,370 | 9,011 |
+| Total | 173 | 5,018 | 3,625 | 1,393 | 796 | 4,711,343 | 9,011 |
+
+Each page has at least one target. The text stage asks about a row
+only when the first reading contains letters. The other rows stay
+visible in page context and carry their initial reading through
+unchanged. The proportion of context rows is a property of the
+recogniser output. It does not measure the amount of prose or the
+quality of the detector.
+
+The [size check](transfer_size.py) formats each request at the local
+server, then tokenizes with special tokens enabled. All 17 historical
+budget requests matched their recorded prompt lengths exactly. With
+16,384 tokens per slot the longest transfer prompt leaves 2,725
+tokens unused beyond the full first output budget and 1,229 beyond
+the retry budget. There are no overflows in either notebook. These
+are prompt counts with repeated context, before caching or generation.
+
+```bash
+python -B "$D/transfer_size.py" --pilot "$RUN" --source "$PRIVATE/optical" \
+    --digest "$OPTICAL_SEAL_SHA256"
+```
+
+The [independent comparison](paired-notebooks.md) remains closed.
+Do not infer model quality from a successfully prepared packet.
