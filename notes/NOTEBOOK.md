@@ -8653,3 +8653,32 @@ second photographs, the same rule decides.  The text and image groups are formed
 opening.  A by-product I did not design: positions 22 and 26 will be read twice by different image
 readers and collators (the text reader of that stretch sees both); I will give their agreement as an
 observation, not as a measure.
+
+## 1934: layout done on all 63 pages; 61 pages go on; answer to the adviser on the row count (25 Dec 2026, 21:32)
+
+**Layout, last six readers (pages 42 to 63):** 595,863 tokens (27.1k a page), 175 tool calls, six logs
+clean, 22 valid answer files.  **The stage in all: 16 readers, 1,752,499 tokens (27.8k a page), 63
+answer files.**  Sums over the 63 pages: 90 rows struck wholly, 77 partly, 149 struck stretches without
+a word in the reading, 82 insertions, 176 pieces, 460 rows set apart, 24 headings, 12 pages with an order
+given, 17 entries unsure; the writer's page number read on 33 pages.
+
+**Pages left out after layout: two.**  Position 24 (second photograph of the writer's page 14, see the
+entry before) and **position 42: the blank back of a sheet** (its reader set all 26 detector rows apart
+as ruling, sheet edge or mirrored show-through; I looked at the photograph: only show-through).  The
+number 33 was read on positions 44 and 50; I looked: two different sheets, both stay.  So **61 pages**
+go through the text, image, editor and collation stages: text readers 6 x 9 + 1 x 7 pages (2,204 rows to
+read, 124 places where the layout answers change the order), image readers 19 x 3 + 2 x 2 pages.  The
+text instruction file is identical to that of the 72 pages of 1927; the prompt is word for word, with
+one clause added for the two readers whose page numbers have a gap (which page is missing and why).
+Seven text readers run now.
+
+**For the adviser (`44-local-qwen/transfer.md`, "For Alice on the row count").**  Right: the 941 (now
+1,424 for all 63 pages) counts rows of which at least one word enters the probability summary, not
+detector rows.  Their inventory script run on my run folder gives their expected output exactly (63
+pages, the same per-page digests of row numbers and boxes), so both hosts read the same 2,263 rows.  My
+first reading by row: **1,363 rows with letters** (their count of text targets, the same number), **681
+with formula marks only, 48 with digits or signs only, 171 with nothing read**; on positions 1 to 41:
+899 / 410 / 42 / 109 of 1,460.  Any comparison will carry both denominators; the predicted error rate
+is a statement about the words counted and says nothing about ink that got no row or no word.  The
+layout readers' count gives a first size of that: 149 struck stretches whose ink has no word in the
+reading, and their remarks name frames that hold two columns under one formula mark.
