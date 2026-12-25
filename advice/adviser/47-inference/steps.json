@@ -1,0 +1,55 @@
+{
+  "lines_06_09": {
+    "valuations": 4,
+    "identity": true
+  },
+  "lines_12_13": {
+    "operator_pairs": 4,
+    "equivalent": [
+      [
+        "∨",
+        "∧"
+      ],
+      [
+        "∧",
+        "∨"
+      ]
+    ],
+    "one_distribution": [
+      [
+        "∨",
+        "∧"
+      ]
+    ],
+    "and_binds_tighter_failures_ABC": [
+      [
+        1,
+        0,
+        0
+      ]
+    ]
+  },
+  "lines_16_19": {
+    "ordered_triples": 64,
+    "equivalent": 6,
+    "contract_first_pair": [
+      [
+        "A∨B",
+        "A∨¬B",
+        "¬A∨¬B"
+      ],
+      [
+        "A∨¬B",
+        "A∨B",
+        "¬A∨¬B"
+      ]
+    ],
+    "first_B_unbarred": [
+      [
+        "A∨B",
+        "A∨¬B",
+        "¬A∨¬B"
+      ]
+    ]
+  }
+}

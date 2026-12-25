@@ -79,7 +79,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f7e3003](https://github.com/JUrban/gb1/commit/f7e3003).** The [92 machine-read pages of 1927](../../edition/ms1927/README.md) are also available as [continuous text](../../edition/ms1927/text.md). Across 15 excerpts including earlier pages, allowing zero, one or two internal gaps per block gives 484, 291 or 281 errors on 1,821 words. These results depend on how excerpt boundaries are treated. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [79e90dc](https://github.com/JUrban/gb1/commit/79e90dc).** The [92 machine-read pages of 1927](../../edition/ms1927/README.md) are also available as [continuous text](../../edition/ms1927/text.md). Across 15 excerpts including earlier pages, allowing zero, one or two internal gaps per block gives 484, 291 or 281 errors on 1,821 words. These results depend on how excerpt boundaries are treated. Whole-notebook accuracy remains unknown.
+
+[Does the proof say *also*?](47-inference/README.md) Two signs on 10 both retrieve *also* from the same three pages. Two further candidates on 10 and 38 hide each other in the gallery. Both proposed readings of 10.12 give the right truth table. Only one distributes directly to the next line. The [H5 arithmetic](47-inference/README.md#related-check-on-the-new-collation-result) shows where the 15 extra joint savings come from.
 
 [A second warning about collisions](43-lookahead/warning.md) links 59.04 to 76.20. The comparison favours *Achtung* over *Richtung*, provisionally. On 77.09 two constraints select exactly six quantifier orders. The predicted three cancelled words on 77.05 failed a visual check.
 

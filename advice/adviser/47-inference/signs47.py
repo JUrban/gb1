@@ -96,9 +96,11 @@ def score(search, extra):
 
                 def describe(w, rank=rank, lookup=lookup):
                     group = distinct((j for j in rank if labels[j] == w), keys)
+                    if not group:
+                        raise ValueError(f"missing donor class {w}")
                     return group, float(
                         np.mean([lookup[j] for j in group], dtype=np.float64)
-                    ) if group else None
+                    )
 
                 alsos, means[i] = describe("also")
                 if len(alsos) != 3:
