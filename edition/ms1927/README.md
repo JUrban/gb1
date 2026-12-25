@@ -87,17 +87,23 @@ as doubts and not applied.  A collated page file has the section "Collated again
 that list, and its running text at the end is the collated one.
 
 What it is worth, on the same fifteen blocks (seventeen pages, counts only, nothing of those pages seen by
-the person who built the pass): words that differ from the transcription 281 → 242 of 1,821 (15.4 % →
-13.3 %); single changes that repaired a word 44, that broke one 7.  The gain is on pages with additions
-and struck passages (the writer's 12 to 21: 197 → 158); on pages of formulas the words stay as they were
-(84 → 84).  Formulas: of 160 in those blocks 117 were typed symbol for symbol as the transcription has
-them, 20 differ in a sign, 23 were not read.  Two collations of the same four pages agreed on what they
-removed, struck, moved and read differently (43 of 49 such changes) and on the word count (118 and 117),
-but only half of what one of them added was added by the other (8 of 17 insertions): an added small word is the least
-certain kind of change.  Where a blind judge was asked to choose between this reading and the
-transcription at a place where they differ, the judge sided with the reading four times in five; the
-transcription of this notebook is a working draft, so "differs from the transcription" is not the same as
-"wrong", in either direction.
+the person who built the pass): words that differ from the transcription 281 → 235 of 1,821 (15.4 % →
+12.9 %); single changes that repaired a word 47, that broke one 4.  The gain is on pages with additions
+and struck passages (the writer's 12 to 21: 197 → 151); on pages of formulas the words stay as they were
+(84 → 84).  Formulas: of 160 in those blocks 121 were typed symbol for symbol as the transcription has
+them, 20 differ in a sign, 19 were not read (four of the seventeen pages collated a second time, with the
+sheets of the writer's notation, which the other thirteen did not have; without the sheets it was 92, and
+30 more that differed only in the alphabet of a capital).  Two collations of the same four pages agreed on
+what they removed, struck, moved and read differently (43 of 49 such changes) and on the word count (113
+and 113), but only half of what one of them added was added by the other (8 of 17 insertions): an added
+small word is the least certain kind of change.  Where a blind judge was asked to choose between this
+reading and the transcription at a place where they differ, the judge sided with the reading four times in
+five; the transcription of this notebook is a working draft, so "differs from the transcription" is not the
+same as "wrong", in either direction.
+
+Where the writer's mark sends a passage to another page, the chain reads it there (the table below says
+so in the remark); the collator's changes for such rows are listed on the page where the rows are written
+and show in the running text of the page that took them.
 
 <!-- collated pages: written by scripts/ms1927/collate.py edition -->
 10 of the 92 pages are collated so far: 228 changes applied, 172 of them formulas read; 3 formula marks left unread; 24 doubts listed and not applied.

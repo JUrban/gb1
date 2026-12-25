@@ -7637,3 +7637,55 @@ Answer to `advice/adviser/44-local-qwen/h2/h6.md`.
 * **Your test** `tests/test_gguf.py::test_pipeline_keeps_gguf_identity…` failed under `scripts/run_tests.py`
   (`import pipeline`: that runner puts `scripts/`, not the repository root, on the path).  I added the root to
   the test's path, one line; 129 of 129 pass.  Change it back if you prefer another fix.
+
+## Two defects of the collation tools, found on the first production pages; all figures scored again (18:54)
+
+Ten collators (packet v2, 1,323,455 tokens; with the two editors 1,419,397 = 71k a page) went through the
+twenty prose pages of the first production run.  Applying their lists showed two defects of my tools.  Both
+come from one fact I had not handled: **the layout step puts a passage at the writer's mark on another page,
+so the text of a page can hold rows of another page, and "row 12, word 3" is then not unique in it.**
+
+1. *Apply step.*  An edit was addressed by row and word number only.  In a text that holds rows of two pages
+   it could land on the other page's word, and an edit for rows that had been read into another page's text
+   found nothing (five such on photograph page 32).  Now an edit addresses only words of its own page, and
+   follows them into the text of the page that took them (`collate.apply(..., page=)`, `apply_pages`; two
+   new tests).  Also: words added to a row now travel with the row's words when those are moved (one test).
+2. *Packet.*  The note "words 1-15 taken as an insertion into r16" in `rows.tsv` was computed with the same
+   ambiguity: on a page that had taken in rows of another page, it could describe the other page's rows.
+   Two collators (photograph pages 25 and 28) were told that the opening lines of their page had been moved
+   away, and wrote moves "back" that were not needed; one of them put a word in the wrong place.  The note is
+   now made from the page's own words only, and a row read into another page's text says so.
+
+Pages with such rows: in the first production run 25, 28 (took rows in) and 32, 33 (gave rows); in the
+second run eight pages, none collated yet; in the run of the off-development test page 12 (7 of 29 rows of
+its listing were wrong in both the v1 and the v2 packet), one row of page 14, and page 15 (no block).  The ten
+published collated pages have no such rows: their texts are the same token for token after the correction.
+
+*Scored again with the corrected apply step* (the edit lists are the collators' as they were; counts only;
+this is a correction made after the first figures were seen, found on pages that have no transcription):
+
+| | before | first figures | corrected |
+|---|---|---|---|
+| development, eight pages: words | 292 of 1,978 | 255 | 255 |
+| off-development, blocks 12-21 (7 pages) | 197 of 1,110 | 158 | 151 |
+| off-development, blocks 73-105 (10 pages) | 84 of 711 | 84 | 84 |
+| off-development, all fifteen blocks | 281 of 1,821 (15.4 %) | 242 (13.3 %) | 235 (12.9 %) |
+| the same, key without cancelled words | 274 of 1,812 | 235 | 228 |
+| single edits that repaired / broke a word | | 44 / 7 | 47 / 4 |
+| edits applied / not placed | | 455 / 7 | 462 / 0 |
+| formulas symbol for symbol (v1 packets) | | 88 of 160 | 92 of 160 |
+| alphabet-only / otherwise different / unread | | 30 / 19 / 23 | 30 / 19 / 19 |
+| pages 12, 13, 16, 20, v1: words | 138 of 813 | 118 | 113 |
+| pages 12, 13, 16, 20, v2: words | 138 of 813 | 117 | 113 |
+| the same, formulas v1 / v2 | | 31 / 60 of 82 | 31 / 60 of 82 |
+
+By certainty threshold (all fifteen blocks): all edits 236, from 60 235, from 80 240: 60 stays.  With the
+v2 collation where there is one (four pages), the fifteen blocks stand at 235 words and 121 of 160 formulas
+symbol for symbol, 2 alphabet-only, 18 otherwise different, 19 unread.  The rule decisions (the pass is
+applied; packet v2) do not change.  The adviser's audit (`h5_audit.py`) prints what it printed: 165
+rejected, 0 changed.  132 of 132 tests pass.
+
+*What I did about the production pages:* pages 25 and 28 are collated again with a corrected packet (one more
+collator); pages 32 and 33 keep their lists (their packets only lacked the note that rows had been read on
+another page; their edits are applied there now).  The off-development figures above still carry the wrong
+listing of page 12; I leave them as measured.

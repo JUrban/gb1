@@ -94,3 +94,42 @@ def test_text_for_a_row_in_which_nothing_was_read_goes_after_the_row_above():
     assert text(T) == "wenn von ab gilt" and len(skipped) == 1
     T, skipped = C.apply(base, [edit(9, "insert", "after 0", "und"), edit(3, "move", "1", "after r09:1")], frames)   # no such frame
     assert text(T) == "wenn von ab gilt" and len(skipped) == 2
+
+
+def test_an_edit_addresses_only_words_of_its_own_page():
+    """A list can hold rows of another page (taken in at the writer's mark) with the same row and word numbers."""
+    T = [dict(text="eins", row=3, k=1, struck=False, pg="A"), dict(text="fremd", row=3, k=1, struck=False, pg="B"),
+         dict(text="zwei", row=3, k=2, struck=False, pg="A")]
+    e = [dict(row=3, op="replace", where="1", text="neu", cert=90, seen="", src="x:1"), dict(row=3, op="insert", where="after 2", text="dazu", cert=90, seen="", src="x:2")]
+    out, sk = C.apply(T, e, {3}, page="B")
+    assert [t["text"] for t in out] == ["eins", "neu", "dazu", "zwei"] and not sk       # page B has no word 2 in row 3: after its last word before that, as for any row
+    out, sk = C.apply(T, e, {3}, page="A")
+    assert [t["text"] for t in out] == ["neu", "fremd", "zwei", "dazu"] and not sk and out[-1]["pg"] == "A"
+    out, sk = C.apply(T, [dict(row=3, op="delete", where="1", text="", cert=90, seen="", src="x:3")], {3}, page="C")
+    assert [t["text"] for t in out] == ["eins", "fremd", "zwei"] and len(sk) == 1
+
+
+def test_a_pages_edits_follow_its_words_into_the_text_of_the_page_that_took_them():
+    C.a.run = "synthetic"; C.a.lists_of = "synthetic"
+    C.a.lists = {"A": [dict(text="a1", row=0, k=1, struck=False, pg="A"), dict(text="b5", row=5, k=1, struck=False, pg="B"), dict(text="a2", row=5, k=1, struck=False, pg="A")],
+                 "B": [dict(text="b0", row=0, k=1, struck=False, pg="B")]}
+    C.a.holders = {"B": ["A"]}; rows = C.page_rows; C.page_rows = lambda n: {0, 5}
+    try:
+        ED = {"B": [dict(row=5, op="replace", where="1", text="B5", cert=90, seen="", src="b:1"), dict(row=0, op="replace", where="1", text="B0", cert=90, seen="", src="b:2"),
+                    dict(row=7, op="delete", where="1", text="", cert=90, seen="", src="b:3")]}
+        out, sk, there = C.apply_pages(ED)
+        assert [t["text"] for t in out["A"]] == ["a1", "B5", "a2"] and [t["text"] for t in out["B"]] == ["B0"]
+        assert there == {"b:1": "A"} and [e["src"] for e in sk["B"]] == ["b:3"]
+        assert [t["text"] for t in C.a.lists["A"]] == ["a1", "b5", "a2"]                     # the run's own lists are not changed
+    finally:
+        C.page_rows = rows; C.a.lists_of = None
+
+
+def test_what_was_added_to_words_goes_with_them_when_they_are_moved():
+    T = [dict(text=w, row=r, k=k, struck=False) for r, k, w in [(0, 1, "kopf"), (2, 1, "aber"), (2, 2, "ersichtlich"), (2, 3, "rest"), (1, 1, "oben")]]
+    E = [dict(row=2, op="insert", where="after 0", text="ist", cert=90, seen="", src="x:1"), dict(row=2, op="insert", where="after 2", text="~~weg~~ dazu", cert=90, seen="", src="x:2"),
+         dict(row=2, op="insert", where="after 3", text="bleibt", cert=90, seen="", src="x:3"), dict(row=2, op="move", where="1-2", text="after r01:1", cert=90, seen="", src="x:4")]
+    out, sk = C.apply(T, E, {0, 1, 2})
+    assert [t["text"] for t in out] == ["kopf", "rest", "bleibt", "oben", "ist", "aber", "ersichtlich", "weg", "dazu"] and not sk
+    out, sk = C.apply(T, E[:3] + [dict(E[3], where="2")], {0, 1, 2})                  # only word 2 moved: the word added before the row stays
+    assert [t["text"] for t in out] == ["kopf", "ist", "aber", "rest", "bleibt", "oben", "ersichtlich", "weg", "dazu"] and not sk

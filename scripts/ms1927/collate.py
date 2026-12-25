@@ -128,19 +128,31 @@ def packet(args):
             rc = json.load(open(f"{args.run}/readings_corrected/{name}.json", encoding="utf-8"))["lines"]
             mk = json.load(open(f"{args.run}/readings_corrected_layout_marked/{name}.json", encoding="utf-8"))["lines"]
             sv = json.load(open(f"{args.run}/readings_corrected_layout_survive/{name}.json", encoding="utf-8"))["lines"]
-            where = {}                                       # (row, word) -> (row of the running text it stands in, struck)
+            where = {}                                       # (row, word) of this page -> (row of the running text it stands in, struck)
+            away = {}                                        # (row, word) of this page -> the other page in whose text it stands
             for l in mk:
                 toks = S.row_text(l).split(); src = l.get("layout_sources") or []
                 if len(src) == len(toks):
                     for t, s in zip(toks, src):
-                        where[(s[1], s[2])] = (l["line"], t.startswith("~~"))
+                        if s[0] == name:                     # the text of a page can hold rows of another page, with the same numbers
+                            where[(s[1], s[2])] = (l["line"], t.startswith("~~"))
+            for other in names:
+                op = f"{args.run}/readings_corrected_layout_marked/{other}.json"
+                if other == name or not os.path.exists(op):
+                    continue
+                for l in json.load(open(op, encoding="utf-8"))["lines"]:
+                    toks = S.row_text(l).split(); src = l.get("layout_sources") or []
+                    if len(src) == len(toks):
+                        for t, s in zip(toks, src):
+                            if s[0] == name:
+                                where[(s[1], s[2])] = (s[1], t.startswith("~~")); away[(s[1], s[2])] = other
             ed = collections.defaultdict(list)               # the editor's doubts, at the physical row of the first word
             for li, l in enumerate(sv):
                 for f in doubts.get((name, li), []):
                     toks = S.row_text(l).split(); src = l.get("layout_sources") or []
                     pc = [core(t) for t in f[1].replace("^", " ").split() if core(t)]; cs = [core(t) for t in toks]; row = l["line"]
                     for s0 in range(len(cs)):
-                        if pc and cs[s0] == pc[0] and len(src) == len(toks):
+                        if pc and cs[s0] == pc[0] and len(src) == len(toks) and src[s0][0] == name:
                             row = src[s0][1]; break
                     ed[row].append(f"'{f[1]}': {f[2]}" + (f", expected: {f[3]}" if f[3] not in ("-", "?", "") else "") + f" ({f[5] if len(f) > 5 else ''})")
             ov = pg.copy(); dr = ImageDraw.Draw(ov)
@@ -167,6 +179,12 @@ def packet(args):
                         note.append(f"words {struck[0]}-{struck[-1]} taken as struck out" if len(struck) > 1 else f"word {struck[0]} taken as struck out")
                     for tr, ks in moved.items():
                         note.append(f"words {ks[0]}-{ks[-1]} taken as an insertion into r{tr:02d}" if len(ks) > 1 else f"word {ks[0]} taken as an insertion into r{tr:02d}")
+                    gone = collections.defaultdict(list)
+                    for k in range(1, len(toks) + 1):
+                        if (r, k) in away:
+                            gone[away[(r, k)]].append(k)
+                    for other, ks in gone.items():
+                        note.append((f"words {ks[0]}-{ks[-1]}" if len(ks) > 1 else f"word {ks[0]}") + f" taken as belonging at a mark on page {mapping.get(other)}, and read there")
                     f.write(f"r{r:02d}\t{' '.join(out) if out else '(nothing read)'}\t{'; '.join(note)}\t{' || '.join(ed.get(r, []))}\n")
                     rows_.append(r)
             for s0 in range(0, len(rows_), 4):               # sheets of four rows
@@ -266,31 +284,36 @@ def new_toks(text, row, cert=None):
         out += [dict(text=t, row=row, k=None, struck=bool(i % 2), new=True, cert=cert) for t in re.findall(r"\$[^$]*\$|\S+", seg)]
     return out
 
-def apply(tokens, edits, rows=()):
+def apply(tokens, edits, rows=(), page=None):
     """(tokens after the edits, edits that could not be applied).  `rows`: the row frames of the page; text for one of
-    them in which nothing was read is placed after the row above.  A row that is not among them is no address."""
+    them in which nothing was read is placed after the row above.  A row that is not among them is no address.
+    `page`: the page the edits speak of.  A list can hold words of several pages (the layout step puts a passage
+    at its mark on another page), and row 12, word 3 of one page is not row 12, word 3 of another: with `page`,
+    only words of that page are addressed, and what is inserted belongs to it."""
     T = [dict(t) for t in tokens]; skipped = []
+    def on(t, row):
+        return t["row"] == row and (page is None or t.get("pg", page) == page)
     def find(row, k):
         for i, t in enumerate(T):
-            if t["row"] == row and t["k"] == k:
+            if on(t, row) and t["k"] == k:
                 return i
         return None
     def after_index(row, k):
         """index after which to insert: the token (row, k), followed by tokens already inserted there."""
-        if row in rows and not any(t["row"] == row for t in T):      # a frame in which nothing was read: after the row above
-            above = [t["row"] for t in T if t["row"] < row]
+        if row in rows and not any(on(t, row) for t in T):      # a frame in which nothing was read: after the row above
+            above = [t["row"] for t in T if t["row"] < row and on(t, t["row"])]
             if above:
-                return max(i for i, t in enumerate(T) if t["row"] == max(above))
-            return -1 if T else None
+                return max(i for i, t in enumerate(T) if on(t, max(above)))
+            return -1 if T and page is None or any(t.get("pg", page) == page for t in T) else None
         if k == 0:
-            ix = [i for i, t in enumerate(T) if t["row"] == row and t["k"] is not None]
+            ix = [i for i, t in enumerate(T) if on(t, row) and t["k"] is not None]
             return (min(ix) - 1) if ix else None
         i = find(row, k)
         while i is None and k > 1:
             k -= 1; i = find(row, k)
         if i is None:
             return None
-        while i + 1 < len(T) and T[i + 1].get("new") and T[i + 1]["row"] == row and T[i + 1].get("anchor") == (row, k):
+        while i + 1 < len(T) and T[i + 1].get("new") and on(T[i + 1], row) and T[i + 1].get("anchor") == (row, k):
             i += 1
         return i
     for e in edits:
@@ -319,7 +342,7 @@ def apply(tokens, edits, rows=()):
         else:
             ks = list(range(ints[0], (ints[1] if len(ints) > 1 and ints[1] >= ints[0] else ints[0]) + 1))
             idx = [i for i in (find(r, k) for k in ks) if i is not None]
-            if not idx and op == "formula" and r in rows and not any(t["row"] == r for t in T) and T:      # a formula row nobody had read
+            if not idx and op == "formula" and r in rows and not any(on(t, r) for t in T) and after_index(r, 0) is not None:      # a formula row nobody had read
                 i = after_index(r, 0); f = e["text"] if e["text"].startswith("$") else f"${e['text']}$"
                 T[i + 1:i + 1] = [dict(text=x, row=r, k=None, struck=False, new=True, anchor=(r, 0), cert=e["cert"]) for x in re.findall(r"\$[^$]*\$|\S+", f)]
                 continue
@@ -353,8 +376,11 @@ def apply(tokens, edits, rows=()):
                 if not tgt:
                     skipped.append(e); continue
                 before_move = T.copy()
-                mv = [dict(T[i], by="move") for i in sorted(idx)]
-                for i in sorted(idx, reverse=True):
+                with_them = {i for i, t in enumerate(T) if t.get("new") and on(t, r) and t.get("anchor") and t["anchor"][0] == r
+                             and (t["anchor"][1] in ks or t["anchor"][1] == 0 and ks[0] == 1)}      # what was added at or inside the words moved goes with them
+                sel = sorted(set(idx) | with_them)
+                mv = [dict(T[i], by="move") for i in sel]
+                for i in reversed(sel):
                     del T[i]
                 i = after_index(int(tgt.group(1)), int(tgt.group(2)))
                 if i is None:
@@ -363,7 +389,50 @@ def apply(tokens, edits, rows=()):
                 T[i + 1:i + 1] = mv
             else:
                 skipped.append(e)
+    if page is not None:
+        for t in T:
+            t.setdefault("pg", page)                         # what the collator added belongs to the page collated
     return T, skipped
+
+
+def run_lists():
+    """{page name: its words} for every page of the run, as the layout step left them."""
+    if getattr(a, "lists_of", None) != a.run:
+        d = f"{a.run}/readings_corrected_layout_marked"
+        a.lists = {f[:-5]: base(f[:-5]) for f in sorted(os.listdir(d)) if f.endswith(".json")}; a.lists_of = a.run
+        a.holders = collections.defaultdict(list)
+        for n, T in a.lists.items():
+            for pg in sorted({t["pg"] for t in T} - {n}):
+                a.holders[pg].append(n)                       # words of page pg stand in the text of page n
+    return a.lists
+
+
+def apply_pages(ED, minc=0, lists=None):
+    """Applies each page's edits to the words of that page wherever they stand: in its own text or in the text of
+    the page that took them at a mark.  ({name: tokens} of every page collated or changed, {name: edits not
+    placed}, {edit src: name of the other page in whose text it was applied})."""
+    lists = lists or run_lists(); out, skipped, elsewhere = {}, collections.defaultdict(list), {}
+    def home(n, e):
+        tgt = re.search(r"r(\d+)\s*[:,]\s*(\d+)", e["where"]) if e["op"] == "new" else None
+        row = int(tgt.group(1)) if tgt else e["row"]; ints = [int(tgt.group(2))] if tgt else [int(x) for x in re.findall(r"\d+", e["where"])][:1]
+        cand = [n] + [h for h in a.holders.get(n, []) if h in lists] if lists is a.lists else [n]
+        for exact in (True, False):
+            for L in cand:
+                if any(t.get("pg", L) == n and t["row"] == row and (not exact or not ints or ints[0] == 0 or t["k"] == ints[0]) for t in out.get(L, lists.get(L, []))):
+                    return L
+        return n
+    for n, es in ED.items():
+        if n not in lists:
+            continue
+        out.setdefault(n, lists[n]); groups = collections.defaultdict(list)
+        for e in es:
+            if e["cert"] >= minc:
+                groups[home(n, e)].append(e)
+        for L, g in groups.items():
+            out[L], sk = apply(out.get(L, lists[L]), g, page_rows(n), page=n); skipped[n] += sk
+            if L != n:
+                elsewhere.update({e["src"]: L for e in g if e["op"] != "keep" and e not in sk})
+    return out, skipped, elsewhere
 
 def wordlist(T):
     return S.words(" ".join(re.sub(r"\$[^$]*\$", "¤", t["text"]) for t in T if not t["struck"]))
@@ -481,30 +550,36 @@ def all_edits(dirs):
 def cmd_apply(args):
     setup(args.run, args.map)
     ED = all_edits(args.dirs.split(",")); os.makedirs(args.out, exist_ok=True)
-    for n, es in ED.items():
-        T, skipped = apply(base(n), [e for e in es if e["cert"] >= args.min], page_rows(n))
-        json.dump(dict(page=n, min_certainty=args.min, edits=es, not_applicable=[e["src"] for e in skipped],
+    out, skipped, elsewhere = apply_pages(ED, args.min)
+    for n, T in out.items():
+        es = ED.get(n, [])
+        json.dump(dict(page=n, collated=n in ED, min_certainty=args.min, edits=es, not_applicable=[e["src"] for e in skipped.get(n, [])],
+                       applied_on_another_page={e["src"]: elsewhere[e["src"]] for e in es if e["src"] in elsewhere},
+                       changed_by_the_collation_of=sorted({L for L in ED if L != n and any(elsewhere.get(e["src"]) == n for e in ED[L])}),
                        run=os.path.basename(os.path.abspath(args.run)),
                        tokens=[{k: v for k, v in dict(text=t["text"], struck=t["struck"], row=t["row"], k=t["k"], pg=t.get("pg"), new=bool(t.get("new")), cert=t.get("cert"), by=t.get("by")).items()
                                 if v not in (None, False) or k in ("text", "struck", "row", "k")} for t in T]),
                   open(f"{args.out}/{n}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-        print(n, len(es), "edits,", sum(1 for e in es if e["cert"] >= args.min and e["op"] != "keep"), "applied,", len(skipped), "not applicable")
+        ne = sum(1 for e in es if e["src"] in elsewhere)
+        print(n, len(es), "edits,", sum(1 for e in es if e["cert"] >= args.min and e["op"] != "keep") - len(skipped.get(n, [])), "applied,", len(skipped.get(n, [])), "not applicable"
+              + (f", {ne} of them in the text of another page" if ne else "") + ("" if n in ED else " (not collated itself: changed by another page's collation)"))
 
 
 def tally(b, ED, minc, verbose=False):
     """One block: counts before and after (both keys), repairs and breaks of single edits, formulas."""
-    pg = block_pages(b); B0 = {n: base(n) for n in pg}; read = [n for n in pg if n in ED]; A = dict(B0); notes = []
-    nap = collections.Counter()
+    lists = run_lists(); pg = block_pages(b); B0 = {n: lists[n] for n in pg}; read = [n for n in pg if n in ED]; A = dict(B0); notes = []
+    rel = [n for n in ED if n in pg or any(h in pg for h in a.holders.get(n, []))]      # collated pages with words in this block's texts
+    nap = collections.Counter(); out, sk, _ = apply_pages({n: ED[n] for n in rel}, minc)
+    A.update({n: T for n, T in out.items() if n in pg})
     for n in read:
-        A[n], sk = apply(B0[n], [e for e in ED[n] if e["cert"] >= minc], page_rows(n))
-        nap.update(e["op"] for e in sk)
+        nap.update(e["op"] for e in sk.get(n, []))
     e0, N = errs(b, B0); e1, _ = errs(b, A); c0, Nc = errs(b, B0, "nocancel"); c1, _ = errs(b, A, "nocancel")
     fix = harm = 0; kinds = collections.defaultdict(collections.Counter)
-    for n in read:
+    for n in rel:
         for e in ED[n]:
             if e["op"] == "keep" or e["cert"] < minc:
                 continue
-            one = dict(B0); one[n], _ = apply(B0[n], [e], page_rows(n)); d = errs(b, one, "nocancel")[0] - c0
+            one = dict(B0); one.update({m: T for m, T in apply_pages({n: [e]})[0].items() if m in pg}); d = errs(b, one, "nocancel")[0] - c0
             kinds[e["op"]]["repairs" if d < 0 else "breaks" if d > 0 else "no change in the count"] += 1
             fix += -d if d < 0 else 0; harm += d if d > 0 else 0
             if verbose and d:
@@ -618,6 +693,9 @@ def cmd_edition(args):
             continue
         A = json.load(open(ap, encoding="utf-8"))
         assert A.get("run", run) == run, f"{ap} was made from run {A.get('run')}"
+        if not A.get("collated", True):                         # only changed by the collation of a page whose rows it took in
+            print(f"{e['file']}: not collated itself yet, left as it is"); continue
+        there = A.get("applied_on_another_page", {}); link = lambda name: next((f"[page {x['page']}]({x['file']})" for x in pages if x["name"] == name), name)
 
         def word_at(t, name=e["name"]):
             ws = marks(t.get("pg") or name).get(t["row"]) or []
@@ -630,21 +708,32 @@ def cmd_edition(args):
             st = "left as it was" if ed["op"] == "keep" else "could not be placed" if ed["src"] in na else "doubt only, not applied" if ed["cert"] < mn else "applied"
             cnt[(ed["op"], st)] += 1
             cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
-            table.append(f"| l{ed['row']:02d} | {WHAT.get(ed['op'], ed['op'])} | {cell(ed['where'])} | {cell(ed['text']) if ed['text'] else ''} | {ed['cert']} | {cell(ed['seen'])} | {st} |")
+            table.append(f"| l{ed['row']:02d} | {WHAT.get(ed['op'], ed['op'])} | {cell(ed['where'])} | {cell(ed['text']) if ed['text'] else ''} | {ed['cert']} | {cell(ed['seen'])} | "
+                         f"{st + (', in the text of ' + link(there[ed['src']]) if st == 'applied' and ed['src'] in there else '')} |")
         applied = sum(v for (op, st), v in cnt.items() if st == "applied"); fm = cnt[("formula", "applied")]
         left = sum(1 for t in A["tokens"] if not t["struck"] and "¤" in t["text"])
         sec = [f"{CO_MARK} (editor and collator passes)", "",
                f"A reader of the text alone listed the places that cannot be right as they stand; a second reader then went through every row of this page with the enlarged photograph, "
                f"the reading and those doubts, and wrote down what the paper shows otherwise (`scripts/ms1927/collate.py`, `config/editor.md`, `config/collation.md`).  "
                f"{applied} changes were applied, {fm} of them formulas read in place of a formula mark" + (f"; {left} formula marks are left unread" if left else "") + ".  "
-               f"Changes below certainty {mn} are listed as doubts and not applied.  Rows and word positions are those of the list at the top of this page (`r08:13` in a target is word 13 of row l08).", "",
+               f"Changes below certainty {mn} are listed as doubts and not applied.  Rows and word positions are those of the list at the top of this page (`r08:13` in a target is word 13 of row l08)."
+               + (f"  {sum(1 for x in A['edits'] if x['src'] in there)} of the changes are in rows that the writer's mark puts into the text of {', '.join(sorted({link(v) for v in there.values()}))}: "
+                  f"they show in the running text there." if there else "")
+               + (f"  The running text below also holds rows of {', '.join(link(x) for x in A['changed_by_the_collation_of'])}, taken in at the writer's mark, with the changes of that page's collation."
+                  if A.get("changed_by_the_collation_of") else ""), "",
                "| row | what | where | text | certainty | what the collator saw | |", "|---|---|---|---|---|---|---|"] + table + [""]
         path = f"{args.dir}/{e['file']}"; doc = open(path, encoding="utf-8").read()
         head = doc[:doc.index(RT_MARK)]
         if CO_MARK in head:
             head = head[:head.index(CO_MARK)]
-        if note and NOTE_TAG not in head:                       # one more paragraph in the statement on top of the page
-            lines = head.split("\n"); last = max(i for i, ln in enumerate(lines[:12]) if ln.startswith(">"))
+        if note:                                                # one more paragraph in the statement on top of the page
+            lines = head.split("\n"); i0 = next((i for i, ln in enumerate(lines) if NOTE_TAG in ln), None)
+            if i0 is not None:                                  # an earlier form of the note is replaced
+                i1 = i0
+                while i1 < len(lines) and lines[i1].startswith(">"):
+                    i1 += 1
+                del lines[i0:i1]
+            last = max(i for i, ln in enumerate(lines[:12]) if ln.startswith(">"))
             lines[last + 1:last + 1] = ["> " + ln if ln.strip() else ">" for ln in note.split("\n")]
             head = "\n".join(lines)
         tail = [f"{RT_MARK} (machine reading, collated against the photograph; unreliable words left out as ⟨…⟩)", "",
