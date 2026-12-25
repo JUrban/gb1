@@ -2948,3 +2948,31 @@ Not waited for: the large pre-training with written-form targets (ends about 07:
 of them gives a better recogniser later, it will be judged on the folds (3,247 tokens, four times the test
 pages); the test pages are spent with this reading.
 
+## Two agent reports on "written forms": the spelling target is not the main problem (25 Dec, 01:13)
+
+Both worked from the fold readings and the diary reader, trained nothing, opened no test page (tool logs
+checked; `written` used `pkill -f` on two of its own script names, against the rule to stop by process id, with
+no other process matching).
+
+**`data/agents/written/REPORT.md`** (which letters of the spelling have ink of their own):
+- Unseen words of 4+ letters in folds 0 and 1 (280 words, 2,397 letters, raw reading): letters that by rule have
+  no ink are wrong in 25 % (87 of 345), letters with ink in 22 % (456 of 2,052); risk ratio 1.13 (0.88-1.41).
+  84 % of the wrong letters are letters that are on the paper.
+- Spelling right for 61 of 280 unseen words; consonant skeleton (r3) right for 115.  In the other 59 % the
+  consonants themselves are wrong.
+- The diary reader with 49,275 lines of its own hand reads 12 % of unseen words exactly in raw form (76 % of
+  their letters): more data of the same hand does not cure unseen words either.
+- Ink measured as what a letter or affix adds to the width of the word: -e, -en, -n, -es, -em add next to
+  nothing in the diary; -t, -te, -st, ge-, be-, ver- are written; stem vowels leave as much trace as a
+  consonant.  Carry-over to this hand is partial (22 of 37 units; -e and -en unwritten in both; he writes -s).
+- His forms are stable (same word: image correlation 0.73; other words of like width 0.53).
+- If a new target is tried: r1 with -e / -en optional in the lexicon, not r3.  Expectation: little.
+
+**`data/agents/units/REPORT.md`**: see the entry above (key decoding: no gain; consonants wrong as often as
+vowels).
+
+Reading of both together with tonight's corrector results: what fails on a never-seen word is the recognition
+of known signs in a new combination, and the recovery is done by knowledge of the language (text pass:
+never-seen words right 43 % -> 73 %) and by looking again with a hypothesis in mind (image pass: -> 79 %), which
+is how a human reader of this hand works.  A change of the recogniser's target is not where the gain is.
+
