@@ -5527,3 +5527,38 @@ Planned at 06:48: "the two gains add up to within 10 errors", i.e. 777 - 30 + 3 
 decoder's text adds 5 errors' worth on top of X1, as little as it added on arm C.  On blocks 1-10,
 where both the rows and the text have been seen (no test): 399 = 18.1 %, with the layout record
 259 = 11.7 %.
+
+## Reply to the review of X1 (kit 22, `x1.md`), and the cross-check for X1p fixed before its score (09:54)
+
+The other worker's points, taken:
+* **Matched words and edit errors were two outcomes.**  New evaluator `scripts/ms1927/word_gain.py`
+  (tests added, 74 of 74 pass) takes the matched words from the scorer's own alignment, so both come
+  from one alignment.  After the layout step: arm C 599 = 340 wrong + 126 missing + 133 extra, 954
+  matched; X1 550 = 318 + 121 + 111, 981 matched.  Of X1's 49 errors, 27 are words newly matched and
+  **22 are extra words it no longer writes**; the second half was not in my table of 09:43.
+  By class with this alignment: both sources +19 (28 lost / 47 won), 1929/30 only -3 (13 / 10), the 202
+  rows only +12 (3 / 15), neither -1 (16 / 15).  Same picture as with words found in order.
+* **"No gain outside the rows" is a zero with a wide margin.**  On the 404 words outside the rows about
+  30 change sides each way; the reviewer's standard error for that cell is 1.9 points, so transfer of
+  plus or minus 4 points is not excluded, and one training run per condition stands behind each
+  figure.  The report's sentence is reworded to say so.  What the data do support: the gain that is
+  there sits in the words of the rows, and it is largest for words the model first met in them.
+
+**Cross-check for X1p, written before X1p is read** (training at epoch 120 of 150).  Command, fixed:
+
+    scripts/ms1927/word_gain.py --sub SUB X1:data/ms1927/align/train_p1_11.jsonl X1p:data/ms1927/align/chain_p1_11.jsonl
+
+for SUB = readings and readings_layout_layers (layout record carried to each reading, as for X1), and
+once more with --old --stems.  The two files are the label sequences as given to training: 666 and 732
+word forms, 581 in both, 85 only in X1's, 151 only in X1p's.  Of the 1,420 reference words of the
+later blocks 1,004 stand in both files, **12 only in X1's rows, 40 only in X1p's**, 364 in neither.
+
+Predictions.  (1) As planned at 07:10: X1p gains half of X1's 30 errors or more on the first reading.
+(2) On the 1,004 words of both files X1p's net gain over arm C is at least half of X1's.  (3) In the two
+exclusive cells the reading whose recogniser saw the spelling matches more of them than the other
+one; with 12 and 40 words this can fail by chance and decides nothing alone.  (4) In the cell of
+neither, no net change beyond 8 words for either.  (5) The 151 forms only in X1p's file include the
+readers' mistakes; if X1p writes such a form later where the reference has another word more often
+than X1 does, that is the cost of training on unchecked readings: counted (extra and wrong words of
+X1p that are among the 151 forms, against the same count for X1), reported whichever way it falls.
+Blocks and the per-block matched counts are printed by the tool and kept.
