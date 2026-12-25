@@ -6,6 +6,8 @@ The optional `pipeline.py local` command runs prepared layout, text and image pa
 
 [H2 formula pilot](h2/README.md) · 27 of 190 marked expressions were recovered exactly. Inspect JSON escapes before scoring TeX.
 
+[Free extraction with a guide](h2/primer-plan.md) · [Expert positions](h2/h6.md) · [Automatically predicted positions](h2/optical-plan.md) · These three formula tasks differ in what the model sees. Keep separate denominators.
+
 [H3 editor pilot](editor.md) · Five direct hits among eight scored flags. Only five of 158 bad word positions were located.
 
 [H5 collation plan](collation-plan.md) · [Independent check of rejected edits and formula coverage](h5-review.md) · Test one possible missing short word on each of 213 rows against a wrong-strip control.

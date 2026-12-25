@@ -45,3 +45,17 @@ book=(python scripts/reader_ledger.py --root "$ARTIFACTS" --ledger "$LEDGER")
 The example assumes the first identity names run `astra-1927-v1`. A second identity must name a different run. `find` also accepts a file SHA-256 and returns every matching run. The ledger records raw byte hashes, parent receipt hashes and registration time, which can be later than inference. Exact repeats are harmless. Changes require a fresh ID. Verification checks registered files and links. Compare the resulting units with the planned queue to assess coverage. Hashes detect ordinary drift and are not signatures.
 
 **Local backfill, 25 December.** Rechecked the original frozen checksums and registered 24 earlier batches, covering three A1 projections or optical runs and 21 Qwen variants. Both layouts retained three usable pages out of four. The two exhausted H2 replies are retained as failures. A separate collector checks each incoming Astra page and the H5 batch on completion. No manuscript outputs, per-page hashes, gallery, raw requests, private identities or reference material are in this index.
+
+## Formula and likelihood runs
+
+* The `q4-guide-` pair gets images of target strips without target words.
+  Both arms get example transcriptions. Only one gets their images.
+* The `q4-h6-` pair gets **expert** words and positions on six development
+  pages. Only the sheet condition sees the examples.
+* The `q4-slot-` arms get **A1** words and positions. The rotated arm
+  intentionally uses a different image from the same page. Its receipt
+  preserves which image was sent.
+* `q4-rank-cpu` is the full 12-thread run of the direct likelihood path.
+  The two `q4-prefix-` runs have a separate two-thread profile and an
+  experimental binary for a numerical check on two beams. They never
+  supply replacement scores for the main run.

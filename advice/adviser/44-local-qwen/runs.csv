@@ -36,3 +36,5 @@ q4-h6-sheet,qwen4-q5,h2/marked.py,0a0b9f9,1929-30,marked formulas with supplied 
 q4-slot-thumb,qwen4-q5,h2/slots.py,16afc86,1929-30,automatic A1 formula marks at look size,512,a1-dev,h2/optical-plan.md
 q4-slot-large,qwen4-q5,h2/slots.py,16afc86,1929-30,automatic A1 formula marks near 1024 visual tokens,512,a1-dev,h2/optical-plan.md
 q4-slot-rotated,qwen4-q5,h2/slots.py,16afc86,1929-30,automatic A1 formula marks with an unrelated enlarged image,512,a1-dev,h2/optical-plan.md
+q4-prefix-cold,qwen4-cpu-prefix-check,prefix_trial.py,322411a,1929-30,full independent likelihood on two A1 beams,,a1-dev,gguf-plan.md
+q4-prefix-warm,qwen4-cpu-prefix-check,prefix_trial.py,322411a,1929-30,shared context likelihood forward and reverse,,a1-dev,gguf-plan.md

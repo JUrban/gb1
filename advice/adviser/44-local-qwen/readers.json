@@ -34,5 +34,15 @@
     "gpu_layers": 0,
     "threads": 12,
     "protocol": "supplied continuation log probabilities"
+  },
+  "qwen4-cpu-prefix-check": {
+    "model": "abacusai/Qwen4-35B-A3B-GGUF",
+    "model_revision": "2d00a7d9237310d0fd10af801655b164720c65ce",
+    "quantization": "Q5_K_M",
+    "weights_sha256": "77b6d9473c21d3071476250f93e4e582efc025b800e0c50af394812232838ea8",
+    "engine": "llama.cpp@5090ef2882aa8c665218b633b840ef48afd186c0",
+    "gpu_layers": 0,
+    "threads": 2,
+    "protocol": "supplied continuation log probabilities"
   }
 }
