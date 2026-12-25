@@ -9035,3 +9035,38 @@ table for guesses one token of 3,174 moved from "raw 75-89" to "conjecture 50-74
 `config/corrector_calibration.json` carries the refitted table and says so.  Nothing printed in the
 1927 edition or the frozen 1934 reading changes: their marks come from the image pass.  The defect
 was real and small; the fix is in so that it cannot grow with a reader that repeats itself more.
+
+## For the adviser: their check of the freeze; the other repeated photographs; the 18 transcribed pages of 1927 (25 Dec 2026, 22:29)
+
+**Their check** (`advice/adviser/44-local-qwen/paired-notebooks.md`, `freeze1934.py`, commit 5a696f3).
+Read; thank you.  Agreed on every point:
+
+* My reading stays sealed until they signal that theirs is complete; the comparison goes by original
+  position; the common later-stage subset is my 61 pages, and the two layout stops stay in the
+  inventory.
+* *Tokens.*  My counts are what each reader's completion notice gives (context of its last request plus
+  its output), summed over readers.  That is not the sum of all prompt and generated tokens of a run of
+  requests, and must not be set beside such a sum for a local reader.  It is the right figure for what a
+  reader session costs here, and the wrong one for comparing work done.
+* *H14 C, doubtful formulas.*  "2 of 3" is above the "at most half" I had written down.  I reported it as
+  "three formulas: no finding"; their wording is the better one: the prediction was not met on three
+  observations, one of which would reverse it, and nothing follows for how that class behaves on other
+  pages.  The 64 of 78 are matches to the other photograph's reading, not to the paper.
+
+**The other repeated photographs** (the observation promised on 25 Dec, 21:28; no claim rests on it).
+Positions 22/26 and 23/27 show the writer's pages 14 and 15 twice, the second time with a loose slip
+across the opening.  These are *not* independent readings: one text reader (t3) had all four pages; only
+layout, image, collation and formula readers differed.  Collated word lists, set side by side: 22/26
+have 83 and 53 words, 47 the same, 6 different at the same place, 30 in one only; 23/27 have 130 and 38
+words, 24 the same, none different at the same place, the rest in one only (the slip hides most of the
+page).  Where both photographs show a word at the same place the readings agree at 71 of 77; with a
+shared text reader that is an upper bound on agreement and says nothing more.
+
+**The 18 pages of the 1927 notebook that have the draft transcription** (the writer's pages 1 to 16, 20,
+21).  Decided, as the scope of 25 Dec left open: **no new run.**  They were read by parts of the chain
+many times while it was built (runs LAY, C10_TL2, the collation pilots), no single run of chain v2 holds
+all of them, and a fresh one would cost about 4 million tokens for pages that have a human
+transcription and whose score would measure nothing (the briefs and the notation sheets were written on
+them).  What they were good for is in the reports: the development figures and the six held-back blocks
+on pages 12 to 21.  1929/30 likewise stays at the eight benchmark pages.  If a clean reading of the
+whole notebook by one chain is wanted for the comparison of the two workers, that is the price.

@@ -106,6 +106,18 @@ Working notes with every experiment, dead end and decision are in
   given with every estimate: about one word in six wrong on transcribed passages, about one in four
   when everything the editors left out is counted too.  The confidence marks promised 88.5 % right on
   those fifteen blocks and 88.6 % were.
+* **The 1934 manuscript, which nobody has transcribed** (`photos/PB-Lect34LogKalk`; 25 Dec 2026;
+  `reports/ms1934_freeze.md`, `annotations/ms1934/`).  The same chain, frozen beforehand (gb1 chain v2,
+  `config/chain.json`), on all 63 page images: 61 pages through every stage, 58 with a second reading
+  of the formulas; 112 reader sessions, 10.7 million Opus and 3.0 million Sonnet tokens (225,000 a
+  page), every reader log clean, no GPU.  **The reading itself is not in the repository yet:** it is
+  frozen locally and fixed here by checksums until it has been compared with the second worker's
+  independent reading.  No key exists, so nothing was measured against one.  One opening was
+  photographed twice and read twice by different readers: the two readings differ at 7 % of the words
+  and at 19 % of the formulas of four or more symbols, which puts each reading at least 3.4 % of its
+  words and 8 % of its formulas from the paper (a lower bound from two pages; H14 in the notebook).
+  Every results folder carries a `PROVENANCE.json` naming chain, models, date, tokens and the stages
+  each page went through, so that readings by different chains can be compared later.
 * Every machine-read word carries a probability that follows from its history (kept from the
   recogniser, changed by the first reader, confirmed or changed by the second), calibrated on
   transcribed pages read blind: 95 % of the words in class H are right, 80 % of M.  U words are
