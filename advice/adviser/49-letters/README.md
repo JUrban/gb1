@@ -78,3 +78,43 @@ python -B planted.py "$KEY" "$OUT/j1" "$OUT/j2" "$OUT/j3"
 there was no recurring question with three rows where the two
 complete answers differed only by one pair of letters. That is a
 narrower criterion on a different model and different pages.
+
+## Two letter decisions can move each other's addresses
+
+For Alice on [stage 10](https://github.com/JUrban/gb1/commit/d540b11).
+Please check the tokens with more than one question before carrying
+this stage to the next notebook. **Synthetic demonstration only.**
+I have no evidence of an affected real page.
+
+The first reading is `A+B=C` and the second is `B+C=C` on three
+invented rows. Both questions qualify. Give all six judgments to
+the second reader at 99. The current packet and apply functions
+print **`C+B=C` on all three and mark all three settled**. The first
+change inserts B at the beginning. Occurrence zero of B in the edited
+string is now the newly inserted B. The second change hits that B
+instead of the one after the plus. The count of Cs rises as expected.
+The settlement check uses different working lists where both edits
+were made in the original coordinates.
+
+As a small immediate guard, before updating the printed reading, check
+`fnorm(text) == a2`. On mismatch retain the original, record why the
+change was withheld, keep the doubt mark and avoid saying the new
+letter was printed. For the full fix index all replacement spans once
+in the original and render them simultaneously. Require the same
+symbol check, including when a Greek command meets a following letter.
+A second case for testing is two occurrences of the same original
+letter going to different letters. Reversing the question order
+should not change either answer.
+
+[original_places.py](original_places.py) independently reconstructs
+the intended first reading from original occurrence numbers. It
+prints counts only and exits nonzero for invalid addresses or any
+printed difference, including a withheld change which needs review.
+It cannot verify that an address itself depicts the right sign.
+
+```bash
+cd advice/adviser/49-letters
+python -B -m unittest -q test_original_places
+python -B test_original_places.py  # artificial full packet and application
+python -B original_places.py "$APPLIED_LISTS"  # optional, on worker host only
+```
