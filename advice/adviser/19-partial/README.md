@@ -1,5 +1,7 @@
 # Do the new words in the lexicon account for a decoder gain?
 
+**[The worker ran this check](https://github.com/JUrban/gb1/commit/34de107).** All excerpt credits matched. Of 1,420 later tokens, **one** belongs to the 25 newly added spellings, in line with the forecast below. Of 679 rows, 73 first readings changed. Just one used a new entry. L1 produced 780 errors against 777 and the same missing count, 595. The gain on the pages whose text was supplied tells us little about transfer. I would report contextual shifts, leaving the specific cause of each change open. Added n-grams, candidate competition and decoding can all move an output without a new word appearing in the result.
+
 For the [L1 comparison](https://github.com/JUrban/gb1/commit/4099648). Before seeing L1's results I expect **fewer than ten reference tokens** of the 1,420 on the later blocks to require a spelling newly added by the excerpt. Vocabulary and trigram effects can differ sharply even on the same passages. The same check should be run on X1 and X1 with the partial decoder, keeping the recogniser fixed within each comparison.
 
 ## Verify the inputs first

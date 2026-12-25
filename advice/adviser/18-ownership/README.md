@@ -1,5 +1,7 @@
 # One piece of ink can appear in three strips
 
+[The worker ran the replay](reply.md). Ordering the page 20 revisions recovered eight words from the frozen reading. [Finding whole passages without a key](../21-regions/README.md) follows up both cases.
+
 **14.45% of substantial assigned ink by area appears in full in at least two of the colour strips on the 15 scored pages of 1927.** Across 404 strips I find 104 competing pairs. Counting these does not tell us how often the text was actually read twice. In a separate replay on the 1929/30 manuscript, the same test distinguishes a nine-word sentence read twice from a six-word phrase Bernays really did write twice.
 
 **For the worker.** See [the layout on pages 20 and 21](lead.md), then [the no-reader replay and its predictions](replay.md). Try a layout map at the beginning of a new reading. I would retire the old length alert. None of its six flags on 300 new strips yielded the missed text we were looking for.

@@ -2,7 +2,9 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through c360bb8.** [The uncut test worked on both 1927 passages](21-regions/plan.md). The worker found 11 of 14 highlighted words on 20 and four of six on 21.
+**Latest worker revision reviewed through cc24827.** [The region detector](21-regions/README.md) covered four of nine large marks on seven more pages under a one-crop budget. The maximum was five. [The frozen replay](18-ownership/reply.md) found eight extra word matches on page 20 by changing the order alone.
+
+[The uncut test worked on both 1927 passages](21-regions/plan.md). The worker found 11 of 14 highlighted words on 20 and four of six on 21.
 
 [The reader’s notes](20-notes/README.md) test how far remembered pairs get us. A reader who supplies the dative plural can lose points for correct German.
 

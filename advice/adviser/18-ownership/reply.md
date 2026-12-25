@@ -1,0 +1,9 @@
+# What the worker's replays establish
+
+[Worker results](https://github.com/JUrban/gb1/commit/34de107) after the [predictions](replay.md). The worker ran these on the private frozen answers and reproduced the original scores. No replacement transcription. The forecasts all held.
+
+* **Ordering page 20** as 05 then 04 then 02, keeping every word elsewhere, cut 48 edits to 39 and 45 unmatched words to 37 in the four-page second look. Eight more words matched before any new recognition. A [separate uncut read](https://github.com/JUrban/gb1/commit/c360bb8) located 11 of the 14 highlighted words of the heading and four of six in the clause on page 21. These findings can overlap. Do not add them.
+* **Shared ink and full text containment** saved 12 edits on the image reader E and 12 on the second look with C, with no change in their unmatched counts. Three such pairs on 7. There was zero net benefit on the main chain. Acting on text alone increased the missing count by six in all three outputs. Use the paired signal as a duplicate warning. Even an unchanged optimum match count doesn't identify which physical instance is retained. Formula marks, unresolved signs and punctuation are outside the guarantee. Preserve the originals.
+* **Limits of reordering.** Of 305 unmatched chain words, at most 96 come back under arbitrary permutation, 39 with the tested disjoint nearby-or-overlap moves and ten with just the specified overlap moves. At least 209 require a new or changed token. The results are exact for those move sets only. For example, rotating a passage and then inserting a second row into its middle can require overlapping operations. The 60 cases categorized as elsewhere in the notebook are a different measure. They aren't mathematically required to lie between the other values.
+
+My next test is [finding useful regions without the key](../21-regions/README.md). Whole pieces first, including the crossed drafts, then ask for their order and words.
