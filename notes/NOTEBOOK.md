@@ -3776,3 +3776,20 @@ two nouns by the ink, on which the page-39 finding rests, holds on a control it 
 `photos/PB-Lect34LogKalk`: 33 photographs -> 63 page images (30 spreads, 3 single sheets), 2,263 rows (23
 to 88 a page, median 35; the page with 88 rows needs a look before it is read).  Run 03:46-03:49 on the
 CPU into `data/ms1934/run` (pages and rows only).  No recogniser and no reader has seen these pages.
+
+## 1927: the image-only reader replicated on pages 6-11 (03:52)
+
+Two further Opus readers (pages 6-8: 142k tokens, 45 tool calls; pages 9-11: 188k, 53; both logs clean).
+
+| blocks | reference words | image-only reader | recogniser (arm P) |
+|---|---|---|---|
+| 1-4 (pages 1-5), first run | 1,108 | 286 = 25.8 % | 415 = 37.5 % |
+| 6-10 (pages 6-11), replication | 1,101 | 281 = **25.5 %** | 405 = 36.8 % |
+| 1-10 | 2,209 | 567 = **25.7 %** | 820 = 37.1 % |
+
+Per block (reader / recogniser): 6: 25.0 / 38.1, 7: 35.3 / 33.5, 8: 22.4 / 41.0, 9: 14.7 / 29.4, 10: 31.5 / 44.6.
+Expectation written before (22 to 32 %): met; the two halves agree to a third of a point.  Block 7 is the one
+place where the reader is behind: page 7 has 40 row strips with marginal insertions, several strips show
+the same ink twice and the reader reads it twice (262 words read for 224), which the measure counts as
+extra words.  52 outlines left open on 300 rows.  All four readers together: 711,000 tokens for eleven
+pages, 65,000 a page.
