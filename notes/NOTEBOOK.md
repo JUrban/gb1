@@ -8938,3 +8938,24 @@ or more symbols, 609 of eleven or more); 29 packets of two pages for `claude-son
 `config/formula_reader.md`, the collators' answers not in the packets (checked: 0 answer files).  Two
 photographs of one sheet never go to the same second reader (46/47 and 50/51 are in different packets,
 as are 22 and 26).  Positions 1, 2, 3 have no long formula and get no second reading.
+
+## Correction to H14 part B: the error bound, derived properly (25 Dec 2026, 22:18)
+
+The adviser (`48-repeat/README.md`, "H14 B measures agreement") is right: my step from "15 formulas
+without an equal partner" to "at least 7.5 formulas wrong" does not hold.  The registered pairing
+maximises likeness of symbols; one formula missing from one reading can shift several partners, so
+the number of unequal partners is not a count of places where a reading must be wrong.  The agreement
+figure stands as registered (**66 of 81, 81 %**; their recount agrees: 18 + 15 equal pairs).  The bound
+is withdrawn and replaced by the one they propose, which I computed on the same private lists both
+with my own few lines and with their `repeat_bound.py` (read in full; same result):
+
+- formulas of four or more symbols, struck ones left out, page by page; **edit distance on whole
+  formulas** (a formula is one unit; equal means the same symbols): 46/50 **3** (lists of 21 and 20),
+  47/51 **4** (20 and 20); together **d = 7**;
+- by the triangle inequality each reading is on average at least d/2 = **3.5 whole-formula edits** from
+  whatever the paper holds (a wrong formula, a missing one or one too many each count one): 7/81 =
+  **8.6 % of the formulas a reading has**, and at least 7/88 = **8.0 % per formula of the original**
+  whatever its length.
+
+So the figure moves from "9 % or more" to "8 % or more", and what it counts is edits including gaps,
+not "formulas printed wrongly".  The freeze record and the page statement will carry this version.
