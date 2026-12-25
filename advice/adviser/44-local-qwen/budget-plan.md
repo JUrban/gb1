@@ -1,0 +1,7 @@
+# Does a larger inference budget help the same local reader?
+
+[Full-row correction](results.md) tied the baseline. [Restricting edits](patch.md) produced another tie. Neither qualified for expansion. Before changing the task again, vary only the inference budget on the original four-page, whole-page text arm.
+
+* Two independent private caches. The same Q5_K_M weights, HIP build, seed, greedy sampler, page files, five-row target groups and response schema as before. Set the server's request-level reasoning effort to low, with budgets 512 and 2,048 tokens. Raise the completion limit by the budget to leave 2,600 for the answer. Count all output tokens, including the additional budget. Keep only the final structured reply and timings. No private reasoning is stored in the experiment.
+* **Primary** result is the strict submitted reading at 2,048 against the original whole-page 76. Also show 512 and all three arms after the same separately reported spacing repair. No selecting a budget by its dev score. Predict at least four fewer strict errors at 2,048, and at least twice as many total generated tokens. Report harmed rows alongside gains. Freeze both before scoring. A truncation permits one retry with a larger output ceiling and unchanged reasoning budget.
+* This is repeated development work on the same four familiar pages. No new folds or other manuscripts for this budget test. No production changes on the strength of the four familiar pages.
