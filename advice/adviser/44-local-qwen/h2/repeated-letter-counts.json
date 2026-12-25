@@ -1,0 +1,42 @@
+{
+  "main": {
+    "questions": 0,
+    "question_rows": 0,
+    "formulas": 0,
+    "sheet": 0,
+    "brief": 0,
+    "neither": 0,
+    "either_reading": 0,
+    "by_formula": 0,
+    "by_row": 0,
+    "by_question": 0,
+    "min_losses": 0,
+    "max_losses": 0,
+    "pages": 0,
+    "distinct_rows": 0,
+    "net": 0,
+    "min_new": 0,
+    "max_new": 0
+  },
+  "all_supports": {
+    "questions": 3,
+    "question_rows": 3,
+    "formulas": 3,
+    "sheet": 2,
+    "brief": 0,
+    "neither": 1,
+    "either_reading": 2,
+    "by_formula": 2,
+    "by_row": 2,
+    "by_question": 2,
+    "min_losses": 0,
+    "max_losses": 0,
+    "pages": 2,
+    "distinct_rows": 3,
+    "net": 0,
+    "min_new": 0,
+    "max_new": 0
+  },
+  "full_exact": 18,
+  "qualified": false
+}

@@ -49,3 +49,30 @@ pages and at least five net additional exact formulas with one
 choice per qualifying question. Retain all other illustrated answers.
 Keep this evidence separate from Alice's different models and
 planted questions.
+
+## Results on the marked Qwen readings
+
+**No recurring question qualified.** Even before requiring three
+rows, only three addresses on three different rows qualified across
+two pages. Each formed a different question. Two were already exact
+with the sheet. Neither proposed letter could complete the remaining
+formula. Whether choosing per address, per row or per question, the
+optimistic total on the full task remains **18 of 76**.
+
+The equal-length, single-pair condition is intentionally narrower
+than extracting letters from a partially matching expression.
+There are too few such complete formula alternatives here to test
+a page judge. This says little about readers that already get most
+of the surrounding expression right. No third pass on these data.
+
+[Counts](repeated-letter-counts.json) · [Scoring code](repeated_letters.py) · [Synthetic cases](test_repeated_letters.py)
+
+Two offline runs verified all 92 replies and produced identical
+reports. Use the original private marked packet and reply paths.
+
+```bash
+D=advice/adviser/44-local-qwen/h2
+(cd "$D" && python -B -m unittest -q test_repeated_letters test_marked_score)
+python -B "$D/repeated_letters.py" --packet "$PACKET" --out "$OUT" --data "$DATA" \
+    | diff -u "$D/repeated-letter-counts.json" -
+```
