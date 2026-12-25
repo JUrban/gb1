@@ -319,12 +319,14 @@ def apply(tokens, edits):
             elif op == "move":
                 if not tgt:
                     skipped.append(e); continue
+                before_move = T.copy()
                 mv = [T[i] for i in sorted(idx)]
                 for i in sorted(idx, reverse=True):
                     del T[i]
                 i = after_index(int(tgt.group(1)), int(tgt.group(2)))
                 if i is None:
-                    skipped.append(e); T.extend(mv); continue
+                    T = before_move
+                    skipped.append(e); continue
                 T[i + 1:i + 1] = mv
             else:
                 skipped.append(e)

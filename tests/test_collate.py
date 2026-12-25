@@ -54,3 +54,13 @@ def test_move_and_new_go_to_another_row():
 def test_an_edit_without_its_word_is_reported_and_changes_nothing():
     T, skipped = C.apply(toks(*BASE), [edit(7, "delete", "2"), edit(4, "move", "1", "somewhere")])
     assert text(T) == text(toks(*BASE)) and len(skipped) == 2
+
+
+def test_rejected_move_leaves_the_exact_prior_order_including_insertions():
+    prior = [edit(3, "insert", "after 2", "auch"), edit(4, "valid", "2")]
+    expected, _ = C.apply(toks(*BASE), prior)
+    for target in ("after r99:1", "after r03:1"):
+        bad = edit(3, "move", "1-2", target)
+        result, skipped = C.apply(toks(*BASE), prior + [bad])
+        assert skipped == [bad]
+        assert result == expected
