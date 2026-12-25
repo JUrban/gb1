@@ -41,3 +41,17 @@ GPU test require at least three quarters in every arm, at least
 errors over the length rule on the pilot and real continuation
 separately. The distant arm is a correlated control. Do not select
 an alternative policy after looking at its errors.
+
+[Planner](triage.py) · [Synthetic checks](test_triage.py).
+The blind run froze both rankings on 17 and 48 groups respectively.
+The fixed quotas are 12 and 32. The planner accesses only the
+allowlisted page text files. Start with a new private directory.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_triage)
+python -B "$D/triage.py" --pilot "$RUN/b2048/passes/text/pages" \
+    --continuation "$NEXT/near/passes/text/pages" --out "$TRIAGE/plan.json"
+sha256sum "$TRIAGE/plan.json" > "$TRIAGE/plan.sha256"
+```
