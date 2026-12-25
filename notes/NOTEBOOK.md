@@ -4604,3 +4604,22 @@ not below both, the notes are not adopted, whatever else comes out.
 
 Pages 13, 20, 21, 90 have been read by image readers before (other agents, no memory); no text pass has
 been run on any of the eleven pages, and I have not tuned anything on them.
+
+## Plan: the two passed-over passages as layout (exploratory; 06:57, before the run)
+
+The other worker's note `advice/adviser/18-ownership/lead.md` reads the top of manuscript page 20 as a
+heading revised twice (a struck tail, a replacement above it that is struck in part, a second replacement
+at the top right) and the lost clause of page 21 as a framed note that crosses four row strips.  I have
+looked at both places on the page images and see the strokes he describes.  If he is right, the eight
+"skipped" words of page 20 are cancelled drafts that the transcription keeps and our readers are told to
+leave out, and the clause on page 21 was never offered to a reader as one piece.
+
+One Opus reader gets the two regions uncut (full page width; top of page 20, the lines around the note of
+page 21), the 1929/30 gallery, and instructions that ask for the layout first (pieces, struck or
+standing, what replaces what) and the words of every piece after, struck ones included.  No reading of
+anyone, no strips, no row numbers.
+
+Scored: the reference words of blocks 20 and 21 that no earlier reading has (from the list of 04:44) and
+that this reader's pieces contain, separately for standing and struck pieces.  **Expectation:** of the
+eight heading words at least four are found, most of them in pieces the reader marks as struck; of the
+clause on page 21 at least three words.  Nothing here changes a reading that has been scored.
