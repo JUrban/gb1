@@ -17,7 +17,7 @@ step of the pipeline (`passes`).
 | | stage | who or what does it | needs | cost per page |
 |---|---|---|---|---|
 | 1 | page found in the photograph, cut into rows | classical image code (`src/pages.py`, `src/segment.py`) | CPU | seconds |
-| 2 | first reading: raw letters, text, 20 alternatives, word positions, confidences | the recogniser (a network trained on transcribed rows) with word list and language model | CPU or GPU to run; a GPU to train | seconds on a GPU, slower on the CPU; no tokens |
+| 2 | first reading: raw letters, text, 20 alternatives, word positions, confidences | the recogniser (a network trained on transcribed rows) with word list and language model | CPU or GPU to run; a GPU to train | seconds on a GPU; on eight CPU threads about 11 seconds (measured with the larger network: 107 pages in 19 minutes); no tokens |
 | 3 | layout: what is struck out, what is inserted where, what belongs to another page | a reader who sees the whole page with numbered rows (`passes layout`) | a language model with image input | 25,000 to 30,000 tokens |
 | 4 | text: the first reading corrected from raw letters, alternatives and context, in the writer's order | a reader who sees no image (`passes text`) | a language model | 17,000 tokens |
 | 5 | image: every row checked against the ink, with a gallery of labelled outlines of the hand | a reader who sees the row images (`passes look`) | a language model with image input | 61,000 to 64,000 tokens |

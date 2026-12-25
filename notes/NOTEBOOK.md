@@ -6447,3 +6447,62 @@ are the easier ones (16 % against 24 % errors).  Probability 0.6 that the gap is
 published pages get the re-measured marks, with the fit and this test named in their note.  Gap larger:
 the marks stay, and the measured share of right words per class goes into the note in place of the
 sentence "too optimistic by about a factor of two".  In both cases the table is published.
+
+## b1 on the 1927 notebook: the development gain does not carry (13:38)
+
+`S/b1_1927.sh`: b1's best checkpoint, CPU only (GPU hidden; the card stayed at 57 MiB), decoder
+`lm_best_all_no27`, the 107 page images, rows and pages of arm P/C.  Read 13:16 to 13:35: 19 minutes
+on eight threads, about 11 seconds a page.
+
+| first reading | blocks 1-10 (2,207 words) | ten later blocks (1,418 words) |
+|---|---|---|
+| arm C (A1c) | 830 = 37.6 %; not found 619 | 775 = 54.7 %; not found 593 |
+| b1 | 813 = 36.8 %; not found 573 | 770 = 54.3 %; not found 584 |
+
+**Against the plan.**  Later blocks expected 735 to 765: 770, outside, on the weak side.  Blocks 1-10
+expected 790 to 820: 813, inside.  Rule: 705 or fewer to go on: not met; nothing downstream.  The plan's
+other mark, "775 or above: the development gain did not carry", is missed by five words, and those five
+are within what the 1927 text in b1's synthetic lines was worth between arms P and C (0.6 points).
+
+**Reading.**  On the four development pages of 1929/30 b1 is 6.6 points better in raw word errors and
+10 errors better after the decoder.  On another notebook of the same writer that is worth half a point.
+This is the third time today a better recogniser shows no gain where it counts (X1's 43 errors became 8
+after the text pass; X1p likewise): the recogniser line is closed, and with the GPU given back nothing
+is lost by that.  b1 is not adopted.  Its files stay on disk (`models/f2_joint_b1_bigr7_s1`,
+`data/ms1927/B1`).
+
+## Result C27: the marks are honest about reading; the gap is ink that is not text at that place (13:38)
+
+`scripts/ms1927/confidence.py` (new, with five tests); figures in `S/c27.json`.
+
+| | blocks 1-10 (fit) | six later blocks (test) |
+|---|---|---|
+| words of the reading inside the blocks | 2,243 | 1,165 |
+| right | 87.5 % | 80.9 % |
+| mean of the marks | 0.884 | 0.881 |
+| misread / extra / lacking | 176 / 104 / 68 | 125 / 98 / 43 |
+| right among words that are not extra | 91.8 % | 88.3 % |
+
+Classes on the test blocks: H 692 words, 86.6 % right (91.7 % without extra words); M 450, 74.7 %
+(85.5 %); L 21, 6 right.  Fit: a = 0.864, b = +0.155; gap on the test blocks 7.2 -> 6.4 points; Brier
+0.1518 -> 0.1507.
+
+**Against the plan.**  Expectation 1 (test blocks as printed: mean about 0.88, right 0.76 to 0.82, H 85 to
+90 %, M 65 to 75 %): all four met.  Expectation 2 (2 to 6 points left after the fit; 3 or less with
+probability 0.6): 6.4, not met.  **Rule:** the marks stay; the measured shares go into the note and the
+index of the published pages.  Done, pages republished.
+
+**What I had wrong.**  I wrote today, in the notebook, the report, the published index and to the user,
+that the marks are "too optimistic by a factor of two" on this notebook.  That set the misreadings the
+marks predict among the words read (12 %) beside all errors per word of the transcription (24 %).  The
+24 % are 11.3 % misread + 8.8 % extra + 3.9 % lacking.  About misreading the marks are right to a tenth
+of a point on pages the chain was not developed on.  The plan's own premise ("a mark known to be wrong by
+a factor of two") was this error; the experiment was worth running because it found it.
+
+**What it says about the chain.**  More than half of what is still wrong on the later pages is place, not
+reading (141 of 266).  Extra words by the layout record's entry for their row: plain rows 31 (4 % of the
+words there), rows set apart 21 (33 %), inserted rows 18 (20 %; another 15 misread), rows struck as a
+whole and kept by this presentation 18 (69 %), others 10.  No rule is made from this: the six blocks are
+the only pages off the development set that have a transcription and the chain's full reading, and a
+rule fitted to them could not be tested.  What can be done without a new measurement is on the side of
+presentation: the page files print H and M alike although M words are wrong twice as often.

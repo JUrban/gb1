@@ -15,8 +15,23 @@ seen.  Nothing measured on the twenty pages below contradicts that estimate, and
 either: there is no transcription to score them against.  What could be checked is in section 2d of the
 report.
 
-The confidence marks in the page files (plain, `[Wort?]`, `⟨Wort?⟩`) order the words correctly, but their
-numbers were calibrated on the 1929/30 manuscript and are too optimistic here by about a factor of two.
+The confidence marks in the page files (plain, `[Wort?]`, `⟨Wort?⟩`) were calibrated on the 1929/30
+manuscript.  On six later blocks of this notebook that have a transcription they were measured
+(`reports/ms1927.md`, section 2e; 1,165 words of the reading):
+
+| | share of the words | right | right, of the words that belong to the text at that place |
+|---|---|---|---|
+| printed plain, high confidence (H) | 59 % | 87 % | 92 % |
+| printed plain, medium confidence (M) | 39 % | 75 % | 86 % |
+| printed as `[Wort?]` | 2 % | 6 of 21 | 6 of 20 |
+
+So the marks are honest about reading: of the words that belong where they stand 88 % were right, and the
+marks promised 88 %.  What no mark on a word shows: one word in twelve of the reading stood where the
+transcription has no word (struck-out text that was kept, words written apart, insertions at the wrong
+place), and one word in twenty-five of the transcription was missing.  The section "The page as written"
+in each page file shows what the layout reader took as struck or moved; look there first when a sentence
+does not run.  An earlier version of this page said the marks were too optimistic by a factor of two;
+that compared the misreadings the marks predict with all errors, those of place included.
 Formulas are not read; `¤` stands where one is.  Endings are mostly not written in this shorthand and were
 decided by grammar.
 
