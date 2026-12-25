@@ -8724,3 +8724,41 @@ So 211 of the 8,604 "words" (2.5 %) are not words: digits, formula marks that ca
 joined, and stray signs; 63 of them are formula marks.  Their point stands and it is small.  The
 predicted error rate of the first reading on the 61 positions carried on is 24.0 % (8,508 scored tokens,
 mean p 0.760); that is the figure the later stages' own figures will stand beside.
+
+## 1934: image stage done, the three passes applied; editors start (25 Dec 2026, 21:51)
+
+**Image stage:** 21 readers (`claude-opus-5-6`), **3,796,957 tokens (62.2k a page; expected 61k to 64k)**,
+1,072 tool calls, 61 answer files.  All 21 logs clean; two path-like strings flagged by the check were a
+word pair in a reader's report and a crop inside the reader's own work folder.  At one moment eleven
+readers ran instead of ten (I started two when one had ended).  The readers wrote a checked reading for
+**1,292 rows**: that is 62 % of the 2,085 rows that carry a reading after this pass, and about 95 % of
+the 1,363 rows that hold letters.  My expectation of four rows in five was taken from 1927, where few
+rows hold formulas only; against all rows it is not met here, against rows with words it is.  28 rows
+were left empty by the image readers (struck out, or no ink of their own).
+
+**The run's own figures on the 61 pages** (calibrated word confidence; the same script and page list at
+each stage; 1927 = the 20 untranscribed pages of run N20):
+
+| | 1934 | 1927 (N20) |
+|---|---:|---:|
+| first reading: scored words, mean p, predicted errors | 8,508, 0.760, 24.0 % | 4,221, 0.765, 23.5 % |
+| after the text pass | 8,434, 0.849, 15.1 % | 0.854, 14.6 % |
+| after the image pass | 8,543, 0.874, **12.6 %** | 4,397, 0.869, 13.1 % |
+| rows changed by the text pass / by both passes | 794 / 1,101 | |
+
+So by its own measure the chain stands on 1934 where it stood on 1927 at every stage.  That is a
+statement about the calibrated confidences, which were fitted on 1929/30 and checked on 1927; it is not a
+measured error rate on 1934, and it does not count ink without a row or a word.  Layout answers applied
+after the passes: 90 rows struck wholly, 53 partly, 79 insertions, 172 pieces, 426 set apart, 20
+headings, 12 orders, 1 row to another page.
+
+**What the image readers said recurs on this manuscript** (their own accounts, not checked): words
+invented out of formula letters (a Greek omega read as "wenn" on several pages, German capitals read as
+short words), ditto marks read as words, ink of the sheet lying underneath or of the facing page framed
+as rows of this page, and rows half covered by another sheet (unreadable, kept as they were with low
+certainty).  Endings mostly rest on grammar, as on 1927.
+
+**Editors:** seven packets by position (1-9, 10-18, 19-27 without 24, 28-36, 37-45 without 42, 46-54,
+55-63; 1,757 rows, 10,075 tokens in all), brief `config/editor.md`, prompt of the rehearsal on 1929/30
+word for word, with the page clause saying which pages a packet holds (and, for the third, that pages 26
+and 27 show the sheets of 22 and 23 again).  Seven Opus editors run now.
