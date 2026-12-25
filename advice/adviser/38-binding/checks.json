@@ -1,0 +1,249 @@
+{
+  "generalisation": {
+    "cases": 16,
+    "failures": [
+      [
+        [
+          false,
+          true
+        ],
+        [
+          false,
+          true
+        ]
+      ],
+      [
+        [
+          true,
+          false
+        ],
+        [
+          true,
+          false
+        ]
+      ]
+    ],
+    "constant_antecedent_failures": 0
+  },
+  "distribution": {
+    "domain": 2,
+    "cases": 16,
+    "rules": {
+      "all_all": {
+        "disagreements": 0,
+        "example": null
+      },
+      "all_any": {
+        "disagreements": 2,
+        "example": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      "any_all": {
+        "disagreements": 2,
+        "example": [
+          [
+            false,
+            true
+          ],
+          [
+            true,
+            false
+          ]
+        ]
+      },
+      "any_any": {
+        "disagreements": 0,
+        "example": null
+      }
+    }
+  },
+  "order": {
+    "individuals": 2,
+    "predicates": 4,
+    "matrices": 256,
+    "two_universals": 0,
+    "universal_then_existential_vs_reversed": 50
+  },
+  "equality": {
+    "full": {
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "extra": [],
+      "failure_of_symmetry": []
+    },
+    "singletons": {
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "extra": [],
+      "failure_of_symmetry": []
+    },
+    "constants": {
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "extra": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "failure_of_symmetry": []
+    },
+    "one_test": {
+      "pairs": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "extra": [
+        [
+          1,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "failure_of_symmetry": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    }
+  },
+  "reachability_relations_checked": 512,
+  "example_0_to_1_to_2": {
+    "closed_sets_with_zero": 2,
+    "Z": [
+      0,
+      1,
+      2
+    ]
+  }
+}
