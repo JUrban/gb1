@@ -7191,3 +7191,86 @@ need the reader's form.  Expectation (70 % identical) met; no symbol left unread
 **Where this leaves the plan.**  Formulas: go.  Editor: go, as the proposer of places for the ink.  Judge:
 works on the controls (37 of 41, all 35 with certainty 70 or more); whether its verdicts against a
 transcription are the ink or a leaning is what the shape test is for.
+
+## H1 complete; shape-only test; what the missing and surplus words are; H5 (collation) registered (17:38)
+
+**Shape-only test (one Opus reader, 28 sheets, 64,800 tokens, log clean).**  The outline at the place against
+two unlabelled groups of crops; no word shown anywhere.
+
+| | sheets | group of the chain's word | group of the transcription's word / decoy | neither | cannot tell |
+|---|---|---|---|---|---|
+| 1929/30, chain differs from transcription | 13 | 9 | 1 | 1 | 2 |
+| 1927 pilot, "two different words" | 6 | 5 | 1 | 0 | 0 |
+| controls (both notebooks) | 9 | 4 | 3 | 0 | 2 |
+
+Where the shape reader and the judge both chose a side they chose **the same side in 15 of 16** (expectation:
+at least 75 %; met).  **The controls of this test are no control**, by my construction: the place was cut with
+the recogniser's frame for its own word, which in a control is the decoy; where that word and the finished
+word are neighbours paired by the alignment, the cut shows the neighbour (sheet 13: the cut plainly shows the
+long sign of *Schluss*, not the *die* beside it).  So the test says the judges' verdicts follow the shape of
+the ink, and it does not measure its own error.
+
+**H1, all nine judges (Opus, 209 places on development blocks, 876,179 tokens = 4.2k a place, logs clean; one
+judge left a shell command waiting until its time limit, against the rule; answers unaffected).**
+
+| kind | places | our reading | reference / decoy | same (ink does not decide) | neither |
+|---|---|---|---|---|---|
+| control | 60 | 55 (92 %) | 1 | 3 | 1 |
+| two different words | 85 | 71 (84 %) | 13 (15 %) | 0 | 1 |
+| one word part of the other | 28 | 26 | 1 | 1 | 0 |
+| ending or umlaut only (36 of 72 drawn) | 36 | 20 | 2 | 14 | 0 |
+
+Controls by certainty: 85 or more: 43 of 43; 70-84: 10 of 11; below 70: 2 of 6.  The pilot's share (20 : 5)
+holds over all 85.  Read with the caution of the reversed control (the judge may lean to the chain's kind of
+word; the shape test and five independently confirmed places speak against a mere leaning, a human check of
+a sample would settle it): **at the places where our reading and the 1927 draft have different words, the ink
+is with our reading about five times in six.**  Substitutions where the judges side with the draft: 13 + 1 +
+(2 of 36 → about 4 of 72) = about 18 in 2,207 words.  Wrong words are not the main defect of the reading.
+
+**The cheaper model on the same sheets** (Sonnet, three judge packets, 298,286 tokens; one formula packet,
+76,352): controls 20 of 25 (Opus 22), 12 of 13 at certainty 85 or more; "two different words" 22 : 4 (Opus
+20 : 5 : 1), same verdict as Opus in 22 of 26; endings: more often "same".  Formulas of pages 9 and 10: 42
+of 43 symbol for symbol, the same as Opus.  Sonnet can read the formulas; as judge it is a little weaker.
+
+**The missing and surplus words** (136 of the 321; development blocks, looked at one by one,
+`S/h2/anatomy_out.txt`):
+
+* *Order.*  "hieraus direkt", "grösser", "folgenden kann", "es ist niemals", "aber": the words are read and
+  stand at another place than in the draft (an addition put in at the wrong row); each counts twice.  The list
+  of page 4 is read in another order than the draft types it (about 25 of block 4's 70).
+* *Passed over.*  "bei Br. Ablehnung des Satzes vom ausgeschlossenen Dritten" (9 words, in no stage's reading
+  of page 3), "des einleitenden Teiles", and single small words: in, und, steht, ist, wird, diese, die, aus, so,
+  dass, zu, zunächst, möchte, das.
+* *Read and not in the draft.*  "beweis durch vollständige induktion", "einfacher als bei der geometrie",
+  "beidemal nicht-leere zahlenmengen gemeint sind", "takt und begriffsbildungen": additions at the margin or
+  above the line; whether the draft left them out or they are struck I cannot tell from the text.
+* *Typing.*  weg gelassen / weggelassen, schnitt axiom / schnittaxiom, "dengrössen", "vonaxiomen".
+* *The key counts struck text.*  "wie sie ja vor allem aus den Grundlagen der Geometrie bekannt ist" is in the
+  TeX as "\\edl cancelled: ...\\edr", the line is struck out on the page (I looked: one long stroke), the
+  layout step left it out, rightly, and `reference.json` has it as text: 12 errors that are none.  A key
+  without the cancelled words (`S/h2/reference_nocancel.json`): development blocks 309 of 2,195 (14.1 %)
+  instead of 321 of 2,207 (14.5 %); the other twenty blocks hold 9 cancelled words.  Small; I give both from
+  now on.
+
+So the defects a reader of the edition meets are, in this order: no formulas; additions and struck text
+handled wrongly; small words passed over; and only then wrong words.  The chain's look pass works from row
+strips at the scale of the photograph and was asked about doubtful *words*; nothing compares the count of
+outlines with the count of words.
+
+**H5: a collation pass, registered before it is run.**  One reader per page gets the page overview, the rows
+enlarged (the formula readers' images), the finished reading with numbered words and with what the layout
+step did (struck, moved), the editor's doubts for the row, and a sheet with the writer's signs for seventy
+frequent short words; it writes a list of changes (insert, delete, replace, struck, valid, formula, move, new,
+keep), each with certainty and with what was seen in the ink (`S/h2/brief_h5.md`, `S/h2/h5_build.py`).
+Changes are applied to the running text by the word addresses and scored on the block.  Pilot: pages 3 and 7
+(one Opus collator; the same packet once more for Sonnet) and pages 4 and 8 (a second Opus collator).
+
+* *Before:* blocks 3, 4, 7, 8: 41 + 70 + 39 + 27 = 177 disagreements in 1,059 words (block 4 also holds page 5,
+  which is not collated).  Of these I count about 45 to 65 as within reach of a collator (lists above).
+* *Expectation:* 15 to 30 repaired, 5 to 10 newly broken, changes with certainty 60 or more: net 10 to 25
+  fewer (6 to 14 %).  Formulas: at least 70 % symbol for symbol, as the dedicated readers.
+* *Rule:* net at least 18 fewer (10 %) and broken at most half of repaired: the pass goes into the chain and
+  is then tried once on development pages it has not seen (2, 6, 9, 10) and after that on the off-development
+  blocks in aggregate.  Net zero or less, or broken as many as repaired: not adopted.  Between: one revision
+  of the brief on these pages, then the unseen development pages decide.
+* *What the count cannot show:* a change that is right at the ink and against the draft counts as broken.
