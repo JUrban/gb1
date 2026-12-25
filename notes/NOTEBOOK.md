@@ -3624,3 +3624,33 @@ the scorer now says so explicitly (a block counts only if the page with its own 
 the wording of the plan, the first version of the script only asked for any page in the block's range).
 The page finder will be repaired after the first figures are in, and the lost leaves read then; those
 figures will stand next to the first ones, not replace them.
+
+## Is it the pictures or the word list?  A reader with the gallery's spellings only (03:27)
+
+Proposed by the other worker (`advice/adviser/09-gallery`, packet builder `labels_only.py`, read in full and
+run as it is): the reader of pages 41-43 gets the index of the eight-page gallery (273 spellings) and no
+example image.  One Opus reader (127k tokens, 34 tool calls, log clean), same instructions otherwise, same
+scoring as the other gallery sizes (50 scored rows, 291 tokens, 285 words).
+
+| reader's key to the hand | word errors (words only) | right where the spelling is in the list (138) | right elsewhere (118) |
+|---|---|---|---|
+| nothing | 231 = 81.1 % | 30 | 7 |
+| **the 273 spellings as a list, no images** | **221 = 77.5 %** | **27** | **12** |
+| the same 273 spellings with their 459 example images (8 pages) | 54 = 18.9 % | 120 | 88 |
+
+The list alone does nothing (235 outlines left open on 75 rows).  So what the reader takes from eight pages
+of examples is the script in this hand, not a vocabulary: with the images it reads 88 of 118 words it has
+no example of, with the list 12.  That is the data-efficient learning the user asked about, in its
+clearest form so far: 459 labelled word images, no training, and three words in four of unseen vocabulary
+read.  Its limit is the other finding of this night: the same procedure on another writer's diary gave
+74 % errors.
+
+## Page 27: formula rows read blind (03:27)
+
+`reports/checks_p27.md`, a reply to `advice/adviser/11-contraction`.  18 shuffled strips, one Opus reader
+(81k tokens) asked for symbols and bars only.  Its reading agrees with the other worker's in every letter
+and bar, including the two places their prediction turned on (27.06, and the unbarred B of 27.19) and the
+place where the paper is not what the mathematics wants (27.05: first B without bar, opening bracket
+missing).  Formula rows can be read; the edition prints `¤` for them, which is now the largest thing it
+leaves out that a reader could supply.
+
