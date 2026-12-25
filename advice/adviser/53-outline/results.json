@@ -1,0 +1,915 @@
+{
+  "source": {
+    "rows": 518,
+    "words": 2679,
+    "eligible_crops": 4176,
+    "spellings": 1142
+  },
+  "crops": 428,
+  "pixels": "065464e22357ff404f2a8c7611a3b80ef18127e44699a7fba73a79c19a684b84",
+  "cases": "ca1ddd0ed0a49e6b73981d5592f85d13896867787f488139b72b86dfbb750646",
+  "repair": {
+    "without_query": {
+      "n": 236,
+      "neither": 52,
+      "both": 97,
+      "presence": [
+        10,
+        77,
+        149
+      ],
+      "four": [
+        19,
+        115,
+        102
+      ],
+      "all": [
+        34,
+        138,
+        64
+      ],
+      "four_by_fold": [
+        [
+          4,
+          43,
+          38
+        ],
+        [
+          5,
+          32,
+          26
+        ],
+        [
+          10,
+          40,
+          38
+        ]
+      ]
+    },
+    "registered": 235,
+    "eligible_target": 235,
+    "basic": {
+      "locations": 96,
+      "pages": 43,
+      "spellings": 116,
+      "pairs": 74
+    },
+    "five": {
+      "locations": 59,
+      "pages": 35,
+      "spellings": 65,
+      "pairs": 44
+    },
+    "replacement_crops": 70,
+    "reference_crops": 79,
+    "changed_exemplars": 1,
+    "width": {
+      "original_x_opposite": [
+        [
+          12,
+          16,
+          0
+        ],
+        [
+          10,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "fresh_x_opposite": [
+        [
+          12,
+          21,
+          0
+        ],
+        [
+          10,
+          14,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "original_x_fresh": [
+        [
+          19,
+          9,
+          0
+        ],
+        [
+          14,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          2
+        ]
+      ],
+      "original_order": [
+        24,
+        18,
+        17
+      ],
+      "fresh_order": [
+        27,
+        17,
+        15
+      ],
+      "basic": [
+        48,
+        46,
+        2
+      ],
+      "basic_by_fold": [
+        [
+          13,
+          10,
+          2
+        ],
+        [
+          16,
+          17,
+          0
+        ],
+        [
+          19,
+          19,
+          0
+        ]
+      ]
+    },
+    "shape": {
+      "original_x_opposite": [
+        [
+          15,
+          18,
+          0
+        ],
+        [
+          7,
+          19,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "fresh_x_opposite": [
+        [
+          10,
+          27,
+          0
+        ],
+        [
+          12,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "original_x_fresh": [
+        [
+          26,
+          7,
+          0
+        ],
+        [
+          11,
+          15,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "original_order": [
+        36,
+        23,
+        0
+      ],
+      "fresh_order": [
+        40,
+        19,
+        0
+      ],
+      "basic": [
+        56,
+        40,
+        0
+      ],
+      "basic_by_fold": [
+        [
+          16,
+          9,
+          0
+        ],
+        [
+          16,
+          17,
+          0
+        ],
+        [
+          24,
+          14,
+          0
+        ]
+      ]
+    }
+  },
+  "repair_multi": {
+    "without_query": {
+      "n": 151,
+      "neither": 40,
+      "both": 56,
+      "presence": [
+        5,
+        50,
+        96
+      ],
+      "four": [
+        10,
+        75,
+        66
+      ],
+      "all": [
+        19,
+        87,
+        45
+      ],
+      "four_by_fold": [
+        [
+          3,
+          26,
+          28
+        ],
+        [
+          2,
+          20,
+          16
+        ],
+        [
+          5,
+          29,
+          22
+        ]
+      ]
+    },
+    "registered": 150,
+    "eligible_target": 150,
+    "basic": {
+      "locations": 55,
+      "pages": 33,
+      "spellings": 68,
+      "pairs": 42
+    },
+    "five": {
+      "locations": 38,
+      "pages": 28,
+      "spellings": 44,
+      "pairs": 28
+    },
+    "replacement_crops": 48,
+    "reference_crops": 53,
+    "changed_exemplars": 0,
+    "width": {
+      "original_x_opposite": [
+        [
+          9,
+          12,
+          0
+        ],
+        [
+          5,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "fresh_x_opposite": [
+        [
+          5,
+          14,
+          0
+        ],
+        [
+          9,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "original_x_fresh": [
+        [
+          14,
+          7,
+          0
+        ],
+        [
+          5,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "original_order": [
+        19,
+        10,
+        9
+      ],
+      "fresh_order": [
+        18,
+        15,
+        5
+      ],
+      "basic": [
+        30,
+        24,
+        1
+      ],
+      "basic_by_fold": [
+        [
+          10,
+          4,
+          1
+        ],
+        [
+          12,
+          7,
+          0
+        ],
+        [
+          8,
+          13,
+          0
+        ]
+      ]
+    },
+    "shape": {
+      "original_x_opposite": [
+        [
+          8,
+          14,
+          0
+        ],
+        [
+          5,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "fresh_x_opposite": [
+        [
+          6,
+          18,
+          0
+        ],
+        [
+          7,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "original_x_fresh": [
+        [
+          19,
+          3,
+          0
+        ],
+        [
+          5,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "original_order": [
+        22,
+        16,
+        0
+      ],
+      "fresh_order": [
+        25,
+        13,
+        0
+      ],
+      "basic": [
+        33,
+        22,
+        0
+      ],
+      "basic_by_fold": [
+        [
+          11,
+          4,
+          0
+        ],
+        [
+          8,
+          11,
+          0
+        ],
+        [
+          14,
+          7,
+          0
+        ]
+      ]
+    }
+  },
+  "residual": {
+    "without_query": {
+      "n": 186,
+      "neither": 51,
+      "both": 65,
+      "presence": [
+        40,
+        30,
+        116
+      ],
+      "four": [
+        54,
+        49,
+        83
+      ],
+      "all": [
+        65,
+        63,
+        58
+      ],
+      "four_by_fold": [
+        [
+          21,
+          12,
+          23
+        ],
+        [
+          16,
+          20,
+          22
+        ],
+        [
+          17,
+          17,
+          38
+        ]
+      ]
+    },
+    "registered": 186,
+    "eligible_target": 181,
+    "basic": {
+      "locations": 65,
+      "pages": 31,
+      "spellings": 90,
+      "pairs": 52
+    },
+    "five": {
+      "locations": 40,
+      "pages": 22,
+      "spellings": 50,
+      "pairs": 30
+    },
+    "replacement_crops": 60,
+    "reference_crops": 57,
+    "changed_exemplars": 1,
+    "width": {
+      "original_x_opposite": [
+        [
+          11,
+          5,
+          0
+        ],
+        [
+          8,
+          16,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "fresh_x_opposite": [
+        [
+          12,
+          12,
+          0
+        ],
+        [
+          7,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "original_x_fresh": [
+        [
+          12,
+          4,
+          0
+        ],
+        [
+          12,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "original_order": [
+        10,
+        15,
+        15
+      ],
+      "fresh_order": [
+        20,
+        11,
+        9
+      ],
+      "basic": [
+        32,
+        32,
+        1
+      ],
+      "basic_by_fold": [
+        [
+          5,
+          10,
+          0
+        ],
+        [
+          19,
+          9,
+          1
+        ],
+        [
+          8,
+          13,
+          0
+        ]
+      ]
+    },
+    "shape": {
+      "original_x_opposite": [
+        [
+          15,
+          9,
+          0
+        ],
+        [
+          5,
+          11,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "fresh_x_opposite": [
+        [
+          14,
+          13,
+          0
+        ],
+        [
+          6,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "original_x_fresh": [
+        [
+          18,
+          6,
+          0
+        ],
+        [
+          9,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "original_order": [
+        15,
+        25,
+        0
+      ],
+      "fresh_order": [
+        24,
+        16,
+        0
+      ],
+      "basic": [
+        33,
+        32,
+        0
+      ],
+      "basic_by_fold": [
+        [
+          6,
+          9,
+          0
+        ],
+        [
+          15,
+          14,
+          0
+        ],
+        [
+          12,
+          9,
+          0
+        ]
+      ]
+    }
+  },
+  "residual_multi": {
+    "without_query": {
+      "n": 102,
+      "neither": 26,
+      "both": 44,
+      "presence": [
+        18,
+        14,
+        70
+      ],
+      "four": [
+        24,
+        31,
+        47
+      ],
+      "all": [
+        30,
+        40,
+        32
+      ],
+      "four_by_fold": [
+        [
+          8,
+          8,
+          10
+        ],
+        [
+          10,
+          12,
+          16
+        ],
+        [
+          6,
+          11,
+          21
+        ]
+      ]
+    },
+    "registered": 102,
+    "eligible_target": 97,
+    "basic": {
+      "locations": 44,
+      "pages": 24,
+      "spellings": 62,
+      "pairs": 36
+    },
+    "five": {
+      "locations": 24,
+      "pages": 17,
+      "spellings": 29,
+      "pairs": 18
+    },
+    "replacement_crops": 34,
+    "reference_crops": 35,
+    "changed_exemplars": 0,
+    "width": {
+      "original_x_opposite": [
+        [
+          7,
+          2,
+          0
+        ],
+        [
+          6,
+          9,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "fresh_x_opposite": [
+        [
+          6,
+          5,
+          0
+        ],
+        [
+          7,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "original_x_fresh": [
+        [
+          6,
+          3,
+          0
+        ],
+        [
+          5,
+          10,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "original_order": [
+        6,
+        9,
+        9
+      ],
+      "fresh_order": [
+        10,
+        9,
+        5
+      ],
+      "basic": [
+        23,
+        20,
+        1
+      ],
+      "basic_by_fold": [
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          16,
+          6,
+          1
+        ],
+        [
+          7,
+          9,
+          0
+        ]
+      ]
+    },
+    "shape": {
+      "original_x_opposite": [
+        [
+          8,
+          6,
+          0
+        ],
+        [
+          3,
+          7,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "fresh_x_opposite": [
+        [
+          7,
+          7,
+          0
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "original_x_fresh": [
+        [
+          10,
+          4,
+          0
+        ],
+        [
+          4,
+          6,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "original_order": [
+        8,
+        16,
+        0
+      ],
+      "fresh_order": [
+        11,
+        13,
+        0
+      ],
+      "basic": [
+        22,
+        22,
+        0
+      ],
+      "basic_by_fold": [
+        [
+          0,
+          5,
+          0
+        ],
+        [
+          12,
+          11,
+          0
+        ],
+        [
+          10,
+          6,
+          0
+        ]
+      ]
+    }
+  }
+}
