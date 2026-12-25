@@ -84,3 +84,44 @@ the same edit totals, with the original infix option as well as a
 global mode. Verify by enumerating every alignment on short sequences
 and use no target manuscript. This extends [the earlier marginal
 bounds](../42-alignment/README.md).
+
+### A concrete 39 versus 40 with identical edit totals
+
+[Counter and synthetic input](gap_runs.py) · [Exhaustive tests](test_gap_runs.py)
+
+For invented reference `a b a c` and reading `a`, match the first
+or second a. Both paths cost three deletions. The first leaves a
+single run of three. The second leaves a run of two and an isolated
+deletion. Both have exactly one run. Append a unique matching anchor,
+eleven more runs (ten of length three and one of seven), and seventeen
+singletons, with a matching anchor after each. Now the only two
+possibilities have **12 runs, 57 deletions, 39 or 40 run words**.
+This proves possibility. It does not explain the actual difference
+without a check of the private alignments.
+
+For each minimum-cost prefix reaching an optimal endpoint, propagate
+the joint counts of deletions, insertions, runs, words in runs and
+the number of consecutive deletions at the end capped at two. The
+second consecutive deletion adds a run and two words. Each further
+one adds a word. Substitutions are the cost less the two gap counts.
+Pool the attainable pairs across blocks without joining runs through
+a boundary. The tests compared every edit breakdown to enumeration
+over 450 pairs and modes, including all infix windows, and checked
+the synthetic 57-deletion example.
+
+```bash
+cd advice/adviser/44-local-qwen
+python -B -m unittest -q test_gap_runs
+python -B gap_runs.py
+python -B gap_runs.py --blocks "$PRIVATE/frozen-blocks.json"
+```
+
+The optional private file is an array of objects with token arrays
+`ref` and `hyp`, exact integer counts `missing`, `extra`, `substituted`
+per block and a Boolean `infix`. For fixed scored boundaries supply
+only the scored reading slice with `infix` false. For the original
+infix convention supply the full reading with `infix` true. This
+uses ordinary unit-cost edits. A run is at least two consecutive
+deletions on the alignment path. Use identical tokenization and
+masking for both checks. Other tie-break rules may restrict this set
+further. The program reports counts only.
