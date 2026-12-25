@@ -5513,9 +5513,12 @@ Both rows with a gain are words of the 202 rows; both rows without are words out
 per word is largest where the model had never seen the word written before those rows (+14 points
 on 78 words), and a word it has seen a few times in this notebook is still far from one it knows from
 1929/30 (60 against 85 %).  The two rows without the 1927 rows show the noise of the comparison: 12/13
-and 17/16 words change sides with no net effect.  **305 of the 1,420 words (21 %) were never seen
-written by the model in either source and are found at 38 to 46 %; they hold 181 of the 367 words that
-X1 still misses after the layout step.**  That is the largest single block of loss on new material.
+and 17/16 words change sides with no net effect.  **305 of the 1,420 words (21 %) are not in the
+1929/30 training text.  Arm C's recogniser finds 123 of them (40 %) against 898 of the 1,115 it has
+seen written (81 %); they hold 182 of the 399 words it misses after the layout step.  For X1, which
+saw 78 of the 305 in its rows: 135 found, 170 of its 367 misses.**  Words never seen written are the
+largest single block of loss on new material.  (Corrected a few minutes after the first writing, which
+gave 181 and "in either source" for these figures.)
 
 **X1 with the decoder that was given the text of pages 1-10** (`data/ms1927/X1L`, read 09:44-09:51;
 the head of each reading names the model and the part file): ten later blocks 742 errors = 52.3 %
