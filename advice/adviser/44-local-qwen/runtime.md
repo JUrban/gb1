@@ -71,3 +71,16 @@ python "$D/smoke.py"
 ```
 
 The smoke check sends a small arithmetic problem and an artificial image. After both pass, run the [prepared passes](README.md) from the checkout. Use `kill "$server_pid"` from the launching shell to release memory when finished.
+
+## First measured use on this machine
+
+The explicitly optimised build of the same upstream revision passed the two synthetic checks in **1.453 and 1.403 seconds** respectively (previous build 13.695 and 21.362). The server reported 26.38 and 29.84 generated tokens/s on those short requests after prefill. The first cold page requests were slower than later requests on the same pages. With two simultaneous slots the actual page comparison gave
+
+| Arm | Calls | Prompt tokens | Reused prefix | Prefill | Generated | Median generation rate per request | Elapsed |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Whole page | 17 | 81,981 | 58,008 | 23,973 | 6,982 | 40.64 tokens/s | 119.3 s |
+| Target group | 17 | 31,120 | 16,150 | 14,970 | 6,661 | 40.74 tokens/s | 97.9 s |
+
+The whole page took about 30 seconds per page including replies, averaged over this batch of four. The per-request generation rate excludes prompt processing and cannot be summed over slots to obtain elapsed time. All requests were sent to the server. Reused prefix here means llama.cpp's prompt cache. The reader's own disk cache started empty. There was no active model training or other GPU inference at the same time. Speed is specific to these page sizes and this server build.
+
+The configuration used in the live test was [946fa84](https://github.com/JUrban/gb1/commit/946fa84). It uses the default image token budget. The server warned that direct depthwise convolution was unavailable and disabled that optimisation. The server also suggested at least 1,024 visual tokens per image for grounding. We did not change the preset for the four-page test.
