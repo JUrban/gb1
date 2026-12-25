@@ -7562,3 +7562,39 @@ alphabet-only differences fall from 28 to 5 or fewer; words end within 8 of the 
 first measurement of how far two collations of the same pages agree).  *Rule:* if alphabet-only differences
 at least halve and the word count is not worse by more than 8, v2 is the packet for all further pages;
 otherwise v1 stays and the edition says the alphabet of capitals is unreliable.  About 270k tokens.
+
+## Packet v2 (with the notation sheets) on pages 12, 13, 16, 20: alphabet slips gone, word result repeats; Sonnet on logic formulas (18:31)
+
+Two new Opus collators, the same four pages, the same editor's doubts, packet as before plus
+`config/notation` and the paragraph `config/collation_notation.md` (267,873 tokens, logs clean).  Counts only.
+
+| blocks 12, 13, 16, 20 | words (key without cancelled) | repaired / broken | formulas symbol for symbol | differ only in the alphabet | differ otherwise | unread |
+|---|---|---|---|---|---|---|
+| before collation | 138 (130) of 813 | | | | | |
+| v1 (first collation) | 118 (110) | 22 / 3 | 31 of 82 | 28 | 9 | 14 |
+| v2 (second collation, with the sheets) | 117 (109) | 22 / 3 | 60 of 82 (73 %) | 0 | 8 | 14 |
+
+Expectation (alphabet-only 5 or fewer; words within 8 of v1) met; rule met: **v2 is the packet for all
+further pages.**  Both v2 collators say in their reports that they typed the capitals as Latin script and
+that the sheets do not show those letters: the contrast of the two hands was enough.
+
+*How far two collations of the same pages agree* (`S/h2/ensemble.py`; an edit is matched by row, action and
+first word number): deletions 21 of 22 the same, strike-outs 6 of 6, replacements 5 of 6, moves 11 the same,
+1 to another target, 3 by one collator only; insertions 8 the same and 9 by one collator only; formulas
+at 109 places both, 60 with the same symbols (the 48 others are the alphabet).  So the pass is repeatable
+where it removes, strikes or moves; **what one collator adds, the other often does not find** (insertions
+are the small words and passed-over outlines).  Keeping only the edits both made, or all edits of either,
+scores the same 110 as each alone: there is nothing to gain here from a second collation except a mark on
+the insertions that only one reader saw.  The 14 unread formulas are unread in both.
+
+*Sonnet as formula reader* (two readers on the brief-only packets of H6, 147,441 tokens, logs clean): 57 of
+76 symbol for symbol against Opus 67; 7 alphabet-only (German F typed plain six times), 11 otherwise, 1
+unread; no formula that Sonnet has right and Opus wrong.  On arithmetic formulas (pages 9, 10) Sonnet was
+level; on logic formulas with German letters it is not.  The formula reader stays Opus.
+
+**Production, with the cost stated before each stage** (67k Opus tokens a page so far):
+1. the ten published pages already collated (blocks 73-105, packet v1): carried into the edition now, no new cost;
+2. the twenty prose pages of the first production run (photographs 17-19, 22-38): two editors done
+   (95,942 tokens, 148 places), ten collators started, about 1.3M tokens;
+3. the remaining 62 pages of the second run, mostly formula pages: about 4.1M tokens, in batches of ten
+   collators; started only after stage 2 is in the edition and looked at.
