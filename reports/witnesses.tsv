@@ -1,24 +1,31 @@
 page	row	transcription	readers_word	readers	of	with_transcription	raw	raw_under	ending_only	who	row_transcribed	raw_letters
-1	2	vorlesungen	vorlesung	1	1	0	0.0	vorlussetzu	1	f2_a	die disziplin von der die vorlesungen behandeln wird als mathematische logik	die disetziplen der vorlussetzung hundel soll werde als mathematischen logik
-1	2	behandeln	handeln	1	1	0	0.0	g hundel soll	0	f2_a	die disziplin von der die vorlesungen behandeln wird als mathematische logik	die disetziplen der vorlussetzung hundel soll werde als mathematischen logik
-1	2	(nothing)	soll	1	1		0.5		0	f2_a	die disziplin von der die vorlesungen behandeln wird als mathematische logik	die disetziplen der vorlussetzung hundel soll werde als mathematischen logik
-1	5	gemacht	gebracht	1	1	0	0.25	gebracht	0	f2_a	analogie zur theoretischen physik zum ausdruck gemacht wird in der tat hat diese	anablogie zur tichmoretische fohssion zum ausdruck gebracht werden i der thatt hat diese
-1	7	zusammenhänge	phänomene	1	1	0	-0.43	usaengang	0	f2_a	verknüpfungen und logischen zusammenhänge	verkapichen und logischen usaengang
-1	10	vielmehr	in	1	1	0	-0.58	vilmer	0	f2_a	die ursprüngliche idee besteht vielmehr darin eine formelsprache	die urkzängliche indei bvilmer darin eine formelsprache
-1	14	hinzusehen	umzusetzen	1	1	0	0.2	mizetzen	0	f2_a	hinzusehen logische	mizetzen ogisch
-2	1	hatte	hat	1	1	0	0.13	t	1	f2_a	und leibniz hatte bereits die ersten ansätze zur durchführung gegeben	und leigentiz tbereits die ersten ansetze zur durchsprach gegebenn
-2	3	den	der	1	1	0	0.33	der	0	f2_a	dieser erfolg ist von den wissenschaften und insbesondere von der mathematischen welt freilich	dieser erfolgt ist von der wissjeln und insbesonde von der mathematischen welt freilich
-2	3	wissenschaften	wissenschaftlichen	1	1	0	-0.02	wissjeln	0	f2_a	dieser erfolg ist von den wissenschaften und insbesondere von der mathematischen welt freilich	dieser erfolgt ist von der wissjeln und insbesonde von der mathematischen welt freilich
-2	4	freundlich	freudig	1	1	0	0.27	freidinge	0	f2_a	nicht allzu freundlich gegrüsst worden	nicht alzu freidinge begrüsst werden
-2	4	gegrüsst	begrüsst	1	1	0	0.12	begrüsst	0	f2_a	nicht allzu freundlich gegrüsst worden	nicht alzu freidinge begrüsst werden
-2	5	diese	dies	1	1	0	-0.2	diese	1	f2_a	diese hatte mehrere gründe 1 einerseits haben sich wohl manche	diese ttemehrere gründen 1 eineresits hat sich wol mancher
-2	5	hatte	hat	1	1	0	-0.6	tte	1	f2_a	diese hatte mehrere gründe 1 einerseits haben sich wohl manche	diese ttemehrere gründen 1 eineresits hat sich wol mancher
-2	5	haben	hat	1	1	0	0.6	hat	0	f2_a	diese hatte mehrere gründe 1 einerseits haben sich wohl manche	diese ttemehrere gründen 1 eineresits hat sich wol mancher
-2	5	manche	mancher	1	1	0	-0.14	manche	1	f2_a	diese hatte mehrere gründe 1 einerseits haben sich wohl manche	diese ttemehrere gründen 1 eineresits hat sich wol mancher
-2	11	da	dort	1	1	0	-0.75	da	0	f2_a	eine solche abkürzung kann aber in wirklichkeit nur da erwartet werden	eine solcheab kürung kann aber in wirklicheit nur da ertet werdn
-2	13	allgemeinen	gewöhnlichen	1	1	0	0.46	agewoönlichen	0	f2_a	wir sie schlecht übersehen im allgemeinen brauchen wir durch das	wir sie schlicht übersehen im agewoönlichen die aus wir durchd
-2	13	brauchen	gebrauch	1	1	0	0.25	die aus	0	f2_a	wir sie schlecht übersehen im allgemeinen brauchen wir durch das	wir sie schlicht übersehen im agewoönlichen die aus wir durchd
-2	13	wir	werden	1	1	0	-0.67	wir	0	f2_a	wir sie schlecht übersehen im allgemeinen brauchen wir durch das	wir sie schlicht übersehen im agewoönlichen die aus wir durchd
+1	2	vorlesungen	vorlesung	2	2	0	0.0	vorlussetzu	1	f2_a,second_a	die disziplin von der die vorlesungen behandeln wird als mathematische logik	die disetziplen der vorlussetzung hundel soll werde als mathematischen logik
+1	2	behandeln	handeln	2	2	0	0.0	g hundel soll	0	f2_a,second_a	die disziplin von der die vorlesungen behandeln wird als mathematische logik	die disetziplen der vorlussetzung hundel soll werde als mathematischen logik
+1	2	(nothing)	soll	2	2		0.5		0	f2_a,second_a	die disziplin von der die vorlesungen behandeln wird als mathematische logik	die disetziplen der vorlussetzung hundel soll werde als mathematischen logik
+1	4	gebraucht	und	1	2	1	-0.46	gewest brauch	0	second_a	hilbert hat dafür die bezeichnung theoretische logik gebraucht durch welche eine	hilbt hat dafü die bezeichung theortische logik gewest brauch durch blich eine
+1	4	durch	dadurch	1	2	1	-0.29	durch	0	second_a	hilbert hat dafür die bezeichnung theoretische logik gebraucht durch welche eine	hilbt hat dafü die bezeichung theortische logik gewest brauch durch blich eine
+1	5	gemacht	gebracht	2	2	0	0.25	gebracht	0	f2_a,second_a	analogie zur theoretischen physik zum ausdruck gemacht wird in der tat hat diese	anablogie zur tichmoretische fohssion zum ausdruck gebracht werden i der thatt hat diese
+1	7	zusammenhänge	phänomene	1	2	1	-0.43	usaengang	0	f2_a	verknüpfungen und logischen zusammenhänge	verkapichen und logischen usaengang
+1	10	vielmehr	in	1	2	1	-0.58	vilmer	0	f2_a	die ursprüngliche idee besteht vielmehr darin eine formelsprache	die urkzängliche indei bvilmer darin eine formelsprache
+1	14	hinzusehen	umzusetzen	2	2	0	0.2	mizetzen	0	f2_a,second_a	hinzusehen logische	mizetzen ogisch
+2	0	wurde	ist	1	2	1	-0.6	darde	0	second_a	dieser gedanke wurde wie es heisst schon von descartes gefasst	dieser gedenke darden wie es heisst schon von deprerbg gefass
+2	1	hatte	hat	1	2	1	0.13	t	1	f2_a	und leibniz hatte bereits die ersten ansätze zur durchführung gegeben	und leigentiz tbereits die ersten ansetze zur durchsprach gegebenn
+2	3	den	der	2	2	0	0.33	der	0	f2_a,second_a	dieser erfolg ist von den wissenschaften und insbesondere von der mathematischen welt freilich	dieser erfolgt ist von der wissjeln und insbesonde von der mathematischen welt freilich
+2	3	wissenschaften	wissenschaftlichen	2	2	0	-0.02	wissjeln	0	f2_a,second_a	dieser erfolg ist von den wissenschaften und insbesondere von der mathematischen welt freilich	dieser erfolgt ist von der wissjeln und insbesonde von der mathematischen welt freilich
+2	4	freundlich	freudig	2	2	0	0.27	freidinge	0	f2_a,second_a	nicht allzu freundlich gegrüsst worden	nicht alzu freidinge begrüsst werden
+2	4	gegrüsst	begrüsst	2	2	0	0.12	begrüsst	0	f2_a,second_a	nicht allzu freundlich gegrüsst worden	nicht alzu freidinge begrüsst werden
+2	5	diese	dies	2	2	0	-0.2	diese	1	f2_a,second_a	diese hatte mehrere gründe 1 einerseits haben sich wohl manche	diese ttemehrere gründen 1 eineresits hat sich wol mancher
+2	5	hatte	hat	1	2	1	-0.6	tte	1	f2_a	diese hatte mehrere gründe 1 einerseits haben sich wohl manche	diese ttemehrere gründen 1 eineresits hat sich wol mancher
+2	5	haben	hat	2	2	0	0.6	hat	0	f2_a,second_a	diese hatte mehrere gründe 1 einerseits haben sich wohl manche	diese ttemehrere gründen 1 eineresits hat sich wol mancher
+2	5	manche	mancher	2	2	0	-0.14	manche	1	f2_a,second_a	diese hatte mehrere gründe 1 einerseits haben sich wohl manche	diese ttemehrere gründen 1 eineresits hat sich wol mancher
+2	11	da	dann	1	2	0	-0.5	da	0	second_a	eine solche abkürzung kann aber in wirklichkeit nur da erwartet werden	eine solcheab kürung kann aber in wirklicheit nur da ertet werdn
+2	11	da	dort	1	2	0	-0.75	da	0	f2_a	eine solche abkürzung kann aber in wirklichkeit nur da erwartet werden	eine solcheab kürung kann aber in wirklicheit nur da ertet werdn
+2	13	allgemeinen	gewöhnlichen	2	2	0	0.46	agewoönlichen	0	f2_a,second_a	wir sie schlecht übersehen im allgemeinen brauchen wir durch das	wir sie schlicht übersehen im agewoönlichen die aus wir durchd
+2	13	brauchen	gebrauch	1	2	0	0.25	die aus	0	f2_a	wir sie schlecht übersehen im allgemeinen brauchen wir durch das	wir sie schlicht übersehen im agewoönlichen die aus wir durchd
+2	13	brauchen	und	1	2	0	0.0	die aus	0	second_a	wir sie schlecht übersehen im allgemeinen brauchen wir durch das	wir sie schlicht übersehen im agewoönlichen die aus wir durchd
+2	13	wir	werden	1	2	1	-0.67	wir	0	f2_a	wir sie schlecht übersehen im allgemeinen brauchen wir durch das	wir sie schlicht übersehen im agewoönlichen die aus wir durchd
+2	14	gewohnte	gewohnten	1	2	1	-0.07	gewerte	1	second_a	gewohnte denken meist die logischen beziehungen sehr rasch überblicken	gewerte denken meister die logischen beziehungen sehr rasch berplitkat
+2	14	meist	heisst	1	2	1	-0.33	meist	0	second_a	gewohnte denken meist die logischen beziehungen sehr rasch überblicken	gewerte denken meister die logischen beziehungen sehr rasch berplitkat
 3	5	jüngeren	eine	1	1	0	-0.42	jünere	0	f0_a	unter der jüngeren mathematikern ist das schon wesentlich anders	unter den jünere mathematiekr ist das schon wesentlich anderes
 3	5	mathematikern	mathematik	1	1	0	0.06	mathematiekr	1	f0_a	unter der jüngeren mathematikern ist das schon wesentlich anders	unter den jünere mathematiekr ist das schon wesentlich anderes
 3	6	mich	mit	1	1	0	-0.5	mach	0	f0_a	ich will zu meinem teil mich bemühen ihnen die mathematische logik	ih dale zu beiem teil mach behöhen inen die mathematische ogi
@@ -38,37 +45,42 @@ page	row	transcription	readers_word	readers	of	with_transcription	raw	raw_under	
 4	15	formalismus	formalisierung	1	1	0	-0.36	formalismus	0	f0_a	zu denen man durch einen mathematischen formalismus gedrängt wird	zu einen man durch de mathematischen formalismus gedrnge werden
 4	18	müssen	lassen	1	1	0	0.0	besen	0	f0_a	müssen hinweis auf übersetzungen von hertz	besen hinbreis auf na von hert
 4	18	übersetzungen	buch	1	1	0	-0.08	na	0	f0_a	müssen hinweis auf übersetzungen von hertz	besen hinbreis auf na von hert
-5	2	(nothing)	aristotelische	1	1		-0.29		0	f0_a	probleme an die logik	problem an die logik
-5	5	engsten	direkten	1	1	0	-0.12	ekeluten	0	f0_a	die verfolgung dieser probleme bringt die theoretische logik in engsten	die verfolgung dieser probilem bring die theoretische logik in ekeluten
-5	9	der	von	1	1	0	1.0	von	0	f0_a	insbesondere erscheint das verhältnis der logik und mathematik in einer neuen licht	insbdend erschein das erhältis von lokik und bätmatig inem nauen lt
-5	9	einer	einem	1	1	0	0.2	inem	1	f0_a	insbesondere erscheint das verhältnis der logik und mathematik in einer neuen licht	insbdend erschein das erhältis von lokik und bätmatig inem nauen lt
-5	22	einführung	erläuterung	1	1	0	-0.44	nführung	0	f0_a	einführung von als wahrheitsfunktionen	nführung von als wahrheitsfunktionen
+5	2	(nothing)	aristotelische	2	2		-0.29		0	f0_a,second_b	probleme an die logik	problem an die logik
+5	5	engsten	direkten	1	2	1	-0.12	ekeluten	0	f0_a	die verfolgung dieser probleme bringt die theoretische logik in engsten	die verfolgung dieser probilem bring die theoretische logik in ekeluten
+5	9	der	von	2	2	0	1.0	von	0	f0_a,second_b	insbesondere erscheint das verhältnis der logik und mathematik in einer neuen licht	insbdend erschein das erhältis von lokik und bätmatig inem nauen lt
+5	9	einer	einem	2	2	0	0.2	inem	1	f0_a,second_b	insbesondere erscheint das verhältnis der logik und mathematik in einer neuen licht	insbdend erschein das erhältis von lokik und bätmatig inem nauen lt
+5	22	einführung	erläuterung	1	2	1	-0.44	nführung	0	f0_a	einführung von als wahrheitsfunktionen	nführung von als wahrheitsfunktionen
 16	3	daher	doch	1	1	0	-0.8	daher	0	f2_a	trennung von formeln und regeln daher unübersichtlichkeit	brternnung von formeln und regeln daher und übersiglichei
 16	3	unübersichtlichkeit	und	1	1	0	-0.46	und übersiglichei	0	f2_a	trennung von formeln und regeln daher unübersichtlichkeit	brternnung von formeln und regeln daher und übersiglichei
 16	10	notwendigkeit	entbehrlichkeit	1	1	0	0.53	entbehrlichkeit	0	f2_a	notwendigkeit der dritten formel ersetzbarkeit der drei lauter durch die eine	entbehrlichkeit der diten formel ersetzbarkeit der drei luter durchdi eine
 16	10	lauter	letzten	1	1	0	-0.4	luter	0	f2_a	notwendigkeit der dritten formel ersetzbarkeit der drei lauter durch die eine	entbehrlichkeit der diten formel ersetzbarkeit der drei luter durchdi eine
-17	2	ausgehend	ausgehen	1	1	0	0.11	ausgehen	1	f2_a	1 ausgehend von identische formeln oder axiome	1 ausgehen von identische formel oder axiomen
-17	2	identische	identischer	1	1	0	-0.09	identische	1	f2_a	1 ausgehend von identische formeln oder axiome	1 ausgehen von identische formel oder axiomen
-17	2	formeln	formel	1	1	0	0.14	formel	1	f2_a	1 ausgehend von identische formeln oder axiome	1 ausgehen von identische formel oder axiomen
-17	2	axiome	axiomen	1	1	0	-0.14	axiome	1	f2_a	1 ausgehend von identische formeln oder axiome	1 ausgehen von identische formel oder axiomen
-17	5	anwenden	verwenden	1	1	0	-0.33	anwenden	0	f2_a	anwenden und keine axiome zulassen so bekommen wir nur	anwenden und keine axiome zulassen so bekommen wir nur
-17	5	keine	einige	1	1	0	-0.5	keine	0	f2_a	anwenden und keine axiome zulassen so bekommen wir nur	anwenden und keine axiome zulassen so bekommen wir nur
-17	7	von	der	1	1	0	1.0	der	0	f2_a	system von frege s 16 system von pr math	system von frage 16u system der pr math
-17	12	weitergehend	weitergehen	1	1	0	0.08	wetergehen	1	f2_a	weitergehend	wetergehen
-17	13	die	der	1	1	0	0.67	der	0	f2_a	in die richtung des zusammendrängens formel von nicod	der rechtung des zusamendrngens formel von rodf
-17	15	werden	wird	1	1	0	0.13	wirdn	0	f2_a	hier werden und eliminiert	hier wirdn und elminrt
-17	17	darunter	darin	1	1	0	0.43	dari	0	f2_a	implikation als grundzeichen unser schema darunter kommt nicht vor	implikation als grundezeichen unser schema dari kon id nicht vor
-17	18	eg	irgend	1	1	0	-0.83	eg	0	f2_a	man habe eg zwei ausdrücke	man habe eg zwei ausdrücke
-17	19	bildet	bilde	1	1	0	0.13	bild	1	f2_a	man bildet aus dieser formel	man bild aus dieser formel
+17	2	ausgehend	ausgehen	2	2	0	0.11	ausgehen	1	f2_a,second_b	1 ausgehend von identische formeln oder axiome	1 ausgehen von identische formel oder axiomen
+17	2	identische	identischen	1	2	0	-0.09	identische	1	second_b	1 ausgehend von identische formeln oder axiome	1 ausgehen von identische formel oder axiomen
+17	2	identische	identischer	1	2	0	-0.09	identische	1	f2_a	1 ausgehend von identische formeln oder axiome	1 ausgehen von identische formel oder axiomen
+17	2	formeln	formel	1	2	1	0.14	formel	1	f2_a	1 ausgehend von identische formeln oder axiome	1 ausgehen von identische formel oder axiomen
+17	2	axiome	axiomen	2	2	0	-0.14	axiome	1	f2_a,second_b	1 ausgehend von identische formeln oder axiome	1 ausgehen von identische formel oder axiomen
+17	5	anwenden	verwenden	1	2	1	-0.33	anwenden	0	f2_a	anwenden und keine axiome zulassen so bekommen wir nur	anwenden und keine axiome zulassen so bekommen wir nur
+17	5	keine	einige	1	2	1	-0.5	keine	0	f2_a	anwenden und keine axiome zulassen so bekommen wir nur	anwenden und keine axiome zulassen so bekommen wir nur
+17	7	von	der	2	2	0	1.0	der	0	f2_a,second_b	system von frege s 16 system von pr math	system von frage 16u system der pr math
+17	12	weitergehend	weitergehen	2	2	0	0.08	wetergehen	1	f2_a,second_b	weitergehend	wetergehen
+17	13	die	der	2	2	0	0.67	der	0	f2_a,second_b	in die richtung des zusammendrängens formel von nicod	der rechtung des zusamendrngens formel von rodf
+17	14	bedeutung	bedeutet	1	2	1	-0.33	bedeutung	1	second_b	schema dazu bedeutung	schema dazu bedeutung
+17	15	werden	wird	2	2	0	0.13	wirdn	0	f2_a,second_b	hier werden und eliminiert	hier wirdn und elminrt
+17	17	darunter	dabei	1	2	0	0.22	dari	0	second_b	implikation als grundzeichen unser schema darunter kommt nicht vor	implikation als grundezeichen unser schema dari kon id nicht vor
+17	17	darunter	darin	1	2	0	0.43	dari	0	f2_a	implikation als grundzeichen unser schema darunter kommt nicht vor	implikation als grundezeichen unser schema dari kon id nicht vor
+17	18	eg	irgend	2	2	0	-0.83	eg	0	f2_a,second_b	man habe eg zwei ausdrücke	man habe eg zwei ausdrücke
+17	19	bildet	bilde	2	2	0	0.13	bild	1	f2_a,second_b	man bildet aus dieser formel	man bild aus dieser formel
 18	3	setzt	setze	1	1	0	0.0	sätz	1	f2_a	nämlich man setzt für ein so bekommt man	nämlich man sätz für ede ein so bekommen man
 24	3	unseren	unserer	1	1	0	-0.14	unseren	1	f0_a	kleinste gegenüber unseren regeln abgeschlossener bereich der alle eigentlichen	kleinste gegenübr unseren regeln geschlossen berei der alle eigentlichen
 24	13	der	unserer	1	1	0	-0.24	ser	0	f0_a	können alle mit hilfe aus der zeichen	einen alle mithilfe unser zseichen
 24	25	ii	iii	1	1	0	-0.17	i	0	f0_a	die aus i ii iii iv	die aus i i iii
-26	1	sofern	sooft	1	1	0	0.23	simt	0	f0_b	ableitung von aus sofern man	ableitung von aus simt man
-26	3	(nothing)	bemerkung	1	1		-0.28		0	f0_b	über abgeleitete regeln	über abgeleite rgeln
-26	4	(nothing)	abgeleitete	1	1		-0.23		0	f0_b	bemerkung	bemerkung
-26	4	(nothing)	regeln	1	1		-0.17		0	f0_b	bemerkung	bemerkung
-26	4	(nothing)	über	1	1		-0.28		0	f0_b	bemerkung	bemerkung
+26	1	sofern	sooft	2	2	0	0.23	simt	0	f0_b,second_b	ableitung von aus sofern man	ableitung von aus simt man
+26	3	(nothing)	bemerkung	1	2		-0.28		0	f0_b	über abgeleitete regeln	über abgeleite rgeln
+26	3	(nothing)	bemerkungen	1	2		-0.23		0	second_b	über abgeleitete regeln	über abgeleite rgeln
+26	4	bemerkung	bemerkungen	1	2	1	-0.18	bemerkung	1	second_b	bemerkung	bemerkung
+26	4	(nothing)	abgeleitete	2	2		-0.23		0	f0_b,second_b	bemerkung	bemerkung
+26	4	(nothing)	regeln	2	2		-0.17		0	f0_b,second_b	bemerkung	bemerkung
+26	4	(nothing)	über	2	2		-0.28		0	f0_b,second_b	bemerkung	bemerkung
 28	1	bemerkungen	bemerkung	1	1	0	-0.01	bemerkunge	1	f0_b	bemerkungen statt der dritten formel unter ii kann auch genommen werden	bemerkunge stat der ditten formel unter i kann auchgenommen dardf
 29	4	ii	iii	1	1	0	-0.33	ii	0	f0_b	von den übrigen formeln i ii iii iv	von den übrigen formeln i ii iii
 41	2	dieses	zwar	1	3	2	-1.0	dieses	0	g8_degraded	und dieses gelangt mit hilfe des schemas und der formeln i	und dieses gelängt mit hilfe des schemas und der formeln i

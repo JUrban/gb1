@@ -4116,3 +4116,18 @@ word, or something else.  **Expectation: the witnesses' word at seven or more of
 fewer, one reader with the raw letters is not enough and entries of that kind need a second reading before
 they are made; the nine are then marked so.  Also reported: the places the rule gives with two readers on
 these pages.
+
+## Second reader on five pages: eight of nine (05:06)
+
+Two Opus readers (167k and 169k tokens, logs clean; one left a shell waiting on input, which I stopped).
+At the nine rows that rested on one reader and the raw letters the second reader has the witnesses' word
+at eight (1.02, 1.05, 1.13-14, 2.03, 2.04, 2.13 for "gewöhnlichen", 5.09, 26.01), a third word at one
+(17.17 "dabei" for "darin"; the transcription has "darunter"), the transcription's word at none.
+Expectation (seven or more) met.  Over all fifteen places the rule had given on these pages: thirteen the
+same, one gap, one other word.  Entries updated (17.17 now "not darunter"; 2.13 only the first word);
+readings added to the archive (1,175 rows, 17 readers).
+
+So for the 56 pages without an image reading, **one reading a page with the raw letters is a usable
+filter** (about nine in ten of its places hold with a second reader), at about 40,000 to 85,000 tokens a
+page (the second readers here used 84,000 a page).  The first eight pages gave thirteen new content
+words.  Not started: it is a spend of three to five million tokens and is put to the user.

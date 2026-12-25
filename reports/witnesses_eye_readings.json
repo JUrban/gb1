@@ -59,6 +59,14 @@
 "fh_eye3": {
 "note": "Opus, pages 32 and 40 (651 spellings)",
 "rows": 50
+},
+"second_a": {
+"note": "Opus, second reading of pages 1 and 2, gallery without pages 1, 2, 5, 17, 26 (1,071 spellings)",
+"rows": 33
+},
+"second_b": {
+"note": "Opus, second reading of pages 5, 17, 26, the same gallery",
+"rows": 79
 }
 },
 "rows": [
@@ -10252,6 +10260,1077 @@
 "bei",
 "das"
 ]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 0,
+"reading": "Hs 973:212",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 1,
+"reading": "1.",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 2,
+"reading": "die disziplin , von der die vorlesung handeln soll , wird als mathematische logik",
+"sure": 85,
+"doubt": [
+"handeln"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 3,
+"reading": "oder auch als symbolische logik ⟨?⟩ oder logikkalkül bezeichnet .",
+"sure": 75,
+"doubt": [
+"logikkalkül"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 4,
+"reading": "hilbert hat dafür die bezeichnung theoretische logik , und , dadurch ⟨?:w-n⟩ eine",
+"sure": 50,
+"doubt": [
+"und",
+"dadurch"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 5,
+"reading": "analogie zur theoretischen physik zum ausdruck gebracht wird . in der tat hat diese",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 6,
+"reading": "disziplin zu dem sachbereich der logischen eine analoge beziehung",
+"sure": 75,
+"doubt": [
+"disziplin",
+"sachbereich"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 7,
+"reading": "verknüpfungen und logischen zusammenhänge",
+"sure": 60,
+"doubt": [
+"verknüpfungen"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 8,
+"reading": "wie die theoretische physik zu dem sachbereich der physikalischen erscheinungen und zusammenhänge .",
+"sure": 80,
+"doubt": [
+"erscheinungen"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 9,
+"reading": "diese art , die sache anzusehen , ist aber nicht die primäre ,",
+"sure": 80,
+"doubt": [
+"primäre",
+"art"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 10,
+"reading": "die ursprüngliche idee besteht vielmehr darin , eine formelsprache",
+"sure": 70,
+"doubt": [
+"idee",
+"ursprüngliche"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 11,
+"reading": "für die logischen verknüpfungen zu schaffen , entsprechend der formelsprache ,",
+"sure": 65,
+"doubt": [
+"verknüpfungen",
+"schaffen"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 12,
+"reading": "wie sie die algebra und analysis für die ⟨?:n-m-r-…-en⟩ beziehungen hat , und",
+"sure": 60,
+"doubt": [
+"hat"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 13,
+"reading": "an hand dieser formelsprache das logische schliessen in eine anwendung von rechenregeln",
+"sure": 85,
+"doubt": [
+"hand"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 14,
+"reading": "umzusetzen .",
+"sure": 80,
+"doubt": [
+"umzusetzen"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 15,
+"reading": "",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 16,
+"reading": "die logische zeichensprache zusammen mit derjenigen der mathematik",
+"sure": 85,
+"doubt": [
+"derjenigen"
+]
+},
+{
+"reader": "second_a",
+"page": 1,
+"row": 17,
+"reading": "sollte eine art gesamtsymbolik der allgemeinen gesetzlichen beziehungen liefern .",
+"sure": 75,
+"doubt": [
+"sollte",
+"gesetzlichen"
+]
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 0,
+"reading": "2.) dieser gedanke ist , wie es heisst , schon von Descartes gefasst ,",
+"sure": 70,
+"doubt": [
+"ist",
+"heisst"
+]
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 1,
+"reading": "und leibniz hatte bereits die ersten ansätze zur durchführung gegeben .",
+"sure": 85,
+"doubt": [
+"hatte"
+]
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 2,
+"reading": "zu ende des vorigen jahrhunderts ist dieses ziel erreicht worden .",
+"sure": 85,
+"doubt": [
+"jahrhunderts"
+]
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 3,
+"reading": "dieser erfolg ist von der wissenschaftlichen und insbesondere von der mathematischen welt freilich",
+"sure": 70,
+"doubt": [
+"wissenschaftlichen",
+"freilich"
+]
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 4,
+"reading": "nicht allzu freudig begrüsst worden .",
+"sure": 75,
+"doubt": [
+"allzu",
+"begrüsst"
+]
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 5,
+"reading": "dies hatte mehrere gründe : 1) einerseits hat sich wohl mancher",
+"sure": 75,
+"doubt": [
+"dies",
+"mehrere",
+"mancher"
+]
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 6,
+"reading": "die erwartung gemacht , dass man mit hilfe eines logischen",
+"sure": 80,
+"doubt": [
+"erwartung"
+]
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 7,
+"reading": "kalküls ⟨?:s-…⟩ das logische schliessen sehr abkürzen und beschleunigen",
+"sure": 75,
+"doubt": [
+"beschleunigen"
+]
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 8,
+"reading": "können .",
+"sure": 70,
+"doubt": []
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 9,
+"reading": "",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 10,
+"reading": "",
+"sure": 60,
+"doubt": []
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 11,
+"reading": "eine solche abkürzung kann aber in wirklichkeit nur dann erwartet werden ,",
+"sure": 80,
+"doubt": [
+"erwartet"
+]
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 12,
+"reading": "wo rein logische kombinationen von solcher ⟨?:…-n-ung⟩ auftreten , dass",
+"sure": 60,
+"doubt": [
+"rein",
+"kombinationen"
+]
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 13,
+"reading": "wir sie schlecht übersehen . im ⟨?⟩ gewöhnlichen , und wir ⟨?:d-ch-…-nd⟩",
+"sure": 45,
+"doubt": [
+"schlecht",
+"wir"
+]
+},
+{
+"reader": "second_a",
+"page": 2,
+"row": 14,
+"reading": "gewohnten denken heisst die logischen beziehungen sehr rasch ⟨?:…-l-t⟩ .",
+"sure": 35,
+"doubt": [
+"denken",
+"heisst",
+"rasch",
+"gewohnten"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 0,
+"reading": "5.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 1,
+"reading": "hier knüpfen sich grundsätzliche systematische",
+"sure": 60,
+"doubt": [
+"knüpfen",
+"grundsätzliche"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 2,
+"reading": "probleme an . die aristotelische logik",
+"sure": 75,
+"doubt": [
+"aristotelische"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 3,
+"reading": "hat zwar die systematisierung der schlüsse nur für einen gewissen engen bereich durchgeführt .",
+"sure": 50,
+"doubt": [
+"zwar",
+"für",
+"einen",
+"engen"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 4,
+"reading": "prädikate mit einem subjekt . urteile in spezieller form .",
+"sure": 60,
+"doubt": [
+"urteile",
+"spezieller"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 5,
+"reading": "die verfolgung dieser probleme bringt die theoretische logik in engsten",
+"sure": 50,
+"doubt": [
+"verfolgung",
+"bringt",
+"engsten"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 6,
+"reading": "zusammenhang mit den grundlagen der mathematik und mit der mengenlehre .",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 7,
+"reading": "S. 4",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 8,
+"reading": "nun 3) die theoretische logik gibt sehr ⟨?:t-r-n⟩ philosophische anregungen .",
+"sure": 50,
+"doubt": [
+"nun",
+"gibt",
+"anregungen"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 9,
+"reading": "insbesondere erscheint das verhältnis von logik und mathematik in einem neuen licht .",
+"sure": 75,
+"doubt": [
+"verhältnis",
+"neuen"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 10,
+"reading": "die bedeutung der theoretischen logik liegt zum ⟨?:g-…-r-n⟩ teil darin , dass sie uns einerseits über die",
+"sure": 55,
+"doubt": [
+"einerseits",
+"über",
+"die"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 11,
+"reading": "⟨?:l-t-r-…-r⟩",
+"sure": 20,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 12,
+"reading": ": buch von couturat logik andrerseits in das wesen der mathematischen",
+"sure": 50,
+"doubt": [
+"buch",
+"in",
+"das",
+"wesen"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 13,
+"reading": "methode neue einblicke",
+"sure": 50,
+"doubt": [
+"neue",
+"einblicke"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 14,
+"reading": "Behmann Carnap . verschafft .",
+"sure": 55,
+"doubt": [
+"verschafft"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 15,
+"reading": "Hilbert - Ackermann .",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 16,
+"reading": "",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 17,
+"reading": "grosser vorteil , dass man ganz ohne vorkenntnisse auskommt .",
+"sure": 60,
+"doubt": [
+"grosser",
+"vorkenntnisse"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 18,
+"reading": "— fähigkeit zum mathematischen denken muss also vorausgesetzt werden .",
+"sure": 65,
+"doubt": [
+"also",
+"werden"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 19,
+"reading": "",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 20,
+"reading": "I. aussagenkalkül",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 21,
+"reading": "§ 1. theorie der wahrheitsfunktionen .",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 22,
+"reading": "einführung von ¤ als wahrheitsfunktionen .",
+"sure": 70,
+"doubt": [
+"einführung"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 23,
+"reading": "¤ soll eine solche wahrheitsfunktion sein , dass ¤ und ¤ nur",
+"sure": 60,
+"doubt": [
+"soll",
+"solche",
+"nur"
+]
+},
+{
+"reader": "second_b",
+"page": 5,
+"row": 24,
+"reading": "dann wahr , wenn auch ¤ wahr ; das hat „ wahr ¤ falsch “ den wert falsch , und sonst",
+"sure": 65,
+"doubt": [
+"das",
+"hat"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 0,
+"reading": "17.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 1,
+"reading": "bemerkung : wenn wir unsere regeln :",
+"sure": 75,
+"doubt": [
+"unsere"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 2,
+"reading": "1. ausgehen von identischen formeln oder axiomen",
+"sure": 75,
+"doubt": [
+"oder",
+"axiomen"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 3,
+"reading": "2. einsetzung",
+"sure": 90,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 4,
+"reading": "3. schlussschema",
+"sure": 85,
+"doubt": [
+"schlussschema"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 5,
+"reading": "anwenden und keine axiome zulassen , so bekommen wir nur",
+"sure": 65,
+"doubt": [
+"anwenden",
+"axiome"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 6,
+"reading": "identische formeln . frage : welche formeln genügen als ausgangsformeln ?",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 7,
+"reading": "system von frege (S. 16.) . system der Pr. Math.",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 8,
+"reading": "bemerkung dazu : die formeln haben in ⟨?:d-…-t-r⟩ ⟨?⟩ erst ⟨?⟩ , wenn man",
+"sure": 35,
+"doubt": [
+"in",
+"erst"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 9,
+"reading": "man",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 10,
+"reading": "die implikation einführt . auch die schlussregel zeichnet die implikation aus .",
+"sure": 70,
+"doubt": [
+"einführt",
+"zeichnet"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 11,
+"reading": "(definition der implikation und konjunktion .)",
+"sure": 80,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 12,
+"reading": "weitergehen",
+"sure": 60,
+"doubt": [
+"weitergehen"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 13,
+"reading": "in der richtung des ⟨?:zu-…-n-s⟩ . formel von Nicod",
+"sure": 45,
+"doubt": [
+"in",
+"der",
+"richtung",
+"formel"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 14,
+"reading": "schema dazu : ¤ bedeutet : ¤",
+"sure": 80,
+"doubt": [
+"schema"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 15,
+"reading": "hier wird ¤ und ¤ eliminiert .",
+"sure": 65,
+"doubt": [
+"eliminiert"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 16,
+"reading": "⟨?:st-n-r-s⟩",
+"sure": 15,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 17,
+"reading": "implikation als grundzeichen , unser schema . ( dabei kommt ¤ vor )",
+"sure": 60,
+"doubt": [
+"dabei",
+"vor"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 18,
+"reading": "man ⟨?:m⟩ irgend zwei ausdrücke ¤ .",
+"sure": 45,
+"doubt": [
+"irgend",
+"ausdrücke"
+]
+},
+{
+"reader": "second_b",
+"page": 17,
+"row": 19,
+"reading": "man bilde ¤ . aus dieser formel ⟨?:w-t-r⟩",
+"sure": 50,
+"doubt": [
+"bilde",
+"aus",
+"dieser"
+]
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 0,
+"reading": "26.",
+"sure": 95,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 1,
+"reading": "ableitung von ¤ aus : sooft man ¤",
+"sure": 75,
+"doubt": [
+"sooft"
+]
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 2,
+"reading": "¤ . zur verfügung hat .",
+"sure": 70,
+"doubt": [
+"verfügung"
+]
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 3,
+"reading": "bemerkungen über abgeleitete regeln",
+"sure": 65,
+"doubt": [
+"abgeleitete"
+]
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 4,
+"reading": "bemerkungen über abgeleitete regeln",
+"sure": 65,
+"doubt": [
+"abgeleitete"
+]
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 5,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 6,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 7,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 8,
+"reading": "",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 9,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 10,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 11,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 12,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 13,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 14,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 15,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 16,
+"reading": "aus ¤",
+"sure": 85,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 17,
+"reading": "legt man zu grunde : ¤ ,",
+"sure": 45,
+"doubt": [
+"legt",
+"grunde"
+]
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 18,
+"reading": "¤",
+"sure": 75,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 19,
+"reading": "daraus durch einsetzung : ¤ .",
+"sure": 75,
+"doubt": [
+"daraus"
+]
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 20,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 21,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 22,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 23,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 24,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 25,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 26,
+"reading": "durch einsetzung daraus ¤ .",
+"sure": 75,
+"doubt": [
+"daraus"
+]
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 27,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 28,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 29,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 30,
+"reading": "¤ mit hilfe von I 4) .",
+"sure": 80,
+"doubt": [
+"hilfe"
+]
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 31,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 32,
+"reading": "¤",
+"sure": 88,
+"doubt": []
+},
+{
+"reader": "second_b",
+"page": 26,
+"row": 33,
+"reading": "¤",
+"sure": 88,
+"doubt": []
 }
 ]
 }
