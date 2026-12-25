@@ -1,0 +1,224 @@
+{
+ "note": "Probability that a word of the corrected text is right, by where it comes from (scripts/correct.py calibrate). Fitted on fold readings of arm a1_lmb, folds 0-2, corrector = Opus with config/corrector.md (text only). 'strict' is the reading; 'best' gives the probability of a conjecture offered as a guess. Leave-one-fold-out check of 'strict': class H 93.4 % predicted / 93.4 % right, M 75.0 / 74.3, L 50.1 / 48.5 (3,172 tokens).",
+ "strict": {
+  "arm": "a1_lmb",
+  "field": "strict",
+  "folds": [
+   0,
+   1,
+   2
+  ],
+  "tokens": 3172,
+  "overall": 0.8483606557377049,
+  "categories": {
+   "alt s50-74": {
+    "n": 26,
+    "right": 17,
+    "p": 0.6673
+   },
+   "alt s75-89": {
+    "n": 65,
+    "right": 46,
+    "p": 0.708
+   },
+   "alt s90+": {
+    "n": 76,
+    "right": 57,
+    "p": 0.7463
+   },
+   "alt s<50": {
+    "n": 4,
+    "right": 1,
+    "p": 0.5572
+   },
+   "ending s50-74": {
+    "n": 11,
+    "right": 4,
+    "p": 0.4815
+   },
+   "ending s75-89": {
+    "n": 17,
+    "right": 10,
+    "p": 0.6059
+   },
+   "ending s90+": {
+    "n": 23,
+    "right": 18,
+    "p": 0.7467
+   },
+   "kept p50-80": {
+    "n": 318,
+    "right": 226,
+    "p": 0.7148
+   },
+   "kept p80-95": {
+    "n": 371,
+    "right": 308,
+    "p": 0.8312
+   },
+   "kept p95+": {
+    "n": 1928,
+    "right": 1800,
+    "p": 0.9334
+   },
+   "kept p<50": {
+    "n": 87,
+    "right": 38,
+    "p": 0.4739
+   },
+   "raw s50-74": {
+    "n": 30,
+    "right": 16,
+    "p": 0.5651
+   },
+   "raw s75-89": {
+    "n": 85,
+    "right": 58,
+    "p": 0.6825
+   },
+   "raw s90+": {
+    "n": 69,
+    "right": 53,
+    "p": 0.7594
+   },
+   "raw s<50": {
+    "n": 4,
+    "right": 1,
+    "p": 0.5396
+   },
+   "undeclared s?": {
+    "n": 58,
+    "right": 38,
+    "p": 0.6567
+   }
+  },
+  "kinds": {
+   "alt": 0.7108,
+   "ending": 0.6435,
+   "kept": 0.8772,
+   "raw": 0.6843,
+   "undeclared": 0.6676
+  }
+ },
+ "best": {
+  "arm": "a1_lmb",
+  "field": "best",
+  "folds": [
+   0,
+   1,
+   2
+  ],
+  "tokens": 3174,
+  "overall": 0.8547574039067423,
+  "categories": {
+   "alt s50-74": {
+    "n": 26,
+    "right": 18,
+    "p": 0.701
+   },
+   "alt s75-89": {
+    "n": 64,
+    "right": 46,
+    "p": 0.7199
+   },
+   "alt s90+": {
+    "n": 74,
+    "right": 57,
+    "p": 0.7663
+   },
+   "alt s<50": {
+    "n": 4,
+    "right": 1,
+    "p": 0.5695
+   },
+   "conjecture s50-74": {
+    "n": 26,
+    "right": 11,
+    "p": 0.4366
+   },
+   "conjecture s75-89": {
+    "n": 9,
+    "right": 6,
+    "p": 0.579
+   },
+   "conjecture s90+": {
+    "n": 2,
+    "right": 2,
+    "p": 0.5843
+   },
+   "conjecture s<50": {
+    "n": 14,
+    "right": 4,
+    "p": 0.3565
+   },
+   "ending s50-74": {
+    "n": 11,
+    "right": 4,
+    "p": 0.4867
+   },
+   "ending s75-89": {
+    "n": 16,
+    "right": 10,
+    "p": 0.6353
+   },
+   "ending s90+": {
+    "n": 23,
+    "right": 18,
+    "p": 0.7499
+   },
+   "kept p50-80": {
+    "n": 300,
+    "right": 225,
+    "p": 0.7537
+   },
+   "kept p80-95": {
+    "n": 362,
+    "right": 306,
+    "p": 0.8463
+   },
+   "kept p95+": {
+    "n": 1912,
+    "right": 1797,
+    "p": 0.9396
+   },
+   "kept p<50": {
+    "n": 82,
+    "right": 38,
+    "p": 0.5014
+   },
+   "raw s50-74": {
+    "n": 30,
+    "right": 16,
+    "p": 0.5655
+   },
+   "raw s75-89": {
+    "n": 86,
+    "right": 59,
+    "p": 0.6861
+   },
+   "raw s90+": {
+    "n": 69,
+    "right": 53,
+    "p": 0.7596
+   },
+   "raw s<50": {
+    "n": 4,
+    "right": 1,
+    "p": 0.5407
+   },
+   "undeclared s?": {
+    "n": 60,
+    "right": 41,
+    "p": 0.6846
+   }
+  },
+  "kinds": {
+   "alt": 0.7292,
+   "conjecture": 0.4803,
+   "ending": 0.6559,
+   "kept": 0.8908,
+   "raw": 0.6861,
+   "undeclared": 0.694
+  }
+ }
+}

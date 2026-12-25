@@ -120,6 +120,8 @@ def words_of(line, cal=None, page=None, untranscribed=False):
     With `page`, a visual review verdict for the token (if any) is applied to the confidence;
     with `untranscribed`, words without a verdict get the correction for untranscribed lines."""
     from htr.review_cal import apply_review, verdict_for
+    if line.get("corrected"):
+        return corrected_words(line, page, untranscribed)
     cal = cal or calibration()
     verdicts, rc = review_data() if page is not None else ({}, None)
     out = []
@@ -145,6 +147,41 @@ def words_of(line, cal=None, page=None, untranscribed=False):
                         review_better=(verdicts.get((page, line["line"], k)) or {}).get("better", "") if vg else "",
                         review_note=(verdicts.get((page, line["line"], k)) or {}).get("note", "") if vg else ""))
     return out
+
+
+def corrected_words(line, page=None, untranscribed=False):
+    """Tokens of a line that went through the corrector (scripts/correct.py apply): the corrector's strict
+    reading, each word with the probability that it is right from the corrector's own calibration on folds
+    (a word kept from the recogniser by the recogniser's posterior, a changed word by the kind of change and
+    the stated certainty).  Alternatives: for a kept word the recogniser's; for a changed word the recogniser's
+    first reading; a conjecture from sense alone is offered as a guess and is never the reading.
+    The calibration comes from transcribed rows; `untranscribed` applies the same shift as for the recogniser
+    alone, which was measured for the previous chain (an assumption until a review of the new readings)."""
+    _, rc = review_data() if page is not None else ({}, None)
+    out = []
+    for w in line["corrected"]["words"]:
+        tok = w["tok"]
+        fixed = tok == FORMULA or not tok.strip(PUNCT)
+        p = 1.0 if fixed else float(w["p"])
+        p_machine = p
+        if untranscribed and p < 1.0:
+            p = u_shift(rc, p)
+        core, merged = tok.strip(PUNCT), {}
+        cands = list(w.get("alts") or [])
+        if w.get("first"):
+            cands.append([w["first"], SPOILED])
+        for a, q in cands:
+            ac = " ".join(t.strip(PUNCT) for t in a.split() if t.strip(PUNCT) and FORMULA not in t)
+            if a != "∅" and ac and ac != core:
+                merged[ac] = merged.get(ac, 0.0) + q
+        out.append(dict(tok=tok, p=p, cls=conf_class(p), alts=sorted(merged.items(), key=lambda x: -x[1]),
+                        drop=sum(q for a, q in (w.get("alts") or []) if a == "∅"), support=None, in_vocab=None,
+                        review=None, p_machine=p_machine, review_better="", review_note="",
+                        source=w["cat"], guess=w.get("guess")))
+    return out
+
+
+SPOILED = 0.08        # share of the corrector's changes that replaced a right word (44 of 572 on three folds)
 
 
 def markup(words) -> str:
@@ -185,6 +222,8 @@ def alternatives(words, max_alts=3) -> str:
         if w["tok"] == FORMULA or w["cls"] == "H" or not w["tok"].strip(PUNCT):
             continue
         alts = ", ".join(f"{cased(a)} {q:.2f}" for a, q in w["alts"][:max_alts])
+        if w.get("guess"):                         # the corrector's conjecture from sense: not read from the signs
+            alts += (", " if alts else "") + f"guess from sense: {cased(w['guess'][0])}"
         out.append(f"{cased(w['tok'])} {w['p']:.2f}" + (f" (or: {alts})" if alts else ""))
     return "; ".join(out)
 
@@ -296,6 +335,13 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
                  "*optical* = share of the word among all candidate words on its stretch of ink, without language model; "
                  "*parallels* = the same word as transcribed by the expert elsewhere in the manuscript (crop ids), for comparison of the outlines; "
                  "*dictionary* = entry in Ruess's dictionary of Gabelsberger outlines.\n")
+        if any(w.get("source") for pr in props.values() for w in pr["words"]):
+            G.append("Lines read with the corrector (`reports/corrector.md`): the reading is the recogniser's, corrected by a reader "
+                     "with knowledge of German and of the subject who saw the recogniser's letter reading and its alternatives. "
+                     "*optical* then names where the word comes from: *kept* (the recogniser's word, with its posterior), *raw* (changed "
+                     "towards the letter reading), *alt* (one of the recogniser's alternatives), *ending* (an ending supplied by grammar), "
+                     "each with the corrector's stated certainty; p is the share of such words that were right on transcribed pages. "
+                     "A *guess from sense* is not read from the signs and is never the reading.\n")
         G.append("| line | word | class | p | review | alternatives | optical | parallels | dictionary |")
         G.append("|---|---|---|---|---|---|---|---|---|")
         for lid, pr in props.items():
@@ -306,10 +352,13 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
                 par, n_par = bank.parallels(core, page) if bank else ([], 0)
                 ref = ruess_ref(core, ridx)[0] if ridx else ""
                 alts = ", ".join(f"{cased(a)} {q:.2f}" for a, q in w["alts"][:3])
+                if w.get("guess"):
+                    alts += (", " if alts else "") + f"guess from sense: {cased(w['guess'][0])}"
+                opt = w.get("source") or f"{w['support']:.2f}"
                 rv = w.get("review") or ""
                 if rv and w.get("review_better"):          # the reader found the outlines of another candidate closer to the ink
                     rv += f" (closer: {cased(w['review_better'])})"
-                G.append(f"| l{lid:02d} | {cased(core)} | {w['cls']} | {w['p']:.2f} | {rv} | {alts} | {w['support']:.2f} | "
+                G.append(f"| l{lid:02d} | {cased(core)} | {w['cls']} | {w['p']:.2f} | {rv} | {alts} | {opt} | "
                          f"{', '.join('`' + x[10:] + '`' for x in par)}{f' ({n_par} in all)' if n_par > len(par) else ''} | {ref} |")
         G.append("")
     # evidence for the expert transcription

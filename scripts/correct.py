@@ -93,12 +93,37 @@ def raw_with_alternatives(lp, lo=0.6, alt=0.15, ins=0.35):
     return "".join(out)
 
 
+ROOT = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+squeeze = lambda t: re.sub(r"\s+([.,;:!?)])", r"\1", t).strip()
+
+
+def row_block(l, fields=("raw", "first", "alts"), n_alts=8, raw_alt=None):
+    """Lines of a page file for one row: its raw reading, first reading and the other distinct readings among
+    its 20; or the note that the recogniser has no reading.  Returns (lines, row was read)."""
+    first, row = l.get("lm_text"), int(l["line"])
+    if first is None or not (l.get("nbest") or first.strip()):
+        return [f"row {row:02d}   [not read by the recogniser: no text line]", ""], False
+    alts, seen = [], {squeeze(first)}
+    for nb in l.get("nbest") or []:
+        t = squeeze(nb["text"])
+        if t not in seen:
+            seen.add(t); alts.append(nb["text"])
+    out = [f"row {row:02d}"]
+    if "raw" in fields:
+        out.append(f"  raw   : {l.get('greedy', '')}")
+    if raw_alt is not None and raw_alt != l.get("greedy", ""):
+        out.append(f"  raw*  : {raw_alt}")
+    if "first" in fields:
+        out.append(f"  first : {first}")
+    out += [f"  alt {k:<2d}: {t}" for k, t in enumerate(alts[:n_alts] if "alts" in fields else [], 2)]
+    return out + [""], True
+
+
 def make(a):
     """One file per page of the fold: every row the recogniser read, in order, with its raw reading, first reading
     and the other distinct readings among its 20."""
     import cv
     os.makedirs(a.out, exist_ok=True)
-    squeeze = lambda t: re.sub(r"\s+([.,;:!?)])", r"\1", t).strip()
     fields = set(a.fields.split(","))            # ablations: what the corrector is shown
     lp = {}
     if "rawalt" in fields:
@@ -118,37 +143,130 @@ def make(a):
         assert d["blind"], f"page {p} was not read blind"
         out = [f"PAGE {p:03d}", ""]
         for l in d["lines"]:
-            first = l.get("lm_text")
             if (p, int(l["line"])) in known:
                 out += [f"row {int(l['line']):02d}", f"  known : {known[(p, int(l['line']))]}", ""]
                 continue
-            if first is None or not (l.get("nbest") or first.strip()):
-                out += [f"row {int(l['line']):02d}   [not read by the recogniser: no text line]", ""]
-                continue
-            alts, seen = [], {squeeze(first)}
-            for nb in l.get("nbest") or []:
-                t = squeeze(nb["text"])
-                if t not in seen:
-                    seen.add(t); alts.append(nb["text"])
-            out.append(f"row {int(l['line']):02d}")
-            if "raw" in fields:
-                out.append(f"  raw   : {l.get('greedy', '')}")
-            if "rawalt" in fields and (p, int(l["line"])) in lp:
-                t = raw_with_alternatives(lp[(p, int(l["line"]))])
-                if t != l.get("greedy", ""):
-                    out.append(f"  raw*  : {t}")
-            if "first" in fields:
-                out.append(f"  first : {first}")
-            for k, t in enumerate(alts[: a.alts] if "alts" in fields else [], 2):
-                out.append(f"  alt {k:<2d}: {t}")
-            out.append("")
-            n_rows += 1
+            ra = raw_with_alternatives(lp[(p, int(l["line"]))]) if "rawalt" in fields and (p, int(l["line"])) in lp else None
+            block, read = row_block(l, fields, a.alts, ra)
+            out += block
+            n_rows += read
         open(f"{a.out}/p{p:03d}.txt", "w", encoding="utf-8").write("\n".join(out))
         n_pages += 1
     if a.replay:
         json.dump(gaps, open(f"{a.out.rstrip('/')}.gaps.json", "w"))
         print(f"replay {a.replay}: {len(known)} rows shown with their transcription, {len(gaps)} scored rows left to read")
     print(f"fold {a.fold}: {n_pages} pages, {n_rows} rows with readings ->", a.out)
+
+
+def reading_pages(folder, pages="all"):
+    """[(page number, reading file)] of a readings folder"""
+    want = None if pages == "all" else {int(x) for x in pages.split(",")}
+    got = [(int(re.search(r"p(\d+)\.json", f).group(1)), f) for f in sorted(glob.glob(f"{folder}/p*.json"))]
+    return [(p, f) for p, f in got if want is None or p in want]
+
+
+def page_file(d, page, known=False, n_alts=8):
+    """Text of the page file of a reading (src/htr/read_pages.py).  With `known`, the rows the editors transcribed
+    are shown with their transcription instead of the recogniser's reading; that needs a reading that is not blind
+    (a blind reading is the test of the method: its transcription must not reach the corrector).
+    Returns (text, rows to read, rows known)."""
+    assert not (known and d.get("blind")), "a blind reading must not show transcribed rows"
+    out, n, k = [f"PAGE {page:03d}", ""], 0, 0
+    for l in d["lines"]:
+        if known and l.get("spec") == "T" and (l.get("text") or "").strip():
+            out += [f"row {int(l['line']):02d}", f"  known : {l['text']}", ""]
+            k += 1
+            continue
+        block, read = row_block(l, n_alts=n_alts)
+        out += block
+        n += read
+    return "\n".join(out), n, k
+
+
+def pages(a):
+    """Page files for the corrector from a readings folder (any model, any pages)."""
+    os.makedirs(a.out, exist_ok=True)
+    n = k = 0
+    got = reading_pages(a.readings, a.pages)
+    for p, f in got:
+        text, dn, dk = page_file(json.load(open(f, encoding="utf-8")), p, a.known, a.alts)
+        open(f"{a.out}/p{p:03d}.txt", "w", encoding="utf-8").write(text)
+        n += dn; k += dk
+    print(f"{len(got)} pages, {n} rows to read, {k} rows shown with their transcription ->", a.out)
+
+
+def category_p(cal, cat):
+    """Probability that a token of this category is right: its smoothed cell, else its kind, else the average."""
+    c = cal["categories"].get(cat)
+    return float(c["p"] if c else cal["kinds"].get(cat.split()[0], cal["overall"]))
+
+
+def corrected_line(l, v, cal, page_seen=True):
+    """The `corrected` entry of a reading line: the corrector's text with, per token, where it comes from and the
+    calibrated probability that it is right (config/corrector_calibration.json).
+    l: line of a reading; v: the corrector's answer for the row (None: it left the row as it was).
+    Returns None for a line without reading."""
+    from htr.charset import normalize
+    first = (l.get("lm_text") or "").split()
+    if not first:
+        return None
+    clean = lambda t: " ".join(normalize(t).split())
+    v = v or {}
+    cf = l.get("confusion") or []
+    aligned = len(cf) == len(first)
+    conf = [c[1] for c in cf] if aligned else None
+    decl = [(normalize(str(c.get("to") or "")).split(), c.get("kind") or "?", c.get("sure")) for c in v.get("changes") or []]
+
+    def words(field, table):
+        final = clean(v.get(field) or v.get("strict") or " ".join(first)).split()
+        marks = word_marks(first, conf, final, decl)
+        f2i = {j: i for i, j in pairs(first, final) if j is not None}
+        out = []
+        for j, (tok, cat, was) in enumerate(marks):
+            w = dict(tok=tok, cat=cat, p=round(category_p(table, cat), 4))
+            if cat.startswith("kept"):
+                i = f2i.get(j)
+                if aligned and i is not None:
+                    w["alts"] = [[x, round(float(q), 4)] for x, q in (cf[i][2] or [])[:4]]
+            elif was is not None:
+                w["first"] = was
+            out.append(w)
+        return final, out
+
+    final, ws = words("strict", cal["strict"])
+    out = dict(text=" ".join(final), words=ws, changed=bool(v.get("changes")) or final != first)
+    best, wb = words("best", cal.get("best") or cal["strict"])
+    if best != final:                              # conjectures: offered as guesses, never as the reading
+        out["best"] = " ".join(best)
+        s2b = {i: j for i, j in pairs(final, best) if i is not None}
+        for i, w in enumerate(ws):
+            j = s2b.get(i)
+            if j is not None and best[j] != w["tok"]:
+                w["guess"] = [best[j], wb[j]["p"]]
+    return out
+
+
+def apply(a):
+    """Readings with the corrector's result: a copy of the readings folder in which every line of a page the
+    corrector has answered carries `corrected` (see corrected_line).  src/edition/machine.py reads it."""
+    cal = json.load(open(a.cal))
+    ans, bad = load_answers(a.dirs)
+    assert not bad, "unreadable answer files"
+    seen = {int(re.search(r"p(\d+)\.json", f).group(1)) for d in a.dirs for f in glob.glob(f"{d}/p*.json")}
+    os.makedirs(a.out, exist_ok=True)
+    n_pages = n_lines = n_changed = 0
+    for p, f in reading_pages(a.readings, a.pages):
+        d = json.load(open(f, encoding="utf-8"))
+        if p in seen:
+            for l in d["lines"]:
+                c = corrected_line(l, ans.get((p, int(l["line"]))), cal)
+                if c is not None:
+                    l["corrected"] = c
+                    n_lines += 1; n_changed += c["changed"]
+            d["corrector"] = dict(answers=[os.path.relpath(x, ROOT) if x.startswith(ROOT) else x for x in a.dirs], calibration=os.path.relpath(a.cal, ROOT) if a.cal.startswith(ROOT) else a.cal)
+            n_pages += 1
+        json.dump(d, open(f"{a.out}/p{p:03d}.json", "w", encoding="utf-8"), ensure_ascii=False)
+    print(f"{n_pages} pages with answers, {n_lines} lines carry the corrector's reading, {n_changed} of them changed ->", a.out)
 
 
 def examples(a):
@@ -411,7 +529,11 @@ if __name__ == "__main__":
     s = sub.add_parser("score"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("label"); s.add_argument("dirs", nargs="+"); s.add_argument("--out")
     s.add_argument("--only", help="JSON list of [page, row]: score these rows only")
     s = sub.add_parser("changes"); s.add_argument("score"); s.add_argument("dirs", nargs="+")
+    s = sub.add_parser("pages"); s.add_argument("readings"); s.add_argument("out"); s.add_argument("--pages", default="all"); s.add_argument("--alts", type=int, default=8)
+    s.add_argument("--known", action="store_true", help="show transcribed rows with their transcription (never for a blind reading)")
+    s = sub.add_parser("apply"); s.add_argument("readings"); s.add_argument("out"); s.add_argument("dirs", nargs="+"); s.add_argument("--pages", default="all")
+    s.add_argument("--cal", default=f"{ROOT}/config/corrector_calibration.json")
     s = sub.add_parser("calibrate"); s.add_argument("arm"); s.add_argument("dirs", nargs="+", help="answer folders; {fold} is replaced by the fold number")
     s.add_argument("--folds", default="0,1,2"); s.add_argument("--field", default="strict"); s.add_argument("--out")
     a = ap.parse_args()
-    dict(make=make, examples=examples, score=score, changes=changes, calibrate=calibrate)[a.cmd](a)
+    dict(make=make, examples=examples, score=score, changes=changes, calibrate=calibrate, pages=pages, apply=apply)[a.cmd](a)

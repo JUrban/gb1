@@ -258,6 +258,47 @@ def test_second_pass_and_calibration_tools():
     assert wm == [("die", "kept p95+", "die"), ("mengen", "raw s75-89", "dinge"), ("sind", "kept p<50", "sind"), ("hier", "undeclared s?", None)]
 
 
+def test_corrector_in_the_edition():
+    """scripts/correct.py pages / apply and src/edition/machine.py: page files from any reading (transcribed rows
+    are shown only when the reading is not blind), the corrector's answer written into a reading line, and the
+    edition's words and markup made from it."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    import correct
+    from edition import machine
+    L = [dict(line=1, spec="T", text="die menge ist leer", lm_text="die menge ist leer", greedy="die menge ist ler", nbest=[dict(text="die menge ist leer")]),
+         dict(line=2, spec="U", text="", lm_text="die dinge sind", greedy="di mnge sind", nbest=[dict(text="die dinge sind"), dict(text="die menge sind")],
+              confusion=[["die", 0.99, [["der", 0.01]]], ["dinge", 0.6, [["menge", 0.3]]], ["sind", 0.4, [["∅", 0.2], ["und", 0.3]]]]),
+         dict(line=3, spec="F", text="", lm_text=None)]
+    text, n, k = correct.page_file(dict(blind=False, lines=L), 7, known=True)
+    assert (n, k) == (1, 1) and "row 01\n  known : die menge ist leer" in text and "  raw   : di mnge sind" in text
+    assert "  alt 2 : die menge sind" in text and "row 03   [not read by the recogniser" in text
+    text, n, k = correct.page_file(dict(blind=True, lines=L), 7)
+    assert (n, k) == (2, 0) and "known" not in text and "  raw   : die menge ist ler" in text       # blind: the reading, never the truth
+    try:
+        correct.page_file(dict(blind=True, lines=L), 7, known=True)
+        raise RuntimeError("a blind reading showed its transcription")
+    except AssertionError:
+        pass
+    cell = lambda p: dict(n=10, right=5, p=p)
+    table = dict(overall=0.8, kinds=dict(kept=0.85, raw=0.7, conjecture=0.4),
+                 categories={"kept p95+": cell(0.93), "kept p<50": cell(0.45), "raw s75-89": cell(0.68)})
+    cal = dict(strict=table, best=dict(table, categories=dict(table["categories"], **{"conjecture s<50": cell(0.35)})))
+    assert correct.category_p(table, "raw s75-89") == 0.68 and correct.category_p(table, "raw s?") == 0.7 and correct.category_p(table, "new x") == 0.8
+    ans = dict(strict="die mengen sind", best="die mengen sind hier",
+               changes=[dict(to="mengen", kind="raw", sure=80), {"from": "", "to": "hier", "kind": "conjecture", "sure": 40}])
+    c = correct.corrected_line(L[1], ans, cal)
+    assert c["text"] == "die mengen sind" and c["best"] == "die mengen sind hier" and c["changed"]
+    assert [(w["tok"], w["cat"], w["p"]) for w in c["words"]] == [("die", "kept p95+", 0.93), ("mengen", "raw s75-89", 0.68), ("sind", "kept p<50", 0.45)]
+    assert c["words"][1]["first"] == "dinge" and "alts" not in c["words"][1] and c["words"][0]["alts"] == [["der", 0.01]]
+    same = correct.corrected_line(L[1], None, cal)
+    assert same["text"] == "die dinge sind" and not same["changed"] and "best" not in same and correct.corrected_line(L[2], None, cal) is None
+    ws = machine.words_of(dict(L[1], corrected=c))
+    assert [(w["tok"], w["cls"]) for w in ws] == [("die", "H"), ("mengen", "M"), ("sind", "L")]
+    assert ws[1]["alts"] == [("dinge", machine.SPOILED)] and ws[2]["alts"] == [("und", 0.3)] and abs(ws[2]["drop"] - 0.2) < 1e-9
+    assert machine.markup(ws) == "die mengen [sind?]" and ws[1]["source"] == "raw s75-89"
+    assert "(or: dinge 0.08)" in machine.alternatives(ws)
+
+
 def test_corrector_tools():
     """scripts/correct.py and correct_api.py: alignment, letter alternatives from frame posteriors, grouping of
     page files, and the conversion of a model reply into answer files."""
