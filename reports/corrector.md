@@ -15,7 +15,7 @@ manuscript), cross-validated on three folds: 540 lines, 3,247 tokens, each read 
 its page. Word error 29.29 % (951 errors).
 
 * Words never seen in the fold's training pages (475 tokens) are right in 43 %, words seen ten times or
-  more in 88 %. Inside never-seen words the raw letter reading has 34 % letter errors, inside frequent
+  more in 89 %. Inside never-seen words the raw letter reading has 34 % letter errors, inside frequent
   words 13 %: the network reads known word shapes better than signs.
 * But the raw reading (the network's letters, no dictionary) still shows most unknown words in a garbled,
   recognisable form: *ertatet* for verbreitet, *poltornizche distench* for platonische distanz,
@@ -116,7 +116,7 @@ formula mark stands); the rest is words where the raw reading is too poor for a 
 
 ## Cost and how to run
 
-An agent used 81,000 to 125,000 tokens for 7 to 11 pages, about 10,000 to 12,000 per page: roughly 1.3 to
+An agent used 81,000 to 129,000 tokens for 7 to 11 pages, about 10,000 to 12,000 per page: roughly 1.3 to
 1.5 million tokens for the 125 pages. As plain API calls (`scripts/correct_api.py`, not yet run: no
 credentials on this machine) a page is about 3,500 tokens of input and 1,000 to 3,000 of output including
 reasoning; at the list prices of 10 Dec 2026 (Opus 5.6: $4 / $20 per million tokens in / out; Sonnet 5.6:

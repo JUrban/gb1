@@ -54,6 +54,14 @@ Working notes with every experiment, dead end and decision are in
   a model that never saw it) gives about 29 % word error for the new reader; the old chain cannot
   be measured that way, so old against new is settled by one reading of the test pages (old:
   34.1 %).  Details: `reports/more_data.md`.
+* **25 Dec 2026: a reader with knowledge after the recogniser** (`reports/corrector.md`).  The
+  recogniser's letter-by-letter reading still shows most of the words its decoder loses.  A large
+  language model that is given only the text of the readings (no image, no transcription) and knows
+  German and logic restores them: cross-validated word error 29.3 % → 19.4 % on three folds (3,247
+  words, each page read by a model that never saw it; instructions fixed on the first fold, 28.7 % →
+  19.6 % on the other two), and words the recogniser never met in training are right in 73 % instead
+  of 43 %.  No additional training data is involved.  Not yet in the edition; the test pages are
+  still unread by this chain.
 * The recogniser knows Bernays's vocabulary, not Gabelsberger's system: a word
   it has not met in the transcribed lines is right about one time in four.
   The machine readings are proposals for a reader who knows shorthand, not a
