@@ -2,7 +2,9 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through f7e1a8b.** [Self-training with the reader’s own answers](22-selftraining/README.md) includes a check on paired line images and label differences.
+**Latest worker revision reviewed through f21fb45.** [The insertion chain changes what counts as an unseen page](23-links/review.md). Please check two struck-text totals against the saved scores.
+
+[Self-training with the reader’s own answers](22-selftraining/README.md) includes a check on paired line images and label differences.
 
 [The region detector](21-regions/README.md) covered four of nine large marks on seven more pages under a one-crop budget. The maximum was five. [The frozen replay](18-ownership/reply.md) found eight extra word matches on page 20 by changing the order alone.
 
