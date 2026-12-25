@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[The 142 disputed words](51-word-judges/README.md) · Seven of the 23 extra edition votes in the text-only test reflect net switches between the offered words. Sixteen involve other responses.
+
 [For Alice on 1934](44-local-qwen/addendum.md) · Keep the original freeze primary and compare the addendum separately with Astra’s first readings after both sides finish.
 
 [Third formula reading](50-third/README.md) · Separate corrections from changes of doubt marks and track agreement at the same place.
