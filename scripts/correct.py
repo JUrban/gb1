@@ -6,7 +6,8 @@ row of a page, the raw reading, the first reading and the other readings, it res
 a1, Opus from text alone: word error 29.3 % -> 19.4 %, never-seen words read right 43 % -> 73 %;
 notes/NOTEBOOK.md, 25 Dec 2026).
 
-    correct.py make ARM FOLD OUT_DIR [--alts 8]           page files for the corrector (nothing of the transcription)
+    correct.py make ARM FOLD OUT_DIR [--alts 8] [--fields raw,first,alts]   page files for the corrector (nothing of the transcription)
+    correct.py examples ARM FOLD OUT.md [--n 120]         worked examples from the other folds (raw, first, true)
     correct.py score ARM FOLD LABEL ANSWERS... [--out F]  word errors of the answers, optical gate, unseen words
     correct.py changes SCORE.json ANSWERS...              how often each declared kind of change was right
 
@@ -57,12 +58,51 @@ def load_answers(dirs):
     return ans, bad
 
 
+def raw_with_alternatives(lp, lo=0.6, alt=0.15, ins=0.35):
+    """The letter-by-letter reading with the network's hesitations: [a|b] where the letter a was weak and b its
+    rival, a? where a weak letter has no rival (it may not be there), (b) where no letter was written but b nearly was."""
+    import numpy as np
+    from htr.charset import ITOS
+    sym = lambda j: "_" if ITOS[j] == " " else ITOS[j]
+    P = np.exp(np.asarray(lp)); am = P.argmax(1); T = len(am)
+    runs, t = [], 0
+    while t < T:
+        t0 = t
+        while t < T and am[t] == am[t0]:
+            t += 1
+        runs.append((int(am[t0]), t0, t))
+    letters = [c for c, _, _ in runs if c]
+    out, k = [], 0
+    for c, t0, t1 in runs:
+        seg = P[t0:t1]
+        if c == 0:
+            q = seg[:, 1:].max(0); j = int(q.argmax()) + 1
+            prev, nxt = (letters[k - 1] if k else 0), (letters[k] if k < len(letters) else 0)
+            if q.max() > ins and j not in (prev, nxt) and ITOS[j] != " ":
+                out.append(f"({sym(j)})")
+            continue
+        k += 1
+        q = seg.max(0).copy(); conf = q[c]; q[c] = 0; q[0] = 0; j = int(q.argmax())
+        if conf < lo and q[j] > alt:
+            out.append(f"[{sym(c)}|{sym(j)}]")
+        elif conf < lo and ITOS[c] != " ":
+            out.append(ITOS[c] + "?")
+        else:
+            out.append(ITOS[c])
+    return "".join(out)
+
+
 def make(a):
     """One file per page of the fold: every row the recogniser read, in order, with its raw reading, first reading
     and the other distinct readings among its 20."""
     import cv
     os.makedirs(a.out, exist_ok=True)
     squeeze = lambda t: re.sub(r"\s+([.,;:!?)])", r"\1", t).strip()
+    fields = set(a.fields.split(","))            # ablations: what the corrector is shown
+    lp = {}
+    if "rawalt" in fields:
+        lpf = f"/project/data/cv/_lp/{a.arm.split('_')[0]}_f{a.fold}.full-v1.pkl"
+        lp = {(r["page"], int(r["line"])): r["lp"] for r in pickle.load(open(lpf, "rb"))["rows"]}
     n_rows = n_pages = 0
     for p in cv.fold(a.fold):
         d = json.load(open(f"/project/data/cv/{a.arm}/p{p:03d}.json"))
@@ -79,15 +119,46 @@ def make(a):
                 if t not in seen:
                     seen.add(t); alts.append(nb["text"])
             out.append(f"row {int(l['line']):02d}")
-            out.append(f"  raw   : {l.get('greedy', '')}")
-            out.append(f"  first : {first}")
-            for k, t in enumerate(alts[: a.alts], 2):
+            if "raw" in fields:
+                out.append(f"  raw   : {l.get('greedy', '')}")
+            if "rawalt" in fields and (p, int(l["line"])) in lp:
+                t = raw_with_alternatives(lp[(p, int(l["line"]))])
+                if t != l.get("greedy", ""):
+                    out.append(f"  raw*  : {t}")
+            if "first" in fields:
+                out.append(f"  first : {first}")
+            for k, t in enumerate(alts[: a.alts] if "alts" in fields else [], 2):
                 out.append(f"  alt {k:<2d}: {t}")
             out.append("")
             n_rows += 1
         open(f"{a.out}/p{p:03d}.txt", "w", encoding="utf-8").write("\n".join(out))
         n_pages += 1
     print(f"fold {a.fold}: {n_pages} pages, {n_rows} rows with readings ->", a.out)
+
+
+def examples(a):
+    """Worked examples for the corrector: rows of OTHER pages (the other folds, read blind by their own fold models)
+    with the recogniser's readings and what the transcription has.  Nothing of the fold itself."""
+    import random
+    import cv
+    L = cv.arm_lines(a.arm)
+    rows = []
+    for k, (_, lines) in L.items():
+        if k == a.fold:
+            continue
+        for key, r in sorted(lines.items()):
+            assert key[0] not in cv.fold(a.fold)
+            if r.get("lm_text") is not None and r.get("greedy") is not None:
+                rows.append((key, r))
+    random.Random(a.seed).shuffle(rows)
+    rows = sorted(rows[: a.n], key=lambda x: (x[0][0], int(x[0][1])))
+    out = ["# Examples from other pages of the same manuscript", "",
+           "Each example is one row: the recogniser's `raw` and `first` reading, and `true`: what the editors'",
+           "transcription has for that row.  The rows are a random sample; they are not consecutive.", ""]
+    for key, r in rows:
+        out += [f"  raw   : {r['greedy']}", f"  first : {r['lm_text']}", f"  true  : {r['text']}", ""]
+    open(a.out, "w", encoding="utf-8").write("\n".join(out))
+    print(f"{len(rows)} example rows from folds {sorted(k for k in L if k != a.fold)} ->", a.out)
 
 
 def score(a):
@@ -219,7 +290,10 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("make"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("out"); s.add_argument("--alts", type=int, default=8)
+    s.add_argument("--fields", default="raw,first,alts", help="what each row shows : any of raw,rawalt,first,alts")
+    s = sub.add_parser("examples"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("out")
+    s.add_argument("--n", type=int, default=120); s.add_argument("--seed", type=int, default=0)
     s = sub.add_parser("score"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("label"); s.add_argument("dirs", nargs="+"); s.add_argument("--out")
     s = sub.add_parser("changes"); s.add_argument("score"); s.add_argument("dirs", nargs="+")
     a = ap.parse_args()
-    dict(make=make, score=score, changes=changes)[a.cmd](a)
+    dict(make=make, examples=examples, score=score, changes=changes)[a.cmd](a)

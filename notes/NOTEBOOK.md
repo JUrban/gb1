@@ -2716,3 +2716,51 @@ figures are too high.
 
 **Exam, cheaper readers with the sheets:** Sonnet 88.9 % (unseen and decoder wrong: 90.0 %), Haiku
 56.7 % (45.0 %); Opus 94.4 % (95.0 %), Opus from text 81.1 % (82.5 %).
+
+## Where the corrector's information comes from; what is left (25 Dec, 00:50)
+
+**Ablation (Sonnet, fold 0, 1,076 tokens; A1 first reading 327 = 30.39 %).** Same readers, same pages,
+the page files reduced (`correct.py make --fields`), instructions adapted to what is shown.
+
+| the corrector sees | strict | best | never-seen words right (strict / best) | lines better / worse |
+|---|---|---|---|---|
+| raw + first + alternatives (v1) | 234 = 21.75 % | 219 = 20.35 % | 71.3 / 75.3 % | 58 / 7 |
+| raw reading only | 247 = 22.96 % | 237 = 22.03 % | 74.1 / 77.0 % | 64 / 26 |
+| first + alternatives, no raw | 288 = 26.77 % | 256 = 23.79 % | 53.4 / 63.8 % | 33 / 6 |
+
+The letter-level reading carries almost all of it. With the raw reading alone - no word list, no
+language model, no decoder - a reader with knowledge gets 23.0 %, far below the decoder's own 30.4 %,
+and reads more never-seen words right than with everything. What the decoder adds is safety on common
+words (lines made worse: 26 without it, 7 with it). Without the raw reading the corrector has only
+the sense: 26.8 % strict. So the division of labour that works is: the network reads letters, knowledge
+makes words. The decoder with its word list was the weak link, not the network. (One run per cell;
+run-to-run noise not yet measured.)
+
+**Can the ink check a correction?** Two candidates, both weak (Opus, fold 0, 191 changed words):
+the fold model's CTC score of the new row (above: harmful as a gate), and agreement of the new word
+with the raw reading at its place (letter distance, also on the consonant skeleton): AUC 0.46-0.60 for
+"the change is right"; the corrector's own stated certainty: 0.63. Changes nearer to raw than the word
+they replace are right in 80 % (66 cases), farther ones in 60 % (93): the corrector is often right
+exactly where raw is garbled (ertatet -> verbreitet). For the edition: certainty and kind of change are
+the marks; A1's word stays as the alternative.
+
+**Is the true word optically findable in the whole lexicon?** (`S/judge/lex_rank.py`, folds 0+1, 1,873
+reference words with spans from the forced alignment of the reference - an upper bound, a blind reader does
+not know the limits; CTC score of all 64,418 lexicon words on those frames, no language model.)
+True word at rank 1 / <=10 / <=100: all words 73.4 / 88.2 / 93.2 %; words the decoder got wrong (411)
+15.6 / 50.6 / 69.6 %; never-seen and wrong (171): in the lexicon 86.5 %, rank 15.6->16.4 / 48.0 /
+67.8 %. So for half of the misses the right word is not among the ten optically best even with
+perfect word limits: optical candidate lists are a weaker proposer than the corrector (which restores
+about half of the missed never-seen words from the raw text alone and needs no limits).
+
+**What is left after correction (Opus strict, folds 0-2: 630 errors).** By reference token:
+never-seen words 142 wrong of 475 (29.9 %; before 59.4 %) = 22.5 % of the errors; seen 1-9 times
+186 of 1,018 (18.3 %; before 26.7 %) = 29.5 %; seen 10+ 122 of 1,359 (9.0 %; before 12.4 %) = 19.4 %;
+formula marks 29 of 276; tokens of digits or punctuation only 77 of 119 wrong (64.7 %, unchanged) =
+12.2 %; inserted tokens 74 (before 115) = 11.7 %. In 55 word errors only the attached punctuation
+differs. So a quarter of what remains is convention (numbers, punctuation, quotation marks, where a
+formula mark stands), which examples of the transcription should teach, and the rest is words where
+the raw reading is too poor (dasjenige <- das, scheitert <- zeigt, vorlesungen <- handeln).
+
+Next, on fold 0 with Sonnet (2 x 2): 120 worked examples from the other folds (raw, first, true), and
+the raw reading with the network's letter alternatives marked (`raw*`, from the frame posteriors).
