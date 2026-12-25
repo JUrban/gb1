@@ -8382,3 +8382,44 @@ grammar without ink (1927 endings), and a finished transcription (1929/30: at mo
 Adviser's cc79e0f read: their reconstruction gives the same 361 words (97, 70, 117, 77) and the same ten
 edits between the two orders of page 53; their table puts the archived image reader at 32 and Qwen 2048
 at 45 of 361 in the transcription's order, against 29 here before the layout step. Nothing to add.
+
+### 25 Dec 2026, 20:39: where the formulas go wrong (length, not certainty); H12 registered
+
+Sums with no new reader (`S/h2/fcal.py`): formulas the collators typed, against the key, by the
+collator's certainty and by length in symbols.
+
+| | held-back 1927 blocks | eight 1929/30 pages (H10) |
+|---|---|---|
+| certainty 95+ | 4 of 6 | 35 of 44 |
+| 90 to 94 | 99 of 111 (89 %) | 35 of 44 (80 %) |
+| 80 to 89 | 17 of 23 (74 %) | 13 of 16 (81 %) |
+| 60 to 79 | 1 of 1 | 0 of 3 |
+| 1 to 3 symbols | 69 of 74 (93 %) | 41 of 42 (98 %) |
+| 4 to 10 symbols | 47 of 55 (85 %) | 27 of 37 (73 %) |
+| 11 or more symbols | **5 of 12 (42 %)** | **15 of 28 (54 %)** |
+
+(The 1929/30 column counts against the transcription as typed; six of its misses are fragments and three
+a bracket the transcription lacks, see the H10 entry.) The collator's certainty says little; the length
+says most. The 92 published pages hold 1,318 formulas: 612 short, 390 of 4 to 10 symbols, 215 of 11 to 20
+and 101 longer: **316 long formulas on 54 pages, of which by these rates about half are wrong in at least
+one symbol.** The edition prints them plain from certainty 80. This is its largest countable defect that
+a reader could still reduce.
+
+**H12 (registered before the run): a second, independent reading of the formulas.** *Question:* does
+agreement between two independent readings tell right formulas from wrong ones, and does the second
+reader repair any? *Material:* the eight 1929/30 pages of H10 (the key has 107 formulas the first
+collators read; I may look at all of them). *Readers:* the packet exactly as the first collators had it,
+without their answers, with an added sheet "formulas only" (type every formula, count brackets as they
+stand, compare each capital with the notation sheets); four Opus agents and, separately, four Sonnet
+agents (a cheaper reader of another kind). About 0.6M tokens. *Measure:* for each formula of the key:
+first reader exact, second exact, the two identical after normalisation; by length class; every
+disagreement looked at against the photograph's transcription to see which are the key's typing.
+*Expectation:* Opus agrees with the first reader at 90 % of short formulas, 70 % of the middle ones,
+half of the long ones; agreed long formulas are right at 75 % or more (all long ones: 54 %), disagreed ones
+at 30 % or less; Sonnet agrees less by ten points and is itself less often right. *Rule:* if, for
+formulas of four or more symbols, the agreed ones are right as written at 90 % or more and the disagreed
+ones at 60 % or less, the second reading is run on the 54 pages of the edition that have long formulas
+(with Sonnet if its agreement separates as well as Opus's), agreed formulas stay plain, disagreed ones get
+the doubt mark and both readings in the page's table, and a third look with both candidates is tried on
+the pilot's disagreements first. If agreement does not separate, the README gets the rates by length and
+no run is made.
