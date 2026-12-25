@@ -1,0 +1,420 @@
+{
+  "top20": [
+    {
+      "rank": 1,
+      "key": [
+        84,
+        8
+      ],
+      "component": 88,
+      "box": [
+        1278,
+        983,
+        1336,
+        1061
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 2,
+      "key": [
+        88,
+        17
+      ],
+      "component": 248,
+      "box": [
+        1042,
+        2666,
+        1118,
+        2764
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 3,
+      "key": [
+        88,
+        11
+      ],
+      "component": 150,
+      "box": [
+        1126,
+        1762,
+        1196,
+        1860
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 4,
+      "key": [
+        3,
+        4
+      ],
+      "component": 29,
+      "box": [
+        777,
+        517,
+        851,
+        618
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 5,
+      "key": [
+        84,
+        7
+      ],
+      "component": 71,
+      "box": [
+        588,
+        842,
+        642,
+        924
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 6,
+      "key": [
+        92,
+        12
+      ],
+      "component": 142,
+      "box": [
+        864,
+        1595,
+        917,
+        1674
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 7,
+      "key": [
+        88,
+        8
+      ],
+      "component": 111,
+      "box": [
+        138,
+        1388,
+        202,
+        1497
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 8,
+      "key": [
+        84,
+        17
+      ],
+      "component": 274,
+      "box": [
+        1242,
+        2400,
+        1311,
+        2492
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 9,
+      "key": [
+        51,
+        19
+      ],
+      "component": 144,
+      "box": [
+        631,
+        1531,
+        687,
+        1611
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 10,
+      "key": [
+        94,
+        9
+      ],
+      "component": 103,
+      "box": [
+        1328,
+        1084,
+        1389,
+        1176
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 11,
+      "key": [
+        84,
+        10
+      ],
+      "component": 139,
+      "box": [
+        1564,
+        1344,
+        1636,
+        1428
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 12,
+      "key": [
+        51,
+        28
+      ],
+      "component": 299,
+      "box": [
+        976,
+        2630,
+        1053,
+        2724
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 13,
+      "key": [
+        89,
+        16
+      ],
+      "component": 259,
+      "box": [
+        1048,
+        2129,
+        1113,
+        2217
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 14,
+      "key": [
+        103,
+        7
+      ],
+      "component": 56,
+      "box": [
+        447,
+        793,
+        475,
+        801
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 15,
+      "key": [
+        84,
+        11
+      ],
+      "component": 147,
+      "box": [
+        1133,
+        1462,
+        1183,
+        1509
+      ],
+      "win": true,
+      "matching_indices": [
+        7
+      ]
+    },
+    {
+      "rank": 16,
+      "key": [
+        114,
+        5
+      ],
+      "component": 55,
+      "box": [
+        427,
+        756,
+        499,
+        873
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 17,
+      "key": [
+        47,
+        3
+      ],
+      "component": 51,
+      "box": [
+        713,
+        479,
+        749,
+        487
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 18,
+      "key": [
+        60,
+        15
+      ],
+      "component": 179,
+      "box": [
+        1522,
+        1893,
+        1552,
+        1901
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 19,
+      "key": [
+        89,
+        18
+      ],
+      "component": 289,
+      "box": [
+        1364,
+        2444,
+        1431,
+        2535
+      ],
+      "win": false,
+      "matching_indices": []
+    },
+    {
+      "rank": 20,
+      "key": [
+        90,
+        2
+      ],
+      "component": 16,
+      "box": [
+        1278,
+        154,
+        1336,
+        248
+      ],
+      "win": false,
+      "matching_indices": []
+    }
+  ],
+  "wins": [
+    {
+      "rank": 15,
+      "key": [
+        84,
+        11
+      ],
+      "component": 147,
+      "box": [
+        1133,
+        1462,
+        1183,
+        1509
+      ],
+      "win": true,
+      "matching_indices": [
+        7
+      ]
+    },
+    {
+      "rank": 185,
+      "key": [
+        8,
+        4
+      ],
+      "component": 38,
+      "box": [
+        1871,
+        595,
+        1915,
+        691
+      ],
+      "win": true,
+      "matching_indices": [
+        10
+      ]
+    },
+    {
+      "rank": 229,
+      "key": [
+        51,
+        20
+      ],
+      "component": 168,
+      "box": [
+        799,
+        1705,
+        870,
+        1748
+      ],
+      "win": true,
+      "matching_indices": [
+        7
+      ]
+    },
+    {
+      "rank": 232,
+      "key": [
+        47,
+        1
+      ],
+      "component": 12,
+      "box": [
+        1276,
+        160,
+        1333,
+        180
+      ],
+      "win": true,
+      "matching_indices": [
+        9
+      ]
+    },
+    {
+      "rank": 301,
+      "key": [
+        112,
+        17
+      ],
+      "component": 196,
+      "box": [
+        1731,
+        2438,
+        1801,
+        2488
+      ],
+      "win": true,
+      "matching_indices": [
+        11
+      ]
+    }
+  ],
+  "narrow": 1,
+  "registered": 20
+}
