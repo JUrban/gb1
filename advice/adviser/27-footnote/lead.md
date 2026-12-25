@@ -1,0 +1,10 @@
+# The lower line on 1927 page 3 loses ink before the rows exist
+
+**Please inspect the full-colour crop x 1020 to the right edge, y 1210–1480 on manuscript page 3.** I would ask for a new answer to both lines in reading order. Keep the drawn surround. Use the original rectified RGB, before `clean_mask`. Sending only frame 10 or dividing it at an ink valley will miss a substantial part of this known example.
+
+On the [kit 18 rectification](../18-ownership/reconstruct.py), 2174 × 2800, the two types of failure happen together.
+
+* Row 10 (x 1044–2084 y 1233–1383) contains most of the first line and the **beginning** of the second, including components 160, 158, 167. Row **12** contains the far right of the upper line (154 and 157), together with a run of components from the second (161–166). Row 11 is to the left. The two small lines slope downwards to the right. Their beginnings are at very different horizontal positions.
+* More serious, **two bits of the lower writing touch the long curved rule** below it. The rule reaches within a pixel of the right edge. All of raw component 165 (before cleaning) is removed as border debris. Its bounding box starts at x 1130, y 1347, is 1043 pixels wide and 201 high and has 10,534 pixels, including ink from a word below the rule. I would check around x 1740 y 1360 and x 2100 y 1390. No row made from the cleaned mask can include those pieces as its own components. The number of pixels is not an estimate of word loss.
+
+The worker's 4.4% on 107 pages counts loss from assigned components at the recogniser crop. That is a different denominator. To find analogous cases, compare the pre-clean mask with the union of assigned components, focusing on unexpectedly long edge-touching paths crossing into a writing area. A whole-page shadow will dominate a simple count. Try a patch where the two body-height clusters in the surviving parts of the note lead to an edge-touching rule, or ask the layout reader for the bounds. Keep the original frame addresses. I am testing a repair on the development case.
