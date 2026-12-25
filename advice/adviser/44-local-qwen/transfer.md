@@ -165,3 +165,28 @@ python -B "$D/transfer_size.py" --pilot "$RUN" --source "$PRIVATE/optical" \
 
 The [independent comparison](paired-notebooks.md) remains closed.
 Do not infer model quality from a successfully prepared packet.
+
+### Watching an interrupted or active run
+
+After `inputs.json` appears, check the [status](transfer_status.py)
+without starting the reader or opening any text, including the optical
+draft. Supply the verified digest of the **optical** seal.
+
+```bash
+python -B "$D/transfer_status.py" --out "$PRIVATE/qwen" --digest "$OPTICAL_SEAL_SHA256"
+(cd "$D" && python -B -m unittest -q test_transfer_status)
+```
+
+The check reads settings, group decisions and the final seal if present.
+It lists filenames for requests and output layers. Pending groups have
+no decision yet. Retries count decisions that used the second allowance.
+Fallback counts are in target rows, so a failed group can contribute
+up to five. A cache entry can temporarily be unlinked between publishing
+a reply and recording its decision. A restart can leave one there too.
+Once sealed, all decisions and links must be present. The page count
+requires all three output filenames. Rerun after writes stop to obtain
+a consistent final inventory.
+
+This check cannot establish reading quality, detect altered answer
+bytes or replace offline replay and receipt verification. Its expected
+group and row totals come from the optical preflight above.
