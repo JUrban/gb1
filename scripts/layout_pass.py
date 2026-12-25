@@ -123,12 +123,13 @@ def present_run(pages, struck, moves):
     taken = {k: set() for k in toks}                              # positions moved away from a row
     ins = {}                                                      # (name, line) -> [(after position, sequence number, move)]
     whole = {}                                                    # row that leaves as a whole -> its move
+    used_marks = set()
     if moves:
         by_number = {}
         for P in pages:
             if P.get("number"):
                 by_number.setdefault(_digits(P["number"]), P)
-        used_marks = set(); seq = 0
+        seq = 0
         for P in pages:
             for e in P["rows"]:
                 src = (P["name"], e.get("row"))
@@ -168,6 +169,12 @@ def present_run(pages, struck, moves):
                     for r in mv["rows"]:
                         whole[r] = mv
                 ins.setdefault(tgt, []).append((after, seq, mv)); seq += 1
+
+    if moves:                                                     # a mark that no block answered: the record is incomplete there
+        for P in pages:
+            for i, m in enumerate(P["marks"]):
+                if (P["name"], i) not in used_marks:
+                    notes.append(f"{P['name']} row {m.get('row')}: a mark calls for text from page {m.get('from_page')}; no entry of that page supplies it")
 
     def keep(k, x):
         return struck == "mark" or x not in gone[k]

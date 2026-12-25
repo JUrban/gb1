@@ -84,6 +84,9 @@ def test_block_goes_to_its_mark_on_another_page():
     assert t["B"] == {0: "vor dem zeichen danach", 1: "ende zu s. 12 eins zwei"} and len(notes) == 1
     t, notes = lp.present_run([A], False, True)                 # the other page is not there: nothing moves
     assert t["A"][1] == "zu s. 12" and len(notes) == 1
+    B["marks"] = [dict(row=0, after_word=3, from_page="15", sure="sure")]
+    t, notes = lp.present_run([B], False, True)                 # a mark nobody answers is reported
+    assert len(notes) == 1 and "calls for text from page 15" in notes[0]
 
 
 def test_marked_keeps_struck_words_visible():
