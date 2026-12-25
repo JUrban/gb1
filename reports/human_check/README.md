@@ -1,12 +1,19 @@
 # A check that needs a reader of the script: thirty places, about half an hour
 
 **Why.**  On the pages of the 1927 notebook that have a transcription, the machine reading and the
-transcription differ at about one word in eight.  Blind judges (language-model readers shown both words
-without being told whose they are) say the ink is with the machine reading at five places in six
-(`reports/ms1927.md`, sections 2g and 2h).  Those judges read as the chain does, so they may share its
-mistakes; and the transcription of this notebook is a working draft, so it may simply be wrong there.
-No count made by a machine can tell these two apart.  Thirty answers from a person who reads
-Gabelsberger can.
+transcription differ at about one word in eight.  Whether the machine reading or the transcription (a
+working draft) is right at those places, no machine of ours can say; three kinds were tried (25 December,
+`reports/ms1927.md`, section 2h):
+
+* language-model judges shown the photograph, the typed row and both words chose the machine's word at five
+  places in six; but readers given the typed row and **no photograph** chose it even more often, so those
+  judges follow the sentence;
+* the recogniser the chain is built on prefers the chain's word by construction;
+* a recogniser that never saw this hand prefers whatever the outline looks like sign for sign, right or
+  wrong.
+
+So the chain's word error on this notebook is known only to lie between 1 and 13 words in a hundred.
+Thirty answers from a person who reads Gabelsberger would say where.
 
 **What is here.**  Thirty places from the development pages of the notebook (the writer's pages 1 to 10),
 drawn by a fixed seed from the places where the two readings have different words: twenty of the 71 where
@@ -27,11 +34,11 @@ words of neighbouring rows: answer `neither` there and say so.
 
 **What the answers decide.**  With the twenty and the ten weighted by 71 and 13: if the ink is with the
 machine reading at most of the twenty, the draft transcription is what differs and the chain's error on
-this notebook is near the judges' figure (2 to 3 words in a hundred, after the second pass); if it is with
-the transcription at most of them, the judges lean to the chain's kind of word and the chain's error is
-nearer the raw count (about 13 in a hundred).  Send the filled `answers.tsv` back or commit it; the count
-is two lines of code and will be added to `reports/ms1927.md` with the name of whoever checked, if they
-wish.
+this notebook is near the low end (2 to 3 words in a hundred, after the second pass); if it is with the
+transcription at most of them, the chain's error is nearer the raw count (about 13 in a hundred) and its
+later passes are smoothing the text rather than reading it.  Send the filled `answers.tsv` back or commit
+it; the count is two lines of code and will be added to `reports/ms1927.md` with the name of whoever
+checked, if they wish.
 
 The pages are development pages: every stage of the chain was built with them in view, so nothing here is
-a test of the chain.  It is a test of the judges.
+a test of the chain.  It is a test of whose word the ink has.

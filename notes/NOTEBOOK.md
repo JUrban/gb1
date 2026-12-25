@@ -9695,3 +9695,29 @@ the true word at 60 % of the controls.  *Rule:* if the true word is favoured at 
 controls, or the transcription's at under 55 % of the 50, this witness has no power on the hand and
 the optical route ends here; otherwise it is calibrated on 1927 (step B) and put to the held-back
 places (step C) as registered.
+
+## H18b: the outside-only recogniser sides with the other recogniser's word too; the optical route ends (25 Dec 2026, 23:30)
+
+`models/f4_fhonly_r2_s1` (never a page of this writer), same places (`S/h18_b.py`, CPU):
+
+| | places | likelihood favours the true / the transcription's word |
+|---|---|---|
+| controls: true word against the fold recogniser's first word | 16 | 6 |
+| chain's word against the transcription's | 50 | 13 |
+| of them, neither is the fold recogniser's word | 15 | 4 |
+
+*Rule:* under 60 % of the controls and under 55 % of the 50: **no power; the optical route ends here.**
+*Expected:* 60 % and 60 %: wrong both times.
+
+What it shows instead.  A recogniser that has never seen this hand prefers the fold recogniser's wrong
+word to the true word at 10 of 16 controls.  The two recognisers were not built on each other; they
+agree because the wrong word is what the outline looks like, sign for sign, and the true word is what
+the writer meant by it (an abbreviation, a contraction, an ending not written).  That is the hard part
+of this script, and a likelihood of signs cannot see past it, whoever trained it.
+
+Where this leaves the question of H17.  Three kinds of witness tried: readers of the chain's kind
+(follow the sentence), the chain's recogniser (follows itself), an outside recogniser (follows the
+signs).  None can say whether the chain's word or the draft's is the right one at a place where they
+differ.  A person who reads the script can; so, perhaps, can a reader built without my recogniser.
+`reports/human_check/` is the sheet for the first; its README is brought up to date with today's
+controls.
