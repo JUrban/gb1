@@ -15,13 +15,13 @@ as development and test pages; they are not in this folder.
 Measured on fifteen blocks of the transcription that the chain was not built on (`reports/ms1927.md`,
 sections 2e and 2f), the running text at the end of each page file had **about one word in six wrong**:
 
-| blocks | words | wrong, long stretches without a counterpart left out | wrong, every word inside a block counted |
-|---|---|---|---|
-| six on the writer's pages 12 to 21 (read earlier, not in this folder) | 1,110 | 197 = 17.7 % | 238 = 21.4 % |
-| nine on the writer's pages 73 to 105 (pages of this folder) | 711 | 84 = 11.8 % | 246 = 34.6 % |
-| together | 1,821 | 281 = 15.4 % | 484 = 26.6 % |
+| blocks | words | wrong, long stretches without a counterpart left out: block cut once | cut up to twice | wrong, every word inside a block counted |
+|---|---|---|---|---|
+| six on the writer's pages 12 to 21 (read earlier, not in this folder) | 1,110 | 206 = 18.6 % | 197 = 17.7 % | 238 = 21.4 % |
+| nine on the writer's pages 73 to 105 (pages of this folder) | 711 | 85 = 12.0 % | 84 = 11.8 % | 246 = 34.6 % |
+| together | 1,821 | 291 = 16.0 % | 281 = 15.4 % | 484 = 26.6 % |
 
-The two columns differ in what they do with words of the reading for which the transcription has nothing.
+The columns differ in what they do with words of the reading for which the transcription has nothing.
 A block of the transcription is not always one unbroken passage: on the later pages the editors
 transcribed the prose and left out the rows of formulas between two passages (once three whole pages), and
 everywhere they left out struck-out passages and notes in the margin.  The right-hand column takes each
@@ -29,9 +29,13 @@ block for one passage and counts every word of the reading inside it; that is ho
 this page counted, and on the later pages it mostly counts passages that the reading has, at another
 place than one unbroken window allows (five of the nine blocks are two passages; the four that are one
 passage have 6 to 19 % in either column).
-The left-hand column lets a block fall into up to three pieces and does not count a stretch of fifteen or
-more words of the reading between two pieces.  Shorter stretches (a struck word, an insertion) are counted
-in both.  Neither column is the error of a transcription made from these readings: words that are right
+The columns to the left let a block fall into two or three pieces and do not count a stretch of fifteen
+or more words of the reading between two pieces.  Shorter stretches (a struck word, an insertion) are
+counted in all.  That the five blocks are two passages does not rest on the reading alone: each of the
+five cuts falls exactly on a line break of the transcription.  But the same allowance would also forgive
+a stretch of fifteen invented words inside a passage (the second worker showed this on pages where the
+truth is known), so the left-hand figures are a lower bound and the right-hand one an upper bound of what
+was misread.  None of them is the error of a transcription made from these readings: words that are right
 but stand at the wrong place count as wrong, and what the editors left out is not measured at all.
 
 The nine later blocks are the cleaner test: nothing of the reader stages, the layout step or the way the

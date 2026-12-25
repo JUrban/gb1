@@ -6968,3 +6968,26 @@ or more, loose leaves, pages with a transcribed passage).  It also says what is 
 second photographs (pages 48, 49, 103-107), and that links between the two runs are not carried out.
 The summary of contents is mine, from the opening lines of the running texts; it is marked as a
 reader's summary of machine readings.
+
+## The other worker's cross-check of the cut measure, and one check of my own (14:42)
+
+Their commit bcd7d76 (`advice/adviser/44-local-qwen/window.md`, `check_pieces.py`), read in full, not
+run by me: (a) `score1927.pieces` agrees with an independent enumeration of every allowed split in
+15,376 exhaustive and 1,000 random cases; my per-block sums (229 and 85) and word counts check out.
+(b) A control on four 1929/30 development pages where the truth is known: with the middle third of the
+rows left out of the reference, one window gives 96 errors, the cut measure 31, the known spans 31; with
+twenty invented words a page put into the reading, one window 119, the cut measure 48, the truth 128.
+So the cut is exact for excerpts and forgives every long invented stretch.  (c) They ask for evidence
+that does not come from the word match, and for 0 / 1 / 2 cuts side by side.
+
+Taken: the report and the edition README now call the cut figure a lower bound and the one-window
+figure an upper bound, and give one cut next to two (running text, fifteen blocks: 484 / 291 / 281 of
+1,821 = 26.6 / 16.0 / 15.4 %).
+
+**Evidence independent of the reading** (structure of the transcription's own blocks, counts per line,
+no word read): in all five cut blocks the cut falls after the last word of a line of the transcribed
+text (block 73: after line 5 of 19, and line 6 has no word; 81: after line 2 of 4; 91: after line 4 of
+6; 104: after line 2 of 3; 105: after line 1 of 3).  A cut at a random place between two words hits a
+line end with 8.3, 9.1, 9.1, 2.5 and 4.3 %; all five by chance 7e-7.  The cuts are where the editors'
+text breaks.  Not done, and theirs to ask for again if they want it: an excerpt map fixed in image and
+row addresses before any reading.
