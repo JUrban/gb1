@@ -71,7 +71,7 @@ q4-shared-words,local-choice-merge,shared_words.py,22e5102,1929-30,strict plus i
 a1-rows-dev,row-population,row_population.py,fed1dbe,1929-30,first-pass target and token membership on 16 pages,,a1-fold0,transfer.md
 a1-forward2,a1-fold2-history,forward2.py,ca8fd3c,1929-30,blind fold 2 projection on 25 pages,,,forward2.md
 q4-forward2,qwen4-cpu-choice,forward2.py,ca8fd3c,1929-30,one numbered list in decoder order on fold 2,0,a1-forward2,forward2.md
-q4-forward2-control,forward-rank-control,forward2_eval.py,02ed154,1929-30,permutation mean on the original fold 2 selections,,q4-forward2,forward2.md
+q4-forward2-control,forward-rank-control,forward2_eval.py,b96d1b4,1929-30,permutation mean on the original fold 2 selections,,q4-forward2,forward2.md
 q4-confidence-audit,edit-confidence-audit,confidence_audit.py,d0664cd,1929-30,word addresses and probability transfer,,q4-b2048 q4-near q4-far,confidence-audit.md
 q4-selective,selective-analysis,selective_eval.py,b87255a,1929-30,half of full calls over forward choices,,q4-b2048 q4-near q4-choice-forward q4-choice-reverse,selective-choice.md
 a1-selective1,a1-fold1-history,selective1.py,0b9dfa0,1929-30,blind fold 1 projection on 22 pages,,,selective1.md
