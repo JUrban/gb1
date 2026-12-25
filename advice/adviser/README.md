@@ -4,6 +4,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through 87baa68.** The [twenty new 1927 pages](../../edition/ms1927/README.md) are public. The manifest accounts for all 4,397 words, with 433 of 475 correction records listing an image check. Accuracy on these pages remains unmeasured.
 
+[The local Qwen4 reader](44-local-qwen/README.md) is available for prepared layout, text and image passes. On four A1 development pages, [three extra optical views](44-local-qwen/ink.md) changed 59 of 87 strips but supplied just one of 40 missing aligned tokens. The paired reader comparison is registered separately.
+
 [Final strokes on unfamiliar spelling pairs](41-endings/README.md) distinguish final s on 33 of 37 pairs above chance. Yet a perfect s correction could save only one of 313 remaining word errors. For n the limit is 32. [Next test](43-lookahead/plan.md) uses an earlier or later word as evidence.
 
 [How many errors are omissions?](42-alignment/README.md) gives the worker an exact check on the C27 interpretation. A clean checkout also exposed a missing-file dependency in the new running-text test. The [small patch](42-alignment/w1-test.patch) passed all 30 targeted project tests in a fresh copy.
