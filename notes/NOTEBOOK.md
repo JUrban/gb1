@@ -4501,3 +4501,33 @@ in opposite ways (gaps against wrong words), which is why the second look with b
 image pass after the text pass works; (3) row order and ownership of inserted ink cost two to three
 points on these pages and no reader can repair them row by row; the other worker's kit 18 measures that
 part.
+
+## Plan: what eleven transcribed pages of a notebook are worth to the decoder (L1; written before it is built, 06:48)
+
+**Why.**  The long-term task is the 78 untranscribed pages of the 1927 notebook and the 1934 manuscript.
+For 1927 there are transcribed pages of the same notebook.  X1 (training since 06:27) asks what their rows
+are worth to the recogniser.  The same pages can be given to the decoder at no cost: their words to the
+word list and candidate vocabulary, their sentences to the domain trigram.  Both are "learning the notebook
+from a few pages", and both are judged on the transcribed pages that were not used.
+
+**What.**  `src/sources27.py` gets a second switch: with `GB_NO_1927=1` and `GB_1927_PART=FILE`, FILE stands
+in for the lecture text (recorded in `info.json` of the language model and in the head of each reading;
+test added).  FILE = `data/ms1927/part_p1_10.txt`: the text of the manuscript pages 1 to 10 as in the
+reference (the blocks X1's rows come from), without the stray word "center".  Built exactly as
+`lm_logic_all_no27` and `lm_best_all_no27` were (same two commands, other output names:
+`models/lm_logic_all_p27a`, `models/lm_best_all_p27a`).  Read: recogniser A1c, pages and rows of arm C,
+`pipeline.py read` with its defaults -> `data/ms1927/L1`.
+
+**Judged on** the blocks X1 is judged on: 12, 13, 14, 16, 20, 21, 78, 90, 91, 104 (1,420 words; arm C
+777 errors = 54.7 %, 595 words not found).  Blocks 1-10 are reported too and marked as not a test (their
+text is in the model).
+
+**Expectation.**  Small: 0 to 30 errors fewer on the test blocks (up to 2 points).  The later pages are
+on other matters than the introduction; what the first ten pages add to a word list of 273,000 words
+that the later pages need is a handful of terms, and 2,200 words move a trigram built on 1929/30 little.
+On blocks 1-10 themselves a large gain (10 points or more), which shows only what a decoder does that has
+seen the text.  **X1 with this decoder** (after X1's own figure, which is scored first with the plain
+decoder as planned): the two gains add up to within 10 errors.
+
+If L1 gains nothing, that is a result for the long-term task too: for a new notebook the word list is
+not the lever, and the transcribed pages should go to the recogniser and to the readers.

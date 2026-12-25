@@ -137,7 +137,7 @@ def _finish(results, mpath, out_dir, page_lps=None, scorer=None, blind=False, he
     import sources27
     lm_info = json.load(open(f"{lm_dir}/info.json")) if lm_dir and os.path.exists(f"{lm_dir}/info.json") else {}
     json.dump(dict(page=page, model=mpath, blind=blind, heldout=held, lm=lm_dir, lm_with_1927=lm_info.get("with_1927", True),
-                   vocab_with_1927=not sources27.without_1927(), lines=lines), open(f"{out_dir}/{page}.json", "w"), ensure_ascii=False)
+                   vocab_with_1927=not sources27.without_1927(), vocab_part_1927=sources27.part_file(), lm_part_1927=lm_info.get("part_1927"), lines=lines), open(f"{out_dir}/{page}.json", "w"), ensure_ascii=False)
 
 
 def realign(dir_, pages, model_path, img_of=None):

@@ -23,9 +23,17 @@ def test_calibration_file():
 def test_no_1927_switch():
     code = ("import sys; sys.path.insert(0, %r); import sources27; "
             "print(int(sources27.without_1927()), len(sources27.lecture_1927()))" % os.path.join(ROOT, "src"))
-    env = {k: v for k, v in os.environ.items() if k != "GB_NO_1927"}
+    env = {k: v for k, v in os.environ.items() if k not in ("GB_NO_1927", "GB_1927_PART")}
     off = subprocess.run([sys.executable, "-c", code], env=dict(env, GB_NO_1927="1"), capture_output=True, text=True).stdout.split()
     assert off == ["1", "0"], off
+    import tempfile
+    with tempfile.NamedTemporaryFile("w", suffix=".txt", encoding="utf-8") as f:      # a named part stands in for the lecture
+        f.write("zwölf zeichen"); f.flush()
+        part = subprocess.run([sys.executable, "-c", code], env=dict(env, GB_NO_1927="1", GB_1927_PART=f.name), capture_output=True, text=True).stdout.split()
+        assert part == ["1", "13"], part
+        if os.path.exists("/project/data/lm/bernays_1927.txt"):                       # and is ignored unless the lecture is switched off
+            both = subprocess.run([sys.executable, "-c", code], env=dict(env, GB_1927_PART=f.name), capture_output=True, text=True).stdout.split()
+            assert both[0] == "0" and int(both[1]) > 10000, both
     if os.path.exists("/project/data/lm/bernays_1927.txt"):
         on = subprocess.run([sys.executable, "-c", code], env=env, capture_output=True, text=True).stdout.split()
         assert on[0] == "0" and int(on[1]) > 10000, on
