@@ -495,6 +495,29 @@ What the folds have settled so far, on two folds:
 * After that the choice between the 10 M and the 29.5 M model is written down, and only then are the
   test pages read, once.
 
+## 25 December: where the gain came from, and what this report is no longer about
+
+This report follows the question "can more data make the recogniser better".  The answer so far, on pages no
+model saw:
+
+| step | word error on the folds (3,247 tokens) | on the six test pages (778 tokens) |
+|---|---|---|
+| chain of 23 Dec (recogniser `b5_bank2`, lexicon + language model) | no fold figure (its start model saw all pages) | 34.1 % |
+| recogniser pre-trained on 49,000 diary lines of another hand (`A1`) | 29.3 % | 23.4 % |
+| + a reader with knowledge of German and logic, text only | 19.4 % | 13.4 % |
+| + the same kind of reader looking at the rows again | 15.1 % | 10.9 % |
+
+More data gave about a third of the gain (the diaries; 34.1 -> 23.4 on the test pages).  The larger part
+came from readers that use no training data of this hand at all (`reports/corrector.md`), and the work has
+moved there: the user's question of 24 December was what to do when there is no more Bernays data, and
+whether reading can be learned from little, as people do.  Later findings in that direction (a reader who
+reads the pages from the images with only a gallery of labelled outlines; a term the transcription had
+missed) are in `reports/corrector.md`, `reports/investigation.md` and the notebook.
+
+Still running from the data side: the large pre-training on all 69,641 diary lines (`p1_big_r7zs_h_cnn_s1`),
+to be fine-tuned and judged on the folds; a fold with consonant-skeleton targets (`w3`).  Two agent studies
+of the spelling target concluded that it is not where the errors come from (notebook, 25 Dec 01:12).
+
 ## What is next (as of 23 December; superseded by the sections above)
 
 1. More diary pages: the download stands at 466 entries of about 10,900; on the diaries' side the
