@@ -1,0 +1,145 @@
+{
+  "panels": {
+    "pilot": {
+      "scored": 61,
+      "tokens": 420,
+      "errors": {
+        "first": 76,
+        "strict": 66,
+        "shared": 66,
+        "forward": 66,
+        "reverse": 68,
+        "whole": 67
+      },
+      "relative_to_strict": {
+        "shared": {
+          "saved": 0,
+          "helped": 1,
+          "harmed": 1,
+          "ties": 59,
+          "gross_saved": 1,
+          "gross_cost": 1,
+          "changed_rows": 3,
+          "changed_scored": 3,
+          "edits": 3,
+          "scored_edits": 3,
+          "better_pages": 0,
+          "worse_pages": 0
+        },
+        "forward": {
+          "saved": 0,
+          "helped": 1,
+          "harmed": 1,
+          "ties": 59,
+          "gross_saved": 1,
+          "gross_cost": 1,
+          "changed_rows": 3,
+          "changed_scored": 3,
+          "edits": 3,
+          "scored_edits": 3,
+          "better_pages": 0,
+          "worse_pages": 0
+        },
+        "reverse": {
+          "saved": -2,
+          "helped": 1,
+          "harmed": 3,
+          "ties": 57,
+          "gross_saved": 1,
+          "gross_cost": 3,
+          "changed_rows": 9,
+          "changed_scored": 7,
+          "edits": 9,
+          "scored_edits": 7,
+          "better_pages": 0,
+          "worse_pages": 2
+        },
+        "whole": {
+          "saved": -1,
+          "helped": 1,
+          "harmed": 2,
+          "ties": 58,
+          "gross_saved": 1,
+          "gross_cost": 2,
+          "changed_rows": 4,
+          "changed_scored": 4,
+          "edits": 4,
+          "scored_edits": 4,
+          "better_pages": 0,
+          "worse_pages": 1
+        }
+      }
+    },
+    "fold0": {
+      "scored": 97,
+      "tokens": 545,
+      "errors": {
+        "first": 201,
+        "strict": 188,
+        "shared": 187,
+        "forward": 187,
+        "reverse": 187,
+        "whole": 187
+      },
+      "relative_to_strict": {
+        "shared": {
+          "saved": 1,
+          "helped": 1,
+          "harmed": 0,
+          "ties": 96,
+          "gross_saved": 1,
+          "gross_cost": 0,
+          "changed_rows": 4,
+          "changed_scored": 2,
+          "edits": 4,
+          "scored_edits": 2,
+          "better_pages": 1,
+          "worse_pages": 0
+        },
+        "forward": {
+          "saved": 1,
+          "helped": 1,
+          "harmed": 0,
+          "ties": 96,
+          "gross_saved": 1,
+          "gross_cost": 0,
+          "changed_rows": 7,
+          "changed_scored": 4,
+          "edits": 7,
+          "scored_edits": 4,
+          "better_pages": 1,
+          "worse_pages": 0
+        },
+        "reverse": {
+          "saved": 1,
+          "helped": 2,
+          "harmed": 1,
+          "ties": 94,
+          "gross_saved": 2,
+          "gross_cost": 1,
+          "changed_rows": 24,
+          "changed_scored": 8,
+          "edits": 24,
+          "scored_edits": 8,
+          "better_pages": 2,
+          "worse_pages": 1
+        },
+        "whole": {
+          "saved": 1,
+          "helped": 1,
+          "harmed": 0,
+          "ties": 96,
+          "gross_saved": 1,
+          "gross_cost": 0,
+          "changed_rows": 4,
+          "changed_scored": 1,
+          "edits": 4,
+          "scored_edits": 1,
+          "better_pages": 1,
+          "worse_pages": 0
+        }
+      }
+    }
+  },
+  "qualified": false
+}

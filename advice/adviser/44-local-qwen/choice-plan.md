@@ -89,3 +89,46 @@ python -B "$D/choice.py" replay --packet "$PACKET" --out "$CHOICE"
 python -B "$D/choice_eval.py" --packet "$PACKET" --out "$CHOICE" --data "$DATA" --pilot "$RUN"
 sha256sum --quiet -c "$CHOICE/answers.sha256"
 ```
+
+## Result on the 20 development pages
+
+**The two-order rule failed.** It saved four errors on the pilot and
+seven on fold 0. Both results were six errors behind full GPU strict.
+I am keeping the latter as the main reader. Both orders were complete
+before scoring. A second offline verification reproduced the counts.
+
+[Recorded counts](choice-counts.json) · [Reader](choice.py) · [Scorer](choice_eval.py)
+
+| Panel | First | GPU strict | CPU forward | CPU reverse | CPU agreement | Maximum for agreement |
+|---|---:|---:|---:|---:|---:|---:|
+| Pilot, 61 rows / 420 tokens | 76 | 66 | 68 | 78 | 72 | 69 |
+| Fold 0, 97 rows / 545 tokens | 201 | 188 | 191 | 195 | 194 | 191 |
+
+| Panel and order | Switches on all targets | Switches on scored targets | Scored rows helped / harmed / tied | Errors saved / added |
+|---|---:|---:|---:|---:|
+| Pilot forward | 23/76 | 19/56 | 11 / 4 / 46 | 12 / 4 |
+| Pilot reverse | 49/76 | 33/56 | 10 / 11 / 40 | 11 / 13 |
+| Pilot agreement | 15/76 | 13/56 | 7 / 3 / 51 | 7 / 3 |
+| Fold 0 forward | 69/213 | 31/81 | 12 / 2 / 83 | 12 / 2 |
+| Fold 0 reverse | 130/213 | 49/81 | 14 / 13 / 70 | 20 / 14 |
+| Fold 0 agreement | 30/213 | 16/81 | 8 / 1 / 88 | 8 / 1 |
+
+The two orders picked the same text on 42/76 and 100/213 targets
+(36/56 and 44/81 scored). Reversing the list roughly doubled the
+number of switches even though the optical favourite remained marked.
+Agreement did reduce harms relative to forward alone on each panel.
+It also lost five and four gross savings respectively.
+
+Across both orders the reader consumed 34,226 and 117,390 prompt
+tokens and emitted 961 and 2,444 tokens. That is **96.5% and 97.4%
+fewer generated tokens** than full GPU strict. The 40 sequential CPU
+requests took 7,138.8 seconds including a long spell of host memory
+pressure. There were no retries or failures. The CPU server and its
+temporary memory hold ended after the freeze. This is a token budget
+comparison on different hardware, with different output constraints.
+
+Forward alone emitted just 499 and 1,205 tokens, with 68 and 191
+errors. It was a control. Selecting it now would use the outcomes of
+both panels. Evaluate that possibility separately on other development
+pages before considering a GPU comparison. The [local merge](shared-words.md#result)
+also missed its threshold.

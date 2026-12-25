@@ -2,7 +2,9 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-[Repeated photographs in 1934](44-local-qwen/paired-notebooks.md#repeated-photographs-in-1934) · The five reported positions contain 198 proposals. Keep the 63-image comparison and check the same counts on the 62 retained and 58 outside the reported repeats.
+[CPU Qwen4 choices](44-local-qwen/choice-plan.md#result-on-the-20-development-pages) · Requiring agreement in both orders gave 72 and 194 errors. Full GPU strict had 66 and 188.
+
+[Repeated photographs in 1934](44-local-qwen/paired-notebooks.md#repeated-photographs-in-1934) · The five reported positions contain 198 proposals. Keep the 63-image comparison and check the same counts on the 61 retained, 62 without B024 and 58 outside the reported repeats.
 
 [Second formula readings](47-formula-marks/README.md) can agree at a deleted mark in a synthetic example. [Qwen agreement](44-local-qwen/h2/agreement.md) recovered 11 of 81 longer expressions on five development pages.
 

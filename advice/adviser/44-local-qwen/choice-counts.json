@@ -1,0 +1,151 @@
+{
+  "panels": {
+    "pilot": {
+      "scored": 61,
+      "tokens": 420,
+      "errors": {
+        "first": 76,
+        "forward": 68,
+        "reverse": 78,
+        "both": 72
+      },
+      "targets": {
+        "rows": 76,
+        "same": 42,
+        "switches": {
+          "forward": 23,
+          "reverse": 49,
+          "both": 15
+        }
+      },
+      "scored_targets": {
+        "rows": 56,
+        "same": 36,
+        "switches": {
+          "forward": 19,
+          "reverse": 33,
+          "both": 13
+        }
+      },
+      "relative": {
+        "forward": {
+          "saved": 8,
+          "helped": 11,
+          "harmed": 4,
+          "ties": 46,
+          "gross_saved": 12,
+          "gross_cost": 4
+        },
+        "reverse": {
+          "saved": -2,
+          "helped": 10,
+          "harmed": 11,
+          "ties": 40,
+          "gross_saved": 11,
+          "gross_cost": 13
+        },
+        "both": {
+          "saved": 4,
+          "helped": 7,
+          "harmed": 3,
+          "ties": 51,
+          "gross_saved": 7,
+          "gross_cost": 3
+        }
+      },
+      "usage": {
+        "forward": {
+          "requests": 4,
+          "retries": 0,
+          "failed": 0,
+          "output": 499,
+          "prompt": 17113
+        },
+        "reverse": {
+          "requests": 4,
+          "retries": 0,
+          "failed": 0,
+          "output": 462,
+          "prompt": 17113
+        }
+      },
+      "both_output": 961,
+      "prior_output": 27605,
+      "qualified": false
+    },
+    "fold0": {
+      "scored": 97,
+      "tokens": 545,
+      "errors": {
+        "first": 201,
+        "forward": 191,
+        "reverse": 195,
+        "both": 194
+      },
+      "targets": {
+        "rows": 213,
+        "same": 100,
+        "switches": {
+          "forward": 69,
+          "reverse": 130,
+          "both": 30
+        }
+      },
+      "scored_targets": {
+        "rows": 81,
+        "same": 44,
+        "switches": {
+          "forward": 31,
+          "reverse": 49,
+          "both": 16
+        }
+      },
+      "relative": {
+        "forward": {
+          "saved": 10,
+          "helped": 12,
+          "harmed": 2,
+          "ties": 83,
+          "gross_saved": 12,
+          "gross_cost": 2
+        },
+        "reverse": {
+          "saved": 6,
+          "helped": 14,
+          "harmed": 13,
+          "ties": 70,
+          "gross_saved": 20,
+          "gross_cost": 14
+        },
+        "both": {
+          "saved": 7,
+          "helped": 8,
+          "harmed": 1,
+          "ties": 88,
+          "gross_saved": 8,
+          "gross_cost": 1
+        }
+      },
+      "usage": {
+        "forward": {
+          "requests": 16,
+          "retries": 0,
+          "failed": 0,
+          "output": 1205,
+          "prompt": 58695
+        },
+        "reverse": {
+          "requests": 16,
+          "retries": 0,
+          "failed": 0,
+          "output": 1239,
+          "prompt": 58695
+        }
+      },
+      "both_output": 2444,
+      "prior_output": 92281,
+      "qualified": false
+    }
+  },
+  "qualified": false
+}

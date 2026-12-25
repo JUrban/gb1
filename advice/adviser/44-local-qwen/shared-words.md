@@ -68,3 +68,27 @@ D=advice/adviser/44-local-qwen
 python -B "$D/shared_words.py" --packet "$PACKET" --choice "$CHOICE" \
     --data "$DATA" --pilot "$RUN" --later "$NEXT" --out "$PRIVATE/combined.json"
 ```
+
+## Result
+
+[Recorded counts](shared-counts.json). **Keep GPU strict unchanged.**
+Of seven eligible substitutions from both orders, five could be
+scored. The pilot gain and loss cancelled on the same page. One page
+improved on fold 0. Neither panel met the required net saving. Even
+the expected reduction in losses relative to forward alone did not
+materialize.
+
+| Panel and addition to strict | Changed rows / scored | Gross saved / added | Better / worse pages | Errors |
+|---|---:|---:|---:|---:|
+| Pilot, shared words | 3 / 3 | 1 / 1 | 0 / 0 | 66 |
+| Pilot, forward | 3 / 3 | 1 / 1 | 0 / 0 | 66 |
+| Pilot, reverse | 9 / 7 | 1 / 3 | 0 / 2 | 68 |
+| Pilot, whole line | 4 / 4 | 1 / 2 | 0 / 1 | 67 |
+| Fold 0, shared words | 4 / 2 | 1 / 0 | 1 / 0 | 187 |
+| Fold 0, forward | 7 / 4 | 1 / 0 | 1 / 0 | 187 |
+| Fold 0, reverse | 24 / 8 | 2 / 1 | 2 / 1 | 187 |
+| Fold 0, whole line | 4 / 1 | 1 / 0 | 1 / 0 | 187 |
+
+The unchanged totals were 66 and 188 errors. Each affected row in
+these arms changed by one word edit. Offline replay reproduced the
+derived reading file byte for byte and verified the parent counts.
