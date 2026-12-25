@@ -1,0 +1,225 @@
+{
+  "equations_only": [
+    [
+      "f((y))",
+      "a",
+      "a"
+    ],
+    [
+      "f((y))",
+      "b",
+      "b"
+    ]
+  ],
+  "require_free_multiplier": [
+    [
+      "f((y))",
+      "b",
+      "b"
+    ]
+  ],
+  "tests": [
+    {
+      "term": "f((y))",
+      "increment": "a",
+      "product": "a",
+      "failed": null,
+      "free_multiplier": false
+    },
+    {
+      "term": "f((y))",
+      "increment": "a",
+      "product": "b",
+      "failed": {
+        "case": "multiplication",
+        "a": 0,
+        "b": 1,
+        "y": 0,
+        "left": 1,
+        "right": 0
+      },
+      "free_multiplier": true
+    },
+    {
+      "term": "f((y))",
+      "increment": "b",
+      "product": "a",
+      "failed": {
+        "case": "multiplication",
+        "a": 0,
+        "b": 1,
+        "y": 0,
+        "left": 0,
+        "right": 1
+      },
+      "free_multiplier": false
+    },
+    {
+      "term": "f((y))",
+      "increment": "b",
+      "product": "b",
+      "failed": null,
+      "free_multiplier": true
+    },
+    {
+      "term": "f(f(y))",
+      "increment": "a",
+      "product": "a",
+      "failed": {
+        "case": "addition",
+        "a": 0,
+        "y": 0,
+        "left": 0,
+        "right": 1
+      },
+      "free_multiplier": false
+    },
+    {
+      "term": "f(f(y))",
+      "increment": "a",
+      "product": "b",
+      "failed": {
+        "case": "addition",
+        "a": 0,
+        "y": 0,
+        "left": 0,
+        "right": 1
+      },
+      "free_multiplier": true
+    },
+    {
+      "term": "f(f(y))",
+      "increment": "b",
+      "product": "a",
+      "failed": {
+        "case": "addition",
+        "a": 0,
+        "y": 0,
+        "left": 0,
+        "right": 1
+      },
+      "free_multiplier": false
+    },
+    {
+      "term": "f(f(y))",
+      "increment": "b",
+      "product": "b",
+      "failed": {
+        "case": "addition",
+        "a": 0,
+        "y": 0,
+        "left": 0,
+        "right": 1
+      },
+      "free_multiplier": true
+    },
+    {
+      "term": "(f(y))",
+      "increment": "a",
+      "product": "a",
+      "failed": {
+        "case": "multiplication",
+        "a": 0,
+        "b": 0,
+        "y": 0,
+        "left": 1,
+        "right": 0
+      },
+      "free_multiplier": false
+    },
+    {
+      "term": "(f(y))",
+      "increment": "a",
+      "product": "b",
+      "failed": {
+        "case": "multiplication",
+        "a": 0,
+        "b": 0,
+        "y": 0,
+        "left": 1,
+        "right": 0
+      },
+      "free_multiplier": true
+    },
+    {
+      "term": "(f(y))",
+      "increment": "b",
+      "product": "a",
+      "failed": {
+        "case": "multiplication",
+        "a": 0,
+        "b": 0,
+        "y": 0,
+        "left": 1,
+        "right": 0
+      },
+      "free_multiplier": false
+    },
+    {
+      "term": "(f(y))",
+      "increment": "b",
+      "product": "b",
+      "failed": {
+        "case": "multiplication",
+        "a": 0,
+        "b": 0,
+        "y": 0,
+        "left": 1,
+        "right": 0
+      },
+      "free_multiplier": true
+    },
+    {
+      "term": "f(y)",
+      "increment": "a",
+      "product": "a",
+      "failed": {
+        "case": "addition",
+        "a": 0,
+        "y": 0,
+        "left": 0,
+        "right": 1
+      },
+      "free_multiplier": false
+    },
+    {
+      "term": "f(y)",
+      "increment": "a",
+      "product": "b",
+      "failed": {
+        "case": "addition",
+        "a": 0,
+        "y": 0,
+        "left": 0,
+        "right": 1
+      },
+      "free_multiplier": true
+    },
+    {
+      "term": "f(y)",
+      "increment": "b",
+      "product": "a",
+      "failed": {
+        "case": "addition",
+        "a": 0,
+        "y": 0,
+        "left": 0,
+        "right": 1
+      },
+      "free_multiplier": false
+    },
+    {
+      "term": "f(y)",
+      "increment": "b",
+      "product": "b",
+      "failed": {
+        "case": "addition",
+        "a": 0,
+        "y": 0,
+        "left": 0,
+        "right": 1
+      },
+      "free_multiplier": true
+    }
+  ]
+}
