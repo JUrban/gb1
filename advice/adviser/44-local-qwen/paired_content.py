@@ -11,6 +11,8 @@ from paired_regions import layout, link, require
 LAYERS = ("first", "strict")
 WORD = re.compile(r"[^\W_]+", re.UNICODE)
 METADATA = {"discard", "artifact", "rule", "drawing", "nontext"}
+# Canonical roles after mapping by the input adapter. Never turn arbitrary reader text into a key.
+ROLES = METADATA | {"body", "heading", "number", "margin", "formula", "label", "other_text"}
 LOCAL_STATUSES = {"read", "context", "validation", "invalid", "length"}
 
 
@@ -46,7 +48,7 @@ def project(text, diplomatic):
         flags.add("cancellation")
     if any(c in s for c in "⟨⟩"):
         flags.add("addition")
-    if re.search(r"…|\.{3,}|\[\s*\]", s):
+    if re.search(r"\[\s*(?:…|\.{3,})?\s*\]", s):
         flags.add("gap")
     if re.search(r"\[[^\]]*\?[^\]]*\]", s):
         flags.add("doubt")
@@ -82,9 +84,13 @@ def project(text, diplomatic):
             flags.add("math")
         out = list(s)
     literal = " ".join("".join(out).replace("¤", " ¤ ").split())
-    if any(c in literal for c in "[]{}\\↑") or "~~" in literal:
+    if re.search(r"…|\.{3,}", literal):
+        flags.add("gap")
+    # Recognized gap and doubt brackets are editorial, not unknown markup.
+    rest = re.sub(r"\[([^\[\]]*\?[^\[\]]*|\s*(?:…|\.{3,})?\s*)\]", r"\1", literal)
+    if any(c in rest for c in "[]{}\\↑") or "~~" in literal:
         flags.add("markup")
-    return Projection(literal, tuple(WORD.findall(literal.casefold())), literal.count("¤"), frozenset(flags))
+    return Projection(literal, tuple(w.casefold() for w in WORD.findall(literal)), literal.count("¤"), frozenset(flags))
 
 
 def merge(parts):
@@ -121,12 +127,15 @@ def add_component(c, group, regions, local):
         flags.add("nontext")
     for flag in flags:
         c["exclude_"+flag] += 1
-    if "math" not in flags and "nontext" not in flags:
+    # A missing span or unsupported markup could hide a formula even when both counts are zero.
+    if not flags.intersection({"math", "nontext", "gap", "markup"}):
         c.update(math_comparable=1, diplomatic_marks=ref.marks)
         for k, x in versions.items():
             c[k+"_marks"] += x.marks
             c[k+"_same_count"] += int(x.marks == ref.marks)
             c[k+"_both_zero"] += int(not x.marks and not ref.marks)
+            c[k+"_shortfall_components"] += int(x.marks < ref.marks)
+            c[k+"_excess_components"] += int(x.marks > ref.marks)
             c[k+"_shortfall"] += max(0, ref.marks-x.marks)
             c[k+"_excess"] += max(0, x.marks-ref.marks)
     if flags:
@@ -135,7 +144,7 @@ def add_component(c, group, regions, local):
             c["excluded_"+k+"_runs"] += len(x.words)
         return
     c.update(eligible=1, eligible_proposals=len(b), diplomatic_words=len(ref.words))
-    distances = {}
+    distances, lengths = {}, {}
     for k, x in versions.items():
         c[k+"_both_blank"] += int(not x.literal and not ref.literal)
         c[k+"_local_blank_only"] += int(not x.literal and bool(ref.literal))
@@ -143,27 +152,37 @@ def add_component(c, group, regions, local):
         c[k+"_exact"] += int(bool(x.literal) and x.literal == ref.literal)
         c[k+"_word_exact"] += int(bool(x.words) and x.words == ref.words)
         c[k+"_words"] += len(x.words)
-        c[k+"_denominator"] += max(len(ref.words), len(x.words))
+        lengths[k] = max(len(ref.words), len(x.words))
+        c[k+"_denominator"] += lengths[k]
         distances[k] = edits(ref.words, x.words)
         c[k+"_edits"] += distances[k]
-    change = distances["strict"] - distances["first"]
+    # Compare ratios exactly. A word-empty pair has zero distance and no pooled weight.
+    change = (distances["strict"] * max(1, lengths["first"])
+              - distances["first"] * max(1, lengths["strict"]))
+    raw = distances["strict"] - distances["first"]
+    c["raw_closer" if raw < 0 else "raw_farther" if raw > 0 else "raw_tied"] += 1
     c["closer" if change < 0 else "farther" if change > 0 else "tied"] += 1
 
 
 def compare(rows, geometry, regions, local):
     """The input adapter supplies row and record IDs with explicit nontext disposition."""
+    rows, geometry = list(rows), list(geometry)
     groups = link(rows, geometry)
+    require(all(type(i) is int for i in (*regions, *local)), "non-integer content ID")
     require(set(regions) == {x.number for x in geometry} and list(local) == list(rows),
             "different record population or order")
     require(all(x.status in LOCAL_STATUSES and (x.status == "read" or x.first == x.strict)
                 for x in local.values()), "invalid fallback")
-    require(all(x.role and x.confidence for x in regions.values()), "missing disposition")
+    require(all(x.role in ROLES and x.confidence in {"high", "medium", "low"}
+                and isinstance(x.text, str) for x in regions.values()), "unmapped disposition")
     all_groups, singles, supplemental = Counter(), Counter(), Counter()
     for g in groups:
         if not g.rows:
             item = regions[g.regions[0]]
-            supplemental.update(regions=1, nontext=int(item.role in METADATA),
-                                nonblank=int(item.role not in METADATA and bool(item.text.strip())))
+            visible = int(item.role not in METADATA and bool(item.text.strip()))
+            supplemental.update(regions=1, nontext=int(item.role in METADATA), nonblank=visible)
+            supplemental["role_"+item.role] += 1
+            supplemental["nonblank_"+item.role] += visible
             continue
         add_component(all_groups, g, regions, local)
         if g.kind == "single":
@@ -172,6 +191,9 @@ def compare(rows, geometry, regions, local):
         require(c["eligible"]+c["excluded"] == c["components"] and
                 c["eligible_proposals"]+c["excluded_proposals"] == c["proposals"], "lost component")
         require(c["closer"]+c["farther"]+c["tied"] == c["eligible"], "lost paired result")
+        for k in LAYERS:
+            require(c[k+"_same_count"] + c[k+"_shortfall_components"] + c[k+"_excess_components"]
+                    == c["math_comparable"], "lost formula comparison")
     require(all_groups["proposals"] == len(rows) and
             all_groups["regions"]+supplemental["regions"] == len(geometry), "lost row or region")
     return dict(layout=layout(groups), all=all_groups, single=singles, supplemental=supplemental)

@@ -56,7 +56,7 @@ class Content(unittest.TestCase):
         self.assertEqual((c["strict_exact"], c["strict_word_exact"], c["strict_both_blank"]), (1, 2, 1))
         self.assertEqual((c["strict_local_blank_only"], c["strict_astra_blank_only"]), (1, 1))
         self.assertEqual((c["strict_edits"], c["strict_denominator"], c["first_edits"]), (3, 6, 3))
-        self.assertEqual((c["fallback"], c["strict_marks"], c["strict_same_count"]), (1, 1, 7))
+        self.assertEqual((c["fallback"], c["strict_marks"], c["strict_same_count"]), (1, 1, 6))
         self.assertEqual(summary["single"]["components"], 6)
         self.assertEqual(summary["supplemental"]["nonblank"], 1)
         with self.assertRaises(ValueError):
@@ -69,6 +69,45 @@ class Content(unittest.TestCase):
         strings = [s for n in range(5) for s in product(("rot", "blau"), repeat=n)]
         for a, b in product(strings, repeat=2):
             self.assertEqual(edits(a, b), editdistance.eval(a, b))
+
+    def test_components_by_normalized_distance(self):
+        def one(a, b, d):
+            return compare([0], [Region(1, (0,))], {1: written(a)}, {0: Local(b, d, "read")})["all"]
+        c = one("a b c", "a", "a b c d e f")
+        self.assertEqual((c["closer"], c["raw_farther"]), (1, 1))
+        self.assertEqual((c["first_edits"], c["first_denominator"]), (2, 3))
+        self.assertEqual((c["strict_edits"], c["strict_denominator"]), (3, 6))
+        self.assertEqual(one("a b", "a", "a b c d")["tied"], 1)
+        self.assertEqual(one("", "", "x")["farther"], 1)
+        self.assertEqual(one("", "x", "")["closer"], 1)
+        self.assertEqual(one("$x$", "¤", "¤")["strict_denominator"], 0)
+
+    def test_formula_counts_and_boundaries(self):
+        self.assertFalse(project("$(1,...,n)$", True).flags)
+        self.assertEqual(project("[klar?]", True).flags, {"doubt"})
+        self.assertEqual(project("[…]", True).flags, {"gap"})
+        self.assertIn("gap", project("$x […] y$", True).flags)
+        self.assertEqual(project("İstanbul", True).words, ("İstanbul".casefold(),))
+        geometry = [Region(i+1, (i,)) for i in range(4)]
+        regions = {1: written("[…]"), 2: written(r"\(x\)"), 3: written("$x$ $y$ $z$"), 4: written("")}
+        local = {i: Local("", "", "context") for i in range(3)}
+        local[3] = Local("¤ ¤", "¤ ¤", "context")
+        c = compare(range(4), geometry, regions, local)["all"]
+        self.assertEqual((c["math_comparable"], c["strict_same_count"]), (2, 0))
+        self.assertEqual((c["first_shortfall"], c["first_shortfall_components"]), (3, 1))
+        self.assertEqual((c["strict_excess"], c["strict_excess_components"]), (2, 1))
+
+    def test_dispositions(self):
+        extra = [Region(1, (), (0, 0, 6, 8)), Region(2, (), (0, 8, 6, 16))]
+        records = {1: written("x", "margin"), 2: written("y", "rule")}
+        c = compare([], extra, records, {})["supplemental"]
+        self.assertEqual((c["role_rule"], c["nonblank_rule"], c["nonblank_margin"]), (1, 0, 1))
+        g = [Region(1, (0,))]
+        local = Local("", "", "context")
+        for idx, rid, rec in [(True, 0, written("")), (1, False, written("")),
+                              (1, 0, written("", "unmapped")), (1, 0, written("", "body", "unmapped"))]:
+            with self.assertRaises(ValueError):
+                compare([0], g, {idx: rec}, {rid: local})
 
 
 if __name__ == "__main__":

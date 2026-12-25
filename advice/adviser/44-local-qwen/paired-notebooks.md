@@ -143,3 +143,30 @@ edit-distance implementation agreed on all 961 short sequence pairs.
 cd advice/adviser/44-local-qwen
 python -B -m unittest -q test_paired_regions test_paired_content
 ```
+
+### Boundary cases checked before the freeze
+
+An independent synthetic review by Sol found that the first implementation
+counted changes in the number of edits where this plan calls for the
+distance divided by the longer word count. In one example the raw count
+rose from two to three but the ratio fell from 2/3 to 3/6. Compare the
+ratios by cross multiplication. Keep the signs of the raw changes as
+separate diagnostics. When both word lists are empty the distance is
+zero for the paired comparison and contributes no weight to the pooled
+ratio. Formula-only lines can match literally.
+
+Count affected components as well as missing and excess markers.
+A gap of unknown length or unsupported markup could hide a formula.
+Exclude those from formula agreement along with unclear math and
+nontext. Recognized doubt brackets alone leave the formula count
+available. Dots inside a closed expression can denote a mathematical
+sequence. An explicit bracketed gap still counts as a gap. Identify
+Unicode word runs before folding case, so a combining mark produced
+by case folding cannot split one word.
+
+The adapter must map roles explicitly to the canonical labels in
+`paired_content.ROLES`. Count boxed supplemental regions by role even
+when there are no detector proposals. Reject unmapped roles, unknown
+confidence levels and Boolean keys masquerading as integer IDs. These
+checks were made on synthetic cases only, before seeing either reader's
+answers.

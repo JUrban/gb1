@@ -35,7 +35,7 @@ class Group:
 def link(rows, regions):
     """Return each component once, in physical order followed by supplemental records."""
     rows, regions = list(rows), list(regions)
-    require(rows and all(type(i) is int and i >= 0 for i in rows)
+    require((rows or regions) and all(type(i) is int and i >= 0 for i in rows)
             and rows == sorted(set(rows)), "invalid proposal IDs or order")
     by_row = defaultdict(list)
     by_region = {}
