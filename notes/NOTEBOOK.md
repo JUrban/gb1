@@ -8423,3 +8423,78 @@ ones at 60 % or less, the second reading is run on the 54 pages of the edition t
 the doubt mark and both readings in the page's table, and a third look with both candidates is tried on
 the pilot's disagreements first. If agreement does not separate, the README gets the rates by length and
 no run is made.
+
+### 25 Dec 2026, 20:46: H12 result: two readers who agree on a formula are right; scope for the remaining sources (the user's word)
+
+**H12.** Eight readers (Opus 354,372 tokens, Sonnet 342,751; 44,000 and 43,000 a page; logs clean). 115
+formulas of the key on the eight pages; "first" is the collator of H10, "Opus 2" and "Sonnet" the new
+independent readings (`S/h2/h12_score.py`, all certainties applied).
+
+| symbols | formulas | first exact | Opus 2 exact | Sonnet exact | first = Opus 2 | of these exact | first = Sonnet | of these exact |
+|---|---|---|---|---|---|---|---|---|
+| 1 to 3 | 44 | 41 | 41 | 32 | 42 | 41 | 33 | 32 |
+| 4 to 10 | 41 | 27 | 27 | 29 | 33 | 26 | 31 | 26 |
+| 11 or more | 30 | 15 | 18 | 17 | 24 | 15 | 23 | 14 |
+
+Every formula of four or more symbols where a reader differs from the key or from another reader, looked
+at (and the photograph where three readers stand against the key): of the 57 on which the two Opus
+readings agree, 41 are the key's symbol for symbol; 7 differ by the key's typing (a closing bracket the
+transcription lacks, four times; an argument "(a)" typed in the wrong one of two lines, twice; a formula
+typed in fragments); 6 are slips of the finished transcription that the ink settles for the readers
+("a b d → c" typed "a b c → c"; "&" typed "∨" twice on page 119; "(EX)(y)X(y)" typed with x twice on page
+118; Φ typed ψ on page 88: `notes/transcription_doubts.md`); 3 are the readers' (a last letter b where
+the ink is nearer the key's e; a struck first letter kept, both at certainty 50; an inference line not
+typed as an underline). **Agreed: 54 of 57 right as written (95 %). Not agreed: 14, the first reader
+right at 1**: two are a letter the first reader had wrong and both second readers right (r for c), three
+are fragments, nine lie in the two columns of page 119 whose rows run across both. With Sonnet as the
+second reader: agreed 54, of which 53 right; it typed nine German capitals of one or two symbols as Latin
+ones on page 30 and put a bar and an index that are not there, each once.
+*Against what I wrote before:* agreement on long formulas 24 of 30, more than the half I expected;
+agreed long ones right as written 22 of 24, above the 75 %; the disagreed far below 30 %. Sonnet agrees
+as often as Opus on formulas of four or more symbols and is itself right as often; its weakness is the
+alphabet of single capitals. *Rule:* both conditions hold (95 % and 1 of 14), so the second reading goes
+over the pages of the edition that have long formulas, with Sonnet (as good a separator here, another kind
+of reader, half the price); agreed formulas stay plain, the others get the doubt mark and both readings
+in the page's table. The third look that the rule names first is not run: on the pilot there are two
+clean disagreements to try it on. The mark is for formulas of four or more symbols; for single capitals
+Sonnet's alphabet is no evidence.
+
+**Scope for the remaining sources.** The user, today: "could we also run our pipeline/subagents on the
+remaining PB sources? (I think the other worker is already doing it - so we should clearly mark our
+results with the pipelines/models so we can compare performance later)". Recorded here before any page
+of 1934 is read, as agreed with the adviser (`parallel.md`).
+
+* *1934 manuscript* (`photos/PB-Lect34LogKalk`, 33 photographs, 63 page images, 2,263 rows found on 22
+  Dec in `data/ms1934/run`; no transcription exists; no recogniser and no reader has seen a page). Read
+  with the chain exactly as the 92 pages of 1927 were: first reading by the recogniser
+  `models/f2_joint_a1c_p1r6z_s1/last.pt` (sha256 da9f1266…; trained on 1929/30 and outside data, nothing of
+  1927 or 1934) with the language model `models/lm_best_all_no27`, on the CPU; layout readers (four pages
+  each), text readers (about ten pages each), image readers (three pages each, gallery of 1929/30 outlines
+  `data/ms1927/gallery`), `passes apply`; then the second pass: editor, collators (two pages each, sheets of
+  notation `config/notation`), applied from certainty 60; then the second reading of formulas (Sonnet).
+  Briefs word for word from `config/reader_briefs.md`, `config/editor.md`,
+  `annotations/ms1927/collation/collator_prompt.txt`. Readers: claude-opus-5-6; the second formula reading
+  claude-sonnet-5-6 (the model names are taken from the readers' own logs).
+* *The 25 pages of the 1927 notebook that carry the draft transcription.* They were read by the same chain
+  in the runs LAY and C10_TL2 and collated for the measurements; they are not in `edition/ms1927`, which
+  holds the 92 pages without one. No new reading; whether and how they are published beside the 92 is
+  decided after 1934 is running (the development pages were read many times while the chain was built, so
+  their reading is not a measurement of anything).
+* *1929/30.* Has a finished transcription, and the recogniser was trained on its pages. Not run, beyond
+  the eight pages of H10 that serve as the benchmark.
+* *Marking.* Every folder of results gets a `PROVENANCE.json`: the name of the chain ("gb1 chain v2",
+  with the commit of the code), each stage with the model that did it, the date, the tokens, and for each
+  page which stages it went through; each page file names the chain in its head. `edition/ms1927` gets
+  the same file for what is published already.
+* *Independence.* The 1934 readings stay in `data/ms1934` (not in git) until the comparison freeze with
+  the adviser's independent reader; when my reading is complete I push the counts and a list of sha256
+  sums of the frozen files, nothing of the text. My readers never open `advice/`; I do not open the
+  adviser's 1934 output before the freeze.
+* *Cost.* 63 pages at about 105,000 tokens for the first pass and 71,000 for the second: about 11 million
+  Opus tokens; the formula reading about 43,000 Sonnet tokens for each page that has formulas of four or
+  more symbols (1934, and the 54 such pages of 1927: about 2.3 million there). Readers in waves of at most
+  ten.
+* *What will be measured.* Nothing against a key: there is none. The run's own indicators
+  (`scripts/ms1927/indicators.py`), as for the 72 pages of 1927, with the same expectations: text readers
+  change 55 to 75 % of the rows; image readers list at least 80 % of the rows. The chain is frozen: no
+  setting is changed for 1934, and nothing of 1934 is used to change it.

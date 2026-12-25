@@ -294,3 +294,19 @@ Rows and word numbers are those of the chain's row frames (run LAY); nothing is 
 | 10 | 20, 14 | vollständig | eindeutig | zerlegt werden man beweist dass durch und die vorgeschriebene anzahl ____ bestimmt ist | 97 | long wave, small loop and high hook as in the reference eindeutig; no f/v downstroke of vollständig |
 | 11 | 19, 2 | einfacher | naiver | entweder ____ anzahlbegriff oder beweis mit vollständiger induktion diese ist übrigens nur für die dritte gleichung nötig | 85 | small n wave, then a long downstroke with a small hook at its foot as in disjunktiver/konjunktiver; no flat ein- stroke |
 | 11 | 26, 2 | ist | braucht | es ____ nur die erste hälfte bewiesen zu werden die zweite folgt dann ohne weiteres | 92 | small upright s-shaped sign as in the references of "braucht"; "ist" would be a flat z-shape |
+
+## Formulas where three independent readers of the photograph agree against the transcription (25 Dec 2026, notebook H12)
+
+Pages 31, 53, 88, 118, 119 of the 1929/30 manuscript; each place looked at in the enlarged row.  The
+transcription is not changed.
+
+| page | transcription | readers (three, independent) | the ink |
+|---|---|---|---|
+| 31 | $a\,b\,c \rightarrow c$ | $a b d \to c$ | plainly a, b, d |
+| 53 | $(A \rightarrow B) \rightarrow (\overline{B} \rightarrow \overline{A(a)})$ and, two lines on, $\ldots \rightarrow \overline{A})$ | the "(a)" in the second formula, not the first | not looked at; the mathematics asks for the readers' form |
+| 88 | $\psi(a)$ | $\Phi(a)$ | a capital with a closed loop and a stroke through it, as the other Φ of the page |
+| 118 | $(EX)(x)X(x)$ (twice) | $(EX)(y)X(y)$ | plainly y in row 8; the first y of row 4 is blotted |
+| 118 | closing bracket missing in three formulas | bracket there | not looked at |
+| 118 | $\mathfrak B(A,B,C,a,e)$ | $\ldots a, b)$ | a looped letter nearer e or l than b: the transcription stands |
+| 119 | $(Ex)(A(x) \lor \overline{A(x)})$ (twice) | $(Ex)(A(x) \& \overline{A(x)})$ | plainly & in row 14 |
+
