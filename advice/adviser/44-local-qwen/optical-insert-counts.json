@@ -1,0 +1,43 @@
+{
+  "word_errors": 190,
+  "initial": 188,
+  "floor": 184,
+  "proposals": {
+    "alternatives": 35208,
+    "nonfinite": 0,
+    "scored": 4,
+    "unscored": 2
+  },
+  "exact_agreement": {
+    "actual": {
+      "qwen_accepted": 10,
+      "same_edit": 0,
+      "same_edit_scored": 0,
+      "same_row": 0
+    },
+    "rotated": {
+      "qwen_accepted": 6,
+      "same_edit": 0,
+      "same_edit_scored": 0,
+      "same_row": 0
+    }
+  },
+  "vs_initial": {
+    "saved": -2,
+    "helped": 0,
+    "harmed": 2,
+    "ties": 95,
+    "gross_saved": 0,
+    "gross_cost": 2
+  },
+  "tokens": 545,
+  "by_run": [
+    -1,
+    0,
+    0,
+    0,
+    -1,
+    0
+  ],
+  "qualified": false
+}

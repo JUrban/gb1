@@ -10,7 +10,7 @@ The optional `pipeline.py local` command runs prepared layout, text and image pa
 
 [H3 editor pilot](editor.md) · Five direct hits among eight scored flags. Only five of 158 bad word positions were located.
 
-[H5 collation plan](collation-plan.md) · [Independent check of rejected edits and formula coverage](h5-review.md) · Test one possible missing short word on each of 213 rows against a wrong-strip control.
+[H5 result](collation.md) · Qwen added three errors and the optical search added two. Even the best allowed insertion could save just four. [Plan](collation-plan.md) · [Independent check of rejected edits and formula coverage](h5-review.md)
 
 [Optical choice between Qwen readings](optical.md) · Correct and rotated strips both yielded 185 errors. Distant context alone yielded 184.
 

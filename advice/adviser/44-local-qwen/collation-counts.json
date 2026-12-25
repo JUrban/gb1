@@ -1,0 +1,67 @@
+{
+  "initial": 188,
+  "floor": 184,
+  "rows": 97,
+  "tokens": 545,
+  "trials": {
+    "actual": {
+      "scored": {
+        "abstain": 72,
+        "accept": 3,
+        "unsure": 4,
+        "invalid": 2
+      },
+      "unscored": {
+        "abstain": 102,
+        "unsure": 20,
+        "accept": 7,
+        "invalid": 3
+      },
+      "word_errors": 191,
+      "vs_initial": {
+        "saved": -3,
+        "helped": 0,
+        "harmed": 3,
+        "ties": 94,
+        "gross_saved": 0,
+        "gross_cost": 3
+      }
+    },
+    "rotated": {
+      "scored": {
+        "abstain": 70,
+        "unsure": 8,
+        "invalid": 2,
+        "accept": 1
+      },
+      "unscored": {
+        "abstain": 115,
+        "unsure": 11,
+        "accept": 5,
+        "invalid": 1
+      },
+      "word_errors": 189,
+      "vs_initial": {
+        "saved": -1,
+        "helped": 0,
+        "harmed": 1,
+        "ties": 96,
+        "gross_saved": 0,
+        "gross_cost": 1
+      }
+    }
+  },
+  "actual_vs_rotated": {
+    "saved": -2,
+    "helped": 0,
+    "harmed": 2,
+    "ties": 95,
+    "gross_saved": 0,
+    "gross_cost": 2
+  },
+  "agreement_all": 0,
+  "agreement_scored": 0,
+  "qualified": false,
+  "retries": 0,
+  "completion_tokens": 223399
+}
