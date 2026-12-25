@@ -6611,3 +6611,21 @@ measured blocks of this notebook, the blind blocks now included whatever they sh
 outside (changes almost nothing or almost everything, lists few rows, stops early, reads outside its
 folder) has its pages named and not counted as read; no reader is run again without that being said
 here first.  Nothing in the chain is changed between the stages, whatever the stages show.
+
+## N79 becomes N72: seven of the 79 are second photographs (13:54; still nothing run)
+
+Before building the reader folders I read the remarks of my own page mapping
+(`annotations/ms1927/mapping.json`, made by eye on the 24th before any reading).  Seven of the 79 page
+images are not new pages: `IMG_1114_L/R` (positions 48, 49) are a second photograph of pages 44|45, and
+the five photographs of the other camera at the end (`P3050333` to `P3050336`, positions 103-107) show
+pages 1, 5, 77, 78 and 79 again.  The user asked for the pages that are left, so the run takes the **72
+new page images** (positions 39-47, 50-102 and the ten leaves): 1,401 rows and about 11,800 words at
+first reading, **estimate 6.2 to 6.8 million tokens** (by words, by rows), which is the 6.4M the user
+agreed to.  The seven second photographs would make a repeatability test of the chain (the same page,
+another photograph, other readers; about 0.6M tokens): not run, listed as an option.
+
+Groups, fixed now: layout 18 readers (four pages each, one five, one three; a leaf with the other leaf
+of its photograph); text 7 readers (ten or eleven pages, in the writer's order, the leaves at their
+place); image 24 readers of three pages.  Everything else as in the plan above, including the ten blind
+blocks and the expectations (cost now 6.2 to 6.8M).  The run folder keeps the name `data/ms1927/N79`
+with the 117-page list; only the 72 are read.
