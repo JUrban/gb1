@@ -149,3 +149,29 @@ inputs to application. They do not establish which individual words
 survived image review or later editing. The [synthetic regression](../../../tests/test_qwen_sources.py)
 checks both corrected pages and the rendered confidence warning,
 including changes after inference and a nonlocal submission.
+
+## Verifying a superseded input after a pull
+
+The calibration refit at `3d921de` changed a tracked file used in
+`q4-confidence-audit`. Its existing receipt still requires the old
+bytes. Prefer a separate immutable directory per run. For an existing
+receipt, retain the original input under its recorded SHA-256 in a
+private directory. The explicit archive option checks the original
+digest and reports each input it used. It never substitutes for an
+output, model identity, parent receipt or page record. Without the
+option a changed input still fails verification. No receipt is
+rewritten.
+
+For this historical public configuration only, recover the original
+from the scoring revision. Use a new directory relative to the
+private root and keep the remaining paths private.
+
+```bash
+umask 077
+A=reader-input-archive
+H=3d6d7a0daca579f52a572ce15600f40e9657d9bc32a395b9ec27cfb338eae602
+mkdir -p "$ROOT/$A"
+( set -C; git show d0664cd:config/corrector_calibration.json >"$ROOT/$A/$H" )
+echo "$H  $ROOT/$A/$H" | sha256sum -c -
+python -B scripts/reader_ledger.py --root "$ROOT" --ledger "$LEDGER" verify --input-archive "$A"
+```

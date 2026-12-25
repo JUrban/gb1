@@ -86,3 +86,37 @@ def test_reverse_lookup_keeps_identical_answers_from_different_models():
                 ledger.main()
             assert [json.loads(s)["identity"]["model"] for s in out.getvalue().splitlines()] == [
                 "reader-a", "reader-b"]
+
+
+def test_private_input_snapshot_is_explicit_and_never_used_for_an_output():
+    with tempfile.TemporaryDirectory() as temp:
+        root, book = setup(temp)
+        ledger.record(root, book, reader, "A", ["image"], ["answer"])
+        h = ledger.digest(root/"image")
+        archive = root/"archive"
+        archive.mkdir()
+        (archive/h).write_bytes((root/"image").read_bytes())
+        (archive/ledger.digest(root/"answer")).write_bytes((root/"answer").read_bytes())
+        restored = []
+        def check():
+            return ledger.verify(root, book, "trial", "A", input_archive="archive", restored=restored)
+        assert check() == 1 and not restored
+        (root/"image").write_bytes(b"second input")
+        with raises(ValueError):
+            ledger.verify(root, book, "trial", "A")
+        assert check() == 1 and restored == [("trial", "A", h)]
+        (root/"image").unlink()
+        assert check() == 1
+        (root/"answer").write_bytes(b"stale answer")
+        with raises(ValueError):
+            check()
+        (root/"answer").write_text("private wording")
+        (archive/h).write_bytes(b"incorrect")
+        with raises(ValueError):
+            check()
+        (archive/h).unlink()
+        with raises(ValueError):
+            check()
+        (archive/h).symlink_to(root/"answer")
+        with raises(ValueError):
+            check()

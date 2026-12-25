@@ -99,7 +99,7 @@ def record(root, ledger, identity, unit, inputs, outputs, parents=()):
                                 parents=links, inputs=ins, outputs=outs))
 
 
-def verify(root, ledger, run, unit):
+def verify(root, ledger, run, unit, *, input_archive=None, restored=None):
     """Rehash named bytes, reader and immediate parent receipts without writing."""
     data = json.loads(checked(ledger, receipt(run, unit)).read_bytes())
     reader = checked(ledger, Path(run) / "reader.json")
@@ -110,7 +110,20 @@ def verify(root, ledger, run, unit):
             raise ValueError("Parent receipt changed")
     for role in ("inputs", "outputs"):
         for name, expected in data[role].items():
-            if digest(checked(root, name)) != expected:
+            path = checked(root, name)
+            if role == "inputs" and input_archive is not None:
+                # A repository input can change after a pull. Only explicitly archived
+                # bytes with the original digest can stand in for it. Never apply to outputs.
+                if not re.fullmatch("[0-9a-f]{64}", expected):
+                    raise ValueError("Invalid input digest")
+                if not path.exists() or digest(path) != expected:
+                    snapshot = checked(root, Path(input_archive)/expected)
+                    if not snapshot.is_file() or digest(snapshot) != expected:
+                        raise ValueError(f"{run}/{unit} changed inputs and no matching archive entry")
+                    if restored is not None:
+                        restored.append((run, unit, expected))
+                continue
+            if digest(path) != expected:
                 raise ValueError(f"{run}/{unit} changed {role}")
     return len(data["outputs"])
 
@@ -126,7 +139,9 @@ def main():
     create.add_argument("--input", action="append", required=True)
     create.add_argument("--output", action="append", required=True)
     create.add_argument("--parent", action="append", default=[], help="run/unit")
-    sub.add_parser("verify")
+    check = sub.add_parser("verify")
+    check.add_argument("--input-archive", type=Path,
+                       help="relative directory under root containing earlier input bytes named by SHA-256")
     find = sub.add_parser("find")
     find.add_argument("output", help="relative path or SHA-256")
     a = parser.parse_args()
@@ -135,10 +150,11 @@ def main():
                      a.input, a.output, a.parent))
         return
     total = units = 0
+    archived = []
     for path in sorted(a.ledger.glob("*/units/*.json")):
         run, _, name = path.relative_to(a.ledger).parts
         if a.action == "verify":
-            total += verify(a.root, a.ledger, run, path.stem)
+            total += verify(a.root, a.ledger, run, path.stem, input_archive=a.input_archive, restored=archived)
             units += 1
         else:
             outs = json.loads(checked(a.ledger, receipt(run, path.stem)).read_bytes())["outputs"]
@@ -149,6 +165,8 @@ def main():
     if not units:
         raise SystemExit("No matching receipts")
     if a.action == "verify":
+        for name, key, h in archived:
+            print(f"Verified archived input for {name}/{key} at SHA-256 {h}")
         print(f"Verified {units} units, {total} output files")
 
 
