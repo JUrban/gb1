@@ -8,7 +8,8 @@ them against the manuscript.**  They are here so that they can be read, checked 
 
 The same chain, with the same settings, was measured on nine pages of this notebook that have a
 transcription (`reports/ms1927.md`, section 2c): **about one word in four to five was wrong** (24 % word
-errors, 21 % with the layout record made as it is made here, 18 % when struck-out text is left out).  Most
+errors, 21 % with the layout record made as it is made here, 18 % when struck-out text is left out; page by
+page between 15 and 23 %, and 37 % on one page whose insertions were placed wrongly).  Most
 of those errors were text read at the wrong place, struck-out text, and words the recogniser had never
 seen.  Nothing measured on the twenty pages below contradicts that estimate, and nothing confirms it
 either: there is no transcription to score them against.  What could be checked is in section 2d of the

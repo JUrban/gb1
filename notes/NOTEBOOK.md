@@ -6250,3 +6250,34 @@ of 427).  `passes apply` (answers routed, layout record carried and applied, rep
   finder misses and no answer format can add, ink of another sheet set apart but kept, struck text
   treated unevenly by the image readers.  None was changed during the run.  First repair: a cancelled
   page must not take a link.
+
+## N20: the other worker's review (folder 40) and a change of code during the run (13:12)
+
+The other worker wrote a review of the plan (`advice/adviser/40-n20/review.md`, before my report), an
+audit script and a repair, all while the run was going.  Checked point by point:
+
+1. *Count text changes on the text-only result, not on the final one.*  Done so: the 72 % is from
+   `readings_text_only`, applied before the image answers existed.  Its audit (`batches.py`, read in
+   full, read-only, run on the run folder) reproduces all my totals: 338 of 472 rows changed by the text
+   readers, 433 of 475 listed by the image readers, 1,061 checks, 48 unsure, 17 rows on another page.
+2. *Apply the rule to each reader.*  Right, and I had not.  Text readers 72 % and 71 %.  Image readers:
+   rows listed 78, 93, 98, 87, 92, 97, 96 %; unsure 1.6, 3.3, 6.0, 4.4, 9.0, 1.3, 5.4 % of checks.  No
+   reader was idle.  Held against single readers, pages 17-19 are under the 80 % (58 of 74; page 19 has
+   six rows set apart and formula rows) and three readers are under 4 % unsure.  Now in the report.
+3. *The 21-24 % is a comparison without an error bar for these pages.*  Agreed; the report and the
+   index of the pages now give the spread on the nine pages (15 to 23 % by block, one block 37 %) and
+   say that it is no measurement of the twenty.
+4. *"No 1927 transcription", and the fallback without a calibration file.*  The docstring of
+   `indicators.py` now says what the confidences rest on, and the script stops without a calibration.
+
+**The repair and the run.**  Commit 0f014ad (12:55) changed `layout_pass.py` and `layout_text.py`: a
+page with every row struck takes no link, two live pages with one number are ambiguous and the insertion
+stays in place.  It is the repair I had listed as the first one.  It arrived with my pull at 12:59,
+after `passes text` (12:51) and `passes look` (12:58) and before `passes apply` (13:01 text only,
+13:06 final).  So the last step of a run I had declared frozen ran on changed code, and I noticed only
+afterwards.  Checked: the layout tools of commit a901f70 (the version of this morning's measured run),
+on a copy of the run folder, give the same carried records and the same row texts in all 80 output
+files.  Lesson for runs with a second worker on the same repository: do not pull between the stages of a
+frozen run, or pin the commit in the run folder.
+**Reader briefs** are now in the repository (`config/reader_briefs.md`), so that a run can be repeated
+by someone who does not have my session.

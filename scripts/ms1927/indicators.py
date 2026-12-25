@@ -12,7 +12,9 @@ rows the text reader changed, the rows the image reader listed and the rows it e
 The probabilities were calibrated on transcribed rows of the 1929/30 manuscript; on other pages they are
 an estimate, and they say nothing about words that are missing or stand at the wrong place.  The use of
 this script is to put pages without a transcription beside pages with one: the same figures, the same
-code.  It opens no transcription.
+code.  It opens no transcription of the pages it is run on; the calibration, and the word counts behind
+a first reading's confidences, come from the transcribed 1929/30 pages.  Without a calibration file it
+stops: raw scores would be read as probabilities, and a word at exactly 1 would not be counted.
 """
 from __future__ import annotations
 
@@ -81,6 +83,8 @@ def main():
     from edition import machine
     import pipeline
     cal = machine.calibration(pipeline.defaults()["calibration"])
+    if cal.get("missing"):
+        raise SystemExit("no calibration file: the figures of this script would be raw scores")
     man = json.load(open(f"{a.run}/pages.json"))
     total, per = None, {}
     for k in page_list(a.pages):
