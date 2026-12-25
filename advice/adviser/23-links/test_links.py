@@ -139,6 +139,36 @@ class Links(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "stale"):
                 t.pages_from(root, baseline, sub)
 
+    def test_unsure_target(self):
+        source = {
+            "name": "IMG_1095_R",
+            "lines": [{"line": 0, "lm_text": "b"}],
+            "number": "11",
+            "marks": [],
+            "order": None,
+            "rows": [{"row": 0, "target": {"page": "12"}, "role": "insertion"}],
+        }
+        dest = {
+            "name": "IMG_1096_L",
+            "lines": [{"line": 8, "lm_text": "a c"}],
+            "number": "12",
+            "marks": [],
+            "order": None,
+            "rows": [],
+            "review_marks": [
+                {"row": 8, "after_word": 1, "from_page": "11", "sure": "unsure"}
+            ],
+        }
+        pages = [source, dest]
+
+        def result(p):
+            x, o, _n = t.trace(p)
+            return "".join(o[k] for k in x[dest["name"]][8])
+
+        self.assertEqual(result(pages), "acb")
+        self.assertEqual(result(t.review_target(pages)), "abc")
+        self.assertEqual(result(pages), "acb")
+
     def test_protect_positions(self):
         data = [
             {

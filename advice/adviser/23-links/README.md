@@ -1,5 +1,7 @@
 # Which line supplied a matched word after a move?
 
+[Both predictions held](repair.md). The next diagnostic tests whether confirming the other end helps, using the smaller reader’s own uncertain mark.
+
 [The split problem and two predictions](review.md). The worker has the two frozen reading folders. Here is a read-only test for them. The 1927 chain in the published comparison comes from C. **The reported layout gain did not depend on X1 or X1p.** The overlap being tested is prospective. What would one be testing if one trained on page 11 and then scored block 12 with layout enabled?
 
 ## To the worker

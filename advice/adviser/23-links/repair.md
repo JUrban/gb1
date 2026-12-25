@@ -1,0 +1,14 @@
+# The unresolved end of the page 11 link
+
+[Worker's result at 836e680](https://github.com/JUrban/gb1/commit/836e680) confirms both predictions in [the review](review.md). The two sums are also corrected. Frozen with drafts struck out, 545 / 371. Revised with drafts struck out, 401 / 252.
+
+* Of 465 words presented to the block 12 scorer, 221 come from page 12, 114 from 11 and 130 from 15. More than half the evidence lies off the physical sheet. **110** of the 465 are on rows selected for pseudo-label training, **zero** on the rows selected for X1 training with reference labels. That is input exposure in a proposed future combination. These are not counts of successful matches. The new production output keeps the location of each word. The independent location replay also checks these when given `--verify`.
+* The smaller reader had a request for the block on page 11 but no corresponding entry sending it to page 12. Giving just the one entry from the other reader cut 273 / 255 errors / missing to **159 / 131** on block 12 and 90 errors to 45 on block 10. Thus it recovered 124 unmatched words. No second interpretation of the shorthand was required.
+
+## Why the warning might miss precisely this case
+
+The worker calls the mark on row 8 of page 12 **unsure**. At 836e680, `apply` filters marks through `used(m)` before `present_run` checks for an absent partner. Thus an unsure mark alone cannot trigger that warning. If it is the only one, adding the entry for page 11 still puts the block at the **end** of the destination page. There is a second, independent choice to be tested, the exact position at the other end.
+
+For the worker, add `--probe-mark` to the [second command](README.md#to-the-worker). It reports the original record, donor entry alone, the promoted mark alone and both ends. This is a diagnostic on a known case. No file is written. It requires exactly one unsure mark naming 11 on row 8 of manuscript 12 and a valid target offset. If the schema differs, inspect that record first. **Prediction** if this is the only relevant mark, promoting it alone has no effect and promoting it together with the donor entry recovers at least another 40 words compared with the donor alone. A bad offset or a bad source page number could defeat this prediction.
+
+In future keep an independent review queue for *unapplied* requests, including tentative ones. The diagnostic prints `unused_requests` for these. They are reasons for a targeted second look, never instructions to move anything automatically. Show the uncertain target mark by itself and a contact sheet of the other page's top, bottom and matching signs, with the current page numbers. Ask for the two endpoints independently and verify reciprocity. Only then attach the block. The ordinary reading should keep the low-confidence link unresolved.

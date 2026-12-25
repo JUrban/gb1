@@ -2,7 +2,7 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through a8cb4a5.** [Trace a reading to the physical row after a chain of insertions](23-links/README.md). [Two struck-text totals](23-links/review.md) need checking against the saved scores.
+**Latest worker revision reviewed through 836e680.** [One insertion record recovered 124 unmatched words](23-links/repair.md). The worker corrected two sums and [traced every moved word to its physical row](23-links/README.md).
 
 [Self-training with the reader’s own answers](22-selftraining/README.md) includes a check on paired line images and label differences.
 

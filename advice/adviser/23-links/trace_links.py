@@ -64,6 +64,11 @@ def pages_from(run, folder, sub):
                 "lines": lines,
                 "rows": rows,
                 "marks": marks,
+                "review_marks": [
+                    m
+                    for m in record.get("marks") or []
+                    if isinstance(m, dict) and not lp.used(m)
+                ],
                 "number": record.get("page_number"),
                 "order": record.get("order"),
             }
@@ -130,6 +135,11 @@ def validate_saved(folder, view, origins):
         if list(expected) != [l["line"] for l in lines]:
             raise ValueError("saved row order changed")
         for l in lines:
+            if (
+                "layout_sources" in l
+                and [tuple(t) for t in l["layout_sources"]] != expected[l["line"]]
+            ):
+                raise ValueError(f"saved locations differ at {name}")
             if [origins[t] for t in expected[l["line"]]] != lp.row_text(l).split():
                 raise ValueError(f"saved layout output differs at {name}")
     return len(view)
@@ -260,6 +270,29 @@ def transplant(pages, donor):
     return result
 
 
+def review_target(pages):
+    """What if a second reader confirmed just the one uncertain position at 12.08?"""
+    result = copy.deepcopy(pages)
+    numbers = load(ROOT / "annotations/ms1927/mapping.json")["pages"]
+    (target,) = [p for p in result if numbers.get(p["name"]) == 12]
+    (mark,) = [
+        m
+        for m in target["review_marks"]
+        if m.get("sure") == "unsure"
+        and lp._digits(m.get("from_page")) == "11"
+        and m.get("row") == 8
+    ]
+    if not any(
+        l["line"] == 8
+        and 0 <= int(mark.get("after_word") or 0) <= len(lp.row_text(l).split())
+        for l in target["lines"]
+    ):
+        raise ValueError("review position is outside recipient row")
+    target["review_marks"].remove(mark)
+    target["marks"].append({**mark, "sure": "probable"})
+    return result
+
+
 def train_keys(path):
     items = [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
     keys = {(r["page"], int(r["line"])) for r in items}
@@ -280,7 +313,14 @@ def main():
     parser.add_argument(
         "--donor", type=Path, help="layout folder with a proposed insertion"
     )
+    parser.add_argument(
+        "--probe-mark",
+        action="store_true",
+        help="also try accepting the uncertain mark at 12.08, in memory only",
+    )
     a = parser.parse_args()
+    if a.probe_mark and not a.donor:
+        parser.error("--probe-mark requires --donor")
     training = {
         tag: train_keys(path)
         for tag, path in [("X1", a.aligned), ("X1p", a.chain)]
@@ -291,6 +331,9 @@ def main():
     if a.donor:
         donor, _ = pages_from(a.run, a.donor, a.sub)
         variants["add_11_to_12"] = transplant(pages, donor)
+        if a.probe_mark:
+            variants["mark_only"] = review_target(pages)
+            variants["both_ends"] = review_target(variants["add_11_to_12"])
     result = {"metadata": checks}
     for name, p in variants.items():
         view, origins, notes = trace(p)
@@ -300,6 +343,12 @@ def main():
             item["matched_files"] = validate_saved(a.verify, view, origins)
         if a.reference:
             item["block12"] = at12(view, origins, training, a.reference)
+        item["unused_requests"] = [
+            {"destination": pg["name"], "row": m.get("row"), "source": m["from_page"]}
+            for pg in p
+            for m in pg.get("review_marks", [])
+            if m.get("from_page") is not None
+        ]
         result[name] = item
     print(json.dumps(result, indent=2))
 
