@@ -6557,3 +6557,57 @@ changed in all twenty), republished to `edition/ms1927`, index and report update
 This costs nothing and halves the error of what a reader of a page file reads first.  It was there to be
 seen since the layout step existed; I looked at the scores of the reading files and not at the page a
 reader gets.
+
+## Plan N79: the rest of the 1927 notebook (13:50; nothing run yet; code frozen at 64e51da until the last stage)
+
+**The user:** "yes, read them all", to my question whether to read "the remaining 58 pages … (about 6.4M
+Opus tokens)".
+
+**The count was wrong.**  The chain has read 38 of the notebook's page images (1-16, 20, 21 this morning,
+17-19 and 22-38 at noon).  Unread are not 58 but **79**: the 69 page images at positions 39 to 107 of arm
+C's run, and the ten loose leaves that the page finder had lost at first (writer's pages 52, 57, 60, 73,
+76, 81, 84, 92, 101, 105; recovered for arm P on the 24th, never read with the clean recogniser).  My 58
+had left out the pages that carry a few transcribed words and had forgotten the leaves.  "All" is 79, and
+the later pages are thinner (formula pages), so the cost is not 79/58 of the quote: 1,553 rows and about
+12,900 words at first reading, against 454 rows and 4,221 words for the twenty pages.  **Estimate 6.8 to
+7.5 million tokens** (by words, by rows), where I had told the user 6.4.  I go ahead on the user's "all"
+and report the corrected count and the real cost.
+
+**Chain.**  The one measured this morning and run at noon, no setting changed: arm C's first reading
+(the ten leaves are being read now with the same recogniser, decoder and switch, on the CPU:
+`S/c_sup.sh` -> `data/ms1927/C_sup`), `passes layout`, `passes text`, `passes look --gallery
+data/ms1927/gallery`, `passes apply`, in a fresh run folder `data/ms1927/N79` whose page list is that of
+the 117-page run (positions 1-107 as before, the leaves at 108-117).  Readers: Opus, the briefs of
+`config/reader_briefs.md` word for word, the instruction files and the gallery compared byte for byte
+with this morning's.  Code as of commit 64e51da (layout tools with the other worker's repair of 12:55; the
+page reports now end with the text in the writer's order); **no pull until the last stage is applied**.
+* layout: 19 readers, four pages each (three with five), a leaf with the other leaf of its photograph;
+* text: 8 readers, ten pages each (one eleven, one eight), in the writer's order: each leaf goes to the
+  reader who has its neighbours, and the page list in the brief says where it belongs;
+* image: 27 readers, three pages each (the last two readers two).
+In waves of at most ten readers.
+
+**A blind test comes with it.**  Ten of the pages carry blocks of the transcription that no reader stage
+has ever been run on: 73, 78, 81, 84, 85, 90, 91, 101, 104, 105 (805 reference words in blocks of 30
+words or more; five of them on the leaves).  Blocks 78, 90, 91 and 104 were used this morning to compare
+recognisers at first reading; nothing of the reader stages, the layout step or the applier was developed
+or tuned on any of the ten.  The chain is frozen, so their score is the first measurement of the chain
+on pages off its development set since the six blocks of this morning, and on a different kind of page
+(few words between formulas).  First-reading figures for these blocks follow below before any reader
+starts.
+
+**Expectations** (the same indicators as at noon, where all held):
+text readers change 55 to 75 % of the rows; image readers list at least 80 % of the rows and leave 4 to
+9 % of their checks unsure; after both passes mean mark 0.86 to 0.89 and 11 to 14 % predicted misread;
+every reader log clean; cost 6.8 to 7.5M.  Probability that all hold: 0.5 (54 readers instead of 14, and
+thinner pages: the likeliest miss is a reader of formula pages who lists few rows).
+Blind blocks, pooled, layout record applied and struck text kept (the measure of this morning): between
+0.35 and 0.55 of the first reading's error (six blocks this morning: 0.41; development blocks: 0.42),
+probability 0.6; I expect them on the high side of that, since formula pages give the text reader less
+context.  Of the words read that are not extra, 85 to 92 % right.
+
+**Rule.**  The pages are published as at noon (`edition/ms1927`), with the estimate taken from the
+measured blocks of this notebook, the blind blocks now included whatever they show.  A reader that falls
+outside (changes almost nothing or almost everything, lists few rows, stops early, reads outside its
+folder) has its pages named and not counted as read; no reader is run again without that being said
+here first.  Nothing in the chain is changed between the stages, whatever the stages show.
