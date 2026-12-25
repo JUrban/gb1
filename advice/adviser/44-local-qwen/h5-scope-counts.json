@@ -1,0 +1,66 @@
+{
+  "sweep": {
+    "cases": 560,
+    "full_count_failures": 0,
+    "nonzero_counts_with_no_collated_pages": 134
+  },
+  "examples": {
+    "partial_scope": [
+      {
+        "n": 1,
+        "exact": 1,
+        "off": 0,
+        "unread": 0,
+        "extra": 0
+      },
+      {
+        "n": 0,
+        "exact": 0,
+        "off": 0,
+        "unread": 0,
+        "extra": 0
+      }
+    ],
+    "full_scope": [
+      {
+        "n": 1,
+        "exact": 1,
+        "off": 0,
+        "unread": 0,
+        "extra": 0
+      },
+      {
+        "n": 1,
+        "exact": 1,
+        "off": 0,
+        "unread": 0,
+        "extra": 0
+      }
+    ],
+    "swapped": {
+      "n": 2,
+      "exact": 0,
+      "off": 2,
+      "unread": 0,
+      "extra": 0
+    },
+    "repeated": {
+      "AB": {
+        "n": 1,
+        "exact": 1,
+        "off": 0,
+        "unread": 0,
+        "extra": 0
+      },
+      "BA": {
+        "n": 1,
+        "exact": 0,
+        "off": 1,
+        "unread": 0,
+        "extra": 0
+      }
+    },
+    "lost_words": 1,
+    "skipped_nonmarker_formula": 0
+  }
+}
