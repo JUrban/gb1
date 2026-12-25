@@ -8624,3 +8624,32 @@ tokens a page, every log clean, 63 valid answer files.  Text readers: 7 of nine 
 readers: 21 of three pages; then editors (7 of nine pages) and collators (32, two pages each), then the
 second formula reading on pages with a formula of eleven or more symbols.  All 1934 text stays in
 `data/ms1934` (not in git) until the comparison freeze.
+
+## 1934: first reading done, 41 of 63 pages through the layout readers; one page photographed three times (25 Dec 2026, 21:28)
+
+**First reading** done at 21:25 (39 minutes on the CPU for 33 photographs, 63 page images): 1,424 rows,
+8,604 words, mean p 0.759, **predicted errors 24.1 %** (1927, the 20 untranscribed pages: 23.5 %), classes
+H/M/L/U 41.6 / 33.1 / 20.3 / 5.0 %.
+
+**Layout, first ten readers (pages 1 to 41):** 1,156,636 tokens (28.2k a page; expected 25k to 30k), 345
+tool calls, all ten logs clean (no path outside the reader's folder), 41 valid answer files.  Sums of the
+answers: 53 rows struck wholly, 57 partly, 100 struck stretches without a word in the reading, 58
+insertions, 116 pieces, 295 rows set apart, 13 headings, 8 pages with an order given, 13 entries marked
+unsure.  The writer's page number was read on 21 of the 41 pages.  The promised check: `passes layout`
+run over all 63 pages after the first reading ended; all 63 page files of the readers' folders are byte
+for byte those of that run.  The last six readers (pages 42 to 63) run now, same prompt.
+
+**Second photographs.**  The readers read the writer's number 14 on three page images (positions 22, 24,
+26) and 15 on two (23, 27).  I looked at the photographs: positions 22, 24 and 26 show the same sheet
+(the writer's page 14); in 24 its right edge is cut off, and position 25 beside it is the writer's page
+14a.  Positions 26 and 27 show pages 14 and 15 again with a loose folded slip lying across the opening,
+which covers most of page 15; the slip (a derivation tree) is in no other photograph.  Decision, by the
+rule of the 1927 notebook (second photographs are left out, there before the run): **position 24 is left
+out of the stages after layout** (nothing on it that position 22 does not show); **26 and 27 stay**,
+because they are the only photographs of the slip; the text of page 14 will therefore stand twice in the
+running text (positions 22 and 26), which the page statement says.  If the last six readers find more
+second photographs, the same rule decides.  The text and image groups are formed over the pages kept
+(text: seven readers of about nine consecutive pages; image: three pages a reader), collator packets by
+opening.  A by-product I did not design: positions 22 and 26 will be read twice by different image
+readers and collators (the text reader of that stretch sees both); I will give their agreement as an
+observation, not as a measure.
