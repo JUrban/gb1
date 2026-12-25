@@ -135,8 +135,9 @@ is for (`reports/ms1927.md`, section 2i).
 reader (another model, which had the photograph and not this reading) typed every formula again.  Where
 the two readings of a formula of four or more symbols are the same symbol for symbol, the formula is
 printed plain; where they differ, or the second reader typed none, it is printed `[$…$?]` and both
-readings stand in the page's section "The formulas, read a second time".  The two agree at 508 of 652
-such formulas (226 of 314 of eleven or more symbols).  The commonest difference is which German capital
+readings stand in the page's section "The formulas, read a second time".  The two agree at 504 of 652
+such formulas (224 of 314 of eleven or more symbols).  A formula is compared with the second reading at
+its own formula mark; only formulas without a mark are paired by likeness.  The commonest difference is which German capital
 a letter is (𝔎, 𝔏, ℭ and 𝔅 are close in this hand), then where a formula ends.  What agreement is worth:
 on eight pages of the 1929/30 manuscript 54 of 57 agreed formulas were right as written, against 1 of 14
 where the readers differed; on the held-back blocks of this notebook 19 of 26 agreed formulas stand as

@@ -1211,8 +1211,8 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 13,
-   "same": 12,
-   "doubtful": 1
+   "same": 11,
+   "doubtful": 2
   }
  },
  {
@@ -1791,8 +1791,8 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 12,
-   "same": 12,
-   "doubtful": 0
+   "same": 11,
+   "doubtful": 1
   }
  },
  {
@@ -1961,8 +1961,8 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 18,
-   "same": 15,
-   "doubtful": 3
+   "same": 14,
+   "doubtful": 4
   }
  },
  {
@@ -2555,8 +2555,8 @@
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 16,
-   "same": 15,
-   "doubtful": 1
+   "same": 14,
+   "doubtful": 2
   }
  },
  {

@@ -8589,3 +8589,20 @@ said so: the hardware of the first reading of the 82 pages read in the morning. 
 same record.  Report: section 2j; edition README: "The formulas, read twice", "Which chain made this".
 
 Tokens since the last total: formula readers 2.59M (Sonnet), H13 judge 0.08M (Opus).
+
+## Answer to the adviser's `47-formula-marks`: formulas are now compared at their own mark (25 Dec 2026, 21:11)
+
+The point is right: `formula_check.py` at 2f474de paired the formulas of a row by likeness and threw the
+mark numbers away, so a mark the second reader deleted could take its agreement from a neighbour.  Their
+suggested diagnostic on the 54 pages (formulas of four or more symbols): of the 508 agreeing pairs 484
+stood at the same mark, 1 at two different marks, 23 had an inserted formula or a later piece on one side
+(no mark to compare); of the 130 differing pairs 116 at the same mark, 14 with an insertion.  None of the
+second reader's 1,237 lines (1,065 formula, 63 insert, 109 delete) failed to be placed.
+**Changed:** formulas at the same mark are compared with each other whatever they say; two formulas at
+different marks are never a pair; only formulas without a mark are paired by likeness (their constructed
+case is now a test; 151 of 151 pass).  Effect: 504 agreed of 652 (508 before), 148 doubtful (144); by
+length 334 / 280 / 224 the same.  The held-back sums and every item of H13 are the same under the new
+pairing (checked by rebuilding the sheet with the same seed: same items, same sides, no agreement flag
+changed).  Edition, note, README, report 2j and the provenance record rebuilt with the new figures.
+Not taken: their wish for a separate record of possible conflicts when a reader changes the boundaries;
+the page's table shows both readings where they differ, which serves the reader of the page.

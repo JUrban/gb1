@@ -399,3 +399,17 @@ def test_the_provenance_record_names_the_stages_each_page_went_through():
     assert R["chain"] == "chain" and R["code_commit"] == "abc" and "first_packet_pages" not in R
     assert R["pages"][0]["stages"][-1] == "apply" and R["pages"][1]["stages"][-2:] == ["editor", "collation"] and R["pages"][1]["collation_packet"].startswith("v1")
     assert R["pages"][2]["stages"][-1] == "formulas_second" and R["pages"][2]["collation_packet"] == "v2" and R["pages"][2]["formulas_second"]["doubtful"] == 1
+
+
+def test_a_formula_is_compared_with_the_second_reading_at_its_own_mark():
+    """The other worker's case (advice/adviser/47-formula-marks): the second reader deletes mark 2 and types at mark 1
+    what the collator typed at mark 2.  Neither formula of the collator is confirmed."""
+    import formula_check as F
+    tok = lambda text, k: dict(text=text, row=1, k=k, struck=False, cert=90)
+    first = [tok("$a + b = c$", 1), tok("$a + b = d$", 2)]; second = [tok("$a + b = d$", 1)]
+    cnt, extra = F.compare(first, second, "P")
+    assert first[0]["second"] == dict(text="$a + b = d$", same=False) and first[1]["second"] == dict(text=None, same=False) and not extra
+    first = [tok("$a + b = c$", 1), tok("$a + b = d$", None)]; second = [tok("$a + b = d$", None), tok("$a + b = c$", 1)]
+    F.compare(first, second, "P")                            # an inserted formula has no mark: paired by likeness
+    assert first[0]["second"]["same"] and first[1]["second"]["same"]
+

@@ -8,7 +8,9 @@ row by row, and writes the collated token lists again with one more field on eve
 
     second = {"text": the second reader's formula or null, "same": true | false}
 
-`same` is true when the two are identical symbol for symbol after normalisation (`src/formulas.py`).  `collate.py
+`same` is true when the two are identical symbol for symbol after normalisation (`src/formulas.py`).  Formulas at
+the same formula mark are compared with each other; only formulas without a mark are paired by likeness (the other
+worker's review, advice/adviser/47-formula-marks).  `collate.py
 edition` prints a formula of four or more symbols that the second reader typed differently, or not at all, as
 doubtful.  Measured on eight pages of the 1929/30 manuscript (notebook, 25 Dec 2026, H12): where two readings of a
 formula of four or more symbols agree, it is right as written at 54 of 57; where they differ, the collator's is
@@ -40,8 +42,34 @@ def formulas_by_row(tokens, page):
     rows = collections.defaultdict(list)
     for i, t in enumerate(tokens):
         if not t["struck"] and FORMULA.match(t["text"]) and symbols(t["text"]):
-            rows[(t.get("pg") or page, t["row"])].append((i, symbols(t["text"]), t["text"]))
+            rows[(t.get("pg") or page, t["row"])].append((i, symbols(t["text"]), t["text"], t.get("k")))
     return rows
+
+
+def pair_by_mark(first, second):
+    """Pairs (i, j) of the formulas of one row.  Two formulas that stand at the same formula mark (the same word
+    number of the reading both readers were shown) belong together whatever they say; a mark that the second reader
+    deleted or left alone must not lend its formula's partner to a neighbour.  Formulas without a mark (inserted, or
+    a later piece of a split formula) and those whose mark the other reader has no formula at are paired by what
+    they share, in order (`pair`)."""
+    at = {}
+    for j, f in enumerate(second):
+        if f[3] is not None:
+            at.setdefault(f[3], j)
+    out, used = [], set()
+    for i, f in enumerate(first):
+        j = at.get(f[3]) if f[3] is not None else None
+        if j is not None and j not in used:
+            out.append((i, j)); used.add(j)
+    ri = [i for i in range(len(first)) if i not in {i for i, _ in out}]; rj = [j for j in range(len(second)) if j not in used]
+    marks1 = {f[3] for f in first if f[3] is not None}; marks2 = {f[3] for f in second if f[3] is not None}
+    for i, j in pair([first[i] for i in ri], [second[j] for j in rj]):
+        a, b = (ri[i] if i is not None else None), (rj[j] if j is not None else None)
+        if a is not None and b is not None and first[a][3] is not None and second[b][3] is not None:
+            out += [(a, None), (None, b)]                   # two different marks: not the same formula
+        else:
+            out.append((a, b))
+    return sorted(out, key=lambda x: (x[0] if x[0] is not None else len(first), x[1] if x[1] is not None else -1))
 
 
 def pair(first, second):
@@ -75,11 +103,11 @@ def compare(tokens, other, page, read=None):
     for key in sorted(set(A) | set(B)):
         if read is not None and key[0] not in read:
             continue
-        for i, j in pair(A.get(key, []), B.get(key, [])):
+        for i, j in pair_by_mark(A.get(key, []), B.get(key, [])):
             if i is None:
                 extra.append(dict(pg=key[0], row=key[1], text=B[key][j][2])); cnt["only the second reader"] += 1
                 continue
-            idx, sym, _ = A[key][i]; k = length_class(len(sym))
+            idx, sym = A[key][i][:2]; k = length_class(len(sym))
             if j is None:
                 tokens[idx]["second"] = dict(text=None, same=False); cnt[(k, "no formula there")] += 1
             else:

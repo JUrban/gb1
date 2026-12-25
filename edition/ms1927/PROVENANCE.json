@@ -74,7 +74,7 @@
    }
   ]
  },
- "code_commit": "2f474de90ae784edc081f40f5b1aefca90cd6fb4",
+ "code_commit": "948371acae2233bb50254dfc77d397051cc6ed03",
  "written": "2026-12-25",
  "results": "edition/ms1927: machine reading of 92 pages of the 1927 notebook that have no transcription",
  "source": "photos/PB-Vorl1927 (metadata-free copies of the photographs)",
@@ -897,8 +897,8 @@
    "formulas_second": {
     "by": "claude-sonnet-5-6",
     "compared": 13,
-    "same": 12,
-    "doubtful": 1
+    "same": 11,
+    "doubtful": 2
    }
   },
   {
@@ -1257,8 +1257,8 @@
    "formulas_second": {
     "by": "claude-sonnet-5-6",
     "compared": 12,
-    "same": 12,
-    "doubtful": 0
+    "same": 11,
+    "doubtful": 1
    }
   },
   {
@@ -1372,8 +1372,8 @@
    "formulas_second": {
     "by": "claude-sonnet-5-6",
     "compared": 18,
-    "same": 15,
-    "doubtful": 3
+    "same": 14,
+    "doubtful": 4
    }
   },
   {
@@ -1765,8 +1765,8 @@
    "formulas_second": {
     "by": "claude-sonnet-5-6",
     "compared": 16,
-    "same": 15,
-    "doubtful": 1
+    "same": 14,
+    "doubtful": 2
    }
   },
   {
