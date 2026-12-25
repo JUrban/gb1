@@ -216,6 +216,41 @@ def rotation(xs, different=False):
     }
 
 
+def risk(xs):
+    # Full cost, with errors on the confirmation itself included.
+    reference = Counter(s for x in xs for s in x.truth)
+    result = {
+        "capitals": sum(reference.values()),
+        "all_plain_errors": reference["fraktur"],
+        "all_fraktur_errors": reference["plain"],
+    }
+    for role in (False, True):
+        observed = score(xs, {}, role=role)
+        extra = observed["extra_errors_at_five_percent_including_checks"]
+        slope = round(extra * 20)
+        unasked_slope = slope - observed["checks"]
+        result["role" if role else "first"] = {
+            "errors_at_five_percent": round(observed["errors"] + extra, 4),
+            "unasked_errors_at_five_percent": round(
+                observed["errors"] + unasked_slope / 20, 4
+            ),
+            "flip_rate_equal_to_plain": round(
+                (reference["fraktur"] - observed["errors"]) / slope, 6
+            )
+            if slope
+            else None,
+            "unasked_flip_rate_equal_to_plain": round(
+                (observed["all_plain"] - observed["errors"]) / unasked_slope, 6
+            )
+            if unasked_slope
+            else None,
+            "pages_with_errors": sorted(
+                {x.page for x in xs if score([x], {}, role=role)["errors"]}
+            ),
+        }
+    return result
+
+
 def summary(data, guess):
     examples, meta = data
     xs = [x for x in examples if len(x.base) > 1]
@@ -236,6 +271,7 @@ def summary(data, guess):
             "quantifiers": sum(len(x.quant) for x in xs),
             "mixed_first_style_pages": len({x.page for x in mixed}),
         },
+        "risk": risk(xs),
         "first": score(xs, guess),
         "different_base": score(xs, guess, different=True),
         "role": score(xs, guess, role=True),

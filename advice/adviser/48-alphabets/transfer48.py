@@ -20,12 +20,11 @@ def prior(guide):
     by_base = defaultdict(Counter)
     for x in guide:
         by_base[x.base][x.style] += 1
-    return {
-        b: next(iter(winners))
-        if len(winners := {s for s, n in c.items() if n == max(c.values())}) == 1
-        else "plain"
-        for b, c in by_base.items()
-    }
+    winners = {}
+    for base, votes in by_base.items():
+        top = [s for s, n in votes.items() if n == max(votes.values())]
+        winners[base] = top[0] if len(top) == 1 else "plain"
+    return winners
 
 
 def groups(xs, key):
@@ -61,6 +60,7 @@ def context(xs, guide):
     for name, key in {
         **GROUPS,
         "packet": lambda a: a.half,
+        "packet_page": lambda a: (a.half, a.page),
         "expression": lambda a: a.expr,
     }.items():
         batches = groups(xs, key)

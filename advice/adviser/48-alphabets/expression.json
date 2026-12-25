@@ -12,6 +12,27 @@
       "quantifiers": 3,
       "mixed_first_style_pages": 6
     },
+    "risk": {
+      "capitals": 146,
+      "all_plain_errors": 98,
+      "all_fraktur_errors": 48,
+      "first": {
+        "errors_at_five_percent": 9.1,
+        "unasked_errors_at_five_percent": 6.8,
+        "flip_rate_equal_to_plain": 0.676056,
+        "unasked_flip_rate_equal_to_plain": 0.65625,
+        "pages_with_errors": [
+          63
+        ]
+      },
+      "role": {
+        "errors_at_five_percent": 7.15,
+        "unasked_errors_at_five_percent": 4.85,
+        "flip_rate_equal_to_plain": 0.685315,
+        "unasked_flip_rate_equal_to_plain": 0.659794,
+        "pages_with_errors": []
+      }
+    },
     "first": {
       "checks": 46,
       "n": 100,
@@ -96,6 +117,34 @@
       "mixed_style_expressions": 8,
       "quantifiers": 29,
       "mixed_first_style_pages": 10
+    },
+    "risk": {
+      "capitals": 804,
+      "all_plain_errors": 64,
+      "all_fraktur_errors": 740,
+      "first": {
+        "errors_at_five_percent": 51.0,
+        "unasked_errors_at_five_percent": 39.25,
+        "flip_rate_equal_to_plain": 0.066667,
+        "unasked_flip_rate_equal_to_plain": 0.051376,
+        "pages_with_errors": [
+          60,
+          68,
+          82,
+          97,
+          101,
+          119
+        ]
+      },
+      "role": {
+        "errors_at_five_percent": 44.15,
+        "unasked_errors_at_five_percent": 32.4,
+        "flip_rate_equal_to_plain": 0.076016,
+        "unasked_flip_rate_equal_to_plain": 0.056818,
+        "pages_with_errors": [
+          119
+        ]
+      }
     },
     "first": {
       "checks": 235,

@@ -57,6 +57,12 @@
       "capitals_in_mixed_groups": 166,
       "same_letter_contrast": 139
     },
+    "packet_page": {
+      "groups": 12,
+      "mixed_groups": 12,
+      "capitals_in_mixed_groups": 166,
+      "same_letter_contrast": 70
+    },
     "expression": {
       "groups": 66,
       "mixed_groups": 2,
