@@ -1,0 +1,221 @@
+{
+  "total": {
+    "text_vs_first": {
+      "n": 2852,
+      "rows": 540,
+      "fills": 0,
+      "gaps": 0,
+      "primary": 425,
+      "donor": 720,
+      "bridged": 425,
+      "row_min": 405,
+      "span_min": 394
+    },
+    "text_vs_best": {
+      "n": 2852,
+      "rows": 540,
+      "fills": 0,
+      "gaps": 0,
+      "primary": 425,
+      "donor": 410,
+      "bridged": 425,
+      "row_min": 404,
+      "span_min": 404
+    },
+    "look_vs_text": {
+      "n": 2852,
+      "rows": 540,
+      "fills": 0,
+      "gaps": 0,
+      "primary": 318,
+      "donor": 425,
+      "bridged": 318,
+      "row_min": 307,
+      "span_min": 306
+    },
+    "look_vs_best": {
+      "n": 2852,
+      "rows": 540,
+      "fills": 0,
+      "gaps": 0,
+      "primary": 318,
+      "donor": 318,
+      "bridged": 318,
+      "row_min": 318,
+      "span_min": 318
+    },
+    "text_vs_sonnet": {
+      "n": 1880,
+      "rows": 351,
+      "fills": 0,
+      "gaps": 0,
+      "primary": 261,
+      "donor": 303,
+      "bridged": 261,
+      "row_min": 255,
+      "span_min": 252
+    }
+  },
+  "folds": {
+    "0": {
+      "text_vs_first": {
+        "n": 933,
+        "rows": 186,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 123,
+        "donor": 237,
+        "bridged": 123,
+        "row_min": 117,
+        "span_min": 114
+      },
+      "text_vs_best": {
+        "n": 933,
+        "rows": 186,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 123,
+        "donor": 114,
+        "bridged": 123,
+        "row_min": 114,
+        "span_min": 114
+      },
+      "look_vs_text": {
+        "n": 933,
+        "rows": 186,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 87,
+        "donor": 123,
+        "bridged": 87,
+        "row_min": 81,
+        "span_min": 81
+      },
+      "look_vs_best": {
+        "n": 933,
+        "rows": 186,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 87,
+        "donor": 87,
+        "bridged": 87,
+        "row_min": 87,
+        "span_min": 87
+      },
+      "text_vs_sonnet": {
+        "n": 933,
+        "rows": 186,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 123,
+        "donor": 149,
+        "bridged": 123,
+        "row_min": 121,
+        "span_min": 119
+      }
+    },
+    "1": {
+      "text_vs_first": {
+        "n": 947,
+        "rows": 165,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 138,
+        "donor": 228,
+        "bridged": 138,
+        "row_min": 131,
+        "span_min": 128
+      },
+      "text_vs_best": {
+        "n": 947,
+        "rows": 165,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 138,
+        "donor": 132,
+        "bridged": 138,
+        "row_min": 128,
+        "span_min": 128
+      },
+      "look_vs_text": {
+        "n": 947,
+        "rows": 165,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 113,
+        "donor": 138,
+        "bridged": 113,
+        "row_min": 108,
+        "span_min": 108
+      },
+      "look_vs_best": {
+        "n": 947,
+        "rows": 165,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 113,
+        "donor": 113,
+        "bridged": 113,
+        "row_min": 113,
+        "span_min": 113
+      },
+      "text_vs_sonnet": {
+        "n": 947,
+        "rows": 165,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 138,
+        "donor": 154,
+        "bridged": 138,
+        "row_min": 134,
+        "span_min": 133
+      }
+    },
+    "2": {
+      "text_vs_first": {
+        "n": 972,
+        "rows": 189,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 164,
+        "donor": 255,
+        "bridged": 164,
+        "row_min": 157,
+        "span_min": 152
+      },
+      "text_vs_best": {
+        "n": 972,
+        "rows": 189,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 164,
+        "donor": 164,
+        "bridged": 164,
+        "row_min": 162,
+        "span_min": 162
+      },
+      "look_vs_text": {
+        "n": 972,
+        "rows": 189,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 118,
+        "donor": 164,
+        "bridged": 118,
+        "row_min": 118,
+        "span_min": 117
+      },
+      "look_vs_best": {
+        "n": 972,
+        "rows": 189,
+        "fills": 0,
+        "gaps": 0,
+        "primary": 118,
+        "donor": 118,
+        "bridged": 118,
+        "row_min": 118,
+        "span_min": 118
+      }
+    }
+  }
+}

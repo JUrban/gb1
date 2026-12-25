@@ -1,0 +1,89 @@
+{
+  "reference": {
+    "all": {
+      "blocks": 29,
+      "before": 4024,
+      "after": 4110,
+      "perfect_errors_before": 187,
+      "perfect_errors_after": 0
+    },
+    "eligible": {
+      "blocks": 24,
+      "before": 3948,
+      "after": 4034,
+      "perfect_errors_before": 187,
+      "perfect_errors_after": 0
+    },
+    "found": {
+      "blocks": 19,
+      "before": 3557,
+      "after": 3629,
+      "perfect_errors_before": 157,
+      "perfect_errors_after": 0
+    },
+    "eye": {
+      "blocks": 4,
+      "before": 1086,
+      "after": 1108,
+      "perfect_errors_before": 46,
+      "perfect_errors_after": 0
+    },
+    "passes_to_10": {
+      "blocks": 9,
+      "before": 2171,
+      "after": 2209,
+      "perfect_errors_before": 84,
+      "perfect_errors_after": 0
+    },
+    "complete_to_10": {
+      "blocks": 8,
+      "before": 1915,
+      "after": 1949,
+      "perfect_errors_before": 75,
+      "perfect_errors_after": 0
+    }
+  },
+  "first_comparison": {
+    "p": [
+      60,
+      66,
+      109,
+      180
+    ],
+    "e": [
+      40,
+      43,
+      82,
+      121
+    ],
+    "difference": [
+      20,
+      23,
+      27,
+      59
+    ],
+    "max_one_per_gap": 38,
+    "minimum_errors_after_gap_only": 248,
+    "more_reductions_for_20_percent": 27
+  },
+  "word_list_comparison": {
+    "unseen": {
+      "n": 118,
+      "min_g8_correct": 88,
+      "max_list_correct": 12,
+      "min_net": 76
+    },
+    "once_scored": {
+      "n": 70,
+      "min_g8_correct": 40,
+      "max_list_correct": 12,
+      "min_net": 28
+    },
+    "once_indexed": {
+      "n": 64,
+      "min_g8_correct": 34,
+      "max_list_correct": 12,
+      "min_net": 22
+    }
+  }
+}

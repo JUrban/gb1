@@ -1,0 +1,23 @@
+{
+  "no_test_or_dev": {
+    "types": 1166,
+    "crops": 2269,
+    "absent": 281
+  },
+  "no_test_only": {
+    "types": 1200,
+    "crops": 2363,
+    "absent": 276
+  },
+  "training_frequency": {
+    "unseen": 264,
+    "frequent": 509,
+    "rare": 335
+  },
+  "absent_both_tokens": 264,
+  "absent_both_types": 216,
+  "once_in_reference": 185,
+  "if_E_hits_178_of_142_types_min_once_correct": 111,
+  "training_only_tokens": 17,
+  "training_only_types": 13
+}
