@@ -5725,3 +5725,30 @@ page that has both readings can mark one word in eight as "the readers differ", 
 worth more than any category the chain assigns by itself.  For the pages that have both (1-11 of
 1927, and the 1929/30 pages read by eye) this can go into the edition's calibration at no cost; noted
 as a candidate, not built.
+
+## Plan: does a better first reading survive the text pass?  (arm XL; 10:14; nothing run yet)
+
+**Why.**  Everything on the recogniser's side (X1, X1p, the large pre-training waiting for the card) is
+judged on first readings, and the text reader then repairs a good part of what a first reading gets
+wrong, above all the words the recogniser has never seen (entry of 09:56).  Whether a gain of the size
+X1 has is still there after the text pass decides how much further recogniser work is worth for the
+chain.  No run so far tells: every text pass on these pages worked on arm C's reading.
+
+**Run.**  The text pass in the writer's order on **X1's** first reading of page images 10-16, 20, 21,
+everything else as in the arm of 08:05 (TL): the same layout record (`S/layout_all`, carried to X1's
+reading), page files and instruction from `pipeline.py passes text` (`config/corrector.md` +
+`config/corrector_order.md`, unchanged), the same brief word for word, one fresh Opus reader in a
+scratch folder away from the answer key.  Decided now, before X1p's score: the arm uses X1, the
+reading with the cleanest labels, whatever X1p shows.
+
+**Score.**  Blocks 12, 13, 14, 16, 20, 21 (1,112 words), layout record applied, as for TL.  Known:
+first readings with the record 475 (arm C) and 432 (X1), 43 apart; text pass on arm C in the
+writer's order 329, three runs in page order 349, 355, 353.  Block 10 is read but not counted (pages
+10 and 11 hold rows X1 was trained on).
+
+**Expectation.**  300 to 318: a quarter to two thirds of the 43 survive.
+**Rule.**  314 or fewer (15 below TL, about three times the spread between repeated runs): gains of
+the first reading survive the text pass; recogniser work stays on the list and the image pass of the
+complete chain is run on this reading.  322 or more: a gain of this size is absorbed by the reader;
+the image pass is run on arm C's text pass and further recogniser training is not the place to
+spend the card for this chain.  Between: undecided, said so.  Cost: about 150k reader tokens.
