@@ -3754,3 +3754,11 @@ pages left out); the "gallery" is the reader's 1,166 spellings from 1929/30.
   of this already; arm C will show how much.)
 * Correction to the addition to the plan: blocks 1 to 4 hold 1,108 words; the 1,149 named there is the
   number of tokens with formula marks and numbers.
+
+## 1927: a replication of the image-only reader on pages 6-11, set up after seeing its first result (03:47)
+
+Arm E rests on five pages.  Two further readers get pages 6-8 and 9-11 (93 and 80 rows) with the same
+instructions (file identical), the same gallery, the same briefing and budget, and nothing from the
+recogniser.  Scored on blocks 6 to 10 (1,101 reference words; block 10 runs onto page 11).  This is decided
+after arm E's 25.8 % on pages 1-5 was seen, so it is a replication, not part of the first read; nothing
+about the reader is changed.  Expectation: 22 to 32 % (arm P is at 36.8 % on these blocks).
