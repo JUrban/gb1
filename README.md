@@ -129,6 +129,7 @@ notes/alignment_findings.md  what the line alignment showed: untranscribed text,
 notes/transcription_doubts.md  doubts about the expert transcription raised by the translation review
 transcription/machine_readings.tsv   machine proposals for the untranscribed lines: reading, classes, alternatives, English
 annotations/review/          brief and verdicts of the visual review of machine readings
+annotations/row_boxes.json   the row boxes behind every page.row number (2,954 rows); `scripts/row_boxes.py check` compares an installation with them
 annotations/examine/         lines whose wording is in question, and alternative wordings to weigh (reports/conjectures.md, doubtful_words.md)
 config/                      decoder and re-ranking settings (chosen on the dev pages)
 reports/                     results: recogniser.md, more_data.md (second hand, books, sign-level targets), calibration.md, review.md, pipeline.md, alignment.md,

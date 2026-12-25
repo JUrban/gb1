@@ -3266,7 +3266,7 @@ Right words by whether the word has an example in the arm's gallery (letter word
 
 | key | word in the gallery | word not in the gallery |
 |---|---|---|
-| none | - | 36 of 256 = 14 % |
+| none | - | 37 of 256 = 14 % (first written as 36; recounted 25 Dec, see the entry on kits 13-15) |
 | 2 pages | 70 of 93 = 75 % | 95 of 163 = 58 % |
 | 8 pages | 120 of 138 = 87 % | 88 of 118 = 75 % |
 | 78 pages | 185 of 211 = 88 % | 32 of 45 = 71 % |
@@ -4131,3 +4131,59 @@ So for the 56 pages without an image reading, **one reading a page with the raw 
 filter** (about nine in ten of its places hold with a second reader), at about 40,000 to 85,000 tokens a
 page (the second readers here used 84,000 a page).  The first eight pages gave thirteen new content
 words.  Not started: it is a spend of three to five million tokens and is put to the user.
+
+## The reviewer's kits 13 to 15: what I checked and what I take (05:13)
+
+`advice/adviser/13-choices`, `14-reread`, `15-skips` (read in full; the three scripts I ran are evaluators
+that read files and print counts).
+
+**Kit 13 (choosing between readings).**
+* Asked for: of the words of pages 1-5 that occur in no training row, how many of those that occur once
+  were read.  His reconstruction is exact (264 tokens, 216 spellings, 185 once).  Image-only reader
+  **115 of 185 = 62 %**, recogniser 77 = 42 %, both 61, either 131 = 71 %.  (His bound was "at least 111".)
+* His count of the no-gallery reader is right: 37 words of 256 (30 + 7), not 36; my table of the gallery
+  sizes was off by one.  Corrected there.
+* His paired evaluator (`compare.py --live`) on my frozen readings, image reader first, recogniser P as
+  the second: blocks 1-4: 286 and 415 errors; a perfect choice of whole rows 255; of spans 232 (of 1,108).
+  Blocks 6-10: 281 and 405; rows 234; spans 218 (of 1,101).  Together **567 -> 450 = 20.4 %** at best by
+  choosing, 5.3 points.  Filling a single gap of the reader from the recogniser between agreed words: 9
+  fills, no gain (286 -> 286, 281 -> 282).  So the exploratory second look with the recogniser as second
+  witness (plan of 04:37) can gain at most about five points on errors by choosing; anything beyond has to
+  come from reading the ink again.  The expectations of that plan stay as written.
+
+**Kit 14 (which rows to read again).**
+* Row numbers under another OpenCV build: this installation runs OpenCV 5.1.0, the build whose counts he
+  finds equal to the edition's.  Segmenting all 125 stored page images again with the present code gives
+  every one of the 2,954 row boxes.  Pinned now: `annotations/row_boxes.json`,
+  `scripts/row_boxes.py check [DIR]`, a quick test (local rows = pinned rows) and a slow test (pages 1, 24,
+  36, 44 segmented again).  Whoever works from another installation can see a shifted row before
+  attaching a reading to it.
+* His replay (keep the image pass only on the fifth of rows where the text reader was least sure: 48 of
+  107 net corrections) costs nothing to repeat on the 1927 passes once they are frozen.  **Planned, no
+  tokens:** after arm C's two passes are scored, `queue_rows.py --limit 70` on the text answers; the image
+  pass's result is kept on the queued rows only; errors on blocks 1-10 next to the full pass.
+  Expectation: a third to a half of the image pass's net gain on a fifth to a quarter of the rows.
+* His wording for the paragraph on the network in `config/look_two.md` ("sometimes replaces an unfamiliar
+  outline with a common word; check its letters and the ink even when its word looks implausible") is the
+  better one; taken for the next run after the exploratory one, which keeps the present text as he advises.
+
+**Kit 15 (did the reader stop too soon).**  His rule: flag a row when the recogniser's first reading has
+four or more words beyond the later reading.  On the four scored 1927 pages (diagnostic; arm P against the
+second look): **4 flags on 104 rows.**  One is the heading of page 20, whose end all image readers passed
+over (8 words).  Three are rows struck out in the ink (looked at the strips): the readers left them empty
+as instructed, the recogniser reads struck ink.  The other passage of eight words (page 21, "wenn wir
+nicht je neue Verfahren der Bezeichnung einführen") is not flagged: it is a two-line insertion in a
+balloon at the right margin, one line of which lies in the strip of the formula row "1, 11, 111, ..."
+above; the readers wrote the formula mark for that strip and nothing else, and the recogniser has three
+words there ("bemerkung, dass wir"), one short of the rule.  So: one of two known passages flagged, three
+of four flags are deletions; a rule of three would have flagged both, which I note and do not adopt on
+pages already seen.
+
+**Addition to the exploratory plan (before arm C exists).**  On pages 1-11, when arm C's first reading is
+there: the rule as he gives it (four words; three reported next to it) on arm C against the image reader of
+arm E.  The flagged rows and as many rows drawn at random from the unflagged ones with four or more words
+(seed 15) go to one fresh Opus reader as strips with both neighbours and an enlarged right half, with no
+reading of anyone: is the row struck out, where does the last uncancelled outline end, the reading.
+Counted on every reviewed row: reference words gained and lost against arm E's reading of the row.
+Expectation: at most a third of the flags are passed-over text (the rest deletions), and the fresh reader
+gains words on those; nothing on the controls.
