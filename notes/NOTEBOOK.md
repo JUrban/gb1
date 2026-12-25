@@ -3762,3 +3762,17 @@ instructions (file identical), the same gallery, the same briefing and budget, a
 recogniser.  Scored on blocks 6 to 10 (1,101 reference words; block 10 runs onto page 11).  This is decided
 after arm E's 25.8 % on pages 1-5 was seen, so it is a replication, not part of the first read; nothing
 about the reader is changed.  Expectation: 22 to 32 % (arm P is at 36.8 % on these blocks).
+
+## Control on row 108.12 (Dinge - Mengen - Dinge), proposed by the second worker (03:49)
+
+One Opus reader, 16 anonymous outlines, gallery without pages 108 and 39 (3 Menge, 1 Mengen, 1 Ding, 2 Dinge,
+seven other words).  All three outlines of 108.12 right; the seven controls from other pages all the same
+noun; no Ding/Menge confusion in twelve targets; one Dinge of 108.13 called "none of these (probably
+Dingen)"; a cut-off "durch" not recognised.  `reports/hertz_checks.md` section 2b.  The separation of the
+two nouns by the ink, on which the page-39 finding rests, holds on a control it had not seen.
+
+## 1934 manuscript: pages and rows found, nothing read (03:49)
+
+`photos/PB-Lect34LogKalk`: 33 photographs -> 63 page images (30 spreads, 3 single sheets), 2,263 rows (23
+to 88 a page, median 35; the page with 88 rows needs a look before it is read).  Run 03:46-03:49 on the
+CPU into `data/ms1934/run` (pages and rows only).  No recogniser and no reader has seen these pages.

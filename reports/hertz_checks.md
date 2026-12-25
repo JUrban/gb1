@@ -147,9 +147,32 @@ out in `advice/adviser/08-edition`).  Crops whose label is disputed are now kept
 Not done of what the reply asks: both positions of 89.12 separately (89.12 has no crop in the word bank),
 the *Dinge – Mengen – Dinge* row 108.12 as a control, and swapping the labelled *Menge* example.
 
+## 2b. The control on row 108.12 (25 Dec 2026)
+
+The second worker proposed row 108.12 as a fresh control: it holds *Dinge - Mengen - Dinge* within one line
+(outlines w04, w06, w09).  One reader got 16 anonymous outlines and a gallery from which pages 108 and 39
+were kept out: 3 *Menge*, 1 *Mengen*, 1 *Ding*, 2 *Dinge* and five examples each of seven other words.
+(`match108.py` in the scratch folder; key outside the reader's folder; 50,000 tokens, log clean.)
+
+| target | transcription | reader | second choice |
+|---|---|---|---|
+| 108.12 w04 | Dinge | Dinge | Ding |
+| 108.12 w06 | Mengen | Mengen | Menge |
+| 108.12 w09 | Dinge | Dinge | Ding |
+| 108.13 w08 | Dinge | Dinge | Ding |
+| 108.13 w13 | Dinge | none of these ("probably Dingen") | Dinge |
+| controls from pages 46, 88, 92, 105, 112, 120 (7) | 3 Ding(e), 4 Menge(n) | all seven the same noun; 105.23 *Ding* called *Dinge* | |
+| other words (4) | nicht, eine, dass, durch | three right; *durch* (cut at the right) "none of these" | durch |
+
+All three outlines of 108.12 are told apart correctly, and no *Ding* is called *Menge* or the reverse in
+any of the twelve targets with one of the two nouns.  The reader's rule: *Dinge* begins with a closed or
+filled loop, *Menge* with an open hook; a small wave at the end marks the form in -n.  With seven labelled
+examples from other pages the two nouns are separable by the ink, which is what the finding on page 39
+(section 2a) rests on.  Singular and plural of *Ding* are not separable this way (one example of the
+singular).  Row 89.12 cannot be used the same way: page 89 is a development page and has no cut outlines.
+
 ## 3. Still to do
 
 * 40.07: the two open denominators as isolated crops next to clear 4s and 8s of rows 4, 6 and 7.
-* 89.12 (both positions) and 108.12 as further controls for *Menge* / *Ding*.
 * 121.13 (the unknown noun), 120.13 (*umkehrbar eindeutige*), 124.03: the `transfer` packet, with a gallery.
 * 40.25 / 41.09 (the page turn) and 86-87 as one argument.
