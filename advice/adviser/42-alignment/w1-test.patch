@@ -1,0 +1,14 @@
+--- a/tests/test_pipeline.py
++++ b/tests/test_pipeline.py
+@@ -67,7 +67,10 @@
+ def test_running_text_follows_the_writer_and_keeps_each_words_mark():
+     import tempfile
+     import pipeline
+-    with tempfile.TemporaryDirectory() as tmp:
++    from unittest.mock import patch
++    from edition import machine
++    # Exercise layout and confidence without generated transcription or casing files.
++    with patch.dict(machine._CACHE, {"tc": {}}), tempfile.TemporaryDirectory() as tmp:
+         _written_run(tmp)
+         rows, why = pipeline.written_text(tmp, "r", "A", {})
+         assert why is None

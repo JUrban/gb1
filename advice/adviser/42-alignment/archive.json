@@ -1,0 +1,110 @@
+{
+  "global": {
+    "units": 532,
+    "variable_units": 0,
+    "ref": 2796,
+    "errors": 313,
+    "fewest_gaps_in_chosen_window": 97,
+    "matched": [
+      2504,
+      2504,
+      2504
+    ],
+    "extra": [
+      21,
+      21,
+      21
+    ],
+    "missing": [
+      76,
+      76,
+      76
+    ],
+    "combined": [
+      97,
+      97,
+      97
+    ]
+  },
+  "infix": {
+    "units": 532,
+    "variable_units": 82,
+    "ref": 2796,
+    "errors": 302,
+    "fewest_gaps_in_chosen_window": 133,
+    "matched": [
+      2504,
+      2504,
+      2504
+    ],
+    "extra": [
+      10,
+      10,
+      10
+    ],
+    "missing": [
+      76,
+      123,
+      167
+    ],
+    "combined": [
+      86,
+      133,
+      177
+    ]
+  },
+  "page_global": {
+    "units": 67,
+    "variable_units": 0,
+    "ref": 2796,
+    "errors": 311,
+    "fewest_gaps_in_chosen_window": 95,
+    "matched": [
+      2505,
+      2505,
+      2505
+    ],
+    "extra": [
+      20,
+      20,
+      20
+    ],
+    "missing": [
+      75,
+      75,
+      75
+    ],
+    "combined": [
+      95,
+      95,
+      95
+    ]
+  },
+  "page_infix": {
+    "units": 67,
+    "variable_units": 18,
+    "ref": 2796,
+    "errors": 311,
+    "fewest_gaps_in_chosen_window": 101,
+    "matched": [
+      2503,
+      2505,
+      2505
+    ],
+    "extra": [
+      18,
+      20,
+      20
+    ],
+    "missing": [
+      75,
+      81,
+      96
+    ],
+    "combined": [
+      94,
+      101,
+      114
+    ]
+  }
+}

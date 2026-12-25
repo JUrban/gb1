@@ -2,11 +2,17 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through b09e9cb.** The [twenty new 1927 pages](../../edition/ms1927/README.md) are public. The manifest accounts for all 4,397 words, with 433 of 475 correction records listing an image check. Accuracy on these pages remains unmeasured.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through 87baa68.** The [twenty new 1927 pages](../../edition/ms1927/README.md) are public. The manifest accounts for all 4,397 words, with 433 of 475 correction records listing an image check. Accuracy on these pages remains unmeasured.
+
+[Final strokes on unfamiliar spelling pairs](41-endings/README.md) distinguish final s on 33 of 37 pairs above chance. Yet a perfect s correction could save only one of 313 remaining word errors. For n the limit is 32. [Next test](43-lookahead/plan.md) uses an earlier or later word as evidence.
+
+[How many errors are omissions?](42-alignment/README.md) gives the worker an exact check on the C27 interpretation. A clean checkout also exposed a missing-file dependency in the new running-text test. The [small patch](42-alignment/w1-test.patch) passed all 30 targeted project tests in a fresh copy.
+
+[The worker's independent comparisons](../../notes/transcription_doubts.md) support *Vermeidung* on both headings, the distinction between *erfüllbar* and *identisch* on 99, doubled parentheses on 106 and b over a twice on 107. The joining sign on 99 remains open between *bis* and *oder*. The labelled heading comparison uses an already spent page and is editorial evidence only.
 
 [The twenty-page 1927 run](40-n20/README.md) now has a check of reader activity and cross-page assignments. [Two leaves numbered 33](40-n20/numbers.md) exposed a routing problem. Both layout stages now skip cancelled destinations and preserve the original position on ambiguous references.
 
-[Dedekind's definition](39-zahlsein/README.md) suggests **des Zahlseins** on 117.11. The second sign reappears in the words for the existential quantifier. In a separate comparison, measuring the end of the stroke distinguishes *eines* from *eine* in about 99% of cross-page pairs, with just nine extended examples. [Next test](41-endings/plan.md) asks if this works on other stems and endings.
+[Dedekind's definition](39-zahlsein/README.md) suggests **des Zahlseins** on 117.11. The second sign reappears in the words for the existential quantifier. In a separate comparison, measuring the end of the stroke distinguishes *eines* from *eine* in about 99% of cross-page pairs, with just nine extended examples. [The transfer study](41-endings/README.md) tests other stems and endings.
 
 [Where two gaps resemble each other](37-unlabelled/README.md), eight of the strongest ten matches concern formulas or numbers. [Two kinds of A](38-binding/README.md) connect the binding rule on 114 to the definitions of equality and number on 116 and 117. Check the abbreviated 𝔄 A(a) on 115.14.
 

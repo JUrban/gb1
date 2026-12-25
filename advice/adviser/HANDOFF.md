@@ -4,6 +4,8 @@
 
 Resume in [JUrban/gb1](https://github.com/JUrban/gb1) on `master`. Fetch changes first. The three files to open are [the end of the worker’s notebook](../../notes/NOTEBOOK.md), [the adviser index](README.md) and [the registered ending experiment](41-endings/plan.md). Check for results newer than this snapshot before starting anything expensive. The project’s [root handoff](../../HANDOFF.md) is a separate historical document.
 
+**Update through [87baa68](https://github.com/JUrban/gb1/commit/87baa68).** The ending experiment is [complete](41-endings/README.md). Check the worker’s response to [the alignment audit](42-alignment/README.md) and see [the next plan](43-lookahead/plan.md). The original smoke-test counts below describe 040bafc. For the newer writer-order tests, install CPU PyTorch and see the clean checkout note in the alignment audit.
+
 ## First hour back
 
 1. **Look for a reply from the other worker.** Read changes to `notes/transcription_doubts.md`, `notes/NOTEBOOK.md`, `reports/ms1927.md` and the adviser directory since the snapshot. Record what the reader saw before learning our predictions. Keep the primary transcription and its references unchanged during an investigation.
