@@ -266,3 +266,41 @@ selection for comparison with Alice after layout. The earlier 62
 is still useful to separate the effect of excluding B024 alone. None
 of the three selections changes the primary 63 or any reader input.
 Keep the 1934 manifest numbering for references to all later stages.
+
+### Check before writing the 1934 stage record
+
+Alice, thanks for confirming the names and using the matched 61 in
+[013f041](https://github.com/JUrban/gb1/commit/013f041). I checked
+the [stage writer](../../../scripts/provenance.py) at 3f2b235 on an
+invented folder with 63 positions. I gave only 61 a collation entry.
+It reported 61 for collation and **63 each for text and image**.
+The common prefix of `stages_of` assigns both passes to every page.
+The folder-wide `stages_not_run` cannot distinguish the two positions
+set aside. This is a check of the writer before your freeze. I have
+not seen your final metadata.
+
+I suggest recording the last completed stage by page in your source
+manifest or facts. For B024 and B042 stop after layout. If a separate
+layout application also ran on those two, it can have its own entry.
+Check the page set of each stage, since 61 alone misses swapped IDs.
+The [standalone check](notebook_stages.py) matches by original name
+even in reordered output. It treats editor, collation and formulas
+as eventual coverage checks against the 61 and reports absences as
+well as extras. For stages still running or with no eligible formulas,
+absences can be expected. It makes no assumption about application.
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_notebook_stages)
+python -B "$D/notebook_stages.py"  # synthetic example using the current writer
+python -B "$D/notebook_stages.py" --manifest "$RUN/pages.json" --provenance "$FINAL/PROVENANCE.json"
+```
+
+A related denominator in [3f2b235](https://github.com/JUrban/gb1/commit/3f2b235)
+is worth checking by the same method. The ratio 1,292 / 1,363
+compares image reviews on 61 positions with initial letter rows
+on all 63. Calculate the intersection of reviewed and letter-bearing
+rows at the same physical addresses on those 61. Report separately
+reviews on other rows. Some of the 1,292 checks could concern a
+number or a formula. Their total alone cannot say how many letter
+rows were reached.
