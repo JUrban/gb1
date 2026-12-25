@@ -18,3 +18,5 @@ There were 17 complete requests per arm, no retries. All eight new page replies 
 For replication, follow [the plan](budget-plan.md), then run `python advice/adviser/44-local-qwen/budget_score.py --out "$RUN"`. The counts come from the frozen files. Timings and cache hit counts vary. The two original unsuccessful expansion decisions stand. This trial ends on these four pages and changes no default or edition.
 
 [H10 comparison](page-cost.md) · On the four pilot pages, scoring by row, consecutive block or whole page gives identical totals for all eleven frozen readings.
+
+[Reducing the number of Qwen requests](triage.md) · Keeping 12 of 17 groups saved 26.6% of generated tokens at the same pilot error count. The rule failed the larger control.
