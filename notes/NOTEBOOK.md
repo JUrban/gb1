@@ -3856,3 +3856,24 @@ Two Opus readers (167k and 164k tokens, logs clean), 104 rows, 34 outlines left 
 **149 errors of 575 = 25.9 %** (expected 26 to 33 %); per block 13: 31.9, 20: 27.1, 21: 25.4, 90: 15.7.  The
 recogniser's first reading has 39.1 % on these pages.  Third set of pages for this reader with this
 gallery: 25.8 %, 25.5 %, 25.9 %.  Arm G1 waits for the word crops of 1927 (alignment at 14 of 29 blocks).
+
+## The 1927 transcription on its rows; plan for the recogniser with pages 1-11 added (04:15)
+
+**Alignment** (`scripts/align1927.py`, recogniser A1, CPU 03:44-04:12): 622 rows received text.  Blocks 1-10
+(pages 1-11) are placed well (median score per symbol -0.44 to -0.94, 95 % of the tokens placed); blocks 12,
+13, 20, 104 middling (-1.0 to -2.0); the pages with few transcribed words among formulas (80, 81, 85, 100,
+101, 105) are not usable (-12).  Rows with a score of -1.2 or better: 302, with 2,897 tokens.
+**Word crops** (`scripts/bank1927.py`): 2,864 from those 302 rows, labels unchecked.
+**Gallery G1**: 1,555 spellings (389 only from 1927), 1,084 crops from 1927 and 1,976 from 1929/30; of the
+575 reference words of the test pages 442 have their spelling in the 1929/30 gallery and 488 in G1.  The
+two G1 readers were started at 04:14 with the briefing of G0 word for word.
+
+**Plan X1: what eleven transcribed pages of a notebook are worth to the recogniser on the rest of it.**
+A1c's recipe unchanged plus the 202 rows of 1927 pages 1-11 whose alignment scores -2 or better (2,170
+tokens; `data/ms1927/align/train_p1_11.jsonl`, sampling weight 1 like any row of 1929/30), model
+`models/f2_joint_a1c27_p1r6z_s1`, started when arm C has been read.  Read with the same language model
+(no 1927) and scored on the blocks after page 11 that arm C counts (12, 13, 14, 16, 20, 21, 78, 90, 91,
+104: 1,420 reference words) and, separately, on the four pages of the gallery experiment (575 words), next
+to arm C on the same blocks.  Expectation: three to eight points better than arm C there.  The same
+question for the reader is the gallery experiment above; the two answers together say where transcribing
+part of a notebook pays.
