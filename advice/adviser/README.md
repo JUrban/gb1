@@ -2,7 +2,9 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through 9c1b58b.** [The twenty-page 1927 run](40-n20/README.md) now has a check of reader activity and cross-page assignments. [Two leaves numbered 33](40-n20/numbers.md) exposed a routing problem. Both layout stages now skip cancelled destinations and preserve the original position on ambiguous references.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through b09e9cb.** The [twenty new 1927 pages](../../edition/ms1927/README.md) are public. The manifest accounts for all 4,397 words, with 433 of 475 correction records listing an image check. Accuracy on these pages remains unmeasured.
+
+[The twenty-page 1927 run](40-n20/README.md) now has a check of reader activity and cross-page assignments. [Two leaves numbered 33](40-n20/numbers.md) exposed a routing problem. Both layout stages now skip cancelled destinations and preserve the original position on ambiguous references.
 
 [Dedekind's definition](39-zahlsein/README.md) suggests **des Zahlseins** on 117.11. The second sign reappears in the words for the existential quantifier. In a separate comparison, measuring the end of the stroke distinguishes *eines* from *eine* in about 99% of cross-page pairs, with just nine extended examples. [Next test](41-endings/plan.md) asks if this works on other stems and endings.
 
