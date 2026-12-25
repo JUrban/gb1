@@ -87,3 +87,11 @@ def test_source_slips_and_footnotes():
     assert not any(t.get("fn") for t in blk[(25,)]["tokens"])
     assert [f["ms"] for f in blk[(25,)]["footnotes"]] == [False, False]
     assert sum(f["ms"] for b in P for f in b["footnotes"]) == 1
+
+
+def test_centred_heading_leaves_no_markup_word():
+    # "\begin{center} ... \end{center}" around a heading put the word "center" into the text twice per heading
+    # (three headings of the 1927 lecture: two errors in blocks 1 and 20 of its reference for every reading)
+    toks = tokenize_block("\\begin{center}\n{\\it Vorlesung}\n\\end{center}\nWenn von Hilbert")
+    assert [t["t"] for t in toks if t["k"] == "w"] == ["Vorlesung", "Wenn", "von", "Hilbert"]
+    assert [t["t"] for t in tokenize_block("\\begin{center}\n\\S 2.\n\\end{center}\nDie Realisierung")][-2:] == ["Die", "Realisierung"]

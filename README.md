@@ -79,6 +79,12 @@ Working notes with every experiment, dead end and decision are in
   The recogniser cannot check them (its fit to the ink does not separate right from wrong among the
   words the readers changed); a second reader who saw neither proposal nor recogniser can (85-91 %
   right where the two agree, half where they differ).
+* **The complete chain on pages it was not developed on** (`reports/ms1927.md`, 2c).  Nine later pages of
+  the 1927 notebook, the chain in its present order (layout record, text pass in the writer's order,
+  image pass on every row): word errors 58 % at first reading → 24 %, 22 % without struck words (the
+  development pages 1-10 stand at 16 and 15 %).  The image pass took 329 → 270 errors, as expected
+  beforehand; a rule for giving it only the doubtful rows, chosen on the development pages, did no
+  better than random rows on these and was dropped.
 * Every machine-read word carries a probability that follows from its history (kept from the
   recogniser, changed by the first reader, confirmed or changed by the second), calibrated on
   transcribed pages read blind: 95 % of the words in class H are right, 80 % of M.  U words are

@@ -192,6 +192,8 @@ def tokenize_block(txt: str) -> list[dict]:
     txt, _ = strip_balanced(txt, "footnote")
     txt = re.sub(r"(?m)^%.*$", "", txt)
     txt = re.sub(r"(?<!\\)%.*", "", txt)
+    # layout of a heading, not text: without this the word "center" entered the token stream twice per heading
+    txt = re.sub(r"\\(?:begin|end)\{center\}", " ", txt)
     # a transcriber's remark on the legibility of the photograph standing alone on a line (p. 59)
     txt = re.sub(r"(?m)^[ \t]*(blurred|unsharp)[ \t]*$", r"\\edl \1\\edr", txt)
     # emphasis: {\it ...} and \underline{...} outside math -> markers

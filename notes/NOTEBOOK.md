@@ -5911,3 +5911,49 @@ the image reader mostly finds is words that are not in the reading at all.  On p
 rule kept 86 % for 58 % of the words; it was chosen there, and that is the difference.  **The image
 pass keeps reading every row**; a cheaper selection would have to come from the image (outlines
 counted against words), not from the reading's confidences.
+
+## Repair: the word "center" in the 1927 reference (10:33)
+
+Noted on 24 Dec, left until X1p and the image pass were scored against the reference their plans were
+written for.  `\begin{center} ... \end{center}` around three headings of the transcription (blocks 1,
+20, 84) came through the tokenizer as the word "center", twice per heading.  `src/texparse.py` now
+drops the markup before tokenizing; new test in `tests/test_texparse.py`; 75 of 75 tests pass.  The
+1929/30 part of the transcription has no such markup: its token stream is identical before and after.
+The reference has 4,638 words in place of 4,644; in each changed block the new text is the old one
+without that word (checked).  No training row and no page text given to a decoder held it; the
+language-model text file of 1927 (`data/lm/bernays_1927.txt`, not used by any arm read on 1927) has
+the six stray tokens until it is next built; the edition does not contain the word.
+
+Every figure before and after (errors = rate / words not found), same commands (`S/center_scores.sh`):
+
+```
+blocks 1-10: arm C first reading                            832 = 37.7 % / 621    ->  830 = 37.6 % / 619
+blocks 1-10: text pass                                      602 = 27.3 % / 401    ->  600 = 27.2 % / 399
+blocks 1-10: text + image pass (the chain)                  507 = 23.0 % / 305    ->  505 = 22.9 % / 303
+blocks 1-10: chain + layout                                 350 = 15.8 % / 246    ->  348 = 15.8 % / 244
+blocks 1-10: chain + layout, struck removed                 327 = 14.8 % / 259    ->  325 = 14.7 % / 257
+blocks 1-10: image-only reader (arm E)                      567 = 25.7 % / 357    ->  565 = 25.6 % / 355
+blocks 1-10: two witnesses (TWN11)                          490 = 22.2 % / 297    ->  488 = 22.1 % / 295
+blocks 1-10: X1 (trained on these rows)                     537 = 24.3 % / 345    ->  535 = 24.2 % / 343
+blocks 1-10: X1p (trained on readings of these rows)        592 = 26.8 % / 378    ->  590 = 26.7 % / 376
+later ten: arm C first reading                              777 = 54.7 % / 595    ->  775 = 54.7 % / 593
+later ten: decoder with the text of pages 1-10 (L1)         780 = 54.9 % / 595    ->  778 = 54.9 % / 593
+later ten: X1                                               747 = 52.6 % / 572    ->  745 = 52.5 % / 570
+later ten: X1 + L1 decoder                                  742 = 52.3 % / 567    ->  740 = 52.2 % / 565
+later ten: X1p                                              759 = 53.5 % / 566    ->  757 = 53.4 % / 564
+later ten: arm C first reading + layout                     599 = 42.2 % / 399    ->  597 = 42.1 % / 397
+later ten: X1 + layout                                      550 = 38.7 % / 367    ->  548 = 38.6 % / 365
+later ten: X1p + layout                                     556 = 39.2 % / 354    ->  554 = 39.1 % / 352
+later ten: text pass (T0a)                                  653 = 46.0 % / 476    ->  651 = 45.9 % / 474
+later ten: text pass + layout                               444 = 31.3 % / 260    ->  442 = 31.2 % / 258
+later ten: text pass + layout, struck removed               414 = 29.2 % / 260    ->  412 = 29.1 % / 258
+six blocks: text pass, page order (control) + layout        353 / 218             ->  351 / 216
+six blocks: text pass, writer's order (TL) + layout         329 / 207             ->  327 / 205
+six blocks: X1, text pass, writer's order (XL) + layout     321 / 197             ->  319 / 195
+six blocks: text + image pass + layout                      270 / 143             ->  268 / 141
+six blocks: text + image pass + layout, struck removed      242 / 144             ->  240 / 142
+```
+
+Every figure falls by two (block 1 or block 20), no difference between two readings changes.  From
+here on figures are computed with the repaired reference; where one is set beside an older figure the
+older one is restated.
