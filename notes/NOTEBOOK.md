@@ -4102,3 +4102,17 @@ counts are recogniser 162 (was 163), reading 1 101 (105), reading 2 113 (117), s
 (75 = 13.0 %); blocks 1-10: recogniser 598 = 27.1 % (599), image-only reader 357 = 16.2 % (same).  Errors
 unchanged for every arm (820, 567, 1,584, 149, 159, 125, 225).  Report corrected, with a line under repairs.
 The expectations of the exploratory plan (04:37) were written against 13.0 %; they stand as written.
+
+## Plan: is one image reader with the raw letters enough?  A second reader on five pages (04:58; before the run)
+
+Nine of the thirteen new places rest on one image-only reader and the raw letters (pages 1, 2, 5, 17, 26:
+1.02, 1.05, 1.13-14, 2.03, 2.04, 2.13, 5.09, 17.17, 26.01).  Before the method is taken to the 56 pages
+that have no image reading, a second Opus reader reads these five pages the same way (`config/eye.md`,
+whole pages, gallery of all pages except these five and the test pages: 1,1xx spellings, none of its
+outlines from the pages read), knowing nothing of the first reading or of the list.
+
+Counted: at how many of the nine places the second reader has the witnesses' word, the transcription's
+word, or something else.  **Expectation: the witnesses' word at seven or more of nine.**  If it is five or
+fewer, one reader with the raw letters is not enough and entries of that kind need a second reading before
+they are made; the nine are then marked so.  Also reported: the places the rule gives with two readers on
+these pages.
