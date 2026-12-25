@@ -351,6 +351,70 @@ two *distributiven* of page 42 and 8.26 with the *disjunktiv-* outlines.  The re
 words.  The three places are entered in `notes/transcription_doubts.md`. See the
 [comparison key and counts](../advice/adviser/16-headings/blind.md).
 
+## 2g. Places proposed by the other worker: a blind reader and a judge (25 Dec 2026)
+
+The other worker proposed readings for single places from the argument and from a search for like
+outlines (`advice/adviser/32-avoidance`, `35-triples`, `36-recursion`), and wrote scripts that cut
+shuffled crops for a reader who is told nothing.  I read the scripts and ran none of them: their crop
+boxes and prompt texts were taken out as data, the crops cut from our page images with a seed of my own
+(`from_original` in their kit reproduces those images), the keys kept in a folder the reader could not
+see.  No test page among the eleven pages.
+
+**The blind reader** (Opus; four packets, ten stages, each answered in a file before the next was
+opened; 95,907 tokens, 35 tool calls; tool log clean).  It was told no word, no page and no proposal.
+It said itself that folder listings showed it the file names of later stages early, and that from the
+second packet on it recognised outlines met before.
+
+| place | the other worker | the blind reader |
+|---|---|---|
+| 106.12 | f((y)), where my note had f(f(y)) | "two opening, y, two closing parentheses … certain"; counts 3 + 3 and 4 + 4 |
+| 107.07, 107.08 | z = y + b and b · n, where my notes had a | picked the two letters out of nine shuffled ones as altered: b over an earlier a ("probable, near certain" and "probable") |
+| 107.04 | a + n above a struck n + a (my note) | the same, read without the note |
+| 99.17, 99.18, 99.21 | 4 bis k; 1 1 4 bis k k k; k-zählig identisch | 3, 4, k; 114, kkk; k: "certain"; the joining sign "oder (probable), alternatives und or bis"; the two word groups (*erfüllbar* with 98.13, 99.07, 100.11; *identisch* with 98.07, 100.15, 82.06; row 100.12 has both) as proposed |
+| 99.12 | *Tripeln* (from the argument; nearest outline *trivialen*) | with *trivialen* 43.20 ("probable"), apart from 99.03 = 99.18 |
+| 32.28, 33.14 | *Vermeidung*, where the transcription has *Vermehrung* | one word with 58.18 and an outline of 59.04 ("certain"); begins like *Vermeidbarkeit* 37.18; unlike the two *mehr*.  The word itself not read (guesses *Anwendung*, *Ableitung*), though the controls *Bemerkung* and *Beziehung* were |
+| 58.18-19 and 59.04 | *Vermeidung von Kollisionen!* in the margin of 58, repeated in the untranscribed line 59.04 | the margin note ends in a reference mark with two bars and "S. 59."; the same mark stands on page 59 before the sums; the note's three signs are the last three of 59.04; the second sign of 59.04 goes with *auf die*, not with *für die* |
+
+So the three formula readings stand, and with them the mathematics the other worker gave for them: (y)
+is the successor, and the examples of 107 come out as a + n and b · n.  They had all three before
+looking at the photographs; my notes of 23 December had all three wrong.
+
+**The judge.**  For the heading word the reader's grouping is shape evidence without a name.  The
+transcription's only *Vermeidung* stands in "Regel der Vermeidung von Kollisionen." (64.03), on a test
+page, which is why the other worker's search and the reader did not have it.  Plan, expectation and rule
+were written into the notebook before the run.  One row crop of page 64 went into a judge's folder as a
+labelled example; I have not looked at it, and nothing of it reaches a recogniser, a gallery or a
+reader of the chain.  The judge (Opus, not told the question; 67,774 tokens, 17 tool calls; log clean)
+got eleven row crops with the transcription's words (64.03 and ten rows holding *Vereinfachung*,
+*Vertauschung*, *Verbindung*, *Vereinigung*, *Unterscheidung*, *Anwendung*, *Bedeutung*,
+*Vermeidbarkeit*, twice *mehr*), the four outlines without labels, and in a second stage the line 59.04
+and the margin note of 58 without labels.
+
+* All four outlines are one word, and for each the first choice is ***Vermeidung*** of 64.03: the outline
+  of 59.04 "certain", that of 58.18 "close to certain", the two headings "probable to certain", after
+  the second stage "nearly certain".  What decides it: after the taller slanted stroke a long, shallow,
+  almost straight link to the descender.  Second choice *Verbindung*, rejected: its link is short, steep
+  and bent.
+* The judge's reservation: the small loop at the head of the descender is open in 64.03, filled or
+  flattened in the two outlines that stand before *von Kollisionen*, and not visible in the two
+  headings.  Since the loop varies among three outlines that are followed by the same two signs, it
+  takes this for variation of the hand.
+* In both unlabelled passages it found *von* and *Kollisionen* "certain", stroke for stroke as in 64.03,
+  directly after the outline in question.
+* It notes that two of the four outlines are cut from the two passages: five specimens in all.
+
+By the rule: both headings are entered as "supported by the ink: *Vermeidung*", the transcription
+unchanged.  What the check cannot give: there is no labelled *Vermehrung* in the manuscript to set
+against the outline, so the judge could say "the same as *Vermeidung*" and could not say "unlike
+*Vermehrung*"; the reader's finding that the outline shares nothing with *mehr* is the only evidence on
+that side.  The sense agrees (the other worker's proof figures, and Hertz 1923: "Man kann nun
+akzessorische Elemente ganz vermeiden"), which by our rule ranks and does not decide.
+
+The first word of the sentence in 59.04 stays open between *Achtung* and *Richtung*; 99.12 between
+*trivialen* and *Tripeln*; the joining sign of 99.17/18 between *bis* and *oder*.  All places are in
+`notes/transcription_doubts.md` (last section) and at the head of block D of the edition pages 32, 33,
+58, 59, 99, 106 and 107.
+
 ## 3. Still to do
 
 * 124.03: the small word before *Ordnung*.

@@ -6384,3 +6384,34 @@ between *Vermeidung* and *Unterscheidung* (-scheidung, -meidung) would not surpr
 the doubts entry becomes "supported by the ink: *Vermeidung*", with this evidence; the transcription
 stays as it is.  First choice another word, or none: the entry stays open and says what the judge saw.
 If the judge reports that the label of a row does not fit its image, that row is void.
+
+## Result: the heading word of 32.28 and 33.14 is the transcriber's *Vermeidung* (13:30)
+
+The judge (Opus, not told the question; 67,774 tokens, 17 tool calls, under two minutes; tool log
+"outside paths: none"; answers in `S/advj/judge/answers`, key in `S/advj/keys`).
+
+* The four unlabelled outlines are one word; first choice for each the *Vermeidung* of 64.03: the
+  outline of 59.04 "certain", of 58.18 "close to certain", the headings 32.28 and 33.14 "probable to
+  certain" and after the second stage "nearly certain".  Second choice *Verbindung* (23.03), rejected.
+  Deciding stroke: the long shallow straight link before the descender.
+* Reservation, the judge's own: the small loop at the head of the descender is open in 64.03 and not
+  visible in the two headings; it varies among the three specimens that stand before *von Kollisionen*.
+* Both passages: *von* and *Kollisionen* "certain", as in 64.03.  No label was reported as not fitting
+  its picture; the row of page 64 has "five outlines, five words: certain".
+
+**Against the plan.**  Expectation one (all four to *Vermeidung*, 0.7): met.  Expectation two
+(*Kollisionen* in both passages, 0.75): met.  The hesitation I thought possible between *Vermeidung* and
+*Unterscheidung* did not occur; the near word was *Verbindung*.  **Rule applied:** both headings are
+entered as "supported by the ink: *Vermeidung*"; the transcription is unchanged.
+
+**What this does not show.**  No labelled *Vermehrung* exists, so the judge could not be offered it;
+the case against it rests on the first reader's finding that the outline shares nothing with *mehr*.
+One judge, five specimens (two of the four outlines are cut from the two passages).
+
+**Credit.**  The reading is the other worker's (folder 32), found from the proof figures and an outline
+search; what I add is the labelled example they could not use.  The other three places of theirs
+(106.12, 107.07, 107.08) were right against my own notes.
+
+Written up: `reports/hertz_checks.md` 2g; `notes/transcription_doubts.md`, last section, which
+`src/edition/build.py` now reads as well; edition pages 32, 33, 58, 59, 99, 106, 107 rebuilt (insertions
+only: 61 lines).  Reader tokens for the two checks: 163,681.

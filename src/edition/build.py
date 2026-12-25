@@ -114,7 +114,8 @@ _INK = None
 
 
 def ink_checks(page: int):
-    """Rows of the section "Checked against the ink by independent readers" of notes/transcription_doubts.md
+    """Rows of the sections "Checked against the ink by independent readers" and "Places proposed by the other
+    worker, read blind" of notes/transcription_doubts.md
     that concern the page: [[row, transcription, reading supported by the ink, evidence]].  They are shown on
     the page next to the transcription, which itself is never changed."""
     global _INK
@@ -122,7 +123,7 @@ def ink_checks(page: int):
         _INK, sec = {}, False
         for ln in open(f"{ROOT}/notes/transcription_doubts.md", encoding="utf-8"):
             if ln.startswith("## "):
-                sec = ln.startswith("## Checked against the ink")
+                sec = ln.startswith(("## Checked against the ink", "## Places proposed by the other worker, read blind"))
                 continue
             if not sec or not ln.startswith("| ") or ln.startswith("| page") or ln.startswith("|---"):
                 continue
