@@ -1,0 +1,37 @@
+r01	formula	2	$\varepsilon_a$	85	
+r01	formula	8	$\beta$	90	
+r03	formula	1	$\beta(\mathfrak{A} a)$	93	
+r03	formula	7	$a$	85	
+r03	formula	15	$a$	88	
+r04	formula	1	$\mathfrak{A}$	92	
+r04	formula	8	$a$	88	
+r04	formula	12	$\mathfrak{A}$	85	heavily inked
+r05	formula	1	$\beta((a) \mathfrak{A} a)$	93	
+r05	formula	8	$\mathfrak{A}$	88	
+r06	formula	1	$\beta((Ea) \mathfrak{A} a)$	93	
+r06	formula	8	$\mathfrak{A}$	90	
+r06	formula	12	$a$	90	
+r07	formula	1	$\neq$	92	
+r07	formula	4	$\overline{=}$	80	equals sign under a long bar
+r08	delete	2		70	crossed-out note (looks like "fg. 81"), not a formula
+r09	formula	2	$\mathfrak{A}$	92	
+r09	formula	4	$\overline{\mathfrak{A}}$	93	
+r09	formula	13	$0 \neq 0$	95	
+r10	formula	4	$0 \neq 0$	95	
+r10	formula	10	$0 = 0$	92	
+r10	formula	15	$a = a$	90	
+r11	formula	9	$\mathfrak{A}$	92	
+r11	formula	11	$\overline{\mathfrak{A}}$	90	
+r13	formula	8	$0 \neq 0$	95	
+r15	formula	5	${\it Sol}$	88	
+r15	formula	10	$\varepsilon_a$	90	
+r18	delete	1		92	only the underline under a shorthand word
+r19	formula	3	$A \varepsilon_a Aa$	90	
+r20	formula	2	$A$	88	
+r23	formula	1	$(Ea) Aa \to A \varepsilon_a Aa$	93	
+r23	formula	4	$\underline{Ab \to A \varepsilon_a Aa}$	85	underlined on paper
+r25	formula	8	$\varepsilon_a Aa$	90	
+r25	formula	15	$A$	88	
+r26	delete	1		92	only the underline under a shorthand word of r25
+r27	formula	7	$(1)$	92	reference to formula (1)
+r28	formula	1	$(a) (A(a) \rightleftarrows Ba) \to (\varepsilon_a Aa = \varepsilon_a Ba)$	92	line under it (r29) not typed

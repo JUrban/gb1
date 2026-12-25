@@ -1,0 +1,27 @@
+r06	delete	3		65	crossed brace-like sign after the name, not mathematics (probably a shorthand or cancelled stroke)
+r07	formula	5	$El(x,y)$	85	curly capital E with l, typed plain; could be \mathfrak or a script epsilon form
+r07	formula	6	$x$	93	inside the quotation
+r07	formula	10	$y$	93	
+r08	formula	9	$\&, \vee, \to, \overline{\phantom{A}}, (x), (Ex)$	88	list of logical signs; the bar stands alone with no letter under it
+r10	formula	3	$x=y$	96	
+r11	formula	12	$R(x,y)$	85	R in Latin script, typed plain
+r12	formula	5	$x$	93	
+r12	formula	8	$y$	93	
+r12	formula	11	$\varepsilon_y R(x,y)$	88	index y is overwritten on a correction
+r12	formula	13	$\varepsilon_x P(x)$	90	
+r13	delete	12		80	large h-like sign with stroke: insertion or reference mark, matches the one before the word at r20
+r14	formula	7	$a$	90	
+r14	formula	11	$x$	88	heavy cancelled blot stands just before the x
+r14	formula	16	$a$	90	
+r14	formula	20	$a+(x)$	90	
+r15	delete	5		55	belongs to the struck-through stretch (apparently 'element von a', ending in a struck a); no valid formula here
+r15	formula	20	$a$	82	
+r15	formula	22	$x$	82	small and cramped against the following sign
+r17	formula	8	$P$	92	
+r17	formula	14	$a$	80	a under a long curved line that belongs to the insertion mark, not a bar
+r18	formula	11	$P$	65	P followed by a sign with a dot below, taken as the next word; could be P(x) written loosely
+r19	formula	6	$P$	82	looped capital P, retraced; typed plain
+r20	delete	5		80	large h-like sign with stroke: reference mark tying the passage to its place
+r23	formula	4	$x$	90	
+r25	formula	1	$\varepsilon_x ((y) \overline{El} (y,x))$	85	bar over El only; the long line above is the frame of the insertion
+r25	insert	after 1	$\varepsilon_y (z) \{El(z,y) \rightleftarrows (u)(El(u,z) \to El(u,x))\}$	72	second formula after a dividing stroke; closing brackets at the right edge are crowded; double arrow could be \leftrightarrows

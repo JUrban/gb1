@@ -1,0 +1,27 @@
+r01	formula	1	$f(0) = \mathfrak{a} \to g_{f, n}(0) = \mathfrak{a}$	72	underlined; first a looks more like u, second has the hook
+r02	delete	1		90	repeated frame of the line in r01
+r03	formula	1	$a < n \to a' < n'$	97	
+r04	formula	1	$\to g_{f, n}(a') = f(a') \& g_{f, n}(a) = f(a)$	92	begins with an arrow
+r05	formula	1	$a < n \to (f(a') = \mathfrak{b}(f(a), a) \to g_{f, n}(a') = \mathfrak{b}(g_{f, n}(a), a))$	85	b could be Latin b instead of Fraktur
+r06	formula	1	$(a < n \to f a' = \mathfrak{b}(f(a), a)) \to (a < n \to g_{f, n}(a') = \mathfrak{b} g_{f, n}(a), a)$	83	no bracket after the last b on paper, one closing bracket at end; b could be Latin b instead of Fraktur
+r07	formula	2	$\to (a < n' \to g_{f, n}(a') = \mathfrak{b} g_{f, n}(a), a)$	83	a dot after the arrow not typed; no bracket after b; b could be Latin b instead of Fraktur
+r08	delete	1		90	tiny frame holding one stray stroke already part of the line in r07
+r09	formula	2	$a < n' \to a < n \vee a = n$)	92	closing bracket matches the one before naemlich
+r10	formula	3	$(a)$	95	
+r11	formula	1	$\mathfrak{A} f, n \to \mathfrak{A} g_{f, n}, n'$	90	mark after the subscript n is read as the separating comma
+r12	formula	1	$(E f) \mathfrak{A} f, n \to \mathfrak{A} g_{f, n}, n'$	87	a struck sign before the bracket not typed; underlined
+r13	delete	1		90	repeated frame of the line in r12
+r14	formula	1	$\mathfrak{A} g, n' \to (E f) \mathfrak{A} f, n'$	90	a struck letter between the second A and f not typed
+r14	formula	6	$g(a)$	94	
+r14	formula	8	$g_{f, n}(a)$	92	
+r15	formula	3	$\mathfrak{A} g_{f, n}, n' \to (E f) \mathfrak{A} f, n'$	85	the comma after the subscript is faint or merged with it
+r16	formula	1	$(E f) \mathfrak{A} f, n \to (E f) \mathfrak{A} f, n'$	95	
+r16	formula	6	$(E f) \mathfrak{A} f, 0$	95	
+r17	formula	6	$(E f) \mathfrak{A} f, n$	95	
+r17	formula	10	$n$	92	
+r18	formula	5	$n$	85	preceded by a blotted sign
+r18	formula	7	$a'$	92	
+r18	formula	13	$a < a'$	93	
+r21	formula	1	$(E f) \{f(0) = \mathfrak{a} \& (a) (f(a') = \mathfrak{b}(f(a), a))\}$	75	a could be u; b could be Latin b instead of Fraktur
+r21	formula	2	$(E f) \mathfrak{B} f$	85	script L-like capital, matches the Fraktur B of the sheets; could be Latin L
+r22	formula	8	$\varepsilon_f \mathfrak{B} f$	82	epsilon with f as subscript; B as in r21; underlined

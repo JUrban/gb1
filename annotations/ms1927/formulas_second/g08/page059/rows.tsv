@@ -1,0 +1,29 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤ 2:sind 3:¤ 4:und 5:¤ 6:verschieden 7:, 8:so 9:sei 10:etwa 11:¤. 12:dann 13:haben 14:wir 15:zu 16:zeigen		
+r01	1:¤ 2:oder 3:auch 4:¤	words 2-4 taken as an insertion into r03	
+r02	1:sei		'sei': surplus (Isolated word with no sentence; a displayed formula or the rest of the row is missing.)
+r03	1:. 2:diese 3:ist 4:bewiesen, 5:wenn 6:¤ 7:bewiesen 8:ist.		'diese ist': word, expected: dies ist | diese gleichung ist (No feminine noun precedes in the visible text; neuter expected.)
+r04	1:hier 2:haben 3:wir 4:eine 5:gleichung 6:von 7:der 8:form 9:wie 10:die 11:zu 12:beweisende, 13:~~ist~~ 14:~~in~~	words 13-14 taken as struck out	
+r05	1:dabei 2:ist 3:aber 4:~~das~~ 5:die 6:eine 7:der 8:beiden 9:zu 10:vergleichenden 11:figuren	word 4 taken as struck out	
+r06	1:¤ 2:ein 3:teil 4:der 5:verfahren 6:¤ 7:nun 8:muss 9:aber 10:die 11:wiederholte 12:abspaltung		'der verfahren': word, expected: der früheren | der vorherigen | der anderen (The shorter figure is a part of the other or earlier one; 'verfahren' makes no sense.)
+r07	1:von 2:1 3:schliesslich 4:zu 5:einem 6:ende 7:führen, 8:da 9:ja 10:die 11:zahlzeichen 12:durch 13:anhängen 14:von		
+r08	1:aufgebaut 2:sind. 3:es 4:muss 5:also 6:einmal 7:der 8:fall 9:eintreten, 10:dass 11:die 12:beiden 13:summanden 14:übereinstimmen.		
+r09	1:übrigens 2:können 3:wir 4:uns 5:auch 6:direkter 7:an 8:die 9:schlussweise 10:der		
+r10	1:vollständigen 2:induktion 3:anschliessen: 4:nämlich 5:wir 6:können 7:sagen: 8:um 9:für 10:ein 11:vorgelegtes 12:zahlzeichen 13:zu 14:beweisen,		
+r11	1:eine 2:eigenschaft 3:¤	words 1-3 taken as an insertion into r10	
+r12	1:genügt 2:es 3:zu 4:erkennen, 5:dass 6:¤ 7:die 8:eigenschaft 9:hat 10:und 11:dass 12:falls 13:ein 14:zahlzeichen 15:¤ 16:die 17:eigenschaft 18:hat, 19:auch		
+r13	1:¤ 2:diese 3:eigenschaft 4:hat. 5:in 6:der 7:tat 8:indem 9:ich 10:das 11:zahlzeichen 12:aufschreibe, 13:stelle 14:ich 15:in 16:der 17:reihe 18:der		
+r14	1:zahlzeichen 2:von 3:1 4:bis 5:¤ 6:nacheinander 7:für 8:jedes 9:zahlzeichen 10:die 11:eigenschaft 12:¤ 13:fest,		
+r15	1:(die 2:aussage 3:: 4:„wenn 5:¤ 6:die 7:eigenschaft 8:¤ 9:hat 10:, 11:so 12:hat 13:auch 14:¤ 15:diese 16:eigenschaft“, 17:ist 18:im 19:finiten 20:schliessen 21:zulässig!)		
+r16	1:aus 2:dem 3:kommutativen 4:gesetze 5:der 6:addition 7:und 8:der 9:definition 10:von 11:¤ 12:folgt 13:¤ 14:.		
+r17	1:nun 2:kann 3:wieder 4:das 5:kommutative 6:gesetz 7:der 8:multiplikation 9:nach 10:dem 11:obigen 12:verfahren 13:bewiesen 14:werden.		
+r18	1:mit 2:division: 3:in 4:der 5:reihe 6:der 7:zahlen 8:¤		'mit division': order, expected: division mit rest (A heading for division with remainder is expected; 'rest' seems lost.)
+r19	1:ist		'ist': word, expected: gibt es (Fragment between formulas; the clause 'in der reihe der zahlen ...' needs a full predicate.)
+r20	1:zuerst 2:eine 3:¤ 4:, 5:und 6:zwar 7:ist 8:diese 9:nicht 10:schon 11:die 12:erste. 13:wir 14:haben 15:entweder 16:¤		'zuerst eine': word, expected: zuletzt eine | eine erste | sicher eine (One expects 'there is a first one that exceeds ...', and then 'not already the first'.)
+r21	1:eindeutigkeit 2:oder 3:~~¤~~ 4:mit 5:¤ 6:der 7:kleinste 8:teiler 9:einer 10:zahl 11:ist	word 3 taken as struck out; words 1-11 taken as an insertion into r22	'oder mit': word, expected: oder | somit | damit ('entweder ... oder mit ...' does not continue as a sentence.)
+r22	1:dieser 2:darstellung! 3:¤ 4:. 5:immer 6:eine 7:primzahl.		'dieser darstellung': order, expected: eindeutigkeit dieser darstellung (The genitive hangs loose and 'eindeutigkeit' stands just behind it without a complement.)
+r23	1:ist	word 1 taken as an insertion into r24	
+r24	1:die 2:erste 3:unter 4:den 5:zahlen 6:1, 7:1 8:, 9:¤ 10:welche 11:teiler 12:von 13:¤ 14:ist, 15:heisst 16:der 17:kleinste 18:teiler 19:von 20:¤ 21:. 22:wenn 23:dieser		'1, 1': word, expected: 1, 2 | 2, 3 (Doubled number; the smallest divisor must be sought from 2 onward.) || 'ist der kleinste': surplus (Two finite verbs; one of them is struck out or a leftover.)
+r25	1:gleich 2:¤ 3:ist 4:(für 5:¤), 6:so 7:heisst 8:¤ 9:primzahl. 10:betrachte 11:¤ 12:. 13:diese 14:zahl 15:kann 16:durch 17:keine 18:der 19:zahlen 20:von 21:¤ 22:.	words 11-22 taken as an insertion into r27	'betrachte ^ teilbar': missing, expected: ? | kann nicht durch ... (The sentence breaks off after 'betrachte' and resumes with 'teilbar sein' without modal verb or subject.) || 'von ^ ¤': missing, expected: zahlen von 2 bis ('von ... bis' is incomplete, and the predicate 'teilbar sein' is missing after it.)
+r26	1:teilbar 2:sein. 3:der 4:kleinste 5:teiler 6:dieser 7:zahl 8:ist 9:also 10:eine 11:primzahl,		'teilbar sein': order, expected: kann durch keine der zahlen von ... teilbar sein (This is evidently the end of the last sentence of 59.27; the insertion is out of order.)
+r27	1:existenz 2:unendlich 3:vieler 4:primzahlen: 5:d.h. 6:ist 7:¤ 8:irgend 9:eine 10:zahl, 11:so 12:gibt 13:es 14:eine 15:primzahl 16:¤ 17:. 18:diese 19:zunächst		'diese zunächst': word, expected: dies zeigt | bilde zunächst | betrachte zunächst (No verb; the number n!+1 should be introduced here.)

@@ -1,0 +1,27 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:99.		
+r01	1:¤		
+r02	1:¤		
+r03	1:¤		
+r04	1:wir 2:gelangen 3:also 4:zu 5:¤		
+r05	1:ebenso 2:gelangt 3:man 4:zu 5:¤ 6:, 7:wenn 8:¤ 9:nur 10:in 11:¤, 12:nicht 13:in 14:¤ 15:auftritt, 16:und 17:wenn		
+r06	1:¤ 2:nur 3:in 4:¤, 5:nicht 6:in 7:¤ 8:auftritt, 9:so 10:gelangt 11:man 12:zu 13:¤ 14:.		
+r07	1:2. 2:nun 3:induktionsschema		'nun induktionsschema': word, expected: neues induktionsschema | das induktionsschema | nur induktionsschema (Same pattern as in 94.15: adjective or article expected in a heading.)
+r08	1:¤		
+r09	1:¤		
+r10	1:wir 2:haben 3:¤ 4:,		
+r11	1:¤		
+r12	(nothing read)		
+r13	1:¤		
+r14	1:¤		
+r15	1:¤		
+r16	1:¤		
+r17	1:¤		
+r18	1:man 2:bekommt 3:also 4:¤		
+r19	1:also 2:gelangen 3:wir 4:gemäss 5:dem 6:induktionsschema 7:zu 8:¤ 9:.		
+r20	1:3. 2:¤		
+r21	1:¤		
+r22	1:¤ 2:enthält 3:keine 4:freien 5:variablen, 6:¤ 7:enthält 8:nicht 9:die 10:variable 11:¤		
+r23	1:wir 2:bekommen 3:¤ 4:also		
+r24	1:¤		
+r25	1:¤		

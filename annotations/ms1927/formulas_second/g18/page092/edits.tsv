@@ -1,0 +1,21 @@
+r00	delete	1		90	frame around the formula at the end of r01 (same ink), typed there
+r01	formula	6	$\mathfrak{A} \to \mathfrak{B} a$	95	
+r02	formula	2	$\mathfrak{A} \to (a) \mathfrak{B} a$	95	
+r04	formula	2	$\mathfrak{A} \to \mathfrak{B} \mathfrak{z}_1 \& \dots \& \mathfrak{B} \mathfrak{z}_k$	85	z could be Latin z
+r04	delete	4		65	no second formula seen apart from the one typed at word 2 (the mark is probably its tail)
+r04	formula	7	$b_1 \dots b_k$	85	b could be \mathfrak{b}
+r05	formula	2	$\mathfrak{z}_1 \dots \mathfrak{z}_k$	85	the line over z_1 belongs to the insertion bracket, not a bar; z could be Latin
+r06	formula	4	$\mathfrak{A} \to \mathfrak{B} a$	95	
+r07	formula	1	$\mathfrak{A} \to \mathfrak{B} \mathfrak{z}_1 , \dots , \mathfrak{A} \to \mathfrak{B} \mathfrak{z}_k$	92	
+r09	formula	1	$(A \to B) \to ((A \to C) \to (A \to B \& C))$	80	A, B, C taken as Latin as in N5; could be German
+r10	formula	1	$(B \& C) \& D \to$	60	bracketed part struck through; the arrow is followed by an unstruck small hooked sign (tick, or a letter such as S) left out; D could be another letter
+r11	formula	2	$\mathfrak{A} \to \mathfrak{B} \mathfrak{z}_1 \& \dots \& \mathfrak{B} \mathfrak{z}_k$	92	
+r12	formula	3	$\mathfrak{A} \& \mathfrak{B} \& \mathfrak{C}$	80	first letter written open, could be \mathfrak{U}
+r12	formula	5	$(\mathfrak{A} \& \mathfrak{B}) \& \mathfrak{C}$	90	
+r13	formula	7	$\mathfrak{A} \to \mathfrak{B} \mathfrak{z}_1 , \dots , \mathfrak{A} \to \mathfrak{B} \mathfrak{z}_n$	82	last index looks like n, could be k
+r15	formula	1	$\mathfrak{B} a \to \mathfrak{A}$	90	
+r15	formula	3	$(Ea) \mathfrak{B} a \to \mathfrak{A}$	90	last a small and faint
+r18	delete	1		95	crossed separator line
+r19	delete	1		75	margin sign with vertical strokes, not a formula
+r23	formula	9	$\&$	95	
+r23	formula	12	$\vee$	95	

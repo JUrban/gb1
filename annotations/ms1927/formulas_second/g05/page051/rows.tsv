@@ -1,0 +1,23 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:47.		
+r01	1:gar 2:nicht 3:von 4:der 5:besonderen 6:art 7:unserer 8:abgrenzung 9:ab. 10:vielmehr 11:sehen 12:wir 13:folgendes: 14:die 15:von		
+r02	1:¤ 2:abhängige 3:aussage, 4:enthält 5:das 6:existenz 7:zeichen 8:¤ 9:, 10:wo		'abhängige aussage, enthält': missing, expected: abhängige aussage, welche ... enthält | abhängige aussage enthält (The comma separates subject and verb; a relative clause or an insertion may be missing.) || 'existenz zeichen': split, expected: existenzzeichen (One compound word.)
+r03	1:¤ 2:die 3:variable 4:ist, 5:für 6:die 7:als 8:individuen 9:die 10:zugelassenen 11:relationen 12:in 13:betracht 14:kommen.		
+r04	1:das 2:ist 3:jedenfalls 4:eine 5:erweiterung 6:des 7:formalismus.		
+r05	1:um 2:dieser 3:schwierigkeit 4:zu 5:entgehen, 6:führt 7:¤. 8:hier 9:das 10:axiom 11:der 12:reduzierbarkeit 13:ein		'führt ¤. hier': word, expected: führt russell hier (The subject must be a name (Russell), perhaps abbreviated and read as a formula.)
+r06	(nothing read)		
+r07	1:¤		
+r08	1:¤		
+r09	1:wobei 2:für 3:¤ 4:irgend 5:ein 6:ausdruck 7:eventuell 8:von 9:höherem 10:charakter 11:gesetzt 12:werden 13:kann, 14:der 15:nur 16:¤		
+r10	1:bzw 2:¤ 3:als 4:freie 5:variablen 6:enthält.		
+r11	1:dieses 2:axiom 3:ist 4:mathematisch 5:sehr 6:bedenklicher 7:art. 8:nämlich 9:entweder 10:man 11:nehme 12:bestimmte		'mathematisch sehr': word, expected: methodisch | thematisch (The objection is one of method or principle.) || 'man nehme': ending, expected: man nimmt (Parallel to "oder man fasst" in 51.13 the indicative is expected.)
+r12	1:grund 2:beziehungen, 3:dann 4:ist 5:gar 6:nicht 7:, 8:dass 9:es 10:richtig 11:ist. 12:(abzählbarkeit.)		'grund beziehungen': split, expected: grundbeziehungen (Written as one word elsewhere.) || 'gar nicht ^ , dass': missing, expected: gar nicht gesagt, dass | gar nicht sicher, dass | gar nicht ausgemacht, dass (The predicate of the main clause is missing.)
+r13	1:oder 2:man 3:fasst 4:das 5:axiom 6:auf 7:als 8:eine 9:forderung 10:an 11:das 12:system 13:der 14:grundbeziehungen,		
+r14	1:dann 2:wird 3:ja 4:die 5:mannigfaltigkeit, 6:die 7:man 8:ja 9:erst 10:aus 11:der 12:logik 13:gewinnen 14:will, 15:schon		'dann wird ja': word, expected: dann wird aber | dann wird (ja occurs twice in the row; one may be a misread small sign.) || 'die man ja': word, expected: die man doch | die man (Second ja in the same sentence.)
+r15	1:in 2:den 3:bereich 4:der 5:grundbeziehungen 6:gelegt. 7:¤ 8:s. 9:48.		
+r16	1:¤		
+r17	1:¤ 2:einschaltung 3:zu 4:s. 5:45.	words 1-5 taken as belonging at a mark on page 47, and read there	
+r18	1:wir 2:können	words 1-2 taken as belonging at a mark on page 47, and read there	
+r19	1:und 2:müssen 3:hier 4:noch 5:um 6:einen 7:schritt 8:weiter 9:gehen. 10:bisher 11:hatten 12:wir 13:es 14:nur 15:mit 16:bestimmten	words 1-16 taken as belonging at a mark on page 47, and read there	
+r20	1:prädikaten 2:und 3:relationen 4:zu 5:tun. 6:nun 7:lassen 8:wir 9:solche 10:auch 11:als 12:freie 13:variable 14:zu.	words 1-14 taken as belonging at a mark on page 47, and read there	
+r21	1:notwendigkeit 2:zunächst 3:bei 4:der 5:formulierung 6:des 7:axioms 8:der 9:vollständigen 10:induktion 11:¤	words 1-11 taken as belonging at a mark on page 47, and read there	

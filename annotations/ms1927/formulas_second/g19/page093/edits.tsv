@@ -1,0 +1,37 @@
+r02	formula	4	$\varepsilon_a \mathfrak{A} a$	92	
+r02	formula	10	$Sol \mathfrak{A}$	80	first Sol struck and rewritten above; capital of Sol could be P or F; word Sol
+r04	formula	2	$\varepsilon_a (\mathfrak{A} a)$	93	
+r04	formula	6	$A \varepsilon_a A a$	50	struck through on paper; A in the Latin manner, could be \mathfrak{A}; small mark like u under the first A not typed
+r05	formula	3	$\varepsilon_a \mathfrak{A} a$	92	struck through
+r06	formula	4	$\mathfrak{A} \varepsilon_a \mathfrak{A} a$	90	
+r07	formula	2	$\mathfrak{A}$	88	
+r07	formula	7	$\varepsilon$	90	
+r07	formula	14	$Sol \mathfrak{A}$	82	capital of Sol could be P or F; word Sol
+r08	formula	3	$\varepsilon_a \mathfrak{B} a$	92	
+r08	formula	8	$Sol \mathfrak{B}$	78	Sol heavily overwritten; capital of Sol could be P or F; word Sol
+r09	formula	4	$\varepsilon_a \mathfrak{A}(a, c)$	80	struck through; replaced by the formula of r10 below
+r09	formula	7	$c$	80	c has an extra stroke, like an e or euro sign
+r09	formula	10	$\varepsilon_b \mathfrak{B} b$	85	last letter b
+r10	formula	1	$\varepsilon_a \mathfrak{A} a, c$	90	no brackets; the long upright after c is the insertion bracket
+r11	formula	3	$\varepsilon_b \mathfrak{B} a, b$	80	first B(a,b) with brackets struck, Ba,b written above
+r12	formula	2	$Sol \mathfrak{A}$	80	capital of Sol could be P or F; word Sol
+r12	formula	5	$\mathfrak{A}$	65	narrow letter, could be plain A or a shorthand sign
+r13	formula	2	$\varepsilon_a (\mathfrak{A} a, \varepsilon_b (\mathfrak{B} a, b))$	90	dot over the first a taken as accidental
+r13	formula	8	$Sol_b \mathfrak{B} a, b$	65	struck through, hard to see
+r14	formula	2	$Sol_b \mathfrak{B} a, b$	85	capital of Sol could be P or F; word Sol
+r15	formula	3	$Sol_a \mathfrak{A} a, \varepsilon_b (\mathfrak{B} a, b)$	85	B and a overwritten
+r16	formula	1	$Sol_a \mathfrak{A}(a, c)$	82	index a is a blot; a dot or semicolon follows
+r17	formula	2	$\varepsilon_b (\mathfrak{B} a, b) =$	82	blot between B and a
+r17	formula	9	$a$	92	
+r18	formula	1	$\varepsilon_a \mathfrak{A}(a, c) =$	88	
+r18	formula	9	$a$	90	
+r18	formula	11	$c$	88	
+r19	formula	3	$\varepsilon$	85	
+r19	delete	5		55	the sign after kann looks like a 2-shaped shorthand outline, not a formula
+r19	formula	11	$\varepsilon_a (\mathfrak{A} a, \varepsilon_b (\mathfrak{B} a, b))$	80	index of the inner epsilon could be d
+r21	formula	7	$\varepsilon$	85	
+r22	formula	7	$\varepsilon$	88	heavy retraced epsilon
+r23	formula	8	$\varepsilon (\mathfrak{A})$	87	
+r25	formula	6	$\mathfrak{B}$	85	preceded by a struck blot
+r25	formula	9	$\varepsilon (\mathfrak{A})$	90	
+r25	formula	11	$\mathfrak{B} \varepsilon$	88	

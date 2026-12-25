@@ -1,0 +1,31 @@
+r00	formula	8	$\mathfrak{A}$	92	
+r00	formula	12	$\varepsilon \mathfrak{A}$	80	two signs on one line; the A might be meant as a lowered index of epsilon
+r01	formula	3	$\varepsilon_a \mathfrak{A}(a,u)$	85	small a low after epsilon taken as index
+r03	formula	1	$u = v \to (A \varepsilon(u) \to A \varepsilon(v))$	92	plain Latin A; struck sign at the start left out
+r04	formula	4	$(Ea)(Eb)(\mathfrak{A}(a,u) \& \mathfrak{A}b,v) \& (u=v \to (Aa \to Ab)))$	78	struck u=v after the big bracket left out; no opening bracket seen before b,v; final brackets crowded, read as three
+r05	formula	1	$\mathfrak{A}(b,v) \& u=v \to \mathfrak{A}b,u$	92	
+r06	formula	1	$\mathfrak{A}(a,u) \& \mathfrak{A}(b,u)$	85	small addition above the struck a=b; second opening bracket merges with b
+r07	formula	1	$\mathfrak{A}(a,u) \& \mathfrak{A}b,v \& u=v \to$	88	struck sign after v and struck a=b left out
+r08	formula	1	$\to Aa \to Ab$	90	the whole row is struck through on the paper
+r09	formula	1	$\mathfrak{A}(a,u) \& \mathfrak{A}(b,u) \to a=b$	94	
+r10	formula	1	$\to (Aa \to Ab)$	95	
+r11	formula	2	$\mathfrak{B}\varepsilon(u)$	85	struck capital before it left out; B could be German L
+r12	formula	1	$\mathfrak{B}\varepsilon(k)$	80	B could be German L; k could be a German k
+r12	formula	4	$(Ea)(\mathfrak{A}(a,u) \& \mathfrak{B}a)$	88	B could be German L
+r13	formula	1	$(Ea)(\mathfrak{A}a,k \& \mathfrak{B}a)$	85	B could be German L
+r15	formula	2	$\mathfrak{K}\varepsilon(u),u \to \mathfrak{K}\varepsilon(u'),u'$	90	long slash before it left out
+r17	formula	1	$(Ea)(Eb)(\mathfrak{A}(a,u) \& \mathfrak{A}(b,u') \& (\mathfrak{K}a,u \to \mathfrak{K}b,u'))$	93	
+r18	formula	1	$\mathfrak{A}(a,u) \& A(a,u) \to (Ac,u \to A(c,u))$	75	second and later A read as plain Latin; the one after the big bracket is overwritten and blotted
+r19	formula	4	$\mathfrak{A}a,u \& \mathfrak{K}a,u \to (Eb)(\mathfrak{A}(b,u') \& \mathfrak{K}(b,u'))$	88	formula is boxed; a further closing stroke at the far right taken as the end of the box
+r20	formula	4	$(Ea)[\mathfrak{A}a,u \& (Eb)(\mathfrak{A}b,u' \& (\mathfrak{K}a,u \to \mathfrak{K}b,u'))]$	85	b,u-prime overwritten and blotted
+r22	formula	3	$\mathfrak{A}c,u \to (Eb)(\mathfrak{A}b,u' \& (\mathfrak{K}c,u \to \mathfrak{K}b,u'))$	90	struck sign after first u left out
+r23	formula	1	$\to (Eb)(\mathfrak{K}c,u \to \mathfrak{K}b,u' \& \mathfrak{A}b,u')$	92	
+r24	formula	1	$\mathfrak{A}c,u \& \mathfrak{K}c,u \to (Eb)(\mathfrak{K}b,u' \& \mathfrak{A}b,u')$	93	
+r25	formula	6	$\mathfrak{B}\varepsilon(u) \to \mathfrak{L}\varepsilon(u),\varepsilon(v),v$	80	very small; arguments u and v hard to tell apart; B as against L by shape
+r25	formula	8	$\mathfrak{B}\varepsilon(u) \to (v)\mathfrak{L}\varepsilon(u)\varepsilon(v),v$	78	no comma seen between the two epsilon terms
+r26	formula	4	$(Ea)(Eb)\mathfrak{A}(a,u) \& \mathfrak{A}bv \& (\mathfrak{B}a \to \mathfrak{L}a,b,v)$	65	tiny; struck group after first & left out; comma in Ab v not seen
+r26	formula	8	$(Ea)[\mathfrak{A}a,u \& (\mathfrak{B}a \to (v)(Eb)(\mathfrak{A}b,v$	65	tiny; continues in r28; last bracketed part is underlined
+r27	formula	6	$(Ea)\{\mathfrak{A}a,u \& (\mathfrak{B}a \to (Eb)(\mathfrak{A}b,v \& \mathfrak{L}a,b,c))\}$	50	tiny and crowded; first variable could be c; inner quantifier blotted (b or c); last argument c could be v
+r28	formula	1	$\& \mathfrak{L}a,b,v))]$	62	continuation of the last formula of r26; last argument and closing brackets crowded
+r29	formula	1	$(Ea)(\mathfrak{A}(a,u) \& Aa) \to (\mathfrak{A}(c,u) \to \mathfrak{A}(c,u) \& Ac)$	78	small and blurred; first & overwritten
+r29	formula	5	$(Ec)\mathfrak{A}c,u$	85	

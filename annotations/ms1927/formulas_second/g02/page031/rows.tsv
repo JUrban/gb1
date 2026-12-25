@@ -1,0 +1,24 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:29		
+r01	1:¤ 2:zu 3:s. 4:21.!		
+r02	1:insbesondere 2:gilt 3:das	words 1-3 taken as an insertion into r03	
+r03	1:für 2:das 3:prinzip 4:der 5:vollständigen 6:induktion. 7:haben 8:wir 9:ein 10:prädikat 11:¤		
+r04	1:und 2:wollen 3:zeigen, 4:dass 5:dieses 6:auf 7:ein 8:gewisses 9:zahlzeichen		
+r05	1:111 2:1		
+r06	1:zutrifft, 2:so 3:genügt 4:es 5:hier 6:zu 7:wissen: 8:erstens, 9:dass 10:es 11:auf 12:1 13:zutrifft, 14:zweitens		'hier zu': word, expected: hierzu | hier zu ("es genügt hierzu, zu wissen" is the expected idiom.)
+r07	1:dass, 2:wenn 3:¤ 4:auf 5:ein 6:zahlzeichen 7:zutrifft, 8:auch 9:auf 10:das 11:folgende 12:durch 13:anhängen 14:von 15:¤ 16:entstehende		'zutrifft, ^ auch': missing, expected: es | dieses (The clause "dass, wenn ¤ ... zutrifft, auch auf ... zutrifft" lacks its subject.)
+r08	1:zahlzeichen 2:¤ 3:zutrifft. 4:in 5:der 6:tat 7:muss 8:dann 9:für 10:unser 11:betrachtetes 12:zahlzeichen 13:das 14:prädikat		
+r09	1:¤ 2:zutreffen, 3:denn 4:es 5:ist 6:ja 7:durch 8:sukzessives 9:anhängen 10:von 11:1 12:gebildet, 13:und 14:bei 15:jedem		
+r10	1:anhängen 2:von 3:1 4:stellen 5:wir 6:(auf 7:grund 8:unserer 9:voraussetzung) 10:fest, 11:dass 12:für 13:das 14:erhaltene 15:zahlzeichen 16:¤ 17:zutrifft.		
+r11	1:auch 2:der 3:übergang 4:zum 5:anzahlbegriff 6:lässt 7:sich 8:ausführen. 9:(die 10:zahlen, 11:wie 12:sie 13:durch 14:das 15:axiomen		'ausführen': word, expected: vollführen | durchführen (One would rather say that a transition is carried through; possible as it stands.)
+r12	1:system 2:so 3:wie 4:auch 5:von 6:unserem 7:jetzigen 8:standpunkt 9:direkt 10:gegeben 11:sind, 12:haben 13:den 14:charakter		'so wie': word, expected: sowie | sowohl wie | sowohl als ("durch das axiomensystem so wie auch von unserem standpunkt" wants sowie or sowohl ... wie auch.)
+r13	1:von 2:ordinalzahlen.) 3:~~bei~~ 4:~~den~~ 5:~~ordinalzahlen~~ 6:~~kommt~~ 7:~~es~~ 8:~~nur~~ 9:~~auf~~ 10:~~die~~ 11:~~anordnung~~	words 3-11 taken as struck out	
+r14	1:~~an.~~ 2:~~so~~ 3:~~sind~~ 4:~~nicht~~ 5:~~erst~~ 6:~~von~~ 7:~~dingen~~ 8:~~mit~~ 9:~~hilfe~~ 10:~~der~~ 11:~~wird.~~	words 1-11 taken as struck out	
+r15	1:es 2:eine 3:konkrete 4:gesamtheit 5:vorgelegt. 6:man 7:nehme 8:der 9:reihe 10:nach 11:die 12:dinge		'es eine': word, expected: es sei eine | sei eine | ist eine ("es eine konkrete gesamtheit vorgelegt" has no finite verb; "es sei" is expected.)
+r16	1:der 2:gesamtheit 3:vor 4:und 5:lege 6:ihnen 7:als 8:nummer 9:der 10:reihe 11:nach 12:die 13:zahlzeichen 14:1, 15:11 16:usw		
+r17	1:bei. 2:das 3:zahlzeichen, 4:welches 5:zuletzt 6:verwendet 7:wird, 8:nennen 9:wir 10:die 11:anzahl 12:der 13:dinge 14:in 15:der		
+r18	1:gesamtheit. 2:es 3:muss 4:gezeigt, 5:dass 6:die 7:so 8:definierte 9:anzahl		'gezeigt, ^ dass': missing, expected: werden (The passive infinitive "werden" is missing.) || 'es muss': word, expected: es muss nun | es muss noch (A particle may be lost here together with the missing "werden".)
+r19	1:von 2:der 3:reihenfolge, 4:in 5:der 6:die 7:dinge	words 1-7 taken as an insertion into r18	
+r20	1:aufgezählt 2:werden 3:unabhängig 4:ist.		
+r21	1:dieser 2:nachweis 3:beruht 4:darauf, 5:dass 6:man 7:von 8:jeder 9:anordnung		
+r22	1:¤ 2:zu 3:jeder 4:anderen 5:¤		

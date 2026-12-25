@@ -1,0 +1,16 @@
+r03	formula	4	$2 < 3$	97	
+r05	formula	9	$a$	95	
+r06	formula	1	$a < 2a$	98	
+r10	formula	5	$a < b$	85	struck out
+r10	formula	8	$a < b+1$	85	struck out
+r12	formula	1	$a, b$	85	struck out
+r12	formula	4	$a$	80	struck out; a short dash follows at the right
+r12	insert	after 5	$b$	40	struck line below (in the r10 frame): a b-like letter near its end; could be shorthand
+r15	formula	1	$(\mathfrak{A})$	55	overwritten letter used as a label; could be (a)
+r16	formula	1	$\overline{(x)} P(x) \to (Ex) \overline{P}(x)$	85	first bar lies over (x) only (the r14 frame); right bar over P, could reach over P(x)
+r17	delete	1		85	repeated frame: the left part of the r18 formula
+r18	formula	1	$\overline{(Ex)} P(x) \to (x) \overline{P}(x)$	88	bar over (Ex) only; a blot on the E
+r19	delete	1		65	small struck-out letter above the line (P or h); not a formula
+r20	delete	9		75	struck-out signs at the end of the row; no readable formula
+r23	formula	5	$\mathfrak{E}(a)$	55	capital could be \mathfrak{B} or \mathfrak{F}
+r25	formula	4	$\mathfrak{B}(a,b)$	82	the further ) after it closes the text bracket

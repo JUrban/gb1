@@ -1,0 +1,15 @@
+r03	formula	5	$(a)$	82	a in round brackets, probably referring to a numbered item
+r03	formula	13	$a, b, \dots, k$	92	
+r06	formula	13	$a$	78	small a after the comma-like 'und' sign; same shape as a shorthand hook
+r06	formula	16	$x$	90	
+r07	formula	1	$x+(x)$	88	
+r14	formula	1	$\mathfrak{M}$	93	German M
+r16	formula	8	$\mathfrak{M}$	92	German M
+r16	formula	9	$\mathfrak{T}(\mathfrak{V}(\mathfrak{M}))$	75	first letter is a crossed 7 form as in N2 (T); second could be \mathfrak{D}
+r17	delete	1		70	same ink as the formula at r18 word 8 (frames overlap); the ! after it belongs there
+r18	formula	8	$\mathfrak{V}(\mathfrak{M})$	78	followed by ! on the paper; V could be \mathfrak{D}
+r19	formula	3	$\mathfrak{V}(\mathfrak{M})$	80	V could be \mathfrak{D}
+r19	formula	9	$\mathfrak{M}$	92	
+r22	formula	1	$\begin{matrix} a_1 \dots a_m \\ b_1 \dots b_n \\ \vdots \\ k_1 \dots k_s \end{matrix}$	82	table of rows to the left of the words
+r23	formula	5	$m \cdot n \dots s$	70	small and faint at the lower right, after an equals-like sign; dots between factors hard to count
+r24	delete	4		88	small struck-out blot, not a formula

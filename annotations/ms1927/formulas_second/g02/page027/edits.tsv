@@ -1,0 +1,10 @@
+r15	formula	6	$M$	85	struck-out row; M written above the line, crossed through, with a small tail or comma after it
+r19	formula	11	$M$	92	Latin M; the small blot before it is taken as a struck start, not part of the formula
+r20	formula	7	$B$	97	Latin B
+r21	formula	5	$b_{n+1}$	93	the question mark after it is punctuation
+r21	formula	6	$b_{n+1}$	95	
+r21	formula	8	$1$	95	
+r22	formula	2	$B$	96	Latin B
+r22	formula	7	$a_0 = b_0$	92	one chain with mark 9, split at the comma that the reading has as word 8
+r22	formula	9	$a_1 = b_1, \dots, a_n = b_n$	92	rest of the same chain
+r23	formula	6	$a_{n+1} = 1$	93	

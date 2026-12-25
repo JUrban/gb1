@@ -1,0 +1,10 @@
+r01	delete	1		85	large F-like sign with a slash, joined to the underline of the heading: a reference mark (could be read as a letter F), not a formula
+r05	insert	after 1	$\dots$	95	three dots between 111 and the final 1; the whole row reads 111 ... 1
+r03	formula	11	$\mathfrak{P}$	72	crossed German capital; P, alternative \mathfrak{F}
+r07	formula	3	$\mathfrak{P}$	70	crossed German capital; P, alternative \mathfrak{F}; heavily inked, perhaps written over
+r07	formula	15	$1$	65	small stroke at the right end, under an e written above and a crossing stroke; hard to make out
+r08	formula	2	$\mathfrak{P}$	72	crossed German capital; P, alternative \mathfrak{F}
+r09	formula	1	$\mathfrak{P}$	72	crossed German capital; P, alternative \mathfrak{F}
+r10	formula	16	$\mathfrak{P}$	72	crossed German capital; P, alternative \mathfrak{F}
+r22	formula	1	$a_1 a_{11} \dots a_k$	92	indices are stroke numerals; no commas
+r22	formula	5	$b_1 b_{11} b_{m}$	60	last index is a run of joined strokes: m, alternative 111 or n; no clear dots before the last b

@@ -1,0 +1,21 @@
+r00	delete	1		95	edge of the sheet, no writing
+r03	formula	14	$0$	95	
+r05	formula	1	$a' \neq 0$	99	
+r07	formula	10	$\overline{a'=0}$	97	bar over the whole equation (the frame r06 is the same formula)
+r07	formula	14	S. 83.	80	page reference in longhand, text rather than a formula
+r08	formula	7	$7$	55	crossed 7 with a small raised e beside it (perhaps 7^{e} = siebente); could be another sign
+r08	formula	13	$\delta$	50	the looped sign after funktion; small and close to the shorthand around it
+r10	formula	2	$\delta(a') = a$	96	
+r11	formula	6	$a' = b' \to a = b$	98	
+r13	formula	1	$A 0 \& (a)(A a \to A a') \to A b$	97	Latin A
+r16	formula	4	$Z$	97	
+r16	formula	5	$Z 0$	96	
+r16	insert	after 6	$Z a \to Z a'$	96	follows the comma, no mark
+r18	formula	6	$Z a \to a' \neq 0$	98	
+r19	formula	1	$Z a \to \delta(a') = a$	97	
+r20	formula	1	$A 0 \& (a)(A a \to A a') \to (Z b \to A b)$	96	
+r21	formula	12	$Z a \& Z b$	95	
+r22	formula	2	$y 0 = \mathfrak{a}$	50	right side: small German a, or r (\mathfrak{r}), or a Latin u/n
+r22	formula	5	$y(a, 0) = \mathfrak{a}(a)$	50	same letter as in y0; alternative \mathfrak{r}
+r23	formula	1	$y(n') = \mathfrak{b}(y(n), n)$	75	the n inside y( ) are overwritten; b could be plain b
+r24	formula	1	$y(a, n') = \mathfrak{b}(y(a,n), n, a)$	80	b could be plain b

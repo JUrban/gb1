@@ -1,0 +1,24 @@
+r04	formula	9	$\frac{\begin{array}{c} \mathfrak{S} \\ \mathfrak{S} \to \mathfrak{T} \end{array}}{\mathfrak{T}}$	90	inference scheme: two premises stacked over the line; German letters as in N2
+r06	formula	1	$A \& B \& \dots \& K \to S$	93	S could be German S; here it looks like a looped Latin S
+r07	formula	6	$A \to (B \to (C \to \dots \to (K \to S))) \dots)$	75	end: after S three brackets, then dots and one more bracket; dots small and unclear
+r08	formula	2	$A \& B \to S$	96	
+r08	formula	6	$(\overline{A} \lor \overline{B}) \lor S$	96	
+r09	formula	1	$\overline{A} \lor (\overline{B} \lor S)$	96	comma follows
+r09	insert	after 1	$A \to (B \to S)$	97	second formula on the same row, one mark only
+r15	formula	6	$A \to B$	90	A overwritten or corrected
+r15	formula	8	$\overline{A} \lor B$	95	
+r16	formula	1	$A \lor A \to A$	96	
+r17	formula	1	$A \to B \lor A$	96	
+r18	formula	1	$(A \lor B) \to (B \lor A)$	94	first v has an extra stroke
+r19	formula	1	$(B \to C) \to (A \lor B) \to (A \lor C)$	95	no bracket around the consequent on the paper
+r19	formula	3	$\&$	85	single sign in the shorthand run
+r19	formula	5	$\lor$	85	single sign in the shorthand run
+r20	delete	1		75	long ruled line; the formula below it is typed at r21
+r21	formula	1	$A \to (B \to A)$	92	first A overwritten; frame cuts it, typed whole here
+r22	formula	1	$A \to (\overline{A} \to B)$	88	barred A overwritten
+r23	formula	1	$(A \to (A \to B)) \to (A \to B)$	92	first arrow overwritten
+r24	formula	1	$(A \to (B \to C)) \to (B \to (A \to C))$	93	dash before it not typed
+r24	insert	after 1	$(\overline{A} \to A) \to A$	93	right column, same height, before the brace stroke
+r25	formula	1	$(B \to C) \to ((A \to B) \to (A \to C))$	92	dash before it not typed
+r25	insert	after 1	$(A \to B) \to ((A \to \overline{B}) \to \overline{A})$	93	right column of the last line
+r26	formula	1	$\overline{\overline{A}} \to A$	96	

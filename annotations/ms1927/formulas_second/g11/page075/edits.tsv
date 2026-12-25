@@ -1,0 +1,36 @@
+r02	formula	1	$\alpha$	95	item label before the bracket
+r02	formula	4	$A$	97	
+r06	formula	1	$\beta$	98	item label
+r06	formula	2	$A \& B$	98	
+r06	delete	5		85	small struck-out sign before 'wenn', no formula
+r06	formula	7	$A$	97	
+r06	formula	9	$B$	97	
+r07	formula	1	$A \lor B$	98	
+r07	formula	5	$A$	97	
+r07	formula	7	$B$	97	
+r08	formula	1	$\overline{A}$	98	
+r08	formula	5	$A$	98	
+r09	formula	1	$A \to B$	98	
+r09	formula	6	$\overline{A} \lor B$	97	
+r10	formula	1	$A$	97	
+r10	formula	4	$B$	97	
+r11	formula	1	$A \rightleftarrows B$	95	two arrows, upper to the right, lower to the left; the struck sign after it is left out
+r11	formula	6	$(A \to B) \& (B \to A)$	98	
+r12	formula	1	$\gamma$	93	item label
+r14	delete	4		75	no formula in this row; taken to be the circled star that opens the boxed addition
+r15	formula	2	$A \lor (B \& C)$	94	C is the looped Latin capital
+r15	formula	5	$(A \lor B) \& (A \lor C)$	92	crowded and heavily inked
+r16	formula	1	$A \& (B \lor C)$	93	ditto marks after it stand for words
+r16	insert	after 1	$(A \& B) \lor (A \& C)$	92	same line, after the two ditto marks
+r17	formula	1	$\delta$	95	item label
+r19	formula	1	$\overline{A \& B}$	98	one bar over the whole
+r19	formula	4	$\overline{A} \lor \overline{B}$	98	two separate bars
+r20	formula	1	$\overline{A \lor B}$	95	one bar over the whole
+r20	formula	2	$\overline{A} \& \overline{B}$	88	two separate bars; assignment of the row's marks to formulas is uncertain
+r20	insert	after 2	$A \& A$	75	right column, upper line, before the sign for 'durch'
+r20	formula	4	$A$	75	right column, upper line, after 'durch'
+r20	insert	after 4	$A \lor A$	75	right column, second line
+r20	insert	after 4	$A$	70	right column, second line, after the ditto mark; follows A or A
+r21	formula	1	$\overline{A \to B}$	88	one bar over the whole
+r21	insert	after 1	$A \& \overline{B}$	85	after two ditto marks; bar over B only. The struck A & B beside it is left out
+r23	delete	5		85	circled star, reference sign to the boxed addition, no formula

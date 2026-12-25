@@ -1,0 +1,21 @@
+r04	formula	1	$P(x)$	95	
+r09	formula	3	$P(x)$	95	
+r09	formula	17	$P$	90	single capital before the last shorthand sign
+r10	formula	4	$\varepsilon_x P(x)$	93	
+r11	formula	6	$\varepsilon_x P(x)$	95	
+r13	formula	6	$(x) (P(x) \rightleftarrows Q(x)) \to (\varepsilon_x P(x) = \varepsilon_x Q(x))$	85	Q could be \mathfrak{A}; double arrow (right over left)
+r14	formula	4	$P(x)$	95	
+r14	formula	12	$P$	92	capital at the end of the row, no argument
+r16	formula	2	$\varepsilon_x P(x)$	93	
+r16	formula	4	$P(y) \to P(\varepsilon_x P(x))$	95	
+r17	formula	13	$P$	90	single capital; the dash after it is taken as not part of the formula
+r21	formula	1	$P(y) \to P(\varepsilon_x P(x))$	95	
+r26	formula	1	$(x) (P(x) \rightleftarrows Q(x)) \to (\varepsilon_x P(x) = \varepsilon_x Q(x))$	85	Q could be \mathfrak{A} (drawn rather like an alpha)
+r27	delete	1		95	long ruled line, no formula
+r28	formula	2	$S. 46$	85	page reference (S. 46), not mathematics
+r28	formula	12	$R(x, y)$	90	R could be \mathfrak{R}
+r29	formula	1	$Seq$	75	small stroke like a comma or prime after q left out
+r29	formula	3	$=$	75	= written small above the line between Seq and the next signs
+r29	formula	9	$\&, \vee, \to, \overline{\ }, (x), (Ex)$	92	the bar stands alone, over no letter
+r31	formula	4	$a+b$	92	struck-out signs before it are left out
+r31	formula	6	$a \cdot b$	92	

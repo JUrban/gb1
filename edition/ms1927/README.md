@@ -131,6 +131,27 @@ have a wrong letter, 5 differ in a bracket or an argument.  That is the hand the
 on, so this notebook will be worse; how much worse is what the check sheet in `reports/human_check/`
 is for (`reports/ms1927.md`, section 2i).
 
+**The formulas, read twice.**  On the 54 pages that hold a formula of eleven or more symbols, a second
+reader (another model, which had the photograph and not this reading) typed every formula again.  Where
+the two readings of a formula of four or more symbols are the same symbol for symbol, the formula is
+printed plain; where they differ, or the second reader typed none, it is printed `[$…$?]` and both
+readings stand in the page's section "The formulas, read a second time".  The two agree at 508 of 652
+such formulas (226 of 314 of eleven or more symbols).  The commonest difference is which German capital
+a letter is (𝔎, 𝔏, ℭ and 𝔅 are close in this hand), then where a formula ends.  What agreement is worth:
+on eight pages of the 1929/30 manuscript 54 of 57 agreed formulas were right as written, against 1 of 14
+where the readers differed; on the held-back blocks of this notebook 19 of 26 agreed formulas stand as
+the draft transcription has them, 2 differ in the coding of one sign, and at the other 5 a judge shown
+the ink found this reading's form at 4 and the draft's at 1 (`reports/ms1927.md`, section 2j).  So a
+plain long formula on those 54 pages is right about nine times in ten; a marked one is more likely
+wrong than right in at least one symbol.  The 38 other pages have short formulas only and no second
+reading.
+
+**Which chain made this.**  [`PROVENANCE.json`](PROVENANCE.json) names the chain (gb1 chain v2), the
+commit of the code, every stage with its model, the number of readers and their tokens for each of the
+two runs, and for each page the stages it went through.  Every page file names the chain in its
+statement on top.  Results made later with another chain or model carry the same kind of record, so that
+they can be set side by side.
+
 **Struck-out text.**  The running text at the end of each page file has the passages that are struck out
 on the paper at their place, as ~~struck~~: about 1,560 words and formulas in 162 passages on 66 pages.
 The readers went over them once and with less care than over the rest: of 21 cancelled words that the

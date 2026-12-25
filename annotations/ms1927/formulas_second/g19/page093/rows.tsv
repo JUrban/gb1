@@ -1,0 +1,27 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:97.		
+r01	(nothing read)		
+r02	1:nun 2:das 3:beschränkte 4:¤ 5:. 6:regel 7:es 8:sei 9:bewiesen 10:¤ 11:. 12:dann		
+r03	(nothing read)		
+r04	1:kann 2:¤ 3:eingeführt 4:werden 5:; 6:¤ 7:.		
+r05	1:~~also~~ 2:~~ein~~ 3:~~¤~~ 4:~~gilt~~ 5:~~als~~ 6:~~funktional~~	words 1-6 taken as struck out	
+r06	1:ferner 2:kann 3:dann 4:¤ 5:als 6:ausgangsformel 7:genommen 8:werden.		
+r07	1:diese 2:¤ 3:kann 4:seinerseits 5:schon 6:ein 7:¤ 8:enthalten; 9:jedoch 10:dürfen 11:im 12:beweis 13:von 14:¤		'diese ¤': ending, expected: dieses ("seinerseits" and "ein ¤" ask for the neuter.)
+r08	1:nur 2:solche 3:¤ 4:verwendet 5:werden, 6:bei 7:denen 8:¤ 9:schon 10:vorher 11:bewiesen 12:ist.		
+r09	1:arten 2:der 3:einschachtelung. 4:¤ 5:~~;~~ 6:für 7:¤ 8:für 9:gesetzt 10:¤	word 5 taken as struck out	'für gesetzt': word, expected: eingesetzt | für ¤ gesetzt | vorgesetzt ("für" has no object.)
+r10	1:¤	word 1 taken as an insertion into r09	
+r11	1:oder 2:auch 3:¤		
+r12	1:in 2:¤ 3:kann 4:das 5:¤ 6:einen 7:parameter 8:enthalten.		
+r13	1:wenn 2:¤ 3:eingeführt 4:werden 5:soll, 6:so 7:muss 8:~~¤~~	word 8 taken as struck out	
+r14	1:erst 2:¤		
+r15	1:und 2:dann 3:¤ 4:bewiesen 5:sein 6:; 7:dagegen 8:braucht 9:nicht 10:allgemein		
+r16	1:¤ 2:bewiesen 3:zu 4:sein.		
+r17	1:beispiel: 2:¤ 3:kleinster 4:von 5:1 6:verschiedener 7:teiler 8:von 9:¤		
+r18	1:¤ 2:kleinster 3:von 4:1 5:verschiedener 6:gemeinsamer 7:teiler 8:von 9:¤ 10:und 11:¤		
+r19	1:diese 2:zweite 3:¤ 4:kann 5:¤ 6:nicht 7:eingeführt 8:werden. 9:wohl 10:aber 11:¤		'diese zweite': ending, expected: dieses (Neuter as in "das ¤", "ein ¤".) || '¤ ^ nicht': missing, expected: kann ¤ direkt nicht | kann so nicht ("wohl aber" asks for a contrast that is not visible.)
+r20	1:andere		'andere': word, expected: anders | andrerseits | und andere (Isolated word; perhaps end of the row before or a marginal note.)
+r21	1:wir 2:wollen 3:zeigen, 4:dass 5:sich 6:die 7:¤ 8:aus 9:dem 10:beweis 11:einer 12:numerischen 13:formel 14:entfernen 15:lassen.		
+r22	1:wir 2:nehmen 3:uns 4:das 5:letzte 6:eingeführte 7:¤		'das letzte': word, expected: zuletzt | das zuletzt ("das zuletzt eingeführte ¤" is meant.) || 'uns ^ das': missing, expected: uns zunächst das | uns das ... vor ("wir nehmen uns ... vor": the particle is missing.)
+r23	1:betrachten 2:wir 3:zunächst 4:den 5:fall, 6:dass 7:diese 8:¤ 9:keine 10:freien 11:variablen 12:enthält.		'diese ¤': ending, expected: dieses (Neuter as in "das letzte eingeführte ¤".)
+r24	1:wir 2:gehen 3:jetzt 4:den 5:beweis 6:von 7:vorn 8:durch.		
+r25	1:haben 2:wir 3:irgend 4:eine 5:ausgangsformel. 6:¤ 7:in 8:der 9:¤ 10:vorkommt. 11:¤		'haben wir': word, expected: nehmen wir | haben wir (Conditional without main clause, or a changed verb.)

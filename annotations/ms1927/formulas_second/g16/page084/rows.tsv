@@ -1,0 +1,26 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	1:~~schreiben~~ 2:~~wir~~ 3:~~¤~~ 4:~~für~~ 5:~~¤~~ 6:~~,~~ 7:~~so~~ 8:~~folgt,~~ 9:~~da~~ 10:~~¤~~	words 1-10 taken as struck out	
+r02	1:weiter 2:ergibt 3:sich 4:~~¤~~	word 4 taken as struck out	
+r03	1:~~.~~	word 1 taken as struck out	
+r04	1:¤		
+r05	1:~~¤~~	word 1 taken as struck out	
+r06	1:¤		
+r07	1:(zu 2:beweisen 3:erst 4:mit 5:der 6:voraussetzung 7:¤ 8:, 9:dann 10:mit 11:der 12:voraussetzung 13:¤ 14:.)		'.) ^ schreiben': missing, expected: wir schreiben kurz (No subject; elsewhere "schreiben wir kurz".)
+r08	1:~~¤~~ 2:schreiben	word 1 taken as struck out	
+r09	1:kurz 2:¤ 3:für 4:¤	words 1-4 taken as an insertion into r08	
+r10	1:¤		
+r11	1:so 2:folgt 3:¤ 4:nach 5:der 6:regel 7:2)) 8:können 9:wir 10:einführen 11:¤		'so folgt': word, expected: da folgt | nun folgt | so folgt (The clause closes with "können wir einführen" and an unopened bracket; the connection of the two clauses is unclear.)
+r12	1:und 2:hiefür 3:schreiben 4:wir 5:kurz 6:¤ 7:.		
+r13	1:ausserdem 2:erhält 3:man: 4:¤		
+r14	1:dann 2:gilt 3:¤		
+r15	1:¤		
+r16	1:¤		
+r17	1:¤		
+r18	1:¤		
+r19	1:demnach 2:erfüllt 3:¤ 4:die 5:bedingungen, 6:die 7:wir 8:an 9:die 10:auswahlfunktion 11:¤ 12:stellen 13:.		
+r20	1:somit 2:sind 3:im 4:fall 5:des 6:individuenbereichs 7:der 8:zahlen 9:die 10:axiome 11:3)) 12:entbehrlich.		
+r21	1:ersetzbarkeit 2:des 3:axioms 4:der 5:vollständigen 6:induktion 7:durch 8:das 9:induktionsschema.		
+r22	1:¤		
+r23	1:wir 2:brauchen 3:nur 4:zu 5:beweisen		
+r24	1:¤ 2:schreiben 3:wir 4:hiefür 5:¤ 6:,		'¤ ^ schreiben': missing, expected: ¤ . schreiben | wenn wir hiefür schreiben (Runs on without a break after "zu beweisen"; the row may contain more.)

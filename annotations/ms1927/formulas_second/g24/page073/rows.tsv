@@ -1,0 +1,23 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	(nothing read)		
+r02	1:die 2:möglichkeit, 3:das 4:schliessen 5:auf 6:einige 7:aufzählbare 8:regeln 9:zu 10:bringen, 11:ist		
+r03	1:ersten 2:blick 3:sehr 4:überraschend. 5:wir 6:haben 7:uns 8:schon 9:daran 10:gewöhnt. 11:zunächst 12:ist 13:das 14:aber		'zunächst ist das': word, expected: an sich | im grunde ("zunächst" is weak after "wir haben uns schon daran gewöhnt"; a contrast is expected.)
+r04	1:auf 2:den	words 1-2 taken as an insertion into r03	
+r05	1:wohl 2:ebenso 3:verwunderlich, 4:wie 5:es 6:ist, 7:dass 8:sich 9:die 10:mannigfachen 11:und 12:komplizierten 13:harmonien		
+r06	1:in 2:einer 3:symphonie 4:in 5:noten 6:auf 7:schreiben 8:lassen.		'auf schreiben': split, expected: aufschreiben (Separable infinitive, one word.)
+r07	1:wir 2:haben 3:hier 4:zu 5:unterscheiden: 6:¤) 7:die 8:formen 9:des 10:elementaren 11:schliessens		
+r08	1:¤) 2:die 3:formen 4:des 5:transfiniten 6:schliessens.		
+r09	1:das 2:formalisierte 3:elementare 4:schliessen 5:ist 6:der 7:aussagenkalkül, 8:welcher 9:sowohl 10:auf 11:aussagen		
+r10	1:wie 2:auch 3:auf 4:prädikate 5:bezogen 6:werden 7:kann.		
+r11	1:es 2:handelt 3:sich 4:dabei 5:um 6:folgendes: 7:haben 8:wir 9:einen 10:elementaren 11:schluss		
+r12	1:z.b. 2:¤		
+r13	1:¤		
+r14	1:¤		
+r15	1:so 2:können 3:wir 4:das 5:prinzip 6:dieses 7:schlusses 8:als 9:satz 10:formulieren		
+r16	1:¤		
+r17	1:ein 2:jedes 3:solche 4:schlussprinzip 5:stellt 6:eine 7:aussagen 8:beziehung		'aussagen beziehung': split, expected: aussagenbeziehung (Technical compound, read as two words.)
+r18	1:dar, 2:die 3:unabhängig 4:von 5:dem 6:besonderen 7:inhalt 8:der 9:aussagen 10:richtig 11:ist.		
+r19	1:statt 2:der 3:aussagen 4:beziehung 5:können 6:wir 7:auch 8:eine 9:prädikaten 10:oder 11:relationen 12:beziehung 13:nehmen, 14:wenn 15:wir 16:nur		'aussagen beziehung': split, expected: aussagenbeziehung (Same compound as in 73.17/18.)
+r20	1:die 2:dinge, 3:auf 4:die 5:die 6:prädikate 7:oder 8:relationen 9:angewendet 10:werden, 11:als 12:parameter 13:festhält.		'festhält': ending, expected: festhalten (The subject is "wir".)
+r21	(nothing read)		

@@ -1,0 +1,10 @@
+r01	formula	7	${\it Seq}$	88	longhand word Seq; the small x-like sign before it taken as shorthand
+r03	formula	7	$A({\it Seq})$	90	A plain Latin
+r04	formula	10	$R(x,y)$	88	R Latin script; could be \mathfrak{R}
+r05	formula	1	$A(R)$	90	R Latin script; could be \mathfrak{R}
+r05	formula	4	$\overline{A}(R)$	92	bar over A only
+r07	formula	1	$({\it Ind})(R) \overline{A}(R)$	85	capital of Ind may be I or J; bar over A only; the ")" after the mark in rows.tsv is the last bracket of this formula
+r09	formula	1	$(E {\it Ind})(E R) A(R)$	85	long top strokes of both E taken as part of the letter, not overlines; I of Ind may be J
+r11	formula	1	$R$	85	R Latin script; could be \mathfrak{R}
+r16	formula	1	$\overline{(x)} P(x)$	93	bar over (x) with brackets
+r16	formula	3	$(Ex) \overline{P}(x)$	90	bar over P only; top stroke of E taken as part of the letter

@@ -1,0 +1,27 @@
+r00	delete	1		90	page number 80 in a circle, not a formula
+r01	formula	1	$\overline{A} b \to (Ea) \overline{A} a$	93	
+r02	insert	after 1	$(a) Aa \to Ab$	85	right-hand column, crossed by diagonal strokes (struck); also lies in the frame of r01
+r02	insert	after 1	$\overline{A} b \to \overline{(a)} Aa$	75	struck by the same strokes; bars partly hidden by them; arrow has a hooked start
+r03	formula	1	$\overline{(Ea)} \overline{A} a \to \overline{\overline{A}} b$	92	double bar over the last A
+r03	insert	after 1	$\to Ab$	80	written below the end of the line, apparently replacing the double-barred Ab
+r04	insert	after 1	$(a) \overline{A} a \to \overline{A} b$	90	struck through; the shorthand word and colon before it are not typed
+r05	formula	1	$\overline{A} b \to (a) Aa$	55	heavily scribbled out; bar and the right side hard to see
+r05	insert	after 1	$\overline{(Ea)} Aa \to (a) \overline{A} a$	65	struck; last A overwritten; a long line above may be a separator
+r06	formula	2	$(Ea) \overline{A} a \to \overline{(a)} Aa$	94	
+r08	formula	1	$\overline{(Ea)} \overline{A} a \to (a) Aa$	95	
+r08	insert	after 1	$\overline{A} b \to \overline{(a)} Aa$	92	right-hand formula under r07
+r10	formula	1	$(a) Aa \to Ab$	96	
+r11	formula	1	$(a) Aa \rightleftarrows (a) \overline{\overline{A}} a$	70	second bar over the last A is faint; could be a single bar
+r12	formula	1	$(Ea) Aa \rightleftarrows (Ea) \overline{\overline{A}} a$	70	second bar over the last A is faint; could be a single bar
+r12	insert	after 1	$\overline{(a)} Aa \to (Ea) \overline{A} a$	60	struck; a long line above the whole formula is not typed (could be an overall bar)
+r13	formula	1	$\overline{(Ea)} Aa \to (a) \overline{A} a$	94	a struck fragment Ea at the right is not typed
+r15	formula	1	$(a) (b) A(a, b) \to (b) (a) A(a, b)$	95	
+r16	formula	2	$(b) A(a, b) \to A(a, c)$	93	
+r17	formula	1	$(a) (b) A(a, b) \to (a) A(a, c)$	93	
+r18	formula	1	$\to (c) (a) A(a, c)$	93	
+r18	formula	7	$c$	92	
+r18	formula	9	$b$	93	
+r20	formula	1	$(Ea) (Eb) A(a, b) \to (Eb) (Ea) A(a, b)$	95	
+r23	formula	7	$(Ea)$	93	the small c after it taken as shorthand
+r23	formula	12	$(Ea) \mathfrak{A} a$	88	
+r24	formula	3	$\overline{(a)} \overline{\mathfrak{A}} a$	88	a dot between (a) and the letter, not typed

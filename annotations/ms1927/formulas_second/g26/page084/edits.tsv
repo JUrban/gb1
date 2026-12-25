@@ -1,0 +1,20 @@
+r02	delete	8		80	heavily crossed-out blot, no formula
+r03	formula	5	$(a) A a$	92	A is the looped Latin-script capital
+r03	formula	10	$A \varepsilon_a \overline{A} a$	92	bar over the second A only; a struck-out blot stands before it
+r04	formula	2	$(Ea) A a$	92	Aa written above the line, tied in by a slash after (Ea)
+r04	formula	6	$A \varepsilon_a A a$	93	
+r06	formula	1	$A b \to (Ea) A a$	95	
+r07	formula	1	$\overline{A} b \to \overline{A} \varepsilon_a \overline{A} a, (a) A a \to A b$	93	two formulas with a comma, one mark; bars over the A only
+r08	formula	4	$\mathfrak{A} \to \mathfrak{B} a$	92	
+r08	formula	7	$\mathfrak{A}$	90	small, among the shorthand
+r08	formula	10	$a$	80	small a among the shorthand
+r09	formula	4	$\mathfrak{A} \to \mathfrak{B} (\varepsilon_a \overline{\mathfrak{B}} a)$	92	bar over the second B, reaching slightly toward a
+r10	formula	1	$\mathfrak{A} \to (a) \mathfrak{B} a$	96	
+r11	formula	3	$\mathfrak{B} a \to \mathfrak{A}$	95	
+r11	formula	9	$\mathfrak{B} \varepsilon_a \mathfrak{B} a \to \mathfrak{A}$	85	small; no bar seen over either B
+r11	formula	10	$(Ea) \mathfrak{B} a \to \mathfrak{A}$	90	
+r16	formula	2	$n'$	90	letter n with stroke
+r18	formula	1	$a = b \to a' = b'$	97	
+r21	formula	3	$(a = b \to (c = a' \to c = b'))$	82	blots over the c look like struck-out strokes; large ( after the word before
+r21	formula	7	$a'$	75	after a struck-out blot
+r21	formula	9	$c$	85	

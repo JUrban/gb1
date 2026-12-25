@@ -1,0 +1,33 @@
+r00	formula	5	$\mathfrak{A} \varepsilon$	85	two struck blots before it
+r02	formula	1	$(Ea)(\mathfrak{A} a \& \mathfrak{B} a)$	95	
+r02	formula	2	$a$	80	the a at the left end of the r03 frame, before soll; a struck group before it is not typed
+r04	formula	2	$Sol \mathfrak{A}$	85	capital of Sol could be P or F; word Sol
+r04	formula	13	$\varepsilon$	88	
+r05	formula	6	$\varepsilon$	75	dot above it, not typed
+r06	formula	3	$\mathfrak{B}$	88	
+r06	formula	5	$\mathfrak{A}$	85	
+r07	formula	3	$\mathfrak{B} a$	85	the n-shaped sign before it taken as shorthand
+r09	insert	after 1	$\mathfrak{B} a$	75	first premise, written above the line at the end of a long curved stroke
+r09	formula	2	$\underline{\mathfrak{B} a \to (\mathfrak{A} a \to \mathfrak{A} a \& \mathfrak{B} a)}$	88	the long line under it is the inference stroke; large brace at left not typed
+r11	formula	1	$\mathfrak{A} a \to \mathfrak{A} a \& \mathfrak{B} a$	93	conclusion under the stroke; struck blot before it
+r12	formula	6	$\mathfrak{A} b \to \mathfrak{A} b \& \mathfrak{B} b$	85	struck through
+r13	formula	1	$(Ea) \mathfrak{A} a \to (Ea)(\mathfrak{A} a \& \mathfrak{B} a)$	92	a cancelled stroke before the first A
+r14	formula	1	$Sol \mathfrak{A} \to (Ea)(\mathfrak{A} a \& \mathfrak{B} a)$	90	capital of Sol could be P or F; word Sol
+r15	formula	4	$\mathfrak{S} \varepsilon$	87	first premise of the scheme
+r15	insert	after 4	$\underline{\mathfrak{S} \varepsilon \to \mathfrak{T} \varepsilon}$	87	second premise, in the r16 frame, with stroke below; brace at right
+r15	insert	after 4	$\mathfrak{T} \varepsilon$	87	conclusion of the scheme, in the r16 frame; follows the previous line
+r16	formula	1	$(Ea)(\mathfrak{A} a \& \mathfrak{S} a)$	90	right part of the frame; struck group after (Ea)
+r17	formula	1	$(Ea)(\mathfrak{A} a \& (\mathfrak{S} a \to \mathfrak{T} a))$	93	
+r18	formula	2	$Sol \mathfrak{A}$	82	capital of Sol could be P or F; word Sol
+r19	formula	1	$\mathfrak{A} b \& \mathfrak{A} c \to (A b \to A c)$	90	small cancelled mark after the opening bracket
+r19	insert	after 1	$A$	80	A at the start of the bracketed remark, before soll
+r19	formula	5	$\mathfrak{A}$	85	
+r20	formula	1	$(Ea)(\mathfrak{A} a \& A a) \to$	90	struck through
+r21	formula	1	$\mathfrak{A} b \& A b \to (\mathfrak{A} c \to A c)$	93	
+r22	formula	1	$(Eb)(\mathfrak{A} b \& A b) \to (\mathfrak{A} c \to A c)$	92	struck blot after the first arrow
+r23	formula	1	$\to (\mathfrak{A} c \& B c \to A c \& B c)$	92	struck blot after the first arrow
+r24	formula	1	$\to (\mathfrak{A} c \& B c \to \mathfrak{A} c \& A c \& B c)$	90	
+r25	formula	1	$\to A$	25	struck through; the sign after the arrow is unclear
+r26	formula	5	$A b$	82	the tilde after it taken as the shorthand word ein; if it is a sign, formula is Ab \sim Sb
+r26	formula	7	$\mathfrak{S} b$	80	
+r26	formula	10	$B b : \mathfrak{S} c \to \mathfrak{T} c$	70	the index of B looks like b, could be a c overwritten

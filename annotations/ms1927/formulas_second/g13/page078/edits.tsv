@@ -1,0 +1,28 @@
+r00	delete	1		90	page number 79 in a circle, not a formula
+r02	formula	9	$Aa \& Ba \to Aa$	80	preceded by a scribbled-out (a), left out; A read as Latin
+r03	formula	1	$(a) \mathfrak{A} a \to (a) \mathfrak{B} (a)$	85	second capital \mathfrak{B}, could be \mathfrak{C}
+r03	insert	after 1	$(a) (Aa \& Ba) \to (a) Aa$	92	first (a) has a small understroke
+r04	formula	1	$(a) A(a) \& B(a) \to A(a)$	80	struck through; first (a) scribbled over; three dots under A(a)
+r05	formula	1	$(a) (A(a \& Ba) \to (a) Ba$	70	after A(a a crossed-out sign, probably a deleted closing bracket; may be meant as Aa
+r06	formula	1	$(a) Aa \& Ba \to$	92	struck through; breaks off after the arrow
+r07	formula	1	$(a) (Aa \& Ba) \to (a) Aa \& (a) Ba$	94	
+r09	formula	3	$\mathfrak{A} a \to \mathfrak{B} (a)$	90	second capital could be \mathfrak{C}
+r10	formula	4	$\mathfrak{B} b \to (Ea) \mathfrak{B} a$	88	a inside (Ea) is looped, unusual shape
+r11	formula	1	$\mathfrak{A} b \to (Ea) \mathfrak{B} a$	90	
+r11	formula	7	$(Eb) \mathfrak{A} b \to (Ea) \mathfrak{B} a$	90	
+r12	formula	3	$(Ea) \mathfrak{A} a \to (Ea) \mathfrak{B} a$	87	second capital has a hooked top, could be \mathfrak{C}
+r13	formula	1	$(Ea) (Aa \vee Ba) \rightleftarrows (Ea) Aa \vee (Ea) Ba$	95	
+r14	formula	1	$(Aa \& Bb) \to Aa$	88	preceded by a scribbled-out (a), left out
+r15	formula	1	$\to Bb$	95	
+r17	formula	1	$(a) (Aa \& Bb) \to (a) Aa$	92	
+r17	insert	after 1	$\} (a) (Aa \& Bb)$	85	curly brace joins the two arrow lines to this premise
+r18	formula	1	$\to Bb$	90	b is written small, looks like e
+r18	insert	after 1	$\to ((a) Aa \& Bb)$	90	
+r20	formula	3	$(Ea)$	96	
+r20	formula	6	$\vee$	93	written as a v inside quotation marks
+r21	formula	1	$(a) (\mathfrak{A} \to \mathfrak{B} (a)) \rightleftarrows (\mathfrak{A} \to (a) \mathfrak{B} a)$	90	first \mathfrak{A} is overwritten
+r22	formula	2	$\mathfrak{A}$	92	
+r22	formula	5	$a$	92	
+r23	formula	1	$(a) (\mathfrak{B} a \to \mathfrak{A}) \rightleftarrows (Ea) (\mathfrak{B} a \to \mathfrak{A})$	92	
+r24	formula	1	$\overline{(a)} Aa \to (Ea) \overline{A} a$	90	a scribbled-out sign between (a) and A, left out; bar covers only (a)
+r25	formula	4	$\overline{(Ea)} \overline{A} a \to (a) A(a)$	92	separate bars over (Ea) and over A

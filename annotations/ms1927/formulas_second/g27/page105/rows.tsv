@@ -1,0 +1,29 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:105.		
+r01	1:wesentlich 2:bei 3:dieser 4:argumentation 5:ist, 6:dass 7:das 8:ergebnis 9:der 10:reduktion 11:von 12:¤		
+r02	1:für 2:ein 3:zahlzeichen 4:¤	words 1-4 taken as an insertion into r01	
+r03	1:nicht 2:von 3:der 4:ersetzung 5:für 6:¤ 7:abhängt, 8:weil 9:dieses 10:¤ 11:in 12:dem 13:ausdruck 14:von 15:¤ 16:nicht 17:vorkommt.		
+r04	1:haben 2:wir 3:nun 4:mehrere 5:¤: 6:¤, 7:¤ 8:so 9:kann 10:es 11:wohl 12:sein, 13:dass		
+r05	1:¤ 2:ein 3:bestandteil 4:der 5:formel 6:¤ 7:ist. 8:dann 9:ergeben 10:sich 11:komplikationen.		
+r06	1:es 2:kann 3:auch 4:eine 5:noch 6:kompliziertere 7:überlegung 8:stattfinden. 9:nämlich 10:in 11:einem 12:ausdruck 13:wie		'überlegung': word, expected: überlagerung (What "stattfindet" in an expression is a nesting or superposition of ¤, not a consideration.)
+r07	1:¤		
+r08	1:hier 2:hat 3:¤ 4:nicht 5:den 6:charakter 7:einer 8:zahl, 9:sondern 10:einer 11:funktion.		
+r09	1:es 2:ergeben 3:sich 4:da 5:allerlei 6:schwierigkeiten. 7:(beweis 8:von 9:ackermann.)		
+r10	1:¤		
+r11	1:nun 2:analysis. 3:wir 4:brauchen 5:hier 6:die 7:gesamtheit 8:der 9:funktionen 10:mit 11:den 12:werten 13:0, 14:1.		
+r12	1:funktionsvariablen. 2:einsetzungsregel: 3:eine 4:funktionsvariable 5:ist 6:verbindung 7:mit 8:einer 9:oder 10:mehreren 11:grundvariablen 12:.		'ist verbindung': word, expected: in | steht in ("ist verbindung mit" does not parse; "in verbindung mit" occurs in 104.06.) || 'funktionsvariable ^ ist': missing, expected: steht | steht immer | tritt auf (If "ist" is really "in", the sentence has no verb.)
+r13	1:¤ 2:. 3:und 4:es 5:darf		
+r14	1:für 2:diese 3:nur 4:ein 5:solches 6:funktions 7:eingesetzt 8:werden, 9:in 10:so 11:die 12:betreffende 13:grund	words 1-13 taken as an insertion into r13	'solches funktions': word, expected: funktional | funktionszeichen (A neuter noun is needed; "funktional" is the term used on pages 90 and 91.) || 'in so die': word, expected: wo | in dem | in welchem (A relative clause is needed: "in dem die betreffende grundvariable vorkommt".) || 'betreffende grund': split, expected: grundvariable | grundvariablen (Continues with "variable" in 105.15; one word broken at the row end.)
+r15	1:variable 2:vorkommt. 3:eventuell 4:sonst 5:auch 6:andere 7:variablen.		'sonst auch': word, expected: so | noch ("sonst auch andere" is slightly redundant.)
+r16	1:¤		
+r17	1:¤ 2:auswahl!		
+r18	1:¤		
+r19	1:¤	word 1 taken as an insertion into r20	
+r20	1:¤¤ 2:hier 3:auswahl 4:aus 5:einer		
+r21	1:abzählbaren 2:menge 3:von 4:zahlenmengen		
+r22	1:¤		
+r23	1:für 2:¤ 3:wird 4:eingesetzt 5:¤ 6:. 7:wir 8:bekommen 9:so:		
+r24	1:¤		
+r25	1:¤		
+r26	1:um 2:den 3:auswahlsatz 4:für 5:mengen 6:von 7:reellen 8:zahlen 9:zu 10:gewinnen, 11:müssen 12:wir		
+r27	1:noch 2:eine 3:höhere 4:variable: 5:funktionen-funktionsvariable		'funktionen-funktionsvariable': missing, expected: einführen | hinzunehmen ("müssen wir" lacks its infinitive; it may stand on the next page.)

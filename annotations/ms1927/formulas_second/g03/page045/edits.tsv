@@ -1,0 +1,16 @@
+r04	delete	5		85	small crossed-out stroke before the next word, no formula
+r05	formula	10	$\frac{\begin{matrix} \mathfrak{A} \\ \mathfrak{A} \to \mathfrak{B} \end{matrix}}{\mathfrak{B}}$	92	two premises stacked above one bar; B as in N6
+r06	formula	11	$\frac{\begin{matrix} \mathfrak{B} \\ \mathfrak{B} \to \mathfrak{C} \end{matrix}}{\mathfrak{C}}$	90	two premises stacked above one bar; B and C told apart by the loop and hook (N4, N6)
+r15	formula	2	$\&$	85	lone ampersand-like sign after the first word
+r15	formula	3	$A(x) \& B(x)$	96	Latin capitals
+r15	formula	5	$x$	95	
+r15	formula	10	$A$	95	
+r15	formula	14	$B$	95	
+r17	formula	3	$<(x,y)$	93	a small dash follows, taken as a separator
+r17	insert	after 3	$Zw(x,y,z)$	92	second formula on the line; Z crossed
+r18	insert	after 1	$\vee$	90	vee standing between the quotation marks
+r18	formula	4	$A(x) \vee B(x)$	95	a struck sign precedes it
+r19	formula	5	$A, B$	95	
+r19	formula	8	$x$	92	
+r20	formula	1	$\overline{A(x)}$	95	bar reaches over the whole of A(x)
+r20	formula	10	$A(x) \to B(x)$	97	

@@ -1,0 +1,26 @@
+r01	formula	4	$b$	80	single letter b before 'beweist'
+r02	formula	1	$Ak \,\&\, k < b'$	60	whole formula struck through; last letter overwritten and heavy, stroke after it
+r03	formula	1	$(Ek)(Ak \,\&\, k \leq b) \to (Ea)(Aa \,\&\, (c)(c < a \to \overline{A} c))$	93	
+r04	formula	3	$Ab \to (Ea)(Aa \,\&\, (c)(c < a \to \overline{A} c))$	94	
+r05	formula	1	$\mathfrak{A} a$	90	label under a brace spanning the (Aa & ...) of r04
+r06	formula	3	$(Eb) Ab \to (Ea) \mathfrak{A} a , (Ea)((Eb) Ab \to \mathfrak{A} a)$	90	two formulas with a comma under one mark
+r07	formula	3	$(a)(b)(\mathfrak{A} a \,\&\, \mathfrak{A} b \to a = b)$	93	
+r08	formula	1	$(Ea)(((Eb) Ab \to \mathfrak{A} a) \,\&\, (\overline{(Eb)} Ab \to a = 0))$	85	opening brackets crowded after (Ea); bar over (Eb) only
+r09	formula	5	$(Eb) Ab$	92	first b blotted
+r09	formula	7	$\overline{(Eb)} Ab$	93	bar over (Eb) only
+r10	formula	6	$((Eb) Ab \to \mathfrak{A} a) \,\&\, \overline{(Eb)} Ab \to a = 0$	90	bar over (Eb) only
+r11	formula	1	$R_{A} a$	70	R could be a script P; A in the subscript plain Latin
+r11	formula	6	$(Ea) R_{A} a$	72	R could be a script P; A in the subscript plain Latin; struck 'Vol R_A' before it left out
+r12	insert	after 1	$\varepsilon$	30	longhand epsilon-like letter just inside the bracket before the next shorthand sign; may be what was read as 'wiederum'
+r12	formula	5	$R_{A} a \,\&\, R_{A} b \to a = b$	72	R could be a script P; A in the subscript plain Latin
+r13	formula	2	${\it Vol} R_{A}$	62	Vol written longhand; R could be a script P; A in the subscript plain Latin
+r13	formula	8	$\varepsilon_a R_{A} a = \kappa_a Aa$	68	kappa could be a Latin K; R could be a script P; A in the subscript plain Latin
+r14	formula	1	$R_{A} \kappa_a (Aa)$	68	kappa could be a Latin K; R could be a script P; A in the subscript plain Latin; struck '(Eb)Ab ->' before it left out
+r15	formula	1	$(Eb) Ab \to \mathfrak{A} \kappa_a Aa$	78	kappa could be a Latin K
+r16	formula	1	$Ab \to A \kappa_a Aa$	78	kappa could be a Latin K; boxed
+r17	formula	4	$(a)(Aa \rightleftarrows Ba) \to$	85	rest of the line struck through and left out
+r18	formula	1	$\to (R_{A} c \rightleftarrows R_{B} c) , R_{B} (\kappa_a Ba)$	65	crossed-out small brackets round the first c left out; kappa could be a Latin K
+r19	formula	1	$(a)(Aa \rightleftarrows Ba) \to R_{A} (\kappa_a Ba)$	75	kappa could be a Latin K; R could be a script P; A in the subscript plain Latin
+r20	delete	1		90	frame only repeats the subscript A of r19
+r21	formula	1	$(a)(Aa \rightleftarrows Ba) \to \kappa_a Aa = \kappa_a Ba$	80	kappa could be a Latin K; boxed
+r22	formula	1	$\kappa (A)$	60	kappa could be a Latin K; faint; struck passage later in the row left out

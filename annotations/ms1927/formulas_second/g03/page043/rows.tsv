@@ -1,0 +1,24 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	1:der 2:übergang 3:von 4:den 5:prädikaten 6:zu 7:den 8:mengen, 9:ist 10:immer 11:dann 12:angebracht, 13:wenn 14:in 15:der 16:betreffenden 17:aussage		
+r02	1:das 2:prädikat 3:durch 4:irgend 5:ein 6:äquivalentes 7:ersetzt 8:werden 9:kann. 10:zb 11:in 12:der 13:aussage: 14:es 15:gibt 16:ein 17:ding		'äquivalentes': word, expected: umfangsgleiches | anderes äquivalentes (The next sentence says "umfangsgleiche"; only a check.)
+r03	1:von 2:der 3:eigenschaft 4:¤ 5:kann 6:die 7:eigenschaft 8:¤ 9:durch 10:jede 11:mit 12:ihr 13:umfangsgleiche 14:ersetzt 15:werden.		
+r04	1:die	word 1 taken as an insertion into r05	
+r05	1:der 2:menge 3:dient 4:also 5:dazu, 6:eine 7:gewisse 8:invarianz 9:zum 10:ausdruck 11:zu 12:bringen.		
+r06	1:einführung	word 1 taken as an insertion into r05	
+r07	1:derartige 2:invariante 3:darstellungsweisen 4:sind 5:uns 6:in 7:der 8:mathematik 9:durchaus 10:vertraut. 11:und 12:zwar 13:kommt 14:es 15:dabei 16:auch 17:vor,		
+r08	1:dass 2:~~das~~ 3:~~eingeführte~~ 4:~~invariante~~ 5:~~zeichen~~ 6:~~gar~~ 7:~~keine~~ 8:~~selbstständige~~ 9:~~bedeutung~~ 10:~~besitzt~~	words 2-10 taken as struck out	
+r09	1:man 2:zur 3:bezeichnung 4:der 5:invarianz 6:unselbständige 7:bestandteile 8:einführt. 9:beispiel: 10:wenn 11:wir 12:eine 13:gleichung 14:haben		'zur bezeichnung': word, expected: bezeugung | darstellung (Two rows above the text speaks of expressing or representing the invariance.)
+r10	1:¤ 2:, 3:welche 4:für 5:jeden 6:parameter 7:gilt, 8:so 9:können 10:wir 11:statt 12:dessen		'jeden parameter': word, expected: jeden beliebigen parameter | jede parameterdarstellung (The example is that of differentials, valid for every choice of parameter.)
+r11	1:schreiben 2:¤. 3:die 4:differentiale 5:haben 6:dabei 7:aber 8:keine 9:selbstständige		
+r12	1:bedeutung.		
+r13	1:sehen 2:wir 3:nun 4:zu, 5:wie 6:es 7:mit 8:den 9:prädikaten 10:steht. 11:ein 12:prädikat 13:ist 14:genau 15:besehen 16:nur 17:eine		
+r14	1:verstümmelte 2:aussage, 3:in 4:der 5:das 6:bestimmte 7:subjekt 8:durch 9:eine 10:leerstelle 11:(oder 12:durch 13:eine 14:variable) 15:ersetzt 16:wird.		
+r15	1:nun 2:lassen 3:wir 4:das 5:subjekt 6:weg 7:und 8:erhalten 9:das	words 1-9 taken as an insertion into r16	
+r16	1:wir 2:haben 3:zb 4:die 5:aussage 6:„ 7:diese 8:blume 9:ist 10:rot“		
+r17	1:prädikat 2:¤ 3:ist 4:rot“ 5:das 6:heisst 7:das 8:prädikat 9:des 10:rotseins.		
+r18	1:allerdings 2:gerade 3:bei 4:einem 5:solchen 6:prädikat 7:kann 8:man 9:einspruch 10:erheben 11:gegen 12:diese 13:auffassung. 14:man 15:kann 16:sagen,		
+r19	1:rot“ 2:ist 3:eine 4:qualität, 5:welche 6:unabhängig 7:von 8:unserem 9:urteilen 10:und 11:denken 12:besteht.		
+r20	(nothing read)		
+r21	1:nun 2:wollen 3:wir 4:das 5:auch 6:zugeben, 7:dass 8:es 9:gewisse 10:eigenschaften 11:gibt, 12:welche		'wir das auch': surplus ("das" is redundant before the "dass" clause; perhaps "wir auch" or "wir ja auch".)
+r22	1:etwas 2:von 3:unserem 4:denken 5:unabhängiges 6:ausdrücken, 7:und 8:die 9:wir 10:als 11:an 12:sich 13:bestehende 14:objekte 15:behandeln 16:können		

@@ -1,0 +1,27 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:106.		
+r01	1:auswahlaxiom: 2:¤		
+r02	1:axiom 2:der 3:auswahlgleichheit		'auswahlgleichheit': word, expected: zahlgleichheit | mengengleichheit | auswahlfunktion (Unusual term, possibly influenced by the preceding row; it recurs in 101.06.)
+r03	1:¤		
+r04	1:dieses 2:können 3:wir 4:bei 5:den 6:zahlen 7:entbehren.		
+r05	1:wohlordnung 2:~~einer~~ 3:~~zahlenmenge.~~ 4:zunächst 5:ordnung:	words 2-3 taken as struck out	
+r06	1:funktion 2:von 3:zwei 4:zahlvariablen.		
+r07	1:¤		
+r08	1:¤ 2:wenn 3:¤ 4:oder 5:¤ 6:nicht 7:zur 8:menge 9:gehört		
+r09	1:¤ 2:wenn 3:¤ 4:zur 5:menge 6:gehört. 7:¤ 8:wenn 9:¤ 10:in 11:der		'in der ¤': word, expected: dem ¤ | vor ¤ ("in der" is doubled; the order relation needs "x precedes y in the ordering".)
+r10	1:¤ 2:in 3:der 4:ordnung 5:und 6:wenn 7:sowohl 8:¤ 9:wie 10:¤ 11:zur 12:menge 13:gehört.	words 1-13 taken as an insertion into r09	'ordnung ^ und': missing, expected: vorangeht | vorhergeht | vorausgeht (The clause "wenn ... in der ordnung" has no verb.)
+r11	1:zahlenmenge 2:funktion, 3:die 4:0 5:ist 6:, 7:wenn 8:¤ 9:nicht 10:zur 11:menge 12:gehört, 13:oder 14:sonst 15:1 16:ist.		'zahlenmenge ^ funktion': missing, expected: : | ist eine | als (Two bare nouns side by side; a colon or "ist eine" is missing.) || 'oder sonst': word, expected: und sonst | aber sonst (The two values 0 and 1 are contrasted, so "und" or "aber" is needed.)
+r12	1:eine 2:menge 3:¤ 4:stellt 5:für 6:die 7:ordnung 8:¤ 9:einen 10:abschnitt 11:dar 12:¤		
+r13	1:¤	word 1 taken as an insertion into r12	
+r14	1:¤	word 1 taken as an insertion into r15	
+r15	1:¤ 2:wenn 3:folgendes 4:gilt: 5:¤		
+r16	1:¤		
+r17	1:¤		
+r18	1:¤ 2:stellt 3:eine 4:wohlordnung 5:dar, 6:wenn 7:folgendes 8:gilt:		
+r19	1:¤		
+r20	1:¤		
+r21	1:~~¤~~	word 1 taken as struck out	
+r22	1:~~¤~~	word 1 taken as struck out	
+r23	1:¤		
+r24	1:¤		
+r25	1:auf 2:jeden 3:abschnitt 4:folgt 5:ein 6:erstes 7:element.		

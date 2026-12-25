@@ -1,0 +1,30 @@
+r01	formula	2	$A g \to A \varepsilon_f A f$	92	
+r03	formula	1	$(g)(A g \rightleftarrows B g) \to (a)((\varepsilon_f A f)(a) = (\varepsilon_f B f)(a))$	90	
+r07	formula	1	$f(a, b)$	92	f is written over another stroke
+r08	formula	1	$f(a, b) = 0$	95	
+r08	formula	3	$a$	88	
+r08	formula	5	$b$	88	
+r09	formula	1	$f(a, a) = 1$	93	a long rule runs under it
+r09	formula	3	$a$	88	
+r09	formula	7	$f(a, b) = 2$	92	
+r09	formula	9	$a \prec b$	80	curved relation sign, could be plain <
+r10	formula	1	$= 3 \text{ „ } a \succ b$	72	second line under r09:7-9 with ditto mark; sign could be plain >; which row this mark stands for is inferred
+r10	formula	8	$a$	85	
+r10	formula	10	$b$	85	
+r11	formula	8	$a$	88	
+r12	formula	3	$h$	85	
+r12	formula	8	$f$	85	
+r12	formula	12	$\mathfrak{A}(h, f)$	88	same formula as the r13 frame; double underlined
+r13	delete	1		75	repeated frame: the A(h,f) already typed at r12:12
+r14	delete	1		75	repeated frame: the double underline and the "= 1" that belongs to r15:5
+r15	formula	1	$f$	72	small letter before "wenn", looks overwritten
+r15	formula	5	$h(a) = 1 \to f(a, a) = 1$	93	the last "= 1" lies in the r14 frame
+r16	formula	1	$h(a) = 1 \& f(a, b) = 3 \to h(b) = 1$	92	a and b in f(a,b) are overwritten
+r17	formula	1	$(h(a) = 0 \vee h(a) = 1 \, .)$	90	the full stop stands inside the closing bracket
+r18	formula	1	$f(a, b)$	93	
+r19	formula	1	$(h) \{ \mathfrak{A}(h, f)$	85	brace is closed in r24; a struck "\to Ea" follows and is left out
+r20	formula	1	$\& (Ea)(h(a) = 0 \& f(a, a) = 1)$	93	
+r21	formula	1	$\to (Ea)(h(a) = 0 \& f(a, a) = 1$	72	whole line struck; blotted letter (perhaps b) after the second opening bracket omitted; no closing bracket seen
+r22	formula	1	$\& (b) h(b) = 0 \& f$	82	whole line struck, breaks off after f
+r23	formula	1	$\to (Ea)(b)(h(b) = 0 \& f(b, b) = 1 \rightleftarrows (f(a, b) = 1 \vee$	88	continues in r24
+r24	formula	1	$f(a, b) = 2))\}$	90	small bracket, large bracket, brace

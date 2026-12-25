@@ -1,0 +1,28 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:76) 2:wir 3:haben 4:hiermit 5:die 6:übersichtliche 7:lösung 8:des 9:entscheidungsproblems 10:für 11:die 12:elementare		'übersichtliche': word, expected: vollständige | ursprüngliche (74.10 calls the problem completely solved; check the adjective.)
+r01	(nothing read)		
+r02	1:aussagen 2:logik.		
+r03	1:frage 2:der 3:„ersetzbarkeit	words 1-3 taken as an insertion into r02	
+r04	1:nun 2:zum 3:punkt 4:2. 5:hierzu 6:genügt 7:folgendes 8:schema 9:¤ 10:von 11:logischen 12:zeichen“	words 10-12 taken as an insertion into r02	
+r05	1:nämlich 2:hat 3:man 4:ein 5:schlussprinzip, 6:so 7:hat 8:dieses 9:die 10:form		
+r06	1:¤		
+r07	1:diese 2:formel 3:ist 4:ersetzbar 5:durch 6:¤		
+r08	1:nämlich 2:¤ 3:ist 4:ersetzbar 5:durch 6:¤		
+r09	1:¤		
+r10	1:nun 2:können 3:nacheinander 4:alle 5:prämissen 6:abgehängt 7:werden.		'abgehängt': word, expected: abgetrennt | abgelöst (74.09 has "absondern" for the same step.)
+r11	1:: 2:man 3:kann, 4:wenn 5:man 6:will, 7:mit 8:hilfe 9:des 10:schemas 11:alle		
+r12	1:bemerkung	word 1 taken as an insertion into r11	
+r13	1:allgemein 2:richtigen 3:verknüpfungen 4:aus 5:endlich 6:vielen 7:ableiten, 8:welche 9:so 10:den 11:charakter 12:von 13:axiomformeln 14:haben.		
+r14	1:diese 2:auf 3:verschiedene 4:weisen 5:gemacht. 6:bei 7:russ. 8:5 9:formeln 10:, 11:eine 12:entbehrlich.		'diese auf': missing, expected: dies ist auf | diese ist auf | dies hat man auf (The participle "gemacht" has no auxiliary and "diese" no clear noun.) || 'eine entbehrlich': missing, expected: eine ist entbehrlich | davon eine entbehrlich (Note style, a small word may be missing.)
+r15	1:jedoch 2:regel 3:der 4:ersetzbarkeit 5:von 6:¤ 7:durch 8:¤ 9:und 10:umgekehrt.		'jedoch regel': word, expected: dazu regel | jedoch die regel | noch regel (An additional rule is named, not a contrast.)
+r16	1:¤ 2:hier 3:negation 4:unzertrennlich 5:verflochten 6:mit 7:den 8:positiven 9:verknüpfungen.		
+r17	1:¤	word 1 taken as an insertion into r16	
+r18	1:¤ 2:es 3:ist 4:von 5:interesse 6:die 7:formel 8:des 9:positiven 10:schliessens	word 1 taken as an insertion into r16	'die formel': ending, expected: die formeln (Positive inference has several formulas to be singled out.) || 'schliessens': word, expected: schlusses (Check, as the word recurs in the next, damaged row.)
+r19	1:¤ 2:abzusondern. 3:¤ 4:und 5:¤ 6:lässt 7:sich 8:für 9:das 10:schliessen 11:arbeiter	word 1 taken as an insertion into r18	'für das schliessen': word, expected: für das schliessen | durch das schema (The clause is damaged as a whole.) || 'schliessen arbeiter': word, expected: erweitern | arbeiten | verwerten ("Arbeiter" is impossible; an infinitive after "lässt sich" is needed.)
+r20	1:¤		
+r21	1:¤	word 1 taken as an insertion into r20	
+r22	1:von¤	word 1 taken as an insertion into r23	
+r23	1:¤		
+r24	1:¤ 2:+ 3:ersetzbarkeit		
+r25	1:¤		
+r26	1:¤		

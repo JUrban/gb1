@@ -1,0 +1,29 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:107		
+r01	1:auf 2:diese 3:weise 4:lässt 5:sich 6:die 7:theorie 8:der 9:wohlordnung 10:und 11:die 12:der 13:zahlen 14:der 15:zweiten 16:zahlklasse 17:begründen.		
+r02	1:freilich 2:ist 3:auch 4:eine 5:independente 6:der 7:zahlen 8:der 9:zweiten 10:zahlklasse 11:möglich		
+r03	1:formalisierung	word 1 taken as an insertion into r02	'formalisierung independente': word, expected: formalisierung unabhängig | independente formalisierung | formalisierung der theorie (Foreign adjective after the noun and without construction; word or order is wrong.)
+r04	1:möglichkeit 2:die 3:wohlordnung 4:axiomatisch		'möglichkeit ^ die': missing, expected: ist | auch (Heading style; a small word may be missing.) || 'axiomatisch ^ postulieren': missing, expected: zu (Infinitive after "möglichkeit" requires "zu".)
+r05	1:entbehrlichkeit 2:des	words 1-2 taken as an insertion into r07	
+r06	1:postulieren. 2:beziehung 3:¤		'¤ ^ können': missing, expected: wir | man (The sentence has no subject.)
+r07	1:rekursionsschemas: 2:zunächst 3:einführung 4:einer 5:funktion 6:wir 7:können 8:dann 9:wie 10:bei 11:den	words 7-11 taken as an insertion into r08	'bei den ^ das': missing, expected: zahlen (Article without noun; 100.04 has the parallel "bei den zahlen entbehren".) || 'wir': surplus (After "einer funktion" comes the formula and "durch folgende axiome"; "wir" has no verb.)
+r08	1:das 2:axiom 3:der 4:auswahlgleichheit		'auswahlgleichheit': word, expected: zahlgleichheit | mengengleichheit | auswahlfunktion (Same doubtful term as in 100.02; both should be compared.) || 'auswahlgleichheit ^ entbehrlichkeit': missing, expected: entbehren (The modal verb "können" has no infinitive; 100.04 suggests "entbehren".)
+r09	1:¤ 2:durch 3:folgende 4:axiome:		
+r10	1:¤ 2:wf. 3:beweis 4:leicht.		
+r11	1:¤		
+r12	1:¤		
+r13	1:(annahme 2:eines 3:bestimmten 4:vorgelegten 5:¤ 6:und 7:¤ 8:.		'annahme': word, expected: angenommen | aufgrund | anwendung (Bracket is not closed and the phrase is a fragment.)
+r14	1:wir 2:stellen 3:die 4:formel 5:auf		
+r15	1:¤		
+r16	1:¤		
+r17	1:setzen 2:wir 3:¤ 4:und 5:für 6:¤ 7:den 8:ausdruck 9:¤ 10:,		'setzen wir ^ ¤': missing, expected: für (Parallel to "und für ... den ausdruck"; "für ... ein" is expected first.) || 'ausdruck ¤ ^ ,': missing, expected: ein (The separable "ein" is absent, though plain "setzen" is possible.)
+r18	1:~~¤~~	word 1 taken as struck out	
+r19	1:so 2:geht 3:¤ 4:in 5:eine 6:beweisbare 7:formel 8:über. 9:wir 10:bekommen		
+r20	1:nämlich 2:¤ 3:.		
+r21	1:¤		
+r22	1:¤		
+r23	1:bilden 2:wir 3:nunmehr 4:¤		
+r24	(nothing read)		
+r25	1:¤		
+r26	1:so 2:haben 3:wir 4:¤		
+r27	1:¤		

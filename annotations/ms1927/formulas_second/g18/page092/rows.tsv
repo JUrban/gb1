@@ -1,0 +1,27 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤		
+r01	1:96) 2:statt 3:des 4:übergangs 5:von 6:¤		
+r02	1:zu 2:¤ 3:brauchen		'brauchen': word, expected: betrachten | machen | gebrauchen (The transition is replaced by another one; "brauchen" is possible.)
+r03	1:wir 2:nun 3:einen 4:übergang 5:zu	words 1-5 taken as an insertion into r02	
+r04	1:zahlzeichen. 2:¤ 3:. 4:¤ 5:(die 6:funktionale 7:¤ 8:sind	word 1 taken as an insertion into r05	
+r05	1:auf 2:¤ 3:reduziert.)		'auf ^ zahlzeichen': missing, expected: schon auf zahlzeichen | bereits auf zahlzeichen (Bracket is interrupted by a stop and a formula.)
+r06	1:wir 2:ersetzen 3:nun 4:¤ 5:durch 6:die 7:einzelnen 8:formeln		
+r07	1:¤		
+r08	1:von 2:diesen 3:kann 4:man 5:durch 6:anwendung 7:der 8:logischen 9:elementarformeln		
+r09	1:¤		
+r10	1:~~¤~~	word 1 taken as struck out	
+r11	1:zu 2:¤ 3:gelangen.		
+r12	1:wir 2:schreiben 3:¤ 4:für 5:¤		'¤ ^ wir': missing, expected: wenn wir also | indem wir also | gehen wir also (Verb-final clause without conjunction.)
+r13	1:wir 2:also 3:jetzt 4:von 5:den 6:formeln 7:¤ 8:zurück 9:gehen.		'zurück gehen': split, expected: zurückgehen (One verb.) || 'gehen. ^ verfahren': missing, expected: so verfahren wir | verfahren wir so (Main clause; the manner (so, wie eben) is not stated.)
+r14	1:~~entsprechend~~ 2:verfahren 3:wir 4:beim 5:übergang 6:von	word 1 taken as struck out	
+r15	1:¤ 2:zu 3:¤ 4:.		
+r16	1:nun 2:gehen 3:wir 4:weiter 5:bis 6:wir 7:wieder 8:auf 9:das 10:betrachtete 11:hindernis 12:stossen 13:usw. 14:bei 15:jedem		
+r17	1:schritt 2:wird 3:die 4:maximale 5:unreduzierte 6:fadenlänge 7:mindestens 8:um 9:1 10:kleiner.		
+r18	1:¤		
+r19	1:¤ 2:kommt 3:nun 4:noch 5:das 6:induktionsschema 7:vor. 8:so 9:haben 10:wir 11:das 12:jetzige 13:verfahren 14:mit 15:dem 16:früheren 17:für 18:das 19:induktionsschema		
+r20	1:kombiniert 2:anzuwenden, 3:indem 4:wir 5:jeweils 6:im 7:rückgang 8:überlegen 9:bis 10:zu 11:einem 12:hindernis		'überlegen': word, expected: überall | solange | von unten ("überlegen" cannot stand beside "fortschreiten".) || 'im rückgang': word, expected: beim rückgang (Preposition unusual.)
+r21	1:fortschreiten, 2:welches 3:entweder 4:durch 5:ein 6:induktionsschema 7:oder 8:durch 9:die 10:regel 11:der 12:einführung 13:von 14:all 15:und 16:seinszeichen.		'regel der': ending, expected: regeln (Two rules, for all-sign and existence sign.) || 'all und': split, expected: all- und (First part of a compound.) || 'seinszeichen.': surplus (The full stop cuts the clause off from "hervorgerufen sein kann".)
+r22	1:hervorgerufen 2:sein 3:kann. 4:dadurch 5:wird 6:ein 7:behandelbares 8:endstück 9:des 10:beweises 11:abgesondert.		'abgesondert. ^ die': missing, expected: wir schaffen die freien | nun schaffen wir die freien | in diesem schaffen wir die freien ("weg" lacks its verb "schaffen" and the subject.)
+r23	1:in 2:diesem 3:die 4:allzeichen 5:und 6:zeichen 7:bzw 8:durch 9:¤ 10:verbindung 11:und 12:¤ 13:verbindung 14:und 15:können 16:hierauf		'und zeichen': word, expected: seinszeichen ("allzeichen und seinszeichen" is the fixed pair.) || 'verbindung und': ending, expected: verbindungen (Plural expected for the signs replaced.) || 'verbindung und können': ending, expected: verbindungen und können (As before.)
+r24	1:die 2:freien 3:variablen 4:weg, 5:ersetzen 6:dann 7:. 8:die 9:funktionale 10:auf 11:zahlzeichen 12:reduzieren. 13:sodann 14:beseitigen 15:wir 16:die 17:hindernisse.	words 1-6 taken as an insertion into r23	'die hindernisse': word, expected: das hindernis | dieses hindernis (One end piece reaches just one obstacle, and each step removes one.)
+r25	1:jedesmal 2:wird 3:die 4:maximale 5:unreduzierte 6:fadenlänge 7:um 8:mindestens 9:1 10:kleiner.		

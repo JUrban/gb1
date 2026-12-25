@@ -1,0 +1,31 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:8 2:2.		'8 2.': split, expected: 82. (Probably a page or item number read as two (compare 83. in 81.00).)
+r01	(nothing read)		
+r02	1:¤	word 1 taken as an insertion into r03	
+r03	1:man 2:erkennt 3:leicht 4:¤		
+r04	1:¤		
+r05	1:¤	word 1 taken as an insertion into r06	
+r06	1:¤		
+r07	1:nämlich: 2:¤		
+r08	1:nun 2:zu 3:individuen 4:¤ 5:. 6:(bezeichnung 7:unwesentlich.) 8:¤	word 8 taken as an insertion into r07	'nun zu individuen': word, expected: nun zwei individuen | nun die individuen (Two individuals (the values 0 and 1 of page 81) are introduced, notation being inessential.)
+r09	1:¤	word 1 taken as an insertion into r08	
+r10	1:¤ 2:sei 3:irgend 4:eine 5:aussage. 6:man 7:kann 8:dann 9:beweisen:		
+r11	1:~~wir~~	word 1 taken as struck out	
+r12	1:¤		
+r13	(nothing read)		
+r14	1:¤		
+r15	1:nämlich 2:¤		
+r16	1:¤		
+r17	1:¤		
+r18	1:¤		
+r19	1:¤		
+r20	1:¤	word 1 taken as an insertion into r21	
+r21	1:¤		
+r22	1:ebenso 2:¤		
+r23	1:¤ 2:. 3:wir 4:bekommen 5:also 6:¤ 7:.		
+r24	1:wir 2:können 3:daher 4:bilden 5:¤ 6:kurz 7:¤		
+r25	1:und 2:zwar 3:gilt 4:¤ 5:, 6:also		
+r26	1:¤		
+r27	1:¤		
+r28	1:für 2:¤ 3:möge 4:kurz 5:¤		
+r29	1:¤ 2:geschrieben 3:werden.	words 1-3 taken as an insertion into r28	

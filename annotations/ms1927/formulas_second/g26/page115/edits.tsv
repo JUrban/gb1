@@ -1,0 +1,30 @@
+r02	formula	8	$(3.)$	60	item number in round brackets (axiom 3.), arguably plain text
+r03	formula	5	$a = a$	97	
+r04	formula	4	$\delta(a') = a$	78	opening bracket runs into the a; delta could be a Latin d
+r05	formula	2	$\delta$	65	single looped sign; delta, could be d or a shorthand sign
+r05	formula	6	$\delta$	65	as word 2
+r06	formula	6	$a = b \to (A a \to A b)$	95	
+r07	formula	12	$a$	85	small, within shorthand
+r07	formula	14	$b$	88	
+r09	formula	6	$A a$	95	
+r09	formula	15	$A b$	95	
+r10	formula	9	$\mathfrak{U} \to (\mathfrak{V} \to \mathfrak{V})$	55	German capitals; first could be A; second (2-shaped with loop) could be D, B or Q
+r11	formula	9	$a = b \to \mathfrak{A}$	88	a looks like u
+r11	formula	11	$a$	75	looks like u
+r11	formula	13	$b$	85	
+r13	formula	2	$\mathfrak{S}$	85	
+r13	formula	4	$\mathfrak{S} \to \mathfrak{T}$	92	
+r13	formula	9	$\mathfrak{T}$	90	
+r16	delete	1		95	horizontal dividing line
+r17	formula	4	$Z$	90	
+r17	formula	6	$Z 0, Z a \to Z a'$	95	
+r18	delete	1		95	underline / dividing line
+r19	formula	5	$Z a \to a = a$	93	stands in the right column
+r20	formula	7	$(a = b \to (A a \to A b))$	72	before it Za & Zb -> is struck out, with a loose arrow drawn under the strike; final brackets overlap, count of ) uncertain
+r21	formula	1	$Z a \to a' \neq 0$	96	
+r21	insert	after 1	$Z a \to \delta a' = a$	85	no mark; right column below; first Za -> struck out and rewritten underneath; delta could be d
+r22	formula	1	$a = b$	85	a looks like u
+r22	formula	4	$a$	75	looks like u
+r22	formula	6	$b$	85	
+r23	formula	4	$Z a$	85	a looks like u
+r23	formula	7	$a$	75	looks like u

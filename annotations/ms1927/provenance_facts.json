@@ -1,0 +1,36 @@
+{
+ "results": "edition/ms1927: machine reading of 92 pages of the 1927 notebook that have no transcription",
+ "source": "photos/PB-Vorl1927 (metadata-free copies of the photographs)",
+ "date": "25 December 2026 (every stage)",
+ "token_counts": "sub-agent tokens as the completion notice counts them (context of the last request plus its output), summed over the readers of a stage; figures marked rounded are from the notebook's thousands",
+ "evaluation": "reports/ms1927.md; 15 held-back blocks of this notebook and eight pages of the 1929/30 manuscript",
+ "first_packet_pages": ["IMG_1128_R", "IMG_1130_S", "IMG_1131_L", "IMG_1132_R", "IMG_1134_L", "IMG_1137_L", "IMG_1137_R", "IMG_1142_R", "IMG_1144_S", "IMG_1144_R"],
+ "runs": {
+  "N20": {
+   "pages": 20,
+   "stages": {
+    "first_reading": {"note": "the first reading made that morning for the measured arm C (recogniser A1c), already on disk when the run began; the hardware of that reading was not recorded"},
+    "layout": {"readers": 5, "tokens": 596000, "rounded": true},
+    "text": {"readers": 2, "tokens": 335000, "rounded": true},
+    "image": {"readers": 7, "tokens": 1286000, "rounded": true},
+    "editor+collation": {"readers": "2 editors, 11 collators", "tokens": 1568674},
+    "formulas_second": {"readers": 2, "pages": 4, "tokens": 184484}
+   }
+  },
+  "N79": {
+   "pages": 72,
+   "stages": {
+    "first_reading": {"note": "62 pages: the first reading made that morning for the measured arm C (recogniser A1c), hardware not recorded; the ten loose leaves were read on the CPU with the same checkpoint and decoder"},
+    "layout": {"readers": 18, "tokens": 1962334},
+    "text": {"readers": 7, "tokens": 1012985},
+    "image": {"readers": 24, "tokens": 4312728},
+    "editor+collation": {"readers": "7 editors and 28 collators for 62 pages (4,237,534 tokens, packet v2); 2 editors and 9 collators for the ten pages that carry held-back blocks, together with seven pages of another run (1,134,265 tokens for the seventeen, packet v1)", "tokens": 5371799},
+    "formulas_second": {"readers": 25, "pages": 50, "tokens": 2403843}
+   }
+  }
+ },
+ "notes": [
+  "The ten pages named in the chain's first collation packet (v1) were collated before the notation sheets existed; the second formula reader had them.",
+  "A page has the stage formulas_second only if it holds a formula of eleven or more symbols (54 pages)."
+ ]
+}

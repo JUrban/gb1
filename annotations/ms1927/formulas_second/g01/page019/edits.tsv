@@ -1,0 +1,30 @@
+r00	delete	1		90	page number "19." in its frame, no formula
+r02	delete	8		50	small 8-shaped sign, looks like a shorthand outline that still needs reading, no formula
+r10	formula	14	$(A,B)$	95	
+r12	formula	1	$(A,B) + (C,D) = (A+C, B+D)$	95	
+r13	formula	1	$(A,B) \cdot (C,D) = (AC+BD, AD+BC)$	95	
+r14	formula	3	$(A,B)$	96	
+r14	formula	5	$(C,D)$	96	
+r14	formula	12	$(A,A)$	93	
+r15	formula	1	$A+D = B+C$	96	
+r16	formula	2	$(A,B)$	96	
+r16	formula	10	$(C,D)$	96	
+r16	formula	12	$(A+B,A)$	93	struck formula above it left out
+r16	formula	17	$B$	90	
+r17	formula	3	$(A,A+B)$	90	
+r17	formula	6	$(-B)$	92	
+r18	formula	2	$A+D < B+C$	96	
+r20	formula	1	$(A,B)+(B,A)$	93	
+r21	formula	12	$(A,B)$	95	upright Latin letters
+r22	formula	12	$(A,B) = (C+A, C)$	85	first line of the ringed side note at the right
+r23	formula	1	$+ (C, C+B)$	88	second line of the side note
+r23	insert	after 1	$= (A)+(-B) = (A)-(B)$	85	third line of the side note, lies in the frame of r24
+r24	formula	1	$(A,B)+(C,D) = (A+C, B+D)$	92	upright C has a tail and looks like G; struck letter before the second C
+r25	formula	1	$(A,B) \cdot (C,D) = (AC-BD, AD+BC)$	92	C looks like G
+r26	formula	3	$(A,B)$	96	
+r26	formula	5	$(C,D)$	90	C looks like G
+r26	formula	13	$A$	93	an "=" between A and C is overwritten by the word sign (gleich)
+r26	formula	15	$C$	85	looks like G
+r26	formula	17	$B$	93	
+r26	formula	19	$D$	93	
+r27	formula	1	$(A,B) = (A,0) + (0,1) \cdot (B,0) = A+Bi$	90	two struck signs left out

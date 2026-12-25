@@ -1,0 +1,24 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:108.		
+r01	1:¤		
+r02	1:¤		
+r03	1:¤		
+r04	1:¤		
+r05	1:¤		
+r06	1:¤		
+r07	1:~~beiderseits~~ 2:¤	word 1 taken as struck out	
+r08	1:¤	word 1 taken as an insertion into r07	
+r09	1:(nämlich 2:¤		
+r10	1:beiderseits 2:kann 3:¤ 4:vorgesetzt 5:werden 6:. 7:somit 8:erhalten 9:wir		
+r11	1:¤		
+r12	1:¤		
+r13	1:¤		
+r14	1:¤ 2:, 3:indem 4:wir 5:für 6:¤ 7:einsetzen 8:¤ 9:,		
+r15	1:ergibt 2:sich 3:¤ 4:,		
+r16	1:¤ 2:, 3:vorher 4:hatten 5:wir 6:¤ 7:.		
+r17	1:somit 2:folgt 3:nach 4:dem 5:induktionsschema 6:¤ 7:mit 8:freier 9:variabler 10:¤ 11:.		
+r18	1:nun 2:setzen 3:wir 4:für 5:¤ 6:ein 7:¤ 8:. 9:dann 10:wird 11:die 12:voraussetzung 13:¤ 14:, 15:die 16:stets 17:erfüllt 18:ist,		
+r19	(nothing read)		
+r20	1:überflüssig, 2:und 3:wir 4:bekommen 5:die 6:gewünschte 7:formel		
+r21	1:¤. 2:¤		
+r22	1:die 2:rekursionsfunktion 3:stellt 4:sich 5:nun 6:dar 7:durch 8:¤.		

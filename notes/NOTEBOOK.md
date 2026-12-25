@@ -8542,3 +8542,50 @@ at 4 or more of the 7, the note says that agreed formulas were right at about ni
 manuscripts; if it shows the draft's at 4 or more, the note says three in four, and says that on this
 notebook two readers agreeing is weak evidence for a long formula.  Nothing in the chain changes either
 way; the mark stays as H12 set it.
+
+## H13 result: where two readers agree against the draft, the ink is mostly with them (25 Dec 2026, 21:04)
+
+One Opus judge (`claude-opus-5-6`), 83,653 tokens, 38 tool calls, log clean; 14 items (8 cases, 6 controls),
+built by `S/h2/h13_build.py` (seed 13) and scored by script against `KEY.json`; I saw the sums below and the
+judge's closing paragraph, no formula.
+
+| | items | ink shows this reading's form | the draft's | cannot tell | |
+|---|---|---|---|---|---|
+| two readers agreed, reading differs from the draft | 7 | 4 (certainty 72, 80, 97, 98) | 1 (75) | 2 | the two "cannot tell" are one sign coded in two ways (a double arrow): typing, not ink |
+| the readers differed, collator's reading differs from the draft | 1 | 1 (94) | 0 | 0 | |
+| controls (true form beside a copy with one letter changed or one bracket dropped) | 6 | 6 true form (95 to 98) | | | |
+
+Expectation met (controls 6 of 6; 4 of 7).  Rule: the note says agreed formulas were right at about nine in
+ten on both manuscripts.  The count behind it, on the nine later held-back blocks: 26 formulas of four or
+more symbols on which the two readings agree; 19 symbol for symbol as the draft, 2 the same but for the
+coding of one sign, 4 where a judge found this reading's form in the ink, 1 where the judge found the
+draft's: **25 of 26 by that count, 21 of 26 without the judge**.  On 1929/30: 54 of 57 after looking, 41
+of 57 by the key alone.  Limits: one judge, of the same family as the first reader; two of its four
+verdicts for the reading rest on whether a long line under a row is an underline or an inference line
+(certainty 72 and 75 for the one against); 26 formulas.  The other worker's check of the same idea with
+one local model in two presentations (`advice/adviser/44-local-qwen/h2/agreement.md`) found agreement a
+poor guide (11 of 24 exact): the same weights repeat their errors, which is why the second reader here is
+another model with its own sheet and no sight of the first reading.
+
+## The edition carries the second formula reading and a provenance record (25 Dec 2026, 21:08)
+
+Rebuilt from the repository copy (`annotations/ms1927/formulas_second/`, commands in
+`annotations/ms1927/collation/README.md`): the 92 token lists are the same as before but for the new field
+(checked list by list); 54 pages have the section "The formulas, read a second time"; **144 of 652
+formulas of four or more symbols are now printed as doubtful** with both readings in the page's table (508
+agreed and plain); `text.md` has 222 doubt marks on formulas (112 before; 34 of the 144 were already
+doubtful by the collator's certainty).  On the pages I may read, 114 pairs differ: by one symbol 47, two
+29, three to five 19, more 19; mostly which German capital a letter is (𝔎, 𝔏, ℭ, 𝔅), then Latin against
+German, then where a formula ends; a few are typing only (`{\it Sol}` against `Sol`, a matrix against
+spaces), which the normal form does not level: left as it is, so that earlier figures stay valid.
+
+**Provenance** (the user's word: "clearly mark our results with the pipelines/models so we can compare
+performance later").  `config/chain.json` defines the chain by name (gb1 chain v2): nine stages, each
+with what it does, its model and its brief.  `scripts/provenance.py` writes `PROVENANCE.json` into a
+results folder: chain, commit of the code, per run and stage the readers and tokens (from
+`annotations/ms1927/provenance_facts.json`, typed from this notebook), per page the stages it went
+through and the collation packet.  Every page file names the chain in its statement.  Not recorded and
+said so: the hardware of the first reading of the 82 pages read in the morning.  The 1934 results get the
+same record.  Report: section 2j; edition README: "The formulas, read twice", "Which chain made this".
+
+Tokens since the last total: formula readers 2.59M (Sonnet), H13 judge 0.08M (Opus).

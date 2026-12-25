@@ -1,0 +1,17 @@
+r03	delete	7		80	struck-out shorthand words after the comma, no formula
+r06	formula	1	$R(x,y)$	93	R is a cursive capital; Latin taken, \mathfrak{R} possible
+r08	formula	2	$(Ex)(Ey) R(x,y)$	90	the dashes under (Ex)(Ey) look like ditto marks for the line below
+r10	formula	1	$\overline{R(x,y)}$	83	long bar over the whole, reaching past the closing bracket; it lies between this line and R(x,y) above; dashes to the left seem to repeat (Ex)(Ey)
+r12	formula	1	$(x)(y)(u)(v)((u\cdot y<v\cdot x) \& R(x,y) \to R(u,v))$	90	
+r13	formula	1	$(x)(y)\{R(x,y) \to (Eu)(Ev)(R(u,v) \& (xv<yu))\}$	88	closing curly bracket at the right end is small and crowded
+r14	formula	5	$S(R)$	90	underlined; S taken as Latin
+r15	formula	6	$P(R)$	93	
+r15	formula	8	$(x)(P(x) \rightleftarrows Q(x))$	88	double arrow, upper to the right, lower to the left
+r17	delete	2		75	only the mark before "die" (a small struck dash), the word die stands
+r17	formula	13	$V(x,y)$	80	underlined; V has a hooked start, could be \mathfrak{V}; the closing bracket after it belongs to the text bracket
+r18	formula	3	$(x,y)$	95	
+r18	formula	10	$V(x,y)$	82	V or \mathfrak{V}
+r19	formula	5	$(x,y)$	94	
+r19	formula	13	$P$	85	single capital P before the last outline
+r20	formula	1	$V(x,y): (ER)(P(R) \& R(x,y))$	88	V or \mathfrak{V}; the addition from r21 is tied in after P(R) and is not included here
+r21	formula	1	$\& S(R)$	82	the & is heavily overwritten, might be meant as deleted

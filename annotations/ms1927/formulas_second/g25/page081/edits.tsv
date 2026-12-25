@@ -1,0 +1,18 @@
+r00	delete	1		95	page number 81 with a bracket stroke, not a formula
+r04	formula	1	$a = a$	98	
+r05	formula	1	$a = b \to (Aa \to Ab)$	97	A read as Latin script (crossbar form, as N5)
+r08	formula	1	$a = b \to ((a = c) \to (b = c))$	97	small dot after the inner opening bracket ignored
+r09	formula	1	$a = b \to ((c = a) \to (c = b))$	90	whole line struck out; last bracket crossed by the strike
+r10	formula	1	$(c = a) \to ((a = b) \to (c = b))$	90	second struck line in this frame; inner last bracket looks like + under the strike
+r11	formula	1	$(a = b) \to ((a = a) \to (b = a))$	98	
+r12	formula	1	$a = b \to b = a$	98	
+r13	formula	1	$b = a \to (b = c \to a = c)$	82	a small colon-like blot follows the first a, before the arrow; not typed (could be a dot, index or botched bracket)
+r14	formula	1	$(a = b) \& (b = c) \to a = c$	97	
+r18	formula	2	$Ezk(A)$	20	small label above the brace; letters before (A) are overwritten and heavy: could be Sol k, Unk or Ezk; the struck scribble to the left is not typed
+r19	delete	1		97	horizontal brace under the label, over the formula of r20
+r20	formula	4	$(Ea) Aa \& (b)(c)(Ab \& Ac \to b = c)$	95	A Latin script
+r21	formula	4	$A$	92	Latin A rather than German
+r21	formula	11	$A$	85	small A inside the shorthand run
+r22	formula	7	$\varepsilon_a Aa$	93	
+r23	formula	1	$A (\varepsilon_a Aa)$	95	
+r24	delete	1		97	underline below r23

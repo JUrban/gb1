@@ -1,0 +1,28 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤ 2:seien 3:irgend 4:welche 5:primzahlen. 6:(voneinander 7:verschieden)		
+r01	1:. 2:hier 3:ist 4:jeder 5:faktor 6:¤, 7:das 8:produkt 9:also 10:¤		
+r02	1:betrachten	word 1 taken as an insertion into r03	
+r03	1:wir 2:nun 3:die 4:zahlen 5:¤		
+r04	1:in 2:dieser 3:kann 4:keine 5:primzahl 6:in 7:höherer 8:als 9:¤ 10:ter 11:potenz 12:auftreten.		'in dieser': ending, expected: in diesen | in diesem (Refers to the plural 'die zahlen' of the row before.)
+r05	1:¤	word 1 taken as an insertion into r07	
+r06	1:tritt 2:demnach	words 1-2 taken as an insertion into r07	
+r07	1:es 2:in 3:der 4:entwickelung 5:des 6:obigen 7:produktes, 8:wenn 9:¤ 10:.		
+r08	1:gesetzt 2:werden, 3:das 4:reziproke 5:einer 6:jeden 7:zahl 8:¤ 9:die 10:sich 11:aus 12:potenzen 13:von		'gesetzt werden': ending, expected: gesetzt wird (Number depends on the formulas before it; the full stop before it is odd.)
+r09	1:¤ 2:zusammensetzen 3:lässt, 4:gerade 5:einmal 6:auf 7:.		'gerade einmal': word, expected: genau einmal (Uniqueness of the factorisation demands 'exactly once'.)
+r10	1:angenommen 2:nun 3:es 4:liessen 5:sich 6:alle 7:~~¤~~ 8:zahlen 9:¤ 10:aus 11:¤ 12:. 13:¤ 14:zusammensetzen,	word 7 taken as struck out	
+r11	1:so 2:wäre		
+r12	1:¤		
+r13	1:,¤	word 1 taken as an insertion into r14	
+r14	1:¤		
+r15	1:¤		
+r16	1:¤		
+r17	1:¤ 2:¤ 3:.		
+r18	1:¤	word 1 taken as an insertion into r17	
+r19	1:~~¤~~	word 1 taken as struck out	
+r20	1:¤		
+r21	1:was 2:ein 3:widerspruch 4:ist.		
+r22	1:wir 2:sehen 3:hier, 4:wie 5:wir 6:den 7:eulerschen 8:beweis 9:ganz 10:im 11:endlichen 12:führen 13:können. 14:(wir 15:finden 16:dabei		
+r23	1:auch 2:genauer, 3:dass 4:unter 5:den 6:zahlen 7:bis 8:¤		
+r24	1:sicher 2:solche 3:vorkommen,	words 1-3 taken as an insertion into r23	
+r25	1:die 2:durch 3:eine 4:grössere 5:als 6:die 7:ersten 8:¤ 9:primzahlen 10:teilbar 11:sind.		'grössere ^ als': missing, expected: grössere primzahl als (The noun is only understood from what follows.)
+r26	1:zugleich 2:zeigt 3:sich 4:aber 5:auch, 6:wie 7:wir 8:durch 9:die 10:finite 11:schlussweise 12:beengt 13:werden		

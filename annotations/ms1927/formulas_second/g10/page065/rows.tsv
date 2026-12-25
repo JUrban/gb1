@@ -1,0 +1,26 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤ 2:ebenso, 3:wie 4:wenn 5:wir 6:in 7:der 8:physik 9:die 10:aussage 11:machen 12:, 13:es 14:gibt 15:einen 16:stoff 17:von		
+r01	1:den 2:und 3:den 4:eigenschaften, 5:so 6:ist 7:das 8:und 9:unvollständige 10:mitteilung 11:¤ 12:, 13:dass 14:ein 15:bestimmter 16:stoff		'das und unvollständige': word, expected: das eine | das nur eine | dies eine (an article is needed before "unvollständige mitteilung"; "und" makes no sense)
+r02	1:von 2:solchen 3:eigenschaften 4:bekannt 5:ist.		
+r03	1:finiten	word 1 taken as an insertion into r04	
+r04	1:die 2:negation 3:einer 4:solchen 5:unvollständigen 6:mitteilung 7:hat 8:wieder 9:keinen 10:präzisen 11:inhalt.		
+r05	1:wir 2:könnten 3:hier 4:wieder 5:die 6:negation 7:von 8:¤ 9:. 10:definieren 11:durch 12:das 13:hypothetische 14:urteil:		
+r06	1:wenn 2:¤ 3:irgend 4:ein 5:vorgelegtes 6:ding 7:(zahl) 8:ist, 9:so 10:gilt 11:stets 12:¤ 13:.		
+r07	1:können	word 1 taken as an insertion into r08	
+r08	1:dann 2:wir 3:aber 4:wieder 5:nicht 6:erwarten, 7:dass 8:zwischen 9:diesen 10:beiden 11:sätzen 12:die 13:logischen 14:beziehungen		'die logischen beziehungen': word, expected: dieselben logischen beziehungen | diejenigen logischen beziehungen | solche logischen beziehungen (the following "wie zwischen" asks for a correlate)
+r09	1:statt 2:finden, 3:wie 4:zwischen 5:einem 6:satze 7:und 8:seinem 9:kontradiktorischen 10:gegenteil,		
+r10	1:so 2:wie 3:wir 4:erst 5:bei 6:der 7:definitorischen 8:festlegung 9:von 10:¤ 11:nicht 12:schliessen 13:können.		'erst bei': word, expected: vorhin bei | eben bei | früher bei (the row compares with an earlier case ("so können wir jetzt nicht"), "erst" does not say that; perhaps "zuerst") || 'schliessen können': ending, expected: schliessen konnten (contrast with "so können wir jetzt" in 65.13 asks for the past tense)
+r11	1:¤		
+r12	1:¤		
+r13	1:so 2:können 3:wir 4:jetzt 5:nicht 6:schliessen 7:(bei 8:der 9:definitorischen 10:festlegung 11:von 12:¤		'festlegung von ¤ ^ das heisst': missing, expected: ) (the bracket opened before "bei der definitorischen" is never closed)
+r14	(nothing read)		
+r15	1:das 2:heisst 3:es 4:gilt 5:dann 6:nicht 7:mehr 8:der 9:satz 10:der 11:doppelten 12:verneinung.		
+r16	1:diesen 2:sachverhalt 3:hat 4:br. 5:etwas 6:missverständlich 7:so 8:ausgedrückt, 9:dass 10:er 11:sagt, 12:der		
+r17	1:satz 2:vom 3:ausgeschlossenen 4:dritten 5:gelte 6:nicht 7:mehr 8:für 9:unendliche 10:gesamtheiten.		
+r18	1:s. 2:65.		
+r19	1:~~(wenn~~ 2:~~der~~ 3:~~satz~~ 4:~~vom~~ 5:~~widerspruch~~ 6:~~vorausgesetzt~~ 7:~~wird,~~ 8:~~ist~~ 9:~~der~~ 10:~~satz~~ 11:~~vom~~ 12:~~ausgeschlossenen~~ 13:~~dritten~~ 14:~~mit~~ 15:~~dem~~ 16:~~satz~~ 17:~~von~~	words 1-17 taken as struck out	
+r20	1:~~der~~ 2:~~doppelten~~ 3:~~verneinung~~ 4:~~gleichbedeutend)~~	words 1-4 taken as struck out	
+r21	1:~~wir~~ 2:~~haben~~ 3:~~hier~~ 4:~~nur~~ 5:~~von~~ 6:~~der~~ 7:~~negation~~ 8:~~¤~~	words 1-8 taken as struck out	
+r22	(nothing read)		
+r23	1:~~genauer:~~	word 1 taken as struck out	
+r24	1:¤		

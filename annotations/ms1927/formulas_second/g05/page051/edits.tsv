@@ -1,0 +1,13 @@
+r02	formula	1	$x, y$	93	
+r02	formula	8	$(ER)$	92	
+r03	formula	1	$R$	88	
+r05	formula	7	$R$	65	a longhand R with a full stop, probably an abbreviated name (Russell) rather than a formula; the crossed stroke before it is not included
+r07	formula	1	$(EP)(x)(A(x) \rightleftarrows P(x))$	90	A drawn like the plain Latin A of the sheets; \mathfrak{A} less likely
+r08	formula	1	$(ER)(x,y)(A(x,y) \rightleftarrows R(x,y))$	91	
+r09	formula	3	$A$	82	plain A rather than \mathfrak{A}; the dark mark below it is taken as a separate outline
+r09	formula	16	$x$	55	x followed by a heavily crossed sign (struck y, or a not-equal sign: x \neq y)
+r10	formula	2	$x, y$	90	the y-shaped sign before it is taken as the word bzw
+r15	delete	7		90	corner bracket with double underline, a layout mark before "s. 48"
+r16	delete	1		93	long dividing line
+r17	delete	1		88	V-shaped insertion mark
+r21	formula	11	$P(1) \& (x)(y)(P(x) \& {\it Seq}(x,y) \to P(y)) \to (x) P(x$	80	last closing bracket not visible, the line runs to the page edge; Seq could be Sq or Seg

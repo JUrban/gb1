@@ -1,0 +1,6 @@
+r07	formula	6	$a$	70	item label a) rather than a formula; the bracket is outside the mark
+r08	formula	1	$b$	70	item label b) rather than a formula; the bracket is outside the mark
+r12	formula	2	$A \to B$	88	A has a closed loop here; taken as Latin like r14, not \mathfrak{A}
+r13	formula	1	$\underline{B \to C}$	80	the long inference line below (top of the r14 frame) typed as underline, as in N4
+r14	formula	1	$A \to C$	92	line above is the inference line, typed with r13, not a negation bar
+r16	formula	1	$(A \to B) \& (B \to C) \to (A \to C)$	94	first B is heavily retraced (could be taken for \mathfrak{B})

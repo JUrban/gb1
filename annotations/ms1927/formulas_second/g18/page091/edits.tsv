@@ -1,0 +1,20 @@
+r02	formula	1	$(A \to B_1) \to ((A \to B_2) \to (\dots \to ((A \to B_n)$	65	struck row, continues in r03; bracket before the last A is one bold doubled stroke, read as two (( (or one retraced); A, B taken as Latin
+r03	formula	1	$\to (A \to B_1 \& B_2 \& \dots \& B_n)))) \dots )$	55	struck row; number of closing brackets before the dots (3 or 4) hard because the strike line crosses them; 2 in B_2 is overwritten
+r05	formula	1	$(Ea) \mathfrak{B} a \to \mathfrak{A}$	75	struck passage; the Ea inside the brackets is heavily crossed/overwritten; final arrow target lies right of the frame
+r06	formula	2	$(Ea) \mathfrak{B} a \to \mathfrak{A}$	92	struck passage
+r11	delete	1		90	large pointer arrow at the start of the line, not a formula (the full stop glued to it is not one either)
+r15	formula	1	$\mathfrak{B} a \to \mathfrak{A}$	90	
+r16	formula	1	$\mathfrak{A} \to \mathfrak{B} a$	65	after B a bracketed letter is crossed out and a small a written above; typed the final state
+r17	formula	2	$\mathfrak{A} \to (a) \mathfrak{B} a$	92	
+r17	formula	8	$(Ea) \mathfrak{B} a \to \mathfrak{A}$	88	letter in the quantifier small, a or e
+r18	formula	6	$\mathfrak{A} \to \mathfrak{B} a$	93	
+r21	formula	1	$(a) A a \to A b \quad A b \to (Ea) A a$	85	two formulas under one mark; A Latin, could be \mathfrak{A}
+r22	formula	4	$(a) \mathfrak{A} a \to \mathfrak{A} b$	85	
+r22	formula	6	$\mathfrak{A} b \to (Ea) \mathfrak{A} a$	82	faint; first A overwritten
+r23	formula	3	$\mathfrak{A}$	70	small single letter
+r23	formula	11	$b$	70	could be \mathfrak{b}
+r24	formula	8	$b_1 \dots b_k$	85	b could be \mathfrak{b}
+r25	formula	7	$\&$	95	
+r25	formula	15	$\vee$	95	
+r25	formula	20	$b_{\nu}$	50	small low mark after b: index nu, or only a full stop
+r26	formula	5	$(a) \mathfrak{A} a \to \mathfrak{A} b , \mathfrak{A} b \to (Ea) \mathfrak{A} a$	85	two formulas under one mark

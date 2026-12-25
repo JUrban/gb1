@@ -1,0 +1,29 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤.		
+r01	1:der 2:satz 3:von 4:der 5:oberen 6:grenze 7:bildet 8:die 9:grundlage 10:für 11:die 12:existenzsätze 13:der 14:analysis.		
+r02	1:man 2:kann 3:die 4:ausdrückliche 5:anwendung 6:des 7:satzes 8:¤ 9:vermeiden 10:, 11:das 12:kommt 13:aber 14:dann		
+r03	1:meist 2:nur 3:darauf 4:hinaus, 5:dass 6:man 7:die 8:zum 9:beweise 10:des 11:satzes 12:erforderlichen 13:überlegungen 14:in 15:dem		'in dem ^ fall': missing, expected: betreffenden | gegebenen | einzelnen ("in dem fall" has no reference; "jedem" or an adjective is expected.)
+r04	1:fall 2:noch 3:einmal 4:anstellt.		
+r05	1:wir 2:haben 3:unsere 4:betrachtung 5:auf 6:die 7:~~positiven~~ 8:reellen 9:zahlen 10:beschränkt. 11:es 12:macht 13:keine 14:prinzipielle	word 7 taken as struck out	
+r06	1:schwierigkeit, 2:auch 3:die 4:negativen 5:und 6:dann 7:auch 8:die 9:komplexen 10:zahlen 11:einzuführen.		
+r07	1:dies 2:geschieht 3:durch 4:die 5:bekannte 6:methode 7:der 8:zurückführung, 9:~~indem~~ 10:~~die~~ 11:~~allgemeinen~~ 12:~~reellen~~	words 9-12 taken as struck out	'zurückführung, ^ eine': missing, expected: auf zahlenpaare | auf paare (Reduction to what is not said and the row ends in a comma.)
+r08	1:~~zahlen~~ 2:~~durch~~ 3:~~paare~~ 4:~~von~~ 5:~~positiven~~ 6:~~reellen~~ 7:~~zahlen~~ 8:~~und~~ 9:~~die~~ 10:~~komplexen~~ 11:~~zahlen~~ 12:~~durch~~ 13:~~paare~~ 14:~~von~~ 15:~~reellen~~	words 1-15 taken as struck out	
+r09	1:~~zahlen~~ 2:~~definiert~~ 3:~~werden,~~ 4:~~wobei~~ 5:~~dann~~ 6:~~jedesmal~~ 7:~~die~~ 8:~~addition~~ 9:~~und~~ 10:~~die~~ 11:~~multiplikation~~	words 1-11 taken as struck out	
+r10	1:eine 2:allgemeine 3:reelle 4:zahl 5:wird 6:definiert 7:durch 8:ein 9:paar 10:von 11:positiven 12:reellen 13:zahlen 14:¤		
+r11	1:wie 2:die 3:addition 4:und 5:multiplikation 6:werden 7:folgendermassen 8:erklärt		'wie die': word, expected: und die | die ("wie" does not fit a main clause with "werden erklärt".)
+r12	1:¤		
+r13	1:¤		
+r14	1:ferner 2:heissen 3:¤ 4:und 5:¤ 6:dann 7:und 8:nur 9:dann 10:gleich, 11:wenn 12:¤ 13:stellt 14:die 15:null		'stellt die null': order (Belongs with "dar" in 19.17: a sentence on what the pair with equal members represents.)
+r15	1:¤ 2:ist		'¤ ist': order (Closes the condition of 19.14 after the displaced words; row order to be checked.)
+r16	1:und 2:¤ 3:heisst 4:dann 5:und 6:nur 7:dann 8:kleiner 9:als 10:¤ 11:, 12:¤ 13:die 14:positive 15:reelle 16:zahl 17:¤		'¤ die positive': order, expected: stellt die positive | und die positive (Part of the sentence ending in "dar" (19.17), interlocked with the definition of "kleiner".)
+r17	1:, 2:und 3:¤ 4:die 5:zahl 6:¤ 7:dar.		', und ¤': order (End of the sentence on null and positive numbers, standing between "kleiner als" and its "wenn" clause.)
+r18	1:wenn 2:¤ 3:ist.		'wenn ¤ ist': order (Should follow directly on "kleiner als" in 19.16.)
+r19	1:gleich 2:0.	words 1-2 taken as an insertion into r20	
+r20	1:¤ 2:ist		
+r21	1:für 2:die 3:komplexen 4:zahlen, 5:welche 6:als 7:paare 8:von 9:allgemeinen 10:reellen 11:zahlen 12:¤		
+r22	1:erklärt 2:werden, 3:lautet 4:bekanntermassen 5:die 6:definition 7:der 8:summe 9:und 10:des 11:produkts: 12:¤		
+r23	1:¤		
+r24	1:¤		
+r25	1:¤		
+r26	1:zwei 2:zahlen 3:¤ 4:und 5:¤ 6:heissen 7:gleich 8:dann 9:und 10:nur 11:dann, 12:wenn 13:¤ 14:gleich 15:¤ 16:und 17:¤ 18:gleich 19:¤ 20:ist:		
+r27	1:¤ 2:.		

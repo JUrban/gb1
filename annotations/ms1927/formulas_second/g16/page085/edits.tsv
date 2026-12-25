@@ -1,0 +1,25 @@
+r00	delete	1		85	the page number 88) at the top left, not a formula
+r01	formula	1	$F 0$	85	F could be German
+r02	formula	2	$F b \to F b'$	85	
+r03	formula	1	$(a) (A a \to A a') \to (A b \to A b')$	90	first half stands at the end of r02 behind a brace, second half is r03
+r04	formula	7	$0'$	90	the stroke is on the paper; the word 0 lacks it
+r04	formula	10	$0''$	92	two strokes on the 0
+r05	formula	3	$\mathfrak{L} 1$	40	letter could be Latin L or R, or another German capital; before it a struck first attempt
+r06	formula	1	$\mathfrak{L} a \to \mathfrak{L} a'$	40	same doubtful letter
+r06	formula	5	$a \neq 0 \to \mathfrak{L} a$	40	same doubtful letter
+r07	formula	4	$\mathfrak{L}(a') = \mathfrak{A} a$	40	same letter; the equals sign is compressed into one hook, could be another sign
+r08	formula	1	$\mathfrak{A} a \to \mathfrak{A} a', \mathfrak{A} 0$	75	the A of A0 lacks the r-like stroke, could be plain A
+r08	formula	6	$\mathfrak{L}(a')$	40	same doubtful letter
+r09	formula	4	$a \neq 0 \to a = (\delta a)'$	90	
+r10	formula	1	$\to (\mathfrak{L}(\delta a)' \to \mathfrak{L} a)$	45	letter L as above; second arrow blotted
+r11	formula	1	$\mathfrak{L} (\delta a)' \to (a \neq 0 \to \mathfrak{L} a).$	45	letter L as above; a dash follows
+r12	formula	7	$(A b \to (E a) \mathfrak{A} a)$	80	first A crossed form, second German
+r15	formula	1	$a \neq 0 \to a = (\delta a)'$	92	
+r18	formula	1	$\overline{A} b \to \overline{A} 0 \lor (E a) (A a \& \overline{A} a')$	87	
+r18	formula	5	$A$	85	
+r18	formula	7	$\overline{A}$	85	
+r19	formula	1	$A b \to A 0 \lor (E a) (\overline{A} a \& A a')$	90	
+r20	formula	9	$\varepsilon_a A a$	85	
+r21	formula	1	$A b \to A \varepsilon_a A a$	85	upper line inside a two-line brace
+r21	insert	after 8	$a \neq 0 \to a = (\delta a)'$	88	no mark; stands under the words of this row, left of a vertical line
+r22	formula	1	$\varepsilon_a A a = b' \to \overline{A} b$	85	lower line inside the brace

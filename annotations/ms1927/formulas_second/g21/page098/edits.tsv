@@ -1,0 +1,37 @@
+r03	formula	1	$Ab \to A \varepsilon_a (Aa)$	95	
+r04	formula	1	$Ab \to \varepsilon_a Aa \leq b$	92	the struck 'b < eps Aa -> not-A b' before it left out; enclosing curved lines ignored
+r05	formula	1	$\varepsilon_a Aa \neq 0 \to A \varepsilon_a (Aa)$	95	
+r06	delete	1		95	horizontal ruling line
+r07	formula	1	$(a)(Aa \rightleftarrows Ba) \to \varepsilon_a Aa = \varepsilon_a Ba$	65	letter after the first A is overwritten and tall, looks like b; typed a
+r08	delete	1		95	horizontal ruling line
+r09	formula	1	$( \overline{A} \varepsilon_a Aa \to \overline{A} b$	85	large opening bracket, closed at end of r17
+r09	insert	after 1	$\overline{A} \varepsilon_a Aa \to \varepsilon_a Aa = 0$	90	right column of the same line
+r10	formula	1	$\to \overline{B} b$	90	second line of the left column
+r10	insert	after 1	$\overline{A} \varepsilon_a Aa \to \overline{B} \varepsilon_a (Ba)$	88	second line of the right column
+r11	formula	1	$\to \overline{B} \varepsilon_a (Ba)$	90	third line of the left column
+r11	insert	after 1	$\to \varepsilon_a Ba = 0$	88	third line of the right column
+r12	formula	2	$(a)(Aa \rightleftarrows Ba)$	90	followed by ! ; underlined and ringed
+r13	formula	1	$\overline{A} \varepsilon_a (Aa) \to \varepsilon_a (Aa) = \varepsilon_a (Ba)$	93	
+r14	formula	1	$\overline{A} \varepsilon_a (Ba) \to \overline{B} \varepsilon_a (Ba)$	92	
+r15	formula	1	$A \varepsilon_a (Ba) \to \varepsilon_a (Aa) \leq \varepsilon_a (Ba) \{$	85	large brace opening to the right after it
+r15	insert	after 1	$\to \varepsilon_a Aa = \varepsilon_a Ba$	90	second line to the right of the brace
+r16	formula	1	$B \varepsilon_a (Aa) \to \varepsilon_a (Ba) \leq \varepsilon_a (Aa)$	90	
+r16	insert	after 1	$\overline{B} \varepsilon_a (Aa) \to \varepsilon_a Aa = \varepsilon_a Ba$	92	right column
+r17	formula	1	$A \varepsilon_a (Ba) \,\&\, B (\varepsilon_a Aa) \to \varepsilon_a (Aa) = \varepsilon_a (Ba) )$	88	large closing bracket pairs with the one opening r09
+r18	delete	1		95	horizontal ruling line
+r20	formula	4	$A0 , Aa \to Aa'$	90	
+r20	insert	after 4	$a \neq 0 \to a = (\delta a)'$	88	far right of the same line; delta could be another sign
+r21	formula	5	$\varepsilon_a (\overline{A} a) = 0$	92	
+r22	formula	1	$\varepsilon_a (\overline{A} a) = 0$	93	
+r22	formula	2	$\varepsilon_a \overline{A} a = (\delta (\varepsilon_a \overline{A} a))'$	88	
+r23	formula	6	$A \varepsilon_a (\overline{A} a) \to A b$	82	blot above the last A, probably a cancelled bar
+r24	formula	1	$A0 \to A \varepsilon_a (\overline{A} a) \}$	88	closing brace grouping it with the line above
+r24	formula	4	$Ab$	93	underlined
+r25	formula	6	$a \neq 0 \to \delta (a, \delta a) = \delta ((\delta a)', \delta a) = \delta (1, 0)$	78	doubled bracket before the inner delta a is cramped
+r26	formula	1	$= 1 \neq 0$	95	continues r25
+r27	formula	1	$\overline{a \leq \delta a}$	90	one long bar over the whole inequality
+r28	formula	1	$\varepsilon_a \overline{A} a \neq 0 \to \overline{A} (\varepsilon_a \overline{A} a)$	90	
+r29	formula	1	$\to \overline{A} \delta (\varepsilon_a \overline{A} a) \to$	85	the second long arrow stands before the bracket with 'wegen'
+r29	formula	3	$Aa \to Aa'$	85	the brackets around 'wegen ...' left to the words
+r30	formula	1	$\to \varepsilon_a \overline{A} a \leq \delta (\varepsilon_a \overline{A} a)$	90	
+r30	formula	5	$\varepsilon_a \overline{A} a = 0$	93	underlined

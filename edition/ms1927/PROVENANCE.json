@@ -1,0 +1,2003 @@
+{
+ "chain": "gb1 chain v2",
+ "chain_definition": {
+  "name": "gb1 chain v2",
+  "what": "From a photograph of a manuscript page in Gabelsberger shorthand with longhand and formulas to a reading with confidence marks. Described in reports/pipeline.md; the readers' briefs word for word in config/reader_briefs.md.",
+  "frozen": "25 December 2026: no setting was changed for the 1934 manuscript, and nothing of that manuscript was used to change one.",
+  "stages": [
+   {
+    "id": "rows",
+    "what": "page sides and rows found in the photograph",
+    "by": "code (pipeline.py)"
+   },
+   {
+    "id": "first_reading",
+    "what": "every row read by a recogniser trained on other hands and on the 1929/30 manuscript (nothing of 1927 or 1934), decoded with a word-level language model",
+    "model": "A1c",
+    "checkpoint": "models/f2_joint_a1c_p1r6z_s1/last.pt",
+    "checkpoint_sha256": "da9f1266577728fef7d2af606bbd9dae68585eddc8bbacd89cdb6ef2cd7c562a",
+    "language_model": "models/lm_best_all_no27",
+    "hardware": "CPU"
+   },
+   {
+    "id": "layout",
+    "what": "which rows are text, headings, additions, struck passages; where additions belong; the writer's order",
+    "model": "claude-opus-5-6",
+    "brief": "config/reader_briefs.md, Layout",
+    "pages_per_reader": 4,
+    "sees": "page images and the first reading"
+   },
+   {
+    "id": "text",
+    "what": "the first reading corrected as text, row by row, from the recogniser's alternatives",
+    "model": "claude-opus-5-6",
+    "brief": "config/reader_briefs.md, Text",
+    "pages_per_reader": "about 10",
+    "sees": "text only"
+   },
+   {
+    "id": "image",
+    "what": "doubtful words looked at again in the enlarged row, beside outlines of known words",
+    "model": "claude-opus-5-6",
+    "brief": "config/reader_briefs.md, Image",
+    "pages_per_reader": 3,
+    "sees": "row images, the reading, a gallery of word outlines of the 1929/30 manuscript (data/ms1927/gallery)"
+   },
+   {
+    "id": "apply",
+    "what": "answers applied, layout record carried into the running text, confidence marks set",
+    "by": "code (pipeline.py passes apply)"
+   },
+   {
+    "id": "editor",
+    "what": "places that cannot be right as they stand, listed from the text alone",
+    "model": "claude-opus-5-6",
+    "brief": "config/editor.md",
+    "sees": "text only"
+   },
+   {
+    "id": "collation",
+    "what": "every row compared with the enlarged photograph: writing passed over, additions, struck words, and the formulas typed",
+    "model": "claude-opus-5-6",
+    "brief": "config/collation.md",
+    "pages_per_reader": 2,
+    "applied_from_certainty": 60,
+    "by": "scripts/ms1927/collate.py"
+   },
+   {
+    "id": "formulas_second",
+    "what": "every formula typed a second time by a reader who does not see the first reading; a formula of four or more symbols on which the two differ is printed as doubtful",
+    "model": "claude-sonnet-5-6",
+    "brief": "config/formula_reader.md",
+    "pages_per_reader": 2,
+    "by": "scripts/ms1927/formula_check.py"
+   }
+  ]
+ },
+ "code_commit": "2f474de90ae784edc081f40f5b1aefca90cd6fb4",
+ "written": "2026-12-25",
+ "results": "edition/ms1927: machine reading of 92 pages of the 1927 notebook that have no transcription",
+ "source": "photos/PB-Vorl1927 (metadata-free copies of the photographs)",
+ "date": "25 December 2026 (every stage)",
+ "token_counts": "sub-agent tokens as the completion notice counts them (context of the last request plus its output), summed over the readers of a stage; figures marked rounded are from the notebook's thousands",
+ "evaluation": "reports/ms1927.md; 15 held-back blocks of this notebook and eight pages of the 1929/30 manuscript",
+ "runs": {
+  "N20": {
+   "pages": 20,
+   "stages": {
+    "first_reading": {
+     "note": "the first reading made that morning for the measured arm C (recogniser A1c), already on disk when the run began; the hardware of that reading was not recorded"
+    },
+    "layout": {
+     "readers": 5,
+     "tokens": 596000,
+     "rounded": true
+    },
+    "text": {
+     "readers": 2,
+     "tokens": 335000,
+     "rounded": true
+    },
+    "image": {
+     "readers": 7,
+     "tokens": 1286000,
+     "rounded": true
+    },
+    "editor+collation": {
+     "readers": "2 editors, 11 collators",
+     "tokens": 1568674
+    },
+    "formulas_second": {
+     "readers": 2,
+     "pages": 4,
+     "tokens": 184484
+    }
+   }
+  },
+  "N79": {
+   "pages": 72,
+   "stages": {
+    "first_reading": {
+     "note": "62 pages: the first reading made that morning for the measured arm C (recogniser A1c), hardware not recorded; the ten loose leaves were read on the CPU with the same checkpoint and decoder"
+    },
+    "layout": {
+     "readers": 18,
+     "tokens": 1962334
+    },
+    "text": {
+     "readers": 7,
+     "tokens": 1012985
+    },
+    "image": {
+     "readers": 24,
+     "tokens": 4312728
+    },
+    "editor+collation": {
+     "readers": "7 editors and 28 collators for 62 pages (4,237,534 tokens, packet v2); 2 editors and 9 collators for the ten pages that carry held-back blocks, together with seven pages of another run (1,134,265 tokens for the seventeen, packet v1)",
+     "tokens": 5371799
+    },
+    "formulas_second": {
+     "readers": 25,
+     "pages": 50,
+     "tokens": 2403843
+    }
+   }
+  }
+ },
+ "notes": [
+  "The ten pages named in the chain's first collation packet (v1) were collated before the notation sheets existed; the second formula reader had them.",
+  "A page has the stage formulas_second only if it holds a formula of eleven or more symbols (54 pages)."
+ ],
+ "pages": [
+  {
+   "file": "p017.md",
+   "name": "IMG_1098_R",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p018.md",
+   "name": "IMG_1099_L",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 12,
+    "same": 9,
+    "doubtful": 3
+   }
+  },
+  {
+   "file": "p019.md",
+   "name": "IMG_1099_R",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 23,
+    "same": 23,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p022.md",
+   "name": "IMG_1101_L",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p023.md",
+   "name": "IMG_1101_R",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p024.md",
+   "name": "IMG_1102_L",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p025.md",
+   "name": "IMG_1102_R",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p026.md",
+   "name": "IMG_1103_L",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p027.md",
+   "name": "IMG_1103_R",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 5,
+    "same": 5,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p028.md",
+   "name": "IMG_1104_L",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p029.md",
+   "name": "IMG_1104_R",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p030.md",
+   "name": "IMG_1105_L",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p031.md",
+   "name": "IMG_1105_R",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 3,
+    "same": 1,
+    "doubtful": 2
+   }
+  },
+  {
+   "file": "p032.md",
+   "name": "IMG_1106_L",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p033.md",
+   "name": "IMG_1106_R",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p034.md",
+   "name": "IMG_1107_L",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p035.md",
+   "name": "IMG_1107_R",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p036.md",
+   "name": "IMG_1108_L",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p037.md",
+   "name": "IMG_1108_R",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p038.md",
+   "name": "IMG_1109_L",
+   "run": "N20",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p039.md",
+   "name": "IMG_1109_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p040.md",
+   "name": "IMG_1110_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p041.md",
+   "name": "IMG_1110_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p042.md",
+   "name": "IMG_1111_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p043.md",
+   "name": "IMG_1111_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 2,
+    "same": 2,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p044.md",
+   "name": "IMG_1112_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p045.md",
+   "name": "IMG_1112_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 7,
+    "same": 4,
+    "doubtful": 3
+   }
+  },
+  {
+   "file": "p046.md",
+   "name": "IMG_1113_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 7,
+    "same": 7,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p047.md",
+   "name": "IMG_1113_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 3,
+    "same": 2,
+    "doubtful": 1
+   }
+  },
+  {
+   "file": "p050.md",
+   "name": "IMG_1115_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 15,
+    "same": 11,
+    "doubtful": 4
+   }
+  },
+  {
+   "file": "p051.md",
+   "name": "IMG_1115_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 3,
+    "same": 3,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p052.md",
+   "name": "IMG_1116_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p053.md",
+   "name": "IMG_1116_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 7,
+    "same": 6,
+    "doubtful": 1
+   }
+  },
+  {
+   "file": "p054.md",
+   "name": "IMG_1117_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 7,
+    "same": 5,
+    "doubtful": 2
+   }
+  },
+  {
+   "file": "p055.md",
+   "name": "IMG_1117_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 10,
+    "same": 10,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p108.md",
+   "name": "IMG_1118_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p056.md",
+   "name": "IMG_1118_S",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 4,
+    "same": 4,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p057.md",
+   "name": "IMG_1119_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 3,
+    "same": 3,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p058.md",
+   "name": "IMG_1119_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p059.md",
+   "name": "IMG_1120_S",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 13,
+    "same": 12,
+    "doubtful": 1
+   }
+  },
+  {
+   "file": "p109.md",
+   "name": "IMG_1120_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 8,
+    "same": 7,
+    "doubtful": 1
+   }
+  },
+  {
+   "file": "p060.md",
+   "name": "IMG_1121_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 16,
+    "same": 16,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p061.md",
+   "name": "IMG_1121_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p110.md",
+   "name": "IMG_1122_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p062.md",
+   "name": "IMG_1122_S",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p063.md",
+   "name": "IMG_1123_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 4,
+    "same": 3,
+    "doubtful": 1
+   }
+  },
+  {
+   "file": "p064.md",
+   "name": "IMG_1123_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p065.md",
+   "name": "IMG_1124_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 6,
+    "same": 6,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p066.md",
+   "name": "IMG_1124_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p067.md",
+   "name": "IMG_1125_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p068.md",
+   "name": "IMG_1125_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p069.md",
+   "name": "IMG_1126_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p070.md",
+   "name": "IMG_1126_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 8,
+    "same": 5,
+    "doubtful": 3
+   }
+  },
+  {
+   "file": "p071.md",
+   "name": "IMG_1127_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p072.md",
+   "name": "IMG_1127_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p073.md",
+   "name": "IMG_1128_S",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p111.md",
+   "name": "IMG_1128_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v1 (without the notation sheets)",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 1,
+    "same": 1,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p074.md",
+   "name": "IMG_1129_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 3,
+    "same": 3,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p075.md",
+   "name": "IMG_1129_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 12,
+    "same": 12,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p112.md",
+   "name": "IMG_1130_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 20,
+    "same": 18,
+    "doubtful": 2
+   }
+  },
+  {
+   "file": "p076.md",
+   "name": "IMG_1130_S",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v1 (without the notation sheets)",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 15,
+    "same": 15,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p077.md",
+   "name": "IMG_1131_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v1 (without the notation sheets)",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 17,
+    "same": 16,
+    "doubtful": 1
+   }
+  },
+  {
+   "file": "p078.md",
+   "name": "IMG_1131_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 19,
+    "same": 16,
+    "doubtful": 3
+   }
+  },
+  {
+   "file": "p079.md",
+   "name": "IMG_1132_S",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 18,
+    "same": 15,
+    "doubtful": 3
+   }
+  },
+  {
+   "file": "p113.md",
+   "name": "IMG_1132_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v1 (without the notation sheets)",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 9,
+    "same": 9,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p080.md",
+   "name": "IMG_1133_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 27,
+    "same": 15,
+    "doubtful": 12
+   }
+  },
+  {
+   "file": "p081.md",
+   "name": "IMG_1133_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 8,
+    "same": 7,
+    "doubtful": 1
+   }
+  },
+  {
+   "file": "p114.md",
+   "name": "IMG_1134_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v1 (without the notation sheets)",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 14,
+    "same": 14,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p082.md",
+   "name": "IMG_1134_S",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 14,
+    "same": 14,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p083.md",
+   "name": "IMG_1135_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 8,
+    "same": 8,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p084.md",
+   "name": "IMG_1135_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 14,
+    "same": 10,
+    "doubtful": 4
+   }
+  },
+  {
+   "file": "p085.md",
+   "name": "IMG_1136_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 18,
+    "same": 7,
+    "doubtful": 11
+   }
+  },
+  {
+   "file": "p086.md",
+   "name": "IMG_1136_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p087.md",
+   "name": "IMG_1137_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v1 (without the notation sheets)"
+  },
+  {
+   "file": "p088.md",
+   "name": "IMG_1137_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v1 (without the notation sheets)",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 1,
+    "same": 0,
+    "doubtful": 1
+   }
+  },
+  {
+   "file": "p115.md",
+   "name": "IMG_1138_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 8,
+    "same": 6,
+    "doubtful": 2
+   }
+  },
+  {
+   "file": "p089.md",
+   "name": "IMG_1138_S",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 6,
+    "same": 3,
+    "doubtful": 3
+   }
+  },
+  {
+   "file": "p090.md",
+   "name": "IMG_1139_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation"
+   ],
+   "collation_packet": "v2"
+  },
+  {
+   "file": "p091.md",
+   "name": "IMG_1139_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 10,
+    "same": 6,
+    "doubtful": 4
+   }
+  },
+  {
+   "file": "p092.md",
+   "name": "IMG_1140_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 13,
+    "same": 13,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p093.md",
+   "name": "IMG_1140_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 20,
+    "same": 14,
+    "doubtful": 6
+   }
+  },
+  {
+   "file": "p094.md",
+   "name": "IMG_1141_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 16,
+    "same": 15,
+    "doubtful": 1
+   }
+  },
+  {
+   "file": "p095.md",
+   "name": "IMG_1141_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 24,
+    "same": 10,
+    "doubtful": 14
+   }
+  },
+  {
+   "file": "p096.md",
+   "name": "IMG_1142_S",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 28,
+    "same": 21,
+    "doubtful": 7
+   }
+  },
+  {
+   "file": "p116.md",
+   "name": "IMG_1142_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v1 (without the notation sheets)",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 20,
+    "same": 13,
+    "doubtful": 7
+   }
+  },
+  {
+   "file": "p097.md",
+   "name": "IMG_1143_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 21,
+    "same": 13,
+    "doubtful": 8
+   }
+  },
+  {
+   "file": "p098.md",
+   "name": "IMG_1143_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 28,
+    "same": 20,
+    "doubtful": 8
+   }
+  },
+  {
+   "file": "p099.md",
+   "name": "IMG_1144_S",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v1 (without the notation sheets)",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 12,
+    "same": 6,
+    "doubtful": 6
+   }
+  },
+  {
+   "file": "p117.md",
+   "name": "IMG_1144_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v1 (without the notation sheets)",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 13,
+    "same": 11,
+    "doubtful": 2
+   }
+  },
+  {
+   "file": "p100.md",
+   "name": "IMG_1145_L",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 15,
+    "same": 15,
+    "doubtful": 0
+   }
+  },
+  {
+   "file": "p101.md",
+   "name": "IMG_1145_R",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 14,
+    "same": 7,
+    "doubtful": 7
+   }
+  },
+  {
+   "file": "p102.md",
+   "name": "IMG_1146_S",
+   "run": "N79",
+   "stages": [
+    "rows",
+    "first_reading",
+    "layout",
+    "text",
+    "image",
+    "apply",
+    "editor",
+    "collation",
+    "formulas_second"
+   ],
+   "collation_packet": "v2",
+   "formulas_second": {
+    "by": "claude-sonnet-5-6",
+    "compared": 20,
+    "same": 11,
+    "doubtful": 9
+   }
+  }
+ ]
+}

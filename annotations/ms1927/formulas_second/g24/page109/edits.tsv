@@ -1,0 +1,19 @@
+r00	delete	1		90	page number 57, not a formula
+r06	formula	5	$r_1, r_2, \dots$	95	four dots on paper
+r07	formula	11	$n$	92	
+r07	formula	14	$a$	90	
+r08	formula	1	$r_{\nu} < n$	92	index is nu (could be v)
+r08	formula	2	$< a$	92	the brackets are words 2 and 3 of the reading
+r08	formula	8	$n$	90	
+r16	formula	2	$p_1 \dots p_k$	88	one formula; the reading's second mark and the period are its dots and p_k
+r16	delete	3		70	the period is the row of dots inside p_1 ... p_k
+r16	delete	4		80	p_k, already in the formula at word 2
+r17	delete	1		85	upper limit k and top bar of the first product sign, part of the r18 formula
+r17	delete	2		85	upper limit k and top bar of the second product sign, part of the r18 formula
+r18	formula	1	$\prod_{\nu=1}^{k} \frac{1}{1-\frac{1}{p_{\nu}}} = \prod_{\nu=1}^{k} (1+\frac{1}{p_{\nu}}+\frac{1}{p_{\nu}^2}+\dots)$	90	struck-out sum to the left not typed
+r19	delete	1		85	lower limit and denominator of the first product, part of the r18 formula
+r20	delete	1		85	the infinity sign over the sum in r21
+r21	formula	1	$= \sum_{n=1}^{\infty} \frac{1}{n}$	92	continues the r18 display
+r27	formula	6	$(1+\frac{1}{p_1}+\frac{1}{p_1^2}+\dots+\frac{1}{p_1^{n_1}})$	92	
+r28	formula	1	$\cdot (1+\frac{1}{p_2}+\dots+\frac{1}{p_2^{n_2}})$	90	
+r29	formula	1	$\dots \cdot (1+\frac{1}{p_k}+\dots+\frac{1}{p_k^{n_k}})$	72	leading row of dots and dashes typed as \dots; exponent n_k and closing bracket cramped at the page edge

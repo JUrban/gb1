@@ -1,0 +1,11 @@
+r05	formula	5	$\begin{array}{c} \mathfrak{S} \quad \mathfrak{S} \to \mathfrak{T} \\ \diagdown \diagup \\ \mathfrak{T} \end{array}$	75	drawn tree: two premises joined by two strokes down to T; S and T German
+r05	insert	after 5	$\frac{\begin{array}{c} \mathfrak{S} \\ \mathfrak{S} \to \mathfrak{T} \end{array}}{\mathfrak{T}}$	80	second figure right of the tree: S above S to T, bar, T
+r06	formula	11	$\mathfrak{T}$	85	crossed 7-like German T
+r07	formula	9	$\mathfrak{S}$	80	German S, small and looks like delta
+r07	formula	16	$\mathfrak{S}$	80	as word 9
+r11	formula	5	$\delta$	88	
+r12	formula	5	$\delta$	90	
+r12	formula	14	$\delta$	90	underlined with the word before
+r13	formula	7	$\delta 0$	90	
+r13	formula	12	$\delta k'$	85	k written over a correction
+r13	formula	15	$k$	92	

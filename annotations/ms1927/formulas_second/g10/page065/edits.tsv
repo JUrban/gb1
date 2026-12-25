@@ -1,0 +1,12 @@
+r00	delete	1		95	page number "64." with its curved bracket, not a formula
+r01	delete	11		60	small looped sign before the comma after "mitteilung"; looks like a shorthand sign, not a longhand formula
+r05	formula	8	$(Ex) P(x)$	95	P taken as Latin script
+r06	formula	2	$x$	90	
+r06	formula	12	$\overline{P}(x)$	93	bar over P only
+r10	formula	10	$\overline{(x)} P(x)$	92	bar over (x) with its brackets, not over P
+r11	formula	1	$\overline{(x)} P(x) \vee (x) P(x)$	90	only the unstruck formula; earlier attempts to its left are struck out; dot under the first bar, above x, ignored
+r12	delete	1		95	not a formula of its own: the heavy bar over (Ex) of the formula in r13
+r13	formula	12	$\overline{(Ex)} P(x)$	92	bar over (Ex) only (framed as r12); struck sign before it; the following ")" closes the bracket opened in the text before "bei"
+r14	insert	after 0	$\overline{(Ex)} P(x) \vee (Ex) P(x)$	92	no mark in rows.tsv; struck attempts to its left omitted
+r21	formula	8	$P$	25	inside struck passage; a large looped letter under the cancel strokes, could be R or P, or part of a longer formula
+r24	delete	1		85	a single horizontal stroke (underline or rule), no formula

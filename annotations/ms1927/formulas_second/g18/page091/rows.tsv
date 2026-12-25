@@ -1,0 +1,29 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:95.		
+r01	1:~~übergang~~ 2:~~ergibt~~ 3:~~sich~~ 4:~~durch~~ 5:~~einsetzung~~ 6:~~der~~ 7:~~formel:~~	words 1-7 taken as struck out	
+r02	1:~~¤~~	word 1 taken as struck out	
+r03	1:~~¤~~	word 1 taken as struck out	
+r04	1:~~und~~ 2:~~entsprechend~~ 3:~~verhält~~ 4:~~es~~ 5:~~sich~~ 6:~~beim~~ 7:~~übergang~~ 8:~~von~~	words 1-8 taken as struck out	
+r05	1:~~¤~~	word 1 taken as struck out	
+r06	1:~~zu~~ 2:~~¤~~ 3:~~.~~	words 1-3 taken as struck out	
+r07	1:~~zu~~ 2:~~beachten~~ 3:~~ist,~~ 4:~~dass~~ 5:~~bei~~ 6:~~dieser~~ 7:~~umformung~~ 8:~~des~~ 9:~~beweises~~ 10:~~weder~~ 11:~~das~~ 12:~~schlussschema~~ 13:~~noch~~ 14:~~auch~~	words 1-14 taken as struck out	
+r08	1:~~das~~ 2:~~induktionsschema~~ 3:~~seinen~~ 4:~~charakter~~ 5:~~verlieren,~~ 6:~~und~~ 7:~~eine~~ 8:~~numerische~~ 9:~~endformel~~ 10:~~wird~~ 11:~~von~~ 12:~~dem~~ 13:~~prozess~~ 14:~~überhaupt~~ 15:~~nicht~~	words 1-15 taken as struck out	
+r09	1:~~berührt~~	word 1 taken as struck out	
+r10	1:.		
+r11	1:¤. 2:nehmen 3:wir 4:zunächst 5:an, 6:dass 7:kein 8:induktionsschema 9:vorkommt. 10:wir 11:verfahren 12:wie 13:vorher. 14:die 15:herstellung 16:des		
+r12	1:stammbaums 2:ist 3:möglich		
+r13	1:bei 2:der 3:wegschaffung 4:der 5:freien 6:variablen 7:vom 8:ende 9:her 10:stossen 11:wir 12:(entsprechend	words 1-12 taken as an insertion into r12	
+r14	1:wie 2:beim 3:induktionsschema) 4:auf 5:ein 6:hindernis 7:da 8:wo 9:der 10:übergang 11:von		
+r15	1:¤	word 1 taken as an insertion into r17	
+r16	1:¤		
+r17	1:zu 2:¤ 3:vorkommt. 4:bzw 5:der 6:übergang 7:von 8:¤		
+r18	1:wir 2:betrachten 3:die 4:untersten 5:formeln 6:¤ 7:bei 8:denen 9:dieser 10:übergang 11:vorliegt. 12:in 13:allen 14:formeln, 15:welche		
+r19	1:beim 2:ausgehen 3:von 4:der 5:endformel 6:vor 7:diesen 8:liegen, 9:können 10:wir 11:die 12:freien 13:variablen 14:wegschaffen.		'ausgehen': word, expected: aufsteigen | rückgehen | hinaufgehen (Movement upwards from the end formula is meant.)
+r20	1:bevor 2:wir 3:nun 4:den 5:schritt 6:ausführen 7:betrachten 8:wir 9:die 10:formeln, 11:die 12:durch 13:einsetzung 14:aus 15:den 16:axiomen		'den schritt': word, expected: dritten | diesen | den dritten schritt (Which step is not said; the third step (reduction) comes next.)
+r21	1:¤ 2:hervorgehen 3:. 4:diese 5:sind		
+r22	1:von 2:der 3:form 4:¤ 5:, 6:¤		
+r23	1:dabei 2:kann 3:¤ 4:noch 5:allzeichen 6:und 7:seinszeichen 8:enthalten. 9:die 10:funktionale 11:¤, 12:die 13:in 14:solchen 15:formeln 16:innerhalb 17:des		
+r24	1:behandelten 2:endstückes 3:von 4:dem 5:beweis 6:vorkommen 7:seien 8:¤ 9:. 10:diese 11:enthalten 12:keine 13:freien 14:variablen.		'behandelten': word, expected: behandelbaren | betrachteten (92.22 has "behandelbares endstück".) || 'von dem beweis': word, expected: des beweises | vom beweis (A genitive is expected.)
+r25	1:wir 2:ersetzen 3:jedes 4:„alle“ 5:durch 6:eine 7:¤ 8:verbindung 9:, 10:jedes 11:„es 12:gibt“ 13:durch 14:eine 15:¤ 16:verbindung, 17:genommen 18:über 19:diese 20:¤		
+r26	1:dann 2:gehen 3:die 4:formeln 5:¤ 6:in 7:solche 8:formel 9:über, 10:die 11:durch 12:einsetzung 13:aus		'solche formel': ending, expected: formeln (Plural verb and article.)
+r27	1:logischen 2:elementarformel 3:erhalten 4:werden. 5:ferner 6:kann 7:man 8:nun 9:innerhalb 10:des 11:beweis 12:endstückes 13:die 14:funktionale 15:reduzieren.		'logischen elementarformel': ending, expected: elementarformeln (Plural as in 92.08.) || 'beweis endstückes': split, expected: beweisendstückes (One compound.)

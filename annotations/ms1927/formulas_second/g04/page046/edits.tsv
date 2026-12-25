@@ -1,0 +1,17 @@
+r01	formula	2	$x$	92	
+r01	formula	5	$A$	90	Latin A with crossbar, as on the sheet; not Fraktur
+r01	formula	13	$B$	93	
+r05	formula	4	$St (Cajus)$	82	one expression St(Cajus) in longhand; its second half is word 5 of the reading; St could be read as a single abbreviation
+r05	delete	5		75	not a separate word: cajus). is the argument of the formula St(Cajus) typed at word 4; the full stop follows it
+r10	formula	1	$(<(x,y) \& <(y,z)) \to <(x,z)$	95	
+r12	formula	5	$Seq(x,y)$	90	in a struck line
+r13	formula	11	$(x)$	85	stands after the underlined outline at the end of the lower insertion
+r14	formula	1	$(x)(y)(z)(<(x,y) \& <(y,z) \to <(x,z))$	96	
+r17	formula	6	$(Ex) A(x)$	93	A taken as Latin
+r17	formula	15	$A$	88	
+r18	formula	7	$(Ex) A(x,y)$	93	written in the frame of r19
+r18	formula	14	$y$	80	single y at the right end of the first inserted line
+r19	formula	4	$A$	85	A in the second inserted line, written in the r18/r19 frames
+r20	formula	6	$Seq$	85	longhand Seq without arguments
+r20	insert	after 12	$=(x,y)$	75	written at the right, below the end of r20, inside the frame of r21; its place in the order of reading is inferred from position
+r21	formula	1	$(x)(Ey) S(x,y) , (Ex)(y) \overline{S(y,x)}$	87	capital could be S or G (same shape as in Seq); bar covers S(y,x) only

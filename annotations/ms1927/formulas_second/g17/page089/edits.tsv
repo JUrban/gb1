@@ -1,0 +1,19 @@
+r03	formula	4	$\delta$	88	long loop with swung ascender; delta as function symbol, could be Latin f
+r04	formula	1	$\delta(n')$	82	underlined; letter in brackets has a lead-in stroke, could be a (less likely u)
+r05	formula	2	$n$	85	cursive n, same shape as u
+r05	formula	8	$\delta n'$	88	no brackets on the paper; n could be u
+r05	formula	10	$n$	88	
+r11	formula	2	$a) 1 = 0', 2 = 0''$	85	a) is an item letter (text) kept here so it is not lost; 0 with one and two strokes
+r11	delete	3		75	no formula: the reading's quote mark is apparently the double stroke of 0''
+r11	formula	5	$b$	80	item letter b) (text, not mathematics); the bracket is already in the word
+r13	formula	3	$\delta$	82	delta with a heavy blot next to the following outline
+r14	formula	7	$\psi$	72	letter with long descender; could be \varphi
+r15	formula	9	$\psi$	72	as r14; could be \varphi
+r17	formula	1	$\psi$	72	as r14; could be \varphi
+r17	formula	11	$\psi$	72	as r14; could be \varphi
+r20	delete	1		95	only a long horizontal line (underline), no formula
+r22	formula	1	$\mathfrak{A} 0$	85	top premise of the middle schema; A German hand, could look like alpha
+r23	formula	1	$\mathfrak{A} (\mathfrak{z} - 1)$	60	top premise of the right schema; sign between z and 1 is only a dot/short dash (could be a product dot); z German or Latin
+r24	formula	5	$\left\{ \frac{\mathfrak{A} 0 \quad \mathfrak{A} a \to \mathfrak{A} a'}{\mathfrak{A} \mathfrak{z}} \right.$	72	stacked schema: A0 above, implication, bar, Az; large brace or bracket at the left
+r24	formula	10	$\frac{\mathfrak{A} 0 \to \mathfrak{A} 0'}{\mathfrak{A} 1}$	80	its top premise A0 is the mark of r22
+r24	formula	12	$\frac{\mathfrak{A} (\mathfrak{z} - 1) \to \mathfrak{A} \mathfrak{z}}{\mathfrak{A} \mathfrak{z}}$	62	its top premise is the mark of r23; bracket and minus small and cramped

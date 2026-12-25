@@ -1,0 +1,24 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤ 2:so 3:bekommen 4:wir 5:einerseits		
+r01	1:¤ 2:direkt 3:durch 4:den 5:aussagenkalkül		
+r02	1:und 2:¤ 3:mit 4:hilfe		
+r03	1:¤	word 1 taken as an insertion into r02	
+r04	1:einführung 2:der 3:üblichen 4:zeichen 5:1 6:für 7:0 8:, 9:2 10:00 11:usw.		'2 ^ 00': missing, expected: 2 für 00 (Parallel to "1 für 0"; strokes on the 0 are probably also lost.)
+r05	1:haben 2:wir 3:¤		
+r06	1:¤ 2:so 3:bekommen 4:wir 5:¤		
+r07	1:setzen 2:wir 3:nämlich 4:¤ 5:, 6:so 7:haben 8:wir		
+r08	1:¤ 2:, 3:also 4:bekommen 5:wir 6:¤		
+r09	1:nun 2:beweist 3:man 4:¤ 5:durch 6:vollständige 7:induktion.		
+r10	1:¤		
+r11	1:¤		
+r12	1:bemerkung: 2:die 3:existenz 4:der 5:kleinsten 6:zahl 7:¤ 8:und 9:mit 10:hilfe		'¤ und mit': word, expected: wird | wurde | ist ("bewiesen" needs an auxiliary; "und" joins nothing.)
+r13	1:der 2:vollständigen 3:induktion 4:bewiesen. 5:andrerseits 6:kann 7:man 8:, 9:wie 10:vorher 11:bemerkt, 12:den 13:satz 14:von 15:der 16:existenz		
+r14	1:der 2:kleinsten 3:zahl 4:an 5:stelle 6:der 7:vollständigen 8:induktion 9:als 10:axiom 11:nehmen. 12:dann 13:schon 14:man 15:aber 16:die 17:formel		'schon man': word, expected: muss | kann | soll (No finite verb; "einführen" needs a modal verb.)
+r15	1:¤ 2:als 3:axiom 4:einführen.		
+r16	1:man 2:kann 3:übrigens 4:statt 5:der 6:voraussetzung 7:der 8:kleinsten 9:zahl 10:eine 11:schwächere 12:nehmen.		'voraussetzung ^ der': missing, expected: voraussetzung der existenz der (The assumption is the existence of the smallest number, as in the rows before.)
+r17	1:diese 2:sieht 3:man 4:am 5:besten 6:so: 7:aus 8:dem 9:axiom 10:der 11:vollständigen 12:induktion 13:bekommt 14:man 15:durch 16:logische 17:umkehrung:		'diese sieht': word, expected: dies | diese findet | das ("diese sieht man so" is odd; "dies sieht man" is idiomatic.)
+r18	1:¤ 2:und 3:wenn 4:wir 5:¤ 6:durch 7:¤ 8:ersetzen:		
+r19	1:¤		
+r20	1:diese 2:formel 3:ist 4:beweisbar, 5:wenn 6:wir 7:eine 8:funktion 9:¤ 10:haben 11:von 12:der 13:eigenschaft		
+r21	1:¤ 2:, 3:falls 4:wir 5:noch 6:die 7:formel 8:haben		
+r22	1:¤ 2:verschärfung 3:des 4:logischen 5:auswahlaxioms!		

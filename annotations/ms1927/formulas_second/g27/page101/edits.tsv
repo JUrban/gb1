@@ -1,0 +1,38 @@
+r02	formula	16	$\varepsilon$	90	last sign of the row
+r03	delete	1		55	no formula found at the glued mark (only the struck passage before it); remove the mark only, keep the word nicht
+r03	formula	11	$\varepsilon$	85	small epsilon after alle
+r05	formula	4	$\varepsilon_a \mathfrak{A} a$	93	
+r06	formula	6	$\delta(a,b)$	92	function letter read as delta
+r06	formula	8	$\delta(a,b') = \delta \delta(a,b)$	82	stroke sits high at b / closing bracket, could be (a,b)'; a drawn loop round this formula seems to change the order with the next one
+r06	insert	after 8	$\delta(a,0) = a$	92	formula without mark; comma after it
+r07	formula	1	$a < b$	97	
+r07	formula	5	$\delta(b,a) \neq 0$	95	
+r08	formula	6	$\delta(a,b)$	95	
+r09	formula	1	$\delta(0,c) = 0$	95	
+r09	formula	6	$c$	95	underlined on paper together with the sign before it
+r10	formula	1	$\underline{\delta(a,b) \neq 0 \to a = b + \delta(a,b)}$	94	long line under the formula (frame r11)
+r10	formula	5	$b$	95	underlined with the sign before it
+r12	formula	1	$\delta(a',b') = \delta(a,b)$	95	
+r12	formula	5	$b$	95	
+r13	formula	1	$\underline{\delta(a+c,b+c) = \delta(a,b)}$	94	
+r13	formula	5	$c$	93	after three ditto marks
+r14	formula	4	$\delta(a+b,b) = a$	95	
+r14	insert	after 4	$\delta(a,a) = 0$	95	second formula of the row, after a comma
+r14	insert	after 4	$\underline{(a < b \to a \neq b)}$	93	third formula, follows the previous one; underline is frame r15
+r16	formula	1	$\delta(a,b) \neq 0 \to \delta(a',b) \neq 0$	94	
+r16	insert	after 1	$(b < a \to b < a')$	92	second formula at the right of the row
+r17	insert	after 0	$\delta(a',b) \neq 0 \to \delta(a',b) = (\delta(a,b))'$	93	whole row is a formula, no mark
+r18	formula	1	$\delta(\delta(a,b),c) = \delta(a,b+c)$	95	
+r19	formula	2	1. $\delta(a,b) \neq 0$,	90	item number is written before the formula; final bracket of the row closes the text bracket
+r19	insert	after 2	2. $\delta(a,b+c) \neq 0$,	90	item 2
+r19	insert	after 2	3. $\delta(a,b) = \delta(a,b+c) = 0$)	90	item 3, follows item 2; the ) closes the bracket before the first word
+r20	formula	1	$\delta(a,b) \neq 0 \to \delta(b,a) = 0$	94	
+r20	formula	3	$(\overline{a < b \,\&\, b < a})$	82	first line a>b & b>a struck out, rewritten below; the top bar read as negation over the replacement, the bottom line as underline
+r21	delete	1		85	repeated frame: part b<a of the bracket formula given at r20 word 3
+r22	delete	1		85	repeated frame: the bracket formula given at r20 word 3
+r23	formula	2	$\delta(a,b) = 0 \,\&\, \delta(b,a) = 0 \to a = b$	92	first = is heavy, perhaps overwritten
+r23	formula	6	$b$	95	underlined with the sign before it
+r24	formula	1	$\underline{(a < b \vee b < a \vee a = b)}$	95	underline is frame r25
+r25	delete	1		95	only the underline of r24
+r26	formula	3	$a \neq b \to a < b \vee b < a$	95	the large brackets belong to the text
+r27	formula	1	$\delta(a,b) = 0 \rightleftarrows a \leq b$	95	two opposed arrows

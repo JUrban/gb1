@@ -1,0 +1,27 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤		
+r01	1:anwendung	word 1 taken as an insertion into r02	'anwendung': word, expected: umbenennung | umkehrung | ableitung ("Man erhält also: anwendung" is odd; possibly a separate note.)
+r02	1:nun 2:rechts 3:umbenennung 4:der 5:variablen. 6:man 7:erhält 8:also: 9:¤		
+r03	1:¤		
+r04	1:~~¤~~ 2:ebenso 3:findet 4:man	word 1 taken as struck out	
+r05	1:¤		
+r06	1:~~¤~~	word 1 taken as struck out	
+r07	1:¤		
+r08	1:entsprechende 2:duale 3:beziehungen: 4:umkehrung.	word 4 taken as an insertion into r07	
+r09	1:hat 2:man 3:¤		
+r10	1:so 2:folgt 3:wegen 4:¤		
+r11	1:¤ 2:. 3:man 4:kann 5:daher 6:schreiben: 7:¤		
+r12	1:umbenennung 2:liefert: 3:¤ 4:.		
+r13	1:¤		
+r14	1:¤		
+r15	1:¤		
+r16	1:man 2:bekommt		
+r17	1:¤		
+r18	1:¤		
+r19	1:auch 2:umkehrung.		
+r20	1:ebenso 2:für 3:¤ 4:und 5:bei 6:„¤“.		'und bei': word, expected: und für | wobei ("Ebenso für ... und bei" changes the preposition.)
+r21	1:¤		
+r22	1:wobei 2:¤ 3:die 4:variable 5:¤ 6:nicht 7:enthalten 8:soll.		
+r23	1:¤		
+r24	1:¤		
+r25	1:es 2:genügt 3:abzuleiten 4:¤ 5:, 6:und 7:diese 8:geht 9:so:		'diese geht': word, expected: dies geht | die ableitung geht ("Diese" has no noun; the derivation is meant.)

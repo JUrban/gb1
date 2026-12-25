@@ -1,0 +1,24 @@
+r01	formula	12	$\mathfrak{A}$	94	
+r02	formula	4	$\mathfrak{z}$	75	3-shaped z, could be Latin z; the first sign of the frame has the same shape and is read as the word fuer, it may be a second z
+r03	formula	6	$\varepsilon_a \mathfrak{A} a$	90	
+r03	formula	10	$\varepsilon$	85	
+r03	formula	15	$\mathfrak{A}$	90	
+r04	formula	5	$\varepsilon$	90	
+r04	formula	6	$\varepsilon_a \mathfrak{A} a$	93	
+r04	formula	7	$\varepsilon_a \mathfrak{B} a$	90	
+r05	formula	1	$\varepsilon_a \mathfrak{B} a$	93	
+r05	formula	6	$\mathfrak{A} b$	85	
+r07	formula	1	$\varepsilon_a (\mathfrak{A} \varepsilon_b (\mathfrak{B} a,b), a)$	92	
+r08	formula	3	$\varepsilon_b \mathfrak{B}(a,b)$	93	
+r10	delete	1		95	a long horizontal dividing line
+r13	formula	1	$fa$	90	
+r16	formula	1	$(a)(Eb) \mathfrak{A} a,b \to (Ef)(a) \mathfrak{A} a,f(a)$	90	(a,b) after the first A struck and a,b rewritten above without brackets
+r17	formula	1	$(Eb) \mathfrak{A} a,b \to \mathfrak{A} a, \varepsilon_b (\mathfrak{A} a,b)$	90	small struck sign after the first b; the brace at the right is not part of it
+r18	delete	1		95	only the line under Auswahl!
+r19	formula	1	$(a)(Eb) \mathfrak{A} a,b$	88	left half of the implication continued in r20; blotted sign under (E; underlined together with r20
+r20	formula	1	$\to (a) \mathfrak{A} a, \varepsilon_b (\mathfrak{A} a,b)$	85	rest of the implication begun in r19; underlined; second glued mark is probably the large brace
+r22	formula	1	$(a) \mathfrak{A} a,g(a) \to (Ef)(a) \mathfrak{A} a,f(a)$	93	
+r23	formula	2	$g(a)$	93	
+r23	formula	5	$\varepsilon_b (\mathfrak{A} a,b)$	94	
+r24	formula	1	$\underline{(a) \mathfrak{A} a \varepsilon_b (\mathfrak{A} a,b) \to (Ef)(a) \mathfrak{A} a,f(a)}$	93	no comma seen between a and epsilon
+r25	delete	1		90	repeated frame of r24 with its underline

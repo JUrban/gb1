@@ -1,0 +1,22 @@
+r06	formula	3	$<$	90	single angle sign after the words
+r09	formula	1	$\varphi(a, b, u, v)$	95	
+r10	formula	1	$a = b \to \varphi(a, b, u, v) = u$	95	a large right brace joins this line and the next; not typed
+r11	formula	1	$a \neq b \to \varphi(a, b, u, v) = v$	95	right brace over both lines not typed
+r12	formula	1	$(E f) (f(0) = \mathfrak{a} \& (a) (f(a') = \mathfrak{b}(f(a), a)))$	72	small letter with lead stroke and hook, read as Fraktur a; could be Latin u; b could be Latin b instead of Fraktur
+r13	formula	5	$\mathfrak{a}$	70	small letter with lead stroke and hook, read as Fraktur a; could be Latin u
+r13	formula	7	$\mathfrak{b}$	60	b could be Latin b instead of Fraktur
+r15	formula	1	$\mathfrak{A} f, n$	92	label on the long brace over the next line
+r16	formula	1	$(E f) \{f(0) = \mathfrak{a} \& (a) (a < n \to f(a') = \mathfrak{b}(f(a), a))\}$	70	under the < a heavily blotted stroke (struck equality bar of a <= sign), read as <; b could be Latin b instead of Fraktur; a could be u
+r17	formula	3	$n = 0$	95	
+r17	formula	6	$f(a)$	95	
+r17	formula	9	$\varphi(a, 0, \mathfrak{a}, 0)$	78	small letter with lead stroke and hook, read as Fraktur a; could be Latin u
+r17	insert	after 9	$g_0(a)$	65	written under the brace below phi(a,0,a, ; letter g or y; a tick after the 0 may be a stroke (g_0'(a))
+r18	formula	1	$\{ \dots \}$	35	struck-out line; only the braces with dots inside are formula-like
+r19	formula	3	$\mathfrak{A} f, n$	88	struck (E f) before it is not typed; n looks a little like w
+r20	formula	2	$g_0(0) = \mathfrak{a}$	75	small letter with lead stroke and hook, read as Fraktur a; could be Latin u; g could be y
+r21	formula	1	$\mathfrak{A} (g_0, 0)$	85	opening bracket merges with the g
+r22	formula	1	$\mathfrak{A} g_0, 0 \to (E f) \mathfrak{A} f, 0$	88	small blotted mark after the final 0 not typed
+r23	formula	4	$\varphi(a, n', \mathfrak{b}(f(n), n), f(a))$	85	b could be Latin b instead of Fraktur; long brace under the first part
+r25	formula	1	$g_{f, n}(a)$	88	label under the brace of r23
+r26	formula	4	$a \neq n' \to g_{f, n}(a) = f(a)$	90	a struck letter before the first a is not typed
+r27	formula	1	$g_{f, n}(0) = f(0)$ \quad $g_{f, n}(n') = \mathfrak{b}(f(n), n) = \mathfrak{b}(g_{f, n}(n), n)$	82	two equations side by side on one mark; b could be Latin b instead of Fraktur

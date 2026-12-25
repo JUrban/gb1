@@ -1,0 +1,7 @@
+r03	formula	1	$(R(a,b) \to S(a,c)) \& (S(a,c) \to T(a,b,c))$	92	top stroke of the last T is taken as the letter's own head, not a negation bar (heavily inked); S could be a script L
+r04	formula	1	$\to (R(a,b) \to T(a,b,c))$	92	long top stroke of T reaches over (a; taken as the letter's head, could be a bar
+r12	formula	6	$\&, \lor, \to$	98	
+r13	formula	7	$\to$	99	
+r15	formula	1	$A \to B$	97	
+r15	formula	5	$\overline{A} \lor B$	97	bar over A only
+r16	formula	4	$A \to B$	98	

@@ -1,0 +1,27 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	(nothing read)		
+r02	1:¤) 2:eine 3:aussage 4:¤ 5:ist 6:entweder 7:wahr 8:oder 9:falsch. 10:(das 11:gilt 12:auch 13:für 14:eine 15:relation 16:mit		
+r03	1:parametern, 2:wenn 3:für 4:diese 5:bestimmte 6:werte 7:eingesetzt 8:gedacht 9:sind.)		
+r04	1:können	word 1 taken as an insertion into r05	
+r05	1:wir 2:also 3:die 4:aussagen 5:variablen 6:betrachten 7:als 8:variable 9:die 10:nur 11:zweier 12:werte 13:fähig 14:ist.		'variable die': ending, expected: variablen die (Plural expected after "die aussagen variablen".) || 'fähig ist': word, expected: fähig sind (The relative clause refers to the plural "variablen".)
+r06	1:¤) 2:¤ 3:ist 4:wahr. 5:¤ 6:wenn 7:¤ 8:und 9:¤ 10:wahr 11:sind, 12:sonst 13:falsch.		
+r07	1:¤ 2:ist 3:falsch, 4:wenn 5:¤ 6:und 7:¤ 8:falsch 9:sind, 10:sonst 11:wahr.		
+r08	1:¤ 2:ist 3:wahr, 4:wenn 5:¤ 6:falsch 7:ist, 8:und 9:umgekehrt		
+r09	1:¤ 2:hat 3:den 4:wert 5:von 6:¤ 7:, 8:das 9:heisst 10:es 11:ist 12:falsch, 13:wenn		
+r10	1:¤ 2:wahr 3:und 4:¤ 5:falsch 6:ist, 7:sonst 8:ist 9:es 10:wahr.		
+r11	1:¤ 2:hat 3:den 4:wert 5:von 6:¤ 7:.		
+r12	1:¤). 2:wir 3:können 4:hiernach 5:durch 6:ausprobieren 7:den 8:wert 9:einer 10:formel 11:für 12:die 13:möglichen 14:werte 15:der 16:variablen		'durch ausprobieren': surplus (Repeated by "durch probieren" in the next row; one is probably struck out or a correction.)
+r13	1:durch 2:probieren. 3:die 4:formel 5:ist 6:dann 7:und 8:nur 9:dann 10:allgemein 11:richtig, 12:wenn 13:sie 14:stets 15:den		'durch probieren': word, expected: bestimmen | feststellen | ausprobieren (The infinitive to "wir können ... den wert" is missing, and the phrase doubles the row above.)
+r14	1:wert 2:„wahr“ 3:liefert. 4:¤ 5:ferner 6:die 7:beiden 8:distributiven	words 5-8 taken as an insertion into r23	'ferner die beiden distributiven': order, expected: after 75.21 (Separates "normalform" from "an dieser"; belongs with the commutative and associative laws.) || 'beiden distributiven': missing, expected: distributiven gesetze | distributiven regeln (Adjective without noun, unless the noun of 75.21 is understood.)
+r15	1:gesetze: 2:¤ 3:ersetzbar 4:durch 5:¤		
+r16	1:¤		
+r17	1:¤) 2:zur 3:erleichterung 4:der 5:feststellung 6:betrachtung 7:der 8:„ersetzbarkeit“. 9:ersetzbar 10:heissen 11:zwei 12:ausdrücke, 13:wenn 14:ihre		'feststellung betrachtung': surplus, expected: feststellung | betrachtung (Two nouns side by side; one replaces the other.)
+r18	1:werte 2:stets 3:übereinstimmen.		
+r19	1:¤ 2:ist 3:durch 4:¤ 5:ersetzbar		
+r20	1:¤ 2:¤ 3:durch 4:¤		
+r21	1:¤ 2:kommutative 3:und 4:assoziative		'assoziative rechnung': word, expected: regel | regeln | verknüpfung ("Rechnung" is not the term for these laws; 75.15 speaks of "gesetze".)
+r22	1:jede 2:aussagen 3:verknüpfung 4:ist 5:durch 6:eine		
+r23	1:konjunktive 2:normalform 3:ersetzbar. 4:rechnung! 5:¤	words 1-3 taken as an insertion into r22; words 4-5 taken as an insertion into r21	
+r24	1:an 2:dieser 3:kann 4:man 5:direkt 6:ablesen, 7:ob 8:sie 9:allgemein 10:richtig 11:ist		
+r25	1:(disjunktive 2:normalform 3:zur 4:bestimmung 5:von 6:erfüllbarkeit.)		

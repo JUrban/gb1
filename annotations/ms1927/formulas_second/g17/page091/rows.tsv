@@ -1,0 +1,20 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	(nothing read)		
+r02	1:des 2:beweises 3:gar 4:nicht 5:benutzt.)		
+r03	1:diese 2:auflösung 3:in 4:fäden 5:ermöglicht 6:uns 7:die 8:wegschaffung 9:aller 10:variablen. 11:(zweiter 12:schritt)		
+r04	1:nämlich 2:im 3:ersten 4:fall 5:identifiziert 6:man 7:die 8:obere 9:formel 10:mit 11:der 12:unteren		
+r05	1:im 2:zweiten 3:fall 4:. 5:¤		
+r06	1:macht 2:man 3:zunächst 4:~~für~~ 5:~~die~~ 6:zweite 7:prämisse 8:für 9:die 10:in 11:¤ 12:vorkommenden 13:variablen 14:dieselben 15:ersetzungen 16:wie 17:sie 18:bereits 19:in 20:der	words 4-5 taken as struck out	'zunächst ^ zweite': missing, expected: in der | für die | in die ("zweite prämisse" has neither preposition nor article.) || 'dieselben ersetzungen': word, expected: einsetzungen (Possible confusion of "ersetzung" and "einsetzung".)
+r07	1:endformel 2:vorgenommen 3:sind, 4:falls 5:diese 6:variablen 7:auch 8:in 9:¤ 10:auftreten, 11:so 12:macht 13:man 14:dafür 15:in 16:¤		'endformel': word, expected: unteren formel | schlussformel (The step concerns any inference, so the lower formula of the inference is expected.)
+r08	1:dieselben 2:ersetzungen. 3:für 4:die 5:übrig 6:bleibenden 7:variablen 8:macht 9:man 10:irgend 11:eine 12:zahlersetzung.		'zahlersetzung': word, expected: zahleinsetzung | zahlenersetzung (Unusual compound; numerals are put in for the variables.)
+r09	1:bei 2:diesem 3:verfahren 4:bleibt 5:der 6:charakter 7:des 8:stammbaums 9:erhalten, 10:nämlich 11:gehen 12:auch		'gehen auch': word, expected: noch | nach wie vor ("auch" is weak; perhaps "still" is meant.)
+r10	1:die 2:ausgangsformeln 3:aus 4:den 5:axiomen 6:durch 7:einsetzung 8:hervor.		
+r11	1:dritter 2:schritt: 3:wegschaffung 4:von 5:¤.		
+r12	1:in 2:der 3:leerstelle 4:von 5:¤ 6:steht 7:ein 8:funktional, 9:das 10:keine 11:variable 12:enthält. 13:innerstes 14:¤ 15:in 16:einem 17:solchen		'innerstes ¤ in einem': order, expected: in einem solchen innersten ¤ | in einem innersten ¤ (Two constructions are mixed; "innerstes ¤" is probably an insertion or note.)
+r13	1:kann 2:nur 3:ein 4:zahlzeichen 5:stehen. 6:für 7:¤ 8:setzen 9:wir 10:0, 11:für 12:¤ 13:setzen 14:wir 15:¤.		
+r14	1:nunmehr 2:haben 3:wir 4:nur 5:noch 6:numerische 7:formeln		
+r15	1:der 2:charakter 3:des 4:stammbaums 5:braucht 6:insofern 7:nicht 8:erhalten 9:geblieben 10:zu 11:sein, 12:als 13:die 14:ausgangsformeln		
+r16	1:ja 2:nicht 3:durch 4:einsetzung 5:aus 6:einem 7:axiom 8:hervorgehen 9:(gleichheitsaxiom)		'nicht ^ durch': missing, expected: mehr | alle (After the replacement they no longer (all) arise from an axiom.)
+r17	1:es 2:gilt 3:jedoch 4:folgendes: 5:jede 6:ausgangsformel 7:ist 8:richtig.		
+r18	1:für 2:die 3:ausgangsformeln, 4:welche 5:aus 6:axiomen 7:der 8:1. 9:art 10:hervorgehen 11:ist 12:dies 13:sofort 14:ersichtlich.		

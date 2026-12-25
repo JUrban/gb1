@@ -1,0 +1,29 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:101		
+r01	(nothing read)		
+r02	1:durch 2:das 3:angegebene 4:verfahren 5:wird 6:der 7:beweis 8:in 9:einen 10:solchen 11:umgewandelt, 12:bei 13:welchem 14:das 15:letzte 16:¤		'welchem ^ das': missing, expected: man ("benutzen darf" has no subject; "man" would supply it.)
+r03	1:¤nicht 2:mehr 3:benutzen 4:darf. 5:so 6:können 7:der 8:reihe 9:nach 10:alle 11:¤ 12:beseitigt 13:werden.		'benutzen darf': word, expected: benutzt wird | benutzt werden darf | vorkommt (Active infinitive with "das letzte ¤" as subject does not parse.)
+r04	1:damit 2:bekommen 3:wir 4:zugleich 5:den 6:wf.-beweis		
+r05	1:für 2:das 3:unbeschränkte 4:¤ 5:.	words 1-5 taken as an insertion into r04	'unbeschränkte': word, expected: beschränkte | uneingeschränkte (Check the prefix, which decides the meaning.)
+r06	1:hierzu 2:zunächst 3:einführung 4:der 5:funktion 6:¤ 7:. 8:¤		
+r07	1:¤ 2:als 3:zeichen 4:für 5:¤ 6:.		
+r08	1:man 2:beweist 3:für 4:die 5:funktion 6:¤ 7:folgenden 8:satz:		
+r09	1:¤ 2:durch 3:vollständige 4:induktion 5:nach 6:¤		
+r10	1:¤ 2:durch 3:ind. 4:nach 5:¤		
+r11	(nothing read)		
+r12	1:¤ 2:durch 3:ind. 4:nach 5:¤		
+r13	1:¤ 2:durch 3:ind. 4:nach 5:¤		
+r14	1:nun 2:folgt 3:direkt 4:¤		
+r15	(nothing read)		
+r16	1:¤		
+r17	(nothing read)		
+r18	1:¤		
+r19	1:(fallunterscheidung 2:¤		
+r20	1:¤ 2:. 3:¤		
+r21	1:¤	word 1 taken as an insertion into r20	
+r22	1:¤	word 1 taken as an insertion into r20	
+r23	1:endlich. 2:¤ 3:durch 4:ind. 5:nach 6:¤		
+r24	1:¤		
+r25	1:¤		
+r26	1:(also 2:auch 3:¤ 4:.		
+r27	1:¤		

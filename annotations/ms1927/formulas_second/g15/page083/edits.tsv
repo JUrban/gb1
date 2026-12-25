@@ -1,0 +1,18 @@
+r00	delete	1		90	page number 86) in a half circle, not a formula
+r01	formula	12	$\mathfrak{k}$	65	k with a crossing stroke; could be plain k
+r01	formula	16	$y(\mathfrak{k})$	68	same letter inside the bracket
+r04	formula	10	$y$	92	small y written above the line
+r05	formula	1	$y 0 = \mathfrak{a} \& (n) (y(n') = \mathfrak{b}(y(n), n))$	60	letter after y0= is a or r (or plain u/a); b could be plain
+r07	formula	9	$\delta(a') = a$	95	
+r09	formula	1	$\delta 0 = 0, \delta(a') = a$	96	
+r10	formula	5	$\delta$	50	the looped sign after funktion, among shorthand
+r10	formula	8	$\delta(a, b)$	95	
+r10	formula	11	$a < b$	97	
+r12	formula	1	$\mathfrak{A} a$	95	label written over the brace under it, German A
+r14	formula	1	$A b \to (E a) \{A a \& (c)(c < a \to \overline{A} c)\}$	90	Aa is written over something (brackets struck through); last c overwritten; bar over A only
+r16	formula	3	$a \neq b \to a < b \vee b < a$	96	
+r17	formula	2	$(a)(b)(\mathfrak{A} a \& \mathfrak{A} b \to a = b)$	90	struck signs before it left out
+r18	formula	1	$(E b) A b \to (E a) \mathfrak{A} a$	92	
+r20	formula	1	$A b \to {\it Sol} \mathfrak{A}$	70	struck out; Sol could be German letters
+r20	insert	after 1	$(E b) A b \to {\it Sol} \mathfrak{A}$	70	struck out; a sign like a crossed & or paragraph mark stands before it, not typed
+r22	formula	1	$A b \to \mathfrak{A} \varepsilon_a \mathfrak{A} a$	75	struck out; epsilon with index a

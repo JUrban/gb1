@@ -385,3 +385,17 @@ def test_the_second_reading_is_paired_with_the_first_row_by_row():
     assert first[4]["second"] == dict(text=None, same=False) and "second" not in first[5] and "second" not in first[0]
     assert extra == [dict(pg="P", row=4, text="$m$")] and cnt[("4-10", "same")] == 1 and cnt[("4-10", "different")] == 1
 
+
+
+def test_the_provenance_record_names_the_stages_each_page_went_through():
+    import json, tempfile
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    import provenance as P
+    with tempfile.TemporaryDirectory() as d:
+        json.dump([dict(name="A_L", file="p001.md", run="R"), dict(name="A_R", file="p002.md", run="R", collated=dict(applied=3)),
+                   dict(name="B_L", file="p003.md", run="R", collated=dict(applied=1), formulas_second=dict(by="m", compared=2, same=1, doubtful=1))],
+                  open(d + "/pages.json", "w"))
+        R = P.record(d, dict(results="x", first_packet_pages=["A_R"]), dict(name="chain", stages=[]), "abc", "2026-12-25")
+    assert R["chain"] == "chain" and R["code_commit"] == "abc" and "first_packet_pages" not in R
+    assert R["pages"][0]["stages"][-1] == "apply" and R["pages"][1]["stages"][-2:] == ["editor", "collation"] and R["pages"][1]["collation_packet"].startswith("v1")
+    assert R["pages"][2]["stages"][-1] == "formulas_second" and R["pages"][2]["collation_packet"] == "v2" and R["pages"][2]["formulas_second"]["doubtful"] == 1

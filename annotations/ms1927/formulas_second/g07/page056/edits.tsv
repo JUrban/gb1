@@ -1,0 +1,7 @@
+r00	delete	1		85	page number 53 with a bracket stroke under it, not a formula
+r02	formula	4	$Z$	80	Latin Z with crossbar and descender; the descender could be a separate sign
+r16	formula	1	$\varphi(0) =$	85	heavy stroke across the phi (overwritten or corrected letter); the sign after = is read as the word bekannt, could belong to the formula
+r17	formula	1	$\varphi(n+1) = B(\varphi(n))$	95	B could be \mathfrak{B}, looks Latin
+r18	formula	8	$\varphi(n)$	95	
+r20	formula	5	$n$	85	
+r20	formula	16	$\varphi(n)$	95	

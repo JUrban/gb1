@@ -1,0 +1,31 @@
+r01	formula	7	$(a), (Ea)$	93	
+r02	formula	1	$A \varepsilon_a (A a) \rightleftarrows (Ea) A a$	92	
+r03	formula	1	$A \varepsilon_a (\overline{A} a) \rightleftarrows (a) A a$	85	bar over the A inside the bracket is close to its crossbar
+r04	delete	1		95	underlines, no formula
+r05	formula	9	$\varepsilon_a$	85	
+r06	formula	6	$\mathfrak{A} a$	88	
+r08	formula	1	$\mathfrak{A} \mathfrak{n} \to \mathfrak{A} \varepsilon_a \mathfrak{A} a$	70	letter after first A: German n, or Latin n / u; last A overwritten
+r08	formula	4	$b$	88	
+r08	formula	5	$c, \dots, k$	75	c could be t; blot among the dots
+r09	formula	1	$\varepsilon_a \mathfrak{A} a \neq 0 \to \mathfrak{A} \varepsilon_a \mathfrak{A} a$	92	
+r10	formula	1	$\mathfrak{A} \mathfrak{n} \to \varepsilon_a \mathfrak{A} a \leq \mathfrak{n}$	68	n could be Latin n; small tick through the lines under <
+r13	formula	4	$\varepsilon_a \mathfrak{A} a$	87	a cross-like mark stands before and after it
+r13	formula	7	$0$	90	
+r15	formula	5	$z$	80	z could be German z (same for all z on this page)
+r15	formula	7	$\mathfrak{A} z$	83	
+r15	formula	12	$\mathfrak{A} 0$	85	
+r16	formula	13	$z$	80	double underlined
+r17	formula	6	$z_0$	88	
+r17	formula	9	$\mathfrak{A} z_0$	85	
+r17	formula	16	$z_0$	83	
+r18	formula	6	$\varepsilon_a \mathfrak{A} a$	88	followed by a small cross mark, not typed
+r18	formula	8	$z_0$	88	
+r20	formula	3	$\mathfrak{n}$	55	single small letter like the one in r08 and r10; could be Latin n
+r20	formula	8	$z_1^{*}$	80	raised sign is a small star or cross
+r20	formula	12	$\mathfrak{A} z_1^{*}$	72	capital could be Latin A
+r21	formula	4	$z_1^{*}$	80	
+r21	formula	11	$z_0$	88	
+r21	formula	13	$z_1$	88	
+r22	formula	2	$z_0''''$	85	four strokes
+r22	formula	5	$z_0$	80	
+r22	formula	8	$\delta (z_0 z_1) = 0$	85	no comma between the arguments

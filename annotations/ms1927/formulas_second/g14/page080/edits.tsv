@@ -1,0 +1,30 @@
+r02	formula	1	$(a)(A(a) \rightleftarrows B(a)) \& {\it Sol}(A)$	85	(a) after first A is overwritten by the lower arrow; big brace/underline around r02-r03 not typed
+r03	formula	4	$\to {\it Sol}(B)$	92	continuation of the r02 formula
+r04	formula	1	${\it Sol}(A) \& (a)(A(a) \rightleftarrows Ba)$	75	struck "Sol(A) &" before it omitted; second A heavily overwritten (maybe over \mathfrak{A}); A(a) has a blot, maybe Aa
+r05	formula	1	$\} (1)$	60	curly brace grouping r02-r06 with equation number (1)
+r06	formula	1	$\to \varepsilon_a Aa = \varepsilon_a Ba$	93	
+r07	formula	2	$B \varepsilon_a Ba \to A \varepsilon_a Ba$	90	small writing; the underlined word before the colon is shorthand
+r08	formula	4	$0, 1$	92	
+r08	formula	8	$A(\varepsilon_a Ba) \& A(\varepsilon_a Aa)$	90	small writing right of the curve
+r09	formula	1	$\to \varepsilon_a Aa = \varepsilon_a Ba$	90	
+r10	formula	1	$\mathfrak{A}$	93	
+r12	formula	1	${\it Sol}_a ((\mathfrak{A} \to a = 0) \& (\overline{\mathfrak{A}} \to a = 1))$	92	brace underneath not typed
+r14	formula	1	$\mathfrak{B}(a)$	88	label under the brace
+r15	formula	2	$\mathfrak{A} \to \mathfrak{B} 0, \mathfrak{B} 0 \to (Ea) \mathfrak{B} a$	92	
+r16	formula	1	$\mathfrak{A} \to (Ea) \mathfrak{B} a, \overline{\mathfrak{A}} \to \mathfrak{B} 1$	82	letter before 1 is a slightly different shape: \mathfrak{B}, possibly \mathfrak{C}; a dot between the two parts not typed
+r17	formula	1	$\overline{\mathfrak{A}} \to (Ea) \mathfrak{B} a . \mathfrak{A} \lor \overline{\mathfrak{A}} \to (Ea) \mathfrak{B} a, (Ea) \mathfrak{B} a$	85	
+r18	delete	1		95	only the double underline under (Ea)Ba
+r19	formula	1	$\mathfrak{A} \to (\mathfrak{B}(b) \to b = 0)$	85	arrow rewritten above a blotted sign, with a hook stroke before it
+r20	formula	1	$\mathfrak{A} \to (\mathfrak{B} b \& \mathfrak{B} c \to b = c)$	90	brace at the left (grouping r19, r21) not typed
+r21	formula	1	$\mathfrak{A} \to (\mathfrak{B}(c) \to c = 0)$	92	
+r22	formula	2	$\overline{\mathfrak{A}} \to (\mathfrak{B} b \& \mathfrak{B} c \to b = c)$	92	
+r23	formula	1	$\underline{(b)(c) (\mathfrak{B} b \& \mathfrak{B} c \to b = c)}$	85	underlined on paper
+r23	formula	6	${\it Sol} \mathfrak{B}$	88	
+r24	formula	5	$\varepsilon_a \mathfrak{B} a$	92	
+r24	formula	7	$\varepsilon \mathfrak{B}$	85	struck epsilon(B) before it omitted
+r25	formula	4	$\mathfrak{B} \varepsilon \mathfrak{B}$	85	B, epsilon, B as written; middle sign could be a small epsilon
+r26	formula	1	$\mathfrak{A} \to \varepsilon \mathfrak{B} = 0$	94	
+r27	formula	1	$\overline{\mathfrak{A}} \to \varepsilon \mathfrak{B} = 1$	92	brace at the right grouping r26-r27 not typed
+r28	formula	2	$\varepsilon_a ((\mathfrak{A} \to a = 0) \& (\overline{\mathfrak{A}} \to a = 1))$	92	
+r28	delete	5		55	no separate valid formula: what is left in the row is the struck "beta_a A a ..." replaced by the writing of r29
+r29	formula	1	$\beta(\mathfrak{A})$	90	

@@ -1,0 +1,30 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:formel 2:für 3:¤ 4:, 5:aus 6:zwei 7:entgegengesetzten 8:aussagen 9:kann 10:jede 11:beliebige 12:aussage 13:¤		
+r01	1:¤ 2:abgeleitet 3:werden.	word 1 taken as an insertion into r02; words 2-3 taken as an insertion into r00	
+r02	1:¤		
+r03	1:¤		
+r04	1:¤		
+r05	1:einerseits 2:zu 3:beweisen, 4:andrerseits 5:durch 6:normalform 7:verifizieren:		
+r06	1:aufgaben:	word 1 taken as an insertion into r05	
+r07	1:¤ 2:wenn 3:¤ 4:durch 5:¤ 6:ersetzbar 7:ist, 8:so		'ersetzbar': word, expected: ableitbar | beweisbar (Sense of the exercise is unclear; the claim concerns which formulas are logical formulas.)
+r08	1:¤ 2:sind 3:¤	word 1 taken as an insertion into r07	
+r09	1:logische 2:formeln 3:und 4:umgekehrt.		'logische formeln': word, expected: richtige | identische | ableitbare ("logische formeln" as a predicate is not used elsewhere on these pages.)
+r10	1:hat 2:man 3:¤		
+r11	1:¤ 2:so 3:auch 4:¤		
+r12	1:bisher 2:haben 3:wir 4:nur 5:das 6:elementare 7:schliessen 8:formalisiert. 9:nun 10:kommt 11:es		
+r13	(nothing read)		
+r14	1:auf 2:die 3:schlussweisen 4:an, 5:bei 6:denen 7:der 8:unterschied 9:des 10:finiten 11:und 12:transfiniten		
+r15	1:zur 2:geltung 3:kommt, 4:sofern 5:man 6:mit 7:unendlichen 8:gesamtheiten 9:zu 10:tun 11:hat.		
+r16	1:drei 2:stadien. 3:1) 4:alle, 5:es 6:gibt. 7:2) 8:dasjenige 9:welches, 10:3) 11:auswahl.		
+r17	1:vorstufe. 2:regel 3:der 4:einsetzung 5:für 6:freie 7:variablen.		
+r18	1:¤		
+r19	1:¤		
+r20	1:des 2:zugehörigen 3:operators	words 1-3 taken as an insertion into r21	'operators operators': surplus (Doubled word; one of them belongs after "eines".)
+r21	1:„wirkungs 2:bereich“ 3:eines 4:operators		'wirkungs bereich': split, expected: wirkungsbereich (One word in 78.07.) || 'eines umbenennung': order, expected: eines operators. umbenennung ("eines" lacks its noun; the doubled "operators" at the row end belongs here.) || 'wirkungs bereichs': split, expected: wirkungsbereichs (One word in 78.07.)
+r22	1:umbenennung 2:der 3:variablen 4:innerhalb 5:des 6:wirkungs 7:bereichs	words 1-7 taken as an insertion into r21	
+r23	1:. 2:umkehrung: 3:hat 4:man 5:eine 6:formel		
+r24	1:¤ 2:als 3:freie 4:variable	words 1-4 taken as an insertion into r25	
+r25	1:¤ 2:, 3:wo 4:¤ 5:die 6:variable 7:¤ 8:nicht 9:enthält,		
+r26	1:so 2:darf 3:auch 4:¤ 5:geschrieben 6:werden.		
+r27	1:dual 2:dazu: 3:¤		
+r28	1:hat 2:man 3:¤ 4:, 5:wo 6:¤ 7:die 8:variable 9:¤ 10:nicht 11:als 12:freie 13:variable		

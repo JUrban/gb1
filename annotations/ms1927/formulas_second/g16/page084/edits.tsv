@@ -1,0 +1,28 @@
+r01	formula	3	$\kappa_a A a$	65	struck row; operator letter kappa or Latin K
+r01	formula	5	$\varepsilon_a \mathfrak{A} a$	80	struck row
+r01	formula	10	$\mathfrak{A} b \to A b$	75	struck row; first A round German form, second the crossed form
+r02	formula	4	$A b \to A (\kappa_a A a)$	72	struck; kappa or K
+r03	insert	after 0	$A b \to$	30	STRUCK OUT on paper (heavy line); formula has no mark, do not take as valid
+r04	formula	1	$(E a) ((E b) A b \to \mathfrak{A} a)$	85	last A is the German form, the first the crossed form
+r05	formula	1	$(E a) \{ (E b) A b \to \mathfrak{A} a \& (\overline{(E c)} A c \to a = 0) \}$	65	struck line; c could be e; a blot or small cross above the second A c; extent of bar; dot above the German A
+r06	formula	1	$(E a) (((E b) A b \to \mathfrak{A} a) \& (\overline{(E b)} A b \to a = 0))$	88	bar covers (Eb) only
+r07	formula	7	$(E b) A b$	90	
+r07	formula	13	$\overline{(E b)} A b$	85	a struck letter stands before it
+r08	delete	1		65	struck-out shorthand outline, not a formula
+r09	formula	2	$\mathfrak{B}_A a$	30	heavily overwritten and ringed, with struck writing above; letter could be R (Re a_A); subscript is the crossed A
+r09	formula	4	$((E b) A b \to \mathfrak{A} a) \& (\overline{(E b)} A b \to a = 0)$	80	a struck bracket or letter before the first A b; horizontal brace underneath
+r10	formula	1	$(Sol \, \mathfrak{A}_A)$	30	small addition above r11, rewriting the blotted symbol; letter after Sol could be B, R or a small a
+r11	formula	3	$Sol \, \mathfrak{B}_A$	30	blotted through, double underline; rewritten above (r10); letter hardly legible
+r11	formula	11	$\varepsilon_a \mathfrak{B}_A a$	45	letter before a blotted and overwritten
+r12	formula	6	$\kappa_a A a$	75	kappa or K
+r13	delete	4		55	not a separate formula: the Re_A written here with a hook is the replacement for the struck letter in r15, typed there
+r14	formula	3	$\mathfrak{B}_A (\kappa_a A a)$	45	first letter blotted out by overwriting; may be meant as Re_A
+r15	formula	1	$(a) (A a \rightleftarrows B a) \to Re_A (\kappa_a B a),$	50	a struck letter (German B) replaced by Re_A written above with a hook; Re could be R_e or another letter group
+r16	formula	1	$(E b) A b \to \mathfrak{A} \kappa_a A a$	80	kappa or K; vertical line at the right groups r16 and r18
+r17	formula	1	$'' \to (\kappa_a A a = \kappa_a B a)$	80	ditto mark stands for the premise of r15
+r18	formula	1	$A b \to A \kappa_a A a$	85	kappa or K
+r19	formula	3	$\kappa$	55	single letter, kappa or K
+r19	formula	11	$\varepsilon_a A a$	85	
+r22	formula	1	$\mathfrak{A} 0 \quad \underline{\mathfrak{A} a \to \mathfrak{A} a'} \quad \mathfrak{A} a$	80	rule written in three lines; to the left a struck attempt (A0 / Aa -> A), not typed
+r24	formula	1	$(a) (A a \to A a') \to (A 0 \to A b)$	75	the A of A a' is written without the initial hook, could be the German one
+r24	formula	5	$F b$	70	F could be German

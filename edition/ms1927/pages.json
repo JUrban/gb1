@@ -53,7 +53,13 @@
    "doubts": 2,
    "not_placed": 0
   },
-  "confidence_words": 216
+  "confidence_words": 216,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 12,
+   "same": 9,
+   "doubtful": 3
+  }
  },
  {
   "page": 19,
@@ -81,7 +87,13 @@
    "doubts": 1,
    "not_placed": 0
   },
-  "confidence_words": 200
+  "confidence_words": 200,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 23,
+   "same": 23,
+   "doubtful": 0
+  }
  },
  {
   "page": 22,
@@ -249,7 +261,13 @@
    "doubts": 7,
    "not_placed": 0
   },
-  "confidence_words": 228
+  "confidence_words": 228,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 5,
+   "same": 5,
+   "doubtful": 0
+  }
  },
  {
   "page": 28,
@@ -361,7 +379,13 @@
    "doubts": 4,
    "not_placed": 0
   },
-  "confidence_words": 225
+  "confidence_words": 225,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 3,
+   "same": 1,
+   "doubtful": 2
+  }
  },
  {
   "page": 32,
@@ -697,7 +721,13 @@
    "doubts": 1,
    "not_placed": 0
   },
-  "confidence_words": 238
+  "confidence_words": 238,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 2,
+   "same": 2,
+   "doubtful": 0
+  }
  },
  {
   "page": 44,
@@ -753,7 +783,13 @@
    "doubts": 2,
    "not_placed": 0
   },
-  "confidence_words": 194
+  "confidence_words": 194,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 7,
+   "same": 4,
+   "doubtful": 3
+  }
  },
  {
   "page": 46,
@@ -781,7 +817,13 @@
    "doubts": 3,
    "not_placed": 0
   },
-  "confidence_words": 176
+  "confidence_words": 176,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 7,
+   "same": 7,
+   "doubtful": 0
+  }
  },
  {
   "page": 47,
@@ -809,7 +851,13 @@
    "doubts": 7,
    "not_placed": 0
   },
-  "confidence_words": 178
+  "confidence_words": 178,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 3,
+   "same": 2,
+   "doubtful": 1
+  }
  },
  {
   "page": 50,
@@ -837,7 +885,13 @@
    "doubts": 6,
    "not_placed": 0
   },
-  "confidence_words": 137
+  "confidence_words": 137,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 15,
+   "same": 11,
+   "doubtful": 4
+  }
  },
  {
   "page": 51,
@@ -865,7 +919,13 @@
    "doubts": 3,
    "not_placed": 0
   },
-  "confidence_words": 181
+  "confidence_words": 181,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 3,
+   "same": 3,
+   "doubtful": 0
+  }
  },
  {
   "page": 52,
@@ -921,7 +981,13 @@
    "doubts": 1,
    "not_placed": 0
   },
-  "confidence_words": 245
+  "confidence_words": 245,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 7,
+   "same": 6,
+   "doubtful": 1
+  }
  },
  {
   "page": 54,
@@ -949,7 +1015,13 @@
    "doubts": 5,
    "not_placed": 0
   },
-  "confidence_words": 208
+  "confidence_words": 208,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 7,
+   "same": 5,
+   "doubtful": 2
+  }
  },
  {
   "page": 55,
@@ -977,7 +1049,13 @@
    "doubts": 2,
    "not_placed": 0
   },
-  "confidence_words": 179
+  "confidence_words": 179,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 10,
+   "same": 10,
+   "doubtful": 0
+  }
  },
  {
   "page": 108,
@@ -1033,7 +1111,13 @@
    "doubts": 2,
    "not_placed": 0
   },
-  "confidence_words": 237
+  "confidence_words": 237,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 4,
+   "same": 4,
+   "doubtful": 0
+  }
  },
  {
   "page": 57,
@@ -1061,7 +1145,13 @@
    "doubts": 3,
    "not_placed": 0
   },
-  "confidence_words": 152
+  "confidence_words": 152,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 3,
+   "same": 3,
+   "doubtful": 0
+  }
  },
  {
   "page": 58,
@@ -1117,7 +1207,13 @@
    "doubts": 5,
    "not_placed": 0
   },
-  "confidence_words": 293
+  "confidence_words": 293,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 13,
+   "same": 12,
+   "doubtful": 1
+  }
  },
  {
   "page": 109,
@@ -1145,7 +1241,13 @@
    "doubts": 0,
    "not_placed": 0
   },
-  "confidence_words": 204
+  "confidence_words": 204,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 8,
+   "same": 7,
+   "doubtful": 1
+  }
  },
  {
   "page": 60,
@@ -1173,7 +1275,13 @@
    "doubts": 0,
    "not_placed": 0
   },
-  "confidence_words": 122
+  "confidence_words": 122,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 16,
+   "same": 16,
+   "doubtful": 0
+  }
  },
  {
   "page": 61,
@@ -1285,7 +1393,13 @@
    "doubts": 7,
    "not_placed": 0
   },
-  "confidence_words": 142
+  "confidence_words": 142,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 4,
+   "same": 3,
+   "doubtful": 1
+  }
  },
  {
   "page": 64,
@@ -1341,7 +1455,13 @@
    "doubts": 6,
    "not_placed": 0
   },
-  "confidence_words": 181
+  "confidence_words": 181,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 6,
+   "same": 6,
+   "doubtful": 0
+  }
  },
  {
   "page": 66,
@@ -1481,7 +1601,13 @@
    "doubts": 0,
    "not_placed": 0
   },
-  "confidence_words": 160
+  "confidence_words": 160,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 8,
+   "same": 5,
+   "doubtful": 3
+  }
  },
  {
   "page": 71,
@@ -1593,7 +1719,13 @@
    "doubts": 0,
    "not_placed": 0
   },
-  "confidence_words": 153
+  "confidence_words": 153,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 1,
+   "same": 1,
+   "doubtful": 0
+  }
  },
  {
   "page": 74,
@@ -1621,7 +1753,13 @@
    "doubts": 2,
    "not_placed": 0
   },
-  "confidence_words": 134
+  "confidence_words": 134,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 3,
+   "same": 3,
+   "doubtful": 0
+  }
  },
  {
   "page": 75,
@@ -1649,7 +1787,13 @@
    "doubts": 2,
    "not_placed": 0
   },
-  "confidence_words": 177
+  "confidence_words": 177,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 12,
+   "same": 12,
+   "doubtful": 0
+  }
  },
  {
   "page": 112,
@@ -1677,7 +1821,13 @@
    "doubts": 3,
    "not_placed": 0
   },
-  "confidence_words": 126
+  "confidence_words": 126,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 20,
+   "same": 18,
+   "doubtful": 2
+  }
  },
  {
   "page": 76,
@@ -1705,7 +1855,13 @@
    "doubts": 1,
    "not_placed": 0
   },
-  "confidence_words": 129
+  "confidence_words": 129,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 15,
+   "same": 15,
+   "doubtful": 0
+  }
  },
  {
   "page": 77,
@@ -1733,7 +1889,13 @@
    "doubts": 3,
    "not_placed": 0
   },
-  "confidence_words": 90
+  "confidence_words": 90,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 17,
+   "same": 16,
+   "doubtful": 1
+  }
  },
  {
   "page": 78,
@@ -1761,7 +1923,13 @@
    "doubts": 1,
    "not_placed": 0
   },
-  "confidence_words": 49
+  "confidence_words": 49,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 19,
+   "same": 16,
+   "doubtful": 3
+  }
  },
  {
   "page": 79,
@@ -1789,7 +1957,13 @@
    "doubts": 0,
    "not_placed": 0
   },
-  "confidence_words": 51
+  "confidence_words": 51,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 18,
+   "same": 15,
+   "doubtful": 3
+  }
  },
  {
   "page": 113,
@@ -1817,7 +1991,13 @@
    "doubts": 4,
    "not_placed": 0
   },
-  "confidence_words": 96
+  "confidence_words": 96,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 9,
+   "same": 9,
+   "doubtful": 0
+  }
  },
  {
   "page": 80,
@@ -1845,7 +2025,13 @@
    "doubts": 1,
    "not_placed": 0
   },
-  "confidence_words": 39
+  "confidence_words": 39,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 27,
+   "same": 15,
+   "doubtful": 12
+  }
  },
  {
   "page": 81,
@@ -1873,7 +2059,13 @@
    "doubts": 3,
    "not_placed": 0
   },
-  "confidence_words": 185
+  "confidence_words": 185,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 8,
+   "same": 7,
+   "doubtful": 1
+  }
  },
  {
   "page": 114,
@@ -1901,7 +2093,13 @@
    "doubts": 0,
    "not_placed": 0
   },
-  "confidence_words": 148
+  "confidence_words": 148,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 14,
+   "same": 14,
+   "doubtful": 0
+  }
  },
  {
   "page": 82,
@@ -1929,7 +2127,13 @@
    "doubts": 1,
    "not_placed": 0
   },
-  "confidence_words": 111
+  "confidence_words": 111,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 14,
+   "same": 14,
+   "doubtful": 0
+  }
  },
  {
   "page": 83,
@@ -1957,7 +2161,13 @@
    "doubts": 3,
    "not_placed": 0
   },
-  "confidence_words": 120
+  "confidence_words": 120,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 8,
+   "same": 8,
+   "doubtful": 0
+  }
  },
  {
   "page": 84,
@@ -1985,7 +2195,13 @@
    "doubts": 6,
    "not_placed": 0
   },
-  "confidence_words": 80
+  "confidence_words": 80,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 14,
+   "same": 10,
+   "doubtful": 4
+  }
  },
  {
   "page": 85,
@@ -2013,7 +2229,13 @@
    "doubts": 1,
    "not_placed": 0
   },
-  "confidence_words": 141
+  "confidence_words": 141,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 18,
+   "same": 7,
+   "doubtful": 11
+  }
  },
  {
   "page": 86,
@@ -2097,7 +2319,13 @@
    "doubts": 1,
    "not_placed": 0
   },
-  "confidence_words": 182
+  "confidence_words": 182,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 1,
+   "same": 0,
+   "doubtful": 1
+  }
  },
  {
   "page": 115,
@@ -2125,7 +2353,13 @@
    "doubts": 3,
    "not_placed": 0
   },
-  "confidence_words": 167
+  "confidence_words": 167,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 8,
+   "same": 6,
+   "doubtful": 2
+  }
  },
  {
   "page": 89,
@@ -2153,7 +2387,13 @@
    "doubts": 6,
    "not_placed": 0
   },
-  "confidence_words": 194
+  "confidence_words": 194,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 6,
+   "same": 3,
+   "doubtful": 3
+  }
  },
  {
   "page": 90,
@@ -2209,7 +2449,13 @@
    "doubts": 3,
    "not_placed": 0
   },
-  "confidence_words": 216
+  "confidence_words": 216,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 10,
+   "same": 6,
+   "doubtful": 4
+  }
  },
  {
   "page": 92,
@@ -2237,7 +2483,13 @@
    "doubts": 6,
    "not_placed": 0
   },
-  "confidence_words": 176
+  "confidence_words": 176,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 13,
+   "same": 13,
+   "doubtful": 0
+  }
  },
  {
   "page": 93,
@@ -2265,7 +2517,13 @@
    "doubts": 2,
    "not_placed": 0
   },
-  "confidence_words": 148
+  "confidence_words": 148,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 20,
+   "same": 14,
+   "doubtful": 6
+  }
  },
  {
   "page": 94,
@@ -2293,7 +2551,13 @@
    "doubts": 3,
    "not_placed": 0
   },
-  "confidence_words": 102
+  "confidence_words": 102,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 16,
+   "same": 15,
+   "doubtful": 1
+  }
  },
  {
   "page": 95,
@@ -2321,7 +2585,13 @@
    "doubts": 1,
    "not_placed": 0
   },
-  "confidence_words": 55
+  "confidence_words": 55,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 24,
+   "same": 10,
+   "doubtful": 14
+  }
  },
  {
   "page": 96,
@@ -2349,7 +2619,13 @@
    "doubts": 1,
    "not_placed": 0
   },
-  "confidence_words": 74
+  "confidence_words": 74,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 28,
+   "same": 21,
+   "doubtful": 7
+  }
  },
  {
   "page": 116,
@@ -2377,7 +2653,13 @@
    "doubts": 3,
    "not_placed": 0
   },
-  "confidence_words": 75
+  "confidence_words": 75,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 20,
+   "same": 13,
+   "doubtful": 7
+  }
  },
  {
   "page": 97,
@@ -2405,7 +2687,13 @@
    "doubts": 2,
    "not_placed": 0
   },
-  "confidence_words": 47
+  "confidence_words": 47,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 21,
+   "same": 13,
+   "doubtful": 8
+  }
  },
  {
   "page": 98,
@@ -2433,7 +2721,13 @@
    "doubts": 0,
    "not_placed": 0
   },
-  "confidence_words": 46
+  "confidence_words": 46,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 28,
+   "same": 20,
+   "doubtful": 8
+  }
  },
  {
   "page": 99,
@@ -2461,7 +2755,13 @@
    "doubts": 4,
    "not_placed": 0
   },
-  "confidence_words": 183
+  "confidence_words": 183,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 12,
+   "same": 6,
+   "doubtful": 6
+  }
  },
  {
   "page": 117,
@@ -2489,7 +2789,13 @@
    "doubts": 2,
    "not_placed": 0
   },
-  "confidence_words": 163
+  "confidence_words": 163,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 13,
+   "same": 11,
+   "doubtful": 2
+  }
  },
  {
   "page": 100,
@@ -2517,7 +2823,13 @@
    "doubts": 1,
    "not_placed": 0
   },
-  "confidence_words": 84
+  "confidence_words": 84,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 15,
+   "same": 15,
+   "doubtful": 0
+  }
  },
  {
   "page": 101,
@@ -2545,7 +2857,13 @@
    "doubts": 2,
    "not_placed": 0
   },
-  "confidence_words": 91
+  "confidence_words": 91,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 14,
+   "same": 7,
+   "doubtful": 7
+  }
  },
  {
   "page": 102,
@@ -2573,6 +2891,12 @@
    "doubts": 0,
    "not_placed": 0
   },
-  "confidence_words": 56
+  "confidence_words": 56,
+  "formulas_second": {
+   "by": "claude-sonnet-5-6",
+   "compared": 20,
+   "same": 11,
+   "doubtful": 9
+  }
  }
 ]

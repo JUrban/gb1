@@ -1,0 +1,25 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	1:ferner 2:erkennt 3:man 4:es 5:leicht		
+r02	1:für 2:die 3:formeln, 4:die 5:aus 6:den 7:zahlaxiomen 8:(¤)	words 1-8 taken as an insertion into r01	
+r03	1:oder 2:aus 3:dem 4:axiom 5:¤ 6:hervorgehen.		'dem axiom': ending, expected: den axiomen (Several axioms possible.)
+r04	1:(bei 2:dem 3:axiom 4:¤ 5:hat 6:man 7:zu 8:beachten, 9:dass 10:die 11:wegschaffung		
+r05	1:der 2:¤ 3:mit 4:den 5:innersten 6:¤ 7:beginnt.)		
+r06	1:nun 2:kommt 3:noch 4:das 5:axiom 6:¤		
+r07	1:in 2:betracht. 3:hier 4:tritt 5:nach 6:ausführung 7:der 8:drei 9:schritte 10:anstelle 11:von 12:¤ 13:und 14:¤ 15:entweder		
+r08	1:dasselbe 2:zahlzeichen 3:oder 4:es 5:treten 6:verschiedene 7:zahlzeichen 8:auf. 9:tritt 10:dasselbe 11:zahlzeichen 12:auf,		
+r09	1:so 2:muss 3:auch 4:anstelle 5:von 6:¤ 7:bei 8:dem 9:prozess 10:dasselbe 11:auskommt 12:wie 13:anstelle 14:von 15:¤ 16:.		'dasselbe auskommt': word, expected: herauskommt | dasselbe herauskommt | vorkommt ("auskommt" makes no sense; the process yields the same.)
+r10	1:dann 2:haben 3:wir 4:eine 5:formel 6:von 7:der 8:form 9:¤ 10:die 11:jedenfalls 12:richtig 13:ist		
+r11	1:andernfalls 2:haben 3:wir 4:eine 5:formel 6:von 7:der 8:form 9:¤, 10:wobei 11:¤ 12:und 13:¤		
+r12	1:verschiedene 2:zahlzeichen 3:sind. 4:auch 5:diese 6:ist 7:jedenfalls 8:richtig.		
+r13	1:sind 2:¤ 3:und 4:¤ 5:richtig, 6:so 7:ist 8:auch 9:¤ 10:richtig.		
+r14	1:der 2:stammbaum 3:enthält 4:ausser 5:den 6:ausgangsformeln 7:nur 8:wiederholungen 9:und 10:schlüsse. 11:also 12:ist 13:auch 14:die		
+r15	1:numerische 2:endformel 3:richtig. 4:(diese 5:wurde 6:bei 7:dem 8:prozess 9:gar 10:nicht 11:verändert.)		
+r16	1:¤		
+r17	1:modifikation. 2:hinzunahme 3:von 4:¤. 5:axiome 6:¤ 7:,		
+r18	1:¤		
+r19	1:erweiterte 2:definition 3:von 4:funktional. 5:¤		
+r20	1:veränderte 2:definition 3:von 4:„richtig“ 5:und 6:„falsch“. 7:¤		
+r21	1:¤	word 1 taken as an insertion into r17	
+r22	1:¤ 2:richtig, 3:wenn 4:¤ 5:und 6:¤ 7:dasselbe 8:zahlzeichen		'zahlzeichen ^ sonst': missing, expected: dasselbe zahlzeichen sind (Verb omitted, though the definition is in note style.)
+r23	1:sonst 2:stets 3:falsch. 4:¤ 5:richtig, 6:wenn 7:¤ 8:zahlzeichen, 9:sonst 10:falsch.		

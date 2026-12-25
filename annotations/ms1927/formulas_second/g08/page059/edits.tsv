@@ -1,0 +1,43 @@
+r00	delete	1		65	large L-shaped sign with double foot after 56.), not a formula
+r00	formula	3	$a$	97	
+r00	formula	5	$b$	97	
+r00	formula	11	$a = b+c$	98	the a > c-like signs after it look like shorthand
+r01	formula	1	$(b+c)+b = b+(b+c)$	98	
+r01	formula	4	$b+c = c+b$	98	
+r03	formula	6	$c+b = b+c$	98	
+r06	formula	1	$(b+c)$	95	
+r06	formula	6	$a+b$	99	
+r10	insert	after 12	$a$	80	small a written low after zahlzeichen
+r11	formula	3	$\mathfrak{E}$	70	looped capital with cross stroke; could be Latin E
+r12	formula	6	$1$	90	digit 1
+r12	formula	15	$n$	92	
+r13	formula	1	$(n+1)$	97	
+r14	formula	5	$a$	95	
+r14	formula	12	$\mathfrak{E}$	70	could be Latin E
+r15	formula	5	$n$	95	
+r15	formula	8	$\mathfrak{E}$	70	could be Latin E
+r15	formula	14	$n+1$	96	
+r16	formula	11	$a \cdot b$	97	
+r16	formula	13	$(a+b) \cdot c = ac+bc$	92	small writing at the edge
+r18	insert	after 2	$a > b$	70	written above the struck line, not struck
+r18	formula	8	$b \cdot 1, b \cdot 2, \dots, b \cdot a$	97	
+r20	formula	3	$\geq a$	92	
+r20	formula	16	$a = b \cdot q = q \cdot b$	96	
+r21	formula	3	$q \cdot b <$	85	struck
+r21	formula	5	$b \cdot q < a < b(q+1)$	95	bracket before q+1 is run into the q
+r22	formula	3	$a = b \cdot q + r = < b \cdot q + q, r < q$	55	a low = sits between r and <; may be a stray mark; two parts underlined
+r24	delete	6		70	tally numeral 11, part of the formula given at word 9
+r24	delete	7		70	tally numeral 111, part of the formula given at word 9
+r24	delete	8		65	comma inside that formula
+r24	formula	9	$11, 111, \dots, a$	80	words 6-9 are one enumeration
+r24	formula	13	$a$	92	
+r24	formula	20	$a$	92	
+r25	formula	2	$a$	95	
+r25	formula	5	$a \neq 1$	96	
+r25	formula	8	$a$	93	underlined together with primzahl
+r25	formula	11	$1 \cdot 2 \dots n+1$	95	
+r25	formula	21	$2$	80	2, then the bis sign, then n
+r25	insert	after 21	$n$	65	n after the bis sign; the word bis is also missing
+r26	insert	after 11	$> n$	45	bracketed addition a > n at lower right; the a is taken as a shorthand word, else $a > n$
+r27	formula	7	$n$	92	
+r27	formula	16	$> n$	88	

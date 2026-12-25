@@ -1,0 +1,27 @@
+r00	formula	3	$\&, \vee$	92	
+r00	delete	13		80	no formula in the ink left for this mark; most likely the circled page number 77
+r01	formula	1	$A \to A \vee B$	95	
+r02	formula	1	$A \& B \to A$	96	
+r03	formula	1	$A \& B \to B$	95	
+r03	insert	after 1	$B \to A \vee B$	94	second formula in the row, right column
+r04	formula	1	$A \to (B \to A \& B)$	95	
+r04	insert	after 1	$(A \to C) \to ((B \to C) \to (A \vee B \to C))$	90	second formula in the row; two closing brackets at the end
+r07	formula	1	$A \to \overline{\overline{A}}$	95	double bar; small cross after it is not typed
+r07	formula	3	$\mathfrak{A}$	90	
+r07	formula	5	$\mathfrak{B}$	90	
+r08	formula	1	$(A \to B) \to (\overline{B} \to \overline{A})$	92	opening bracket stands apart, seen in the r10 crop; stray dot above B not typed
+r08	formula	3	$\mathfrak{A} \to \mathfrak{B}, \mathfrak{B} \to \mathfrak{A}$	93	
+r10	formula	3	$\mathfrak{U} \to \mathfrak{V}$	68	upper of two stacked lines; consequent letter V, could be another German capital (B, D)
+r11	formula	1	$\mathfrak{U} \to \mathfrak{W}$	62	lower of the stacked lines; W against V or another German capital
+r11	formula	4	$\mathfrak{U} \to \mathfrak{V} \& \mathfrak{W}$	65	consequent letters hard to tell apart (V, W)
+r18	delete	1		95	a horizontal stroke (underline or separator), not a formula
+r19	formula	1	$(a) Aa \to Ab$	94	struck A(a) before it and the item number are not included
+r24	formula	1	$\mathfrak{A}$	82	written above the line with a caret; same sign the row r25 needs after "wo"
+r25	formula	1	$\mathfrak{A} \to \mathfrak{B} (a)$	93	
+r25	delete	4		55	the A written above (read at r24) with its caret; below it only a struck or crossed letter a, no second formula. If r24 words are not carried here, type \mathfrak{A}
+r25	formula	7	$a$	85	
+r26	formula	4	$\mathfrak{A} \to (a) \mathfrak{B} (a)$	93	
+r27	formula	3	$Ab \to (Ea) Aa$	94	
+r28	formula	3	$\mathfrak{B} (a) \to \mathfrak{A}$	93	
+r28	formula	6	$\mathfrak{A}$	90	
+r28	formula	9	$a$	85	a blot between the German A and the next word is struck matter

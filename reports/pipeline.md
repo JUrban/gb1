@@ -25,10 +25,13 @@ step of the pipeline (`passes`).
 | 7 | editor: the places of the running text that cannot be right as they stand (a word that fits no sentence, a missing small word, a stray piece, a wrong order) | a reader who sees the text only (`collate.py editor-packet`, `config/editor.md`) | a language model | 5,000 tokens |
 | 8 | collation: every row of the page compared with its enlarged photograph, the words of the reading numbered; writes a list of changes (insert, delete, replace, struck, valid, move, formula), each with a certainty and what was seen | a reader with the row images, the layout record, the editor's doubts, a sheet of the writer's signs and two sheets of the writer's formula notation (`collate.py packet`, `config/collation.md`, `config/collation_notation.md`) | a language model with image input | 62,000 to 66,000 tokens |
 | 9 | the changes of certainty 60 or more applied; page files with the list of changes and the collated running text, formulas typed | `collate.py apply`, `collate.py edition` | CPU | seconds |
+| 10 | formulas typed a second time by a reader who does not see the first reading; a formula of four or more symbols on which the two differ is printed as doubtful, with both readings | a second reader with the row images and `config/formula_reader.md`, then `scripts/ms1927/formula_check.py` | a language model with image input (Sonnet in the measured run) | 48,000 tokens, only on pages with long formulas |
 
 Stages 7 to 9 are a second pass, added on 25 December 2026 after the first edition (notebook, plan H to "packet v2"; `reports/ms1927.md`, section 2g).  The readers were Claude Opus in every measured run; their briefs are in `config/reader_briefs.md`.  Twenty
 pages take about twenty minutes when the readers of a stage work side by side (fourteen reader sessions,
 2.2 million tokens; `reports/ms1927.md`, section 2d).
+
+**Name and record.**  This chain is `gb1 chain v2`; its stages, models and briefs are written down in `config/chain.json`.  Every folder of results carries a `PROVENANCE.json` (`scripts/provenance.py`): the chain, the commit of the code, each stage's model, readers and tokens, and the stages every page went through, so that results of other chains and models can be compared with these later.
 
 **What each part is worth** was measured on a notebook the recogniser has no page of (the 1927 notebook,
 pages 1-10, 2,209 words, before the layout step existed; `reports/ms1927.md`, sections 2a and 3b):

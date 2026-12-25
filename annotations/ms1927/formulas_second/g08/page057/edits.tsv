@@ -1,0 +1,28 @@
+r03	formula	2	$a+b$	99	
+r03	formula	10	$b$	97	
+r03	formula	12	$a$	97	
+r04	formula	12	$b$	97	
+r04	formula	18	$a$	97	
+r06	formula	5	$a+b$	99	
+r07	delete	1		55	struck #-like sign at row start, no formula
+r07	formula	3	$a, b$	65	struck; frame and reading fit the ink poorly
+r08	formula	3	$a, b$	65	struck; the a, b of the first line, same ink as r07
+r08	insert	after 4	$a = b+c$	55	struck second line, no mark of its own
+r09	formula	1	$a \cdot b$	99	
+r09	formula	11	$b$	97	
+r10	formula	1	$a$	97	
+r11	formula	6	$a \cdot b$	97	one formula; covers marks at words 6-8
+r11	delete	7		85	the product dot inside a \cdot b
+r11	delete	8		80	no second formula; only shorthand signs follow a \cdot b
+r12	formula	9	$a+(b+c) = (a+b)+c$	98	
+r13	formula	4	$b+c$	98	
+r13	formula	6	$a$	97	
+r14	formula	1	$c$	95	c with a flourish at the top
+r14	formula	3	$a+b$	99	
+r15	formula	2	$a(b+c) = a \cdot b + a \cdot c$	98	one formula; covers words 2-4
+r15	delete	3		85	the product dot inside the formula
+r15	delete	4		85	second mark is part of the formula at word 2
+r16	delete	7		70	small hash-like or z-like shorthand outlines, no formula seen
+r17	formula	1	$a \cdot (b \cdot c) = (a \cdot b) \cdot c$	98	one formula; covers words 1-3
+r17	delete	2		85	the product dot inside the formula
+r17	delete	3		85	second mark is part of the formula at word 1

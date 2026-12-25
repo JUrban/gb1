@@ -1,0 +1,5 @@
+r03	formula	4	$\mathfrak{E}$	55	loop, crossbar, closed bottom loop; could be \mathfrak{F} or another German capital
+r03	formula	8	$\mathfrak{E}$	55	same letter as at word 4; could be \mathfrak{F}
+r10	formula	1	$\frac{df(x,y)}{dt} = \frac{\partial f}{\partial x} \frac{dx}{dt} + \frac{\partial f}{\partial y} \frac{dy}{dt}$	96	last dt overwritten; (x,y) written raised after f
+r11	formula	2	$df = \frac{\partial f}{\partial x} dx + \frac{\partial f}{\partial y} dy$	97	
+r17	formula	2	$x$	92	the x inside the quotation marks

@@ -1,0 +1,20 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	1:74 2:die 3:beziehung 4:gilt 5:dann 6:für 7:jedes 8:festgehaltene 9:system 10:von 11:parameter 12:werten.		
+r02	1:also 2:z.b.		
+r03	1:¤		
+r04	1:¤		
+r05	1:hiermit 2:haben 3:wir 4:das 5:rechnen 6:mit		
+r06	1:freien 2:variablen	words 1-2 taken as an insertion into r05	'freien variablen': missing, expected: variablen erledigt | variablen begründet (The row stops without punctuation; a participle may be missing.)
+r07	1:wir 2:bekommen 3:also 4:alle 5:elementaren 6:schlüsse, 7:wenn 8:wir 9:1. 10:erstens 11:alle 12:allgemein 13:richtigen		'1. erstens': surplus (The number is given twice; probably one sign was read as numeral and as word, or one is struck out.)
+r08	1:elementaren 2:aussagen 3:verknüpfungen 4:kennen, 5:2. 6:die 7:methode 8:haben, 9:von 10:einem 11:schlussprinzip 12:zum		
+r09	1:eigentlichen 2:schluss 3:zu 4:kommen, 5:das 6:heisst 7:die 8:prämissen 9:abzusondern.		'abzusondern': word, expected: abzutrennen | abzulösen (Row 112.10 calls the same operation "abhängen"; check the verb.)
+r10	1:die 2:frage 3:1. 4:ist 5:nun 6:ein 7:nach 8:vielen 9:richtungen 10:behandeltes 11:und 12:vollkommen 13:gelöstes 14:problem.		
+r11	1:die 2:behandlung 3:dieses 4:problems 5:vereinfacht 6:sich 7:wesentlich, 8:wenn 9:man 10:gleich 11:von 12:vornherein		
+r12	1:zu 2:den 3:positiven 4:logischen 5:verknüpfungen 6:¤ 7:die 8:negation 9:hinzunimmt		
+r13	1:und 2:wenn 3:man 4:die 5:bedeutung 6:von 7:¤ 8:in 9:dem 10:sinne 11:definiert,		
+r14	1:dass	word 1 taken as an insertion into r13	
+r15	1:¤ 2:gleichbedeutend 3:ist 4:mit 5:¤ 6:.		
+r16	1:(das 2:besagt, 3:dass 4:¤ 5:auch 6:in 7:fällen 8:definiert 9:wird, 10:wo 11:es 12:nach 13:dem 14:gewöhnlichen		
+r17	1:sprachgebrauch 2:keinen 3:sinn 4:hat 5:.)		
+r18	1:die 2:lösung 3:des 4:problems 5:1. 6:ergibt 7:sich, 8:indem 9:wir 10:uns 11:folgendes 12:klar 13:machen:		

@@ -1,0 +1,19 @@
+r03	formula	1	$(Ex)(A(x,y) \& \overline{B(x,y)})$	95	bar covers B(x,y) only
+r03	formula	6	$y$	88	
+r03	delete	7		85	a V-shaped reference mark before S. 47, not a formula
+r11	formula	1	$Seq$	90	
+r11	formula	3	$=$	75	equals sign; the small crossed blot before it looks like a cancelled start
+r13	formula	4	$\varepsilon_x A(x)$	90	struck line; epsilon with index x
+r13	formula	10	$A$	82	struck line, A crossed by the strike strokes
+r14	delete	10		65	repeated frame: the only formula here is (Ex)A(x), typed at r15; no other formula sign after gelten
+r15	formula	2	$\underline{(Ex) A(x)}$	90	underlined on the paper
+r16	formula	1	$\underline{(x)(y)(A(x) \& A(y) \to x=y)}$	93	underlined on the paper
+r17	formula	1	$\varepsilon_x A(x)$	88	
+r18	formula	4	$A$	78	single A after the small sign for von, written in the r19 frame
+r19	formula	6	$\varepsilon(A)$	90	
+r19	formula	9	$A$	82	
+r20	formula	3	$\varepsilon_x Seq(y,x)$	92	
+r20	formula	6	$y+1$	93	
+r21	formula	4	$R(x,y,1) : \dots$	75	a blotted-out sign precedes R; third argument 1 could be t; capital R taken as Latin
+r21	insert	after 4	$R(x,y$	70	second, unfinished line written under the first; no closing bracket
+r22	formula	1	$(Ez)(x+z=y)$	85	struck line; begins left of the r22 frame; z after E heavily overwritten

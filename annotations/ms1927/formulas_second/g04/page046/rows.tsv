@@ -1,0 +1,24 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:44)		
+r01	1:wenn 2:¤ 3:die 4:eigenschaft 5:¤ 6:hat, 7:so 8:hat 9:es 10:auch 11:die 12:eigenschaft 13:¤ 14:.		
+r02	1:mit 2:diesen 3:mitteln 4:können 5:wir, 6:wenn 7:wir 8:gewisse 9:grundprädikate, 10:bzw 11:-relationen 12:haben, 13:schon 14:aussagen 15:bilden.		
+r03	1:und 2:zwar 3:geht 4:dies 5:auf 6:zweifache 7:weise, 8:nämlich 9:einerseits 10:können		
+r04	1:für 2:variable 3:bestimmte	words 1-3 taken as an insertion into r03	
+r05	1:gegenstände 2:gesetzt 3:werden. 4:¤ 5:cajus). 6:(den 7:sterblichen 8:cajus 9:nicht 10:ganz 11:vorenthalten)		
+r06	1:oder 2:wir 3:können 4:formeln 5:mit 6:variablen 7:wie 8:in 9:der 10:algebra, 11:in 12:dem 13:sinne 14:auffassen, 15:dass 16:für		
+r07	1:die 2:variable 3:irgend 4:ein 5:individuum 6:eingesetzt 7:werden 8:kann. 9:dabei 10:muss 11:natürlich 12:ein 13:bereich		
+r08	1:von 2:dingen, 3:auf 4:welche 5:sich 6:die 7:variable 8:bezieht 9:festgelegt 10:sein 11:. 12:(sonst 13:unsinnig)		
+r09	1:beispiel 2:für 3:zahlen		
+r10	1:¤		
+r11	1:dies 2:ist 3:eine 4:formel 5:mit 6:freien 7:variablen. 8:(teilweise 9:oder 10:vollständige 11:einsetzung.)		
+r12	1:~~beziehung~~ 2:~~der~~ 3:~~nächst~~ 4:~~folgenden~~ 5:~~¤~~ 6:~~nun~~ 7:auch 8:explizite 9:bezeichnung	words 1-6 taken as struck out	
+r13	1:wir 2:wollen 3:die 4:zahlentheoretischen 5:axiome 6:formel 7:mit 8:hilfe 9:des 10:allzeichens 11:¤		'axiome formel': word, expected: formulieren | formal (The infinitive to "wollen wir" is missing and "formel" does not connect.) || 'allzeichens ¤': missing, expected: formulieren | aufschreiben | schreiben (If "formel" is something else, the infinitive is lost at the end of the row.)
+r14	1:¤		
+r15	1:hier 2:haben 3:wir	words 1-3 taken as an insertion into r16	
+r16	1:gebundenen 2:variablen. 3:zur 4:formulierung 5:von 6:mathematischen 7:sätzen 8:brauchen 9:wir 10:aber 11:wesentlich 12:noch		'gebundenen': ending, expected: gebundene | die gebundenen (Without an article the strong ending is needed.)
+r17	1:ein 2:zeichen 3:für 4:„es 5:gibt“. 6:¤ 7:. 8:es 9:gibt 10:ein 11:ding 12:von 13:der 14:eigenschaft 15:¤		
+r18	1:zur 2:einübung 3:wollen 4:wir 5:die 6:zahlentheoretischen. 7:¤ 8:es 9:gibt 10:ein 11:ding, 12:das 13:zu 14:¤	words 7-14 taken as an insertion into r17	'zahlentheoretischen.': order (The sentence goes on in 46.20 ("axiome mit hilfe ..."); row 46.19 stands in between and the full stop is wrong.)
+r19	1:in 2:der 3:beziehung 4:¤ 5:steht.		'in der beziehung': order (This row completes "ein ding, das zu ¤" of 46.17 and belongs before 46.18.)
+r20	1:axiome 2:mit 3:hilfe 4:der 5:grundbeziehung 6:¤ 7:uns 8:aufschreiben. 9:„dasselbe“ 10:als 11:formale 12:beziehung		'grundbeziehung ¤': ending, expected: grundbeziehungen (Page 47 speaks of several basic relations.) || 'uns aufschreiben': word, expected: nun | hier ("uns" is dispensable; confusable small sign.)
+r21	1:¤		
+r22	(nothing read)		
