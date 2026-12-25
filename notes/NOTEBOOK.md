@@ -5382,3 +5382,55 @@ valley of its ink profile and read both halves, only where a reader has said so 
 alone would also cut fractions and indices); (b) tell the image reader to add a line of writing that
 the reading lacks entirely.  (a) needs a new version of the layout instruction and readers; it goes on
 the list behind the trainings' results.
+
+## X1: eleven transcribed pages give the recogniser 2.1 points on the rest, all of it in words it saw there (09:43)
+
+Run as planned (plan of 04:14 above; training 06:27-09:32, 150 epochs, dev of 1929/30 at the end 29.5 %
+raw word errors against A1c's 31.2; read 09:32-09:40 with the decoder without 1927).  Scored with
+`S/x_score.sh X1`; nothing was changed after seeing a figure.
+
+| ten later blocks, 1,420 words | errors | not found | per block 12 13 14 16 20 21 78 90 91 104 |
+|---|---|---|---|
+| arm C (A1c), first reading | 777 = 54.7 % | 595 | 296 67 117 43 78 48 24 29 31 44 |
+| **X1**, first reading | **747 = 52.6 %** | 572 | 282 62 118 36 83 44 24 29 26 43 |
+| arm C + carried layout record | 599 = 42.2 % | 399 | 160 67 91 40 73 44 20 29 31 44 |
+| X1 + carried layout record | 550 = 38.7 % | 367 | 132 62 89 32 78 39 20 29 26 43 |
+
+Without blocks 12 and 14 (848 words): 364 -> 347 (42.9 -> 40.9 %).  The four pages of the gallery
+experiment (575 words): 222 -> 218.  Blocks 1-10, which hold the training rows and are no test: 832 ->
+537 (37.7 -> 24.3 %), with the layout record 708 -> 402 (18.2 %).  The carry dropped one partial move
+(page image 14 row 22: its words have no counterpart in X1's reading), reported by the tool.
+
+* **Expectation "three to eight points better than arm C": missed.**  2.1 points (30 errors); with the
+  layout record 3.5 points (49 errors).  There is no second seed, so the size of training-to-training
+  variation on these blocks is not known; by block the differences are -14 -5 +1 -7 +5 -4 0 0 -5 -1.
+* **Where the gain lies** (scratch script `x1_words.py`, evaluator: every reference word of the ten
+  blocks, found in order or not, by whether the word stands in X1's 202 training rows).  After the
+  layout step, which takes the alignment noise out:
+
+  | reference words that | words | arm C finds | X1 finds | newly found / lost |
+  |---|---|---|---|---|
+  | stand in the training rows 5 times or more | 717 | 600 = 83.7 % | 619 = 86.3 % | 34 / 15 |
+  | stand there 1 to 4 times | 299 | 210 = 70.2 % | 223 = 74.6 % | 24 / 11 |
+  | do not stand there | 404 | 211 = 52.2 % | 211 = 52.2 % | 29 / 29 |
+
+  Without the layout step the same split gives +5, +11, +7 (unseen words: 30 newly found, 23 lost).
+  So the 202 rows taught the recogniser **words, not the hand**: what it had seen written on pages 1-11
+  it reads better later, what it had not seen it reads as before.  That fits what the two notebooks
+  are: the same writer two years apart; the 1929/30 training already holds the hand, and the hand is
+  not what the model lacks on 1927.  It lacks the words it has never seen written (52 % found against
+  84 %), and eleven pages add few of those.
+* **Nearness.**  25 of the 30 errors come off blocks 12-16, the pages next to the training pages
+  (same subject, same vocabulary); blocks 78-104 lose 6 errors together.
+* **Compared with the other uses of the same pages** (report 2b): decoder given their text +3 errors,
+  reader given notes on them +3 to +7, recogniser trained on their rows -30.  And with the steps that use
+  no transcription at all: text pass -124, layout record -178 on the same blocks.
+
+Consequences.  (1) For the untranscribed pages a transcription of some pages buys little through this
+recipe; X1p (training, due about 10:45) will say whether the chain's own readings buy the same.  The
+word split predicts how: its gain should also sit in the words of its training rows.  (2) The lever on
+the recogniser's side is words never seen written, i.e. how well it composes a word from its signs;
+that is what the large pre-training (fine-tune b1, queued behind X1p) is for, and it is judged on the
+1929/30 folds first.  (3) X1 is read a second time now with the decoder that was given the text of
+pages 1-10 (`data/ms1927/X1L`; planned at 06:48: "the two gains add up to within 10 errors", i.e.
+about 750 errors).
