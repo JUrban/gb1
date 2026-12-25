@@ -109,7 +109,22 @@ def trial(run):
     save_new(dest / "comparison.json", results)
 
 
+def diagnostics(run):
+    """Report only lengths and structural comparisons, including a withheld reply."""
+    folder, dest = run / "geometry/passes/layout/answers", run / "bounded-layout"
+    results = []
+    for path in (dest / "requests").glob("*.json"):
+        obj = decode(path.read_bytes())["answer"]
+        p = obj["page"]
+        old = folder / f"p{p:03d}.json"
+        results.append(dict(position=p, max_reason=max([len(r["seen"]) for r in obj["rows"] + obj["marks"]] or [0]),
+                            retained=structural(obj) == structural(decode(old.read_bytes())) if old.exists() else None))
+    print(json.dumps(sorted(results, key=lambda x: x["position"]), indent=2))
+
+
 if __name__ == "__main__":
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--out", type=Path, required=True)
-    trial(parser.parse_args().out)
+    parser.add_argument("--inspect", action="store_true")
+    args = parser.parse_args()
+    (diagnostics if args.inspect else trial)(args.out)
