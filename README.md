@@ -64,7 +64,14 @@ Working notes with every experiment, dead end and decision are in
   this hand's known outlines, brings the folds to 15.1 %.  No additional training data is involved.
   **The six test pages, read once with this chain fixed beforehand: 10.9 % word error, where the chain
   of 23 Dec had 34.1 %** (new recogniser alone 23.4 %, text pass 13.4 %).  The test pages are easier
-  than the average page; the fold figure is the level to expect elsewhere.  Not yet in the edition.
+  than the average page; the fold figure is the level to expect elsewhere.
+* **25 Dec 2026: how much of the reading needs training on this hand?**  A reader that was never trained on
+  it and gets only the row images of a page and about a thousand labelled outlines reads at 17 % word error
+  (punctuation ignored) on two sets of pages; the trained recogniser has 31 % and 26 % there, and the two
+  make different mistakes.  As a second witness it helps the text pass (−2 to −5 points) but adds little
+  once the look-again pass is there, so the edition keeps the two-pass chain (`reports/corrector.md`,
+  section "A reader without training on this hand").  A case study of the method on one word:
+  the transcription's *evident* on pages 37–40 is Hertz's *abundant* (`reports/investigation.md`).
 * The recogniser knows Bernays's vocabulary, not Gabelsberger's system: a word
   it has not met in the transcribed lines is right about one time in four.
   The machine readings are proposals for a reader who knows shorthand, not a

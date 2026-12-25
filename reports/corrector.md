@@ -157,6 +157,53 @@ Every one of the six pages improves at both steps (image pass against text pass:
 the level to expect on an arbitrary page is the fold figure of 15 %; the relative gain is the same (a factor
 of about one half on top of A1).  Answers: `reports/correct_a1_blind_v1.tar.gz`.
 
+## A reader without training on this hand ("eye")
+
+The user's question of 24 December: what if there is no more data of this hand; people learn to read a hand
+from little.  Test: a reader (Opus) gets the row images of whole pages and the gallery of labelled outlines
+(about 1,000 spellings, none from the pages it reads) and nothing else: no reading of the recogniser, no
+transcription, no training on this hand.  It reads every row and marks what it cannot name as `⟨?⟩`
+(`scripts/eye.py`, `config/eye.md`; instructions written before the first result).  Pilot on eight pages of
+fold 0, then, unchanged, on eight pages of fold 2 that nothing of this arm had touched (plan and decision
+rule in the notebook before the run).
+
+| word errors | pilot (fold 0; 83 rows, 446 tokens) | confirmation (fold 2; 110 rows, 695 tokens) |
+|---|---|---|
+| recogniser A1 + language model | 156 = 35.0 % | 201 = 28.9 % |
+| eye alone | 134 = 30.0 % | 153 = 22.0 % |
+| A: recogniser → text pass | 86 = 19.3 % | 121 = 17.4 % |
+| A: recogniser → text pass → look again | 60 = 13.5 % | 89 = 12.8 % |
+| B: recogniser + eye → text pass | 65 = 14.6 % | 106 = 15.3 % |
+| C: recogniser + eye → text pass → look again | 54 = 12.1 % | 86 = 12.4 % |
+
+With punctuation and case ignored (the eye does not follow the transcription's punctuation):
+
+| | pilot (436 words) | confirmation (682 words) | never-seen words right |
+|---|---|---|---|
+| recogniser A1 + language model | 31.4 % | 26.4 % | 38 % / 42 % |
+| eye alone | 17.4 % | 17.3 % | 69 % / 66 % |
+| A, both passes | 9.2 % | 10.6 % | |
+| C | 8.0 % | 9.7 % | |
+
+1. The untrained reader with a gallery reads better than the recogniser that was trained on 49,000 diary
+   lines and on this manuscript, on both sets of pages, and twice as well on words the recogniser never saw.
+2. The two make different mistakes: a right word is in at least one of the two readings for 90.1 % (pilot)
+   and 88.6 % (confirmation) of the words; in the recogniser's alone for 71.6 % and 75.8 %.
+3. Given to the text pass as a second witness (`config/corrector_eye.md`), the eye is worth −4.7 points on the
+   pilot and −2.2 points on the confirmation pages (page bootstrap −3.5 … −1.0).
+4. Once the look-again pass follows, the difference is small and not secured: C against A −1.35 points on the
+   pilot (−2.39 … −0.24), −0.43 points on the confirmation pages (−5.57 … +2.74; one page carries it, three
+   pages are worse).  The rule written beforehand asked for one point on the confirmation pages.  **The
+   edition is read with chain A**; C costs twice as much (eye about 42,000 tokens a page).
+5. A Sonnet reader as the eye: 56.7 % word errors on the pilot pages, 281 outlines left open.  This step needs
+   the strongest reader; the text pass does not.
+6. Rows shown one by one, without their page, are read much worse (31–35 % on 14 rows of the *abundant*
+   test, `reports/investigation.md`): the page is part of what such a reader reads with.
+
+What this says about the question: the larger part of the reading can be done by a reader that brings its
+knowledge of the script, the language and the subject and gets only about a thousand labelled outlines of
+the hand.  How few outlines suffice has not been measured yet.
+
 ## Confidence of a corrected word
 
 `correct.py calibrate` and `look_again.py calibrate` give every token of the result a category and the share
@@ -190,7 +237,31 @@ category, its probability and what it replaced.  `src/edition/machine.py` uses s
 proposals: class H and M plain, L as `[word?]`, U as `⟨word?⟩`; the replaced reading is listed as an
 alternative; a conjecture from sense alone is listed as *guess from sense* and is never the reading.
 
-## What is left (Opus strict, 630 errors)
+## What is left after both passes (491 errors on the folds)
+
+| kind | errors | |
+|---|---|---|
+| another word | 141 | 28.7 % |
+| ending only | 71 | 14.5 % |
+| missing word | 54 | 11.0 % |
+| rows with ditto marks | 41 | 8.4 % |
+| punctuation or hyphen only | 40 | 8.1 % |
+| formula mark against word | 35 | 7.1 % |
+| extra word | 30 | 6.1 % |
+| missing punctuation | 28 | 5.7 % |
+| short word | 14 | 2.9 % |
+| extra punctuation, formula marks, numbers | 37 | 7.5 % |
+
+With punctuation and case ignored the three steps stand at 24.9 % → 15.3 % → 11.2 % on the folds (test pages
+20.1 % → 10.6 % → 8.3 %).  Ditto marks: the transcription spells out what a ditto mark repeats, the readers
+write the mark.  `look_again.py merge --dittos` and `apply` spell a run of marks out from the row above when
+the count fits (the copied word keeps the mark's probability times its source word's); on the folds that
+removes 14 errors, all on page 9, where the rule was written (491 → 477 = 14.7 %): a convention, not a gain
+measured blind.  And some of the remaining errors are the transcription's: an independent test found that
+its *evident* on pages 37–40 is Hertz's *abundant*, and two further words (`reports/investigation.md`,
+`notes/transcription_doubts.md`).
+
+## What is left after the text pass alone (Opus strict, 630 errors)
 
 Never-seen words 142 of 475 wrong (22.5 % of the errors); words seen 1–9 times 186 of 1,018 (29.5 %); seen
 10+ times 122 of 1,359 (19.4 %); formula marks 29; tokens of digits or punctuation only 77 of 119 wrong
