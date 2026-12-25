@@ -2,11 +2,11 @@
 
 The optional `pipeline.py local` command runs prepared layout, text and image passes on a local GPU. On this host the [R9700 server](runtime.md) runs Qwen4-35B-A3B Q5_K_M and the F16 projector in two slots. All results below are on historical 1929/30 development data or the training gallery. No 1927 or 1934 material enters these trials.
 
-[Reader and run index](provenance.md) · [Run IDs](runs.csv) · [Model versions](readers.json) · [Independent 1927 and 1934 comparison](parallel.md)
+[Reader and run index](provenance.md) · [Run IDs](runs.csv) · [Model versions](readers.json) · [Independent 1927 and 1934 comparison](parallel.md) · [Sealed transfer procedure](transfer.md)
 
 [H2 formula pilot](h2/README.md) · 27 of 190 marked expressions were recovered exactly. Inspect JSON escapes before scoring TeX.
 
-[Free extraction with a guide](h2/README.md#the-text-examples-helped-more-than-the-illustrated-guide) · 27 of 125 exact with text, 14 with the added images · [Expert positions](h2/h6.md#result-on-the-76-supplied-positions) · 4 of 76 exact from the brief, 18 with the illustrated sheets · [Automatically predicted positions](h2/optical-plan.md) · These three formula tasks differ in what the model sees. Keep separate denominators.
+[Free extraction with a guide](h2/README.md#the-text-examples-helped-more-than-the-illustrated-guide) · 27 of 125 exact with text, 14 with the added images · [Expert positions](h2/h6.md#result-on-the-76-supplied-positions) · 4 of 76 exact from the brief, 18 with the illustrated sheets · [Automatically predicted positions](h2/optical-plan.md) · 4 of 42 on thumbnails, 5 with enlargement and 0 with wrong images. These three formula tasks differ in what the model sees. Keep separate denominators.
 
 [H3 editor pilot](editor.md) · Five direct hits among eight scored flags. Only five of 158 bad word positions were located.
 
@@ -14,7 +14,7 @@ The optional `pipeline.py local` command runs prepared layout, text and image pa
 
 [Optical choice between Qwen readings](optical.md) · Correct and rotated strips both yielded 185 errors. Distant context alone yielded 184.
 
-[Direct GGUF re-ranking](gguf-plan.md) · Experimental likelihood scores for the original optical candidates, before any text corrections.
+[Direct GGUF re-ranking](gguf-plan.md) · The transferred coefficients raised word errors from 76 to 79. [Proposed review selection](risk-plan.md) uses the frozen scores only.
 
 ## What to try
 
