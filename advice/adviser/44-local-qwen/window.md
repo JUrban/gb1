@@ -39,3 +39,17 @@ python -B advice/adviser/44-local-qwen/check_pieces.py
 ```
 
 The [worker's replay](https://github.com/JUrban/gb1/commit/9777514) now gives the requested split by prior recogniser use and recovered leaves. For the estimate across the later blocks I would print the full sensitivity on the same line. At zero, one and two cuts the counts are **512, 307 and 285 of 1,821** (28.1%, 16.9%, 15.7%). Of the 22 errors freed by a second cut, 21 come from the earlier prose material. The separation between regions left out of the transcription and extra words produced by the system still needs evidence independent of the word match.
+
+## Published edition check
+
+In [fee23b9](https://github.com/JUrban/gb1/commit/fee23b9), the worker reports **running text**, with struck writing left out. This is a separate target from the struck-kept figures above. With the same denominator of 1,821, the counts in the publication are 484 in one window and 281 with up to two cuts. The latter is a result on transcribed passages with long unmatched regions excluded. It cannot establish the fraction of all writing on 92 pages read correctly.
+
+[manifest_check.py](manifest_check.py) uses the two Git trees and the manifests only. All 92 physical page IDs, filenames, and photograph/side pairs are unique. All listed files exist, the seven duplicate photographs were left out, and the original 20 entries gained only the number and run fields. The four confidence classes add up on each page.
+
+| Run | Pages | Reported words | Rows | Image rows | Changed | Emptied |
+|---|---:|---:|---:|---:|---:|---:|
+| N20 | 20 | 4,397 | 458 | 433 | 405 | 1 |
+| N79 | 72 | 11,909 | 1,409 | 1,325 | 1,179 | 3 |
+| Both | 92 | 16,306 | 1,867 | 1,758 | 1,584 | 4 |
+
+For a replay with both revisions in local history, run `python -B advice/adviser/44-local-qwen/manifest_check.py`.
