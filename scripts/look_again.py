@@ -6,6 +6,8 @@ the fold model has not seen.  Instructions: config/look_again.md.  Results: repo
     look_again.py gallery FOLD OUT_DIR
     look_again.py make ARM FOLD OUT_DIR STAGE1_ANSWERS... --pages 3,4,5 [--gallery DIR]
     look_again.py merge STAGE2_ANSWERS OUT_DIR STAGE1_ANSWERS...
+    look_again.py calibrate ARM "STAGE1/f{fold}" "STAGE2/f{fold}" [--out F]
+    look_again.py apply READINGS OUT_DIR --stage1 DIR... --stage2 DIR... [--pages ...]
 `merge` writes answer files in the layout `correct.py score` reads: `final` replaces strict and best."""
 import argparse, collections, glob, json, os, re, shutil, sys
 
@@ -153,6 +155,195 @@ def merge(a):
     print(f"{n} rows examined in the second pass, {ch} of them differ from the first pass (or had no first-pass change)")
 
 
+def _sure(c):
+    try:
+        return float(c.get("sure"))
+    except (TypeError, ValueError):
+        return None
+
+
+def marks2(first, conf, now, declared, final, checks):
+    """Every token of the row after the image pass with where it comes from: [(token, category)].
+    A token the image reader left as the text pass had it: '<origin> | <look>' with origin K+ (the recogniser's
+    word, posterior 95+), K- (the recogniser's word, lower posterior) or C (changed by the text pass) and look
+    'unlisted' (row not in the reader's answer), 'unchecked' (row listed, word not), 'confirmed 85+',
+    'confirmed <85' or 'unsure'.  A token the image reader changed: 'image 85+', 'image 70-84', 'image <70'
+    by its stated certainty, or 'image ?' without a check.
+    first, now, final: token lists (recogniser, text pass, image pass; final None = row not listed);
+    conf: posteriors of first; declared: as in correct.word_marks; checks: the reader's list for the row."""
+    from correct import pairs, word_marks
+    strip = lambda t: t.strip(".,:;!?()„“\"'")
+    origin = []
+    for tok, cat, _ in word_marks(first, conf, now, declared):
+        origin.append("K+" if cat == "kept p95+" else "K-" if cat.startswith("kept") else "C")
+    if final is None:
+        return [(t, f"{o} | unlisted") for t, o in zip(now, origin)]
+    seen = []                                      # (set of bare tokens, verdict, certainty)
+    for c in checks or []:
+        v = c.get("verdict") or "?"
+        words = (c.get("to") if v in ("corrected", "reverted") and c.get("to") else c.get("word")) or ""
+        seen.append(({strip(t) for t in str(words).lower().split()} - {""}, v, _sure(c)))
+    out = []
+    for i, j in pairs(now, final):
+        if j is None:
+            continue
+        tok = final[j]
+        hit = next(((v, sv) for ws, v, sv in seen if strip(tok) in ws), None)
+        if i is not None and now[i] == tok:
+            if hit is None or hit[0] in ("corrected", "reverted"):
+                look = "unchecked"
+            elif hit[0] == "unsure":
+                look = "unsure"
+            else:
+                look = "confirmed 85+" if (hit[1] or 0) >= 85 else "confirmed <85"
+            out.append((tok, f"{origin[i]} | {look}"))
+        else:
+            sv = hit[1] if hit else None
+            out.append((tok, "image ?" if sv is None else "image 85+" if sv >= 85 else "image 70-84" if sv >= 70 else "image <70"))
+    return out
+
+
+def corrected_line2(l, v1, v2, cal):
+    """The `corrected` entry of a reading line after both passes (compare correct.corrected_line): the image
+    reader's text where it listed the row, else the text pass's, each token with its category (marks2) and the
+    calibrated probability (config/look_again_calibration.json).  A changed word keeps the word it replaced
+    (`first`); a word of the recogniser keeps the recogniser's alternatives.  None for a line without reading."""
+    from correct import category_p, pairs, word_marks
+    from htr.charset import normalize
+    first = (l.get("lm_text") or "").split()
+    v1 = v1 or {}
+    fin_text = ((v2 or {}).get("final") or "").strip()
+    if not first and not fin_text:
+        return None
+    clean = lambda t: " ".join(normalize(t).split())
+    cf = l.get("confusion") or []
+    aligned = len(cf) == len(first)
+    conf = [c[1] for c in cf] if aligned else None
+    now = clean(v1.get("strict") or " ".join(first)).split()
+    decl = [(normalize(str(c.get("to") or "")).split(), c.get("kind") or "?", c.get("sure")) for c in v1.get("changes") or []]
+    fin = clean(fin_text).split() if fin_text else None
+    out = fin if fin is not None else now
+    was = [w for _, _, w in word_marks(first, conf, now, decl)]          # the recogniser's word under each token of now
+    n2f = {j: i for i, j in pairs(first, now) if j is not None}
+    o2n = {j: i for i, j in pairs(now, out) if j is not None} if fin is not None else {j: j for j in range(len(now))}
+    words = []
+    for j, (tok, cat) in enumerate(marks2(first, conf, now, decl, fin, (v2 or {}).get("checks"))):
+        w = dict(tok=tok, cat=cat, p=round(category_p(cal, cat), 4))
+        i = o2n.get(j)
+        if cat.startswith("image"):
+            if i is not None:
+                w["first"] = now[i]
+        elif cat.startswith("K") and i is not None and aligned and n2f.get(i) is not None:
+            w["alts"] = [[x, round(float(q), 4)] for x, q in (cf[n2f[i]][2] or [])[:4]]
+        elif cat.startswith("C") and i is not None and was[i] is not None:
+            w["first"] = was[i]
+        words.append(w)
+    res = dict(text=" ".join(out), words=words, changed=out != first, looked=fin is not None)
+    best = clean(v1.get("best") or "")
+    if best and fin is None and best.split() != now:                    # a conjecture the image reader did not examine
+        res["best"] = best
+    return res
+
+
+def apply(a):
+    """Readings with the result of both passes: a copy of the readings folder in which every line of a page that
+    has text-pass answers carries `corrected` (corrected_line2).  src/edition/machine.py reads it."""
+    cal = json.load(open(a.cal))
+    a1, b1 = load_answers(a.stage1)
+    a2, b2 = load_answers(a.stage2)
+    assert not b1 and not b2, "unreadable answer files"
+    seen = {int(re.search(r"p(\d+)\.json", f).group(1)) for d in a.stage1 for f in glob.glob(f"{d}/p*.json")}
+    want = None if a.pages == "all" else {int(x) for x in a.pages.split(",")}
+    os.makedirs(a.out, exist_ok=True)
+    n_pages = n_lines = n_looked = 0
+    for f in sorted(glob.glob(f"{a.readings}/p*.json")):
+        p = int(re.search(r"p(\d+)\.json", f).group(1))
+        if want is not None and p not in want:
+            continue
+        d = json.load(open(f, encoding="utf-8"))
+        if p in seen:
+            for l in d["lines"]:
+                c = corrected_line2(l, a1.get((p, int(l["line"]))), a2.get((p, int(l["line"]))), cal)
+                if c is not None:
+                    l["corrected"] = c
+                    n_lines += 1; n_looked += c["looked"]
+            d["corrector"] = dict(text_pass=a.stage1, image_pass=a.stage2, calibration=os.path.relpath(a.cal, ROOT) if a.cal.startswith(ROOT) else a.cal)
+            n_pages += 1
+        json.dump(d, open(f"{a.out}/p{p:03d}.json", "w", encoding="utf-8"), ensure_ascii=False)
+    print(f"{n_pages} pages with answers, {n_lines} lines carry a corrected reading, {n_looked} of them from the image pass ->", a.out)
+
+
+def fold_marks2(arm, k, stage1, stage2):
+    """marks2 of every scored line of a fold with whether the token is right: [(category, right, page)]"""
+    import cv
+    from correct import pairs
+    from htr.charset import normalize
+    L = cv.arm_lines(arm)[k][1]
+    a1, _ = load_answers(stage1)
+    a2, _ = load_answers(stage2)
+    clean = lambda t: " ".join(normalize(t).split())
+    rows = []
+    for key, r in sorted(L.items()):
+        k2 = (key[0], int(key[1]))
+        first = (r.get("lm_text") or "").split()
+        cf = r.get("confusion") or []
+        conf = [c[1] for c in cf] if len(cf) == len(first) else None
+        v1, v2 = a1.get(k2) or {}, a2.get(k2)
+        now = clean(v1.get("strict") or " ".join(first)).split()
+        decl = [(normalize(str(c.get("to") or "")).split(), c.get("kind") or "?", c.get("sure")) for c in v1.get("changes") or []]
+        fin = clean(v2["final"]).split() if v2 and (v2.get("final") or "").strip() else None
+        ref = r["text"].split()
+        out = fin if fin is not None else now
+        o2r = {j: i for i, j in pairs(ref, out) if j is not None}
+        for j, (tok, cat) in enumerate(marks2(first, conf, now, decl, fin, (v2 or {}).get("checks"))):
+            i = o2r.get(j)
+            rows.append((cat, i is not None and ref[i] == tok, key[0]))
+    return rows
+
+
+def calibrate(a):
+    """Probability that a word is right after the image pass, by where it comes from; table of all folds and a
+    leave-one-fold-out check by confidence class."""
+    folds = [int(x) for x in a.folds.split(",")]
+    data = {k: fold_marks2(a.arm, k, [a.stage1.replace("{fold}", str(k))], [a.stage2.replace("{fold}", str(k))]) for k in folds}
+
+    def table(ks):
+        t = collections.defaultdict(lambda: [0, 0])
+        for k in ks:
+            for cat, ok, _ in data[k]:
+                t[cat][0] += 1; t[cat][1] += ok
+        g = collections.defaultdict(lambda: [0, 0])          # pooled by first word of the category, as prior
+        for cat, (n, r) in t.items():
+            g[cat.split()[0]][0] += n; g[cat.split()[0]][1] += r
+        allp = sum(v[1] for v in t.values()) / max(sum(v[0] for v in t.values()), 1)
+        G = {c: (gr + 4 * allp) / (gn + 4) for c, (gn, gr) in g.items()}
+        return t, {cat: (r + 8 * G[cat.split()[0]]) / (n + 8) for cat, (n, r) in t.items()}, G, allp
+
+    t, P, G, allp = table(folds)
+    print(f"{'category':22s} {'tokens':>7s} {'right':>7s} {'smoothed':>9s}")
+    for cat in sorted(t):
+        n, r = t[cat]
+        print(f"{cat:22s} {n:7d} {100 * r / n:6.1f}% {100 * P[cat]:8.1f}%")
+    cls = lambda p: "H" if p >= 0.90 else "M" if p >= 0.60 else "L" if p >= 0.30 else "U"
+    acc = collections.defaultdict(lambda: [0, 0, 0.0])
+    for k in folds if len(folds) > 1 else []:
+        _, Pk, Gk, ak = table([x for x in folds if x != k])
+        for cat, ok, _ in data[k]:
+            p = Pk.get(cat, Gk.get(cat.split()[0], ak))
+            c = acc[cls(p)]; c[0] += 1; c[1] += ok; c[2] += p
+    if acc:
+        print("leave one fold out, by confidence class (H >= 0.90, M >= 0.60, L >= 0.30, U below):")
+    for c in "HMLU":
+        n, r, sp = acc[c]
+        if n:
+            print(f"   {c}: {n:5d} tokens, predicted {100 * sp / n:5.1f} %, right {100 * r / n:5.1f} %")
+    if a.out:
+        json.dump(dict(arm=a.arm, folds=folds, tokens=sum(v[0] for v in t.values()), overall=allp,
+                       categories={c: dict(n=t[c][0], right=t[c][1], p=round(P[c], 4)) for c in sorted(t)},
+                       kinds={c: round(v, 4) for c, v in sorted(G.items())}), open(a.out, "w"), indent=1)
+        print("written", a.out)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -160,5 +351,9 @@ if __name__ == "__main__":
     s = sub.add_parser("make"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("out"); s.add_argument("stage1", nargs="+")
     s.add_argument("--pages", required=True); s.add_argument("--gallery"); s.add_argument("--per-sheet", type=int, default=5)
     s = sub.add_parser("merge"); s.add_argument("stage2"); s.add_argument("out"); s.add_argument("stage1", nargs="+")
+    s = sub.add_parser("calibrate"); s.add_argument("arm"); s.add_argument("stage1", help="text-pass answers; {fold} is replaced"); s.add_argument("stage2", help="image-pass answers; {fold} is replaced")
+    s.add_argument("--folds", default="0,1,2"); s.add_argument("--out")
+    s = sub.add_parser("apply"); s.add_argument("readings"); s.add_argument("out"); s.add_argument("--stage1", nargs="+", required=True); s.add_argument("--stage2", nargs="+", required=True)
+    s.add_argument("--pages", default="all"); s.add_argument("--cal", default=f"{ROOT}/config/look_again_calibration.json")
     a = ap.parse_args()
-    {"gallery": gallery, "make": make, "merge": merge}[a.cmd](a)
+    {"gallery": gallery, "make": make, "merge": merge, "calibrate": calibrate, "apply": apply}[a.cmd](a)

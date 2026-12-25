@@ -1,0 +1,114 @@
+{
+ "note": "Probability that a word is right after the image pass, by where it comes from (scripts/look_again.py calibrate). Origin: K+ the recogniser's word with posterior 95+, K- with lower posterior, C changed by the text pass; then what the image reader did with it; 'image ..' = changed by the image reader, by its stated certainty. Fitted on fold readings of arm a1_lmb, folds 0-2, Opus text pass (config/corrector.md) and Opus image pass (config/look_again.md). Leave-one-fold-out: class H 95.3 % predicted / 94.8 % right (1,814 tokens), M 80.3 / 80.0 (1,343), L 57.0 / 38.3 (47 tokens).",
+ "arm": "a1_lmb",
+ "folds": [
+  0,
+  1,
+  2
+ ],
+ "tokens": 3211,
+ "overall": 0.8766739333540953,
+ "categories": {
+  "C | confirmed 85+": {
+   "n": 292,
+   "right": 230,
+   "p": 0.7868
+  },
+  "C | confirmed <85": {
+   "n": 43,
+   "right": 29,
+   "p": 0.6873
+  },
+  "C | unchecked": {
+   "n": 50,
+   "right": 38,
+   "p": 0.7595
+  },
+  "C | unlisted": {
+   "n": 1,
+   "right": 1,
+   "p": 0.7837
+  },
+  "C | unsure": {
+   "n": 27,
+   "right": 14,
+   "p": 0.5729
+  },
+  "K+ | confirmed 85+": {
+   "n": 115,
+   "right": 103,
+   "p": 0.8989
+  },
+  "K+ | confirmed <85": {
+   "n": 15,
+   "right": 11,
+   "p": 0.8072
+  },
+  "K+ | unchecked": {
+   "n": 1444,
+   "right": 1374,
+   "p": 0.9515
+  },
+  "K+ | unlisted": {
+   "n": 315,
+   "right": 302,
+   "p": 0.9584
+  },
+  "K+ | unsure": {
+   "n": 11,
+   "right": 7,
+   "p": 0.7666
+  },
+  "K- | confirmed 85+": {
+   "n": 90,
+   "right": 70,
+   "p": 0.7821
+  },
+  "K- | confirmed <85": {
+   "n": 9,
+   "right": 5,
+   "p": 0.6852
+  },
+  "K- | unchecked": {
+   "n": 410,
+   "right": 348,
+   "p": 0.8484
+  },
+  "K- | unlisted": {
+   "n": 159,
+   "right": 135,
+   "p": 0.8482
+  },
+  "K- | unsure": {
+   "n": 12,
+   "right": 7,
+   "p": 0.6825
+  },
+  "image 70-84": {
+   "n": 53,
+   "right": 37,
+   "p": 0.6919
+  },
+  "image 85+": {
+   "n": 119,
+   "right": 89,
+   "p": 0.7418
+  },
+  "image <70": {
+   "n": 18,
+   "right": 10,
+   "p": 0.5849
+  },
+  "image ?": {
+   "n": 28,
+   "right": 5,
+   "p": 0.2835
+  }
+ },
+ "kinds": {
+  "C": 0.7566,
+  "K+": 0.9456,
+  "K-": 0.8312,
+  "image": 0.6509
+ }
+}

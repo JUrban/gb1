@@ -258,6 +258,33 @@ def test_second_pass_and_calibration_tools():
     assert wm == [("die", "kept p95+", "die"), ("mengen", "raw s75-89", "dinge"), ("sind", "kept p<50", "sind"), ("hier", "undeclared s?", None)]
 
 
+def test_two_pass_marks():
+    """scripts/look_again.py: where each token of a row comes from after the image pass, and the entry written
+    into a reading line."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    import look_again
+    first, conf = "die dinge sind hier".split(), [0.99, 0.6, 0.97, 0.5]
+    now, decl = "die mengen sind hier".split(), [(["mengen"], "raw", 80)]
+    checks = [dict(word="mengen", verdict="confirmed", sure=90), dict(word="hier", verdict="corrected", to="leer.", sure=75),
+              dict(word="sind", verdict="unsure", sure=40)]
+    m = look_again.marks2(first, conf, now, decl, "die mengen sind leer. ¤".split(), checks)
+    assert m == [("die", "K+ | unchecked"), ("mengen", "C | confirmed 85+"), ("sind", "K+ | unsure"), ("leer.", "image 70-84"), ("¤", "image ?")]
+    assert look_again.marks2(first, conf, now, decl, None, None) == [("die", "K+ | unlisted"), ("mengen", "C | unlisted"),
+                                                                    ("sind", "K+ | unlisted"), ("hier", "K- | unlisted")]
+    cell = lambda p: dict(n=10, right=5, p=p)
+    cal = dict(overall=0.8, kinds={"K+": 0.95, "K-": 0.8, "C": 0.75, "image": 0.6},
+               categories={"K+ | unchecked": cell(0.95), "C | confirmed 85+": cell(0.79), "image 70-84": cell(0.69)})
+    line = dict(line=2, lm_text=" ".join(first), confusion=[["die", 0.99, [["der", 0.01]]], ["dinge", 0.6, []], ["sind", 0.97, [["und", 0.02]]], ["hier", 0.5, []]])
+    v1 = dict(strict="die mengen sind hier", best="die mengen sind hier oben", changes=[dict(to="mengen", kind="raw", sure=80)])
+    c = look_again.corrected_line2(line, v1, dict(final="die mengen sind leer.", checks=checks), cal)
+    assert c["text"] == "die mengen sind leer." and c["looked"] and c["changed"] and "best" not in c
+    assert [(w["tok"], w["p"]) for w in c["words"]] == [("die", 0.95), ("mengen", 0.79), ("sind", 0.95), ("leer.", 0.69)]
+    assert c["words"][0]["alts"] == [["der", 0.01]] and c["words"][1]["first"] == "dinge" and c["words"][3]["first"] == "hier"
+    c = look_again.corrected_line2(line, v1, None, cal)                     # row the image reader did not list
+    assert c["text"] == "die mengen sind hier" and not c["looked"] and c["best"] == "die mengen sind hier oben"
+    assert look_again.corrected_line2(dict(line=3, lm_text=None), None, None, cal) is None
+
+
 def test_corrector_in_the_edition():
     """scripts/correct.py pages / apply and src/edition/machine.py: page files from any reading (transcribed rows
     are shown only when the reading is not blind), the corrector's answer written into a reading line, and the
