@@ -1,0 +1,216 @@
+{
+  "valid": {
+    "1": [
+      "AAA",
+      "AII",
+      "EAE",
+      "EIO"
+    ],
+    "2": [
+      "AEE",
+      "AOO",
+      "EAE",
+      "EIO"
+    ],
+    "3": [
+      "AII",
+      "EIO",
+      "IAI",
+      "OAO"
+    ],
+    "4": [
+      "AEE",
+      "EIO",
+      "IAI"
+    ]
+  },
+  "extra": {
+    "1": [
+      "AAI",
+      "EAO"
+    ],
+    "2": [
+      "AEO",
+      "EAO"
+    ],
+    "3": [
+      "AAI",
+      "EAO"
+    ],
+    "4": [
+      "AAI",
+      "AEO",
+      "EAO"
+    ]
+  },
+  "score": {
+    "none_isolated_False_1": {
+      "forced": 36,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "none_isolated_False_3": {
+      "forced": 0,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "none_given_False_1": {
+      "forced": 36,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "none_given_False_3": {
+      "forced": 0,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "none_given_True_1": {
+      "forced": 36,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "none_given_True_3": {
+      "forced": 12,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "none_unknown_False_1": {
+      "forced": 36,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "none_unknown_False_3": {
+      "forced": 0,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "none_unknown_True_1": {
+      "forced": 36,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "none_unknown_True_3": {
+      "forced": 12,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "none_next_False_1": {
+      "forced": 0,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 36
+    },
+    "none_next_False_3": {
+      "forced": 0,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 12
+    },
+    "none_next_True_1": {
+      "forced": 0,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 36
+    },
+    "none_next_True_3": {
+      "forced": 0,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 12
+    },
+    "SMP_isolated_False_1": {
+      "forced": 24,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "SMP_isolated_False_3": {
+      "forced": 0,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "SMP_given_False_1": {
+      "forced": 24,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "SMP_given_False_3": {
+      "forced": 0,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "SMP_given_True_1": {
+      "forced": 24,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "SMP_given_True_3": {
+      "forced": 0,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "SMP_unknown_False_1": {
+      "forced": 24,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "SMP_unknown_False_3": {
+      "forced": 0,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "SMP_unknown_True_1": {
+      "forced": 24,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "SMP_unknown_True_3": {
+      "forced": 0,
+      "ambiguous": 12,
+      "wrong": 0,
+      "contradiction": 0
+    },
+    "SMP_next_False_1": {
+      "forced": 0,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 36
+    },
+    "SMP_next_False_3": {
+      "forced": 0,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 12
+    },
+    "SMP_next_True_1": {
+      "forced": 0,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 36
+    },
+    "SMP_next_True_3": {
+      "forced": 0,
+      "ambiguous": 0,
+      "wrong": 0,
+      "contradiction": 12
+    }
+  }
+}
