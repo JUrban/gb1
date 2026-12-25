@@ -40,8 +40,10 @@ def select(bounds, left, right):
     )
 
 
-def dataset(census):
+def dataset(census, *, training_only=False):
     pg = metadata()
+    if training_only:
+        pg = {p: f for p, f in pg.items() if f in (0, 1)}
     doubts = {
         (w["page"], w["line"], w["k"])
         for w in json.loads((ROOT / "config/label_doubts.json").read_text())["words"]
