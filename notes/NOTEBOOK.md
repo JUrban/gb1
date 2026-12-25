@@ -2717,7 +2717,7 @@ figures are too high.
 **Exam, cheaper readers with the sheets:** Sonnet 88.9 % (unseen and decoder wrong: 90.0 %), Haiku
 56.7 % (45.0 %); Opus 94.4 % (95.0 %), Opus from text 81.1 % (82.5 %).
 
-## Where the corrector's information comes from; what is left (25 Dec, 00:50)
+## Where the corrector's information comes from; what is left (25 Dec, 00:37)
 
 **Ablation (Sonnet, fold 0, 1,076 tokens; A1 first reading 327 = 30.39 %).** Same readers, same pages,
 the page files reduced (`correct.py make --fields`), instructions adapted to what is shown.
@@ -2748,8 +2748,7 @@ the marks; A1's word stays as the alternative.
 reference words with spans from the forced alignment of the reference - an upper bound, a blind reader does
 not know the limits; CTC score of all 64,418 lexicon words on those frames, no language model.)
 True word at rank 1 / <=10 / <=100: all words 73.4 / 88.2 / 93.2 %; words the decoder got wrong (411)
-15.6 / 50.6 / 69.6 %; never-seen and wrong (171): in the lexicon 86.5 %, rank 15.6->16.4 / 48.0 /
-67.8 %. So for half of the misses the right word is not among the ten optically best even with
+15.6 / 50.6 / 69.6 %; never-seen and wrong (171): in the lexicon 86.5 %, rank 16.4 / 48.0 / 67.8 %. So for half of the misses the right word is not among the ten optically best even with
 perfect word limits: optical candidate lists are a weaker proposer than the corrector (which restores
 about half of the missed never-seen words from the raw text alone and needs no limits).
 
