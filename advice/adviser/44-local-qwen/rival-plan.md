@@ -179,3 +179,5 @@ To compare your own aggregate output after replay use
 python -B "$D/rival_eval.py" --data "$DATA" --source "$NEXT" --packet "$PACKET" --out "$PICKS" > "$PICKS/replay.log"
 sed -n '/^{$/,$p' "$PICKS/replay.log" | diff -u "$D/rival-counts.json" -
 ```
+
+[Registered follow-up with rotated images and a fresh correct-image arm](rival-control.md)

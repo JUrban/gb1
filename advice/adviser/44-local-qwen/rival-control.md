@@ -1,0 +1,47 @@
+# Did the disputed word benefit from its own handwriting?
+
+The [first paired run](rival-plan.md#result-on-16-development-pages)
+yielded 184 errors with the image, 187 with text, and 188 without
+intervention. It also raised abstention. Compare correct and unrelated
+images in a **fresh pair** of local runs on the same development rows.
+The earlier result and selection rule are known. This is a control
+on the same sample, with no independent holdout claim.
+
+## Before the control
+
+Use every one of the same 170 contests. Each of the 16 pages has at
+least two, and all 170 JPEGs have distinct digests. Sort the contests
+within page by physical row number. Offset the image by half the list
+length rounded down, wrapping around. Use the same assignment in
+both orders. Each image appears once per order in each condition. This
+preserves the distribution of image size, handwriting and page identity.
+It cannot rule out overlap in the original detector crops or related
+mathematical content elsewhere on the page. Report the row separations.
+
+Rerun the original enlarged image with a **fresh private cache** and
+interleave it with the rotated images by digest order, independent of
+any answer. Keep candidate order, prompt, context, model, projector,
+temperature, seed, reasoning limit, canvas, cutoff handling, validation
+and two-worker schedule as in the original experiment. Keep separate
+request receipts for both arms. Never send the control label or source
+row number to the reader. Both orders must still choose the rival for
+a change. Freeze and replay all 680 decisions before comparing them
+with any other answers. Keep the 97 scored rows and 545 tokens fixed.
+
+## Decision rule
+
+I expect a smaller advantage than the three-error difference against
+text. Require the fresh correct arm to save at least four errors
+against the unchanged 188, at least two against the rotated arm, and
+to beat rotation in more physical runs than it loses. Otherwise stop
+using this intervention as evidence for inspecting the target strokes.
+Report changes and paired gains against the wrong image, abstentions,
+order sensitivity, costs and discrepancies against the original image
+arm. If the correct arm reproduces fewer than 160 of the original 170
+binary editing decisions, also require a repeat on separate development
+material before attributing an effect to the image. Never select
+individual rows using the reference. Passing these criteria warrants a
+new test on another development set, with no production change yet.
+
+The GPU queue gives the independent notebook reading priority. No
+notebook material or predictions enter this study.
