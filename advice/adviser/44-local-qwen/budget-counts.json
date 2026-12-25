@@ -1,0 +1,165 @@
+{
+  "pages": [
+    30,
+    53,
+    89,
+    118
+  ],
+  "rows": 61,
+  "tokens": 420,
+  "first": 76,
+  "strict": {
+    "page": {
+      "errors": {
+        "total": 76,
+        "substitutions": 49,
+        "deletions": 24,
+        "insertions": 3
+      },
+      "formula_errors": {
+        "added": 0,
+        "removed": 2,
+        "moved": 1
+      },
+      "by_page": [
+        28,
+        21,
+        16,
+        11
+      ],
+      "vs_first": {
+        "saved": 0,
+        "helped": 10,
+        "harmed": 8,
+        "ties": 43,
+        "gross_saved": 11,
+        "gross_cost": 11
+      },
+      "vs_page": {
+        "saved": 0,
+        "helped": 0,
+        "harmed": 0,
+        "ties": 61,
+        "gross_saved": 0,
+        "gross_cost": 0
+      },
+      "inference": {
+        "calls": 17,
+        "images": 0,
+        "prompt_tokens": 81981,
+        "cached_tokens": 58008,
+        "prefill_tokens": 23973,
+        "generated_tokens": 6982,
+        "median_generation_tps": 40.64,
+        "median_seconds": 10.86
+      }
+    },
+    "b512": {
+      "errors": {
+        "total": 70,
+        "substitutions": 48,
+        "deletions": 19,
+        "insertions": 3
+      },
+      "formula_errors": {
+        "added": 0,
+        "removed": 2,
+        "moved": 1
+      },
+      "by_page": [
+        21,
+        19,
+        19,
+        11
+      ],
+      "vs_first": {
+        "saved": 6,
+        "helped": 9,
+        "harmed": 4,
+        "ties": 48,
+        "gross_saved": 10,
+        "gross_cost": 4
+      },
+      "vs_page": {
+        "saved": 6,
+        "helped": 9,
+        "harmed": 7,
+        "ties": 45,
+        "gross_saved": 13,
+        "gross_cost": 7
+      },
+      "inference": {
+        "calls": 17,
+        "images": 0,
+        "prompt_tokens": 81964,
+        "cached_tokens": 57995,
+        "prefill_tokens": 23969,
+        "generated_tokens": 13895,
+        "median_generation_tps": 32.88,
+        "median_seconds": 24.698
+      }
+    },
+    "b2048": {
+      "errors": {
+        "total": 66,
+        "substitutions": 43,
+        "deletions": 20,
+        "insertions": 3
+      },
+      "formula_errors": {
+        "added": 0,
+        "removed": 2,
+        "moved": 1
+      },
+      "by_page": [
+        21,
+        19,
+        17,
+        9
+      ],
+      "vs_first": {
+        "saved": 10,
+        "helped": 12,
+        "harmed": 4,
+        "ties": 45,
+        "gross_saved": 14,
+        "gross_cost": 4
+      },
+      "vs_page": {
+        "saved": 10,
+        "helped": 8,
+        "harmed": 3,
+        "ties": 50,
+        "gross_saved": 13,
+        "gross_cost": 3
+      },
+      "inference": {
+        "calls": 17,
+        "images": 0,
+        "prompt_tokens": 81964,
+        "cached_tokens": 73228,
+        "prefill_tokens": 8736,
+        "generated_tokens": 27605,
+        "median_generation_tps": 39.0,
+        "median_seconds": 33.358
+      }
+    }
+  },
+  "spacing": {
+    "page": {
+      "before": 76,
+      "after": 70,
+      "changed_rows": 3
+    },
+    "b512": {
+      "before": 70,
+      "after": 70,
+      "changed_rows": 0
+    },
+    "b2048": {
+      "before": 66,
+      "after": 66,
+      "changed_rows": 0
+    }
+  }
+}
