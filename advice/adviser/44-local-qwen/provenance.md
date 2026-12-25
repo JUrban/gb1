@@ -209,3 +209,38 @@ mkdir -p "$ROOT/$A"
 echo "$H  $ROOT/$A/$H" | sha256sum -c -
 python -B scripts/reader_ledger.py --root "$ROOT" --ledger "$LEDGER" verify --input-archive "$A"
 ```
+
+## Trace an experiment through the registry
+
+From a full clone, run the [lookup](reader_index.py) for a summary
+or add a run ID to see the registered parent runs in dependency
+order. It resolves every procedure at its own Git revision and
+checks the report paths, profile assignments, parent graph and
+supersession links. A hosted reader points to its protocol. A
+calculation that reuses a model's answers has its own identity.
+The result gives the profile settings, full commit, procedure path
+from the repository root and report path relative to this directory.
+
+```bash
+D=advice/adviser/44-local-qwen
+python -B "$D/reader_index.py"
+python -B "$D/reader_index.py" --run q4-1934-v1-strict
+python -B "$D/reader_index.py" --run q4-visible-v2
+```
+
+For example, the first lookup with a run ID traces the A1c
+projection, Qwen calls and supported output. The conjectural
+output is a sibling of the supported output. Both reuse those
+calls. The second traces the corrected attribution for the earlier
+visibility calculation.
+
+Optionally add `--ledger "$LEDGER"` to check the private identity
+of every initialized run and the reader digest, run and unit
+binding of each registered receipt. This reads metadata only.
+No private paths, candidate words or response objects are returned.
+A null count means that no identity is registered locally yet.
+Zero means the identity is recorded, with no receipts yet. Units
+can be batches, settings or pages, so the count alone cannot show
+completion. The local staging and smoke-test identities are
+outside the experiment registry. Use the separate ledger verifier
+to check the files themselves and the actual links between units.
