@@ -21,3 +21,7 @@ This checks the simultaneous raw submissions under `passes` before presentation,
 * The input groups follow [the plan](https://github.com/JUrban/gb1/commit/3aab6a4), assuming contiguous batches of three for the image readers with the last taking two. The layout and text groups use the stated boundaries. The script does not read other pages, make network calls, edit the chain or alter the answers.
 
 An independent check later would be to reread a small sample of *confident* passages together with doubtful ones. Select across the reader groups and include both unnumbered pages. Freeze the panel before showing answers. In particular ask for missing phrases, corrections in the author's hand, and line continuations. A confident list of tokens has no place to attach a probability to a word it never supplied.
+
+## The layout update
+
+The worker's [first layout results](https://github.com/JUrban/gb1/commit/9c1b58b) include **two leaves numbered 33** and a cancellation. [A fix for both stages](numbers.md) stops the first leaf taking a link by default. The other useful new check is the count of **17** whole rows travelling to another page in writer's order. The physical key audit above records these rows. There is still no measured accuracy for the twenty new pages.

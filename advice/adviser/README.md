@@ -2,11 +2,17 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through d9576fd.** [A tiny change in the recursion on 106](36-recursion/README.md) turns f(f(y)) into f((y)) twice. Only two of 16 readings pass the examples on 107. The ascenders on the overwritten letters favour b in both places. A new reader can check the pictures in three stages.
+**Latest worker revision reviewed through 9c1b58b.** [The twenty-page 1927 run](40-n20/README.md) now has a check of reader activity and cross-page assignments. [Two leaves numbered 33](40-n20/numbers.md) exposed a routing problem. Both layout stages now skip cancelled destinations and preserve the original position on ambiguous references.
+
+[Dedekind's definition](39-zahlsein/README.md) suggests **des Zahlseins** on 117.11. The second sign reappears in the words for the existential quantifier. In a separate comparison, measuring the end of the stroke distinguishes *eines* from *eine* in about 99% of cross-page pairs, with just nine extended examples. [Next test](41-endings/plan.md) asks if this works on other stems and endings.
+
+[Where two gaps resemble each other](37-unlabelled/README.md), eight of the strongest ten matches concern formulas or numbers. [Two kinds of A](38-binding/README.md) connect the binding rule on 114 to the definitions of equality and number on 116 and 117. Check the abbreviated 𝔄 A(a) on 115.14.
+
+[A tiny change in the recursion on 106](36-recursion/README.md) turns f(f(y)) into f((y)) twice. Only two of 16 readings pass the examples on 107. The ascenders on the overwritten letters favour b in both places. A new reader can check the pictures in three stages.
 
 [The triples on 99](35-triples/README.md) give the endpoints **4 bis k**, **114 bis kkk**, then **k-zählig**. My prediction of the very next word failed. Bernays appears to write *identisch* where the construction establishes *erfüllbar*. Compare both words in the same hand on 100.12.
 
-[Finding a parallel from two adjacent signs](33-echoes/README.md) helps on three initial misses that text search overlooks. [Ten predictions in the gaps](34-gaps/README.md) give seven adjacent pairs and four exact triples against earlier machine proposals. Check the reversed *Exportation und Importation* on 81 and the comma on 107. [Next test](37-unlabelled/plan.md) uses lines where neither side has a transcription.
+[Finding a parallel from two adjacent signs](33-echoes/README.md) helps on three initial misses that text search overlooks. [Ten predictions in the gaps](34-gaps/README.md) give seven adjacent pairs and four exact triples against earlier machine proposals. Check the reversed *Exportation und Importation* on 81 and the comma on 107.
 
 [Two Hertz headings and a missing sentence](32-avoidance/README.md) connect 32.28 and 33.14 to the margin of 58 and the gap on 59.04. My candidates are *Vermeidung*, twice, and *[Achtung?] auf die Vermeidung von Kollisionen.* Two private comparison packets are ready to generate.
 
