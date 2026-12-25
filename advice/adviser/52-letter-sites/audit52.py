@@ -14,6 +14,8 @@ class Item:
     row: int
     x: tuple
     y: tuple
+    tex: str = ""
+    holder: str = ""
 
 
 def table(lines):
@@ -43,7 +45,7 @@ def table(lines):
         a, b = [tuple(h15.fnorm(t.replace(r"\|", "|"))) for t in (x, y)]
         if len(a) < 4 or a == b:
             raise ValueError("unexpected comparison")
-        yield int(r), a, b
+        yield int(r), a, b, x.replace(r"\|", "|")
 
 
 def published():
@@ -60,7 +62,9 @@ def published():
         if page["file"] != f"p{page['page']:03}.md":
             raise ValueError("unexpected filename")
         with (folder / page["file"]).open() as f:
-            rows = [Item(page["page"], *entry) for entry in table(f)]
+            rows = [
+                Item(page["page"], *entry, holder=page["name"]) for entry in table(f)
+            ]
         if (
             len(rows) != summary["doubtful"]
             or summary["same"] + len(rows) != summary["compared"]

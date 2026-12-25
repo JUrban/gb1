@@ -1,0 +1,123 @@
+{
+  "display_before": {
+    "judges": 4,
+    "question_rows": 56,
+    "distinct_rows": 54,
+    "all": {
+      "questions": 2,
+      "shared_rows": 2,
+      "question_row_displays": 4,
+      "same_formulas": 3,
+      "first_side_sites_visible_elsewhere": 12
+    },
+    "same_folder": {
+      "questions": 2,
+      "shared_rows": 2,
+      "question_row_displays": 4,
+      "same_formulas": 3,
+      "first_side_sites_visible_elsewhere": 12
+    }
+  },
+  "packet": {
+    "inventory": {
+      "questions": 11,
+      "pages": 8,
+      "formulas": 54,
+      "sites": 77,
+      "distinct_first": 77,
+      "distinct_second": 77,
+      "by_displayed_rows": {
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 1,
+        "6": 3,
+        "9": 1
+      },
+      "by_kind": {
+        "one letter, two alphabets": 4,
+        "two German letters": 6,
+        "two other letters": 1
+      }
+    },
+    "coverage": {
+      "touched": 54,
+      "length": 4,
+      "uncovered": 0,
+      "complete_single": 47,
+      "complete_multiple": 3,
+      "complete": 50
+    }
+  },
+  "unfixed_in_packet": 1,
+  "overlap": {
+    "judges": 4,
+    "question_rows": 50,
+    "distinct_rows": 48,
+    "all": {
+      "questions": 2,
+      "shared_rows": 2,
+      "question_row_displays": 4,
+      "same_formulas": 3,
+      "first_side_sites_visible_elsewhere": 12
+    },
+    "same_folder": {
+      "questions": 2,
+      "shared_rows": 2,
+      "question_row_displays": 4,
+      "same_formulas": 3,
+      "first_side_sites_visible_elsewhere": 12
+    }
+  },
+  "other_evidence": {
+    "inventory": {
+      "questions": 9,
+      "pages": 8,
+      "formulas": 50,
+      "sites": 63,
+      "distinct_first": 63,
+      "distinct_second": 63,
+      "by_displayed_rows": {
+        "2": 1,
+        "3": 1,
+        "4": 2,
+        "5": 1,
+        "6": 3,
+        "9": 1
+      },
+      "by_kind": {
+        "one letter, two alphabets": 4,
+        "two German letters": 4,
+        "two other letters": 1
+      }
+    },
+    "coverage": {
+      "touched": 50,
+      "length": 4,
+      "uncovered": 3,
+      "complete_single": 43,
+      "complete_multiple": 0,
+      "complete": 43
+    }
+  },
+  "row_stress": {
+    "questions_passing": 5,
+    "complete_if_pooled": 32,
+    "complete_without_abstentions": [
+      25,
+      29
+    ]
+  },
+  "unordered_single_pair": {
+    "one_row": {
+      "questions": 14,
+      "formulas": 51,
+      "pages": 10
+    },
+    "three_rows": {
+      "questions": 7,
+      "formulas": 41,
+      "pages": 6
+    }
+  }
+}
