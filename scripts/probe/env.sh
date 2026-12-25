@@ -1,0 +1,2 @@
+export HIP_VISIBLE_DEVICES= CUDA_VISIBLE_DEVICES= OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENCV_FOR_THREADS_NUM=1 HTR_THREADS=1
+P=/project/rocm-venv/bin/python; D=/project/data/agents/probe; cd /project

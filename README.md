@@ -21,6 +21,10 @@ Working notes with every experiment, dead end and decision are in
 * The expert transcription covers about 70 % of the shorthand lines.  All of it
   is placed on the manuscript lines by hand (`reports/alignment.md`),
   normalized, translated and reviewed (`reports/translation_review.md`).
+* **Does another training target help?  No** (`reports/probe_targets.md`): small readers on frozen features of
+  another hand's recogniser, asked for a written-form key in place of the spelling, do not learn Bernays's hand
+  from fewer lines and name fewer of the unseen words (spelling 16 %, consonant key 11 %); what moves unseen
+  words is adapting the encoder to the hand.
 * **Where blind readers agree against the transcription** (`reports/witnesses.md`,
   `notes/transcription_doubts.md`): 35 places on 18 pages have been put to readers who were not told the
   transcription's wording; in 34 they read another word, tested each in a way its entry names ("abundant" for "evident", "Menge"

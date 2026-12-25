@@ -4266,3 +4266,41 @@ transfers (1927: 26 % errors); across hands it does not; there the trained recog
 that works (31 % with 49,000 lines of the hand), and what transfers between hands is its pre-training**
 (the diary pre-training was the largest single gain for Bernays, 24 Dec 16:52).  The other worker's
 control is answered; `scripts/eye_fh.py make --spread MODEL` builds it.
+
+## The seventh study is in: another training target does not make the reader learn from less (06:01)
+
+The probe agent (Opus; started 24 Dec 23:43; 418 small training runs on stored features; log checked: reads
+of project data and models, writes in its own folder only) answered the question I had put highest among
+the "human-like reading" ideas: if the network were asked for what is on the paper (a written-form key)
+and not for the spelling, would it learn a new hand from fewer lines and read words it never met?
+Report in the repository as `reports/probe_targets.md` (table `reports/probe_targets.tsv`, figure
+`reports/figures/probe_curves.png`, scripts `scripts/probe/`).
+
+Set-up: features of the diary recogniser, which never saw Bernays, frozen; a small head per scheme, first
+trained on 2,000 diary lines with that scheme's targets, then on 0 / 10 / 25 / 50 / 100 % of the Bernays
+lines of four folds; folds 0 and 1 scored, 1,848 words, 290 of them never in the training folds.
+
+| all training lines | r0 spelling | r1 | r2 vowels as one class | r3 consonants | r4 |
+|---|---|---|---|---|---|
+| new words named by look-up, % | 16.4 | 16.0 | 14.8 | 11.0 | 7.6 |
+| new words named with the trigram, % | 26.2 | 26.7 | 25.5 | 20.7 | 20.2 |
+| all words named with the trigram, % | 65.3 | 65.8 | 64.7 | 63.2 | 61.6 |
+
+* **No.**  The keys have fewer symbol errors and more exact keys only because their question is easier;
+  asked to name the word, none beats spelling, and the two coarse keys lose 5 to 9 points on new words
+  (intervals exclude zero).  The one gain (r2 at a quarter of the lines, +1.5 points of all words, lower
+  end +0.2) comes from words already seen and is gone with more lines.
+* **Learning curve with a foreign encoder:** about 250 Bernays lines to name 55 % of the words in context,
+  500 for 60 %, all 990 for 65 %; without any Bernays line 47 %.  New words stay at 19 to 26 % whatever the
+  number of lines while the encoder is frozen.
+* **What moves new words is the encoder:** frozen foreign encoder 25.5 %, its top three layers trained on a
+  quarter of the lines 29.3 %, the encoder that has seen the hand 39.0 % (not a controlled comparison).
+
+What I take from it.  The idea "the target is wrong" is laid down for now: no full training run on a
+written-form target.  It agrees with the three other findings of this night on where unseen words are
+lost: the dictionary step does not lose them (05:16), the image reader finds them from examples of the
+hand and not from a word list (03:27), and the recogniser improves on them when its encoder adapts to the
+hand.  So the data-efficient lever for a trained reader is cheap adaptation of the encoder to a new
+notebook (X1, queued: eleven transcribed pages of 1927 added), and for a new hand the pre-training.
+Limits as the agent states them: small heads on frozen features; 290 new-word places, so 3-4 points
+either way remain possible; all encoders learnt under a spelling target.
