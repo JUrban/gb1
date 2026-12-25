@@ -3814,3 +3814,38 @@ order, "repair nothing") both read `B v C -> {(B -> A) -> ((C -> A) -> A))}`: on
 has "C v C", four opening and five closing brackets.  On the eight formulas of 40.20, 40.24 and 41.04-41.07
 both agree with the transcription in every symbol.  The reviewer's reconstruction is what is on the paper.
 `reports/hertz_checks.md` section 2c, `notes/transcription_doubts.md`.  145,000 tokens.
+
+## Plan: a gallery from the notebook itself (written before anything is built, 04:01)
+
+**Question.**  The image-only reader reads the 1927 pages with a key cut from the other notebook (1929/30)
+and is at 25.7 %.  A quarter of the words of this lecture are not in that key.  If someone has transcribed
+part of a notebook (here 29 page blocks of 1927), what are outlines cut from those pages worth to the reader
+on the rest of the notebook?  This decides how the 78 untranscribed pages of 1927 are best read, and it
+needs no training.
+
+**Material.**  The transcription of 1927 placed on the rows by `scripts/align1927.py` (recogniser A1, no
+hand check), word crops by `scripts/bank1927.py`, gallery by `scripts/gallery1927.py`: for a spelling
+up to two crops from 1927 and the rest up to four from the 1929/30 gallery; a spelling that only 1927 has,
+up to four.  Rows with an alignment score under -1.2 per symbol give no crops.  The labels of the 1927 crops
+are automatic and unchecked; that is part of what is tested.
+
+**Test pages**: manuscript pages 13, 20, 21 and 90 (blocks 13, 20, 21, 90; 575 reference words), which no
+reader has seen and which give nothing to the gallery.  The recogniser's first reading (arm P) has
+225 errors = 39.1 % on them (harder than pages 1-10: 37.1 %).
+
+**Arms**, same reader (Claude Opus), same instructions (`config/eye.md`), same briefing and budget, two
+agents per arm (pages 13+20, pages 21+90):
+
+| arm | gallery |
+|---|---|
+| G0 | 1929/30 outlines only (the gallery of arm E: 1,166 spellings) |
+| G1 | the same plus outlines of the 1927 pages other than 13, 20, 21, 90 |
+
+**Measure**: `scripts/score1927.py --map data/ms1927/mapping_g27.json` (only the four pages are mapped, so
+a block is aligned against its own page).  **Expectations**: G0 26 to 33 %; G1 four to nine points better
+than G0.  If G1 is not better by at least three points (17 words), the 1927 gallery is not worth building
+for the readers.  Cost: about 550,000 tokens.
+
+This uses the 1927 transcription of pages 1-11 and others as material, while the planned passes on arm C
+(pages 1-10, gallery of 1929/30 only) are still to come: the two do not touch, the readers of those passes
+get the 1929/30 gallery as planned.
