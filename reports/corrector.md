@@ -94,6 +94,82 @@ one.
 For the edition this means: the corrector's change, its kind and certainty are recorded; A1's word stays
 beside it as the alternative; `ending` and `conjecture` changes are marked as not read from the ink.
 
+## Context is not the limit: rows with known text around
+
+In the manuscript the 637 untranscribed lines are not whole pages: 585 of them stand on 81 pages among
+transcribed rows.  The folds are harsher: every row of a page is the recogniser's reading.  Replay on fold 0:
+every third scored row is left to read and the other two thirds are shown with their transcription
+(`correct.py make --replay M/3`, three offsets, instructions `config/corrector_known.md`).
+
+| Sonnet, fold 0, 1,076 tokens | strict | best |
+|---|---|---|
+| no row known | 234 = 21.75 % | 219 = 20.35 % |
+| two thirds of the scored rows known | 231 = 21.47 % | 216 = 20.07 % |
+
+Rows better 13, worse 9.  Certain context on both sides of a row does not help.  What limits the text pass is
+the evidence in the raw reading of the row itself.  So the fold figures are a fair estimate for the
+untranscribed lines, and the next gain has to come from the ink.
+
+## The second pass: a reader who looks at the rows again
+
+`scripts/look_again.py`.  A second reader gets, per page, the recogniser's readings, the text pass's reading
+and guess, the row images (sheets of five labelled rows, and the single rows) and a gallery of labelled
+outlines of this hand from pages the fold model has not seen (word bank, up to four crops for each of about
+1,000 spellings).  It examines the doubtful places against the image and answers with a `final` text for
+each row it examined and a list of checks (confirmed / corrected / reverted / unsure, what it saw, how
+sure).  Instructions: `config/look_again.md`.  Developed on eight pages of fold 0 (pilot), then run once,
+unchanged, on all other pages of the three folds.
+
+| word errors | fold 0 | fold 1 | fold 2 | all (3,247 tokens, 540 lines, 70 pages) |
+|---|---|---|---|---|
+| recogniser A1 | 327 = 30.39 % | 303 = 28.11 % | 321 = 29.37 % | 951 = 29.29 % |
+| + text pass (Opus, strict) | 205 = 19.05 % | 204 = 18.92 % | 221 = 20.22 % | 630 = 19.40 % |
+| + image pass (Opus) | 155 = 14.41 % | 175 = 16.23 % | 161 = 14.73 % | **491 = 15.12 %** |
+
+Image pass against text pass: −4.28 points (page bootstrap, 95 %: −5.46 … −3.19); lines better 111, worse 17;
+pages better 48, worse 4.  Folds 1 and 2 alone, used for neither pass's development: 19.58 % → 15.48 %.
+Without page 4 (much longhand): 19.09 % → 15.04 %.  A Sonnet image reader on the pilot pages: 86 → 67 errors
+of 446 (Opus: 60).  Never-seen words right: 43 % (recogniser) → 73 % (text) → 80 % (image).
+
+Of the tokens the image pass changed, 140 became right, 17 were spoiled and 91 were wrong before and after.
+What the nine readers report, in agreement: the image decides whether a word is there at all (missing
+words, surplus words, struck-out ink, formula letters read as words), longhand (names, years, numerals),
+long technical words and short words with a sign of their own.  It does not decide endings, which the
+writer mostly leaves out, or pairs that share one sign in this hand (wird / werden, hat / haben, das / dass).
+
+## Confidence of a corrected word
+
+`correct.py calibrate` and `look_again.py calibrate` give every token of the result a category and the share
+of such tokens that were right on the folds (tables in `config/corrector_calibration.json` and
+`config/look_again_calibration.json`).  After both passes:
+
+| where the word comes from | what the image reader did | tokens | right |
+|---|---|---|---|
+| recogniser's word, posterior 95+ | row not listed, or word not checked | 1,759 | 95.3 % |
+| | confirmed, certainty 85+ | 115 | 89.6 % |
+| recogniser's word, lower posterior | not listed or not checked | 569 | 84.9 % |
+| | confirmed 85+ | 90 | 77.8 % |
+| changed by the text pass | confirmed 85+ | 292 | 78.8 % |
+| | not checked | 50 | 76.0 % |
+| | confirmed with less certainty / unsure | 43 / 27 | 67.4 / 51.9 % |
+| changed by the image reader | certainty 85+ / 70–84 / below 70 | 119 / 53 / 18 | 74.8 / 69.8 / 55.6 % |
+
+Leave-one-fold-out, in the edition's classes: H (0.90+) 1,814 tokens, predicted 95.3 %, right 94.8 %;
+M (0.60+) 1,343 tokens, predicted 80.3 %, right 80.0 %; L 47 tokens (too few to judge).  Two things follow.
+The marks are honest: a word shown without a mark is right 19 times in 20, a word in class M four times in
+five.  And a confirmation by the image reader does not make a restored word certain: a word the text pass
+changed and the image reader confirmed is right in 79 %, so no restored word reaches class H.  The gain of
+the second look is in its corrections, not in its confirmations.
+
+## Into the edition
+
+`correct.py pages READINGS DIR [--known]` writes the page files for any readings folder (with `--known` the
+transcribed rows of a page are shown as known text; refused for a blind reading).  `correct.py apply` and
+`look_again.py apply` write the result back: every line gets `corrected` = the text with, per word, its
+category, its probability and what it replaced.  `src/edition/machine.py` uses such a line for the
+proposals: class H and M plain, L as `[word?]`, U as `⟨word?⟩`; the replaced reading is listed as an
+alternative; a conjecture from sense alone is listed as *guess from sense* and is never the reading.
+
 ## What is left (Opus strict, 630 errors)
 
 Never-seen words 142 of 475 wrong (22.5 % of the errors); words seen 1–9 times 186 of 1,018 (29.5 %); seen
@@ -110,9 +186,11 @@ formula mark stands); the rest is words where the raw reading is too poor for a 
 3. One run per reader and fold. The readers are commercial language models: the stage costs money, can
    change with the provider's model versions and is not reproducible bit for bit. The answers of every run
    are archived (`reports/correct_a1_lmb_text_v1.tar.gz`).
-4. Folds 0–2 only (70 of the 119 non-test pages). The six test pages are untouched; the one test reading
-   will be made with the arm chosen here and written down beforehand.
-5. The 20-nat gate, the examples and the vote were tried on fold 0 only.
+4. Folds 0–2 only (70 of the 119 non-test pages).
+5. The 20-nat gate, the examples, the vote and the replay with known rows were tried on fold 0 only.
+6. The image reader sees row strips.  Where the strip cuts an ink line in two, or an insertion stands between
+   rows, it has to guess the row; conventions for ditto marks and struck-out words are not in its
+   instructions, and 8 of its 17 spoiled tokens are of that kind.
 
 ## Cost and how to run
 
@@ -121,11 +199,22 @@ An agent used 81,000 to 129,000 tokens for 7 to 11 pages, about 10,000 to 12,000
 credentials on this machine) a page is about 3,500 tokens of input and 1,000 to 3,000 of output including
 reasoning; at the list prices of 10 Dec 2026 (Opus 5.6: $4 / $20 per million tokens in / out; Sonnet 5.6:
 $2 / $10) that is of the order of $10 (Opus) or $5 (Sonnet) for the manuscript. These are estimates, not
-measurements.
+measurements.  The image pass used 2.32 million tokens for 75 pages as agents, about 31,000 per page, three
+times the text pass; most of it is images.
 
 ```
 scripts/correct.py make a1_lmb 0 DIR/pages                 # page files of fold 0
 #   a reader (agent or scripts/correct_api.py DIR/pages DIR/answers) writes DIR/answers/pNNN.json
 scripts/correct.py score a1_lmb 0 LABEL DIR/answers --out DIR/score.json
 scripts/correct.py changes DIR/score.json DIR/answers
+
+scripts/look_again.py gallery 0 G                          # labelled outlines from pages outside fold 0
+scripts/look_again.py make a1_lmb 0 DIR2 DIR/answers --pages 3,4,5 --gallery G
+#   an image reader writes DIR2/answers/pNNN.json
+scripts/look_again.py merge DIR2/answers DIR2/merged DIR/answers
+scripts/correct.py score a1_lmb 0 LABEL DIR2/merged
+
+scripts/correct.py pages READINGS DIR/pages --known        # any readings folder (read_pages.py), for the edition
+scripts/look_again.py make-pages READINGS DIR2 DIR/answers --pages ... --gallery G --known
+scripts/look_again.py apply READINGS OUT --stage1 DIR/answers --stage2 DIR2/answers
 ```

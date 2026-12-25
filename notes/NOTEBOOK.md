@@ -2948,7 +2948,7 @@ Not waited for: the large pre-training with written-form targets (ends about 07:
 of them gives a better recogniser later, it will be judged on the folds (3,247 tokens, four times the test
 pages); the test pages are spent with this reading.
 
-## Two agent reports on "written forms": the spelling target is not the main problem (25 Dec, 01:13)
+## Two agent reports on "written forms": the spelling target is not the main problem (25 Dec, 01:12)
 
 Both worked from the fold readings and the diary reader, trained nothing, opened no test page (tool logs
 checked; `written` used `pkill -f` on two of its own script names, against the rule to stop by process id, with
