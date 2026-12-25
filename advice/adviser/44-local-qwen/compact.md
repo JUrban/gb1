@@ -47,3 +47,40 @@ GPU trial only if one representation saves at least **15% on every
 panel**, expands no page by over 5%, fits all retry limits and
 reconstructs exactly. If both pass, prefer fewer tokens in total,
 then the shared frame. No accuracy or speed claim from prompt size.
+
+## Results on 45 input packets
+
+[Measurements](compact-counts.json) · [Code](compact.py) · [Round-trip tests](test_compact.py)
+
+**Neither format qualified.** The replacements saved more tokens
+on all three panels and never expanded a page. They reached the
+15% minimum only on the four familiar pages. Keep the original
+full options. No answer was requested for either encoding.
+
+| Panel | Original | Shared frame | Saving | Replacement | Saving |
+|---|---:|---:|---:|---:|---:|
+| Pilot | 17,113 | 15,423 | 9.9% | 13,850 | 19.1% |
+| Fold 0 | 58,695 | 55,647 | 5.2% | 52,271 | 10.9% |
+| Fold 2 | 80,953 | 76,007 | 6.1% | 70,644 | 12.7% |
+| Total | 156,761 | 147,077 | 6.2% | 136,765 | 12.8% |
+
+All 5,603 options in 623 target rows round-tripped in each encoding,
+including their original first labels. Shared frames shortened 338
+rows in characters and replacements shortened 533. Three frame pages
+grew in tokens. The largest original prompt was 4,769 tokens. The
+largest with a frame was 4,442, and with replacements 3,874. The
+different totals tell us nothing about how well a reader could
+interpret those substitutions.
+
+The tests include all 3,375 ordered triples of phrases of zero to
+three tokens over a two-word alphabet. The server client permits
+only template and tokenization requests. Repeating all measurements
+gave the same report. Use the original private choice and forward
+packet paths.
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_compact test_choice)
+python -B "$D/compact.py" --packet "$PACKET" --later "$FORWARD_PACKET" >"$PRIVATE/compact.json"
+cmp "$PRIVATE/compact.json" "$D/compact-counts.json"
+```

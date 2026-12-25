@@ -1,0 +1,86 @@
+{
+  "panels": {
+    "pilot": {
+      "pages": 4,
+      "tokens": 17113,
+      "largest": 4687,
+      "frame": {
+        "rows": 76,
+        "options": 684,
+        "changed_rows": 46,
+        "tokens": 15423,
+        "largest": 4380,
+        "saved": 1690,
+        "longer": 0,
+        "percent_saved": 9.876,
+        "qualified": false
+      },
+      "replace": {
+        "rows": 76,
+        "options": 684,
+        "changed_rows": 70,
+        "tokens": 13850,
+        "largest": 3871,
+        "saved": 3263,
+        "longer": 0,
+        "percent_saved": 19.067,
+        "qualified": true
+      }
+    },
+    "fold0": {
+      "pages": 16,
+      "tokens": 58695,
+      "largest": 4769,
+      "frame": {
+        "rows": 213,
+        "options": 1913,
+        "changed_rows": 118,
+        "tokens": 55647,
+        "largest": 4442,
+        "saved": 3048,
+        "longer": 2,
+        "percent_saved": 5.193,
+        "qualified": false
+      },
+      "replace": {
+        "rows": 213,
+        "options": 1913,
+        "changed_rows": 185,
+        "tokens": 52271,
+        "largest": 3874,
+        "saved": 6424,
+        "longer": 0,
+        "percent_saved": 10.945,
+        "qualified": false
+      }
+    },
+    "fold2": {
+      "pages": 25,
+      "tokens": 80953,
+      "largest": 4519,
+      "frame": {
+        "rows": 334,
+        "options": 3006,
+        "changed_rows": 174,
+        "tokens": 76007,
+        "largest": 4158,
+        "saved": 4946,
+        "longer": 1,
+        "percent_saved": 6.11,
+        "qualified": false
+      },
+      "replace": {
+        "rows": 334,
+        "options": 3006,
+        "changed_rows": 278,
+        "tokens": 70644,
+        "largest": 3821,
+        "saved": 10309,
+        "longer": 0,
+        "percent_saved": 12.735,
+        "qualified": false
+      }
+    }
+  },
+  "selected": null
+}

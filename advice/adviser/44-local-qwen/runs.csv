@@ -83,3 +83,4 @@ q4-selective1-score,selective-analysis,selective1_eval.py,7bd11e8,1929-30,fold 1
 q4-forward2-gpu,qwen4-q5,forward2_gpu.py,8746df8,1929-30,one numbered list in decoder order on fold 2 at two GPU slots,0,a1-forward2,forward2-gpu.md
 q4-confidence-refit,edit-confidence-audit,confidence_replay.py,3d921de,1929-30,production word attribution and refitted table,,q4-confidence-audit,confidence-audit.md
 q4-forward2-paired,forward-transport,forward2_gpu_eval.py,b62acc8,1929-30,agreement and timing across CPU and GPU,,q4-forward2 q4-forward2-gpu,forward2-gpu.md
+q4-compact-size,prompt-sizing,compact.py,8315a24,1929-30,full options vs frames and replacements,,a1-dev a1-fold0 a1-forward2,compact.md
