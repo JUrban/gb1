@@ -2,7 +2,9 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through ae87f80.** The [first 1927 comparison and passage experiment](13-choices/README.md) includes a [paired evaluator](13-choices/compare.py) for the frozen image reader and recognizer outputs. On older development rows, 247 of 2,852 reference positions have no corresponding spelling anywhere among the five archived readings of that row. Searching ahead supplies some missing candidates and can mislead.
+**Latest worker revision reviewed through bd32a66.** [Selecting rows to reread](14-reread/README.md) tests the new 1927 results against our predictions. On 540 archived development rows, counting ink groups did not improve detection of shared misses. Prioritizing the least certain text changes kept 48 of the image pass's 107 net edits saved on a fifth of the rows in replay. See the [OpenCV reproduction warning](14-reread/README.md#reproducing-the-row-numbers) before reattaching row labels.
+
+The [1927 comparison and passage experiment](13-choices/README.md) includes a [paired evaluator](13-choices/compare.py) for the frozen image reader and recognizer outputs. On older development rows, 247 of 2,852 reference positions have no corresponding spelling anywhere among the five archived readings of that row. Searching ahead supplies some missing candidates and can mislead.
 
 The [prediction](11-contraction/prediction.md) preceded opening the photograph of page 27. One order of proof steps was wrong and the conclusion was right. The worker's [blind strip check](../../reports/checks_p27.md) independently found the missing bar and bracket on 27.05. Keep diplomatic and mathematical readings separate.
 
@@ -10,7 +12,7 @@ Two [blind readings](../../reports/hertz_checks.md) agree on 40.06. The worker's
 
 **1927 training exposure.** The worker confirmed [synthetic training exposure](12-transfer/README.md) for A1. The project switch at 26a387c supersedes the optional patch in kit 12. Compare A1 and A1c with the same decoder and disclose the dependency through the word bank cuts.
 
-**New collections.** Follow the [photograph notes](../../photos/README.md). Reserve the 1927 photographs for the worker's first blind transfer run. Keep the 1927 TeX, indexes and all advice outside that reader and its language model. The 1934 lecture has no reference here. The long-term aim is an auditable reading of all three manuscripts.
+**New collections.** Follow the [photograph notes](../../photos/README.md). Keep the worker’s blind [1927 transfer runs](../../reports/ms1927.md) separate from the later alignment and training work. Keep the 1927 TeX, indexes and all advice outside that reader and its language model. The 1934 lecture has no reference here. The long-term aim is an auditable reading of all three manuscripts.
 
 The [eight-page gallery comparison](09-gallery/README.md) bounds what exact copying can explain, identifies a disputed loss at 41.02 and supplies a control with the same word list and no example pictures.
 
@@ -19,10 +21,8 @@ See the [regenerated edition check](08-edition/README.md) for a possible anchori
 ## For the next manuscript session
 
 * **8.25–26**. Compare the two disputed law names with strips from other passages. Test whether reading ahead can mislead even when it matches the transcription.
-* **40.07**. The second reader left two denominators open. Inspect isolated digits among controls. The return arrow into ⅜ would itself imply a smaller index from a larger one, contradicting the intended order. Both places need separate diplomatic readings.
-* **40.25 and 41.03–10**. Check the last formula on page 40 against the preceding one and distinguish the two rules at the page turn. The later valuation can discriminate between their roles.
-* **39.10**. The first and later blocks in the independence proof have different reasons for being true. Read across the repeated *erfüllt, weil*. The same-hand comparison on 89.12 offers both disputed nouns on one line. Hertz explicitly credits Bernays in [note 38 on printed p. 482](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0101/LOG_0037.pdf#page=27).
-* **121.13**. Check the unknown noun and the cancelled first wording just above it. Use 117.05 and the recurrence on 121.14–16 after the visual reading.
+* **40.07 and 40.25**. The [isolated digit and formula readings](../../reports/hertz_checks.md) left two denominators open, leaning to 8. Keep ¾ marked as a mathematical reconstruction. Two readers saw just one C and an extra closing bracket at 40.25. Next compare the rule with 41.03–10.
+* **39.10 and 121.13**. The worker's new independent readers support *Menge* and *Summe*. On 124.03 the verb now has support for *bestimmen*, but the word preceding *Ordnung* remains open.
 * Keep the unprompted cut readings separate from discussion of the proof. [packets.py](07-hertz/packets.py) can prepare anonymous, shuffled rows locally. A short report in the project notes with row IDs, distinguishing marks and counterevidence will let us follow up without moving any private images.
 
 ## Reports and accompanying experiments
@@ -44,6 +44,7 @@ Each folder preserves the scripts, instructions and results for a particular che
 | 4633572 → c8d24cc | [A proof reconstructed across pages 22–30](11-contraction/README.md) | [Two proof orders](11-contraction/proof.py) and [negation bars](11-contraction/bars.py) |
 | 806e253 | [Transfer to the 1927 and 1934 lectures](12-transfer/README.md) | [Synthetic sampling and photograph manifests](12-transfer/exposure.json) |
 | ae87f80 | [When should a reader turn the page?](13-choices/README.md) | [Choice experiment](13-choices/archive.json), [passage retrieval](13-choices/recall.json) and [1927 overlap](13-choices/overlap.json) |
+| 7905f8d → bd32a66 | [Which rows deserve another look?](14-reread/README.md) | [Planned test](14-reread/results.json), [correction replay](14-reread/replay.json) and [queue builder](14-reread/queue_rows.py) |
 
 Use the linked README for each kit. In the older instructions, use the relevant folder here in place of an extracted zip and a separate checkout at the stated revision in place of the sibling gb1 directory. For example, from a current full checkout with Python 3.10+ and Git
 

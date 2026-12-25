@@ -1,0 +1,618 @@
+{
+  "all": {
+    "n": 540,
+    "absent": 247,
+    "errors": 318,
+    "affected": 167,
+    "by_budget": {
+      "10%": {
+        "text": {
+          "n": 54,
+          "caught": 47,
+          "folds": [
+            16,
+            13,
+            18
+          ],
+          "errors": 74,
+          "rows_with_misses": 33,
+          "word_positions": 562
+        },
+        "ink": {
+          "n": 54,
+          "caught": 44,
+          "folds": [
+            13,
+            13,
+            18
+          ],
+          "errors": 68,
+          "rows_with_misses": 30,
+          "word_positions": 543
+        },
+        "permuted": {
+          "n": 54,
+          "caught": 44,
+          "folds": [
+            15,
+            11,
+            18
+          ],
+          "errors": 67,
+          "rows_with_misses": 32,
+          "word_positions": 544
+        },
+        "length": {
+          "n": 54,
+          "caught": 53,
+          "folds": [
+            17,
+            18,
+            18
+          ],
+          "errors": 69,
+          "rows_with_misses": 31,
+          "word_positions": 675
+        },
+        "disagreement": {
+          "n": 54,
+          "caught": 48,
+          "folds": [
+            13,
+            19,
+            16
+          ],
+          "errors": 63,
+          "rows_with_misses": 30,
+          "word_positions": 499
+        },
+        "oracle": {
+          "n": 54,
+          "caught": 126,
+          "folds": [
+            32,
+            43,
+            51
+          ],
+          "errors": 139,
+          "rows_with_misses": 54,
+          "word_positions": 440
+        },
+        "uniform_expected": 24.60181383729771
+      },
+      "20%": {
+        "text": {
+          "n": 108,
+          "caught": 87,
+          "folds": [
+            27,
+            31,
+            29
+          ],
+          "errors": 122,
+          "rows_with_misses": 57,
+          "word_positions": 1070
+        },
+        "ink": {
+          "n": 108,
+          "caught": 88,
+          "folds": [
+            21,
+            32,
+            35
+          ],
+          "errors": 128,
+          "rows_with_misses": 55,
+          "word_positions": 1064
+        },
+        "permuted": {
+          "n": 108,
+          "caught": 88,
+          "folds": [
+            26,
+            32,
+            30
+          ],
+          "errors": 123,
+          "rows_with_misses": 58,
+          "word_positions": 1048
+        },
+        "length": {
+          "n": 108,
+          "caught": 88,
+          "folds": [
+            27,
+            31,
+            30
+          ],
+          "errors": 121,
+          "rows_with_misses": 53,
+          "word_positions": 1223
+        },
+        "disagreement": {
+          "n": 108,
+          "caught": 85,
+          "folds": [
+            24,
+            40,
+            21
+          ],
+          "errors": 120,
+          "rows_with_misses": 54,
+          "word_positions": 917
+        },
+        "oracle": {
+          "n": 108,
+          "caught": 188,
+          "folds": [
+            50,
+            67,
+            71
+          ],
+          "errors": 216,
+          "rows_with_misses": 108,
+          "word_positions": 807
+        },
+        "uniform_expected": 49.42855436081243
+      },
+      "33%": {
+        "text": {
+          "n": 177,
+          "caught": 132,
+          "folds": [
+            34,
+            46,
+            52
+          ],
+          "errors": 183,
+          "rows_with_misses": 84,
+          "word_positions": 1632
+        },
+        "ink": {
+          "n": 177,
+          "caught": 131,
+          "folds": [
+            32,
+            47,
+            52
+          ],
+          "errors": 180,
+          "rows_with_misses": 85,
+          "word_positions": 1632
+        },
+        "permuted": {
+          "n": 177,
+          "caught": 137,
+          "folds": [
+            35,
+            51,
+            51
+          ],
+          "errors": 185,
+          "rows_with_misses": 88,
+          "word_positions": 1628
+        },
+        "length": {
+          "n": 177,
+          "caught": 124,
+          "folds": [
+            32,
+            45,
+            47
+          ],
+          "errors": 173,
+          "rows_with_misses": 81,
+          "word_positions": 1803
+        },
+        "disagreement": {
+          "n": 177,
+          "caught": 118,
+          "folds": [
+            31,
+            51,
+            36
+          ],
+          "errors": 167,
+          "rows_with_misses": 78,
+          "word_positions": 1359
+        },
+        "oracle": {
+          "n": 177,
+          "caught": 242,
+          "folds": [
+            63,
+            88,
+            91
+          ],
+          "errors": 279,
+          "rows_with_misses": 162,
+          "word_positions": 1307
+        },
+        "uniform_expected": 80.94950581079613
+      },
+      "50%": {
+        "text": {
+          "n": 269,
+          "caught": 171,
+          "folds": [
+            45,
+            66,
+            60
+          ],
+          "errors": 230,
+          "rows_with_misses": 115,
+          "word_positions": 2213
+        },
+        "ink": {
+          "n": 269,
+          "caught": 167,
+          "folds": [
+            49,
+            58,
+            60
+          ],
+          "errors": 223,
+          "rows_with_misses": 114,
+          "word_positions": 2228
+        },
+        "permuted": {
+          "n": 269,
+          "caught": 173,
+          "folds": [
+            47,
+            66,
+            60
+          ],
+          "errors": 229,
+          "rows_with_misses": 116,
+          "word_positions": 2163
+        },
+        "length": {
+          "n": 269,
+          "caught": 171,
+          "folds": [
+            46,
+            68,
+            57
+          ],
+          "errors": 226,
+          "rows_with_misses": 115,
+          "word_positions": 2351
+        },
+        "disagreement": {
+          "n": 269,
+          "caught": 153,
+          "folds": [
+            41,
+            63,
+            49
+          ],
+          "errors": 209,
+          "rows_with_misses": 106,
+          "word_positions": 1874
+        },
+        "oracle": {
+          "n": 269,
+          "caught": 247,
+          "folds": [
+            63,
+            93,
+            91
+          ],
+          "errors": 288,
+          "rows_with_misses": 167,
+          "word_positions": 1695
+        },
+        "uniform_expected": 122.97744107744109
+      }
+    }
+  },
+  "regular": {
+    "n": 456,
+    "absent": 223,
+    "errors": 291,
+    "affected": 160,
+    "by_budget": {
+      "10%": {
+        "text": {
+          "n": 46,
+          "caught": 40,
+          "folds": [
+            14,
+            11,
+            15
+          ],
+          "errors": 64,
+          "rows_with_misses": 29,
+          "word_positions": 491
+        },
+        "ink": {
+          "n": 46,
+          "caught": 42,
+          "folds": [
+            11,
+            13,
+            18
+          ],
+          "errors": 63,
+          "rows_with_misses": 29,
+          "word_positions": 464
+        },
+        "permuted": {
+          "n": 46,
+          "caught": 43,
+          "folds": [
+            15,
+            10,
+            18
+          ],
+          "errors": 66,
+          "rows_with_misses": 31,
+          "word_positions": 459
+        },
+        "length": {
+          "n": 46,
+          "caught": 45,
+          "folds": [
+            14,
+            15,
+            16
+          ],
+          "errors": 58,
+          "rows_with_misses": 27,
+          "word_positions": 585
+        },
+        "disagreement": {
+          "n": 46,
+          "caught": 36,
+          "folds": [
+            11,
+            11,
+            14
+          ],
+          "errors": 49,
+          "rows_with_misses": 24,
+          "word_positions": 435
+        },
+        "oracle": {
+          "n": 46,
+          "caught": 102,
+          "folds": [
+            29,
+            38,
+            35
+          ],
+          "errors": 112,
+          "rows_with_misses": 46,
+          "word_positions": 422
+        },
+        "uniform_expected": 22.518840579710144
+      },
+      "20%": {
+        "text": {
+          "n": 92,
+          "caught": 75,
+          "folds": [
+            23,
+            28,
+            24
+          ],
+          "errors": 107,
+          "rows_with_misses": 48,
+          "word_positions": 922
+        },
+        "ink": {
+          "n": 92,
+          "caught": 66,
+          "folds": [
+            20,
+            22,
+            24
+          ],
+          "errors": 97,
+          "rows_with_misses": 46,
+          "word_positions": 891
+        },
+        "permuted": {
+          "n": 92,
+          "caught": 74,
+          "folds": [
+            20,
+            29,
+            25
+          ],
+          "errors": 105,
+          "rows_with_misses": 49,
+          "word_positions": 905
+        },
+        "length": {
+          "n": 92,
+          "caught": 77,
+          "folds": [
+            23,
+            27,
+            27
+          ],
+          "errors": 101,
+          "rows_with_misses": 45,
+          "word_positions": 1074
+        },
+        "disagreement": {
+          "n": 92,
+          "caught": 71,
+          "folds": [
+            20,
+            31,
+            20
+          ],
+          "errors": 100,
+          "rows_with_misses": 46,
+          "word_positions": 802
+        },
+        "oracle": {
+          "n": 92,
+          "caught": 155,
+          "folds": [
+            45,
+            56,
+            54
+          ],
+          "errors": 179,
+          "rows_with_misses": 92,
+          "word_positions": 722
+        },
+        "uniform_expected": 45.03768115942029
+      },
+      "33%": {
+        "text": {
+          "n": 151,
+          "caught": 122,
+          "folds": [
+            32,
+            44,
+            46
+          ],
+          "errors": 171,
+          "rows_with_misses": 77,
+          "word_positions": 1440
+        },
+        "ink": {
+          "n": 151,
+          "caught": 119,
+          "folds": [
+            29,
+            43,
+            47
+          ],
+          "errors": 167,
+          "rows_with_misses": 77,
+          "word_positions": 1432
+        },
+        "permuted": {
+          "n": 151,
+          "caught": 117,
+          "folds": [
+            32,
+            42,
+            43
+          ],
+          "errors": 162,
+          "rows_with_misses": 78,
+          "word_positions": 1424
+        },
+        "length": {
+          "n": 151,
+          "caught": 109,
+          "folds": [
+            29,
+            40,
+            40
+          ],
+          "errors": 151,
+          "rows_with_misses": 69,
+          "word_positions": 1600
+        },
+        "disagreement": {
+          "n": 151,
+          "caught": 104,
+          "folds": [
+            29,
+            42,
+            33
+          ],
+          "errors": 148,
+          "rows_with_misses": 68,
+          "word_positions": 1234
+        },
+        "oracle": {
+          "n": 151,
+          "caught": 210,
+          "folds": [
+            62,
+            74,
+            74
+          ],
+          "errors": 242,
+          "rows_with_misses": 147,
+          "word_positions": 1153
+        },
+        "uniform_expected": 73.87083333333334
+      },
+      "50%": {
+        "text": {
+          "n": 228,
+          "caught": 155,
+          "folds": [
+            42,
+            54,
+            59
+          ],
+          "errors": 209,
+          "rows_with_misses": 104,
+          "word_positions": 1991
+        },
+        "ink": {
+          "n": 228,
+          "caught": 157,
+          "folds": [
+            44,
+            55,
+            58
+          ],
+          "errors": 210,
+          "rows_with_misses": 104,
+          "word_positions": 1987
+        },
+        "permuted": {
+          "n": 228,
+          "caught": 157,
+          "folds": [
+            41,
+            57,
+            59
+          ],
+          "errors": 210,
+          "rows_with_misses": 105,
+          "word_positions": 1958
+        },
+        "length": {
+          "n": 228,
+          "caught": 152,
+          "folds": [
+            39,
+            59,
+            54
+          ],
+          "errors": 207,
+          "rows_with_misses": 99,
+          "word_positions": 2139
+        },
+        "disagreement": {
+          "n": 228,
+          "caught": 129,
+          "folds": [
+            35,
+            51,
+            43
+          ],
+          "errors": 179,
+          "rows_with_misses": 92,
+          "word_positions": 1655
+        },
+        "oracle": {
+          "n": 228,
+          "caught": 223,
+          "folds": [
+            62,
+            82,
+            79
+          ],
+          "errors": 260,
+          "rows_with_misses": 160,
+          "word_positions": 1583
+        },
+        "uniform_expected": 111.5
+      }
+    }
+  }
+}
