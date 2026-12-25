@@ -1,0 +1,30 @@
+{
+  "pairs": 128,
+  "probes": 256,
+  "decisions": 512,
+  "left": 294,
+  "right": 218,
+  "correct": 460,
+  "both_right": 210,
+  "both_wrong": 6,
+  "inconsistent": 40,
+  "credit_per_method": {
+    "model": 230.0,
+    "width": 128.0,
+    "pixels": 187
+  },
+  "model_vs_baseline_by_pair": {
+    "width": {
+      "won": 114,
+      "lost": 1,
+      "tied": 13
+    },
+    "pixels": {
+      "won": 57,
+      "lost": 16,
+      "tied": 55
+    }
+  },
+  "qualified": true,
+  "tokens": 8251
+}
