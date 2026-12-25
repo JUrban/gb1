@@ -417,16 +417,16 @@ def changes(a):
         first, best, ref = r["first"].split(), r["best"].split(), r["ref"].split()
         f2r = {i: j for i, j in pairs(first, ref) if i is not None}
         b2r = {i: j for i, j in pairs(best, ref) if i is not None}
-        decl = [(normalize(str(c.get("to") or "")).split(), c.get("kind") or "?", c.get("sure")) for c in v.get("changes") or []]
+        decl = [(normalize(str(c.get("to") or "")).split(), c.get("kind") or "?", c.get("sure"), normalize(str(c.get("from") or "")).split())
+                for c in v.get("changes") or []]
         for i, j in pairs(first, best):
             ft, bt = (first[i] if i is not None else None), (best[j] if j is not None else None)
             if ft == bt:
                 continue
-            kind, sure = "undeclared", None
-            for to, k, s in decl:
-                if (bt is not None and bt in to) or (bt is None and not to):
-                    kind, sure = k, s
-                    break
+            # the declaration this token belongs to: one that names the new word and the word it replaced; if
+            # none names both (the reader quoted a longer or shorter stretch), the first that names the new word
+            fit = [(k, s, ft is not None and ft in frm) for to, k, s, frm in decl if (bt is not None and bt in to) or (bt is None and not to)]
+            kind, sure = next(((k, s) for k, s, both in fit if both), fit[0][:2] if fit else ("undeclared", None))
             f_ok = i is not None and f2r.get(i) is not None and ref[f2r[i]] == ft
             b_ok = j is not None and b2r.get(j) is not None and ref[b2r[j]] == bt
             if bt is None:                       # a deletion is right if the deleted token had no partner in the reference
