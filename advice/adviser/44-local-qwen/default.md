@@ -38,3 +38,26 @@ twice as many errors removed as added, no failed requests and no
 more total tokens than the original 83,516. The original measurements
 informed the hypothesis. Even a pass calls for a fresh test on
 different pages before adoption. Keep the GPU notebook run unchanged.
+
+## Reproduction
+
+[Reader](no_default.py) · [Synthetic checks](test_no_default.py)
+
+Use the original [forward packet and server](forward2.md).
+The CPU template counted 80,803 prompt tokens over the 25 pages,
+150 fewer than before. The longest prompt uses 4,513 tokens and
+fits the 1,536-token retry in a 16,384-token slot. Both limits
+were checked for each page by comparing the actual request bytes.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_no_default test_choice)
+for mode in size read
+do
+  python -B "$D/no_default.py" "$mode" --packet "$PACKET" --out "$OMIT" || exit 1
+done
+sha256sum "$OMIT/frozen.json" > "$OMIT/answers.sha256"
+python -B "$D/no_default.py" replay --packet "$PACKET" --out "$OMIT"
+sha256sum --quiet -c "$OMIT/answers.sha256"
+```
