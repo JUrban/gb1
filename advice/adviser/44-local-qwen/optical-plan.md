@@ -1,0 +1,15 @@
+# Can the optical recogniser arbitrate between two Qwen readings?
+
+**Registered after the [continuation result](next.md), before a new optical pass.** The extra context made the language model change its mind. On a disagreement can the photograph tell us which line to keep? Use only the same frozen 16 targets of 1929/30 fold 0 and the blind A1 checkpoint for that fold. No edition material, 1927 or 1934, new reference text, reserved leaves, examples or answer-bearing context. The first reading and both corrections already used A1 output. Optical rescoring is a dependent check.
+
+## Choice between contexts
+
+For each line, compare both strict Qwen4 outputs, falling back to the original A1 + LMB text wherever an output makes no change. Keep exact agreements. For different strings compute **whole-line CTC log likelihood** under the fold 0 optical network, summing over all possible alignments, including repeated labels. Use each complete segmented line independently, default padding, no language model or length correction. Pick the higher likelihood. Break ties in favour of near and keep near if neither aligns. Apply exactly the same rule with the other image from the [H5 rotation](collation-plan.md) as a negative control for length and language preferences. Keep near outside the paired rows. Also report backing off to the A1 + LMB first reading on disagreements and the better of the two answers by row as an unattainable bound. No fitted parameters.
+
+Predict the real image saves at least **two errors versus the better fixed arm** (184) and at least two versus the rotated control, on all 97 scored rows, 545 tokens. Freeze decisions across the full projection before scoring. Report wins, losses, ties, errors and differences by the six physical runs. Recheck all frozen source hashes. Treat the outcome as a small development diagnostic even if successful. No editing of the edition or other studies.
+
+## Separate search for missing short words
+
+On the same 213 alphabetic target rows take the frozen near reading. Compare every single insertion of the 23 predeclared H5 words at every word boundary, including the two ends, with the unchanged row. Collapse identical resulting texts. Keep the highest likelihood addition only if it beats the unchanged text by at least log(10), otherwise abstain. Resolve ties by the earliest slot then vocabulary order. Abstain on a nonfinite baseline. Freeze decisions without reference access and before consulting any H5 answer. Use no new Qwen calls.
+
+**Wait for the independent H5 paired freeze before scoring insertions.** Predict at least three fewer word errors against 188, with fewer harms than improvements. Report raw proposals on scored and unscored rows, and overlap with H5 including spelling and position. The optical baseline has an advantage over Qwen in knowing this writer, and a disadvantage in reusing the recogniser whose original decoding may have dropped the word. The unchanged and Qwen-only rows remain baselines. Do not select thresholds after scoring.
