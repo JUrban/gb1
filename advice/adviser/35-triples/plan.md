@@ -1,0 +1,13 @@
+# Which word must change on page 99?
+
+The projected triple *zunächst den trivialen* in the [gap search](../34-gaps/guesses.md) looks wrong. The [machine reading of 99.12](../../../edition/pages/p099.md) has *zu den Tripeln*. The immediately following numbers suggest an argument that can predict a more important word nine rows later.
+
+I have read the working text, alignments and current machine proposals for [98](../../../edition/pages/p098.md), [99](../../../edition/pages/p099.md) and part of [100](../../../edition/pages/p100.md). I have not yet opened the page 99 photograph in this investigation. The reasoning here assumes the expression after *Beispiel* is as given on 98.09 and the untranscribed insertion excludes finite satisfiability. Test the assumptions on the photos too.
+
+**Predictions before checking.** Given witnesses u and v for each triple, enumerate by maximum and then lexicographically. If both witnesses for 111 are new and distinct, they get 2 and 3. Now there are 26 still untreated triples up through 333, starting at **112**, as in the alignments. Process all of them. At least one new name must have been issued, else the three elements form a closed set and the formula is satisfiable on three elements. At most 52 new names can have been issued.
+
+* Expect a symbolic endpoint on **99.17**, something like *1 bis n* (possibly *4 bis n* counting only the new names), where 4 ≤ n ≤ 55. On **99.18** the text already gives 114. The unknown upper endpoint should be **three copies of that same symbol** and on **99.21** the same letter again before *-zählig*. It need not literally be n.
+* The machine ends **99.21** with *identisch wäre*. I predict **erfüllbar wäre**. Stopping here would yield one satisfying interpretation on the named elements. There is no reason for the formula to be true for every interpretation. Look for agreement with *erfüllbar* on **99.17** and **99.07**, then with the nearby known examples on **100**. Compare *identisch* or *identische* separately. This is a prediction of the argument. If he actually wrote *identisch*, keep the wording and flag the mathematical discrepancy.
+* On **99.12** compare the apparent *Tripeln* with singular *Tripel* on **99.03**, plural on **99.18** and *trivialen* on 43.20. I expect the machine to win here. The order comparisons on 98.21 and the new interval on 99.18 are a strong check on what he means by Tripel. His ordering matters. In ordinary lexicographic order one never reaches 121 when enumerating all triples of positive integers.
+
+These conjectures are separate from the automatic comparison on 99.12. I know no human gold wording on these rows.
