@@ -30,6 +30,8 @@ The replacement session uses the same Astra model, assignment, private
 image packets, tools and pipeline. Its task starts at the next missing
 page and includes contextual review of all 173. The private handover
 records the session boundary and the exact set of already archived
-receipts. No first reading was replaced. Session continuity is a
-possible source of variation within the Astra arm. The two sessions
-do not provide two votes.
+receipts. Another interruption after 162 first readings (99 of 1927
+and 63 of 1934) led to a third session under the same conditions,
+again with a private handover. No first reading was replaced.
+Session continuity is a possible source of variation within the
+Astra arm. Count a page once regardless of session boundaries.

@@ -142,3 +142,33 @@ and track other loads and disk reads in both conditions.
 ```bash
 python -B "$D/throughput.py" "$PRIVATE/server.log" --start 23050 --width 120 --end 23650
 ```
+
+## Did the recovery last?
+
+[90-minute series](sustained-90min.json) · [Calculation](sustained.py) · [Checks](test_sustained.py)
+
+Over 90 minutes from approximately 21:14:09 UTC the two slots together
+produced **81.36 observed tokens per wall second**. The slowest of the
+18 consecutive five-minute windows was 64.92 and the fastest 90.87.
+Coverage was 85.94% of two slots and the rate per covered slot-second
+was 47.34. This extends the ten-minute check above on the same run.
+
+The independent machine series contained 1,080 samples spanning
+5,398 seconds. GPU busy had median 83% (range 31–89). The holder
+stayed at 15,341,780 KiB. Reads attributed to the GPU server increased
+by 124 KiB, all within the first ten minutes. The CPU queue changed
+tasks and restarted its own server in this period. The recovery held
+under that changing load. These measurements do not isolate the effect
+of locking memory or establish a rate for another model or task.
+
+Use the elapsed server clock for generation and Unix seconds for the
+separately sampled machine counters. The two clocks are approximately
+aligned. Each hardware sample needs the four columns in `FIELDS`.
+The check rejects missing endpoints or gaps longer than six seconds,
+counter resets and invalid samples in the interval.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_sustained test_throughput)
+python -B "$D/sustained.py" "$PRIVATE/server.log" "$PRIVATE/machine.csv" \
+    --offset 23050 --utc 1798233249 --duration 5400
+```
