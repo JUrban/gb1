@@ -15,12 +15,28 @@ sys.path.insert(0, f"{ROOT}/scripts")
 
 
 def load(d, page):
-    """{row: (text, sure, doubt)} of one page from an eye answer folder or a readings folder."""
+    """{row: (text, sure, doubt, extra lines)} of one page from an eye answer folder or a readings folder.
+    For a recogniser's reading the extra lines are its letters before the dictionary and the words it is
+    less sure of (posterior below 0.7) with their best alternative."""
     f = f"{d}/p{page:03d}.json"
     j = json.load(open(f, encoding="utf-8"))
     if "rows" in j:
-        return {int(k): ((v.get("reading") or "").strip(), v.get("sure"), v.get("doubt") or []) for k, v in j["rows"].items()}
-    return {int(l["line"]): ((l.get("lm_text") or "").strip(), None, []) for l in j["lines"]}
+        return {int(k): ((v.get("reading") or "").strip(), v.get("sure"), v.get("doubt") or [], []) for k, v in j["rows"].items()}
+    out = {}
+    for l in j["lines"]:
+        t = (l.get("lm_text") or "").strip()
+        extra = []
+        if t and (l.get("greedy") or "").strip():
+            extra.append(f"letters before the dictionary: {l['greedy'].strip()}")
+        weak = [f"{w} ({q:.2f}" + (f"; or {alts[0][0]}" if alts else "") + ")" for w, q, alts in (l.get("confusion") or []) if q < 0.7 and w.strip("¤ ().,:;")]
+        if weak:
+            extra.append("less sure of: " + ", ".join(weak))
+        out[int(l["line"])] = (t, None, [], extra)
+    return out
+
+
+def is_network(d, page):
+    return "rows" not in json.load(open(f"{d}/p{page:03d}.json", encoding="utf-8"))
 
 
 def main():
@@ -42,13 +58,19 @@ def main():
         A, B = load(a.a, p), load(a.b, p)
         if p in swap:
             A, B = B, A
+        da, db = (a.b, a.a) if p in swap else (a.a, a.b)
         out = [f"PAGE {p:03d}", ""]
+        for name, d in (("A", da), ("B", db)):
+            if is_network(d, p):
+                out += [f"{name} is the reading of the trained network on this page: it never leaves a gap, and a word it does not know",
+                        "comes out as a similar frequent word; its letters before the dictionary are given under its reading.", ""]
         for li in sorted(set(A) | set(B)):
             out.append(f"row {li:02d}")
             for name, R in (("A", A), ("B", B)):
-                t, sure, doubt = R.get(li, ("", None, []))
+                t, sure, doubt, more = R.get(li, ("", None, [], []))
                 extra = ([f"sure {sure}"] if sure is not None else []) + ([f"doubtful: {', '.join(map(str, doubt))}"] if doubt else [])
                 out.append(f"  {name} : {t if t else '(nothing)'}" + (f"      [{'; '.join(extra)}]" if extra else ""))
+                out += [f"      {name} {m}" for m in more]
             out.append("")
         open(f"{a.out}/pages/p{p:03d}.txt", "w", encoding="utf-8").write("\n".join(out))
     eye_md = open(f"{ROOT}/config/eye.md", encoding="utf-8").read()

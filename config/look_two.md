@@ -21,6 +21,11 @@ images of this folder and to write or check your answer files; keep crops in `wo
   reader gave the row and the words each marked as doubtful.  The two readers sometimes assign ink at the
   edge of a strip to different rows: a word that A has at the end of one row B may have at the start of the
   next.  That is not a disagreement about the word; give it to the row whose strip shows it in the middle.
+  Where one of the two is the trained network, the head of the page file says so, and under its reading stand
+  the letters it saw before its dictionary was applied (a string like `höer` where the reading has `gegen`
+  means: the ink gave it h-ö-r, the dictionary had no such word) and the words it was less sure of, with
+  its next choice.  The network is good at frequent words and never tires; it cannot read a word it has not
+  met and puts a known one in its place.
 - `sheets/pNNN_rowsAA-BB.jpg`: the row images of a page, five to a sheet, each with its row number in red at the
   left.  A strip is cut generously: ink of the row above or below can intrude at its upper or lower edge; the row
   meant runs through the middle of the strip.  Consecutive rows usually continue one another; some rows are

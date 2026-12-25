@@ -3991,3 +3991,21 @@ A place counts as read if both readers give the same word independently and the 
 level of an image-only reading (about 80 % of the words).  Expectation: 121.13's open outline named alike
 by both with probability one half; 124.03 "Schnitt" confirmed; 120.13 open.  Whatever comes out is
 recorded; nothing changes in the transcription.
+
+## Plan (exploratory, added after the first figures): one image reading + the recogniser, settled by a second look (04:37; before arm C exists)
+
+Not part of the pre-registered plan and labelled so wherever it is reported.  The second look with two
+image readings missed 13.0 % of the reference words at about 235,000 tokens a page.  A second image reading
+costs 80,000 tokens; the recogniser's reading costs nothing and errs differently (on pages 1-5 one of the
+two was right on 86 % of the words).  So: second look (`scripts/eye2.py`, extended: a network's reading
+is shown with its letters before the dictionary and its weak words, and named as the network's) with
+A = image reading, B = arm C's recogniser.
+
+1. Pages 13, 20, 21, 90 (575 words): A = reading G0, B = arm C.  Against the second look with two image
+   readings (125 errors = 21.7 %; 75 = 13.0 % not found).  **Expectation: 11 to 15 % not found**, i.e. the
+   recogniser is about as good a second witness as a second reader.
+2. Pages 1-11 (blocks 1-10, 2,209 words): A = the image readings of arm E, B = arm C.  Against the planned
+   chain on the same pages (recogniser, text pass, look-again) and against the image reading alone (16.2 %
+   not found).  **Expectation: 10 to 14 % not found, and fewer than the planned chain.**
+
+Opus readers, two pages each.  Both measures are given (errors as in the plan, reference words not found).
