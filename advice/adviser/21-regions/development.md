@@ -1,0 +1,5 @@
+# Failures on the two motivating examples
+
+First implementation after [the plan](plan.md), before running on the [seven marked pages](marks.md). I score a run by squared span and a shared pair by shared area. Center on the top and bottom of the highest scoring group that fits. The long rules elsewhere on the page dominate both stroke scores. The strokes select y 2100–2800 on 20 and 1442–2142 on 21. **Both fail.** The shared ink picks 24–724 on 20 and 188–888 on 21. One strict hit and one near miss that could crop the top edge.
+
+The heading has a shared group above a stroke. The framed note has another just below a stroke. Add a third method, a vote for each combination of a stroke and a shared pair whose boxes are within one text scale in both axes. Both boxes have to fit in the selected region for their vote to count. Give every such vote equal weight. No fallback if there are no votes. Choose the same window size and centering as before. This third method was devised after seeing both development results. Test all three unchanged on the remaining pages.
