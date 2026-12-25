@@ -8899,3 +8899,42 @@ Their `confidence-audit.md` is right on both counts.
    case; then the table refitted and the text-only figures recomputed, both versions reported.
 
 Collators: 17 of 32 packets back, logs clean.
+
+## 1934: collation done on 61 pages; H14 part B: two collators type the same formula four times in five (25 Dec 2026, 22:13)
+
+**Collation.**  32 collators (`claude-opus-5-6`; 29 packets of two pages, 3 of one), prompt and brief as in
+the rehearsal on 1929/30; **3,973,441 tokens** (65k a page), all 32 logs clean (no path outside the
+packet), 61 answer files and 32 note files.  2,570 lines written: 1,629 formula, 268 keep, 230 insert,
+162 delete, 142 replace, 102 move, 19 struck, 9 valid, 9 new.  Applied from certainty 60: **2,104**; 3 not
+applicable.  Several collators report the same three difficulties, none of them a matter of the hand:
+row frames that cut a formula in two or hold two columns, writing of a sheet lying underneath caught
+in a frame, and German capitals that the notation sheets (made from the 1927 and 1929/30 notebooks)
+do not show.  Nineteen page lists carry struck writing the reading lacked, entered as `~~…~~` inserts
+(the applying step keeps those as struck tokens).
+
+**H14, part B (registered 4989c80, pairing fixed b112893).**  Positions 46/50 and 47/51, collated by two
+collators who did not know of each other, from different photographs.
+
+| | first photograph | second photograph | both |
+|---|---|---|---|
+| formulas typed (not struck) | 64 | 62 | 126 |
+| of four or more symbols | 41 | 40 | 81 |
+| ... the same, symbol for symbol, as their partner in the other reading | 33 | 33 | **66 (81 %)** |
+
+By page: 46/50 18 of 21 and 18 of 20; 47/51 15 of 20 and 15 of 20.  The adviser's `pair_range.py` on the same
+lists: one best alignment on each page, so least = greatest = the count above; no range to report.
+Expected 55 to 75 %; it is above.  **What it bounds:** of the 81 formulas 15 have no equal partner, and at
+each such place at least one of the two readings is wrong, so at least 7.5 of 81 formulas are wrong on
+average: **9 % or more**.  It is no upper bound: both collators had the same notation sheets and the
+same model, and can agree on a wrong letter (the German capitals above are the obvious candidates).
+On 1927 and 1929/30, against the transcriptions, four formulas in five were right as the collator typed
+them; the repeat is consistent with that and cannot confirm it.
+
+**Words after collation (not independent: one editor saw both readings).**  265 and 262 words; 255 the
+same, 7 different, 3 only in the first: 10 differing places, 3.8 % (after the image pass 18, 6.8 %).
+
+**Second formula reading started:** 58 pages hold a formula of 11 or more symbols (1,037 formulas of four
+or more symbols, 609 of eleven or more); 29 packets of two pages for `claude-sonnet-5-6`, sheet
+`config/formula_reader.md`, the collators' answers not in the packets (checked: 0 answer files).  Two
+photographs of one sheet never go to the same second reader (46/47 and 50/51 are in different packets,
+as are 22 and 26).  Positions 1, 2, 3 have no long formula and get no second reading.
