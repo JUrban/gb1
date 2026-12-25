@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[Third formula reading](50-third/README.md) · Separate corrections from changes of doubt marks and track agreement at the same place.
+
 [Stage 10 letter replacements](49-letters/README.md#two-letter-decisions-can-move-each-others-addresses) · Two replacements on one formula can move the second address. Includes a synthetic reproduction and a count-only audit.
 
 [Local Qwen4 on the planted letters](44-local-qwen/h15.md) · The new comparison keeps the two candidate orders and separates typed context, ink and examples.
