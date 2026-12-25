@@ -6125,3 +6125,32 @@ pages are named and not counted as read; I do not rerun readers until I have sai
 **Product.**  Page reports from `passes apply`, and a copy for the repository under `edition/ms1927/`
 with the reading in the writer's order, struck text marked, every word with its class, and a plain
 statement on top of each page of how wrong such readings were where they could be measured.
+
+## N20, layout step done (12:53)
+
+Five Opus readers, launched 12:47, all back by 12:51: 124k, 117k, 143k, 119k, 93k tokens (596k; 29.8k a
+page against 25k this morning), 32, 29, 46, 31, 26 tool calls, every log clean (reads inside the own
+folder only).  Twenty answer files, all valid.  Over the 20 pages: 66 rows struck whole, 43 partly, 41
+places with struck ink the reading has no word for, 31 insertions, 42 pieces of another row's line, 63
+entries set apart, 5 entries unsure (not applied), 3 marks.
+
+What the record says about these pages that I did not know:
+* **Pages 29 and 30 (the two without a number in my mapping) are cancelled pages**: 19 and 17 rows struck
+  whole, the whole of page 30 crossed.  Page 29 carries a crossed number read as 33.  Their text is kept
+  as struck text and falls out of the "without struck words" reading.
+* **Links between pages, found from both ends by different readers**: page 32 (writer's 30) rows 11-20
+  "zu S. 25", and the reader of page 25 recorded a mark in row 18 calling for text from page 30; page 32
+  rows 22-26 and page 33 rows 1-3 "zu S. 28", and the reader of page 28 recorded marks to S. 30 and S. 31.
+  `passes text` resolved them by the writer's numbers (17 rows shown on another page than their own,
+  32 places where the order differs from the paper).
+* Page 31 (writer's 29) is headed "zu S. 21" and was taken as one insertion for page 21, which is not in
+  this run (read this morning): it stays in place, with a note.  If the notebook is read as a whole it
+  belongs after page 21.
+* On page 28 the photograph shows words of another sheet beside the page (14 entries set apart).
+
+A weakness of the applier seen here, not triggered: two pages carry the number 33 (the cancelled page 29
+and page 35), and a target "S. 33" would go to the first.  No entry of this run points there.  To be
+repaired before the whole notebook is read: a cancelled page must not take a link.
+
+Text pass prepared by `passes text` (instruction byte for byte this morning's): 491 rows, two Opus
+readers (pages 17-27: 223 rows; 28-38: 268 rows), launched 12:52.
