@@ -4777,3 +4777,13 @@ words (28 errors); if the transcription does not help this recipe, a noisy copy 
 ones the recogniser most needs); less than a third would say that label noise at this level undoes
 the benefit and that only confident rows should be used.  If it holds, the next step is the cheap
 version over more pages: text pass only (10,000 reader tokens a page, labels 19 % off).
+
+## X1p: the rule of 07:10 dropped before any result; order of the GPU jobs changed (07:12)
+
+The large model's fine-tuning (batch 24, about 20 GiB) was queued to start when its pre-training ends
+(about 07:45).  X1 holds 12.8 GiB of the card's 31.9; the two do not fit, and the loser could have been
+X1.  I stopped my waiting script and put the fine-tuning behind the two small trainings, which do fit
+together (2 x 12.8 GiB).  So X1p starts as soon as the pre-training is gone and runs beside X1; the
+rule "only if X1 gains 2 points" would have kept the card idle for the same hours and is dropped.
+Nothing of X1 has been read or scored at this point.  Scripts: `S/x1p_chain.sh`, `S/b1_later.sh`
+(the commands of `after_big_v6.sh`, unchanged).  Expectations as written.
