@@ -5041,3 +5041,21 @@ approximate row order, and the struck rows of page 8.
   block 10 from 90 to 45 errors.  So a record can be repaired at its broken link, and the applier's
   note "a mark calls for text from page N; no entry of that page supplies it" says where: a second
   reader needs only the two ends.
+
+## The reviewer's tracing script on both layout records (07:45)
+
+`advice/adviser/23-links/trace_links.py` (read in full first; read-only), with `--verify` on the saved
+`*_layout_layers` folders: all 107 saved files match its replay for both records.
+* Opus record: page image 11 rows 1-13 -> page image 12, 114 scored words (110 in rows of the X1p file,
+  0 in the X1 file); page image 15 rows 1-11 -> page image 12, 130 words.  Block 12: 401 reference
+  words, 465 read, 89 / 48.  Of the ordered matches, 102 come from page image 11 and 111 from page image
+  15 (minimum = maximum); without the words of page 11 the block scores 183 / 149, without those of
+  page 15 176 / 155; without the rows that stand in the X1p file 181 / 147.
+* Sonnet record: 273 / 255 as recorded (the block of page 15 goes to page 11 and stays there); with
+  the one entry of page 11 from the other record 159 / 131 (my figure of the entry above, reproduced).
+  It does not reach 89 / 48 because the Sonnet reader called its mark on page 12 "unsure", so the
+  applier puts the block at the page's end instead of at row 8.
+* His fix to the applier (a position or row listed twice in one move is used once, with a note) is in;
+  neither real record contains such a case (no note printed); scores unchanged (781 / 498).
+Both of his predictions hold (at least 70 words of block 12 from physical page 11: 114; one supplied
+entry recovers at least 75 missing words: 124).
