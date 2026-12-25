@@ -5752,3 +5752,36 @@ the first reading survive the text pass; recogniser work stays on the list and t
 complete chain is run on this reading.  322 or more: a gain of this size is absorbed by the reader;
 the image pass is run on arm C's text pass and further recogniser training is not the place to
 spend the card for this chain.  Between: undecided, said so.  Cost: about 150k reader tokens.
+
+## Result XL: most of X1's first-reading gain is absorbed by the text pass (321 against 329; 10:20)
+
+Run as planned at 10:14.  One Opus reader, 152k tokens, 22 tool calls, log clean (reads inside its
+folder only); 244 rows, 151 changed.  Page files and instruction came from `pipeline.py passes text`
+on `data/ms1927/X1_TL` (the instruction file is byte for byte the earlier arm's; rows and notes are
+the same, the notes quote X1's words).  Applied with `passes apply`; scored by `S/tlx_apply.sh`.
+
+| six blocks 12 13 14 16 20 21 (1,112 words), layout record applied | errors / not found | per block |
+|---|---|---|
+| arm C first reading | 475 / 322 | 160 67 91 40 73 44 |
+| X1 first reading | 432 / 291 | 132 62 89 32 78 39 |
+| arm C, text pass in page order (control) | 353 / 218 | 103 49 79 34 60 28 |
+| arm C, text pass in the writer's order (TL) | 329 / 207 | 91 45 78 33 60 22 |
+| **X1, text pass in the writer's order (XL)** | **321 / 197** | 90 45 73 27 60 26 |
+
+Struck words removed: 301 (TL) and 288 (XL).  As read, without the record: 548 and 538.
+
+* **Expectation (300 to 318): missed by three.  Rule: 321 lies between the two thresholds (314 and
+  322), so by the rule it is undecided**, one error from "absorbed".  In plain figures: of the 43
+  errors X1 was ahead before the text pass, 8 are left after it (10 of 31 words not found).  Repeated
+  runs of the text pass lie 2 to 6 apart, so 8 is hardly outside what two readers differ by.
+* By block the first-reading differences were -28 -5 -2 -8 +5 -5 and after the text pass are
+  -1 0 -5 -6 0 +4.  Block 12, where X1 was 28 ahead, ends level: the reader repairs from context what
+  the better recogniser had already right.
+* Consequence for where to work.  A recogniser that is two to four points better at first reading
+  is worth well under a point at the end of the text pass on these pages.  The text reader is not
+  limited by how many words the first reading has right but by the rows where raw letters and
+  alternatives carry no trace of the word (the reader's own report lists them: struck fragments,
+  margin notes, garbled rows).  So the large fine-tune (queued, free) is still read on the folds when
+  it is done, but no reader tokens go into testing recogniser variants downstream unless one of them
+  is ahead by much more than X1.  The image pass of the complete chain runs on arm C's text pass,
+  the chain that needs nothing from the notebook.
