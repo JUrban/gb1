@@ -3920,3 +3920,31 @@ Baselines: the two readings 25.9 % and 27.7 %; the better of the two per page (n
 a reading per page.  Cost of this chain per page: two readings (about 80,000 tokens each here) plus the
 second look; it is the chain with no trained recogniser, to be set against the recogniser's chain on pages
 1-10 when arm C is in.
+
+## Second look with two readings: 21.7 % (04:28)
+
+Two Opus readers (137k and 159k tokens, logs clean), 10 outlines left open on 104 rows.
+
+| pages 13, 20, 21, 90; 575 reference words | word errors | reference words not found |
+|---|---|---|
+| recogniser, first reading (arm P) | 225 = 39.1 % | 163 = 28.3 % |
+| image-only reading 1 (G0) | 149 = 25.9 % | 105 = 18.3 % |
+| image-only reading 2 (G1) | 159 = 27.7 % | 117 = 20.3 % |
+| better of the two per page | 129 = 22.4 % | |
+| **second look with both readings** | **125 = 21.7 %** | **75 = 13.0 %** |
+
+Per block 13 / 20 / 21 / 90: 31.2 / 25.6 / 18.3 / 4.9.  Expectation (18 to 23 %) met; just under the better
+reading per page.
+
+* **What it did**: of the words both readings had, it kept all 424; of those only one had, 70 of 80
+  (45 of 46 and 25 of 34); of the 71 neither had, it found 6.  So the second look is a reliable chooser
+  (it has 500 words, the two readings together 504) and adds little of its own.
+* **"Not found" against "errors".**  The measure of the plan also counts words read inside the block that
+  the transcription does not have (struck-out words, marginal notes and insertions the editors left out,
+  ink shown in two strips): 50 of the second look's 125 errors are such extra words, 44 of reading 1's
+  149.  The share of reference words not found is free of that and is given next to it from now on.  On
+  blocks 1-10 it is 27.1 % for the recogniser and 16.2 % for the image-only reader.
+* **Cost**: 74,000 tokens a page for the second look on top of two readings of about 80,000 each: a quarter
+  of a million tokens a page for 13 % missing words.  That is ten times the price of the recogniser's chain
+  on 1929/30 pages (23,000 a page).  Whether the recogniser's chain gets near it on this notebook is what
+  arm C's passes will show.
