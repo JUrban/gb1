@@ -3314,3 +3314,25 @@ edition of 23 Dec), 48 of them word for word as before; words H 1,766, M 1,489, 
 translator needs more), so the German is exported and translated by a Sonnet reader with the edition's
 guide, then imported with the structure check (`proposals.py --export-mt / --import-english`).
 
+## Edition regenerated with chain A; pushing works (25 Dec, 02:32)
+
+`bash scripts/final_sequence.sh corrected` with `MT="--import-english data/correct/a1_edition/english_sonnet.tsv"`:
+apply -> proposals (597 lines; English for all 597 from a Sonnet reader with the edition's guide, 67,000
+tokens, structure check 597/597) -> unresolved (1,317 entries: 575 lines, 28 doubtful, 604 formulas, 110 gaps)
+-> doubtful words -> 125 pages -> `check_sources.py`: 205 supplied files unchanged.  Tests 45/45.  README and
+`reports/corrector.md` (section "The edition run") updated; answers archived in
+`reports/correct_a1_edition_v1.tar.gz`.
+
+Looked at: page 12 lines 5-16 went from "es ⟨jf?⟩ den Wert wahr haben, und der ganzen unabhängig da, welche
+Sätze" to "muss jedenfalls den Wert wahr haben, und zwar ganz unabhängig davon, welche Sätze ... das steht
+aber im Widerspruch mit unserer Annahme, dass die obige Formel identisch wahr ist."  Almost no word is in
+class L or U any more (53 of 3,308).  That is what the fold calibration says about these histories, but it
+has not been checked on untranscribed rows; the report names it as a limit.  A table cell of block G broke
+on the bar in a history like `K+ | unchecked`: shown as `K+ → unchecked` now.
+
+The user asked for pushes after commits and supplied a credentials file in the project folder (ignored by
+git; the repository's local helper reads only that file).  `git push origin master` works since 02:35.
+
+Next in the direction of the user's question: the untrained reader on another hand (Faulhaber check pages
+with a gallery cut from a few other diary pages), which needs word crops for that hand first.
+
