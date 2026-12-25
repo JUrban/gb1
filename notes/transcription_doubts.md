@@ -321,3 +321,44 @@ The transcription is not changed.
 |---|---|---|---|
 | 120, row 3 | $\ldots \,\&\,(X(a)$ `\o9r` $Y(a))$ | the sign is ∨, as earlier in the row | a slip of typing for `\lor` (the source has `\o9r`) |
 | 11, row 8 | Wenn $\mathfrak S, \mathfrak T$, so $\mathfrak A$. | $\mathfrak U$ (certainty 80): bowl open at the top, hook at the left | open at the top, two down-strokes; the 𝔄 of the reference rows is closed.  One judge; not confirmed by a second blind reading |
+
+## Places where the outline alone and the transcription's own text both speak for the machine reading (H19, 25 Dec 2026, night)
+
+Status: model output, not checked by a human reader of Gabelsberger; not applied.  Fifty places were drawn at
+random from the places where the finished chain differs from this transcription in the word, on pages the
+recogniser had not seen (folds 1 and 2 of the cross-validation).  Each was put to two witnesses that share no
+input: **a judge who saw only the outline**, cut out of its row, and labelled outlines of both candidate words
+from other pages (no sentence, no row); and **a reader who saw only this transcription's rows** with the word
+left out and the two candidates unnamed.  The judge was tested on 66 places with a known answer drawn from this
+transcription alone, with pairs of the same kind in both directions: right at 55 of the 58 it decided, and at
+35 of 35 at certainty 90 or over (notebook, H19c).  Listed are the 21 places where the judge chose the machine
+reading at certainty 75 or over and the reader of the transcription's own text chose it too.  Thirteen of them
+stand further up in this file on other evidence; eight are new.  At 5 of the 50 both witnesses chose the
+transcription's word (the machine reading is wrong there), at 11 they disagree, the rest are undecided or
+below 75.  Sheets: `annotations/outline_judge/set_a`.
+
+| page | row | transcription | machine reading | outline alone | reader of the transcription's own text | above? |
+|---|---|---|---|---|---|---|
+| 1 | 5 | analogie zur theoretischen physik zum ausdruck gemacht wird. in der tat hat diese → **gemacht** | **gebracht** | 92 | 98: zum Ausdruck gebracht | yes |
+| 2 | 4 | nicht allzu freundlich gegrüsst worden. → **gegrüsst** | **begrüsst** | 82 | 93: Erfolg wird begrüsst | yes |
+| 2 | 8 | können. nun kann daraus aber schon der vergleich mit der geometrie → **daraus** | **uns** | 77 | 88: kann uns aber schon der Vergleich (lehren) | new |
+| 8 | 13 | ganz ebenso mit drei variablen zugehöriges feld die darstellende wahrheitsfunktion → **mit** | **bei** | 94 | 84: ganz ebenso bei drei Variablen | yes |
+| 8 | 25 | ableitung des einen disjunktiven gesetzes aus dem anderen. → **disjunktiven** | **distributiven** | 94 | 92: one distributive law from the other | yes |
+| 10 | 8 | sowie auch ¤ → **sowie** | **also** | 92 | 76: also auch is idiomatic, sowie auch less so | new |
+| 10 | 17 | sowie ¤ → **sowie** | **also** | 93 | 58: conclusion between formulas; weak | new |
+| 16 | 10 | notwendigkeit der dritten formel. ersetzbarkeit der drei lauter durch die eine → **notwendigkeit** | **entbehrlichkeit** | 96 | 62: fits replaceability of formulas by one | yes |
+| 17 | 7 | system von frege (s. 16) system von pr. math. → **von** | **der** | 93 | 72: der Principia Mathematica takes the article | yes |
+| 17 | 17 | implikation als grundzeichen, unser schema. darunter kommt ¤ nicht vor → **darunter** | **darin** | 85 | 72: im Schema: darin kommt nicht vor | yes |
+| 33 | 14 | vermehrung trivialer obersätze: → **vermehrung** | **vermeidung** | 90 | 72: trivial premisses are to be avoided | yes |
+| 37 | 19 | evidenten? sätzen. → **evidenten** | **inabundanten** | 90 | 60: technical term, abundant is used in the subject | yes |
+| 37 | 21 | es sei speziell bei? ¤ und ¤ ableitbar; wir ersetzen ¤ durch → **bei** | **zb** | 97 | 54: bei has no object that fits; weak | new |
+| 42 | 6 | , scheitert sich, wenn wir unsere wertung so modifizieren, dass wir → **scheitert** | **zeigt** | 85 | 95: zeigt sich, wenn wir | yes |
+| 43 | 2 | nachträge: wir speziellen beweis so angerichtet, dass → **angerichtet** | **eingerichtet** | 90 | 88: Beweis so eingerichtet, dass | yes |
+| 43 | 20 | methode man nehme alle hinterglieder der axiom??. dann hat man zunächst den trivialen satz → **axiom** | **zusammen** | 96 | 55: man nehme zusammen; der remains unexplained | yes |
+| 44 | 29 | wenn aus dem a sein das b sein forlg → **forlg** | **folgt** | 80 | 97: A is not a word | new |
+| 47 | 2 | a, e, i, o in betracht ziehen und zu suchen, ob ein richtiger schluss auskommt; auf diese  → **suchen** | **zusehen** | 92 | 66: zusehen, ob is idiomatic | new |
+| 84 | 12 | anstelle von ¤ da index 1 steht. → **da** | **der** | 86 | 87: der Index 1 steht: article and subject | yes |
+| 92 | 17 | an stelle der axiome nur solche ohne freie variablen gesetzt werden. → **nur** | **können** | 93 | 88: modal needed with gesetzt werden | new |
+| 92 | 20 | duale bezeichnung: allgemeingültigkeit, erfüllbarkeit. problem der abhängigkeit = problem  → **bezeichnung** | **beziehung** | 95 | 80: duality between validity and satisfiability is a relation | new |
+
+Both witnesses for the transcription's word (the machine reading in brackets): p. 8 row 4 nullgliedrige (eingliedrige); p. 9 row 2 hat (habe); p. 43 row 2 speziellen (zu); p. 51 row 16 erwähnung (warnung); p. 92 row 1 fall (fälle).

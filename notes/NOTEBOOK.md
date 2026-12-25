@@ -9827,3 +9827,69 @@ judge (certainty 75 or over, no sentence) and the reader inside the transcriptio
 choose the chain's word goes on a list of places of the 1929/30 transcription to be looked at again by
 a person; the list and the sheets go into the repository, the sheets without the key, so that the
 adviser's reader, which is of another make, can judge them blind.
+
+## H19c and H19d: the judge tells such pairs apart, and the transcription's own text prefers the chain's word (25 Dec 2026, 23:48)
+
+Three Opus judges on planted pairs and two text-only readers, 271,767 tokens; tool logs: outside paths
+none.  `S/h19cd_score.py`.
+
+*H19c, planted pairs* (66 places drawn from the transcription alone; the chain has the true word in the
+row at 65 of them):
+
+| the true word is | true / decoy / same or neither | of decided | at certainty 90 and over |
+|---|---|---|---|
+| the transcription's kind (t), decoy the chain's kind | 27 / 1 / 5 | 96 % | 21 of 21 |
+| the chain's kind (h), decoy the transcription's kind | 28 / 2 / 3 | 93 % | 14 of 14 |
+
+*Rule:* both over 85 %: **no preference for one word of such pairs.**  *Expected* 85 %: right, a little
+better.  The three errors: also for sowohl (62), werden for wir (45), den for einen (82): short signs.
+
+*H19d, the 50 differences as text only:*
+
+| the reader is given | chain's word | transcription's | same |
+|---|---|---|---|
+| the chain's rows | 44 | 6 | 0 |
+| the transcription's rows | 30 | 17 | 3 |
+
+*Expected* inside the transcription's rows: the transcription's word at 70 %.  **Wrong: 36 % of the
+decided.**  Its own text reads better with the chain's word at 30 places.
+
+*The two witnesses together* (one sees only ink, the other only the transcription's text; one place of
+the 50 is my pairing fault and left out):
+
+| outline judge | text: chain's word | text: transcription's | text: same |
+|---|---|---|---|
+| chain's word (39) | 28 | 10 | 1 |
+| transcription's word (6) | 1 | 5 | 0 |
+
+They go together (28 and 5 on the diagonal, 11 off it), though they share no input.  21 places have
+the outline judge at 75 or over and the text reader both for the chain's word; 5 have both for the
+transcription's.
+
+**The reversed control was never a control.**  I looked the 50 places up in
+`notes/transcription_doubts.md`: 23 of them were already there, put there by earlier checks (the
+alignment agents, the blind witnesses, the Hertz comparison, the typing errors: "forlg" for folgt is
+one of the 50).  H1's reversed control, H17's appeal to it and H18's rule all took the transcription's
+word for true at these places.  What follows:
+
+* that the judges "lean to the chain" on 1929/30 is not shown: where they chose the chain's word the
+  ink and the sense mostly do too;
+* H18's two recognisers favoured the chain's word at 41 and 37 of the 50, which I read as "no power".
+  Their controls still say they are weak (decoy preferred at 11 of 13 and 10 of 16), so nothing is
+  claimed from them, but the 50 were not evidence against them;
+* H17 stands by itself: on 1927 the text alone reproduces the judges' verdicts, so those verdicts were
+  not evidence from the ink.  That is a statement about that judge form, not about who is right.
+
+What remains of reading 2 (the judge is the chain's own eye, wrong at the same single outlines) cannot
+be excluded by anything of my make.  The sheets go into the repository without the key for the
+adviser's reader.
+
+*Next (step B of H19, now run):* the same judges on the 1927 held-back places, without the 42 places
+that differ in the ending only (an ending is often not written in this script; H11 dealt with them by
+grammar): 84 different, 16 part, 40 controls, six judges, about 390,000 tokens, counts only.
+*Expected:* controls 90 % true of decided; the chain's word at 75 to 85 % of the decided differences.
+*How it will be read:* as the share of the differences at which a sentence-free judge of the chain's
+make sees the chain's word; an estimate of the chain's error only under the assumption that this judge
+errs at a difference no more often than at a planted place (5 %), and reported with that assumption.
+If under 85 % of the decided controls are true, the cut or the gallery does not carry over to this
+notebook and no count is reported.
