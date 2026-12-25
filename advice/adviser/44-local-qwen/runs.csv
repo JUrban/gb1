@@ -49,3 +49,4 @@ q4-1934-v1,qwen4-q5,transfer_qwen.py,4958c65,1934,neutral page context with deta
 q4-1934-v1-strict,qwen4-q5,transfer_qwen.py,4958c65,1934,supported reading from the shared replies,2048,q4-1934-v1,transfer.md
 q4-1934-v1-best,qwen4-q5,transfer_qwen.py,4958c65,1934,conjectural reading from the shared replies,2048,q4-1934-v1,transfer.md
 q4-risk,beam-analysis,risk.py,bf052e0,1929-30,18 review slots and two candidate medoids,,a1-dev q4-rank-cpu q4-b2048,risk-plan.md
+q4-visible,beam-analysis,visibility.py,3ce9eec,1929-30,displayed and hidden alternatives on two experiments,,q4-b2048 q4-near q4-far,visibility.md

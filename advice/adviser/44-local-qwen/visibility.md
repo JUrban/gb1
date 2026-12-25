@@ -45,3 +45,54 @@ least five errors beyond even the best of nine on either set, preserve
 its answer as an additional option in any such study. Freeze the
 eligibility and classes before scoring. Do not select individual
 cases from the key.
+
+## What the actual prompts allowed
+
+[Program](visibility.py) · [Counts](visibility-counts.json) · [Checks](test_visibility.py)
+
+The complete-line experiment **qualifies**. Choosing perfectly among
+displayed lines would save 16, 30 and 26 errors respectively over
+strict. The proposal to include a prior strict answer as an extra choice
+did not qualify. Its largest additional contribution was four.
+
+| Clean sample | First | First 3 | First 5 | First 9 | Whole beam on text rows | Whole beam on all rows | First 9 plus strict | Strict | Strict with fallback |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Pilot, 61 rows / 420 tokens | 76 | 59 | 55 | 50 | 44 | 42 | 48 | 66 | 67 |
+| Real continuation, 97 / 545 | 201 | 177 | 169 | 158 | 146 | 145 | 156 | 188 | 192 |
+| Distant passage, same 97 / 545 | 201 | 177 | 169 | 158 | 146 | 145 | 154 | 184 | 191 |
+
+Intermediate columns are attainable minima with access to the key.
+The two rightmost columns use actual replies. The displayed limits
+include first and as many further distinct readings as available.
+The same fold 0 inputs and keys are counted twice for two conditions.
+
+| Strict answer relative to first | Pilot | Real continuation | Distant passage |
+|---|---:|---:|---:|
+| Same as first | 60 / 41 | 290 / 60 | 281 / 56 |
+| Displayed alternative | 18 / 13 | 59 / 25 | 65 / 25 |
+| Undisplayed beam member | 2 / 1 | 3 / 0 | 1 / 0 |
+| Absent from beam | 7 / 6 | 26 / 12 | 31 / 16 |
+
+Each entry counts all rows / rows with a clean key. The pilot presented
+76 of 87 as text targets. Each continuation arm presented 213 of 378.
+On the pilot the displayed alternatives account for **11 of 14**
+gross savings and cost two errors. This clears the prediction of half.
+On fold 0 the outside-beam changes saved five and cost one with the
+real continuation, saved eleven and cost four with the distant passage.
+The forced fallback on the real continuation costs four net errors,
+one short of my prediction. A quick selector still needs a direct
+comparison against free correction. Silently forcing the old answers
+into the displayed set loses useful words in all three trials.
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_visibility)
+for mode in freeze score
+do
+  python -B "$D/visibility.py" "$mode" --pilot "$RUN" --later "$NEXT" \
+      --data "$DATA" --out "$VIS" || exit 1
+  if test "$mode" = freeze
+  then sha256sum "$VIS/visibility.json" > "$VIS/answers.sha256"
+  fi
+done
+```

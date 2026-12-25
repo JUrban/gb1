@@ -1,0 +1,184 @@
+{
+  "arms": {
+    "pilot": {
+      "counts": {
+        "scored": 61,
+        "tokens": 420,
+        "strict": 66,
+        "first": 76,
+        "fallback": 67,
+        "full": 44,
+        "unrestricted": 42,
+        "union": 48,
+        "beyond_rows": 2,
+        "beyond_savings": 2,
+        "shown_1": 76,
+        "shown_3": 59,
+        "shown_5": 55,
+        "shown_9": 50
+      },
+      "classes": {
+        "first": {
+          "rows": 60,
+          "targets": 49,
+          "scored": 41,
+          "tokens": 245,
+          "helped": 0,
+          "harmed": 0,
+          "saved": 0,
+          "cost": 0,
+          "net": 0
+        },
+        "displayed": {
+          "rows": 18,
+          "targets": 18,
+          "scored": 13,
+          "tokens": 112,
+          "helped": 9,
+          "harmed": 2,
+          "saved": 11,
+          "cost": 2,
+          "net": 9
+        },
+        "hidden": {
+          "rows": 2,
+          "targets": 2,
+          "scored": 1,
+          "tokens": 11,
+          "helped": 1,
+          "harmed": 0,
+          "saved": 1,
+          "cost": 0,
+          "net": 1
+        },
+        "outside": {
+          "rows": 7,
+          "targets": 7,
+          "scored": 6,
+          "tokens": 52,
+          "helped": 2,
+          "harmed": 2,
+          "saved": 2,
+          "cost": 2,
+          "net": 0
+        }
+      }
+    },
+    "near": {
+      "counts": {
+        "scored": 97,
+        "tokens": 545,
+        "strict": 188,
+        "first": 201,
+        "fallback": 192,
+        "full": 146,
+        "unrestricted": 145,
+        "union": 156,
+        "beyond_rows": 2,
+        "beyond_savings": 2,
+        "shown_1": 201,
+        "shown_3": 177,
+        "shown_5": 169,
+        "shown_9": 158
+      },
+      "classes": {
+        "first": {
+          "rows": 290,
+          "targets": 125,
+          "scored": 60,
+          "tokens": 301,
+          "helped": 0,
+          "harmed": 0,
+          "saved": 0,
+          "cost": 0,
+          "net": 0
+        },
+        "displayed": {
+          "rows": 59,
+          "targets": 59,
+          "scored": 25,
+          "tokens": 148,
+          "helped": 11,
+          "harmed": 3,
+          "saved": 12,
+          "cost": 3,
+          "net": 9
+        },
+        "hidden": {
+          "rows": 3,
+          "targets": 3
+        },
+        "outside": {
+          "rows": 26,
+          "targets": 26,
+          "scored": 12,
+          "tokens": 96,
+          "helped": 3,
+          "harmed": 1,
+          "saved": 5,
+          "cost": 1,
+          "net": 4
+        }
+      }
+    },
+    "far": {
+      "counts": {
+        "scored": 97,
+        "tokens": 545,
+        "strict": 184,
+        "first": 201,
+        "fallback": 191,
+        "full": 146,
+        "unrestricted": 145,
+        "union": 154,
+        "beyond_rows": 4,
+        "beyond_savings": 4,
+        "shown_1": 201,
+        "shown_3": 177,
+        "shown_5": 169,
+        "shown_9": 158
+      },
+      "classes": {
+        "first": {
+          "rows": 281,
+          "targets": 116,
+          "scored": 56,
+          "tokens": 240,
+          "helped": 0,
+          "harmed": 0,
+          "saved": 0,
+          "cost": 0,
+          "net": 0
+        },
+        "displayed": {
+          "rows": 65,
+          "targets": 65,
+          "scored": 25,
+          "tokens": 154,
+          "helped": 10,
+          "harmed": 2,
+          "saved": 12,
+          "cost": 2,
+          "net": 10
+        },
+        "hidden": {
+          "rows": 1,
+          "targets": 1
+        },
+        "outside": {
+          "rows": 31,
+          "targets": 31,
+          "scored": 16,
+          "tokens": 151,
+          "helped": 7,
+          "harmed": 3,
+          "saved": 11,
+          "cost": 4,
+          "net": 7
+        }
+      }
+    }
+  },
+  "qualified": true,
+  "preserve_draft": false
+}
