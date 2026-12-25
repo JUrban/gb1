@@ -9121,3 +9121,20 @@ references for both letters has more than one decided row wrong, the stage is ru
 questions of the 1927 edition (about 0.3 million tokens) and offered for 1934 after the comparison
 freeze; otherwise it is not used and the doubt marks stay the chain's last word on those formulas.
 A judge's verdict where no key exists stays a third reading, printed as such, not a correction.
+
+## H15: the planted test as built; three changes to the registered list, made before any judge saw a row (25 Dec 2026, 22:39)
+
+`scripts/ms1927/letters.py planted` (seed fixed) built 46 rows in eight questions from 30 pages of 1929/30,
+none a test page, key apart from the judges' folders.  What the manuscript allowed differs from the
+list above in three places:
+
+* Question 1 (f / φ): φ stands alone in a formula row only three times; one such row is questioned
+  beside five rows of f, two are references.
+* Question 5 (𝔄 / 𝔘): one row of 𝔘 without 𝔄 exists; it is questioned beside four of 𝔄; one
+  reference row for 𝔘.
+* Question 7 was to be 𝔖 / S; Latin S stands on two pages only, which leaves no reference rows from
+  other pages.  It is now **𝔄 / A** (three rows each, three references each).
+
+Rows with an array environment are left out (the blanking would touch the environment's name).
+Reference rows may hold both letters; questioned rows hold one of the two.  Expectation and rule stand
+as written.  Three Opus judges start now, one folder each (questions 1, 4, 7 / 2, 5, 8 / 3, 6).
