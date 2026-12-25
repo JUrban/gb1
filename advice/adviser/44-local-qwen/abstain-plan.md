@@ -13,3 +13,19 @@ Use all three probes in a group. With each probe supply either its correct exemp
 With both positions, accept a spelling only when the model chooses the same exemplar twice. Count two explicit neither decisions separately from disagreement. Report accepted right and wrong when the correct answer is present, false accepts on absent probes, consistent abstentions, order disagreement and raw three-way decisions for each condition. The 144 probes in each condition are repeated measurements on 48 groups.
 
 I predict **at least 15 false accepts out of 144** intact absent probes even after requiring agreement. To recommend any automatic acceptance for a further trial, require at most seven false accepts when absent, at least 100 correct accepts when present and no more than seven wrong accepts when present, for intact and clipped probes separately. Otherwise a matching system must continue to be treated as a source of suggestions only. Even a pass says nothing about unseen manuscripts or the correctness of reader confidence.
+
+## Replication
+
+Start with the training gallery from [the four-page pilot](README.md) and the [pinned local server](runtime.md). Each sheet is rendered at the same scale for both candidate orders. Clip the probe by rounding one eighth of its width to the nearest pixel. The scorer reconstructs the assignments, checks every image digest and requires two reversed presentations of each alternative pair. The two conditions use 144 spellings in total. A direct check against the gallery labels found zero in common with the 256 binary-test spellings and 1,152 distinct image digests.
+
+```bash
+set -eu
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_gallery test_abstain)
+python -B "$D/abstain.py" prepare --out "$RUN"
+python -B "$D/abstain.py" read --out "$RUN"
+sha256sum "$RUN/abstain/frozen.json" > "$RUN/abstain.sha256"
+python -B "$D/abstain_score.py" --out "$RUN"
+sha256sum -c "$RUN/abstain.sha256"
+```

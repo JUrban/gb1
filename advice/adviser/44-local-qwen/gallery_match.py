@@ -42,7 +42,7 @@ def crop(gallery, name):
         return im.copy()
 
 
-def pairs(gallery, count=N):
+def candidates(gallery):
     bank = decode((gallery / "index.json").read_bytes())
     # Reject a mixed index, including any disallowed page outside the selected pairs.
     seen = set()
@@ -61,14 +61,19 @@ def pairs(gallery, count=N):
         b = next((name for name in names if page(name) != page(a)), None)
         if b:
             words.append((a, b, crop(gallery, a).width))
+    return words
+
+
+def pairs(gallery, count=N):
+    words = candidates(gallery)
     result = []
     while words and len(result) < count:
         a, b, w = words.pop(0)
-        candidates = [(abs(log(v / w)), i) for i, (c, d, v) in enumerate(words)
+        options = [(abs(log(v / w)), i) for i, (c, d, v) in enumerate(words)
                       if 8 * max(v, w) <= 9 * min(v, w) and
                       len({page(a), page(b), page(c), page(d)}) == 4]
-        if candidates:
-            _, i = min(candidates)
+        if options:
+            _, i = min(options)
             c, d, _ = words.pop(i)
             result.append(((a, b), (c, d)))
     if len(result) != count:
@@ -114,17 +119,21 @@ def prepare(gallery, dest, count=N):
 
 
 def read(dest, server, count=N):
+    read_sheets(dest, server, count * 4, PROMPT, SCHEMA)
+
+
+def read_sheets(dest, server, total, prompt, schema):
     """Read numbered sheets only. No access to gallery labels or the key."""
     sheets = dest / "sheets"
-    names = [f"{i:04d}.png" for i in range(count * 4)]
+    names = [f"{i:04d}.png" for i in range(total)]
     if sorted(p.name for p in sheets.iterdir()) != names:
         raise ValueError("Incomplete or unexpected sheets")
 
     def decide(name):
         data = (sheets / name).read_bytes()
         ask = Ask(server, dest / "requests")
-        response = ask(system=SYS, prompt=PROMPT, images=[data], schema=SCHEMA, max_tokens=48, tag=name)
-        if set(response) != {"match"} or response["match"] not in ("left", "right"):
+        response = ask(system=SYS, prompt=prompt, images=[data], schema=schema, max_tokens=48, tag=name)
+        if set(response) != {"match"} or response["match"] not in schema["properties"]["match"]["enum"]:
             raise ValueError("Bad choice")
         return dict(digest=sha256(data).hexdigest(), choice=response["match"], call=ask.calls[0])
 
