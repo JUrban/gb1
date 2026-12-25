@@ -7,6 +7,7 @@ and rows of the same manuscript where both readers typed each candidate.
     letters.py pairs LISTS [LISTS ...] [--min 3]            counts of such letter pairs (no reader, no text)
     letters.py planted OUT KEY.json [--judges 3]            the test: planted questions on 1929/30 rows, key apart
     letters.py score KEY.json FOLDER [FOLDER ...]           judges' answers against the key of the planted test
+    letters.py packet OUT KEY.json RUN:LISTS [...]          the stage: one question per letter pair and page, key apart
 
 LISTS are folders of collated token lists with the second reading (collate.py apply, then formula_check.py).
 Test pages of 1929/30 are never used.
@@ -87,9 +88,10 @@ def clean(tex, M):
 WORDS = ("\\text", "\\mbox", "\\mathrm", "\\textrm", "\\textit", "\\mathit", "\\hbox", "\\rm", "\\it", "\\bf")
 
 
-def swap(tex, sym, how):
-    """`tex` (clean LaTeX of one formula) with every place of the letter `sym` passed through `how`; the number of places.
-    Letters inside \\text{...} and the like are words and stay."""
+def swap(tex, sym, how, which=None):
+    """`tex` (clean LaTeX of one formula) with the places of the letter `sym` passed through `how`; the number of places
+    found.  `which`: only the places with these numbers (0, 1, ... in the order of writing).  Letters inside
+    \\text{...} and the like are words and stay."""
     toks = re.findall(r"\\[a-zA-Z]+|\\.|.", tex); out = []; n = 0; i = 0; wordy = []        # wordy: brace depths that hold words
     depth = 0
     while i < len(toks):
@@ -105,11 +107,12 @@ def swap(tex, sym, how):
             out.append(t); i += 1; continue
         if t in ("\\mathfrak", "\\mathcal") and i + 3 < len(toks) and toks[i + 1] == "{" and toks[i + 3] == "}":
             s = ("FR" if t == "\\mathfrak" else "SC") + toks[i + 2]
-            if s == sym: out.append(how("".join(toks[i:i + 4]))); n += 1
+            if s == sym:
+                out.append(how("".join(toks[i:i + 4])) if which is None or n in which else "".join(toks[i:i + 4])); n += 1
             else: out.append("".join(toks[i:i + 4]))
             i += 4; continue
         if not wordy and (t == sym or (t.startswith("\\") and len(t) > 2 and fnorm(t) == [sym])) and (len(t) > 1 or t.isalpha()):
-            out.append(how(t)); n += 1
+            out.append(how(t) if which is None or n in which else t); n += 1
         else:
             out.append(t)
         i += 1
@@ -252,6 +255,111 @@ def cmd_planted(argv):
     print(len(key), "planted rows in", len(PLAN), "questions; key ->", keyfile)
 
 
+def typed(tex):
+    """a reader's formula, tidied the way the key's formulas are for the planted test"""
+    s = tex.strip().strip("$").strip()
+    s = re.sub(r"\\mathfrak\s+([A-Za-z])", r"\\mathfrak{\1}", s); s = re.sub(r"\\mathcal\s+([A-Za-z])", r"\\mathcal{\1}", s)
+    return re.sub(r"\s+", " ", s)
+
+
+def disputed(a, b, u, v):
+    """numbers of the places of the letter u in the symbol list a (0, 1, ... among the u's) where b has v instead"""
+    out = set()
+    for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, a, b, autojunk=False).get_opcodes():
+        if op == "replace" and i2 - i1 == j2 - j1:
+            for d in range(i2 - i1):
+                if a[i1 + d] == u and b[j1 + d] == v: out.add(a[:i1 + d].count(u))
+    return out
+
+
+def cmd_packet(argv):
+    """Questions from collated lists: letters.py packet OUT KEY.json RUN:LISTS [RUN:LISTS ...] [--min 3] [--per-judge 3]"""
+    from PIL import Image
+    out, keyfile = argv[0], argv[1]; pairs_ = [x.split(":") for x in argv[2:] if ":" in x and not x.startswith("--")]
+    mn = int(argv[argv.index("--min") + 1]) if "--min" in argv else 3; per = int(argv[argv.index("--per-judge") + 1]) if "--per-judge" in argv else 3
+    rnd = random.Random(1516); L = {}; run_of = {}
+    for run, lists in pairs_:
+        for f in sorted(os.listdir(lists)):
+            if f.endswith(".json"):
+                L[f[:-5]] = json.load(open(f"{lists}/{f}", encoding="utf-8"))["tokens"]; run_of[f[:-5]] = run
+    order = sorted(L)
+
+    def row_tokens(name, pg, row):
+        return [t for t in L[name] if (t.get("pg") or name) == pg and t["row"] == row]
+
+    def row_typed(name, pg, row, marks):
+        """the row as the collator's reading has it; marks: {id(token): (letter, places or None, how)}"""
+        parts = []
+        for t in row_tokens(name, pg, row):
+            x = t["text"]
+            if "$" in x and id(t) in marks:
+                sym, which, how = marks[id(t)]; x = "$" + swap(typed(x), sym, how, which)[0] + "$"
+            elif "$" in x:
+                x = "$" + typed(x) + "$"
+            parts.append(f"~~{x}~~" if t.get("struck") else x)
+        return " ".join(parts)
+
+    def image(pg, row, wide):
+        run = run_of[pg]; im = Image.open(f"{run}/pages/{pg}.png").convert("L")
+        boxes = {l["line"]: l["bbox"] for l in json.load(open(f"{run}/lines/{pg}.json"))["lines"]}
+        return strips(im, boxes[row], wide) if row in boxes else []
+
+    agreed = collections.defaultdict(list)                   # letter -> [(name, token)] where both readers typed it
+    for name in order:
+        for t in L[name]:
+            x = t.get("second")
+            if x and x["same"] and not t.get("struck") and "$" in t["text"]:
+                for s_ in set(fnorm(t["text"])):
+                    if LETTER.fullmatch(s_): agreed[s_].append((name, t))
+    P, _ = scan([lists for _, lists in pairs_]); Q = []
+    for name in order:
+        for (u, v), (n, toks) in sorted(P.get(name, {}).items()):
+            if n >= mn: Q.append((name, u, v, sorted(toks)))
+    def askable(name, u, toks):
+        """a letter inside a word typed in German letters (\\mathfrak{Sol}) cannot be blanked: a question of typing, left out"""
+        return any(swap(typed(L[name][k]["text"]), u, lambda x: BOX)[1] == fnorm(L[name][k]["text"]).count(u) for k in toks)
+    left = [q for q in Q if not askable(q[0], q[1], q[3])]; Q = [q for q in Q if askable(q[0], q[1], q[3])]
+    if left: print(len(left), "pair(s) left out: the letter stands inside a word typed as one group")
+    key = []; nj = max(1, -(-len(Q) // per))
+    for qi, (name, u, v, toks) in enumerate(Q, 1):
+        jf = f"{out}/j{(qi - 1) // per + 1}"; d = f"{jf}/q{qi}"; os.makedirs(f"{d}/rows", exist_ok=True); os.makedirs(f"{d}/refs", exist_ok=True)
+        lab = dict(zip("AB", rnd.sample([u, v], 2))); marks = {}; rows_ = collections.OrderedDict()
+        for k in toks:
+            t = L[name][k]; a, b = fnorm(t["text"]), fnorm(t["second"]["text"]); w = disputed(a, b, u, v)
+            if swap(typed(t["text"]), u, lambda x: BOX)[1] == a.count(u) and w:
+                marks[id(t)] = (u, w, lambda x: BOX); rows_.setdefault((t.get("pg") or name, t["row"]), []).append((k, sorted(w)))
+        q = [f"# Question {qi}", "", f"* **A** = `{tex_of(lab['A'])}`", f"* **B** = `{tex_of(lab['B'])}`", "", "## The rows", ""]; kr = []
+        for n, ((pg, row), items) in enumerate(rows_.items(), 1):
+            ims = image(pg, row, True)
+            if not ims: continue
+            for im, s_ in zip(ims, "ab"): im.save(f"{d}/rows/x{n:02d}_{s_}.png")
+            places = sum(len(w) for _, w in items)
+            q.append(f"* **x{n:02d}** ({'one image' if len(ims) == 1 else 'two halves'}; {places} place{'s' if places != 1 else ''}): {row_typed(name, pg, row, marks)}")
+            kr.append(dict(row=f"x{n:02d}", page=pg, line=row, tokens=[dict(k=k, places=w) for k, w in items]))
+        open(f"{d}/question.md", "w", encoding="utf-8").write("\n".join(q) + "\n")
+        rf = [f"# Question {qi}: reference rows", ""]; nref = {}
+        for Lb in "AB":
+            s_ = lab[Lb]; rf += [f"## Candidate {Lb} = `{tex_of(s_)}`", ""]; pool = [(nm, t) for nm, t in agreed[s_] if nm != name and (t.get("pg") or nm) != name]
+            rnd.shuffle(pool); pool.sort(key=lambda e: -min(len(fnorm(e[1]["text"])), 6)); seen = set(); m = 0
+            for nm, t in pool:
+                pg = t.get("pg") or nm
+                if pg in seen or pg not in run_of: continue
+                ims = image(pg, t["row"], False)
+                if not ims: continue
+                seen.add(pg); m += 1; ims[0].save(f"{d}/refs/{Lb.lower()}{m}.png")
+                rf.append(f"* **{Lb.lower()}{m}**: {row_typed(nm, pg, t['row'], {id(t): (s_, None, lambda x: '⟦' + x + '⟧')})}")
+                if m == 3: break
+            if not m: rf.append("No reference rows: this letter stands nowhere in the manuscript where both readers typed it.")
+            rf.append(""); nref[Lb] = m
+        open(f"{d}/refs.md", "w", encoding="utf-8").write("\n".join(rf))
+        key.append(dict(q=qi, judge=os.path.basename(jf), page=name, collator=u, second=v, label={Lb: ("collator" if lab[Lb] == u else "second") for Lb in "AB"}, rows=kr, references=nref))
+        print(f"q{qi}: {kind(u, v)}; rows {len(kr)}, places {sum(len(w) for r in kr for w in [x['places'] for x in r['tokens']])}, references {nref['A']} / {nref['B']} -> {d}")
+    for k in range(nj):
+        if os.path.isdir(f"{out}/j{k + 1}"): open(f"{out}/j{k + 1}/BRIEF.md", "w", encoding="utf-8").write(BRIEF)
+    os.makedirs(os.path.dirname(os.path.abspath(keyfile)), exist_ok=True); json.dump(key, open(keyfile, "w", encoding="utf-8"), indent=0)
+    print(len(key), "questions in", nj, "folders; key ->", keyfile)
+
+
 def answers_of(folders):
     A = {}
     for f in folders:
@@ -298,4 +406,5 @@ if __name__ == "__main__":
     if cmd == "pairs": cmd_pairs(sys.argv[2:])
     elif cmd == "planted": cmd_planted(sys.argv[2:])
     elif cmd == "score": cmd_score(sys.argv[2:])
+    elif cmd == "packet": cmd_packet(sys.argv[2:])
     else: sys.exit(__doc__)

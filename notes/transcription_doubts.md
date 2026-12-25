@@ -310,3 +310,14 @@ transcription is not changed.
 | 118 | $\mathfrak B(A,B,C,a,e)$ | $\ldots a, b)$ | a looped letter nearer e or l than b: the transcription stands |
 | 119 | $(Ex)(A(x) \lor \overline{A(x)})$ (twice) | $(Ex)(A(x) \& \overline{A(x)})$ | plainly & in row 14 |
 
+
+### Two more, from the planted letter test (H15, 25 Dec 2026)
+
+Rows that a judge was shown with one letter blanked and two candidate letters (the key's and another); the
+judge answered "neither" and named the sign.  One judge each; I looked at the second row myself afterwards.
+The transcription is not changed.
+
+| page | transcription | the judge | the ink |
+|---|---|---|---|
+| 120, row 3 | $\ldots \,\&\,(X(a)$ `\o9r` $Y(a))$ | the sign is ∨, as earlier in the row | a slip of typing for `\lor` (the source has `\o9r`) |
+| 11, row 8 | Wenn $\mathfrak S, \mathfrak T$, so $\mathfrak A$. | $\mathfrak U$ (certainty 80): bowl open at the top, hook at the left | open at the top, two down-strokes; the 𝔄 of the reference rows is closed.  One judge; not confirmed by a second blind reading |

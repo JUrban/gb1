@@ -9138,3 +9138,46 @@ list above in three places:
 Rows with an array environment are left out (the blanking would touch the environment's name).
 Reference rows may hold both letters; questioned rows hold one of the two.  Expectation and rule stand
 as written.  Three Opus judges start now, one folder each (questions 1, 4, 7 / 2, 5, 8 / 3, 6).
+
+## H15, planted test: 44 of 44 decided rows right; the stage goes on the 1927 edition (25 Dec 2026, 22:43)
+
+Three Opus judges, 187,887 tokens (61,000 a judge; 4,100 a row), logs clean (no path outside the folders).
+
+| question | rows | decided | right | "neither" |
+|---|---|---|---|---|
+| 1 f / φ | 6 | 6 | 6 | |
+| 2 c / r | 6 | 5 | 5 | 1 |
+| 3 𝔅 / 𝔖 | 6 | 6 | 6 | |
+| 4 ℭ / 𝔈 | 6 | 6 | 6 | |
+| 5 𝔄 / 𝔘 | 5 | 5 | 5 | |
+| 6 𝔄 / 𝔎 (no reference for 𝔎) | 5 | 5 | 5 | |
+| 7 𝔄 / A | 6 | 5 | 5 | 1 |
+| 8 𝔅 / B | 6 | 6 | 6 | |
+| all | 46 | 44 | 44 | 2 |
+
+Every decided row at certainty 90 or more.  *Against the expectation:* decided 96 % (80 % expected), right
+100 % (85 to 90 %).  *Rule:* both conditions hold.
+
+The two "neither" answers are the judge reading the ink against the key.  Page 120, row 3: the key's
+"r" is the tail of a slip of typing (`\o9r` for `\lor`); the judge wrote "the sign is the disjunction
+sign, same as earlier in the row; no letter c or r there".  Page 11, row 8 ("Wenn 𝔖, 𝔗, so ☐"): key
+𝔄, judge 𝔘 at certainty 80 ("bowl open at the top ... not the closed oval of the references"); I looked
+at the row afterwards and the sign is open at the top.  Both entered in
+`notes/transcription_doubts.md`; neither counted as right or wrong.
+
+*What the test does not show.*  (1) The rows of the test are typed from the key, so everything around
+the blank is right; in use the row is a machine reading.  (2) In rows like "a b ☐ → ..." the sequence of
+letters could tell the letter without the ink.  The judges' remarks describe strokes ("stem and
+shoulder, no bowl at the foot"), and twice they went against what the typed row suggested, but the test
+cannot separate the two sources.  (3) References came from the key; in use they come from formulas on
+which two readers agree, of which about one in twenty is wrong.  (4) One judge per row: no repeat.
+
+**Use on the 1927 edition.**  `letters.py packet`: of the twelve pairs one is left out (a word that one
+reader typed in German letters as one group and the other in plain letters: a question of typing, not
+of a letter).  Eleven questions, 45 rows, 77 places, 4 judges of three questions each; for five
+questions one candidate has no reference row (it stands nowhere on other pages where both readers typed
+it), as in question 6 of the test.  The rule for taking a letter over stands as registered (four fifths
+of a question's rows for one candidate at certainty 60 or more).  Judges start now; about 0.3 million
+tokens.  What I expect: six to nine of the eleven questions settled; where the second reader's letter
+is one that it typed for three different letters of the collators (𝔏), the judges will mostly not
+choose it.
