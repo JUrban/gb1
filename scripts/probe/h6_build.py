@@ -6,7 +6,7 @@ of the row are supplied to the reader, so this is not a free transcription).  No
                                        the same target rows), OUT_key.json (the typed formulas: keep it from the readers)
 
 The assignment is fixed by the rule in the code: the twelve training pages with most German capitals in formulas,
-ranked; even ranks are targets, odd ranks the pool for the sheet; target rows alternate between the two halves in page
+ranked from 1; odd ranks are targets, even ranks the pool for the sheet; target rows alternate between the two halves in page
 and row order.  config/h6/manifest.json records the result (row ids only, no formulas)."""
 import sys, json, collections, os, re
 sys.path.insert(0, "/project/src")
