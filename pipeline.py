@@ -227,14 +227,67 @@ def stage_passes_prepare(man, out):
     return pages
 
 
+def _layout_for(out, sub):
+    """Folder of the layout record addressed to the reading OUT/SUB, or None if there is no record.  A record made on
+    another reading of the same rows is carried over (scripts/layout_pass.py carry) into OUT/passes/layout_on_SUB."""
+    import argparse as ap
+    sys.path.insert(0, os.path.join(HERE, "scripts"))
+    import layout_pass
+    src = f"{out}/passes/layout"
+    if not glob.glob(f"{src}/answers/p*.json"):
+        return None
+    made = json.load(open(f"{src}/made_from.json")) if os.path.exists(f"{src}/made_from.json") else {}
+    names = {key: name for key, name in json.load(open(f"{src}/pages.json")).items() if os.path.exists(f"{src}/answers/p{key}.json")}
+    same = made.get("sub") == sub and all(
+        os.path.exists(f"{out}/{sub}/{name}.json")
+        and made.get("rows", {}).get(name) == layout_pass.fingerprint(json.load(open(f"{out}/{sub}/{name}.json", encoding="utf-8"))["lines"])
+        for name in names.values())
+    if same:
+        return src
+    dst = f"{out}/passes/layout_on_{sub}"
+    if os.path.isdir(dst):
+        import shutil
+        shutil.rmtree(dst)
+    layout_pass.carry(ap.Namespace(run=out, out=dst, source=src, sub=sub, only=None, pages=None))
+    return dst
+
+
+def _text_answers(out):
+    """Folder with the text pass's answers page by page.  Page files in the writer's order (a layout record was there
+    when `passes text` ran) can show a row on another page than its own; those answers are sorted back first."""
+    import argparse as ap
+    d = f"{out}/passes/text"
+    if not os.path.exists(f"{d}/keys.json"):
+        return f"{d}/answers"
+    sys.path.insert(0, os.path.join(HERE, "scripts"))
+    import layout_text, shutil
+    if os.path.isdir(f"{d}_routed"):
+        shutil.rmtree(f"{d}_routed")
+    if glob.glob(f"{d}/answers/p*.json"):
+        layout_text.route(ap.Namespace(dest=d, answers=f"{d}_routed"))
+    return f"{d}_routed"
+
+
 def stage_passes_text(man, out, n_alts=8):
-    """Material for the reader of the text (config/corrector.md): OUT/passes/text/{INSTRUCTIONS.md, pages/pNNN.txt, answers/}."""
+    """Material for the reader of the text: OUT/passes/text/{INSTRUCTIONS.md, pages/pNNN.txt, answers/}.  Without a
+    layout record the rows stand in the order of the row finder (config/corrector.md).  With one (`passes layout` run
+    before, answers in OUT/passes/layout/answers) every row stands where the writer wants it read, with a note on what
+    the record knows about it (scripts/layout_text.py; config/corrector.md + config/corrector_order.md)."""
     import shutil
+    import argparse as ap
     sys.path.insert(0, os.path.join(HERE, "scripts"))
     import correct
     pages = stage_passes_prepare(man, out)
     d = f"{out}/passes/text"
     os.makedirs(f"{d}/pages", exist_ok=True); os.makedirs(f"{d}/answers", exist_ok=True)
+    lay = _layout_for(out, "readings")
+    if lay:
+        import layout_text
+        layout_text.make(ap.Namespace(run=out, layout=lay, dest=d, sub="readings", pages=",".join(str(int(k)) for k in pages), alts=n_alts))
+        print(f"  (answers go to {d}/answers/pNNN.json)")
+        return
+    if os.path.exists(f"{d}/keys.json"):
+        os.remove(f"{d}/keys.json")
     n = 0
     for k in pages:
         text, dn, _ = correct.page_file(json.load(open(f"{out}/passes/readings/p{k}.json", encoding="utf-8")), int(k), False, n_alts)
@@ -252,9 +305,9 @@ def stage_passes_look(man, out, gallery=None, per_sheet=5):
     sys.path.insert(0, os.path.join(HERE, "scripts"))
     import look_again
     pages = stage_passes_prepare(man, out)
-    t = f"{out}/passes/text/answers"
+    t = _text_answers(out)
     done = [k for k in pages if os.path.exists(f"{t}/p{k}.json")]
-    assert done, f"no answers of the text pass in {t}"
+    assert done, f"no answers of the text pass in {out}/passes/text/answers"
     if len(done) < len(pages):
         print(f"  ! text-pass answers for {len(done)} of {len(pages)} pages; the others are left out")
     look_again.build(ap.Namespace(out=f"{out}/passes/look", stage1=[t], gallery=gallery, per_sheet=per_sheet, eye=None, crops=f"{out}/passes/linecrops"),
@@ -265,8 +318,9 @@ def stage_passes_layout(man, out):
     """Material for the reader of the page layout (config/layout.md): OUT/passes/layout/{INSTRUCTIONS.md, pages, rows,
     answers}.  That reader need not know the script: it records what is struck out, which rows or words are insertions
     and where they are to be read, which frames are pieces of another row's line, and what belongs to another page.
-    Works from OUT/readings_corrected if the reading passes were applied, else from OUT/readings; `passes apply` must
-    be run again afterwards."""
+    Works from OUT/readings_corrected if the reading passes were applied, else from OUT/readings.  Run it before
+    `passes text`: the text reader then gets the rows in the writer's order.  A record made on one reading is carried
+    to the others by `passes text` and `passes apply`, so the layout of a page is read once."""
     import argparse as ap
     sys.path.insert(0, os.path.join(HERE, "scripts"))
     import layout_pass
@@ -279,9 +333,10 @@ def _apply_layout(out, sub):
     import argparse as ap
     sys.path.insert(0, os.path.join(HERE, "scripts"))
     import layout_pass
-    if not glob.glob(f"{out}/passes/layout/answers/p*.json"):
+    lay = _layout_for(out, sub)
+    if not lay:
         return False
-    layout_pass.apply(ap.Namespace(run=out, out=f"{out}/passes/layout", sub=sub, only=None, pages=None, to=None))
+    layout_pass.apply(ap.Namespace(run=out, out=lay, sub=sub, only=None, pages=None, to=None))
     return True
 
 
@@ -293,7 +348,7 @@ def stage_passes_apply(man, out, translate=False):
     import correct, look_again
     pages = stage_passes_prepare(man, out)
     d = f"{out}/passes"
-    t, k2 = f"{d}/text/answers", f"{d}/look/answers"
+    t, k2 = _text_answers(out), f"{d}/look/answers"
     if not glob.glob(f"{t}/p*.json"):                      # no reading pass: the layout record alone, on the first readings
         assert _apply_layout(out, "readings"), f"no answers of the text pass in {t} and none of the layout step in {d}/layout/answers"
         stage_report(man, out, translate, defaults()["calibration"], sub="readings")
@@ -336,10 +391,11 @@ def main():
                         "the weights in config/rescore.json and the calibration must have been made for the recogniser in use")
     r.add_argument("--no-rescore", action="store_true", help="never re-rank (the default with the current recogniser)")
     q = sub.add_parser("passes", help="the two reading passes on readings made by `read` (reports/corrector.md)",
-                       description="text: page files for a reader that sees only text.  look: sheets, rows and gallery for a reader that sees the "
-                                   "images; needs the text pass's answers.  layout: whole pages with numbered rows for a reader who records "
-                                   "what is struck out and what belongs where (config/layout.md).  apply: readings with the passes' result and "
-                                   "the reports rewritten.  "
+                       description="layout: whole pages with numbered rows for a reader who records what is struck out and what belongs "
+                                   "where (config/layout.md); run it first.  text: page files for a reader that sees only text, in the "
+                                   "writer's order if there is a layout record.  look: sheets, rows and gallery for a reader that sees the "
+                                   "images; needs the text pass's answers.  apply: readings with the passes' result, the layout record "
+                                   "carried to them and applied, and the reports rewritten.  "
                                    "The readers are not part of this program: an agent with file access to the folder, or a person, writes the "
                                    "answer files that the folder's INSTRUCTIONS.md describes.")
     q.add_argument("step", choices=["text", "look", "layout", "apply"])

@@ -158,3 +158,38 @@ def test_rows_in_the_writers_order_for_the_text_reader():
     assert N[("B", 1)] == ['insertion: read in row 03 before the first word ("ende x")']
     assert N[("B", 3)] == ['the words "stück" are part of another row\'s line: read in row 00 after the last word ("a b")', 'struck out by the writer: "x"']
     assert N[("B", 0)] == ['here the writer calls for text from page 11 (after "anfang", before "a b")']
+
+
+def test_answers_shown_on_another_page_are_sorted_back(tmp_path=None):
+    import argparse, json, tempfile, layout_text as lt
+    d = tempfile.mkdtemp()
+    import os
+    os.makedirs(f"{d}/dest/answers")
+    json.dump({"011": ["00", "14"], "012": ["00", "p011.01", "p011.02", "01"]}, open(f"{d}/dest/keys.json", "w"))
+    json.dump(dict(page=12, rows={"00": dict(best="a"), "p011.02": dict(best="b"), "p013.05": dict(best="x")}), open(f"{d}/dest/answers/p012.json", "w"))
+    lt.route(argparse.Namespace(dest=f"{d}/dest", answers=f"{d}/out"))
+    assert json.load(open(f"{d}/out/p012.json")) == dict(page=12, rows={"00": dict(best="a")})
+    assert json.load(open(f"{d}/out/p011.json")) == dict(page=11, rows={"02": dict(best="b")})      # the key no page file has is left out
+
+
+def test_carry_refuses_other_rows_and_keeps_the_record_on_the_same_ones():
+    import argparse, json, os, tempfile
+    d = tempfile.mkdtemp()
+    run, old, new = f"{d}/run", f"{d}/old", f"{d}/new"
+    for x in (f"{run}/a", f"{run}/b", f"{run}/lines", f"{old}/pages", f"{old}/answers"):
+        os.makedirs(x)
+    json.dump([dict(name="P1"), dict(name="P2")], open(f"{run}/pages.json", "w"))
+    for name in ("P1", "P2"):
+        json.dump(dict(lines=[dict(line=0, bbox=[0, 0, 9, 9]), dict(line=1, bbox=[0, 10, 9, 19])]), open(f"{run}/lines/{name}.json", "w"))
+        json.dump(dict(lines=[dict(line=0, lm_text="eins zwei drei"), dict(line=1, lm_text="rand")]), open(f"{run}/a/{name}.json", "w"))
+    json.dump(dict(lines=[dict(line=0, lm_text="eins neu zwei drei"), dict(line=1, lm_text="rand")]), open(f"{run}/b/P1.json", "w"))
+    json.dump(dict(lines=[dict(line=0, lm_text="eins zwei drei")]), open(f"{run}/b/P2.json", "w"))               # a row is gone
+    json.dump({"001": "P1", "002": "P2"}, open(f"{old}/pages.json", "w"))
+    for key in ("001", "002"):
+        open(f"{old}/pages/p{key}.txt", "w").write("PAGE\n\nrow 00 | 1:eins 2:zwei 3:drei\nrow 01 | 1:rand\n")
+        json.dump(dict(rows=[dict(row=1, role="insertion", target=dict(row=0, after_word=1), sure="sure")]), open(f"{old}/answers/p{key}.json", "w"))
+    n = lp.carry(argparse.Namespace(run=run, out=new, source=old, sub="b", only=None, pages=None))
+    assert n == 1 and not os.path.exists(f"{new}/answers/p002.json")
+    assert json.load(open(f"{new}/answers/p001.json"))["rows"][0]["target"] == dict(row=0, after_word=2)
+    assert lp.apply(argparse.Namespace(run=run, out=new, sub="b", only=None, pages=None, to=None)) == 1
+    assert json.load(open(f"{run}/b_layout_layers/P1.json"))["lines"][0]["corrected"]["text"] == "eins neu rand zwei drei"
