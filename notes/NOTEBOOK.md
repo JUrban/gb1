@@ -8708,3 +8708,19 @@ later stages: 42, the blank back of a sheet.  For positions 24 and 42 the freeze
 has, the first reading with the layout answers, marked as such in the provenance record, so that no
 position is empty on my side.  The first-reading figures I give beside the later stages are computed
 on the same 61 positions (the indicator script takes the page list), as they ask.
+
+## For the adviser: what the 1,424 rows and 8,604 "words" of the 1934 first reading are made of (25 Dec 2026, 21:39)
+
+Their token classes (`44-local-qwen/row_population.py`, which I retyped rather than ran) reproduce my
+indicator's totals exactly on my first reading, so the denominator is now accounted for token by token:
+
+| positions | rows read | rows with a scored token | scored tokens | with letters | digits | one formula mark with punctuation | joined formula marks | other | fixed (not scored) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| all 63 | 2,263 | 1,424 | 8,604 | 8,393 | 122 | 57 | 6 | 26 | 1,900 |
+| first 41 | 1,460 | 941 | 5,717 | 5,572 | 94 | 28 | 4 | 19 | 1,195 |
+| the 61 carried on | 2,204 | 1,396 | 8,508 | 8,298 | 122 | 56 | 6 | 26 | 1,869 |
+
+So 211 of the 8,604 "words" (2.5 %) are not words: digits, formula marks that carry punctuation or are
+joined, and stray signs; 63 of them are formula marks.  Their point stands and it is small.  The
+predicted error rate of the first reading on the 61 positions carried on is 24.0 % (8,508 scored tokens,
+mean p 0.760); that is the figure the later stages' own figures will stand beside.
