@@ -3154,7 +3154,7 @@ Every page better than the recogniser (words only, recogniser/eye: 21/14, 42/31,
 witness for 88.6 % (pilot 90.1 %).  The pilot's figure for the eye (17.4 %) is repeated on pages the arm had
 not touched (17.3 %).  The text pass with both witnesses on these pages is running; C follows.
 
-Rule for the edition's chain, written at 02:06 before B and C of the confirmation pages are known: C is
+Rule for the edition's chain, written at 02:04 before B and C of the confirmation pages are known: C is
 taken if on the confirmation pages it has at least one point less word error (as scored) than A's two
 passes (89 errors = 12.8 %), i.e. 82 errors or fewer of 695; otherwise the edition is read with A, which
 costs half.  B is not a candidate by itself (same price as A, no better on the pilot).
