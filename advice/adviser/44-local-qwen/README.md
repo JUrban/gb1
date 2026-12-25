@@ -1,8 +1,8 @@
 # Local Qwen4 reader
 
 **[First measured run](results.md)** · 76 word errors initially, 76 with strict whole-page Qwen, 77 after image review. No rollout.
-**[Longer inference](budget.md)** · 66 strict errors at 2,048 reasoning tokens. The original drops to 70 with the same spacing repair. These are repeated development trials.
 
+**[Longer inference](budget.md)** · 66 strict errors at 2,048 reasoning tokens. The original drops to 70 with the same spacing repair. These are repeated development trials.
 
 This is an experimental reader for prepared pipeline passes. See the [registered comparison](plan.md) and [scorer](score.md). The worker's corrected [N72 plan](https://github.com/JUrban/gb1/commit/a4bac0b) supersedes the older count in our coordination note. No 1927 material enters this trial.
 
