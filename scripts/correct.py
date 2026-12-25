@@ -10,6 +10,7 @@ notes/NOTEBOOK.md, 25 Dec 2026).
     correct.py examples ARM FOLD OUT.md [--n 120]         worked examples from the other folds (raw, first, true)
     correct.py score ARM FOLD LABEL ANSWERS... [--out F]  word errors of the answers, optical gate, unseen words
     correct.py changes SCORE.json ANSWERS...              how often each declared kind of change was right
+    correct.py calibrate ARM ANSWERS/f{fold} [--out F]    probability that a word of the corrected text is right
 
 The corrector itself is outside this script: any reader that follows config/corrector.md and writes one
 pNNN.json per page (only rows it changes, each as "strict" and "best", with the changes declared).  In the
@@ -104,12 +105,23 @@ def make(a):
         lpf = f"/project/data/cv/_lp/{a.arm.split('_')[0]}_f{a.fold}.full-v1.pkl"
         lp = {(r["page"], int(r["line"])): r["lp"] for r in pickle.load(open(lpf, "rb"))["rows"]}
     n_rows = n_pages = 0
+    known, gaps = {}, []
+    if a.replay:                                 # replay of the real situation: most rows of a page are transcribed
+        m, K = (int(x) for x in a.replay.split("/"))
+        for n, (key, r) in enumerate(sorted(cv.arm_lines(a.arm)[a.fold][1].items(), key=lambda x: (x[0][0], int(x[0][1])))):
+            if n % K == m:
+                gaps.append([key[0], int(key[1])])
+            else:
+                known[(key[0], int(key[1]))] = r["text"]
     for p in cv.fold(a.fold):
         d = json.load(open(f"/project/data/cv/{a.arm}/p{p:03d}.json"))
         assert d["blind"], f"page {p} was not read blind"
         out = [f"PAGE {p:03d}", ""]
         for l in d["lines"]:
             first = l.get("lm_text")
+            if (p, int(l["line"])) in known:
+                out += [f"row {int(l['line']):02d}", f"  known : {known[(p, int(l['line']))]}", ""]
+                continue
             if first is None or not (l.get("nbest") or first.strip()):
                 out += [f"row {int(l['line']):02d}   [not read by the recogniser: no text line]", ""]
                 continue
@@ -133,6 +145,9 @@ def make(a):
             n_rows += 1
         open(f"{a.out}/p{p:03d}.txt", "w", encoding="utf-8").write("\n".join(out))
         n_pages += 1
+    if a.replay:
+        json.dump(gaps, open(f"{a.out.rstrip('/')}.gaps.json", "w"))
+        print(f"replay {a.replay}: {len(known)} rows shown with their transcription, {len(gaps)} scored rows left to read")
     print(f"fold {a.fold}: {n_pages} pages, {n_rows} rows with readings ->", a.out)
 
 
@@ -178,6 +193,9 @@ def score(a):
     torch.set_num_threads(2)
     core = lambda w: re.sub(r"[^a-zäöü]", "", w.lower())
     L = cv.arm_lines(a.arm)[a.fold][1]
+    if a.only:                                   # e.g. the rows a replay left to read
+        keep = {tuple(k) for k in json.load(open(a.only))}
+        L = {k: v for k, v in L.items() if (k[0], int(k[1])) in keep}
     cnt = train_counts(sorted(set(cv.fold(a.fold)) | set(TEST_PAGES)))
     lpf = f"/project/data/cv/_lp/{a.arm.split('_')[0]}_f{a.fold}.full-v1.pkl"        # written by cv_tune.py
     lp = {(r["page"], int(r["line"])): r["lp"] for r in pickle.load(open(lpf, "rb"))["rows"]} if os.path.exists(lpf) else {}
@@ -286,14 +304,114 @@ def changes(a):
         print(f"{g[0]:10s} {g[1]:12s} {t[0]:14d} {t[1]:6d} {100 * t[1] / t[0]:4.0f}% {t[2]:8d} {t[3]:12d}")
 
 
+def word_marks(first, conf, final, declared):
+    """Every token of the corrected row with where it comes from: [(token, category, word of the first reading)].
+    category: 'kept <bucket of the recogniser's posterior>' or '<kind> <bucket of the stated certainty>'.
+    first, final: token lists; conf: the recogniser's posterior per token of first (or None);
+    declared: [(tokens of the new wording, kind, certainty)] from the corrector's answer."""
+    out = []
+    for i, j in pairs(first, final):
+        if j is None:
+            continue
+        ft, bt = (first[i] if i is not None else None), final[j]
+        if ft == bt:
+            p = conf[i] if conf and i < len(conf) and conf[i] is not None else None
+            b = "p?" if p is None else "p95+" if p >= 0.95 else "p80-95" if p >= 0.8 else "p50-80" if p >= 0.5 else "p<50"
+            out.append((bt, "kept " + b, ft))
+            continue
+        kind, sure = "undeclared", None
+        for to, k, sv in declared:
+            if bt in to:
+                kind, sure = k, sv
+                break
+        b = ("s?" if not isinstance(sure, (int, float)) else "s90+" if sure >= 90 else "s75-89" if sure >= 75
+             else "s50-74" if sure >= 50 else "s<50")
+        out.append((bt, f"{kind} {b}", ft))
+    return out
+
+
+def fold_marks(arm, k, dirs, field="strict"):
+    """word_marks of every scored line of a fold with whether the token is right: [(category, right, page)]"""
+    import cv
+    from htr.charset import normalize
+    L = cv.arm_lines(arm)[k][1]
+    ans, _ = load_answers(dirs)
+    clean = lambda t: " ".join(normalize(t).split())
+    rows = []
+    for key, r in sorted(L.items()):
+        first = (r.get("lm_text") or "").split()
+        cf = r.get("confusion") or []
+        conf = [c[1] for c in cf] if len(cf) == len(first) else None
+        v = ans.get((key[0], int(key[1]))) or {}
+        final = clean(v.get(field) or v.get("strict") or " ".join(first)).split()
+        decl = [(normalize(str(c.get("to") or "")).split(), c.get("kind") or "?", c.get("sure")) for c in v.get("changes") or []]
+        ref = r["text"].split()
+        f2r = {j: i for i, j in pairs(ref, final) if j is not None}
+        for j, (tok, cat, _) in enumerate(word_marks(first, conf, final, decl)):
+            i = f2r.get(j)
+            rows.append((cat, i is not None and ref[i] == tok, key[0]))
+    return rows
+
+
+def calibrate(a):
+    """Probability that a word of the corrected text is right, by where it comes from; fitted on fold readings.
+    Reports the table of all folds and a leave-one-fold-out check, writes the table of all folds."""
+    folds = [int(x) for x in a.folds.split(",")]
+    data = {k: fold_marks(a.arm, k, [d.replace("{fold}", str(k)) for d in a.dirs], a.field) for k in folds}
+
+    def table(ks):
+        t = collections.defaultdict(lambda: [0, 0])
+        for k in ks:
+            for cat, ok, _ in data[k]:
+                t[cat][0] += 1; t[cat][1] += ok
+        g = collections.defaultdict(lambda: [0, 0])          # pooled over buckets, as prior for small cells
+        for cat, (n, r) in t.items():
+            g[cat.split()[0]][0] += n; g[cat.split()[0]][1] += r
+        allp = sum(v[1] for v in t.values()) / max(sum(v[0] for v in t.values()), 1)
+        P = {}
+        for cat, (n, r) in t.items():
+            gn, gr = g[cat.split()[0]]
+            prior = (gr + 4 * allp) / (gn + 4)
+            P[cat] = (r + 8 * prior) / (n + 8)
+        return t, P, {c: (gr + 4 * allp) / (gn + 4) for c, (gn, gr) in g.items()}, allp
+
+    t, P, G, allp = table(folds)
+    print(f"{'category':22s} {'tokens':>7s} {'right':>7s} {'smoothed':>9s}")
+    for cat in sorted(t):
+        n, r = t[cat]
+        print(f"{cat:22s} {n:7d} {100 * r / n:6.1f}% {100 * P[cat]:8.1f}%")
+    cls = lambda p: "H" if p >= 0.90 else "M" if p >= 0.60 else "L" if p >= 0.30 else "U"
+    if len(folds) > 1:
+        acc = collections.defaultdict(lambda: [0, 0, 0.0])
+        for k in folds:
+            _, Pk, Gk, ak = table([x for x in folds if x != k])
+            for cat, ok, _ in data[k]:
+                p = Pk.get(cat, Gk.get(cat.split()[0], ak))
+                c = acc[cls(p)]; c[0] += 1; c[1] += ok; c[2] += p
+        print("leave one fold out, by confidence class (H >= 0.90, M >= 0.60, L >= 0.30, U below):")
+        for c in "HMLU":
+            n, r, sp = acc[c]
+            if n:
+                print(f"   {c}: {n:5d} tokens, predicted {100 * sp / n:5.1f} %, right {100 * r / n:5.1f} %")
+    if a.out:
+        json.dump(dict(arm=a.arm, field=a.field, folds=folds, tokens=sum(v[0] for v in t.values()), overall=allp,
+                       categories={c: dict(n=t[c][0], right=t[c][1], p=round(P[c], 4)) for c in sorted(t)},
+                       kinds={c: round(v, 4) for c, v in sorted(G.items())}), open(a.out, "w"), indent=1)
+        print("written", a.out)
+
+
 if __name__ == "__main__":
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sub = ap.add_subparsers(dest="cmd", required=True)
     s = sub.add_parser("make"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("out"); s.add_argument("--alts", type=int, default=8)
     s.add_argument("--fields", default="raw,first,alts", help="what each row shows : any of raw,rawalt,first,alts")
+    s.add_argument("--replay", help="M/K: every K-th scored row (offset M) is left to read, the other scored rows are shown with their transcription")
     s = sub.add_parser("examples"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("out")
     s.add_argument("--n", type=int, default=120); s.add_argument("--seed", type=int, default=0)
     s = sub.add_parser("score"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("label"); s.add_argument("dirs", nargs="+"); s.add_argument("--out")
+    s.add_argument("--only", help="JSON list of [page, row]: score these rows only")
     s = sub.add_parser("changes"); s.add_argument("score"); s.add_argument("dirs", nargs="+")
+    s = sub.add_parser("calibrate"); s.add_argument("arm"); s.add_argument("dirs", nargs="+", help="answer folders; {fold} is replaced by the fold number")
+    s.add_argument("--folds", default="0,1,2"); s.add_argument("--field", default="strict"); s.add_argument("--out")
     a = ap.parse_args()
-    dict(make=make, examples=examples, score=score, changes=changes)[a.cmd](a)
+    dict(make=make, examples=examples, score=score, changes=changes, calibrate=calibrate)[a.cmd](a)

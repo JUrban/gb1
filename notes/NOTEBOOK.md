@@ -2796,3 +2796,82 @@ pages of fold 0 (83 scored lines, 446 tokens: A1 156 = 35.0 %, Opus text pass st
 
 `scripts/correct_api.py`: the same stage as an API call (page files in groups of consecutive pages,
 instructions and examples as cached system part, structured output). Not run: no credentials here.
+
+## A second look at the ink; known rows as context; confidence of corrected words (25 Dec, 01:02)
+
+Three steps after the text corrector, all on fold 0 (the corrector's development fold) or on all three folds
+without changing the frozen instructions.
+
+**1. Known rows as context add nothing.**  In the manuscript the 637 untranscribed lines are not whole pages:
+585 of them sit on 81 pages among transcribed rows (only pages 99, 110 and 115 are at least 80 % untranscribed,
+52 lines).  The folds are harsher than that: every row of a page is the recogniser's reading.  Replay
+(`correct.py make --replay M/3`): every third scored row of fold 0 is left to read, the other two thirds are
+shown with their transcription (`known :`), three offsets, so every one of the 186 scored rows is read once as a
+gap.  Instructions = v1 plus one paragraph on `known` rows (`config/corrector_known.md`).  Sonnet, 9 runs:
+
+| Sonnet, fold 0, 1,076 tokens | strict | best |
+|---|---|---|
+| recogniser | 327 = 30.39 % | |
+| corrector, no row known (v1) | 234 = 21.75 % | 219 = 20.35 % |
+| corrector, two thirds of the scored rows known | 231 = 21.47 % | 216 = 20.07 % |
+
+Rows better 13, worse 9.  So certain context on both sides of a row does not help the corrector: what limits it
+is the evidence in the raw reading of the row itself, not the context.  Consequence: the fold figures are a fair
+estimate for the untranscribed lines, and more context is not the lever.  The ink is.
+
+**2. A reader who looks at the rows again (pilot).**  `scripts/look_again.py`: per page the reader gets the
+recogniser's readings, the text pass's reading (`now`) and guess, sheets of five labelled row images, the single
+rows, and a gallery of labelled outlines of this hand from pages outside the fold (word bank, up to four crops
+per spelling).  Instructions `config/look_again.md`; answer = `final` per examined row with a list of checks
+(confirmed / corrected / reverted / unsure).  Pilot on 8 pages of fold 0 (3, 4, 5, 24, 26-29; 83 scored lines,
+446 tokens), on top of the Opus text pass:
+
+| pilot pages | word errors |
+|---|---|
+| recogniser (A1, lexicon + language model) | 156 = 35.0 % |
+| + text pass (Opus, strict) | 86 = 19.3 % |
+| + image pass, Sonnet | 67 = 15.0 % |
+| + image pass, Opus | 60 = 13.5 % |
+
+Tokens changed by the image pass against the text pass: Opus made 24 right and spoiled 1 (22 changed tokens were
+wrong before and after); Sonnet 17 right, 1 spoiled, 13.  By page (Opus, errors before -> after): 3: 17 -> 13,
+4: 27 -> 16, 5: 11 -> 8, 24: 21 -> 18, 26: 1 -> 2, 27: 2 -> 0, 28: 2 -> 1, 29: 5 -> 2.  The largest part comes from
+page 4, the literature page, where names, years and titles are in longhand (1847, 1890, 1903, brentano ...): the
+recogniser has never been good at longhand and the text pass could only guess.  Shorthand gains are fewer but
+real (erwartet -> verbreitet, werde -> will, jahre -> grosser, ¤nun -> können).  What both readers report: longhand,
+numerals, short frequent words (by comparison with the gallery) and the number of outlines in a row (missing or
+surplus words) can be decided from the image; endings mostly cannot (the writer leaves them out); long technical
+words only when the gallery has the word or its stem.  Opus's own verdicts on scored rows, where the word could
+be located: confirmed 40 of 46 right, corrected 14 of 24 right.
+Cost: 254,000 (Opus) and 258,000 (Sonnet) tokens for 8 pages, about 32,000 per page, three times the text pass.
+Tool logs of both readers: no file outside their folder.
+
+Caveat before the confirmation: one page with much longhand carries 11 of the 26 errors removed.  The gain on
+ordinary pages is what the other folds will show.
+
+**Confirmation started 00:53** with the instructions unchanged: Opus image readers on the remaining two groups
+of fold 0 and on all groups of folds 1 and 2 (8 readers, 67 pages), each on top of the Opus text pass of its
+fold.  Galleries per fold from `look_again.py gallery` (1,037 spellings for each of the three folds; the pilot
+used the older trial gallery with 997 spellings; both exclude the fold's pages and the test pages).  One run per
+group; the result counts as it comes.
+
+**3. Confidence of corrected words** (`correct.py calibrate`).  Every token of the corrected row gets a
+category: kept from the first reading (by the recogniser's posterior: 95+, 80-95, 50-80, below 50) or changed
+(by declared kind and stated certainty).  Opus strict, folds 0-2, 3,172 tokens, share right:
+
+| category | tokens | right |
+|---|---|---|
+| kept, posterior 95+ | 1,928 | 93.4 % |
+| kept, 80-95 | 371 | 83.0 % |
+| kept, 50-80 | 318 | 71.1 % |
+| kept, below 50 | 87 | 43.7 % |
+| changed towards raw, certainty 90+ / 75-89 / 50-74 | 69 / 85 / 30 | 76.8 / 68.2 / 53.3 % |
+| changed to an alternative, 90+ / 75-89 / 50-74 | 76 / 65 / 26 | 75.0 / 70.8 / 65.4 % |
+| ending by grammar, 90+ / 75-89 / 50-74 | 23 / 17 / 11 | 78.3 / 58.8 / 36.4 % |
+| changed without declaration | 58 | 65.5 % |
+
+Leave-one-fold-out, with the edition's classes: H (0.90+) 1,928 tokens, predicted 93.4 %, right 93.4 %;
+M (0.60+) 1,114, predicted 75.0 %, right 74.3 %; L (0.30+) 130, predicted 50.1 %, right 48.5 %.  So the corrected
+text can carry honest H / M / L marks: no corrected word reaches class H (the best corrected category is 78 %
+right), which is the right reading of "restored by knowledge, not read with certainty".
+

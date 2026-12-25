@@ -233,6 +233,31 @@ def test_second_output_layer_and_outside_schemes():
     assert signs.scheme() == "r1"
 
 
+def test_second_pass_and_calibration_tools():
+    """scripts/look_again.py and correct.py calibrate: which outlines may be shown to an image reader, how its
+    answers replace the text pass, and where each token of a corrected row comes from."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    import correct, look_again
+    rec = lambda i, tok, page, lp, **kw: dict(id=i, tok=tok, page=page, logp_char=lp, approx=False, auto=False, **kw)
+    R = [rec("a", "Menge,", 7, -0.5), rec("b", "menge", 8, -0.2), rec("c", "menge", 9, -0.1),      # page 9 is banned
+         dict(rec("d", "menge", 7, -0.05), approx=True), dict(rec("e", "zahl", 7, -0.3), auto=True), rec("f", "¤", 7, -0.1)]
+    g = look_again.gallery_choice(R, {9})
+    assert list(g) == ["menge"] and [r["id"] for r in g["menge"]] == ["b", "a"]     # best-aligned first; no banned page
+    s1 = {"03": {"strict": "die mengen", "best": "die menge", "changes": [{"from": "dinge", "to": "mengen"}]},
+          "04": {"strict": "x", "best": "x", "changes": []}}
+    m = look_again.merged(s1, {"3": {"final": "die menge", "checks": [{"word": "menge", "verdict": "corrected"}]},
+                               "5": {"final": "neu"}, "6": {"final": "  "}})
+    assert m["03"]["strict"] == m["03"]["best"] == "die menge" and m["03"]["changes"] == s1["03"]["changes"]
+    assert m["04"] == s1["04"] and m["05"]["strict"] == "neu" and "06" not in m and "checks" not in m["04"]
+    text, n = look_again.page_text(3, [dict(line=1, lm_text="die dinge", greedy="di mnge", nbest=[dict(text="die dinge"), dict(text="die menge")]),
+                                       dict(line=2, lm_text=None)], {(3, 1): {"strict": "die mengen", "best": "die menge",
+                                       "changes": [{"from": "dinge", "to": "mengen", "kind": "raw", "sure": 80}]}}, lambda li: li == 1)
+    assert n == 1 and "  now   : die mengen" in text and "  guess : die menge" in text and "  alt 2 : die menge" in text
+    assert "row 02   [not read by the recogniser]  (no image)" in text and "changed: dinge -> mengen   (raw, 80 %)" in text
+    wm = correct.word_marks("die dinge sind".split(), [0.99, 0.6, 0.3], "die mengen sind hier".split(), [(["mengen"], "raw", 80)])
+    assert wm == [("die", "kept p95+", "die"), ("mengen", "raw s75-89", "dinge"), ("sind", "kept p<50", "sind"), ("hier", "undeclared s?", None)]
+
+
 def test_corrector_tools():
     """scripts/correct.py and correct_api.py: alignment, letter alternatives from frame posteriors, grouping of
     page files, and the conversion of a model reply into answer files."""
