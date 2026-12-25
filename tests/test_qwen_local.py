@@ -278,3 +278,38 @@ def test_verify_cache_never_connects_or_recovers_missing_files():
                 local.run("text", folder, offline)
             assert snapshot() == missing
             ctor.assert_not_called()
+
+
+def test_reader_profile_prevents_alias_reuse_and_excludes_secrets():
+    with tempfile.TemporaryDirectory() as root:
+        folder = fixture(root)
+        server = Fake()
+        profile = dict(run="trial-1", model="model-a", alias=server.model, weights_sha256="1"*64)
+        with raises(ValueError):
+            local.run("text", folder, server, profile=dict(profile, unknown="discard"))
+        assert not list(folder.rglob("*.json"))
+        first = local.run("text", folder, server, profile=profile)
+        bound = folder / "local/reader.json"
+        assert first[0]["reader_sha256"] == local.hashlib.sha256(bound.read_bytes()).hexdigest()
+        assert local.decode(bound.read_bytes())["profile"] == profile
+        assert local.run("text", folder, server, profile=profile) == first
+        offline = local.VerifyCache(local.PORT, server.model)
+        assert local.run("text", folder, offline) == first
+        for other in (None, dict(profile, weights_sha256="2"*64), dict(profile, run="trial-2")):
+            with raises(ValueError):
+                local.run("text", folder, server, profile=other)
+        with raises(ValueError):
+            local.run("text", folder, server, profile=profile, preserve_spacing=True)
+        assert len(server.sent) == 2
+
+
+def test_unbound_historical_cache_cannot_acquire_a_model_claim():
+    with tempfile.TemporaryDirectory() as root:
+        folder = fixture(root)
+        server = Fake()
+        local.save_new(folder / "local/requests/old.json", {})
+        profile = dict(run="trial-1", model="model-a", alias=server.model, weights_sha256="1"*64)
+        with raises(ValueError):
+            local.run("text", folder, server, profile=profile)
+        assert not server.sent
+        assert not (folder / "local/reader.json").exists()

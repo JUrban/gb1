@@ -1,0 +1,28 @@
+run,reader,pipeline,revision,corpus,condition,reasoning_tokens,parents,report
+a1-dev,a1-last,prepare.py,b5f16c4,1929-30,blind historical projection,,,results.md
+a1-views,a1-last,ink.py,58a85b3,1929-30,replay shift narrow wide,,a1-dev,ink.md
+q4-page,qwen4-q5,qwen_text.py,b5f16c4,1929-30,full page,0,a1-dev,results.md
+q4-group,qwen4-q5,qwen_text.py,b5f16c4,1929-30,short group,0,a1-dev,results.md
+q4-ink,qwen4-q5,qwen_text.py,58a85b3,1929-30,extra optical views,0,a1-views,results.md
+q4-look,qwen4-q5,qwen_look.py,b5f16c4,1929-30,matched strips,0,q4-page,results.md
+q4-foil,qwen4-q5,foil.py,64829de,1929-30,rotated strips,0,q4-page,foil.md
+q4-layout,qwen4-q5,qwen_layout.py,b5f16c4,1929-30,original layout,0,a1-dev,results.md
+q4-bounded,qwen4-q5,layout_trial.py,1b4dd23,1929-30,bounded layout,0,a1-dev,layout-plan.md
+q4-select,qwen4-q5,select_row.py,d55d562,1929-30,choice only,0,a1-dev,results.md
+q4-patch,qwen4-q5,patch_reader.py,b5c6935,1929-30,span only,0,a1-dev,patch.md
+q4-b512,qwen4-q5,qwen_text.py,06f6a42,1929-30,full page raw,512,a1-dev,budget.md
+q4-b2048,qwen4-q5,qwen_text.py,06f6a42,1929-30,full page raw,2048,a1-dev,budget.md
+q4-matching,qwen4-q5,gallery_match.py,b88cbdb,1929-30-training,two choices,0,,gallery.md
+q4-abstain,qwen4-q5,abstain.py,a1b9eb1,1929-30-training,neither allowed,0,,abstain.md
+q4-single,qwen4-q5,single.py,81a6393,1929-30-training,vertical,0,,single-plan.md
+q4-preference,qwen4-q5,sign_preference.py,a99e89c,1929-30-training,one token logits,0,,confidence-plan.md
+a1-fold0,a1-fold0,next_pages.py,743e963,1929-30,historical fold 0 projection,,,next.md
+q4-near,qwen4-q5,next_read.py,743e963,1929-30,next page with spacing repair,2048,a1-fold0,next.md
+q4-far,qwen4-q5,next_read.py,743e963,1929-30,distant page with spacing repair,2048,a1-fold0,next.md
+q4-h2,qwen4-q5,h2/read.py,0bd6e11,1929-30,TeX,0,,h2/README.md
+q4-h2-at,qwen4-q5,h2/read.py,b4feac7,1929-30,at commands with retry fixes,0,,h2/README.md
+q4-h2-large,qwen4-q5,h2/read.py,b4feac7,1929-30,at enlarged with retry fixes,0,,h2/README.md
+q4-h3,qwen4-q5,editor.py,ab1c436,1929-30,text-only flags,2048,q4-near,editor.md
+q4-h5,qwen4-q5,collation.py,a0749b9,1929-30,actual and rotated pairs,512,q4-near,collation-plan.md
+astra-1927-v1,astra,astra-independent-v1,4877874,1927,diplomatic,,,parallel.md
+astra-1934-v1,astra,astra-independent-v1,4877874,1934,diplomatic,,,parallel.md

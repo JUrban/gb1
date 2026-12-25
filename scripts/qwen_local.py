@@ -8,6 +8,8 @@ import hashlib
 import http.client
 import json
 import os
+import re
+import uuid
 from pathlib import Path
 import tempfile
 import time
@@ -147,7 +149,53 @@ class Ask:
         return record["answer"]
 
 
-def read_one(folder, stage, page, server, context, preserve_spacing=False):
+def bind_reader(folder, stage, server, context, preserve_spacing, profile):
+    """Pin new passes before inference. Old caches remain verifiable without relabelling."""
+    path = folder / "local/reader.json"
+    offline = isinstance(server, VerifyCache)
+    if profile is not None:
+        required = ("run", "model", "alias", "weights_sha256")
+        if not isinstance(profile, dict) or not all(isinstance(profile.get(k), str) and profile[k] for k in required):
+            raise ValueError("Reader profile needs a run, model, alias and weights_sha256")
+        if profile["alias"] != server.model:
+            raise ValueError("Reader profile does not match server alias")
+        for key in ("weights_sha256", "projector_sha256"):
+            if key == "weights_sha256" or stage != "text" or key in profile:
+                if not re.fullmatch("[0-9a-f]{64}", str(profile.get(key, ""))):
+                    raise ValueError(f"Missing or invalid {key}")
+        allowed = {*required, "projector_sha256", "model_revision", "engine", "quantization", "projector"}
+        if profile.keys() - allowed or not all(isinstance(v, str) for v in profile.values()):
+            raise ValueError("Unexpected reader profile fields")
+    if not path.exists():
+        if offline or any((folder / "local" / sub).is_dir() and any((folder / "local" / sub).glob("*.json"))
+                          for sub in ("requests", "pages")):
+            if profile is not None:
+                raise ValueError("Cannot assign a profile to an existing or unbound cache")
+            return None
+    options = dict(alias=server.model, stage=stage, context=context, preserve_spacing=preserve_spacing,
+                   seed=4441, temperature=0.0, reasoning_budget=getattr(server, "reasoning_budget", 0))
+    code = {name: hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()
+            for name in ("qwen_local.py", f"qwen_{stage}.py")}
+    if not path.exists():
+        binding = dict(format=1, id=uuid.uuid4().hex, options=options, code=code, profile=profile)
+        try:
+            save_new(path, binding)
+        except FileExistsError:
+            pass
+    raw = path.read_bytes()
+    binding = decode(raw)
+    if binding["format"] != 1 or binding["options"] != options:
+        if offline:
+            raise FileNotFoundError("Pass settings do not match the recorded run")
+        raise ValueError("Reader settings changed, use a fresh pass folder")
+    if (not offline or profile is not None) and binding["profile"] != profile:
+        raise ValueError("Reader profile changed or missing, use the original profile or a fresh pass folder")
+    if not offline and binding["code"] != code:
+        raise ValueError("Reader code changed, use a fresh pass folder")
+    return hashlib.sha256(raw).hexdigest()
+
+
+def read_one(folder, stage, page, server, context, preserve_spacing=False, reader_sha256=None):
     fn = f"p{page:03d}.json"
     out = folder / "answers" / fn
     stats = folder / "local" / "pages" / fn
@@ -169,6 +217,8 @@ def read_one(folder, stage, page, server, context, preserve_spacing=False):
         raise ValueError("Unknown reader")
     record = dict(stage=stage, page=page, model=server.model, calls=ask.calls,
                   answer_sha256=hashlib.sha256(encoded(answer)).hexdigest())
+    if reader_sha256 is not None:
+        record["reader_sha256"] = reader_sha256
     # A previous page is reusable only after re-creating its requests and matching its answer.
     for path, obj in ((stats, record), (out, answer)):
         if path.exists():
@@ -181,7 +231,7 @@ def read_one(folder, stage, page, server, context, preserve_spacing=False):
     return record
 
 
-def run(stage, folder, server, pages=None, context="page", jobs=1, preserve_spacing=False):
+def run(stage, folder, server, pages=None, context="page", jobs=1, preserve_spacing=False, profile=None):
     if jobs < 1 or jobs > 8:
         raise ValueError("Use one to eight simultaneous pages")
     if stage != "text" and (context != "page" or preserve_spacing):
@@ -192,9 +242,10 @@ def run(stage, folder, server, pages=None, context="page", jobs=1, preserve_spac
     if not pages or len(set(pages)) != len(pages) or not set(pages) <= available:
         raise ValueError(f"Missing, empty or duplicate page selection in {folder}")
     server.check()
+    binding = bind_reader(folder, stage, server, context, preserve_spacing, profile)
     start = time.monotonic()
     with concurrent.futures.ThreadPoolExecutor(max_workers=jobs) as pool:
-        results = list(pool.map(lambda p: read_one(folder, stage, p, server, context, preserve_spacing), pages))
+        results = list(pool.map(lambda p: read_one(folder, stage, p, server, context, preserve_spacing, binding), pages))
     calls = [c for result in results for c in result["calls"]]
     if isinstance(server, VerifyCache):
         print(f"Verified {stage}: {len(results)} completed pages, {len(calls)} cached requests offline")
@@ -216,6 +267,7 @@ def arguments(parser):
     parser.add_argument("--verify-cache", action="store_true",
                         help="offline check of completed local answers against inputs and cache, no writes")
     parser.add_argument("--port", type=int, default=PORT, help="llama-server on 127.0.0.1 only")
+    parser.add_argument("--reader-profile", type=Path, help="private run identity JSON with verified model hashes")
     parser.add_argument("--alias", default=ALIAS, help="expected llama-server model name")
 
 
@@ -223,7 +275,8 @@ def main(a):
     pages = [int(p) for p in a.pages.split(",")] if a.pages is not None else None
     client = VerifyCache if a.verify_cache else Server
     server = client(a.port, a.alias, reasoning_budget=a.reasoning_budget)
-    run(a.step, a.out / "passes" / a.step, server, pages, a.context, a.jobs, a.preserve_formula_spacing)
+    profile = decode(a.reader_profile.read_bytes()) if a.reader_profile else None
+    run(a.step, a.out / "passes" / a.step, server, pages, a.context, a.jobs, a.preserve_formula_spacing, profile)
 
 
 if __name__ == "__main__":

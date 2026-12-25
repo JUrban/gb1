@@ -1,0 +1,47 @@
+# Which reader made an output?
+
+Join [runs.csv](runs.csv) to [readers.json](readers.json) on `reader`. Keep the run ID when reporting a result. Two runs may produce exactly the same bytes. This index describes assignments and methods. Completion is established separately by frozen private files and the linked reports.
+
+* **A1** supplies historical first readings in two different settings. The four-page pilot and the fold 0 continuation study use different recognisers. The model path in the historical record and a current checkpoint hash do not independently prove which bytes were loaded in the past. The extra optical views came from a fresh local A1 run.
+* **Qwen4** uses the pinned [Q5_K_M and F16 projector](serve.sh). The projector is active on image requests. Each control, prompt, context length, reasoning budget or image presentation has a distinct ID. Zero budget means reasoning disabled. The spacing sensitivity calculation reuses existing answers. The next-page arms include the spacing repair. The H2 transport variants include [the resume fixes](h2/README.md).
+* **Astra** has started first readings of both manuscripts from private image and geometry packets. Its two run IDs use physical manifest positions. The revision identifies the [declared protocol](parallel.md). Each page binds the particular tool versions, image and geometry. The hosted model name is available, the underlying checkpoint is opaque. Contextual revisions get separate IDs ending in `-context` and name the first reading as parent. The independent reading has no reference status.
+* **Alice** owns the separate production chain. The [published 1927 chain](../../../reports/ms1927.md) and [H5 pilots](https://github.com/JUrban/gb1/commit/79e90dc) have their own provenance. Keep the reported Opus and Sonnet arms distinct, including the Sonnet comparison on blocks 3 and 7. A commit author or a model credited for editing code does not identify a manuscript reader. Please record exact reader versions where available, editor and collator assignments, input packet revision, threshold and output hashes privately. Report the IDs and aggregate counts here.
+
+The revision column gives a reproducible procedure or protocol revision, including retrospective reconstruction where necessary. It is not a claim that the entire checkout was at that head for each request. Request digests include the serialized prompt, images, schema and decoding settings. A local alias alone cannot identify model weights.
+
+## Local pipeline
+
+For new experiments, use a fresh directory and an explicit private profile. With the verified server from this study, the following binds a text pass to the model profile. Use your actual run ID and matching server. Keep all private material outside the checkout.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+python - "$D/readers.json" "$RUN/profile.json" <<'PY'
+import json, sys
+p = json.load(open(sys.argv[1]))["qwen4-q5"]
+for key in ("hardware", "seed", "temperature"):
+    del p[key]
+with open(sys.argv[2], "x") as f:
+    json.dump(dict(p, run="my-trial-001"), f)
+PY
+python pipeline.py local text --out "$RUN" --reader-profile "$RUN/profile.json" --jobs 2
+python pipeline.py local text --out "$RUN" --reader-profile "$RUN/profile.json" --verify-cache
+```
+
+A fresh pass writes a unique ID, stage, settings, code hashes and optional declared profile to `passes/STEP/local/reader.json`. Every page record binds its digest and contains the ordered request hashes and the normalized answer hash. Resume checks the profile, reader code and settings before reusing cached answers. Without an explicit profile the local pass only knows the server alias. Verify actual model files when launching the server. Legacy caches can still be replayed offline and cannot acquire a new profile retroactively.
+
+## Private ledger for any reader
+
+[reader_ledger.py](../../../scripts/reader_ledger.py) takes explicit files only. Use separate private roots for artifacts and the ledger. An identity JSON must include `run`, `model`, `pipeline` and `revision`. Supply model hashes, settings, year and stage as additional metadata where known. Never include credentials, logs, manuscript text or prompts in identity files. A unit can be a page or a batch. All paths below are relative to the private artifact root except the ledger and identity paths.
+
+```bash
+book=(python scripts/reader_ledger.py --root "$ARTIFACTS" --ledger "$LEDGER")
+"${book[@]}" record "$FIRST" A018 --input packets/A018.png --input packets/A018.json --output first/A018.json
+"${book[@]}" record "$SECOND" A018 --parent astra-1927-v1/A018 --input first/A018.json --output revised/A018.json
+"${book[@]}" verify
+"${book[@]}" find first/A018.json
+```
+
+The example assumes the first identity names run `astra-1927-v1`. A second identity must name a different run. `find` also accepts a file SHA-256 and returns every matching run. The ledger records raw byte hashes, parent receipt hashes and registration time, which can be later than inference. Exact repeats are harmless. Changes require a fresh ID. Verification checks registered files and links. Compare the resulting units with the planned queue to assess coverage. Hashes detect ordinary drift and are not signatures.
+
+**Local backfill, 25 December.** Rechecked the original frozen checksums and registered 24 earlier batches, covering three A1 projections or optical runs and 21 Qwen variants. Both layouts retained three usable pages out of four. The two exhausted H2 replies are retained as failures. A separate collector checks each incoming Astra page and the H5 batch on completion. No manuscript outputs, per-page hashes, gallery, raw requests, private identities or reference material are in this index.
