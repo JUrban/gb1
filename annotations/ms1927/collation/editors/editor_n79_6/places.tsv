@@ -1,0 +1,70 @@
+84.07	.) ^ schreiben	missing	wir schreiben kurz	30	No subject; elsewhere "schreiben wir kurz".
+84.11	so folgt	word	da folgt | nun folgt | so folgt	15	The clause closes with "können wir einführen" and an unopened bracket; the connection of the two clauses is unclear.
+84.24	¤ ^ schreiben	missing	¤ . schreiben | wenn wir hiefür schreiben	15	Runs on without a break after "zu beweisen"; the row may contain more.
+85.04	2 ^ 00	missing	2 für 00	45	Parallel to "1 für 0"; strokes on the 0 are probably also lost.
+85.12	¤ und mit	word	wird | wurde | ist	75	"bewiesen" needs an auxiliary; "und" joins nothing.
+85.14	schon man	word	muss | kann | soll	92	No finite verb; "einführen" needs a modal verb.
+85.16	voraussetzung ^ der	missing	voraussetzung der existenz der	45	The assumption is the existence of the smallest number, as in the rows before.
+85.17	diese sieht	word	dies | diese findet | das	45	"diese sieht man so" is odd; "dies sieht man" is idiomatic.
+86.00	nur ansätze	word	neuer ansatz | neue ansätze | nun ansätze	75	A heading for a new start is expected, not "only".
+86.00	nur genauere	word	nun | neue	80	"nun genauere bestimmung" opens the new section.
+86.02	ausgefüllten ^ ist	missing	ausgefüllten argumentstellen ist | ausgefüllten leerstellen ist | ausgefüllten argumenten ist	85	The noun after "ausgefüllten" is missing.
+86.02	funktional ^ ausfüllung	missing	funktional. ausfüllung | funktional. die ausfüllung	30	Two sentences run together.
+86.04	figuren	word	ziffern | figuren	15	Among the numerals one might expect a more specific noun.
+86.06	gleichung	ending	gleichungen	20	Enumeration of prime formulas, plural possible.
+86.06	funktionalen die	word	(die | z.b. | wie	45	"die" has no continuation, only formulas follow.
+86.11	aufeinander folge	split	aufeinanderfolge	40	One noun.
+86.11	aussagen formel	word	ausgangsformel | aussagenformel	80	Term elsewhere is "ausgangsformel"; the proof begins from these.
+86.15	weiterer	word	weiterer | engerer | anderer	10	Contrast to "im engeren sinn"; probably right but worth a look.
+86.16	ineinander setzen	split	ineinandersetzen | ineinandersetzung	35	One noun.
+89.02	vor dem	split	vordem | vorher	75	Adverb "earlier"; "vor dem" lacks a noun.
+89.05	(und	word	wo | wenn | nur	40	Bracket never closes and the clause is joined loosely to "wo ein innerstes ¤".
+89.08	end formel	split	endformel	60	One word everywhere else.
+89.11	hinzufügungen	ending	hinzufügung	15	"hinzufügung von" elsewhere.
+89.12	dieses beides	word	dies beides | diese beiden	15	Slightly unusual form.
+89.14	das verfahren	word	ein verfahren	20	A procedure is introduced here for the first time.
+89.15	weg zu schaffen	split	wegzuschaffen	35	One word.
+89.17	in einander schachtelungen	split	ineinanderschachtelungen	45	One noun.
+89.19	noch ^ induktionsschema	missing	noch das induktionsschema	40	Article missing; compare 92.19.
+89.19	rückwärts ^ bilden	missing	rückwärts, bilden | rückwärts und bilden	25	Two verbs meet without a comma.
+89.21	ersten endformel	word	untersten | obersten | letzten	35	Going backwards one meets the lowest end formula of a schema; compare "untersten formeln" 91.18.
+89.25	für alle	word	formeln | figuren | fäden	50	Fragment without sense.
+89.25	beschreiben	word	schreiben | hinschreiben | bestehen	50	Object and main clause are missing.
+90.00	durch ¤ durch ¤	surplus	-	45	"durch" three times after one "ersetzen"; "und ¤ durch ¤" or a list is expected.
+90.01	mehr formel	ending	formeln	85	Plural needed after "mehr".
+90.02	unreduzierte fadenlänge maximale	order	maximale unreduzierte fadenlänge	90	The term is "maximale unreduzierte fadenlänge" in 92.17 and 92.25; probably an insertion.
+90.04	der formeln	word	deren | neuer | zugehöriger	50	Genitive hangs loose after the full stop.
+91.19	ausgehen	word	aufsteigen | rückgehen | hinaufgehen	30	Movement upwards from the end formula is meant.
+91.20	den schritt	word	dritten | diesen | den dritten schritt	60	Which step is not said; the third step (reduction) comes next.
+91.24	behandelten	word	behandelbaren | betrachteten	25	92.22 has "behandelbares endstück".
+91.24	von dem beweis	word	des beweises | vom beweis	20	A genitive is expected.
+91.26	solche formel	ending	formeln	85	Plural verb and article.
+91.27	logischen elementarformel	ending	elementarformeln	80	Plural as in 92.08.
+91.27	beweis endstückes	split	beweisendstückes	45	One compound.
+92.02	brauchen	word	betrachten | machen | gebrauchen	35	The transition is replaced by another one; "brauchen" is possible.
+92.05	auf ^ zahlzeichen	missing	schon auf zahlzeichen | bereits auf zahlzeichen	15	Bracket is interrupted by a stop and a formula.
+92.12	¤ ^ wir	missing	wenn wir also | indem wir also | gehen wir also	85	Verb-final clause without conjunction.
+92.13	zurück gehen	split	zurückgehen	50	One verb.
+92.13	gehen. ^ verfahren	missing	so verfahren wir | verfahren wir so	20	Main clause; the manner (so, wie eben) is not stated.
+92.20	überlegen	word	überall | solange | von unten	80	"überlegen" cannot stand beside "fortschreiten".
+92.20	im rückgang	word	beim rückgang	20	Preposition unusual.
+92.21	regel der	ending	regeln	40	Two rules, for all-sign and existence sign.
+92.21	all und	split	all- und	15	First part of a compound.
+92.21	seinszeichen.	surplus	-	35	The full stop cuts the clause off from "hervorgerufen sein kann".
+92.22	abgesondert. ^ die	missing	wir schaffen die freien | nun schaffen wir die freien | in diesem schaffen wir die freien	90	"weg" lacks its verb "schaffen" and the subject.
+92.23	und zeichen	word	seinszeichen	90	"allzeichen und seinszeichen" is the fixed pair.
+92.23	verbindung und	ending	verbindungen	45	Plural expected for the signs replaced.
+92.23	verbindung und können	ending	verbindungen und können	45	As before.
+92.24	die hindernisse	word	das hindernis | dieses hindernis	40	One end piece reaches just one obstacle, and each step removes one.
+93.07	diese ¤	ending	dieses	50	"seinerseits" and "ein ¤" ask for the neuter.
+93.09	für gesetzt	word	eingesetzt | für ¤ gesetzt | vorgesetzt	75	"für" has no object.
+93.19	diese zweite	ending	dieses	45	Neuter as in "das ¤", "ein ¤".
+93.19	¤ ^ nicht	missing	kann ¤ direkt nicht | kann so nicht	25	"wohl aber" asks for a contrast that is not visible.
+93.20	andere	word	anders | andrerseits | und andere	55	Isolated word; perhaps end of the row before or a marginal note.
+93.22	das letzte	word	zuletzt | das zuletzt	65	"das zuletzt eingeführte ¤" is meant.
+93.22	uns ^ das	missing	uns zunächst das | uns das ... vor	25	"wir nehmen uns ... vor": the particle is missing.
+93.23	diese ¤	ending	dieses	45	Neuter as in "das letzte eingeführte ¤".
+93.25	haben wir	word	nehmen wir | haben wir	20	Conditional without main clause, or a changed verb.
+115.03	dem axiom	ending	den axiomen	15	Several axioms possible.
+115.09	dasselbe auskommt	word	herauskommt | dasselbe herauskommt | vorkommt	85	"auskommt" makes no sense; the process yields the same.
+115.22	zahlzeichen ^ sonst	missing	dasselbe zahlzeichen sind	15	Verb omitted, though the definition is in note style.

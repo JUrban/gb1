@@ -1,0 +1,24 @@
+r02	formula	1	$x,y$	96	x, comma, y in longhand at the row start
+r02	keep	2-4		60	outline, comma, then the outline of enthält; no further outline between
+r02	keep	6-7		60	two outlines standing close together; may well be one compound
+r02	formula	8	$(ER)$	96	longhand, Latin script R
+r02	replace	10	wobei	65	w-hook with the long flat bei-stroke joined at the end, like the first outline of r09, not a bare wo
+r03	formula	1	$R$	96	single Latin script R at the row start
+r05	formula	7	$R.$	92	capital R with a full stop: an abbreviated name (the editor's Russell fits), not a formula
+r07	formula	1	$(EP)(x)(A(x) \rightleftarrows P(x))$	94	A in the Latin script manner of N1/N5; two opposite arrows one above the other
+r08	formula	1	$(ER)(x,y)(A(x,y) \rightleftarrows R(x,y))$	94	A in Latin script; two opposite arrows
+r09	formula	3	$A$	93	Latin script A; the sign after it, below the line, is blotted out
+r09	formula	16	$x$	90	x, followed by a struck-out x,y at the row end
+r10	formula	2	$x,y$	96	x, comma, y
+r11	keep	4		45	written above a struck-out sign, tied in by a slanting line; ends in the g-like loop of -isch; first letter not certain (methodisch not excluded)
+r11	replace	6-7	?	50	only ONE outline stands here, above a struck-out word and tied in by a slanting line; then the full stop. No separate outline for art. The outline (rising stroke, then k-like sign) could not be read safely
+r11	keep	11		50	outline has no visible sign of an indicative ending
+r12	keep	1-2		55	two groups close together, same outline as in r13 and r15
+r12	insert	after 6	?	88	after nicht a heavily struck-out word, and below it a thinner replacement word (long looped downstroke, small 2-like sign, rising stroke); the predicate the editor misses; not read
+r14	replace	3	in	50	sign like the first sign of r15 (in), quite different from the ja at word 8
+r14	keep	8		80	the h-like sign of ja, clear
+r14	insert	after 15	?	35	one more outline at the row end, lines drawn through its first half and a blot after it: probably struck out
+r15	delete	7		80	no formula: a large angle with doubled foot, the reference mark repeated on page 48 (r08)
+r16	delete	1		92	no writing: the long dividing line across the page
+r17	delete	1		80	no formula: a large V-shaped insertion mark, then a small blotted-out letter
+r21	formula	11	$P(1) \& (x)(y)(P(x) \& Seq(x,y) \to P(y)) \to (x)P(x)$	88	longhand; the y of (y) is written over another letter; last bracket is cut by the page edge

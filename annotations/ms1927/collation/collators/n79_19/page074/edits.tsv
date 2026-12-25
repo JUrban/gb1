@@ -1,0 +1,12 @@
+r01	delete	1		50	this is the page number in the corner arc (frame r00), it is not part of the sentence
+r03	formula	1	$(R(a,b) \to S(a,c)) \& (S(a,c) \to T(a,b,c))$	88	Latin capitals R, S, T; the T is overwritten, the long stroke at its top is its own cross-stroke, joined to it, not a separate bar
+r04	formula	1	$\to (R(a,b) \to T(a,b,c))$	90	arrow at the start of the row, large brackets; the top stroke of T is joined to the letter
+r06	keep	1-2		88	two outlines, underlined together, full stop right after; no further outline
+r07	keep	9		90	the numeral 1 with a dot, pairs with the 2. in r08
+r07	replace	10	?	35	there is a separate outline after the numeral (small loop, long upstroke, curl at the top), so the count is right, but it hardly looks like the ordinal repeated; could not read it
+r09	keep	9		45	a dot (prefix ab), then an outline starting with the zu-loop and a round s-like sign; one word, consistent with ab-zu-...; the stem is not certain
+r12	formula	6	$\&, \vee, \to$	95	three signs separated by commas
+r13	formula	7	$\to$	96	single arrow
+r15	formula	1	$A \to B$	96	Latin A and B
+r15	formula	5	$\overline{A} \vee B$	95	bar over A only
+r16	formula	4	$A \to B$	96	Latin A and B

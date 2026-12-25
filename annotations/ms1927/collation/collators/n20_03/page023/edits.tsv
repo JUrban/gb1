@@ -1,0 +1,14 @@
+r00	insert	after 0	23.	60	page number in the corner, ringed off by a curved line; not part of the text
+r03	replace	10	in der	82	sign joined of a small n-stroke and the der-loop, the same as 'in der' at the start of r04 and in r07; plain der in this row (word 3) is the loop alone
+r05	keep	9-10		75	small wavy sign (den) and laenge with a longer end stroke than in r04, where der stands
+r05	formula	11	$\frac{1}{2}$	95	longhand fraction, comma after it
+r05	formula	12	$\frac{1}{4}$	95	longhand fraction, comma after it
+r05	replace	13	$\dots$	90	three dots after the comma, not a full stop
+r10	keep	1-2		70	und stands at the head of the row, then two blotted-out words, then charakteristische; no other und after the insertion
+r11	move	1-5	after r10:1	72	bow over the added words; thin line runs from them up to the blotted-out words between und and charakteristische
+r12	replace	2	überall,	75	clear comma directly after the sign; the participle phrase starts here
+r12	keep	7-8		85	after gedrängt only a comma and one blotted-out sign, then von; no verb outline
+r13	replace	3-4	grössenverhältnissen	70	two outlines close together, written like anordnungs+verhältnisse in r03: one compound
+r17	keep	1-3		85	und-sign, then a struck-out word, then die; no auch
+r19	replace	15	das	80	under the auf-stroke an open e-sign (das), unlike the dark closed loop of 'auf die' earlier in the row and in r20
+r19	replace	17	erfassen	68	outline ends in a short flat stroke, without the descending tail of -ung (cf. wahrnehmung, feststellung)

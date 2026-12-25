@@ -1,0 +1,31 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:hiermit 2:ist 3:der 4:fall 5:erledigt, 6:dass 7:das 8:¤ 9:, 10:zu 11:dem 12:¤ 13:gehört, 14:keine 15:freien 16:variablen 17:enthält.		
+r01	1:haben 2:wir 3:¤ 4:. 5:so 6:ist 7:noch 8:eine 9:genauere 10:überlegung 11:anzustellen 12:beim 13:gleichungsaxiome		'haben wir': word, expected: haben wir aber | liegt vor (Conditional clause opposed to the case just settled; "aber" or another verb is possible.) || 'gleichungsaxiome': word, expected: gleichheitsaxiome | gleichheitsaxiom (The usual term is axiom of equality; pages 100 and 101 have "-gleichheit".)
+r02	1:und 2:bei 3:den 4:schlüssen 5:2. 6:haben. 7:ferner 8:berücksichtigung 9:der 10:einsetzung 11:.		'haben': word, expected: und 3. | oben | hierbei (A finite verb has no place after "bei den schlüssen 2."; the list on pages 94-95 runs 1, 2, 3.) || 'ferner ^ berücksichtigung': missing, expected: ist | unter (Verbless note; possible as a jotting.)
+r03	1:¤		
+r04	1:wir 2:wollen 3:beweisen 4:¤		
+r05	1:¤		
+r06	1:¤	word 1 taken as an insertion into r07	
+r07	1:¤		
+r08	1:~~¤~~	word 1 taken as struck out	
+r09	1:¤		
+r10	1:¤		
+r11	1:einsetzung 2:¤		
+r12	1:¤. 2:wir 3:haben 4:¤		
+r13	1:¤		
+r14	1:zu 2:fall	words 1-2 taken as an insertion into r15	
+r15	1:induktionsschema. 2:¤ 3:.		
+r16	1:-		
+r17	1:¤		
+r18	1:¤		
+r19	1:wir 2:wollen 3:haben: 4:¤		
+r20	1:wir 2:haben 3:nach 4:¤		
+r21	(nothing read)		
+r22	1:daraus 2:nach 3:¤		
+r23	1:¤		
+r24	1:¤		
+r25	1:regel 2:für 3:allzeichen: 4:übergang 5:von 6:¤ 7:zu 8:¤		
+r26	1:wir 2:haben 3:von 4:¤ 5:zu 6:der 7:formel 8:¤		'wir haben': word, expected: wir gehen | wir kommen | wir gelangen ("von ... zu der formel" needs a verb of motion, or "überzugehen" is missing at the end.)
+r27	1:die 2:erste 3:formel 4:gewinnt 5:man 6:¤		'gewinnt man ^ ¤': missing, expected: aus | nach | durch (A preposition is expected before the formula from which the first one is obtained.)
+r28	1:¤	word 1 taken as an insertion into r26	
+r29	1:¤ 2:ferner 3:haben 4:wir 5:¤ 6:.		

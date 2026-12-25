@@ -1,0 +1,9 @@
+r00	insert	after 0	22.	60	page number in the corner bracket at the top left
+r04	insert	after 3	?	45	small separate hook between "ist" and the outline read as "ganz"; the same hook stands in r06 before a struck word
+r07	valid	9		93	raised above the line with a caret after "einwendung", no strike; only the words to the right below are struck, and a loop leads on to "auf" in r09
+r11	valid	4		85	small ligatured sign directly after "werden", raised, no strike-out line; the strike begins only after "und"
+r11	insert	after 4	und	85	after the comma and a blot stands a clear small "und" before the struck passage; from there an arrow leads to "die" in r12
+r16	keep	5		70	one long outline, the same as in r17 word 8, then directly the comma; no outline for a noun
+r18	formula	11	$\frac{1}{4}$	95	fraction; "noch" is put in above with a caret
+r18	formula	15	$\frac{1}{8}$	93	fraction at the row end
+r20	replace	4	?	60	no formula: several shorthand outlines, all struck out with the row

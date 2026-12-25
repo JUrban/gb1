@@ -1,0 +1,27 @@
+r00	replace	1	37.	85	page number 37 with a dot, cut off by a curved line in the top corner; not a formula
+r02	replace	7	?	55	heavily overwritten outline between wir and als (blot at the foot, two long upstrokes): a word, not a formula; not legible to me
+r04	formula	6	$a$	80	single letter a with a long tail, after the almost identical sign for wenn; a small blot stands above it; could be meant as the German letter
+r06	formula	2	$a$-	80	letter a with a hyphen before zähligen; same letter as in r04
+r07	formula	2	$a$	80	same letter a as in r04 and r06
+r07	replace	4	~~dass es, dass a~~	35	struck run after besitzt: sign for dass, a small hook, comma, dass, a, comma; the hook could also make it "das heisst"
+r08	insert	after 0	~~das heisst,~~	40	two signs (e-shaped one and a hook) stand before es at the left margin, outside this frame but inside r09; crossed by the big X
+r08	insert	after 9	~~elementen der menge~~	60	three outlines at the right end of the line after the sign for den, with their own strike-out line; they lie in frame r09
+r11	replace	1	cantorsche	85	longhand "Cantor" with the sch-loop, not a formula; written above dieser satz
+r11	move	1	after r12:1	85	the line under the word runs down on its left into the gap between dieser and satz
+r13	replace	4	~~(frege hat auch ? die~~	20	struck run: a small struck piece, then bracket, longhand Frege and about six outlines down to a sign for die, two strike-out lines; only Frege is sure
+r16	formula	3	$\mathfrak{A}$	92	German A above the line with a slash placing it after menge
+r16	formula	9	$\mathfrak{B}$	92	German B above the line with a slash placing it after andere
+r17	formula	1	$\mathfrak{A}$	65	small German A above the line, crossed out, beside a blotted outline
+r17	struck	1-2		88	the A is crossed out and the strike-out line runs from it through the slash for nicht and on to the end of the line; the line from wenn leads down to the B in r18
+r17	insert	after 3	~~wohl aber eine teilmenge von $\mathfrak{A}$~~	65	outlines to the right of this frame up to the paper edge, on the same strike-out line; continued by the struck beginning of r18
+r18	formula	2	$\mathfrak{B}$	85	German B under the strike-out line
+r18	formula	8	$\mathfrak{B}$	92	German B, start of the valid text, reached by the line from wenn
+r18	formula	12	$\mathfrak{A}$	92	German A after von
+r18	formula	15	$\mathfrak{A}$	92	German A after the slash for nicht
+r18	formula	19	$\mathfrak{B}$	92	German B after von, followed by a blotted-out outline
+r20	formula	12	$A$	85	Latin capital A, struck
+r20	formula	15	$N$	85	Latin capital N, struck
+r21	formula	15	$V$	90	Latin capital V with serifs
+r23	formula	3	$V$	90	Latin capital V with serifs
+r23	replace	12	$v$ die	80	small v written above a blot, slash placing it before the sign for die; could be meant as the German letter
+r23	keep	14-15		90	both signs stand on the paper; the doubled article is on the next page, where no article is written

@@ -1,0 +1,11 @@
+r00	keep	8-9		80	only a small s-shaped sign (aus/und look alike) stands between the two words; same sign as word 1; no further outline
+r03	replace	1	kam	40	k-stroke and m-sign only, no upstroke for a final t; vowel not certain
+r04	delete	1		95	only the underline of "axiomatische methode" in r03, no writing
+r08	keep	13		85	two signs, "zu" and then the same long-tailed sign that is "fall" in r09 word 3
+r10	replace	6	kamen	40	same k-m outline as r03 word 1, no final t, with an extra dot below its left end
+r14	insert	after 8	ist	50	small tick high above the line between "unendlichen" and "es", where the writer sets his raised "ist" (r13, r17); a full stop would sit on the line
+r15	move	1-6	after r13:15	95	r15 is the left part and r14 the right part of one written line: r15 comes straight after r13, then r14
+r17	replace	1	ja	65	tall stroke with an h-like foot, the form of "ja" in sigla; not the small flat sign for "ist" (cf. word 12)
+r17	insert	after 1	die	65	heavy small looped sign at the foot of the insertion mark, before the comma, same form as word 3; the inserted "auch" (r16) stands before it
+r17	keep	9		60	outline begins with a separate small sign, then a stroke and a t-ending; not the form of "bildet" in r09; nothing plainly against the reading
+r19	insert	after 4	?	30	tall narrow V before "ich", at the start of the passage marked off by the long line; perhaps only a reference mark

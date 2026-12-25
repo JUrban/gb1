@@ -1,0 +1,25 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	1:durch 2:dieses 3:dedekindsche 4:axiom 5:wird 6:einerseits		
+r02	1:die 2:existenz 3:„unendlich 4:kleiner“ 5:grössen 6:ausgeschlossen. 7:andrerseits	words 1-7 taken as an insertion into r01	
+r03	1:wird 2:dadurch 3:garantiert, 4:dass, 5:beim 6:ausgehen 7:von 8:einer 9:einheitsgrösse, 10:jedem 11:zahlenmässig 12:(durch 13:gleichungen 14:oder 15:ungleichungen)		
+r04	1:bestimmbaren 2:grössenverhältnis 3:auch 4:eine 5:grösse 6:in 7:unserem 8:system 9:entspricht. 10:diese 11:beiden 12:bestandteile 13:von 14:dem 15:inhalt 16:des		
+r05	1:schnitt 2:axioms 3:können 4:wir, 5:nach 6:hilbert, 7:gesondert 8:zum 9:ausdruck 10:bringen, 11:wobei 12:es 13:nötig 14:ist,		
+r06	1:den 2:begriff, 3:allerdings 4:nur 5:im 6:ganz 7:primitiven, 8:konkreten 9:sinn, 10:heranzuziehen.		
+r07	1:anzahl	word 1 taken as an insertion into r06	
+r08	1:6a) 2:sind 3:¤ 4:irgend 5:zwei 6:grössen, 7:so 8:ist 9:ein 10:genügend 11:grosses 12:vielfaches 13:von 14:¤,		
+r09	1:das 2:heisst 3:eine 4:summe		
+r10	1:¤		
+r11	1:mit 2:hinreichend 3:vielen 4:gliedern, 5:grösser 6:als 7:¤ 8:. 9:(„archimedisches 10:axiom“)		
+r12	1:6b) 2:es 3:ist 4:nicht 5:möglich 6:das 7:system 8:der 9:grössen, 10:durch 11:adjunktion 12:idealer 13:elemente, 14:so 15:zu 16:erweitern,		
+r13	1:dass 2:(bei 3:passender 4:definition 5:der 6:addition) 7:für 8:den 9:erweiterten 10:bereich 11:die 12:forderungen 13:1) 14:- 15:6a) 16:erfüllt 17:bleiben.		
+r14	1:das 2:heisst, 3:es 4:ist 5:in 6:dem 7:system 8:der 9:grössen 10:keine 11:stelle 12:mehr 13:frei 14:für 15:ein 16:zu 17:adjungierendes 18:ding.		
+r15	1:(vollständigkeitsaxiom).		
+r16	(nothing read)		
+r17	1:wir 2:können 3:nun 4:dieses 5:vollständigkeitsaxiom 6:noch 7:weiter 8:zerlegen 9:in 10:zwei 11:axiome:		
+r18	1:6 2:¤) 3:jede 4:grösse 5:kann 6:in 7:eine 8:beliebig 9:vorgeschriebene 10:anzahl 11:gleicher 12:grössen		
+r19	1:in 2:der 3:form 4:¤ 5:(mit 6:vorgeschriebener 7:gliederzahl)		
+r20	1:zerlegt 2:werden. 3:- 4:man 5:beweist, 6:dass 7:¤ 8:durch 9:¤ 10:und 11:die 12:vorgeschriebene 13:anzahl 14:eindeutig 15:bestimmt 16:ist.		
+r21	1:dazu 2:ist 3:¤ 4:die 5:gliederzahl, 6:so 7:wollen 8:wir 9:sagen, 10:¤ 11:ist 12:der 13:¤ 14:teil 15:von 16:¤		'dazu definition': word, expected: definition (terse, perhaps 'definition' alone)
+r22	1:definition 2:oder 3:¤ 4:ist 5:das 6:¤fache 7:von 8:¤ 9:. 10:wir 11:bezeichnen 12:dann 13:die 14:grösse 15:¤ 16:mit 17:¤	word 1 taken as an insertion into r21	
+r23	1:die 2:grösse 3:¤ 4:mit 5:¤ 6:.		'die grösse': missing, expected: und die grösse (the two objects of 'bezeichnen' need a conjunction)

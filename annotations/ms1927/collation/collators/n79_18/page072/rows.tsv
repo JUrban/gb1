@@ -1,0 +1,27 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:ist	word 1 taken as an insertion into r01	
+r01	1:regeln 2:~~¤~~ 3:vergleichbar 4:mit 5:spielregeln) 6:eingeschränkt	word 2 taken as struck out	'regeln vergleichbar': missing, expected: regeln (vergleichbar (the opening bracket is missing)
+r02	1:auf 2:diese 3:weise 4:wird		
+r03	1:nun 2:das 3:problem 4:in 5:der 6:tat 7:ein 8:ganz 9:finites, 10:nämlich 11:es 12:kommt 13:darauf 14:an,	words 1-14 taken as an insertion into r02	
+r04	1:zu 2:zeigen, 3:dass 4:es 5:unmöglich 6:ist		
+r05	1:, 2:dass 3:zwei 4:beweis 5:figuren 6:vorliegen, 7:von 8:deren	words 1-8 taken as an insertion into r04	
+r06	1:endformeln 2:eine 3:die 4:negation 5:der 6:anderen 7:ist.		'endformeln eine die': missing, expected: endformeln die eine die ("die eine die negation der anderen" would be expected)
+r07	1:in 2:diesem 3:ganzen 4:ansatz 5:zur 6:lösung 7:des 8:problems 9:finden 10:wir 11:eine 12:bemerkenswerte		
+r08	1:analogie 2:zu 3:dem 4:grundgedanken 5:und 6:der 7:tendenz 8:der 9:kantischen 10:theorie 11:der 12:erfahrung 13:~~¤~~ 14:.	word 13 taken as struck out	
+r09	1:nämlich 2:für 3:kant 4:handelt 5:es 6:sich 7:um 8:die 9:begründung 10:von 11:gewissen 12:prinzipien, 13:nämlich 14:den		
+r10	1:grundsätze, 2:die 3:nach 4:seiner 5:meinung 6:für 7:die 8:erfahrungswissenschaft 9:unentbehrlich 10:sind 11:(prinzip 12:der 13:erhaltung 14:der		'grundsätze': ending, expected: grundsätzen (apposition to the dative "den", which begins in the row before)
+r11	1:materie 2:der 3:kausalität 4:und 5:andere). 6:von 7:diesen 8:findet 9:er, 10:dass 11:sie 12:über 13:das, 14:was 15:uns		'materie der kausalität': missing, expected: materie, der kausalität | materie, prinzip der kausalität (two principles are listed; a comma or word is missing between them)
+r12	1:in 2:direkter 3:primitiver 4:weise 5:sinnlich 6:gegeben 7:sein 8:kann		
+r13	1:~~¤~~ 2:und 3:auch 4:über 5:das 6:logisch 7:triviale,	word 1 taken as struck out; words 1-7 taken as an insertion into r12	
+r14	1:prinzipiell 2:hinausgehen, 3:oder 4:wie 5:er 6:es 7:ausdrückt, 8:dass 9:es 10:synthetische 11:sätze 12:a 13:priori 14:sind.		'dass es synthetische': word, expected: dass sie synthetische | dass dies synthetische (the subject is "diese prinzipien", parallel to "dass sie ... hinausgehen")
+r15	1:die 2:möglichkeit 3:einer		
+r16	1:solchen 2:erkenntnis 3:ist 4:ihm 5:zunächst 6:einmal 7:schon 8:erkenntnistheoretisch 9:problematisch,	words 1-9 taken as an insertion into r15	
+r17	1:ausserdem 2:aber 3:ist 4:er 5:gar 6:nicht 7:überzeugt, 8:dass 9:jene 10:prinzipien 11:in 12:der 13:form		
+r18	1:wie 2:sie, 3:verflochten 4:mit 5:den 6:vorstellungen 7:von 8:raum 9:und 10:zeit, 11:in 12:der 13:wissenschaft, 14:gebraucht 15:werden, 16:als		'wissenschaft, gebraucht': surplus (the comma cuts the participle off from its phrase)
+r19	1:absolute 2:wahrheiten 3:für 4:~~die~~ 5:wirklichkeit 6:(oder, 7:wie 8:er 9:sagt, 10:für 11:die 12:dinge 13:an 14:sich) 15:gelten 16:können,	word 4 taken as struck out	'für für': surplus (doubled word)
+r20	1:für 2:die	words 1-2 taken as an insertion into r19	
+r21	1:einer	word 1 taken as an insertion into r22	
+r22	1:vielmehr 2:ist 3:ihm 4:gerade 5:das 6:gegenteil 7:gewiss. 8:er 9:hat 10:also 11:das 12:problem		'gewiss. er': word, expected: gewiss. wie er | gewiss. so wie er (72.24 goes on with "so hat auch hier hilbert"; a "wie" clause would explain the comma before it)
+r23	1:begründung 2:von 3:prinzipien, 4:betreffs 5:deren 6:absoluter 7:wahrheit 8:er 9:durchaus 10:ungläubig 11:ist,		
+r24	1:so 2:hat 3:auch 4:hier 5:hilbert 6:das 7:problem 8:die 9:anwendung 10:des 11:aktual 12:unendlichen 13:zu 14:begründen,		
+r25	1:obwohl 2:er 3:gar 4:nicht 5:daran 6:glaubt.		

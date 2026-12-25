@@ -1,0 +1,17 @@
+r02	replace	10	anzahlbegriffes.	70	two outlines: the first is the same as "anzahl" in r04/r05 (flat wave before the z loop); "zahl" in r01 lacks that wave
+r05	keep	16		85	one full stop on the paper, followed by the insertion mark (angle with double foot); the same mark opens r23
+r07	insert	after 1	?	20	short thick upright stroke between "ferner" and "hat"; perhaps only a cancelled start
+r11	insert	after 1	erwähnen!	45	a second outline follows the name inside the box: small stroke above, w-like curve, tail, then an exclamation mark
+r11	move	1	after r12:12	40	boxed note at the right margin, frame lines run off to the right edge; no caret to a word, it is not part of the running sentence
+r15	keep	12-13		60	outline of "alle" gone over with thick ink; tail of "begriff" is that of the singular/nominative form, no dative tail as in r14 word 6
+r16	keep	1		88	small sign of "ist" at the start of the row, same as word 13
+r16	formula	11	$B$	92	Latin B
+r17	formula	3	$B$	92	Latin B, gone over
+r18	formula	10	$B$	92	Latin B
+r18	keep	11-12		85	signs of "kann" and "dieselbe" both clear; the latter equals "dieselbe" in r17
+r19	formula	2	$G$	65	open curve with a hooked downstroke at the right; G rather than C
+r19	keep	15		50	outline after "zu" has no strokes for "gewinnen" or "bekommen"; shape uncertain
+r20	struck	2		70	a line rises from under the row through this word (its second half is also inked over) and ends in the brace holding the replacement written below, r21 1-2
+r23	delete	1		60	no full stop here, only the insertion mark (angle with double foot)
+r25	valid	2		90	the blotted-out sign stands before this word; the outline of "definiert" itself (as on page 34 r05) is clean
+r25	formula	14	$2$	72	a figure 2 with flat foot between "zahl" and "usw."

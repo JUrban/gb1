@@ -1,0 +1,4 @@
+r02	keep	4-6		85	order on the line is the long outline, then the small loop 'es', then the long slanting stroke 'für'; no caret or insertion
+r02	keep	12		85	row ends with the single long slanting stroke 'für'; the next row begins at once with the long outline, no article sign at either place
+r06	move	1-3	after r07:15	93	brace under the three added words; its point comes down between 'der' and 'verlangten'
+r18	formula	14	$\mathit{Seq}$	90	longhand S e q, q with long descender, then a comma

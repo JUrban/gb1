@@ -1,0 +1,1074 @@
+[
+{
+"id": "12.07",
+"name": "IMG_1096_L",
+"li": 7,
+"line": 7,
+"text": "wir können nun das paar ¤) gleich, kleiner oder grösser als ¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.08",
+"name": "IMG_1096_L",
+"li": 8,
+"line": 8,
+"text": "je nach dem ¤ gleich, kleiner oder grösser als ¤ ist im sinn der zahlen. ¤ zu s. 12. eine grösse von der form ¤ . ¤ (wo ¤ und ¤ gewöhnliche zahlen sind) nennen wir mit ¤ kommensurabel. nun brauchen wir noch das dieses schnittaxiom: 6 ¤) jede einteilung der mit einer grösse ¤ kommensurablen grössen in zwei klassen, welche die eigenschaft des schnittes besitzt (dass alle grössen der einen klasse kleiner sind als jede grösse der anderen klasse) wird durch eine grösse erzeugt, welche entweder die grösste in der ersten oder die kleinste in der zweiten klasse ist oder aber zwischen den grössen der ersten und denen der zweiten klasse liegt. wie gelangen wir nun von den grössen zu den masszahlen? wir nehmen zunächst eine beliebige grösse ¤. jedem geordneten zahlenpaar ¤ ) entspricht dann eindeutig eine grösse ¤. zu s. 11. es entspricht aber nicht umgekehrt jeder grösse ein zahlenpaar . dies ist ja die bekannte tatsache der existenz der inkommensurablen grössen. (diagonale des quadrats.) wir müssen also eine andere art der zahlenmässigen darstellung der grössen suchen, welche gleichmässig für die mit ¤ kommensurablen und inkommensurablen grössen gilt. diese gewinnen wir mit hilfe des axioms 6 ) , indem wir die schnittartigen einteilungen der mit ¤ kommensurablen grössen betrachten. wir brauchen dabei immer nur für jede einteilung die klasse der kleineren grössen in betracht zu ziehen, und zum zweck der eindeutigkeit können wir uns auf solche einteilungen beschränken, bei denen diese erste klasse kein letztes element besitzt. jeder solchen klasse entspricht eine menge von zahlenpaaren, nämlich derjenigen paare ¤, für welche ¤ zu der betreffenden klasse gehört. diese menge von paaren hat dann folgende eigenschaften: s. 12 ¤ einschaltung s. 15 ¤ s. 11 u.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.09",
+"name": "IMG_1096_L",
+"li": 9,
+"line": 9,
+"text": "¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.11",
+"name": "IMG_1096_L",
+"li": 11,
+"line": 11,
+"text": "teil sie enthält 1. mindestens",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.12",
+"name": "IMG_1096_L",
+"li": 12,
+"line": 12,
+"text": "ein paar, ¤. nicht alle paare, ¤. kein grösstes paar,",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.13",
+"name": "IMG_1096_L",
+"li": 13,
+"line": 13,
+"text": "4. mit jedem paar auch jedes kleinere. eine solche menge nennen wir „normalmenge“.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.14",
+"name": "IMG_1096_L",
+"li": 14,
+"line": 14,
+"text": "¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.15",
+"name": "IMG_1096_L",
+"li": 15,
+"line": 15,
+"text": "es gilt dann folgendes: ist ¤ irgend eine grösse, so bilden die paare ¤ ,",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.16",
+"name": "IMG_1096_L",
+"li": 16,
+"line": 16,
+"text": "für welche ¤ . ¤ ist, eine normalmenge. und zu zwei verschiedenen grössen gehören",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.17",
+"name": "IMG_1096_L",
+"li": 17,
+"line": 17,
+"text": "verschiedene normalmengen.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.18",
+"name": "IMG_1096_L",
+"li": 18,
+"line": 18,
+"text": "umgekehrt gibt es zu jeder normalmenge eine grösse ¤ , welche die kleinste unter",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.19",
+"name": "IMG_1096_L",
+"li": 19,
+"line": 19,
+"text": "allen den grössen ist , welche für jedes paar ¤ der normalmenge der bedingung",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.20",
+"name": "IMG_1096_L",
+"li": 20,
+"line": 20,
+"text": "¤ genügen. (beweis mit hilfe von 6 ¤ .)",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.21",
+"name": "IMG_1096_L",
+"li": 21,
+"line": 21,
+"text": "auf diese weise entspricht bei zugrundelegung der einheitsgrösse ¤ jeder grösse umkehrbar",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.22",
+"name": "IMG_1096_L",
+"li": 22,
+"line": 22,
+"text": "eindeutig eine normalmenge von zahlenpaaren,",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.23",
+"name": "IMG_1096_L",
+"li": 23,
+"line": 23,
+"text": "diese heisst ihre masszahl. ¤ ferner: jedem grössenpaar ¤ entspricht eine normalmenge, welche das „verhältnis“ der grösse ¤ zu ¤ ausdrückt.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.24",
+"name": "IMG_1096_L",
+"li": 24,
+"line": 24,
+"text": "nun definition von summe und produkt, zunächst inhaltlich: ¤ und ¤ seien zwei masszahlen",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.25",
+"name": "IMG_1096_L",
+"li": 25,
+"line": 25,
+"text": "¤ und ¤ die entsprechenden grössen, dann wird unter ¤ die masszahl von ¤ verstanden.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.26",
+"name": "IMG_1096_L",
+"li": 26,
+"line": 26,
+"text": "¤ferner verstehen wir unter ¤ die masszahl derjenigen grösse ¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "12.27",
+"name": "IMG_1096_L",
+"li": 27,
+"line": 27,
+"text": "(für die einheit ¤) , welche bei zugrundelegung der einheit ¤ die masszahl ¤ hat.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.00",
+"name": "IMG_1096_R",
+"li": 0,
+"line": 0,
+"text": "13.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.01",
+"name": "IMG_1096_R",
+"li": 1,
+"line": 1,
+"text": "dass diese definitionen von den einheiten ganz unabhängig sind, erkennt man folgendermassen",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.02",
+"name": "IMG_1096_R",
+"li": 2,
+"line": 2,
+"text": "¤ ist die menge aller paare ¤ , ¤ ,",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.03",
+"name": "IMG_1096_R",
+"li": 3,
+"line": 3,
+"text": "wo ¤, ¤ ) zu ¤ und ¤ zu ¤ , gehört. ¤ ist kleiner als ¤,",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.04",
+"name": "IMG_1096_R",
+"li": 4,
+"line": 4,
+"text": "wenn ¤ echte teilmenge von ¤ ist",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.05",
+"name": "IMG_1096_R",
+"li": 5,
+"line": 5,
+"text": "ebenso ist ¤. die menge der paare ¤ , ¤ ,",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.06",
+"name": "IMG_1096_R",
+"li": 6,
+"line": 6,
+"text": "wo ¤ zu ¤ und ¤ zu ¤ gehört.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.07",
+"name": "IMG_1096_R",
+"li": 7,
+"line": 7,
+"text": "die „eins“ (als reelle zahl) ist die",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.08",
+"name": "IMG_1096_R",
+"li": 8,
+"line": 8,
+"text": "menge der paare ¤ , für welche ¤ ebenso definition von ¤ )",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.09",
+"name": "IMG_1096_R",
+"li": 9,
+"line": 9,
+"text": "die „zwei“ die menge der paare ¤ , für welche ¤ ist usw. ¤ ist kleiner als ¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.10",
+"name": "IMG_1096_R",
+"li": 10,
+"line": 10,
+"text": "dann und nur dann, wenn",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.11",
+"name": "IMG_1096_R",
+"li": 11,
+"line": 11,
+"text": "die ¤ ist die menge der paare ¤ , für welche ¤ ist. ¤ zu ¤ gehört",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.12",
+"name": "IMG_1096_R",
+"li": 12,
+"line": 12,
+"text": "das system der positiven reellen",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.13",
+"name": "IMG_1096_R",
+"li": 13,
+"line": 13,
+"text": "zahlen, zu dem wir so gelangen, hat folgende eigenschaften: es",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.14",
+"name": "IMG_1096_R",
+"li": 14,
+"line": 14,
+"text": "1.) es gibt eine addition und eine multiplikation, für welche das assoziative, kommutative und distributive gesetz",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.15",
+"name": "IMG_1096_R",
+"li": 15,
+"line": 15,
+"text": "erfüllt sind",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.16",
+"name": "IMG_1096_R",
+"li": 16,
+"line": 16,
+"text": "2.) ¤ und ¤ sind verschieden.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.17",
+"name": "IMG_1096_R",
+"li": 17,
+"line": 17,
+"text": "3) sind",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.18",
+"name": "IMG_1096_R",
+"li": 18,
+"line": 18,
+"text": "¤ und ¤ verschieden, so hat entweder die gleichung",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.19",
+"name": "IMG_1096_R",
+"li": 19,
+"line": 19,
+"text": "¤ oder ¤ eine lösung",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.20",
+"name": "IMG_1096_R",
+"li": 20,
+"line": 20,
+"text": "(dass beides nicht zugleich eintritt, folgt aus dem vorigen) ¤ (hierdurch wieder ¤ ,",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.21",
+"name": "IMG_1096_R",
+"li": 21,
+"line": 21,
+"text": "definiert.)",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.22",
+"name": "IMG_1096_R",
+"li": 22,
+"line": 22,
+"text": "4) es gibt für die multiplikation eine",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.23",
+"name": "IMG_1096_R",
+"li": 23,
+"line": 23,
+"text": "einheit ¤ derart, dass",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.24",
+"name": "IMG_1096_R",
+"li": 24,
+"line": 24,
+"text": "¤ (für jedes ¤ ) ist .",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.25",
+"name": "IMG_1096_R",
+"li": 25,
+"line": 25,
+"text": "5) die gleichung ¤ hat für jedes ¤ eine lösung . (aus dem (dass die lösung eindeutig ist, folgt vorigen)",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.26",
+"name": "IMG_1096_R",
+"li": 26,
+"line": 26,
+"text": "definition ¤ , wenn ¤ , so ist ¤ ,",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.27",
+"name": "IMG_1096_R",
+"li": 27,
+"line": 27,
+"text": "wenn ¤, so ist ¤. es gilt dann ¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "13.28",
+"name": "IMG_1096_R",
+"li": 28,
+"line": 28,
+"text": "¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "14.00",
+"name": "IMG_1097_L",
+"li": 0,
+"line": 0,
+"text": "14.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "14.01",
+"name": "IMG_1097_L",
+"li": 1,
+"line": 1,
+"text": "6) für jede zahl ¤ gibt es ein ¤ , sodass ¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "14.02",
+"name": "IMG_1097_L",
+"li": 2,
+"line": 2,
+"text": "lösbar ist .",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "14.16",
+"name": "IMG_1097_L",
+"li": 16,
+"line": 16,
+"text": "so",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "14.18",
+"name": "IMG_1097_L",
+"li": 18,
+"line": 18,
+"text": "7) haben wir eine normalmenge von zahlenpaaren ¤ , so gibt es eine",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "14.19",
+"name": "IMG_1097_L",
+"li": 19,
+"line": 19,
+"text": "reelle zahl ¤ derart, dass die paare der menge in ihrer gesamtheit übereinstimmen",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "14.20",
+"name": "IMG_1097_L",
+"li": 20,
+"line": 20,
+"text": "mit den",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "14.21",
+"name": "IMG_1097_L",
+"li": 21,
+"line": 21,
+"text": "zahlenpaaren, für welche ¤ ist kleiner als ¤ . ¤ ist hiernach die kleinste zahl, welche grösser ist als alle diese ¤ .",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "14.23",
+"name": "IMG_1097_L",
+"li": 23,
+"line": 23,
+"text": "(diese reelle zahl ist nämlich die normalmenge selbst.) selbst loslösung von der definition und statuierung von 1) ¤) als selbstständiges axiomsystem möglich ! umgekehrt wird durch die vorhergehenden",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "14.24",
+"name": "IMG_1097_L",
+"li": 24,
+"line": 24,
+"text": "(bei dieser axiomatik ist wesentlich, dass wir die ganzen zahlen erst von 1 an nehmen !).",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "14.28",
+"name": "IMG_1097_L",
+"li": 28,
+"line": 28,
+"text": "¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "14.30",
+"name": "IMG_1097_L",
+"li": 30,
+"line": 30,
+"text": "betrachtungen dieses axiomensystem auf eine tiefere schicht von axiomen, nämlich den der grössenlehre zurückgeführt",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "15.00",
+"name": "IMG_1097_R",
+"li": 0,
+"line": 0,
+"text": "15.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "15.12",
+"name": "IMG_1097_R",
+"li": 12,
+"line": 12,
+"text": "¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "15.13",
+"name": "IMG_1097_R",
+"li": 13,
+"line": 13,
+"text": "vorteil unabhängigkeit von der art der einführung der diese einführung der reellen zahl entspricht der dedekindschen darstellung, wo",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "15.14",
+"name": "IMG_1097_R",
+"li": 14,
+"line": 14,
+"text": "die reellen zahlen als schnitte charakterisiert werden.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "15.15",
+"name": "IMG_1097_R",
+"li": 15,
+"line": 15,
+"text": "von hier aus kann man auch leicht zu den anderen darstellungen übergehen.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "15.16",
+"name": "IMG_1097_R",
+"li": 16,
+"line": 16,
+"text": "die darstellung durch aufsteigende folgen von brüchen (nach weierstrass und cantor )",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "15.17",
+"name": "IMG_1097_R",
+"li": 17,
+"line": 17,
+"text": "(„fundamentalreihe“) erhalten wir so; wir sagen die folge",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "15.18",
+"name": "IMG_1097_R",
+"li": 18,
+"line": 18,
+"text": "¤ ist eine zu der positiven reellen zahl ¤ gehörige fundamentalreihe,",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.00",
+"name": "IMG_1098_L",
+"li": 0,
+"line": 0,
+"text": "16.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.01",
+"name": "IMG_1098_L",
+"li": 1,
+"line": 1,
+"text": "wenn erstens ¤, ¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.03",
+"name": "IMG_1098_L",
+"li": 3,
+"line": 3,
+"text": "wenn zweitens alle paare ¤ , ¤ in ¤ (als menge) vorkommen",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.04",
+"name": "IMG_1098_L",
+"li": 4,
+"line": 4,
+"text": "und wenn drittens jedes in ¤ vorkommende paar ¤ von einem paar ¤ übertroffen wird.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.07",
+"name": "IMG_1098_L",
+"li": 7,
+"line": 7,
+"text": "die darstellung durch den dezimalbruch unter hinzunahme erhält man der 0 zu den ganzen zahlen so:",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.08",
+"name": "IMG_1098_L",
+"li": 8,
+"line": 8,
+"text": "man nehme zu einer",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.09",
+"name": "IMG_1098_L",
+"li": 9,
+"line": 9,
+"text": "zunächst die grösste positive ganze zahl ¤ , für welche",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.10",
+"name": "IMG_1098_L",
+"li": 10,
+"line": 10,
+"text": "¤ oder falls es eine solche nicht gibt die 0. dann gibt es ein",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.11",
+"name": "IMG_1098_L",
+"li": 11,
+"line": 11,
+"text": "und nur ein ¤, sodass",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.12",
+"name": "IMG_1098_L",
+"li": 12,
+"line": 12,
+"text": "¤ im fall ¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.13",
+"name": "IMG_1098_L",
+"li": 13,
+"line": 13,
+"text": "und es ist ¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.14",
+"name": "IMG_1098_L",
+"li": 14,
+"line": 14,
+"text": "man nehme nun die grösste zahl ¤, für welche ¤ , bzw. ¤ .",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.15",
+"name": "IMG_1098_L",
+"li": 15,
+"line": 15,
+"text": "dabei ist . ¤ .",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.16",
+"name": "IMG_1098_L",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.17",
+"name": "IMG_1098_L",
+"li": 17,
+"line": 17,
+"text": "¤ usw.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.18",
+"name": "IMG_1098_L",
+"li": 18,
+"line": 18,
+"text": "auf diese weise erhält man fortsetzung eindeutig eine folge ¤ von ganzen zahlen",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.19",
+"name": "IMG_1098_L",
+"li": 19,
+"line": 19,
+"text": "wo ¤ und ¤ .",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.20",
+"name": "IMG_1098_L",
+"li": 20,
+"line": 20,
+"text": "kann dann noch im dezimalsystem geschrieben werden. dies ist die darstellung durch den dezimalbruch",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.21",
+"name": "IMG_1098_L",
+"li": 21,
+"line": 21,
+"text": "wobei die periode periode ¤ vermieden wird. entsprechend gibt es auch eine darstellung",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.23",
+"name": "IMG_1098_L",
+"li": 23,
+"line": 23,
+"text": "durch einen dualbruch. hier hat man ¤ oder 1",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.24",
+"name": "IMG_1098_L",
+"li": 24,
+"line": 24,
+"text": "¤ und ¤ oder ¤ je nach dem",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.25",
+"name": "IMG_1098_L",
+"li": 25,
+"line": 25,
+"text": "¤ oder ¤ ist .",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.26",
+"name": "IMG_1098_L",
+"li": 26,
+"line": 26,
+"text": "¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.28",
+"name": "IMG_1098_L",
+"li": 28,
+"line": 28,
+"text": "formale vergleichung der verschiedenen darstellungsweisen: 1) (normalmenge funktion zweier variablen ¤, ¤ mit werten",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.30",
+"name": "IMG_1098_L",
+"li": 30,
+"line": 30,
+"text": "0 1. bestimmte eigenschaften.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "16.31",
+"name": "IMG_1098_L",
+"li": 31,
+"line": 31,
+"text": "fundamentalreihe funktionenpaar ¤ mit werten ¤. wieder gewisse eigenschaften monoton wachsende, nicht unbegrenzt wachsende .",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.00",
+"name": "IMG_1100_L",
+"li": 0,
+"line": 0,
+"text": "¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.01",
+"name": "IMG_1100_L",
+"li": 1,
+"line": 1,
+"text": "20. § 2.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.05",
+"name": "IMG_1100_L",
+"li": 5,
+"line": 5,
+"text": "die ersetzung der axiomatik durch die intuitive begründung logische begründung der arithmetik begründung durch die",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.06",
+"name": "IMG_1100_L",
+"li": 6,
+"line": 6,
+"text": "man kann nun mit dieser axiomatischen begründung in gewisser beziehung auch zufrieden sein.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.07",
+"name": "IMG_1100_L",
+"li": 7,
+"line": 7,
+"text": "nämlich die axiomatik bietet zwar eine ausreichende grundlage für die entwicklung der theorie, aber sie",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.08",
+"name": "IMG_1100_L",
+"li": 8,
+"line": 8,
+"text": "geht aus von der annahme eines systems von dingen, innerhalb dessen gewisse",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.09",
+"name": "IMG_1100_L",
+"li": 9,
+"line": 9,
+"text": "verknüpfungen mit bestimmten eigenschaften besteht. ob aber so ein system möglich ist , das",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.11",
+"name": "IMG_1100_L",
+"li": 11,
+"line": 11,
+"text": "bleibt zunächst dahin gestellt.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.14",
+"name": "IMG_1100_L",
+"li": 14,
+"line": 14,
+"text": "diese problematik erscheint als ein selbstgeschaffenes",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.15",
+"name": "IMG_1100_L",
+"li": 15,
+"line": 15,
+"text": "leiden. gerade die nähere betrachtung unserer axiome für die gewöhnlichen",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.17",
+"name": "IMG_1100_L",
+"li": 17,
+"line": 17,
+"text": "zahlen und nachher für die reellen zahlen drängt uns zu einer direkteren und konkreteren behandlung des gegenstandes.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.18",
+"name": "IMG_1100_L",
+"li": 18,
+"line": 18,
+"text": "wir brauchen uns nicht in einer so platonischen distanz zu halten und so geheimnisvoll von irgend einem",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.19",
+"name": "IMG_1100_L",
+"li": 19,
+"line": 19,
+"text": "doch system von dingen zu reden; ist es nicht viel natürlicher uns die dinge",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.20",
+"name": "IMG_1100_L",
+"li": 20,
+"line": 20,
+"text": "wirklich zu bilden und vorzuführen? wir wollen diesen gedanken des genaueren",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.21",
+"name": "IMG_1100_L",
+"li": 21,
+"line": 21,
+"text": "in der zahlentheorie und der analysis verfolgt",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.22",
+"name": "IMG_1100_L",
+"li": 22,
+"line": 22,
+"text": "was zunächst die zahlentheorie betrifft, so können wir hier ausgehen",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.23",
+"name": "IMG_1100_L",
+"li": 23,
+"line": 23,
+"text": "von irgend einem in vorstellbarer weise festgelegten dinge 1",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "20.24",
+"name": "IMG_1100_L",
+"li": 24,
+"line": 24,
+"text": "welche wir am besten als einen prozess des anfügens eines ausgangs operation des weitergehens dinges wählen.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.00",
+"name": "IMG_1100_R",
+"li": 0,
+"line": 0,
+"text": "21.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.01",
+"name": "IMG_1100_R",
+"li": 1,
+"line": 1,
+"text": "nehmen wir zb eins für die einfach das übliche symbol 1 und für das weitergehen das",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.04",
+"name": "IMG_1100_R",
+"li": 4,
+"line": 4,
+"text": "dahintersetzen von noch einer 1, so bekommen wir als objekte unserer theorie die figuren",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.06",
+"name": "IMG_1100_R",
+"li": 6,
+"line": 6,
+"text": "1, 11, 111, bemerkung einfügen, dass wir",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.07",
+"name": "IMG_1100_R",
+"li": 7,
+"line": 7,
+"text": "gewöhnlichen ziffern nicht auskommen nur einen die bezeichnung einführen",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.08",
+"name": "IMG_1100_R",
+"li": 8,
+"line": 8,
+"text": "und es scheint, dass wir an der reihe der so erhaltenen figuren die",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.09",
+"name": "IMG_1100_R",
+"li": 9,
+"line": 9,
+"text": "axiome der zahlentheorie uns direkt klar machen können. ¤ auf s. 29",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.10",
+"name": "IMG_1100_R",
+"li": 10,
+"line": 10,
+"text": "passen wir aber hier genau auf, so bemerken wir einen grundsätzlichen mangel.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.11",
+"name": "IMG_1100_R",
+"li": 11,
+"line": 11,
+"text": "nämlich wir gelangen auf die angegebene weise gar nicht zu der fertigen zahlenreihe .",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.12",
+"name": "IMG_1100_R",
+"li": 12,
+"line": 12,
+"text": "wir können zwar in der bildung von figuren",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.13",
+"name": "IMG_1100_R",
+"li": 13,
+"line": 13,
+"text": "11 1 . (wir wollen sie zahlzeichen nennen)",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.14",
+"name": "IMG_1100_R",
+"li": 14,
+"line": 14,
+"text": "beliebig weit gehen. aber das was uns dann von der zahlenreihe fehlt ist immer noch unvergleichlich",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.15",
+"name": "IMG_1100_R",
+"li": 15,
+"line": 15,
+"text": "mehr als das, was wir haben.",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.17",
+"name": "IMG_1100_R",
+"li": 17,
+"line": 17,
+"text": "wir müssen also, um die zahlentheorie in der üblichen form",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.18",
+"name": "IMG_1100_R",
+"li": 18,
+"line": 18,
+"text": "zu gewinnen noch das prinzip, gleichsam als einen",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.19",
+"name": "IMG_1100_R",
+"li": 19,
+"line": 19,
+"text": "grundsatz hinzunehmen, dass die zahlzeichen als eine fertige gesamtheit (eine fertige reihe)",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.20",
+"name": "IMG_1100_R",
+"li": 20,
+"line": 20,
+"text": "betrachtet werden. ¤ („es",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.21",
+"name": "IMG_1100_R",
+"li": 21,
+"line": 21,
+"text": "bereich ein, in dem es das betreffende gibt.)",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.22",
+"name": "IMG_1100_R",
+"li": 22,
+"line": 22,
+"text": "in der tat wenden wir die totalität der zahlenreihe überall da stillschweigend an, wo",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.23",
+"name": "IMG_1100_R",
+"li": 23,
+"line": 23,
+"text": "wir davon sprechen, dass es eine zahl von gewissen eigenschaften gibt. gibt“ schliesst die bezugnahme auf eine gesamtheit oder einen ¤",
+"run": "data/ms1927/C10_TL2"
+},
+{
+"id": "21.24",
+"name": "IMG_1100_R",
+"li": 24,
+"line": 24,
+"text": "zb schliessen wir immer so: ist irgend ein zahlenprädikat vorgelegt, so ist die",
+"run": "data/ms1927/C10_TL2"
+}
+]

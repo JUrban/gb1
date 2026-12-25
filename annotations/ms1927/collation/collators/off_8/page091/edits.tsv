@@ -1,0 +1,20 @@
+r01	insert	after 0	91.	95	page number in the corner, inside a curved line; r00 is only its last digit
+r04	insert	after 12	?	60	after the last word a drawn sign: upright bar with cross-strokes at top and bottom, beside it an arrow pointing up (a little picture, no word)
+r05	delete	4		50	no full stop after the third outline, only a faint smudge lower down
+r05	formula	5	$\mathfrak{S}, \mathfrak{S}\to\mathfrak{T} / \mathfrak{T}; \mathfrak{S}, \mathfrak{S}\to\mathfrak{T} / \mathfrak{T}$	75	drawn twice: first as a fork, S at left and S->T at right, two lines meeting at T below; then as a figure, S above S->T, a rule, T below
+r06	insert	after 5	in der	88	valid outline between the struck words and word 6, same form as the last outline of the row
+r06	keep	14-15		70	outline has no beginning stroke for "ein-", unlike r10 word 7; same form as r08 word 2
+r06	formula	11	$\mathfrak{T}$	82	same letter as below the rule in r05
+r07	keep	1		75	first part differs from the outline of r04 word 12; second part clear
+r07	formula	9	$\mathfrak{S}$	82	same letter as the upper one in r05
+r07	formula	16	$\mathfrak{S}$	82	same letter as the upper one in r05
+r08	keep	12		70	one outline, second part as in r08 word 2, no "ein-" stroke
+r09	keep	11-12		80	last outline is a small hook with long loop, same as r07 word 7
+r11	formula	5	$\delta$	90	round letter with tall hooked stem, as in r13
+r12	formula	5	$\delta$	90	same letter as r11
+r12	formula	14	$\delta$	90	same letter, underlined together with word 13
+r12	keep	13-17		85	words 13-14 stand on the line, underlined together like a heading; words 15-17 follow and run on into r13; no insertion mark
+r13	formula	7	$\delta 0$	92	delta followed by 0
+r13	formula	12	$\delta \mathfrak{k}'$	70	delta, letter k written over a correction, stroke; Fraktur or Latin k not certain
+r13	formula	15	$\mathfrak{k}$	70	same letter k, without stroke; Fraktur or Latin not certain
+r16	keep	2-3		85	the slanted stroke is followed directly by word 3, no outline between

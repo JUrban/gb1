@@ -1,0 +1,19 @@
+r00	replace	1	57.	93	page number 57. in the corner, set off by a curved line; not a formula
+r05	keep	3		80	small e-loop with a wavy tail, as "dann" in the sigla; no hook as in "da" or "hier"
+r06	formula	5	$r_1, r_2, \dots$	96	r index 1, comma, r index 2, comma, four dots
+r07	formula	11	$n$	95	single letter n
+r07	formula	14	$a$	93	single letter a inside the bracket
+r08	formula	1	$r_\nu < n$	95	r with index nu, <, n
+r08	formula	2	$< a$	95	inside the bracket: < a
+r08	formula	8	$n$	95	single letter n after the outline for "zahl"; the scribbled sign before word 6 is struck out
+r16	formula	2	$p_1 \dots p_k$	95	p index 1, four dots, p index k (k written over)
+r16	delete	3-4		88	the dot and second mark are the dots and p_k of the formula at 2; no further outline
+r16	insert	after 6	wäre	92	short thick slanting tick high to the right of "so", the same sign as on page060 r11
+r17	delete	1-2		75	no formula of their own: upper limits k and bars of the two product signs of r18, given there
+r18	formula	1	$\prod_{\nu=1}^{k} \frac{1}{1 - \frac{1}{p_\nu}} = \prod_{\nu=1}^{k} (1 + \frac{1}{p_\nu} + \frac{1}{p_\nu^2} + \dots)$	94	before it, at the left, a sum over n = 1 to infinity of 1/n that is struck out; the limits k stand in frame r17, the denominator in r19
+r19	delete	1		78	only the lower part of the first fraction and product sign of r18, given there
+r20	delete	1		78	only the infinity sign above the sum and the top of the fraction of r21, given there
+r21	formula	1	$= \sum_{n=1}^{\infty} \frac{1}{n}$	96	infinity sign stands in frame r20
+r27	formula	6	$(1 + \frac{1}{p_1} + \frac{1}{p_1^2} + \dots + \frac{1}{p_1^{n_1}})$	95	last exponent n with index 1
+r28	formula	1	$\cdot (1 + \frac{1}{p_2} + \dots + \frac{1}{p_2^{n_2}})$	94	thick product dot first; exponent n_2 and closing bracket stand just outside the frame at the right
+r29	formula	1	$\cdot \dots \cdot (1 + \frac{1}{p_k} + \dots + \frac{1}{p_k^{n_k}})$	90	dot, a row of dashes across the line for the omitted factors, thick dot, then the last factor; exponent cramped at the page edge

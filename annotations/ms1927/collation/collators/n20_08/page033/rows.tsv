@@ -1,0 +1,26 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:31.		
+r01	1:aber 2:hier 3:in 4:dem 5:fall, 6:wo 7:wir 8:die 9:existenz 10:der 11:oberen 12:grenze 13:allgemein 14:beweisen 15:wollen,		
+r02	1:haben 2:wir 3:kein 4:allgemeines 5:verfahren 6:zur 7:verfügung, 8:durch 9:das 10:wir 11:die 12:unzulässige 13:definition 14:durch 15:eine 16:zulässige		
+r03	1:ersetzen 2:könnten.		
+r04	1:nun 2:gibt 3:es 4:noch 5:einen 6:anderen 7:weg, 8:wie 9:man 10:versuchen 11:kann 12:und 13:versucht		'wie man': word, expected: den man | wie man ("einen weg, den man versuchen kann und versucht hat" is the regular relative.)
+r05	(nothing read)		
+r06	1:hat, 2:über 3:den 4:standpunkt 5:der 6:axiomatik 7:hinauszukommen. 8:während 9:wir		
+r07	1:vordem 2:uns 3:die 4:dinge, 5:welche 6:den 7:axiomen 8:genügen 9:sollten,		'vordem uns': word, expected: vordem | vorhin | vordem nur ("uns die dinge suchten" is odd beside "können wir versuchen, diese dinge zu entnehmen".)
+r08	1:im 2:bereiche 3:des 4:anschaulichen 5:suchten, 6:können 7:wir 8:auch 9:versuchen, 10:diese 11:dinge		
+r09	1:aus 2:dem 3:bereich 4:des 5:abstrakten 6:zu 7:entnehmen		
+r10	1:. 2:da 3:wir 4:uns 5:hier 6:nicht 7:auf 8:irgend 9:eine 10:spezielle 11:theorie		
+r11	1:können	word 1 taken as an insertion into r12	
+r12	1:stützen, 2:ohne 3:in 4:einen 5:zirkel 6:zu		'stützen, können': order, expected: stützen können, (The comma stands on the wrong side of "können".)
+r13	1:verfallen, 2:so 3:kann 4:dieses 5:gebiet 6:des 7:abstrakten 8:nur 9:die 10:allgemeine		
+r14	1:logik 2:sein.		
+r15	1:in 2:der 3:tat	words 1-3 taken as an insertion into r16	
+r16	1:in 2:dieser 3:richtung 4:sind 5:zwei 6:versuche 7:unternommen 8:worden.		
+r17	1:(frege 2:„grundlagen 3:der 4:arithmetik“ 5:1884. 6:dedekind, 7:„was 8:sind 9:und 10:was 11:sollen		
+r18	1:die 2:zahlen“ 3:1888.) 4:(frege 5:grundgesetze.)		'frege grundgesetze': word, expected: frege, grundgesetze der arithmetik (Shortened title, probably an addition; possible as it stands.)
+r19	1:dedekind 2:geht 3:aus 4:von 5:dem 6:begriff 7:der 8:umkehrbar 9:eindeutigen 10:abbildung. 11:mit 12:hilfe 13:dieses		
+r20	1:begriffs 2:definiert 3:er 4:: 5:eine 6:menge 7:heisst 8:unendlich, 9:wenn 10:es 11:eine 12:umkehrbar 13:eindeutige 14:abbildung		
+r21	1:auf 2:eine 3:echte 4:teilmenge 5:gibt. 6:¤		'gibt. ¤': surplus (A formula stands alone after the full stop, directly before "ist für die dinge".) || 'abbildung ^ auf': missing, expected: derselben | von ihr (The set that is mapped is not named.)
+r22	1:ist 2:für 3:die 4:dinge 5:eines 6:systems 7:eine 8:eindeutige 9:funktion 10:¤ 11:(sie 12:braucht 13:nicht 14:umkehrbar 15:eindeutig 16:zu 17:sein)		
+r23	1:definiert, 2:derart, 3:dass 4:¤ 5:wieder 6:ein 7:ding 8:des 9:systems 10:ist, 11:so 12:heisst 13:eine 14:gesamtheit 15:von 16:solchen 17:dingen		
+r24	1:eine 2:„kette“ 3:mit 4:bezug 5:auf 6:¤, 7:wenn 8:zugleich 9:mit 10:¤ 11:auch 12:¤ 13:zur 14:gesamtheit 15:gehört.		

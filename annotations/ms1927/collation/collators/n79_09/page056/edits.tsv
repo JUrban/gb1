@@ -1,0 +1,12 @@
+r00	replace	1	53.	92	page number 53 with full stop, set off by a curved line; no formula
+r02	replace	4	zermeloschen	50	longhand capital Z joined to a descending looped stroke like the sch of 'schlussweise'/'schema'; the letter Z is certain, the expansion is an inference (else read $Z$)
+r04	insert	after 4	jede	40	small outline above the line, like the sign for 'jede', tied by a slanting stroke that comes down just behind 'die'; ending of the word uncertain (jede/jeder/jeweiligen)
+r08	replace	2	nämlich	85	outline is n + lb with a final flat stroke, the sign for 'nämlich' (same as first word of page057 r03); too short for 'insbesondere'
+r11	delete	17		85	only the closing quotation mark belonging to r12 'finite schliessen', which reaches up behind 'der'; no word
+r11	keep	9		50	outline be- ... with rising final t; nothing at the ink decides against the reading, no form of 'beschränkt' visible
+r16	formula	1	$\varphi(0) =$	92	phi (thickly corrected), (0), equals sign; then the shorthand word
+r16	keep	2		65	shorthand outline with b- and rising final t after the equals sign; differs from 'gegeben' at the end of r20
+r17	formula	1	$\varphi(n+1) = B(\varphi(n))$	93	clear; B in the Latin script of N1/N5
+r18	formula	8	$\varphi(n)$	95	clear
+r20	formula	5	$n$	92	longhand n, end of the underlined stretch
+r20	formula	16	$\varphi(n)$	95	clear

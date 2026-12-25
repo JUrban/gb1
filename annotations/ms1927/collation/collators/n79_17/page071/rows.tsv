@@ -1,0 +1,22 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤ 2:von 3:dem 4:finiten 5:standpunkt 6:werden 7:wir 8:nun 9:die 10:gleichsetzung 11:von 12:widerspruchsfreiheit 13:und 14:existenz 15:und		'von dem finiten': word, expected: vor dem finiten | auf dem finiten (elsewhere "vom finiten standpunkt"; the sign ¤ before it may hide a word or page number)
+r01	1:aufgeben	word 1 taken as an insertion into r00	
+r02	1:die 2:widerspruchsfreiheit 3:in 4:einem 5:rein 6:negativen 7:sinne 8:verstehen. 9:nämlich 10:widerspruchsfreiheit 11:heisst:		
+r03	1:die 2:axiome 3:führen 4:nicht 5:zum 6:widerspruch, 7:oder 8:genauer 9:sagt: 10:das 11:schliessen 12:aus 13:den 14:axiomen		'genauer sagt': word, expected: genauer gesagt (fixed phrase needs the participle)
+r04	1:führt 2:nicht 3:zum 4:widerspruch.		
+r05	1:hier 2:sehen 3:wir 4:nun 5:gleich, 6:dass 7:der 8:nachweis 9:der 10:widerspruchsfreiheit 11:eine 12:simultane		
+r06	1:berücksichtigung 2:der 3:mathematischen 4:axiome 5:und 6:des 7:logischen 8:schliessens 9:erfordert, 10:wie 11:sie		
+r07	1:hilbert 2:bereits 3:in 4:seinem 5:heidelberger 6:vortrag 7:als 8:erfordernis 9:erklärt 10:hat.		
+r08	1:genauer 2:aber 3:sehen 4:wir, 5:dass 6:ein 7:finiter 8:nachweis 9:der 10:widerspruchsfreiheit 11:grundsätzlich		
+r09	1:dann 2:und 3:nur 4:dann 5:möglich 6:ist		
+r10	1:, 2:wenn	words 1-2 taken as an insertion into r09	
+r11	1:1. 2:die 3:axiome 4:sich 5:durch 6:finite 7:objekte 8:darstellen 9:lassen		
+r12	1:2. 2:das 3:logische 4:schliessen 5:durch 6:finite 7:prozesse 8:repräsentiert 9:werden 10:kann.		
+r13	1:das 2:erste 3:ist 4:uns 5:bereits 6:grundsätzlich 7:bekannt. 8:denn 9:wir 10:wissen 11:ja, 12:dass 13:mit 14:hilfe 15:der		
+r14	1:logischen 2:formel 3:sprache 4:die 5:axiome 6:sich 7:auf 8:schreiben 9:lassen; 10:das 11:ist 12:die 13:eine 14:entdeckung		
+r15	1:des 2:logik 3:kalküls.		
+r16	1:die 2:zweite 3:entdeckung 4:aber 5:ist, 6:dass 7:die 8:beweisgänge 9:beim 10:logischen 11:schliessen 12:sich		
+r17	1:auf 2:eine 3:ganz 4:beschränkte 5:reihe 6:von 7:prozessen 8:zurückführen 9:lassen		
+r18	1:aufzählbare	word 1 taken as an insertion into r17	
+r19	1:derart, 2:dass 3:ein 4:mathematischer 5:beweis 6:sich 7:formal 8:nachbilden 9:lässt 10:durch 11:eine 12:figur, 13:genauer		
+r20	1:eine 2:formelfolge, 3:in 4:der 5:die 6:bildung 7:einer 8:formel 9:aus 10:den 11:vorhergehenden 12:durch 13:ganz 14:bestimmte 15:formale		

@@ -1,0 +1,45 @@
+r02	keep	5		55	one outline: the zu-stem, then an e-like loop and a descending g stroke; the article before it is the sign for das; -legen is possible, a noun in -ung is not
+r06	keep	2		55	small 2-like sign with a flat tail, the same as the usual sign for man; no outline of a longer verb
+r06	delete	3		75	a full stop and a closing bracket struck through with a squiggle; no formula
+r06	keep	6		85	longhand capital Z with a full stop, the abbreviated name
+r06	keep	12		60	the outline begins with the open d-loop like word 8, not with the hook of menge
+r07	formula	5	$El(x,y)$	90	E drawn like an epsilon with a loop, then l(x,y)
+r07	formula	6	$x$	93	x after the opening quotation mark
+r07	formula	10	$y$	93	y before the closing quotation mark
+r08	keep	6-7		50	two outlines, the second with the zu-stem and a sign set low at its end; nothing speaks against the reading
+r08	formula	9	$\&, \vee, \to, \overline{\phantom{A}}, (x), (Ex)$	88	list of signs separated by commas; the fourth is a bare bar with nothing under it
+r09	replace	8	formal	65	the same outline as word 11 (long rising stroke, arch, small loop), which is read formal
+r09	keep	11		70	outline clear, identical with word 8
+r10	formula	3	$x=y$	96	x=y before the full stop and closing bracket
+r11	keep	6-7		80	clear full stop and a wide gap between the two words
+r11	formula	12	$R(x,y)$	90	R in the Latin script manner
+r12	keep	1-2		75	two outlines, one above the other in the margin, colon after the second; one compound broken over two lines
+r12	move	1-2	after r12:14	60	boxed in the margin; the enclosing line runs down the left side round the start of r13 and joins this with the margin words of r14 and r15, all before word 1 of r13
+r12	formula	5	$x$	94	x
+r12	formula	8	$y$	94	y
+r12	formula	11	$\varepsilon_y R(x,y)$	88	epsilon with index y (written over an x), R(x,y)
+r12	formula	13	$\varepsilon_x P(x)$	90	epsilon with index x, Latin P
+r13	keep	2-3		75	two separate outlines, full stop/colon only after the second
+r13	replace	10	„dasjenige	50	d-loop followed by a straight thin stroke without the upper loop that durch has in r10 and r11
+r13	delete	12		75	thick h-like sign with a second inner arch: a reference mark, not a formula; the same mark stands at the head of the box in r20
+r14	move	1-4	after r12:14	60	underlined margin words left of the enclosing line, continuing the margin words of r12
+r14	formula	7	$a$	93	a
+r14	formula	11	$x$	92	x after a blot
+r14	formula	16	$a$	93	a
+r14	formula	20	$a+(x)$	92	a+(x)
+r15	move	1-4	after r12:14	60	underlined margin words left of the enclosing line, continuing the margin words of r14
+r15	formula	20	$a$	90	a
+r15	formula	22	$x$	92	x
+r17	formula	8	$P$	88	P with a large loop, Latin manner
+r17	formula	14	$a$	92	a, followed by a blot
+r18	formula	11	$P$	88	P, as in r17
+r19	formula	6	$P$	88	P, as in r17
+r20	move	6	after r13:12	65	stands in the box at the right headed by the same thick h-like mark as at the end of r13
+r20	delete	5		75	thick h-like reference mark, the same as at the end of r13; no formula
+r21	move	1-2	after r13:12	65	in the box that belongs to the h-like mark of r13
+r22	move	10-11	after r13:12	65	right of the box line, in the box that belongs to the h-like mark of r13
+r22	keep	10-11		85	two clear outlines, start of the underlined line in the box
+r23	move	1-4	after r13:12	65	in the box that belongs to the h-like mark of r13
+r23	formula	4	$x$	93	x at the end of the underlined line
+r25	formula	1	$\varepsilon_x((y)\overline{El}(y,x)) \mid \varepsilon_y(z)\{El(z,y) \rightleftarrows (u)(El(u,z) \to El(u,x))\}$	82	two formulas parted by an upright line; the bar stands over El only; double arrow made of two opposite arrows
+r25	move	1	after r13:12	60	the box line of r20-r23 runs down and along the top of these formulas; they close the box

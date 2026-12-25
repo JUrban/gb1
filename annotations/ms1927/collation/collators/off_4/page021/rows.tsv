@@ -1,0 +1,26 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:21.		
+r01	1:nehmen 2:wir 3:zb 4:eins 5:einfach 6:das 7:übliche 8:symbol 9:1 10:und 11:für 12:das 13:weitergehen		'eins für die': order, expected: für die eins | für das ausgangsding (Read "nehmen wir zb für die eins einfach das übliche symbol 1".)
+r02	1:das	word 1 taken as an insertion into r01	
+r03	1:für 2:die	words 1-2 taken as an insertion into r01	
+r04	1:dahintersetzen 2:von 3:noch 4:einer 5:1, 6:so 7:bekommen 8:wir 9:als 10:objekte 11:unserer 12:theorie 13:die		
+r05	1:figuren	word 1 taken as an insertion into r04	
+r06	1:1, 2:11, 3:111, 4:bemerkung 5:einfügen, 6:dass 7:wir		'111, bemerkung': missing, expected: 111, ... usw. (The list of figures should go on before the inserted remark.) || 'bemerkung einfügen, dass': order (A note of the writer to himself, or an insertion, interrupts the main sentence.) || 'dass wir ^ gewöhnlichen ziffern': missing, expected: mit den | hier mit den ("auskommen" requires "mit den".)
+r07	1:gewöhnlichen 2:ziffern 3:nicht 4:auskommen		
+r08	1:axiome 2:und 3:es 4:scheint, 5:dass 6:wir 7:an 8:der 9:reihe 10:der 11:so 12:erhaltenen 13:figuren 14:die 15:nur 16:einen 17:die 18:bezeichnung 19:einführen	word 1 taken as an insertion into r09; words 15-19 taken as an insertion into r07	'nur einen die': word, expected: nur um | sondern | nun ("nur einen die bezeichnung" does not parse.) || 'die bezeichnung einführen': missing, expected: die bezeichnung einführen müssen | eine bezeichnung einführen (The clause after "dass wir" lacks a finite verb.)
+r09	1:der 2:zahlentheorie 3:uns 4:direkt 5:klar 6:machen 7:können. 8:¤ 9:auf 10:s. 11:29		'¤ auf s. 29': surplus (Page reference from the margin.)
+r10	1:passen 2:wir 3:aber 4:hier 5:genau 6:auf, 7:so 8:bemerken 9:wir 10:einen 11:grundsätzlichen 12:mangel.		
+r11	1:nämlich 2:wir 3:gelangen 4:auf 5:die 6:angegebene 7:weise 8:gar 9:nicht 10:zu 11:der 12:fertigen 13:zahlenreihe 14:.		
+r12	1:wir 2:können 3:zwar 4:in 5:der 6:bildung 7:von 8:figuren		
+r13	1:11 2:1 3:. 4:(wir 5:wollen 6:sie 7:zahlzeichen 8:nennen)		'11 1 .': missing, expected: 1, 11, 111 (The series of figures given in 21.06 is incomplete here.)
+r14	1:beliebig 2:weit 3:gehen. 4:aber 5:das 6:was 7:uns 8:dann 9:von 10:der 11:zahlenreihe 12:fehlt 13:ist 14:immer 15:noch 16:unvergleichlich		
+r15	1:mehr 2:als 3:das, 4:was 5:wir 6:haben.		
+r16	1:~~wir~~ 2:~~die~~ 3:~~zahlentheorie~~ 4:~~in~~ 5:~~der~~ 6:~~üblichen~~ 7:~~form~~ 8:~~gewinnen,~~	words 1-8 taken as struck out	
+r17	1:wir 2:müssen 3:also, 4:um 5:die 6:zahlentheorie 7:in 8:der 9:üblichen 10:form		
+r18	1:zu 2:gewinnen 3:noch 4:das 5:prinzip, 6:gleichsam 7:als 8:einen		'gewinnen noch das': word, expected: noch das | noch ein (The article with "prinzip" may be misread.)
+r19	1:grundsatz 2:hinzunehmen, 3:dass 4:die 5:zahlzeichen 6:als 7:eine 8:fertige 9:gesamtheit 10:(eine 11:fertige 12:reihe)		
+r20	1:betrachtet 2:werden. 3:¤ 4:(„es 5:gibt“ 6:schliesst 7:die 8:bezugnahme 9:auf 10:eine 11:gesamtheit 12:oder 13:einen	words 5-13 taken as an insertion into r23	'¤ („es': order, expected: „es gibt“ schliesst (The start of the bracketed remark is separated from its continuation in 21.23.)
+r21	1:bereich 2:ein, 3:in 4:dem 5:es 6:das 7:betreffende 8:gibt.)		'bereich ein, in': order (Continues "einen ¤" at the end of 21.23; the pieces of the insertion are out of order.)
+r22	1:in 2:der 3:tat 4:wenden 5:wir 6:die 7:totalität 8:der 9:zahlenreihe 10:überall 11:da 12:stillschweigend 13:an, 14:wo		
+r23	1:wir 2:davon 3:sprechen, 4:dass 5:es 6:eine 7:zahl 8:von 9:gewissen 10:eigenschaften 11:gibt. 12:¤		'von gewissen eigenschaften': word, expected: mit gewissen eigenschaften | von gewisser eigenschaft ("eine zahl mit" is the usual phrase.) || 'gibt“ schliesst die': order, expected: („es gibt“ schliesst die (The middle of the bracketed remark stands after the main sentence.)
+r24	1:zb 2:schliessen 3:wir 4:immer 5:so: 6:ist 7:irgend 8:ein 9:zahlenprädikat 10:vorgelegt, 11:so 12:ist 13:die		'so ist die': missing, expected: aussage | frage | behauptung (The sentence breaks off; it probably continues in the next row, which is not in the text.)

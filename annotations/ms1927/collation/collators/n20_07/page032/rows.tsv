@@ -1,0 +1,28 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:30.		
+r01	1:durch 2:sukzessive 3:vertauschung 4:übergehen 5:kann; 6:nämlich 7:indem 8:man 9:ganz 10:zunächst 11:das 12:ding 13:¤, 14:falls 15:es 16:von 17:¤		'ganz zunächst': word, expected: ganz einfach zunächst | etwa zunächst | zunächst ("ganz zunächst" is not German; one of the two words is wrong, surplus or misplaced.)
+r02	1:verschieden 2:ist, 3:mit 4:¤ 5:vertauscht, 6:das 7:heisst 8:dem 9:dinge 10:¤ 11:die 12:nummer 13:1 14:und 15:dem 16:dinge 17:¤ 18:die		
+r03	1:man 2:in 3:gleicher 4:weise 5:dasjenige 6:ding, 7:welches 8:die 9:nummer 10:¤ 11:hat,	words 1-11 taken as an insertion into r04	
+r04	1:nummer 2:beilegt, 3:die 4:vorher 5:¤ 6:hatte. 7:nunmehr 8:kann		
+r05	1:falls 2:es 3:von 4:¤ 5:verschieden 6:ist, 7:mit 8:¤ 9:vertauschen. 10:bei 11:jeder 12:solchen 13:umnumerierung		
+r06	1:bleibt 2:der 3:gesamte 4:vorrat 5:an 6:zahlzeichen, 7:welche 8:gebraucht 9:werden, 10:ungeändert. 11:andrerseits 12:muss		'gebraucht werden': word, expected: gebraucht wurden | verwendet werden (The tense and the verb should agree with "verwendet" in 31.17.)
+r07	1:das 2:verfahren 3:zum 4:schluss 5:kommen, 6:weil 7:der 8:reihe 9:nach 10:¤		'zum schluss': word, expected: zum abschluss | zu einem schluss | zum schluss (A procedure comes "zum abschluss" or "zu einem schluss".)
+r08	1:beim 2:durchgehen 3:in 4:der 5:anordnung 6:¤	words 1-6 taken as an insertion into r09	
+r09	1:an 2:die 3:richtige 4:stelle 5:kommt, 6:und 7:die 8:dinge 9:einmal		'und die dinge': word, expected: und da die dinge | und weil die dinge | und (The words do not join to "sich ja um eine konkrete gesamtheit handelt".) || 'einmal beim durchgehen': order, expected: beim durchgehen einmal (A verb is missing for "die dinge"; "einmal ... erschöpft sein müssen" or the like is expected.) || '¤ ^ sich': missing, expected: erschöpft sind, da es | zu ende kommen, da es (The clause about the things has no verb before the next row.)
+r10	1:sich 2:ja 3:um 4:eine 5:konkrete 6:gesamtheit 7:handelt		
+r11	1:zu 2:s. 3:25. 4:statt 5:der 6:normalmengen 7:können 8:wir 9:auch 10:die 11:dualbrüche 12:nehmen, 13:für 14:welche 15:ja		
+r12	(nothing read)		
+r13	1:das 2:rechenverfahren 3:der 4:addition 5:und 6:multiplikation 7:bekannt 8:ist. 9:beschränken 10:wir 11:uns 12:auf 13:die 14:reellen 15:zahlen 16:¤ 17:,		
+r14	1:so 2:steht 3:in 4:der 5:dualbruchentwicklung 6:vor 7:dem 8:komma 9:stets 10:0. 11:den 12:dualbrüchen 13:entsprechen		
+r15	1:umkehrbar		
+r16	1:dann 2:eindeutig 3:die 4:teilmengen 5:von 6:der 7:menge 8:der 9:ganzen 10:zahlen. 11:nämlich 12:je 13:nachdem 14:an 15:der		
+r17	1:unendlichen		
+r18	1:¤ 2:stelle 3:1 4:oder 5:0 6:steht, 7:wird 8:¤ 9:in 10:die 11:menge 12:aufgenommen 13:oder 14:weggelassen.		
+r19	1:(die 2:ausschaltung 3:der 4:periode 5:null 6:ist 7:gleichbedeutend 8:mit 9:der		
+r20	1:ausschaltung 2:der 3:endlichen 4:teilmengen.)		
+r21	(nothing read)		
+r22	1:zu 2:s. 3:28 4:nun 5:kann 6:allerdings 7:ein 8:dualbruch 9:auf 10:verschiedene 11:art 12:durch 13:ein 14:bestimmt 15:sein.		
+r23	1:gesetz		
+r24	1:und 2:wenn 3:wir 4:eine 5:art 6:der 7:definition 8:als 9:unstatthaft 10:ablehnen, 11:so 12:könnte 13:es 14:doch 15:für 16:den 17:dualbruch		
+r25	1:dem		
+r26	1:eine 2:zulässige 3:definition 4:geben.		

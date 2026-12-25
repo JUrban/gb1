@@ -1,0 +1,30 @@
+r00	replace	1	79.	85	page number "79." in a quarter-circle at the top right corner; not a formula
+r01	keep	1		50	one outline: short wave, rising stroke, small n, loop with tail (-ung); clearly another outline than "umbenennung" in r02 and "umkehrung" in r08; heads the right-hand column, right of the long slash
+r02	insert	after 8	$(a)\mathfrak{A}a \to (a)\mathfrak{B}(a)$	35	the left-hand formula directly under "man erhält also:" is read before the right-hand column (slash between them); same ink as the first formula given at r03:1, so to be used only once
+r02	formula	9	$Aa \& Ba \to Aa$	92	right of the slash, under the small word of r01; a scribbled-out (a) stands before it
+r03	formula	1	$(a)\mathfrak{A}a \to (a)\mathfrak{B}(a)$ $(a)(Aa \& Ba) \to (a)Aa$	88	two formulas: left of the slash with German letters, right of it with Latin ones; the first (a) on the right is corrected
+r04	formula	1	$(a) A(a) \& B(a) \to A(a)$	80	whole formula struck by one long line, (a) scribbled out as well; three dots below the first A(a)
+r05	formula	1	$(a)(A(a \& Ba) \to (a)Ba$	80	the closing bracket after the first a is scribbled out, its opening bracket was left standing
+r06	formula	1	$(a)Aa \& Ba \to$	88	struck out by one line, breaks off after the arrow
+r07	formula	1	$(a)(Aa \& Ba) \to (a)Aa \& (a)Ba$	93	right-hand column; the long curved line at the left is only the guide line from the end of r08:4 to the start of r08
+r09	formula	3	$\mathfrak{A}a \to \mathfrak{B}(a)$	93	German A and B as on N6/N7
+r10	formula	4	$\mathfrak{B}b \to (Ea)\mathfrak{B}a$	88	the a in (Ea) is written over another letter (b); an asterisk stands above word 2
+r11	formula	1	$\mathfrak{A}b \to (Ea)\mathfrak{B}a$	93	clear
+r11	formula	7	$(Eb)\mathfrak{A}b \to (Ea)\mathfrak{B}a$	93	clear, at the right end of the row
+r12	formula	3	$(Ea)\mathfrak{A}a \to (Ea)\mathfrak{B}a$	93	clear
+r13	formula	1	$(Ea)(Aa \vee Ba) \rightleftarrows (Ea)Aa \vee (Ea)Ba$	93	two arrows one above the other, right above left
+r14	formula	1	$(Aa \& Bb) \to Aa$	90	a scribbled-out (a) before the bracket
+r15	formula	1	$\to Bb$	93	second conclusion, below the arrow of r14
+r17	formula	1	$(a)(Aa \& Bb) \to (a)Aa \} (a)(Aa \& Bb)$	85	curly bracket takes this line and the line "-> Bb" below together; the right-hand formula goes on in r18
+r18	formula	1	$\to Bb \quad \to ((a)Aa \& Bb)$	85	left: second conclusion under the arrow of r17; right: continuation of the formula right of the curly bracket
+r20	formula	3	$(Ea)$	93	clear
+r20	keep	4-5		85	small s-shaped sign and the flat hook of the sigla sheet, both clear
+r20	formula	6	$\vee$	88	a v between quotation marks
+r21	formula	1	$(a)(\mathfrak{A} \to \mathfrak{B}(a)) \rightleftarrows (\mathfrak{A} \to (a)\mathfrak{B}a)$	90	the first German A is written over a Latin A
+r22	formula	2	$\mathfrak{A}$	93	German A
+r22	formula	5	$a$	93	longhand a
+r22	insert	after 8	?	70	right of a large curly bracket that spans r21 to r23: one outline (tall looped stroke, then n-like foot) with an exclamation mark; not read
+r23	formula	1	$(a)(\mathfrak{B}a \to \mathfrak{A}) \rightleftarrows (Ea)(\mathfrak{B}a \to \mathfrak{A})$	92	clear
+r24	formula	1	$\overline{(a)} Aa \to (Ea)\overline{Aa}$	72	bar over (a) only, then a scribbled-out sign, then Aa; the last bar runs from the top of A to over the a (could be meant for A alone)
+r25	formula	4	$\overline{(Ea)}\, \overline{A}a \to (a)A(a)$	82	bar over (Ea), a separate shorter bar over A; before word 3 a small scribbled-out sign
+r25	keep	7-8		75	sign with crossed long stroke as on the sigla sheet for word 7, then one outline; nothing between them

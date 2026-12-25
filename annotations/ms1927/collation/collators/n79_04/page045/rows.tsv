@@ -1,0 +1,22 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:43		
+r01	1:wir 2:können 3:freilich 4:die 5:prädikate 6:auch 7:als 8:logische 9:bildungen 10:betrachten; 11:dann 12:sind 13:sie		
+r02	1:in 2:der 3:tat 4:formale 5:objekte. 6:aber 7:dann 8:stehen 9:mit 10:den 11:zahlzeichen 12:auf 13:einer 14:stufe. 15:das 16:hat 17:dann 18:nur		'dann stehen': missing, expected: stehen sie (The subject "sie" is missing.)
+r03	1:dem 2:scheine 3:nach 4:eine 5:zurückführung 6:auf 7:die 8:logik. 9:ein 10:typisches 11:beispiel 12:einer 13:solchen 14:scheinbaren		
+r04	1:zurückführung 2:ist 3:auch 4:folgendes: 5:~~¤~~ 6:jede 7:schlussfigur 8:ist 9:ein 10:an 11:sich 12:bestehendes 13:logisches	word 5 taken as struck out	
+r05	1:ding. 2:nun 3:betrachten 4:wir 5:die 6:kettenschlüsse 7:von 8:der 9:form 10:¤		
+r06	1:hier 2:gibt 3:es 4:nun 5:zu 6:jedem 7:kettenschluss 8:noch 9:einen 10:längeren. 11:¤		
+r07	1:man 2:sieht 3:aber 4:ganz 5:deutlich, 6:dass 7:hiermit 8:gegenüber 9:den 10:zahlzeichen 11:nichts 12:gewonnen 13:ist.		
+r08	1:wir 2:sehen, 3:dass 4:wir 5:auf 6:diesem 7:feld 8:nichts 9:für 10:den 11:nachweis		'diesem feld': word, expected: wege | felde ("auf diesem wege ... gewinnen" is the expected phrase.)
+r09	1:der 2:existenz 3:der 4:zahlenreihe 5:gewinnen. 6:wir 7:wollen 8:uns 9:nun 10:dafür 11:wenigstens 12:dadurch		
+r10	1:entschädigen, 2:dass 3:wir 4:etwas 5:genauer 6:die 7:logischen 8:bildungen 9:betrachten, 10:mit 11:hilfe 12:deren 13:aus 14:grundprädikaten		
+r11	1:und 2:-relationen 3:weitere 4:prädikate 5:und 6:relationen 7:abgeleitet 8:werden. 9:dabei 10:wollen 11:wir 12:auch 13:die 14:logischen		
+r12	1:zeichen 2:einführen, 3:die 4:wir 5:später 6:brauchen.		
+r13	1:~~bezeichnung,~~ 2:~~die~~ 3:~~logischen~~ 4:schreibweisen 5:haben 6:sich 7:ständig 8:geändert.	words 1-3 taken as struck out	
+r14	1:algebraische 2:bezeichnung. 3:dann 4:peano, 5:frege, 6:russel.		'russel': word, expected: russell (The name is spelt with two l elsewhere.)
+r15	1:zunächst 2:¤. 3:¤ 4:. 5:¤ 6:hat 7:sowohl 8:die 9:eigenschaft 10:¤ 11:wie 12:die 13:eigenschaft 14:¤.		
+r16	1:prädikate 2:und 3:relationen 4:als		
+r17	1:logische 2:funktionen 3:¤	words 1-3 taken as an insertion into r16	
+r18	1:„ 2:russellsches 3:zeichen 4:¤		
+r19	1:mindestens 2:eines 3:der 4:prädikate 5:¤ 6:trifft 7:auf 8:¤ 9:zu.		
+r20	1:¤ 2:negation. 3:nun 4:die 5:für 6:das 7:schluss 8:fundamentale 9:beziehung: 10:¤ 11:,		'das schluss': ending, expected: das schliessen | den schluss | das schlussfolgern (Article and noun do not agree in gender.)

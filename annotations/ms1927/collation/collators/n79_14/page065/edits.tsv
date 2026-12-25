@@ -1,0 +1,23 @@
+r00	replace	1	64.	95	page number 64. with a curved line, no formula
+r01	keep	8		60	separate small s-shaped sign after das, same as und in words 2 of this row and 7 of r09; no sign for eine
+r01	replace	11	davon	35	no formula: one small shorthand sign before the comma, loop on top, crossing stroke, open to the right (von-like foot), partly overwritten; reading uncertain
+r03	move	1	after r04:10	85	written above the end of r04; a caret line opens directly before inhalt, after the outline for präzisen
+r05	formula	8	$(Ex) P(x)$	93	(E x) P(x), no bar; P: arched top with inner stem, as in N8, taken as Latin
+r06	formula	2	$x$	92	longhand x between wenn and irgend
+r06	formula	12	$\overline{P}(x)$	93	P(x) with bar over the P only; P: arched top with inner stem, as in N8, taken as Latin
+r07	move	1	after r08:1	80	raised sign stands above the gap between dann and wir
+r08	insert	after 1	?	30	small thick mark between dann and wir, below the raised word; perhaps a blotted false start
+r08	keep	12		85	plain sign for die, then a small sign scribbled out, then logischen
+r10	keep	4		55	one sign, small loop with long rising stroke; no outline of the length of vorhin or früher
+r10	replace	13	konnten	35	large plain arch without the wavy en-end that können has in r07 and r13; no clear t-stroke
+r10	formula	10	$\overline{(x)} P(x)$	93	bar over (x) only; P: arched top with inner stem, as in N8, taken as Latin
+r11	formula	1	$\overline{(x)} P(x) \vee (x) P(x)$	92	valid formula at the right, bar over the first (x) only; to its left an earlier formula with double bar and arrow and a small word, all struck out
+r12	delete	1		90	the frame holds only the bar and the tops of the formula at the end of r13, no second formula
+r13	formula	12	$\overline{(Ex)} P(x)$	92	bar over (Ex) only (the bar lies in frame r12); a blotted sign before the bracket; P: arched top with inner stem, as in N8, taken as Latin
+r13	insert	after 12	):	92	large closing bracket after the formula, then a colon
+r14	insert	after 0	$\overline{(Ex)} P(x) \vee (Ex) P(x)$	92	valid formula at the right of the row, bar over the first (Ex) only; to its left an earlier formula with double bar and arrow, struck out
+r15	replace	10	von der	85	compound sign: the looped angle of von joined to the sign for der, same as in r21 words 5-6
+r17	insert	after 10	F	35	after the full stop a tall insertion hook and a letter like F, directly before S. 65. of r18: reference mark
+r21	insert	after 8	?	45	rest of the first line of the cancelled passage, about eight outlines, not read; crossed out with the whole passage
+r21	insert	after 8	?	45	second line of the cancelled passage, up to genauer (r23), about eight outlines, not read; crossed out
+r24	delete	1		92	only a horizontal rule at the foot of the page, no formula

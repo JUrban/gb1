@@ -1,0 +1,21 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:54) 2:wenn 3:wir 4:aber 5:die 6:zahlen 7:zu 8:~~durch~~ 9:in 10:der 11:form 12:der 13:zahlzeichen	word 8 taken as struck out	'zahlen zu in': word, expected: zahlen nur | zahlen nun | zahlen so (zu has no function here.)
+r01	1:1, 2:11		'1, 11': missing, expected: 1, 11, 111, ... (The series of numerals should go on.)
+r02	1:einführen, 2:so 3:können 4:wir 5:addition 6:und 7:multiplikation 8:direkt 9:definieren.		
+r03	1:nämlich 2:¤ 3:ist 4:das 5:zahlzeichen, 6:das 7:durch 8:anhängen 9:von 10:¤ 11:an 12:¤ 13:entsteht,		
+r04	1:dieses 2:anhängen 3:ist 4:so 5:zu 6:verstehen, 7:dass 8:die 9:erste 10:1 11:von 12:¤ 13:an 14:die 15:letzte 16:1 17:von 18:¤ 19:in 20:der		
+r05	1:art, 2:wie 3:das 4:anhängen 5:von 6:1 7:beim 8:bilden 9:eines 10:zahlzeichens 11:geschieht, 12:angefügt 13:wird.		
+r06	1:man 2:erkennt 3:dann, 4:dass 5:¤ 6:wieder 7:ein 8:zahlzeichen 9:ist.		
+r07	1:~~¤~~ 2:~~entweder~~ 3:~~¤~~ 4:~~oder~~ 5:~~eines~~	words 1-5 taken as struck out	
+r08	1:~~zwei~~ 2:~~zahlzeichen~~ 3:~~¤~~ 4:~~ist~~	words 1-4 taken as struck out	
+r09	1:¤ 2:ist 3:das 4:zahlzeichen, 5:welches 6:entsteht, 7:wenn 8:jede 9:1 10:in 11:¤ 12:durch		
+r10	1:¤ 2:ersetzt 3:wird.		
+r11	1:es 2:ergibt 3:sich 4:dann, 5:dass 6:¤ 7:. 8:¤ 9:ein 10:zahlzeichen 11:ist.		'hatten wir die': missing, expected: hatten wir die definition von | hatten wir die begriffe ("die von ¤" is elliptic and may lack a noun.) || 'mit anders wenden': word, expected: nun anders wenden | nun anders fassen | daher anders fassen (mit is impossible here; nun is the usual confusion, and wenden may stand for fassen.) || 'fest, wenn': missing, expected: fest: wenn | fest, dass wenn (A dass or a colon is expected.) || 'stimmt eines von': word, expected: stimmt eines der (Possible, but check.) || 'zahlzeichen haben': missing, expected: zahlzeichen ¤ haben (The numeral is referred to later by a sign ("von 1 bis ¤").) || 'und bilden die': missing, expected: und bilden wir die (The subject may have been left out.) || 'reihe . ¤': surplus, expected: reihe ¤ (The full stop breaks the phrase.) || 'ist teiler von': missing, expected: ist ein teiler von (Elsewhere "ist ein teiler von".)
+r12	1:was 2:die 3:rechengesetze 4:betrifft, 5:so 6:erkennt 7:man 8:direkt 9:¤		
+r13	1:(das 2:heisst, 3:wenn 4:¤ 5:an 6:¤ 7:angehängt 8:wird, 9:so 10:entsteht 11:dasselbe 12:zahlzeichen, 13:wie 14:wenn		
+r14	1:¤ 2:an 3:¤ 4:angehängt 5:wird.)		
+r15	1:ferner: 2:¤ 3:. 4:¤		
+r16	1:bemerkung: 2:solche 3:formeln 4:sind 5:immer 6:nur 7:¤ 8:als 9:mitteilungen 10:zu 11:verstehen.		'immer nur ¤ als': word, expected: immer nur inhaltlich als | immer nur als (Between nur and als an adverb is expected, not a formula.)
+r17	1:¤ 2:. 3:¤		
+r18	1:~~nun~~ 2:~~sind~~ 3:~~noch~~ 4:~~die~~ 5:~~kommutativen~~ 6:~~gesetze~~ 7:~~zu~~ 8:~~beweisen~~	words 1-8 taken as struck out	
+r19	1:für 2:die 3:weiteren 4:gesetze 5:brauchen 6:wir 7:nun 8:eine 9:schlussweise, 10:welche 11:sich		

@@ -1,0 +1,25 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:wir 2:müssen 3:uns 4:auf 5:abschätzungen 6:einlassen, 7:auf 8:die 9:es 10:uns 11:bei 12:dem 13:zu 14:beweisenden 15:satz 16:gar 17:nicht 18:ankommt. 19:¤.		
+r01	1:natürlich 2:sind 3:solche 4:untersuchungen, 5:die 6:sich 7:auf 8:die 9:finite 10:wendung 11:eines 12:beweises 13:beziehen 14:von		
+r02	1:desgleichen 2:ist 3:es 4:von 5:methodischer 6:wichtigkeit, 7:dass	words 1-7 taken as an insertion into r03	'desgleichen': word, expected: dagegen | demgegenüber (The sentence sets the transfinite method against the finite one, a contrast would fit better.)
+r03	1:prinzipiell 2:methodischem 3:interesse 4:und 5:auch 6:lehrreich. 7:aber		
+r04	1:wir 2:das 3:unbeschränkte 4:transfinite 5:schliessen 6:zur 7:verfügung 8:haben, 9:welches 10:seiner 11:anwendung 12:nach 13:vollkommen		'seiner anwendung': word, expected: seiner anwendbarkeit | seiner anweisung | seiner bedeutung ('anwendung nach bestimmt' is slightly odd.)
+r05	1:bestimmt 2:ist 3:und 4:von 5:dessen 6:zuverlässigkeit 7:wir 8:überzeugt 9:sind.		
+r06	1:man 2:kann 3:sagen 4:wenn 5:je 6:eine 7:denkweise 8:die 9:probe 10:auf 11:ihre 12:verlässlichkeit 13:bestanden 14:hat,		
+r07	1:so 2:ist 3:es 4:das 5:transfinite 6:schliessen 7:der 8:analysis.		
+r08	1:~~die~~	word 1 taken as struck out	
+r09	1:das 2:problem 3:ist 4:es 5:nun, 6:für 7:dieses 8:transfinite 9:schliessen 10:eine 11:begründung 12:zu 13:finden, 14:welche		
+r10	1:nicht 2:der 3:vorstellung 4:von 5:der 6:vollendeten 7:zahlenreihe 8:und 9:der 10:fertigen 11:grössenreihe 12:bedarf. 13:und 14:es 15:bedeutet		
+r11	1:ausweichen	word 1 taken as an insertion into r12	
+r12	1:ein 2:vor 3:diesem 4:problem, 5:wenn 6:man 7:nun 8:die 9:aufmerksamkeit 10:auf 11:die 12:frage 13:lenkt 14:wieweit		'man nun': word, expected: man nur ('only turns the attention to' fits an evasion of the problem better.)
+r13	1:sich 2:beweisführungen 3:der 4:analysis 5:rein 6:finit 7:gestalten 8:lassen, 9:- 10:es 11:sei 12:denn 13:, 14:dass 15:man		
+r14	1:grundsätzlich 2:zeigt 3:: 4:jeder 5:transfinite 6:beweis 7:kann 8:finit 9:umgeformt 10:werden 11:denn 12:damit		
+r15	1:wäre 2:zugleich 3:die 4:rechtfertigung 5:der 6:transfiniten 7:methode 8:gegeben. 9:solange 10:man 11:das 12:aber 13:nicht 14:kann 15:und 16:auch 17:nicht 18:einmal		'einmal ^ dieses': missing, expected: sich ('sich ein ziel setzen' needs the reflexive pronoun, which is absent.)
+r16	1:dieses 2:ziel 3:setzt, 4:wird 5:gar 6:nichts 7:damit 8:gewonnen, 9:wenn 10:man 11:es 12:als 13:einen 14:besonderen		
+r17	1:standpunkt 2:des 3:intuitionismus“		
+r18	1:proklamiert, 2:bloss 3:diejenigen 4:schlussweisen 5:gelten 6:zu 7:lassen, 8:die 9:man 10:finit 11:durchführen 12:kann	words 1-12 taken as an insertion into r17	
+r19	1:wobei 2:noch 3:das 4:seltsame 5:ist, 6:dass 7:der 8:befürworter 9:dieser 10:richtung 11:in 12:ihrer 13:schärferen 14:form 15:es 16:sich 17:besonders		
+r20	1:angelegen 2:sein 3:lässt, 4:hervorzuheben, 5:wie 6:kompliziert 7:und 8:unübersichtlich 9:alles 10:beim		
+r21	1:wegfall 2:der 3:üblichen 4:transfiniten 5:schlüsse 6:wird.		
+r22	1:die		'die': surplus (Isolated article, probably a struck-out beginning.)
+r23	1:nun 2:kommt 3:es 4:darauf 5:an, 6:uns 7:dem 8:eigentlichen 9:problem 10:zuzuwenden. 11:in 12:einer 13:solchen 14:situation		

@@ -1,0 +1,88 @@
+58.01	induktion. vertritt	surplus	-	15	The page opens in mid-sentence; the full stop inside the clause suggests a gap or a stray mark.
+58.03	induktion anschauliche	order	anschauliche induktion	92	Adjective stands after its noun; probably an insertion put on the wrong side.
+59.02	sei	surplus	-	45	Isolated word with no sentence; a displayed formula or the rest of the row is missing.
+59.03	diese ist	word	dies ist | diese gleichung ist	30	No feminine noun precedes in the visible text; neuter expected.
+59.06	der verfahren	word	der früheren | der vorherigen | der anderen	88	The shorter figure is a part of the other or earlier one; 'verfahren' makes no sense.
+59.18	mit division	order	division mit rest	85	A heading for division with remainder is expected; 'rest' seems lost.
+59.19	ist	word	gibt es	45	Fragment between formulas; the clause 'in der reihe der zahlen ...' needs a full predicate.
+59.20	zuerst eine	word	zuletzt eine | eine erste | sicher eine	50	One expects 'there is a first one that exceeds ...', and then 'not already the first'.
+59.21	oder mit	word	oder | somit | damit	45	'entweder ... oder mit ...' does not continue as a sentence.
+59.22	dieser darstellung	order	eindeutigkeit dieser darstellung	75	The genitive hangs loose and 'eindeutigkeit' stands just behind it without a complement.
+59.24	1, 1	word	1, 2 | 2, 3	65	Doubled number; the smallest divisor must be sought from 2 onward.
+59.24	ist der kleinste	surplus	-	90	Two finite verbs; one of them is struck out or a leftover.
+59.25	betrachte ^ teilbar	missing	? | kann nicht durch ...	85	The sentence breaks off after 'betrachte' and resumes with 'teilbar sein' without modal verb or subject.
+59.26	teilbar sein	order	kann durch keine der zahlen von ... teilbar sein	65	This is evidently the end of the last sentence of 59.27; the insertion is out of order.
+59.27	diese zunächst	word	dies zeigt | bilde zunächst | betrachte zunächst	75	No verb; the number n!+1 should be introduced here.
+59.27	von ^ ¤	missing	zahlen von 2 bis	45	'von ... bis' is incomplete, and the predicate 'teilbar sein' is missing after it.
+60.04	in dieser	ending	in diesen | in diesem	60	Refers to the plural 'die zahlen' of the row before.
+60.08	gesetzt werden	ending	gesetzt wird	40	Number depends on the formulas before it; the full stop before it is odd.
+60.09	gerade einmal	word	genau einmal	40	Uniqueness of the factorisation demands 'exactly once'.
+60.25	grössere ^ als	missing	grössere primzahl als	20	The noun is only understood from what follows.
+61.03	desgleichen	word	dagegen | demgegenüber	35	The sentence sets the transfinite method against the finite one, a contrast would fit better.
+61.04	seiner anwendung	word	seiner anwendbarkeit | seiner anweisung | seiner bedeutung	20	'anwendung nach bestimmt' is slightly odd.
+61.12	man nun	word	man nur	40	'only turns the attention to' fits an evasion of the problem better.
+61.14	zu s. 59.	surplus	-	75	Cross-reference from the margin read into the sentence.
+61.14	würde diese	word	würde dies	45	Refers to the whole preceding statement; neuter expected.
+61.14	einer zu finiten	order	zu einer finiten	95	Preposition and article are exchanged.
+61.15	einmal ^ dieses	missing	sich	70	'sich ein ziel setzen' needs the reflexive pronoun, which is absent.
+61.22	die	surplus	-	80	Isolated article, probably a struck-out beginning.
+62.02	bei. einer	surplus	-	50	Full stop inside the phrase; stray mark or lost sign.
+62.12	standpunkt ^ (cum	missing	standpunkt auch für unendliche gesamtheiten	35	The argument passes to infinite totalities here, but the text never says so.
+62.13	auf recht	split	aufrecht	80	One word: the alternative remains upheld.
+62.14	mehr nicht als	order	nicht mehr als | nicht als | ja nicht als	85	Word order impossible; 'mehr' may be a doublet of 'nicht mehr' earlier in the row.
+62.15	werden. ^ und	missing	gedacht werden kann | gedacht werden darf | gedacht wird	92	The causal clause has no finite verb.
+63.01	62 .	surplus	-	75	Page number or cross-reference, not text.
+63.02	feststellung ^ einen	missing	feststellung, einen | feststellung oder einen	30	Two objects stand side by side without a connection.
+63.04	ein	surplus	-	75	Isolated article between two parallel members.
+63.13	es gilt	ending	es gelten	75	Plural subject 'die beziehungen'.
+63.18	kann	word	dann | wenn | folgt	75	A modal without infinitive; an implication and its converse are meant.
+64.04	in einem apparat	word	an einem apparat	30	Small signs in/an; one finds a fact 'at' an apparatus.
+64.04	zb: hier	word	zb: | die magnetnadel hier	35	'hier' before the subject breaks the verb-second order.
+109.04	wir dann	word	wir da | wir darin | wir hier	35	No condition precedes to which 'dann' could refer.
+109.16	so ^ ¤	missing	so wäre | so hätte man	25	A verb is needed unless the display carries it.
+110.01	des ^ und	missing	des finiten und	97	The first member of the pair finite/transfinite is absent.
+110.07	zur da wo	order	zur geltung da, wo | zur geltung überall da, wo	92	'geltung' was separated from 'zur' by a wrongly placed insertion.
+110.07	auftritt geltung	order	auftritt	88	'geltung' belongs directly after 'zur'.
+110.08	überall da wo	order	zur geltung überall da, wo	45	Doublet of 'da wo' in the row above; the insertion probably follows or replaces this clause.
+110.08	zahlen ^ einer	missing	zahlen mit einer | zahlen von einer	40	Bare genitive; the parallel member has 'zahlen mit gewisser eigenschaft'.
+110.14	sich	surplus	-	75	Isolated word, remainder of a struck-out or unread line.
+110.16	die	surplus	-	75	Isolated article at the page end; perhaps the start of a struck or continued sentence.
+65.01	das und unvollständige	word	das eine | das nur eine | dies eine	96	an article is needed before "unvollständige mitteilung"; "und" makes no sense
+65.08	die logischen beziehungen	word	dieselben logischen beziehungen | diejenigen logischen beziehungen | solche logischen beziehungen	40	the following "wie zwischen" asks for a correlate
+65.10	erst bei	word	vorhin bei | eben bei | früher bei	50	the row compares with an earlier case ("so können wir jetzt nicht"), "erst" does not say that; perhaps "zuerst"
+65.10	schliessen können	ending	schliessen konnten	50	contrast with "so können wir jetzt" in 65.13 asks for the past tense
+65.13	festlegung von ¤ ^ das heisst	missing	)	40	the bracket opened before "bei der definitorischen" is never closed
+66.13	formeln	word	formen	55	forms of the general and particular judgement are meant, not formulas
+66.13	urteilens	ending	urteils | urteiles	80	the noun is "das allgemeine und partikulare urteil"
+66.16	diese ist	word	dies ist | das ist	60	refers to the whole statement, not to the prime or the method
+66.16	zu jeder ¤	missing	zu jeder zahl ¤ | zu jedem ¤	40	66.14 has "zu jeder zahl ¤"; the noun may be missing or the ending wrong
+67.00	schwer fallen, dass	missing	schwer fallen, einzusehen, dass | schwer fallen, zu erkennen, dass | schwer fallen, uns klar zu machen, dass	85	"es fällt schwer" needs an infinitive before the dass-clause
+67.13	realität des unendlichen	word	realität des allgemeinen | idealität des unendlichen	15	Brentano is not known as a defender of the actual infinite; check the words
+67.16	wir uns nun	surplus	-	15	"nun" stands again at the start of the next row; one may be misread or struck out
+68.12	direkt über die	word	direkt aber die | direkt also die | direkt die	88	"erkennen" takes a plain accusative; "über" does not parse
+68.16	gleichheit.) ^ die gesetze	missing	welches | das	88	the relative pronoun for "erfüllt" (system) is missing between 68.16 and 68.18
+69.02	für widerspruchsfreiheit	missing	für die widerspruchsfreiheit | der widerspruchsfreiheit	45	article expected across the row break
+69.02	grundsätzlich es für	order	es grundsätzlich für	45	unusual word order, perhaps an insertion put at the wrong place
+69.07	der verlangten in den axiomen	order	der in den axiomen verlangten	92	insertion at the wrong place: "der in den axiomen verlangten art"
+70.06	tat wir	word	hätten wir | hatten wir | haben wir	95	no verb in the sentence; "tat" may also be drawn from "in der tat" in the next row
+70.12	beispiel der beiden	word	beispiel für die beiden | beispiel zu den beiden	15	possible, but 68.14 has "beispiel für"
+70.16	anerkannten	ending	anerkennen | anerkennen konnten	20	present tense would also fit
+70.18	von und relationen	missing	von dingen und relationen | von systemen und relationen | von individuenbereichen und relationen	96	a noun is missing between "von" and "und"
+71.00	von dem finiten	word	vor dem finiten | auf dem finiten	10	elsewhere "vom finiten standpunkt"; the sign ¤ before it may hide a word or page number
+71.03	genauer sagt	word	genauer gesagt	93	fixed phrase needs the participle
+72.01	regeln vergleichbar	missing	regeln (vergleichbar	60	the opening bracket is missing
+72.06	endformeln eine die	missing	endformeln die eine die	25	"die eine die negation der anderen" would be expected
+72.10	grundsätze	ending	grundsätzen	80	apposition to the dative "den", which begins in the row before
+72.11	materie der kausalität	missing	materie, der kausalität | materie, prinzip der kausalität	45	two principles are listed; a comma or word is missing between them
+72.14	dass es synthetische	word	dass sie synthetische | dass dies synthetische	50	the subject is "diese prinzipien", parallel to "dass sie ... hinausgehen"
+72.18	wissenschaft, gebraucht	surplus	-	40	the comma cuts the participle off from its phrase
+72.19	für für	surplus	-	95	doubled word
+72.22	gewiss. er	word	gewiss. wie er | gewiss. so wie er	50	72.24 goes on with "so hat auch hier hilbert"; a "wie" clause would explain the comma before it
+73.02	unserer erfahrungen	ending	unserer erfahrung	25	the singular is the Kantian term
+73.03	¤ kommen	surplus	-	55	nothing symbolic is expected between "in kollision" and "kommen"; perhaps a struck-out word
+73.05	eigenschaft	ending	eigenschaften	75	no article before it, so the plural is needed
+73.05	wie es die	word	wie sie die	65	refers to the plural "eigenschaften" (or keeps "es" if the system is meant)
+73.09	übersetzt werden ^ und	missing	soll | muss | kann	94	the relative clause has no finite verb; compare "bringen soll" in 73.11
+73.12	findet, und dann	word	findet, und die dann | findet, und wie sie dann	45	the second clause has no subject of its own
+73.13	ausgearbeitet worden	missing	ausgearbeitet worden ist	85	the auxiliary "ist" is missing
+73.15	punkten ^ zweierlei	missing	entsprechend | gemäss	90	the dative "den obigen zwei punkten" has nothing that governs it

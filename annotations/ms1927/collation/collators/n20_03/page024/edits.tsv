@@ -1,0 +1,17 @@
+r00	replace	1	24.	90	page number in the corner, ringed off by a curved line; no formula
+r02	move	1	after r03:0	80	small ist-sign at the left margin before es, at the head of the line
+r03	keep	3-5		70	in+dieser joined, then an outline with st and z; quite unlike hinsichtlich in r20; no vor-sign
+r03	replace	13	bedürftig	85	small be-sign with the rest of the word (r01) written just above to its right, before the comma: one word
+r01	delete	1		80	second half of bedürftig, now contained in r03 word 13
+r09	keep	9		80	w-curve with rising end, not the looped als-sign (cf. r05, r11)
+r10	move	1-4	after r11:12	88	bow under the added words comes down as a caret between qualität and gegeben
+r12	delete	1		93	only the underline below 'eine absolut erkennbare qualität' of r11; no formula
+r16	replace	7	unbefriedigend	70	outline starts with the same un+be signs as unbegrenzten in r15, then f-r; befremdend has no un
+r18	move	1-2	after r17:6	88	stands between arithmetik and musikalische, slightly below the line
+r21	insert	after 4	~~? ? ? ? ?~~	50	about five outlines between dass and die, under the wavy strike-out line; not read
+r22	insert	after 0	~~?~~	35	an f-like sign with a curved stroke between 'als eine' and gedankliche, struck by the wavy line
+r22	insert	after 1	~~konstruktion~~	62	outline after gedankliche, same shape as konstruktion on page023 r07; crossed by the wavy line
+r23	insert	after 1	~~? ? ?~~	25	after the full stop behind anerkennen a V-mark and a few words struck out with a long line
+r25	move	1-17	after r15:11	85	angle sign with double foot at the end of r15 is repeated in the margin before this row (r26)
+r27	move	1-6	after r25:17	85	runs on from r25, same marked addition
+r28	move	1-6	after r27:6	85	runs on from r27, same marked addition

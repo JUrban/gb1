@@ -1,0 +1,28 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:an“: 2:nämlich 3:so: 4:wenn 5:ein 6:prädikat 7:¤ 8:auf 9:¤ 10:zutrifft, 11:und 12:wenn 13:falls		'und wenn falls': word, expected: und wenn, falls (Order and punctuation of the two conjunctions are doubtful.)
+r01	1:zahlenreihe	word 1 taken as an insertion into r00	
+r02	1:¤- 2:ding 3:¤ 4:zutrifft 5:und 6:falls 7:¤ 8:besteht 9:auch 10:¤ 11:auf 12:¤ 13:zutrifft,		'und falls': surplus ("falls" is repeated within one condition.)
+r03	1:auf 2:ein	words 1-2 taken as an insertion into r02	
+r04	1:dann	word 1 taken as an insertion into r02	
+r05	1:dann 2:trifft 3:¤ 4:auch 5:auf 6:¤ 7:zu.		
+r06	1:~~man~~ 2:~~kann~~ 3:~~nun~~ 4:~~beweisen:~~ 5:~~wenn~~ 6:~~¤~~ 7:~~eine~~ 8:~~anzahl~~ 9:~~ist,~~ 10:~~dann~~ 11:~~ist~~ 12:~~die~~	words 1-12 taken as struck out	
+r07	1:diese 2:solche 3:beziehung 4:kann 5:auch 6:so 7:formuliert 8:werden: 9:¤ 10:gehört 11:der 12:mit 13:¤ 14:beginnenden 15:zahlenreihe		'diese solche': word, expected: diese selbe | diese ("diese solche beziehung" is impossible; one of the two is struck or misread.)
+r08	1:an.“ 2:wir 3:schreiben 4:¤		
+r09	1:~~man~~ 2:~~kann~~ 3:~~nun~~ 4:~~auf~~ 5:~~grund~~ 6:~~dieser~~ 7:~~definition~~ 8:~~beweisen:~~ 9:~~wenn~~	words 1-9 taken as struck out	
+r10	1:mit 2:hilfe 3:dieser 4:beziehung 5:lässt 6:sich 7:zunächst 8:der 9:begriff 10:der 11:endlichen 12:anzahl 13:definieren: 14:¤ 15:ist 16:eine 17:endliche		
+r11	1:anzahl 2:heisst: 3:¤ 4:. 5:wenn	word 5 taken as an insertion into r12	
+r12	1:ferner 2:lässt 3:sich 4:beweisen: 5:wenn 6:¤ 7:besteht, 8:wenn 9:also 10:¤ 11:eine 12:endliche 13:anzahl 14:ist, 15:so 16:ist		'wenn wenn': surplus ("wenn" is doubled.)
+r13	1:die 2:anzahl 3:¤ 4:der 5:dinge 6:¤, 7:für 8:welche 9:¤ 10:besteht, 11:zu 12:¤ 13:in 14:der 15:beziehung 16:¤ 17:.		
+r14	1:die 2:auf 3:¤ 4:folgende 5:anzahl 6:kann 7:also 8:definiert 9:werden 10:als 11:der 12:umfang 13:des 14:prädikates 15:gleichzählig 16:mit		
+r15	1:¤ 2:, 3:aufgefasst 4:als 5:prädikat 6:von 7:¤.		
+r16	1:das 2:heisst 3:einfach 4:gesagt: 5:die 6:menge 7:der 8:zahlen 9:0 10:, 11:1 12:. 13:¤ 14:ist 15:ein		'einfach gesagt': word, expected: einfacher gesagt | einfach gesagt (The comparative is the more usual phrase here.)
+r17	1:beispiel 2:einer 3:¤ 4:-zähligen 5:menge. 6:damit 7:ist 8:für 9:jede 10:endliche 11:zahl 12:die 13:existenz 14:einer		'einer folgende': word, expected: einer folgenden | einer nächstfolgenden | der folgenden (The ending is ungrammatical after "einer".)
+r18	1:folgende 2:bewiesen	words 1-2 taken as an insertion into r17	
+r19	1:~~die~~ 2:~~definition~~ 3:~~von~~ 4:¤ 5:entspricht	words 1-3 taken as struck out; words 4-5 taken as an insertion into r20	'entspricht': surplus ("entspricht" splits "der endlichen anzahl"; it looks strayed from 37.25/37.26.)
+r20	1:aus 2:der 3:definition 4:von 5:¤ 6:und 7:durch 8:der 9:endlichen 10:anzahl 11:folgt 12:nun 13:direkt 14:das 15:prinzip 16:der 17:vollständigen		'und durch der': word, expected: und der | und dem durch ("und durch der endlichen" does not parse.)
+r21	1:induktion 2:(das 3:heisst 4:es 5:kommt 6:hier 7:fast 8:auf 9:eine 10:tautologie 11:hinaus.)		'hier fast': word, expected: hier fast | hier selbst | hier direkt ("es kommt fast auf eine tautologie hinaus" is possible.)
+r22	(nothing read)		
+r23	1:dass 2:hier 3:auch 4:die 5:umkehrbar 6:eindeutige 7:abbildung 8:den 9:ausgangspunkt 10:bildet, 11:ferner	words 1-11 taken as an insertion into r24	'ferner ^ der': missing, expected: dass die definition | die definition ("entspricht" lacks its subject; "die definition der beziehung ¤" is expected, probably the words displaced to the front.)
+r24	1:vergleichen 2:wir 3:die 4:beiden 5:methoden, 6:so 7:bemerken 8:wir 9:zunächst, 10:dass 11:die 12:definition 13:der 14:beziehung 15:¤		'dass die definition': surplus ("dass die definition" is begun and never finished before "dass hier auch".)
+r25	1:der 2:definition 3:der 4:kette 5:eines 6:dinges 7:¤ 8:entspricht.		
+r26	1:~~schluss~~ 2:~~ist~~ 3:~~mit~~ 4:~~der~~ 5:~~kette~~ 6:~~auf~~ 7:~~die~~ 8:der 9:definition 10:der 11:kette 12:eines 13:dinges 14:¤ 15:entspricht.	words 1-7 taken as struck out	'der definition der kette': surplus (The whole row repeats the previous one.)

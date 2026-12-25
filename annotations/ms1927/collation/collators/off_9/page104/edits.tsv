@@ -1,0 +1,42 @@
+r00	replace	1	104.	75	circled page number at the corner, final 4 visible, first digits cut off; the 3 in the frame is the start of r01
+r01	formula	7	$(a),(Ea)$	92	longhand (a),(Ea) after the sign for mit
+r02	formula	1	$A \varepsilon_a (Aa) \rightleftarrows (Ea) Aa$	88	A here a cursive crossed letter, not the Fraktur form of r06; two opposed arrows
+r03	formula	1	$A \varepsilon_a (\overline{A}a) \rightleftarrows (a) Aa$	88	bar over the A inside the bracket; two opposed arrows
+r04	delete	1		88	only two horizontal rules, no writing
+r05	keep	5		55	small bar with filled loop, the shape of es; no conjunction sign in its place
+r05	insert	after 5	?	40	wide shallow bowl-shaped curve above the line between words 5 and 6; an unread sign or only a line bridging the gap
+r05	formula	9	$\varepsilon_a$	90	epsilon with index a
+r06	formula	6	$\mathfrak{A}a$	90	Fraktur A, a, full stop
+r06	insert	after 4	?	25	small heavily blotted sign after mit+der loop (der is attached to the top of mit); probably a cancelled small word
+r08	formula	1	$\mathfrak{A}\mathfrak{a} \to \mathfrak{A}\varepsilon_a \mathfrak{A}a$	82	the small letter after the first A is a German-script a (row goes on with b, c, ... k); last A overwritten and blotted
+r08	formula	4	$\mathfrak{b}$	80	single letter b followed by comma
+r08	formula	5	$\mathfrak{c}, \dots, \mathfrak{k}$	72	c, dashes for dots with a blotted sign under them, then k
+r09	formula	1	$\varepsilon_a \mathfrak{A}a \neq 0 \to \mathfrak{A}\varepsilon_a \mathfrak{A}a$	90	clear longhand
+r10	formula	1	$\mathfrak{A}\mathfrak{a} \to \varepsilon_a \mathfrak{A}a \leq \mathfrak{a}$	85	< with double bar below; same German-script a as in r08
+r11	move	13-16	after r13:11	85	written above r13; the caret of the brace under it points between the outlines of muss and aus
+r12	delete	1-4		85	frame lies on the line of r13; these are the same outlines as r13 words 11-14, written only once
+r13	formula	4	$\varepsilon_a \mathfrak{A}a$	90	epsilon index a, Fraktur A, a; a blotted cancelled sign above left of it
+r13	formula	7	$0$	90	zero after durch
+r15	formula	5	$\mathfrak{z}$	90	German-script z
+r15	formula	7	$\mathfrak{A}\mathfrak{z}$	90	Fraktur A and z
+r15	formula	12	$\mathfrak{A}0$	90	Fraktur A and zero
+r16	insert	after 11	$\dots$	60	three wide-set dots after the 1
+r16	formula	13	$\mathfrak{z}$	90	z, doubly underlined together with bis
+r17	formula	6	$\mathfrak{z}_0$	92	z with index 0
+r17	keep	8		70	one sign, c-shaped with rising end stroke, as fits wo; not the sign of sodass (r15) nor two strokes of für das (r20)
+r17	formula	9	$\mathfrak{A}\mathfrak{z}_0$	90	Fraktur A, z index 0
+r17	formula	16	$\mathfrak{z}_0$	92	z with index 0
+r18	formula	6	$\varepsilon_a \mathfrak{A}a$	92	clear longhand
+r18	insert	after 6	überall	50	small blotted sign between formula and durch: crossed stroke with loop, like the überall written above r13; could also be cancelled
+r18	formula	8	$\mathfrak{z}_0$	92	z with index 0
+r19	keep	15		65	single open-looped stroke of die, as word 4, not the closed der of word 6; the sign at the row end is struck out
+r20	formula	3	$\mathfrak{a}$	78	same German-script a as in r08 and r10
+r20	insert	after 4	der	45	the outline of nach goes on into a small loop at its lower end, looks like an attached der; a cancelled word follows
+r20	formula	8	$\mathfrak{z}_1$	85	z index 1; a mark above it is blotted out
+r20	formula	12	$\mathfrak{A}\mathfrak{z}_1$	85	Fraktur A, z index 1; a mark above it is blotted out
+r21	formula	4	$\mathfrak{z}_1$	85	z index 1; a mark above it is blotted out
+r21	formula	11	$\mathfrak{z}_0$	92	z index 0
+r21	formula	13	$\mathfrak{z}_1$	90	z index 1
+r22	formula	2	$\mathfrak{z}_0''''$	85	z index 0 with four strokes above right
+r22	formula	5	$\mathfrak{z}_0$	90	z index 0 before closing bracket
+r22	formula	8	$\delta(\mathfrak{z}_0 \mathfrak{z}_1) = 0$	85	delta, bracket with two z, no comma, = 0

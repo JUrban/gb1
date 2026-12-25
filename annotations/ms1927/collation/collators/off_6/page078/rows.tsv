@@ -1,0 +1,27 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤ 2:enthält, 3:so 4:darf		
+r01	1:eindeutige 2:bestimmung 3:von 4:¤ 5:und 6:¤		
+r02	1:¤ 2:durch 3:diese	words 2-3 taken as an insertion into r01	
+r03	1:forderungen!	word 1 taken as an insertion into r01	
+r04	1:geschrieben 2:werden.		
+r05	1:bemerkung: 2:so 3:wie 4:früher 5:dürfen 6:in 7:den 8:formeln 9:noch 10:freie 11:variable 12:als 13:parameter 14:auftreten.		'so wie früher': word, expected: ebenso wie | wie (Slightly odd opening, though possible.)
+r06	1:¤		
+r07	1:ferner 2:dürfen 3:in 4:¤ 5:und 6:¤ 7:auch 8:operatoren 9:mit 10:ihren 11:wirkungsbereichen 12:vorkommen.		
+r08	1:beispiel 2:der 3:anwendung: 4:man 5:habe 6:eine 7:formel		
+r09	1:¤		
+r10	1:¤		
+r11	1:¤		
+r12	1:¤		
+r13	1:man 2:darf 3:schreiben 4:¤		
+r14	1:darunter 2:setzt 3:man 4:¤ 5:, 6:so 7:erhält 8:man, 9:nach 10:dem 11:schlussschema		'darunter': word, expected: darin | hierin (One substitutes into the formula just written, so "darin setzt man ¤ (für ¤)" is expected.)
+r15	1:¤ 2:.		
+r16	1:bemerkung: 2:für 3:die 4:aussagenvariable 5:dürfen 6:irgend 7:welche 8:formeln 9:eingesetzt 10:werden 11:(mit 12:oder 13:ohne 14:parametern) 15:.		'die aussagenvariable': ending, expected: die aussagenvariablen | eine aussagenvariable (Plural expected with "irgend welche formeln".) || 'parametern': ending, expected: parameter ("mit oder ohne" governs the accusative through "ohne".)
+r17	1:man 2:habe 3:¤		
+r18	1:dann 2:kann 3:man 4:daraus 5:ableiten 6:¤ 7:.		
+r19	1:man 2:kann 3:dann 4:schreiben 5:¤		
+r20	1:und 2:hieraus 3:kann 4:man 5:wieder 6:ableiten 7:¤		
+r21	1:man 2:habe 3:¤		
+r22	1:man 2:bekommt		
+r23	1:¤		
+r24	1:¤		
+r25	1:¤		

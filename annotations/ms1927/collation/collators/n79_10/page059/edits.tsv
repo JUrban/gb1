@@ -1,0 +1,63 @@
+r00	replace	1	56.)	82	page number 56.) at the corner, then the angle mark with double foot that answers the one on the page before
+r00	formula	3	$a$	95	a
+r00	formula	5	$b$	95	b
+r00	formula	11	$a = b+c$	95	a = b+c
+r01	formula	1	$(b+c)+b = b+(b+c)$	95	(b+c)+b = b+(b+c)
+r01	formula	4	$b+c = c+b$	95	b+c = c+b
+r01	move	2-4	after r03:6	85	a line runs under these words and ends in a tick right behind b+c in r03
+r02	delete	1		88	only the bracket line under "oder auch ...", no outline
+r03	insert	after 1	?	30	a thick overwritten sign at the beginning of the row, perhaps cancelled
+r03	keep	2		75	the plain sign for "diese", no r-hook or other ending
+r03	formula	6	$c+b = b+c$	95	c+b = b+c
+r06	formula	1	$(b+c)$	93	(b+c)
+r06	keep	5		35	outline with a small hook below and a long upstroke, similar to word 12 in r17 but with a longer ending; cannot be settled
+r06	formula	6	$a+b$	94	a+b, then a full stop
+r10	insert	after 12	$a$	90	small a slightly below the line between "zahlzeichen" and "zu beweisen"
+r11	formula	3	$\mathfrak{E}$	72	German capital with a hook above and a loop below; the same letter in r14 and r15
+r11	move	1-3	after r10:8	85	the loop around the addition starts at the blot right behind "um" and before "für ein"
+r12	formula	6	$1$	93	1
+r12	formula	15	$n$	94	n
+r13	formula	1	$(n+1)$	95	(n+1)
+r14	formula	5	$a$	94	a
+r14	formula	12	$\mathfrak{E}$	72	same German capital as in r11
+r15	formula	5	$n$	94	n
+r15	formula	8	$\mathfrak{E}$	72	same German capital as in r11
+r15	formula	14	$n+1$	94	n+1
+r16	formula	11	$a\cdot b$	94	a.b
+r16	formula	13	$(a+b)\cdot c = ac+bc$	93	(a+b).c = ac+bc, faint at the right edge
+r17	replace	4	die	20	sign with a loop at the top and a tail down to the left, as in "die"; the usual "das" is an open e-shape
+r18	replace	1	jetzt	45	short lead-in stroke at the left, the same sign as word 4 of row 16 on the page before
+r18	keep	2		60	one underlined outline followed by a colon; nothing after it but struck-out writing
+r18	insert	after 2	es sei $a > b$	72	above the struck-out definition: a small sign (es), a flat stroke (sei), a > b, closed by a small bracket
+r18	formula	8	$b\cdot 1, b\cdot 2, \dots, b\cdot a$	95	b.1 , b.2 , ... , b.a
+r19	keep	1		85	the small sign for "ist" at the beginning of the line that goes on in r20
+r20	keep	1-2		50	one tall outline and the flat dash "eine"
+r20	formula	3	$\geq a$	93	> with two strokes below, a
+r20	formula	16	$a = b\cdot q = q\cdot b$	94	a = b.q = q.b
+r21	formula	3	$q\cdot b <$	80	q.b< struck out
+r21	delete	4		72	no such word on the line between the struck q.b< and b.q; the tick at the left edge of the framed note is a reference mark, repeated in r25 behind "primzahl."
+r21	formula	5	$b\cdot q < a < b(q+1)$	94	b.q < a < b(q+1)
+r21	move	2-5	after r20:16	82	second line of the case distinction, directly under r20
+r22	formula	3	$a = b\cdot q + r < b\cdot q + q, r < q$	85	a = b.q+r (underlined) < b.q+q , r<q (underlined); a small sign like = stands low before the first <
+r21	move	1	after r22:4	85	marginal note with an angle mark; the same mark stands behind "r<q ."
+r22	move	1-2	after r22:4	85	second line of the same marginal note
+r21	move	6-11	after r25:9	72	framed note; the tick at its beginning is repeated behind "primzahl." in r25
+r22	move	5-7	after r25:9	72	second line of the same framed note
+r23	delete	1		78	the raised sign for "ist" behind "teiler von a" in r24, already read there as word 14
+r24	replace	6-9	$11, 111, \dots, a$	88	two strokes, three strokes, dots, a: numerals written as strokes
+r24	formula	13	$a$	94	a
+r24	formula	20	$a$	94	a
+r24	keep	14-16		75	raised sign "ist", comma, "heisst", "der"; nothing struck out
+r25	formula	2	$a$	94	a
+r25	formula	5	$a \neq 1$	94	a, crossed =, 1
+r25	formula	8	$a$	94	a, underlined with "primzahl"
+r25	formula	11	$1\cdot 2 \dots n+1$	90	1.2...n+1, n faint
+r25	replace	21	2 bis $n$	85	2 (written over something), the sign for "bis", n
+r25	delete	22		65	no full stop behind n; the sentence goes on with "teilbar sein" at the left of the next line
+r25	move	10-22	after r27:19	72	framed addition with an arrow at its beginning; its frame line comes down behind the last outline of r27
+r26	insert	after 11	welche $> n$ ist.	78	last line of the framed addition, below at the right: the sign read "welche" in r24, > n, ist, full stop
+r26	move	1-11	after r27:19	75	second line of the same framed addition, directly continuing r25:22
+r27	formula	7	$n$	92	n
+r27	formula	16	$> n$	92	> n
+r27	insert	after 18	?	50	a tall narrow outline between "diese" and the last long one
+r27	insert	after 19	. ? ?	55	after a full stop a small blotted sign and a further outline just before the frame line

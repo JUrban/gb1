@@ -1,0 +1,27 @@
+r01	keep	1-2		70	62.) stands in the corner with an arc round it: the page number, as on the page before
+r02	keep	5-6		85	nothing between feststellung and einen, neither sign nor comma
+r03	formula	4	$2 < 3$	96	2, less-than sign, 3 a little lower
+r04	delete	1		93	long level stroke under befund: an underlining, not a word
+r05	formula	9	$a$	95	Latin small a
+r06	formula	1	$a < 2a$	97	a, less-than sign, 2a
+r08	insert	after 0	~~ich kann auch~~	75	three signs left of einen, first line of the crossed-out block (top of r10_a): small hook run over by the strike-out line, kann, auch
+r10	formula	5	$a < b$	92	a, less-than sign, b, then comma
+r10	formula	8	$a < b + 1$	93	a, less-than sign, b, plus, 1
+r12	insert	after 0	~~zwei zahlzeichen~~	85	two outlines left of the frame (seen in r10_b), the first like zwei in r23, the second zahlzeichen
+r12	formula	1	$a, b$	93	a, comma, b
+r12	formula	4	$a$	92	small a
+r12	insert	after 5	~~? einem ? von $b$ ?~~	50	last line of the crossed-out block, in no frame of its own (bottom of r10_a): about six outlines, the first heavily struck, von b legible, full stop
+r13	replace	2	?	22	the outline does not look like gilt on the page before (r09); starts like a 2 and ends in a long upstroke
+r15	formula	1	$(\mathfrak{A})$	55	letter in brackets at the margin, larger and heavier than the small a of the page, knot at top right; could be a plain small a
+r16	formula	1	$\overline{(x)} P(x) \to (Ex) \overline{P}(x)$	82	bar over the first (x) is the stroke framed as r14, second bar over P only; could not tell for certain whether P is Latin or German
+r17	delete	1-2		90	frame cuts out the beginning of the formula in r18: (Ex) with bar, and the arc of the P taken as kann
+r18	formula	1	$\overline{(Ex)} P(x) \to (x) \overline{P}(x)$	82	bar over (Ex) is in frame r17, second bar over P; a brace at the right joins this line and r16; P Latin or German not certain
+r20	replace	9	~~dass ?~~	45	struck words, not a formula: the sign dass, below it one or two outlines struck three times
+r22	move	1	after r23:6	88	zb stands above the line, a curved line runs under it and down in front of für
+r24	move	1-2	after r21:6	80	stands on the line directly right of dass in r21
+r23	move	1-8	after r24:2	80	the line continues to the right of für ein
+r23	formula	5	$\mathfrak{B}(a)$	45	German capital like the one in r25 but with a loop below the line; perhaps another German letter
+r23	replace	6	(oder	75	large opening bracket before oder, closed after the formula in r25
+r25	formula	4	$\mathfrak{B}(a, b))$	80	German B as on the notation sheet, (a, b), then the large closing bracket of the parenthesis opened in r23
+r28	replace	6	aus	50	single s-shaped sign with a blot at the foot, as aus among the sigla; nothing for dar-
+r28	insert	after 6	negation	40	the outline after it is long, wave plus tall loop, like negation in r07; the stroke crossing it at the right would be nicht

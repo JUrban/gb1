@@ -1,0 +1,28 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤. 2:ist 3:es 4:immer 5:gut, 6:sich 7:das, 8:was 9:zu 10:leisten 11:ist, 12:recht 13:deutlich 14:vor 15:augen 16:zu 17:halten.		
+r01	1:wir 2:wollen 3:uns 4:also 5:einmal 6:grundsätzlich 7:den 8:unterschied 9:des 10:~~finiten~~ 11:und 12:transfiniten	word 10 taken as struck out	'des ^ und': missing, expected: des finiten und (The first member of the pair finite/transfinite is absent.)
+r02	1:schliessens 2:klar 3:machen. 4:wir 5:haben 6:bisher 7:immer 8:nur 9:gesagt, 10:dass 11:wir 12:beim 13:finiten 14:schliessen		
+r03	1:nicht 2:die 3:zahlenreihe 4:als 5:fertiges 6:ganzes 7:betrachten.		
+r04	1:nun 2:wollen 3:wir 4:aber 5:genauer 6:zusehen, 7:was 8:das 9:für 10:einen 11:einfluss 12:auf 13:die 14:aufstellung 15:von 16:sätzen		
+r05	1:und 2:auf 3:die 4:schlussweisen 5:hat 6:. 7:da 8:wo 9:die 10:zahl 11:gesamtheit 12:bzw 13:grössen 14:gesamtheit 15:als 16:individuenbereich 17:auftritt	words 7-17 taken as an insertion into r07	'auftritt geltung': order, expected: auftritt ('geltung' belongs directly after 'zur'.)
+r06	1:oder 2:der 3:grössenreihe	words 1-3 taken as an insertion into r07	
+r07	1:die 2:vorstellung 3:der 4:zahlenreihe 5:als 6:fertiges 7:ganzes 8:kommt 9:zur 10:geltung		'zur da wo': order, expected: zur geltung da, wo | zur geltung überall da, wo ('geltung' was separated from 'zur' by a wrongly placed insertion.)
+r08	1:überall 2:da 3:wo 4:von 5:allen 6:zahlen 7:einer 8:eigenschaft		'überall da wo': order, expected: zur geltung überall da, wo (Doublet of 'da wo' in the row above; the insertion probably follows or replaces this clause.) || 'zahlen ^ einer': missing, expected: zahlen mit einer | zahlen von einer (Bare genitive; the parallel member has 'zahlen mit gewisser eigenschaft'.)
+r09	1:oder 2:von 3:der 4:existenz 5:von 6:zahlen 7:mit 8:gewisser 9:eigenschaft 10:die 11:rede 12:ist.		
+r10	1:in 2:den 3:finiten 4:überlegungen 5:kommen 6:auch 7:allgemeine 8:und 9:existentiale 10:urteile 11:vor, 12:sie 13:werden 14:aber		
+r11	1:des	word 1 taken as an insertion into r12	
+r12	1:da 2:anders 3:aufgefasst. 4:eine 5:existential 6:aussage 7:drückt 8:transfinit 9:aufgefasst, 10:eine 11:eigenschaft		
+r13	1:individuenbereichs 2:aus. 3:ebenso 4:das 5:allgemeine 6:urteil		
+r14	1:sich		'sich': surplus (Isolated word, remainder of a struck-out or unread line.)
+r15	1:zu 2:s. 3:59. 4:genauer 5:würde 6:diese 7:besagen: 8:jede 9:transfinit 10:beweisbare 11:behauptung 12:lässt 13:sich	words 1-13 taken as belonging at a mark on page 61, and read there	'zu s. 59.': surplus (Cross-reference from the margin read into the sentence.) || 'würde diese': word, expected: würde dies (Refers to the whole preceding statement; neuter expected.)
+r16	1:die		'die': surplus (Isolated article at the page end; perhaps the start of a struck or continued sentence.)
+r17	1:einer	word 1 taken as belonging at a mark on page 61, and read there	'einer zu finiten': order, expected: zu einer finiten (Preposition and article are exchanged.)
+r18	1:zu 2:finiten 3:aussage 4:verschärfen, 5:welche 6:auch 7:auf 8:finitem 9:wege 10:beweisbar 11:ist.	words 1-11 taken as belonging at a mark on page 61, and read there	
+r19	1:~~¤~~	word 1 taken as struck out	
+r20	1:~~im~~ 2:~~finiten~~ 3:~~hat~~ 4:~~das~~ 5:~~existentiale~~ 6:~~urteil~~ 7:~~nur~~ 8:~~die~~ 9:~~bedeutung~~ 10:~~einer~~ 11:~~teilaussage~~ 12:~~von~~	words 1-12 taken as struck out	
+r21	1:~~näher~~ 2:~~bestimmten~~ 3:~~behauptung.~~ 4:~~z.b.~~ 5:~~wenn~~ 6:~~ich~~ 7:~~festgestellt~~ 8:~~habe~~ 9:~~¤~~	words 1-9 taken as struck out	
+r22	1:~~eine~~ 2:~~primzahl~~ 3:~~ist,~~	words 1-3 taken as struck out	
+r23	1:~~kann~~ 2:~~ich~~ 3:~~die~~ 4:~~existentiale~~ 5:~~behauptung~~ 6:~~aufstellen:~~ 7:~~es~~ 8:~~gibt~~ 9:~~eine~~ 10:~~primzahl~~ 11:~~von~~ 12:~~der~~ 13:~~form~~ 14:~~¤~~	words 1-14 taken as struck out	
+r24	1:~~welche~~ 2:~~grösser~~ 3:~~als~~ 4:~~¤~~	words 1-4 taken as struck out	
+r25	1:~~¤~~ 2:~~ist.~~ 3:~~es~~ 4:~~kann~~ 5:~~sein,~~ 6:~~dass~~ 7:~~hier~~ 8:~~dieses~~ 9:~~wissen~~ 10:~~für~~ 11:~~einen~~ 12:~~bestimmten~~	words 1-12 taken as struck out	
+r26	1:~~zweck~~ 2:~~völlig~~ 3:~~genügt,~~ 4:~~und~~ 5:~~dass~~ 6:~~es~~ 7:~~nur~~ 8:~~ein~~ 9:~~unnötiger~~ 10:~~ballast~~ 11:~~wäre,~~ 12:~~die~~ 13:~~genaueren~~ 14:~~bestimmungen~~ 15:~~mitzuführen.~~	words 1-15 taken as struck out	

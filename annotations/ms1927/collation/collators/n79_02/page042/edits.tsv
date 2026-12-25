@@ -1,0 +1,22 @@
+r00	insert	after 0	40.	50	page number in the upper left corner, in a bow (the preceding page has its number in the reading)
+r01	replace	9	in dem	70	small sign for "in" on the line, then a struck sign with the sign for "dem" written above it
+r01	keep	8		65	the word is written in two parts, prefix and a tall looped stem; the adverbial follows it on the line
+r02	move	1	after r01:3	85	bracket line under r01 with its point between "ein" and "reich"
+r04	replace	9	?	50	one small sign with a cross-stroke and a hook to the right, on the line; not a capital letter, no bracket; not read (perhaps a reference mark)
+r04	keep	11-12		85	only a comma between the two outlines
+r06	move	1-3	after r05:1	90	bracket line with its point directly after the first word of r05
+r08	insert	after 1	den	30	the first sign has a small wavy sign joined at its top right
+r08	keep	10		65	compact outline without the long flat stroke of "scheinen"
+r09	keep	1		40	the prefix is clear, the stem is written over and blotted
+r09	replace	5	hat	60	same sign as "hat" in r13 and r15; the sign serves for both forms, the subject is singular
+r12	formula	3	$\mathfrak{M}$	90	German capital M
+r12	formula	9	$\mathfrak{E}$	75	German capital with two upper hooks and a loop below; the same letter in r13, r14, r15
+r13	formula	1	$a$	85	small a after a quotation mark
+r13	formula	4	$\mathfrak{M}$	90	German capital M, as in r12
+r13	formula	7	$a$	85	small a after a quotation mark
+r13	formula	11	$\mathfrak{E}$	75	as in r12
+r14	formula	4	$\mathfrak{M}$	90	as in r12
+r14	formula	8	$\mathfrak{E}_1$	78	as in r12, with index 1
+r14	formula	15	$\mathfrak{E}$	75	as in r12, no index
+r15	formula	6	$\mathfrak{E}_1$	78	as in r12, with index 1
+r20	keep	9-10		85	the two outlines follow each other directly, no sign for an article between them

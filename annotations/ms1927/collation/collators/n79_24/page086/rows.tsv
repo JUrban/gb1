@@ -1,0 +1,26 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:nur 2:ansätze. 3:nur 4:genauere 5:bestimmung 6:des 7:formalismus.		'nur ansätze': word, expected: neuer ansatz | neue ansätze | nun ansätze (A heading for a new start is expected, not "only".) || 'nur genauere': word, expected: nun | neue ("nun genauere bestimmung" opens the new section.)
+r01	1:definition 2:von 3:funktional 4:im 5:engeren 6:sinn.		
+r02	1:einführung 2:der 3:individuenfunktionszeichen 4:¤ 5:usw.		
+r03	1:grundvariablen 2:¤ 3:, 4:individuenzeichen 5:0, 6:1, 7:2		
+r04	1:figuren, 2:welche 3:durch 4:anhängen 5:des 6:striches 7:(einmal 8:oder 9:mehrmals) 10:entstehen. 11:funktionszeichen 12:mit 13:ausgefüllten	words 11-13 taken as an insertion into r02	'ausgefüllten ^ ist': missing, expected: ausgefüllten argumentstellen ist | ausgefüllten leerstellen ist | ausgefüllten argumenten ist (The noun after "ausgefüllten" is missing.) || 'figuren': word, expected: ziffern | figuren (Among the numerals one might expect a more specific noun.)
+r05	1:ist 2:ein 3:funktional	words 1-3 taken as an insertion into r02	'funktional ^ ausfüllung': missing, expected: funktional. ausfüllung | funktional. die ausfüllung (Two sentences run together.)
+r06	1:1) 2:gleichung. 3:2) 4:formelvariable 5:¤ 6:mit 7:einem 8:oder 9:mehreren 10:angehängten 11:funktionalen 12:die 13:ausfüllung 14:geschieht 15:wieder	words 13-15 taken as an insertion into r02	'gleichung': ending, expected: gleichungen (Enumeration of prime formulas, plural possible.) || 'funktionalen die': word, expected: (die | z.b. | wie ("die" has no continuation, only formulas follow.)
+r07	1:durch 2:funktionale.	words 1-2 taken as an insertion into r02	
+r08	1:¤ 2:. 3:¤ 4:und 5:¤) 6:primformel.		
+r09	1:formel 2:aus 3:primformeln 4:mit 5:den 6:logischen 7:zeichen 8:zusammengesetzt.		
+r10	1:ein 2:beweis 3:ist 4:eine	words 1-4 taken as an insertion into r11	
+r11	1:aufeinander 2:folge 3:von 4:formeln, 5:wo 6:jede 7:formel 8:entweder 9:¤ 10:eine 11:logische 12:aussagen 13:formel		'aufeinander folge': split, expected: aufeinanderfolge (One noun.) || 'aussagen formel': word, expected: ausgangsformel | aussagenformel (Term elsewhere is "ausgangsformel"; the proof begins from these.)
+r12	1:bzw 2:ein 3:axiom 4:ist 5:oder 6:aus 7:einer 8:solchen 9:durch 10:einsetzung 11:entsteht, 12:oder 13:¤		
+r13	1:endformel 2:eines 3:schlusses 4:ist 5:oder 6:¤ 7:mit 8:der 9:endformel 10:eines 11:vorhergehenden 12:schlusses 13:übereinstimmt 14:bzw		
+r14	1:aus 2:ihr 3:durch 4:einsetzung 5:hervorgeht.		
+r15	1:bemerkung: 2:weiterer 3:begriff 4:von 5:funktional: 6:jede 7:figur 8:die 9:aus 10:den 11:grundzeichen		'weiterer': word, expected: weiterer | engerer | anderer (Contrast to "im engeren sinn"; probably right but worth a look.)
+r16	1:¤ 2:mit 3:und 4:ohne 5:angehängten 6:strichen 7:durch 8:ineinander 9:setzen 10:gebildet 11:ist.		'ineinander setzen': split, expected: ineinandersetzen | ineinandersetzung (One noun.)
+r17	1:hinzufügung 2:von 3:¤. 4:¤ 5:mit 6:angehängtem 7:funktional 8:gehört 9:zu 10:den 11:primformeln.		
+r18	1:regeln 2:der 3:einsetzung: 4:für 5:eine 6:grundvariable 7:kann 8:ein 9:funktional 10:eingesetzt 11:werden, 12:für 13:eine		
+r19	1:formelvariable 2:eine 3:formel. 4:für 5:¤ 6:kann 7:eine 8:formel 9:gesetzt 10:werden, 11:in 12:der 13:¤ 14:als 15:freie		
+r20	1:variable 2:auftritt. 3:(aber 4:nicht 5:etwa 6:¤ 7:)		
+r21	1:ist 2:¤ 3:irgend 4:ein 5:funktional, 6:so 7:ist 8:eine		
+r22	1:einsetzung 2:für 3:¤ 4:so 5:aufzufassen, 6:dass 7:zunächst 8:für 9:¤ 10:eingesetzt 11:wird 12:und 13:dann 14:für 15:¤ 16:das		
+r23	1:funktional 2:¤ 3:gesetzt 4:wird. 5:kommt 6:in 7:einer 8:formel 9:¤ 10:mit 11:verschiedenen 12:angehängten 13:funktionalen 14:vor, 15:so		
+r24	1:daher	word 1 taken as an insertion into r23	

@@ -1,0 +1,39 @@
+r01	formula	5	$M$	88	cursive capital M, same letter as in the formula at the row end
+r01	formula	9	$k$	93	longhand k before the comma
+r01	formula	12	$M+X=(k)$	93	longhand formula at the right end
+r03	insert	after 5	~~positiven~~	82	outline above the line between words 5 and 6, long loop leads down to the gap; same outline as at the right of r04; struck with the row
+r03	replace	8	~~?~~	55	a scribbled-out outline with strokes above and below, no longhand formula
+r04	insert	after 0	~~2. nicht ? zahl ?.~~	60	struck line at the left of the frame: figure 2 with point, tall oblique stroke, small outline, the looped zahl outline, one more overwritten sign, point; continues r03
+r04	move	1	after r05:5	90	word stands above r05, its loop leads down between words 5 and 6 of r05
+r06	insert	after 9	~~?~~	55	heavily scribbled-out sign between words 9 and 10
+r07	insert	after 3	~~nämlich ?~~	72	after the point two outlines with their own strike-out line; the first is the same as the first outline of r09
+r09	formula	6	$(m,n)$	95	longhand pair in round brackets
+r09	formula	10	$(\frac{m}{n})$	95	fraction m over n in round brackets
+r12	formula	1	$M$	88	cursive capital M, comma after it; small blot before it
+r12	formula	3	$M$	88	cursive capital M
+r14	formula	1	$M$	90	cursive capital M at the start
+r14	move	1-9	after r21:8	82	line around r14-r15 runs down the right margin, its arrow head points to the end of r21, behind the full stop
+r15	formula	4	$(\frac{m}{n})$	95	fraction m over n in round brackets
+r15	move	1-5	after r21:8	82	continues r14 inside the same line and arrow
+r16	struck	1		60	single sign at the foot of the crossed-out block, at the hooked end of the long diagonal; nothing follows it
+r18	insert	after 7	~~?~~	60	small sign crossed through, low on the line before the bracket of the formula
+r18	formula	8	$(m,n)$	95	longhand pair in round brackets
+r19	formula	3	$M$	90	cursive capital M
+r21	formula	4	$(\frac{m}{n})$	95	fraction m over n in round brackets
+r21	formula	7	$M$	80	cursive capital M, last stroke runs into a small loop, then full stop
+r22	move	1	after r21:4	92	frame r22 lies on r21: the outline stands on the line between the fraction and word 5, no insertion
+r22	delete	2		85	frame r22 only shows r21 and the top of r23; the one outline of this word is r23 word 8
+r23	keep	8		88	one outline before point and closing bracket; it occurs once only
+r25	insert	after 0	~~?~~	60	small sign at the left on the strike-out line, before the framed word
+r25	new	after r25:1	~~? der ?, die ? und die ? zahlen einführen~~	30	whole struck line between frames r25 and r26: about ten outlines, unframed; the last but one looped as zahlen, the last like the outline of r29 word 7; seen only on the overview
+r26	insert	after 1	~~das~~	68	e-shaped sign after the comma, on the strike-out line, outside the frame
+r27	insert	after 9	~~?~~	70	thick blot over a short word between words 9 and 10
+r27	replace	13	- 7.)	78	short dash, then figure 7 with point and bracket, as the numbering of r18; no formula
+r27	move	5-13	after r23:8	85	flag-shaped mark before word 5 is the same as the mark at the right margin beside r21/r23
+r28	delete	1		93	only a long horizontal rule, no writing
+r29	insert	after 1	?	30	small s-like sign with a point between words 1 and 2, perhaps only a colon
+r29	move	9-18	after r27:13	82	right-hand column, next line of the boxed addition that starts in r27
+r29	new	after r29:8	reellen zahlen!	80	below the left column at the lower edge, unframed: two outlines and an exclamation mark, same outlines as r19 words 1-2
+r29	keep	14-18		70	the outlines stand in this order after the exclamation mark and go on in r30
+r30	move	1-14	after r29:18	82	third line of the boxed addition in the right-hand column, follows the line of r29 words 9-18
+r30	keep	11-12		68	two signs: small wavy one raised above the line, below it the small loop

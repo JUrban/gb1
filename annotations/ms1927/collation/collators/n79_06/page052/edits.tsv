@@ -1,0 +1,15 @@
+r03	formula	1	$(x)\{(P(x) \to Q(x)) \& (Q(x) \to P(x))\}$	88	longhand with curly brackets; Q in Latin script
+r03	insert	after 0	~~äquivalenz zweier prädikate~~	50	three outlines struck out before the formula, the last two as in r04; first one read only by comparison with r04
+r04	formula	9	$P$	95	Latin script P
+r04	formula	17	$Q$	88	Latin script Q, followed by a comma
+r05	formula	3	$P$	95	Latin script P after the colon
+r05	formula	5	$Q$	90	Latin script Q after und
+r06	formula	2	$(Ex)(P(x) \& (y)(P(y) \to =(x,y)))$	94	longhand; equals sign written before (x,y)
+r08	delete	1		80	no formula: the angle with doubled foot, the reference mark from page 47 (r15)
+r08	replace	16	begründung	75	outline with the same g-ending as begründung in r12
+r08	insert	after 16	nichts	70	small separate sign at the row end before the full stop: slanting stroke of nicht with a small loop at its foot
+r10	keep	7		50	outline ends in s with a hooked upstroke; the form of the ending cannot be decided
+r14	keep	8		65	axiomen stands with system (r15) on one double-underlined line, small gap; one title, not broken over a row end
+r15	insert	after 3	~~wir haben hier eine grundbeziehung~~	50	line of writing at the left under r14, wholly struck out, not in the reading
+r16	keep	5		50	no n-tail before system, unlike r11 and r15
+r19	keep	9-11		60	beschränkungen has the small foot sign seen in the plural grundbeziehungen; genügt shows no other ending

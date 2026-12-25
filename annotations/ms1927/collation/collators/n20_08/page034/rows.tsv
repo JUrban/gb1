@@ -1,0 +1,23 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:32.		
+r01	1:das 2:system 3:der 4:dinge 5:ist 6:jedenfalls 7:eine 8:kette: 9:der 10:gemeinsame 11:teil 12:aller 13:derjenigen 14:ketten, 15:welche 16:ein		
+r02	1:bestimmtes 2:ding 3:¤ 4:enthält, 5:heisst 6:die 7:kette 8:von 9:¤ 10:.		'enthält': ending, expected: enthalten (The relative refers to the plural "ketten", so "enthalten".)
+r03	1:nun 2:beweist 3:dedekind 4:satz 5:1. 6:¤		'1. ¤': surplus (The formula before "haben wir" has no function in the sentence.)
+r04	1:haben 2:wir 3:ein 4:unendliches 5:system 6:¤ 7:,	words 1-7 taken as an insertion into r03	
+r05	1:~~ding~~ 2:~~¤~~ 3:~~dieses~~ 4:~~systems,~~ 5:~~so~~ 6:~~hat~~ 7:~~die~~ 8:~~¤~~ 9:~~kette~~ 10:~~von~~ 11:~~¤~~ 12:~~mit~~ 13:~~bezug~~ 14:~~auf~~ 15:~~diejenige~~ 16:~~für~~	words 1-16 taken as struck out	
+r06	1:teilsystem	word 1 taken as an insertion into r07	
+r07	1:so 2:gibt 3:es 4:davon 5:jedenfalls 6:ein 7:, 8:das 9:die 10:eigenschaften 11:der 12:zahlenreihe 13:besitzt.		'davon jedenfalls': word, expected: darin jedenfalls | davon jedenfalls ("es gibt darin ein teilsystem" would be more natural.)
+r08	1:nämlich 2:wir 3:betrachten 4:eine 5:umkehrbar 6:eindeutige 7:abbildung 8:¤ 9:von 10:¤ 11:auf 12:eine 13:echte 14:teilmenge. 15:¤ 16:sei		
+r09	1:ein 2:solches 3:ding 4:von 5:¤ 6:, 7:das 8:für 9:jedes 10:¤ 11:aus 12:¤ 13:verschieden 14:ist 15:von 16:dem 17:bild 18:¤ 19:.		'für jedes': word, expected: für jedes | von jedem (Construction is unusual but consistent with "verschieden von dem bild".)
+r10	1:dann 2:hat 3:die 4:kette 5:¤ 6:von 7:¤ 8:die 9:eigenschaften 10:der 11:zahlenreihe,		
+r11	1:wenn 2:wir 3:für 4:1 5:das 6:ding 7:¤ 8:und 9:für 10:¤ 11:das 12:bild 13:¤ 14:von 15:¤		
+r12	1:nehmen.		
+r13	1:die 2:axiome 3:folgen 4:dann 5:in 6:der 7:tat: 8:erstens 9:aus 10:der 11:umkehrbaren 12:eindeutigkeit 13:der 14:abbildung 15:¤ 16:,		
+r14	1:zweitens 2:daraus, 3:dass 4:¤ 5:mit 6:keinem 7:¤ 8:übereinstimmt 9:und 10:drittens 11:aus 12:der 13:eigenschaft		
+r15	1:von 2:¤ 3:in 4:jeder 5:kette 6:enthalten 7:zu 8:sein, 9:welche 10:¤ 11:enthält. 12:(prinzip 13:der 14:vollständigen 15:induktion.)		
+r16	1:nun 2:braucht 3:also 4:nur 5:noch 6:gezeigt 7:zu 8:werden, 9:dass 10:es 11:ein 12:unendliches 13:system 14:in 15:dem 16:verlangten 17:sinn 18:gibt.		'braucht also': word, expected: braucht also | bleibt also ("nun braucht also nur noch gezeigt zu werden" lacks "es" but is possible.)
+r17	1:dedekind 2:beweist 3:satz 4:2: 5:aller 6:objekte 7:des 8:denkens 9:ist 10:unendlich. 11:nämlich		
+r18	1:der 2:inbegriff	words 1-2 taken as an insertion into r17	
+r19	1:betrachten 2:wir 3:die 4:beziehung 5:von 6:einem 7:gegenstand 8:zu 9:dem 10:gedanken 11:an 12:den 13:gegenstand 14:¤ 15:.		'gegenstand ¤': surplus (The formula after the second "gegenstand" but not after the first is uneven.) || 'von einem gegenstand': word, expected: von einem gegenstand ¤ | eines gegenstandes (The letter for the object is expected here already.)
+r20	1:diese 2:beziehung 3:ist 4:umkehrbar 5:eindeutig. 6:und 7:das 8:system 9:aller 10:gedanken 11:ist 12:eine 13:echte 14:teilmenge		
+r21	1:von 2:demjenigen 3:aller 4:denkobjekte. 5:denn 6:es 7:gibt 8:ja 9:denkobjekte, 10:die 11:keine 12:gedanken 13:sind.		

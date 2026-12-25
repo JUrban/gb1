@@ -1,0 +1,49 @@
+73.03	zunächst ist das	word	an sich | im grunde	15	"zunächst" is weak after "wir haben uns schon daran gewöhnt"; a contrast is expected.
+73.06	auf schreiben	split	aufschreiben	60	Separable infinitive, one word.
+73.17	aussagen beziehung	split	aussagenbeziehung	40	Technical compound, read as two words.
+73.19	aussagen beziehung	split	aussagenbeziehung	40	Same compound as in 73.17/18.
+73.20	festhält	ending	festhalten	92	The subject is "wir".
+77.07	ersetzbar	word	ableitbar | beweisbar	12	Sense of the exercise is unclear; the claim concerns which formulas are logical formulas.
+77.09	logische formeln	word	richtige | identische | ableitbare	15	"logische formeln" as a predicate is not used elsewhere on these pages.
+77.21	wirkungs bereich	split	wirkungsbereich	45	One word in 78.07.
+77.21	eines umbenennung	order	eines operators. umbenennung	93	"eines" lacks its noun; the doubled "operators" at the row end belongs here.
+77.21	operators operators	surplus	-	93	Doubled word; one of them belongs after "eines".
+77.21	wirkungs bereichs	split	wirkungsbereichs	45	One word in 78.07.
+78.05	so wie früher	word	ebenso wie | wie	10	Slightly odd opening, though possible.
+78.14	darunter	word	darin | hierin	30	One substitutes into the formula just written, so "darin setzt man ¤ (für ¤)" is expected.
+78.16	die aussagenvariable	ending	die aussagenvariablen | eine aussagenvariable	35	Plural expected with "irgend welche formeln".
+78.16	parametern	ending	parameter	60	"mit oder ohne" governs the accusative through "ohne".
+81.07	insbesondere folgerung	ending	folgerungen | insbesondere folgt	40	Several consequences follow (symmetry, transitivity).
+81.20	erwiesen	word	bewiesen	22	"bewiesen" is the usual word in this text.
+81.21	einzähligkeit	word	einzigkeit | eindeutigkeit | einzahligkeit	40	Unusual term; the uniqueness condition for "dasjenige, welches" is meant.
+81.21	besitzt“	missing	)	15	The bracket opened before „dasjenige is never closed.
+84.15	des folgens	word	der folge | des nachfolgers	10	Unusual noun, though possible for the successor relation.
+90.00	die einsetzungen	word	die ersetzungen	10	"einsetzung" and "ersetzung" are easily confused in this text.
+90.01	eingesetzt werden	ending	wird	88	The subject "dieselbe formel" is singular.
+90.03	logische elementarformeln	word	logische axiome | elementare formeln	20	A list of axioms is expected; the term does not recur.
+90.05	beweises nicht	word	mit | mit der endformel	80	"nicht" gives no sense; the assumption is a proof with a certain end formula.
+90.09	endformel ist	missing	„die (before endformel) | die (before endformel)	35	Article and opening quotation mark are missing (there is a closing one after "formel").
+90.13	entscheidbar	word	entscheidbarkeit | ist entscheidbar	25	Stands alone without a verb.
+90.22	(i sind	word	es | eventuell | hier	92	"i" is no word; "es sind dabei gewisse formeln des beweises gar nicht benutzt" would parse.
+91.06	zunächst ^ zweite	missing	in der | für die | in die	92	"zweite prämisse" has neither preposition nor article.
+91.06	dieselben ersetzungen	word	einsetzungen	10	Possible confusion of "ersetzung" and "einsetzung".
+91.07	endformel	word	unteren formel | schlussformel	25	The step concerns any inference, so the lower formula of the inference is expected.
+91.08	zahlersetzung	word	zahleinsetzung | zahlenersetzung	20	Unusual compound; numerals are put in for the variables.
+91.09	gehen auch	word	noch | nach wie vor	15	"auch" is weak; perhaps "still" is meant.
+91.12	innerstes ¤ in einem	order	in einem solchen innersten ¤ | in einem innersten ¤	75	Two constructions are mixed; "innerstes ¤" is probably an insertion or note.
+91.16	nicht ^ durch	missing	mehr | alle	35	After the replacement they no longer (all) arise from an axiom.
+101.02	welchem ^ das	missing	man	65	"benutzen darf" has no subject; "man" would supply it.
+101.03	benutzen darf	word	benutzt wird | benutzt werden darf | vorkommt	65	Active infinitive with "das letzte ¤" as subject does not parse.
+101.04	unbeschränkte	word	beschränkte | uneingeschränkte	12	Check the prefix, which decides the meaning.
+104.05	fall es	word	wo | dass | wenn	88	A subordinate clause with final verb "auftritt" needs a conjunction.
+104.12	muss aus lauter richtigen	surplus	-	90	Repeated in full in 104.13; probably a struck-out or misplaced second line.
+104.17	wo ¤ nach	word	sodass | für das	15	"für das" is used in the parallel place 104.20.
+104.19	auch die dritten	word	der | die der dritten	75	Parallel to "die formeln der ersten und zweiten art": genitive expected.
+105.06	überlegung	word	überlagerung	75	What "stattfindet" in an expression is a nesting or superposition of ¤, not a consideration.
+105.12	ist verbindung	word	in | steht in	85	"ist verbindung mit" does not parse; "in verbindung mit" occurs in 104.06.
+105.12	funktionsvariable ^ ist	missing	steht | steht immer | tritt auf	45	If "ist" is really "in", the sentence has no verb.
+105.13	solches funktions	word	funktional | funktionszeichen	93	A neuter noun is needed; "funktional" is the term used on pages 90 and 91.
+105.13	in so die	word	wo | in dem | in welchem	92	A relative clause is needed: "in dem die betreffende grundvariable vorkommt".
+105.13	betreffende grund	split	grundvariable | grundvariablen	45	Continues with "variable" in 105.15; one word broken at the row end.
+105.15	sonst auch	word	so | noch	15	"sonst auch andere" is slightly redundant.
+105.27	funktionen-funktionsvariable	missing	einführen | hinzunehmen	60	"müssen wir" lacks its infinitive; it may stand on the next page.

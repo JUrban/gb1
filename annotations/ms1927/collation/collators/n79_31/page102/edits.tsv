@@ -1,0 +1,28 @@
+r01	formula	1	$f(0) = \mathfrak{a} \to \mathfrak{g}_{f,n}(0) = \mathfrak{a}$	78	last letter is clearly the German a; the first one is flatter and looks almost like u
+r02	delete	1		88	the frame shows the line of r01 a second time, with the line drawn under it
+r03	formula	1	$a < n \to a' < n'$	94	clear
+r04	formula	1	$\to \mathfrak{g}_{f,n}(a') = f(a') \& \mathfrak{g}_{f,n}(a) = f(a)$	88	begins with the arrow, continues r03
+r05	formula	1	$a < n \to (f(a') = \mathfrak{b}(f(a), a) \to \mathfrak{g}_{f,n}(a') = \mathfrak{b}(\mathfrak{g}_{f,n}(a), a))$	87	clear
+r06	formula	1	$(a < n \to f a' = \mathfrak{b}(f(a), a)) \to (a < n \to \mathfrak{g}_{f,n}(a') = \mathfrak{b} \mathfrak{g}_{f,n}(a), a)$	85	no brackets round the first a', no opening bracket after the second b
+r07	formula	2	$\to (a < n' \to \mathfrak{g}_{f,n}(a') = \mathfrak{b} \mathfrak{g}_{f,n}(a), a)$	85	right of the bent dividing line; no opening bracket after b
+r07	keep	1		85	the line at the left is struck through (it stands again in r10)
+r08	delete	1		90	tiny frame, holds only a piece of the index f,n of r07
+r09	formula	2	$a < n' \to a < n \vee a = n$)	90	closing bracket at the end belongs to (naemlich; three signs before the bracket are struck out
+r10	formula	3	$(a)$	92	clear
+r11	formula	1	$\mathfrak{A} f, n \to \mathfrak{A} \mathfrak{g}_{f,n}, n'$	88	clear
+r12	formula	1	$(Ef) \mathfrak{A} f, n \to \mathfrak{A} \mathfrak{g}_{f,n}, n'$	86	a blotted-out sign before the first bracket
+r13	delete	1		87	the frame shows the line of r12 a second time, with the line drawn under it
+r14	formula	1	$\mathfrak{A} g, n' \to (Ef) \mathfrak{A} f, n'$	89	g is Latin here; a blotted-out sign before the last f
+r14	formula	6	$g(a)$	91	Latin g
+r14	formula	8	$\mathfrak{g}_{f,n}(a)$	87	clear
+r15	formula	3	$\mathfrak{A} \mathfrak{g}_{f,n}, n' \to (Ef) \mathfrak{A} f, n'$	87	clear
+r16	formula	1	$(Ef) \mathfrak{A} f, n \to (Ef) \mathfrak{A} f, n'$	91	clear
+r16	formula	6	$(Ef) \mathfrak{A} f, 0$	91	clear
+r17	formula	6	$(Ef) \mathfrak{A} f, n$	92	clear
+r17	formula	10	$n$	92	clear; a blotted-out sign after mit
+r18	formula	5	$n$	92	clear; underlined from fuer to a'
+r18	formula	7	$a'$	92	clear
+r18	formula	13	$a < a'$	92	clear
+r21	formula	1	$(Ef)\{f(0) = \mathfrak{a} \& (a)(f(a') = \mathfrak{b}(f(a), a))\}$	87	clear
+r21	formula	2	$(Ef) \mathfrak{B} f$	88	German B as on notation sheet N6
+r22	formula	8	$\varepsilon_f \mathfrak{B} f$	89	small epsilon with index f; underlined

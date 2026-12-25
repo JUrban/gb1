@@ -1,0 +1,14 @@
+r02	move	1-7	after r03:10	85	word 1 and words 6-7 stand on the line of r03, right after its last word; words 2-5 are written above with a caret line pointing between word 1 and word 6
+r03	insert	after 1	gingen	80	unstruck outline between the struck word and the sign for "aus", not in the reading
+r04	struck	6		45	small raised sign that looks crossed by a horizontal stroke; not legible as "soll"
+r06	move	1-3	after r07:9	85	stands at the right on the line of r07, directly after the Greek letter
+r07	replace	7	jeder	75	the outline ends in a short downstroke (r), unlike "jede" in r09 and r03
+r07	formula	9	$\beta$	92	Greek beta at the end of the underlined group
+r08	formula	1	$m\alpha < n\beta$	95	clear longhand; before it a struck out beginning (m beta)
+r09	formula	6	$(m,n)$	95	clear longhand
+r12	struck	8		80	outline crossed by several slanting strokes
+r13	keep	7		90	outline clear and not struck; it is the one in r12 that is struck
+r17	struck	9		65	not a formula: a small sign blotted and crossed out
+r20	formula	1	$\circ\ \circ\ \circ\ \ \circ$	50	not a formula but the middle row of a dot figure (three rows of four small circles, divided 1+3, 3+1, 2+2)
+r22	move	1-8	after r13:7	85	large triangular insertion mark here and the same mark in r13 between the full stop after word 7 and word 8
+r22	insert	after 2	?	50	longish wavy outline with a hook below, under a blotted sign, between words 2 and 3

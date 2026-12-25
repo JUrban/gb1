@@ -1,0 +1,41 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:7.		
+r01	1:dass	word 1 taken as an insertion into r02	
+r02	1:zeichen 2:als 3:zeichen 4:zur 5:mitteilung 6:eingeführt 7:wird. 8:(es 9:soll 10:besagen, 11:auf		
+r03	1:beiden 2:seiten 3:dieselbe 4:zahl 5:angegeben 6:ist.)		
+r04	1:die 2:gesetze 3:etwa 4:in 5:folgender 6:reihenfolge 7:abgeleitet 8:werden: 9:¤		'die gesetze etwa': missing, expected: die gesetze können etwa | die gesetze mögen etwa ('abgeleitet werden' has no finite verb in second position)
+r05	1:¤		
+r06	1:(die 2:in 3:klammer 4:rechts 5:stehende 6:variable 7:ist 8:die, 9:nach 10:welcher		
+r07	1:die 2:vollständige 3:induktion 4:ausgeführt 5:wird.)		
+r08	1:¤		
+r09	1:¤		
+r10	1:1. 2:¤		
+r11	1:nun 2:beziehung 3:kleiner 4:- 5:grösser		'nun beziehung': missing, expected: nun die beziehung (the article is missing, unless it is a heading)
+r12	1:¤		
+r13	(nothing read)		
+r14	1:. 2:¤		
+r15	1:¤ 2:heisst 3:kleiner 4:als 5:¤ 6:, 7:bzw 8:¤ 9:grösser 10:als 11:¤ 12:, 13:hieraus 14:direkt: 15:¤ 16:. 17:¤		'hieraus direkt': order, expected: after the definition in 07.17 (the consequence stands before the condition 'wenn es eine zahl gibt')
+r16	1:wenn 2:es 3:eine 4:zahl 5:¤ 6:gibt, 7:sodass		
+r17	1:man 2:beweist: 3:wenn 4:¤ 5:und 6:¤ 7:, 8:so 9:¤		
+r18	1:¤ 2:. 3:bezeichnung: 4:¤ 5:. 6:es 7:ist 8:niemals 9:¤ 10:.		
+r19	1:nämlich 2:¤		
+r20	1:und 2:¤ 3:ist 4:jedenfalls 5:von 6:1 7:verschieden, 8:also 9:ist 10:jedenfalls 11:nicht 12:1 13:¤ 14:. 15:beweis 16:durch		'also ist jedenfalls': word, expected: also ist ('jedenfalls' occurs twice in the row) || 'beweis durch': order (probably an insertion that belongs to another assertion)
+r21	1:vollständige 2:induktion		
+r22	1:wenn 2:nicht 3:¤ 4:ist, 5:so 6:kann 7:auch 8:nicht 9:¤ 10:sein; 11:denn 12:aus		
+r23	1:¤ 2:würde 3:folgen: 4:¤		
+r24	1:¤ 2:, 3:d.h. 4:¤ 5:.		
+r25	1:die 2:nicht 3:leer 4:ist,	words 1-4 taken as an insertion into r28	
+r26	1:gibt		
+r27	1:es 2:eine 3:kleinste 4:zahl.		
+r28	1:ferner 2:beweist 3:man: 4:in 5:jeder 6:zahlenmenge,		
+r29	1:dazu 2:braucht 3:man 4:nämlich 5:nur 6:durch 7:vollständige 8:induktion 9:nach 10:¤ 11:den 12:satz 13:zu 14:beweisen, 15:dass 16:jede 17:zahlenmenge, 18:welche 19:¤		
+r30	1:enthält, 2:auch 3:eine 4:kleinste 5:zahl 6:enthält. 7:hieraus 8:folgt 9:insbesondere 10:auch, 11:dass 12:von 13:zwei 14:verschiedenen 15:zahlen 16:stets 17:eine 18:die 19:kleinere 20:ist.		
+r31	1:¤		
+r32	1:ganz 2:entsprechend, 3:wie 4:durch 5:die 6:addition 7:die 8:beziehung 9:kleiner 10:wird 11:durch 12:die 13:multiplikation 14:die 15:beziehung 16:der 17:teilbarkeit		'kleiner wird': order, expected: kleiner, grösser, wird ('grösser' stands alone in 07.33 and belongs here)
+r33	1:grösser,		'grösser': order, expected: after 'kleiner' in 07.32 (an insertion set after its line)
+r34	1:eingeführt.		
+r35	1:¤ 2:geht 3:in 4:¤ 5:auf 6:oder 7:¤ 8:ist 9:durch 10:¤ 11:teilbar 12:(¤ 13:ist 14:teiler 15:von 16:¤ 17:), 18:wenn		
+r36	1:es 2:eine 3:zahl 4:¤ 5:gibt, 6:sodass 7:¤ 8:. 9:¤		
+r37	1:¤ 2:ist 3:stets 4:teiler 5:von 6:¤ 7:. 8:wenn 9:¤ 10:teiler 11:von 12:¤ 13:und 14:¤ 15:teiler 16:von 17:¤ 18:ist, 19:so 20:ist 21:¤ 22:teiler 23:von 24:¤ 25:.		
+r38	1:hier 2:schliesst 3:sich 4:nun 5:die 6:übliche 7:zahlentheorie 8:mit 9:ihrem 10:ganzen 11:reichtum 12:an 13:gedanken		
+r39	1:und 2:problemen 3:an, 4:den 5:man 6:von 7:so 8:harmlosen 9:anfängen 10:aus 11:gar 12:nicht 13:ahnen 14:würde.		

@@ -1,0 +1,39 @@
+r00	formula	5	$\mathfrak{A}\varepsilon$	88	German A, then small epsilon; two blotted-out signs stand before it
+r02	formula	1	$(Ea)(\mathfrak{A}a \& \mathfrak{B}a)$	93	whole formula; a short struck-out piece ending in B follows it
+r02	formula	2	$a$	88	single small a before the sign for soll
+r04	formula	2	$Sol\ \mathfrak{A}$	80	longhand "Sol" with looped S, then German A; alphabet of the S not certain
+r04	formula	13	$\varepsilon$	90	epsilon at the end of the row
+r04	keep	10-11		80	die + the same outline as einsetzung in r00, r05 and r07, no plural ending visible
+r05	replace	2	wird	45	single raised small c-shaped sign; the same sign serves wird and werden, so only a doubt
+r05	valid	3		90	the blot after the comma is a different sign; the clear unstruck outline after it (so + dass) is this word
+r05	keep	4-5		75	long outline with raised loop, then the same outline as vorher in r12; no further sign between them
+r05	formula	6	$\varepsilon$	90	epsilon before zur
+r06	formula	3	$\mathfrak{B}$	82	German B, partly overwritten
+r06	formula	5	$\mathfrak{A}$	90	German A
+r06	keep	8		75	long f-shaped sign, same as diese in r00; the struck piece at the row start is this sign and two more
+r07	formula	3	$\mathfrak{B}a$	90	German B, a
+r08	insert	after 1	?	50	two small wavy signs stand between wir and schluss: a thick one here in r08 and a thin one at the start of r09; the reading has only one word (den) for them
+r10	move	1	after r09:1	88	stands below schluss in the margin; from it an arrow runs right to the formula, so: schluss anwenden: formula
+r09	formula	2	$\mathfrak{B}a$ $\underline{\mathfrak{B}a \to (\mathfrak{A}a \to \mathfrak{A}a \& \mathfrak{B}a)}$	85	inference figure: Ba small above, implication below it, underlined; large bracket at the left
+r11	formula	1	$\mathfrak{A}a \to \mathfrak{A}a \& \mathfrak{B}a$	92	below the line of the figure; a small blot before it
+r12	formula	6	$\mathfrak{A}b \to \mathfrak{A}b \& \mathfrak{B}b$	82	struck out by one long line, legible
+r13	formula	1	$(Ea)\mathfrak{A}a \to (Ea)(\mathfrak{A}a \& \mathfrak{B}a)$	92	a bracket after (Ea) is blotted out
+r14	formula	1	$Sol\ \mathfrak{A} \to (Ea)(\mathfrak{A}a \& \mathfrak{B}a)$	85	longhand Sol as in r04
+r15	keep	1-2		65	underlined; first sign is the same as nun at the end of the row and as in the heading on the next page
+r15	formula	4	$\mathfrak{S}\varepsilon$	85	German S, epsilon; first line of the figure at the left
+r15	insert	after 4	$\underline{\mathfrak{S}\varepsilon \to \mathfrak{T}\varepsilon}$ $\mathfrak{T}\varepsilon$	70	second and third line of the figure left of the brace; they lie in frame r16 but are to be read before the words at the right
+r16	formula	1	$(Ea)(\mathfrak{A}a \& \mathfrak{S}a)$	80	formula right of the brace, under the words of r15; a blotted-out piece after (Ea); left half of the frame is given at r15
+r17	formula	1	$(Ea)(\mathfrak{A}a \& (\mathfrak{S}a \to \mathfrak{T}a))$	90	whole formula
+r18	formula	2	$Sol\ \mathfrak{A}$	78	longhand Sol, here with the S in the form of the German S
+r19	formula	1	$\mathfrak{A}b \& \mathfrak{A}c \to (Ab \to Ac)$	88	German A twice, then Latin A twice; small blot after the bracket
+r19	insert	after 1	$A$	85	Latin A after the opening bracket of the remark at the right
+r19	formula	5	$\mathfrak{A}$	88	German A
+r20	formula	1	$(Ea)(\mathfrak{A}a \& Aa) \to$	85	struck out by one long line, legible
+r21	formula	1	$\mathfrak{A}b \& Ab \to (\mathfrak{A}c \to Ac)$	91	German A, Latin A alternating
+r22	formula	1	$(Eb)(\mathfrak{A}b \& Ab) \to (\mathfrak{A}c \to Ac)$	91	a quantifier after the first arrow is blotted out
+r23	formula	1	$\to (\mathfrak{A}c \& Bc \to Ac \& Bc)$	90	begins with an arrow; quantifier after it blotted out; second line in the frame is r24
+r24	formula	1	$\to (\mathfrak{A}c \& Bc \to \mathfrak{A}c \& Ac \& Bc)$	90	begins with an arrow
+r25	formula	1	$\to$	45	only an arrow, struck out, with a second crossed stroke
+r26	formula	5	$Ab$	88	Latin A, b
+r26	formula	7	$\mathfrak{S}b$	85	German S, b
+r26	formula	10	$Bc : \mathfrak{S}c \to \mathfrak{T}c$	80	Latin B, index letter overwritten to c, colon, formula

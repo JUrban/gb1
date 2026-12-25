@@ -1,0 +1,34 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:51.		
+r01	1:51.		'51.': surplus (The page number stands twice.)
+r02	1:universellen 2:mengenfunktion. 3:davon 4:abgeleitet 5:prädikatenfunktion		'universellen mengenfunktion': missing, expected: vermöge einer universellen mengenfunktion | mittels einer universellen mengenfunktion (Dative or genitive fragment without preposition and article; also the lost end of 54.24.) || 'mengenfunktion': word, expected: repräsentantenfunktion | auswahlfunktion (A function assigning to each set its representative is meant.) || 'davon abgeleitet': ending, expected: davon abgeleitete (Attribute of prädikatenfunktion, or article missing.) || 'prädikatenfunktion': word, expected: prädikatfunktion (Check the term.)
+r03	1:haben	word 1 taken as an insertion into r06	
+r04	1:¤, 2:dessen	words 1-2 taken as an insertion into r06	
+r05	1:umfang	word 1 taken as an insertion into r06	
+r06	1:wir 2:ein 3:prädikat		
+r07	1:eine 2:von 3:der 4:nullmenge 5:verschiedene 6:menge 7:ist,		'ist, nehmen': missing, expected: ist, so nehmen (After the conditional clause "so" is expected.)
+r08	1:nehmen 2:wir 3:das 4:ding, 5:welches 6:diese 7:menge 8:repräsentiert.	words 1-8 taken as an insertion into r07	
+r09	1:wenn 2:insbesondere 3:¤ 4:nur 5:auf 6:ein 7:ding 8:zutrifft, 9:dann 10:enthält 11:die 12:menge, 13:welche 14:den 15:umfang 16:von 17:¤ 18:bildet,		
+r10	1:nur 2:~~das~~ 3:element 4:¤ 5:, 6:dieses 7:muss 8:also 9:der 10:repräsentant 11:sein.	word 2 taken as struck out	'nur element': missing, expected: nur das element | nur ein element (The article is missing before the singular noun.)
+r11	1:wir 2:wollen 3:nun 4:allgemein 5:mit 6:¤ 7:das 8:ding 9:bezeichnen, 10:welches 11:auf 12:grund 13:der 14:annahme		'der annahme': word, expected: der abnahme | des axioms | der zuordnung (The assignment rests on the axiom or the agreement made.)
+r12	1:dem 2:prädikat 3:zugeordnet 4:ist. 5:(die 6:nullmenge 7:können 8:wir 9:noch 10:durch 11:sich 12:selbst 13:repräsentiert 14:denken.)		'dem prädikat zugeordnet': missing, expected: dem prädikat ¤ zugeordnet (The sign of the predicate is expected.)
+r13	1:dabei 2:besteht 3:dann 4:der 5:satz 6:¤		
+r14	1:ferner 2:gilt 3:wenn 4:¤ 5:auf 6:irgend 7:ein 8:ding 9:zutrifft, 10:so 11:trifft 12:¤		
+r15	1:erläutern!	word 1 taken as an insertion into r16	
+r16	1:auf 2:¤ 3:zu. 4:¤ 5:.		
+r17	1:nun 2:befreien 3:wir 4:uns 5:noch 6:von 7:der 8:bedingung, 9:dass 10:der 11:umfang 12:von 13:¤ 14:eine 15:menge 16:bilden 17:soll, 18:dann		
+r18	1:haben 2:wir 3:ein 4:axiom, 5:in 6:dem 7:sozusagen 8:das 9:mengentheoretische 10:ganz 11:eliminiert 12:ist		
+r19	(nothing read)		
+r20	1:wir 2:wollen 3:dieses 4:axiom		
+r21	1:¤		
+r22	1:das 2:logische 3:auswahlaxiom 4:nennen.		
+r23	1:logische	word 1 taken as an insertion into r22	'logische logische': surplus, expected: logische (Doubled word.)
+r24	1:zu 2:diesem 3:kommt 4:das 5:axiom 6:der 7:auswahlgleichheit 8:für 9:äquivalente 10:prädikate:		
+r25	(nothing read)		
+r26	1:¤		
+r27	1:¤		
+r28	1:zu 2:¤ 3:. 4:auf 5:die 6:dinge 7:wird 8:definiert 9:durch 10:eine 11:relation 12:¤, 13:welche 14:aus 15:der 16:grundbeziehung	words 1-16 taken as belonging at a mark on page 50, and read there	
+r29	1:¤ 2:und 3:¤ 4:mit 5:hilfe 6:der 7:logischen 8:operationen 9:¤ 10:unter 11:hinzunahme	words 1-11 taken as belonging at a mark on page 50, and read there	
+r30	1:arithmetischer	word 1 taken as belonging at a mark on page 50, and read there	
+r31	1:operationen, 2:die 3:wie 4:¤ 5:, 6:¤ 7:durch 8:elementare 9:rekursion 10:definiert 11:sind	words 1-11 taken as belonging at a mark on page 50, and read there	
+r32	1:wobei	word 1 taken as belonging at a mark on page 50, and read there	

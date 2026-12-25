@@ -1,0 +1,26 @@
+r01	formula	2	$x$	95	x after "wenn"
+r01	formula	5	$A$	95	Latin A
+r01	formula	13	$B$	95	Latin B
+r04	insert	after 1	die	60	below the slanted stroke of "für" hangs a filled loop with a tail, the joined "die" as in "auf die" page045 r03
+r05	replace	4-5	$St(Cajus)$.	88	longhand St, bracket, Cajus, bracket, full stop: one formula
+r10	formula	1	$(<(x,y) \& <(y,z)) \to <(x,z)$	95	large outer brackets round the first two members; the first < is corrected
+r12	formula	5	$Seq(x,y)$	88	longhand Seq(x,y), struck out with the words before it
+r12	valid	6		88	"nun" stands to the right of the dividing line, at the head of the passage "auch explizite bezeichnung"; the strike-out line ends before it
+r13	struck	1-6		88	one long line runs from the first sign through all of the left half (second line through "axiome"); only the passage at the right, "mit hilfe ...", is free and continues r12
+r13	formula	11	$(x)$	92	x in brackets after "allzeichens"
+r14	formula	1	$(x)(y)(z)(<(x,y) \& <(y,z) \to <(x,z))$	95	large outer brackets round the whole after (z)
+r16	keep	1		50	a small n-wave hangs at the end of the outline; no article before it, "haben wir" (r15) stands directly before
+r17	formula	6	$(Ex) A(x)$	95	Latin A
+r17	formula	15	$A$	95	Latin A
+r18	insert	after 4	?	55	small outline above the line, with a caret after "wir"; what stands next to it and below it is scribbled out
+r18	replace	5-6	für zahlen ?	35	no loop of "die" is seen; after the scribble a long slanted stroke and the outline "zahlen" exactly as in r09, then a separate outline (b- or h-like start) that I cannot read
+r18	formula	7	$(Ex) A(x,y)$	95	Latin A; right of the dividing line
+r18	formula	14	$y$	92	y after "zu"
+r19	move	1-5	after r18:14	92	the row stands under "ein ding, das zu y", on the same side of the dividing line, which closes below it
+r19	formula	4	$A$	93	Latin A
+r20	formula	6	$Seq$	92	longhand Seq
+r20	keep	5		65	the outline ends like the singular "beziehung" at the end of the row, no plural ending
+r20	keep	7		65	s-sign with closed lower loop, the same as "uns" in page045 r09
+r20	insert	after 12	$=(x,y)$	75	stands at the right in the frame of r21, just under "beziehung", far from the other formulas of r21: it completes the sentence of r20
+r21	formula	1	$(x)(Ey) S(x,y), (Ex)(y) \overline{S(y,x)}$	85	S drawn as in "Seq" of r20, taken as Latin; bar over the whole of S(y,x); the =(x,y) at the right is given under r20
+r22	insert	after 0	?	50	one short outline with a dot after it, underlined by a long line; not readable for me

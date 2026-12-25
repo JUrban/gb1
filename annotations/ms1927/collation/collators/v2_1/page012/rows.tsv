@@ -1,0 +1,30 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	1:eine 2:einteilung 3:der 4:mit 5:¤ 6:kommensurablen 7:grössen 8:ist 9:gleichbedeutend 10:mit 11:einer	words 1-11 taken as an insertion into r08	'¤ zu s. 12.': surplus (Page reference from the margin inside the running text.) || 'zu s. 11.': surplus (Page reference from the margin inside the running text.) || 's. 12 ¤ einschaltung': surplus (Editorial cross-reference of the writer, not part of the sentence, which continues in 12.11.) || 's. 15 ¤ s.': surplus (More cross-references from the margin; they interrupt the list of properties.)
+r02	1:einteilung 2:der 3:zahlenpaare 4:in 5:zwei 6:klassen 7:derart, 8:dass 9:für 10:jedes 11:paar 12:¤ 13:) 14:der 15:~~ersten~~ 16:~~und~~ 17:~~jedes~~ 18:~~paar~~	words 15-18 taken as struck out; words 1-14 taken as an insertion into r08	
+r03	1:(¤) 2:der 3:zweiten 4:klasse 5:die 6:beziehung 7:¤ 8:besteht.	words 1-8 taken as an insertion into r08	
+r04	1:wir 2:wollen	words 1-2 taken as an insertion into r08	'das dieses schnittaxiom': surplus, expected: das schnittaxiom | dieses schnittaxiom | als letztes schnittaxiom (Two determiners in a row; one is struck out or misread.)
+r05	1:einteilung 2:bildet	words 1-2 taken as an insertion into r08	
+r06	1:und 2:welche	words 1-2 taken as an insertion into r08	
+r07	1:wir 2:können 3:nun 4:das 5:paar 6:¤) 7:gleich, 8:kleiner 9:oder 10:grösser 11:als 12:¤	words 1-12 taken as an insertion into r08	'als ¤ ^ je nach': missing, expected: nennen | erklären | heissen ("wir können das paar ... gleich, kleiner oder grösser als ..." has no infinitive.)
+r08	1:je 2:nach 3:dem 4:¤ 5:gleich, 6:kleiner 7:oder 8:grösser 9:als 10:¤ 11:ist 12:im 13:sinn 14:der 15:zahlen. 16:¤ 17:s. 18:11 19:u.		'im sinn der zahlen': missing, expected: im sinn der gewöhnlichen zahlen | im sinn der ganzen zahlen (The comparison is of ordinary numbers; an adjective may be missing.)
+r09	1:¤		
+r10	1:~~unter~~ 2:~~einer~~ 3:~~normalmenge~~ 4:~~von~~ 5:~~paaren~~ 6:~~verstehen~~ 7:~~wir~~ 8:~~eine~~ 9:~~solche~~ 10:~~menge,~~ 11:~~die~~	words 1-11 taken as struck out	
+r11	1:teil 2:sie 3:enthält 4:1. 5:mindestens		'teil sie enthält': surplus, expected: - | sie enthält ("teil" has no function before the list of properties.)
+r12	1:ein 2:paar, 3:¤. 4:nicht 5:alle 6:paare, 7:¤. 8:kein 9:grösstes 10:paar,		
+r13	1:4. 2:mit 3:jedem 4:paar 5:auch 6:jedes 7:kleinere. 8:eine 9:solche 10:menge 11:nennen 12:wir 13:„normalmenge“.		
+r14	1:¤		
+r15	1:es 2:gilt 3:dann 4:folgendes: 5:ist 6:¤ 7:irgend 8:eine 9:grösse, 10:so 11:bilden 12:die 13:paare 14:¤ 15:,		
+r16	1:für 2:welche 3:¤ 4:. 5:¤ 6:ist, 7:eine 8:normalmenge. 9:und 10:zu 11:zwei 12:verschiedenen 13:grössen 14:gehören		
+r17	1:verschiedene 2:normalmengen.		
+r18	1:umgekehrt 2:gibt 3:es 4:zu 5:jeder 6:normalmenge 7:eine 8:grösse 9:¤ 10:, 11:welche 12:die 13:kleinste 14:unter		
+r19	1:allen 2:den 3:grössen 4:ist 5:, 6:welche 7:für 8:jedes 9:paar 10:¤ 11:der 12:normalmenge 13:der 14:bedingung		
+r20	1:¤ 2:genügen. 3:(beweis 4:mit 5:hilfe 6:von 7:6 8:¤ 9:.)		
+r21	1:auf 2:diese 3:weise 4:entspricht 5:bei 6:zugrundelegung 7:der 8:einheitsgrösse 9:¤ 10:jeder 11:grösse 12:umkehrbar		
+r22	1:eindeutig 2:eine 3:normalmenge 4:von 5:zahlenpaaren,		
+r23	1:diese 2:heisst 3:ihre 4:masszahl. 5:¤		
+r24	1:nun 2:definition 3:von 4:summe 5:und 6:produkt, 7:zunächst 8:inhaltlich: 9:¤ 10:und 11:¤ 12:seien 13:zwei 14:masszahlen		
+r25	1:¤ 2:und 3:¤ 4:die 5:entsprechenden 6:grössen, 7:dann 8:wird 9:unter 10:¤ 11:die 12:masszahl 13:von 14:¤ 15:verstanden.		
+r26	1:¤ferner 2:verstehen 3:wir 4:unter 5:¤ 6:die 7:masszahl 8:derjenigen 9:grösse 10:¤		
+r27	1:(für 2:die 3:einheit 4:¤) 5:, 6:welche 7:bei 8:zugrundelegung 9:der 10:einheit 11:¤ 12:die 13:masszahl 14:¤ 15:hat.		
+r28	1:ferner: 2:jedem 3:grössenpaar 4:¤ 5:entspricht 6:eine 7:normalmenge, 8:welche 9:das 10:„verhältnis“ 11:der 12:grösse 13:¤ 14:zu 15:¤ 16:ausdrückt.	words 1-16 taken as an insertion into r23	'¤ ferner: jedem grössenpaar': order (Looks like an insertion; its place in the text should be checked.)

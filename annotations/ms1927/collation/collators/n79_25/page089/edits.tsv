@@ -1,0 +1,40 @@
+r02	keep	13-14		80	two signs: vor, then the small raised dem; no further outline
+r03	formula	4	$\delta$	90	d-like loop with tall hooked stroke, Greek delta, alone
+r04	formula	1	$\delta(\mathfrak{a}')$	65	underlined; delta, bracket, small letter with stroke, bracket (the small letter drawn like a u with a foot; taken as Fraktur a because page 115 pairs it with Fraktur b, Fraktur n is possible)
+r04	valid	2		88	the strike-out line begins clearly to the right of this outline; only the words after it (to the end of the row and the first outline of r05) are struck
+r05	replace	1	und	65	the long curve before the outline runs up to the comma after "steht" in r04: it joins the two places across the struck passage and is no bracket; no closing bracket on the paper
+r05	formula	2	$\mathfrak{a}$	60	single small letter (the small letter drawn like a u with a foot; taken as Fraktur a because page 115 pairs it with Fraktur b, Fraktur n is possible)
+r05	formula	8	$\delta\mathfrak{a}'$	65	delta, small letter, stroke; no brackets (the small letter drawn like a u with a foot; taken as Fraktur a because page 115 pairs it with Fraktur b, Fraktur n is possible)
+r05	formula	10	$\mathfrak{a}$	60	single small letter, then full stop (the small letter drawn like a u with a foot; taken as Fraktur a because page 115 pairs it with Fraktur b, Fraktur n is possible)
+r09	move	1-3	after r10:13	92	written above the line in a bracket whose point stands between outline 13 and outline 14 of r10
+r10	move	1-10	after r06:18	80	the passage under r08 is enclosed by a line that rises at the left to a caret standing before the first outline of the line r07/r08, so it goes between the end of r06 and r07:1
+r11	keep	1		70	two-part outline with the low final sign, same ending as the plural nouns in r17 and page 115 r14
+r11	insert	after 1	a)	90	longhand a with bracket after the colon
+r11	formula	2	$1 = 0', 2 = 0''$	95	plain figures, one and two strokes
+r11	delete	3		88	the mark is the double stroke of the second formula, no quotation mark
+r11	replace	5	b)	85	blotted longhand b with bracket, item letter, matching a)
+r12	keep	1-2		65	two outlines, no sign left over
+r13	formula	3	$\delta$	92	same delta as in r03
+r14	insert	after 0	nun	25	small sign at the start of the row, left of the beginning of the strike-out line; probably meant to fall with the struck words after it
+r14	formula	7	$\psi$	80	Greek letter with hook at the left and long descender: psi (phi less likely)
+r14	keep	10		80	single e-shaped sign, as in the sigla
+r15	keep	1-3		75	three separate outlines
+r15	formula	9	$\psi$	80	same letter as r14
+r17	formula	1	$\psi$	80	same letter as r14
+r17	formula	11	$\psi$	80	same letter as r14
+r17	keep	8-9		65	outlines stand as read; joined closely, may be written as one word
+r18	move	1-3	after r19:10	92	written above the line over a curve whose stroke comes down between outline 10 and outline 11 of r19
+r19	keep	2-3		85	no outline between the two
+r19	insert	after 12	?	25	after a blot a wave with a rising stroke that ends in a heavy blot; perhaps a spoiled beginning, struck
+r20	delete	1		95	only the underline of r19, no writing
+r21	replace	8	untersten	35	small tick, long rising stroke, hook with wave, written above the line; lacks the loop at the foot which "erste" has in r02; begins like "unter"
+r22	formula	1	$\mathfrak{A}0$	85	Fraktur A and nought, top line of the second figure
+r22	move	1	after r24:9	85	top line of the figure that stands at r24:10
+r23	formula	1	$\mathfrak{A}(\mathfrak{z} - 1)$	80	the minus is only a dot-like dash; top line of the third figure
+r23	move	1	after r24:11	85	top line of the figure that stands at r24:12
+r24	formula	5	$\frac{\mathfrak{A}0 \quad \mathfrak{A}a \to \mathfrak{A}a'}{\mathfrak{A}\mathfrak{z}}$	82	three lines behind a brace: A0; Aa arrow Aa-stroke; rule; A with Fraktur z (set low)
+r24	formula	10	$\frac{\mathfrak{A}0 \to \mathfrak{A}0'}{\mathfrak{A}1}$	85	line under r22, rule, A1
+r24	formula	12	$\frac{\mathfrak{A}(\mathfrak{z} - 1) \to \mathfrak{A}\mathfrak{z}}{\mathfrak{A}\mathfrak{z}}$	78	line under r23, rule, A with Fraktur z; closing bracket after 1 hardly visible
+r25	insert	after 0	?	20	large Y-shaped stroke before the first word, below the first figure; perhaps only a reference mark
+r25	replace	2	besser	30	outline of b, s and r-like parts; not the sign for alle; reading unsure
+r25	replace	3	schreiben	30	outline like the stem of "geschrieben" in r05 without a prefix; reading unsure

@@ -1,0 +1,19 @@
+r01	new	after r01:3	~~?~~	35	three outlines between frames r01 and r03 (long outline, sign like "zu", tall outline like "bestimmten"), inside the crossed-out block; not read
+r05	new	after r05:7	~~?~~	35	two long outlines and a bracketed one at the left of the third line, before frame r06; inside the crossed-out block; not read
+r07	delete	1-5		55	the frame covers the whole crossed-out block; no formula and no such word sequence of its own, its lines are read in r01-r12
+r08	new	after r08:1	~~befundes~~	65	outline left of frame r09, same shape as r05 word 1; inside the crossed-out block
+r10	replace	12	~~?~~	50	no formula: a shorthand outline with long descender and a small sign below it, crossed out with the block; not read
+r11	new	after r11:1	~~ein~~	30	small sign at the left margin before frame r12, crossed by the thick start of a strike line; could be another short word
+r12	insert	after 8	~~?~~	35	addition below the line under a bar, a small outline and a larger one, after the sign for "auf"; crossed out with the block; not read
+r13	replace	6	formen	50	long f-stroke with arch ending in a plain n-hook; no l visible
+r13	replace	11	urteils	50	outline ends in the small s/es loop as in "eines", no -ens
+r15	formula	2	$n$	93	longhand n
+r15	formula	7	$p$	93	longhand p, then comma
+r15	formula	12	$n$	93	longhand n
+r16	formula	5	$n$	93	longhand n directly after "jeder"
+r16	keep	4		75	only the outline for "jeder" and then n; no outline for "zahl"
+r16	formula	8	$p$	93	longhand p
+r16	formula	12	$> n$	93	sign > and longhand n
+r16	keep	14-15		65	sign for "diese/dies" (long s with cross stroke), then "ist"; not "das"
+r18	formula	13	$n!+1$	95	n, exclamation mark, plus, 1
+r24	insert	after 7	irgend	50	separate outline (z-n shape) between "gefahr" and the raised "einer", no word in the reading; the outline is certain, the word is a guess

@@ -1,0 +1,32 @@
+r00	replace	1	78.)	90	page number 78. with a curved line round it, not a formula
+r01	formula	4	$(a)$	92	a in round brackets
+r01	formula	6	$(Ea)$	93	E a in round brackets
+r01	move	1-6	after r04:2	60	note at the right margin, underlined, fenced off by a long curved line; the main text runs r00, formula of r02, r04
+r02	move	2-3	after r04:2	58	second line of the same fenced marginal note, follows r01
+r03	move	1	after r04:2	58	end of the same fenced marginal note, follows r02 words 2-3
+r02	formula	1	$(Ea) \mathfrak{B}(a) \to \mathfrak{A}$	92	(Ea), looped Fraktur B, (a), arrow, Fraktur A
+r05	keep	2-4		80	three separate outlines: so sign, short stroke wie, longer outline
+r06	delete	1		95	only the underline below r05 words 11-13, no writing
+r07	insert	after 1	?	50	small thick sign on the line between ferner and the raised duerfen, blotted or overwritten; perhaps cancelled
+r07	formula	4	$\mathfrak{A}$	93	Fraktur A
+r07	formula	6	$\mathfrak{B}$	92	looped Fraktur B
+r09	formula	1	$\mathfrak{A}(a)$	94	Fraktur A, a in brackets
+r10	formula	1	$\mathfrak{A}a \to (\overline{A} \vee A \to \mathfrak{A}(a))$	92	bar over the first A only; line of inference below
+r11	delete	1		93	only the inference line under r10 and the bar belonging to r12
+r12	formula	1	$\overline{A} \vee A \to \mathfrak{A}a$	93	bar over the first A only
+r13	formula	4	$\overline{A} \vee A \to (a) \mathfrak{A}a$	93	as written
+r14	keep	1		55	loop with long upstroke ending in a small hook at the top (r); no plain in-sign
+r14	formula	4	$\overline{A} \vee A$	93	bar over the first A only
+r15	formula	1	$(a) \mathfrak{A}a$	94	as written
+r16	keep	3-4		65	fuer and die written together, then the same outline as variable in r05; no plural sign visible
+r16	keep	14		70	outline ends in a raised wavy sign, longer than the plain hook in r05
+r17	formula	3	$\mathfrak{B} \to (\mathfrak{C} \to \mathfrak{A}(a))$	90	looped B, then L-like letter with top hook = Fraktur C
+r18	formula	6	$\mathfrak{B} \& \mathfrak{C} \to \mathfrak{A}a$	90	as written
+r19	formula	5	$\mathfrak{B} \& \mathfrak{C} \to (a) \mathfrak{A}a$	90	as written
+r20	formula	7	$\mathfrak{B} \to (\mathfrak{C} \to (a) \mathfrak{A}a)$	90	as written
+r21	formula	3	$\mathfrak{A}a \to \mathfrak{B}a$	92	as written
+r22	move	1-2	after r25:1	80	heads the block at the right, reached by a line running up from the inference line under r25
+r23	formula	1	$(a) \mathfrak{A}a \to \mathfrak{A}b$	92	first line of the frame; the second line is r25
+r24	formula	1	$(a) \mathfrak{A}a \to \mathfrak{B}b$	92	as written
+r25	formula	1	$\mathfrak{A}b \to \mathfrak{B}b$	92	left part of the frame, inference line below
+r25	new	after r24:1	$(a) \mathfrak{A}a \to (b) \mathfrak{B}b$	90	last line at lower right, under r24, partly caught in the frame of r25; has no mark of its own

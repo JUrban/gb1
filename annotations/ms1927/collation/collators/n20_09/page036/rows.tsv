@@ -1,0 +1,26 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:34.		
+r01	1:setzt 2:fr. 3:anstelle 4:der 5:eigenschaft 6:der 7:gleichzähligkeit 8:mit 9:¤ 10:die 11:durch 12:sie 13:definierte 14:menge, 15:das 16:heisst		
+r02	1:den 2:umfang 3:des 4:begriffs 5:„gleichzählig 6:mit 7:¤“.		
+r03	1:~~¤~~ 2:diese 3:begriffsbestimmung 4:philosophisch 5:zu 6:diskutieren, 7:würde 8:uns 9:zu 10:weit 11:führen. 12:auch 13:haben 14:wir 15:das	word 1 taken as struck out	
+r04	1:gar 2:nicht 3:nötig. 4:wichtig 5:für 6:uns 7:ist 8:nur, 9:zu 10:sehen, 11:wie 12:fr. 13:von 14:da 15:aus 16:die 17:endlichen 18:anzahlen		
+r05	1:definiert.		
+r06	1:es 2:muss 3:erklärt 4:werden, 5:was 6:nullzähligkeit, 7:1-zähligkeit		
+r07	1:~~diese~~ 2:~~wir~~ 3:~~die~~ 4:~~¤~~ 5:~~definieren~~ 6:~~als~~ 7:~~umfang~~ 8:~~des~~ 9:~~begriffs~~ 10:¤ 11:und 12:¤ 13:- 14:zähligkeit	words 1-9 taken as struck out	
+r08	1:bedeutet.		
+r09	1:~~die~~ 2:~~anzahl~~ 3:~~null~~ 4:~~ist~~ 5:~~der~~ 6:~~umfang~~ 7:~~des~~ 8:~~begriffs:~~ 9:~~„der~~ 10:~~nullmenge~~ 11:~~gleichzählig“.~~	words 1-11 taken as struck out	
+r10	1:~~wir~~ 2:~~können~~ 3:~~auch~~ 4:~~direkt~~ 5:~~so~~ 6:~~sagen:~~ 7:heisst, 8:wenn 9:es 10:auf 11:kein 12:ding 13:zutrifft	words 1-6 taken as struck out	
+r11	1:nullzählig	word 1 taken as an insertion into r10	
+r12	1:ein	word 1 taken as an insertion into r10	'ein ^ heisst,': missing, expected: prädikat | prädikat ¤ | begriff (The noun is missing; 36.13 has "ein prädikat ¤ heisst 1-zählig".)
+r13	1:ein 2:prädikat 3:¤ 4:heisst 5:1-zählig, 6:wenn 7:es 8:ein 9:ding 10:¤ 11:gibt, 12:derart, 13:dass		
+r14	1:¤ 2:auf 3:¤ 4:dann 5:und 6:nur 7:dann 8:zutrifft, 9:wenn 10:¤ 11:dasselbe 12:ding 13:ist 14:wie 15:¤ 16:.		
+r15	1:die 2:anzahl 3:von 4:¤ 5:ist 6:die 7:auf 8:die 9:anzahl 10:von 11:¤ 12:nächstfolgende 13:anzahl 14:soll 15:besagen:		
+r16	1:es 2:gibt 3:ein 4:ding 5:¤ 6:, 7:auf 8:welches 9:¤ 10:zutrifft, 11:und 12:¤ 13:trifft 14:auf 15:¤ 16:dann 17:und 18:nur		
+r17	1:dann 2:zu, 3:wenn 4:¤ 5:von 6:¤ 7:verschieden 8:ist 9:und 10:wenn 11:¤ 12:auf 13:¤ 14:zutrifft.		'und wenn ¤': word, expected: und wenn ¤ | und ¤ (The second "wenn" is possible but unneeded.)
+r18	1:hiermit 2:ist 3:nun 4:noch 5:nicht 6:gezeigt, 7:dass 8:es 9:zu 10:jeder 11:zahl 12:eine 13:nächstfolgende 14:gibt		
+r19	1:es 2:ist 3:nur 4:die 5:beziehung 6:¤ 7:„¤ 8:folgt 9:auf 10:¤“ 11:definiert		
+r20	1:nämlich 2:sie 3:besagt: 4:¤ 5:sind 6:die 7:anzahlen 8:für 9:zwei 10:prädikate.		'prädikate.': surplus (The full stop cuts off "¤, ¤, zwischen denen ...".)
+r21	1:¤ 2:, 3:¤ 4:, 5:zwischen 6:denen 7:die 8:eben 9:angegebene 10:beziehung 11:besteht.		'eben angegebene': word, expected: oben angegebene | eben angegebene (The two short words are easily confused.)
+r22	1:wir 2:können 3:nun 4:weiter 5:daraus 6:definieren: 7:¤ 8:gehört 9:~~der~~ 10:~~mit~~ 11:~~¤~~ 12:~~beginnenden~~	words 9-12 taken as struck out	'gehört': surplus ("¤ gehört" is repeated at once in the next row.)
+r23	1:die 2:relation	words 1-2 taken as an insertion into r22	
+r24	1:„¤ 2:gehört 3:der 4:mit 5:¤ 6:endenden		'endenden': word, expected: beginnenden | endenden (37.07 has the counterpart with "beginnenden"; one letter ends and the other begins the series, so check which.)

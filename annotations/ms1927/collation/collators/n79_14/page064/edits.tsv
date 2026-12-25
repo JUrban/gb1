@@ -1,0 +1,9 @@
+r00	replace	1	63.	95	page number 63. in the corner with a curved line round it, no formula
+r01	formula	6	$\mathfrak{E}$	65	single ornate letter before bzw, double loop on top, E-like middle, small loop at the foot; same letter as at the end of r15; German hand, letter value not certain
+r01	formula	9	$\mathfrak{B}$	60	single letter between relation and gibt: open top, stem to a loop at the base line, like the B of N6/N7
+r04	replace	6	an	45	small word begins with a smooth hump before the einem-hook, not with the angular z of "in der" further on; in/an hard to separate
+r04	keep	15		80	after the two-part zb and a colon stands the sign for hier, before die
+r09	formula	11	$(x) P(x)$	92	(x) P(x) at the end of the row, no bar; P: arched top with inner stem, as in N8, taken as Latin
+r10	formula	5	$(Ex) \overline{P}(x)$	92	(E x) P(x), bar over the P only; P: arched top with inner stem, as in N8, taken as Latin
+r15	formula	9	$a$	85	small longhand a after the sign for zahl (a struck sign stands before zahl)
+r15	formula	13	$\mathfrak{E}$	65	same ornate letter as in r01, under and right of eigenschaft; German hand, letter value not certain

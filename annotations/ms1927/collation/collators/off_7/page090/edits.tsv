@@ -1,0 +1,27 @@
+r00	replace	1	90)	93	the page number at the upper left corner with its curved line, not a formula
+r00	keep	4-5		80	the outline starts with the long wavy ein- stroke, same as einsetzung in r17 and r19, with a small plural ending at the foot
+r00	formula	8	$A$	82	script A, followed by a blotted-out letter
+r00	formula	14	$Aa$	87	script A, a, followed by a blotted-out sign
+r01	replace	2	wird	60	single raised c-shaped sign, which serves for both wird and werden; the ink does not decide against wird
+r01	formula	4	$a$	93	single longhand a
+r03	keep	3-4		78	both outlines are there: the first is the same as logischen in r13, the second ends in the formel sign
+r03	formula	10	$a' \neq 0$	94	clear, after 3.
+r04	formula	1	$\delta a' = a$	90	second line under the formula of r03; one brace at the right closes both lines
+r05	keep	3		85	outline as in r15; the doubt comes from the next sign (r07), see there
+r06	formula	1	$0 \neq 0$	95	two noughts, unequal sign, full stop
+r07	replace	1	für	88	single long slanting stroke between beweises and the formula; this stroke is für as well as nicht, same as für in r00
+r07	move	1	after r05:3	85	stands directly right of the last outline of r05 and left of the formula of r06
+r06	move	1	after r07:1	85	stands to the right of the slanting stroke of r07, closed by a full stop
+r08	move	1-5	after r09:13	92	line under the addition runs down to a caret between zahlzeichen and auf
+r09	insert	after 0	die	20	a small sign at the left margin before the first outline, scribbled over; looks struck out, may be a corrected article; no opening quotation mark there
+r10	replace	1-4	($0, 0', 0''$	94	nought, nought with one stroke, nought with two strokes, divided by commas
+r11	move	1-2	after r12:0	85	same line of writing, to the left of the first word of r12; a word inside the quotation marks is struck out
+r13	replace	12	entscheidbarkeit	50	doubly underlined single outline ending in a long rising stroke, as in outlines ending in -t / -keit; no sign for ist
+r14	formula	3	$0 \neq 0$	95	clear longhand
+r17	replace	5	1)	85	small 1 with (double) closing bracket low before aus
+r17	insert	after 9	?	20	two small strokes low on the line between formel and durch; perhaps only punctuation
+r18	replace	2	2)	87	small raised 2 with (double) closing bracket
+r18	insert	after 2	?	22	long slanting stroke between the number and the sign for aus; perhaps only a dividing line
+r18	replace	12	3)	82	small raised 3 with closing bracket(s), above the sign for sie
+r20	formula	1	$\mid \quad \vee$	45	not a formula but two small drawings: an upright line joining two points, and two lines meeting in one point below (pieces of a tree)
+r22	replace	11	(?	40	after the bracket one sign, a hook running down and bending left; not a longhand i; not the usual es

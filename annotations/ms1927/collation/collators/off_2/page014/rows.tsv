@@ -1,0 +1,32 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:14.		
+r01	1:6) 2:für 3:jede 4:zahl 5:¤ 6:gibt 7:es 8:ein 9:¤ 10:, 11:sodass 12:¤		
+r02	1:lösbar 2:ist 3:.		
+r03	1:~~haben~~ 2:~~wir~~ 3:~~eine~~ 4:~~menge~~ 5:~~von~~ 6:~~reellen~~ 7:~~zahlen~~ 8:~~¤~~ 9:~~die~~ 10:~~1.~~ 11:~~mindestens~~ 12:~~eine~~ 13:~~zahl,~~	words 1-13 taken as struck out	
+r04	1:~~positiven~~	word 1 taken as struck out	
+r05	1:~~haben~~ 2:~~wir~~ 3:~~eine~~ 4:~~einteilung~~ 5:~~der~~ 6:~~reellen~~ 7:~~zahlen~~ 8:~~in~~ 9:~~grössere~~ 10:~~und~~ 11:~~kleinere~~ 12:~~,~~ 13:~~so~~ 14:~~enthält~~	words 1-14 taken as struck out	
+r06	1:~~entweder~~ 2:~~die~~ 3:~~erste~~ 4:~~klasse~~ 5:~~der~~ 6:~~einteilung~~ 7:~~eine~~ 8:~~grösste~~ 9:~~oder~~ 10:~~die~~ 11:~~zweite~~ 12:~~klasse~~ 13:~~eine~~	words 1-13 taken as struck out	
+r07	1:~~kleinste~~ 2:~~zahl~~ 3:~~.~~	words 1-3 taken as struck out	
+r08	(nothing read)		
+r09	1:~~nämlich~~ 2:~~wir~~ 3:~~betrachten~~ 4:~~die~~ 5:~~zahlenpaare~~ 6:~~¤~~ 7:~~,~~ 8:~~für~~ 9:~~welche~~ 10:~~¤~~ 11:~~kleiner~~	words 1-11 taken as struck out	
+r10	1:~~ist~~	word 1 taken as struck out	
+r11	1:~~als~~ 2:~~mindestens~~ 3:~~eine~~ 4:~~zahl~~ 5:~~der~~ 6:~~ersten~~ 7:~~klasse.~~ 8:~~dann~~ 9:~~bilden~~ 10:~~diese~~ 11:~~paare~~ 12:~~eine~~ 13:~~normalmenge~~	words 1-13 taken as struck out	
+r12	1:~~¤~~ 2:~~und~~ 3:~~¤~~ 4:~~ist~~ 5:~~dann~~ 6:~~entweder~~ 7:~~die~~ 8:~~grösste~~ 9:~~zahl~~ 10:~~der~~ 11:~~ersten~~ 12:~~oder~~ 13:~~die~~ 14:~~kleinste~~ 15:~~zahl~~ 16:~~der~~	words 1-16 taken as struck out	
+r13	1:~~zweiten~~ 2:~~klasse.~~	words 1-2 taken as struck out	
+r14	1:¤ 2:ist 3:hiernach 4:die 5:kleinste 6:zahl, 7:welche 8:grösser 9:ist	words 1-9 taken as an insertion into r21	
+r15	1:als 2:alle 3:diese 4:¤ 5:.	words 1-5 taken as an insertion into r21	
+r16	1:so		'so': surplus, expected: - | 7) so (Isolated word with no sentence; the next row starts item 7.)
+r17	(nothing read)		
+r18	1:7) 2:haben 3:wir 4:eine 5:normalmenge 6:von 7:zahlenpaaren 8:¤ 9:, 10:so 11:gibt 12:es 13:eine		
+r19	1:reelle 2:zahl 3:¤ 4:derart, 5:dass 6:die 7:paare 8:der 9:menge 10:in 11:ihrer 12:gesamtheit 13:übereinstimmen		
+r20	1:mit 2:den		
+r21	1:zahlenpaaren, 2:für 3:welche 4:¤ 5:ist 6:als 7:¤ 8:.		'ist kleiner als': order, expected: kleiner als ¤ ist (The relative clause needs the verb at the end; perhaps an insertion or gloss.)
+r22	1:kleiner 2:selbst	word 1 taken as an insertion into r21; word 2 taken as an insertion into r23	
+r23	1:(diese 2:reelle 3:zahl 4:ist 5:nämlich 6:die 7:normalmenge 8:selbst.)		'selbst.) selbst': surplus ("selbst" is doubled.) || 'selbst loslösung': word, expected: die loslösung | somit loslösung | es ist loslösung (If the second "selbst" is not a doubling, another small word stands here.)
+r24	1:(bei 2:dieser 3:axiomatik 4:ist 5:wesentlich, 6:dass 7:wir 8:die 9:ganzen 10:zahlen 11:erst 12:von 13:1 14:an 15:nehmen 16:!).		
+r25	1:~~nun~~	word 1 taken as struck out	
+r26	1:~~wir,~~	word 1 taken as struck out	
+r27	1:~~macht~~ 2:~~keine~~ 3:~~prinzipiellen~~ 4:~~schwierigkeiten.~~ 5:loslösung 6:von 7:der 8:definition 9:und 10:statuierung 11:von 12:1) 13:¤)	words 1-4 taken as struck out; words 5-13 taken as an insertion into r23	
+r28	1:¤		
+r29	1:vorteil 2:unabhängigkeit 3:von 4:der 5:art 6:der 7:einführung 8:der 9:als 10:selbstständiges 11:axiomsystem 12:möglich 13:! 14:umgekehrt 15:wird 16:durch 17:die 18:vorhergehenden	words 9-18 taken as an insertion into r23	'umgekehrt wird durch': order (The sentence is cut by the remark in 14.24 and continues in 14.30; order of the insertions should be checked.)
+r30	1:betrachtungen 2:dieses 3:axiomensystem 4:auf 5:eine 6:tiefere 7:schicht 8:von 9:axiomen, 10:nämlich 11:den 12:der 13:grössenlehre 14:zurückgeführt		'nämlich den der': word, expected: die der | auf die der | denen der (Refers to "schicht" or "axiome" after "auf", so "die" or "auf die" is expected.)

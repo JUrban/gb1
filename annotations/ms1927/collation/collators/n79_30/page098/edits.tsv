@@ -1,0 +1,37 @@
+r02	delete	1-4		92	same writing as r00: the frames r00 and r02 overlap, the title stands once on the paper (underlined)
+r03	formula	1	$Ab \to A \varepsilon_a (Aa)$	95	clear; A in the Latin script with cross-stroke
+r04	formula	1	$Ab \to \varepsilon_a Aa \leq b$	88	stands in a bracket at the right; the left part, b < eps_a Aa -> A-bar b, is struck out by a long line that runs into this bracket
+r05	formula	1	$\varepsilon_a Aa \neq 0 \to A \varepsilon_a (Aa)$	95	clear
+r06	delete	1		93	only a horizontal rule, no writing
+r07	insert	after 0	1.)	93	heavy figure 1 with dot and bracket at the left margin
+r07	formula	1	$(a)(Aa \rightleftarrows Ba) \to \varepsilon_a Aa = \varepsilon_a Ba$	90	the a after the first A is written over a b; two opposed arrows one above the other
+r08	delete	1		93	only a horizontal rule, no writing
+r09	formula	1	$(\overline{A} \varepsilon_a Aa \to \overline{A}b \quad \overline{A} \varepsilon_a Aa \to \varepsilon_a Aa = 0$	85	two formulas side by side (left and right column); large opening bracket before the first, closed at the end of r17
+r10	formula	1	$\to \overline{B}b \quad \overline{A} \varepsilon_a Aa \to \overline{B} \varepsilon_a (Ba)$	78	second line of the left and of the right column; the frame also holds r09, r11 and part of r13, which are given there
+r11	formula	1	$\to \overline{B} \varepsilon_a (Ba) \quad \to \varepsilon_a Ba = 0$	78	third line of the left and of the right column
+r12	formula	2	$(a)(Aa \rightleftarrows Ba)$!	90	after the colon, underlined, exclamation mark behind (seen in r11_a)
+r13	formula	1	$\overline{A} \varepsilon_a (Aa) \to \varepsilon_a (Aa) = \varepsilon_a (Ba)$	93	clear
+r14	formula	1	$\{ \overline{A} \varepsilon_a (Ba) \to \overline{B} \varepsilon_a (Ba) \to \varepsilon_a Aa = \varepsilon_a Ba$	82	brace with two lines, right of r15: first line in this frame, second line (arrow, eps_a Aa = eps_a Ba) under it, inside frame r15
+r14	move	1	after r15:1	80	the brace stands to the right of the formula of r15
+r15	formula	1	$A \varepsilon_a (Ba) \to \varepsilon_a (Aa) \leq \varepsilon_a (Ba)$	90	left part of the row; what stands right of the brace is given at r14
+r16	formula	1	$B \varepsilon_a (Aa) \to \varepsilon_a (Ba) \leq \varepsilon_a (Aa) \quad \overline{B} \varepsilon_a (Aa) \to \varepsilon_a Aa = \varepsilon_a Ba$	90	two formulas side by side
+r17	formula	1	$A \varepsilon_a (Ba) \& B(\varepsilon_a Aa) \to \varepsilon_a (Aa) = \varepsilon_a (Ba)$	92	clear
+r17	insert	after 2	)	80	large closing bracket after the full stop, partner of the bracket opened in r09
+r17	keep	3-4		40	two outlines stand here: descending loop with small hook at the top, then a tall stroke with hook at the top and a u-like end; number of outlines agrees, the words themselves not settled
+r18	delete	1		93	only a horizontal rule, no writing
+r19	insert	after 8	$a \neq 0 \to a = (\delta a)'$	82	written at the right under the end of this row, set apart by a wide gap from the formulas of r20; it is in frame r20
+r20	formula	4	$A0, Aa \to Aa'$	90	left part of the row; the formula at the far right is given at the end of r19
+r21	formula	5	$\varepsilon_a (\overline{A}a) = 0$	93	bar stands over the A
+r22	formula	1	$\varepsilon_a (\overline{A}a) = 0$	93	clear
+r22	formula	2	$, \varepsilon_a \overline{A}a = (\delta(\varepsilon_a \overline{A}a))'$	90	comma before; stroke after the outer bracket
+r23	formula	6	$A \varepsilon_a (\overline{A}a) \to Ab$	90	a bar over the last A is blotted out
+r24	formula	1	$A0 \to A \varepsilon_a (\overline{A}a) \}$	90	closing brace takes r23 and r24 together
+r24	formula	4	$Ab$	95	underlined together with words 2-3
+r25	formula	6	$a \neq 0 \to \delta(a, \delta a) = \delta((\delta a)', \delta a) = \delta(1,0)$	90	inner brackets cramped; last bracket at the edge of the page; the sign at the start of the row is blotted out
+r26	formula	1	$= 1 \neq 0$	95	continues r25
+r27	formula	1	$\overline{a \leq \delta a}$	82	the line runs over the whole formula and has its length: bar
+r28	formula	1	$\varepsilon_a \overline{A}a \neq 0 \to \overline{A}(\varepsilon_a \overline{A}a)$	93	clear
+r29	formula	1	$\to \overline{A} \delta(\varepsilon_a \overline{A}a) \to$	82	a second long arrow stands before the bracket with the reason
+r29	formula	3	$Aa \to Aa'$	93	clear
+r30	formula	1	$\to \varepsilon_a \overline{A}a \leq \delta(\varepsilon_a \overline{A}a)$	92	clear
+r30	formula	5	$\varepsilon_a \overline{A}a = 0$	94	underlined together with words 3-4

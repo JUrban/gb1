@@ -1,0 +1,1506 @@
+[
+{
+"id": "74.01",
+"name": "IMG_1129_L",
+"li": 1,
+"line": 1,
+"text": "74 die beziehung gilt dann für jedes festgehaltene system von parameter werten.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.02",
+"name": "IMG_1129_L",
+"li": 2,
+"line": 2,
+"text": "also z.b.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.03",
+"name": "IMG_1129_L",
+"li": 3,
+"line": 3,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.04",
+"name": "IMG_1129_L",
+"li": 4,
+"line": 4,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.05",
+"name": "IMG_1129_L",
+"li": 5,
+"line": 5,
+"text": "hiermit haben wir das rechnen mit freien variablen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.07",
+"name": "IMG_1129_L",
+"li": 7,
+"line": 7,
+"text": "wir bekommen also alle elementaren schlüsse, wenn wir 1. erstens alle allgemein richtigen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.08",
+"name": "IMG_1129_L",
+"li": 8,
+"line": 8,
+"text": "elementaren aussagen verknüpfungen kennen, 2. die methode haben, von einem schlussprinzip zum",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.09",
+"name": "IMG_1129_L",
+"li": 9,
+"line": 9,
+"text": "eigentlichen schluss zu kommen, das heisst die prämissen abzusondern.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.10",
+"name": "IMG_1129_L",
+"li": 10,
+"line": 10,
+"text": "die frage 1. ist nun ein nach vielen richtungen behandeltes und vollkommen gelöstes problem.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.11",
+"name": "IMG_1129_L",
+"li": 11,
+"line": 11,
+"text": "die behandlung dieses problems vereinfacht sich wesentlich, wenn man gleich von vornherein",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.12",
+"name": "IMG_1129_L",
+"li": 12,
+"line": 12,
+"text": "zu den positiven logischen verknüpfungen ¤ die negation hinzunimmt",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.13",
+"name": "IMG_1129_L",
+"li": 13,
+"line": 13,
+"text": "und wenn man die bedeutung von ¤ in dem sinne definiert, dass",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.15",
+"name": "IMG_1129_L",
+"li": 15,
+"line": 15,
+"text": "¤ gleichbedeutend ist mit ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.16",
+"name": "IMG_1129_L",
+"li": 16,
+"line": 16,
+"text": "(das besagt, dass ¤ auch in fällen definiert wird, wo es nach dem gewöhnlichen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.17",
+"name": "IMG_1129_L",
+"li": 17,
+"line": 17,
+"text": "sprachgebrauch keinen sinn hat .)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "74.18",
+"name": "IMG_1129_L",
+"li": 18,
+"line": 18,
+"text": "die lösung des problems 1. ergibt sich, indem wir uns folgendes klar machen:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.02",
+"name": "IMG_1129_R",
+"li": 2,
+"line": 2,
+"text": "¤) eine aussage ¤ ist entweder wahr oder falsch. (das gilt auch für eine relation mit",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.03",
+"name": "IMG_1129_R",
+"li": 3,
+"line": 3,
+"text": "parametern, wenn für diese bestimmte werte eingesetzt gedacht sind.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.05",
+"name": "IMG_1129_R",
+"li": 5,
+"line": 5,
+"text": "wir können also die aussagen variablen betrachten als variable die nur zweier werte fähig ist.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.06",
+"name": "IMG_1129_R",
+"li": 6,
+"line": 6,
+"text": "¤) ¤ ist wahr. ¤ wenn ¤ und ¤ wahr sind, sonst falsch.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.07",
+"name": "IMG_1129_R",
+"li": 7,
+"line": 7,
+"text": "¤ ist falsch, wenn ¤ und ¤ falsch sind, sonst wahr.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.08",
+"name": "IMG_1129_R",
+"li": 8,
+"line": 8,
+"text": "¤ ist wahr, wenn ¤ falsch ist, und umgekehrt",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.09",
+"name": "IMG_1129_R",
+"li": 9,
+"line": 9,
+"text": "¤ hat den wert von ¤ , das heisst es ist falsch, wenn",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.10",
+"name": "IMG_1129_R",
+"li": 10,
+"line": 10,
+"text": "¤ wahr und ¤ falsch ist, sonst ist es wahr.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.11",
+"name": "IMG_1129_R",
+"li": 11,
+"line": 11,
+"text": "¤ hat den wert von ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.12",
+"name": "IMG_1129_R",
+"li": 12,
+"line": 12,
+"text": "¤). wir können hiernach durch ausprobieren den wert einer formel für die möglichen werte der variablen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.13",
+"name": "IMG_1129_R",
+"li": 13,
+"line": 13,
+"text": "durch probieren. die formel ist dann und nur dann allgemein richtig, wenn sie stets den",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.14",
+"name": "IMG_1129_R",
+"li": 14,
+"line": 14,
+"text": "wert „wahr“ liefert. ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.15",
+"name": "IMG_1129_R",
+"li": 15,
+"line": 15,
+"text": "gesetze: ¤ ersetzbar durch ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.16",
+"name": "IMG_1129_R",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.17",
+"name": "IMG_1129_R",
+"li": 17,
+"line": 17,
+"text": "¤) zur erleichterung der feststellung betrachtung der „ersetzbarkeit“. ersetzbar heissen zwei ausdrücke, wenn ihre",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.18",
+"name": "IMG_1129_R",
+"li": 18,
+"line": 18,
+"text": "werte stets übereinstimmen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.19",
+"name": "IMG_1129_R",
+"li": 19,
+"line": 19,
+"text": "¤ ist durch ¤ ersetzbar",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.20",
+"name": "IMG_1129_R",
+"li": 20,
+"line": 20,
+"text": "¤ ¤ durch ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.21",
+"name": "IMG_1129_R",
+"li": 21,
+"line": 21,
+"text": "¤ kommutative und assoziative rechnung! ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.22",
+"name": "IMG_1129_R",
+"li": 22,
+"line": 22,
+"text": "jede aussagen verknüpfung ist durch eine konjunktive normalform ersetzbar.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.23",
+"name": "IMG_1129_R",
+"li": 23,
+"line": 23,
+"text": "ferner die beiden distributiven",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.24",
+"name": "IMG_1129_R",
+"li": 24,
+"line": 24,
+"text": "an dieser kann man direkt ablesen, ob sie allgemein richtig ist",
+"run": "data/ms1927/N79"
+},
+{
+"id": "75.25",
+"name": "IMG_1129_R",
+"li": 25,
+"line": 25,
+"text": "(disjunktive normalform zur bestimmung von erfüllbarkeit.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.00",
+"name": "IMG_1131_R",
+"li": 0,
+"line": 0,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.02",
+"name": "IMG_1131_R",
+"li": 2,
+"line": 2,
+"text": "nun rechts umbenennung der variablen. man erhält also: anwendung ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.03",
+"name": "IMG_1131_R",
+"li": 3,
+"line": 3,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.04",
+"name": "IMG_1131_R",
+"li": 4,
+"line": 4,
+"text": "ebenso findet man",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.05",
+"name": "IMG_1131_R",
+"li": 5,
+"line": 5,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.07",
+"name": "IMG_1131_R",
+"li": 7,
+"line": 7,
+"text": "¤ umkehrung.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.08",
+"name": "IMG_1131_R",
+"li": 8,
+"line": 8,
+"text": "entsprechende duale beziehungen:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.09",
+"name": "IMG_1131_R",
+"li": 9,
+"line": 9,
+"text": "hat man ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.10",
+"name": "IMG_1131_R",
+"li": 10,
+"line": 10,
+"text": "so folgt wegen ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.11",
+"name": "IMG_1131_R",
+"li": 11,
+"line": 11,
+"text": "¤ . man kann daher schreiben: ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.12",
+"name": "IMG_1131_R",
+"li": 12,
+"line": 12,
+"text": "umbenennung liefert: ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.13",
+"name": "IMG_1131_R",
+"li": 13,
+"line": 13,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.14",
+"name": "IMG_1131_R",
+"li": 14,
+"line": 14,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.15",
+"name": "IMG_1131_R",
+"li": 15,
+"line": 15,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.16",
+"name": "IMG_1131_R",
+"li": 16,
+"line": 16,
+"text": "man bekommt",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.17",
+"name": "IMG_1131_R",
+"li": 17,
+"line": 17,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.18",
+"name": "IMG_1131_R",
+"li": 18,
+"line": 18,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.19",
+"name": "IMG_1131_R",
+"li": 19,
+"line": 19,
+"text": "auch umkehrung.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.20",
+"name": "IMG_1131_R",
+"li": 20,
+"line": 20,
+"text": "ebenso für ¤ und bei „¤“.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.21",
+"name": "IMG_1131_R",
+"li": 21,
+"line": 21,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.22",
+"name": "IMG_1131_R",
+"li": 22,
+"line": 22,
+"text": "wobei ¤ die variable ¤ nicht enthalten soll.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.23",
+"name": "IMG_1131_R",
+"li": 23,
+"line": 23,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.24",
+"name": "IMG_1131_R",
+"li": 24,
+"line": 24,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "78.25",
+"name": "IMG_1131_R",
+"li": 25,
+"line": 25,
+"text": "es genügt abzuleiten ¤ , und diese geht so:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.00",
+"name": "IMG_1132_S",
+"li": 0,
+"line": 0,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.01",
+"name": "IMG_1132_S",
+"li": 1,
+"line": 1,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.03",
+"name": "IMG_1132_S",
+"li": 3,
+"line": 3,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.06",
+"name": "IMG_1132_S",
+"li": 6,
+"line": 6,
+"text": "umkehrung: ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.07",
+"name": "IMG_1132_S",
+"li": 7,
+"line": 7,
+"text": "es genügt abzuleiten :",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.08",
+"name": "IMG_1132_S",
+"li": 8,
+"line": 8,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.09",
+"name": "IMG_1132_S",
+"li": 9,
+"line": 9,
+"text": "und diese bekommt man direkt aus",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.10",
+"name": "IMG_1132_S",
+"li": 10,
+"line": 10,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.11",
+"name": "IMG_1132_S",
+"li": 11,
+"line": 11,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.12",
+"name": "IMG_1132_S",
+"li": 12,
+"line": 12,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.13",
+"name": "IMG_1132_S",
+"li": 13,
+"line": 13,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.14",
+"name": "IMG_1132_S",
+"li": 14,
+"line": 14,
+"text": "nun mehrere parameter",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.15",
+"name": "IMG_1132_S",
+"li": 15,
+"line": 15,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.16",
+"name": "IMG_1132_S",
+"li": 16,
+"line": 16,
+"text": "nämlich ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.17",
+"name": "IMG_1132_S",
+"li": 17,
+"line": 17,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.18",
+"name": "IMG_1132_S",
+"li": 18,
+"line": 18,
+"text": "¤ . nun rechts umbenennung von ¤ in ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.19",
+"name": "IMG_1132_S",
+"li": 19,
+"line": 19,
+"text": "entsprechend beweist man",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.20",
+"name": "IMG_1132_S",
+"li": 20,
+"line": 20,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.21",
+"name": "IMG_1132_S",
+"li": 21,
+"line": 21,
+"text": "jedoch sind allzeichen nicht mit seinszeichen vertauschbar beispiel.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.23",
+"name": "IMG_1132_S",
+"li": 23,
+"line": 23,
+"text": "bemerkung: die formel und regel für ¤ werden beweisbar, wenn wir ¤ nur als",
+"run": "data/ms1927/N79"
+},
+{
+"id": "79.24",
+"name": "IMG_1132_S",
+"li": 24,
+"line": 24,
+"text": "schreibweise für ¤ auffassen. (im sinne der ersetzbarkeit.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.00",
+"name": "IMG_1133_L",
+"li": 0,
+"line": 0,
+"text": "8 2.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.03",
+"name": "IMG_1133_L",
+"li": 3,
+"line": 3,
+"text": "man erkennt leicht ¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.04",
+"name": "IMG_1133_L",
+"li": 4,
+"line": 4,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.06",
+"name": "IMG_1133_L",
+"li": 6,
+"line": 6,
+"text": "¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.07",
+"name": "IMG_1133_L",
+"li": 7,
+"line": 7,
+"text": "nämlich: ¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.08",
+"name": "IMG_1133_L",
+"li": 8,
+"line": 8,
+"text": "nun zu individuen ¤ . (bezeichnung unwesentlich.) ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.10",
+"name": "IMG_1133_L",
+"li": 10,
+"line": 10,
+"text": "¤ sei irgend eine aussage. man kann dann beweisen:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.12",
+"name": "IMG_1133_L",
+"li": 12,
+"line": 12,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.14",
+"name": "IMG_1133_L",
+"li": 14,
+"line": 14,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.15",
+"name": "IMG_1133_L",
+"li": 15,
+"line": 15,
+"text": "nämlich ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.16",
+"name": "IMG_1133_L",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.17",
+"name": "IMG_1133_L",
+"li": 17,
+"line": 17,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.18",
+"name": "IMG_1133_L",
+"li": 18,
+"line": 18,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.19",
+"name": "IMG_1133_L",
+"li": 19,
+"line": 19,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.21",
+"name": "IMG_1133_L",
+"li": 21,
+"line": 21,
+"text": "¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.22",
+"name": "IMG_1133_L",
+"li": 22,
+"line": 22,
+"text": "ebenso ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.23",
+"name": "IMG_1133_L",
+"li": 23,
+"line": 23,
+"text": "¤ . wir bekommen also ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.24",
+"name": "IMG_1133_L",
+"li": 24,
+"line": 24,
+"text": "wir können daher bilden ¤ kurz ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.25",
+"name": "IMG_1133_L",
+"li": 25,
+"line": 25,
+"text": "und zwar gilt ¤ , also",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.26",
+"name": "IMG_1133_L",
+"li": 26,
+"line": 26,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.27",
+"name": "IMG_1133_L",
+"li": 27,
+"line": 27,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "80.28",
+"name": "IMG_1133_L",
+"li": 28,
+"line": 28,
+"text": "für ¤ möge kurz ¤ ¤ geschrieben werden.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.00",
+"name": "IMG_1133_R",
+"li": 0,
+"line": 0,
+"text": "83.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.01",
+"name": "IMG_1133_R",
+"li": 1,
+"line": 1,
+"text": "während ¤ funktion eines prädikates ist, ist ¤ funktion einer aussage. diese kann allerdings einen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.02",
+"name": "IMG_1133_R",
+"li": 2,
+"line": 2,
+"text": "oder mehrere parameter enthalten.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.03",
+"name": "IMG_1133_R",
+"li": 3,
+"line": 3,
+"text": "¤ stellt dann eine funktion von ¤ dar, welche null ist für die werte ¤, für welche",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.04",
+"name": "IMG_1133_R",
+"li": 4,
+"line": 4,
+"text": "¤ zutrifft, und 1 für die werte ¤ , für welche ¤ falsch ist.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.05",
+"name": "IMG_1133_R",
+"li": 5,
+"line": 5,
+"text": "¤ ist 0 oder 1, je nachdem ¤ immer zutrifft oder nicht .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.06",
+"name": "IMG_1133_R",
+"li": 6,
+"line": 6,
+"text": "¤ ist 0 oder 1, je nachdem ¤ für irgend ein ¤ erfüllt ist oder für keines.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.09",
+"name": "IMG_1133_R",
+"li": 9,
+"line": 9,
+"text": "aus ¤ und ¤ kann jede aussage abgeleitet werden. insbesondere also auch ¤ . ¤ schreibweise für ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.10",
+"name": "IMG_1133_R",
+"li": 10,
+"line": 10,
+"text": "haben wir andrerseits ¤ , so können wir dazu ¤ nehmen, was wir aus ¤ durch einsetzung",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.11",
+"name": "IMG_1133_R",
+"li": 11,
+"line": 11,
+"text": "erhält. somit können wir jede aussage, also auch ¤ und ¤ ableiten.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.12",
+"name": "IMG_1133_R",
+"li": 12,
+"line": 12,
+"text": "das auftreten eines ist widerspruchs also gleichbedeutend mit der beweisbarkeit von ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.15",
+"name": "IMG_1133_R",
+"li": 15,
+"line": 15,
+"text": "3)) weglassen der bedingung ¤ bei der bildung von ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.17",
+"name": "IMG_1133_R",
+"li": 17,
+"line": 17,
+"text": "es wird erstens keine eindeutigkeit verlangt, vielmehr die möglichkeit der auswahl postuliert",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.18",
+"name": "IMG_1133_R",
+"li": 18,
+"line": 18,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.19",
+"name": "IMG_1133_R",
+"li": 19,
+"line": 19,
+"text": "zweitens wird ¤ nur gefordert unter der bedingung, dass es ein ding von der",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.20",
+"name": "IMG_1133_R",
+"li": 20,
+"line": 20,
+"text": "eigenschaft ¤ gibt. also",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.23",
+"name": "IMG_1133_R",
+"li": 23,
+"line": 23,
+"text": "¤ , bzw. ¤ logisches auswahl axiom!",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.25",
+"name": "IMG_1133_R",
+"li": 25,
+"line": 25,
+"text": "aber nun wollen wir wenigstens fordern, dass ¤ eindeutig durch den umfang des prädikats ¤ bestimmt",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.26",
+"name": "IMG_1133_R",
+"li": 26,
+"line": 26,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.27",
+"name": "IMG_1133_R",
+"li": 27,
+"line": 27,
+"text": "sein soll. anstatt der beweisbaren formel ¤ von vorher haben wir also jetzt das axiom",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.28",
+"name": "IMG_1133_R",
+"li": 28,
+"line": 28,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.29",
+"name": "IMG_1133_R",
+"li": 29,
+"line": 29,
+"text": ".",
+"run": "data/ms1927/N79"
+},
+{
+"id": "81.30",
+"name": "IMG_1133_R",
+"li": 30,
+"line": 30,
+"text": "axiom der auswahlgleichheit",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.00",
+"name": "IMG_1134_S",
+"li": 0,
+"line": 0,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.01",
+"name": "IMG_1134_S",
+"li": 1,
+"line": 1,
+"text": ".",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.03",
+"name": "IMG_1134_S",
+"li": 3,
+"line": 3,
+"text": "nun führen wir weiter die ¤ als individuums",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.04",
+"name": "IMG_1134_S",
+"li": 4,
+"line": 4,
+"text": "zeichen ein. das axiom 2) erhält dann die form",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.05",
+"name": "IMG_1134_S",
+"li": 5,
+"line": 5,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.07",
+"name": "IMG_1134_S",
+"li": 7,
+"line": 7,
+"text": "zeichen der ungleichung nur als schreibweise, zb hier für ¤ . (schon auf ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.08",
+"name": "IMG_1134_S",
+"li": 8,
+"line": 8,
+"text": "wie früher bemerkt, können wir das ¤ axiom durch einführung einer funktion ¤ mit dem",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.09",
+"name": "IMG_1134_S",
+"li": 9,
+"line": 9,
+"text": "axiome",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.10",
+"name": "IMG_1134_S",
+"li": 10,
+"line": 10,
+"text": "durch ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.11",
+"name": "IMG_1134_S",
+"li": 11,
+"line": 11,
+"text": "ersetzen. dann kann die formel: ¤ aus dem gleichungsaxiom abgeleitet werden.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.12",
+"name": "IMG_1134_S",
+"li": 12,
+"line": 12,
+"text": "das axiom der vollständigen induktion lautet",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.13",
+"name": "IMG_1134_S",
+"li": 13,
+"line": 13,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.14",
+"name": "IMG_1134_S",
+"li": 14,
+"line": 14,
+"text": "bemerkung: ein besonderes zeichen für zahl-sein brauchen wir nicht, solange nichts anderes zur einsetzung in betracht",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.15",
+"name": "IMG_1134_S",
+"li": 15,
+"line": 15,
+"text": "kommt.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.16",
+"name": "IMG_1134_S",
+"li": 16,
+"line": 16,
+"text": "sonst einführung eines individuenaussagezeichens ¤. ¤ ,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.18",
+"name": "IMG_1134_S",
+"li": 18,
+"line": 18,
+"text": "und änderung der axiome in ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.19",
+"name": "IMG_1134_S",
+"li": 19,
+"line": 19,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.20",
+"name": "IMG_1134_S",
+"li": 20,
+"line": 20,
+"text": "¤ auch beim gleichungsaxiom voraussetzen ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.21",
+"name": "IMG_1134_S",
+"li": 21,
+"line": 21,
+"text": "nun fehlt noch die definition durch rekursion",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.22",
+"name": "IMG_1134_S",
+"li": 22,
+"line": 22,
+"text": "schema ¤ ¤ oder auch ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.24",
+"name": "IMG_1134_S",
+"li": 24,
+"line": 24,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "82.25",
+"name": "IMG_1134_S",
+"li": 25,
+"line": 25,
+"text": "entsprechend für mehrere parameter.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.00",
+"name": "IMG_1135_L",
+"li": 0,
+"line": 0,
+"text": "¤ in der inhaltlichen zahlentheorie haben wir die möglichkeit der definition durch rekursion bewiesen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.01",
+"name": "IMG_1135_L",
+"li": 1,
+"line": 1,
+"text": "d.h. wir haben uns überlegt, dass man für ein vorgelegtes zahlzeichen ¤ einen wert von ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.02",
+"name": "IMG_1135_L",
+"li": 2,
+"line": 2,
+"text": "eindeutig findet.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.03",
+"name": "IMG_1135_L",
+"li": 3,
+"line": 3,
+"text": "hier müssen wir nun formal den satz von der lösbarkeit der rekursionsgleichungen beweisen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.04",
+"name": "IMG_1135_L",
+"li": 4,
+"line": 4,
+"text": "dieser satz würde aber besagen: es gibt eine funktion ¤, welche die eigenschaften hat:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.05",
+"name": "IMG_1135_L",
+"li": 5,
+"line": 5,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.06",
+"name": "IMG_1135_L",
+"li": 6,
+"line": 6,
+"text": "diese werden wir erst später formulieren können. (es wird dann eine besondere einführung des schemas überflüssig.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.07",
+"name": "IMG_1135_L",
+"li": 7,
+"line": 7,
+"text": "bei der zulassung des rekursionsschemas wird das axiom ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.08",
+"name": "IMG_1135_L",
+"li": 8,
+"line": 8,
+"text": "überflüssig, denn wir können es als teil einer rekursion",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.09",
+"name": "IMG_1135_L",
+"li": 9,
+"line": 9,
+"text": "¤ auffassen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.10",
+"name": "IMG_1135_L",
+"li": 10,
+"line": 10,
+"text": "mit hilfe der funktion ¤ definieren wir ¤ und dadurch ¤ . nun beweisen ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.11",
+"name": "IMG_1135_L",
+"li": 11,
+"line": 11,
+"text": "ist der satz beweisbar",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.12",
+"name": "IMG_1135_L",
+"li": 12,
+"line": 12,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.14",
+"name": "IMG_1135_L",
+"li": 14,
+"line": 14,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.15",
+"name": "IMG_1135_L",
+"li": 15,
+"line": 15,
+"text": "man kann",
+"run": "data/ms1927/N79"
+},
+{
+"id": "83.17",
+"name": "IMG_1135_L",
+"li": 17,
+"line": 17,
+"text": "und ¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.00",
+"name": "IMG_1130_L",
+"li": 0,
+"line": 0,
+"text": "76) wir haben hiermit die übersichtliche lösung des entscheidungsproblems für die elementare",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.02",
+"name": "IMG_1130_L",
+"li": 2,
+"line": 2,
+"text": "aussagen logik. frage der „ersetzbarkeit von logischen zeichen“",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.04",
+"name": "IMG_1130_L",
+"li": 4,
+"line": 4,
+"text": "nun zum punkt 2. hierzu genügt folgendes schema ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.05",
+"name": "IMG_1130_L",
+"li": 5,
+"line": 5,
+"text": "nämlich hat man ein schlussprinzip, so hat dieses die form",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.06",
+"name": "IMG_1130_L",
+"li": 6,
+"line": 6,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.07",
+"name": "IMG_1130_L",
+"li": 7,
+"line": 7,
+"text": "diese formel ist ersetzbar durch ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.08",
+"name": "IMG_1130_L",
+"li": 8,
+"line": 8,
+"text": "nämlich ¤ ist ersetzbar durch ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.09",
+"name": "IMG_1130_L",
+"li": 9,
+"line": 9,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.10",
+"name": "IMG_1130_L",
+"li": 10,
+"line": 10,
+"text": "nun können nacheinander alle prämissen abgehängt werden.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.11",
+"name": "IMG_1130_L",
+"li": 11,
+"line": 11,
+"text": "bemerkung : man kann, wenn man will, mit hilfe des schemas alle",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.13",
+"name": "IMG_1130_L",
+"li": 13,
+"line": 13,
+"text": "allgemein richtigen verknüpfungen aus endlich vielen ableiten, welche so den charakter von axiomformeln haben.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.14",
+"name": "IMG_1130_L",
+"li": 14,
+"line": 14,
+"text": "diese auf verschiedene weisen gemacht. bei russ. 5 formeln , eine entbehrlich.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.15",
+"name": "IMG_1130_L",
+"li": 15,
+"line": 15,
+"text": "jedoch regel der ersetzbarkeit von ¤ durch ¤ und umgekehrt.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.16",
+"name": "IMG_1130_L",
+"li": 16,
+"line": 16,
+"text": "¤ ¤ ¤ hier negation unzertrennlich verflochten mit den positiven verknüpfungen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.18",
+"name": "IMG_1130_L",
+"li": 18,
+"line": 18,
+"text": "¤ es ist von interesse die formel des positiven schliessens",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.19",
+"name": "IMG_1130_L",
+"li": 19,
+"line": 19,
+"text": "abzusondern. ¤ und ¤ lässt sich für das schliessen arbeiter",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.20",
+"name": "IMG_1130_L",
+"li": 20,
+"line": 20,
+"text": "¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.23",
+"name": "IMG_1130_L",
+"li": 23,
+"line": 23,
+"text": "¤ von¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.24",
+"name": "IMG_1130_L",
+"li": 24,
+"line": 24,
+"text": "¤ + ersetzbarkeit",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.25",
+"name": "IMG_1130_L",
+"li": 25,
+"line": 25,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "112.26",
+"name": "IMG_1130_L",
+"li": 26,
+"line": 26,
+"text": "¤",
+"run": "data/ms1927/N79"
+}
+]

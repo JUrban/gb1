@@ -1,0 +1,23 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:es 2:herrscht 3:da 4:nun 5:unter 6:den 7:prinzipiell		'da nun': word, expected: da nur | nun (two small signs in a row) || 'prinzipiell ^ gesinnten': missing, expected: verschieden | entgegengesetzt ('prinzipiell gesinnten' lacks the adjective that explains the mutual intolerance)
+r01	1:gesinnten 2:eine 3:gegenseitige 4:intoleranz.		
+r02	1:die 2:einen 3:lehnen 4:alles 5:das 6:ab, 7:was 8:ihnen 9:nicht 10:vom 11:standpunkt 12:des 13:endlichen 14:(dem 15:finiten 16:standpunkt)		
+r03	1:als 2:einsichtig 3:erscheint, 4:und 5:zwar 6:scheuen 7:sie 8:sich 9:nicht, 10:die 11:bewährtesten 12:schlussweisen 13:zu 14:verwerfen.		
+r04	1:die 2:anderen 3:erkennen 4:die 5:methodische 6:bedeutung 7:einer 8:abgrenzung 9:des 10:engeren 11:finiten 12:schliessens		
+r05	1:nicht 2:an, 3:und 4:halten 5:sich 6:gegenüber 7:dem 8:finiten 9:standpunkt 10:nur 11:an 12:die 13:mängel 14:seiner 15:formulierung.		
+r06	1:(allerdings 2:wird 3:auch 4:der 5:finite 6:standpunkt 7:von 8:verschiedenen 9:seiten 10:in 11:sehr		
+r07	1:¤		
+r08	1:verschiedener 2:form 3:vorgebracht; 4:der 5:eine 6:will 7:mehr 8:der 9:andere 10:weniger 11:als 12:berechtigt 13:zulassen.)		
+r09	1:nun 2:ist 3:es 4:der 5:sinn 6:der 7:hilbertschen 8:neubegründung, 9:zwischen 10:den 11:beiden 12:entgegenstehenden 13:richtungen		
+r10	1:¤ 2:zb 3:beschränkung 4:auf 5:das 6:abzählbare. 7:oder 8:zu 9:ausschliessung 10:des	words 1-10 taken as an insertion into r08	'oder zu ausschliessung': word, expected: oder die ausschliessung | oder zur ausschliessung | oder ausschliessung ('zu' does not fit beside 'beschränkung auf')
+r11	1:eine 2:art 3:von 4:vergleich 5:zu 6:schaffen.		'vergleich': word, expected: ausgleich ('ausgleich' between directions is also possible)
+r12	1:auswahlaxioms	word 1 taken as an insertion into r08	
+r13	1:¤dies 2:ist 3:das 4:eine 5:motiv. 6:das 7:andere 8:besteht 9:darin, 10:dass 11:die 12:tendenz 13:der		
+r14	1:~~hilbertschen~~ 2:axiomatik, 3:~~wie~~ 4:~~sie~~ 5:~~vor~~ 6:~~allem~~ 7:~~aus~~ 8:~~den~~ 9:~~grundlagen~~ 10:~~der~~ 11:~~geometrie~~ 12:~~bekannt~~ 13:~~ist,~~	words 1-13 taken as struck out	
+r15	1:in 2:der 3:richtung 4:und 5:in 6:der 7:auffassung 8:wie 9:sie 10:hilbert 11:insbesondere 12:in 13:den 14:grundlagen 15:der 16:geometrie		'und in der auffassung': surplus (heavy repetition, perhaps partly struck out)
+r16	1:ausgebildet 2:und 3:nachher 4:auch 5:auf 6:andere 7:gebiete 8:ausgedehnt 9:hat, 10:diese 11:hier		'diese hier': word, expected: zu ihrer | zu dieser ('bedarf zu ihrer erfüllung' is the expected construction)
+r17	1:gleichen 2:erfüllung 3:noch 4:eines 5:wesentlichen 6:letzten 7:schrittes 8:bedarf, 9:der 10:in 11:der 12:vorliegenden 13:neubegründung 14:vollzogen		'gleichen erfüllung': word, expected: gänzlichen erfüllung | völligen erfüllung | eigentlichen erfüllung ('gleichen' gives no sense) || 'neubegründung vollzogen': missing, expected: neubegründung vollzogen wird | neubegründung vollzogen ist (the relative clause lacks its auxiliary)
+r18	1:was 2:nun 3:den 4:stand 5:dieser 6:neubegründung 7:betrifft, 8:~~¤~~	word 8 taken as struck out	
+r19	1:so 2:ist 3:die 4:methode 5:und 6:der 7:aufbau 8:schon 9:fest, 10:es 11:sind 12:aber 13:noch		
+r20	1:wesentliche 2:und 3:schwierige 4:aufgaben 5:zu 6:lösen, 7:und 8:zwar 9:handelt 10:es 11:sich 12:da 13:um 14:ganz 15:präzise		
+r21	1:mathematische 2:probleme. 3:es 4:soll 5:auch 6:ein 7:zweck 8:dieser 9:vorlesung 10:sein, 11:zur 12:mitarbeit 13:an 14:diesen		

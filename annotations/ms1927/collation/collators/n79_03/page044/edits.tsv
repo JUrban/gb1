@@ -1,0 +1,12 @@
+r02	valid	7		93	the strike-out blot covers only the preceding outline (a cancelled word); this outline follows it clean, same outline as on the page before, r03 words 3 and 7
+r05	move	1	after r04:1	93	the row begins with two adjoining outlines, word 1 of r04 and then this one, before the und-sign; a compound, underlined together with the words up to the full stop
+r12	replace	3	letzteren	40	one outline: short hook, long rising stroke, raised -en ending; the reading does not fit well, the word is a guess
+r13	insert	after 8	die	85	the sign for word 8 has a further looped downstroke with cross stroke attached at its right, which the plain sign (r10) lacks
+r16	replace	3	?	65	not a full stop: a short slanting tick high above the line, after the struck words and the arrow; a small word sign
+r16	replace	13-14	$0-1$	80	0, a long dash, 1
+r18	formula	4	$0 \frac{1}{2}$	92	0 and 1 over 2 side by side, no sign between
+r18	formula	5	$\frac{1}{2} \frac{3}{4}$	92	two fractions side by side
+r18	formula	6	$\frac{3}{4} \frac{7}{8}$	94	two fractions side by side
+r21	replace	3	?	25	small open c-like stroke, not the looped sign of the reading; closer to the sign of r20 word 5
+r21	keep	5-6		80	both signs clear
+r21	keep	10		50	aus-sign, ge-stroke, then a wavy body; no loop as in the outline for sagen (r16)

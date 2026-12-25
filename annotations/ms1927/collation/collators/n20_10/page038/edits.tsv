@@ -1,0 +1,13 @@
+r00	replace	1	36.	85	sheet number 36 in the top left corner, set off by a curved line; no point visible
+r02	formula	8	$a$	80	small letter before the comma, loop with a short tail; same object as the a in r03
+r02	insert	after 10	selbst	78	small loop with a slanting stroke above the line, line leads down between das and kein; same sign as the first part of selbstverständliche in r09
+r03	formula	7	$a$	93	longhand a
+r04	keep	1		65	long looped sign as for diese elsewhere on the page
+r05	formula	8	$0$	94	figure 0, point follows
+r08	insert	after 7	hervor	45	two outlines after the addition aus dem nichts, the reading has one word; the first (angular hook with tall stroke, point below) could be hervor
+r08	replace	8	gezaubert	30	last outline begins with the detached short stroke used for ge- (as in gesagt), ends in a tall t stroke; reading uncertain
+r13	insert	after 0	~~?~~	35	heavily struck words at the beginning of the row, before georg; first one looks like diese
+r15	formula	11	$0$	94	figure 0
+r15	formula	17	$n$	95	longhand n
+r16	formula	1	$n+1$	96	n+1, comma follows
+r17	keep	5		75	outline has a raised final stroke (-st-) that allgemeinen in r16 lacks

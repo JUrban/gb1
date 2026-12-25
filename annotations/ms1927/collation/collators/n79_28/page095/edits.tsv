@@ -1,0 +1,38 @@
+r01	formula	1	$\mathfrak{A}c \& (\mathfrak{S}c \to \mathfrak{T}c) \to \mathfrak{A}c \& \mathfrak{S}c \& (\mathfrak{S}c \to \mathfrak{T}c)$	90	a blotted-out sign at the start of the row
+r02	formula	1	$\to \mathfrak{A}c \& \mathfrak{T}c$	91	begins with an arrow
+r03	formula	1	$(Ec)(\mathfrak{A}c \& (\mathfrak{S}c \to \mathfrak{T}c)) \to (Ec)(\mathfrak{A}c \& \mathfrak{T}c)$	91	whole formula
+r04	formula	5	$(Ea)\mathfrak{T}a$	90	after the sign for zu
+r05	formula	5	$(Ea)\mathfrak{T}a$	90	after the sign for zu
+r05	formula	8	$\varepsilon$	89	epsilon
+r05	formula	11	$\mathfrak{T}$	88	German T
+r05	formula	14	$\mathfrak{S}$	87	German S
+r06	formula	1	$\varepsilon$	89	epsilon
+r06	formula	4	$\mathfrak{S}$	85	German S
+r06	formula	7	$\mathfrak{T}$	88	German T
+r06	formula	13	$\mathfrak{T}$	88	German T
+r07	keep	2-3		65	same small sign as in the heading on the page before; then two outlines (induktions, schema)
+r08	formula	1	$\mathfrak{K}(\varepsilon, 0)$	45	second argument is a blot with an upright stroke, not legible; 0 only from the size and from r10
+r09	formula	1	$\mathfrak{K}(\varepsilon, a) \to \mathfrak{K}(\varepsilon, a')$	75	letter with a flag on top, taken as German K
+r10	formula	3	$(Ea)(\mathfrak{A}a \& \mathfrak{K}a, 0)$	78	a struck-out piece K(a,0) after (Ea)
+r11	formula	1	$(Eb)(\mathfrak{A}b \& (\mathfrak{K}b, a \to \mathfrak{K}b, a'))$	78	formula at the right; & written above a blot; a brace below; the two pieces at the left are struck out
+r13	formula	1	$(Ec)(\mathfrak{A}c \& \underbrace{(\mathfrak{K}c, a \to \mathfrak{K}c, a')}_{\mathfrak{B}c})$	75	formula at the right, Bc below the brace; the rest of the frame is r11 and a struck-out line at the left
+r14	formula	1	$(Eb)(\mathfrak{A}b \& \mathfrak{K}(b, a) \to$	68	last argument blotted, with a blot above; the outer bracket is not closed
+r15	formula	1	$\to (\mathfrak{A}c \& \mathfrak{B}c \to \mathfrak{A}c \& \mathfrak{K}(c, a) \& \mathfrak{B}c)$	78	quantifier after the first arrow struck out; (c,a) squeezed in
+r16	formula	1	$\to (\mathfrak{A}c \& \mathfrak{B}c \to \mathfrak{A}c \& \mathfrak{K}c, a')$	78	begins with an arrow
+r17	formula	1	$\to ((Ec)(\mathfrak{A}c \& \mathfrak{B}c) \to (Ec)(\mathfrak{A}c \& \mathfrak{K}c, a'))$	78	begins with an arrow
+r18	formula	4	$(Eb)(\mathfrak{A}b \& \mathfrak{K}b, a) \to (Eb)(\mathfrak{A}b \& \mathfrak{K}b, a')$	78	letters b in the second half written over others
+r19	formula	8	$(Eb)(\mathfrak{A}b \& \mathfrak{K}b, a)$	78	after the sign for zu
+r20	formula	2	$\mathfrak{B} \to \mathfrak{C}a$ , $\mathfrak{B}\varepsilon \to \mathfrak{C}\varepsilon, a$	84	before it a struck-out A with arrow
+r21	formula	1	$\mathfrak{B}\varepsilon \to (a)\mathfrak{C}(\varepsilon, a)$	85	whole formula
+r22	formula	1	$(Eb)(\mathfrak{A}b \& (\mathfrak{B}b \to \mathfrak{C}b, a))$	88	formula at the left
+r22	insert	after 1	$\mathfrak{A}$	88	German A after a gap, before enthält
+r22	insert	after 2	?	70	small looped sign with a cross stroke between enthält and keine
+r22	formula	6	$\mathfrak{B}$	85	German B after the comma
+r22	formula	11	$a$	85	small a at the right margin
+r23	formula	3	$\mathfrak{A}c \to (\mathfrak{B}c \to \mathfrak{C}c, a)$	82	c in the last member written over b
+r25	formula	1	$\mathfrak{A}c \to (\mathfrak{A}c \& (\mathfrak{B}c \to (a)\mathfrak{C}c, a))$	82	third line of the left column; a small stroke before the last c may be a bracket
+r25	insert	after 1	?	65	outline at the head of the block at the right (frame r23), behind the long slanting stroke; block to be read after the left column; order there: ?, (Ec)Ac, also, formula
+r25	insert	after 1	$(Ec)\mathfrak{A}c$	75	in frame r23 at the right, after the unread outline and before also
+r23	move	4	after r25:1	65	also stands at the end of the first line of the right-hand block, which the slanting stroke parts from the left column; comes after (Ec)Ac
+r25	insert	after 1	$(Ec)(\mathfrak{A}c \& (\mathfrak{B}c \to (a)\mathfrak{C}c, a))$	75	in frame r24 at the right, second line of the right-hand block; comes after also
+r24	formula	1	$\mathfrak{A}c \to (\mathfrak{B}c \to (a)\mathfrak{C}c, a)$	82	second line of the left column; the formula at the right of the frame is given at r25

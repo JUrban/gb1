@@ -1,0 +1,34 @@
+r00	new	after r00:0	?	50	outline above the start of the row, left of the frame, cut by the upper edge of the photograph
+r00	insert	after 1	?	75	long rising outline between the small nur-like sign and ansätze; not struck out
+r00	keep	1		45	small raised two-hook sign, like nur (or einer); not a longer word
+r00	keep	3		60	same small sign as nur; no neue, nun would have another shape
+r02	formula	4	$\varphi$	90	phi at the right edge, usw. below it
+r03	formula	2	$a, b$	92	written above, tied in by a slanting line after grundvariablen
+r04	insert	after 13	leerstellen	50	at the start of the next small line, before ist: one or two outlines, small arch with r hook and a stell-like outline; could be argumentstellen
+r04	keep	1		65	outline is f with a long n-stroke, same as figur in r15
+r06	keep	2		60	one outline without a separate plural ending
+r06	keep	11-12		80	die stands right of the bent dividing line and belongs to the marginal addition
+r06	formula	5	$A$	92	Latin A
+r08	formula	1	$Aa, A(a, b)$	92	Latin A, comma between the two
+r08	replace	3	1)	93	number with bracket
+r08	replace	5	2)	93	number with bracket
+r11	keep	1-2		75	two separate outlines, one word in sense
+r11	replace	9	a)	82	small a with double closing bracket under entweder, item mark
+r11	keep	12		50	outline begins like aussagen on the page before, but ends in a foot; a hyphen joins it to formel; ausgangs not excluded
+r12	replace	13	b)	85	thick b with double closing bracket, item mark
+r13	replace	6	c)	78	thickly corrected c with double closing bracket, item mark
+r15	keep	2		60	w-stroke with raised r; no other prefix
+r16	formula	1	$a, b, 0, 1, 2, \varphi$	92	at the start of the second line in the frame
+r16	keep	8-9		70	written in one go, one word in sense
+r17	formula	3	$Z$	90	Latin Z with heavy foot line
+r17	formula	4	$Z$	90	Latin Z with heavy foot line
+r19	formula	5	$Aa$	93	Latin A, a
+r19	formula	13	$a$	90	small a before als
+r20	formula	6	$\varepsilon_a(a = 0)$	92	epsilon with index a; full stop and bracket follow
+r21	formula	2	$\mathfrak{a}$	65	German small letter, u-shape with down stroke and foot; read as German a, not certain; the words before ist are struck out and not in the reading
+r22	formula	3	$A\mathfrak{a}$	65	Latin A, then German small letter, u-shape with down stroke and foot; read as German a, not certain
+r22	formula	9	$Aa$	92	Latin A, plain a
+r22	formula	15	$a$	92	plain a
+r23	formula	2	$\mathfrak{a}$	65	German small letter, u-shape with down stroke and foot; read as German a, not certain
+r23	formula	9	$A$	92	Latin A
+r24	move	1	after r23:5	75	written below the line under a caret that opens between kommt and in

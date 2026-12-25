@@ -1,0 +1,24 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:26.		
+r01	1:nämlich 2:wie 3:waren 4:wir 5:denn 6:ursprünglich 7:zu 8:den 9:normalmengen 10:gelangt? 11:wir		'wir ^ aus': missing, expected: gingen | waren (Finite verb missing: "wir gingen aus vom system der grössen".)
+r02	1:grösse 2:(bei 3:zugrundelegung 4:einer 5:einheit) 6:eine 7:normalmenge	words 1-7 taken as an insertion into r03	
+r03	1:~~gingen~~ 2:aus 3:vom 4:system 5:der 6:grössen 7:und 8:fanden, 9:dass 10:jede	word 1 taken as struck out	
+r04	1:bestimmt, 2:und 3:dass 4:es 5:auch 6:soll 7:keine 8:anderen 9:normalmengen 10:geben 11:kann, 12:als 13:solche 14:die 15:durch 16:eine		'soll': surplus ("soll" collides with "geben kann"; struck out or marginal.)
+r05	1:grösse 2:bestimmt 3:sind. 4:~~(bei~~ 5:~~zugrundelegung~~ 6:~~einer~~	words 4-6 taken as struck out	
+r06	1:entspricht 2:die 3:bedingung	words 1-3 taken as an insertion into r07	
+r07	1:damit 2:hatten 3:wir 4:eine 5:präzise 6:zuordnung 7:jede 8:grösse 9:¤		'zuordnung ^ jede': missing, expected: : | nämlich (A new clause starts without any join.) || 'jede grösse': ending, expected: jeder grösse (Dative needed with "entspricht die bedingung".)
+r08	1:¤ 2:, 3:wodurch 4:die 5:normalmenge		
+r09	1:der 2:dieser 3:bedingung 4:genügenden 5:zahlenpaare 6:¤ 7:bestimmt 8:war. 9:und 10:in 11:dieser 12:form 13:liess 14:sich 15:jede		
+r10	1:normalmenge 2:darstellen.		
+r11	1:jetzt, 2:wo 3:wir 4:uns 5:von 6:dem 7:system 8:der 9:grössen 10:unabhängig 11:machen 12:wollen, 13:müssen 14:wir		
+r12	1:nun 2:ganz 3:allgemein 4:von 5:irgend 6:einer 7:normalmenge 8:sprechen, 9:bzw 10:einer 11:einteilung		'sprechen': surplus ("sprechen" occurs again at the end of the sentence.)
+r13	1:aller 2:zahlenpaare 3:in 4:kleinere 5:und 6:grössere 7:sprechen. 8:wir 9:müssen 10:uns 11:also 12:den 13:inbegriff 14:aller		'grössere sprechen': surplus (Second "sprechen"; one of the two is surplus.)
+r14	1:solcher 2:einteilungen 3:als 4:etwas 5:vollkommen 6:klares 7:und 8:bestimmtes 9:denken.		
+r15	1:dies 2:bedeutet, 3:dass 4:wir 5:die 6:geschlossenheit 7:der 8:zahlenreihe 9:in 10:noch 11:stärkerem 12:masse		
+r16	1:als 2:vordem 3:voraussetzen. 4:nämlich 5:vorher 6:brauchten 7:wir 8:die 9:zahlenreihe 10:nur 11:als 12:irgend 13:ein 14:system		
+r17	1:von 2:mathematischen 3:dingen; 4:jetzt 5:brauchen 6:wir 7:die 8:zahlenreihe 9:¤ 10:selbst 11:als 12:ein 13:mathematisches		
+r18	1:ding, 2:das 3:sich 4:zerlegen 5:lässt; 6:nämlich 7:so 8:wie 9:die 10:zerlegungen 11:einer 12:endlichen 13:punktreihe		
+r19	1:selbst 2:mathematische 3:objekte 4:sind, 5:so 6:nehmen 7:wir 8:jetzt 9:jede 10:zerlegung		
+r20	1:¤		
+r21	1:~~¤~~	word 1 taken as struck out	
+r22	1:nämlich 2:der 3:auch 4:dualbruch 5:oder 6:zahlenmenge, 7:bzw 8:einteilung	words 1-8 taken as an insertion into r13	'nämlich der auch': order (Insertion (dual fraction or number set, or division) put in the middle; "der auch" does not parse.) || 'bzw einteilung wir': order (End of the misplaced insertion; the sentence proper begins with "wir müssen".)

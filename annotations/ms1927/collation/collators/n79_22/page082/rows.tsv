@@ -1,0 +1,27 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤		
+r01	1:.		
+r02	(nothing read)		
+r03	1:~~die~~ 2:~~erste~~ 3:~~hälfte~~ 4:~~des~~ 5:~~zweiten~~ 6:~~axioms~~ 7:~~ersetzen~~ 8:~~wir~~ 9:nun 10:führen 11:wir 12:weiter 13:die 14:¤ 15:als 16:individuums	words 1-8 taken as struck out	'weiter die': word, expected: weiter das | weiter (Article before a single symbol; "die null" is possible.) || 'individuums': ending, expected: individuen | individual (The compound elsewhere is formed with "individuen" (82.16).)
+r04	1:zeichen 2:ein. 3:das 4:axiom 5:2) 6:erhält 7:dann 8:die 9:form		
+r05	1:¤		
+r06	(nothing read)		
+r07	1:zeichen 2:der 3:ungleichung 4:nur 5:als 6:schreibweise, 7:zb 8:hier 9:für 10:¤ 11:. 12:(schon 13:auf 14:¤ 15:.		'ungleichung': word, expected: ungleichheit (The sign of inequality in the sense "not equal" is meant.) || 'zb hier': word, expected: und zwar | das heisst (An example makes no sense where an abbreviation is defined.) || 'schon auf': word, expected: schon oben | schon auch | so auch (The bracket does not parse and is not closed; words may be missing.)
+r08	1:wie 2:früher 3:bemerkt, 4:können 5:wir 6:das 7:¤ 8:axiom 9:durch 10:einführung 11:einer 12:funktion 13:¤ 14:mit 15:dem		
+r09	1:axiome		'axiome': ending, expected: axiom (Singular dative with -e, possible but check, as the row is broken off here.)
+r10	1:durch 2:¤		'durch ¤': order ("Das axiom durch einführung ... mit dem axiome ... durch ¤ ersetzen": the second "durch" is surplus or an insertion is misplaced.)
+r11	1:ersetzen. 2:dann 3:kann 4:die 5:formel: 6:¤ 7:aus 8:dem 9:gleichungsaxiom 10:abgeleitet 11:werden.		
+r12	1:das 2:axiom 3:der 4:vollständigen 5:induktion 6:lautet		
+r13	1:¤		
+r14	1:bemerkung: 2:ein 3:besonderes 4:zeichen 5:für 6:zahl-sein 7:brauchen 8:wir 9:nicht, 10:solange 11:nichts 12:anderes 13:zur 14:einsetzung 15:in 16:betracht		
+r15	1:kommt.		
+r16	1:sonst 2:eines 3:individuenaussagezeichens 4:¤. 5:¤ 6:,		'individuenaussagezeichens': word, expected: individualaussagezeichens | individuenaussagenzeichens | zahlaussagezeichens (Unusual compound; a predicate sign for being a number is meant.)
+r17	1:einführung	word 1 taken as an insertion into r16	
+r18	1:und 2:änderung 3:der 4:axiome 5:in 6:¤		
+r19	1:¤		
+r20	1:¤		
+r21	1:nun 2:fehlt 3:noch 4:die 5:definition 6:durch 7:rekursion 8:auch 9:beim 10:gleichungsaxiom 11:voraussetzen 12:¤ 13:.	words 8-13 taken as an insertion into r20	'voraussetzen': ending, expected: voraussetzung (An infinitive without a governing verb; the neighbouring items are nouns.)
+r22	1:schema 2:¤ 3:oder 4:auch 5:¤		
+r23	1:¤	word 1 taken as an insertion into r22	
+r24	1:¤		
+r25	1:entsprechend 2:für 3:mehrere 4:parameter.		

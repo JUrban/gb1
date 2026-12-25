@@ -1,0 +1,24 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤ 2:so 3:sind 4:die 5:einsetzungen 6:für 7:diese 8:¤ 9:so 10:vorzunehmen, 11:dass 12:jedesmal 13:für 14:¤ 15:dieselbe 16:formel		'die einsetzungen': word, expected: die ersetzungen ("einsetzung" and "ersetzung" are easily confused in this text.)
+r01	1:eingesetzt 2:werden. 3:(statt 4:¤ 5:kann 6:natürlich 7:eine 8:andere 9:grundvariable 10:genommen 11:werden.)		'eingesetzt werden': ending, expected: wird (The subject "dieselbe formel" is singular.)
+r02	(nothing read)		
+r03	1:axiome: 2:1. 3:logische 4:elementarformeln. 5:2. 6:axiome 7:der 8:gleichheit 9:3. 10:¤		'logische elementarformeln': word, expected: logische axiome | elementare formeln (A list of axioms is expected; the term does not recur.)
+r04	1:¤	word 1 taken as an insertion into r03	
+r05	1:annahme 2:eines 3:beweises		'beweises nicht': word, expected: mit | mit der endformel ("nicht" gives no sense; the assumption is a proof with a certain end formula.)
+r06	1:¤	word 1 taken as an insertion into r05	
+r07	1:nicht	word 1 taken as an insertion into r05	
+r08	1:und 2:als 3:primformeln 4:nur 5:gleichungen	words 1-5 taken as an insertion into r09	
+r09	1:endformel 2:ist 3:eine 4:numerische 5:formel“. 6:das 7:heisst 8:es 9:treten 10:als 11:funktionale 12:nur 13:zahlzeichen 14:auf 15:.		'endformel ist': missing, expected: „die (before endformel) | die (before endformel) (Article and opening quotation mark are missing (there is a closing one after "formel").)
+r10	1:(0, 2:0 3:0 4:“ 5:usw 6:heissen 7:zahlzeichen.)		
+r11	1:unterscheidung 2:„richtig“	words 1-2 taken as an insertion into r12	
+r12	1:„falsch“. 2:numerische 3:primformel. 4:definition 5:beim 6:auftreten 7:der		
+r13	1:logischen 2:zeichen 3:entsprechend 4:wie 5:früher 6:gemäss 7:der 8:bedeutung 9:der 10:logischen 11:zeichen. 12:entscheidbar		'entscheidbar': word, expected: entscheidbarkeit | ist entscheidbar (Stands alone without a verb.)
+r14	1:die 2:formel 3:¤ 4:ist 5:„falsch“. 6:wir 7:wollen 8:zeigen: 9:eine 10:numerische 11:endformel 12:eines		
+r15	1:beweises 2:muss 3:„richtig“ 4:sein.		
+r16	1:erster 2:schritt 3:auflösung 4:in 5:fäden. 6:wir 7:gehen 8:von 9:der 10:endformel 11:aus 12:rückwärts.		
+r17	1:jede 2:formel 3:geht 4:entweder 5:¤ 6:aus 7:einer 8:früheren 9:formel 10:durch 11:wiederholung 12:oder 13:einsetzung,		
+r18	1:oder 2:¤ 3:aus 4:zwei 5:früheren 6:formeln 7:durch 8:einen 9:schluss 10:hervor, 11:oder 12:¤ 13:sie 14:ist 15:ein 16:axiom		
+r19	1:oder 2:aus 3:einem 4:solchen 5:durch 6:einsetzung 7:erhalten.		
+r20	1:¤		
+r21	1:der 2:rückgang 3:muss 4:schliesslich 5:mit 6:lauter		
+r22	1:formeln 2:der 3:dritten 4:art 5:enden. 6:man 7:erhält 8:so 9:einen 10:stammbaum. 11:(i 12:sind 13:dabei 14:gewisse 15:formeln		'(i sind': word, expected: es | eventuell | hier ("i" is no word; "es sind dabei gewisse formeln des beweises gar nicht benutzt" would parse.)

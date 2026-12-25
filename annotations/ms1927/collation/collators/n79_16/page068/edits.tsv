@@ -1,0 +1,8 @@
+r08	formula	9	$a \neq b$	95	plain latin a, crossed equals sign, b; between 'dass' and 'zur'
+r08	formula	13	$a' \neq b'$	95	last sign group of the row: a with stroke, crossed equals sign, b with stroke, then a comma
+r11	formula	7	$2$	95	digit 2 after 'und', same form as word 3
+r11	formula	9	$2$	95	digit 2 after the second 'auf'
+r11	formula	11	$1' = 2, 2' = 2$	95	two equations with a comma between them, full stop at the end; both strokes clear
+r12	struck	5		90	the small sign after 'direkt' is scribbled over (blot with cross strokes); the next clean sign is 'die'
+r12	formula	16	$\mathit{Seq}$	80	longhand letters S e q before the comma; the S is open and looks like a Y here, but the same name stands clearly on page069 r18
+r18	valid	1		92	the clean e-shaped sign (das) after the struck group carries no line; the two strike-out lines run only through the two outlines before it ('die' and the beginning of 'widerspruchs-'), which the reading does not have

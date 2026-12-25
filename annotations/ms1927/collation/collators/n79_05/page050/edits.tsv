@@ -1,0 +1,31 @@
+r03	replace	7	~~so begegnen wir da schwierigkeit~~	65	not a formula: five struck outlines, the same as in r00 (begegnen, wir, da, schwierigkeit), after 'so'; they stay struck
+r04	replace	13	über	30	raised last sign is the crossed f-shape of 'über' as in r14; the verb before it is then perhaps a separable one
+r06	formula	1	$R(x,y)$	95	script R
+r06	keep	2-3		75	two outlines with a clear exclamation mark, underlined by a wavy line; a remark standing to the right by itself
+r07	insert	after 2	~~?~~	50	heavily struck outline between 'eine' and 'menge'
+r08	formula	2	$(Ex)(Ey)R(x,y)$	94	clear
+r08	insert	after 2	~~? prädikat ist ?~~	35	struck words right of the formula, under R(x,y) of r06; second outline is 'prädikat'
+r08	keep	1		80	one outline only, no article or verb; the formulas follow as a list held by a brace on the right
+r10	formula	1	$\dots \overline{R(x,y)}$	85	bar over the whole of R(x,y); two dashes and a dot to its left (inside frame r08) repeat the quantifiers above
+r11	insert	after 1	auf s. 51	80	below the underlined word in the margin: sign 'auf', then longhand S. 51, underlined
+r11	insert	after 1	?!	50	below 'S. 51' (so after it): one short outline like a letter h, with exclamation mark
+r11	move	1	after r07:5	50	the long arrow starts under the full stop after 'paaren' and points to this margin note; the insertion of page 51 belongs there
+r12	formula	1	$(x)(y)(u)(v)((u \cdot y < v \cdot x) \& R(x,y) \to R(u,v))$	92	clear; large brace to the right groups the formulas
+r13	formula	1	$(x)(y)\{R(x,y) \to (Eu)(Ev)(R(u,v) \& (xv < yu))\}$	90	end crowded: two round brackets and the curly one; foot of the first R is blotted
+r14	formula	5	$S(R)$	90	underlined, Latin S, script R
+r14	keep	6		75	outline 'relationen', small dash, outline 'prädikat', underlined together
+r14	keep	9		70	outline 'prädikat(en)' first, then 'relation', underlined, inside the box
+r14	insert	after 9	zwischen zwei prädikaten	60	second line inside the box: three outlines zw..., z-sign, 'prädikat' with full stop; middle one could also be 'zahl'
+r15	formula	6	$P(R)$	92	P with a flat top stroke, script R
+r15	formula	8	$(x)(P(x) \rightleftarrows Q(x))$	90	two opposite arrows one above the other; script P and Q
+r17	replace	2	die	85	only a small blotted sign before 'die', no formula
+r17	replace	10	(mit der	45	the sign 'mit' carries a small thick hook at its upper end like the ending in 'mit dem'
+r17	formula	13	$V(x,y))$	85	script V, underlined; the closing bracket of the parenthesis stands at the very edge of the paper
+r18	formula	3	$(x,y)$	95	clear
+r18	formula	10	$V(x,y)$	93	script V
+r19	formula	5	$(x,y)$	95	clear
+r19	formula	13	$P$	90	P retouched
+r20	formula	1	$V(x,y): (ER)(P(R) \& S(R) \& R(x,y))$	90	'& S(R)' is written below (r21) and led by a bracket to the place after P(R); put in here
+r21	delete	1		75	'& S(R)', the insertion already contained in the formula given for r20
+r22	keep	6-7		75	sign 'mehr' stands first, then the long slash 'nicht'
+r23	keep	4-5		80	the row ends with 'hängt' and 'das'; nothing else on the paper here

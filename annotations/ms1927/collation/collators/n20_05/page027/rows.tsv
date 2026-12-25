@@ -1,0 +1,25 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:27.		
+r01	1:der 2:zahlenreihe 3:in 4:zwei 5:teilmengen 6:als 7:ein 8:mathematisches 9:ding.		
+r02	1:wir 2:haben 3:hier 4:also 5:das 6:postulat: 7:die 8:teilmengen 9:der 10:zahlenmenge 11:können 12:als 13:ein		
+r03	1:system 2:von 3:mathematischen 4:dingen 5:behandelt 6:werden 7:.		
+r04	1:nun 2:kann 3:man 4:versuchen, 5:diese 6:voraussetzung 7:näher 8:zu 9:motivieren. 10:man 11:kann 12:nämlich 13:sagen,		
+r05	1:jede 2:teilmenge 3:der 4:zahlenreihe 5:wird 6:doch 7:durch 8:eine 9:mathematische 10:bedingung 11:charakterisiert.		
+r06	1:das 2:wird 3:noch 4:deutlicher, 5:wenn 6:wir 7:die 8:teilmenge 9:durch 10:den 11:dualbruch 12:ersetzen.		
+r07	1:jeder 2:solche 3:dualbruch 4:hat 5:ein 6:mathematisches 7:gesetz 8:nach 9:dem 10:er		'gesetz der funktion': word, expected: gesetz einer funktion (Indefinite article expected, continued by "welche 0 oder 1 ist".)
+r08	1:verläuft, 2:das 3:gesetz 4:der 5:funktion.	words 1-5 taken as an insertion into r07	
+r09	1:welche 2:0 3:oder 4:1 5:ist. 6:endliches	word 6 taken as an insertion into r10	
+r10	1:jedes 2:solche 3:gesetz 4:ist 5:aber 6:ein 7:mathematisches 8:gebilde.		
+r11	1:nun 2:kommen 3:wir 4:aber 5:bei 6:dieser 7:auffassung 8:in 9:schwierigkeit 10:, 11:wenn 12:wir 13:ein		'in schwierigkeit': ending, expected: in schwierigkeiten | in eine schwierigkeit (Bare singular is unusual.) || 'wir ein': word, expected: nun | genau | näher ("ein" does not go with "zusehen"; an adverb is expected.)
+r12	1:zusehen, 2:wie 3:in 4:der 5:analysis 6:die 7:gesetze 8:gebildet 9:werden, 10:insbesondere, 11:wenn 12:wir 13:den 14:satz 15:von 16:der		
+r13	1:oberen 2:grenze 3:beweisen 4:sollen. 5:dies 6:geschieht 7:ja 8:durch 9:die 10:bildung 11:der 12:menge.		'sollen': word, expected: wollen ("wenn wir ... beweisen wollen" is the usual phrase, as in 28.16.)
+r14	1:vereinigungs	word 1 taken as an insertion into r13	'vereinigungs menge': split, expected: vereinigungsmenge (One compound noun.)
+r15	1:~~wir~~ 2:~~haben~~ 3:~~da~~ 4:~~eine~~ 5:~~menge~~ 6:~~¤~~ 7:~~von~~ 8:~~normalmengen~~ 9:~~und~~ 10:~~bilden~~ 11:~~die~~ 12:~~vereinigungsmenge.~~	words 1-12 taken as struck out	
+r16	1:bzw 2:durch 3:~~das~~ 4:da 5:resultierende 6:verfahren 7:für 8:die 9:dualbrüche.	word 3 taken as struck out	'da resultierende': word, expected: das | das daraus (Article expected before "resultierende verfahren".)
+r17	1:~~wenn~~ 2:~~wir~~ 3:~~nun~~ 4:~~das~~ 5:~~gesetz~~ 6:~~untersuchen~~ 7:~~wollen,~~ 8:~~durch~~ 9:~~das~~ 10:~~die~~ 11:~~obere~~ 12:~~grenze~~ 13:~~bestimmt~~ 14:~~wird,~~ 15:~~so~~	words 1-15 taken as struck out	
+r18	1:ist		'ist': surplus (Isolated word without a sentence.)
+r19	1:wir 2:haben 3:nicht 4:zunächst 5:zu 6:betrachten, 7:wie 8:denn 9:die 10:menge 11:¤ 12:der 13:dualbrüche 14:gegeben 15:sein 16:kann.		'nicht zunächst': word, expected: nun zunächst | also zunächst (The text goes on to consider exactly this, so the negation is contrary to sense.)
+r20	1:zwar 2:wieder 3:durch 4:eine 5:mathematische 6:bedingung 7:¤ 8:.		'zwar wieder': word, expected: und zwar | doch wieder | offenbar wieder ("zwar" without "und" or a following "aber".)
+r21	1:wie 2:bestimmt 3:sich 4:nun 5:¤? 6:¤ 7:ist 8:¤, 9:wenn 10:es 11:unter 12:den 13:dualbrüchen, 14:welche 15:der		
+r22	1:bedingung 2:¤ 3:genügen, 4:und 5:für 6:die 7:¤ 8:, 9:¤ 10:ist,		
+r23	1:einen 2:solchen 3:gibt, 4:für 5:den 6:¤ 7:ist. 8:statt 9:„dualbruch“ 10:müssen 11:wir 12:nun 13:hier 14:sagen 15:„gesetz 16:eines 17:dualbruchs“.		

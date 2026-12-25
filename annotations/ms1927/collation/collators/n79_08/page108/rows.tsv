@@ -1,0 +1,24 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:52) 2:jeweils 3:in 4:der 5:rekursion 6:die 7:definierenden 8:ausdrücke 9:durch 10:einsetzung 11:aus 12:den 13:funktionswerten 14:der 15:vorhergehenden	words 2-15 taken as belonging at a mark on page 50, and read there	
+r01	1:funktionen 2:erhalten 3:werden.		'funktionen erhalten werden': order, expected: (end of the insertion in 50.22) (Fragment without connection to 108.03; it completes the clause about recursion on page 50.)
+r02	1:~~alle~~	word 1 taken as struck out	
+r03	1:die 2:relation 3:¤ 4:muss 5:die 6:bedingung 7:¤ 8:erfüllen 9:. 10:46 11:) 12:äquivalente 13:relationen		'erfüllen . 46 )': order, expected: (reference to page 46) (The reference to page 46 is run into the sentence; pages 50.07-50.08 are its likely place.) || 'äquivalente relationen': order, expected: (insertion belonging to 50.07) (Same words as in 50.07; probably part of an insertion there.)
+r04	1:definieren 2:dieselbe 3:reelle 4:zahl.		
+r05	1:¤		
+r06	1:auf 2:diese 3:weise 4:haben 5:wir 6:nun 7:in 8:der 9:tat 10:eine 11:einheitliche 12:systematisierung 13:der 14:ganzen 15:arithmetik		
+r07	1:erreicht. 2:aber 3:in 4:hinsicht 5:auf 6:unser 7:ursprüngliches 8:ziel, 9:nämlich 10:die 11:begründung 12:der 13:arithmetik, 14:sind 15:wir		
+r08	1:damit 2:grundsätzlich 3:um 4:keinen 5:schritt 6:weiter 7:gekommen, 8:vielmehr 9:sind 10:wir 11:wieder 12:bei 13:einem 14:axiomen		'axiomen system': split, expected: axiomensystem (One word, broken over the row end.)
+r09	1:system 2:angelangt, 3:und 4:dass 5:es 6:ein 7:solches 8:system 9:von 10:dingen		
+r10	1:gibt, 2:wie 3:es 4:die 5:¤- 6:axiome 7:verlangen, 8:ist 9:jedenfalls 10:nicht 11:leichter 12:zu 13:erkennen, 14:als 15:dass 16:die		
+r11	1:axiome 2:der 3:zahlentheorie, 4:bzw 5:die 6:der 7:reellen 8:zahlen, 9:sich 10:durch 11:ein 12:system 13:von 14:dingen 15:erfüllen 16:lassen.		
+r12	1:beiläufig 2:sei 3:bemerkt, 4:dass 5:gegenüber 6:jenen 7:beiden 8:axiomensystemen 9:auch 10:noch		
+r13	1:grundsätzlicher	word 1 taken as an insertion into r14	'grundsätzlicher ein nachteil': order, expected: ein grundsätzlicher nachteil (The article stands behind the adjective.)
+r14	1:ein 2:nachteil 3:besteht: 4:nämlich 5:je 6:zwei 7:systeme 8:von 9:dingen, 10:auf 11:welche 12:die 13:peanoschen 14:axiome		
+r15	1:zutreffen, 2:lassen 3:sich 4:umkehrbar 5:eindeutig 6:so 7:aufeinander 8:beziehen, 9:dass 10:wenn 11:¤ 12:, 13:¤, 14:die 15:einander		'die einander': surplus, expected: einander | zwei einander (The wenn clause has "sind" only once; with die it would need a second verb.)
+r16	1:zugeordnete 2:dinge 3:sind, 4:aus 5:¤ 6:auch 7:¤ 8:folgt 9:und 10:umgekehrt.		'zugeordnete dinge': ending, expected: zugeordneten (Depends on the reading of die in 108.15.)
+r17	1:das 2:system 3:ist 4:also 5:im 6:wesentlichen 7:eindeutig 8:durch 9:die 10:axiome 11:bestimmt. 12:dasselbe 13:gilt 14:für 15:die 16:axiome 17:der		
+r18	1:grössen, 2:bzw 3:der 4:reellen 5:zahlen. 6:dagegen 7:ist 8:dies 9:für 10:die 11:axiome 12:zermelos 13:nicht 14:der 15:fall.		
+r19	1:ja 2:man 3:kann 4:sogar 5:systeme 6:von 7:dingen 8:finden, 9:deren 10:jedes 11:den 12:¤- 13:axiomen 14:axiomen		'axiomen axiomen': surplus, expected: axiomen (Doubled word.)
+r20	1:abbilden 2:lassen. 3:th. 4:skolem	words 1-4 taken as an insertion into r21	
+r21	1:genügt, 2:die 3:sich 4:aber 5:nicht 6:einmal 7:umkehrbar 8:eindeutig 9:aufeinander		
+r22	1:hat 2:bewiesen, 3:dass 4:die 5:¤- 6:axiome 7:durch 8:ein 9:system 10:von 11:dingen 12:erfüllbar 13:sind, 14:welches 15:sich 16:abzählen 17:lässt.		

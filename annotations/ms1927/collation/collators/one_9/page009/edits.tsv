@@ -1,0 +1,32 @@
+r00	move	1	after r01:11	95	stands at the far right end of the line of r01, right after "anschauung"; runs on into "gemässe" at the start of r02 (one word: naturgemässe)
+r01	insert	after 5	?	45	two short parallel ticks on the line between "zur" and "analysis"; perhaps an opening quotation mark, perhaps a small sign; no closing counterpart
+r02	keep	10-12		80	three outlines in the ordinary line after a full stop and a gap, no caret or bracket; not a loose addition
+r03	move	1-3	after r04:11	90	a long curved line starts after "dingen," and runs under "und eine verknüpfung" down to the right of "die wir grössen nennen,": it brackets the lower words in directly after "dingen,", before "und"
+r06	formula	9	$\alpha+\beta=\gamma$	95	plain longhand; beta and gamma written over earlier letters
+r07	move	1-5	after r08:12	95	same line of writing as r08, its right-hand end; the underlining of "wie ich es" runs on under "hier tun"
+r07	insert	after 2	will	80	separate tall looped outline between "tun" and the comma, not in the reading
+r07	keep	4-5		90	two clear outlines after the comma, the second the same as "nehmen" in r06; runs on into r09 "eine operation"
+r09	formula	7	$\alpha+\beta$	95	plain longhand, beta written over
+r10	delete	1		97	only the underline of "operation der zusammensetzung" (r09), no writing
+r11	formula	8	$\alpha$	95	alpha, then the sign for "und"
+r11	formula	10	$\beta$	95	beta, written over
+r11	formula	15	$\alpha+\beta$	95	plain longhand
+r12	keep	2		90	"2)" is followed directly by the outline of "zusammensetzung", no sign for an article
+r12	formula	3	$\alpha+\beta$	95	plain longhand
+r13	formula	2	$\alpha$	95	plain longhand
+r13	formula	4	$\alpha+\beta$	95	plain longhand
+r14	formula	3	$\alpha$	95	plain longhand
+r14	formula	5	$\beta$	95	plain longhand, written over
+r14	formula	11	$\alpha$	95	plain longhand, written over
+r16	formula	2	$\beta$	93	beta above the line, looped in to replace a blotted-out letter
+r16	formula	8	$\beta$	93	beta, the letter after it blotted out
+r16	formula	13	$\alpha$	95	plain longhand
+r18	formula	10	$\alpha$	95	plain longhand
+r18	formula	14	$\beta$	93	beta, the letter after it blotted out
+r18	formula	17	$\beta$	93	beta, the letter after it blotted out
+r18	formula	20	$\alpha$	95	plain longhand
+r19	formula	7	$\alpha$	95	plain longhand
+r19	formula	9	$<\alpha$	93	sign "<" and alpha after the outline of "niemals"
+r20	formula	8	$\alpha<\beta$	95	plain longhand
+r20	formula	10	$\beta<\gamma$	95	plain longhand, beta written over
+r20	formula	14	$\alpha<\gamma$	95	plain longhand

@@ -1,0 +1,34 @@
+r00	insert	after 0	33.	60	page number "33." (or "B3.") in the top right corner, half circled and crossed by the cancelling strokes; the frame holds only its dot
+r01	insert	after 0	?	75	two outlines before word 1: a large longhand F with a stroke and a low sign like "12"; crossed by the cancelling line
+r01	insert	after 6	?	65	tall looped outline between the colon and the underlined "system"; no word in the reading
+r03	insert	after 10	?	75	one short line under r03, in no frame of its own: two or three joined signs with a full stop, struck by its own stroke
+r04	insert	after 9	irgend	45	two underlined outlines stand between "nur" and "system": a small n-shaped sign with a high end, then the wave "ein"; the first has no word
+r08	insert	after 0	? die frage nach dem	45	left of the frame, under the strike-out line: an outline, the small die/der sign, an outline with f (as "Farbe"/"Frege"), the nach loop, raised dem
+r08	replace	1	sinn	40	round s with a wave on top, not the open hook of "so" (compare r11, r14); same sign as in r15 after "relation"
+r08	insert	after 5	?	65	a tall outline with a deep foot stands between word 5 and the comma before "dass"
+r08	insert	after 11	?	65	three or four more outlines right of "ein", partly in no frame, struck through, with corrections above and below
+r09	insert	after 0	?	70	two outlines left of "damit" before the full stop, the first left of the frame; struck through
+r11	formula	12	$R(x,y)$	92	R with round bow, (x,y); script R, no R on the sheets to compare, taken as Latin
+r11	formula	17	$x$ und $y$	90	x, small und sign, y
+r13	formula	15	$R(x,x)$	93	R(x,x) at the end of the line
+r14	formula	3	$R(x,z)$	80	second argument: a letter (y?) blotted out, z written below it
+r14	formula	5	$R(y,z)$	93	clear
+r14	formula	10	$R(x,y)$	93	clear, full stop after it
+r14	insert	after 11	~~umgekehrt nun: wenn eine relation (? für $x,y,z$ nur ? dinge eingesetzt werden,~~	45	a whole line between r14 and r15, struck by its own double strokes; x, y, z are clear, the signs before "für" and above "dinge" are not
+r15	insert	after 7	sinnvoll ausgesagt	55	two or three outlines between "relation" and the raised last sign: s with wave and v, then aus + the outline of "(be)sagt"
+r15	insert	after 8	kann	50	the raised last sign is c (werden) with an arch attached, i.e. two words
+r17	formula	6	$R$	93	single R after "relation"
+r17	formula	13	$x,y,z$	95	x, y, z after the long stroke of "für"
+r17	insert	after 11	sollen	45	small flat hook with a thick end, high above the line between the blot after "dinge" and "für"; reading of the sign (sollen/dürfen) uncertain, the outline is sure
+r17	struck	1-15		40	continues the bracket opened in r16; the big cancelling cross ends in this line, across "solche dinge"
+r18	keep	1		60	ink is there, but on the other leaf at the right edge of the photograph, not on this page
+r19	insert	after 0	man	35	a small sign at the far left before the dash and "umgekehrt", on the strike-out line
+r19	delete	2		55	between "umgekehrt" and "system" only a bracket and the small sign of r22; no nun
+r19	insert	after 7	$R$	85	R written above the line behind "relation", with a caret stroke
+r20	keep	1		60	ink is there, but on the other leaf at the right edge of the photograph, not on this page
+r21	keep	3		85	full stop directly after the outline, nothing follows; closes the sentence of r23
+r22	replace	1	für ein	60	a long slanting stroke (für) with the wave "ein" at its foot; stands under the bracket before "system" in r19
+r22	move	1	after r19:2	60	written under the opening bracket, before "system"
+r23	replace	1	~~besitzt~~	40	a struck word, not a formula; outline like "besitzt" on the next page (r12); ends the struck sentence of r19
+r24	keep	1		60	ink is there, but on the other leaf at the right edge of the photograph, not on this page
+r25	insert	after 0	?	40	two outlines cut by the edge of the photograph, on the other leaf

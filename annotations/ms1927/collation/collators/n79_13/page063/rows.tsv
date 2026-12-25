@@ -1,0 +1,30 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	1:62 2:. 3:um 4:die 5:unterscheidung 6:deutlich 7:zu 8:machen, 9:wollen 10:wir 11:gegenüberstellen		'62 .': surplus (Page number or cross-reference, not text.)
+r02	1:die 2:urteile 3:die 4:eine 5:feststellung 6:einen		'feststellung ^ einen': missing, expected: feststellung, einen | feststellung oder einen (Two objects stand side by side without a connection.)
+r03	1:befund 2:enthalten 3:zb 4:¤	words 1-4 taken as an insertion into r02	
+r04	1:ein		'ein': surplus (Isolated article between two parallel members.)
+r05	1:und 2:die 3:urteile, 4:welche 5:hypothetischen 6:charakter 7:haben. 8:wenn 9:¤ 10:ein 11:zahlzeichen 12:ist, 13:so 14:ist		
+r06	1:¤ 2:.		
+r07	1:bei 2:einem 3:befund 4:ist 5:die 6:negation 7:ohne 8:weiteres 9:ihrem 10:sinn 11:nach 12:klar.		
+r08	1:~~einen~~	word 1 taken as struck out	
+r09	1:~~befund~~ 2:~~als~~ 3:~~folgende~~ 4:~~annahme:~~ 5:~~zb~~ 6:~~kann~~ 7:~~ich~~	words 1-7 taken as struck out	
+r10	1:~~dann~~ 2:~~satz~~ 3:~~aufstellen,~~ 4:~~wenn~~ 5:~~¤~~ 6:~~so~~ 7:~~ist~~ 8:~~¤~~ 9:~~.~~	words 1-9 taken as struck out	
+r11	1:~~hier~~ 2:~~mache~~ 3:~~ich~~ 4:~~die~~ 5:~~annahme,~~ 6:~~es~~ 7:~~seien~~	words 1-7 taken as struck out	
+r12	1:~~¤~~ 2:~~vorgelegt~~ 3:~~und~~ 4:~~¤~~ 5:~~sei~~	words 1-5 taken as struck out	
+r13	1:es 2:gilt 3:da 4:die 5:beziehungen, 6:welche 7:sich 8:symbolisch 9:so 10:ausdrücken:		'es gilt': ending, expected: es gelten (Plural subject 'die beziehungen'.)
+r14	(nothing read)		
+r15	1:¤		
+r16	1:¤ 2:und 3:auch 4:umgekehrt.	words 2-4 taken as an insertion into r18	
+r17	1:¤ 2:kann	words 1-2 taken as an insertion into r18	'kann': word, expected: dann | wenn | folgt (A modal without infinitive; an implication and its converse are meant.)
+r18	1:¤		
+r19	1:~~¤~~	word 1 taken as struck out	
+r20	1:wie 2:steht 3:es 4:nun 5:mit 6:dem 7:allgemeinen 8:urteil? 9:~~¤~~	word 9 taken as struck out	
+r21	1:es 2:soll 3:negiert 4:werden 5:, 6:dass		
+r22	1:zb	word 1 taken as an insertion into r21	
+r23	1:vorgelegtes 2:zahlzeichen 3:eine 4:eigenschaft 5:¤ 6:oder 7:für 8:zwei	words 1-8 taken as an insertion into r21	
+r24	1:für 2:ein	words 1-2 taken as an insertion into r21	
+r25	1:zahlzeichen 2:eine 3:beziehung 4:¤ 5:stets 6:erfüllt 7:ist. 8:das 9:würde		
+r26	1:heissen, 2:dass 3:ein	words 1-3 taken as an insertion into r25	
+r27	1:gewisser 2:allgemeiner 3:mathematischer 4:satz 5:nicht 6:aufgestellt 7:werden 8:kann. 9:das 10:ist 11:aber 12:keine 13:präzise		
+r28	1:mathematische 2:behauptung. 3:insbesondere 4:kann 5:ich 6:daraus 7:nicht 8:schliessen, 9:dass 10:es 11:ein 12:gegenbeispiel		

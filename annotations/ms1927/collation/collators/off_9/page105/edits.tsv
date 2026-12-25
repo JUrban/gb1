@@ -1,0 +1,31 @@
+r01	formula	12	$\mathfrak{A}\mathfrak{z}$	85	Fraktur A at the end of r01, its z is the first sign in the frame of r02
+r02	formula	4	$\mathfrak{z}$	90	z at the end; the first z in this frame belongs to the formula of r01
+r03	formula	6	$\varepsilon_a \mathfrak{A}a$	92	clear longhand
+r03	formula	10	$\varepsilon$	88	epsilon without index
+r03	formula	15	$\mathfrak{A}$	90	Fraktur A alone
+r04	formula	5	$\varepsilon$	88	epsilon without index, colon
+r04	formula	6	$\varepsilon_a \mathfrak{A}a$	92	clear longhand
+r04	formula	7	$\varepsilon_a \mathfrak{B}a$	88	Fraktur B
+r05	formula	1	$\varepsilon_a \mathfrak{B}a$	88	Fraktur B
+r05	formula	6	$\mathfrak{A}b$	88	Fraktur A, b
+r06	replace	7	überlagerung	40	crossed über stroke, small loop, rising stroke, then long hook down for -ung; middle part not decisive between the two words
+r07	formula	1	$\varepsilon_a (\mathfrak{A} \varepsilon_b (\mathfrak{B}a,b), a)$	90	clear longhand
+r08	formula	3	$\varepsilon_b \mathfrak{B}(a,b)$	90	clear longhand
+r10	delete	1		90	only a horizontal rule
+r12	keep	5		50	small raised sign, placed high like ist in r01 and r05; only one sign before verbindung, no second outline
+r13	formula	1	$fa$	70	long crossed looped stroke and a; f rather than phi, same letter as in r16
+r14	keep	6		50	same outline as the first part of funktionsvariable in r12; nothing written after it
+r14	replace	9-10	insofern	20	two signs: small in, then 6-shaped sign with short top stroke, unlike the so with wide arc in r04; reading open
+r14	keep	13		85	grund stands under betreffende at the row end, variable opens r15: one word broken at the line end
+r15	keep	4		60	long outline of several strokes, too long for so or noch
+r16	formula	1	$(a)(Eb) \mathfrak{A}a,b \to (Ef)(a) \mathfrak{A}a,f(a)$	82	(a,b) in brackets struck out and a,b written above; f could be phi
+r17	formula	1	$(Eb) \mathfrak{A}a,b \to \mathfrak{A}a,\varepsilon_b (\mathfrak{A}a,b)$	88	a blotted sign after the first b; brace to the right
+r18	delete	1		88	only the line under auswahl
+r19	delete	1		75	frame shows the left part of the formula of r20, written only once
+r20	formula	1	$(a)(Eb) \mathfrak{A}a,b \to (a) \mathfrak{A}a,\varepsilon_b (\mathfrak{A}a,b)$	85	one formula over the whole row, left part also framed as r19; a blotted sign under the second bracket; underlined
+r22	formula	1	$(a) \mathfrak{A}a,g(a) \to (Ef)(a) \mathfrak{A}a,f(a)$	82	clear longhand; f could be phi
+r23	formula	2	$g(a)$	90	clear longhand
+r23	formula	5	$\varepsilon_b (\mathfrak{A}a,b)$	90	clear longhand
+r24	formula	1	$(a) \mathfrak{A}a \varepsilon_b (\mathfrak{A}a,b) \to (Ef)(a) \mathfrak{A}a,f(a)$	82	no comma before epsilon; underlined; f could be phi
+r25	delete	1		85	frame repeats the formula of r24 together with its underline; written once
+r27	keep	5		75	last outline of the page; no further sign after it

@@ -1,0 +1,38 @@
+r01	formula	2	$Ag \to A \varepsilon_f Af$	92	index and last letter have the same form, read f
+r02	keep	3		60	first part is the same sign as the first part of word 1 in r01; the end is overwritten by a heavy stroke
+r03	formula	1	$(g)(Ag \rightleftarrows Bg) \to (a)((\varepsilon_f Af)(a) = (\varepsilon_f Bf)(a))$	90	clear; (a) squeezed in after the arrow
+r05	valid	2-3		88	the words stand above the line, over a struck group, and carry no strike-out line themselves; bracket and slash put them in the place of the struck writing
+r07	formula	1	$f(a,b)$	88	first letter heavily overwritten, same form as in r08
+r08	formula	1	$f(a,b) = 0$	93	clear
+r08	formula	3	$a$	95	clear
+r08	formula	5	$b$	95	clear
+r09	formula	1	$f(a,a) = 1$	93	above the short rule; words 2-6 stand under it, brace at the right
+r09	formula	3	$a$	94	clear
+r09	formula	7	$f(a,b) = 2$	93	clear
+r09	formula	9	$a \prec b$	85	the sign has a tail at its point, unlike the plain < of page 98
+r09	keep	10-11		75	one sign after the b in each of the two lines, followed by the next outline (see the insert)
+r09	insert	after 11	ordnung $= 3$ „	82	the outline after word 11 lies in frame r10 (upper line); then the second line begins with = 3 and ditto marks under word 8
+r10	formula	1	$a \succ b$	80	second line: a and the sign lie in frame r09, only the b in this frame; words 2-4 are written in both lines
+r10	keep	4-5		75	only a closing brace between the two words, no further outline
+r10	formula	8	$a$	90	clear, small
+r10	formula	10	$b$	90	clear, small
+r11	keep	1-2		80	only a wider gap between the two, no outline and no colon
+r11	formula	8	$a$	93	clear
+r11	keep	13-14		75	word 13 has the same form as word 4 of r08
+r12	formula	3	$h$	93	clear
+r12	formula	8	$f$	90	clear
+r12	formula	12	$\mathfrak{A}(h,f)$	90	double underline; first letter the uncrossed German form as on the notation sheets, different from the crossed A of r01
+r13	delete	1		85	the same formula as word 12 of r12: the frames overlap
+r14	delete	1		85	the double underline of r13 and the end of the formula of r15, no writing of its own
+r15	struck	1		85	a letter hatched out at the start of the row; a second blotted letter stands before the formula
+r15	formula	5	$h(a) = 1 \to f(a,a) = 1$	93	the last 1 lies in frame r14
+r16	formula	1	$h(a) = 1 \& f(a,b) = 3 \to h(b) = 1.$	92	a and b in f(a,b) are overwritten
+r17	formula	1	$(h(a) = 0 \vee h(a) = 1.)$	93	clear, in large brackets
+r18	formula	1	$f(a,b)$	93	clear
+r19	formula	1	$(h)\{ \mathfrak{A}(h,f)$	88	after it an arrow and (Ea struck out; the brace closes in r24
+r20	formula	1	$\& (Ea)(h(a) = 0 \& f(a,a) = 1)$	93	clear
+r21	formula	1	$\to (Ea) (b) h(a) = 0 \& f(a,a) = 1$	70	struck out by long lines, (b) blotted besides; an arc leads from the arrow down to r23
+r22	formula	1	$\& (b) h(b) = 0 \& f$	85	struck out by one line, breaks off after f
+r23	formula	1	$\to (Ea)(b)(h(b) = 0 \& f(b,b) = 1 \rightleftarrows (f(a,b) = 1 \vee$	92	continues in r24
+r24	formula	1	$f(a,b) = 2))\}$	92	closes the brackets of r23 and the brace of r19
+r25	insert	after 3	?	22	short dark dash at the top right of word 3, not there at the same word in r12; perhaps only part of the ending

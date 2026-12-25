@@ -1,0 +1,31 @@
+94.04	die einsetzung	ending	einsetzungen | die einsetzungen	45	Plural verb "vermieden werden" follows, so subject and verb do not agree.
+94.05	vermieden werden	ending	vermieden wird | vermieden werden kann	50	Verb does not agree with the singular "die einsetzung" (either this or the noun is wrong).
+94.05	höchstens vorher	word	höchstens für | höchstens nur	25	Sense of the restriction is unclear; a preposition or "nur" may stand here.
+94.06	diese	word	dies | die sache	60	Neuter "dies" expected; no feminine noun is near enough except "formel" in 94.01.
+94.09	wir den anwenden schluss	order	wir wenden den schluss an | wir den schluss anwenden | wenden wir den schluss an	90	Word order is impossible; verb and article are displaced.
+94.15	nun schlüsse	word	neue schlüsse | nur schlüsse | die schlüsse	50	Heading of a numbered list of inferences; "nun" fits badly and also comes later in the row.
+95.07	nun induktionsschema	word	neues induktionsschema | das induktionsschema | nur induktionsschema	45	Same pattern as in 94.15: adjective or article expected in a heading.
+96.01	haben wir	word	haben wir aber | liegt vor	20	Conditional clause opposed to the case just settled; "aber" or another verb is possible.
+96.01	gleichungsaxiome	word	gleichheitsaxiome | gleichheitsaxiom	40	The usual term is axiom of equality; pages 100 and 101 have "-gleichheit".
+96.02	haben	word	und 3. | oben | hierbei	85	A finite verb has no place after "bei den schlüssen 2."; the list on pages 94-95 runs 1, 2, 3.
+96.02	ferner ^ berücksichtigung	missing	ist | unter	15	Verbless note; possible as a jotting.
+96.26	wir haben	word	wir gehen | wir kommen | wir gelangen	50	"von ... zu der formel" needs a verb of motion, or "überzugehen" is missing at the end.
+96.27	gewinnt man ^ ¤	missing	aus | nach | durch	25	A preposition is expected before the formula from which the first one is obtained.
+98.02	axiome für die auswahlfunktion	surplus	-	55	Repeats row 98.00 word for word; one of the two may be read twice or be a marginal title.
+98.17	zur aufgabe	word	zur ausgabe | zugabe | zum aufbau	25	No task has been mentioned; the word stands alone.
+100.02	auswahlgleichheit	word	zahlgleichheit | mengengleichheit | auswahlfunktion	35	Unusual term, possibly influenced by the preceding row; it recurs in 101.06.
+100.09	in der ¤	word	dem ¤ | vor ¤	65	"in der" is doubled; the order relation needs "x precedes y in the ordering".
+100.09	ordnung ^ und	missing	vorangeht | vorhergeht | vorausgeht	75	The clause "wenn ... in der ordnung" has no verb.
+100.11	zahlenmenge ^ funktion	missing	: | ist eine | als	45	Two bare nouns side by side; a colon or "ist eine" is missing.
+100.11	oder sonst	word	und sonst | aber sonst	65	The two values 0 and 1 are contrasted, so "und" or "aber" is needed.
+101.02	formalisierung independente	word	formalisierung unabhängig | independente formalisierung | formalisierung der theorie	80	Foreign adjective after the noun and without construction; word or order is wrong.
+101.04	möglichkeit ^ die	missing	ist | auch	15	Heading style; a small word may be missing.
+101.04	axiomatisch ^ postulieren	missing	zu	85	Infinitive after "möglichkeit" requires "zu".
+101.05	¤ ^ können	missing	wir | man	65	The sentence has no subject.
+101.06	bei den ^ das	missing	zahlen	88	Article without noun; 100.04 has the parallel "bei den zahlen entbehren".
+101.06	auswahlgleichheit	word	zahlgleichheit | mengengleichheit | auswahlfunktion	35	Same doubtful term as in 100.02; both should be compared.
+101.06	auswahlgleichheit ^ entbehrlichkeit	missing	entbehren	75	The modal verb "können" has no infinitive; 100.04 suggests "entbehren".
+101.08	wir	surplus	-	75	After "einer funktion" comes the formula and "durch folgende axiome"; "wir" has no verb.
+101.13	annahme	word	angenommen | aufgrund | anwendung	20	Bracket is not closed and the phrase is a fragment.
+101.17	setzen wir ^ ¤	missing	für	50	Parallel to "und für ... den ausdruck"; "für ... ein" is expected first.
+101.17	ausdruck ¤ ^ ,	missing	ein	15	The separable "ein" is absent, though plain "setzen" is possible.

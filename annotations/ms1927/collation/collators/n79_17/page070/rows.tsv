@@ -1,0 +1,20 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:69		
+r01	1:wir 2:haben 3:also 4:gewisse 5:aussagen 6:über 7:¤ 8:mit 9:bezug 10:auf 11:den 12:individuenbereich.		
+r02	(nothing read)		
+r03	1:bezeichnen 2:wir 3:diese 4:alle 5:zusammen 6:mit 7:¤ 8:, 9:so 10:würde 11:ein 12:widerspruch 13:zwischen		
+r04	1:den 2:axiomen 3:darin 4:bestehen, 5:dass 6:für 7:jede 8:beliebige 9:relation 10:¤ 11:und 12:jedes 13:system 14:von 15:dingen		
+r05	1:¤ 2:falsch, 3:bzw 4:¤ 5:richtig 6:ist.		
+r06	1:schematisch 2:tat 3:wir:		'tat wir': word, expected: hätten wir | hatten wir | haben wir (no verb in the sentence; "tat" may also be drawn from "in der tat" in the next row)
+r07	1:¤) 2:. 3:nun 4:können 5:wir 6:in 7:der 8:tat 9:vom 10:transfiniten 11:standpunkt		
+r08	1:das 2:gegenteil 3:dieser 4:aussage, 5:das 6:heisst 7:die 8:widerspruchsfreiheit, 9:so 10:umformen:		
+r09	1:¤		
+r10	1:das 2:heisst, 3:die 4:axiome 5:sind 6:durch 7:einen 8:gewissen 9:individuenbereich 10:und 11:eine 12:gewisse 13:relation		
+r11	1:¤ 2:erfüllbar.		
+r12	1:wir 2:haben 3:hier 4:ein 5:typisches 6:beispiel 7:der 8:beiden 9:gleichwertigen 10:dual 11:einander 12:entsprechenden		'beispiel der beiden': word, expected: beispiel für die beiden | beispiel zu den beiden (possible, but 68.14 has "beispiel für")
+r13	1:fassungen 2:des 3:entscheidungsproblems 4:der 5:mathematischen 6:logik: 7:nämlich 8:einmal 9:als 10:problem 11:der		
+r14	1:allgemeingültigkeit, 2:und 3:einmal 4:als 5:problem 6:der 7:erfüllbarkeit 8:.		
+r15	1:dieser 2:logische 3:übergang 4:ist 5:aber 6:vollkommen 7:von 8:der 9:art 10:des 11:früher 12:erwähnten 13:übergangs 14:von		
+r16	1:¤ 2:zu 3:¤, 4:den 5:wir 6:vom 7:finiten 8:standpunkt 9:nicht 10:anerkannten.		'anerkannten': ending, expected: anerkennen | anerkennen konnten (present tense would also fit)
+r17	1:wir 2:haben 3:hier 4:sogar 5:das 6:transfinite 7:auf 8:einer 9:noch 10:viel 11:höheren 12:stufe 13:der 14:abstraktion.		
+r18	1:es 2:handelt 3:sich 4:nicht 5:um 6:existenz 7:von 8:zahlen, 9:sondern 10:um 11:existenz 12:von 13:~~individuenbereichen~~ 14:und 15:relationen.	word 13 taken as struck out	'von und relationen': missing, expected: von dingen und relationen | von systemen und relationen | von individuenbereichen und relationen (a noun is missing between "von" and "und")

@@ -1,0 +1,19 @@
+r00	keep	3-4		85	two separate signs: 'da' (e-loop with end hook) and the zigzag 'nun'
+r00	keep	7		75	one long outline after 'den', then directly the ge- stroke and stem of 'gesinnten' (r01); no further outline between them
+r05	insert	after 9	?	35	small z-shaped sign with a heavy looped, overwritten foot between 'standpunkt' and 'nur'; perhaps cancelled by the writer
+r05	keep	11-12		80	'an die' written small above the line in a bracket that points to the blotted-out word before 'mängel'
+r07	delete	1		85	only an asterisk after the closing bracket of r08: the reference mark for the note in r10, no formula
+r10	delete	1		80	asterisk opening the note, the counterpart of the asterisk at the end of r08; no formula
+r10	move	2-10	after r08:13	90	boxed note opened by an asterisk; the same asterisk stands after 'zulassen.)' at the end of r08
+r10	keep	8		60	plain long looped stroke 'zu', without the r-hook of 'zur'
+r11	keep	4		65	outline begins with the ver- wave, not with the s-shaped sign for aus-
+r12	move	1	after r10:10	90	written slanting downwards at the right margin as continuation of the first line of the note, after 'des'
+r12	insert	after 1	bei br. ? des satzes vom ausgeschlossenen dritten	75	second line of the boxed note, passed over: 'bei', longhand 'Br.', an outline with a corrected foot that I cannot read, 'des', 'satzes' (as 'satz' on page 7, plus -es), 'vom', aus-ge-schlossenen, then at the margin 'dritten' with its foot below the frame
+r13	replace	1	dies	92	the ¤ is only the struck-out group of three signs at the start of the row; the valid text begins with 'dies'
+r14	valid	2		85	'axiomatik' has no line through it; the scribble covers only the word before, the long strike-out begins after the comma
+r15	keep	4-7		88	'und in der auffassung' stands clear; only a small blot between 'richtung' and 'und' is cancelled
+r16	replace	10	zu	65	long looped stroke, same form as 'zu'; thickened by correction, so 'diese' is not excluded by the form alone
+r16	replace	11	ihrer	75	small sign on the line with r-hook, built like 'ihnen' in r02; 'hier' has a long rising first stroke; the two outlines after it are struck out
+r17	replace	1	?	40	outline begins like h- ('halten', 'hilbert'), then a small loop and a raised -en; does not look like 'gleichen', not read
+r17	insert	after 14	wird	85	c-shaped sign at the extreme right edge of the page, outside the frame, cut by the edge of the photograph
+r19	replace	2	liegt	30	after a blotted small raised sign (perhaps a cancelled 'ist') stands a larger outline with a long up-stroke; it is not the small sign 'ist'; 'liegt' or 'steht' is a guess

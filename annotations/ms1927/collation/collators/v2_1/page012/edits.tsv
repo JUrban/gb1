@@ -1,0 +1,53 @@
+r00	insert	after 0	12.	75	page number in the corner, digits 1 2 and a dot
+r01	struck	1-11		85	inside the block crossed out by one large X (two diagonals from r01 to r05/r06); the words after "wir" also heavily scribbled out
+r01	formula	5	$\alpha$	92	single Greek alpha directly after the sign for mit
+r02	struck	1-14		85	inside the block crossed out by one large X (two diagonals from r01 to r05/r06)
+r02	formula	12	$(p,m)$	92	bracket, p, comma, m, bracket
+r02	delete	13		80	closing bracket belongs to the formula at 12
+r03	struck	1-8		85	inside the block crossed out by one large X (two diagonals from r01 to r05/r06); the formula also has a horizontal line
+r03	formula	1	$(q,n)$	93	q comma n in brackets
+r03	formula	7	$n \cdot p < m \cdot q$	92	n dot p < m dot q, line running through it
+r04	struck	1-2		85	inside the block crossed out by one large X (two diagonals from r01 to r05/r06)
+r04	insert	after 2	~~eine menge von zahlenpaaren,~~	75	outlines to the right of the frame r04, before r05: short dash, menge, von, zahlenpaaren (as in r02), comma; struck by the X and by lines
+r05	insert	after 0	~~welche die erste klasse einer solchen~~	70	six outlines before einteilung in this frame, plus a blotted one after the first; horizontal strike line through them
+r05	struck	1-2		75	end of the crossed-out sentence; the X itself ends just before these two words
+r06	struck	1-2		88	lower end of the X passes through, own strike line too
+r06	insert	after 2	~~?~~	35	one more struck outline (s and long f-like stroke) after the second word
+r07	replace	2	nennen	85	m-like wave sign, the same as nennen in r13 word 11; koennen would begin with an arch
+r07	formula	6	$(p,m)$	93	p comma m in brackets
+r07	formula	12	$(q,n)$	93	q comma n in brackets
+r08	formula	4	$p \cdot n$	93	p dot n
+r08	formula	10	$q \cdot m$	93	q dot m
+r08	keep	12-15			four outlines, none missing between der and zahlen
+r08	delete	16		60	not a formula: tall stroke with two cross bars, a reference mark for an insertion
+r09	delete	1		90	only a horizontal separating line, no writing
+r11	delete	1		70	tall stroke with two bars at the foot: counterpart of the reference mark in r08, not a word
+r12	replace	3	2.	93	numeral 2 with dot, item number
+r12	replace	7	3.	93	numeral 3 with dot, item number
+r14	delete	1		93	only the underline of the last word of r13
+r15	formula	6	$\beta$	94	Greek beta
+r15	formula	14	$(p,m)$	94	p comma m in brackets
+r16	formula	3	$p \cdot \frac{\alpha}{m} < \beta$	94	p dot, fraction alpha over m, <, beta
+r16	delete	4-5		85	dot and rest belong to the formula at 3, one single formula
+r18	formula	9	$\beta$	94	Greek beta
+r19	formula	10	$(p,m)$	94	p comma m in brackets
+r20	formula	1	$p \cdot \frac{\alpha}{m} < \beta$	94	p dot, fraction alpha over m, <, beta
+r20	formula	8	$^{**}$	75	two small raised crosses or stars after the 6
+r21	formula	9	$\alpha$	93	alpha at the end of the line written above
+r23	delete	5		85	V-shaped insertion mark pointing to the text of r28, not a formula
+r24	formula	9	$M$	85	script capital with initial hook, taken as Latin
+r24	formula	11	$N$	85	script capital with initial hook, taken as Latin
+r25	formula	1	$\beta$	93	beta, after a small blotted sign
+r25	formula	3	$\gamma$	88	looped gamma with a small hook
+r25	formula	10	$M+N$	90	M plus N, script capitals
+r25	formula	14	$\beta + \gamma$	90	beta plus gamma
+r26	replace	1	ferner	80	the mark is only the two scribbled-out groups at the start; then the word
+r26	formula	5	$M \cdot N$	90	M dot N
+r26	formula	10	$\eta$	82	n-form with long tail, differs from the looped gamma of r25
+r27	formula	4	$\alpha$	93	alpha before the closing bracket
+r27	formula	11	$\beta$	93	beta
+r27	formula	14	$N$	88	script N as in r24
+r28	formula	4	$\alpha, \beta$	93	alpha comma beta
+r28	formula	13	$\beta$	93	beta
+r28	formula	15	$\alpha$	93	alpha after the sign for zu
+r28	keep	1-16			V mark at the start answers the V mark after masszahl in r23: insertion place is right

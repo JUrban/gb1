@@ -1,0 +1,22 @@
+r01	move	1-3	after r00:15	80	second line of the bracketed passage of r00; the closing bracket stands after werden
+r03	formula	3	$R$	90	capital R in Latin manner
+r03	formula	7	$S(R)$	88	straight S, R in brackets
+r03	replace	9	(siehe s.	78	opening bracket, a small outline, script S with dot before 46
+r03	keep	10-11		85	46 and closing bracket stand on the line here, directly after erfüllen
+r03	keep	12-13		85	on the line after the bracket, with a small struck sign between them; no mark sending them elsewhere
+r05	delete	1		95	only a ruled double line, no writing
+r08	keep	14		75	the outline ends the row and system opens r09: one compound broken at the row end, no hyphen
+r10	replace	5	zermeloschen	68	longhand Z plus the looped descender that also ends peanoschen in r14: Z.schen; no other formula
+r14	keep	1		85	ein stands on the line at the row start
+r13	move	1	after r14:1	93	written above; the bracket under it comes down between ein and nachteil
+r15	formula	11	$a$	90	clear
+r15	formula	13	$a'$	90	a with stroke
+r15	keep	14-15		80	sign for die, then einander
+r16	keep	1		60	no separate ending visible
+r16	formula	5	$Seq(a, b)$	90	longhand
+r16	formula	7	$Seq(a', b')$	90	longhand, both letters with stroke
+r17	replace	12	dann	25	the outline looks like dann on page055 (r09, r17); sense speaks for dasselbe
+r19	replace	12	zermeloschen	68	longhand Z plus the sign for schen, as in r10
+r19	keep	13-14		85	two outlines of the same word stand side by side, neither struck; a repetition by the writer
+r22	replace	5	zermeloschen	68	longhand Z plus the sign for schen, as in r10
+r22	insert	after 15	?	82	a full outline between sich and the underlined abzählen (which begins with a dot); not read

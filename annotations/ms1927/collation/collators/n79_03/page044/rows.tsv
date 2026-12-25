@@ -1,0 +1,24 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	1:das 2:gleiche 3:gilt 4:auch 5:von 6:gewissen 7:beziehungen.		
+r02	1:für 2:den 3:theoretischen 4:nehmen 5:wir 6:solche 7:~~eigenschaften~~ 8:und 9:beziehungen 10:als	word 7 taken as struck out	'solche ^ und': missing, expected: eigenschaften (The noun before "und beziehungen" is missing.)
+r03	1:aufbau	word 1 taken as an insertion into r02	
+r04	1:grund 2:und 3:grundrelationen. 4:sollen	words 1-4 taken as an insertion into r05	
+r05	1:prädikate 2:wir 3:aber 4:nun 5:zum 6:unendlichen 7:kommen, 8:so 9:müssen 10:wir		'prädikate grund und': order, expected: grundprädikate und ("grundprädikate und grundrelationen" is the term used below.)
+r06	1:entweder 2:solche 3:grundprädikate 4:- 5:bzw 6:relationen 7:in 8:unendlicher 9:mannigfaltigkeit 10:nachweisen		
+r07	(nothing read)		
+r08	1:zb 2:bei 3:den 4:farben 5:oder 6:tönen. 7:das 8:kommt 9:auf 10:den 11:schon 12:behandelten 13:versuch 14:hinaus, 15:das		
+r09	1:fertige 2:unendliche 3:aus 4:der 5:anschauung 6:zu 7:entnehmen.		
+r10	1:oder 2:wir 3:müssen 4:die 5:prädikate 6:und 7:relationen 8:hinzunehmen, 9:die 10:durch 11:logische 12:bildung 13:aus 14:den		
+r11	1:grundprädikaten 2:und 3:- 4:relationen 5:entstehen.		
+r12	1:für 2:diese 3:lauten 4:gilt 5:nun 6:in 7:der 8:tat, 9:dass 10:sie 11:verstümmelte 12:aussagen 13:sind.		'lauten': word, expected: letzteren | leute ("für diese letzteren gilt" is what the sense demands.)
+r13	1:wir 2:können 3:aber, 4:wenn 5:wir 6:uns, 7:angeregt 8:durch 9:paradoxien, 10:genauer 11:besinnen, 12:nicht		'durch ^ paradoxien': missing, expected: die (The paradoxes just discussed need the article.)
+r14	1:voraussetzen, 2:dass 3:jede 4:aussage 5:ein 6:an 7:sich 8:bestehendes 9:ding 10:ist, 11:und 12:dass 13:wir 14:so 15:im		
+r15	1:reich 2:der 3:logik 4:eine 5:unendliche 6:mannigfaltigkeit 7:von 8:aussagen 9:haben.		
+r16	1:diese 2:annahme 3:. 4:derselbe 5:fehler, 6:wie 7:wenn 8:wir 9:sagen 10:auf 11:der 12:strecke 13:0 14:1		'annahme ^ .': missing, expected: ist | wäre | enthält (The sentence has no verb; a full stop stands in its place.)
+r17	(nothing read)		
+r18	1:sind 2:die 3:teilstrecken 4:¤, 5:¤, 6:¤ 7:usw 8:vorhanden. 9:nämlich 10:jedes		
+r19	1:urteilen 2:bedeutet 3:eine 4:art 5:der 6:logischen 7:zusammenordnung 8:bzw 9:zerlegung 10:des 11:an 12:sich		
+r20	1:bestehenden 2:zusammenhangs. 3:und 4:ebenso 5:wie 6:die 7:zerlegte 8:strecke 9:etwas 10:anderes 11:ist 12:als 13:die 14:unzerlegte,		
+r21	1:ist 2:auch 3:der 4:tatbestand, 5:von 6:dem 7:irgend 8:eine 9:beziehung 10:ausgehoben 11:wird, 12:ein 13:neues		'von dem irgend': word, expected: an dem | in dem (A relation is brought out "an dem" state of affairs.) || 'ausgehoben': word, expected: abgehoben | hervorgehoben | ausgesagt ("ausgehoben" is not usual for a relation.)
+r22	1:logisches 2:gebilde 3:.		

@@ -1,0 +1,21 @@
+r03	formula	5	$(a)Aa$	95	longhand (a), script A, a
+r03	formula	10	$A\varepsilon_a\overline{A}a$	93	script A, epsilon with small low a, script A with bar above, a; a blotted-out sign stands before it
+r04	formula	2	$(Ea)Aa$	94	(Ea) on the line, Aa written above and tied in by a slanting line right after the bracket
+r04	formula	6	$A\varepsilon_a Aa$	94	script A, epsilon with low a, script A, a; no bar
+r06	formula	1	$Ab \to (Ea)Aa$	96	clear longhand
+r07	formula	1	$\overline{A}b \to \overline{A}\varepsilon_a\overline{A}a, (a)Aa \to Ab$	94	three bars over the A's of the first formula, comma, second formula without bars
+r08	formula	4	$\mathfrak{A} \to \mathfrak{B}a$	90	German capital A (open O with hook), arrow, German capital B, a
+r08	formula	7	$\mathfrak{A}$	88	same German capital A between the signs for wo and die
+r08	formula	10	$a$	94	single longhand a after variable
+r09	formula	4	$\mathfrak{A} \to \mathfrak{B}(\varepsilon_a\overline{\mathfrak{B}}a)$	92	bar over the second German B, brackets round the epsilon term
+r10	formula	1	$\mathfrak{A} \to (a)\mathfrak{B}a$	93	clear
+r11	formula	3	$\mathfrak{B}a \to \mathfrak{A}$	93	clear
+r11	formula	9	$\mathfrak{B}\varepsilon_a\mathfrak{B}a \to \mathfrak{A}$	92	no bar, no brackets
+r11	formula	10	$(Ea)\mathfrak{B}a \to \mathfrak{A}$	92	after the comma, squeezed in at the right margin
+r14	move	1	after r13:0	93	the outline stands on the same line, left of the first word of r13; one underline runs on below both
+r15	keep	9-10		78	small raised hook, then an outline with the same beginning as in r09 and r18 (folgt) and a final s loop; nothing for nach- at the front
+r16	formula	2	$n'$	93	longhand n with stroke
+r18	formula	1	$a = b \to a' = b'$	96	clear longhand
+r21	formula	3	$(a = b \to (c = a' \to c = b'))$	90	large opening bracket after the word; a small sign after each c is blotted out
+r21	formula	7	$a'$	90	a with stroke, a blotted-out sign before it
+r21	formula	9	$c$	91	single c after the slanting stroke

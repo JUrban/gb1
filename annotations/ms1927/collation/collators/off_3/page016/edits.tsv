@@ -1,0 +1,54 @@
+r01	formula	3	$(m_k,n_k)<(m_{k'},n_{k'})$	92	two pairs in brackets, sign < between them; one formula
+r01	delete	4		80	no second formula; the comma is the one inside the pair
+r03	formula	5	$(m_k,n_k)$	95	one pair in brackets
+r03	delete	6-7		88	comma and second mark belong to the same pair
+r03	formula	9	$\mathfrak{M}$	88	large script/German M
+r04	formula	6	$\mathfrak{M}$	88	same script M
+r04	formula	9	$(m,n)$	95	pair without index
+r04	formula	13	$(m_k,n_k)$	95	pair with index k
+r06	move	1	after r07:4	92	stands directly above the scribbled-out word that follows r07:4 and replaces it
+r06	move	2-9	after r07:6	93	line under these words runs into a caret between r07:6 and r07:7
+r08	insert	after 4	reellen zahl $\mathfrak{M}$	82	three signs between the frames r08 and r09 (visible at the top of r10_b): short word, the sign for zahl, script M
+r09	formula	7	$a_0$	95	a with index 0
+r10	formula	1	$(a_0)<\mathfrak{M}$	94	bracketed a_0, <, script M; the addition 2-10 starts from the caret behind it
+r11	formula	4	$\mathfrak{M}_1$	94	script M with index 1
+r12	formula	1	$(a_0)+\mathfrak{M}_1=\mathfrak{M}.$	94	preceded by a scribbled-out letter; an opening bracket follows before word 2
+r12	formula	4	$a_0=0:\mathfrak{M}_1=\mathfrak{M}$	92	then closing bracket
+r12	insert	after 4	? $(0)+\mathfrak{A}=\mathfrak{A}$	70	addition below the end of r12 (in frame r13, right), underlined, tied to the parenthesis by a bracket on the right; one short unread sign, then the formula (letter A in script)
+r13	formula	4	$\mathfrak{M}_1\leq(1)$	93	sign < with two bars below
+r14	formula	7	$a_1$	93	written above a struck (a_1)
+r14	formula	10	$(a_1)<(10)\mathfrak{M}_1$	92	as written, semicolon after it
+r14	formula	13	$0$	85	single 0 with a small end hook, as in r10
+r14	keep	12-13		85	only the sign for word 12, the 0 and a full stop; no further outline
+r15	formula	3	$(a_1)<10$	85	struck out with double lines, stays struck
+r15	formula	5	$a_1<10$	95	underlined
+r16	delete	1		95	frame holds only the underline of the formula in r15
+r17	formula	1	$10\mathfrak{M}_1=(a_1)+\mathfrak{M}_2,\ \mathfrak{M}_2\leq(1)$	93	sign < with two bars below
+r17	move	3-5	after r18:10	88	line under the words runs to a stroke that comes down behind the dots of the sequence in r18
+r18	formula	10	$a_1,a_2,a_3,\dots$	95	sequence, dots, comma
+r18	keep	6		55	one outline, ending like the other -ung words; no small word before it
+r19	formula	2	$10\mathfrak{M}_n=(a_n)+\mathfrak{M}_n'$	93	index n, stroke above
+r19	formula	4	$\mathfrak{M}_n'\leq(1),\ a_n<10$	93	second part underlined
+r20	insert	after 1	$a_0$	92	a with index 0 stands unstruck between the scribbled-out sign and word 2
+r20	keep	3-4		82	open round sign with foot loop, as in the sigla for word 4
+r20	replace	11	?	30	not the usual sign of this word (cf. r07:1) but a taller sign with an extra stroke, joined closely to the next outline
+r21	formula	4	$0$	90	single 0 with hook, inside the underlined stretch
+r22	delete	1		95	frame r22 cuts the same ink as r21:3 a second time (the underline)
+r23	formula	7	$a_n=0$	93	then word 8 and the 1
+r24	formula	1	$2\mathfrak{M}_n=(a_n)+\mathfrak{M}_n'$	93	index n, stroke above
+r24	formula	3	$a_n=0$	93	followed by word 4
+r24	formula	5	$1$	90	single stroke 1
+r25	formula	1	$2\mathfrak{M}_n\leq(1)$	92	sign < with two bars below
+r25	formula	3	$>(1)$	93	sign > and bracketed 1
+r26	formula	1	$(a_0)+\mathfrak{M}_1=\mathfrak{M}.$	93	at the left margin, closed off by a curved line on the right
+r28	formula	10	$m,n$	93	two letters with comma
+r28	delete	11		80	no second formula; m,n is taken whole at 10
+r28	insert	after 12	den	35	small hooked end at the top of the sign for word 12, perhaps this word joined on
+r28	keep	6-7		65	between the two only a scribbled-out sign; the opening bracket may be only the stroke below the number 1)
+r29	move	1-5	after r31:9	85	line under the words comes to a point in r31 behind the full stop after r31:9
+r30	replace	1	0,	88	comma between 0 and 1, no word
+r31	insert	after 0	2)	93	number with bracket at the left margin, followed by a scribbled-out sign
+r31	formula	3	$f(k),g(k)$	88	first letter written over another one
+r31	insert	after 4	den	35	same hooked end of the sign as in r28
+r31	formula	6	$m,n$	93	two letters with comma
+r31	keep	1-2		75	two long outlines, no sign between them

@@ -1,0 +1,11 @@
+annotations/ms1927/collation/collators/n20_01
+annotations/ms1927/collation/collators/n20_02
+annotations/ms1927/collation/collators/n20_03
+annotations/ms1927/collation/collators/n20_04
+annotations/ms1927/collation/collators/n20_05
+annotations/ms1927/collation/collators/n20_06
+annotations/ms1927/collation/collators/n20_07
+annotations/ms1927/collation/collators/n20_08
+annotations/ms1927/collation/collators/n20_09
+annotations/ms1927/collation/collators/n20_10
+annotations/ms1927/collation/collators/n20_11

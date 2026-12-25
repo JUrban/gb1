@@ -1,0 +1,36 @@
+r01	insert	after 0	dieser	88	f-like sign with small hook at the left, outside the frame; under the big cross
+r01	insert	after 5	? ?	60	a small slanting tick and a looped outline between "einsetzung" and the sign before "formel"
+r02	formula	1	$(A \to B_1) \to ((A \to B_2) \to (\dots \to ((A \to B_n)$	88	Latin capitals; the last double bracket is corrected
+r03	formula	1	$\to (A \to B_1 \& B_2 \& \dots \& B_n)))) \dots )$	85	four closing brackets, dots, one more bracket; the big cross line runs through
+r05	formula	1	$\mathfrak{B} a \to \mathfrak{A}$	85	the (Ea) before B is scratched out inside its brackets; the A stands right of the frame
+r06	formula	2	$(Ea) \mathfrak{B} a \to \mathfrak{A}$	92	clear
+r07	insert	after 11	?	60	a separate outline (round start, long stroke, raised end) between "das" and "schlussschema"
+r10	delete	1		85	the row holds only a ruled line; the dot is the full stop of r09
+r11	delete	1		80	only the arrow head that brings the passage over from page 94, no formula
+r15	formula	1	$\mathfrak{B} a \to \mathfrak{A}$	85	B thick, written over
+r15	move	1	after r17:7	88	written above the line at its end, after "von" and before the "zu" that precedes the last formula
+r16	formula	1	$\mathfrak{A} \to \mathfrak{B} a$	85	(a) struck out, a written above it
+r17	formula	2	$\mathfrak{A} \to (a) \mathfrak{B} a$	92	clear; a first "zu" before it is scratched out
+r17	insert	after 7	zu	88	long looped stroke before (Ea); it stands between the formula of r15 and this one
+r17	formula	8	$(Ea) \mathfrak{B} a \to \mathfrak{A}$	90	clear
+r18	formula	6	$\mathfrak{A} \to \mathfrak{B} a$	92	clear
+r18	replace	13	die	40	small filled loop with a short stem, the sign of "die/der"; the long flat stroke of "alle" is not there
+r19	keep	2		50	one outline ending like "gehen", as the reading has it; the first part is not decisive
+r20	insert	after 4	dritten	50	a separate corrected outline (e-like loop with thick down-stroke) between "den" and "schritt"
+r20	keep	4-5		65	both outlines are there, with one more between them
+r21	formula	1	$(a) Aa \to Ab \quad Ab \to (Ea) Aa$	90	Latin A
+r22	formula	4	$(a) \mathfrak{K} a \to \mathfrak{K} \mathfrak{b}$	68	same hooked German capital as page 94 first row (K, perhaps R); b with lead-in stroke
+r22	formula	6	$\mathfrak{K} \mathfrak{b} \to (Ea) \mathfrak{K} a$	68	same letter, the first one corrected
+r23	formula	3	$\mathfrak{K}$	68	same hooked capital
+r23	formula	11	$\mathfrak{b}$	80	b with lead-in stroke
+r24	keep	1		50	underlined outline, long, participle possible; not decisive
+r24	keep	3-5		82	the signs "von", raised "dem" and "beweis" stand separately
+r24	formula	8	$\mathfrak{b}_1 \dots \mathfrak{b}_k$	80	index of the second b is a thick k
+r25	formula	7	$\&$	92	ampersand before "verbindung"
+r25	formula	15	$\vee$	92	v-shaped sign with hyphen
+r25	insert	after 16	?	35	small slanting tick between the comma and "genommen"
+r25	formula	20	$\mathfrak{b}_\nu$	60	index a small blurred n or nu
+r26	formula	5	$(a) \mathfrak{K} a \to \mathfrak{K} \mathfrak{b} , \; \mathfrak{K} \mathfrak{b} \to (Ea) \mathfrak{K} a$	68	same hooked capital (K, perhaps R)
+r26	keep	7-8		72	outline ends in the hook of the singular, no wave for -n
+r27	keep	1-2		70	ends in a dot like the singular, no wave for -n
+r27	keep	11-12		72	two outlines, a small hyphen stands after the first: a compound written apart

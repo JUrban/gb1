@@ -1,0 +1,27 @@
+r01	formula	4	$b$	88	single letter b, underlined together with nach; at the start of the row A b and an arrow are struck out several times and are not in the reading
+r02	formula	1	$Ak \& k<b'$	78	one line through the whole: struck out; b is overwritten
+r03	formula	1	$(Ek)(Ak \& k \leq b) \to (Ea)(Aa \& (c)(c<a \to \overline{A} c))$	92	bar over the last A only
+r04	formula	3	$Ab \to (Ea)(Aa \& (c)(c<a \to \overline{A} c))$	93	bar over the last A only
+r05	formula	1	$\mathfrak{A} a$	90	stands under a brace that spans the inside of the last bracket of r04: abbreviation for that part
+r06	insert	after 0	?	35	a thick small sign before man, like = or a blotted small sign; perhaps cancelled
+r06	formula	3	$(Eb)Ab \to (Ea) \mathfrak{A} a, (Ea)((Eb)Ab \to \mathfrak{A} a)$	90	two formulas separated by a gap and a comma
+r07	formula	3	$(a)(b)(\mathfrak{A} a \& \mathfrak{A} b \to a=b)$	94	clear
+r08	formula	1	$(Ea)(((Eb)Ab \to \mathfrak{A} a) \& (\overline{(Eb)} Ab \to a=0))$	91	bar over (Eb) only
+r09	replace	1	der	25	sign with a loop at the top and a stroke down to the left; zu has its loop at the foot (r15 and r25 of the other page)
+r09	formula	5	$(Eb)Ab$	92	b in the quantifier blotted
+r09	formula	7	$\overline{(Eb)} Ab$	92	bar over (Eb) only
+r10	formula	6	$((Eb)Ab \to \mathfrak{A} a) \& \overline{(Eb)} Ab \to a=0$	91	bar over (Eb) only; no bracket round the second member
+r11	formula	1	$\mathfrak{K} _A a$	87	index Latin A; the K-like letter (oval with hook at top right) could also be Fraktur R
+r11	formula	6	$(Ea) \mathfrak{K} _A a$	87	before it a struck-out group, Vol and the same letter with index A; the K-like letter (oval with hook at top right) could also be Fraktur R
+r12	formula	5	$\mathfrak{K} _A a \& \mathfrak{K} _A b \to a=b$	88	clear; the K-like letter (oval with hook at top right) could also be Fraktur R
+r13	formula	2	$\mathfrak{Vol} \mathfrak{K} _A$	65	three letters V o l written out in the German hand, then the letter with index A; the K-like letter (oval with hook at top right) could also be Fraktur R
+r13	formula	8	$\varepsilon_a \mathfrak{K} _A a = \kappa_a Aa$	87	epsilon and kappa with index a; the K-like letter (oval with hook at top right) could also be Fraktur R
+r14	formula	1	$\mathfrak{K} _A \kappa_a(Aa)$	85	before it a struck-out group: arrow, a word, (Eb)Ab, arrow; the K-like letter (oval with hook at top right) could also be Fraktur R
+r15	formula	1	$(Eb)Ab \to \mathfrak{A} \kappa_a Aa$	91	to the right of it struck-out words, the same three that begin r17
+r16	formula	1	$Ab \to A \kappa_a Aa$	91	framed by a drawn box
+r17	formula	4	$(a)(Aa \rightleftarrows Ba) \to$	85	two opposite arrows one above the other; what follows the arrow, K_A (kappa_a Ba) (und K_B (kappa_a Ba), has a line through it and is replaced by r18
+r18	formula	1	$\to (\mathfrak{K} _A c \rightleftarrows \mathfrak{K} _B c), \mathfrak{K} _B(\kappa_a Ba)$	82	the brackets round the first c are crossed out; the K-like letter (oval with hook at top right) could also be Fraktur R
+r19	formula	1	$(a)(Aa \rightleftarrows Ba) \to \mathfrak{K} _A(\kappa_a Ba)$	86	the index A hangs down into frame r20; the K-like letter (oval with hook at top right) could also be Fraktur R
+r20	delete	1		88	only the index A of the formula of r19, cut off by the frame; no formula of its own
+r21	formula	1	$(a)(Aa \rightleftarrows Ba) \to \kappa_a Aa = \kappa_a Ba$	92	framed by a drawn box
+r22	formula	1	$\kappa(A)$	84	kappa, Latin A in brackets; between words 5 and 6 a struck-out group with e.g. epsilon(A), not in the reading

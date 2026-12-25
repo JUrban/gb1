@@ -1,0 +1,31 @@
+r01	formula	6	$<$	97	a single less-than sign
+r01	replace	13	z. b.	55	long looped stroke with a small cross tick; the signs for "zu" and "zb" are nearly the same in the sigla, so the ink allows both
+r03	formula	5	$a < a$	97	a < a
+r04	formula	3	$a < b$	97	a < b
+r04	formula	5	$b < c$	97	b < c
+r04	formula	9	$a < c$	97	a < c
+r08	move	1-2	after r09:16	85	note at the right of the brace that joins 4) and 5): first line "gemeint sind", second "beidemal nicht-", third "leere zahlenmengen"
+r09	keep	17-18		85	second line of the note at the brace: long outline, then the stroke for "nicht" with a hyphen, continued in r10
+r13	formula	4	$<$	97	less-than sign in quotation marks
+r16	delete	1		92	the frame holds only the underline of the first word of r15, no formula
+r17	formula	4	$a < a$	97	a < a
+r17	formula	6	$a < a'$	96	a < a with a stroke
+r17	formula	9	$a < b$	97	a < b
+r17	formula	11	$b < c$	97	b < c
+r17	formula	13	$a < c$	97	a < c
+r17	keep	12		85	one outline with long f-stroke, clearly not the sign "so" of r04 and no sign for "ist"
+r18	insert	after 3	rekursion.	88	after "von", still above the struck line: the outline of "rekursion" as in r27, dark ink like "mit hilfe von", with full stop; outside the frame of r18, in that of r19
+r20	formula	1	$\delta(a): \delta 1 = 1 \quad \delta(a') = a$	85	struck out; round letter with a curl upwards = delta; the mark after \delta(a) is partly under the strike line
+r21	formula	2	$\delta(a,b): \delta(a,1) = \delta a$	88	struck out; delta as in r20
+r22	formula	1	$\delta(a,b') = \delta(\delta(a,b))$	90	struck out; a small dot stands before b'
+r23	move	1-2	after r24:1	90	the two outlines stand in the line of r24 between "zu" and "zwecke"; the frame r23 is cut out of r24
+r23	keep	1		85	the sign "dem", between "zu" and the next outline
+r23	replace	2	?	30	small hook, long rising stroke, wavy flat end; "verfahren" is doubtful, no better word found
+r24	formula	10	$0$	95	narrow zero
+r25	formula	10	$0$	95	narrow zero
+r26	move	1	after r24:13	90	doubly underlined heading in the margin, before the colon and "1)" of r25
+r26	formula	9	$a + b, a \cdot b, a < b$	96	three expressions separated by commas, then the question mark
+r27	formula	9	$\delta(a,b)$	90	same round letter with upward curl as in r20-r22; a blot before it
+r27	formula	12	$= 0$	92	equals sign and zero after the sign for "welche"
+r27	formula	15	$a \leq b$	92	less-than sign written over heavily, two bars below it
+r28	formula	4	$a - b$	97	a - b

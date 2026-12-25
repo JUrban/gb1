@@ -1,0 +1,1482 @@
+[
+{
+"id": "17.00",
+"name": "IMG_1098_R",
+"li": 0,
+"line": 0,
+"text": "¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.01",
+"name": "IMG_1098_R",
+"li": 1,
+"line": 1,
+"text": "3)) dualbruch, dezimalbruch eine funktion mit werten 0, 1 bzw 0, 1, 2, ..., 9.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.02",
+"name": "IMG_1098_R",
+"li": 2,
+"line": 2,
+"text": "wieder gewisse eigenschaften. ausschluss der periode ¤ .",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.03",
+"name": "IMG_1098_R",
+"li": 3,
+"line": 3,
+"text": "in diesem standpunkt ist 3)) das einfachste, aber die addition und multiplikation ist hier komplizierter zu definieren",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.04",
+"name": "IMG_1098_R",
+"li": 4,
+"line": 4,
+"text": "ausserdem findet eine willkürliche auszeichnung der zahl ¤ (bzw 10) statt, die sich bei der anwendung dieser darstellung geltend macht.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.07",
+"name": "IMG_1098_R",
+"li": 7,
+"line": 7,
+"text": "nun wollen wir noch sehen, wie wir von den eigenschaften des systems der positiven („positiven“ im folgenden weglassen) reellen zahlen zu dem satze",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.08",
+"name": "IMG_1098_R",
+"li": 8,
+"line": 8,
+"text": "von der oberen grenze gelangen können. dieser lautet so: zu jeder beschränkten menge ¤ von",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.09",
+"name": "IMG_1098_R",
+"li": 9,
+"line": 9,
+"text": "positiven reellen zahlen gehört eine reelle zahl ¤ , welche die kleinste unter all den",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.11",
+"name": "IMG_1098_R",
+"li": 11,
+"line": 11,
+"text": "reellen zahlen ist, die von keiner in ¤ vorkommenden zahl übertroffen werden.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.12",
+"name": "IMG_1098_R",
+"li": 12,
+"line": 12,
+"text": "(beschränkt heisst die menge ¤ . wenn es eine reelle zahl ¤ gibt, die grösser ist als",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.13",
+"name": "IMG_1098_R",
+"li": 13,
+"line": 13,
+"text": "alle zahlen aus ¤)",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.15",
+"name": "IMG_1098_R",
+"li": 15,
+"line": 15,
+"text": "oder: haben wir ein prädikat ¤ auf gewisse reelle zahlen zutrifft, aber nur auf solche , das, die nicht grösser sind",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.16",
+"name": "IMG_1098_R",
+"li": 16,
+"line": 16,
+"text": "als eine gewisse zahl ¤ , so gibt es unter",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.17",
+"name": "IMG_1098_R",
+"li": 17,
+"line": 17,
+"text": "welche ebenso wie ¤ die eigenschaft haben, dass auf keine grössere zahl",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.18",
+"name": "IMG_1098_R",
+"li": 18,
+"line": 18,
+"text": "prädikat ¤ zutrifft, eine kleinste ¤ .",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.19",
+"name": "IMG_1098_R",
+"li": 19,
+"line": 19,
+"text": "(„kleinste schranke“.)",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.20",
+"name": "IMG_1098_R",
+"li": 20,
+"line": 20,
+"text": "der beweis geschieht so: durch die menge ¤ wird eine normalmenge von zahlenpaaren bestimmt, nämlich",
+"run": "data/ms1927/N20"
+},
+{
+"id": "17.21",
+"name": "IMG_1098_R",
+"li": 21,
+"line": 21,
+"text": "die menge derjenigen paare ¤ , für die es eine zahl ¤ von ¤ gibt, die ¤ ist.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.00",
+"name": "IMG_1099_L",
+"li": 0,
+"line": 0,
+"text": "18) nun schliessen wir entweder vom standpunkt des axioms ¤ .) , dass zu dieser menge eine",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.01",
+"name": "IMG_1099_L",
+"li": 1,
+"line": 1,
+"text": "reelle zahl ¤ gehört, welche so beschaffen ist, dass ¤ dann und nur dann ist, wenn",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.02",
+"name": "IMG_1099_L",
+"li": 2,
+"line": 2,
+"text": "¤ in der normalmenge vorkommt. von dieser erkennt man dann leicht, dass sie die verlangte",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.03",
+"name": "IMG_1099_L",
+"li": 3,
+"line": 3,
+"text": "eigenschaft der oberen grenze besitzt.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.04",
+"name": "IMG_1099_L",
+"li": 4,
+"line": 4,
+"text": "noch einfacher schliessen wir, wenn wir die definition der reellen zahl durch die normalfolge zugrunde legen,",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.05",
+"name": "IMG_1099_L",
+"li": 5,
+"line": 5,
+"text": "dann ist nämlich jene normalmenge selbst die zahl ¤ mit der eigenschaft der oberen grenze,",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.06",
+"name": "IMG_1099_L",
+"li": 6,
+"line": 6,
+"text": "die mengen aus ¤ sind dann ebenfalls normalmengen und ¤ ist diejenige menge, welche",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.07",
+"name": "IMG_1099_L",
+"li": 7,
+"line": 7,
+"text": "aus jenen durch den prozess der vereinigung entsteht, das heisst ein paar ¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.09",
+"name": "IMG_1099_L",
+"li": 9,
+"line": 9,
+"text": "gehört dann und nur dann zu ¤ , wenn es zu einer der in ¤ vorkommenden normalmengen",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.10",
+"name": "IMG_1099_L",
+"li": 10,
+"line": 10,
+"text": "gehört.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.11",
+"name": "IMG_1099_L",
+"li": 11,
+"line": 11,
+"text": "endlich sei noch angegeben, wie sich bei der darstellung der reellen zahlen durch",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.12",
+"name": "IMG_1099_L",
+"li": 12,
+"line": 12,
+"text": "dualbrüche die konstruktion der oberen grenze gestaltet. wir denken uns jede der in der menge ¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.13",
+"name": "IMG_1099_L",
+"li": 13,
+"line": 13,
+"text": "vorkommenden reellen zahlen in den dualbruch entwickelt: ¤ ¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.15",
+"name": "IMG_1099_L",
+"li": 15,
+"line": 15,
+"text": "wo ¤ irgend eine ganze zahl ¤ und ¤ oder ¤ ist ¤ .",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.16",
+"name": "IMG_1099_L",
+"li": 16,
+"line": 16,
+"text": "man bildet nun den dualbruch für die obere grenze ¤ folgendermassen:",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.17",
+"name": "IMG_1099_L",
+"li": 17,
+"line": 17,
+"text": "¤ ist die grösste unter den zahlen ¤ , die in ¤ vorkommt.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.18",
+"name": "IMG_1099_L",
+"li": 18,
+"line": 18,
+"text": "¤ wird gleich ¤ gesetzt, wenn bei allen denjenigen in ¤ vorkommenden dualbrüchen, für die",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.20",
+"name": "IMG_1099_L",
+"li": 20,
+"line": 20,
+"text": "¤ . ¤ ist, ¤ den wert 0 hat,",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.21",
+"name": "IMG_1099_L",
+"li": 21,
+"line": 21,
+"text": "sonst setzen wir ¤ (wie diese definition genauer formal in die form",
+"run": "data/ms1927/N20"
+},
+{
+"id": "18.23",
+"name": "IMG_1099_L",
+"li": 23,
+"line": 23,
+"text": "einer rekursion zu bringen ist werden wir uns später überlegen.)",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.00",
+"name": "IMG_1099_R",
+"li": 0,
+"line": 0,
+"text": "¤.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.01",
+"name": "IMG_1099_R",
+"li": 1,
+"line": 1,
+"text": "der satz von der oberen grenze bildet die grundlage für die existenzsätze der analysis.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.02",
+"name": "IMG_1099_R",
+"li": 2,
+"line": 2,
+"text": "man kann die ausdrückliche anwendung des satzes ¤ vermeiden , das kommt aber dann",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.03",
+"name": "IMG_1099_R",
+"li": 3,
+"line": 3,
+"text": "meist nur darauf hinaus, dass man die zum beweise des satzes erforderlichen überlegungen in dem",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.04",
+"name": "IMG_1099_R",
+"li": 4,
+"line": 4,
+"text": "fall noch einmal anstellt.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.05",
+"name": "IMG_1099_R",
+"li": 5,
+"line": 5,
+"text": "wir haben unsere betrachtung auf die reellen zahlen beschränkt. es macht keine prinzipielle",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.06",
+"name": "IMG_1099_R",
+"li": 6,
+"line": 6,
+"text": "schwierigkeit, auch die negativen und dann auch die komplexen zahlen einzuführen.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.07",
+"name": "IMG_1099_R",
+"li": 7,
+"line": 7,
+"text": "dies geschieht durch die bekannte methode der zurückführung,",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.10",
+"name": "IMG_1099_R",
+"li": 10,
+"line": 10,
+"text": "eine allgemeine reelle zahl wird definiert durch ein paar von positiven reellen zahlen ¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.11",
+"name": "IMG_1099_R",
+"li": 11,
+"line": 11,
+"text": "wie die addition und multiplikation werden folgendermassen erklärt",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.12",
+"name": "IMG_1099_R",
+"li": 12,
+"line": 12,
+"text": "¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.13",
+"name": "IMG_1099_R",
+"li": 13,
+"line": 13,
+"text": "¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.14",
+"name": "IMG_1099_R",
+"li": 14,
+"line": 14,
+"text": "ferner heissen ¤ und ¤ dann und nur dann gleich, wenn ¤ stellt die null",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.15",
+"name": "IMG_1099_R",
+"li": 15,
+"line": 15,
+"text": "¤ ist",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.16",
+"name": "IMG_1099_R",
+"li": 16,
+"line": 16,
+"text": "und ¤ heisst dann und nur dann kleiner als ¤ , ¤ die positive reelle zahl ¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.17",
+"name": "IMG_1099_R",
+"li": 17,
+"line": 17,
+"text": ", und ¤ die zahl ¤ dar.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.18",
+"name": "IMG_1099_R",
+"li": 18,
+"line": 18,
+"text": "wenn ¤ ist.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.20",
+"name": "IMG_1099_R",
+"li": 20,
+"line": 20,
+"text": "¤ ist gleich 0.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.21",
+"name": "IMG_1099_R",
+"li": 21,
+"line": 21,
+"text": "für die komplexen zahlen, welche als paare von allgemeinen reellen zahlen ¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.22",
+"name": "IMG_1099_R",
+"li": 22,
+"line": 22,
+"text": "erklärt werden, lautet bekanntermassen die definition der summe und des produkts: ¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.23",
+"name": "IMG_1099_R",
+"li": 23,
+"line": 23,
+"text": "¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.24",
+"name": "IMG_1099_R",
+"li": 24,
+"line": 24,
+"text": "¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.25",
+"name": "IMG_1099_R",
+"li": 25,
+"line": 25,
+"text": "¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.26",
+"name": "IMG_1099_R",
+"li": 26,
+"line": 26,
+"text": "zwei zahlen ¤ und ¤ heissen gleich dann und nur dann, wenn ¤ gleich ¤ und ¤ gleich ¤ ist:",
+"run": "data/ms1927/N20"
+},
+{
+"id": "19.27",
+"name": "IMG_1099_R",
+"li": 27,
+"line": 27,
+"text": "¤ .",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.00",
+"name": "IMG_1101_L",
+"li": 0,
+"line": 0,
+"text": "menge der zahlen, auf die das prädikat zutrifft, entweder leer, oder es gibt eine zahl",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.02",
+"name": "IMG_1101_L",
+"li": 2,
+"line": 2,
+"text": "von der verlangten eigenschaft. dieses prinzip benutzen wir zb, wenn wir mit hilfe der vollständigen",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.03",
+"name": "IMG_1101_L",
+"li": 3,
+"line": 3,
+"text": "induktion beweisen, dass es in jeder nicht leeren zahlenmenge eine kleinste zahl gibt.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.04",
+"name": "IMG_1101_L",
+"li": 4,
+"line": 4,
+"text": "diese alternative ist ganz selbstverständlich, sofern wir ein system der zahlen zugrunde legen,",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.05",
+"name": "IMG_1101_L",
+"li": 5,
+"line": 5,
+"text": "oder sofern wir wissen, dass die auf irgend eine weise eingeführten zahlen eine bestimmte gesamtheit bilden",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.06",
+"name": "IMG_1101_L",
+"li": 6,
+"line": 6,
+"text": "ohne diese grundlage ist sie aber ein neues prinzip.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.07",
+"name": "IMG_1101_L",
+"li": 7,
+"line": 7,
+"text": "man kann nun versuchen, gegenüber dieser einwendung den",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.09",
+"name": "IMG_1101_L",
+"li": 9,
+"line": 9,
+"text": "auf anschaulich bekannte beispiele von unendlichen aufeinanderfolgen geltend zu machen:",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.10",
+"name": "IMG_1101_L",
+"li": 10,
+"line": 10,
+"text": "solche beispiele wären etwa die unendliche gerade im raume, auf der eine strecke unendlich oft hintereinander von einem",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.11",
+"name": "IMG_1101_L",
+"li": 11,
+"line": 11,
+"text": "punkt abgetragen werden die doch mit allen auf ihr liegenden punkten ein fertiges ganzes bildet;",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.16",
+"name": "IMG_1101_L",
+"li": 16,
+"line": 16,
+"text": "oder die unendlichkeit der aufeinanderfolgenden, die schon in jeder endlichen",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.17",
+"name": "IMG_1101_L",
+"li": 17,
+"line": 17,
+"text": "bewegung enthalten ist (wenn auch hier die aufeinanderfolgenden strecken nicht einander gleich sind)",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.18",
+"name": "IMG_1101_L",
+"li": 18,
+"line": 18,
+"text": "(das bekannte paradoxon von zeno. hälfte der strecke, dann noch ¤ , dann noch ¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "22.19",
+"name": "IMG_1101_L",
+"li": 19,
+"line": 19,
+"text": "usw, die alle wirklich in endlicher zeit durchlaufen werden.) oder die unendliche tonreihe , innerhalb deren sich die oktave unendlich oft wiederholt.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.01",
+"name": "IMG_1101_R",
+"li": 1,
+"line": 1,
+"text": "hierauf ist nun zunächst zu sagen, dass diese beispiele jedenfalls nicht vom physikalischen standpunkt",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.02",
+"name": "IMG_1101_R",
+"li": 2,
+"line": 2,
+"text": "vorgebracht werden können, noch auch von dem der sinnlichen wahrnehmung .",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.03",
+"name": "IMG_1101_R",
+"li": 3,
+"line": 3,
+"text": "die gültigkeit der euklidischen geometrie für die räumlichen anordnungsverhältnisse der wirklichkeit wird",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.04",
+"name": "IMG_1101_R",
+"li": 4,
+"line": 4,
+"text": "in der neueren physik bestritten. auch dass eine bewegung auf einer strecke etwa von der länge 1",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.05",
+"name": "IMG_1101_R",
+"li": 5,
+"line": 5,
+"text": "aus einer aufeinanderfolge von bewegungen auf strecken von den längen ¤, ¤ .",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.06",
+"name": "IMG_1101_R",
+"li": 6,
+"line": 6,
+"text": "besteht, kann vom standpunkt der physik keineswegs als ausgemacht gelten.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.07",
+"name": "IMG_1101_R",
+"li": 7,
+"line": 7,
+"text": "eine solche zerlegung ist eine rein mathematische konstruktion, der in der physikalischen feststellung",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.08",
+"name": "IMG_1101_R",
+"li": 8,
+"line": 8,
+"text": "nur die anfangsglieder entsprechen, und die meinung, dass wir gemäss den anfangsgliedern immer weiter",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.09",
+"name": "IMG_1101_R",
+"li": 9,
+"line": 9,
+"text": "zerlegen können, hat keinerlei physikalische erkenntnisgrundlage",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.10",
+"name": "IMG_1101_R",
+"li": 10,
+"line": 10,
+"text": "und charakteristische es ist gerade eine wesentliche seite der neueren physik , dass man",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.12",
+"name": "IMG_1101_R",
+"li": 12,
+"line": 12,
+"text": "sich überall durch erfahrung und theorie gedrängt, von dem prinzip losmacht, dass, was in",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.13",
+"name": "IMG_1101_R",
+"li": 13,
+"line": 13,
+"text": "den gewöhnlichen grössen verhältnissen stimmt, auch im ganz grossen und im ganz kleinen zutreffen müsse.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.14",
+"name": "IMG_1101_R",
+"li": 14,
+"line": 14,
+"text": "die leugnung dieses prinzips für das grosse bildet den wesentlichen gedanken der allgemeinen relativitätstheorie",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.15",
+"name": "IMG_1101_R",
+"li": 15,
+"line": 15,
+"text": "und die leugnung für das kleine ein wesentliches moment der quantentheorie.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.16",
+"name": "IMG_1101_R",
+"li": 16,
+"line": 16,
+"text": "(diese dinge hat hilbert des näheren in seiner vorlesung über das unendliche ausgeführt.)",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.17",
+"name": "IMG_1101_R",
+"li": 17,
+"line": 17,
+"text": "und die unendliche tonreihe ist physikalisch gewiss nicht zu realisieren, da",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.18",
+"name": "IMG_1101_R",
+"li": 18,
+"line": 18,
+"text": "die schwingungen von einer gewissen frequenz an gar nicht mehr akustisch wirken.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.19",
+"name": "IMG_1101_R",
+"li": 19,
+"line": 19,
+"text": "beruft man sich aber nicht auf die physik und auf die erfahrung, sondern auf die intuitive erfassung - oder um den",
+"run": "data/ms1927/N20"
+},
+{
+"id": "23.20",
+"name": "IMG_1101_R",
+"li": 20,
+"line": 20,
+"text": "kantischen ausdruck zu gebrauchen, auf reine anschauung - oder nach husserl auf die wesenserkenntnis, so",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.00",
+"name": "IMG_1102_L",
+"li": 0,
+"line": 0,
+"text": "¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.03",
+"name": "IMG_1102_L",
+"li": 3,
+"line": 3,
+"text": "ist es auch in dieser instanz zum mindesten sehr fraglich und der diskussion be , dürftig ob zb",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.04",
+"name": "IMG_1102_L",
+"li": 4,
+"line": 4,
+"text": "die unendliche gerade und erst recht",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.05",
+"name": "IMG_1102_L",
+"li": 5,
+"line": 5,
+"text": "die gerade mit einer darauf angebrachten ins unendliche gehenden skala als ein intuitiv erfassbares geometrisches gebilde",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.06",
+"name": "IMG_1102_L",
+"li": 6,
+"line": 6,
+"text": "gelten kann, und ob nicht vielmehr hier auch eine wesentlich gedankliche bildung hinzukommt.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.07",
+"name": "IMG_1102_L",
+"li": 7,
+"line": 7,
+"text": "und dasselbe ist bezüglich der unendlichen tonreihe zu sagen.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.09",
+"name": "IMG_1102_L",
+"li": 9,
+"line": 9,
+"text": "die tonreihe ist insofern ein sehr schönes beispiel, weil hier die form des weitergehens",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.11",
+"name": "IMG_1102_L",
+"li": 11,
+"line": 11,
+"text": "nämlich das fortschreiten um eine oktave uns als eine absolut erkennbare qualität durch das blosse gehör gegeben ist.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.12",
+"name": "IMG_1102_L",
+"li": 12,
+"line": 12,
+"text": "¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.13",
+"name": "IMG_1102_L",
+"li": 13,
+"line": 13,
+"text": "wir erkennen die qualität der oktave in den verschiedensten tonlagen wieder. (darauf beruht ja das transponieren",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.14",
+"name": "IMG_1102_L",
+"li": 14,
+"line": 14,
+"text": "einer melodie.) aber es dürfte doch eine falsche verallgemeinerung sein, wenn wir uns",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.15",
+"name": "IMG_1102_L",
+"li": 15,
+"line": 15,
+"text": "einbilden, dass die oktaven in unbegrenzten höhen noch etwas musikalisches darstellen. es scheint vielmehr in diesem und ähnlichen fällen so zu liegen, dass sich eine speziell qualitative vorstellungsweise (nicht sinnlich gemeint) verbindet mit der vorstellung von der fertigen unendlichen zahlenreihe",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.16",
+"name": "IMG_1102_L",
+"li": 16,
+"line": 16,
+"text": "ferner wäre es methodisch auch sehr befremdend, wenn wir uns für etwas so",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.17",
+"name": "IMG_1102_L",
+"li": 17,
+"line": 17,
+"text": "allgemeines und grundlegendes wie die arithmetik auf das musikalische gehör oder die doch",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.19",
+"name": "IMG_1102_L",
+"li": 19,
+"line": 19,
+"text": "immerhin spezielle raumgeometrische evidenz berufen sollten",
+"run": "data/ms1927/N20"
+},
+{
+"id": "24.20",
+"name": "IMG_1102_L",
+"li": 20,
+"line": 20,
+"text": "hinsichtlich der geometrischen evidenz besteht auch keine einhelligkeit unter den gelehrten.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.00",
+"name": "IMG_1102_R",
+"li": 0,
+"line": 0,
+"text": "25.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.03",
+"name": "IMG_1102_R",
+"li": 3,
+"line": 3,
+"text": "und gar die berufung auf die axiomatische geometrie wäre gar zirkelhaft, weil ja deren widerspruch",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.04",
+"name": "IMG_1102_R",
+"li": 4,
+"line": 4,
+"text": "freiheit auf diejenige der arithmetik zurückgeführt werden, und weil wir ja eben durch unsere betrachtung über die axiomatik",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.05",
+"name": "IMG_1102_R",
+"li": 5,
+"line": 5,
+"text": "hinauskommen sollten.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.07",
+"name": "IMG_1102_R",
+"li": 7,
+"line": 7,
+"text": "wir sehen also, als",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.08",
+"name": "IMG_1102_R",
+"li": 8,
+"line": 8,
+"text": "dass es eine eigentliche und keineswegs selbstverständliche voraussetzung bedeutet, wenn wir die unbegrenzte",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.09",
+"name": "IMG_1102_R",
+"li": 9,
+"line": 9,
+"text": "folge der zahlzeichen 1, 11, .. als eine abgeschlossene gesamtheit behandeln.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.10",
+"name": "IMG_1102_R",
+"li": 10,
+"line": 10,
+"text": "durch diese annahme kommen wir im wesentlichen auf den axiomatischen standpunkt zurück.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.11",
+"name": "IMG_1102_R",
+"li": 11,
+"line": 11,
+"text": "ähnlich wie bei den ganzen zahlen ergeht es uns bei den reellen zahlen. hier scheint sich",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.12",
+"name": "IMG_1102_R",
+"li": 12,
+"line": 12,
+"text": "auch von selbst die methode zur elimination der axiomatischen annahmen zu bieten.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.13",
+"name": "IMG_1102_R",
+"li": 13,
+"line": 13,
+"text": "nämlich die reellen zahlen lassen sich ja darstellen durch die normalmengen, und die axiome der reellen",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.14",
+"name": "IMG_1102_R",
+"li": 14,
+"line": 14,
+"text": "zahl hatten wir ja so gewonnen, dass wir zunächst direkt die addition und multiplikation für die normalmengen",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.15",
+"name": "IMG_1102_R",
+"li": 15,
+"line": 15,
+"text": "definierten und dann fanden, dass für diese operationen die axiome gelten.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.16",
+"name": "IMG_1102_R",
+"li": 16,
+"line": 16,
+"text": "die normalmengen waren bestimmte mengen von zahlenpaaren,",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.17",
+"name": "IMG_1102_R",
+"li": 17,
+"line": 17,
+"text": "mit ¤ eigenschaften. nehmen wir diese als die reellen zahlen, so brauchen wir also nicht",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.18",
+"name": "IMG_1102_R",
+"li": 18,
+"line": 18,
+"text": "die axiome. zu s. 25. statt der normalmengen können wir auch die dualbrüche nehmen, für welche ja das rechenverfahren der addition und multiplikation bekannt ist. beschränken wir uns auf die reellen zahlen ¤ , so steht in der dualbruchentwicklung vor dem komma stets 0. den dualbrüchen entsprechen dann umkehrbar eindeutig die unendlichen teilmengen von der menge der ganzen zahlen. nämlich je nachdem an der ¤ stelle 1 oder 0 steht, wird ¤ in die menge aufgenommen oder weggelassen. (die ausschaltung der periode null ist gleichbedeutend mit der ausschaltung der endlichen teilmengen.) dabei entsteht aber eine ähnliche schwierigkeit wie vorhin.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "25.19",
+"name": "IMG_1102_R",
+"li": 19,
+"line": 19,
+"text": "¤ auf r. ¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.00",
+"name": "IMG_1103_L",
+"li": 0,
+"line": 0,
+"text": "26.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.01",
+"name": "IMG_1103_L",
+"li": 1,
+"line": 1,
+"text": "nämlich wie waren wir denn ursprünglich zu den normalmengen gelangt? wir",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.03",
+"name": "IMG_1103_L",
+"li": 3,
+"line": 3,
+"text": "aus vom system der grössen und fanden, dass jede grösse (bei zugrundelegung einer einheit) eine normalmenge",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.04",
+"name": "IMG_1103_L",
+"li": 4,
+"line": 4,
+"text": "bestimmt, und dass es auch soll keine anderen normalmengen geben kann, als solche die durch eine",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.05",
+"name": "IMG_1103_L",
+"li": 5,
+"line": 5,
+"text": "grösse bestimmt sind.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.07",
+"name": "IMG_1103_L",
+"li": 7,
+"line": 7,
+"text": "damit hatten wir eine präzise zuordnung jede grösse ¤ entspricht die bedingung",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.08",
+"name": "IMG_1103_L",
+"li": 8,
+"line": 8,
+"text": "¤ , wodurch die normalmenge",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.09",
+"name": "IMG_1103_L",
+"li": 9,
+"line": 9,
+"text": "der dieser bedingung genügenden zahlenpaare ¤ bestimmt war. und in dieser form liess sich jede",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.10",
+"name": "IMG_1103_L",
+"li": 10,
+"line": 10,
+"text": "normalmenge darstellen.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.11",
+"name": "IMG_1103_L",
+"li": 11,
+"line": 11,
+"text": "jetzt, wo wir uns von dem system der grössen unabhängig machen wollen, müssen wir",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.12",
+"name": "IMG_1103_L",
+"li": 12,
+"line": 12,
+"text": "nun ganz allgemein von irgend einer normalmenge sprechen, bzw einer einteilung",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.13",
+"name": "IMG_1103_L",
+"li": 13,
+"line": 13,
+"text": "aller zahlenpaare in kleinere und grössere sprechen. nämlich der auch dualbruch oder zahlenmenge, bzw einteilung wir müssen uns also den inbegriff aller",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.14",
+"name": "IMG_1103_L",
+"li": 14,
+"line": 14,
+"text": "solcher einteilungen als etwas vollkommen klares und bestimmtes denken.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.15",
+"name": "IMG_1103_L",
+"li": 15,
+"line": 15,
+"text": "dies bedeutet, dass wir die geschlossenheit der zahlenreihe in noch stärkerem masse",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.16",
+"name": "IMG_1103_L",
+"li": 16,
+"line": 16,
+"text": "als vordem voraussetzen. nämlich vorher brauchten wir die zahlenreihe nur als irgend ein system",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.17",
+"name": "IMG_1103_L",
+"li": 17,
+"line": 17,
+"text": "von mathematischen dingen; jetzt brauchen wir die zahlenreihe ¤ selbst als ein mathematisches",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.18",
+"name": "IMG_1103_L",
+"li": 18,
+"line": 18,
+"text": "ding, das sich zerlegen lässt; nämlich so wie die zerlegungen einer endlichen punktreihe",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.19",
+"name": "IMG_1103_L",
+"li": 19,
+"line": 19,
+"text": "selbst mathematische objekte sind, so nehmen wir jetzt jede zerlegung",
+"run": "data/ms1927/N20"
+},
+{
+"id": "26.20",
+"name": "IMG_1103_L",
+"li": 20,
+"line": 20,
+"text": "¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.00",
+"name": "IMG_1103_R",
+"li": 0,
+"line": 0,
+"text": "27.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.01",
+"name": "IMG_1103_R",
+"li": 1,
+"line": 1,
+"text": "der zahlenreihe in zwei teilmengen als ein mathematisches ding.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.02",
+"name": "IMG_1103_R",
+"li": 2,
+"line": 2,
+"text": "wir haben hier also das postulat: die teilmengen der zahlenmenge können als ein",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.03",
+"name": "IMG_1103_R",
+"li": 3,
+"line": 3,
+"text": "system von mathematischen dingen behandelt werden .",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.04",
+"name": "IMG_1103_R",
+"li": 4,
+"line": 4,
+"text": "nun kann man versuchen, diese voraussetzung näher zu motivieren. man kann nämlich sagen,",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.05",
+"name": "IMG_1103_R",
+"li": 5,
+"line": 5,
+"text": "jede teilmenge der zahlenreihe wird doch durch eine mathematische bedingung charakterisiert.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.06",
+"name": "IMG_1103_R",
+"li": 6,
+"line": 6,
+"text": "das wird noch deutlicher, wenn wir die teilmenge durch den dualbruch ersetzen.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.07",
+"name": "IMG_1103_R",
+"li": 7,
+"line": 7,
+"text": "jeder solche dualbruch hat ein mathematisches gesetz nach dem er verläuft, das gesetz der funktion.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.09",
+"name": "IMG_1103_R",
+"li": 9,
+"line": 9,
+"text": "welche 0 oder 1 ist.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.10",
+"name": "IMG_1103_R",
+"li": 10,
+"line": 10,
+"text": "jedes solche gesetz ist aber ein endliches mathematisches gebilde.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.11",
+"name": "IMG_1103_R",
+"li": 11,
+"line": 11,
+"text": "nun kommen wir aber bei dieser auffassung in schwierigkeit , wenn wir ein",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.12",
+"name": "IMG_1103_R",
+"li": 12,
+"line": 12,
+"text": "zusehen, wie in der analysis die gesetze gebildet werden, insbesondere, wenn wir den satz von der",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.13",
+"name": "IMG_1103_R",
+"li": 13,
+"line": 13,
+"text": "oberen grenze beweisen sollen. dies geschieht ja durch die bildung der vereinigungs menge.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.16",
+"name": "IMG_1103_R",
+"li": 16,
+"line": 16,
+"text": "bzw durch da resultierende verfahren für die dualbrüche.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.18",
+"name": "IMG_1103_R",
+"li": 18,
+"line": 18,
+"text": "ist",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.19",
+"name": "IMG_1103_R",
+"li": 19,
+"line": 19,
+"text": "wir haben nicht zunächst zu betrachten, wie denn die menge ¤ der dualbrüche gegeben sein kann.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.20",
+"name": "IMG_1103_R",
+"li": 20,
+"line": 20,
+"text": "zwar wieder durch eine mathematische bedingung ¤ .",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.21",
+"name": "IMG_1103_R",
+"li": 21,
+"line": 21,
+"text": "wie bestimmt sich nun ¤? ¤ ist ¤, wenn es unter den dualbrüchen, welche der",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.22",
+"name": "IMG_1103_R",
+"li": 22,
+"line": 22,
+"text": "bedingung ¤ genügen, und für die ¤ , ¤ ist,",
+"run": "data/ms1927/N20"
+},
+{
+"id": "27.23",
+"name": "IMG_1103_R",
+"li": 23,
+"line": 23,
+"text": "einen solchen gibt, für den ¤ ist. statt „dualbruch“ müssen wir nun hier sagen „gesetz eines dualbruchs“.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.00",
+"name": "IMG_1104_L",
+"li": 0,
+"line": 0,
+"text": "28.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.01",
+"name": "IMG_1104_L",
+"li": 1,
+"line": 1,
+"text": "in dieser vorschrift kommt nun die bedingung vor, dass es ein gesetz von bestimmter art gibt.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.02",
+"name": "IMG_1104_L",
+"li": 2,
+"line": 2,
+"text": "aber ersichtlich : wenn so die gesamtheit der dualbrüche wir",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.04",
+"name": "IMG_1104_L",
+"li": 4,
+"line": 4,
+"text": "durch die gesetze denken wollen, so dass die aussage oder die bedingung , dass das menge",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.05",
+"name": "IMG_1104_L",
+"li": 5,
+"line": 5,
+"text": "es ein solches gesetz von bestimmten eigenschaften gibt, nicht bestandteil eines dualbruchgesetzes die durch den",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.06",
+"name": "IMG_1104_L",
+"li": 6,
+"line": 6,
+"text": "¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.07",
+"name": "IMG_1104_L",
+"li": 7,
+"line": 7,
+"text": "sein. wir kommen hier auf die verlegenheit, welche weyl als einen ¤ . der",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.09",
+"name": "IMG_1104_L",
+"li": 9,
+"line": 9,
+"text": "analysis bezeichnete, welche übrigens schon vor weyl als schwierigkeit bemerkt worden.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.10",
+"name": "IMG_1104_L",
+"li": 10,
+"line": 10,
+"text": "diese schwierigkeit stellt sich allerdings erst ein, wenn wir mit hilfe des „gesetzes einer sich jedes",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.13",
+"name": "IMG_1104_L",
+"li": 13,
+"line": 13,
+"text": "folge“ uns das obige postulat klar machen wollen. ¤. zu s. 28 nun kann allerdings ein dualbruch auf verschiedene art durch ein gesetz bestimmt sein. und wenn wir eine art der definition als unstatthaft ablehnen, so könnte es doch für den dualbruch eine zulässige definition geben.",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.14",
+"name": "IMG_1104_L",
+"li": 14,
+"line": 14,
+"text": "es ergeht uns da ähnlich wie bei den früheren versuchen der veranschaulichung der muss wir",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.15",
+"name": "IMG_1104_L",
+"li": 15,
+"line": 15,
+"text": "unendlichkeit der zahlenreihe. statt dass wir eine bestätigung gewinnen, wird uns das postulat gerade einteilung",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.16",
+"name": "IMG_1104_L",
+"li": 16,
+"line": 16,
+"text": "erst problematisch und wir werden gerade erst darauf aufmerksam, dass es nicht so selbstverständlich ist. aber hier in dem fall, wo wir die existenz der oberen grenze allgemein beweisen wollen, haben wir kein allgemeines verfahren zur verfügung, durch das wir die unzulässige definition durch eine zulässige ersetzen könnten. sollen",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.18",
+"name": "IMG_1104_L",
+"li": 18,
+"line": 18,
+"text": "muss",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.20",
+"name": "IMG_1104_L",
+"li": 20,
+"line": 20,
+"text": "ein system",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.26",
+"name": "IMG_1104_L",
+"li": 26,
+"line": 26,
+"text": "¤",
+"run": "data/ms1927/N20"
+},
+{
+"id": "28.27",
+"name": "IMG_1104_L",
+"li": 27,
+"line": 27,
+"text": "nämlich der ? dualbruch oder zahlenmenge, bzw einteilung .",
+"run": "data/ms1927/N20"
+}
+]

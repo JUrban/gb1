@@ -1,0 +1,26 @@
+r00	replace	1	86)	85	longhand page number "86" with a curved stroke; not a formula
+r01	formula	12	$\mathfrak{k}$	45	one small letter, crossed and thickened (overwritten), looks like a German k; could be another German letter (z)
+r01	keep	13		75	raised wavy stroke of the length of einen, longer than den in r03
+r01	formula	16	$y(\mathfrak{k})$	50	y, then in brackets the same overwritten letter as at word 12
+r04	keep	4		85	angular sign "<" = aber
+r04	formula	10	$y$	80	small y above the line, put in with a slanting stroke after funktion
+r05	formula	1	$y 0 = \mathfrak{a} \& (n)(y(n') = \mathfrak{b}(y(n), n))$	60	all signs clear except the letter after the first =, (small German a or n) and whether b is German or Latin; second y overwritten
+r06	keep	1		75	the sign for diese, no r or n at its end
+r06	keep	11		85	short raised dash = eine
+r07	formula	9	$\delta(a') = a$	92	delta, (a stroke), = a
+r09	formula	1	$\delta 0 = 0, \delta(a') = a$	92	delta 0 = 0, comma, delta(a stroke) = a
+r10	formula	5	$\delta$	88	single delta, same form as in r09
+r10	formula	8	$\delta(a, b)$	93	delta(a, b)
+r10	formula	11	$a < b$	95	a < b, full stop after it
+r11	insert	after 0	ferner	60	outline left of the row frame (visible in r14_a and r15_a): long down-stroke with a wavy line, before ist; no strike-out
+r11	keep	1-3		80	signs for ist, der, satz as read; the missing beginning is the outline to the left of the frame
+r12	formula	1	$\mathfrak{A} a$	90	label over a brace that spans A a & (c)(c < a -> A c) of r14
+r12	move	1	after r14:1	50	not a line of its own: label on the brace over the formula of r14
+r14	formula	1	$A b \to (E a)\{A a \& (c)(c < a \to \overline{A} c)\}$	85	brackets round the a after the second A are crossed out; last c overwritten; bar mainly over the A; colon before the formula. The boxed lines at the left margin are struck by a zigzag
+r15	move	1-2	after r10:12	92	ringed line together with r16; arrow from the ring to the end of r10
+r16	keep	2		88	outline of beweisen; the governing man kann stands before it in the same ring (r15)
+r16	formula	3	$a \neq b \to a < b \vee b < a$	90	the unequal sign is thickened, with a slanting stroke through it
+r17	formula	2	$(a)(b)(\mathfrak{A} a \& \mathfrak{A} b \to a = b)$	92	underlined; before it a blot, a colon and a deleted letter; end of the formula in r18_a
+r18	formula	1	$(E b) A b \to (E a) \mathfrak{A} a$	92	underlined, after a comma to the right of the formula of r17
+r20	formula	1	$A b \to Sol \mathfrak{A} . (E b) A b \to Sol \mathfrak{A}$	72	all struck out; a deleted sign between the two formulas
+r22	formula	1	$A b \to \mathfrak{A} \varepsilon_a \mathfrak{A} a$	72	struck out; the epsilon partly covered by the line

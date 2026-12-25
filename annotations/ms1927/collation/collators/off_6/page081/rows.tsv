@@ -1,0 +1,26 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤		
+r01	1:2)) 2:der 3:individuen, 4:formalisierung 5:der 6:identität. 7:bisher 8:nur 9:interpretation.		
+r02	1:einführung	word 1 taken as an insertion into r01	
+r03	1:die 2:identität 3:wird 4:formal 5:durch 6:zweierlei 7:charakterisiert		
+r04	1:¤		
+r05	1:¤		
+r06	1:identität 2:wird 3:hier 4:als 5:die 6:universelle 7:ersetzbarkeit 8:charakterisiert.		
+r07	1:insbesondere 2:folgerung:		'insbesondere folgerung': ending, expected: folgerungen | insbesondere folgt (Several consequences follow (symmetry, transitivity).)
+r08	1:¤		
+r09	1:~~¤~~	word 1 taken as struck out	
+r10	1:~~¤~~	word 1 taken as struck out	
+r11	1:¤		
+r12	1:¤ 2:symmetrie.		
+r13	1:¤		
+r14	1:¤ 2:transitivität.		
+r15	1:die 2:reflexivität, 3:symmetrie 4:und 5:transitivität 6:gelten 7:für 8:jede 9:art 10:von 11:übereinstimmung, 12:nicht 13:nur 14:für 15:die 16:völlige		
+r16	1:identität. 2:sie 3:bewirken 4:die 5:ersetzbarkeit 6:nur 7:für 8:solche 9:aussagen, 10:in 11:denen 12:keine		
+r17	1:andere 2:grundrelation 3:als 4:eben 5:die 6:jener 7:übereinstimmung 8:auftritt. 9:(wir 10:werden 11:darauf 12:später 13:noch 14:einmal		
+r18	1:zurückkommen.) 2:¤		
+r19	1:¤		
+r20	1:es 2:sei 3:erwiesen: 4:¤		'erwiesen': word, expected: bewiesen ("bewiesen" is the usual word in this text.)
+r21	1:einzähligkeit 2:des 3:prädikates 4:¤ 5:. 6:(„dasjenige 7:ding, 8:welches 9:die 10:eigenschaft 11:¤ 12:besitzt“		'einzähligkeit': word, expected: einzigkeit | eindeutigkeit | einzahligkeit (Unusual term; the uniqueness condition for "dasjenige, welches" is meant.) || 'besitzt“': missing, expected: ) (The bracket opened before „dasjenige is never closed.)
+r22	1:dann 2:führen 3:wir 4:das 5:symbol 6:ein 7:¤ 8:. 9:für 10:dieses 11:gilt		
+r23	1:¤ 2:. 3:motivierung 4:der 5:schreibweise.	words 2-5 taken as an insertion into r22	
+r24	1:¤		

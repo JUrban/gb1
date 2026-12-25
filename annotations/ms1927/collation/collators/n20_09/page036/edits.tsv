@@ -1,0 +1,41 @@
+r01	formula	9	$B$	93	Latin B
+r02	formula	7	$B$	93	Latin B, before the closing quotation mark
+r07	formula	10	$\dots$	88	three dots after the bracket line
+r07	insert	after 11	allgemein	75	written small below the line under a rule whose hook leads up to the cancelled sign after "und"; its second part is like the start of "gemeinsam" on page 33 r15
+r07	formula	12	$(n+1)$	95	(n+1) followed by a hyphen
+r10	keep	7		80	sign as in r13 word 4
+r11	move	1	after r10:7	85	stands on the line of r10 directly after "heisst"
+r12	move	1	after r10:6	85	stands below the cancelled sign before "heisst"; brace leads there
+r12	insert	after 1	prädikat	88	long outline directly right of the frame, below the cancelled sign; like "prädikat" in r13
+r13	formula	3	$P$	92	Latin script P written above the line, tied in before "heisst"
+r13	formula	10	$x$	93	x between "ding" and "gibt"
+r14	formula	1	$P$	92	Latin script P
+r14	formula	3	$y$	92	y above a cancelled x
+r14	formula	10	$y$	93	y
+r14	formula	15	$x$	93	x
+r15	formula	4	$Q$	85	script Q with inner loop, paired with P
+r15	formula	11	$P$	92	script P
+r16	formula	5	$x$	92	x
+r16	formula	9	$Q$	85	script Q
+r16	formula	12	$P$	92	script P, after a cancelled sign
+r16	formula	15	$y$	92	y
+r17	formula	4	$y$	92	y after a cancelled x
+r17	formula	6	$x$	92	x
+r17	formula	11	$Q$	85	script Q
+r17	formula	13	$y$	92	y
+r17	keep	9-10		88	both signs, "und" and "wenn", stand on the paper
+r19	formula	6	$F(m,n)$	94	F in the manner of the F of "Frege", then (m,n)
+r19	formula	7	$n$	92	n after the opening quotation mark
+r19	formula	10	$m$	92	m with three arches before the closing quotation mark
+r20	formula	4	$m,n$	93	m,n after a long cancelled passage
+r20	replace	10	prädikate	75	no full stop after the last outline of the row
+r21	formula	1	$P$	90	script P
+r21	formula	3	$Q$	85	script Q
+r21	keep	8		50	short outline; "eben" and "oben" not to be told apart with certainty
+r22	struck	7-8		93	the strike-out line begins at the n after the colon and runs through to the end of the row
+r22	formula	7	$n$	90	n, struck out
+r22	formula	11	$m$	90	m, struck out
+r23	move	1-2	after r22:5	85	rule and brace lead to the place between "daraus" and "definieren", where a word is cancelled
+r24	formula	1	$m$	93	m with three arches
+r24	formula	5	$n$	93	n with two arches
+r24	keep	6		72	different outline from the struck last word of r22 ("beginnenden"): starts with a flat wave, no b/g stroke

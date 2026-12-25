@@ -1,0 +1,22 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤		
+r01	1:einer	word 1 taken as an insertion into r02	
+r02	1:die 2:deutung 3:des 4:existential 5:und 6:des 7:allgemeinen 8:urteils 9:¤ 10:ist 11:bei.		'bei. einer': surplus (Full stop inside the phrase; stray mark or lost sign.)
+r03	1:endlichen 2:gesamtheit 3:(zb 4:von 5:zahlen) 6:für 7:den 8:finiten 9:standpunkt 10:dieselbe 11:wie 12:für 13:den 14:transfiniten.		
+r04	(nothing read)		
+r05	1:die 2:behauptung, 3:dass 4:alle 5:zahlen 6:von 7:1 8:bis 9:100 10:eine 11:gewisse 12:~~¤~~ 13:eigenschaft 14:haben 15:ist 16:gleichbedeutend 17:damit	word 12 taken as struck out	
+r06	1:dass 2:wir 3:sagen 4:1 5:hat 6:die 7:eigenschaft 8:und 9:¤ 10:hat 11:die 12:eigenschaft 13:und 14:. 15:und 16:¤ 17:hat 18:die 19:eigenschaft 20:.		
+r07	1:dass 2:es 3:unter 4:jenen 5:zahlen 6:eine 7:von 8:der 9:eigenschaft 10:¤ 11:gibt, 12:besagt, 13:dass 14:von 15:den 16:zahlen 17:1, 18:2 19:¤		
+r08	1:mindestens 2:eine 3:die 4:eigenschaft 5:hat 6:( 7:¤ 8:oder 9:¤ 10:oder 11:¤ 12:oder 13:¤ 14:hat 15:die 16:eigenschaft 17:) 18:.		
+r09	1:es 2:gilt 3:dabei 4:die 5:alternative, 6:dass 7:eine 8:eigenschaft 9:entweder 10:auf 11:alle 12:zahlen 13:zutrifft 14:oder 15:dass 16:es 17:eine		
+r10	1:zahl 2:gibt 3:auf 4:die 5:sie 6:nicht 7:zutrifft; 8:ebenso 9:die 10:alternative, 11:dass 12:es 13:entweder 14:eine 15:zahl 16:der 17:eigenschaft 18:¤ 19:gibt, 20:oder 21:dass		
+r11	1:alle 2:zahlen 3:die 4:gegenteilige 5:eigenschaft 6:haben.		
+r12	1:diese 2:deutung 3:bleibt 4:vom 5:transfiniten 6:standpunkt 7:(cum 8:grano 9:salis) 10:erhalten,		'standpunkt ^ (cum': missing, expected: standpunkt auch für unendliche gesamtheiten (The argument passes to infinite totalities here, but the text never says so.)
+r13	1:insbesondere 2:bleibt 3:hier 4:die 5:alternative 6:auf 7:recht.		'auf recht': split, expected: aufrecht (One word: the alternative remains upheld.)
+r14	1:vom 2:finiten 3:standpunkt 4:ist 5:diese 6:deutung 7:nicht 8:mehr 9:möglich, 10:weil 11:ja 12:die 13:gesamtheit 14:aller 15:zahlen 16:mehr 17:nicht 18:als		'mehr nicht als': order, expected: nicht mehr als | nicht als | ja nicht als (Word order impossible; 'mehr' may be a doublet of 'nicht mehr' earlier in the row.)
+r15	1:etwas 2:fertiges 3:gedacht 4:werden. 5:und 6:dasselbe 7:gilt 8:erst 9:recht, 10:wenn 11:von 12:reellen 13:zahlen 14:die 15:rede 16:ist.		'werden. ^ und': missing, expected: gedacht werden kann | gedacht werden darf | gedacht wird (The causal clause has no finite verb.)
+r16	1:~~¤~~ 2:~~mögliche~~ 3:~~schlüsse:~~ 4:~~¤~~ 5:~~von~~ 6:~~der~~ 7:~~existenz~~ 8:~~eines~~	words 1-8 taken as struck out	
+r17	1:~~dinges~~ 2:~~mit~~ 3:~~der~~ 4:~~eigenschaft~~ 5:~~¤~~ 6:~~auf~~ 7:~~die~~ 8:~~ungültigkeit~~ 9:~~der~~ 10:~~unmöglichkeit~~ 11:~~von~~ 12:~~¤~~	words 1-12 taken as struck out	
+r18	1:~~¤~~ 2:~~.~~ 3:~~von~~ 4:~~der~~ 5:~~unmöglichkeit~~ 6:~~d.h.~~ 7:~~auf~~ 8:~~die~~ 9:~~möglichkeit~~ 10:~~von~~ 11:~~¤~~ 12:~~,~~	words 1-12 taken as struck out	
+r19	1:~~allgemeingültigkeit~~ 2:~~auf~~ 3:~~die~~ 4:~~nicht-existenz~~ 5:~~eines~~ 6:~~dinges~~ 7:~~mit~~ 8:~~der~~	words 1-8 taken as struck out	
+r20	1:~~eigenschaft~~ 2:~~nicht~~ 3:~~¤~~ 4:~~.~~	words 1-4 taken as struck out	

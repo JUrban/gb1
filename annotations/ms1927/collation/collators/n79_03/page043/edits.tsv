@@ -1,0 +1,11 @@
+r01	replace	10	?	20	small figure-8 sign; the same shape stands for another word in r18, so the word is doubtful
+r02	keep	6		65	outline differs from the one in r03 word 13; nothing at the ink against the reading
+r03	formula	4	$\mathfrak{E}$	60	single German-hand capital: hook at top, E-like body, closed loop hanging below; letter not on the notation sheets
+r03	formula	8	$\mathfrak{E}$	60	same letter as at word 4
+r09	keep	2-3		75	two outlines: z with r-hook, then bz... with the -ung stroke; agrees with the reading
+r10	formula	1	$\frac{df(x,y)}{dt} = \frac{\partial f}{\partial x} \frac{dx}{dt} + \frac{\partial f}{\partial y} \frac{dy}{dt}$	96	longhand formula, clear
+r10	keep	5-6		85	underlined together with word 4; exactly two outlines after the slanted stroke, no further word
+r11	formula	2	$df = \frac{\partial f}{\partial x} dx + \frac{\partial f}{\partial y} dy$	96	longhand formula, clear
+r17	formula	2	$x$	95	longhand x after the lower quotation marks
+r19	replace	1	„rot“	80	the opening quotation marks stand in the margin (cut out as frame r20)
+r21	keep	3-5		85	three separate signs: c-shape, e-shape, looped sign; all have ink

@@ -1,0 +1,27 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	(nothing read)		
+r02	1:bei 2:unserem 3:verfahren 4:wird 5:jetzt 6:der 7:erste 8:und 9:zweite 10:schritt 11:ebenso 12:wie 13:vor 14:dem 15:ausgeführt.		'vor dem': split, expected: vordem | vorher (Adverb "earlier"; "vor dem" lacks a noun.)
+r03	1:die 2:wegschaffung 3:von 4:¤ 5:geschieht 6:nicht 7:mehr 8:restlos, 9:sondern 10:nur 11:wo 12:ein 13:innerstes		
+r04	1:¤ 2:~~steht,~~	word 2 taken as struck out	
+r05	1:(und 2:¤ 3:ein 4:zahlzeichen 5:ist, 6:wird 7:statt 8:¤ 9:geschrieben 10:¤.		'(und': word, expected: wo | wenn | nur (Bracket never closes and the clause is joined loosely to "wo ein innerstes ¤".)
+r06	1:nach 2:diesem 3:prozess 4:besteht 5:die 6:figur 7:zwar 8:nicht 9:nur 10:aus 11:numerischen 12:formeln, 13:wohl 14:aber 15:aus 16:lauter 17:richtigen 18:formeln.		
+r07	1:die 2:end	words 1-2 taken as an insertion into r08	'end formel': split, expected: endformel (One word everywhere else.)
+r08	1:formel 2:wieder 3:richtig 4:sein.		
+r09	1:für 2:die 3:zahlentheorie	words 1-3 taken as an insertion into r10	
+r10	1:nämlich 2:die 3:ausgangsformeln 4:sind 5:richtige 6:formeln 7:und 8:daher 9:muss 10:auch 11:im 12:folgenden 13:soll 14:nach 15:der 16:ersten 17:art 18:verfahren 19:werden.	words 1-10 taken as an insertion into r08	
+r11	1:hinzufügungen: 2:¤ 3:“ 4:usw. 5:¤) 6:schema 7:der 8:rekursion.		'hinzufügungen': ending, expected: hinzufügung ("hinzufügung von" elsewhere.)
+r12	1:dieses 2:beides 3:ist 4:beim 5:dritten 6:schritt 7:zu 8:berücksichtigen. 9:die 10:eingeführten 11:funktionszeichen 12:werden		'dieses beides': word, expected: dies beides | diese beiden (Slightly unusual form.)
+r13	1:ebenso 2:wie 3:¤ 4:weggeschafft. 5:notwendigkeit 6:der 7:reihenfolge.		
+r14	1:man 2:habe 3:schon 4:für 5:alle 6:vor 7:¤ 8:kommenden 9:funktionen 10:das 11:verfahren 12:um 13:sie		'das verfahren': word, expected: ein verfahren (A procedure is introduced here for the first time.)
+r15	1:weg 2:zu 3:schaffen. 4:betrachten 5:wir 6:nun 7:die 8:innersten 9:¤ 10:deren 11:argumente 12:sind		'weg zu schaffen': split, expected: wegzuschaffen (One word.)
+r16	1:nach 2:anwendung 3:des 4:als 5:bekannt 6:vorausgesetzten 7:verfahrens 8:bereits 9:zahlzeichen. 10:dem 11:gemäss 12:können 13:die 14:innersten		
+r17	1:¤ 2:weggeschafft 3:werden. 4:die 5:maximalzahl 6:der 7:in 8:einander 9:schachtelungen 10:von 11:¤ 12:ist 13:also 14:verringert 15:usw.		'in einander schachtelungen': split, expected: ineinanderschachtelungen (One noun.)
+r18	1:bilden 2:den 3:stammbaum	words 1-3 taken as an insertion into r19	
+r19	1:nun 2:noch 3:induktionsschema. 4:wir 5:gehen 6:wieder 7:von 8:der 9:endformel 10:rückwärts 11:und 12:führen		'noch ^ induktionsschema': missing, expected: noch das induktionsschema (Article missing; compare 92.19.) || 'rückwärts ^ bilden': missing, expected: rückwärts, bilden | rückwärts und bilden (Two verbs meet without a comma.)
+r20	1:¤		
+r21	1:die 2:beiden 3:weiteren 4:schritte 5:bis 6:zu 7:einer 8:ersten 9:endformel 10:des 11:induktionsschemas		'ersten endformel': word, expected: untersten | obersten | letzten (Going backwards one meets the lowest end formula of a schema; compare "untersten formeln" 91.18.)
+r22	1:¤	word 1 taken as an insertion into r24	
+r23	1:¤	word 1 taken as an insertion into r24	
+r24	1:aus. 2:dann 3:haben 4:wir 5:¤ 6:statt 7:dessen 8:setzen 9:wir 10:¤ 11:bis 12:¤		
+r25	1:für 2:alle 3:beschreiben		'für alle': word, expected: formeln | figuren | fäden (Fragment without sense.) || 'beschreiben': word, expected: schreiben | hinschreiben | bestehen (Object and main clause are missing.)

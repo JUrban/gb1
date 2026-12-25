@@ -1,0 +1,28 @@
+r00	keep	7		55	descending sign for 'zu' stands free of the strike-out, which starts just right of it (followed by a second small blotted sign); possibly a leftover of the deletion
+r01	keep	1-2		88	only 1 , 11 on the paper; no further numeral and no dots
+r03	formula	2	$a+b$	95	clear
+r03	formula	10	$b$	95	clear
+r03	formula	12	$a$	95	clear
+r04	formula	12	$b$	95	clear
+r04	formula	18	$a$	95	clear
+r06	formula	5	$a+b$	95	clear
+r07	formula	1	$a, b$	60	in the struck passage: a, b after the struck 'zwei zahlzeichen' and before 'entweder'
+r08	formula	3	$a = b+c$	55	in the struck passage, second line: a = b+c before the last word 'ist'
+r09	formula	1	$a \cdot b$	95	a, dot, b
+r09	formula	11	$b$	95	clear
+r10	formula	1	$a$	95	clear
+r11	formula	6	$a \cdot b$	95	a, dot, b: one formula
+r11	delete	7-8		92	the full stop is the product dot and the second mark is the b of the same formula
+r11	new	after r11:11	~~man erkennt dann direkt~~	50	unframed line between r11 and r12, struck out with a heavy line that runs on as the arrow in front of r12; outlines like r06 and r12
+r12	formula	9	$a+(b+c) = (a+b)+c$	95	clear
+r13	formula	4	$b+c$	95	clear
+r13	formula	6	$a$	95	clear
+r14	formula	1	$c$	92	single longhand c
+r14	formula	3	$a+b$	95	clear
+r15	formula	2	$a(b+c) = a \cdot b + a \cdot c$	95	clear; no dot before the first bracket
+r15	delete	3-4		92	the full stop is a product dot, the second mark the rest of the same formula
+r16	struck	7		70	small descending sign with cross strokes over it, blotted out like the other cancelled signs on the page; not a formula
+r17	formula	1	$a \cdot (b \cdot c) = (a \cdot b) \cdot c$	95	clear
+r17	delete	2-3		92	the full stop is a product dot, the second mark the rest of the same formula
+r19	struck	11		70	two parallel strike-out lines start at this outline and run to the end of the row over two or three outlines
+r19	insert	after 11	?	50	small outline below the struck words, tied by a short vertical stroke, not struck out

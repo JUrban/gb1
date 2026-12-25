@@ -1,0 +1,27 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:33.		
+r01	1:während 2:dedekind 3:die 4:zahl 5:als 6:ordinalzahl 7:einführt, 8:geht 9:frege 10:direkt 11:auf 12:die 13:kardinalzahl 14:aus.		
+r02	1:er 2:untersucht 3:genauer 4:die 5:frage 6:nach 7:dem 8:sinn 9:des 10:zahlbegriffes. 11:nach 12:einer 13:sehr 14:eingehenden		
+r03	1:erörterung, 2:in 3:der 4:er 5:sich 6:insbesondere 7:polemisch 8:mit 9:allerlei 10:anderen 11:auffassungen 12:auseinandersetzt, 13:kommt 14:er		
+r04	1:zu 2:folgenden 3:ergebnissen: 4:die 5:anzahl 6:kommt 7:als 8:prädikat 9:einem 10:begriff 11:zu. 12:das 13:heisst 14:dasjenige,		
+r05	1:was 2:eine 3:anzahl 4:hat, 5:ist 6:genau 7:genommen 8:ein 9:begriff, 10:nämlich 11:der 12:definierende 13:begriff 14:für 15:eine 16:gesamtheit.		'gesamtheit. .': surplus (A doubled full stop marks the seam of an insertion.) || 'begriff ^ sein': missing, expected: bestimmt | definiert | gegeben ("auf mannigfache art durch einen begriff sein kann" lacks the participle.)
+r06	(nothing read)		
+r07	1:ferner 2:hat 3:es 4:keine 5:unmittelbare		
+r08	1:bedeutung, 2:dass 3:ein 4:begriff 5:eine 6:bestimmte 7:anzahl 8:hat, 9:sondern		
+r09	1:unmittelbar 2:sinnvoll 3:ist 4:nur 5:die 6:aussage, 7:dass 8:zwei 9:begriffe 10:dieselbe 11:anzahl 12:besitzen, 13:das 14:heisst 15:die 16:behauptung		
+r10	1:der 2:gleichzähligkeit 3:zweier 4:begriffe. 5:die 6:gleichzähligkeit 7:zweier 8:begriffe 9:besteht 10:in 11:der 12:möglichkeit 13:die 14:durch 15:sie		
+r11	1:cantor,		'cantor,': order, expected: (marginal note, belongs to "äquivalenz") (The name breaks into "die durch sie definierten mengen"; it is a note to "äquivalenz" or "gleichzähligkeit".)
+r12	1:definierten 2:mengen 3:umkehrbar 4:eindeutig 5:abzubilden, 6:das 7:heisst 8:in 9:der 10:„äquivalenz“ 11:der 12:mengen.		
+r13	1:auf 2:einander	words 1-2 taken as an insertion into r12	
+r14	1:wir 2:sagen 3:von 4:den 5:gleichzähligen 6:begriffen, 7:dass 8:ihnen 9:dieselbe 10:anzahl 11:zukommt. 12:(methode 13:der 14:„definition 15:durch 16:abstraktion.“)		
+r15	1:die 2:anzahl 3:die 4:einem 5:begriffe 6:zukommt 7:ist 8:also 9:diejenige 10:eigenschaft, 11:welche 12:alle 13:begriffe 14:von 15:dieser 16:anzahl 17:gemeinsam		'alle begriffe': ending, expected: allen begriffen (With "gemeinsam ist" the dative is needed.)
+r16	1:ist. 2:wir 3:können 4:daher 5:erklären: 6:die 7:anzahl, 8:welche 9:einem 10:begriffe 11:¤ 12:zukommt 13:ist 14:die 15:eigenschaft 16:der		'ist': word, expected: haben ("welche alle begriffe gemeinsam ist" wants "allen begriffen gemeinsam ist" or "gemeinsam haben".)
+r17	1:gleichzähligkeit 2:mit 3:¤ 4:. 5:nun 6:besteht 7:hier 8:noch 9:ein 10:übelstand. 11:nämlich 12:wir 13:haben 14:hier 15:für 16:ein 17:und 18:dieselbe 19:anzahl		
+r18	1:vielerlei 2:gleichbedeutende 3:prädikate 4:zb 5:die 6:eigenschaft 7:der 8:gleichzähligkeit 9:mit 10:¤ 11:kann 12:dieselbe 13:sein 14:wie 15:die 16:der 17:gleichzähligkeit		'kann dieselbe': word, expected: kann dieselbe | kann gleichbedeutend (Strictly the properties are equivalent, not the same.)
+r19	1:mit 2:¤ 3:(auch 4:noch 5:sind 6:möglich.) 7:um 8:nun 9:etwas 10:eindeutiges 11:für 12:den 13:anzahlbegriff 14:zu 15:nehmen,		'zu nehmen': word, expected: zu nennen | zu bekommen | zu gewinnen ("etwas eindeutiges zu nehmen" is weak; "gewinnen" or "bekommen" is expected.)
+r20	1:andere 2:definitionen	words 1-2 taken as an insertion into r19	'andere definitionen gleichbedeutende': word, expected: andere damit gleichbedeutende | andere durch definitionen gleichbedeutende | anders definierte gleichbedeutende ("andere definitionen gleichbedeutende prädikate" does not parse.)
+r21	1:gleichbedeutende 2:prädikate	words 1-2 taken as an insertion into r19	
+r22	(nothing read)		
+r23	1:. 2:wir 3:müssen 4:hierbei 5:beachten, 6:dass 7:ein 8:begriff 9:eindeutig 10:die 11:gesamtheit 12:der 13:dinge 14:bestimmt, 15:auf 16:welche 17:er 18:zutrifft,	words 1-18 taken as an insertion into r05	
+r24	1:während 2:umgekehrt 3:die 4:gesamtheit 5:(menge) 6:den 7:begriff 8:nicht 9:eindeutig 10:bestimmt, 11:sondern 12:auf 13:mannigfache 14:art 15:durch 16:einen	words 1-16 taken as an insertion into r05	
+r25	1:begriff 2:~~definiert~~ 3:sein 4:kann. 5:zb 6:verschiedene 7:definitionen 8:für 9:das 10:parallelogramm, 11:für 12:die 13:zahl 14:¤ 15:usw.	word 2 taken as struck out; words 1-15 taken as an insertion into r05	

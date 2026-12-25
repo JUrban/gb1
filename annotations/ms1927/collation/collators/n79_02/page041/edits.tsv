@@ -1,0 +1,26 @@
+r01	formula	6	$C$	75	single looped capital C (Latin script, like the C of N5 and of the longhand name in r10) with a point, joined to the ending word that follows; it is an abbreviated name
+r02	formula	5	$\mathfrak{S}$	70	single letter set high, long shaft with a hook and small r-like end, drawn like the first letter of N2; no index seen
+r04	replace	8	dies	35	sign is the short f-like sign without a further ending; it cannot be told from "diese", but there is no loop as in "dieses" of r07; a blotted sign stands before it
+r06	delete	1		95	no writing: only the underline below the words of r05
+r08	struck	5-8		93	the heavy strike-out line runs on without a break through these words as far as the figure 2.
+r09	keep	14-15		80	the two signs after the struck passage are clear, no further outline here; the verb stands in r11
+r10	replace	2	cantorschen	88	name in longhand Latin letters "Cantor" with a shorthand ending
+r10	insert	after 0	bei	60	flat hook above the line, inside the balloon, left of the first word (falls in the frame of r11)
+r10	move	1-4	after r14:11	75	balloon; its lead line comes from under the end of r14 word 11 (foot stroke before the full stop), not from between "sich" and "den"
+r11	valid	1		90	clear outline without a strike-out; only the short blot above and to the left of it is cancelled
+r11	move	5-8	after r10:4	75	inside the same balloon, second line, directly under its first line
+r11	insert	after 8	höhere mächtigkeit	45	two outlines in the second line of the balloon (lower half of frame r10): a short one with flat top, then a long one with loops; reading uncertain, the presence of two outlines is certain
+r11	insert	after 8	hat als die	85	three clear small signs at the end of the second line of the balloon (lower half of frame r10), after the two outlines named before
+r13	move	1-2	after r11:8	75	third line of the balloon; follows the words at the end of its second line (lower half of frame r10)
+r14	keep	12-16		80	the stroke between "sich" and "den" is the end of the balloon line; the words stand in this order on one line
+r16	insert	after 4	ist	20	small thick sign below the line under word 4, perhaps cancelled; after it two struck outlines
+r21	keep	1-2		85	both small signs are clear at the beginning of the row, not struck
+r22	keep	7		60	long f-stroke with a looped middle and end; fits the reading
+r25	keep	1-2		85	only a comma between the two outlines, nothing added above
+r25	keep	9-11		85	only a full stop between the outlines, nothing added above
+r26	struck	7-17		95	one long line from the full stop after word 6 to the end of the row runs through all these words
+r26	insert	after 17	gemäss dem	65	second line of writing in the frame, at the left margin: a short outline ending in a loop, then the small raised sign for "dem"
+r26	insert	after 17	vereinsgesetz	35	second line, third outline: begins like "verein" with a loop for s, then a tall second part; the second part is uncertain
+r26	insert	after 17	müsste	35	second line, fourth outline: small loop with a high up-stroke; could be another short verb
+r26	insert	after 17	dieses	85	second line, fifth outline: same sign as "dieses" in r20, just before the first word of r27
+r27	keep	1		85	the outline is the second half of the word "ehrenmitglied" of r26; the verb looked for stands before it, in the lower line of frame r26

@@ -1,0 +1,23 @@
+r02	replace	15-16	wir haben	68	open c with a small hook at the top, like "wir" in r08/r10, not the closed e-loop of "das"; the next sign (hook to the right) serves for hat and haben alike
+r02	keep	7-8		60	only a small blot follows "stehen", scribbled over; no valid sign for "sie"
+r03	insert	after 13	bloss	45	small outline (b-stroke, bowl, loop) above the line at the row end, with an insertion curve leading in before "scheinbaren"; the outline is certain, the word is not
+r04	replace	2	wäre	20	only a short thick back-slanting tick set high, not the z-like sign that "ist" has later in this row; word unsure
+r05	formula	10	$\frac{\mathfrak{A} \quad \mathfrak{A} \to \mathfrak{B}}{\mathfrak{B}}$	90	three lines: A, below it A -> B, a rule, below it B; German hand
+r06	formula	11	$\frac{\mathfrak{B} \to \mathfrak{C}}{\mathfrak{C}}$	88	B -> C, rule, C, set directly under the B that closes the figure of r05; German hand
+r08	keep	7		55	long thin down-stroke with hook, then e-loop: begins like the f-words, no w at the start
+r12	replace	6	gebrauchen	65	two signs: a short slanted stroke (the prefix ge- as in gewonnen, gesetzt) and a high s-sign; page046 r16 has the s-sign alone for "brauchen"
+r13	valid	2-3		88	the strike-out line ends well before "die"; "logischen" stands above the line with an insertion curve before "schreibweisen", neither is struck
+r14	keep	6		60	a shorthand outline, r-u-s with final loop; the spelling cannot be decided from it
+r15	formula	2	$\&$	92	the sign &, written over something
+r15	formula	3	$A(x) \& B(x)$	95	Latin A and B
+r15	formula	5	$x$	95	small x before "hat"
+r15	formula	10	$A$	95	Latin A
+r15	formula	14	$B$	95	Latin B
+r17	formula	3	$<(x,y) \quad Zw(x,y,z)$	90	two formulas with a wide gap (a faint short dash between them)
+r18	replace	1	„$\vee$“	90	the sign v stands between the quotation marks; the formula struck out before it is not counted
+r18	formula	4	$A(x) \vee B(x)$	95	Latin A and B; a small blot struck out before it
+r19	formula	5	$A, B$	95	Latin A, comma, Latin B
+r19	formula	8	$x$	95	x before "zu"
+r20	formula	1	$\overline{A(x)}$	95	bar over the whole of A(x)
+r20	formula	10	$A(x) \to B(x)$	95	Latin A and B
+r20	keep	5-6		50	"für das" joined, then the same outline (sch-stroke with closed ring) as in "schlussfigur" r04; no further ending

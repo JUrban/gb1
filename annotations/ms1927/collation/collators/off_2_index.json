@@ -1,0 +1,18 @@
+[
+ {
+  "pid": "page014",
+  "name": "IMG_1097_L",
+  "number": 14,
+  "rows": 31,
+  "doubts": 6,
+  "run": "C10_TL2"
+ },
+ {
+  "pid": "page015",
+  "name": "IMG_1097_R",
+  "number": 15,
+  "rows": 20,
+  "doubts": 3,
+  "run": "C10_TL2"
+ }
+]

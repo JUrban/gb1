@@ -1,0 +1,41 @@
+r00	replace	1	19.	90	page number "19." in a corner bracket, not a formula
+r02	delete	8		65	between satzes and vermeiden only a small blotted, overwritten sign; no formula, looks like a cancelled start
+r03	insert	after 15	?	70	after "in" and the small raised "dem" stands a further tall sign with a lower loop at the row end (like a long z/g stroke), before "fall"; an abbreviation, not read
+r05	valid	7		85	the horizontal line runs below/through the foot of the word only, like an underline; other struck words on the page are crossed through the middle
+r07	keep	8		80	after the long outline comes the comma, then directly the struck words; no outline for a further noun
+r10	formula	14	$(A, B)$	95	script Latin capitals in brackets
+r11	delete	1		55	only a small hook at the far left margin, set off from the row; not the sign for wie, looks like a paragraph mark or bracket
+r12	formula	1	$(A, B) + (C, D) = (A+C, B+D)$	96	script Latin capitals
+r13	formula	1	$(A, B) \cdot (C, D) = (AC + BD, AD + BC)$	96	script Latin capitals
+r14	formula	3	$(A, B)$	95	script Latin capitals
+r14	formula	5	$(C, D)$	95	script Latin capitals
+r14	formula	12	$(A, A)$	95	first line of the boxed side note, right of the long slanting line
+r14	move	12-15	after r18:3	85	side note right of the slanting dividing line, a text of its own; the main text runs on from "wenn" to r15
+r15	formula	1	$A + D = B + C$	96	main column; the side note beside it has a struck line (A, A+B) die
+r16	formula	2	$(A, B)$	95	script Latin capitals
+r16	formula	10	$(C, D)$	95	script Latin capitals
+r16	formula	12	$(A+B, A)$	94	second valid line of the side note
+r16	formula	17	$B$	92	script B, set slightly low at the end of the line
+r16	move	12-17	after r14:15	85	side note right of the slanting line, continues its first line
+r17	delete	1		70	the comma is the one at the end of the main text of r16, caught again in this frame
+r17	formula	3	$(A, A+B)$	95	side note
+r17	formula	6	$(-B)$	94	bracket, minus, script B, bracket
+r17	move	2-7	after r16:17	85	side note, continues the line above it; "dar" stands under the line
+r18	formula	2	$A + D < B + C$	96	main column
+r20	formula	1	$(A, B) + (B, A)$	95	last line of the upper box; the (A, B) below the dividing line belongs to r21
+r21	replace	5	wenn	65	small sign after the comma has the same form as "wenn" in r14 and r18
+r21	formula	12	$(A, B)$	95	upright capitals; a scribbled-out word follows
+r22	formula	12	$(A, B) = (C+A, C)$	93	first line of the lower boxed side note, script capitals; not part of the main sentence
+r22	move	12	after r19:2	75	boxed note, its line comes round from the upper box; script letters of the real-number part, not the upright ones of the complex part
+r23	formula	1	$+ (C, C+B)$	92	second line of the lower box; the plus stands just left of the frame
+r23	move	1	after r22:12	78	continues the first line of the lower box
+r23	insert	after 1	$= (A) + (-B) = (A) - (B)$	88	third line of the lower box, right of r24, belongs behind (C, C+B)
+r24	formula	1	$(A, B) + (C, D) = (A + C, B + D)$	95	upright capitals; a blotted-out letter before the C
+r25	formula	1	$(A, B) \cdot (C, D) = (AC - BD, AD + BC)$	95	upright capitals
+r26	formula	3	$(A, B)$	95	upright capitals
+r26	formula	5	$(C, D)$	95	upright capitals
+r26	formula	13	$A$	93	equals sign after it cancelled, "gleich" written above
+r26	formula	15	$C$	93	upright C
+r26	formula	17	$B$	93	equals sign after it cancelled, "gleich" written above
+r26	formula	19	$D$	93	upright D
+r27	formula	1	$(A, B) = (A, 0) + (0, 1) \cdot (B, 0) = A + Bi$	93	two blotted-out signs, before (A,0) and before the plus

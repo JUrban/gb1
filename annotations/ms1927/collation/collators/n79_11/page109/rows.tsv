@@ -1,0 +1,31 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤		
+r01	1:während 2:wir 3:elementaren	word 3 taken as an insertion into r02	
+r02	1:nun 2:in 3:der 4:zahlentheorie 5:ganz 6:gut 7:mit 8:dem 9:finiten 10:schliessen 11:auskommen, 12:sind 13:wir 14:in 15:der		
+r03	1:analysis 2:bei 3:der 4:durchführung 5:des 6:finiten 7:standpunktes 8:auf 9:schritt 10:und 11:tritt 12:gehemmt.		
+r04	1:schon 2:die 3:einfachsten 4:unterscheidungen		
+r05	1:können 2:wir 3:dann 4:nicht 5:anwenden; 6:z.b. 7:wenn 8:wir 9:sagen: 10:eine 11:monoton	words 1-11 taken as an insertion into r04	'wir dann': word, expected: wir da | wir darin | wir hier (No condition precedes to which 'dann' could refer.)
+r06	1:wachsende 2:folge 3:von 4:rationalzahlen 5:¤ 6:ist 7:entweder 8:beschränkt 9:oder 10:sie 11:strebt 12:ins 13:unendliche,		
+r07	1:so 2:heisst 3:doch 4:das 5:genauer: 6:entweder 7:gibt 8:es 9:eine 10:zahl 11:¤ 12:(eine 13:grösse 14:¤), 15:so 16:dass 17:alle		
+r08	1:¤ 2:(¤ 3:) 4:sind, 5:oder 6:jede 7:zahl 8:¤ 9:wird 10:von 11:einer 12:gewissen 13:stelle 14:an 15:überschritten.		
+r09	1:diese 2:beiden 3:möglichkeiten 4:sind 5:vom 6:standpunkt 7:der 8:abgeschlossenen 9:gesamtheit 10:der 11:zahlen 12:betrachtet, 13:und 14:es 15:hat		
+r10	1:daher 2:vom 3:finiten 4:standpunkt 5:keinen 6:sinn 7:eine 8:solche 9:alternative 10:aufzustellen. 11:wir 12:können 13:daher 14:auch		
+r11	1:keine 2:allgemeinen 3:konvergenz 4:sätze 5:aufstellen. 6:auch 7:können 8:wir 9:nicht 10:die 11:einteilung 12:der 13:zahlen		
+r12	1:in 2:rationale 3:und 4:irrationale 5:vornehmen.		
+r13	1:nötig	word 1 taken as an insertion into r14	
+r14	1:im 2:einzelnen 3:lassen 4:sich 5:die 6:betrachtungen 7:meist 8:ins 9:finite 10:übersetzen, 11:jedoch 12:sind 13:dabei 14:umformungen 15:.		
+r15	1:beispiel: 2:eulerscher 3:beweis 4:für 5:die 6:existenz 7:unendlich 8:vieler 9:primzahlen: 10:gäbe 11:es 12:nur 13:endlich 14:viele		
+r16	1:primzahlen 2:¤ 3:. 4:¤ 5:, 6:so		'so ^ ¤': missing, expected: so wäre | so hätte man (A verb is needed unless the display carries it.)
+r17	1:¤ 2:¤	words 1-2 taken as an insertion into r18	
+r18	1:¤		
+r19	1:¤	word 1 taken as an insertion into r18	
+r20	1:¤	word 1 taken as an insertion into r21	
+r21	1:¤		
+r22	1:diese 2:reihe 3:müsste 4:daher 5:konvergieren,		
+r23	1:während 2:sie 3:tatsächlich 4:divergiert.		
+r24	1:wir 2:können	words 1-2 taken as an insertion into r25	
+r25	1:nun 2:diesen 3:beweis 4:finit 5:wenden. 6:zunächst 7:können 8:wir 9:die 10:rechnung 11:mit 12:brüchen 13:in 14:der		
+r26	1:früheren 2:weise 3:aus 4:der 5:multiplikation 6:und 7:der 8:grössenvergleichung 9:der 10:zahlen 11:ableiten.		
+r27	1:nun 2:betrachten 3:wir 4:ein 5:produkt 6:¤		
+r28	1:¤		
+r29	1:¤		

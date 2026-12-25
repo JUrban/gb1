@@ -1,0 +1,23 @@
+r01	formula	1	$F$	60	F-like reference mark (slanted stem, two cross strokes) before the underlined heading; a mark of insertion rather than a formula
+r02	replace	1	nämlich	60	outline n-l-b with rising tail, same as the sign for nämlich in sigla.png and on page032 r01 (above the line) and r16; no trace of a longer word
+r03	formula	11	$\mathfrak{P}$	80	looped P crossed at the stem, German manner
+r05	replace	1-2	$111\dots1$	88	three strokes 1, three dots, a last 1; the dots are missing in the reading
+r06	replace	5-6	hierzu zu	55	after "es" one joined outline hier+zu (long loop below), then a separate small crossed stroke, then the outline for wissen
+r07	formula	3	$\mathfrak{P}$	80	same looped P, stem blotted by correction
+r07	keep	7-8		75	between the comma and "auch" only a tiny sign crossed out by hatching, no valid outline for a subject
+r07	formula	15	$1$	78	figure 1, hatched over / crossed by the stem of the insertion caret
+r07	insert	after 15	daraus	40	small outline (e with a blotted hook below) inside a caret above the 1, before entstehende; da + aus is likely, reading uncertain
+r08	formula	2	$\mathfrak{P}$	82	looped P with crossed stem
+r09	formula	1	$\mathfrak{P}$	82	looped P with crossed stem
+r10	formula	16	$\mathfrak{P}$	82	looped P with crossed stem
+r11	keep	8		50	one outline beginning low with a hook and ending in a cross above; no clear evidence for another verb
+r12	keep	2-3		85	two separate signs, so and wie, then auch; a blot after auch is deleted
+r13	insert	after 11	~~?~~	50	one more outline (z-f with tail below the line) after the hatched word, at the end of the row, under the same strike-out line
+r14	insert	after 5	~~?~~	40	small signs above the line (short dash and a hook with long upstroke) over a heavily deleted outline, all in the struck passage
+r15	keep	1-2		75	es, then one short horizontal dash (eine); sei would be a long rising stroke, no further outline
+r17	replace	2	dasjenige	72	e with an added l-stroke, the same outline as dasjenige on page032 r03, not the bare e of das
+r18	keep	2		80	after es only the one looped outline (muss), then gezeigt; no particle
+r18	keep	4		65	gezeigt ends in a long upstroke and is followed directly by comma and dass; no separate sign for werden
+r20	insert	after 4	~~dies geschieht so, dass man zeigt,~~	60	a run of outlines after the full stop, struck by one horizontal line; missing in the reading
+r22	formula	1	$a_1 \ a_{11} \dots a_k$	80	a with index 1, a with index 11 (two strokes), three dots, a with a blotted index k
+r22	formula	5	$b_1 \ b_{11} \dots b_m$	62	b with index 1, b with index 11, faint dots, b with index like m with a tail (n possible)

@@ -1,0 +1,23 @@
+r07	move	1	after r06:1	92	anzahl stands on the line between raised 'den' and 'begriff'; one underline runs under both: anzahl-begriff
+r08	formula	3	$\alpha$ und $\beta$	95	alpha, und-sign, beta written above the heavily struck 'a und b'
+r08	formula	14	$\alpha$	95	alpha (written over another letter), then comma
+r10	formula	1	$\alpha + \alpha + \dots + \alpha$	96	first alpha corrected over another letter; three dots
+r11	formula	7	$\beta$	96	beta with long descender, then full stop
+r18	formula	2	$*$	95	raised asterisk after the 6: 6*)
+r19	formula	4	$\alpha = \beta + \beta + \dots + \beta$	96	clear longhand
+r20	formula	7	$\beta$	96	beta after dass
+r20	formula	9	$\alpha$	96	alpha after durch, before the und-sign
+r22	move	1	after r21:1	85	marginal outline on the line of 'ist m die gliederzahl', beside 'dazu' and followed by a colon
+r21	keep	1		75	small outline 'dazu' at the left margin, separate from the long outline that follows it; two outlines, then colon
+r21	formula	3	$m$	96	longhand m after ist
+r21	formula	10	$\beta$	96	beta after the comma
+r21	formula	13	$m$te	85	longhand m followed by a crossed slanting stroke, the ending -te
+r21	formula	16	$\alpha$	96	alpha at the end of the line
+r22	formula	3	$\alpha$	96	alpha after oder
+r22	formula	6	$m$	95	longhand m; the long slanting stroke after it is -fache
+r22	formula	8	$\beta$	96	beta, full stop
+r22	formula	15	$\beta$	96	beta after grösse
+r22	formula	17	$\frac{\alpha}{m}$	96	alpha over m with fraction bar
+r23	formula	3	$\alpha$	96	alpha after grösse
+r23	formula	5	$m \cdot \beta$	96	m, dot, beta; before it a struck 'beta . m'
+r23	keep	1-2		90	the row begins with the sign for die; no outline for und before it, nor at the end of r22

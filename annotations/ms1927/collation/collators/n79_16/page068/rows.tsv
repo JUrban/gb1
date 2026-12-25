@@ -1,0 +1,24 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:67		
+r01	(nothing read)		
+r02	1:das 2:axiomatisch 3:aufgebaute 4:system 5:der 6:analysis 7:als 8:widerspruchsfrei 9:zu 10:erkennen.		
+r03	1:sehen 2:wir 3:uns 4:nun 5:nach 6:den 7:bisher 8:mit 9:erfolg 10:angewendeten 11:methoden 12:zum 13:beweise 14:von 15:widerspruchsfreiheit		
+r04	1:um, 2:so 3:finden 4:wir, 5:dass 6:diese 7:sämtlich 8:in 9:einer 10:art 11:von 12:aufweisung 13:bestehen.		
+r05	1:nämlich 2:entweder 3:besteht 4:der 5:beweis 6:der 7:widerspruchsfreiheit 8:in 9:einer 10:direkten 11:aufweisung		
+r06	1:oder 2:in 3:einer 4:indirekten, 5:nämlich 6:nach 7:der 8:methode 9:der 10:zurückführung.		
+r07	1:ein 2:beispiel 3:einer 4:direkten 5:aufweisung 6:ist 7:folgendes. 8:wir 9:hatten 10:früher 11:gesehen, 12:dass 13:die		
+r08	1:axiome 2:der 3:zahlentheorie, 4:bei 5:weglassung 6:des 7:axioms 8:dass 9:¤ 10:zur 11:folge 12:hat 13:¤,		
+r09	1:in 2:trivialer 3:weise 4:erfüllt 5:sind, 6:indem 7:wir 8:das 9:system 10:der 11:beiden 12:dinge		
+r10	1:1, 2:2		
+r11	1:nehmen, 2:wo 3:2 4:auf 5:1 6:und 7:¤ 8:auf 9:¤ 10:folgt 11:¤ 12:.		
+r12	1:hier 2:erkennen 3:wir 4:direkt 5:über 6:die 7:existenz 8:eines 9:systems 10:von 11:(zwei) 12:dingen 13:und 14:einer 15:beziehung 16:¤ 17:,		'direkt über die': word, expected: direkt aber die | direkt also die | direkt die ("erkennen" takes a plain accusative; "über" does not parse)
+r13	1:welche 2:alle 3:verlangten 4:eigenschaften 5:haben.		
+r14	1:ein 2:beispiel 3:für 4:die 5:methode 6:der 7:zurückführung 8:haben 9:wir 10:bei 11:der 12:begründung 13:des 14:rechnens 15:mit 16:negativen 17:und		
+r15	1:komplexen 2:zahlen. 3:hier 4:wird 5:das 6:system 7:der 8:positiven 9:reellen 10:zahlen 11:zugrunde 12:gelegt 13:und 14:aus 15:diesen		
+r16	1:konstruktiv 2:ein 3:anderes 4:system 5:abgeleitet		
+r17	1:(zahlen 2:paare, 3:definition 4:von 5:addition 6:und 7:multiplikation, 8:gleichheit.)	words 1-8 taken as an insertion into r16	'gleichheit.) ^ die gesetze': missing, expected: welches | das (the relative pronoun for "erfüllt" (system) is missing between 68.16 and 68.18)
+r18	1:~~das~~ 2:die 3:gesetze 4:der 5:negativen 6:bzw	word 1 taken as struck out	
+r19	1:komplexen 2:zahlen 3:erfüllt. 4:die 5:widerspruchsfreiheit 6:ergibt 7:sich 8:dabei	words 1-8 taken as an insertion into r18	
+r20	1:aus 2:der 3:vorausgesetzten 4:widerspruchsfreiheit 5:des 6:systems 7:der 8:positiven 9:reellen 10:zahlen.		
+r21	1:ein 2:anderes 3:bekanntes 4:beispiel 5:dieser 6:art 7:ist 8:die 9:begründung 10:der 11:widerspruchsfreiheit 12:der 13:geometrischen 14:axiome		
+r22	1:durch 2:die 3:methode 4:der 5:analytischen 6:geometrie.		

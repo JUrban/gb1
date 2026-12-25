@@ -1,0 +1,30 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:natur		'natur': order, expected: naturgemässe (belongs directly before 'gemässe' in 09.02 as one word)
+r01	1:wenden 2:wir 3:uns 4:nun 5:zur 6:analysis. 7:die 8:vom 9:standpunkt 10:der 11:anschauung		
+r02	1:gemässe 2:art, 3:ist 4:hier, 5:zunächst 6:die 7:grössenlehre 8:zu 9:begründen. 10:stetige 11:grössen 12:reihe.		'stetige grössen reihe': order (a loose addition, probably a heading or marginal note)
+r03	1:und 2:eine 3:verknüpfung.		
+r04	1:wir 2:haben 3:hier 4:ein 5:system 6:von 7:dingen, 8:die 9:wir 10:grössen 11:nennen,		
+r05	1:diese 2:kann 3:wieder 4:auf 5:verschiedene 6:art 7:gewählt 8:werden. 9:wir 10:können 11:hier 12:ausgehen 13:von 14:der 15:beziehung		
+r06	1:kleiner, 2:grösser 3:oder 4:wir 5:nehmen 6:die 7:dreigliedrige 8:beziehung 9:¤ 10:, 11:welche 12:wir		
+r07	1:hier 2:tun 3:, 4:wir 5:nehmen		'hier tun': missing, expected: hier tun will | hier tue ('wie ich es hier tun' needs a finite verb) || 'wir nehmen': word (repeats 09.06; perhaps a revised version)
+r08	1:als 2:eine 3:einzige, 4:ungetrennte 5:relation 6:auffassen. 7:oder 8:aber 9:, 10:wie 11:ich 12:es		
+r09	1:eine 2:operation 3:der 4:zusammensetzung 5:der 6:grössen. 7:¤ 8:sei 9:das 10:zeichen 11:dieser 12:zusammensetzung.		
+r10	1:¤		
+r11	1:es 2:gelten 3:dann 4:folgende 5:axiome: 6:1) 7:sind 8:¤ 9:und 10:¤ 11:zwei 12:grössen, 13:so 14:ist 15:¤ 16:wieder 17:eine 18:grösse 19:.		
+r12	1:2) 2:zusammensetzung 3:¤ 4:ist 5:assoziativ 6:und 7:kommutativ.		'zusammensetzung': missing, expected: die zusammensetzung (the article is missing)
+r13	1:3) 2:¤ 3:und 4:¤ 5:sind 6:verschiedene 7:grössen 8:.		
+r14	1:4) 2:sind 3:¤ 4:und 5:¤ 6:verschiedene 7:grössen, 8:so 9:entsteht 10:entweder 11:¤ 12:durch 13:addition		
+r15	(nothing read)		
+r16	1:von 2:¤ 3:und 4:einer 5:gewissen 6:grösse, 7:oder 8:¤ 9:entsteht 10:durch 11:addition 12:von 13:¤ 14:und 15:einer 16:gewissen 17:grösse.		
+r17	1:~~5)~~ 2:~~jede~~ 3:~~grösse~~ 4:~~kann~~ 5:~~aus~~ 6:~~zweien~~ 7:~~zusammengesetzt~~ 8:~~werden.~~	words 1-8 taken as struck out	
+r18	1:definition: 2:liegt 3:der 4:erste 5:fall 6:vor, 7:so 8:sagen 9:wir 10:¤ 11:ist 12:grösser 13:als 14:¤ 15:, 16:bzw 17:¤ 18:kleiner 19:als 20:¤ 21:(umgekehrt 22:im 23:zweiten 24:fall)		
+r19	1:in 2:dieser 3:bezeichnung 4:besagt 5:3) 6:dass 7:¤ 8:niemals 9:¤ 10:ist,		
+r20	1:aus 2:1) 3:und 4:2) 5:folgt, 6:dass 7:wenn 8:¤ 9:und 10:¤ 11:, 12:dann 13:auch 14:¤ 15:ist 16:und 17:durch 18:4) 19:ergibt 20:sich, 21:dass		
+r21	1:von 2:zwei 3:grössen 4:eindeutig 5:immer 6:eine 7:die 8:kleinere 9:und 10:eine 11:die 12:grössere 13:ist. 14:aus 15:1) 16:folgt 17:weiter, 18:dass 19:es 20:zu 21:jeder		
+r22	1:grösse 2:eine 3:grössere 4:gibt, 5:dass 6:es 7:auch 8:immer 9:eine 10:kleinere 11:gibt, 12:besagt 13:5):		
+r23	1:5) 2:jede 3:grösse 4:kann 5:aus 6:zwei 7:grössen 8:zusammengesetzt 9:werden.		
+r24	1:nun 2:noch 3:6. 4:schnitt 5:axiom 6:(von 7:dedekind). 8:zunächst 9:definition: 10:unter 11:einem 12:schnitt 13:soll 14:eine 15:einteilung 16:der 17:grössen		
+r25	1:in 2:kleinere 3:und 4:grössere 5:verstanden 6:werden, 7:das 8:heisst 9:eine 10:einteilung 11:in 12:zwei 13:klassen, 14:bei 15:der 16:jede 17:grösse 18:der 19:ersten 20:klasse		
+r26	1:kleiner 2:ist 3:als 4:jede 5:grösse 6:der 7:zweiten 8:klasse. 9:nun 10:lautet 11:das 12:axiom:		
+r27	1:6) 2:bei 3:jedem 4:schnitt 5:gibt 6:es 7:entweder 8:unter 9:den 10:grössen 11:der 12:ersten 13:klasse 14:eine 15:grösste 16:oder 17:unter 18:denen 19:der 20:zweiten		
+r28	1:klasse 2:eine 3:kleinste, 4:oder, 5:kurz 6:gesagt, 7:jeder 8:schnitt 9:wird 10:durch 11:eine 12:grösse 13:erzeugt.		

@@ -1,0 +1,1514 @@
+[
+{
+"id": "94.00",
+"name": "IMG_1141_L",
+"li": 0,
+"line": 0,
+"text": "98. diese ist entweder ¤ oder sie ist aus einem axiome durch einsetzung entstanden.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.01",
+"name": "IMG_1141_L",
+"li": 1,
+"line": 1,
+"text": "wir zeigen, dass dann jedenfalls die formel",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.02",
+"name": "IMG_1141_L",
+"li": 2,
+"line": 2,
+"text": "¤ ¤ soll eine sonst noch nicht vorkommende variable sein.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.04",
+"name": "IMG_1141_L",
+"li": 4,
+"line": 4,
+"text": "aus ¤ und aus den axiomen beweisbar ist, wobei die einsetzung von ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.05",
+"name": "IMG_1141_L",
+"li": 5,
+"line": 5,
+"text": "vermieden werden, höchstens vorher ¤ zur einsetzung kommt .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.06",
+"name": "IMG_1141_L",
+"li": 6,
+"line": 6,
+"text": "wenn ¤ mit ¤ übereinstimmt ist diese trivial.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.07",
+"name": "IMG_1141_L",
+"li": 7,
+"line": 7,
+"text": "andernfalls geht ¤ durch einsetzung aus einem axiome hervor .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.09",
+"name": "IMG_1141_L",
+"li": 9,
+"line": 9,
+"text": "wir den anwenden schluss ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.11",
+"name": "IMG_1141_L",
+"li": 11,
+"line": 11,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.12",
+"name": "IMG_1141_L",
+"li": 12,
+"line": 12,
+"text": "und hieraus wie vorher gezeigt .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.13",
+"name": "IMG_1141_L",
+"li": 13,
+"line": 13,
+"text": "¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.14",
+"name": "IMG_1141_L",
+"li": 14,
+"line": 14,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.15",
+"name": "IMG_1141_L",
+"li": 15,
+"line": 15,
+"text": "nun schlüsse: 1. ¤. statt dessen haben wir nun",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.16",
+"name": "IMG_1141_L",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.17",
+"name": "IMG_1141_L",
+"li": 17,
+"line": 17,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.18",
+"name": "IMG_1141_L",
+"li": 18,
+"line": 18,
+"text": "und ¤ bekommt man",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.19",
+"name": "IMG_1141_L",
+"li": 19,
+"line": 19,
+"text": "¤ soll nicht in ¤ vorkommen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.21",
+"name": "IMG_1141_L",
+"li": 21,
+"line": 21,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.22",
+"name": "IMG_1141_L",
+"li": 22,
+"line": 22,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.23",
+"name": "IMG_1141_L",
+"li": 23,
+"line": 23,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.24",
+"name": "IMG_1141_L",
+"li": 24,
+"line": 24,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "94.26",
+"name": "IMG_1141_L",
+"li": 26,
+"line": 26,
+"text": "setzen wir hier für ¤ ein ¤ und für ¤ , so bekommen wir, da die voraussetzung erfüllt ist,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.00",
+"name": "IMG_1141_R",
+"li": 0,
+"line": 0,
+"text": "99.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.01",
+"name": "IMG_1141_R",
+"li": 1,
+"line": 1,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.02",
+"name": "IMG_1141_R",
+"li": 2,
+"line": 2,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.03",
+"name": "IMG_1141_R",
+"li": 3,
+"line": 3,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.04",
+"name": "IMG_1141_R",
+"li": 4,
+"line": 4,
+"text": "wir gelangen also zu ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.05",
+"name": "IMG_1141_R",
+"li": 5,
+"line": 5,
+"text": "ebenso gelangt man zu ¤ , wenn ¤ nur in ¤, nicht in ¤ auftritt, und wenn",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.06",
+"name": "IMG_1141_R",
+"li": 6,
+"line": 6,
+"text": "¤ nur in ¤, nicht in ¤ auftritt, so gelangt man zu ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.07",
+"name": "IMG_1141_R",
+"li": 7,
+"line": 7,
+"text": "2. nun induktionsschema",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.08",
+"name": "IMG_1141_R",
+"li": 8,
+"line": 8,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.09",
+"name": "IMG_1141_R",
+"li": 9,
+"line": 9,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.10",
+"name": "IMG_1141_R",
+"li": 10,
+"line": 10,
+"text": "wir haben ¤ ,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.11",
+"name": "IMG_1141_R",
+"li": 11,
+"line": 11,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.13",
+"name": "IMG_1141_R",
+"li": 13,
+"line": 13,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.14",
+"name": "IMG_1141_R",
+"li": 14,
+"line": 14,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.15",
+"name": "IMG_1141_R",
+"li": 15,
+"line": 15,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.16",
+"name": "IMG_1141_R",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.17",
+"name": "IMG_1141_R",
+"li": 17,
+"line": 17,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.18",
+"name": "IMG_1141_R",
+"li": 18,
+"line": 18,
+"text": "man bekommt also ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.19",
+"name": "IMG_1141_R",
+"li": 19,
+"line": 19,
+"text": "also gelangen wir gemäss dem induktionsschema zu ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.20",
+"name": "IMG_1141_R",
+"li": 20,
+"line": 20,
+"text": "3. ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.21",
+"name": "IMG_1141_R",
+"li": 21,
+"line": 21,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.22",
+"name": "IMG_1141_R",
+"li": 22,
+"line": 22,
+"text": "¤ enthält keine freien variablen, ¤ enthält nicht die variable ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.23",
+"name": "IMG_1141_R",
+"li": 23,
+"line": 23,
+"text": "wir bekommen ¤ also",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.24",
+"name": "IMG_1141_R",
+"li": 24,
+"line": 24,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "95.25",
+"name": "IMG_1141_R",
+"li": 25,
+"line": 25,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.00",
+"name": "IMG_1142_S",
+"li": 0,
+"line": 0,
+"text": "hiermit ist der fall erledigt, dass das ¤ , zu dem ¤ gehört, keine freien variablen enthält.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.01",
+"name": "IMG_1142_S",
+"li": 1,
+"line": 1,
+"text": "haben wir ¤ . so ist noch eine genauere überlegung anzustellen beim gleichungsaxiome",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.02",
+"name": "IMG_1142_S",
+"li": 2,
+"line": 2,
+"text": "und bei den schlüssen 2. haben. ferner berücksichtigung der einsetzung .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.03",
+"name": "IMG_1142_S",
+"li": 3,
+"line": 3,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.04",
+"name": "IMG_1142_S",
+"li": 4,
+"line": 4,
+"text": "wir wollen beweisen ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.05",
+"name": "IMG_1142_S",
+"li": 5,
+"line": 5,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.07",
+"name": "IMG_1142_S",
+"li": 7,
+"line": 7,
+"text": "¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.09",
+"name": "IMG_1142_S",
+"li": 9,
+"line": 9,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.10",
+"name": "IMG_1142_S",
+"li": 10,
+"line": 10,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.11",
+"name": "IMG_1142_S",
+"li": 11,
+"line": 11,
+"text": "einsetzung ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.12",
+"name": "IMG_1142_S",
+"li": 12,
+"line": 12,
+"text": "¤. wir haben ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.13",
+"name": "IMG_1142_S",
+"li": 13,
+"line": 13,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.15",
+"name": "IMG_1142_S",
+"li": 15,
+"line": 15,
+"text": "induktionsschema. zu fall ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.16",
+"name": "IMG_1142_S",
+"li": 16,
+"line": 16,
+"text": "-",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.17",
+"name": "IMG_1142_S",
+"li": 17,
+"line": 17,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.18",
+"name": "IMG_1142_S",
+"li": 18,
+"line": 18,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.19",
+"name": "IMG_1142_S",
+"li": 19,
+"line": 19,
+"text": "wir wollen haben: ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.20",
+"name": "IMG_1142_S",
+"li": 20,
+"line": 20,
+"text": "wir haben nach ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.22",
+"name": "IMG_1142_S",
+"li": 22,
+"line": 22,
+"text": "daraus nach ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.23",
+"name": "IMG_1142_S",
+"li": 23,
+"line": 23,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.24",
+"name": "IMG_1142_S",
+"li": 24,
+"line": 24,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.25",
+"name": "IMG_1142_S",
+"li": 25,
+"line": 25,
+"text": "regel für allzeichen: übergang von ¤ zu ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.26",
+"name": "IMG_1142_S",
+"li": 26,
+"line": 26,
+"text": "wir haben von ¤ zu der formel ¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.27",
+"name": "IMG_1142_S",
+"li": 27,
+"line": 27,
+"text": "die erste formel gewinnt man ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "96.29",
+"name": "IMG_1142_S",
+"li": 29,
+"line": 29,
+"text": "¤ ferner haben wir ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.00",
+"name": "IMG_1143_L",
+"li": 0,
+"line": 0,
+"text": "102",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.01",
+"name": "IMG_1143_L",
+"li": 1,
+"line": 1,
+"text": "durch induktion nach ¤ beweist man",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.03",
+"name": "IMG_1143_L",
+"li": 3,
+"line": 3,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.04",
+"name": "IMG_1143_L",
+"li": 4,
+"line": 4,
+"text": "und hieraus ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.05",
+"name": "IMG_1143_L",
+"li": 5,
+"line": 5,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.06",
+"name": "IMG_1143_L",
+"li": 6,
+"line": 6,
+"text": "man erhält ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.07",
+"name": "IMG_1143_L",
+"li": 7,
+"line": 7,
+"text": "und ferner ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.08",
+"name": "IMG_1143_L",
+"li": 8,
+"line": 8,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.09",
+"name": "IMG_1143_L",
+"li": 9,
+"line": 9,
+"text": "zu beweisen durch alternative ¤ bzw ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.10",
+"name": "IMG_1143_L",
+"li": 10,
+"line": 10,
+"text": "wir schreiben zur abkürzung für ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.11",
+"name": "IMG_1143_L",
+"li": 11,
+"line": 11,
+"text": "¤ . dann haben wir ¤ ,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.12",
+"name": "IMG_1143_L",
+"li": 12,
+"line": 12,
+"text": "ferner (wiederum durch alternative): ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.13",
+"name": "IMG_1143_L",
+"li": 13,
+"line": 13,
+"text": "mithin ¤ . wir können also einführen ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.14",
+"name": "IMG_1143_L",
+"li": 14,
+"line": 14,
+"text": "¤ , und daraus erhält man",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.15",
+"name": "IMG_1143_L",
+"li": 15,
+"line": 15,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.16",
+"name": "IMG_1143_L",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.17",
+"name": "IMG_1143_L",
+"li": 17,
+"line": 17,
+"text": "ferner ergibt sich: ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.18",
+"name": "IMG_1143_L",
+"li": 18,
+"line": 18,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.19",
+"name": "IMG_1143_L",
+"li": 19,
+"line": 19,
+"text": "¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.21",
+"name": "IMG_1143_L",
+"li": 21,
+"line": 21,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "97.22",
+"name": "IMG_1143_L",
+"li": 22,
+"line": 22,
+"text": "¤ besitzt also die eigenschaften der auswahlfunktion.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.00",
+"name": "IMG_1143_R",
+"li": 0,
+"line": 0,
+"text": "axiome für die auswahlfunktion!",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.01",
+"name": "IMG_1143_R",
+"li": 1,
+"line": 1,
+"text": "103.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.02",
+"name": "IMG_1143_R",
+"li": 2,
+"line": 2,
+"text": "axiome für die auswahlfunktion!",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.03",
+"name": "IMG_1143_R",
+"li": 3,
+"line": 3,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.04",
+"name": "IMG_1143_R",
+"li": 4,
+"line": 4,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.05",
+"name": "IMG_1143_R",
+"li": 5,
+"line": 5,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.06",
+"name": "IMG_1143_R",
+"li": 6,
+"line": 6,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.07",
+"name": "IMG_1143_R",
+"li": 7,
+"line": 7,
+"text": "¤ beweisbar.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.08",
+"name": "IMG_1143_R",
+"li": 8,
+"line": 8,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.09",
+"name": "IMG_1143_R",
+"li": 9,
+"line": 9,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.10",
+"name": "IMG_1143_R",
+"li": 10,
+"line": 10,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.11",
+"name": "IMG_1143_R",
+"li": 11,
+"line": 11,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.12",
+"name": "IMG_1143_R",
+"li": 12,
+"line": 12,
+"text": "voraussetzung: ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.13",
+"name": "IMG_1143_R",
+"li": 13,
+"line": 13,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.15",
+"name": "IMG_1143_R",
+"li": 15,
+"line": 15,
+"text": "¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.16",
+"name": "IMG_1143_R",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.17",
+"name": "IMG_1143_R",
+"li": 17,
+"line": 17,
+"text": "¤ . zur aufgabe",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.18",
+"name": "IMG_1143_R",
+"li": 18,
+"line": 18,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.19",
+"name": "IMG_1143_R",
+"li": 19,
+"line": 19,
+"text": "2.) induktionsschema entbehrlich bei hinzunahme des axioms",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.20",
+"name": "IMG_1143_R",
+"li": 20,
+"line": 20,
+"text": "es liege vor ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.21",
+"name": "IMG_1143_R",
+"li": 21,
+"line": 21,
+"text": "man unterscheidet die fälle ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.22",
+"name": "IMG_1143_R",
+"li": 22,
+"line": 22,
+"text": "¤ ,¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.23",
+"name": "IMG_1143_R",
+"li": 23,
+"line": 23,
+"text": "im ersten fall haben wir ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.24",
+"name": "IMG_1143_R",
+"li": 24,
+"line": 24,
+"text": "¤ wir erhalten ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.25",
+"name": "IMG_1143_R",
+"li": 25,
+"line": 25,
+"text": "im zweiten fall benutzen wir ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.26",
+"name": "IMG_1143_R",
+"li": 26,
+"line": 26,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.27",
+"name": "IMG_1143_R",
+"li": 27,
+"line": 27,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.28",
+"name": "IMG_1143_R",
+"li": 28,
+"line": 28,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.29",
+"name": "IMG_1143_R",
+"li": 29,
+"line": 29,
+"text": "¤ (wegen ¤)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "98.30",
+"name": "IMG_1143_R",
+"li": 30,
+"line": 30,
+"text": "¤ widerspruch. wir erhalten ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.00",
+"name": "IMG_1145_L",
+"li": 0,
+"line": 0,
+"text": "106.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.01",
+"name": "IMG_1145_L",
+"li": 1,
+"line": 1,
+"text": "auswahlaxiom: ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.02",
+"name": "IMG_1145_L",
+"li": 2,
+"line": 2,
+"text": "axiom der auswahlgleichheit",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.03",
+"name": "IMG_1145_L",
+"li": 3,
+"line": 3,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.04",
+"name": "IMG_1145_L",
+"li": 4,
+"line": 4,
+"text": "dieses können wir bei den zahlen entbehren.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.05",
+"name": "IMG_1145_L",
+"li": 5,
+"line": 5,
+"text": "wohlordnung zunächst ordnung:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.06",
+"name": "IMG_1145_L",
+"li": 6,
+"line": 6,
+"text": "funktion von zwei zahlvariablen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.07",
+"name": "IMG_1145_L",
+"li": 7,
+"line": 7,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.08",
+"name": "IMG_1145_L",
+"li": 8,
+"line": 8,
+"text": "¤ wenn ¤ oder ¤ nicht zur menge gehört",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.09",
+"name": "IMG_1145_L",
+"li": 9,
+"line": 9,
+"text": "¤ wenn ¤ zur menge gehört. ¤ wenn ¤ in der ¤ in der ordnung und wenn sowohl ¤ wie ¤ zur menge gehört.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.11",
+"name": "IMG_1145_L",
+"li": 11,
+"line": 11,
+"text": "zahlenmenge funktion, die 0 ist , wenn ¤ nicht zur menge gehört, oder sonst 1 ist.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.12",
+"name": "IMG_1145_L",
+"li": 12,
+"line": 12,
+"text": "eine menge ¤ stellt für die ordnung ¤ einen abschnitt dar ¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.15",
+"name": "IMG_1145_L",
+"li": 15,
+"line": 15,
+"text": "¤ wenn folgendes gilt: ¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.16",
+"name": "IMG_1145_L",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.17",
+"name": "IMG_1145_L",
+"li": 17,
+"line": 17,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.18",
+"name": "IMG_1145_L",
+"li": 18,
+"line": 18,
+"text": "¤ stellt eine wohlordnung dar, wenn folgendes gilt:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.19",
+"name": "IMG_1145_L",
+"li": 19,
+"line": 19,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.20",
+"name": "IMG_1145_L",
+"li": 20,
+"line": 20,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.23",
+"name": "IMG_1145_L",
+"li": 23,
+"line": 23,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.24",
+"name": "IMG_1145_L",
+"li": 24,
+"line": 24,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "100.25",
+"name": "IMG_1145_L",
+"li": 25,
+"line": 25,
+"text": "auf jeden abschnitt folgt ein erstes element.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.00",
+"name": "IMG_1145_R",
+"li": 0,
+"line": 0,
+"text": "107",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.01",
+"name": "IMG_1145_R",
+"li": 1,
+"line": 1,
+"text": "auf diese weise lässt sich die theorie der wohlordnung und die der zahlen der zweiten zahlklasse begründen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.02",
+"name": "IMG_1145_R",
+"li": 2,
+"line": 2,
+"text": "freilich ist auch eine formalisierung independente der zahlen der zweiten zahlklasse möglich",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.04",
+"name": "IMG_1145_R",
+"li": 4,
+"line": 4,
+"text": "möglichkeit die wohlordnung axiomatisch",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.05",
+"name": "IMG_1145_R",
+"li": 5,
+"line": 6,
+"text": "postulieren. beziehung ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.06",
+"name": "IMG_1145_R",
+"li": 6,
+"line": 8,
+"text": "können dann wie bei den das axiom der auswahlgleichheit",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.08",
+"name": "IMG_1145_R",
+"li": 8,
+"line": 7,
+"text": "entbehrlichkeit des rekursionsschemas: zunächst einführung einer funktion wir",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.09",
+"name": "IMG_1145_R",
+"li": 9,
+"line": 9,
+"text": "¤ durch folgende axiome:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.10",
+"name": "IMG_1145_R",
+"li": 10,
+"line": 10,
+"text": "¤ wf. beweis leicht.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.11",
+"name": "IMG_1145_R",
+"li": 11,
+"line": 11,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.12",
+"name": "IMG_1145_R",
+"li": 12,
+"line": 12,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.13",
+"name": "IMG_1145_R",
+"li": 13,
+"line": 13,
+"text": "(annahme eines bestimmten vorgelegten ¤ und ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.14",
+"name": "IMG_1145_R",
+"li": 14,
+"line": 14,
+"text": "wir stellen die formel auf",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.15",
+"name": "IMG_1145_R",
+"li": 15,
+"line": 15,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.16",
+"name": "IMG_1145_R",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.17",
+"name": "IMG_1145_R",
+"li": 17,
+"line": 17,
+"text": "setzen wir ¤ und für ¤ den ausdruck ¤ ,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.19",
+"name": "IMG_1145_R",
+"li": 19,
+"line": 19,
+"text": "so geht ¤ in eine beweisbare formel über. wir bekommen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.20",
+"name": "IMG_1145_R",
+"li": 20,
+"line": 20,
+"text": "nämlich ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.21",
+"name": "IMG_1145_R",
+"li": 21,
+"line": 21,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.22",
+"name": "IMG_1145_R",
+"li": 22,
+"line": 22,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.23",
+"name": "IMG_1145_R",
+"li": 23,
+"line": 23,
+"text": "bilden wir nunmehr ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.25",
+"name": "IMG_1145_R",
+"li": 25,
+"line": 25,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.26",
+"name": "IMG_1145_R",
+"li": 26,
+"line": 26,
+"text": "so haben wir ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "101.27",
+"name": "IMG_1145_R",
+"li": 27,
+"line": 27,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.00",
+"name": "IMG_1146_S",
+"li": 0,
+"line": 0,
+"text": "108.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.01",
+"name": "IMG_1146_S",
+"li": 1,
+"line": 1,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.02",
+"name": "IMG_1146_S",
+"li": 2,
+"line": 2,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.03",
+"name": "IMG_1146_S",
+"li": 3,
+"line": 3,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.04",
+"name": "IMG_1146_S",
+"li": 4,
+"line": 4,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.05",
+"name": "IMG_1146_S",
+"li": 5,
+"line": 5,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.06",
+"name": "IMG_1146_S",
+"li": 6,
+"line": 6,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.07",
+"name": "IMG_1146_S",
+"li": 7,
+"line": 7,
+"text": "¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.09",
+"name": "IMG_1146_S",
+"li": 9,
+"line": 9,
+"text": "(nämlich ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.10",
+"name": "IMG_1146_S",
+"li": 10,
+"line": 10,
+"text": "beiderseits kann ¤ vorgesetzt werden . somit erhalten wir",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.11",
+"name": "IMG_1146_S",
+"li": 11,
+"line": 11,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.12",
+"name": "IMG_1146_S",
+"li": 12,
+"line": 12,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.13",
+"name": "IMG_1146_S",
+"li": 13,
+"line": 13,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.14",
+"name": "IMG_1146_S",
+"li": 14,
+"line": 14,
+"text": "¤ , indem wir für ¤ einsetzen ¤ ,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.15",
+"name": "IMG_1146_S",
+"li": 15,
+"line": 15,
+"text": "ergibt sich ¤ ,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.16",
+"name": "IMG_1146_S",
+"li": 16,
+"line": 16,
+"text": "¤ , vorher hatten wir ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.17",
+"name": "IMG_1146_S",
+"li": 17,
+"line": 17,
+"text": "somit folgt nach dem induktionsschema ¤ mit freier variabler ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.18",
+"name": "IMG_1146_S",
+"li": 18,
+"line": 18,
+"text": "nun setzen wir für ¤ ein ¤ . dann wird die voraussetzung ¤ , die stets erfüllt ist,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.20",
+"name": "IMG_1146_S",
+"li": 20,
+"line": 20,
+"text": "überflüssig, und wir bekommen die gewünschte formel",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.21",
+"name": "IMG_1146_S",
+"li": 21,
+"line": 21,
+"text": "¤. ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "102.22",
+"name": "IMG_1146_S",
+"li": 22,
+"line": 22,
+"text": "die rekursionsfunktion stellt sich nun dar durch ¤.",
+"run": "data/ms1927/N79"
+}
+]

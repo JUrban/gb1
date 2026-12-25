@@ -1,0 +1,14 @@
+r01	formula	7	$Seq$	80	longhand capital S, e, q with long descender; same group stands in brackets in r03
+r03	formula	7	$A(Seq)$	85	plain capital A with cross bar, bracket, the same three letters as in r01, bracket, comma
+r04	formula	10	$R(x,y)$	95	Latin cursive R, bracket x, comma, y, bracket
+r05	formula	1	$A(R)$	95	A with cross bar, R in brackets; after it a blotted-out sign
+r05	formula	4	$\overline{A}(R)$	95	bar over the A only, R in brackets
+r06	keep	2		45	two parallel upright strokes, the same outline as "tat" in r07; the ink gives no second sign, but whether the pair may also stand for another word cannot be told from the shape
+r07	formula	1	$(Ind)(R)\overline{A}(R)$	92	bracketed longhand "Ind" (first letter could be typed J), (R), A with bar, (R); then a full stop
+r09	formula	1	$(E\,Ind)(E\,R)A(R)$	92	large E with long top stroke before Ind and before R, both in brackets; A without bar, (R)
+r11	formula	1	$R$	95	single Latin cursive R before the word
+r12	keep	7		80	small looped sign with thickened foot, the usual "der"; no slanting stroke for another word
+r16	formula	1	$\overline{(x)}P(x)$	92	bar over the bracketed x only, then P(x) without bar
+r16	formula	3	$(Ex)\overline{P}(x)$	92	bracketed E x, bar over the P only
+r16	keep	10		60	one outline with long final upstroke, full stop after it; no further word
+r18	valid	13		95	the double strike-out runs through another outline to the left of it; the two-part outline of this word (same as at the end of r01) stands clean after it

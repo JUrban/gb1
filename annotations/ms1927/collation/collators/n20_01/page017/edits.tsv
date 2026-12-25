@@ -1,0 +1,30 @@
+r00	replace	1	17.	85	page number 17. in the corner, with an arc round it; text, not a formula
+r01	keep	4-6		80	dash (eine), long outline of funktion, then the outline for mit joined to werten; no further sign between
+r02	formula	7	$0$	75	slanted narrow loop with a small tail at the right, like the zeros of r01
+r03	replace	1	von	85	looped alpha-like sign for von, joined to the sign for diesem; not the small z-like sign for in
+r04	formula	8	$2$	92	digit 2 before the bracket
+r05	move	1-4	after r07:14	80	the line under the bracketed addition has a downward point between positiven and reellen
+r08	formula	14	$M$	80	pointed M after a blotted-out letter; Latin or German alphabet not certain
+r09	formula	8	$G$	60	C-shape followed by a y-like tail, after a blotted-out sign; could also be typed \mathfrak{G}
+r11	formula	8	$M$	80	pointed M; before it a struck beginning, after it struck words
+r12	formula	5	$M$	80	pointed M after a blotted-out letter
+r12	formula	12	$S$	50	letter with hook at the left, high loop and tail to the left, other than the letter of r09; S or a German capital
+r13	formula	4	$M$	80	pointed M, then full stop and closing bracket
+r14	move	1-9	after r15:8	90	the bracket of the addition starts at the struck words directly after the sign for das, and replaces them
+r15	formula	6	$P$	85	P above the line, tied by a caret to the end of the word praedikat
+r15	keep	8		88	clean e-shaped sign after the comma, not struck; it opens the clause whose words follow in the addition r14
+r16	formula	5	$S$	50	same letter as r12, word 12
+r16	valid	11		85	raised sign written after unter in the addition above the line, no line through it
+r16	valid	12		90	sign for zahlen stands clean; only the dash before it and the words after the comma are struck
+r17	formula	4	$S$	50	same letter as r12 and r16
+r18	valid	1		90	clean e-shaped sign directly before praedikat; the strike-out ends further left, over an earlier phrase
+r18	formula	3	$P$	88	P on the line
+r18	formula	7	$G$	60	same letter as in r09; could also be typed \mathfrak{G}
+r20	formula	8	$M$	80	pointed M
+r21	formula	5	$(m,n)$	95	bracket, m, comma, n, bracket
+r21	formula	12	$A$	75	script A with cross stroke, as in N1 of the notation sheet
+r21	formula	14	$M$	80	pointed M after a blotted-out letter
+r21	formula	17	$> (\frac{m}{n})$	92	greater sign, fraction m over n in brackets
+r22	replace	7	?	40	a blotted star and a small outline above the line with a caret; a word, not a formula; struck with the rest
+r22	formula	11	$G$	60	same letter as r09, struck with the row
+r23	replace	5	es ? ? ?	35	small sign for es, then about three struck shorthand outlines; no formula

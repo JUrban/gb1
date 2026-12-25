@@ -1,0 +1,81 @@
+17.01	eine funktion mit	word	als funktion | ist funktion	15	Loose apposition; a connecting word may be lost or misread.
+17.03	in diesem standpunkt	word	von diesem | in gewissem | unter diesem	60	One speaks "von einem Standpunkt", not "in".
+17.15	¤ ^ auf gewisse	missing	das | welches	85	The relative clause has its verb but no relative pronoun.
+17.15	, das, die	order	, die	88	Stray "das", most likely the inserted relative pronoun belonging before "auf gewisse".
+17.16	unter ^ welche	missing	den zahlen | allen zahlen | den reellen zahlen	88	"unter" has no noun and the relative clause no antecedent.
+17.17	zahl ^ prädikat	missing	das	88	Article missing before "prädikat" at the row break.
+18.04	normalfolge	word	normalmenge | normalmengen	85	The text defines real numbers by normal sets everywhere else, and the next row says "jene normalmenge".
+18.06	die mengen aus	word	die zahlen | die elemente	20	The elements of the set were called numbers; possible as it stands.
+18.13	in den dualbruch	word	in einen | in dualbruch	55	Indefinite article expected.
+18.15	¤ ^ und	missing	ist | bedeutet	40	The verb for "irgend eine ganze zahl" seems to be missing or hidden in the formula sign.
+18.17	vorkommt	ending	vorkommen	60	The relative clause refers to the plural "zahlen".
+18.21	genauer formal	word	genau | genauer formell	25	Two modifiers jostle; perhaps one is an alternative or insertion.
+19.03	in dem ^ fall	missing	betreffenden | gegebenen | einzelnen	50	"in dem fall" has no reference; "jedem" or an adjective is expected.
+19.07	zurückführung, ^ eine	missing	auf zahlenpaare | auf paare	30	Reduction to what is not said and the row ends in a comma.
+19.11	wie die	word	und die | die	82	"wie" does not fit a main clause with "werden erklärt".
+19.14	stellt die null	order	-	88	Belongs with "dar" in 19.17: a sentence on what the pair with equal members represents.
+19.15	¤ ist	order	-	40	Closes the condition of 19.14 after the displaced words; row order to be checked.
+19.16	¤ die positive	order	stellt die positive | und die positive	75	Part of the sentence ending in "dar" (19.17), interlocked with the definition of "kleiner".
+19.17	, und ¤	order	-	60	End of the sentence on null and positive numbers, standing between "kleiner als" and its "wenn" clause.
+19.18	wenn ¤ ist	order	-	55	Should follow directly on "kleiner als" in 19.16.
+22.07	den ^ auf	missing	hinweis | verweis	90	The article has no noun; "den hinweis auf ... geltend zu machen" is expected.
+22.11	werden ^ die	missing	kann, und | kann	82	The clause "auf der eine strecke ... abgetragen werden" lacks its modal verb.
+22.16	aufeinanderfolgenden	missing	strecken | teilstrecken | aufeinanderfolge	72	Noun missing; the next row speaks of "die aufeinanderfolgenden strecken".
+23.05	von den längen	ending	von der länge	12	Possible as it stands; compare the preceding row.
+23.10	und charakteristische	order	wesentliche und charakteristische	90	Insertion that belongs after "wesentliche" in the same row.
+23.12	gedrängt, von	missing	sieht | fühlt	15	Parses as a participle phrase, but the comma placing is odd.
+23.13	grössen verhältnissen	split	grössenverhältnissen	75	One compound noun.
+23.17	und die unendliche	word	auch die | und auch die	35	A new example starts; "auch" is more natural.
+24.03	in dieser instanz	word	vor dieser instanz | in dieser hinsicht	50	"in" does not go with "instanz".
+24.03	be , dürftig	split	bedürftig	95	One word torn by a line break or comma.
+24.09	weil	word	als	20	"insofern" usually continues with "als".
+25.03	und gar	word	und zwar | sogar	30	"gar" stands twice in the sentence.
+25.03	wäre gar zirkelhaft	word	geradezu | ganz | ja	55	Second "gar" in the sentence; another adverb is likely.
+25.04	zurückgeführt werden	ending	zurückgeführt wird | zurückgeführt worden ist | zurückgeführt werden muss	85	Singular subject "widerspruchsfreiheit"; no finite verb agrees.
+25.05	sollten	word	wollten | sollen	35	With "wir" and an own purpose "wollten" is expected.
+25.07	also, als	surplus	-	85	"als" starts nothing; the "dass" clause follows directly. Perhaps "als ergebnis" was begun.
+25.08	eigentliche	word	eigene | wesentliche | eigentümliche	45	"eigentliche voraussetzung" is odd beside "keineswegs selbstverständliche".
+25.14	zahl hatten	ending	zahlen	65	The plural "die reellen zahlen" is used in the parallel places.
+25.17	mit ¤ eigenschaften	missing	gewissen | bestimmten | den	35	An adjective or a formula reference must stand here; check whether the sign is a word.
+25.18	zu s. 25	order	-	45	Page reference of an inserted note, not running text; the note begins here.
+25.19	auf r.	surplus	-	60	Fragment without sentence, probably a reference mark.
+26.01	wir ^ aus	missing	gingen | waren	94	Finite verb missing: "wir gingen aus vom system der grössen".
+26.04	soll	surplus	-	85	"soll" collides with "geben kann"; struck out or marginal.
+26.07	zuordnung ^ jede	missing	: | nämlich	35	A new clause starts without any join.
+26.07	jede grösse	ending	jeder grösse	88	Dative needed with "entspricht die bedingung".
+26.12	sprechen	surplus	-	65	"sprechen" occurs again at the end of the sentence.
+26.13	grössere sprechen	surplus	-	50	Second "sprechen"; one of the two is surplus.
+26.13	nämlich der auch	order	-	92	Insertion (dual fraction or number set, or division) put in the middle; "der auch" does not parse.
+26.13	bzw einteilung wir	order	-	80	End of the misplaced insertion; the sentence proper begins with "wir müssen".
+27.07	gesetz der funktion	word	gesetz einer funktion	45	Indefinite article expected, continued by "welche 0 oder 1 ist".
+27.11	in schwierigkeit	ending	in schwierigkeiten | in eine schwierigkeit	50	Bare singular is unusual.
+27.11	wir ein	word	nun | genau | näher	88	"ein" does not go with "zusehen"; an adverb is expected.
+27.13	sollen	word	wollen	45	"wenn wir ... beweisen wollen" is the usual phrase, as in 28.16.
+27.13	vereinigungs menge	split	vereinigungsmenge	78	One compound noun.
+27.16	da resultierende	word	das | das daraus	90	Article expected before "resultierende verfahren".
+27.18	ist	surplus	-	80	Isolated word without a sentence.
+27.19	nicht zunächst	word	nun zunächst | also zunächst	88	The text goes on to consider exactly this, so the negation is contrary to sense.
+27.20	zwar wieder	word	und zwar | doch wieder | offenbar wieder	60	"zwar" without "und" or a following "aber".
+28.02	aber ^ ersichtlich	missing	ist | es ist	82	No verb: "ist aber ersichtlich".
+28.02	wenn so	word	wenn wir | dass, wenn wir	80	The subject "wir" is expected directly after "wenn".
+28.02	dualbrüche wir	order	dualbrüche	72	"wir" stands late, probably belonging after "wenn" or to a marginal note.
+28.04	durch die gesetze	word	durch ihre gesetze	20	Possessive possible; article is acceptable.
+28.04	denken	word	decken | definieren | erklären	30	"durch die gesetze denken" is weak; a verb of defining or a participle such as "gegeben denken" is expected.
+28.04	so dass die	word	so darf die | so kann die	85	The sentence ending "nicht bestandteil ... sein" needs a modal verb here.
+28.04	das menge	surplus	-	90	"das menge" is a stray piece, probably of a marginal note; "dass es" continues in the next row.
+28.05	die durch den	surplus	-	90	Stray piece at the row end; "sein" follows on "dualbruchgesetzes".
+28.07	auf die verlegenheit	word	in die verlegenheit | auf diejenige	50	One comes "in" a Verlegenheit; the noun may be misread too.
+28.07	einen ¤ .	word	circulus vitiosus | den	40	The sign probably hides a term, Weyl's circulus vitiosus in analysis; not a formula.
+28.09	bezeichnete	ending	bezeichnet | bezeichnet hat	25	Present or perfect more likely; the preterite is possible.
+28.09	worden ^ diese	missing	ist | war	85	The auxiliary is missing after "bemerkt worden".
+28.10	gesetzes einer	word	gesetzes der	15	Article uncertain because the row end is disturbed.
+28.10	sich jedes	surplus	-	90	Stray words between "einer" and "folge".
+28.13	zu s. 28	order	-	45	Page reference opening an inserted note, not running text.
+28.13	für den dualbruch	word	für denselben | für diesen	30	The same dual fraction is meant.
+28.14	muss wir	surplus	-	92	"muss wir" is a stray marginal piece between "der" and "unendlichkeit".
+28.15	einteilung	surplus	-	90	"einteilung" does not fit; stray piece of the marginal note.
+28.16	gerade erst	surplus	-	45	"gerade" and "erst" are repeated from the preceding clause.
+28.16	sollen	surplus	-	88	Stray word after the end of the sentence.
+28.18	muss	surplus	-	85	Isolated word.
+28.20	ein system	surplus	-	80	Isolated words, not a sentence.
+28.27	nämlich der ?	order	-	85	Same insertion as in 26.13, read a second time on this page.

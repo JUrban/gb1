@@ -1,0 +1,9 @@
+r01	replace	1	regeln (	90	clear tall opening bracket after the first outline, before the two blotted-out signs; closes after word 5
+r06	keep	2-3		88	after "endformeln" one blotted-out sign, then the short dash (eine) and the single loop sign (die); no further valid outline
+r10	keep	1		75	outline ends in the g-like loop as in page073 r01, no ending stroke for -n
+r11	keep	1-3		82	between the outlines only the single sign for "der"; no comma, no further word
+r14	keep	9		88	small flat hook with closed loop, same as the "es" (word 6) in this row; not the sign for sie or dies
+r18	keep	13		80	comma clearly on the paper after this outline
+r18	replace	14	und	25	only a tiny s-shaped sign, same as the "und" (word 9) in this row; hardly a full outline for the word of the reading; could also be an abbreviation
+r19	delete	3		88	only one outline here: the tall stroke with joined loop below the line (= "für die", framed again as r20); no separate "für" beside it; the blot above is the struck sign
+r22	keep	7-8		90	full stop, then the single short slanting stroke (er), then hat; no sign for wie or so

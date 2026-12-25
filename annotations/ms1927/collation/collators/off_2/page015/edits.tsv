@@ -1,0 +1,22 @@
+r01	insert	after 3	?	25	tall oblique stroke with a small u-shaped hook at the top after the point; perhaps a reference mark
+r01	insert	after 10	~~?~~	65	tiny scribbled-out sign above the line before word 11
+r04	formula	2	$\alpha$	90	Greek alpha
+r05	replace	2-3	6**)	75	figure 6, two raised asterisks, bracket
+r05	insert	after 7	~~einteilungen~~	78	outline with zigzag strokes through its end, same shape as word 9
+r05	formula	12	$\alpha$	90	Greek alpha at the row end
+r06	insert	after 5	~~?~~	75	outline crossed out with several horizontal strokes
+r06	insert	after 8	~~?~~	70	small scribbled-out sign before word 9
+r07	insert	after 3	~~?~~	65	small blotted sign between words 3 and 4
+r09	insert	after 0	~~?~~	72	scribbled-out outline at the start of the row
+r10	insert	after 0	~~?~~	65	scribbled-out sign directly before the formula
+r10	formula	1	$(m,n)$	94	longhand pair in round brackets
+r10	formula	4	$m\cdot\frac{\alpha}{n}$	90	m, raised dot, fraction alpha over n
+r10	insert	after 7	?	22	below word 7 a blotted sign and a small e-shaped one, perhaps the corrected end of that word
+r11	delete	11		65	oblique stroke with two short bars: a reference mark to the page named before it, no formula
+r12	delete	1		93	a long horizontal rule and the tops of r13, no formula
+r13	insert	after 0	~~? ?~~	65	scribble in the margin on a curved line, then one or two outlines struck through several times under the flag-shaped reference mark
+r16	insert	after 0	~~?~~	72	outline with a strike-out line at the start of the row
+r16	insert	after 3	~~?~~	62	small scribbled-out sign between words 3 and 4
+r18	formula	1	$(m_1,n_1),(m_2,n_2),\dots$	93	longhand pairs with indices, then a row of dots
+r19	formula	6	$M$	90	cursive capital M
+r19	move	1-7	after r18:3	85	the line around the addition runs up between word 3 and word 4 of r18

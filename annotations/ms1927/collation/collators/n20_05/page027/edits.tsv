@@ -1,0 +1,29 @@
+r06	insert	after 0	~~? noch~~	45	two outlines at the row start before 'das', each struck through on itself (first unreadable, second looks like 'noch')
+r07	insert	after 0	~~?~~	45	a sign before 'jeder' crossed out with two short strokes, not legible
+r07	keep	7		85	sign for gesetz, then r08: 'das gesetz der funktion' stands with the single small loop sign 'der'
+r08	keep	4		85	small upright loop = der, same sign as 'der' in r01; no wave for einer
+r09	move	6	after r10:6	85	written above r10 between two bracket strokes that run down to the struck word between 'ein' and 'mathematisches'
+r10	insert	after 6	~~?~~	45	outline between 'ein' and 'mathematisches' scribbled out, replaced by the word above (r09:6)
+r11	keep	9		60	outline ends in the long rising stroke as in page028 r09/r10 schwierigkeit; no plural ending and no article seen
+r11	struck	13		72	the small raised wave runs directly into the scribbled-out outline at the row end; both cancelled together
+r13	keep	4		50	raised sign with a loop in the middle, unlike the short hook used for 'wollen' elsewhere
+r13	replace	12	vereinigungsmenge.	70	one compound, a single underline runs below both parts (first part is r14)
+r14	delete	1		70	same ink as the first half of the compound given at r13:12; not a second word
+r15	formula	6	$M$	75	capital M above the line, struck, with a slanting stroke down between 'menge' and 'von'
+r16	insert	after 0	~~bzw von der~~	50	three signs at the row start under one strike-out line, not in the reading; the third is blotted
+r16	insert	after 2	das	50	the sign for durch carries a small e-loop at its foot (durch das), then the blotted struck sign, then 'da'
+r16	keep	4		55	e-loop with small hook at the foot = da; not the plain loop of 'das'
+r17	insert	after 15	~~?~~	55	after 'so' one more small outline, struck by the end of the same line
+r18	delete	1		80	a single looped cross in the left margin, a deletion mark, not a word
+r19	keep	3		45	straight slanting stroke right after the small raised 'haben'; fits nicht (or fuer), no outline for nun
+r19	formula	11	$M$	88	capital M, before it a small blotted-out sign
+r20	keep	1		50	one outline with descending loop, corrected at its foot; no separate sign for und
+r20	formula	7	$B$	85	Latin B with separate stem, then full stop
+r21	formula	5	$b_{n+1}$?	90	b with index n+1, question mark after it; before it a blotted stroke
+r21	formula	6	$b_{n+1}$	92	b with index n+1
+r21	formula	8	$1$	90	figure 1 before the comma
+r22	formula	2	$B$	85	Latin B, stem retraced
+r22	insert	after 3	~~einen~~	35	short raised stroke after the comma, heavily struck through; word uncertain
+r22	formula	7	$a_0=b_0$	92	a index 0 = b index 0
+r22	formula	9	$a_1=b_1, \dots, a_n=b_n$	92	after the comma a_1=b_1, dots, a_n=b_n
+r23	formula	6	$a_{n+1}=1$	92	a index n+1 = 1

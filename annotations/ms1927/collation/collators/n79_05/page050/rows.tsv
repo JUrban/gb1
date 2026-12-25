@@ -1,0 +1,25 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:46. 2:wir 3:begegnen 4:da 5:zunächst 6:einer 7:schwierigkeit: 8:nämlich 9:der, 10:dass 11:sich 12:die 13:definition		
+r01	1:von 2:zahlentheoretischen 3:funktionen 4:durch 5:rekursion 6:nicht 7:so 8:ohne 9:weiteres 10:in 11:unsern 12:formalismus 13:einordnet.		
+r02	1:man 2:hat 3:schon 4:mühe 5:bei 6:der 7:einführung 8:der 9:addition 10:und 11:multiplikation.		
+r03	1:sehen 2:wir 3:aber 4:einmal 5:davon 6:ab 7:~~¤~~	word 7 taken as struck out	
+r04	1:und 2:überlegen 3:wir 4:uns, 5:wie 6:sich 7:die 8:theorie 9:der 10:reellen 11:zahlen 12:darstellen 13:würde.		
+r05	1:eine 2:reelle 3:zahl 4:wird 5:gegeben	words 1-5 taken as an insertion into r04	
+r06	1:¤ 2:äquivalente 3:relationen!	words 1-3 taken as an insertion into r07	'relationen! zu': word, expected: relationen: zu | relationen? zu (Fragment; probably a marginal note or insertion run into the row.)
+r07	1:durch 2:eine 3:menge 4:von 5:paaren.		'auf die dinge wird': word, expected: auf diese dinge wird | auf diese weise wird | eine reelle zahl wird (The sentence has no subject and "auf die dinge" has nothing to attach to.) || 'grundbeziehung ¤ und': ending, expected: grundbeziehungen (Two relations follow, joined by und, so the plural is expected.) || 'sind wobei': order, expected: sind, wobei (The wobei clause must continue with the demands of 50.08; words may be missing or lie elsewhere.)
+r08	1:forderungen 2:¤		'forderungen ¤': missing, expected: die forderungen ¤ erfüllt sein müssen | folgende forderungen (The clause opened by wobei has neither article nor verb.)
+r09	(nothing read)		
+r10	1:¤		
+r11	1:einschaltung		
+r12	1:¤		
+r13	1:¤		
+r14	1:aussagen 2:über 3:eine 4:relation. 5:¤). 6:relationenprädikat. 7:beispiel 8:für 9:prädikatenrelation		'relationenprädikat': word, expected: relationsprädikat | prädikat von relationen (Unusual term, possibly two notes run together.) || 'prädikatenrelation': word, expected: prädikate von relationen | relationenprädikat (The context is predicates of relations, not relations of predicates; not the same term as just before.)
+r15	1:menge 2:von 3:reellen 4:zahlen. 5:prädikat 6:¤ 7:äquivalenz 8:¤		
+r16	(nothing read)		
+r17	1:~~beispiel~~ 2:¤die 3:obere 4:grenze 5:wird 6:dargestellt 7:durch 8:die 9:vereinigungsmenge 10:(mit 11:definierender 12:relation 13:¤	word 1 taken as struck out	'(mit definierender relation': word, expected: mit der definierenden relation (The bracket is never closed and the article is missing.)
+r18	1:das 2:paar 3:¤ 4:gehört 5:dann 6:zur 7:vereinigungsmenge, 8:das 9:heisst 10:¤ 11:ist 12:dann 13:und		
+r19	1:nur 2:dann 3:erfüllt, 4:wenn 5:¤ 6:einer 7:der 8:mengen 9:angehört, 10:welche 11:die 12:bedingung 13:¤ 14:erfüllen		
+r20	1:¤		
+r21	1:¤	word 1 taken as an insertion into r20	
+r22	1:nun 2:gehört 3:aber 4:diese 5:relation 6:mehr 7:nicht 8:zu 9:denen, 10:die 11:wir 12:gebildet 13:hatten		'mehr nicht zu': order, expected: nicht mehr zu (Normal order is "nicht mehr zu denen".) || 'jeweils in der rekursion': order, expected: (insertion belonging to 50.07, after "wobei") (From jeweils to vorhergehenden this is a remark on elementary recursion, fitting after "definiert sind, wobei" in 50.07.) || 'der vorhergehenden': missing, expected: der vorhergehenden erhalten werden | der vorhergehenden funktionen erhalten werden (The verb of the inserted clause is missing; 108.01 "funktionen erhalten werden" looks like its end.)
+r23	1:, 2:und 3:zwar 4:hängt 5:das	words 1-5 taken as an insertion into r22	'hängt das jeweils': order, expected: hängt das gar nicht (The main sentence continues in 51.01 with "gar nicht von der besonderen art"; an insertion has been put in the middle.)

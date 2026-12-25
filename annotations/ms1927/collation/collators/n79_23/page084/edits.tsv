@@ -1,0 +1,37 @@
+r00	insert	after 0	87.	90	longhand page number in the upper right corner
+r01	formula	3	$\kappa_a A a$	90	struck out with the row
+r01	formula	5	$\varepsilon_a \mathfrak{A} a$	90	struck out with the row
+r01	formula	10	$\mathfrak{A} b \to A b$	90	struck out with the row
+r02	insert	after 0	?	25	tall V-shaped sign before the outline of weiter; perhaps only a mark, perhaps a short word
+r02	formula	4	$A b \to A(\kappa_a A a)$	92	struck out by a long line
+r03	replace	1	~~$A b \to$~~	80	A b and an arrow, struck out; the curved line at the left leads from the colon of r02 to r04
+r04	formula	1	$(E a)((E b) A b \to \mathfrak{A} a)$	94	clear
+r05	formula	1	$(E a)\{(E b) A b \to \mathfrak{A} a \& (\overline{(E c)} A c \to a = 0)\}$	80	struck out; bar over (E c), the c there overwritten; a blotted sign above the A
+r06	formula	1	$(E a)(((E b) A b \to \mathfrak{A} a) \& (\overline{(E b)} A b \to a = 0))$	93	bar over (E b) only
+r07	formula	7	$(E b) A b$	95	clear
+r07	formula	13	$\overline{(E b)} A b$	92	bar over (E b); a blotted letter before it
+r08	insert	after 2	wir	92	small c-shaped sign right of schreiben, between the frames of r08 and r09 (visible in r10_a), before kurz
+r09	formula	2	$\hat{\mathfrak{A}}_A a$	55	written below a deleted expression, partly overwritten: German capital with a small flag at the top (read as A with a hat), index Latin A, then a
+r09	formula	4	$((E b) A b \to \mathfrak{A} a) \& (\overline{(E b)} A b \to a = 0)$	92	brace below; a deleted bracket before the first A
+r10	formula	1	$(Sol \hat{\mathfrak{A}}_A)$	62	small, in brackets, above the double-underlined expression of r11; the rest of the frame repeats r09
+r10	move	1	after r11:3	80	stands above word 3 of r11; its brackets run down to that expression
+r11	keep	1		88	sign for so, followed by folgt
+r11	formula	3	$Sol \mathfrak{B}_A$	45	the German letter is overwritten and blotted, index A; two lines under it
+r11	struck	3		60	thick line through Sol and the letter; replaced by the bracketed expression above (r10)
+r11	formula	11	$\varepsilon_a \hat{\mathfrak{A}}_A a$	55	epsilon with index a, German capital overwritten, index A, a; a deleted outline before einführen
+r12	formula	6	$\kappa_a A a$	95	clear
+r13	delete	4		70	the letter with index A above the end of r15 is no formula of this row: two lines tie it to the deleted letter in r15, where it is given
+r13	move	1-3	after r18:1	70	right-hand column, divided by a vertical line from the left column r14, r16, r18, which continues r12
+r14	formula	3	$\hat{\mathfrak{A}}_A(\kappa_a A a)$	58	German capital blotted by overwriting, index A below
+r15	formula	1	$(a)(A a \rightleftarrows B a) \to \hat{\mathfrak{A}}_A(\kappa_a B a)$	62	two opposite arrows between A a and B a; German B crossed out before the bracket and replaced by the letter with index A written above; comma at the end
+r15	move	1	after r18:1	70	right-hand column, follows r13
+r16	formula	1	$(E b) A b \to \mathfrak{A} \kappa_a A a$	94	clear; the second line in the frame is r18
+r17	formula	1	$" \to (\kappa_a A a = \kappa_a B a)$	85	begins with ditto marks, for the premise (a)(A a, B a) of r15
+r17	move	1	after r18:1	70	right-hand column, follows r15
+r18	formula	1	$A b \to A \kappa_a A a$	95	clear
+r19	formula	3	$\kappa$	90	single kappa without index
+r19	formula	11	$\varepsilon_a A a$	90	epsilon with index a, Latin A, a
+r22	formula	1	$\mathfrak{A} 0$ $\underline{\mathfrak{A} a \to \mathfrak{A} a'}$ $\mathfrak{A} a$	88	three lines one below the other, rule between second and third; to the left a deleted first attempt A 0, A a -> A
+r24	formula	1	$(a)(A a \to A a') \to (A 0 \to A b)$	92	last b overwritten; semicolon after the formula
+r24	keep	2		88	schreiben follows directly after the semicolon; no further outline
+r24	formula	5	$F b$	55	capital with one cross stroke and a hook at the top, no loop at the left as in A: read as Latin F; then b

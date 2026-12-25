@@ -1,0 +1,63 @@
+r01	move	1	after r02:10	90	'dass' written above the line end; the slanting line under it leads down between the comma and 'auf'
+r04	replace	3	können	60	large arch closed to a loop, the form of 'kann' widened; neither form of 'etwa'
+r04	formula	9	$a+(b+c)=(a+b)+c \quad (c)$	95	longhand, letter in brackets at the right margin
+r05	formula	1	$1+a=a+1 \quad (a)$	95	longhand, a blotted-out sign before it
+r06	new	after r05:1	$a+b=b+a \quad (a)$	92	third line of the formula column, caught in the right part of frame r06 but without a mark in the reading
+r08	formula	1	$a\cdot(b+c)=a\cdot b+a\cdot c \quad (c)$	95	longhand
+r09	formula	1	$a\cdot(b\cdot c)=(a\cdot b)\cdot c \quad (c)$	95	longhand
+r10	replace	1-2	$1\cdot a=a\cdot 1 \quad (a)$	93	the '1.' is the first factor of the formula, not an item number
+r11	keep	1-2		75	'nun' and 'beziehung' stand next to each other, no sign between them; looks like a heading
+r12	formula	1	$a'b=a\cdot b+b \quad (b)$	93	longhand, no dot seen between a' and b
+r14	replace	1-2	$a\cdot b=b\cdot a \quad (a)$	93	the frame cuts off the first a, which is visible in frame r12; the '.' is the product dot
+r15	formula	1	$a$	95	longhand
+r15	formula	5	$b$	95	longhand
+r15	formula	8	$b$	95	longhand
+r15	formula	11	$a$	95	longhand
+r15	formula	15	$(b+c)a=b\cdot a+c\cdot a$	94	longhand, last line of the formula column
+r15	delete	16-17		75	after the formula nothing more stands in the row; the frame only catches a.b = b.a of the row above
+r15	move	13-15	after r14:2	88	the long curved dividing line runs between 'als a,' and 'hieraus' and under the formula: this belongs to the column of laws above
+r16	formula	5	$c$	95	longhand
+r17	formula	4	$a<b$	95	longhand
+r17	formula	6	$b<c$	95	longhand
+r17	formula	9	$a<c$	95	longhand
+r17	move	1-9	after r18:5	85	separate block at the right; the definition in the left block runs on from 'sodass' (r16) to a+c=b (r18)
+r18	formula	1	$a+c=b$	95	longhand
+r18	formula	4	$a<b$	95	longhand
+r18	formula	9	$a<a$	95	longhand; the hooked mark after it is repeated before 'nämlich' in r19 and ties the two together
+r19	formula	2	$1+c=c+1=c'$	92	longhand, a blotted sign before the second =
+r20	formula	2	$c'$	85	a struck-out c+1 before 'und', then c with stroke
+r20	keep	4		85	the same outline stands twice in the row, before 'von 1' and before 'nicht'
+r20	keep	10		85	second occurrence of the same outline, clear; a small blot before 'ist'
+r20	replace	12-13	$1<1$	94	longhand, the 1 belongs to the formula
+r20	move	15-16	after r24:5	55	note to the right of a brace that embraces rows r20 to r24, i.e. the whole proof
+r21	move	1-2	after r20:16	60	second line of the same marginal note at the brace
+r22	formula	3	$a<a$	92	longhand; an a with a blotted-out continuation stands before it
+r22	formula	9	$a'<a'$	94	longhand
+r23	formula	1	$a'+c=a'$	94	longhand
+r23	formula	4	$c+a'=a',\ (c+a)'=a'$	93	longhand, a blotted a before it
+r24	formula	1	$c+a=a$	94	longhand
+r24	formula	4	$a<a$	94	longhand
+r25	move	1-4	after r28:6	92	encircled; the tip of the loop points between the comma after 'zahlenmenge' and 'gibt'
+r26	move	1	after r25:4	90	stands on the line of r28 directly after the tip of the loop
+r27	move	1-4	after r26:1	92	continues the line of r28 after 'gibt'
+r29	formula	10	$n$	75	small letter after 'nach' in the bracket above the line; the bracket comes down after 'induktion'
+r29	formula	19	$n$	80	longhand n at the end of the row
+r31	delete	1		85	the frame only repeats the underlined part of r30 ('von zwei verschiedenen zahlen stets eine die ...'); no formula
+r33	move	1	after r32:9	95	stands on the line of r32 between 'kleiner' (with a dash after it) and 'wird'
+r35	formula	1	$a$	95	longhand
+r35	formula	4	$b$	95	longhand
+r35	formula	7	$b$	95	longhand
+r35	formula	10	$a$	95	longhand
+r35	formula	12	$a$	94	longhand, after the opening bracket
+r35	formula	16	$b$	94	longhand
+r36	formula	4	$c$	95	longhand
+r36	formula	7	$a\cdot c=b$	95	longhand
+r36	delete	9		80	nothing stands after a.c = b
+r37	formula	1	$a$	95	longhand
+r37	formula	6	$a$	95	longhand
+r37	formula	9	$a$	95	longhand
+r37	formula	12	$b$	95	longhand
+r37	formula	14	$b$	95	longhand
+r37	formula	17	$c$	94	longhand, 'ist' raised after it
+r37	formula	21	$a$	95	longhand
+r37	formula	24	$c$	95	longhand

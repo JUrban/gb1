@@ -1,0 +1,28 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	1:~~übergang~~ 2:~~von~~ 3:~~der~~ 4:~~ordinalzahl~~ 5:~~zur~~ 6:~~kardinalzahl:~~ 7:~~system~~ 8:~~von~~ 9:~~zahl.~~	words 1-9 taken as struck out	
+r02	1:~~gegebene~~ 2:~~dinge~~ 3:~~zuordnung.~~ 4:~~die~~ 5:~~letzte~~ 6:~~zahl~~ 7:~~heisst~~ 8:~~die~~ 9:~~anzahl.~~	words 1-9 taken as struck out	
+r03	1:~~es~~ 2:~~ist~~ 3:~~nötig,~~ 4:~~die~~ 5:~~unabhängigkeit~~ 6:~~von~~ 7:~~der~~ 8:~~reihenfolge~~ 9:~~zu~~ 10:~~zeigen.~~	words 1-10 taken as struck out	
+r04	1:~~während~~ 2:~~dedekind~~ 3:~~auf~~ 4:~~die~~ 5:~~ordinalzahlen~~ 6:~~ausgeht~~ 7:~~und~~ 8:~~demgemäss~~ 9:~~nur~~ 10:~~ein~~ 11:~~system~~ 12:~~von~~ 13:~~der~~ 14:~~eigenschaft~~	words 1-14 taken as struck out	
+r05	1:~~der~~ 2:~~zahlenreihe~~ 3:~~aufzuweisen~~ 4:~~braucht,~~ 5:~~will~~ 6:~~frege~~ 7:~~direkt~~ 8:~~die~~ 9:~~erklären.~~	words 1-9 taken as struck out	
+r06	1:~~die~~	word 1 taken as struck out	
+r07	1:~~kardinalzahlen~~	word 1 taken as struck out; word 1 taken as an insertion into r05	
+r08	1:~~so~~ 2:~~die~~ 3:~~anzahl~~ 4:~~aussage~~ 5:~~und~~ 6:~~dass~~ 7:~~im~~ 8:~~begriff~~ 9:~~die~~ 10:~~anzahl~~ 11:~~ein~~	words 1-11 taken as struck out	
+r09	1:~~damit~~ 2:~~hat~~ 3:~~es~~ 4:~~folgende~~ 5:~~bewandtnis:~~	words 1-5 taken as struck out	
+r10	1:~~wenn~~ 2:~~wir~~ 3:~~ein~~ 4:~~merkmal~~ 5:~~haben,~~ 6:~~von~~ 7:~~dem~~ 8:~~es~~ 9:~~unterarten~~ 10:~~gibt,~~	words 1-10 taken as struck out	
+r11	1:~~wie~~ 2:~~zb~~ 3:~~das~~ 4:~~der~~ 5:~~farbe,~~ 6:~~so~~ 7:~~entspringt~~ 8:~~aus~~ 9:~~diesem~~ 10:~~eine~~ 11:~~relation~~ 12:~~¤~~ 13:~~,~~ 14:~~welche~~ 15:~~besagt,~~ 16:~~dass~~ 17:~~¤~~ 18:~~sich~~	words 1-18 taken as struck out	
+r12	1:~~hinsichtlich~~ 2:~~dieses~~ 3:~~merkmals~~ 4:~~gleich~~ 5:~~verhalten.~~ 6:~~in~~ 7:~~unserem~~ 8:~~beispiel~~ 9:~~ist~~ 10:~~dies~~ 11:~~die~~ 12:~~relation~~ 13:~~der~~ 14:~~gleichfarbigkeit.~~	words 1-14 taken as struck out	
+r13	1:~~jede~~ 2:~~auf~~ 3:~~diese~~ 4:~~art~~ 5:~~bestimmte~~ 6:~~relation~~ 7:~~hat~~ 8:~~folgende~~ 9:~~beide~~ 10:~~formalen~~ 11:~~eigenschaften:~~ 12:~~es~~ 13:~~ist~~ 14:~~stets~~ 15:~~¤~~	words 1-15 taken as struck out	
+r14	1:~~und~~ 2:~~wenn~~ 3:~~¤~~ 4:~~und~~ 5:~~¤~~ 6:~~besteht,~~ 7:~~so~~ 8:~~besteht~~ 9:~~auch~~ 10:~~¤~~ 11:~~.~~	words 1-11 taken as struck out	
+r15	1:~~wenn~~ 2:~~jenes~~ 3:~~merkmal~~ 4:~~und~~ 5:~~damit~~ 6:~~die~~ 7:~~relation~~ 8:~~werden.~~	words 1-8 taken as struck out	
+r16	1:~~wir~~ 2:~~denken~~ 3:~~uns~~ 4:~~ein~~ 5:~~system~~ 6:~~von~~ 7:~~dingen~~ 8:~~zugrunde~~ 9:~~gelegt,~~ 10:~~auf~~ 11:~~welche~~ 12:~~jenes~~ 13:~~merkmal~~	words 1-13 taken as struck out	
+r17	1:und 2:damit 3:auch 4:die 5:relation 6:¤ 7:anwendbar 8:ist. 9:nur 10:solche 11:dinge 12:für 13:¤ 14:eingesetzt 15:werden.)		'ist. ^ nur': missing, expected: dürfen | können | sodass (The clause "nur solche dinge ... eingesetzt werden" has no finite verb.)
+r18	1:bei		'bei': surplus (Isolated word; either a struck row or most of the row is unread.)
+r19	1:~~umgekehrt~~ 2:~~nun~~ 3:~~system~~ 4:~~von~~ 5:~~dingen~~ 6:~~eine~~ 7:~~relation~~ 8:~~erkennt,~~ 9:~~welche~~ 10:~~die~~ 11:~~genannten~~ 12:~~beiden~~ 13:~~eigenschaften~~	words 1-13 taken as struck out	
+r20	1:gesamtheit		'gesamtheit': surplus (Isolated word without a sentence.)
+r21	1:einer 2:ganz 3:beliebigen.	words 1-3 taken as an insertion into r23	'beliebigen': word, expected: beliebigen aus (The sentence may go on; the following rows are nearly empty.)
+r22	1:~~eine~~	word 1 taken as struck out; word 1 taken as an insertion into r19	
+r23	1:~~¤~~ 2:gehen 3:wir 4:nun 5:umgekehrt 6:von 7:einer 8:relation 9:aus, 10:und 11:zwar 12:zunächst 13:von	word 1 taken as struck out	
+r24	1:aufgezählt		'aufgezählt': surplus (Isolated word without a sentence.)
+r25	(nothing read)		
+r26	(nothing read)		

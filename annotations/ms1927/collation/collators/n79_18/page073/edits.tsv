@@ -1,0 +1,9 @@
+r02	keep	8		70	outline ends in a small hook on the line, unlike the plain form in page072 r08
+r03	delete	1		80	the mark is a D-shaped ring with a dot at the left margin, a reference mark, not a formula and not a word of the sentence
+r05	keep	1		65	no ending stroke visible on the outline
+r05	keep	4		88	small hook with closed loop = es, not the sign for sie
+r09	replace	13	wird	68	last sign is the bare c-shaped sign, which serves for wird as well as werden (same as "wird" page072 r02); no other outline after it
+r12	keep	3-5		88	comma, und, dann; no outline between them
+r13	keep	4		88	full stop directly after the outline, no sign for ist
+r15	valid	6		95	strike-out lines run only through the two outlines before it and stop at its first stroke; the outline itself is clean (same outline as page073 r01 word 11)
+r16	insert	after 7	logische	90	between the e-sign (das) and the outline of word 8 stands a separate outline, long flat stroke with n and g-loop, the same as "logisch" in page072 r13

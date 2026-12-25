@@ -1,0 +1,12 @@
+r00	replace	19	59.	70	page number "59." in a rounded corner line, top right; not part of the sentence
+r02	keep	1		65	outline of s-like start, middle part and the long loop of "-gleich" (same loop as in "zugleich" r15); no separate small sign
+r02	move	1-7	after r03:7	88	r02 stands on the same line to the right of r03; the last sign of r03 ("aber") comes directly before it, r04 follows
+r04	keep	10-11		75	a small outline with raised ending, then the outline an + wendung (as "wendung" in r01)
+r11	move	1	after r12:1	88	stands in the line between the raised wave (ein) and "vor", all underlined together
+r12	insert	after 11	?	75	small word (a cross and a hook) above the line, with a caret between "auf die" and "frage"
+r12	keep	6-7		70	the second sign ends in a foot to the right like "nun" in r09 and r23, not in the downstroke of "nur"
+r14	insert	after 10	s. 60	60	caret after "werden", with "S. 60" in a ring above it: reference to the addition on page 60
+r15	insert	after 10	?	20	a slanting stroke between the raised "man" and "das"; perhaps only a separating stroke
+r15	keep	17-18		75	"nicht" and "einmal" end the row, r16 begins with "dieses"; no sign for "sich" at either place
+r18	move	1-12	after r17:3	85	same line, continues directly to the right of the closing quotation mark
+r22	struck	1		80	only a scribbled-over sign at the left margin, nothing legible

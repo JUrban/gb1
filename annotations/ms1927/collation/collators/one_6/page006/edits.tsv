@@ -1,0 +1,33 @@
+r04	replace	15	$\dots$	90	row of four or five dots after 1 2 3 2 3, not a full stop
+r06	keep	1		80	the sign for "die" stands clear at the left; both strike-out lines begin just to the right of it. Probably a leftover of the struck beginning (the writer forgot to strike it), but there is no line through it
+r09	formula	2	$n'$	95	n with stroke, underlined together with "funktion"; a blot after it
+r11	replace	1	$\dots -3', -2', -1' \; 0', 1', 2', 3' \dots,$	93	dots, then seven stroked numbers, dots and a comma, all before the "1," of the reading; no comma visible between -1' and 0'
+r11	replace	6	$\dots$	90	comma after 4, then a row of five dots
+r13	formula	7	$a+b$	95	a + b, full stop
+r14	formula	1	$a+1$	97	a + 1
+r14	formula	3	$a'$	96	a with stroke, then full stop
+r14	formula	5	$(a+n)'$	96	at the end of the row: bracket a + n bracket, stroke outside
+r14	insert	after 3	. $a+n'$	95	full stop after a', a gap, then a + n with stroke, before the second "bedeute"; the reading has no mark for this formula
+r15	formula	1	$a$	95	letter a at the start of the addition
+r15	replace	4	zahl;	80	the loop round the addition ends in a caret between the colon and a semicolon in r16; the semicolon therefore follows "zahl"
+r16	formula	6	$n$	93	single n between "nun" and "die"
+r16	formula	13	$a+1$	96	a + 1 before "definiert"
+r17	formula	3	$a+m$	95	a + m (three-arched m)
+r17	formula	5	$k$	95	letter k after the semicolon
+r17	formula	9	$m$	94	m between "auf" and "folgende"
+r17	replace	12	$(m')$	95	m with stroke, in brackets, both brackets on the paper
+r18	formula	6	$k$	95	letter k after "durch"
+r18	formula	10	$m$	95	m after "die zahl"
+r19	formula	1	$a+n'$	94	a +, a blotted-out letter, n with stroke
+r19	formula	3	$(a+n)'$	95	bracket a + n bracket, stroke outside
+r19	keep	5		75	after "gleichbedeutend" one long flat curve with a hook, then only the long slanting stroke ("für") and a+k; no outline for "soll"
+r19	formula	7	$a+k$	95	a + k
+r20	formula	2	$(a+m)'$	95	bracket a + m bracket, stroke outside
+r21	keep	1		70	the outline ends in a clear e-loop after the t; nothing speaks against the ending -e
+r21	formula	5	$a \cdot 1$	95	after the opening bracket: a, dot, 1
+r21	delete	6		93	no closing bracket after a.1; the bracket closes only at the end of the row
+r21	formula	8	$a$	95	a, then full stop
+r21	formula	10	$a \cdot n'$	95	a, dot, n with stroke
+r21	formula	12	$a \cdot n + a$	95	a, dot, n + a
+r21	replace	13	.)	93	full stop and closing bracket at the end of the row
+r23	keep	2		75	after the outline of "rechengesetze" comes the full stop, then a blot and "assoziativ"; no outline for "ab" or "her"

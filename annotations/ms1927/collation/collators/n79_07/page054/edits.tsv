@@ -1,0 +1,28 @@
+r03	formula	5	$(a)$	94	a in brackets
+r03	formula	13	$a, b, \dots, k$	94	letters with commas and dots
+r03	keep	9		75	same outline as irgend on page053 r01, no further ending
+r04	replace	12	hat	50	single small hook, the same sign that stands for hat in r11 word 2; the sign serves for both forms
+r06	replace	13	welche	75	small a-like sign with a flat tail, the same shorthand sign as word 6; not a formula
+r06	formula	16	$x$	92	x
+r07	formula	1	$x+(x)$	93	x+(x)
+r12	insert	after 3	?	15	small thick upright mark, raised, between words 3 and 4; perhaps only a blot
+r14	formula	1	$\mathfrak{M}$	82	M above the line, tied by a slanting stroke to the place after word 5 of r15
+r15	keep	15-16		75	outlines joined by a rising stroke: one compound
+r16	formula	8	$\mathfrak{M}$	85	M in the German manner
+r16	formula	9	$\mathfrak{T}(\mathfrak{V}(\mathfrak{M}))$	80	T with a cross stroke, V with a curl and loop, M, two closing brackets
+r16	keep	11		55	small low sign like nur in r04, without the 3-like form of nun
+r16	replace	13	derjenigen	50	d-loop with a straight stroke, no upper loop as in durch; same sign as in page053 r13
+r17	delete	1		70	the frame repeats the end of r18: this is the formula of r18 word 8 with its exclamation mark
+r18	formula	8	$\mathfrak{V}(\mathfrak{M})$!	82	V(M) followed by an exclamation mark, partly cut off by the frame
+r18	move	1-8	after r19:14	70	written above the line; the enclosing line below it ends in a pointed caret after the full stop of r19
+r18	keep	2-3		75	two outlines close together, one compound
+r19	formula	3	$\mathfrak{V}(\mathfrak{M})$	82	V(M) as in r16
+r19	formula	9	$\mathfrak{M}$	85	M in the German manner
+r20	keep	12-14		75	full stop, low opening quotation mark, then two clear outlines; no closing mark found
+r22	formula	1	$a_1 \dots a_m \quad b_1 \dots b_n \quad \vdots \quad k_1 \dots k_s$	85	array in three lines with upright dots before the last; the last line lies in frame r23
+r22	keep	4-5		75	two outlines, one compound
+r22	insert	after 5	?	45	faint looped sign at the start of the third line, before the product; perhaps ist
+r22	insert	after 5	$m \cdot n \cdot \dots \cdot s$	80	product at the right end of the third line, inside the box (cut by frame r23), follows the faint sign
+r23	delete	5		65	what stands there is the lower part of the array of r22, not a further formula
+r25	new	after r25:4	durch ein element ? ?	50	end of the line of r24, right of its frame: durch (d-loop, double stroke), ein, element, then an outline beginning like repräsentant-, a small hook (hat?) and a full stop; seen only in the overview
+r25	keep	1-4		85	four clear outlines below the line, their bracket points up to the place after the comma of r24; the sentence goes on in the line itself

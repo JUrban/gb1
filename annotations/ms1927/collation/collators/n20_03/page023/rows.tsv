@@ -1,0 +1,22 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	1:hierauf 2:ist 3:nun 4:zunächst 5:zu 6:sagen, 7:dass 8:diese 9:beispiele 10:jedenfalls 11:nicht 12:vom 13:physikalischen 14:standpunkt		
+r02	1:vorgebracht 2:werden 3:können, 4:noch 5:auch 6:von 7:dem 8:der 9:sinnlichen 10:wahrnehmung 11:.		
+r03	1:die 2:gültigkeit 3:der 4:euklidischen 5:geometrie 6:für 7:die 8:räumlichen 9:anordnungsverhältnisse 10:der 11:wirklichkeit 12:wird		
+r04	1:in 2:der 3:neueren 4:physik 5:bestritten. 6:auch 7:dass 8:eine 9:bewegung 10:auf 11:einer 12:strecke 13:etwa 14:von 15:der 16:länge 17:1		
+r05	1:aus 2:einer 3:aufeinanderfolge 4:von 5:bewegungen 6:auf 7:strecken 8:von 9:den 10:längen 11:¤, 12:¤ 13:.		'von den längen': ending, expected: von der länge (Possible as it stands; compare the preceding row.)
+r06	1:besteht, 2:kann 3:vom 4:standpunkt 5:der 6:physik 7:keineswegs 8:als 9:ausgemacht 10:gelten.		
+r07	1:eine 2:solche 3:zerlegung 4:ist 5:eine 6:rein 7:mathematische 8:konstruktion, 9:der 10:in 11:der 12:physikalischen 13:feststellung		
+r08	1:nur 2:die 3:anfangsglieder 4:entsprechen, 5:und 6:die 7:meinung, 8:dass 9:wir 10:gemäss 11:den 12:anfangsgliedern 13:immer 14:weiter		
+r09	1:zerlegen 2:können, 3:hat 4:keinerlei 5:physikalische 6:erkenntnisgrundlage		
+r10	1:und 2:charakteristische 3:seite 4:der 5:neueren 6:physik 7:, 8:dass 9:man 10:~~sich~~	word 10 taken as struck out	'und charakteristische': order, expected: wesentliche und charakteristische (Insertion that belongs after "wesentliche" in the same row.)
+r11	1:es 2:ist 3:gerade 4:eine 5:wesentliche	words 1-5 taken as an insertion into r10	
+r12	1:sich 2:überall 3:durch 4:erfahrung 5:und 6:theorie 7:gedrängt, 8:von 9:dem 10:prinzip 11:losmacht, 12:dass, 13:was 14:in		'gedrängt, von': missing, expected: sieht | fühlt (Parses as a participle phrase, but the comma placing is odd.)
+r13	1:den 2:gewöhnlichen 3:grössen 4:verhältnissen 5:stimmt, 6:auch 7:im 8:ganz 9:grossen 10:und 11:im 12:ganz 13:kleinen 14:zutreffen 15:müsse.		'grössen verhältnissen': split, expected: grössenverhältnissen (One compound noun.)
+r14	1:die 2:leugnung 3:dieses 4:prinzips 5:für 6:das 7:grosse 8:bildet 9:den 10:wesentlichen 11:gedanken 12:der 13:allgemeinen 14:relativitätstheorie		
+r15	1:und 2:die 3:leugnung 4:für 5:das 6:kleine 7:ein 8:wesentliches 9:moment 10:der 11:quantentheorie.		
+r16	1:(diese 2:dinge 3:hat 4:hilbert 5:des 6:näheren 7:in 8:seiner 9:vorlesung 10:über 11:das 12:unendliche 13:ausgeführt.)		
+r17	1:und 2:die 3:unendliche 4:tonreihe 5:ist 6:physikalisch 7:gewiss 8:nicht 9:zu 10:realisieren, 11:da		'und die unendliche': word, expected: auch die | und auch die (A new example starts; "auch" is more natural.)
+r18	1:die 2:schwingungen 3:von 4:einer 5:gewissen 6:frequenz 7:an 8:gar 9:nicht 10:mehr 11:akustisch 12:wirken.		
+r19	1:beruft 2:man 3:sich 4:aber 5:nicht 6:auf 7:die 8:physik 9:und 10:auf 11:die 12:erfahrung, 13:sondern 14:auf 15:die 16:intuitive 17:erfassung 18:- 19:oder 20:um 21:den		
+r20	1:kantischen 2:ausdruck 3:zu 4:gebrauchen, 5:auf 6:reine 7:anschauung 8:- 9:oder 10:nach 11:husserl 12:auf 13:die 14:wesenserkenntnis, 15:so		

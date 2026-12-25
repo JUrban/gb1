@@ -1,0 +1,22 @@
+r01	insert	after 10	~~?~~	45	bowl-shaped outline with a tick and long upstroke at the right end, between and touching the two strike-out lines
+r02	insert	after 0	?	15	tall V with a small loop at its right end, at the margin before r03; probably a mark tying in an addition, not a word
+r03	keep	1-2		50	two small separate outlines stand here, und and a z-like sign; no plain contradiction seen
+r03	keep	9-10		45	small high stroke, then the same z-like sign as word 2, set a little lower
+r04	replace	7	wird	60	single raised c-curve without any ending, the sign used for wird elsewhere (it can also stand for werden)
+r05	replace	2	wollten	55	begins with an open shallow bowl as in the w-words, not with the small s-loop; long upstroke and hooked ending
+r07	insert	after 3	~~dass es~~	65	two outlines heavily struck out right after the comma, before the struck die: an e-shaped sign and a blotted small one
+r07	keep	8		80	clear als sign after the end of the strike-out line, itself not struck
+r08	keep	4		55	one outline with t-hook ending; nothing in the ink against the reading
+r13	insert	after 10	~~folgen~~	45	heavily struck second part of the compound (long descender as in folge); the valid second part is written above it
+r14	replace	1	zahlen	65	same outline as zahlen in r13 word 4 (g-loop with dot)
+r14	insert	after 14	? und ?	65	written below addition und multiplikation, under a line and joined by a brace at the right: an outline, the und sign, a z-like outline
+r14	insert	after 17	~~folgen~~	40	struck second part of the compound under the corrected one, as in r13
+r16	insert	after 0	~~? ? hatten wir ? die normalfolgen~~	70	line begins with a blotted sign, then six outlines under a double strike-out line, before the valid die; first signs and the g-shaped one uncertain
+r17	replace	2	4	75	clear digit 4 before eigenschaften
+r17	insert	after 1	~~?~~	75	heavily scribbled-out writing between mit and the digit 4
+r18	insert	after 5	~~? die schwierigkeit~~	70	three outlines under a double strike-out line between aber and eine; the last equals schwierigkeit (word 8), the first is a c/e-shaped sign
+r19	delete	1		70	no formula: foot of the long bracket stroke that comes down from r18, with cross strokes hatched out
+r19	replace	3	s.	85	German-script S with a full stop, abbreviation of Seite
+r19	insert	after 3	~~28~~	50	two-digit number blotted out, first digit 2, second not certain
+r19	replace	4	30	92	digits 3 and 0 in longhand: a page reference
+r19	keep	2		90	auf in longhand, belongs to the page reference at the foot of the page

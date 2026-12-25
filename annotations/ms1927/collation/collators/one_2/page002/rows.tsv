@@ -1,0 +1,22 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:aus 2:der 3:dedekindschen 4:theorie 5:das 6:axiomsystem 7:von 8:zermelo 9:aus 10:freges 11:theorie		'zermelo ^ aus': missing, expected: und | , (two parallel members without a connection)
+r01	1:die 2:theorie 3:von 4:russell 5:und 6:wh. 7:aber 8:bei 9:dieser 10:umgestaltung 11:musste 12:das		
+r02	1:eigentliche 2:methodische 3:ziel 4:preisgegeben 5:werden. 6:~~¤~~ 7:von 8:der 9:beabsichtigten 10:logischen 11:herleitung	word 6 taken as struck out	
+r03	1:kommt 2:man 3:zurück 4:auf 5:die 6:axiomatische 7:methode. 8:allerdings 9:wurde 10:durch 11:die 12:neuen 13:theorien		'kommt man': word, expected: kam man (the surrounding narrative is in the past tense)
+r04	1:¤		
+r05	1:nicht 2:nur 3:die 4:zahlentheorie, 5:sondern 6:auch 7:die 8:analysis 9:und 10:mengenlehre 11:umfasst.		
+r06	1:durch 2:diese 3:entwicklung 4:der 5:dinge 6:wurde 7:zwar 8:der 9:mathematische 10:betrieb 11:gar 12:nicht 13:behelligt, 14:aber 15:in		
+r07	1:prinzipieller 2:hinsicht 3:verlor 4:der 5:von 6:den 7:anhängern 8:des 9:aktual 10:unendlichen 11:vertretene		
+r08	1:standpunkt 2:an 3:gewicht, 4:das 5:heisst 6:derjenige, 7:wonach 8:das 9:endliche 10:nur 11:einen 12:singulären 13:zufall, 14:das 15:unendliche		'zufall': word, expected: fall | sonderfall | grenzfall (the contrast is 'den allgemeinen fall')
+r09	1:den 2:allgemeinen 3:fall 4:bildet, 5:aus 6:dessen 7:betrachtung 8:man 9:erst 10:das 11:richtige 12:verständnis 13:des 14:endlichen 15:gewinne.		
+r10	1:im 2:gegensatz 3:zu 4:dieser 5:auffassung 6:kommt 7:wieder 8:~~¤~~ 9:~~-~~ 10:diejenigen 11:stark 12:zu 13:wort, 14:welche 15:das	words 8-9 taken as struck out	'kommt wieder': word, expected: kamen wieder | kommen wieder (the subject 'diejenigen' is plural and 'ablehnten' is past)
+r11	1:aktual 2:unendliche 3:ablehnten 4:und 5:denen 6:auch 7:schon 8:die 9:anwendung 10:des 11:unendlichen, 12:wie 13:sie		
+r12	1:in 2:der 3:üblichen 4:analysis 5:sich 6:findet, 7:zu 8:weit 9:ging. 10:nämlich 11:in 12:der		
+r13	1:strengen 2:analysis 3:ist 4:zwar 5:das 6:unendlich 7:kleine 8:und 9:unendlich 10:grosse 11:eliminiert, 12:aber 13:das 14:unendliche 15:tritt		
+r14	1:mit 2:unendlichen 3:gesamtheiten, 4:und 5:diese 6:art 7:des 8:unendlichen. 9:es		'unendlichen. es': word, expected: unendlichen ist es | unendlichen es (the full stop cuts the sentence; order of 'ist es' disturbed)
+r15	1:noch 2:wesentlich 3:auf 4:in 5:dem 6:operieren		
+r16	1:auch	word 1 taken as an insertion into r17	
+r17	1:ist 2:, 3:die 4:durch 5:die 6:cantorsche 7:mengenlehre 8:stark 9:ausgearbeitet 10:wurde. 11:insbesondere 12:ist 13:hier		'ist auch , die': missing, expected: ist es auch, die ('es' is lacking or displaced from the row before) || 'ausgearbeitet': word, expected: ausgebildet | herausgearbeitet ('stark ausgearbeitet' is unusual)
+r18	(nothing read)		
+r19	1:kronecker 2:zu 3:nennen 4:. 5:ich 6:möchte 7:hier 8:noch 9:nicht 10:vorgreifen, 11:sondern 12:im 13:zusammenhang		
+r20	1:der 2:darlegungen 3:näher 4:ausführen, 5:in 6:welchem 7:sinne 8:dies 9:der 10:fall 11:ist.		

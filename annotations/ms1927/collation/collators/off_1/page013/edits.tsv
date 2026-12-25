@@ -1,0 +1,66 @@
+r01	insert	after 5	~~?~~	50	a longer outline heavily struck out on the line; "einheiten" is written above it as the replacement
+r02	formula	1	$\mathfrak{M}+\mathfrak{N}$	90	longhand
+r02	formula	7	$(p\cdot n+q\cdot m,\ m\cdot n)$	95	one bracketed pair in longhand
+r02	delete	8-9		85	comma and second mark are part of the one formula at 7
+r03	formula	2	$(p,m)$	95	bracketed pair
+r03	delete	3-4		80	only one bracketed pair stands here, already covered by 2
+r03	formula	6	$\mathfrak{M}$	88	letter M
+r03	formula	8	$(q,n)$	95	bracketed pair
+r03	formula	10	$\mathfrak{N}$	88	letter N
+r03	formula	13	$\mathfrak{M}$	88	letter M, start of the note at the right margin
+r03	formula	17	$\mathfrak{N}$	88	letter N
+r04	formula	2	$\mathfrak{M}$	88	letter M
+r04	formula	6	$\mathfrak{N}$	88	letter N
+r05	formula	3	$\mathfrak{M}\cdot\mathfrak{N}$	90	longhand
+r05	formula	8	$(p\cdot q,\ m\cdot n)$	95	one bracketed pair in longhand
+r05	delete	9-10		85	comma and second mark are part of the one formula at 8
+r06	formula	2	$(p,m)$	95	bracketed pair
+r06	formula	4	$\mathfrak{M}$	88	letter M
+r06	formula	6	$(q,n)$	95	bracketed pair
+r06	formula	8	$\mathfrak{N}$	88	letter N
+r08	formula	4	$(p,m)$	90	second letter blotted out (looks like q), m written above it
+r08	formula	8	$p<m$	95	longhand; no outline follows it before the brace
+r08	formula	12	$(\frac{m}{n})$	95	fraction in brackets
+r08	delete	13		75	the closing bracket belongs to the formula (m/n)
+r08	move	9-13	after r09:13	80	first line of a four-line note at the right, held together by a brace whose tip points to the end of "usw." in r09; the note runs on in r09 14-18, r10, r11 14-17
+r09	formula	7	$(p,m)$	95	bracketed pair
+r09	formula	11	$p<2\cdot m$	95	longhand
+r09	formula	14	$(\frac{m}{n})$	95	second line of the note in the brace
+r09	formula	18	$\mathfrak{M}$	85	letter M at the right edge
+r11	formula	2	$\sqrt{2}$	97	root sign with 2
+r11	formula	8	$p,m$	93	no brackets on the paper
+r11	formula	12	$p^2<2m^2$	95	longhand
+r11	formula	14	$(m,n)$	95	last line of the note in the brace
+r11	formula	16	$\mathfrak{M}$	88	letter M
+r11	move	14-17	after r10:5	88	last line of the note in the brace, directly below the line of r10
+r12	insert	after 0	~~?~~	35	a sign before "das" crossed out with several strokes, probably a cancelled insertion mark
+r13	delete	10		75	no outline after "eigenschaften:"; the "es" is the one at the start of r14
+r13	insert	after 9	~~?~~	40	at the right a framed note, about two lines, struck out with several strokes; begins with a V mark
+r16	formula	2	$\mathfrak{M}+\mathfrak{N}$	90	longhand
+r16	formula	4	$\mathfrak{M}$	88	letter M
+r18	formula	1	$\mathfrak{M}$	88	letter M
+r18	formula	3	$\mathfrak{N}$	88	letter N
+r19	formula	1	$\mathfrak{M}+X=\mathfrak{N}$	90	longhand
+r19	formula	3	$\mathfrak{N}+X=\mathfrak{M}$	90	longhand
+r20	delete	10		70	only a long dash between the two brackets
+r20	replace	12	sind	40	a single small epsilon-like sign, nearest to the sign for "sind" in r15 and r17; too small for "wieder"
+r20	formula	13	$<$	90	less-than sign after the opening quotation mark
+r21	insert	after 0	$>$	88	greater-than sign with closing quotation mark, after the comma; "definiert" stands below it
+r22	insert	after 3	~~eine~~	40	a short dash blotted out with small crossing strokes between "gibt" and "für"
+r23	formula	2	$\mathfrak{E}$	82	letter E with a loop at the top
+r24	formula	1	$\mathfrak{M}\cdot\mathfrak{E}=\mathfrak{M}$	90	longhand
+r24	formula	4	$\mathfrak{M}$	88	letter M before the closing bracket
+r24	insert	after 13	~~?~~	60	a blotted, struck sign after "folgt" at the right edge
+r24	move	8-13	after r25:11	80	a curved line runs from before the bracket down to behind "lösung." in r25; "aus dem vorigen)" stands directly below "folgt" and continues it
+r25	formula	4	$\mathfrak{M}\cdot X=\mathfrak{E}$	90	longhand
+r25	formula	8	$\mathfrak{M}$	88	letter M
+r25	replace	12	aus	60	the stroke before "aus" is a line drawn down from "folgt" in r24, not an opening bracket
+r26	formula	2	$\mathfrak{E}=(1)$	88	longhand, the E blotted at the foot
+r26	formula	5	$\mathfrak{M}=(n)$	90	longhand
+r26	formula	9	$\mathfrak{M}+\mathfrak{E}=(n')$	90	longhand, stroke after n
+r27	formula	2	$(n)\cdot\mathfrak{M}=(1)$	85	M.(n) on the line is struck out, (n).M written below in its place; right side: a blotted letter replaced by 1
+r27	formula	5	$\mathfrak{M}=(\frac{1}{n})$	85	numerator: a blotted letter (k) replaced by 1
+r27	formula	9	$(\frac{k'}{n})=(\frac{k}{n})+(\frac{1}{n})$	82	small, at the right edge; the equals sign is blotted
+r27	move	6-9	after r28:1	65	first line of a note behind a brace, whose tip stands at the end of the formula of r28; it comes before the second line (n).(k/n)=(k)
+r28	formula	1	$(\frac{1}{n})\cdot(k)=(\frac{k}{n})$	93	longhand, left of the brace
+r28	insert	after 1	$(n)\cdot(\frac{k}{n})=(k)$	85	second line behind the brace; in reading order it follows the words moved here from r27

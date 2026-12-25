@@ -1,0 +1,19 @@
+r00	delete	1		95	only the dark upper edge of the sheet
+r02	insert	after 3	?	60	at least one more long outline after the joined "durch die", at the right margin; not read
+r02	move	1-3	after r04:4	65	a line leads from the start of this addition down into the crossed-out words that follow r04
+r04	move	1-4	after r05:8	80	a line leads from the left of this addition down to the start of the crossed-out words in r05
+r05	keep	5-8		78	outlines clear, semicolon after word 8; the crossed-out passage follows
+r06	delete	11		72	between "beziehung" and "zufrieden" there is no outline, no loop of "auch"
+r07	keep	1-3		82	"nämlich", a crossed-out sign, "die", "axiomatik" in this order
+r09	keep	5		50	one short outline, ending not distinguishable
+r14	keep	1-3		80	three outlines, no small sign between them
+r16	move	1	after r15:3	85	line above the word hooks up between word 3 and word 4 of r15
+r18	keep	5-7		88	the three signs stand in this order
+r19	move	1	after r18:3	87	small sign under a caret whose point goes up between word 3 and word 4 of r18
+r19	keep	8-9		85	the signs follow a crossed-out word; nothing between
+r21	replace	7	verfolgen	35	ending is a small wave, no clear t; not certain
+r23	insert	after 9	und einer operation des weitergehens	85	first line continues to the right in the r24 frame: sign for und, raised einer, then the three outlines read in r24 as 12-14
+r23	replace	8	ding	40	same outline as the crossed-out "ding 1" in r26; ending not written
+r24	delete	12-14		85	these outlines stand in the upper line, continuing r23 after the figure 1 (inserted there)
+r24	keep	11		50	written above a line over "dinges" (r25), so directly before it
+r25	move	1-2	after r24:11	82	the two outlines end the lower line, after the small word written above

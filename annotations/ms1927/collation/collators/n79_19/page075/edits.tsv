@@ -1,0 +1,47 @@
+r02	formula	1	$\alpha$	93	Greek alpha before the bracket, item letter
+r02	formula	4	$A$	95	Latin A
+r05	keep	8-9		60	one outline for the noun, then the small sign of the article; ending not clearly marked as plural
+r05	keep	14		75	the raised small sign for ist (like a 2), with a short dash above it; not the looped sign for sind
+r06	formula	1	$\beta$	95	Greek beta before the bracket, item letter
+r06	formula	2	$A \& B$	96	Latin A and B
+r06	struck	5		85	a small sign scribbled over with several strokes before wenn; no formula
+r06	formula	7	$A$	96	Latin A
+r06	formula	9	$B$	96	Latin B
+r07	formula	1	$A \vee B$	96	Latin A and B
+r07	formula	5	$A$	96	Latin A
+r07	formula	7	$B$	96	Latin B
+r08	formula	1	$\overline{A}$	95	bar over A
+r08	formula	5	$A$	96	no bar
+r09	formula	1	$A \to B$	96	Latin A and B
+r09	formula	6	$\overline{A} \vee B$	95	bar over A only
+r10	formula	1	$A$	96	Latin A
+r10	formula	4	$B$	96	Latin B
+r11	formula	1	$A \rightleftarrows B$	92	two arrows one above the other, upper to the right, lower to the left; a further long arrow after B is struck out
+r11	formula	6	$(A \to B) \& (B \to A)$	95	both brackets clear
+r12	formula	1	$\gamma$	90	Greek gamma before the bracket, item letter
+r12	keep	5-6		75	two outlines on the paper, neither struck out; the second begins with the s-like sign for aus
+r12	replace	11-12	für alle	30	only one joined outline below the line, a slanting stroke with a small loop; may be für + alle rather than für + die
+r13	replace	1-2	durchprobieren	50	the sign for durch stands close to the next outline, not struck out; may be one word, the infinitive to wir können
+r14	formula	4	$\circledast$	85	asterisk in a circle, reference mark at the head of the boxed addition; the same mark stands at the end of r23
+r14	keep	5-8		85	boxed addition headed by the circled asterisk, whose counterpart stands at the right end of r23 after the exclamation mark; the noun follows in r15
+r15	formula	2	$A \vee (B \& C)$	92	second line of the box
+r15	formula	5	$(A \vee B) \& (A \vee C)$	90	second line of the box, partly overwritten
+r15	move	1-5	after r23:5	85	inside the box headed by the circled asterisk, continues r14 words 5-8; the counterpart mark is at the end of r23
+r16	formula	1	$A \& (B \vee C)$	90	third line of the box, left side; the & runs into the A
+r16	insert	after 1	" " $(A \& B) \vee (A \& C)$	88	two ditto marks (for ersetzbar durch) and the right side of the third line in the box
+r16	move	1	after r23:5	82	third line of the same box, follows r15; goes with the circled asterisk (together with the insertion after word 1)
+r17	formula	1	$\delta$	90	Greek delta before the bracket, item letter
+r17	keep	5-6		85	two separate outlines, neither struck out
+r19	formula	1	$\overline{A \& B}$	95	one bar over the whole; a small struck sign follows
+r19	formula	4	$\overline{A} \vee \overline{B}$	95	two separate bars
+r20	formula	1	$\overline{A \vee B}$	94	one bar over the whole
+r20	insert	after 1	" " $\overline{A} \& \overline{B}$ "	90	two ditto marks (ist, durch), formula with two separate bars, ditto mark (ersetzbar)
+r20	formula	2	$A \& A$	92	marginal group at the right, first line
+r20	formula	4	$A$	92	marginal group at the right, first line
+r20	insert	after 4	$A \vee A$ " $A$	88	second line of the marginal group, ditto mark for durch
+r20	move	2-4	after r21:1	60	marginal group at the right, set off by a long curved line from the column of barred formulas; it runs on into r21 words 2-4 (the A v A line goes with it)
+r21	formula	1	$\overline{A \to B}$	94	one bar over the whole
+r21	insert	after 1	" " $A \& \overline{B}$ "	92	two ditto marks, formula with bar over B only, ditto mark; a struck A & B stands further right
+r21	keep	4		80	outline clear; the next word stands below it in r23, inside the same curved line
+r23	keep	4		65	same body as rechnen on page 74 r05, with the ending -ung, then an exclamation mark; the long curve through its foot is the border of the marginal group, not a strike-out
+r23	formula	5	$\circledast$	88	asterisk in a circle, the counterpart of the mark at the box in r14

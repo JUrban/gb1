@@ -1,0 +1,1338 @@
+[
+{
+"id": "50.00",
+"name": "IMG_1115_L",
+"li": 0,
+"line": 0,
+"text": "46. wir begegnen da zunächst einer schwierigkeit: nämlich der, dass sich die definition",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.01",
+"name": "IMG_1115_L",
+"li": 1,
+"line": 1,
+"text": "von zahlentheoretischen funktionen durch rekursion nicht so ohne weiteres in unsern formalismus einordnet.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.02",
+"name": "IMG_1115_L",
+"li": 2,
+"line": 2,
+"text": "man hat schon mühe bei der einführung der addition und multiplikation.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.03",
+"name": "IMG_1115_L",
+"li": 3,
+"line": 3,
+"text": "sehen wir aber einmal davon ab",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.04",
+"name": "IMG_1115_L",
+"li": 4,
+"line": 4,
+"text": "und überlegen wir uns, wie sich die theorie der reellen zahlen darstellen würde. eine reelle zahl wird gegeben",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.07",
+"name": "IMG_1115_L",
+"li": 7,
+"line": 7,
+"text": "durch eine menge von paaren. ¤ äquivalente relationen! zu ¤ . auf die dinge wird definiert durch eine relation ¤, welche aus der grundbeziehung ¤ und ¤ mit hilfe der logischen operationen ¤ unter hinzunahme arithmetischer operationen, die wie ¤ , ¤ durch elementare rekursion definiert sind wobei",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.08",
+"name": "IMG_1115_L",
+"li": 8,
+"line": 8,
+"text": "forderungen ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.10",
+"name": "IMG_1115_L",
+"li": 10,
+"line": 10,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.11",
+"name": "IMG_1115_L",
+"li": 11,
+"line": 11,
+"text": "einschaltung",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.12",
+"name": "IMG_1115_L",
+"li": 12,
+"line": 12,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.13",
+"name": "IMG_1115_L",
+"li": 13,
+"line": 13,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.14",
+"name": "IMG_1115_L",
+"li": 14,
+"line": 14,
+"text": "aussagen über eine relation. ¤). relationenprädikat. beispiel für prädikatenrelation",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.15",
+"name": "IMG_1115_L",
+"li": 15,
+"line": 15,
+"text": "menge von reellen zahlen. prädikat ¤ äquivalenz ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.17",
+"name": "IMG_1115_L",
+"li": 17,
+"line": 17,
+"text": "¤die obere grenze wird dargestellt durch die vereinigungsmenge (mit definierender relation ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.18",
+"name": "IMG_1115_L",
+"li": 18,
+"line": 18,
+"text": "das paar ¤ gehört dann zur vereinigungsmenge, das heisst ¤ ist dann und",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.19",
+"name": "IMG_1115_L",
+"li": 19,
+"line": 19,
+"text": "nur dann erfüllt, wenn ¤ einer der mengen angehört, welche die bedingung ¤ erfüllen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.20",
+"name": "IMG_1115_L",
+"li": 20,
+"line": 20,
+"text": "¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "50.22",
+"name": "IMG_1115_L",
+"li": 22,
+"line": 22,
+"text": "nun gehört aber diese relation mehr nicht zu denen, die wir gebildet hatten , und zwar hängt das jeweils in der rekursion die definierenden ausdrücke durch einsetzung aus den funktionswerten der vorhergehenden",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.00",
+"name": "IMG_1115_R",
+"li": 0,
+"line": 0,
+"text": "47.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.01",
+"name": "IMG_1115_R",
+"li": 1,
+"line": 1,
+"text": "gar nicht von der besonderen art unserer abgrenzung ab. vielmehr sehen wir folgendes: die von",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.02",
+"name": "IMG_1115_R",
+"li": 2,
+"line": 2,
+"text": "¤ abhängige aussage, enthält das existenz zeichen ¤ , wo",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.03",
+"name": "IMG_1115_R",
+"li": 3,
+"line": 3,
+"text": "¤ die variable ist, für die als individuen die zugelassenen relationen in betracht kommen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.04",
+"name": "IMG_1115_R",
+"li": 4,
+"line": 4,
+"text": "das ist jedenfalls eine erweiterung des formalismus.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.05",
+"name": "IMG_1115_R",
+"li": 5,
+"line": 5,
+"text": "um dieser schwierigkeit zu entgehen, führt ¤. hier das axiom der reduzierbarkeit ein",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.07",
+"name": "IMG_1115_R",
+"li": 7,
+"line": 7,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.08",
+"name": "IMG_1115_R",
+"li": 8,
+"line": 8,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.09",
+"name": "IMG_1115_R",
+"li": 9,
+"line": 9,
+"text": "wobei für ¤ irgend ein ausdruck eventuell von höherem charakter gesetzt werden kann, der nur ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.10",
+"name": "IMG_1115_R",
+"li": 10,
+"line": 10,
+"text": "bzw ¤ als freie variablen enthält.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.11",
+"name": "IMG_1115_R",
+"li": 11,
+"line": 11,
+"text": "dieses axiom ist mathematisch sehr bedenklicher art. nämlich entweder man nehme bestimmte",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.12",
+"name": "IMG_1115_R",
+"li": 12,
+"line": 12,
+"text": "grund beziehungen, dann ist gar nicht , dass es richtig ist. (abzählbarkeit.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.13",
+"name": "IMG_1115_R",
+"li": 13,
+"line": 13,
+"text": "oder man fasst das axiom auf als eine forderung an das system der grundbeziehungen,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.14",
+"name": "IMG_1115_R",
+"li": 14,
+"line": 14,
+"text": "dann wird ja die mannigfaltigkeit, die man ja erst aus der logik gewinnen will, schon",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.15",
+"name": "IMG_1115_R",
+"li": 15,
+"line": 15,
+"text": "in den bereich der grundbeziehungen gelegt. ¤ s. 48.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "51.16",
+"name": "IMG_1115_R",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.01",
+"name": "IMG_1116_L",
+"li": 1,
+"line": 1,
+"text": "48.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.08",
+"name": "IMG_1116_L",
+"li": 8,
+"line": 8,
+"text": "¤ also auch für die theorie der reellen zahlen leistet uns der standpunkt der logischen begriff",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.09",
+"name": "IMG_1116_L",
+"li": 9,
+"line": 9,
+"text": "wenn wir nun dieses unternehmen aufgeben, so können wir doch",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.10",
+"name": "IMG_1116_L",
+"li": 10,
+"line": 10,
+"text": "mit hilfe der methode der logischen formalisation und der gedanken der mengenlehre einen gewinn erzielen .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.11",
+"name": "IMG_1116_L",
+"li": 11,
+"line": 11,
+"text": "nämlich wir können die axiomensysteme für die ganzen und für die reellen zahlen,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.12",
+"name": "IMG_1116_L",
+"li": 12,
+"line": 12,
+"text": "die zunächst getrennt waren und denen auch bei der anschaulichen begründung die hinzunahme zweier",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.13",
+"name": "IMG_1116_L",
+"li": 13,
+"line": 13,
+"text": "postulate entsprach, in ein axiomensystem vereinigen, welches dann auch für den aufbau der mengenlehre",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.14",
+"name": "IMG_1116_L",
+"li": 14,
+"line": 14,
+"text": "als grundlage dienen kann. axiomen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.15",
+"name": "IMG_1116_L",
+"li": 15,
+"line": 15,
+"text": "system von zermelo.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.16",
+"name": "IMG_1116_L",
+"li": 16,
+"line": 16,
+"text": "der leitgedanke bei diesem axiomsystem ist folgender: die paradoxien",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.17",
+"name": "IMG_1116_L",
+"li": 17,
+"line": 17,
+"text": "haben gezeigt, dass nicht jede zusammenfassung von dingen zu einer menge zulässig ist, sofern",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.18",
+"name": "IMG_1116_L",
+"li": 18,
+"line": 18,
+"text": "wenigstens jede menge als ein ding aufgefasst wird.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.19",
+"name": "IMG_1116_L",
+"li": 19,
+"line": 19,
+"text": "nun erkennt man, dass zur vermeidung der paradoxien folgende beschränkungen genügt:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "52.20",
+"name": "IMG_1116_L",
+"li": 20,
+"line": 20,
+"text": "1) die dinge, welche den umfang eines prädikates ausmachen, dürfen nur",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.00",
+"name": "IMG_1116_R",
+"li": 0,
+"line": 0,
+"text": "49.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.01",
+"name": "IMG_1116_R",
+"li": 1,
+"line": 1,
+"text": "dann zu einer menge zusammengefasst werden, wenn sie sämtlich bereits in irgend einer menge enthalten sind.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.02",
+"name": "IMG_1116_R",
+"li": 2,
+"line": 2,
+"text": "2) die vereinigung (das zusammendrängen) von mengen zu einer menge ist nur dann zulässig, wenn die betrachteten",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.04",
+"name": "IMG_1116_R",
+"li": 4,
+"line": 4,
+"text": "mengen ihrerseits elemente einer menge sind",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.05",
+"name": "IMG_1116_R",
+"li": 5,
+"line": 5,
+"text": "die durchführung dieses gedankens geschieht axiomatisch. wir haben ein system von dingen, welche wir mengen nennen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.06",
+"name": "IMG_1116_R",
+"li": 6,
+"line": 6,
+"text": "(finsler man ¤ ursprünglich liess z. auch dinge zu, die nicht dinge sind.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.07",
+"name": "IMG_1116_R",
+"li": 7,
+"line": 7,
+"text": "wir haben eine grundbeziehung ¤ „¤ ist element von ¤ “.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.08",
+"name": "IMG_1116_R",
+"li": 8,
+"line": 8,
+"text": "aus dieser können durch die logischen zusammensetzungen mit ¤ weitere",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.09",
+"name": "IMG_1116_R",
+"li": 9,
+"line": 9,
+"text": "relationen und prädikate gebildet werden. (um diese formel aufzuschreiben, muss formal auch die identitätsbeziehung",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.10",
+"name": "IMG_1116_R",
+"li": 10,
+"line": 10,
+"text": "eingeführt werden ¤ .) für ein durch eine eigenschaft eindeutig bestimmtes ding kann ein eigenname",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.11",
+"name": "IMG_1116_R",
+"li": 11,
+"line": 11,
+"text": "eingeführt werden; desgleichen eigennamen für funktionen. wenn durch eine gewisse beziehung ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.12",
+"name": "IMG_1116_R",
+"li": 12,
+"line": 12,
+"text": "zu jedem ¤ eindeutig ein ¤ bestimmt ist. ¤ , ¤ . „durch, welches“ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.13",
+"name": "IMG_1116_R",
+"li": 13,
+"line": 13,
+"text": "eindeutigkeits axiom: eine menge ist eindeutig durch ihre elemente bestimmt. nun existenz axiome: 1a) es gibt mindestens ein ding.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.14",
+"name": "IMG_1116_R",
+"li": 14,
+"line": 14,
+"text": "1b) ist ¤ ein ding, und ¤ ist nicht element von ¤ , so ist ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.15",
+"name": "IMG_1116_R",
+"li": 15,
+"line": 15,
+"text": "wieder ein ding, das heisst es gibt eine menge, die ausser den elementen von ¤ noch ¤, aber sonst",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.16",
+"name": "IMG_1116_R",
+"li": 16,
+"line": 16,
+"text": "kein element enthält.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.17",
+"name": "IMG_1116_R",
+"li": 17,
+"line": 17,
+"text": "2) wenn alle dinge, die eine eigenschaft ¤ haben zu einer gewissen menge ¤ als elemente gehören,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.18",
+"name": "IMG_1116_R",
+"li": 18,
+"line": 18,
+"text": "so gibt es eine menge, welche mit dem umfang von ¤ übereinstimmt.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.19",
+"name": "IMG_1116_R",
+"li": 19,
+"line": 19,
+"text": "dies gilt auch falls in ¤ noch eine",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.20",
+"name": "IMG_1116_R",
+"li": 20,
+"line": 20,
+"text": "variable als parameter auftritt. ¤ beispiel:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.21",
+"name": "IMG_1116_R",
+"li": 21,
+"line": 21,
+"text": "die nullmenge.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.22",
+"name": "IMG_1116_R",
+"li": 22,
+"line": 22,
+"text": "3) zu jeder menge von mengen existiert die vereinigungsmenge.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.23",
+"name": "IMG_1116_R",
+"li": 23,
+"line": 23,
+"text": "die menge aller teilmengen von ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.24",
+"name": "IMG_1116_R",
+"li": 24,
+"line": 24,
+"text": "4) zu jeder menge existiert die menge aller teilmengen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "53.25",
+"name": "IMG_1116_R",
+"li": 25,
+"line": 25,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.00",
+"name": "IMG_1117_L",
+"li": 0,
+"line": 0,
+"text": "50.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.02",
+"name": "IMG_1117_L",
+"li": 2,
+"line": 2,
+"text": "aus den axiomen 1) und 2) bekommen wir zunächst die existenz der „nullmenge“.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.03",
+"name": "IMG_1117_L",
+"li": 3,
+"line": 3,
+"text": "und die existenz von ¤ und weiter für irgend endlich viele dinge ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.04",
+"name": "IMG_1117_L",
+"li": 4,
+"line": 4,
+"text": "die menge , welche diese und nur diese dinge zu elementen haben.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.05",
+"name": "IMG_1117_L",
+"li": 5,
+"line": 5,
+"text": "dagegen brauchen wir für die existenz einer unendlichen menge ein besonderes axiom. (nach dedekind)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.06",
+"name": "IMG_1117_L",
+"li": 6,
+"line": 6,
+"text": "5) es gibt eine menge, welche die nullmenge als element enthält und ¤ zugleich mit ¤ auch",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.07",
+"name": "IMG_1117_L",
+"li": 7,
+"line": 7,
+"text": "¤ als element enthält. (unendlichkeitsaxiom)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.09",
+"name": "IMG_1117_L",
+"li": 9,
+"line": 9,
+"text": "aus 2), 3) , 4) ergibt sich dann die begründung der analysis .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.10",
+"name": "IMG_1117_L",
+"li": 10,
+"line": 10,
+"text": "für die mengenlehre brauchen wir noch ein weiteres axiom das auswahlaxiom. zermelo hat bemerkt, dass man",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.12",
+"name": "IMG_1117_L",
+"li": 12,
+"line": 12,
+"text": "mit hilfe dieses axioms den wohlordnungssatz beweisen kann, das heisst den satz,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.13",
+"name": "IMG_1117_L",
+"li": 13,
+"line": 13,
+"text": "dass sich jede menge transfinit zählen lässt.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.15",
+"name": "IMG_1117_L",
+"li": 15,
+"line": 15,
+"text": "6) haben wir eine menge ¤ von elementfremden mengen, so gibt es dazu mindestens eine repräsentanten menge",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.16",
+"name": "IMG_1117_L",
+"li": 16,
+"line": 16,
+"text": "(zunächst menge aller teilmengen der vereinigungsmenge von ¤, ¤ . nur menge durch",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.19",
+"name": "IMG_1117_L",
+"li": 19,
+"line": 19,
+"text": "teilmengen von ¤, die mit jedem element von ¤ gerade ein element gemeinsam haben. eine repräsentanten menge ist eine teilmenge von ¤ ¤!",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.20",
+"name": "IMG_1117_L",
+"li": 20,
+"line": 20,
+"text": "das axiom besagt, dass diese menge von der nullmenge verschieden ist. „ ein produkt ist nur 0,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.21",
+"name": "IMG_1117_L",
+"li": 21,
+"line": 21,
+"text": "wenn ein faktor null ist",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.23",
+"name": "IMG_1117_L",
+"li": 23,
+"line": 23,
+"text": "erläutert an endlichen mengen ¤ anzahl der repräsentanten mengen ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "54.24",
+"name": "IMG_1117_L",
+"li": 24,
+"line": 24,
+"text": "verschärfung dieses axioms: wir verlangen, dass überhaupt jede menge die nicht leer ist,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.00",
+"name": "IMG_1117_R",
+"li": 0,
+"line": 0,
+"text": "51.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.01",
+"name": "IMG_1117_R",
+"li": 1,
+"line": 1,
+"text": "51.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.02",
+"name": "IMG_1117_R",
+"li": 2,
+"line": 2,
+"text": "universellen mengenfunktion. davon abgeleitet prädikatenfunktion",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.06",
+"name": "IMG_1117_R",
+"li": 6,
+"line": 6,
+"text": "haben wir ein prädikat ¤, dessen umfang",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.07",
+"name": "IMG_1117_R",
+"li": 7,
+"line": 7,
+"text": "eine von der nullmenge verschiedene menge ist, nehmen wir das ding, welches diese menge repräsentiert.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.09",
+"name": "IMG_1117_R",
+"li": 9,
+"line": 9,
+"text": "wenn insbesondere ¤ nur auf ein ding zutrifft, dann enthält die menge, welche den umfang von ¤ bildet,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.10",
+"name": "IMG_1117_R",
+"li": 10,
+"line": 10,
+"text": "nur element ¤ , dieses muss also der repräsentant sein.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.11",
+"name": "IMG_1117_R",
+"li": 11,
+"line": 11,
+"text": "wir wollen nun allgemein mit ¤ das ding bezeichnen, welches auf grund der annahme",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.12",
+"name": "IMG_1117_R",
+"li": 12,
+"line": 12,
+"text": "dem prädikat zugeordnet ist. (die nullmenge können wir noch durch sich selbst repräsentiert denken.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.13",
+"name": "IMG_1117_R",
+"li": 13,
+"line": 13,
+"text": "dabei besteht dann der satz ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.14",
+"name": "IMG_1117_R",
+"li": 14,
+"line": 14,
+"text": "ferner gilt wenn ¤ auf irgend ein ding zutrifft, so trifft ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.16",
+"name": "IMG_1117_R",
+"li": 16,
+"line": 16,
+"text": "auf ¤ zu. ¤ . erläutern!",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.17",
+"name": "IMG_1117_R",
+"li": 17,
+"line": 17,
+"text": "nun befreien wir uns noch von der bedingung, dass der umfang von ¤ eine menge bilden soll, dann",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.18",
+"name": "IMG_1117_R",
+"li": 18,
+"line": 18,
+"text": "haben wir ein axiom, in dem sozusagen das mengentheoretische ganz eliminiert ist",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.20",
+"name": "IMG_1117_R",
+"li": 20,
+"line": 20,
+"text": "wir wollen dieses axiom",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.21",
+"name": "IMG_1117_R",
+"li": 21,
+"line": 21,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.22",
+"name": "IMG_1117_R",
+"li": 22,
+"line": 22,
+"text": "das logische logische auswahlaxiom nennen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.24",
+"name": "IMG_1117_R",
+"li": 24,
+"line": 24,
+"text": "zu diesem kommt das axiom der auswahlgleichheit für äquivalente prädikate:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.26",
+"name": "IMG_1117_R",
+"li": 26,
+"line": 26,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "55.27",
+"name": "IMG_1117_R",
+"li": 27,
+"line": 27,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.00",
+"name": "IMG_1118_S",
+"li": 0,
+"line": 0,
+"text": "¤.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.01",
+"name": "IMG_1118_S",
+"li": 1,
+"line": 1,
+"text": "andererseits, wenn man für die bildung von teilmengen alle überhaupt möglichen begriffsbildungen zulässt,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.02",
+"name": "IMG_1118_S",
+"li": 2,
+"line": 2,
+"text": "(was durch die ¤- axiome nicht ausgeschlossen wird), so bekommt man jedenfalls ein überabzählbares system von dingen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.03",
+"name": "IMG_1118_S",
+"li": 3,
+"line": 3,
+"text": "bemerkung: bei jedem system von dingen, welches ein axiomensystem erfüllen soll, muss festgesetzt sein,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.04",
+"name": "IMG_1118_S",
+"li": 4,
+"line": 4,
+"text": "in welcher weise die grundbeziehungen des systems für diese dinge zu deuten sind. (beispiel bei der zahlenreihe.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.05",
+"name": "IMG_1118_S",
+"li": 5,
+"line": 5,
+"text": "§3. der finite standpunkt. überführung der aufgabe des nachweises der widerspruchsfreiheit der arithmetik in ein finites problem",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.06",
+"name": "IMG_1118_S",
+"li": 6,
+"line": 6,
+"text": "nachdem nun die verschiedenen bemühungen, das aktual unendliche als vorhanden zu erweisen,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.07",
+"name": "IMG_1118_S",
+"li": 7,
+"line": 7,
+"text": "fehlgeschlagen sind, wollen wir uns einmal überlegen, ob wir nicht überhaupt ohne dieses auskommen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.08",
+"name": "IMG_1118_S",
+"li": 8,
+"line": 8,
+"text": "können. insbesondere in hinsicht auf die zahlentheorie werden wir uns fragen, ob wir nicht mit dem unbegrenzten",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.09",
+"name": "IMG_1118_S",
+"li": 9,
+"line": 9,
+"text": "weiterzählen auskommen können , ohne die gesamtheit aller zahlen als fertiges ganzes zu behandeln.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.10",
+"name": "IMG_1118_S",
+"li": 10,
+"line": 10,
+"text": "dies ist in der tat möglich, und wir können auch so die ganze elementare zahlentheorie bekommen,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.11",
+"name": "IMG_1118_S",
+"li": 11,
+"line": 11,
+"text": "nur sind wir in der art der schlussweise behindert. wir wollen die engere schlussweise, bei der „ wir nicht von dem aktual unendlichen gebrauch machen , das finite schliessen nennen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.13",
+"name": "IMG_1118_S",
+"li": 13,
+"line": 13,
+"text": "beginnen wir hier mit der definition von addition und multiplikation.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.14",
+"name": "IMG_1118_S",
+"li": 14,
+"line": 14,
+"text": "wir können , ohne das aktual unendliche zu benutzen, die definition durch rekursion anwenden.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.15",
+"name": "IMG_1118_S",
+"li": 15,
+"line": 15,
+"text": "haben wir zb ein schema",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.16",
+"name": "IMG_1118_S",
+"li": 16,
+"line": 16,
+"text": "¤ bekannt",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.17",
+"name": "IMG_1118_S",
+"li": 17,
+"line": 17,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.18",
+"name": "IMG_1118_S",
+"li": 18,
+"line": 18,
+"text": "so sagen wir nicht, dass die funktion ¤ damit definiert ist. wohl aber ist für",
+"run": "data/ms1927/N79"
+},
+{
+"id": "56.20",
+"name": "IMG_1118_S",
+"li": 20,
+"line": 20,
+"text": "jeden vorgelegten wert von ¤ an hand der beiden formeln ein verfahren zur berechnung von ¤ gegeben.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.00",
+"name": "IMG_1119_L",
+"li": 0,
+"line": 0,
+"text": "54) wenn wir aber die zahlen zu in der form der zahlzeichen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.01",
+"name": "IMG_1119_L",
+"li": 1,
+"line": 1,
+"text": "1, 11",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.02",
+"name": "IMG_1119_L",
+"li": 2,
+"line": 2,
+"text": "einführen, so können wir addition und multiplikation direkt definieren.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.03",
+"name": "IMG_1119_L",
+"li": 3,
+"line": 3,
+"text": "nämlich ¤ ist das zahlzeichen, das durch anhängen von ¤ an ¤ entsteht,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.04",
+"name": "IMG_1119_L",
+"li": 4,
+"line": 4,
+"text": "dieses anhängen ist so zu verstehen, dass die erste 1 von ¤ an die letzte 1 von ¤ in der",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.05",
+"name": "IMG_1119_L",
+"li": 5,
+"line": 5,
+"text": "art, wie das anhängen von 1 beim bilden eines zahlzeichens geschieht, angefügt wird.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.06",
+"name": "IMG_1119_L",
+"li": 6,
+"line": 6,
+"text": "man erkennt dann, dass ¤ wieder ein zahlzeichen ist.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.09",
+"name": "IMG_1119_L",
+"li": 9,
+"line": 9,
+"text": "¤ ist das zahlzeichen, welches entsteht, wenn jede 1 in ¤ durch",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.10",
+"name": "IMG_1119_L",
+"li": 10,
+"line": 10,
+"text": "¤ ersetzt wird.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.11",
+"name": "IMG_1119_L",
+"li": 11,
+"line": 11,
+"text": "es ergibt sich dann, dass ¤ . ¤ ein zahlzeichen ist. an die definition von addition und multiplikation hatten wir die von ¤ und von der teilbarkeit geknüpft. diese definitionen sind aber ihrem charakter nach nicht finit. wir sagten ¤ ist ¤ als ¤ , wenn es eine zahl ¤ gibt, sodass ¤ . ebenso: ¤ ist ein teiler von ¤ , wenn es eine zahl ¤ gibt sodass ¤ . ¤ . diese müssen wir mit anders wenden. was zunächst die grössenvergleichung betrifft, so stellen wir fest, wenn ¤ und ¤ nicht übereinstimmen, so stimmt eines von den zahlzeichen mit einem teil des anderen ¤ überein , und ¤ hat dann die form ¤ . es kann dann jedenfalls nicht eine zerlegung ¤ bestehen, in diesem fall sagen wir ¤ ist kleiner als ¤ . die teilbarkeit erklären wir so: wenn wir ein zahlzeichen haben, so wird dieses durch sukzessives anhängen von 1 aus der 1 gewonnen. die zahlzeichen, die wir bei diesem prozess erhalten, bilden die reihe der zahlzeichen von 1 bis ¤ . betrachten wir nun für ein zahlzeichen ¤ die reihe der zahlzeichen von ¤ und bilden die zugehörige reihe . ¤ . kommt unter diesen das zahlzeichen ¤ vor , so sagen wir, ¤ ist teiler von ¤. andernfalls ist ¤ kein teiler von ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.12",
+"name": "IMG_1119_L",
+"li": 12,
+"line": 12,
+"text": "was die rechengesetze betrifft, so erkennt man direkt ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.13",
+"name": "IMG_1119_L",
+"li": 13,
+"line": 13,
+"text": "(das heisst, wenn ¤ an ¤ angehängt wird, so entsteht dasselbe zahlzeichen, wie wenn",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.14",
+"name": "IMG_1119_L",
+"li": 14,
+"line": 14,
+"text": "¤ an ¤ angehängt wird.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.15",
+"name": "IMG_1119_L",
+"li": 15,
+"line": 15,
+"text": "ferner: ¤ . ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.16",
+"name": "IMG_1119_L",
+"li": 16,
+"line": 16,
+"text": "bemerkung: solche formeln sind immer nur ¤ als mitteilungen zu verstehen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.17",
+"name": "IMG_1119_L",
+"li": 17,
+"line": 17,
+"text": "¤ . ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "57.19",
+"name": "IMG_1119_L",
+"li": 19,
+"line": 19,
+"text": "für die weiteren gesetze brauchen wir nun eine schlussweise, welche sich",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.00",
+"name": "IMG_1118_L",
+"li": 0,
+"line": 0,
+"text": "52)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.01",
+"name": "IMG_1118_L",
+"li": 1,
+"line": 1,
+"text": "funktionen erhalten werden.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.03",
+"name": "IMG_1118_L",
+"li": 3,
+"line": 3,
+"text": "die relation ¤ muss die bedingung ¤ erfüllen . 46 ) äquivalente relationen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.04",
+"name": "IMG_1118_L",
+"li": 4,
+"line": 4,
+"text": "definieren dieselbe reelle zahl.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.05",
+"name": "IMG_1118_L",
+"li": 5,
+"line": 5,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.06",
+"name": "IMG_1118_L",
+"li": 6,
+"line": 6,
+"text": "auf diese weise haben wir nun in der tat eine einheitliche systematisierung der ganzen arithmetik",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.07",
+"name": "IMG_1118_L",
+"li": 7,
+"line": 7,
+"text": "erreicht. aber in hinsicht auf unser ursprüngliches ziel, nämlich die begründung der arithmetik, sind wir",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.08",
+"name": "IMG_1118_L",
+"li": 8,
+"line": 8,
+"text": "damit grundsätzlich um keinen schritt weiter gekommen, vielmehr sind wir wieder bei einem axiomen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.09",
+"name": "IMG_1118_L",
+"li": 9,
+"line": 9,
+"text": "system angelangt, und dass es ein solches system von dingen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.10",
+"name": "IMG_1118_L",
+"li": 10,
+"line": 10,
+"text": "gibt, wie es die ¤- axiome verlangen, ist jedenfalls nicht leichter zu erkennen, als dass die",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.11",
+"name": "IMG_1118_L",
+"li": 11,
+"line": 11,
+"text": "axiome der zahlentheorie, bzw die der reellen zahlen, sich durch ein system von dingen erfüllen lassen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.12",
+"name": "IMG_1118_L",
+"li": 12,
+"line": 12,
+"text": "beiläufig sei bemerkt, dass gegenüber jenen beiden axiomensystemen auch noch",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.14",
+"name": "IMG_1118_L",
+"li": 14,
+"line": 14,
+"text": "grundsätzlicher ein nachteil besteht: nämlich je zwei systeme von dingen, auf welche die peanoschen axiome",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.15",
+"name": "IMG_1118_L",
+"li": 15,
+"line": 15,
+"text": "zutreffen, lassen sich umkehrbar eindeutig so aufeinander beziehen, dass wenn ¤ , ¤, die einander",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.16",
+"name": "IMG_1118_L",
+"li": 16,
+"line": 16,
+"text": "zugeordnete dinge sind, aus ¤ auch ¤ folgt und umgekehrt.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.17",
+"name": "IMG_1118_L",
+"li": 17,
+"line": 17,
+"text": "das system ist also im wesentlichen eindeutig durch die axiome bestimmt. dasselbe gilt für die axiome der",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.18",
+"name": "IMG_1118_L",
+"li": 18,
+"line": 18,
+"text": "grössen, bzw der reellen zahlen. dagegen ist dies für die axiome zermelos nicht der fall.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.19",
+"name": "IMG_1118_L",
+"li": 19,
+"line": 19,
+"text": "ja man kann sogar systeme von dingen finden, deren jedes den ¤- axiomen axiomen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.21",
+"name": "IMG_1118_L",
+"li": 21,
+"line": 21,
+"text": "genügt, die sich aber nicht einmal umkehrbar eindeutig aufeinander abbilden lassen. th. skolem",
+"run": "data/ms1927/N79"
+},
+{
+"id": "108.22",
+"name": "IMG_1118_L",
+"li": 22,
+"line": 22,
+"text": "hat bewiesen, dass die ¤- axiome durch ein system von dingen erfüllbar sind, welches sich abzählen lässt.",
+"run": "data/ms1927/N79"
+}
+]

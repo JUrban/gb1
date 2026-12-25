@@ -1,0 +1,1370 @@
+[
+{
+"id": "84.02",
+"name": "IMG_1135_R",
+"li": 2,
+"line": 2,
+"text": "weiter ergibt sich",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.04",
+"name": "IMG_1135_R",
+"li": 4,
+"line": 4,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.06",
+"name": "IMG_1135_R",
+"li": 6,
+"line": 6,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.07",
+"name": "IMG_1135_R",
+"li": 7,
+"line": 7,
+"text": "(zu beweisen erst mit der voraussetzung ¤ , dann mit der voraussetzung ¤ .)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.08",
+"name": "IMG_1135_R",
+"li": 8,
+"line": 8,
+"text": "schreiben kurz ¤ für ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.10",
+"name": "IMG_1135_R",
+"li": 10,
+"line": 10,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.11",
+"name": "IMG_1135_R",
+"li": 11,
+"line": 11,
+"text": "so folgt ¤ nach der regel 2)) können wir einführen ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.12",
+"name": "IMG_1135_R",
+"li": 12,
+"line": 12,
+"text": "und hiefür schreiben wir kurz ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.13",
+"name": "IMG_1135_R",
+"li": 13,
+"line": 14,
+"text": "dann gilt ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.14",
+"name": "IMG_1135_R",
+"li": 14,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.15",
+"name": "IMG_1135_R",
+"li": 15,
+"line": 18,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.16",
+"name": "IMG_1135_R",
+"li": 16,
+"line": 13,
+"text": "ausserdem erhält man: ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.17",
+"name": "IMG_1135_R",
+"li": 17,
+"line": 15,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.18",
+"name": "IMG_1135_R",
+"li": 18,
+"line": 17,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.19",
+"name": "IMG_1135_R",
+"li": 19,
+"line": 19,
+"text": "demnach erfüllt ¤ die bedingungen, die wir an die auswahlfunktion ¤ stellen .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.20",
+"name": "IMG_1135_R",
+"li": 20,
+"line": 20,
+"text": "somit sind im fall des individuenbereichs der zahlen die axiome 3)) entbehrlich.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.21",
+"name": "IMG_1135_R",
+"li": 21,
+"line": 21,
+"text": "ersetzbarkeit des axioms der vollständigen induktion durch das induktionsschema.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.22",
+"name": "IMG_1135_R",
+"li": 22,
+"line": 22,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.23",
+"name": "IMG_1135_R",
+"li": 23,
+"line": 23,
+"text": "wir brauchen nur zu beweisen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "84.24",
+"name": "IMG_1135_R",
+"li": 24,
+"line": 24,
+"text": "¤ schreiben wir hiefür ¤ ,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.00",
+"name": "IMG_1136_L",
+"li": 0,
+"line": 0,
+"text": "¤ so bekommen wir einerseits",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.01",
+"name": "IMG_1136_L",
+"li": 1,
+"line": 1,
+"text": "¤ direkt durch den aussagenkalkül",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.02",
+"name": "IMG_1136_L",
+"li": 2,
+"line": 2,
+"text": "und ¤ mit hilfe ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.04",
+"name": "IMG_1136_L",
+"li": 4,
+"line": 4,
+"text": "einführung der üblichen zeichen 1 für 0 , 2 00 usw.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.05",
+"name": "IMG_1136_L",
+"li": 5,
+"line": 5,
+"text": "haben wir ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.06",
+"name": "IMG_1136_L",
+"li": 6,
+"line": 6,
+"text": "¤ so bekommen wir ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.07",
+"name": "IMG_1136_L",
+"li": 7,
+"line": 7,
+"text": "setzen wir nämlich ¤ , so haben wir",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.08",
+"name": "IMG_1136_L",
+"li": 8,
+"line": 8,
+"text": "¤ , also bekommen wir ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.09",
+"name": "IMG_1136_L",
+"li": 9,
+"line": 9,
+"text": "nun beweist man ¤ durch vollständige induktion.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.10",
+"name": "IMG_1136_L",
+"li": 10,
+"line": 10,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.11",
+"name": "IMG_1136_L",
+"li": 11,
+"line": 11,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.12",
+"name": "IMG_1136_L",
+"li": 12,
+"line": 12,
+"text": "bemerkung: die existenz der kleinsten zahl ¤ und mit hilfe",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.13",
+"name": "IMG_1136_L",
+"li": 13,
+"line": 13,
+"text": "der vollständigen induktion bewiesen. andrerseits kann man , wie vorher bemerkt, den satz von der existenz",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.14",
+"name": "IMG_1136_L",
+"li": 14,
+"line": 14,
+"text": "der kleinsten zahl an stelle der vollständigen induktion als axiom nehmen. dann schon man aber die formel",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.15",
+"name": "IMG_1136_L",
+"li": 15,
+"line": 15,
+"text": "¤ als axiom einführen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.16",
+"name": "IMG_1136_L",
+"li": 16,
+"line": 16,
+"text": "man kann übrigens statt der voraussetzung der kleinsten zahl eine schwächere nehmen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.17",
+"name": "IMG_1136_L",
+"li": 17,
+"line": 17,
+"text": "diese sieht man am besten so: aus dem axiom der vollständigen induktion bekommt man durch logische umkehrung:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.18",
+"name": "IMG_1136_L",
+"li": 18,
+"line": 18,
+"text": "¤ und wenn wir ¤ durch ¤ ersetzen:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.19",
+"name": "IMG_1136_L",
+"li": 19,
+"line": 19,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.20",
+"name": "IMG_1136_L",
+"li": 20,
+"line": 20,
+"text": "diese formel ist beweisbar, wenn wir eine funktion ¤ haben von der eigenschaft",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.21",
+"name": "IMG_1136_L",
+"li": 21,
+"line": 21,
+"text": "¤ , falls wir noch die formel haben",
+"run": "data/ms1927/N79"
+},
+{
+"id": "85.22",
+"name": "IMG_1136_L",
+"li": 22,
+"line": 22,
+"text": "¤ verschärfung des logischen auswahlaxioms!",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.00",
+"name": "IMG_1136_R",
+"li": 0,
+"line": 0,
+"text": "nur ansätze. nur genauere bestimmung des formalismus.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.01",
+"name": "IMG_1136_R",
+"li": 1,
+"line": 1,
+"text": "definition von funktional im engeren sinn.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.02",
+"name": "IMG_1136_R",
+"li": 2,
+"line": 2,
+"text": "einführung der individuenfunktionszeichen ¤ usw. funktionszeichen mit ausgefüllten ist ein funktional ausfüllung geschieht wieder durch funktionale.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.03",
+"name": "IMG_1136_R",
+"li": 3,
+"line": 3,
+"text": "grundvariablen ¤ , individuenzeichen 0, 1, 2",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.04",
+"name": "IMG_1136_R",
+"li": 4,
+"line": 4,
+"text": "figuren, welche durch anhängen des striches (einmal oder mehrmals) entstehen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.06",
+"name": "IMG_1136_R",
+"li": 6,
+"line": 6,
+"text": "1) gleichung. 2) formelvariable ¤ mit einem oder mehreren angehängten funktionalen die",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.08",
+"name": "IMG_1136_R",
+"li": 8,
+"line": 8,
+"text": "¤ . ¤ und ¤) primformel.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.09",
+"name": "IMG_1136_R",
+"li": 9,
+"line": 9,
+"text": "formel aus primformeln mit den logischen zeichen zusammengesetzt.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.11",
+"name": "IMG_1136_R",
+"li": 11,
+"line": 11,
+"text": "ein beweis ist eine aufeinander folge von formeln, wo jede formel entweder ¤ eine logische aussagen formel",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.12",
+"name": "IMG_1136_R",
+"li": 12,
+"line": 12,
+"text": "bzw ein axiom ist oder aus einer solchen durch einsetzung entsteht, oder ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.13",
+"name": "IMG_1136_R",
+"li": 13,
+"line": 13,
+"text": "endformel eines schlusses ist oder ¤ mit der endformel eines vorhergehenden schlusses übereinstimmt bzw",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.14",
+"name": "IMG_1136_R",
+"li": 14,
+"line": 14,
+"text": "aus ihr durch einsetzung hervorgeht.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.15",
+"name": "IMG_1136_R",
+"li": 15,
+"line": 15,
+"text": "bemerkung: weiterer begriff von funktional: jede figur die aus den grundzeichen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.16",
+"name": "IMG_1136_R",
+"li": 16,
+"line": 16,
+"text": "¤ mit und ohne angehängten strichen durch ineinander setzen gebildet ist.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.17",
+"name": "IMG_1136_R",
+"li": 17,
+"line": 17,
+"text": "hinzufügung von ¤. ¤ mit angehängtem funktional gehört zu den primformeln.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.18",
+"name": "IMG_1136_R",
+"li": 18,
+"line": 18,
+"text": "regeln der einsetzung: für eine grundvariable kann ein funktional eingesetzt werden, für eine",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.19",
+"name": "IMG_1136_R",
+"li": 19,
+"line": 19,
+"text": "formelvariable eine formel. für ¤ kann eine formel gesetzt werden, in der ¤ als freie",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.20",
+"name": "IMG_1136_R",
+"li": 20,
+"line": 20,
+"text": "variable auftritt. (aber nicht etwa ¤ )",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.21",
+"name": "IMG_1136_R",
+"li": 21,
+"line": 21,
+"text": "ist ¤ irgend ein funktional, so ist eine",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.22",
+"name": "IMG_1136_R",
+"li": 22,
+"line": 22,
+"text": "einsetzung für ¤ so aufzufassen, dass zunächst für ¤ eingesetzt wird und dann für ¤ das",
+"run": "data/ms1927/N79"
+},
+{
+"id": "86.23",
+"name": "IMG_1136_R",
+"li": 23,
+"line": 23,
+"text": "funktional ¤ gesetzt wird. kommt daher in einer formel ¤ mit verschiedenen angehängten funktionalen vor, so",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.02",
+"name": "IMG_1138_S",
+"li": 2,
+"line": 2,
+"text": "bei unserem verfahren wird jetzt der erste und zweite schritt ebenso wie vor dem ausgeführt.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.03",
+"name": "IMG_1138_S",
+"li": 3,
+"line": 3,
+"text": "die wegschaffung von ¤ geschieht nicht mehr restlos, sondern nur wo ein innerstes",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.04",
+"name": "IMG_1138_S",
+"li": 4,
+"line": 4,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.05",
+"name": "IMG_1138_S",
+"li": 5,
+"line": 5,
+"text": "(und ¤ ein zahlzeichen ist, wird statt ¤ geschrieben ¤.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.06",
+"name": "IMG_1138_S",
+"li": 6,
+"line": 6,
+"text": "nach diesem prozess besteht die figur zwar nicht nur aus numerischen formeln, wohl aber aus lauter richtigen formeln.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.08",
+"name": "IMG_1138_S",
+"li": 8,
+"line": 8,
+"text": "nämlich die ausgangsformeln sind richtige formeln und daher muss auch die end formel wieder richtig sein.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.10",
+"name": "IMG_1138_S",
+"li": 10,
+"line": 10,
+"text": "im folgenden soll für die zahlentheorie nach der ersten art verfahren werden.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.11",
+"name": "IMG_1138_S",
+"li": 11,
+"line": 11,
+"text": "hinzufügungen: ¤ “ usw. ¤) schema der rekursion.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.12",
+"name": "IMG_1138_S",
+"li": 12,
+"line": 12,
+"text": "dieses beides ist beim dritten schritt zu berücksichtigen. die eingeführten funktionszeichen werden",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.13",
+"name": "IMG_1138_S",
+"li": 13,
+"line": 13,
+"text": "ebenso wie ¤ weggeschafft. notwendigkeit der reihenfolge.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.14",
+"name": "IMG_1138_S",
+"li": 14,
+"line": 14,
+"text": "man habe schon für alle vor ¤ kommenden funktionen das verfahren um sie",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.15",
+"name": "IMG_1138_S",
+"li": 15,
+"line": 15,
+"text": "weg zu schaffen. betrachten wir nun die innersten ¤ deren argumente sind",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.16",
+"name": "IMG_1138_S",
+"li": 16,
+"line": 16,
+"text": "nach anwendung des als bekannt vorausgesetzten verfahrens bereits zahlzeichen. dem gemäss können die innersten",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.17",
+"name": "IMG_1138_S",
+"li": 17,
+"line": 17,
+"text": "¤ weggeschafft werden. die maximalzahl der in einander schachtelungen von ¤ ist also verringert usw.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.19",
+"name": "IMG_1138_S",
+"li": 19,
+"line": 19,
+"text": "nun noch induktionsschema. wir gehen wieder von der endformel rückwärts bilden den stammbaum und führen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.20",
+"name": "IMG_1138_S",
+"li": 20,
+"line": 20,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.21",
+"name": "IMG_1138_S",
+"li": 21,
+"line": 21,
+"text": "die beiden weiteren schritte bis zu einer ersten endformel des induktionsschemas",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.24",
+"name": "IMG_1138_S",
+"li": 24,
+"line": 24,
+"text": "aus. dann haben wir ¤ statt dessen setzen wir ¤ ¤ bis ¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "89.25",
+"name": "IMG_1138_S",
+"li": 25,
+"line": 25,
+"text": "für alle beschreiben",
+"run": "data/ms1927/N79"
+},
+{
+"id": "90.00",
+"name": "IMG_1139_L",
+"li": 0,
+"line": 0,
+"text": "94.) in dem beweis für ¤ ersetzen wir ¤ durch ¤ durch ¤ durch¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "90.01",
+"name": "IMG_1139_L",
+"li": 1,
+"line": 1,
+"text": "es geht nun weiter rückwärts. auf diese weise erhalten wir zwar mehr formel.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "90.02",
+"name": "IMG_1139_L",
+"li": 2,
+"line": 2,
+"text": "aber die unreduzierte fadenlänge maximale ist kleiner",
+"run": "data/ms1927/N79"
+},
+{
+"id": "90.04",
+"name": "IMG_1139_L",
+"li": 4,
+"line": 4,
+"text": "nun einführung von ¤ . der formeln und regeln.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "90.06",
+"name": "IMG_1139_L",
+"li": 6,
+"line": 6,
+"text": "wir zeigen , dass wir diese zeichen aus dem beweis von ¤ entfernen können.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.00",
+"name": "IMG_1139_R",
+"li": 0,
+"line": 0,
+"text": "95.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.10",
+"name": "IMG_1139_R",
+"li": 10,
+"line": 10,
+"text": ".",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.11",
+"name": "IMG_1139_R",
+"li": 11,
+"line": 11,
+"text": "¤. nehmen wir zunächst an, dass kein induktionsschema vorkommt. wir verfahren wie vorher. die herstellung des",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.12",
+"name": "IMG_1139_R",
+"li": 12,
+"line": 12,
+"text": "stammbaums ist möglich bei der wegschaffung der freien variablen vom ende her stossen wir (entsprechend",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.14",
+"name": "IMG_1139_R",
+"li": 14,
+"line": 14,
+"text": "wie beim induktionsschema) auf ein hindernis da wo der übergang von",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.16",
+"name": "IMG_1139_R",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.17",
+"name": "IMG_1139_R",
+"li": 17,
+"line": 17,
+"text": "zu ¤ vorkommt. bzw der übergang von ¤ ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.18",
+"name": "IMG_1139_R",
+"li": 18,
+"line": 18,
+"text": "wir betrachten die untersten formeln ¤ bei denen dieser übergang vorliegt. in allen formeln, welche",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.19",
+"name": "IMG_1139_R",
+"li": 19,
+"line": 19,
+"text": "beim ausgehen von der endformel vor diesen liegen, können wir die freien variablen wegschaffen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.20",
+"name": "IMG_1139_R",
+"li": 20,
+"line": 20,
+"text": "bevor wir nun den schritt ausführen betrachten wir die formeln, die durch einsetzung aus den axiomen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.21",
+"name": "IMG_1139_R",
+"li": 21,
+"line": 21,
+"text": "¤ hervorgehen . diese sind",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.22",
+"name": "IMG_1139_R",
+"li": 22,
+"line": 22,
+"text": "von der form ¤ , ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.23",
+"name": "IMG_1139_R",
+"li": 23,
+"line": 23,
+"text": "dabei kann ¤ noch allzeichen und seinszeichen enthalten. die funktionale ¤, die in solchen formeln innerhalb des",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.24",
+"name": "IMG_1139_R",
+"li": 24,
+"line": 24,
+"text": "behandelten endstückes von dem beweis vorkommen seien ¤ . diese enthalten keine freien variablen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.25",
+"name": "IMG_1139_R",
+"li": 25,
+"line": 25,
+"text": "wir ersetzen jedes „alle“ durch eine ¤ verbindung , jedes „es gibt“ durch eine ¤ verbindung, genommen über diese ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.26",
+"name": "IMG_1139_R",
+"li": 26,
+"line": 26,
+"text": "dann gehen die formeln ¤ in solche formel über, die durch einsetzung aus",
+"run": "data/ms1927/N79"
+},
+{
+"id": "91.27",
+"name": "IMG_1139_R",
+"li": 27,
+"line": 27,
+"text": "logischen elementarformel erhalten werden. ferner kann man nun innerhalb des beweis endstückes die funktionale reduzieren.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.00",
+"name": "IMG_1140_L",
+"li": 0,
+"line": 0,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.01",
+"name": "IMG_1140_L",
+"li": 1,
+"line": 1,
+"text": "96) statt des übergangs von ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.02",
+"name": "IMG_1140_L",
+"li": 2,
+"line": 2,
+"text": "zu ¤ brauchen wir nun einen übergang zu",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.04",
+"name": "IMG_1140_L",
+"li": 4,
+"line": 4,
+"text": "¤ . ¤ (die funktionale ¤ sind",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.05",
+"name": "IMG_1140_L",
+"li": 5,
+"line": 5,
+"text": "auf zahlzeichen. ¤ reduziert.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.06",
+"name": "IMG_1140_L",
+"li": 6,
+"line": 6,
+"text": "wir ersetzen nun ¤ durch die einzelnen formeln",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.07",
+"name": "IMG_1140_L",
+"li": 7,
+"line": 7,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.08",
+"name": "IMG_1140_L",
+"li": 8,
+"line": 8,
+"text": "von diesen kann man durch anwendung der logischen elementarformeln",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.09",
+"name": "IMG_1140_L",
+"li": 9,
+"line": 9,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.11",
+"name": "IMG_1140_L",
+"li": 11,
+"line": 11,
+"text": "zu ¤ gelangen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.12",
+"name": "IMG_1140_L",
+"li": 12,
+"line": 12,
+"text": "wir schreiben ¤ für ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.13",
+"name": "IMG_1140_L",
+"li": 13,
+"line": 13,
+"text": "wir also jetzt von den formeln ¤ zurück gehen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.14",
+"name": "IMG_1140_L",
+"li": 14,
+"line": 14,
+"text": "verfahren wir beim übergang von",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.15",
+"name": "IMG_1140_L",
+"li": 15,
+"line": 15,
+"text": "¤ zu ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.16",
+"name": "IMG_1140_L",
+"li": 16,
+"line": 16,
+"text": "nun gehen wir weiter bis wir wieder auf das betrachtete hindernis stossen usw. bei jedem",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.17",
+"name": "IMG_1140_L",
+"li": 17,
+"line": 17,
+"text": "schritt wird die maximale unreduzierte fadenlänge mindestens um 1 kleiner.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.18",
+"name": "IMG_1140_L",
+"li": 18,
+"line": 18,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.19",
+"name": "IMG_1140_L",
+"li": 19,
+"line": 19,
+"text": "¤ kommt nun noch das induktionsschema vor. so haben wir das jetzige verfahren mit dem früheren für das induktionsschema",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.20",
+"name": "IMG_1140_L",
+"li": 20,
+"line": 20,
+"text": "kombiniert anzuwenden, indem wir jeweils im rückgang überlegen bis zu einem hindernis",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.21",
+"name": "IMG_1140_L",
+"li": 21,
+"line": 21,
+"text": "fortschreiten, welches entweder durch ein induktionsschema oder durch die regel der einführung von all und seinszeichen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.22",
+"name": "IMG_1140_L",
+"li": 22,
+"line": 22,
+"text": "hervorgerufen sein kann. dadurch wird ein behandelbares endstück des beweises abgesondert.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.23",
+"name": "IMG_1140_L",
+"li": 23,
+"line": 23,
+"text": "die freien variablen weg, ersetzen dann in diesem die allzeichen und zeichen bzw durch ¤ verbindung und ¤ verbindung und können hierauf",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.24",
+"name": "IMG_1140_L",
+"li": 24,
+"line": 24,
+"text": ". die funktionale auf zahlzeichen reduzieren. sodann beseitigen wir die hindernisse.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "92.25",
+"name": "IMG_1140_L",
+"li": 25,
+"line": 25,
+"text": "jedesmal wird die maximale unreduzierte fadenlänge um mindestens 1 kleiner.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.00",
+"name": "IMG_1140_R",
+"li": 0,
+"line": 0,
+"text": "97.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.02",
+"name": "IMG_1140_R",
+"li": 2,
+"line": 2,
+"text": "nun das beschränkte ¤ . regel es sei bewiesen ¤ . dann",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.04",
+"name": "IMG_1140_R",
+"li": 4,
+"line": 4,
+"text": "kann ¤ eingeführt werden ; ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.06",
+"name": "IMG_1140_R",
+"li": 6,
+"line": 6,
+"text": "ferner kann dann ¤ als ausgangsformel genommen werden.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.07",
+"name": "IMG_1140_R",
+"li": 7,
+"line": 7,
+"text": "diese ¤ kann seinerseits schon ein ¤ enthalten; jedoch dürfen im beweis von ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.08",
+"name": "IMG_1140_R",
+"li": 8,
+"line": 8,
+"text": "nur solche ¤ verwendet werden, bei denen ¤ schon vorher bewiesen ist.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.09",
+"name": "IMG_1140_R",
+"li": 9,
+"line": 9,
+"text": "arten der einschachtelung. ¤ ¤ für ¤ für gesetzt ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.11",
+"name": "IMG_1140_R",
+"li": 11,
+"line": 11,
+"text": "oder auch ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.12",
+"name": "IMG_1140_R",
+"li": 12,
+"line": 12,
+"text": "in ¤ kann das ¤ einen parameter enthalten.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.13",
+"name": "IMG_1140_R",
+"li": 13,
+"line": 13,
+"text": "wenn ¤ eingeführt werden soll, so muss",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.14",
+"name": "IMG_1140_R",
+"li": 14,
+"line": 14,
+"text": "erst ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.15",
+"name": "IMG_1140_R",
+"li": 15,
+"line": 15,
+"text": "und dann ¤ bewiesen sein ; dagegen braucht nicht allgemein",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.16",
+"name": "IMG_1140_R",
+"li": 16,
+"line": 16,
+"text": "¤ bewiesen zu sein.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.17",
+"name": "IMG_1140_R",
+"li": 17,
+"line": 17,
+"text": "beispiel: ¤ kleinster von 1 verschiedener teiler von ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.18",
+"name": "IMG_1140_R",
+"li": 18,
+"line": 18,
+"text": "¤ kleinster von 1 verschiedener gemeinsamer teiler von ¤ und ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.19",
+"name": "IMG_1140_R",
+"li": 19,
+"line": 19,
+"text": "diese zweite ¤ kann ¤ nicht eingeführt werden. wohl aber ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.20",
+"name": "IMG_1140_R",
+"li": 20,
+"line": 20,
+"text": "andere",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.21",
+"name": "IMG_1140_R",
+"li": 21,
+"line": 21,
+"text": "wir wollen zeigen, dass sich die ¤ aus dem beweis einer numerischen formel entfernen lassen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.22",
+"name": "IMG_1140_R",
+"li": 22,
+"line": 22,
+"text": "wir nehmen uns das letzte eingeführte ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.23",
+"name": "IMG_1140_R",
+"li": 23,
+"line": 23,
+"text": "betrachten wir zunächst den fall, dass diese ¤ keine freien variablen enthält.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.24",
+"name": "IMG_1140_R",
+"li": 24,
+"line": 24,
+"text": "wir gehen jetzt den beweis von vorn durch.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "93.25",
+"name": "IMG_1140_R",
+"li": 25,
+"line": 25,
+"text": "haben wir irgend eine ausgangsformel. ¤ in der ¤ vorkommt. ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.01",
+"name": "IMG_1138_L",
+"li": 1,
+"line": 1,
+"text": "ferner erkennt man es leicht für die formeln, die aus den zahlaxiomen (¤)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.03",
+"name": "IMG_1138_L",
+"li": 3,
+"line": 3,
+"text": "oder aus dem axiom ¤ hervorgehen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.04",
+"name": "IMG_1138_L",
+"li": 4,
+"line": 4,
+"text": "(bei dem axiom ¤ hat man zu beachten, dass die wegschaffung",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.05",
+"name": "IMG_1138_L",
+"li": 5,
+"line": 5,
+"text": "der ¤ mit den innersten ¤ beginnt.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.06",
+"name": "IMG_1138_L",
+"li": 6,
+"line": 6,
+"text": "nun kommt noch das axiom ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.07",
+"name": "IMG_1138_L",
+"li": 7,
+"line": 7,
+"text": "in betracht. hier tritt nach ausführung der drei schritte anstelle von ¤ und ¤ entweder",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.08",
+"name": "IMG_1138_L",
+"li": 8,
+"line": 8,
+"text": "dasselbe zahlzeichen oder es treten verschiedene zahlzeichen auf. tritt dasselbe zahlzeichen auf,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.09",
+"name": "IMG_1138_L",
+"li": 9,
+"line": 9,
+"text": "so muss auch anstelle von ¤ bei dem prozess dasselbe auskommt wie anstelle von ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.10",
+"name": "IMG_1138_L",
+"li": 10,
+"line": 10,
+"text": "dann haben wir eine formel von der form ¤ die jedenfalls richtig ist",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.11",
+"name": "IMG_1138_L",
+"li": 11,
+"line": 11,
+"text": "andernfalls haben wir eine formel von der form ¤, wobei ¤ und ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.12",
+"name": "IMG_1138_L",
+"li": 12,
+"line": 12,
+"text": "verschiedene zahlzeichen sind. auch diese ist jedenfalls richtig.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.13",
+"name": "IMG_1138_L",
+"li": 13,
+"line": 13,
+"text": "sind ¤ und ¤ richtig, so ist auch ¤ richtig.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.14",
+"name": "IMG_1138_L",
+"li": 14,
+"line": 14,
+"text": "der stammbaum enthält ausser den ausgangsformeln nur wiederholungen und schlüsse. also ist auch die",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.15",
+"name": "IMG_1138_L",
+"li": 15,
+"line": 15,
+"text": "numerische endformel richtig. (diese wurde bei dem prozess gar nicht verändert.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.16",
+"name": "IMG_1138_L",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.17",
+"name": "IMG_1138_L",
+"li": 17,
+"line": 17,
+"text": "modifikation. hinzunahme von ¤. axiome ¤ , ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.18",
+"name": "IMG_1138_L",
+"li": 18,
+"line": 18,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.19",
+"name": "IMG_1138_L",
+"li": 19,
+"line": 19,
+"text": "erweiterte definition von funktional. ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.20",
+"name": "IMG_1138_L",
+"li": 20,
+"line": 20,
+"text": "veränderte definition von „richtig“ und „falsch“. ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.22",
+"name": "IMG_1138_L",
+"li": 22,
+"line": 22,
+"text": "¤ richtig, wenn ¤ und ¤ dasselbe zahlzeichen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "115.23",
+"name": "IMG_1138_L",
+"li": 23,
+"line": 23,
+"text": "sonst stets falsch. ¤ richtig, wenn ¤ zahlzeichen, sonst falsch.",
+"run": "data/ms1927/N79"
+}
+]

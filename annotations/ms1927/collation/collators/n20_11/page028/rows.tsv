@@ -1,0 +1,30 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:28.		
+r01	1:in 2:dieser 3:vorschrift 4:kommt 5:nun 6:die 7:bedingung 8:vor, 9:dass 10:es 11:ein 12:gesetz 13:von 14:bestimmter 15:art 16:gibt.		
+r02	1:aber 2:ersichtlich 3:: 4:wenn 5:so 6:die 7:~~dualbruchgesetze~~ 8:gesamtheit 9:der 10:dualbrüche 11:wir	word 7 taken as struck out	'aber ^ ersichtlich': missing, expected: ist | es ist (No verb: "ist aber ersichtlich".) || 'wenn so': word, expected: wenn wir | dass, wenn wir (The subject "wir" is expected directly after "wenn".) || 'dualbrüche wir': order, expected: dualbrüche ("wir" stands late, probably belonging after "wenn" or to a marginal note.)
+r03	1:durch 2:die 3:gesetze 4:denken	words 1-4 taken as an insertion into r04	'durch die gesetze': word, expected: durch ihre gesetze (Possessive possible; article is acceptable.) || 'denken': word, expected: decken | definieren | erklären ("durch die gesetze denken" is weak; a verb of defining or a participle such as "gegeben denken" is expected.)
+r04	1:wollen, 2:so 3:dass 4:die 5:aussage 6:oder 7:die 8:bedingung 9:, 10:dass 11:das 12:menge		'so dass die': word, expected: so darf die | so kann die (The sentence ending "nicht bestandteil ... sein" needs a modal verb here.) || 'das menge': surplus ("das menge" is a stray piece, probably of a marginal note; "dass es" continues in the next row.)
+r05	1:es 2:ein 3:solches 4:gesetz 5:von 6:bestimmten 7:eigenschaften 8:gibt, 9:nicht 10:bestandteil 11:eines 12:dualbruchgesetzes 13:die 14:durch 15:den		'die durch den': surplus (Stray piece at the row end; "sein" follows on "dualbruchgesetzes".)
+r06	1:¤		
+r07	1:sein. 2:wir 3:kommen 4:hier 5:auf 6:die 7:verlegenheit, 8:welche 9:weyl 10:als 11:einen 12:¤ 13:. 14:der		'auf die verlegenheit': word, expected: in die verlegenheit | auf diejenige (One comes "in" a Verlegenheit; the noun may be misread too.) || 'einen ¤ .': word, expected: circulus vitiosus | den (The sign probably hides a term, Weyl's circulus vitiosus in analysis; not a formula.)
+r08	1:worden.	word 1 taken as an insertion into r09	'worden ^ diese': missing, expected: ist | war (The auxiliary is missing after "bemerkt worden".)
+r09	1:analysis 2:bezeichnete, 3:welche 4:übrigens 5:schon 6:vor 7:weyl 8:als 9:schwierigkeit 10:bemerkt		'bezeichnete': ending, expected: bezeichnet | bezeichnet hat (Present or perfect more likely; the preterite is possible.)
+r10	1:schwierigkeit 2:stellt 3:sich 4:allerdings 5:erst 6:ein, 7:wenn 8:wir 9:mit 10:hilfe 11:des 12:„gesetzes 13:einer 14:sich 15:jedes		'gesetzes einer': word, expected: gesetzes der (Article uncertain because the row end is disturbed.) || 'sich jedes': surplus (Stray words between "einer" and "folge".)
+r11	1:diese	word 1 taken as an insertion into r10	
+r12	1:wollen. 2:¤.	words 1-2 taken as an insertion into r13	
+r13	1:folge“ 2:uns 3:das 4:obige 5:postulat 6:klar 7:machen		'zu s. 28': order (Page reference opening an inserted note, not running text.) || 'für den dualbruch': word, expected: für denselben | für diesen (The same dual fraction is meant.)
+r14	1:es 2:ergeht 3:uns 4:da 5:ähnlich 6:wie 7:bei 8:den 9:früheren 10:versuchen 11:der 12:veranschaulichung 13:der 14:muss 15:wir		'muss wir': surplus ("muss wir" is a stray marginal piece between "der" and "unendlichkeit".)
+r15	1:unendlichkeit 2:der 3:zahlenreihe. 4:statt 5:dass 6:wir 7:eine 8:bestätigung 9:gewinnen, 10:wird 11:uns 12:das 13:postulat 14:gerade 15:einteilung		'einteilung': surplus ("einteilung" does not fit; stray piece of the marginal note.)
+r16	1:erst 2:problematisch 3:und 4:wir 5:werden 6:gerade 7:erst 8:darauf 9:aufmerksam, 10:dass 11:es 12:nicht 13:so 14:selbstverständlich 15:ist. 16:sollen		'gerade erst': surplus ("gerade" and "erst" are repeated from the preceding clause.) || 'sollen': surplus (Stray word after the end of the sentence.)
+r17	(nothing read)		
+r18	1:~~nun~~ 2:~~ist~~ 3:~~trotz~~ 4:~~der~~ 5:~~als~~ 6:~~notwendig~~ 7:~~geforderten~~ 8:~~postulate~~ 9:~~nicht~~ 10:~~zu~~ 11:~~bestreiten,~~ 12:~~dass~~ 13:muss	words 1-12 taken as struck out	'muss': surplus (Isolated word.)
+r19	1:~~¤~~	word 1 taken as struck out; word 1 taken as an insertion into r20	
+r20	1:~~in~~ 2:~~dieser~~ 3:~~neuen~~ 4:~~art,~~ 5:~~die~~ 6:~~zahlentheorie~~ 7:~~und~~ 8:~~die~~ 9:~~analysis~~ 10:~~zu~~ 11:~~begründen,~~ 12:~~ein~~ 13:~~fortschritt,~~ 14:~~eine~~ 15:ein 16:system	words 1-14 taken as struck out	'ein system': surplus (Isolated words, not a sentence.)
+r21	1:~~ist.~~ 2:~~zugleich~~ 3:~~zeigt~~ 4:~~sich~~ 5:~~mit~~ 6:~~so~~ 7:~~dabei,~~ 8:~~dass~~ 9:~~dasjenige~~	words 1-9 taken as struck out; words 1-9 taken as an insertion into r22	
+r22	1:~~weitere~~ 2:~~zurückführung~~ 3:~~gegeben~~	words 1-3 taken as struck out	
+r23	1:~~notwendig~~ 2:~~ist,~~ 3:~~im~~ 4:~~wesentlichen~~ 5:~~gleichbedeutend~~ 6:~~ist~~ 7:~~mit~~ 8:~~der~~ 9:~~zulassung~~ 10:~~reihe~~	words 1-10 taken as struck out	
+r24	1:~~was~~ 2:~~hier~~ 3:~~zu~~ 4:~~postulieren~~	words 1-4 taken as struck out; words 1-4 taken as an insertion into r23	
+r25	1:~~hinsicht~~ 2:~~gleich~~ 3:~~behandelt~~ 4:~~mit~~ 5:~~einer~~ 6:~~jede~~ 7:~~zerlegung~~	words 1-7 taken as struck out	
+r26	1:¤		
+r27	1:nämlich 2:der 3:? 4:dualbruch 5:oder 6:zahlenmenge, 7:bzw 8:einteilung 9:.		'nämlich der ?': order (Same insertion as in 26.13, read a second time on this page.)
+r28	(nothing read)		

@@ -1,0 +1,25 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤		
+r01	1:um 2:diese 3:in 4:möglichst		
+r02	1:einfacher 2:form 3:zu 4:erhalten, 5:wollen 6:wir 7:¤ 8:als 9:den 10:prozess,	words 1-10 taken as an insertion into r01	
+r03	1:welcher 2:die 3:vergrösserung 4:der 5:anzahl 6:liefert, 7:nicht 8:das 9:zählen 10:der 11:vorherigen 12:zahlen 13:nehmen, 14:sondern 15:die 16:bildung		
+r04	1:der 2:menge 3:aller 4:teilmengen. 5:wenn 6:¤ 7:irgend 8:eine 9:endliche 10:oder 11:unendliche 12:anzahl 13:ist		
+r05	1:dann 2:gilt 3:nach 4:kantor 5:der 6:satz, 7:dass 8:die 9:gesamtheit 10:der 11:teilmengen 12:eine 13:grössere 14:anzahl		
+r06	1:einer 2:¤- 3:zähligen 4:menge	words 1-4 taken as an insertion into r05	
+r07	1:als 2:¤ 3:besitzt. 4:~~¤~~	word 4 taken as struck out	
+r08	1:~~es~~ 2:~~ist~~ 3:~~nicht~~ 4:~~möglich,~~ 5:~~die~~ 6:~~teilmengen~~ 7:~~einer~~ 8:~~menge~~ 9:~~den~~	words 1-9 taken as struck out	
+r09	1:~~umkehrbar~~ 2:~~eindeutig~~ 3:~~zuzuordnen,~~ 4:~~wohl~~ 5:~~aber~~ 6:~~kann~~ 7:~~aus~~ 8:~~der~~ 9:~~gesamtheit~~ 10:~~aller~~ 11:~~teilmengen~~ 12:~~eine~~ 13:~~teilgesamtheit~~	words 1-13 taken as struck out	
+r10	1:~~genommen~~ 2:~~werden,~~ 3:~~die~~ 4:~~sich~~ 5:~~umkehrbar~~ 6:~~eindeutig~~ 7:~~auf~~ 8:~~gesamtheit~~ 9:~~der~~ 10:~~elemente~~ 11:~~abbilden~~ 12:~~lässt.~~	words 1-12 taken as struck out	
+r11	1:¤	word 1 taken as an insertion into r12	
+r12	1:dieser 2:satz, 3:und 4:auch 5:sein 6:beweis, 7:lässt 8:sich 9:vollkommen 10:in 11:die 12:ausdrucksweisen 13:und 14:begriffsbildungen		
+r13	1:von 2:frege 3:einfügen. 4:~~¤~~	word 4 taken as struck out	
+r14	(nothing read)		
+r15	1:~~¤~~ 2:hierzu 3:bedarf 4:es 5:zunächst 6:einer 7:erklärung 8:von 9:grösserer 10:anzahl“. 11:dieser 12:begriff 13:ist 14:ganz 15:parallel 16:zu 17:dem 18:der 19:gleichzähligkeit.	word 1 taken as struck out; words 1-19 taken as an insertion into r07	
+r16	1:eine 2:menge 3:¤ 4:heisst 5:grösserzählig 6:als 7:eine 8:andere 9:¤, 10:wenn	words 1-10 taken as an insertion into r07	
+r17	1:¤ 2:nicht 3:~~selbst~~	word 3 taken as struck out; words 1-3 taken as an insertion into r07	'nicht ¤ einer teilmenge': word, expected: zwar | wohl (The definition needs "zwar gleichzählig einer teilmenge, aber nicht umgekehrt"; two negations make no sense.)
+r18	1:~~auf~~ 2:~~¤~~ 3:~~umkehrbar~~ 4:~~eindeutig~~ 5:~~abgebildet~~ 6:~~werden~~ 7:~~kann.~~ 8:¤ 9:einer 10:teilmenge 11:von 12:¤, 13:aber 14:nicht 15:¤ 16:einer 17:solchen 18:von 19:¤ 20:gleichzählig	words 1-7 taken as struck out; words 1-20 taken as an insertion into r07	
+r19	1:aus 2:diesem 3:satz 4:folgt, 5:dass 6:es 7:zu 8:jeder 9:anzahl 10:überhaupt, 11:nicht 12:nur 13:zu 14:jeder 15:endlichen 16:anzahl 17:eine 18:grössere 19:gibt.		
+r20	1:nun 2:betrachten 3:wir 4:die 5:gesamtheit 6:aller 7:anzahlen. 8:~~dieser~~ 9:~~kommt~~ 10:~~die~~ 11:~~anzahl~~ 12:~~¤~~ 13:~~zu.~~ 14:~~ist~~ 15:~~¤~~ 16:~~irgend~~ 17:~~eine~~	words 8-17 taken as struck out	
+r21	1:für 2:jede 3:denken 4:wir 5:uns 6:eine 7:repräsentierende 8:menge, 9:und 10:nun 11:bilden 12:wir 13:die 14:menge 15:¤, 16:zu 17:der 18:ein		
+r22	1:ding 2:dann 3:und 4:nur 5:dann 6:gehört, 7:wenn 8:es 9:in 10:mindestens 11:einer 12:jener 13:repräsentierenden 14:mengen 15:als 16:element 17:vorkommt.		
+r23	1:dann 2:enthält 3:¤ 4:jede 5:der 6:repräsentierenden 7:mengen 8:als 9:teilmenge. 10:nun 11:sei 12:¤die 13:anzahl, 14:welche 15:der		'welche der': surplus (The article is doubled across the page break ("welche der / die menge ¤ zukommt").)

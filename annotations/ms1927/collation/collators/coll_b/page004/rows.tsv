@@ -1,0 +1,35 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	1:problemen 2:anzuregen, 3:und 4:sie 5:auch 6:soweit 7:in 8:den 9:gegenstand 10:hineinzuführen, 11:dass 12:sie		
+r02	1:zu 2:einer 3:mitarbeit 4:die 5:nötige 6:orientierung 7:~~¤~~ 8:erhalten.	word 7 taken as struck out	
+r03	1:zuerst 2:aber 3:muss 4:ich 5:genauer 6:als 7:in 8:den 9:bisherigen 10:einleitenden 11:worten 12:darlegen,		
+r04	1:~~was~~ 2:~~das~~ 3:~~ziel~~ 4:~~und~~ 5:~~die~~ 6:~~methode~~ 7:~~der~~ 8:~~neuen~~ 9:~~grundlegung~~ 10:~~ist.~~	words 1-10 taken as struck out	
+r05	1:in 2:welchem 3:sinne 4:eine 5:neue 6:grundlegung 7:der 8:arithmetik 9:als 10:erforderlich 11:erscheint, 12:und 13:welches		
+r06	1:ihre 2:methode 3:ist.		
+r07	1:die 2:disposition 3:meiner 4:vorlesung 5:wird 6:etwa 7:folgende 8:sein:		
+r08	1:1. 2:die 3:übliche 4:axiomatische 5:begründung 6:der 7:zahlentheorie 8:und 9:analysis.		
+r09	1:2. 2:die 3:ersetzung 4:der 5:axiomatik 6:durch 7:intuitive 8:begründung.		
+r10	(nothing read)		
+r11	1:der 2:finite 3:standpunkt 4:und 5:die 6:finitistischen 7:einwendungen.		'finitistischen': word, expected: intuitionistischen (objections made from the finite standpoint; the term is used nowhere else)
+r12	1:3. 2:die 3:logische 4:theorie 5:von 6:russell.		
+r13	1:4. 2:der 3:methodische 4:ansatz 5:von 6:hilbert, 7:seine 8:beziehung 9:zur 10:axiomatik		
+r14	1:und 2:zur 3:philosophie 4:der 5:mathematik.		
+r15	(nothing read)		
+r16	1:~~der~~	word 1 taken as struck out	
+r17	1:und 2:die 3:beweise 4:für 5:widerspruchsfreiheit.		
+r18	1:ii. 2:der 3:aufbau		
+r19	1:dabei 2:zugleich 3:entwicklung 4:des 5:notwendigen 6:vom 7:logik 8:kalkül.		'vom logik kalkül': word, expected: von logik kalkül | vom logischen kalkül | von logikkalkül ('des notwendigen vom logik kalkül' is not smooth)
+r20	1:wird 2:sich 3:in 4:mehreren 5:stufen 6:vollziehen. 7:1. 8:die 9:elementarstufe.		
+r21	1:der 2:aufbau		
+r22	1:2. 2:die 3:vollständige 4:induktion 5:als 6:schlussprinzip		
+r23	1:2 2:finite 3:zahlentheorie 4:bisherigen 5:eur. 6:definition 7:durch 8:rekursion		'bisherigen eur.': word, expected: einschliesslich | bisherige einschl. | ? ('eur.' is no word and the phrase does not parse)
+r24	1:3. 2:die 3:erweiterung 4:des 5:schliessens:		
+r25	1:3. 2:übliche 3:zahlentheorie		
+r26	1:4.		
+r27	1:allgemeine 2:und 3:partikuläre 4:urteile		
+r28	1:5 2:cantorsche 3:mengenlehre		
+r29	1:dasjenige, 2:welches		'dasjenige, welches': word, expected: derjenige, welcher (probably the heading for the definite description)
+r30	1:6. 2:zermelosche 3:mengenlehre 4:4. 5:höhere 6:variablen		'4. höhere variablen': order, expected: 4. höhere variablen (own row, near 04.28) (a second numbering has run into the row)
+r31	1:neue 2:grundvariablen. 3:zweite 4:zahlenklasse.		
+r32	1:weitere 2:probleme 3:und 4:ausblicke. 5:6. 6:das		'6. das': surplus (a fragment that leads nowhere)
+r33	(nothing read)		

@@ -1,0 +1,42 @@
+r02	insert	after 0	nun ist	80	two small signs to the left of aber, outside this frame (seen in r04_a): the z-shaped nun as in r01, and a raised ist
+r02	insert	after 2	~~?~~	75	blotted-out outline between ersichtlich and the colon
+r02	keep	5		45	so-shaped sign, thickened and perhaps written over another sign
+r02	insert	after 7	~~als eine~~	70	the strike-out line goes on over the als sign and a short dash
+r02	delete	11		93	stands to the right of the paper edge, on the sheet lying underneath
+r03	insert	after 2	?	75	long outline with deep downstroke and raised ending between die and gesetze
+r03	insert	after 3	?	75	outline with loop and long upstroke between gesetze and denken, perhaps gegeben
+r03	keep	2		75	plain die sign
+r03	keep	4		60	e-shaped d-sign with n-like ending
+r04	insert	after 0	~~von ? ? ?~~	70	about four outlines under a strike-out line, below the addition of r03, which replaces them
+r04	keep	3		55	single raised e-shaped sign, as for dass
+r04	insert	after 3	~~? gesetze~~	70	two outlines struck with several lines between dass and die; the second is the gesetz outline, the first resembles dieser
+r04	delete	11-12		85	only one e-shaped sign (word 10, underlined) before the paper edge; the rest is on the sheet underneath
+r05	insert	after 1	~~?~~	60	small blotted sign, raised, between es and ein
+r05	delete	13-15		93	to the right of the paper edge, on the sheet underneath
+r06	delete	1		88	no formula: the underline below the line es ein solches gesetz of r05
+r07	replace	7	?	30	outline ends in a long hook curved back to the left, like the words in -ung on this page; verlegenheit doubtful
+r07	replace	12	c. v.	88	longhand letters c and v, each with a full stop (abbreviated circulus vitiosus)
+r08	keep	1		65	one small outline and a full stop, no second sign visible
+r09	keep	2		50	raised ending with t-hook; no separate outline after it
+r10	insert	after 8	~~auf die ?~~	60	after wir a sign with long descender like auf die in r07 and a further short one, both struck out
+r10	keep	13		65	raised sign of the form of einer
+r10	delete	14-15		93	to the right of the paper edge, on the sheet underneath
+r12	replace	2	s. 30.	92	after a double upright stroke with a bar on top: German-script S, full stop, digits 30; page reference
+r13	replace	1	dualfolge“	70	before folge stands a further small outline, the same beginning as in dualbruch
+r14	delete	14-15		93	to the right of the paper edge, on the sheet underneath
+r15	delete	15		93	to the right of the paper edge, on the sheet underneath
+r16	insert	after 4	~~?~~	50	small blotted-out sign between wir and the raised werden
+r16	keep	6-7		85	both outlines stand on the paper: gerade as at the end of r15, erst as at the start of this row
+r16	delete	16		93	to the right of the paper edge, on the sheet underneath
+r17	insert	after 0	s. 31.	90	angle mark with double foot, then S, full stop, digits 31; page reference
+r18	insert	after 2	~~?~~	60	blotted-out writing between ist and trotz, within the crossed-out passage
+r18	insert	after 4	~~?~~	50	small blotted sign between der and als, within the crossed-out passage
+r18	delete	13		93	to the right of the paper edge, on the sheet underneath
+r19	delete	1		75	the short dash at the end of line r20 is the word eine, already read there as word 14
+r20	delete	15-16		93	to the right of the paper edge, on the sheet underneath
+r23	delete	10		90	to the right of the paper edge, on the sheet underneath
+r23	insert	after 0	~~?~~	35	heavily struck short outline above the beginning of the line
+r25	insert	after 0	~~des ? unendlichen. die zahlenreihe wird in wesentlicher~~	65	last line of the crossed-out passage: a small sign at the margin, an unread outline, one like unendlichkeit in r15 with other ending, full stop, die, zahlenreihe as in r15, raised c, small sign, the outline of wesentlichen with other ending, then hinsicht
+r25	delete	6-7		92	to the right of the paper edge, underlined, on the sheet underneath
+r26	delete	1		93	no formula: a horizontal closing line at the foot of the page
+r27	delete	1-9		90	the whole row is below the lower paper edge, on the sheet underneath

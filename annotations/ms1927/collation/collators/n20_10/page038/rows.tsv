@@ -1,0 +1,22 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤		'¤': word, expected: 36. | 35. (The head of the page should carry the sheet number, as on the other pages.)
+r01	1:sehen 2:wir 3:zu, 4:wie 5:das 6:unendliche 7:bei 8:dedekind 9:und 10:bei 11:frege 12:zustande 13:kommt:		
+r02	1:bei 2:dedekind 3:haben 4:wir 5:zunächst 6:ein 7:ding 8:¤ 9:, 10:das 11:kein 12:gedanke 13:ist.		
+r03	1:dann 2:betrachten 3:wir 4:den 5:gedanken 6:an 7:¤ 8:, 9:dann 10:den 11:gedanken 12:an 13:diesen 14:gedanken 15:usw.		
+r04	1:diese 2:sind 3:lauter 4:verschiedene, 5:und 6:zwar 7:unendlich 8:viele 9:denkobjekte.		'diese sind': word, expected: dies sind | diese sind ("dies sind lauter verschiedene denkobjekte" is the normal form.)
+r05	1:bei 2:frege 3:haben 4:wir 5:zunächst 6:die 7:anzahl 8:¤ 9:. 10:diese 11:ist 12:ein 13:ding. 14:die 15:menge, 16:welche 17:dieses 18:ding 19:als		
+r06	1:einziges 2:enthält 3:hat 4:die 5:anzahl 6:1. 7:die 8:menge 9:welche 10:0 11:und 12:1 13:als 14:einzige 15:elemente 16:enthält 17:hat 18:die		
+r07	1:anzahl 2:zwei, 3:usw. 4:man 5:kann 6:sagen: 7:bei 8:dedekind 9:wird 10:die 11:unendlichkeit 12:aus 13:blossem		
+r08	1:denken, 2:bei 3:frege 4:sogar 5:aus 6:dem 7:nichts 8:erzeugt. 9:~~der~~	word 9 taken as struck out	
+r09	1:~~was~~ 2:~~haben~~ 3:~~wir~~ 4:~~nun~~ 5:~~hier~~ 6:~~für~~ 7:~~voraussetzung?~~ 8:~~offenbar~~ 9:~~wird~~ 10:~~hier~~ 11:~~folgendes~~ 12:~~als~~ 13:~~selbstverständliche~~ 14:~~voraussetzung~~	words 1-14 taken as struck out	
+r10	1:~~jede~~ 2:~~gesamtheit~~ 3:~~von~~ 4:~~dingen~~ 5:~~ist~~ 6:~~wieder~~ 7:~~ein~~ 8:~~ding~~ 9:~~und~~ 10:~~alle~~ 11:~~dinge,~~ 12:~~auf~~ 13:~~die~~ 14:~~ein~~ 15:~~prädikat~~	words 1-15 taken as struck out	
+r11	1:~~zutrifft,~~ 2:~~bilden~~ 3:~~eine~~ 4:~~gesamtheit~~ 5:~~(menge).~~ 6:~~jede~~ 7:~~gesamtheit~~ 8:~~von~~ 9:~~dingen~~ 10:~~ist~~ 11:~~wieder~~ 12:~~ein~~ 13:~~ding.~~	words 1-13 taken as struck out	
+r12	1:diese 2:beiden 3:untersuchungen, 4:welche 5:(wie 6:schon 7:bemerkt) 8:an 9:die 10:gedanken 11:von		
+r13	1:georg 2:cantor 3:anknüpfen, 4:sind 5:sehr 6:bedeutsam 7:und 8:enthalten		
+r14	1:auch 2:bleibende 3:einsichten. 4:aber 5:gerade 6:in 7:hinsicht 8:auf 9:einen 10:für 11:uns 12:wesentlichen 13:punkt 14:sind 15:sie 16:wenig 17:vertrauenerweckend.		
+r15	1:insbesondere 2:kann 3:uns 4:folgende 5:überlegung 6:stutzig 7:machen: 8:wenn 9:aus 10:der 11:¤ 12:die 13:1, 14:aus 15:der 16:zahl 17:¤ 18:die 19:zahl		
+r16	1:¤ 2:, 3:aus 4:dem 5:begriff 6:der 7:allgemeinen 8:endlichen 9:zahl 10:die 11:anzahl 12:unendlich 13:gewonnen 14:wird, 15:muss 16:dann 17:nicht		
+r17	1:konsequentermassen 2:aus 3:dem 4:allgemeinsten 5:anzahlbegriffe, 6:wie 7:er 8:ja 9:bei 10:frege 11:zugrunde 12:gelegt 13:wird		'allgemeinsten anzahlbegriffe': word, expected: allgemeinen anzahlbegriffe | allgemeinsten anzahlbegriffe (The superlative is possible.)
+r18	1:eine 2:anzahl 3:gewonnen 4:werden, 5:welche 6:alle 7:anzahlen		
+r19	1:übersteigt? 2:das 3:aber 4:wäre 5:ein 6:offenbarer 7:widerspruch.	words 1-7 taken as an insertion into r18	
+r20	1:in 2:der 3:tat 4:kommt 5:auch 6:ein 7:solcher 8:widerspruch 9:zustande.		

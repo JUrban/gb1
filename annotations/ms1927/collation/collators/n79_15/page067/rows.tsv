@@ -1,0 +1,20 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:66) 2:endliche 3:summe 4:behandeln 5:könnten. 6:dann 7:würde 8:es 9:uns 10:auch 11:sehr 12:schwer 13:fallen, 14:dass 15:die		'schwer fallen, dass': missing, expected: schwer fallen, einzusehen, dass | schwer fallen, zu erkennen, dass | schwer fallen, uns klar zu machen, dass ("es fällt schwer" needs an infinitive before the dass-clause)
+r01	1:übertragung 2:der 3:rechengesetze 4:von 5:endlichen 6:auf 7:unendliche 8:summen 9:nicht 10:selbstverständlich 11:ist, 12:sondern 13:einer 14:besonderen 15:begründung		
+r02	1:bedarf, 2:wie 3:sie 4:zb 5:mit 6:der 7:üblichen 8:strengen 9:methode 10:des 11:grenzübergangs 12:geschieht.		
+r03	1:es 2:sei 3:auch 4:noch 5:darauf 6:hingewiesen, 7:dass 8:in 9:der 10:elementaren 11:geometrie 12:und 13:überhaupt 14:in 15:der		
+r04	1:mathematik 2:das 3:transfinite 4:schliessen 5:gar 6:nicht 7:das 8:anfängliche 9:ist.		
+r05	1:bei 2:euklid 3:haben 4:wir 5:nicht 6:existenz 7:axiome, 8:sondern 9:postulate, 10:die 11:sich		
+r06	1:auf 2:die 3:ausführung 4:von 5:konstruktionen 6:beziehen. 7:es 8:heisst 9:zb 10:nicht, 11:dass 12:es 13:zu 14:zwei 15:punkten		
+r07	1:eine 2:hindurchgehende 3:gerade	words 1-3 taken as an insertion into r06	
+r08	1:gibt, 2:sondern 3:es 4:wird 5:die 6:konstruktion 7:postuliert 8:zwei 9:punkte 10:durch 11:eine 12:gerade 13:zu 14:verbinden.		
+r09	1:auch 2:in 3:der 4:arithmetik 5:und 6:analysis 7:ist 8:anfänglich		
+r10	1:vorherrschend 2:der 3:standpunkt, 4:dass 5:man 6:operationen 7:ausführt, 8:und 9:dadurch 10:die 11:mathematischen 12:gebilde		
+r11	1:erzeugt. 2:das 3:zu 4:grunde 5:legen 6:eines 7:systems 8:von 9:dingen 10:(eines 11:individuenbereichs)		
+r12	1:kam 2:auf 3:unter 4:dem 5:gleichzeitigen 6:einfluss 7:verschiedener 8:methodischer 9:strömungen:		
+r13	1:brentanosche 2:philosophie. 3:brentano 4:glaubte 5:an 6:die 7:realität 8:des 9:unendlichen. 10:reduktion 11:der 12:urteile 13:auf 14:existenzurteile.		'realität des unendlichen': word, expected: realität des allgemeinen | idealität des unendlichen (Brentano is not known as a defender of the actual infinite; check the words)
+r14	1:die 2:objektive 3:platonische 4:einstellung 5:in 6:der 7:philosophie. 8:erste 9:vertreter: 10:bolzano, 11:frege.		
+r15	1:die 2:axiomatik 3:und 4:die 5:mathematische 6:logik.		
+r16	1:nach 2:dem 3:wir 4:uns 5:nun 6:das 7:charakteristische 8:des 9:finiten 10:standpunktes 11:klar 12:gemacht 13:haben, 14:stellt 15:sich		'wir uns nun': surplus ("nun" stands again at the start of the next row; one may be misread or struck out)
+r17	1:nun 2:das 3:problem 4:so 5:dar: 6:vom 7:standpunkt 8:der 9:finiten 10:denkweise 11:soll 12:die 13:transfinite		
+r18	1:analysis 2:begründet 3:werden. 4:was 5:heisst 6:aber 7:hier 8:begründen? 9:es 10:handelt 11:sich 12:darum,		

@@ -1,0 +1,36 @@
+r00	keep	2		60	only the top of the outline shows (the struck leaf covers the rest): a wide arch, fits
+r00	keep	6		65	the top of the small peaked sign fits "vor"; no second outline for "hinzu"
+r01	keep	1-2		70	the ink is there; it is the start of the line of r00, on the leaf that lies underneath
+r01	move	1-2	after r00:1	60	same height as the feet of r00, directly before its first outline
+r01	insert	after 2	?	60	an outline with a tall end stroke between "dieser" and the arch "kommt", its foot hidden by the upper leaf (visible in r00)
+r02	formula	1	$A(x,y)$	92	Latin script A as in N1, (x,y); a scribbled-out number before it
+r02	formula	5	$x < y$	93	x, smaller-than sign, y
+r03	keep	1-2		70	ink in the margin of the leaf underneath, not part of the struck line that follows
+r03	formula	10	$x$	93	single x after "von"
+r03	formula	14	$A(x,c)$	85	before it a struck A(x_0,y); then A(x,c), last letter a small c
+r04	insert	after 0	? von	40	corner of the leaf underneath: an outline below "die" and the sign "von", cut by the upper leaf; the angled line is a bracket
+r05	insert	after 3	~~? zu sein als $x_0$~~	50	a passage struck by a line with an arrow head: a small sign, zu sein, als, x with index 0
+r05	formula	8	$c$	80	small c with a hooked top, then full stop and bracket
+r06	keep	1		70	ink in the margin of the leaf underneath, not part of the struck line
+r06	insert	after 1	~~wir bekommen also hier~~	60	four outlines at the head of the struck line: c, the outline of "bekommt" (cf. N3), also, hier; then a blot
+r07	keep	1		65	ink in the margin of the leaf underneath
+r07	insert	after 1	~~sollen nun diese prädikate die unterarten~~	50	right end above r08, in no frame of its own: two small signs, diese, prädikate, die, unterarten, with strokes through them; runs on into "eines merkmals bilden"
+r08	formula	9	$A(x_0,y)$	80	A(x_0,y) after a blot; a cancelling line runs through the index
+r10	formula	8	$A(x',y), A(x'',y)$	92	one stroke at the first x, two at the second
+r11	keep	1		70	ink in the margin of the leaf underneath, followed by a small cross or star
+r11	insert	after 5	für ein $y$	65	long stroke with the wave "ein" below the line, then y, before "erfüllt"
+r11	insert	after 8	?	60	three or four outlines (round s sign, long stroke, a small sign, an outline with raised end) between "muss" and "beide"
+r12	insert	after 0	?	65	left of the frame: one or two heavily struck outlines with a correction below and a full stop, end of the sentence of r11
+r12	formula	4	$A(x,y)$	93	clear
+r13	formula	6	$A(x,u)$	80	second argument drawn like u
+r14	formula	2	$A(x,y)$	93	clear, with a small tick above left
+r14	formula	8	$x$	93	clear
+r14	formula	10	$y$	93	clear
+r17	replace	1	beispiel	45	struck; outline as "beispiel" at the start of r19, with a second blotted outline behind it
+r17	delete	2		70	the wave is the same stroke as word 1 of r18: the two frames overlap
+r18	replace	6	seien	40	a rising dash with a thick end, not the looped "sind"
+r18	move	4-10	after r19:1	75	written small above r19 inside a line that opens as a bracket directly before A(x,y)
+r19	formula	2	$A(x,y)$	92	clear
+r19	formula	4	$x$	88	x, before it a blotted-out x
+r19	formula	8	$y$	92	y, then full stop
+r20	formula	2	$c$	80	small c between "mit" and "parallel"; the words stand in quotation marks

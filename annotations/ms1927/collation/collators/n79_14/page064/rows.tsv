@@ -1,0 +1,23 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤		
+r01	1:für 2:das 3:zutreffen 4:der 5:eigenschaft 6:¤bzw 7:der 8:relation 9:¤ 10:gibt 11:.		
+r02	1:machen 2:wir 3:den 4:vergleich 5:mit 6:der 7:physik. 8:in 9:der 10:physik 11:würde		
+r03	1:ein 2:befund 3:ein 4:einzelnes	words 1-4 taken as an insertion into r02	
+r04	1:experimentelles 2:faktum 3:sein, 4:das 5:ich 6:in 7:einem 8:apparat 9:oder 10:in 11:der 12:natur 13:vorfinde. 14:zb: 15:hier 16:die 17:magnetnadel		'in einem apparat': word, expected: an einem apparat (Small signs in/an; one finds a fact 'at' an apparatus.) || 'zb: hier': word, expected: zb: | die magnetnadel hier ('hier' before the subject breaks the verb-second order.)
+r05	1:gibt 2:einen 3:ausschlag 4:.		
+r06	1:einem 2:hypothetischen 3:satz 4:würde 5:ein 6:naturgesetz 7:entsprechen, 8:welches 9:besagt, 10:dass 11:unter 12:gewissen		
+r07	1:versuchsbedingungen 2:ein 3:bestimmter 4:effekt 5:eintritt. 6:die 7:negation 8:eines 9:solchen 10:gesetzes 11:ist 12:keine		
+r08	1:präzise 2:physikalische 3:aussage.		
+r09	1:allerdings 2:könnte 3:man 4:sagen: 5:wir 6:wollen 7:als 8:gegenteil 9:der 10:aussage 11:¤		
+r10	1:einfach 2:die 3:existentiale 4:aussage: 5:¤ 6:„es 7:gibt 8:ein 9:gegenbeispiel“		
+r11	1:definieren. 2:aber 3:wenn 4:wir 5:so 6:definitorisch 7:verfahren, 8:dann 9:können 10:wir 11:nicht 12:voraussetzen, 13:dass 14:zwischen		
+r12	1:den 2:beiden 3:sätzen 4:die 5:logischen 6:beziehungen 7:wie 8:zwischen 9:zwei 10:einander 11:kontradiktorisch 12:entgegengesetzten 13:behauptungen 14:bestehen.		
+r13	1:ausserdem 2:aber 3:kommen 4:wir 5:damit 6:auf 7:die 8:frage, 9:welchen 10:sinn 11:dann 12:die 13:existenz 14:urteile		
+r14	1:für 2:unendliche 3:individuenbereiche 4:(gesamtheiten) 5:vom 6:finiten 7:standpunkt 8:haben.		
+r15	1:hier 2:hat 3:die 4:aussage 5:der 6:existenz 7:einer 8:zahl 9:¤ 10:mit 11:einer 12:eigenschaft 13:¤		
+r16	1:nur 2:einen 3:sinn 4:als 5:anspielung 6:auf 7:etwas 8:bekanntes.		
+r17	1:dies 2:wird 3:vielleicht 4:deutlicher, 5:wenn 6:wir 7:ein 8:nicht 9:ganz 10:so 11:triviales 12:beispiel 13:nehmen:		
+r18	1:die 2:aussage, 3:dass 4:es		
+r19	(nothing read)		
+r20	1:eine 2:überall 3:stetige, 4:aber 5:nirgends 6:differenzierbare 7:funktion 8:gibt, 9:ist 10:, 11:wenn 12:wir 13:finit 14:denken, 15:nur		
+r21	1:eine 2:unvollständige 3:mitteilung, 4:eine 5:anspielung 6:auf 7:ein 8:bekanntes, 9:genau 10:bestimmtes 11:beispiel.		

@@ -1,0 +1,21 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:68) 2:in 3:all 4:diesen 5:fällen 6:wird 7:die 8:widerspruchsfreiheit 9:bewiesen, 10:indem 11:die 12:existenz 13:eines 14:systems 15:von		
+r01	1:dingen 2:aufgezeigt 3:wird, 4:das 5:den 6:axiomen 7:genügt.		
+r02	1:frege 2:hat 3:sogar 4:grundsätzlich 5:es 6:für 7:notwendig 8:erachtet, 9:dass 10:ein 11:beweis 12:für		'für widerspruchsfreiheit': missing, expected: für die widerspruchsfreiheit | der widerspruchsfreiheit (article expected across the row break) || 'grundsätzlich es für': order, expected: es grundsätzlich für (unusual word order, perhaps an insertion put at the wrong place)
+r03	1:widerspruchsfreiheit 2:durch 3:eine 4:positive 5:aufweisung 6:geschehen 7:müsse.		
+r04	1:dieser 2:gedanke 3:beruht 4:auf 5:der 6:umkehrung 7:des 8:bekannten 9:prinzips 10:dass 11:existenz 12:in 13:der 14:mathematik 15:nichts		
+r05	1:anderes 2:sei 3:als 4:widerspruchsfreiheit, 5:indem 6:man 7:umgekehrt 8:sagt: 9:der 10:beweis 11:der 12:widerspruchs		
+r06	1:in 2:den 3:axiomen	words 1-3 taken as an insertion into r07	
+r07	1:freiheit 2:müsse 3:in 4:dem 5:positiven 6:beweis 7:der 8:existenz 9:eines 10:systems 11:von 12:dingen 13:und 14:beziehungen 15:der 16:verlangten		'der verlangten in den axiomen': order, expected: der in den axiomen verlangten (insertion at the wrong place: "der in den axiomen verlangten art")
+r08	1:art 2:bestehen.		
+r09	1:nun 2:erhebt 3:sich 4:unter 5:diesem 6:gesichtspunkt 7:hier 8:scheinbar 9:eine 10:unüberwindliche 11:schwierigkeit 12:für 13:uns; 14:nämlich		
+r10	1:das 2:system 3:von 4:dingen, 5:wie 6:es 7:die 8:axiome 9:der 10:zahlentheorie 11:und 12:der 13:analysis 14:verlangen,		
+r11	1:muss 2:ein 3:aktual 4:unendliches 5:sein. 6:von 7:dem 8:finiten 9:standpunkt 10:wollen 11:wir 12:doch 13:aber		
+r12	1:das 2:aktual 3:unendliche 4:nicht 5:zulassen, 6:und 7:wir 8:wollen 9:ja 10:gerade 11:ohne 12:den 13:glauben 14:an 15:das		
+r13	1:aktual 2:unendliche 3:die 4:mathematik 5:begründen.		
+r14	1:diese 2:schwierigkeit 3:löst 4:sich 5:nun 6:aber 7:auf, 8:wenn 9:wir 10:uns 11:klar 12:machen, 13:dass 14:jenes		
+r15	1:prinzip 2:der 3:gleichsetzung 4:von 5:existenz 6:und 7:widerspruchsfreiheit 8:ein 9:durchaus 10:transfinites 11:prinzip 12:ist 13:.		
+r16	1:nämlich 2:was 3:ist 4:der 5:genauere 6:sinn 7:dieses 8:prinzips?		
+r17	1:betrachten 2:wir 3:ein 4:axiomensystem 5:z.b. 6:das 7:der 8:zahlentheorie.		
+r18	1:dann 2:handelt 3:es 4:sich 5:um 6:ein 7:system 8:von 9:dingen 10:und 11:eine 12:gewisse 13:relation 14:¤ 15:, 16:die 17:nur		
+r19	1:insoweit 2:bestimmt 3:ist, 4:dass 5:sie 6:den 7:axiomen 8:genügen 9:soll.		

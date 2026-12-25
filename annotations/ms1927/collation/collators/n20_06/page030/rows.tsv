@@ -1,0 +1,26 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:28. 2:kommt 3:nun 4:die 5:bedingung 6:vor, 7:dass 8:es 9:ein 10:gesetz 11:von 12:bestimmter 13:art 14:gibt.		'kommt nun': word, expected: nimmt man nun | kommt nur (The page breaks off after this sentence, so its connection cannot be checked.) || 'vor': word, expected: hinzu | vor (A condition is more naturally added (hinzu) than "kommt vor".)
+r01	1:in 2:dieser		'in dieser': surplus (Isolated words; the page seems largely struck or unread.)
+r02	1:~~¤~~ 2:~~zb~~ 3:~~für~~ 4:~~zahlen~~ 5:~~¤~~ 6:~~.~~	words 1-6 taken as struck out	
+r03	1:durch 2:die 3:~~wenn~~ 4:~~erhalten~~ 5:~~wir~~ 6:~~dann~~ 7:~~durch~~ 8:~~fixierung~~ 9:~~von~~ 10:~~¤~~ 11:~~je~~ 12:~~ein~~ 13:~~prädikat~~ 14:~~¤~~	words 3-14 taken as struck out	'durch die': surplus (Isolated words without a sentence.)
+r04	(nothing read)		
+r05	1:~~(zb~~ 2:~~die~~ 3:~~eigenschaft~~ 4:~~kleiner~~ 5:~~zu~~ 6:~~sein~~ 7:~~als~~ 8:~~¤~~ 9:~~.~~	words 1-9 taken as struck out	
+r06	1:es 2:~~eine~~ 3:~~unterarten~~ 4:~~eines~~ 5:~~merkmals~~	words 2-5 taken as struck out	'es': surplus (Isolated word without a sentence.)
+r07	1:ein 2:~~eines~~	word 2 taken as struck out; word 2 taken as an insertion into r08	'ein': surplus (Isolated word without a sentence.)
+r08	1:~~merkmals~~ 2:~~bilden,~~ 3:~~so~~ 4:~~müssen~~ 5:~~diejenigen~~ 6:~~von~~ 7:~~den~~ 8:~~prädikaten~~ 9:~~¤~~ 10:~~,~~ 11:~~welche~~ 12:~~nicht~~ 13:~~gleichbedeutend~~	words 1-13 taken as struck out	
+r09	1:~~sind~~	word 1 taken as struck out; word 1 taken as an insertion into r10	
+r10	1:~~einander~~ 2:~~ausschliessen.~~ 3:~~haben~~ 4:~~wir~~ 5:~~also~~ 6:~~zwei~~ 7:~~prädikate~~ 8:~~¤~~	words 1-8 taken as struck out	
+r11	1:diese 2:~~und~~ 3:~~sind~~ 4:~~diese~~ 5:~~beide~~ 6:~~erfüllt,~~ 7:~~so~~ 8:~~muss~~ 9:~~beide~~ 10:~~begriffe~~ 11:~~oder~~ 12:~~beide~~	words 2-12 taken as struck out	'diese': surplus (Isolated word without a sentence.)
+r12	1:~~wenn~~ 2:~~nun~~ 3:~~insbesondere~~ 4:~~¤~~ 5:~~die~~ 6:~~beiden~~ 7:~~wichtigen~~ 8:~~eigenschaften~~ 9:~~besitzt,~~	words 1-9 taken as struck out	
+r13	1:~~so~~ 2:~~stellen~~ 3:~~erstens~~ 4:~~die~~ 5:~~prädikate~~ 6:~~¤~~ 7:~~die~~ 8:~~unterarten~~ 9:~~eines~~ 10:~~merkmals~~ 11:~~dar~~	words 1-11 taken as struck out	
+r14	1:~~und~~ 2:~~¤~~ 3:~~bedeutet~~ 4:~~dann~~ 5:~~die~~ 6:~~übereinstimmung~~ 7:~~von~~ 8:~~¤~~ 9:~~mit~~ 10:~~¤~~ 11:~~hinsichtlich~~ 12:~~dieses~~ 13:~~merkmals.~~	words 1-13 taken as struck out	
+r15	1:~~während~~ 2:~~im~~ 3:~~ersten~~ 4:~~fall~~ 5:~~das~~ 6:~~merkmal~~ 7:~~das~~ 8:~~gegebene~~ 9:~~und~~ 10:~~die~~ 11:~~relation~~ 12:~~der~~ 13:~~übereinstimmung~~ 14:~~das~~ 15:~~daraus~~ 16:~~logisch~~	words 1-16 taken as struck out	
+r16	1:~~gebildete~~ 2:~~ist,~~ 3:~~verhält~~ 4:~~es~~ 5:~~sich~~ 6:~~hier~~ 7:~~gerade~~ 8:~~umgekehrt.~~ 9:~~es~~ 10:~~wird~~ 11:~~im~~ 12:~~zweiten~~ 13:~~fall~~ 14:~~durch~~ 15:~~logische~~ 16:~~bildung~~	words 1-16 taken as struck out	
+r17	1:~~zahlen~~ 2:~~ein~~	words 1-2 taken as struck out; words 1-2 taken as an insertion into r18	
+r18	1:~~ein~~ 2:~~merkmal~~ 3:~~gewonnen.~~ 4:~~die~~ 5:~~dinge~~ 6:~~sind~~ 7:~~die~~ 8:~~geraden~~ 9:~~der~~ 10:~~ebene~~	words 1-10 taken as struck out	
+r19	1:~~beispiel:~~ 2:~~¤~~ 3:~~bedeute~~ 4:~~¤~~ 5:~~ist~~ 6:~~parallel~~ 7:~~mit~~ 8:~~¤.~~ 9:~~das~~ 10:~~daraus~~ 11:~~gebildete~~ 12:~~prädikat~~ 13:~~ist,~~	words 1-13 taken as struck out	
+r20	1:~~mit~~ 2:~~¤~~ 3:~~parallel~~ 4:~~.~~ 5:~~diese~~ 6:~~sind~~ 7:~~die~~ 8:~~unterarten~~ 9:~~des~~ 10:~~merkmals~~ 11:~~richtung.~~	words 1-11 taken as struck out	
+r21	1:~~direkt~~ 2:~~sind~~ 3:~~nicht~~ 4:~~absolute~~ 5:~~richtungen~~ 6:~~gegeben,~~ 7:~~sondern~~ 8:~~wir~~ 9:~~haben~~ 10:~~nur~~ 11:~~die~~ 12:~~beziehung~~ 13:~~des~~ 14:~~gleichgerichtetseins.~~	words 1-14 taken as struck out	
+r22	1:~~(allerdings~~ 2:~~liegt~~ 3:~~hier~~ 4:~~noch~~ 5:~~mehr~~ 6:~~vor.)~~	words 1-6 taken as struck out	
+r23	1:~~ebenso~~ 2:~~verhält~~ 3:~~es~~ 4:~~sich~~ 5:~~nach~~ 6:~~mit~~ 7:~~dem~~ 8:~~merkmal~~ 9:~~der~~ 10:~~anzahl.~~	words 1-10 taken as struck out	
+r24	1:~~frege~~	word 1 taken as struck out; word 1 taken as an insertion into r23	

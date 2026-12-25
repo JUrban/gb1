@@ -1,0 +1,22 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤.		
+r01	1:andererseits, 2:wenn 3:man 4:für 5:die 6:bildung 7:von 8:teilmengen 9:alle 10:überhaupt 11:möglichen 12:begriffsbildungen 13:zulässt,		
+r02	1:(was 2:durch 3:die 4:¤- 5:axiome 6:nicht 7:ausgeschlossen 8:wird), 9:so 10:bekommt 11:man 12:jedenfalls 13:ein 14:überabzählbares 15:system 16:von 17:dingen.		
+r03	1:bemerkung: 2:bei 3:jedem 4:system 5:von 6:dingen, 7:welches 8:ein 9:axiomensystem 10:erfüllen 11:soll, 12:muss 13:festgesetzt 14:sein,		
+r04	1:in 2:welcher 3:weise 4:die 5:grundbeziehungen 6:des 7:systems 8:für 9:diese 10:dinge 11:zu 12:deuten 13:sind. 14:(beispiel 15:bei 16:der 17:zahlenreihe.)		
+r05	1:§3. 2:der 3:finite 4:standpunkt. 5:überführung 6:der 7:aufgabe 8:des 9:nachweises 10:der 11:widerspruchsfreiheit 12:der 13:arithmetik 14:in 15:ein 16:finites 17:problem		
+r06	1:nachdem 2:nun 3:die 4:verschiedenen 5:bemühungen, 6:das 7:aktual 8:unendliche 9:als 10:vorhanden 11:zu 12:erweisen,		
+r07	1:fehlgeschlagen 2:sind, 3:wollen 4:wir 5:uns 6:einmal 7:überlegen, 8:ob 9:wir 10:nicht 11:überhaupt 12:ohne 13:dieses 14:auskommen		
+r08	1:können. 2:insbesondere 3:in 4:hinsicht 5:auf 6:die 7:zahlentheorie 8:werden 9:wir 10:uns 11:fragen, 12:ob 13:wir 14:nicht 15:mit 16:dem 17:unbegrenzten		
+r09	1:weiterzählen 2:auskommen 3:können 4:, 5:ohne 6:die 7:gesamtheit 8:aller 9:zahlen 10:als 11:fertiges 12:ganzes 13:zu 14:behandeln.		
+r10	1:dies 2:ist 3:in 4:der 5:tat 6:möglich, 7:und 8:wir 9:können 10:auch 11:so 12:die 13:ganze 14:elementare 15:zahlentheorie 16:bekommen,		
+r11	1:nur 2:sind 3:wir 4:in 5:der 6:art 7:der 8:schlussweise 9:behindert. 10:wir 11:wollen 12:die 13:engere 14:schlussweise, 15:bei 16:der 17:„		'behindert': word, expected: beschränkt | gebunden | gehindert (One is restricted (beschränkt) in the manner of inference.) || 'bei der „ wir': surplus, expected: bei der wir (A stray quotation mark; perhaps a small word or an insertion mark was misread.)
+r12	1:wir 2:nicht 3:von 4:dem 5:aktual 6:unendlichen 7:gebrauch 8:machen 9:, 10:das 11:finite 12:schliessen 13:nennen	words 1-13 taken as an insertion into r11	
+r13	1:beginnen 2:wir 3:hier 4:mit 5:der 6:definition 7:von 8:addition 9:und 10:multiplikation.		
+r14	1:wir 2:können 3:, 4:ohne 5:das 6:aktual 7:unendliche 8:zu 9:benutzen, 10:die 11:definition 12:durch 13:rekursion 14:anwenden.		
+r15	1:haben 2:wir 3:zb 4:ein 5:schema		
+r16	1:¤ 2:bekannt		'¤ bekannt': word, expected: ¤ gegeben | ¤ bekannt (Isolated word beside the formula.)
+r17	1:¤		
+r18	1:so 2:sagen 3:wir 4:nicht, 5:dass 6:die 7:funktion 8:¤ 9:damit 10:definiert 11:ist. 12:wohl 13:aber 14:ist		
+r19	1:für	word 1 taken as an insertion into r18	
+r20	1:jeden 2:vorgelegten 3:wert 4:von 5:¤ 6:an 7:hand 8:der 9:beiden 10:formeln 11:ein 12:verfahren 13:zur 14:berechnung 15:von 16:¤ 17:gegeben.		

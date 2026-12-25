@@ -1,0 +1,43 @@
+r00	formula	6	$\mathfrak{K} a \to \mathfrak{K} a'$	70	German capital with small loop, tall stem and hook at the top, unlike the A of r10; K is my reading of the letter (R possible); first a written over
+r00	formula	9	$a$	92	single small a
+r00	formula	11	$0$	92	0 followed by comma
+r00	formula	13	$1 \dots$	85	1, then three dots
+r00	formula	14	$\mathfrak{z}-1$	75	small z-like letter with minus 1, low on the line, after the third "durch"
+r00	keep	12-14		88	three separate signs for "durch" stand before 0, 1 and z-1; it is a list
+r01	replace	1	und	35	small angular s-shaped sign as for "und", not the flat loop of "es"
+r01	keep	13		75	outline ends in the bare hook as in the other singulars, no wave for -n
+r03	move	1-2	after r02:3	92	all on one line: the outline of word 3 of r02 stands first, then these two, all three underlined together
+r04	formula	4	$(a) \; (Ea)$	92	two quantifier signs side by side, then a full stop
+r04	valid	6		65	the heavily struck outline (starts like "formel") is another one; the outline after it, before "der", is clear and underlined, not struck
+r04	keep	7		75	sign for "der" clear and underlined with what follows
+r06	formula	12	$0 \neq 0$	95	clear
+r07	insert	after 0	dazu	65	outline e+f at the left margin outside the frame, before "betrachten"; under the big cross like the rest
+r08	formula	1	$(a) Aa \to Ab , \; Ab \to (Ea) Aa$	92	Latin A; the first (a) is cut by the frame, visible on the overview
+r09	insert	after 1	diese	88	f-like sign with cross-bar after the full stop, before "hat"; crossed by the big cross line
+r10	formula	1	$(a) \mathfrak{A} a \to \mathfrak{A} \mathfrak{b} \quad \mathfrak{A} \mathfrak{b} \to (Ea) \mathfrak{A} a$	82	German A; b with lead-in stroke, unlike the b of r08, taken as German
+r11	formula	3	$\mathfrak{A}$	90	German A
+r11	formula	10	$\mathfrak{b}$	80	b with lead-in stroke
+r12	formula	3	$\mathfrak{b}$	80	b with lead-in stroke
+r12	insert	after 4	?	35	small outline above "variable", with a line under or through it; perhaps struck
+r13	formula	4	$\mathfrak{b}$	80	b with lead-in stroke
+r13	formula	6	$\mathfrak{b}_1$	85	b with index 1, comma
+r13	formula	7	$\mathfrak{b}_2$	85	b with index 2, comma
+r13	formula	8	$\dots \mathfrak{b}_n$	70	a stroke with a blot (dots written over something, or a deletion), then b with index n
+r14	delete	5		60	only a blotted-out letter between "jedes" and the quotation mark, no formula
+r14	formula	9	$\&$	92	ampersand with hyphen before "verbindung"
+r14	insert	after 9	?	35	small slanting tick between "verbindung" and "genommen"; same tick on page 91 r25
+r14	formula	13	$\mathfrak{b}$	80	b with lead-in stroke
+r15	formula	3	$\vee$	92	v-shaped sign joined to "verbindung"
+r15	formula	6	$\mathfrak{b}$	80	b with lead-in stroke
+r15	delete	9		65	only a blotted-out sign between "dann" and "geht"
+r17	formula	5	$\mathfrak{A} \to \mathfrak{B} a$	88	blotted-out letter after A; B a lies to the right of the frame
+r18	insert	after 0	zu	88	long looped stroke before the A, caught in the frame of r19
+r18	formula	1	$\mathfrak{A} \to (a) \mathfrak{B} a$	92	clear
+r19	formula	2	$\widetilde{\mathfrak{A}} \to \widetilde{\mathfrak{B}} a$	85	wavy strokes above A and B
+r19	move	1-2	after r20:5	88	bracket under the addition runs down to a point between "übergang" and "zu"
+r20	formula	7	$\widetilde{\mathfrak{A}} \to \widetilde{\mathfrak{B}} \mathfrak{b}_1 \& \widetilde{\mathfrak{B}} \mathfrak{b}_2 \& \dots \& \widetilde{\mathfrak{B}} \mathfrak{b}_n$	85	wavy strokes above A and each B; b with lead-in stroke
+r21	formula	1	$\widetilde{\mathfrak{A}}$	85	A with wavy stroke above
+r21	formula	3	$\widetilde{\mathfrak{B}}$	85	B with wavy stroke above
+r21	formula	9	$\mathfrak{A}$	90	A without stroke
+r21	formula	11	$\mathfrak{B}$	90	B without stroke
+r21	insert	after 18	?	70	one more outline squeezed in at the right edge after "seinszeichen", before the full stop; zigzag, a verb like "ergibt"

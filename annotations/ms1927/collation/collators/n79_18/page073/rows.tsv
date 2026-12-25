@@ -1,0 +1,20 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:die 2:lösung 3:ist 4:notwendigerweise 5:mit 6:einer 7:art 8:von 9:verzicht 10:verbunden.		
+r01	1:nämlich 2:kant 3:will 4:nicht 5:positiv 6:zeigen, 7:dass 8:die 9:wirklichkeit 10:sich 11:entsprechend 12:jenen 13:grundsätzen 14:verhält,		
+r02	1:sondern 2:nur, 3:dass 4:wir 5:im 6:verlaufe 7:unserer 8:erfahrungen 9:mit 10:jenen 11:prinzipien 12:nicht 13:in 14:kollision		'unserer erfahrungen': ending, expected: unserer erfahrung (the singular is the Kantian term)
+r03	1:¤ 2:kommen 3:können. 4:(ob 5:dieser 6:nachweis 7:wirklich 8:gelungen 9:ist, 10:kann 11:dahingestellt 12:bleiben 13:.)		'¤ kommen': surplus (nothing symbolic is expected between "in kollision" and "kommen"; perhaps a struck-out word)
+r04	1:so 2:will 3:auch 4:hilbert 5:nicht 6:positiv 7:zeigen, 8:dass 9:es 10:ein 11:system 12:von 13:dingen 14:mit 15:verknüpfungs		
+r05	1:eigenschaft 2:gibt, 3:wie 4:es 5:die 6:axiome 7:der 8:analysis 9:fordern, 10:sondern 11:nur, 12:dass 13:wir		'eigenschaft': ending, expected: eigenschaften (no article before it, so the plural is needed) || 'wie es die': word, expected: wie sie die (refers to the plural "eigenschaften" (or keeps "es" if the system is meant))
+r06	1:beim 2:operieren 3:mit 4:der 5:vorstellung 6:eines 7:solchen 8:systems 9:nicht 10:zu 11:widersprüchen 12:kommen.		
+r07	1:noch 2:auf 3:eine 4:analogie 5:sei 6:hier 7:hingewiesen.		
+r08	1:die 2:hilbertsche 3:beweis 4:theorie 5:verlangt 6:eine 7:gegenüberstellung 8:von 9:mathematik 10:und 11:metamathematik:		
+r09	1:die 2:mathematik 3:ist 4:die 5:zu 6:begründende 7:gewöhnliche 8:mathematik, 9:welche 10:ins 11:formale 12:übersetzt 13:werden		'übersetzt werden ^ und': missing, expected: soll | muss | kann (the relative clause has no finite verb; compare "bringen soll" in 73.11)
+r10	1:und 2:die 3:metamathematik 4:ist 5:die 6:finite 7:theorie, 8:welche 9:für 10:jene 11:einen 12:nachweis 13:der 14:widerspruchsfreiheit		
+r11	1:bringen 2:soll. 3:diese 4:gegenüberstellung 5:entspricht 6:derjenigen 7:von 8:kritik 9:und 10:system, 11:wie 12:sie 13:sich 14:in 15:der		
+r12	1:kantischen 2:philosophie 3:findet, 4:und 5:dann 6:noch 7:schärfer 8:von 9:kants 10:schüler 11:fries 12:und 13:neuerdings		'findet, und dann': word, expected: findet, und die dann | findet, und wie sie dann (the second clause has no subject of its own)
+r13	1:von 2:nelson 3:ausgearbeitet 4:worden. 5:dem 6:system 7:entspricht 8:die 9:mathematik, 10:der 11:kritik 12:die 13:metamathematik.		'ausgearbeitet worden': missing, expected: ausgearbeitet worden ist (the auxiliary "ist" is missing)
+r14	1:nunmehr 2:müssen 3:wir 4:uns, 5:ehe 6:wir 7:an 8:den 9:beweis 10:der 11:widerspruchsfreiheit		
+r15	1:als 2:problem 3:direkt 4:herantreten 5:können, 6:~~entsprechend~~ 7:den 8:obigen 9:zwei 10:punkten	word 6 taken as struck out	'punkten ^ zweierlei': missing, expected: entsprechend | gemäss (the dative "den obigen zwei punkten" has nothing that governs it)
+r16	1:zweierlei 2:überlegen: 3:1. 4:wie 5:lässt 6:sich 7:das 8:schliessen 9:formalisieren?		
+r17	1:2. 2:wie 3:werden 4:die 5:axiome 6:der 7:arithmetik 8:formalisiert?		
+r18	1:(es 2:empfiehlt 3:sich, 4:diese 5:reihenfolge 6:statt 7:der 8:obigen 9:zu 10:wählen.)		

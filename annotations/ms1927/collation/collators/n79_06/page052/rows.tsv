@@ -1,0 +1,22 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	(nothing read)		
+r01	1:48.		
+r02	1:formulierung 2:von 3:eigenschaften 4:von 5:relationen 6:transitivität.	words 1-6 taken as belonging at a mark on page 47, and read there	
+r03	1:¤	word 1 taken as belonging at a mark on page 47, and read there	
+r04	1:äquivalenz 2:zweier 3:prädikate. 4:das 5:heisst 6:der 7:umfang 8:von 9:¤ 10:besteht 11:aus 12:denselben 13:dingen 14:wie 15:der 16:von 17:¤	words 1-17 taken as belonging at a mark on page 47, and read there	
+r05	1:oder 2:auch 3:¤ 4:und 5:¤ 6:bestimmen 7:dieselbe 8:menge.	words 1-8 taken as belonging at a mark on page 47, and read there	
+r06	1:einzähligkeit: 2:¤	words 1-2 taken as belonging at a mark on page 47, and read there	
+r07	1:aufgabe: 2:zweizähligkeit	words 1-2 taken as belonging at a mark on page 47, and read there	
+r08	1:¤ 2:also 3:auch 4:für 5:die 6:theorie 7:der 8:reellen 9:zahlen 10:leistet 11:uns 12:der 13:standpunkt 14:der 15:logischen 16:begriff		'¤ also auch': missing (The start of the page (rows between 52.01 and 52.08) seems not to have been read.) || 'logischen begriff': word, expected: logischen begründung | logischen begriffsbildung (Genitive after standpunkt; begriff is wrong in form and seems to be a cut-off word.) || 'logischen begriff ^ wenn wir': missing, expected: nicht das gewünschte | nicht, was wir wünschen | keine begründung (The sentence breaks off; object and negation of leistet are missing.)
+r09	1:wenn 2:wir 3:nun 4:dieses 5:unternehmen 6:aufgeben, 7:so 8:können 9:wir 10:doch		
+r10	1:mit 2:hilfe 3:der 4:methode 5:der 6:logischen 7:formalisation 8:und 9:der 10:gedanken 11:der 12:mengenlehre 13:einen 14:gewinn 15:erzielen 16:.		'formalisation': word, expected: formalisierung (Unusual form of the term.)
+r11	1:nämlich 2:wir 3:können 4:die 5:axiomensysteme 6:für 7:die 8:ganzen 9:und 10:für 11:die 12:reellen 13:zahlen,		
+r12	1:die 2:zunächst 3:getrennt 4:waren 5:und 6:denen 7:auch 8:bei 9:der 10:anschaulichen 11:begründung 12:die 13:hinzunahme 14:zweier		
+r13	1:postulate 2:entsprach, 3:in 4:ein 5:axiomensystem 6:vereinigen, 7:welches 8:dann 9:auch 10:für 11:den 12:aufbau 13:der 14:mengenlehre		
+r14	1:als 2:grundlage 3:dienen 4:kann. 5:~~diese~~ 6:~~ist~~ 7:~~das~~ 8:axiomen	words 5-7 taken as struck out	'axiomen system': split, expected: axiomensystem (One word, broken over the row end.)
+r15	1:system 2:von 3:zermelo.		
+r16	1:der 2:leitgedanke 3:bei 4:diesem 5:axiomsystem 6:ist 7:folgender: 8:die 9:paradoxien		'axiomsystem': word, expected: axiomensystem (Everywhere else the text has axiomensystem.)
+r17	1:haben 2:gezeigt, 3:dass 4:nicht 5:jede 6:zusammenfassung 7:von 8:dingen 9:zu 10:einer 11:menge 12:zulässig 13:ist, 14:sofern		
+r18	1:wenigstens 2:jede 3:menge 4:als 5:ein 6:ding 7:aufgefasst 8:wird.		
+r19	1:nun 2:erkennt 3:man, 4:dass 5:zur 6:vermeidung 7:der 8:paradoxien 9:folgende 10:beschränkungen 11:genügt:		'folgende beschränkungen genügt': ending, expected: folgende beschränkung genügt | folgende beschränkungen genügen (Subject and verb disagree in number.)
+r20	1:1) 2:die 3:dinge, 4:welche 5:den 6:umfang 7:eines 8:prädikates 9:ausmachen, 10:dürfen 11:nur		

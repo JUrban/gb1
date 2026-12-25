@@ -1,0 +1,52 @@
+74.05	freien variablen	missing	variablen erledigt | variablen begründet	15	The row stops without punctuation; a participle may be missing.
+74.07	1. erstens	surplus	-	65	The number is given twice; probably one sign was read as numeral and as word, or one is struck out.
+74.09	abzusondern	word	abzutrennen | abzulösen	15	Row 112.10 calls the same operation "abhängen"; check the verb.
+75.05	variable die	ending	variablen die	25	Plural expected after "die aussagen variablen".
+75.05	fähig ist	word	fähig sind	50	The relative clause refers to the plural "variablen".
+75.12	durch ausprobieren	surplus	-	60	Repeated by "durch probieren" in the next row; one is probably struck out or a correction.
+75.13	durch probieren	word	bestimmen | feststellen | ausprobieren	65	The infinitive to "wir können ... den wert" is missing, and the phrase doubles the row above.
+75.17	feststellung betrachtung	surplus	feststellung | betrachtung	85	Two nouns side by side; one replaces the other.
+75.21	assoziative rechnung	word	regel | regeln | verknüpfung	50	"Rechnung" is not the term for these laws; 75.15 speaks of "gesetze".
+75.23	ferner die beiden distributiven	order	after 75.21	70	Separates "normalform" from "an dieser"; belongs with the commutative and associative laws.
+75.23	beiden distributiven	missing	distributiven gesetze | distributiven regeln	25	Adjective without noun, unless the noun of 75.21 is understood.
+78.02	anwendung	word	umbenennung | umkehrung | ableitung	30	"Man erhält also: anwendung" is odd; possibly a separate note.
+78.20	und bei	word	und für | wobei	25	"Ebenso für ... und bei" changes the preposition.
+78.25	diese geht	word	dies geht | die ableitung geht	30	"Diese" has no noun; the derivation is meant.
+79.14	nun mehrere	word	nur mehrere | nun für mehrere	15	Verbless note; a preposition may be missing.
+79.21	vertauschbar beispiel	missing	vertauschbar. beispiel | vertauschbar, zum beispiel	25	A stop or small sign seems lost before "beispiel".
+79.23	die formel	ending	die formeln	50	The verb "werden" and the pair with "regel" suggest a plural.
+79.23	und regel	ending	und regeln | und die regel	35	Number and article do not agree well with "die formel ... werden".
+80.00	8 2.	split	82.	60	Probably a page or item number read as two (compare 83. in 81.00).
+80.08	nun zu individuen	word	nun zwei individuen | nun die individuen	65	Two individuals (the values 0 and 1 of page 81) are introduced, notation being inessential.
+81.05	je nachdem	missing	je nachdem ob	15	"ob" may be missing; same wording in 81.06.
+81.10	dazu	word	darin | daraus	20	Check the small word: a formula is taken in addition, or something is taken from it.
+81.10	nehmen	word	nehmen | hinzunehmen | entnehmen	15	Check together with "dazu".
+81.11	erhält	ending	erhalten	70	The subject is "wir" (or "man" is missing).
+81.12	eines ist widerspruchs	order	ist eines widerspruchs | eines widerspruchs ist	90	The verb stands inside the noun phrase; it belongs after "widerspruchs".
+81.15	3))	surplus	3)	25	Doubled bracket.
+81.30	auswahlgleichheit	word	umfangsgleichheit | auswahl, gleichheit	40	The axiom says the choice depends only on the extension ("umfang") of the predicate; unusual term.
+82.03	weiter die	word	weiter das | weiter	20	Article before a single symbol; "die null" is possible.
+82.03	individuums	ending	individuen | individual	55	The compound elsewhere is formed with "individuen" (82.16).
+82.07	ungleichung	word	ungleichheit	45	The sign of inequality in the sense "not equal" is meant.
+82.07	zb hier	word	und zwar | das heisst	35	An example makes no sense where an abbreviation is defined.
+82.07	schon auf	word	schon oben | schon auch | so auch	65	The bracket does not parse and is not closed; words may be missing.
+82.09	axiome	ending	axiom	10	Singular dative with -e, possible but check, as the row is broken off here.
+82.10	durch ¤	order	-	35	"Das axiom durch einführung ... mit dem axiome ... durch ¤ ersetzen": the second "durch" is surplus or an insertion is misplaced.
+82.16	individuenaussagezeichens	word	individualaussagezeichens | individuenaussagenzeichens | zahlaussagezeichens	30	Unusual compound; a predicate sign for being a number is meant.
+82.20	voraussetzen	ending	voraussetzung	45	An infinitive without a governing verb; the neighbouring items are nouns.
+83.01	einen wert	word	den wert	20	With "eindeutig" the definite article is likelier.
+83.04	würde aber	word	würde also | würde eben	25	No contrast is visible.
+83.06	diese werden	ending	diesen werden | dies werden	50	Refers to "dieser satz" and is the object of "formulieren".
+83.06	dann eine	word	dann die	40	"Des schemas" and the sense ask for the definite article.
+83.10	nun beweisen	word	nun bewiesen | um zu beweisen | nun ist	65	The infinitive has no governing verb and "beweisbar" follows in the next row.
+83.11	ist der satz	word	so ist der satz | ist dieser satz	30	The connection with 83.10 is broken; a subordinate clause seems to precede.
+83.15	man kann	missing	?	60	The sentence breaks off without infinitive; the rest may be in a skipped row (83.16) or struck out.
+112.00	übersichtliche	word	vollständige | ursprüngliche	15	74.10 calls the problem completely solved; check the adjective.
+112.10	abgehängt	word	abgetrennt | abgelöst	15	74.09 has "absondern" for the same step.
+112.14	diese auf	missing	dies ist auf | diese ist auf | dies hat man auf	75	The participle "gemacht" has no auxiliary and "diese" no clear noun.
+112.14	eine entbehrlich	missing	eine ist entbehrlich | davon eine entbehrlich	15	Note style, a small word may be missing.
+112.15	jedoch regel	word	dazu regel | jedoch die regel | noch regel	30	An additional rule is named, not a contrast.
+112.18	die formel	ending	die formeln	50	Positive inference has several formulas to be singled out.
+112.18	schliessens	word	schlusses	10	Check, as the word recurs in the next, damaged row.
+112.19	für das schliessen	word	für das schliessen | durch das schema	25	The clause is damaged as a whole.
+112.19	schliessen arbeiter	word	erweitern | arbeiten | verwerten	92	"Arbeiter" is impossible; an infinitive after "lässt sich" is needed.

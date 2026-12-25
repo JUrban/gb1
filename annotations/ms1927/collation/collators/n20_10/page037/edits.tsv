@@ -1,0 +1,49 @@
+r00	insert	after 0	35.	40	sheet number at the top right corner, set off by a curved line (page head, not part of the sentence)
+r00	formula	7	$P$	95	P written above the line, a slanting line leads down between words 6 and 8
+r00	formula	9	$m$	95	longhand m
+r00	keep	11-13		85	three separate signs after the comma: und, wenn, falls; none struck
+r02	formula	1	$P$	95	P at the start of the row
+r02	formula	3	$a$	93	longhand a
+r02	keep	5-6		85	und and falls are both there, not struck
+r02	formula	7	$F(a,b)$	88	F with a long top stroke (taken as part of the letter, not a bar), then (a,b)
+r02	formula	10	$P$	95	P
+r02	formula	12	$b$	92	longhand b
+r05	formula	3	$P$	95	P
+r05	formula	6	$n$	95	longhand n
+r06	formula	6	$n$	90	n under the strike-out line
+r06	insert	after 12	~~besteht~~	40	outline above the line, same form as besteht in r12/r13, the strike-out line runs through it down to the end of the row
+r07	keep	1-2		60	two outlines (long looped sign, then small loop with bar), neither struck; only the blot after them is, replaced by beziehung written below
+r07	formula	9	$n$	95	longhand n
+r07	formula	13	$m$	95	longhand m
+r08	formula	4	$\Phi(m,n)$	96	Phi with serifs above and below, (m,n)
+r10	formula	14	$n$	95	n after the colon (blotted outline before the colon)
+r11	formula	3	$\Phi(0,n)$	96	Phi with serifs, (0,n)
+r12	formula	6	$\Phi(0,n)$	96	Phi with serifs, (0,n)
+r12	keep	8		85	wenn written above the line, caret after the comma before also; the first wenn stands before the formula
+r12	formula	10	$n$	95	longhand n
+r13	formula	3	$a$	94	a above the line, slanting line leads down between anzahl and der
+r13	formula	6	$m$	95	longhand m, comma follows
+r13	formula	9	$\Phi(m,n)$	96	Phi with serifs, (m,n)
+r13	formula	12	$n$	95	longhand n
+r13	formula	16	$F(n,a)$	88	F with long top stroke as in r02, (n,a)
+r14	formula	3	$n$	95	longhand n
+r15	formula	1	$\Phi(m,n)$	96	Phi with serifs, (m,n)
+r15	formula	7	$m$	95	m, underlined together with the two words before it
+r16	keep	3-4		65	einfach shows no sign for an ending -er
+r16	replace	9-13	$0, 1, \dots, n$	93	0, 1, then dots, comma, n
+r17	formula	3	$(n+1)$	96	(n+1) in brackets, the word -zähligen follows
+r17	keep	14		70	the sign for einer stands small above the line at the end of the row
+r18	keep	1		55	same outline as folgende in r14, no separate ending visible
+r19	struck	4-5		97	three strike-out lines run through the formula and the last outline as well; the whole row is struck. The only addition for r20 here is the word endlichen above r20, which r20 already has
+r19	formula	4	$\Phi(m,n)$	93	Phi (m,n) under the strike-out lines
+r20	formula	5	$\Phi(m,n)$	96	Phi with serifs, (m,n)
+r20	keep	6-8		60	three outlines: und, small loop with a tall narrow loop (durch), der; no further article seen
+r21	keep	7		60	one long outline between hier and auf, not struck
+r23	move	1-11	after r24:9	95	the frame line round the addition runs to a point between the comma after zunächst and dass in r24; so it precedes dass die definition
+r24	formula	15	$\Phi(m,n)$	90	Phi without serifs, (m,n), m corrected
+r24	keep	10-12		90	dass die definition is on the line; the sentence goes on with the framed words at the lower right (r25)
+r25	formula	7	$m$	92	m at the end of the addition below the line (seen in frame r26)
+r26	delete	8-15		93	same writing as r25: the two frames overlap, the words stand on the paper only once
+r26	insert	after 5	~~?~~	45	long struck outline between kette and auf without a word in the reading
+r26	insert	after 7	~~?~~	40	further struck outline before the last letter
+r26	insert	after 7	~~$F$~~	50	F with long top stroke as last sign of the struck text, after the unread outline

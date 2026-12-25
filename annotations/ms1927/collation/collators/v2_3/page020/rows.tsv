@@ -1,0 +1,28 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤		
+r01	1:20. 2:§ 3:2.		
+r02	1:begründung 2:durch 3:die	words 1-3 taken as an insertion into r05	
+r03	(nothing read)		
+r04	1:logische 2:begründung 3:der 4:arithmetik	words 1-4 taken as an insertion into r05	'logische begründung der': surplus (Probably a struck or alternative heading.)
+r05	1:die 2:ersetzung 3:der 4:axiomatik 5:durch 6:die 7:intuitive 8:begründung 9:~~einwendungen~~ 10:~~muss~~	words 9-10 taken as struck out	'intuitive begründung logische': order (Several versions of the section heading are run together.) || 'begründung durch die': surplus, expected: - | begründung der arithmetik durch die (The heading breaks off after "durch die"; a remnant of another version.)
+r06	1:man 2:kann 3:nun 4:mit 5:dieser 6:axiomatischen 7:begründung 8:in 9:gewisser 10:beziehung 11:auch 12:zufrieden 13:sein.		'beziehung auch zufrieden': word, expected: nicht | noch nicht | wohl (The following "bietet zwar ..., aber" explains why one is not wholly satisfied.)
+r07	1:nämlich 2:die 3:axiomatik 4:bietet 5:zwar 6:eine 7:ausreichende 8:grundlage 9:für 10:die 11:entwicklung 12:der 13:theorie, 14:aber 15:sie		'nämlich die axiomatik': word, expected: nämlich | denn | nun (The word order after "nämlich" is unusual.)
+r08	1:geht 2:aus 3:von 4:der 5:annahme 6:eines 7:systems 8:von 9:dingen, 10:innerhalb 11:dessen 12:gewisse		
+r09	1:verknüpfungen 2:mit 3:bestimmten 4:eigenschaften 5:besteht. 6:ob 7:aber 8:so 9:ein 10:system 11:möglich 12:ist		'besteht': ending, expected: bestehen (The subject "gewisse verknüpfungen" is plural.)
+r10	1:, 2:das	words 1-2 taken as an insertion into r09	
+r11	1:bleibt 2:zunächst 3:dahin 4:gestellt.		
+r12	1:~~elemente~~ 2:~~zu~~ 3:~~dem~~ 4:~~nach~~ 5:~~der~~ 6:~~der~~	words 1-6 taken as struck out	
+r13	1:~~einen~~	word 1 taken as struck out	
+r14	1:diese 2:problematik 3:erscheint 4:als 5:ein 6:selbstgeschaffenes		'diese problematik erscheint': missing, expected: diese problematik erscheint aber | diese problematik erscheint nun (A connecting particle would be natural after the previous sentence.)
+r15	1:leiden. 2:gerade 3:die 4:betrachtung 5:unserer 6:axiome 7:für 8:die 9:gewöhnlichen		
+r16	1:nähere	word 1 taken as an insertion into r15	
+r17	1:zahlen 2:und 3:nachher 4:für 5:die 6:reellen 7:zahlen 8:drängt 9:uns 10:zu 11:einer 12:direkteren 13:und 14:konkreteren 15:behandlung 16:des 17:gegenstandes.		
+r18	1:wir 2:brauchen 3:uns 4:nicht 5:in 6:einer 7:so 8:platonischen 9:distanz 10:zu 11:halten 12:und 13:so 14:geheimnisvoll 15:von 16:irgend 17:einem		'in einer so': order, expected: in so einer | in einer so (Possible, but the small words should be checked.)
+r19	1:doch 2:system 3:von 4:dingen 5:zu 6:reden; 7:ist 8:es 9:nicht 10:viel 11:natürlicher 12:uns 13:die 14:dinge		'doch system': surplus, expected: - | system ("doch" cannot stand between "irgend einem" and "system"; perhaps an insertion for "ist es doch".) || 'ist es nicht': order, expected: ist es doch | ist es nicht doch (The stray "doch" of this row may belong here.)
+r20	1:wirklich 2:zu 3:bilden 4:und 5:vorzuführen? 6:wir 7:wollen 8:diesen 9:gedanken 10:des 11:genaueren		
+r21	1:in 2:der 3:zahlentheorie 4:und 5:der 6:analysis 7:verfolgt		'verfolgt': ending, expected: verfolgen ("wir wollen diesen gedanken ..." requires the infinitive.)
+r22	1:was 2:zunächst 3:die 4:zahlentheorie 5:betrifft, 6:so 7:können 8:wir 9:hier 10:ausgehen		
+r23	1:von 2:irgend 3:einem 4:in 5:vorstellbarer 6:weise 7:festgelegten 8:dinge 9:1		'dinge 1 ^ welche': missing, expected: und einer operation des weitergehens | und einem prozess (The relative clause refers to an operation that is not named; its words stand in 20.24.)
+r24	1:welche 2:wir 3:am 4:besten 5:als 6:einen 7:prozess 8:des 9:anfügens 10:eines 11:ausgangs 12:operation 13:des 14:weitergehens		'ausgangs operation': order, expected: ausgangsdinges | anfügens eines dinges (Insertion in the wrong place: "ausgangs-" belongs to a "ding", "operation des weitergehens" elsewhere.) || 'des weitergehens dinges': order, expected: operation des weitergehens ("operation des weitergehens" has been put inside "eines ... dinges".)
+r25	1:dinges 2:wählen.	words 1-2 taken as an insertion into r24	
+r26	1:~~welche~~ 2:~~weise~~ 3:~~wir~~ 4:~~das~~ 5:~~ding~~ 6:~~1~~ 7:~~und~~ 8:~~die~~ 9:~~art~~ 10:~~des~~ 11:~~anfügens~~ 12:~~wählen,~~ 13:~~ob~~	words 1-13 taken as struck out	

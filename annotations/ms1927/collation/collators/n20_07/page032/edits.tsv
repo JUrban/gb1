@@ -1,0 +1,29 @@
+r01	formula	13	$a_1$	90	a with index 1
+r01	formula	17	$b_1$	90	b with index 1
+r01	keep	9-10		45	two outlines stand between man and das: a small hooked sign, then zunächst; the first is not surplus, but its reading ganz is doubtful
+r02	formula	4	$b_1$	90	b with index 1
+r02	formula	10	$b_1$	90	b with index 1
+r02	formula	17	$a_1$	90	a with index 1
+r03	formula	10	$2$	85	figure 2
+r04	formula	5	$b_1$	90	b with index 1
+r05	insert	after 0	~~in gleicher weise~~	75	three outlines at the head of the row struck by a horizontal line, the same as those written above r03
+r05	formula	4	$b_2$	90	b with index 2
+r05	formula	8	$b_2$	90	b with index 2
+r06	keep	8-9		65	small stroke with a raised sign, then the c of werden; nothing that looks like verwendet
+r07	replace	4	abschluss	72	a separate dot on the line before the outline schluss: the prefix ab, as in unabhängig (page031 r20) and ablehnen (r24)
+r07	formula	10	$b_1, b_2 \dots$	85	b index 1, comma, b index 2, then two dots outside the frame
+r08	formula	6	$b_1, b_2, b_3$	85	b with indices 1, 2, 3 above the line
+r08	insert	after 6	erschöpft werden, da es	65	the frame also holds the end of the main line: after the insertion mark and a deleted outline stand a long outline beginning with er, the c of werden, comma, da, es; the words lead on to r10. The word erschöpft is less sure than the other three
+r09	replace	2	ihre	30	small z-shaped sign after an, not the looped stroke of die; ihre or a similar small word
+r09	keep	6-8		75	und, die, dinge are plain and nothing stands between them; the blot after dinge is a deleted sign
+r09	keep	9		75	einmal stands on the main line before the caret of the addition r08, so the order is right; the verb follows after the addition
+r12	insert	after 0	?	40	reference mark: slanted stem with three horizontal strokes at the foot, after "25."; not a word
+r13	formula	16	$\leq 1$	85	less-than sign with two lines below, then 1
+r15	move	1	after r16:1	88	written above r16; its line runs down to the place between dann and eindeutig
+r17	move	1	after r16:3	88	written below r16, underlined; the curved line above it leads to a caret between die and teilmengen
+r18	formula	1	$n$-ten	75	n followed by a raised ending, then a blotted deletion before stelle
+r18	formula	8	$n$	88	n alone
+r21	insert	after 0	?	40	reference mark: two upright strokes under a long horizontal bar, before nun kann; not a word
+r23	move	1	after r22:13	88	stands in the line of r22 between ein and bestimmt; the small sign below it in the frame is könnte of r24
+r25	struck	1		65	small sign above the struck last sentence of the page, belongs between its outlines
+r26	insert	after 4	~~aber in dem ? wo wir die ?~~	50	after geben. a whole line of outlines struck by one long line, running beyond the frame to the right edge; only the beginning read

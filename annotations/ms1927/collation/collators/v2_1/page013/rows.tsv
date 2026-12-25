@@ -1,0 +1,30 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:13.		
+r01	1:dass 2:diese 3:definitionen 4:von 5:den 6:einheiten 7:ganz 8:unabhängig 9:sind, 10:erkennt 11:man 12:folgendermassen		
+r02	1:¤ 2:ist 3:die 4:menge 5:aller 6:paare 7:¤ 8:, 9:¤ 10:,		
+r03	1:wo 2:¤, 3:¤ 4:) 5:zu 6:¤ 7:und 8:¤ 9:zu 10:¤ 11:, 12:gehört. 13:¤ 14:ist 15:kleiner 16:als 17:¤,		
+r04	1:wenn 2:¤ 3:echte 4:teilmenge 5:von 6:¤ 7:ist		
+r05	1:ebenso 2:ist 3:¤. 4:die 5:menge 6:der 7:paare 8:¤ 9:, 10:¤ 11:,		
+r06	1:wo 2:¤ 3:zu 4:¤ 5:und 6:¤ 7:zu 8:¤ 9:gehört.		
+r07	1:die 2:„eins“ 3:(als 4:reelle 5:zahl) 6:ist 7:die		
+r08	1:menge 2:der 3:paare 4:¤ 5:, 6:für 7:welche 8:¤ 9:ebenso 10:definition 11:von 12:¤ 13:)		'ebenso definition von': order (A separate note has run into the definition of the "eins"; the clause "für welche ¤" also lacks "ist".)
+r09	1:die 2:„zwei“ 3:die 4:menge 5:der 6:paare 7:¤ 8:, 9:für 10:welche 11:¤ 12:ist 13:usw. 14:¤ 15:ist 16:kleiner 17:als 18:¤		
+r10	1:dann 2:und 3:nur 4:dann, 5:wenn		'wenn ^ die ¤': order, expected: wenn ¤ zu ¤ gehört (The clause "dann und nur dann, wenn" is continued only at the end of 13.11.)
+r11	1:die 2:¤ 3:ist 4:die 5:menge 6:der 7:paare 8:¤ 9:, 10:für 11:welche 12:¤ 13:ist. 14:¤ 15:zu 16:¤ 17:gehört		'¤ zu ¤ gehört': order (Belongs after "dann und nur dann, wenn" in 13.10, not after the definition here.)
+r12	1:das 2:system 3:der 4:positiven 5:reellen		
+r13	1:zahlen, 2:zu 3:dem 4:wir 5:so 6:gelangen, 7:hat 8:folgende 9:eigenschaften: 10:es		'eigenschaften: es': surplus ("es" is repeated at the start of item 1 in the next row.)
+r14	1:1.) 2:es 3:gibt 4:eine 5:addition 6:und 7:eine 8:multiplikation, 9:für 10:welche 11:das 12:assoziative, 13:kommutative 14:und 15:distributive 16:gesetz		
+r15	1:erfüllt 2:sind		
+r16	1:2.) 2:¤ 3:und 4:¤ 5:sind 6:verschieden.		
+r17	1:3) 2:sind		
+r18	1:¤ 2:und 3:¤ 4:verschieden, 5:so 6:hat 7:entweder 8:die 9:gleichung		
+r19	1:¤ 2:oder 3:¤ 4:eine 5:lösung		
+r20	1:(dass 2:beides 3:nicht 4:zugleich 5:eintritt, 6:folgt 7:aus 8:dem 9:vorigen) 10:¤ 11:(hierdurch 12:wieder 13:¤ 14:,		'hierdurch wieder': word, expected: wird | hierdurch wird ("hierdurch ... definiert" needs the auxiliary "wird".)
+r21	1:definiert.)		
+r22	1:4) 2:es 3:gibt 4:für 5:die 6:multiplikation 7:eine		
+r23	1:einheit 2:¤ 3:derart, 4:dass		
+r24	1:¤ 2:(für 3:jedes 4:¤ 5:) 6:ist 7:. 8:(dass 9:die 10:lösung 11:eindeutig 12:ist, 13:folgt	words 8-13 taken as an insertion into r25	'folgt vorigen': missing, expected: folgt aus dem vorigen ("aus dem" is missing here and stands before the bracket.)
+r25	1:5) 2:die 3:gleichung 4:¤ 5:hat 6:für 7:jedes 8:¤ 9:eine 10:lösung 11:. 12:(aus 13:dem 14:vorigen)		'(aus dem': order, expected: folgt aus dem vorigen (Split from its end: read "(dass die lösung eindeutig ist, folgt aus dem vorigen)".)
+r26	1:definition 2:¤ 3:, 4:wenn 5:¤ 6:, 7:so 8:ist 9:¤ 10:,		
+r27	1:wenn 2:¤, 3:so 4:ist 5:¤. 6:es 7:gilt 8:dann 9:¤		
+r28	1:¤		

@@ -1,0 +1,26 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:65		
+r01	1:~~wir~~ 2:~~können~~ 3:~~entweder~~	words 1-3 taken as struck out	
+r02	1:~~bestimmte~~	word 1 taken as struck out; word 1 taken as an insertion into r03	
+r03	1:~~gegenstände~~ 2:~~(zahl,~~ 3:~~funktionen)~~ 4:~~eine~~ 5:~~beziehung~~	words 1-5 taken as struck out	
+r04	1:~~vom~~ 2:~~charakter~~ 3:~~eines~~	words 1-3 taken as struck out	
+r05	1:~~befundes~~ 2:~~annehmen~~ 3:~~oder~~ 4:~~wir~~ 5:~~können~~ 6:~~annehmen,~~ 7:~~dass~~	words 1-7 taken as struck out	
+r06	1:~~vorgelegt~~ 2:~~seien,~~ 3:~~zwischen~~ 4:~~denen~~ 5:~~eine~~ 6:~~bestimmte~~ 7:~~beziehung~~ 8:~~vom~~	words 1-8 taken as struck out	
+r07	1:~~¤~~ 2:~~und~~ 3:~~¤~~ 4:~~eine~~ 5:~~beziehung~~	words 1-5 taken as struck out	
+r08	1:~~eines~~	word 1 taken as struck out	
+r09	1:~~feststellbar~~ 2:~~sei.~~ 3:~~eine~~ 4:~~solche~~ 5:~~annahme~~ 6:~~hat~~ 7:~~den~~ 8:~~charakter~~ 9:~~eines~~ 10:~~gedankenexperiments~~	words 1-10 taken as struck out	
+r10	1:~~wie~~ 2:~~wir~~ 3:~~es~~ 4:~~auch~~ 5:~~in~~ 6:~~der~~ 7:~~physik~~ 8:~~vornehmen,~~ 9:~~wenn~~ 10:~~wir~~ 11:~~die~~ 12:~~¤~~ 13:~~in~~ 14:~~einem~~ 15:~~gesetze~~ 16:~~unter~~ 17:~~sich~~ 18:~~alle~~	words 1-18 taken as struck out	
+r11	1:~~beziehen.~~	word 1 taken as struck out	
+r12	1:~~solches~~ 2:~~gedankenexperiment~~ 3:~~muss~~ 4:~~sich~~ 5:~~aber~~ 6:~~immer~~ 7:~~auf~~ 8:~~einen~~ 9:~~vorstellbaren~~ 10:~~sachverhalt~~	words 1-10 taken as struck out	
+r13	1:. 2:wir 3:haben 4:bisher 5:die 6:formeln 7:des 8:allgemeinen 9:und 10:partikularen 11:urteilens 12:nur 13:in 14:einfacher		'formeln': word, expected: formen (forms of the general and particular judgement are meant, not formulas) || 'urteilens': ending, expected: urteils | urteiles (the noun is "das allgemeine und partikulare urteil")
+r14	1:anwendung 2:betrachtet. 3:zumeist 4:treten 5:sie 6:aber 7:kombiniert 8:auf. 9:zb 10:haben 11:wir 12:solche 13:sätze: 14:zu 15:jeder		
+r15	1:zahl 2:¤ 3:gibt 4:es 5:eine 6:primzahl 7:¤ 8:, 9:die 10:grösser 11:als 12:¤ 13:ist. 14:das 15:heisst 16:dann: 17:es 18:gibt		
+r16	1:eine 2:methode, 3:zu 4:jeder 5:¤ 6:eine 7:primzahl 8:¤ 9:zu 10:finden 11:die 12:¤ 13:ist. 14:diese 15:ist 16:wieder 17:eine 18:unvollständige		'diese ist': word, expected: dies ist | das ist (refers to the whole statement, not to the prime or the method) || 'zu jeder ¤': missing, expected: zu jeder zahl ¤ | zu jedem ¤ (66.14 has "zu jeder zahl ¤"; the noun may be missing or the ending wrong)
+r17	1:mitteilung, 2:~~die~~ 3:~~genauer~~ 4:~~angegeben~~ 5:~~besteht~~ 6:~~darin,~~ 7:~~dass~~ 8:~~man~~ 9:und 10:zwar 11:von 12:einem 13:verfahren, 14:welches	words 2-8 taken as struck out	
+r18	1:genau 2:beschrieben 3:darin 4:besteht, 5:den 6:kleinsten 7:von 8:1 9:verschiedenen 10:teiler 11:der 12:zahl 13:¤ 14:zu 15:nehmen.		
+r19	1:bemerkung: 2:dass 3:es 4:für 5:uns 6:gewisse 7:schwierigkeiten 8:hat, 9:den 10:standpunkt 11:des 12:finiten 13:schliessens 14:zu 15:fassen		
+r20	1:und 2:seine 3:erfordernisse 4:uns 5:zur 6:evidenz 7:zu 8:bringen, 9:darf 10:uns 11:nicht 12:irre 13:machen.		
+r21	1:denn 2:es 3:erklärt 4:sich 5:einfach 6:aus 7:dem 8:umstand, 9:dass 10:wir 11:das 12:transfinite 13:schliessen		
+r22	1:im 2:mathematischen 3:denken 4:dauernd 5:betätigen 6:und 7:üben 8:und 9:dabei 10:seiner 11:verlässlichkeit 12:gewahr 13:werden.		
+r23	1:man 2:denke 3:sich 4:etwa 5:zum 6:vergleich 7:den 8:fall, 9:dass 10:es 11:keine 12:divergenten 13:reihen		
+r24	1:gäbe 2:, 3:dass 4:wir 5:also 6:ohne 7:gefahr 8:einer 9:unstimmigkeit 10:eine 11:unendliche 12:summe 13:so 14:wie 15:eine		

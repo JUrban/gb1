@@ -1,0 +1,1290 @@
+[
+{
+"id": "65.00",
+"name": "IMG_1124_L",
+"li": 0,
+"line": 0,
+"text": "¤ ebenso, wie wenn wir in der physik die aussage machen , es gibt einen stoff von",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.01",
+"name": "IMG_1124_L",
+"li": 1,
+"line": 1,
+"text": "den und den eigenschaften, so ist das und unvollständige mitteilung ¤ , dass ein bestimmter stoff",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.02",
+"name": "IMG_1124_L",
+"li": 2,
+"line": 2,
+"text": "von solchen eigenschaften bekannt ist.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.04",
+"name": "IMG_1124_L",
+"li": 4,
+"line": 4,
+"text": "die negation einer solchen unvollständigen mitteilung hat wieder keinen präzisen finiten inhalt.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.05",
+"name": "IMG_1124_L",
+"li": 5,
+"line": 5,
+"text": "wir könnten hier wieder die negation von ¤ . definieren durch das hypothetische urteil:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.06",
+"name": "IMG_1124_L",
+"li": 6,
+"line": 6,
+"text": "wenn ¤ irgend ein vorgelegtes ding (zahl) ist, so gilt stets ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.08",
+"name": "IMG_1124_L",
+"li": 8,
+"line": 8,
+"text": "dann können wir aber wieder nicht erwarten, dass zwischen diesen beiden sätzen die logischen beziehungen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.09",
+"name": "IMG_1124_L",
+"li": 9,
+"line": 9,
+"text": "statt finden, wie zwischen einem satze und seinem kontradiktorischen gegenteil,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.10",
+"name": "IMG_1124_L",
+"li": 10,
+"line": 10,
+"text": "so wie wir erst bei der definitorischen festlegung von ¤ nicht schliessen können.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.11",
+"name": "IMG_1124_L",
+"li": 11,
+"line": 11,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.12",
+"name": "IMG_1124_L",
+"li": 12,
+"line": 12,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.13",
+"name": "IMG_1124_L",
+"li": 13,
+"line": 13,
+"text": "so können wir jetzt nicht schliessen (bei der definitorischen festlegung von ¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.15",
+"name": "IMG_1124_L",
+"li": 15,
+"line": 15,
+"text": "das heisst es gilt dann nicht mehr der satz der doppelten verneinung.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.16",
+"name": "IMG_1124_L",
+"li": 16,
+"line": 16,
+"text": "diesen sachverhalt hat br. etwas missverständlich so ausgedrückt, dass er sagt, der",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.17",
+"name": "IMG_1124_L",
+"li": 17,
+"line": 17,
+"text": "satz vom ausgeschlossenen dritten gelte nicht mehr für unendliche gesamtheiten.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.18",
+"name": "IMG_1124_L",
+"li": 18,
+"line": 18,
+"text": "s. 65.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "65.24",
+"name": "IMG_1124_L",
+"li": 24,
+"line": 24,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.00",
+"name": "IMG_1124_R",
+"li": 0,
+"line": 0,
+"text": "65",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.13",
+"name": "IMG_1124_R",
+"li": 13,
+"line": 13,
+"text": ". wir haben bisher die formeln des allgemeinen und partikularen urteilens nur in einfacher",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.14",
+"name": "IMG_1124_R",
+"li": 14,
+"line": 14,
+"text": "anwendung betrachtet. zumeist treten sie aber kombiniert auf. zb haben wir solche sätze: zu jeder",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.15",
+"name": "IMG_1124_R",
+"li": 15,
+"line": 15,
+"text": "zahl ¤ gibt es eine primzahl ¤ , die grösser als ¤ ist. das heisst dann: es gibt",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.16",
+"name": "IMG_1124_R",
+"li": 16,
+"line": 16,
+"text": "eine methode, zu jeder ¤ eine primzahl ¤ zu finden die ¤ ist. diese ist wieder eine unvollständige",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.17",
+"name": "IMG_1124_R",
+"li": 17,
+"line": 17,
+"text": "mitteilung, und zwar von einem verfahren, welches",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.18",
+"name": "IMG_1124_R",
+"li": 18,
+"line": 18,
+"text": "genau beschrieben darin besteht, den kleinsten von 1 verschiedenen teiler der zahl ¤ zu nehmen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.19",
+"name": "IMG_1124_R",
+"li": 19,
+"line": 19,
+"text": "bemerkung: dass es für uns gewisse schwierigkeiten hat, den standpunkt des finiten schliessens zu fassen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.20",
+"name": "IMG_1124_R",
+"li": 20,
+"line": 20,
+"text": "und seine erfordernisse uns zur evidenz zu bringen, darf uns nicht irre machen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.21",
+"name": "IMG_1124_R",
+"li": 21,
+"line": 21,
+"text": "denn es erklärt sich einfach aus dem umstand, dass wir das transfinite schliessen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.22",
+"name": "IMG_1124_R",
+"li": 22,
+"line": 22,
+"text": "im mathematischen denken dauernd betätigen und üben und dabei seiner verlässlichkeit gewahr werden.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.23",
+"name": "IMG_1124_R",
+"li": 23,
+"line": 23,
+"text": "man denke sich etwa zum vergleich den fall, dass es keine divergenten reihen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "66.24",
+"name": "IMG_1124_R",
+"li": 24,
+"line": 24,
+"text": "gäbe , dass wir also ohne gefahr einer unstimmigkeit eine unendliche summe so wie eine",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.00",
+"name": "IMG_1125_L",
+"li": 0,
+"line": 0,
+"text": "66) endliche summe behandeln könnten. dann würde es uns auch sehr schwer fallen, dass die",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.01",
+"name": "IMG_1125_L",
+"li": 1,
+"line": 1,
+"text": "übertragung der rechengesetze von endlichen auf unendliche summen nicht selbstverständlich ist, sondern einer besonderen begründung",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.02",
+"name": "IMG_1125_L",
+"li": 2,
+"line": 2,
+"text": "bedarf, wie sie zb mit der üblichen strengen methode des grenzübergangs geschieht.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.03",
+"name": "IMG_1125_L",
+"li": 3,
+"line": 3,
+"text": "es sei auch noch darauf hingewiesen, dass in der elementaren geometrie und überhaupt in der",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.04",
+"name": "IMG_1125_L",
+"li": 4,
+"line": 4,
+"text": "mathematik das transfinite schliessen gar nicht das anfängliche ist.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.05",
+"name": "IMG_1125_L",
+"li": 5,
+"line": 5,
+"text": "bei euklid haben wir nicht existenz axiome, sondern postulate, die sich",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.06",
+"name": "IMG_1125_L",
+"li": 6,
+"line": 6,
+"text": "auf die ausführung von konstruktionen beziehen. es heisst zb nicht, dass es zu zwei punkten eine hindurchgehende gerade",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.08",
+"name": "IMG_1125_L",
+"li": 8,
+"line": 8,
+"text": "gibt, sondern es wird die konstruktion postuliert zwei punkte durch eine gerade zu verbinden.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.09",
+"name": "IMG_1125_L",
+"li": 9,
+"line": 9,
+"text": "auch in der arithmetik und analysis ist anfänglich",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.10",
+"name": "IMG_1125_L",
+"li": 10,
+"line": 10,
+"text": "vorherrschend der standpunkt, dass man operationen ausführt, und dadurch die mathematischen gebilde",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.11",
+"name": "IMG_1125_L",
+"li": 11,
+"line": 11,
+"text": "erzeugt. das zu grunde legen eines systems von dingen (eines individuenbereichs)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.12",
+"name": "IMG_1125_L",
+"li": 12,
+"line": 12,
+"text": "kam auf unter dem gleichzeitigen einfluss verschiedener methodischer strömungen:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.13",
+"name": "IMG_1125_L",
+"li": 13,
+"line": 13,
+"text": "brentanosche philosophie. brentano glaubte an die realität des unendlichen. reduktion der urteile auf existenzurteile.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.14",
+"name": "IMG_1125_L",
+"li": 14,
+"line": 14,
+"text": "die objektive platonische einstellung in der philosophie. erste vertreter: bolzano, frege.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.15",
+"name": "IMG_1125_L",
+"li": 15,
+"line": 15,
+"text": "die axiomatik und die mathematische logik.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.16",
+"name": "IMG_1125_L",
+"li": 16,
+"line": 16,
+"text": "nach dem wir uns nun das charakteristische des finiten standpunktes klar gemacht haben, stellt sich",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.17",
+"name": "IMG_1125_L",
+"li": 17,
+"line": 17,
+"text": "nun das problem so dar: vom standpunkt der finiten denkweise soll die transfinite",
+"run": "data/ms1927/N79"
+},
+{
+"id": "67.18",
+"name": "IMG_1125_L",
+"li": 18,
+"line": 18,
+"text": "analysis begründet werden. was heisst aber hier begründen? es handelt sich darum,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.00",
+"name": "IMG_1125_R",
+"li": 0,
+"line": 0,
+"text": "67",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.02",
+"name": "IMG_1125_R",
+"li": 2,
+"line": 2,
+"text": "das axiomatisch aufgebaute system der analysis als widerspruchsfrei zu erkennen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.03",
+"name": "IMG_1125_R",
+"li": 3,
+"line": 3,
+"text": "sehen wir uns nun nach den bisher mit erfolg angewendeten methoden zum beweise von widerspruchsfreiheit",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.04",
+"name": "IMG_1125_R",
+"li": 4,
+"line": 4,
+"text": "um, so finden wir, dass diese sämtlich in einer art von aufweisung bestehen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.05",
+"name": "IMG_1125_R",
+"li": 5,
+"line": 5,
+"text": "nämlich entweder besteht der beweis der widerspruchsfreiheit in einer direkten aufweisung",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.06",
+"name": "IMG_1125_R",
+"li": 6,
+"line": 6,
+"text": "oder in einer indirekten, nämlich nach der methode der zurückführung.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.07",
+"name": "IMG_1125_R",
+"li": 7,
+"line": 7,
+"text": "ein beispiel einer direkten aufweisung ist folgendes. wir hatten früher gesehen, dass die",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.08",
+"name": "IMG_1125_R",
+"li": 8,
+"line": 8,
+"text": "axiome der zahlentheorie, bei weglassung des axioms dass ¤ zur folge hat ¤,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.09",
+"name": "IMG_1125_R",
+"li": 9,
+"line": 9,
+"text": "in trivialer weise erfüllt sind, indem wir das system der beiden dinge",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.10",
+"name": "IMG_1125_R",
+"li": 10,
+"line": 10,
+"text": "1, 2",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.11",
+"name": "IMG_1125_R",
+"li": 11,
+"line": 11,
+"text": "nehmen, wo 2 auf 1 und ¤ auf ¤ folgt ¤ .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.12",
+"name": "IMG_1125_R",
+"li": 12,
+"line": 12,
+"text": "hier erkennen wir direkt über die existenz eines systems von (zwei) dingen und einer beziehung ¤ ,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.13",
+"name": "IMG_1125_R",
+"li": 13,
+"line": 13,
+"text": "welche alle verlangten eigenschaften haben.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.14",
+"name": "IMG_1125_R",
+"li": 14,
+"line": 14,
+"text": "ein beispiel für die methode der zurückführung haben wir bei der begründung des rechnens mit negativen und",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.15",
+"name": "IMG_1125_R",
+"li": 15,
+"line": 15,
+"text": "komplexen zahlen. hier wird das system der positiven reellen zahlen zugrunde gelegt und aus diesen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.16",
+"name": "IMG_1125_R",
+"li": 16,
+"line": 16,
+"text": "konstruktiv ein anderes system abgeleitet (zahlen paare, definition von addition und multiplikation, gleichheit.)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.18",
+"name": "IMG_1125_R",
+"li": 18,
+"line": 18,
+"text": "die gesetze der negativen bzw komplexen zahlen erfüllt. die widerspruchsfreiheit ergibt sich dabei",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.20",
+"name": "IMG_1125_R",
+"li": 20,
+"line": 20,
+"text": "aus der vorausgesetzten widerspruchsfreiheit des systems der positiven reellen zahlen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.21",
+"name": "IMG_1125_R",
+"li": 21,
+"line": 21,
+"text": "ein anderes bekanntes beispiel dieser art ist die begründung der widerspruchsfreiheit der geometrischen axiome",
+"run": "data/ms1927/N79"
+},
+{
+"id": "68.22",
+"name": "IMG_1125_R",
+"li": 22,
+"line": 22,
+"text": "durch die methode der analytischen geometrie.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.00",
+"name": "IMG_1126_L",
+"li": 0,
+"line": 0,
+"text": "68) in all diesen fällen wird die widerspruchsfreiheit bewiesen, indem die existenz eines systems von",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.01",
+"name": "IMG_1126_L",
+"li": 1,
+"line": 1,
+"text": "dingen aufgezeigt wird, das den axiomen genügt.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.02",
+"name": "IMG_1126_L",
+"li": 2,
+"line": 2,
+"text": "frege hat sogar grundsätzlich es für notwendig erachtet, dass ein beweis für",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.03",
+"name": "IMG_1126_L",
+"li": 3,
+"line": 3,
+"text": "widerspruchsfreiheit durch eine positive aufweisung geschehen müsse.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.04",
+"name": "IMG_1126_L",
+"li": 4,
+"line": 4,
+"text": "dieser gedanke beruht auf der umkehrung des bekannten prinzips dass existenz in der mathematik nichts",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.05",
+"name": "IMG_1126_L",
+"li": 5,
+"line": 5,
+"text": "anderes sei als widerspruchsfreiheit, indem man umgekehrt sagt: der beweis der widerspruchs",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.07",
+"name": "IMG_1126_L",
+"li": 7,
+"line": 7,
+"text": "freiheit müsse in dem positiven beweis der existenz eines systems von dingen und beziehungen der verlangten in den axiomen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.08",
+"name": "IMG_1126_L",
+"li": 8,
+"line": 8,
+"text": "art bestehen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.09",
+"name": "IMG_1126_L",
+"li": 9,
+"line": 9,
+"text": "nun erhebt sich unter diesem gesichtspunkt hier scheinbar eine unüberwindliche schwierigkeit für uns; nämlich",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.10",
+"name": "IMG_1126_L",
+"li": 10,
+"line": 10,
+"text": "das system von dingen, wie es die axiome der zahlentheorie und der analysis verlangen,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.11",
+"name": "IMG_1126_L",
+"li": 11,
+"line": 11,
+"text": "muss ein aktual unendliches sein. von dem finiten standpunkt wollen wir doch aber",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.12",
+"name": "IMG_1126_L",
+"li": 12,
+"line": 12,
+"text": "das aktual unendliche nicht zulassen, und wir wollen ja gerade ohne den glauben an das",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.13",
+"name": "IMG_1126_L",
+"li": 13,
+"line": 13,
+"text": "aktual unendliche die mathematik begründen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.14",
+"name": "IMG_1126_L",
+"li": 14,
+"line": 14,
+"text": "diese schwierigkeit löst sich nun aber auf, wenn wir uns klar machen, dass jenes",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.15",
+"name": "IMG_1126_L",
+"li": 15,
+"line": 15,
+"text": "prinzip der gleichsetzung von existenz und widerspruchsfreiheit ein durchaus transfinites prinzip ist .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.16",
+"name": "IMG_1126_L",
+"li": 16,
+"line": 16,
+"text": "nämlich was ist der genauere sinn dieses prinzips?",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.17",
+"name": "IMG_1126_L",
+"li": 17,
+"line": 17,
+"text": "betrachten wir ein axiomensystem z.b. das der zahlentheorie.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.18",
+"name": "IMG_1126_L",
+"li": 18,
+"line": 18,
+"text": "dann handelt es sich um ein system von dingen und eine gewisse relation ¤ , die nur",
+"run": "data/ms1927/N79"
+},
+{
+"id": "69.19",
+"name": "IMG_1126_L",
+"li": 19,
+"line": 19,
+"text": "insoweit bestimmt ist, dass sie den axiomen genügen soll.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.00",
+"name": "IMG_1126_R",
+"li": 0,
+"line": 0,
+"text": "69",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.01",
+"name": "IMG_1126_R",
+"li": 1,
+"line": 1,
+"text": "wir haben also gewisse aussagen über ¤ mit bezug auf den individuenbereich.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.03",
+"name": "IMG_1126_R",
+"li": 3,
+"line": 3,
+"text": "bezeichnen wir diese alle zusammen mit ¤ , so würde ein widerspruch zwischen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.04",
+"name": "IMG_1126_R",
+"li": 4,
+"line": 4,
+"text": "den axiomen darin bestehen, dass für jede beliebige relation ¤ und jedes system von dingen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.05",
+"name": "IMG_1126_R",
+"li": 5,
+"line": 5,
+"text": "¤ falsch, bzw ¤ richtig ist.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.06",
+"name": "IMG_1126_R",
+"li": 6,
+"line": 6,
+"text": "schematisch tat wir:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.07",
+"name": "IMG_1126_R",
+"li": 7,
+"line": 7,
+"text": "¤) . nun können wir in der tat vom transfiniten standpunkt",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.08",
+"name": "IMG_1126_R",
+"li": 8,
+"line": 8,
+"text": "das gegenteil dieser aussage, das heisst die widerspruchsfreiheit, so umformen:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.09",
+"name": "IMG_1126_R",
+"li": 9,
+"line": 9,
+"text": "¤",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.10",
+"name": "IMG_1126_R",
+"li": 10,
+"line": 10,
+"text": "das heisst, die axiome sind durch einen gewissen individuenbereich und eine gewisse relation",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.11",
+"name": "IMG_1126_R",
+"li": 11,
+"line": 11,
+"text": "¤ erfüllbar.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.12",
+"name": "IMG_1126_R",
+"li": 12,
+"line": 12,
+"text": "wir haben hier ein typisches beispiel der beiden gleichwertigen dual einander entsprechenden",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.13",
+"name": "IMG_1126_R",
+"li": 13,
+"line": 13,
+"text": "fassungen des entscheidungsproblems der mathematischen logik: nämlich einmal als problem der",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.14",
+"name": "IMG_1126_R",
+"li": 14,
+"line": 14,
+"text": "allgemeingültigkeit, und einmal als problem der erfüllbarkeit .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.15",
+"name": "IMG_1126_R",
+"li": 15,
+"line": 15,
+"text": "dieser logische übergang ist aber vollkommen von der art des früher erwähnten übergangs von",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.16",
+"name": "IMG_1126_R",
+"li": 16,
+"line": 16,
+"text": "¤ zu ¤, den wir vom finiten standpunkt nicht anerkannten.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.17",
+"name": "IMG_1126_R",
+"li": 17,
+"line": 17,
+"text": "wir haben hier sogar das transfinite auf einer noch viel höheren stufe der abstraktion.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "70.18",
+"name": "IMG_1126_R",
+"li": 18,
+"line": 18,
+"text": "es handelt sich nicht um existenz von zahlen, sondern um existenz von und relationen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.00",
+"name": "IMG_1127_L",
+"li": 0,
+"line": 0,
+"text": "¤ von dem finiten standpunkt werden wir nun die gleichsetzung von widerspruchsfreiheit und existenz aufgeben und",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.02",
+"name": "IMG_1127_L",
+"li": 2,
+"line": 2,
+"text": "die widerspruchsfreiheit in einem rein negativen sinne verstehen. nämlich widerspruchsfreiheit heisst:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.03",
+"name": "IMG_1127_L",
+"li": 3,
+"line": 3,
+"text": "die axiome führen nicht zum widerspruch, oder genauer sagt: das schliessen aus den axiomen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.04",
+"name": "IMG_1127_L",
+"li": 4,
+"line": 4,
+"text": "führt nicht zum widerspruch.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.05",
+"name": "IMG_1127_L",
+"li": 5,
+"line": 5,
+"text": "hier sehen wir nun gleich, dass der nachweis der widerspruchsfreiheit eine simultane",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.06",
+"name": "IMG_1127_L",
+"li": 6,
+"line": 6,
+"text": "berücksichtigung der mathematischen axiome und des logischen schliessens erfordert, wie sie",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.07",
+"name": "IMG_1127_L",
+"li": 7,
+"line": 7,
+"text": "hilbert bereits in seinem heidelberger vortrag als erfordernis erklärt hat.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.08",
+"name": "IMG_1127_L",
+"li": 8,
+"line": 8,
+"text": "genauer aber sehen wir, dass ein finiter nachweis der widerspruchsfreiheit grundsätzlich",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.09",
+"name": "IMG_1127_L",
+"li": 9,
+"line": 9,
+"text": "dann und nur dann möglich ist , wenn",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.11",
+"name": "IMG_1127_L",
+"li": 11,
+"line": 11,
+"text": "1. die axiome sich durch finite objekte darstellen lassen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.12",
+"name": "IMG_1127_L",
+"li": 12,
+"line": 12,
+"text": "2. das logische schliessen durch finite prozesse repräsentiert werden kann.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.13",
+"name": "IMG_1127_L",
+"li": 13,
+"line": 13,
+"text": "das erste ist uns bereits grundsätzlich bekannt. denn wir wissen ja, dass mit hilfe der",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.14",
+"name": "IMG_1127_L",
+"li": 14,
+"line": 14,
+"text": "logischen formel sprache die axiome sich auf schreiben lassen; das ist die eine entdeckung",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.15",
+"name": "IMG_1127_L",
+"li": 15,
+"line": 15,
+"text": "des logik kalküls.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.16",
+"name": "IMG_1127_L",
+"li": 16,
+"line": 16,
+"text": "die zweite entdeckung aber ist, dass die beweisgänge beim logischen schliessen sich",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.17",
+"name": "IMG_1127_L",
+"li": 17,
+"line": 17,
+"text": "auf eine ganz beschränkte aufzählbare reihe von prozessen zurückführen lassen",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.19",
+"name": "IMG_1127_L",
+"li": 19,
+"line": 19,
+"text": "derart, dass ein mathematischer beweis sich formal nachbilden lässt durch eine figur, genauer",
+"run": "data/ms1927/N79"
+},
+{
+"id": "71.20",
+"name": "IMG_1127_L",
+"li": 20,
+"line": 20,
+"text": "eine formelfolge, in der die bildung einer formel aus den vorhergehenden durch ganz bestimmte formale",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.01",
+"name": "IMG_1127_R",
+"li": 1,
+"line": 1,
+"text": "regeln vergleichbar mit spielregeln) eingeschränkt ist",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.02",
+"name": "IMG_1127_R",
+"li": 2,
+"line": 2,
+"text": "auf diese weise wird nun das problem in der tat ein ganz finites, nämlich es kommt darauf an,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.04",
+"name": "IMG_1127_R",
+"li": 4,
+"line": 4,
+"text": "zu zeigen, dass es unmöglich ist , dass zwei beweis figuren vorliegen, von deren",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.06",
+"name": "IMG_1127_R",
+"li": 6,
+"line": 6,
+"text": "endformeln eine die negation der anderen ist.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.07",
+"name": "IMG_1127_R",
+"li": 7,
+"line": 7,
+"text": "in diesem ganzen ansatz zur lösung des problems finden wir eine bemerkenswerte",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.08",
+"name": "IMG_1127_R",
+"li": 8,
+"line": 8,
+"text": "analogie zu dem grundgedanken und der tendenz der kantischen theorie der erfahrung .",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.09",
+"name": "IMG_1127_R",
+"li": 9,
+"line": 9,
+"text": "nämlich für kant handelt es sich um die begründung von gewissen prinzipien, nämlich den",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.10",
+"name": "IMG_1127_R",
+"li": 10,
+"line": 10,
+"text": "grundsätze, die nach seiner meinung für die erfahrungswissenschaft unentbehrlich sind (prinzip der erhaltung der",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.11",
+"name": "IMG_1127_R",
+"li": 11,
+"line": 11,
+"text": "materie der kausalität und andere). von diesen findet er, dass sie über das, was uns",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.12",
+"name": "IMG_1127_R",
+"li": 12,
+"line": 12,
+"text": "in direkter primitiver weise sinnlich gegeben sein kann und auch über das logisch triviale,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.14",
+"name": "IMG_1127_R",
+"li": 14,
+"line": 14,
+"text": "prinzipiell hinausgehen, oder wie er es ausdrückt, dass es synthetische sätze a priori sind.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.15",
+"name": "IMG_1127_R",
+"li": 15,
+"line": 15,
+"text": "die möglichkeit einer solchen erkenntnis ist ihm zunächst einmal schon erkenntnistheoretisch problematisch,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.17",
+"name": "IMG_1127_R",
+"li": 17,
+"line": 17,
+"text": "ausserdem aber ist er gar nicht überzeugt, dass jene prinzipien in der form",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.18",
+"name": "IMG_1127_R",
+"li": 18,
+"line": 18,
+"text": "wie sie, verflochten mit den vorstellungen von raum und zeit, in der wissenschaft, gebraucht werden, als",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.19",
+"name": "IMG_1127_R",
+"li": 19,
+"line": 19,
+"text": "absolute wahrheiten für für die wirklichkeit (oder, wie er sagt, für die dinge an sich) gelten können,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.22",
+"name": "IMG_1127_R",
+"li": 22,
+"line": 22,
+"text": "vielmehr ist ihm gerade das gegenteil gewiss. er hat also das problem einer",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.23",
+"name": "IMG_1127_R",
+"li": 23,
+"line": 23,
+"text": "begründung von prinzipien, betreffs deren absoluter wahrheit er durchaus ungläubig ist,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.24",
+"name": "IMG_1127_R",
+"li": 24,
+"line": 24,
+"text": "so hat auch hier hilbert das problem die anwendung des aktual unendlichen zu begründen,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "72.25",
+"name": "IMG_1127_R",
+"li": 25,
+"line": 25,
+"text": "obwohl er gar nicht daran glaubt.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.00",
+"name": "IMG_1128_S",
+"li": 0,
+"line": 0,
+"text": "die lösung ist notwendigerweise mit einer art von verzicht verbunden.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.01",
+"name": "IMG_1128_S",
+"li": 1,
+"line": 1,
+"text": "nämlich kant will nicht positiv zeigen, dass die wirklichkeit sich entsprechend jenen grundsätzen verhält,",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.02",
+"name": "IMG_1128_S",
+"li": 2,
+"line": 2,
+"text": "sondern nur, dass wir im verlaufe unserer erfahrungen mit jenen prinzipien nicht in kollision",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.03",
+"name": "IMG_1128_S",
+"li": 3,
+"line": 3,
+"text": "¤ kommen können. (ob dieser nachweis wirklich gelungen ist, kann dahingestellt bleiben .)",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.04",
+"name": "IMG_1128_S",
+"li": 4,
+"line": 4,
+"text": "so will auch hilbert nicht positiv zeigen, dass es ein system von dingen mit verknüpfungs",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.05",
+"name": "IMG_1128_S",
+"li": 5,
+"line": 5,
+"text": "eigenschaft gibt, wie es die axiome der analysis fordern, sondern nur, dass wir",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.06",
+"name": "IMG_1128_S",
+"li": 6,
+"line": 6,
+"text": "beim operieren mit der vorstellung eines solchen systems nicht zu widersprüchen kommen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.07",
+"name": "IMG_1128_S",
+"li": 7,
+"line": 7,
+"text": "noch auf eine analogie sei hier hingewiesen.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.08",
+"name": "IMG_1128_S",
+"li": 8,
+"line": 8,
+"text": "die hilbertsche beweis theorie verlangt eine gegenüberstellung von mathematik und metamathematik:",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.09",
+"name": "IMG_1128_S",
+"li": 9,
+"line": 9,
+"text": "die mathematik ist die zu begründende gewöhnliche mathematik, welche ins formale übersetzt werden",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.10",
+"name": "IMG_1128_S",
+"li": 10,
+"line": 10,
+"text": "und die metamathematik ist die finite theorie, welche für jene einen nachweis der widerspruchsfreiheit",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.11",
+"name": "IMG_1128_S",
+"li": 11,
+"line": 11,
+"text": "bringen soll. diese gegenüberstellung entspricht derjenigen von kritik und system, wie sie sich in der",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.12",
+"name": "IMG_1128_S",
+"li": 12,
+"line": 12,
+"text": "kantischen philosophie findet, und dann noch schärfer von kants schüler fries und neuerdings",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.13",
+"name": "IMG_1128_S",
+"li": 13,
+"line": 13,
+"text": "von nelson ausgearbeitet worden. dem system entspricht die mathematik, der kritik die metamathematik.",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.14",
+"name": "IMG_1128_S",
+"li": 14,
+"line": 14,
+"text": "nunmehr müssen wir uns, ehe wir an den beweis der widerspruchsfreiheit",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.15",
+"name": "IMG_1128_S",
+"li": 15,
+"line": 15,
+"text": "als problem direkt herantreten können, den obigen zwei punkten",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.16",
+"name": "IMG_1128_S",
+"li": 16,
+"line": 16,
+"text": "zweierlei überlegen: 1. wie lässt sich das schliessen formalisieren?",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.17",
+"name": "IMG_1128_S",
+"li": 17,
+"line": 17,
+"text": "2. wie werden die axiome der arithmetik formalisiert?",
+"run": "data/ms1927/N79"
+},
+{
+"id": "73.18",
+"name": "IMG_1128_S",
+"li": 18,
+"line": 18,
+"text": "(es empfiehlt sich, diese reihenfolge statt der obigen zu wählen.)",
+"run": "data/ms1927/N79"
+}
+]

@@ -1,0 +1,22 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:die 2:paradoxien 3:zeigen, 4:dass 5:ein 6:unbeschränktes 7:operieren 8:mit 9:gesamtheiten 10:und 11:mengen 12:nicht 13:zulässig 14:ist,		
+r01	1:und 2:dass 3:ein 4:reich, 5:welches 6:alle 7:gedankendinge 8:umfasst 9:im 10:naiven 11:sinn, 12:wie 13:bei 14:frege 15:und		'umfasst im naiven sinn': order, expected: im naiven sinn umfasst | in naivem sinn (The adverbial stands loosely after the verb, perhaps an insertion.)
+r02	1:ideales	word 1 taken as an insertion into r01	
+r03	1:dedekind 2:nicht 3:zugrunde 4:gelegt 5:werden 6:kann.		
+r04	1:wir 2:werden 3:uns 4:nun 5:des 6:näheren 7:fragen, 8:inwieweit 9:¤) 10:mengen, 11:prädikate 12:aussagen		'inwieweit ¤)': surplus (A stray sign with a bracket before the list, perhaps a page or note mark.) || 'prädikate aussagen': missing, expected: und | , | bzw (The last two members of the list lack "und" or a comma.)
+r05	1:als 2:gegenstände 3:anzusehen 4:sind.		
+r06	1:an 2:sich 3:bestehende	words 1-3 taken as an insertion into r05	
+r07	1:russell, 2:der 3:die 4:fregesche 5:theorie 6:~~¤~~	word 6 taken as struck out	
+r08	1:mit 2:vorsichtsmassregeln, 3:die 4:ihm 5:durch 6:die 7:paradoxien 8:als 9:geboten 10:erschienen 11:,		'erschienen': word, expected: erscheinen | schienen (The tense or auxiliary is not quite certain.)
+r09	1:ausgedehnt 2:und 3:weiter 4:gebildet 5:haben, 6:machte 7:die 8:bemerkung, 9:dass 10:wir 11:keinen 12:anlass 13:haben,		'ausgedehnt': word, expected: ausgebaut | ausgebildet (With protective measures one builds up a theory rather than extends it.) || 'gebildet haben': ending, expected: hat (The subject is russell, singular.)
+r10	1:die 2:mengen 3:als 4:selbstständige 5:objekte 6:anzusehen. 7:nämlich 8:jede 9:aussage 10:über 11:eine 12:menge		
+r11	1:lässt 2:sich 3:deuten 4:als 5:umformung 6:einer 7:gewöhnlichen 8:prädikation.		
+r12	1:die 2:menge 3:¤ 4:sei 5:definiert 6:durch 7:die 8:eigenschaft 9:¤ 10:dann 11:ist 12:die 13:aussage:		
+r13	1:¤ 2:gehört 3:zu 4:¤“ 5:gleichbedeutend 6:mit 7:¤ 8:hat 9:die 10:eigenschaft 11:¤ 12:“		
+r14	1:„alle 2:elemente 3:von 4:¤ 5:haben 6:die 7:eigenschaft 8:¤ 9:besagt: 10:„wenn 11:ein 12:ding 13:die 14:eigenschaft 15:¤ 16:hat, 17:so		
+r15	1:hat 2:es 3:auch 4:die 5:eigenschaft 6:¤ 7:. 8:~~¤~~	word 8 taken as struck out	
+r16	1:~~umgekehrt~~ 2:~~lässt~~ 3:~~sich~~ 4:~~eine~~ 5:~~prädikation~~ 6:~~in~~ 7:~~eine~~ 8:~~mengenaussage~~ 9:~~umformen:~~ 10:~~statt~~ 11:~~zu~~ 12:~~sagen~~ 13:~~die~~ 14:~~rose~~ 15:~~ist~~	words 1-15 taken as struck out	
+r17	1:die 2:menge 3:ist 4:hiernach 5:nur 6:ein 7:unselbstständiger 8:bestandteil 9:in 10:einer 11:aussage, 12:welchen		
+r18	1:formal 2:abzusondern 3:und 4:wie 5:ein 6:ding 7:zu 8:behandeln, 9:für 10:viele 11:betrachtungen 12:sehr 13:zweckmässig 14:ist.		
+r19	1:beispiel: 2:wir 3:haben 4:zunächst 5:das 6:urteil: 7:die 8:rose 9:ist 10:rot. 11:diese 12:formen 13:wir 14:um: 15:„die 16:rose 17:gehört		
+r20	1:zur 2:menge 3:der 4:roten 5:dinge“, 6:und 7:nun 8:lösen 9:wir 10:menge 11:der 12:roten 13:dinge 14:als 15:einen 16:gegenstand 17:für 18:sich 19:ab.		'lösen wir ^ menge': missing, expected: die (The article before "menge der roten dinge" is missing.)

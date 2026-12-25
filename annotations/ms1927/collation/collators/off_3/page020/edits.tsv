@@ -1,0 +1,18 @@
+r00	delete	1		95	only the upper edge of the sheet, no writing
+r02	insert	after 3	? ?	65	the long outline of words 2-3 is followed by two more outlines, slanting down to the right edge
+r02	move	1-3	after r04:4	72	stands above the struck words at the end of r04, with a curved line leading down to that place
+r04	move	1-4	after r05:8	75	curved line from the left of r04 down to r05 behind the semicolon, where the struck stretch begins
+r06	delete	11		68	after word 10 comes at once the outline of word 12, then the flat sign of word 13; no sign between
+r07	keep	1-3		85	outline of word 1 as in the sigla, then a scribbled-out sign, then words 2 and 3
+r09	keep	5		45	short single outline before the full stop; ending not distinguishable
+r14	keep	1-3		88	three outlines directly after the struck stretch, no small sign between them
+r16	move	1	after r15:3	88	line over the word runs up to the gap behind r15:3
+r18	keep	5-7		88	three small signs in this order
+r19	move	1	after r18:3	88	caret above the word points up into r18 between words 3 and 4
+r19	keep	7-9		85	three signs after a scribbled-out one; no further sign
+r21	insert	after 5	?	25	two dots on the line between words 5 and 6, perhaps only a mark
+r21	replace	7	verfolgen	35	the raised end has more strokes than a plain final t
+r22	insert	after 6	?	40	small c-shaped sign, ringed by a loop whose arrow leads over the struck words to the place before word 7 (sign for wir/werden, moved there)
+r23	insert	after 9	und einer operation des weitergehens,	88	the line goes on right of the frame: two small signs, then the words given as r24:12-14 (upper line of frame r24)
+r24	delete	12-14		86	these outlines are the end of the line of r23, see the insertion there; not in the line of r24
+r25	move	1-2	after r24:11	88	r24:11 stands above r25:1 with a line between, so directly before it

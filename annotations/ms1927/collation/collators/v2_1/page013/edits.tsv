@@ -1,0 +1,64 @@
+r01	replace	6	einheitsgrössen	55	written above a scribbled-out word: einheit plus the sign for groesse, as in page012 r21; ending not visible
+r02	formula	1	$M+N$	92	script capitals M plus N
+r02	formula	7	$(p \cdot n + q \cdot m, m \cdot n)$	94	one bracket holding both members
+r02	delete	8-9		85	comma and second member are inside the formula at 7
+r03	formula	2	$(p,m)$	94	p comma m in brackets
+r03	delete	3-4		85	rest of the formula at 2
+r03	formula	6	$M$	90	script M
+r03	formula	8	$(q,n)$	94	q comma n in brackets
+r03	formula	10	$N$	90	script N
+r03	delete	11		50	the small stroke is the beginning of the verb, not a comma
+r03	formula	13	$M$	90	script M, addition in darker ink at the right
+r03	formula	17	$N$	90	script N
+r04	formula	2	$M$	90	script M
+r04	formula	6	$N$	90	script N
+r05	formula	3	$M \cdot N$	92	M dot N
+r05	formula	8	$(p \cdot q, m \cdot n)$	94	one bracket holding both members
+r05	delete	9-10		85	comma and second member are inside the formula at 8
+r06	formula	2	$(p,m)$	94	p comma m in brackets
+r06	formula	4	$M$	90	script M
+r06	formula	6	$(q,n)$	94	q comma n in brackets
+r06	formula	8	$N$	90	script N
+r08	formula	4	$(p,m)$	90	second letter blotted out, m written above it
+r08	formula	8	$p < m$	94	p < m, nothing after it before the brace
+r08	move	9-13	after r09:13	85	first line of the note boxed by the brace at the right; the point of the brace stands after usw. in r09
+r08	formula	12	$\left(\frac{m}{n}\right)$	93	fraction m over n in brackets
+r08	delete	13		80	closing bracket belongs to the formula at 12
+r09	formula	7	$(p,m)$	94	p comma m in brackets
+r09	formula	11	$p < 2 \cdot m$	92	p < 2 dot m
+r09	formula	14	$\left(\frac{m}{n}\right)$	93	fraction m over n in brackets, second line of the braced note
+r09	formula	18	$M$	90	script M at the edge
+r10	keep	1-5			third line of the braced note; its continuation is the last line of the brace, see the move in r11
+r11	formula	2	$\sqrt{2}$	95	root sign over 2
+r11	formula	8	$p,m$	92	p comma m, no brackets
+r11	formula	12	$p^2 < 2m^2$	94	p squared < 2 m squared
+r11	move	14-17	after r10:5	90	last line inside the brace, directly below the line of r10
+r11	formula	14	$(m,n)$	93	m comma n in brackets
+r11	formula	16	$M$	90	script M
+r13	delete	10		85	only a colon after the last outline; the next sign is the first one of r14, caught by the tall frame
+r16	formula	2	$M+N$	93	M plus N
+r16	formula	4	$M$	92	script M
+r18	formula	1	$M$	92	script M
+r18	formula	3	$N$	92	script N
+r19	formula	1	$M + X = N$	93	M plus X = N
+r19	formula	3	$N + X = M$	93	N plus X = M
+r20	delete	10		65	only a long dash between the two brackets
+r20	replace	12	wird	30	epsilon-like sign, not the plain c-curve usual for this word; reading uncertain
+r20	formula	13	$<, >$	90	both signs in quotation marks, the second in the frame of r21
+r20	delete	14		75	comma stands between the two signs, inside the formula at 13
+r23	formula	2	$E$	88	script E, Latin manner
+r24	formula	1	$M \cdot E = M$	93	M dot E = M
+r24	formula	4	$M$	92	script M
+r24	move	8-13	after r25:11	85	bracket at the right, set off by the curved line at the end of r25; runs on in the words below it
+r25	keep	12-14			second line of the same bracket note, follows directly on the words of r24
+r25	formula	4	$M \cdot X = E$	93	M dot X = E
+r25	formula	8	$M$	92	script M
+r26	formula	2	$E = (1)$	91	E = 1 in brackets
+r26	formula	5	$M = (n)$	93	M = n in brackets
+r26	formula	9	$M + E = (n')$	92	M plus E = n with stroke in brackets
+r27	formula	2	$(n) \cdot M = (1)$	88	first M (n) struck, (n) dot M written below; right side blotted, corrected to (1)
+r27	formula	5	$M = \left(\frac{1}{n}\right)$	88	numerator corrected from a blotted k to 1
+r27	formula	9	$\left(\frac{k'}{n}\right) = \left(\frac{k}{n}\right) + \left(\frac{1}{n}\right)$	87	small, at the right edge; stroke at the upper right of the first k
+r27	insert	after 9	$(n) \cdot \left(\frac{k}{n}\right) = (k)$	88	second line inside the brace at the right, in the frame of r28
+r28	formula	1	$\left(\frac{1}{n}\right) \cdot (k) = \left(\frac{k}{n}\right)$	94	main line, left of the brace
+r28	move	1	after r27:5	70	the main line runs r27 left part, then this formula; the braced words come after it

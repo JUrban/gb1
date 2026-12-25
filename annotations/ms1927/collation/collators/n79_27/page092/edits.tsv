@@ -1,0 +1,39 @@
+r00	delete	1		90	only the tops of the formula of r01 caught by the frame, no writing of its own
+r01	formula	6	$\mathfrak{A} \to \mathfrak{B} a$	92	looped A, arrow, looped B, small a slightly lowered
+r02	formula	2	$\mathfrak{A} \to (a) \mathfrak{B} a$	93	A, arrow, (a), B, a
+r02	keep	3		65	small raised outline at the right edge (r stroke with drawn-out tail); "wir nun einen ..." in r03 follows it directly
+r04	formula	2	$\mathfrak{A} \to \mathfrak{B} \mathfrak{z}_1 \& \dots \& \mathfrak{B} \mathfrak{z}_k$	85	thick arrow; the z with descending loop is written over another letter both times
+r04	delete	3-4		80	there is only one formula between the left edge and the opening bracket; no stop and no second formula
+r04	formula	7	$\mathfrak{b}_1 \dots \mathfrak{b}_k$	50	tall letters with a cross stroke at the left, indices 1 and k; letter could also be a Fraktur t
+r05	formula	2	$\mathfrak{z}_1 \dots \mathfrak{z}_k$	88	z with descending loop, index 1, dots, z, index k
+r05	keep	1		70	one overwritten outline before the insertion mark, then the inserted word of r04 above the line; no further word
+r06	formula	4	$\mathfrak{A} \to \mathfrak{B} a$	93	A, arrow, B, a
+r07	formula	1	$\mathfrak{A} \to \mathfrak{B} \mathfrak{z}_1, \dots, \mathfrak{A} \to \mathfrak{B} \mathfrak{z}_k$	90	two implications with commas and three dots between
+r09	formula	1	$(A \to B) \to ((A \to C) \to (A \to B \& C))$	93	Latin script capitals; second A blotted
+r10	formula	1	$(B \& C) \& D$	75	Latin capitals under a double strike-out line; last letter D or O
+r10	insert	after 1	$\to$ ?	40	to the right of the struck formula an arrow and a small tick, both not struck out
+r11	formula	2	$\mathfrak{A} \to \mathfrak{B} \mathfrak{z}_1 \& \dots \& \mathfrak{B} \mathfrak{z}_k$	90	A, arrow, B (corrected), z, 1, &, dots, &, B, z, k
+r12	formula	3	$\mathfrak{A} \& \mathfrak{B} \& \mathfrak{C}$	90	no brackets; C with hook as in N4
+r12	formula	5	$(\mathfrak{A} \& \mathfrak{B}) \& \mathfrak{C}$	92	bracket round the first two
+r12	insert	after 2	?	20	blacked-out addition above the line and a curved stroke with a hook under it, probably only the insertion mark of the cancelled word
+r13	formula	7	$\mathfrak{A} \to \mathfrak{B} \mathfrak{z}_1, \dots, \mathfrak{A} \to \mathfrak{B} \mathfrak{z}_n$	80	last index looks like n, not the k of the earlier rows
+r13	keep	8-9		50	two outlines close together, then the stop; nothing further in the row and no word before "wir"
+r14	valid	1		88	the strike-out line ends before this outline; it stands clear at the right, directly before "verfahren". What is struck is a separate, unread passage at the left
+r15	formula	1	$\mathfrak{B} a \to \mathfrak{A}$	87	the a is small and runs into the arrow
+r15	formula	3	$(Ea) \mathfrak{B} a \to \mathfrak{A}$	88	(Ea), B, blurred a, long arrow, A
+r18	delete	1		88	only a crossed flourish (dividing line), no formula
+r19	replace	1	?	50	not a formula: mark in the left margin outside the double line (strokes with two dots)
+r20	replace	7	übergang	50	begins with the same crossed stroke and has the same body as the outline read so in r03 and r14
+r20	keep	6		60	single small sign, as before "beweis" on the next page
+r20	keep	8		35	one outline beginning with a crossed stroke, then a loop and a hook; reading doubtful, not settled
+r21	keep	10		55	no plural ending visible
+r21	keep	14-16		75	"all" is followed by a small hyphen stroke, then und; a small dot stands at the end of the row
+r22	keep	11		75	the outline is followed by a stop and ends the row
+r23	formula	9	$\&$	90	the sign & with a hyphen before the word
+r23	formula	12	$\vee$	90	the sign v with a hyphen before the word
+r23	replace	10	verbindungen	65	the descender ends in an added small loop with stroke, which "anwendung" in r08 lacks
+r23	replace	13	verbindungen	65	same added ending under the descender
+r23	keep	6		50	a single outline as in "zeichen" in r21; the extra sign for "seins" of r21 is not there
+r24	insert	after 0	wir	72	small raised c-shaped sign at the beginning of the bracketed addition, left of the frame, after a blacked-out word
+r24	insert	after 0	schaffen	40	second outline of the addition, between "wir" and "die": small loop with descending stroke, not cancelled; word uncertain
+r24	keep	16-17		65	the sign for "die" is clear, the noun ends in a thicker blot than in r20

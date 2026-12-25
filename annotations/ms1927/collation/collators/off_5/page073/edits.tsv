@@ -1,0 +1,12 @@
+r03	keep	11		65	one long outline beginning with the z-stroke, then the raised small sign for ist; not two small signs
+r04	move	1-2	after r03:0	92	single outline (auf with den at its foot) at the left margin, on the line of r03 and to the left of its first word; no insertion mark
+r06	keep	6-7		80	two outlines side by side: the auf-stroke, then the long outline; only the spacing is in question
+r07	replace	6	a)	95	longhand a with closing bracket after the colon
+r08	replace	1	b)	95	longhand b (blotted) with closing bracket
+r12	formula	2	$A \to B$	93	Latin script capitals A, B with arrow
+r13	formula	1	$B \to C$	93	script B, arrow, script C
+r14	formula	1	$A \to C$	93	script A, arrow, script C; a horizontal inference line is drawn above it, under r13
+r16	formula	1	$(A \to B) \& (B \to C) \to (A \to C)$	95	all signs clear; first B written over and thickened
+r17	keep	7-8		80	two outlines close together, same pair as in r19
+r19	keep	3-4		80	two outlines close together
+r20	keep	13		75	ends in a plain rising stroke without an ending hook, like the last word of page077 r25

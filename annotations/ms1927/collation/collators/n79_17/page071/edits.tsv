@@ -1,0 +1,5 @@
+r00	replace	1	70.	90	the page number 70. in the corner, cut off by a curved line; not a formula and not part of the sentence
+r00	keep	2-3		80	the usual sign for "von" (loop and angle), then a small raised "dem"
+r03	keep	9		55	small loop with long upstroke; no separate prefix stroke before it
+r07	insert	after 6	(1904)	92	year in brackets in longhand digits above the line; a curved line from between words 6 and 7 encloses it
+r18	move	1	after r17:4	75	the curved line round the addition below the line starts between words 4 and 5 of r17 (confirms the place, if it already stands there)

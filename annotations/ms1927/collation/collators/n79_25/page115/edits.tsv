@@ -1,0 +1,38 @@
+r02	replace	8	(3.)	90	figure 3 with full stop in brackets: a number, no formula
+r03	keep	3-4		80	raised sign for dem, one outline for axiom
+r03	formula	5	$a = a$	95	Latin letters
+r04	formula	4	$\delta(a') = a$	92	delta, brackets, a with stroke
+r05	formula	2	$\delta$	92	delta alone
+r05	formula	6	$\delta$	92	delta, underlined together with the word before it
+r06	formula	6	$a = b \to (Aa \to Ab)$	95	Latin letters
+r07	formula	12	$a$	90	Latin a
+r07	formula	14	$b$	90	Latin b with round loop
+r09	replace	4	?	22	the outline begins with a large crossed z-like form, unlike "anstelle" later in the row and in r07
+r09	formula	6	$Aa$	93	Latin letters as in r06
+r09	replace	11	herauskommt	50	the stem as in r06:2, before it a tick like the r at the start of "richtig", not the s-sign for aus
+r09	formula	15	$Ab$	93	Latin letters
+r10	formula	9	$\mathfrak{U} \to (\mathfrak{V} \to \mathfrak{V})$	50	arrows and brackets sure; first letter like the Fraktur U of N3, not the A of r11; the letter in the brackets has a curl and a closed tall loop: V, perhaps W
+r11	formula	9	$\mathfrak{a} = \mathfrak{b} \to \mathfrak{A}$	70	b with tall straight stem, unlike the Latin b of r06; first letter like u with a foot: Fraktur a (n possible); last letter as A on the sheets
+r11	formula	11	$\mathfrak{a}$	65	same letter as at the start of the formula
+r11	formula	13	$\mathfrak{b}$	80	tall-stemmed b
+r13	formula	2	$\mathfrak{S}$	88	as the S of N2
+r13	formula	4	$\mathfrak{S} \to \mathfrak{T}$	88	S arrow T, as on N2
+r13	formula	9	$\mathfrak{T}$	88	as the T of N2
+r16	delete	1		95	only a dividing line, no writing
+r17	formula	4	$Z$	92	Latin Z
+r17	formula	6	$Z0, Za \to Za'$	93	two formulas with a comma between
+r17	delete	7		75	the comma stands between the two formulas and is contained in the formula; nothing after them
+r18	delete	1		95	only the underline of the heading in r17
+r19	formula	5	$Za \to a = a$	93	right column
+r19	move	5	after r17:7	85	right column, list of formulas standing under the formulas of r17; the left column is a separate text
+r20	formula	7	$\to (a = b \to (Aa \to Ab))$	70	"Za & Zb" before it is struck out; an arrow at the bracket is blotted over, a curved arrow below leads from the struck place (or from the Za of r21) to the bracket
+r20	move	7	after r19:5	85	second line of the list in the right column
+r21	formula	1	$Za \to a' \neq 0$	94	Latin letters
+r21	move	1	after r20:7	85	third line of the list in the right column
+r22	new	after r21:1	$Za \to \delta a' = a$	85	right column beside r22/r23: a first "Za arrow" is struck, a new "Za arrow" below points up to the equation; last line of the list
+r22	formula	1	$\mathfrak{a} = \mathfrak{b}$	70	same letters as r11 (first one Fraktur a, n possible)
+r22	formula	4	$\mathfrak{a}$	65	same letter
+r22	formula	6	$\mathfrak{b}$	80	tall-stemmed b
+r22	keep	8		80	after the outline only a blotted-out sign, no verb
+r23	formula	4	$Z\mathfrak{a}$	68	Latin Z with the same small letter
+r23	formula	7	$\mathfrak{a}$	65	same small letter

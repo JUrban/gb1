@@ -1,0 +1,64 @@
+r00	insert	after 0	12.	80	page number "12." in the corner, cut off by an oblique line
+r01	insert	after 0	~~wir ?~~	50	before "eine": small open c-sign, then two outlines heavily scribbled over
+r01	formula	5	$\alpha$	90	alpha right after "mit"
+r01	struck	1-11		88	two long diagonal lines form a big X over the paragraph r01-r06; both start in this row
+r02	formula	12	$(p,m)$	95	bracketed pair in longhand
+r02	delete	13		75	the closing bracket belongs to the formula (p,m)
+r02	struck	1-14		88	the two diagonals of the big X cross in this row, at the outline before the comma
+r03	formula	1	$(q,n)$	95	bracketed pair at the start of the line
+r03	formula	7	$n\cdot p<m\cdot q$	90	longhand, a horizontal line runs through its foot
+r03	struck	1-8		88	inside the big X over r01-r06
+r04	insert	after 2	~~eine menge von zahlenpaaren,~~	75	same line, between frames r04 and r05: short dash, menge, von, zahlenpaaren, comma; in no frame of its own but visible in r03_a
+r04	struck	1-2		85	inside the big X over r01-r06
+r05	insert	after 0	~~welche ? die erste klasse einer solchen~~	75	six outlines left of "einteilung", the second scribbled over; a horizontal line runs through them
+r05	struck	1-2		70	end of the paragraph crossed out by the big X; the X itself ends just before these words
+r05	insert	after 2	~~?~~	45	small blotted sign at the end of the line
+r06	insert	after 2	~~?~~	60	third outline: small s-sign and a long looped f-like stroke, struck through by a line of its own
+r06	struck	1-2		88	the lower left arm of the big X runs through them
+r07	replace	2	nennen	80	flat wave with a hook, the same sign as "nennen" in r13; not a form of können
+r07	formula	6	$(p,m)$	95	bracketed pair
+r07	formula	12	$(q,n)$	95	bracketed pair at the end of the line
+r08	formula	4	$p\cdot n$	95	longhand
+r08	formula	10	$q\cdot m$	95	longhand
+r08	keep	12-15		70	after "ist": im, sinn, der, zahlen, one outline each; no further outline between "der" and "zahlen"
+r08	delete	16		75	no formula: an insertion sign (upright with two cross strokes) that belongs to the reference "S. 11 u."
+r09	delete	1		92	only a horizontal pen line, no writing
+r11	delete	1		70	not a word: tall upright with two parallel side strokes at the margin, the counterpart of the insertion sign at the end of r08
+r11	insert	after 2	?	15	between "sie" and "1." stand two separate outlines, the reading has one word (perhaps ent-hält written apart)
+r12	replace	3	2.	95	numeral 2 with a point, counts the items
+r12	replace	7	3.	95	numeral 3 with a point, counts the items
+r13	insert	after 7	~~?~~	60	an outline after "kleinere" scribbled over with zigzag strokes
+r14	delete	1		92	only the underlining of "normalmenge" in r13
+r15	insert	after 0	~~?~~	35	small blotted sign above "es" at the start of the line
+r15	formula	6	$\beta$	95	beta
+r15	formula	14	$(p,m)$	95	bracketed pair
+r16	formula	3	$p\cdot\frac{\alpha}{m}<\beta$	95	one formula in longhand up to "ist"
+r16	delete	4-5		85	the point and second mark are part of the one formula at 3
+r17	insert	after 0	~~zwei~~	50	before "verschiedene": blotted outline like "zwei" in the line above, with an extra stroke across it
+r18	formula	9	$\beta$	95	beta
+r19	insert	after 4	~~?~~	40	blotted small sign between the raised "ist" and the comma
+r19	formula	10	$(p,m)$	95	bracketed pair
+r20	formula	1	$p\cdot\frac{\alpha}{m}<\beta$	95	longhand
+r20	formula	8	$^{**}$	75	two small raised crosses after the 6, a reference mark
+r21	formula	9	$\alpha$	95	alpha at the end of the words written above the line
+r23	delete	5		70	no formula: a V-shaped insertion mark; the same V stands before "ferner" in r28
+r23	insert	after 5	~~wir nennen ?: jedem grössenpaar $\alpha,\beta$ entspricht~~	65	after the mark, a line of outlines with one long horizontal strike-out; the third outline was not read
+r24	formula	9	$\mathfrak{M}$	85	letter M with an initial loop
+r24	formula	11	$\mathfrak{N}$	85	letter N with a curled end
+r25	insert	after 0	~~?~~	40	small blotted sign before beta
+r25	formula	1	$\beta$	90	beta
+r25	formula	3	$\gamma$	90	gamma
+r25	formula	10	$\mathfrak{M}+\mathfrak{N}$	90	longhand
+r25	formula	14	$\beta+\gamma$	92	longhand
+r26	insert	after 0	~~? ferner ist ferner $\eta$~~	35	two groups scribbled out before the valid "ferner"; the tails of two similar outlines and an eta show through
+r26	replace	1	ferner	65	the mark glued to the word is the struck group before it, not a formula
+r26	formula	5	$\mathfrak{M}\cdot\mathfrak{N}$	90	longhand
+r26	insert	after 7	?	35	small looped sign with a thick dot between "masszahl" and "derjenigen"
+r26	formula	10	$\eta$	90	eta at the end of the line
+r27	formula	4	$\alpha$	92	alpha before the closing bracket
+r27	formula	11	$\beta$	95	beta
+r27	formula	14	$\mathfrak{N}$	88	letter N as in r24
+r28	formula	4	$\alpha,\beta$	95	longhand
+r28	formula	13	$\beta$	95	beta
+r28	formula	15	$\alpha$	95	alpha
+r28	keep	1-3		85	the row is ruled off by a line and begins with the same V mark as in r23 after "masszahl.": an insertion for that place

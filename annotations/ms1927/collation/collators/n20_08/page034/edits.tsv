@@ -1,0 +1,37 @@
+r02	formula	3	$a$	96	single a
+r02	formula	9	$a$	96	single a
+r02	keep	4		70	same outline as in r15 (words 6 and 11); the ending is not marked, ink does not decide between "enthält" and "enthalten"
+r03	insert	after 3	folgenden	65	an outline (long f-stroke, then small strokes ending in a loop) stands between the name and the sign for "satz"; the reading has no word for it
+r03	delete	6		85	only a small blotted-out sign after "1."; no formula
+r04	move	1-7	after r03:5	88	"haben wir" is written above, its curved line leads before "ein"; the whole follows directly on "1." on the same line
+r04	formula	6	$\mathfrak{S}$	92	loop with tail and hook, as the S on notation sheet N2
+r05	formula	2	$a$	80	single a, struck out with the row
+r05	replace	8	?	35	heavily blotted shorthand outline, not a formula; struck out with the row
+r05	formula	11	$a$	80	single a, struck out with the row
+r06	move	1	after r07:6	92	stands on the line of r07 between "ein" and the comma
+r07	keep	4		75	"da" joined with the sign for "von"
+r08	formula	8	$\varphi$	96	phi after "abbildung"
+r08	formula	10	$\mathfrak{S}$	92	same letter as in r04
+r08	formula	15	$a$	95	single a after the full stop
+r09	formula	5	$\mathfrak{S}$	92	same letter as in r04
+r09	formula	10	$b$	90	b, in the addition above the struck formula
+r09	formula	12	$\mathfrak{S}$	92	same letter as in r04, right of the struck formula
+r09	formula	18	$\varphi(b)$	92	phi with b in brackets
+r09	keep	8-9		75	in the addition above the line: slanting stroke, then the sign for "jedes"
+r10	formula	5	$\mathfrak{K}$	85	looped capital with hook at the top, in the manner of the German letters
+r10	formula	7	$a$	96	single a
+r11	formula	7	$a$	96	single a
+r11	formula	10	$n'$	94	n with stroke
+r11	formula	13	$\varphi(n)$	94	phi with n in brackets
+r11	formula	15	$n$	94	n at the end of the row
+r13	formula	15	$\varphi$	96	phi before the comma
+r14	formula	4	$a$	95	single a
+r14	formula	7	$\varphi(b)$	88	phi with b in brackets, the b written with thick strokes
+r15	formula	2	$\mathfrak{K}$	85	same letter as in r10
+r15	formula	10	$a$	95	single a
+r16	keep	2-3		80	small raised s-sign as in "braucht nicht" on the page before, then the sign for "also"; no outline for "es"
+r18	move	1-2	after r17:4	90	written below the struck words after "2"; the curved line under those words encloses it, so before "aller"
+r19	insert	after 10	$a$	60	small a above the line; a long slanting line leads from it down to the gap between "gedanken" and "an"
+r19	insert	after 7	?	25	small sign (loop crossed by a stroke, perhaps a cancelled a) above "von einem gegenstand", below the end of r18
+r19	formula	14	$\varphi(a)$	95	phi with a in brackets, before the full stop
+r19	keep	5-7		75	"von einem" joined, then "gegenstand"; no letter on the line itself

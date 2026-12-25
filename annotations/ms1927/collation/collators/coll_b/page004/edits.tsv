@@ -1,0 +1,22 @@
+r01	insert	after 6	schon	65	tall sign with a cross bar and doubled stroke between "soweit" and "in"; no word for it in the reading, shape as "schon" in the sigla
+r07	insert	after 2	des einleitenden teils	75	three pencil outlines above the line (small loop; long flat outline built like "einleitenden" in r03; long stroke with loop), tied by a pencil curve that comes down between "disposition" and "meiner"
+r10	new	after r07:8	i.	78	roman I between two bars at the right of the big brace that takes in items 1-4 (r08-r14); counterpart of "II." in r18; the frame r10 holds only its upper bar
+r11	keep	6		60	outline starts with the same long stroke and cup as "finite" (word 2), not like "intuitive" in r09
+r17	move	1-5	after r18:2	88	r17 stands on the same line as r18, directly to the right of "II. der aufbau"
+r19	keep	6-8		55	three separate outlines (loop with 2-like tail, cup with high arch, crossed sign), no ending -en on the second; exact form of the first not certain
+r22	move	1-6	after r20:9	80	right-hand column: "2." stands directly under "1. die elementarstufe", apart from the left-hand list
+r23	insert	after 0	1. rechnen	60	left-hand list begins with "1." and one outline (small v, high loop, 2-like foot) above "2. finite zahlentheorie"; number certain, word less so; same outline ends the struck word in r20
+r23	move	4-5	after r20:6	50	written in the middle of the page under the double rule below r20, not in the left-hand list
+r23	keep	4		65	same outline as "bisherigen" in r03
+r23	replace	5	?	50	longer outline with a high y-like start, blotted foot and long flat end, two dots below; not a word "eur."
+r23	move	6-8	after r22:6	88	second line of item 2 in the right-hand column, directly under "vollständige induktion als schlussprinzip"
+r24	move	1-5	after r23:8	80	item 3 of the right-hand column, under "definition durch rekursion"
+r26	insert	after 1	analysis	90	after "4." two dots and the same outline as "analysis" in r08; it lies in the frame of r28
+r27	move	1-4	after r24:5	85	right-hand column, directly under "die erweiterung des schliessens:"
+r29	move	1-2	after r27:4	85	right-hand column, directly under "allgemeine und partikuläre urteile"
+r29	keep	1-2		85	two outlines in quotation marks, first begins with the "das" loop, second as "welches" in page row r05
+r30	move	4-6	after r29:2	90	"4." stands far right in the right-hand column under r29; the left half of the frame is "6. zermelosche mengenlehre"
+r31	insert	after 0	5.	92	numeral 5. before "neue grundvariablen", caught in the frame of r32
+r31	move	1-4	after r30:6	85	item 5 of the right-hand column, under "4. höhere variablen"
+r32	move	5-6	after r31:4	90	"6. das" stands far right under "5. neue grundvariablen", not in line with "weitere probleme und ausblicke"
+r32	insert	after 6	auswahlprinzip.	82	second line in the frame of r31, after "das": s-like sign with w-stroke (aus-wahl), then the outline that ends "schlussprinzip" in r22, full stop

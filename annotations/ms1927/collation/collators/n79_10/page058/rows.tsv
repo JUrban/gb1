@@ -1,0 +1,29 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤		
+r01	1:das 2:prinzip 3:der 4:vollständigen 5:induktion. 6:vertritt		'induktion. vertritt': surplus (The page opens in mid-sentence; the full stop inside the clause suggests a gap or a stray mark.)
+r02	1:und 2:gewissermassen 3:dessen 4:finite 5:anwendung 6:darstellt.	words 1-6 taken as an insertion into r01	
+r03	1:wir 2:wollen 3:diese 4:schlussweise 5:als 6:induktion		'induktion anschauliche': order, expected: anschauliche induktion (Adjective stands after its noun; probably an insertion put on the wrong side.)
+r04	1:anschauliche 2:bezeichnen. 3:~~die~~ 4:~~unterscheidung~~ 5:~~dieser~~	words 3-5 taken as struck out; words 1-5 taken as an insertion into r03	
+r05	1:~~der~~ 2:~~schlussweise~~ 3:~~von~~ 4:~~dem~~ 5:~~schluss~~ 6:~~von¤~~ 7:~~auf~~ 8:~~¤~~	words 1-8 taken as struck out	
+r06	1:ich 2:will 3:sie 4:an 5:dem 6:beispiel 7:des 8:kommutativen 9:gesetzes 10:der 11:addition 12:erläutern		
+r07	(nothing read)		
+r08	1:es 2:sind 3:zwei 4:zahlzeichen 5:¤ 6:vorgelegt. 7:wenn 8:¤ 9:mit 10:¤ 11:übereinstimmt,		
+r09	1:so 2:ist 3:die 4:behauptung 5:¤ 6:trivial. 7:¤.		
+r10	1:¤		
+r11	1:an 2:die 3:definition 4:von 5:addition 6:und 7:multiplikation 8:hatten	words 1-8 taken as belonging at a mark on page 57, and read there	'hatten wir die': missing, expected: hatten wir die definition von | hatten wir die begriffe ("die von ¤" is elliptic and may lack a noun.) || 'und bilden die': missing, expected: und bilden wir die (The subject may have been left out.)
+r12	1:wir 2:die 3:von 4:¤ 5:und 6:von 7:der 8:teilbarkeit	words 1-8 taken as belonging at a mark on page 57, and read there	
+r13	1:geknüpft. 2:diese 3:definitionen 4:sind 5:aber 6:ihrem 7:charakter 8:nach 9:nicht 10:finit. 11:wir 12:sagten 13:¤ 14:ist 15:¤ 16:als 17:¤ 18:,	words 1-18 taken as belonging at a mark on page 57, and read there	
+r14	1:wenn 2:es 3:eine 4:zahl 5:¤ 6:gibt, 7:sodass 8:¤ 9:.	words 1-9 taken as belonging at a mark on page 57, and read there	
+r15	1:ebenso: 2:¤ 3:ist 4:ein 5:teiler 6:von 7:¤ 8:, 9:wenn 10:es 11:eine 12:zahl 13:¤ 14:gibt 15:sodass 16:¤ 17:. 18:¤ 19:.	words 1-19 taken as belonging at a mark on page 57, and read there	
+r16	1:diese 2:müssen 3:wir 4:mit 5:anders 6:wenden.	words 1-6 taken as belonging at a mark on page 57, and read there	'mit anders wenden': word, expected: nun anders wenden | nun anders fassen | daher anders fassen (mit is impossible here; nun is the usual confusion, and wenden may stand for fassen.)
+r17	1:was 2:zunächst 3:die 4:grössenvergleichung 5:betrifft, 6:so 7:stellen 8:wir 9:fest, 10:wenn 11:¤ 12:und 13:¤ 14:nicht 15:übereinstimmen, 16:so 17:stimmt	words 1-17 taken as belonging at a mark on page 57, and read there	'fest, wenn': missing, expected: fest: wenn | fest, dass wenn (A dass or a colon is expected.) || 'stimmt eines von': word, expected: stimmt eines der (Possible, but check.)
+r18	1:eines 2:von 3:den 4:zahlzeichen 5:mit 6:einem 7:teil 8:des 9:anderen 10:¤ 11:überein 12:, 13:und 14:¤ 15:hat 16:dann 17:die 18:form	words 1-18 taken as belonging at a mark on page 57, and read there	
+r19	1:¤ 2:. 3:es 4:kann 5:dann 6:jedenfalls 7:nicht 8:eine 9:zerlegung 10:¤ 11:bestehen,	words 1-11 taken as belonging at a mark on page 57, and read there	
+r20	1:in 2:diesem 3:fall 4:sagen 5:wir 6:¤ 7:ist 8:kleiner 9:als 10:¤ 11:.	words 1-11 taken as belonging at a mark on page 57, and read there	
+r21	1:die 2:teilbarkeit 3:erklären 4:wir 5:so: 6:wenn 7:wir 8:ein 9:zahlzeichen 10:haben, 11:so 12:wird 13:dieses 14:durch 15:sukzessives 16:anhängen	words 1-16 taken as belonging at a mark on page 57, and read there	
+r22	1:von 2:1 3:aus 4:der 5:1 6:gewonnen. 7:die 8:zahlzeichen, 9:die 10:wir 11:bei 12:diesem 13:prozess 14:erhalten, 15:bilden 16:die 17:reihe 18:der	words 1-18 taken as belonging at a mark on page 57, and read there	'reihe . ¤': surplus, expected: reihe ¤ (The full stop breaks the phrase.)
+r23	1:zahlzeichen 2:von 3:1 4:bis 5:¤ 6:.	words 1-6 taken as belonging at a mark on page 57, and read there	
+r24	1:betrachten 2:wir 3:nun 4:zahlzeichen 5:¤ 6:die 7:reihe 8:der 9:zahlzeichen 10:von 11:¤ 12:und 13:bilden 14:die 15:zugehörige 16:reihe	words 1-16 taken as belonging at a mark on page 57, and read there	
+r25	1:für 2:ein	words 1-2 taken as belonging at a mark on page 57, and read there	
+r26	1:teiler 2:von 3:¤ 4:.	words 1-4 taken as belonging at a mark on page 57, and read there	
+r27	1:. 2:¤ 3:. 4:kommt 5:unter 6:diesen 7:das 8:zahlzeichen 9:¤ 10:vor 11:, 12:so 13:sagen 14:wir, 15:¤ 16:ist 17:teiler 18:von 19:¤. 20:andernfalls 21:ist 22:¤ 23:kein	words 1-23 taken as belonging at a mark on page 57, and read there	

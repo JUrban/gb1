@@ -1,0 +1,37 @@
+r02	formula	16	$\varepsilon$	90	single epsilon at the end of the row
+r02	keep	13-14		85	no outline between the two words
+r03	replace	1	nicht	75	the mark stands for the struck beginning of the row (bracket and words under a double line); the first valid outline is the bare slanted stroke of word 1, no formula here
+r03	replace	3	benutzt	55	same short outline as page091 r02 word 5, no ending -en
+r03	replace	4	wird	35	single small raised sign like r02 word 5 but with a closed loop; hardly a longer word
+r03	formula	11	$\varepsilon$	90	single epsilon
+r05	formula	4	$\varepsilon_a \mathfrak{A}a$	82	epsilon with low a, capital A (round, Fraktur-like), a
+r05	keep	3		45	one outline, ending like r02 word 15; prefix not certain
+r06	formula	6	$\delta(a,b)$	95	clear
+r06	formula	8	$\delta(a,0)=a, \delta(a,b')=\delta\delta(a,b)$	82	on the paper the second equation stands first; a looped line round both is the sign to exchange them; the stroke stands above the closing bracket after b
+r07	formula	1	$a<b$	97	clear
+r07	formula	5	$\delta(b,a)\neq 0$	96	clear
+r08	formula	6	$\delta(a,b)$	95	clear
+r08	replace	7-8	folgende sätze	40	word 7 ends in a small e-like loop, no n visible; several statements follow
+r09	formula	1	$\delta(0,c)=0$	96	clear
+r09	formula	6	$c$	93	letter c, underlined with word 5
+r10	formula	1	$\delta(a,b)\neq 0\to a=b+\delta(a,b)$	96	clear, underlined (r11 is the line)
+r10	formula	5	$b$	95	letter b, underlined with word 4
+r12	formula	1	$\delta(a',b')=\delta(a,b)$	96	clear
+r12	formula	5	$b$	95	letter b
+r13	formula	1	$\delta(a+c,b+c)=\delta(a,b)$	96	clear, underlined; words 2-4 are ditto marks
+r13	formula	5	$c$	94	letter c after the ditto marks
+r14	formula	4	$\delta(a+b,b)=a, \delta(a,a)=0 \quad (a<b\to a\neq b)$	94	two equations, then at the right the bracket, underlined (r15 is the line)
+r16	formula	1	$\delta(a,b)\neq 0\to\delta(a',b)\neq 0 \quad (b<a\to b<a')$	95	clear, bracket at the right
+r17	insert	after 0	$\delta(a',b)\neq 0\to\delta(a',b)=(\delta(a,b))'$	95	a full row of formula that was not read
+r18	formula	1	$\delta(\delta(a,b),c)=\delta(a,b+c)$	96	clear
+r19	formula	2	$1. \delta(a,b)\neq 0, 2. \delta(a,b+c)\neq 0, 3. \delta(a,b)=\delta(a,b+c)=0)$	93	three numbered cases; the closing bracket belongs to the one before word 1
+r20	formula	1	$\delta(a,b)\neq 0\to\delta(b,a)=0$	94	clear; last equality sign overwritten
+r20	formula	3	$(\overline{a<b \& b<a})$	85	in the bracket two lines: the upper a>b & b>a is struck out, the lower stands; the bar above taken as belonging to the valid line; also underlined
+r21	delete	1		88	this frame is only the right end of the formula of r20 word 3
+r22	delete	1		88	this frame is the bracket already given at r20 word 3
+r23	formula	2	$\delta(a,b)=0 \& \delta(b,a)=0\to a=b$	94	clear; first equality sign overwritten
+r23	formula	6	$b$	93	letter b, underlined with word 5
+r24	formula	1	$(a<b \vee b<a \vee a=b)$	96	clear
+r25	delete	1		95	only the line under r24, no writing
+r26	formula	3	$a\neq b\to a<b \vee b<a$	93	clear; the not-equal sign small and overwritten; closing bracket after the full stop
+r27	formula	1	$\delta(a,b)=0 \rightleftarrows a\leq b$	95	two arrows one above the other, right over left; "less" with two strokes under it

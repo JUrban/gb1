@@ -1,0 +1,26 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:¤		
+r01	1:¤		
+r02	1:~~ist~~	word 1 taken as struck out	
+r03	1:¤		
+r04	1:~~ein~~	word 1 taken as struck out	
+r05	1:~~¤~~	word 1 taken as struck out	
+r06	1:umkehrung: 2:¤		
+r07	1:es 2:genügt 3:abzuleiten 4::		
+r08	1:¤		
+r09	1:und 2:diese 3:bekommt 4:man 5:direkt 6:aus		
+r10	1:¤		
+r11	1:¤		
+r12	1:¤		
+r13	1:¤		
+r14	1:nun 2:mehrere 3:parameter		'nun mehrere': word, expected: nur mehrere | nun für mehrere (Verbless note; a preposition may be missing.)
+r15	1:¤		
+r16	1:nämlich 2:¤		
+r17	1:¤		
+r18	1:¤ 2:. 3:nun 4:rechts 5:umbenennung 6:von 7:¤ 8:in 9:¤ 10:.		
+r19	1:entsprechend 2:beweist 3:man		
+r20	1:¤		
+r21	1:jedoch 2:sind 3:allzeichen 4:nicht 5:mit 6:beispiel.		
+r22	1:seinszeichen 2:vertauschbar	words 1-2 taken as an insertion into r21	'vertauschbar beispiel': missing, expected: vertauschbar. beispiel | vertauschbar, zum beispiel (A stop or small sign seems lost before "beispiel".)
+r23	1:bemerkung: 2:die 3:formel 4:und 5:regel 6:für 7:¤ 8:werden 9:beweisbar, 10:wenn 11:wir 12:¤ 13:nur 14:als		'die formel': ending, expected: die formeln (The verb "werden" and the pair with "regel" suggest a plural.) || 'und regel': ending, expected: und regeln | und die regel (Number and article do not agree well with "die formel ... werden".)
+r24	1:schreibweise 2:für 3:¤ 4:auffassen. 5:(im 6:sinne 7:der 8:ersetzbarkeit.)		

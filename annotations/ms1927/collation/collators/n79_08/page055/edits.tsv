@@ -1,0 +1,33 @@
+r01	delete	1		90	frame r01 is a wider cut of the same single page number as r00
+r02	keep	1-2		45	two outlines, the second underlined; no further valid outline before them, only a struck word at the row start; word 1 begins with the sign for von and is not certain
+r02	keep	2		70	same sign for menge as in r07, followed by funktion, underlined
+r02	keep	3-4		70	da+von, then dot (ab) and one outline; no further sign
+r02	keep	5		65	prädikat with a raised end stroke, then funktion
+r06	insert	after 3	?	20	an outline begun after prädikat, its end blotted out, before the formula; probably cancelled
+r04	formula	1	$P(x)$	90	capital in Latin manner (cf. N8 P)
+r07	insert	after 7	so	93	sign for so after the comma, before nehmen; between frames r07 and r08
+r09	replace	2	nämlich	80	same outline as nämlich on page108 r07 and r14; too short for insbesondere
+r09	formula	3	$P(x)$	90	capital in Latin manner (cf. N8 P)
+r09	formula	17	$P$	90	capital in Latin manner (cf. N8 P), no argument
+r10	valid	2		88	the strike-out goes through the outline before it; the sign for das stands clear to the right of it
+r10	formula	4	$\varepsilon_x P(x)$	90	epsilon, low x, P(x)
+r11	formula	6	$\varepsilon_x P(x)$	90	epsilon, low x, P(x)
+r11	keep	14		60	raised n-stroke plus the outline of nehmen (cf. r08); a struck outline stands earlier, before auf
+r12	keep	2-3		88	the two outlines follow directly, no sign between
+r13	formula	6	$(x)(P(x) \rightleftarrows Q(x)) \to (\varepsilon_x P(x) = \varepsilon_x Q(x))$	85	two opposed arrows one above the other; Q a looped capital with tail
+r14	formula	4	$P(x)$	90	capital in Latin manner (cf. N8 P)
+r14	formula	12	$P$	90	capital in Latin manner (cf. N8 P) at the row end, no argument
+r16	formula	2	$\varepsilon_x P(x)$	90	epsilon, low x, P(x)
+r16	formula	4	$P(y) \to P(\varepsilon_x P(x))$	92	clear
+r21	formula	1	$P(y) \to P(\varepsilon_x P(x))$	92	clear
+r23	delete	1		92	frame r23 is a second cut of the underlined words of r22; logische stands once
+r26	formula	1	$(x)(P(x) \rightleftarrows Q(x)) \to (\varepsilon_x P(x) = \varepsilon_x Q(x))$	85	as in r13; Q here drawn more open
+r27	delete	1		95	only a ruled dividing line, no writing
+r28	replace	2	s. 46	92	script S with dot, 46, dot: page reference
+r28	replace	4	jene	20	tall sign with foot, like word 6 of page108 r12, unlike auf elsewhere on these pages; could not be settled
+r28	formula	12	$R(x, y)$	88	capital R in Latin manner
+r29	formula	1	$Seq$	90	longhand Seq
+r29	formula	3	$=$	88	equality sign written above the line, tied in by a caret after Seq
+r29	formula	9	$\&, \vee, \to, \overline{\phantom{A}}, (x), (Ex)$	85	signs listed with commas; the fourth is a bare raised bar
+r31	formula	4	$a + b$	88	after a struck sign; the plus is drawn hastily
+r31	formula	6	$a \cdot b$	90	product dot

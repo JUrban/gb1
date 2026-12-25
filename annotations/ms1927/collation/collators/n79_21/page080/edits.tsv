@@ -1,0 +1,44 @@
+r00	replace	1-2	82.	95	page number "82.", one number
+r02	formula	1	$(a) (A(a) \rightleftarrows B(a)) \& Sol(A)$	88	the (a) after A is blotted, the lower arrow runs into it; Latin letters
+r02	move	1	after r03:3	75	first line of the boxed formula; the second line "-> Sol(B)" is r03:4, so this comes before it
+r03	formula	4	$\to Sol(B)$	93	second line of the boxed formula that begins in r02
+r04	formula	1	$Sol(A) \& (a) (A a \rightleftarrows B a)$	85	the A in Sol( ) is written thickly over another letter, the a after A is retouched
+r04	insert	after 0	~~$Sol(A) \&$~~	85	at the beginning of the row, one thick line through it
+r05	replace	1	(1)	82	a closing brace beside r04 and r06, and the number (1) as label
+r05	move	1	after r06:1	70	the brace embraces r04 and r06, the label stands at the end of the formula
+r06	formula	1	$\to \varepsilon_a A a = \varepsilon_a B a$	95	clear
+r07	formula	2	$B \varepsilon_a B a \to A \varepsilon_a B a$	90	small writing in the corner box; last a at the edge of the frame
+r08	formula	4	$0, 1$	94	clear
+r08	formula	8	$A(\varepsilon_a B a) \& A(\varepsilon_a A a)$	92	second line of the corner box
+r08	keep	2-3		75	the sign is the long down-stroke with loop of "zu", then one long outline; no other sign between them
+r09	formula	1	$\to \varepsilon_a A a = \varepsilon_a B a$	92	third line of the corner box, below the formula r08:8
+r09	move	1	after r08:8	72	r07, r08:8 and r09 are three lines of one note, fenced off by a curved line; r09 is its last line
+r10	formula	1	$\mathfrak{A}$	93	German A
+r11	insert	after 1	~~bilden $\varepsilon_a$~~	65	second outline looks like the fourth word of r24; then a heavily struck epsilon with index a; all struck
+r12	formula	1	$Sol_a ((\mathfrak{A} \to a = 0) \& (\overline{\mathfrak{A}} \to a = 1))$	94	index a low after Sol; German A; a brace below leads to r14
+r14	formula	1	$\mathfrak{B}(a)$	92	label under the brace of r12; German B
+r15	formula	2	$\mathfrak{A} \to \mathfrak{B} 0$, $\mathfrak{B} 0 \to (Ea) \mathfrak{B} a$	93	two formulas with a comma between
+r16	formula	1	$\mathfrak{A} \to (Ea) \mathfrak{B} a$	92	a thick dot at the top of the A, no bar; comma after it
+r16	insert	after 1	$\overline{\mathfrak{A}} \to \mathfrak{B} 1$	85	second formula at the right, after a dot; the B is drawn without its left foot, a little like a C
+r17	formula	1	$\overline{\mathfrak{A}} \to (Ea) \mathfrak{B} a$	93	first formula, full stop after it
+r17	insert	after 1	$\mathfrak{A} \vee \overline{\mathfrak{A}} \to (Ea) \mathfrak{B} a$, $\underline{\underline{(Ea) \mathfrak{B} a}}$	90	two more formulas with a comma between; the last is underlined twice (the lines are frame r18)
+r18	delete	1		92	only the underlining of the last formula of r17, no writing
+r19	formula	1	$\mathfrak{A} \to (\mathfrak{B}(b) \to b = 0)$	88	the second arrow stands above a blotted-out sign and remains of brackets
+r20	formula	1	$\mathfrak{A} \to (\mathfrak{B} b \& \mathfrak{B} c \to b = c)$	93	after a closing brace that takes r19 and r21 together
+r20	move	1	after r21:1	75	the brace embraces r19 and r21, so the formula follows both
+r21	formula	1	$\mathfrak{A} \to (\mathfrak{B}(c) \to c = 0)$	92	the 0 is retouched
+r22	formula	2	$\overline{\mathfrak{A}} \to (\mathfrak{B} b \& \mathfrak{B} c \to b = c)$	94	clear
+r23	formula	1	$\underline{(b) (c) (\mathfrak{B} b \& \mathfrak{B} c \to b = c)}$	92	underlined throughout
+r23	formula	6	$Sol \mathfrak{B}$	93	no brackets
+r24	insert	after 1	~~?~~	35	a thick blotted sign on the line, with a small wavy sign above it that seems to replace it (that one is probably word 2)
+r24	formula	5	$\varepsilon_a \mathfrak{B} a$	94	clear
+r24	insert	after 6	~~$\varepsilon(\mathfrak{B})$~~	72	struck out with several lines; the letter in the brackets hardly legible
+r24	formula	7	$\varepsilon \mathfrak{B}$	94	clear
+r25	formula	4	$\mathfrak{B} \varepsilon \mathfrak{B}$	94	no brackets
+r26	formula	1	$\mathfrak{A} \to \varepsilon \mathfrak{B} = 0$	94	clear
+r27	formula	1	$\overline{\mathfrak{A}} \to \varepsilon \mathfrak{B} = 1$	94	the frame also shows r26 again; closing brace at the right of both
+r28	formula	2	$\varepsilon_a ((\mathfrak{A} \to a = 0) \& (\overline{\mathfrak{A}} \to a = 1))$	93	clear
+r28	formula	5	$\beta_a \mathfrak{A} a$	80	under the strike-out lines; before it a small blotted-out sign
+r28	struck	5		88	several horizontal lines through it; replaced by r29 below, which a bracket ties to this place
+r28	insert	after 5	~~geschrieben werden~~	75	the same two outlines as at the end of r29, struck with the formula
+r29	formula	1	$\beta(\mathfrak{A})$	92	clear

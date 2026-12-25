@@ -1,0 +1,23 @@
+r01	keep	4		85	loop outline stands after the low small addition; only the addition's place is wrong
+r02	move	1	after r01:13	90	sign stands on the line at the right end, after the long outline of word 13
+r03	move	1-2	after r01:3	92	written small and low between the zb signs and the eins outline
+r06	insert	after 3	$\dots$	92	four dots after "111,"
+r06	keep	4-5		85	framed note at the right margin; line drawn round it, both outlines clear
+r06	insert	after 7	mit den	88	V-shaped sign with a small raised wave at its end, last in the first line of the framed note, cut off by the row frame
+r07	insert	after 4	wenn wir nicht	85	after the comma three small signs (wenn, wir, slanting stroke) in the second line of the framed note, right of the row frame
+r07	insert	after 4	immer	40	fourth sign after the comma: z-like with a cross stroke, at the paper edge; follows "wenn wir nicht"
+r08	move	1	after r09:0	85	bracketed word in the left margin, point of the bracket directed to the start of r09; replaces a struck word at the end of r08
+r08	replace	15-16	neue formen	25	two outlines above the struck word: wave with s-like end, then a descender with n-end; does not look like nur / einen
+r08	replace	17	der	30	small raised loop sign, could be der as well as die
+r08	keep	18-19		75	both outlines there, end of the framed note, no further verb after them
+r09	formula	8	$\overline{\Gamma}$	50	insertion sign: upright stroke with two horizontal bars at the top, refers to page 29; not mathematics
+r09	keep	9-11		92	longhand, on the line right after the insertion sign
+r13	replace	1-3	$111\dots$	88	three single strokes 1 1 1 and three dots, no commas
+r18	keep	3-4		80	noch is clear; after it a small sign and two outlines struck through by one line, then das valid
+r20	delete	3		80	triangle is an insertion sign, same as at the end of r23; no formula
+r20	move	4	after r23:11	90	triangle before the bracket matches the triangle at the end of r23; opens the addition with word 5
+r20	move	5-13	after r23:11	90	same addition, directly after word 4
+r21	move	1-8	after r23:12	90	second line of the same addition, closes the bracket; follows r20 word 13
+r23	keep	8		88	the von sign (alpha-like) is clear, not mit
+r23	delete	12		80	triangle is the insertion sign for the bracketed addition in r20/r21; no formula
+r24	keep	13		85	last sign of the page, nothing after or below it

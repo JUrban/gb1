@@ -1,0 +1,18 @@
+r02	replace	8-9	?	30	only one outline (e + l + e, joined) between the comma and "wir"; it does not look like the sign for "durch" at word 14
+r04	keep	8		80	short slanting stroke directly before "man": the sign for "wie"; "den" would be a flat wave as in r06
+r07	keep	1-2		75	sign for "vor" with raised "dem", then the s-shaped sign with loop for "uns" (same as in r10)
+r08	insert	after 3	?	55	two outlines stand here one above the other: a small one above the line with a trailing dash, tied by a curved line to the place just before the lower one; the reading has only one word
+r08	replace	2	?	20	outline w + rising stroke, not the same as the "bereich" outline of r09
+r10	insert	after 9	schon	45	after the dash for "eine" a separate thick long stroke with lower loop and small cross stroke, before the outline of "spezielle"; no word for it in the reading
+r11	move	1	after r12:1	85	the wavy sign stands on the line of r12, right of "stützen" and before the comma
+r11	replace	1	können,	80	the comma follows this sign
+r12	replace	1	stützen	80	no comma directly after "stützen"; the comma stands after the sign of r11
+r15	move	1-3	after r16:4	88	written above the line; the curved line under it runs down to the gap between "sind" and "zwei"
+r18	keep	4-5		85	longhand name, then one outline, point and closing bracket; nothing more written, no comma
+r21	formula	6	$(a' = \varphi(a))$	96	in brackets after the full stop, clear
+r21	keep	1		85	row begins with the sign for "auf"; no outline between "abbildung" and it
+r22	formula	10	$\varphi$	96	single phi after "funktion"
+r23	formula	4	$\varphi(a)$	96	clear
+r24	formula	6	$\varphi$	96	phi before the comma
+r24	formula	10	$a$	95	single a
+r24	formula	12	$\varphi(a)$	96	clear

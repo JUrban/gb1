@@ -1,0 +1,29 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:39.		
+r01	1:nun 2:kann 3:man 4:hier 5:den 6:¤. 7:schen 8:satz 9:eliminieren, 10:indem 11:man 12:zusieht, 13:wie 14:der 15:beweis 16:dieses		
+r02	1:satzes 2:für 3:das 4:system 5:¤		
+r03	1:verläuft, 2:und 3:wo 4:da 5:der 6:widerspruch 7:zustande 8:kommt. 9:~~auf~~ 10:~~diese~~ 11:~~weise~~ 12:~~erhält~~ 13:~~man~~	words 9-13 taken as struck out; words 1-13 taken as an insertion into r02	
+r04	1:~~folgende~~ 2:~~form~~ 3:es 4:zeigt 5:sich 6:dann, 7:dass 8:diese 9:geschieht, 10:indem 11:die 12:menge 13:aller 14:derjenigen 15:mengen	words 1-2 taken as struck out	'diese geschieht': ending, expected: dies | dieses (A neuter pronoun is needed, referring to how the contradiction arises.)
+r05	1:gebildet 2:wird, 3:die 4:sich 5:nicht 6:als 7:element 8:enthalten. 9:(russellsches 10:paradoxon.)		
+r06	1:¤		
+r07	1:zum 2:zustande 3:kommen 4:dieses 5:widerspruchs 6:genügen 7:folgende 8:voraussetzungen: 9:1. 10:jede 11:gesamtheit 12:von 13:dingen 14:ist 15:wieder 16:ein 17:ding,		
+r08	1:~~die~~ 2:~~dinge,~~ 3:~~welche~~ 4:~~irgend~~ 5:von 6:jede 7:die 8:dinge 9:2. 10:von 11:jedem 12:ding 13:steht 14:eindeutig 15:fest, 16:ob 17:es	words 1-4 taken as struck out	'von jede die dinge': word, expected: verschiedene gesamtheiten sind verschiedene dinge | und zwar verschiedene dinge | ? (Fragment without sense; the argument (and the parallel rule for the clubs) needs that different totalities are different things.)
+r09	1:eine 2:gesamtheit 3:von 4:dingen 5:ist 6:oder 7:nicht. 8:3. 9:~~jedes~~ 10:~~prädikat~~ 11:~~hat~~ 12:~~einen~~ 13:~~umfang,~~ 14:die 15:dinge,	words 9-13 taken as struck out	'die dinge,': missing, expected: bilden die dinge | es bilden die dinge (The third premise has no verb; it may stand here or after "zutrifft".)
+r10	1:dem 2:¤ 3:satz, 4:dass	words 1-4 taken as an insertion into r14	'dem ¤ satz': ending, expected: den | der (The inserted remark on the theorem does not connect; its case is doubtful.)
+r11	1:~~bilden~~ 2:stets 3:eine 4:gesamtheit. 5:die 6:menge 7:der 8:teilmengen	word 1 taken as struck out; words 1-4 taken as an insertion into r12; words 5-8 taken as an insertion into r14	'der teilmengen menge selbst': missing, expected: der teilmengen grösser ist als die menge selbst | der teilmengen mächtiger ist als die menge selbst (The statement of the theorem lacks comparative and verb.)
+r12	1:auf 2:welche 3:irgend 4:ein 5:prädikat 6:zutrifft,		'zutrifft, ^ stets': missing, expected: bilden | sind (The main verb of the third premise is missing.)
+r13	1:menge 2:selbst	words 1-2 taken as an insertion into r14	
+r14	1:so 2:trivial 3:diese 4:sätze 5:scheinen, 6:so 7:führen 8:sie 9:doch 10:zum 11:widerspruch. 12:man 13:kann 14:sich 15:den 16:sachverhalt		'sich ^ dem': order, expected: den sachverhalt ("man kann sich den sachverhalt noch folgendermassen illustrieren" is torn apart by an insertion put in the wrong place.)
+r15	1:noch 2:folgendermassen 3:illustrieren: 4:denken 5:wir 6:uns, 7:es 8:sollte 9:in 10:einem 11:lande 12:eine 13:allgemeine		
+r16	1:vereinsmeierei 2:gesetzlich 3:eingeführt 4:werden 5:, 6:und 7:es 8:würde 9:dazu 10:folgende 11:bestimmung 12:erlassen: 13:jede 14:gesamtheit 15:von		
+r17	1:menschen 2:bildet 3:einen		
+r18	1:verein, 2:zwei 3:verschiedene 4:gesamtheiten 5:bilden 6:verschiedene 7:vereine. 8:jeder 9:verein 10:hat 11:ein 12:und	words 1-12 taken as an insertion into r17	
+r19	1:braucht 2:nicht 3:dem	words 1-3 taken as an insertion into r20	
+r20	1:nur 2:ein 3:ehrenmitglied 4:zu 5:wählen. 6:dieses 7:verein 8:anzugehören, 9:kann 10:ihm 11:aber 12:angehören, 13:ferner		
+r21	1:es 2:ist 3:darauf 4:zu 5:halten, 6:dass 7:nicht 8:zwei 9:verschiedene 10:vereine 11:dasselbe 12:ehrenmitglied 13:haben.		'es ist darauf': order, expected: ist | ist es (After "ferner" the verb must follow; "es" is surplus or "ferner" is an insertion.)
+r22	1:diese 2:bestimmungen 3:scheinen 4:zwar 5:nicht 6:sehr 7:förderlich 8:, 9:aber 10:doch 11:wohl 12:durchführbar. 13:bei 14:näherem 15:zusehen 16:findet 17:man		'förderlich': word, expected: vernünftig | erfreulich | erforderlich (The adjective is a little odd for such regulations.)
+r23	1:aber, 2:dass 3:sie 4:sich 5:gar 6:nicht 7:erfüllen 8:lassen. 9:nämlich 10:betrachten 11:wir 12:denjenigen		
+r24	1:verein, 2:der 3:von 4:allen 5:denjenigen	words 1-5 taken as an insertion into r23	
+r25	1:ehrenmitgliedern, 2:welche 3:nicht 4:demjenigen 5:verein 6:angehören, 7:dessen 8:ehrenmitglied 9:sie 10:sind. 11:dieser 12:verein		'ehrenmitgliedern, welche': missing, expected: gebildet wird (The participle to "von allen denjenigen ehrenmitgliedern" may have stood here.) || 'sie sind. ^ dieser': missing, expected: gebildet wird | gebildet ist (The relative clause "der von allen denjenigen ehrenmitgliedern" has no verb.)
+r26	1:soll 2:doch 3:nun 4:ein 5:ehrenmitglied 6:haben. 7:es 8:fragt 9:sich, 10:ob 11:dieses 12:dem 13:verein 14:angehören 15:kann 16:oder 17:nicht		'angehören kann': word, expected: angehört (The question is whether the member belongs, not whether it can; "kann" may be another word.) || 'oder nicht ^ mitglied': missing, expected: es müsste | dieses müsste | das (A new sentence must begin here, parallel to "und dürfte nicht zu ihm gehören".)
+r27	1:mitglied 2:zu 3:dem 4:verein 5:gehören, 6:wenn 7:es 8:nicht 9:zu 10:ihm 11:gehört, 12:und 13:dürfte 14:nicht 15:zu 16:ihm 17:gehören, 18:wenn 19:es 20:ihm 21:angehört.	words 1-21 taken as an insertion into r26	'mitglied zu dem': word, expected: es müsste | müsste | ehrenmitglied müsste ("mitglied zu dem verein gehören" does not parse; a finite modal verb like "müsste" is needed.)

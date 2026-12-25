@@ -1,0 +1,43 @@
+r00	formula	3	$\&$	88	the sign & after the slanting stroke for word 2
+r00	insert	after 4	$\vee$	90	small v after the comma, below the long arrow line
+r00	delete	13		80	at the row end stands only the page number 77. in its corner arc, no formula
+r01	formula	1	$A \to A \vee B$	93	script letters below the dividing line, right column
+r01	move	2-3	after r00:12	88	written small under the end of the first line for want of room, above the dividing line; continues the sentence after its last word
+r02	formula	1	$A \& B \to A$	95	script letters, clear
+r03	formula	1	$A \& B \to B$	95	left column
+r03	insert	after 1	$B \to A \vee B$	92	right column on the same line; the first B is not finished at the foot, the last B is cut by the frame (seen in r04)
+r04	formula	1	$A \to (B \to A \& B)$	94	left column, second line of the frame
+r04	insert	after 1	$(A \to C) \to ((B \to C) \to (A \vee B \to C))$	90	right column; second opening bracket squeezed in before (B, two closing strokes at the page edge
+r05	insert	after 6	zu	75	separate small looped stroke with a hook at the left before the last long outline, same form as word 2
+r06	move	1	after r05:0	92	stands at the left margin on the line of r05, with a colon, before its first word
+r07	formula	1	$A \to \overline{\overline{A}}$	93	two bars above the second A
+r07	insert	after 1	?	20	very small crossed z-like mark low after the formula; perhaps only a cancelled sign
+r07	formula	3	$\mathfrak{A}$	92	German capital A, different from the script A on the left
+r07	formula	5	$\mathfrak{B}$	90	German capital B
+r07	keep	6		65	one long outline beginning with the er-stroke, with a descending loop in the middle; no form of ab- or be- at its start
+r08	formula	1	$(A \to B) \to (\overline{B} \to \overline{A})$	93	opening bracket lies just outside the frame (seen in r10); bars over B and A
+r08	move	1	after r07:1	80	left column directly under the formula of r07, apart from the sentence in the right column
+r08	formula	3	$\mathfrak{A} \to \mathfrak{B}, \mathfrak{B} \to \mathfrak{A}$	92	German capitals, comma between the two
+r09	keep	1-2		60	two outlines, the second the usual one for formeln; the first is not the outline of richtig in page073 r18
+r10	formula	3	$\mathfrak{U} \to \mathfrak{V}$	75	upper line of two; German capitals, right side in r11; the first letter has a zigzag start unlike the A of r07; V less sure
+r11	formula	1	$\mathfrak{U} \to \mathfrak{W}$	72	lower line, left side in r10; last letter has one more bow than that of the upper line
+r11	formula	4	$\mathfrak{U} \to \mathfrak{V} \& \mathfrak{W}$	75	same letters as in the two lines before
+r18	delete	1		93	only the underlining of word 1 of r17, no writing
+r19	insert	after 0	1)	85	overwritten figure 1 with a double closing bracket at the left; next to it a struck out A(a)
+r19	formula	1	$(a) A a \to A b$	92	after the struck A(a); blot under the arrow
+r20	move	1-3	after r22:7	95	bracket under these words runs down to a caret point behind the last word of r22
+r21	keep	1-2		75	two outlines close together inside the quotation marks
+r21	keep	3-4		90	word 4 stands directly after word 3 on the line and is followed by the full stop of r22; the other such word is in the addition r20
+r22	move	1-7	after r21:4	92	same line further to the right, begins after a full stop; no insertion mark
+r22	keep	6-7		75	two outlines close together, as in r21
+r24	formula	1	$\mathfrak{A}$	88	German capital A above the line
+r24	move	1	after r25:3	88	written above the crossed letter after word 3 of r25, which it replaces
+r25	struck	4		80	small letter crossed by a slanting line and a stroke, replaced by the German A above it
+r24	move	2-4	after r25:8	94	bracket under the words runs down to a line between words 8 and 9 of r25
+r25	formula	1	$\mathfrak{A} \to \mathfrak{B}(a)$	93	German capitals, small Latin a in brackets
+r25	formula	7	$a$	94	longhand a after the word variable
+r26	formula	4	$\mathfrak{A} \to (a) \mathfrak{B}(a)$	93	clear
+r27	formula	3	$A b \to (E a) A a$	93	script A, longhand b and a, Latin E in the bracket
+r28	formula	3	$\mathfrak{B}(a) \to \mathfrak{A}$	93	German capitals
+r28	formula	6	$\mathfrak{A}$	92	German A; a blotted-out sign follows it
+r28	formula	9	$a$	92	longhand a joined closely to the word before

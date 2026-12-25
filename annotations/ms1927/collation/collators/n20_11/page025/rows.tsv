@@ -1,0 +1,21 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:25.		
+r01	1:~~nun~~ 2:~~über~~ 3:~~uns~~ 4:~~ja~~ 5:~~für~~ 6:~~unser~~ 7:~~dieser~~ 8:~~auch~~ 9:~~schon~~ 10:~~die~~	words 1-10 taken as struck out	
+r02	(nothing read)		
+r03	1:und 2:gar 3:die 4:berufung 5:auf 6:die 7:axiomatische 8:geometrie 9:wäre 10:gar 11:zirkelhaft, 12:weil 13:ja 14:deren 15:widerspruch		'und gar': word, expected: und zwar | sogar ("gar" stands twice in the sentence.) || 'wäre gar zirkelhaft': word, expected: geradezu | ganz | ja (Second "gar" in the sentence; another adverb is likely.)
+r04	1:freiheit 2:auf 3:diejenige 4:der 5:arithmetik 6:zurückgeführt 7:werden, 8:und 9:weil 10:wir 11:ja 12:eben 13:durch 14:unsere 15:betrachtung 16:über 17:die 18:axiomatik		'zurückgeführt werden': ending, expected: zurückgeführt wird | zurückgeführt worden ist | zurückgeführt werden muss (Singular subject "widerspruchsfreiheit"; no finite verb agrees.)
+r05	1:hinauskommen 2:sollten.		'sollten': word, expected: wollten | sollen (With "wir" and an own purpose "wollten" is expected.)
+r06	1:~~dass~~ 2:~~es~~ 3:~~keine~~ 4:~~selbstverständlichkeit~~ 5:~~ist,~~ 6:~~wenn~~ 7:~~wir~~ 8:~~uns~~	words 1-8 taken as struck out; words 1-8 taken as an insertion into r07	
+r07	1:wir 2:sehen 3:also, 4:~~die~~ 5:~~folge~~ 6:~~der~~ 7:~~zahlzeichen~~ 8:als	words 4-7 taken as struck out	'also, als': surplus ("als" starts nothing; the "dass" clause follows directly. Perhaps "als ergebnis" was begun.)
+r08	1:dass 2:es 3:eine 4:eigentliche 5:und 6:keineswegs 7:selbstverständliche 8:voraussetzung 9:bedeutet, 10:wenn 11:wir 12:die 13:unbegrenzte		'eigentliche': word, expected: eigene | wesentliche | eigentümliche ("eigentliche voraussetzung" is odd beside "keineswegs selbstverständliche".)
+r09	1:folge 2:der 3:zahlzeichen 4:1, 5:11, 6:.. 7:als 8:eine 9:abgeschlossene 10:gesamtheit 11:behandeln.		
+r10	1:durch 2:diese 3:annahme 4:kommen 5:wir 6:im 7:wesentlichen 8:auf 9:den 10:axiomatischen 11:standpunkt 12:zurück.		
+r11	1:ähnlich 2:wie 3:bei 4:den 5:ganzen 6:zahlen 7:ergeht 8:es 9:uns 10:bei 11:den 12:reellen 13:zahlen. 14:hier 15:scheint 16:sich		
+r12	1:auch 2:von 3:selbst 4:die 5:methode 6:zur 7:elimination 8:der 9:axiomatischen 10:annahmen 11:zu 12:bieten.		
+r13	1:nämlich 2:die 3:reellen 4:zahlen 5:lassen 6:sich 7:ja 8:darstellen 9:durch 10:die 11:normalmengen, 12:und 13:die 14:axiome 15:der 16:reellen		
+r14	1:zahl 2:hatten 3:wir 4:ja 5:so 6:gewonnen, 7:dass 8:wir 9:zunächst 10:direkt 11:die 12:addition 13:und 14:multiplikation 15:für 16:die 17:normalmengen		'zahl hatten': ending, expected: zahlen (The plural "die reellen zahlen" is used in the parallel places.)
+r15	1:definierten 2:und 3:dann 4:fanden, 5:dass 6:für 7:diese 8:operationen 9:die 10:axiome 11:gelten.		
+r16	1:die 2:normalmengen 3:waren 4:bestimmte 5:mengen 6:von 7:zahlenpaaren,		
+r17	1:mit 2:¤ 3:eigenschaften. 4:nehmen 5:wir 6:diese 7:als 8:die 9:reellen 10:zahlen, 11:so 12:brauchen 13:wir 14:also 15:nicht		'mit ¤ eigenschaften': missing, expected: gewissen | bestimmten | den (An adjective or a formula reference must stand here; check whether the sign is a word.)
+r18	1:die 2:axiome. 3:dabei 4:entsteht 5:aber 6:eine 7:ähnliche 8:schwierigkeit 9:wie 10:vorhin.		'zu s. 25': order (Page reference of an inserted note, not running text; the note begins here.)
+r19	1:¤ 2:auf 3:r. 4:¤		'auf r.': surplus (Fragment without sentence, probably a reference mark.)

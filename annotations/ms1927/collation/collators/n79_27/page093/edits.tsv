@@ -1,0 +1,47 @@
+r02	formula	4	$\varepsilon_a \mathfrak{A} a$	92	epsilon with index a, A, a
+r02	formula	10	$\mathfrak{Sol} \mathfrak{A}$	85	Latin "Sol" struck out, "Sol" with German S written above, then A
+r04	formula	2	$\varepsilon_a (\mathfrak{A} a)$	93	with brackets
+r04	struck	6		93	a strike-out line runs through everything after the semicolon (several words and the formula)
+r04	formula	6	$A \varepsilon_a A a$	55	struck; Latin A here, with a small blotted sign under the first A
+r05	formula	3	$\varepsilon_a \mathfrak{A} a$	90	under the strike-out line
+r06	formula	4	$\mathfrak{A} \varepsilon_a \mathfrak{A} a$	92	A, epsilon with index a, A, a
+r07	formula	2	$\mathfrak{A}$	93	single A
+r07	formula	7	$\varepsilon$	92	single epsilon without index
+r07	formula	14	$Sol \mathfrak{A}$	82	S here in the Latin form, not corrected
+r07	keep	1		60	the plain sign for diese, no ending visible
+r08	formula	3	$\varepsilon_a \mathfrak{B} a$	90	epsilon with index a, B, a
+r08	formula	8	$\mathfrak{Sol} \mathfrak{B}$	82	German S written over the Latin one
+r09	formula	4	$\varepsilon_a \mathfrak{A} (a,c)$	85	first version, under the strike-out line
+r09	struck	4		85	line through the formula; the version in r10 written below replaces it
+r09	valid	5		80	the semicolon stands clear to the right of the strike-out line
+r09	formula	7	$c$	80	c with a hook at the top, as in the argument of r10
+r09	replace	8	,	45	a single slanted stroke after c, probably a long comma; "gesetzt" follows directly
+r09	formula	10	$\varepsilon_b \mathfrak{B} b$	88	epsilon with index b, B, b
+r10	formula	1	$\varepsilon_a \mathfrak{A} a,c$	90	no brackets
+r11	formula	3	$\varepsilon_b \mathfrak{B} a,b$	82	first written B(a,b), struck out, and B a,b written above
+r12	formula	2	$\mathfrak{Sol} \mathfrak{A}$	87	German S written over the Latin one
+r12	formula	5	$\mathfrak{A}$	88	single A
+r13	formula	2	$\varepsilon_a (\mathfrak{A} a, \varepsilon_b (\mathfrak{B} a,b))$	90	double closing bracket
+r13	formula	8	$Sol_b \mathfrak{B} (a,b)$	65	struck out; index blotted, closing bracket not visible
+r14	formula	2	$\mathfrak{Sol}_b \mathfrak{B} a,b$	90	index b
+r15	formula	3	$\mathfrak{Sol}_a \mathfrak{A} a, \varepsilon_b (\mathfrak{B} a,b)$	87	index a; a after B blotted
+r16	formula	1	$\mathfrak{Sol}_a \mathfrak{A} (a,c)$	87	index a blotted; c with hook
+r17	formula	2	$\varepsilon_b (\mathfrak{B} a,b) =$	88	blot between B and a; equals sign before the words
+r17	formula	9	$a$	92	single a
+r18	formula	1	$\varepsilon_a \mathfrak{A} (a,c) =$	89	equals sign before the words
+r18	formula	9	$a$	92	single a
+r18	formula	11	$c$	85	c with hook
+r19	formula	3	$\varepsilon$	90	single epsilon
+r19	replace	5	?	60	a shorthand sign, not a formula: small arch with a stroke and foot, between "kann" and "nicht"
+r19	formula	11	$\varepsilon_a (\mathfrak{A} a, \varepsilon_b (\mathfrak{B} a,b))$	89	as in r13
+r19	keep	1-2		55	plain sign for diese, then one corrected outline
+r20	delete	1		75	only a small blacked-out blot at the margin, no legible outline
+r21	formula	7	$\varepsilon$	90	single epsilon
+r22	formula	7	$\varepsilon$	90	single thick epsilon
+r22	keep	3-5		70	signs for uns and das, then one outline; no outline between them and none for a particle
+r23	formula	8	$\varepsilon (\mathfrak{A})$	90	epsilon, A in brackets
+r23	keep	7		60	plain sign for diese
+r25	formula	6	$\mathfrak{B}$	90	single B after a blacked-out outline
+r25	formula	9	$\varepsilon (\mathfrak{A})$	90	epsilon, A in brackets
+r25	formula	11	$\mathfrak{B} \varepsilon$	88	B, epsilon, end of row
+r25	keep	1-2		72	the signs for haben and wir as elsewhere

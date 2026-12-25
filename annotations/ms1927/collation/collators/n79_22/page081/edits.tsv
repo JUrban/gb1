@@ -1,0 +1,49 @@
+r01	formula	2	$\varepsilon_a$	96	epsilon with small a below
+r01	formula	8	$\beta$	96	longhand beta with long descender
+r03	formula	1	$\beta(\mathfrak{A}a)$	93	beta, bracket, German A without crossbar, a
+r03	formula	7	$a$	96	longhand a
+r03	formula	15	$a$	96	longhand a before the comma
+r04	formula	1	$\mathfrak{A}$	94	German A, no crossbar
+r04	formula	8	$a$	96	longhand a
+r04	formula	12	$\mathfrak{A}$	90	German A, partly written over
+r05	formula	1	$\beta((a)\mathfrak{A}a)$	94	as written, double opening bracket
+r05	keep	6-7		85	je, then nach with raised ending, then at once the German A; no outline for a further word
+r05	formula	8	$\mathfrak{A}$	94	German A
+r06	formula	1	$\beta((Ea)\mathfrak{A}a)$	93	as written; the stroke above E is its detached top bar
+r06	formula	8	$\mathfrak{A}$	94	German A
+r06	formula	12	$a$	95	longhand a
+r07	formula	1	$\neq$	95	equality sign with slanting stroke
+r07	formula	4	$\overline{=}$	93	equality sign with a long bar above; brace below points to the end of r09
+r08	replace	1-2	~~? s. 81.~~	50	struck page reference, crossed by long slanting lines: a looped small sign, S., 81.; the und-like sign at the right edge is the first word of r09
+r09	formula	2	$\mathfrak{A}$	94	German A
+r09	formula	4	$\overline{\mathfrak{A}}$	95	German A with bar
+r09	formula	13	$0 \neq 0$	96	as written
+r10	formula	4	$0 \neq 0$	96	as written
+r10	keep	9		75	sign for da joined to the long looped zu stroke; not the sign for aus
+r10	formula	10	$0 = 0$	96	as written
+r10	keep	11		75	outline has no prefix sign before it
+r10	formula	15	$a = a$	96	as written
+r11	keep	1		55	single outline with full stop; same shape as the verb in page082 r04, no separate ending seen
+r11	formula	9	$\mathfrak{A}$	94	German A
+r11	formula	11	$\overline{\mathfrak{A}}$	95	German A with bar
+r12	delete	4		88	the raised sign stands after the first outline of r13, not before it (the two frames overlap)
+r13	insert	after 1	ist	88	raised small sign between the first outline and also; same sign as r12 word 4
+r13	formula	8	$0 \neq 0$	96	as written
+r15	keep	1		85	two closing brackets are on the paper
+r15	formula	5	$S a b$	45	longhand capital with top loop, then a, then b or l; capital could also be T or J
+r15	formula	10	$\varepsilon_a$	96	epsilon with small a below
+r16	insert	after 0	~~zur bedingung ?~~	30	heavily struck line at the right margin above r17: zur, an outline like the one for bedingung in r15, a further outline; below it a struck brace
+r18	delete	1		95	only the underline of the last words of r17
+r19	formula	3	$A \varepsilon_a A a$	94	Latin A with crossbar
+r20	formula	2	$A$	94	Latin A with crossbar
+r21	move	1	after r22:2	88	stands to the right of the two words of r22, on the same line with a common underline
+r22	move	1-2	after r23:4	70	the brace under the words runs to a point at the right end of the second formula of r23
+r23	formula	1	$(Ea) A a \to A \varepsilon_a A a$	94	as written
+r23	formula	4	$A b \to A \varepsilon_a A a$	94	as written, underlined
+r25	formula	8	$\varepsilon_a A a$	94	as written
+r25	formula	15	$A$	94	Latin A with crossbar
+r26	delete	1		95	only the underline of umfang in r25
+r27	formula	7	$(1)$	93	figure 1 in brackets
+r28	formula	1	$(a)(A(a) \rightleftarrows B a) \to (\varepsilon_a A a = \varepsilon_a B a)$	93	two opposed arrows one above the other; equality sign written over
+r29	delete	1		85	only the underline of the formula in r28 and a speck
+r30	keep	3		45	first part is the same outline as auswahl in r17 and r22, not umfang of r25; the second part is heavily written over and not certain

@@ -1,0 +1,54 @@
+r01	formula	3	$(m_k, n_k) < (m_{k'}, n_{k'})$	92	one formula runs to the end of the row; first index k written over
+r01	delete	4		85	second mark is part of the same formula (comma inside the bracket)
+r03	formula	5	$(m_k, n_k)$	93	bracket, m k, comma, n k, bracket
+r03	delete	6-7		88	comma and second mark belong to the one pair (m_k, n_k)
+r03	formula	9	$M$	80	Latin script M (small initial hook, pointed strokes), last stroke blotted; script judged from shape
+r04	formula	6	$M$	82	same script M
+r04	formula	9	$(m, n)$	93	pair without indices
+r04	formula	13	$(m_k, n_k)$	93	pair with index k
+r06	move	1	after r07:4	82	written directly above the crossed-out word that follows "den" in r07, replaces it
+r06	move	2-9	after r07:6	88	underlined addition; its line ends in a caret between word 6 and word 7 of r07
+r08	insert	after 4	reellen zahl $M$	82	three outlines right of the r08 frame, seen in r10_b: same outline as "reellen" on page020 r17, "zahl" as in r09, script M
+r09	formula	7	$a_0$	94	a with index 0
+r10	formula	1	$(a_0) < M$	93	on the line, before the caret of the addition
+r11	formula	4	$M_1$	93	script M, index 1
+r12	formula	1	$(a_0) + M_1 = M$	94	a crossed-out letter stands before it
+r12	formula	4	$a_0 = 0 : M_1 = M$	90	colon between the two equations, closing bracket after it
+r13	formula	4	$M_1 \leqq (1)$	92	less-than sign with two strokes under it
+r13	insert	after 4	wegen	35	small outline of two parts at the start of the underlined addition lower right; word uncertain, belongs in the bracket at the end of r12
+r13	insert	after 4	$(0) + A = A$	78	underlined addition at the right, inside the large closing bracket (belongs to the end of r12); A with initial hook, Latin
+r14	formula	7	$a_1$	90	a_1 written above the crossed-out (a_1)
+r14	formula	10	$(a_1) < (10) M_1$	92	as written, 10 in brackets; semicolon follows
+r14	formula	13	$0$	80	round sign with small tail, like the 0 in r10
+r14	keep	12-13		75	only "bzw." and 0 and the full stop, no outline for a verb
+r15	formula	5	$a_1 < 10$	94	underlined; the crossed-out formula before it is (a_1) < 10
+r16	delete	1		93	only the underline of a_1 < 10 in r15
+r17	formula	1	$10 M_1 = (a_1) + M_2, M_2 \leqq (1)$	91	10 without brackets here; double stroke under the less-than sign
+r17	move	3-5	after r18:10	83	underlined; the line runs right and hooks down behind the dots of the sequence in r18
+r18	formula	10	$a_1, a_2, a_3, \dots$	92	three terms, comma, dots
+r18	keep	6		40	one outline, its end like "ersetzung" on page020 r05; no separate small word before it, beginning not clear
+r19	formula	2	$10 M_n = (a_n) + M_n'$	91	stroke high above index n
+r19	formula	4	$M_n' \leqq (1), a_n < 10$	91	second part underlined
+r20	insert	after 1	$a_0$	93	a with index 0 between the crossed-out word and word 2
+r20	keep	4		82	the open round sign for "noch"
+r21	formula	4	$0$	82	round sign with small tail, as the 0 in r10 and r14
+r22	delete	1		93	frame only cuts r21 and its underline again; the word stands once on the paper
+r23	formula	7	$a_n = 0$	93	a with index n, equals, 0
+r24	formula	1	$2 M_n = (a_n) + M_n'$	93	stroke high above index n
+r24	formula	3	$a_n = 0$	93	clear
+r24	formula	5	$1$	93	figure 1
+r25	formula	1	$2 M_n \leqq (1)$	90	less-than sign with two short strokes under it
+r25	formula	3	$> (1)$	92	clear
+r26	formula	1	$(a_0) + M_1 = M$	93	at the left margin, bracket drawn round its end
+r26	move	1	after r23:9	30	stands at the left margin at the height of r24, before the equation for 2M_n; no clear mark
+r27	move	1	after r28:5	85	written above the line directly over the slanting stroke after the colon
+r28	keep	6-7		70	between the two words only a small crossed-out sign
+r28	formula	10	$m, n$	92	clear
+r28	delete	11		88	only one formula m, n here
+r29	move	1-5	after r31:10	75	bracket under the addition runs to a point behind the last word of r31
+r30	replace	1	0,	65	comma visible between 0 and 1, no word
+r31	insert	after 0	2)	92	"2)" at the left margin, with a blotted sign after it
+r31	keep	1-2		72	two outlines side by side, no sign between
+r31	formula	3	$f(k), g(k)$	88	f written over another letter
+r31	formula	6	$m, n$	93	clear
+r31	keep	7-9		78	outlines stand in this order after the full stop

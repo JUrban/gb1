@@ -1,0 +1,20 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:die 2:menge 3:¤ 4:zukommt. 5:dann 6:ist 7:¤ 8:mindestens 9:so 10:gross 11:wie 12:jede		'die menge': ending, expected: der (Dative is needed with "zukommt"; either this article or the one before the page break is surplus.)
+r01	1:der 2:repräsentierten 3:anzahlen, 4:da 5:es 6:aber 7:zu 8:jeder 9:von 10:diesen 11:eine 12:grössere 13:gibt, 14:so 15:ist 16:¤ 17:grösser 18:als		
+r02	1:jede 2:der 3:repräsentierten 4:anzahlen, 5:also 6:verschieden 7:von 8:allen 9:diesen. 10:damit 11:haben 12:wir 13:offenbar 14:einen 15:widerspruch.		
+r03	1:(wollten 2:wir	words 1-2 taken as an insertion into r04	
+r04	1:die 2:analogie 3:zu 4:dem 5:fregeschen 6:verfahren 7:noch 8:enger 9:haben 10:und 11:statt 12:des 13:satzes 14:von 15:der		'noch enger haben': word, expected: halten | machen | gestalten ("haben" occurs twice in the sentence and is odd with "enger".)
+r05	1:menge 2:aller 3:teilmengen 4:einen 5:dem 6:fregeschen 7:analogen 8:satz 9:haben, 10:so 11:müssten 12:wir 13:die 14:theorie 15:der		
+r06	1:ordnungszahlen 2:betrachten. 3:dort 4:ergibt 5:sich 6:auch 7:der 8:widerspruch 9:bei 10:der 11:bildung 12:der 13:menge 14:aller 15:ordnungszahlen		'auch der widerspruch': word, expected: dann | auch ein | uns (The filler word is slightly weak here; small signs are easily confused.)
+r07	1:burali- 2:forti 3:.)		'burali- forti': missing, expected: von burali-forti | (burali-forti) (The name hangs loosely on the sentence; a "von" or a bracket may be lost.)
+r08	1:~~wenn~~ 2:~~nun~~ 3:~~bereits~~ 4:~~die~~ 5:~~gesamtheit~~ 6:~~aller~~ 7:~~anzahlbestimmungen~~ 8:~~auf~~ 9:~~einen~~ 10:~~widerspruch~~	words 1-10 taken as struck out	
+r09	1:was 2:wir 3:hier 4:gemacht 5:haben, 6:ist 7:nichts 8:anderes 9:als 10:die 11:konsequente 12:verallgemeinerung 13:derjenigen 14:beweismethode		
+r10	1:durch 2:die 3:frege 4:die 5:unendlichkeit 6:der 7:zahlenreihe 8:beweisen 9:will. 10:dieser 11:beweis 12:kann 13:also 14:nicht		
+r11	1:anerkannt 2:werden.		
+r12	1:ebenso 2:wird 3:aber 4:auch 5:die 6:beweisführung 7:von 8:dedekind 9:hinfällig. 10:denn 11:wenn 12:schon 13:die 14:gesamtheit 15:aller 16:anzahlbestimmungen		'anzahlbestimmungen': word, expected: anzahlen (Everywhere else the totality is that of "aller anzahlen".)
+r13	1:auf 2:einen 3:widerspruch 4:führt, 5:um 6:wie 7:viel 8:mehr 9:die 10:gesamtheit 11:aller 12:denkobjekte. 13:in 14:der 15:tat 16:brauchen 17:wir 18:auf 19:diese		
+r14	1:nur 2:den 3:kantorschen 4:satz 5:anzuwenden, 6:dann 7:ergibt 8:sich 9:folgendes:		
+r15	1:ist 2:¤ 3:die 4:gesamtheit 5:aller 6:denkobjekte, 7:¤ 8:die 9:gesamtheit 10:aller 11:teilmengen 12:von 13:¤ 14:, 15:so 16:ist		
+r16	1:einerseits 2:¤ 3:eine 4:teilmenge 5:von 6:¤, 7:weil 8:ja 9:jede 10:teilmenge 11:von 12:¤ 13:selbst 14:ein 15:denkobjekt 16:ist,		
+r17	1:andererseits 2:hat 3:¤ 4:nach 5:dem 6:¤ 7:satz 8:grössere 9:mächtigkeit 10:als 11:¤ 12:kann 13:also 14:nicht 15:mit 16:einer 17:teilmenge 18:von		
+r18	1:¤ 2:gleichzählig 3:sein. 4:¤ 5:wäre 6:also 7:sich 8:selbst 9:nicht 10:gleichzählig.		
