@@ -108,7 +108,8 @@ class Ask:
         self.cache = cache
         self.calls = []
 
-    def __call__(self, *, system, prompt, images, schema, max_tokens, tag):
+    def body(self, *, system, prompt, images, schema, max_tokens, tag):
+        """Format without inference, for context checks and offline request verification."""
         content = [image_part(img) for img in images] + [{"type": "text", "text": prompt}]
         request = {
             "model": self.server.model, "temperature": 0.0, "seed": 4441,
@@ -124,7 +125,11 @@ class Ask:
             request.update(reasoning_effort="low", reasoning_budget_tokens=budget,
                            chat_template_kwargs={"enable_thinking": True},
                            max_tokens=max_tokens + budget)
-        body = encoded(request)
+        return encoded(request)
+
+    def __call__(self, *, system, prompt, images, schema, max_tokens, tag):
+        body = self.body(system=system, prompt=prompt, images=images, schema=schema,
+                         max_tokens=max_tokens, tag=tag)
         digest = hashlib.sha256(body).hexdigest()
         path = self.cache / (digest + ".json")
         if path.exists():
