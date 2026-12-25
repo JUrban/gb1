@@ -1,0 +1,40 @@
+{
+  "12": [
+    [12,190,"large","crossed upper paragraph"],
+    [246,288,"large","long cancellation"],
+    [379,460,"uncertain","right-hand corner or underline"],
+    [548,648,"large","replacement and cancelled line near centre"],
+    [710,762,"small","left two groups"],
+    [789,840,"uncertain","partial frame at bottom"]
+  ],
+  "14": [
+    [80,490,"large","crossed paragraph, too tall for one crop"],
+    [405,600,"large","enclosed aside and arrow to next item"],
+    [698,840,"large","cancelled lines over smaller framed writing"]
+  ],
+  "15": [
+    [394,480,"small","left pair"],
+    [536,610,"small","under separator"],
+    [767,840,"uncertain","bottom addition or next line"]
+  ],
+  "16": [
+    [135,220,"large","overwriting above cancelled part"],
+    [227,294,"large","inserted writing between lines at left"],
+    [390,440,"small","left cancellations"],
+    [754,834,"small","dark cancelled group near foot"]
+  ],
+  "78": [
+    [0,130,"large","two smaller lines in top right area, separated by a curve"]
+  ],
+  "91": [
+    [230,288,"small","one left"],
+    [370,430,"small","left at line start"],
+    [595,650,"small","two at left"],
+    [773,836,"uncertain","small mark near foot"]
+  ],
+  "104": [
+    [435,485,"small","mid-line"],
+    [650,732,"small","far right then left on next line"],
+    [338,449,"uncertain","addition at right or underline"]
+  ]
+}
