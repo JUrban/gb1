@@ -82,5 +82,11 @@
     "model": "intersection of two Qwen4 orders",
     "protocol": "same text in both presentations or keep first",
     "inference": false
+  },
+  "visibility-analysis": {
+    "model": "displayed options in frozen text prompts",
+    "protocol": "compare strict replies with displayed and full candidates",
+    "inference": false,
+    "supersedes": "q4-visible"
   }
 }

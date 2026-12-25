@@ -73,3 +73,15 @@ inference pass. Count a shared reply once when measuring cost or
 independent support. Neither output is a revision of Astra's text.
 The per-row status distinguishes fallback and context from a validated
 decision. All registry rows describe procedures, including queued jobs.
+
+### Corrected analysis attribution
+
+Use **`q4-visible-v2`** for the [displayed-option check](visibility.md).
+I mistakenly assigned `q4-visible` the profile for expected word edit
+distance. The visibility program compares membership and computes
+edit counts directly, without softmax weighting or fresh inference.
+The new identity has `supersedes` set to the old run ID. The original
+receipts remain in the audit history. Both point to exactly the same
+inputs and output bytes. For any table of experiments omit the
+superseded ID. The actual model responses remain attributed to
+`q4-b2048`, `q4-near` and `q4-far`.
