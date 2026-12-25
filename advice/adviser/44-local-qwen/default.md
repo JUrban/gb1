@@ -61,3 +61,18 @@ sha256sum "$OMIT/frozen.json" > "$OMIT/answers.sha256"
 python -B "$D/no_default.py" replay --packet "$PACKET" --out "$OMIT"
 sha256sum --quiet -c "$OMIT/answers.sha256"
 ```
+
+## Score after replay
+
+[Paired counts](no_default_eval.py) · [Synthetic cases](test_no_default_eval.py)
+
+A change means a different delivered string after the original
+spacing rule. Keep unscored targets in the movement counts.
+Non-target rows contribute to the overall word error totals only.
+Count tokens from all attempts, including failures.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_no_default_eval test_no_default test_stretch_eval)
+python -B "$D/no_default_eval.py" --data "$DATA" --packet "$PACKET" --prior "$OUT" \
+    --out "$OMIT" > "$OMIT/counts.json"
+```

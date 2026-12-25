@@ -37,7 +37,7 @@ def account(p, row, options, chosen):
                 first_switch=first != candidate, changed=offered[rank] != candidate, new=candidate not in offered)
 
 
-def comparison(rows, base, pages=None):
+def comparison(rows, base, pages=None, *, target="stretch"):
     before, after, weights = {}, {}, Counter()
     for r in rows:
         if not r["tokens"]:
@@ -45,7 +45,7 @@ def comparison(rows, base, pages=None):
         k = r["address"]
         require(k not in before, "Duplicate row")
         before[k] = r["costs"][base]
-        after[k] = r["costs"]["stretch"]
+        after[k] = r["costs"][target]
         weights[k[0]] += r["tokens"]
     result = dict(compare(before, after), rows=len(before), tokens=weights.total(),
                   before=sum(before.values()), errors=sum(after.values()))

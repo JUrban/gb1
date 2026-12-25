@@ -1,5 +1,7 @@
 # Local Qwen4 reader
 
+[Default instruction](default.md) · Test one sentence while keeping all nine options, labels and positions fixed.
+
 [Nine alternatives](beam-diversity.md#result-on-the-25-development-pages) · Wider word coverage still cost two errors in the best available complete lines. Keep the existing ranking.
 
 [What the short reader can reach](segments.md#results-on-1093-development-words) · 82 more word errors are avoidable within the displayed list. Access to the full beam could remove another 18.
