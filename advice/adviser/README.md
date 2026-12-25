@@ -97,6 +97,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Does the real next page help?](44-local-qwen/next.md) On 545 words the recogniser had 201 errors, Qwen with a real continuation 188, and with a distant one 184. Only one of six passages favoured the real continuation.
 
+[What could a perfect reader borrow?](46-continuations/README.md) On the public subset of the continuation trial the next leaf could save two of 201 edits. One rewards a doubtful *der* on 3.05. The ink favours *den*. On 108.12 a later explanation supplies *Paare* twice and a way to check it. A CPU replay for the original full inputs is ready.
+
 [Searching for lookalikes](45-retrieval/README.md) raised false accepts from 8 to 45 on 144 missing-answer probes with a CPU matcher. Adjusting for resemblance to 756 other words helped, with low coverage. [A paired GPU check](45-retrieval/README.md#for-the-gpu-worker) is ready. Its first step compares the public reconstruction to the private gallery used through [a1b9eb1](https://github.com/JUrban/gb1/commit/a1b9eb1).
 
 [Final strokes on unfamiliar spelling pairs](41-endings/README.md) distinguish final s on 33 of 37 pairs above chance. Yet a perfect s correction could save only one of 313 remaining word errors. For n the limit is 32.

@@ -61,7 +61,12 @@
       4,
       1,
       0
-    ]
+    ],
+    "exposure": {
+      "rows_offered": 94,
+      "row_spelling_pairs": 3567,
+      "saved_with_four_or_more_letters": 5
+    }
   },
   "next_on_page": {
     "total": 5,
@@ -80,6 +85,11 @@
       "ties": 1,
       "rows_changed": 5,
       "saved": -4
+    },
+    "exposure": {
+      "rows_offered": 75,
+      "row_spelling_pairs": 1406,
+      "saved_with_four_or_more_letters": 4
     }
   },
   "physical": {
@@ -116,6 +126,11 @@
           0,
           0
         ]
+      },
+      "exposure": {
+        "rows_offered": 67,
+        "row_spelling_pairs": 589,
+        "saved_with_four_or_more_letters": 0
       },
       "targets_empty": [
         26,
@@ -167,6 +182,11 @@
           0,
           0
         ]
+      },
+      "exposure": {
+        "rows_offered": 39,
+        "row_spelling_pairs": 434,
+        "saved_with_four_or_more_letters": 0
       },
       "targets_empty": [
         4,
@@ -257,6 +277,11 @@
           0
         ]
       },
+      "exposure": {
+        "rows_offered": 87,
+        "row_spelling_pairs": 1384,
+        "saved_with_four_or_more_letters": 0
+      },
       "targets_empty": [
         108,
         114,
@@ -304,6 +329,11 @@
           0,
           0
         ]
+      },
+      "exposure": {
+        "rows_offered": 67,
+        "row_spelling_pairs": 1366,
+        "saved_with_four_or_more_letters": 0
       },
       "targets_empty": [
         55,
@@ -391,6 +421,11 @@
           0
         ]
       },
+      "exposure": {
+        "rows_offered": 67,
+        "row_spelling_pairs": 692,
+        "saved_with_four_or_more_letters": 0
+      },
       "targets_empty": [
         26,
         104,
@@ -433,6 +468,11 @@
           0,
           0
         ]
+      },
+      "exposure": {
+        "rows_offered": 39,
+        "row_spelling_pairs": 447,
+        "saved_with_four_or_more_letters": 0
       },
       "targets_empty": [
         4,

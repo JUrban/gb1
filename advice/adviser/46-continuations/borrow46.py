@@ -159,12 +159,14 @@ def public(rows, physical=True, field="first"):
     }
 
 
-def private(rows, data):
+def private(rows, data, frozen=None):
     # The same allowlist and provenance gate as the local reader.
     check_design()
     blocks = {}
     pages = {}
-    for p, lines, _ in records(data):
+    hashes = {}
+    for p, lines, digest in records(data):
+        hashes[str(p)] = digest
         by_index = {r["line"]: r for r in lines}
         keys = {
             i
@@ -183,6 +185,10 @@ def private(rows, data):
         pages[p] = words(" ".join(row.get("lm_text") or "" for row in lines))
     if set(blocks) != set(SOURCES):
         raise ValueError("private pages missing")
+    if frozen is not None and hashes != json.loads(
+        (frozen / "sources.json").read_bytes()
+    ):
+        raise ValueError("recogniser hashes differ from the original trial")
     return blocks, pages
 
 
@@ -219,6 +225,17 @@ def breakdown(values):
     return {"total": sum(values), "by_run": [sum(d[p] for p in run) for run in RUNS]}
 
 
+def exposure(rows, blocks):
+    """Post hoc. A spelling counts at most once per recipient row."""
+    novel = [bank - words(row.first) for row, bank in zip(rows, blocks, strict=True)]
+    long_only = [{w for w in bank if len(w) >= 4} for bank in novel]
+    return {
+        "rows_offered": sum(bool(x) for x in novel),
+        "row_spelling_pairs": sum(map(len, novel)),
+        "saved_with_four_or_more_letters": sum(gains(rows, long_only)),
+    }
+
+
 def evaluate(targets, blocks, own, apply_rule=True):
     report = {}
     paired = {}
@@ -239,6 +256,7 @@ def evaluate(targets, blocks, own, apply_rule=True):
             ]
         }
         report[arm] = {name: breakdown(g) for name, g in paired[arm].items()}
+        report[arm]["exposure"] = exposure(targets, use)
         report[arm]["targets_empty"] = [
             p for p in TARGETS if not blocks[source(arm, p)]
         ]
@@ -251,7 +269,7 @@ def evaluate(targets, blocks, own, apply_rule=True):
     return report
 
 
-def run(data=None):
+def run(data=None, frozen=None):
     bank = archive()
     targets = [r for p in TARGETS for r in bank[p]]
     stats = [
@@ -268,16 +286,20 @@ def run(data=None):
         "targets": list(TARGETS),
         "runs": RUNS,
         "rows_tokens_errors": stats,
-        "other_on_page": breakdown(gains(targets, same)),
+        "other_on_page": dict(
+            **breakdown(gains(targets, same)), exposure=exposure(targets, same)
+        ),
         "next_on_page": dict(
-            **breakdown(gains(targets, ahead)), rule=rule(targets, ahead)
+            **breakdown(gains(targets, ahead)),
+            rule=rule(targets, ahead),
+            exposure=exposure(targets, ahead),
         ),
         "physical": evaluate(targets, public(bank), own),
         "available": evaluate(targets, public(bank, False), own),
         "reference": evaluate(targets, public(bank, field="ref"), own, False),
     }
     if data is not None:
-        blocks, initial = private(bank, data)
+        blocks, initial = private(bank, data, frozen)
         report["actual"] = evaluate(targets, blocks, initial)
     return report
 
@@ -289,4 +311,12 @@ if __name__ == "__main__":
         type=Path,
         help="Optional original data directory containing cv/a1_lmb",
     )
-    print(json.dumps(run(parser.parse_args().data), indent=2))
+    parser.add_argument(
+        "--next",
+        type=Path,
+        help="Verify raw hashes against kit 44 sources.json in this directory",
+    )
+    args = parser.parse_args()
+    if args.next is not None and args.data is None:
+        parser.error("--next requires --data")
+    print(json.dumps(run(args.data, args.next), indent=2))
