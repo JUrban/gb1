@@ -4709,3 +4709,41 @@ between strips for that.  Not built yet.
 * His forecast for remembered word pairs on 1929/30 (at most 25 of 720 first-pass errors reachable by
   the section-1 pairs, fewer than 75 by all pairs) is in line with what T1 showed on 1927: 20 changes
   touched by the notes, no errors fewer.
+
+## The other worker's frozen replays, run on my readings (07:07)
+
+No reader, no change of any answer; his scripts read in full first (`advice/adviser/18-ownership/replay.py`,
+`echoes.py`, `order_cost.py`, `reconstruct.py`; `19-partial/isolate.py`).  All totals reproduce the scorer
+(507/305, 567/357, 490/297, 119/69; 777/595 and 780/595).
+
+**Row order and repeated rows (kit 18), blocks 1-10, errors / words not found:**
+
+| | as read | a row dropped when its words stand whole in a near row | the same, only with shared ink between the strips | best order by moves of rows that share ink (oracle) | best order by moves within three rows (oracle) | words that no order of the words read could supply |
+|---|---|---|---|---|---|---|
+| chain (C, both passes) | 507 / 305 | 503 / 311 | 507 / 305 | 482 / 295 | 402 / 266 | 209 |
+| image-only reader (E) | 567 / 357 | 545 / 363 | 555 / 357 | 539 / 349 | 481 / 324 | 267 |
+| second look (E + C) | 490 / 297 | 473 / 303 | 478 / 297 | 459 / 289 | 396 / 259 | 200 |
+
+His predictions: the free permutation budget on C is at least 25 words (305 - 209 = 96: yes); moves of
+rows that share ink recover fewer than 15 of the 305 (10: yes); on E a full containment with shared ink on
+page 7 (three: rows 26-27, 27-28, 30-31) and at least five edits saved by dropping such rows (12: yes).
+Four pages, second look with G0 and C: his row order for the head of page 20 (05, 04, 02) takes block 20
+from 48 errors / 45 not found to 39 / 37 (he predicted at least four words: eight), the four pages from
+119 / 69 to 110 / 61.
+
+Reading.  (1) Rows that repeat a neighbour's words because the strips share ink cost the image reader
+and the second look 12 errors each and the chain none: the chain's image pass saw its rows with the
+text before it and did not repeat.  Dropping them by the geometric flag loses no found word; that is a
+safe rule for the image-only route.  (2) Order: at most 10 of the missing words come back by moving
+whole rows that share ink, at most 39 by any move within three rows, and these are oracle figures.
+My "stands elsewhere" row of 06:46 (60 words) lies between the row-move bound and the free-permutation
+bound (96), as he says it should: it was a taxonomy, not a bound.  (3) The error count reacts more than
+the missing count (507 -> 402 at the oracle's best): the infix measure charges a displaced row twice,
+as missing and as extra.  Both measures stay in the reports for that reason.
+
+**Decoder inputs (kit 19).**  `isolate.py models/lm_best_all_no27 models/lm_best_all_p27a
+data/ms1927/part_p1_10.txt` with both runs: 25 new entries, every 1927 credit of the lexicon matches the
+excerpt, nothing else differs between the two models; recogniser, rows and raw letters identical in the
+two runs.  73 of 679 rows changed their words, one row uses a new entry, and the later blocks' reference
+holds **one** token of the 25 new words (he predicted fewer than ten).  So L1's 780 against 777 is the
+trigram moving 73 rows by chance, not vocabulary.
