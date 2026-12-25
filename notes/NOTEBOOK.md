@@ -6991,3 +6991,11 @@ text (block 73: after line 5 of 19, and line 6 has no word; 81: after line 2 of 
 line end with 8.3, 9.1, 9.1, 2.5 and 4.3 %; all five by chance 7e-7.  The cuts are where the editors'
 text breaks.  Not done, and theirs to ask for again if they want it: an excerpt map fixed in image and
 row addresses before any reading.
+
+## One file with the running text of the 92 pages (14:43; free)
+
+`scripts/ms1927/running_text.py edition/ms1927` -> `edition/ms1927/text.md`: the last section of every
+page file in the order of the page list (the writer's order), under a heading with the writer's page
+number and a link to the page file; 92 pages, about 16,600 tokens, the folder's note on top.  Nothing is
+read again or changed.  Not in it: links between the two runs (page 31 holds an insertion for page 21,
+which is not in the folder), and the pages 1 to 16, 20, 21, which have a transcription.

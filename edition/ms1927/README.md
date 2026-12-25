@@ -5,6 +5,9 @@ chain of `reports/pipeline.md`: everything from the page the writer numbered 17 
 (page 108), except pages 20 and 21.  **These are machine readings.  Nobody has checked them against the
 manuscript.**  They are here so that they can be read, checked and corrected.
 
+**To read the text through:** [`text.md`](text.md) has the running text of all 92 pages in the writer's
+order in one file (`scripts/ms1927/running_text.py`; the same text as at the end of each page file).
+
 None of these pages has a full transcription.  Ten of them carry a transcribed passage (marked in the
 table); those passages were kept away from everything that reads the photographs and were used once, after
 the run, to measure it.  The writer's pages 1 to 16, 20 and 21 have a transcription and were read earlier
