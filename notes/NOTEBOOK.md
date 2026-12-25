@@ -6706,3 +6706,39 @@ supported; `reports/hertz_checks.md` 2g has the table.  What I take from it: my 
 "probable" was wrong twice where a judge with labelled examples of every candidate looked at single
 strokes (spur or rounded foot; leg or no leg).  A reader without labelled examples of the alternatives
 ranks by overall likeness; that is weaker evidence than I had treated it as.
+
+## N79, layout step done; text readers started (14:06)
+
+Eighteen Opus readers in two waves (13:56 and 14:00; the last back at 14:04): **1,962,334 tokens, 27.3k a
+page** (noon: 29.8k), 21 to 36 tool calls each, every tool log clean (reads inside the own folder only;
+`S/la/logcheck.py`).  72 answer files, all valid.  Token counts are taken from the readers' transcripts
+with `S/n79/usage.py`, which gives the figure of the completion notice to the token (checked on three).
+
+Over the 72 pages: 112 rows struck whole, 79 partly, 192 places with struck ink the reading has no word
+for, 67 insertions, 157 pieces of another row's line, 176 entries set apart, 12 headings, 7 entries
+unsure (not applied), 6 marks, 7 continuations, 3 pages with an order of their own.
+
+* **The page numbers the readers read off the sheets are those of my mapping for all 72 pages**, the
+  ten leaves included (52, 57, 60, 73, 76, 81, 84, 92, 101, 105).  The mapping was made by eye on the
+  24th; the readers did not have it.  No number occurs on two pages.
+* **Links between pages, four of them, each found from both ends**: page 45 (image 47) has a mark
+  calling for text from page 47, and pages 47 and 48 (images 51, 52) carry a block "zu S. 45" (rows
+  17-21 and 2-7; different readers at the two ends); page 46 (image 50) calls for text from page 51,
+  and page 51 rows 28-32 with page 52 rows 0-4 are that block (different readers); page 54 calls for
+  page 55, whose lower half (rows 11-27) belongs to it; page 59 calls for page 60 (rows 15, 18).
+  `passes text` shows 36 rows on another page than their own and changes the order at 74 places.
+  The four rows of the leaf (page 52) that continue the block for page 46 were not moved (the reader
+  entered them as "probable" without a mark of their own); they stay on their page.
+* **Cancelled passages**: page 45 rows 13-22 under a large X; page 60 rows 19-26; page 65 rows 1-12
+  (the text of page 64 goes on at page 65, row 13, by a sign that stands at both places); pages 94
+  and 95, one passage of 24 rows under two X, with a line across the fold to where the text goes on.
+* What the readers could not express (their words, in the reports): frames that cut across two columns
+  (pages 75-77, 92, 98, 99, 103), frames that repeat ink already read elsewhere, and struck lines for
+  which the row finder made no frame.
+
+Text stage: `passes text` made 1,771 rows in the writer's order (instruction file byte for byte this
+morning's); seven Opus readers, ten or eleven pages each (232 to 293 rows), launched 14:06.
+**Cost so far and to come.**  The text files are 1.04 MB against 0.34 MB at noon, and the image stage
+has 24 readers where noon had 7: the run will come to about 7.3M tokens, above the 6.2 to 6.8M of the
+plan (my estimate went by the words of the first reading; the later pages have many rows of formulas
+with few words, and a reader's cost goes more by rows and pages than by words).
