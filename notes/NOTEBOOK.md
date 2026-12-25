@@ -5699,3 +5699,29 @@ model between two layout records, the recogniser's confident rows as labels, now
 on the readers).  The information that corrects a first reading is in the readers; a check on the
 readers' new words has to come from something that sees the ink independently of this recogniser: a
 second reader who has not seen the proposal, or outlines put together from known parts.
+
+## What does separate right from wrong: a second reader who saw neither the proposal nor the recogniser (10:13)
+
+Free check on data that exist (scratch script `agree_E2.py`, evaluator).  Pages 1-11 have, besides the
+chain, arm E: an image-only reading with the 1929/30 gallery, made without the recogniser and before
+any text pass (25.7 % word errors on blocks 1-10 by itself; the chain 23.0 %).  For every final word of
+the chain with five or more letters: does arm E have the same word in the same row?
+
+| final words of the chain, 5+ letters | arm E has it: words, right | arm E has not: words, right |
+|---|---|---|
+| known to the recogniser | 593, 91.1 % | 44, 50.0 % |
+| new to it | 373, 84.5 % | 83, 47.0 % |
+| changed by the text reader, new | 145, 78.6 % | 40, 45.0 % |
+| changed by the image reader, new | 38, 78.9 % | 9, 33.3 % |
+| kept from the first reading, new | 190, 90.0 % | 34, 52.9 % |
+
+Where the two readings differ, the chain's word is right half the time, whatever its category; where
+they agree, 85 to 91 %.  The 127 words on which they differ are 12 % of these words and hold 66 of the
+177 wrong ones.  So the check that the recogniser's frames cannot give (entry before this one) an
+independent reader does give.  It is dear as a general step (an image-only reading is about 80k reader
+tokens a page), and its use as a second witness inside the reading was measured at 06:41 (22.2 %
+against the chain's 23.0 % on the same blocks).  What is new here is its value for **confidence**: a
+page that has both readings can mark one word in eight as "the readers differ", and that mark is
+worth more than any category the chain assigns by itself.  For the pages that have both (1-11 of
+1927, and the 1929/30 pages read by eye) this can go into the edition's calibration at no cost; noted
+as a candidate, not built.
