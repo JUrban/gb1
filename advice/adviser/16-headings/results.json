@@ -1,0 +1,2018 @@
+{
+  "cases": {
+    "D01": {
+      "label": "distributiven",
+      "nearest": [
+        [
+          "8.25.3",
+          "disjunktiven",
+          0.9303
+        ],
+        [
+          "13.13.1",
+          "identische",
+          0.8777
+        ],
+        [
+          "94.6.5",
+          "identisch",
+          0.8768
+        ],
+        [
+          "90.25.6",
+          "empirisch",
+          0.8689
+        ],
+        [
+          "9.18.0",
+          "identische",
+          0.8679
+        ]
+      ],
+      "other_page_examples": 0,
+      "query": "42.8.9",
+      "spelling_rank": null,
+      "within": [
+        "D18",
+        "D06",
+        "D19"
+      ],
+      "y": [
+        [
+          0.625,
+          0.463
+        ],
+        [
+          0.794,
+          0.279
+        ],
+        [
+          0.647,
+          0.206
+        ]
+      ]
+    },
+    "D02": {
+      "candidates": {
+        "disjunktiven": [
+          3,
+          [
+            "10.10.5",
+            "disjunktiven",
+            0.9451
+          ]
+        ],
+        "distributiven": [
+          563,
+          [
+            "42.8.9",
+            "distributiven",
+            0.7206
+          ]
+        ],
+        "konjunktiven": [
+          4,
+          [
+            "10.14.5",
+            "konjunktiven",
+            0.9405
+          ]
+        ]
+      },
+      "label": "disjunktiven",
+      "nearest": [
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.9647
+        ],
+        [
+          "11.2.4",
+          "disjunktive",
+          0.9607
+        ],
+        [
+          "15.11.3",
+          "disjunktive",
+          0.9493
+        ],
+        [
+          "10.10.5",
+          "disjunktiven",
+          0.9451
+        ],
+        [
+          "9.15.1",
+          "disjunktive",
+          0.9443
+        ]
+      ],
+      "other_page_examples": 3,
+      "query": "8.26.3",
+      "spelling_rank": 3,
+      "within": [
+        "D03",
+        "D20",
+        "D19"
+      ],
+      "y": [
+        [
+          0.447,
+          0.165
+        ],
+        [
+          0.563,
+          0.485
+        ],
+        [
+          0.689,
+          0.505
+        ]
+      ]
+    },
+    "D03": {
+      "label": "disjunktiver",
+      "nearest": [
+        [
+          "15.11.3",
+          "disjunktive",
+          0.9784
+        ],
+        [
+          "11.2.4",
+          "disjunktive",
+          0.9694
+        ],
+        [
+          "30.8.9",
+          "konjunktive",
+          0.9649
+        ],
+        [
+          "8.26.3",
+          "disjunktiven",
+          0.9647
+        ],
+        [
+          "8.20.3",
+          "disjunktiver",
+          0.9632
+        ]
+      ],
+      "other_page_examples": 1,
+      "query": "14.18.2",
+      "spelling_rank": 4,
+      "within": [
+        "D19",
+        "D20",
+        "D14"
+      ],
+      "y": [
+        [
+          0.454,
+          0.223
+        ],
+        [
+          0.588,
+          0.143
+        ],
+        [
+          0.672,
+          0.45
+        ]
+      ]
+    },
+    "D04": {
+      "label": "konjunktiven",
+      "nearest": [
+        [
+          "30.8.9",
+          "konjunktive",
+          0.9548
+        ],
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.9459
+        ],
+        [
+          "101.5.3",
+          "konjunktive",
+          0.9427
+        ],
+        [
+          "11.2.4",
+          "disjunktive",
+          0.9427
+        ],
+        [
+          "8.20.3",
+          "disjunktiver",
+          0.9424
+        ]
+      ],
+      "other_page_examples": 2,
+      "query": "10.14.5",
+      "spelling_rank": 5,
+      "within": [
+        "D14",
+        "D03",
+        "D20"
+      ],
+      "y": [
+        [
+          0.336,
+          0.189
+        ],
+        [
+          0.533,
+          0.18
+        ],
+        [
+          0.672,
+          0.504
+        ]
+      ]
+    },
+    "D05": {
+      "label": "disjunktiven",
+      "nearest": [
+        [
+          "11.2.4",
+          "disjunktive",
+          0.9798
+        ],
+        [
+          "8.20.3",
+          "disjunktiver",
+          0.9712
+        ],
+        [
+          "15.11.3",
+          "disjunktive",
+          0.9612
+        ],
+        [
+          "30.8.9",
+          "konjunktive",
+          0.9606
+        ],
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.955
+        ]
+      ],
+      "other_page_examples": 3,
+      "query": "10.10.5",
+      "spelling_rank": 4,
+      "within": [
+        "D20",
+        "D16",
+        "D19"
+      ],
+      "y": [
+        [
+          0.398,
+          0.194
+        ],
+        [
+          0.565,
+          0.463
+        ],
+        [
+          0.63,
+          0.472
+        ]
+      ]
+    },
+    "D06": {
+      "label": "disjunktiven",
+      "nearest": [
+        [
+          "30.8.9",
+          "konjunktive",
+          0.9571
+        ],
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.949
+        ],
+        [
+          "11.2.4",
+          "disjunktive",
+          0.9475
+        ],
+        [
+          "10.10.5",
+          "disjunktiven",
+          0.9447
+        ],
+        [
+          "11.7.4",
+          "objektiv",
+          0.9361
+        ]
+      ],
+      "other_page_examples": 4,
+      "query": "7.8.12",
+      "spelling_rank": 4,
+      "within": [
+        "D14",
+        "D03",
+        "D20"
+      ],
+      "y": [
+        [
+          0.459,
+          0.283
+        ],
+        [
+          0.549,
+          0.098
+        ],
+        [
+          0.619,
+          0.398
+        ]
+      ]
+    },
+    "D07": {
+      "label": "konjunktiven",
+      "nearest": [
+        [
+          "101.5.3",
+          "konjunktive",
+          0.956
+        ],
+        [
+          "30.8.9",
+          "konjunktive",
+          0.9544
+        ],
+        [
+          "10.10.3",
+          "konjunktiven",
+          0.9517
+        ],
+        [
+          "8.20.3",
+          "disjunktiver",
+          0.9309
+        ],
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.9279
+        ]
+      ],
+      "other_page_examples": 3,
+      "query": "7.8.10",
+      "spelling_rank": 2,
+      "within": [
+        "D14",
+        "D10",
+        "D16"
+      ],
+      "y": [
+        [
+          0.277,
+          0.19
+        ],
+        [
+          0.547,
+          0.142
+        ],
+        [
+          0.628,
+          0.434
+        ]
+      ]
+    },
+    "D08": {
+      "label": "disjunktive",
+      "nearest": [
+        [
+          "8.20.3",
+          "disjunktiver",
+          0.966
+        ],
+        [
+          "15.11.3",
+          "disjunktive",
+          0.9636
+        ],
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.9601
+        ],
+        [
+          "11.2.4",
+          "disjunktive",
+          0.9581
+        ],
+        [
+          "10.10.5",
+          "disjunktiven",
+          0.9542
+        ]
+      ],
+      "other_page_examples": 3,
+      "query": "9.15.1",
+      "spelling_rank": 2,
+      "within": [
+        "D16",
+        "D19",
+        "D03"
+      ],
+      "y": [
+        [
+          0.374,
+          0.183
+        ],
+        [
+          0.473,
+          0.118
+        ],
+        [
+          0.603,
+          0.42
+        ]
+      ]
+    },
+    "D09": {
+      "label": "distributiven",
+      "nearest": [
+        [
+          "8.25.3",
+          "disjunktiven",
+          0.9253
+        ],
+        [
+          "97.7.7",
+          "gebracht",
+          0.9035
+        ],
+        [
+          "6.19.1",
+          "darstellungen",
+          0.8966
+        ],
+        [
+          "89.9.3",
+          "entspricht",
+          0.8921
+        ],
+        [
+          "90.25.6",
+          "empirisch",
+          0.891
+        ]
+      ],
+      "other_page_examples": 0,
+      "query": "42.4.6",
+      "spelling_rank": null,
+      "within": [
+        "D18",
+        "D06",
+        "D07"
+      ],
+      "y": [
+        [
+          0.621,
+          0.461
+        ],
+        [
+          0.719,
+          0.232
+        ],
+        [
+          0.516,
+          0.17
+        ]
+      ]
+    },
+    "D10": {
+      "label": "konjunktiven",
+      "nearest": [
+        [
+          "30.8.9",
+          "konjunktive",
+          0.9725
+        ],
+        [
+          "8.20.3",
+          "disjunktiver",
+          0.9594
+        ],
+        [
+          "7.15.1",
+          "konjunktiver",
+          0.958
+        ],
+        [
+          "11.2.4",
+          "disjunktive",
+          0.9546
+        ],
+        [
+          "7.8.10",
+          "konjunktiven",
+          0.9517
+        ]
+      ],
+      "other_page_examples": 2,
+      "query": "10.10.3",
+      "spelling_rank": 5,
+      "within": [
+        "D14",
+        "D16",
+        "D20"
+      ],
+      "y": [
+        [
+          0.316,
+          0.197
+        ],
+        [
+          0.564,
+          0.504
+        ],
+        [
+          0.667,
+          0.513
+        ]
+      ]
+    },
+    "D11": {
+      "label": "konjunktiven",
+      "nearest": [
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.9396
+        ],
+        [
+          "15.11.3",
+          "disjunktive",
+          0.9299
+        ],
+        [
+          "10.14.5",
+          "konjunktiven",
+          0.9274
+        ],
+        [
+          "30.8.9",
+          "konjunktive",
+          0.9259
+        ],
+        [
+          "11.2.4",
+          "disjunktive",
+          0.9211
+        ]
+      ],
+      "other_page_examples": 3,
+      "query": "8.26.5",
+      "spelling_rank": 3,
+      "within": [
+        "D03",
+        "D19",
+        "D04"
+      ],
+      "y": [
+        [
+          0.463,
+          0.358
+        ],
+        [
+          0.526,
+          0.305
+        ],
+        [
+          0.695,
+          0.579
+        ]
+      ]
+    },
+    "D12": {
+      "label": "disjunktion",
+      "nearest": [
+        [
+          "112.12.8",
+          "jede",
+          0.902
+        ],
+        [
+          "35.3.3",
+          "jeden",
+          0.9
+        ],
+        [
+          "43.6.2",
+          "jeden",
+          0.896
+        ],
+        [
+          "119.21.4",
+          "beziehungen",
+          0.8958
+        ],
+        [
+          "84.9.2",
+          "jede",
+          0.8938
+        ]
+      ],
+      "other_page_examples": 4,
+      "query": "8.4.9",
+      "spelling_rank": 538,
+      "within": [
+        "D06",
+        "D14",
+        "D19"
+      ],
+      "y": [
+        [
+          0.732,
+          0.512
+        ],
+        [
+          0.488,
+          0.262
+        ],
+        [
+          0.341,
+          0.085
+        ]
+      ]
+    },
+    "D13": {
+      "label": "disjunktion",
+      "nearest": [
+        [
+          "89.2.6",
+          "disjunktion",
+          0.9605
+        ],
+        [
+          "41.3.2",
+          "konjunktion",
+          0.9362
+        ],
+        [
+          "54.1.3",
+          "disjunktion",
+          0.935
+        ],
+        [
+          "53.24.2",
+          "konjunktion",
+          0.9337
+        ],
+        [
+          "15.11.3",
+          "disjunktive",
+          0.9225
+        ]
+      ],
+      "other_page_examples": 4,
+      "query": "8.19.8",
+      "spelling_rank": 1,
+      "within": [
+        "D19",
+        "D03",
+        "D14"
+      ],
+      "y": [
+        [
+          0.613,
+          0.319
+        ],
+        [
+          0.75,
+          0.738
+        ],
+        [
+          0.787,
+          0.738
+        ]
+      ]
+    },
+    "D14": {
+      "label": "konjunktive",
+      "nearest": [
+        [
+          "10.10.3",
+          "konjunktiven",
+          0.9725
+        ],
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.9649
+        ],
+        [
+          "11.2.4",
+          "disjunktive",
+          0.9646
+        ],
+        [
+          "10.10.5",
+          "disjunktiven",
+          0.9606
+        ],
+        [
+          "7.8.12",
+          "disjunktiven",
+          0.9571
+        ]
+      ],
+      "other_page_examples": 1,
+      "query": "30.8.9",
+      "spelling_rank": 6,
+      "within": [
+        "D10",
+        "D03",
+        "D20"
+      ],
+      "y": [
+        [
+          0.38,
+          0.236
+        ],
+        [
+          0.574,
+          0.171
+        ],
+        [
+          0.657,
+          0.491
+        ]
+      ]
+    },
+    "D15": {
+      "label": "disjunktive",
+      "nearest": [
+        [
+          "8.26.3",
+          "disjunktiven",
+          0.8955
+        ],
+        [
+          "8.20.3",
+          "disjunktiver",
+          0.8915
+        ],
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.8828
+        ],
+        [
+          "10.14.5",
+          "konjunktiven",
+          0.8816
+        ],
+        [
+          "15.11.3",
+          "disjunktive",
+          0.8769
+        ]
+      ],
+      "other_page_examples": 3,
+      "query": "97.7.5",
+      "spelling_rank": 4,
+      "within": [
+        "D02",
+        "D16",
+        "D03"
+      ],
+      "y": [
+        [
+          0.355,
+          0.157
+        ],
+        [
+          0.621,
+          0.492
+        ],
+        [
+          0.69,
+          0.476
+        ]
+      ]
+    },
+    "D16": {
+      "label": "disjunktiver",
+      "nearest": [
+        [
+          "10.10.5",
+          "disjunktiven",
+          0.9712
+        ],
+        [
+          "11.2.4",
+          "disjunktive",
+          0.9705
+        ],
+        [
+          "9.15.1",
+          "disjunktive",
+          0.966
+        ],
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.9632
+        ],
+        [
+          "10.10.3",
+          "konjunktiven",
+          0.9594
+        ]
+      ],
+      "other_page_examples": 1,
+      "query": "8.20.3",
+      "spelling_rank": 3,
+      "within": [
+        "D05",
+        "D20",
+        "D08"
+      ],
+      "y": [
+        [
+          0.352,
+          0.152
+        ],
+        [
+          0.608,
+          0.456
+        ],
+        [
+          0.6,
+          0.448
+        ]
+      ]
+    },
+    "D17": {
+      "label": "disjunktiven",
+      "nearest": [
+        [
+          "8.20.3",
+          "disjunktiver",
+          0.9533
+        ],
+        [
+          "15.11.3",
+          "disjunktive",
+          0.9363
+        ],
+        [
+          "11.2.4",
+          "disjunktive",
+          0.9356
+        ],
+        [
+          "16.1.0",
+          "deduktive",
+          0.929
+        ],
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.9287
+        ]
+      ],
+      "other_page_examples": 3,
+      "query": "10.14.3",
+      "spelling_rank": 8,
+      "within": [
+        "D16",
+        "D19",
+        "D20"
+      ],
+      "y": [
+        [
+          0.458,
+          0.284
+        ],
+        [
+          0.644,
+          0.525
+        ],
+        [
+          0.686,
+          0.462
+        ]
+      ]
+    },
+    "D18": {
+      "candidates": {
+        "disjunktiven": [
+          78,
+          [
+            "7.8.12",
+            "disjunktiven",
+            0.8336
+          ]
+        ],
+        "distributiven": [
+          1,
+          [
+            "42.8.9",
+            "distributiven",
+            0.9303
+          ]
+        ],
+        "konjunktiven": [
+          450,
+          [
+            "7.8.10",
+            "konjunktiven",
+            0.7671
+          ]
+        ]
+      },
+      "label": "disjunktiven",
+      "nearest": [
+        [
+          "42.8.9",
+          "distributiven",
+          0.9303
+        ],
+        [
+          "42.4.6",
+          "distributiven",
+          0.9253
+        ],
+        [
+          "4.15.5",
+          "mathematischen",
+          0.9091
+        ],
+        [
+          "6.19.1",
+          "darstellungen",
+          0.9035
+        ],
+        [
+          "13.13.1",
+          "identische",
+          0.8978
+        ]
+      ],
+      "other_page_examples": 3,
+      "query": "8.25.3",
+      "spelling_rank": 78,
+      "within": [
+        "D01",
+        "D09",
+        "D06"
+      ],
+      "y": [
+        [
+          0.612,
+          0.419
+        ],
+        [
+          0.341,
+          0.213
+        ],
+        [
+          0.372,
+          0.167
+        ]
+      ]
+    },
+    "D19": {
+      "label": "disjunktive",
+      "nearest": [
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.9784
+        ],
+        [
+          "9.15.1",
+          "disjunktive",
+          0.9636
+        ],
+        [
+          "11.2.4",
+          "disjunktive",
+          0.9633
+        ],
+        [
+          "10.10.5",
+          "disjunktiven",
+          0.9612
+        ],
+        [
+          "8.20.3",
+          "disjunktiver",
+          0.9563
+        ]
+      ],
+      "other_page_examples": 3,
+      "query": "15.11.3",
+      "spelling_rank": 2,
+      "within": [
+        "D03",
+        "D08",
+        "D20"
+      ],
+      "y": [
+        [
+          0.5,
+          0.286
+        ],
+        [
+          0.587,
+          0.147
+        ],
+        [
+          0.667,
+          0.484
+        ]
+      ]
+    },
+    "D20": {
+      "label": "disjunktive",
+      "nearest": [
+        [
+          "10.10.5",
+          "disjunktiven",
+          0.9798
+        ],
+        [
+          "8.20.3",
+          "disjunktiver",
+          0.9705
+        ],
+        [
+          "14.18.2",
+          "disjunktiver",
+          0.9694
+        ],
+        [
+          "30.8.9",
+          "konjunktive",
+          0.9646
+        ],
+        [
+          "15.11.3",
+          "disjunktive",
+          0.9633
+        ]
+      ],
+      "other_page_examples": 3,
+      "query": "11.2.4",
+      "spelling_rank": 4,
+      "within": [
+        "D05",
+        "D16",
+        "D03"
+      ],
+      "y": [
+        [
+          0.344,
+          0.125
+        ],
+        [
+          0.531,
+          0.276
+        ],
+        [
+          0.646,
+          0.438
+        ]
+      ]
+    },
+    "H01": {
+      "candidates": {
+        "folgen": [
+          816,
+          [
+            "87.27.1",
+            "folgen",
+            0.6997
+          ]
+        ],
+        "fordert": [
+          1044,
+          [
+            "39.11.4",
+            "fordert",
+            0.6524
+          ]
+        ],
+        "form": [
+          909,
+          [
+            "23.5.5",
+            "form",
+            0.6846
+          ]
+        ],
+        "sinn": [
+          667,
+          [
+            "51.21.1",
+            "sinn",
+            0.7248
+          ]
+        ],
+        "vor": [
+          777,
+          [
+            "37.3.12",
+            "vor",
+            0.7052
+          ]
+        ],
+        "vorhanden": [
+          486,
+          [
+            "31.16.0",
+            "vorhanden",
+            0.748
+          ]
+        ],
+        "vorteil": [
+          960,
+          [
+            "5.17.1",
+            "vorteil",
+            0.6739
+          ]
+        ],
+        "ziel": [
+          523,
+          [
+            "2.2.7",
+            "ziel",
+            0.7432
+          ]
+        ]
+      },
+      "label": "vorhaben",
+      "nearest": [
+        [
+          "51.28.9",
+          "variable",
+          0.9153
+        ],
+        [
+          "3.17.10",
+          "fähig",
+          0.8957
+        ],
+        [
+          "97.12.7",
+          "liegt",
+          0.8838
+        ],
+        [
+          "88.17.1",
+          "deutung",
+          0.876
+        ],
+        [
+          "118.15.3",
+          "auch",
+          0.8738
+        ]
+      ],
+      "other_page_examples": 0,
+      "query": "22.20.10",
+      "spelling_rank": null,
+      "within": [
+        "H04",
+        "H05",
+        "H02"
+      ]
+    },
+    "H02": {
+      "label": "vorhanden",
+      "nearest": [
+        [
+          "24.22.0",
+          "ausgezeichneter",
+          0.937
+        ],
+        [
+          "17.10.6",
+          "zeichnet",
+          0.915
+        ],
+        [
+          "23.2.5",
+          "schliessens",
+          0.9115
+        ],
+        [
+          "22.16.2",
+          "systematischen",
+          0.8976
+        ],
+        [
+          "52.11.5",
+          "variable",
+          0.8925
+        ]
+      ],
+      "other_page_examples": 0,
+      "query": "31.16.0",
+      "spelling_rank": null,
+      "within": [
+        "H11",
+        "H03",
+        "H04"
+      ]
+    },
+    "H03": {
+      "label": "folgend",
+      "nearest": [
+        [
+          "48.1.2",
+          "folgende",
+          0.9495
+        ],
+        [
+          "87.27.1",
+          "folgen",
+          0.9261
+        ],
+        [
+          "90.25.0",
+          "frage",
+          0.9256
+        ],
+        [
+          "44.21.0",
+          "folgt",
+          0.9219
+        ],
+        [
+          "75.3.3",
+          "folgenden",
+          0.9217
+        ]
+      ],
+      "other_page_examples": 0,
+      "query": "120.2.2",
+      "spelling_rank": null,
+      "within": [
+        "H13",
+        "H11",
+        "H20"
+      ]
+    },
+    "H04": {
+      "label": "vorderglied",
+      "nearest": [
+        [
+          "118.10.9",
+          "vorderglied",
+          0.967
+        ],
+        [
+          "43.3.3",
+          "vorderglied",
+          0.9601
+        ],
+        [
+          "65.6.3",
+          "vorderglieder",
+          0.9424
+        ],
+        [
+          "16.1.8",
+          "identischen",
+          0.9403
+        ],
+        [
+          "58.3.2",
+          "vorderglied",
+          0.9358
+        ]
+      ],
+      "other_page_examples": 3,
+      "query": "37.16.11",
+      "spelling_rank": 1,
+      "within": [
+        "H05",
+        "H13",
+        "H15"
+      ]
+    },
+    "H05": {
+      "label": "vorderglieder",
+      "nearest": [
+        [
+          "58.3.2",
+          "vorderglied",
+          0.9638
+        ],
+        [
+          "65.6.3",
+          "vorderglieder",
+          0.9361
+        ],
+        [
+          "37.16.11",
+          "vorderglied",
+          0.9286
+        ],
+        [
+          "43.3.3",
+          "vorderglied",
+          0.9274
+        ],
+        [
+          "43.7.4",
+          "schlusssatzes",
+          0.9184
+        ]
+      ],
+      "other_page_examples": 2,
+      "query": "31.18.3",
+      "spelling_rank": 2,
+      "within": [
+        "H04",
+        "H15",
+        "H08"
+      ]
+    },
+    "H06": {
+      "label": "vorteil",
+      "nearest": [
+        [
+          "12.19.3",
+          "satzbestandteile",
+          0.8265
+        ],
+        [
+          "6.7.4",
+          "füsse",
+          0.8039
+        ],
+        [
+          "17.5.4",
+          "zulassen",
+          0.8022
+        ],
+        [
+          "72.1.10",
+          "variablen",
+          0.801
+        ],
+        [
+          "3.16.5",
+          "zusammenhang",
+          0.7996
+        ]
+      ],
+      "other_page_examples": 1,
+      "query": "5.17.1",
+      "spelling_rank": 98,
+      "within": [
+        "H04",
+        "H05",
+        "H19"
+      ]
+    },
+    "H07": {
+      "label": "vorkenntnisse",
+      "nearest": [
+        [
+          "92.8.7",
+          "funktionen",
+          0.9
+        ],
+        [
+          "90.25.2",
+          "vollständigkeit",
+          0.8967
+        ],
+        [
+          "52.1.6",
+          "funktionen",
+          0.8809
+        ],
+        [
+          "65.21.7",
+          "implikation",
+          0.8768
+        ],
+        [
+          "38.15.4",
+          "vollständiges",
+          0.8751
+        ]
+      ],
+      "other_page_examples": 0,
+      "query": "5.17.6",
+      "spelling_rank": null,
+      "within": [
+        "H05",
+        "H16",
+        "H02"
+      ]
+    },
+    "H08": {
+      "label": "folgendes",
+      "nearest": [
+        [
+          "38.17.0",
+          "vorliegendes",
+          0.9664
+        ],
+        [
+          "41.3.5",
+          "vorliegendes",
+          0.959
+        ],
+        [
+          "75.3.3",
+          "folgenden",
+          0.934
+        ],
+        [
+          "48.1.2",
+          "folgende",
+          0.9072
+        ],
+        [
+          "6.15.3",
+          "wie",
+          0.9057
+        ]
+      ],
+      "other_page_examples": 0,
+      "query": "56.8.1",
+      "spelling_rank": null,
+      "within": [
+        "H10",
+        "H12",
+        "H20"
+      ]
+    },
+    "H09": {
+      "label": "fordert",
+      "nearest": [
+        [
+          "92.1.7",
+          "annehmen",
+          0.8841
+        ],
+        [
+          "42.4.9",
+          "genügen",
+          0.8834
+        ],
+        [
+          "72.6.4",
+          "klassen",
+          0.8824
+        ],
+        [
+          "44.19.2",
+          "kalküls",
+          0.8613
+        ],
+        [
+          "71.2.4",
+          "überführbar",
+          0.8586
+        ]
+      ],
+      "other_page_examples": 0,
+      "query": "39.11.4",
+      "spelling_rank": null,
+      "within": [
+        "H12",
+        "H13",
+        "H15"
+      ]
+    },
+    "H10": {
+      "label": "vorliegendes",
+      "nearest": [
+        [
+          "56.8.1",
+          "folgendes",
+          0.9664
+        ],
+        [
+          "41.3.5",
+          "vorliegendes",
+          0.9342
+        ],
+        [
+          "75.3.3",
+          "folgenden",
+          0.9335
+        ],
+        [
+          "24.11.7",
+          "formeln",
+          0.8978
+        ],
+        [
+          "102.18.4",
+          "formeln",
+          0.8885
+        ]
+      ],
+      "other_page_examples": 1,
+      "query": "38.17.0",
+      "spelling_rank": 2,
+      "within": [
+        "H08",
+        "H12",
+        "H20"
+      ]
+    },
+    "H11": {
+      "label": "folgen",
+      "nearest": [
+        [
+          "31.8.2",
+          "abgeschlossenen",
+          0.9461
+        ],
+        [
+          "120.2.2",
+          "folgend",
+          0.9261
+        ],
+        [
+          "17.10.6",
+          "zeichnet",
+          0.9249
+        ],
+        [
+          "24.22.0",
+          "ausgezeichneter",
+          0.9229
+        ],
+        [
+          "68.8.0",
+          "schematisch",
+          0.9134
+        ]
+      ],
+      "other_page_examples": 1,
+      "query": "87.27.1",
+      "spelling_rank": 128,
+      "within": [
+        "H03",
+        "H20",
+        "H02"
+      ]
+    },
+    "H12": {
+      "label": "vorliegendes",
+      "nearest": [
+        [
+          "56.8.1",
+          "folgendes",
+          0.959
+        ],
+        [
+          "38.17.0",
+          "vorliegendes",
+          0.9342
+        ],
+        [
+          "22.19.4",
+          "vorhergehenden",
+          0.9123
+        ],
+        [
+          "75.3.3",
+          "folgenden",
+          0.9057
+        ],
+        [
+          "125.16.5",
+          "zahlenklasse",
+          0.9027
+        ]
+      ],
+      "other_page_examples": 1,
+      "query": "41.3.5",
+      "spelling_rank": 2,
+      "within": [
+        "H08",
+        "H10",
+        "H15"
+      ]
+    },
+    "H13": {
+      "label": "folgende",
+      "nearest": [
+        [
+          "120.2.2",
+          "folgend",
+          0.9495
+        ],
+        [
+          "44.21.0",
+          "folgt",
+          0.935
+        ],
+        [
+          "75.3.3",
+          "folgenden",
+          0.9116
+        ],
+        [
+          "84.11.6",
+          "vorkommt",
+          0.9103
+        ],
+        [
+          "56.8.1",
+          "folgendes",
+          0.9072
+        ]
+      ],
+      "other_page_examples": 0,
+      "query": "48.1.2",
+      "spelling_rank": null,
+      "within": [
+        "H03",
+        "H20",
+        "H08"
+      ]
+    },
+    "H14": {
+      "label": "voraussetzung",
+      "nearest": [
+        [
+          "67.17.4",
+          "voraussetzung",
+          0.9268
+        ],
+        [
+          "88.2.2",
+          "voraussetzung",
+          0.9244
+        ],
+        [
+          "1.2.5",
+          "vorlesungen",
+          0.8849
+        ],
+        [
+          "97.12.10",
+          "zerlegung",
+          0.8733
+        ],
+        [
+          "72.8.1",
+          "identischen",
+          0.8672
+        ]
+      ],
+      "other_page_examples": 4,
+      "query": "63.10.0",
+      "spelling_rank": 1,
+      "within": [
+        "H17",
+        "H15",
+        "H09"
+      ]
+    },
+    "H15": {
+      "label": "vorhergehenden",
+      "nearest": [
+        [
+          "65.8.3",
+          "durch",
+          0.9239
+        ],
+        [
+          "51.22.6",
+          "aussagenkalkül",
+          0.9164
+        ],
+        [
+          "58.3.2",
+          "vorderglied",
+          0.9164
+        ],
+        [
+          "65.6.3",
+          "vorderglieder",
+          0.9143
+        ],
+        [
+          "41.3.5",
+          "vorliegendes",
+          0.9123
+        ]
+      ],
+      "other_page_examples": 0,
+      "query": "22.19.4",
+      "spelling_rank": null,
+      "within": [
+        "H12",
+        "H05",
+        "H08"
+      ]
+    },
+    "H16": {
+      "label": "vorteil",
+      "nearest": [
+        [
+          "105.22.3",
+          "variablen",
+          0.9097
+        ],
+        [
+          "72.1.10",
+          "variablen",
+          0.8599
+        ],
+        [
+          "53.6.8",
+          "variablen",
+          0.8496
+        ],
+        [
+          "63.13.6",
+          "variable",
+          0.8495
+        ],
+        [
+          "60.23.1",
+          "variable",
+          0.8428
+        ]
+      ],
+      "other_page_examples": 1,
+      "query": "57.12.0",
+      "spelling_rank": 142,
+      "within": [
+        "H02",
+        "H20",
+        "H07"
+      ]
+    },
+    "H17": {
+      "label": "voraussetzung",
+      "nearest": [
+        [
+          "88.2.2",
+          "voraussetzung",
+          0.934
+        ],
+        [
+          "62.13.3",
+          "aufhebung",
+          0.932
+        ],
+        [
+          "88.13.0",
+          "zusammensetzung",
+          0.8849
+        ],
+        [
+          "97.4.0",
+          "folgerung",
+          0.866
+        ],
+        [
+          "3.16.1",
+          "entwicklung",
+          0.8611
+        ]
+      ],
+      "other_page_examples": 3,
+      "query": "67.14.1",
+      "spelling_rank": 1,
+      "within": [
+        "H14",
+        "H03",
+        "H13"
+      ]
+    },
+    "H18": {
+      "candidates": {
+        "folgen": [
+          90,
+          [
+            "87.27.1",
+            "folgen",
+            0.8094
+          ]
+        ],
+        "fordert": [
+          606,
+          [
+            "39.11.4",
+            "fordert",
+            0.6846
+          ]
+        ],
+        "form": [
+          12,
+          [
+            "37.22.12",
+            "form",
+            0.8839
+          ]
+        ],
+        "sinn": [
+          343,
+          [
+            "90.16.3",
+            "sinn",
+            0.7293
+          ]
+        ],
+        "vor": [
+          120,
+          [
+            "37.3.12",
+            "vor",
+            0.7933
+          ]
+        ],
+        "vorhanden": [
+          99,
+          [
+            "31.16.0",
+            "vorhanden",
+            0.8038
+          ]
+        ],
+        "vorteil": [
+          382,
+          [
+            "57.12.0",
+            "vorteil",
+            0.7206
+          ]
+        ],
+        "ziel": [
+          183,
+          [
+            "2.2.7",
+            "ziel",
+            0.7686
+          ]
+        ]
+      },
+      "label": "folgen",
+      "nearest": [
+        [
+          "118.1.2",
+          "fragen",
+          0.9745
+        ],
+        [
+          "9.3.0",
+          "frage",
+          0.9708
+        ],
+        [
+          "17.6.2",
+          "frage",
+          0.9612
+        ],
+        [
+          "62.19.4",
+          "variable",
+          0.9468
+        ],
+        [
+          "17.7.2",
+          "frege",
+          0.9453
+        ]
+      ],
+      "other_page_examples": 1,
+      "query": "22.16.0",
+      "spelling_rank": 90,
+      "within": [
+        "H03",
+        "H13",
+        "H11"
+      ]
+    },
+    "H19": {
+      "label": "teil",
+      "nearest": [
+        [
+          "43.4.2",
+          "beweis",
+          0.8777
+        ],
+        [
+          "10.14.0",
+          "bei",
+          0.8696
+        ],
+        [
+          "41.23.11",
+          "bei",
+          0.8653
+        ],
+        [
+          "39.1.0",
+          "beweis",
+          0.8649
+        ],
+        [
+          "39.5.3",
+          "bestimmtes",
+          0.864
+        ]
+      ],
+      "other_page_examples": 0,
+      "query": "3.6.4",
+      "spelling_rank": null,
+      "within": [
+        "H04",
+        "H06",
+        "H05"
+      ]
+    },
+    "H20": {
+      "label": "folgenden",
+      "nearest": [
+        [
+          "56.8.1",
+          "folgendes",
+          0.934
+        ],
+        [
+          "38.17.0",
+          "vorliegendes",
+          0.9335
+        ],
+        [
+          "120.2.2",
+          "folgend",
+          0.9217
+        ],
+        [
+          "125.16.5",
+          "zahlenklasse",
+          0.9138
+        ],
+        [
+          "48.1.2",
+          "folgende",
+          0.9116
+        ]
+      ],
+      "other_page_examples": 0,
+      "query": "75.3.3",
+      "spelling_rank": null,
+      "within": [
+        "H08",
+        "H10",
+        "H03"
+      ]
+    }
+  },
+  "counts_N_top1_top5_top10": {
+    "all": [
+      4670,
+      2369,
+      3118,
+      3229
+    ],
+    "none": [
+      767,
+      0,
+      0,
+      0
+    ],
+    "one": [
+      383,
+      151,
+      216,
+      240
+    ],
+    "two_plus": [
+      3520,
+      2218,
+      2902,
+      2989
+    ]
+  },
+  "eligible": 4670,
+  "pages": 107,
+  "spellings": 1203,
+  "used": 4670
+}

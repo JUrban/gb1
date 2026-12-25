@@ -81,7 +81,7 @@ def index():
     return data
 
 
-def prepare(opts):
+def prepare(opts, *, allow_empty=False):
     rec, pin, items = opts
     cv2.setNumThreads(1)
     rgb = from_original(rec)
@@ -94,13 +94,15 @@ def prepare(opts):
     out = []
     for key, box in items:
         _, i, _ = key
-        x0, y0, x1, y1 = map(int, box.split(","))
+        x0, _y0, x1, _y1 = map(int, box.split(","))
         l = lines[i]
         # Boundaries supplied by the existing CTC index. Suppress other rows.
         sl = np.s_[max(0, l.y0 - 2) : l.y1 + 2, x0:x1]
         keep = np.isin(seg["lab"][sl], l.cc)
         y, x = np.nonzero(keep)
         if not len(y):
+            if allow_empty:
+                continue
             raise ValueError(key)
         crop = keep[y.min() : 1 + y.max(), x.min() : 1 + x.max()]
         out.append((key, crop, float(seg["scale"])))
