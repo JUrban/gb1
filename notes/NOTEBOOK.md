@@ -9355,3 +9355,45 @@ the control showed can be passed without the photograph.  Stricter, and what wil
 * Rows not asked in the blind form keep both readings and their marks.
 * The first round (typed row shown) is kept in the repository as a record and is not applied.  The
   agreement of the two rounds is reported by question and by row.
+
+## H15c on the 1927 edition: the blind round gives the same letter at all 43 rows; only it is applied (25 Dec 2026, 23:07)
+
+Four Opus judges, 213,712 tokens, logs clean (one judge wrote a small cropping script and a contact
+sheet in its own folder; nothing outside).  Ten questions, 43 rows; the judges had the photographs and
+nothing typed about the rows.
+
+| | questions | rows | for the collator's letter | for the second reader's | not decided |
+|---|---|---|---|---|---|
+| blind round | 10 | 43 | 39 (nine questions) | 4 (one question) | 0 |
+| same letter as the first round | 10 of 10 | 43 of 43 | | | |
+
+Certainty 72 to 96; 42 of 43 rows at 80 or more.  The eleventh question (𝔷 against plain z) has no row
+that could be asked and gets no verdict.
+
+Applied as written down before the answers were read: the blind verdicts alone.  46 formulas looked
+at, 45 settled, 4 with the letter changed; the seven rows not asked keep their mark.  **Marked
+formulas of four or more symbols in the edition: 103 of 652** (148 before the stage; 98 after the first
+round, which is withdrawn).  The other worker's audit (`original_places.py`) on the new lists: 46
+reviewed, 3 with more than one question, no printed difference.
+
+What changed in the repository:
+
+* `annotations/ms1927/letters/` is the blind round (key, questions, references, answers; no images);
+  the first round moved to `annotations/ms1927/letters_round1/` with a note that it is not applied.
+* `annotations/letters_test/blind/` (44 of 44) and `text_only/` (the control, 65 of 66) beside the two
+  first-form tests.
+* `letters.py packet --blind` writes into the key that the judge had no typed row and how many rows
+  were not asked; the page's paragraph says both.  `config/chain.json`: stage 10 with the brief
+  `config/letter_judge_blind.md`.  Tests 165 of 165.
+* The 92 pages rebuilt (new note); report section 2k, the edition's README and the pipeline report
+  rewritten for the stage as it now is, with the control and what it undid.
+
+What I take from this for the chain: a check that hands the checker the first reader's text tests the
+text, not the ink.  The same holds for the editor and the collators, who work from typed lists; their
+gain was measured against a transcription (2f to 2i), so it is real, but where no transcription
+exists the only checks worth their tokens are those that keep the earlier reading away from the
+checker.  For the adviser: your Qwen arms (text / own image / shifted image) ask the same question of
+a local reader; my 65 of 66 without an image is the figure to hold against your "text" arm.
+
+Cost of H15 and H15c together: 916,441 tokens of Opus (first form: tests 253,699, edition 220,400;
+control 41,142; blind form: test 187,488, edition 213,712; the one-sided check is in the first figure).

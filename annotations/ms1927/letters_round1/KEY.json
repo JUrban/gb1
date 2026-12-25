@@ -1,0 +1,901 @@
+[
+{
+"q": 1,
+"judge": "j1",
+"page": "IMG_1136_L",
+"collator": "FRK",
+"second": "FRL",
+"label": {
+"A": "collator",
+"B": "second"
+},
+"rows": [
+{
+"row": "x01",
+"page": "IMG_1136_L",
+"line": 6,
+"tokens": [
+{
+"k": 32,
+"places": [
+0,
+1
+]
+},
+{
+"k": 36,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x02",
+"page": "IMG_1136_L",
+"line": 7,
+"tokens": [
+{
+"k": 40,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x03",
+"page": "IMG_1136_L",
+"line": 8,
+"tokens": [
+{
+"k": 50,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x04",
+"page": "IMG_1136_L",
+"line": 10,
+"tokens": [
+{
+"k": 58,
+"places": [
+0,
+1
+]
+}
+]
+},
+{
+"row": "x05",
+"page": "IMG_1136_L",
+"line": 11,
+"tokens": [
+{
+"k": 59,
+"places": [
+0,
+1
+]
+}
+]
+}
+],
+"references": {
+"A": 2,
+"B": 0
+}
+},
+{
+"q": 2,
+"judge": "j1",
+"page": "IMG_1139_R",
+"collator": "FRK",
+"second": "FRA",
+"label": {
+"A": "collator",
+"B": "second"
+},
+"rows": [
+{
+"row": "x01",
+"page": "IMG_1139_R",
+"line": 22,
+"tokens": [
+{
+"k": 161,
+"places": [
+0,
+1
+]
+},
+{
+"k": 163,
+"places": [
+0,
+1
+]
+}
+]
+},
+{
+"row": "x02",
+"page": "IMG_1139_R",
+"line": 26,
+"tokens": [
+{
+"k": 220,
+"places": [
+0,
+1,
+2,
+3
+]
+}
+]
+}
+],
+"references": {
+"A": 2,
+"B": 3
+}
+},
+{
+"q": 3,
+"judge": "j1",
+"page": "IMG_1139_R",
+"collator": "FRb",
+"second": "b",
+"label": {
+"A": "second",
+"B": "collator"
+},
+"rows": [
+{
+"row": "x01",
+"page": "IMG_1139_R",
+"line": 22,
+"tokens": [
+{
+"k": 161,
+"places": [
+0
+]
+},
+{
+"k": 163,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x02",
+"page": "IMG_1139_R",
+"line": 24,
+"tokens": [
+{
+"k": 189,
+"places": [
+0,
+1
+]
+}
+]
+},
+{
+"row": "x03",
+"page": "IMG_1139_R",
+"line": 26,
+"tokens": [
+{
+"k": 220,
+"places": [
+0,
+1
+]
+}
+]
+}
+],
+"references": {
+"A": 3,
+"B": 3
+}
+},
+{
+"q": 4,
+"judge": "j2",
+"page": "IMG_1141_R",
+"collator": "FRB",
+"second": "FRL",
+"label": {
+"A": "second",
+"B": "collator"
+},
+"rows": [
+{
+"row": "x01",
+"page": "IMG_1141_R",
+"line": 13,
+"tokens": [
+{
+"k": 52,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x02",
+"page": "IMG_1141_R",
+"line": 15,
+"tokens": [
+{
+"k": 54,
+"places": [
+0,
+1
+]
+}
+]
+},
+{
+"row": "x03",
+"page": "IMG_1141_R",
+"line": 16,
+"tokens": [
+{
+"k": 55,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x04",
+"page": "IMG_1141_R",
+"line": 17,
+"tokens": [
+{
+"k": 56,
+"places": [
+0
+]
+}
+]
+}
+],
+"references": {
+"A": 0,
+"B": 3
+}
+},
+{
+"q": 5,
+"judge": "j2",
+"page": "IMG_1141_R",
+"collator": "FRC",
+"second": "FRL",
+"label": {
+"A": "second",
+"B": "collator"
+},
+"rows": [
+{
+"row": "x01",
+"page": "IMG_1141_R",
+"line": 20,
+"tokens": [
+{
+"k": 71,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x02",
+"page": "IMG_1141_R",
+"line": 21,
+"tokens": [
+{
+"k": 74,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x03",
+"page": "IMG_1141_R",
+"line": 22,
+"tokens": [
+{
+"k": 75,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x04",
+"page": "IMG_1141_R",
+"line": 23,
+"tokens": [
+{
+"k": 90,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x05",
+"page": "IMG_1141_R",
+"line": 24,
+"tokens": [
+{
+"k": 91,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x06",
+"page": "IMG_1141_R",
+"line": 25,
+"tokens": [
+{
+"k": 92,
+"places": [
+0
+]
+}
+]
+}
+],
+"references": {
+"A": 0,
+"B": 2
+}
+},
+{
+"q": 6,
+"judge": "j2",
+"page": "IMG_1142_S",
+"collator": "FRC",
+"second": "FRL",
+"label": {
+"A": "second",
+"B": "collator"
+},
+"rows": [
+{
+"row": "x01",
+"page": "IMG_1142_S",
+"line": 25,
+"tokens": [
+{
+"k": 89,
+"places": [
+0
+]
+},
+{
+"k": 91,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x02",
+"page": "IMG_1142_S",
+"line": 26,
+"tokens": [
+{
+"k": 95,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x03",
+"page": "IMG_1142_S",
+"line": 28,
+"tokens": [
+{
+"k": 100,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x04",
+"page": "IMG_1142_S",
+"line": 27,
+"tokens": [
+{
+"k": 106,
+"places": [
+0
+]
+}
+]
+}
+],
+"references": {
+"A": 0,
+"B": 2
+}
+},
+{
+"q": 7,
+"judge": "j3",
+"page": "IMG_1143_L",
+"collator": "FRK",
+"second": "R",
+"label": {
+"A": "second",
+"B": "collator"
+},
+"rows": [
+{
+"row": "x01",
+"page": "IMG_1143_L",
+"line": 11,
+"tokens": [
+{
+"k": 33,
+"places": [
+0
+]
+},
+{
+"k": 38,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x02",
+"page": "IMG_1143_L",
+"line": 12,
+"tokens": [
+{
+"k": 44,
+"places": [
+0,
+1
+]
+}
+]
+},
+{
+"row": "x03",
+"page": "IMG_1143_L",
+"line": 13,
+"tokens": [
+{
+"k": 46,
+"places": [
+0
+]
+},
+{
+"k": 52,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x04",
+"page": "IMG_1143_L",
+"line": 14,
+"tokens": [
+{
+"k": 53,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x05",
+"page": "IMG_1143_L",
+"line": 18,
+"tokens": [
+{
+"k": 65,
+"places": [
+0,
+1,
+2
+]
+}
+]
+},
+{
+"row": "x06",
+"page": "IMG_1143_L",
+"line": 19,
+"tokens": [
+{
+"k": 66,
+"places": [
+0
+]
+}
+]
+}
+],
+"references": {
+"A": 3,
+"B": 2
+}
+},
+{
+"q": 8,
+"judge": "j3",
+"page": "IMG_1144_S",
+"collator": "FRa",
+"second": "FRn",
+"label": {
+"A": "collator",
+"B": "second"
+},
+"rows": [
+{
+"row": "x01",
+"page": "IMG_1144_S",
+"line": 8,
+"tokens": [
+{
+"k": 38,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x02",
+"page": "IMG_1144_S",
+"line": 10,
+"tokens": [
+{
+"k": 46,
+"places": [
+0,
+1
+]
+}
+]
+}
+],
+"references": {
+"A": 3,
+"B": 0
+}
+},
+{
+"q": 9,
+"judge": "j3",
+"page": "IMG_1144_S",
+"collator": "FRz",
+"second": "z",
+"label": {
+"A": "second",
+"B": "collator"
+},
+"rows": [
+{
+"row": "x01",
+"page": "IMG_1144_S",
+"line": 17,
+"tokens": [
+{
+"k": 129,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x02",
+"page": "IMG_1144_S",
+"line": 20,
+"tokens": [
+{
+"k": 180,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x03",
+"page": "IMG_1144_S",
+"line": 22,
+"tokens": [
+{
+"k": 202,
+"places": [
+0
+]
+},
+{
+"k": 209,
+"places": [
+0,
+1
+]
+}
+]
+}
+],
+"references": {
+"A": 1,
+"B": 3
+}
+},
+{
+"q": 10,
+"judge": "j4",
+"page": "IMG_1145_R",
+"collator": "FRg",
+"second": "g",
+"label": {
+"A": "collator",
+"B": "second"
+},
+"rows": [
+{
+"row": "x01",
+"page": "IMG_1145_R",
+"line": 20,
+"tokens": [
+{
+"k": 103,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x02",
+"page": "IMG_1145_R",
+"line": 21,
+"tokens": [
+{
+"k": 105,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x03",
+"page": "IMG_1145_R",
+"line": 22,
+"tokens": [
+{
+"k": 106,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x04",
+"page": "IMG_1145_R",
+"line": 25,
+"tokens": [
+{
+"k": 111,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x05",
+"page": "IMG_1145_R",
+"line": 26,
+"tokens": [
+{
+"k": 115,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x06",
+"page": "IMG_1145_R",
+"line": 27,
+"tokens": [
+{
+"k": 116,
+"places": [
+0
+]
+}
+]
+}
+],
+"references": {
+"A": 0,
+"B": 3
+}
+},
+{
+"q": 11,
+"judge": "j4",
+"page": "IMG_1146_S",
+"collator": "FRg",
+"second": "g",
+"label": {
+"A": "second",
+"B": "collator"
+},
+"rows": [
+{
+"row": "x01",
+"page": "IMG_1146_S",
+"line": 1,
+"tokens": [
+{
+"k": 1,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x02",
+"page": "IMG_1146_S",
+"line": 4,
+"tokens": [
+{
+"k": 3,
+"places": [
+0,
+1
+]
+}
+]
+},
+{
+"row": "x03",
+"page": "IMG_1146_S",
+"line": 5,
+"tokens": [
+{
+"k": 4,
+"places": [
+0,
+1
+]
+}
+]
+},
+{
+"row": "x04",
+"page": "IMG_1146_S",
+"line": 6,
+"tokens": [
+{
+"k": 5,
+"places": [
+0,
+1
+]
+}
+]
+},
+{
+"row": "x05",
+"page": "IMG_1146_S",
+"line": 7,
+"tokens": [
+{
+"k": 7,
+"places": [
+0,
+1
+]
+}
+]
+},
+{
+"row": "x06",
+"page": "IMG_1146_S",
+"line": 11,
+"tokens": [
+{
+"k": 20,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x07",
+"page": "IMG_1146_S",
+"line": 12,
+"tokens": [
+{
+"k": 21,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x08",
+"page": "IMG_1146_S",
+"line": 14,
+"tokens": [
+{
+"k": 29,
+"places": [
+0
+]
+}
+]
+},
+{
+"row": "x09",
+"page": "IMG_1146_S",
+"line": 15,
+"tokens": [
+{
+"k": 33,
+"places": [
+0
+]
+}
+]
+}
+],
+"references": {
+"A": 2,
+"B": 0
+}
+}
+]

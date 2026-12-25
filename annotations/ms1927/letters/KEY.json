@@ -88,7 +88,9 @@
 "references": {
 "A": 2,
 "B": 0
-}
+},
+"blind": true,
+"left_out": 0
 },
 {
 "q": 2,
@@ -142,7 +144,9 @@
 "references": {
 "A": 2,
 "B": 3
-}
+},
+"blind": true,
+"left_out": 0
 },
 {
 "q": 3,
@@ -206,7 +210,9 @@
 "references": {
 "A": 3,
 "B": 3
-}
+},
+"blind": true,
+"left_out": 0
 },
 {
 "q": 4,
@@ -276,7 +282,9 @@
 "references": {
 "A": 0,
 "B": 3
-}
+},
+"blind": true,
+"left_out": 0
 },
 {
 "q": 5,
@@ -292,19 +300,6 @@
 {
 "row": "x01",
 "page": "IMG_1141_R",
-"line": 20,
-"tokens": [
-{
-"k": 71,
-"places": [
-0
-]
-}
-]
-},
-{
-"row": "x02",
-"page": "IMG_1141_R",
 "line": 21,
 "tokens": [
 {
@@ -316,7 +311,7 @@
 ]
 },
 {
-"row": "x03",
+"row": "x02",
 "page": "IMG_1141_R",
 "line": 22,
 "tokens": [
@@ -329,7 +324,7 @@
 ]
 },
 {
-"row": "x04",
+"row": "x03",
 "page": "IMG_1141_R",
 "line": 23,
 "tokens": [
@@ -342,7 +337,7 @@
 ]
 },
 {
-"row": "x05",
+"row": "x04",
 "page": "IMG_1141_R",
 "line": 24,
 "tokens": [
@@ -353,25 +348,14 @@
 ]
 }
 ]
-},
-{
-"row": "x06",
-"page": "IMG_1141_R",
-"line": 25,
-"tokens": [
-{
-"k": 92,
-"places": [
-0
-]
-}
-]
 }
 ],
 "references": {
 "A": 0,
 "B": 2
-}
+},
+"blind": true,
+"left_out": 2
 },
 {
 "q": 6,
@@ -446,7 +430,9 @@
 "references": {
 "A": 0,
 "B": 2
-}
+},
+"blind": true,
+"left_out": 0
 },
 {
 "q": 7,
@@ -556,7 +542,9 @@
 "references": {
 "A": 3,
 "B": 2
-}
+},
+"blind": true,
+"left_out": 0
 },
 {
 "q": 8,
@@ -600,7 +588,9 @@
 "references": {
 "A": 3,
 "B": 0
-}
+},
+"blind": true,
+"left_out": 0
 },
 {
 "q": 9,
@@ -612,58 +602,13 @@
 "A": "second",
 "B": "collator"
 },
-"rows": [
-{
-"row": "x01",
-"page": "IMG_1144_S",
-"line": 17,
-"tokens": [
-{
-"k": 129,
-"places": [
-0
-]
-}
-]
-},
-{
-"row": "x02",
-"page": "IMG_1144_S",
-"line": 20,
-"tokens": [
-{
-"k": 180,
-"places": [
-0
-]
-}
-]
-},
-{
-"row": "x03",
-"page": "IMG_1144_S",
-"line": 22,
-"tokens": [
-{
-"k": 202,
-"places": [
-0
-]
-},
-{
-"k": 209,
-"places": [
-0,
-1
-]
-}
-]
-}
-],
+"rows": [],
 "references": {
 "A": 1,
 "B": 3
-}
+},
+"blind": true,
+"left_out": 3
 },
 {
 "q": 10,
@@ -740,25 +685,14 @@
 ]
 }
 ]
-},
-{
-"row": "x06",
-"page": "IMG_1145_R",
-"line": 27,
-"tokens": [
-{
-"k": 116,
-"places": [
-0
-]
-}
-]
 }
 ],
 "references": {
 "A": 0,
 "B": 3
-}
+},
+"blind": true,
+"left_out": 1
 },
 {
 "q": 11,
@@ -869,19 +803,6 @@
 {
 "row": "x08",
 "page": "IMG_1146_S",
-"line": 14,
-"tokens": [
-{
-"k": 29,
-"places": [
-0
-]
-}
-]
-},
-{
-"row": "x09",
-"page": "IMG_1146_S",
 "line": 15,
 "tokens": [
 {
@@ -896,6 +817,8 @@
 "references": {
 "A": 2,
 "B": 0
-}
+},
+"blind": true,
+"left_out": 1
 }
 ]

@@ -2604,8 +2604,8 @@
    "by": "claude-sonnet-5-6",
    "compared": 24,
    "same": 10,
-   "doubtful": 5,
-   "settled_by_third_look": 9
+   "doubtful": 6,
+   "settled_by_third_look": 8
   }
  },
  {
@@ -2789,8 +2789,8 @@
    "by": "claude-sonnet-5-6",
    "compared": 12,
    "same": 6,
-   "doubtful": 1,
-   "settled_by_third_look": 5
+   "doubtful": 4,
+   "settled_by_third_look": 2
   }
  },
  {
@@ -2935,8 +2935,8 @@
    "by": "claude-sonnet-5-6",
    "compared": 20,
    "same": 11,
-   "doubtful": 0,
-   "settled_by_third_look": 9
+   "doubtful": 1,
+   "settled_by_third_look": 8
   }
  }
 ]

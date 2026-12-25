@@ -1,14 +1,12 @@
-4	x01	A	85	small sign below brace: looped top, foot runs out flat, no closed bowl at lower right as in b1-b3
-4	x02	A	93	both places: looped top, foot is a plain open stroke, no bowl of B
-4	x03	A	90	looped top, open foot running toward c, no bowl of B
-4	x04	A	92	looped top, long flat open foot, no bowl of B
-5	x01	B	93	rising stroke with small hook at top, no top loop, open foot; as refs b1, b2 and the second C of the row
-5	x02	B	90	angular top with long down-stroke, no loop, open foot; as refs
-5	x03	B	93	small hook at top, no loop, open foot; as refs
-5	x04	B	85	faint sign, hook/dot at top, no loop, open foot; next letter overwritten
-5	x05	B	93	hook at top, no loop, open foot; as refs
-5	x06	B	93	angular hook at top, no loop, open foot; as refs
-6	x01	B	93	both places: hook at top, no loop, open foot; as refs
-6	x02	B	90	small sign, short hook at top, no loop; as refs
-6	x03	B	90	angular hook at top, no loop, open foot; as refs
-6	x04	B	91	flat hook at top, no loop, open foot; as refs
+4	x01	A	72	sign under the brace, before c: L with upper loop, foot runs out flat without the upturned hook/blob of B refs; foot cut by image edge
+4	x02	A	82	both signs before c: foot ends in a short plain stroke, no closing hook/blob as in B refs
+4	x03	A	80	sign after &, before c: plain L foot running into the c, no hook/blob
+4	x04	A	82	sign after &, before c: plain L foot, no hook/blob
+5	x01	B	93	sign after (a): angular stroke with small hook at top, no upper loop, as in C refs; the other sign (first) is a looped B
+5	x02	B	93	sign after arrow, before b,a: no upper loop, small top hook, as C refs; a looped B-like sign stands elsewhere in the row
+5	x03	B	88	faint sign after arrow, before corrected index: no upper loop, small top hook, as C refs
+5	x04	B	93	sign after (a), before c,a: no upper loop, small top hook, as C refs
+6	x01	B	94	both signs after the arrows: no upper loop, small top hook, as C refs
+6	x02	B	90	sign after arrow, before a,b,v: small, no upper loop, top hook, as C refs
+6	x03	B	91	sign after &, before a,b: no upper loop, top hook, as C refs
+6	x04	B	91	sign after &, before a,b: no upper loop, top hook, as C refs

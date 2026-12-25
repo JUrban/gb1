@@ -788,10 +788,17 @@ def second_reading_section(A):
         out += [f"| l{t['row']:02d} | {cell(first(t))} | {cell(t['second']['text']) if t['second']['text'] else 'no formula typed at this place'} | {cell(note(t))} |" for t in other] + [""]
         tl = A.get("third_look") or {}
         for q in tl.get("questions") or []:
+            if not q.get("rows"):                            # a question no row of which could be put to the judge
+                out.append(f"*Third look* ({tl.get('by', '?')}; `scripts/ms1927/letters.py`): the two readings have `{q['collator']}` and `{q['second']}` at three or more places of "
+                           f"this page, but in every row one of the two letters also stands at another place.  Such rows are not asked; nothing changed."); continue
             out.append(f"*Third look* ({tl.get('by', '?')}; `scripts/ms1927/letters.py`): the two readings have `{q['collator']}` and `{q['second']}` at {q['places']} places of this page.  "
-                       f"A judge was shown the {q['rows']} rows with the letter blanked, the two candidates without being told whose they are, and rows of other pages "
+                       + (f"A judge was shown the photographs of {q['rows']} rows and nothing typed about them, the two candidates without being told whose they are, and rows of other pages "
+                          if q.get("blind") else
+                          f"A judge was shown the {q['rows']} rows with the letter blanked, the two candidates without being told whose they are, and rows of other pages ") +
                        f"where both readers typed each ({q['references']}).  " + (f"Verdict: `{q[q['judged']]}` in {q['for']} of {q['rows']} rows; the letter is printed so." if q.get("judged") else
-                       f"No verdict ({q['detail']}); nothing changed."))
+                       f"No verdict ({q['detail']}); nothing changed.") +
+                       (f"  {q['left_out']} more row{'s' if q['left_out'] != 1 else ''} of the page, in which one of the two letters also stands at another place, "
+                        f"{'were' if q['left_out'] != 1 else 'was'} not asked and keep{'s' if q['left_out'] == 1 else ''} the mark." if q.get("left_out") and q.get("rows") else ""))
         if tl.get("questions"): out.append("")
     if extra:
         out += ["Only in the second reading: " + "; ".join(f"l{x['row']:02d} {cell(x['text'])}" for x in extra) + ".", ""]

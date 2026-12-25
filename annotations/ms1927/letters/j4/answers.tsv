@@ -1,15 +1,13 @@
-10	x01	A	95	lead-in stroke, open pointed bowl like the German a in the row, looped descender; not the round Latin g
-10	x02	A	90	lead-in stroke from the bracket, open y-like top; no round closed bowl
-10	x03	A	94	long lead-in stroke, open u/y-like top, looped descender
-10	x04	A	94	long lead-in stroke, open top, big descender loop
-10	x05	A	95	lead-in stroke, open top; unlike the Latin g of b1-b3
-10	x06	A	94	lead-in stroke, open top; same sign as the other two in the row
-11	x01	B	95	long lead-in stroke, open top; same start as the German a in the row
-11	x02	B	94	both: lead-in stroke, open y-like top; no round bowl
-11	x03	B	94	both: lead-in stroke, open top
-11	x04	B	93	both: lead-in stroke, open y-like top
-11	x05	B	93	both: lead-in stroke, open y-like top
-11	x06	B	95	long lead-in stroke, open top, looped descender
-11	x07	B	94	lead-in stroke, narrow e-like bowl, descender runs into index f
-11	x08	B	97	lead-in stroke and open top, clearly different from the round Latin g twice in the same row
-11	x09	B	94	lead-in stroke, open y-like top
+10	x01	A	93	g_0(0): entry stroke, open u-shaped top, looped descender; not the closed round Latin g of b1-b3
+10	x02	A	90	inside bracket before index 0: open zigzag top with entry stroke, looped descender
+10	x03	A	92	after German A, index 0: long entry stroke, open top, looped descender
+10	x04	A	92	with index f,n: long entry stroke, open u-shaped top (y-like), big loop
+10	x05	A	92	with index f,n before (a)=f(a): entry stroke, open top; b3 shows the same sign beside a round Latin g
+11	x01	B	93	with index f,n before (0): long entry stroke, open top, looped descender; unlike round g of a1, a2
+11	x02	B	92	both places with index f,n: entry stroke, open top, looped descender
+11	x03	B	92	both places with index f,n: open y-like top with entry stroke
+11	x04	B	91	both places with index f,n: open y-like top with entry stroke; second one small
+11	x05	B	91	both places with index f,n: open y-like top with entry stroke (the row also has struck-out shorthand)
+11	x06	B	93	after German A, index f,n: long entry stroke, open u-shaped top, loop
+11	x07	B	90	after German A, index f,n: entry stroke, narrow open top; descender runs into the index
+11	x08	B	92	after German A, index f,n: entry stroke, open top, looped descender

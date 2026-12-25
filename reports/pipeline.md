@@ -59,14 +59,16 @@ pages), and on logic formulas a Sonnet reader typed 57 of 76 right against Opus 
 Since 25 December all 92 pages of `edition/ms1927` carry the collated text (1,940 changes, 1,366 of them
 formulas; 5.8 million tokens for the 82 pages collated after the test, 71,000 a page).  What is left of the difference from the draft transcription after it (228 of 1,812 words on the held-back blocks) was put place by place to blind judges: by their verdicts 31 to 56 of the 1,812 words are the chain's errors and most of the rest the draft's; judges of the chain's own kind, so not an error rate (`reports/ms1927.md`, section 2h).  Struck-out text is printed at its place as ~~struck~~ in the page files.
 
-**Stage 10, the third look at single letters, under test** (a control showed the planted test below can be passed without the photograph; `reports/ms1927.md`, 2k) (`scripts/ms1927/letters.py`, brief `config/letter_judge.md`; H15 in the notebook).
-Where the collator and the second formula reader type different letters at three or more places of one page, that is
-one question, and it is asked once: a judge (Opus) sees the rows with the letter blanked, the two candidates without
-whose they are, and rows of other pages where both readers typed each.  On the 1927 edition 60 of 148 doubtful formulas
-held such a pair; eleven questions on eight pages cost 220,000 tokens (20,000 a question) and settled 50 of them, ten
-questions for the collator's letter and one for the second reader's.  Tested beforehand on planted questions from the
-1929/30 key: 64 of 66 rows decided, all 64 right; the other two were slips of the key.  It needs no transcription: the
-references are the manuscript's own formulas on which two readers agree.
+**Stage 10, the third look at single letters** (`scripts/ms1927/letters.py`, brief `config/letter_judge_blind.md`; H15
+and H15c in the notebook).  Where the collator and the second formula reader type different letters at three or more
+places of one page, that is one question, and it is asked once: a judge (Opus) sees the photographs of the rows and
+nothing typed about them, the two candidates without whose they are, and rows of other pages where both readers typed
+each.  On the 1927 edition 60 of 148 doubtful formulas held such a pair; ten questions on eight pages cost 214,000
+tokens (21,000 a question) and settled 45 of them, nine questions for the collator's letter and one for the second
+reader's.  Tested beforehand on planted questions from the 1929/30 key: 44 of 44 scored rows right, at an even chance
+for a reader without the photograph.  A first form that also showed the judge the typed row was dropped when a control
+answered its test from the typed rows alone (65 of 66).  The stage needs no transcription: the references are the
+manuscript's own formulas on which two readers agree.
 
 **What a whole manuscript costs.**  The 1934 manuscript (63 page images, 61 read through every stage, 25 Dec
 2026, chain frozen beforehand) took 13.7 million tokens over 112 reader sessions: layout 1.75 million, text

@@ -19,8 +19,8 @@
    "model": "claude-opus-5-6", "brief": "config/collation.md", "pages_per_reader": 2, "applied_from_certainty": 60, "by": "scripts/ms1927/collate.py"},
   {"id": "formulas_second", "what": "every formula typed a second time by a reader who does not see the first reading; a formula of four or more symbols on which the two differ is printed as doubtful",
    "model": "claude-sonnet-5-6", "brief": "config/formula_reader.md", "pages_per_reader": 2, "by": "scripts/ms1927/formula_check.py"},
-  {"id": "letters_third", "what": "where the first and the second reading of the formulas have different letters at three or more places of one page, a judge is shown the rows with the letter blanked, the two candidates without whose they are, and rows of other pages where both readers typed each; a letter is taken over when four fifths of the rows go to one candidate at certainty 60 or more, and a formula that then differs in nothing else is printed plain",
-   "model": "claude-opus-5-6", "brief": "config/letter_judge.md", "questions_per_judge": 3, "by": "scripts/ms1927/letters.py", "since": "gb1 chain v3"}
+  {"id": "letters_third", "what": "where the first and the second reading of the formulas have different letters at three or more places of one page, a judge is shown the photographs of the rows and nothing typed about them (config/letter_judge_blind.md), the two candidates without whose they are, and rows of other pages where both readers typed each; only rows are asked in which neither letter stands at another place; a letter is taken over when four fifths of the rows go to one candidate at certainty 60 or more, and then only in the rows that went to it; a formula that then differs in nothing else is printed plain",
+   "model": "claude-opus-5-6", "brief": "config/letter_judge_blind.md", "questions_per_judge": 3, "by": "scripts/ms1927/letters.py", "since": "gb1 chain v3"}
  ],
  "versions": {
   "gb1 chain v2": "stages 1 to 9. The 1934 reading (frozen at code commit 9161ecb) was made with it, and the 1927 edition as it stood until the evening of 25 December 2026.",

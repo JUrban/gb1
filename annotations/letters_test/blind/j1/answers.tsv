@@ -1,0 +1,18 @@
+1	x01	B	96	w-bar = f, f-bar = w: tall slanted stem with small loop and cross-stroke as in b1-b3
+1	x02	B	96	list w, f, a, b, c: tall slanted stem with small loop
+1	x03	B	95	w, f before the bracket: tall stem with loop as in b refs
+1	x04	B	97	a b c d r e f u -> v: long slanted stem, small loop, cross-stroke
+1	x05	B	97	r e f -> t: long slanted stem, small loop, cross-stroke
+1	x06	A	96	last sign after colon: open bowl, no ascender, thick descender, as in a1/a2
+4	x01	B	96	a -> (a' -> C): simple angular sign with hook on top, no lower loop
+4	x02	A	95	last sign: hook on top, middle bar, curled lower loop below the line
+4	x03	A	95	after last arrow: top hook, middle notch, closed lower loop
+4	x04	B	97	both places: angular sign with top hook, no middle bar or lower loop
+4	x05	A	95	sign before the comma: top hook, middle bar, lower loop below the line
+4	x06	B	97	both places: angular sign with top hook, no middle bar or lower loop
+7	x01	B	97	(Ex)(y) A(x,y): round open loop with 2-like right part, no crossbar
+7	x02	A	97	both places: entry hook, pointed top and crossbar
+7	x03	B	97	both places: round loop with 2-like right part, no crossbar; beside German B, C
+7	x04	A	95	A, B, C in the list: entry hook, pointed top, crossbar
+7	x05	B	78	last sign before the full stop: German form open at top, no crossbar; could also be a German U; a crossed-out sign at row start is illegible
+7	x06	A	97	A -> B: entry hook, pointed top, crossbar; a blotted-out sign before it

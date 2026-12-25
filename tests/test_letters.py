@@ -111,3 +111,20 @@ def test_two_verdicts_on_one_formula_do_not_move_each_others_places():
             L.cmd_apply([f"{d}/KEY.json", f"{d}/answers", f"{d}/lists", "--by", "m"])
             for t in json.load(open(f"{d}/lists/P.json"))["tokens"]:
                 assert fnorm(t["text"]) == fnorm("$B+C=C$") and t["third"]["settles"] and t["third"]["was"] == "$A+B=C$"
+
+
+def test_a_blind_question_says_so_on_the_page_and_a_question_without_rows_changes_nothing():
+    """The key of a packet built with --blind carries `blind` and the number of rows not asked; the page's paragraph
+    says what the judge had and that those rows keep their mark.  A question no row of which could be asked gives no
+    verdict and touches nothing."""
+    import collate as C
+    with tempfile.TemporaryDirectory() as d:
+        os.makedirs(f"{d}/lists"); os.makedirs(f"{d}/answers/j1"); _lists(d)
+        key = json.load(open(f"{d}/KEY.json")); key[0].update(blind=True, left_out=2); key[1].update(blind=True, left_out=1, rows=[])
+        json.dump(key, open(f"{d}/KEY.json", "w"))
+        L.cmd_apply([f"{d}/KEY.json", f"{d}/answers", f"{d}/lists", "--by", "judge-model"])
+        A = json.load(open(f"{d}/lists/P1.json")); t = A["tokens"]; sec = "\n".join(C.second_reading_section(A))
+        assert t[0]["third"]["settles"] and "third" not in t[2] and [q["judged"] for q in A["third_look"]["questions"]] == ["second", None]
+        assert "the photographs of 2 rows and nothing typed about them" in sec and "with the letter blanked" not in sec
+        assert "2 more rows of the page, in which one of the two letters also stands at another place, were not asked and keep the mark." in sec
+        assert "Such rows are not asked; nothing changed." in sec and "0 rows" not in sec

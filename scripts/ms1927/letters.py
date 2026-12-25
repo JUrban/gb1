@@ -348,8 +348,10 @@ def cmd_packet(argv):
                 a = fnorm(t["text"]); b = fnorm((t.get("second") or {}).get("text") or ""); d = want.get(ks.get(id(t)), 0)
                 if a.count(u) != d or v in a or (b and (b.count(v) != d or u in b)): return False
             return True
+        left = 0
         for (pg, row), items in rows_.items():
-            if blind and not clean_row(pg, row, items): continue
+            if blind and not clean_row(pg, row, items):
+                left += 1; continue
             ims = image(pg, row, True)
             if not ims: continue
             n += 1
@@ -373,7 +375,8 @@ def cmd_packet(argv):
             if not m: rf.append("No reference rows: this letter stands nowhere in the manuscript where both readers typed it.")
             rf.append(""); nref[Lb] = m
         open(f"{d}/refs.md", "w", encoding="utf-8").write("\n".join(rf))
-        key.append(dict(q=qi, judge=os.path.basename(jf), page=name, collator=u, second=v, label={Lb: ("collator" if lab[Lb] == u else "second") for Lb in "AB"}, rows=kr, references=nref))
+        key.append(dict(q=qi, judge=os.path.basename(jf), page=name, collator=u, second=v, label={Lb: ("collator" if lab[Lb] == u else "second") for Lb in "AB"}, rows=kr, references=nref,
+                        **(dict(blind=True, left_out=left) if blind else {})))
         print(f"q{qi}: {kind(u, v)}; rows {len(kr)}, places {sum(len(w) for r in kr for w in [x['places'] for x in r['tokens']])}, references {nref['A']} / {nref['B']} -> {d}")
     for k in range(nj):
         if os.path.isdir(f"{out}/j{k + 1}"): open(f"{out}/j{k + 1}/BRIEF.md", "w", encoding="utf-8").write(BRIEF_BLIND if blind else BRIEF)
@@ -418,13 +421,14 @@ def cmd_apply(argv):
         for q in [q for q in key if q["page"] == name]:
             w, n_for, n, detail = verdict(q, A)
             if q["q"] in skip: w, detail = None, f"{why}: " + detail
+            if not n: detail = "no row could be asked: in every row one of the two letters also stands at another place"
             u, v = q["collator"], q["second"]; places = 0
             for r in q["rows"]:
                 a = A.get((q["q"], r["row"])); mine = bool(w and a and a[0].upper() in ("A", "B") and q["label"][a[0].upper()] == w and a[1] >= 60)
                 for e in r["tokens"]:                        # a row that did not go to the winner keeps both readings and its mark
                     t = toks[e["k"]]; places += len(e["places"])
                     t.setdefault("third", dict(looks=[]))["looks"].append(dict(question=q["q"], collator=tex_of(u), second=tex_of(v), judged=w if mine else None, places=e["places"], u=u, v=v))
-            qs.append(dict(question=q["q"], collator=tex_of(u), second=tex_of(v), judged=w, rows=n, places=places, detail=detail,
+            qs.append(dict(question=q["q"], collator=tex_of(u), second=tex_of(v), judged=w, rows=n, places=places, detail=detail, blind=bool(q.get("blind")), left_out=q.get("left_out", 0),
                            references=f"{q['references'][next(L_ for L_ in 'AB' if q['label'][L_] == 'collator')]} for `{tex_of(u)}`, {q['references'][next(L_ for L_ in 'AB' if q['label'][L_] == 'second')]} for `{tex_of(v)}`", **{"for": n_for}))
             T["questions"] += 1; T[f"for the {w}" if w else "not settled"] += 1
         for t in toks:

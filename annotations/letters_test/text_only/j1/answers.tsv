@@ -1,0 +1,66 @@
+1	x01	B	96	truth values w,f,a,b,c; w negated is f
+1	x02	B	96	list of values w,f,a,b,c
+1	x03	B	95	w, f as the constants true/false
+1	x04	B	93	Latin sentence letters, e f u
+1	x05	B	93	Latin sentence letters r e f
+1	x06	A	93	set belonging to Phi, as in a1
+2	x01	B	58	garbled word, probably "oder", ending in r
+2	x02	B	93	distributive law with p,q,r
+2	x03	A	68	a substituted for a free variable c
+2	x04	A	96	Zw(a,b,c), Zw(b,a,d): c beside d
+2	x05	A	96	a+b=c
+2	x06	B	94	dual distributive law with p,q,r
+3	x01	A	90	S beside T
+3	x02	B	95	series A,B,C
+3	x03	B	80	pair A and B
+3	x04	A	85	derivability of the sentence S from axioms
+3	x05	A	94	S, T pair
+3	x06	B	95	A equivalent B
+4	x01	B	82	schema letters A, C
+4	x02	A	82	names a property (E, Eigenschaft/Eind)
+4	x03	A	55	end formula after premises P; C also possible
+4	x04	B	96	series A,B,C
+4	x05	A	55	end formula with premises P; C also possible
+4	x06	B	96	series A,B,C
+5	x01	A	92	usual formula letter with arguments
+5	x02	A	90	schema A to C
+5	x03	A	94	schema A to B(1)&B(2)
+5	x04	A	91	usual A(a) with variable condition
+5	x05	A	64	schema letter A; U possible
+6	x01	A	97	A equivalent B
+6	x02	A	96	schema A to (y)B(y)
+6	x03	A	94	usual formula A(a)
+6	x04	A	94	A and its negation
+6	x05	A	94	usual formula letter with arguments
+7	x01	B	75	"eine Formel" with German letter
+7	x02	A	65	concrete formula with predicate A and variable c
+7	x03	B	96	beside German B and C
+7	x04	A	96	beside Latin B, C
+7	x05	B	95	beside German S, T
+7	x06	A	93	beside Latin B
+8	x01	A	97	beside German A
+8	x02	B	96	beside Latin A
+8	x03	B	97	beside Latin A, C
+8	x04	B	97	beside Latin A, C
+8	x05	A	97	beside German A
+8	x06	A	95	beside German A
+9	x01	A	82	schema letters A, C
+9	x02	A	95	series A,B,C
+9	x03	B	80	names a property (E)
+9	x04	B	55	end formula after premises P; C also possible
+9	x05	B	96	word "Eind" within "Umkeind"
+10	x01	B	96	A equivalent B
+10	x02	B	96	same rule as b1
+10	x03	A	94	S, T pair as premises
+10	x04	A	94	S, T pair
+10	x05	A	94	S and T imply A
+11	x01	A	92	general formula with German letter
+11	x02	A	95	beside German B
+11	x03	B	95	beside Latin B
+11	x04	A	96	beside German B
+11	x05	B	96	beside Latin B, C
+12	x01	B	82	truth value c of w,f,a,b,c
+12	x02	A	90	sentence letters u v w r f k s
+12	x03	B	97	cycle a,b,c
+12	x04	A	94	distributive law with p,q,r
+12	x05	B	68	a to c, chain with a,b,c

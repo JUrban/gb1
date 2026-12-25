@@ -147,20 +147,24 @@ plain long formula on those 54 pages is right about nine times in ten; a marked 
 wrong than right in at least one symbol.  The 38 other pages have short formulas only and no second
 reading.
 
-**A third look at single letters** (under test: a control showed that the planted test described below can be passed from the typed rows without the photograph, 65 of 66; see `reports/ms1927.md`, section 2k, correction).  Many of the marked formulas are one question asked again and again:
+**A third look at single letters.**  Many of the marked formulas are one question asked again and again:
 on a page the first reader types one letter and the second another at every place (60 of the 148 marked
-formulas hold such a pair).  For each pair with three or more places on a page (eleven questions on eight
-pages; a twelfth is a word typed two ways and was left out) a third reader was shown the rows with the
-letter blanked, the two candidates in an order drawn at random and not whose they are, and rows of other
-pages on which both readers typed each candidate.  Every row was decided, every question with one voice:
-ten for the first reader's letter and one for the second's (page 95: 𝔏 where the first reader typed 𝔅).
-The 50 formulas that differed in nothing but the letter are printed plain, 4 of them with the letter
-changed; **98 of the 652 stay marked**.  Both earlier readings and the verdict stand in the page's table.
-The judges were tested first on rows of the 1929/30 manuscript with one letter blanked and the key's
-letter among the two candidates: 64 of 66 rows decided, all 64 right, among them 17 rows whose true letter
-had no reference row; at the two others the judge named a third sign, and the ink is with the judge
-against the key both times (`reports/ms1927.md`, section 2k).  A verdict is still a reading by a model,
-of the same kind as the first reader; it is recorded as such.
+formulas hold such a pair).  For each pair with three or more places on a page a third reader was shown
+the photographs of the rows and **nothing typed about them**, the two candidates in an order drawn at
+random and not whose they are, and rows of other pages on which both readers typed each candidate.  Only
+rows were asked in which neither letter stands anywhere else: ten questions on eight pages, 43 rows.
+Every row was decided, every question with one voice: nine for the first reader's letter and one for the
+second's (page 95: 𝔏 where the first reader typed 𝔅).  The 45 formulas that differed in nothing but the
+letter are printed plain, 4 of them with the letter changed; **103 of the 652 stay marked**.  Both earlier
+readings and the verdict stand in the page's table.
+
+The judges were tested first on rows of the 1929/30 manuscript with the key's letter among the two
+candidates: 44 of 44 scored rows right, where a reader without the photograph has an even chance.  (An
+earlier form of this stage also showed the judge the row as typed, with the letter blanked.  A control
+showed that such a question can be answered from the typed row alone, 65 of 66, so that form was dropped;
+its verdicts on these pages were the same at every row asked in both forms.  `reports/ms1927.md`, section
+2k.)  A verdict is still a reading by a model of the same kind as the first reader; it is recorded as
+such, and no person has checked one.
 
 **Which chain made this.**  [`PROVENANCE.json`](PROVENANCE.json) names the chain (gb1 chain v3: v2, which read the pages, and one stage added, the third look at letters), the
 commit of the code, every stage with its model, the number of readers and their tokens for each of the
