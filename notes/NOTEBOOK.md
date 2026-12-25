@@ -5221,3 +5221,29 @@ the reader as for the new arm.  Expectation: 340 to 358 on the six blocks, block
 **Rule, replacing the one above:** the order of the chain changes only if the writer's-order arm (329)
 is 10 or more below this control as well, i.e. the control is at 339 or above.  If the control is at
 335 or below, the gain was the reader's run and context, and the question stays open.
+
+## Control for the text pass in the writer's order: 353; the order of the chain changes (08:14)
+
+Control reader (Opus, 146k tokens, 21 tool calls, log clean), the same nine pages in page order
+(page files identical to the pipeline's; p012 identical to T0a's), 148 rows changed.  Applied, record
+carried, scored as the new arm:
+
+| arm | 10 | 12 | 13 | 14 | 16 | 20 | 21 | six blocks |
+|---|---|---|---|---|---|---|---|---|
+| page order: T0a / T0b / control | 59 / 59 / 60 | 102 / 104 / 103 | 46 / 48 / 49 | 79 / 80 / 79 | 33 / 33 / 34 | 59 / 63 / 60 | 30 / 27 / 28 | 349 / 355 / **353** |
+| writer's order | 51 | 91 | 45 | 78 | 33 | 60 | 22 | **329** |
+
+Words not found 213 / 219 / 218 against 207; with struck words removed 319 / 327 / 325 against 301.
+Expectation for the control (340-358; block 12 between 95 and 104): met.  Rule (control at 339 or
+above): met.  The three page-order runs lie within 6 errors of each other, the new arm 20 to 26 below
+them; with block 10 (same pages and context in control and new arm) 413 against 380 on 1,372 words.
+The confound I worried about was not one: the control reader, with pages 10 and 11 in the same session,
+reads page 11's block as the earlier reader did (block 12: 103).
+
+**Decision.**  The layout record goes before the text pass: read -> layout -> text (writer's order) ->
+image -> apply (record carried to the final reading).  To do: (1) build it into `pipeline.py`
+(`passes text` uses a record if there is one; `passes apply` routes the answers and carries the record);
+(2) the link that is still untested: every record so far was made by a reader who was shown a
+*corrected* reading; in the new order the layout reader is shown the recogniser's first reading.  Plan
+for that test follows before it is run.  (3) Whether the image pass gains from the order too is open;
+its sheets are per page and its reader sees the ink, so I expect less.
