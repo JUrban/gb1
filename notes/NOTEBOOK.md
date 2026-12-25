@@ -2643,3 +2643,76 @@ Running now, to see whether this holds at scale and what the cheapest form is:
 Rule kept: context ranks sign-supported candidates, it does not replace sign evidence. In the
 trial every change had to name what is seen; in the text-only run "strict" needs support in the raw
 reading or an alternative, and the optical gate is the recogniser's check of the proposal.
+
+## A corrector that knows German and logic: word error 29.3 % -> 19.4 % on three folds (25 Dec, 00:28)
+
+The step from the trial to scale. `scripts/correct.py make a1_lmb K DIR` writes one text file per page of
+a fold: every row the fold model read blind, in order, with its raw reading (letter by letter, no
+dictionary), its first reading and up to eight other readings of its twenty. No image, nothing of the
+transcription. A reader gets these files and `config/corrector.md` and returns, per page, the rows it
+changes: `strict` (changes supported by the raw reading or an alternative, and endings required by
+grammar) and `best` (conjectures from the sense included), each change declared as alt / raw /
+ending / conjecture with a certainty. Readers: Claude agents with nothing but their folder (8-11
+pages each; their tool logs show no other path opened). Instructions written before fold 0 was
+scored and **not changed** for folds 1 and 2.
+
+| reader | folds | lines / tokens | A1 first reading | strict | best |
+|---|---|---|---|---|---|
+| Opus | 0 | 186 / 1,076 | 327 = 30.39 % | 205 = 19.05 % | 191 = 17.75 % |
+| Opus | 1 | 165 / 1,078 | 303 = 28.11 % | 204 = 18.92 % | 194 = 18.00 % |
+| Opus | 2 | 189 / 1,093 | 321 = 29.37 % | 221 = 20.22 % | 218 = 19.95 % |
+| **Opus** | **0-2** | 540 / 3,247 | **951 = 29.29 %** | **630 = 19.40 %** (-9.89; -11.97..-7.97) | **603 = 18.57 %** (-10.72; -13.05..-8.65) |
+| Opus | 1+2 (confirmation) | 354 / 2,171 | 624 = 28.74 % | 425 = 19.58 % (-9.17; -11.02..-7.25) | 412 = 18.98 % |
+| Sonnet | 0+1 | 351 / 2,154 | 630 = 29.25 % | 463 = 21.49 % (-7.75; -10.00..-5.76) | 439 = 20.38 % |
+
+Intervals: paired bootstrap over pages. Lines better / worse, Opus strict: 205 / 21.
+**Words never seen in the fold's training pages, read right (aligned position):** fold 0 41.4 -> 79.3 %,
+fold 1 43.8 -> 70.0 %, fold 2 43.9 -> 69.6 % (Opus strict); Sonnet 71.3 % and 66.9 % on folds 0 and 1.
+Words seen 10+ times: 90.7 -> 94.1, 89.3 -> 91.6, 87.3 -> 91.1 %.
+
+Changed tokens (Opus, three folds, `correct.py changes`): 572, of which 393 right (69 %), 44 spoiled a
+word that was right (8 %), 135 replaced one wrong word by another. By declared kind: raw 189 changed /
+129 right / 5 spoiled; alt 168 / 122 / 19; ending 50 / 32 / 6; conjecture 51 / 23 / 6; not matched
+to a declaration 114 / 87 / 8. The stated certainty is informative (fold 0: 90+ -> 78 % right,
+75-89 -> 72 %, 50-74 -> 49 %, below 50 -> 25 %), so it can feed the confidence marks of the edition.
+
+What was restored, as the readers report it: technical and rare words that the word list had replaced
+by frequent ones while the raw reading still showed their skeleton - aussonderungsaxiom,
+vertauschbarkeit, vereinfachung, nunmehr, distributivgesetz, widerspruchsvoll, durchschnitt,
+unabhängigkeit, physikalischen, gesamtsymbolik, abundant / inabundant, vermeidbarkeit, existenzsätze;
+names (padoa, neumann, löwenheim, brentano); split compounds; endings. What was not: short marginal
+rows, words between formulas the reader cannot see, variables read as words, places where the raw
+reading is too garbled.
+
+The recogniser cannot check these corrections. Behind an optical gate (take the new row only if the
+fold model's own CTC score is not lower by more than T nats) the gain shrinks at every T: fold 0
+strict 205 without gate, 227 at T = 20, 257 at T = 5, 281 at T = 0; in only 31 of 97 changed rows is
+the new row's score higher. The model's frame posteriors are wrong exactly where it does not know the
+word (letter errors inside never-seen words 33.9 %, inside words seen 10+ times 12.8 %), so its
+score prefers its own misreading. The sign evidence for a correction is the raw reading, read by
+someone who knows which words exist.
+
+How this answers the owner's question. A human reads a new word in this script from a partial trace
+plus knowledge: the rules of the script, German, the subject, the sentence. The recogniser had the
+trace and a trigram; the missing knowledge was not in more pages of this hand. Supplying it lifts the
+recall of never-seen words from 43 % to about 73 % with no additional training data of any kind.
+
+Limits. (1) The reference transcription was itself made by readers with this knowledge; where the ink is
+ambiguous both use the sense, and agreement there is not independent evidence of what is written.
+(2) "Ending by grammar" repairs German where the reference sometimes keeps what Bernays wrote (in
+jede nicht leere menge): those changes must stay marked in the edition. (3) One run per reader and
+fold; the readers are language models served by a company, so the stage costs money and is not
+reproducible bit for bit. (4) Pages of folds 0-2 only; the six test pages are untouched.
+
+Tools: `scripts/correct.py` (make / score / changes), `config/corrector.md`; answers and scores in
+`reports/correct_a1_lmb_text_v1.tar.gz` (from `data/correct/a1_lmb`).
+
+**Diary hand, for comparison** (`S/transfer/fh_unseen2.py`): the model trained on 49,275 lines of that
+hand reads letters of never-seen words with 35.2 % error and of words seen 10+ times with 19.6 %
+(10+ letters: 41.3 against 21.4 %; 7-9 letters: 27.6 against 22.7 %). The gap is smaller than for
+Bernays (7-9 letters: 31.3 against 13.5 %) but it is there with fifty times the data; these lines are
+the ones a later alignment round added and their edition text expands abbreviations, so the absolute
+figures are too high.
+
+**Exam, cheaper readers with the sheets:** Sonnet 88.9 % (unseen and decoder wrong: 90.0 %), Haiku
+56.7 % (45.0 %); Opus 94.4 % (95.0 %), Opus from text 81.1 % (82.5 %).
