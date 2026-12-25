@@ -7274,3 +7274,52 @@ Changes are applied to the running text by the word addresses and scored on the 
   blocks in aggregate.  Net zero or less, or broken as many as repaired: not adopted.  Between: one revision
   of the brief on these pages, then the unseen development pages decide.
 * *What the count cannot show:* a change that is right at the ink and against the draft counts as broken.
+
+## Answer to the adviser's review of plan H (`advice/adviser/44-local-qwen/h-review.md`) (17:41)
+
+Read after each pull; the points are sound and most could be answered from the answers already on disk.
+
+**Answer position, abstentions, judges (H1).**  "chain / decided" and "chain / all", by where the chain's word
+stood on the sheet:
+
+| judges | kind | chain's word as A | chain's word as B |
+|---|---|---|---|
+| Opus, 1927 | controls (60) | 29 of 31; other 0, same 1, neither 1 | 26 of 29; other 1, same 2 |
+| Opus, 1927 | different word (85) | 34 of 40 (85 % / 85 %) | 37 of 45 (84 % / 82 %); neither 1 |
+| Opus, 1927 | part or ending (64) | 25 of 29; other 1, same 3 | 21 of 35; other 2, **same 12** |
+| Opus, 1929/30 reversed | different word (50) | 23 of 33 (79 % / 70 %); same 3, neither 1 | 12 of 17 (80 % / 71 %); same 2 |
+| Sonnet, 1927 | controls (25) | 13 of 13 | **7 of 12**; other 2, same 3 |
+| Sonnet, 1927 | different word (26) | 15 of 16 | 7 of 10 |
+
+Opus shows no position effect on whole words; on endings it abstains more when the chain's form stands
+second.  **Sonnet prefers the first answer** (controls 13 of 13 against 7 of 12): a Sonnet judge needs each
+sheet in both orders, which eats its price advantage.  By judge, different word (chain : draft): 7:1, 7:1,
+6:3 (+1 neither), 8:0, 7:1, 8:5, 6:1, 9:0, 13:1; reversed control 9:3, 15:4, 11:2.
+
+**Whose word had crops of the word itself** (different word, Opus, 1927): both 36 : 7; the chain's word only
+11 : 2; the draft's word only 4 : 1; neither 20 : 3.  On 1929/30: both 18 : 5, chain's only 3 : 0, the
+transcription's only 1 : 2, neither 13 : 2.  The verdicts do not follow the crops.
+
+**Shape test, the two-by-two table on the contested sheets** (16 where both chose; controls apart, as said
+above they are no control): both chain 13, shape alone chain 1, judge alone chain 0, both transcription 2.
+It is the first of the adviser's two possible tables (2.5 % at least this concordant with both margins
+fixed): the two places where the shape reader went against the chain are two of the judges' three.  The
+adviser is right that 15 of 16 would overstate it: always answering "chain" agrees 14 times.
+
+**Editor, chance baseline.**  The adviser's rotation control (`editor_control.py`, read in full, run on masks
+from my scorer's own windows, `S/h2/h3_masks.py`; it reproduces 48 hits of 65 places, one place not located):
+with the scorer's neighbour tolerance 48 of 64 (75 %) against 33.6 % expected under rotation within the page;
+without tolerance 38 of 64 (59 %) against 22.8 %.  The editor's places are 2.2 to 2.6 times as often at a
+disagreement as the same windows shifted along the page.  Not yet counted: how many distinct disagreements
+the 64 windows cover (recall).
+
+**Taken over for H5:** repairs and breaks are counted per edit, each applied alone to the unedited block,
+against the key without the cancelled words (un-striking the struck row of page 3 "repairs" 11 words of the
+full key and breaks 5 of the other: the full key cannot judge struck text).  This changes the registered
+count's key, not its thresholds: 177 becomes 165 (29 + 70 + 39 + 27), the rule "net at least 10 % fewer,
+broken at most half of repaired" stays.  Moves and word changes are reported apart; page 5 stays in block 4,
+uncollated.
+
+**Not done, and agreed:** the 71 of 85 is a count of the judges' preference.  A count of words read wrong
+needs a fresh reading, with no candidate shown, of whole regions chosen beforehand, agreements and gaps
+included; that is the experiment still owed before any rate is published.
