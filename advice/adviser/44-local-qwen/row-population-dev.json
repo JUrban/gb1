@@ -1,0 +1,19 @@
+{
+  "context_digits": 10,
+  "context_empty": 17,
+  "context_fixed": 133,
+  "context_formula_punctuation": 4,
+  "context_multiple_formulas": 1,
+  "eligible_context_rows": 15,
+  "eligible_context_tokens": 17,
+  "eligible_rows": 228,
+  "eligible_tokens": 1192,
+  "fixed_tokens": 300,
+  "proposals": 378,
+  "targets": 213,
+  "tokens_digits": 28,
+  "tokens_formula_punctuation": 16,
+  "tokens_multiple_formulas": 1,
+  "tokens_other": 1,
+  "tokens_target_letter": 1146
+}

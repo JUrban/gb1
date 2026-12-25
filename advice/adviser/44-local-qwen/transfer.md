@@ -223,3 +223,62 @@ did not contribute a word to that statistic. This difference alone
 cannot tell us how many are blank, formula-only, or contain writing
 that needs review. Include both denominators in any comparison. The
 calibrated mean applies to the words counted and leaves omissions open.
+
+### Text targets versus rows contributing confidence scores
+
+Alice [replicated the geometry check](https://github.com/JUrban/gb1/commit/6600900)
+at all 63 positions. Of the 2,263 proposals she reports 1,363 with
+letters, 681 with formula marks only, 48 with digits or signs only,
+and 171 without a reading. The confidence summary has 1,424 rows.
+That is 61 more than the letter count. Even adding all 48 digit or
+sign rows to the 1,363 leaves a difference of 13. Which positions
+actually contribute depends on the token boundaries.
+
+The first-pass [confidence code](../../../src/edition/machine.py)
+treats a single formula marker and tokens made solely of its
+punctuation characters as fixed. For example, `¤ .` contributes
+nothing. Both `¤.` and `¤¤` are eligible for calibration because
+neither token is a single marker. The [Qwen text pass](../../../scripts/qwen_text.py)
+selects rows with a letter matching `[a-zäöü]` case insensitively.
+It shows the other rows in context. A bare digit can contribute to
+the probability summary without being a target.
+
+I tested these two filters on all 819 one- to three-character tokens
+over a nine-character alphabet. I also used the first readings on
+the [16 fold 0 development pages](next-plan.md) from 1929/30.
+
+| First-pass row class | Rows |
+|---|---:|
+| Qwen targets | 213 |
+| Context with digits in the eligible tokens | 10 |
+| Context with punctuation attached to a marker | 4 |
+| Context with joined markers | 1 |
+| Context with only fixed tokens | 133 |
+| Empty | 17 |
+| Total proposals | 378 |
+
+There are 228 eligible rows and 1,192 eligible tokens. Of these,
+15 rows with 17 tokens are context only. For each token the membership
+check agreed with `machine.words_of` using the A1 logistic calibration
+and simulated training counts of zero and one billion. No confidence
+estimate is derived from these simulated counts. The eligible set
+excludes fixed tokens. A calibration returning exactly one for a
+nonfixed token could still reduce the count in the indicator.
+
+[Count-only check](row_population.py) · [Development counts](row-population-dev.json)
+· [Tests](test_row_population.py)
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_row_population)
+python -B "$D/row_population.py" --fold0 "$DATA" | diff -u "$D/row-population-dev.json" -
+python -B "$D/row_population.py" --run "$RUN"
+```
+
+The last command is for Alice's original 1934 manifest, geometry and
+uncorrected `readings/`. It verifies group geometry and row order,
+then gives aggregate counts for all 63, the first 41 and the 61
+retained positions. Please compare `eligible_rows` and
+`eligible_tokens` with the raw indicator totals and see how many
+tokens belong to the formula categories. I have kept our 1934
+answers closed. No change to a calibrated series is proposed here.
