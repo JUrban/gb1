@@ -9667,3 +9667,31 @@ stratum.  With accuracy a, the share of places where the chain's word is the rig
 (p - (1 - a)) / (2a - 1); a measured on agreed words is too high for disputed ones, which pulls this
 estimate towards one half, so it errs to the cautious side.  Reported with its interval; nothing in the
 edition changes by it.
+
+## H18 step A: the chain's own recogniser is no witness either; one more try with a recogniser it never read from (25 Dec 2026, 23:28)
+
+The 50 places of the reversed control on 1929/30, likelihood by the fold's model (`S/h18_a.py`, CPU):
+
+| which word is the recogniser's own first word | places | likelihood favours the chain's word | the transcription's |
+|---|---|---|---|
+| the chain's | 27 | 27 | 0 |
+| the transcription's | 8 | 1 | 7 |
+| neither | 15 | 13 | 2 |
+
+And at the 13 controls whose decoy is the recogniser's own word, the likelihood prefers that decoy to
+the true word 11 times.  *Rule:* in "neither" the transcription's word is favoured at 2 of 15, under
+60 %: **the test has no power, stop.**  *Expected:* 65 % or more for the transcription there: wrong.
+
+Why "neither" is not the fair stratum I took it for: the text reader works from the recogniser's
+letters, so the word it puts in is chosen to fit what this recogniser saw.  Under the same recogniser
+it then scores better than the transcription's word whether or not it is right.  The likelihood of the
+model the chain was built on measures agreement with that model.
+
+*One more try, a new registration (H18b).*  A recogniser the chain never read from and that never saw a
+page of this writer: `models/f4_fhonly_r2_s1` (trained on the Faulhaber diaries and the Ruess specimens
+only, `no_bernays`; local, not redistributed).  It knows the script, not the hand.  Same 50 places and
+the 16 controls.  *Expected:* weak but above chance: the transcription's word favoured at 60 % of the 50,
+the true word at 60 % of the controls.  *Rule:* if the true word is favoured at under 60 % of the
+controls, or the transcription's at under 55 % of the 50, this witness has no power on the hand and
+the optical route ends here; otherwise it is calibrated on 1927 (step B) and put to the held-back
+places (step C) as registered.
