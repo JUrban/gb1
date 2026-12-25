@@ -3121,7 +3121,7 @@ against A's figures of the fold run on the same rows (text pass, and text pass +
 beats A on the pilot pages; the decision for the edition's chain is made on B and C of the confirmation
 pages, not on the pilot.
 
-## The two witnesses and the look add up on the pilot pages; the eye on fresh pages (25 Dec, 02:05)
+## The two witnesses and the look add up on the pilot pages; the eye on fresh pages (25 Dec, 02:04)
 
 Pilot pages (fold 0; 83 rows, 446 tokens, 436 words), chain C = recogniser + eye -> text pass -> look again
 (`config/look_again_eye.md`; one Opus reader, 79 tool calls, log clean, 236,000 tokens):
@@ -3175,7 +3175,7 @@ of 25 Dec 01:12, now a fold): the target scheme is not where the words are lost.
 not trained.  One thing not tested: whether a skeleton as the `raw` line serves the text pass better than
 the spelled raw reading (that would cost a text pass of Opus on the pilot pages; left).
 
-## Confirmation: the eye helps the text pass, the stack does not beat the present chain; the edition is read with A (25 Dec, 02:17)
+## Confirmation: the eye helps the text pass, the stack does not beat the present chain; the edition is read with A (25 Dec, 02:14)
 
 Confirmation pages (fold 2: 1, 2, 16, 17, 18, 41, 42, 43; 110 rows, 695 tokens, 682 words).  Readers: Opus;
 text pass 11 tool calls (94,000 tokens), look-again 78 tool calls (248,000 tokens); logs clean.
@@ -3214,7 +3214,7 @@ how the eye's figure falls with the size of the gallery (1,000 / 300 / 100 / no 
 chain with no trained recogniser at all (eye -> look).  That is the measure of how transferable this is to
 a hand with little transcription.
 
-## How many labelled outlines does the untrained reader need?  Plan, before the run (25 Dec, 02:24)
+## How many labelled outlines does the untrained reader need?  Plan, before the run (25 Dec, 02:17)
 
 The eye read pages 41-43 (fold 2; 50 scored rows, 291 tokens, 285 words) with the gallery of all pages
 outside the fold (979 spellings, 78 pages): 46 word errors = 16.1 % with punctuation ignored (63 = 21.6 % as
@@ -3232,4 +3232,20 @@ Reported: word errors with punctuation ignored and as scored, outlines left open
 One run each, no repetition; three pages are a small sample (a difference of 10 words is about 3.5 points),
 so only the shape of the curve is claimed.  What it is for: on a new hand, G0 is what one gets with no
 transcription at all and G2 with an afternoon's labelling.
+
+## The edition run with chain A: text pass done (25 Dec, 02:19)
+
+Reading `data/readings_ngram_a1` (A1 split model, last checkpoint, all 125 pages, language model with all
+transcribed text).  Rows to read: 724 on 84 pages (575 untranscribed shorthand rows on 78 pages and all rows
+of pages 49, 73, 78, 86, 110, 111, which have no alignment).  Transcribed rows are shown as known text,
+formula rows and non-text rows as one context line (`correct.py pages --known`, `config/corrector_known.md`).
+
+Text pass: six Opus readers in consecutive page groups (24, 13, 11, 14, 12, 10 pages), 7 to 17 tool calls
+each, logs clean (no path outside the own folder), 493,000 tokens together.  Every page has an answer file,
+every listed row is a row to read (checked with `correct_api.page_rows`).  332 of 724 rows changed, 527
+declared changes: alt 195, raw 212, ending 40, conjecture 80.  Answers: `data/correct/a1_edition/text_v1_opus`.
+
+Look-again pass: seven Opus readers (18, 13, 11, 9, 12, 10, 11 pages; 96 to 105 rows each, 179 sheets),
+gallery of all transcribed pages except the test pages (1,171 spellings), `config/look_again_known.md`.
+Running.
 
