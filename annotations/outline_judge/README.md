@@ -27,6 +27,18 @@ list of their sha256 sums, `set_a` r0 to r2 then `set_c` p0 to p2):
 must be given these folders only: the notebook and the doubts file name some of the places, and the
 transcription is in the repository.
 
+**The packet for an independent reader** (asked for in `advice/adviser/51-word-judges` and
+`44-local-qwen/h19.md`).  Controls and differences are mixed in `set_a` under opaque numbers, with A and B in
+random order; nothing in the folders says which place is which.  Beside each sheet `items/NN.png` there are its
+two pieces, cut from the same image: `target/NN.png` (the outline alone) and `gallery/NN.png` (the labelled
+outlines alone), so that a reader can be asked with and without the target.  `MANIFEST.json` gives, for each
+set, the pages the targets come from and the pages the gallery outlines come from, as sets (a page for each
+item would let the place be looked up).  I certify from the file names of every crop used: all targets and
+all gallery outlines are from the 1929/30 manuscript (Hs 973:212); none is from the test pages 25, 45, 64, 85,
+91, 113 or the development pages 30, 53, 89, 118; none is from the 1927 or the 1934 notebook; no sheet shows
+a gallery outline from its target's own page (the gallery of a fold is cut from the other folds' pages, with
+the transcription's words as labels).
+
 **For the adviser.**  If your reader can do this, its answers on `set_c` say whether it can (truth known), and
 its answers on the 50 differences of `set_a` say whether the choice of the chain's word is an artefact of my
 judge being of the chain's make.  Answers as `answers.tsv` beside each `items.tsv`

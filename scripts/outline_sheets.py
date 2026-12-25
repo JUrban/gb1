@@ -12,6 +12,7 @@ from PIL import Image, ImageDraw, ImageFont, ImageOps
 from autoalign import line_logprobs, load_model
 from htr.forced import word_spans
 S = "/tmp/claude-1001/s/330651796628/scratchpad"
+PARTS = "--parts" in sys.argv; FILES = {}
 mode, keyfile, out = sys.argv[1:4]; MARGIN = int(sys.argv[sys.argv.index("--margin") + 1]) if "--margin" in sys.argv else 16
 FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"; font = lambda n: ImageFont.truetype(FONT, n)
 core = lambda t: re.sub(r"[^a-zäöü]", "", t.lower())
@@ -56,11 +57,12 @@ def compose(it, crop, out_png):
         d, ex, how = exemplars(it, it["cand"][lab]); ims = []
         for g, f in ex:
             e = ImageOps.invert(Image.open(f"{d}/{f}").convert("L")); ims.append((g, e.resize((max(1, int(e.width * 2.2)), max(1, int(e.height * 2.2))), Image.LANCZOS)))
-        blocks.append((lab, it["cand"][lab], how, ims))
+        blocks.append((lab, it["cand"][lab], how, ims)); FILES.setdefault(it["id"], []).extend(f for _, f in ex)
     H = 40 + big.height + 30 + sum(34 + max([e.height for _, e in ims] + [10]) + 28 for _, _, _, ims in blocks) + 20
     can = Image.new("L", (max(W, big.width + 60), H), 255); d = ImageDraw.Draw(can); y = 6
     d.text((6, y), "THE OUTLINE (cut out of its row; strokes at the edges may belong to neighbours):", fill=0, font=f1); y += 34
     can.paste(big, (30, y)); d.rectangle((26, y - 3, 30 + big.width + 3, y + big.height + 2), outline=0, width=2); y += big.height + 30
+    split = y - 12
     for lab, word, how, ims in blocks:
         d.text((6, y), f"{lab}: \"{word}\"   outlines of this hand from other pages ({how}):" if ims else f"{lab}: \"{word}\"   (no labelled outline of this word or of words like it)", fill=0, font=f1)
         y += 34; x = 20; h = max([e.height for _, e in ims] + [10])
@@ -69,6 +71,9 @@ def compose(it, crop, out_png):
             can.paste(e, (x, y)); d.text((x, y + e.height + 2), g, fill=0, font=f2); x += max(e.width, 12 * len(g)) + 40
         y += h + 28
     can.save(out_png)
+    if PARTS:                                            # the same sheet in two pieces: the outline alone, the labelled outlines alone
+        for name, box in (("target", (0, 0, can.width, split)), ("gallery", (0, split, can.width, can.height))):
+            q = out_png.replace("/items/", f"/{name}/"); os.makedirs(os.path.dirname(q), exist_ok=True); can.crop(box).save(q)
 
 shutil.rmtree(out, ignore_errors=True); T = collections.Counter(); widths = []
 for it in K:
@@ -81,4 +86,5 @@ for it in K:
     widths.append(xr[1] - xr[0]); compose(it, im.crop((xr[0], 0, xr[1], im.height)), f"{jd}/items/{n}.png"); T["sheets"] += 1
     with open(f"{jd}/items.tsv", "a", encoding="utf-8") as f:
         f.write(f"{n}\t{it['cand']['A']}\t{it['cand']['B']}\n")
+json.dump(FILES, open(f"{out}/gallery_files.json", "w"), indent=0)
 print(dict(T), "| width of the cut, px: median", sorted(widths)[len(widths) // 2] if widths else None, "min", min(widths) if widths else None, "max", max(widths) if widths else None)

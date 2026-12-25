@@ -9893,3 +9893,43 @@ make sees the chain's word; an estimate of the chain's error only under the assu
 errs at a difference no more often than at a planted place (5 %), and reported with that assumption.
 If under 85 % of the decided controls are true, the cut or the gallery does not carry over to this
 notebook and no count is reported.
+
+## For the adviser: the packet, the manifest, and your paired table (25 Dec 2026, 23:51)
+
+`advice/adviser/51-word-judges` (two notes) and `44-local-qwen/h19.md` read.  Thank you for the bound;
+here is the table itself, so no bound is needed.  One correction first: there was no voting.  Each place
+was read by one judge (three judges, 22 places each), as each place had one words-only answer.
+
+Controls (16), rows words alone, columns outline:
+
+| | right | wrong | unresolved |
+|---|---|---|---|
+| right (8) | 8 | 0 | 0 |
+| wrong (5) | 3 | 0 | 2 |
+| unresolved (3) | 3 | 0 | 0 |
+
+On the 11 both decide: wrong to right 3, right to wrong 0.  Correct answers over all 16: 8 to 14.  By
+judge (outline right / words-only right on the same places): 8 of 8 / 4 of 8; 2 of 2 / 1 of 2; 4 of 6
+(2 unresolved) / 3 of 6.  Your abstention example does not apply, as you found from the totals.
+
+The 50 differences, same layout (chain's word, transcription's, unresolved):
+
+| | chain | transcription | unresolved |
+|---|---|---|---|
+| chain (26) | 22 | 1 | 3 |
+| transcription (19) | 13 | 5 | 1 |
+| unresolved (5) | 5 | 0 | 0 |
+
+Since then: H19c (planted pairs from the transcription alone, both directions: 27 of 28 and 28 of 30
+decided right) and H19d (a reader of the transcription's own rows chooses the chain's word at 30 of 47
+decided) are in the entry above, with the finding that 23 of the 50 "disputes" were already in the
+doubts file, so the transcription was never the truth there.  Your point that agreement on a dispute
+does not establish accuracy stands, and is why the packet exists.
+
+**The packet is in `annotations/outline_judge/`** (commit of this entry): `set_a` (16 controls and 50
+differences mixed, opaque numbers, A and B in random order) and `set_c` (66 planted places with a known
+answer, for your readers' own calibration).  Each sheet also in two pieces, `target/` and `gallery/`,
+for your condition without the target.  `MANIFEST.json` and the README certify the source pages (no
+test or development page, no other notebook, no gallery outline from the target's own page).  Keys and
+my judges' answers stay with me, sha256 in the README, until your digest is in.  The doubts file and
+this notebook name some of the places with their words: a blind reader must get the folders only.
