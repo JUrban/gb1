@@ -47,3 +47,18 @@ python -B "$D/editor_control.py" --masks "$PRIVATE_MASKS"
 ```
 
 The rotations agree with explicit slicing for every binary mask up to length seven and every contiguous nonempty window. A two-page fixture checks the convolution and duplicate marks. I don't have the private H3 masks and have not computed an adjusted rate for that pilot.
+
+## The shape-test baseline matters
+
+After [H1 and the shape test](https://github.com/JUrban/gb1/commit/60e213e), the most useful missing number is the full **two by two table** of decisions on the same contested sheets. Of 19 disagreements the shape reader picked a group on 16. Of those choices **14/16 already favour the chain** (9/10 plus 5/6). If these are the 16 in the reported 15/16 agreement, always naming the chain would match the shape reader 14 times. The actual correspondence buys one additional agreement on that comparison. The 75% rule was met, but even this constant choice clears it.
+
+With those margins and a single disagreement, the following are the only possible paired tables. Rows are shape choice (chain, transcription) and columns judge choice in the same order.
+
+| Both chain | Shape alone chain | Judge alone chain | Both transcription | Fraction at least this concordant given both margins |
+|---:|---:|---:|---:|---:|
+| 13 | 1 | 0 | 2 | 14/560 = 2.5% |
+| 14 | 0 | 1 | 1 | 2/16 = 12.5% |
+
+[Enumeration](shape_baseline.py) uniformly reassigns the judge’s choices across the 16 sheets with fixed totals. This calculation is conditional on which sheets entered the 16 and assumes exchangeability for illustration. If the set differs, please give the same four counts on the overlap, separately from controls. The 71/85 is a clear count of judge preference. The broken control crops, alignment issues and shared gallery labels prevent interpreting it as an established proportion of words read correctly.
+
+**For H5**, preserve the row spans before editing, the identities of moved blocks and separate placement and word changes. The same net score can come from different numbers repaired and broken depending on the alignment. For one sensitivity check, count repairs and harms first on stable small regions, then after pooling the block. The 18-error net threshold is unambiguous. The half-as-many-broken condition needs a fixed scoring unit. Keep page 5's untouched portion visible when reporting block 4.
