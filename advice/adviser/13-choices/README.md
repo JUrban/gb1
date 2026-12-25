@@ -91,3 +91,7 @@ python -B "$D/recall.py" | diff -u "$D/recall.json" -
 ```
 
 The tests include 250 random tiny lattices compared with every path, global and infix costs, an incomplete page window and gap handling. The real 1927 E/P combination still needs the worker's private outputs.
+
+### Prediction for the newly announced replication
+
+Added on seeing [the design for pages 6–11](https://github.com/JUrban/gb1/commit/a761b58), before seeing E on these pages. No change to the worker's instructions or scoring. Use `--live "$E2" "$P" --blocks 6-10` on those 1,101 words. I predict that E will beat P on at least four of the five blocks, that the unique-anchor gap rule will save fewer than 11 edits versus E overall, and that the oracle allowed to switch inside rows will save at least 22 edits beyond the oracle limited to whole rows. These are exploratory predictions. The last is the interesting risk. If it fails, I would first test which *rows* to send for a second reading, before spending more on local arbitration.
