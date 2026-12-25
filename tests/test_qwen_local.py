@@ -354,3 +354,58 @@ def test_text_context_is_a_no_write_no_inference_preflight():
             local.check_text_context(folder, server, [7, 7])
         with raises(ValueError):
             local.Ask(server, None).text_size(images=["unused"])
+
+
+def test_recorded_page_never_regenerates_evidence():
+    with tempfile.TemporaryDirectory() as root:
+        folder = fixture(root)
+        server = Fake()
+        results = local.run("text", folder, server)
+        page = folder / "pages/p007.txt"
+        page.write_text(SAMPLE.replace("wort 7", "sechs"))
+        requests = folder / "local/requests"
+        files = {f: f.read_bytes() for f in requests.glob("*.json")}
+        with raises(FileNotFoundError):
+            local.run("text", folder, server)
+        assert files == {f: f.read_bytes() for f in requests.glob("*.json")}
+        page.write_text(SAMPLE)
+        deleted = next(iter(files))
+        deleted.unlink()
+        with raises(FileNotFoundError):
+            local.run("text", folder, server)
+        assert not deleted.exists() and len(server.sent) == 2
+        # Both derived files missing means genuinely unfinished. Reuse the
+        # surviving group and send just the other one.
+        (folder / "answers/p007.json").unlink()
+        (folder / "local/pages/p007.json").unlink()
+        assert local.run("text", folder, server)[0]["answer_sha256"] == results[0]["answer_sha256"]
+        assert len(server.sent) == 3
+
+
+def test_reject_stale_cached_model_and_image_counts():
+    with tempfile.TemporaryDirectory() as root:
+        folder = fixture(root)
+        server = Fake()
+        local.run("text", folder, server)
+        (folder / "answers/p007.json").unlink()
+        (folder / "local/pages/p007.json").unlink()
+        path = next((folder / "local/requests").glob("*.json"))
+        original = local.decode(path.read_bytes())
+        for fields in ({"model": "other"}, {"images": 1}, {"images": False}):
+            path.write_bytes(local.encoded(dict(original, **fields)))
+            with raises(ValueError):
+                local.run("text", folder, server)
+            assert not (folder / "local/pages/p007.json").exists()
+        assert len(server.sent) == 2
+
+
+def test_timeout_affects_transport_only():
+    p = local.argparse.ArgumentParser()
+    local.arguments(p)
+    base = ["text", "--out", "private"]
+    for extra, seconds in (([], 600), (["--timeout", "1800"], 1800)):
+        with patch.object(local, "run") as run:
+            local.main(p.parse_args(base + extra))
+        assert run.call_args.args[2].timeout == seconds
+    with raises(ValueError):
+        local.main(p.parse_args(base + ["--timeout", "0"]))

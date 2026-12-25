@@ -103,9 +103,10 @@ class VerifyCache(Server):
 class Ask:
     """One reader page. Reuse exactly matching completed requests after an interruption."""
 
-    def __init__(self, server, cache):
+    def __init__(self, server, cache, *, cache_only=False):
         self.server = server
         self.cache = cache
+        self.cache_only = cache_only
         self.calls = []
 
     def body(self, *, system, prompt, images, schema, max_tokens, tag):
@@ -148,9 +149,12 @@ class Ask:
         path = self.cache / (digest + ".json")
         if path.exists():
             record = decode(path.read_bytes())
-            if record["sha256"] != digest:
+            if (record.get("sha256") != digest or record.get("model") != self.server.model or
+                    type(record.get("images")) is not int or record["images"] != len(images)):
                 raise ValueError("Stale local response")
         else:
+            if self.cache_only:
+                raise FileNotFoundError(f"{tag}: no matching cached request for a recorded page")
             start = time.monotonic()
             result = self.server.request("/v1/chat/completions", body)
             if len(result["choices"]) != 1 or result["choices"][0]["finish_reason"] != "stop":
@@ -222,7 +226,9 @@ def read_one(folder, stage, page, server, context, preserve_spacing=False, reade
         raise FileNotFoundError(f"Cannot verify incomplete local page {fn}")
     if out.exists() and not stats.is_file():
         raise FileExistsError(f"Existing answer has no local provenance: {out}")
-    ask = Ask(server, folder / "local" / "requests")
+    # Once the page receipt exists, a miss means the inputs changed or the cache
+    # is incomplete. Never regenerate evidence for a recorded decision.
+    ask = Ask(server, folder / "local" / "requests", cache_only=stats.is_file())
     if stage == "text":
         import qwen_text
         answer = qwen_text.read_page(folder, page, ask, context, preserve_spacing)
@@ -321,6 +327,7 @@ def arguments(parser):
                        help="offline check of completed local answers against inputs and cache, no writes")
     check.add_argument("--check-context", action="store_true",
                        help="text only, count exact prompt and output budgets on the server without generation")
+    parser.add_argument("--timeout", type=int, default=600, help="loopback socket timeout in seconds (default 600)")
     parser.add_argument("--port", type=int, default=PORT, help="llama-server on 127.0.0.1 only")
     parser.add_argument("--reader-profile", type=Path, help="private run identity JSON with verified model hashes")
     parser.add_argument("--alias", default=ALIAS, help="expected llama-server model name")
@@ -329,7 +336,9 @@ def arguments(parser):
 def main(a):
     pages = [int(p) for p in a.pages.split(",")] if a.pages is not None else None
     client = VerifyCache if a.verify_cache else Server
-    server = client(a.port, a.alias, reasoning_budget=a.reasoning_budget)
+    if a.timeout <= 0:
+        raise ValueError("Expected a positive socket timeout")
+    server = client(a.port, a.alias, timeout=a.timeout, reasoning_budget=a.reasoning_budget)
     if a.check_context:
         if a.step != "text":
             raise ValueError("--check-context supports prepared text passes only")

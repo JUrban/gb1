@@ -76,6 +76,10 @@ The server returns constrained JSON. An invalid structure or truncation fails th
 
 Rerun an interrupted command unchanged. Every pass has a private `local/requests/` cache keyed by the SHA-256 of the entire request, plus `local/pages/` containing timings and an answer digest. A completed page must match on replay. An existing answer without provenance is never overwritten. Keep server build, model, projector and settings fixed throughout a run. Their identities beyond the alias are **not** in the request hash. A cached reply failing layout or evidence validation is available for inspection. Use a fresh run for a changed protocol.
 
+For slow requests, `--timeout 1800` allows 30 minutes per socket operation on the loopback connection. The default is 600 seconds. Changing that timeout leaves request keys, generation limits and reader settings intact. Resume a pass with the same code revision that created its reader profile.
+
+Once a page has a `local/pages/` record, a missing matching request stops that page before it can generate replacement evidence. Restore the original input and cache or start a fresh pass. A missing derived answer can still be reconstructed from a complete, matching cache. On an unfinished page with no page record or answer, the reader sends only missing groups.
+
 ### Verify saved answers without the GPU
 
 Rerun the same `local` command with `--verify-cache`. No server, credentials or model are needed. It rebuilds the exact requests, runs the same answer validators, and compares the resulting decisions and provenance with the saved files. A missing page, missing request or conflicting result fails verification. The checker never fills a gap. It checks consistency of the local files, and cannot authenticate the original weights or establish accuracy. For the original pilot, 117 cached requests reproduced 27 completed page records across the five text conditions, image review and the three successful layout pages. Restrict layout verification to `--pages 1,2,3` there because position 4 failed.
