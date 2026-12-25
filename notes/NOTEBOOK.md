@@ -5152,3 +5152,36 @@ change of reading, and says little about the alignment of word positions: rows a
 pieces of pages 12-16 and 21), and there the carried addresses keep 18 of the 25 errors' worth on the
 first reading (617 -> 599).  A blinded hand check of cuts where two readings disagree, as he proposes,
 would be the direct test; with 3 to 25 errors at stake it is not where the chain loses most.
+
+## Plan: the text pass with the rows in the writer's order (07:58; nothing run yet)
+
+**Question.**  The chain reads in the order text pass, image pass, layout step.  The readers of the two
+passes therefore meet an insertion where the row finder happened to put it, in the middle of a sentence
+it does not belong to, and the text of block 12 on three different pages.  Would a reader who gets the
+rows in the order the writer wants them read correct more?  The layout record can now be carried to the
+first reading, so the question costs one text reader.
+
+**Design.**  Nine page images: 10-16, 20, 21 (the pages of the three-page chain and the two reworked
+pages 20 and 21; the four other later pages have next to no layout entries and are left out).  Arm C's
+first reading, as for T0a and T0b.  The 22 Opus records carried to the first reading (entry of 07:51).
+A page file lists every row once, at the place where it is read: whole rows that the record moves stand
+after (or before) their target row, a block for another page stands on that page at its mark under a
+key that names its own page (`p011.03`); under the row head a `note` line says what the record knows
+(insertion and where it cuts in, words that belong to another row, struck by the writer, heading, set
+apart).  Words are not moved inside rows and nothing is removed.  Instruction: `config/corrector.md`
+unchanged plus a short section on the order (`config/corrector_order.md`, written before the run, not
+changed after).  One Opus reader, the brief of T0a word for word except for the list of pages and one
+sentence on the keys.  Answers are routed back to their pages, applied as T0a's were, the carried record
+is carried on to the new reading and applied.
+
+**Measure.**  Word errors with the layout step applied (insertions placed, drafts kept) on blocks 12,
+13, 14, 16, 20, 21 (1,112 words).  Baselines, same first reading, same carried record, page order:
+T0a **349**, T0b **355** (per block 102 46 79 33 59 30 and 104 48 80 33 63 27).  Block 10 is reported
+beside it (baseline 59; its baseline reader had pages 1-9 as context, the new one starts at page 10, so
+it is not part of the measure).
+
+**Expectation.**  325 to 350 errors: a gain of 5 to 25 against the mean of the two runs, most of it in
+block 12.  Probability 0.6 that the new arm is below both runs, 0.4 that it is 10 or more below both.
+**Rule.**  The order of the chain changes only if the new arm is at 339 or below (10 under the better
+run).  Between 340 and 355 the order stays as it is and the question is closed for the text pass; above
+355 the notes did harm and I look at where.
