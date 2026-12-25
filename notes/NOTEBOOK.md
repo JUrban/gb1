@@ -6647,3 +6647,35 @@ with the 117-page list; only the 72 are read.
   0.55 of 341 is **119 to 188 errors** with the layout record applied and struck text kept.
 * Layout readers a to i (pages 39-47, 50-73 and three leaves) launched at 13:57; j to r follow when
   these are back.
+
+## Plan: a second judge for the three places left open on pages 59 and 99 (13:59; nothing built yet)
+
+Runs beside the layout readers of N79; one Opus reader, about 80k tokens; no page of the test set.
+
+**Open after the blind reader and the first judge** (`notes/transcription_doubts.md`, last section):
+(1) 99.12, *trivialen* (blind reader, "probable", with 43.20) or *Tripeln* (the other worker, from the
+argument); (2) the short sign between the numerals and the k of 99.17 and 99.18, *oder* (blind reader,
+"probable") or *bis* (the other worker); (3) the first word of 59.04, *Achtung* (the other worker) or
+*Richtung*.
+
+**Design.**  A judge who is told none of the candidates and is asked to compare strokes, as in the
+first judge's packet (`S/advk/build.py`).  24 labelled rows of the 1929/30 manuscript, shuffled, with
+the transcription's words: five with *trivial-* (31.20, 33.27, 37.01, 37.22, 43.20), the only *bis*
+(30.01), five *oder* (51.21, 7.18, 88.08, 88.12, 17.02), four *und* (60.03, 18.01, 23.16, 41.06),
+*Richtung* (17.13), four *Betrachtung* (83.15, 30.06, 88.07, 97.05), *Betracht* (47.02) and three
+words in A-…-ung (*Anordnung* 22.17, *Ableitung* 61.02, *Anwendung* 80.02).  Four unlabelled outlines,
+shuffled: 99.12, 99.03, the word of 99.18, the first word of 59.04.  Stage 2, opened after the answer to
+stage 1 is written: the ends of rows 99.17 and 99.18 and the heading line of 59.
+No labelled *Tripel* and no labelled *Achtung* exist, and one *bis*: the judge can confirm a labelled
+candidate, it cannot confirm an unlabelled one.
+
+**Expectation.**  (1) 99.12 goes with the labelled *trivial-* words and apart from the pair 99.03 =
+99.18: 0.55; with the pair: 0.3.  (2) the sign: *oder* 0.45, *bis* 0.25, *und* 0.15, undecided 0.15.
+(3) the first word of 59.04: beginning not that of *Richtung* 17.13 and of none of the three A-words,
+ending as in *Betrachtung*: 0.5.
+**Rule.**  The transcription is not touched.  A row of the doubts table changes from "open" to
+"supported by the ink" only where this judge's first choice is a labelled word at "probable" or better
+and agrees with the blind reader (two readers who did not see each other's answers); if the judge puts
+99.12 with the unlabelled pair, the row stays open and says that two readers disagree; for 59.04 the
+entry becomes *Richtung* only if the judge finds the beginning of 17.13 in it, otherwise it stays
+"[Achtung or Richtung]" with what the judge saw.
