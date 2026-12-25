@@ -59,7 +59,7 @@ pages), and on logic formulas a Sonnet reader typed 57 of 76 right against Opus 
 Since 25 December all 92 pages of `edition/ms1927` carry the collated text (1,940 changes, 1,366 of them
 formulas; 5.8 million tokens for the 82 pages collated after the test, 71,000 a page).  What is left of the difference from the draft transcription after it (228 of 1,812 words on the held-back blocks) was put place by place to blind judges: by their verdicts 31 to 56 of the 1,812 words are the chain's errors and most of the rest the draft's; judges of the chain's own kind, so not an error rate (`reports/ms1927.md`, section 2h).  Struck-out text is printed at its place as ~~struck~~ in the page files.
 
-**Stage 10, the third look at single letters** (`scripts/ms1927/letters.py`, brief `config/letter_judge.md`; H15 in the notebook).
+**Stage 10, the third look at single letters, under test** (a control showed the planted test below can be passed without the photograph; `reports/ms1927.md`, 2k) (`scripts/ms1927/letters.py`, brief `config/letter_judge.md`; H15 in the notebook).
 Where the collator and the second formula reader type different letters at three or more places of one page, that is
 one question, and it is asked once: a judge (Opus) sees the rows with the letter blanked, the two candidates without
 whose they are, and rows of other pages where both readers typed each.  On the 1927 edition 60 of 148 doubtful formulas

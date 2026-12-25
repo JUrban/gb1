@@ -9263,3 +9263,52 @@ German capitals; 60 to 75 % of the 64 scored rows overall.  *Rule:* if the text 
 the planted tests do not show that the judge reads the ink, and section 2k and the edition's README
 must say so; below 70 % the statement stands with this figure beside it; between, both are reported
 and the questions where text alone is right are named.
+
+## H15: the text-only control gets 65 of 66 right; the planted tests did not test the ink.  A judge without the typed row, registered (25 Dec 2026, 22:58)
+
+**Control result** (one Opus reader, 41,142 tokens, log clean, no image in its folder): **65 of 66 rows
+right from the typed rows alone**, 61 of 62 at certainty 60 or more.  Its reasons are the context: "series
+A, B, C", "S beside T", "usual formula A(a)".  The one miss is the row whose true letter is 𝔘 ("schema
+letter A; U possible").  I expected 60 to 75 %.  *Rule (85 % or more):* **the planted tests do not show
+that the judge reads the ink.**  What they show is that the typed surroundings of a blank give the
+letter away, in rows typed from a correct key.  Withdrawn: "64 of 64 right" as evidence for the stage,
+in the report (2k), the edition's README, the page notes and the pipeline report; they are corrected
+with this entry's commit.
+
+What is left as evidence that the image judge looked at the ink: three rows where it went against what
+the text suggests (the 𝔘 row that the text-only reader got wrong; the two rows where it named a third
+sign against the key), and on the 1927 edition the one verdict against the collator, which I checked on
+the photograph.  That is not a validation.
+
+The consequence for the eleven verdicts on the 1927 edition is worse than for the test: there the typed
+row is the collator's reading, so a judge that leans on the typed surroundings leans towards the
+collator.  Ten of eleven verdicts went to the collator.  They may be right; the design cannot tell.
+
+**Also from the adviser** (`49-letters`, "Two letter decisions can move each other's addresses"): real
+defect in `letters.py apply` (the second replacement was addressed in the already changed formula).
+Fixed: all places are found in the first reading as typed and replaced together (`swap_many`), the result
+must equal the intended symbols or the change is withheld and the mark stays; their case is a test, in
+both orders of the questions (164 of 164 pass).  Their audit `original_places.py` on my applied lists,
+before and after the fix: 54 reviewed, 3 tokens with more than one question, 0 printed differences.
+The lists are byte for byte the same.
+
+**H15c, registered: the judge is not shown the typed row.**  Brief `config/letter_judge_blind.md`: the
+judge gets the row images, the two candidates, the number of places, and the reference rows of other
+pages (typed, the letter marked, as before); it is told that one of the two candidates is written in
+the row and the other is not, and asked which.  Nothing typed about the row in question: a reader
+without the image has nothing to go on (chance is one half).  This is also the cleaner stage: a third
+reading that depends on neither of the first two.
+
+* *Test:* the same 46 planted rows of the two-sided test (`letters.py planted --blind`, same rows and
+  labels), three Opus judges, about 190,000 tokens.  The two rows where the key is in doubt (page 120
+  row 3, page 11 row 8) are reported apart; 44 rows are scored.
+* *Expected:* three quarters of the 44 decided; of those 85 % right.  Lower than with the typed row,
+  because the judge now has to find the sign.
+* *Rule:* at 85 % or more of the decided rows right (and at least 33 decided), the eleven questions of
+  the 1927 edition are put again in this form (`letters.py packet --blind`: only rows in which neither
+  reading has one of the two letters outside the disputed places; 43 of the 50 rows, question 9 has
+  none), four judges, about 220,000 tokens.  A verdict of the first round then stands only where the
+  blind judge gives the same letter at four fifths of that question's rows; where it does not, or the
+  question has fewer than two such rows, the marks come back and the page's table says so.  Below 85 %:
+  stage 10 is taken out of the edition (all marks back, the verdicts kept in the table as an untested
+  third reading) and the chain's name goes back to v2 for the edition.

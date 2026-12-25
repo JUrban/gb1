@@ -88,3 +88,26 @@ def test_the_verdicts_change_a_letter_settle_a_formula_and_show_in_the_page():
         L.cmd_apply([f"{d}/KEY.json", f"{d}/answers", f"{d}/lists", "--by", "judge-model", "--skip", "1"])       # a verdict held back
         t = json.load(open(f"{d}/lists/P1.json"))["tokens"]
         assert t[0]["text"].count("mathfrak{B}") == 2 and not t[0]["third"]["settles"] and t[2]["third"]["settles"]
+
+
+def test_two_verdicts_on_one_formula_do_not_move_each_others_places():
+    """The other worker's case (advice/adviser/49-letters): the first reading is A+B=C, the second B+C=C, both letter
+    questions go to the second reader.  The result is B+C=C whatever the order of the questions; a letter that is to
+    become two different letters at two places does so; a Greek command is not glued to the letter after it."""
+    assert L.swap_many("A+B=C", {"A": {0: "B"}, "B": {0: "C"}}) == ("B+C=C", 2)
+    assert L.swap_many(r"\mathfrak{K}a \to \mathfrak{K}b", {"FRK": {0: r"\mathfrak{L}", 1: "R"}}) == (r"\mathfrak{L}a \to Rb", 2)
+    assert fnorm(L.swap_many("fx = fy", {"f": {1: r"\phi"}})[0]) == fnorm(r"fx = \phi y")
+    for order in ((0, 1), (1, 0)):
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(f"{d}/lists"); os.makedirs(f"{d}/answers/j1")
+            toks = [dict(text="$A+B=C$", struck=False, row=r, k=1, cert=90, second=dict(text="$B+C=C$", same=False)) for r in (1, 2, 3)]
+            json.dump(dict(tokens=toks, second_formula_reading=dict(by="m", formulas_only_the_second_reader_has=[])), open(f"{d}/lists/P.json", "w"))
+            qs = [dict(q=1, page="P", collator="A", second="B", label=dict(A="collator", B="second"), references=dict(A=1, B=1),
+                       rows=[dict(row=f"x{i + 1:02d}", tokens=[dict(k=i, places=[0])]) for i in range(3)]),
+                  dict(q=2, page="P", collator="B", second="C", label=dict(A="second", B="collator"), references=dict(A=1, B=1),
+                       rows=[dict(row=f"x{i + 1:02d}", tokens=[dict(k=i, places=[0])]) for i in range(3)])]
+            json.dump([qs[i] for i in order], open(f"{d}/KEY.json", "w"))
+            open(f"{d}/answers/j1/answers.tsv", "w").write("".join(f"1\tx{i:02d}\tB\t99\t-\n2\tx{i:02d}\tA\t99\t-\n" for i in (1, 2, 3)))
+            L.cmd_apply([f"{d}/KEY.json", f"{d}/answers", f"{d}/lists", "--by", "m"])
+            for t in json.load(open(f"{d}/lists/P.json"))["tokens"]:
+                assert fnorm(t["text"]) == fnorm("$B+C=C$") and t["third"]["settles"] and t["third"]["was"] == "$A+B=C$"

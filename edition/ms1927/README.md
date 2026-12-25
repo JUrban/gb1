@@ -147,7 +147,7 @@ plain long formula on those 54 pages is right about nine times in ten; a marked 
 wrong than right in at least one symbol.  The 38 other pages have short formulas only and no second
 reading.
 
-**A third look at single letters.**  Many of the marked formulas are one question asked again and again:
+**A third look at single letters** (under test: a control showed that the planted test described below can be passed from the typed rows without the photograph, 65 of 66; see `reports/ms1927.md`, section 2k, correction).  Many of the marked formulas are one question asked again and again:
 on a page the first reader types one letter and the second another at every place (60 of the 148 marked
 formulas hold such a pair).  For each pair with three or more places on a page (eleven questions on eight
 pages; a twelfth is a word typed two ways and was left out) a third reader was shown the rows with the

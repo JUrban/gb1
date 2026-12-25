@@ -6,9 +6,11 @@ and rows of the same manuscript where both readers typed each candidate.
 
     letters.py pairs LISTS [LISTS ...] [--min 3]            counts of such letter pairs (no reader, no text)
     letters.py planted OUT KEY.json [--judges 3] [--one-sided]   the test: planted questions on 1929/30 rows, key apart
-                                                            (--one-sided: one candidate without reference rows)
+                                                            (--one-sided: one candidate without reference rows;
+                                                            --blind: the judge is not shown the typed row)
     letters.py score KEY.json FOLDER [FOLDER ...]           judges' answers against the key of the planted test
-    letters.py packet OUT KEY.json RUN:LISTS [...]          the stage: one question per letter pair and page, key apart
+    letters.py packet OUT KEY.json RUN:LISTS [...] [--blind]   the stage: one question per letter pair and page, key apart
+                                                            (--blind: no typed row; only rows that hold the pair nowhere else)
     letters.py apply KEY.json ANSWERS LISTS [...] --by M    the verdicts into the lists (token["third"], list["third_look"])
 
 LISTS are folders of collated token lists with the second reading (collate.py apply, then formula_check.py).
@@ -90,6 +92,39 @@ def clean(tex, M):
 WORDS = ("\\text", "\\mbox", "\\mathrm", "\\textrm", "\\textit", "\\mathit", "\\hbox", "\\rm", "\\it", "\\bf")
 
 
+def swap_many(tex, changes):
+    """`tex` with letters replaced at places counted in the formula as it stands: changes = {letter: {place: new TeX}}.
+    All places are found first and replaced together, so one replacement cannot move the address of another (the
+    other worker's case, advice/adviser/49-letters: A+B=C with A -> B and B -> C must give B+C=C)."""
+    toks = re.findall(r"\\[a-zA-Z]+|\\.|.", tex); out = []; n = collections.Counter(); i = 0; wordy = []; depth = 0; done = 0
+    def hit(sym, piece):
+        nonlocal done
+        new = (changes.get(sym) or {}).get(n[sym]); n[sym] += 1
+        if new is None: return piece
+        done += 1; return new
+    while i < len(toks):
+        t = toks[i]
+        if t == "{":
+            depth += 1
+        elif t == "}":
+            if wordy and wordy[-1] == depth: wordy.pop()
+            depth -= 1
+        if t in WORDS:
+            if i + 1 < len(toks) and toks[i + 1] == "{": wordy.append(depth + 1)
+            elif depth: wordy.append(depth)
+            out.append(t); i += 1; continue
+        if t in ("\\mathfrak", "\\mathcal") and i + 3 < len(toks) and toks[i + 1] == "{" and toks[i + 3] == "}":
+            out.append(hit(("FR" if t == "\\mathfrak" else "SC") + toks[i + 2], "".join(toks[i:i + 4]))); i += 4; continue
+        if not wordy and (len(t) > 1 or t.isalpha()):
+            f = fnorm(t) if t.startswith("\\") and len(t) > 2 else [t]
+            new = hit(f[0], t) if len(f) == 1 else t
+            out.append(new + (" " if new != t and new.startswith("\\") and new[-1].isalpha() and i + 1 < len(toks) and toks[i + 1].isalpha() else ""))
+        else:
+            out.append(t)
+        i += 1
+    return "".join(out), done
+
+
 def swap(tex, sym, how, which=None):
     """`tex` (clean LaTeX of one formula) with the places of the letter `sym` passed through `how`; the number of places
     found.  `which`: only the places with these numbers (0, 1, ... in the order of writing).  Letters inside
@@ -146,6 +181,7 @@ def strips(pg, box, wide=True):
     return out
 
 
+BRIEF_BLIND = open(f"{HERE}/config/letter_judge_blind.md", encoding="utf-8").read()   # the judge who is not shown the typed row
 BRIEF = open(f"{HERE}/config/letter_judge.md", encoding="utf-8").read()      # the judge's brief, word for word
 
 PLAN = [  # (letter, letter, rows questioned of each, reference rows of each)
@@ -164,7 +200,7 @@ def cmd_planted(argv):
     from PIL import Image
     import alignfmt
     out, keyfile = argv[0], argv[1]; nj = int(argv[argv.index("--judges") + 1]) if "--judges" in argv else 3
-    one = "--one-sided" in argv; plan = PLAN_ONE_SIDED if one else PLAN
+    one = "--one-sided" in argv; plan = PLAN_ONE_SIDED if one else PLAN; blind = "--blind" in argv
     rnd = random.Random(1517 if one else 1515); M = macros_of(open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read())
     RB = json.load(open(f"{HERE}/annotations/row_boxes.json"))["pages"]
     rows = []                                                # (page, row, tokens, symbols of its formulas)
@@ -208,7 +244,7 @@ def cmd_planted(argv):
             pg = Image.open(f"{HERE}/data/pages/p{r[0]:03d}.png").convert("L"); ims = strips(pg, RB[f"{r[0]:03d}"]["rows"][r[1]])
             for im, s in zip(ims, "ab"): im.save(f"{d}/rows/x{n:02d}_{s}.png")
             text, places = row_text(r[2], M, truth, lambda x: BOX)
-            q.append(f"* **x{n:02d}** ({'one image' if len(ims) == 1 else 'two halves'}; {places} place{'s' if places != 1 else ''}): {text}")
+            q.append(f"* **x{n:02d}** ({'one image' if len(ims) == 1 else 'two halves'}; {places} place{'s' if places != 1 else ''})" + ("" if blind else f": {text}"))
             key.append(dict(q=qi, row=f"x{n:02d}", truth=inv[truth], letter=truth, other=Y if truth == X else X, page=r[0], line=r[1], judge=os.path.basename(folders[(qi - 1) % nj]),
                             refs_both=bool(ref[X]) and bool(ref[Y])))
         open(f"{d}/question.md", "w", encoding="utf-8").write("\n".join(q) + "\n")
@@ -223,7 +259,7 @@ def cmd_planted(argv):
         open(f"{d}/refs.md", "w", encoding="utf-8").write("\n".join(rf))
         print(f"q{qi} {X} / {Y}: rows {len(ax)} + {len(ay)} (pool {len(px)} / {len(py)}), references {len(ref[X])} / {len(ref[Y])} -> {d}")
     for f in folders:
-        open(f"{f}/BRIEF.md", "w", encoding="utf-8").write(BRIEF)
+        open(f"{f}/BRIEF.md", "w", encoding="utf-8").write(BRIEF_BLIND if blind else BRIEF)
     os.makedirs(os.path.dirname(os.path.abspath(keyfile)), exist_ok=True)
     json.dump(key, open(keyfile, "w", encoding="utf-8"), indent=0)
     print(len(key), "planted rows in", len(plan), "questions; key ->", keyfile)
@@ -251,7 +287,7 @@ def cmd_packet(argv):
     from PIL import Image
     out, keyfile = argv[0], argv[1]; pairs_ = [x.split(":") for x in argv[2:] if ":" in x and not x.startswith("--")]
     mn = int(argv[argv.index("--min") + 1]) if "--min" in argv else 3; per = int(argv[argv.index("--per-judge") + 1]) if "--per-judge" in argv else 3
-    rnd = random.Random(1516); L = {}; run_of = {}
+    rnd = random.Random(1516); L = {}; run_of = {}; blind = "--blind" in argv
     for run, lists in pairs_:
         for f in sorted(os.listdir(lists)):
             if f.endswith(".json"):
@@ -302,13 +338,24 @@ def cmd_packet(argv):
             t = L[name][k]; a, b = fnorm(t["text"]), fnorm(t["second"]["text"]); w = disputed(a, b, u, v)
             if swap(typed(t["text"]), u, lambda x: BOX)[1] == a.count(u) and w:
                 marks[id(t)] = (u, w, lambda x: BOX); rows_.setdefault((t.get("pg") or name, t["row"]), []).append((k, sorted(w)))
-        q = [f"# Question {qi}", "", f"* **A** = `{tex_of(lab['A'])}`", f"* **B** = `{tex_of(lab['B'])}`", "", "## The rows", ""]; kr = []
-        for n, ((pg, row), items) in enumerate(rows_.items(), 1):
+        q = [f"# Question {qi}", "", f"* **A** = `{tex_of(lab['A'])}`", f"* **B** = `{tex_of(lab['B'])}`", "", "## The rows", ""]; kr = []; n = 0
+
+        def clean_row(pg, row, items):
+            """neither reading has one of the two letters in this row outside the disputed places"""
+            want = collections.Counter({k: len(w) for k, w in items}); ks = {id(L[name][k]): k for k in want}
+            for t in row_tokens(name, pg, row):
+                if t.get("struck") or "$" not in t["text"]: continue
+                a = fnorm(t["text"]); b = fnorm((t.get("second") or {}).get("text") or ""); d = want.get(ks.get(id(t)), 0)
+                if a.count(u) != d or v in a or (b and (b.count(v) != d or u in b)): return False
+            return True
+        for (pg, row), items in rows_.items():
+            if blind and not clean_row(pg, row, items): continue
             ims = image(pg, row, True)
             if not ims: continue
+            n += 1
             for im, s_ in zip(ims, "ab"): im.save(f"{d}/rows/x{n:02d}_{s_}.png")
             places = sum(len(w) for _, w in items)
-            q.append(f"* **x{n:02d}** ({'one image' if len(ims) == 1 else 'two halves'}; {places} place{'s' if places != 1 else ''}): {row_typed(name, pg, row, marks)}")
+            q.append(f"* **x{n:02d}** ({'one image' if len(ims) == 1 else 'two halves'}; {places} place{'s' if places != 1 else ''})" + ("" if blind else f": {row_typed(name, pg, row, marks)}"))
             kr.append(dict(row=f"x{n:02d}", page=pg, line=row, tokens=[dict(k=k, places=w) for k, w in items]))
         open(f"{d}/question.md", "w", encoding="utf-8").write("\n".join(q) + "\n")
         rf = [f"# Question {qi}: reference rows", ""]; nref = {}
@@ -329,7 +376,7 @@ def cmd_packet(argv):
         key.append(dict(q=qi, judge=os.path.basename(jf), page=name, collator=u, second=v, label={Lb: ("collator" if lab[Lb] == u else "second") for Lb in "AB"}, rows=kr, references=nref))
         print(f"q{qi}: {kind(u, v)}; rows {len(kr)}, places {sum(len(w) for r in kr for w in [x['places'] for x in r['tokens']])}, references {nref['A']} / {nref['B']} -> {d}")
     for k in range(nj):
-        if os.path.isdir(f"{out}/j{k + 1}"): open(f"{out}/j{k + 1}/BRIEF.md", "w", encoding="utf-8").write(BRIEF)
+        if os.path.isdir(f"{out}/j{k + 1}"): open(f"{out}/j{k + 1}/BRIEF.md", "w", encoding="utf-8").write(BRIEF_BLIND if blind else BRIEF)
     os.makedirs(os.path.dirname(os.path.abspath(keyfile)), exist_ok=True); json.dump(key, open(keyfile, "w", encoding="utf-8"), indent=0)
     print(len(key), "questions in", nj, "folders; key ->", keyfile)
 
@@ -382,7 +429,7 @@ def cmd_apply(argv):
         for t in toks:
             th = t.get("third")
             if not th: continue
-            a, b = fnorm(t["text"]), fnorm(t["second"]["text"] or ""); a2, b2 = list(a), list(b); text = t["text"]; ok = True
+            a, b = fnorm(t["text"]), fnorm(t["second"]["text"] or ""); a2, b2 = list(a), list(b); changes = {}; wanted = 0
             for k in th["looks"]:
                 if not k["judged"]: continue
                 u, v = k["u"], k["v"]; win = u if k["judged"] == "collator" else v
@@ -391,13 +438,19 @@ def cmd_apply(argv):
                         for d in range(i2 - i1):
                             if a[i1 + d] == u and b[j1 + d] == v: a2[i1 + d] = b2[j1 + d] = win
                 if k["judged"] == "second":                  # the printed formula takes the second reader's letter at those places
-                    m = re.fullmatch(r"(\s*\$)(.*)(\$\s*)", text, re.S)
-                    new, n = swap(typed(m.group(2)), u, lambda x: tex_of(v), set(k["places"])) if m else (None, 0)
-                    if m and fnorm(new).count(v) == fnorm(text).count(v) + len(k["places"]): text = m.group(1) + new + m.group(3)
-                    else: ok = False
+                    for pl in k["places"]: changes.setdefault(u, {})[pl] = tex_of(v); wanted += 1
             for k in th["looks"]:
                 k.pop("u"); k.pop("v")
-            if text != t["text"]: th["was"] = t["text"]; t["text"] = text; T["formulas with a letter changed"] += 1
+            ok = True
+            if changes:                                      # every place addressed in the first reading as it was typed, all replaced together
+                m = re.fullmatch(r"(\s*\$)(.*)(\$\s*)", t["text"], re.S)
+                new, n = swap_many(typed(m.group(2)), changes) if m else (None, 0)
+                if m and n == wanted and fnorm(new) == a2:
+                    th["was"] = t["text"]; t["text"] = m.group(1) + new + m.group(3); T["formulas with a letter changed"] += 1
+                else:
+                    ok = False; th["withheld"] = "the letter could not be placed in the typed formula; nothing changed"; T["changes withheld"] += 1
+                    for k in th["looks"]:
+                        if k["judged"] == "second": k["judged"] = None
             th["settles"] = bool(ok and a2 == b2 and any(k["judged"] for k in th["looks"])); T["formulas looked at"] += 1; T["formulas settled"] += th["settles"]
         D["third_look"] = dict(by=by, questions=qs)
         json.dump(D, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
