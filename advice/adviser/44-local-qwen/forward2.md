@@ -120,3 +120,44 @@ random stream and report their count. [Tests](test_page_bootstrap.py)
 compare the original function when all draws have words, exercise
 redraws with a two-page population and reject inconsistent support.
 No new answers or alternate selections.
+
+## Results on 25 other pages
+
+**The forward reader passed all four conditions.** It saved 22 word
+errors on 1,093 reference words, from 321 to 299 (29.37% to 27.36%).
+It helped 12 pages and hurt one. Eleven tied, and one had no scored
+words. Gross savings were 28 and costs six. The exact mean for
+permuted option positions was 328.8781 errors. The actual assignment
+beat that mean by 29.8781.
+
+[Aggregate report](forward2-counts.json) · [Reader](forward2.py) · [Scorer](forward2_eval.py)
+
+| Quantity | Count |
+|---|---:|
+| Projected rows | 532 |
+| Eligible / changed | 334 / 83 |
+| Clean reference rows | 189 |
+| Eligible / changed among these | 162 / 41 |
+| Scored rows helped / harmed / tied | 26 / 5 / 158 |
+| Requests / retries / failures | 25 / 0 / 0 |
+| Prompt / generated tokens | 80,953 / 2,563 |
+
+The 10,000 paired page draws give an interval of **1.11 to 2.89
+percentage points saved**, centred here on the observed 2.01-point
+saving. No draw had zero words. The 25 permutation groups include
+44 targets in groups with a constant choice of rank. These contribute
+to total errors but cannot distinguish assignment from rank usage.
+
+The CPU server took 2,088.4 seconds for the reading loop, excluding
+model verification, load and replay. The GPU worked on the other
+notebooks throughout. Two offline runs produced identical reports.
+A separate computation used `editdistance.eval` on lists of words
+and averaged over every eligible option position observed on the
+same page at the same list length, including repetitions. It gave
+the same gross counts, page wins and losses and exact control mean
+195654320027/594914320.
+
+This result supports testing the same procedure with the GPU
+runtime. It does not establish that the CPU output matches the GPU
+or the quality of full correction. Keep the two development tests
+and the notebook transfer separate.

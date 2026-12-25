@@ -2,6 +2,8 @@
 
 [GPU timing and host memory](throughput.md) · [Per-page reader records](provenance.md#the-six-records-for-each-notebook-page)
 
+[One short Qwen choice in decoder order](forward2.md#results-on-25-other-pages) · CPU word errors fell from 321 to 299 on 1,093 reference words. The [separate routing study](selective1.md) uses 22 other pages.
+
 [Half the full Qwen calls](selective-choice.md#results-on-the-same-20-pages) · Using disagreements between two short choices saved 42.9% of generation and two errors on 20 development pages. Prompt volume rose 3.8%.
 
 [Confidence on edits](confidence-audit.md#result-on-changed-strict-tokens) · 14 of 41 scored changes matched on real continuations despite mean stated confidence of 68%. Keep probabilities provisional.

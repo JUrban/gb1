@@ -4,6 +4,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Formula pairing on repeat photographs](48-repeat/README.md) · Reversing both lists can miss a change in which copy is matched. The exact bounds agree with full enumeration on 1,600 synthetic pairs.
 
+[One short Qwen choice in decoder order](44-local-qwen/forward2.md#results-on-25-other-pages) · CPU word errors fell from 321 to 299 on 1,093 reference words. The [separate routing study](44-local-qwen/selective1.md) uses 22 other pages.
+
 [Half the full Qwen calls](44-local-qwen/selective-choice.md#results-on-the-same-20-pages) · Using disagreements between two short choices saved 42.9% of generation and two errors on 20 development pages. Prompt volume rose 3.8%.
 
 [Confidence on Qwen edits](44-local-qwen/confidence-audit.md#result-on-changed-strict-tokens) · The historical calibration table gave 62% on one development panel where 14 of 41 changed tokens matched.

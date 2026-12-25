@@ -1,0 +1,48 @@
+{
+  "pages": 25,
+  "coverage": {
+    "rows": 532,
+    "targets": 334,
+    "switches": 83,
+    "nonfirst_rank": 83,
+    "scored_targets": 162,
+    "scored_switches": 41
+  },
+  "usage": {
+    "failed": 0,
+    "requests": 25,
+    "retries": 0,
+    "prompt": 80953,
+    "generated": 2563
+  },
+  "scored": 189,
+  "tokens": 1093,
+  "first": 321,
+  "errors": 299,
+  "delta": {
+    "saved": 22,
+    "helped": 26,
+    "harmed": 5,
+    "ties": 158,
+    "gross_saved": 28,
+    "gross_cost": 6
+  },
+  "better_pages": 12,
+  "worse_pages": 1,
+  "unchanged_pages": 11,
+  "unscored_pages": 1,
+  "empty_resamples": 0,
+  "saved_points": 2.0128,
+  "ci95": [
+    1.1092,
+    2.8866
+  ],
+  "control": {
+    "groups": 25,
+    "constant_rank_targets": 44,
+    "mean_fraction": "195654320027/594914320",
+    "expected": 328.8781,
+    "advantage": 29.8781
+  },
+  "qualified": true
+}
