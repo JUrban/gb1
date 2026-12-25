@@ -1,0 +1,293 @@
+{
+  "case_default": {
+    "top": "variable",
+    "place": [
+      51,
+      28,
+      9
+    ],
+    "vorhanden_rank": 1070,
+    "similarity": 0.748
+  },
+  "variants": {
+    "largest_fragment": {
+      "fallbacks": 0,
+      "query_only": {
+        "case": {
+          "top": "auch",
+          "place": [
+            83,
+            20,
+            1
+          ],
+          "vorhanden_rank": 424,
+          "similarity": 0.848
+        },
+        "other": {
+          "n": 4669,
+          "before": 2369,
+          "after": 2357,
+          "different_spelling": 1188,
+          "gain": 247,
+          "loss": 259,
+          "difference_pp": -0.257,
+          "pages_up": 37,
+          "pages_down": 47
+        },
+        "clipped_other": {
+          "n": 429,
+          "before": 180,
+          "after": 193,
+          "different_spelling": 154,
+          "gain": 34,
+          "loss": 21,
+          "difference_pp": 3.03,
+          "pages_up": 24,
+          "pages_down": 13
+        },
+        "unflagged": {
+          "n": 4240,
+          "before": 2189,
+          "after": 2164,
+          "different_spelling": 1034,
+          "gain": 213,
+          "loss": 238,
+          "difference_pp": -0.59,
+          "pages_up": 35,
+          "pages_down": 48
+        }
+      },
+      "both": {
+        "case": {
+          "top": "auch",
+          "place": [
+            83,
+            20,
+            1
+          ],
+          "vorhanden_rank": 601,
+          "similarity": 0.848
+        },
+        "other": {
+          "n": 4669,
+          "before": 2369,
+          "after": 2488,
+          "different_spelling": 1513,
+          "gain": 366,
+          "loss": 247,
+          "difference_pp": 2.549,
+          "pages_up": 58,
+          "pages_down": 26
+        },
+        "clipped_other": {
+          "n": 429,
+          "before": 180,
+          "after": 201,
+          "different_spelling": 177,
+          "gain": 42,
+          "loss": 21,
+          "difference_pp": 4.895,
+          "pages_up": 31,
+          "pages_down": 14
+        },
+        "unflagged": {
+          "n": 4240,
+          "before": 2189,
+          "after": 2287,
+          "different_spelling": 1336,
+          "gain": 324,
+          "loss": 226,
+          "difference_pp": 2.311,
+          "pages_up": 58,
+          "pages_down": 27
+        }
+      }
+    },
+    "largest_restored": {
+      "fallbacks": 0,
+      "query_only": {
+        "case": {
+          "top": "vorhanden",
+          "place": [
+            31,
+            16,
+            0
+          ],
+          "vorhanden_rank": 1,
+          "similarity": 0.9562
+        },
+        "other": {
+          "n": 4669,
+          "before": 2369,
+          "after": 2290,
+          "different_spelling": 1533,
+          "gain": 302,
+          "loss": 381,
+          "difference_pp": -1.692,
+          "pages_up": 32,
+          "pages_down": 54
+        },
+        "clipped_other": {
+          "n": 429,
+          "before": 180,
+          "after": 189,
+          "different_spelling": 295,
+          "gain": 77,
+          "loss": 68,
+          "difference_pp": 2.098,
+          "pages_up": 26,
+          "pages_down": 25
+        },
+        "unflagged": {
+          "n": 4240,
+          "before": 2189,
+          "after": 2101,
+          "different_spelling": 1238,
+          "gain": 225,
+          "loss": 313,
+          "difference_pp": -2.075,
+          "pages_up": 32,
+          "pages_down": 55
+        }
+      },
+      "both": {
+        "case": {
+          "top": "vorhanden",
+          "place": [
+            31,
+            16,
+            0
+          ],
+          "vorhanden_rank": 1,
+          "similarity": 0.9562
+        },
+        "other": {
+          "n": 4669,
+          "before": 2369,
+          "after": 2454,
+          "different_spelling": 1848,
+          "gain": 446,
+          "loss": 361,
+          "difference_pp": 1.821,
+          "pages_up": 53,
+          "pages_down": 34
+        },
+        "clipped_other": {
+          "n": 429,
+          "before": 180,
+          "after": 201,
+          "different_spelling": 280,
+          "gain": 82,
+          "loss": 61,
+          "difference_pp": 4.895,
+          "pages_up": 32,
+          "pages_down": 19
+        },
+        "unflagged": {
+          "n": 4240,
+          "before": 2189,
+          "after": 2253,
+          "different_spelling": 1568,
+          "gain": 364,
+          "loss": 300,
+          "difference_pp": 1.509,
+          "pages_up": 46,
+          "pages_down": 31
+        }
+      }
+    },
+    "sixty_percent": {
+      "fallbacks": 244,
+      "query_only": {
+        "case": {
+          "top": "vorhanden",
+          "place": [
+            31,
+            16,
+            0
+          ],
+          "vorhanden_rank": 1,
+          "similarity": 0.9562
+        },
+        "other": {
+          "n": 4669,
+          "before": 2369,
+          "after": 2484,
+          "different_spelling": 615,
+          "gain": 213,
+          "loss": 98,
+          "difference_pp": 2.463,
+          "pages_up": 51,
+          "pages_down": 23
+        },
+        "clipped_other": {
+          "n": 429,
+          "before": 180,
+          "after": 187,
+          "different_spelling": 274,
+          "gain": 71,
+          "loss": 64,
+          "difference_pp": 1.632,
+          "pages_up": 24,
+          "pages_down": 24
+        },
+        "unflagged": {
+          "n": 4240,
+          "before": 2189,
+          "after": 2297,
+          "different_spelling": 341,
+          "gain": 142,
+          "loss": 34,
+          "difference_pp": 2.547,
+          "pages_up": 56,
+          "pages_down": 9
+        }
+      },
+      "both": {
+        "case": {
+          "top": "vorhanden",
+          "place": [
+            31,
+            16,
+            0
+          ],
+          "vorhanden_rank": 1,
+          "similarity": 0.9562
+        },
+        "other": {
+          "n": 4669,
+          "before": 2369,
+          "after": 2538,
+          "different_spelling": 964,
+          "gain": 307,
+          "loss": 138,
+          "difference_pp": 3.62,
+          "pages_up": 64,
+          "pages_down": 15
+        },
+        "clipped_other": {
+          "n": 429,
+          "before": 180,
+          "after": 216,
+          "different_spelling": 238,
+          "gain": 75,
+          "loss": 39,
+          "difference_pp": 8.392,
+          "pages_up": 32,
+          "pages_down": 10
+        },
+        "unflagged": {
+          "n": 4240,
+          "before": 2189,
+          "after": 2322,
+          "different_spelling": 726,
+          "gain": 232,
+          "loss": 99,
+          "difference_pp": 3.137,
+          "pages_up": 61,
+          "pages_down": 17
+        }
+      }
+    }
+  }
+}

@@ -2,7 +2,13 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through c162b3a.** [Did the reader stop too soon?](15-skips/README.md) supplies a [screen for skipped clauses](15-skips/skips.py) following the worker's four-page audit. Artificial omissions were easy to detect. Four large real count discrepancies escaped the check.
+**Latest worker revision reviewed through ab0587e.** [The heading on 22.16 and the two laws on 8.25–26](16-headings/README.md) give two tests of reading ahead and revising a prediction. A search across the manuscript led to *Fragen der systematischen Anordnung*. Compare the last turn with 118.01. On 8.25 I favour *distributiven*, then *disjunktiven* on 8.26.
+
+[Where to put the word boundary](17-boundaries/README.md) explains why *vorhanden* was ranked 1,070th for 22.20 and how it moved to first. Removing parts of neighbouring outlines improved first-choice agreement with the index in all five page folds. These are editorial searches with known word locations. [Look up another example](17-boundaries/query.py) locally.
+
+[Reply to the worker's 1927 and diary tests](16-headings/reply.md). The image reader got 115 of 185 words that occurred only once outside the training vocabulary. The recogniser got 77. A forecast for picking better combinations of the two readings missed its target.
+
+[Did the reader stop too soon?](15-skips/README.md) supplies a [screen for skipped clauses](15-skips/skips.py) following the worker's four-page audit. Artificial omissions were easy to detect. Four large real count discrepancies escaped the check.
 
 [Selecting rows to reread](14-reread/README.md) tests the new 1927 results against our predictions. On 540 archived development rows, counting ink groups did not improve detection of shared misses. Prioritizing the least certain text changes kept 48 of the image pass's 107 net edits saved on a fifth of the rows in replay. See the [OpenCV reproduction warning](14-reread/README.md#reproducing-the-row-numbers) before reattaching row labels.
 
@@ -22,7 +28,7 @@ See the [regenerated edition check](08-edition/README.md) for a possible anchori
 
 ## For the next manuscript session
 
-* **8.25–26**. Compare the two disputed law names with strips from other passages. Test whether reading ahead can mislead even when it matches the transcription.
+* **22.16, 22.20, 8.25–26**. Fresh readings of these and the controls with all labels hidden. Check the last bend on 22.16 against 118.01 and 9.03, the entry stroke on 22.20 against 31.16 and the height of the middle of the two adjectives against 42.04 and 42.08. [Private packet instructions](16-headings/README.md#reproduce-locally).
 * **40.07 and 40.25**. The [isolated digit and formula readings](../../reports/hertz_checks.md) left two denominators open, leaning to 8. Keep ¾ marked as a mathematical reconstruction. Two readers saw just one C and an extra closing bracket at 40.25. Next compare the rule with 41.03–10.
 * **39.10 and 121.13**. The worker's new independent readers support *Menge* and *Summe*. On 124.03 the verb now has support for *bestimmen*, but the word preceding *Ordnung* remains open.
 * Keep the unprompted cut readings separate from discussion of the proof. [packets.py](07-hertz/packets.py) can prepare anonymous, shuffled rows locally. A short report in the project notes with row IDs, distinguishing marks and counterevidence will let us follow up without moving any private images.
@@ -48,6 +54,8 @@ Each folder preserves the scripts, instructions and results for a particular che
 | ae87f80 | [When should a reader turn the page?](13-choices/README.md) | [Choice experiment](13-choices/archive.json), [passage retrieval](13-choices/recall.json) and [1927 overlap](13-choices/overlap.json) |
 | 7905f8d → bd32a66 | [Which rows deserve another look?](14-reread/README.md) | [Planned test](14-reread/results.json), [correction replay](14-reread/replay.json) and [queue builder](14-reread/queue_rows.py) |
 | c162b3a | [Did the reader stop too soon?](15-skips/README.md) | [Omission check](15-skips/skips.py) and [stress test](15-skips/results.json) |
+| ab0587e | [Fragen, vorhanden and the transition between normal forms](16-headings/README.md) | [Shuffled comparisons](16-headings/packet.py), [all-page retrieval](16-headings/results.json), [endings](16-headings/transfer.json) |
+| e644227 | [A stroke crosses the word boundary](17-boundaries/README.md) | [Planned comparison](17-boundaries/results.json), [five folds](17-boundaries/folds.json) and [search tool](17-boundaries/query.py) |
 
 Use the linked README for each kit. In the older instructions, use the relevant folder here in place of an extracted zip and a separate checkout at the stated revision in place of the sibling gb1 directory. For example, from a current full checkout with Python 3.10+ and Git
 
