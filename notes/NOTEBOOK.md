@@ -8045,3 +8045,42 @@ passed-over word and a word the transcriber supplied look alike from here); for 
 thirds or more (the chain reads ink the draft leaves out). The 57 decide what the chain's real rate of
 omission is, and whether a pass for passed-over words is the next step (if the ink has the word at more
 than half of them) or not.
+
+### 25 Dec 2026, 19:47: H7b scored (words only one side has); a fault in my controls and its repair; H7d registered
+
+*H7b* (five Opus judges, 452,444 tokens, logs clean; counts only):
+
+| held-back blocks, after the second pass | words | ink for the word at the place | no ink for it there |
+|---|---|---|---|
+| the key has the word, the reading lacks it | 57 (in 29 rows) | 5 | 52 |
+| the reading has the word, the key lacks it | 29 (in 19 rows) | 29 | 0 |
+
+By group: key-only words, blocks 12-21 3 of 42 with ink, blocks 73-105 2 of 15; reading-only words 16 of 16
+and 13 of 13. At certainty 85 and more: key-only 2 with ink, 41 without; reading-only 22 with ink.
+
+*A fault in my controls.* The fourteen controls "a word both have" were built wrongly: the sheet asked
+whether the word stands a second time after itself, so their true answer was "not there", and the judges
+said so 14 times of 14 (with the 14 intended ones: 28 of 28 for "no word there"). There was therefore no
+control of the kind that matters, a word that is there and is left out of the row as given. Repaired
+before reading the result further: one more judge (97,588 tokens, log clean), 20 words both readings have,
+each taken out of the row as shown and out of the count of outlines, plus 6 of the other kind: **20 of 20
+found, 6 of 6 rejected**, all at certainty 85 or more. So where a word is on the paper at the place and the
+reading given omits it, these judges find it; the registered bar (85 % on each kind) is met after the repair.
+
+*Reading.* The 29 words only the chain has are ink the draft leaves out. Of the 57 words only the key
+has, the paper has an outline at the place for 5. But "at the place" is the catch for runs: 17 of those
+words stand alone, 39 (the builder below counts 39, the judging 40) come in 12 runs of two to eleven words,
+and for a run the place is where the alignment puts it; an addition written in the margin and passed over
+by the chain would also give "no ink here". So: single words the chain passed over, about 5 in 1,812;
+the runs are open.
+
+*H7d, registered now: where are the twelve runs?* Three Opus agents, each with the collation packets of the
+pages concerned (overview, sheets, enlarged rows, the row reading) and four runs: the key's words with the
+shared words before and after and the row the alignment points to. For each run they look over the whole
+page (between the lines, margins, marks leading elsewhere) and answer: written and unread / written and
+read at another place / the ink there is read as other words / struck out / no ink on the page / part /
+lost. About 300k tokens. I see counts only. Expectation: none firm; my guess is a third "other words" or
+"elsewhere" and the rest split between unread additions and no ink. What follows: runs "unread" are the
+chain's real omissions of additions, the gap the goal check names; if they are half or more of the 39
+words, the next step is a pass that searches each page for additions the row frames do not hold, measured
+on these same blocks; if few, additions are not where the remainder is either.
