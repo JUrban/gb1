@@ -5289,3 +5289,33 @@ page 12 <- foot of 11 <- top of 15 found complete, probability 0.75 (then block 
 would differ too (block 14: 79 against the smaller reader's 63), so equality is not expected.
 **Rule.**  The new order is used as it stands if (a) is at 395 or below.  Above that I look at whether
 the loss is in links between pages or in word-level entries before anything is read in the new order.
+
+## A layout record made on the first reading: 357 against 380; the new order stands (08:22)
+
+Two Opus readers (119k tokens, 31 tool calls, pages 12-16; 108k tokens, 55 tool calls, pages 10, 11, 20,
+21; both logs clean: no path outside their folders).  Records merged, applied to the first reading and,
+carried, to the writer's-order text-pass reading (scratch script `lf_score.sh`):
+
+| reading | as read | old record | new record | struck words removed: old, new |
+|---|---|---|---|---|
+| first reading | 772 / 584 | 564 / 391 | **543 / 382** | 536 / 392, 510 / 383 |
+| text pass (writer's order) | 643 / 468 | 380 / 250 | **357 / 240** | 352 / 250, 325 / 240 |
+
+Per block 10 12 13 14 16 20 21, text-pass reading: old 51 91 45 78 33 60 22, new 52 90 45 **50** 33 60 27.
+Expectation (365-395, within 15 of the old record): outside, on the good side (23 better).  Chain page
+12 <- foot of 11 <- top of 15 complete (probability I gave: 0.75): yes; the new reader of page 11 starts
+the block at row 3 instead of row 1 and has no mark on page 15, and the block still lands in place.
+Rule (395 or below): met.  **The new order is used as it stands.**
+
+Entries, old against new on the nine pages: rows struck as a whole 24 and 24, the same 24; whole-row
+moves 42 and 43, 39 with the same source row, 38 with the same target; moves of parts of rows 17 and 14;
+links between pages 2 and 2; marks 5 and 3.  One carry note (page 20 row 24: a partial move whose words
+the text-pass reading no longer has; dropped as designed).
+
+**Reading.**  The whole difference is block 14 (78 -> 50), minus five errors on page 21.  Page 14 is
+where three insertions meet at the end of row 21 (the new reader says their order "is my judgement");
+three records now exist for it: 78 (first Opus record), 63 (Sonnet), 50 (this one).  That is reader
+variance, larger than anything the reading shown could explain, and it argues for a second record on
+pages where several insertions meet at one place, or for a way to choose between two orders without
+the transcription (idea, not run: the text reader already sees the rows in order and is told to say
+where the order makes no sense; its remarks could be collected).
