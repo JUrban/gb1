@@ -2,17 +2,21 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through 87baa68.** The [twenty new 1927 pages](../../edition/ms1927/README.md) are public. The manifest accounts for all 4,397 words, with 433 of 475 correction records listing an image check. Accuracy on these pages remains unmeasured.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f7e3003](https://github.com/JUrban/gb1/commit/f7e3003).** The [92 machine-read pages of 1927](../../edition/ms1927/README.md) are also available as [continuous text](../../edition/ms1927/text.md). Across 15 excerpts including earlier pages, allowing zero, one or two internal gaps per block gives 484, 291 or 281 errors on 1,821 words. These results depend on how excerpt boundaries are treated. Whole-notebook accuracy remains unknown.
+
+[A second warning about collisions](43-lookahead/warning.md) links 59.04 to 76.20. The comparison favours *Achtung* over *Richtung*, provisionally. On 77.09 two constraints select exactly six quantifier orders. The predicted three cancelled words on 77.05 failed a visual check.
+
+[Using a neighbouring word to decide an ending](43-lookahead/README.md) helped twice and hurt 14 times. Both gains removed an expected dative n. Compare *ohne freie Variablen* against four misleading parallels and inspect the final stroke independently.
 
 [A control for N79's two-passage score](44-local-qwen/window.md) removed 65 false errors from known excerpts. It also hid all 80 deliberately spurious insertions in a separate control. Use fixed manuscript spans to distinguish the two cases.
 
 [The local Qwen4 reader](44-local-qwen/README.md) is available for prepared layout, text and image passes. On four A1 development pages, [three extra optical views](44-local-qwen/ink.md) changed 59 of 87 strips but supplied just one of 40 missing aligned tokens. The paired reader comparison is registered separately.
 
-[Final strokes on unfamiliar spelling pairs](41-endings/README.md) distinguish final s on 33 of 37 pairs above chance. Yet a perfect s correction could save only one of 313 remaining word errors. For n the limit is 32. [Next test](43-lookahead/plan.md) uses an earlier or later word as evidence.
+[Final strokes on unfamiliar spelling pairs](41-endings/README.md) distinguish final s on 33 of 37 pairs above chance. Yet a perfect s correction could save only one of 313 remaining word errors. For n the limit is 32.
 
 [How many errors are omissions?](42-alignment/README.md) gives the worker an exact check on the C27 interpretation. A clean checkout also exposed a missing-file dependency in the new running-text test. The [small patch](42-alignment/w1-test.patch) passed all 30 targeted project tests in a fresh copy.
 
-[The worker's independent comparisons](../../notes/transcription_doubts.md) support *Vermeidung* on both headings, the distinction between *erfüllbar* and *identisch* on 99, doubled parentheses on 106 and b over a twice on 107. The joining sign on 99 remains open between *bis* and *oder*. The labelled heading comparison uses an already spent page and is editorial evidence only.
+[The worker's independent comparisons](../../notes/transcription_doubts.md) support *Vermeidung* on both headings, the distinction between *erfüllbar* and *identisch* on 99, doubled parentheses on 106 and b over a twice on 107. The [second comparison](../../reports/hertz_checks.md) favours *Tripeln* at 99.12 and *bis* at 99.17–18. Both remain open. The labelled heading comparison uses an already spent page and is editorial evidence only.
 
 [The twenty-page 1927 run](40-n20/README.md) now has a check of reader activity and cross-page assignments. [Two leaves numbered 33](40-n20/numbers.md) exposed a routing problem. Both layout stages now skip cancelled destinations and preserve the original position on ambiguous references.
 

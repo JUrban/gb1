@@ -1,0 +1,278 @@
+{
+  "xyuz": {
+    "errors": 0,
+    "kinds": {},
+    "first": null
+  },
+  "xyzu": {
+    "errors": 18,
+    "kinds": {
+      "added": 18
+    },
+    "first": {
+      "b": 5,
+      "c": 6,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "xuyz": {
+    "errors": 0,
+    "kinds": {},
+    "first": null
+  },
+  "xuzy": {
+    "errors": 0,
+    "kinds": {},
+    "first": null
+  },
+  "xzyu": {
+    "errors": 18,
+    "kinds": {
+      "added": 18
+    },
+    "first": {
+      "b": 5,
+      "c": 6,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "xzuy": {
+    "errors": 18,
+    "kinds": {
+      "added": 18
+    },
+    "first": {
+      "b": 5,
+      "c": 6,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "yxuz": {
+    "errors": 18,
+    "kinds": {
+      "added": 18
+    },
+    "first": {
+      "b": 6,
+      "c": 0,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "yxzu": {
+    "errors": 32,
+    "kinds": {
+      "added": 32
+    },
+    "first": {
+      "b": 5,
+      "c": 6,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "yuxz": {
+    "errors": 18,
+    "kinds": {
+      "added": 18
+    },
+    "first": {
+      "b": 6,
+      "c": 0,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "yuzx": {
+    "errors": 18,
+    "kinds": {
+      "added": 18
+    },
+    "first": {
+      "b": 6,
+      "c": 0,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "yzxu": {
+    "errors": 32,
+    "kinds": {
+      "added": 32
+    },
+    "first": {
+      "b": 5,
+      "c": 6,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "yzux": {
+    "errors": 32,
+    "kinds": {
+      "added": 32
+    },
+    "first": {
+      "b": 5,
+      "c": 6,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "uxyz": {
+    "errors": 0,
+    "kinds": {},
+    "first": null
+  },
+  "uxzy": {
+    "errors": 0,
+    "kinds": {},
+    "first": null
+  },
+  "uyxz": {
+    "errors": 18,
+    "kinds": {
+      "added": 18
+    },
+    "first": {
+      "b": 6,
+      "c": 0,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "uyzx": {
+    "errors": 18,
+    "kinds": {
+      "added": 18
+    },
+    "first": {
+      "b": 6,
+      "c": 0,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "uzxy": {
+    "errors": 0,
+    "kinds": {},
+    "first": null
+  },
+  "uzyx": {
+    "errors": 18,
+    "kinds": {
+      "added": 18
+    },
+    "first": {
+      "b": 6,
+      "c": 0,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "zxyu": {
+    "errors": 18,
+    "kinds": {
+      "added": 18
+    },
+    "first": {
+      "b": 5,
+      "c": 6,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "zxuy": {
+    "errors": 18,
+    "kinds": {
+      "added": 18
+    },
+    "first": {
+      "b": 5,
+      "c": 6,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "zyxu": {
+    "errors": 32,
+    "kinds": {
+      "added": 32
+    },
+    "first": {
+      "b": 5,
+      "c": 6,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "zyux": {
+    "errors": 32,
+    "kinds": {
+      "added": 32
+    },
+    "first": {
+      "b": 5,
+      "c": 6,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "zuxy": {
+    "errors": 18,
+    "kinds": {
+      "added": 18
+    },
+    "first": {
+      "b": 5,
+      "c": 6,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "zuyx": {
+    "errors": 32,
+    "kinds": {
+      "added": 32
+    },
+    "first": {
+      "b": 5,
+      "c": 6,
+      "expected": false,
+      "actual": true
+    }
+  },
+  "or": {
+    "errors": 0,
+    "kinds": {},
+    "first": null
+  },
+  "arrow": {
+    "errors": 90,
+    "kinds": {
+      "lost": 45,
+      "added": 45
+    },
+    "first": {
+      "b": 0,
+      "c": 0,
+      "expected": true,
+      "actual": false
+    }
+  },
+  "and": {
+    "errors": 144,
+    "kinds": {
+      "lost": 144
+    },
+    "first": {
+      "b": 0,
+      "c": 0,
+      "expected": true,
+      "actual": false
+    }
+  }
+}
