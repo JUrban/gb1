@@ -5,7 +5,8 @@ is one question.  A judge gets the rows with the letter blanked, the two candida
 and rows of the same manuscript where both readers typed each candidate.
 
     letters.py pairs LISTS [LISTS ...] [--min 3]            counts of such letter pairs (no reader, no text)
-    letters.py planted OUT KEY.json [--judges 3]            the test: planted questions on 1929/30 rows, key apart
+    letters.py planted OUT KEY.json [--judges 3] [--one-sided]   the test: planted questions on 1929/30 rows, key apart
+                                                            (--one-sided: one candidate without reference rows)
     letters.py score KEY.json FOLDER [FOLDER ...]           judges' answers against the key of the planted test
     letters.py packet OUT KEY.json RUN:LISTS [...]          the stage: one question per letter pair and page, key apart
 
@@ -186,12 +187,18 @@ PLAN = [  # (letter, letter, rows questioned of each, reference rows of each)
 ]
 
 
+PLAN_ONE_SIDED = [  # the first letter has no reference rows: can a judge say "not the referenced letter"?
+    ("FRE", "FRC", (3, 2), (0, 3)), ("FRS", "FRB", (3, 2), (0, 3)), ("FRA", "A", (3, 2), (0, 3)), ("c", "r", (3, 2), (0, 3)),
+]
+
+
 def cmd_planted(argv):
     """Planted questions on 1929/30: rows whose formulas hold one of two letters by the key, never both."""
     from PIL import Image
     import alignfmt
     out, keyfile = argv[0], argv[1]; nj = int(argv[argv.index("--judges") + 1]) if "--judges" in argv else 3
-    rnd = random.Random(1515); M = macros_of(open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read())
+    one = "--one-sided" in argv; plan = PLAN_ONE_SIDED if one else PLAN
+    rnd = random.Random(1517 if one else 1515); M = macros_of(open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read())
     RB = json.load(open(f"{HERE}/annotations/row_boxes.json"))["pages"]
     rows = []                                                # (page, row, tokens, symbols of its formulas)
     for page in range(1, 126):
@@ -205,7 +212,7 @@ def cmd_planted(argv):
             syms = [s for t in toks if t["k"] == "m" for s in fnorm(clean(t["t"], M))]
             if syms: rows.append((page, lid, toks, syms))
     key = []; folders = [f"{out}/j{k + 1}" for k in range(nj)]; used = set()
-    for qi, (X, Y, (nx, ny), (rx, ry)) in enumerate(PLAN, 1):
+    for qi, (X, Y, (nx, ny), (rx, ry)) in enumerate(plan, 1):
         d = f"{folders[(qi - 1) % nj]}/q{qi}"; os.makedirs(f"{d}/rows", exist_ok=True); os.makedirs(f"{d}/refs", exist_ok=True)
 
         def pool(s, o, alone):
@@ -252,7 +259,7 @@ def cmd_planted(argv):
         open(f"{f}/BRIEF.md", "w", encoding="utf-8").write(BRIEF)
     os.makedirs(os.path.dirname(os.path.abspath(keyfile)), exist_ok=True)
     json.dump(key, open(keyfile, "w", encoding="utf-8"), indent=0)
-    print(len(key), "planted rows in", len(PLAN), "questions; key ->", keyfile)
+    print(len(key), "planted rows in", len(plan), "questions; key ->", keyfile)
 
 
 def typed(tex):

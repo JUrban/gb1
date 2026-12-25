@@ -9181,3 +9181,23 @@ of a question's rows for one candidate at certainty 60 or more).  Judges start n
 tokens.  What I expect: six to nine of the eleven questions settled; where the second reader's letter
 is one that it typed for three different letters of the collators (𝔏), the judges will mostly not
 choose it.
+
+## H15 on the 1927 edition: eleven questions answered; one more planted check before anything is applied (25 Dec 2026, 22:45)
+
+Four Opus judges, 220,400 tokens (20,000 a question), logs clean.  (The questions hold 50 rows, not the
+45 I wrote above: a slip of adding.)  Every row decided, every one at certainty 85 or more, every
+question unanimous: **ten for the collator's letter, one for the second reader's** (position 95: the
+letter the collator typed 𝔅 is 𝔏 by the judge; 4 rows).  The second reader's 𝔏 for the collators' 𝔎
+and ℭ, its plain b, z, g for German ones and its R for 𝔎 are all turned down.  The candidates stood in
+either order (the collator's letter was "A" in four questions, "B" in seven).
+
+Before applying, one thing the planted test did not cover.  In three questions the verdict went to a
+candidate that had **no reference rows** (position 95, 𝔏; positions 101 and 102, 𝔤): the judge found
+the sign unlike the references of the other candidate.  The planted question of that kind (6) only had
+the true letter on the referenced side.  **Added check, registered here:** four planted questions on
+1929/30 rows (`letters.py planted --one-sided`, 20 rows: 𝔈/ℭ, 𝔖/𝔅, 𝔄/A, c/r), in each of which the
+candidate without references is the true letter of three rows and the referenced one of two; one Opus
+judge, about 55,000 tokens; ten of the rows also stood in the first test, before another judge.
+*Expected:* at least 16 of 20 decided, at least 10 of the 12 rows of an unreferenced letter right.
+*Rule:* with 10 or more of the 12 right (and no more than one of the 8 others wrong) the three verdicts
+are applied like the rest; otherwise they are recorded in the page's table and change nothing.

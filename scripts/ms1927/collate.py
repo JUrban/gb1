@@ -756,6 +756,11 @@ WHAT = dict(insert="added", delete="taken out", replace="read differently", stru
 SECOND_FROM = 4          # symbols: from this length a formula that a second reader typed differently is printed as doubtful
 
 
+def settled(t):
+    """A third look at single letters (scripts/ms1927/letters.py) left no difference between the two readings."""
+    return bool((t.get("third") or {}).get("settles"))
+
+
 def second_reading_section(A):
     """Lines for the page: what a second, independent reading of the formulas said (none if there was no such reading)."""
     sr = A.get("second_formula_reading")
@@ -764,14 +769,30 @@ def second_reading_section(A):
     cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
     long_ = [t for t in A["tokens"] if not t["struck"] and t.get("second") is not None and len(fnorm(t["text"]) or ()) >= SECOND_FROM]
     other = [t for t in long_ if not t["second"]["same"]]; extra = sr.get("formulas_only_the_second_reader_has") or []
+    looked = [t for t in other if t.get("third")]; done = [t for t in looked if settled(t)]
+    rest = (f"; the other {len(other)} are printed as doubtful in the running text, and the second reading is given here." if not looked else
+            f"; of the other {len(other)}, {len(done)} differ only in a letter that a third look settled (below) and are printed plain, "
+            f"{len(other) - len(done)} are printed as doubtful in the running text; the second reading is given here.") if other else "."
     out = [f"**The formulas, read a second time** ({sr['by']}; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed "
            f"every formula of this page from the photograph without seeing the reading above.  Of the {len(long_)} formulas of {SECOND_FROM} or more symbols "
-           f"the two readings are the same, symbol for symbol, at {len(long_) - len(other)}"
-           + (f"; the other {len(other)} are printed as doubtful in the running text, and the second reading is given here." if other else ".")
+           f"the two readings are the same, symbol for symbol, at {len(long_) - len(other)}" + rest
            + (f"  {len(extra)} formulas only the second reader has are listed below the table." if extra else ""), ""]
-    if other:
+    first = lambda t: (t.get("third") or {}).get("was") or t["text"]
+    if other and not looked:
         out += ["| row | first reading (printed) | second reading |", "|---|---|---|"]
         out += [f"| l{t['row']:02d} | {cell(t['text'])} | {cell(t['second']['text']) if t['second']['text'] else 'no formula typed at this place'} |" for t in other] + [""]
+    elif other:
+        note = lambda t: "; ".join(f"`{k['collator']}` or `{k['second']}`: " + (f"`{k[k['judged']]}`" + ("" if k["judged"] == "collator" else ", printed so") if k.get("judged") else "not settled")
+                                   for k in t["third"]["looks"]) + ("; no other difference" if settled(t) else "") if t.get("third") else ""
+        out += ["| row | first reading | second reading | third look at one letter |", "|---|---|---|---|"]
+        out += [f"| l{t['row']:02d} | {cell(first(t))} | {cell(t['second']['text']) if t['second']['text'] else 'no formula typed at this place'} | {cell(note(t))} |" for t in other] + [""]
+        tl = A.get("third_look") or {}
+        for q in tl.get("questions") or []:
+            out.append(f"*Third look* ({tl.get('by', '?')}; `scripts/ms1927/letters.py`): the two readings have `{q['collator']}` and `{q['second']}` at {q['places']} places of this page.  "
+                       f"A judge was shown the {q['rows']} rows with the letter blanked, the two candidates without being told whose they are, and rows of other pages "
+                       f"where both readers typed each ({q['references']}).  " + (f"Verdict: `{q[q['judged']]}` in {q['for']} of {q['rows']} rows; the letter is printed so." if q.get("judged") else
+                       f"No verdict ({q['detail']}); nothing changed."))
+        if tl.get("questions"): out.append("")
     if extra:
         out += ["Only in the second reading: " + "; ".join(f"l{x['row']:02d} {cell(x['text'])}" for x in extra) + ".", ""]
     return out
@@ -796,7 +817,7 @@ def collated_text(tokens, word_at, struck=False):
             sure = t["cert"] >= 80
             if x.startswith("$"):
                 second = t.get("second")                    # scripts/ms1927/formula_check.py
-                if second is not None and not second["same"] and len(fnorm(x) or ()) >= SECOND_FROM:
+                if second is not None and not second["same"] and len(fnorm(x) or ()) >= SECOND_FROM and not settled(t):
                     sure = False                            # a second reader typed it otherwise, or typed none
                 piece = x if sure else f"[{x} ?]"
             elif not x.strip("?.,;:!()"):
@@ -904,7 +925,10 @@ def cmd_edition(args):
         e.pop("formulas_second", None)
         if A.get("second_formula_reading"):                      # scripts/ms1927/formula_check.py
             lf = [t["second"]["same"] for t in A["tokens"] if not t["struck"] and t.get("second") is not None and len(fnorm(t["text"]) or ()) >= SECOND_FROM]
-            e["formulas_second"] = dict(by=A["second_formula_reading"]["by"], compared=len(lf), same=sum(lf), doubtful=len(lf) - sum(lf))
+            st = sum(1 for t in A["tokens"] if not t["struck"] and t.get("second") is not None and not t["second"]["same"] and len(fnorm(t["text"]) or ()) >= SECOND_FROM and settled(t))
+            e["formulas_second"] = dict(by=A["second_formula_reading"]["by"], compared=len(lf), same=sum(lf), doubtful=len(lf) - sum(lf) - st)
+            if A.get("third_look"):
+                e["formulas_second"]["settled_by_third_look"] = st; e["formulas_third"] = dict(by=A["third_look"].get("by"), questions=len(A["third_look"].get("questions") or []))
         # Keep the original denominator even when upgrading an already collated
         # manifest. The running text can include several tokens inside one formula.
         if all(k in e for k in "HMLU"):
