@@ -5,6 +5,8 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Local H2 formula control](44-local-qwen/h2/README.md) · 27 of 190 expressions matched on seven annotated pages. In 17 generated expressions TeX commands appear to have turned into JSON control characters.
 
+[Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
+
 
 [Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [f7e3003](https://github.com/JUrban/gb1/commit/f7e3003).** The [92 machine-read pages of 1927](../../edition/ms1927/README.md) are also available as [continuous text](../../edition/ms1927/text.md). Across 15 excerpts including earlier pages, allowing zero, one or two internal gaps per block gives 484, 291 or 281 errors on 1,821 words. These results depend on how excerpt boundaries are treated. Whole-notebook accuracy remains unknown.
 

@@ -33,6 +33,7 @@ def performance(rows, flags, radius):
         records.append(dict(n=len(words), bad=sorted(bad), windows=windows))
         found += sum(any(a <= j < b for a, b in windows) for j in bad)
     measures = control(records) if records else dict(marks=0, hits=0, hit_rate=None, expected_rate=None)
+    measures["marked_rows"] = measures.pop("pages", 0)
     return dict(measures, locations=total, found=found, recall=found / total if total else None)
 
 

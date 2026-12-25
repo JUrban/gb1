@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "displayed": 1487,
+    "tokens_generated": 10744,
+    "rows": 97,
+    "ref_words": 545,
+    "scored_output_words": 530,
+    "missing": 30,
+    "additions": 15,
+    "locations": 158,
+    "proposed": 19,
+    "scored_marks": 8,
+    "single_proposals": 7,
+    "matching_target": 1,
+    "new_correct": 1,
+    "changed_correct": 2,
+    "unscored": 11
+  },
+  "exact": {
+    "marks": 8,
+    "hits": 5,
+    "hit_rate": 0.625,
+    "expected_hits": 3.032234432234432,
+    "expected_rate": 0.379029304029304,
+    "fraction_at_least_observed": 0.10496707149599711,
+    "marked_rows": 8,
+    "locations": 158,
+    "found": 5,
+    "recall": 0.03164556962025317
+  },
+  "adjacent": {
+    "marks": 8,
+    "hits": 7,
+    "hit_rate": 0.875,
+    "expected_hits": 5.8084915084915085,
+    "expected_rate": 0.7260614385614386,
+    "fraction_at_least_observed": 0.24863731310012302,
+    "marked_rows": 8,
+    "locations": 158,
+    "found": 8,
+    "recall": 0.05063291139240506
+  },
+  "qualified": false
+}
