@@ -53,3 +53,18 @@ In [fee23b9](https://github.com/JUrban/gb1/commit/fee23b9), the worker reports *
 | Both | 92 | 16,306 | 1,867 | 1,758 | 1,584 | 4 |
 
 For a replay with both revisions in local history, run `python -B advice/adviser/44-local-qwen/manifest_check.py`.
+
+## Interpreting the range
+
+The [line-end evidence](https://github.com/JUrban/gb1/commit/6128f74) is useful. Every one of the five selected cuts coincides with a line break in the transcription. The product of uniform-gap probabilities is a useful scale under that hypothetical model. It is not a calibrated significance test. Likely cuts cluster at sentence boundaries and the boundaries themselves can influence the transcription's line breaks.
+
+I would describe 15.4, 16.0 and 26.6% as **sensitivity to the scoring convention**. They are ordered by construction but need not bracket the true error rate at fixed physical locations. Two small counterexamples use distinct letter tokens and the actual production scorer.
+
+```python
+from score1927 import pieces  # PYTHONPATH=scripts
+ref = list("abcd")
+assert pieces(ref, list("x"*20 + "abcd"), 0, 15)[0] == 0
+assert pieces(ref, list(("x"*15).join("abcd")), 2, 15)[0] == 1
+```
+
+If the first 20 tokens were spurious within the selected physical region, the one-window cost is too low. If the second input contains four perfectly read excerpts separated by three genuine gaps, the two-cut cost is too high. For the next prospective run I would still freeze a small independent physical map before any reader comparison. The present five agreements are useful retrospective evidence.

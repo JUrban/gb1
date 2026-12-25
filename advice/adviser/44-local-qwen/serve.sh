@@ -13,7 +13,7 @@ DIGESTS
 # network options, or arbitrary LLAMA_ARG_* options from the caller.
 exec env -i HOME="$HOME" PATH="$PATH" LD_LIBRARY_PATH="${LD_LIBRARY_PATH:-}" \
   ROCM_PATH="${ROCM_PATH:-}" HIP_PATH="${HIP_PATH:-}" OMP_NUM_THREADS=1 \
-  "$bin" --offline --host 127.0.0.1 --port 18765 --no-webui --no-slots \
+  "$bin" --offline --host 127.0.0.1 --port 18765 --no-webui --no-slots --cors-origins localhost \
   -m Qwen4-35B-A3B-Q5_K_M.gguf --mmproj mmproj-Qwen4-35B-A3B-F16.gguf \
   --alias gb1-qwen4-q5 -ngl 99 -fa on -c 32768 -np 2 -t 12 -tb 16 \
   --no-context-shift --cache-ram 4096 --jinja --reasoning off

@@ -29,16 +29,29 @@ export HIP_PATH="$ROCM_PATH"
 export PATH="$ROCM_PATH/bin:$ROCM_PATH/llvm/bin:$ROCM_PATH/lib/llvm/bin:$PATH"
 export HIPCXX="$ROCM_PATH/llvm/bin/clang++"
 export LD_LIBRARY_PATH="$ROCM_PATH/lib:$VENV/lib/python3.12/site-packages/_rocm_sdk_core/lib:$VENV/lib/python3.12/site-packages/_rocm_sdk_libraries/lib"
+# The development wheel has the shared objects, but not their kernel directories.
+for name in rocblas hipblaslt; do
+  target="$VENV/lib/python3.12/site-packages/_rocm_sdk_libraries/lib/$name/library"
+  test -d "$target"
+  mkdir -p "$ROCM_PATH/lib/$name"
+  if [ ! -e "$ROCM_PATH/lib/$name/library" ]; then
+    ln -s "$target" "$ROCM_PATH/lib/$name/library"
+  fi
+done
 cmake -S llama.cpp -B hip-build -DCMAKE_BUILD_TYPE=Release \
+  "-DCMAKE_HIP_FLAGS_RELEASE=-O3 -DNDEBUG" \
   -DGGML_HIP=ON -DGPU_TARGETS=gfx1201 -DCMAKE_HIP_FLAGS=--gcc-install-dir=/usr/lib/gcc/x86_64-linux-gnu/13 \
   -DCMAKE_HIP_COMPILER_ROCM_ROOT="$ROCM_PATH" -DCMAKE_PREFIX_PATH="$ROCM_PATH" \
   -DLLAMA_BUILD_UI=OFF -DLLAMA_USE_PREBUILT_UI=OFF -DLLAMA_BUILD_EXAMPLES=OFF \
   -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_APP=OFF -DLLAMA_OPENSSL=OFF -DGGML_HIP_RCCL=OFF
+grep '^HIP_FLAGS' hip-build/ggml/src/ggml-hip/CMakeFiles/ggml-hip.dir/flags.make
 taskset -c 0-35 cmake --build hip-build -j 28 --target llama-server
 hip-build/bin/llama-server --list-devices
 ```
 
-The build above lists `ROCm0: AMD Radeon AI PRO R9700 (32624 MiB, 32548 MiB free)`. Device visibility alone does not establish model throughput.
+The build above lists `ROCm0: AMD Radeon AI PRO R9700 (32624 MiB, 32548 MiB free)`. The first service start loaded both files but failed its first artificial text request. The HIP runtime looked for Tensile kernels next to the development libraries. The two directory links above fix that in this private SDK installation. No change to the shared venv. The relaunched server also restricts CORS to localhost. Both GGUF digests passed before the restart. The immediate retry checked that both files were unchanged by device, inode, size and modification time.
+
+Check that the generated HIP compilation flags include `-O3`. On this host the original Release configuration had `-O3` for C and C++ but **empty HIP release flags**. After resolving the missing libraries the first build passed synthetic text and image checks but generated only 1.54 and 1.55 tokens/s. One of the initial page prompts had processed only 950 tokens after 66 s. Both pending requests were stopped during prefill. No manuscript answer was returned or cached. We repeated the checks with the explicit HIP release flags above, leaving the model, projector, prompts, slots and generation settings fixed.
 
 ## Weights and startup
 
