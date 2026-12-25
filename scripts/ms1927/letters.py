@@ -351,7 +351,8 @@ def verdict(q, A, share=0.8, minc=60):
 def cmd_apply(argv):
     """The verdicts into the lists: letters.py apply KEY.json ANSWERS LISTS [LISTS ...] --by MODEL [--skip Q,Q]
     ANSWERS: folder that holds the judges' folders (each with answers.tsv).  A letter is taken over when four fifths
-    of the rows of its question went to one candidate at certainty 60 or more.  The lists are changed in place:
+    of the rows of its question went to one candidate at certainty 60 or more, and then only in those rows: a row
+    that went the other way, or was not decided, keeps both readings and its mark.  The lists are changed in place:
     token["third"] = {looks: [...], settles, was}, list["third_look"] = {by, questions}."""
     key = json.load(open(argv[0], encoding="utf-8")); ans = argv[1]; by = argv[argv.index("--by") + 1] if "--by" in argv else "?"
     skip = {int(x) for x in argv[argv.index("--skip") + 1].split(",")} if "--skip" in argv else set()
@@ -371,9 +372,10 @@ def cmd_apply(argv):
             if q["q"] in skip: w, detail = None, "verdict for a letter without reference rows, not applied: " + detail
             u, v = q["collator"], q["second"]; places = 0
             for r in q["rows"]:
-                for e in r["tokens"]:
+                a = A.get((q["q"], r["row"])); mine = bool(w and a and a[0].upper() in ("A", "B") and q["label"][a[0].upper()] == w and a[1] >= 60)
+                for e in r["tokens"]:                        # a row that did not go to the winner keeps both readings and its mark
                     t = toks[e["k"]]; places += len(e["places"])
-                    t.setdefault("third", dict(looks=[]))["looks"].append(dict(question=q["q"], collator=tex_of(u), second=tex_of(v), judged=w, places=e["places"], u=u, v=v))
+                    t.setdefault("third", dict(looks=[]))["looks"].append(dict(question=q["q"], collator=tex_of(u), second=tex_of(v), judged=w if mine else None, places=e["places"], u=u, v=v))
             qs.append(dict(question=q["q"], collator=tex_of(u), second=tex_of(v), judged=w, rows=n, places=places, detail=detail,
                            references=f"{q['references'][next(L_ for L_ in 'AB' if q['label'][L_] == 'collator')]} for `{tex_of(u)}`, {q['references'][next(L_ for L_ in 'AB' if q['label'][L_] == 'second')]} for `{tex_of(v)}`", **{"for": n_for}))
             T["questions"] += 1; T[f"for the {w}" if w else "not settled"] += 1
@@ -403,6 +405,8 @@ def cmd_apply(argv):
 
 
 def answers_of(folders):
+    """{(question, row): (answer, certainty, remark)} from the judges' answers.tsv.  A certainty that is not a whole
+    number from 0 to 100 and a row answered twice are refused (the other worker's points, 49-letters)."""
     A = {}
     for f in folders:
         p = f"{f}/answers.tsv"
@@ -410,9 +414,11 @@ def answers_of(folders):
         for ln in open(p, encoding="utf-8"):
             c = [x.strip() for x in ln.rstrip("\n").split("\t")]
             if len(c) >= 3 and re.fullmatch(r"q?\d+", c[0]):
-                m = re.search(r"\d+", c[2]) if False else None
-                cert = int(re.sub(r"\D", "", c[3]) or 0) if len(c) > 3 else 0
-                A[(int(c[0].lstrip("q")), c[1].split("_")[0])] = (c[2].strip("* ").split()[0] if c[2] else "?", cert, c[4] if len(c) > 4 else "")
+                cs = c[3].rstrip("%").strip() if len(c) > 3 else "0"
+                if not re.fullmatch(r"\d{1,3}", cs) or int(cs) > 100: raise ValueError(f"{p}: certainty {c[3]!r} in the line of {c[0]} {c[1]}")
+                k = (int(c[0].lstrip("q")), c[1].split("_")[0])
+                if k in A: raise ValueError(f"{p}: {c[0]} {c[1]} answered twice")
+                A[k] = (c[2].strip("* ").split()[0] if c[2] else "?", int(cs), c[4] if len(c) > 4 else "")
     return A
 
 
@@ -424,7 +430,7 @@ def cmd_score(argv):
         if a is None: q["no answer"] += 1; continue
         v = a[0].upper() if a[0].upper() in ("A", "B") else a[0].lower()
         if v in ("A", "B"):
-            ok = v == k["truth"]; q["decided"] += 1; q["right"] += ok; b = "90+" if a[1] >= 90 else "75-89" if a[1] >= 60 else "below 60"
+            ok = v == k["truth"]; q["decided"] += 1; q["right"] += ok; b = "90+" if a[1] >= 90 else "60-89" if a[1] >= 60 else "below 60"
             bins[b]["n"] += 1; bins[b]["right"] += ok
             if a[1] >= 60: q["decided60"] += 1; q["right60"] += ok
         elif v.startswith("other"): q["other"] += 1

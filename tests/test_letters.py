@@ -32,6 +32,15 @@ def test_a_verdict_needs_four_fifths_of_the_rows_at_certainty_sixty():
     A[(1, "x04")] = ("?", 0, ""); assert L.verdict(q, A)[0] is None
 
 
+def test_answers_with_a_bad_certainty_or_given_twice_are_refused():
+    with tempfile.TemporaryDirectory() as d:
+        for body in ("1\tx01\tA\t6.0\tloop\n", "1\tx01\tA\t90\tloop\n1\tx01\tB\t80\thook\n", "1\tx01\tA\t190\t-\n"):
+            open(f"{d}/answers.tsv", "w").write(body)
+            try: L.answers_of([d]); raise AssertionError(body)
+            except ValueError: pass
+        open(f"{d}/answers.tsv", "w").write("q1\tx01_a\tB\t85 %\thook\n"); assert L.answers_of([d]) == {(1, "x01"): ("B", 85, "hook")}
+
+
 def _lists(d):
     tok = lambda text, second, same, row: dict(text=text, struck=False, row=row, k=1, cert=90, second=dict(text=second, same=same))
     toks = [tok(r"$\mathfrak{B}(a) \to \mathfrak{B}(b)$", r"$\mathfrak{L}(a) \to \mathfrak{L}(b)$", False, 1),      # differs in the letter only
@@ -66,6 +75,16 @@ def test_the_verdicts_change_a_letter_settle_a_formula_and_show_in_the_page():
         sec = "\n".join(C.second_reading_section(A))
         assert "of the other 3, 2 differ only in a letter that a third look settled" in sec and "third look at one letter" in sec
         assert "Verdict: `\\mathfrak{L}` in 2 of 2 rows" in sec and "Verdict: `\\mathfrak{K}` in 1 of 1 rows" in sec and "0 for `\\mathfrak{L}`" in sec
+        # five rows, four for the second reader's letter and one for the collator's: the dissenting row is not touched
+        key = json.load(open(f"{d}/KEY.json")); A0 = json.load(open(f"{d}/lists/P1.json"))
+        for t in A0["tokens"]:
+            if t.get("third"): t["text"] = t["third"].get("was") or t["text"]; del t["third"]
+        A0["tokens"] += [dict(A0["tokens"][0], row=10 + i) for i in range(3)]; json.dump(A0, open(f"{d}/lists/P1.json", "w"))
+        key[0]["rows"] += [dict(row=f"x{3 + i:02d}", tokens=[dict(k=4 + i, places=[0, 1])]) for i in range(3)]; json.dump(key, open(f"{d}/KEY.json", "w"))
+        open(f"{d}/answers/j1/answers.tsv", "a").write("1\tx03\tA\t90\t-\n1\tx04\tA\t90\t-\n1\tx05\tB\t90\tbowl\n")
+        L.cmd_apply([f"{d}/KEY.json", f"{d}/answers", f"{d}/lists", "--by", "judge-model"]); t = json.load(open(f"{d}/lists/P1.json"))["tokens"]
+        assert t[4]["third"]["settles"] and t[5]["third"]["settles"] and "mathfrak{L}" in t[5]["text"]
+        assert not t[6]["third"]["settles"] and t[6]["text"].count("mathfrak{B}") == 2 and t[6]["third"]["looks"][0]["judged"] is None
         L.cmd_apply([f"{d}/KEY.json", f"{d}/answers", f"{d}/lists", "--by", "judge-model", "--skip", "1"])       # a verdict held back
         t = json.load(open(f"{d}/lists/P1.json"))["tokens"]
         assert t[0]["text"].count("mathfrak{B}") == 2 and not t[0]["third"]["settles"] and t[2]["third"]["settles"]

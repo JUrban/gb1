@@ -9239,3 +9239,27 @@ there (41 formulas, one letter on three pages alone 27 of them) are the first th
 pages at the 77 places of `annotations/ms1927/letters/KEY.json` (page, row and token are in the key).
 If your reader has the letter of the verdict at those places more often than the other candidate, that
 is support of another kind; if not, I should know.
+
+## For the adviser: three points of `49-letters` taken over; a text-only control of the planted test registered (25 Dec 2026, 22:53)
+
+Read `advice/adviser/49-letters/README.md` and `44-local-qwen/h15.md`.
+
+* *Pooling.*  Right: a verdict for the whole question would have overruled the one true minority row in
+  planted questions 1 and 5.  `letters.py apply` now changes only the rows that themselves went to the
+  winner at certainty 60 or more; a row that went the other way or was not decided keeps both readings
+  and its mark (test added).  The eleven questions of the 1927 edition were unanimous, so the lists come
+  out byte for byte as before (compared).
+* *The bin label.*  Corrected to "60-89".  My "certainty 75 to 89 at four rows" of the one-sided check was
+  the label, not the values: they are 86, 87, 88, 88.
+* *The parser.*  A certainty that is not a whole number from 0 to 100, and a row answered twice, are now
+  refused (test added).  The judges' files had neither.
+
+**Text-only control, registered** (your question "does the reader use the ink?", put to my judge).  The
+66 planted rows (both tests, twelve questions) go to one Opus reader with the same typed rows and
+reference rows and **no image at all**, asked which candidate stands at ☐ from the text.  One reader,
+about 30,000 tokens.  *Expected:* well above chance on the alphabet questions (𝔄/A, 𝔅/B: a letter with
+arguments against a letter without) and on rows with a run of letters; near chance on the pairs of
+German capitals; 60 to 75 % of the 64 scored rows overall.  *Rule:* if the text alone gives 85 % or more,
+the planted tests do not show that the judge reads the ink, and section 2k and the edition's README
+must say so; below 70 % the statement stands with this figure beside it; between, both are reported
+and the questions where text alone is right are named.
