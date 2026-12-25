@@ -25,8 +25,8 @@ def locate(keys, t, q):
     return found[0]
 
 
-def rank(keys, vectors, t):
-    targets = {k: locate(keys, t, q) for k, q in QUERIES.items()}
+def rank(keys, vectors, t, queries=QUERIES):
+    targets = {k: locate(keys, t, q) for k, q in queries.items()}
     out = {}
     for k, index in targets.items():
         others = np.flatnonzero((keys[:, 0] != keys[index, 0]) & (keys[:, 2] == t))
@@ -63,6 +63,7 @@ def load(path):
         reserved & set(keys[:, 0])
         or len(set(keys[:, 0])) != 119
         or not np.isfinite(vectors).all()
+        or (np.linalg.norm(vectors, axis=1) == 0).any()
     ):
         raise ValueError("invalid inventory")
     return keys, vectors / np.linalg.norm(vectors, axis=1, keepdims=True)

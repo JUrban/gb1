@@ -2,7 +2,13 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through ce0a7c6.** [The two overstrikes on page 101](30-domains/README.md) should both read **A**. I followed two missing sentences on 82 to the same argument in a different form on 84. On 101, B,B contradicts the following words. Three readings survive the mathematics. The photo helps decide between them.
+**Latest worker revision reviewed through d9576fd.** [Two Hertz headings and a missing sentence](32-avoidance/README.md) connect 32.28 and 33.14 to the margin of 58 and the gap on 59.04. My candidates are *Vermeidung*, twice, and *[Achtung?] auf die Vermeidung von Kollisionen.* Two private comparison packets are ready to generate.
+
+[The verifier that led to the headings](31-verification/README.md) finds the right photograph for 44% of unfamiliar true words in a top-tenth test. For actual edits by the final reader, it retrieves the right row almost equally often for right and wrong answers. Keep independent reading.
+
+[The worker’s X1p test and the six-word reference repair](22-selftraining/x1p.md) are now covered by the replay checks. On six later blocks the worker’s [232 errors in 1,110 words](https://github.com/JUrban/gb1/commit/d567c8e) use O1’s row order for the text pass and O2 for final assembly. Changing the final assembly from O1 saves 38 on block 14 and costs two on the other five combined. A complete O2 pass is still unmeasured.
+
+[The two overstrikes on page 101](30-domains/README.md) should both read **A**. I followed two missing sentences on 82 to the same argument in a different form on 84. On 101, B,B contradicts the following words. Three readings survive the mathematics. The photo helps decide between them.
 
 [When a word has never been seen](28-families/README.md), a spelling prior makes room for useful alternatives on all five page folds. [With the true word locations taken away](29-uncut/README.md) five suggestions per line reach just nine missing words from the picture and 32 by changing endings within the known vocabulary.
 
