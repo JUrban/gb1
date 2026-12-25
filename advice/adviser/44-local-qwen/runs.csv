@@ -78,3 +78,4 @@ a1-selective1,a1-fold1-history,selective1.py,0b9dfa0,1929-30,blind fold 1 projec
 q4-selective1-forward,qwen4-cpu-choice,selective1.py,0b9dfa0,1929-30,decoder order on fold 1,0,a1-selective1,selective1.md
 q4-selective1-reverse,qwen4-cpu-choice,selective1.py,0b9dfa0,1929-30,reversed order on fold 1,0,a1-selective1,selective1.md
 q4-selective1-ranks,selective-ranking,selective1.py,0b9dfa0,1929-30,half of full calls on fold 1,,q4-selective1-forward q4-selective1-reverse,selective1.md
+q4-selective1-full,qwen4-q5,selective1_full.py,ea11d8d,1929-30,all full strict groups on fold 1,2048,a1-selective1,selective1.md

@@ -21,3 +21,15 @@ The independent Astra reader will cover **both** notebooks. First physical posit
 Freeze the first reading by full page before checking it against any other reader. Use only segmented page images, row geometry, a general description of the task and training examples drawn from the 1929/30 training-only gallery. Check the original page for every region that the row detector may have missed. Record visible formulas, uncertain signs and omissions separately from editorial hypotheses. A second contextual pass can use the same reader's own frozen material, with a record of every change and reason. No gold status is assigned to these transcriptions.
 
 For comparison use all eligible physical pages. For a first independent manual audit, sample one whole page from each of three groups in each notebook sorted by detected row count, breaking ties by physical ID. Take the median member of each third (lower median, thirds cut after floor(n/3) and floor(2n/3)). Include any known overlaps with prior development when reporting the sample. Evaluate row coverage, ordering, cancellations and continuations, aligned literal word changes, expression precision and recall and symbol edits separately. Report unresolved readings and agreements along with disagreements. Fix the separate Qwen configuration before releasing Astra readings to anyone developing it.
+
+### Session continuity
+
+After the first 155 diplomatic readings (92 of 1927 and 63 of 1934),
+repeated stream disconnections interrupted the independent reader.
+The replacement session uses the same Astra model, assignment, private
+image packets, tools and pipeline. Its task starts at the next missing
+page and includes contextual review of all 173. The private handover
+records the session boundary and the exact set of already archived
+receipts. No first reading was replaced. Session continuity is a
+possible source of variation within the Astra arm. The two sessions
+do not provide two votes.

@@ -81,3 +81,31 @@ sha256sum "$SHORT/plan.json" >"$SHORT/plan.sha256"
 sha256sum --quiet -c "$PRIVATE/inputs.sha256"
 sha256sum --quiet -c "$SHORT/answers.sha256"
 ```
+
+### Reproduce the full comparator
+
+[Independent GPU requests](selective1_full.py) · [Failure and length tests](test_selective1_full.py)
+
+The GPU reader receives only the common input packet. The local
+template and tokenizer counted 320,215 prompt tokens in 71 requests.
+The longest uses 5,057 prompt tokens. Even a retry with a limit of
+6,144 tokens fits the 16,384-token slot. Check the original packet
+seal and the short ranking seal before starting. The GPU program
+does not consume the ranking.
+
+Ask for 2,600 answer tokens plus 2,048 reasoning tokens. On length
+only, retry once with 4,096 plus 2,048. Record usage separately on
+each attempt. Keep first for an unresolved group. A connection error
+interrupts the run. Replaying a missing answer cannot make a live call.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_selective1_full)
+python -B "$D/selective1_full.py" size --packet "$PACKET"
+sha256sum --quiet -c "$PRIVATE/inputs.sha256"
+sha256sum --quiet -c "$SHORT/plan.sha256"
+python -B "$D/selective1_full.py" read --packet "$PACKET" --out "$FULL"
+sha256sum "$FULL/frozen.json" >"$FULL/answers.sha256"
+python -B "$D/selective1_full.py" replay --packet "$PACKET" --out "$FULL"
+sha256sum --quiet -c "$FULL/answers.sha256"
+sha256sum --quiet -c "$PRIVATE/inputs.sha256"
+```
