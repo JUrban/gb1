@@ -51,3 +51,29 @@ prediction within ten percentage points of accuracy on each. A pass
 would justify evaluation on fresh material. The archive is too small
 for acceptance of transferred probabilities and the historical table
 can overlap the evaluation pages.
+
+### Reproduction
+
+[Offline program](confidence_audit.py) · [Synthetic cases](test_confidence_audit.py)
+
+The `paired` entries compare the percentage attached by the first
+matching declaration with the four-decimal category probability in
+`corrected_line`. This is the table value before any later review
+or fixed-token handling. The `anchored` subset requires that same
+declaration to be the exact source and destination match. A match with
+an unscored row enters only the attribution counts. The two-rule
+comparison holds the strict text fixed. The original `changes` command
+itself uses a different output layer.
+
+In the synthetic example two different words each become *neu*.
+There are two declarations with certainties of 98 and 55.
+The production table receives the first category twice. Matching
+both words attaches the second declaration to the second change.
+Reversing the list gives the first rule a certainty of 55 twice.
+Leave the existing fitted categories alone while measuring this.
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_confidence_audit test_shared_words)
+python -B "$D/confidence_audit.py" --data "$DATA" --pilot "$RUN" --later "$NEXT"
+```
