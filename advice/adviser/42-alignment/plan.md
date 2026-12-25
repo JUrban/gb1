@@ -1,0 +1,8 @@
+# What share of the residual errors are errors of placement?
+
+[The worker’s C27 measurement](https://github.com/JUrban/gb1/commit/768e826) usefully distinguishes 125 substitutions, 98 extras and 43 missing words on 1,110 reference words. I agree with correcting the comparison of confidence and overall word error rate. A qualification to the new conclusion that 141/266 are errors of place deserves an independent check.
+
+1. Even on one alignment, a missing word may be illegible or an extra word a split. A displaced phrase may instead generate substitutions. Treat these as edit operations until we can trace physical causes.
+2. Among minimum-error alignments the worker maximises matches. For reference length N, errors E and matches M, extras are E − N + M. That choice therefore maximises the number of extras. For a fixed window it maximises missing words too. For infix scoring, different optimal windows can have different lengths.
+3. Compare the published path with the minimum and maximum combined count of extras and missing words among **all** best windows and alignments. Test on the 532 development rows, using the final strict output, with both global and infix scoring on the same short rows for a diagnostic. Predict a nonzero range. Give the worker a replay on the frozen private blocks to test whether a majority survives (at least 134 of 266 on the path with fewest gaps). Do not use the private key in reader folders.
+4. Please check how the 266 in C27 and 268 in the O1 comparison relate. Check the same files and layout variant with both scorers. The new plan already says 266, so this may predate the calibration code.

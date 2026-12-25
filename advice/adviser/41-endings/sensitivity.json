@@ -1,0 +1,289 @@
+{
+  "n_without_formel": {
+    "pairs": 71,
+    "min_side": {
+      "0": 1,
+      "1": 40,
+      "2": 14,
+      "3": 6,
+      "4": 3,
+      "5": 3,
+      "7": 2,
+      "9": 1,
+      "11": 1
+    },
+    "either_missing": 1,
+    "only_same_page": 3,
+    "scored_pairs": 67,
+    "comparisons": 1213,
+    "too_little_training": 0,
+    "train_range": [
+      41,
+      59
+    ],
+    "right": {
+      "macro": 0.63191,
+      "weighted": 0.61088,
+      "wins": 41,
+      "even": 5,
+      "losses": 21,
+      "ties": 0
+    },
+    "left": {
+      "macro": 0.56475,
+      "weighted": 0.56389,
+      "wins": 34,
+      "even": 10,
+      "losses": 23,
+      "ties": 0
+    },
+    "ratio": {
+      "macro": 0.4759,
+      "weighted": 0.48805,
+      "wins": 28,
+      "even": 7,
+      "losses": 32,
+      "ties": 0
+    },
+    "size": {
+      "macro": 0.5733,
+      "weighted": 0.64386,
+      "wins": 37,
+      "even": 5,
+      "losses": 25,
+      "ties": 2
+    },
+    "right_vs_left": [
+      33,
+      16,
+      18
+    ]
+  },
+  "n_without_formel_regel": {
+    "pairs": 70,
+    "min_side": {
+      "0": 1,
+      "1": 40,
+      "2": 14,
+      "3": 6,
+      "4": 3,
+      "5": 3,
+      "7": 2,
+      "11": 1
+    },
+    "either_missing": 1,
+    "only_same_page": 3,
+    "scored_pairs": 66,
+    "comparisons": 1099,
+    "too_little_training": 0,
+    "train_range": [
+      40,
+      58
+    ],
+    "right": {
+      "macro": 0.6261,
+      "weighted": 0.5869,
+      "wins": 40,
+      "even": 6,
+      "losses": 20,
+      "ties": 0
+    },
+    "left": {
+      "macro": 0.55859,
+      "weighted": 0.57507,
+      "wins": 32,
+      "even": 12,
+      "losses": 22,
+      "ties": 0
+    },
+    "ratio": {
+      "macro": 0.48245,
+      "weighted": 0.53412,
+      "wins": 28,
+      "even": 7,
+      "losses": 31,
+      "ties": 0
+    },
+    "size": {
+      "macro": 0.56293,
+      "weighted": 0.61601,
+      "wins": 34,
+      "even": 6,
+      "losses": 26,
+      "ties": 2
+    },
+    "right_vs_left": [
+      30,
+      17,
+      19
+    ]
+  },
+  "e_without_ein": {
+    "pairs": 57,
+    "min_side": {
+      "1": 37,
+      "2": 11,
+      "3": 3,
+      "4": 1,
+      "5": 3,
+      "7": 1,
+      "9": 1
+    },
+    "either_missing": 0,
+    "only_same_page": 5,
+    "scored_pairs": 52,
+    "comparisons": 674,
+    "too_little_training": 0,
+    "train_range": [
+      29,
+      50
+    ],
+    "right": {
+      "macro": 0.59827,
+      "weighted": 0.61573,
+      "wins": 32,
+      "even": 2,
+      "losses": 18,
+      "ties": 0
+    },
+    "left": {
+      "macro": 0.50969,
+      "weighted": 0.52522,
+      "wins": 22,
+      "even": 10,
+      "losses": 20,
+      "ties": 0
+    },
+    "ratio": {
+      "macro": 0.49811,
+      "weighted": 0.45104,
+      "wins": 23,
+      "even": 4,
+      "losses": 25,
+      "ties": 0
+    },
+    "size": {
+      "macro": 0.48686,
+      "weighted": 0.54154,
+      "wins": 25,
+      "even": 8,
+      "losses": 19,
+      "ties": 0
+    },
+    "right_vs_left": [
+      26,
+      10,
+      16
+    ]
+  },
+  "s_without_eine_das": {
+    "pairs": 35,
+    "min_side": {
+      "1": 21,
+      "2": 7,
+      "3": 4,
+      "5": 1,
+      "6": 1,
+      "9": 1
+    },
+    "either_missing": 0,
+    "only_same_page": 0,
+    "scored_pairs": 35,
+    "comparisons": 452,
+    "too_little_training": 0,
+    "train_range": [
+      15,
+      34
+    ],
+    "right": {
+      "macro": 0.8316,
+      "weighted": 0.78982,
+      "wins": 30,
+      "even": 0,
+      "losses": 5,
+      "ties": 0
+    },
+    "left": {
+      "macro": 0.60332,
+      "weighted": 0.63938,
+      "wins": 22,
+      "even": 2,
+      "losses": 11,
+      "ties": 0
+    },
+    "ratio": {
+      "macro": 0.75927,
+      "weighted": 0.73673,
+      "wins": 27,
+      "even": 2,
+      "losses": 6,
+      "ties": 0
+    },
+    "size": {
+      "macro": 0.63826,
+      "weighted": 0.52655,
+      "wins": 23,
+      "even": 3,
+      "losses": 9,
+      "ties": 0
+    },
+    "right_vs_left": [
+      19,
+      11,
+      5
+    ]
+  },
+  "r_without_eine_diese": {
+    "pairs": 17,
+    "min_side": {
+      "1": 13,
+      "2": 4
+    },
+    "either_missing": 0,
+    "only_same_page": 0,
+    "scored_pairs": 17,
+    "comparisons": 101,
+    "too_little_training": 0,
+    "train_range": [
+      6,
+      14
+    ],
+    "right": {
+      "macro": 0.68071,
+      "weighted": 0.79208,
+      "wins": 11,
+      "even": 2,
+      "losses": 4,
+      "ties": 0
+    },
+    "left": {
+      "macro": 0.54902,
+      "weighted": 0.47525,
+      "wins": 9,
+      "even": 2,
+      "losses": 6,
+      "ties": 0
+    },
+    "ratio": {
+      "macro": 0.73932,
+      "weighted": 0.82178,
+      "wins": 13,
+      "even": 0,
+      "losses": 4,
+      "ties": 0
+    },
+    "size": {
+      "macro": 0.398,
+      "weighted": 0.42574,
+      "wins": 4,
+      "even": 3,
+      "losses": 10,
+      "ties": 0
+    },
+    "right_vs_left": [
+      7,
+      5,
+      5
+    ]
+  }
+}

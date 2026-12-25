@@ -1,0 +1,142 @@
+{
+  "rows": 532,
+  "words": 2796,
+  "pairs": 193,
+  "stages": {
+    "first": {
+      "errors": 709,
+      "saved": {
+        "any": 109,
+        "indexed": 84,
+        "s": 9,
+        "s_indexed": 8,
+        "n": 58,
+        "n_indexed": 38,
+        "e": 35,
+        "e_indexed": 31,
+        "r": 7,
+        "r_indexed": 7
+      },
+      "benefiting_rows": {
+        "any": 90,
+        "indexed": 70,
+        "s": 9,
+        "s_indexed": 8,
+        "n": 51,
+        "n_indexed": 33,
+        "e": 32,
+        "e_indexed": 28,
+        "r": 7,
+        "r_indexed": 7
+      }
+    },
+    "text": {
+      "errors": 419,
+      "saved": {
+        "any": 64,
+        "indexed": 35,
+        "s": 0,
+        "s_indexed": 0,
+        "n": 36,
+        "n_indexed": 14,
+        "e": 16,
+        "e_indexed": 14,
+        "r": 12,
+        "r_indexed": 7
+      },
+      "benefiting_rows": {
+        "any": 45,
+        "indexed": 28,
+        "s": 0,
+        "s_indexed": 0,
+        "n": 27,
+        "n_indexed": 12,
+        "e": 14,
+        "e_indexed": 12,
+        "r": 11,
+        "r_indexed": 6
+      }
+    },
+    "text_best": {
+      "errors": 404,
+      "saved": {
+        "any": 64,
+        "indexed": 35,
+        "s": 0,
+        "s_indexed": 0,
+        "n": 36,
+        "n_indexed": 14,
+        "e": 16,
+        "e_indexed": 14,
+        "r": 12,
+        "r_indexed": 7
+      },
+      "benefiting_rows": {
+        "any": 45,
+        "indexed": 28,
+        "s": 0,
+        "s_indexed": 0,
+        "n": 27,
+        "n_indexed": 12,
+        "e": 14,
+        "e_indexed": 12,
+        "r": 11,
+        "r_indexed": 6
+      }
+    },
+    "image": {
+      "errors": 313,
+      "saved": {
+        "any": 61,
+        "indexed": 33,
+        "s": 1,
+        "s_indexed": 0,
+        "n": 32,
+        "n_indexed": 13,
+        "e": 16,
+        "e_indexed": 14,
+        "r": 12,
+        "r_indexed": 6
+      },
+      "benefiting_rows": {
+        "any": 43,
+        "indexed": 27,
+        "s": 1,
+        "s_indexed": 0,
+        "n": 23,
+        "n_indexed": 11,
+        "e": 14,
+        "e_indexed": 12,
+        "r": 12,
+        "r_indexed": 6
+      }
+    },
+    "image_best": {
+      "errors": 313,
+      "saved": {
+        "any": 61,
+        "indexed": 33,
+        "s": 1,
+        "s_indexed": 0,
+        "n": 32,
+        "n_indexed": 13,
+        "e": 16,
+        "e_indexed": 14,
+        "r": 12,
+        "r_indexed": 6
+      },
+      "benefiting_rows": {
+        "any": 43,
+        "indexed": 27,
+        "s": 1,
+        "s_indexed": 0,
+        "n": 23,
+        "n_indexed": 11,
+        "e": 14,
+        "e_indexed": 12,
+        "r": 12,
+        "r_indexed": 6
+      }
+    }
+  }
+}
