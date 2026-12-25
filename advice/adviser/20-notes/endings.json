@@ -1,0 +1,368 @@
+{
+  "total": {
+    "first/ending": {
+      "errors": 720,
+      "options": 27150,
+      "slots": 2637,
+      "saved": 140,
+      "rows_helped": 113
+    },
+    "first/pairs": {
+      "errors": 720,
+      "options": 1078,
+      "slots": 756,
+      "saved": 42
+    },
+    "first/union": {
+      "errors": 720,
+      "options": 28121,
+      "slots": 2721,
+      "saved": 169
+    },
+    "first/local": {
+      "errors": 720,
+      "options": 531,
+      "slots": 415,
+      "saved": 37
+    },
+    "first/distant": {
+      "errors": 720,
+      "options": 915,
+      "slots": 533,
+      "saved": 28
+    },
+    "first/same_fold": {
+      "errors": 720,
+      "options": 1148,
+      "slots": 667,
+      "saved": 47
+    },
+    "first/training": {
+      "errors": 720,
+      "options": 1097,
+      "slots": 661,
+      "saved": 48
+    },
+    "strict/ending": {
+      "errors": 425,
+      "options": 27441,
+      "slots": 2639,
+      "saved": 87,
+      "rows_helped": 63
+    },
+    "strict/pairs": {
+      "errors": 425,
+      "options": 991,
+      "slots": 694,
+      "saved": 21
+    },
+    "strict/union": {
+      "errors": 425,
+      "options": 28337,
+      "slots": 2715,
+      "saved": 98
+    },
+    "strict/local": {
+      "errors": 425,
+      "options": 563,
+      "slots": 435,
+      "saved": 26
+    },
+    "strict/distant": {
+      "errors": 425,
+      "options": 919,
+      "slots": 582,
+      "saved": 20
+    },
+    "strict/same_fold": {
+      "errors": 425,
+      "options": 1201,
+      "slots": 745,
+      "saved": 39
+    },
+    "strict/training": {
+      "errors": 425,
+      "options": 1065,
+      "slots": 644,
+      "saved": 36
+    }
+  },
+  "folds": {
+    "0": {
+      "first": {
+        "ending": {
+          "errors": 237,
+          "options": 8840,
+          "slots": 858,
+          "saved": 45,
+          "rows_helped": 37
+        },
+        "pairs": {
+          "errors": 237,
+          "options": 372,
+          "slots": 237,
+          "saved": 6
+        },
+        "union": {
+          "errors": 237,
+          "options": 9166,
+          "slots": 878,
+          "saved": 50
+        },
+        "local": {
+          "errors": 237,
+          "options": 164,
+          "slots": 132,
+          "saved": 9
+        },
+        "distant": {
+          "errors": 237,
+          "options": 366,
+          "slots": 204,
+          "saved": 7
+        },
+        "same_fold": {
+          "errors": 237,
+          "options": 435,
+          "slots": 247,
+          "saved": 11
+        },
+        "training": {
+          "errors": 237,
+          "options": 432,
+          "slots": 247,
+          "saved": 12
+        }
+      },
+      "strict": {
+        "ending": {
+          "errors": 123,
+          "options": 9061,
+          "slots": 873,
+          "saved": 29,
+          "rows_helped": 21
+        },
+        "pairs": {
+          "errors": 123,
+          "options": 346,
+          "slots": 223,
+          "saved": 4
+        },
+        "union": {
+          "errors": 123,
+          "options": 9363,
+          "slots": 889,
+          "saved": 31
+        },
+        "local": {
+          "errors": 123,
+          "options": 174,
+          "slots": 136,
+          "saved": 6
+        },
+        "distant": {
+          "errors": 123,
+          "options": 349,
+          "slots": 223,
+          "saved": 6
+        },
+        "same_fold": {
+          "errors": 123,
+          "options": 438,
+          "slots": 274,
+          "saved": 11
+        },
+        "training": {
+          "errors": 123,
+          "options": 435,
+          "slots": 251,
+          "saved": 11
+        }
+      }
+    },
+    "1": {
+      "first": {
+        "ending": {
+          "errors": 228,
+          "options": 8777,
+          "slots": 868,
+          "saved": 46,
+          "rows_helped": 36
+        },
+        "pairs": {
+          "errors": 228,
+          "options": 326,
+          "slots": 245,
+          "saved": 8
+        },
+        "union": {
+          "errors": 228,
+          "options": 9077,
+          "slots": 901,
+          "saved": 51
+        },
+        "local": {
+          "errors": 228,
+          "options": 205,
+          "slots": 154,
+          "saved": 13
+        },
+        "distant": {
+          "errors": 228,
+          "options": 301,
+          "slots": 172,
+          "saved": 14
+        },
+        "same_fold": {
+          "errors": 228,
+          "options": 388,
+          "slots": 229,
+          "saved": 20
+        },
+        "training": {
+          "errors": 228,
+          "options": 397,
+          "slots": 232,
+          "saved": 19
+        }
+      },
+      "strict": {
+        "ending": {
+          "errors": 138,
+          "options": 8795,
+          "slots": 862,
+          "saved": 22,
+          "rows_helped": 17
+        },
+        "pairs": {
+          "errors": 138,
+          "options": 295,
+          "slots": 219,
+          "saved": 1
+        },
+        "union": {
+          "errors": 138,
+          "options": 9072,
+          "slots": 893,
+          "saved": 23
+        },
+        "local": {
+          "errors": 138,
+          "options": 226,
+          "slots": 164,
+          "saved": 6
+        },
+        "distant": {
+          "errors": 138,
+          "options": 335,
+          "slots": 193,
+          "saved": 9
+        },
+        "same_fold": {
+          "errors": 138,
+          "options": 447,
+          "slots": 262,
+          "saved": 13
+        },
+        "training": {
+          "errors": 138,
+          "options": 369,
+          "slots": 218,
+          "saved": 9
+        }
+      }
+    },
+    "2": {
+      "first": {
+        "ending": {
+          "errors": 255,
+          "options": 9533,
+          "slots": 911,
+          "saved": 49,
+          "rows_helped": 40
+        },
+        "pairs": {
+          "errors": 255,
+          "options": 380,
+          "slots": 274,
+          "saved": 28
+        },
+        "union": {
+          "errors": 255,
+          "options": 9878,
+          "slots": 942,
+          "saved": 68
+        },
+        "local": {
+          "errors": 255,
+          "options": 162,
+          "slots": 129,
+          "saved": 15
+        },
+        "distant": {
+          "errors": 255,
+          "options": 248,
+          "slots": 157,
+          "saved": 7
+        },
+        "same_fold": {
+          "errors": 255,
+          "options": 325,
+          "slots": 191,
+          "saved": 16
+        },
+        "training": {
+          "errors": 255,
+          "options": 268,
+          "slots": 182,
+          "saved": 17
+        }
+      },
+      "strict": {
+        "ending": {
+          "errors": 164,
+          "options": 9585,
+          "slots": 904,
+          "saved": 36,
+          "rows_helped": 25
+        },
+        "pairs": {
+          "errors": 164,
+          "options": 350,
+          "slots": 252,
+          "saved": 16
+        },
+        "union": {
+          "errors": 164,
+          "options": 9902,
+          "slots": 933,
+          "saved": 44
+        },
+        "local": {
+          "errors": 164,
+          "options": 163,
+          "slots": 135,
+          "saved": 14
+        },
+        "distant": {
+          "errors": 164,
+          "options": 235,
+          "slots": 166,
+          "saved": 5
+        },
+        "same_fold": {
+          "errors": 164,
+          "options": 316,
+          "slots": 209,
+          "saved": 15
+        },
+        "training": {
+          "errors": 164,
+          "options": 261,
+          "slots": 175,
+          "saved": 16
+        }
+      }
+    }
+  }
+}
