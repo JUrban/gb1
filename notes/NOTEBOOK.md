@@ -4900,3 +4900,69 @@ Expectations, with moves applied and nothing removed unless said:
 The later blocks cover only part of their pages and their reading is the text pass alone, so the gain
 can be smaller than on pages 1-10; a gain under 8 errors in (1) would mean the development pages were
 unusually full of insertions.
+
+## Layout step, test on the later pages: the "misaligned" blocks were a chain over three pages (07:31)
+
+Three Opus readers with the frozen instruction (pages 12-16: 133k tokens, 48 tool calls; 78, 90, 91, 104:
+107k, 42; 10, 11, 20, 21: 121k, 57; all logs "outside paths: none"), 28k tokens a page.  Scored once
+with the applier of commit 55ba0d2 (`S/layout_score.sh data/ms1927/LAY readings_corrected S/layout_all 1-104`).
+
+| blocks | words | as read: errors / not found | insertions and pieces placed | + struck removed |
+|---|---|---|---|---|
+| six fresh blocks (13, 16, 78, 90, 91, 104) | 519 | 182 / 88 | 174 / 85 | 174 / 85 |
+| block 12 | 401 | 259 / 255 | 184 / 163 | 187 / 167 |
+| block 14 | 171 | 113 / 56 | 107 / 48 | 107 / 48 |
+| blocks 20, 21 (the known cases) | 329 | 99 / 77 | 89 / 71 | 77 / 71 |
+| block 10 (development, read again) | 260 | 90 / 39 | 53 / 38 | 53 / 38 |
+| all ten later blocks | 1,420 | 653 / 476 | 554 / 367 | 537 / 371 |
+
+Against what I wrote at 07:24: (1) six fresh blocks 8 to 30 errors fewer, none worse: **8, none worse**
+(the lower edge; blocks 13, 90, 91, 104 do not move, 16 and 78 gain 4 each); (2) block 12 at least 50
+fewer words not found: **92**; (3) block 14 at least 15 errors fewer with struck text removed: **6, not
+met**: thirteen rows are struck on page 14 and removing them changes nothing, the scorer's window
+had left them out already; (4) blocks 20 and 21 8 to 25 fewer: **10** (22 with struck text removed);
+(5) block 10 at 60 or fewer: **53**.
+
+**The chain.**  The readers of pages 10-16 did not see each other's pages, and their records fit:
+page 12 row 8 ends in a sign with "S. 11 u"; the block at the top of page 11 is headed "zu S. 12" and its
+last row ends in "Einschaltung s. S. 15"; the top of page 15 (rows 1-11) is headed "zu S. 11" and ends in
+"S. 12" with the flag sign that stands before row 11 of page 12.  So page 12 is read: rows to 8, the
+block of page 11, inside it the block of page 15, then row 11 on.  The running text of page 10 goes
+over the fold to row 15 of page 11, that of page 14 to row 13 of page 15.  The frozen applier could
+place the first block and not the second (an insertion into text that itself moves was left where it
+stood; I had written that rule for safety).
+
+**After the fact, and marked as such:** the applier now lets an insertion travel with the row it
+belongs to (tests `test_chain_over_three_pages`, `test_insertion_into_an_insertion_travels_with_it`;
+59 tests pass); no answer and no instruction changed.
+
+| blocks | words | as read | frozen applier | applier that follows the chain | + struck removed |
+|---|---|---|---|---|---|
+| block 12 | 401 | 259 / 255 | 184 / 163 | **89 / 48** | 78 / 48 |
+| block 14 | 171 | 113 / 56 | 107 / 48 | 79 / 48 | 72 / 48 |
+| block 10 | 260 | 90 / 39 | 53 / 38 | 44 / 38 | 44 / 38 |
+| all ten later blocks | 1,420 | 653 / 476 = 46.0 / 33.5 % | 554 / 367 | **431 / 252 = 30.4 / 17.7 %** | 402 / 256 |
+| blocks 1-10 (development) | 2,209 | 507 / 305 = 23.0 / 13.8 % | 359 / 246 | **350 / 246 = 15.8 / 11.1 %** | 327 / 259 = 14.8 / 11.7 % |
+| all 19 | 3,629 | 1,160 / 781 = 32.0 / 21.5 % | 913 / 613 | **781 / 498 = 21.5 / 13.7 %** | 728 / 511 |
+
+Reading.
+* Blocks 12 and 14 were never "blocks whose transcription does not fit the rows", as every table
+  since the first read has said.  The transcriber followed Bernays's reference signs; the chain read
+  the paper from top to bottom.  Block 12 goes from 64.6 % to 22.2 %, which is the level of its
+  neighbours.  The figures "without blocks 12 and 14" stay in the tables; the reason given for them is
+  withdrawn.
+* On pages without such links the step is worth little by this measure (8 of 182 errors on the six
+  fresh blocks, which cover only part of their pages), on the dense revised opening pages a great deal
+  (507 -> 350).  So "the development pages are unusually full of insertions" is half true: they are the
+  pages Bernays reworked, and so are 11-15.
+* Struck text: the transcription keeps some of it (page 3, the heading of page 20 in part) and leaves
+  out other (pages 4, 8, 20).  Removing it gains on balance (350 -> 327, 431 -> 402) and loses found
+  words (246 -> 259).  The edition has to show struck text as struck; both figures are reported.
+* Cost: 25-28k reader tokens a page, less than half of the image pass, and it reads no shorthand.
+* It is the largest step since the reading passes and changes no word.  What reads a page like a
+  person here is the order of looking: the whole sheet first.
+
+Open: the image pass should be told about struck ink (its instruction says nothing; the image-only
+reader's says "left out"); the layout record should come *before* the image pass, so that a reader
+sees an insertion together with the row it belongs to; rows that hold two lines, and ink that no row
+holds (the readers' remarks), go back to the segmentation.

@@ -51,6 +51,16 @@ Working notes with every experiment, dead end and decision are in
   those the recogniser finds 43 %, the text reader working from its letters 70 %, the whole chain 75 %,
   the image-only reader 70 %.  A second look that is given the image reading and the recogniser's
   reading side by side reaches the same level (22 %) at twice the cost.
+* **The page as a working sheet.**  A third of those errors were not misread words but words read in
+  another place than the writer meant them: insertions with a sign, margin notes, a row cut in two,
+  blocks headed "zu S. 12" that belong to another page.  A layout step (`scripts/layout_pass.py`,
+  `config/layout.md`) gives a reader who need not know the script the whole page with numbered rows and
+  asks what is struck out and what belongs where; it changes no word.  On the same pages the chain goes
+  from 23.0 % to 15.8 % (these were the step's development pages); on the later transcribed pages, read
+  by three readers with the frozen instruction, from 46.0 % to 39.0 %, and to 30.4 % once a chain of
+  insertions over three pages, which the readers had recorded, is followed (a change made after
+  scoring; both figures in the report).  The two page blocks that every earlier table set aside as
+  "not aligned" were this chain.
 * Every machine-read word carries a probability that follows from its history (kept from the
   recogniser, changed by the first reader, confirmed or changed by the second), calibrated on
   transcribed pages read blind: 95 % of the words in class H are right, 80 % of M.  U words are

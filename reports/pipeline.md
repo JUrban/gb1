@@ -66,15 +66,21 @@ and gallery that had seen nothing of that notebook; plan and expectations writte
 | `read` | 37.7 % | 28.1 % | 0 |
 | + `passes text` | 27.3 % | 18.2 % | 10,000 |
 | + `passes look` | 23.0 % | 13.8 % | 66,000 |
+| + layout step, no word changed (development pages) | 15.8 % | 11.1 % | + 25,000 |
 
 Of the words the recogniser never met in training it finds 43 %, the text reader 70 %, the chain 75 %.
 The text pass is the cheap stage and the one that reads new words; two separate runs of it differ by
 three to four errors in a thousand words.  Keeping the image pass only on the fifth of the rows where
 the text reader was least sure of a change gives a little over half of the image pass's gain.  What was
 tried to make the chain learn the notebook from its eleven transcribed pages and did not help: their text
-in the decoder, and a sheet of the recogniser's observed confusions for the text reader.  Places with
-corrections (a heading revised twice, a framed note across four rows) are not read well row by row; a
-reader given the uncut region and asked for the layout first reads them.
+in the decoder, and a sheet of the recogniser's observed confusions for the text reader.  **Layout step** (`scripts/layout_pass.py make|apply RUN OUT`, instruction `config/layout.md`; not yet a
+`passes` step of `pipeline.py`).  A reader gets every page whole, with the rows framed and numbered and the
+current reading as numbered words, and records what is struck out, which rows or words are insertions and
+where they are to be read, which frames are pieces of another row's line, which blocks belong to another
+page, and the writer's page number.  `apply` writes the same words in three presentations
+(`SUB_layout_layers`: moved; `_nostruck`: struck words removed; `_survive`: both).  On 1927 it removes a
+third of the chain's errors on the reworked pages and little on pages without insertions
+(`reports/ms1927.md`, section 2c).
 
 **Rehearsal on photographs (25 Dec 2026).**  Four photographs of the 1929/30 manuscript that show the four
 development pages (30, 53, 89, 118) and their facing pages, taken from the metadata-free copies in

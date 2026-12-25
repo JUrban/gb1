@@ -99,8 +99,9 @@ def _digits(x):
 def present_run(pages, struck, moves):
     """One presentation of a run.  pages: [dict(name, lines, rows (applied entries), marks, number, order)], in the run's
     order.  Returns ({name: {line: text}}, notes).  Words are removed (struck) or moved (insertions, pieces); none is changed.
-    A move is left out, with a note, when its target does not exist, is itself moved away as a whole, or is another page
-    that is not among `pages`."""
+    A move whose target row itself moves travels with that row (a block for page 12 that calls for a block from page 15).
+    A move is left out, with a note, when its target does not exist, leads back to itself, or is another page that is
+    not among `pages`."""
     notes = []
     toks = {(P["name"], l["line"]): row_text(l).split() for P in pages for l in P["lines"]}
     gone = {k: set() for k in toks}
@@ -111,68 +112,74 @@ def present_run(pages, struck, moves):
                 if k in toks and "struck" in e:
                     gone[k] |= set(range(1, len(toks[k]) + 1)) if e["struck"] == "all" else {int(x) for x in e["struck"] if 1 <= int(x) <= len(toks[k])}
     taken = {k: set() for k in toks}                              # positions moved away from a row
-    ins = {}                                                      # (name, line) -> [(after position, sequence number, [tokens])]
+    ins = {}                                                      # (name, line) -> [(after position, sequence number, move)]
+    whole = {}                                                    # row that leaves as a whole -> its move
     if moves:
         by_number = {}
         for P in pages:
             if P.get("number"):
                 by_number.setdefault(_digits(P["number"]), P)
-        cand = []
+        used_marks = set(); seq = 0
         for P in pages:
             for e in P["rows"]:
-                if e.get("role") in ("insertion", "piece") and isinstance(e.get("target"), dict) and (P["name"], e.get("row")) in toks:
-                    cand.append((P, e))
-        whole = set()                                             # rows that leave as a whole
-        for P, e in cand:
-            if not e.get("words"):
-                whole |= {(P["name"], r) for r in [e["row"]] + list(e.get("continues") or []) if (P["name"], r) in toks}
-        used_marks = set(); seq = 0
-        for P, e in cand:
-            t = e["target"]; src = (P["name"], e["row"])
-            if t.get("page") is not None and t.get("row") is None:
-                Q = by_number.get(_digits(t["page"]))
-                if Q is None or Q is P:
-                    notes.append(f"{P['name']} row {e['row']}: target page {t['page']} is not among the pages; left in place"); continue
-                m = next((m for i, m in enumerate(Q["marks"]) if (Q["name"], i) not in used_marks and (Q["name"], m.get("row")) in toks
-                          and (m.get("from_page") is None or not P.get("number") or _digits(m["from_page"]) == _digits(P["number"]))), None)
-                if m is not None:
-                    used_marks.add((Q["name"], Q["marks"].index(m))); tgt = (Q["name"], m["row"]); after = int(m.get("after_word") or 0)
+                src = (P["name"], e.get("row"))
+                if e.get("role") not in ("insertion", "piece") or not isinstance(e.get("target"), dict) or src not in toks:
+                    continue
+                t = e["target"]
+                if t.get("page") is not None and t.get("row") is None:
+                    Q = by_number.get(_digits(t["page"]))
+                    if Q is None or Q is P:
+                        notes.append(f"{P['name']} row {e['row']}: target page {t['page']} is not among the pages; left in place"); continue
+                    m = next((m for i, m in enumerate(Q["marks"]) if (Q["name"], i) not in used_marks and (Q["name"], m.get("row")) in toks
+                              and (m.get("from_page") is None or not P.get("number") or _digits(m["from_page"]) == _digits(P["number"]))), None)
+                    if m is not None:
+                        used_marks.add((Q["name"], Q["marks"].index(m))); tgt = (Q["name"], m["row"]); after = int(m.get("after_word") or 0)
+                    else:
+                        last = max(l["line"] for l in Q["lines"]); tgt = (Q["name"], last); after = 10 ** 6
+                        notes.append(f"{P['name']} row {e['row']}: no mark found on page {t['page']}; put at its end")
                 else:
-                    last = max(l["line"] for l in Q["lines"]); tgt = (Q["name"], last); after = 10 ** 6
-                    notes.append(f"{P['name']} row {e['row']}: no mark found on page {t['page']}; put at its end")
-            else:
-                tgt = (P["name"], t.get("row")); after = int(t.get("after_word") or 0)
-            if tgt not in toks or tgt in whole or tgt == src:
-                notes.append(f"{P['name']} row {e['row']}: target {tgt[1]} missing or itself moved; left in place"); continue
-            if e.get("words"):
-                pos = [int(x) for x in e["words"] if 1 <= int(x) <= len(toks[src])]
-                seqt = [toks[src][x - 1] for x in pos if x not in gone[src] and x not in taken[src]]
-                taken[src] |= set(pos)
-            else:
-                seqt = []
-                for r in [e["row"]] + list(e.get("continues") or []):
-                    k = (P["name"], r)
-                    if k not in toks:
-                        continue
-                    seqt += [w for x, w in enumerate(toks[k], 1) if x not in gone[k] and x not in taken[k]]
-                    taken[k] |= set(range(1, len(toks[k]) + 1))
-            ins.setdefault(tgt, []).append((after, seq, seqt)); seq += 1
-    out = {}
-    for P in pages:
-        rows = {}
-        for l in P["lines"]:
-            k = (P["name"], l["line"]); pend = sorted(ins.get(k, [])); new = []
-            def flush(upto):
-                while pend and pend[0][0] <= upto:
-                    new.extend(pend.pop(0)[2])
-            flush(0)
-            for x, w in enumerate(toks[k], 1):
-                if x not in gone[k] and x not in taken[k]:
-                    new.append(w)
-                flush(x)
-            flush(10 ** 7)
-            rows[l["line"]] = " ".join(new)
-        out[P["name"]] = rows
+                    tgt = (P["name"], t.get("row")); after = int(t.get("after_word") or 0)
+                if e.get("words"):
+                    pos = [int(x) for x in e["words"] if 1 <= int(x) <= len(toks[src]) and int(x) not in taken[src]]
+                    mv = dict(kind="words", src=src, pos=pos, tgt=tgt, label=f"{P['name']} row {e['row']}")
+                else:
+                    rows = [k for k in [src] + [(P["name"], r) for r in e.get("continues") or []] if k in toks and k not in whole]
+                    mv = dict(kind="rows", rows=rows, tgt=tgt, label=f"{P['name']} row {e['row']}")
+                if tgt not in toks or tgt == src or (mv["kind"] == "rows" and (not mv["rows"] or tgt in mv["rows"])):
+                    notes.append(f"{mv['label']}: target row {tgt[1]} missing or part of the moved text; left in place"); continue
+                # a move whose target leaves with another move travels with it; a ring of such moves is not applied
+                k, seen = tgt, set()
+                while k in whole and k not in seen:
+                    seen.add(k); k = whole[k]["tgt"]
+                if k in whole or (mv["kind"] == "rows" and k in mv["rows"]):
+                    notes.append(f"{mv['label']}: its target leads back to itself; left in place"); continue
+                if mv["kind"] == "words":
+                    taken[src] |= set(pos)
+                else:
+                    for r in mv["rows"]:
+                        whole[r] = mv
+                ins.setdefault(tgt, []).append((after, seq, mv)); seq += 1
+
+    def render(k):
+        """Words of row k where they stand now, with everything that is to be read inside it."""
+        pend = sorted(ins.get(k, []), key=lambda x: x[:2]); new = []
+        def flush(upto):
+            while pend and pend[0][0] <= upto:
+                mv = pend.pop(0)[2]
+                if mv["kind"] == "words":
+                    new.extend(toks[mv["src"]][x - 1] for x in mv["pos"] if x not in gone[mv["src"]])
+                else:
+                    for r in mv["rows"]:
+                        new.extend(render(r))
+        flush(0)
+        for x, w in enumerate(toks[k], 1):
+            if x not in gone[k] and x not in taken[k]:
+                new.append(w)
+            flush(x)
+        flush(10 ** 7)
+        return new
+
+    out = {P["name"]: {l["line"]: ("" if (P["name"], l["line"]) in whole else " ".join(render((P["name"], l["line"])))) for l in P["lines"]} for P in pages}
     return out, notes
 
 

@@ -41,11 +41,28 @@ def test_survive_does_both_and_keeps_every_other_word():
     assert before == after                                  # moving loses and invents nothing
 
 
-def test_insertion_into_an_insertion_stays():
-    ans = [dict(row=2, role="insertion", target=dict(row=5, after_word=0), sure="sure"),
+def test_insertion_into_an_insertion_travels_with_it():
+    ans = [dict(row=2, role="insertion", target=dict(row=5, after_word=1), sure="sure"),
            dict(row=5, role="insertion", target=dict(row=1, after_word=0), sure="sure")]
     t = lp.present(LINES, ans, False, True)
-    assert t[1] == "p q a b c d e" and t[2] == "x y" and t[5] == ""
+    assert t[1] == "p x y q a b c d e" and t[2] == "" and t[5] == ""
+    ring = [dict(row=2, role="insertion", target=dict(row=5, after_word=0), sure="sure"),
+            dict(row=5, role="insertion", target=dict(row=2, after_word=0), sure="sure")]
+    t = lp.present(LINES, ring, False, True)                   # the second closes a ring and is left out
+    assert t[5] == "x y p q" and t[2] == ""
+    before = sorted(w for l in LINES for w in lp.row_text(l).split())
+    assert sorted(w for v in t.values() for w in v.split()) == before
+
+
+def test_chain_over_three_pages():
+    A = dict(name="A", lines=[dict(line=0, lm_text="a1 a2 zeichen"), dict(line=1, lm_text="a3")], number="12", order=None,
+             rows=[], marks=[dict(row=0, after_word=2, from_page="11", sure="sure")])
+    B = dict(name="B", lines=[dict(line=0, lm_text="zu s. 12"), dict(line=1, lm_text="b1 b2 siehe 15")], number="11", order=None,
+             rows=[dict(row=0, role="insertion", target=dict(page="12"), continues=[1], sure="sure")], marks=[dict(row=1, after_word=2, from_page="15", sure="sure")])
+    C = dict(name="C", lines=[dict(line=0, lm_text="c1 c2"), dict(line=1, lm_text="rest")], number="15", order=None,
+             rows=[dict(row=0, role="insertion", target=dict(page="11"), sure="sure")], marks=[])
+    t, notes = lp.present_run([B, A, C], False, True)
+    assert t["A"][0] == "a1 a2 zu s. 12 b1 b2 c1 c2 siehe 15 zeichen" and t["B"] == {0: "", 1: ""} and t["C"] == {0: "", 1: "rest"} and not notes
 
 
 def test_part_of_a_row_and_a_piece():
