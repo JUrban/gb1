@@ -7902,3 +7902,49 @@ language model is as I would have set it; nothing of it is opened on my side.
 
 *Next:* batch 3, thirteen collators on the last 26 pages (packets built with the merged list of all seven
 editors; about 1.7M tokens).
+
+### 25 Dec 2026, 19:29: Stage 3 done: all 92 pages of the edition are collated
+
+*Batch 3.* Thirteen Opus collators on the last 26 pages (photograph pages 74, 75, 78-86, 89-98, 100-102,
+112, 115), after three editors. Tokens: collators 123,376 + 114,887 + 122,308 + 123,850 + 134,219 +
+139,707 + 134,250 + 136,706 + 138,466 + 134,312 + 128,637 + 131,067 + 125,305 = 1,687,090; editors 41,450
++ 44,731 + 41,740; together **1,815,011 (70k a page)**. All thirteen tool logs: no path outside the
+agent's folder, no command left waiting. 931 edit lines, 758 applied, 0 not placed; the 46 pages of the
+earlier batches come out token for token the same.
+
+*The edition.* 92 of 92 pages collated: 1,940 changes applied, 1,366 of them formulas, 28 formula marks
+left, 244 doubts listed and not applied, one edit not placed (the cross-text move of page 108, above).
+`text.md` has 19,398 tokens (17,073 before stage 3: the formulas and the passed-over words).
+
+*Cost of the second pass on the edition.* Stage 2 (20 pages) 1,568,674; stage 3 batch 1 1,220,883, batch 2
+1,201,640, batch 3 1,815,011: **5,806,208 tokens for 82 pages (71k a page)**; the ten pages of stage 1
+used the lists of the off-development test.
+
+*Read by me, before and after.* Page 96 (the writer's page 100, the epsilon symbol and the induction
+schema): before, a page of 40 bare marks with a dozen words between them; after, the formulas stand
+("haben wir $\varepsilon_a \mathfrak{A} (a,u)$", "$(Ea)(Eb)(\mathfrak{A} (a,u) \& \mathfrak{A} (b,v) \& (u=v \to (Aa \to Ab)))$"),
+brackets are unevenly set as on the paper ("$\mathfrak{A} b,u$" next to "$\mathfrak{A} (a,u)$"), one gap is
+left. Whether each symbol is right nobody has checked; on the measured pages 87 % of formulas came out
+symbol for symbol with this packet.
+
+*A doubt that runs through pages 90-97.* Three collators working apart met a German capital with a hook
+that the notation sheets do not show and all typed $\mathfrak{K}$, each saying $\mathfrak{R}$ is possible
+(certainty 60-70; 79 occurrences on pages 95-97 alone). The 1929/30 transcription has neither letter in
+a formula of a training row (German capitals there: A, B, S, C, P, E, T, U, F, D), so a longer sheet from
+that manuscript cannot settle it. It stays as typed, with the remark in each page file; a reader who
+knows the notation of these lectures will settle it at a glance. Small German letters (pages 82, 83, 86,
+89, 101, 115) and Latin against German P, Q, R, S are the same kind of doubt.
+
+*Struck passages.* Nine collators wrote that struck-out passages which the first reading had left out are
+described in their notes and not typed: the brief gives no action for struck text that is missing (it has
+`struck` for words wrongly kept and `insert` with `~~`, which two used). The key "without cancelled
+words" is the primary measure, so the measured figures do not move; the edition is poorer in cancelled
+text than the paper. Left so.
+
+*Reports.* `reports/ms1927.md` section 2g and `reports/pipeline.md` carry the state of the whole edition.
+
+*What is still owed.* (1) Nobody has checked any page against the manuscript. (2) The three-way count with
+the adviser's sealed independent reading, when it is frozen. (3) The cross-text move, if the adviser agrees
+to carry such moves out. (4) The 1934 manuscript is not read on my side; with this chain it would cost
+about 63 pages x (105k first pass + 70k second pass) = 11 million tokens, which I do not start without the
+user's word.

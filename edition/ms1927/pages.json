@@ -1547,7 +1547,7 @@
   "number": 74,
   "run": "N79",
   "rows": 16,
-  "words": 134,
+  "words": 158,
   "sum_p": 119.12,
   "H": 75,
   "M": 59,
@@ -1556,7 +1556,14 @@
   "changed": 12,
   "looked": 14,
   "emptied": 0,
-  "passes": 18
+  "passes": 18,
+  "collated": {
+   "applied": 7,
+   "formulas": 7,
+   "formula_marks_left": 0,
+   "doubts": 2,
+   "not_placed": 0
+  }
  },
  {
   "page": 75,
@@ -1567,7 +1574,7 @@
   "number": 75,
   "run": "N79",
   "rows": 23,
-  "words": 177,
+  "words": 273,
   "sum_p": 157.82,
   "H": 103,
   "M": 73,
@@ -1576,7 +1583,14 @@
   "changed": 16,
   "looked": 20,
   "emptied": 0,
-  "passes": 24
+  "passes": 24,
+  "collated": {
+   "applied": 38,
+   "formulas": 30,
+   "formula_marks_left": 0,
+   "doubts": 2,
+   "not_placed": 0
+  }
  },
  {
   "page": 112,
@@ -1587,7 +1601,7 @@
   "number": 76,
   "run": "N79",
   "rows": 18,
-  "words": 126,
+  "words": 268,
   "sum_p": 111.47,
   "H": 74,
   "M": 49,
@@ -1596,7 +1610,14 @@
   "changed": 12,
   "looked": 13,
   "emptied": 0,
-  "passes": 26
+  "passes": 26,
+  "collated": {
+   "applied": 24,
+   "formulas": 20,
+   "formula_marks_left": 0,
+   "doubts": 3,
+   "not_placed": 0
+  }
  },
  {
   "page": 76,
@@ -1661,7 +1682,7 @@
   "number": 79,
   "run": "N79",
   "rows": 13,
-  "words": 49,
+  "words": 147,
   "sum_p": 42.51,
   "H": 19,
   "M": 30,
@@ -1670,7 +1691,14 @@
   "changed": 6,
   "looked": 10,
   "emptied": 0,
-  "passes": 26
+  "passes": 26,
+  "collated": {
+   "applied": 26,
+   "formulas": 24,
+   "formula_marks_left": 0,
+   "doubts": 1,
+   "not_placed": 0
+  }
  },
  {
   "page": 79,
@@ -1681,7 +1709,7 @@
   "number": 80,
   "run": "N79",
   "rows": 13,
-  "words": 51,
+  "words": 165,
   "sum_p": 43.92,
   "H": 19,
   "M": 32,
@@ -1690,7 +1718,14 @@
   "changed": 7,
   "looked": 11,
   "emptied": 0,
-  "passes": 25
+  "passes": 25,
+  "collated": {
+   "applied": 26,
+   "formulas": 19,
+   "formula_marks_left": 0,
+   "doubts": 0,
+   "not_placed": 0
+  }
  },
  {
   "page": 113,
@@ -1728,7 +1763,7 @@
   "number": 82,
   "run": "N79",
   "rows": 13,
-  "words": 39,
+  "words": 220,
   "sum_p": 33.39,
   "H": 15,
   "M": 24,
@@ -1737,7 +1772,14 @@
   "changed": 10,
   "looked": 13,
   "emptied": 0,
-  "passes": 28
+  "passes": 28,
+  "collated": {
+   "applied": 42,
+   "formulas": 28,
+   "formula_marks_left": 0,
+   "doubts": 1,
+   "not_placed": 0
+  }
  },
  {
   "page": 81,
@@ -1748,7 +1790,7 @@
   "number": 83,
   "run": "N79",
   "rows": 24,
-  "words": 185,
+  "words": 257,
   "sum_p": 164.45,
   "H": 109,
   "M": 75,
@@ -1757,7 +1799,14 @@
   "changed": 20,
   "looked": 23,
   "emptied": 0,
-  "passes": 28
+  "passes": 28,
+  "collated": {
+   "applied": 40,
+   "formulas": 33,
+   "formula_marks_left": 1,
+   "doubts": 3,
+   "not_placed": 0
+  }
  },
  {
   "page": 114,
@@ -1795,7 +1844,7 @@
   "number": 85,
   "run": "N79",
   "rows": 16,
-  "words": 111,
+  "words": 193,
   "sum_p": 97.79,
   "H": 57,
   "M": 53,
@@ -1804,7 +1853,14 @@
   "changed": 10,
   "looked": 12,
   "emptied": 0,
-  "passes": 24
+  "passes": 24,
+  "collated": {
+   "applied": 25,
+   "formulas": 17,
+   "formula_marks_left": 1,
+   "doubts": 1,
+   "not_placed": 0
+  }
  },
  {
   "page": 83,
@@ -1815,7 +1871,7 @@
   "number": 86,
   "run": "N79",
   "rows": 17,
-  "words": 120,
+  "words": 181,
   "sum_p": 105.29,
   "H": 68,
   "M": 51,
@@ -1824,7 +1880,14 @@
   "changed": 13,
   "looked": 16,
   "emptied": 0,
-  "passes": 23
+  "passes": 23,
+  "collated": {
+   "applied": 17,
+   "formulas": 14,
+   "formula_marks_left": 2,
+   "doubts": 3,
+   "not_placed": 0
+  }
  },
  {
   "page": 84,
@@ -1835,7 +1898,7 @@
   "number": 87,
   "run": "N79",
   "rows": 14,
-  "words": 80,
+  "words": 192,
   "sum_p": 70.28,
   "H": 46,
   "M": 32,
@@ -1844,7 +1907,14 @@
   "changed": 12,
   "looked": 14,
   "emptied": 0,
-  "passes": 24
+  "passes": 24,
+  "collated": {
+   "applied": 29,
+   "formulas": 20,
+   "formula_marks_left": 4,
+   "doubts": 6,
+   "not_placed": 0
+  }
  },
  {
   "page": 85,
@@ -1855,7 +1925,7 @@
   "number": 88,
   "run": "N79",
   "rows": 19,
-  "words": 141,
+  "words": 243,
   "sum_p": 125.93,
   "H": 92,
   "M": 43,
@@ -1864,7 +1934,14 @@
   "changed": 13,
   "looked": 15,
   "emptied": 0,
-  "passes": 23
+  "passes": 23,
+  "collated": {
+   "applied": 27,
+   "formulas": 21,
+   "formula_marks_left": 0,
+   "doubts": 1,
+   "not_placed": 0
+  }
  },
  {
   "page": 86,
@@ -1875,7 +1952,7 @@
   "number": 89,
   "run": "N79",
   "rows": 25,
-  "words": 207,
+  "words": 238,
   "sum_p": 178.92,
   "H": 109,
   "M": 92,
@@ -1884,7 +1961,14 @@
   "changed": 23,
   "looked": 23,
   "emptied": 0,
-  "passes": 25
+  "passes": 25,
+  "collated": {
+   "applied": 23,
+   "formulas": 16,
+   "formula_marks_left": 0,
+   "doubts": 2,
+   "not_placed": 0
+  }
  },
  {
   "page": 87,
@@ -1949,7 +2033,7 @@
   "number": 92,
   "run": "N79",
   "rows": 20,
-  "words": 167,
+  "words": 235,
   "sum_p": 148.2,
   "H": 101,
   "M": 66,
@@ -1958,7 +2042,14 @@
   "changed": 18,
   "looked": 20,
   "emptied": 0,
-  "passes": 23
+  "passes": 23,
+  "collated": {
+   "applied": 33,
+   "formulas": 25,
+   "formula_marks_left": 1,
+   "doubts": 3,
+   "not_placed": 0
+  }
  },
  {
   "page": 89,
@@ -1969,7 +2060,7 @@
   "number": 93,
   "run": "N79",
   "rows": 21,
-  "words": 194,
+  "words": 228,
   "sum_p": 168.55,
   "H": 99,
   "M": 92,
@@ -1978,7 +2069,14 @@
   "changed": 21,
   "looked": 22,
   "emptied": 1,
-  "passes": 25
+  "passes": 25,
+  "collated": {
+   "applied": 27,
+   "formulas": 16,
+   "formula_marks_left": 0,
+   "doubts": 6,
+   "not_placed": 0
+  }
  },
  {
   "page": 90,
@@ -1989,7 +2087,7 @@
   "number": 94,
   "run": "N79",
   "rows": 19,
-  "words": 151,
+  "words": 70,
   "sum_p": 132.99,
   "H": 90,
   "M": 58,
@@ -1998,7 +2096,14 @@
   "changed": 15,
   "looked": 19,
   "emptied": 0,
-  "passes": 22
+  "passes": 22,
+  "collated": {
+   "applied": 37,
+   "formulas": 28,
+   "formula_marks_left": 0,
+   "doubts": 3,
+   "not_placed": 0
+  }
  },
  {
   "page": 91,
@@ -2009,7 +2114,7 @@
   "number": 95,
   "run": "N79",
   "rows": 22,
-  "words": 216,
+  "words": 236,
   "sum_p": 190.2,
   "H": 119,
   "M": 94,
@@ -2018,7 +2123,14 @@
   "changed": 18,
   "looked": 20,
   "emptied": 0,
-  "passes": 28
+  "passes": 28,
+  "collated": {
+   "applied": 26,
+   "formulas": 19,
+   "formula_marks_left": 0,
+   "doubts": 3,
+   "not_placed": 0
+  }
  },
  {
   "page": 92,
@@ -2029,7 +2141,7 @@
   "number": 96,
   "run": "N79",
   "rows": 21,
-  "words": 176,
+  "words": 265,
   "sum_p": 150.82,
   "H": 79,
   "M": 89,
@@ -2038,7 +2150,14 @@
   "changed": 17,
   "looked": 18,
   "emptied": 0,
-  "passes": 26
+  "passes": 26,
+  "collated": {
+   "applied": 23,
+   "formulas": 16,
+   "formula_marks_left": 2,
+   "doubts": 6,
+   "not_placed": 0
+  }
  },
  {
   "page": 93,
@@ -2049,7 +2168,7 @@
   "number": 97,
   "run": "N79",
   "rows": 23,
-  "words": 148,
+  "words": 222,
   "sum_p": 129.12,
   "H": 80,
   "M": 65,
@@ -2058,7 +2177,14 @@
   "changed": 19,
   "looked": 21,
   "emptied": 0,
-  "passes": 24
+  "passes": 24,
+  "collated": {
+   "applied": 40,
+   "formulas": 35,
+   "formula_marks_left": 0,
+   "doubts": 2,
+   "not_placed": 0
+  }
  },
  {
   "page": 94,
@@ -2069,7 +2195,7 @@
   "number": 98,
   "run": "N79",
   "rows": 16,
-  "words": 102,
+  "words": 199,
   "sum_p": 89.12,
   "H": 49,
   "M": 53,
@@ -2078,7 +2204,14 @@
   "changed": 12,
   "looked": 17,
   "emptied": 0,
-  "passes": 27
+  "passes": 27,
+  "collated": {
+   "applied": 32,
+   "formulas": 28,
+   "formula_marks_left": 0,
+   "doubts": 3,
+   "not_placed": 0
+  }
  },
  {
   "page": 95,
@@ -2089,7 +2222,7 @@
   "number": 99,
   "run": "N79",
   "rows": 11,
-  "words": 55,
+  "words": 211,
   "sum_p": 48.36,
   "H": 30,
   "M": 25,
@@ -2098,7 +2231,14 @@
   "changed": 9,
   "looked": 11,
   "emptied": 0,
-  "passes": 25
+  "passes": 25,
+  "collated": {
+   "applied": 36,
+   "formulas": 30,
+   "formula_marks_left": 1,
+   "doubts": 1,
+   "not_placed": 0
+  }
  },
  {
   "page": 96,
@@ -2109,7 +2249,7 @@
   "number": 100,
   "run": "N79",
   "rows": 16,
-  "words": 74,
+  "words": 290,
   "sum_p": 62.5,
   "H": 34,
   "M": 35,
@@ -2118,7 +2258,14 @@
   "changed": 12,
   "looked": 14,
   "emptied": 0,
-  "passes": 29
+  "passes": 29,
+  "collated": {
+   "applied": 35,
+   "formulas": 31,
+   "formula_marks_left": 0,
+   "doubts": 1,
+   "not_placed": 0
+  }
  },
  {
   "page": 116,
@@ -2156,7 +2303,7 @@
   "number": 102,
   "run": "N79",
   "rows": 13,
-  "words": 47,
+  "words": 178,
   "sum_p": 41.07,
   "H": 22,
   "M": 24,
@@ -2165,7 +2312,14 @@
   "changed": 11,
   "looked": 15,
   "emptied": 0,
-  "passes": 23
+  "passes": 23,
+  "collated": {
+   "applied": 25,
+   "formulas": 24,
+   "formula_marks_left": 0,
+   "doubts": 2,
+   "not_placed": 0
+  }
  },
  {
   "page": 98,
@@ -2176,7 +2330,7 @@
   "number": 103,
   "run": "N79",
   "rows": 15,
-  "words": 46,
+  "words": 257,
   "sum_p": 38.45,
   "H": 16,
   "M": 28,
@@ -2185,7 +2339,14 @@
   "changed": 14,
   "looked": 16,
   "emptied": 0,
-  "passes": 31
+  "passes": 31,
+  "collated": {
+   "applied": 36,
+   "formulas": 28,
+   "formula_marks_left": 0,
+   "doubts": 0,
+   "not_placed": 0
+  }
  },
  {
   "page": 99,
@@ -2250,7 +2411,7 @@
   "number": 106,
   "run": "N79",
   "rows": 14,
-  "words": 84,
+  "words": 179,
   "sum_p": 71.35,
   "H": 36,
   "M": 42,
@@ -2259,7 +2420,14 @@
   "changed": 14,
   "looked": 15,
   "emptied": 0,
-  "passes": 26
+  "passes": 26,
+  "collated": {
+   "applied": 32,
+   "formulas": 27,
+   "formula_marks_left": 0,
+   "doubts": 1,
+   "not_placed": 0
+  }
  },
  {
   "page": 101,
@@ -2270,7 +2438,7 @@
   "number": 107,
   "run": "N79",
   "rows": 18,
-  "words": 91,
+  "words": 191,
   "sum_p": 80.4,
   "H": 56,
   "M": 33,
@@ -2279,7 +2447,14 @@
   "changed": 13,
   "looked": 17,
   "emptied": 0,
-  "passes": 27
+  "passes": 27,
+  "collated": {
+   "applied": 25,
+   "formulas": 20,
+   "formula_marks_left": 0,
+   "doubts": 2,
+   "not_placed": 0
+  }
  },
  {
   "page": 102,
@@ -2290,7 +2465,7 @@
   "number": 108,
   "run": "N79",
   "rows": 12,
-  "words": 56,
+  "words": 202,
   "sum_p": 49.1,
   "H": 30,
   "M": 26,
@@ -2299,6 +2474,13 @@
   "changed": 8,
   "looked": 10,
   "emptied": 0,
-  "passes": 22
+  "passes": 22,
+  "collated": {
+   "applied": 27,
+   "formulas": 24,
+   "formula_marks_left": 0,
+   "doubts": 0,
+   "not_placed": 0
+  }
  }
 ]

@@ -106,7 +106,7 @@ so in the remark); the collator's changes for such rows are listed on the page w
 and show in the running text of the page that took them.
 
 <!-- collated pages: written by scripts/ms1927/collate.py edition -->
-66 of the 92 pages are collated so far: 1182 changes applied, 766 of them formulas read; 16 formula marks left unread; 186 doubts listed and not applied.
+92 of the 92 pages are collated so far: 1940 changes applied, 1366 of them formulas read; 28 formula marks left unread; 244 doubts listed and not applied.
 
 | page | no. | changes applied | of them formulas read | formula marks left | doubts listed, not applied |
 |---|---|---|---|---|---|
@@ -165,15 +165,41 @@ and show in the running text of the page that took them.
 | [72](p072.md) | 71 | 2 | 0 | 0 | 1 |
 | [73](p073.md) | 72 | 4 | 0 | 0 | 0 |
 | [111](p111.md) | 73 | 7 | 4 | 0 | 0 |
+| [74](p074.md) | 74 | 7 | 7 | 0 | 2 |
+| [75](p075.md) | 75 | 38 | 30 | 0 | 2 |
+| [112](p112.md) | 76 | 24 | 20 | 0 | 3 |
 | [76](p076.md) | 77 | 37 | 22 | 0 | 1 |
 | [77](p077.md) | 78 | 25 | 19 | 0 | 3 |
+| [78](p078.md) | 79 | 26 | 24 | 0 | 1 |
+| [79](p079.md) | 80 | 26 | 19 | 0 | 0 |
 | [113](p113.md) | 81 | 17 | 14 | 1 | 4 |
+| [80](p080.md) | 82 | 42 | 28 | 0 | 1 |
+| [81](p081.md) | 83 | 40 | 33 | 1 | 3 |
 | [114](p114.md) | 84 | 20 | 19 | 0 | 0 |
+| [82](p082.md) | 85 | 25 | 17 | 1 | 1 |
+| [83](p083.md) | 86 | 17 | 14 | 2 | 3 |
+| [84](p084.md) | 87 | 29 | 20 | 4 | 6 |
+| [85](p085.md) | 88 | 27 | 21 | 0 | 1 |
+| [86](p086.md) | 89 | 23 | 16 | 0 | 2 |
 | [87](p087.md) | 90 | 18 | 7 | 1 | 6 |
 | [88](p088.md) | 91 | 13 | 10 | 0 | 1 |
+| [115](p115.md) | 92 | 33 | 25 | 1 | 3 |
+| [89](p089.md) | 93 | 27 | 16 | 0 | 6 |
+| [90](p090.md) | 94 | 37 | 28 | 0 | 3 |
+| [91](p091.md) | 95 | 26 | 19 | 0 | 3 |
+| [92](p092.md) | 96 | 23 | 16 | 2 | 6 |
+| [93](p093.md) | 97 | 40 | 35 | 0 | 2 |
+| [94](p094.md) | 98 | 32 | 28 | 0 | 3 |
+| [95](p095.md) | 99 | 36 | 30 | 1 | 1 |
+| [96](p096.md) | 100 | 35 | 31 | 0 | 1 |
 | [116](p116.md) | 101 | 32 | 27 | 0 | 3 |
+| [97](p097.md) | 102 | 25 | 24 | 0 | 2 |
+| [98](p098.md) | 103 | 36 | 28 | 0 | 0 |
 | [99](p099.md) | 104 | 35 | 30 | 0 | 4 |
 | [117](p117.md) | 105 | 24 | 20 | 1 | 2 |
+| [100](p100.md) | 106 | 32 | 27 | 0 | 1 |
+| [101](p101.md) | 107 | 25 | 20 | 0 | 2 |
+| [102](p102.md) | 108 | 27 | 24 | 0 | 0 |
 | [29](p029.md) |  | 18 | 8 | 0 | 12 |
 | [30](p030.md) |  | 24 | 16 | 0 | 5 |
 <!-- /collated pages -->

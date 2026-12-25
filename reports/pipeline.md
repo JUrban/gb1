@@ -53,6 +53,8 @@ repaired and 4 broken by single changes; all of the gain on pages with additions
 symbol for symbol as the transcription has them, 20 differing in a sign, 10 not read.  It costs about 70,000
 tokens a page, as much as the chain's image stage.  A Sonnet collator kept none of the gain (one pilot, two
 pages), and on logic formulas a Sonnet reader typed 57 of 76 right against Opus 67.
+Since 25 December all 92 pages of `edition/ms1927` carry the collated text (1,940 changes, 1,366 of them
+formulas; 5.8 million tokens for the 82 pages collated after the test, 71,000 a page).
 
 So:
 
