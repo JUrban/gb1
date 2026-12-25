@@ -96,21 +96,49 @@ def build_request(group, instructions, examples=None):
     return system, user
 
 
-def to_answer_files(data, group_pages):
-    """The model's JSON -> {page: answer file content} in the layout of correct.py; pages of the group that the
-    model left out get an empty file content, pages outside the group are dropped."""
+def page_rows(page_file):
+    """The two-digit row numbers a page file shows for reading (rows given as `known` are not to be answered)."""
+    rows, cur = set(), None
+    for line in open(page_file, encoding="utf-8"):
+        m = re.match(r"row (\d+)\b", line)
+        if m:
+            cur = f"{int(m.group(1)):02d}"; rows.add(cur)
+        elif cur and re.match(r"\s+known\s*:", line):
+            rows.discard(cur)
+    return rows
+
+
+def to_answer_files(data, group_pages, rows_of=None):
+    """The model's JSON -> ({page: answer file content}, problems) in the layout of correct.py.
+
+    A run is accepted only if `problems` is empty: the answer must hold exactly one entry for every page of
+    the group and no other page, and every row it names must be a row of that page's file (`rows_of`:
+    {page: set of two-digit row numbers}).  Without this check a page the model left out would silently
+    become a file that says "nothing to change"."""
     out = {p: {"page": p, "rows": {}} for p in group_pages}
+    problems, seen = [], []
     for pg in data.get("pages") or []:
         p = pg.get("page")
         if p not in out:
-            continue
+            problems.append(f"page {p} is not in the request"); continue
+        if p in seen:
+            problems.append(f"page {p} answered twice"); continue
+        seen.append(p)
         for r in pg.get("rows") or []:
             m = re.search(r"\d+", str(r.get("row", "")))
-            if not m or not r.get("strict"):
-                continue
-            out[p]["rows"][f"{int(m.group()):02d}"] = {
+            if not m:
+                problems.append(f"page {p}: row without a number ({r.get('row')!r})"); continue
+            row = f"{int(m.group()):02d}"
+            if rows_of is not None and row not in rows_of[p]:
+                problems.append(f"page {p}: row {row} is not in the page file"); continue
+            if row in out[p]["rows"]:
+                problems.append(f"page {p}: row {row} answered twice"); continue
+            if not r.get("strict"):
+                problems.append(f"page {p}: row {row} without a strict text"); continue
+            out[p]["rows"][row] = {
                 "strict": r["strict"], "best": r.get("best") or r["strict"], "changes": r.get("changes") or []}
-    return out
+    problems += [f"page {p} has no entry in the answer" for p in group_pages if p not in seen]
+    return out, problems
 
 
 def call(client, a, system, user):
@@ -184,13 +212,16 @@ def main():
                                       output=u.output_tokens, cache_read=u.cache_read_input_tokens, cache_write=u.cache_creation_input_tokens)) + "\n")
             log.flush()
             if data is not None:
-                break
+                files, problems = to_answer_files(data, [p for p, _ in g], {p: page_rows(f) for p, f in g})
+                if not problems:
+                    break
+                print(f"  pages {g[0][0]}-{g[-1][0]}: answer rejected, attempt {attempt}: " + "; ".join(problems[:6]))
+                data = None; continue
             print(f"  pages {g[0][0]}-{g[-1][0]}: no usable output (stop reason {msg.stop_reason}), attempt {attempt}")
         if data is None:
             print(f"  pages {g[0][0]}-{g[-1][0]}: given up; no answer files written for them"); continue
         if msg.model != a.model:
             print(f"  note: pages {g[0][0]}-{g[-1][0]} were answered by {msg.model}, not {a.model}")
-        files = to_answer_files(data, [p for p, _ in g])
         for p, content in files.items():
             json.dump(content, open(f"{a.answers}/p{p:03d}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         print(f"  pages {g[0][0]}-{g[-1][0]}: {sum(len(c['rows']) for c in files.values())} rows changed")

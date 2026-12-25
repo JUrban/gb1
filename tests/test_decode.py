@@ -352,7 +352,15 @@ def test_corrector_tools():
     reply = {"pages": [{"page": 3, "rows": [{"row": "7", "strict": "a b", "best": "a c", "changes": [{"from": "x", "to": "b", "kind": "raw", "sure": 80, "why": ""}]},
                                             {"row": "09", "strict": "", "best": "", "changes": []}]},
                        {"page": 99, "rows": [{"row": "01", "strict": "q", "best": "q", "changes": []}]}]}
-    files = correct_api.to_answer_files(reply, [3, 4])
+    files, problems = correct_api.to_answer_files(reply, [3, 4], {3: {"07", "09"}, 4: {"00"}})
     assert sorted(files) == [3, 4] and files[4] == {"page": 4, "rows": {}}
     assert list(files[3]["rows"]) == ["07"] and files[3]["rows"]["07"]["best"] == "a c"
+    # an answer is accepted only when every page of the request is answered once and every row exists
+    assert problems == ["page 3: row 09 without a strict text", "page 99 is not in the request", "page 4 has no entry in the answer"]
+    good = {"pages": [{"page": 3, "rows": [{"row": "07", "strict": "a b"}]}, {"page": 4, "rows": []}]}
+    assert correct_api.to_answer_files(good, [3, 4], {3: {"07"}, 4: {"00"}})[1] == []
+    assert correct_api.to_answer_files(good, [3, 4], {3: {"08"}, 4: {"00"}})[1] == ["page 3: row 07 is not in the page file"]
+    with tempfile.TemporaryDirectory() as t:
+        open(f"{t}/p.txt", "w").write("PAGE 003\n\nrow 00\n  raw   : x\n\nrow 12\n  first : y\n\nrow 13\n  known : z\n")
+        assert correct_api.page_rows(f"{t}/p.txt") == {"00", "12"}
     assert correct_api.SCHEMA["properties"]["pages"]["items"]["additionalProperties"] is False
