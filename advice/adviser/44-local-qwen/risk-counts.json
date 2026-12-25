@@ -1,0 +1,113 @@
+{
+  "rows": 87,
+  "scored": 61,
+  "tokens": 420,
+  "errors": {
+    "first": 76,
+    "combined": 79,
+    "strict": 66,
+    "mbr_beam": 75,
+    "mbr_combined": 81,
+    "oracle": 42,
+    "union": 41
+  },
+  "review": {
+    "beam": {
+      "selected": 18,
+      "scored": 10,
+      "tokens": 90,
+      "errors": 25,
+      "rows_with_error": 9,
+      "saved": 6,
+      "helped": 6,
+      "harmed": 2,
+      "ties": 2,
+      "gross_saved": 8,
+      "gross_cost": 2
+    },
+    "combined": {
+      "selected": 18,
+      "scored": 10,
+      "tokens": 96,
+      "errors": 29,
+      "rows_with_error": 9,
+      "saved": -1,
+      "helped": 2,
+      "harmed": 3,
+      "ties": 5,
+      "gross_saved": 2,
+      "gross_cost": 3
+    },
+    "length": {
+      "selected": 18,
+      "scored": 11,
+      "tokens": 132,
+      "errors": 27,
+      "rows_with_error": 8,
+      "saved": 3,
+      "helped": 4,
+      "harmed": 1,
+      "ties": 6,
+      "gross_saved": 4,
+      "gross_cost": 1
+    },
+    "change": {
+      "selected": 18,
+      "scored": 14,
+      "tokens": 117,
+      "errors": 29,
+      "rows_with_error": 11,
+      "saved": 6,
+      "helped": 8,
+      "harmed": 4,
+      "ties": 2,
+      "gross_saved": 10,
+      "gross_cost": 4
+    }
+  },
+  "comparisons": {
+    "strict_vs_first": {
+      "saved": 10,
+      "helped": 12,
+      "harmed": 4,
+      "ties": 45,
+      "gross_saved": 14,
+      "gross_cost": 4
+    },
+    "mbr_beam_vs_first": {
+      "saved": 1,
+      "helped": 2,
+      "harmed": 1,
+      "ties": 58,
+      "gross_saved": 2,
+      "gross_cost": 1,
+      "changed_all": 8,
+      "changed_scored": 5
+    },
+    "mbr_combined_vs_combined": {
+      "saved": -2,
+      "helped": 3,
+      "harmed": 4,
+      "ties": 54,
+      "gross_saved": 4,
+      "gross_cost": 6,
+      "changed_all": 16,
+      "changed_scored": 8
+    },
+    "mbr_combined_vs_first": {
+      "saved": -5,
+      "helped": 10,
+      "harmed": 12,
+      "ties": 39,
+      "gross_saved": 13,
+      "gross_cost": 18,
+      "changed_all": 46,
+      "changed_scored": 29
+    }
+  },
+  "outside": 7,
+  "outside_scored": 6,
+  "better_than_beam": 1,
+  "savings_beyond_beam": 1,
+  "qualified": false
+}

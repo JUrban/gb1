@@ -56,5 +56,10 @@
     "device": "cpu",
     "beam": 192,
     "nbest": 20
+  },
+  "beam-analysis": {
+    "model": "fixed softmax over frozen scores",
+    "protocol": "minimum expected word edits and review lists",
+    "inference": false
   }
 }
