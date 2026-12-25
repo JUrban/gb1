@@ -1,0 +1,12 @@
+# Does one stroke get read twice?
+
+Before processing these pictures, after the [worker's reports](../../../reports/ms1927.md) at 2f2f03d. The six alerts under the length rule on the new 300 rows yielded **no** missed passage. Retire that rule as a reading queue. One way to approach a margin note, a heading and a cancellation differently is to ask a reader for a map of the ink before asking for words. We can compute part of that map.
+
+I will use the 15 already evaluated manuscript pages (1–11 and 13, 20, 21, 90) only, with the original photographs, the page mapping and pipeline geometry. I will not consult the 1927 reference or transcribe them. Check for the 300 and 104 rows reported. This is diagnostic work on known layout problems.
+
+1. Reconstruct the colour crops the image reader saw, including the 40 px horizontal and 30 px vertical padding. For each pair, count **complete** substantial connected ink components of either row fully visible in both rectangles, with area at least 0.1 times the square of the local scale and maximum dimension at least half the scale. Call a pair if there are at least three, and their joint horizontal extent is at least five scales. The current row assignment is a suggestion, not a reference.
+2. Count the proportion of each page's substantial assigned ink area, in pixels, whose whole component is visible in another crop. I expect page 7 to be among the top three of pages 1–11. The notebook reports a single failed block on that page, attributed to duplicated ink. Page 7 also has 40 rows, hence use the proportion rather than raw affected pairs.
+3. I expect at least one pair involving each of 2.18–20, 8.08–10 and the neighbourhood of 11.25 (24–26), and a pair somewhere on 21 sharing ink at the right edge (a shared component reaches 75% of page width). The worker has already singled these out. A hit does not establish that the components are actually the noted insertion. I have no reason to expect the incomplete heading on 20 to be duplicated.
+4. Give a fresh reader the uncut page and **one copy** of the disputed region with proposed row membership and coordinates. Ask who owns each part (possibly neither row, a cancellation, an inserted line, a formula). Leave an explicit uncertainty option. Only then read the region. Keep separate the number of duplicate presentations, the number of double readings, and genuine lost text.
+
+There will be no change to the working segmentation, frozen scores or transcription. The longer-term aim is an editable line map on new manuscripts with no target text.
