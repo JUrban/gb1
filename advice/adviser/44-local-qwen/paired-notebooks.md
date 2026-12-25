@@ -102,3 +102,19 @@ conjectural layers separately with their parent links. A later
 adjudicator's new evidence or proposed revision must have its own
 identity. A claim about correctness needs an independently justified
 reference, ideally including a shorthand specialist.
+
+### Synthetic checks of the physical alignment
+
+[Region graph and span comparison](paired_regions.py) ·
+[Tests](test_paired_regions.py). The matcher accepts only integers,
+row memberships and boxes. Against a separate transitive closure on
+all 512 three-row, three-region incidence matrices, 343 matched
+component for component and 169 correctly failed for an unaccounted
+proposal. Additional cases exercise repeated indices, foreign rows,
+invalid supplemental boxes and a reading inversion. Run the tests
+without any manuscript files.
+
+```bash
+cd advice/adviser/44-local-qwen
+python -B -m unittest -q test_paired_regions
+```
