@@ -9397,3 +9397,27 @@ a local reader; my 65 of 66 without an image is the figure to hold against your 
 
 Cost of H15 and H15c together: 916,441 tokens of Opus (first form: tests 253,699, edition 220,400;
 control 41,142; blind form: test 187,488, edition 213,712; the one-sided check is in the first figure).
+
+## H16 registered: a third formula reading as the casting vote (25 Dec 2026, 23:09)
+
+*Why.*  The mark of stage 9 moves no formula, and where the two readings differ the printed one is
+mostly wrong (1929/30 pages: right at 1 of 14).  The edition prints 103 such formulas, the 1934 reading
+178.  H12's rule named a third reading and it was not run for want of cases.  Stage 10 settles the
+single letters; what is left differs in more than a letter.
+
+*Step 1, free, on readings in hand.*  The eight 1929/30 pages have three readings of every formula: the
+collator's, a second by Opus, a second by Sonnet (H12; `S/h2/h12`).  Take the edition's case: formulas of
+four or more symbols on which collator and Sonnet differ.  Let the Opus second reading be the third
+voice.  Count: (a) it has Sonnet's form, (b) it has the collator's form, (c) it has neither; and in (a)
+and (b) how many of the forms that two readers share are the key's symbol for symbol, and how many
+right as written by the look at every difference made for H12.
+*Expected:* about seventeen formulas; two readers share a form at about half of them; the shared form is
+the key's at three quarters or more.
+*Rule:* if the shared form is right as written at 85 % or more of the cases, and there are at least
+six, step 2 is run; otherwise it is not, and the count is reported.
+
+*Step 2 (only by the rule).*  A third reader (Opus, the sheet `config/formula_reader.md`, the row images,
+**no earlier reading**, as in H15c) types the formulas of the rows of the 1927 edition that hold a
+marked formula.  Where it has the form of one of the two readings, that form is printed plain and the
+vote stands in the page's table; where it has neither, the mark stays.  Checked on the held-back blocks
+in aggregate as H13 was.
