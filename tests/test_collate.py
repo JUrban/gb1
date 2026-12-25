@@ -169,3 +169,55 @@ def test_a_formula_in_another_block_is_scored_once_without_a_dummy_packet():
             assert first["edits"] + second["edits"] == 1
             assert sum(a_kinds["formula"].values()) == 1
             assert sum(b_kinds["formula"].values()) == 0
+
+
+def split_layout():
+    """Move words 1 and 3 of B into A. Keep word 2 on B."""
+    import layout_pass
+    pages = [dict(name="A", number=1, lines=[dict(line=0, lm_text="alpha")], rows=[],
+                  marks=[dict(row=0, after_word=1, from_page=2)]),
+             dict(name="B", number=2, lines=[dict(line=0, lm_text="beta"), dict(line=5, lm_text="x y z")],
+                  rows=[dict(row=5, role="piece", words=[1, 3], target=dict(page=1))], marks=[])]
+    text, notes, src = layout_pass.present_run(pages, "mark", True, sources=True)
+    assert not notes and text == {"A": {0: "alpha x z"}, "B": {0: "beta", 5: "y"}}
+    return {n: [dict(pg=p, row=r, k=k, text=w, struck=False)
+                for i, line in T.items() for w, (p, r, k) in zip(line.split(), src[n][i])]
+            for n, T in text.items()}
+
+
+def test_range_across_two_holders_is_never_partly_applied():
+    from unittest.mock import patch
+    with patch.object(C, "a", C.Ctx()), patch.object(C, "page_rows", return_value={0, 5}):
+        C.a.run = C.a.lists_of = "synthetic"
+        C.a.lists = split_layout()
+        C.a.holders = {"B": ["A"]}
+        for op in ("delete", "replace", "struck", "valid", "move"):
+            e = edit(5, op, "1-3", "after r00:1" if op == "move" else "new")
+            out, skipped, placed = C.apply_pages({"B": [e]})
+            assert skipped["B"] == [e] and not placed
+            assert {**C.a.lists, **out} == C.a.lists
+        e = edit(5, "delete", "2")
+        out, skipped, _ = C.apply_pages({"B": [e]})
+        assert text(out["B"]) == "beta" and not skipped["B"]
+
+
+def test_foreign_move_does_not_invent_an_empty_destination():
+    from unittest.mock import patch
+    with patch.object(C, "a", C.Ctx()), patch.object(C, "page_rows", return_value={0, 5}):
+        C.a.run = C.a.lists_of = "synthetic"
+        C.a.lists = split_layout()
+        C.a.holders = {"B": ["A"]}
+        for e in (edit(5, "move", "1", "after r00:1"), edit(5, "move", "1", "after r05:2")):
+            out, skipped, placed = C.apply_pages({"B": [e]})
+            assert skipped["B"] == [e] and not placed
+            assert {**C.a.lists, **out} == C.a.lists
+
+
+def test_explicit_running_lists_can_route_an_edit_without_global_run_state():
+    from unittest.mock import patch
+    with patch.object(C, "a", C.Ctx()), patch.object(C, "page_rows", return_value={0, 5}):
+        pages = split_layout()
+        out, skipped, placed = C.apply_pages({"B": [edit(5, "replace", "3", "neu")]}, lists=pages)
+        assert not skipped["B"] and placed == {"test": "A"}
+        assert text(out["A"]) == "alpha x neu"
+        assert text(pages["A"]) == "alpha x z"

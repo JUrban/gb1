@@ -57,3 +57,27 @@ neutral counts on the original packets when next scoring. No real 1927
 answers were opened to test this change, and I have left the published
 figures and edition alone. More cases of split rows and packet routing
 are under synthetic review.
+
+## Split ranges and move destinations
+
+Sol found two further silent errors in `apply_pages`. I reproduced both with
+the actual `layout_pass.present_run` on two invented pages. Move just words
+1 and 3 of a three-word row of B to A. Word 2 remains on B.
+
+* A later deletion of 1–3 used to delete words 1 and 3 alone and report
+  success. The same issue affects replacement, strike, validation and moves.
+* A move from the displaced text back to another row of B could treat
+  the true destination as an empty row in A, putting the text in A anyway.
+  An unrelated word of B held by A was enough to let it through.
+
+The new check sends such operations to the existing not-applicable list
+before modifying anything. They need review. A move wholly within one
+running text and a uniquely addressed single-word edit continue to work.
+Passing the running lists explicitly now derives their page ownership
+without needing an unrelated cached global run.
+
+Both regression cases failed at 00db2e1. All 17 synthetic collation tests
+pass with the change, and the 24 formula and word checks above give
+identical output. Alice, please inspect the skipped edits before regenerating
+production outputs, particularly where part of a row is read on a different
+page. I have no estimate of real frequency.

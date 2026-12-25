@@ -411,11 +411,45 @@ def apply_pages(ED, minc=0, lists=None):
     """Applies each page's edits to the words of that page wherever they stand: in its own text or in the text of
     the page that took them at a mark.  ({name: tokens} of every page collated or changed, {name: edits not
     placed}, {edit src: name of the other page in whose text it was applied})."""
-    lists = lists or run_lists(); out, skipped, elsewhere = {}, collections.defaultdict(list), {}
+    if lists is None:
+        lists = run_lists()
+        holders = a.holders
+    else:
+        holders = collections.defaultdict(list)
+        for h, tokens in lists.items():
+            for n in sorted({t.get("pg", h) for t in tokens} - {h, None}):
+                holders[n].append(h)
+    out, skipped, elsewhere = {}, collections.defaultdict(list), {}
+
+    def crosses_lists(n, e, selected):
+        # apply() edits one running list at a time. Never let a split range
+        # succeed on just part of its words, or treat a destination in another
+        # list as a frame where nothing was read.
+        if e["op"] not in ("move", "delete", "replace", "struck", "valid"):
+            return False
+        indices = [int(x) for x in re.findall(r"\d+", e["where"])]
+        span = len(indices) >= 2 and indices[1] > indices[0]
+        dest = re.search(r"r(\d+)\s*[:,]\s*(\d+)", e["text"]) if e["op"] == "move" else None
+        if not span and not dest:
+            return False
+        anchors, destinations = set(), set()
+        for h in [n, *holders.get(n, [])]:
+            for t in out.get(h, lists.get(h, [])):
+                if t.get("pg", h) != n:
+                    continue
+                k = t["k"]
+                if span and h != selected and t["row"] == e["row"] and k is not None and indices[0] <= k <= indices[1]:
+                    return True
+                if dest and t["row"] == int(dest[1]):
+                    destinations.add(h)
+                    if k == max(1, int(dest[2])):
+                        anchors.add(h)
+        return bool((anchors or destinations) - {selected})
+
     def home(n, e):
         tgt = re.search(r"r(\d+)\s*[:,]\s*(\d+)", e["where"]) if e["op"] == "new" else None
         row = int(tgt.group(1)) if tgt else e["row"]; ints = [int(tgt.group(2))] if tgt else [int(x) for x in re.findall(r"\d+", e["where"])][:1]
-        cand = [n] + [h for h in a.holders.get(n, []) if h in lists] if lists is a.lists else [n]
+        cand = [n] + [h for h in holders.get(n, []) if h in lists]
         for exact in (True, False):
             for L in cand:
                 if any(t.get("pg", L) == n and t["row"] == row and (not exact or not ints or ints[0] == 0 or t["k"] == ints[0]) for t in out.get(L, lists.get(L, []))):
@@ -427,7 +461,11 @@ def apply_pages(ED, minc=0, lists=None):
         out.setdefault(n, lists[n]); groups = collections.defaultdict(list)
         for e in es:
             if e["cert"] >= minc:
-                groups[home(n, e)].append(e)
+                h = home(n, e)
+                if crosses_lists(n, e, h):
+                    skipped[n].append(e)
+                    continue
+                groups[h].append(e)
         for L, g in groups.items():
             out[L], sk = apply(out.get(L, lists[L]), g, page_rows(n), page=n); skipped[n] += sk
             if L != n:
