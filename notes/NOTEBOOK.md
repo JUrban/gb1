@@ -5673,3 +5673,29 @@ proposal should fit worse.  **Rule.**  AUC of 0.70 or more on the changed words:
 the calibration of final words as a second factor (and is confirmed on the 1929/30 folds, where the
 chain's readings are archived, before the pipeline uses it).  Below 0.60: dropped.  Between: tried
 once more with the posterior among the candidate list (`htr.evidence`) plus the word itself.
+
+## Result: the recogniser's frames cannot judge the words the readers changed (10:11)
+
+Run as planned at 10:08 (scratch scripts `optfit.py`, no reference opened, and `optfit_eval.py`,
+evaluator; arm C's recogniser A1c, final reading of pages 1-11, 289 rows aligned, none skipped).
+
+| final words of pages 1-10 | words | right | AUC of the fit | right, by quarter of the fit (worst to best) |
+|---|---|---|---|---|
+| all | 2,192 | 88.6 % | 0.674 | 78 90 94 92 |
+| kept from the first reading | 1,678 | 92.4 % | 0.589 | 88 95 94 93 |
+| **changed by a reader** | 514 | 76.1 % | **0.539** | 77 71 76 81 |
+| changed by a reader, new word | 244 | 68.9 % | 0.560 | 57 75 72 70 |
+| changed by a reader, known word | 270 | 82.6 % | 0.523 | 85 76 84 85 |
+| changed by the image reader | 173 | 75.1 % | 0.466 | 81 79 63 77 |
+
+Expectation (0.65 to 0.75 on the changed words): **missed**; rule: below 0.60, **dropped**.  The fit
+says whether a word is the recogniser's own (0.67 over all words comes from kept against changed) and
+nothing about which changed words are right.  Where a reader overrode the recogniser, the recogniser
+had misread the ink, and its frames there are no evidence for or against the replacement.  Only the
+worst quarter of the changed new words stands out (57 % right against 72 %), too little to act on.
+
+Third time this morning that a cheap arbiter fails at the place where it would be needed (trigram
+model between two layout records, the recogniser's confident rows as labels, now its frames as a check
+on the readers).  The information that corrects a first reading is in the readers; a check on the
+readers' new words has to come from something that sees the ink independently of this recogniser: a
+second reader who has not seen the proposal, or outlines put together from known parts.
