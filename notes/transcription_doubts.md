@@ -125,3 +125,23 @@ p. 88 `\psi(a)` beside Φ/Ψ; p. 105 "YBC"; pp. 114–116 `x)A(x)`; p. 120 `\o9r
 One reviewer remark was a bug of this project, not of the transcription: the
 relation sign `$<$` had been dropped by `src/texparse.py` (formula spans without
 letters or digits were discarded) on pp. 51, 52, 53, 87, 89.  Fixed.
+
+## Checked against the ink by independent readers (25 Dec 2026)
+
+Status: each place was read by two model readers who saw only anonymous row images and a gallery of this
+hand's outlines, and by two model judges who compared the ink with candidate words given in opposite
+orders (`reports/investigation.md`).  Still not checked by a human reader of Gabelsberger; not applied.
+
+| page | row | transcription | reading supported by the ink | evidence |
+|---|---|---|---|---|
+| 37 | 13 | Evidente Sätze. Ein Satz heisst evident | abundante Sätze … abundant | stem b–(u)nd–nt in all nine occurrences; Hertz 1923 II, § 4 "Abundanz", Def. 57 |
+| 37 | 17 | eines unabhängigen in ab wendnts? Axiomsystems | eines unabhängigen inabundanten Axiomensystems | the transcriber's letters are the word; detached *in* and a dot before the stem; Hertz, Lehrsatz 76 |
+| 37 | 18–19 | Vermeidbarkeit evidenter Sätze beim Beweis von evidenten? Sätzen | … abundanter Sätze beim Beweis von inabundanten Sätzen | *in* joined on in row 19 (3 of 4 readers); Hertz, Lehrsätze 72–73 |
+| 37 | 23 | ist hier evident, weil | ist hier abundant, weil | stem |
+| 38 | 11 | ein unabhängiges in ab wendnts Axiomsystem | ein unabhängiges inabundantes Axiomsystem | the transcriber's letters are the word; detached *in* and a dot |
+| 38 | 16 | bei Zulassung evidenter Sätze | bei Zulassung abundanter Sätze | stem, no prefix |
+| 40 | 12–13 | durch [Vertauschung?] auf die [Evidenz?] | durch Verzicht auf die Abundanz | noun in -nz of the same stem, no prefix seen; *Verzicht* 55–75 % on a faint strip.  *Inabundanz* would suit the sense better and is not what the readers see |
+| 35 | 4 | evidente Implikationsformel | eigentliche Implikationsformel | all four readers and the recogniser; not the stem of pp. 37–40 |
+| 16 | 10 | Notwendigkeit der dritten Formel | Entbehrlichkeit der dritten Formel | same outline as *Entbehrlichkeit* p. 9 row 3, unlike *Notwendigkeit* p. 52 row 3; the third formula is derivable from the first two |
+| 60 | 6 | All-zeichen (editor: Seinszeichen meant) | Allzeichen | transcription confirmed against the sense |
+

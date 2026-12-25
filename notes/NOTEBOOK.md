@@ -3009,3 +3009,56 @@ expect on an arbitrary page is the fold figure, 15.1 %, not 10.9 %; the relative
 
 The test pages are now spent.  Answers and score files: `reports/correct_a1_blind_v1.tar.gz`.
 
+## External review "A reader that can investigate its own mistakes": what holds, what we took (25 Dec, 01:50)
+
+`advice/Bernays-investigation.md` with a kit of scripts (extracted to `data/advice/investigation/`, all
+scripts read before running; no network, no writes outside their output folder).  The review covers the
+repository up to b6b440c, i.e. the text pass, not yet the image pass.
+
+Checked.
+- Its kit's own checks run clean on our repository (`checks.py .`): 540 scored rows rebuilt independently
+  from the TeX and the alignments, all answers reconciled with the score tables, never-seen recall
+  204 -> 348 -> 352 of 475.  The published figures hold.
+- Its source claim: I fetched Hertz 1923 II from GDZ (robots.txt allows everything) and read pp. 93 and 97:
+  § 4 "Abundanz", Def. 57 (abundant / inabundant), Def. 71, Lehrsätze 72, 73, 76.  As quoted.
+- Its central reading (the word on pp. 37-40 is abundant / inabundant, not evident): tested with two
+  unaided readers and two judges, see `reports/investigation.md`.  Stem: both judges abundant (62 %, 90 %;
+  evident 3 %, 1 %), candidate order reversed between them.  Prefix in- seen at p37.17, p37.19, p38.11 and at
+  none of the other five places, which is exactly Hertz.  Two of the review's three predictions for unread
+  pages came out (p38 rows 11 and 16), the third did not (p40: readers see Abundanz, not Inabundanz).
+  Controls: p35.04 is "eigentliche", not this stem; p60.06 stays "Allzeichen" against the sense.
+  p16.10 is "Entbehrlichkeit" (4 of 4 readers; transcription: Notwendigkeit).
+  The recogniser's blind letter traces had it all along: ajundente, abuldent, in abbendente, inejendente.
+- Its finding that most missed words are absent from every reading offered (316 of 368) is what the image
+  pass answers; that pass came after the reviewed commit and took the folds from 19.4 % to 15.1 %.
+
+Taken over.
+- `correct_api.py`: an answer with a missing page or an unknown row is rejected instead of becoming "nothing
+  to change" (78eb15e).
+- Ditto marks (review § 4): `look_again.expand_dittos`, a run of marks takes the words of the row above; the
+  row as written is kept.  Folds 491 -> 477 errors, all on p. 9 where the rule was made: a convention, not a
+  blind gain (ad63abd).  Other rows it touches: p10.09, p76.27, p76.29, p82.21 (sensible), p122.08 left alone.
+- Conventions for ditto marks, struck-out ink and insertions in the production instructions of the image
+  pass only (ad55825); the evaluation instructions stay frozen.
+- "Independent observation first": used for the abundant test, and now tried as an arm (below).
+
+Kinds of the 491 errors left on the folds after both passes: other word 141 (29 %), ending only 71 (14 %),
+missing word 54, extra word 30, punctuation only or missing or extra 81 (16 %), formula mark against word or
+missing or extra 56 (11 %), rows with ditto marks 41, short word 14, number 3.  With punctuation and case
+ignored the three stages are 24.9 % -> 15.3 % -> 11.2 % on the folds and 20.1 % -> 10.6 % -> 8.3 % on the
+test pages (as scored: 29.3 -> 19.4 -> 15.1 and 23.4 -> 13.4 -> 10.9).
+
+Not done, with reasons.
+- The kit's two-arm trial (60 rows, one fresh context per row and arm): about 240 agent contexts for a
+  difference it could hardly resolve at 60 rows.  Its idea is tested more cheaply as the "eye" arm.
+- 57 substitutions remain where the chain is in class H and differs from the transcription
+  (`scratch inv/substitutions.json`; e.g. p8.25 disjunktiven/distributiven, p92.20 bezeichnung/beziehung,
+  p120.13 umkehrbare/eindeutige).  Some are the chain's errors, some the transcription's.  A blind
+  two-candidate judgement with controls would say how many; not started.
+
+Started: the "eye" arm.  On the 14 focus rows with an exact transcription the two unaided readers (images and
+gallery only, no training, no recogniser) had 31 % and 35 % word errors, the recogniser with language model
+26 %.  Pilot on the eight pilot pages of fold 0 (3, 4, 5, 24, 26-29): two Opus readers read the pages from the
+images alone (instructions `scratch eye/INSTRUCTIONS_eye_v1.md`); their reading then goes to the text pass as
+one more line per row.  Figures to beat on these pages: recogniser 35.0 %, text pass 19.3 %, both passes 13.5 %.
+
