@@ -79,6 +79,14 @@ class Cases(unittest.TestCase):
             key = folder / "ref.json"
             key.write_text(json.dumps(refs))
             self.assertEqual(early(folder, folder, key, "other")["total"]["text"], 602)
+            for rec in refs:
+                if rec["page"] == 1:
+                    rec["text"] = "wort " * 998
+            key.write_text(json.dumps(refs))
+            repaired = early(folder, folder, key, "other")["total"]
+            self.assertEqual(
+                (repaired["n"], repaired["first"], repaired["text"]), (2207, 830, 600)
+            )
             with self.assertRaises(ValueError):
                 early(folder, folder, key, "readings")
 

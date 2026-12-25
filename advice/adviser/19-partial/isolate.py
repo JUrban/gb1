@@ -143,8 +143,11 @@ def report(op, new):
                 raise ValueError(f"recogniser differs on {name}")
             pairs.extend(zip(x, y, strict=True))
         out[p] = window(words(r["text"]), pairs, new)
-    if set(out) != set(LATER) or sum(s["n"] for s in out.values()) != 1420:
-        raise ValueError("not the 1,420 word comparison")
+    # The reference before def872a had two extra heading tokens in block 20.
+    if set(out) != set(LATER) or sum(s["n"] for s in out.values()) not in (1418, 1420):
+        raise ValueError(
+            "expected the 1,418 word comparison or its 1,420 word predecessor"
+        )
     return out
 
 

@@ -102,7 +102,11 @@ def early(before, after, reference, sub):
             rows.extend((score.words(a[i]), score.words(b[i])) for i in a)
         res[block] = measure(rows, refs[block], True)
         totals.update(res[block])
-    if (totals["n"], totals["first"], totals["text"]) != (2209, 832, 602):
+    # def872a removed two heading tokens from block 1. Keep each version's scores together.
+    if (totals["n"], totals["first"], totals["text"]) not in (
+        (2207, 830, 600),
+        (2209, 832, 602),
+    ):
         raise ValueError("use the frozen C -> strict text chain only")
     return {**res, "total": totals}
 

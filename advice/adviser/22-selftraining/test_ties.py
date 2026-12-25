@@ -75,8 +75,18 @@ class Ties(TestCase):
 
         from ties import live, worker
 
+        self._fixture(live, worker, patch, 364)
+        self._fixture(live, worker, patch, 362)
+        with self.assertRaisesRegex(ValueError, "wrong labels"):
+            self._fixture(live, worker, patch, 363)
+
+    def _fixture(self, live, worker, patch, neither):
+
         labels = (
-            ["X1_only"] * 12 + ["X1p_only"] * 40 + ["both"] * 1004 + ["neither"] * 364
+            ["X1_only"] * 12
+            + ["X1p_only"] * 40
+            + ["both"] * 1004
+            + ["neither"] * neither
         )
         data = []
         for i, k in enumerate(worker.LATER.split(",")):

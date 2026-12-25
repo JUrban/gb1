@@ -174,7 +174,9 @@ def live(sub):
     if {p for p, _, _ in data} != want or len(data) != len(want):
         raise ValueError("missing or duplicate block")
     out = aggregate(data, a, b)
-    if out["classes"] != {"both": 1004, "X1_only": 12, "X1p_only": 40, "neither": 364}:
+    # Block 20 lost two markup tokens in def872a. Neither training vocabulary contained them.
+    fixed = {"both": 1004, "X1_only": 12, "X1p_only": 40}
+    if out["classes"] not in (dict(fixed, neither=362), dict(fixed, neither=364)):
         raise ValueError("wrong labels or block membership")
     m = out["measurements"]
     out["X1p_minus_X1"] = {k: difference(m["X1p"][k], m["X1"][k]) for k in m["X1"]}

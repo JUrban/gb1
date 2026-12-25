@@ -47,11 +47,12 @@ def evaluate(data, key, early, layout=None):
             9: [9],
             10: [10, 11],
         }
-        target = 2209
+        # def872a removes two heading tokens in block 1 or 20, respectively.
+        targets = (2207, 2209)
     else:
         win = {p: [p] for p in (13, 20, 21, 90)}
-        target = 575
-    if sum(len(blocks[k]) for k in win) != target:
+        targets = (573, 575)
+    if sum(len(blocks[k]) for k in win) not in targets:
         raise ValueError("different key, check the frozen reference and page map")
     out = {}
     for k, pages in win.items():

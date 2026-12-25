@@ -96,6 +96,14 @@ class Conditions(unittest.TestCase):
             self.assertTrue(
                 all(v["original"] == v["restore_rows_using_new"] for v in d.values())
             )
+            put(
+                key,
+                [
+                    {"page": p, "text": "eins " * (140 if p == 20 else 142)}
+                    for p in m.LATER
+                ],
+            )
+            self.assertEqual(sum(r["n"] for r in m.report(args, added).values()), 1418)
             bad = new / "readings" / (names[0] + ".json")
             put(bad, {**m.load(bad), "lm_part_1927": None})
             with self.assertRaisesRegex(ValueError, "provenance"):

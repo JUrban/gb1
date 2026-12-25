@@ -74,6 +74,8 @@ class Repetition(unittest.TestCase):
     def test_frozen_windows(self):
         for early, ids, n in [
             (True, range(1, 12), 2209),
+            (True, range(1, 12), 2207),
+            (False, (13, 20, 21, 90), 573),
             (False, (13, 20, 21, 90), 575),
         ]:
             data = {p: ({i: "abc" for i in range(6)}, []) for p in ids}
