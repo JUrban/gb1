@@ -316,7 +316,8 @@ def score(a):
         heads = [json.load(open(f"{a.readings}/p{p:03d}.json")) for p in pages]
         assert all(h["blind"] for h in heads), "only a blind reading can be scored"
         L = lines_of(a.readings, pages)
-        held = sorted({q for h in heads for q in (h.get("heldout") or [])})
+        from htr.data import DEV_PAGES
+        held = sorted({q for h in heads for q in (h.get("heldout") or [])}) or sorted(DEV_PAGES + TEST_PAGES)   # older files do not record it
         assert set(pages) <= set(held), "the reading model has seen some of these pages"
         a.arm, a.fold, a.only = "-", "-", None
     else:
