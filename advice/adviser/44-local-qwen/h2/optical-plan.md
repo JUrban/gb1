@@ -55,3 +55,25 @@ the thumbnail. To carry the setting forward require at least three more
 exact than the thumbnail, at least four more than the unrelated strip,
 and fewer symbol edits than the thumbnail. If it passes, retest on
 separate development material before changing defaults.
+
+## Replication
+
+[Canvas search](token_canvas.py) · [Reader](slots.py) · [Checks](test_slots.py)
+
+The sizing search came from the Sol image reviewer. It maximizes the
+fraction of canvas covered by the original aspect ratio. An independent
+source check of the pinned llama.cpp still-image sizing code covered
+25 synthetic shapes and metadata settings. On the 39 real inputs preflight
+predicts 6,183 merged embeddings for thumbnails (range 24 to 225) versus
+39,913 for each larger presentation (975 to 1,072). All three use the
+same lossy source and encoder quality. The frozen A1 projection hashes
+are embedded in the reader.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen/h2
+python -B "$D/slots.py" prepare --source "$RUN/readings" --data "$DATA" --out "$SLOTS"
+python -B "$D/slots.py" read --source "$RUN/readings" --data "$DATA" --out "$SLOTS"
+sha256sum "$SLOTS/frozen.json" > "$SLOTS/answers.sha256"
+python -B "$D/slots.py" replay --source "$RUN/readings" --data "$DATA" --out "$SLOTS"
+```
