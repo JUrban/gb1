@@ -23,3 +23,17 @@ class Control(unittest.TestCase):
         self.assertEqual(stats["fraction_at_least_observed"], 1/16)
         with self.assertRaises(ValueError):
             distribution(4, [1, 1], [])
+
+
+class Local(unittest.TestCase):
+    def test_alignment_and_recall(self):
+        from editor_score import alignment, performance
+        words = ["a", "x", "c"]
+        bad, missing = alignment(["a", "b", "c", "d"], words)
+        self.assertEqual((bad, missing), ({1: "b"}, 1))
+        self.assertEqual(alignment(["a", "c"], words), ({1: None}, 0))
+        data = {(1, 0): (words, bad), (2, 0): (words, bad)}
+        marks = {(1, 0): {0: [], 2: []}}
+        self.assertEqual(performance(data, marks, 0)["hits"], 0)
+        self.assertEqual(performance(data, marks, 1)["hits"], 2)
+        self.assertEqual(performance(data, marks, 1)["recall"], 0.5)
