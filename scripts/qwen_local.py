@@ -61,7 +61,10 @@ def image_part(image):
 class Server:
     """No credentials, redirects, proxy lookup, remote URLs, tools or file access by the model."""
 
-    def __init__(self, port, model, timeout=600):
+    def __init__(self, port, model, timeout=600, reasoning_budget=0):
+        if type(reasoning_budget) is not int or not 0 <= reasoning_budget <= 4096:
+            raise ValueError("Expected a reasoning budget from 0 to 4096")
+        self.reasoning_budget = reasoning_budget
         self.port = port
         self.model = model
         self.timeout = timeout
@@ -104,6 +107,11 @@ class Ask:
             "response_format": {"type": "json_schema", "json_schema": {
                 "name": "reading", "strict": True, "schema": schema}},
         }
+        budget = getattr(self.server, "reasoning_budget", 0)
+        if budget:
+            request.update(reasoning_effort="low", reasoning_budget_tokens=budget,
+                           chat_template_kwargs={"enable_thinking": True},
+                           max_tokens=max_tokens + budget)
         body = encoded(request)
         digest = hashlib.sha256(body).hexdigest()
         path = self.cache / (digest + ".json")
@@ -185,13 +193,14 @@ def arguments(parser):
     parser.add_argument("--pages", help="comma-separated prepared page numbers (default all)")
     parser.add_argument("--context", choices=("page", "group"), default="page", help="group is the text ablation")
     parser.add_argument("--jobs", type=int, default=1, help="concurrent pages, match server slots")
+    parser.add_argument("--reasoning-budget", type=int, default=0, help="optional extra inference tokens per request (default off)")
     parser.add_argument("--port", type=int, default=PORT, help="llama-server on 127.0.0.1 only")
     parser.add_argument("--alias", default=ALIAS, help="expected llama-server model name")
 
 
 def main(a):
     pages = [int(p) for p in a.pages.split(",")] if a.pages is not None else None
-    run(a.step, a.out / "passes" / a.step, Server(a.port, a.alias), pages, a.context, a.jobs)
+    run(a.step, a.out / "passes" / a.step, Server(a.port, a.alias, reasoning_budget=a.reasoning_budget), pages, a.context, a.jobs)
 
 
 if __name__ == "__main__":

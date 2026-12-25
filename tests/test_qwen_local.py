@@ -207,3 +207,36 @@ def test_all_three_prepared_passes_apply_to_a_private_fixture():
         assert manual["words"][1]["cat"].endswith("| confirmed 85+")
         assert "Experimental local Qwen reading" in (d / "A.md").read_text()
         assert "corrected" not in json.loads((d / "readings/A.json").read_text())["lines"][0]
+
+
+def test_budget_is_opt_in_bound_to_request_and_caches_only_final_output():
+    for value in (True, -1, 4097):
+        with raises(ValueError):
+            local.Server(local.PORT, local.ALIAS, reasoning_budget=value)
+    server = local.Server(local.PORT, local.ALIAS)
+    sent = []
+
+    def send(route, body):
+        sent.append(local.decode(body))
+        return {"choices": [dict(finish_reason="stop",
+                                 message=dict(content='{"value":7}', reasoning_content="discard-this-field"))]}
+
+    server.request = send
+    with tempfile.TemporaryDirectory() as root:
+        cache = Path(root)
+        for budget in (0, 512, 2048, 512):
+            server.reasoning_budget = budget
+            answer = local.Ask(server, cache)(system="test", prompt="test", images=[],
+                                               schema=text.fields({"value": {"type": "integer"}}),
+                                               max_tokens=2600, tag="test")
+            assert answer == {"value": 7}
+        assert len(sent) == 3
+        assert sent[0]["chat_template_kwargs"]["enable_thinking"] is False
+        assert "reasoning_effort" not in sent[0]
+        for body, budget in zip(sent[1:], (512, 2048)):
+            assert body["chat_template_kwargs"]["enable_thinking"] is True
+            assert body["reasoning_effort"] == "low"
+            assert body["reasoning_budget_tokens"] == budget
+            assert body["max_tokens"] == 2600 + budget
+        assert len(list(cache.glob("*.json"))) == 3
+        assert all("discard-this-field" not in f.read_text() for f in cache.glob("*.json"))
