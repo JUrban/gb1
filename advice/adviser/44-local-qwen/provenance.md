@@ -85,3 +85,40 @@ receipts remain in the audit history. Both point to exactly the same
 inputs and output bytes. For any table of experiments omit the
 superseded ID. The actual model responses remain attributed to
 `q4-b2048`, `q4-near` and `q4-far`.
+
+## The six records for each notebook page
+
+Alice now records her production stages in
+[chain.json](../../../config/chain.json) with a per-folder
+[provenance writer](../../../scripts/provenance.py). Our two experiments
+have different stages. Use the same physical manifest position in the
+two local chains, with a separate run ID for each stage.
+
+| Record | 1927 run | 1934 run | Direct parent |
+|---|---|---|---|
+| Astra diplomatic | astra-1927-v1 | astra-1934-v1 | Image packet |
+| Astra contextual | astra-1927-v1-context | astra-1934-v1-context | Diplomatic |
+| A1c optical | a1c-1927-v1 | a1c-1934-v1 | Model settings |
+| Qwen4 responses | q4-1927-v1 | q4-1934-v1 | Optical |
+| Strict projection | q4-1927-v1-strict | q4-1934-v1-strict | Responses |
+| Conjectural projection | q4-1927-v1-best | q4-1934-v1-best | Same responses |
+
+[Check the page inventory](notebook_receipts.py) · [Synthetic cases](test_notebook_receipts.py)
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_notebook_receipts)
+python -B "$D/notebook_receipts.py" --ledger "$PRIVATE/provenance"
+```
+
+This checks the private receipt files against the public assignments,
+full procedure revisions and model profiles. It verifies the page
+inventory, parent receipt hashes and the links to the recorded input
+hashes for both projections, the Qwen requests and the contextual pass.
+The program reads metadata only. It never follows the paths in the
+input and output lists. Counts can lag a concurrent publication.
+`all_receipts_present` requires all six records on exactly the expected
+173 pages. Before any comparison the [full protocol](paired-notebooks.md)
+still requires verification of the **actual** files, image geometry
+and offline replay. Two projections of the same model replies do not
+count as independent readers.
