@@ -3062,3 +3062,35 @@ gallery only, no training, no recogniser) had 31 % and 35 % word errors, the rec
 images alone (instructions `scratch eye/INSTRUCTIONS_eye_v1.md`); their reading then goes to the text pass as
 one more line per row.  Figures to beat on these pages: recogniser 35.0 %, text pass 19.3 %, both passes 13.5 %.
 
+## A reader without training on this hand reads better than the trained recogniser (pilot; 25 Dec, 01:55)
+
+The "eye" arm: an Opus reader gets the row images of whole pages in order (sheets of five rows, single rows)
+and the gallery of labelled outlines from other pages (997 spellings, 1,794 crops from 78 pages; checked: no
+crop from a page of fold 0, a development page or a test page).  No recogniser output, no transcription, no
+training.  Instructions `scratch eye/INSTRUCTIONS_eye_v1.md`, written before any result; two readers, pages
+3, 4, 5, 24 and 26-29 of fold 0 (the pilot pages of the image pass); tool logs: no file outside their folders.
+About 40,000 tokens a page.
+
+83 scored rows, 446 tokens (436 words when punctuation is ignored):
+
+| | as scored | punctuation ignored | never-seen words right |
+|---|---|---|---|
+| recogniser A1 + language model | 156 = 35.0 % | 137 = 31.4 % | 38.3 % |
+| eye alone | 134 = 30.0 % | 76 = 17.4 % | 69.2 % |
+| recogniser + text pass | 86 = 19.3 % | 67 = 15.4 % | 81.3 % |
+| recogniser + text pass + image pass | 60 = 13.5 % | 40 = 9.2 % | 87.9 % |
+
+(The eye reader was told to write punctuation only where a mark is visible; the transcription has more, hence
+the gap between the two columns.)  Per page, words only, recogniser / eye: p3 37 / 32, p4 54 / 16 (the
+reading list: longhand names and titles), p5 20 / 10, p24 16 / 12, p26-29 10 / 6.  Without p4: 23.9 % / 17.2 %.
+
+The two witnesses are complementary: of 436 words both have 292 right, only the recogniser 20, only the eye 81,
+neither 43.  A right word is in at least one of the two readings for 90.1 % of the words (recogniser alone
+71.6 %).
+
+Caveats.  One pilot, eight pages of one fold, and those pages were already the pilot pages of the image pass
+(nothing of the eye instructions was fitted to them, but they are not fresh).  On 14 hard isolated rows read
+without page context the unaided readers were worse than the recogniser (31-35 % against 26 %), so page context
+matters.  Next: the text pass with both witnesses on the same pages (running), Sonnet as eye reader (running),
+then a confirmation on pages of another fold before anything is adopted.
+
