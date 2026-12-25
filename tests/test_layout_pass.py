@@ -137,3 +137,24 @@ def test_record_carried_to_another_reading_of_the_same_rows():
     gone, notes = lp.carry_record(rec, old, {**new, 2: ["p"]})    # the words of the piece are not in the new reading
     assert "role" not in gone["rows"][1] and len(notes) == 1
     assert lp.present_run(P({**new, 2: ["p"]}, gone), True, True)[0]["p"][2] == "p"
+
+
+def test_rows_in_the_writers_order_for_the_text_reader():
+    import layout_text as lt
+    mk = lambda name, texts: [dict(line=i, lm_text=t) for i, t in enumerate(texts)]
+    A = dict(name="A", number="11", order=None, marks=[], lines=mk("A", ["zu s. 12", "block eins", "block zwei", "eigener text"]),
+             rows=[dict(row=0, role="insertion", target=dict(page="12"), continues=[1, 2], sure="sure")])
+    B = dict(name="B", number="12", order=None, lines=mk("B", ["anfang a b", "rand", "", "ende x y stück"]),
+             marks=[dict(row=0, after_word=1, from_page="11", sure="sure")],
+             rows=[dict(row=1, role="insertion", target=dict(row=3, after_word=0), sure="sure"),
+                   dict(row=3, words=[4], role="piece", target=dict(row=0, after_word=3), sure="sure"),
+                   dict(row=3, struck=[2], sure="sure")])
+    seq, _ = lt.stream([A, B])
+    assert seq["A"] == [("A", 3)]                                        # the block is read on the other page
+    assert seq["B"] == [("B", 0), ("A", 0), ("A", 1), ("A", 2), ("B", 2), ("B", 1), ("B", 3)]
+    assert sorted(seq["A"] + seq["B"]) == sorted((P["name"], l["line"]) for P in (A, B) for l in P["lines"])
+    N = lt.notes_for([A, B], {"A": 11, "B": 12})
+    assert N[("A", 0)] == ["insertion: read on page 012"] and N[("A", 2)] == ["continues row 00 (insertion)"]
+    assert N[("B", 1)] == ['insertion: read in row 03 before the first word ("ende x")']
+    assert N[("B", 3)] == ['the words "stück" are part of another row\'s line: read in row 00 after the last word ("a b")', 'struck out by the writer: "x"']
+    assert N[("B", 0)] == ['here the writer calls for text from page 11 (after "anfang", before "a b")']
