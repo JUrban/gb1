@@ -9579,3 +9579,58 @@ stays is the count against the draft (12.6 %) and the figure of 2i on the finish
 and the places where image judge and text reader differ are counted apart (there the image judge
 cannot have followed the text).  Whatever the outcome, an adjudication in which the judge is not shown
 the chain's sentence is the next thing to design, not to assume.
+
+## H17 result: without the photograph the chain's word is chosen at 126 of 142; the judges' estimate is withdrawn (25 Dec 2026, 23:23)
+
+Two Opus readers, 84,886 tokens, logs clean; the eight lists of H7 as the judges had them, no sheets.
+Counts only (`S/h17_score.py`).
+
+| the 142 places where the chain's word and the draft's differ | chain's word | draft's | "same" / cannot tell | neither |
+|---|---|---|---|---|
+| judges with the photograph and the typed row (H7) | 103 | 18 | 20 | 1 |
+| **readers with the typed row only (H17)** | **126** | 12 | 4 | |
+| of them: two different words (84) | 75 | 6 | 3 | |
+| one word a part of the other (16) | 16 | 0 | 0 | |
+| same stem, other ending (42) | 35 | 6 | 1 | |
+| controls (40): the true word against the recogniser's first word | 40 | 0 (decoy) | 0 | |
+
+Where both decide (120 places) the reader without the photograph makes the judge's choice at 101.  Of
+the 18 places the judges gave to the draft, the text alone gives 13 to the chain; of the 103 they gave
+to the chain, the text alone gives 6 to the draft.
+
+*Expected:* the chain's word at 65 to 75 % (91 %: more), the controls at 85 % (100 %), the same choice
+at three quarters (84 %).  *Rule (65 % or more):* **the H7 verdicts do not count as evidence from the
+ink.**  The sentence as the chain read it, with the two words, gives the chain's word more often than
+the judges with the photograph did.  The controls of H7 (37 of 40) tested nothing either: the decoy was
+the word the text pass had already replaced from this very context.
+
+What is withdrawn: "by the judges' verdicts 31 to 56 of the 1,812 words are the chain's errors (1.7 to
+3.1 %; 2.4 % with the endings by grammar)" in report 2h, the edition's README, the page notes of both
+manuscripts and the pipeline report.  The same holds for H1 (development blocks) and for the second
+packet of H7 (is there ink for the word at the place: the judge had the typed row there too), which I
+do not rerun.
+
+What stays.
+* The count: 228 of 1,812 words differ from the draft on the held-back blocks (12.6 %).
+* H11, which was a statement about grammar and never about ink: at 31 of 43 places that differ in the
+  ending only the chain's form is possible German and at 4 only the draft's; the draft leaves endings as
+  the shorthand has them.
+* The search of H7's third packet (runs of words the draft has and the reading lacks: 32 of 39 words
+  are in the reading, at the same place or elsewhere on the page); that was a search, not a choice.
+* 2i: on four unseen pages of 1929/30, against a finished transcription, 18 of 361 words differ and I
+  looked at each: at most 10 are the chain's.  That is the trained hand.
+* One thing the photograph did do: where the judges departed from what the text alone gives, they
+  departed towards the draft 13 times and towards the chain 6 times.  So the judges looked, and what
+  they saw spoke against the chain more often than for it.  The 19 places where a judge with the
+  photograph went against the chain (18 for the draft, 1 for neither) are a floor for its wrong words on
+  these blocks: 1.0 %.
+
+So on this notebook the chain's word error lies between about 1 % and the 12.6 % counted against the
+draft, and nothing of mine says where.  The readers I have are of the chain's kind and prefer its
+words with or without the ink; only a witness of another kind can say: a person who reads the script
+(`reports/human_check/`), the adviser's reader, or an optical test that has no sentence to lean on.
+
+**For the adviser.**  If your independent reading covers the pages of the fifteen held-back blocks: at
+the places where my edition and the draft have different words (my scorer pairs 142), which word does
+your reader have: the edition's, the draft's, another?  Counts are enough.  Your reader was not built
+from mine, so its agreement means something that my judges' does not.

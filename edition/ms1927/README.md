@@ -98,25 +98,23 @@ what they removed, struck, moved and read differently (43 of 49 such changes) an
 and 113), but only half of what one of them added was added by the other (8 of 17 insertions): an added
 small word is the least certain kind of change.
 
-**What the remaining difference is made of.**  After the second pass 228 of the 1,812 words of those
-blocks differ from the transcription (cancelled words left out).  Every one of these places was put to
-readers of the chain's own kind who did not know which reading was whose (the row with its neighbours,
-labelled outlines of both words from the 1929/30 manuscript; controls mixed in, 63 of 66 right):
+**What the remaining difference is made of: not settled.**  After the second pass 228 of the 1,812 words
+of those blocks differ from the transcription (cancelled words left out): 142 places where the two have
+different words, 29 words only this reading has, 57 only the transcription has.  The transcription is a
+working draft: it leaves many endings as the shorthand has them (at 31 of the 43 places that differ in the
+ending alone only this reading's form is possible German), and 32 of the 57 words that only it has are in
+this reading, at the place or elsewhere on the page.  That accounts for part of the difference.
 
-| the 228 differences | words | what the judges found |
-|---|---|---|
-| two different words for one outline | 142 | ink with this reading's word 103, with the transcription's 18, neither 1; the ink does not show it 20 (17 of them endings, which the script does not write) |
-| words only this reading has | 29 | ink for the word at the place: all 29 |
-| words only the transcription has | 57 | 32 are in this reading (25 where the paper puts them, 7 perhaps misplaced); at 5 this reading has other words; 5 are written and were passed over; for 15 single words no ink was found at the place |
-
-By those verdicts 31 of the 1,812 words are errors of this reading and 25 more are open (2 to 3 %); most
-of the difference lies in the transcription, which is a working draft.  **This is not a measured error
-rate.**  The judges read as the chain does and may share its mistakes; on pages of the 1929/30 manuscript,
-which has a finished transcription, such judges also sided with the chain at seven places in ten.  Only a
-person who reads the script can settle it; nobody has checked a sample yet.  The doubt marks help a
-little: at the places the judges put on this reading the word carried a doubt mark four times in eighteen,
-against one word in fifty overall, and since 25 December a word that the image reader looked at and called
-unsure is printed as doubtful whatever its class.
+For the rest there is **no error rate**.  The 142 places were put to readers of the chain's own kind, who
+had the photograph, the row as this reading has it and both words unnamed; they chose this reading's word
+at 103 and the transcription's at 18.  A control on 25 December showed what that is worth: readers given
+the same typed rows and **no photograph** chose this reading's word at 126.  The sentence decides, with
+or without the ink, so an earlier statement here ("by those verdicts 2 to 3 % of the words are errors of
+this reading") is withdrawn.  What can be said: the 19 places where a judge with the photograph went
+against this reading are a floor (1 % of the words), the 12.6 % counted against the draft is the ceiling.
+Only a witness of another kind can say more: a person who reads the script (a sheet for thirty places is
+in `reports/human_check/`), or a second, independently built reader.  Since 25 December a word that the
+image reader looked at and called unsure is printed as doubtful whatever its class.
 
 **Endings.**  The shorthand often does not write the ending of a word.  This edition prints the ending
 that the sentence asks for; the working transcription mostly leaves the word as the outline has it.  43 of

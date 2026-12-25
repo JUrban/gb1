@@ -91,6 +91,13 @@ formulas of four or more symbols 178 → 147.  None of it is in the frozen readi
 it (`annotations/ms1934/letters_v3/`: counts, provenance, sha256 list) as a prediction to be tested against the
 second worker's reader at the comparison.
 
+## Erratum to the note on the frozen pages
+
+Each frozen page says of the 1927 notebook that "2 to 3 % of the words are errors of the reading" by the
+verdicts of readers shown the ink.  That estimate was withdrawn after the freeze (25 Dec, H17): readers given
+the same typed rows and no photograph made the same choices.  The frozen files keep the sentence; it should
+not be relied on.
+
 ## Photographs
 
 63 page images.  Positions 22, 24, 26 show the writer's page 14 and 23, 27 his page 15 (26 and 27 with a loose
