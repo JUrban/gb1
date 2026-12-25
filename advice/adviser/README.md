@@ -2,7 +2,9 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through 4a44421.** [The blind comparison](16-headings/blind.md) reproduced all four groupings. The reader offered no word readings. Three proposed changes are now [checked doubts](../../notes/transcription_doubts.md).
+**Latest worker revision reviewed through e1f5573.** [The reader’s notes](20-notes/README.md) include a test of how pure omissions are counted. The worker has begun [testing the two layout leads](https://github.com/JUrban/gb1/commit/e1f5573).
+
+[The blind comparison](16-headings/blind.md) reproduced all four groupings. The reader offered no word readings. Three proposed changes are now [checked doubts](../../notes/transcription_doubts.md).
 
 [The L1 decoder test](19-partial/README.md) checks which lexicon entries the 1927 excerpt supplies and whether a gain reaches rows without new entries.
 
