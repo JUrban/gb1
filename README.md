@@ -42,9 +42,13 @@ Working notes with every experiment, dead end and decision are in
   lecture, 25 Dec 2026, plan fixed beforehand; `reports/ms1927.md`): the recogniser's first reading has
   37 % word errors on manuscript pages 1-10 and 44 % over all transcribed pages (24 % on unseen pages of
   1929/30); a reader working from the row images and a gallery of 1929/30 outlines alone, with no
-  recogniser, has 26 % on pages 1-11 (two separate runs: 25.8 % and 25.5 %).  A quarter of the words of the earlier lecture occur in no training
-  row; of those the recogniser finds 44 %, the image-only reader 67 %.  The full chain on these pages is
-  still running.
+  recogniser, has 26 % on pages 1-11 (two separate runs: 25.8 % and 25.5 %).  **The full chain, with
+  no part of it having data from this notebook, ends at 23 %** on pages 1-10 (37.7 % → 27.3 % after the
+  text reader → 23.0 % after the image reader; expectation written beforehand: 20-28 %; on 1929/30 the
+  same chain ends at 15 %).  A quarter of the words of the earlier lecture occur in no training row; of
+  those the recogniser finds 43 %, the text reader working from its letters 70 %, the whole chain 75 %,
+  the image-only reader 70 %.  A second look that is given the image reading and the recogniser's
+  reading side by side reaches the same level (22 %) at twice the cost.
 * Every machine-read word carries a probability that follows from its history (kept from the
   recogniser, changed by the first reader, confirmed or changed by the second), calibrated on
   transcribed pages read blind: 95 % of the words in class H are right, 80 % of M.  U words are

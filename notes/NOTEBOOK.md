@@ -4424,3 +4424,49 @@ the better span 450): the second look lands at the row bound, 490, with arm C as
 choose perfectly (44 network words left, 9 lost), but it adds 29 words neither had, which no choice rule
 can.  The size of the step, 3.5 points of errors and 2.8 of words not found over the image reader, is what
 one more witness plus one more look buys on pages 1-11; on the four other pages it was 5.2 and 5.6 points.
+
+## 1927, arm C after the two reading passes: 23.0 % (the last pre-registered figure; 06:44)
+
+Run as planned (09d725c, e6814f4): text pass by one Opus reader (115k tokens, 9 tool calls), image pass by
+three Opus readers on pages 1-4, 5-8, 9-11 (210k, 224k, 172k; 64, 86, 63 tool calls), gallery from 1929/30
+only, `config/corrector.md` and `config/look_again.md` unchanged, everything built with `GB_NO_1927=1`.
+All four logs: reads inside the prepared folders only.  246 of 300 rows carry the image pass's reading.
+
+| blocks 1-10 | errors | not found |
+|---|---|---|
+| arm C first reading | 832 / 2,209 = 37.7 % | 621 = 28.1 % |
+| after the text pass | 602 = 27.3 % | 401 = 18.2 % |
+| **after both passes** | **507 = 23.0 %** | **305 = 13.8 %** |
+
+Blocks 1-4: 243 / 1,108 = 21.9 % (164 not found); blocks 6-10: 264 / 1,101 = 24.0 % (141); without the
+added page's block 10: 417 / 1,949 = 21.4 %.  Per block: 1: 33, 2: 32, 3: 51, 4: 127, 6: 36, 7: 45, 8: 47,
+9: 46, 10: 90.
+
+**Expectation 20-28 %: met.**  Second half of the exploratory expectation ("the second look with E and C
+ends with fewer words not found than the planned chain"): 297 against 305, 490 errors against 507.  Fewer
+by 8 words of 2,209; I count that as the same level, not as a confirmation.  The chain costs 66k tokens a
+page, the second look with its image reading 139k.
+
+By how often the recogniser saw the word in training (found, exact matching): never-seen words (498):
+recogniser 43 %, + text pass 70 %, + image pass 75 %; image-only reader 70 %; second look 76 %.
+Never-seen and once on these pages (281): 38 / 66 / 71 / 60 / 70 %.  The text pass, which sees no image,
+is the step that reads the new words: from the recogniser's letters, the alternatives and the sentence.
+This corrects the reading I gave the count of 05:16 ("in raw letters only 6 of 363 missed long words"):
+near-exact spelling in the raw letters is rare, but what a reader needs from them is much less.
+
+Chain against second look, word by word: both 1,863, chain only 41, second look only 49, neither 256.
+
+**Replay of kit 14** (written beforehand: a third to a half of the image pass's gain on a fifth to a
+quarter of the rows): 61 rows queued (20 %); 549 errors = 24.9 %, 346 not found: 53 of 95 errors = 56 %
+of the image pass's gain, a little above what I expected.  The image pass changed 142 rows after the text
+pass, 49 of the 61 queued.
+
+Observation, nothing changed: the image readers of pages 1-4 and 5-8 wrote out struck-out rows or kept
+struck words (their reports say so); block 8 has the fewest words not found (18) and 47 errors with a
+reading 27 words too long.  `config/look_again.md` asks for an empty row there; no row was left empty.
+The wording has to be tested on other pages before it is changed.
+
+Read of the other worker's new kits (16 headings: proposed readings at 22.16, 22.20, 8.25, 8.26; 17
+boundaries; 18 ownership plan): he retires the length rule on the same evidence and will compute which
+ink is shown in two strips on the 15 scored pages; I do not duplicate that.  His four readings go to
+blind readers before they enter the doubts file, as he asks (his directory kept out of their input).
