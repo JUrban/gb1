@@ -1,0 +1,134 @@
+{
+  "pages": {
+    "pages": 119,
+    "rows": 2830,
+    "components": 35241,
+    "pixels": 42321124,
+    "assigned": 34814,
+    "lost": 427,
+    "lost_pixels": 25080,
+    "too_far": 418,
+    "large": 40,
+    "large_pixels": 19274,
+    "inside": 10,
+    "unique": 8,
+    "flanked": 7,
+    "large_too_far": 40,
+    "affected_rows": 6,
+    "affected_pages": 6,
+    "small_group": 9
+  },
+  "except_124": {
+    "pages": 118,
+    "rows": 2806,
+    "components": 34910,
+    "pixels": 41871361,
+    "assigned": 34488,
+    "lost": 422,
+    "lost_pixels": 22308,
+    "too_far": 413,
+    "large": 38,
+    "large_pixels": 16525,
+    "inside": 9,
+    "unique": 7,
+    "flanked": 6,
+    "large_too_far": 38,
+    "affected_rows": 5,
+    "affected_pages": 5,
+    "small_group": 9
+  },
+  "qualified": false,
+  "cases": [
+    {
+      "page": 46,
+      "row": 25,
+      "component": 257,
+      "box": [
+        1200,
+        2696,
+        1224,
+        2744
+      ],
+      "area": 556,
+      "reason": "too_far"
+    },
+    {
+      "page": 63,
+      "row": 5,
+      "component": 28,
+      "box": [
+        770,
+        565,
+        859,
+        627
+      ],
+      "area": 2026,
+      "reason": "too_far"
+    },
+    {
+      "page": 65,
+      "row": 20,
+      "component": 310,
+      "box": [
+        1525,
+        2079,
+        1540,
+        2090
+      ],
+      "area": 121,
+      "reason": "too_far"
+    },
+    {
+      "page": 90,
+      "row": 13,
+      "component": 157,
+      "box": [
+        605,
+        1622,
+        639,
+        1644
+      ],
+      "area": 433,
+      "reason": "too_far"
+    },
+    {
+      "page": 109,
+      "row": 25,
+      "component": 337,
+      "box": [
+        1287,
+        2274,
+        1346,
+        2373
+      ],
+      "area": 2132,
+      "reason": "too_far"
+    },
+    {
+      "page": 109,
+      "row": 25,
+      "component": 342,
+      "box": [
+        1389,
+        2301,
+        1403,
+        2311
+      ],
+      "area": 97,
+      "reason": "too_far"
+    },
+    {
+      "page": 124,
+      "row": 3,
+      "component": 47,
+      "box": [
+        1385,
+        392,
+        1454,
+        411
+      ],
+      "area": 623,
+      "reason": "too_far"
+    }
+  ]
+}
