@@ -8231,3 +8231,63 @@ more of 420), word replacements below certainty 85 are taken out of the edition 
 and valid marks, moves and insertions stay at 60; if formulas come out below 50 %, the formula figures of
 the edition's notes are replaced by these. Whatever comes out, the figure goes into the edition's note as
 the one measured against a finished transcription, next to the draft's.
+
+### 25 Dec 2026, 20:26: H10 result: the whole chain against a finished transcription (eight pages of 1929/30)
+
+Run as registered: two layout readers (170,149 tokens), `passes apply` (the readings unchanged, record
+carried: 2 struck places with words, 4 insertions, 8 pieces, one reading order), one editor (39,523; 26
+places), four collators (466,855; 168 edit lines, 134 applied from certainty 60, none not placed). 676,527
+tokens in all. Logs: one layout reader wrote five crops to /tmp against the rule (nothing read there); one
+collator's "outside path" is the string "variable/variablen" in its notes. Answers and scorer kept:
+`annotations/collation_2930/`, `scripts/rehearsal_score.py`.
+
+*The measure had to be made first.* The rehearsal's figure (39 of 420) counted row by row with punctuation
+attached and formula marks as tokens. For H10 I count as on 1927: words only (`score1927.words`), word edit
+distance over the page, the key in the transcription's own order. On the rows whose alignment is clean:
+
+| | unseen pages 30, 53, 89, 118 (361 words) | facing pages, in the recogniser's training (264 words) |
+|---|---|---|
+| first chain, rows in page order | 29 (8.0 %) | 20 (7.6 %) |
+| with the layout record | 19 (5.3 %) | 20 |
+| after the second pass | **18 (5.0 %)** | 23 (8.7 %) |
+| words repaired / broken by the second pass | 1 / 0 | 0 / 3 |
+| formulas of the transcription | 42 | 46 |
+| typed symbol for symbol | 28 (67 %) | 35 (76 %) |
+| differing / not read | 9 / 5 | 10 / 1 |
+
+With the rows marked approximate too: unseen 59 → 38 → 37 of 496 words (7.5 %), formulas 39 of 55 (71 %);
+facing 27 → 25 → 26 of 346, formulas 44 of 60. The layout record's gain is one page (53: a note in the
+margin read at its place, ten words).
+
+*Against what I wrote before.* Words "move little": yes (19 → 18). Repairs at least twice the breaks: no
+(1 against 3 over the eight pages; the three are a heading of two words that a collator deleted as a
+repeated frame, and a plural changed at certainty 60 which the collator's own summary calls a doubt).
+Formulas at least 70 %: 67 % on the clean rows, 71 % with all rows. The rule (net worse by five words or
+more: take word replacements below 85 out of the edition) does not apply: net 2 worse on 625 words. On the
+held-back 1927 blocks the same question by threshold: applied from 60, 70, 80: 235, 236, 239 differing words,
+repaired 47, 46, 43, broken 4 each time. The threshold stays at 60.
+
+*What the differences are* (unseen pages; development pages, so I looked at every one). The 19 words
+before the second pass: **5 misread or missing** (würden/über, normalformel/normalform, die/diese, "ist"
+missing twice), **6 endings** (wird/werde, elementare/elementaren, identische/identischen, jede/jeder,
+argumente/argumenten, entgegengesetzte/entgegengesetzten), **6 from word division** (der art/derart,
+hinzugenommen/hinzu genommen, weg gelassen/weggelassen: two each), **1 typing slip of the transcription**
+(gesamsystems), **1 word the transcription lacks** ("von 0 bis 1": already in
+`notes/transcription_doubts.md` from the alignment in December). The second pass found one of the two
+missing "ist". So of 18 counted, 4 are wrong or missing words and 6 are endings: 10 of 361 (2.8 %); the
+other 8 are the comparison's.
+The 14 formulas not symbol for symbol: 6 are pieces of two formulas that the transcription types as
+several fragments (`$<$$(a,b) \,\&\,<$$(b,c)…`; the reading has each whole and right); 3 lack the closing
+bracket in the transcription and have it in the reading; 2 differ in where an argument "(a)" stands (the
+reading has the form the contraposition needs; the transcription's line 3028 has the other); 3 have a wrong
+letter (y for x once, r for c twice). In formulas as the writer wrote them: 38, of which 30 right, 3 wrong,
+5 where I cannot say who is right.
+
+*What I take from it.* (1) On pages with a finished transcription the count overstates the chain's errors
+by nearly half even so; on this hand and paper the chain is at about 3 words in a hundred, half of them
+endings. This is the recogniser's own notebook, so 1927 will be worse; but it puts the judges' 2 to 3 % for
+1927 inside the range of the possible, which the raw 12.6 % is not obviously. (2) The second pass leaves
+fair text alone and types the formulas: about four in five right as written, most of the rest brackets and
+single letters. (3) Endings are the largest real class and no pass repairs them; the collator's ending
+changes at 60 are coin tosses. (4) A scorer that knows word division (weg gelassen = weggelassen) would
+take a third off the counted difference here; on 1927 I have not measured how much.

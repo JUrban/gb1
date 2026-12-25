@@ -1,0 +1,70 @@
+{
+ "page": 6,
+ "page_number": "89",
+ "rows": [
+  {
+   "row": 1,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "page number in the corner, set off by a curved stroke"
+  },
+  {
+   "row": 3,
+   "struck": [],
+   "sure": "sure",
+   "seen": "outline after the formula blotted out by strokes; the reading has no word for it"
+  },
+  {
+   "row": 4,
+   "words": [
+    7
+   ],
+   "role": "apart",
+   "sure": "probable",
+   "seen": "formula standing alone at the right, lower than the line, no mark"
+  },
+  {
+   "row": 13,
+   "words": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "role": "insertion",
+   "target": {
+    "row": 14,
+    "after_word": 5
+   },
+   "sure": "probable",
+   "seen": "smaller note at the right behind a bracket that runs on under it above row 14; it explains the word 'identisch' of row 14; no sign, place judged by position and sense"
+  },
+  {
+   "row": 14,
+   "struck": [],
+   "sure": "sure",
+   "seen": "right end of the line after the closing quotation mark, running beyond the frame, struck by long strokes; the reading has no word for it"
+  },
+  {
+   "row": 15,
+   "struck": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "sure": "sure",
+   "seen": "long stroke through the first half of the line up to the full stop; the last word is not struck"
+  }
+ ],
+ "marks": [],
+ "continues_at": null,
+ "order": null,
+ "remarks": "Below the struck half of row 15, at the left before row 16, one more struck outline stands, for which the reading has no word. The words under the line in row 3 (in a brace) are already in place in the reading."
+}

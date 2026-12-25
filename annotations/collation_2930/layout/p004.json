@@ -1,0 +1,126 @@
+{
+ "page": 4,
+ "page_number": "53",
+ "rows": [
+  {
+   "row": 0,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "page number in the top right corner, cut by the edge"
+  },
+  {
+   "row": 2,
+   "role": "piece",
+   "target": {
+    "row": 3,
+    "after_word": 0
+   },
+   "sure": "probable",
+   "seen": "words in the left margin directly before the formula of row 3"
+  },
+  {
+   "row": 7,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "first half of a two-line note to the right of the formula of row 8; a line separates its two words; goes with row 9"
+  },
+  {
+   "row": 9,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "second half of the note begun in row 7"
+  },
+  {
+   "row": 16,
+   "role": "heading",
+   "sure": "probable",
+   "seen": "short line alone, over the numbered list 1)-4)"
+  },
+  {
+   "row": 17,
+   "struck": [],
+   "sure": "sure",
+   "seen": "outline at the right end, after word 2, crossed by horizontal strokes; no word in the reading"
+  },
+  {
+   "row": 19,
+   "role": "piece",
+   "target": {
+    "row": 17,
+    "after_word": 1
+   },
+   "sure": "sure",
+   "seen": "stands on the line between \"1)\" and \"implikation\", framed on its own with the underline"
+  },
+  {
+   "row": 18,
+   "role": "piece",
+   "target": {
+    "row": 20,
+    "after_word": 10
+   },
+   "sure": "sure",
+   "seen": "first of three items behind the brace that follows \"insbesondere\" in row 20"
+  },
+  {
+   "row": 21,
+   "words": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "role": "piece",
+   "target": {
+    "row": 20,
+    "after_word": 13
+   },
+   "sure": "sure",
+   "seen": "third item behind the same brace at the right; only words 1-2 belong to the line at the left"
+  },
+  {
+   "row": 22,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "only the second underline below \"kettenschluss\""
+  },
+  {
+   "row": 26,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "underlined second half of row 25 framed again; its words are already in the reading of row 25"
+  }
+ ],
+ "marks": [],
+ "continues_at": null,
+ "order": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  9,
+  8,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26
+ ],
+ "remarks": "Order: the marginal note of rows 7 and 9 is kept together, before the formula of row 8 beside which it stands. A small crossed sign between words 6 and 7 of row 23 has no word in the reading."
+}

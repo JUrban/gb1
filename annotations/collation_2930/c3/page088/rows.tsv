@@ -1,0 +1,20 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:88.		
+r01	1:es 2:gibt 3:also 4:formeln, 5:die 6:nur 7:im 8:endlichen 9:allgemein 10:gelten.		
+r02	1:(hierbei 2:stillschweigende 3:voraussetzung, 4:dass 5:die 6:unendliche 7:zahlenreihe 8:nicht 9:widerspruchsvoll.)		'unendliche zahlenreihe': word, expected: unendlichkeit der zahlenreihe (Slightly odd as subject of "widerspruchsvoll") || 'nicht widerspruchsvoll': missing, expected: ist | sei (The subordinate clause has no verb)
+r03	1:man 2:kann 3:auch 4:ohne 5:anschauliche 6:benutzung 7:der 8:zahlenreihe 9:als 10:individuenbereich		
+r04	1:zeigen, 2:dass 3:die 4:obige 5:im 6:endlichen 7:identische 8:formel 9:nicht 10:im 11:prädikatenkalkül		
+r05	1:abgeleitet 2:werden 3:kann. 4:(gewissermassen 5:ist 6:hiermit 7:ein 8:nachweis 9:für 10:die 11:möglichkeit 12:des 13:unendlichen		
+r06	1:gegeben.)		
+r07	1:erweiterung 2:der 3:betrachtung. 4:deutung 5:der 6:formeln 7:unter 8:dem 9:gesichtspunkt 10:der 11:wahrheitswerte.		
+r08	1:wert 2:für 3:¤ 4:entweder 5:„wahr“ 6:oder 7:„falsch“		
+r09	1:was 2:ist 3:wert 4:für 5:¤ 6:bei 7:variablem 8:a? 9:wertverlauf.		
+r10	1:¤		
+r11	1:¤ 2:durchläuft 3:die 4:dinge 5:des 6:individuenbereichs. 7:für 8:jeden 9:hat 10:¤ 11:entweder 12:den 13:wert		'jeden': ending, expected: jedes | jede (Refers to "die dinge", neuter: "für jedes")
+r12	1:„wahr“ 2:oder 3:„falsch“. 4:„logische 5:funktion“. 6:¤		
+r13	1:zusammensetzung 2:von 3:logischen 4:funktionen 5:¤		
+r14	1:¤		
+r15	1:¤ 2:hat 3:den 4:wert 5:„wahr“ 6:oder 7:den 8:wert 9:„falsch“		
+r16	1:ebenso 2:¤ 3:eindeutig	word 3 taken as an insertion into r15	
+r17	1:mengentheoretische 2:deutung. 3:gesamtheit 4:der 5:dinge, 6:für 7:welche 8:¤ 9:wahr 10:ist: 11:¤ 12:.		
+r18	1:¤		

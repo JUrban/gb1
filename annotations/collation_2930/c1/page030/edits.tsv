@@ -1,0 +1,24 @@
+r01	keep	1-2		65	two separate signs, both like the sigla for hier and über (crossed s); no further stroke
+r01	replace	9	1	75	digit 1 without a full stop; only a wide gap before the next sign
+r01	formula	13	$0, \frac{1}{2}, 1$	96	0, fraction 1 over 2, 1; no comma after the last 1
+r05	keep	8		80	long double wave, the sign for einen, not the short one for den
+r08	formula	4	$\mathfrak{F}$	85	crossbar, hook at top right, German hand as against the Latin letters of r15
+r08	formula	8	$\mathfrak{N}$	80	double arch with open foot, German hand; N rather than R
+r09	formula	3	$\mathfrak{F}$	85	same letter as r08 word 4
+r10	formula	1	$\mathfrak{F} \sim \mathfrak{N}$	87	the two letters with a clear tilde between
+r11	formula	7	$\mathfrak{F}$	85	same letter, inside the bracket
+r12	formula	2	$\mathfrak{F} \to \mathfrak{N}$	87	arrow with head between the two letters
+r12	keep	6		85	tall loop with upstroke, the sign for mit; same in r15
+r12	formula	9	$\mathfrak{F}$	85	letter with crossbar
+r12	formula	11	$\mathfrak{N}$	80	double arch with open foot
+r13	formula	6	$\mathfrak{F}$	82	crossbar and hook at top; starts with a larger loop at the foot, but not the N of r12
+r13	keep	9-10		80	only two outlines after unter; no sign for a verb, neither on the line nor above it
+r15	formula	1	$A \vee \overline{B} \vee C \vee E$	95	Latin script capitals, bar over B only
+r16	formula	2	$\mathfrak{F}$	82	letter with crossbar; two tiny dashes at its foot before the bracket, probably a deleted mark
+r16	formula	6	$\overline{A}$	95	Latin A with one bar
+r16	formula	8	$B$	95	Latin B, no bar
+r16	formula	9	$A$	95	Latin A, no bar
+r16	formula	11	$C$	93	Latin C with loop
+r16	formula	13	$E$	93	Latin E
+r17	formula	2	$A \vee \overline{\overline{A}} \vee A \vee A$	95	two bars over the second A
+r17	formula	7	$A$	95	Latin A

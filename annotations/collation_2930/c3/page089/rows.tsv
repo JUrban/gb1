@@ -1,0 +1,21 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:der 2:negation 3:entspricht 4:die 5:komplement-menge.		
+r01	1:89.		
+r02	1:der 2:konjunktion 3:entspricht 4:der 5:„durchschnitt“, 6:der 7:disjunktion 8:die 9:„vereinigungsmenge“.		
+r03	1:¤ 2:hat 3:den 4:wert 5:wahr 6:dann 7:und 8:nur 9:dann, 10:wenn		
+r04	1:¤ 2:eine 3:teilmenge 4:von 5:¤ 6:ist. 7:¤		
+r05	1:¤ 2:hat 3:den 4:wert 5:wahr 6:dann 7:und 8:nur 9:dann, 10:wenn		
+r06	1:¤ 2:mit 3:¤ 4:identisch 5:ist.		
+r07	1:einer 2:logischen 3:funktion 4:von 5:zwei 6:argumenten 7:entspricht 8:eine 9:menge 10:von 11:paaren		
+r08	1:zb 2:¤ 3:im 4:bereich 5:der 6:positiven, 7:ganzen 8:zahlen 9:¤		
+r09	1:dieser 2:logischen 3:funktion 4:entspricht 5:die 6:menge 7:der 8:paare 9:¤ 10:, 11:bei 12:welchen		
+r10	1:¤ 2:kleiner 3:ist 4:als 5:¤ 6:.		
+r11	1:¤ 2:hat 3:den 4:wert 5:wahr 6:dann 7:und 8:nur 9:dann, 10:wenn 11:in 12:der		
+r12	1:zugehörigen 2:menge 3:¤ 4:von 5:paaren 6:jedes 7:ding 8:mindestens 9:einmal 10:als 11:erstes		
+r13	1:element 2:vorkommt. 3:„identisch“ 4:heisst 5:hier: 6:für 7:alle 8:in 9:betracht 10:kommenden 11:logischen 12:funktionen	words 3-12 taken as an insertion into r14	
+r14	1:begriff 2:„allgemeingültig“, 3:bzw 4:„identisch 5:wahr“.		
+r15	1:~~mit~~ 2:~~formelvariablen~~ 3:~~¤~~ 4:~~usw.~~ 5:„erfüllbarkeit.“	words 1-4 taken as struck out	
+r16	1:hier 2:ist 3:die 4:allgemeingültigkeit 5:nicht 6:ohne 7:weiteres 8:entscheidbar, 9:sondern		
+r17	1:bildet 2:von 3:fall 4:zu 5:fall 6:ein 7:problem. 8:entscheidungsproblem.		
+r18	1:wenn 2:eine 3:formel 4:allgemeingültig, 5:so 6:ist 7:ihre 8:negation 9:nicht 10:erfüllbar, 11:wenn 12:eine		
+r19	1:formel 2:erfüllbar, 3:so 4:ist 5:ihr 6:gegenteil 7:nicht 8:allgemeingültig.		

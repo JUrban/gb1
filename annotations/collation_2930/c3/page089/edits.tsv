@@ -1,0 +1,22 @@
+r03	formula	1	$(x)(\Phi(x) \to \Psi(x))$	96	clear
+r03	insert	after 1	~~?~~	55	short outline between the formula and "hat", blacked out and struck through, not legible
+r04	formula	1	$\varphi$	94	small phi with long descender
+r04	formula	5	$\psi$	94	small psi with long descender
+r04	formula	7	$(Ex)(\Phi(x) \& \Psi(x))$	95	at the right end of the row, set lower, after the full stop
+r05	formula	1	$(x)(\Phi(x) \sim \Psi(x))$	95	wavy equivalence sign between the two
+r06	formula	1	$\varphi$	94	small phi with long descender
+r06	formula	3	$\psi$	94	small psi with long descender
+r08	formula	2	$<(a,b)$	94	smaller-sign written before the bracket
+r08	formula	9	$1,2,3,\dots$	95	figures with commas, then four dots
+r09	formula	9	$(m,n)$	94	m and n in brackets
+r10	formula	1	$m$	94	longhand m
+r10	formula	5	$n$	94	longhand n
+r11	formula	1	$(x)(Ey) \Phi(x,y)$	95	Phi with serif strokes above and below, not a bar
+r12	formula	3	$\varphi$	90	small phi with long descender between "menge" and "von"
+r13	move	3-12	after r14:5	65	passage enclosed by a line at left and below; the line runs right and down to the end of r14, behind "identisch wahr"
+r14	insert	after 5	~~bei formeln~~	65	two outlines at the end of the row with one stroke through both; the reading lacks them; the struck passage goes on to the right outside the frame
+r14	new	after r14:5	~~mit variablen A, B~~	35	right of the r14 frame, up to the page edge, follows the struck "bei formeln"; heavily struck, seen on the overview only
+r15	insert	after 0	~~bei formeln~~	60	two outlines at the left margin below the row (left of r16), struck through, with a caret-like line up to the start of r15
+r15	formula	3	$A(a)$	90	Latin A, (a), under the same strike-out line as the words around it
+r18	insert	after 4	ist	72	small sign high up right after "allgemeingültig", before the comma, same form as the "ist" after "so"; the word has no such sign in r14 and r19
+r18	insert	after 7	~~?~~	35	short thick blot-like sign between "ihre" and "negation", seems gone over or cancelled

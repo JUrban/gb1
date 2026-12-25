@@ -1,0 +1,28 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:53.		
+r01	1:aus 2:¤		
+r02	1:bekommen 2:wir	words 1-2 taken as an insertion into r03	
+r03	1:¤		
+r04	1:(bei 2:der 3:einsetzung 4:für 5:individuenvariablen 6:hat 7:man 8:darauf 9:zu 10:achten, 11:dass 12:eine 13:jede 14:individuen		
+r05	1:variable 2:in 3:einer 4:theorie 5:auf 6:eine 7:gewisse 8:art 9:von 10:gegenständen 11:bezogen 12:ist.)		
+r06	1:durch 2:einsetzung 3:erhält 4:man 5:insbesondere 6:auch 7:identifikationen 8:von 9:variablen.		
+r07	1:sukzessive		
+r08	1:¤		
+r09	1:einsetzungen!		
+r10	1:für 2:¤ 3:werde 4:¤ 5:eingesetzt:		
+r11	1:¤		
+r12	1:bei 2:elementaren 3:theorien 4:werden 5:wir 6:zunächst 7:die 8:formelvariablen 9:ganz 10:ausschalten.		
+r13	1:ausgangsformel: 2:axiome		'ausgangsformel': ending, expected: ausgangsformeln (Followed by the plurals "axiome" and "formeln, die ...")
+r14	1:formeln, 2:die 3:durch 4:einsetzung 5:aus 6:identischen 7:formeln		
+r15	1:entstehen. 2:schlussschema.		
+r16	1:abgeleitete 2:regeln.		
+r17	1:1) 2:implikation		
+r18	1:hinzufügung 2:eines 3:vordergliedes	words 1-3 taken as an insertion into r20	'vordergliedes ^ vertauschung': missing, expected: , | und (List without a separator; something may have dropped out)
+r19	1:für 2:die	words 1-2 taken as an insertion into r17	
+r20	1:jeder 2:formel 3:i 4:1) 5:- 6:4) 7:entspricht 8:eine 9:regel. 10:insbesondere 11:vertauschung 12:von 13:vordergliedern.		
+r21	1:ferner 2:kettenschluss. 3:weglassung 4:doppelt 5:stehender 6:vorderglieder.	words 3-6 taken as an insertion into r20	
+r22	1:¤		
+r23	1:2) 2:für 3:konjunktion 4:und 5:disjunktion: 6:rechengesetze. 7:„ersetzungsregeln“!		
+r24	1:3) 2:für 3:konjunktion 4:und 5:implikation: 6:regel 7:der 8:importation 9:und 10:exportation		
+r25	1:4) 2:schema 3:der 4:konjunktion 5:und 6:disjunktion, 7:auch 8:bei 9:mehr 10:als 11:zwei 12:gliedern.		
+r26	(nothing read)		

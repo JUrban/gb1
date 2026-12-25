@@ -1,0 +1,1330 @@
+[
+{
+"id": "30.00",
+"name": "P3060481_L",
+"li": 0,
+"line": 0,
+"text": "30.",
+"run": "data/reh2930"
+},
+{
+"id": "30.01",
+"name": "P3060481_L",
+"li": 1,
+"line": 1,
+"text": "hier über statt der werte von 0 bis 1. die drei werte ¤,",
+"run": "data/reh2930"
+},
+{
+"id": "30.02",
+"name": "P3060481_L",
+"li": 2,
+"line": 2,
+"text": "genügen.",
+"run": "data/reh2930"
+},
+{
+"id": "30.03",
+"name": "P3060481_L",
+"li": 3,
+"line": 3,
+"text": "man kann beweisen, dass es keine endliche wertung gibt, derart, dass",
+"run": "data/reh2930"
+},
+{
+"id": "30.04",
+"name": "P3060481_L",
+"li": 4,
+"line": 4,
+"text": "die gesamtheit der aus i- iv. (bzw i- iii) ableitbaren formeln",
+"run": "data/reh2930"
+},
+{
+"id": "30.05",
+"name": "P3060481_L",
+"li": 5,
+"line": 5,
+"text": "übereinstimmt mit der gesamtheit derjenigen formeln die einen ausgezeichneten wert liefern .",
+"run": "data/reh2930"
+},
+{
+"id": "30.06",
+"name": "P3060481_L",
+"li": 6,
+"line": 6,
+"text": "nun wieder betrachtung des gesamtsystems: wird eine formel hinzu genommen als",
+"run": "data/reh2930"
+},
+{
+"id": "30.07",
+"name": "P3060481_L",
+"li": 7,
+"line": 7,
+"text": "ausgangsformel, und ist diese nicht ableitbar, so wird jede beliebige formel",
+"run": "data/reh2930"
+},
+{
+"id": "30.08",
+"name": "P3060481_L",
+"li": 8,
+"line": 8,
+"text": "ableitbar. nämlich sei ¤ die formel und ¤ eine konjunktive",
+"run": "data/reh2930"
+},
+{
+"id": "30.09",
+"name": "P3060481_L",
+"li": 9,
+"line": 9,
+"text": "normalform für ¤ . dann ist",
+"run": "data/reh2930"
+},
+{
+"id": "30.10",
+"name": "P3060481_L",
+"li": 10,
+"line": 10,
+"text": "¤ eine identische formel.",
+"run": "data/reh2930"
+},
+{
+"id": "30.11",
+"name": "P3060481_L",
+"li": 11,
+"line": 11,
+"text": "diese ist jedenfalls ableitbar (auch ohne ¤).",
+"run": "data/reh2930"
+},
+{
+"id": "30.12",
+"name": "P3060481_L",
+"li": 12,
+"line": 12,
+"text": "ebenso ¤ . also ist mit hinzunahme von ¤ auch ¤",
+"run": "data/reh2930"
+},
+{
+"id": "30.13",
+"name": "P3060481_L",
+"li": 13,
+"line": 13,
+"text": "ableitbar. ebenso jedes konjunktionsglied von ¤ . unter diesen eines",
+"run": "data/reh2930"
+},
+{
+"id": "30.14",
+"name": "P3060481_L",
+"li": 14,
+"line": 14,
+"text": "worin keine zwei entgegengesetzten glieder auftreten, zb",
+"run": "data/reh2930"
+},
+{
+"id": "30.15",
+"name": "P3060481_L",
+"li": 15,
+"line": 15,
+"text": "¤ . diese formel ist ableitbar (mit hinzunahme",
+"run": "data/reh2930"
+},
+{
+"id": "30.16",
+"name": "P3060481_L",
+"li": 16,
+"line": 16,
+"text": "von ¤). wir setzen nun ¤ für ¤, ¤ für ¤ und ¤ ein, so ergibt",
+"run": "data/reh2930"
+},
+{
+"id": "30.17",
+"name": "P3060481_L",
+"li": 17,
+"line": 17,
+"text": "sich ¤ daraus aber ergibt sich ¤ und hieraus durch",
+"run": "data/reh2930"
+},
+{
+"id": "30.18",
+"name": "P3060481_L",
+"li": 18,
+"line": 18,
+"text": "einsetzung jede formel.",
+"run": "data/reh2930"
+},
+{
+"id": "31.00",
+"name": "P3060481_R",
+"li": 0,
+"line": 0,
+"text": "31.",
+"run": "data/reh2930"
+},
+{
+"id": "31.02",
+"name": "P3060481_R",
+"li": 2,
+"line": 2,
+"text": "problemstellung von hertz.",
+"run": "data/reh2930"
+},
+{
+"id": "31.04",
+"name": "P3060481_R",
+"li": 4,
+"line": 4,
+"text": "zunächst sätze: ¤ , ¤ „elemente“ (etwa ereignisse).",
+"run": "data/reh2930"
+},
+{
+"id": "31.05",
+"name": "P3060481_R",
+"li": 5,
+"line": 5,
+"text": "regel des kettenschlusses. ¤",
+"run": "data/reh2930"
+},
+{
+"id": "31.06",
+"name": "P3060481_R",
+"li": 6,
+"line": 6,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "31.07",
+"name": "P3060481_R",
+"li": 7,
+"line": 7,
+"text": "¤ .",
+"run": "data/reh2930"
+},
+{
+"id": "31.08",
+"name": "P3060481_R",
+"li": 8,
+"line": 8,
+"text": "begriff des „ „abgeschlossenen“ satzsystems. ein satzsystem soll heissen „abgeschlossen“, wenn es",
+"run": "data/reh2930"
+},
+{
+"id": "31.10",
+"name": "P3060481_R",
+"li": 10,
+"line": 10,
+"text": "durch anwendung des kettenschlusses auf sätze des systems nicht erweitert werden kann.",
+"run": "data/reh2930"
+},
+{
+"id": "31.11",
+"name": "P3060481_R",
+"li": 11,
+"line": 11,
+"text": "„axiomatisches system“. endlich viele elemente.",
+"run": "data/reh2930"
+},
+{
+"id": "31.13",
+"name": "P3060481_R",
+"li": 13,
+"line": 13,
+"text": "damit es verschiedene axiomsysteme für ein satzsystem gibt, ist notwendig",
+"run": "data/reh2930"
+},
+{
+"id": "31.14",
+"name": "P3060481_R",
+"li": 14,
+"line": 14,
+"text": "und hinreichend dass in dem satzsysteme ein „zyklisches“",
+"run": "data/reh2930"
+},
+{
+"id": "31.15",
+"name": "P3060481_R",
+"li": 15,
+"line": 15,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "31.16",
+"name": "P3060481_R",
+"li": 16,
+"line": 16,
+"text": "vorhanden ist.",
+"run": "data/reh2930"
+},
+{
+"id": "31.18",
+"name": "P3060481_R",
+"li": 18,
+"line": 18,
+"text": "allgemeinere problemstellung. komplexe als vorderglieder ¤ .",
+"run": "data/reh2930"
+},
+{
+"id": "31.19",
+"name": "P3060481_R",
+"li": 19,
+"line": 19,
+"text": "logisch selbstverständliche sätze ¤ usw.",
+"run": "data/reh2930"
+},
+{
+"id": "31.20",
+"name": "P3060481_R",
+"li": 20,
+"line": 20,
+"text": "(„triviale“ sätze.) unmittelbarer schluss ¤",
+"run": "data/reh2930"
+},
+{
+"id": "31.22",
+"name": "P3060481_R",
+"li": 22,
+"line": 22,
+"text": "¤ .",
+"run": "data/reh2930"
+},
+{
+"id": "31.23",
+"name": "P3060481_R",
+"li": 23,
+"line": 23,
+"text": "„syllogismus“",
+"run": "data/reh2930"
+},
+{
+"id": "31.24",
+"name": "P3060481_R",
+"li": 24,
+"line": 24,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "31.25",
+"name": "P3060481_R",
+"li": 25,
+"line": 25,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "31.26",
+"name": "P3060481_R",
+"li": 26,
+"line": 26,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "31.27",
+"name": "P3060481_R",
+"li": 27,
+"line": 27,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "31.28",
+"name": "P3060481_R",
+"li": 28,
+"line": 28,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "31.29",
+"name": "P3060481_R",
+"li": 29,
+"line": 29,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "52.00",
+"name": "P3060492_L",
+"li": 0,
+"line": 0,
+"text": "52.",
+"run": "data/reh2930"
+},
+{
+"id": "52.01",
+"name": "P3060492_L",
+"li": 1,
+"line": 1,
+"text": "wir können die variablenwerte als variable funktionen von 0 argumenten auffassen.",
+"run": "data/reh2930"
+},
+{
+"id": "52.02",
+"name": "P3060492_L",
+"li": 2,
+"line": 2,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "52.03",
+"name": "P3060492_L",
+"li": 3,
+"line": 3,
+"text": "notwendigkeit der unterscheidung ¤ ist eine andere variable als ¤",
+"run": "data/reh2930"
+},
+{
+"id": "52.04",
+"name": "P3060492_L",
+"li": 4,
+"line": 4,
+"text": "¤ eine andere als ¤ usw.",
+"run": "data/reh2930"
+},
+{
+"id": "52.05",
+"name": "P3060492_L",
+"li": 5,
+"line": 5,
+"text": "formelvariablen mit einem argument, bzw mit mehreren argumenten.",
+"run": "data/reh2930"
+},
+{
+"id": "52.06",
+"name": "P3060492_L",
+"li": 6,
+"line": 6,
+"text": "prädikatensymbol ¤ mit argument.",
+"run": "data/reh2930"
+},
+{
+"id": "52.07",
+"name": "P3060492_L",
+"li": 7,
+"line": 7,
+"text": "individuensymbole. variable.",
+"run": "data/reh2930"
+},
+{
+"id": "52.08",
+"name": "P3060492_L",
+"li": 8,
+"line": 8,
+"text": "„primformel“: entweder eine formelvariable ohne argument,",
+"run": "data/reh2930"
+},
+{
+"id": "52.09",
+"name": "P3060492_L",
+"li": 9,
+"line": 9,
+"text": "oder eine formelvariable mit argumenten.",
+"run": "data/reh2930"
+},
+{
+"id": "52.10",
+"name": "P3060492_L",
+"li": 10,
+"line": 10,
+"text": "prädikatensymbole mit argumenten. (ausgefüllte stellen)",
+"run": "data/reh2930"
+},
+{
+"id": "52.11",
+"name": "P3060492_L",
+"li": 11,
+"line": 11,
+"text": "das argument ist entweder eine freie variable oder ein individuensymbol.",
+"run": "data/reh2930"
+},
+{
+"id": "52.13",
+"name": "P3060492_L",
+"li": 13,
+"line": 13,
+"text": "begriff der formel (provisorisch, wird später erweitert).",
+"run": "data/reh2930"
+},
+{
+"id": "52.14",
+"name": "P3060492_L",
+"li": 14,
+"line": 14,
+"text": "zusammensetzung von primformeln mit hilfe der logischen zeichen.",
+"run": "data/reh2930"
+},
+{
+"id": "52.15",
+"name": "P3060492_L",
+"li": 15,
+"line": 15,
+"text": "einsetzung für formelvariablen, für individuenvariablen.",
+"run": "data/reh2930"
+},
+{
+"id": "52.16",
+"name": "P3060492_L",
+"li": 16,
+"line": 16,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "52.17",
+"name": "P3060492_L",
+"li": 17,
+"line": 17,
+"text": "durch einsetzung bekommen wir",
+"run": "data/reh2930"
+},
+{
+"id": "52.18",
+"name": "P3060492_L",
+"li": 18,
+"line": 18,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "52.19",
+"name": "P3060492_L",
+"li": 19,
+"line": 19,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "53.00",
+"name": "P3060492_R",
+"li": 0,
+"line": 0,
+"text": "53.",
+"run": "data/reh2930"
+},
+{
+"id": "53.01",
+"name": "P3060492_R",
+"li": 1,
+"line": 1,
+"text": "aus ¤",
+"run": "data/reh2930"
+},
+{
+"id": "53.03",
+"name": "P3060492_R",
+"li": 3,
+"line": 3,
+"text": "bekommen wir ¤",
+"run": "data/reh2930"
+},
+{
+"id": "53.04",
+"name": "P3060492_R",
+"li": 4,
+"line": 4,
+"text": "(bei der einsetzung für individuenvariablen hat man darauf zu achten, dass eine jede individuen",
+"run": "data/reh2930"
+},
+{
+"id": "53.05",
+"name": "P3060492_R",
+"li": 5,
+"line": 5,
+"text": "variable in einer theorie auf eine gewisse art von gegenständen bezogen ist.)",
+"run": "data/reh2930"
+},
+{
+"id": "53.06",
+"name": "P3060492_R",
+"li": 6,
+"line": 6,
+"text": "durch einsetzung erhält man insbesondere auch identifikationen von variablen.",
+"run": "data/reh2930"
+},
+{
+"id": "53.07",
+"name": "P3060492_R",
+"li": 7,
+"line": 7,
+"text": "sukzessive",
+"run": "data/reh2930"
+},
+{
+"id": "53.08",
+"name": "P3060492_R",
+"li": 8,
+"line": 9,
+"text": "einsetzungen!",
+"run": "data/reh2930"
+},
+{
+"id": "53.09",
+"name": "P3060492_R",
+"li": 9,
+"line": 8,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "53.10",
+"name": "P3060492_R",
+"li": 10,
+"line": 10,
+"text": "für ¤ werde ¤ eingesetzt:",
+"run": "data/reh2930"
+},
+{
+"id": "53.11",
+"name": "P3060492_R",
+"li": 11,
+"line": 11,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "53.12",
+"name": "P3060492_R",
+"li": 12,
+"line": 12,
+"text": "bei elementaren theorien werden wir zunächst die formelvariablen ganz ausschalten.",
+"run": "data/reh2930"
+},
+{
+"id": "53.13",
+"name": "P3060492_R",
+"li": 13,
+"line": 13,
+"text": "ausgangsformel: axiome",
+"run": "data/reh2930"
+},
+{
+"id": "53.14",
+"name": "P3060492_R",
+"li": 14,
+"line": 14,
+"text": "formeln, die durch einsetzung aus identischen formeln",
+"run": "data/reh2930"
+},
+{
+"id": "53.15",
+"name": "P3060492_R",
+"li": 15,
+"line": 15,
+"text": "entstehen. schlussschema.",
+"run": "data/reh2930"
+},
+{
+"id": "53.16",
+"name": "P3060492_R",
+"li": 16,
+"line": 16,
+"text": "abgeleitete regeln.",
+"run": "data/reh2930"
+},
+{
+"id": "53.17",
+"name": "P3060492_R",
+"li": 17,
+"line": 17,
+"text": "1) für die implikation",
+"run": "data/reh2930"
+},
+{
+"id": "53.20",
+"name": "P3060492_R",
+"li": 20,
+"line": 20,
+"text": "jeder formel i 1) - 4) entspricht eine regel. insbesondere hinzufügung eines vordergliedes vertauschung von vordergliedern. weglassung doppelt stehender vorderglieder.",
+"run": "data/reh2930"
+},
+{
+"id": "53.21",
+"name": "P3060492_R",
+"li": 21,
+"line": 21,
+"text": "ferner kettenschluss.",
+"run": "data/reh2930"
+},
+{
+"id": "53.22",
+"name": "P3060492_R",
+"li": 22,
+"line": 22,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "53.23",
+"name": "P3060492_R",
+"li": 23,
+"line": 23,
+"text": "2) für konjunktion und disjunktion: rechengesetze. „ersetzungsregeln“!",
+"run": "data/reh2930"
+},
+{
+"id": "53.24",
+"name": "P3060492_R",
+"li": 24,
+"line": 24,
+"text": "3) für konjunktion und implikation: regel der importation und exportation",
+"run": "data/reh2930"
+},
+{
+"id": "53.25",
+"name": "P3060492_R",
+"li": 25,
+"line": 25,
+"text": "4) schema der konjunktion und disjunktion, auch bei mehr als zwei gliedern.",
+"run": "data/reh2930"
+},
+{
+"id": "88.00",
+"name": "P3060510_L",
+"li": 0,
+"line": 0,
+"text": "88.",
+"run": "data/reh2930"
+},
+{
+"id": "88.01",
+"name": "P3060510_L",
+"li": 1,
+"line": 1,
+"text": "es gibt also formeln, die nur im endlichen allgemein gelten.",
+"run": "data/reh2930"
+},
+{
+"id": "88.02",
+"name": "P3060510_L",
+"li": 2,
+"line": 2,
+"text": "(hierbei stillschweigende voraussetzung, dass die unendliche zahlenreihe nicht widerspruchsvoll.)",
+"run": "data/reh2930"
+},
+{
+"id": "88.03",
+"name": "P3060510_L",
+"li": 3,
+"line": 3,
+"text": "man kann auch ohne anschauliche benutzung der zahlenreihe als individuenbereich",
+"run": "data/reh2930"
+},
+{
+"id": "88.04",
+"name": "P3060510_L",
+"li": 4,
+"line": 4,
+"text": "zeigen, dass die obige im endlichen identische formel nicht im prädikatenkalkül",
+"run": "data/reh2930"
+},
+{
+"id": "88.05",
+"name": "P3060510_L",
+"li": 5,
+"line": 5,
+"text": "abgeleitet werden kann. (gewissermassen ist hiermit ein nachweis für die möglichkeit des unendlichen",
+"run": "data/reh2930"
+},
+{
+"id": "88.06",
+"name": "P3060510_L",
+"li": 6,
+"line": 6,
+"text": "gegeben.)",
+"run": "data/reh2930"
+},
+{
+"id": "88.07",
+"name": "P3060510_L",
+"li": 7,
+"line": 7,
+"text": "erweiterung der betrachtung. deutung der formeln unter dem gesichtspunkt der wahrheitswerte.",
+"run": "data/reh2930"
+},
+{
+"id": "88.08",
+"name": "P3060510_L",
+"li": 8,
+"line": 8,
+"text": "wert für ¤ entweder „wahr“ oder „falsch“",
+"run": "data/reh2930"
+},
+{
+"id": "88.09",
+"name": "P3060510_L",
+"li": 9,
+"line": 9,
+"text": "was ist wert für ¤ bei variablem a? wertverlauf.",
+"run": "data/reh2930"
+},
+{
+"id": "88.10",
+"name": "P3060510_L",
+"li": 10,
+"line": 10,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "88.11",
+"name": "P3060510_L",
+"li": 11,
+"line": 11,
+"text": "¤ durchläuft die dinge des individuenbereichs. für jeden hat ¤ entweder den wert",
+"run": "data/reh2930"
+},
+{
+"id": "88.12",
+"name": "P3060510_L",
+"li": 12,
+"line": 12,
+"text": "„wahr“ oder „falsch“. „logische funktion“. ¤",
+"run": "data/reh2930"
+},
+{
+"id": "88.13",
+"name": "P3060510_L",
+"li": 13,
+"line": 13,
+"text": "zusammensetzung von logischen funktionen ¤",
+"run": "data/reh2930"
+},
+{
+"id": "88.14",
+"name": "P3060510_L",
+"li": 14,
+"line": 14,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "88.15",
+"name": "P3060510_L",
+"li": 15,
+"line": 15,
+"text": "¤ hat eindeutig den wert „wahr“ oder den wert „falsch“",
+"run": "data/reh2930"
+},
+{
+"id": "88.16",
+"name": "P3060510_L",
+"li": 16,
+"line": 16,
+"text": "ebenso ¤",
+"run": "data/reh2930"
+},
+{
+"id": "88.17",
+"name": "P3060510_L",
+"li": 17,
+"line": 17,
+"text": "mengentheoretische deutung. gesamtheit der dinge, für welche ¤ wahr ist: ¤ .",
+"run": "data/reh2930"
+},
+{
+"id": "88.18",
+"name": "P3060510_L",
+"li": 18,
+"line": 18,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "89.00",
+"name": "P3060510_R",
+"li": 0,
+"line": 0,
+"text": "der negation entspricht die komplement-menge.",
+"run": "data/reh2930"
+},
+{
+"id": "89.01",
+"name": "P3060510_R",
+"li": 1,
+"line": 1,
+"text": "89.",
+"run": "data/reh2930"
+},
+{
+"id": "89.02",
+"name": "P3060510_R",
+"li": 2,
+"line": 2,
+"text": "der konjunktion entspricht der „durchschnitt“, der disjunktion die „vereinigungsmenge“.",
+"run": "data/reh2930"
+},
+{
+"id": "89.03",
+"name": "P3060510_R",
+"li": 3,
+"line": 3,
+"text": "¤ hat den wert wahr dann und nur dann, wenn",
+"run": "data/reh2930"
+},
+{
+"id": "89.04",
+"name": "P3060510_R",
+"li": 4,
+"line": 4,
+"text": "¤ eine teilmenge von ¤ ist. ¤",
+"run": "data/reh2930"
+},
+{
+"id": "89.05",
+"name": "P3060510_R",
+"li": 5,
+"line": 5,
+"text": "¤ hat den wert wahr dann und nur dann, wenn",
+"run": "data/reh2930"
+},
+{
+"id": "89.06",
+"name": "P3060510_R",
+"li": 6,
+"line": 6,
+"text": "¤ mit ¤ identisch ist.",
+"run": "data/reh2930"
+},
+{
+"id": "89.07",
+"name": "P3060510_R",
+"li": 7,
+"line": 7,
+"text": "einer logischen funktion von zwei argumenten entspricht eine menge von paaren",
+"run": "data/reh2930"
+},
+{
+"id": "89.08",
+"name": "P3060510_R",
+"li": 8,
+"line": 8,
+"text": "zb ¤ im bereich der positiven, ganzen zahlen ¤",
+"run": "data/reh2930"
+},
+{
+"id": "89.09",
+"name": "P3060510_R",
+"li": 9,
+"line": 9,
+"text": "dieser logischen funktion entspricht die menge der paare ¤ , bei welchen",
+"run": "data/reh2930"
+},
+{
+"id": "89.10",
+"name": "P3060510_R",
+"li": 10,
+"line": 10,
+"text": "¤ kleiner ist als ¤ .",
+"run": "data/reh2930"
+},
+{
+"id": "89.11",
+"name": "P3060510_R",
+"li": 11,
+"line": 11,
+"text": "¤ hat den wert wahr dann und nur dann, wenn in der",
+"run": "data/reh2930"
+},
+{
+"id": "89.12",
+"name": "P3060510_R",
+"li": 12,
+"line": 12,
+"text": "zugehörigen menge ¤ von paaren jedes ding mindestens einmal als erstes",
+"run": "data/reh2930"
+},
+{
+"id": "89.13",
+"name": "P3060510_R",
+"li": 13,
+"line": 13,
+"text": "element vorkommt.",
+"run": "data/reh2930"
+},
+{
+"id": "89.14",
+"name": "P3060510_R",
+"li": 14,
+"line": 14,
+"text": "begriff „allgemeingültig“, bzw „identisch wahr“. „identisch“ heisst hier: für alle in betracht kommenden logischen funktionen",
+"run": "data/reh2930"
+},
+{
+"id": "89.15",
+"name": "P3060510_R",
+"li": 15,
+"line": 15,
+"text": "„erfüllbarkeit.“",
+"run": "data/reh2930"
+},
+{
+"id": "89.16",
+"name": "P3060510_R",
+"li": 16,
+"line": 16,
+"text": "hier ist die allgemeingültigkeit nicht ohne weiteres entscheidbar, sondern",
+"run": "data/reh2930"
+},
+{
+"id": "89.17",
+"name": "P3060510_R",
+"li": 17,
+"line": 17,
+"text": "bildet von fall zu fall ein problem. entscheidungsproblem.",
+"run": "data/reh2930"
+},
+{
+"id": "89.18",
+"name": "P3060510_R",
+"li": 18,
+"line": 18,
+"text": "wenn eine formel allgemeingültig, so ist ihre negation nicht erfüllbar, wenn eine",
+"run": "data/reh2930"
+},
+{
+"id": "89.19",
+"name": "P3060510_R",
+"li": 19,
+"line": 19,
+"text": "formel erfüllbar, so ist ihr gegenteil nicht allgemeingültig.",
+"run": "data/reh2930"
+},
+{
+"id": "118.00",
+"name": "P3060525_L",
+"li": 0,
+"line": 0,
+"text": "118.",
+"run": "data/reh2930"
+},
+{
+"id": "118.01",
+"name": "P3060525_L",
+"li": 1,
+"line": 1,
+"text": "formulierbarkeit der fragen und sätze betreffend das entscheidungsproblem.",
+"run": "data/reh2930"
+},
+{
+"id": "118.02",
+"name": "P3060525_L",
+"li": 2,
+"line": 2,
+"text": "die allgemeingültigkeit der formel ¤",
+"run": "data/reh2930"
+},
+{
+"id": "118.03",
+"name": "P3060525_L",
+"li": 3,
+"line": 3,
+"text": "wird dargestellt durch die formel ¤",
+"run": "data/reh2930"
+},
+{
+"id": "118.04",
+"name": "P3060525_L",
+"li": 4,
+"line": 4,
+"text": "erfüllbarkeit von ¤ durch ¤",
+"run": "data/reh2930"
+},
+{
+"id": "118.05",
+"name": "P3060525_L",
+"li": 5,
+"line": 5,
+"text": "diese beiden formeln sind beweisbar. von der ersten ist das ohne weiteres klar,",
+"run": "data/reh2930"
+},
+{
+"id": "118.06",
+"name": "P3060525_L",
+"li": 6,
+"line": 6,
+"text": "von der zweiten erkennt man es so:",
+"run": "data/reh2930"
+},
+{
+"id": "118.07",
+"name": "P3060525_L",
+"li": 7,
+"line": 7,
+"text": "wir haben die formel",
+"run": "data/reh2930"
+},
+{
+"id": "118.08",
+"name": "P3060525_L",
+"li": 8,
+"line": 8,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "118.09",
+"name": "P3060525_L",
+"li": 9,
+"line": 9,
+"text": "für ¤ setzen wir nun ein ¤ , dann steht links",
+"run": "data/reh2930"
+},
+{
+"id": "118.10",
+"name": "P3060525_L",
+"li": 10,
+"line": 10,
+"text": "¤ . diese formel ist aber ableitbar, so dass das vorderglied",
+"run": "data/reh2930"
+},
+{
+"id": "118.11",
+"name": "P3060525_L",
+"li": 11,
+"line": 11,
+"text": "weggelassen werden kann.",
+"run": "data/reh2930"
+},
+{
+"id": "118.13",
+"name": "P3060525_L",
+"li": 13,
+"line": 13,
+"text": "an stelle der vagen behauptung der allgemeingültigkeit bzw der erfüllbarkeit haben wir jetzt die beweisbarkeit",
+"run": "data/reh2930"
+},
+{
+"id": "118.14",
+"name": "P3060525_L",
+"li": 14,
+"line": 14,
+"text": "der entsprechenden formel mit gebundenen formelvariablen.",
+"run": "data/reh2930"
+},
+{
+"id": "118.15",
+"name": "P3060525_L",
+"li": 15,
+"line": 15,
+"text": "wir können jetzt auch den begriff der deduktionsgleichheit entbehren.",
+"run": "data/reh2930"
+},
+{
+"id": "118.16",
+"name": "P3060525_L",
+"li": 16,
+"line": 16,
+"text": "statt zu sagen ¤ ist deduktionsgleich mit",
+"run": "data/reh2930"
+},
+{
+"id": "118.17",
+"name": "P3060525_L",
+"li": 17,
+"line": 17,
+"text": "¤ haben wir jetzt die",
+"run": "data/reh2930"
+},
+{
+"id": "118.18",
+"name": "P3060525_L",
+"li": 18,
+"line": 18,
+"text": "äquivalenz ¤",
+"run": "data/reh2930"
+},
+{
+"id": "118.19",
+"name": "P3060525_L",
+"li": 19,
+"line": 19,
+"text": "beispiel: ¤ ist deduktionsgleich mit ¤",
+"run": "data/reh2930"
+},
+{
+"id": "118.20",
+"name": "P3060525_L",
+"li": 20,
+"line": 20,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "119.00",
+"name": "P3060525_R",
+"li": 0,
+"line": 0,
+"text": "119.",
+"run": "data/reh2930"
+},
+{
+"id": "119.01",
+"name": "P3060525_R",
+"li": 1,
+"line": 1,
+"text": "die deduktionsgleichheit von ¤",
+"run": "data/reh2930"
+},
+{
+"id": "119.02",
+"name": "P3060525_R",
+"li": 2,
+"line": 2,
+"text": "mit ¤ stellt sich dar durch:",
+"run": "data/reh2930"
+},
+{
+"id": "119.03",
+"name": "P3060525_R",
+"li": 3,
+"line": 3,
+"text": "¤ wird",
+"run": "data/reh2930"
+},
+{
+"id": "119.04",
+"name": "P3060525_R",
+"li": 4,
+"line": 4,
+"text": "also ganz selbstverständlich.",
+"run": "data/reh2930"
+},
+{
+"id": "119.05",
+"name": "P3060525_R",
+"li": 5,
+"line": 5,
+"text": "einsetzung: ¤ aber wir haben auch die deduktionsgleichheit von",
+"run": "data/reh2930"
+},
+{
+"id": "119.06",
+"name": "P3060525_R",
+"li": 6,
+"line": 6,
+"text": "¤ mit ¤",
+"run": "data/reh2930"
+},
+{
+"id": "119.07",
+"name": "P3060525_R",
+"li": 7,
+"line": 7,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "119.08",
+"name": "P3060525_R",
+"li": 8,
+"line": 8,
+"text": "¤ wir wollen zb ableiten",
+"run": "data/reh2930"
+},
+{
+"id": "119.09",
+"name": "P3060525_R",
+"li": 9,
+"line": 9,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "119.10",
+"name": "P3060525_R",
+"li": 10,
+"line": 10,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "119.11",
+"name": "P3060525_R",
+"li": 11,
+"line": 11,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "119.13",
+"name": "P3060525_R",
+"li": 13,
+"line": 13,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "119.14",
+"name": "P3060525_R",
+"li": 14,
+"line": 14,
+"text": "bzw ¤",
+"run": "data/reh2930"
+},
+{
+"id": "119.15",
+"name": "P3060525_R",
+"li": 15,
+"line": 15,
+"text": "somit ergibt sich durch den kettenschluss ¤",
+"run": "data/reh2930"
+},
+{
+"id": "119.16",
+"name": "P3060525_R",
+"li": 16,
+"line": 16,
+"text": "allgemeineres: ¤ sei eine formel in der ¤ die",
+"run": "data/reh2930"
+},
+{
+"id": "119.17",
+"name": "P3060525_R",
+"li": 17,
+"line": 17,
+"text": "einzigen formelvariablen sind und worin keine freien individuenvariablen auftreten.",
+"run": "data/reh2930"
+},
+{
+"id": "119.18",
+"name": "P3060525_R",
+"li": 18,
+"line": 18,
+"text": "wir haben:",
+"run": "data/reh2930"
+},
+{
+"id": "119.19",
+"name": "P3060525_R",
+"li": 19,
+"line": 19,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "119.20",
+"name": "P3060525_R",
+"li": 20,
+"line": 20,
+"text": "¤",
+"run": "data/reh2930"
+},
+{
+"id": "119.21",
+"name": "P3060525_R",
+"li": 21,
+"line": 21,
+"text": "damit haben wir die beziehungen zwischen erfüllbarkeit und allgemeingültigkeit. (allerdings nicht als allgemeine",
+"run": "data/reh2930"
+},
+{
+"id": "119.22",
+"name": "P3060525_R",
+"li": 22,
+"line": 22,
+"text": "formel, sondern mit ¤ also von fall zu fall ausgedrückt.)",
+"run": "data/reh2930"
+}
+]

@@ -1,0 +1,80 @@
+{
+ "page": 2,
+ "page_number": "31",
+ "rows": [
+  {
+   "row": 0,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "page number in the top right corner"
+  },
+  {
+   "row": 1,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "only the curved line round the page number"
+  },
+  {
+   "row": 2,
+   "role": "heading",
+   "sure": "sure",
+   "seen": "title at the head of the page, underlined"
+  },
+  {
+   "row": 3,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "larger frame round the heading of row 2 with its underline, no writing of its own"
+  },
+  {
+   "row": 9,
+   "role": "piece",
+   "target": {
+    "row": 8,
+    "after_word": 2
+   },
+   "sure": "sure",
+   "seen": "only the opening quotation mark before \"abgeschlossenen\", framed on its own"
+  },
+  {
+   "row": 12,
+   "role": "piece",
+   "target": {
+    "row": 11,
+    "after_word": 2
+   },
+   "sure": "probable",
+   "seen": "underlined words to the right on the same line as row 11"
+  },
+  {
+   "row": 17,
+   "role": "piece",
+   "target": {
+    "row": 18,
+    "after_word": 0
+   },
+   "sure": "sure",
+   "seen": "small word in the left margin directly before row 18, on the same line"
+  },
+  {
+   "row": 21,
+   "role": "piece",
+   "target": {
+    "row": 20,
+    "after_word": 3
+   },
+   "sure": "sure",
+   "seen": "right end of the line of row 20"
+  },
+  {
+   "row": 28,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "a rule only, the inference line under the scheme of rows 24-27"
+  }
+ ],
+ "marks": [],
+ "continues_at": null,
+ "order": null,
+ "remarks": "Rows 5 (right end), 6, 7 are one inference scheme, as are rows 24-29. Single letters blotted in the formulas of rows 19 and 25. The next page in the folder bears the number 52, so the text does not go on there."
+}

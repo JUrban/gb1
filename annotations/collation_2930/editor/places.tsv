@@ -1,0 +1,26 @@
+30.01	hier über	word	hierbei | hierfür | übrigens	85	"hier über statt" does not parse with "die drei werte genügen"; one adverb is expected
+30.01	bis 1.	surplus	-	25	The full stop cuts the sentence in two; possibly a stray sign or part of the number
+30.05	einen ausgezeichneten	word	den ausgezeichneten	25	The valuation has one fixed distinguished value, so the definite article is expected
+30.12	mit hinzunahme	word	bei hinzunahme | unter hinzunahme	15	Preposition slightly odd (but it recurs in 30.15)
+30.13	diesen eines	missing	ist | gibt es | sei	45	No verb: "unter diesen (ist) eines, worin ..."
+31.08	des „ „abgeschlossenen“	surplus	-	35	Opening quotation mark doubled; possibly a struck-out word start
+31.11	axiomatisches system	word	axiomensystem | axiomsystem	40	The next sentence speaks of "axiomsysteme für ein satzsystem"; the defined term should be the same
+31.11	endlich viele elemente	missing	bei | für	15	Isolated phrase; it may belong to the preceding or following sentence
+31.14	ein „zyklisches“	word	zyklus | zyklisches system	25	Adjective without a noun, unless the formula in the next row supplies it
+52.01	variablenwerte	word	variablen sätze | variablen aussagen | formelvariablen	70	Values are not functions; the propositional variables are what can be seen as functions of 0 arguments
+52.06	mit argument	ending	argumenten	45	Plural or an article expected; compare 52.10
+52.07	individuensymbole. variable	word	individuenvariable | individuenvariablen	25	Bare "variable" beside "individuensymbole"; 52.15 has "individuenvariablen"
+52.09	argumenten. ^ prädikatensymbole	missing	oder	25	The "entweder ... oder" list of prime formulas seems to go on with the predicate symbols
+52.10	prädikatensymbole	ending	prädikatensymbol	25	Singular expected in parallel with "eine formelvariable"
+52.10	ausgefüllte stellen	ending	ausgefüllten | ausgefüllter	15	May depend on the preceding "mit argumenten"
+53.13	ausgangsformel	ending	ausgangsformeln	50	Followed by the plurals "axiome" and "formeln, die ..."
+53.20	vordergliedes ^ vertauschung	missing	, | und	20	List without a separator; something may have dropped out
+88.02	unendliche zahlenreihe	word	unendlichkeit der zahlenreihe	10	Slightly odd as subject of "widerspruchsvoll"
+88.02	nicht widerspruchsvoll	missing	ist | sei	15	The subordinate clause has no verb
+88.11	jeden	ending	jedes | jede	60	Refers to "die dinge", neuter: "für jedes"
+118.05	beweisbar	word	? | beweisbar äquivalent	20	Formulas expressing validity and satisfiability of an arbitrary formula are not provable in general; depends on the formulas
+118.09	nun ein	order	ein after the formula	30	"für ¤ setzen wir nun ¤ ein" expected; "ein" stands before the formula
+118.13	vagen	word	? | bisherigen	15	Strong word, though it fits the contrast with provability
+119.03	wird	word	ist | wäre	20	"wird also ganz selbstverständlich" is slightly odd
+119.16	allgemeineres	ending	allgemeiner | allgemeines	45	As a heading before a colon "allgemeiner:" is expected
+119.21	beziehungen	ending	beziehung	15	One relation between satisfiability and validity is meant

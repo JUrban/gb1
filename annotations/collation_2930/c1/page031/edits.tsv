@@ -1,0 +1,21 @@
+r04	formula	3	$a \to b$	96	small Latin letters, arrow
+r04	formula	5	$a, b$	95	a comma b before the opening quotation mark
+r05	formula	4	$a \to b$	96	first line of the inference scheme, at right
+r06	formula	1	$\underline{b \to c}$	93	b arrow (thickened) c, inference line drawn below
+r07	formula	1	$a \to c$	96	below the inference line; full stop after it
+r08	insert	after 1	?	15	small dark looped blot directly under the first outline, perhaps a deleted sign
+r09	delete	1		90	the frame holds only the opening quotation mark that r08 word 3 already has; one mark on the paper
+r11	replace	1-2	„axiomensystem“.	65	first outline has the same stem as in r13 word 4 and ends in a flat wave (-en); no loop for -es as in r14 word 8; the second outline is system
+r12	keep	1-3		80	three outlines, underlined, standing alone to the right of r11; no preposition before them
+r14	keep	7-8		65	one long outline in quotation marks ending in a loop; no second outline after it
+r15	formula	1	$a_1 \to a_2, a_2 \to a_3, \dots, a_{n-1} \to a_n, a_n \to a_1$	94	indices small but clear
+r18	formula	5	$(a b c) \to d$	96	brackets round a b c
+r19	formula	4	$a b \to a, a b c \to b$	88	after the first a on the right a small letter is blotted out
+r21	formula	2	$a b \to c$	96	first line of the scheme
+r22	formula	1	$a b d \to c$	96	second line; no inference line between
+r24	formula	1	$a b \to r$	90	last letter r, same as at the start of r26 and r27
+r25	formula	1	$a b c d \to s$	72	first letter altered: a tall letter with a small a written at its foot; a letter after d is blotted out
+r26	formula	1	$r e f \to t$	90	third letter with descender and crossbar, blotted: f
+r27	formula	1	$r s t u \to v$	94	the long inference line under it is r28
+r28	delete	1		80	the frame holds only the horizontal inference line between r27 and r29, no signs
+r29	formula	1	$a b c d r e f u \to v$	92	f blotted as in r26

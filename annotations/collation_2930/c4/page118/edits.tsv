@@ -1,0 +1,18 @@
+r02	formula	5	$(x)(A(x) \vee \overline{A(x)})$	95	Latin A twice, bar over the second A(x)
+r03	formula	6	$(X)(x)(X(x) \vee \overline{X(x)})$	90	both letters in the bracket were A, corrected to X by heavy overwriting; bar over the second
+r04	formula	3	$(x) A(x)$	95	clear, Latin A
+r04	formula	5	$(EX)(y) X(y)$	92	valid formula at the right end; before it (EX)(x)(A(x)) is struck out with several lines
+r05	keep	5		80	underlined outline, same body as the doubly underlined word 12 of r13 without its ending; no further outline before the full stop
+r08	formula	1	$(y) A(y) \to (EX)(y) X(y)$	95	clear
+r09	formula	2	$A(r)$	60	A clear; the small letter has a hooked top to the right, r rather than c, not certain
+r09	formula	7	$A(r) \vee \overline{A(r)}$	60	same small letter as at word 2 (r or c); bar over the second A(.)
+r09	keep	5-6		88	small nun sign and the long flat ein stroke both stand before the formula, in this order
+r10	formula	1	$(y)(A(y) \vee \overline{A(y)})$	95	clear, bar over the second A(y)
+r12	move	1-3	after r13:7	90	the line under the addition runs down as a caret directly behind the long outline of word 7 in r13, before word 8
+r13	keep	4		50	one outline: long initial downstroke and a short n-like end, too short for the editor's word; a scribbled-out sign stands before it
+r16	formula	4	$\mathfrak{A}(A, B, a)$	93	German A outside, Latin A, B inside
+r17	formula	1	$\mathfrak{B}(A, B, C, a, b)$	90	a blotted-out letter before it; German B; Latin A, B, C; last letter b
+r18	formula	2	$(X)(Y)(x) \mathfrak{A}(X, Y, x) \sim (X)(Y)(Z)(x)(y) \mathfrak{B}(X, Y, Z, x, y)$	90	(x)(y) written above with a caret between (Z) and the German B
+r19	formula	2	$A$	95	Latin A
+r19	formula	6	$A \& B$	95	clear
+r20	formula	1	$(X) X \sim (X)(Y)(X \& Y)$	95	clear

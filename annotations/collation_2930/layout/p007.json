@@ -1,0 +1,56 @@
+{
+ "page": 7,
+ "page_number": "118",
+ "rows": [
+  {
+   "row": 0,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "page number in the corner, set off by a curved stroke"
+  },
+  {
+   "row": 1,
+   "role": "heading",
+   "sure": "unsure",
+   "seen": "first line of the page, reads like a title, not underlined"
+  },
+  {
+   "row": 4,
+   "struck": [],
+   "sure": "sure",
+   "seen": "first formula after 'durch' struck by several strokes, the formula to its right replaces it; the reading has one sign (word 5) for both, which must stay"
+  },
+  {
+   "row": 6,
+   "struck": [],
+   "sure": "sure",
+   "seen": "end of the line after the colon struck by a long double stroke; the reading has no word for it"
+  },
+  {
+   "row": 12,
+   "role": "insertion",
+   "target": {
+    "row": 13,
+    "after_word": 7
+   },
+   "sure": "probable",
+   "seen": "small words above row 13 on a brace that points down after the long outline 'allgemeingültigkeit'"
+  },
+  {
+   "row": 13,
+   "struck": [],
+   "sure": "sure",
+   "seen": "outline between the third and fourth word crossed by short strokes; the reading has no word for it"
+  },
+  {
+   "row": 17,
+   "struck": [],
+   "sure": "sure",
+   "seen": "letter before the formula and outline between the formula and 'haben' crossed out; the reading has no words for them"
+  }
+ ],
+ "marks": [],
+ "continues_at": null,
+ "order": null,
+ "remarks": "Small quantifiers over the formula of row 18 are an insertion inside that formula. Blotted sign after the third word of row 6."
+}

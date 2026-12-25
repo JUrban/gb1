@@ -1,0 +1,35 @@
+r01	insert	after 0	?	20	small looped sign with a vertical stroke at the far left of the left column, before the struck formula A -> A & B; perhaps itself struck out
+r01	formula	4	$A(a)$	95	right column, clear
+r02	formula	2	$(x) A(x)$	95	right column, clear
+r03	formula	1	$(X)(x) X(x) \sim (X)(x) X(x)$	88	right column; the last X is written heavily over an A
+r03	new	after r00:1	$(X) X \to A$	80	left column, first line not struck out (a following & B is scribbled out); the left column, divided off by a vertical line, reads as a whole before the right one
+r05	move	1-2	after r00:1	75	left column, second line; the vertical dividing line separates it from words 3-9 in the right column
+r05	formula	2	$(X) X \to A \& B$	95	left column, after the colon; a scribbled-out word above word 1
+r06	new	after r00:1	$(X) X \to (X)(Y)(X \& Y)$	80	left column, third line, left of the dividing line; follows the formula of r05
+r07	move	1	after r00:1	72	left column, fourth line, left of the dividing line
+r07	formula	1	$(X)(Y)(X \& Y) \to A \& B$	85	left column line of this row; the right column formula is given as an insert
+r08	move	1	after r00:1	72	left column, fifth line, left of the dividing line
+r08	formula	1	$A \& B \to A$	90	left column, with an inference line drawn under it
+r09	move	1	after r00:1	72	left column, sixth line, under the inference line
+r09	formula	1	$(X)(Y)(X \& Y) \to A$	95	left column, clear
+r10	move	1	after r00:1	72	left column, last line, closed by a full stop
+r10	formula	1	$\to (X) X$	88	left column, continues the chain of r09
+r03	keep	2		65	small open c-shaped sign at the lower left under the formula, then a blotted-out sign; no other outline
+r06	formula	1	$(x) A(x)$	92	right column, before word 2
+r06	formula	3	$(Ex) A(x)$	95	right column, after word 2
+r07	insert	after 1	$(X)(x) X(x) \sim (X)(Ex) X(x)$	88	right column line of this row; the last X written heavily over an A
+r08	replace	3	können	25	small high stroke with a thickened end, similar place and form to word 2 of r15 on page 118 but shorter; not certain
+r08	insert	after 5	$(X)(Ex) X(x) \to (X)(x) X(x)$	93	right column, directly below words 2-5
+r10	insert	after 1	$(X)(Ex) X(x) \to (Ex) A(x)$	93	right column line of this row
+r11	formula	1	$\to (Ex)(A(x) \& \overline{A(x)})$	93	right column, continues the chain of r10; bar over the second A(x)
+r12	formula	2	$(x)(\overline{A(x)} \vee A(x)) \to$	85	struck out with one long line, as the reading has it
+r13	formula	1	$(x)(\overline{A(x)} \vee A(x)) \vee (X)(x) X(x)$	94	clear, bar over the first A(x)
+r14	formula	2	$(Ex)(A(x) \& \overline{A(x)}) \to (X)(x) X(x)$	94	clear, bar over the second A(x)
+r15	formula	7	$(X)(Ex) X(x) \to (X)(x) X(x)$	95	clear
+r16	keep	1		60	long outline with several small strokes and a blot at its end before the colon, longer than the plain word in r21
+r16	formula	2	$\mathfrak{A}(A, B)$	94	German A outside, Latin A, B inside
+r16	formula	8	$A, B$	95	Latin letters
+r19	formula	1	$\overline{(X)}(Y) \mathfrak{A}(X, Y) \sim (EX)(EY) \overline{\mathfrak{A}(X, Y)}$	88	bar over the first quantifier only; the sign ~ stands above a struck-out connective (arrow through a v)
+r20	formula	1	$\overline{(EX)}(EY) \mathfrak{A}(X, Y) \sim (X)(Y) \overline{\mathfrak{A}(X, Y)}$	92	bar over the first quantifier only and over the last German A(X, Y)
+r21	keep	5		55	one outline with a tail below the line; the ending cannot be told apart from the singular, nothing in the ink contradicts the reading
+r22	formula	4	$\mathfrak{A}$	92	German A, directly after word 3

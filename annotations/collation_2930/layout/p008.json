@@ -1,0 +1,71 @@
+{
+ "page": 8,
+ "page_number": "119",
+ "rows": [
+  {
+   "row": 0,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "page number in the corner, set off by a curved stroke"
+  },
+  {
+   "row": 1,
+   "struck": [],
+   "sure": "sure",
+   "seen": "formula in the left column struck by several strokes; the reading has only the words of the right column, which are not struck"
+  },
+  {
+   "row": 2,
+   "struck": [],
+   "sure": "sure",
+   "seen": "formula in the left column struck by several strokes; the reading has only the words of the right column, which are not struck"
+  },
+  {
+   "row": 3,
+   "struck": [],
+   "sure": "sure",
+   "seen": "last two signs of the formula in the left column blotted out; the reading has no separate word for them"
+  },
+  {
+   "row": 5,
+   "words": [
+    1,
+    2
+   ],
+   "role": "apart",
+   "sure": "probable",
+   "seen": "left column, a derivation in formulas left of the vertical line; words 3-9 belong to the right column"
+  },
+  {
+   "row": 8,
+   "words": [
+    1
+   ],
+   "role": "apart",
+   "sure": "probable",
+   "seen": "formula of the left column, left of the vertical line; words 2-5 belong to the right column"
+  },
+  {
+   "row": 9,
+   "role": "apart",
+   "sure": "probable",
+   "seen": "formula of the left column alone, end of the derivation left of the vertical line"
+  },
+  {
+   "row": 12,
+   "struck": "all",
+   "sure": "sure",
+   "seen": "one heavy line through the whole row"
+  },
+  {
+   "row": 17,
+   "struck": [],
+   "sure": "probable",
+   "seen": "second outline of the row scribbled over; the reading has no word for it"
+  }
+ ],
+ "marks": [],
+ "continues_at": null,
+ "order": null,
+ "remarks": "Rows 1-11 are two columns divided by a vertical line, and most frames run across both. Left column (a derivation in formulas, parts of rows 1-3, 5-8, 10 and all of row 9) is to be read first, from top to bottom; then the right column (right parts of rows 1-3, 4, right parts of 5-8 and 10, 11), which goes on with rows 12-15. This cannot be given as an order of rows. The frame of row 7 covers the whole upper part of the page; its own line is the one between rows 6 and 8."
+}

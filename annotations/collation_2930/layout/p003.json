@@ -1,0 +1,44 @@
+{
+ "page": 3,
+ "page_number": "52",
+ "rows": [
+  {
+   "row": 0,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "page number in the top left corner"
+  },
+  {
+   "row": 6,
+   "struck": [],
+   "sure": "probable",
+   "seen": "short outline before word 1 blotted out with crossing strokes; no word in the reading"
+  },
+  {
+   "row": 10,
+   "struck": [],
+   "sure": "sure",
+   "seen": "one outline between words 4 and 5, inside the bracket, crossed by a horizontal stroke; no word in the reading"
+  },
+  {
+   "row": 12,
+   "role": "insertion",
+   "target": {
+    "row": 11,
+    "after_word": 5
+   },
+   "sure": "sure",
+   "seen": "word below the line with a line drawn from it up to the gap before \"variable\" in row 11"
+  },
+  {
+   "row": 13,
+   "struck": [],
+   "sure": "sure",
+   "seen": "first outline of the row, before word 1, struck by a thick horizontal stroke; no word in the reading"
+  }
+ ],
+ "marks": [],
+ "continues_at": null,
+ "order": null,
+ "remarks": "Small blotted signs after the formula in row 3 and after word 1 in row 14 have no word in the reading; the dot at the right end of row 18 is a blot."
+}

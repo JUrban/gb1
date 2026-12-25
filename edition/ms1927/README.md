@@ -118,6 +118,13 @@ little: at the places the judges put on this reading the word carried a doubt ma
 against one word in fifty overall, and since 25 December a word that the image reader looked at and called
 unsure is printed as doubtful whatever its class.
 
+**Against a finished transcription.**  The 1929/30 manuscript has one.  On four of its pages that no stage of
+the chain had seen, the chain as used here differs at 18 of 361 words (5 %); looked at one by one, 4 are
+misread or missing words, 6 are endings, 8 are word division or typing.  Of 38 formulas 30 are right, 3
+have a wrong letter, 5 differ in a bracket or an argument.  That is the hand the recogniser was trained
+on, so this notebook will be worse; how much worse is what the check sheet in `reports/human_check/`
+is for (`reports/ms1927.md`, section 2i).
+
 **Struck-out text.**  The running text at the end of each page file has the passages that are struck out
 on the paper at their place, as ~~struck~~: about 1,560 words and formulas in 162 passages on 66 pages.
 The readers went over them once and with less care than over the rest: of 21 cancelled words that the

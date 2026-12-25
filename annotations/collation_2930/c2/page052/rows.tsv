@@ -1,0 +1,21 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:52.		
+r01	1:wir 2:können 3:die 4:variablenwerte 5:als 6:variable 7:funktionen 8:von 9:0 10:argumenten 11:auffassen.		'variablenwerte': word, expected: variablen sätze | variablen aussagen | formelvariablen (Values are not functions; the propositional variables are what can be seen as functions of 0 arguments)
+r02	1:¤		
+r03	1:notwendigkeit 2:der 3:unterscheidung 4:¤ 5:ist 6:eine 7:andere 8:variable 9:als 10:¤		
+r04	1:¤ 2:eine 3:andere 4:als 5:¤ 6:usw.		
+r05	1:formelvariablen 2:mit 3:einem 4:argument, 5:bzw 6:mit 7:mehreren 8:argumenten.		
+r06	1:prädikatensymbol 2:¤ 3:mit 4:argument.		'mit argument': ending, expected: argumenten (Plural or an article expected; compare 52.10)
+r07	1:individuensymbole. 2:variable.		'individuensymbole. variable': word, expected: individuenvariable | individuenvariablen (Bare "variable" beside "individuensymbole"; 52.15 has "individuenvariablen")
+r08	1:„primformel“: 2:entweder 3:eine 4:formelvariable 5:ohne 6:argument,		
+r09	1:oder 2:eine 3:formelvariable 4:mit 5:argumenten.		'argumenten. ^ prädikatensymbole': missing, expected: oder (The "entweder ... oder" list of prime formulas seems to go on with the predicate symbols)
+r10	1:prädikatensymbole 2:mit 3:argumenten. 4:(ausgefüllte 5:stellen)		'prädikatensymbole': ending, expected: prädikatensymbol (Singular expected in parallel with "eine formelvariable") || 'ausgefüllte stellen': ending, expected: ausgefüllten | ausgefüllter (May depend on the preceding "mit argumenten")
+r11	1:das 2:argument 3:ist 4:entweder 5:eine 6:variable 7:oder 8:ein 9:individuensymbol.		
+r12	1:freie	word 1 taken as an insertion into r11	
+r13	1:begriff 2:der 3:formel 4:(provisorisch, 5:wird 6:später 7:erweitert).		
+r14	1:zusammensetzung 2:von 3:primformeln 4:mit 5:hilfe 6:der 7:logischen 8:zeichen.		
+r15	1:einsetzung 2:für 3:formelvariablen, 4:für 5:individuenvariablen.		
+r16	1:¤		
+r17	1:durch 2:einsetzung 3:bekommen 4:wir		
+r18	1:¤		
+r19	1:¤		

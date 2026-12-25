@@ -1,0 +1,20 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:30.		
+r01	1:hier 2:über 3:statt 4:der 5:werte 6:von 7:0 8:bis 9:1. 10:die 11:drei 12:werte 13:¤,		'hier über': word, expected: hierbei | hierfür | übrigens ("hier über statt" does not parse with "die drei werte genügen"; one adverb is expected) || 'bis 1.': surplus (The full stop cuts the sentence in two; possibly a stray sign or part of the number)
+r02	1:genügen.		
+r03	1:man 2:kann 3:beweisen, 4:dass 5:es 6:keine 7:endliche 8:wertung 9:gibt, 10:derart, 11:dass		
+r04	1:die 2:gesamtheit 3:der 4:aus 5:i- 6:iv. 7:(bzw 8:i- 9:iii) 10:ableitbaren 11:formeln		
+r05	1:übereinstimmt 2:mit 3:der 4:gesamtheit 5:derjenigen 6:formeln 7:die 8:einen 9:ausgezeichneten 10:wert 11:liefern 12:.		'einen ausgezeichneten': word, expected: den ausgezeichneten (The valuation has one fixed distinguished value, so the definite article is expected)
+r06	1:nun 2:wieder 3:betrachtung 4:des 5:gesamtsystems: 6:wird 7:eine 8:formel 9:hinzu 10:genommen 11:als		
+r07	1:ausgangsformel, 2:und 3:ist 4:diese 5:nicht 6:ableitbar, 7:so 8:wird 9:jede 10:beliebige 11:formel		
+r08	1:ableitbar. 2:nämlich 3:sei 4:¤ 5:die 6:formel 7:und 8:¤ 9:eine 10:konjunktive		
+r09	1:normalform 2:für 3:¤ 4:. 5:dann 6:ist		
+r10	1:¤ 2:eine 3:identische 4:formel.		
+r11	1:diese 2:ist 3:jedenfalls 4:ableitbar 5:(auch 6:ohne 7:¤).		
+r12	1:ebenso 2:¤ 3:. 4:also 5:ist 6:mit 7:hinzunahme 8:von 9:¤ 10:auch 11:¤		'mit hinzunahme': word, expected: bei hinzunahme | unter hinzunahme (Preposition slightly odd (but it recurs in 30.15))
+r13	1:ableitbar. 2:ebenso 3:jedes 4:konjunktionsglied 5:von 6:¤ 7:. 8:unter 9:diesen 10:eines		'diesen eines': missing, expected: ist | gibt es | sei (No verb: "unter diesen (ist) eines, worin ...")
+r14	1:worin 2:keine 3:zwei 4:entgegengesetzten 5:glieder 6:auftreten, 7:zb		
+r15	1:¤ 2:. 3:diese 4:formel 5:ist 6:ableitbar 7:(mit 8:hinzunahme		
+r16	1:von 2:¤). 3:wir 4:setzen 5:nun 6:¤ 7:für 8:¤, 9:¤ 10:für 11:¤ 12:und 13:¤ 14:ein, 15:so 16:ergibt		
+r17	1:sich 2:¤ 3:daraus 4:aber 5:ergibt 6:sich 7:¤ 8:und 9:hieraus 10:durch		
+r18	1:einsetzung 2:jede 3:formel.		

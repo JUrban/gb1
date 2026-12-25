@@ -1,0 +1,31 @@
+row	current reading, words numbered	what was done with the row	editor's doubts
+r00	1:31.		
+r01	(nothing read)		
+r02	1:problemstellung 2:von 3:hertz.		
+r03	(nothing read)		
+r04	1:zunächst 2:sätze: 3:¤ 4:, 5:¤ 6:„elemente“ 7:(etwa 8:ereignisse).		
+r05	1:regel 2:des 3:kettenschlusses. 4:¤		
+r06	1:¤		
+r07	1:¤ 2:.		
+r08	1:begriff 2:des 3:„abgeschlossenen“ 4:satzsystems. 5:ein 6:satzsystem 7:soll 8:heissen 9:„abgeschlossen“, 10:wenn 11:es		'des „ „abgeschlossenen“': surplus (Opening quotation mark doubled; possibly a struck-out word start)
+r09	1:„	word 1 taken as an insertion into r08	
+r10	1:durch 2:anwendung 3:des 4:kettenschlusses 5:auf 6:sätze 7:des 8:systems 9:nicht 10:erweitert 11:werden 12:kann.		
+r11	1:„axiomatisches 2:system“.		'axiomatisches system': word, expected: axiomensystem | axiomsystem (The next sentence speaks of "axiomsysteme für ein satzsystem"; the defined term should be the same)
+r12	1:endlich 2:viele 3:elemente.	words 1-3 taken as an insertion into r11	'endlich viele elemente': missing, expected: bei | für (Isolated phrase; it may belong to the preceding or following sentence)
+r13	1:damit 2:es 3:verschiedene 4:axiomsysteme 5:für 6:ein 7:satzsystem 8:gibt, 9:ist 10:notwendig		
+r14	1:und 2:hinreichend 3:dass 4:in 5:dem 6:satzsysteme 7:ein 8:„zyklisches“		'ein „zyklisches“': word, expected: zyklus | zyklisches system (Adjective without a noun, unless the formula in the next row supplies it)
+r15	1:¤		
+r16	1:vorhanden 2:ist.		
+r17	1:allgemeinere	word 1 taken as an insertion into r18	
+r18	1:problemstellung. 2:komplexe 3:als 4:vorderglieder 5:¤ 6:.		
+r19	1:logisch 2:selbstverständliche 3:sätze 4:¤ 5:usw.		
+r20	1:(„triviale“ 2:sätze.) 3:unmittelbarer		
+r21	1:schluss 2:¤	words 1-2 taken as an insertion into r20	
+r22	1:¤ 2:.		
+r23	1:„syllogismus“		
+r24	1:¤		
+r25	1:¤		
+r26	1:¤		
+r27	1:¤		
+r28	1:¤		
+r29	1:¤		

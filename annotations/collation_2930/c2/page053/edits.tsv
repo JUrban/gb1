@@ -1,0 +1,10 @@
+r01	formula	2	$(A \to B) \to (\overline{B} \to \overline{A})$	96	Latin letters, separate bars over B and A
+r03	formula	1	$(A(a) \to B(a)) \to (\overline{B(a)} \to \overline{A(a)})$	95	bars reach over the letter and its bracket; full stop follows
+r04	replace	5	individuenvariable	52	ends without the wavy -n tail of "variablen" in r06 and r12; same as "variable" at the start of r05
+r08	formula	1	$<(a,b) \& <(b,c) \to <(a,c)$	95	less-than sign written before each bracket
+r10	formula	2	$c$	93	small c with hook, as in r08
+r10	formula	4	$a$	94	small longhand a
+r11	formula	1	$<(a,b) \& <(b,a) \to <(a,a)$	95	as r08 with a in place of c; second less-than sign blotted
+r13	keep	1		55	ending is the same small loop as "formel" elsewhere, no -n tail; but the first word of r14 has the same ending, so the ink does not decide the number
+r18	keep	3		85	nothing after the word; the three items stand under one another at a brace, the first two underlined, no "und"
+r22	delete	1		94	the frame holds only the double underline of "kettenschluss" (r21), no formula

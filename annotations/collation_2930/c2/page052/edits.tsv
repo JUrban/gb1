@@ -1,0 +1,19 @@
+r01	keep	4		55	outline for "variablen" with long -n tail, then a second outline ending in a high stroke with cross-bar as in "ausgefüllte" (r10); fits "werte", no sign of "sätze"
+r02	formula	1	$A, A(a), A(a,b)$	96	three terms separated by commas; Latin-script A with cross-bar
+r03	formula	4	$A$	94	Latin A; the small blot below right of it is a cancelled sign
+r03	formula	10	$A(\ )$	94	Latin A, brackets with empty space between
+r04	formula	1	$A(\ )$	95	Latin A, empty brackets
+r04	formula	5	$A(\ ,\ )$	95	Latin A, brackets with only a comma inside
+r05	replace	1	formelvariable	58	ends without the wavy -n tail that "variablen" has in r01; same outline as "formelvariable" in r08 and r09
+r06	formula	2	$<(\ ,\ )$	94	less-than sign, brackets with only a comma inside
+r06	keep	3-4		85	"argument" ends in the plain up-stroke as in r05 and r11, without the hook of "argumenten" (r09, r10); no article
+r07	replace	1	individuensymbol.	50	the second part is the same outline as "individuensymbol" in r11 and "prädikatensymbol" in r06; no plural sign visible
+r07	keep	2		88	only the outline "variable" after the full stop, nothing before it
+r09	keep	5		88	after "argumenten" only a full stop; the next line starts directly with the predicate symbol, no sign for "oder"
+r10	replace	1	prädikatensymbol	60	the same outline, stroke for stroke, as "prädikatensymbol" in r06
+r10	keep	4-5		65	outline with crossed final stroke, then a cancelled blot, then "stellen"; no -n or -r ending visible
+r15	replace	3	formelvariable,	55	no -n tail, unlike "variablen" in r01; same as the singular in r08
+r15	replace	5	individuenvariable.	52	ends in one flat stroke, no wavy -n tail
+r16	formula	1	$A \vee \overline{A}$	96	Latin A, v, A with bar
+r18	formula	1	$A(a) \vee \overline{A}(a)$	92	bar stands over the A only
+r19	formula	1	$A(a,b) \vee \overline{A}(a,b)$	92	bar stands over the A only

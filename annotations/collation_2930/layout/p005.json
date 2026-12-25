@@ -1,0 +1,68 @@
+{
+ "page": 5,
+ "page_number": "88",
+ "rows": [
+  {
+   "row": 0,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "page number in the corner, set off by a curved stroke"
+  },
+  {
+   "row": 4,
+   "struck": [],
+   "sure": "sure",
+   "seen": "outline before the first word crossed by several strokes; the reading has no word for it"
+  },
+  {
+   "row": 7,
+   "words": [
+    1,
+    2,
+    3
+   ],
+   "role": "heading",
+   "sure": "probable",
+   "seen": "first three words underlined, run-in heading at the start of a paragraph"
+  },
+  {
+   "row": 10,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "frame holds only the double underline of the last word of row 9"
+  },
+  {
+   "row": 16,
+   "words": [
+    3
+   ],
+   "role": "insertion",
+   "target": {
+    "row": 15,
+    "after_word": 2
+   },
+   "sure": "probable",
+   "seen": "outline stands under row 15 inside a brace whose point opens between 'hat' and the next outline of row 15"
+  },
+  {
+   "row": 17,
+   "words": [
+    1,
+    2
+   ],
+   "role": "heading",
+   "sure": "probable",
+   "seen": "first two words underlined, run-in heading"
+  },
+  {
+   "row": 18,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "frame holds only the underline of the first words of row 17"
+  }
+ ],
+ "marks": [],
+ "continues_at": null,
+ "order": null,
+ "remarks": "Asterisk or blot before row 15 has no second end on this page. The words above the line at the right end of row 15 are already in place in the reading. Rows 13-14 end in a small group of example formulas."
+}

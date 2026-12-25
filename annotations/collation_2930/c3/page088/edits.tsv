@@ -1,0 +1,19 @@
+r02	keep	6-7		80	outline for word 6 ends in the same tick as "anschauliche" in r03, not in the ending of "unendlichen" in r05; one outline each, no sign for "der" between them
+r02	keep	8-9		80	nicht (long stroke) and widerspruchsvoll, then full stop and closing bracket; no sign for "ist" or "sei"
+r04	insert	after 0	~~?~~	55	one outline before "zeigen", heavily struck through with two strokes, not legible; not in the reading
+r08	formula	3	$A$	95	Latin script A with left hook and cross-bar, as in N1/N5
+r09	formula	5	$A(a)$	96	Latin A, small a in brackets
+r10	delete	1		96	the frame holds only the double underline of "wertverlauf" in r09, no writing
+r11	formula	1	$a$	95	small longhand a at the start of the row
+r11	keep	8		65	outline ends in the flat n-tail; "jedes" on p. 89 r12 ends in a closed loop, which is absent here
+r11	formula	10	$A(a)$	96	Latin A, small a in brackets
+r12	formula	6	$\Phi(a)$	88	crossed round letter without serifs, (a); taken as capital Phi, slightly smaller than those in r13
+r13	formula	5	$\Phi(a) \& \Psi(a)$	94	Phi with serif strokes above and below (as at r15, r16; the upper one is short, over the letter only, so not a bar)
+r14	formula	1	$\Phi(a) \vee \Psi(a)$	94	the or-sign is written thick, gone over; Phi with serifs
+r14	insert	after 1	$\overline{\Phi(a)}$	93	second, separate formula to the right, one long bar over the whole of Phi(a), then full stop
+r15	formula	1	$(x) \Phi(x)$	95	Phi with serif strokes; a thick asterisk (or blot) stands far left before the formula
+r16	formula	2	$(Ex) \Phi(x)$	96	clear
+r16	move	3	after r15:2	85	caret with two long arms above this word, its tip points between "hat" and "den" in r15
+r17	formula	8	$\Phi$	92	capital Phi without serifs
+r17	formula	11	$\varphi$	92	small phi with long descender after the colon
+r18	delete	1		96	the frame holds only the underline of "mengentheoretische deutung" in r17, no writing

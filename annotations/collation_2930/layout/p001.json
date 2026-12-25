@@ -1,0 +1,28 @@
+{
+ "page": 1,
+ "page_number": "30",
+ "rows": [
+  {
+   "row": 0,
+   "role": "apart",
+   "sure": "sure",
+   "seen": "page number alone in the top left corner"
+  },
+  {
+   "row": 5,
+   "struck": [],
+   "sure": "probable",
+   "seen": "first outline of the row, before word 1, blotted out with several strokes; the reading has no word for it"
+  },
+  {
+   "row": 11,
+   "struck": [],
+   "sure": "sure",
+   "seen": "first outline of the row, before word 1, cancelled by repeated strokes; the reading has no word for it"
+  }
+ ],
+ "marks": [],
+ "continues_at": null,
+ "order": null,
+ "remarks": "A vertical bar in the left margin runs beside rows 3-5; the rows are running text and nothing is crossed. Small blots before \"und\" in row 7 and before \"von\" in row 16 have no word in the reading."
+}
