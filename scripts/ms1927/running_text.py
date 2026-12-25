@@ -32,7 +32,8 @@ def main():
     out = [f"# {a.title}", "", "[The pages one by one, with the rows, the layout record and the photographs](README.md)", ""]
     out += ["> " + ln if ln.strip() else ">" for ln in note.split("\n")] + [""]
     out += ["The text of each page is the last section of its page file, unchanged: the writer's order by the layout record, "
-            "struck-out text left out, `¤` where a formula stands, `[Wort?]` for a doubtful word, `⟨…⟩` for an unread one.  "
+            "struck-out text left out, `¤` where a formula stands that was not read, `[Wort?]` for a doubtful word, `⟨…⟩` for an unread one.  "
+            "On pages that were collated against the photograph (marked in the heading) formulas are typed as read, `$…$` in LaTeX.  "
             "Page breaks are the manuscript's; a sentence often runs on across them.", ""]
     n = words = 0
     for e in pages:
@@ -41,7 +42,8 @@ def main():
             print(f"page {e['page']}: no running text in {e['file']}")
             continue
         no = e.get("number")
-        out += [f"## {'Page ' + str(no) if no is not None else 'Leaf outside the page sequence (cancelled; see the table of pages)'} ([page image {e['page']}]({e['file']}), {e['photo']})", "", text or "(nothing read)", ""]
+        out += [f"## {'Page ' + str(no) if no is not None else 'Leaf outside the page sequence (cancelled; see the table of pages)'} ([page image {e['page']}]({e['file']}), {e['photo']}"
+                + (", collated" if e.get("collated") else "") + ")", "", text or "(nothing read)", ""]
         n += 1; words += len(text.split())
     open(f"{a.dir}/text.md", "w", encoding="utf-8").write("\n".join(out))
     print(f"{n} pages, {words} tokens -> {a.dir}/text.md")

@@ -68,10 +68,53 @@ struck or moved; look there first when a sentence does not run.
 at their place, text that belongs to another page on that page, struck-out text left out.  The list of
 rows above it is for checking a word against the photograph.
 
-Formulas are not read; `¤` stands where one is, and on the later pages that is much of the page.  Symbols
+On pages not yet collated (see the next section) formulas are not read; `¤` stands where one is, and on the later pages that is much of the page.  Symbols
 between words are a known weakness: Greek letters in a line of text were often read as short words by
 the recogniser ("durch", "wieder", "der"), and the image readers corrected many but surely not all.
 Endings are mostly not written in this shorthand and were decided by grammar.
+
+## Second pass: collated against the photograph
+
+After the chain, two more readers go over a page (`scripts/ms1927/collate.py`; notebook entries of 25
+December 2026, "plan H" to "packet v2").  An *editor* reads the text alone and lists the places that cannot
+be right as they stand.  A *collator* then goes through every row with the enlarged photograph, the reading
+with its words numbered, the record of the layout step, the editor's doubts, a sheet of the writer's signs
+for seventy frequent words and two sheets that show how the writer's formulas look and how an editor typed
+them, and writes down what the paper shows otherwise: writing passed over, additions put in the wrong row,
+struck words taken as valid and valid words taken as struck, and the formulas, which until then were only
+marked.  Every change carries a certainty and what the collator saw; changes below certainty 60 are listed
+as doubts and not applied.  A collated page file has the section "Collated against the photograph" with
+that list, and its running text at the end is the collated one.
+
+What it is worth, on the same fifteen blocks (seventeen pages, counts only, nothing of those pages seen by
+the person who built the pass): words that differ from the transcription 281 → 242 of 1,821 (15.4 % →
+13.3 %); single changes that repaired a word 44, that broke one 7.  The gain is on pages with additions
+and struck passages (the writer's 12 to 21: 197 → 158); on pages of formulas the words stay as they were
+(84 → 84).  Formulas: of 160 in those blocks 117 were typed symbol for symbol as the transcription has
+them, 20 differ in a sign, 23 were not read.  Two collations of the same four pages agreed on what they
+removed, struck, moved and read differently (43 of 49 such changes) and on the word count (118 and 117),
+but only half of what one of them added was added by the other (8 of 17 insertions): an added small word is the least
+certain kind of change.  Where a blind judge was asked to choose between this reading and the
+transcription at a place where they differ, the judge sided with the reading four times in five; the
+transcription of this notebook is a working draft, so "differs from the transcription" is not the same as
+"wrong", in either direction.
+
+<!-- collated pages: written by scripts/ms1927/collate.py edition -->
+10 of the 92 pages are collated so far: 228 changes applied, 172 of them formulas read; 3 formula marks left unread; 24 doubts listed and not applied.
+
+| page | no. | changes applied | of them formulas read | formula marks left | doubts listed, not applied |
+|---|---|---|---|---|---|
+| [111](p111.md) | 73 | 7 | 4 | 0 | 0 |
+| [76](p076.md) | 77 | 37 | 22 | 0 | 1 |
+| [77](p077.md) | 78 | 25 | 19 | 0 | 3 |
+| [113](p113.md) | 81 | 17 | 14 | 1 | 4 |
+| [114](p114.md) | 84 | 20 | 19 | 0 | 0 |
+| [87](p087.md) | 90 | 18 | 7 | 1 | 6 |
+| [88](p088.md) | 91 | 13 | 10 | 0 | 1 |
+| [116](p116.md) | 101 | 32 | 27 | 0 | 3 |
+| [99](p099.md) | 104 | 35 | 30 | 0 | 4 |
+| [117](p117.md) | 105 | 24 | 20 | 1 | 2 |
+<!-- /collated pages -->
 
 ## The pages
 

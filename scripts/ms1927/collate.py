@@ -656,6 +656,16 @@ def cmd_edition(args):
         e["words"] = len(text.split()); n += 1
         print(f"{e['file']}: {applied} changes applied ({fm} formulas), {e['collated']['doubts']} doubts, {left} formula marks left")
     json.dump(pages, open(f"{args.dir}/pages.json", "w"), indent=1, ensure_ascii=False)
+    readme = f"{args.dir}/README.md"; A0, A1 = "<!-- collated pages: written by scripts/ms1927/collate.py edition -->", "<!-- /collated pages -->"
+    if os.path.exists(readme) and A0 in open(readme, encoding="utf-8").read():
+        doc = open(readme, encoding="utf-8").read(); co = [e for e in pages if e.get("collated")]
+        rows = ["| page | no. | changes applied | of them formulas read | formula marks left | doubts listed, not applied |", "|---|---|---|---|---|---|"]
+        rows += [f"| [{e['page']}]({e['file']}) | {e['number'] if e.get('number') is not None else ''} | {e['collated']['applied']} | {e['collated']['formulas']} | {e['collated']['formula_marks_left']} | {e['collated']['doubts']} |"
+                 for e in sorted(co, key=lambda e: (e.get("number") is None, e.get("number") or 0, e["page"]))]
+        tot = lambda k: sum(e["collated"][k] for e in co)
+        block = [A0, f"{len(co)} of the {len(pages)} pages are collated so far: {tot('applied')} changes applied, {tot('formulas')} of them formulas read; "
+                     f"{tot('formula_marks_left')} formula marks left unread; {tot('doubts')} doubts listed and not applied.", ""] + rows + [A1]
+        open(readme, "w", encoding="utf-8").write(doc[:doc.index(A0)] + "\n".join(block) + doc[doc.index(A1) + len(A1):])
     print(n, "pages of", args.dir, "carry the collated text")
 
 
