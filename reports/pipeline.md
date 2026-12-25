@@ -12,6 +12,53 @@ re-ranking (`config/pipeline.json`; the previous chain is its `fallback` and is 
 on disk).  The two reading passes that brought the word errors of the test pages from 23 % to 11 % are now a
 step of the pipeline (`passes`).
 
+## The chain at a glance, and what needs a GPU (25 Dec 2026)
+
+| | stage | who or what does it | needs | cost per page |
+|---|---|---|---|---|
+| 1 | page found in the photograph, cut into rows | classical image code (`src/pages.py`, `src/segment.py`) | CPU | seconds |
+| 2 | first reading: raw letters, text, 20 alternatives, word positions, confidences | the recogniser (a network trained on transcribed rows) with word list and language model | CPU or GPU to run; a GPU to train | seconds on a GPU, slower on the CPU; no tokens |
+| 3 | layout: what is struck out, what is inserted where, what belongs to another page | a reader who sees the whole page with numbered rows (`passes layout`) | a language model with image input | 25,000 to 30,000 tokens |
+| 4 | text: the first reading corrected from raw letters, alternatives and context, in the writer's order | a reader who sees no image (`passes text`) | a language model | 17,000 tokens |
+| 5 | image: every row checked against the ink, with a gallery of labelled outlines of the hand | a reader who sees the row images (`passes look`) | a language model with image input | 61,000 to 64,000 tokens |
+| 6 | readings with the passes' result, layout record applied, page reports with confidence marks | `passes apply` | CPU | seconds |
+
+The readers were Claude Opus in every measured run; their briefs are in `config/reader_briefs.md`.  Twenty
+pages take about twenty minutes when the readers of a stage work side by side (fourteen reader sessions,
+2.2 million tokens; `reports/ms1927.md`, section 2d).
+
+**What each part is worth** was measured on a notebook the recogniser has no page of (the 1927 notebook,
+pages 1-10, 2,209 words, before the layout step existed; `reports/ms1927.md`, sections 2a and 3b):
+
+| route | word errors | tokens per page |
+|---|---|---|
+| recogniser alone | 37.7 % | 0 |
+| recogniser + text reader | 27.3 % | 10,000 |
+| recogniser + text reader + image reader | 23.0 % | 66,000 |
+| a reader on the images alone, no recogniser | 25.7 % | 65,000 |
+| two image-only readings and a third reader who chooses, no recogniser (four pages) | 21.7 % | about 234,000 |
+| the same with the recogniser as one of the two witnesses (four pages) | 20.7 % | about 154,000 |
+
+With the layout step the chain stands at 16 % on those pages and at 24 % on nine later pages it was not
+developed on (21 % with the layout record as the chain itself makes it).  On pages of the manuscript the
+recogniser was trained on, held out of its training, the chain goes 29.3 % → 19.4 % → 15.1 %.
+
+So:
+
+* **To run the chain no GPU is needed.**  The recogniser reads on the CPU; the GPU is for training it.
+* **The readers do most of the work.**  A chain without any recogniser reaches the same level.  What the
+  recogniser buys is cost: the text pass on its raw letters, at 10,000 to 17,000 tokens a page, gets as
+  far as an image-only reading at 65,000, and the whole chain costs a half to a third of the
+  recogniser-free route of equal accuracy.  It also supplies the word positions (the gallery is cut with
+  them, and a layout record is carried from one reading of a page to another with them) and the
+  confidence marks.
+* **More training of the recogniser has stopped paying at the end of the chain.**  A recogniser that was
+  43 errors better at first reading on six test blocks was 8 errors better after the text pass (1,112
+  words; `reports/ms1927.md`, 2b).  The recogniser is therefore frozen as the cheap first stage, and the
+  work goes into the reader stages and the layout.
+* **Not measured:** a chain without recogniser that has the layout step.  The layout record is tied to
+  the rows and word positions of a reading, so this needs an image-only reading laid on the same rows.
+
 ## Run it
 
 ```

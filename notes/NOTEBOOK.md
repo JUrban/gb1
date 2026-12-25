@@ -6281,3 +6281,15 @@ files.  Lesson for runs with a second worker on the same repository: do not pull
 frozen run, or pin the commit in the run folder.
 **Reader briefs** are now in the repository (`config/reader_briefs.md`), so that a run can be repeated
 by someone who does not have my session.
+
+## GPU released on the user's word; the large fine-tune stopped at epoch 149 of 150 (13:13)
+
+The user: "please put that pipeline report into the repo if its not there yet and please release the gpu -
+i'll need it for other stuff".  Stopped my background task of the large model's fine-tune (b1,
+`models/f2_joint_b1_bigr7_s1`) at 13:12, in its last epoch but one; its processes are gone and the card
+shows 57 MiB in use.  Also stopped a stale watcher script of mine from yesterday (CPU only, waiting for a
+file that never came).  Nothing of mine is queued for the GPU.  On disk: `last.pt` (epoch 148) and
+`best.pt` (chosen on the development pages at 12:41).  Its development scores were not written; they can
+be made on the CPU if wanted, and by the result of arm XL nothing downstream depends on them.
+The answer on the pipeline and the GPU is now the first section of `reports/pipeline.md` ("The chain at
+a glance, and what needs a GPU"), with a pointer in the README.

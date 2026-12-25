@@ -197,6 +197,9 @@ tests/                       unit tests of parser, decoder and the confidence ch
 
 ## Pipeline stages
 
+The chain at a glance, what each part is worth and what needs a GPU: `reports/pipeline.md`, first
+section.  The readers' briefs: `config/reader_briefs.md`.
+
 | stage | code | what it does |
 |---|---|---|
 | pages | `src/pages.py`, `src/build_pages.py` | find the sheet in the photograph, remove perspective, split the spread at the gutter |
