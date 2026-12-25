@@ -112,7 +112,7 @@ def answer(packet, out, page, arm, server):
     return send(design(packet, page, arm), out, page, arm, server)
 
 
-def send(designed, out, page, arm, server):
+def send(designed, out, page, arm, server, *, expected_model=MODEL):
     first, options, req = designed
     request = sha256(encoded(req)).hexdigest()
     reader = Ask(server, out / arm / "requests")
@@ -142,7 +142,7 @@ def send(designed, out, page, arm, server):
             break
     if reader.calls:
         call, = reader.calls
-        require(call["model"] == MODEL and call["images"] == 0, "wrong reader")
+        require(call["model"] == expected_model and call["images"] == 0, "wrong reader")
     return dict(page=page, arm=arm, request=request, status=status, failures=failures, calls=reader.calls,
                 selection=result)
 
