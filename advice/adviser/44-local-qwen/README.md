@@ -1,5 +1,7 @@
 # Local Qwen4 reader
 
+[What the short reader can reach](segments.md#results-on-1093-development-words) · 82 more word errors are avoidable within the displayed list. Access to the full beam could remove another 18.
+
 [Blind letter test](h15c.md) · Compare answers within sets of rows with identical text instructions and examples.
 
 [Qwen4 on the planted letter questions](h15.md) · Four conditions separate the typed context, target ink and illustrated examples.
