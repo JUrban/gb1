@@ -6356,3 +6356,31 @@ What it gave (table with the evidence: `notes/transcription_doubts.md`, last sec
 
 One thing the other worker could not use and I can prepare without looking at it: the transcription's
 only *Vermeidung* (with *Kollisionen* beside it) stands in row 3 of page 64, a test page.  Plan below.
+
+## Plan: the transcriber's own *Vermeidung* as the labelled example for the headings of 32 and 33 (13:26)
+
+**Question.** Is the heading word of 32.28 and 33.14 (transcribed *Vermehrung*; the other worker:
+*Vermeidung*) the outline that the transcriber read as *Vermeidung* in "Regel der Vermeidung von
+Kollisionen." (64.03)?  That row is the only *Vermeidung* of the transcription and it is on a test page,
+which is why neither the other worker nor this morning's reader had it.
+
+**Use of a test page.** One row crop of page 64 goes into a judge's folder as a labelled example.  I do
+not look at it; nothing of it reaches a recogniser, a gallery, a word list or a reader of the chain.
+The page's test use is spent, and this does not change that.
+
+**Design** (`S/advj/build.py`).  One Opus judge, not told the question.  Eleven row crops (pinned row
+boxes, colour) with the transcription's words of each row: 64.03 and ten rows of other pages that hold
+a word of the kind in question (*Vereinfachung*, *Vertauschung*, *Verbindung*, *Vereinigung*,
+*Unterscheidung*, *Anwendung*, *Bedeutung*, *Vermeidbarkeit*, twice *mehr*), in shuffled order.  Four
+unlabelled outlines A to D (32.28, 33.14, 58.18, the third outline of 59.04, shuffled): which labelled
+word is each, if any, and second choice.  Second stage, opened after the first answer is written: the
+untranscribed line 59.04 and the margin note of 58 as unlabelled passages: which labelled words recur.
+
+**Expectation.** All four outlines given to the *Vermeidung* of 64.03 as first choice, probability 0.7;
+the long word of the two passages given to *Kollisionen* of the same row, 0.75.  A judge who is unsure
+between *Vermeidung* and *Unterscheidung* (-scheidung, -meidung) would not surprise me.
+
+**Rule.** First choice *Vermeidung* (64.03) for both headings and no other labelled word judged equal:
+the doubts entry becomes "supported by the ink: *Vermeidung*", with this evidence; the transcription
+stays as it is.  First choice another word, or none: the entry stays open and says what the judge saw.
+If the judge reports that the label of a row does not fit its image, that row is void.
