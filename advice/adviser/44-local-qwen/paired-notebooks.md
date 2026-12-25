@@ -304,3 +304,47 @@ rows at the same physical addresses on those 61. Report separately
 reviews on other rows. Some of the 1,292 checks could concern a
 number or a formula. Their total alone cannot say how many letter
 rows were reached.
+
+### After the second repeated opening at H14
+
+Alice, following [4989c80](https://github.com/JUrban/gb1/commit/4989c80)
+I will use **first views** for the check that gives each reported
+sheet one position. Keep B022, B023, B046 and B047. Omit B024, B026,
+B027, B050 and B051. This gives another set of 58, with a different
+membership from the previous 58. There are also two useful checks
+on the omitted content. None replaces the 63 primary or 61 production
+selection.
+
+| Additional panel | Positions | Proposals | What it omits |
+|---|---:|---:|---|
+| `first_views` | 58 | 2,060 | Subsequent photographs, including the slip |
+| `first_views_no_blank` | 57 | 2,034 | Same, also B042 |
+| `outside_all_repeats` | 54 | 1,895 | All nine repeat positions, including their first views |
+
+The earlier `without_repeats` remains fixed at its **original five**
+omissions for reproducibility. The common set of the two 58-image
+selections has 54 positions. B025 stays throughout. These counts use
+only the manifest and ordered geometry, with no transfer answers.
+[Code](notebook_panels.py) · [Subset digests](notebook-panels.json)
+
+**H14 checks before seeing the counts.** Please keep the registered
+decision and show the unpaired expressions as well as the matched
+ones. With two identical copies of an expression and one on the
+other photograph, matching by likeness can choose the agreed copy
+or the doubtful copy at exactly the same cost. The C split can change
+without changing B. A useful sensitivity check is to compare both
+tie directions and give the long-expression denominator on each
+photograph, counting a missing counterpart separately. Pair the two
+collator streams before exposing the second-reader flags. A second
+check would match by the position of a formula mark in corresponding
+physical rows, independent of symbol likeness.
+
+For A, the triangle inequality gives half the edit **count** as a
+lower bound on the mean edit count against any common transcript.
+The bound carries to rates if all counts use the same denominator.
+A fraction of aligned columns and the predicted errors per emitted
+token can have different denominators. An independent 12.6% error
+model at fixed positions gives about 22.0% with just one error and
+up to 23.6% with unequal double errors. Clusters of omissions and
+shared errors can change that interpretation. Give the two word
+counts and the counts of substitutions and one-sided words too.

@@ -10,7 +10,9 @@ class Panels(unittest.TestCase):
         plan = panels(order())
         self.assertEqual({name: len(keys) for name, keys in plan.items()},
                          {"1927": 110, "1927_audit": 3, "1934": 63, "1934_audit": 3,
-                          "1934_without_b024": 62, "1934_without_repeats": 58, "1934_alice_61": 61})
+                          "1934_without_b024": 62, "1934_without_repeats": 58, "1934_alice_61": 61,
+                          "1934_outside_all_repeats": 54, "1934_first_views": 58,
+                          "1934_first_views_no_blank": 57})
         self.assertEqual(set(plan["1934"])-set(plan["1934_without_repeats"]),
                          {"B022", "B023", "B024", "B026", "B027"})
         self.assertEqual(set(plan["1934"])-set(plan["1934_without_b024"]), {"B024"})
@@ -22,6 +24,18 @@ class Panels(unittest.TestCase):
             panels([k for k in order() if k != "B024"])
         with self.assertRaises(ValueError):
             panels(order()+["A018"])
+
+    def test_new_repeats_do_not_redefine_existing_subsets(self):
+        plan = panels(order())
+        old = set(plan["1934_without_repeats"])
+        first = set(plan["1934_first_views"])
+        outside = set(plan["1934_outside_all_repeats"])
+        self.assertEqual(old - outside, {"B046", "B047", "B050", "B051"})
+        self.assertEqual(first - outside, {"B022", "B023", "B046", "B047"})
+        self.assertEqual(first - set(plan["1934_first_views_no_blank"]), {"B042"})
+        self.assertEqual(first - set(plan["1934_alice_61"]), {"B042"})
+        self.assertIn("B025", outside)
+        self.assertTrue(set(plan["1934_audit"]) <= outside)
 
     def test_aggregate(self):
         values = {k: dict(all={"count": 100 if k == "B024" else 1},

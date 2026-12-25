@@ -8,8 +8,11 @@ from geometry_roster import roster, summarize
 from paired_regions import require
 
 REPEATED = frozenset({22, 23, 24, 26, 27})
+H14 = frozenset({46, 47, 50, 51})
+FIRST_OMISSIONS = frozenset({24, 26, 27, 50, 51})
 OMIT = {"all": frozenset(), "without_b024": frozenset({24}), "without_repeats": REPEATED,
-        "alice_61": frozenset({24, 42})}
+        "alice_61": frozenset({24, 42}), "outside_all_repeats": REPEATED | H14,
+        "first_views": FIRST_OMISSIONS, "first_views_no_blank": FIRST_OMISSIONS | {42}}
 AUDIT = {"A": ("A052", "A036", "A005"), "B": ("B062", "B021", "B038")}
 
 

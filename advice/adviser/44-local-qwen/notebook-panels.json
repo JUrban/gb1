@@ -19,6 +19,21 @@
     "proposed": 2204,
     "geometry_sha256": "929110e366470483556b7f18c9338c4738f2f2df9b2656f88d06edf7117231a8"
   },
+  "outside_all_repeats": {
+    "pages": 54,
+    "proposed": 1895,
+    "geometry_sha256": "d422d17159ba541268971899e39263fa1bac3cc21a2a05179e6e260863b0bcf4"
+  },
+  "first_views": {
+    "pages": 58,
+    "proposed": 2060,
+    "geometry_sha256": "bfd322429e3c301864ddc89e385e198d4c8707e3798abfb6158650ea9a931ba1"
+  },
+  "first_views_no_blank": {
+    "pages": 57,
+    "proposed": 2034,
+    "geometry_sha256": "28a3beac5c82373559c4befb463c935f8cb6ab8afcdc5c20d2cf1ecba4f6bef7"
+  },
   "repeated_positions": {
     "pages": 5,
     "proposed": 198,
