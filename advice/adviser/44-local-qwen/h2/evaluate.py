@@ -27,9 +27,11 @@ def clean_boundary(text, kind):
             and (kind not in ("F", "M") or bool(spans(text))))
 
 
-def references(root):
+def references(root, pages=PAGES):
     records = {}
-    for p in PAGES:
+    for p in pages:
+        if p not in PAGES:
+            raise ValueError("Page outside formula development set")
         source = root / f"p{p:03d}.tsv"
         for n, line in enumerate(source.read_text(encoding="utf-8").splitlines(), 1):
             if not line.strip() or line.startswith(("#", "line\t")):
