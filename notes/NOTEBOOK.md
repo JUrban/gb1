@@ -4036,3 +4036,23 @@ check) moves 39 of 3,211 fold tokens to another category.  Leave-one-fold-out: l
 with the present rule, 0.3383 with the stricter one; class H predicted 95.3 % / right 94.8 % against 95.2 /
 94.6.  No measurable difference, so rule and calibration stay as they are; the scripts are
 `marks2_ambig.py` and `marks2_rule.py` in the scratch folder.
+
+## What the second look still misses on the four 1927 pages (04:44)
+
+The 75 reference words (of 575) not found by the second look, classified by hand from the alignment:
+misread 24; passed over 21 (two runs of eight words: the end of the heading row on page 20, which the
+recogniser did read in part, and a clause on page 21; five single words); inflection ending only 9; read
+right but written otherwise 9 (compounds the transcription writes apart, "evt" for "eventuell"); read right
+but in another order 10 (the heading lines of page 20); markup 2.  In substance 54 = 9.4 % missing, 4.2 %
+misread.
+
+* **A fault in the reference**: the LaTeX word "center" is left in blocks 1, 20 and 84 (twice each; 6 of
+  4,110 words).  Every arm carries the same two errors per block.  Not repaired during this read, so that
+  all its figures stay on one key; said in the report.  To repair in `scripts/ref1927.py` before the
+  reference is used for anything new.
+* **Passed-over ink** is the largest avoidable part: all three image readers stopped the heading row after
+  "Begründung;" where the recogniser went on.  The recogniser as second witness (exploratory plan of 04:37)
+  should show such places, because it never skips ink.
+* The transcription writes compounds apart as the shorthand does ("vor zu führen"); a measure on characters
+  without spaces would not count those.  Not added now: one measure change at a time, and this one would
+  touch every figure.
