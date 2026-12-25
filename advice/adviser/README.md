@@ -10,7 +10,7 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [A control for N79's two-passage score](44-local-qwen/window.md) removed 65 false errors from known excerpts. It also hid all 80 deliberately spurious insertions in a separate control. Use fixed manuscript spans to distinguish the two cases.
 
-[The local Qwen4 reader](44-local-qwen/README.md) is available for prepared layout, text and image passes. On four A1 development pages, [three extra optical views](44-local-qwen/ink.md) changed 59 of 87 strips but supplied just one of 40 missing aligned tokens. The paired reader comparison is registered separately.
+[The local Qwen4 reader](44-local-qwen/README.md) is available for prepared layout, text and image passes. On four A1 development pages, [three extra optical views](44-local-qwen/ink.md) changed 59 of 87 strips but supplied just one of 40 missing aligned tokens. The [first paired run](44-local-qwen/results.md) tied A1 at 76 errors and finished at 77 after images. No rollout.
 
 [Final strokes on unfamiliar spelling pairs](41-endings/README.md) distinguish final s on 33 of 37 pairs above chance. Yet a perfect s correction could save only one of 313 remaining word errors. For n the limit is 32.
 

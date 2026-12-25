@@ -48,7 +48,11 @@ def summary(run):
     geometry = run / "geometry/passes/layout"
     perf = {name: performance(folder, score.PAGES, name == "select") for name, folder in
             (("page", page), ("group", group), ("ink", ink), ("look", look), ("select", choose))}
-    perf["geometry"] = performance(geometry, range(1, 5))
+    accepted = [p for p in range(1, 5) if (geometry / f"answers/p{p:03d}.json").is_file()]
+    # Geometry is a separate smoke test. Never impute an answer for a failed page.
+    perf["geometry"] = performance(geometry, accepted) if accepted else {}
+    perf["geometry"]["valid_positions"] = accepted
+    perf["geometry"]["missing_positions"] = sorted(set(range(1, 5)) - set(accepted))
     readings = run / "readings"
     totals, errors, changes = {}, {}, {}
     for name, folder in (("page", page), ("group", group), ("ink", ink), ("select", choose)):
