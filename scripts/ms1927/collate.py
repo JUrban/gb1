@@ -6,7 +6,7 @@ reading row by row against the enlarged photograph (layout, passed-over words, f
     collate.py packet RUN OUT (--numbers 3,7 | --names A,B) [--editor PLACES.tsv --editor-rows ROWS.json] [--map M] [--gallery G]
                       [--notation config/notation]
     collate.py apply RUN DIR[,DIR...] --out OUT_DIR [--min 60] [--map M]
-    collate.py edition RUN EDITION_DIR --applied OUT_DIR [--note FILE]     (page files of a published folder get the collated text)
+    collate.py edition RUN EDITION_DIR --applied OUT_DIR [--note FILE] [--only NAMES | --skip NAMES]     (page files of a published folder get the collated text)
     collate.py score RUN DIR[,DIR...] --blocks 3,4,7,8 [--min 60] [-v] [--map M]          (evaluator: opens the answer key)
     collate.py score-plan PLAN.json DIR[,DIR...] [--min 60]                             (evaluator: counts only, no word printed)
 
@@ -147,14 +147,23 @@ def packet(args):
                             if s[0] == name:
                                 where[(s[1], s[2])] = (s[1], t.startswith("~~")); away[(s[1], s[2])] = other
             ed = collections.defaultdict(list)               # the editor's doubts, at the physical row of the first word
-            for li, l in enumerate(sv):
-                for f in doubts.get((name, li), []):
-                    toks = S.row_text(l).split(); src = l.get("layout_sources") or []
-                    pc = [core(t) for t in f[1].replace("^", " ").split() if core(t)]; cs = [core(t) for t in toks]; row = l["line"]
-                    for s0 in range(len(cs)):
-                        if pc and cs[s0] == pc[0] and len(src) == len(toks) and src[s0][0] == name:
-                            row = src[s0][1]; break
-                    ed[row].append(f"'{f[1]}': {f[2]}" + (f", expected: {f[3]}" if f[3] not in ("-", "?", "") else "") + f" ({f[5] if len(f) > 5 else ''})")
+            def file_doubts(holder, lines):
+                """A doubt goes to the page and row its first word is written on: the editor read running text, and
+                the text of a page can hold rows of another page."""
+                for li, l in enumerate(lines):
+                    for f in doubts.get((holder, li), []):
+                        toks = S.row_text(l).split(); src = l.get("layout_sources") or []
+                        pc = [core(t) for t in f[1].replace("^", " ").split() if core(t)]; cs = [core(t) for t in toks]; owner, row = holder, l["line"]
+                        for s0 in range(len(cs)):
+                            if pc and cs[s0] == pc[0] and len(src) == len(toks):
+                                owner, row = src[s0][0], src[s0][1]; break
+                        if owner == name:
+                            ed[row].append(f"'{f[1]}': {f[2]}" + (f", expected: {f[3]}" if f[3] not in ("-", "?", "") else "") + f" ({f[5] if len(f) > 5 else ''})")
+            file_doubts(name, sv)
+            for other in sorted({k[0] for k in doubts} - {name}):        # doubts about this page's rows, raised where another page's text holds them
+                op = f"{args.run}/readings_corrected_layout_survive/{other}.json"
+                if os.path.exists(op):
+                    file_doubts(other, json.load(open(op, encoding="utf-8"))["lines"])
             ov = pg.copy(); dr = ImageDraw.Draw(ov)
             for r, (x0, y0, x1, y1) in boxes.items():
                 dr.rectangle((x0, y0, x1, y1), outline=110, width=2); dr.text((max(0, x0 - 46), y0 + 4), f"r{r:02d}", fill=0, font=f18)
@@ -723,6 +732,7 @@ def cmd_edition(args):
     cal = machine.calibration(pipeline.defaults()["calibration"]); run = os.path.basename(os.path.abspath(args.run))
     note = open(args.note, encoding="utf-8").read().strip() if args.note else ""
     pages = json.load(open(f"{args.dir}/pages.json")); rows_of = {}; n = 0
+    only = set((args.only or "").split(",")) - {""}; skip = set((args.skip or "").split(",")) - {""}       # pages collated with another packet carry another note
 
     def marks(pg):
         if pg not in rows_of:
@@ -738,7 +748,7 @@ def cmd_edition(args):
 
     for e in pages:
         ap = f"{args.applied}/{e['name']}.json"
-        if e.get("run") != run or not os.path.exists(ap):
+        if e.get("run") != run or not os.path.exists(ap) or (only and e["name"] not in only) or e["name"] in skip:
             continue
         A = json.load(open(ap, encoding="utf-8"))
         assert A.get("run", run) == run, f"{ap} was made from run {A.get('run')}"
@@ -816,7 +826,8 @@ def main():
     p.add_argument("--map", default=M); p.add_argument("--gallery", default=os.path.join(HERE, "data/ms1927/gallery"))
     p.add_argument("--notation", help="folder with notation_1.png, notation_2.png, notation.md (config/notation): added to the packet with a paragraph of the brief"); p.set_defaults(f=packet)
     p = sub.add_parser("apply"); p.add_argument("run"); p.add_argument("dirs"); p.add_argument("--out", required=True); p.add_argument("--min", type=int, default=60); p.add_argument("--map", default=M); p.set_defaults(f=cmd_apply)
-    p = sub.add_parser("edition"); p.add_argument("run"); p.add_argument("dir"); p.add_argument("--applied", required=True); p.add_argument("--note"); p.set_defaults(f=cmd_edition)
+    p = sub.add_parser("edition"); p.add_argument("run"); p.add_argument("dir"); p.add_argument("--applied", required=True); p.add_argument("--note")
+    p.add_argument("--only", help="page names, comma-separated: only these pages"); p.add_argument("--skip", help="page names, comma-separated: all but these"); p.set_defaults(f=cmd_edition)
     p = sub.add_parser("score"); p.add_argument("run"); p.add_argument("dirs"); p.add_argument("--blocks", required=True); p.add_argument("--min", type=int, default=60)
     p.add_argument("-v", action="store_true"); p.add_argument("--map", default=M); p.set_defaults(f=cmd_score)
     p = sub.add_parser("score-plan"); p.add_argument("plan"); p.add_argument("dirs"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_score_plan)

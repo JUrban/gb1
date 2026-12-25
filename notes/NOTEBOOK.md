@@ -7798,3 +7798,58 @@ written again when 58 is collated).  The collation brief has one more sentence s
 (`config/collation.md`): what the note "taken as belonging at a mark on page N, and read there" means, and
 that such rows are checked like any other but not moved within the page (the adviser's guard would reject
 such a move).  Everything else in the brief is as measured.
+
+### 25 Dec 2026, 19:16: Stage 3, batch 1 done: eighteen more pages collated in the edition (48 of 92)
+
+*Run.* Nine Opus collators (packet v2, two pages each) on the photograph pages 39-47, 50-57 and 108, after
+two editors. Tokens: editors 44,325 + 46,110; collators 123,461 + 125,210 + 115,890 + 125,264 + 136,780 +
+126,454 + 133,458 + 128,566 + 115,365 = 1,130,448; together **1,220,883 (68k a page)**. All eleven tool
+logs: no path outside the agent's own folder. Two collators (n79_07, n79_08) each left one command waiting
+for input for about two minutes and ended it themselves; nothing else broke a rule.
+
+*Applied.* 18 pages, 438 edit lines, 301 applied (certainty 60 and more, `keep` lines are not
+changes), **1 not placed**, 15 applied in the text of another page (pages 51, 52 in page 47; 55 in
+page 50). The ten pages published earlier come out token for token the same when all lists of the run are
+applied together. In the edition now: 48 of 92 pages collated, 921 changes applied, 609 of them formulas,
+41 formula marks left, 151 doubts listed and not applied. 28 of the 41 marks left are on page 57, whose
+text is nearly all page 58's words (the layout step read them at a mark there); page 58 is in batch 2.
+
+*The one edit not placed* (page 108, row 1, words 1-3 "move after r00:15", certainty 80): the first row's
+words 2-15 were read at the mark on page 50, and the collator says the next row's three words finish that
+bracketed passage. The destination is in another page's text, and the guard the adviser added (a1f1c20)
+rejects that on purpose rather than carry out half of it. So the three words stay on page 108 and the passage
+on page 50 lacks its end; the page file lists the edit as not placed. **For the adviser:** this is the first
+real case of a move whose words and destination stand in two texts (one in 727 edit lines of this run). It
+could be carried out as "take out here, put in after the anchor there"; your test
+`test_foreign_move_does_not_invent_an_empty_destination` asserts the rejection, so I have not touched it.
+Say if you want it, or do it.
+
+*A defect of the packet found from two collators' remarks, corrected for the later batches.* Two collators
+wrote that some of the editor's doubts quoted words that are not on their page (page 50; page 57 row 11).
+Cause: the editor reads running text, and a doubt was filed under the page whose *text* holds the words.
+A doubt about words of page 58 that stand in page 57's text was dropped (the filter kept only doubts whose
+first word is the page's own, or fell back to the row of the text line). Corrected in `collate.py packet`
+(`file_doubts`): every doubt goes to the page and row its first word is written on, also when another
+page's text holds it. Effect on batch 1: the collators of pages 51, 52, 55 and 108 did not get the doubts
+raised on their words inside the texts of pages 47 and 50, and pages 50 and 57 got some they could not
+check; that is a lost hint, not a wrong edit, and those pages are not read again. Batch 2 packets were
+rebuilt with the correction (page 58: 8 doubts where the first build had 2). Tests 137/137.
+
+*Also changed.* `collate.py edition` takes `--only` / `--skip` with page names, so the ten pages collated
+with the first packet keep their own note (`note_collated_v1.txt`) when the rest of the run is carried in.
+
+*Read by me, before and after* (pages without a transcription): the writer's page 43 (photograph page 45):
+the two inference figures now stand as formulas where there were two unread marks ("von der Form
+$\frac{\mathfrak{A} \quad \mathfrak{A} \to \mathfrak{B}}{\mathfrak{B}}$"), the end of the page that the reading had
+cut ("dann Peano, Frege, russel. zunächst $\&$ ... $A(x) \& B(x)$") is there, and "das hat dann nur dem
+scheine nach" became "[wir?] [haben?] dann nur dem scheine nach", marked doubtful. The writer's page 39
+(photograph page 41): "bilden" restored in "die Dinge ... bilden stets eine Gesamtheit", a stray repetition
+gone, the name before "schen Satz" read as a doubtful $C$ with a gap (it is "Cantorschen", written out
+three lines lower on the same page, which the collator did not use); the margin addition about Cantor's
+theorem is still out of place and lacks its verb ("hat als die Menge selbst"). So: formulas and small
+words much better; long additions between the lines remain the weak point, as on the measured pages.
+
+*Editors for the rest are done* (five more: 46,637 + 43,419 + 41,450 + 44,731 + 41,740 = 217,977 tokens;
+49, 39, 52, 70, 31 places; logs clean). All seven editors' lists are merged
+(376 places). *Next:* batch 2, nine collators on photograph pages 58-73, 109, 110 (about 1.2M tokens),
+then batch 3 (26 pages, thirteen collators, about 1.7M).
