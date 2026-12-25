@@ -9,3 +9,24 @@
 * **Local Qwen4.** Use the [same vertical display](single.py) in both orientations. One image per prompt. Ask for a single constrained digit, 1 for the same word and 0 for different words. Greedy, no thinking, same Q5 and projector. Read the two first-token log probabilities and subtract log P(0) from log P(1). Average the two orientations. A synthetic arithmetic check showed both digits are returned by this local server. Request the top 20 alternatives. If exactly one digit is missing, use the lowest reported log probability as an upper bound for the missing digit and count censoring. Reject unusable responses. Store only digit scores, aggregate timings, hashes and the private key separately. Freeze all **1,888** decisions before scoring. The output limit is deliberately one token.
 * **Writer features.** Fixed features are absolute log width ratio, cosine similarity of centred intensities resized to 32 by 32, and cosine similarity of OpenCV HOG descriptors (64 by 32, 16-pixel block, 8-pixel stride and cell, nine bins). Fit a standardised logistic regression with C=1 to the calibration labels. Fit another with those features and the Qwen score together. Estimate calibration scores for both models out of group, leaving out every eighth pair together by zero-based group index modulo eight. Refit on all calibration groups for evaluation.
 * **Single decision rule.** For each of the three methods independently, set the support threshold on calibration data to the seventh highest nonmatch score and require strictly greater support. Thus at most six of 256 calibration nonmatches can pass, fewer on ties. In each evaluation comparison accept a candidate only if it alone passes. Report supports for genuine and false pairs, correct and wrong accepts when a match is present, and false accepts when absent. Primary method is **combined**. Predict fewer than 15 false accepts without a match but fewer than 100 correct accepts with one. Require at least 100 correct and at most seven wrong accepts when present and at most seven false accepts when absent before proposing another trial. No selection or claims about page reading on the basis of these familiar examples.
+
+## Replication
+
+Start with the same private gallery and [pinned server](runtime.md). This run uses Python 3.12, NumPy 2.5.5, Pillow 13.0.0 and scikit-learn 1.10.0. The regularisation default is alpha=1, equivalent to C=1. The host's OpenCV 5.1 build lacks `HOGDescriptor`. Use a separate OpenCV 4.12 folder for these tests and the scoring command only. Leave the environment used for preparing inputs and running the local reader unchanged.
+
+```bash
+set -eu
+umask 077
+D=advice/adviser/44-local-qwen
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+CV=$(mktemp -d)
+uv pip install --target "$CV" --no-deps opencv-python-headless==4.12.0.88
+(cd "$D" && PYTHONPATH="$CV" python -B -m unittest -q test_preference)
+python -B "$D/sign_preference.py" prepare --out "$RUN"
+python -B "$D/sign_preference.py" read --out "$RUN"
+sha256sum "$RUN/preference/frozen.json" > "$RUN/preference.sha256"
+PYTHONPATH="$CV" python -B "$D/sign_score.py" --out "$RUN"
+sha256sum -c "$RUN/preference.sha256"
+```
+
+The scorer recreates the input sheets and request bodies and checks their digests, the identity labels and the spelling split. The support decision uses the unrounded threshold. Published thresholds are rounded to six decimal places.
