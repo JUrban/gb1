@@ -7132,3 +7132,62 @@ least 60 % of the decided places.  *If it sides with the chain in 60 % or more,*
 chain's kind of word (or that transcription is wrong as often, which I cannot tell apart), and H1 gives no
 estimate of the misreading rate: then the places go to a reader who is shown no candidate at all.
 Between the two: report as undecided.  The remaining six 1927 judges wait for this.
+
+## Reversed control, editor pilot, formula pilot: results (17:27)
+
+**Reversed control (three judges, 66 places on 1929/30 fold pages, 299,716 tokens, logs clean).**
+
+| kind | places | chain's word | transcription's word / decoy | same | neither |
+|---|---|---|---|---|---|
+| control (chain = transcription, decoy = recogniser's word) | 16 | 15 | 0 | 1 | 0 |
+| chain differs from the transcription in the word | 50 | 35 (70 %) | 9 (18 %) | 5 | 1 |
+
+By certainty, the 50: 85 or more: chain 29, transcription 1; 70-84: chain 4, transcription 6, same 3; below 70:
+2, 2, same 2, neither 1.  **By the rule written before the run this is the outcome I called undecidable:** the
+judge sides with the chain in 70 %, so either it leans to the chain's kind of word or the 1929/30
+transcription is wrong at most of the places where the chain differs from it.  H1 therefore gives no estimate
+yet.  What speaks for the second reading, none of it part of the registered test:
+
+* Five of the 35 are places where earlier, independent checks of this project had already found the
+  transcription wrong: 37.19 and 37.23 (*evident* → *abundant* / *inabundant*, Hertz's printed text), 16.10
+  (*Entbehrlichkeit*), 33.14 (*Vermeidung*), 8.25 (*distributiven*, the other worker's folder 16 and the blind
+  grouping); 44.29 is a typing slip (*forlg*).
+* Four are no competing readings at all (*bzw* → *disjunktiven*, *axiom* → *zusammen*, *bei* → *zb*, *bildungen* →
+  *mannigfaltigen*): the row alignment paired neighbours.
+* I looked at two sheets myself: 10.08 (the first outline of the row is the flat looped squiggle of the three
+  *also* crops, nothing like the tall sign of *sowie*) and 42.06 (*zeigt sich*: loop, rising stroke, raised t as in
+  the *zeigen* crop; "scheitert sich" is not German either).  Both as the judge says.
+* A judge noticed that the gallery's *sowie* crops of one fold look like *also*: gallery labels are the
+  transcription's words, so a slip of the transcription propagates into the crops.
+
+Next, the registered way out, in a form that cannot lean on words at all: **a shape-only test**
+(`S/h2/shape_build.py`): the outline at the place (cut by the recogniser's frames) against two unlabelled
+groups of outlines, the labelled crops of the one word and of the other; no word, no sentence, no hint what
+the groups are; answer 1 / 2 / neither / cannot tell.  Only places where both words have at least two
+labelled crops and the word could be located: 28 sheets (13 reversed, 6 of the 1927 pilot, 9 controls).
+*Expectation if the judges decided by the ink:* where the shape reader chooses a group, it is the judges'
+side in at least 75 %.  At chance (50 %) or below, the judges' verdicts are not evidence about the ink.
+
+**H3 pilot, the editor (one Opus reader, pages 1-11, 2,504 tokens of text, 51,947 tokens, log clean).**
+65 places listed (25 word, 22 missing, 10 order, 5 surplus, 3 ending).  Against the alignment with the
+reference (`S/h2/h3_score.py`; a place counts if a disagreement lies at its words or next to them): **48 of
+65 (74 %) are at a real disagreement** (order 10 of 10, word 19 of 25, missing 14 of 22, surplus 4 of 5), in 14
+the reference's word is among the editor's candidates (*so ist auf* → *sozusagen auf*, *kommt man* → *kam
+man*, the missing *wird*, *ist*, *und*, *folgenden kann*).  Expectation (precision 50 %) met.  One place
+shows the whole loop: 03.16 "diese hier gleichen erfüllung": the editor expects "zu ihrer / zu dieser"; a
+judge of H1, shown *gleichen* and the reference's *geltenden* at that place, had answered "neither: zu
+deren" from the strokes.  "zu deren Erfüllung" is a word neither the chain nor the reference had.
+
+**H2 pilot, formulas (two Opus readers, pages 6, 7, 9, 10; 160,944 tokens = 40k a page; logs clean).**
+Scorer `S/h2/fscore.py` (TeX formulas as key, `S/h2/fkey.py`; symbols compared after normalising the
+notation, `S/h2/fnorm.py`): **97 of 113 formulas identical symbol for symbol (86 %)**; blocks 9 and 10: 42 of
+43.  The other 16, looked at one by one: the list of nine laws on page 7, where the TeX puts the induction
+variable "(c)" inside the formula and the reader writes it as a formula of its own, and the rows stand in
+another order (all nine laws are read right); digit sequences the TeX has as text; a stroke the TeX types as
+"^1" and the reader as a prime; "(m')" with or without its brackets; an asterisk.  One real difference:
+TeX "a'+c = c'", reader "a'+c = a'"; the next formulas of the same sentence (c+a' = a', (c+a)' = a', c+a = a)
+need the reader's form.  Expectation (70 % identical) met; no symbol left unread.
+
+**Where this leaves the plan.**  Formulas: go.  Editor: go, as the proposer of places for the ink.  Judge:
+works on the controls (37 of 41, all 35 with certainty 70 or more); whether its verdicts against a
+transcription are the ink or a leaning is what the shape test is for.
