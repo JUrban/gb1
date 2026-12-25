@@ -4,7 +4,8 @@
 Works on any folder of photographs; nothing in here is specific to the Bernays pages.
 
     python pipeline.py read   --photos DIR --out OUT [--single] [--rotate180] [--translate]
-    python pipeline.py passes text|look|apply --out OUT [--gallery DIR]     (the two reading passes; reports/pipeline.md)
+    python pipeline.py local layout|text|look --out OUT [--jobs N]     (answer a prepared pass with local Qwen)
+    python pipeline.py passes layout|text|look|apply --out OUT [--gallery DIR]     (the two reading passes; reports/pipeline.md)
 
 Recogniser, language model and calibration come from config/pipeline.json unless given.
 
@@ -198,7 +199,10 @@ def stage_report(man, out, translate=False, cal_path=None, sub="readings"):
               "`⟨Wort?⟩` unreliable (< 0.3); `¤` formula region (formulas are not read)."
               + (" **No calibration file was found: the probabilities are the recogniser's raw scores and are over-confident.**" if cal.get("missing") else "") + "\n"]
         text = []
-        if R.get("corrector"):
+        if R.get("local_reader"):
+            md.append("**Experimental local Qwen reading.** The marks use another reader's calibration. "
+                      "Treat them as provisional until measured on local answers.\n")
+        elif R.get("corrector"):
             md.append("The readings below went through the reading passes (`pipeline.py passes`, `reports/corrector.md`): the recogniser's reading was "
                       "corrected by a reader of the text and, where the row was looked at, by a reader of the image.  The confidence of a word comes from "
                       "how such words fared on transcribed pages of the 1929/30 manuscript; on other material it is an estimate.\n")
@@ -420,6 +424,9 @@ def stage_passes_apply(man, out, translate=False):
     os.makedirs(f"{out}/readings_corrected", exist_ok=True)
     for k, name in pages.items():
         R = json.load(open(f"{d}/corrected/p{k}.json", encoding="utf-8"))
+        local = [step for step in ("layout", "text", "look") if os.path.isfile(f"{d}/{step}/local/pages/p{k}.json")]
+        if local:
+            R["local_reader"] = {"passes": local, "calibration": "unvalidated"}
         json.dump(R, open(f"{out}/readings_corrected/{name}.json", "w", encoding="utf-8"), ensure_ascii=False)
     lay = _apply_layout(out, "readings_corrected")
     stage_report(man, out, translate, defaults()["calibration"], sub="readings_corrected")
@@ -463,7 +470,12 @@ def main():
     q.add_argument("--translate", action="store_true")
     q.add_argument("--only", help="comma-separated page names (as in OUT/pages.json): the passes are prepared and applied for these pages only; "
                                   "the page numbers stay those of the whole run")
+    from scripts import qwen_local
+    qwen_local.arguments(sub.add_parser("local", help="answer a prepared pass using local llama-server"))
     a = ap.parse_args()
+    if a.cmd == "local":
+        sys.path.insert(0, os.path.join(HERE, "scripts"))
+        return qwen_local.main(a)
     if a.cmd == "passes":
         man = json.load(open(f"{a.out}/pages.json"))
         num = {m["name"]: k for k, m in enumerate(man, 1)}
