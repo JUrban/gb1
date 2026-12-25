@@ -4623,3 +4623,74 @@ Scored: the reference words of blocks 20 and 21 that no earlier reading has (fro
 that this reader's pieces contain, separately for standing and struck pieces.  **Expectation:** of the
 eight heading words at least four are found, most of them in pieces the reader marks as struck; of the
 clause on page 21 at least three words.  Nothing here changes a reading that has been scored.
+
+## L1 and T1: the decoder and the reader's notes learn nothing usable from eleven pages (07:03)
+
+Both run as planned (plans of 06:48 and 06:55).  Test blocks 12, 13, 14, 16, 20, 21, 78, 90, 91, 104.
+
+| | uses of pages 1-10 | ten blocks, 1,420 words | without 12 and 14, 848 words | not found (848) |
+|---|---|---|---|---|
+| arm C, first reading | none | 777 = 54.7 % | 364 = 42.9 % | |
+| **L1**: decoder with their text | 25 new words in the list, their sentences in the trigram and the candidates | 780 = 54.9 % | 368 = 43.4 % | |
+| text pass, run a (T0a) | none | 653 = 46.0 % | 281 = 33.1 % | 165 |
+| text pass, run b (T0b) | none | 657 = 46.3 % | 284 = 33.5 % | 172 |
+| **T1**: text pass with the notes sheet | 87 notes on the network's confusions | 660 = 46.5 % | 285 = 33.6 % | 172 |
+
+Per block (errors; 12, 13, 14, 16, 20, 21, 78, 90, 91, 104): C 296 67 117 43 78 48 24 29 31 44; L1 295 66
+117 43 75 48 23 35 34 44; T0a 259 46 113 37 65 34 20 12 28 39; T0b 262 48 111 36 70 30 21 12 28 39;
+T1 263 49 112 37 67 31 20 12 28 41.  Readers: 105k, 155k, 161k tokens; 7, 15, 16 tool calls; logs clean.
+
+**L1.**  Expected 0 to 30 errors fewer: 3 more.  On blocks 1-10, whose text the decoder now holds,
+618 / 2,209 = 28.0 % against 37.7 % (expected 10 points or more: 9.7); that figure is no test and shows
+only that the switch works.  The word list of 273,111 words lacked 25 of the words of the eleven pages:
+the notebook's vocabulary is not what the decoder is missing.
+
+**T1.**  Expected: T0 between 30 and 35 % (33.1 and 33.5: yes); the two control runs within 1.5 points
+(0.4: yes); T1 one to three points below their mean (no: 0.3 above); T1 below both with probability 0.65
+(no).  **The notes are not adopted.**  The T1 reader reports that the notes played a part in 20 of its 279
+changes ("kommen" for grössen, "zu/der" for zwar, "können" for den); the count of errors did not move.
+A reader who has the raw letters and the sentence already does what the notes would tell it.
+
+**Two runs of the text pass agree closely**: 3 errors apart on 848 words, 4 on 1,420.  Of the words
+run a changed, run b has the same word for 81 of 102 on the five single-page blocks; changed words on
+which the runs agree are right in 57 %, the others in 48 % (21 words): two runs of the same reader are
+not two witnesses.
+
+**What the text pass does on the later pages**: 42.9 % -> 33.3 % (mean), 9.6 points, the same step as on
+pages 1-10 (10.4).  So the chain's first two stages behave on pages 13-104 as on 1-10, from a worse start.
+
+Of the three ways to use the transcribed pages of a notebook, two are now measured and worth nothing
+here: its words and sentences in the decoder, and its recogniser's habits on a sheet for the reader.
+The third, its rows in the recogniser's training (X1), is still training.
+
+## The two passed-over passages are layout: a reader given the uncut region reads them (07:03)
+
+Plan of 06:57.  One Opus reader (120k tokens, 70 tool calls, log clean), two uncut regions at full page
+width, gallery of 1929/30, layout first and words after.
+
+**Page 20 (heading).**  The reader's account: heading "die ersetzung der axiomatik durch die konstruktive
+begründung ;" then a first continuation, struck with one long line, "die finite ⟨?⟩ und die anwendungen des
+finitismus" (50); above it a replacement "logische begründung der arithmetik" whose second half ("das
+system von ⟨?⟩") is struck again and replaced at the top edge by "begründung durch die allgemeine
+mengenlehre" (78).  The transcription has all three layers one after the other: of the fourteen words
+"der finite Standpunkt und die Einwendungen des Finitismus logische Begründung der Arithmetik Begründung
+durch" that no reading had, the pieces hold eleven (five in the struck piece, six in standing ones);
+missing are "Standpunkt" (left open), "Einwendungen" (read "anwendungen") and one article.
+**Page 21 (framed note).**  Read as one piece: "bemerkung einfügen, dass wir mit gewöhnlichen zahlen nicht
+auskommen, wenn wir nicht zunächst neue verfahren der bezeichnung einführen" (72), with a separate
+insertion mark "auf s. 29"; of the six reference words of the lost clause four exactly, and "der
+bezeichnung" where the transcription has the two words run together.
+
+Counted on the whole blocks against the best reading so far (the second look of 06:35): block 20 lacks 45
+reference words there, 12 of them are in the reader's pieces (9 standing, 6 struck, some in both); block
+21 lacks 17, 8 of them are in the pieces.  **Expectation (at least four of the heading's words, at
+least three of the clause): met, 11 of 14 and 4 of 6.**  The other worker's reading of the two places
+(`advice/adviser/18-ownership/lead.md`) was right on both: a heading revised twice, and a note that four
+row strips cut apart.
+
+What follows: (1) the transcription keeps struck drafts at least here, while `config/look_again.md` and
+`config/eye.md` tell readers to leave struck text out; part of "words not found" on 1927 is this
+difference in convention, and the edition should carry struck text as struck, not drop it; (2) a region
+with corrections is read better whole than in row strips, by a reader asked for the layout first.  A
+layout pass needs the regions found without a reference; the other worker's kit 18 computes shared ink
+between strips for that.  Not built yet.
