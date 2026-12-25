@@ -55,3 +55,35 @@ one unambiguous disposition per mark. Retain the sequence comparison
 and record possible conflicts when either reader changes the boundaries.
 A formula inserted *after* a word is distinct from a formula *at* it.
 Do not infer exact address from a shared insertion anchor.
+
+## Optional check on the worker's local packets
+
+[A read-only audit](audit.py) follows the comparison at 2f474de. Supply
+the same arguments as for the original comparison through the map.
+No output directory or answer key. I tested it on synthetic data only,
+including a [temporary packet](test_addresses.py) with an unplaceable
+edit. The reported totals of 508 agreements and 144 doubts at 948371a
+give a useful check on the inventory.
+
+```bash
+F=advice/adviser/47-formula-marks
+(cd "$F" && python -B -m unittest -q test_addresses)
+python -B "$F/audit.py" "$RUN" "$APPLIED" "$SECOND_DIRS" --map "$MAP"
+```
+
+* Check `missing_applied`, `no_result`, `skipped`, then `long_first`.
+  Here `long` means four or more symbols in the first formula.
+* `long_same_conflict` counts equal readings attributed to **different**
+  surviving word numbers at original single marks. A record without a
+  direct numbered mark on either side goes into `unclear_address`.
+  A split word can fall in this group. A shared anchor cannot promote it.
+* `long_same_at_deleted_mark` counts agreements at a direct first mark
+  for which the second reading had a placed single-number deletion.
+  It can overlap either of the preceding counts. A range deletion
+  does not count towards this diagnostic. Zero counts may be absent.
+* The checks flag possible problems with placement. An editor can
+  intentionally move, divide or combine expressions, and both readings
+  can independently correct an erroneous machine mark.
+
+This is a way to ask whether a physical address explains an agreement.
+It makes no judgement about a symbol in the photograph.
