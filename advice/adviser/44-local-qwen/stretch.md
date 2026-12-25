@@ -70,3 +70,21 @@ sha256sum "$STRETCH/frozen.json" > "$STRETCH/answers.sha256"
 python -B "$D/stretch.py" replay --packet "$PACKET" --out "$STRETCH"
 sha256sum --quiet -c "$STRETCH/answers.sha256"
 ```
+
+## Score after both seals
+
+[Scorer](stretch_eval.py) · [Synthetic cases](test_stretch_eval.py)
+
+Check both answer digests, replay each page offline and verify
+that the packet projection and target addresses still match.
+Compare whitespace-delimited tokens after the registered spacing
+rule. Count an output outside the displayed set only if it differs
+from every available complete choice after that rule. The length
+of an unsuccessful request contributes to both token totals.
+Pages without a reference still contribute to the time and costs.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_stretch_eval test_stretch test_segments)
+python -B "$D/stretch_eval.py" --data "$DATA" --packet "$PACKET" --prior "$OUT" \
+    --out "$STRETCH" > "$STRETCH/counts.json"
+```
