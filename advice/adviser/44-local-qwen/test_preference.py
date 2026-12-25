@@ -43,7 +43,9 @@ class TestCalibration(unittest.TestCase):
 
     def test_feature_scales(self):
         from PIL import Image
-        from sign_score import describe
+        from sign_score import HOG, describe
+        if HOG is None:
+            self.skipTest("HOGDescriptor unavailable. See confidence-plan.md.")
         im = Image.new("L", (48, 96), 0)
         im.paste(255, (12, 12, 24, 76))
         w, pixels, hog = describe(im)

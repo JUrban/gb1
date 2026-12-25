@@ -16,10 +16,12 @@ from gallery_score import vector
 from sign_preference import N, body, design, match, render
 
 cv2.setNumThreads(1)
-HOG = cv2.HOGDescriptor((64, 32), (16, 16), (8, 8), (8, 8), 9)
+HOG = cv2.HOGDescriptor((64, 32), (16, 16), (8, 8), (8, 8), 9) if hasattr(cv2, "HOGDescriptor") else None
 
 
 def describe(image):
+    if HOG is None:
+        raise RuntimeError("Scoring requires OpenCV with HOGDescriptor. See confidence-plan.md for the pinned build.")
     small = cv2.resize(np.asarray(image), (64, 32), interpolation=cv2.INTER_AREA)
     h = HOG.compute(small).ravel().astype(float)
     if not np.linalg.norm(h):

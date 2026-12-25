@@ -1,16 +1,14 @@
 # Local Qwen4 reader
 
-**[First measured run](results.md)** · 76 word errors initially, 76 with strict whole-page Qwen, 77 after image review. No rollout.
+The optional `pipeline.py local` command runs prepared layout, text and image passes on a local GPU. On this host the [R9700 server](runtime.md) runs Qwen4-35B-A3B Q5_K_M and the F16 projector in two slots. All results below are on historical 1929/30 development data or the training gallery. No 1927 or 1934 material enters these trials.
 
-**[Longer inference](budget.md)** · 66 strict errors at 2,048 reasoning tokens. The original drops to 70 with the same spacing repair. These are repeated development trials.
+## What to try
 
-This is an experimental reader for prepared pipeline passes. See the [registered comparison](plan.md) and [scorer](score.md). The worker's corrected [N72 plan](https://github.com/JUrban/gb1/commit/a4bac0b) supersedes the older count in our coordination note. No 1927 material enters this trial.
+* **Text correction.** On a fresh prepared pass try `--reasoning-budget 2048 --preserve-formula-spacing`. [The first pilot](results.md) tied A1 at 76 errors on 420 tokens. [Longer inference](budget.md) reached 66, versus 70 for the original after the same spacing repair. [Inserting the actual next page](next.md) gave four more errors than an unrelated passage on a separate comparison. Inspect changes before use.
+* **Layout.** Keep a human check on the page addresses and the evidence. Both [original and bounded layouts](layout-plan.md#result) produced three usable replies out of four, with failures on different pages.
+* **Images.** Keep confirmation credit off. [The wrong-strip test](foil.md) preserved 58 of 79 confirmed spans. [Matching isolated signs](gallery.md) reached 89.8% with a correct alternative guaranteed. [Allowing neither](abstain.md) exposed severe position bias. [Checking each exemplar separately](single-plan.md#results) accepted 42 of 144 false matches when both choices were wrong. [Testing sign scores](confidence-plan.md) compares local digit preferences with measurements of the handwriting.
 
-[Spacing and constrained edits](patch.md) · [Wrong-strip control](foil.md) · [Inference budget results](budget.md)
-
-[Visual matching results](gallery.md) · [Absent matches](abstain.md) · [One pair at a time](single-plan.md#results) · [Sign scores](confidence-plan.md) · [Layout constraints](layout-plan.md) · [Reading ahead results](next.md)
-
-Use `--preserve-formula-spacing` on a fresh local text pass to keep originally detached punctuation after ¤. For reproducing the first trial leave the option off. Local image confirmations no longer confer extra confidence in `passes apply`. The control found 58 of 79 confirmed spans were also confirmed on other strips.
+[Original design](plan.md) · [Scoring rules](score.md) · [Extra optical views](ink.md) · [Edit restrictions and spacing](patch.md) · [Review of the separate N72 evaluation](window.md)
 
 ## Run on your own photographs
 
