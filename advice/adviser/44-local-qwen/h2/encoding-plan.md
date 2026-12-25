@@ -26,3 +26,7 @@ done
 ## Protocol exception during B, before scoring either new arm
 
 The reader stopped on shuffled strip 33 because two of the seven returned array elements were blank strings. The request produced a syntactically valid reply and was cached before validation. Keep the reply as supplied. Resume from that cache with **no regeneration**. Retain all blank entries, count and disclose them and score each empty token sequence as one unmatchable symbol. Thus a blank entry can incur a replacement or extra expression, never a match. Keep other schema checks and reject blank references. This conservative exception is applied uniformly on replay. The first run had no such entries. Reader times for a resumed run exclude the first attempt unless listed separately.
+
+## Twice-truncated row
+
+B also stopped on a second end-of-length response, for shuffled position 114 (zero-based). The 1,024-token attempt and the allowed 2,048-token retry both failed. Retain the failure explicitly and charge every marked reference expression on that row as missing. Never ask again for that strip in that condition. Apply this same rule to C. Record times across resumed attempts and count tokens only for successful replies.

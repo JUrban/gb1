@@ -89,6 +89,16 @@ def study(data, dest, arm):
         prompt, shown = presentation(raw, arm)
         ask = Ask(server, dest / "requests")
         marker = dest / "retries" / (digest + ".json")
+        failure = dest / "failures" / (digest + ".json")
+
+        def failed():
+            if not marker.is_file() or decode(failure.read_bytes()) != {"digest": digest, "arm": arm, "limit": 2048}:
+                raise ValueError("Invalid retry record")
+            return dict(page=p, row=i, digest=digest, call=None, expressions=[], arm=arm,
+                        failure="truncated_twice")
+
+        if failure.exists():
+            return failed()
         for ceiling in (1024, 2048):
             if ceiling == 1024 and marker.exists():
                 continue
@@ -98,7 +108,8 @@ def study(data, dest, arm):
                 break
             except Truncated:
                 if ceiling == 2048:
-                    raise
+                    save_new(failure, {"digest": digest, "arm": arm, "limit": ceiling})
+                    return failed()
                 save_new(marker, {"retry": digest})
         values = reply["expressions"]
         if set(reply) != {"expressions"} or not isinstance(values, list) or not all(

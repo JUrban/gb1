@@ -58,6 +58,14 @@ def verify(data, run):
     for result, key in zip(rows, names(), strict=True):
         if (result["page"], result["row"]) != key or result["digest"] != sha256(image(data, *key)).hexdigest():
             raise ValueError("Row or image mismatch")
+        if result.get("failure") == "truncated_twice":
+            digest = result["digest"]
+            failure = decode((run / f"failures/{digest}.json").read_bytes())
+            if (result["call"] is not None or result["expressions"] != [] or
+                    failure != {"digest": digest, "arm": arm, "limit": 2048} or
+                    not (run / f"retries/{digest}.json").is_file()):
+                raise ValueError("Unexpected missing reply")
+            continue
         digest = result["call"]["sha256"]
         record = decode((run / f"requests/{digest}.json").read_bytes())
         if record["sha256"] != digest or restore(record["answer"]["expressions"], arm) != result["expressions"]:
@@ -96,7 +104,8 @@ def evaluate(data, run):
     result["nonprinting_expressions"] = sum(not s.isprintable() for r in rows
                                            if (r["page"], r["row"]) in refs for s in r["expressions"])
     result["retries"] = len(list((run / "retries").glob("*.json")))
-    result["output_tokens"] = sum(row["call"]["usage"]["completion_tokens"] for row in rows)
+    result["failures"] = sum("failure" in r for r in rows)
+    result["output_tokens"] = sum(row["call"]["usage"]["completion_tokens"] for row in rows if row["call"])
     return result
 
 
