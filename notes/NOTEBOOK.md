@@ -6946,3 +6946,25 @@ a counterpart are not counted**.  Both go into the report, named.
 1,821 = 28.1 %.  The page note will say: about one word in six wrong on transcribed passages (12 to
 18 %), and that ink the editors left out (struck passages, notes in the margin) is in the reading
 besides and is not counted in that figure.
+
+## The 72 pages are published with the 20 of noon (14:39)
+
+`edition/ms1927` now holds 92 page files, in the writer's order with links from page to page through
+both runs (`publish_pages.py --also RUN PAGES`, `--numbers` for the writer's page number in each head
+and in `pages.json`).  The twenty pages of noon are unchanged below their head (checked on the files);
+their figures in `pages.json` are unchanged.  No local path in any file, no broken link.
+
+The note on top of every page and the README give the estimate from the fifteen blocks the chain was
+not built on, for the running text of the page files (writer's order, struck text left out), with both
+measures side by side: 281 of 1,821 = 15.4 % with long stretches without a counterpart left out
+(17.7 % on blocks 12-21, 11.8 % on blocks 73-105), 484 = 26.6 % with every word inside a block counted
+(21.4 and 34.6 %).  The marks on the same blocks (struck text kept, up to two cuts): 1,792 words, mean
+mark 0.885, right 88.6 %; H 92.9 %, M 83.7 %, `[Wort?]` 13 of 30; 80 words of the transcription
+lacking, 51 words of the reading inside the passages without a counterpart.
+
+The README table has for the new pages a remark made from the layout records (`S/n79/table.py`:
+blocks the writer refers to another page, text that goes on elsewhere, cancelled passages of eight rows
+or more, loose leaves, pages with a transcribed passage).  It also says what is not there: the seven
+second photographs (pages 48, 49, 103-107), and that links between the two runs are not carried out.
+The summary of contents is mine, from the opening lines of the running texts; it is marked as a
+reader's summary of machine readings.

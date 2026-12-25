@@ -1,53 +1,84 @@
-# The 1927 notebook: pages read by the chain, no transcription
+# The 1927 notebook: pages read by the chain
 
-Twenty pages of Bernays's notebook of 1927 (`photos/PB-Vorl1927`) for which no transcription exists, read on
-25 December 2026 by the chain of `reports/pipeline.md`.  **These are machine readings.  Nobody has checked
-them against the manuscript.**  They are here so that they can be read, checked and corrected.
+Ninety-two pages of Bernays's notebook of 1927 (`photos/PB-Vorl1927`), read on 25 December 2026 by the
+chain of `reports/pipeline.md`: everything from the page the writer numbered 17 to the end of the notebook
+(page 108), except pages 20 and 21.  **These are machine readings.  Nobody has checked them against the
+manuscript.**  They are here so that they can be read, checked and corrected.
+
+None of these pages has a full transcription.  Ten of them carry a transcribed passage (marked in the
+table); those passages were kept away from everything that reads the photographs and were used once, after
+the run, to measure it.  The writer's pages 1 to 16, 20 and 21 have a transcription and were read earlier
+as development and test pages; they are not in this folder.
 
 ## How far to trust them
 
-The same chain, with the same settings, was measured on nine pages of this notebook that have a
-transcription (`reports/ms1927.md`, section 2c): **about one word in four to five was wrong** (24 % word
-errors, 21 % with the layout record made as it is made here, 18 % when struck-out text is left out; page by
-page between 15 and 23 %, and 37 % on one page whose insertions were placed wrongly).  Most
-of those errors were text read at the wrong place, struck-out text, and words the recogniser had never
-seen.  Nothing measured on the twenty pages below contradicts that estimate, and nothing confirms it
-either: there is no transcription to score them against.  What could be checked is in section 2d of the
-report.
+Measured on fifteen blocks of the transcription that the chain was not built on (`reports/ms1927.md`,
+sections 2e and 2f), the running text at the end of each page file had **about one word in six wrong**:
+
+| blocks | words | wrong, long stretches without a counterpart left out | wrong, every word inside a block counted |
+|---|---|---|---|
+| six on the writer's pages 12 to 21 (read earlier, not in this folder) | 1,110 | 197 = 17.7 % | 238 = 21.4 % |
+| nine on the writer's pages 73 to 105 (pages of this folder) | 711 | 84 = 11.8 % | 246 = 34.6 % |
+| together | 1,821 | 281 = 15.4 % | 484 = 26.6 % |
+
+The two columns differ in what they do with words of the reading for which the transcription has nothing.
+A block of the transcription is not always one unbroken passage: on the later pages the editors
+transcribed the prose and left out the rows of formulas between two passages (once three whole pages), and
+everywhere they left out struck-out passages and notes in the margin.  The right-hand column takes each
+block for one passage and counts every word of the reading inside it; that is how an earlier version of
+this page counted, and on the later pages it mostly counts passages that the reading has, at another
+place than one unbroken window allows (five of the nine blocks are two passages; the four that are one
+passage have 6 to 19 % in either column).
+The left-hand column lets a block fall into up to three pieces and does not count a stretch of fifteen or
+more words of the reading between two pieces.  Shorter stretches (a struck word, an insertion) are counted
+in both.  Neither column is the error of a transcription made from these readings: words that are right
+but stand at the wrong place count as wrong, and what the editors left out is not measured at all.
+
+The nine later blocks are the cleaner test: nothing of the reader stages, the layout step or the way the
+results are put together was developed on them, and the run was frozen before they were scored.  They are
+prose passages on pages with many formulas.  For the pages of this folder that are prose throughout (the
+writer's 17 to 72) the first row is the nearer guide, for the later ones the second.
 
 The confidence marks in the page files (plain, `[Wort?]`, `⟨Wort?⟩`) were calibrated on the 1929/30
-manuscript.  On six later blocks of this notebook that have a transcription they were measured
-(`reports/ms1927.md`, section 2e; 1,165 words of the reading):
+manuscript.  On the same fifteen blocks (1,792 words of the reading, struck text kept, long stretches
+without a counterpart left out):
 
-| | share of the words | right | right, of the words that belong to the text at that place |
+| | share of the words | mean mark | right |
 |---|---|---|---|
-| printed plain, high confidence (H) | 59 % | 87 % | 92 % |
-| printed plain, medium confidence (M) | 39 % | 75 % | 86 % |
-| printed as `[Wort?]` | 2 % | 6 of 21 | 6 of 20 |
+| printed plain, high confidence (H) | 60 % | 0.95 | 92.9 % |
+| printed plain, medium confidence (M) | 38 % | 0.79 | 83.7 % |
+| printed as `[Wort?]` | 2 % | 0.58 | 13 of 30 |
+| all | | 0.885 | 88.6 % |
 
-So the marks are honest about reading: of the words that belong where they stand 88 % were right, and the
-marks promised 88 %.  What no mark on a word shows: one word in twelve of the reading stood where the
-transcription has no word (struck-out text that was kept, words written apart, insertions at the wrong
-place), and one word in twenty-five of the transcription was missing.  The section "The page as written"
-in each page file shows what the layout reader took as struck or moved; look there first when a sentence
-does not run.  An earlier version of this page said the marks were too optimistic by a factor of two;
-that compared the misreadings the marks predict with all errors, those of place included.
+So the marks are honest about reading: they promised 88.5 % and 88.6 % were right.  What no mark on a word
+shows: 4 % of the words of the transcription were missing from the reading (80 of 1,821); 3 % of the words
+of the reading inside the passages stood where the transcription has no word (51 of 1,792: struck text
+that was kept, words written apart, insertions at the wrong place); and the long stretches that are not
+counted above.  The section "The page as written" in each page file shows what the layout reader took as
+struck or moved; look there first when a sentence does not run.
+
 **Where to read.**  Each page file ends with the running German text in the writer's order: insertions
-at their place, text that belongs to another page on that page, struck-out text left out.  Measured on
-the transcribed pages, this is the best form the chain has (21 % word errors on the later blocks, where
-the same words in the order of the rows, struck text included, have 45 %).  The list of rows above it is
-for checking a word against the photograph.
+at their place, text that belongs to another page on that page, struck-out text left out.  The list of
+rows above it is for checking a word against the photograph.
 
-Formulas are not read; `¤` stands where one is.  Endings are mostly not written in this shorthand and were
-decided by grammar.
+Formulas are not read; `¤` stands where one is, and on the later pages that is much of the page.  Symbols
+between words are a known weakness: Greek letters in a line of text were often read as short words by
+the recogniser ("durch", "wieder", "der"), and the image readers corrected many but surely not all.
+Endings are mostly not written in this shorthand and were decided by grammar.
 
 ## The pages
 
 "Page" is the position among the page images of the photographs (the left and right side of a photograph
-count separately); "no." is the number the writer put on the page, as the layout reader saw it.
+count separately), and it is the name of the file; "no." is the number the writer put on the page
+(`annotations/ms1927/mapping.json`, made by eye before any reading; the layout readers read the same
+number on every one of the 72 pages of the second run).  The pages are listed in the writer's order.
+Pages 108 to 117 are ten loose leaves that lie beside another leaf in their photograph; the page finder
+missed them at first, they were found in a second pass and stand in the list where the writer's number
+puts them.  Not read: pages 48 and 49 and pages 103 to 107, which are second photographs of pages that
+are here (the writer's 44, 45 and 1, 5, 77, 78, 79).
 Confidence: share of the words in the classes H / M / L+U, in per cent.
 
-| page | photograph | no. | rows | words | confidence | remark of the layout step |
+| page | photograph | no. | rows | words | confidence | remark (from the layout step) |
 |---|---|---|---|---|---|---|
 | [17](p017.md) | IMG_1098.jpeg, right | 17 | 22 | 222 | 56 / 39 / 5 |  |
 | [18](p018.md) | IMG_1099.jpeg, left | 18 | 22 | 216 | 65 / 35 / 0 |  |
@@ -69,25 +100,119 @@ Confidence: share of the words in the classes H / M / L+U, in per cent.
 | [36](p036.md) | IMG_1108.jpeg, left | 34 | 25 | 216 | 52 / 46 / 1 |  |
 | [37](p037.md) | IMG_1108.jpeg, right | 35 | 26 | 234 | 52 / 43 / 5 |  |
 | [38](p038.md) | IMG_1109.jpeg, left | 36 | 20 | 249 | 55 / 43 / 2 |  |
+| [39](p039.md) | IMG_1109.jpeg, right | 37 | 21 | 240 | 62 / 36 / 2 |  |
+| [40](p040.md) | IMG_1110.jpeg, left | 38 | 19 | 224 | 67 / 33 / 0 |  |
+| [41](p041.md) | IMG_1110.jpeg, right | 39 | 27 | 297 | 55 / 39 / 6 |  |
+| [42](p042.md) | IMG_1111.jpeg, left | 40 | 21 | 218 | 59 / 40 / 0 |  |
+| [43](p043.md) | IMG_1111.jpeg, right | 41 | 21 | 238 | 66 / 34 / 0 |  |
+| [44](p044.md) | IMG_1112.jpeg, left | 42 | 20 | 195 | 63 / 37 / 0 |  |
+| [45](p045.md) | IMG_1112.jpeg, right | 43 | 21 | 194 | 64 / 35 / 1 |  |
+| [46](p046.md) | IMG_1113.jpeg, left | 44 | 19 | 176 | 51 / 42 / 7 |  |
+| [47](p047.md) | IMG_1113.jpeg, right | 45 | 20 | 178 | 51 / 45 / 4 | takes rows 17-21 of page 51 and rows 2-7 of page 52; cancelled passage (rows 13-22) |
+| [50](p050.md) | IMG_1115.jpeg, left | 46 | 17 | 137 | 56 / 42 / 1 | takes rows 28-32 of page 55 and rows 0, 1, 3, 4 of page 108 |
+| [51](p051.md) | IMG_1115.jpeg, right | 47 | 18 | 181 | 58 / 39 / 3 | rows 17-21 belong to page 47 ("zu S. 45"); text goes on at row 8 of page 52 |
+| [52](p052.md) | IMG_1116.jpeg, left | 48 | 19 | 176 | 53 / 43 / 5 | rows 2-7 belong to page 47 ("zu S. 45") |
+| [53](p053.md) | IMG_1116.jpeg, right | 49 | 25 | 245 | 65 / 31 / 4 |  |
+| [54](p054.md) | IMG_1117.jpeg, left | 50 | 25 | 208 | 58 / 41 / 1 |  |
+| [55](p055.md) | IMG_1117.jpeg, right | 51 | 28 | 179 | 54 / 42 / 3 | rows 28-32 belong to page 50 ("zu S. 46"); text goes on at row 6 of page 108 |
+| [108](p108.md) | IMG_1118.jpeg, left | 52 | 22 | 240 | 67 / 32 / 1 | loose leaf; rows 0, 1, 3, 4 belong to page 50 ("zu S. 46") |
+| [56](p056.md) | IMG_1118.jpeg, single leaf | 53 | 20 | 237 | 65 / 35 / 0 |  |
+| [57](p057.md) | IMG_1119.jpeg, left | 54 | 19 | 152 | 55 / 43 / 2 | takes rows 11, 13-24, 27 of page 58 |
+| [58](p058.md) | IMG_1119.jpeg, right | 55 | 25 | 226 | 65 / 35 / 0 | rows 11, 13-24, 27 belong to page 57 ("zu S. 54") |
+| [59](p059.md) | IMG_1120.jpeg, single leaf | 56 | 28 | 293 | 59 / 40 / 1 |  |
+| [109](p109.md) | IMG_1120.jpeg, right | 57 | 22 | 204 | 65 / 34 / 1 | loose leaf |
+| [60](p060.md) | IMG_1121.jpeg, left | 58 | 18 | 122 | 53 / 46 / 1 |  |
+| [61](p061.md) | IMG_1121.jpeg, right | 59 | 24 | 256 | 59 / 39 / 2 | takes rows 15, 18 of page 110 |
+| [110](p110.md) | IMG_1122.jpeg, left | 60 | 26 | 239 | 44 / 50 / 6 | loose leaf; rows 15, 18 belong to page 61 ("zu S. 59"); cancelled passage (rows 19-26) |
+| [62](p062.md) | IMG_1122.jpeg, single leaf | 61 | 19 | 213 | 58 / 37 / 5 |  |
+| [63](p063.md) | IMG_1123.jpeg, left | 62 | 23 | 142 | 51 / 44 / 5 |  |
+| [64](p064.md) | IMG_1123.jpeg, right | 63 | 20 | 200 | 60 / 40 / 1 |  |
+| [65](p065.md) | IMG_1124.jpeg, left | 64 | 20 | 181 | 51 / 45 / 4 | text goes on at row 13 of page 66 |
+| [66](p066.md) | IMG_1124.jpeg, right | 65 | 25 | 236 | 50 / 47 / 3 | cancelled passage (rows 1-12) |
+| [67](p067.md) | IMG_1125.jpeg, left | 66 | 19 | 220 | 61 / 38 / 1 |  |
+| [68](p068.md) | IMG_1125.jpeg, right | 67 | 22 | 216 | 66 / 34 / 0 |  |
+| [69](p069.md) | IMG_1126.jpeg, left | 68 | 20 | 216 | 62 / 38 / 0 |  |
+| [70](p070.md) | IMG_1126.jpeg, right | 69 | 17 | 160 | 66 / 32 / 1 |  |
+| [71](p071.md) | IMG_1127.jpeg, left | 70 | 21 | 196 | 68 / 32 / 0 |  |
+| [72](p072.md) | IMG_1127.jpeg, right | 71 | 26 | 242 | 56 / 43 / 1 |  |
+| [73](p073.md) | IMG_1128.jpeg, single leaf | 72 | 19 | 223 | 60 / 39 / 1 | text goes on at row 2 of page 111 |
+| [111](p111.md) | IMG_1128.jpeg, right | 73 | 16 | 153 | 64 / 36 / 0 | loose leaf; part of the page has a transcription (block 73, first passage): used as a test |
+| [74](p074.md) | IMG_1129.jpeg, left | 74 | 16 | 134 | 56 / 44 / 0 |  |
+| [75](p075.md) | IMG_1129.jpeg, right | 75 | 23 | 177 | 58 / 41 / 1 |  |
+| [112](p112.md) | IMG_1130.jpeg, left | 76 | 18 | 126 | 59 / 39 / 2 | loose leaf |
+| [76](p076.md) | IMG_1130.jpeg, single leaf | 77 | 23 | 129 | 50 / 50 / 0 | part of the page has a transcription (block 73, second passage): used as a test |
+| [77](p077.md) | IMG_1131.jpeg, left | 78 | 17 | 90 | 59 / 39 / 2 | part of the page has a transcription (block 78): used as a test |
+| [78](p078.md) | IMG_1131.jpeg, right | 79 | 13 | 49 | 39 / 61 / 0 |  |
+| [79](p079.md) | IMG_1132.jpeg, single leaf | 80 | 13 | 51 | 37 / 63 / 0 | text goes on at row 1 of page 113 |
+| [113](p113.md) | IMG_1132.jpeg, right | 81 | 15 | 96 | 48 / 49 / 3 | loose leaf; part of the page has a transcription (block 81): used as a test |
+| [80](p080.md) | IMG_1133.jpeg, left | 82 | 13 | 39 | 38 / 62 / 0 |  |
+| [81](p081.md) | IMG_1133.jpeg, right | 83 | 24 | 185 | 59 / 41 / 1 |  |
+| [114](p114.md) | IMG_1134.jpeg, left | 84 | 19 | 148 | 65 / 34 / 1 | loose leaf; part of the page has a transcription (block 84): used as a test |
+| [82](p082.md) | IMG_1134.jpeg, single leaf | 85 | 16 | 111 | 51 / 48 / 1 |  |
+| [83](p083.md) | IMG_1135.jpeg, left | 86 | 17 | 120 | 57 / 42 / 1 |  |
+| [84](p084.md) | IMG_1135.jpeg, right | 87 | 14 | 80 | 58 / 40 / 2 |  |
+| [85](p085.md) | IMG_1136.jpeg, left | 88 | 19 | 141 | 65 / 30 / 4 |  |
+| [86](p086.md) | IMG_1136.jpeg, right | 89 | 25 | 207 | 53 / 44 / 3 |  |
+| [87](p087.md) | IMG_1137.jpeg, left | 90 | 19 | 163 | 54 / 40 / 6 | part of the page has a transcription (block 90): used as a test |
+| [88](p088.md) | IMG_1137.jpeg, right | 91 | 17 | 182 | 59 / 39 / 2 | part of the page has a transcription (block 91): used as a test |
+| [115](p115.md) | IMG_1138.jpeg, left | 92 | 20 | 167 | 60 / 40 / 0 | loose leaf |
+| [89](p089.md) | IMG_1138.jpeg, single leaf | 93 | 21 | 194 | 51 / 47 / 2 |  |
+| [90](p090.md) | IMG_1139.jpeg, left | 94 | 19 | 151 | 60 / 38 / 2 | cancelled passage (rows 7-21); text goes on at row 11 of page 91 |
+| [91](p091.md) | IMG_1139.jpeg, right | 95 | 22 | 216 | 55 / 44 / 1 | cancelled passage (rows 1-9) |
+| [92](p092.md) | IMG_1140.jpeg, left | 96 | 21 | 176 | 45 / 51 / 5 |  |
+| [93](p093.md) | IMG_1140.jpeg, right | 97 | 23 | 148 | 54 / 44 / 2 |  |
+| [94](p094.md) | IMG_1141.jpeg, left | 98 | 16 | 102 | 48 / 52 / 0 |  |
+| [95](p095.md) | IMG_1141.jpeg, right | 99 | 11 | 55 | 55 / 45 / 0 |  |
+| [96](p096.md) | IMG_1142.jpeg, single leaf | 100 | 16 | 74 | 46 / 47 / 7 | text goes on at row 2 of page 116 |
+| [116](p116.md) | IMG_1142.jpeg, right | 101 | 16 | 75 | 55 / 44 / 1 | loose leaf; part of the page has a transcription (block 101): used as a test |
+| [97](p097.md) | IMG_1143.jpeg, left | 102 | 13 | 47 | 47 / 51 / 2 |  |
+| [98](p098.md) | IMG_1143.jpeg, right | 103 | 15 | 46 | 35 / 61 / 4 |  |
+| [99](p099.md) | IMG_1144.jpeg, single leaf | 104 | 19 | 183 | 59 / 39 / 2 | part of the page has a transcription (block 104): used as a test |
+| [117](p117.md) | IMG_1144.jpeg, right | 105 | 20 | 163 | 55 / 45 / 1 | loose leaf; part of the page has a transcription (block 105): used as a test |
+| [100](p100.md) | IMG_1145.jpeg, left | 106 | 14 | 84 | 43 / 50 / 7 |  |
+| [101](p101.md) | IMG_1145.jpeg, right | 107 | 18 | 91 | 62 / 36 / 2 |  |
+| [102](p102.md) | IMG_1146.jpeg, single leaf | 108 | 12 | 56 | 54 / 46 / 0 |  |
 
 Pages 20 and 21 lie between 19 and 22; they have a transcription and were read earlier as test pages.
+Pages 29 and 30 are cancelled leaves.  Where the remark says that rows belong to another page, the layout
+reader found the writer's own reference ("zu S. 45"); the second part of the page files shows such a block
+on the page where the writer wants it read when both pages were in one run.  Links between the two runs
+(page 31, an insertion for page 21) are not carried out.
 
 Each page file has three parts: the reading row by row with the recogniser's raw letters and the
 alternatives; **the page as written**, where the layout step has put insertions and pieces of lines at
-their place and marked struck text ~~so~~; and the running German text.  Where a block belongs to another
-page (pages 25, 28, 32, 33), the second part shows it on the page where the writer wants it read.
+their place and marked struck text ~~so~~; and the running German text.
 
 ## What the text is about
 
-Going by the readings: the construction of the real numbers and of the upper bound (normal sets, binary
-fractions), remarks on continuum, intuition and evidence, then the number concept: finite number,
-renumbering and independence of the order of counting, equinumerosity, the definitions of Dedekind (chain),
-Cantor and Frege.  This is a reader's summary of machine readings, not a finding about the manuscript.
+Going by the readings (a reader's summary of machine readings, not a finding about the manuscript):
+
+* no. 17 to 36: the construction of the real numbers and of the upper bound (normal sets, binary
+  fractions), remarks on continuum, intuition and evidence, then the number concept: finite number,
+  renumbering and independence of the order of counting, equinumerosity, the definitions of Dedekind
+  (chain), Cantor and Frege;
+* no. 37 to 53: the set of all subsets and the paradoxes ("ein unbeschränktes Operieren mit Gesamtheiten
+  und Mengen" is not admissible), from predicates to sets, predicates as formulas with one free variable,
+  recursion in the formalism, axioms for the formation of sets, a logical axiom of choice, the theory of
+  the real numbers;
+* no. 54 to 66: numerals, intuitive ("anschauliche") induction and the commutative law of addition, the
+  finite and the transfinite way of inferring, what existential and general judgements mean from the
+  finite standpoint (with a comparison to findings in physics);
+* no. 67 to 72: proofs of consistency: by exhibiting a system of things that satisfies the axioms, and
+  consistency "in einem rein negativen Sinne", proofs as figures and rules of inference as rules of a game;
+* no. 73 to 89: the logical calculus: propositional logic and its decision problem, replaceability,
+  rules for the signs for "all" and "there is", individuals and identity, the logical axiom of choice that
+  makes "all" and "there is" dispensable, recursion and the number axioms;
+* no. 90 to 108: a proof of consistency by resolving a proof into threads and removing the variables
+  ("Wegschaffung"), the induction schema, axioms for the choice function, well-ordering and the numbers of
+  the second number class.
 
 ## How it was made
 
 `pipeline.py read` (recogniser A1c, which has seen no page of this notebook), then `passes layout`,
-`passes text`, `passes look`, `passes apply`; fourteen reader sessions of Claude Opus, 2.2 million tokens
-(111,000 a page); every reader worked in a prepared folder and its tool log was checked.  The files are
-written by `scripts/ms1927/publish_pages.py` from the run folder; `pages.json` holds the run's own figures
-per page (`scripts/ms1927/indicators.py`).
+`passes text`, `passes look`, `passes apply`, with the settings and reader briefs of `config/`.  Two runs
+on the same day with the same frozen chain: twenty pages (fourteen reader sessions of Claude Opus, 2.2
+million tokens, 111,000 a page) and seventy-two pages (49 sessions, 7.3 million tokens, 101,000 a page).
+Every reader worked in a prepared folder and its tool log was checked.  The local recogniser ran on the
+CPU.  The files are written by `scripts/ms1927/publish_pages.py` from the run folders; `pages.json` holds
+the runs' own figures per page (`scripts/ms1927/indicators.py`) and the writer's page number.
