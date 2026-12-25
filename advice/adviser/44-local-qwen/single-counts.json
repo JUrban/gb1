@@ -1,0 +1,30 @@
+{
+  "present": {
+    "correct": 101,
+    "wrong": 1,
+    "neither": 7,
+    "competing": 35
+  },
+  "absent": {
+    "correct": 0,
+    "wrong": 42,
+    "neither": 87,
+    "competing": 15
+  },
+  "positions": {
+    "query_top": {
+      "same_called_same": 139,
+      "different_called_different": 178,
+      "different_called_same": 110,
+      "same_called_different": 5
+    },
+    "query_bottom": {
+      "different_called_different": 171,
+      "different_called_same": 117,
+      "same_called_different": 5,
+      "same_called_same": 139
+    }
+  },
+  "qualified": false,
+  "tokens": 15685
+}
