@@ -347,7 +347,7 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
                      "with knowledge of German and of the subject who saw only the recogniser's letter reading and its alternatives, and "
                      "then checked against the image of the line by a second reader with a gallery of this hand's known outlines. "
                      "*optical* then gives the history of the word: `K+` / `K-` the recogniser's word (posterior 95 % or more / less), "
-                     "`C` a word changed by the first reader; after the bar what the second reader did with it: *confirmed* (with its "
+                     "`C` a word changed by the first reader; after the arrow what the second reader did with it: *confirmed* (with its "
                      "stated certainty), *unsure*, *unchecked* (line examined, word not mentioned), *unlisted* (line not examined). "
                      "`image NN` is a word written by the second reader with that certainty, `image ?` one it could not settle, "
                      "*repeated* a word spelled out from a ditto mark. p is the share of such words that were right on transcribed "
@@ -371,7 +371,7 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
                 alts = ", ".join(f"{cased(a)} {q:.2f}" for a, q in w["alts"][:3])
                 if w.get("guess"):
                     alts += (", " if alts else "") + f"guess from sense: {cased(w['guess'][0])}"
-                opt = w.get("source") or f"{w['support']:.2f}"
+                opt = (w.get("source") or f"{w['support']:.2f}").replace(" | ", " → ")      # no bar inside a table cell
                 rv = w.get("review") or ""
                 if rv and w.get("review_better"):          # the reader found the outlines of another candidate closer to the ink
                     rv += f" (closer: {cased(w['review_better'])})"
