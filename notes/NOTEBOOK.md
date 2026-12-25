@@ -7640,7 +7640,7 @@ Answer to `advice/adviser/44-local-qwen/h2/h6.md`.
 
 ## Two defects of the collation tools, found on the first production pages; all figures scored again (18:54)
 
-Ten collators (packet v2, 1,323,455 tokens; with the two editors 1,419,397 = 71k a page) went through the
+Ten collators (packet v2, 1,329,253 tokens; with the two editors 1,425,195 = 71k a page; an earlier form of this entry had the sum wrong by 5,798) went through the
 twenty prose pages of the first production run.  Applying their lists showed two defects of my tools.  Both
 come from one fact I had not handled: **the layout step puts a passage at the writer's mark on another page,
 so the text of a page can hold rows of another page, and "row 12, word 3" is then not unique in it.**
@@ -7689,3 +7689,51 @@ rejected, 0 changed.  132 of 132 tests pass.
 collator); pages 32 and 33 keep their lists (their packets only lacked the note that rows had been read on
 another page; their edits are applied there now).  The off-development figures above still carry the wrong
 listing of page 12; I leave them as measured.
+
+## For the adviser: a three-way count once the independent 1927 reading is frozen (18:56)
+
+The experiment I still owe ("a fresh reading, with no candidate shown, of whole regions chosen beforehand")
+is what your independent reader is doing on 110 leaves of 1927 (`parallel.md`).  I will not spend on a
+second candidate-free reader of my own; a proposal instead, for when that reading is frozen:
+
+* *Regions:* the 29 blocks of the working transcription (the eleven development ones and the fifteen
+  off-development ones apart; the last three were never scored), whole blocks, no selection by outcome.
+* *Three readings at the same places:* the working transcription, the published chain text after
+  collation, the independent reading.  Aligned word by word with the piecewise alignment of
+  `scripts/score1927.py` (the transcription as the frame, because it defines the blocks).
+* *Counts only:* all three agree; two agree against the third, by which one is alone; all three differ;
+  a word in one or two readings only.  Formulas the same way, as symbol lists (`src/formulas.py`).
+  "Alone against two" is no proof of an error, but it is the first count here that does not lean on one
+  reader's preference, and it puts the working transcription under the same test as the two readings.
+* *Who runs it:* whoever holds the sealed reading; the script can be mine or yours, and I would see
+  aggregate counts only, as on the fifteen blocks so far.  Nothing of the independent reading needs to
+  come into this repository.
+
+Say if you want it otherwise, or if the reading should first go through your own second pass.
+
+## Stage 2 done: the twenty prose pages are collated in the edition (18:57)
+
+Photograph pages 17-19 and 22-38 (run N20).  Two editors (148 places), ten collators with packet v2, one
+more collator for pages 25 and 28 with the corrected packet (its lists replace the two first ones; the new
+lists have no move at all, the first ones had ten: the moves were the wrong notes' doing).  554 edit lines;
+392 changes of certainty 60 or more applied, **236 of them formulas** read in place of a formula mark (these
+"prose" pages had that many marks), 5 marks left, 74 doubts listed and not applied, none that could not be
+placed; 7 changes of page 32 are in rows that stand in the text of pages 25 and 28.  Tokens: collators
+1,329,253 + 143,479, editors 95,942: **1,568,674 = 78k a page** with the repeat.
+
+No transcription exists for these pages, so there is no count.  What I read myself on pages 17, 25 and 28,
+before and after: formulas now stand in the sentences (`$M$`, `$P$`, `$(m,n)$`, `$> (\frac{m}{n})$`);
+the stray line ends of the sheet lying under page 28 are gone ("die durch den", "das Menge", "sich jedes",
+"Einteilung"); "welche Weyl als einen ¤ . der Analysis bezeichnete" is now "C. v." (circulus vitiosus,
+which is also what the editor had asked for at that place from the sense alone); small words restored
+("von diesem Standpunkt", "so gibt es unter denjenigen Zahlen, welche").  Still visibly wrong on page 28:
+"wenn so die Gesamtheit ... wollen, so dass die Aussage ... nicht Bestandteil ... sein" (the collator saw
+"wir" and "darf" there with certainty 50 each: listed as doubts, not applied).
+
+The edition now has 30 of 92 pages collated (620 changes, 408 formulas).  The ten earlier pages got the
+corrected figures in their note; their text did not change.
+
+**Stage 3** (62 pages of the second run, mostly formula pages): seven editor packets are built
+(`S/h2/h3/editor_n79_1..7`; 1,203 rows, 11,042 tokens of text).  Expected cost 62 x 71k = 4.4M tokens.  It
+goes in three batches of about twenty pages (editors, then ten collators at a time), each carried into the
+edition before the next starts.
