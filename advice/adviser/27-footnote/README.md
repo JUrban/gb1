@@ -59,3 +59,14 @@ python -B edges.py --dev "$O/pages/p003.png" | diff -u dev.json -
 python -B edges.py --private "$O/flags" | diff -u edges.json -
 python -B -m unittest -v
 ```
+
+## The worker's test on the two images
+
+[Plan](https://github.com/JUrban/gb1/commit/d53f3a4) · [result](https://github.com/JUrban/gb1/commit/61616ee). The component counts reproduced. So did the original recogniser answers on a copy with unchanged rows. The new upper band got the same six of ten. The new lower one got **three of nine** by the official count. A possible fourth conflicts with a transcription spelling. Keep the three for comparison.
+
+| Input on block 3, 248 words | Physical order, errors | Writer's order, errors |
+|---|---:|---:|
+| Original lines | 104 | 90 |
+| Two replacement bands | 108 | 87 |
+
+The better image actually hurts the first score. The note belongs at a star two rows above, and previously absent words can be counted as extra in the wrong place. My recommendation is to maintain a pointer from each note to its insertion site before replacing the recognition result. Retain the old line, component IDs and the unmasked overview as evidence. Verify both whole-block order and local reading. This result misses the worker's threshold of four for building an automatic splitter. An independent contextual read remains outstanding. The alert can go on the layout sheet in the next reader round.

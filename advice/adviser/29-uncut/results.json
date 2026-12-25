@@ -1,0 +1,683 @@
+{
+  "all": {
+    "rows": 540,
+    "empty_auto": 0,
+    "empty_labelled": 77,
+    "missing": 247,
+    "known": 142,
+    "novel": 37,
+    "reference": 2852,
+    "metrics": {
+      "text": {
+        "offers": 2700,
+        "hits": 23,
+        "pairs": 22,
+        "rows": 21,
+        "types": 22,
+        "novel": 3
+      },
+      "auto_known": {
+        "offers": 2700,
+        "hits": 9,
+        "pairs": 9,
+        "rows": 9,
+        "types": 9,
+        "novel": 0
+      },
+      "auto_merged": {
+        "offers": 2700,
+        "hits": 9,
+        "pairs": 9,
+        "rows": 9,
+        "types": 9,
+        "novel": 0
+      },
+      "auto_plus": {
+        "offers": 2700,
+        "hits": 12,
+        "pairs": 12,
+        "rows": 12,
+        "types": 12,
+        "novel": 2
+      },
+      "swap_known": {
+        "offers": 2700,
+        "hits": 4,
+        "pairs": 4,
+        "rows": 4,
+        "types": 3,
+        "novel": 0
+      },
+      "swap_merged": {
+        "offers": 2700,
+        "hits": 4,
+        "pairs": 4,
+        "rows": 4,
+        "types": 3,
+        "novel": 0
+      },
+      "swap_plus": {
+        "offers": 2700,
+        "hits": 7,
+        "pairs": 7,
+        "rows": 7,
+        "types": 7,
+        "novel": 1
+      },
+      "labels_known": {
+        "offers": 2315,
+        "hits": 28,
+        "pairs": 28,
+        "rows": 27,
+        "types": 25,
+        "novel": 0
+      },
+      "labels_merged": {
+        "offers": 2315,
+        "hits": 28,
+        "pairs": 28,
+        "rows": 27,
+        "types": 25,
+        "novel": 0
+      },
+      "labels_plus": {
+        "offers": 2315,
+        "hits": 29,
+        "pairs": 28,
+        "rows": 26,
+        "types": 27,
+        "novel": 3
+      }
+    }
+  },
+  "fold": {
+    "0": {
+      "rows": 186,
+      "empty_auto": 0,
+      "empty_labelled": 25,
+      "missing": 63,
+      "known": 34,
+      "novel": 11,
+      "reference": 933,
+      "metrics": {
+        "text": {
+          "offers": 930,
+          "hits": 7,
+          "pairs": 6,
+          "rows": 5,
+          "types": 6,
+          "novel": 2
+        },
+        "auto_known": {
+          "offers": 930,
+          "hits": 1,
+          "pairs": 1,
+          "rows": 1,
+          "types": 1,
+          "novel": 0
+        },
+        "auto_merged": {
+          "offers": 930,
+          "hits": 1,
+          "pairs": 1,
+          "rows": 1,
+          "types": 1,
+          "novel": 0
+        },
+        "auto_plus": {
+          "offers": 930,
+          "hits": 3,
+          "pairs": 3,
+          "rows": 3,
+          "types": 3,
+          "novel": 1
+        },
+        "swap_known": {
+          "offers": 930,
+          "hits": 2,
+          "pairs": 2,
+          "rows": 2,
+          "types": 1,
+          "novel": 0
+        },
+        "swap_merged": {
+          "offers": 930,
+          "hits": 2,
+          "pairs": 2,
+          "rows": 2,
+          "types": 1,
+          "novel": 0
+        },
+        "swap_plus": {
+          "offers": 930,
+          "hits": 1,
+          "pairs": 1,
+          "rows": 1,
+          "types": 1,
+          "novel": 0
+        },
+        "labels_known": {
+          "offers": 805,
+          "hits": 7,
+          "pairs": 7,
+          "rows": 7,
+          "types": 7,
+          "novel": 0
+        },
+        "labels_merged": {
+          "offers": 805,
+          "hits": 7,
+          "pairs": 7,
+          "rows": 7,
+          "types": 7,
+          "novel": 0
+        },
+        "labels_plus": {
+          "offers": 805,
+          "hits": 10,
+          "pairs": 9,
+          "rows": 8,
+          "types": 9,
+          "novel": 0
+        }
+      }
+    },
+    "1": {
+      "rows": 165,
+      "empty_auto": 0,
+      "empty_labelled": 22,
+      "missing": 93,
+      "known": 60,
+      "novel": 11,
+      "reference": 947,
+      "metrics": {
+        "text": {
+          "offers": 825,
+          "hits": 9,
+          "pairs": 9,
+          "rows": 9,
+          "types": 9,
+          "novel": 0
+        },
+        "auto_known": {
+          "offers": 825,
+          "hits": 5,
+          "pairs": 5,
+          "rows": 5,
+          "types": 5,
+          "novel": 0
+        },
+        "auto_merged": {
+          "offers": 825,
+          "hits": 5,
+          "pairs": 5,
+          "rows": 5,
+          "types": 5,
+          "novel": 0
+        },
+        "auto_plus": {
+          "offers": 825,
+          "hits": 5,
+          "pairs": 5,
+          "rows": 5,
+          "types": 5,
+          "novel": 0
+        },
+        "swap_known": {
+          "offers": 825,
+          "hits": 1,
+          "pairs": 1,
+          "rows": 1,
+          "types": 1,
+          "novel": 0
+        },
+        "swap_merged": {
+          "offers": 825,
+          "hits": 1,
+          "pairs": 1,
+          "rows": 1,
+          "types": 1,
+          "novel": 0
+        },
+        "swap_plus": {
+          "offers": 825,
+          "hits": 5,
+          "pairs": 5,
+          "rows": 5,
+          "types": 5,
+          "novel": 1
+        },
+        "labels_known": {
+          "offers": 715,
+          "hits": 12,
+          "pairs": 12,
+          "rows": 12,
+          "types": 12,
+          "novel": 0
+        },
+        "labels_merged": {
+          "offers": 715,
+          "hits": 12,
+          "pairs": 12,
+          "rows": 12,
+          "types": 12,
+          "novel": 0
+        },
+        "labels_plus": {
+          "offers": 715,
+          "hits": 11,
+          "pairs": 11,
+          "rows": 11,
+          "types": 11,
+          "novel": 1
+        }
+      }
+    },
+    "2": {
+      "rows": 189,
+      "empty_auto": 0,
+      "empty_labelled": 30,
+      "missing": 91,
+      "known": 48,
+      "novel": 15,
+      "reference": 972,
+      "metrics": {
+        "text": {
+          "offers": 945,
+          "hits": 7,
+          "pairs": 7,
+          "rows": 7,
+          "types": 7,
+          "novel": 1
+        },
+        "auto_known": {
+          "offers": 945,
+          "hits": 3,
+          "pairs": 3,
+          "rows": 3,
+          "types": 3,
+          "novel": 0
+        },
+        "auto_merged": {
+          "offers": 945,
+          "hits": 3,
+          "pairs": 3,
+          "rows": 3,
+          "types": 3,
+          "novel": 0
+        },
+        "auto_plus": {
+          "offers": 945,
+          "hits": 4,
+          "pairs": 4,
+          "rows": 4,
+          "types": 4,
+          "novel": 1
+        },
+        "swap_known": {
+          "offers": 945,
+          "hits": 1,
+          "pairs": 1,
+          "rows": 1,
+          "types": 1,
+          "novel": 0
+        },
+        "swap_merged": {
+          "offers": 945,
+          "hits": 1,
+          "pairs": 1,
+          "rows": 1,
+          "types": 1,
+          "novel": 0
+        },
+        "swap_plus": {
+          "offers": 945,
+          "hits": 1,
+          "pairs": 1,
+          "rows": 1,
+          "types": 1,
+          "novel": 0
+        },
+        "labels_known": {
+          "offers": 795,
+          "hits": 9,
+          "pairs": 9,
+          "rows": 8,
+          "types": 8,
+          "novel": 0
+        },
+        "labels_merged": {
+          "offers": 795,
+          "hits": 9,
+          "pairs": 9,
+          "rows": 8,
+          "types": 8,
+          "novel": 0
+        },
+        "labels_plus": {
+          "offers": 795,
+          "hits": 8,
+          "pairs": 8,
+          "rows": 7,
+          "types": 7,
+          "novel": 2
+        }
+      }
+    }
+  },
+  "changes": {
+    "auto_merged_vs_auto_known": [],
+    "auto_plus_vs_auto_merged": [
+      [
+        3,
+        16,
+        0,
+        1
+      ],
+      [
+        112,
+        13,
+        0,
+        1
+      ],
+      [
+        8,
+        11,
+        1,
+        1
+      ],
+      [
+        37,
+        21,
+        2,
+        0
+      ],
+      [
+        44,
+        29,
+        0,
+        0
+      ],
+      [
+        47,
+        1,
+        0,
+        1
+      ],
+      [
+        47,
+        2,
+        4,
+        0
+      ],
+      [
+        51,
+        19,
+        0,
+        1
+      ],
+      [
+        84,
+        10,
+        0,
+        0
+      ],
+      [
+        84,
+        11,
+        0,
+        1
+      ],
+      [
+        15,
+        11,
+        0,
+        1
+      ],
+      [
+        41,
+        23,
+        2,
+        0
+      ],
+      [
+        43,
+        5,
+        0,
+        0
+      ],
+      [
+        75,
+        3,
+        0,
+        1
+      ],
+      [
+        81,
+        21,
+        1,
+        1
+      ]
+    ],
+    "auto_plus_vs_text": [
+      [
+        3,
+        16,
+        0,
+        1
+      ],
+      [
+        4,
+        14,
+        0,
+        0
+      ],
+      [
+        89,
+        7,
+        0,
+        0
+      ],
+      [
+        90,
+        16,
+        0,
+        0
+      ],
+      [
+        104,
+        21,
+        0,
+        0
+      ],
+      [
+        108,
+        17,
+        0,
+        1
+      ],
+      [
+        112,
+        13,
+        1,
+        0
+      ],
+      [
+        112,
+        13,
+        2,
+        0
+      ],
+      [
+        8,
+        20,
+        0,
+        0
+      ],
+      [
+        9,
+        17,
+        0,
+        0
+      ],
+      [
+        87,
+        27,
+        0,
+        0
+      ],
+      [
+        88,
+        9,
+        0,
+        0
+      ],
+      [
+        88,
+        13,
+        0,
+        0
+      ],
+      [
+        95,
+        2,
+        0,
+        1
+      ],
+      [
+        42,
+        25,
+        6,
+        0
+      ],
+      [
+        43,
+        20,
+        0,
+        0
+      ],
+      [
+        75,
+        3,
+        0,
+        1
+      ],
+      [
+        82,
+        19,
+        0,
+        0
+      ],
+      [
+        120,
+        2,
+        1,
+        0
+      ],
+      [
+        123,
+        6,
+        0,
+        0
+      ],
+      [
+        125,
+        10,
+        0,
+        1
+      ]
+    ],
+    "auto_plus_vs_swap_plus": [
+      [
+        3,
+        5,
+        0,
+        0
+      ],
+      [
+        3,
+        16,
+        0,
+        1
+      ],
+      [
+        108,
+        17,
+        0,
+        1
+      ],
+      [
+        112,
+        13,
+        0,
+        1
+      ],
+      [
+        8,
+        11,
+        1,
+        1
+      ],
+      [
+        8,
+        20,
+        0,
+        0
+      ],
+      [
+        9,
+        7,
+        2,
+        0
+      ],
+      [
+        51,
+        19,
+        0,
+        1
+      ],
+      [
+        84,
+        7,
+        0,
+        0
+      ],
+      [
+        95,
+        2,
+        0,
+        1
+      ],
+      [
+        1,
+        16,
+        0,
+        0
+      ],
+      [
+        15,
+        11,
+        0,
+        1
+      ],
+      [
+        75,
+        3,
+        0,
+        1
+      ],
+      [
+        81,
+        21,
+        1,
+        1
+      ],
+      [
+        125,
+        10,
+        0,
+        1
+      ]
+    ]
+  }
+}
