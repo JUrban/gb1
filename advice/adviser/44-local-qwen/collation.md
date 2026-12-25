@@ -77,3 +77,47 @@ insertions with the same-row beam, and at least ten additional recoverable
 insertions from unrestricted reference tokens versus the 23-word list
 on the 81 eligible rows. This diagnostic can rule out a search space.
 It cannot estimate the accuracy of choosing among its candidates.
+
+## Substitutions have more room to help
+
+[Diagnostic](reach.py) · [Exhaustive check](test_reach.py) · [All counts](reach-counts.json)
+
+On the 81 eligible scored rows the starting reading made 180 errors
+on 524 tokens. The other 16 scored rows add eight errors on 21 tokens.
+Each cell below counts rows on which a single edit of the stated kind
+could reduce distance by one. Do not sum columns. Several edits can
+help the same row.
+
+| Available words | Insert | Substitute | Either | Either or delete |
+|---|---:|---:|---:|---:|
+| Fixed 23 | 4 | 10 | 10 | 21 |
+| Any word in the A1 beam of this row | 13 | 38 | 40 | 47 |
+| Alphabetic tokens of the key | 10 | 49 | 50 | 53 |
+| Any token of the key | 18 | 64 | 65 | 66 |
+
+Both [predictions](https://github.com/JUrban/gb1/commit/2a36d71) held.
+Among tokens in the recogniser's alternatives there were 38 opportunities
+for substitution versus 13 for insertion. Allowing all tokens of the key
+adds 14 possible insertions over the fixed list. Only six of the 14 new
+rows are gained by allowing all alphabetic tokens. A standalone deletion
+could help 14 rows. Across **all 97** rows the same-row beam allows
+14 insertions, 39 substitutions or 49 improvements counting all edit
+types together.
+
+The beam vocabulary is a union over alternatives for the same row.
+A useful token may have occurred at the wrong offset. With a free choice
+of position the result is optimistic. Test a bounded choice at a predicted
+position before asking a reader to correct whole rows again.
+
+The diagnostic takes the union over all optimal paths in the word edit
+matrix. An edit that saves one error must be the first step of some
+shortest edit sequence. Direct enumeration of **every** offset and word
+in the union of the vocabularies gave exactly the same helpful edits on
+all 97 rows. The synthetic checks also compare the two searches on 961
+pairs, including repeated tokens, empty inputs and ties.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_reach)
+python -B "$D/reach.py" --data "$DATA" --source "$NEXT" > "$NEXT/reach.log"
+sed -n '/^{$/,$p' "$NEXT/reach.log" | diff -u "$D/reach-counts.json" -
+```
