@@ -5862,3 +5862,52 @@ page.  Self-training therefore buys a better first reading (useful where only th
 and for the confidence the pipeline attaches to kept words), not a better chain.  A loop over the
 whole notebook (read, train on the readings, read again) is not started: its gain at the end of the
 chain would be the 8 errors of XL at best.
+
+## Result: image pass on the nine later pages, 329 to 270; the row rule does not carry over (10:31)
+
+Run as planned at 10:21.  Three Opus readers (200k, 159k and 190k tokens, 550k together against 490k
+planned; 46 to 69 tool calls; logs clean, nothing opened outside the folder).  427 checks: 245
+confirmed, 153 corrected, 2 reverted, 27 unsure.  Applied with `pipeline.py passes apply` on
+`data/ms1927/C10_TL2`, scored by `S/c10look_apply.sh`, written before the readers finished.
+
+| six blocks 12 13 14 16 20 21 (1,112 words) | as read | layout record applied | per block | struck words removed |
+|---|---|---|---|---|
+| arm C first reading | 649 | 475 / 322 not found | 160 67 91 40 73 44 | |
+| text pass in the writer's order | 548 | 329 / 207 | 91 45 78 33 60 22 | 301 |
+| **text pass + image pass** | **503** | **270 / 143** | 72 41 70 17 50 20 | **242** |
+
+Block 10 beside them: 51 to 42.
+
+* **Expectation 257 to 290 with the record: met (270, 18 % fewer errors; pages 1-10 gave 25 %).**  As
+  read 503, expected 470 to 510: met.  The complete chain in its new order takes these pages from
+  58.4 % (first reading as read) to 24.3 %, without struck words 21.8 %; the development pages 1-10
+  stand at 15.8 and 14.8 %.  The step does what it did where it was developed, somewhat less.
+* Where the gain is: words not found fall from 207 to 143 (missing 91 to 49); wrong words 146 to 133;
+  extra 92 to 88.  The readers' own reports say the same: counting outlines against the row
+  recovers dropped words and words written above the line; endings stay undecidable.
+* By kind of word (`word_gain.py --old --stems`): known to the 1929/30 training (871) 76.3, 80.7,
+  85.0 % matched after first reading, text pass, image pass; new stem (176) 33.5, 69.9, 78.4 %;
+  related form seen (60) 55.0, 75.0, 80.0 %.  **My expectation "new words gain less than known ones"
+  is wrong as a rate** (+8.5 points for new stems against +4.3); in numbers of words the known ones
+  still supply two thirds of the gain (37 of 55).  The text pass remains the step that reads new
+  words (+64 of 176), the image pass adds 15 more.
+
+**The row rule, fixed at 10:06 and in the plan: fails.**  `S/look_select3.py`: the image pass's
+reading only on the selected rows, everything else as above.
+
+| rows given to the image reader | rows | words | errors with the record | share of the gain |
+|---|---|---|---|---|
+| none (text pass) | 0 | 0 | 329 | |
+| all | 244 | 100 % | 270 | |
+| **the rule: top third by expected errors + rows of 1-2 words** | 145 | 60 % | 290 | **66 %** |
+| top 25 / 40 / 50 % + short rows | 125 / 162 / 186 | 47 / 69 / 82 % | 295 / 281 / 278 | 58 / 81 / 86 % |
+| top third alone | 81 | 57 % | 305 | 41 % |
+| random rows, as many as the rule (four draws) | 145 | 57-62 % | 288 to 294 | 59 to 69 % |
+
+Expected: 75 to 95 % of the gain for 50 to 65 % of the words.  Found: 66 % for 60 %, and four random
+draws of the same number of rows keep 59 to 69 %.  On these pages the rule is no better than chance:
+the text reader's certainties do not say where the image reader will find something, because what
+the image reader mostly finds is words that are not in the reading at all.  On pages 1-11 the same
+rule kept 86 % for 58 % of the words; it was chosen there, and that is the difference.  **The image
+pass keeps reading every row**; a cheaper selection would have to come from the image (outlines
+counted against words), not from the reading's confidences.
