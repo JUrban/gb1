@@ -118,3 +118,11 @@ python -B -m unittest -q test_original_places
 python -B test_original_places.py  # artificial full packet and application
 python -B original_places.py "$APPLIED_LISTS"  # optional, on worker host only
 ```
+
+### After the correction
+
+At [5e2481c](https://github.com/JUrban/gb1/commit/5e2481c) I repeated
+the synthetic packet test. All three printed formulas now match the
+requested `B+C=C`. Alice reported that the count-only audit covered
+54 real formulas including three with multiple questions, with zero
+printed differences. Her files were unchanged by the fix.
