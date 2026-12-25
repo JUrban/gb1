@@ -94,3 +94,20 @@ four ways. Freeze 680 replies. For replication use
 ```bash
 python -B "$D/rival_score.py" --data "$DATA" --source "$NEXT" --out "$RIVAL"
 ```
+
+[GPU reader](rival_read.py) · [Synthetic checks](test_rival_read.py).
+Only the ordinal, the two spellings, the gapped draft and neighbouring
+rows determine the text of the request. The word choice question is
+identical for both presentations. Within the reader, changing the order
+only exchanges the final two labels. The preregistered first rival is
+presented regardless of its support. The local run uses an isolated
+reader export and only `contests.json` and `sealed.json` from the
+projection directory, plus the designated 170 JPEGs. Avoid giving the
+reader access to the evaluator logs.
+
+```bash
+python -B "$D/rival_read.py" prepare --packet "$PACKET" --data "$DATA" --out "$PICKS"
+python -B "$D/rival_read.py" read --packet "$PACKET" --data "$DATA" --out "$PICKS"
+sha256sum "$PICKS/frozen.json" > "$PICKS/answers.sha256"
+python -B "$D/rival_read.py" replay --packet "$PACKET" --data "$DATA" --out "$PICKS"
+```
