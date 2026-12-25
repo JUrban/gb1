@@ -18,3 +18,21 @@ The Qwen4 Q5 reader on the original strips recovered **27 of 190** marked expres
 Sets overlap. Recall stayed below 50% as predicted. The prediction that high-confidence formula rows would beat mixed rows on exact recovery failed (7/67 versus 19/100). Mixed rows contain much shorter marked expressions. On 14 shorthand-only rows, eight received at least one proposed expression, 54 in total. The model was also asked for longhand, and the annotation sometimes leaves longhand outside math. The [parsing note](plan.md#parsing-note-after-reader-freeze-before-counting-matches) explains why some extras may be genuine writing. Even restricting to cleaner boundaries gives only 20/140 exact.
 
 All 175 image requests completed without retries in 227.9 seconds with 5,353 output tokens. The key was opened after the freeze. Page 40 had 21 strips without labels. They remain unscored. This pilot uses different pages, reader and context from the expert checks on 27, 40 and 41. It is an engineering check on familiar material. No new reading was applied.
+
+## Command encoding and image size
+
+[Registered comparison](encoding-plan.md) · [At-sign counts](at-counts.json) · [Larger image counts](large-counts.json)
+
+Both narrower predictions held. Transporting TeX commands with an at sign removed the nonprinting characters. Enlarging those inputs gained nine exact expressions over the same prompt at native resolution. However, the precision cost is large. Among 560 emitted expressions, only 31 (5.5%) matched exactly. Do not deploy this reader for direct formula replacement.
+
+| Condition | Exact / 190 | Missing | Replaced | Extra | Nonprinting | Symbol edits / 1,957 |
+|---|---:|---:|---:|---:|---:|---:|
+| Original | 27 | 23 | 140 | 218 | 17 | 1,383 |
+| At sign | 22 | 12 | 156 | 297 | 0 | 1,102 |
+| At sign, enlarged | 31 | 15 | 144 | 385 | 0 | 1,169 |
+
+Among the 112 rows with at least one marked expression, the entire concatenated symbol sequence matched in 11, nine and eight rows respectively. Requiring the individual expression boundaries too gives ten, four and six. [An independent edit-distance check](check.py) reproduced all three symbol totals. Run it with the same arguments as `evaluate.py`.
+
+**Failures.** The at-sign arm stopped and resumed twice. Two blank entries on one strip were retained and charged as individual errors. Two strips needed the single allowed retry. One exhausted it on 110.08. The enlarged arm had three blank entries including one on a scored row, and one exhausted retry on 111.11. Both failed rows have zero marked reference expressions. Their empty fallback can undercount extras. The failures remain in the reports. For the new arms, successful responses generated 6,153 and 6,049 tokens. The at-sign arm took about 229 seconds from first start to final freeze excluding the two pauses for handling exceptions, the enlarged run 276.2 seconds. Raw model replies were never repaired or regenerated to rescue a score.
+
+The other worker’s [97/113 result](https://github.com/JUrban/gb1/commit/cd0376c) used different material, a different reader, a different reference and its own alignment and normalisation procedure. It should be evaluated on its own terms. A comparison of reader quality needs common images, a common reference version, fixed symbol rules, and counts of output expressions as well as recovered ones.
