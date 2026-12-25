@@ -6293,3 +6293,34 @@ file that never came).  Nothing of mine is queued for the GPU.  On disk: `last.p
 be made on the CPU if wanted, and by the result of arm XL nothing downstream depends on them.
 The answer on the pipeline and the GPU is now the first section of `reports/pipeline.md` ("The chain at
 a glance, and what needs a GPU"), with a pointer in the README.
+
+## The large model (b1) on the development pages, and a plan for a free check on 1927 (13:16)
+
+b1 = the large network pre-trained on the large diary set and fine-tuned with the production recipe
+(`models/f2_joint_b1_bigr7_s1`; stopped at epoch 149 of 150 when the GPU was released; `best.pt` chosen on
+the development pages at 12:41, as for all models).  Scored on the CPU (`src/htr/buckets.py`, decoder
+`lm_best2`, the four development pages, 61 scored lines, 420 tokens):
+
+| model | raw CER | raw WER | decoded word errors | best of 20 | words found, raw / decoded (314) |
+|---|---|---|---|---|---|
+| A1 (production) | 0.101 | 31.4 % | 73 = 17.4 % | 44 | 234 / 273 |
+| **b1** | **0.079** | **24.8 %** | **63 = 15.0 %** | 37 | 252 / 277 |
+
+The gain is in the raw reading (18 more words found before the decoder, 4 more after it): the decoder
+already supplied most of what the smaller network missed.  By word frequency in training: never seen
+7 / 11 of 22 found (A1 6 / 9), seen 1-2 times 18 / 23 of 31 (13 / 24), 10 times or more 181 / 181 of 195
+(168 / 183).  Four pages that also chose the checkpoint: an indication, not a test.
+
+Not adopted: a new production recogniser needs blind fold readings for its calibration (five more
+trainings on the GPU, which the user needs for other work), and arm XL showed what a first-reading gain
+of this size is worth after the text pass.
+
+**Plan (free: CPU only, no reader).**  Read the 107 page images of the 1927 notebook with b1 and the
+decoder that has nothing of 1927 (`GB_NO_1927=1`, `models/lm_best_all_no27`), as arm C was read, and
+score the first reading.  b1's synthetic training lines include 1927 text (A1's recipe, not A1c's); A1
+against A1c that was worth 0.6 points at first reading, so a difference of that size is not b1's.
+Repaired reference: ten later blocks (1,418 words) arm C 775, X1 745, X1p 757; blocks 1-10 arm C 830.
+**Expectation:** ten later blocks between 735 and 765, probability 0.6; blocks 1-10 between 790 and 820.
+**Rule:** nothing downstream (no reader tokens, no new calibration) unless b1 is at 705 or below on the
+ten later blocks, five points better than arm C.  At 775 or above the development gain did not carry
+to the other notebook.
