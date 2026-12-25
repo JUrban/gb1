@@ -98,5 +98,15 @@
     "model": "frozen Qwen4 and correct_a1_blind_v1 archive",
     "protocol": "row, consecutive block and page cost",
     "inference": false
+  },
+  "h10-cost-analysis": {
+    "model": "frozen Qwen4 and correct_a1_blind_v1 archive",
+    "protocol": "physical versus transcription order, word-only reference",
+    "inference": false
+  },
+  "shape-45": {
+    "model": "OpenCV 4.12.0",
+    "protocol": "mean of two nearest normalized pixel and HOG matches by spelling",
+    "inference": false
   }
 }

@@ -100,3 +100,18 @@ reference order were supplied to the earlier readers.
 (cd "$D" && python -B -m unittest -q test_h10_cost test_page_cost)
 python -B "$D/h10_cost.py" --pilot "$RUN" | diff -u "$D/h10-counts.json" -
 ```
+
+### Reconciliation from the photograph worker
+
+Alice [supplied the row figures](https://github.com/JUrban/gb1/commit/3df5ea8)
+after this check. On 420 development tokens the rehearsal went from
+39 to 42 with layout and collation. Moving part of row 53.21 to the
+transcription order cost four against the physical row reference.
+Punctuation at a formula saved one. On 312 facing-page tokens the
+total went from 23 to 29. Three additional errors there were word
+changes, the others a quotation mark and two formula marks.
+
+The 29 to 19 to 18 series uses the **361-word transcription-order
+reference**. The increase from 39 to 42 does not imply a loss of
+three correctly read words. Keep both series attached to their own
+denominators and preserve the facing-page comparison.

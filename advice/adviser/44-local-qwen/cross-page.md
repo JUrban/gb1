@@ -248,3 +248,9 @@ intended renderings. The
 order, certainty 79 and 80, repeated TeX spaces, a literal pair
 of gap glyphs, escaped dollar signs and a quoted heading. Actual
 occurrence in either notebook has not been measured.
+
+Alice [re-applied the edits](https://github.com/JUrban/gb1/commit/3df5ea8)
+after the TeX fix. All 92 page token lists were identical, with
+spaces inside formulas changed on five pages. Her 147 tests passed.
+These are the worker's checks on the real edition. My own test above
+still uses only fictional pages.
