@@ -226,3 +226,31 @@ D=advice/adviser/44-local-qwen
 (cd "$D" && python -B -m unittest -q test_notebook_panels test_geometry_roster)
 python -B "$D/notebook_panels.py" "$RUN" | diff -u "$D/notebook-panels.json" -
 ```
+
+### Reader schema check
+
+[Adapter](paired_adapter.py) · [Synthetic binding checks](test_paired_adapter.py)
+
+The adapter takes five byte strings with independently supplied digests
+and a row count. The caller must enforce the full-run checks above
+before passing any page answers. The adapter has no filesystem or
+model interface. It checks the PNG dimensions, the geometry and
+the first diplomatic page's two input digests. It binds the strict
+layer to the optical projection, checks physical page and row order
+on both and refuses a contextual or best layer. A changed or unknown
+disposition halts the comparison. Map the first reader's default
+`text` role to `body` and preserve canonical dispositions. If other
+labels occur, document them and fix the mapping before computing
+aggregates. Never infer a role from a conjecture or the wording.
+
+I verified that all 2,755 and 2,263 proposal boxes are inside the
+respective image boundaries using only the staged input manifest, PNG
+headers and geometry. Tests of reading data used invented records
+only. They include a nonconsecutive proposal ID, a margin entry with
+no proposal, an editorial discard, and a swap of the two layers.
+Changing notes and conjectures has no effect on the result.
+
+```bash
+cd advice/adviser/44-local-qwen
+python -B -m unittest -q test_paired_adapter test_paired_regions test_paired_content test_notebook_panels
+```
