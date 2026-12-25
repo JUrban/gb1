@@ -5185,3 +5185,39 @@ block 12.  Probability 0.6 that the new arm is below both runs, 0.4 that it is 1
 **Rule.**  The order of the chain changes only if the new arm is at 339 or below (10 under the better
 run).  Between 340 and 355 the order stays as it is and the question is closed for the text pass; above
 355 the notes did harm and I look at where.
+
+## Text pass in the writer's order: result, and a control it needs (08:08)
+
+One Opus reader (148k tokens, 11 tool calls, log clean: no path outside its folder), nine pages, 244
+rows, 159 changed.  Answers routed (`layout_text.py route`), applied as T0a's, record carried on, applied.
+Errors / words not found on blocks 12, 13, 14, 16, 20, 21 (1,112 words), layout step applied:
+
+| arm | 12 | 13 | 14 | 16 | 20 | 21 | six blocks | block 10 |
+|---|---|---|---|---|---|---|---|---|
+| T0a, page order | 102 | 46 | 79 | 33 | 59 | 30 | 349 / 213 | 59 |
+| T0b, page order | 104 | 48 | 80 | 33 | 63 | 27 | 355 / 219 | 59 |
+| **writer's order** | 91 | 45 | 78 | 33 | 60 | 22 | **329 / 207** | 51 |
+
+With struck words removed as well: 319, 327, **301**.  Scored as read, in page order: 554, 557, 548.
+Expectation 325-350: met; "most of it in block 12": 11 to 13 of the 20 to 26.  Rule (339 or below): met.
+
+**Where the gain in block 12 comes from** (hybrids, same carried record): the new arm with page 11 taken
+from the baseline scores 102 on block 12, the baseline with page 11 taken from the new arm scores 91.
+Exchanging page 15 as well changes nothing (101, 92).  So all of block 12's gain is in the 114 words of
+page 11's block, the block that the new reader met inside the text of page 12 and the baseline reader at
+the top of page 11.
+
+**Why that is not yet clean.**  The baseline for pages 10 and 11 is not T0a or T0b (they did not have
+those pages) but the text pass of the pre-registered read: one run, by a reader who had pages 1-9 before
+them.  I kept block 10 out of the measure for that reason and overlooked that page 11's block travels
+into block 12.  So 11 of the 20 errors gained compare one run of one reader with one run of another, on
+114 words; the rest (block 21: 22 against 30 and 27; blocks 13, 14: 1 to 3) is within what two runs of
+the same arm differ by per block (up to 5).  The rule is met on paper; I do not take the decision on it.
+
+**Control (set before it is run).**  One more Opus reader, the same nine pages 10-16, 20, 21, the same
+first reading, page files in page order as the pipeline writes them (p012 identical to T0a's file),
+`config/corrector.md` alone, the brief of the new arm without its sentence on keys.  Everything after
+the reader as for the new arm.  Expectation: 340 to 358 on the six blocks, block 12 between 95 and 104.
+**Rule, replacing the one above:** the order of the chain changes only if the writer's-order arm (329)
+is 10 or more below this control as well, i.e. the control is at 339 or above.  If the control is at
+335 or below, the gain was the reader's run and context, and the question stays open.
