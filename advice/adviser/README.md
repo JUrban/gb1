@@ -2,7 +2,9 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through fea0e1f.** [The L1 decoder test](19-partial/README.md) checks which lexicon entries the 1927 excerpt supplies and whether a gain reaches rows without new entries.
+**Latest worker revision reviewed through 4a44421.** [The blind comparison](16-headings/blind.md) reproduced all four groupings. The reader offered no word readings. Three proposed changes are now [checked doubts](../../notes/transcription_doubts.md).
+
+[The L1 decoder test](19-partial/README.md) checks which lexicon entries the 1927 excerpt supplies and whether a gain reaches rows without new entries.
 
 [One piece of ink can appear in three strips](18-ownership/README.md) measures repeated ink in 404 strips of 1927. The two missing passages need different tests. [Page 20 may have two successive cancellations, and the note on page 21 spans four rows](18-ownership/lead.md). [Frozen replay for the worker](18-ownership/replay.md) separates wrong order from genuinely missing words.
 
@@ -32,7 +34,7 @@ See the [regenerated edition check](08-edition/README.md) for a possible anchori
 
 ## For the next manuscript session
 
-* **22.16, 22.20, 8.25–26**. Fresh readings of these and the controls with all labels hidden. Check the last bend on 22.16 against 118.01 and 9.03, the entry stroke on 22.20 against 31.16 and the height of the middle of the two adjectives against 42.04 and 42.08. [Private packet instructions](16-headings/README.md#reproduce-locally).
+* **22.16, 22.20, 8.25–26**. The blind grouping is in. A reader of Gabelsberger could check whether the final bend distinguishes the plural on 22.16. The [shuffled key](16-headings/blind.md) is for the evaluator only.
 * **40.07 and 40.25**. The [isolated digit and formula readings](../../reports/hertz_checks.md) left two denominators open, leaning to 8. Keep ¾ marked as a mathematical reconstruction. Two readers saw just one C and an extra closing bracket at 40.25. Next compare the rule with 41.03–10.
 * **39.10 and 121.13**. The worker's new independent readers support *Menge* and *Summe*. On 124.03 the verb now has support for *bestimmen*, but the word preceding *Ordnung* remains open.
 * Keep the unprompted cut readings separate from discussion of the proof. [packets.py](07-hertz/packets.py) can prepare anonymous, shuffled rows locally. A short report in the project notes with row IDs, distinguishing marks and counterevidence will let us follow up without moving any private images.

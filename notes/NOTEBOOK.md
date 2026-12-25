@@ -4557,9 +4557,9 @@ word from the strokes"): every reading "?" with certainty 0.  Key opened afterwa
 
 | place | transcription | the reader's group | outcome |
 |---|---|---|---|
-| 8.25 | disjunktiven | with the two *distributiven* of page 42, apart from eleven *disjunktiv-* | his *distributiven* (I gave 0.7) |
+| 8.25 | disjunktiven | with the two *distributiven* of page 42, apart from the ten other *disjunktiv-* | his *distributiven* (I gave 0.7) |
 | 8.26 | disjunktiven | with the *disjunktiv-* outlines | transcription confirmed, as he says (0.7) |
-| 22.16 | Folgen | sheet F: with eleven *Frage*, two *Frege*, one *Fragen*; apart from *folgen* 87.27; "F01 and F14 have a longer, wavy ending", F14 being *Fragen* 118.01 | his *Fragen* (0.6); read as a word by the reader: no (0.4) |
+| 22.16 | Folgen | sheet F: with ten *Frage*, two *Frege*, one *Fragen*; apart from *folgen* 87.27; "F01 and F14 have a longer, wavy ending", F14 being *Fragen* 118.01 | his *Fragen* (0.6); read as a word by the reader: no (0.4) |
 | 22.20 | vorhaben | a pair with *vorhanden* 31.16 | his *vorhanden* (0.5) |
 
 All four groupings came out as he proposed.  Beyond the four: the reader could not separate *Frage* from

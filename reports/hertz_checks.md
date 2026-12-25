@@ -345,10 +345,11 @@ Anordnung]": by its shape the outline belongs to the *vor-* group.
 nearest outlines (`advice/adviser/16-headings`) and proposed *Fragen der systematischen Anordnung*, with
 *vorhanden* for the "vorhaben" of 22.20 and *distributiven* for the first "disjunktiven" of 8.25.  A
 reader who was told no word sorted his three shuffled, unlabelled sheets by shape: 22.16 went with
-eleven *Frage*, two *Frege* and the one *Fragen* (the only other outline with the longer ending), apart
+ten *Frage*, two *Frege* and the one *Fragen* (the only other outline with the longer ending), apart
 from *folgen* and from *Vorteil*; 22.20 formed a pair with the *vorhanden* of 31.16; 8.25 went with the
 two *distributiven* of page 42 and 8.26 with the *disjunktiv-* outlines.  The reader read none of the
-words.  The three places are entered in `notes/transcription_doubts.md`.
+words.  The three places are entered in `notes/transcription_doubts.md`. See the
+[comparison key and counts](../advice/adviser/16-headings/blind.md).
 
 ## 3. Still to do
 
