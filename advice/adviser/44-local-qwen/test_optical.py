@@ -39,6 +39,18 @@ class OpticalTest(unittest.TestCase):
         self.assertEqual(decide([-5, -5]), "near")
         self.assertEqual(decide([-5, -4]), "far")
 
+    def test_scoring_accepts_boundaries_and_requires_validated_gain(self):
+        from optical_insert_score import apply
+        seq = ["wort"]
+        for pos in (0, 1):
+            proposal = dict(after=pos, word="die", gain=round(math.log(10), 8))
+            self.assertEqual(apply(seq, proposal)[pos], "die")
+        for proposal in (dict(after=2, word="die", gain=3), dict(after=0, word="die", gain=2),
+                         dict(after=0, word="die", gain=math.inf), dict(after=False, word="die", gain=3)):
+            with self.assertRaises(ValueError):
+                apply(seq, proposal)
+        self.assertEqual(seq, ["wort"])
+
 
 if __name__ == "__main__":
     unittest.main()
