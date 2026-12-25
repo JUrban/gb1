@@ -178,7 +178,7 @@ PAD_X, PAD_Y = 40, 30        # margin of a row crop around the line's box, as in
 
 def _numbers(man):
     """Page numbers for the reading passes: the position in the manifest (it only grows, so numbers are stable)."""
-    return {m["name"]: k for k, m in enumerate(man, 1)}
+    return {m["name"]: m.get("_number", k) for k, m in enumerate(man, 1)}
 
 
 def stage_passes_prepare(man, out):
@@ -300,9 +300,18 @@ def main():
     q.add_argument("--gallery", help="look: folder of labelled outlines of this hand (scripts/look_again.py gallery)")
     q.add_argument("--per-sheet", type=int, default=5)
     q.add_argument("--translate", action="store_true")
+    q.add_argument("--only", help="comma-separated page names (as in OUT/pages.json): the passes are prepared and applied for these pages only; "
+                                  "the page numbers stay those of the whole run")
     a = ap.parse_args()
     if a.cmd == "passes":
         man = json.load(open(f"{a.out}/pages.json"))
+        num = {m["name"]: k for k, m in enumerate(man, 1)}
+        if a.only:
+            want = a.only.split(",")
+            assert set(want) <= set(num), sorted(set(want) - set(num))
+            man = [m for m in man if m["name"] in want]
+        for m in man:
+            m["_number"] = num[m["name"]]
         if a.step == "text":
             stage_passes_text(man, a.out)
         elif a.step == "look":

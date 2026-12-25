@@ -106,7 +106,7 @@ def main():
     for k, b in enumerate(ref):
         r = words(b["text"])
         nxt = nums[k + 1] if k + 1 < len(nums) else b["page"] + 2
-        pages = [n for n in names if mapping.get(n) is not None and b["page"] <= mapping[n] < max(nxt, b["page"] + 1)]
+        pages = sorted((n for n in names if mapping.get(n) is not None and b["page"] <= mapping[n] < max(nxt, b["page"] + 1)), key=lambda n: mapping[n])
         hyp, miss = [], []
         for n in pages:
             w = page_words(a.out, a.sub, n)

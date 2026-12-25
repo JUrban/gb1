@@ -129,5 +129,18 @@
   "P3050335_S": "page 77 again (other camera)",
   "P3050336_L": "page 78 again (other camera)",
   "P3050336_R": "page 79 again (other camera)"
- }
+ },
+ "recovered": {
+  "IMG_1118_L": 52,
+  "IMG_1120_R": 57,
+  "IMG_1122_L": 60,
+  "IMG_1128_R": 73,
+  "IMG_1130_L": 76,
+  "IMG_1132_R": 81,
+  "IMG_1134_L": 84,
+  "IMG_1138_L": 92,
+  "IMG_1142_R": 101,
+  "IMG_1144_R": 105
+ },
+ "note_recovered": "Leaves that the page finder of the first run did not take (two loose leaves lying apart in one photograph) and that the repaired finder (src/pages.py second_leaf, commit after the first run's pages were fixed) finds; page numbers read from the sheets as for the others. They are read in a supplementary run and scored next to the first run, not instead of it."
 }
