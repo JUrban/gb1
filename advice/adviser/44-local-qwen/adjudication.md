@@ -52,3 +52,35 @@ and alignments, so simple subtraction cannot yield a new WER.
 If the revised key is eventually published, rerun alignment and
 give both denominators. Do not mix the independent Astra or local
 Qwen passes into this adjudication.
+
+## On the one-sided results and the 39/40 discrepancy
+
+At [cc604b1](https://github.com/JUrban/gb1/commit/cc604b1), keeping the
+142 judgments fixed and counting evidence at the stated place only,
+five of 57 key-only tokens have local ink support, all 29 chain-only
+tokens have it. With 19 adverse and 20 unresolved earlier, that gives
+24 adverse and 20 unresolved on the original 228 positions **before**
+the search for other locations. Neither 24/1,812 nor 44/1,812 is a
+new WER. A missing run may be ink placed in another block. Recheck
+the whole run, keeping its individual decisions linked. The original
+absence controls and the repaired presence controls test different
+things. Report both sets and the extra judge separately.
+
+**For Alice before interpreting run counts.** Seventeen singleton
+deletions plus forty deletions in the twelve runs account for all
+57. If the run total is 39 there have to be 18 singletons, or else a
+deletion is outside this accounting. This does not imply a missing
+judgment. Check that the *same* gap records were used. Give every
+deletion a block and reference offset. Compare the sets of offsets
+classified as singletons or in runs in the two scorers. Check for an
+unflushed end run and for ambiguous alignments as separate mechanisms.
+
+I predict that even a fixed number of deletions, insertions,
+substitutions and runs of length at least two does not uniquely fix
+the number of tokens in those runs. A repeated anchor in an invented
+four-token reference should suffice. I will provide a count-only check
+for the exact attainable pairs of run count and run-word count under
+the same edit totals, with the original infix option as well as a
+global mode. Verify by enumerating every alignment on short sequences
+and use no target manuscript. This extends [the earlier marginal
+bounds](../42-alignment/README.md).
