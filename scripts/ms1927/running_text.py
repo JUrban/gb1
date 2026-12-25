@@ -15,16 +15,45 @@ import argparse, json, os, re
 MARK = "## Running German text"
 
 
+HEADING = re.compile(r"^" + re.escape(MARK) + r"(?=[ \t]|$)", re.M)
+INLINE_MATH = re.compile(r"(?<!\\)\$(?:\\.|[^\\$])*\$")
+
+
+def protect_math(text):
+    """Treat a complete inline formula as an opaque token during prose editing."""
+    marker = "\0"
+    while marker in text:
+        marker += "\0"
+    spans = []
+
+    def store(m):
+        spans.append(m[0])
+        return f"{marker}{len(spans)-1}{marker}"
+
+    def restore(s):
+        return re.sub(marker + r"([0-9]+)" + marker, lambda m: spans[int(m[1])], s)
+
+    return INLINE_MATH.sub(store, text), restore
+
+
+def join_punctuation(text):
+    prose, restore = protect_math(text)
+    return restore(re.sub(r"\s+([,.;:!?)“])", r"\1", prose))
+
+
 def running(path: str):
-    t = open(path, encoding="utf-8").read()
-    if MARK not in t:
+    with open(path, encoding="utf-8") as f:
+        t = f.read()
+    heading = HEADING.search(t)
+    if not heading:
         return None
-    parts = t[t.index(MARK):].split("\n\n", 2)          # heading, the sentence that explains the order, the text
+    parts = t[heading.start():].split("\n\n", 2)         # heading, explanation, text
     if len(parts) != 3:
         return ""
-    text = re.sub(r"~~.*?~~", " ", parts[2])                # struck-out passages stay in the page files
+    text, restore = protect_math(parts[2])
+    text = re.sub(r"~~.*?~~", " ", text)                # only prose markers can delimit a strike
     text = re.sub(r"\s+([,.;:!?)“])", r"\1", re.sub(r"[ \t]+", " ", text.strip()))
-    return re.sub(r"⟨…⟩(?: ⟨…⟩)+", "⟨…⟩", text)            # gaps that only a struck passage kept apart
+    return restore(re.sub(r"⟨…⟩(?: ⟨…⟩)+", "⟨…⟩", text))
 
 
 def main():

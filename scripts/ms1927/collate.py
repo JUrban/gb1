@@ -28,6 +28,7 @@ import argparse, collections, glob, itertools, json, os, re, sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path[:0] = [os.path.join(HERE, "scripts"), os.path.join(HERE, "src")]
+from ms1927.running_text import HEADING, INLINE_MATH, join_punctuation, protect_math  # noqa: E402
 import score1927 as S                                    # noqa: E402
 from formulas import fnorm, dist, macros_of, expand, plain_letters   # noqa: E402
 
@@ -318,14 +319,15 @@ def new_toks(text, row, cert=None):
     """Tokens of an edit's text.  Text between ~~ and ~~ is struck-out writing (the notation of rows.tsv): it is kept
     as struck tokens, so it is shown as such and never counted as text."""
     out = []
-    for i, seg in enumerate(text.split("~~")):
-        out += [dict(text=t, row=row, k=None, struck=bool(i % 2), new=True, cert=cert) for t in re.findall(r"\$[^$]*\$|\S+", seg)]
+    prose, restore = protect_math(text)
+    for i, seg in enumerate(prose.split("~~")):
+        out += [dict(text=t, row=row, k=None, struck=bool(i % 2), new=True, cert=cert) for t in re.findall(INLINE_MATH.pattern + r"|\S+", restore(seg))]
     return out
 
 def formula_parts(t, formula, cert):
     """Replace one mark. Neighbouring fragments still belong to the old machine word."""
     left, mark, right = t["text"].partition("¤")
-    parts = [(x, True) for x in re.findall(r"\$[^$]*\$|\S+", formula)]
+    parts = [(x, True) for x in re.findall(INLINE_MATH.pattern + r"|\S+", formula)]
     if mark and left:
         parts.insert(0, (left, False))
     if mark and right:
@@ -404,7 +406,7 @@ def apply(tokens, edits, rows=(), page=None):
             idx = [i for i in (find(r, k) for k in ks) if i is not None]
             if not idx and op == "formula" and r in rows and not any(on(t, r) for t in T) and after_index(r, 0) is not None:      # a formula row nobody had read
                 i = after_index(r, 0); f = e["text"] if e["text"].startswith("$") else f"${e['text']}$"
-                T[i + 1:i + 1] = [dict(text=x, row=r, k=None, struck=False, new=True, anchor=(r, 0), cert=e["cert"]) for x in re.findall(r"\$[^$]*\$|\S+", f)]
+                T[i + 1:i + 1] = [dict(text=x, row=r, k=None, struck=False, new=True, anchor=(r, 0), cert=e["cert"]) for x in re.findall(INLINE_MATH.pattern + r"|\S+", f)]
                 continue
             if not idx:
                 skipped.append(e); continue
@@ -785,9 +787,9 @@ def collated_text(tokens, word_at, struck=False):
             parts.append((piece, bool(t["struck"])))
     runs = []
     for gone, group in itertools.groupby(parts, key=lambda p: p[1]):
-        run = re.sub(r"\s+([,.;:!?)“])", r"\1", " ".join(p[0] for p in group))
+        run = join_punctuation(" ".join(p[0] for p in group))
         runs.append(f"~~{run}~~" if gone else run)
-    return re.sub(r"\s+([,.;:!?)“])", r"\1", " ".join(runs))
+    return join_punctuation(" ".join(runs))
 
 
 def cmd_edition(args):
@@ -849,7 +851,10 @@ def cmd_edition(args):
                   if A.get("changed_by_the_collation_of") else ""), "",
                "| row | what | where | text | certainty | what the collator saw | |", "|---|---|---|---|---|---|---|"] + table + [""]
         path = f"{args.dir}/{e['file']}"; doc = open(path, encoding="utf-8").read()
-        head = doc[:doc.index(RT_MARK)]
+        heading = HEADING.search(doc)
+        if not heading:
+            raise ValueError(f"{path} lacks the running text heading")
+        head = doc[:heading.start()]
         if CO_MARK in head:
             head = head[:head.index(CO_MARK)]
         if note:                                                # one more paragraph in the statement on top of the page

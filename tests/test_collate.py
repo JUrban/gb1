@@ -328,3 +328,35 @@ def test_a_word_the_image_reader_called_unsure_is_printed_as_doubtful():
     look = lambda t: dict(tok=t["text"], cls=src[t["text"]][0], source=src[t["text"]][1])
     with patch.object(machine, "cased", side_effect=lambda t: t):
         assert C.collated_text(toks, look) == "[eins?] [zwei?] drei ⟨…⟩"
+
+
+def test_inline_formula_is_opaque_to_strikes_and_spacing():
+    from tempfile import TemporaryDirectory
+    from pathlib import Path
+    from ms1927.running_text import running
+
+    with TemporaryDirectory() as d:
+        path = Path(d) / "synthetic.md"
+        preface = "| quoted in a table | ## Running German text |\n\n"
+        path.write_text(preface, encoding="utf-8")
+        assert running(path) is None
+        header = preface + "## Running German text (collated)\n\nExplanation.\n\n"
+        def extract(value):
+            path.write_text(header + value + "\n", encoding="utf-8")
+            return running(path)
+        for math in (r"$a~~b~~c$", r"$a~~b$", r"$\text{a  b}$", r"$\text{⟨…⟩ ⟨…⟩}$",
+                     r"$x\ ,y$", r"$x  ;  y$", r"$a\$  ~~b$"):
+            for certainty in (79, 80):
+                live = C.new_toks(math, 1, certainty)
+                gone = C.new_toks("~~" + math + "~~", 2, certainty)
+                assert [t["text"] for t in live + gone] == [math, math]
+                assert [t["struck"] for t in live + gone] == [False, True]
+                shown = math if certainty == 80 else f"[{math}?]"
+                for ts in (live + gone, gone + live):
+                    page = C.collated_text(ts, lambda _: None, struck=True)
+                    assert extract(page) == C.collated_text(ts, lambda _: None) == shown
+                assert extract(math + " ~~weg~~ weiter.") == math + " weiter."
+                assert extract("~~" + math + "~~ weiter.") == "weiter."
+        assert extract("⟨…⟩ ~~aus~~ ⟨…⟩  .") == "⟨…⟩."
+        assert extract("~~alles~~") == ""
+        assert extract(r"$a\$  ~~b$ ~~weg~~ .") == r"$a\$  ~~b$."

@@ -224,3 +224,27 @@ Previously applied JSON lacks the new field. To measure any impact on
 a real edition, rerun `apply` and `edition` on copies of the original
 packets and compare the running sections. This check is synthetic.
 No claim of a changed published word and no production output edits.
+
+## Struck text and TeX spacing in the running export
+
+For Alice, I checked the new page presentation at `f19b66f` with
+fictional data. In a separate synthetic test by Sol, nine out of 15
+page exports exactly matched the direct unstruck rendering. In one
+failure, a tilde pair **inside** a formula closed the surrounding
+strike early. Another pair in a live formula consumed a strike in
+subsequent prose. The punctuation rule also changed the explicit
+space and comma in `$x\ ,y$` to `$x\,y$` on both rendering paths.
+
+Protect complete inline math during strike splitting, punctuation
+attachment, gap collapse and whitespace cleanup. Require the running
+heading to begin a line so quoting it in an edit table cannot change
+which paragraph is exported. This is specific to the page format's
+single-dollar inline expressions. No changes to the symbol scorer,
+handwriting predictions or existing edition files.
+
+All 15 simulated pages now reproduce the direct text and both
+intended renderings. The
+[regression test](../../../tests/test_collate.py) exercises strike
+order, certainty 79 and 80, repeated TeX spaces, a literal pair
+of gap glyphs, escaped dollar signs and a quoted heading. Actual
+occurrence in either notebook has not been measured.
