@@ -4470,3 +4470,34 @@ Read of the other worker's new kits (16 headings: proposed readings at 22.16, 22
 boundaries; 18 ownership plan): he retires the length rule on the same evidence and will compute which
 ink is shown in two strips on the 15 scored pages; I do not duplicate that.  His four readings go to
 blind readers before they enter the doubts file, as he asks (his directory kept out of their input).
+
+## What the chain still misses on 1927 pages 1-10, by kind (06:46)
+
+`scripts/ms1927/missed_words.py ARM SUB` (new; fixed rules, written once and not tuned on the output
+beyond moving the ending test before the containment test, which had swallowed "jede <- jeder").
+`scripts/ms1927/found_by_class.py` gives the table by training frequency of the entry before.
+
+| reference words without a match, % of 2,209 | recogniser | + text pass | + image pass | image-only reader | second look with both |
+|---|---|---|---|---|---|
+| another word in its place | 14.7 | 7.1 | 4.1 | 5.5 | 3.9 |
+| nothing read there | 2.7 | 3.7 | 2.4 | 4.1 | 2.7 |
+| a similar word (two letters apart at most) | 2.0 | 1.1 | 1.1 | 0.8 | 1.0 |
+| the ending only | 4.5 | 2.4 | 2.1 | 2.0 | 2.1 |
+| the word stands elsewhere in the block's reading | 2.8 | 2.4 | 2.7 | 2.4 | 2.7 |
+| same letters, other spacing or part of a longer word | 0.8 | 1.1 | 1.1 | 0.7 | 0.8 |
+| abbreviation against full word (loose rule) | 0.8 | 0.5 | 0.4 | 0.5 | 0.3 |
+| markup left in the reference ("center") | 0.1 | 0.1 | 0.1 | 0.1 | 0.1 |
+| all | 28.3 | 18.2 | 13.9 | 16.2 | 13.4 |
+
+Substance after the chain (another word, near word, nothing): 7.6 %.  Endings 2.1 %.  Comparison (other
+place, spacing, markup): about 4 %, an upper bound for the "other place" row.  Reading: the earlier
+notebook costs the chain about eight points against 1929/30 at every stage, and roughly half of what is
+left after the chain is not misreading of an outline.  The joined words in the reference ("dengrössen",
+"vonaxiomen", "deraddition") stand so in the transcription source; only "center" is from my extraction.
+
+What follows for the chain: (1) the text pass is where new words are won, so what it is given (letters,
+alternatives) is the cheap place to add information; (2) the image-only reader and the recogniser fail
+in opposite ways (gaps against wrong words), which is why the second look with both works and why the
+image pass after the text pass works; (3) row order and ownership of inserted ink cost two to three
+points on these pages and no reader can repair them row by row; the other worker's kit 18 measures that
+part.
