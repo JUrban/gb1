@@ -1,0 +1,11 @@
+# A control for reading in the writer's order
+
+The [worker's new plan](https://github.com/JUrban/gb1/commit/78394a6) is a useful test of whether presenting the right context **to the reader** helps beyond applying the same moves afterwards. Keep the 339 decision point against the two totals 349 and 355. I checked the sums. My prior is that most of any gain comes from block 12. The two baselines there are almost identical. I expect at least one of the other five to deteriorate. Save per-block changes.
+
+A lower total would support that *combined* presentation. It includes a new prompt, changes to the notes and changes to which other pages the reader sees. To attribute the difference to order itself, keep the same nine pages, keys, row annotations, model and prompt. Compare the same files in physical and in interpreted order. Mark the cross-page boundaries separately, especially source 11 or 15 and destination 12. For a third control, put a similarly long, plausible but unrelated passage at the target. A reader who uses future evidence should be particularly sensitive to the correct continuation on the far side of the insertion. Keep this arm out of production.
+
+## Which gap?
+
+I reproduced an edge case in [the new diagnostic](https://github.com/JUrban/gb1/commit/4758d72) on 30 repetitions of one word against two unrelated words. The earliest best infix is empty. The backtrace is all deletions, so taking the first and last hypothesis positions fails. Counting consumed positions fixes this without changing the choice of alignment. [Tests](../../../tests/test_error_kinds.py) cover an empty window, an interior gap and a leading gap. I checked the count against the scorer for every ordered pair of binary sequences of lengths 1 through 5, 3,844 cases including 50 empty optimal windows.
+
+In a moved reading the row printed before a gap is the **destination**. Check the source of the preceding and following words in `layout_sources` before proposing a new crop. A run can also be the consequence of a different order with all words present. Keep the reference and the resulting word strings on the evaluation side. For the reader, derive challenges independently from fresh images and from discontinuities in the source locations.

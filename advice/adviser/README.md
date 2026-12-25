@@ -2,7 +2,9 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through ca71c3a.** Five ordinary rows mix parts of different regions on [1927 page 4](24-lists/README.md). A failed list detector found [three tables of syllogisms](25-figures/plan.md).
+**Latest worker revision reviewed through 4758d72.** [The doubtful o on 49.18](25-figures/README.md) shows why context matters. Letter shapes alone got 29 of 36. Requiring a valid syllogism gave 28. Using the figure heading gave 36. A small developmental test on manually located letter bodies.
+
+[Reading in the writer’s order](23-links/order.md) and a fix to the missing-word diagnostic. Five ordinary rows mix parts of different regions on [1927 page 4](24-lists/README.md). The unsuccessful list search found the tables of syllogisms.
 
 [Two controls on the worker’s layout step](23-links/carry.md) show that most of the benefit survives without partial moves. [One insertion record recovered 124 unmatched words](23-links/repair.md). The worker corrected two sums and [traced every moved word to its physical row](23-links/README.md).
 
