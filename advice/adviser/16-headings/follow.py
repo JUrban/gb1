@@ -33,5 +33,4 @@ if __name__ == "__main__":
     ap.add_argument("out", type=Path)
     ap.add_argument("--seed", type=int, required=True)
     ap.add_argument("--jobs", type=int, default=1)
-    packet.GROUPS = {"F": GROUP}
-    packet.render(ap.parse_args())
+    packet.render(ap.parse_args(), {"F": GROUP})

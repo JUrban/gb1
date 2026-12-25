@@ -65,16 +65,16 @@ GROUPS = {
 }
 
 
-def split(page):
-    return [k for g in GROUPS.values() for k in g if k[0] == page]
+def split(page, groups):
+    return [k for g in groups.values() for k in g if k[0] == page]
 
 
-def index():
+def index(groups=GROUPS):
     data = {}
     with (ROOT / "transcription/occurrences.tsv").open(encoding="utf-8") as file:
         for r in csv.DictReader(file, delimiter="\t"):
             key = tuple(int(r[x]) for x in ("page", "line", "word"))
-            if key in split(key[0]):
+            if key in split(key[0], groups):
                 if key in data or r["alignment"] != "hand":
                     raise ValueError(key)
                 data[key] = r
@@ -109,25 +109,25 @@ def prepare(opts, *, allow_empty=False):
     return out
 
 
-def render(opts):
+def render(opts, groups=GROUPS):
     d = opts.out
     d.mkdir(exist_ok=True, parents=True)
     public = d / "reader"
     public.mkdir(exist_ok=False)
-    data = index()
+    data = index(groups)
     reserved = set(
         json.loads((ROOT / "config/folds.json").read_text())["test_pages_excluded"]
     )
     manifest = json.loads((ROOT / "annotations/pages_manifest.json").read_text())
     pin = json.loads((ROOT / "annotations/row_boxes.json").read_text())["pages"]
-    pages = {k[0] for g in GROUPS.values() for k in g}
+    pages = {k[0] for g in groups.values() for k in g}
     if pages.intersection(reserved):
         raise ValueError("reserved pages")
     jobs = [
         (
             r,
             pin[f"{r['page']:03d}"]["rows"],
-            [(k, data[k]["bbox"]) for k in split(r["page"])],
+            [(k, data[k]["bbox"]) for k in split(r["page"], groups)],
         )
         for r in manifest
         if r["page"] in pages
@@ -141,7 +141,7 @@ def render(opts):
     keymap = {}
     masks = {}
     rng = random.Random(opts.seed)
-    for group, ids in GROUPS.items():
+    for group, ids in groups.items():
         order = rng.sample(ids, len(ids))
         sheet = Image.new("L", (1200, 750), 255)
         draw = ImageDraw.Draw(sheet)
