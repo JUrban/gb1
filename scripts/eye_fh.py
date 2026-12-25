@@ -11,7 +11,8 @@ of the diaries (scan number divisible by 8; no model was trained on them) have a
         folder for the reader: sheets, single rows, gallery, instructions.  A diary line is about twice as
         long as a manuscript row, so every line is shown as two half rows, cut at the widest gap near the
         middle.  The key (which rows make which line, and the transcription) goes to DIR_key.json, outside
-        the folder.
+        the folder.  With --spread MODEL every row is shown a second time with its words cut apart and spread
+        (cuts where the recogniser MODEL puts the spaces of its own reading; the transcription is not used).
     eye_fh.py score DIR_key.json ANSWERS [--baseline HYP.json]
         word errors per line (the two halves joined), as written and with punctuation and case ignored
     eye_fh.py baseline --model M --lm LM --key DIR_key.json --out HYP.json
@@ -85,7 +86,44 @@ def halves(img):
     return img[:, :cut], img[:, cut:]
 
 
-def instructions(n_spell, n_gal_words):
+def word_cuts(model, paths):
+    """{path: [(x0, x1)]}: the columns of the words of each line image, from the recogniser's own reading (its raw
+    letters aligned to the image).  No transcription is used.  A line whose alignment fails gets None."""
+    import cv2, numpy as np
+    from htr import evaluate as E
+    from htr.forced import word_spans
+    from htr.wordbank import cut_columns
+    out = {}
+    for path, lp in zip(paths, E.line_logprobs(model, paths)):
+        lp = lp.cpu().numpy(); hyp = E.greedy_text(lp)
+        spans = word_spans(lp, hyp)[0] if hyp.strip() else None
+        if not spans:
+            out[path] = None; continue
+        img = cv2.imread(path, 0); cuts = cut_columns(img, spans); boxes = []
+        for k in range(len(spans)):
+            cols = np.nonzero(img[:, cuts[k]:cuts[k + 1]].max(0) > 40)[0]
+            if len(cols):
+                boxes.append((cuts[k] + max(0, cols[0] - 3), cuts[k] + min(cuts[k + 1] - cuts[k], cols[-1] + 4)))
+        out[path] = boxes
+    return out
+
+
+def spread(img, boxes, gutter=40, max_w=None):
+    """The words of a (white on black) line image side by side, with empty gutters and a thin grey bar between them.
+    With max_w the words are wrapped into several strips no wider than that; returns the list of strips."""
+    import numpy as np
+    bar = np.zeros((img.shape[0], gutter), img.dtype); bar[:, gutter // 2] = 70
+    rows, cur, w = [], [], 0
+    for x0, x1 in boxes:
+        if cur and max_w and w + (x1 - x0) + gutter > max_w:
+            rows.append(cur[:-1]); cur, w = [], 0
+        cur += [img[:, x0:x1], bar]; w += (x1 - x0) + gutter
+    if cur:
+        rows.append(cur[:-1])
+    return [np.concatenate(r, axis=1) for r in rows]
+
+
+def instructions(n_spell, n_gal_words, spread_note=False):
     """config/eye.md with what is specific to the logic manuscript replaced; everything else word for word"""
     t = open(f"{ROOT}/config/eye.md", encoding="utf-8").read()
     def rep(a, b):
@@ -109,6 +147,14 @@ def instructions(n_spell, n_gal_words):
         "(the labels of the gallery show how: `kath.`, `kard.`, `v.`), and do not expand it.  Struck-out ink is left\n"
         "out.  A row with no ink is `\"\"`.")
     rep('"01": {"reading": "¤", "sure": 90}', '"01": {"reading": "...", "sure": 90}')
+    if spread_note:
+        rep("  and the right half of one line, cut at a gap; now and then the cut touches a word.",
+            "  and the right half of one line, cut at a gap; now and then the cut touches a word.\n"
+            "  **Under every row the same ink is shown a second time, cut between the words and pulled apart** (on the sheets\n"
+            "  directly below the row, marked `w`; as single images `rows/pNNN/rNN_words.jpg`).  The cuts were made by a\n"
+            "  program from the image alone.  It can be wrong: it sometimes cuts a word in two or leaves two words together.\n"
+            "  Use the second strip to see where a word begins and ends and to compare a single word with the gallery; the\n"
+            "  uncut row above it is what is on the paper.")
     assert "logic" not in t and "¤" not in t
     return t
 
@@ -136,34 +182,47 @@ def make(a):
     except OSError:
         font = ImageFont.load_default()
     W, key, n_rows, n_sheets = 1560, {}, 0, 0
+    cuts = {}
+    if a.spread:
+        from htr import evaluate as E
+        cuts = word_cuts(E.load_model(a.spread), [path for s in scans for _, path, _ in got[s]])
+        print(f"word cuts for {sum(v is not None for v in cuts.values())} of {len(cuts)} lines; {sum(len(v or []) for v in cuts.values())} pieces")
     for s in scans:
         page = int(s.split("/")[1])
         os.makedirs(f"{a.out}/rows/p{page:03d}", exist_ok=True)
         strips = []
         for n, path, text in got[s]:
             img = cv2.imread(path, 0)
-            for h, part in enumerate(halves(img)):
+            left, right = halves(img); cut = left.shape[1]
+            for h, part in enumerate((left, right)):
                 row = len(strips)
                 key[f"{page}:{row}"] = dict(scan=s, line=n, half=h, text=text if h == 0 else None)
                 big = cv2.resize(255 - part, None, fx=2, fy=2, interpolation=cv2.INTER_CUBIC)     # line images are white on black
                 cv2.imwrite(f"{a.out}/rows/p{page:03d}/r{row:02d}.jpg", big, [cv2.IMWRITE_JPEG_QUALITY, 92])
-                strips.append((row, 255 - part))
+                sp = None
+                if cuts.get(path):                                    # a word belongs to the half its middle lies in
+                    mine = [(x0, x1) for x0, x1 in cuts[path] if ((x0 + x1) / 2 < cut) == (h == 0)]
+                    if mine:
+                        sp = [255 - x for x in spread(img, mine, max_w=(W - 90) // 2)]     # on the sheet: the row's own scale, wrapped
+                        one = 255 - spread(img, mine)[0]
+                        cv2.imwrite(f"{a.out}/rows/p{page:03d}/r{row:02d}_words.jpg", cv2.resize(one, None, fx=3, fy=3, interpolation=cv2.INTER_CUBIC), [cv2.IMWRITE_JPEG_QUALITY, 92])
+                strips.append((row, 255 - part, sp))
         for i in range(0, len(strips), a.per_sheet):
             grp = strips[i:i + a.per_sheet]
             ims = []
-            for row, im in grp:
-                sc = min((W - 90) / im.shape[1], 2.0)
-                pil = Image.fromarray(cv2.resize(im, None, fx=sc, fy=sc, interpolation=cv2.INTER_CUBIC))
-                ims.append((row, pil))
-            H = sum(p.size[1] + 14 for _, p in ims) + 14
+            for row, im, sp in grp:
+                for lab, x in [(f"{row:02d}", im)] + [("w", x) for x in (sp or [])]:
+                    sc = min((W - 90) / x.shape[1], 2.0)
+                    ims.append((lab, Image.fromarray(cv2.resize(x, None, fx=sc, fy=sc, interpolation=cv2.INTER_CUBIC))))
+            H = sum(p.size[1] + 14 for lab, p in ims) + 14
             sheet = Image.new("RGB", (W, H), "white"); dr = ImageDraw.Draw(sheet); y = 14
-            for row, pil in ims:
-                dr.text((10, y + pil.size[1] // 2 - 14), f"{row:02d}", fill=(200, 0, 0), font=font)
-                sheet.paste(pil, (80, y)); y += pil.size[1] + 14
+            for k, (lab, pil) in enumerate(ims):
+                dr.text((10 if lab != "w" else 30, y + pil.size[1] // 2 - 14), lab, fill=(200, 0, 0) if lab != "w" else (0, 90, 200), font=font)
+                sheet.paste(pil, (80, y)); y += pil.size[1] + (6 if k + 1 < len(ims) and ims[k + 1][0] == "w" else 14)
             sheet.save(f"{a.out}/sheets/p{page:03d}_rows{grp[0][0]:02d}-{grp[-1][0]:02d}.jpg", quality=90)
             n_sheets += 1
         n_rows += len(strips)
-    open(f"{a.out}/INSTRUCTIONS.md", "w", encoding="utf-8").write(instructions(len(ix), n_gal_words))
+    open(f"{a.out}/INSTRUCTIONS.md", "w", encoding="utf-8").write(instructions(len(ix), n_gal_words, bool(a.spread)))
     json.dump(key, open(a.out.rstrip("/") + "_key.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     n_words = sum(len(words(v["text"])) for v in key.values() if v["text"])
     print(f"{len(scans)} pages, {n_rows} rows (halves of {n_rows // 2} lines, {n_words} words), {n_sheets} sheets; gallery {len(ix)} spellings,"
@@ -229,6 +288,7 @@ if __name__ == "__main__":
     s = sub.add_parser("bank"); s.add_argument("--model", required=True); s.add_argument("--lines", required=True); s.add_argument("--scans", required=True); s.add_argument("--out", required=True)
     s = sub.add_parser("make"); s.add_argument("--check", required=True); s.add_argument("--scans", required=True); s.add_argument("--bank", required=True)
     s.add_argument("--out", required=True); s.add_argument("--per-sheet", type=int, default=5)
+    s.add_argument("--spread", metavar="MODEL", help="show every row a second time with its words cut apart (cuts from this recogniser's own reading)")
     s = sub.add_parser("score"); s.add_argument("key"); s.add_argument("answers"); s.add_argument("--baseline")
     s = sub.add_parser("baseline"); s.add_argument("--model", required=True); s.add_argument("--lm", required=True); s.add_argument("--key", required=True)
     s.add_argument("--out", required=True); s.add_argument("--sub", default="lines_z")

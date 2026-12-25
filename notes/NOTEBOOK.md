@@ -4236,3 +4236,33 @@ apart, next to the full row, with cuts fixed without the reference.
 50-65 % (from 40 %), words without in 13-25 % (from 13 %).  Under 50 % errors would mean crowding was the
 main obstacle; 70 % or more that it was not, and what is left is the hand, the short forms and the text.
 One run; whatever comes out is reported.
+
+## The other hand again: cutting the words apart does not help (05:27)
+
+One Opus reader (190k tokens, 62 tool calls, log clean).  Same lines, gallery, key and scorer as the run
+of 02:43; the only change is the second strip under each row with the words cut apart (458 pieces for 471
+words; cuts from the diary recogniser's own reading, checked on the first sheet before the run).
+
+| 471 words, punctuation and case ignored | word errors | right: spelling in the gallery (248) | not in the gallery (223) | outlines left open |
+|---|---|---|---|---|
+| rows as they are (02:43) | 348 = 73.9 % | 99 = 40 % | 30 = 13 % | 179 |
+| rows + the same ink cut into words | 378 = 80.3 % (p. 32: 85.5, p. 40: 74.3) | 83 = 33 % | 14 = 6 % | 191 |
+| diary recogniser with lexicon and language model | 146 = 31.0 % | 203 = 82 % | 130 = 58 % | |
+
+**The expectation (58-70 %) was wrong**, and by the rule written beforehand (70 % or more) word separation
+is not what this reader lacks.  Thirty errors more than the first run is inside what two runs of one
+condition have differed by (the gallery trial: +29 and -19), so "no gain", not "worse".  Two things limit
+the test: the reader reports that it used the second strip on the first sheet only (it "gave some help
+with word boundaries"; one outline cut in two, ink of neighbouring lines kept with the words), and it
+states less certainty than the first reader (46 of 50 rows under 50, against 37).  A reader that found
+the cut words useful would have gone on using them.
+
+What this leaves for the question of a general reader.  Even where the gallery holds the very spelling,
+the reader recognises the diary word in 33-40 % of cases (Bernays: 87-93 %, also from images reduced to
+the diary's resolution).  So neither a larger gallery (it raises only the share of such words) nor word
+cuts will carry this kind of reader to Faulhaber's hand; the outlines themselves, small, close and
+abbreviated, are not read from a handful of examples.  **Across notebooks of one hand the gallery reader
+transfers (1927: 26 % errors); across hands it does not; there the trained recogniser is the only reader
+that works (31 % with 49,000 lines of the hand), and what transfers between hands is its pre-training**
+(the diary pre-training was the largest single gain for Bernays, 24 Dec 16:52).  The other worker's
+control is answered; `scripts/eye_fh.py make --spread MODEL` builds it.
