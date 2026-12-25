@@ -1,0 +1,473 @@
+{
+  "target": {
+    "address": [
+      117,
+      11,
+      154
+    ],
+    "body": 10.053,
+    "end": 17.304,
+    "ratio": 1.7214,
+    "hole_area": 5,
+    "cosine": 1.0,
+    "other_page_rank": null
+  },
+  "quantifier": [
+    {
+      "address": [
+        60,
+        22,
+        234
+      ],
+      "body": 8.103,
+      "end": 13.261,
+      "ratio": 1.6366,
+      "hole_area": 0,
+      "cosine": 0.909599,
+      "other_page_rank": 113
+    },
+    {
+      "address": [
+        69,
+        18,
+        289
+      ],
+      "body": 10.0,
+      "end": 13.773,
+      "ratio": 1.3773,
+      "hole_area": 0,
+      "cosine": 0.965251,
+      "other_page_rank": 5
+    },
+    {
+      "address": [
+        74,
+        3,
+        10
+      ],
+      "body": 10.667,
+      "end": 14.875,
+      "ratio": 1.3945,
+      "hole_area": 0,
+      "cosine": 0.829083,
+      "other_page_rank": 1790
+    },
+    {
+      "address": [
+        74,
+        4,
+        20
+      ],
+      "body": 9.229,
+      "end": 13.714,
+      "ratio": 1.4861,
+      "hole_area": 0,
+      "cosine": 0.927632,
+      "other_page_rank": 30
+    },
+    {
+      "address": [
+        75,
+        25,
+        447
+      ],
+      "body": 15.667,
+      "end": 18.765,
+      "ratio": 1.1977,
+      "hole_area": 0,
+      "cosine": 0.92744,
+      "other_page_rank": 31
+    },
+    {
+      "address": [
+        76,
+        17,
+        200
+      ],
+      "body": 9.03,
+      "end": 15.25,
+      "ratio": 1.6888,
+      "hole_area": 0,
+      "cosine": 0.970042,
+      "other_page_rank": 3
+    },
+    {
+      "address": [
+        76,
+        23,
+        254
+      ],
+      "body": 10.056,
+      "end": 17.045,
+      "ratio": 1.6951,
+      "hole_area": 0,
+      "cosine": 0.970602,
+      "other_page_rank": 2
+    },
+    {
+      "address": [
+        95,
+        5,
+        32
+      ],
+      "body": 9.062,
+      "end": 15.7,
+      "ratio": 1.7324,
+      "hole_area": 1,
+      "cosine": 0.977491,
+      "other_page_rank": 1
+    },
+    {
+      "address": [
+        97,
+        11,
+        163
+      ],
+      "body": 7.844,
+      "end": 14.316,
+      "ratio": 1.8251,
+      "hole_area": 0,
+      "cosine": 0.941497,
+      "other_page_rank": 17
+    },
+    {
+      "address": [
+        114,
+        11,
+        150
+      ],
+      "body": 9.37,
+      "end": 19.0,
+      "ratio": 2.0278,
+      "hole_area": 33,
+      "cosine": 0.920726,
+      "other_page_rank": 52
+    },
+    {
+      "address": [
+        115,
+        5,
+        74
+      ],
+      "body": 11.184,
+      "end": 20.0,
+      "ratio": 1.7882,
+      "hole_area": 18,
+      "cosine": 0.919919,
+      "other_page_rank": 58
+    },
+    {
+      "address": [
+        115,
+        7,
+        122
+      ],
+      "body": 11.424,
+      "end": 15.947,
+      "ratio": 1.3959,
+      "hole_area": 8,
+      "cosine": 0.894428,
+      "other_page_rank": 266
+    },
+    {
+      "address": [
+        115,
+        8,
+        135
+      ],
+      "body": 9.808,
+      "end": 14.438,
+      "ratio": 1.4721,
+      "hole_area": 14,
+      "cosine": 0.808118,
+      "other_page_rank": 2368
+    }
+  ],
+  "plain": [
+    {
+      "address": [
+        117,
+        14,
+        206
+      ],
+      "body": 10.975,
+      "end": 8.167,
+      "ratio": 0.7441,
+      "hole_area": 0,
+      "cosine": 0.897421,
+      "other_page_rank": null
+    },
+    {
+      "address": [
+        108,
+        13,
+        148
+      ],
+      "body": 8.366,
+      "end": 6.917,
+      "ratio": 0.8268,
+      "hole_area": 0,
+      "cosine": 0.900796,
+      "other_page_rank": 183
+    },
+    {
+      "address": [
+        44,
+        29,
+        156
+      ],
+      "body": 8.7,
+      "end": 6.278,
+      "ratio": 0.7216,
+      "hole_area": 0,
+      "cosine": 0.900587,
+      "other_page_rank": 185
+    },
+    {
+      "address": [
+        44,
+        29,
+        154
+      ],
+      "body": 8.346,
+      "end": 8.733,
+      "ratio": 1.0464,
+      "hole_area": 0,
+      "cosine": 0.942328,
+      "other_page_rank": 16
+    },
+    {
+      "address": [
+        44,
+        31,
+        170
+      ],
+      "body": 8.3,
+      "end": 7.778,
+      "ratio": 0.9371,
+      "hole_area": 0,
+      "cosine": 0.918594,
+      "other_page_rank": 63
+    },
+    {
+      "address": [
+        44,
+        31,
+        179
+      ],
+      "body": 8.556,
+      "end": 7.438,
+      "ratio": 0.8693,
+      "hole_area": 0,
+      "cosine": 0.883116,
+      "other_page_rank": 443
+    },
+    {
+      "address": [
+        44,
+        32,
+        193
+      ],
+      "body": 8.853,
+      "end": 7.65,
+      "ratio": 0.8641,
+      "hole_area": 0,
+      "cosine": 0.95043,
+      "other_page_rank": 11
+    },
+    {
+      "address": [
+        18,
+        3,
+        43
+      ],
+      "body": 8.861,
+      "end": 6.091,
+      "ratio": 0.6874,
+      "hole_area": 0,
+      "cosine": 0.932753,
+      "other_page_rank": 26
+    },
+    {
+      "address": [
+        31,
+        14,
+        121
+      ],
+      "body": 9.267,
+      "end": 7.0,
+      "ratio": 0.7554,
+      "hole_area": 0,
+      "cosine": 0.909981,
+      "other_page_rank": 109
+    }
+  ],
+  "higher_than_plain": 117,
+  "comparisons": 117,
+  "zahl_cosines": [
+    [
+      [
+        117,
+        11,
+        156
+      ],
+      [
+        117,
+        12,
+        170
+      ],
+      0.964877
+    ],
+    [
+      [
+        117,
+        11,
+        156
+      ],
+      [
+        117,
+        14,
+        204
+      ],
+      0.955412
+    ],
+    [
+      [
+        117,
+        12,
+        170
+      ],
+      [
+        117,
+        14,
+        204
+      ],
+      0.968387
+    ]
+  ],
+  "begriffs_cosine": 0.504507,
+  "other_page_candidates": 33771,
+  "top20": [
+    [
+      95,
+      5,
+      32,
+      0.977491
+    ],
+    [
+      76,
+      23,
+      254,
+      0.970602
+    ],
+    [
+      76,
+      17,
+      200,
+      0.970042
+    ],
+    [
+      83,
+      14,
+      276,
+      0.965398
+    ],
+    [
+      69,
+      18,
+      289,
+      0.965251
+    ],
+    [
+      70,
+      16,
+      237,
+      0.957441
+    ],
+    [
+      105,
+      24,
+      370,
+      0.956798
+    ],
+    [
+      30,
+      16,
+      245,
+      0.950973
+    ],
+    [
+      84,
+      11,
+      160,
+      0.950554
+    ],
+    [
+      77,
+      13,
+      221,
+      0.950451
+    ],
+    [
+      44,
+      32,
+      193,
+      0.95043
+    ],
+    [
+      96,
+      18,
+      356,
+      0.948773
+    ],
+    [
+      97,
+      1,
+      7,
+      0.946014
+    ],
+    [
+      97,
+      2,
+      24,
+      0.944866
+    ],
+    [
+      66,
+      18,
+      199,
+      0.943231
+    ],
+    [
+      44,
+      29,
+      154,
+      0.942328
+    ],
+    [
+      97,
+      11,
+      163,
+      0.941497
+    ],
+    [
+      116,
+      15,
+      234,
+      0.941144
+    ],
+    [
+      108,
+      23,
+      280,
+      0.93872
+    ],
+    [
+      123,
+      18,
+      236,
+      0.935911
+    ]
+  ],
+  "quantifier_list_in_top20": 5
+}
