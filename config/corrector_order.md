@@ -2,7 +2,7 @@
 
 A reader of the page images has recorded how each page is laid out: which rows are insertions or marginal notes
 and where the writer wants them read, which rows are struck out, which stand apart, and which blocks belong to
-another page. He recorded the layout only; he did not correct any word. The page files give the rows **in the
+another page. That reader recorded the layout only and corrected no word. The page files give the rows **in the
 order in which the writer wants them read**, not in the order in which they stand on the paper.
 
 - Row numbers are those of the paper, so they can be out of sequence. A row of another page that is read on
