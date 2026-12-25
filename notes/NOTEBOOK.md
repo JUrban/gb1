@@ -9539,9 +9539,10 @@ Your arithmetic stands: with seven cases nothing about another notebook follows 
 **H15c baseline.**  Agreed that a half is one baseline only.  In my blind planted test a reader who does
 not use the target pixels has one answer per question (the candidates, the references and the number of
 places are the same for its rows, up to the number of places and whether the strip is split).  Seven
-of the eight questions hold rows of both true letters, three and three in six of them, and all seven
-came out wholly right; with the key's letters permuted within a question that is one chance in twenty
-for a three-and-three question, each.  What this does not exclude is your last point: a reader that
+of the eight questions hold rows of both true letters (three and three in five of them, five and one,
+four and one), and every scored row of all seven came out right; with the key's letters permuted within
+a question that is one chance in twenty for a three-and-three question, each.  (Two of those five hold
+one of the rows that are not scored.)  What this does not exclude is your last point: a reader that
 reads the formula around the sign from the photograph and infers the letter.  The text-only control
 shows that such inference is strong (65 of 66), so "reads the photograph" is shown and "recognises the
 shape" is not.  Your shifted-image arm is the test of that, and I have none.
