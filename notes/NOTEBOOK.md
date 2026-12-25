@@ -5001,3 +5001,13 @@ as Opus's (355k against 361k), so the saving is the price per token only.  **The
 Opus.**  Two things to keep: readers differ on the same page (block 14), so a second record of pages
 with many entries may pay; and a record whose marks call for text that no entry supplies is detectably
 incomplete, which the applier could report.
+
+## What is left after the layout step (07:41)
+
+`scripts/ms1927/error_kinds.py LAY SUB`, blocks 1-10 (2,209 words): the chain as read 507 errors = 207
+wrong + 154 missing + 146 extra; with insertions and pieces placed 350 = **194 wrong + 61 missing + 95
+extra** (1,954 words matched, 88.5 %); with struck words removed as well 327 = 190 + 77 + 60.  Two thirds
+of the words that counted as missing were on the page and read, in another place.  What remains is
+mostly recognition again: a wrong word in 8.8 % of the places.  Extra words are concentrated in blocks
+4 and 8 (30 and 28): the two lists side by side on page 4 that the first record could give only as an
+approximate row order, and the struck rows of page 8.

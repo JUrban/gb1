@@ -62,6 +62,8 @@ def main():
             for l in json.load(open(f))["lines"]:
                 ws = words(row_text(l))
                 hyp += ws; where += [(n, l["line"], len(ws))] * len(ws)
+        if not hyp:                                               # a block whose pages have no reading in this folder
+            continue
         ops, e = trace(r, hyp)
         c = collections.Counter(o[0] for o in ops)
         first = min(o[2] for o in ops if o[2] is not None); last = max(o[2] for o in ops if o[2] is not None)
