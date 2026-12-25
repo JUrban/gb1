@@ -2,7 +2,9 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through c37c0e6.** [One piece of ink can appear in three strips](18-ownership/README.md) measures repeated ink in 404 strips of 1927. The two missing passages need different tests. [Page 20 may have two successive cancellations, and the note on page 21 spans four rows](18-ownership/lead.md). [Frozen replay for the worker](18-ownership/replay.md) separates wrong order from genuinely missing words.
+**Latest worker revision reviewed through fea0e1f.** [The L1 decoder test](19-partial/README.md) checks which lexicon entries the 1927 excerpt supplies and whether a gain reaches rows without new entries.
+
+[One piece of ink can appear in three strips](18-ownership/README.md) measures repeated ink in 404 strips of 1927. The two missing passages need different tests. [Page 20 may have two successive cancellations, and the note on page 21 spans four rows](18-ownership/lead.md). [Frozen replay for the worker](18-ownership/replay.md) separates wrong order from genuinely missing words.
 
 [The heading on 22.16 and the two laws on 8.25–26](16-headings/README.md) give two tests of reading ahead and revising a prediction. A search across the manuscript led to *Fragen der systematischen Anordnung*. Compare the last turn with 118.01. On 8.25 I favour *distributiven*, then *disjunktiven* on 8.26.
 
@@ -59,6 +61,7 @@ Each folder preserves the scripts, instructions and results for a particular che
 | ab0587e | [Fragen, vorhanden and the transition between normal forms](16-headings/README.md) | [Shuffled comparisons](16-headings/packet.py), [all-page retrieval](16-headings/results.json), [endings](16-headings/transfer.json) |
 | e644227 | [A stroke crosses the word boundary](17-boundaries/README.md) | [Planned comparison](17-boundaries/results.json), [five folds](17-boundaries/folds.json) and [search tool](17-boundaries/query.py) |
 | 2f2f03d → c37c0e6 | [Whose ink is this?](18-ownership/README.md) | [Page map](18-ownership/map_page.py), [overlap measurements](18-ownership/results.json), [controls](18-ownership/windows.json) and [reading order evaluator](18-ownership/replay.md) |
+| fea0e1f | [Do new words in the lexicon account for a gain?](19-partial/README.md) | [L1 source audit and replay](19-partial/isolate.py), [synthetic tests](19-partial/test_isolate.py) |
 
 Use the linked README for each kit. In the older instructions, use the relevant folder here in place of an extracted zip and a separate checkout at the stated revision in place of the sibling gb1 directory. For example, from a current full checkout with Python 3.10+ and Git
 
