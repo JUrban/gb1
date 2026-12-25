@@ -6896,3 +6896,53 @@ is the thrown-away passages again, not the marks.)
    in the good direction and must be checked against item 1 before it is believed.
 4. The blind blocks are now looked at in aggregate (marks per word, no word read by me).  They stay
    unread by me, but they are no longer untouched: the cut measure was designed on them.
+
+## The cut is in the scorer; the earlier figures looked at again (14:35; free: no reader, no GPU)
+
+Pulled after the last stage (the other worker's seven commits of 13:55 to 14:17: a local reader trial in
+`advice/adviser/44-local-qwen`, a `local` command in `pipeline.py`; nothing in the stages N79 had
+already run).  Their coordination note asks of this run: keep the physical page names of the leaves,
+publish the mapping to the writer's numbers, separate lacking, extra and substituted words, split the
+blocks by recovered leaf and original page, name the four blocks already used for recogniser work, and
+"a check on reader activity measures coverage; it cannot certify a word error rate".  All taken; the
+last one is what this run showed from the other side (every activity figure was as expected and the
+score was not).
+
+**Code.**  `scripts/score1927.py --cuts K [--gap G]` (function `pieces`), `confidence.judged(...,
+cuts=, gap=)` and `confidence.py --cuts --gap --map`; default K = 0, so every earlier figure is
+reproduced unchanged.  Four tests: without a cut the measure is the one-window measure, a cut more
+never costs and the pieces tile the block; a block of two passages is found as two pieces with no
+error; a stretch shorter than the gap inside a passage (struck text the reading kept) is still
+charged; no word between two pieces is judged.  101 of 101 tests pass.  The repository's scorer gives
+the scratch diagnostic's figures on the nine blocks (246 without a cut, 85 with one).
+
+**The earlier figures with it** (layout record applied, struck text kept; G = 15):
+
+| | one window (published) | one cut | two cuts | three |
+|---|---|---|---|---|
+| blocks 1-10 (development; LAY) | 348 of 2,207 = 15.8 % | 329 = 14.9 % | 323 = 14.6 % | 323 |
+| six later blocks 12-21 (C10_TL2) | 266 of 1,110 = 24.0 % | 222 = 20.0 % | 201 = 18.1 % | 193 = 17.4 % |
+| nine blocks 73-105 (N79) | 246 of 711 = 34.6 % | 85 = 12.0 % | 84 = 11.8 % | 84 |
+
+So the earlier figures were not wrong in the way the new one is.  On the prose pages a cut frees a
+stretch of the reading that stands inside one passage and has no counterpart in the transcription
+(15 words or more: a struck passage that the reading kept, a marginal note): that was charged as extra
+words, on purpose ("errs against the reading"), and each further cut frees another such stretch, 4 to
+6 points in all on the later blocks.  On the formula pages one cut removes 161 errors and a second
+removes one: there it is not ink the editors left out inside a passage, it is two passages.  The cut
+measure cannot tell the two cases apart, so it is a second measure, not a replacement: **one window =
+everything inside the block counts, also ink the editors left out; with cuts = long stretches without
+a counterpart are not counted**.  Both go into the report, named.
+
+**The nine blocks, split as the other worker asked** (one cut):
+* on recovered leaves (73 first passage, 81, 84, 101, 105): 38 of 289 = 13.1 %; on pages of the first
+  page finder (73 second passage, 78, 90, 91, 104): 47 of 422 = 11.1 %;
+* the four blocks that had been used to compare recognisers at first reading (78, 90, 91, 104): 29 of
+  308 = 9.4 %; the five never used for anything: 56 of 403 = 13.9 %;
+* of the 85 errors: 52 words in the place of another, 12 extra, 21 lacking.
+
+**For the published estimate.**  Blocks the chain was not developed on, with up to two cuts: 84 of 711
+(formula pages) and 201 of 1,110 (pages 12-21), together 285 of 1,821 = 15.7 %; one window: 512 of
+1,821 = 28.1 %.  The page note will say: about one word in six wrong on transcribed passages (12 to
+18 %), and that ink the editors left out (struck passages, notes in the margin) is in the reading
+besides and is not counted in that figure.

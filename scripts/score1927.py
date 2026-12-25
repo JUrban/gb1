@@ -2,6 +2,7 @@
 """Score a pipeline run on photographs against a transcription that is given by page block, not by row.
 
     scripts/score1927.py OUT [--sub readings|readings_corrected] [--map data/ms1927/mapping.json] [--min-words 30]
+                         [--cuts K [--gap G]]
     scripts/score1927.py --control OUT_OF_1929_30_RUN     the same measure on pages whose rows are known
 
 Measure.  The words of a reference block (lower case, punctuation removed, formula marks and tokens without a
@@ -15,7 +16,16 @@ against the reading).
 Which pages a block can stand on: `mapping.json` gives for each photographed page (name in OUT/pages.json) its
 manuscript page number or null; a block with page number N is searched in the pages numbered N up to (not
 including) the number of the next block.  The mapping is made from the order of the photographs and the page
-numbers on the sheets and is fixed before anything is scored."""
+numbers on the sheets and is fixed before anything is scored.
+
+Blocks that are excerpts (`--cuts K`).  The one-window measure takes a block for one unbroken passage.  On the
+formula pages of the notebook the editors transcribed the prose and left out what stands between (rows of
+formulas, in one case three pages), and the file gives the passages as one block; the one window then has to throw
+a passage away whole (25 December: 246 errors in nine blocks, of which 161 were passages the reading had).  With
+`--cuts K` a block may be cut in up to K places; each piece is searched as its own window, the pieces in order,
+and the words of the reading between two pieces are free if at least `--gap` words (default 15) are skipped.  A
+shorter stretch cannot be skipped and counts as extra words, as before, so struck text or an insertion inside a
+passage is still charged.  K = 0 is the measure above.  Figures made with cuts must say so."""
 import argparse, json, os, re, sys
 
 ROOT = "/project"
@@ -44,6 +54,52 @@ def infix(ref, hyp):
         prev = cur
     e = min(prev)
     return e, prev.index(e)
+
+
+def pieces(ref, hyp, cuts=0, gap=15):
+    """(errors, pieces) of the best way to find ref in hyp as up to cuts + 1 windows in order.
+    pieces = [(ref_from, ref_to, hyp_from, hyp_to, errors)]: ref[ref_from:ref_to] was matched in
+    hyp[hyp_from:hyp_to].  Between two pieces at least `gap` words of hyp are skipped, at no cost.
+    With cuts = 0 the errors are those of `infix`."""
+    INF = 10 ** 9
+    n, m = len(ref), len(hyp)
+    D = [[[0] * (m + 1)] if k == 0 else [[INF] * (m + 1)] for k in range(cuts + 1)]      # D[k][i][j], k cuts used
+    B = [[[None] * (m + 1)] for _ in range(cuts + 1)]
+    for i in range(1, n + 1):
+        for k in range(cuts + 1):
+            pd, cd, cb = D[k][i - 1], [INF] * (m + 1), [None] * (m + 1)
+            cd[0], cb[0] = min(pd[0] + 1, INF), ("-", k, 0)
+            for j in range(1, m + 1):
+                a, b = pd[j - 1] + (ref[i - 1] != hyp[j - 1]), pd[j] + 1
+                cd[j], cb[j] = (a, ("s", k, j - 1)) if a <= b else (b, ("-", k, j))
+            D[k].append(cd); B[k].append(cb)
+        for k in range(cuts + 1):
+            cd, cb = D[k][i], B[k][i]
+            if k > 0 and i < n:                                  # a cut after reference word i: go on `gap` or more words later
+                low, best, arg = D[k - 1][i], INF, None
+                for j in range(gap, m + 1):
+                    if low[j - gap] < best:
+                        best, arg = low[j - gap], j - gap
+                    if best < cd[j]:
+                        cd[j], cb[j] = best, ("J", k - 1, arg)
+            for j in range(1, m + 1):                            # extra words of the reading
+                if cd[j - 1] + 1 < cd[j]:
+                    cd[j], cb[j] = cd[j - 1] + 1, ("+", k, j - 1)
+    e, k, j = min((D[k][n][j], k, j) for k in range(cuts + 1) for j in range(m + 1))
+    i, out, end_i, end_j, at_end = n, [], n, j, e
+    while i > 0:
+        op, k2, j2 = B[k][i][j]
+        if op == "J":
+            out.append((i, end_i, j, end_j, at_end - D[k][i][j]))
+            end_i, end_j, at_end, k, j = i, j2, D[k2][i][j2], k2, j2
+        elif op == "s":
+            i, j = i - 1, j2
+        elif op == "-":
+            i -= 1
+        else:
+            j = j2
+    out.append((0, end_i, j, end_j, at_end))
+    return e, out[::-1]
 
 
 def not_found(ref, hyp):
@@ -104,6 +160,8 @@ def main():
     ap.add_argument("out"); ap.add_argument("--sub", default="readings"); ap.add_argument("--map", default=f"{ROOT}/annotations/ms1927/mapping.json")
     ap.add_argument("--min-words", type=int, default=30); ap.add_argument("--control", action="store_true")
     ap.add_argument("--blocks", help="only these block numbers, e.g. 1-10"); ap.add_argument("--json")
+    ap.add_argument("--cuts", type=int, default=0, help="a block may be cut in up to this many places (blocks that are excerpts); 0 = one window")
+    ap.add_argument("--gap", type=int, default=15, help="with --cuts: the fewest words of the reading that may be skipped between two pieces")
     a = ap.parse_args()
     if a.control:
         return control(a.out)
@@ -126,17 +184,23 @@ def main():
             (miss if w is None else hyp).extend([n] if w is None else w)
         own = any(mapping.get(n) == b["page"] for n in pages)        # the page that carries the block's number was found
         counted = len(r) >= a.min_words and own and not miss and (keep is None or b["page"] in keep)
-        e = infix(r, hyp)[0] if (own and not miss) else None
+        e, cut = (infix(r, hyp)[0], None) if (own and not miss) else (None, None)
+        if e is not None and a.cuts:
+            e, cut = pieces(r, hyp, a.cuts, a.gap)
         nf = not_found(r, hyp) if e is not None else None
         rows.append(dict(block=b["page"], words=len(r), pages=pages, hyp_words=len(hyp), errors=e, not_found=nf, counted=bool(counted)))
+        if cut:
+            rows[-1]["pieces"] = [dict(ref=[i0 + 1, i1], reading=[j0, j1 - 1], errors=pe) for i0, i1, j0, j1, pe in cut]
         if counted:
             E += e; N += len(r); M += nf
         print(f"  block {b['page']:3d}: {len(r):3d} words; pages {','.join(pages) or '-':40s} reading {len(hyp):4d} words; errors "
-              + (f"{e:3d} = {100 * e / max(len(r), 1):5.1f} %; not found {nf:3d} = {100 * nf / max(len(r), 1):5.1f} %" if e is not None else "  -") + ("" if counted else "   (not counted)"))
+              + (f"{e:3d} = {100 * e / max(len(r), 1):5.1f} %; not found {nf:3d} = {100 * nf / max(len(r), 1):5.1f} %" if e is not None else "  -") + ("" if counted else "   (not counted)")
+              + (f"   pieces: " + ", ".join(f"words {i0 + 1}-{i1} ({pe} errors)" for i0, i1, _, _, pe in cut) if cut and len(cut) > 1 else ""))
     print(f"{a.sub}: {sum(x['counted'] for x in rows)} blocks counted, {N} reference words, {E} errors = {100 * E / max(N, 1):.1f} %; "
-          f"reference words not found {M} = {100 * M / max(N, 1):.1f} %")
+          f"reference words not found {M} = {100 * M / max(N, 1):.1f} %"
+          + (f"   [blocks cut in up to {a.cuts} places, gap {a.gap}]" if a.cuts else ""))
     if a.json:
-        json.dump(dict(sub=a.sub, blocks=rows, words=N, errors=E, not_found=M), open(a.json, "w"), indent=1)
+        json.dump(dict(sub=a.sub, blocks=rows, words=N, errors=E, not_found=M, cuts=a.cuts, gap=a.gap), open(a.json, "w"), indent=1)
 
 
 if __name__ == "__main__":

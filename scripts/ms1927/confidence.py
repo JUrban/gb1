@@ -123,8 +123,10 @@ def path_of(ref, hyp):
     return e, j, end, [verdict[k] for k in range(j, end)], missing
 
 
-def judged(run: str, sub: str, blocks: str, cal, mapping_path=None, min_words=30):
-    """Judged words of the counted blocks: dict(words=[(p or None, right)], ref, errors, missing, blocks)."""
+def judged(run: str, sub: str, blocks: str, cal, mapping_path=None, min_words=30, cuts=0, gap=15):
+    """Judged words of the counted blocks: dict(words=[(p or None, right)], ref, errors, missing, blocks).
+    With cuts > 0 a block may be cut into pieces that are searched one by one (score1927.pieces: blocks that
+    are excerpts); the words of the reading between two pieces are not judged."""
     ref = json.load(open(f"{HERE}/data/ms1927/reference.json", encoding="utf-8"))
     import score1927
     mapping = json.load(open(mapping_path or f"{HERE}/annotations/ms1927/mapping.json"))
@@ -145,12 +147,18 @@ def judged(run: str, sub: str, blocks: str, cal, mapping_path=None, min_words=30
         if len(r) < min_words or not own or any(g is None for g in got):
             continue
         hyp = [x for g in got for x in g]
-        e, s, t, verdict, missing = path_of(r, [w for w, _, _ in hyp])
-        ws = [(hyp[s + i][1], v) for i, v in enumerate(verdict)]
+        hw = [w for w, _, _ in hyp]
+        cut = score1927.pieces(r, hw, cuts, gap)[1] if cuts else [(0, len(r), 0, len(hw), None)]
+        e, missing, ws, where = 0, 0, [], []
+        for i0, i1, j0, j1, _ in cut:                           # one window: the whole block against all its pages
+            pe, s, t, verdict, pm = path_of(r[i0:i1], hw[j0:j1])
+            ws += [(hyp[j0 + s + i][1], v) for i, v in enumerate(verdict)]
+            where += [hyp[j0 + s + i][2] for i in range(len(verdict))]
+            e, missing = e + pe, missing + pm
         res["words"] += ws
-        res["where"] += [hyp[s + i][2] for i in range(len(verdict))]
+        res["where"] += where
         res["ref"] += len(r); res["errors"] += e; res["missing"] += missing; res["blocks"] += 1
-        res["per_block"].append(dict(block=b["page"], ref=len(r), errors=e, judged=len(ws), right=sum(bool(v) for _, v in ws),
+        res["per_block"].append(dict(block=b["page"], ref=len(r), errors=e, judged=len(ws), right=sum(bool(v) for _, v in ws), pieces=len(cut),
                                      extra=sum(v is EXTRA for _, v in ws), missing=missing,
                                      mean_p=sum(p for p, _ in ws if p is not None) / max(1, sum(p is not None for p, _ in ws))))
     return res
@@ -212,16 +220,19 @@ def main():
     ap.add_argument("--test", nargs=3, metavar=("RUN", "SUB", "BLOCKS"), action="append", default=[])
     ap.add_argument("--apply", nargs=3, metavar=("RUN", "SUB", "PAGES"), action="append", default=[])
     ap.add_argument("--json")
+    ap.add_argument("--map", help="page mapping (default annotations/ms1927/mapping.json)")
+    ap.add_argument("--cuts", type=int, default=0, help="blocks that are excerpts: cut a block in up to this many places (scripts/score1927.py)")
+    ap.add_argument("--gap", type=int, default=15)
     a = ap.parse_args()
     from edition import machine
     import pipeline
     cal = machine.calibration(pipeline.defaults()["calibration"])
     if cal.get("missing"):
         raise SystemExit("no calibration file")
-    out = {}
+    out = dict(cuts=a.cuts, gap=a.gap)
 
     def take(spec, label):
-        res = judged(spec[0], spec[1], spec[2], cal)
+        res = judged(spec[0], spec[1], spec[2], cal, mapping_path=a.map, cuts=a.cuts, gap=a.gap)
         unmarked = [v for p, v in res["words"] if p is None]
         pairs = [(p, v) for p, v in res["words"] if p is not None]
         print(f"\n== {label}: {spec[0]} {spec[1]} blocks {spec[2]}: {res['blocks']} blocks, {res['ref']} reference words, "
