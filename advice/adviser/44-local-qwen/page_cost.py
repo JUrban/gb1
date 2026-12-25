@@ -38,7 +38,7 @@ def costs(rows):
                 per_row=separate, per_block=block, per_page=whole)
 
 
-def report(run):
+def readings(run):
     with tarfile.open(score.ARCHIVE) as ar:
         refs, images, expected, _ = score.archived_scores(ar)
         score.check_archive(ar, refs, images, expected)
@@ -53,6 +53,11 @@ def report(run):
         raw = {k: answers.get(k, {}).get("strict", row["first"]) for k, row in refs.items()}
         variants["q4-"+arm] = raw
         variants["q4-"+arm+"_spacing"] = {k: restore_spacing(refs[k]["first"], v) for k, v in raw.items()}
+    return refs, variants
+
+
+def report(run):
+    refs, variants = readings(run)
     output = {}
     for label, candidates in variants.items():
         by_page = {}

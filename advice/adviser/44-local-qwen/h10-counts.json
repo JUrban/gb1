@@ -1,0 +1,272 @@
+{
+  "pages": {
+    "30": {
+      "rows": 14,
+      "tokens": 117,
+      "words": 97,
+      "key_order_distance": 0
+    },
+    "53": {
+      "rows": 19,
+      "tokens": 81,
+      "words": 70,
+      "key_order_distance": 10
+    },
+    "89": {
+      "rows": 14,
+      "tokens": 132,
+      "words": 117,
+      "key_order_distance": 0
+    },
+    "118": {
+      "rows": 14,
+      "tokens": 90,
+      "words": 77,
+      "key_order_distance": 0
+    }
+  },
+  "versions": {
+    "a1-dev": {
+      "physical": 48,
+      "ordered": 52,
+      "by_page": {
+        "30": {
+          "physical": 14,
+          "ordered": 14
+        },
+        "53": {
+          "physical": 14,
+          "ordered": 18
+        },
+        "89": {
+          "physical": 10,
+          "ordered": 10
+        },
+        "118": {
+          "physical": 10,
+          "ordered": 10
+        }
+      }
+    },
+    "archive_text_strict": {
+      "physical": 30,
+      "ordered": 36,
+      "by_page": {
+        "30": {
+          "physical": 11,
+          "ordered": 11
+        },
+        "53": {
+          "physical": 11,
+          "ordered": 17
+        },
+        "89": {
+          "physical": 5,
+          "ordered": 5
+        },
+        "118": {
+          "physical": 3,
+          "ordered": 3
+        }
+      }
+    },
+    "archive_text_best": {
+      "physical": 29,
+      "ordered": 35,
+      "by_page": {
+        "30": {
+          "physical": 11,
+          "ordered": 11
+        },
+        "53": {
+          "physical": 11,
+          "ordered": 17
+        },
+        "89": {
+          "physical": 4,
+          "ordered": 4
+        },
+        "118": {
+          "physical": 3,
+          "ordered": 3
+        }
+      }
+    },
+    "archive_look_strict": {
+      "physical": 24,
+      "ordered": 32,
+      "by_page": {
+        "30": {
+          "physical": 9,
+          "ordered": 9
+        },
+        "53": {
+          "physical": 9,
+          "ordered": 17
+        },
+        "89": {
+          "physical": 3,
+          "ordered": 3
+        },
+        "118": {
+          "physical": 3,
+          "ordered": 3
+        }
+      }
+    },
+    "archive_look_best": {
+      "physical": 24,
+      "ordered": 32,
+      "by_page": {
+        "30": {
+          "physical": 9,
+          "ordered": 9
+        },
+        "53": {
+          "physical": 9,
+          "ordered": 17
+        },
+        "89": {
+          "physical": 3,
+          "ordered": 3
+        },
+        "118": {
+          "physical": 3,
+          "ordered": 3
+        }
+      }
+    },
+    "q4-page": {
+      "physical": 43,
+      "ordered": 46,
+      "by_page": {
+        "30": {
+          "physical": 14,
+          "ordered": 14
+        },
+        "53": {
+          "physical": 16,
+          "ordered": 19
+        },
+        "89": {
+          "physical": 5,
+          "ordered": 5
+        },
+        "118": {
+          "physical": 8,
+          "ordered": 8
+        }
+      }
+    },
+    "q4-page_spacing": {
+      "physical": 43,
+      "ordered": 46,
+      "by_page": {
+        "30": {
+          "physical": 14,
+          "ordered": 14
+        },
+        "53": {
+          "physical": 16,
+          "ordered": 19
+        },
+        "89": {
+          "physical": 5,
+          "ordered": 5
+        },
+        "118": {
+          "physical": 8,
+          "ordered": 8
+        }
+      }
+    },
+    "q4-b512": {
+      "physical": 44,
+      "ordered": 48,
+      "by_page": {
+        "30": {
+          "physical": 13,
+          "ordered": 13
+        },
+        "53": {
+          "physical": 15,
+          "ordered": 19
+        },
+        "89": {
+          "physical": 8,
+          "ordered": 8
+        },
+        "118": {
+          "physical": 8,
+          "ordered": 8
+        }
+      }
+    },
+    "q4-b512_spacing": {
+      "physical": 44,
+      "ordered": 48,
+      "by_page": {
+        "30": {
+          "physical": 13,
+          "ordered": 13
+        },
+        "53": {
+          "physical": 15,
+          "ordered": 19
+        },
+        "89": {
+          "physical": 8,
+          "ordered": 8
+        },
+        "118": {
+          "physical": 8,
+          "ordered": 8
+        }
+      }
+    },
+    "q4-b2048": {
+      "physical": 40,
+      "ordered": 45,
+      "by_page": {
+        "30": {
+          "physical": 13,
+          "ordered": 13
+        },
+        "53": {
+          "physical": 14,
+          "ordered": 19
+        },
+        "89": {
+          "physical": 6,
+          "ordered": 6
+        },
+        "118": {
+          "physical": 7,
+          "ordered": 7
+        }
+      }
+    },
+    "q4-b2048_spacing": {
+      "physical": 40,
+      "ordered": 45,
+      "by_page": {
+        "30": {
+          "physical": 13,
+          "ordered": 13
+        },
+        "53": {
+          "physical": 14,
+          "ordered": 19
+        },
+        "89": {
+          "physical": 6,
+          "ordered": 6
+        },
+        "118": {
+          "physical": 7,
+          "ordered": 7
+        }
+      }
+    }
+  }
+}

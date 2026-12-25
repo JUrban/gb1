@@ -51,3 +51,52 @@ D=advice/adviser/44-local-qwen
 (cd "$D" && python -B -m unittest -q test_page_cost)
 python -B "$D/page_cost.py" --pilot "$RUN" | diff -u "$D/page-counts.json" -
 ```
+
+## H10 now has a word-only denominator and a different order
+
+Alice's [reported H10 results](https://github.com/JUrban/gb1/commit/400d689)
+use 361 words on these four development pages. The [new calculation](h10_cost.py)
+recovers that count on the same 61 archived rows. It uses
+`score1927.words` for word filtering. The four counts are 97, 70,
+117 and 77. Then change **only the reference order**, leaving the
+outputs untouched. [All counts](h10-counts.json).
+
+| Frozen reading | All 420 tokens | 361 words, physical key | 361 words, transcription key |
+|---|---:|---:|---:|
+| A1 original | 76 | 48 | 52 |
+| Archived text, strict | 52 | 30 | 36 |
+| Archived text, best | 50 | 29 | 35 |
+| Archived image, strict and best | 43 | 24 | 32 |
+| Qwen page, raw | 76 | 43 | 46 |
+| Qwen page, spacing restored | 70 | 43 | 46 |
+| Qwen 512, raw and restored | 70 | 44 | 48 |
+| Qwen 2048, raw and restored | 66 | 40 | **45** |
+
+The Qwen 2048 result is 45/361 (12.5%) in transcription order,
+seven fewer than the first reading. Alice's separate photograph
+rehearsal reports 29/361 before layout, 19 with layout and 18
+after collation. The 13-error gap between the archived image reader
+and Qwen uses the same archived A1 input. The comparison with the
+rehearsal is across runs. These are development results.
+
+**Page 53 matters.** The clean rows have no duplicate transcription
+indices. On the other three pages the indices increase throughout.
+On 53, row 8 has no words here. Row 18 interrupts row 20, and
+two sections of row 21 reverse. The ordered sequence has the same
+word multiset. The 21 words in the rearranged block match a unique
+passage in the [German transcription](../../../transcription/de/p053.md)
+after excluding one intervening word outside the selection. The two
+reference orders differ by ten edits. Each reader has a different
+cost for this mismatch. Subtracting ten from every score would
+overstate what the layout step can repair.
+
+This reconstructs the H10 reference from the archive and four
+page-specific alignment files, with the interrupted block checked
+against the German page. There is no independent byte-for-byte
+comparison against Alice's in-memory key. No H10 answers, moves or
+reference order were supplied to the earlier readers.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_h10_cost test_page_cost)
+python -B "$D/h10_cost.py" --pilot "$RUN" | diff -u "$D/h10-counts.json" -
+```
