@@ -1,0 +1,17 @@
+39 lines from I.1, I.3, I.4, V.1, R, E yield ((A→(A→B))→(A→B))
+30 lines from I.1, I.3, I.4, V.1, D, I.2 yield ((A→¬A)→¬A)
+26 lines from I.1, I.3, I.4, V.1, D, I.2 yield ((A→¬A)→¬A)
+Three-value model validates 15 schemes and preserves modus ponens
+At A=1/2 and B=1, I.2 and R each take 1/2, not designated
+B positions ijklmnopqrst
+Apparent bars 1 1 0 1 1 1 2 2 2 0 2 0
+Cap 2   feasible 1   bar edit distances [1]
+With last B bare 1 1 1 1 1 1 2 2 2 0 2 0
+Cap 3   feasible 2   bar edit distances [1, 13]
+With last B bare 1 1 1 1 1 1 2 2 2 0 2 0
+Cap 4   feasible 3   bar edit distances [1, 13, 25]
+With last B bare 1 1 1 1 1 1 2 2 2 0 2 0
+Broken equalities on the apparent reading
+04 and 05 compose
+05 instantiates I.2
+27.05 with the first B bare fails at A = B = true. With a bar it is I.2.
