@@ -5603,3 +5603,39 @@ Ten later blocks (1,420 words; text pass only): known words 74.8 -> 79.2 %, rela
   that occur in them from 46 to 60 % before any reader; the text reader lifts all new words to
   66-70 % without a transcription.  Whether the two add is the question of the complete chain on a
   better first reading (not yet run).
+
+## Can the image pass be given fewer rows?  Only at a price (10:06; simulation on pages 1-11, no new run)
+
+The image pass is the dearest step (55k reader tokens a page on pages 1-11; the text pass 10-16k, the
+layout record 25k).  Before it is run on further pages: would it do to show the reader only the rows
+the text pass is unsure of?  Simulated on the development pages with what exists (scratch scripts
+`look_select.py`, `look_select2.py`): text-pass reading on every row, the image pass's reading only
+on the selected rows, blocks 1-10 scored as read and with the layout record carried.  The text pass
+gives every word a probability; a row's expected errors are the sum of 1 - p over its words.
+
+| rows that get the image pass's reading | rows | share of words | errors as read | with layout |
+|---|---|---|---|---|
+| none (text pass) | 0 | 0 | 602 | 465 |
+| all (as run) | 300 | 100 % | 507 | 350 |
+| the 121 rows whose words the image pass changed (hindsight) | 40 % | 50 % | 507 | 350 |
+| top 25 % by expected errors | 25 % | 44 % | 539 | 402 |
+| top 33 % | 33 % | 55 % | 516 | 376 |
+| top 40 % | 40 % | 65 % | 513 | 373 |
+| top 50 % | 50 % | 77 % | 509 | 370 |
+| top 33 % + the 68 rows of one or two words | 56 % | 58 % | 516 | 366 |
+| top 40 % + those | 63 % | 67 % | 513 | 362 |
+| top 50 % + those | 73 % | 79 % | 508 | 359 |
+| random 40 %, four draws | 40 % | 40 % | 548-580 | 406-437 |
+| random 60 %, four draws | 60 % | 60 % | 525-561 | 382-405 |
+
+* The ranking works (40 % of the rows by expected errors keep 94 % of the gain as read, a random 40 %
+  keep 38 %), but the rows it picks are the long ones: 40 % of the rows are 65 % of the words, and the
+  reader's cost goes with the ink to be looked at.  With the layout step the short rows count too (page
+  numbers, marks, stray frames that the image reader empties): 10 errors for 2 % of the words.
+* **Price list**: about 58 % of the words for 86 % of the gain (99 of 115 errors), 67 % for 90 %, 79 %
+  for 92 %.  Even hindsight cannot go below half the words.  There is no cheap half: the image pass's
+  corrections are spread over the text, and the text pass's own doubt finds them only moderately.
+* Decision: the image pass keeps all rows where the budget allows.  Where it does not, "top third by
+  expected errors plus the rows of one or two words" is the rule to use (a bit over half the cost
+  for six sevenths of the gain); it is developed on these pages and untested elsewhere.  Other rules
+  tried on the same rows and worse: number of words below 0.75, lowest word probability.
