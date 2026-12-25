@@ -9732,3 +9732,34 @@ and with the transcription at 2 of 15 where neither is; with the outside recogni
 the symmetric conversion I wrote down would have been wrong in the way your example shows.  Withdrawn
 with the rest.  The suggestion of a paired strip from another place of the same page is the right
 control for any later optical test and I will use it if there is one.
+
+## H19 registered: a judge that sees one outline and no sentence (25 Dec 2026, 23:35)
+
+*Why.*  H17: my judges follow the sentence.  H18: recognisers follow the signs.  What a person who
+reads the script does at a doubtful word is compare the outline with outlines he knows.  That can be
+asked of a judge without giving it anything to follow: **the outline alone, cut out of its row, and
+labelled outlines of both candidate words from other pages of the writer.**  No sentence, no row, no
+neighbours' text.  (The cut is placed by forced alignment of the row with each candidate, the union of
+the two spans and a margin; the recogniser finds the place, it does not choose.  `S/h19_build.py`.)
+
+*Step A: validation where the truth is known.*  The 66 places of the reversed control on 1929/30 (fold
+pages, finished transcription), same places, same A and B as then:
+
+* 16 controls: the true word against the fold recogniser's first word.  This is the hard, fair kind of
+  pair: the decoy is what the outline looks like to a machine.
+* 50 places where the chain's word differs from the transcription's.
+* A reader who gets only the 66 pairs of words, no image and no sentence: the baseline of what the
+  words alone give.
+
+Three Opus judges and one words-only reader, about 200,000 tokens.
+
+*Expected.*  Words-only: 55 to 65 % true on the controls (both are real words), and a lean to the
+chain's word on the 50, say 60 %.  Outline judges: 75 % true on the controls where they decide; on the
+50, the transcription's word at 55 to 65 % of the decided places (with the sentence it was the chain's
+word at 35 of 50).  "Lost" or "neither" at a fifth of the places (cuts that miss).
+
+*Rule.*  The outline judge counts as reading the ink if it has the true word at 75 % or more of the
+decided controls **and** at least 15 points more than the words-only reader there.  If so, its counts
+on the 50 are reported as the first sentence-free verdict on chain against transcription, and step B
+puts the 142 places and 40 controls of the 1927 held-back blocks to judges in the same form (eight
+judges, about 450,000 tokens), counts only.  If not, the form has no power and stops here.
