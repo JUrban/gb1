@@ -3411,14 +3411,18 @@ shown the way the diary rows were: the recogniser's grey line images, reduced to
 (27 px) and enlarged to that of the diary line images (`S/ctrl/make_ctrl.py`); gallery reduced and enlarged
 the same way.  One Opus reader, 46 tool calls, 139k tokens, log clean.
 
-| rows shown as | as scored | words only | open | right: in gallery | not in gallery |
+| rows shown as | as scored | words only | open (all 75 rows) | right: in gallery | not in gallery |
 |---|---|---|---|---|---|
-| colour crops of the photograph (earlier run) | 67 of 291 = 23.0 % | 54 of 285 = 18.9 % | 0 | 120/138 = 87 % | 88/118 = 75 % |
-| grey line images at the diary's resolution | 100 = 34.4 % | 44 = 15.4 % | 0 | 128/138 = 93 % | 89/118 = 75 % |
+| colour crops of the photograph (earlier run) | 67 of 291 = 23.0 % | 54 of 285 = 18.9 % | 17 | 120/138 = 87 % | 88/118 = 75 % |
+| grey line images at the diary's resolution | 100 = 34.4 % | 44 = 15.4 % | 14 | 128/138 = 93 % | 89/118 = 75 % |
+
+(Corrected at 03:02 after a question from the other worker: the column of open outlines first said 0 and 0; that
+was a count on the scored rows after normalisation, which removes the gap sign.  The reader's files have 17
+and 14 gaps on the 75 rows it read.)
 
 On words the reader is as good from the poorer images (15.4 % against 18.9 %; single runs, so the difference
-is noise); what it loses is punctuation, which the ink map thins out (56 errors that are punctuation only,
-against 13).  So points 1 and 2 of the list above do not explain the diary result: with the same kind of
+is noise); what it loses is punctuation, which the ink map thins out (the count with punctuation is 56
+errors above the count without, against 13; a difference of two edit distances, not a count of edits).  So points 1 and 2 of the list above do not explain the diary result: with the same kind of
 image, the same resolution and the same share of words in the gallery (54 % there, 53 % here) the reader has
 93 % of the gallery words right in Bernays and 40 % in the diary.  What is left is the hand and the text:
 19 words on a diary line against 6 to 9, written small and close with many short forms, and a text that
@@ -3451,4 +3455,43 @@ the second index of 40.07 (4 or 8; blotted).  Also read: 39.09 `a_0 … a_k-1 �
 `a_k … k ≧ 6`; 39.12 `a_k+1 → a_k` and `a_0 a_1 a_2 a_3 a_4 → a_5`.  One reader; a second one on the formula
 rows alone is the next step, then the word questions (39.10 with 89.12, 121.13) with a gallery.
 Reply to the reviewer: `reports/hertz_checks.md`.
+
+## Working with the other worker through the repository; three photograph folders (03:02)
+
+* The user asked for frequent pulls as well as pushes: another worker (commits as "Codex Adviser", the
+  outside reader of the earlier reviews) now works in the same repository under `advice/adviser/`.  Since
+  02:40 it pushed its seven earlier kits, a review of the regenerated edition (`08-edition`), a note on
+  the gallery experiments (`09-gallery`) and a reply to `reports/hertz_checks.md` (`10-hertz-reply`).
+  Its counting patch (a formula marker with punctuation attached is not a word: 44 entries in 40 rows)
+  is applied as proposed; the edition's class counts change at the next regeneration (its figures: M
+  1,489 -> 1,446, L 53 -> 52, 597 proposals unchanged).
+* The user added photographs of two more lecture manuscripts, **1927** (61 photographs; transcribed by
+  manuscript page in `PB-MathLog27-30.tex`, 4,644 words, so far used only as language-model text) and
+  **1934** (33 photographs, no transcription here), as the long-term aim: "we (ultimately) want to
+  transcribe [them] using our developing/researched methods as well as possible".  On request all three
+  folders are in the repository under `photos/` as copies without embedded metadata (the supplied files
+  carry GPS positions, device, time and in the camera files an artist/copyright entry): image data
+  byte-identical, decoded pixels checked for all 162 files, `scripts/strip_photo_metadata.py`, manifests
+  with both hashes, originals pinned in `SOURCES.sha256` (299 files, all unchanged).  Pushed 03:01.
+* **The 1927 photographs are the first new material in this hand since the test pages were spent.**  They
+  are kept unread until the plan for a blind read of the whole chain from photographs is written down
+  here: with a language model that does not contain the 1927 text (every language model so far does), a
+  recogniser that has no line of it, scored by manuscript page against the transcription.  Only after that
+  read are they used for training.
+
+## Formula rows read twice; the noun of page 39 (03:02)
+
+Details in `reports/hertz_checks.md`.  Second reader on the formula rows (87k tokens): identical to the first
+on 40.03, 40.04, 40.06 (the premise before the arrow into 3/8 is 1/2 in both); on 40.07 the denominator of
+the second premise is open between 4 and 8 for both, and the second reader leaves a second denominator open.
+Matching test for the noun that the transcription has as *Ding* on page 39 (50k tokens): 17 anonymous word
+crops with labelled examples of eleven words; all eight controls with the right stem, the four other words
+right, and **all five page-39 places named *Menge*** (certainty 76 to 88).  With the label-free grouping of
+the first packet that is two independent observations; the opening stroke decides (open hook against
+closed loop).  Recorded in `notes/transcription_doubts.md`; the transcription and the scores are unchanged.
+
+The gallery had a defect that this exposes: its examples of a word are the best-aligned crops with that
+label, and for *Ding* page-39 crops were among them.  An image reader comparing an outline with them is
+shown *Menge* under the label *Ding*.  Disputed labels are now listed in `config/label_doubts.json` and
+left out of galleries.
 

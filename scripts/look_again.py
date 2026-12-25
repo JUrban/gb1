@@ -22,12 +22,22 @@ core = lambda t: re.sub(r"[^a-zäöü]", "", t.lower())
 squeeze = lambda t: re.sub(r"\s+([.,;:!?)])", r"\1", t).strip()
 
 
-def gallery_choice(records, banned_pages, per_word=4):
+def label_doubts():
+    """{(page, line, token index)} of the words whose transcription is disputed with evidence from the ink
+    (config/label_doubts.json): they are no examples of the word they are labelled with."""
+    f = f"{ROOT}/config/label_doubts.json"
+    return {(d["page"], d["line"], d["k"]) for d in json.load(open(f, encoding="utf-8"))["words"]} if os.path.exists(f) else set()
+
+
+def gallery_choice(records, banned_pages, per_word=4, doubts=None):
     """{spelling: [record, ...]} of the word-bank crops that may be shown: none from a banned page, no crop with an
-    approximate or automatic label, the best-aligned first."""
+    approximate or automatic label, none whose label is disputed (label_doubts), the best-aligned first."""
+    doubts = label_doubts() if doubts is None else doubts
     by = collections.defaultdict(list)
     for r in records:
         if r["page"] in banned_pages or r.get("approx") or r.get("auto") or not core(r["tok"]):
+            continue
+        if (r["page"], r.get("line"), r.get("k")) in doubts:
             continue
         by[core(r["tok"])].append(r)
     return {w: sorted(rs, key=lambda r: -r["logp_char"])[:per_word] for w, rs in sorted(by.items())}

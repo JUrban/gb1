@@ -39,14 +39,41 @@ premises of one sequent.
   40.07 the eights have filled lower loops, the sevens are crossed, the last arrow is short and crowded.
 
 So the prediction held where it could have failed, in three rows, with one index left open by the image.
-This is one reader; a second independent reading of the formula rows is being made and will be added here
-with its disagreements, if any.
+This is one reader; the second independent reading follows in section 1a.
 
 **Other formula rows of the packet** (same reader): 39.09 `a_0 … a_k-1 → a_k , k = 1, …, 4`, then shorthand;
 39.10 shorthand, `a_k`, shorthand, `k ≧ 6`, shorthand; 39.12 `a_k+1 → a_k`, shorthand, `a_0 a_1 a_2 a_3 a_4 → a_5`,
 shorthand (the index 4 is blotted).  That is the layout the review's reconstruction of the page-39 proof
 expects: the general rule with k = 1..4 on 39.09, the instance k = 5 on 39.12, and a clause about k ≧ 6
 between them.
+
+## 1a. Second reader on the formula rows (25 Dec 2026)
+
+A second reader (Claude Opus, a new agent; 42 tool calls, log clean) got only formula rows: the seven of
+pages 39 and 40 and five of pages 38 and 41, under new anonymous names in another order.  It was asked for
+the formulas only, each index looked at twice, undecided symbols written as `⟨4|8⟩`.  It has seen neither
+the first reader's answers nor the review.
+
+| row | second reader | against the first |
+|---|---|---|
+| 40.02 | `a_0 → a_1 ([words] 1)` (93) | same |
+| 40.03 | `a_0 a_1 → a_1/2 , a_1/2 → a_1` (96) | same; both note that the 2 of the second 1/2 is faint at the top |
+| 40.04 | `a_0 a_1/2 → a_1/4 , a_1/4 → a_1/2 , a_1/2 a_1 → a_3/4 , a_3/4 → a_1` (93) | same |
+| 40.06 | `a_0 a_1/4 → a_1/8 , a_1/8 → a_1/4 , a_1/4 a_1/2 → a_3/8 , a_3/8 → a_1/2` (90) | same; again **1/2** before the arrow into 3/8; both find the denominator of the second 1/8 pale |
+| 40.07 | `a_1/2 a_3/⟨4\|8⟩ → a_5/8 , a_5/8 → a_3/⟨4\|8⟩ , a_3/4 a_1 → a_7/8 , a_7/8 → a_1` (68) | the same open denominator in the second premise ("3/4 slightly favoured by the tapering foot"); **a second one**: the conclusion of the second sequent ("3/8 slightly favoured by the rounded foot; only the mathematics suggests 4") |
+| 39.09 | `a_0 ... a_k-1 → a_k , k = 1, ..., 4`, words (90) | same |
+| 39.12 | `a_k+1 → a_k`, words, `a_0 a_1 a_2 a_3 a_4 → a_5`, words (82) | same; both find the index 4 blotted |
+| 38.02 | `a_0 → a_k : a_k+1 → a_k` (95) | (not in the first packet) |
+| 38.07 | `1) a_k+⟨n\|1⟩ → a_k` (60): "closest to the visible outline: n" | (not in the first packet); the review asks about the successor index on page 38: here it is n rather than 1, as the line notes of `annotations/align/p038.txt` also have it |
+| 38.19 | `a_0 → a_1` (98) | |
+| 41.17 | `x → x = f → x = w` (85); the f is written over another sign | |
+| 41.20 | `w & x = x ∨ f = x & x = x ∨ x = x` (86); the f again over a blot | |
+
+Two readers agree on every symbol of 40.03, 40.04 and 40.06.  On 40.07 the ink leaves two denominators
+between 4 and 8; both readers say so and neither decides them by the mathematics.  The review's reply
+(`advice/adviser/10-hertz-reply`) shows that with the other slots as read only 3/4 fits the first of them;
+for the edition that is a reconstruction, to be printed as one.  Isolated crops of the denominators of rows
+4, 6 and 7 (the proposed next test) have not been made.
 
 ## 2. What the unaided reader could not do
 
@@ -79,10 +106,50 @@ already asked the question) and the one the review proposes.  It is one reader a
 description, not yet a reading: the next step shows cut-out outlines of both kinds under anonymous names,
 with known cases among them as controls, next to labelled examples from other pages.
 
+## 2a. The noun of page 39, matched against labelled outlines (25 Dec 2026)
+
+**Material** (`match39.py` in the scratch folder; the key outside the reader's folder).  Word crops from the
+project's word bank (cut by forced alignment from the normalised line images).  Seventeen targets under
+anonymous names in random order: the five places of page 39 that the transcription renders as *Ding* or
+*Dinge* (39.02 twice, 39.04, 39.07, 39.11); eight known cases from other pages as controls (*Ding* 105.23;
+*Dinge* 46.02, 46.03, 88.11; *Menge* 104.22, 105.22; *Mengen* 92.09, 120.18); four other words (*dass*,
+*durch*, *eine*, *nicht*).  Labelled examples of eleven words from pages that supply no target: *Menge* 3,
+*Mengen* 2, *Ding* 1, *Dinge* 5, and five each of seven frequent words.  The reader (Claude Opus, a new
+agent, 11 tool calls, log clean) was told that a target may be a word outside the list, an inflected form,
+or not decidable, and that the targets need not be balanced.
+
+**Result.**
+
+| targets | label in the transcription | reader's answer (stated certainty) |
+|---|---|---|
+| 104.22, 105.22 | Menge | menge, menge (92, 85) |
+| 92.09, 120.18 | Mengen | mengen, mengen (93, 85) |
+| 46.02, 46.03, 88.11 | Dinge | dinge, dinge, dinge (90, 90, 87) |
+| 105.23 | Ding | dinge, second choice ding (90): the stem is right, the one labelled example of *Ding* did not separate the two forms |
+| the four other words | dass, durch, eine, nicht | all four right |
+| **39.02 (two places), 39.04, 39.07, 39.11** | **Ding, Ding, Ding, Ding, Dinge** | **menge in all five** (87, 84, 76, 85, 88); second choice *mengen* four times, *dinge* once (39.04, where "the hook is reduced") |
+
+What decides it, in the reader's words: *Menge* begins with "an open hook (short stroke from the left, sharp
+turn, no closed loop)", *Ding(e)* with "a closed or filled loop"; the rest of the two outlines is alike
+("long rise, thick -ng- downstroke, short upturned end").  Every control with a known label came out with
+the right stem, and no control was called *menge* that is not.
+
+**So the five places of page 39 read *Menge*, and 39.10 with them** ("… a_k dieser Menge [an]gehören …").
+Two independent observations now say so: a reader without labels grouped these outlines with the *Menge*
+places of pp. 89, 104 and 105 (section 2), and a reader with labels and controls named them.  The
+transcription is not changed here; the finding is recorded in `notes/transcription_doubts.md` for the
+editors.  Consequences on this side: the four page-39 crops were among the examples of *Ding* that the
+image readers of the edition run could look up, which is how the reader of 39.10 came to write "same
+outline as in the known rows (there read ding); taken alone it looks like menge of the gallery" (pointed
+out in `advice/adviser/08-edition`).  Crops whose label is disputed are now kept out of the gallery
+(`config/label_doubts.json`), and 39.10 will be read again without that anchor.
+
+Not done of what the reply asks: both positions of 89.12 separately (89.12 has no crop in the word bank),
+the *Dinge – Mengen – Dinge* row 108.12 as a control, and swapping the labelled *Menge* example.
+
 ## 3. Still to do
 
-* A second reader on the formula rows of 39 and 40.
-* 39.10 with 89.12, and 121.13: the word questions need a reader that has the gallery of this hand
-  (pages of the packet left out of it) and, after its first answer is frozen, the two candidate words
-  among foils.
-* 86-87 as one argument.
+* 40.07: the two open denominators as isolated crops next to clear 4s and 8s of rows 4, 6 and 7.
+* 89.12 (both positions) and 108.12 as further controls for *Menge* / *Ding*.
+* 121.13 (the unknown noun), 120.13 (*umkehrbar eindeutige*), 124.03: the `transfer` packet, with a gallery.
+* 40.25 / 41.09 (the page turn) and 86-87 as one argument.

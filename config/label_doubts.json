@@ -1,0 +1,103 @@
+{
+ "note": "Words of the transcription whose reading is disputed with evidence from the ink (notes/transcription_doubts.md, reports/investigation.md, reports/hertz_checks.md). The transcription and the scores are NOT changed by this list. Its use: these word crops are not shown as labelled examples to image readers (scripts/look_again.py gallery_choice), because an example with a wrong label teaches the next reader the mistake. page/line as in annotations/align, k = index of the token in the line, label = the transcription's token, ink = the reading the ink supports.",
+ "words": [
+  {
+   "page": 37,
+   "line": 13,
+   "k": 3,
+   "label": "evidente",
+   "ink": "abundante"
+  },
+  {
+   "page": 37,
+   "line": 13,
+   "k": 8,
+   "label": "evident",
+   "ink": "abundant"
+  },
+  {
+   "page": 37,
+   "line": 18,
+   "k": 4,
+   "label": "evidenter",
+   "ink": "abundanter"
+  },
+  {
+   "page": 37,
+   "line": 19,
+   "k": 0,
+   "label": "evidenten?",
+   "ink": "inabundanten"
+  },
+  {
+   "page": 37,
+   "line": 23,
+   "k": 5,
+   "label": "evident,",
+   "ink": "abundant,"
+  },
+  {
+   "page": 38,
+   "line": 16,
+   "k": 11,
+   "label": "evidenter",
+   "ink": "abundanter"
+  },
+  {
+   "page": 40,
+   "line": 12,
+   "k": 0,
+   "label": "evidenz",
+   "ink": "abundanz"
+  },
+  {
+   "page": 35,
+   "line": 4,
+   "k": 0,
+   "label": "evidente",
+   "ink": "eigentliche"
+  },
+  {
+   "page": 16,
+   "line": 10,
+   "k": 0,
+   "label": "notwendigkeit",
+   "ink": "entbehrlichkeit"
+  },
+  {
+   "page": 39,
+   "line": 2,
+   "k": 0,
+   "label": "ding",
+   "ink": "menge"
+  },
+  {
+   "page": 39,
+   "line": 2,
+   "k": 9,
+   "label": "ding",
+   "ink": "menge"
+  },
+  {
+   "page": 39,
+   "line": 4,
+   "k": 1,
+   "label": "ding",
+   "ink": "menge"
+  },
+  {
+   "page": 39,
+   "line": 7,
+   "k": 16,
+   "label": "ding",
+   "ink": "menge"
+  },
+  {
+   "page": 39,
+   "line": 11,
+   "k": 11,
+   "label": "dinge",
+   "ink": "menge"
+  }
+ ]
+}

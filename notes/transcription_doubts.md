@@ -140,6 +140,10 @@ orders (`reports/investigation.md`).  Still not checked by a human reader of Gab
 | 37 | 23 | ist hier evident, weil | ist hier abundant, weil | stem |
 | 38 | 11 | ein unabhängiges in ab wendnts Axiomsystem | ein unabhängiges inabundantes Axiomsystem | the transcriber's letters are the word; detached *in* and a dot |
 | 38 | 16 | bei Zulassung evidenter Sätze | bei Zulassung abundanter Sätze | stem, no prefix |
+| 39 | 2 | Ding ¤ . ¤ soll heissen ¤ gehört zur Ding ¤ | Menge … gehört zur Menge | both places: open hook at the start, not the closed loop of *Ding*; matched blind against labelled examples with controls (`reports/hertz_checks.md`, 2a) |
+| 39 | 4 | dieser Ding gehören | dieser Menge gehören | the same test (the weakest of the five: hook reduced, second choice *Dinge*); grammar |
+| 39 | 7 | sonst kein Element zu den Ding | … zu der Menge (the article not examined) | the same test |
+| 39 | 11 | dass 5 dieser Dinge gehört | dass 5 dieser Menge [an]gehört | the same test; no plural ending seen |
 | 40 | 12–13 | durch [Vertauschung?] auf die [Evidenz?] | durch Verzicht auf die Abundanz | noun in -nz of the same stem, no prefix seen; *Verzicht* 55–75 % on a faint strip.  *Inabundanz* would suit the sense better and is not what the readers see |
 | 35 | 4 | evidente Implikationsformel | eigentliche Implikationsformel | all four readers and the recogniser; not the stem of pp. 37–40 |
 | 16 | 10 | Notwendigkeit der dritten Formel | Entbehrlichkeit der dritten Formel | same outline as *Entbehrlichkeit* p. 9 row 3, unlike *Notwendigkeit* p. 52 row 3; the third formula is derivable from the first two |
