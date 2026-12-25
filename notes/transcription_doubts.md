@@ -207,3 +207,90 @@ The transcription is not changed.  Three notes of mine on rows the transcriber l
 | 106 | 12 | not transcribed; my note had f(y), f(f(y)) and A(y, f(y), f(f(y))) | f(y), f((y)) and A(y, f(y), f((y))): doubled parentheses, no second f | the other worker's reading.  Blind reader, counting strokes on the enlarged crop: "function letter, two opening, y, two closing parentheses … certain"; three opening and three closing in the first expression, four and four in the second; (y) without a function letter stands three more times on pages 106 and 107.  The function letter could be φ.  Note corrected |
 | 107 | 7 | not transcribed; my note had z = y + a (last letter overwritten) | z = y + b: b written over an earlier a | the other worker's reading.  Blind reader: among nine single letters of the page, shuffled, it set this one and the first letter of the product in row 8 apart as altered: "stands now: b (probable, near certain); first written: a (probable)", a tall loop over a paler small oval with the exit stroke of an a.  Note corrected |
 | 107 | 8 | not transcribed; my note had a.n (overwritten) | b . n: b over an earlier a; the a before it stays a | the same sheet: "stands now: b (probable)"; the order of the two letters is less sure here because the lower half is heavily inked.  Note corrected |
+
+## The 1927 working transcription: places where a judge sided with the machine reading (25 Dec 2026)
+
+Status: **a judge's preference, not a finding.**  The eleven transcribed blocks of the 1927 notebook that the reading chain was developed on
+(the writer's pages 1 to 10) were compared with the chain's reading; at each place where the two have a different word, one model judge
+was shown the outline, both words in an order unknown to it, and labelled outlines of the same hand for each word, and chose (notebook, plan H1).
+Listed are the places where the judge chose the chain's word with certainty 85 or more: 73 of the 97 places of these two kinds where the judge
+chose it at all (against 14 where the judge chose the transcription's word).  One judge per place, candidates shown: on a control
+with the 1929/30 transcription the same kind of judge also sided with the chain in 70 % of the places, so either the judge leans to the
+chain's kind of word or both transcriptions are wrong at most places where the chain differs; the two cannot be told apart from here.
+Rows and word numbers are those of the chain's row frames (run LAY); nothing is applied, and the transcription is not changed.
+
+| page | row, word | transcription | machine reading | the sentence, with the place left open | judge's certainty | what the judge saw |
+|---|---|---|---|---|---|---|
+| 1 | 2, 12 | die | wie | die wir in der reinen mathematik anwenden misshelligkeiten oder unklarheiten herrschen ____ etwa | 95 | single short bent stroke without the loop of die |
+| 1 | 5, 1 | taktgefühl | gefühl | ____ dazu gehörte um die grenzprozesse in richtiger weise auszuführen | 85 | separate ge- stroke, then the long f with small l; no takt part before it in the row |
+| 1 | 10, 7 | dem | indem | schlusses welche schon ans philosophische grenzen ____ sie in zusammenhang mit dem | 88 | small in sign followed by a raised dem sign, the same pair as in the indem crop |
+| 1 | 10, 8 | es | sie | schlusses welche schon ans philosophische grenzen indem ____ in zusammenhang mit dem | 92 | closed loop with the short stroke going off to the right at the top; es has its stroke coming in from the left |
+| 1 | 11, 4 | der | die | problem welcher art ____ rein mathematische erkenntnis ist | 88 | slanted loop with a straight stem and no foot, as in the die crops |
+| 1 | 17, 7 | liegt | so | er der cantorschen mengenlehre zugrunde lag ____ ist auf die spitze getrieben wurde | 92 | after the comma stands the small-loop-with-arch sign, identical to the so references; the l-g outline before the comma is lag |
+| 1 | 19, 1 | der | die | ____ wesentlichen mathematischen gedanken der theorien konnten aufrecht erhalten werden und es erwuchs so | 87 | loop with straight downstroke and a small cross tick, no curved foot hook as in der |
+| 2 | 9, 5 | und | aus | den allgemeinen fall bildet ____ dessen betrachtung man erst das richtige verständnis des endlichen gewinne | 85 | small s-shaped sign with a closed thick foot curling right as in aus, und has no such foot |
+| 2 | 17, 8 | ster | stark | ist auch die durch die cantorsche mengenlehre ____ ausgearbeitet wurde insbesondere ist hier | 85 | st with loop, then an r-angle and a straight downstroke below the line for k, which "ster" does not have |
+| 3 | 9, 12 | stehenden | entgegenstehenden | nun ist es der sinn der hilbertschen neubegründung zwischen den beiden ____ richtungen | 97 | the full entgegen outline stands directly before the stehenden outline |
+| 3 | 11, 4 | verhältheit | vergleich | eine art von ____ zu schaffen | 95 | ver-, gl with small loop and long narrow ch loop identical to the vergleich reference |
+| 3 | 16, 10 | in | diese | ausgebildet und nachher auch auf andere gebiete ausgedehnt hat ____ hier | 95 | long looped f-like stroke exactly as in the diese crops |
+| 3 | 16, 11 | der | hier | ausgebildet und nachher auch auf andere gebiete ausgedehnt hat diese ____ | 92 | 2-like sign with raised r tick, no loop as in der |
+| 4 | 1, 2 | einzurahmen | anzuregen | problemen ____ und sie auch soweit in den gegenstand hineinzuführen dass sie | 85 | short an- hook, zu loop, then r and a middle-high g with -en; no long ein- wave as in einzusetzen |
+| 4 | 1, 10 | führen | hineinzuführen | problemen anzuregen und sie auch soweit in den gegenstand ____ dass sie | 90 | outline opens with the hin- hook and a long joining stroke into the zu loop before the crossed f; plain fuehren would start at the f |
+| 4 | 2, 6 | lernheit | orientierung | zu einer mitarbeit die nötige ____ erhalten | 93 | ends in the long rising stroke and falling -ung curve as in erläuterung; no -heit stroke |
+| 4 | 3, 10 | leitenden | einleitenden | zuerst aber muss ich genauer als in den bisherigen ____ worten darlegen | 90 | begins with a long flat ein- wave before the l and the long t upstroke, end loop -den |
+| 4 | 19, 7 | dem | logik | dabei zugleich entwicklung des notwendigen vom ____ kalkül | 94 | flat l curve rising into the steep g-k strokes, as in the logik crops; no small dem sign |
+| 4 | 19, 8 | logikkalkül | kalkül | dabei zugleich entwicklung des notwendigen vom logik ____ | 88 | logik stands apart as its own outline; the last outline is only k-l-k-l, with a cramped end |
+| 4 | 20, 9 | stufe | elementarstufe | wird sich in mehreren stufen vollziehen die ____ | 95 | the "element" outline with a small raised sign stands joined before the stufe sign |
+| 4 | 25, 2 | allgemeine | übliche | ____ zahlentheorie | 95 | crossed small first sign and short -lich ending as in üblichen; no separate ge- stroke |
+| 4 | 25, 3 | und | zahlentheorie | übliche ____ | 97 | z-l-n outline plus long th stroke and -rie as in the reference |
+| 4 | 28, 2 | partikulare | cantorsche | ____ mengenlehre | 93 | k-n-t start and raised r-sch with descending loop; no long p upstroke |
+| 4 | 28, 3 | urteile | mengenlehre | cantorsche ____ | 97 | identical to the three mengenlehre crops |
+| 4 | 29, 1 | des | dasjenige | ____ welches | 96 | two-part outline like the labelled dasjenige; des would be one tiny hook |
+| 4 | 29, 2 | schliessens | welches | dasjenige ____ | 97 | w hook, small ch and final s loop identical to the welches references |
+| 4 | 30, 2 | dasjenige | zermelosche | ____ mengenlehre höhere variablen | 90 | long outline with z loop and descending -sch stroke before mengenlehre; dasjenige is a short el sign |
+| 4 | 30, 3 | welches | mengenlehre | zermelosche ____ höhere variablen | 97 | wide zigzag and small l-r signs exactly as in the mengenlehre crops |
+| 5 | 20, 3 | betrifft | trifft | zutrifft so ____ es auf alle zahlen zu | 92 | same tr-ff outline as in zutrifft at the start of the row, without the be- fork at the top |
+| 5 | 23, 9 | stehen | bestehen | hierzu mehrere bemerkungen die axiome und ____ je aus zwei teilen einer | 88 | extra small open hook on top of the st-stroke, as in "bestehen"; "stehen" has a plain loop |
+| 6 | 4, 8 | zu | zyklisches | auf könnte wieder folgen oder ____ zb liefert die eindeutige umkehrung der funktion | 96 | long outline with tall first stroke and end loop, same as the reference; not the single zu loop |
+| 6 | 4, 9 | werden | zb | auf könnte wieder folgen oder zyklisches ____ liefert die eindeutige umkehrung der funktion | 95 | zu-like looped shaft followed by a separate small b, as in the first zb crop |
+| 7 | 18, 6 | so | es | bezeichnung ____ ist niemals | 95 | small hook with closed loop as in the es crops; so is a large open 6 shape |
+| 7 | 18, 7 | dass | ist | bezeichnung es ____ niemals | 93 | small raised 2-shaped sign between es and niemals; no e-loop of dass |
+| 7 | 18, 8 | bezeichnung | niemals | bezeichnung es ist ____ | 96 | small n, m and end loop as in als; no long descending strokes of bezeichnung |
+| 7 | 24, 3 | heist | dh | ____ | 90 | two tiny signs (d and h) between the formulas; no long st upstroke as in heisst |
+| 7 | 28, 1 | nun | ferner | ____ beweist man in jeder zahlenmenge die nicht leer ist | 97 | long f downstroke with small zigzag, identical to the ferner crops |
+| 7 | 29, 1 | diese | dazu | ____ braucht man nämlich nur durch vollständige induktion nach den satz zu beweisen dass jede zahlenmenge welche | 97 | open d loop joined to the long looped z, as in the dazu crops |
+| 7 | 36, 6 | dass | sodass | es eine zahl gibt ____ | 90 | small so loop joined in front of the e-shaped dass sign |
+| 7 | 38, 12 | von | an | hier schliesst sich nun die übliche zahlentheorie mit ihrem ganzen reichtum ____ gedanken | 93 | small raised wave sign written above and after the struck-out words; the pointed sign for von belongs to the deletion |
+| 7 | 39, 13 | kennen | ahnen | und problemen an den man von so harmlosen anfängen aus gar nicht ____ würde | 85 | only two joined small n-waves with a short lead-in, as in "ihnen"; no curved k sign at the start |
+| 8 | 1, 13 | die | zu | erstens wenn man die beziehung als grundbeziehung nimmt so hat man ____ folgende axiome | 93 | long shaft with lower loop as in zu; die would be a short sign with upper loop |
+| 8 | 4, 4 | uns | und | wenn ____ so ist | 93 | open s-like stroke without the closed lower loop of uns |
+| 8 | 13, 14 | andes | anders | zweitens die beziehung kann beim ausgehen von dem ersten axiomensystem noch ____ | 92 | and-loop followed by a small low s loop, same as the labelled anders |
+| 8 | 15, 9 | vonaxiomen | axiomen | entweder durch implizite definition das heisst hinzufügung von ____ neue grundbeziehung | 90 | the von sign stands apart; the outline itself begins with the a-x wave and ends with m-n |
+| 8 | 23, 1 | zu | dem | ____ verfahren | 96 | small 2-shaped sign identical to dem, no long looped stroke of zu |
+| 8 | 23, 2 | dem | verfahren | dem ____ | 98 | long upstroke with f-r-n wave at the top; dem is the separate sign before it |
+| 8 | 24, 1 | läutern | zu | ____ zwecke ist es vorteilhaft die zahlenreihe mit beginnen zu lassen | 96 | long shaft with lower loop, exactly zu |
+| 8 | 25, 11 | beginnen | begonnen | wie lauten unsere ersten axiome wenn mit ____ wird | 86 | the final n group is set low after the downstroke, while in beginnen in the row above it is set high |
+| 9 | 1, 8 | dem | vom | wenden wir uns nun zur analysis die ____ standpunkt der anschauung | 92 | wide open loop crossing into a foot like the vom reference; dem would be a plain small 2 |
+| 9 | 2, 12 | grössenreihe | reihe | gemässe art ist hier zunächst die grössenlehre zu begründen stetige grössen ____ | 85 | angular v-shape with long stroke to a small hook, standing apart from the preceding "grössen" outline |
+| 9 | 19, 3 | beziehung | bezeichnung | in dieser ____ besagt dass niemals ist | 85 | long smooth top stroke running straight into the -ung curve, without the notch that beziehung shows |
+| 9 | 19, 4 | sagt | besagt | in dieser bezeichnung ____ dass niemals ist | 94 | initial open b curve before the s loop, same as the besagt crop |
+| 9 | 22, 12 | ausser | besagt | grösse eine grössere gibt dass es auch immer eine kleinere gibt ____ | 95 | b-hook, s loop and closing t stroke as in the besagt reference |
+| 9 | 27, 10 | dengrössen | grössen | bei jedem schnitt gibt es entweder unter den ____ der ersten klasse eine grösste oder unter denen der zweiten | 85 | single hooked gr- outline; the den sign stands separately before it |
+| 10 | 2, 6 | ausgeschaltet | ausgeschlossen | durch dieses dedekindsche axiom wird einerseits die existenz unendlich kleiner grössen ____ andrerseits | 95 | aus, ge- stroke, long sch-l loop and large looped ss with n hook as in abgeschlossen; no t upstroke |
+| 10 | 3, 10 | jedwede | jedem | wird dadurch garantiert dass beim ausgehen von einer einheitsgrösse ____ zahlenmässig durch gleichungen oder ungleichungen | 85 | jede outline followed by the 2-like m sign; no further w-d strokes |
+| 10 | 4, 1 | bestimm | bestimmbaren | ____ grössenverhältnis auch eine grösse in unserem system entspricht diese beiden bestandteile von dem inhalt des | 90 | after the bestimm stem comes a further upstroke and wave as in the -baren of ableitbaren |
+| 10 | 5, 2 | schnittaxioms | axioms | schnitt ____ können wir nach hilbert gesondert zum ausdruck bringen wobei es nötig ist | 86 | schnitt is its own outline and is already in the row; the outline at the place is axioms alone |
+| 10 | 5, 3 | nennen | können | schnitt axioms ____ wir nach hilbert gesondert zum ausdruck bringen wobei es nötig ist | 90 | short raised double wave as in the können crops |
+| 10 | 6, 2 | anzahlbegriff | begriff | den anzahl ____ allerdings nur im ganz primitiven konkreten sinn heranzuziehen | 85 | two separate outlines: "anzahl" first, and at the place the zigzag with crossed loop below, equal to "begriff" |
+| 10 | 7, 1 | de | anzahl | den ____ begriff allerdings nur im ganz primitiven konkreten sinn heranzuziehen | 97 | n wave joined to a looped z with short end stroke, as in the anzahl crops |
+| 10 | 8, 1 | a | 6a | ____ sind irgend zwei grössen so ist ein genügend grosses vielfaches von | 97 | longhand 6 and a with bracket are both visible |
+| 10 | 8, 11 | ganzes | grosses | 6a sind irgend zwei grössen so ist ein genügend ____ vielfaches von | 90 | tall g-r stem as in grosser with a final s loop at the foot; no z sign |
+| 10 | 12, 1 | b | 6b | ____ es ist nicht möglich das system der grössen durch adjunktion idealer elemente so zu erweitern | 96 | the longhand digit 6 stands clearly before the b) |
+| 10 | 12, 11 | addition | adjunktion | 6b es ist nicht möglich das system der grössen durch ____ idealer elemente so zu erweitern | 95 | ends in the -junktion group (h-like stroke, dip, long hooked upstroke) as in disjunktion and konjunktion |
+| 10 | 13, 6 | deraddition | addition | dass bei passender definition der ____ für den erweiterten bereich die forderungen 6a erfüllt bleiben | 88 | the article is a separate small der sign before the outline, which itself has the -ition ending as in definition |
+| 10 | 13, 7 | auf | für | dass bei passender definition der addition ____ den erweiterten bereich die forderungen 6a erfüllt bleiben | 85 | straight slanted stroke without the hooked top of "auf", with a small n-wave joined at the foot |
+| 10 | 13, 8 | einen | den | dass bei passender definition der addition für ____ erweiterten bereich die forderungen 6a erfüllt bleiben | 85 | single small n-wave joined to the foot of the slanted stroke; "einen" would need a double wave |
+| 10 | 13, 15 | a | 6a | dass bei passender definition der addition für den erweiterten bereich die forderungen ____ erfüllt bleiben | 97 | the digit 6 stands clearly before the a, then a bracket |
+| 10 | 20, 14 | vollständig | eindeutig | zerlegt werden man beweist dass durch und die vorgeschriebene anzahl ____ bestimmt ist | 97 | long wave, small loop and high hook as in the reference eindeutig; no f/v downstroke of vollständig |
+| 11 | 19, 2 | einfacher | naiver | entweder ____ anzahlbegriff oder beweis mit vollständiger induktion diese ist übrigens nur für die dritte gleichung nötig | 85 | small n wave, then a long downstroke with a small hook at its foot as in disjunktiver/konjunktiver; no flat ein- stroke |
+| 11 | 26, 2 | ist | braucht | es ____ nur die erste hälfte bewiesen zu werden die zweite folgt dann ohne weiteres | 92 | small upright s-shaped sign as in the references of "braucht"; "ist" would be a flat z-shape |
