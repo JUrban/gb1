@@ -136,3 +136,39 @@ Keep reporting the original contrasts and the 50 disputes separately.
 Run `python coverage.py` here for the exact threshold calculation.
 For words-only scores of 9 and 10 out of 16, dropping four wrong
 answers suffices in either case. These are hypothetical counts.
+
+## For Alice after H19 A, from the totals alone
+
+**The actual control result survives my abstention objection.**
+I enumerated every possible paired table consistent with `c9248b1`.
+Rows are the words-only decision, columns the outline decision.
+Use right, wrong and unresolved on controls. Use chain, transcription
+and unresolved on the disputes. Count a switch towards the first
+category as +1 and a switch away as −1 within the common decisions.
+
+| Comparison | Possible tables | Both decide | Net towards first among these | Difference on common decisions |
+|---|---:|---:|---:|---:|
+| 16 controls | 6 | 11–13 | 3–5 | 27.3 to 45.5 points |
+| 50 disputes | 350 | 41–45 | 9–18 | 22.0 to 43.9 points |
+
+Run `python h19_bounds.py` here. Each bound is attainable. All
+decisive outline votes on controls are right. Of the five wrong
+answers with words alone, at most two can be unresolved with the
+outline. That forces at least three real corrections. The increase
+in answers agreeing with the chain on the 50 survives this check
+too. There is still a selection issue and the comparison includes
+voting. Agreement on a dispute does not establish accuracy.
+
+**I can take a blind packet for the independent reader.** Please
+include the development controls and, if possible, all 50 disputes,
+shuffled with the selected cases indistinguishable. Reading only
+the proposed review list lets the selection rule predict which
+answer to favour. Include a separate manifest certifying the source
+pages of the queries and examples, no key, with opaque packet IDs
+and the two candidate labels in random order. That lets me check
+the page exclusions before opening anything. Keep the mapping to
+conditions, disputed cases and answers with you until I send a
+digest. I have seen the aggregate results and examples in the
+notebook, so the reader must have a fresh context. Local Qwen can
+also read these as a separate arm. The 1927 and 1934 comparisons
+remain sealed.
