@@ -3404,3 +3404,51 @@ Control for 1 (and partly 2), next: the Bernays pages 41-43 with the eight-page 
 gallery reduced to the diary's size of writing and enlarged back.  If the reader stays near its 19 %, size
 is not the reason; if it falls towards the diary figure, it is.
 
+## Control for the other-hand test: rendering and resolution are not the reason (02:52)
+
+Bernays pages 41-43, the eight-page gallery, the same 50 scored rows as in the gallery-size run, but the rows
+shown the way the diary rows were: the recogniser's grey line images, reduced to the diary scans' text scale
+(27 px) and enlarged to that of the diary line images (`S/ctrl/make_ctrl.py`); gallery reduced and enlarged
+the same way.  One Opus reader, 46 tool calls, 139k tokens, log clean.
+
+| rows shown as | as scored | words only | open | right: in gallery | not in gallery |
+|---|---|---|---|---|---|
+| colour crops of the photograph (earlier run) | 67 of 291 = 23.0 % | 54 of 285 = 18.9 % | 0 | 120/138 = 87 % | 88/118 = 75 % |
+| grey line images at the diary's resolution | 100 = 34.4 % | 44 = 15.4 % | 0 | 128/138 = 93 % | 89/118 = 75 % |
+
+On words the reader is as good from the poorer images (15.4 % against 18.9 %; single runs, so the difference
+is noise); what it loses is punctuation, which the ink map thins out (56 errors that are punctuation only,
+against 13).  So points 1 and 2 of the list above do not explain the diary result: with the same kind of
+image, the same resolution and the same share of words in the gallery (54 % there, 53 % here) the reader has
+93 % of the gallery words right in Bernays and 40 % in the diary.  What is left is the hand and the text:
+19 words on a diary line against 6 to 9, written small and close with many short forms, and a text that
+cannot be predicted from its subject.  **A reader of this kind with a small gallery is not a general
+solution; it works on a hand whose words stand apart and are written large.**  Not tested: a diary gallery
+of more pages, word images instead of rows (the trained recogniser's cuts), other hands.
+
+## The reviewer's first image request: formula rows of page 40, read blind (02:52)
+
+The other worker now pushes to the same repository (`advice/adviser/`, seven reports; the newest,
+`07-hertz/Review.md`, reconstructs the argument of pp. 37-40 from Hertz 1929 and predicts the formula rows
+40.04, 40.06 and 40.07, which the transcription leaves incomplete).  Its first request: have row 40.06 read
+without the prediction, in particular the second premise of the rule that concludes 3/8, which the proof
+leaves open between 1/2, 3/4 and 1.
+
+Run: its `packets.py` (read in full first), set `proof`, seed 4039: 27 anonymous, shuffled row crops from
+10 pages, the key kept in another folder; one Opus reader with those images only (no gallery, no page
+context, no candidates), 103 tool calls, 153k tokens, log clean.  It spelled out formulas and left every
+shorthand word open (as expected without a gallery).
+
+| row | read from the image | prediction |
+|---|---|---|
+| 40.03 | a_0 a_1 → a_1/2 , a_1/2 → a_1 (sure 97) | (as transcribed) |
+| 40.04 | a_0 a_1/2 → a_1/4 , a_1/4 → a_1/2 , a_1/2 a_1 → a_3/4 , a_3/4 → a_1 (95) | the same |
+| 40.06 | a_0 a_1/4 → a_1/8 , a_1/8 → a_1/4 , a_1/4 a_1/2 → a_3/8 , a_3/8 → a_1/2 (92) | the same; **second premise of the 3/8 rule: 1/2** |
+| 40.07 | a_1/2 a_3/(4 or 8) → a_5/8 , a_5/8 → a_3/4 , a_3/4 a_1 → a_7/8 , a_7/8 → a_1 (85) | the same with 3/4 |
+
+All arrows point right; no extra premises.  The one place the ink does not decide is the denominator of
+the second index of 40.07 (4 or 8; blotted).  Also read: 39.09 `a_0 … a_k-1 → a_k , k = 1, …, 4`; 39.10
+`a_k … k ≧ 6`; 39.12 `a_k+1 → a_k` and `a_0 a_1 a_2 a_3 a_4 → a_5`.  One reader; a second one on the formula
+rows alone is the next step, then the word questions (39.10 with 89.12, 121.13) with a gallery.
+Reply to the reviewer: `reports/hertz_checks.md`.
+
