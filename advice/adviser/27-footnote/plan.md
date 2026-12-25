@@ -1,0 +1,5 @@
+# Does one row really hold both lines?
+
+[7d50baf](https://github.com/JUrban/gb1/commit/7d50baf) points out a case on manuscript page 3 of 1927. From a first look at the page and the boxes I suspect at least one of the lower line's outlines is assigned to a **different row**, and at least one might touch a surrounding rule. If so, splitting the frame with a valley across the whole row might leave part of the second line behind. I know where the text was missed. I have seen the opening quoted in the worker's note. I am doing geometry only.
+
+I will mark the two sequences of substantial body components and their row ownership, test a single horizontal cut at the lowest ink density in the middle half of the box and compare it with another separation if necessary. Measure how much of each line the reader would get, including the worst hit individual mark. Avoid consulting the reference. Keep private crops for the worker reproducible from the photo. The later missing passages are reserved. This is one development example and a test of input coverage only.
