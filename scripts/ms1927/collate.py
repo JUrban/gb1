@@ -101,6 +101,8 @@ def editor_packet(args):
                     rid = f"{mapping[n]:02d}.{li:02d}"
                     f.write(f"`{rid}` {t}\n"); rows.append(dict(id=rid, name=n, li=li, line=l["line"], text=t, run=args.run))
     json.dump(rows, open(rp, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    if os.path.exists(f"{HERE}/config/editor.md"):
+        open(f"{args.out}/BRIEF.md", "w", encoding="utf-8").write(open(f"{HERE}/config/editor.md", encoding="utf-8").read())
     print(len(pages), "pages", len(rows), "rows in all,", sum(len(r["text"].split()) for r in rows), "tokens")
 
 
