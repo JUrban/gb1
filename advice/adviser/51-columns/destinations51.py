@@ -111,6 +111,13 @@ def aggregate(paths):
     for path in paths:
         with path.open() as f:
             c = counts(f)
+        pages["any_of_three"] += int(
+            bool(
+                c["repeated_move_new"]
+                or c["insert_on_moved_word"]
+                or c["new_other_row"]
+            )
+        )
         totals.update(c)
         pages.update({k: int(v > 0) for k, v in c.items() if k != "pages"})
     return {"counts": totals, "pages_with": pages}

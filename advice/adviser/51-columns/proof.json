@@ -1,0 +1,82 @@
+{
+  "left": {
+    "permutations": 5040,
+    "counts": {
+      "some_chain": 474,
+      "reverse": 24,
+      "forward": 120,
+      "both_blocks": 2,
+      "forward_first": 1
+    },
+    "orders": [
+      [
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        7,
+        8,
+        9,
+        10,
+        3,
+        5,
+        6
+      ]
+    ],
+    "observed": {
+      "some_chain": false,
+      "reverse": false,
+      "forward": false,
+      "both_blocks": false,
+      "forward_first": false
+    },
+    "declared": {
+      "some_chain": true,
+      "reverse": true,
+      "forward": true,
+      "both_blocks": true,
+      "forward_first": true
+    }
+  },
+  "right": {
+    "observed": [
+      "and",
+      "and"
+    ],
+    "assignments": {
+      "and/and": {
+        "models": 30,
+        "final_true": 30,
+        "same_term": 30,
+        "same_truth_13_14": 30,
+        "both_links": 30
+      },
+      "and/or": {
+        "models": 30,
+        "final_true": 30,
+        "same_term": 0,
+        "same_truth_13_14": 0,
+        "both_links": 0
+      },
+      "or/and": {
+        "models": 30,
+        "final_true": 30,
+        "same_term": 0,
+        "same_truth_13_14": 30,
+        "both_links": 0
+      },
+      "or/or": {
+        "models": 30,
+        "final_true": 30,
+        "same_term": 30,
+        "same_truth_13_14": 0,
+        "both_links": 0
+      }
+    }
+  }
+}

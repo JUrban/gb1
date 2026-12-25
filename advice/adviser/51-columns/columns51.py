@@ -5,6 +5,7 @@ import itertools
 import json
 import sys
 from collections import Counter
+from contextlib import ExitStack
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
@@ -66,8 +67,15 @@ def packet():
         dest = Path(ctx.run) / "readings_corrected_layout_marked"
         dest.mkdir(parents=True)
         (dest / f"{NAME}.json").write_text(json.dumps({"lines": lines}))
-        tokens = C.base(NAME)
-        ops = C.read_edits(str(PACKET / "c4"))[NAME]
+        # Close files that the project functions leave to garbage collection.
+        with ExitStack() as files:
+
+            def tracked_open(*args, **kwargs):
+                return files.enter_context(open(*args, **kwargs))
+
+            with patch.object(C, "open", tracked_open, create=True):
+                tokens = C.base(NAME)
+                ops = C.read_edits(str(PACKET / "c4"))[NAME]
     return tokens, ops
 
 
