@@ -3849,3 +3849,10 @@ for the readers.  Cost: about 550,000 tokens.
 This uses the 1927 transcription of pages 1-11 and others as material, while the planned passes on arm C
 (pages 1-10, gallery of 1929/30 only) are still to come: the two do not touch, the readers of those passes
 get the 1929/30 gallery as planned.
+
+## Gallery experiment, arm G0 (1929/30 gallery only) on pages 13, 20, 21, 90 (04:07)
+
+Two Opus readers (167k and 164k tokens, logs clean), 104 rows, 34 outlines left open.
+**149 errors of 575 = 25.9 %** (expected 26 to 33 %); per block 13: 31.9, 20: 27.1, 21: 25.4, 90: 15.7.  The
+recogniser's first reading has 39.1 % on these pages.  Third set of pages for this reader with this
+gallery: 25.8 %, 25.5 %, 25.9 %.  Arm G1 waits for the word crops of 1927 (alignment at 14 of 29 blocks).
