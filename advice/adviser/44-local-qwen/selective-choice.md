@@ -67,3 +67,64 @@ python -B "$D/selective_choice.py" --packet "$PACKET" --choice "$CHOICE" \
     --triage "$TRIAGE" --out "$SELECTION/plan.json"
 sha256sum "$SELECTION/plan.json" >"$SELECTION/plan.sha256"
 ```
+
+## Results on the same 20 pages
+
+The disagreement between the two orders passed the conditions for
+a further study. Keep the full reader for the notebooks. The advantage
+over full strict is just **one error per panel**. The prediction of a
+larger absolute saving over forward on the familiar four pages was
+wrong. It saved three there and four on the other sixteen.
+
+[Aggregate counts](selective-counts.json) · [Offline scorer](selective_eval.py) · [Tests](test_selective_eval.py)
+
+| Word errors | Pilot, 420 words | Fold 0, 545 words | Combined |
+|---|---:|---:|---:|
+| Optical first | 76 | 201 | 277 |
+| Short forward only | 68 | 191 | 259 |
+| Full GPU strict | 66 | 188 | 254 |
+| Forward plus half by order changes | 65 | 187 | 252 |
+| Forward plus half by displayed disagreement | 69 | 188 | 257 |
+| Forward plus half by length | 68 | 187 | 255 |
+| Forward plus half by forward switches | 69 | 190 | 259 |
+| Forward plus a uniform half, mean | 66.94 | 189.50 | 256.44 |
+
+The selected calls covered 44 of 76 and 117 of 213 eligible targets.
+Only 31 and 36 of those had scored references. Relative to forward,
+the pilot saved four errors and added one across three improved rows
+and one worse row. Fold 0 saved four and added none across four
+improved rows. Two and four pages improved, none worsened in total.
+The other pages tied, including pages with no selected group.
+Among equally sized uniform subsets, **16.8% and 11.8%** did at least
+as well. The length rule tied on fold 0 and needed one fewer CPU
+pass. The small differences on familiar data warrant caution.
+
+| Panel | Short plus full calls | Prompt | Generated | Full prompt | Full generated | Generated saving |
+|---|---:|---:|---:|---:|---:|---:|
+| Pilot | 8 + 9 | 78,367 | 16,548 | 81,964 | 27,605 | 40.1% |
+| Fold 0 | 32 + 24 | 221,969 | 51,943 | 207,447 | 92,281 | 43.7% |
+
+Combined generation fell 42.9%, from 119,886 to 68,491 tokens.
+Prompt volume **rose 3.8%**. The 40 CPU calls alone took about 7,139
+seconds in the original run under varying memory pressure. The
+calculation reuses frozen answers from different runs. There is no
+measured wall time for this mixed procedure.
+
+### Reproduce the scores
+
+Use the private paths from [the original choice run](choice-plan.md)
+and [grouping](triage.md). The scorer verifies the rankings, cached
+replies, source projections, row coverage and totals before scoring.
+Two runs gave byte-identical reports. A separate check rebuilt the
+order-change ranking directly from the selected strings, assigned
+each scored row to its reader and summed token-list edit distances
+with `editdistance.eval`. Both error counts and the raw usage sums
+agreed.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_selective_eval test_selective_choice test_triage_eval)
+python -B "$D/selective_eval.py" --packet "$PACKET" --choice "$CHOICE" \
+    --grouping "$TRIAGE" --selection "$SELECTION" --data "$DATA" \
+    --pilot "$PILOT" --later "$LATER" >"$SELECTION/counts.json"
+cmp "$SELECTION/counts.json" "$D/selective-counts.json"
+```

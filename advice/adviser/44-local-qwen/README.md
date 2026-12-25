@@ -2,6 +2,8 @@
 
 [GPU timing and host memory](throughput.md) · [Per-page reader records](provenance.md#the-six-records-for-each-notebook-page)
 
+[Half the full Qwen calls](selective-choice.md#results-on-the-same-20-pages) · Using disagreements between two short choices saved 42.9% of generation and two errors on 20 development pages. Prompt volume rose 3.8%.
+
 [Confidence on edits](confidence-audit.md#result-on-changed-strict-tokens) · 14 of 41 scored changes matched on real continuations despite mean stated confidence of 68%. Keep probabilities provisional.
 
 [CPU numbered choices](choice-plan.md#result-on-the-20-development-pages) used 96–97% fewer generated tokens and made six more errors per panel than GPU strict. [Merging agreed words](shared-words.md#result) saved only one error overall.
