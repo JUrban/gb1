@@ -194,5 +194,10 @@
     "model": "frozen Qwen4 H15 decisions",
     "protocol": "two orders per masked row with text and three image conditions",
     "inference": false
+  },
+  "letters-blind": {
+    "model": "frozen Qwen4 H15c decisions",
+    "protocol": "two orders, identical prompts and conditional permutations",
+    "inference": false
   }
 }

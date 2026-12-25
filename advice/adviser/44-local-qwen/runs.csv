@@ -98,3 +98,4 @@ q4-h15c-bare-forward,qwen4-q5,h15c.py,28cf5a1,1929-30,blind letter identificatio
 q4-h15c-bare-reverse,qwen4-q5,h15c.py,28cf5a1,1929-30,blind letter identification bare reverse on both development panels,0,,h15c.md
 q4-h15c-guide-forward,qwen4-q5,h15c.py,28cf5a1,1929-30,blind letter identification guide forward on both development panels,0,,h15c.md
 q4-h15c-guide-reverse,qwen4-q5,h15c.py,28cf5a1,1929-30,blind letter identification guide reverse on both development panels,0,,h15c.md
+q4-h15c-paired,letters-blind,h15c_eval.py,11ddd22,1929-30,blind choice with exact within-question comparisons,,q4-h15c-bare-forward q4-h15c-bare-reverse q4-h15c-guide-forward q4-h15c-guide-reverse,h15c.md
