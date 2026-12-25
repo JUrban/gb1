@@ -1,0 +1,483 @@
+{
+  "targets": [
+    3,
+    4,
+    26,
+    27,
+    28,
+    55,
+    56,
+    60,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    114,
+    115
+  ],
+  "runs": [
+    [
+      3,
+      4
+    ],
+    [
+      26,
+      27,
+      28
+    ],
+    [
+      55,
+      56
+    ],
+    [
+      60
+    ],
+    [
+      103,
+      104,
+      105,
+      106,
+      107,
+      108
+    ],
+    [
+      114,
+      115
+    ]
+  ],
+  "rows_tokens_errors": [
+    97,
+    545,
+    201
+  ],
+  "other_on_page": {
+    "total": 9,
+    "by_run": [
+      4,
+      0,
+      0,
+      4,
+      1,
+      0
+    ]
+  },
+  "next_on_page": {
+    "total": 5,
+    "by_run": [
+      4,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "rule": {
+      "changes": 5,
+      "help": 0,
+      "harm": 4,
+      "ties": 1,
+      "rows_changed": 5,
+      "saved": -4
+    }
+  },
+  "physical": {
+    "near": {
+      "row_new": {
+        "total": 2,
+        "by_run": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "page_new": {
+        "total": 2,
+        "by_run": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "page_new_exclusive": {
+        "total": 2,
+        "by_run": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "targets_empty": [
+        26,
+        104,
+        105,
+        108,
+        114,
+        115
+      ],
+      "rule": {
+        "changes": 1,
+        "help": 0,
+        "harm": 1,
+        "ties": 0,
+        "rows_changed": 1,
+        "saved": -1
+      }
+    },
+    "far": {
+      "row_new": {
+        "total": 0,
+        "by_run": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "page_new": {
+        "total": 0,
+        "by_run": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "page_new_exclusive": {
+        "total": 0,
+        "by_run": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "targets_empty": [
+        4,
+        26,
+        55,
+        56,
+        60,
+        105
+      ],
+      "rule": {
+        "changes": 6,
+        "help": 0,
+        "harm": 5,
+        "ties": 1,
+        "rows_changed": 6,
+        "saved": -5
+      }
+    },
+    "swaps": {
+      "row_new": {
+        "observed": 2,
+        "pair_deltas": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "at_least": 64,
+        "assignments": 256,
+        "min": -2,
+        "max": 2
+      },
+      "page_new": {
+        "observed": 2,
+        "pair_deltas": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "at_least": 64,
+        "assignments": 256,
+        "min": -2,
+        "max": 2
+      }
+    }
+  },
+  "available": {
+    "near": {
+      "row_new": {
+        "total": 3,
+        "by_run": [
+          2,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "page_new": {
+        "total": 3,
+        "by_run": [
+          2,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "page_new_exclusive": {
+        "total": 2,
+        "by_run": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      "targets_empty": [
+        108,
+        114,
+        115
+      ],
+      "rule": {
+        "changes": 2,
+        "help": 0,
+        "harm": 1,
+        "ties": 1,
+        "rows_changed": 2,
+        "saved": -1
+      }
+    },
+    "far": {
+      "row_new": {
+        "total": 1,
+        "by_run": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "page_new": {
+        "total": 1,
+        "by_run": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "page_new_exclusive": {
+        "total": 0,
+        "by_run": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "targets_empty": [
+        55,
+        56,
+        60
+      ],
+      "rule": {
+        "changes": 9,
+        "help": 0,
+        "harm": 7,
+        "ties": 2,
+        "rows_changed": 9,
+        "saved": -7
+      }
+    },
+    "swaps": {
+      "row_new": {
+        "observed": 2,
+        "pair_deltas": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "at_least": 64,
+        "assignments": 256,
+        "min": -2,
+        "max": 2
+      },
+      "page_new": {
+        "observed": 2,
+        "pair_deltas": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "at_least": 64,
+        "assignments": 256,
+        "min": -2,
+        "max": 2
+      }
+    }
+  },
+  "reference": {
+    "near": {
+      "row_new": {
+        "total": 2,
+        "by_run": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "page_new": {
+        "total": 2,
+        "by_run": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "page_new_exclusive": {
+        "total": 2,
+        "by_run": [
+          2,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "targets_empty": [
+        26,
+        104,
+        105,
+        108,
+        114,
+        115
+      ]
+    },
+    "far": {
+      "row_new": {
+        "total": 0,
+        "by_run": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "page_new": {
+        "total": 0,
+        "by_run": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "page_new_exclusive": {
+        "total": 0,
+        "by_run": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "targets_empty": [
+        4,
+        26,
+        55,
+        56,
+        60,
+        105
+      ]
+    },
+    "swaps": {
+      "row_new": {
+        "observed": 2,
+        "pair_deltas": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "at_least": 64,
+        "assignments": 256,
+        "min": -2,
+        "max": 2
+      },
+      "page_new": {
+        "observed": 2,
+        "pair_deltas": [
+          1,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "at_least": 64,
+        "assignments": 256,
+        "min": -2,
+        "max": 2
+      }
+    }
+  }
+}

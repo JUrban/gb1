@@ -1,0 +1,9 @@
+# Which of those two points should we actually want?
+
+In the [archived proxy](plan.md) a perfect borrower can gain just two edits from the physical continuation. The words are **der** on 3.05 and **und** on 4.09. A later line of the same page can supply **Paare** on 108.12. I have seen the recogniser strings, references, alignments and word locations. Before the new numerical and photographic comparisons I make these predictions.
+
+* I expect the ink on 3.05 to favour **den**, which is already in the first reading. *Unter den jüngeren Mathematikern* is normal German. The reference has *der*, and its word alignment is weak. Check the abbreviated article against hand-aligned, undisputed *den* and *der* outside the whole query fold. Use the earlier kit 16 cosine on normalised shape and size. Compare the mean of the three best scores per spelling with different donor pages. Check whether the same test recognises both words on known examples, excluding 3.05 throughout. Inspect the whole sentence as well, since the last noun might be the error.
+* In the list of references on 4.09 the initials suggest Whitehead and Russell, *Principia Mathematica*. Check whether the mark between the names is an ordinary shorthand *und*, a different conjunction convention, or a printed-style symbol. I expect the abbreviation chain to supply stronger evidence than a copy of *und* from a passage of prose.
+* On 108.12 the first reader has *für* where the label says *Paare*. The list of three kinds, followed by a statement about which pairs can be formed, predicts *Paare*. I expect at least one of the next line's two *Paare* to be more similar by the same shape score than all but at most one exact *für* on other pages. Check the two nearest rivals and the numbering.
+
+These three cases are selected after scoring. Compare with the photos locally. The word boxes were obtained with transcription assistance. No change of the label, benchmark or edition follows.
