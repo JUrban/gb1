@@ -35,3 +35,30 @@ and 63 of 1934) led to a third session under the same conditions,
 again with a private handover. No first reading was replaced.
 Session continuity is a possible source of variation within the
 Astra arm. Count a page once regardless of session boundaries.
+
+### Partial checkpoint on 25 December, 23:29 UTC
+
+[These 11 digests](notebook-checkpoint.json) commit to 644 private receipts.
+They cover the common packet, both optical settings and 173 optical pages,
+the 99 + 63 Astra first readings, and the first 51 pages per notebook
+in each of the three Qwen layers (calls, strict and best). Further pages
+can be appended. This records neither a completed transcription nor a
+comparison. No contextual readings are included. The independent reader
+is currently interrupted, with 11 first readings outstanding.
+
+To check those same prefixes later, use the original private ledger and
+file tree. From this directory run
+
+```
+python notebook_checkpoint.py --root "$ROOT" --ledger "$LEDGER" --check notebook-checkpoint.json
+```
+
+For each run, hash the concatenation of ASCII lines
+`receipt_sha256  run/unit.json\n` with SHA-256, two spaces after the
+lowercase hex digest, in [queue order](transfer.py) within each notebook.
+Put the optical settings receipt before its pages. Packet preparation
+has a single batch receipt. The check verifies the identities and
+parent links, hashes the underlying files without interpreting their
+contents, and requires unchanged receipt bytes. Keep the final comparison
+[gate](paired-notebooks.md) closed until both complete readings and
+the contextual pass are recorded.

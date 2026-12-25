@@ -1,0 +1,49 @@
+{
+  "format": 1,
+  "runs": {
+    "a1c-1927-v1": {
+      "receipts": 111,
+      "sha256": "b1b7a225c13b364baca073ce4be7558c91846bca9e9ef48fae806fd876e91d42"
+    },
+    "a1c-1934-v1": {
+      "receipts": 64,
+      "sha256": "0b289a1c9f9551def5a341fa804141a0961166a427e3fce02d24e4745c2c5d35"
+    },
+    "astra-1927-v1": {
+      "receipts": 99,
+      "sha256": "8de731a72fa8e4f46167f58491a7af4bda7c8be178a180e0f5af09f1f61e1bb5"
+    },
+    "astra-1934-v1": {
+      "receipts": 63,
+      "sha256": "4c2011e72ccb50749780eeedb08abdcb6dfc0e229ebc7cac371c42537f271a47"
+    },
+    "packet-prep": {
+      "receipts": 1,
+      "sha256": "d39b6848405b24610f1fe8974fe1ea2d44bed6167ba74a334be51f48ec923ddf"
+    },
+    "q4-1927-v1": {
+      "receipts": 51,
+      "sha256": "cbc7a2410099200a7c63f740f2e4dde26f04e41d9c2415bc1681ea3d2c4301d2"
+    },
+    "q4-1927-v1-best": {
+      "receipts": 51,
+      "sha256": "5dda9d289363ec6bec9e7e4bbe931397b0538cdfe87dbcad292deff7d7519c09"
+    },
+    "q4-1927-v1-strict": {
+      "receipts": 51,
+      "sha256": "feebe8da6c2f0895a9347faa6512e5ab960fcbbdd88654706f4e61c948a6db43"
+    },
+    "q4-1934-v1": {
+      "receipts": 51,
+      "sha256": "071b6a71d8e7d75bebd5b60dc76b4787d6436957d80fb3ffa045509ed29b190e"
+    },
+    "q4-1934-v1-best": {
+      "receipts": 51,
+      "sha256": "59682425951367ffec188413d23d83c79d87fc7e202b1461b41a619e2385c806"
+    },
+    "q4-1934-v1-strict": {
+      "receipts": 51,
+      "sha256": "6a94bfe50e7582afed1d76ce429d00f55b1d5c0ae73e36944529de81938479b1"
+    }
+  }
+}
