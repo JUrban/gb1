@@ -93,3 +93,15 @@ def test_marked_keeps_struck_words_visible():
     used = [e for e in ANS if lp.used(e)]
     t = lp.present_run([dict(name="p", lines=LINES, rows=used, marks=[], number=None, order=None)], "mark", True)[0]["p"]
     assert t[1] == "a ~~b~~ c x y p q d e" and t[3] == "~~weg~~ ~~damit~~ ~~ganz~~"
+
+
+def test_repeated_position_or_row_does_not_duplicate_ink():
+    # Keep two identical words at *different* positions and each source position once.
+    lines = [dict(line=0, lm_text="ziel"),
+             dict(line=1, lm_text="ein ein zwei"),
+             dict(line=2, lm_text="drei")]
+    move = dict(row=1, role="insertion", target=dict(row=0, after_word=1), sure="sure")
+    t = lp.present(lines, [dict(move, words=[2, 1, 2])], False, True)
+    assert t == {0: "ziel ein ein", 1: "zwei", 2: "drei"}
+    t = lp.present(lines, [dict(move, continues=[2, 1, 2])], False, True)
+    assert t == {0: "ziel ein ein zwei drei", 1: "", 2: ""}

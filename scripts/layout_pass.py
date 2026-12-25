@@ -149,11 +149,19 @@ def present_run(pages, struck, moves):
                         notes.append(f"{P['name']} row {e['row']}: no mark found on page {t['page']}; put at its end")
                 else:
                     tgt = (P["name"], t.get("row")); after = int(t.get("after_word") or 0)
+                # A position or row can appear twice in a reader's list. Preserve the first
+                # occurrence and the requested order. Equal spellings at distinct positions stay.
                 if e.get("words"):
                     pos = [int(x) for x in e["words"] if 1 <= int(x) <= len(toks[src]) and int(x) not in taken[src]]
+                    if len(set(pos)) < len(pos):
+                        notes.append(f"{P['name']} row {e['row']}: repeated word position in one move; counted once")
+                        pos = list(dict.fromkeys(pos))
                     mv = dict(kind="words", src=src, pos=pos, tgt=tgt, label=f"{P['name']} row {e['row']}")
                 else:
                     rows = [k for k in [src] + [(P["name"], r) for r in e.get("continues") or []] if k in toks and k not in whole]
+                    if len(set(rows)) < len(rows):
+                        notes.append(f"{P['name']} row {e['row']}: repeated row in one move; counted once")
+                        rows = list(dict.fromkeys(rows))
                     mv = dict(kind="rows", rows=rows, tgt=tgt, label=f"{P['name']} row {e['row']}")
                 if tgt not in toks or tgt == src or (mv["kind"] == "rows" and (not mv["rows"] or tgt in mv["rows"])):
                     notes.append(f"{mv['label']}: target row {tgt[1]} missing or part of the moved text; left in place"); continue
