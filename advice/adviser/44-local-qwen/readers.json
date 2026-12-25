@@ -150,5 +150,10 @@
     "model": "frozen Qwen4 choices",
     "protocol": "exact rank permutation by page and list size",
     "inference": false
+  },
+  "edit-confidence-audit": {
+    "model": "frozen Qwen4 changes and historical corrector table",
+    "protocol": "stated and transferred probabilities on emitted edits",
+    "inference": false
   }
 }

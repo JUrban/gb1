@@ -1,0 +1,155 @@
+{
+  "panels": {
+    "pilot": {
+      "counts": {
+        "substitution": 26,
+        "emitted": 30,
+        "scored": 21,
+        "collision": 0,
+        "undeclared": 4,
+        "scored_undeclared": 3,
+        "preferred_category_diff": 0,
+        "preferred_sure_diff": 0,
+        "reversed_category_diff": 0,
+        "reversed_sure_diff": 0,
+        "inserted": 4,
+        "deleted": 4
+      },
+      "paired": {
+        "n": 18,
+        "hits": 13,
+        "raw": {
+          "mean": 0.652778,
+          "brier": 0.18875
+        },
+        "table": {
+          "mean": 0.621372,
+          "brier": 0.19768
+        }
+      },
+      "raw_90": {
+        "n": 0
+      },
+      "anchored": {
+        "n": 11,
+        "hits": 7,
+        "raw": {
+          "mean": 0.659091,
+          "brier": 0.214318
+        },
+        "table": {
+          "mean": 0.618636,
+          "brier": 0.220705
+        }
+      },
+      "qualified": false
+    },
+    "near": {
+      "counts": {
+        "substitution": 108,
+        "emitted": 117,
+        "scored": 47,
+        "collision": 0,
+        "undeclared": 10,
+        "scored_undeclared": 6,
+        "preferred_category_diff": 0,
+        "preferred_sure_diff": 0,
+        "reversed_category_diff": 0,
+        "reversed_sure_diff": 0,
+        "deleted": 14,
+        "inserted": 9
+      },
+      "paired": {
+        "n": 41,
+        "hits": 14,
+        "raw": {
+          "mean": 0.682927,
+          "brier": 0.305976
+        },
+        "table": {
+          "mean": 0.62402,
+          "brier": 0.288417
+        }
+      },
+      "raw_90": {
+        "n": 1,
+        "hits": 0,
+        "raw": {
+          "mean": 0.9,
+          "brier": 0.81
+        },
+        "table": {
+          "mean": 0.7463,
+          "brier": 0.556964
+        }
+      },
+      "anchored": {
+        "n": 19,
+        "hits": 6,
+        "raw": {
+          "mean": 0.663158,
+          "brier": 0.313158
+        },
+        "table": {
+          "mean": 0.631753,
+          "brier": 0.295795
+        }
+      },
+      "qualified": false
+    },
+    "far": {
+      "counts": {
+        "substitution": 111,
+        "emitted": 121,
+        "scored": 51,
+        "collision": 1,
+        "undeclared": 6,
+        "scored_undeclared": 6,
+        "preferred_category_diff": 0,
+        "preferred_sure_diff": 0,
+        "reversed_category_diff": 0,
+        "reversed_sure_diff": 1,
+        "deleted": 14,
+        "inserted": 10
+      },
+      "paired": {
+        "n": 45,
+        "hits": 21,
+        "raw": {
+          "mean": 0.653333,
+          "brier": 0.285333
+        },
+        "table": {
+          "mean": 0.609042,
+          "brier": 0.271945
+        }
+      },
+      "raw_90": {
+        "n": 2,
+        "hits": 1,
+        "raw": {
+          "mean": 0.9,
+          "brier": 0.41
+        },
+        "table": {
+          "mean": 0.7594,
+          "brier": 0.317288
+        }
+      },
+      "anchored": {
+        "n": 27,
+        "hits": 13,
+        "raw": {
+          "mean": 0.662963,
+          "brier": 0.273148
+        },
+        "table": {
+          "mean": 0.617033,
+          "brier": 0.263592
+        }
+      },
+      "qualified": false
+    }
+  },
+  "qualified": false
+}

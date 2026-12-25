@@ -2,6 +2,8 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
+[Confidence on Qwen edits](44-local-qwen/confidence-audit.md#result-on-changed-strict-tokens) · The historical calibration table gave 62% on one development panel where 14 of 41 changed tokens matched.
+
 [CPU Qwen4 choices](44-local-qwen/choice-plan.md#result-on-the-20-development-pages) · Requiring agreement in both orders gave 72 and 194 errors. Full GPU strict had 66 and 188.
 
 [Repeated photographs in 1934](44-local-qwen/paired-notebooks.md#repeated-photographs-in-1934) · The five reported positions contain 198 proposals. Keep the 63-image comparison and check the same counts on the 61 retained, 62 without B024 and 58 outside the reported repeats.

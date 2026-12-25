@@ -77,3 +77,56 @@ D=advice/adviser/44-local-qwen
 (cd "$D" && python -B -m unittest -q test_confidence_audit test_shared_words)
 python -B "$D/confidence_audit.py" --data "$DATA" --pilot "$RUN" --later "$NEXT"
 ```
+
+## Result on changed strict tokens
+
+**Keep the stated certainty as a reader annotation.** The historical
+table failed the transfer conditions. I would avoid assigning its
+probability to a new Qwen edit. On the real continuation arm the table
+puts the mean at 62%, while just 14 of 41 matched. The stricter
+alignment leaves 6 of 19 matches. This concerns changed tokens only.
+It says little about unchanged tokens or errors removed by deletions.
+
+[Counts](confidence-counts.json) · [Check using the production renderer](confidence_replay.py)
+
+| Matched changed tokens | Exact / scored | Observed | Raw mean | Table mean | Brier raw / table |
+|---|---:|---:|---:|---:|---:|
+| Pilot | 13 / 18 | 72.2% | 65.3% | 62.1% | .1888 / .1977 |
+| Real next passage | 14 / 41 | 34.1% | 68.3% | 62.4% | .3060 / .2884 |
+| Distant passage | 21 / 45 | 46.7% | 65.3% | 60.9% | .2853 / .2719 |
+| Pilot, anchored | 7 / 11 | 63.6% | 65.9% | 61.9% | .2143 / .2207 |
+| Real, anchored | 6 / 19 | 31.6% | 66.3% | 63.2% | .3132 / .2958 |
+| Distant, anchored | 13 / 27 | 48.1% | 66.3% | 61.7% | .2731 / .2636 |
+
+Lower Brier scores mean smaller average squared prediction errors.
+The table helped on both versions of fold 0, yet left a gap of
+28.3 percentage points on the real continuation. The pilot had fewer
+than 20 paired cases and the table increased its Brier score. There
+were zero, one and two stated percentages of at least 90 in the
+respective scored sets, with zero, zero and one correct. That is
+insufficient evidence for a high-confidence release rule. The two
+continuation conditions use the same pages and their changed-token
+sets can differ. Pooling them would count some evidence twice.
+
+| Panel | Substitutions | Insertions | Deletions | Changed emissions with a reference | Of these without a declaration |
+|---|---:|---:|---:|---:|---:|
+| Pilot | 26 | 4 | 4 | 21 | 3 |
+| Real next passage | 108 | 9 | 14 | 47 | 6 |
+| Distant passage | 111 | 10 | 14 | 51 | 6 |
+
+The two declaration rules agreed on category and percentage across
+all 268 changed emissions. Only one emission, in the distant arm,
+matched more than one declaration. Reversing the declaration list
+changed that percentage but left its category unchanged. The
+synthetic ambiguity cannot explain the calibration gaps here.
+
+The main audit verified earlier replies offline. A separate check
+passed the same first and strict strings and original declarations
+through `corrected_line` and counted the returned word records. It
+reproduced all three main sample sizes, hits, table means and table
+Brier scores to six decimal places.
+
+```bash
+python -B "$D/confidence_replay.py" --data "$DATA" --pilot "$RUN" --later "$NEXT" \
+  --counts "$D/confidence-counts.json"
+```

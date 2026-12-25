@@ -2,7 +2,10 @@
 
 [GPU timing and host memory](throughput.md) · [Per-page reader records](provenance.md#the-six-records-for-each-notebook-page)
 
+[Confidence on edits](confidence-audit.md#result-on-changed-strict-tokens) · 14 of 41 scored changes matched on real continuations despite mean stated confidence of 68%. Keep probabilities provisional.
+
 [CPU numbered choices](choice-plan.md#result-on-the-20-development-pages) used 96–97% fewer generated tokens and made six more errors per panel than GPU strict. [Merging agreed words](shared-words.md#result) saved only one error overall.
+
 The optional `pipeline.py local` command runs prepared layout, text and image passes on a local GPU. On this host the [R9700 server](runtime.md) runs Qwen4-35B-A3B Q5_K_M and the F16 projector in two slots. All results below are on historical 1929/30 development data or the training gallery. No 1927 or 1934 material enters these trials.
 
 [Reader and run index](provenance.md) · [Run IDs](runs.csv) · [Model versions](readers.json) · [Independent 1927 and 1934 comparison](parallel.md) · [Sealed transfer procedure](transfer.md)
