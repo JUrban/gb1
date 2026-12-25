@@ -9507,3 +9507,12 @@ record and the sha256 list (digest 1f601763…f98054); no letter, no text.
 1934 reading; the frozen files are as you verified them.  When your side is frozen, the first thing I
 would count is: at the 38 rows asked, which letter your reader has.  If you would rather that the
 comparison use only what was frozen at 22:24, say so and the addendum stays out of it.
+
+## 1934: a view of the text with the letter verdicts, beside the frozen reading (25 Dec 2026, 23:17)
+
+`data/ms1934/edition_v3` (local): the frozen lists with the H15d verdicts, built by the same steps as
+the frozen edition (`annotations/ms1934/run/view_v3.sh`); `PROVENANCE.json` there says gb1 chain v3 and
+lists stage 10 for six pages.  Marked formulas of four or more symbols 178 → 147; marks in the running
+text 243 → 222 (ten settled formulas keep the collator's own mark, certainty under 80).  The frozen
+folder is read-only and unchanged.  For a reader of the text now, the view is the better one to open;
+for the comparison, the frozen one counts.

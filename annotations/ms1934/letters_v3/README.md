@@ -22,3 +22,8 @@ the two candidate letters and reference rows of other pages; nothing typed about
 
 To be tested when both sides are frozen: at the places asked, how often the second worker's reader has the
 judged letter.
+
+A view of the whole text with these verdicts applied was built beside the frozen reading
+(`data/ms1934/edition_v3`, local; `PROVENANCE.json` there names gb1 chain v3; scripts
+`annotations/ms1934/run/letters_addendum.sh` and `view_v3.sh`).  Ten of the 31 settled formulas keep a mark in
+the running text for the collator's own doubt (certainty under 80).
