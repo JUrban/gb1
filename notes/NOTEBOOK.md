@@ -6679,3 +6679,30 @@ and agrees with the blind reader (two readers who did not see each other's answe
 99.12 with the unlabelled pair, the row stays open and says that two readers disagree; for 59.04 the
 entry becomes *Richtung* only if the judge finds the beginning of 17.13 in it, otherwise it stays
 "[Achtung or Richtung]" with what the judge saw.
+
+## Result: the second judge leans to the other worker's reading at all three places (14:04)
+
+One Opus reader, 122,753 tokens, 30 tool calls, tool log clean (only its own folder).  Key
+(`S/advk/keys/key.json`): A = the word of 99.18, B = 99.03, C = 99.12, D = first word of 59.04; X1 =
+end of 99.18, X2 = end of 99.17, X3 = heading line of 59.  Stage 1 was written before stage 2 was opened.
+
+* **99.12** (expected with *trivial-*, 0.55): **not as expected.**  A = B one word ("certain"), C the
+  same stem with the wave of an ending.  Nearest labelled words *trivial* 33.27 and *trivialen* 43.20
+  (same beginning, same final loop, same wave), but the five labelled forms all end their stem in a
+  sharp spur at the lower left and A, B, C have a straight slant into a rounded foot: identity "a guess,
+  and rather unlikely", a different word with the same beginning and end "probable".
+* **The sign of 99.17/18** (expected *oder* 0.45, *bis* 0.25): **not as expected.**  One sign in both
+  rows, the *bis* of 30.01 "certain as a matter of shape" (one labelled example); not *oder* (heavy leg
+  in six of six), not *und*.
+* **First word of 59.04** (expected: not the beginning of *Richtung*, 0.5): as expected.  Everything
+  after the first stroke is *Richtung* 17.13; the first stroke is level and meets the up-stroke above
+  its foot; the first sign of the same line has the falling stroke of *Richtung*, so the writer keeps
+  the two apart.
+
+**By the rule** nothing becomes "supported by the ink": the two readers disagree at 99.12 and at the
+sign, and there is no labelled *Achtung*.  The rows of `notes/transcription_doubts.md` now carry both
+readers' findings and name the other worker's reading (*Tripeln*, *bis*, *Achtung*) as the better
+supported; `reports/hertz_checks.md` 2g has the table.  What I take from it: my blind reader's
+"probable" was wrong twice where a judge with labelled examples of every candidate looked at single
+strokes (spur or rounded foot; leg or no leg).  A reader without labelled examples of the alternatives
+ranks by overall likeness; that is weaker evidence than I had treated it as.

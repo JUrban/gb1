@@ -415,6 +415,28 @@ The first word of the sentence in 59.04 stays open between *Achtung* and *Richtu
 `notes/transcription_doubts.md` (last section) and at the head of block D of the edition pages 32, 33,
 58, 59, 99, 106 and 107.
 
+**A second judge for these three places (afternoon; 123,000 tokens, 30 tool calls, tool log clean).**
+Plan, expectation and rule were in the notebook before the packet was built.  The judge was told no
+candidate and got 24 labelled rows of the manuscript, shuffled (five *trivial-*, the only *bis*, five
+*oder*, four *und*, *Richtung*, four *Betrachtung*, *Betracht*, three words in A-…-ung), four unlabelled
+outlines and, after its first answer was written, the two row ends and the heading line.
+
+| place | what I expected | what the judge found |
+|---|---|---|
+| 99.12 | with the labelled *trivial-* words, apart from the pair 99.03 = 99.18 (0.55) | 99.03 and the word of 99.18 are one word ("certain") and 99.12 is the same stem with the wave of an ending ("certain for the stem").  Against *trivial-*: beginning, final loop and the wave of *trivialen* 43.20 agree; but all five labelled forms run out in a sharp spur at the lower left on a bent stem, the three outlines of page 99 have a straight slant into a rounded foot, "5 of 5 against 3 of 3, with no intermediate form".  The same word as *trivial-*: "a guess, and rather unlikely" |
+| the sign of 99.17 / 99.18 | *oder* (0.45), *bis* (0.25) | one sign in both rows ("certain"), and it is the *bis* of 30.01, "certain as a matter of shape": ring at the upper right closing on the up-stroke, no leg.  All six *oder* have an upright bowl, a level joining stroke and a heavy leg; not *und* |
+| first word of 59.04 | beginning not that of *Richtung*, ending as in *Betrachtung* (0.5) | from the foot of the long up-stroke to the end it is *Richtung* 17.13 ("certain"); the beginning is a level stroke meeting the up-stroke above its foot, where *Richtung* and *richtiger* have a short falling stroke meeting it at the foot, and the first sign of the same line has that falling stroke.  "Probably a different word that ends exactly as Richtung" |
+
+Two of my three expectations were wrong, and in the same direction: at all three places the judge's
+finding is what the other worker's reading needs (*Tripeln* begins and ends like *trivialen* and is
+another word; *bis*; a word in *-chtung* that does not begin like *Richtung*).  By the rule fixed
+beforehand none of the three is entered as "supported by the ink": for 99.12 and for the sign the two
+readers disagree (the blind reader had 99.12 with *trivialen* and the sign as *oder*, both "probable"),
+and for 59.04 no labelled *Achtung* exists.  What has changed is the ranking: each row of the doubts
+table now names the other worker's reading as the better supported one and says on what.  The limit is
+the same as before: one labelled *bis*, no labelled *Tripel*, no labelled *Achtung* in the 56
+transcribed pages we have rows for.
+
 ## 3. Still to do
 
 * 124.03: the small word before *Ordnung*.
