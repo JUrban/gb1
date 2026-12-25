@@ -3718,3 +3718,11 @@ Per block, arm P: 1: 26.0, 2: 33.3, 3: 44.0, 4: 41.8, 6: 38.1, 7: 33.5, 8: 41.0,
 
 Still to come under the plan: arm C (A1c, training until about 06:20) with the two passes on pages 1-10;
 the ten recovered leaves (supplementary run started 03:37).
+
+## 1927: the ten recovered leaves (03:41)
+
+Supplementary run of arm P on the ten photographs with two loose leaves (repaired page finder, same
+settings; 03:37-03:40): 20 pages, of which the ten leaves that the first run lost are added to the reading
+(`data/ms1927/P_all`).  The five blocks on them: 73: 132 / 219 = 60.3 %, 81: 22 / 34 = 64.7 %, 84: 15 / 68 = 22.1 %,
+101: 13 / 36 = 36.1 %, 105: 27 / 48 = 56.2 %.  **With them: 24 blocks, 1,793 errors of 4,034
+reference words = 44.4 %** (first run, 19 blocks: 43.6 %).  Blocks 1-10 are not affected.
