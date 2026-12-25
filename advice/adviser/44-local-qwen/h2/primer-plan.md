@@ -18,3 +18,21 @@ Keep the target image, enlargement and notation conventions of the earlier large
 Freeze both full sets of responses before scoring. Use the same [ordered expression comparison](symbols.py), only labelled target rows, including rows with no marked expression. Report exact expression matches, reference and output counts, missing and extra expressions, symbol edit totals, changes by page, malformed answers, and how often output expressions also occur in the guide. Compare to the original enlarged outputs on precisely the same subset. Also count agreement under the shared formula normaliser with and without letter styles, separately from the primary comparison.
 
 **Prediction and decision.** The illustrated guide saves at least four more exact expressions than the text guide, equals or beats the original enlarged arm in exact count, and reduces total symbol edits versus the text guide. Require all three to justify a larger trial. A guide may encourage copying or extra output. Show those costs. This comparison tests a rendered sheet including its extra visual tokens. It cannot alone identify which image or notation helped.
+
+## Replication
+
+The projection chose 49.23 and 49.29, 78.05 and 78.06, and the negative 49.05. [Reader and guide](primer.py) · [Scorer](primer_score.py) · [Separate H6 proposal](h6.md). For isolation the actual local reader runs in an archive of commit 57f9931 with only its source directory, `scripts/qwen_local.py` and the two example TSVs. The scorer uses a separate copy that includes the five target TSVs and the shared normaliser.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen/h2
+(cd "$D" && python -B -m unittest -q test_primer test_primer_score test_symbols)
+python -B "$D/primer.py" prepare --data "$DATA" --out "$GUIDE"
+python -B "$D/primer.py" read --data "$DATA" --out "$GUIDE"
+sha256sum "$GUIDE/frozen.json" > "$GUIDE/answers.sha256"
+python -B "$D/primer_score.py" --data "$DATA" --out "$GUIDE" --large "$LARGE" > "$GUIDE/replay.log"
+sed -n '/^{$/,$p' "$GUIDE/replay.log" > "$GUIDE/counts.json"
+sha256sum -c "$GUIDE/answers.sha256"
+```
+
+LARGE is the existing [enlarged arm](encoding-plan.md). The reader rechecks the prepared sheet and labels before a run. Reuse an interrupted read unchanged. Each request digest covers the exact serialized body. The scorer first runs every new request again against the cache with HTTP disabled. The comparison under the shared normaliser expands only the two local shorthands for Fraktur capitals and sequent arrows. It cannot certify logical equivalence. Guide excess counts copies above the number of occurrences of the same expression in that row's marked reference. A copy can occur by chance.
