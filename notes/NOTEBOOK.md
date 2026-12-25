@@ -8260,8 +8260,8 @@ facing 27 → 25 → 26 of 346, formulas 44 of 60. The layout record's gain is o
 margin read at its place, ten words).
 
 *Against what I wrote before.* Words "move little": yes (19 → 18). Repairs at least twice the breaks: no
-(1 against 3 over the eight pages; the three are a heading of two words that a collator deleted as a
-repeated frame, and a plural changed at certainty 60 which the collator's own summary calls a doubt).
+(1 against 3 over the eight pages; the three are two words read as one compound at certainty 65 and a plural made a singular at
+certainty 60, which the collator's own summary calls a doubt; corrected 25 Dec 2026 20:33, see the next entry).
 Formulas at least 70 %: 67 % on the clean rows, 71 % with all rows. The rule (net worse by five words or
 more: take word replacements below 85 out of the edition) does not apply: net 2 worse on 625 words. On the
 held-back 1927 blocks the same question by threshold: applied from 60, 70, 80: 235, 236, 239 differing words,
@@ -8291,3 +8291,56 @@ fair text alone and types the formulas: about four in five right as written, mos
 single letters. (3) Endings are the largest real class and no pass repairs them; the collator's ending
 changes at 60 are coin tosses. (4) A scorer that knows word division (weg gelassen = weggelassen) would
 take a third off the counted difference here; on 1927 I have not measured how much.
+
+### 25 Dec 2026, 20:33: H10 afterwards: a correction, the old row count for the adviser, endings; H11 registered
+
+*Correction.* In the entry above I wrote that two of the three words the second pass broke were a heading
+deleted as a repeated frame. Wrong: I had not looked. The collator's lines (`annotations/collation_2930`):
+page 31 row 11, "axiomatisches system" replaced by one compound at certainty 65 (the editor had proposed
+it); page 52 row 10, a plural made singular at certainty 60. All word changes applied on the eight pages:
+one punctuation, these two (both wrong by the transcription) and one inserted "ist" at 72 (right).
+
+*For the adviser (page-cost.md: "report its own pre-edit page total on the same row selection").* In the
+rehearsal's convention (row by row, tokens with punctuation attached, a formula one mark; 420 tokens on
+the unseen pages, 312 on the facing ones): first chain 39 and 23; after layout record and second pass 42
+and 29. Of the +3 on the unseen pages: +4 is row 21 of page 53, where the layout record puts a piece in the
+transcription's order and the row key has it in row order (the page count, key in the transcription's
+order, has no difference there), −1 punctuation at a typed formula. Of the +6 on the facing pages: 3 the
+broken words above, 1 a quotation mark alone in a frame that was deleted, 2 formulas typed in rows where
+the row key has no mark. So in that convention too the second pass changes words by −1 +3 and the rest is
+order and marks. Your figures (A1 first 76, archived image pass 43) are from the development archive; the
+rehearsal run was a later reading of the photographs, 39 by the same scorer: different runs, as you say.
+Your 2f2ebde (formulas opaque when punctuation is joined) is taken over; re-applied, token lists of all
+92 pages identical, five pages change by a space inside a formula, tests 147/147.
+
+*Endings, looked at.* The six ending differences on the unseen pages, in their sentences: at three the
+**transcription** has a form that is not grammatical where the reading has the grammatical one ("Bei
+elementare Theorien", "durch Einsetzung aus identische [Formeln]", "von zwei Argumente": TeX lines 3043,
+3047, 3746); the other three are open (wird/werde, entgegengesetzte/-n, jede/jeder). The transcription
+gives such an ending as the shorthand has it, i.e. not at all; the chain supplies it. So of the 18
+counted differences at most 7 are the chain's (4 words, 3 endings): under 2 % on these pages.
+
+*The same question for 1927, in sums* (`S/h2/kinds.py`, held-back blocks, key without cancelled words,
+after the second pass): of the 228 differences, **41 differ in the ending only, 17 are word division**
+(the same letters divided differently into words), 53 another word, 15 a short word for a short word,
+24 substitutions inside stretches of unequal length, 51 key only, 26 reading only. The blind judges'
+verdicts by kind (the 142 places with two different words): ending only 43: ink with the chain 22, with
+the key 6, **not shown 15**; short word for short word 19: 16 / 3 / 0; another word 80: 65 / 9 / 6.
+So 15 of the 21 places where the ink did not decide are endings, and word division alone is 0.9 % of the
+words that no reader can be blamed for.
+
+**H11 (registered before it is run): grammar at the ending-only places.** *Question:* at how many of the
+43 ending-only places is only one of the two forms possible German in its sentence, and whose is it? A
+reader of another kind than the judges of the ink: text only. *Material:* held-back: the 43 places of H7
+(context = the row as read, eight words before and after, the word left out; the two forms as A and B,
+sides drawn at random); development: the 36 "ending" places of H1 (I may read those answers). *Controls:*
+places where chain and draft agree on a word with an inflectional ending, the second form made by changing
+the ending (-e/-en, -er/-en, -es/-en, -em/-en); 20 for the held-back sheet, 15 for the development sheet.
+A control answered "only the changed form" is an error of the judge. *Readers:* two Opus agents, one per
+sheet, text only, about 0.1M tokens together. *Answers:* A only / B only / both / neither, certainty,
+reason; I see sums for the held-back sheet. *Expectation:* held-back: only the chain's form 12 to 20,
+only the draft's 5 to 10, both 15 to 20; controls: at most 2 of 20 "only the changed form". *Rule:* if
+"only the draft's form" is 10 or more of 43 at certainty 80 or more with the controls in order, a
+text-only pass for endings is built and tried on the development blocks; if it is 5 or fewer, endings
+are not where the chain errs and no pass is built. In either case the count goes into the table of
+section 2h, and the edition's README says how endings are treated.
