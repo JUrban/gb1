@@ -1,0 +1,338 @@
+{
+  "applicable": 32,
+  "skipped": 0,
+  "live": 24,
+  "expected_left": [
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "observed_left": [
+    3,
+    6,
+    10,
+    9,
+    8,
+    7,
+    5
+  ],
+  "right_before_prose": [
+    10,
+    7
+  ],
+  "variants": {
+    "base": {
+      "all": {
+        "rows": 21,
+        "words": 70,
+        "word_edits": 10,
+        "read": 22,
+        "n": 24,
+        "exact": 14,
+        "off": 7,
+        "unread": 3,
+        "extra": 1,
+        "wrong": 79,
+        "symbols": 350
+      },
+      "strict": {
+        "rows": 14,
+        "words": 44,
+        "word_edits": 10,
+        "read": 15,
+        "n": 16,
+        "exact": 9,
+        "off": 6,
+        "unread": 1,
+        "extra": 0,
+        "wrong": 48,
+        "symbols": 248
+      },
+      "echo": {
+        "same": 22,
+        "different": 0,
+        "no formula there": 2,
+        "extra": 2,
+        "extra_rows": [
+          3,
+          6
+        ]
+      }
+    },
+    "stay": {
+      "all": {
+        "rows": 21,
+        "words": 70,
+        "word_edits": 10,
+        "read": 22,
+        "n": 24,
+        "exact": 16,
+        "off": 6,
+        "unread": 2,
+        "extra": 0,
+        "wrong": 40,
+        "symbols": 350
+      },
+      "strict": {
+        "rows": 14,
+        "words": 44,
+        "word_edits": 10,
+        "read": 15,
+        "n": 16,
+        "exact": 10,
+        "off": 5,
+        "unread": 1,
+        "extra": 0,
+        "wrong": 31,
+        "symbols": 248
+      },
+      "echo": {
+        "same": 22,
+        "different": 0,
+        "no formula there": 2,
+        "extra": 2,
+        "extra_rows": [
+          3,
+          6
+        ]
+      }
+    },
+    "order": {
+      "all": {
+        "rows": 21,
+        "words": 70,
+        "word_edits": 10,
+        "read": 22,
+        "n": 24,
+        "exact": 16,
+        "off": 5,
+        "unread": 3,
+        "extra": 1,
+        "wrong": 76,
+        "symbols": 350
+      },
+      "strict": {
+        "rows": 14,
+        "words": 44,
+        "word_edits": 10,
+        "read": 15,
+        "n": 16,
+        "exact": 10,
+        "off": 5,
+        "unread": 1,
+        "extra": 0,
+        "wrong": 58,
+        "symbols": 248
+      },
+      "echo": {
+        "same": 22,
+        "different": 0,
+        "no formula there": 2,
+        "extra": 2,
+        "extra_rows": [
+          3,
+          6
+        ]
+      }
+    },
+    "order+stay": {
+      "all": {
+        "rows": 21,
+        "words": 70,
+        "word_edits": 10,
+        "read": 22,
+        "n": 24,
+        "exact": 19,
+        "off": 3,
+        "unread": 2,
+        "extra": 0,
+        "wrong": 27,
+        "symbols": 350
+      },
+      "strict": {
+        "rows": 14,
+        "words": 44,
+        "word_edits": 10,
+        "read": 15,
+        "n": 16,
+        "exact": 12,
+        "off": 3,
+        "unread": 1,
+        "extra": 0,
+        "wrong": 21,
+        "symbols": 248
+      },
+      "echo": {
+        "same": 22,
+        "different": 0,
+        "no formula there": 2,
+        "extra": 2,
+        "extra_rows": [
+          3,
+          6
+        ]
+      }
+    },
+    "source": {
+      "all": {
+        "rows": 21,
+        "words": 70,
+        "word_edits": 10,
+        "read": 24,
+        "n": 24,
+        "exact": 14,
+        "off": 7,
+        "unread": 3,
+        "extra": 1,
+        "wrong": 79,
+        "symbols": 350
+      },
+      "strict": {
+        "rows": 14,
+        "words": 44,
+        "word_edits": 10,
+        "read": 16,
+        "n": 16,
+        "exact": 9,
+        "off": 6,
+        "unread": 1,
+        "extra": 0,
+        "wrong": 48,
+        "symbols": 248
+      },
+      "echo": {
+        "same": 24,
+        "different": 0,
+        "no formula there": 0,
+        "extra": 0,
+        "extra_rows": []
+      }
+    },
+    "source+stay": {
+      "all": {
+        "rows": 21,
+        "words": 70,
+        "word_edits": 10,
+        "read": 24,
+        "n": 24,
+        "exact": 17,
+        "off": 7,
+        "unread": 0,
+        "extra": 0,
+        "wrong": 34,
+        "symbols": 350
+      },
+      "strict": {
+        "rows": 14,
+        "words": 44,
+        "word_edits": 10,
+        "read": 16,
+        "n": 16,
+        "exact": 10,
+        "off": 6,
+        "unread": 0,
+        "extra": 0,
+        "wrong": 31,
+        "symbols": 248
+      },
+      "echo": {
+        "same": 24,
+        "different": 0,
+        "no formula there": 0,
+        "extra": 0,
+        "extra_rows": []
+      }
+    },
+    "source+order": {
+      "all": {
+        "rows": 21,
+        "words": 70,
+        "word_edits": 10,
+        "read": 24,
+        "n": 24,
+        "exact": 18,
+        "off": 3,
+        "unread": 3,
+        "extra": 2,
+        "wrong": 53,
+        "symbols": 350
+      },
+      "strict": {
+        "rows": 14,
+        "words": 44,
+        "word_edits": 10,
+        "read": 16,
+        "n": 16,
+        "exact": 12,
+        "off": 3,
+        "unread": 1,
+        "extra": 1,
+        "wrong": 25,
+        "symbols": 248
+      },
+      "echo": {
+        "same": 24,
+        "different": 0,
+        "no formula there": 0,
+        "extra": 0,
+        "extra_rows": []
+      }
+    },
+    "source+order+stay": {
+      "all": {
+        "rows": 21,
+        "words": 70,
+        "word_edits": 10,
+        "read": 24,
+        "n": 24,
+        "exact": 21,
+        "off": 3,
+        "unread": 0,
+        "extra": 0,
+        "wrong": 5,
+        "symbols": 350
+      },
+      "strict": {
+        "rows": 14,
+        "words": 44,
+        "word_edits": 10,
+        "read": 16,
+        "n": 16,
+        "exact": 13,
+        "off": 3,
+        "unread": 0,
+        "extra": 0,
+        "wrong": 5,
+        "symbols": 248
+      },
+      "echo": {
+        "same": 24,
+        "different": 0,
+        "no formula there": 0,
+        "extra": 0,
+        "extra_rows": []
+      }
+    }
+  },
+  "residuals": [
+    [
+      6,
+      9,
+      3
+    ],
+    [
+      16,
+      11,
+      1
+    ],
+    [
+      18,
+      14,
+      1
+    ]
+  ]
+}
