@@ -3973,3 +3973,21 @@ checked doubts (`notes/transcription_doubts.md`); details in `reports/hertz_chec
 page of the edition and the translation said "evident" on page 37 with no hint that the ink has
 "abundant".  `src/edition/build.py` now prints them as a table at the head of block D of the page, with a
 pointer under the translation; transcription, block E and the translation are unchanged.
+
+## Plan: three open places of pages 120-124, two blind readers (04:36; before the run)
+
+The reviewer's remaining word questions.  121.13: the transcription has "Existenz der ?? in der
+Zahlentheorie:", one outline unread; row 12 above it is the struck-out first wording of the same heading.
+120.13: transcription "eine umkehrbare Abbildung", the chain had read "umkehrbar eindeutige".  124.03:
+untranscribed, the chain proposes "¤, ¤ liefern einen Schnitt [auf?] Ordnung ¤".
+
+Two Opus readers, each alone, image-only reading (`config/eye.md`) of eight rows around each place
+(120.09-16, 121.09-16, 124.00-07), no reading of any kind in the folder, gallery without pages 120, 121,
+124 and the test pages (1,146 spellings).  They are asked for the outlines of rows 120.13, 121.12, 121.13
+and 124.03 sign by sign; no word is suggested.  Control: their agreement with the transcription on the
+seven transcribed text rows of page 120.
+
+A place counts as read if both readers give the same word independently and the control rows are at the
+level of an image-only reading (about 80 % of the words).  Expectation: 121.13's open outline named alike
+by both with probability one half; 124.03 "Schnitt" confirmed; 120.13 open.  Whatever comes out is
+recorded; nothing changes in the transcription.
