@@ -9,6 +9,40 @@ Join [runs.csv](runs.csv) to [readers.json](readers.json) on `reader`. Keep the 
 
 The revision column gives a reproducible procedure or protocol revision, including retrospective reconstruction where necessary. It is not a claim that the entire checkout was at that head for each request. Request digests include the serialized prompt, images, schema and decoding settings. A local alias alone cannot identify model weights.
 
+## Look up an existing run
+
+From the repository root run `python pipeline.py readers --out OUT`.
+This prints a private JSON inventory without contacting the server
+or writing to the run. It lists aliases, settings, recorded profiles,
+packet numbers and corrected filenames. It omits manuscript text,
+images and prompts. Keep the report private with the run.
+
+* Find a corrected file under `corrected`. Each source identifies a
+  pass and packet. A `routed_rows` list means these rows were handled
+  on a different page in writer order. Only pages with recorded local
+  sources appear in this list. Older exports may lack those records.
+* Match the source to `packets` by stage and packet number.
+  `matches` means the current answer and the recorded submission
+  have the same digest after JSON serialization. `edited` marks
+  a difference, which can include a change in key order.
+  `missing_answer` and `no_local_record` are one-sided records.
+  The latter can be a manual or other reader's answer.
+* A `current` link describes the packet used at application time,
+  even if it had already been edited then. Check `edited_at_apply`
+  too. `changed_since_apply` means the answer has since changed.
+  `different_reader_or_record` and `unavailable` need inspection.
+* Under `readers` use a model profile for attribution only when
+  `identity` is `profile`. The stage's binding must match the
+  receipt's hash. `alias_only` has recorded settings without weight
+  identity. A `legacy` page lacks the binding. A `binding_mismatch`
+  must never inherit the current profile just because of its folder.
+
+This lookup covers the standard `passes/` workflow. It does not
+replay inference, rehash the model on the server or confirm that
+a corrected transcript has gone unedited. Use `--verify-cache`
+to replay a pass offline, and use the separate reader ledger for
+the study-specific experimental formats.
+
 ## Local pipeline
 
 For new experiments, use a fresh directory and an explicit private profile. With the verified server from this study, the following binds a text pass to the model profile. Use your actual run ID and matching server. Keep all private material outside the checkout.

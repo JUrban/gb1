@@ -142,6 +142,11 @@ before using them to rearrange rows. The [four-page development results](../advi
 give a first indication of text accuracy. Local confidence values remain provisional. An image confirmation
 alone adds no confidence credit for this reader following the [wrong-strip check](../advice/adviser/44-local-qwen/foil.md).
 
+Use `python pipeline.py readers --out OUT` for a read-only [inventory of local readers](../advice/adviser/44-local-qwen/provenance.md#look-up-an-existing-run).
+It shows which packets supplied corrected pages, including rows routed across page boundaries,
+and flags edited or missing answers. For model hashes and run names supply a reader profile
+when starting a fresh pass. Keep the inventory with the private output files.
+
 | step | folder | the reader sees | the reader writes |
 |---|---|---|---|
 | `passes layout` | `OUT/passes/layout` | each page whole, rows framed and numbered, the halves enlarged, the row strips; the current reading as numbered words | per page what is struck out, which rows or words are insertions or pieces of another row and where they are read, blocks for other pages, the writer's page number |

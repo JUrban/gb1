@@ -4,6 +4,7 @@
 Works on any folder of photographs; nothing in here is specific to the Bernays pages.
 
     python pipeline.py read   --photos DIR --out OUT [--single] [--rotate180] [--translate]
+    python pipeline.py readers --out OUT      (trace local pass answers and corrected page origins offline)
     python pipeline.py local layout|text|look --out OUT [--jobs N]     (answer a prepared pass with local Qwen)
     python pipeline.py passes layout|text|look|apply --out OUT [--gallery DIR]     (the two reading passes; reports/pipeline.md)
 
@@ -513,7 +514,13 @@ def main():
                                   "the page numbers stay those of the whole run")
     from scripts import qwen_local
     qwen_local.arguments(sub.add_parser("local", help="answer a prepared pass using local llama-server"))
+    readers = sub.add_parser("readers", help="show local reader profiles, packet changes and applied origins as JSON")
+    readers.add_argument("--out", required=True, help="pipeline output directory containing passes/")
     a = ap.parse_args()
+    if a.cmd == "readers":
+        from scripts.qwen_inventory import inventory
+        print(json.dumps(inventory(a.out), indent=2, ensure_ascii=False))
+        return
     if a.cmd == "local":
         sys.path.insert(0, os.path.join(HERE, "scripts"))
         return qwen_local.main(a)
