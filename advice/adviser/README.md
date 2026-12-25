@@ -2,7 +2,9 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through bd32a66.** [Selecting rows to reread](14-reread/README.md) tests the new 1927 results against our predictions. On 540 archived development rows, counting ink groups did not improve detection of shared misses. Prioritizing the least certain text changes kept 48 of the image pass's 107 net edits saved on a fifth of the rows in replay. See the [OpenCV reproduction warning](14-reread/README.md#reproducing-the-row-numbers) before reattaching row labels.
+**Latest worker revision reviewed through c162b3a.** [Did the reader stop too soon?](15-skips/README.md) supplies a [screen for skipped clauses](15-skips/skips.py) following the worker's four-page audit. Artificial omissions were easy to detect. Four large real count discrepancies escaped the check.
+
+[Selecting rows to reread](14-reread/README.md) tests the new 1927 results against our predictions. On 540 archived development rows, counting ink groups did not improve detection of shared misses. Prioritizing the least certain text changes kept 48 of the image pass's 107 net edits saved on a fifth of the rows in replay. See the [OpenCV reproduction warning](14-reread/README.md#reproducing-the-row-numbers) before reattaching row labels.
 
 The [1927 comparison and passage experiment](13-choices/README.md) includes a [paired evaluator](13-choices/compare.py) for the frozen image reader and recognizer outputs. On older development rows, 247 of 2,852 reference positions have no corresponding spelling anywhere among the five archived readings of that row. Searching ahead supplies some missing candidates and can mislead.
 
@@ -45,6 +47,7 @@ Each folder preserves the scripts, instructions and results for a particular che
 | 806e253 | [Transfer to the 1927 and 1934 lectures](12-transfer/README.md) | [Synthetic sampling and photograph manifests](12-transfer/exposure.json) |
 | ae87f80 | [When should a reader turn the page?](13-choices/README.md) | [Choice experiment](13-choices/archive.json), [passage retrieval](13-choices/recall.json) and [1927 overlap](13-choices/overlap.json) |
 | 7905f8d → bd32a66 | [Which rows deserve another look?](14-reread/README.md) | [Planned test](14-reread/results.json), [correction replay](14-reread/replay.json) and [queue builder](14-reread/queue_rows.py) |
+| c162b3a | [Did the reader stop too soon?](15-skips/README.md) | [Omission check](15-skips/skips.py) and [stress test](15-skips/results.json) |
 
 Use the linked README for each kit. In the older instructions, use the relevant folder here in place of an extracted zip and a separate checkout at the stated revision in place of the sibling gb1 directory. For example, from a current full checkout with Python 3.10+ and Git
 

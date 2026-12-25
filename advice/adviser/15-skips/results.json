@@ -1,0 +1,139 @@
+{
+  "n": 540,
+  "threshold2": {
+    "drop0": {
+      "n": 540,
+      "net": 8,
+      "ink": 15,
+      "either": 23
+    },
+    "drop4": {
+      "n": 220,
+      "net": 215,
+      "ink": 156,
+      "either": 218
+    },
+    "drop8": {
+      "n": 135,
+      "net": 135,
+      "ink": 130,
+      "either": 135
+    }
+  },
+  "threshold3": {
+    "drop0": {
+      "n": 540,
+      "net": 1,
+      "ink": 1,
+      "either": 2
+    },
+    "drop4": {
+      "n": 220,
+      "net": 213,
+      "ink": 114,
+      "either": 218
+    },
+    "drop8": {
+      "n": 135,
+      "net": 135,
+      "ink": 128,
+      "either": 135
+    }
+  },
+  "threshold4": {
+    "drop0": {
+      "n": 540,
+      "net": 0,
+      "ink": 1,
+      "either": 1
+    },
+    "drop4": {
+      "n": 220,
+      "net": 187,
+      "ink": 67,
+      "either": 198
+    },
+    "drop8": {
+      "n": 135,
+      "net": 134,
+      "ink": 118,
+      "either": 134
+    }
+  },
+  "threshold5": {
+    "drop0": {
+      "n": 540,
+      "net": 0,
+      "ink": 0,
+      "either": 0
+    },
+    "drop4": {
+      "n": 220,
+      "net": 24,
+      "ink": 28,
+      "either": 48
+    },
+    "drop8": {
+      "n": 135,
+      "net": 134,
+      "ink": 104,
+      "either": 134
+    }
+  },
+  "observed_count_deficit": [
+    {
+      "key": [
+        9,
+        6
+      ],
+      "ref": 4,
+      "net": 2,
+      "final": 0,
+      "flag": false
+    },
+    {
+      "key": [
+        9,
+        7
+      ],
+      "ref": 4,
+      "net": 2,
+      "final": 0,
+      "flag": false
+    },
+    {
+      "key": [
+        47,
+        2
+      ],
+      "ref": 18,
+      "net": 14,
+      "final": 13,
+      "flag": false
+    },
+    {
+      "key": [
+        42,
+        25
+      ],
+      "ref": 12,
+      "net": 0,
+      "final": 0,
+      "flag": false
+    }
+  ],
+  "alerts": [
+    {
+      "key": [
+        47,
+        3
+      ],
+      "ref": 3,
+      "first_words": 3,
+      "later_words": 3,
+      "excess_words": 0,
+      "excess_groups": 4,
+      "formula_or_ditto": false
+    }
+  ]
+}
