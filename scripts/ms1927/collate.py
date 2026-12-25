@@ -24,7 +24,7 @@ trouble, left clean pages alone and read nine formulas in ten symbol for symbol.
 collator broke as much as it repaired."""
 from __future__ import annotations
 
-import argparse, collections, glob, json, os, re, sys
+import argparse, collections, glob, itertools, json, os, re, sys
 
 HERE = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path[:0] = [os.path.join(HERE, "scripts"), os.path.join(HERE, "src")]
@@ -661,7 +661,7 @@ def cmd_apply(args):
                        applied_on_another_page={e["src"]: elsewhere[e["src"]] for e in es if e["src"] in elsewhere},
                        changed_by_the_collation_of=sorted({L for L in ED if L != n and any(elsewhere.get(e["src"]) == n for e in ED[L])}),
                        run=os.path.basename(os.path.abspath(args.run)),
-                       tokens=[{k: v for k, v in dict(text=t["text"], struck=t["struck"], row=t["row"], k=t["k"], pg=t.get("pg"), new=bool(t.get("new")), cert=t.get("cert"), by=t.get("by")).items()
+                       tokens=[{k: v for k, v in dict(text=t["text"], struck=t["struck"], row=t["row"], k=t["k"], pg=t.get("pg"), new=bool(t.get("new")), cert=t.get("cert"), by=t.get("by"), fragment_of=t.get("fragment_of")).items()
                                 if v not in (None, False) or k in ("text", "struck", "row", "k")} for t in T]),
                   open(f"{args.out}/{n}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
         ne = sum(1 for e in es if e["src"] in elsewhere)
@@ -751,13 +751,16 @@ WHAT = dict(insert="added", delete="taken out", replace="read differently", stru
             move="moved", new="added", keep="checked and left")
 
 
-def collated_text(tokens, word_at):
+def collated_text(tokens, word_at, struck=False):
     """The running text of a collated page.  A word of the earlier reading keeps its mark; a word or formula from the
-    collator is printed plain from certainty 80, as `[…?]` below; an outline seen and not read is ⟨…⟩."""
+    collator is printed plain from certainty 80, as `[…?]` below; an outline seen and not read is ⟨…⟩.  A word of the
+    earlier reading that the image reader looked at and called unsure is printed as doubtful whatever its class: on
+    the blocks with a transcription such words were wrong far more often than their class says (notebook, 25 Dec).
+    With `struck`, text struck out on the paper stands at its place as ~~…~~; without it, it is left out."""
     from edition import machine
-    parts = []
+    parts = []                                              # (piece, struck out on the paper)
     for t in tokens:
-        if t["struck"]:
+        if t["struck"] and not struck:
             continue
         x = t["text"]
         fragment = t.get("fragment_of")
@@ -775,10 +778,16 @@ def collated_text(tokens, word_at):
             w = word_at(dict(t, **fragment) if fragment else t)
             if w is not None and fragment:
                 w = dict(w, tok=x)                          # inherit the original class only
+            if w is not None and str(w.get("source") or "").endswith("| unsure") and w.get("cls") in ("H", "M"):
+                w = dict(w, cls="L")                        # the reader who looked at the outline said so
             piece = machine.for_translation([w]) if w is not None else ("¤" if x == "¤" else machine.cased(x))
-        if piece and not (piece == "⟨…⟩" and parts and parts[-1] == "⟨…⟩"):
-            parts.append(piece)
-    return re.sub(r"\s+([,.;:!?)“])", r"\1", " ".join(parts))
+        if piece and not (piece == "⟨…⟩" and parts and parts[-1] == ("⟨…⟩", bool(t["struck"]))):
+            parts.append((piece, bool(t["struck"])))
+    runs = []
+    for gone, group in itertools.groupby(parts, key=lambda p: p[1]):
+        run = re.sub(r"\s+([,.;:!?)“])", r"\1", " ".join(p[0] for p in group))
+        runs.append(f"~~{run}~~" if gone else run)
+    return re.sub(r"\s+([,.;:!?)“])", r"\1", " ".join(runs))
 
 
 def cmd_edition(args):
@@ -819,7 +828,7 @@ def cmd_edition(args):
             w = ws[t["k"] - 1] if t.get("k") and 0 < t["k"] <= len(ws) else None
             return w if w is not None and w["tok"] == t["text"] else None
 
-        text = collated_text(A["tokens"], word_at)
+        text = collated_text(A["tokens"], word_at, struck=True)
         na = set(A.get("not_applicable", [])); mn = A.get("min_certainty", 60); cnt = collections.Counter(); table = []
         for ed in A["edits"]:
             st = "left as it was" if ed["op"] == "keep" else "could not be placed" if ed["src"] in na else "doubt only, not applied" if ed["cert"] < mn else "applied"
@@ -855,7 +864,8 @@ def cmd_edition(args):
             head = "\n".join(lines)
         tail = [f"{RT_MARK} (machine reading, collated against the photograph; unreliable words left out as ⟨…⟩)", "",
                 "In the writer's order, with the collator's changes of the section above: formulas as the collator typed them (`$…$`, LaTeX), `¤` for a formula not read, "
-                "`[…?]` for a word or formula read with less certainty, struck-out text left out.", "", text, ""]
+                "`[…?]` for a word or formula read with less certainty (also a word the image reader looked at and called unsure), "
+                "text struck out on the paper at its place as ~~struck~~ (the running text of the whole notebook, `text.md`, leaves it out).", "", text, ""]
         open(path, "w", encoding="utf-8").write(head.rstrip("\n") + "\n\n" + "\n".join(sec) + "\n" + "\n".join(tail))
         e["collated"] = dict(applied=applied, formulas=fm, formula_marks_left=left, doubts=sum(v for (op, st), v in cnt.items() if st == "doubt only, not applied"),
                              not_placed=sum(v for (op, st), v in cnt.items() if st == "could not be placed"))

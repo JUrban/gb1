@@ -8,7 +8,7 @@
   "number": 17,
   "run": "N20",
   "rows": 22,
-  "words": 228,
+  "words": 243,
   "sum_p": 191.98,
   "H": 125,
   "M": 87,
@@ -24,7 +24,8 @@
    "formula_marks_left": 3,
    "doubts": 5,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 222
  },
  {
   "page": 18,
@@ -51,7 +52,8 @@
    "formula_marks_left": 1,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 216
  },
  {
   "page": 19,
@@ -62,7 +64,7 @@
   "number": 19,
   "run": "N20",
   "rows": 22,
-  "words": 293,
+  "words": 323,
   "sum_p": 176.89,
   "H": 123,
   "M": 76,
@@ -78,7 +80,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 200
  },
  {
   "page": 22,
@@ -89,7 +92,7 @@
   "number": 22,
   "run": "N20",
   "rows": 21,
-  "words": 194,
+  "words": 199,
   "sum_p": 168.96,
   "H": 109,
   "M": 76,
@@ -105,7 +108,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 194
  },
  {
   "page": 23,
@@ -132,7 +136,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 247
  },
  {
   "page": 24,
@@ -143,7 +148,7 @@
   "number": 24,
   "run": "N20",
   "rows": 26,
-  "words": 205,
+  "words": 218,
   "sum_p": 185.44,
   "H": 109,
   "M": 98,
@@ -159,7 +164,8 @@
    "formula_marks_left": 0,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 217
  },
  {
   "page": 25,
@@ -170,7 +176,7 @@
   "number": 25,
   "run": "N20",
   "rows": 19,
-  "words": 275,
+  "words": 309,
   "sum_p": 176.53,
   "H": 111,
   "M": 83,
@@ -186,7 +192,8 @@
    "formula_marks_left": 0,
    "doubts": 6,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 202
  },
  {
   "page": 26,
@@ -197,7 +204,7 @@
   "number": 26,
   "run": "N20",
   "rows": 21,
-  "words": 200,
+  "words": 207,
   "sum_p": 171.28,
   "H": 104,
   "M": 89,
@@ -213,7 +220,8 @@
    "formula_marks_left": 1,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 198
  },
  {
   "page": 27,
@@ -224,7 +232,7 @@
   "number": 27,
   "run": "N20",
   "rows": 24,
-  "words": 209,
+  "words": 237,
   "sum_p": 197.92,
   "H": 120,
   "M": 104,
@@ -240,7 +248,8 @@
    "formula_marks_left": 0,
    "doubts": 7,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 228
  },
  {
   "page": 28,
@@ -251,7 +260,7 @@
   "number": 28,
   "run": "N20",
   "rows": 24,
-  "words": 217,
+  "words": 295,
   "sum_p": 188.68,
   "H": 114,
   "M": 93,
@@ -267,7 +276,8 @@
    "formula_marks_left": 0,
    "doubts": 4,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 220
  },
  {
   "page": 29,
@@ -278,7 +288,7 @@
   "number": null,
   "run": "N20",
   "rows": 24,
-  "words": 36,
+  "words": 214,
   "sum_p": 161.48,
   "H": 84,
   "M": 90,
@@ -294,7 +304,8 @@
    "formula_marks_left": 0,
    "doubts": 12,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 195
  },
  {
   "page": 30,
@@ -305,7 +316,7 @@
   "number": null,
   "run": "N20",
   "rows": 24,
-  "words": 26,
+  "words": 226,
   "sum_p": 167.28,
   "H": 95,
   "M": 92,
@@ -321,7 +332,8 @@
    "formula_marks_left": 0,
    "doubts": 5,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 199
  },
  {
   "page": 31,
@@ -332,7 +344,7 @@
   "number": 29,
   "run": "N20",
   "rows": 23,
-  "words": 221,
+  "words": 247,
   "sum_p": 194.26,
   "H": 115,
   "M": 102,
@@ -348,7 +360,8 @@
    "formula_marks_left": 0,
    "doubts": 4,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 225
  },
  {
   "page": 32,
@@ -359,7 +372,7 @@
   "number": 30,
   "run": "N20",
   "rows": 25,
-  "words": 121,
+  "words": 123,
   "sum_p": 193.28,
   "H": 117,
   "M": 97,
@@ -375,7 +388,8 @@
    "formula_marks_left": 0,
    "doubts": 4,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 225
  },
  {
   "page": 33,
@@ -386,7 +400,7 @@
   "number": 31,
   "run": "N20",
   "rows": 24,
-  "words": 190,
+  "words": 189,
   "sum_p": 189.49,
   "H": 127,
   "M": 80,
@@ -402,7 +416,8 @@
    "formula_marks_left": 0,
    "doubts": 4,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 215
  },
  {
   "page": 34,
@@ -413,7 +428,7 @@
   "number": 32,
   "run": "N20",
   "rows": 22,
-  "words": 227,
+  "words": 243,
   "sum_p": 188.1,
   "H": 118,
   "M": 96,
@@ -429,7 +444,8 @@
    "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 216
  },
  {
   "page": 35,
@@ -440,7 +456,7 @@
   "number": 33,
   "run": "N20",
   "rows": 24,
-  "words": 283,
+  "words": 284,
   "sum_p": 249.4,
   "H": 179,
   "M": 99,
@@ -456,7 +472,8 @@
    "formula_marks_left": 0,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 279
  },
  {
   "page": 36,
@@ -467,7 +484,7 @@
   "number": 34,
   "run": "N20",
   "rows": 25,
-  "words": 215,
+  "words": 248,
   "sum_p": 187.34,
   "H": 113,
   "M": 100,
@@ -483,7 +500,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 216
  },
  {
   "page": 37,
@@ -494,7 +512,7 @@
   "number": 35,
   "run": "N20",
   "rows": 26,
-  "words": 225,
+  "words": 255,
   "sum_p": 198.53,
   "H": 121,
   "M": 101,
@@ -510,7 +528,8 @@
    "formula_marks_left": 0,
    "doubts": 5,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 234
  },
  {
   "page": 38,
@@ -521,7 +540,7 @@
   "number": 36,
   "run": "N20",
   "rows": 20,
-  "words": 214,
+  "words": 257,
   "sum_p": 217.75,
   "H": 137,
   "M": 107,
@@ -537,7 +556,8 @@
    "formula_marks_left": 0,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 249
  },
  {
   "page": 39,
@@ -548,7 +568,7 @@
   "number": 37,
   "run": "N79",
   "rows": 21,
-  "words": 206,
+  "words": 269,
   "sum_p": 212.21,
   "H": 150,
   "M": 86,
@@ -564,7 +584,8 @@
    "formula_marks_left": 1,
    "doubts": 4,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 240
  },
  {
   "page": 40,
@@ -575,7 +596,7 @@
   "number": 38,
   "run": "N79",
   "rows": 19,
-  "words": 227,
+  "words": 243,
   "sum_p": 200.47,
   "H": 150,
   "M": 73,
@@ -591,7 +612,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 224
  },
  {
   "page": 41,
@@ -602,7 +624,7 @@
   "number": 39,
   "run": "N79",
   "rows": 27,
-  "words": 276,
+  "words": 306,
   "sum_p": 258.05,
   "H": 163,
   "M": 117,
@@ -618,7 +640,8 @@
    "formula_marks_left": 0,
    "doubts": 5,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 297
  },
  {
   "page": 42,
@@ -629,7 +652,7 @@
   "number": 40,
   "run": "N79",
   "rows": 21,
-  "words": 213,
+  "words": 230,
   "sum_p": 193.36,
   "H": 129,
   "M": 88,
@@ -645,7 +668,8 @@
    "formula_marks_left": 1,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 218
  },
  {
   "page": 43,
@@ -656,7 +680,7 @@
   "number": 41,
   "run": "N79",
   "rows": 21,
-  "words": 255,
+  "words": 263,
   "sum_p": 213.88,
   "H": 157,
   "M": 80,
@@ -672,7 +696,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 238
  },
  {
   "page": 44,
@@ -683,7 +708,7 @@
   "number": 42,
   "run": "N79",
   "rows": 20,
-  "words": 202,
+  "words": 200,
   "sum_p": 174.67,
   "H": 122,
   "M": 73,
@@ -699,7 +724,8 @@
    "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 195
  },
  {
   "page": 45,
@@ -726,7 +752,8 @@
    "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 194
  },
  {
   "page": 46,
@@ -737,7 +764,7 @@
   "number": 44,
   "run": "N79",
   "rows": 19,
-  "words": 195,
+  "words": 206,
   "sum_p": 150.52,
   "H": 90,
   "M": 74,
@@ -753,7 +780,8 @@
    "formula_marks_left": 0,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 176
  },
  {
   "page": 47,
@@ -764,7 +792,7 @@
   "number": 45,
   "run": "N79",
   "rows": 20,
-  "words": 241,
+  "words": 305,
   "sum_p": 153.22,
   "H": 90,
   "M": 80,
@@ -780,7 +808,8 @@
    "formula_marks_left": 1,
    "doubts": 7,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 178
  },
  {
   "page": 50,
@@ -791,7 +820,7 @@
   "number": 46,
   "run": "N79",
   "rows": 17,
-  "words": 244,
+  "words": 248,
   "sum_p": 119.89,
   "H": 77,
   "M": 58,
@@ -807,7 +836,8 @@
    "formula_marks_left": 0,
    "doubts": 6,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 137
  },
  {
   "page": 51,
@@ -818,7 +848,7 @@
   "number": 47,
   "run": "N79",
   "rows": 18,
-  "words": 149,
+  "words": 148,
   "sum_p": 159.37,
   "H": 105,
   "M": 71,
@@ -834,7 +864,8 @@
    "formula_marks_left": 0,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 181
  },
  {
   "page": 52,
@@ -845,7 +876,7 @@
   "number": 48,
   "run": "N79",
   "rows": 19,
-  "words": 144,
+  "words": 147,
   "sum_p": 151.14,
   "H": 93,
   "M": 75,
@@ -861,7 +892,8 @@
    "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 176
  },
  {
   "page": 53,
@@ -888,7 +920,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 245
  },
  {
   "page": 54,
@@ -899,7 +932,7 @@
   "number": 50,
   "run": "N79",
   "rows": 25,
-  "words": 240,
+  "words": 242,
   "sum_p": 182.93,
   "H": 120,
   "M": 86,
@@ -915,7 +948,8 @@
    "formula_marks_left": 0,
    "doubts": 5,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 208
  },
  {
   "page": 55,
@@ -926,7 +960,7 @@
   "number": 51,
   "run": "N79",
   "rows": 28,
-  "words": 184,
+  "words": 183,
   "sum_p": 154.77,
   "H": 97,
   "M": 76,
@@ -942,7 +976,8 @@
    "formula_marks_left": 1,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 179
  },
  {
   "page": 108,
@@ -969,7 +1004,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 1
-  }
+  },
+  "confidence_words": 240
  },
  {
   "page": 56,
@@ -996,7 +1032,8 @@
    "formula_marks_left": 1,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 237
  },
  {
   "page": 57,
@@ -1007,7 +1044,7 @@
   "number": 54,
   "run": "N79",
   "rows": 19,
-  "words": 394,
+  "words": 414,
   "sum_p": 131.98,
   "H": 84,
   "M": 65,
@@ -1023,7 +1060,8 @@
    "formula_marks_left": 0,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 152
  },
  {
   "page": 58,
@@ -1034,7 +1072,7 @@
   "number": 55,
   "run": "N79",
   "rows": 25,
-  "words": 55,
+  "words": 67,
   "sum_p": 201.61,
   "H": 146,
   "M": 79,
@@ -1050,7 +1088,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 226
  },
  {
   "page": 59,
@@ -1061,7 +1100,7 @@
   "number": 56,
   "run": "N79",
   "rows": 28,
-  "words": 384,
+  "words": 388,
   "sum_p": 257.08,
   "H": 172,
   "M": 117,
@@ -1077,7 +1116,8 @@
    "formula_marks_left": 0,
    "doubts": 5,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 293
  },
  {
   "page": 109,
@@ -1088,7 +1128,7 @@
   "number": 57,
   "run": "N79",
   "rows": 22,
-  "words": 263,
+  "words": 262,
   "sum_p": 182.15,
   "H": 133,
   "M": 69,
@@ -1104,7 +1144,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 204
  },
  {
   "page": 60,
@@ -1115,7 +1156,7 @@
   "number": 58,
   "run": "N79",
   "rows": 18,
-  "words": 202,
+  "words": 224,
   "sum_p": 106.09,
   "H": 65,
   "M": 56,
@@ -1131,7 +1172,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 122
  },
  {
   "page": 61,
@@ -1142,7 +1184,7 @@
   "number": 59,
   "run": "N79",
   "rows": 24,
-  "words": 282,
+  "words": 284,
   "sum_p": 225.17,
   "H": 151,
   "M": 101,
@@ -1158,7 +1200,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 256
  },
  {
   "page": 110,
@@ -1169,7 +1212,7 @@
   "number": 60,
   "run": "N79",
   "rows": 26,
-  "words": 149,
+  "words": 218,
   "sum_p": 199.85,
   "H": 104,
   "M": 120,
@@ -1185,7 +1228,8 @@
    "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 239
  },
  {
   "page": 62,
@@ -1196,7 +1240,7 @@
   "number": 61,
   "run": "N79",
   "rows": 19,
-  "words": 193,
+  "words": 250,
   "sum_p": 186.37,
   "H": 123,
   "M": 79,
@@ -1212,7 +1256,8 @@
    "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 213
  },
  {
   "page": 63,
@@ -1223,7 +1268,7 @@
   "number": 62,
   "run": "N79",
   "rows": 23,
-  "words": 137,
+  "words": 179,
   "sum_p": 121.66,
   "H": 73,
   "M": 62,
@@ -1239,7 +1284,8 @@
    "formula_marks_left": 2,
    "doubts": 7,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 142
  },
  {
   "page": 64,
@@ -1266,7 +1312,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 200
  },
  {
   "page": 65,
@@ -1277,7 +1324,7 @@
   "number": 64,
   "run": "N79",
   "rows": 20,
-  "words": 174,
+  "words": 204,
   "sum_p": 155.41,
   "H": 92,
   "M": 82,
@@ -1293,7 +1340,8 @@
    "formula_marks_left": 1,
    "doubts": 6,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 181
  },
  {
   "page": 66,
@@ -1304,7 +1352,7 @@
   "number": 65,
   "run": "N79",
   "rows": 25,
-  "words": 168,
+  "words": 247,
   "sum_p": 202.23,
   "H": 118,
   "M": 112,
@@ -1320,7 +1368,8 @@
    "formula_marks_left": 0,
    "doubts": 9,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 236
  },
  {
   "page": 67,
@@ -1347,7 +1396,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 220
  },
  {
   "page": 68,
@@ -1374,7 +1424,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 216
  },
  {
   "page": 69,
@@ -1401,7 +1452,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 216
  },
  {
   "page": 70,
@@ -1412,7 +1464,7 @@
   "number": 69,
   "run": "N79",
   "rows": 17,
-  "words": 170,
+  "words": 168,
   "sum_p": 143.35,
   "H": 106,
   "M": 52,
@@ -1428,7 +1480,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 160
  },
  {
   "page": 71,
@@ -1455,7 +1508,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 196
  },
  {
   "page": 72,
@@ -1466,7 +1520,7 @@
   "number": 71,
   "run": "N79",
   "rows": 26,
-  "words": 241,
+  "words": 245,
   "sum_p": 213.16,
   "H": 135,
   "M": 104,
@@ -1482,7 +1536,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 242
  },
  {
   "page": 73,
@@ -1509,7 +1564,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 223
  },
  {
   "page": 111,
@@ -1536,7 +1592,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 153
  },
  {
   "page": 74,
@@ -1563,7 +1620,8 @@
    "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 134
  },
  {
   "page": 75,
@@ -1574,7 +1632,7 @@
   "number": 75,
   "run": "N79",
   "rows": 23,
-  "words": 273,
+  "words": 270,
   "sum_p": 157.82,
   "H": 103,
   "M": 73,
@@ -1590,7 +1648,8 @@
    "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 177
  },
  {
   "page": 112,
@@ -1617,7 +1676,8 @@
    "formula_marks_left": 0,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 126
  },
  {
   "page": 76,
@@ -1628,7 +1688,7 @@
   "number": 77,
   "run": "N79",
   "rows": 23,
-  "words": 229,
+  "words": 230,
   "sum_p": 113.07,
   "H": 65,
   "M": 64,
@@ -1644,7 +1704,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 129
  },
  {
   "page": 77,
@@ -1671,7 +1732,8 @@
    "formula_marks_left": 0,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 90
  },
  {
   "page": 78,
@@ -1682,7 +1744,7 @@
   "number": 79,
   "run": "N79",
   "rows": 13,
-  "words": 147,
+  "words": 157,
   "sum_p": 42.51,
   "H": 19,
   "M": 30,
@@ -1698,7 +1760,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 49
  },
  {
   "page": 79,
@@ -1709,7 +1772,7 @@
   "number": 80,
   "run": "N79",
   "rows": 13,
-  "words": 165,
+  "words": 199,
   "sum_p": 43.92,
   "H": 19,
   "M": 32,
@@ -1725,7 +1788,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 51
  },
  {
   "page": 113,
@@ -1736,7 +1800,7 @@
   "number": 81,
   "run": "N79",
   "rows": 15,
-  "words": 175,
+  "words": 197,
   "sum_p": 83.82,
   "H": 46,
   "M": 47,
@@ -1752,7 +1816,8 @@
    "formula_marks_left": 1,
    "doubts": 4,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 96
  },
  {
   "page": 80,
@@ -1763,7 +1828,7 @@
   "number": 82,
   "run": "N79",
   "rows": 13,
-  "words": 220,
+  "words": 231,
   "sum_p": 33.39,
   "H": 15,
   "M": 24,
@@ -1779,7 +1844,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 39
  },
  {
   "page": 81,
@@ -1790,7 +1856,7 @@
   "number": 83,
   "run": "N79",
   "rows": 24,
-  "words": 257,
+  "words": 258,
   "sum_p": 164.45,
   "H": 109,
   "M": 75,
@@ -1806,7 +1872,8 @@
    "formula_marks_left": 1,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 185
  },
  {
   "page": 114,
@@ -1833,7 +1900,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 148
  },
  {
   "page": 82,
@@ -1844,7 +1912,7 @@
   "number": 85,
   "run": "N79",
   "rows": 16,
-  "words": 193,
+  "words": 200,
   "sum_p": 97.79,
   "H": 57,
   "M": 53,
@@ -1860,7 +1928,8 @@
    "formula_marks_left": 1,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 111
  },
  {
   "page": 83,
@@ -1871,7 +1940,7 @@
   "number": 86,
   "run": "N79",
   "rows": 17,
-  "words": 181,
+  "words": 212,
   "sum_p": 105.29,
   "H": 68,
   "M": 51,
@@ -1887,7 +1956,8 @@
    "formula_marks_left": 2,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 120
  },
  {
   "page": 84,
@@ -1898,7 +1968,7 @@
   "number": 87,
   "run": "N79",
   "rows": 14,
-  "words": 192,
+  "words": 237,
   "sum_p": 70.28,
   "H": 46,
   "M": 32,
@@ -1914,7 +1984,8 @@
    "formula_marks_left": 4,
    "doubts": 6,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 80
  },
  {
   "page": 85,
@@ -1941,7 +2012,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 141
  },
  {
   "page": 86,
@@ -1952,7 +2024,7 @@
   "number": 89,
   "run": "N79",
   "rows": 25,
-  "words": 238,
+  "words": 237,
   "sum_p": 178.92,
   "H": 109,
   "M": 92,
@@ -1968,7 +2040,8 @@
    "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 207
  },
  {
   "page": 87,
@@ -1995,7 +2068,8 @@
    "formula_marks_left": 1,
    "doubts": 6,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 163
  },
  {
   "page": 88,
@@ -2022,7 +2096,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 182
  },
  {
   "page": 115,
@@ -2033,7 +2108,7 @@
   "number": 92,
   "run": "N79",
   "rows": 20,
-  "words": 235,
+  "words": 233,
   "sum_p": 148.2,
   "H": 101,
   "M": 66,
@@ -2049,7 +2124,8 @@
    "formula_marks_left": 1,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 167
  },
  {
   "page": 89,
@@ -2060,7 +2136,7 @@
   "number": 93,
   "run": "N79",
   "rows": 21,
-  "words": 228,
+  "words": 227,
   "sum_p": 168.55,
   "H": 99,
   "M": 92,
@@ -2076,7 +2152,8 @@
    "formula_marks_left": 0,
    "doubts": 6,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 194
  },
  {
   "page": 90,
@@ -2087,7 +2164,7 @@
   "number": 94,
   "run": "N79",
   "rows": 19,
-  "words": 70,
+  "words": 232,
   "sum_p": 132.99,
   "H": 90,
   "M": 58,
@@ -2103,7 +2180,8 @@
    "formula_marks_left": 0,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 151
  },
  {
   "page": 91,
@@ -2114,7 +2192,7 @@
   "number": 95,
   "run": "N79",
   "rows": 22,
-  "words": 236,
+  "words": 315,
   "sum_p": 190.2,
   "H": 119,
   "M": 94,
@@ -2130,7 +2208,8 @@
    "formula_marks_left": 0,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 216
  },
  {
   "page": 92,
@@ -2141,7 +2220,7 @@
   "number": 96,
   "run": "N79",
   "rows": 21,
-  "words": 265,
+  "words": 270,
   "sum_p": 150.82,
   "H": 79,
   "M": 89,
@@ -2157,7 +2236,8 @@
    "formula_marks_left": 2,
    "doubts": 6,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 176
  },
  {
   "page": 93,
@@ -2168,7 +2248,7 @@
   "number": 97,
   "run": "N79",
   "rows": 23,
-  "words": 222,
+  "words": 237,
   "sum_p": 129.12,
   "H": 80,
   "M": 65,
@@ -2184,7 +2264,8 @@
    "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 148
  },
  {
   "page": 94,
@@ -2195,7 +2276,7 @@
   "number": 98,
   "run": "N79",
   "rows": 16,
-  "words": 199,
+  "words": 209,
   "sum_p": 89.12,
   "H": 49,
   "M": 53,
@@ -2211,7 +2292,8 @@
    "formula_marks_left": 0,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 102
  },
  {
   "page": 95,
@@ -2222,7 +2304,7 @@
   "number": 99,
   "run": "N79",
   "rows": 11,
-  "words": 211,
+  "words": 209,
   "sum_p": 48.36,
   "H": 30,
   "M": 25,
@@ -2238,7 +2320,8 @@
    "formula_marks_left": 1,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 55
  },
  {
   "page": 96,
@@ -2249,7 +2332,7 @@
   "number": 100,
   "run": "N79",
   "rows": 16,
-  "words": 290,
+  "words": 293,
   "sum_p": 62.5,
   "H": 34,
   "M": 35,
@@ -2265,7 +2348,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 74
  },
  {
   "page": 116,
@@ -2292,7 +2376,8 @@
    "formula_marks_left": 0,
    "doubts": 3,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 75
  },
  {
   "page": 97,
@@ -2303,7 +2388,7 @@
   "number": 102,
   "run": "N79",
   "rows": 13,
-  "words": 178,
+  "words": 181,
   "sum_p": 41.07,
   "H": 22,
   "M": 24,
@@ -2319,7 +2404,8 @@
    "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 47
  },
  {
   "page": 98,
@@ -2330,7 +2416,7 @@
   "number": 103,
   "run": "N79",
   "rows": 15,
-  "words": 257,
+  "words": 256,
   "sum_p": 38.45,
   "H": 16,
   "M": 28,
@@ -2346,7 +2432,8 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 46
  },
  {
   "page": 99,
@@ -2357,7 +2444,7 @@
   "number": 104,
   "run": "N79",
   "rows": 19,
-  "words": 241,
+  "words": 239,
   "sum_p": 161.4,
   "H": 108,
   "M": 72,
@@ -2373,7 +2460,8 @@
    "formula_marks_left": 0,
    "doubts": 4,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 183
  },
  {
   "page": 117,
@@ -2384,7 +2472,7 @@
   "number": 105,
   "run": "N79",
   "rows": 20,
-  "words": 216,
+  "words": 214,
   "sum_p": 143.44,
   "H": 89,
   "M": 73,
@@ -2400,7 +2488,8 @@
    "formula_marks_left": 1,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 163
  },
  {
   "page": 100,
@@ -2411,7 +2500,7 @@
   "number": 106,
   "run": "N79",
   "rows": 14,
-  "words": 179,
+  "words": 197,
   "sum_p": 71.35,
   "H": 36,
   "M": 42,
@@ -2427,7 +2516,8 @@
    "formula_marks_left": 0,
    "doubts": 1,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 84
  },
  {
   "page": 101,
@@ -2438,7 +2528,7 @@
   "number": 107,
   "run": "N79",
   "rows": 18,
-  "words": 191,
+  "words": 192,
   "sum_p": 80.4,
   "H": 56,
   "M": 33,
@@ -2454,7 +2544,8 @@
    "formula_marks_left": 0,
    "doubts": 2,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 91
  },
  {
   "page": 102,
@@ -2465,7 +2556,7 @@
   "number": 108,
   "run": "N79",
   "rows": 12,
-  "words": 202,
+  "words": 201,
   "sum_p": 49.1,
   "H": 30,
   "M": 26,
@@ -2481,6 +2572,7 @@
    "formula_marks_left": 0,
    "doubts": 0,
    "not_placed": 0
-  }
+  },
+  "confidence_words": 56
  }
 ]

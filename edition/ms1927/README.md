@@ -65,7 +65,7 @@ counted above.  The section "The page as written" in each page file shows what t
 struck or moved; look there first when a sentence does not run.
 
 **Where to read.**  Each page file ends with the running German text in the writer's order: insertions
-at their place, text that belongs to another page on that page, struck-out text left out.  The list of
+at their place, text that belongs to another page on that page, struck-out text as ~~struck~~.  The list of
 rows above it is for checking a word against the photograph.
 
 On pages not yet collated (see the next section) formulas are not read; `¤` stands where one is, and on the later pages that is much of the page.  Symbols
@@ -96,10 +96,32 @@ second time, with the sheets of the writer's notation, which the other thirteen 
 sheets it was 92, and 30 more that differed only in the alphabet of a capital).  Two collations of the same four pages agreed on
 what they removed, struck, moved and read differently (43 of 49 such changes) and on the word count (113
 and 113), but only half of what one of them added was added by the other (8 of 17 insertions): an added
-small word is the least certain kind of change.  Where a blind judge was asked to choose between this
-reading and the transcription at a place where they differ, the judge sided with the reading four times in
-five; the transcription of this notebook is a working draft, so "differs from the transcription" is not the
-same as "wrong", in either direction.
+small word is the least certain kind of change.
+
+**What the remaining difference is made of.**  After the second pass 228 of the 1,812 words of those
+blocks differ from the transcription (cancelled words left out).  Every one of these places was put to
+readers of the chain's own kind who did not know which reading was whose (the row with its neighbours,
+labelled outlines of both words from the 1929/30 manuscript; controls mixed in, 63 of 66 right):
+
+| the 228 differences | words | what the judges found |
+|---|---|---|
+| two different words for one outline | 142 | ink with this reading's word 103, with the transcription's 18, neither 1; the ink does not show it 20 (17 of them endings, which the script does not write) |
+| words only this reading has | 29 | ink for the word at the place: all 29 |
+| words only the transcription has | 57 | 32 are in this reading (25 where the paper puts them, 7 perhaps misplaced); at 5 this reading has other words; 5 are written and were passed over; for 15 single words no ink was found at the place |
+
+By those verdicts 31 of the 1,812 words are errors of this reading and 25 more are open (2 to 3 %); most
+of the difference lies in the transcription, which is a working draft.  **This is not a measured error
+rate.**  The judges read as the chain does and may share its mistakes; on pages of the 1929/30 manuscript,
+which has a finished transcription, such judges also sided with the chain at seven places in ten.  Only a
+person who reads the script can settle it; nobody has checked a sample yet.  The doubt marks help a
+little: at the places the judges put on this reading the word carried a doubt mark four times in eighteen,
+against one word in fifty overall, and since 25 December a word that the image reader looked at and called
+unsure is printed as doubtful whatever its class.
+
+**Struck-out text.**  The running text at the end of each page file has the passages that are struck out
+on the paper at their place, as ~~struck~~: about 1,560 words and formulas in 162 passages on 66 pages.
+The readers went over them once and with less care than over the rest: of 21 cancelled words that the
+transcription types, 14 came out right.  `text.md` leaves them out.
 
 Where the writer's mark sends a passage to another page, the chain reads it there (the table below says
 so in the remark); the collator's changes for such rows are listed on the page where the rows are written

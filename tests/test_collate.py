@@ -300,3 +300,31 @@ def test_uncertain_formula_does_not_demote_an_unchanged_word():
         out, skipped = C.apply(toks((2, "alpha¤.")), [edit(2, "formula", "1", "x + y", cert=70)])
         assert not skipped
         assert C.collated_text(out, lambda t: dict(tok=t["text"], cls="H")) == "alpha [$x + y$?]."
+
+
+def test_struck_text_is_shown_only_on_request_and_as_whole_runs():
+    from unittest.mock import patch
+    from edition import machine
+    toks = [dict(row=1, k=1, text="alpha", struck=False), dict(row=1, k=2, text="beta", struck=True),
+            dict(row=1, k=3, text="gamma,", struck=True), dict(row=1, k=4, text="delta", struck=False),
+            dict(row=2, k=1, text="$x$", struck=True, cert=90), dict(row=2, k=2, text="omega.", struck=False)]
+    look = lambda t: dict(tok=t["text"], cls="H")
+    with patch.object(machine, "cased", side_effect=lambda t: t):
+        assert C.collated_text(toks, look) == "alpha delta omega."
+        assert C.collated_text(toks, look, struck=True) == "alpha ~~beta gamma,~~ delta ~~$x$~~ omega."
+        gaps = [dict(row=1, k=1, text="a", struck=False), dict(row=1, k=2, text="b", struck=True), dict(row=1, k=3, text="c", struck=False)]
+        unread = lambda t: dict(tok=t["text"], cls="U")
+        assert C.collated_text(gaps, unread) == "⟨…⟩"
+        assert C.collated_text(gaps, unread, struck=True) == "⟨…⟩ ~~⟨…⟩~~ ⟨…⟩"
+        stop = [dict(row=1, k=1, text="a", struck=True), dict(row=1, k=2, text=".", struck=False, cert=90, fragment_of=dict(k=2, text="¤."))]
+        assert C.collated_text(stop, look, struck=True) == "~~a~~."
+
+
+def test_a_word_the_image_reader_called_unsure_is_printed_as_doubtful():
+    from unittest.mock import patch
+    from edition import machine
+    toks = [dict(row=1, k=i + 1, text=w, struck=False) for i, w in enumerate(["eins", "zwei", "drei", "vier"])]
+    src = {"eins": ("M", "K- | unsure"), "zwei": ("H", "K+ | unsure"), "drei": ("M", "K- | unchecked"), "vier": ("U", "C | unsure")}
+    look = lambda t: dict(tok=t["text"], cls=src[t["text"]][0], source=src[t["text"]][1])
+    with patch.object(machine, "cased", side_effect=lambda t: t):
+        assert C.collated_text(toks, look) == "[eins?] [zwei?] drei ⟨…⟩"

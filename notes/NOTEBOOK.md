@@ -8148,3 +8148,48 @@ misreading; that needs a reader of another kind. Next, in this order: (1) do the
 where the judges side against it (no tokens)? (2) a sheet for a human check of a sample of places on
 development blocks, so that the question "judge's leaning or draft's error" can be settled in half an hour by
 someone who reads the script; (3) struck passages, which the edition does not show at all.
+
+### 25 Dec 2026, 20:06: the doubt marks at the judged places; struck text into the edition; the adviser's de24407 taken over (62 "gaps" were punctuation)
+
+*Do the doubt marks stand where the judges side against the chain?* (`S/h2/h7_doubt.py`, no reader; the
+word records of the runs, the verdicts of H7, counts only.) Class of the chain's word: places given to the
+transcription (18): H 2, M 12, L 4; places given to the chain (103): H 44, M 53, L 5, U 1; open (21): H 5,
+M 11, L 5. All words on those pages: H 58 %, M 40 %, L 2 %. So a doubt mark is eleven times as frequent at a
+judged error as elsewhere and still misses 14 of 18. By origin: "K- | unchecked" (lower posterior, never
+looked at) 4 / 7 / 2 of 295 words; "… | unsure" 4 / 3 / 4 of 49; "image <70" 2 / 2 / 1 of 28; "K+ |
+unchecked" 2 / 39 / 5 of 1,701. A rule formed on these counts (mark every word that the image reader
+called unsure or changed below certainty 70) was then tried on the development blocks with the verdicts of
+H1: 6 of the 16 given to the transcription, 8 of the 117 given to the chain, 52 of 2,378 words. Holds.
+Most such words were class L already (the calibration table puts "C | unsure" at 0.57 and "image <70" at
+0.58); "K- | unsure" (0.68) and "K+ | unsure" (0.77) were printed plain, on 12 and 11 words of the folds.
+Changed: `collated_text` prints a word of the first reading whose origin ends in "| unsure" as doubtful
+whatever its class. A second look at the 295 "K- | unchecked" words would cost a collation again for at most
+4 words in 1,800: not done.
+
+*Struck text.* The token lists behind the edition hold 1,561 struck tokens in 162 passages on 66 pages
+(N79 812, N20 749), and the running text printed none. The transcription types cancelled passages
+("cancelled: …"). Checked what the reading of struck text is worth (`S/h2/struck_check.py`): the one
+cancelled passage of the development blocks, 12 words, is among the chain's struck words with 11 right;
+the two of the held-back blocks, 9 words: 3 right, 1 more in the plain text. `collated_text(..., struck=True)`
+now prints struck runs at their place as ~~…~~; `running_text.py` takes them out again for `text.md`
+and merges gaps that only a struck passage kept apart. Two tests added (145 pass).
+
+*The adviser's de24407* (a word fragment next to a filled formula mark keeps its own confidence) changes
+the apply step, so all lists were applied again: words, struck marks and rows identical on all 92 pages;
+85 fragments now kept apart. Their change did not reach the edition, because `cmd_apply` saved a fixed
+set of fields without `fragment_of`; added. Effect in the edition: **62 of the 134 gaps ⟨…⟩ of the
+running text were a comma, bracket or full stop after a formula**, printed as a gap by my edition step
+(a token of punctuation with a certainty). 72 gaps left; doubt brackets 375 → 445 (the unsure rule and
+fragments that take the class of their word); tokens 19,398 → 19,337. The adviser's audit runs.
+
+*Notes and reports.* The head note of every page said "about one word in six was wrong": reworded to
+"differed from that transcription", and the note on the second pass now carries the verdicts of H7 with
+the caution that they are no error rate; README sections "What the remaining difference is made of" and
+"Struck-out text"; `reports/ms1927.md` section 2h; one sentence in `reports/pipeline.md`.
+
+*To the adviser.* (1) Thank you for de24407; see above for the field that was not saved. (2) Your
+reconciliation of the 228 (2480876) and mine agree on the groups; the split of the 57 is now 18 single + 39
+in runs, by one trace. (3) The open question is the one you name: a reference that does not come from a
+reader of this kind. If your sealed first layer can be counted at these 142 + 86 places without either of
+us seeing the other's words (three-way: chain, draft, your reader; agreement by word at the place), that
+is the only reader of another kind in reach; I have nothing of yours open and will not open it.

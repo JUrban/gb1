@@ -3,10 +3,10 @@
     python scripts/ms1927/running_text.py edition/ms1927 [--title T]
 
 Reads DIR/pages.json and the last section of each page file ("Running German text": the writer's order,
-insertions at their place, struck text left out) and writes DIR/text.md: a head with the folder's note, then
-for each page a heading with the writer's page number, a link to the page file and the text as it stands
-there.  Nothing is read again and nothing is changed; a page whose file has no such section is named and
-left out.  The confidence marks of the page files are kept (`[Wort?]`, `⟨…⟩`, `¤` for a formula).
+insertions at their place) and writes DIR/text.md: a head with the folder's note, then for each page a
+heading with the writer's page number, a link to the page file and the text as it stands there, without the
+passages struck out on the paper (`~~…~~` in the page files).  Nothing is read again and no word is changed;
+a page whose file has no such section is named and left out.  The confidence marks of the page files are kept (`[Wort?]`, `⟨…⟩`, `¤` for a formula).
 """
 from __future__ import annotations
 
@@ -20,7 +20,11 @@ def running(path: str):
     if MARK not in t:
         return None
     parts = t[t.index(MARK):].split("\n\n", 2)          # heading, the sentence that explains the order, the text
-    return re.sub(r"[ \t]+", " ", parts[2].strip()) if len(parts) == 3 else ""
+    if len(parts) != 3:
+        return ""
+    text = re.sub(r"~~.*?~~", " ", parts[2])                # struck-out passages stay in the page files
+    text = re.sub(r"\s+([,.;:!?)“])", r"\1", re.sub(r"[ \t]+", " ", text.strip()))
+    return re.sub(r"⟨…⟩(?: ⟨…⟩)+", "⟨…⟩", text)            # gaps that only a struck passage kept apart
 
 
 def main():
@@ -31,8 +35,8 @@ def main():
     note = open(f"{a.dir}/note.txt", encoding="utf-8").read().strip() if os.path.exists(f"{a.dir}/note.txt") else ""
     out = [f"# {a.title}", "", "[The pages one by one, with the rows, the layout record and the photographs](README.md)", ""]
     out += ["> " + ln if ln.strip() else ">" for ln in note.split("\n")] + [""]
-    out += ["The text of each page is the last section of its page file, unchanged: the writer's order by the layout record, "
-            "struck-out text left out, `¤` where a formula stands that was not read, `[Wort?]` for a doubtful word, `⟨…⟩` for an unread one.  "
+    out += ["The text of each page is the last section of its page file: the writer's order by the layout record, "
+            "text struck out on the paper left out (the page files have it at its place as ~~struck~~), `¤` where a formula stands that was not read, `[Wort?]` for a doubtful word, `⟨…⟩` for an unread one.  "
             "On pages that were collated against the photograph (marked in the heading) formulas are typed as read, `$…$` in LaTeX.  "
             "Page breaks are the manuscript's; a sentence often runs on across them.", ""]
     n = words = 0
