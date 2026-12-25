@@ -1,0 +1,3763 @@
+{
+  "sample": {
+    "queries": 532,
+    "pages": 67,
+    "gallery": 770,
+    "gallery_pages": 103,
+    "words": 2796,
+    "absent_first": 611,
+    "absent_five": 246
+  },
+  "other_folds": {
+    "metrics": {
+      "available": {
+        "words": {
+          "all": {
+            "rows": 428,
+            "positions": 2245
+          },
+          "first": {
+            "rows": 210,
+            "positions": 317
+          },
+          "five": {
+            "rows": 102,
+            "positions": 142
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 202,
+            "positions": 609
+          },
+          "first": {
+            "rows": 34,
+            "positions": 49
+          },
+          "five": {
+            "rows": 16,
+            "positions": 23
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 41,
+            "positions": 132
+          },
+          "first": {
+            "rows": 8,
+            "positions": 16
+          },
+          "five": {
+            "rows": 4,
+            "positions": 7
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 410,
+            "positions": 1636
+          },
+          "first": {
+            "rows": 189,
+            "positions": 268
+          },
+          "five": {
+            "rows": 90,
+            "positions": 119
+          }
+        }
+      },
+      "text": {
+        "words": {
+          "all": {
+            "rows": 404,
+            "positions": 1358
+          },
+          "first": {
+            "rows": 37,
+            "positions": 43
+          },
+          "five": {
+            "rows": 14,
+            "positions": 14
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 180,
+            "positions": 495
+          },
+          "first": {
+            "rows": 7,
+            "positions": 9
+          },
+          "five": {
+            "rows": 3,
+            "positions": 3
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 38,
+            "positions": 120
+          },
+          "first": {
+            "rows": 5,
+            "positions": 8
+          },
+          "five": {
+            "rows": 2,
+            "positions": 2
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 359,
+            "positions": 863
+          },
+          "first": {
+            "rows": 32,
+            "positions": 34
+          },
+          "five": {
+            "rows": 11,
+            "positions": 11
+          }
+        }
+      },
+      "token_1": {
+        "words": {
+          "all": {
+            "rows": 272,
+            "positions": 511
+          },
+          "first": {
+            "rows": 34,
+            "positions": 39
+          },
+          "five": {
+            "rows": 12,
+            "positions": 14
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 21,
+            "positions": 47
+          },
+          "first": {
+            "rows": 2,
+            "positions": 2
+          },
+          "five": {
+            "rows": 1,
+            "positions": 1
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 4,
+            "positions": 12
+          },
+          "first": {
+            "rows": 1,
+            "positions": 1
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 263,
+            "positions": 464
+          },
+          "first": {
+            "rows": 32,
+            "positions": 37
+          },
+          "five": {
+            "rows": 11,
+            "positions": 13
+          }
+        }
+      },
+      "token_1_rotated": {
+        "words": {
+          "all": {
+            "rows": 170,
+            "positions": 268
+          },
+          "first": {
+            "rows": 21,
+            "positions": 21
+          },
+          "five": {
+            "rows": 7,
+            "positions": 7
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 4,
+            "positions": 8
+          },
+          "first": {
+            "rows": 1,
+            "positions": 1
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 1,
+            "positions": 3
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 168,
+            "positions": 260
+          },
+          "first": {
+            "rows": 20,
+            "positions": 20
+          },
+          "five": {
+            "rows": 7,
+            "positions": 7
+          }
+        }
+      },
+      "token_2": {
+        "words": {
+          "all": {
+            "rows": 297,
+            "positions": 680
+          },
+          "first": {
+            "rows": 42,
+            "positions": 51
+          },
+          "five": {
+            "rows": 14,
+            "positions": 14
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 55,
+            "positions": 121
+          },
+          "first": {
+            "rows": 3,
+            "positions": 5
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 8,
+            "positions": 25
+          },
+          "first": {
+            "rows": 1,
+            "positions": 4
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 283,
+            "positions": 559
+          },
+          "first": {
+            "rows": 40,
+            "positions": 46
+          },
+          "five": {
+            "rows": 14,
+            "positions": 14
+          }
+        }
+      },
+      "token_2_rotated": {
+        "words": {
+          "all": {
+            "rows": 205,
+            "positions": 292
+          },
+          "first": {
+            "rows": 32,
+            "positions": 35
+          },
+          "five": {
+            "rows": 15,
+            "positions": 16
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 3,
+            "positions": 7
+          },
+          "first": {
+            "rows": 1,
+            "positions": 1
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 1,
+            "positions": 3
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 204,
+            "positions": 285
+          },
+          "first": {
+            "rows": 31,
+            "positions": 34
+          },
+          "five": {
+            "rows": 15,
+            "positions": 16
+          }
+        }
+      },
+      "token_2_reversed": {
+        "words": {
+          "all": {
+            "rows": 261,
+            "positions": 530
+          },
+          "first": {
+            "rows": 24,
+            "positions": 26
+          },
+          "five": {
+            "rows": 9,
+            "positions": 9
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 19,
+            "positions": 40
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 2,
+            "positions": 6
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 256,
+            "positions": 490
+          },
+          "first": {
+            "rows": 24,
+            "positions": 26
+          },
+          "five": {
+            "rows": 9,
+            "positions": 9
+          }
+        }
+      },
+      "token_3": {
+        "words": {
+          "all": {
+            "rows": 268,
+            "positions": 586
+          },
+          "first": {
+            "rows": 37,
+            "positions": 44
+          },
+          "five": {
+            "rows": 17,
+            "positions": 17
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 40,
+            "positions": 89
+          },
+          "first": {
+            "rows": 2,
+            "positions": 4
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 3,
+            "positions": 10
+          },
+          "first": {
+            "rows": 1,
+            "positions": 4
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 257,
+            "positions": 497
+          },
+          "first": {
+            "rows": 36,
+            "positions": 40
+          },
+          "five": {
+            "rows": 17,
+            "positions": 17
+          }
+        }
+      },
+      "token_3_rotated": {
+        "words": {
+          "all": {
+            "rows": 180,
+            "positions": 288
+          },
+          "first": {
+            "rows": 24,
+            "positions": 27
+          },
+          "five": {
+            "rows": 9,
+            "positions": 10
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 2,
+            "positions": 5
+          },
+          "first": {
+            "rows": 1,
+            "positions": 1
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 1,
+            "positions": 3
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 179,
+            "positions": 283
+          },
+          "first": {
+            "rows": 23,
+            "positions": 26
+          },
+          "five": {
+            "rows": 9,
+            "positions": 10
+          }
+        }
+      },
+      "token_3_reversed": {
+        "words": {
+          "all": {
+            "rows": 246,
+            "positions": 454
+          },
+          "first": {
+            "rows": 29,
+            "positions": 34
+          },
+          "five": {
+            "rows": 14,
+            "positions": 14
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 5,
+            "positions": 11
+          },
+          "first": {
+            "rows": 1,
+            "positions": 3
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 1,
+            "positions": 4
+          },
+          "first": {
+            "rows": 1,
+            "positions": 4
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 242,
+            "positions": 443
+          },
+          "first": {
+            "rows": 29,
+            "positions": 31
+          },
+          "five": {
+            "rows": 14,
+            "positions": 14
+          }
+        }
+      },
+      "component_1": {
+        "words": {
+          "all": {
+            "rows": 198,
+            "positions": 329
+          },
+          "first": {
+            "rows": 24,
+            "positions": 26
+          },
+          "five": {
+            "rows": 10,
+            "positions": 10
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 9,
+            "positions": 22
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 2,
+            "positions": 6
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 198,
+            "positions": 307
+          },
+          "first": {
+            "rows": 24,
+            "positions": 26
+          },
+          "five": {
+            "rows": 10,
+            "positions": 10
+          }
+        }
+      },
+      "component_1_rotated": {
+        "words": {
+          "all": {
+            "rows": 172,
+            "positions": 254
+          },
+          "first": {
+            "rows": 16,
+            "positions": 17
+          },
+          "five": {
+            "rows": 7,
+            "positions": 7
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 6,
+            "positions": 13
+          },
+          "first": {
+            "rows": 1,
+            "positions": 1
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 1,
+            "positions": 3
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 169,
+            "positions": 241
+          },
+          "first": {
+            "rows": 15,
+            "positions": 16
+          },
+          "five": {
+            "rows": 7,
+            "positions": 7
+          }
+        }
+      },
+      "component_2": {
+        "words": {
+          "all": {
+            "rows": 295,
+            "positions": 643
+          },
+          "first": {
+            "rows": 46,
+            "positions": 52
+          },
+          "five": {
+            "rows": 17,
+            "positions": 17
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 65,
+            "positions": 149
+          },
+          "first": {
+            "rows": 6,
+            "positions": 7
+          },
+          "five": {
+            "rows": 1,
+            "positions": 1
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 11,
+            "positions": 33
+          },
+          "first": {
+            "rows": 3,
+            "positions": 4
+          },
+          "five": {
+            "rows": 1,
+            "positions": 1
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 273,
+            "positions": 494
+          },
+          "first": {
+            "rows": 41,
+            "positions": 45
+          },
+          "five": {
+            "rows": 16,
+            "positions": 16
+          }
+        }
+      },
+      "component_2_rotated": {
+        "words": {
+          "all": {
+            "rows": 179,
+            "positions": 265
+          },
+          "first": {
+            "rows": 19,
+            "positions": 22
+          },
+          "five": {
+            "rows": 6,
+            "positions": 7
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 5,
+            "positions": 10
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 0,
+            "positions": 0
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 175,
+            "positions": 255
+          },
+          "first": {
+            "rows": 19,
+            "positions": 22
+          },
+          "five": {
+            "rows": 6,
+            "positions": 7
+          }
+        }
+      },
+      "component_2_reversed": {
+        "words": {
+          "all": {
+            "rows": 259,
+            "positions": 466
+          },
+          "first": {
+            "rows": 41,
+            "positions": 47
+          },
+          "five": {
+            "rows": 16,
+            "positions": 18
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 15,
+            "positions": 36
+          },
+          "first": {
+            "rows": 4,
+            "positions": 6
+          },
+          "five": {
+            "rows": 1,
+            "positions": 3
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 6,
+            "positions": 19
+          },
+          "first": {
+            "rows": 2,
+            "positions": 4
+          },
+          "five": {
+            "rows": 1,
+            "positions": 3
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 255,
+            "positions": 430
+          },
+          "first": {
+            "rows": 37,
+            "positions": 41
+          },
+          "five": {
+            "rows": 15,
+            "positions": 15
+          }
+        }
+      },
+      "component_3": {
+        "words": {
+          "all": {
+            "rows": 296,
+            "positions": 701
+          },
+          "first": {
+            "rows": 54,
+            "positions": 61
+          },
+          "five": {
+            "rows": 20,
+            "positions": 20
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 85,
+            "positions": 202
+          },
+          "first": {
+            "rows": 9,
+            "positions": 10
+          },
+          "five": {
+            "rows": 1,
+            "positions": 1
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 16,
+            "positions": 49
+          },
+          "first": {
+            "rows": 3,
+            "positions": 4
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 268,
+            "positions": 499
+          },
+          "first": {
+            "rows": 47,
+            "positions": 51
+          },
+          "five": {
+            "rows": 19,
+            "positions": 19
+          }
+        }
+      },
+      "component_3_rotated": {
+        "words": {
+          "all": {
+            "rows": 191,
+            "positions": 284
+          },
+          "first": {
+            "rows": 18,
+            "positions": 20
+          },
+          "five": {
+            "rows": 6,
+            "positions": 6
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 9,
+            "positions": 18
+          },
+          "first": {
+            "rows": 2,
+            "positions": 3
+          },
+          "five": {
+            "rows": 1,
+            "positions": 1
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 0,
+            "positions": 0
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 187,
+            "positions": 266
+          },
+          "first": {
+            "rows": 17,
+            "positions": 17
+          },
+          "five": {
+            "rows": 5,
+            "positions": 5
+          }
+        }
+      },
+      "component_3_reversed": {
+        "words": {
+          "all": {
+            "rows": 230,
+            "positions": 417
+          },
+          "first": {
+            "rows": 27,
+            "positions": 30
+          },
+          "five": {
+            "rows": 11,
+            "positions": 11
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 9,
+            "positions": 19
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 2,
+            "positions": 6
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 228,
+            "positions": 398
+          },
+          "first": {
+            "rows": 27,
+            "positions": 30
+          },
+          "five": {
+            "rows": 11,
+            "positions": 11
+          }
+        }
+      }
+    },
+    "pairs_vs": {
+      "component_1": {
+        "all": {
+          "rows_won": 61,
+          "rows_lost": 5,
+          "new_positions": {
+            "rows": 63,
+            "positions": 143
+          }
+        },
+        "first": {
+          "rows_won": 6,
+          "rows_lost": 0,
+          "new_positions": {
+            "rows": 6,
+            "positions": 7
+          }
+        },
+        "five": {
+          "rows_won": 1,
+          "rows_lost": 0,
+          "new_positions": {
+            "rows": 1,
+            "positions": 1
+          }
+        }
+      },
+      "component_2_reversed": {
+        "all": {
+          "rows_won": 59,
+          "rows_lost": 9,
+          "new_positions": {
+            "rows": 61,
+            "positions": 140
+          }
+        },
+        "first": {
+          "rows_won": 5,
+          "rows_lost": 3,
+          "new_positions": {
+            "rows": 5,
+            "positions": 6
+          }
+        },
+        "five": {
+          "rows_won": 1,
+          "rows_lost": 1,
+          "new_positions": {
+            "rows": 1,
+            "positions": 1
+          }
+        }
+      },
+      "component_2_rotated": {
+        "all": {
+          "rows_won": 63,
+          "rows_lost": 3,
+          "new_positions": {
+            "rows": 63,
+            "positions": 145
+          }
+        },
+        "first": {
+          "rows_won": 6,
+          "rows_lost": 0,
+          "new_positions": {
+            "rows": 6,
+            "positions": 7
+          }
+        },
+        "five": {
+          "rows_won": 1,
+          "rows_lost": 0,
+          "new_positions": {
+            "rows": 1,
+            "positions": 1
+          }
+        }
+      },
+      "token_2": {
+        "all": {
+          "rows_won": 38,
+          "rows_lost": 28,
+          "new_positions": {
+            "rows": 46,
+            "positions": 102
+          }
+        },
+        "first": {
+          "rows_won": 5,
+          "rows_lost": 2,
+          "new_positions": {
+            "rows": 5,
+            "positions": 6
+          }
+        },
+        "five": {
+          "rows_won": 1,
+          "rows_lost": 0,
+          "new_positions": {
+            "rows": 1,
+            "positions": 1
+          }
+        }
+      },
+      "text": {
+        "all": {
+          "rows_won": 4,
+          "rows_lost": 119,
+          "new_positions": {
+            "rows": 10,
+            "positions": 19
+          }
+        },
+        "first": {
+          "rows_won": 3,
+          "rows_lost": 4,
+          "new_positions": {
+            "rows": 3,
+            "positions": 4
+          }
+        },
+        "five": {
+          "rows_won": 0,
+          "rows_lost": 2,
+          "new_positions": {
+            "rows": 0,
+            "positions": 0
+          }
+        }
+      }
+    },
+    "misses_with_pair_available": [
+      {
+        "query": [
+          3,
+          5
+        ],
+        "position": 1,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          5,
+          9
+        ],
+        "position": 9,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          27,
+          21
+        ],
+        "position": 5,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          60,
+          1
+        ],
+        "position": 3,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          60,
+          9
+        ],
+        "position": 3,
+        "missing_in_five": true,
+        "found_by": [
+          "component_3_rotated"
+        ]
+      },
+      {
+        "query": [
+          60,
+          9
+        ],
+        "position": 8,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "token_2",
+          "token_3",
+          "token_3_reversed"
+        ]
+      },
+      {
+        "query": [
+          60,
+          9
+        ],
+        "position": 9,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "token_2",
+          "token_3",
+          "token_3_reversed"
+        ]
+      },
+      {
+        "query": [
+          60,
+          9
+        ],
+        "position": 10,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "token_2",
+          "token_3",
+          "token_3_reversed"
+        ]
+      },
+      {
+        "query": [
+          90,
+          16
+        ],
+        "position": 7,
+        "missing_in_five": false,
+        "found_by": [
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          103,
+          2
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          8,
+          21
+        ],
+        "position": 2,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "token_1",
+          "component_2",
+          "component_2_reversed",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          8,
+          22
+        ],
+        "position": 2,
+        "missing_in_five": false,
+        "found_by": [
+          "component_2",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          8,
+          22
+        ],
+        "position": 3,
+        "missing_in_five": false,
+        "found_by": [
+          "component_2",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          9,
+          6
+        ],
+        "position": 1,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          9,
+          6
+        ],
+        "position": 2,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          9,
+          6
+        ],
+        "position": 3,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          9,
+          7
+        ],
+        "position": 1,
+        "missing_in_five": true,
+        "found_by": [
+          "component_2_reversed"
+        ]
+      },
+      {
+        "query": [
+          9,
+          7
+        ],
+        "position": 2,
+        "missing_in_five": true,
+        "found_by": [
+          "component_2_reversed"
+        ]
+      },
+      {
+        "query": [
+          9,
+          7
+        ],
+        "position": 3,
+        "missing_in_five": true,
+        "found_by": [
+          "component_2_reversed"
+        ]
+      },
+      {
+        "query": [
+          84,
+          4
+        ],
+        "position": 8,
+        "missing_in_five": false,
+        "found_by": [
+          "component_3_rotated"
+        ]
+      },
+      {
+        "query": [
+          84,
+          4
+        ],
+        "position": 9,
+        "missing_in_five": false,
+        "found_by": [
+          "component_3_rotated"
+        ]
+      },
+      {
+        "query": [
+          84,
+          5
+        ],
+        "position": 8,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          84,
+          7
+        ],
+        "position": 10,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          88,
+          9
+        ],
+        "position": 5,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          88,
+          9
+        ],
+        "position": 6,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          94,
+          8
+        ],
+        "position": 7,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          96,
+          18
+        ],
+        "position": 6,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          96,
+          18
+        ],
+        "position": 8,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "component_2",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          1,
+          16
+        ],
+        "position": 8,
+        "missing_in_five": true,
+        "found_by": [
+          "text",
+          "component_2"
+        ]
+      },
+      {
+        "query": [
+          2,
+          8
+        ],
+        "position": 3,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          2,
+          8
+        ],
+        "position": 4,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          2,
+          13
+        ],
+        "position": 6,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          15,
+          14
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          16,
+          2
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": [
+          "component_2"
+        ]
+      },
+      {
+        "query": [
+          17,
+          2
+        ],
+        "position": 3,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          18,
+          1
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": [
+          "component_2_reversed"
+        ]
+      },
+      {
+        "query": [
+          41,
+          2
+        ],
+        "position": 10,
+        "missing_in_five": false,
+        "found_by": [
+          "token_2",
+          "component_1_rotated",
+          "component_2_reversed",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          42,
+          25
+        ],
+        "position": 3,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          42,
+          25
+        ],
+        "position": 4,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          42,
+          25
+        ],
+        "position": 5,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          42,
+          25
+        ],
+        "position": 6,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          82,
+          13
+        ],
+        "position": 5,
+        "missing_in_five": false,
+        "found_by": [
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          82,
+          14
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          82,
+          16
+        ],
+        "position": 0,
+        "missing_in_five": true,
+        "found_by": [
+          "text",
+          "token_1",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          120,
+          4
+        ],
+        "position": 2,
+        "missing_in_five": true,
+        "found_by": [
+          "text"
+        ]
+      },
+      {
+        "query": [
+          120,
+          5
+        ],
+        "position": 11,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          120,
+          18
+        ],
+        "position": 4,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          122,
+          10
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": [
+          "token_1_rotated",
+          "token_2",
+          "token_2_rotated",
+          "token_3",
+          "token_3_rotated",
+          "component_2",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          123,
+          8
+        ],
+        "position": 2,
+        "missing_in_five": false,
+        "found_by": []
+      }
+    ]
+  },
+  "other_pages": {
+    "metrics": {
+      "available": {
+        "words": {
+          "all": {
+            "rows": 428,
+            "positions": 2304
+          },
+          "first": {
+            "rows": 219,
+            "positions": 339
+          },
+          "five": {
+            "rows": 106,
+            "positions": 150
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 226,
+            "positions": 735
+          },
+          "first": {
+            "rows": 56,
+            "positions": 81
+          },
+          "five": {
+            "rows": 26,
+            "positions": 36
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 61,
+            "positions": 219
+          },
+          "first": {
+            "rows": 18,
+            "positions": 32
+          },
+          "five": {
+            "rows": 7,
+            "positions": 10
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 403,
+            "positions": 1569
+          },
+          "first": {
+            "rows": 181,
+            "positions": 258
+          },
+          "five": {
+            "rows": 87,
+            "positions": 114
+          }
+        }
+      },
+      "text": {
+        "words": {
+          "all": {
+            "rows": 404,
+            "positions": 1389
+          },
+          "first": {
+            "rows": 42,
+            "positions": 48
+          },
+          "five": {
+            "rows": 15,
+            "positions": 15
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 192,
+            "positions": 542
+          },
+          "first": {
+            "rows": 11,
+            "positions": 13
+          },
+          "five": {
+            "rows": 4,
+            "positions": 4
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 52,
+            "positions": 177
+          },
+          "first": {
+            "rows": 9,
+            "positions": 12
+          },
+          "five": {
+            "rows": 3,
+            "positions": 3
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 353,
+            "positions": 847
+          },
+          "first": {
+            "rows": 33,
+            "positions": 35
+          },
+          "five": {
+            "rows": 11,
+            "positions": 11
+          }
+        }
+      },
+      "token_1": {
+        "words": {
+          "all": {
+            "rows": 275,
+            "positions": 493
+          },
+          "first": {
+            "rows": 37,
+            "positions": 43
+          },
+          "five": {
+            "rows": 13,
+            "positions": 16
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 20,
+            "positions": 48
+          },
+          "first": {
+            "rows": 3,
+            "positions": 5
+          },
+          "five": {
+            "rows": 2,
+            "positions": 4
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 4,
+            "positions": 13
+          },
+          "first": {
+            "rows": 2,
+            "positions": 4
+          },
+          "five": {
+            "rows": 1,
+            "positions": 3
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 263,
+            "positions": 445
+          },
+          "first": {
+            "rows": 34,
+            "positions": 38
+          },
+          "five": {
+            "rows": 11,
+            "positions": 12
+          }
+        }
+      },
+      "token_1_rotated": {
+        "words": {
+          "all": {
+            "rows": 166,
+            "positions": 269
+          },
+          "first": {
+            "rows": 21,
+            "positions": 23
+          },
+          "five": {
+            "rows": 8,
+            "positions": 10
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 6,
+            "positions": 16
+          },
+          "first": {
+            "rows": 2,
+            "positions": 4
+          },
+          "five": {
+            "rows": 1,
+            "positions": 3
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 3,
+            "positions": 11
+          },
+          "first": {
+            "rows": 1,
+            "positions": 3
+          },
+          "five": {
+            "rows": 1,
+            "positions": 3
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 162,
+            "positions": 253
+          },
+          "first": {
+            "rows": 19,
+            "positions": 19
+          },
+          "five": {
+            "rows": 7,
+            "positions": 7
+          }
+        }
+      },
+      "token_2": {
+        "words": {
+          "all": {
+            "rows": 305,
+            "positions": 711
+          },
+          "first": {
+            "rows": 43,
+            "positions": 52
+          },
+          "five": {
+            "rows": 18,
+            "positions": 18
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 63,
+            "positions": 146
+          },
+          "first": {
+            "rows": 3,
+            "positions": 5
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 13,
+            "positions": 43
+          },
+          "first": {
+            "rows": 1,
+            "positions": 4
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 283,
+            "positions": 565
+          },
+          "first": {
+            "rows": 41,
+            "positions": 47
+          },
+          "five": {
+            "rows": 18,
+            "positions": 18
+          }
+        }
+      },
+      "token_2_rotated": {
+        "words": {
+          "all": {
+            "rows": 199,
+            "positions": 285
+          },
+          "first": {
+            "rows": 27,
+            "positions": 30
+          },
+          "five": {
+            "rows": 13,
+            "positions": 16
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 3,
+            "positions": 9
+          },
+          "first": {
+            "rows": 1,
+            "positions": 3
+          },
+          "five": {
+            "rows": 1,
+            "positions": 3
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 2,
+            "positions": 7
+          },
+          "first": {
+            "rows": 1,
+            "positions": 3
+          },
+          "five": {
+            "rows": 1,
+            "positions": 3
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 198,
+            "positions": 276
+          },
+          "first": {
+            "rows": 26,
+            "positions": 27
+          },
+          "five": {
+            "rows": 12,
+            "positions": 13
+          }
+        }
+      },
+      "token_2_reversed": {
+        "words": {
+          "all": {
+            "rows": 268,
+            "positions": 525
+          },
+          "first": {
+            "rows": 20,
+            "positions": 21
+          },
+          "five": {
+            "rows": 7,
+            "positions": 7
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 22,
+            "positions": 51
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 4,
+            "positions": 15
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 258,
+            "positions": 474
+          },
+          "first": {
+            "rows": 20,
+            "positions": 21
+          },
+          "five": {
+            "rows": 7,
+            "positions": 7
+          }
+        }
+      },
+      "token_3": {
+        "words": {
+          "all": {
+            "rows": 275,
+            "positions": 620
+          },
+          "first": {
+            "rows": 42,
+            "positions": 50
+          },
+          "five": {
+            "rows": 21,
+            "positions": 21
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 48,
+            "positions": 112
+          },
+          "first": {
+            "rows": 4,
+            "positions": 6
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 9,
+            "positions": 31
+          },
+          "first": {
+            "rows": 3,
+            "positions": 6
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 259,
+            "positions": 508
+          },
+          "first": {
+            "rows": 39,
+            "positions": 44
+          },
+          "five": {
+            "rows": 21,
+            "positions": 21
+          }
+        }
+      },
+      "token_3_rotated": {
+        "words": {
+          "all": {
+            "rows": 171,
+            "positions": 272
+          },
+          "first": {
+            "rows": 19,
+            "positions": 23
+          },
+          "five": {
+            "rows": 7,
+            "positions": 9
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 2,
+            "positions": 5
+          },
+          "first": {
+            "rows": 1,
+            "positions": 1
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 1,
+            "positions": 3
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 170,
+            "positions": 267
+          },
+          "first": {
+            "rows": 18,
+            "positions": 22
+          },
+          "five": {
+            "rows": 7,
+            "positions": 9
+          }
+        }
+      },
+      "token_3_reversed": {
+        "words": {
+          "all": {
+            "rows": 244,
+            "positions": 461
+          },
+          "first": {
+            "rows": 27,
+            "positions": 32
+          },
+          "five": {
+            "rows": 13,
+            "positions": 13
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 11,
+            "positions": 24
+          },
+          "first": {
+            "rows": 1,
+            "positions": 3
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 2,
+            "positions": 7
+          },
+          "first": {
+            "rows": 1,
+            "positions": 4
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 237,
+            "positions": 437
+          },
+          "first": {
+            "rows": 27,
+            "positions": 29
+          },
+          "five": {
+            "rows": 13,
+            "positions": 13
+          }
+        }
+      },
+      "component_1": {
+        "words": {
+          "all": {
+            "rows": 208,
+            "positions": 336
+          },
+          "first": {
+            "rows": 27,
+            "positions": 29
+          },
+          "five": {
+            "rows": 12,
+            "positions": 12
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 7,
+            "positions": 19
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 3,
+            "positions": 9
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 208,
+            "positions": 317
+          },
+          "first": {
+            "rows": 27,
+            "positions": 29
+          },
+          "five": {
+            "rows": 12,
+            "positions": 12
+          }
+        }
+      },
+      "component_1_rotated": {
+        "words": {
+          "all": {
+            "rows": 171,
+            "positions": 261
+          },
+          "first": {
+            "rows": 25,
+            "positions": 27
+          },
+          "five": {
+            "rows": 13,
+            "positions": 13
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 4,
+            "positions": 9
+          },
+          "first": {
+            "rows": 1,
+            "positions": 1
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 1,
+            "positions": 3
+          },
+          "first": {
+            "rows": 0,
+            "positions": 0
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 169,
+            "positions": 252
+          },
+          "first": {
+            "rows": 24,
+            "positions": 26
+          },
+          "five": {
+            "rows": 13,
+            "positions": 13
+          }
+        }
+      },
+      "component_2": {
+        "words": {
+          "all": {
+            "rows": 305,
+            "positions": 695
+          },
+          "first": {
+            "rows": 49,
+            "positions": 62
+          },
+          "five": {
+            "rows": 21,
+            "positions": 23
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 74,
+            "positions": 186
+          },
+          "first": {
+            "rows": 10,
+            "positions": 15
+          },
+          "five": {
+            "rows": 2,
+            "positions": 4
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 19,
+            "positions": 61
+          },
+          "first": {
+            "rows": 7,
+            "positions": 12
+          },
+          "five": {
+            "rows": 2,
+            "positions": 4
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 275,
+            "positions": 509
+          },
+          "first": {
+            "rows": 41,
+            "positions": 47
+          },
+          "five": {
+            "rows": 19,
+            "positions": 19
+          }
+        }
+      },
+      "component_2_rotated": {
+        "words": {
+          "all": {
+            "rows": 194,
+            "positions": 286
+          },
+          "first": {
+            "rows": 23,
+            "positions": 28
+          },
+          "five": {
+            "rows": 10,
+            "positions": 12
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 7,
+            "positions": 16
+          },
+          "first": {
+            "rows": 2,
+            "positions": 4
+          },
+          "five": {
+            "rows": 2,
+            "positions": 3
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 1,
+            "positions": 4
+          },
+          "first": {
+            "rows": 1,
+            "positions": 3
+          },
+          "five": {
+            "rows": 1,
+            "positions": 2
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 189,
+            "positions": 270
+          },
+          "first": {
+            "rows": 21,
+            "positions": 24
+          },
+          "five": {
+            "rows": 8,
+            "positions": 9
+          }
+        }
+      },
+      "component_2_reversed": {
+        "words": {
+          "all": {
+            "rows": 256,
+            "positions": 450
+          },
+          "first": {
+            "rows": 42,
+            "positions": 49
+          },
+          "five": {
+            "rows": 17,
+            "positions": 19
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 12,
+            "positions": 31
+          },
+          "first": {
+            "rows": 4,
+            "positions": 8
+          },
+          "five": {
+            "rows": 1,
+            "positions": 3
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 6,
+            "positions": 20
+          },
+          "first": {
+            "rows": 3,
+            "positions": 7
+          },
+          "five": {
+            "rows": 1,
+            "positions": 3
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 252,
+            "positions": 419
+          },
+          "first": {
+            "rows": 38,
+            "positions": 41
+          },
+          "five": {
+            "rows": 16,
+            "positions": 16
+          }
+        }
+      },
+      "component_3": {
+        "words": {
+          "all": {
+            "rows": 309,
+            "positions": 754
+          },
+          "first": {
+            "rows": 60,
+            "positions": 72
+          },
+          "five": {
+            "rows": 29,
+            "positions": 32
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 91,
+            "positions": 231
+          },
+          "first": {
+            "rows": 17,
+            "positions": 23
+          },
+          "five": {
+            "rows": 5,
+            "positions": 8
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 28,
+            "positions": 91
+          },
+          "first": {
+            "rows": 9,
+            "positions": 14
+          },
+          "five": {
+            "rows": 2,
+            "positions": 4
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 275,
+            "positions": 523
+          },
+          "first": {
+            "rows": 45,
+            "positions": 49
+          },
+          "five": {
+            "rows": 24,
+            "positions": 24
+          }
+        }
+      },
+      "component_3_rotated": {
+        "words": {
+          "all": {
+            "rows": 200,
+            "positions": 308
+          },
+          "first": {
+            "rows": 25,
+            "positions": 29
+          },
+          "five": {
+            "rows": 10,
+            "positions": 11
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 11,
+            "positions": 25
+          },
+          "first": {
+            "rows": 4,
+            "positions": 7
+          },
+          "five": {
+            "rows": 2,
+            "positions": 3
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 2,
+            "positions": 7
+          },
+          "first": {
+            "rows": 2,
+            "positions": 4
+          },
+          "five": {
+            "rows": 1,
+            "positions": 2
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 192,
+            "positions": 283
+          },
+          "first": {
+            "rows": 21,
+            "positions": 22
+          },
+          "five": {
+            "rows": 8,
+            "positions": 8
+          }
+        }
+      },
+      "component_3_reversed": {
+        "words": {
+          "all": {
+            "rows": 237,
+            "positions": 416
+          },
+          "first": {
+            "rows": 30,
+            "positions": 33
+          },
+          "five": {
+            "rows": 12,
+            "positions": 12
+          }
+        },
+        "pairs": {
+          "all": {
+            "rows": 10,
+            "positions": 24
+          },
+          "first": {
+            "rows": 2,
+            "positions": 4
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "triples": {
+          "all": {
+            "rows": 4,
+            "positions": 13
+          },
+          "first": {
+            "rows": 2,
+            "positions": 4
+          },
+          "five": {
+            "rows": 0,
+            "positions": 0
+          }
+        },
+        "without_pair": {
+          "all": {
+            "rows": 234,
+            "positions": 392
+          },
+          "first": {
+            "rows": 28,
+            "positions": 29
+          },
+          "five": {
+            "rows": 12,
+            "positions": 12
+          }
+        }
+      }
+    },
+    "pairs_vs": {
+      "component_1": {
+        "all": {
+          "rows_won": 70,
+          "rows_lost": 3,
+          "new_positions": {
+            "rows": 72,
+            "positions": 179
+          }
+        },
+        "first": {
+          "rows_won": 10,
+          "rows_lost": 0,
+          "new_positions": {
+            "rows": 10,
+            "positions": 15
+          }
+        },
+        "five": {
+          "rows_won": 2,
+          "rows_lost": 0,
+          "new_positions": {
+            "rows": 2,
+            "positions": 4
+          }
+        }
+      },
+      "component_2_reversed": {
+        "all": {
+          "rows_won": 69,
+          "rows_lost": 7,
+          "new_positions": {
+            "rows": 71,
+            "positions": 173
+          }
+        },
+        "first": {
+          "rows_won": 7,
+          "rows_lost": 1,
+          "new_positions": {
+            "rows": 7,
+            "positions": 8
+          }
+        },
+        "five": {
+          "rows_won": 1,
+          "rows_lost": 0,
+          "new_positions": {
+            "rows": 1,
+            "positions": 1
+          }
+        }
+      },
+      "component_2_rotated": {
+        "all": {
+          "rows_won": 72,
+          "rows_lost": 5,
+          "new_positions": {
+            "rows": 72,
+            "positions": 182
+          }
+        },
+        "first": {
+          "rows_won": 10,
+          "rows_lost": 2,
+          "new_positions": {
+            "rows": 10,
+            "positions": 15
+          }
+        },
+        "five": {
+          "rows_won": 2,
+          "rows_lost": 2,
+          "new_positions": {
+            "rows": 2,
+            "positions": 4
+          }
+        }
+      },
+      "token_2": {
+        "all": {
+          "rows_won": 44,
+          "rows_lost": 33,
+          "new_positions": {
+            "rows": 52,
+            "positions": 125
+          }
+        },
+        "first": {
+          "rows_won": 9,
+          "rows_lost": 2,
+          "new_positions": {
+            "rows": 9,
+            "positions": 14
+          }
+        },
+        "five": {
+          "rows_won": 2,
+          "rows_lost": 0,
+          "new_positions": {
+            "rows": 2,
+            "positions": 4
+          }
+        }
+      },
+      "text": {
+        "all": {
+          "rows_won": 7,
+          "rows_lost": 125,
+          "new_positions": {
+            "rows": 19,
+            "positions": 40
+          }
+        },
+        "first": {
+          "rows_won": 6,
+          "rows_lost": 7,
+          "new_positions": {
+            "rows": 7,
+            "positions": 12
+          }
+        },
+        "five": {
+          "rows_won": 2,
+          "rows_lost": 4,
+          "new_positions": {
+            "rows": 2,
+            "positions": 4
+          }
+        }
+      }
+    },
+    "misses_with_pair_available": [
+      {
+        "query": [
+          3,
+          5
+        ],
+        "position": 1,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          5,
+          9
+        ],
+        "position": 4,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          5,
+          9
+        ],
+        "position": 9,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          24,
+          3
+        ],
+        "position": 5,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          27,
+          21
+        ],
+        "position": 5,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          60,
+          1
+        ],
+        "position": 3,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          60,
+          9
+        ],
+        "position": 3,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          60,
+          9
+        ],
+        "position": 8,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "token_2",
+          "token_3",
+          "token_3_reversed"
+        ]
+      },
+      {
+        "query": [
+          60,
+          9
+        ],
+        "position": 9,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "token_2",
+          "token_3",
+          "token_3_reversed"
+        ]
+      },
+      {
+        "query": [
+          60,
+          9
+        ],
+        "position": 10,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "token_2",
+          "token_3",
+          "token_3_reversed"
+        ]
+      },
+      {
+        "query": [
+          90,
+          16
+        ],
+        "position": 7,
+        "missing_in_five": false,
+        "found_by": [
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          103,
+          2
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          112,
+          13
+        ],
+        "position": 6,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          8,
+          21
+        ],
+        "position": 2,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "token_1",
+          "component_2",
+          "component_2_reversed",
+          "component_3",
+          "component_3_reversed"
+        ]
+      },
+      {
+        "query": [
+          8,
+          22
+        ],
+        "position": 0,
+        "missing_in_five": false,
+        "found_by": [
+          "component_2",
+          "component_2_reversed",
+          "component_3",
+          "component_3_reversed"
+        ]
+      },
+      {
+        "query": [
+          8,
+          22
+        ],
+        "position": 2,
+        "missing_in_five": false,
+        "found_by": [
+          "component_2",
+          "component_2_reversed",
+          "component_3",
+          "component_3_reversed"
+        ]
+      },
+      {
+        "query": [
+          8,
+          22
+        ],
+        "position": 3,
+        "missing_in_five": false,
+        "found_by": [
+          "component_2",
+          "component_2_reversed",
+          "component_3",
+          "component_3_reversed"
+        ]
+      },
+      {
+        "query": [
+          9,
+          6
+        ],
+        "position": 1,
+        "missing_in_five": true,
+        "found_by": [
+          "component_2_rotated",
+          "component_3_rotated"
+        ]
+      },
+      {
+        "query": [
+          9,
+          6
+        ],
+        "position": 2,
+        "missing_in_five": true,
+        "found_by": [
+          "component_2_rotated",
+          "component_3_rotated"
+        ]
+      },
+      {
+        "query": [
+          9,
+          6
+        ],
+        "position": 3,
+        "missing_in_five": false,
+        "found_by": [
+          "component_2_rotated",
+          "component_3_rotated"
+        ]
+      },
+      {
+        "query": [
+          9,
+          7
+        ],
+        "position": 1,
+        "missing_in_five": true,
+        "found_by": [
+          "token_1",
+          "token_1_rotated",
+          "token_2_rotated",
+          "component_2",
+          "component_2_reversed",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          9,
+          7
+        ],
+        "position": 2,
+        "missing_in_five": true,
+        "found_by": [
+          "token_1",
+          "token_1_rotated",
+          "token_2_rotated",
+          "component_2",
+          "component_2_reversed",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          9,
+          7
+        ],
+        "position": 3,
+        "missing_in_five": true,
+        "found_by": [
+          "token_1",
+          "token_1_rotated",
+          "token_2_rotated",
+          "component_2",
+          "component_2_reversed",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          34,
+          22
+        ],
+        "position": 8,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          84,
+          4
+        ],
+        "position": 8,
+        "missing_in_five": false,
+        "found_by": [
+          "component_3_rotated"
+        ]
+      },
+      {
+        "query": [
+          84,
+          4
+        ],
+        "position": 9,
+        "missing_in_five": false,
+        "found_by": [
+          "component_3_rotated"
+        ]
+      },
+      {
+        "query": [
+          84,
+          5
+        ],
+        "position": 8,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          84,
+          7
+        ],
+        "position": 10,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          84,
+          19
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": [
+          "component_2"
+        ]
+      },
+      {
+        "query": [
+          88,
+          9
+        ],
+        "position": 5,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          88,
+          9
+        ],
+        "position": 6,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          88,
+          13
+        ],
+        "position": 2,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          92,
+          8
+        ],
+        "position": 7,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          94,
+          8
+        ],
+        "position": 7,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          96,
+          18
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          96,
+          18
+        ],
+        "position": 6,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          96,
+          18
+        ],
+        "position": 8,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "component_2",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          1,
+          16
+        ],
+        "position": 8,
+        "missing_in_five": true,
+        "found_by": [
+          "text"
+        ]
+      },
+      {
+        "query": [
+          2,
+          8
+        ],
+        "position": 3,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          2,
+          8
+        ],
+        "position": 4,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          2,
+          13
+        ],
+        "position": 6,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          15,
+          14
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          16,
+          2
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          16,
+          5
+        ],
+        "position": 2,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          17,
+          1
+        ],
+        "position": 3,
+        "missing_in_five": false,
+        "found_by": [
+          "token_3"
+        ]
+      },
+      {
+        "query": [
+          17,
+          2
+        ],
+        "position": 3,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          17,
+          7
+        ],
+        "position": 2,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "component_2",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          18,
+          1
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          18,
+          3
+        ],
+        "position": 2,
+        "missing_in_five": true,
+        "found_by": [
+          "text"
+        ]
+      },
+      {
+        "query": [
+          18,
+          3
+        ],
+        "position": 6,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          41,
+          2
+        ],
+        "position": 10,
+        "missing_in_five": false,
+        "found_by": [
+          "component_1_rotated",
+          "component_2_reversed",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          41,
+          4
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": [
+          "token_2"
+        ]
+      },
+      {
+        "query": [
+          41,
+          6
+        ],
+        "position": 2,
+        "missing_in_five": false,
+        "found_by": [
+          "component_2"
+        ]
+      },
+      {
+        "query": [
+          41,
+          23
+        ],
+        "position": 6,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          41,
+          23
+        ],
+        "position": 7,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          42,
+          1
+        ],
+        "position": 0,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          42,
+          1
+        ],
+        "position": 2,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          42,
+          6
+        ],
+        "position": 4,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "token_3",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          42,
+          25
+        ],
+        "position": 3,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          42,
+          25
+        ],
+        "position": 4,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          42,
+          25
+        ],
+        "position": 5,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          42,
+          25
+        ],
+        "position": 6,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          76,
+          15
+        ],
+        "position": 3,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          81,
+          21
+        ],
+        "position": 1,
+        "missing_in_five": true,
+        "found_by": [
+          "component_2_rotated",
+          "component_3",
+          "component_3_rotated"
+        ]
+      },
+      {
+        "query": [
+          82,
+          13
+        ],
+        "position": 5,
+        "missing_in_five": false,
+        "found_by": [
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          82,
+          14
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          82,
+          16
+        ],
+        "position": 0,
+        "missing_in_five": true,
+        "found_by": [
+          "text",
+          "token_1",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          82,
+          20
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": []
+      },
+      {
+        "query": [
+          120,
+          4
+        ],
+        "position": 2,
+        "missing_in_five": true,
+        "found_by": [
+          "text"
+        ]
+      },
+      {
+        "query": [
+          120,
+          4
+        ],
+        "position": 12,
+        "missing_in_five": false,
+        "found_by": [
+          "component_3_rotated"
+        ]
+      },
+      {
+        "query": [
+          120,
+          5
+        ],
+        "position": 11,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          120,
+          18
+        ],
+        "position": 4,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          122,
+          7
+        ],
+        "position": 2,
+        "missing_in_five": true,
+        "found_by": [
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          122,
+          7
+        ],
+        "position": 3,
+        "missing_in_five": true,
+        "found_by": [
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          122,
+          10
+        ],
+        "position": 1,
+        "missing_in_five": false,
+        "found_by": [
+          "token_1_rotated",
+          "token_2",
+          "token_3",
+          "token_3_rotated",
+          "component_2",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          123,
+          8
+        ],
+        "position": 2,
+        "missing_in_five": false,
+        "found_by": [
+          "text",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          123,
+          8
+        ],
+        "position": 6,
+        "missing_in_five": false,
+        "found_by": [
+          "component_2"
+        ]
+      },
+      {
+        "query": [
+          123,
+          13
+        ],
+        "position": 7,
+        "missing_in_five": false,
+        "found_by": [
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          124,
+          9
+        ],
+        "position": 0,
+        "missing_in_five": true,
+        "found_by": []
+      },
+      {
+        "query": [
+          125,
+          10
+        ],
+        "position": 2,
+        "missing_in_five": false,
+        "found_by": [
+          "component_2",
+          "component_3"
+        ]
+      },
+      {
+        "query": [
+          125,
+          10
+        ],
+        "position": 4,
+        "missing_in_five": true,
+        "found_by": [
+          "component_2",
+          "component_3"
+        ]
+      }
+    ]
+  }
+}
