@@ -48,3 +48,22 @@ input-only group plan before joining full answers or reference
 words. Recreate both short choices and verify the full replies
 offline. None of the policies uses target accuracy to select a
 particular group.
+
+### Frozen rankings
+
+[Selection](selective_choice.py) · [Coverage and ordering tests](test_selective_choice.py)
+
+First recreate the old [input-only grouping](triage.md) at
+`$TRIAGE/plan.json` with its checksum and recover the original
+two-order choice packet and sealed replies. The command below uses
+only those inputs. The choice reader verified all 40 cached replies
+before constructing the new rankings. Keep the two plans separate.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_selective_choice test_choice_eval)
+python -B "$D/selective_choice.py" --packet "$PACKET" --choice "$CHOICE" \
+    --triage "$TRIAGE" --out "$SELECTION/plan.json"
+sha256sum "$SELECTION/plan.json" >"$SELECTION/plan.sha256"
+```
