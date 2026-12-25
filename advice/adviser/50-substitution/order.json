@@ -1,0 +1,241 @@
+{
+  "layout_word_edits": 19,
+  "results": {
+    "as_typed_layout": {
+      "all": {
+        "n": 42,
+        "exact": 28,
+        "off": 9,
+        "unread": 5,
+        "extra": 2,
+        "symbols": 306,
+        "wrong": 37,
+        "read": 39,
+        "word_edits": 18
+      },
+      "pages": {
+        "30": {
+          "n": 12,
+          "exact": 12,
+          "off": 0,
+          "unread": 0,
+          "extra": 0,
+          "symbols": 37,
+          "wrong": 0,
+          "read": 12,
+          "word_edits": 9
+        },
+        "53": {
+          "n": 9,
+          "exact": 3,
+          "off": 2,
+          "unread": 4,
+          "extra": 1,
+          "symbols": 78,
+          "wrong": 27,
+          "read": 6,
+          "word_edits": 4
+        },
+        "89": {
+          "n": 10,
+          "exact": 8,
+          "off": 1,
+          "unread": 1,
+          "extra": 1,
+          "symbols": 40,
+          "wrong": 2,
+          "read": 10,
+          "word_edits": 2
+        },
+        "118": {
+          "n": 11,
+          "exact": 5,
+          "off": 6,
+          "unread": 0,
+          "extra": 0,
+          "symbols": 151,
+          "wrong": 8,
+          "read": 11,
+          "word_edits": 3
+        }
+      }
+    },
+    "as_typed_note_after": {
+      "all": {
+        "n": 42,
+        "exact": 28,
+        "off": 10,
+        "unread": 4,
+        "extra": 1,
+        "symbols": 306,
+        "wrong": 42,
+        "read": 39,
+        "word_edits": 18
+      },
+      "pages": {
+        "30": {
+          "n": 12,
+          "exact": 12,
+          "off": 0,
+          "unread": 0,
+          "extra": 0,
+          "symbols": 37,
+          "wrong": 0,
+          "read": 12,
+          "word_edits": 9
+        },
+        "53": {
+          "n": 9,
+          "exact": 3,
+          "off": 3,
+          "unread": 3,
+          "extra": 0,
+          "symbols": 78,
+          "wrong": 32,
+          "read": 6,
+          "word_edits": 4
+        },
+        "89": {
+          "n": 10,
+          "exact": 8,
+          "off": 1,
+          "unread": 1,
+          "extra": 1,
+          "symbols": 40,
+          "wrong": 2,
+          "read": 10,
+          "word_edits": 2
+        },
+        "118": {
+          "n": 11,
+          "exact": 5,
+          "off": 6,
+          "unread": 0,
+          "extra": 0,
+          "symbols": 151,
+          "wrong": 8,
+          "read": 11,
+          "word_edits": 3
+        }
+      }
+    },
+    "joined_layout": {
+      "all": {
+        "n": 38,
+        "exact": 29,
+        "off": 8,
+        "unread": 1,
+        "extra": 2,
+        "symbols": 306,
+        "wrong": 35,
+        "read": 39,
+        "word_edits": 18
+      },
+      "pages": {
+        "30": {
+          "n": 12,
+          "exact": 12,
+          "off": 0,
+          "unread": 0,
+          "extra": 0,
+          "symbols": 37,
+          "wrong": 0,
+          "read": 12,
+          "word_edits": 9
+        },
+        "53": {
+          "n": 6,
+          "exact": 3,
+          "off": 2,
+          "unread": 1,
+          "extra": 1,
+          "symbols": 78,
+          "wrong": 27,
+          "read": 6,
+          "word_edits": 4
+        },
+        "89": {
+          "n": 9,
+          "exact": 9,
+          "off": 0,
+          "unread": 0,
+          "extra": 1,
+          "symbols": 40,
+          "wrong": 0,
+          "read": 10,
+          "word_edits": 2
+        },
+        "118": {
+          "n": 11,
+          "exact": 5,
+          "off": 6,
+          "unread": 0,
+          "extra": 0,
+          "symbols": 151,
+          "wrong": 8,
+          "read": 11,
+          "word_edits": 3
+        }
+      }
+    },
+    "joined_note_after": {
+      "all": {
+        "n": 38,
+        "exact": 30,
+        "off": 8,
+        "unread": 0,
+        "extra": 1,
+        "symbols": 306,
+        "wrong": 18,
+        "read": 39,
+        "word_edits": 18
+      },
+      "pages": {
+        "30": {
+          "n": 12,
+          "exact": 12,
+          "off": 0,
+          "unread": 0,
+          "extra": 0,
+          "symbols": 37,
+          "wrong": 0,
+          "read": 12,
+          "word_edits": 9
+        },
+        "53": {
+          "n": 6,
+          "exact": 4,
+          "off": 2,
+          "unread": 0,
+          "extra": 0,
+          "symbols": 78,
+          "wrong": 10,
+          "read": 6,
+          "word_edits": 4
+        },
+        "89": {
+          "n": 9,
+          "exact": 9,
+          "off": 0,
+          "unread": 0,
+          "extra": 1,
+          "symbols": 40,
+          "wrong": 0,
+          "read": 10,
+          "word_edits": 2
+        },
+        "118": {
+          "n": 11,
+          "exact": 5,
+          "off": 6,
+          "unread": 0,
+          "extra": 0,
+          "symbols": 151,
+          "wrong": 8,
+          "read": 11,
+          "word_edits": 3
+        }
+      }
+    }
+  }
+}

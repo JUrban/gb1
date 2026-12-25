@@ -1,0 +1,368 @@
+{
+  "strict": {
+    "total": {
+      "key": 42,
+      "read": 39,
+      "exact": 28,
+      "changed": 11,
+      "missing": 3,
+      "extra": 0
+    },
+    "by_page": {
+      "30": {
+        "key": 12,
+        "read": 12,
+        "exact": 12,
+        "changed": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      "53": {
+        "key": 9,
+        "read": 6,
+        "exact": 3,
+        "changed": 3,
+        "missing": 3,
+        "extra": 0
+      },
+      "89": {
+        "key": 10,
+        "read": 10,
+        "exact": 8,
+        "changed": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "118": {
+        "key": 11,
+        "read": 11,
+        "exact": 5,
+        "changed": 6,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    "nonmatches": [
+      [
+        53,
+        1,
+        "changed",
+        1,
+        2
+      ],
+      [
+        53,
+        3,
+        "changed",
+        4,
+        1
+      ],
+      [
+        53,
+        8,
+        "missing",
+        44,
+        null
+      ],
+      [
+        53,
+        8,
+        "missing",
+        45,
+        null
+      ],
+      [
+        53,
+        8,
+        "changed",
+        46,
+        1
+      ],
+      [
+        53,
+        8,
+        "missing",
+        47,
+        null
+      ],
+      [
+        89,
+        8,
+        "changed",
+        68,
+        2
+      ],
+      [
+        89,
+        8,
+        "changed",
+        69,
+        9
+      ],
+      [
+        118,
+        2,
+        "changed",
+        13,
+        5
+      ],
+      [
+        118,
+        3,
+        "changed",
+        19,
+        6
+      ],
+      [
+        118,
+        8,
+        "changed",
+        54,
+        1
+      ],
+      [
+        118,
+        9,
+        "changed",
+        56,
+        2
+      ],
+      [
+        118,
+        9,
+        "changed",
+        61,
+        7
+      ],
+      [
+        118,
+        10,
+        "changed",
+        66,
+        1
+      ]
+    ]
+  },
+  "less": {
+    "total": {
+      "key": 38,
+      "read": 39,
+      "exact": 30,
+      "changed": 8,
+      "missing": 0,
+      "extra": 1
+    },
+    "by_page": {
+      "30": {
+        "key": 12,
+        "read": 12,
+        "exact": 12,
+        "changed": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      "53": {
+        "key": 6,
+        "read": 6,
+        "exact": 4,
+        "changed": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "89": {
+        "key": 9,
+        "read": 10,
+        "exact": 9,
+        "changed": 0,
+        "missing": 0,
+        "extra": 1
+      },
+      "118": {
+        "key": 11,
+        "read": 11,
+        "exact": 5,
+        "changed": 6,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    "nonmatches": [
+      [
+        53,
+        1,
+        "changed",
+        1,
+        2
+      ],
+      [
+        53,
+        3,
+        "changed",
+        4,
+        1
+      ],
+      [
+        89,
+        8,
+        "extra",
+        null,
+        9
+      ],
+      [
+        118,
+        2,
+        "changed",
+        13,
+        5
+      ],
+      [
+        118,
+        3,
+        "changed",
+        19,
+        6
+      ],
+      [
+        118,
+        8,
+        "changed",
+        54,
+        1
+      ],
+      [
+        118,
+        9,
+        "changed",
+        56,
+        2
+      ],
+      [
+        118,
+        9,
+        "changed",
+        61,
+        7
+      ],
+      [
+        118,
+        10,
+        "changed",
+        66,
+        1
+      ]
+    ]
+  },
+  "adjacent": {
+    "total": {
+      "key": 38,
+      "read": 39,
+      "exact": 30,
+      "changed": 8,
+      "missing": 0,
+      "extra": 1
+    },
+    "by_page": {
+      "30": {
+        "key": 12,
+        "read": 12,
+        "exact": 12,
+        "changed": 0,
+        "missing": 0,
+        "extra": 0
+      },
+      "53": {
+        "key": 6,
+        "read": 6,
+        "exact": 4,
+        "changed": 2,
+        "missing": 0,
+        "extra": 0
+      },
+      "89": {
+        "key": 9,
+        "read": 10,
+        "exact": 9,
+        "changed": 0,
+        "missing": 0,
+        "extra": 1
+      },
+      "118": {
+        "key": 11,
+        "read": 11,
+        "exact": 5,
+        "changed": 6,
+        "missing": 0,
+        "extra": 0
+      }
+    },
+    "nonmatches": [
+      [
+        53,
+        1,
+        "changed",
+        1,
+        2
+      ],
+      [
+        53,
+        3,
+        "changed",
+        4,
+        1
+      ],
+      [
+        89,
+        8,
+        "extra",
+        null,
+        9
+      ],
+      [
+        118,
+        2,
+        "changed",
+        13,
+        5
+      ],
+      [
+        118,
+        3,
+        "changed",
+        19,
+        6
+      ],
+      [
+        118,
+        8,
+        "changed",
+        54,
+        1
+      ],
+      [
+        118,
+        9,
+        "changed",
+        56,
+        2
+      ],
+      [
+        118,
+        9,
+        "changed",
+        61,
+        7
+      ],
+      [
+        118,
+        10,
+        "changed",
+        66,
+        1
+      ]
+    ]
+  },
+  "selection": {
+    "rows": 61,
+    "words": 361
+  }
+}
