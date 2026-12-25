@@ -2,7 +2,7 @@
 from collections import Counter
 import unittest
 
-from selective1_eval import summarize, endpoints, CONTROLS
+from selective1_eval import summarize, endpoints, CONTROLS, fallback_counts, difference
 
 
 class Evaluate(unittest.TestCase):
@@ -14,6 +14,15 @@ class Evaluate(unittest.TestCase):
         self.assertFalse(endpoints(dict(result, qualified=False), 30))
         result["methods"]["length"]["errors"] = 21
         self.assertFalse(endpoints(result, 30))
+
+    def test_fallback_effect(self):
+        plan = dict(keep=1, ranks=dict(order_changes=[1, 0]),
+                    groups=[dict(page=1, order_changes=2), dict(page=2, order_changes=4)])
+        self.assertEqual(fallback_counts(plan, {2}), dict(groups_with_failure=1, selected_with_failure=1,
+                                                         changes_under_fallback=4, changes_both_read=2))
+        d = difference({(1,1): 3}, {(1,1): 2}, {1: 5, 2: 0})
+        self.assertEqual((d["unscored_pages"], d["tied_pages"], d["ci95"]), (1, 0, [20, 20]))
+        self.assertGreater(d["empty_resamples"], 0)
 
     def test_mix(self):
         pages, sources, choices, groups = {}, {}, {}, []
@@ -40,6 +49,8 @@ class Evaluate(unittest.TestCase):
         self.assertEqual(d["paired"]["full"]["saved"], 2)
         self.assertEqual(d["paired"]["first"]["better_pages"], 3)
         self.assertFalse(d["qualified"])
+        with self.assertRaises(ValueError):
+            summarize(plan, choices, usage, pages, {**sources, 10: sources[10]*2})
         groups[0]["targets"] = [3]
         with self.assertRaises(ValueError):
             summarize(plan, choices, usage, pages, sources)

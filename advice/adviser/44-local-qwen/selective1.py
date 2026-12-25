@@ -43,6 +43,17 @@ def tasks(packet):
             yield p, arm, job
 
 
+def check_transport(job, result, root, server):
+    """The failure marker uses the original request key. The cache uses the actual transport body."""
+    ask = choice.Ask(server, root/"requests")
+    for failure, limit in zip(result["failures"], (768, 1536)):
+        digest = sha256(ask.body(**dict(job[2], max_tokens=limit))).hexdigest()
+        require(not (ask.cache/(digest+".json")).exists(), "conflicting transport records")
+    for call in result["failures"] + result["calls"]:
+        require(all(type(call["usage"][f]) is int and call["usage"][f] >= 0
+                    for f in ("completion_tokens", "prompt_tokens")), "bad short usage")
+
+
 def run(packet, out, server, *, plan=False):
     """Seal both orders together. On replay reconstruct every selection from the request cache."""
     started = time.monotonic()
@@ -69,6 +80,7 @@ def run(packet, out, server, *, plan=False):
         if job:
             calls = result["failures"] + result["calls"]
             require(len(calls) in (1, 2), "missing transport receipt")
+            check_transport(job, result, out/arm, server)
             usage[arm].update(requests=len(calls), retries=len(calls)-1, failed=int(result["status"] != "read"))
             for c in calls:
                 u = c["usage"]

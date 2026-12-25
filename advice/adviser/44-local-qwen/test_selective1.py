@@ -49,6 +49,24 @@ class Paired(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     s.rank(root, out)
 
+    def test_receipt_checks(self):
+        with TemporaryDirectory() as d, patch.object(s, "PAGES", (8,)):
+            root = Path(d)
+            packet(root)
+            server = Stub()
+            p, arm, task = next(s.tasks(root))
+            usage = dict(prompt_tokens=5, completion_tokens=1)
+            for value in (True, -100, 1.5):
+                bad = dict(failures=[], calls=[dict(usage=dict(usage, prompt_tokens=value))])
+                with self.assertRaises(ValueError):
+                    s.check_transport(task, bad, root, server)
+            rec = dict(failures=[dict(usage=usage)], calls=[])
+            s.check_transport(task, rec, root, server)
+            name = sha256(s.choice.Ask(server, None).body(**task[2])).hexdigest()
+            s.save_new(root/"requests"/(name+".json"), {})
+            with self.assertRaises(ValueError):
+                s.check_transport(task, rec, root, server)
+
     def test_extras(self):
         with TemporaryDirectory() as d, patch.object(s, "PAGES", (8, 9)):
             root = Path(d)

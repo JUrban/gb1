@@ -109,3 +109,26 @@ python -B "$D/selective1_full.py" replay --packet "$PACKET" --out "$FULL"
 sha256sum --quiet -c "$FULL/answers.sha256"
 sha256sum --quiet -c "$PRIVATE/inputs.sha256"
 ```
+
+### Checks added to the scorer during CPU inference
+
+The short run began with the registered `0b9dfa0` reader. The GPU
+comparator stays at `ea11d8d`. A separate synthetic review found
+several edge cases. Keep the two readers, routing rule, sample, and
+thresholds fixed. Add the following checks and descriptive counts
+before looking at real choices or scores.
+
+* Reject negative, fractional or Boolean short token costs and a
+  successful cache entry for a request also marked as failed. Check
+  source row uniqueness as well as exact projection on replay.
+* A failed order contributes its optical fallback as registered.
+  Count how many groups and selected groups involve a failed order
+  and how many order changes occur there. Do not silently drop them.
+* Use the [same handling of empty reference draws](forward2.md#page-support-correction-before-examining-scores)
+  on the paired page intervals. Report unscored pages separately.
+* Verify the private ledger hashes of raw requests and failure
+  markers before scoring. The page seals by themselves cover derived
+  replies. Two distinct raw replies could normalize to the same text.
+  Use elapsed times from the original reader logs. Summing times
+  from successful cache entries misses failed attempts and ignores
+  overlapping GPU calls.

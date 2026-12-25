@@ -12,7 +12,7 @@ from selective_choice import sealed, CONTROLS, require, decode
 from selective_eval import total
 from summary import compare
 from score import word_edits
-from fold1 import bootstrap
+from page_bootstrap import bootstrap
 
 
 def endpoints(result, baseline):
@@ -29,9 +29,11 @@ def difference(before, after, sizes):
         delta[k[0]] += before[k]-after[k]
     require(set(delta) <= set(sizes) and sum(sizes.values()) > 0, "missing page denominators")
     gains = [delta[p] for p in sizes]
-    ci = bootstrap(gains, list(sizes.values()))
+    weights = list(sizes.values())
+    ci, redraws = bootstrap(gains, weights)
     return dict(**d, better_pages=sum(n > 0 for n in gains), worse_pages=sum(n < 0 for n in gains),
-                tied_pages=gains.count(0), saved_points=round(100*d["saved"]/sum(sizes.values()), 4),
+                tied_pages=gains.count(0)-weights.count(0), unscored_pages=weights.count(0),
+                empty_resamples=redraws, saved_points=round(100*d["saved"]/sum(sizes.values()), 4),
                 ci95=[round(v, 4) for v in ci])
 
 
@@ -48,7 +50,10 @@ def costs(g, call):
 def summarize(plan, choices, usage, pages, sources):
     before, forward, strict = {}, {}, {}
     sizes = {p: 0 for p in pages}
+    require(set(pages) == set(sources), "different page roster")
     for p, rows in sources.items():
+        ids = [r["line"] for r in rows]
+        require(all(type(i) is int and i >= 0 for i in ids) and ids == sorted(set(ids)), "row order")
         page = pages[p]
         require(page["page"] == p and page["source"] == plan["pages"][str(p)], "wrong page")
         for r in rows:
@@ -91,6 +96,18 @@ def summarize(plan, choices, usage, pages, sources):
                 short=usage, routing=result, paired=paired, qualified=endpoints(result, initial))
 
 
+def fallback_counts(plan, failed):
+    """Descriptive only. Do not remove failures, replace calls or rerank the primary selection."""
+    selected = set(plan["ranks"]["order_changes"][:plan["keep"]])
+    counts = Counter()
+    for i, g in enumerate(plan["groups"]):
+        affected = g["page"] in failed
+        counts.update(groups_with_failure=int(affected), selected_with_failure=int(affected and i in selected),
+                      changes_under_fallback=g["order_changes"] if affected else 0,
+                      changes_both_read=0 if affected else g["order_changes"])
+    return dict(counts)
+
+
 def evaluate(packet, out, gpu, data):
     plan = sealed(out, "plan.json", "plan.sha256")
     sealed(gpu, "frozen.json", "answers.sha256")
@@ -108,7 +125,9 @@ def evaluate(packet, out, gpu, data):
     require(set(sources) == set(pages) and len(choices) == 317 and len(plan["groups"]) == 71, "wrong panel")
     result = summarize(plan, choices, usage, pages, sources)
     require((result["first"], result["scored"], result["tokens"]) == (303, 165, 1078), "wrong references")
-    return result
+    failed = {p for p in pages for arm in short.ARMS if
+              decode((out/arm/f"pages/p{p:03d}.json").read_bytes())["status"] not in ("read", "empty")}
+    return dict(result, order_diagnostic=fallback_counts(plan, failed))
 
 
 if __name__ == "__main__":
