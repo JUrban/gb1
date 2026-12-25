@@ -41,3 +41,32 @@ Count recombination as independently promising only if answers
 outside the displayed set save at least two net word errors versus
 whole-line forward. Even success would still require an independent
 page sample and a GPU test. No notebook or production change here.
+
+## Preparation
+
+[Split a line](word_parts.py) · [Reader](stretch.py) · [Checks](test_stretch.py)
+
+The branch builder is shared with the ceiling study. Its original
+counts reproduced byte for byte after the split. Preflight on the
+existing CPU server with its own template and tokenizer counted 25
+requests, 76,324 input tokens and 4,061 for the longest request.
+There are 521 blanks on 334 eligible rows. A 1,536-token retry
+fits every page within the 16,384-token slot. The preflight makes
+no generation requests.
+
+Use the original [forward packet](forward2.md#reproduction-of-the-reader)
+and the same CPU server. Keep the existing forward replies separate.
+The only private input to the new reader is the packet.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_stretch test_segments test_choice)
+for mode in size read
+do
+  python -B "$D/stretch.py" "$mode" --packet "$PACKET" --out "$STRETCH" || exit 1
+done
+sha256sum "$STRETCH/frozen.json" > "$STRETCH/answers.sha256"
+python -B "$D/stretch.py" replay --packet "$PACKET" --out "$STRETCH"
+sha256sum --quiet -c "$STRETCH/answers.sha256"
+```
