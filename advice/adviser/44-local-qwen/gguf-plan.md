@@ -37,3 +37,26 @@ The helper handles a maximum of 1,024 input tokens including the prefix and all 
 python -B "$D/rank_score.py" --data "$DATA" --source "$RUN/readings" --out "$RANK"
 sha256sum -c "$RANK/answers.sha256"
 ```
+
+## Throughput check registered during the first CPU pass
+
+Each of the beam candidates repeats the same heading and previous two lines.
+The cold implementation recomputes them on every call. Try storing the last
+prefix in a separate llama.cpp sequence and copying its state to a fresh
+sequence per continuation. The first target token is scored by the original
+prefix logits. Subsequent tokens are scored in a separate forward pass.
+This changes numerical grouping. Give it a distinct reader identity, keep
+it opt-in and test that repeated and reordered candidates cannot affect one
+another. The existing 1,728-candidate run stays cold and unchanged.
+
+On the same Q5 file first check synthetic German, multi-token, singleton,
+empty and repeated continuations with a prefix switch. Then compare warm
+and cold likelihood on the first two 20-entry rows from the four-page
+projection with equal threads, timing inference separately from load.
+Repeat the warm pass in reverse order. No reference words or decoder
+scores involved. Expect a speedup of at least two on those 40 entries.
+Before recommending a larger comparison require within 0.1 nat difference
+in total per candidate, agreeing language-only winner on both rows and no
+order dependence above 0.001 nat. Check the actual GPU path separately.
+This is a numerical and throughput test, with no change in HTR weights
+or choice of text benchmark.
