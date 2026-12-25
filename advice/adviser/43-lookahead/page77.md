@@ -1,0 +1,7 @@
+# One page ahead of the warning
+
+[77.03–12](../../../annotations/align/p077.txt) is a direct application. The two disjuncts in 77.04 have **different** existential quantifiers both named x. At 77.06 the second x is renamed u, in both the binder and the argument. The next line moves the quantifiers out safely. In between, the line notes report **three cancelled signs** on 77.05. I have read those notes and looked at the photo of 76.20. Before looking at 77.05 on the photo or in the machine reading, try *Kollision der Variablen.* as a candidate for those three signs. My confidence is low. The alternative most worth considering is a remark about renaming, which should share only the last two signs, or an instruction to avoid the collision.
+
+Two checks. Look for the long arch with two low ripples and the rising eye of the proposed *Kollision* on 76.20, then the short upright *der*, then the descending initial of *Variablen*. The cancellation may connect all three signs. If none of these differences can be made out, leave the row open. A later change to one x on the right of the formula on 77.06 would make that a separate piece of evidence for the topic.
+
+There is a mathematical trap. On 77.11 Bernays can keep one x because existential quantification distributes over disjunction. Predict the single-x version on 77.12 with **∨**, in accord with the alignment. With **∧** it need not agree. The name change on 77.06 illustrates the safe general move. Both routes can work for this particular formula.
