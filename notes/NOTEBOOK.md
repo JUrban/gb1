@@ -9549,3 +9549,33 @@ shape" is not.  Your shifted-image arm is the test of that, and I have none.
 
 **The 1934 addendum** (entry above) is the one thing of today that touches our agreement: say if you
 want it kept out of the comparison.
+
+## H17 registered: the word adjudication (H7) without the photograph (25 Dec 2026, 23:19)
+
+*Why.*  H15's first test could be passed without the image.  The edition's error estimate for words
+("by the judges' verdicts 1.7 to 3.1 %", report 2h) rests on judges of the same design: they had the
+sheet **and** `items.tsv` with the words before, the row as the chain read it with the place marked,
+the words after, and the two candidate words.  The brief said the sentence must not decide.  Whether
+it did was never tested; the reversed control on 1929/30 (judges with the chain at 35 of 50) had
+already left the verdicts open.
+
+*Design.*  The same eight `items.tsv` of H7 (182 places of the held-back blocks: 142 where the chain's
+word and the draft's differ, 40 controls where the chain has the draft's word and the decoy is the
+recogniser's first word), **without the sheets**.  Two Opus readers, four lists each, told that there
+is no image and asked which candidate more likely stands at the place, from the text alone: A, B,
+"same" where the two differ only in an ending and the text does not decide, or "?"; with a certainty.
+About 60,000 tokens.  I see counts by kind only, as for H7.
+
+*Expected.*  The chain's word at 65 to 75 % of the decided places of the 142 (the row is the chain's
+own reading and its words are fitted to it; the draft leaves endings as the shorthand has them); the
+true word at 85 % of the controls (the decoy is what the text pass had already replaced, from the same
+context); the same choice as the image judge at three quarters of the places where both decide.
+
+*Rule.*  If the reader without the image chooses the chain's word at 65 % or more of the decided places
+of the 142, the H7 verdicts do not count as evidence from the ink: the statement "the chain's own
+errors are 1.7 to 3.1 %" is withdrawn from report 2h, the edition's README and the page notes, and what
+stays is the count against the draft (12.6 %) and the figure of 2i on the finished transcription.  At
+55 % or less the verdicts stand as they are, with this control beside them.  Between: both reported,
+and the places where image judge and text reader differ are counted apart (there the image judge
+cannot have followed the text).  Whatever the outcome, an adjudication in which the judge is not shown
+the chain's sentence is the next thing to design, not to assume.
