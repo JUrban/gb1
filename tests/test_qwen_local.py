@@ -146,3 +146,55 @@ def test_client_refuses_remote_redirect_and_truncated_answer():
         local.image_part(b"invalid")
     encoded = local.image_part(b"\xff\xd8\xff")
     assert encoded["image_url"]["url"].startswith("data:image/jpeg;base64,")
+
+
+def test_all_three_prepared_passes_apply_to_a_private_fixture():
+    """Exercise routing, image review, carry, and the final provisional mark."""
+    from PIL import Image
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    import pipeline
+    from edition import machine
+
+    class Reader(Fake):
+        def request(self, route, body):
+            fields = local.decode(body)["response_format"]["json_schema"]["schema"]["properties"]
+            if "marks" in fields:
+                answer = dict(page=1, page_number=None, rows=[], marks=[], continues_at=None,
+                              order=[1, 0], remarks="")
+            elif "page" not in fields:
+                assert list(fields) == ["01", "00"]
+                answer = retain(fields)
+                answer["00"].update(strict="eine aussage", changes=[
+                    {"from": "aussagen", "to": "aussage", "kind": "raw", "why": "raw", "sure": 91}
+                ])
+            else:
+                answer = dict(page=1, rows={"00": dict(final="eine aussage", checks=[]),
+                                            "01": dict(final="zweiter satz", checks=[])})
+            return dict(choices=[dict(finish_reason="stop", message=dict(content=json.dumps(answer)))])
+
+    with tempfile.TemporaryDirectory() as root:
+        d = Path(root)
+        for folder in ("pages", "lines", "readings"):
+            (d / folder).mkdir()
+        Image.new("RGB", (380, 450), "white").save(d / "pages/A.png")
+        man = [dict(name="A", photo="photo.png", image="pages/A.png", side="S")]
+        (d / "pages.json").write_text(json.dumps(man))
+        boxes = [dict(line=i, bbox=[60, y, 350, y + 60]) for i, y in enumerate((120, 240))]
+        (d / "lines/A.json").write_text(json.dumps(dict(lines=boxes)))
+        rows = [dict(line=i, greedy=t, lm_text=t, nbest=[{"text": t}])
+                for i, t in enumerate(("eine aussagen", "zweiter satz"))]
+        rows[0]["greedy"] = "eine aussage"
+        (d / "readings/A.json").write_text(json.dumps(dict(page="A", blind=True, lines=rows)))
+        server = Reader()
+        for stage, prepare in [("layout", pipeline.stage_passes_layout), ("text", pipeline.stage_passes_text),
+                               ("look", pipeline.stage_passes_look)]:
+            prepare(man, root)
+            local.run(stage, d / "passes" / stage, server)
+        with patch.dict(machine._CACHE, {"tc": {}}):
+            pipeline.stage_passes_apply(man, root)
+        result = json.loads((d / "readings_corrected/A.json").read_text())
+        assert result["local_reader"] == {"passes": ["layout", "text", "look"], "calibration": "unvalidated"}
+        assert result["lines"][0]["corrected"]["text"] == "eine aussage"
+        assert result["lines"][0]["corrected"]["looked"]
+        assert "Experimental local Qwen reading" in (d / "A.md").read_text()
+        assert "corrected" not in json.loads((d / "readings/A.json").read_text())["lines"][0]

@@ -1,0 +1,60 @@
+# Building the local server on the R9700
+
+This host has the ROCm 10.2 Python packages for PyTorch and a working gfx1201 GPU. The server requires the matching headers as well. These commands keep the development package outside the shared Python environment and outside the repository. They assume Bash, `uv`, CMake 3.28, GNU C++ 13 and the existing Python 3.12 environment. Set `ROOT` to the checkout and `WORK` to a new private build directory.
+
+```bash
+set -eo pipefail
+umask 077
+export VENV=/project/rocm-venv
+export PATH="$VENV/bin:$PATH"
+mkdir -p "$WORK"
+cd "$WORK"
+git clone --depth 1 --branch b13710 https://github.com/ggml-org/llama.cpp.git
+test "$(git -C llama.cpp rev-parse HEAD)" = 5090ef2882aa8c665218b633b840ef48afd186c0
+export PYTHONPATH="$PWD/build-python"
+uv pip install --target "$PYTHONPATH" --no-deps \
+  --index-url https://download.pytorch.org/whl/rocm10.2/ 'rocm-sdk-devel==10.2.0'
+for name in _rocm_sdk_core _rocm_sdk_libraries; do
+  ln -s "$VENV/lib/python3.12/site-packages/$name" "$PYTHONPATH/$name"
+done
+python -m rocm_sdk init
+```
+
+Wait for installation and expansion to finish. On this host the compiler otherwise selects a GCC 14 directory missing its matching C++ headers. Use the complete GCC 13 installation for HIP.
+
+```bash
+ROCM_PATH=$(python -m rocm_sdk path --root)
+export ROCM_PATH
+export HIP_PATH="$ROCM_PATH"
+export PATH="$ROCM_PATH/bin:$ROCM_PATH/llvm/bin:$ROCM_PATH/lib/llvm/bin:$PATH"
+export HIPCXX="$ROCM_PATH/llvm/bin/clang++"
+export LD_LIBRARY_PATH="$ROCM_PATH/lib:$VENV/lib/python3.12/site-packages/_rocm_sdk_core/lib:$VENV/lib/python3.12/site-packages/_rocm_sdk_libraries/lib"
+cmake -S llama.cpp -B hip-build -DCMAKE_BUILD_TYPE=Release \
+  -DGGML_HIP=ON -DGPU_TARGETS=gfx1201 -DCMAKE_HIP_FLAGS=--gcc-install-dir=/usr/lib/gcc/x86_64-linux-gnu/13 \
+  -DCMAKE_HIP_COMPILER_ROCM_ROOT="$ROCM_PATH" -DCMAKE_PREFIX_PATH="$ROCM_PATH" \
+  -DLLAMA_BUILD_UI=OFF -DLLAMA_USE_PREBUILT_UI=OFF -DLLAMA_BUILD_EXAMPLES=OFF \
+  -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_APP=OFF -DLLAMA_OPENSSL=OFF -DGGML_HIP_RCCL=OFF
+taskset -c 0-35 cmake --build hip-build -j 28 --target llama-server
+hip-build/bin/llama-server --list-devices
+```
+
+The build above lists `ROCm0: AMD Radeon AI PRO R9700 (32624 MiB, 32548 MiB free)`. Device visibility alone does not establish model throughput.
+
+## Weights and startup
+
+Use [the pinned GGUF revision](https://huggingface.co/abacusai/Qwen4-35B-A3B-GGUF/tree/2d00a7d9237310d0fd10af801655b164720c65ce). Place `Qwen4-35B-A3B-Q5_K_M.gguf` and `mmproj-Qwen4-35B-A3B-F16.gguf` in a private directory `MODELS`. Ignore the size of the model name when budgeting memory. The weights alone occupy 40,837,766,432 bytes. In this build the large per-layer token embedding is an input tensor. Leave it memory-mapped on the host.
+
+The [launcher](serve.sh) checks both SHA-256 digests and binds the offline server on loopback. Keep the port local. No credentials, remote download, public UI or on-disk prompt cache are required. Server logs may contain input material.
+
+```bash
+D="$ROOT/advice/adviser/44-local-qwen"
+taskset -c 0-35 "$D/serve.sh" "$PWD/hip-build/bin/llama-server" "$MODELS" >server.log 2>&1 &
+server_pid=$!
+until curl -q --noproxy '*' -sf -m 5 http://127.0.0.1:18765/health >/dev/null; do
+  kill -0 "$server_pid"
+  sleep 3
+done
+python "$D/smoke.py"
+```
+
+The smoke check sends a small arithmetic problem and an artificial image. After both pass, run the [prepared passes](README.md) from the checkout. Use `kill "$server_pid"` from the launching shell to release memory when finished.

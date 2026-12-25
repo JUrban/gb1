@@ -4,7 +4,7 @@ This is an experimental reader for prepared pipeline passes. See the [registered
 
 ## Run on your own photographs
 
-Use a fresh private output directory, a local llama-server on 127.0.0.1 port 18765 serving `gb1-qwen4-q5` with its vision projector, and the same Python environment as the pipeline. After [preparing the recogniser readings](../../../reports/pipeline.md), the workflow is
+Use a fresh private output directory, a [local llama-server](runtime.md) on 127.0.0.1 port 18765 serving `gb1-qwen4-q5` with its vision projector, and the same Python environment as the pipeline. After [preparing the recogniser readings](../../../reports/pipeline.md), the workflow is
 
 ```bash
 umask 077
