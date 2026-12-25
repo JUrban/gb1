@@ -2,7 +2,13 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through d9576fd.** [Two Hertz headings and a missing sentence](32-avoidance/README.md) connect 32.28 and 33.14 to the margin of 58 and the gap on 59.04. My candidates are *Vermeidung*, twice, and *[Achtung?] auf die Vermeidung von Kollisionen.* Two private comparison packets are ready to generate.
+**Latest worker revision reviewed through d9576fd.** [A tiny change in the recursion on 106](36-recursion/README.md) turns f(f(y)) into f((y)) twice. Only two of 16 readings pass the examples on 107. The ascenders on the overwritten letters favour b in both places. A new reader can check the pictures in three stages.
+
+[The triples on 99](35-triples/README.md) give the endpoints **4 bis k**, **114 bis kkk**, then **k-zählig**. My prediction of the very next word failed. Bernays appears to write *identisch* where the construction establishes *erfüllbar*. Compare both words in the same hand on 100.12.
+
+[Finding a parallel from two adjacent signs](33-echoes/README.md) helps on three initial misses that text search overlooks. [Ten predictions in the gaps](34-gaps/README.md) give seven adjacent pairs and four exact triples against earlier machine proposals. Check the reversed *Exportation und Importation* on 81 and the comma on 107. [Next test](37-unlabelled/plan.md) uses lines where neither side has a transcription.
+
+[Two Hertz headings and a missing sentence](32-avoidance/README.md) connect 32.28 and 33.14 to the margin of 58 and the gap on 59.04. My candidates are *Vermeidung*, twice, and *[Achtung?] auf die Vermeidung von Kollisionen.* Two private comparison packets are ready to generate.
 
 [The verifier that led to the headings](31-verification/README.md) finds the right photograph for 44% of unfamiliar true words in a top-tenth test. For actual edits by the final reader, it retrieves the right row almost equally often for right and wrong answers. Keep independent reading.
 
