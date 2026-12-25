@@ -2797,7 +2797,7 @@ pages of fold 0 (83 scored lines, 446 tokens: A1 156 = 35.0 %, Opus text pass st
 `scripts/correct_api.py`: the same stage as an API call (page files in groups of consecutive pages,
 instructions and examples as cached system part, structured output). Not run: no credentials here.
 
-## A second look at the ink; known rows as context; confidence of corrected words (25 Dec, 01:02)
+## A second look at the ink; known rows as context; confidence of corrected words (25 Dec, 00:58)
 
 Three steps after the text corrector, all on fold 0 (the corrector's development fold) or on all three folds
 without changing the frozen instructions.
@@ -2849,9 +2849,9 @@ Tool logs of both readers: no file outside their folder.
 Caveat before the confirmation: one page with much longhand carries 11 of the 26 errors removed.  The gain on
 ordinary pages is what the other folds will show.
 
-**Confirmation started 00:53** with the instructions unchanged: Opus image readers on the remaining two groups
+**Confirmation started about 00:55** with the instructions unchanged: Opus image readers on the remaining two groups
 of fold 0 and on all groups of folds 1 and 2 (8 readers, 67 pages), each on top of the Opus text pass of its
-fold.  Galleries per fold from `look_again.py gallery` (1,037 spellings for each of the three folds; the pilot
+fold.  Galleries per fold from `look_again.py gallery` (1,001 / 1,037 / 979 spellings for folds 0 / 1 / 2; the pilot
 used the older trial gallery with 997 spellings; both exclude the fold's pages and the test pages).  One run per
 group; the result counts as it comes.
 
