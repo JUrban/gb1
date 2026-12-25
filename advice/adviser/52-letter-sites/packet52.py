@@ -113,6 +113,36 @@ def other_evidence(items, g, minimum=3, distinct_rows=2):
     return keep
 
 
+def omit_shared(items, g, per=3):
+    """Sensitivity after H15's unanimity report. Treat shared rows as abstentions."""
+    order = sorted(g, key=lambda q: (items[min(g[q])[0]].holder, q[1], q[2]))
+    support = [
+        {(i // per, *address) for address in rows(g[key], items)}
+        for i, key in enumerate(order)
+    ]
+    counts = Counter(r for group in support for r in group)
+    shared = {r for r, n in counts.items() if n > 1}
+    keep = {}
+    others = {}
+    for i, (key, group) in enumerate(zip(order, support, strict=True)):
+        other_sites = {
+            t
+            for t in g[key]
+            if (i // per, items[t[0]].page, items[t[0]].row) not in shared
+        }
+        if other_sites:
+            others[key] = other_sites
+        if 5 * len(group - shared) >= 4 * len(group):
+            keep[key] = g[key]
+    return {
+        "lost_questions": len(g) - len(keep),
+        "remaining_whole_formulas": coverage(keep, items)[0]["complete"],
+        "whole_formulas_outside_shared_rows_before_quorum": coverage(others, items)[0][
+            "complete"
+        ],
+    }
+
+
 def one_abstention(items, g):
     """One abstention per question and otherwise unanimous votes. No extrapolation to that row."""
     survive = {
@@ -176,6 +206,7 @@ def run():
         "packet": summary(packet),
         "unfixed_in_packet": len(sites - fixed),
         "overlap": overlaps(items, packet),
+        "omit_shared": omit_shared(items, packet),
         "other_evidence": summary(other_evidence(items, packet)),
         "row_stress": one_abstention(items, packet),
         "unordered_single_pair": local_criterion(items),

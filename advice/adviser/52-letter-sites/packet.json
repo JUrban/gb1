@@ -69,6 +69,11 @@
       "first_side_sites_visible_elsewhere": 12
     }
   },
+  "omit_shared": {
+    "lost_questions": 2,
+    "remaining_whole_formulas": 46,
+    "whole_formulas_outside_shared_rows_before_quorum": 47
+  },
   "other_evidence": {
     "inventory": {
       "questions": 9,
