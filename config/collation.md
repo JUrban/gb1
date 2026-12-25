@@ -25,7 +25,9 @@ leave a word alone unless the ink plainly cannot be that word.
     2. the current reading with the words numbered (`1:wenn 2:von ...`).  `¤` is a formula that was not read (a
        mark can be glued to a word: `¤dies`).  `~~word~~` is a word the earlier step took as struck out;
     3. what the earlier step did with the row ("words 1-2 taken as an insertion into r03": they were moved into
-       the text of that row);
+       the text of that row; "taken as belonging at a mark on page N, and read there": the writer's mark sends
+       the passage to another page, and it is read in that page's text.  Check such rows like any other, with
+       the same row and word numbers; only do not move them to another row of this page);
     4. doubts of an editor who read the text for its sense **without seeing the page**: what seems wrong and what
        the editor would expect.  The editor is right that something is wrong in about three of four cases, and
        the expected words are guesses: they tell you where to look, never what to write.

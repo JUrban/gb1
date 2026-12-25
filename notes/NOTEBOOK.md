@@ -7787,3 +7787,14 @@ packet code (two of these pages took rows of other pages in: 55 and 58 are not i
 of every page now says where its rows are read).  Expected: 18 x 71k = 1.3M tokens.  No count is possible on
 these pages (no transcription); what I check before the next batch: every edit placed or reported, no
 packet with a wrong note, the formula marks left, and two pages read through by me before and after.
+
+## Stage 3, batch 1: nine collators started (19:08)
+
+Two editors done (135 places: 54 and 81; 90,435 tokens; logs clean).  Nine packets of two pages
+(photograph pages 39-47, 50-57, 108), packet v2 with the corrected listing.  Correction to the entry above:
+the pages of this batch that hold rows of other pages are 47 (rows of 51 and 52), 50 (rows of 55 and 108)
+and 57 (210 words of 58: nearly the whole of that page, which is in the next batch, so page 57's text is
+written again when 58 is collated).  The collation brief has one more sentence since this batch
+(`config/collation.md`): what the note "taken as belonging at a mark on page N, and read there" means, and
+that such rows are checked like any other but not moved within the page (the adviser's guard would reject
+such a move).  Everything else in the brief is as measured.
