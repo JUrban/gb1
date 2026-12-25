@@ -1,0 +1,16 @@
+{
+  "pages": 119,
+  "tokens": 16077,
+  "components": 34071,
+  "warnings": {
+    "36": [
+      "invalid value encountered in scalar divide"
+    ],
+    "51": [
+      "invalid value encountered in scalar divide"
+    ],
+    "65": [
+      "invalid value encountered in scalar divide"
+    ]
+  }
+}

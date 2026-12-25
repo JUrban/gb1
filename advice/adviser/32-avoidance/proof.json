@@ -1,0 +1,60 @@
+{
+  "31.24-29": {
+    "conclusion": "abcdrefu>v",
+    "accessories": [
+      "u"
+    ],
+    "trivial_major": false,
+    "trivial_minors": 0
+  },
+  "32.07-10": {
+    "conclusion": "abef>t",
+    "accessories": [
+      "e",
+      "f"
+    ],
+    "trivial_major": false,
+    "trivial_minors": 0
+  },
+  "32.10-15": {
+    "conclusion": "abcdefu>v",
+    "accessories": [
+      "u"
+    ],
+    "trivial_major": false,
+    "trivial_minors": 0
+  },
+  "32.23-27": {
+    "conclusion": "abd>c",
+    "accessories": [],
+    "trivial_major": false,
+    "trivial_minors": 2
+  },
+  "33.02-06": {
+    "conclusion": "abcdpq>w",
+    "accessories": [
+      "p",
+      "q"
+    ],
+    "trivial_major": false,
+    "trivial_minors": 0
+  },
+  "33.07-13": {
+    "conclusion": "abcdpq>w",
+    "accessories": [],
+    "trivial_major": false,
+    "trivial_minors": 2
+  },
+  "33.15-19": {
+    "conclusion": "abc>r",
+    "accessories": [],
+    "trivial_major": true,
+    "trivial_minors": 0
+  },
+  "33.21-25": {
+    "conclusion": "abc>r",
+    "accessories": [],
+    "trivial_major": false,
+    "trivial_minors": 2
+  }
+}
