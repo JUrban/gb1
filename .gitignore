@@ -10,7 +10,11 @@ __pycache__/
 .ipynb_checkpoints/
 # supplied source material (large binaries; see SOURCES.sha256)
 *.pdf
-PB-Lect*/
+/PB-Lect*/
+/PB-Vorl*/
+# macOS side files
+._*
+.DS_Store
 Schiff/
 # keep small compiled reports if explicitly added with -f
 edition/facsimile/
