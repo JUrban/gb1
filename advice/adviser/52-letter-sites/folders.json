@@ -1,0 +1,19 @@
+{
+  "questions": 11,
+  "question_rows": 50,
+  "distinct_displays": 48,
+  "distinct_physical_rows": 48,
+  "places": 77,
+  "folders": 4,
+  "within_folder": {
+    "shared_rows_in_folder": 2,
+    "visible_on_same_row": 12,
+    "visible_in_same_formula": 12,
+    "formulas_with_two_masks": 3
+  },
+  "single_swaps_removing_shared_rows": 16,
+  "rendered": {
+    "boxes": 77,
+    "positions_both_boxed_and_visible": 12
+  }
+}

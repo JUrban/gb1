@@ -2,6 +2,7 @@
 
 import json
 import re
+import subprocess
 from collections import Counter, defaultdict
 from dataclasses import dataclass
 
@@ -15,6 +16,7 @@ class Item:
     x: tuple
     y: tuple
     tex: str = ""
+    other: str = ""
     holder: str = ""
 
 
@@ -45,12 +47,21 @@ def table(lines):
         a, b = [tuple(h15.fnorm(t.replace(r"\|", "|"))) for t in (x, y)]
         if len(a) < 4 or a == b:
             raise ValueError("unexpected comparison")
-        yield int(r), a, b, x.replace(r"\|", "|")
+        yield int(r), a, b, x.replace(r"\|", "|"), y.replace(r"\|", "|")
+
+
+def edition_file(name):
+    """Use the comparison tables as published before any H15 decisions."""
+    rev = "7b8422aed4ff6f6873475201492199f772ed7688"
+    if not re.fullmatch(r"pages[.]json|p[0-9]{3}[.]md", name):
+        raise ValueError("unexpected edition path")
+    return subprocess.check_output(
+        ["git", "cat-file", "blob", f"{rev}:edition/ms1927/{name}"], cwd=ROOT
+    ).decode("utf-8")
 
 
 def published():
-    folder = ROOT / "edition/ms1927"
-    manifest = json.loads((folder / "pages.json").read_text())
+    manifest = json.loads(edition_file("pages.json"))
     if len(manifest) != 92 or len({r["file"] for r in manifest}) != len(manifest):
         raise ValueError("different release")
     items = []
@@ -61,10 +72,10 @@ def published():
             continue
         if page["file"] != f"p{page['page']:03}.md":
             raise ValueError("unexpected filename")
-        with (folder / page["file"]).open() as f:
-            rows = [
-                Item(page["page"], *entry, holder=page["name"]) for entry in table(f)
-            ]
+        lines = edition_file(page["file"]).splitlines()
+        rows = [
+            Item(page["page"], *entry, holder=page["name"]) for entry in table(lines)
+        ]
         if (
             len(rows) != summary["doubtful"]
             or summary["same"] + len(rows) != summary["compared"]
