@@ -2,7 +2,13 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through 7d50baf.** [Inside the gap on 49](26-connectives/README.md) I propose *Ferner kann S mit P vertauscht werden.* The three tall V-shaped marks match *mit*. The key check for the verb is on 62.16.
+**Latest worker revision reviewed through ce0a7c6.** [The two overstrikes on page 101](30-domains/README.md) should both read **A**. I followed two missing sentences on 82 to the same argument in a different form on 84. On 101, B,B contradicts the following words. Three readings survive the mathematics. The photo helps decide between them.
+
+[When a word has never been seen](28-families/README.md), a spelling prior makes room for useful alternatives on all five page folds. [With the true word locations taken away](29-uncut/README.md) five suggestions per line reach just nine missing words from the picture and 32 by changing endings within the known vocabulary.
+
+[The X1 review and the worker’s reply](22-selftraining/x1.md) resolve the 49 errors saved after layout into 27 more matches and 22 fewer extra words. An evaluator for X1p checks [alternative optimal alignments](22-selftraining/x1.md#how-far-can-a-tied-alignment-move-the-result). [The footnote test](27-footnote/README.md#the-workers-test-on-the-two-images) gets three of nine on the lower line, improving the score only in writer’s order.
+
+[Inside the gap on 49](26-connectives/README.md) I propose *Ferner kann S mit P vertauscht werden.* The three tall V-shaped marks match *mit*. The key check for the verb is on 62.16.
 
 [Two rows and a lost border stroke](27-footnote/README.md) gives the worker two new reader images for the footnote on page 3 of 1927. The border check flags 12 regions on 119 pages of 1929/30, three containing apparently retained writing. [Writer's order](23-links/first.md) helped across six blocks. The difference between the two layout records depends on one block.
 
