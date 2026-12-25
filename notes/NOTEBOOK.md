@@ -3214,3 +3214,22 @@ how the eye's figure falls with the size of the gallery (1,000 / 300 / 100 / no 
 chain with no trained recogniser at all (eye -> look).  That is the measure of how transferable this is to
 a hand with little transcription.
 
+## How many labelled outlines does the untrained reader need?  Plan, before the run (25 Dec, 02:24)
+
+The eye read pages 41-43 (fold 2; 50 scored rows, 291 tokens, 285 words) with the gallery of all pages
+outside the fold (979 spellings, 78 pages): 46 word errors = 16.1 % with punctuation ignored (63 = 21.6 % as
+scored), never-seen words right 63.6 %; the recogniser has 26.0 % there.  Same pages, same instructions
+(`config/eye.md`), same reader (Opus, one agent, about 110 tool calls), three smaller keys:
+
+| arm | gallery | spellings / crops |
+|---|---|---|
+| G0 | none: only the rules of the script in the instructions (the gallery paragraph is replaced by one sentence, `eye.py make` without `--gallery`) | 0 |
+| G2 | the first two transcribed shorthand pages outside the fold (3, 5) | 129 / 172 |
+| G8 | the first eight (3, 5, 6, 7, 8, 9, 10, 11; page 4 is a longhand list and is left out) | 273 / 459 |
+| G78 | all 78 pages outside the fold (done) | 979 / 1,790 |
+
+Reported: word errors with punctuation ignored and as scored, outlines left open, never-seen words right.
+One run each, no repetition; three pages are a small sample (a difference of 10 words is about 3.5 points),
+so only the shape of the curve is claimed.  What it is for: on a new hand, G0 is what one gets with no
+transcription at all and G2 with an afternoon's labelling.
+

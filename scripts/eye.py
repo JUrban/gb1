@@ -48,6 +48,15 @@ def make(a):
     if a.gallery:
         n = len(json.load(open(f"{a.gallery}/index.json", encoding="utf-8")))
         text = re.sub(r"\d+ spellings", f"{n} spellings", text)
+    else:                                           # no labelled outline of this hand at all
+        i, j = text.index("- `gallery/`:"), text.index("\n## How the script works")
+        text = text[:i] + ("There are **no labelled examples of this hand**: you have the rules of the script below and what the pages\n"
+                           "themselves teach you (a word that returns, a sentence that settles a word).\n") + text[j:]
+        for old, new in (("are worth learning first from\n   the gallery: they are most", "are worth settling first:\n   they are most"),
+                         ("So a gallery outline with the same beginning is useful evidence", "So an outline you have already read with the same beginning is useful evidence")):
+            assert text.count(old) == 1, old
+            text = text.replace(old, new)
+        assert "gallery" not in text
     if a.known:
         os.makedirs(f"{a.out}/pages")
         for p in pages:
