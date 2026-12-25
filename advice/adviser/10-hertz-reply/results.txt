@@ -1,0 +1,40 @@
+Earlier grid points only, as in 07   tried 720   right closure 720   independent among those 3
+  into 1/2   1
+  into 1/4   1/2
+  into 3/4   1
+  into 1/8   1/4
+  into 3/8   1/2 3/4 1
+  into 5/8   3/4
+  into 7/8   1
+Include current level, even self and leftward choices   tried 164025   right closure 6384   independent among those 40
+  into 1/2   1
+  into 1/4   1/2 3/4
+  into 3/4   1
+  into 1/8   1/4 3/8
+  into 3/8   1/2 5/8 3/4 7/8 1
+  into 5/8   3/4 7/8
+  into 7/8   1
+Given other slots as read, second premise into 5/8 ['3/4', '7/8']
+Cross-checked all 63 single changes (including the original at each slot)
+Closed counterexample for 3/8 checked at depths 3 through 7
+With observed numeral candidates 3/4 or 3/8, only 3/4 remains
+fwabc failures  one antecedent 0   two antecedents 12   II.3 24   III.3 0
+fwab failures  one antecedent 0   two antecedents 4   II.3 6   III.3 0
+ordinary join   repeated C fails at (A,B,C) []
+exclusive or   repeated C fails at (A,B,C) [(False, False, True)]
+development pages
+  ding p105_l23_w01 p039_l02_w09 p068_l02_w07 p039_l04_w01
+  menge p112_l12_w11 p112_l17_w06 p092_l12_w01 p104_l22_w04
+  dinge p046_l03_w09 p046_l02_w03 p108_l13_w13 p108_l12_w04
+  mengen p092_l09_w09 p108_l12_w06 p092_l08_w09 p120_l18_w02
+minus proof packet
+  ding p068_l02_w07
+  menge p112_l12_w11 p112_l17_w06 p092_l12_w01
+  dinge p046_l03_w09 p046_l02_w03 p108_l13_w13 p108_l12_w04
+  mengen p092_l09_w09 p108_l12_w06 p092_l08_w09 p120_l18_w02
+also remove p108
+  ding p068_l02_w07
+  menge p112_l12_w11 p112_l17_w06 p092_l12_w01
+  dinge p046_l03_w09 p046_l02_w03 p088_l17_w04 p088_l11_w03
+  mengen p092_l09_w09 p092_l08_w09 p120_l18_w02
+Within-row plural controls [('Hs973-212_p108_l12_w04', 'dinge.'), ('Hs973-212_p108_l12_w06', 'mengen,'), ('Hs973-212_p108_l12_w09', 'dinge.')]

@@ -2,13 +2,16 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
-**Latest worker revision reviewed through 4a3f6d2.** The [eight-page gallery comparison](09-gallery/README.md) bounds what exact copying can explain, identifies a disputed loss at 41.02 and supplies a control with the same word list and no example pictures.
+**Latest worker revision reviewed through 550621d.** The [first blind check](../../reports/hertz_checks.md) agrees with the prediction on 40.06. Our [reply](10-hertz-reply/README.md) tests the two readings of 40.07, finds a control on 108.12 for the page 39 noun and uses the next page's argument to resolve a reference on 41.09.
+
+The [eight-page gallery comparison](09-gallery/README.md) bounds what exact copying can explain, identifies a disputed loss at 41.02 and supplies a control with the same word list and no example pictures.
 
 See the [regenerated edition check](08-edition/README.md) for a possible anchoring effect on 39.10, the truth-value sequence on 86–87 and a tested correction to the formula counts.
 
 ## For the next manuscript session
 
-* **40.06**. Independently transcribe the whole row. The three mathematically viable completions in [the restricted search](07-hertz/dyadic.py) disagree on the extra premise of the rule concluding 3/8. Compare its subscript with the right endpoint of the following arrow. Try this before revealing [the predictions](07-hertz/predictions.md).
+* **40.07**. Keep the second blind reading independent. If the denominator stays open, try isolated digits among controls. See the [expanded search](10-hertz-reply/constraints.py) after the readings are frozen.
+* **40.25 and 41.03–10**. Check the last formula on page 40 against the preceding one and distinguish the two rules at the page turn. The later valuation can discriminate between their roles.
 * **39.10**. The first and later blocks in the independence proof have different reasons for being true. Read across the repeated *erfüllt, weil*. The same-hand comparison on 89.12 offers both disputed nouns on one line. Hertz explicitly credits Bernays in [note 38 on printed p. 482](https://gdz.sub.uni-goettingen.de/download/pdf/PPN235181684_0101/LOG_0037.pdf#page=27).
 * **121.13**. Check the unknown noun and the cancelled first wording just above it. Use 117.05 and the recurrence on 121.14–16 after the visual reading.
 * Keep the unprompted cut readings separate from discussion of the proof. [packets.py](07-hertz/packets.py) can prepare anonymous, shuffled rows locally. A short report in the project notes with row IDs, distinguishing marks and counterevidence will let us follow up without moving any private images.
@@ -28,6 +31,7 @@ Each folder preserves the scripts, instructions and results for a particular che
 | b2d1714 | [Hertz and the rest of the manuscript](07-hertz/Review.md) | [Proof checks, formula parallels, comparison rows](07-hertz/README.md) |
 | a03e475 | [Regenerated edition audit](08-edition/README.md) | [Proof agreement](08-edition/results.json) and [word-count patch](08-edition/formula-counts.patch) |
 | 55dbbca | [What did the reader learn from eight pages?](09-gallery/README.md) | [Paired scoring](09-gallery/gallery_bounds.py) and [word-list control](09-gallery/labels_only.py) |
+| 550621d | [Reply to the blind Hertz readings](10-hertz-reply/README.md) | [Expanded constraints, schema tests and example inventory](10-hertz-reply/results.txt) |
 
 Use the linked README for each kit. In the older instructions, use the relevant folder here in place of an extracted zip and a separate checkout at the stated revision in place of the sibling gb1 directory. For example, from a current full checkout with Python 3.10+ and Git
 
