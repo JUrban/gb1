@@ -3358,3 +3358,16 @@ shorthand system, another hand, everyday and church matters, many abbreviations,
   19 % with the eight-page gallery on Bernays.
 * One run.  Whatever comes out is reported.
 
+Material built (02:37), before the reader's answer: gallery 651 spellings / 931 crops from 1,222 word crops
+of scans 10003/00029-00031 (72 lines, 1,249 words); 50 half rows of 25 lines, 471 words, 11 sheets.  Two
+things differ from the Bernays test and work against the reader here: the diary scans are small (line pitch
+57 px in the scan, against about 150 px in the manuscript photographs; a word is about 70 px wide, a third
+of a Bernays word), and the strips are the recogniser's line images, in which the lines above and below
+intrude because the diary is written densely.  The reader's brief says so in two sentences (not in the
+plan above).  The recogniser reads the same pixels.
+
+Comparison figure, known before the reader answers: diary recogniser `p1_fh_r6z_s1` on these 25 lines, word
+errors with punctuation and case ignored: greedy 189 of 471 = 40.1 %, with lexicon and diary language model
+146 = 31.0 % (the language model's mixture weights were tuned on the check scans' text, which favours it a
+little).
+
