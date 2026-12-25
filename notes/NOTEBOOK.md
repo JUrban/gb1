@@ -4572,3 +4572,35 @@ Entered in `notes/transcription_doubts.md` (three rows; the transcription is not
 22.20 vorhanden, 8.25 distributiven.  A reader that sorts shapes well and reads none of them is the same
 picture as on the diary: the comparison with known outlines works, reading an outline from the system
 alone does not.
+
+## Plan: the reader's notes, a third way to use eleven transcribed pages (T1; written before the run, 06:55)
+
+**Why.**  On pages 1-10 the text pass is where the new words are won (never-seen words found: 43 % ->
+70 %), and its reader named, unasked, the recurring confusions of the network ("können" for "denen" and
+"nennen", "kommen" for "grössen", "stunden" for "Standpunkt", "edition" for "Addition").  A human reader
+of a new notebook keeps such notes after a few pages.  X1 puts the eleven pages into the recogniser's
+weights (three hours of training), L1 into the decoder (25 words that the word list of 273,000 lacked,
+and their sentences).  T1 puts them on a sheet for the text reader: no training, no change of any model.
+
+**The sheet.**  `scripts/ms1927/notes_sheet.py C NOTES.md` (committed with this plan): arm C's first
+reading of the pages of blocks 1-10 against their transcription, counted by a fixed rule, nothing edited
+by hand: (1) words the network wrote that were another word, if wrong twice or more and in a third of
+their uses or more (21 notes); (2) words its list lacks, with what it wrote and its raw letters (16);
+(3) words it knows and missed twice or more (50).  6,000 characters.  The reader's instructions are
+`config/corrector.md` plus `config/corrector_notes.md` (how to use the sheet; one addition to the
+rule of support: a listed habit of the network counts as support where the sense excludes `first`).
+
+**Design.**  The eleven photographed pages that carry the own pages of blocks 12, 13, 14 (two pages),
+16, 20, 21, 78, 90, 91, 104; arm C's first reading; text pass only.  Three Opus readers with the same
+prompt as on pages 1-11: T0a and T0b with `config/corrector.md` alone (twice, to see how far two runs of
+the same thing lie apart), T1 with the notes.  Scored as the passes on pages 1-10 were; for blocks 16, 21
+and 91, whose text may stand on further pages, those further pages keep the first reading in every arm.
+Reported on the ten blocks (1,420 words; first reading 777 errors) and without blocks 12 and 14, which
+are charged for text that is not on their page (848 words; first reading 364 = 42.9 %).
+
+**Expectation** (848 words): T0 between 30 and 35 %; the two T0 runs within 1.5 points of each other; T1
+one to three points below the mean of the two T0 runs; probability 0.65 that T1 is below both.  If T1 is
+not below both, the notes are not adopted, whatever else comes out.
+
+Pages 13, 20, 21, 90 have been read by image readers before (other agents, no memory); no text pass has
+been run on any of the eleven pages, and I have not tuned anything on them.
