@@ -14,7 +14,7 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 
 [Giving Qwen 2,048 reasoning tokens](44-local-qwen/budget.md) reduced strict errors from 76 to 66 on the same four pages. With the spacing rule applied equally, the comparison is 70 to 66. Twelve rows improved and four worsened against the recogniser. The run took 389 seconds on the local R9700.
 
-[Qwen matched the correct isolated sign](44-local-qwen/gallery.md) in 460 of 512 decisions. Reversing the candidates exposed a strong left bias on inconsistent trials. Every comparison supplied a matching training example.
+[Qwen matched the correct isolated sign](44-local-qwen/gallery.md) in 460 of 512 decisions. Reversing the candidates exposed a strong left bias on inconsistent trials. Every comparison supplied a matching training example. [Allowing neither on fresh triples](44-local-qwen/abstain.md) exposed 118 correct when the match was on the left and 57 on the right, with only 49 of 144 correct on both.
 
 [Does the real next page help?](44-local-qwen/next.md) On 545 words the recogniser had 201 errors, Qwen with a real continuation 188, and with a distant one 184. Only one of six passages favoured the real continuation.
 

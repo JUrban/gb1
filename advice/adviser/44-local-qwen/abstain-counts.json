@@ -1,0 +1,86 @@
+{
+  "intact": {
+    "absent": {
+      "probes": 144,
+      "right_accept": 0,
+      "wrong_accept": 2,
+      "neither_twice": 35,
+      "inconsistent": 107,
+      "raw_correct": 136,
+      "raw_neither": 136,
+      "decisions": 288,
+      "positions": {
+        "neither": {
+          "left": 150,
+          "neither": 136,
+          "right": 2
+        }
+      }
+    },
+    "present": {
+      "probes": 144,
+      "right_accept": 49,
+      "wrong_accept": 0,
+      "neither_twice": 4,
+      "inconsistent": 91,
+      "raw_correct": 175,
+      "raw_neither": 48,
+      "decisions": 288,
+      "positions": {
+        "right": {
+          "left": 65,
+          "right": 57,
+          "neither": 22
+        },
+        "left": {
+          "neither": 26,
+          "left": 118
+        }
+      }
+    },
+    "passes": false
+  },
+  "clipped": {
+    "absent": {
+      "probes": 144,
+      "right_accept": 0,
+      "wrong_accept": 2,
+      "neither_twice": 35,
+      "inconsistent": 107,
+      "raw_correct": 128,
+      "raw_neither": 128,
+      "decisions": 288,
+      "positions": {
+        "neither": {
+          "left": 157,
+          "neither": 128,
+          "right": 3
+        }
+      }
+    },
+    "present": {
+      "probes": 144,
+      "right_accept": 39,
+      "wrong_accept": 0,
+      "neither_twice": 6,
+      "inconsistent": 99,
+      "raw_correct": 163,
+      "raw_neither": 50,
+      "decisions": 288,
+      "positions": {
+        "left": {
+          "left": 120,
+          "neither": 24
+        },
+        "right": {
+          "left": 75,
+          "neither": 26,
+          "right": 43
+        }
+      }
+    },
+    "passes": false
+  },
+  "qualified": false,
+  "tokens": 14800
+}

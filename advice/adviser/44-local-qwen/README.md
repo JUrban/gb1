@@ -8,7 +8,7 @@ This is an experimental reader for prepared pipeline passes. See the [registered
 
 [Spacing and constrained edits](patch.md) · [Wrong-strip control](foil.md) · [Inference budget results](budget.md)
 
-[Visual matching results](gallery.md) · [Absent matches](abstain-plan.md) · [Layout constraints](layout-plan.md) · [Reading ahead results](next.md)
+[Visual matching results](gallery.md) · [Absent matches](abstain.md) · [One pair at a time](single-plan.md) · [Layout constraints](layout-plan.md) · [Reading ahead results](next.md)
 
 Use `--preserve-formula-spacing` on a fresh local text pass to keep originally detached punctuation after ¤. For reproducing the first trial leave the option off. Local image confirmations no longer confer extra confidence in `passes apply`. The control found 58 of 79 confirmed spans were also confirmed on other strips.
 

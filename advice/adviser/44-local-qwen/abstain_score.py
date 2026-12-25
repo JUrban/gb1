@@ -10,6 +10,7 @@ from abstain import GROUPS, design, groups, match, render
 
 def classify(cases, answers):
     by_probe = defaultdict(list)
+    positions = defaultdict(Counter)
     counts = Counter(probes=0, right_accept=0, wrong_accept=0, neither_twice=0,
                      inconsistent=0, raw_correct=0, raw_neither=0, decisions=0)
     for case, response in zip(cases, answers, strict=True):
@@ -18,6 +19,8 @@ def classify(cases, answers):
             raise ValueError("Invalid choice")
         selected = None if choice == "neither" else case[choice]
         gold = case["correct"] if case["present"] else None
+        truth = "neither" if gold is None else "left" if gold == case["left"] else "right"
+        positions[truth][choice] += 1
         by_probe[case["query"]].append((selected, gold, case["left"], case["right"]))
         counts.update(decisions=1, raw_correct=int(selected == gold), raw_neither=int(selected is None))
     for pair in by_probe.values():
@@ -31,7 +34,7 @@ def classify(cases, answers):
             counts["neither_twice"] += 1
         else:
             counts["right_accept" if first == gold else "wrong_accept"] += 1
-    return dict(counts)
+    return dict(counts, positions=dict(positions))
 
 
 def score(gallery, dest):
