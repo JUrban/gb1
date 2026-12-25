@@ -1,0 +1,172 @@
+{
+  "worked_example": {
+    "coverage": {
+      "pages": 6,
+      "spans": 76,
+      "unsupported": 0,
+      "with_one_capital": 20,
+      "with_none": 10,
+      "eligible": 46,
+      "eligible_pages": 6,
+      "mixed_style_expressions": 2,
+      "quantifiers": 3,
+      "mixed_first_style_pages": 6
+    },
+    "first": {
+      "checks": 46,
+      "n": 100,
+      "errors": 2,
+      "all_plain": 65,
+      "all_fraktur": 35,
+      "guide": 46,
+      "expressions_with_error": 2,
+      "extra_errors_at_five_percent_including_checks": 7.1
+    },
+    "different_base": {
+      "checks": 46,
+      "n": 66,
+      "errors": 2,
+      "all_plain": 46,
+      "all_fraktur": 20,
+      "guide": 23,
+      "expressions_with_error": 2
+    },
+    "role": {
+      "checks": 46,
+      "n": 100,
+      "errors": 0,
+      "all_plain": 64,
+      "all_fraktur": 36,
+      "guide": 46,
+      "expressions_with_error": 0,
+      "extra_errors_at_five_percent_including_checks": 7.15
+    },
+    "common_first": {
+      "checks": 46,
+      "n": 99,
+      "errors": 1,
+      "all_plain": 64,
+      "all_fraktur": 35,
+      "guide": 46,
+      "expressions_with_error": 1
+    },
+    "common_role": {
+      "checks": 46,
+      "n": 99,
+      "errors": 0,
+      "all_plain": 64,
+      "all_fraktur": 35,
+      "guide": 46,
+      "expressions_with_error": 0
+    },
+    "rotation": {
+      "n": 100,
+      "actual_errors": 2,
+      "mean_errors": 32.5714,
+      "saved_over_mean": 30.5714
+    },
+    "different_rotation": {
+      "n": 66,
+      "actual_errors": 2,
+      "mean_errors": 19.7381,
+      "saved_over_mean": 17.7381
+    },
+    "mixed_pages_rotation": {
+      "n": 100,
+      "actual_errors": 2,
+      "mean_errors": 32.5714,
+      "saved_over_mean": 30.5714
+    },
+    "mixed_pages_different_rotation": {
+      "n": 66,
+      "actual_errors": 2,
+      "mean_errors": 19.7381,
+      "saved_over_mean": 17.7381
+    }
+  },
+  "other_pages": {
+    "coverage": {
+      "pages": 91,
+      "spans": 535,
+      "unsupported": 45,
+      "with_one_capital": 88,
+      "with_none": 167,
+      "eligible": 235,
+      "eligible_pages": 40,
+      "mixed_style_expressions": 8,
+      "quantifiers": 29,
+      "mixed_first_style_pages": 10
+    },
+    "first": {
+      "checks": 235,
+      "n": 569,
+      "errors": 12,
+      "all_plain": 40,
+      "all_fraktur": 529,
+      "guide": 372,
+      "expressions_with_error": 8,
+      "extra_errors_at_five_percent_including_checks": 39.0
+    },
+    "different_base": {
+      "checks": 235,
+      "n": 375,
+      "errors": 11,
+      "all_plain": 31,
+      "all_fraktur": 344,
+      "guide": 222,
+      "expressions_with_error": 8
+    },
+    "role": {
+      "checks": 235,
+      "n": 569,
+      "errors": 6,
+      "all_plain": 36,
+      "all_fraktur": 533,
+      "guide": 365,
+      "expressions_with_error": 3,
+      "extra_errors_at_five_percent_including_checks": 38.15
+    },
+    "common_first": {
+      "checks": 235,
+      "n": 554,
+      "errors": 8,
+      "all_plain": 36,
+      "all_fraktur": 518,
+      "guide": 365,
+      "expressions_with_error": 5
+    },
+    "common_role": {
+      "checks": 235,
+      "n": 554,
+      "errors": 6,
+      "all_plain": 36,
+      "all_fraktur": 518,
+      "guide": 365,
+      "expressions_with_error": 3
+    },
+    "rotation": {
+      "n": 569,
+      "actual_errors": 12,
+      "mean_errors": 41.2095,
+      "saved_over_mean": 29.2095
+    },
+    "different_rotation": {
+      "n": 375,
+      "actual_errors": 11,
+      "mean_errors": 29.3452,
+      "saved_over_mean": 18.3452
+    },
+    "mixed_pages_rotation": {
+      "n": 159,
+      "actual_errors": 11,
+      "mean_errors": 40.2095,
+      "saved_over_mean": 29.2095
+    },
+    "mixed_pages_different_rotation": {
+      "n": 95,
+      "actual_errors": 10,
+      "mean_errors": 28.3452,
+      "saved_over_mean": 18.3452
+    }
+  }
+}
