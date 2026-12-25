@@ -341,8 +341,16 @@ referent as a translator's note.
 **A lead, not checked.**  Both judges also doubted the label of 22.16 "Folgen [der systematischen
 Anordnung]": by its shape the outline belongs to the *vor-* group.
 
+*Checked on 25 December (after this section was written).*  The other worker searched all pages for the
+nearest outlines (`advice/adviser/16-headings`) and proposed *Fragen der systematischen Anordnung*, with
+*vorhanden* for the "vorhaben" of 22.20 and *distributiven* for the first "disjunktiven" of 8.25.  A
+reader who was told no word sorted his three shuffled, unlabelled sheets by shape: 22.16 went with
+eleven *Frage*, two *Frege* and the one *Fragen* (the only other outline with the longer ending), apart
+from *folgen* and from *Vorteil*; 22.20 formed a pair with the *vorhanden* of 31.16; 8.25 went with the
+two *distributiven* of page 42 and 8.26 with the *disjunktiv-* outlines.  The reader read none of the
+words.  The three places are entered in `notes/transcription_doubts.md`.
+
 ## 3. Still to do
 
 * 124.03: the small word before *Ordnung*.
-* 22.16: the first word of the heading "Folgen der systematischen Anordnung" (see 2f).
 * 40.25 / 41.09 (the page turn) and 86-87 as one argument.

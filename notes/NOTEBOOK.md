@@ -4548,3 +4548,27 @@ page 42: 0.7; 8.26 grouped with *disjunktiv-* outlines and apart from 8.25: 0.7;
 group with *Frage/Fragen* outlines: 0.6, and read as "frage(n)" by the reader: 0.4; 22.20 grouped with
 the *vorhanden* of 31.16: 0.5.  One reader; a place where his grouping, the search and this reader agree
 goes into `notes/transcription_doubts.md` as a doubt, the transcription itself stays as it is.
+
+## Blind grouping of the kit-16 outlines: three of his four readings hold by shape (06:53)
+
+One Opus reader (74k tokens, 28 tool calls, log clean; folder outside the checkout, three sheets and my
+instructions only).  It grouped all 60 outlines and declined to read any ("I could not derive a German
+word from the strokes"): every reading "?" with certainty 0.  Key opened afterwards.
+
+| place | transcription | the reader's group | outcome |
+|---|---|---|---|
+| 8.25 | disjunktiven | with the two *distributiven* of page 42, apart from eleven *disjunktiv-* | his *distributiven* (I gave 0.7) |
+| 8.26 | disjunktiven | with the *disjunktiv-* outlines | transcription confirmed, as he says (0.7) |
+| 22.16 | Folgen | sheet F: with eleven *Frage*, two *Frege*, one *Fragen*; apart from *folgen* 87.27; "F01 and F14 have a longer, wavy ending", F14 being *Fragen* 118.01 | his *Fragen* (0.6); read as a word by the reader: no (0.4) |
+| 22.20 | vorhaben | a pair with *vorhanden* 31.16 | his *vorhanden* (0.5) |
+
+All four groupings came out as he proposed.  Beyond the four: the reader could not separate *Frage* from
+*Frege* (one group), nor *folgend-* from the two *vorliegendes* of 38.17 and 41.03 (one group with
+*folgend*, *folgendes*, *folgenden*, *folgende*), which is the doubt already entered for those two rows;
+*Vorteil* (two outlines) stood apart on both sheets, which removes his first prediction for 22.16, as he
+had found.  It noticed that four outlines stand on two sheets and says it did not use that.
+
+Entered in `notes/transcription_doubts.md` (three rows; the transcription is not changed): 22.16 Fragen,
+22.20 vorhanden, 8.25 distributiven.  A reader that sorts shapes well and reads none of them is the same
+picture as on the diary: the comparison with known outlines works, reading an outline from the system
+alone does not.

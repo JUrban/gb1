@@ -26,9 +26,11 @@ Working notes with every experiment, dead end and decision are in
   from fewer lines and name fewer of the unseen words (spelling 16 %, consonant key 11 %); what moves unseen
   words is adapting the encoder to the hand.
 * **Where blind readers agree against the transcription** (`reports/witnesses.md`,
-  `notes/transcription_doubts.md`): 35 places on 18 pages have been put to readers who were not told the
-  transcription's wording; in 34 they read another word, tested each in a way its entry names ("abundant" for "evident", "Menge"
-  for "Ding", "zum Ausdruck gebracht" for "gemacht", "zeigt sich" for "scheitert sich").  They are
+  `notes/transcription_doubts.md`): 38 places on 20 pages have been put to readers who were not told the
+  transcription's wording; in 37 the outcome is another word, tested each in a way its entry names ("abundant" for
+  "evident", "Menge" for "Ding", "zum Ausdruck gebracht" for "gemacht", "zeigt sich" for "scheitert sich";
+  three of them, proposed by the second worker, by sorting unlabelled outlines: "Fragen" for "Folgen",
+  "vorhanden" for "vorhaben", "distributiven" for "disjunktiven").  They are
   shown at the head of block D of their page; the transcription and its translation are not changed.
 * The remaining ≈ 573 lines of shorthand are read by a chain of three readers (in the edition
   since 25 Dec 2026; `reports/corrector.md`): a recogniser pre-trained on Cardinal Faulhaber's
