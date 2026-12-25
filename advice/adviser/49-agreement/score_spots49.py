@@ -60,7 +60,7 @@ def hits(rows, offers, method, threshold):
     targets = {(k, w) for k in rows for _, w, _, _ in rows[k] if w in PAIR}
     occ = {(k, i) for k in rows for i, w, _, _ in rows[k] if w in PAIR}
     found = set()
-    unplaced = 0
+    unplaced = blank = roman = rival = 0
     n = 0
     multi = 0
     for d in offers:
@@ -73,6 +73,10 @@ def hits(rows, offers, method, threshold):
         positions = {(k, i) for i, t, x, u in rows[k] if x <= d["x"] < u and t == w}
         if not positions:
             unplaced += 1
+            inside = [t for _, t, x, u in rows[k] if x <= d["x"] < u]
+            blank += int(inside == [""])
+            roman += int(len(inside) == 1 and inside[0] in {"i", "ii", "iii", "iv"})
+            rival += int(bool(set(inside) & set(PAIR)))
         if len(positions) > 1:
             multi += 1
         found |= positions
@@ -85,6 +89,9 @@ def hits(rows, offers, method, threshold):
         "positions_covered": len(found),
         "components": n,
         "outside": unplaced,
+        "outside_empty_norm": blank,
+        "outside_i_to_iv": roman,
+        "outside_other_label_of_pair": rival,
         "ambiguous": multi,
     }
 

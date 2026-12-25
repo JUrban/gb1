@@ -32,6 +32,8 @@ def inspect(data, refs, census):
                 boxes[key].append((int(word["word"]), word["norm"], x, u))
     leading = []
     hits = []
+    rivals = []
+    overlap = []
     for i, r in enumerate(queue, 1):
         key = tuple(r["key"])
         vote = r["ink"]["text"]
@@ -58,11 +60,18 @@ def inspect(data, refs, census):
         }
         if i <= 20:
             leading.append(row)
+            inside = [t for _, t, lft, rgt in boxes[key] if lft <= (x + u) / 2 < rgt]
+            if {"für": "nicht", "nicht": "für"}.get(w) in inside:
+                rivals.append(i)
+                if len(inside) > 1:
+                    overlap.append(i)
         if win:
             hits.append(row)
     return {
         "top20": leading,
         "wins": hits,
+        "rival_ranks": rivals,
+        "rival_overlaps": overlap,
         "narrow": sum(r["box"][2] - r["box"][0] < 30 for r in leading),
         "registered": sum(r["matching_indices"] is not None for r in leading),
     }
