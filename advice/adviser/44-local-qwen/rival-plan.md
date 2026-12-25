@@ -111,3 +111,20 @@ python -B "$D/rival_read.py" read --packet "$PACKET" --data "$DATA" --out "$PICK
 sha256sum "$PICKS/frozen.json" > "$PICKS/answers.sha256"
 python -B "$D/rival_read.py" replay --packet "$PACKET" --data "$DATA" --out "$PICKS"
 ```
+
+[Paired evaluator](rival_eval.py) · [Decision checks](test_rival_eval.py).
+The local reader export includes `scripts/qwen_local.py`, `qwen_text.py`,
+`qwen_look.py`, the static schema from `correct_api.py`, the H2 image
+helpers and the two H6 briefs used when importing those helpers. It
+runs entirely on loopback. The evaluator reads no live model and
+reconstructs all 680 requests from their hashes. It uses the original
+source data tree to verify every copied input.
+
+```bash
+python -B "$D/rival_eval.py" --data "$DATA" --source "$NEXT" --packet "$PACKET" --out "$PICKS"
+```
+
+The two local run IDs are `q4-rival-text` and `q4-rival-image`.
+The order counts always A and always B mean the spelling changed
+when the options traded places. Only selecting the rival in both
+orders permits a substitution.

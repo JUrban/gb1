@@ -38,3 +38,5 @@ q4-slot-large,qwen4-q5,h2/slots.py,16afc86,1929-30,automatic A1 formula marks ne
 q4-slot-rotated,qwen4-q5,h2/slots.py,16afc86,1929-30,automatic A1 formula marks with an unrelated enlarged image,512,a1-dev,h2/optical-plan.md
 q4-prefix-cold,qwen4-cpu-prefix-check,prefix_trial.py,322411a,1929-30,full independent likelihood on two A1 beams,,a1-dev,gguf-plan.md
 q4-prefix-warm,qwen4-cpu-prefix-check,prefix_trial.py,322411a,1929-30,shared context likelihood forward and reverse,,a1-dev,gguf-plan.md
+q4-rival-text,qwen4-q5,rival_read.py,3262d0b,1929-30,word contest in both orders without image,256,q4-near,rival-plan.md
+q4-rival-image,qwen4-q5,rival_read.py,3262d0b,1929-30,word contest in both orders with enlarged strip,256,q4-near,rival-plan.md
