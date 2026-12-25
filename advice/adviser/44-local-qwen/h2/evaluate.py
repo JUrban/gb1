@@ -17,9 +17,14 @@ def spans(text):
     parts = re.split(r"(?<!\\)\$", text)
     if len(parts) % 2 == 0:
         raise ValueError("Unpaired dollar sign")
-    if any(rest.strip(" ~\t") for rest in parts[::2]):
-        raise ValueError("Unexpected content outside math")
     return parts[1::2]
+
+
+def clean_boundary(text, kind):
+    """No other visible material beyond shorthand and separator punctuation."""
+    outside = re.split(r"(?<!\\)\$", text)[::2]
+    return (not any(x.strip(" ~,.;:!?-—\t") for x in outside)
+            and (kind not in ("F", "M") or bool(spans(text))))
 
 
 def references(root):
@@ -35,7 +40,7 @@ def references(root):
                     or conf not in {"H", "M", "L"}):
                 raise ValueError(f"Unexpected reference at {p} line {n}")
             try:
-                records[key] = (kind, conf, spans(value))
+                records[key] = (kind, conf, spans(value), clean_boundary(value, kind))
             except ValueError as exc:
                 raise ValueError(f"{p} line {n}: {exc}") from exc
     return records
@@ -64,9 +69,10 @@ def summary(rows, refs):
         if key not in refs:
             unlabelled += 1
             continue
-        kind, conf, expected = refs[key]
+        kind, conf, expected, clean = refs[key]
         measured = compare(expected, row["expressions"])
         labels = ["all", "kind_" + kind, "confidence_" + conf, "page_" + str(key[0])]
+        labels.append("clean_boundary" if clean else "unclear_boundary")
         if kind == "F" and conf == "H":
             labels.append("formula_high")
         if not expected:

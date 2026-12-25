@@ -37,14 +37,17 @@ class SyntheticRows(unittest.TestCase):
         self.assertEqual(spans("~"), [])
         with self.assertRaises(ValueError):
             spans("$AB")
-        with self.assertRaises(ValueError):
-            spans("A")
+        self.assertEqual(spans("A"), [])
+        from evaluate import clean_boundary
+        self.assertFalse(clean_boundary("$X$ ( ~ 3 )", "M"))
+        self.assertFalse(clean_boundary("~", "F"))
+        self.assertTrue(clean_boundary("$A$ , $B$ ~ .", "M"))
 
     def test_cross_row_credit_forbidden(self):
         from evaluate import summary
         rows = [dict(page=40, row=k, expressions=words)
                 for k, words in enumerate((["A"], [], ["C"], ["D"]))]
-        refs = {(40, 0): ("S", "H", []), (40, 1): ("F", "H", ["A"]), (40, 2): ("M", "L", ["C"])}
+        refs = {(40, 0): ("S", "H", [], True), (40, 1): ("F", "H", ["A"], True), (40, 2): ("M", "L", ["C"], True)}
         result = summary(rows, refs)
         self.assertEqual(result["unlabelled"], 1)
         self.assertEqual(result["totals"]["all"]["exact"], 1)

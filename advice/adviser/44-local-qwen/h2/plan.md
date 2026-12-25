@@ -26,3 +26,9 @@ sha256sum -c "$H2/answers.sha256"
 [The comparator](symbols.py) credits the longest common subsequence of exact expressions per row, then minimises edit operations among paths with that credit. For instance, reversing two different formulas earns one exact match, one missing and one extra. Merging two expressions into one loses exact credit even when the concatenated symbol distance is zero. Unknown commands remain literal tokens. Braces that affect only TeX grouping are deliberately retained too, so different TeX renderings of the same visible expression may disagree.
 
 [Independent enumeration](exhaustive.py) checked all 14,641 pairs of sequences up to four expressions over a three-item vocabulary, with explicit subsequence sets, conservation of expression counts and an independent string edit distance. Five additional tests cover symbol aliases, negation scope, unmatched brackets, empty rows and preventing credit across row boundaries.
+
+## Parsing note after reader freeze, before counting matches
+
+The first evaluation stopped on the very first annotated row. The [format description](../../../../annotations/formulas/README.md) says every ordinary stretch is enclosed by dollar signs. In the actual data some punctuation, digits, longhand letters and cancellation wrappers occur outside those delimiters. Some F and M rows have no delimited expression at all. Page 40 has annotations for only five of its 26 strips.
+
+Use the explicit dollar pairs as the only reference expression boundaries. Do not silently convert the other stretches into reference formulas. This can count a valid reading of ordinary longhand as an extra detection. Report the full 154 annotated rows and a sensitivity excluding rows with anything besides whitespace, shorthand placeholders or separator punctuation outside math, and excluding F or M rows without any marked expression. Make no changes to the images, reader, predictions, labels or comparator.
