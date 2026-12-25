@@ -7769,3 +7769,21 @@ thirteen pages, not a sum of the rows above it.
 
 The edition's index, the notes on the thirty collated pages and both reports now say 121 of 151, 20
 differing in a sign, 10 not read.
+
+## The adviser's guard taken over; stage 3, first batch started (19:04)
+
+*Guard (a1f1c20).*  The adviser made `apply_pages` reject an edit whose range is split between two running
+texts, and a move whose destination stands in another text, before anything is changed; our two changes to
+`mixed_reading` and `tally` were the same in substance and I took their wording in the merge.  As asked, I
+applied the production lists again with the guard: the twenty pages of the first run are the same token for
+token, no edit is rejected (554 lines, 392 applied, 0 not placed); the fifteen off-development blocks score
+the same (281 → 235; formulas 121 of 151).  137 of 137 tests.  Their result on notation guides for the
+local model (27 of 125 formulas exact with text examples, 14 with the illustrated sheet, free extraction)
+is a different task from H6 (positions and words supplied) and I keep the two apart as they ask.
+
+*Stage 3, batch 1.*  The writer's pages 37 to 54 (photograph pages 39-47, 50-57, 108; 18 pages, 324 rows,
+3,975 tokens of text).  Two editors started; then nine collators with packet v2, built with the corrected
+packet code (two of these pages took rows of other pages in: 55 and 58 are not in this batch; the listing
+of every page now says where its rows are read).  Expected: 18 x 71k = 1.3M tokens.  No count is possible on
+these pages (no transcription); what I check before the next batch: every edit placed or reported, no
+packet with a wrong note, the formula marks left, and two pages read through by me before and after.
