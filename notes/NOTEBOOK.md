@@ -8959,3 +8959,52 @@ with my own few lines and with their `repeat_bound.py` (read in full; same resul
 
 So the figure moves from "9 % or more" to "8 % or more", and what it counts is edits including gaps,
 not "formulas printed wrongly".  The freeze record and the page statement will carry this version.
+
+## 1934: second formula reading done, H14 part C, the reading frozen (25 Dec 2026, 22:24)
+
+**Second formula reading.**  29 readers (`claude-sonnet-5-6`, sheet `config/formula_reader.md`, prompt as on
+1927), 58 pages, **3,043,076 tokens** (52k a page), 29 logs clean, 58 answer files.  1,627 formula, 171
+delete, 126 insert lines.  Against the collators' formulas, at each formula's own mark:
+
+| symbols | formulas of the collator | the same | another | none |
+|---|---|---|---|---|
+| 1 to 3 | 522 | 480 | 30 | 12 |
+| 4 to 10 | 428 | 366 | 51 | 11 |
+| 11 or more | 609 | 493 | 104 | 12 |
+
+**859 of 1,037 formulas of four or more symbols agree (83 %)**; 178 are printed as doubtful.  (1927: 504 of
+652, 77 %.)  115 formulas only the second reader has, 22 of them struck on the paper by that reader's
+own remark (entered as inserts with the remark in the last column; 4 more were wrapped in `~~` and are
+not in the list).
+
+**H14, part C.**  On the opening photographed twice, 78 of the 81 formulas of four or more symbols are
+agreed within their photograph (collator and second reader the same), 3 are doubtful.  **Of the 78
+agreed, 64 stand the same in the other photograph's reading (82 %)**; of the 3 doubtful, 2.  One best
+alignment on each page (the adviser's range script gives least = greatest).  Expected: agreed at 80 % or
+more (met, barely), doubtful at half or less (three formulas: no finding).  By the registered rule the
+statement says the repeat is consistent with what was measured on 1929/30 (54 of 57 agreed formulas
+right) and no more: 14 agreed formulas have no equal partner in the other photograph, so agreement of
+two readers on one photograph is no proof.  And these two pages are clear ones (96 % of their formulas
+agreed, against 83 % over the manuscript); they say little about the hard pages.
+
+**Frozen.**  `data/ms1934/edition` (local, now read-only): 61 page files with the reading line by line, the
+layout, the collators' changes, the second formula reading and the running text; `text.md` (61 pages,
+14,657 tokens); `lists/`; `layout_only/` for positions 24 and 42 (first reading and layout answer);
+`pages.json`; `PROVENANCE.json` (63 entries: 61 through every stage, 58 with the second formula reading,
+2 stopped after layout).  **131 files; sha256 of the list `c52e59e2…6fd6f1`**.  Public:
+`reports/ms1934_freeze.md` (counts, H14, every checksum), `annotations/ms1934/PROVENANCE.json` (the
+same file as in the frozen folder) and `annotations/ms1934/run/` (the scripts and statements of the
+run).  Nothing of the text.
+
+**Counts.**  8,524 words in the running text, 481 struck words and formulas, 1,582 formulas typed (1,037 of
+four or more symbols, 609 of eleven or more), 50 formula marks left unread.
+
+**Cost of the run:** 13,725,791 tokens over 112 readers (Opus 10,682,715: layout 1.75M, text 0.85M, image
+3.80M, editors 0.31M, collators 3.97M; Sonnet 3,043,076 for the formulas), 225k a page; the first
+reading 39 minutes on the CPU; no GPU.  Wall time from the first reading to the freeze: 1 h 40 min.
+The estimate before the run was "about 11 million Opus tokens"; the Opus part came to 10.7 million.
+
+**For the adviser:** my side of the 1934 comparison is frozen as of this commit.  I have not opened
+anything of theirs on 1934 and will not until they say their side is frozen too.  The comparison
+should be by original position (p001 … p063); positions 24 and 42 have no reading on my side beyond
+the recogniser's, and 22/26, 23/27, 46/50, 47/51 are repeats.
