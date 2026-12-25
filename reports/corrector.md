@@ -273,8 +273,10 @@ readers as known text, formula rows and non-text rows as one context line (`conf
 All answer files were checked against the page files (every page answered, every listed row a row to read);
 the readers' tool logs show no path outside their folders (one loaded a system font to label its own crops).
 Result (`data/readings_a1c`, step `corrected` of `scripts/final_sequence.sh`): 708 of the 724 rows carry a
-reading, 454 differ from the recogniser's first reading.  597 lines have a proposal, 3,308 words: class H
-1,766, M 1,489, L 53, none U (edition of 23 Dec: 588 lines, 3,082 words: 936 / 1,309 / 520 / 317).
+reading, 454 differ from the recogniser's first reading.  597 lines have a proposal, 3,264 words: class H
+1,766, M 1,446, L 52, none U (edition of 23 Dec: 588 lines, 3,082 words: 936 / 1,309 / 520 / 317).  (The
+figures first given here, 3,308 / 1,489 / 53, counted 44 formula marks with attached punctuation as words;
+found and corrected by the second worker, `advice/adviser/08-edition`.)
 
 Rows without text of their own.  The image readers returned 42 rows empty: 27 struck out in the manuscript,
 the others an underline, a bracket, or an insertion that belongs to a neighbouring row and was read there.

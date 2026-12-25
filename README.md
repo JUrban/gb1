@@ -36,7 +36,7 @@ Working notes with every experiment, dead end and decision are in
 * On the untranscribed lines themselves nothing can be scored.  A review of a sample of the
   earlier chain's proposals (`reports/review.md`) showed its confidences slightly too high there;
   the same correction is applied to the new ones, which have not yet had a review of their own.
-  Proposals: 597 lines, 3,308 words — H 1,766, M 1,489, L 53
+  Proposals: 597 lines, 3,264 words — H 1,766, M 1,446, L 52
   (`transcription/machine_readings.tsv`, with machine English for all 597 lines).  32 further lines
   are, according to the reader who checked the image, struck out in the manuscript or without ink
   of their own; they get no proposal and are listed on their page with what was read there.

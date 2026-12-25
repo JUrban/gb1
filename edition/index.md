@@ -16,13 +16,13 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [10](pages/p010.md) | transcribed | 18 | 0 | 0 | 0 |  |
 | [11](pages/p011.md) | transcribed with gaps | 16 | 0 | 2 | 0 |  |
 | [12](pages/p012.md) | transcribed with gaps | 7 | 10 | 4 | 10 | H 34 M 31 |
-| [13](pages/p013.md) | transcribed with gaps | 17 | 4 | 0 | 4 | H 11 M 5 |
+| [13](pages/p013.md) | transcribed with gaps | 17 | 4 | 0 | 4 | H 11 M 4 |
 | [14](pages/p014.md) | transcribed with gaps | 2 | 9 | 7 | 9 | H 13 M 14 L 1 |
-| [15](pages/p015.md) | transcribed with gaps | 4 | 3 | 10 | 3 | H 6 M 9 |
+| [15](pages/p015.md) | transcribed with gaps | 4 | 3 | 10 | 3 | H 6 M 8 |
 | [16](pages/p016.md) | transcribed with gaps | 16 | 0 | 6 | 0 |  |
 | [17](pages/p017.md) | transcribed | 19 | 0 | 0 | 0 |  |
-| [18](pages/p018.md) | transcribed with gaps | 7 | 8 | 3 | 8 | H 41 M 20 |
-| [19](pages/p019.md) | transcribed with gaps | 0 | 16 | 4 | 16 | H 59 M 31 L 2 |
+| [18](pages/p018.md) | transcribed with gaps | 7 | 8 | 3 | 8 | H 41 M 19 |
+| [19](pages/p019.md) | transcribed with gaps | 0 | 16 | 4 | 16 | H 59 M 28 L 2 |
 | [20](pages/p020.md) | transcribed with gaps | 6 | 7 | 6 | 7 | H 27 M 9 |
 | [21](pages/p021.md) | transcribed with gaps | 15 | 0 | 4 | 0 |  |
 | [22](pages/p022.md) | transcribed with gaps | 17 | 0 | 4 | 0 |  |
@@ -30,9 +30,9 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [24](pages/p024.md) | transcribed | 25 | 0 | 0 | 0 |  |
 | [25](pages/p025.md) | transcribed | 19 | 0 | 0 | 0 |  |
 | [26](pages/p026.md) | transcribed with gaps | 11 | 5 | 9 | 5 | H 9 M 7 |
-| [27](pages/p027.md) | transcribed with gaps | 1 | 5 | 14 | 3 | H 7 M 7 |
-| [28](pages/p028.md) | transcribed with gaps | 3 | 11 | 6 | 11 | H 28 M 28 L 1 |
-| [29](pages/p029.md) | transcribed with gaps | 12 | 6 | 7 | 6 | H 30 M 11 |
+| [27](pages/p027.md) | transcribed with gaps | 1 | 5 | 14 | 3 | H 7 M 5 |
+| [28](pages/p028.md) | transcribed with gaps | 3 | 11 | 6 | 11 | H 28 M 26 L 1 |
+| [29](pages/p029.md) | transcribed with gaps | 12 | 6 | 7 | 6 | H 30 M 8 |
 | [30](pages/p030.md) | transcribed | 18 | 0 | 0 | 0 |  |
 | [31](pages/p031.md) | transcribed | 26 | 0 | 0 | 0 |  |
 | [32](pages/p032.md) | transcribed | 25 | 0 | 0 | 0 |  |
@@ -51,9 +51,9 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [45](pages/p045.md) | transcribed with gaps | 21 | 0 | 1 | 0 |  |
 | [46](pages/p046.md) | transcribed with gaps | 4 | 14 | 8 | 13 | H 8 M 59 |
 | [47](pages/p047.md) | transcribed with gaps | 3 | 13 | 6 | 12 | H 54 M 45 L 3 |
-| [48](pages/p048.md) | transcribed with gaps | 5 | 10 | 9 | 10 | H 51 M 36 L 2 |
+| [48](pages/p048.md) | transcribed with gaps | 5 | 10 | 9 | 10 | H 51 M 34 L 1 |
 | [49](pages/p049.md) | no expert transcription | 0 | 13 | 18 | 13 | H 35 M 40 L 1 |
-| [50](pages/p050.md) | transcribed with gaps | 4 | 12 | 12 | 12 | H 36 M 29 L 3 |
+| [50](pages/p050.md) | transcribed with gaps | 4 | 12 | 12 | 12 | H 36 M 27 L 3 |
 | [51](pages/p051.md) | transcribed with gaps | 15 | 0 | 12 | 0 |  |
 | [52](pages/p052.md) | transcribed | 18 | 0 | 0 | 0 |  |
 | [53](pages/p053.md) | transcribed | 25 | 0 | 0 | 0 |  |
@@ -74,16 +74,16 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [68](pages/p068.md) | transcribed with gaps | 13 | 1 | 9 | 1 | M 1 L 1 |
 | [69](pages/p069.md) | transcribed with gaps | 6 | 4 | 14 | 4 | H 8 M 11 |
 | [70](pages/p070.md) | transcribed with gaps | 1 | 13 | 5 | 13 | H 57 M 33 |
-| [71](pages/p071.md) | transcribed with gaps | 3 | 19 | 3 | 18 | H 47 M 39 |
+| [71](pages/p071.md) | transcribed with gaps | 3 | 19 | 3 | 18 | H 47 M 38 |
 | [72](pages/p072.md) | transcribed with gaps | 12 | 3 | 10 | 3 | H 5 M 1 L 2 |
 | [73](pages/p073.md) | no expert transcription | 0 | 4 | 16 | 4 | H 8 M 6 L 1 |
 | [74](pages/p074.md) | transcribed with gaps | 2 | 11 | 18 | 11 | H 11 M 24 L 6 |
 | [75](pages/p075.md) | transcribed with gaps | 7 | 4 | 13 | 4 | M 5 L 1 |
-| [76](pages/p076.md) | transcribed with gaps | 5 | 16 | 5 | 16 | H 9 M 27 L 2 |
+| [76](pages/p076.md) | transcribed with gaps | 5 | 16 | 5 | 16 | H 9 M 26 L 2 |
 | [77](pages/p077.md) | transcribed with gaps | 1 | 9 | 8 | 8 | H 27 M 19 |
 | [78](pages/p078.md) | no expert transcription | 0 | 4 | 17 | 4 | H 7 M 16 L 1 |
 | [79](pages/p079.md) | transcribed with gaps | 7 | 6 | 3 | 6 | H 19 M 13 |
-| [80](pages/p080.md) | transcribed with gaps | 2 | 7 | 10 | 7 | H 7 M 11 |
+| [80](pages/p080.md) | transcribed with gaps | 2 | 7 | 10 | 7 | H 7 M 10 |
 | [81](pages/p081.md) | transcribed with gaps | 9 | 4 | 6 | 4 | H 13 M 13 |
 | [82](pages/p082.md) | transcribed with gaps | 12 | 5 | 3 | 5 | H 17 M 13 |
 | [83](pages/p083.md) | transcribed with gaps | 13 | 2 | 5 | 2 | H 6 M 3 |
@@ -102,24 +102,24 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [96](pages/p096.md) | transcribed with gaps | 3 | 5 | 10 | 5 | H 7 M 2 |
 | [97](pages/p097.md) | transcribed | 19 | 0 | 0 | 0 |  |
 | [98](pages/p098.md) | transcribed with gaps | 3 | 14 | 4 | 13 | H 40 M 40 L 1 |
-| [99](pages/p099.md) | transcribed with gaps | 0 | 19 | 1 | 17 | H 103 M 60 |
+| [99](pages/p099.md) | transcribed with gaps | 0 | 19 | 1 | 17 | H 103 M 58 |
 | [100](pages/p100.md) | transcribed with gaps | 12 | 8 | 0 | 8 | H 43 M 21 |
 | [101](pages/p101.md) | transcribed with gaps | 10 | 3 | 4 | 3 | H 6 M 8 |
 | [102](pages/p102.md) | transcribed with gaps | 6 | 9 | 6 | 9 | H 25 M 29 |
-| [103](pages/p103.md) | transcribed with gaps | 3 | 13 | 6 | 12 | H 22 M 19 |
-| [104](pages/p104.md) | transcribed with gaps | 8 | 5 | 10 | 5 | H 12 M 15 L 1 |
-| [105](pages/p105.md) | transcribed with gaps | 3 | 9 | 11 | 7 | H 29 M 25 |
-| [106](pages/p106.md) | transcribed with gaps | 4 | 17 | 0 | 12 | H 61 M 37 L 1 |
-| [107](pages/p107.md) | transcribed with gaps | 3 | 17 | 0 | 15 | H 45 M 33 |
-| [108](pages/p108.md) | transcribed with gaps | 11 | 5 | 6 | 4 | H 12 M 10 |
-| [109](pages/p109.md) | transcribed with gaps | 3 | 8 | 9 | 8 | H 26 M 23 |
-| [110](pages/p110.md) | no expert transcription | 0 | 18 | 0 | 17 | H 111 M 60 L 3 |
-| [111](pages/p111.md) | no expert transcription | 0 | 15 | 6 | 15 | H 63 M 56 |
-| [112](pages/p112.md) | transcribed with gaps | 9 | 5 | 4 | 5 | H 28 M 21 |
+| [103](pages/p103.md) | transcribed with gaps | 3 | 13 | 6 | 12 | H 22 M 18 |
+| [104](pages/p104.md) | transcribed with gaps | 8 | 5 | 10 | 5 | H 12 M 14 L 1 |
+| [105](pages/p105.md) | transcribed with gaps | 3 | 9 | 11 | 7 | H 29 M 21 |
+| [106](pages/p106.md) | transcribed with gaps | 4 | 17 | 0 | 12 | H 61 M 33 L 1 |
+| [107](pages/p107.md) | transcribed with gaps | 3 | 17 | 0 | 15 | H 45 M 32 |
+| [108](pages/p108.md) | transcribed with gaps | 11 | 5 | 6 | 4 | H 12 M 8 |
+| [109](pages/p109.md) | transcribed with gaps | 3 | 8 | 9 | 8 | H 26 M 21 |
+| [110](pages/p110.md) | no expert transcription | 0 | 18 | 0 | 17 | H 111 M 59 L 3 |
+| [111](pages/p111.md) | no expert transcription | 0 | 15 | 6 | 15 | H 63 M 55 |
+| [112](pages/p112.md) | transcribed with gaps | 9 | 5 | 4 | 5 | H 28 M 20 |
 | [113](pages/p113.md) | transcribed | 20 | 0 | 0 | 0 |  |
 | [114](pages/p114.md) | transcribed with gaps | 7 | 6 | 3 | 6 | H 15 M 23 |
 | [115](pages/p115.md) | transcribed with gaps | 0 | 15 | 2 | 15 | H 58 M 58 |
-| [116](pages/p116.md) | transcribed with gaps | 0 | 10 | 10 | 10 | H 31 M 23 |
+| [116](pages/p116.md) | transcribed with gaps | 0 | 10 | 10 | 10 | H 31 M 21 |
 | [117](pages/p117.md) | transcribed | 18 | 0 | 0 | 0 |  |
 | [118](pages/p118.md) | transcribed | 20 | 0 | 0 | 0 |  |
 | [119](pages/p119.md) | transcribed with gaps | 21 | 1 | 0 | 0 |  |
@@ -127,5 +127,5 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [121](pages/p121.md) | transcribed with gaps | 3 | 3 | 13 | 0 |  |
 | [122](pages/p122.md) | transcribed with gaps | 4 | 0 | 10 | 0 |  |
 | [123](pages/p123.md) | transcribed | 18 | 0 | 0 | 0 |  |
-| [124](pages/p124.md) | transcribed with gaps | 8 | 4 | 9 | 2 | H 2 M 4 L 1 |
+| [124](pages/p124.md) | transcribed with gaps | 8 | 4 | 9 | 2 | H 2 M 3 L 1 |
 | [125](pages/p125.md) | transcribed with gaps | 9 | 1 | 7 | 0 |  |

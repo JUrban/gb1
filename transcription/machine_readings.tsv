@@ -13,7 +13,7 @@ Hs973-212_p012_l16	12	16	dass die obige Formel identisch wahr ist.	H:6 M:1 L:0 U
 Hs973-212_p013_l21	13	21	¤ ist spitzwinklig ¤	H:2 M:0 L:0 U:0	0.93		¤ is acute-angled ¤
 Hs973-212_p013_l22	13	22	¤ ist stumpfwinklig ¤	H:1 M:1 L:0 U:0	0.88	stumpfwinklig 0.82	¤ is obtuse-angled ¤
 Hs973-212_p013_l23	13	23	¤ ist rechtwinklig ¤	H:1 M:1 L:0 U:0	0.84	rechtwinklig 0.76	¤ is right-angled ¤
-Hs973-212_p013_l24	13	24	¤: die Höhen des Dreiecks ¤ schneiden sich in einem Punkt ¤	H:7 M:3 L:0 U:0	0.88	¤: 0.72; des 0.76; Dreiecks 0.76 (or: der 0.08)	¤: the altitudes of the triangle ¤ intersect in a point ¤
+Hs973-212_p013_l24	13	24	¤: die Höhen des Dreiecks ¤ schneiden sich in einem Punkt ¤	H:7 M:2 L:0 U:0	0.89	des 0.76; Dreiecks 0.76 (or: der 0.08)	¤: the altitudes of the triangle ¤ intersect in a point ¤
 Hs973-212_p014_l01	14	1	die identische Formel lautet hier:	H:2 M:3 L:0 U:0	0.88	identische 0.82 (or: identischen 0.21); lautet 0.87; hier: 0.82	the identical formula here reads:
 Hs973-212_p014_l09	14	9	ist in der Tat identisch wahr.	H:5 M:1 L:0 U:0	0.91	wahr. 0.82	is indeed identically true.
 Hs973-212_p014_l10	14	10	importat. exportat.	H:0 M:2 L:0 U:0	0.72	importat. 0.72; exportat. 0.72	importat. exportat.
@@ -25,7 +25,7 @@ Hs973-212_p014_l16	14	16	auch ¤	H:0 M:1 L:0 U:0	0.87	auch 0.87	also ¤
 Hs973-212_p014_l17	14	17	beidemal ist auch die Äquivalenz identisch wahr.	H:3 M:4 L:0 U:0	0.84	beidemal 0.76 (or: einmal 0.09); ist 0.72; identisch 0.82 (or: identische 0.04); wahr. 0.82	both times the equivalence is also identically true.
 Hs973-212_p015_l05	15	5	¤ koeffizientenbestimmung. es bleiben in der	H:1 M:4 L:0 U:0	0.83	koeffizientenbestimmung. 0.76 (or: Bestimmung 0.08); bleiben 0.82 (or: bleibt 0.08); in 0.76; der 0.87	¤ determination of coefficients. there remain in the
 Hs973-212_p015_l06	15	6	¤ konjunktiven Normalform nur die Glieder mit den Koeffizienten	H:5 M:3 L:0 U:0	0.86	konjunktiven 0.76 (or: konjunktiver 0.08); den 0.72 (or: dem 0.08); Koeffizienten 0.76 (or: Prädikate 0.08)	¤ conjunctive normal form only the members with the coefficients
-Hs973-212_p015_l07	15	7	„¤“ stehen.	H:0 M:2 L:0 U:0	0.77	„¤“ 0.72; stehen. 0.82	„¤“ standing.
+Hs973-212_p015_l07	15	7	„¤“ stehen.	H:0 M:1 L:0 U:0	0.82	stehen. 0.82	„¤“ standing.
 Hs973-212_p018_l08	18	8	und der Formel ¤ erhalten wir ferner	H:4 M:2 L:0 U:0	0.89	erhalten 0.87; wir 0.76 (or: wird 0.08)	and the formula ¤ we further obtain
 Hs973-212_p018_l10	18	10	indem wir für ¤ Einsetzen ¤ und für ¤ Einsetzen ¤ ,	H:4 M:3 L:0 U:0	0.87	indem 0.76 (or: dem 0.08); Einsetzen 0.87; Einsetzen 0.76 (or: Satz 0.08)	by, for ¤ substituting ¤ and for ¤ substituting ¤ ,
 Hs973-212_p018_l11	18	11	ergibt sich ¤	H:0 M:2 L:0 U:0	0.87	ergibt 0.87; sich 0.87	there results ¤
@@ -33,19 +33,19 @@ Hs973-212_p018_l12	18	12	und nun braucht nur noch das Schlußschema angewendet z
 Hs973-212_p018_l13	18	13	setzen wir nun in die Formel ¤	H:3 M:3 L:0 U:0	0.88	nun 0.87; in 0.76; die 0.87	if we now into the formula ¤
 Hs973-212_p018_l14	18	14	für ¤ und ¤ ein: ¤ , und setzen wir für ¤ ein: ¤ , so ergibt sich	H:6 M:5 L:0 U:0	0.84	ein: 0.72; setzen 0.72; wir 0.72; für 0.72; ein: 0.72	for ¤ and ¤ substitute: ¤ , and if we substitute for ¤: ¤ , there results
 Hs973-212_p018_l16	18	16	andrerseits ergibt die Einsetzung von ¤ für ¤ in ¤ die Formel	H:8 M:1 L:0 U:0	0.92	die 0.82	on the other hand the substitution of ¤ for ¤ in ¤ yields the formula
-Hs973-212_p018_l18	18	18	das Schlußschema liefert ¤ , und da ¤ schon abgeleitet ist, auch ¤.	H:8 M:2 L:0 U:0	0.91	abgeleitet 0.82 (or: abgeleitete 0.33); ¤. 0.82	the inference schema supplies ¤ , and since ¤ is already derived, also ¤.
+Hs973-212_p018_l18	18	18	das Schlußschema liefert ¤ , und da ¤ schon abgeleitet ist, auch ¤.	H:8 M:1 L:0 U:0	0.92	abgeleitet 0.82 (or: abgeleitete 0.33)	the inference schema supplies ¤ , and since ¤ is already derived, also ¤.
 Hs973-212_p019_l01	19	1	somit ist die	H:2 M:1 L:0 U:0	0.91	somit 0.87	thus the
 Hs973-212_p019_l02	19	2	Aufgabe eine Formel zu finden, welche ¤ und ¤ abzuleiten gestattet	H:7 M:2 L:0 U:0	0.90	und 0.76; gestattet 0.82	task of finding a formula which permits ¤ and ¤ to be derived
 Hs973-212_p019_l03	19	3	zurückgeführt auf diejenige, eine Formel zu finden, welche ¤ und ¤	H:6 M:3 L:0 U:0	0.87	diejenige, 0.68 (or: die 0.08); zu 0.72; finden, 0.82	reduced to that of finding a formula which ¤ and ¤
 Hs973-212_p019_l04	19	4	abzuleiten gestattet.	H:1 M:1 L:0 U:0	0.84	gestattet. 0.76	permits to be derived.
 Hs973-212_p019_l05	19	5	es seien ¤ Variable, die nicht in ¤ vorkommen.	H:5 M:2 L:0 U:0	0.90	Variable, 0.82 (or: Variablen 0.31); vorkommen. 0.82	let ¤ be variables which do not occur in ¤.
-Hs973-212_p019_l06	19	6	wir bilden: ¤ : „¤“	H:1 M:2 L:0 U:0	0.82	bilden: 0.82; „¤“ 0.72 (or: bzw 0.08)	we form: ¤ : „¤“
-Hs973-212_p019_l08	19	8	Einsetzung ¤ für ¤, ¤ für ¤ [ergibt:?]	H:3 M:1 L:1 U:0	0.77	¤, 0.72; ergibt: 0.32	substitution ¤ for ¤, ¤ for ¤ [yields:?]
+Hs973-212_p019_l06	19	6	wir bilden: ¤ : „¤“	H:1 M:1 L:0 U:0	0.88	bilden: 0.82	we form: ¤ : „¤“
+Hs973-212_p019_l08	19	8	Einsetzung ¤ für ¤, ¤ für ¤ [ergibt:?]	H:3 M:0 L:1 U:0	0.78	ergibt: 0.32	substitution ¤ for ¤, ¤ for ¤ [yields:?]
 Hs973-212_p019_l10	19	10	weitere Einsetzung von ¤ für ¤ : ¤ zur Abkürzung für ¤ , ergibt	H:5 M:3 L:0 U:0	0.88	weitere 0.76 (or: weiter 0.08); von 0.87; ergibt 0.76 (or: ergiebt 0.04)	further substitution of ¤ for ¤ : ¤ as abbreviation for ¤ , yields
 Hs973-212_p019_l12	19	12	sich aus ¤ durch	H:0 M:3 L:0 U:0	0.75	sich 0.72; aus 0.82; durch 0.72 (or: der 0.08)	itself from ¤ by
 Hs973-212_p019_l13	19	13	andrerseits ergibt die Einsetzung von ¤ für ¤ und von ¤ für ¤ die Formel	H:8 M:3 L:0 U:0	0.87	für 0.82; die 0.68; Formel 0.68	on the other hand the substitution of ¤ for ¤ and of ¤ for ¤ yields the formula
 Hs973-212_p019_l15	19	15	wir erhalten daher nach dem Schlußschema: ¤ .	H:5 M:1 L:0 U:0	0.91	Schlußschema: 0.82	we therefore obtain by the inference schema: ¤ .
-Hs973-212_p019_l16	19	16	hier kann nun für ¤ eingesetzt werden ¤ , und so bekommen wir ¤, d.h.	H:9 M:3 L:0 U:0	0.89	werden 0.87; ¤, 0.76; d.h. 0.68	here now for ¤ can be substituted ¤ , and so we get ¤, i.e.
+Hs973-212_p019_l16	19	16	hier kann nun für ¤ eingesetzt werden ¤ , und so bekommen wir ¤, d.h.	H:9 M:2 L:0 U:0	0.90	werden 0.87; d.h. 0.68	here now for ¤ can be substituted ¤ , and so we get ¤, i.e.
 Hs973-212_p019_l17	19	17	¤ und damit ¤	H:1 M:1 L:0 U:0	0.84	damit 0.76 (or: dabei 0.34)	¤ and thereby ¤
 Hs973-212_p019_l18	19	18	außerdem [auch:?] ¤	H:0 M:1 L:1 U:0	0.57	außerdem 0.82 (or: ausser dem 0.21); auch: 0.32 (or: jedes 0.08)	moreover [also:?] ¤
 Hs973-212_p019_l19	19	19	hieraus durch Einsetzung: ¤	H:2 M:1 L:0 U:0	0.89	Einsetzung: 0.82	from this by substitution: ¤
@@ -62,14 +62,14 @@ Hs973-212_p026_l17	26	17	leitet man zunächst ab: ¤ ,	H:2 M:2 L:0 U:0	0.86	leit
 Hs973-212_p026_l19	26	19	daraus durch Einsetzung: ¤	H:2 M:1 L:0 U:0	0.86	daraus 0.72 (or: da 0.08)	from it by substitution: ¤
 Hs973-212_p026_l26	26	26	durch Einsetzung daraus ¤ .	H:2 M:1 L:0 U:0	0.86	daraus 0.72 (or: der 0.08)	by substitution from it ¤ .
 Hs973-212_p026_l30	26	30	¤ mit Hilfe von i 4).	H:3 M:2 L:0 U:0	0.85	i 0.72; 4). 0.72	¤ with the help of i 4).
-Hs973-212_p027_l02	27	2	Ableitung von ¤ aus ¤:	H:2 M:2 L:0 U:0	0.84	aus 0.78; ¤: 0.74	derivation of ¤ from ¤:
+Hs973-212_p027_l02	27	2	Ableitung von ¤ aus ¤:	H:2 M:1 L:0 U:0	0.88	aus 0.78	derivation of ¤ from ¤:
 Hs973-212_p027_l15	27	15	Anwendung von i 3) und Schlußschema ergibt:	H:4 M:3 L:0 U:0	0.86	i 0.72 (or: II 0.08); 3) 0.82; ergibt: 0.74	application of i 3) and inference schema yields:
-Hs973-212_p027_l20	27	20	für ¤ Einsetzen ¤.	H:1 M:2 L:0 U:0	0.85	Einsetzen 0.87; ¤. 0.76	for ¤ substituting ¤.
+Hs973-212_p027_l20	27	20	für ¤ Einsetzen ¤.	H:1 M:1 L:0 U:0	0.90	Einsetzen 0.87	for ¤ substituting ¤.
 Hs973-212_p028_l05	28	5	außerdem würde die duale Beziehung zu III verloren gehen.	H:5 M:4 L:0 U:0	0.86	außerdem 0.76 (or: dem 0.08); würde 0.76 (or: über 0.08); III 0.82 (or: II 0.11); gehen. 0.76 (or: geht 0.08)	moreover the dual relation to III would be lost.
-Hs973-212_p028_l06	28	6	Beziehung von III zu dem vorher betrachteten System ¤.	H:4 M:5 L:0 U:0	0.86	III 0.82 (or: II 0.43); vorher 0.82 (or: früher 0.25); betrachteten 0.76 (or: betrachtet 0.08); System 0.87; ¤. 0.76	relation of III to the previously considered system ¤.
+Hs973-212_p028_l06	28	6	Beziehung von III zu dem vorher betrachteten System ¤.	H:4 M:4 L:0 U:0	0.87	III 0.82 (or: II 0.43); vorher 0.82 (or: früher 0.25); betrachteten 0.76 (or: betrachtet 0.08); System 0.87	relation of III to the previously considered system ¤.
 Hs973-212_p028_l07	28	7	ersetzen wir ¤ durch ¤ , so bekommen wir aus III.	H:3 M:5 L:0 U:0	0.83	ersetzen 0.76 (or: ersetzt 0.08); wir 0.76 (or: werden 0.08); wir 0.87; aus 0.72; III. 0.72	if we replace ¤ by ¤ , then we get from III.
 Hs973-212_p028_l14	28	14	¤ dazu die entsprechenden	H:2 M:1 L:0 U:0	0.84	entsprechenden 0.67 (or: entsprechend 0.08)	¤ in addition the corresponding
-Hs973-212_p028_l16	28	16	¤ drei Formeln für ¤.	H:1 M:3 L:0 U:0	0.83	drei 0.76 (or: die 0.08); für 0.82; ¤. 0.82 (or: v 0.25)	¤ three formulas for ¤.
+Hs973-212_p028_l16	28	16	¤ drei Formeln für ¤.	H:1 M:2 L:0 U:0	0.84	drei 0.76 (or: die 0.08); für 0.82	¤ three formulas for ¤.
 Hs973-212_p028_l17	28	17	¤ oder Verknüpfungen,	H:0 M:2 L:0 U:0	0.76	oder 0.76 (or: der 0.14); Verknüpfungen, 0.76 (or: Erkundungen 0.03)	¤ or connectives,
 Hs973-212_p028_l18	28	18	es ergibt sich ¤	H:3 M:0 L:0 U:0	0.93		there results ¤
 Hs973-212_p028_l19	28	19	¤ in [einem?] Kalkül!	H:1 M:1 L:1 U:0	0.74	einem 0.57 (or: einer 0.08); Kalkül! 0.72	¤ in [one?] calculus!
@@ -80,8 +80,8 @@ Hs973-212_p029_l07	29	7	¤ von 0 bis 1 einschließlich der Grenzen.	H:5 M:2 L:0 
 Hs973-212_p029_l19	29	19	dagegen setze man ¤ , so ergibt sich:	H:4 M:2 L:0 U:0	0.87	setze 0.76 (or: Sätze 0.08); sich: 0.74	on the other hand let one set ¤ , then there results:
 Hs973-212_p029_l23	29	23	entweder hat ¤	H:1 M:1 L:0 U:0	0.83	hat 0.72	either has ¤
 Hs973-212_p029_l24	29	24	den Wert ¤	H:2 M:0 L:0 U:0	0.93		the value ¤
-Hs973-212_p029_l25	29	25	oder den Wert 0, oder es ist ¤, und der Ausdruck hat den Wert	H:12 M:2 L:0 U:0	0.92	0, 0.82; ¤, 0.82	or the value 0, or it is ¤, and the expression has the value
-Hs973-212_p029_l26	29	26	¤. dann aber ergibt der gesamte Ausdruck 0, da ¤.)	H:6 M:4 L:0 U:0	0.87	¤. 0.82; 0, 0.72; da 0.82 (or: das 0.25, - 0.04); ¤.) 0.72	¤. but then the whole expression yields 0, since ¤.)
+Hs973-212_p029_l25	29	25	oder den Wert 0, oder es ist ¤, und der Ausdruck hat den Wert	H:12 M:1 L:0 U:0	0.92	0, 0.82	or the value 0, or it is ¤, and the expression has the value
+Hs973-212_p029_l26	29	26	¤. dann aber ergibt der gesamte Ausdruck 0, da ¤.)	H:6 M:2 L:0 U:0	0.89	0, 0.72; da 0.82 (or: das 0.25, - 0.04)	¤. but then the whole expression yields 0, since ¤.)
 Hs973-212_p033_l21	33	21	wird erhalten durch den Schluss ¤	H:2 M:3 L:0 U:0	0.87	wird 0.76 (or: wir 0.14); durch 0.87; den 0.87	is obtained by the inference ¤
 Hs973-212_p034_l06	34	6	statt dessen:	H:1 M:1 L:0 U:0	0.83	dessen: 0.72	instead of this:
 Hs973-212_p034_l29	34	29	ebenso ergibt sich ¤	H:3 M:0 L:0 U:0	0.93		likewise there results ¤
@@ -134,10 +134,10 @@ Hs973-212_p047_l19	47	19	¤ [überall?] Ersetzung ¤	H:0 M:1 L:1 U:0	0.68	übera
 Hs973-212_p047_l20	47	20	¤ [ist?] erfüllt, wenn ¤ stets erfüllt [ist?] ¤	H:1 M:3 L:2 U:0	0.72	ist 0.58; erfüllt, 0.82; stets 0.68; erfüllt 0.74; ist 0.58	¤ [is?] satisfied if ¤ always satisfied [is?] ¤
 Hs973-212_p047_l23	47	23	¤ liefern zwar Ergebnisse, aber nicht von der gewünschten Formel.	H:5 M:4 L:0 U:0	0.84	zwar 0.76 (or: zur 0.08); Ergebnisse, 0.68; gewünschten 0.76 (or: gesetzt 0.08); Formel. 0.67 (or: Formeln 0.08)	¤ do supply results, but not of the desired formula.
 Hs973-212_p048_l04	48	4	und drei, die daraus durch Vertauschung von ¤ mit ¤ entstehen.	H:5 M:4 L:0 U:0	0.87	daraus 0.76 (or: der 0.08); Vertauschung 0.76 (or: Bezug 0.08); mit 0.82 (or: entstehen 0.07); entstehen. 0.82	and three which arise from them by interchange of ¤ with ¤.
-Hs973-212_p048_l05	48	5	der zweite und dritte Fall unterscheiden sich nur durch Vertauschung von ¤ [mit?] [¤.?] so	H:9 M:3 L:2 U:0	0.81	dritte 0.76 (or: die 0.08); Fall 0.82 (or: Fälle 0.21); Vertauschung 0.76 (or: verzug 0.08); mit 0.32; ¤. 0.32	the second and third case differ only by interchange of ¤ [with?] [¤.?] so
+Hs973-212_p048_l05	48	5	der zweite und dritte Fall unterscheiden sich nur durch Vertauschung von ¤ [mit?] [¤.?] so	H:9 M:3 L:1 U:0	0.85	dritte 0.76 (or: die 0.08); Fall 0.82 (or: Fälle 0.21); Vertauschung 0.76 (or: verzug 0.08); mit 0.32	the second and third case differ only by interchange of ¤ [with?] [¤.?] so
 Hs973-212_p048_l06	48	6	bleiben allein als wesentliche zusammenstellungen,	H:3 M:2 L:0 U:0	0.85	wesentliche 0.67 (or: wesentlich 0.29, wesentlich zusammensetzung 0.03); zusammenstellungen, 0.76 (or: Zusammensetzung 0.08)	there remain alone as essential combinations,
-Hs973-212_p048_l10	48	10	setzen wir in der ersten ¤ für ¤, ¤ für ¤ , so bekommen wir	H:6 M:5 L:0 U:0	0.87	in 0.76; der 0.87; ersten 0.76 (or: erst 0.08); ¤, 0.72; für 0.82	if we set in the first ¤ for ¤, ¤ for ¤ , then we get
-Hs973-212_p048_l11	48	11	¤ setzen wir in der zweiten ¤ für ¤ und ¤ für ¤, so	H:5 M:5 L:0 U:0	0.85	in 0.72; für 0.76; und 0.87; für 0.76; ¤, 0.76	¤ if we set in the second ¤ for ¤ and ¤ for ¤, so
+Hs973-212_p048_l10	48	10	setzen wir in der ersten ¤ für ¤, ¤ für ¤ , so bekommen wir	H:6 M:4 L:0 U:0	0.88	in 0.76; der 0.87; ersten 0.76 (or: erst 0.08); für 0.82	if we set in the first ¤ for ¤, ¤ for ¤ , then we get
+Hs973-212_p048_l11	48	11	¤ setzen wir in der zweiten ¤ für ¤ und ¤ für ¤, so	H:5 M:4 L:0 U:0	0.86	in 0.72; für 0.76; und 0.87; für 0.76	¤ if we set in the second ¤ for ¤ and ¤ for ¤, so
 Hs973-212_p048_l12	48	12	¤ ergibt sich:	H:1 M:1 L:0 U:0	0.83	sich: 0.72	¤ there results:
 Hs973-212_p048_l14	48	14	¤ Formalisierung: ¤	H:0 M:1 L:0 U:0	0.67	Formalisierung: 0.67	¤ formalization: ¤
 Hs973-212_p048_l22	48	22	ersetzt werden; ferner hatten wir ja eine beliebige Zuordnung von ¤ und ¤ zu ¤	H:7 M:5 L:0 U:0	0.88	ersetzt 0.87; werden; 0.87; ja 0.67 (or: je 0.08); und 0.82; zu 0.82	be replaced; further we had after all an arbitrary assignment of ¤ and ¤ to ¤
@@ -159,10 +159,10 @@ Hs973-212_p049_l28	49	28	¤ ferner kann ¤ mit ¤ vertauscht werden: ¤	H:2 M:3 
 Hs973-212_p050_l06	50	6	erste Schlussweise: ¤ dies gibt: ¤	H:2 M:2 L:0 U:0	0.81	dies 0.68 (or: auf 0.08); gibt: 0.72 (or: dies 0.08)	first mode of inference: ¤ this gives: ¤
 Hs973-212_p050_l08	50	8	hier kann nichts mehr vertauscht [werden!?] wir haben: ¤	H:5 M:2 L:1 U:0	0.80	nichts 0.68 (or: auch 0.08); vertauscht 0.72 (or: ersetzt 0.08); werden! 0.32	here nothing more can [be!?] interchanged we have: ¤
 Hs973-212_p050_l09	50	9	zweite Schlussweise ¤	H:0 M:2 L:0 U:0	0.79	zweite 0.76 (or: zweiten 0.08); Schlussweise 0.82	second mode of inference ¤
-Hs973-212_p050_l12	50	12	oder durch Vertauschung von ¤ und ¤: ¤	H:4 M:2 L:0 U:0	0.86	und 0.72; ¤: 0.72	or by interchange of ¤ and ¤: ¤
+Hs973-212_p050_l12	50	12	oder durch Vertauschung von ¤ und ¤: ¤	H:4 M:1 L:0 U:0	0.89	und 0.72	or by interchange of ¤ and ¤: ¤
 Hs973-212_p050_l15	50	15	( ¤ [dürfen?] hier nicht durch ihre Negation ersetzt werden, weil jedes einmal [vorne?] steht.)	H:8 M:3 L:2 U:0	0.84	dürfen 0.58; ihre 0.68 (or: in 0.08); ersetzt 0.76 (or: Ersetzung 0.08); vorne 0.58 (or: voran 0.08); steht.) 0.82	( ¤ [may?] here not be replaced by their negation, because each once stands [in front?].)
 Hs973-212_p050_l16	50	16	wir bekommen auf diese Weise noch die beiden Möglichkeiten ¤ .	H:6 M:3 L:0 U:0	0.89	bekommen 0.82; beiden 0.87 (or: beide 0.03); Möglichkeiten 0.76	we get in this way also the two possibilities ¤ .
-Hs973-212_p050_l22	50	22	¤ liefert zunächst ¤, daraus ergibt sich ¤ und	H:4 M:3 L:0 U:0	0.86	liefert 0.76 (or: liefern 0.31); ¤, 0.82 (or: das 0.04); daraus 0.72 (or: da 0.08)	¤ supplies first ¤, from it there results ¤ and
+Hs973-212_p050_l22	50	22	¤ liefert zunächst ¤, daraus ergibt sich ¤ und	H:4 M:2 L:0 U:0	0.87	liefert 0.76 (or: liefern 0.31); daraus 0.72 (or: da 0.08)	¤ supplies first ¤, from it there results ¤ and
 Hs973-212_p050_l23	50	23	damit auch ¤ , so bekommt man ¤	H:2 M:3 L:0 U:0	0.90	so 0.87; bekommt 0.87; man 0.87	thereby also ¤ , thus one gets ¤
 Hs973-212_p050_l24	50	24	¤ „bamalip“.	H:0 M:1 L:0 U:0	0.82	„bamalip“. 0.82	¤ „bamalip“.
 Hs973-212_p050_l25	50	25	Brentano:	H:0 M:1 L:0 U:0	0.72	Brentano: 0.72	Brentano:
@@ -264,7 +264,7 @@ Hs973-212_p070_l20	70	20	sich hier verallgemeinern. „Überführbarkeit“	H:2 
 Hs973-212_p071_l05	71	5	als Bestandteil im	H:1 M:2 L:0 U:0	0.86	als 0.82; im 0.82	as constituent in the
 Hs973-212_p071_l06	71	6	kommt ¤ an einer Sinne des Aussagenkalküls	H:2 M:4 L:0 U:0	0.81	an 0.72; einer 0.72 (or: nur 0.08); Sinne 0.72 (or: so 0.08); Aussagenkalküls 0.82	¤ occurs at one sense of the propositional calculus
 Hs973-212_p071_l07	71	7	oder mehreren stellen in ¤ vor, und entsteht	H:4 M:3 L:0 U:0	0.84	mehreren 0.72; stellen 0.72; in 0.72	or several places in ¤, and arises
-Hs973-212_p071_l08	71	8	¤ aus ¤, indem überall ¤ durch ¤ ersetzt wird, so ist ¤ in ¤ überführbar.	H:6 M:5 L:0 U:0	0.86	¤, 0.87; indem 0.76 (or: dem 0.08); wird, 0.76 (or: werden 0.08); in 0.76; überführbar. 0.76 (or: führbar 0.08)	¤ from ¤ by replacing ¤ everywhere by ¤ , then ¤ is convertible into ¤.
+Hs973-212_p071_l08	71	8	¤ aus ¤, indem überall ¤ durch ¤ ersetzt wird, so ist ¤ in ¤ überführbar.	H:6 M:4 L:0 U:0	0.86	indem 0.76 (or: dem 0.08); wird, 0.76 (or: werden 0.08); in 0.76; überführbar. 0.76 (or: führbar 0.08)	¤ from ¤ by replacing ¤ everywhere by ¤ , then ¤ is convertible into ¤.
 Hs973-212_p071_l09	71	9	nämlich ¤ ist überführbar in ¤	H:0 M:4 L:0 U:0	0.75	nämlich 0.82; ist 0.68; überführbar 0.68; in 0.82	namely ¤ is convertible into ¤
 Hs973-212_p071_l12	71	12	in	H:0 M:1 L:0 U:0	0.78	in 0.78	in
 Hs973-212_p071_l13	71	13	¤ überführbar in ¤ , so auch	H:3 M:1 L:0 U:0	0.90	in 0.82	¤ convertible into ¤ , then also
@@ -304,7 +304,7 @@ Hs973-212_p075_l20	75	20	(nämlich ¤	H:0 M:1 L:0 U:0	0.72	(nämlich 0.72	(namel
 Hs973-212_p076_l08	76	8	zu ¤	H:0 M:1 L:0 U:0	0.87	zu 0.87	to ¤
 Hs973-212_p076_l10	76	10	ebenso Äquivalenz. Beispiel:	H:1 M:2 L:0 U:0	0.85	ebenso 0.87; Äquivalenz. 0.76	likewise equivalence. example:
 Hs973-212_p076_l11	76	11	für die	H:0 M:2 L:0 U:0	0.77	für 0.72; die 0.82 (or: sie 0.07, es 0.05)	for the
-Hs973-212_p076_l12	76	12	¤, ebenso für ¤ .	H:1 M:2 L:0 U:0	0.85	¤, 0.76; ebenso 0.87	¤, likewise for ¤ .
+Hs973-212_p076_l12	76	12	¤, ebenso für ¤ .	H:1 M:1 L:0 U:0	0.90	ebenso 0.87	¤, likewise for ¤ .
 Hs973-212_p076_l16	76	16	¤ überführbar in ¤	H:0 M:2 L:0 U:0	0.79	überführbar 0.76; in 0.82	¤ convertible into ¤
 Hs973-212_p076_l17	76	17	ebenso Seinszeichen.	H:1 M:1 L:0 U:0	0.80	Seinszeichen. 0.67	likewise existential quantifier.
 Hs973-212_p076_l18	76	18	für das	H:0 M:2 L:0 U:0	0.72	für 0.72; das 0.72 (or: beide 0.08)	for the
@@ -335,7 +335,7 @@ Hs973-212_p079_l08	79	8	zu ¤	H:0 M:1 L:0 U:0	0.87	zu 0.87	to ¤
 Hs973-212_p079_l10	79	10	Implikation oder einer Äquivalenz.	H:1 M:3 L:0 U:0	0.85	oder 0.82 (or: der 0.07); einer 0.82 (or: eine 0.12); Äquivalenz. 0.82	implication or an equivalence.
 Hs973-212_p079_l11	79	11	Folgerung: Überführbarkeit von Umformungen hinter all und Seinszeichen.	H:6 M:2 L:0 U:0	0.87	Folgerung: 0.72; Seinszeichen. 0.67 (or: Einszeichen 0.05)	consequence: convertibility of transformations behind universal and existential quantifiers.
 Hs973-212_p079_l15	79	15	(„Überführbarkeit“) „ von Seinszeichen auf disjunktionsglieder	H:1 M:4 L:0 U:0	0.76	(„Überführbarkeit“) 0.72 (or: für 0.08); Seinszeichen 0.72; auf 0.72; disjunktionsglieder 0.72 (or: disjunktionsgliedern 0.08)	(„convertibility“) „ of existential quantifiers to disjunction members
-Hs973-212_p080_l04	80	4	„¤ “ durch ¤	H:0 M:2 L:0 U:0	0.85	„¤ 0.82; durch 0.87	„¤ “ by ¤
+Hs973-212_p080_l04	80	4	„¤ “ durch ¤	H:0 M:1 L:0 U:0	0.87	durch 0.87	„¤ “ by ¤
 Hs973-212_p080_l05	80	5	definiert	H:0 M:1 L:0 U:0	0.67	definiert 0.67 (or: die 0.15, definieren 0.09, detiniren 0.05)	defines
 Hs973-212_p080_l07	80	7	¤ assoziatives Gesetzes	H:0 M:2 L:0 U:0	0.69	assoziatives 0.72 (or: assoziativ 0.08); Gesetzes 0.67	¤ associative law
 Hs973-212_p080_l08	80	8	¤ kommutatives Gesetz	H:0 M:2 L:0 U:0	0.74	kommutatives 0.72 (or: kommutativ 0.08); Gesetz 0.76 (or: gesetzt 0.15, Gesetze 0.07)	¤ commutative law
@@ -431,8 +431,8 @@ Hs973-212_p099_l05	99	5	wenn diese beiden Dinge mit 1 übereinstimmen, so wäre 
 Hs973-212_p099_l07	99	7	für den einzähligen Bereich erfüllbar, gegen die Annahme.	H:3 M:5 L:0 U:0	0.84	für 0.72 (or: auf 0.08); den 0.82 (or: die 0.06); einzähligen 0.76 (or: einzählige 0.08); erfüllbar, 0.82; Annahme. 0.82	be satisfiable for the one-numerical domain, against the assumption.
 Hs973-212_p099_l08	99	8	ist ¤ , so bezeichnen wir es mit ¤	H:5 M:1 L:0 U:0	0.92	mit 0.87	if ¤ , then we denote it by ¤
 Hs973-212_p099_l09	99	9	ist ¤ und ¤ , so bezeichnen wir es mit der kleinsten	H:8 M:1 L:0 U:0	0.91	kleinsten 0.76 (or: kleinste 0.08)	if ¤ and ¤ , then we denote it by the smallest
-Hs973-212_p099_l10	99	10	noch nicht zur Benennung gebrauchten Zahl, also mit ¤ oder mit ¤.	H:6 M:5 L:0 U:0	0.87	noch 0.76 (or: doch 0.08); zur 0.72 (or: dieser 0.08); also 0.82 (or: sowohl 0.19, so 0.15, so so 0.04); mit 0.82; ¤. 0.82	number not yet used for naming, thus by ¤ or by ¤.
-Hs973-212_p099_l11	99	11	nehmen wir an ¤ sei ¤ , ¤ sei ¤.	H:4 M:2 L:0 U:0	0.89	an 0.82; ¤. 0.82 (or: hat 0.14, 3 0.05)	let us assume ¤ be ¤ , ¤ be ¤.
+Hs973-212_p099_l10	99	10	noch nicht zur Benennung gebrauchten Zahl, also mit ¤ oder mit ¤.	H:6 M:4 L:0 U:0	0.87	noch 0.76 (or: doch 0.08); zur 0.72 (or: dieser 0.08); also 0.82 (or: sowohl 0.19, so 0.15, so so 0.04); mit 0.82	number not yet used for naming, thus by ¤ or by ¤.
+Hs973-212_p099_l11	99	11	nehmen wir an ¤ sei ¤ , ¤ sei ¤.	H:4 M:1 L:0 U:0	0.91	an 0.82	let us assume ¤ be ¤ , ¤ be ¤.
 Hs973-212_p099_l12	99	12	dann betrachten wir die zugeordneten Paare, die zu den tripeln von	H:7 M:4 L:0 U:0	0.89	dann 0.82 (or: denn 0.49); zugeordneten 0.82 (or: zugeordnete 0.21); Paare, 0.82 (or: Paaren 0.03); tripeln 0.76 (or: trivialen 0.08)	then we consider the assigned pairs which to the triples from
 Hs973-212_p099_l13	99	13	1 1 2 bis 3 3 3 gehören.	H:4 M:4 L:0 U:0	0.88	3 0.82 (or: 33 0.08); 3 0.82 (or: 33 0.07, gehören 0.05, 2 0.03); 3 0.82 (or: gehören 0.11); gehören. 0.82	1 1 2 to 3 3 3 belong.
 Hs973-212_p099_l14	99	14	jedes neu auftretende Ding numerieren wir mit der kleinsten jeweils	H:6 M:4 L:0 U:0	0.85	jedes 0.76 (or: jeder 0.08); Ding 0.67 (or: an 0.08); numerieren 0.67 (or: Verfahren 0.08); kleinsten 0.82 (or: kleinste 0.40, Kunst 0.02)	each newly appearing thing we number with the smallest at the time
@@ -469,7 +469,7 @@ Hs973-212_p103_l06	103	6	allgemeingültige Formel im Prädikatenkalkül ableitba
 Hs973-212_p103_l09	103	9	Element Beziehung ¤ .	H:1 M:1 L:0 U:0	0.85	Element 0.76 (or: Elemente 0.08)	element relation ¤ .
 Hs973-212_p103_l11	103	11	Prädikate, zB ¤ .	H:1 M:1 L:0 U:0	0.84	Prädikate, 0.76	predicates, e.g. ¤ .
 Hs973-212_p103_l14	103	14	0-menge, Hinzunahme eines Elements zu einer Menge.	H:4 M:3 L:0 U:0	0.86	0-menge, 0.72 (or: Dinge 0.08); Elements 0.76 (or: Elementes 0.08); Menge. 0.82	0-set, adjunction of an element to a set.
-Hs973-212_p103_l15	103	15	Menge ¤ „¤“.	H:1 M:1 L:0 U:0	0.83	„¤“. 0.72	set ¤ „¤“.
+Hs973-212_p103_l15	103	15	Menge ¤ „¤“.	H:1 M:0 L:0 U:0	0.93		set ¤ „¤“.
 Hs973-212_p103_l16	103	16	höhere Prozesse: Menge aller Teilmengen	H:3 M:2 L:0 U:0	0.87	höhere 0.76 (or: Höhen 0.39, höher 0.03); Prozesse: 0.82	higher processes: set of all subsets
 Hs973-212_p103_l17	103	17	Vereinigungsmenge.	H:0 M:1 L:0 U:0	0.76	Vereinigungsmenge. 0.76 (or: Menge 0.08)	union set.
 Hs973-212_p103_l18	103	18	Aussonderungsaxiom.	H:0 M:1 L:0 U:0	0.76	Aussonderungsaxiom. 0.76	axiom of separation.
@@ -479,24 +479,24 @@ Hs973-212_p104_l03	104	3	¤ so dass man erhält:	H:0 M:4 L:0 U:0	0.81	so 0.76; d
 Hs973-212_p104_l04	104	4	und die Formel [benutzen:?] ¤	H:3 M:0 L:1 U:0	0.84	benutzen: 0.57 (or: und 0.08)	and the formula [use:?] ¤
 Hs973-212_p104_l14	104	14	¤ Durchschnitt aller Mengen von dieser Eigenschaft.	H:3 M:3 L:0 U:0	0.84	Durchschnitt 0.82; dieser 0.74; Eigenschaft. 0.67	¤ intersection of all sets of this property.
 Hs973-212_p104_l15	104	15	eine Menge heißt „endliche Zahl“, wenn sie zu diesem Durchschnitt gehört. ¤ .	H:5 M:6 L:0 U:0	0.84	„endliche 0.72; Zahl“, 0.72 (or: erzählt 0.08); zu 0.87; diesem 0.76 (or: die 0.08); Durchschnitt 0.74; gehört. 0.76 (or: hin 0.08)	a set is called „finite number“ if it belongs to this intersection. ¤ .
-Hs973-212_p104_l16	104	16	„nächstfolgende von ¤ : „¤“ .	H:1 M:2 L:0 U:0	0.82	„nächstfolgende 0.82 (or: nächstfolgenden 0.23); „¤“ 0.72	„next following of ¤ : „¤“ .
+Hs973-212_p104_l16	104	16	„nächstfolgende von ¤ : „¤“ .	H:1 M:1 L:0 U:0	0.88	„nächstfolgende 0.82 (or: nächstfolgenden 0.23)	„next following of ¤ : „¤“ .
 Hs973-212_p105_l01	105	1	erste Folgerungen:	H:0 M:2 L:0 U:0	0.79	erste 0.76 (or: ersten 0.08); Folgerungen: 0.82 (or: Folgerung 0.28)	first consequences:
 Hs973-212_p105_l03	105	3	jede Zahl ist von der „nächstfolgenden“ verschieden.	H:5 M:2 L:0 U:0	0.88	„nächstfolgenden“ 0.72; verschieden. 0.76 (or: verschiedene 0.08)	every number is different from the „next following“.
-Hs973-212_p105_l05	105	5	jede Zahl hat einen „Vorgänger“. „¤“ tritt neben „¤“ und „¤“	H:5 M:6 L:0 U:0	0.82	„Vorgänger“. 0.76 (or: eine 0.08); „¤“ 0.68; tritt 0.82; neben 0.68; „¤“ 0.68 (or: aber 0.08); „¤“ 0.74	every number has a „predecessor“. „¤“ appears beside „¤“ and „¤“
+Hs973-212_p105_l05	105	5	jede Zahl hat einen „Vorgänger“. „¤“ tritt neben „¤“ und „¤“	H:5 M:3 L:0 U:0	0.86	„Vorgänger“. 0.76 (or: eine 0.08); tritt 0.82; neben 0.68	every number has a „predecessor“. „¤“ appears beside „¤“ and „¤“
 Hs973-212_p105_l06	105	6	Funktionsbegriff. Paar. ¤	H:0 M:2 L:0 U:0	0.77	Funktionsbegriff. 0.82; Paar. 0.72	concept of function. pair. ¤
 Hs973-212_p105_l08	105	8	¤ und ¤ bilden in dieser Reihenfolge das Paar ¤ .	H:5 M:2 L:0 U:0	0.89	bilden 0.76 (or: bilde 0.08); das 0.82	¤ and ¤ form in this order the pair ¤ .
 Hs973-212_p105_l15	105	15	das hat: „es gibt die Menge der aus den Elementen von ¤ gebildeten Paare.“	H:7 M:6 L:0 U:0	0.84	hat: 0.82; den 0.72; Elementen 0.72; von 0.72; gebildeten 0.74 (or: gebildete 0.08); Paare.“ 0.72	that has: „there is the set of the pairs formed from the elements of ¤.“
-Hs973-212_p105_l16	105	16	was heißt: „¤ ist eine Funktion , die in einer Menge definiert ist“?	H:7 M:5 L:0 U:0	0.87	heißt: 0.82; „¤ 0.82; Menge 0.76 (or: Dinge 0.08); definiert 0.82 (or: define 0.27, define ist 0.02); ist“? 0.72	what does it mean: „¤ is a function which is defined in a set“?
+Hs973-212_p105_l16	105	16	was heißt: „¤ ist eine Funktion , die in einer Menge definiert ist“?	H:7 M:4 L:0 U:0	0.88	heißt: 0.82; Menge 0.76 (or: Dinge 0.08); definiert 0.82 (or: define 0.27, define ist 0.02); ist“? 0.72	what does it mean: „¤ is a function which is defined in a set“?
 Hs973-212_p106_l04	106	4	was heißt „der Wert von ¤ für ¤ ist ¤ “	H:4 M:3 L:0 U:0	0.88	heißt 0.82; „der 0.76 (or: den 0.17); Wert 0.87	what does „the value of ¤ for ¤ is ¤ “ mean
 Hs973-212_p106_l05	106	5	(Schreibweise ¤	H:0 M:1 L:0 U:0	0.82	(Schreibweise 0.82	(notation ¤
 Hs973-212_p106_l06	106	6	oder auch ¤	H:1 M:1 L:0 U:0	0.90	auch 0.87	or also ¤
-Hs973-212_p106_l07	106	7	Sätze: wenn ¤ eine Aussage ist, die bei festem ¤,	H:5 M:4 L:0 U:0	0.87	Sätze: 0.67 (or: Satz 0.04); wenn 0.82; festem 0.87; ¤, 0.82	theorems: if ¤ is a proposition which for fixed ¤,
+Hs973-212_p106_l07	106	7	Sätze: wenn ¤ eine Aussage ist, die bei festem ¤,	H:5 M:3 L:0 U:0	0.88	Sätze: 0.67 (or: Satz 0.04); wenn 0.82; festem 0.87	theorems: if ¤ is a proposition which for fixed ¤,
 Hs973-212_p106_l08	106	8	die Zahlen sind, für eine und nur eine Zahl ¤ erfüllt ist und wenn ¤	H:11 M:2 L:0 U:0	0.91	ist 0.82; wenn 0.74	which are numbers, is satisfied for one and only one number ¤ and if ¤
 Hs973-212_p106_l09	106	9	¤ eine Zahl ist, so gibt es eine Funktion, die im Bereich der Zahlen bis ¤ definiert ist,	H:12 M:4 L:0 U:0	0.88	Zahlen 0.74 (or: Zahl 0.08); bis 0.72; definiert 0.72; ist, 0.72 (or: von 0.08)	¤ is a number, then there is a function which is defined in the domain of numbers up to ¤,
-Hs973-212_p106_l10	106	10	die für ¤ den Wert ¤ hat und für alle ¤, wo noch ¤ zum	H:7 M:5 L:0 U:0	0.88	den 0.82 (or: ein 0.03); hat 0.82; ¤, 0.82; wo 0.87; zum 0.76 (or: zu 0.05)	which for ¤ has the value ¤ and for all ¤, where still ¤ belongs to the
+Hs973-212_p106_l10	106	10	die für ¤ den Wert ¤ hat und für alle ¤, wo noch ¤ zum	H:7 M:4 L:0 U:0	0.89	den 0.82 (or: ein 0.03); hat 0.82; wo 0.87; zum 0.76 (or: zu 0.05)	which for ¤ has the value ¤ and for all ¤, where still ¤ belongs to the
 Hs973-212_p106_l11	106	11	Definitionsbereich gehört, die Bedingung erfüllt, dass für die zu ¤ und ¤ die	H:8 M:3 L:0 U:0	0.87	gehört, 0.76 (or: gehören 0.08); erfüllt, 0.72 (or: erfüllbar 0.08); zu 0.68	domain of definition, satisfies the condition that for the to ¤ and ¤ the
 Hs973-212_p106_l12	106	12	zugehörigen Funktionswerte ¤ in der Beziehung [stehen:?] ¤ .	H:1 M:4 L:1 U:0	0.78	zugehörigen 0.76 (or: gehörigen 0.08); Funktionswerte 0.76 (or: Funktionswert 0.08); in 0.82 (or: die 0.02); der 0.82 (or: die 0.03); stehen: 0.57 (or: steht 0.08)	associated function values ¤ [stand:?] in the relation ¤ .
-Hs973-212_p106_l15	106	15	Definition von „Zahl bis ¤“: „¤ gehört als Element zu	H:3 M:7 L:0 U:0	0.80	„Zahl 0.82; ¤“: 0.72; „¤ 0.72; gehört 0.82; als 0.72; Element 0.72; zu 0.72 (or: in 0.08)	definition of „number up to ¤“: „¤ belongs as element to
+Hs973-212_p106_l15	106	15	Definition von „Zahl bis ¤“: „¤ gehört als Element zu	H:3 M:5 L:0 U:0	0.82	„Zahl 0.82; gehört 0.82; als 0.72; Element 0.72; zu 0.72 (or: in 0.08)	definition of „number up to ¤“: „¤ belongs as element to
 Hs973-212_p106_l16	106	16	dem Durchschnitt derjenigen Mengen, welche	H:3 M:2 L:0 U:0	0.88	Durchschnitt 0.82 (or: Durchschnitte 0.31); Mengen, 0.76 (or: Menge 0.08)	the intersection of those sets which
 Hs973-212_p106_l17	106	17	¤ und zugleich mit ¤ jedes Element von ¤ enthalten“	H:6 M:1 L:0 U:0	0.92	enthalten“ 0.82	¤ and together with ¤ contain every element of ¤“
 Hs973-212_p107_l04	107	4	dann ist ¤ dasjenige Ding, welches als zweites Element zusammen mit ¤	H:7 M:3 L:0 U:0	0.89	dasjenige 0.76 (or: der 0.08); Ding, 0.76 (or: Dinge 0.08); Element 0.82 (or: Elemente 0.43)	then ¤ is that thing which as second element together with ¤
@@ -508,7 +508,7 @@ Hs973-212_p107_l11	107	11	Beziehung „kleiner“ für Zahlen:	H:1 M:3 L:0 U:0	0
 Hs973-212_p107_l12	107	12	¤ . Abkürzung für ¤ kommt unter den Zahlen von	H:4 M:3 L:0 U:0	0.83	Abkürzung 0.76 (or: nun 0.08); den 0.68; Zahlen 0.68 (or: Zahl 0.08)	¤ . abbreviation for ¤ occurs among the numbers from
 Hs973-212_p107_l13	107	13	¤ bis ¤ vor . ¤	H:0 M:2 L:0 U:0	0.77	bis 0.72; vor 0.82	¤ to ¤ . ¤
 Hs973-212_p107_l14	107	14	Eigenschaft.	H:0 M:1 L:0 U:0	0.67	Eigenschaft. 0.67 (or: Eigenschaften 0.24)	property.
-Hs973-212_p107_l15	107	15	Brüche. geordnete Paare von Zahlen ¤.	H:4 M:2 L:0 U:0	0.88	Brüche. 0.76 (or: Bereiche 0.08); ¤. 0.82	fractions. ordered pairs of numbers ¤.
+Hs973-212_p107_l15	107	15	Brüche. geordnete Paare von Zahlen ¤.	H:4 M:1 L:0 U:0	0.90	Brüche. 0.76 (or: Bereiche 0.08)	fractions. ordered pairs of numbers ¤.
 Hs973-212_p107_l16	107	16	Beziehung kleiner für Brüche. ¤	H:3 M:1 L:0 U:0	0.89	Brüche. 0.76 (or: Bereiche 0.08)	relation smaller for fractions. ¤
 Hs973-212_p107_l17	107	17	Abkürzung für ¤	H:2 M:0 L:0 U:0	0.93		abbreviation for ¤
 Hs973-212_p107_l18	107	18	Gleichwertigkeit von Brüchen: ¤ usw.	H:1 M:3 L:0 U:0	0.79	Gleichwertigkeit 0.67 (or: gleichwertig 0.08); Brüchen: 0.72; usw. 0.82	equivalence of fractions: ¤ etc.
@@ -516,13 +516,13 @@ Hs973-212_p107_l19	107	19	nun Dedekindscher Schnitt. Menge von Brüchen mit vier
 Hs973-212_p107_l21	107	21	(Verweis auf das nächstens erscheinende Buch von Landau.)	H:4 M:4 L:0 U:0	0.86	(Verweis 0.82; erscheinende 0.76 (or: erscheinenden 0.08); Buch 0.82 (or: auch 0.16); Landau.) 0.76 (or: enden 0.08)	(reference to the soon appearing book of Landau.)
 Hs973-212_p108_l15	108	15	von den Mengen sind zu unter	H:4 M:2 L:0 U:0	0.89	zu 0.76; unter 0.87	from the sets are to be dis
 Hs973-212_p108_l16	108	16	scheiden die „mengen- Dinge“; diese sind ¤- Dinge	H:4 M:4 L:0 U:0	0.86	scheiden 0.76 (or: schneiden 0.08); „mengen- 0.72 (or: eine 0.08); Dinge“; 0.82; ¤- 0.82 (or: - 0.40)	tinguished the „set- things“; these are ¤- things
-Hs973-212_p108_l24	108	24	existenzaxiome: 1) ¤ : „¤“.	H:1 M:2 L:0 U:0	0.80	existenzaxiome: 0.76 (or: Axiome 0.08); „¤“. 0.72	existence axioms: 1) ¤ : „¤“.
-Hs973-212_p108_l26	108	26	2) Hinzunahme eines Dinges „¤“.	H:3 M:2 L:0 U:0	0.87	2) 0.82; „¤“. 0.72	2) adjunction of a thing „¤“.
+Hs973-212_p108_l24	108	24	existenzaxiome: 1) ¤ : „¤“.	H:1 M:1 L:0 U:0	0.85	existenzaxiome: 0.76 (or: Axiome 0.08)	existence axioms: 1) ¤ : „¤“.
+Hs973-212_p108_l26	108	26	2) Hinzunahme eines Dinges „¤“.	H:3 M:1 L:0 U:0	0.90	2) 0.82	2) adjunction of a thing „¤“.
 Hs973-212_p109_l02	109	2	3) ¤ 4) ¤ (Menge der Teilmengen, Vereinigungsmenge	H:5 M:1 L:0 U:0	0.90	(Menge 0.72 (or: Dinge 0.08)	3) ¤ 4) ¤ (set of the subsets, union set
 Hs973-212_p109_l03	109	3	als mengen- Dinge.) (Folgerung aus 2): Existenz von ¤ .)	H:4 M:4 L:0 U:0	0.88	mengen- 0.82 (or: mengen - 0.07, Mengen 0.06); Dinge.) 0.82; (Folgerung 0.87; 2): 0.82	as set- things.) (consequence from 2): existence of ¤ .)
 Hs973-212_p109_l06	109	6	„Unendlichkeitsaxiom“.	H:0 M:1 L:0 U:0	0.72	„Unendlichkeitsaxiom“. 0.72 (or: Axiome 0.08)	„axiom of infinity“.
-Hs973-212_p109_l10	109	10	„¤ ist das Paar, welches ¤ als erstes, ¤ als zweites Element hat “.	H:6 M:5 L:0 U:0	0.85	„¤ 0.82 (or: es 0.07); erstes, 0.68; zweites 0.76 (or: zwei 0.08); Element 0.76 (or: Elemente 0.08); hat 0.76 (or: haben 0.08)	„¤ is the pair which has ¤ as first, ¤ as second element “.
-Hs973-212_p109_l21	109	21	Identität „¤“ für ¤ und ¤- Dinge. ¤	H:3 M:3 L:0 U:0	0.86	Identität 0.76; „¤“ 0.76; Dinge. 0.82	identity „¤“ for ¤ and ¤- things. ¤
+Hs973-212_p109_l10	109	10	„¤ ist das Paar, welches ¤ als erstes, ¤ als zweites Element hat “.	H:6 M:4 L:0 U:0	0.85	erstes, 0.68; zweites 0.76 (or: zwei 0.08); Element 0.76 (or: Elemente 0.08); hat 0.76 (or: haben 0.08)	„¤ is the pair which has ¤ as first, ¤ as second element “.
+Hs973-212_p109_l21	109	21	Identität „¤“ für ¤ und ¤- Dinge. ¤	H:3 M:2 L:0 U:0	0.87	Identität 0.76; Dinge. 0.82	identity „¤“ for ¤ and ¤- things. ¤
 Hs973-212_p109_l28	109	28	(¤-dinge	H:0 M:1 L:0 U:0	0.76	(¤-dinge 0.76	(¤-things
 Hs973-212_p109_l29	109	29	1) zu jedem ¤ - Dinge gibt es eine Menge, welche dieses Ding als einziges	H:8 M:6 L:0 U:0	0.87	jedem 0.76 (or: jede 0.08); - 0.82; Menge, 0.76; welche 0.76 (or: blich 0.08); dieses 0.87; Ding 0.76 (or: Dinge 0.08)	1) for every ¤ - thing there is a set which contains this thing as sole
 Hs973-212_p109_l30	109	30	Element enthält.	H:0 M:2 L:0 U:0	0.81	Element 0.87 (or: Elemente 0.03); enthält. 0.76	element.
@@ -535,7 +535,7 @@ Hs973-212_p110_l07	110	7	4) es gibt die Menge aller Paare ¤ , wo ¤ .	H:7 M:1 L
 Hs973-212_p110_l08	110	8	5) zu jeder Menge von Paaren gibt es den „vorbereich“	H:8 M:2 L:0 U:0	0.90	den 0.82 (or: ein 0.12); „vorbereich“ 0.76 (or: Verbrechen 0.17)	5) for every set of pairs there is the „fore-domain“
 Hs973-212_p110_l09	110	9	und die „konverse“ Menge. (Menge der ersten Elemente,	H:3 M:5 L:0 U:0	0.86	„konverse“ 0.76; Menge. 0.87; (Menge 0.87; der 0.87; Elemente, 0.74	and the „converse“ set. (set of the first elements,
 Hs973-212_p110_l10	110	10	, Menge der vertauschten Paare.) 6) sind ¤ und ¤ Mengen, so gibt es die Menge	H:7 M:6 L:0 U:0	0.85	der 0.72; vertauschten 0.72; Paare.) 0.72 (or: der 0.08); sind 0.87; und 0.72 (or: eben 0.08); Mengen, 0.76 (or: Menge 0.08)	, set of the interchanged pairs.) 6) if ¤ and ¤ are sets, then there is the set
-Hs973-212_p110_l11	110	11	aller Paare, wo das erste Element zu ¤, das zweite zu ¤ gehört.	H:5 M:7 L:0 U:0	0.85	aller 0.76 (or: alle 0.08); Element 0.76 (or: Wert 0.08); zu 0.82 (or: zur 0.17); ¤, 0.72; zweite 0.82 (or: weiter 0.14); zu 0.82 (or: zugehört 0.09); gehört. 0.82	of all pairs where the first element belongs to ¤, the second to ¤.
+Hs973-212_p110_l11	110	11	aller Paare, wo das erste Element zu ¤, das zweite zu ¤ gehört.	H:5 M:6 L:0 U:0	0.86	aller 0.76 (or: alle 0.08); Element 0.76 (or: Wert 0.08); zu 0.82 (or: zur 0.17); zweite 0.82 (or: weiter 0.14); zu 0.82 (or: zugehört 0.09); gehört. 0.82	of all pairs where the first element belongs to ¤, the second to ¤.
 Hs973-212_p110_l12	110	12	7) zu jeder Menge von Paaren ¤ gibt es die Menge der Paare ¤	H:7 M:5 L:0 U:0	0.84	7) 0.68; gibt 0.72; es 0.72; die 0.72; Menge 0.72	7) for every set of pairs ¤ there is the set of the pairs ¤
 Hs973-212_p110_l13	110	13	sowie die der Paare ¤ .	H:3 M:1 L:0 U:0	0.89	sowie 0.76 (or: so 0.07, wir 0.07, oder 0.05)	as well as that of the pairs ¤ .
 Hs973-212_p110_l14	110	14	[8)?] zu jeder Menge von Paaren ¤ und [irgend?] einer Menge ¤ von Paaren	H:4 M:6 L:2 U:0	0.83	8) 0.58; Menge 0.87; von 0.87; und 0.82 (or: eg eine 0.04, eG 0.04); irgend 0.58; einer 0.82 (or: eg eine 0.04, eine 0.02); Menge 0.87; von 0.76	[8)?] for every set of pairs ¤ and [any?] set ¤ of pairs
@@ -552,14 +552,14 @@ Hs973-212_p111_l07	111	7	Formel:	H:0 M:1 L:0 U:0	0.72	Formel: 0.72	formula:
 Hs973-212_p111_l11	111	11	2) wird der vorbereich einer Menge von Paaren von denjenigen Dingen gebildet, die	H:10 M:3 L:0 U:0	0.89	vorbereich 0.76 (or: Bereich 0.08); denjenigen 0.72 (or: sämtlichen 0.08); Dingen 0.76 (or: Dinge 0.08)	2) if the fore-domain of a set of pairs is formed by those things which
 Hs973-212_p111_l12	111	12	zu einem ¤- Dinge ¤ die ¤ - Beziehung haben, und tritt jedes dieser Dinge	H:8 M:5 L:0 U:0	0.87	¤- 0.82 (or: - 0.45); - 0.72; Beziehung 0.72; haben, 0.74 (or: hat 0.08); und 0.82	to a ¤- thing ¤ have the ¤ - relation, and if each of these things appears
 Hs973-212_p111_l13	111	13	nur in einem Paare als erstes Element auf, so gehört zu dem nachbereich	H:10 M:3 L:0 U:0	0.89	erstes 0.76 (or: erste 0.08); Element 0.76 (or: Elemente 0.08); nachbereich 0.76 (or: Sachbereich 0.08)	only in one pair as first element, then to the after-domain belongs
-Hs973-212_p111_l14	111	14	ebenfalls ein ¤ - Ding ¤, sodass die Dinge des nachbereichs gerade diejenigen Dinge sind,	H:7 M:7 L:0 U:0	0.85	ebenfalls 0.78; - 0.82; Ding 0.67 (or: Dinge 0.08); ¤, 0.82; sodass 0.76 (or: sondern 0.08); nachbereichs 0.76 (or: bereits 0.08); sind, 0.82	likewise a ¤ - thing ¤, so that the things of the after-domain are just those things
+Hs973-212_p111_l14	111	14	ebenfalls ein ¤ - Ding ¤, sodass die Dinge des nachbereichs gerade diejenigen Dinge sind,	H:7 M:6 L:0 U:0	0.86	ebenfalls 0.78; - 0.82; Ding 0.67 (or: Dinge 0.08); sodass 0.76 (or: sondern 0.08); nachbereichs 0.76 (or: bereits 0.08); sind, 0.82	likewise a ¤ - thing ¤, so that the things of the after-domain are just those things
 Hs973-212_p111_l15	111	15	welche zu ¤ in der ¤ - Beziehung stehen.	H:2 M:5 L:0 U:0	0.80	in 0.72; der 0.82; - 0.72; Beziehung 0.72 (or: einen 0.08); stehen. 0.76 (or: steht 0.08)	which stand to ¤ in the ¤ - relation.
 Hs973-212_p111_l16	111	16	(Ersetzungsaxiom.)	H:0 M:1 L:0 U:0	0.72	(Ersetzungsaxiom.) 0.72 (or: Axiome 0.08)	(axiom of replacement.)
 Hs973-212_p111_l18	111	18	nachträge. 1) ausschaltung der ¤ - Dinge. „das Paar“ ¤ wird erklärt	H:3 M:7 L:0 U:0	0.83	nachträge. 0.82; 1) 0.82; - 0.82; Dinge. 0.82; „das 0.72; Paar“ 0.72; erklärt 0.82	addenda. 1) elimination of the ¤ - things. „the pair“ ¤ is defined
 Hs973-212_p111_l20	111	20	als die Menge ¤	H:3 M:0 L:0 U:0	0.94		as the set ¤
 Hs973-212_p111_l21	111	21	2) die Identität kann definiert werden durch:	H:3 M:4 L:0 U:0	0.85	2) 0.82; definiert 0.76 (or: define 0.08); werden 0.82 (or: wird 0.18); durch: 0.72	2) identity can be defined by:
 Hs973-212_p112_l06	112	6	3) a) bei der Bildung eigentlicher Mengen kann man die Vereinigungsmenge von	H:8 M:4 L:0 U:0	0.88	3) 0.82; a) 0.72 (or: 1 0.08); eigentlicher 0.76 (or: eigentliche 0.27); Mengen 0.82 (or: Menge 0.05)	3) a) in the formation of proper sets one can produce the union set of
-Hs973-212_p112_l07	112	7	¤, ¤ mit Hilfe des durchschnittes und Restmenge herstellen.	H:5 M:3 L:0 U:0	0.86	¤, 0.72; durchschnittes 0.67 (or: durchschnitts 0.08); herstellen. 0.82	¤, ¤ with the help of the intersection and remainder set.
+Hs973-212_p112_l07	112	7	¤, ¤ mit Hilfe des durchschnittes und Restmenge herstellen.	H:5 M:2 L:0 U:0	0.88	durchschnittes 0.67 (or: durchschnitts 0.08); herstellen. 0.82	¤, ¤ with the help of the intersection and remainder set.
 Hs973-212_p112_l08	112	8	b) die Existenz des nachbereichs braucht nicht gefordert zu werden.	H:5 M:5 L:0 U:0	0.86	b) 0.72 (or: 2 0.08); nachbereichs 0.76 (or: Bereichs 0.08); braucht 0.76 (or: brauchen 0.45); nicht 0.87; werden. 0.82	b) the existence of the after-domain need not be demanded.
 Hs973-212_p112_l09	112	9	C) statt der Forderungen 7) und 8) braucht man nur:	H:3 M:7 L:0 U:0	0.81	C) 0.72 (or: 6 0.08); 7) 0.76; und 0.87; 8) 0.76; braucht 0.67 (or: aus 0.08); man 0.82 (or: an 0.22); nur: 0.72	C) instead of the demands 7) and 8) one needs only:
 Hs973-212_p112_l10	112	10	es gibt zu einer Menge ¤ stets die Menge der ¤ .	H:7 M:2 L:0 U:0	0.90	Menge 0.82 (or: Mengen 0.07); der 0.72	there is for a set ¤ always the set of the ¤ .
@@ -586,13 +586,13 @@ Hs973-212_p115_l16	115	16	Allzeichen auch zwischen Individuenvariablen und Forme
 Hs973-212_p115_l17	115	17	es gilt nun auch wieder unser früherer Hilfssatz.	H:5 M:3 L:0 U:0	0.86	unser 0.76 (or: über 0.08); früherer 0.67 (or: die 0.08); Hilfssatz. 0.76 (or: Sätze 0.08)	now our earlier lemma also holds again.
 Hs973-212_p116_l01	116	1	Anwendung	H:0 M:1 L:0 U:0	0.87	Anwendung 0.87	application
 Hs973-212_p116_l07	116	7	für ¤ Einsetzen ¤ .	H:1 M:1 L:0 U:0	0.80	Einsetzen 0.67	for ¤ substituting ¤ .
-Hs973-212_p116_l12	116	12	für ¤ Einsetzung: ¤; wir bekommen so	H:4 M:2 L:0 U:0	0.86	¤; 0.72; wir 0.72	for ¤ substitution: ¤; we thus get
-Hs973-212_p116_l14	116	14	daraus bekommen wir: ¤.	H:1 M:3 L:0 U:0	0.83	daraus 0.76 (or: das 0.08); wir: 0.82; ¤. 0.82	from it we get: ¤.
+Hs973-212_p116_l12	116	12	für ¤ Einsetzung: ¤; wir bekommen so	H:4 M:1 L:0 U:0	0.89	wir 0.72	for ¤ substitution: ¤; we thus get
+Hs973-212_p116_l14	116	14	daraus bekommen wir: ¤.	H:1 M:2 L:0 U:0	0.84	daraus 0.76 (or: das 0.08); wir: 0.82	from it we get: ¤.
 Hs973-212_p116_l15	116	15	somit: ¤	H:0 M:1 L:0 U:0	0.76	somit: 0.76	thus: ¤
 Hs973-212_p116_l16	116	16	wir können diese Formel als Definition nehmen, dann die Formeln	H:8 M:2 L:0 U:0	0.89	nehmen, 0.82 (or: nehmen denn 0.02); dann 0.67 (or: denn 0.29)	we can take this formula as definition, then the formulas
 Hs973-212_p116_l17	116	17	¤ ableitbar.	H:0 M:1 L:0 U:0	0.76	ableitbar. 0.76	¤ derivable.
 Hs973-212_p116_l18	116	18	(das wesentliche ist hier, dass wir das Hinterglied der Formel ¤	H:7 M:3 L:0 U:0	0.90	(das 0.82; ist 0.87; hier, 0.76	(the essential thing here is that we the consequent of the formula ¤
 Hs973-212_p116_l19	116	19	nach der Bindung der Variablen ¤ als Prämisse nehmen können.)	H:6 M:3 L:0 U:0	0.89	Bindung 0.76 (or: Bildung 0.08); Variablen 0.82 (or: Variable 0.33); können.) 0.82	after the binding of the variables ¤ can take as premise.)
 Hs973-212_p116_l20	116	20	inhaltlich unbefriedigendes solcher Definitionen. mengentheoretischer Standpunkt; Gesamtheit der logischen Funktionen	H:4 M:6 L:0 U:0	0.79	inhaltlich 0.67 (or: inhaltliche 0.08); unbefriedigendes 0.67 (or: ausgehendes 0.08); solcher 0.76 (or: solche 0.08); mengentheoretischer 0.67 (or: mengentheoretische 0.08); Standpunkt; 0.68; Funktionen 0.76 (or: Funktion 0.08)	contentually unsatisfying of such definitions. set-theoretic standpoint; totality of the logical functions
-Hs973-212_p124_l03	124	3	(„¤, ¤ liefern einen Schnitt [auf?] Ordnung ¤ “)	H:2 M:3 L:1 U:0	0.77	(„¤, 0.72; liefern 0.72; einen 0.72; auf 0.58 (or: für 0.08)	(„¤, ¤ supply a cut [on?] order ¤ “)
+Hs973-212_p124_l03	124	3	(„¤, ¤ liefern einen Schnitt [auf?] Ordnung ¤ “)	H:2 M:2 L:1 U:0	0.78	liefern 0.72; einen 0.72; auf 0.58 (or: für 0.08)	(„¤, ¤ supply a cut [on?] order ¤ “)
 Hs973-212_p124_l17	124	17	nur ¤	H:0 M:1 L:0 U:0	0.76	nur 0.76 (or: nun 0.08)	only ¤
