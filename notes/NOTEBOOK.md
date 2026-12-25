@@ -3726,3 +3726,31 @@ settings; 03:37-03:40): 20 pages, of which the ten leaves that the first run los
 (`data/ms1927/P_all`).  The five blocks on them: 73: 132 / 219 = 60.3 %, 81: 22 / 34 = 64.7 %, 84: 15 / 68 = 22.1 %,
 101: 13 / 36 = 36.1 %, 105: 27 / 48 = 56.2 %.  **With them: 24 blocks, 1,793 errors of 4,034
 reference words = 44.4 %** (first run, 19 blocks: 43.6 %).  Blocks 1-10 are not affected.
+
+## 1927, pages 1-5: what each reader finds, by how well the word was known before (03:45)
+
+Same 1,108 reference words (blocks 1-4), a word counting as found when the alignment of the reading with
+the block matches it.  "Training lines" are the recogniser's hand-aligned 1929/30 rows (dev and test
+pages left out); the "gallery" is the reader's 1,166 spellings from 1929/30.
+
+| reference words | n | recogniser (arm P) finds | image-only reader (arm E) finds | either |
+|---|---|---|---|---|
+| 10 times or more in the training lines | 509 | 85 % | 87 % | 91 % |
+| 1 to 9 times | 335 | 71 % | 83 % | 88 % |
+| **never in the training lines** | 264 | **44 %** | **67 %** | 74 % |
+| in the reader's gallery | 827 | 79 % | 85 % | 90 % |
+| **not in the gallery** | 281 | **45 %** | **69 %** | 75 % |
+| all | 1,108 | 71 % | 81 % | 86 % (both: 66 %) |
+
+* **The difference between the two is the new words.**  On words both knew well they are level (85 and
+  87 %).  On words neither had met, the trained recogniser finds 44 % and the reader 67-69 %: 178 tokens of
+  142 different words that are in no gallery and no training row, among them "neubegründung",
+  "grenzprozesse", "schlussweisen", "eindeutigkeitsbehauptung", "grundverknüpfung", "angelegenheiten".
+  The recogniser recognises outlines it has seen; the reader reads signs.  This is the measured form of
+  the question whether the reading transfers: a quarter of the words of the earlier lecture are new
+  (24 % here, 22 % over pages 1-9, 20, 90), and they decide the result.
+* The two fail on different words: one of them is right on 86 %, both on 66 %.  A second look that has
+  both readings in front of it has 20 points to choose from.  (The look-again pass of the chain does part
+  of this already; arm C will show how much.)
+* Correction to the addition to the plan: blocks 1 to 4 hold 1,108 words; the 1,149 named there is the
+  number of tokens with formula marks and numbers.
