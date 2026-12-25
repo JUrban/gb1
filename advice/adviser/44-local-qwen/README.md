@@ -1,5 +1,7 @@
 # Local Qwen4 reader
 
+[Blind letter test](h15c.md) · Compare answers within sets of rows with identical text instructions and examples.
+
 [Qwen4 on the planted letter questions](h15.md) · Four conditions separate the typed context, target ink and illustrated examples.
 
 [GPU timing and host memory](throughput.md) · [Per-page reader records](provenance.md#the-six-records-for-each-notebook-page)
