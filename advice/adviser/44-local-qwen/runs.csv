@@ -106,3 +106,4 @@ a1-forward2-diverse,beam-choices,beam_diversity.py,4109130,1929-30,rank selectio
 q4-forward2-retained,beam-assessment,beam_eval.py,79e3a0d,1929-30,whole-line ceilings and retention of earlier Qwen choices,,a1-forward2-diverse q4-forward2,beam-diversity.md
 q4-omit,qwen4-cpu-choice,no_default.py,4b4e421,1929-30,forward whole-line choice without the default instruction on fold 2,0,a1-forward2,default.md
 q4-omit-paired,omit-paired,no_default_eval.py,f42313c,1929-30,word changes after default instruction removal,,a1-forward2 q4-forward2 q4-omit,default.md
+sol-h19,sol-outlines,h19_packet.py,04113db,1929-30,one independent outline reading in mixed order on the original sheets,,,h19.md

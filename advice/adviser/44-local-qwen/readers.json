@@ -21,6 +21,10 @@
     "language_model": "cv/lmb_f0",
     "checkpoint_on_disk_sha256": "5cc87c9e764bbfca4a87287ade6f49985b20268210c8b59e5bc6f3aa5415f3f5"
   },
+  "sol-outlines": {
+    "model": "gpt-6.2-sol",
+    "model_revision": "hosted, weights and decoding settings unavailable"
+  },
   "astra": {
     "model": "gpt-6.3-astra",
     "model_revision": "hosted, weights and decoding settings unavailable"
