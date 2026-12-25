@@ -95,7 +95,7 @@ def sheet(items, dest):
             continue
         img = Image.fromarray(from_original(page))
         if p == 77:
-            img.crop((145, 90, 1000, 350)).save(dest / "heading.png")
+            img.crop((145, 45, 1000, 280)).save(dest / "heading.png")
         for i, d in by_page[p]:
             x, y, u, v = d["box"]
             a, b = (x + u) // 2, (y + v) // 2
