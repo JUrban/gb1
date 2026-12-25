@@ -1,5 +1,7 @@
 # Local Qwen4 reader
 
+[Independent outline comparison](h19.md) · Separate the effect of showing the target from preferences due to the two words and examples alone.
+
 [Default instruction](default.md) · Test one sentence while keeping all nine options, labels and positions fixed.
 
 [Nine alternatives](beam-diversity.md#result-on-the-25-development-pages) · Wider word coverage still cost two errors in the best available complete lines. Keep the existing ranking.
