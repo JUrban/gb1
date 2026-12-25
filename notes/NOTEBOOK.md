@@ -4108,7 +4108,7 @@ The expectations of the exploratory plan (04:37) were written against 13.0 %; th
 Nine of the thirteen new places rest on one image-only reader and the raw letters (pages 1, 2, 5, 17, 26:
 1.02, 1.05, 1.13-14, 2.03, 2.04, 2.13, 5.09, 17.17, 26.01).  Before the method is taken to the 56 pages
 that have no image reading, a second Opus reader reads these five pages the same way (`config/eye.md`,
-whole pages, gallery of all pages except these five and the test pages: 1,1xx spellings, none of its
+whole pages, gallery of all pages except these five and the test pages: 1,071 spellings, none of its
 outlines from the pages read), knowing nothing of the first reading or of the list.
 
 Counted: at how many of the nine places the second reader has the witnesses' word, the transcription's
