@@ -5585,12 +5585,12 @@ Ten later blocks (1,420 words; text pass only): known words 74.8 -> 79.2 %, rela
 
 * **The text reader is the step that reads new words.**  It sees no image: it has the recogniser's
   letters, the alternatives and the page as text.  It takes never-seen words from 41-49 % to 70-77 % on
-  pages 1-10 and from 35-49 % to 66-67 % on the later blocks: 137 of its 230 newly matched words on
-  pages 1-10 and 84 of 131 on the later blocks are words the recogniser had never seen written, which
-  are a fifth of all words.  This is the part of the chain that does what a human reader does with a
+  pages 1-10 and from 35-49 % to 66-67 % on the later blocks: 133 of the 230 words it gains on
+  pages 1-10 and 82 of 131 on the later blocks (net of words lost) are words the recogniser had never
+  seen written, which are a fifth of all words.  This is the part of the chain that does what a human reader does with a
   word he has not met: spell it out and ask what word of the language it can be here.
 * **The image reader is the step for known words.**  With a gallery of labelled outlines from 1929/30
-  it adds 86 known words (87 -> 92 %) and 26 new ones (71 -> 77 %): it has outlines to compare for
+  it adds 86 known words (87 -> 92 %) and 25 new ones (71 -> 76 %): it has outlines to compare for
   the first kind and none for the second.
 * **What is left.**  After all three steps on pages 1-10: 138 known words unmatched of 1,726 and 117
   new words of 483.  New words are 22 % of the text and 46 % of the unmatched words.  For them the
