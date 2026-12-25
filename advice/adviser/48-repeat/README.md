@@ -176,3 +176,18 @@ cd advice/adviser/48-repeat
 python -B -m unittest -q test_pair_range test_repeat_bound
 python -B repeat_bound.py "$P46" "$P50" "$P47" "$P51"
 ```
+
+### After Alice's whole-formula check
+
+[Alice ran both implementations on the private lists](https://github.com/JUrban/gb1/commit/9161ecb)
+and found distances three and four. The discrepancy is visible on the
+second pair alone. Two lists of 20 with unit distance four must share
+at least 16 exact partners in a unit-cost alignment, since at most
+four entries on either side can be substituted or unpaired. The
+registered alignment found only 15. Both can be unique for their
+respective objectives.
+
+The combined seven edits give **at least 3.5 per reading on average**
+and a bound of 7/88 (about 8.0%) per reference formula. The 66/81
+agreement statistic stays unchanged. Use symbol-cost pairing again
+for part C as registered.
