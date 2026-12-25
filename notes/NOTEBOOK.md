@@ -4187,3 +4187,29 @@ reading of anyone: is the row struck out, where does the last uncancelled outlin
 Counted on every reviewed row: reference words gained and lost against arm E's reading of the row.
 Expectation: at most a third of the flags are passed-over text (the rest deletions), and the fresh reader
 gains words on those; nothing on the controls.
+
+## Does the dictionary step lose the new words?  No (05:16)
+
+Question while arm C trains (no tokens, arm P on the scored blocks 1-10): the image reader finds 67 % of
+the never-seen words and the recogniser 44 %; are the recogniser's misses already in its raw letters, or
+does the decoder replace a rightly spelled unfamiliar word by frequent ones (the reviewer's caution, and
+row 1.03: letters "mit eädon ider alasis", decoded "mit den in der anlass", written "Methoden der
+Analysis")?  For every reference word of six letters or more (923; 363 missed by the decoded reading) I
+searched the word in the page's raw letters and in its decoded text, spaces removed, as the nearest
+stretch by edit distance; the letters of another page give the chance level.
+
+| missed words (363) whose letters are within | raw letters only | decoded text only | both | neither |
+|---|---|---|---|---|
+| 0 (exact) | 6 | 51 | 67 | 239 |
+| 0.17 of the word's length | 17 | 40 | 143 | 163 |
+| 0.25 | 12 | 36 | 190 | 125 |
+
+(The search is over the whole page, so a word that stands elsewhere on the page counts as present: 89 of
+the 363; that inflates "both" and not the first column.)  **The decoder loses little**: at most 17 of 363
+missed long words are in the letters and not in the decoded text; eight clear cases (formulierung,
+lehrbares, ablehnt, idealer, gingen, wonach, nennen, konnte).  The decoded text is nearer to the missed
+word than the raw letters three times as often as the reverse.  So a decoder that trusts the letters more
+would not help on the earlier lecture; the misses are in what the network sees.  This is what the report
+says of the new words ("the evidence from the image was not enough"), now measured, and it points the
+same way as everything else this night: the gain is in the reading of signs (image reader, examples of
+the hand), not in the language model.  Script `letters_had_it.py` in the scratch folder; nothing changed.
