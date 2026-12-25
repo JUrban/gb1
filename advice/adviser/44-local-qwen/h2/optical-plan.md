@@ -77,3 +77,16 @@ python -B "$D/slots.py" read --source "$RUN/readings" --data "$DATA" --out "$SLO
 sha256sum "$SLOTS/frozen.json" > "$SLOTS/answers.sha256"
 python -B "$D/slots.py" replay --source "$RUN/readings" --data "$DATA" --out "$SLOTS"
 ```
+
+[Scorer](slot_score.py) · [Coverage tests](test_slot_score.py).
+Use a separate scorer checkout. This replays all calls using the source
+pictures and draft words before selecting the four reference blocks.
+
+```bash
+python -B "$D/slot_score.py" --source "$RUN/readings" --data "$DATA" --out "$SLOTS"
+```
+
+The coverage ceiling sums the smaller of the mark count and reference
+formula count in each scored row. Rows with zero marks still contribute
+all missed formulas. Wrong-row images are paired by physical order before
+any row is filtered for reference availability.

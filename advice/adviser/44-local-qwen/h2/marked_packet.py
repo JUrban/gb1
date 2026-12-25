@@ -19,8 +19,10 @@ OBJECT = re.compile(rb'"(?:\\.|[^"\\])*"|[{}]')
 INDEX = re.compile(rb'"pages"\s*:\s*(\[[0-9,\s]+\])')
 
 
-def selected(data):
-    """Frame top-level objects, decoding only singleton blocks on the six development pages."""
+def selected(data, targets=TARGETS):
+    """Frame top-level objects, decoding only singleton blocks in one fixed development set."""
+    if tuple(targets) not in (TARGETS, (30, 53, 89, 118)):
+        raise ValueError("Unregistered page selection")
     depth = 0
     blocks = {}
     for match in OBJECT.finditer(data):
@@ -38,7 +40,7 @@ def selected(data):
             end = match.end()
             hit, = INDEX.finditer(data, start, end)
             pages = decode(hit[1])
-            if not set(pages).intersection(TARGETS):
+            if not set(pages).intersection(targets):
                 continue
             if len(pages) != 1 or pages[0] in blocks:
                 raise ValueError("Mixed or duplicate target block")
@@ -46,7 +48,7 @@ def selected(data):
             if block["pages"] != pages:
                 raise ValueError("Invalid block index")
             blocks[pages[0]] = block["tokens"]
-    if depth or set(blocks) != set(TARGETS):
+    if depth or set(blocks) != set(targets):
         raise ValueError("Incomplete target selection")
     return blocks
 

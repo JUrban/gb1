@@ -33,3 +33,6 @@ q4-guide-illustrated,qwen4-q5,h2/primer.py,57f9931,1929-30,notation examples wit
 q4-rank-cpu,qwen4-cpu-likelihood,rank_reader.py,70cd4dd,1929-30,all blind A1 candidates,,a1-dev,gguf-plan.md
 q4-h6-brief,qwen4-q5,h2/marked.py,0a0b9f9,1929-30,marked formulas with supplied words and positions,512,,h2/h6.md
 q4-h6-sheet,qwen4-q5,h2/marked.py,0a0b9f9,1929-30,marked formulas with supplied words and positions plus notation sheets,512,,h2/h6.md
+q4-slot-thumb,qwen4-q5,h2/slots.py,16afc86,1929-30,automatic A1 formula marks at look size,512,a1-dev,h2/optical-plan.md
+q4-slot-large,qwen4-q5,h2/slots.py,16afc86,1929-30,automatic A1 formula marks near 1024 visual tokens,512,a1-dev,h2/optical-plan.md
+q4-slot-rotated,qwen4-q5,h2/slots.py,16afc86,1929-30,automatic A1 formula marks with an unrelated enlarged image,512,a1-dev,h2/optical-plan.md
