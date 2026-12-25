@@ -3916,7 +3916,7 @@ of every row (`scripts/eye2.py`, instructions `config/look_two.md` with the scri
 `config/eye.md`).  No recogniser's reading is in the folder.  Measure as before on the 575 words.
 
 Baselines: the two readings 25.9 % and 27.7 %; the better of the two per page (not available to a reader)
-123 errors = 21.4 %.  **Expectation: 18 to 23 %.**  Below 21.4 % means the second look does more than choose
+129 errors = 22.4 % (45 + 55 + 23 + 6).  **Expectation: 18 to 23 %.**  Below 22.4 % means the second look does more than choose
 a reading per page.  Cost of this chain per page: two readings (about 80,000 tokens each here) plus the
 second look; it is the chain with no trained recogniser, to be set against the recogniser's chain on pages
 1-10 when arm C is in.
