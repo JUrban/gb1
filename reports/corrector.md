@@ -273,10 +273,14 @@ readers as known text, formula rows and non-text rows as one context line (`conf
 All answer files were checked against the page files (every page answered, every listed row a row to read);
 the readers' tool logs show no path outside their folders (one loaded a system font to label its own crops).
 Result (`data/readings_a1c`, step `corrected` of `scripts/final_sequence.sh`): 708 of the 724 rows carry a
-reading, 454 differ from the recogniser's first reading.  597 lines have a proposal, 3,264 words: class H
-1,766, M 1,446, L 52, none U (edition of 23 Dec: 588 lines, 3,082 words: 936 / 1,309 / 520 / 317).  (The
+reading, 454 differ from the recogniser's first reading.  595 lines have a proposal, 3,260 words: class H
+1,764, M 1,444, L 52, none U (edition of 23 Dec: 588 lines, 3,082 words: 936 / 1,309 / 520 / 317).  (The
 figures first given here, 3,308 / 1,489 / 53, counted 44 formula marks with attached punctuation as words;
-found and corrected by the second worker, `advice/adviser/08-edition`.)
+found and corrected by the second worker, `advice/adviser/08-edition`.  Two rows, 27.02 and 39.20, had a
+proposal although their ink is transcribed on a neighbouring row (a heading that the transcription moved to
+page 26; the second half of "Strichungsverfahren"): since 25 Dec they are marked as rows without text of
+their own, which took the count from 597 lines and 3,264 words to the figures above.  Both had been read
+right: "Ableitung von ¤ aus ¤:" and "Verfahren".)
 
 Rows without text of their own.  The image readers returned 42 rows empty: 27 struck out in the manuscript,
 the others an underline, a bracket, or an insertion that belongs to a neighbouring row and was read there.
@@ -291,7 +295,7 @@ correction for untranscribed rows is the one measured for the earlier chain's pr
 proposals have had no independent review.  Words of class M (80 % right on the folds) are printed plain: in
 a line of eight words one or two can be wrong without any mark.  (3) The English of the proposals was made
 by a language model (Sonnet) from the exported German with the edition's translation guide and passed the
-structure check (formulas, gaps and doubt marks preserved) for all 597 lines; the local translator of the
+structure check (formulas, gaps and doubt marks preserved) for all 595 lines; the local translator of the
 pipeline (`proposals.py --translate`) was not used because the GPU was taken.  (4) One run; the readers are
 commercial models; their answers and the translated lines are archived in
 `reports/correct_a1_edition_v1.tar.gz`.

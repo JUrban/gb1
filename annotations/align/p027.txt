@@ -5,7 +5,7 @@
 # the proof figures and the shorthand remarks between them are a gap there.
 0 X            # page number
 1 F            # double-barred A: end of the formula "A -> not-not-A" of line 2 (split off by the segmenter)
-2 U            # "Ableitung von (A->A-bar)->A-bar aus A->A-barbar:" -- transcribed, but in the block of p. 26 (tokens 28-33, "Inserted from the next page"), not in this page's token list
+2 X            # "Ableitung von (A->A-bar)->A-bar aus A->A-barbar:" -- transcribed, but in the block of p. 26 (tokens 28-33, "Inserted from the next page"), not in this page's token list: no new text. The reading chain, shown this row without that knowledge, read "Ableitung von ¤ aus ¤:" (0.88), which agrees with the transcription.
 3 F
 4 F            # the long bracket stroke of the left margin is inside this box
 5 F

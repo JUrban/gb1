@@ -30,7 +30,7 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [24](pages/p024.md) | transcribed | 25 | 0 | 0 | 0 |  |
 | [25](pages/p025.md) | transcribed | 19 | 0 | 0 | 0 |  |
 | [26](pages/p026.md) | transcribed with gaps | 11 | 5 | 9 | 5 | H 9 M 7 |
-| [27](pages/p027.md) | transcribed with gaps | 1 | 5 | 14 | 3 | H 7 M 5 |
+| [27](pages/p027.md) | transcribed with gaps | 1 | 4 | 14 | 2 | H 5 M 4 |
 | [28](pages/p028.md) | transcribed with gaps | 3 | 11 | 6 | 11 | H 28 M 26 L 1 |
 | [29](pages/p029.md) | transcribed with gaps | 12 | 6 | 7 | 6 | H 30 M 8 |
 | [30](pages/p030.md) | transcribed | 18 | 0 | 0 | 0 |  |
@@ -42,7 +42,7 @@ Lines: with transcription (T), shorthand without transcription (U), formula line
 | [36](pages/p036.md) | transcribed with gaps | 1 | 2 | 35 | 2 | M 2 |
 | [37](pages/p037.md) | transcribed with gaps | 15 | 0 | 7 | 0 |  |
 | [38](pages/p038.md) | transcribed with gaps | 12 | 2 | 5 | 2 | H 1 M 2 |
-| [39](pages/p039.md) | transcribed with gaps | 15 | 2 | 3 | 2 | H 5 M 6 L 1 |
+| [39](pages/p039.md) | transcribed with gaps | 15 | 1 | 3 | 1 | H 5 M 5 L 1 |
 | [40](pages/p040.md) | transcribed with gaps | 16 | 1 | 6 | 1 | M 1 L 1 |
 | [41](pages/p041.md) | transcribed with gaps | 16 | 4 | 2 | 4 | M 7 |
 | [42](pages/p042.md) | transcribed with gaps | 18 | 4 | 3 | 4 | H 4 M 9 |

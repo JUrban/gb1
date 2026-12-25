@@ -22,5 +22,5 @@
 17 F           # gap: a_{3/4} -> a_{7/8}
 18 F           # gap: the index 7/8 of line 17
 19! 136-144    # token 140 "Strichungsverfahren" is two outlines; only the first (heavy) one is in this box, the second (-verfahren) is written lower = line 20
-20 U           # second outline (-verfahren) of token 140, which is assigned to line 19 (a token cannot be given twice)
+20 X           # second outline (-verfahren) of token 140 "Strichungsverfahren", which is assigned to line 19 (a token cannot be given twice): no text of its own. The reading chain, shown this row alone, read "Verfahren" (0.76), which is that second half.
 21 X           # stray blot

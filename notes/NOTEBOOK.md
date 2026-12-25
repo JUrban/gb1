@@ -3948,3 +3948,13 @@ reading per page.
   of a million tokens a page for 13 % missing words.  That is ten times the price of the recogniser's chain
   on 1929/30 pages (23,000 a page).  Whether the recogniser's chain gets near it on this notebook is what
   arm C's passes will show.
+
+## Two proposals that were no new text (39.20, 27.02) (04:30)
+
+Point of the second worker (`advice/adviser/08-edition`): row 39.20 is the second outline of
+"Strichungsverfahren", whose token stands on row 39.19, and the chain's "Verfahren" was offered as a new
+proposal; row 27.02 is the heading "Ableitung von ... aus ...:" that the transcription carries in the block
+of page 26.  Both were marked U in the alignment and are now X with the note of what the chain read (both
+readings were right, which is two more blind confirmations).  No other U row has such a note.  Edition
+regenerated (proposals, unresolved, doubtful, pages): **595 proposals, 3,260 words (H 1,764, M 1,444, L 52)**,
+573 untranscribed shorthand rows; README and `reports/corrector.md` updated.

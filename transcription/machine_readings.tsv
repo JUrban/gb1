@@ -62,7 +62,6 @@ Hs973-212_p026_l17	26	17	leitet man zunächst ab: ¤ ,	H:2 M:2 L:0 U:0	0.86	leit
 Hs973-212_p026_l19	26	19	daraus durch Einsetzung: ¤	H:2 M:1 L:0 U:0	0.86	daraus 0.72 (or: da 0.08)	from it by substitution: ¤
 Hs973-212_p026_l26	26	26	durch Einsetzung daraus ¤ .	H:2 M:1 L:0 U:0	0.86	daraus 0.72 (or: der 0.08)	by substitution from it ¤ .
 Hs973-212_p026_l30	26	30	¤ mit Hilfe von i 4).	H:3 M:2 L:0 U:0	0.85	i 0.72; 4). 0.72	¤ with the help of i 4).
-Hs973-212_p027_l02	27	2	Ableitung von ¤ aus ¤:	H:2 M:1 L:0 U:0	0.88	aus 0.78	derivation of ¤ from ¤:
 Hs973-212_p027_l15	27	15	Anwendung von i 3) und Schlußschema ergibt:	H:4 M:3 L:0 U:0	0.86	i 0.72 (or: II 0.08); 3) 0.82; ergibt: 0.74	application of i 3) and inference schema yields:
 Hs973-212_p027_l20	27	20	für ¤ Einsetzen ¤.	H:1 M:1 L:0 U:0	0.90	Einsetzen 0.87	for ¤ substituting ¤.
 Hs973-212_p028_l05	28	5	außerdem würde die duale Beziehung zu III verloren gehen.	H:5 M:4 L:0 U:0	0.86	außerdem 0.76 (or: dem 0.08); würde 0.76 (or: über 0.08); III 0.82 (or: II 0.11); gehen. 0.76 (or: geht 0.08)	moreover the dual relation to III would be lost.
@@ -98,7 +97,6 @@ Hs973-212_p036_l15	36	15	statt	H:0 M:1 L:0 U:0	0.87	statt 0.87	instead of
 Hs973-212_p038_l03	38	3	beides für ¤	H:1 M:1 L:0 U:0	0.80	beides 0.67 (or: bei des 0.22, beide 0.09)	both for ¤
 Hs973-212_p038_l22	38	22	¤ usw. ¤	H:0 M:1 L:0 U:0	0.76	usw. 0.76	¤ etc. ¤
 Hs973-212_p039_l10	39	10	betreffenden ¤ zur [Ding?] gehören und die für ¤ sind auch erfüllt, weil	H:5 M:5 L:1 U:0	0.83	betreffenden 0.68 (or: bereits 0.08); Ding 0.57 (or: Dinge 0.08); gehören 0.72 (or: gehört 0.08); auch 0.87; erfüllt, 0.76; weil 0.87	concerned ¤ belong to the [thing?] and those for ¤ are also satisfied, because
-Hs973-212_p039_l20	39	20	Verfahren	H:0 M:1 L:0 U:0	0.76	Verfahren 0.76 (or: erfahren 0.12, Arten 0.03)	procedure
 Hs973-212_p040_l02	40	2	¤ [(Nenner?] 1)	H:0 M:1 L:1 U:0	0.70	(Nenner 0.57 (or: einer 0.08); 1) 0.82	¤ [(denominator?] 1)
 Hs973-212_p041_l18	41	18	für ¤ ist ¤ .	H:0 M:2 L:0 U:0	0.87	für 0.87; ist 0.87	for ¤ is ¤ .
 Hs973-212_p041_l19	41	19	(insbesondere stets ¤	H:0 M:2 L:0 U:0	0.74	(insbesondere 0.76; stets 0.72 (or: statt 0.08)	(in particular always ¤

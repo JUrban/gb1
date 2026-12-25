@@ -21,7 +21,7 @@ Working notes with every experiment, dead end and decision are in
 * The expert transcription covers about 70 % of the shorthand lines.  All of it
   is placed on the manuscript lines by hand (`reports/alignment.md`),
   normalized, translated and reviewed (`reports/translation_review.md`).
-* The remaining ≈ 575 lines of shorthand are read by a chain of three readers (in the edition
+* The remaining ≈ 573 lines of shorthand are read by a chain of three readers (in the edition
   since 25 Dec 2026; `reports/corrector.md`): a recogniser pre-trained on Cardinal Faulhaber's
   diaries and then on the transcribed lines of this manuscript; a reader with knowledge of German
   and logic (a large language model) who corrects its reading from the text alone; and a second such
@@ -43,8 +43,8 @@ Working notes with every experiment, dead end and decision are in
 * On the untranscribed lines themselves nothing can be scored.  A review of a sample of the
   earlier chain's proposals (`reports/review.md`) showed its confidences slightly too high there;
   the same correction is applied to the new ones, which have not yet had a review of their own.
-  Proposals: 597 lines, 3,264 words — H 1,766, M 1,446, L 52
-  (`transcription/machine_readings.tsv`, with machine English for all 597 lines).  32 further lines
+  Proposals: 595 lines, 3,260 words — H 1,764, M 1,444, L 52
+  (`transcription/machine_readings.tsv`, with machine English for all 595 lines).  32 further lines
   are, according to the reader who checked the image, struck out in the manuscript or without ink
   of their own; they get no proposal and are listed on their page with what was read there.
   (Edition of 23 Dec, earlier chain: 588 lines, 3,082 words — H 936, M 1,309, L 520, U 317.)
