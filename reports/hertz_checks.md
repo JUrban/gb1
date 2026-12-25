@@ -53,11 +53,31 @@ between them.
 It named no shorthand word (every outline is left open, with a description of its form), which agrees with
 the earlier measurement that a reader without labelled examples of this hand gets about one word in five
 (`reports/corrector.md`, gallery sizes).  Its grouping of recurring outlines is kept (27 rows, 20 groups) and
-will be matched against the key once the word readings are frozen.  Of interest for 39.10: it sees one
-recurring pair of outlines ("loop descender + small hook" directly before "large n-shaped outline") on
-39.02, 39.04, 39.10 and 39.11, i.e. the same two-outline phrase on the four rows where the transcription has
-"dieser/der Ding" (my matching of its row names to the key; it did not see row 89.12 as containing either
-form).
+will be matched against the key once the word readings are frozen.
+
+**One of its groups bears on 39.10 and the noun of page 39.**  The reader describes a "large n-shaped
+outline", "nearly identical" in nine places.  Matched to the key afterwards, and to the position of the
+outline in each row as the reader lists the row's signs from left to right:
+
+| row | transcription | where the n-shaped outline stands |
+|---|---|---|
+| 39.02 | *Ding* ¤ . ¤ soll heissen ¤ gehört zur *Ding* ¤ | twice |
+| 39.04 | dieser *Ding* gehören, so muss auch ¤ dazu gehören | second outline, between "dieser" and "gehören" |
+| 39.07 | … und sonst kein Element zu den *Ding* | in the row (position not checked) |
+| 39.10 | (not transcribed) | after `a_k` and the outline that precedes it in 39.04; "gehören" follows |
+| 39.11 | … dass 5 dieser *Dinge* gehört … | in the row, after the same preceding outline |
+| 89.12 | zugehörigen **Menge** ¤ von Paaren jedes Ding … | third outline, directly before the formula letter: the place of *Menge* |
+| 104.22 | dann: wir betrachten die **Menge** derjenigen Elemente … | sixth sign, after "die": the place of *Menge* |
+| 105.22 | Funktion von zwei Variablen: **Menge**, deren Elemente … | directly after the colon: the place of *Menge* |
+| 105.23 | erste *Ding* des Paares seinerseits | **not** in the group |
+
+So a reader who could name neither word, and did not know which rows belong together, put the outline
+that the transcription renders as *Ding* on page 39 with the outline that stands where the transcription
+has *Menge* on pages 89, 104 and 105, and left out the one comparison row that has *Ding* without *Menge*.
+That is the reading the grammar asks for ("dieser Menge", "zur Menge"; `notes/transcription_doubts.md`
+already asked the question) and the one the review proposes.  It is one reader and a grouping by
+description, not yet a reading: the next step shows cut-out outlines of both kinds under anonymous names,
+with known cases among them as controls, next to labelled examples from other pages.
 
 ## 3. Still to do
 
