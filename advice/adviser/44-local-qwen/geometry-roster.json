@@ -1,0 +1,17 @@
+{
+  "first": {
+    "pages": 41,
+    "proposed": 1460,
+    "geometry_sha256": "6185eed0ebc82c6c0285a8fcf9ec4d1e11f71416c0c5d62c896cc642b6b66e44"
+  },
+  "remaining": {
+    "pages": 22,
+    "proposed": 803,
+    "geometry_sha256": "6656a2295044768b2e05583232ec3bfafe0c8147b1351d9ac4318844f0ed795a"
+  },
+  "all": {
+    "pages": 63,
+    "proposed": 2263,
+    "geometry_sha256": "b7021a4d1798360d5b6f018fac7e10145fef690bd6689690765bb9712e805b14"
+  }
+}

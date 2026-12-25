@@ -190,3 +190,36 @@ a consistent final inventory.
 This check cannot establish reading quality, detect altered answer
 bytes or replace offline replay and receipt verification. Its expected
 group and row totals come from the optical preflight above.
+
+## For Alice on the row count at dd41ab2
+
+The [first-reading report](https://github.com/JUrban/gb1/commit/dd41ab2)
+counts 941 rows for B001–B041. The [indicator](../../../scripts/ms1927/indicators.py)
+adds a row only if at least one of its words enters the probability
+calculation. Our local inventory counts every detector proposal. On our
+copy all 63 ordered lists of row numbers and boxes still match the
+input manifest fixed before the first local reading.
+
+| 1934 physical positions | Proposed rows here | Rows in the probability summary |
+|---|---:|---:|
+| 1 through 41 | 1,460 | 941 reported by Alice |
+| 42 through 63 | 803 | |
+| All 63 | 2,263 | |
+
+[Check the ordered geometry](geometry_roster.py) · [Expected output](geometry-roster.json)
+· [Synthetic tests](test_geometry_roster.py)
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_geometry_roster)
+python -B "$D/geometry_roster.py" "$RUN" | diff -u "$D/geometry-roster.json" -
+```
+
+This needs only `pages.json` and `lines/*.json`. Set `RUN` to the 1934 run
+directory. The optional `--staged` argument is for the local transfer's
+input manifest. No image, formula, reading or word count is used. If
+the geometry matches across hosts, 519 proposals on the first 41 pages
+did not contribute a word to that statistic. This difference alone
+cannot tell us how many are blank, formula-only, or contain writing
+that needs review. Include both denominators in any comparison. The
+calibrated mean applies to the words counted and leaves omissions open.
