@@ -42,3 +42,32 @@ configurations on this host. Batch width, CPU contention and cache
 state differ. If all conditions hold, test the short GPU procedure
 against a separately registered full GPU comparator. Keep the
 notebook readers unchanged.
+
+### Serving check
+
+[GPU wrapper](forward2_gpu.py) · [Transport and integrity checks](test_forward2_gpu.py)
+
+On this host the GPU template counted 80,953 prompt tokens, the
+same total as the 25 CPU submissions. The largest uses 4,519 tokens.
+Every body was checked for equality after substituting the alias,
+including every hypothetical retry. Replay of the existing 25 CPU
+pages still passed after adding an explicit expected alias to the
+shared client.
+
+Use the CPU packet and its original input seal. The new GPU output
+directory must be empty. Use the same [local server](runtime.md)
+as the full comparator. Sizing and offline replay do not generate
+answers.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_forward2_gpu test_forward2 test_choice)
+sha256sum --quiet -c "$PRIVATE/inputs.sha256"
+python -B "$D/forward2_gpu.py" size --packet "$PACKET"
+python -B "$D/forward2_gpu.py" read --packet "$PACKET" --out "$GPU"
+sha256sum "$GPU/frozen.json" >"$GPU/answers.sha256"
+python -B "$D/forward2_gpu.py" replay --packet "$PACKET" --out "$GPU"
+sha256sum --quiet -c "$GPU/answers.sha256"
+sha256sum --quiet -c "$PRIVATE/inputs.sha256"
+```
