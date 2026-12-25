@@ -3545,6 +3545,65 @@ Done about it:
   language models record `with_1927`, readings record `lm_with_1927` and `vocab_with_1927`.
 * `src/htr/train.py --synth-no-1927`.  **A1c** = A1's recipe with that one difference (same start
   model, seed, word bank; arguments compared: only the output name, the switch and a memory cap differ)
-  is training as `models/f2_joint_a1c_p1r6z_s1`, started 03:19, next to the large pre-training.
+  is training as `models/f2_joint_a1c_p1r6z_s1`, started 03:11 (corrected: the time first written here was
+  not taken from the clock), next to the large pre-training; about 75 s an epoch, so about three hours.
 * Remaining dependency, stated: the word bank's crops were cut by a recogniser (b4a) that had 1927
   templates; this can move a cut by a few pixels, it cannot put a 1927 word into a crop.
+
+## Plan for the first read of the 1927 photographs, written before any model has seen them (03:19)
+
+**Why.**  The six test pages of 1929/30 are spent.  The 61 photographs of the 1927 lecture are new material in
+the same hand, two to three years earlier, with a transcription of part of it (29 page blocks, 4,644
+tokens, 4,110 of them words; pages 1-4, 6-10, 12-14, 16, 20, 21, 28, 73, 78-81, 84, 85, 90, 91, 100, 101,
+104, 105; `scripts/ref1927.py` -> `data/ms1927/reference.json`).  It is what the chain will meet on the
+1934 manuscript: photographs, no rows, no alignment, no review.  Nobody and nothing has read these
+photographs so far; I have not looked at them either (only at file sizes and orientation tags).
+
+**What is run**, with `pipeline.py` as committed in 26a387c plus the scoring script of this commit, on
+`photos/PB-Vorl1927` (all 61 photographs), `GB_NO_1927=1` throughout:
+
+| arm | recogniser | language model, lexicon, candidate words |
+|---|---|---|
+| P ("as produced") | A1, `models/f2_joint_a1_p1r6z_s1/last.pt`: has seen 1927 sentences as templates of cut-and-paste lines | `models/lm_best_all_no27` (all 1929/30 pages, no 1927; built 03:17-03:19; 45 words fewer than with 1927) |
+| C ("clean") | A1c, `models/f2_joint_a1c_p1r6z_s1/last.pt` (training; last checkpoint, no choice) | the same |
+
+Calibration `config/calibration_a1.json` for both; decoder settings "best"; no re-ranking.  Page finding
+and line segmentation are the same for both arms and are run once.  Then, **on arm C only**, the two
+reading passes (`pipeline.py passes`: one text reader, image readers with four to five pages each, the
+gallery of 1929/30 outlines without the test pages and without disputed labels; the instructions as they
+are in `config/`; Claude Opus agents confined to their folders) on the photographed pages that carry the
+manuscript pages 1 to 10.  If A1c is not usable (training fails), the passes run on arm P and that is said.
+
+**Mapping.**  `data/ms1927/mapping.json`: for every page image its manuscript page number or none.  I make
+it from the order of the photographs and the page numbers visible on the sheets, looking at the page
+images but at no reading and no score, and commit it before the scoring script is run.
+
+**Measure** (`scripts/score1927.py`).  Words only (lower case, punctuation removed, formula marks and
+tokens without a letter dropped on both sides).  Each reference block is aligned as an infix against the
+words read on the pages it can stand on (its own page number up to the page before the next block), rows top
+to bottom: words read before and after the block are free, everything inside counts (substitutions,
+missing words, extra words).  Rate = errors / reference words, over the blocks with 30 words or more
+whose pages were photographed and found.  **Control of the measure, done before the plan was fixed:** on the
+four development pages of 1929/30 read through the pipeline, the page block as infix gives the same
+count as the row-by-row count (91 and 91 of 496 words for the first reading; 42 and 43 after the passes)
+when the block holds all transcribed rows of the page.  (My first version of the control left the partly
+transcribed rows out of the block and showed 41.6 % against 13.3 %: untranscribed text in the middle of a
+block is charged in full.  That will happen on 1927 wherever the editors skipped something inside a page,
+and wherever the order of the transcription is not the order of the rows; the per-block table is published
+so that such blocks can be seen.)
+
+**Reported whatever comes out:** per arm the rate over all counted blocks and over blocks 1-10; the same
+after the passes (arm C, blocks 1-10); the per-block table; how many pages were found per photograph and
+rows per page; the share of words in each confidence class and how often each class is right (by the
+alignment); P against C on the same blocks (what the template exposure was worth).
+
+**Expectations, written down so that they can be wrong.**  First reading, arm C: 35 to 45 % word errors
+(the fold models gave 29 % on unseen pages of 1929/30 with punctuation, about 24 % words only; an earlier
+year of the hand, other paper and photographs, prose rather than formula-laden notes).  Arm P two to five
+points better than C.  After the passes: 20 to 28 %.  Class H right in 85 % or more.
+
+**What this is not.**  Not a test of a reader without examples: the gallery and the recogniser know this
+writer.  Not row-exact.  One run; no setting is changed after seeing a score, and anything rerun is
+reported next to the first figures.  After this read the 1927 pages become training material (alignment,
+word bank, language model), and the untranscribed 1934 manuscript is what is left to read blind.
+
