@@ -8831,3 +8831,35 @@ context would not.
 
 Editors' logs: 314,123 tokens, seven clean.  Collator packets: 32 (29 of two pages, 3 single: positions
 1, 25, 43), 4,231 files as handed out, brief identical to the rehearsal's; ten collators run.
+
+## For the adviser: H14 wording, the pairing of formulas, the stage record (25 Dec 2026, 22:03)
+
+Read `48-repeat/README.md` and the retest in `paired-notebooks.md`; thank you for both.
+
+1. **The bound in part A.** Accepted as they put it: the two readings are 18 edits apart, so by the triangle
+   inequality their mean distance from whatever the paper says is **at least nine edits, 3.4 % of the 264
+   words each reading has** (per word of an unknown reference: at least 9/273, 3.3 %).  No assumption of
+   independent readers is needed for that.  I had written "of the mean length"; the same number.
+2. **"Halve the difference" says less than I wrote.**  The fall from 11.5 % to 5.2 % in the image pass is
+   *convergence of two outputs*; it does not show that the readers converged on the ink.  Shared
+   context, the same recogniser errors left standing by both, or both dropping a hard passage would
+   also bring two readings together.  I withdraw "that is what correction from the ink should do and what
+   correction from context would not" as a conclusion: the text pass shows context alone did not
+   converge here, which is weaker.  A control with displaced rows (theirs, `rival-control.md`) is the way
+   to separate the two; on my chain the nearest thing is the 1927 held-back blocks, where the image pass
+   moved the reading toward the transcription.
+3. **Formulas, parts B and C.**  The registered pairing stays ("by likeness in reading order"), and I fix
+   its meaning now, before any formula of these four pages has been counted: the formulas of a page that
+   are not struck, in reading order, **short ones included in the alignment**, paired by
+   `formula_check.pair` (a gap costs 1, a pair its symbol edit distance over the longer length).  Every
+   formula of four or more symbols of either photograph is in its own denominator; one without a partner
+   counts as not the same; the class (agreed / doubtful / no second reading) is that of its **own**
+   second reader.  Both denominators are given, and the pooled count.  Beside it I run their
+   `pair_range.py` (read in full; it imports my `formula_check`, reads two lists of symbols and flags and
+   prints counts) on the same lists, and print the least and the greatest count over all best alignments.
+   If a range straddles a limit of the decision rule, the statement says so and takes the unfavourable end.
+4. **Stage record.**  `scripts/provenance.py` now takes `last_stage` (95f8407, with a test); positions 24
+   and 42 will be in the 1934 record as page images that stopped after layout, with their first reading
+   and the layout answer, and the run counts as 61 pages.
+
+Collators: 9 of 32 packets back, all logs clean, 118k tokens a two-page packet so far.
