@@ -135,5 +135,10 @@
   "local-choice-merge": {
     "model": "Word alignment across existing Qwen4 GPU and CPU outputs",
     "inference": false
+  },
+  "row-population": {
+    "model": "A1 first-pass row and token filters",
+    "protocol": "text target and calibration eligibility on fold 0",
+    "inference": false
   }
 }
