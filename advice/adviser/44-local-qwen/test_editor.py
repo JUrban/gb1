@@ -37,3 +37,31 @@ class Local(unittest.TestCase):
         self.assertEqual(performance(data, marks, 0)["hits"], 0)
         self.assertEqual(performance(data, marks, 1)["hits"], 2)
         self.assertEqual(performance(data, marks, 1)["recall"], 0.5)
+
+
+class Coverage(unittest.TestCase):
+    def test_grouped_and_shared_events(self):
+        from editor_control import with_coverage
+        p = dict(n=5, windows=[[0, 2], [1, 3]], bad=[1, 3, 4], events=[[1, 3], [1], [4]])
+        q = dict(n=5, windows=[], bad=[0])
+        outcome = with_coverage([p, q])
+        self.assertEqual(outcome["hits"], 2)
+        stats = outcome["coverage"]
+        self.assertEqual(stats["covered_positions"], 1)
+        self.assertEqual(stats["covered_events"], 2)
+        self.assertEqual(stats["recall"], 0.5)
+        self.assertAlmostEqual(stats["expected_events"], 2.2)
+        with self.assertRaises(ValueError):
+            with_coverage([dict(p, events=[[1, 3]])])
+
+    def test_coverage_by_slicing(self):
+        from editor_control import with_coverage
+        for n in range(1, 7):
+            for mask in product(range(2), repeat=n):
+                event = [i for i in range(n) if mask[i]]
+                if not event:
+                    continue
+                page = dict(n=n, windows=[[0, 1], [n-1, n]], bad=event, events=[event])
+                c = with_coverage([page])["coverage"]
+                expected = sum(bool(mask[k] or mask[k-1]) for k in range(n))/n
+                self.assertAlmostEqual(c["expected_events"], expected)

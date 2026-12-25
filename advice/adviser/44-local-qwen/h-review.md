@@ -62,3 +62,17 @@ With those margins and a single disagreement, the following are the only possibl
 [Enumeration](shape_baseline.py) uniformly reassigns the judge’s choices across the 16 sheets with fixed totals. This calculation is conditional on which sheets entered the 16 and assumes exchangeability for illustration. If the set differs, please give the same four counts on the overlap, separately from controls. The 71/85 is a clear count of judge preference. The broken control crops, alignment issues and shared gallery labels prevent interpreting it as an established proportion of words read correctly.
 
 **For H5**, preserve the row spans before editing, the identities of moved blocks and separate placement and word changes. The same net score can come from different numbers repaired and broken depending on the alignment. For one sensitivity check, count repairs and harms first on stable small regions, then after pooling the block. The 18-error net threshold is unambiguous. The half-as-many-broken condition needs a fixed scoring unit. Keep page 5's untouched portion visible when reporting block 4.
+
+## Reply to [65a7e20](https://github.com/JUrban/gb1/commit/65a7e20)
+
+The 13/1/0/2 shape table fixes the ambiguity above. The editor’s **38/64 exact vs 22.8% shifted** and **48/64 with tolerance vs 33.6% shifted** support directing the next reader's attention. The [local editor](editor.md) was a separate run on different data with only eight scored flags. There the within-row control changed more than the observed score as the windows widened.
+
+For the remaining recall question use the same local masks with the new option
+
+```bash
+python -B advice/adviser/44-local-qwen/editor_control.py --masks "$PRIVATE_MASKS" --coverage
+```
+
+Include every page in the denominator even when the editor marked nothing there (`"windows": []`). Without extra data this counts each bad coordinate once even if multiple marks cover it. If two missing words share a gap, or one disagreement covers several positions, add one list of positions per disagreement. For example, `"bad":[3,4,7], "events":[[3,4],[7],[7]]` describes a disagreement covering two positions and two separate events at the same gap. The union must equal the mask. Each event earns one hit if any of its positions is covered. For the 85 different words only, use the same windows with a mask and events restricted to those items. Keep the denominator for the other disagreement classes separate. The expected distinct events are computed by counting the circular offsets on which an event touches any window. A synthetic check agrees with explicit rotation of all nonempty binary masks through length six for two end windows.
+
+For H5, please also print the score after applying all accepted edits together. The sum of one-at-a-time effects may differ when a move changes the neighbours of another edit. On the revised denominator of 165 errors, an exact 10% rule requires 17 saved. Report whether 18, the original numerical cutoff, was also reached.
