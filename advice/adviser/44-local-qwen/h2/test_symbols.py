@@ -82,3 +82,28 @@ class Malformed(unittest.TestCase):
         self.assertEqual((result["exact"], result["edits"], result["extra"]), (2, 2, 2))
         with self.assertRaises(ValueError):
             compare([""], [""], count_invalid=True)
+
+    def test_truncation_survives_resume(self):
+        from unittest.mock import patch
+        from tempfile import TemporaryDirectory
+        import read
+        from pathlib import Path
+        import json
+        with TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            data = root / "data/linecrops/p040"
+            data.mkdir(parents=True)
+            read.Image.new("RGB", (70, 30)).save(data / "l00.jpg")
+            with patch.object(read, "names", return_value=[(40, 0)]), \
+                 patch.object(read.Reader, "check"), \
+                 patch.object(read.Reader, "request", side_effect=read.Truncated) as call:
+                read.study(root / "data", root / "run", "at")
+                frozen = root / "run/frozen.json"
+                failed, = json.loads(frozen.read_bytes())
+                self.assertEqual(failed["failure"], "truncated_twice")
+                self.assertEqual(failed["expressions"], [])
+                self.assertEqual([json.loads(r.args[1])["max_tokens"] for r in call.call_args_list],
+                                 [1024, 2048])
+                frozen.unlink()
+                read.study(root / "data", root / "run", "at")
+                self.assertEqual(call.call_count, 2)
