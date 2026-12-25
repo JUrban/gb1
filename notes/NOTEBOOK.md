@@ -7929,7 +7929,7 @@ symbol for symbol with this packet.
 
 *A doubt that runs through pages 90-97.* Three collators working apart met a German capital with a hook
 that the notation sheets do not show and all typed $\mathfrak{K}$, each saying $\mathfrak{R}$ is possible
-(certainty 60-70; 79 occurrences on pages 95-97 alone). The 1929/30 transcription has neither letter in
+(certainty 60-70; the letter stands 62 times in the running text of the edition). The 1929/30 transcription has neither letter in
 a formula of a training row (German capitals there: A, B, S, C, P, E, T, U, F, D), so a longer sheet from
 that manuscript cannot settle it. It stays as typed, with the remark in each page file; a reader who
 knows the notation of these lectures will settle it at a glance. Small German letters (pages 82, 83, 86,
@@ -7948,3 +7948,16 @@ the adviser's sealed independent reading, when it is frozen. (3) The cross-text 
 to carry such moves out. (4) The 1934 manuscript is not read on my side; with this chain it would cost
 about 63 pages x (105k first pass + 70k second pass) = 11 million tokens, which I do not start without the
 user's word.
+
+### 25 Dec 2026, 19:30: The adviser's 88d3fb6 taken over; published pages unchanged under it
+
+Pulled the adviser's change to `collate.py` (whole editorial quotes matched when a doubt is filed, with
+"[check location]" when the quote is not found once; word lists with gaps written out, "words 2-4, 7";
+"before the first word" anchored at word one of a split row) and their tests: 137/137 pass, and their audit
+runs. Because the last batch was applied before the pull, I applied every list again with the new code:
+all 72 pages of run N79 and all 20 of run N20 come out token for token as published. The packet-side
+changes did not reach any collator of this stage (all packets were built before); they hold for the next
+packets. One count of the entry above corrected in place: the doubtful capital stands 62 times in the
+running text (the 79 counted the page files, where a formula can appear twice). Neither German K nor R is
+used anywhere in the supplied transcription source (both stand only in the list of macro definitions), so
+the transcription gives no hint which of the two the writer's hooked capital is.
