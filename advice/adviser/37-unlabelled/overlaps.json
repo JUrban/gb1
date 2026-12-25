@@ -1,0 +1,142 @@
+{
+  "development": {
+    "missing": 0,
+    "empty": 77,
+    "all": {
+      "n": 138147,
+      "readings": 138147,
+      "pairs": 245,
+      "triples": 51
+    },
+    "four": {
+      "10": {
+        "n": 10,
+        "readings": 10,
+        "pairs": 3,
+        "triples": 1
+      },
+      "20": {
+        "n": 20,
+        "readings": 20,
+        "pairs": 5,
+        "triples": 3
+      },
+      "pattern": "2..2.3......3..3...."
+    },
+    "any_four": {
+      "10": {
+        "n": 10,
+        "readings": 10,
+        "pairs": 2,
+        "triples": 0
+      },
+      "20": {
+        "n": 20,
+        "readings": 20,
+        "pairs": 5,
+        "triples": 1
+      },
+      "pattern": ".2......2..3....2.2."
+    },
+    "three": {
+      "10": {
+        "n": 10,
+        "readings": 10,
+        "pairs": 4,
+        "triples": 2
+      },
+      "20": {
+        "n": 20,
+        "readings": 20,
+        "pairs": 6,
+        "triples": 3
+      },
+      "pattern": "22..3....33...2....."
+    },
+    "reverse": {
+      "10": {
+        "n": 10,
+        "readings": 10,
+        "pairs": 0,
+        "triples": 0
+      },
+      "20": {
+        "n": 20,
+        "readings": 20,
+        "pairs": 0,
+        "triples": 0
+      },
+      "pattern": "...................."
+    }
+  },
+  "gaps": {
+    "missing": 38,
+    "empty": 0,
+    "all": {
+      "n": 140785,
+      "readings": 121434,
+      "pairs": 464,
+      "triples": 58
+    },
+    "four": {
+      "10": {
+        "n": 10,
+        "readings": 10,
+        "pairs": 3,
+        "triples": 1
+      },
+      "20": {
+        "n": 20,
+        "readings": 20,
+        "pairs": 6,
+        "triples": 3
+      },
+      "pattern": "...2..2.3.2.3.3....."
+    },
+    "any_four": {
+      "10": {
+        "n": 10,
+        "readings": 10,
+        "pairs": 2,
+        "triples": 1
+      },
+      "20": {
+        "n": 20,
+        "readings": 20,
+        "pairs": 3,
+        "triples": 1
+      },
+      "pattern": "....3....2........2."
+    },
+    "three": {
+      "10": {
+        "n": 10,
+        "readings": 10,
+        "pairs": 3,
+        "triples": 1
+      },
+      "20": {
+        "n": 20,
+        "readings": 20,
+        "pairs": 6,
+        "triples": 2
+      },
+      "pattern": "....2.3.2..2..2...3."
+    },
+    "reverse": {
+      "10": {
+        "n": 10,
+        "readings": 10,
+        "pairs": 3,
+        "triples": 1
+      },
+      "20": {
+        "n": 20,
+        "readings": 20,
+        "pairs": 3,
+        "triples": 1
+      },
+      "pattern": "22...3.............."
+    }
+  }
+}
