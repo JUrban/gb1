@@ -105,7 +105,7 @@ def packet_probes(root):
 
 def edition_probe(root):
     machine = SimpleNamespace(calibration=lambda _: None, cased=lambda x: x,
-                              for_translation=lambda ws: " ".join(w["tok"] for w in ws))
+                              for_translation=lambda ws: " ".join("⟨…⟩" if w.get("cls") == "U" else w["tok"] for w in ws))
     modules = {"edition": SimpleNamespace(machine=machine),
                "pipeline": SimpleNamespace(defaults=lambda: {"calibration": "synthetic"})}
     initial = {"A": words(("A", 5, 1, "alpha"), ("B", 5, 1, "beta")),
@@ -136,14 +136,14 @@ def edition_probe(root):
         c.cmd_edition(args)
         glued = words(("B", 5, 1, "¤beta"))
         applied, rejected = c.apply(glued, [edit("formula", 5, "1", "$u$")], page="B")
-        assert not rejected and c.collated_text(applied, lambda _: dict(tok="⟨…⟩")) == "$u$ beta"
+        assert not rejected and c.collated_text(applied, lambda _: dict(tok="¤beta", cls="U")) == "$u$ ⟨…⟩"
     a, b = [(published / f"{page}.md").read_text() for page in ("A", "B")]
     updated = json.loads((published / "pages.json").read_bytes())[1]
     assert updated["confidence_words"] == 3 and updated["words"] == 1
     assert a == body and "applied, in the text of [page 1](A.md)" in b
     assert b.count("> New synthetic note") == 2
     print("edition: B claims correction is in A, but uncollated A remains untouched; repeat of an untagged note appends a duplicate")
-    print("edition: filling a glued formula gives the unchanged neighboring word the formula's confidence and bypasses its previous mark")
+    print("edition: filling a glued formula preserves the neighbouring word’s uncertainty")
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as sandbox:

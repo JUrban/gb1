@@ -269,3 +269,34 @@ def test_machine_confidences_keep_the_original_population_after_collation():
         pass
     else:
         raise AssertionError("inconsistent confidence counts")
+
+
+def test_formula_and_unchanged_fragments_keep_separate_confidence():
+    from unittest.mock import patch
+    from edition import machine
+    with patch.object(machine, "cased", side_effect=lambda t: t):
+        for raw, expected in (("¤beta", "$u$ ⟨…⟩"), ("beta¤", "⟨…⟩ $u$"),
+                              ("alpha¤beta", "⟨…⟩ $u$ ⟨…⟩"), ("¤.", "$u$."),
+                              ("¤,", "$u$,"), ("¤", "$u$")):
+            src = [dict(pg="B", row=2, k=1, text=raw, struck=False)]
+            calls = []
+            def lookup(t):
+                calls.append((t["pg"], t["row"], t["k"], t["text"]))
+                return dict(tok=raw, cls="U")
+            out, skipped = C.apply(src, [edit(2, "formula", "1", "$u$", cert=99)], page="B")
+            assert not skipped
+            assert C.collated_text(out, lookup) == expected
+            assert all(x == ("B", 2, 1, raw) for x in calls)
+            assert len(calls) == int("beta" in raw) + int("alpha" in raw)
+            assert [x["cert"] for x in out if "cert" in x] == [99]
+            assert all(x["pg"] == "B" for x in out)
+            assert "cert" not in src[0] and src[0]["text"] == raw
+
+
+def test_uncertain_formula_does_not_demote_an_unchanged_word():
+    from unittest.mock import patch
+    from edition import machine
+    with patch.object(machine, "cased", side_effect=lambda t: t):
+        out, skipped = C.apply(toks((2, "alpha¤.")), [edit(2, "formula", "1", "x + y", cert=70)])
+        assert not skipped
+        assert C.collated_text(out, lambda t: dict(tok=t["text"], cls="H")) == "alpha [$x + y$?]."

@@ -200,3 +200,27 @@ D=advice/adviser/44-local-qwen
 python -B "$D/final_manifest.py" | diff -u "$D/final-manifest-counts.json" -
 GB_NO_1927=1 python -B "$D/packet_probe.py"
 ```
+
+## A formula touching a word or punctuation
+
+For Alice, the split of a token such as `¤beta` gave every piece
+the formula's certainty. Under a synthetic unread class U and a
+99% formula, that printed `$u$ beta` in place of `$u$ ⟨…⟩`. A
+punctuation-only suffix in `¤.` could turn into an unread gap. A
+low-certainty formula could instead make a high-confidence adjacent
+word look doubtful.
+
+The application step now records the original token and number in
+`fragment_of` on the surviving pieces, preserving the physical page
+and row. The renderer looks up the old class with that complete token
+and applies it to just the surviving letters. Only the supplied formula
+receives the new certainty. A period or comma from the original stays
+punctuation. The tests cover either side of the mark, both together,
+a plain formula, punctuation and an uncertain multi-token formula.
+See [tests/test_collate.py](../../../tests/test_collate.py) and the
+[synthetic packet check](packet_probe.py).
+
+Previously applied JSON lacks the new field. To measure any impact on
+a real edition, rerun `apply` and `edition` on copies of the original
+packets and compare the running sections. This check is synthetic.
+No claim of a changed published word and no production output edits.

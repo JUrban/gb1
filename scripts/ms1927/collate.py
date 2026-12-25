@@ -322,6 +322,28 @@ def new_toks(text, row, cert=None):
         out += [dict(text=t, row=row, k=None, struck=bool(i % 2), new=True, cert=cert) for t in re.findall(r"\$[^$]*\$|\S+", seg)]
     return out
 
+def formula_parts(t, formula, cert):
+    """Replace one mark. Neighbouring fragments still belong to the old machine word."""
+    left, mark, right = t["text"].partition("¤")
+    parts = [(x, True) for x in re.findall(r"\$[^$]*\$|\S+", formula)]
+    if mark and left:
+        parts.insert(0, (left, False))
+    if mark and right:
+        parts.append((right, False))
+    result = []
+    for x, supplied in parts:
+        piece = dict(t, text=x)
+        if result:
+            piece.update(k=None, new=True, anchor=(t["row"], t["k"]))
+        if supplied:
+            piece.pop("fragment_of", None)
+            piece["cert"] = cert
+        else:
+            piece.setdefault("fragment_of", dict(k=t["k"], text=t["text"]))
+        result.append(piece)
+    return result
+
+
 def apply(tokens, edits, rows=(), page=None):
     """(tokens after the edits, edits that could not be applied).  `rows`: the row frames of the page; text for one of
     them in which nothing was read is placed after the row above.  A row that is not among them is no address.
@@ -397,9 +419,7 @@ def apply(tokens, edits, rows=(), page=None):
                     T[i]["struck"] = False; T[i]["by"] = "valid"
             elif op == "formula":
                 i = idx[0]; t = T[i]; f = e["text"] if e["text"].startswith("$") else f"${e['text']}$"
-                txt = t["text"].replace("¤", f" {f} ", 1) if "¤" in t["text"] else f
-                parts = re.findall(r"\$[^$]*\$|\S+", txt)
-                T[i:i + 1] = [dict(t, text=parts[0], cert=e["cert"])] + [dict(text=x, row=r, k=None, struck=t["struck"], new=True, anchor=(r, t["k"]), cert=e["cert"]) for x in parts[1:]]
+                T[i:i + 1] = formula_parts(t, f, e["cert"])
             elif op == "replace":
                 first = min(idx); st = T[first]["struck"]; kk = T[first]["k"]
                 nt = new_toks(e["text"], r, e["cert"])
@@ -740,7 +760,10 @@ def collated_text(tokens, word_at):
         if t["struck"]:
             continue
         x = t["text"]
-        if t.get("cert") is not None:
+        fragment = t.get("fragment_of")
+        if fragment and not any(ch.isalnum() for ch in x):
+            piece = x                                       # e.g. the period in ¤.
+        elif t.get("cert") is not None:
             sure = t["cert"] >= 80
             if x.startswith("$"):
                 piece = x if sure else f"[{x} ?]"
@@ -749,7 +772,9 @@ def collated_text(tokens, word_at):
             else:
                 piece = machine.cased(x) if sure else f"[{machine.cased(x)}?]"
         else:
-            w = word_at(t)
+            w = word_at(dict(t, **fragment) if fragment else t)
+            if w is not None and fragment:
+                w = dict(w, tok=x)                          # inherit the original class only
             piece = machine.for_translation([w]) if w is not None else ("¤" if x == "¤" else machine.cased(x))
         if piece and not (piece == "⟨…⟩" and parts and parts[-1] == "⟨…⟩"):
             parts.append(piece)
