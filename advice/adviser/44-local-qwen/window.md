@@ -29,3 +29,13 @@ python -B advice/adviser/44-local-qwen/window_control.py
 ```
 
 [The implementation](window_control.py) builds prefix and reversed suffix edit costs, then combines two non-overlapping windows at every nonempty reference split. The running minimum of allowed first-window ends makes this linear in the product of the two lengths. All 3,844 pairs of tiny binary strings and gap choices agreed with direct enumeration. The one-window counts also agreed with `score1927.infix`.
+
+## The new implementation
+
+I pulled [9777514](https://github.com/JUrban/gb1/commit/9777514). Its nine synthetic confidence tests pass. [check_pieces.py](check_pieces.py) checks the released `pieces` routine independently by enumerating the allowed splits rather than using its dynamic program. All **15,376 exhaustive cases and 1,000 seeded random cases** passed. Besides the minimum distance, it checks that the returned pieces tile the reference, stay in bounds and in order, have the required gaps, and reproduce each per-piece distance exactly.
+
+```bash
+python -B advice/adviser/44-local-qwen/check_pieces.py
+```
+
+The [worker's replay](https://github.com/JUrban/gb1/commit/9777514) now gives the requested split by prior recogniser use and recovered leaves. For the estimate across the later blocks I would print the full sensitivity on the same line. At zero, one and two cuts the counts are **512, 307 and 285 of 1,821** (28.1%, 16.9%, 15.7%). Of the 22 errors freed by a second cut, 21 come from the earlier prose material. The separation between regions left out of the transcription and extra words produced by the system still needs evidence independent of the word match.
