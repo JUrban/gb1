@@ -2505,3 +2505,88 @@ designed). 37 tests pass.
 
 Running on the CPU: does the diary model (49,275 lines of one hand) read diary words it never saw?
 (`S/transfer/fh_unseen.py`, 1,500 lines of round 7 that are not in its training file).
+
+## Night of 24/25 Dec: textbook rules, literature, fifth review, and a reading exam (25 Dec, 00:14)
+
+**GPU decision.** The fourth and fifth baseline folds of a1 were given up (fold 3 stopped at epoch 5,
+`models/cv/_stopped_a1_f3_ep5`): three folds are read (540 lines, 3,247 tokens, **951 errors = 29.29 %**),
+which is enough for paired comparisons, and the slot goes to the question the owner asked. Running
+since 23:57: `w3` fold 0 = A1's fold recipe with consonant-skeleton targets (`--scheme r3`).
+
+**Textbook rules as data** (`data/agents/sigel/REPORT.md`, Opus; outline readings unchecked).
+Source: the Systemurkunde of 1902 in the manuals folder, a closed list of 92 + 8 short forms and the
+affix signs. 46 % of the running words of folds 0 and 1 are short forms, but only 14 % of the unseen
+words; 64 % of the unseen words have an affix or ending that is written short. Stem vowels are shown
+(each in its own way), only the unstressed e is not: r2 and r3 throw away what is on the paper. A
+check on the paper without any recogniser (ink width of 1,405 crops predicted from the signs a form
+contains, words outside the regression): R2 0.354 book form, 0.313 r1, 0.309 spelling, 0.301 r4,
+0.290 r2, 0.276 r3. Words per key for unseen words in a 60,352-word lexicon: book 1.11 (1.19 without
+pen pressure), r1 1.06, r2 2.17, r3 4.06, r4 5.06. Pen pressure seems absent in this hand (a against
+e/i/o: AUC 0.48). Its `written_form.py` is now scheme **b1** (`config/schemes.json`).
+
+**Literature** (`data/agents/transfer_lit/REPORT.md`, 41 sources). No published result on unseen
+words in shorthand at our scale. Written forms are supported as an addition (second output), not as
+a replacement; the firmer cause in the literature is reliance on a narrow vocabulary. Ranked: composed
+new words with a control of composed known words; written form as second output with a shuffled-table
+control; a word judge by shape attributes; optional letters; self-training on the pages to be read.
+
+**How much worse are letters read inside unknown words?** (`S/transfer/fh_unseen2.py bernays a1_lmb`,
+raw readings of folds 0-2, letter edit distance of each reference word against its aligned word.)
+
+| word in the fold's training pages | words | word right | letter errors | 10+ letters: letter errors |
+|---|---|---|---|---|
+| never | 475 | 18.3 % | 33.9 % | 33.2 % |
+| 1-2 times | 427 | 37.7 % | 24.9 % | 20.3 % |
+| 3-9 times | 591 | 60.7 % | 16.3 % | 14.6 % |
+| 10+ times | 1,359 | 80.8 % | 12.8 % | 5.5 % (25 words) |
+
+Consonants alone give nearly the same figures (32.4 / 24.1 / 16.1 / 12.0 %). So at equal length the
+recogniser misreads three to six times as many letters of a word it has not met: it has learned
+words, not signs. That is hypothesis H2 with a number on it, and a target that leaves out unwritten
+letters cannot repair it alone. (The same table for the diary hand, where the model had 49,275 lines,
+is being computed; a first count there: unseen words 29 % right against 68 % for words seen 10+ times.)
+
+**Fifth review** (`advice/Bernays-read-ahead.md` with kit; all code read before use). Its
+alignment patch for `cv_errors.py` is applied (commit af31b9b): unseen-word recall of a1 on folds 0-2
+is 204/475 = 42.9 % by aligned position (43.4 % before), and of 644 missed letter words 204 have an
+aligned hit in the 20 readings. Its proposal: a reader that may leave a hole, read on, propose a
+word the recogniser never offered, and say which piece of ink would settle it; first a blinded
+20-line trial. The trial is prepared (`data/agents/trial/`, packets by the kit's scripts, 10 lines
+per fold, seed fixed by the kit) and running with Opus agents as readers: one first attempt for all
+lines, then per fold one reader with the true next two rows and one with rows of another page, each
+going on to the "look again" stage. Readers work on copies outside the project folder; the rule
+"open nothing else" is by instruction only. Scores only when all answers are in.
+
+**A reading exam** (`data/agents/exam/`, built by an Opus agent that took no part in answering).
+90 words of the blind readings of folds 0 and 1, eight candidate words each, the true one always among
+them; a sheet shows the line, the enlarged outline, and for each candidate the printed dictionary
+outline and the writer's own outlines of words with the same beginning or ending. Two fresh Opus
+readers, one with the sheets, one with the text of the sheets only (control).
+
+| | all 90 | unseen, decoder wrong (40) | unseen, decoder right (30) | seen (20) |
+|---|---|---|---|---|
+| chance | 12.5 | 12.5 | 12.5 | 12.5 |
+| decoder's word | 44.4 | 0 | 100 | 50 |
+| best optical score among the eight | 53.3 | 25.0 | 86.7 | 60 |
+| trigram, both sides | 41.1 | 22.5 | 56.7 | 55 |
+| optical + trigram | 52.2 | 20.0 | 90.0 | 60 |
+| **Opus, text only** | **81.1** | **82.5** | 83.3 | 75 |
+| **Opus, with the sheets** | **94.4** | **95.0** | 100 | 85 |
+
+Sheets against text: 12 items right only with the sheets, none right only from text (sign test
+p = 0.0005). Both readers opened only their own folder (checked in their tool logs).
+What this does and does not show: with the right word among eight, a large model that knows German
+and logic picks it four times as often as trigram plus optical score, and the outlines add a
+further 13 points - so the knowledge a human reader brings is available and it is the missing
+piece on the judging side. It does not show reading: the true word was put among the candidates
+by the examiner, its position was given, some fillers are odd words a reader of German rejects at
+once (the examiner's own remark), and 40 items give about +-10 points. In the real readings the
+true word is among the 20 for 22.5 % of these 40. The bottleneck is therefore the proposer.
+Next: (1) where the true word stands among all 64,000 lexicon words by ink alone (running,
+`S/judge/lex_rank.py`); (2) an exam without help: candidates only from what a blind pipeline
+has (decoder word, the 20 readings, best lexicon words by ink), positions chosen by the
+decoder's confidence, "none of these" allowed; (3) cheaper judges on the same sheets.
+
+Code since the last entry: `train.py --aux2 SCHEME@LAYER` (second output layer for the written
+form while the top layer keeps the spelling), schemes definable in `config/schemes.json`,
+`--lr-mult`; 38 tests pass (commit dbb602f).
