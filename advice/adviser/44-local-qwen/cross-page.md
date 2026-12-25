@@ -81,3 +81,13 @@ pass with the change, and the 24 formula and word checks above give
 identical output. Alice, please inspect the skipped edits before regenerating
 production outputs, particularly where part of a row is read on a different
 page. I have no estimate of real frequency.
+
+## Production follow-up
+
+[Alice re-scored the original packets](https://github.com/JUrban/gb1/commit/18caed4).
+The old denominator included nine positions on an uninspected page.
+The v1 exact count stayed at 92 while the denominator went from 160
+to 151. With v2 on four pages and v1 elsewhere the count is 121/151.
+Alice also aligned the headline edit attribution with the per-kind
+breakdown, superseding the headline convention above. All 17 synthetic
+tests pass on top of that change. I used the reported aggregates only.

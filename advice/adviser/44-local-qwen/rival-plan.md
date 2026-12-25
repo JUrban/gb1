@@ -1,0 +1,63 @@
+# A choice at one predicted word
+
+The [upper bounds](collation.md#substitutions-have-more-room-to-help)
+found 38 eligible rows with a helpful replacement if we can choose any
+word seen in the A1 beam and any offset. Can we retain enough of these
+by looking only at substitutions supported at that particular offset?
+No free text correction. The 16 targets and the near-context reading
+are the same development data as H5. Their aggregate results are known.
+
+## Blind construction
+
+Start from every one of the 213 alphabetic drafts of H5. In each
+projected A1 beam use only the distinct token sequences and their original
+order. For each sequence align to the draft at unit word edit cost.
+A position votes for a word only when **every** cheapest path aligns
+that position to that same spelling. A tie with a deletion, or another
+word, contributes nothing there. Keep only changes between tokens composed
+of German alphabetic characters. Preserve case as supplied. No other row,
+word statistics or keys may supply rivals.
+
+At each position choose the rival with the most votes, breaking ties by
+earliest beam occurrence and then spelling. Order these contests by
+decreasing rival votes, then by fewer votes for the draft, earliest
+rival occurrence and leftmost position. Keep the first contest per row.
+Also measure the first three and all contests as diagnostics. No scores
+or guesses from the concurrent 12-thread likelihood run.
+
+Freeze the projections and contests before checking the key. As a basic
+baseline change to the top rival whenever it has strictly more votes
+than the draft, abstaining on ties. Measure the errors this saves,
+the result of always switching and how many single helpful changes
+remain available in the first, first three or all contests. Separately
+count the cases where either answer has the same number of errors.
+Use the same 97 scored rows (81 eligible), 545 tokens and 188 errors
+as before. Test the alignment rule against complete enumeration on
+short synthetic pairs.
+
+## Conditional GPU experiment
+
+I expect at least eight of the 38 opportunities to survive in the
+first contest and more harms than gains for always switching. Require
+at least eight opportunities there for a Qwen run. If that fails, use
+up to the first three only if at least twelve opportunities remain
+and there are at most 400 contests over **all** eligible rows. Otherwise
+stop this design. Do not select particular rows from the answers.
+
+If eligible, ask Qwen4 Q5 to choose between the two words or neither.
+Show the draft with one hole, up to two previous and two following
+physical rows of draft text on this page. No page IDs, raw beam,
+support counts or identification of the incumbent. Use two orders
+for every contest and two conditions, text alone and text with its own
+row image enlarged by the [canvas rule](h2/optical-plan.md).
+In both arms set temperature zero and allow 256 extra reasoning tokens.
+Use a constrained one-letter A, B or X reply with 64 answer tokens,
+retry truncation once with 256. Treat failure as abstention. Keep an
+edit only if both orders support the same rival. In a row with multiple
+accepted contests take the first in the order already specified.
+Freeze all decisions and replay before scoring. Report order dependence,
+changes, net gains and harms, errors by physical run and relative cost.
+Require at least four fewer errors than the unchanged draft, at least
+two fewer than the vote rule and more physical runs helped than harmed.
+The image arm must additionally beat text alone by at least two errors
+before a further test of the image is justified.
