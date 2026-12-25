@@ -70,20 +70,20 @@ def merge(left, right):
     return "unresolved"
 
 
-def bind(panels, responses):
+def bind(panels, responses, arms=ARMS):
     rows = {r["address"]: r for units in panels.values() for r in units}
     repeated = defaultdict(list)
     for result in responses:
         k = result["plan"], result["question"], result["row"]
         arm, order = result["arm"], result["order"]
-        require(k in rows and arm in ARMS, "Address")
+        require(k in rows and arm in arms, "Address")
         choices = rows[k]["choices"]
         require((arm, order) not in choices, "Duplicate choice")
         choices[arm, order] = physical(result["pick"], order)
         repeated[result["request"]].append(result["pick"])
     for r in rows.values():
-        require(len(r["choices"]) == len(ARMS)*len(ORDERS), "Missing order")
-        for a in ARMS:
+        require(len(r["choices"]) == len(arms)*len(ORDERS), "Missing order")
+        for a in arms:
             r["choices"][a] = merge(*(r["choices"][a, o] for o in ORDERS))
     groups = [v for v in repeated.values() if len(v) > 1]
     return dict(bodies=len(repeated), repeated_groups=len(groups), appearances=sum(map(len, groups)),
