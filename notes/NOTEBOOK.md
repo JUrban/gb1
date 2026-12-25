@@ -6415,3 +6415,35 @@ search; what I add is the labelled example they could not use.  The other three 
 Written up: `reports/hertz_checks.md` 2g; `notes/transcription_doubts.md`, last section, which
 `src/edition/build.py` now reads as well; edition pages 32, 33, 58, 59, 99, 106, 107 rebuilt (insertions
 only: 61 lines).  Reader tokens for the two checks: 163,681.
+
+## Plan C27: can the confidence marks be made honest on the 1927 notebook? (13:31; free: no reader, no GPU)
+
+**Why.**  The pages given out in `edition/ms1927` carry confidence marks from a calibration measured on
+the 1929/30 manuscript.  On this notebook they promise about half the error that is measured (12 %
+against 24 % on the nine later pages), and the page notes say so in words.  A mark that is known to be
+wrong by a factor of two is a weak product; the question is whether a re-measurement on the notebook's
+transcribed first pages repairs it for the later ones.
+
+**Measure** (`scripts/ms1927/confidence.py`, to be written before any figure is seen).  For every counted
+block the reference is aligned as an infix against the final reading in the writer's order (the same
+alignment as the score, with the path kept).  A word of the reading inside the block's window is
+*right* if it is matched, *wrong* if it stands for another word or is extra.  Words before and after the
+window are not judged.  Words the reading lacks cannot carry a mark and are counted apart.  Extra words
+include struck text and ink the editors left out, so the measure errs against the reading, as the
+score does.
+
+**Sets.**  Fit: blocks 1-10, `data/ms1927/LAY/readings_corrected_layout_layers` (the pages the chain was
+developed on; 348 errors in 2,207 words).  Test: blocks 12-21, `data/ms1927/C10_TL2/
+readings_corrected_layout_layers` (266 in 1,110).  Nothing of the test blocks enters the fit.
+
+**Fit.**  Two numbers: p' = sigmoid(a * logit(p) + b), by maximum likelihood on the fit set.
+
+**Expectations.**  (1) Test blocks as published: mean p about 0.88, share of right words 0.76 to 0.82;
+class H right in 85 to 90 % (promised: 90 or more, mean about 0.95), class M in 65 to 75 %.
+(2) After the fit: mean p' above the share of right words by 2 to 6 points still, because the fit pages
+are the easier ones (16 % against 24 % errors).  Probability 0.6 that the gap is 3 points or less.
+
+**Rule.**  Gap on the test blocks at most 3 points and a lower Brier score than before: the twenty
+published pages get the re-measured marks, with the fit and this test named in their note.  Gap larger:
+the marks stay, and the measured share of right words per class goes into the note in place of the
+sentence "too optimistic by about a factor of two".  In both cases the table is published.
