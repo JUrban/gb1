@@ -91,6 +91,20 @@ edition)     # verdicts of the review sample -> confidences -> proposals (+ Engl
   $PY src/edition/build.py
   $PY scripts/check_sources.py
   ;;
+corrected)   # chain of 25 Dec 2026: recogniser A1 -> text pass -> look-again pass (reports/corrector.md) into the edition
+  # The two passes are made by readers (large language models) outside this script:
+  #   $PY scripts/correct.py pages $NGRAM DIR/pages --known --pages ...                  -> text readers (config/corrector_known.md)
+  #   $PY scripts/look_again.py make-pages $NGRAM DIR2 $CORR/text_v1_opus --known --pages ... --gallery G   -> image readers (config/look_again_known.md)
+  # with NGRAM=data/readings_ngram_a1 (PROD=models/f2_joint_a1_p1r6z_s1/last.pt LM_ALL=models/lm_best_all, step read_all without re-ranking).
+  CORR=${CORR:-data/correct/a1_edition}
+  OUT=${OUT:-readings_a1c}
+  $PY scripts/look_again.py apply $NGRAM data/$OUT --stage1 $CORR/text_v1_opus --stage2 $CORR/look_v1_opus
+  $PY src/edition/proposals.py --readings $OUT ${MT:---translate}
+  $PY src/edition/unresolved.py --readings=$OUT
+  $PY src/edition/doubtful.py --readings=$OUT
+  $PY src/edition/build.py --readings=$OUT
+  $PY scripts/check_sources.py
+  ;;
 *)
   grep -E '^[a-z_]+\)' "$0" | sed 's/)\s*#/\t/'
   ;;
