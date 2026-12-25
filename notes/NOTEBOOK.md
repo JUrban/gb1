@@ -5259,3 +5259,33 @@ End to end on a fresh run folder (`data/ms1927/C10_TL2`: `passes layout`, the ni
 in as its answers, `passes text`, the reader's answers, `passes apply`): the page files and the
 instruction are byte for byte what the reader had, and the blocks score 51 | 91 45 78 33 60 22, 329 / 207
 (struck words removed 301 / 207), the figures of the hand-run arm.  `reports/pipeline.md` updated.
+
+## Plan: a layout record made on the recogniser's first reading (08:17; nothing run yet)
+
+**Why.**  In the new order the layout reader works before any reading pass, so the words it is shown
+are the recogniser's (55 % word errors on these pages against 46 % after the text pass and 23 % after
+both passes on pages 1-11).  Every record so far was made by a reader shown a corrected reading and
+then carried back.  The reader judges ink, not words; but page references such as "zu S. 12" and
+"Einschaltung s. S. 15" reach it also through the reading, and the links between pages are what the
+smaller reader lost.
+
+**Design.**  Two Opus readers, the frozen `config/layout.md` (file identical to the test readers'),
+the briefs of the test readers a and c word for word (only the folder names differ), the same grouping:
+pages 12-16; pages 10, 11, 20, 21.  Folders from `layout_pass.py make data/ms1927/C ... --sub readings`.
+Nothing else changes.
+
+**Measure.**  The new records and the old ones (carried) applied to the same two readings, blocks 10,
+12, 13, 14, 16, 20, 21 (1,372 words), insertions placed, drafts kept:
+(a) the writer's-order text-pass reading: old record **380 / 250** (per block 51 91 45 78 33 60 22);
+(b) the first reading itself: old record **564 / 391** (89 160 67 91 40 73 44; as read 772 / 584).
+Beside the scores: how many of the old record's struck rows, whole-row moves and links between pages
+the new one has, and the reverse.  (The text-pass reading in (a) was made with page files ordered by
+the old record; a text pass ordered by the new record would cost another reader and is not run: the
+test is of the record.)
+
+**Expectation.**  (a) between 365 and 395, i.e. within 15 of the old record, probability 0.6; the chain
+page 12 <- foot of 11 <- top of 15 found complete, probability 0.75 (then block 12 at 110 or below in
+(a)); if a link is missed the applier's note will name it.  Two Opus readers shown the same reading
+would differ too (block 14: 79 against the smaller reader's 63), so equality is not expected.
+**Rule.**  The new order is used as it stands if (a) is at 395 or below.  Above that I look at whether
+the loss is in links between pages or in word-level entries before anything is read in the new order.
