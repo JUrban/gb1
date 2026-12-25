@@ -1,0 +1,232 @@
+{
+  "published": {
+    "pages": 54,
+    "compared": 652,
+    "same": 504,
+    "doubtful": 148
+  },
+  "alignment": {
+    "pairs": 148,
+    "absent_second": 16,
+    "several_optimal_paths": 30,
+    "reader_order_changes_positions": 1,
+    "forward_differs_from_forced": 3,
+    "forward_sites_outside_all_optima": 0,
+    "uncertain_threshold": 0,
+    "always_three": 12,
+    "possible_three": 12,
+    "selected_always_three": 12,
+    "selected_possible_three": 12,
+    "selected_same_three_fixed": 12,
+    "selected_sites_outside_all_optima": 0
+  },
+  "questions": {
+    "forward": {
+      "inventory": {
+        "questions": 12,
+        "pages": 9,
+        "formulas": 60,
+        "sites": 83,
+        "distinct_first": 83,
+        "distinct_second": 83,
+        "by_displayed_rows": {
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 1,
+          "6": 4,
+          "9": 1
+        },
+        "by_kind": {
+          "one letter, two alphabets": 5,
+          "two German letters": 6,
+          "two other letters": 1
+        }
+      },
+      "coverage": {
+        "touched": 60,
+        "length": 10,
+        "uncovered": 0,
+        "complete_single": 47,
+        "complete_multiple": 3,
+        "complete": 50
+      },
+      "versus_forward": {
+        "question_losses": 0,
+        "question_gains": 0,
+        "formula_losses": 0,
+        "formula_gains": 0,
+        "site_losses": 0,
+        "site_gains": 0
+      },
+      "mask_all": {
+        "questions_with_extra": 2,
+        "formulas_with_extra": 2,
+        "extra_first_second": [
+          2,
+          1
+        ],
+        "fixed_agreement_first_second": [
+          0,
+          0
+        ],
+        "formulas_with_fixed_agreement": 0
+      }
+    },
+    "reverse": {
+      "inventory": {
+        "questions": 12,
+        "pages": 9,
+        "formulas": 60,
+        "sites": 83,
+        "distinct_first": 83,
+        "distinct_second": 83,
+        "by_displayed_rows": {
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 1,
+          "6": 4,
+          "9": 1
+        },
+        "by_kind": {
+          "one letter, two alphabets": 5,
+          "two German letters": 6,
+          "two other letters": 1
+        }
+      },
+      "coverage": {
+        "touched": 60,
+        "length": 10,
+        "uncovered": 0,
+        "complete_single": 47,
+        "complete_multiple": 3,
+        "complete": 50
+      },
+      "versus_forward": {
+        "question_losses": 0,
+        "question_gains": 0,
+        "formula_losses": 0,
+        "formula_gains": 0,
+        "site_losses": 0,
+        "site_gains": 0
+      },
+      "mask_all": {
+        "questions_with_extra": 2,
+        "formulas_with_extra": 2,
+        "extra_first_second": [
+          2,
+          1
+        ],
+        "fixed_agreement_first_second": [
+          0,
+          0
+        ],
+        "formulas_with_fixed_agreement": 0
+      }
+    },
+    "forced": {
+      "inventory": {
+        "questions": 12,
+        "pages": 9,
+        "formulas": 59,
+        "sites": 82,
+        "distinct_first": 82,
+        "distinct_second": 82,
+        "by_displayed_rows": {
+          "2": 2,
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 3,
+          "9": 1
+        },
+        "by_kind": {
+          "one letter, two alphabets": 5,
+          "two German letters": 6,
+          "two other letters": 1
+        }
+      },
+      "coverage": {
+        "touched": 59,
+        "length": 9,
+        "uncovered": 0,
+        "complete_single": 47,
+        "complete_multiple": 3,
+        "complete": 50
+      },
+      "versus_forward": {
+        "question_losses": 0,
+        "question_gains": 0,
+        "formula_losses": 1,
+        "formula_gains": 0,
+        "site_losses": 1,
+        "site_gains": 0
+      },
+      "mask_all": {
+        "questions_with_extra": 1,
+        "formulas_with_extra": 1,
+        "extra_first_second": [
+          2,
+          0
+        ],
+        "fixed_agreement_first_second": [
+          0,
+          0
+        ],
+        "formulas_with_fixed_agreement": 0
+      }
+    },
+    "forced_three_rows": {
+      "inventory": {
+        "questions": 10,
+        "pages": 9,
+        "formulas": 57,
+        "sites": 71,
+        "distinct_first": 71,
+        "distinct_second": 71,
+        "by_displayed_rows": {
+          "3": 2,
+          "4": 2,
+          "5": 2,
+          "6": 3,
+          "9": 1
+        },
+        "by_kind": {
+          "one letter, two alphabets": 5,
+          "two German letters": 4,
+          "two other letters": 1
+        }
+      },
+      "coverage": {
+        "touched": 57,
+        "length": 9,
+        "uncovered": 3,
+        "complete_single": 45,
+        "complete_multiple": 0,
+        "complete": 45
+      },
+      "versus_forward": {
+        "question_losses": 2,
+        "question_gains": 0,
+        "formula_losses": 3,
+        "formula_gains": 0,
+        "site_losses": 12,
+        "site_gains": 0
+      },
+      "mask_all": {
+        "questions_with_extra": 1,
+        "formulas_with_extra": 1,
+        "extra_first_second": [
+          2,
+          0
+        ],
+        "fixed_agreement_first_second": [
+          0,
+          0
+        ],
+        "formulas_with_fixed_agreement": 0
+      }
+    }
+  }
+}
