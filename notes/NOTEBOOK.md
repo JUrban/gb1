@@ -4787,3 +4787,41 @@ together (2 x 12.8 GiB).  So X1p starts as soon as the pre-training is gone and 
 rule "only if X1 gains 2 points" would have kept the card idle for the same hours and is dropped.
 Nothing of X1 has been read or scored at this point.  Scripts: `S/x1p_chain.sh`, `S/b1_later.sh`
 (the commands of `after_big_v6.sh`, unchanged).  Expectations as written.
+
+## What the chain's errors on 1927 pages 1-10 are made of; plan for a layout step (07:17)
+
+`scripts/ms1927/error_kinds.py ARM SUB` (evaluator; the scorer's alignment with a backtrace):
+
+| reading (2,209 words) | errors | wrong word | missing | extra | extra words in rows that are mostly extra |
+|---|---|---|---|---|---|
+| recogniser (arm C) | 832 | 512 | 175 | 145 | 23 in 7 rows |
+| + text pass | 602 | 293 | 176 | 133 | 37 in 9 rows |
+| + image pass (the chain) | 507 | 207 | 154 | 146 | 71 in 15 rows |
+| image-only reader (E) | 567 | 256 | 173 | 138 | 50 in 11 rows |
+| second look (E + C) | 490 | 249 | 125 | 116 | 60 in 13 rows |
+
+The passes halve the wrong words and leave the extra words where they were: 146 of the chain's 507
+errors are words the transcription does not have at that place.  I looked at the fifteen rows that are
+mostly extra (strips only): three are struck through (page 4 row 4, page 8 row 2 whole; page 7 row 28
+in its second half), and the image pass wrote them out: its instruction says nothing about struck ink,
+the image-only reader's says "left out", and that reader has neither struck row in its list.  The rest
+are short rows: a marginal insertion with a circled cross (page 5 rows 10-15), a starred insertion
+(page 2 row 10), headings and an outline (page 4 rows 18, 23), fragments in the margin.  So the
+ceiling for anything that handles struck text and insertions is about 70-80 of 507 errors on these
+pages (3 points), most of it not struck text but text standing somewhere else.
+
+**Plan: a layout step, built before any test (`scripts/layout_pass.py`, `config/layout.md`).**  A reader
+who does not read shorthand gets each page whole (reduced, rows framed and numbered, the two halves
+enlarged, the strips on demand) with the current reading as numbered words, and records: rows or words
+struck out; rows that are insertions and the place they belong to; rows set apart; the reading order
+where it is not top to bottom.  No word is changed.  `apply` writes three presentations of the same
+words: insertions moved (layers), struck words removed (nostruck), both (survive).  The reviewer's
+proposal of 07:11 (`advice/adviser/21-regions`: box, role and links before words) is the same idea from
+the detection side; this is the reader side, without a detector: the reader sees the whole page.
+
+*Development:* page images 1-11 (the fifteen rows above come from them) with the chain's reading; two
+Opus readers.  Expectation: struck removed 15-35 errors fewer of 507, words not found unchanged within 3;
+insertions moved between 0 and 30 fewer (I do not know where the transcription puts them).
+*Test, to be written down with its expectation after the development run and before any test page is
+read:* the nine later pages nobody has examined for layout (12-16, 78, 90, 91, 104) with the text
+pass's reading (T0a); pages 20 and 21 separately, as the known cases.
