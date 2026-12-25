@@ -2763,3 +2763,36 @@ the raw reading is too poor (dasjenige <- das, scheitert <- zeigt, vorlesungen <
 
 Next, on fold 0 with Sonnet (2 x 2): 120 worked examples from the other folds (raw, first, true), and
 the raw reading with the network's letter alternatives marked (`raw*`, from the frame posteriors).
+
+## Corrector: examples and letter alternatives add little; a vote adds nothing (25 Dec, 00:45)
+
+Fold 0, Sonnet, 2 x 2, one run per cell (1,076 tokens; A1 327):
+
+| page files | strict | best |
+|---|---|---|
+| v1 (raw, first, alternatives) | 234 = 21.75 % | 219 = 20.35 % |
+| + 120 worked examples from folds 1-2 (`correct.py examples`) | 222 = 20.63 % | 210 = 19.52 % |
+| + letter alternatives in the raw reading (`--fields raw,rawalt,first,alts`) | 227 = 21.10 % | 221 = 20.54 % |
+| + both | 228 = 21.19 % | 211 = 19.61 % |
+
+Main effect of the examples: -5.5 errors strict, -9.5 best (about half a point to one point; paired
+page bootstrap of each contrast includes zero, e.g. examples alone -2.27..+0.22). Letter alternatives:
+-0.5 / +1.5 errors: nothing. The examples cost 6k tokens per call and do no harm; they stay as an
+option. The marked letter alternatives are dropped. Differences of this size are at the level of the
+variation between runs, which these four cells show (the two contrasts for the alternatives: -7 and +6).
+
+Vote (`S/pc/vote.py`: every reader's row aligned to the first reading, majority per slot): Opus +
+Sonnet + Sonnet-raw-only gives 206 strict against Opus alone 205; changing only where two of three
+agree 214. Three Sonnet variants together 231 against the best single 234. Readers of unequal
+quality do not add up, and agreement as a filter costs more right changes than it removes wrong ones.
+
+So the text-only corrector is at its level: about 19-20 % (Opus), 20.5-22 % (Sonnet). What it cannot
+do is see. Next: a second pass with the row images (`S/la/`): the reader gets the page text with the
+first pass's reading and its changes, sheets of row images, single rows for enlarging, a gallery of
+997 labelled outlines from other pages (the trial's gallery for fold 0: no page of fold 0, no test
+page), and the notes on how the script writes vowels and endings from the exam primer. Pilot on eight
+pages of fold 0 (83 scored lines, 446 tokens: A1 156 = 35.0 %, Opus text pass strict 86 = 19.3 %, best
+77 = 17.3 %), one Opus and one Sonnet reader, both starting from the Opus text pass.
+
+`scripts/correct_api.py`: the same stage as an API call (page files in groups of consecutive pages,
+instructions and examples as cached system part, structured output). Not run: no credentials here.
