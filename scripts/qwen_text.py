@@ -85,10 +85,9 @@ def checked(reply, targets, preserve_spacing=False):
     return answer
 
 
-def read_page(folder: Path, page: int, ask, context="page", preserve_spacing=False):
-    text = (folder / "pages" / f"p{page:03d}.txt").read_text(encoding="utf-8")
+def text_groups(text, instructions, page, context="page"):
+    """Generate the exact reader requests with targets, including the first readings for validation."""
     blocks = page_rows(text, page)
-    instructions = (folder / "INSTRUCTIONS.md").read_text(encoding="utf-8")
     system = instructions.split("## What to deliver")[0].strip()
     if "## The order of the rows" in instructions:
         system += "\n\n## The order of the rows" + instructions.split("## The order of the rows", 1)[1]
@@ -106,13 +105,19 @@ Correct only the target rows. Never output commentary in a reading."""
     first = {k: m[1].strip() for k, block in blocks.items() if (m := FIRST.search(block))}
     keys = [k for k, s in first.items() if re.search("[a-zäöü]", s, re.I)]
     row = fields({"strict": {"type": "string"}, "best": {"type": "string"}, "changes": CHANGE})
-    answers = {}
     for i in range(0, len(keys), BATCH):
         group = keys[i:i+BATCH]
         target = {k: first[k] for k in group}
         shown = text if context == "page" else f"PAGE {page:03d}\n\n" + "\n\n".join(blocks[k] for k in group)
         prompt = shown.rstrip() + "\n\nReturn just these rows in order: " + ", ".join(group)
-        reply = ask(system=system, prompt=prompt, images=[], schema=fields(dict.fromkeys(group, row)),
-                    max_tokens=2600, tag=f"text/{context}/p{page:03d}/{i//BATCH}")
-        answers.update(checked(reply, target, preserve_spacing))
+        yield target, dict(system=system, prompt=prompt, images=[], schema=fields(dict.fromkeys(group, row)),
+                           max_tokens=2600, tag=f"text/{context}/p{page:03d}/{i//BATCH}")
+
+
+def read_page(folder: Path, page: int, ask, context="page", preserve_spacing=False):
+    text = (folder / "pages" / f"p{page:03d}.txt").read_text(encoding="utf-8")
+    instructions = (folder / "INSTRUCTIONS.md").read_text(encoding="utf-8")
+    answers = {}
+    for target, request in text_groups(text, instructions, page, context):
+        answers.update(checked(ask(**request), target, preserve_spacing))
     return {"page": page, "rows": answers}

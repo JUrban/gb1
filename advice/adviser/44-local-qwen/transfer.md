@@ -94,3 +94,36 @@ The two A1c run IDs in [the registry](runs.csv) include a projection
 per page. Raw decoder internals (including scores and spans) stay
 behind the projection. No evidence vocabulary or transcription lookup
 is needed. The global digest is for all pages in the prescribed order.
+
+### Local correction and replay
+
+Use the newly sealed optical projections as the only manuscript input.
+The local service must have the [registered model](readers.json) loaded.
+`plan` enumerates target groups without contacting the server. `read`
+can resume from the same directory. `replay` reconstructs every usable
+reply and both layers offline, including row and group status, and
+compares their hashes to the seal. Preserve the digest of each seal
+outside the output directory.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_transfer test_transfer_qwen)
+for mode in plan read replay
+do
+  python -B "$D/transfer_qwen.py" "$mode" --source "$PRIVATE/optical" \
+      --digest "$OPTICAL_SEAL_SHA256" --out "$PRIVATE/qwen" || exit 1
+done
+```
+
+Use the same group requests as `scripts/qwen_text.py`. The neutral
+introduction removes the specific 1929/30 course description. Two
+local requests can be in flight, one per page. The first ceiling is
+2,600 plus 2,048 tokens. Allow one retry at 4,096 plus 2,048 after a
+length cutoff, with the original prompt. No prompt shortening or
+alternate model. Keep the optical text in both layers on a repeated
+cutoff, invalid reply or failed schema check. Retain the affected row
+IDs with status `length`, `invalid` or `validation`. A `context` row
+was supplied as context only. A `read` row received a validated reply
+which can keep the first reading unchanged. Transport errors or
+changed files interrupt the job for recovery. Never count them
+as successful transcription. Any claim about correctness still
+requires a separate adjudication.
