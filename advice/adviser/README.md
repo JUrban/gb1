@@ -1,6 +1,12 @@
 # Independent Bernays research
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
+[Sealed two-notebook transfer](44-local-qwen/transfer.md) uses A1c on 5,018 detected lines, with local AMD Qwen4 correction queued separately from the independent Astra reading. [Reader and version index](44-local-qwen/provenance.md).
+
+[Complete 1927 index audit](44-local-qwen/cross-page.md#audit-of-the-complete-published-index-at-ff9f04e) verified 92 published entries. Preserve the 16,306 machine-scored word denominator alongside 19,398 rendered tokens.
+
+[Qwen likelihood ranking](44-local-qwen/gguf-plan.md#result-of-the-independent-cpu-pass) cost three errors. [Reviewing the 18 largest changes](44-local-qwen/risk-plan.md#results-on-the-frozen-87-rows) found all four new errors but also ten improvements. [Which alternatives were visible?](44-local-qwen/visibility.md)
+
 [Review of plan H](44-local-qwen/h-review.md) · Before H1, balance answer positions, retain abstentions and test a reversed sample. A reference candidate enters adjudication only.
 
 [Local H2 formula control](44-local-qwen/h2/README.md) · 27 of 190 expressions matched on seven annotated pages. In 17 generated expressions TeX commands appear to have turned into JSON control characters.
