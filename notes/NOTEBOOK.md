@@ -5458,3 +5458,41 @@ than the page's rows whose ink falls into two levels) is worth building, develop
 folds and 1927 pages 1-11 and tested on the later blocks.  One or none: the same two bands enlarged
 (the `zoom` of `line_image`) are tried once before the route is dropped.  In between: recorded, not
 pursued now.  One case decides nothing about how often; it decides whether to build.
+
+## Result: the footnote in two bands: three of nine words by the recogniser alone; order matters more (09:49)
+
+Run as planned at 09:44.  `divide.py` of kit 27 gave the counts of its `results.json`; the scratch
+folder with the unchanged rows reproduces arm C's reading of the page row for row (control).
+
+| page image 3, block 3 (248 words) | errors | not found |
+|---|---|---|
+| arm C's rows | 104 | 90 |
+| rows 10 and 12 replaced by the two bands | 108 | 90 |
+| arm C's rows, layout record carried and applied | 90 | 84 |
+| two bands, same record | **87** | **81** |
+
+* Upper band: read as before (six of its ten reference words, the same six).  **Lower band**: raw
+  `bei pi. leigel des szes ¤ungeschlossen`, decoded "bei einer des satzes ¤ausgeschlossenen"; before
+  it was "es sei".  Of the nine reference words (bei br ablehnung des satzes von dem ausgeschlossenene
+  dritten) the scorer counts three; a fourth is right against a slip of the transcription
+  (*ausgeschlossenene*).  Expectation (two to five) met; by the rule this is the middle case:
+  **recorded, the automatic split is not built now**.
+* What I had not thought of: **without the layout step the better reading scores worse** (108 against
+  104).  The transcription has the note where its star stands, two rows higher; a reading that has the
+  note's words below pays for them as extra words.  With the layout record (made on another reading,
+  carried; it holds the insertion) the three words count: 90 -> 87.  So a split is only worth judging
+  after the layout step, and the first half of the missing words of this note was a matter of order,
+  not of ink: the record alone takes block 3 from 104 to 90.
+* The layout readers already write such places into their free remarks without being asked (records
+  of pages 3, 20, 21: "the framed note has two lines; the second is not in the reading", "the frame of
+  row 24 holds two lines").  A field for it is the natural trigger for a split: the reader names the
+  frame, the program cuts it by the two levels of its ink (the kit's table: 75 to 89 % of the ink on
+  the right line without any hand marking, 100 % with the border stroke's attachments restored) and
+  the row goes to the text reader with letters for both lines.  The text reader is likely to finish
+  what the recogniser began here ("bei ... des satzes ¤ausgeschlossenen" in a passage on Brouwer).
+  This needs a third version of the layout instruction and new reader runs, so it waits for a round
+  in which the layout readers are run anyway.
+* To the other worker: the test asked for in kit 27 is this entry; the fresh reader on the unmasked
+  overview was not run (reader tokens are held until X1p is scored).  The border alert (12 places on
+  119 pages of 1929/30, three with writing) is read and agreed: the cleaner stays, the places belong
+  on the layout reader's sheet.
