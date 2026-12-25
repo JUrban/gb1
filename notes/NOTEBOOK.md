@@ -3336,3 +3336,25 @@ git; the repository's local helper reads only that file).  `git push origin mast
 Next in the direction of the user's question: the untrained reader on another hand (Faulhaber check pages
 with a gallery cut from a few other diary pages), which needs word crops for that hand first.
 
+## The untrained reader on another hand: plan, before the run (25 Dec, 02:35)
+
+Question: is the eye's result a property of Bernays's manuscript (logic, a small vocabulary, the gallery of
+the same notes), or does it carry to another writer and another kind of text?  Faulhaber's diaries: same
+shorthand system, another hand, everyday and church matters, many abbreviations, lines twice as long.
+
+* Pages to read: check scans 10003/00032 and 10003/00040 (scan numbers divisible by 8: no recogniser was
+  trained on them; 25 aligned lines, about 480 words).  Each line is shown as two half rows (cut at the
+  widest gap near the middle), so a strip is about as long as a manuscript row.
+* Key to the hand: word crops of the three training scans before the first page (10003/00029-00031, about
+  1,250 transcribed words), cut by forced alignment with the diary recogniser.  About as much transcription
+  as the eight-page gallery of the Bernays test.
+* Instructions: `config/eye.md` with the manuscript-specific sentences replaced (`eye_fh.py instructions`):
+  subject line, no formulas, abbreviations as written, no remark on this writer's shading.  One Opus reader,
+  about 110 tool calls, as before.
+* Reported: word errors with punctuation and case ignored, per page and together; outlines left open.  For
+  comparison the diary recogniser `p1_fh_r6z_s1` (trained on 49,275 lines of this hand) on the same lines,
+  greedy and with lexicon + diary language model.  That recogniser has seen 40 times more of this hand than
+  A1 has of Bernays, so it is expected to be ahead; the question is the reader's own level, against its
+  19 % with the eight-page gallery on Bernays.
+* One run.  Whatever comes out is reported.
+
