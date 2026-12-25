@@ -224,6 +224,42 @@ The same packet answers part of the question on 41.09: rows 41.04 to 41.06 are r
 of shared antecedents, `A -> (A' -> B)`, `A -> (A' -> C)` / `A -> (A' -> B & C)` in Fraktur, as transcribed.
 Which schema "das obige Schema" of 41.09 points to is a question about the argument, not about the ink.
 
+## 2d. Page 39 read as a whole, with nothing of page 39 in the gallery (25 Dec 2026)
+
+The reviewer's request (`advice/adviser/08-edition`): the chain's proposal for the untranscribed row 39.10,
+"zur [Ding?] gehören", was made by a reader who had rows 2, 4 and 11 of the same page before it with
+*Ding* and cited them; read it again without that.
+
+**Material.**  One Opus reader, the image-only reading of `config/eye.md`: the 22 row images of page 39,
+no reading of any kind, and a gallery built without page 39 and without the six test pages (1,158 spellings;
+*Ding* from 68.02 and 105.23, *Dinge* from 46.02, 88.11, 108.13, *Menge* from 92.12, 104.22, 105.22, 112.17).
+No candidate word was named to the reader; it was asked to compare every recurring noun with the gallery
+and to say where two gallery words fit equally.  103,000 tokens; its log shows no file outside its folder.
+
+**Result.**  The reader wrote *Menge* in all five places the transcription has as *Ding* / *Dinge* (rows 2
+twice, 4, 7, 11) and in row 10, and reported no noun that fitted two gallery words equally:
+
+| row | transcription | blind reading |
+|---|---|---|
+| 2 | Ding ¤ . ¤ soll heissen ¤ gehört zur Ding ¤ | menge a . ¤ soll heissen k gehört zur menge a |
+| 4 | dieser Ding gehören, so muss auch ¤ dazu gehören. | zur menge gehören , so muss auch ¤ dazu gehören . |
+| 7 | … und sonst kein Element zu den Ding | … und sonst keine elemente zu der menge |
+| 10 | (not transcribed; chain: betreffenden ¤ zur [Ding?] gehören und die für ¤ sind auch erfüllt, weil) | betreffende ¤ zur menge gehört und die für ¤ sind auch erfüllt , weil |
+| 11 | … für den Fall, dass 5 dieser Dinge gehört. | … für den fall , dass 5 zur menge gehört . |
+
+On the transcribed rows the reading differs from the transcription in 21 of 98 words: 5 are the noun
+itself, 4 the article or preposition before it, 4 are single letters where the transcription has a formula
+mark, 5 are inflection endings (which the script often leaves out) and 3 are other words.  With 2a (matching against labelled examples, with controls) and
+2b (the same method tells *Dinge* from *Mengen* on row 108.12) this is the third independent test and the
+first in which nobody proposed the word.  Row 10 is entered among the checked doubts and is shown on the
+edition's page 39; the chain's proposal stays as the chain made it.
+
+**Two other places of the page, not settled.**  Row 8: the transcription ends "die ersten Axiome wahr?"
+with the transcriber's question mark; the reader wrote "bis" (no gallery example for either reading was
+used, certainty 78).  Row 19: the transcription's "Strichungsverfahren" against the reader's
+"Betrachtungsverfahren" (certainty 62; *Strichung* is not in the gallery, and the transcription's word
+is the one that fits the striking-out of formulas in rows 16 to 18).  Neither is entered as a doubt.
+
 ## 3. Still to do
 
 * 121.13 (the unknown noun), 120.13 (*umkehrbar eindeutige*), 124.03: the `transfer` packet, with a gallery.

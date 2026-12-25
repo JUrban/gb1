@@ -3958,3 +3958,18 @@ of page 26.  Both were marked U in the alignment and are now X with the note of 
 readings were right, which is two more blind confirmations).  No other U row has such a note.  Edition
 regenerated (proposals, unresolved, doubtful, pages): **595 proposals, 3,260 words (H 1,764, M 1,444, L 52)**,
 573 untranscribed shorthand rows; README and `reports/corrector.md` updated.
+
+## Page 39 re-read without its own outlines: Menge in all six places (04:33)
+
+Reviewer's point on 39.10 (possible anchoring on the transcription's *Ding*).  One image-only Opus reader,
+whole page, gallery without page 39, no candidate word named (103k tokens, log clean): *Menge* in rows 2
+(twice), 4, 7, 10 and 11; no noun reported as fitting two gallery words.  Third independent test after the
+matching test and the 108.12 control, and the first with no word proposed.  Row 10 entered among the
+checked doubts (`notes/transcription_doubts.md`); details in `reports/hertz_checks.md` 2d.  Rows 8
+("wahr?" / "bis") and 19 ("Strichungsverfahren" / "Betrachtungsverfahren") stay open and are not entered.
+
+**The checked doubts were not on the edition's pages.**  Sixteen places on seven pages (16, 35, 37, 38, 39,
+40, 60) where blind readers support another wording than the transcription stood only in the notes: the
+page of the edition and the translation said "evident" on page 37 with no hint that the ink has
+"abundant".  `src/edition/build.py` now prints them as a table at the head of block D of the page, with a
+pointer under the translation; transcription, block E and the translation are unchanged.

@@ -140,10 +140,11 @@ orders (`reports/investigation.md`).  Still not checked by a human reader of Gab
 | 37 | 23 | ist hier evident, weil | ist hier abundant, weil | stem |
 | 38 | 11 | ein unabhängiges in ab wendnts Axiomsystem | ein unabhängiges inabundantes Axiomsystem | the transcriber's letters are the word; detached *in* and a dot |
 | 38 | 16 | bei Zulassung evidenter Sätze | bei Zulassung abundanter Sätze | stem, no prefix |
-| 39 | 2 | Ding ¤ . ¤ soll heissen ¤ gehört zur Ding ¤ | Menge … gehört zur Menge | both places: open hook at the start, not the closed loop of *Ding*; matched blind against labelled examples with controls (`reports/hertz_checks.md`, 2a) |
+| 39 | 2 | Ding ¤ . ¤ soll heissen ¤ gehört zur Ding ¤ | Menge … gehört zur Menge | both places: open hook at the start, not the closed loop of *Ding*; matched blind against labelled examples with controls (`reports/hertz_checks.md`, 2a); a reader given the whole page and a gallery with no outline of page 39, and no candidate word, wrote *Menge* in all five places (2d) |
 | 39 | 4 | dieser Ding gehören | dieser Menge gehören | the same test (the weakest of the five: hook reduced, second choice *Dinge*); grammar |
 | 39 | 7 | sonst kein Element zu den Ding | … zu der Menge (the article not examined) | the same test |
 | 39 | 11 | dass 5 dieser Dinge gehört | dass 5 dieser Menge [an]gehört | the same test; no plural ending seen |
+| 39 | 10 | not transcribed; the reading chain, which had rows 2, 4 and 11 with *Ding* before it, proposed: betreffenden ¤ zur [Ding?] gehören | [das] betreffende ¤ zur Menge gehört | the whole-page reading without page 39 in the gallery (2d); the chain's own image reader had noted that the outline alone looks like *Menge* |
 | 40 | 25 | `B ∨ C → {(B → A) → ((C ∨ C → A) → A))}` | `B ∨ C → {(B → A) → ((C → A) → A))}`: a single C | two blind readers of the row image (anonymous crop among nine other formula rows, 25 Dec 2026) agree symbol for symbol; both count four opening and five closing brackets in the ink, so the surplus bracket is the writer's and the doubled "C ∨" is not on the paper; `reports/hertz_checks.md` section 2c |
 | 40 | 12–13 | durch [Vertauschung?] auf die [Evidenz?] | durch Verzicht auf die Abundanz | noun in -nz of the same stem, no prefix seen; *Verzicht* 55–75 % on a faint strip.  *Inabundanz* would suit the sense better and is not what the readers see |
 | 35 | 4 | evidente Implikationsformel | eigentliche Implikationsformel | all four readers and the recogniser; not the stem of pp. 37–40 |

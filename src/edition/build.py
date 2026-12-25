@@ -110,6 +110,28 @@ def image_observations(page: int):
     return _OBS.get(page, [])
 
 
+_INK = None
+
+
+def ink_checks(page: int):
+    """Rows of the section "Checked against the ink by independent readers" of notes/transcription_doubts.md
+    that concern the page: [[row, transcription, reading supported by the ink, evidence]].  They are shown on
+    the page next to the transcription, which itself is never changed."""
+    global _INK
+    if _INK is None:
+        _INK, sec = {}, False
+        for ln in open(f"{ROOT}/notes/transcription_doubts.md", encoding="utf-8"):
+            if ln.startswith("## "):
+                sec = ln.startswith("## Checked against the ink")
+                continue
+            if not sec or not ln.startswith("| ") or ln.startswith("| page") or ln.startswith("|---"):
+                continue
+            cells = [c.strip() for c in ln.strip().strip("|").split("|")]
+            if len(cells) == 5 and cells[0].isdigit():
+                _INK.setdefault(int(cells[0]), []).append(cells[1:])
+    return _INK.get(page, [])
+
+
 def line_kinds(d, imf):
     """What each segmented line is: T transcribed, U shorthand without transcription, F formula only, X not text."""
     kinds = {}
@@ -204,6 +226,15 @@ def build_page(page: int, manifest: dict, readings: dict | None = None, ctx: dic
     L.append("## D. Diplomatic reading, line by line\n")
     L.append("Wording of the expert transcription placed on the manuscript lines. "
              "`⟨…⟩` not transcribed; `[Wort?]` doubtful; `~~…~~` struck out; `[…]` editorial supplement; `_…_` underlined; `$…$` formula.\n")
+    ink = ink_checks(page)
+    if ink:
+        L.append(f"**Read differently from the ink at {len(ink)} place{'s' if len(ink) > 1 else ''} (not applied).** Model readers who were not told "
+                 "the transcription's wording read the outline itself; how each place was tested is in the last column. No human reader of "
+                 "Gabelsberger has checked these yet, so the transcription below, block E and the translation are left as they are "
+                 "(`notes/transcription_doubts.md`).\n")
+        L += ["| line | transcription | supported by the ink | how tested |", "|---|---|---|---|"]
+        L += ["| " + " | ".join(c) + " |" for c in ink]
+        L.append("")
     rd = (readings or {}).get(page, {})
     ctx = ctx or {}
     mr = machine.page_report(page, line_kinds(d, imf), ctx.get("bank"), ctx.get("ridx"), ctx.get("sub", "readings"),
@@ -257,6 +288,9 @@ def build_page(page: int, manifest: dict, readings: dict | None = None, ctx: dic
         if en_path and os.path.exists(en_path):
             en = [p for p in re.split(r"\n\s*\n", open(en_path, encoding="utf-8").read().strip()) if p.strip()]
             L.append("Translation of block E; `{Tr.: …}` are translator's notes. Nothing is supplied for untranscribed spans.\n")
+            if ink:
+                L.append(f"The translation follows the transcription; at {len(ink)} place{'s' if len(ink) > 1 else ''} on this page the ink "
+                         "supports another wording (table at the head of block D).\n")
             L += [en[i] + "\n" for i in idx if i < len(en)] if idx else ["(see the page on which the paragraph begins)\n"]
         else:
             L.append("(not yet translated)\n")
