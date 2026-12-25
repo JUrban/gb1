@@ -2,6 +2,8 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
+[Second formula readings](47-formula-marks/README.md) can agree at a deleted mark in a synthetic example. [Qwen agreement](44-local-qwen/h2/agreement.md) recovered 11 of 81 longer expressions on five development pages.
+
 [The small word before Ordnung](45-ordnung/README.md) · No distinct second outline on 124.03. The four-way matcher got only 9/16 controls right. Two earlier shapes [never reach any row](46-unassigned/README.md). Restoring them produces *einen*, including in the [upside-down control](46-unassigned/README.md#result-on-12403).
 
 [Qwen word choice](44-local-qwen/rival-plan.md#result-on-16-development-pages) reduced 188 errors to 184. [Correct versus rotated images](44-local-qwen/rival-control.md) is the follow-up. [Skipping a third of requests](44-local-qwen/triage.md) missed the accuracy target. [H10 scoring check](44-local-qwen/page-cost.md) found the same errors by row and page on eleven frozen versions.
