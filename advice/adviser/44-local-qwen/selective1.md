@@ -53,3 +53,31 @@ example in any request.
    full (10,000 whole-page draws, seed 4441, descriptive only).
    Adjacent pages are dependent. Even success would warrant a timed
    scheduling experiment, not a change to the running readers.
+
+### Reproduce the short reader and the ranking
+
+[Reader and ranking](selective1.py) · [Retry, coverage and replay tests](test_selective1.py)
+
+Keep the [CPU runtime and alias](choice-plan.md#procedure). Use
+private empty paths. The two orders have 317 decisions each over
+22 pages, with 44 requests in total before any retries. The longest
+prompt has 11,462 characters. Preparation copies only the recogniser
+fields to the packet. Neither inference nor ranking takes a path to
+the historical reference.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_selective1 test_selective_choice test_choice)
+python -B "$D/selective1.py" stage --packet "$PACKET" --data "$DATA"
+sha256sum "$PACKET"/{INSTRUCTIONS.md,sources.json,pages/*.txt} >"$PRIVATE/inputs.sha256"
+for mode in plan read
+do
+  python -B "$D/selective1.py" "$mode" --packet "$PACKET" --out "$SHORT" || exit 1
+done
+sha256sum "$SHORT/frozen.json" >"$SHORT/answers.sha256"
+python -B "$D/selective1.py" rank --packet "$PACKET" --out "$SHORT"
+sha256sum "$SHORT/plan.json" >"$SHORT/plan.sha256"
+sha256sum --quiet -c "$PRIVATE/inputs.sha256"
+sha256sum --quiet -c "$SHORT/answers.sha256"
+```

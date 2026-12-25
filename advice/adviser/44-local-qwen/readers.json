@@ -160,5 +160,15 @@
     "model": "frozen Qwen4 GPU and CPU answers",
     "protocol": "rank by changes under order reversal and replace half the groups with full strict answers",
     "inference": false
+  },
+  "a1-fold1-history": {
+    "model": "cv/a1_f1/last.pt",
+    "language_model": "cv/lmb_f1",
+    "checkpoint_on_disk_sha256": "fab61b5fa956e0e9e50145174261461546c2761866f80ebeef0ee4f4e490cbad"
+  },
+  "selective-ranking": {
+    "model": "frozen Qwen4 CPU choices",
+    "protocol": "four fixed ranks from two orders and the displayed beam",
+    "inference": false
   }
 }
