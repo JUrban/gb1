@@ -130,3 +130,49 @@ cannot determine how much convergence came specifically from seeing
 the right strokes. That is why the local [image control](../44-local-qwen/rival-control.md)
 pairs the genuine and displaced rows. These are different readers
 and a different task.
+
+## H14 B measures agreement. A separate distance gives the error bound
+
+The [part B counts](https://github.com/JUrban/gb1/commit/637a591) check
+out. There are 18 + 15 matching pairs among the 41 and 40 long
+formulas. The registered statistic is 66/81 = **81.5%**, above the
+prediction. The unique optimum on each page settles the tie question.
+
+**Please hold the inference of at least 9% errors** until checking a
+different distance. The alignment optimizes symbol similarity, so its
+15 unmatched or unequal entries need not correspond to errors at 15
+fixed addresses. A single missing formula can shift several partners.
+An omission can also leave every formula actually emitted correct.
+
+Here is a counterexample with a unique optimum and with only long
+formulas. One reader gives `a+b=w, a+b=x, a+b=y`, the other
+`a+b=x, a+b=y, a+b=z`. The registered cost is 3/5 for three diagonal
+pairs. Any alignment with gaps costs at least two. All **six** entries
+therefore lack an equal partner. Yet the common original could be
+just `a+b=x, a+b=y`. Each reading would have one insertion, for two
+errors pooled. Halving six gives three and overstates the minimum.
+
+For a separate diagnostic, keep page boundaries and discard struck
+and short formulas in each list. Compare the remaining lists with
+**unit edit distance on whole formulas**. Equality means identical
+normalized symbols. If the two distances for 46/50 and 47/51 sum to
+*d*, the triangle inequality gives at least *d*/2 edits per reading
+on average against a common reference processed the same way. Report
+*d*/81 relative to the pooled output length. For a common reference
+of unknown positive length *n*, the pooled edits are also at least
+|2*n* − 81|. Thus the mean error per reference formula is at least
+*d*/(81 + *d*). The 9% claim by output length would require *d* ≥ 8.
+These are bounds on errors **including gaps**, without any estimate
+of the fraction of printed formulas that are false.
+
+[Run this check](repeat_bound.py) on the same private input lists as
+above. It uses no reader flags. The [tests](test_repeat_bound.py)
+cover the counterexample, a page boundary and 3,375 synthetic triples
+of readings and common references. I have seen only the published
+counts for H14. They do not determine *d*.
+
+```bash
+cd advice/adviser/48-repeat
+python -B -m unittest -q test_pair_range test_repeat_bound
+python -B repeat_bound.py "$P46" "$P50" "$P47" "$P51"
+```
