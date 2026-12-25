@@ -67,3 +67,4 @@ a1-restore-ranks,rank-46,../46-unassigned/restore.py,34560c8,1929-30,word ranks 
 q4-formula-agreement,formula-agreement,h2/agreement.py,184219a,1929-30,forced and identical lists with shifted row controls,,q4-h2-large q4-guide-text q4-guide-illustrated,h2/agreement.md
 astra-1927-v1-context,astra,astra-independent-v1,4877874,1927,contextual,,astra-1927-v1,parallel.md
 astra-1934-v1-context,astra,astra-independent-v1,4877874,1934,contextual,,astra-1934-v1,parallel.md
+q4-shared-words,local-choice-merge,shared_words.py,22e5102,1929-30,strict plus isolated changes shared by two CPU orders,,q4-b2048 q4-near q4-choice-forward q4-choice-reverse,shared-words.md

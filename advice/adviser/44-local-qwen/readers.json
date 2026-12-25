@@ -131,5 +131,9 @@
   "formula-agreement": {
     "model": "Ordered intersection of frozen Qwen4 expressions",
     "inference": false
+  },
+  "local-choice-merge": {
+    "model": "Word alignment across existing Qwen4 GPU and CPU outputs",
+    "inference": false
   }
 }

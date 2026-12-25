@@ -47,3 +47,24 @@ This is development work on 1929/30. No transfer or reserved pages.
 Use the same pinned CPU and GPU answers offline. This test adds
 computation to the full correction and claims no token savings.
 Record a new derived run and leave the underlying answers untouched.
+
+[Implementation](shared_words.py) · [Synthetic checks](test_shared_words.py)
+
+The alignment test uses forward and backward edit costs. A deletion
+is possible whenever the costs on its two sides plus one equal the
+optimum. Exclude such a position. Otherwise require exactly one
+partner whose two costs and substitution cost equal the optimum.
+Direct enumeration of all optimal paths agrees on all 3,969 pairs of
+binary sequences up to length five.
+
+After the [choice evaluation](choice-plan.md) finishes, retain its
+JSON result alone in `$CHOICE/counts.json`. Check the prompt and answer
+seals, then use offline replay for both parent experiments.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_shared_words test_choice test_choice_eval)
+python -B "$D/shared_words.py" --packet "$PACKET" --choice "$CHOICE" \
+    --data "$DATA" --pilot "$RUN" --later "$NEXT" --out "$PRIVATE/combined.json"
+```
