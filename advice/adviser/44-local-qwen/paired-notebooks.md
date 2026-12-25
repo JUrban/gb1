@@ -1,0 +1,104 @@
+# Independent notebook comparison before opening any answers
+
+This specifies the [transfer audit](transfer.md) in more detail.
+The counts available so far concern the inputs and progress only.
+The evaluator must run separately, after the 173 complete first
+Astra readings, its independent contextual pass and the 173 local
+pages are frozen. Require the complete matching roster, verified
+page, geometry, projection and parent digests, and successful offline
+Qwen replay. Do not feed any comparison back into either reader.
+Keep disagreements and per-page outputs private. No exclusions or
+manual edits to the agreed page set.
+
+The primary comparison is **Astra's first diplomatic layer against
+Qwen strict**. Compare the same locations to the A1c first layer as
+a paired baseline. Contextual revisions and conjectures have their
+own records and cannot be substituted into these two comparisons.
+Report 1927 and 1934 separately, both for the six fixed audit pages
+(A052, A036, A005 and B062, B021, B038) and across each full notebook.
+These six are fixed examples spanning row-count strata. They are
+not a random sample. Do not use the published edition or a reference
+transcription for this comparison.
+
+## Align the physical records before looking at words
+
+1. Check for duplicate or foreign row numbers, missing proposals,
+   repeated region identifiers, missing boxes for supplemental
+   regions, incorrect page bindings and changed order in a local
+   layer. A technical integrity failure prevents a final result.
+   Record the failure without trying to match texts. Every proposal
+   needs a disposition, including empty and discarded rows.
+2. Form a bipartite graph on each page. One set of vertices is the
+   detector's physical rows. The other is Astra's region records.
+   Edges are explicit row references. Use connected components, never
+   spelling similarity, as the units of comparison. A region can
+   cover multiple detector rows, and several regions can split one
+   row. Never duplicate a local line. Keep regions without any proposal
+   as supplemental regions. Count them, their roles and nonblank
+   readings separately. A supplemental region cannot be matched
+   automatically on the basis of its neighbours.
+3. Count all 1:1, split, merged and many-to-many components, including
+   discarded regions, and the number of proposals they cover. For
+   every pair of components with proposals, count physical interleaving
+   when their row spans overlap, reading-order interleaving when their
+   region spans overlap, and inversions when both orders are definite
+   and disagree. Report the two interleaving flags separately, with
+   their intersection. Keep order within a component as recorded by
+   each reader. No translation across adjacent components.
+4. Distinguish a structural omission, a nonblank versus blank reading,
+   a model group failure, a context-only proposal, a discarded region,
+   and an explicit gap. None alone proves omitted handwriting.
+   Report cancellation, addition and doubtful-reading markers in
+   Astra separately. There is no independent cancellation or layout
+   decision on the local text pass.
+
+## Literal content and coverage
+
+Keep rows of the local layer in physical order and Astra regions in
+their frozen reading order. Never read notes or conjectures as text.
+For literal agreement, project inline dollar-delimited math to one
+placeholder per expression. Retain the local formula marker. Ignore
+differences of whitespace only, normalize Unicode to NFC, and treat
+each formula marker as a separate position. Count exact complete
+component matches including punctuation and case. Also report
+agreement in words using Unicode letter or digit runs and case
+folding, without punctuation or formula marks. This handles the
+lower-case local convention and German sharp s. No stemming,
+modernization, synonym match or reordering.
+
+Exclude from these two conditional comparisons any component with
+a discarded or ancillary nontext region, an explicit illegible span,
+doubt brackets, cancellation or addition markup, uncertain math
+boundaries or unparsed editorial markup. Count every reason and
+their union **before** computing agreement. Do not drop a low
+confidence record on confidence alone. Keep failed local groups at
+the optical fallback. Include one-sided blanks. Tabulate two-sided
+blanks separately and give them no credit. Also give exact matches
+as a share of all components with proposals. Report 1:1 components
+separately. For comparisons between local layers use the same
+eligible component set and report changes on both sides.
+
+For each eligible component report word edit distance divided by
+the longer token count. Pool by summing distances and denominators
+before division. Split the totals by notebook and report how many
+components got closer to or farther from the independent reading.
+A matched empty pair adds zero to both sums. Show components and word
+counts kept out of the comparison. Compute formula **count agreement**
+and counts with a shortfall or excess wherever math is unambiguous,
+including rows with zero markers. The local text reader has no symbol
+prediction. Symbol edits and formula precision or recall require
+independent reference work and a separate visual pass. Agreement with
+Astra cannot establish accuracy or a word error rate.
+
+## Manual follow-up
+
+For each of the six pages retain the complete original image and
+geometry in the private audit packet. Inspect the complete page for
+undetected writing. Record cancellations, marginalia, continuations,
+word and formula locations before presenting competing readings.
+Include the agreements. Keep an unresolved decision when evidence is
+insufficient. Compare literal readings, then examine contextual and
+conjectural layers separately with their parent links. A later
+adjudicator's new evidence or proposed revision must have its own
+identity. A claim about correctness needs an independently justified
+reference, ideally including a shorthand specialist.
