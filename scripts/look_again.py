@@ -157,10 +157,75 @@ def merged(stage1_rows, stage2_rows):
     return rows
 
 
+DITTO = "„"
+
+
+def expand_dittos(texts):
+    """Ditto marks spelled out: {row: text} of one page (every row that has text) -> {row: (text, source row,
+    [(position, word copied)])} for the rows that change.
+
+    The image reader writes what is on the paper, so a row that repeats the row above with ditto marks comes
+    back as `¤ „ „ ¤`.  The reading text needs the words.  A run of k >= 2 marks that fills the whole stretch
+    between two formula marks (or line ends) is replaced by the k words of the row directly above (after that
+    row's own marks were spelled out), taken from the stretch with the same number if it has exactly k words,
+    or, if the row above has only one stretch of words at all, from that one if it has k words.  Anything else
+    is left as written: a single mark can be a quotation mark, and marks that do not match the row above word
+    for word need a person."""
+    def stretches(toks):
+        out, cur = [], []
+        for i, t in enumerate(toks + ["¤"]):
+            if "¤" in t:
+                out.append(cur); cur = []
+            else:
+                cur.append(i)
+        return out                                   # one (possibly empty) list of positions per gap between formulas
+    done, res = dict(texts), {}
+    for row in sorted(texts):
+        toks = (texts[row] or "").split()
+        above = (done.get(row - 1) or "").split()
+        if DITTO not in toks or not above:
+            continue
+        src = stretches(above)
+        new, copied, changed = list(toks), [], False
+        for n_gap, gap in enumerate(stretches(toks)):
+            if len(gap) < 2 or any(toks[i] != DITTO for i in gap):
+                continue
+            cand = [src[n_gap]] if n_gap < len(src) and len(src[n_gap]) == len(gap) else []
+            if not cand:
+                filled = [g for g in src if g]
+                cand = filled if len(filled) == 1 and len(filled[0]) == len(gap) else []
+            if not cand or any(above[i] == DITTO for i in cand[0]):
+                continue
+            for i, k in zip(gap, cand[0]):
+                new[i] = above[k]; copied.append((i, above[k]))
+            changed = True
+        if changed:
+            done[row] = " ".join(new)
+            res[row] = (done[row], row - 1, copied)
+    return res
+
+
+def first_readings(spec):
+    """{(page, row): first reading}: `ARM:FOLD` (blind fold readings) or a readings folder under data/."""
+    out = {}
+    if re.fullmatch(r"[^:/]+:\d", spec):
+        import cv
+        arm, k = spec.split(":")
+        for (page, line), l in cv.arm_lines(arm)[int(k)][1].items():
+            out[int(page), int(line)] = l.get("lm_text") or ""
+    else:
+        for f in sorted(glob.glob(f"{spec}/p*.json")):
+            d = json.load(open(f, encoding="utf-8"))
+            for l in d["lines"]:
+                out[int(d["page"]), int(l["line"])] = l.get("lm_text") or ""
+    return out
+
+
 def merge(a):
     a1, _ = load_answers(a.stage1)
     os.makedirs(a.out, exist_ok=True)
-    n = ch = 0
+    first = first_readings(a.dittos) if a.dittos else None
+    n = ch = nd = 0
     for f in sorted(glob.glob(f"{a.stage2}/p*.json")):
         p = int(re.search(r"p(\d+)\.json", f).group(1))
         j = json.load(open(f, encoding="utf-8"))
@@ -169,8 +234,16 @@ def merge(a):
         for key, v in rows.items():
             if "checks" in v:
                 n += 1; ch += v["strict"] != ((s1.get(key) or {}).get("strict") or "")
+        if first is not None:                       # spell out ditto marks; the text as written is kept
+            texts = {r: t for (pg, r), t in first.items() if pg == p}
+            texts.update({int(k): v["strict"] for k, v in rows.items() if v.get("strict")})
+            for row, (text, src, _) in expand_dittos(texts).items():
+                key = f"{row:02d}"
+                rows[key] = dict(rows.get(key) or {"changes": []}, as_written=texts[row], strict=text, best=text, repeats=src)
+                nd += 1
         json.dump({"page": p, "rows": rows}, open(f"{a.out}/p{p:03d}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"{n} rows examined in the second pass, {ch} of them differ from the first pass (or had no first-pass change)")
+    print(f"{n} rows examined in the second pass, {ch} of them differ from the first pass (or had no first-pass change)"
+          + (f"; ditto marks spelled out in {nd} rows" if first is not None else ""))
 
 
 def _sure(c):
@@ -263,6 +336,26 @@ def corrected_line2(l, v1, v2, cal):
     return res
 
 
+def spell_out_dittos(lines):
+    """expand_dittos on the lines of a page that carry `corrected`; returns the number of lines changed.  A
+    copied word gets the category `repeated` and the probability of the word it repeats times that of the mark
+    it stands for; the row as the reader wrote it stays in `as_written`."""
+    by = {int(l["line"]): l for l in lines}
+    texts = {i: (l["corrected"]["text"] if l.get("corrected") else l.get("lm_text") or "") for i, l in by.items()}
+    n = 0
+    for row, (text, src, copied) in sorted(expand_dittos(texts).items()):
+        c = by[row].get("corrected")
+        if not c or len(c["words"]) != len(texts[row].split()):
+            continue
+        sw = {w["tok"]: w["p"] for w in reversed((by[src].get("corrected") or {}).get("words") or [])}
+        for i, word in copied:
+            mark = c["words"][i]
+            c["words"][i] = dict(tok=word, cat="repeated", p=round(mark["p"] * sw.get(word, 0.8), 4), first=mark["tok"])
+        c["as_written"], c["text"], c["repeats"] = texts[row], text, src
+        n += 1
+    return n
+
+
 def apply(a):
     """Readings with the result of both passes: a copy of the readings folder in which every line of a page that
     has text-pass answers carries `corrected` (corrected_line2).  src/edition/machine.py reads it."""
@@ -273,7 +366,7 @@ def apply(a):
     seen = {int(re.search(r"p(\d+)\.json", f).group(1)) for d in a.stage1 for f in glob.glob(f"{d}/p*.json")}
     want = None if a.pages == "all" else {int(x) for x in a.pages.split(",")}
     os.makedirs(a.out, exist_ok=True)
-    n_pages = n_lines = n_looked = 0
+    n_pages = n_lines = n_looked = n_ditto = 0
     for f in sorted(glob.glob(f"{a.readings}/p*.json")):
         p = int(re.search(r"p(\d+)\.json", f).group(1))
         if want is not None and p not in want:
@@ -285,10 +378,12 @@ def apply(a):
                 if c is not None:
                     l["corrected"] = c
                     n_lines += 1; n_looked += c["looked"]
+            n_ditto += spell_out_dittos(d["lines"])
             d["corrector"] = dict(text_pass=a.stage1, image_pass=a.stage2, calibration=os.path.relpath(a.cal, ROOT) if a.cal.startswith(ROOT) else a.cal)
             n_pages += 1
         json.dump(d, open(f"{a.out}/p{p:03d}.json", "w", encoding="utf-8"), ensure_ascii=False)
-    print(f"{n_pages} pages with answers, {n_lines} lines carry a corrected reading, {n_looked} of them from the image pass ->", a.out)
+    print(f"{n_pages} pages with answers, {n_lines} lines carry a corrected reading, {n_looked} of them from the image pass;"
+          f" ditto marks spelled out in {n_ditto} lines ->", a.out)
 
 
 def fold_marks2(arm, k, stage1, stage2):
@@ -372,6 +467,7 @@ if __name__ == "__main__":
     s = sub.add_parser("make"); s.add_argument("arm"); s.add_argument("fold", type=int); s.add_argument("out"); s.add_argument("stage1", nargs="+")
     s.add_argument("--pages", required=True); s.add_argument("--gallery"); s.add_argument("--per-sheet", type=int, default=5)
     s = sub.add_parser("merge"); s.add_argument("stage2"); s.add_argument("out"); s.add_argument("stage1", nargs="+")
+    s.add_argument("--dittos", help="spell out ditto marks from the row above; needs the first readings: ARM:FOLD or a readings folder")
     s = sub.add_parser("calibrate"); s.add_argument("arm"); s.add_argument("stage1", help="text-pass answers; {fold} is replaced"); s.add_argument("stage2", help="image-pass answers; {fold} is replaced")
     s.add_argument("--folds", default="0,1,2"); s.add_argument("--out")
     s = sub.add_parser("apply"); s.add_argument("readings"); s.add_argument("out"); s.add_argument("--stage1", nargs="+", required=True); s.add_argument("--stage2", nargs="+", required=True)

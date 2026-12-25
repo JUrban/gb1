@@ -258,6 +258,28 @@ def test_second_pass_and_calibration_tools():
     assert wm == [("die", "kept p95+", "die"), ("mengen", "raw s75-89", "dinge"), ("sind", "kept p<50", "sind"), ("hier", "undeclared s?", None)]
 
 
+def test_ditto_marks_are_spelled_out():
+    """look_again.expand_dittos: a run of marks takes the words of the row above; anything unclear stays."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    import look_again as L
+    t = {5: "¤ ist dieselbe wahrheitsfunktion wie ¤", 6: "¤ „ „ „ „ ¤", 7: "¤ „ „ „ „ ¤",     # a chain of repeats
+         10: "¤ dasselbe wie ¤", 11: "¤ ¤ „ „ ¤", 20: "ferner: ¤ überführbar in ¤", 21: "¤ „ „ ¤ .",
+         30: "wird noch hinzugenommen ¤ , so haben wir", 31: "„ „ „ „ ¤",                       # 4 marks, 3 words: left
+         40: "in dem man „oder“ „und“ setzte", 41: "„ ¤“ und „¤ “. die leistungen",              # quotation marks: left
+         50: "a b ¤ c d ¤ e f", 51: "„ „ ¤ x y ¤ „ „", 61: "¤ „ „ ¤"}                           # no row above: left
+    r = L.expand_dittos(t)
+    assert sorted(r) == [6, 7, 11, 21, 51]
+    assert r[6][0] == r[7][0] == t[5] and r[7][1] == 6 and r[11][0] == "¤ ¤ dasselbe wie ¤"
+    assert r[21] == ("¤ überführbar in ¤ .", 20, [(1, "überführbar"), (2, "in")])
+    assert r[51][0] == "a b ¤ x y ¤ e f"
+    lines = [dict(line=5, corrected=dict(text=t[5], words=[dict(tok=w, cat="K+ | unlisted", p=0.9) for w in t[5].split()])),
+             dict(line=6, corrected=dict(text=t[6], words=[dict(tok=w, cat="image 70-84", p=0.7) for w in t[6].split()]))]
+    assert L.spell_out_dittos(lines) == 1
+    c = lines[1]["corrected"]
+    assert c["text"] == t[5] and c["as_written"] == t[6] and c["repeats"] == 5
+    assert c["words"][2] == dict(tok="dieselbe", cat="repeated", p=0.63, first="„") and c["words"][0]["tok"] == "¤"
+
+
 def test_two_pass_marks():
     """scripts/look_again.py: where each token of a row comes from after the image pass, and the entry written
     into a reading line."""
