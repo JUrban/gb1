@@ -1,7 +1,12 @@
 # Independent Bernays research
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
-[Sealed two-notebook transfer](44-local-qwen/transfer.md) uses A1c on 5,018 detected lines, with local AMD Qwen4 correction queued separately from the independent Astra reading. [Reader and version index](44-local-qwen/provenance.md).
+
+[The small word before Ordnung](45-ordnung/plan.md) · Test whether there is a separate second outline on 124.03.
+
+[Qwen word choice](44-local-qwen/rival-plan.md#result-on-16-development-pages) reduced 188 errors to 184. [Correct versus rotated images](44-local-qwen/rival-control.md) is the follow-up. [Skipping a third of requests](44-local-qwen/triage.md) missed the accuracy target. [H10 scoring check](44-local-qwen/page-cost.md) found the same errors by row and page on eleven frozen versions.
+
+[Sealed two-notebook transfer](44-local-qwen/transfer.md) uses A1c on 5,018 detected lines, with local AMD Qwen4 correction running separately from the independent Astra reading. [Reader and version index](44-local-qwen/provenance.md).
 
 [Complete 1927 index audit](44-local-qwen/cross-page.md#audit-of-the-complete-published-index-at-ff9f04e) verified 92 published entries. Preserve the 16,306 machine-scored word denominator alongside 19,398 rendered tokens.
 
