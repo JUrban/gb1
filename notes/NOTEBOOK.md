@@ -3286,3 +3286,31 @@ Right words by whether the word has an example in the arm's gallery (letter word
    49,000 lines of another hand.  Not tested: another hand.  The check lines of Faulhaber and Schmitt with
    their transcriptions would allow that test without new data.
 
+## The edition run with chain A: look-again pass done, readings applied (25 Dec, 02:28)
+
+Seven Opus readers, 58 to 84 tool calls each, 1,469,000 tokens together (text pass 493,000: the run cost
+1.96 million Opus tokens for 84 pages, 23,000 a page).  Logs: no path outside the own folder, except one
+reader that loaded a system font (`/usr/share/fonts/.../DejaVuSans.ttf`) to label its own contact sheets.
+Every page has an answer file; every listed row is a row to read; 660 of 724 rows listed (the other 64 are
+formula rows or rules by the readers' reports).  Checks: 617 confirmed, 385 corrected, 6 reverted, 32 unsure.
+Answers: `data/correct/a1_edition/look_v1_opus`.
+
+Found on the way: 42 rows came back with an empty `final`.  The readers took 27 of them as struck out in
+the manuscript and the rest as having no ink of their own (an underline, a bracket round the page number,
+an insertion that belongs to the next row and was given there).  `corrected_line2` treated an empty `final`
+like a row that was not listed and kept the text pass's reading, so a struck-out example would have stood in
+the edition as text.  Changed: such a row now has an empty reading and `emptied` = what stood there before
+and the reader's note; the edition gives it no proposal and lists it in block G of its page ("Lines without
+text of their own"), with the struck words as the reader saw them.  32 rows (10 of the 42 had no reading of
+the recogniser either).  Test added (45/45).  The fold scores are not touched by this: `merged`, which
+makes the scored rows, keeps the old behaviour, and the instructions of the fold runs did not ask for
+struck-out rows to be emptied.
+
+`look_again.py apply` -> `data/readings_a1c`: 708 of the 724 rows carry a reading (16 have none), 650 from
+the image pass, 454 differ from the recogniser's first reading, 32 emptied, no ditto rows.  3,249 words:
+1,764 class H, 1,433 M, 46 L, 6 U before the shift for untranscribed rows.  Proposals: 597 lines (588 in the
+edition of 23 Dec), 48 of them word for word as before; words H 1,766, M 1,489, L 53, U 0 (edition of
+23 Dec: 936 / 1,309 / 520 / 317).  English: the GPU is taken by the pre-training (17.7 GB free, the local
+translator needs more), so the German is exported and translated by a Sonnet reader with the edition's
+guide, then imported with the structure check (`proposals.py --export-mt / --import-english`).
+

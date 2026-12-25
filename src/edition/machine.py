@@ -312,9 +312,15 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
     lines, model = got
     cal = calibration()
     D, E, Fb, G = {}, [], [], []
-    props = {}
+    props, emptied = {}, {}
     for lid in sorted(lines):
         if kinds.get(lid) != "U":
+            continue
+        em = (lines[lid].get("corrected") or {}).get("emptied")
+        if em:                                     # the image reader found no text of this line's own
+            emptied[lid] = em
+            D[lid] = ["  \n  <sub>no machine proposal: the reader who checked the image found no text of this line's own here "
+                      "(struck out, or ink of a neighbouring line); see block G</sub>"]
             continue
         pr = proposal(lines[lid], cal, page)
         if pr is None:
@@ -335,7 +341,18 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
                  "*optical* = share of the word among all candidate words on its stretch of ink, without language model; "
                  "*parallels* = the same word as transcribed by the expert elsewhere in the manuscript (crop ids), for comparison of the outlines; "
                  "*dictionary* = entry in Ruess's dictionary of Gabelsberger outlines.\n")
-        if any(w.get("source") for pr in props.values() for w in pr["words"]):
+        srcs = [w.get("source") or "" for pr in props.values() for w in pr["words"]]
+        if any("|" in x or x.startswith("image") or x == "repeated" for x in srcs):
+            G.append("Lines read with the two correcting passes (`reports/corrector.md`): the recogniser's reading was corrected by a reader "
+                     "with knowledge of German and of the subject who saw only the recogniser's letter reading and its alternatives, and "
+                     "then checked against the image of the line by a second reader with a gallery of this hand's known outlines. "
+                     "*optical* then gives the history of the word: `K+` / `K-` the recogniser's word (posterior 95 % or more / less), "
+                     "`C` a word changed by the first reader; after the bar what the second reader did with it: *confirmed* (with its "
+                     "stated certainty), *unsure*, *unchecked* (line examined, word not mentioned), *unlisted* (line not examined). "
+                     "`image NN` is a word written by the second reader with that certainty, `image ?` one it could not settle, "
+                     "*repeated* a word spelled out from a ditto mark. p is the share of such words that were right on transcribed "
+                     "pages read blind; the word it replaced is given under *alternatives*.\n")
+        elif any(srcs):
             G.append("Lines read with the corrector (`reports/corrector.md`): the reading is the recogniser's, corrected by a reader "
                      "with knowledge of German and of the subject who saw the recogniser's letter reading and its alternatives. "
                      "*optical* then names where the word comes from: *kept* (the recogniser's word, with its posterior), *raw* (changed "
@@ -360,6 +377,17 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
                     rv += f" (closer: {cased(w['review_better'])})"
                 G.append(f"| l{lid:02d} | {cased(core)} | {w['cls']} | {w['p']:.2f} | {rv} | {alts} | {opt} | "
                          f"{', '.join('`' + x[10:] + '`' for x in par)}{f' ({n_par} in all)' if n_par > len(par) else ''} | {ref} |")
+        G.append("")
+    if emptied:
+        G.append("**Lines without text of their own, according to the reader who checked the image** (struck out in the manuscript, or "
+                 "ink that belongs to a neighbouring line).  They get no proposal.  *before* = what the recogniser and the first "
+                 "reader had there; *seen* = the second reader's note, which for a struck-out line usually gives the struck words. "
+                 "Neither is part of the text.\n")
+        G.append("| line | before | seen |")
+        G.append("|---|---|---|")
+        for lid, em in emptied.items():
+            cell = lambda t: (t or "").replace("|", "/").replace("\n", " ").strip()
+            G.append(f"| l{lid:02d} | {cell(em.get('was'))} | {cell(em.get('seen'))} |")
         G.append("")
     # evidence for the expert transcription
     n_w = n_1 = 0

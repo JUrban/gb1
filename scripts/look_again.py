@@ -321,6 +321,12 @@ def corrected_line2(l, v1, v2, cal):
     aligned = len(cf) == len(first)
     conf = [c[1] for c in cf] if aligned else None
     now = clean(v1.get("strict") or " ".join(first)).split()
+    if v2 is not None and "final" in v2 and not fin_text:
+        # The image reader lists the row and finds no text of its own in it: struck out in the manuscript, or ink
+        # that belongs to a neighbouring row.  The row then has no reading; what was read there before and what
+        # the reader saw are kept, for the edition to show as a note.
+        seen = "; ".join(str(c.get("seen")).strip() for c in v2.get("checks") or [] if c.get("seen"))
+        return dict(text="", words=[], changed=bool(first), looked=True, emptied=dict(was=" ".join(now), seen=seen))
     decl = [(normalize(str(c.get("to") or "")).split(), c.get("kind") or "?", c.get("sure")) for c in v1.get("changes") or []]
     fin = clean(fin_text).split() if fin_text else None
     out = fin if fin is not None else now
@@ -368,7 +374,8 @@ def spell_out_dittos(lines):
 
 def apply(a):
     """Readings with the result of both passes: a copy of the readings folder in which every line of a page that
-    has text-pass answers carries `corrected` (corrected_line2).  src/edition/machine.py reads it."""
+    has text-pass answers carries `corrected` (corrected_line2).  src/edition/machine.py reads it.
+    A row that the image reader lists with an empty `final` gets an empty reading and `emptied`."""
     cal = json.load(open(a.cal))
     a1, b1 = load_answers(a.stage1)
     a2, b2 = load_answers(a.stage2)
@@ -376,7 +383,7 @@ def apply(a):
     seen = {int(re.search(r"p(\d+)\.json", f).group(1)) for d in a.stage1 for f in glob.glob(f"{d}/p*.json")}
     want = None if a.pages == "all" else {int(x) for x in a.pages.split(",")}
     os.makedirs(a.out, exist_ok=True)
-    n_pages = n_lines = n_looked = n_ditto = 0
+    n_pages = n_lines = n_looked = n_ditto = n_empty = 0
     for f in sorted(glob.glob(f"{a.readings}/p*.json")):
         p = int(re.search(r"p(\d+)\.json", f).group(1))
         if want is not None and p not in want:
@@ -387,13 +394,13 @@ def apply(a):
                 c = corrected_line2(l, a1.get((p, int(l["line"]))), a2.get((p, int(l["line"]))), cal)
                 if c is not None:
                     l["corrected"] = c
-                    n_lines += 1; n_looked += c["looked"]
+                    n_lines += 1; n_looked += c["looked"]; n_empty += "emptied" in c
             n_ditto += spell_out_dittos(d["lines"])
             d["corrector"] = dict(text_pass=a.stage1, image_pass=a.stage2, calibration=os.path.relpath(a.cal, ROOT) if a.cal.startswith(ROOT) else a.cal)
             n_pages += 1
         json.dump(d, open(f"{a.out}/p{p:03d}.json", "w", encoding="utf-8"), ensure_ascii=False)
     print(f"{n_pages} pages with answers, {n_lines} lines carry a corrected reading, {n_looked} of them from the image pass;"
-          f" ditto marks spelled out in {n_ditto} lines ->", a.out)
+          f" {n_empty} left empty by the image reader (struck out or no ink of their own); ditto marks spelled out in {n_ditto} lines ->", a.out)
 
 
 def fold_marks2(arm, k, stage1, stage2):

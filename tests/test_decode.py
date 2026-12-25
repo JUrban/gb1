@@ -397,3 +397,24 @@ def test_corrector_tools():
         open(f"{t}/p.txt", "w").write("PAGE 003\n\nrow 00\n  raw   : x\n  first : x\n\nrow 12\n  first : y\n\nrow 13\n  known : z\n\nrow 14\n  formula : ¤\n")
         assert correct_api.page_rows(f"{t}/p.txt") == {"00", "12"}
     assert correct_api.SCHEMA["properties"]["pages"]["items"]["additionalProperties"] is False
+
+
+def test_row_left_empty_by_the_image_reader():
+    """look_again.corrected_line2: a row the image reader lists with an empty `final` (struck out, or ink of a
+    neighbouring row) has no reading; what stood there and what the reader saw are kept.  A row it does not
+    list keeps the text pass's reading."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
+    import json
+    import look_again as L
+    cal = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "config", "look_again_calibration.json")))
+    line = dict(line=6, lm_text="wenn jedes werd fünf füsse hat")
+    v1 = dict(strict="wenn jedes pferd fünf füsse hat", best="wenn jedes pferd fünf füsse hat",
+              changes=[{"from": "werd", "to": "pferd", "kind": "raw", "sure": 80}])
+    v2 = dict(final="", checks=[dict(word="whole row", verdict="corrected", to="(empty)", seen="struck out by one line: wenn jedes pferd 5 füsse hat", sure=75)])
+    c = L.corrected_line2(line, v1, v2, cal)
+    assert c["text"] == "" and c["words"] == [] and c["looked"] and c["changed"]
+    assert c["emptied"] == dict(was="wenn jedes pferd fünf füsse hat", seen="struck out by one line: wenn jedes pferd 5 füsse hat")
+    kept = L.corrected_line2(line, v1, None, cal)
+    assert kept["text"] == "wenn jedes pferd fünf füsse hat" and "emptied" not in kept and not kept["looked"]
+    from edition import machine
+    assert machine.proposal(dict(line, corrected=c)) is None            # no proposal for such a row
