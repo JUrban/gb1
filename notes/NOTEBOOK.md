@@ -5093,3 +5093,31 @@ If 2 and 3 hold, the carried record is good enough to put the layout step before
 score X1 and X1p with it (block 12 apart for X1p, as agreed with the reviewer).  If the gain collapses
 on the first reading, the alignment of positions is the weak point and I look at the rows where it
 fails before anything else.
+
+## Carried layout records: result (07:51)
+
+Tool as planned; the command is `layout_pass.py carry RUN NEW_OUT --from OLD_OUT --sub NEW_SUB` (the
+plan had the arguments in another order).  `make` now also stores a print of the row frames, and
+`carry` refuses a page whose rows differ.  Test `test_record_carried_to_another_reading_of_the_same_rows`;
+63/63 pass.  The combined folder of the 22 Opus records had no copy of the texts the readers were shown;
+I copied them from the reader folders and checked each against the reading the record is applied to
+(all 22 equal).  Row frames of runs C, C10, C10_T0a and LAY are identical on all 107 pages.
+
+1. Carried to its own reading: 22 of 22 records unchanged, four presentations identical on all pages.
+2. Blocks 1-10 (errors / not found; as read -> insertions placed -> struck words removed too):
+   first reading 832 / 621 -> 708 / 579 -> 691 / 584 (**124 off**; expected 100-170);
+   text pass 602 / 401 -> 465 / 352 -> 446 / 356 (**137 off**; expected 120-170);
+   chain (the record's own reading) 507 / 305 -> 350 / 246 -> 327 / 259 (157 off).
+3. Ten later blocks: first reading 777 / 595 -> 599 / 399 -> 571 / 400 (**178 off**; expected 150-230);
+   block 12 296 / 281 -> 160 / 102 (expected 130 or fewer: **not met**; my figure started from the text
+   pass's 259, the first reading starts at 296; 136 off against 170 on the text pass's reading).
+   Text pass's reading 653 -> 444 here, against 431 in the published table: the only difference is the
+   block of page 11, whose words come from the text pass in one case and from both passes in the other.
+No carry note (no entry lost its words).  26 of 99 word-level addresses changed on the way to the first
+reading (395 of the 22 pages' rows read differently there).
+
+**What it says.**  The record is a property of the page and survives a change of reading; the step is
+worth more the better the reading (124 < 137 < 157), i.e. passes and layout help each other.  Next, in
+this order: (a) when X1 and X1p have read, score them as planned and then also with the carried record
+(block 12 apart for X1p); (b) the image pass *after* the layout step on the later pages, where no image
+pass has been run: design to be written before the run.

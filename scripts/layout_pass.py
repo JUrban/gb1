@@ -39,6 +39,11 @@ def fingerprint(lines):
     return hashlib.sha1("\n".join(f"{l['line']}|{row_text(l)}" for l in lines).encode("utf-8")).hexdigest()[:16]
 
 
+def frame_print(boxes, lines):
+    import hashlib
+    return hashlib.sha1(json.dumps([[l["line"]] + [int(v) for v in boxes[l["line"]]] for l in lines]).encode()).hexdigest()[:16]
+
+
 def chosen(run, a):
     names = [p["name"] for p in json.load(open(f"{run}/pages.json"))]
     num = {n: k for k, n in enumerate(names, 1)}
@@ -55,7 +60,7 @@ def make(a):
     font = ImageFont.load_default(size=44)
     for d in ("pages", "rows", "answers"):
         os.makedirs(f"{a.out}/{d}", exist_ok=True)
-    meta = {}; prints = {}
+    meta = {}; prints = {}; frames = {}
     for k, name in chosen(a.run, a):
         f = f"{a.run}/{a.sub}/{name}.json"
         if not os.path.exists(f):
@@ -85,13 +90,14 @@ def make(a):
         for tag, (u, v) in (("top", (0, int(0.56 * H))), ("bottom", (int(0.44 * H), H))):
             h = over.crop((0, u, W, v)); h.resize((int(W * s2), int((v - u) * s2))).save(f"{a.out}/pages/p{k:03d}_{tag}.jpg", quality=85)
         open(f"{a.out}/pages/p{k:03d}.txt", "w", encoding="utf-8").write("\n".join(txt) + "\n")
-        meta[f"{k:03d}"] = name; prints[name] = fingerprint(R["lines"])
+        meta[f"{k:03d}"] = name; prints[name] = fingerprint(R["lines"]); frames[name] = frame_print(boxes, R["lines"])
     import shutil
     shutil.copyfile(f"{HERE}/config/layout.md", f"{a.out}/INSTRUCTIONS.md")
     old = json.load(open(f"{a.out}/pages.json")) if os.path.exists(f"{a.out}/pages.json") else {}
     old.update(meta); json.dump(old, open(f"{a.out}/pages.json", "w"), indent=1)
     mf = json.load(open(f"{a.out}/made_from.json")) if os.path.exists(f"{a.out}/made_from.json") else dict(rows={})
-    mf["sub"] = a.sub; mf["rows"].update(prints); json.dump(mf, open(f"{a.out}/made_from.json", "w"), indent=1)
+    mf["sub"] = a.sub; mf["rows"].update(prints); mf.setdefault("frames", {}).update(frames)
+    json.dump(mf, open(f"{a.out}/made_from.json", "w"), indent=1)
     print(f"layout step: {len(meta)} pages -> {a.out} (answers go to {a.out}/answers/pNNN.json)")
 
 
@@ -280,12 +286,111 @@ def apply(a):
     return done
 
 
+def shown(out, key):
+    """The rows as the reader of a record was shown them: {row: [words]}, from OUT/pages/pNNN.txt."""
+    rows = {}
+    for ln in open(f"{out}/pages/p{key}.txt", encoding="utf-8"):
+        if ln.startswith("row "):
+            head, _, rest = ln.rstrip("\n").partition(" | ")
+            rows[int(head.split()[1])] = [] if rest.strip() == "(nothing read)" else [t.partition(":")[2] for t in rest.split(" ") if t]
+    return rows
+
+
+def owners(old, new):
+    """For every word of a new reading of a row, the position (from 1) of the word of the old reading that it stands
+    for: equal words keep their position, a replaced stretch is divided in proportion, an added word goes with the
+    word before it (with the first word at the start of the row; 0 if the old reading had no word)."""
+    import difflib
+    own = [0] * len(new)
+    sm = difflib.SequenceMatcher(None, [t.lower() for t in old], [t.lower() for t in new], autojunk=False)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        for d in range(j2 - j1):
+            if tag == "equal":
+                own[j1 + d] = i1 + d + 1
+            elif tag == "replace":
+                own[j1 + d] = i1 + (d * (i2 - i1)) // (j2 - j1) + 1
+            else:
+                own[j1 + d] = i1 if i1 > 0 else (1 if old else 0)
+    return own
+
+
+def carry_record(A, old, new):
+    """A layout record made on one reading of a page's rows, re-addressed to another reading of the same rows.
+    old, new: {row: [words]}.  Rows, roles, page numbers, order are facts about the ink and are copied; word
+    positions go through owners().  Returns (record, notes)."""
+    own = {r: owners(old.get(r, []), new[r]) for r in new}
+    notes = []
+
+    def these(r, pos):                                            # the new words standing for a list of old positions
+        return [j + 1 for x in dict.fromkeys(int(v) for v in pos) for j, o in enumerate(own.get(r, [])) if o == x]
+
+    def cut(r, k):                                                # "after old word k" as a place in the new reading
+        k = int(k or 0)
+        return len(new.get(r, [])) if k >= len(old.get(r, [])) > 0 else sum(o <= k for o in own.get(r, []))
+
+    B = json.loads(json.dumps(A))
+    for e in B.get("rows") or []:
+        if not isinstance(e, dict) or not isinstance(e.get("row"), int):
+            continue
+        r = e["row"]
+        if isinstance(e.get("struck"), list) and e["struck"]:
+            e["struck"] = sorted(these(r, e["struck"]))
+        if e.get("words"):
+            e["words"] = these(r, e["words"])
+            if not e["words"]:                                    # without words this entry would move the whole row
+                notes.append(f"row {r}: the words of this entry have no counterpart in the new reading; its move is dropped")
+                e["carried_without"] = dict(role=e.pop("role", None), target=e.pop("target", None)); e.pop("words")
+        t = e.get("target")
+        if isinstance(t, dict) and isinstance(t.get("row"), int) and t.get("after_word") is not None:
+            t["after_word"] = cut(t["row"], t["after_word"])
+    for m in B.get("marks") or []:
+        if isinstance(m, dict) and isinstance(m.get("row"), int) and m.get("after_word") is not None:
+            m["after_word"] = cut(m["row"], m["after_word"])
+    return B, notes
+
+
+def carry(a):
+    """layout_pass.py carry RUN NEW_OUT --from OLD_OUT --sub NEW_SUB: the records of OLD_OUT, made on another reading
+    of the same pages and rows, re-addressed to RUN/NEW_SUB.  Nothing is read from the pages; no reference is used."""
+    old_pages = json.load(open(f"{a.source}/pages.json"))
+    old_made = json.load(open(f"{a.source}/made_from.json")) if os.path.exists(f"{a.source}/made_from.json") else {}
+    key_of = {name: key for key, name in old_pages.items()}
+    os.makedirs(f"{a.out}/answers", exist_ok=True); os.makedirs(f"{a.out}/pages", exist_ok=True)
+    meta = {}; prints = {}; frames = {}; done = same = 0
+    for k, name in chosen(a.run, a):
+        f = f"{a.run}/{a.sub}/{name}.json"; key = key_of.get(name)
+        if key is None or not os.path.exists(f) or not os.path.exists(f"{a.source}/answers/p{key}.json"):
+            continue
+        R = json.load(open(f, encoding="utf-8"))
+        boxes = {l["line"]: l["bbox"] for l in json.load(open(f"{a.run}/lines/{name}.json"))["lines"]}
+        fp = frame_print(boxes, R["lines"]); old = shown(a.source, key)
+        new = {l["line"]: row_text(l).split() for l in R["lines"]}
+        if sorted(old) != sorted(new) or old_made.get("frames", {}).get(name, fp) != fp:
+            print(f"  ! {name}: the rows of this reading are not the rows the record was made on; not carried"); continue
+        A = json.load(open(f"{a.source}/answers/p{key}.json", encoding="utf-8"))
+        B, notes = carry_record(A, old, new)
+        B["carried"] = dict(source=a.source, rows_changed=sum(old[r] != new[r] for r in new))
+        json.dump(B, open(f"{a.out}/answers/p{k:03d}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        open(f"{a.out}/pages/p{k:03d}.txt", "w", encoding="utf-8").write("\n".join(
+            [f"PAGE {k:03d}", ""] + [f"row {r:02d} | " + (" ".join(f"{i}:{t}" for i, t in enumerate(new[r], 1)) if new[r] else "(nothing read)")
+                                     for r in (l["line"] for l in R["lines"])]) + "\n")
+        meta[f"{k:03d}"] = name; prints[name] = fingerprint(R["lines"]); frames[name] = fp
+        done += 1; same += old == new
+        for n in notes:
+            print(f"  note: {name} {n}")
+    json.dump(meta, open(f"{a.out}/pages.json", "w"), indent=1)
+    json.dump(dict(sub=a.sub, rows=prints, frames=frames, carried_from=a.source), open(f"{a.out}/made_from.json", "w"), indent=1)
+    print(f"layout records carried for {done} pages ({same} with every row read as before) -> {a.out}/answers")
+    return done
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["make", "apply"]); ap.add_argument("run"); ap.add_argument("out")
+    ap.add_argument("cmd", choices=["make", "apply", "carry"]); ap.add_argument("run"); ap.add_argument("out")
     ap.add_argument("--sub", default="readings_corrected"); ap.add_argument("--only"); ap.add_argument("--pages"); ap.add_argument("--to")
+    ap.add_argument("--from", dest="source", help="carry: the folder of the records to carry over")
     a = ap.parse_args()
-    (make if a.cmd == "make" else apply)(a)
+    dict(make=make, apply=apply, carry=carry)[a.cmd](a)
 
 
 if __name__ == "__main__":

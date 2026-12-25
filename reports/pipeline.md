@@ -82,7 +82,10 @@ where they are to be read, which frames are pieces of another row's line, which 
 page, and the writer's page number.  `apply` writes the same words in four presentations
 (`SUB_layout_layers`: moved; `_nostruck`: struck words removed; `_survive`: both; `_marked`: moved, struck words
 written ~~so~~) and adds a section "The page as written" to each page report.  The record is tied to the
-reading it was made for: `apply` warns when the rows have changed since.  On 1927 it removes a
+reading it was made for: `apply` warns when the rows have changed since, and
+`scripts/layout_pass.py carry RUN NEW_OUT --from OLD_OUT --sub SUB` re-addresses a record to another
+reading of the same rows (same frames; word positions through an alignment of the two readings), so a
+page's layout is read once.  On 1927 it removes a
 third of the chain's errors on the reworked pages and little on pages without insertions
 (`reports/ms1927.md`, section 2c).
 

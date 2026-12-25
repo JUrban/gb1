@@ -114,3 +114,26 @@ def test_every_word_keeps_its_location():
     for line, locs in src["p"].items():
         assert t["p"][line] == " ".join(toks[r][x - 1] for _, r, x in locs)
     assert src["p"][1] == [("p", 1, 1), ("p", 1, 3), ("p", 2, 1), ("p", 2, 2), ("p", 5, 1), ("p", 5, 2), ("p", 1, 4), ("p", 1, 5)]
+
+
+def test_record_carried_to_another_reading_of_the_same_rows():
+    old = {0: "a b c d".split(), 1: "x y".split(), 2: "p q r".split()}
+    rec = dict(page_number="3", rows=[dict(row=1, role="insertion", target=dict(row=0, after_word=2), sure="sure"),
+                                      dict(row=2, words=[2, 3], role="piece", target=dict(row=0, after_word=4), sure="sure"),
+                                      dict(row=0, struck=[3], sure="sure")],
+               marks=[dict(row=0, after_word=1, from_page="7", sure="sure")])
+    same, notes = lp.carry_record(rec, old, old)
+    assert same == rec and not notes                                    # to its own reading: the same record
+    assert lp.owners("a b c d".split(), "a neu b C1 C2 d".split()) == [1, 1, 2, 3, 3, 4]
+    new = {0: "a neu b C1 C2 d".split(), 1: "x y z".split(), 2: "p Q r r2".split()}
+    got, notes = lp.carry_record(rec, old, new)
+    assert got["rows"][0]["target"] == dict(row=0, after_word=3)        # after "b", which is now the third word
+    assert got["rows"][1]["words"] == [2, 3, 4] and got["rows"][1]["target"]["after_word"] == 6
+    assert got["rows"][2]["struck"] == [4, 5] and got["marks"][0]["after_word"] == 2 and not notes
+    lines = lambda d: [dict(line=r, lm_text=" ".join(w)) for r, w in d.items()]
+    P = lambda d, rc: [dict(name="p", lines=lines(d), rows=rc["rows"], marks=[], number=None, order=None)]
+    assert lp.present_run(P(old, rec), True, True)[0]["p"] == {0: "a b x y d q r", 1: "", 2: "p"}
+    assert lp.present_run(P(new, got), True, True)[0]["p"] == {0: "a neu b x y z d Q r r2", 1: "", 2: "p"}
+    gone, notes = lp.carry_record(rec, old, {**new, 2: ["p"]})    # the words of the piece are not in the new reading
+    assert "role" not in gone["rows"][1] and len(notes) == 1
+    assert lp.present_run(P({**new, 2: ["p"]}, gone), True, True)[0]["p"][2] == "p"
