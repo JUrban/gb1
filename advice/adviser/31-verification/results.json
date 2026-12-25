@@ -1,0 +1,280 @@
+{
+  "text": {
+    "all": {
+      "n": 2794,
+      "errors": 310,
+      "alerts": 698,
+      "caught": 86,
+      "auc": {
+        "letter": 0.5908,
+        "rotated": 0.4746,
+        "wide": 0.6152,
+        "exact": 0.6745,
+        "exact_rotated": 0.6391,
+        "exact_wide": 0.6805,
+        "frequency": 0.6384
+      }
+    },
+    "kept": {
+      "n": 2343,
+      "errors": 172,
+      "alerts": 585,
+      "caught": 47,
+      "auc": {
+        "letter": 0.5729,
+        "rotated": 0.4695,
+        "wide": 0.5875,
+        "exact": 0.6175,
+        "exact_rotated": 0.5803,
+        "exact_wide": 0.6231,
+        "frequency": 0.5713
+      }
+    },
+    "changed": {
+      "n": 451,
+      "errors": 138,
+      "alerts": 112,
+      "caught": 35,
+      "auc": {
+        "letter": 0.5251,
+        "rotated": 0.4804,
+        "wide": 0.5365,
+        "exact": 0.5662,
+        "exact_rotated": 0.5449,
+        "exact_wide": 0.5636,
+        "frequency": 0.5382
+      }
+    },
+    "long": {
+      "n": 336,
+      "errors": 108,
+      "alerts": 84,
+      "caught": 25,
+      "auc": {
+        "letter": 0.5308,
+        "rotated": 0.4843,
+        "wide": 0.5562,
+        "exact": 0.5683,
+        "exact_rotated": 0.5518,
+        "exact_wide": 0.5646,
+        "frequency": 0.547
+      }
+    },
+    "unseen": {
+      "n": 251,
+      "errors": 85,
+      "alerts": 62,
+      "caught": 18,
+      "auc": {
+        "letter": 0.4638,
+        "rotated": 0.4808,
+        "wide": 0.5119,
+        "exact": 0.5,
+        "exact_rotated": 0.5,
+        "exact_wide": 0.5,
+        "frequency": 0.5
+      }
+    },
+    "known": {
+      "n": 200,
+      "errors": 53,
+      "alerts": 50,
+      "caught": 18,
+      "auc": {
+        "letter": 0.5925,
+        "rotated": 0.4821,
+        "wide": 0.5599,
+        "exact": 0.6298,
+        "exact_rotated": 0.5116,
+        "exact_wide": 0.6153,
+        "frequency": 0.4745
+      }
+    },
+    "fold": {
+      "0": {
+        "n": 169,
+        "errors": 49,
+        "alerts": 42,
+        "caught": 16,
+        "auc": {
+          "letter": 0.5451,
+          "rotated": 0.4866,
+          "wide": 0.5077,
+          "exact": 0.5366,
+          "exact_rotated": 0.5192,
+          "exact_wide": 0.5264,
+          "frequency": 0.5037
+        }
+      },
+      "1": {
+        "n": 140,
+        "errors": 41,
+        "alerts": 35,
+        "caught": 10,
+        "auc": {
+          "letter": 0.4735,
+          "rotated": 0.4228,
+          "wide": 0.5203,
+          "exact": 0.6005,
+          "exact_rotated": 0.5764,
+          "exact_wide": 0.5981,
+          "frequency": 0.5908
+        }
+      },
+      "2": {
+        "n": 142,
+        "errors": 48,
+        "alerts": 35,
+        "caught": 12,
+        "auc": {
+          "letter": 0.5512,
+          "rotated": 0.5428,
+          "wide": 0.5873,
+          "exact": 0.5731,
+          "exact_rotated": 0.5483,
+          "exact_wide": 0.5745,
+          "frequency": 0.5372
+        }
+      }
+    }
+  },
+  "look": {
+    "all": {
+      "n": 2799,
+      "errors": 242,
+      "alerts": 699,
+      "caught": 53,
+      "auc": {
+        "letter": 0.5538,
+        "rotated": 0.4477,
+        "wide": 0.5846,
+        "exact": 0.6794,
+        "exact_rotated": 0.6745,
+        "exact_wide": 0.6858,
+        "frequency": 0.6922
+      }
+    },
+    "kept": {
+      "n": 2316,
+      "errors": 139,
+      "alerts": 579,
+      "caught": 32,
+      "auc": {
+        "letter": 0.5411,
+        "rotated": 0.4573,
+        "wide": 0.556,
+        "exact": 0.6061,
+        "exact_rotated": 0.6038,
+        "exact_wide": 0.6136,
+        "frequency": 0.6239
+      }
+    },
+    "changed": {
+      "n": 483,
+      "errors": 103,
+      "alerts": 120,
+      "caught": 17,
+      "auc": {
+        "letter": 0.4646,
+        "rotated": 0.4269,
+        "wide": 0.5006,
+        "exact": 0.6294,
+        "exact_rotated": 0.6237,
+        "exact_wide": 0.6303,
+        "frequency": 0.629
+      }
+    },
+    "long": {
+      "n": 353,
+      "errors": 94,
+      "alerts": 88,
+      "caught": 21,
+      "auc": {
+        "letter": 0.5194,
+        "rotated": 0.4542,
+        "wide": 0.5523,
+        "exact": 0.5708,
+        "exact_rotated": 0.5598,
+        "exact_wide": 0.5706,
+        "frequency": 0.5621
+      }
+    },
+    "unseen": {
+      "n": 266,
+      "errors": 74,
+      "alerts": 66,
+      "caught": 13,
+      "auc": {
+        "letter": 0.4405,
+        "rotated": 0.4423,
+        "wide": 0.4804,
+        "exact": 0.5,
+        "exact_rotated": 0.5,
+        "exact_wide": 0.5,
+        "frequency": 0.5
+      }
+    },
+    "known": {
+      "n": 217,
+      "errors": 29,
+      "alerts": 54,
+      "caught": 4,
+      "auc": {
+        "letter": 0.4807,
+        "rotated": 0.3958,
+        "wide": 0.507,
+        "exact": 0.664,
+        "exact_rotated": 0.6231,
+        "exact_wide": 0.6704,
+        "frequency": 0.6611
+      }
+    },
+    "fold": {
+      "0": {
+        "n": 177,
+        "errors": 37,
+        "alerts": 44,
+        "caught": 6,
+        "auc": {
+          "letter": 0.4571,
+          "rotated": 0.3917,
+          "wide": 0.4473,
+          "exact": 0.5964,
+          "exact_rotated": 0.5885,
+          "exact_wide": 0.5877,
+          "frequency": 0.5914
+        }
+      },
+      "1": {
+        "n": 145,
+        "errors": 33,
+        "alerts": 36,
+        "caught": 5,
+        "auc": {
+          "letter": 0.4448,
+          "rotated": 0.4169,
+          "wide": 0.5054,
+          "exact": 0.6448,
+          "exact_rotated": 0.6361,
+          "exact_wide": 0.6469,
+          "frequency": 0.6487
+        }
+      },
+      "2": {
+        "n": 161,
+        "errors": 33,
+        "alerts": 40,
+        "caught": 6,
+        "auc": {
+          "letter": 0.4943,
+          "rotated": 0.4792,
+          "wide": 0.5559,
+          "exact": 0.6596,
+          "exact_rotated": 0.6562,
+          "exact_wide": 0.6686,
+          "frequency": 0.6541
+        }
+      }
+    }
+  }
+}
