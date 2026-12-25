@@ -4304,3 +4304,25 @@ hand.  So the data-efficient lever for a trained reader is cheap adaptation of t
 notebook (X1, queued: eleven transcribed pages of 1927 added), and for a new hand the pre-training.
 Limits as the agent states them: small heads on frozen features; 290 new-word places, so 3-4 points
 either way remain possible; all encoders learnt under a spelling target.
+
+## 1927, arm C: the clean recogniser reads as arm P did (06:29)
+
+A1c (A1's recipe with `--synth-no-1927`) finished its 150 epochs at 06:17 and read the same 107 page
+images and rows by 06:27 (`S/ms1927_C.sh`, written before; `GB_NO_1927=1`, language model without 1927).
+Scored exactly as arm P (`S/ms1927_C_after.sh`).
+
+| errors / reference words | all counted blocks (19) | blocks 1-10 | blocks 1-4 | the ten blocks kept for X1 |
+|---|---|---|---|---|
+| arm P (A1) | 1,584 / 3,629 = 43.6 % | 820 / 2,209 = 37.1 % | 415 / 1,108 = 37.5 % | 764 / 1,420 = 53.8 % |
+| **arm C (A1c)** | **1,609 = 44.3 %** | **832 = 37.7 %** | 418 = 37.7 % | 777 = 54.7 % |
+| not found, P / C | 1,186 / 1,216 | 598 / 621 | 325 / 330 | 588 / 595 |
+
+* **Expectation "arm C 35-45 %": met** (37.7 and 44.3).  **Expectation "arm P two to five points better":
+  wrong.**  The sentence templates were worth 0.6-0.7 points.  The exposure the other worker flagged
+  (kit 12) was real and is now measured as nearly nothing; arm P's analysis stands for the clean model.
+* Class H right in 86 % (expected 85 % or more); M 64, L 43, U 25.  Never-seen words found: 44 %.
+* The text pass is running on arm C, pages 001-011 (300 rows), one Opus reader, in a copy of
+  `data/ms1927/C/passes/text` in the scratch folder so that it works nowhere near the answer key.
+* X1 started by itself at 06:27 (A1c's recipe + the 202 aligned rows of pages 1-11); arm C's 777 / 1,420
+  on blocks 12, 13, 14, 16, 20, 21, 78, 90, 91, 104 is the figure it has to beat (expectation written
+  before: 3 to 8 points).
