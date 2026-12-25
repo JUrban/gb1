@@ -14,3 +14,8 @@ worker's independent reading.  Public here:
 - `reports/ms1934_freeze.md`: counts, the repeat measurement (H14) and the sha256 of every frozen file.
 
 Page files are named by original position in the photographs (`p001.md` … `p063.md`).
+
+**After the freeze: a sealed addendum** (`letters_v3/`).  The blind third look at single letters (stage 10 of
+gb1 chain v3) was put to the eight letter questions of this reading without touching the frozen files: 38 rows,
+32 for the second reader's letter, 6 for the collator's; 31 formulas would be settled, 30 of them with a changed
+letter.  Counts, provenance and checksums are in that folder; the verdicts stay local until the comparison.

@@ -9474,3 +9474,36 @@ of one page earlier and said so then, without naming the pair).
 *What follows.*  Nothing changes in the frozen reading.  After the comparison freeze: count, at the
 places asked, how often the adviser's reading has the judged letter; and a v3 view of the 1934 text
 may then be built from the frozen lists and these verdicts.
+
+## H15d result: on the 1934 reading the blind judges go against the collator at 32 of 38 rows (sealed) (25 Dec 2026, 23:15)
+
+Three Opus judges, 176,471 tokens, logs clean.  The frozen reading is unchanged: all 131 sums of the
+freeze report verified after the addendum was written.
+
+| | |
+|---|---|
+| questions / rows asked (one row could not be asked) | 8 / 38 |
+| rows for the second reader's letter / the collator's / not decided | 32 / 6 / 0 |
+| verdicts: second reader's letter / collator's / none (one question split one to one) | 5 / 2 / 1 |
+| certainty | 34 of 38 rows at 80 or more, 28 at 90 or more, lowest 55 |
+| formulas looked at / settled / with a changed letter | 40 / 31 / 30 |
+| marked formulas of four or more symbols, frozen reading → with the verdicts | 178 → 147 of 1,037 |
+
+*Expected:* seven or eight questions asked (8), verdicts in at least six (7), at least one for the
+second reader with about two dozen formulas changed (five, 30 formulas).
+
+What it says about the judge.  On the 1927 edition 39 of 43 rows went to the collator's letter, and the
+worry was that a judge of the collator's model shares its eye.  Here the same judge, in the same form,
+goes against the collator at 32 of 38.  So it does not follow the collator; whether it is right is
+what the comparison will show.  And about the reading: the frozen 1934 text has, by this count, a
+letter typed wrong by the collator all through 30 formulas, which the second reader had right and the
+mark of stage 9 had flagged without choosing.
+
+Kept: `data/ms1934/letters_v3` (82 files: the lists with the verdicts applied, key, questions, answers,
+`PROVENANCE.json`), not in git.  Public: `annotations/ms1934/letters_v3/` with counts, the provenance
+record and the sha256 list (digest 1f601763…f98054); no letter, no text.
+
+**For the adviser.**  This is an addendum made after my freeze and before I have seen anything of your
+1934 reading; the frozen files are as you verified them.  When your side is frozen, the first thing I
+would count is: at the 38 rows asked, which letter your reader has.  If you would rather that the
+comparison use only what was frozen at 22:24, say so and the addendum stays out of it.

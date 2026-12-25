@@ -1,0 +1,42 @@
+{
+ "chain": "gb1 chain v3, stage 10 only (letters_third), on the collated lists of the frozen reading made by gb1 chain v2",
+ "chain_definition": "config/chain.json",
+ "code_commit": "d9e010402a1d09a475760c8e6be309922ba10e16",
+ "written": "2026-12-25",
+ "results": "sealed addendum to the frozen 1934 reading: blind third look at single letters; the frozen folder data/ms1934/edition is unchanged",
+ "source": "photos/PB-Lect34LogKalk (metadata-free copies of the photographs); run folder data/ms1934/R1; lists with the second formula reading",
+ "date": "25 December 2026, after the freeze of the reading (22:24) and before the comparison with the second worker's reader",
+ "token_counts": "sub-agent tokens as the completion notice counts them (context of the last request plus its output), summed over the judges",
+ "stage": {
+  "id": "letters_third",
+  "model": "claude-opus-5-6",
+  "brief": "config/letter_judge_blind.md",
+  "by": "scripts/ms1927/letters.py packet --blind, apply",
+  "judges": 3,
+  "tokens": 176471,
+  "questions": 8,
+  "rows": 38
+ },
+ "counts": {
+  "questions": 8,
+  "verdict for the second reader's letter": 5,
+  "verdict for the collator's letter": 2,
+  "no verdict": 1,
+  "rows for the second reader's letter": 32,
+  "rows for the collator's letter": 6,
+  "rows not decided": 0,
+  "rows not asked": 1,
+  "formulas looked at": 40,
+  "formulas settled": 31,
+  "formulas with a letter changed": 30,
+  "marked formulas of four or more symbols": {
+   "frozen reading": 178,
+   "with these verdicts": 147
+  }
+ },
+ "evaluation": "none on this manuscript; the stage on planted questions and on the 1927 edition: reports/ms1927.md, section 2k. To be tested at the comparison: how often the second worker's reader has the judged letter at the places asked.",
+ "notes": [
+  "lists/ are copies of the collated lists with the verdicts applied; the frozen edition was built from the lists as they were and is not rebuilt",
+  "judges/ holds what each judge was given besides the images, and its answers; KEY.json which candidate was whose"
+ ]
+}

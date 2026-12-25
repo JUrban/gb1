@@ -80,6 +80,17 @@ formulas the same at 80 % or more (found 82 %), doubtful ones at half or less (3
 Agreement does not show a reading is right: the readers are the same models with the same notation
 sheets, and several German capitals of this manuscript are not on those sheets.
 
+## After the freeze: a sealed addendum (25 Dec, 23:14; the frozen files unchanged)
+
+The blind third look at single letters (stage 10 of gb1 chain v3; `reports/ms1927.md`, section 2k) was put to
+the eight letter questions of this reading: three judges (`claude-opus-5-6`), 176,471 tokens, the photographs
+of the rows and nothing typed about them.  38 rows asked: 32 for the second reader's letter, 6 for the
+collator's, none undecided; five verdicts for the second reader's letter, two for the collator's, one question
+without a verdict.  31 of the 40 formulas concerned would be settled, 30 of them with a changed letter; marked
+formulas of four or more symbols 178 → 147.  None of it is in the frozen reading: the verdicts are kept beside
+it (`annotations/ms1934/letters_v3/`: counts, provenance, sha256 list) as a prediction to be tested against the
+second worker's reader at the comparison.
+
 ## Photographs
 
 63 page images.  Positions 22, 24, 26 show the writer's page 14 and 23, 27 his page 15 (26 and 27 with a loose
