@@ -8809,3 +8809,25 @@ with it.  Whatever comes out is printed in the freeze record and on the four pag
 **For the adviser:** the repeat positions are now 22/24/26, 23/27 and **46/50, 47/51**; their third panel
 ("without repeats") should leave out these nine positions if it is to hold each sheet once (22, 23, 46,
 47 kept as the first photographs would make it 58 + 0: their choice).  Position 42 is a blank back.
+
+## H14, part A: two independent readings of one opening differ at 7 % of the words (25 Dec 2026, 22:00)
+
+Positions 46/50 and 47/51 after the three passes and the layout step (words not struck, formula marks
+left out, punctuation and case not counted): each reading has 264 words; **252 are the same in both
+(95.5 %)**; 6 are different words, 6 stand only in the first reading and 6 only in the second, so the two
+differ at 18 places, **6.8 % of the length** (46/50: 3 of 86; 47/51: 15 of 178).  Expected 8 to 18 %;
+it is just below.  The decision rule's limit (25 %) is far off: nothing here says the run's own figure
+(12.6 % predicted errors) is too favourable.
+
+What it bounds: at each of the 18 places at least one reading is wrong, so the mean word error of the
+two readings on these pages is **at least 3.4 %**.  It is no upper bound.  A look at the stages (not
+registered; rows in their order on the paper, places counted once): the two photographs' *first*
+readings already differ at only 10.9 % of the words although the recogniser's own predicted error is 24 %,
+so most of its errors are the same on both photographs and agreement between the two says little
+about them.  After the text pass the difference is 11.5 % (the text readers change things, each in their
+own way, and do not converge); after the image pass 5.2 %.  **The image readers, who do not know of each
+other, halve the difference**: that is what correction from the ink should do and what correction from
+context would not.
+
+Editors' logs: 314,123 tokens, seven clean.  Collator packets: 32 (29 of two pages, 3 single: positions
+1, 25, 43), 4,231 files as handed out, brief identical to the rehearsal's; ten collators run.
