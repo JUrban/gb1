@@ -72,6 +72,30 @@ def sheet_quad(mask: np.ndarray) -> np.ndarray | None:
     return order_quad(cv2.boxPoints(cv2.minAreaRect(hull)))
 
 
+def _quad_of(c) -> np.ndarray:
+    hull = cv2.convexHull(c)
+    peri = cv2.arcLength(hull, True)
+    for eps in (0.01, 0.02, 0.03, 0.05, 0.08):
+        ap = cv2.approxPolyDP(hull, eps * peri, True)
+        if len(ap) == 4:
+            return order_quad(ap)
+    return order_quad(cv2.boxPoints(cv2.minAreaRect(hull)))
+
+
+def second_leaf(mask: np.ndarray) -> np.ndarray | None:
+    """Quad of a second sheet lying apart from the largest one (two loose leaves photographed side by side with table
+    between them), or None.  It must be of comparable size (half the area of the largest or more) and beside it
+    (their horizontal extents overlap by less than a tenth of the narrower one)."""
+    cnts, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+    cs = sorted(cnts, key=cv2.contourArea, reverse=True)
+    if len(cs) < 2 or cv2.contourArea(cs[0]) < 0.05 * mask.size or cv2.contourArea(cs[1]) < 0.5 * cv2.contourArea(cs[0]):
+        return None
+    (x0, _, w0, _), (x1, _, w1, _) = cv2.boundingRect(cs[0]), cv2.boundingRect(cs[1])
+    if min(x0 + w0, x1 + w1) - max(x0, x1) >= 0.1 * min(w0, w1):
+        return None
+    return _quad_of(cs[1])
+
+
 def warp(rgb: np.ndarray, quad: np.ndarray, out_h: int) -> np.ndarray:
     tl, tr, br, bl = quad
     w = (np.linalg.norm(tr - tl) + np.linalg.norm(br - bl)) / 2
@@ -124,6 +148,17 @@ def extract(photo_path: str, out_dir: str, single: bool = False, rotate180: bool
     stem = os.path.splitext(os.path.basename(photo_path))[0]
     h, w = sheet.shape[:2]
     recs = []
+    q2 = None if single or w >= 0.95 * h else second_leaf(paper_mask(small))
+    if q2 is not None:          # two loose leaves lying apart: each is a page; the left one in the photograph is L
+        quad2 = q2 / scale
+        sheet2 = warp(rgb, quad2, PAGE_H)
+        if sheet2.shape[1] < 0.95 * sheet2.shape[0]:
+            pair = sorted([(quad, sheet), (quad2, sheet2)], key=lambda t: float(t[0][:, 0].mean()))
+            for side, (qd, sh) in zip("LR", pair):
+                out = os.path.join(out_dir, f"{stem}_{side}.png")
+                Image.fromarray(sh).save(out, compress_level=3)
+                recs.append(PageRec(os.path.basename(photo_path), side, qd.tolist(), sh.shape[1], 0, sh.shape[1], out))
+            return recs
     if single or w < 0.95 * h:  # one leaf only
         out = os.path.join(out_dir, f"{stem}_S.png")
         Image.fromarray(sheet).save(out, compress_level=3)
