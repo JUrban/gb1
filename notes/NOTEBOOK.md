@@ -7323,3 +7323,55 @@ uncollated.
 **Not done, and agreed:** the 71 of 85 is a count of the judges' preference.  A count of words read wrong
 needs a fresh reading, with no candidate shown, of whole regions chosen beforehand, agreements and gaps
 included; that is the experiment still owed before any rate is published.
+
+## H5 collation: pilot, confirmation on unseen development pages, and the off-development test registered (17:47)
+
+**Pilot (two Opus collators, pages 3+7 and 4+8; 273,385 tokens = 68k a page; one Sonnet collator on pages
+3+7, 132,304 tokens).**  Key without the cancelled words; changes with certainty 60 or more; repairs and
+breaks counted per change, each applied alone (`S/h2/h5_score.py`).
+
+| | before | after | repaired / broken (single changes) | formulas symbol for symbol |
+|---|---|---|---|---|
+| block 3 (Opus) | 29 | 23 | 6 / 0 | - |
+| block 4 (page 4 of its two pages) | 70 | 56 | 4 / 5 | - |
+| block 7 | 39 | 27 | 12 / 0 | 41 of 46 |
+| block 8 | 27 | 24 | 3 / 0 | 15 of 15 |
+| **four blocks, Opus** | **165** | **130 (-21 %)** | **25 / 5** | **56 of 61 (92 %)** |
+| blocks 3 and 7, Sonnet | 68 | 68 | 8 / 5 | 35 of 46 |
+
+Full key: 177 → 142.  With every change applied whatever its certainty: 165 → 127; with 80 or more: 135.
+Rule (net 10 % fewer, broken at most half of repaired): **met**; expectation (net 6 to 14 %) exceeded.
+What was repaired: the passed-over second line of the boxed note on page 3 ("bei br. ? des satzes vom
+ausgeschlossenen dritten", one outline unread), "wird" at the edge of the photograph outside the row frame,
+"des einleitenden teils" in pencil above the line, the two columns of page 7 taken apart ("hieraus direkt",
+"es ist niemals", "grösser"), the two lists of page 4 put in order (ten moves that only work together: singly
+they count as 5 broken, together block 4 falls by 14).  The collator's own doubts are honest: its changes
+below 60 are a guess at an unreadable outline each.  The Sonnet collator finds the same note and moves and
+breaks as much as it repairs: **not usable for this pass.**  One Opus collator ran a shell search for another
+Python interpreter outside its folder (no file read); the brief of the next ones forbids it.
+
+**Confirmation on development pages the pass had not seen (four Opus collators, one page each, pages 2, 6, 9,
+10; 310,099 tokens = 78k a page: one page per reader is dearer than two, 3.1k against 2.2k a row).**
+
+| | before | after | repaired / broken | formulas |
+|---|---|---|---|---|
+| blocks 2, 6, 9, 10 | 115 | 113 (-2 %) | 3 / 1 | 64 of 67 (96 %) |
+
+No gain in the word count, nothing broken, the formulas read.  These pages have no passed-over line and no
+columns; what the collator changes there is right at the ink and invisible to the count: "natur" joined to
+"gemässe" across the row end (the draft types one word, the count still sees two), the left and right half
+of one written line put in order, an underline that had been taken for a formula removed, "will" found
+after "tun" where the draft has "möchte".  **Reading of both together:** the pass repairs layout where the
+layout was wrong (a fifth of the disagreements on such pages), reads nine formulas in ten symbol for
+symbol, and leaves good pages alone.  Eight development pages together: 280 → 243 (-13 %).  Adopted.
+
+**Off-development test, registered.**  The seventeen pages that hold the text of the fifteen blocks the chain
+was not built on (found by counts only, `S/h2/offdev_plan.json`: blocks 12-21 in run C10_TL2, blocks 73-105
+in run N79), an editor first (two Opus editors, text only), then Opus collators, two pages each.  I see
+counts only, as before; the formula key of these blocks is made by `S/h2/fkey.py` and not opened.
+* *Before:* 281 of 1,821 (two cuts).  *Expectation:* net 5 to 15 % fewer (14 to 42), broken at most half of
+  repaired; formulas at least 80 % symbol for symbol (the later blocks are formula pages of a harder kind than
+  the development pages).
+* *Rule:* if the disagreements do not fall, or broken exceeds repaired, the word changes are not applied to
+  the edition and only the formulas are; otherwise the whole pass is applied to the 92 published pages,
+  formula pages first, with the cost reported before each stage (about 70k Opus tokens a page).
