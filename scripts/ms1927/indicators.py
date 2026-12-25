@@ -64,10 +64,20 @@ def add(a: dict, b: dict) -> dict:
     return {k: a[k] + b[k] for k in a}
 
 
+def confidence_words(f: dict) -> int:
+    """The machine-scored population. A collated edition uses words for rendered tokens."""
+    count = sum(f[k] for k in "HMLU")
+    if "confidence_words" in f and f["confidence_words"] != count:
+        raise ValueError("confidence word count disagrees with classes")
+    return count
+
+
 def line(label: str, f: dict) -> str:
-    n = max(1, f["words"])
-    s = (f"{label:<22} rows {f['rows']:4d}  words {f['words']:5d}  mean p {f['sum_p'] / n:.3f}  predicted errors {f['words'] - f['sum_p']:6.1f} "
-         f"= {100 * (1 - f['sum_p'] / n):4.1f} %  H/M/L/U {100 * f['H'] / n:4.1f} {100 * f['M'] / n:4.1f} {100 * f['L'] / n:4.1f} {100 * f['U'] / n:4.1f} %")
+    words = confidence_words(f)
+    n = max(1, words)
+    predicted = words - f["sum_p"]
+    s = (f"{label:<22} rows {f['rows']:4d}  words {words:5d}  mean p {f['sum_p'] / n:.3f}  predicted errors {predicted:6.1f} "
+         f"= {100 * predicted / n:4.1f} %  H/M/L/U {100 * f['H'] / n:4.1f} {100 * f['M'] / n:4.1f} {100 * f['L'] / n:4.1f} {100 * f['U'] / n:4.1f} %")
     if f["passes"]:
         s += f"  rows changed {f['changed']} looked {f['looked']} emptied {f['emptied']} of {f['passes']}"
     return s

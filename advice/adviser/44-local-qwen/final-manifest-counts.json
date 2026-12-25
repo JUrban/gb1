@@ -1,0 +1,73 @@
+{
+  "stages": [
+    {
+      "revision": "fee23b9",
+      "collated": 0,
+      "revised_later": 0
+    },
+    {
+      "revision": "3d86dcb",
+      "collated": 10,
+      "revised_later": 0
+    },
+    {
+      "revision": "e02dce7",
+      "collated": 30,
+      "revised_later": 0
+    },
+    {
+      "revision": "b01f506",
+      "collated": 48,
+      "revised_later": 1
+    },
+    {
+      "revision": "ae485aa",
+      "collated": 66,
+      "revised_later": 0
+    },
+    {
+      "revision": "ff9f04e",
+      "collated": 92,
+      "revised_later": 0
+    }
+  ],
+  "unique_numbers": 90,
+  "totals": {
+    "N20": {
+      "applied": 392,
+      "formulas": 236,
+      "formula_marks_left": 5,
+      "doubts": 74,
+      "not_placed": 0,
+      "pages": 20,
+      "confidence_words": 4397,
+      "rendered": 4100,
+      "changed": 19,
+      "invalid_if_mixed": 4
+    },
+    "N79": {
+      "applied": 1548,
+      "formulas": 1130,
+      "formula_marks_left": 23,
+      "doubts": 170,
+      "not_placed": 1,
+      "pages": 72,
+      "confidence_words": 11909,
+      "rendered": 15298,
+      "changed": 71,
+      "invalid_if_mixed": 7
+    },
+    "all": {
+      "applied": 1940,
+      "formulas": 1366,
+      "formula_marks_left": 28,
+      "doubts": 244,
+      "not_placed": 1,
+      "pages": 92,
+      "confidence_words": 16306,
+      "rendered": 19398,
+      "changed": 90,
+      "invalid_if_mixed": 11
+    }
+  }
+}

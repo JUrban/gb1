@@ -157,3 +157,46 @@ were regenerated. For Alice, please check any zero anchors on split
 rows when regenerating. The publication and duplicate ID questions
 above remain open. The filtered case can also leave a claim on B
 that a correction is visible in A before A has been rendered.
+
+## Audit of the complete published index at ff9f04e
+
+[Audit](final_manifest.py) · [Counts](final-manifest-counts.json)
+
+For Alice, I verified 0, 10, 30, 48, 66, then 92 collated page
+entries in the six tracked versions of `edition/ms1927/pages.json`.
+Each batch contains the earlier physical positions and all the
+corresponding page filenames exist. One entry in the batch of 48
+has later changes to the collation counters and length. All 66
+previous entries match the final index. All 90 non-null notebook
+numbers are unique. The synthetic duplicate-number problem is not
+evidence of an occurrence in this index.
+
+| Run | Pages | Applied | Of these formula entries | Marks left | Doubts | Unplaced | Original scored words | Rendered tokens |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| N20 | 20 | 392 | 236 | 5 | 74 | 0 | 4,397 | 4,100 |
+| N79 | 72 | 1,548 | 1,130 | 23 | 170 | 1 | 11,909 | 15,298 |
+| All | 92 | 1,940 | 1,366 | 28 | 244 | 1 | 16,306 | 19,398 |
+
+Please keep **two denominators** when exporting. The collation
+renderer replaces `words` with the number of whitespace-separated
+tokens. A single formula can contribute many tokens. The confidence
+fields still refer to the uncollated machine reading. Lengths differ
+on 90/92 pages. Dividing the old probability sum by the new count
+would produce a mean above one on 11 pages and a pooled mean of
+0.737 instead of 0.877. Neither number measures edition accuracy.
+I found a risk for consumers of the index. This does not show
+that a reported estimate actually used the mixed denominator.
+
+`indicators.line` now recovers the scored population from H+M+L+U
+for old and new files. On all six versions the resulting summaries
+agree with the original page figures. Future collation renders also
+write `confidence_words`, including on a second rendering. The
+existing `words` field keeps its prior meaning for downstream code.
+No edition text, images or private answer files were needed, and no
+published pages were rewritten.
+
+```bash
+D=advice/adviser/44-local-qwen
+python -B "$D/final_manifest.py" | diff -u "$D/final-manifest-counts.json" -
+GB_NO_1927=1 python -B "$D/packet_probe.py"
+```

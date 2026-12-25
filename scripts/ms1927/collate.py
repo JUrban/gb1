@@ -834,6 +834,10 @@ def cmd_edition(args):
         open(path, "w", encoding="utf-8").write(head.rstrip("\n") + "\n\n" + "\n".join(sec) + "\n" + "\n".join(tail))
         e["collated"] = dict(applied=applied, formulas=fm, formula_marks_left=left, doubts=sum(v for (op, st), v in cnt.items() if st == "doubt only, not applied"),
                              not_placed=sum(v for (op, st), v in cnt.items() if st == "could not be placed"))
+        # Keep the original denominator even when upgrading an already collated
+        # manifest. The running text can include several tokens inside one formula.
+        if all(k in e for k in "HMLU"):
+            e["confidence_words"] = sum(e[k] for k in "HMLU")
         e["words"] = len(text.split()); n += 1
         print(f"{e['file']}: {applied} changes applied ({fm} formulas), {e['collated']['doubts']} doubts, {left} formula marks left")
     json.dump(pages, open(f"{args.dir}/pages.json", "w"), indent=1, ensure_ascii=False)

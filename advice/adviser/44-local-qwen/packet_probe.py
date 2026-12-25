@@ -122,7 +122,8 @@ def edition_probe(root):
     assert texts(data["tokens"]) == ["alpha", "corrected"]
 
     published = root / "edition"
-    put(published / "pages.json", [{"run": "synthetic", "name": page, "page": i, "file": f"{page}.md"}
+    put(published / "pages.json", [{"run": "synthetic", "name": page, "page": i, "file": f"{page}.md",
+                                    "H": 2, "M": 0, "L": 1, "U": 0, "words": 7}
                                    for i, page in enumerate(("A", "B"), 1)])
     body = "# Page\n\n> Existing short note\n\n## Running German text\n\noriginal"
     for page in ("A", "B"):
@@ -137,6 +138,8 @@ def edition_probe(root):
         applied, rejected = c.apply(glued, [edit("formula", 5, "1", "$u$")], page="B")
         assert not rejected and c.collated_text(applied, lambda _: dict(tok="⟨…⟩")) == "$u$ beta"
     a, b = [(published / f"{page}.md").read_text() for page in ("A", "B")]
+    updated = json.loads((published / "pages.json").read_bytes())[1]
+    assert updated["confidence_words"] == 3 and updated["words"] == 1
     assert a == body and "applied, in the text of [page 1](A.md)" in b
     assert b.count("> New synthetic note") == 2
     print("edition: B claims correction is in A, but uncollated A remains untouched; repeat of an untagged note appends a duplicate")

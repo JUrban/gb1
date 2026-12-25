@@ -253,3 +253,19 @@ def test_packet_note_does_not_fill_gaps_between_indices():
     assert C.word_numbers([2]) == "word 2"
     assert C.word_numbers([2, 3]) == "words 2-3"
     assert C.word_numbers([1, 3, 5, 6, 8]) == "words 1, 3, 5-6, 8"
+
+
+def test_machine_confidences_keep_the_original_population_after_collation():
+    import indicators as I
+    raw = dict(rows=1, words=3, passes=0, H=1, M=1, L=0, U=1, sum_p=1.75)
+    for count in (1, 3, 10):
+        old = dict(raw, words=count, collated={"applied": 3})
+        new = dict(old, confidence_words=3)
+        assert I.line("demo", old) == I.line("demo", new) == I.line("demo", raw)
+        assert "mean p 0.583" in I.line("demo", old)
+    try:
+        I.confidence_words(dict(raw, confidence_words=5))
+    except ValueError:
+        pass
+    else:
+        raise AssertionError("inconsistent confidence counts")
