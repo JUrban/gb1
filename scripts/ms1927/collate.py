@@ -106,6 +106,37 @@ def editor_packet(args):
     print(len(pages), "pages", len(rows), "rows in all,", sum(len(r["text"].split()) for r in rows), "tokens")
 
 
+def doubt_address(holder, row, quote, following=""):
+    """Match the quoted words from the given row, possibly continuing into the next.
+    Keep the token indices for physical lookup even when punctuation stands alone."""
+    tokens = S.row_text(row).split()
+    sources = row.get("layout_sources") or []
+    fallback = holder, row["line"], False
+    phrase = [core(t) for t in quote.replace("^", " ").split() if core(t)]
+    if not phrase or len(tokens) != len(sources):
+        return fallback
+    indices = [i for i, t in enumerate(tokens) if core(t)]
+    words = [core(tokens[i]) for i in indices] + [core(t) for t in following.split() if core(t)]
+    locations = {(sources[i][0], sources[i][1]) for j, i in enumerate(indices)
+                 if words[j:j + len(phrase)] == phrase}
+    if len(locations) == 1:
+        owner, physical = locations.pop()
+        return owner, physical, True
+    return fallback
+
+
+def word_numbers(indices):
+    """Describe exactly the marked positions, compressing only contiguous runs."""
+    parts = []
+    first = last = indices[0]
+    for k in indices[1:] + [None]:
+        if k != last + 1:
+            parts.append(str(first) if first == last else f"{first}-{last}")
+            first = k
+        last = k
+    return ("word " if len(indices) == 1 else "words ") + ", ".join(parts)
+
+
 def packet(args):
     from PIL import Image, ImageDraw, ImageFont, ImageOps
     mapping = page_numbers(args.map); names = [m["name"] for m in json.load(open(f"{args.run}/pages.json"))]
@@ -152,13 +183,11 @@ def packet(args):
                 the text of a page can hold rows of another page."""
                 for li, l in enumerate(lines):
                     for f in doubts.get((holder, li), []):
-                        toks = S.row_text(l).split(); src = l.get("layout_sources") or []
-                        pc = [core(t) for t in f[1].replace("^", " ").split() if core(t)]; cs = [core(t) for t in toks]; owner, row = holder, l["line"]
-                        for s0 in range(len(cs)):
-                            if pc and cs[s0] == pc[0] and len(src) == len(toks):
-                                owner, row = src[s0][0], src[s0][1]; break
+                        following = S.row_text(lines[li + 1]) if li + 1 < len(lines) else ""
+                        owner, row, located = doubt_address(holder, l, f[1], following)
                         if owner == name:
-                            ed[row].append(f"'{f[1]}': {f[2]}" + (f", expected: {f[3]}" if f[3] not in ("-", "?", "") else "") + f" ({f[5] if len(f) > 5 else ''})")
+                            prefix = "" if located else "[check location] "
+                            ed[row].append(prefix + f"'{f[1]}': {f[2]}" + (f", expected: {f[3]}" if f[3] not in ("-", "?", "") else "") + f" ({f[5] if len(f) > 5 else ''})")
             file_doubts(name, sv)
             for other in sorted({k[0] for k in doubts} - {name}):        # doubts about this page's rows, raised where another page's text holds them
                 op = f"{args.run}/readings_corrected_layout_survive/{other}.json"
@@ -185,15 +214,15 @@ def packet(args):
                         out.append(f"{k}:" + (f"~~{t}~~" if w and w[1] else t))
                     note = []
                     if struck:
-                        note.append(f"words {struck[0]}-{struck[-1]} taken as struck out" if len(struck) > 1 else f"word {struck[0]} taken as struck out")
+                        note.append(f"{word_numbers(struck)} taken as struck out")
                     for tr, ks in moved.items():
-                        note.append(f"words {ks[0]}-{ks[-1]} taken as an insertion into r{tr:02d}" if len(ks) > 1 else f"word {ks[0]} taken as an insertion into r{tr:02d}")
+                        note.append(f"{word_numbers(ks)} taken as an insertion into r{tr:02d}")
                     gone = collections.defaultdict(list)
                     for k in range(1, len(toks) + 1):
                         if (r, k) in away:
                             gone[away[(r, k)]].append(k)
                     for other, ks in gone.items():
-                        note.append((f"words {ks[0]}-{ks[-1]}" if len(ks) > 1 else f"word {ks[0]}") + f" taken as belonging at a mark on page {mapping.get(other)}, and read there")
+                        note.append(f"{word_numbers(ks)} taken as belonging at a mark on page {mapping.get(other)}, and read there")
                     f.write(f"r{r:02d}\t{' '.join(out) if out else '(nothing read)'}\t{'; '.join(note)}\t{' || '.join(ed.get(r, []))}\n")
                     rows_.append(r)
             for s0 in range(0, len(rows_), 4):               # sheets of four rows
@@ -458,6 +487,10 @@ def apply_pages(ED, minc=0, lists=None):
     def home(n, e):
         tgt = re.search(r"r(\d+)\s*[:,]\s*(\d+)", e["where"]) if e["op"] == "new" else None
         row = int(tgt.group(1)) if tgt else e["row"]; ints = [int(tgt.group(2))] if tgt else [int(x) for x in re.findall(r"\d+", e["where"])][:1]
+        # Before the first word belongs with physical word 1. A split row may
+        # leave only a later word in the original page's running text.
+        if e["op"] in ("new", "insert") and ints == [0]:
+            ints = [1]
         cand = [n] + [h for h in holders.get(n, []) if h in lists]
         for exact in (True, False):
             for L in cand:

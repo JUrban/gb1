@@ -126,3 +126,34 @@ to reproduce. These are possible cases, with no frequency estimate.
 ```bash
 GB_NO_1927=1 python -B advice/adviser/44-local-qwen/packet_probe.py
 ```
+
+## Recheck of Alice's b01f506
+
+A unique word in another page's text now goes to the photograph where
+the sign is written. The Sol reviewer independently checked the new
+edition filters on three artificial pages. Rendering B alone, then
+the other pages, preserved B and ended at 3/3 in the index.
+
+Three remaining cases are fixed for new packets and applications.
+
+* If the running text in A is `das leise das springt`, with the last
+  two words coming from B, a doubt about `das springt` went to A.
+  Check the whole normalized quote, including the possible continuation
+  onto the next row. Retain the indices of the actual tokens when
+  discarding free punctuation. A quote without a unique physical row
+  stays at its initial address marked `[check location]`.
+* Position lists now say `words 1, 3` when word 2 did not travel with
+  them. The same applies to the strike and insertion notes.
+* With physical words 1 and 3 of B standing in A and word 2 left on B,
+  both `insert after 0` and `new after r05:0` went before word 2.
+  Prefer the holder of word 1 for the zero anchor. Preserve the empty
+  frame fallback, page of origin and location of the applied edit.
+
+Tests use the real layout pass on invented rows in
+[tests/test_collate.py](../../../tests/test_collate.py) and the updated
+[packet probe](packet_probe.py). For the earlier failing demonstration
+use that probe from a09beb7. No existing packets, edits or editions
+were regenerated. For Alice, please check any zero anchors on split
+rows when regenerating. The publication and duplicate ID questions
+above remain open. The filtered case can also leave a claim on B
+that a correction is visible in A before A has been rendered.

@@ -1,4 +1,4 @@
-"""Synthetic packet and publication probes pinned to eeb9c9d. These assert the observed issues."""
+"""Synthetic packet and publication probes. See cross-page.md for their revision history."""
 
 from argparse import Namespace
 from contextlib import redirect_stdout
@@ -85,9 +85,9 @@ def packet_probes(root):
     b = (packet / "page002/rows.tsv").read_text().splitlines()[1].split("\t")
     assert a[1] == "1:local"
     assert b[1] == "1:~~wire~~ 2:center 3:strand"
-    assert "words 1-3" in b[2] and "page 1" in b[2]
-    assert "foreign doubt" in a[3] and "foreign doubt" not in b[3]
-    print("packet: strike mark keeps physical provenance; away range falsely includes word 2; foreign editor doubt attached to wrong holder's row")
+    assert "words 1, 3" in b[2] and "page 1" in b[2]
+    assert "foreign doubt" not in a[3] and "foreign doubt" in b[3]
+    print("packet: strike mark and doubt follow their physical row. The range excludes word 2.")
 
     args_e, args_p, notes, packet = packet_fixture(root / "duplicate", {"X": 1, "Y": 1}, X, Y, X, Y)
     args_p.names = "X"
@@ -129,7 +129,7 @@ def edition_probe(root):
         (published / f"{page}.md").write_text(body)
     note = root / "note.md"
     note.write_text("New synthetic note", encoding="utf-8")
-    args = Namespace(run=ctx.run, dir=str(published), applied=str(output), note=str(note))
+    args = Namespace(run=ctx.run, dir=str(published), applied=str(output), note=str(note), only=None, skip=None)
     with patch.object(c, "HERE", str(root)), patch.dict(sys.modules, modules), redirect_stdout(io.StringIO()):
         c.cmd_edition(args)
         c.cmd_edition(args)

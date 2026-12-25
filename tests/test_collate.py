@@ -221,3 +221,35 @@ def test_explicit_running_lists_can_route_an_edit_without_global_run_state():
         assert not skipped["B"] and placed == {"test": "A"}
         assert text(out["A"]) == "alpha x neu"
         assert text(pages["A"]) == "alpha x z"
+
+
+def test_before_first_follows_physical_word_one_on_a_split_row():
+    from unittest.mock import patch
+    with patch.object(C, "a", C.Ctx()), patch.object(C, "page_rows", return_value={0, 5}):
+        pages = split_layout()
+        for e in (edit(5, "insert", "after 0", "vor"), edit(0, "new", "after r05:0", "vor")):
+            out, skipped, placed = C.apply_pages({"B": [e]}, lists=pages)
+            assert not skipped["B"] and placed == {"test": "A"}
+            assert text(out["A"]) == "alpha vor x z" and text(out["B"]) == "beta y"
+            assert out["A"][1]["pg"] == "B" and out["A"][1]["anchor"] == (5, 0)
+            assert text(pages["A"]) == "alpha x z"
+
+
+def test_quote_matches_the_full_phrase_at_its_physical_source():
+    row = dict(line=10, lm_text="das leise das , springt", layout_sources=[
+        ("A", 10, 1), ("A", 10, 2), ("B", 20, 1), ("B", 20, 2), ("B", 20, 3)])
+    address = lambda phrase: C.doubt_address("A", row, phrase, "über")
+    assert address("das leise") == ("A", 10, True)
+    assert address("das ^ springt") == ("B", 20, True)
+    assert address("springt über") == ("B", 20, True)
+    assert address("das") == ("A", 10, False)
+    assert address("springt fehlt") == ("A", 10, False)
+    assert address("¤") == ("A", 10, False)
+    row["layout_sources"].pop()
+    assert address("das springt") == ("A", 10, False)
+
+
+def test_packet_note_does_not_fill_gaps_between_indices():
+    assert C.word_numbers([2]) == "word 2"
+    assert C.word_numbers([2, 3]) == "words 2-3"
+    assert C.word_numbers([1, 3, 5, 6, 8]) == "words 1, 3, 5-6, 8"
