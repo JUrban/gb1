@@ -1,0 +1,7 @@
+# Does the last stroke turn back?
+
+The cases named in [the forecast](lead.md) all have a thickened terminal dot or loop, clearest in 74.03 and 95.05. The apparent initial turn varies and 74.03 is rather flat. On 117.11 I can see a turn at the tip. On 117.14 it is absent. Make a quantitative check **after** this visual selection. No claim about error rates.
+
+* Take the automatic components for the small wavy stroke alone. Without specifying how open the loop is, compare mean ink thickness in the rightmost 24% of its columns to the middle 40%. A return over the same space or a small loop should increase this ratio. Count fully enclosed white pixels in the right half independently. Test the hypothesis of separation by this thickness ratio from the flat strokes in *ein* and *sein*. A visible dot may have no hole in the binarized image.
+* Target 117.11. Quantifier examples on 60.22, 69.18, both instances on 74, 75.25, 76.17 and 23, 95.05, 97.11, 114.11, 115.05, 07 and 08. Controls 117.14, 108.13, both detached *sein* signs on 44.29 and 31, the final one on 44.32, *ein* at 18.03 and 31.14. Exclude the *sein* touching A on 44.32. Some controls are unclear. Give every value.
+* For a second check blind to spelling, rank the target's nearest components on the other pages. How many of the first twenty are in this list? Compare the other half of the proposed word against *Zahl* on the same page. Treat the available labelled example *eins* with caution. The printed word at 60.22 represents the first part of the name of a quantifier.
