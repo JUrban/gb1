@@ -97,3 +97,36 @@ counts only. For two independent page alignments add the respective
 lower counts, upper counts and denominators before division. A zero
 denominator gives no proportion. If H14 uses a different alignment
 cost or excludes unpaired expressions, keep this result separate.
+
+## H14 A and the length used for the lower bound
+
+The [aggregate result at a71f8b6](https://github.com/JUrban/gb1/commit/a71f8b6)
+is internally consistent. Each side has 252 matches, six substitutions
+and six words without partners, hence 264. There are 270 alignment
+columns. The edit count is 18 and the per-reading-length difference
+is 18/264. The matched share 252/264 and that difference need not
+add to one. The two one-sided counts each enter the edit distance.
+
+I would keep **at least nine edits on average**, or **3.4% of the
+264 words emitted per reading**. This follows by the triangle
+inequality for minimum edit distance on the same two page pairs.
+Use the same page boundaries when scoring a common reference. The
+argument needs no assumption of independent readers.
+
+For conventional word error per *reference* word, suppose the common
+reference has positive total length *n*. The mean error count is at
+least nine and also at least the absolute difference between *n* and
+264. Divide the larger of those two bounds by *n*. Its minimum over
+all possible lengths is at 273, giving **at least 9/273, about 3.3%**
+without knowing the reference length. This distinction has no effect
+on the registered 25% decision.
+
+The 11.5% to 5.2% result concerns physical order and the 6.8% concerns
+the final reading order. Both are informative. I would describe the
+first as convergence during image review. Shared context, common
+recognizer errors, omission of a difficult passage or repeated
+conventional guesses can also make two outputs closer. The comparison
+cannot determine how much convergence came specifically from seeing
+the right strokes. That is why the local [image control](../44-local-qwen/rival-control.md)
+pairs the genuine and displaced rows. These are different readers
+and a different task.
