@@ -3607,3 +3607,20 @@ writer.  Not row-exact.  One run; no setting is changed after seeing a score, an
 reported next to the first figures.  After this read the 1927 pages become training material (alignment,
 word bank, language model), and the untranscribed 1934 manuscript is what is left to read blind.
 
+
+## 1927 photographs: pages found, mapping fixed (03:25; no reading looked at yet)
+
+`pipeline.py read` on the 61 photographs (arm P; started 03:20): **107 page images** (46 spreads split into
+left and right, 15 single leaves).  Mapping to manuscript pages by eye from the numbers on the sheets (even
+numbers top left, odd numbers top right) and the order of the photographs:
+`annotations/ms1927/mapping.json`, 98 pages mapped, 9 not (second photographs of the same page, one
+cancelled leaf).  The photographs run through pages 1 to 108 in order.
+
+**A defect of the page finder shows before any reading:** in ten photographs two loose leaves lie apart on
+the table and the finder took one of them (it expects one sheet or one spread).  Lost: pages 52, 57, 60, 73,
+76, 81, 84, 92, 101, 105; five of them carry reference text (blocks 73, 81, 84, 101, 105: 453 of the 4,110
+reference words).  By the plan these blocks are not counted in the first run (their page was not found);
+the scorer now says so explicitly (a block counts only if the page with its own number was found; this was
+the wording of the plan, the first version of the script only asked for any page in the block's range).
+The page finder will be repaired after the first figures are in, and the lost leaves read then; those
+figures will stand next to the first ones, not replace them.

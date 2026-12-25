@@ -88,7 +88,7 @@ def control(out):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("out"); ap.add_argument("--sub", default="readings"); ap.add_argument("--map", default=f"{ROOT}/data/ms1927/mapping.json")
+    ap.add_argument("out"); ap.add_argument("--sub", default="readings"); ap.add_argument("--map", default=f"{ROOT}/annotations/ms1927/mapping.json")
     ap.add_argument("--min-words", type=int, default=30); ap.add_argument("--control", action="store_true")
     ap.add_argument("--blocks", help="only these block numbers, e.g. 1-10"); ap.add_argument("--json")
     a = ap.parse_args()
@@ -96,6 +96,7 @@ def main():
         return control(a.out)
     ref = json.load(open(f"{ROOT}/data/ms1927/reference.json", encoding="utf-8"))
     mapping = json.load(open(a.map))                                   # {page name: manuscript page number or null}
+    mapping = mapping.get("pages", mapping)
     names = [m["name"] for m in json.load(open(f"{a.out}/pages.json"))]
     nums = [b["page"] for b in ref]
     keep = None
@@ -110,8 +111,9 @@ def main():
         for n in pages:
             w = page_words(a.out, a.sub, n)
             (miss if w is None else hyp).extend([n] if w is None else w)
-        counted = len(r) >= a.min_words and pages and not miss and (keep is None or b["page"] in keep)
-        e = infix(r, hyp)[0] if (pages and not miss) else None
+        own = any(mapping.get(n) == b["page"] for n in pages)        # the page that carries the block's number was found
+        counted = len(r) >= a.min_words and own and not miss and (keep is None or b["page"] in keep)
+        e = infix(r, hyp)[0] if (own and not miss) else None
         rows.append(dict(block=b["page"], words=len(r), pages=pages, hyp_words=len(hyp), errors=e, counted=bool(counted)))
         if counted:
             E += e; N += len(r)
