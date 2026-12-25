@@ -6070,3 +6070,58 @@ search keys for missing words give 9 hits of 247 against 4 for a rotated control
 answers 23, and familiar spellings 32.  Their conclusion (keep the spelling alternatives, look at
 the handwriting only after there is a local question) and mine agree: context proposes, and so far
 only a reader who looks can dispose.
+
+## Plan: the chain on 20 pages of the 1927 notebook that have no transcription (12:46; nothing run yet)
+
+**Why.**  The user's word, after the morning's results: "go ahead and try running first on 20 pages - we
+will see how it goes".  This is the first reading whose product is text nobody has, not a score.
+
+**Pages.**  Positions 17, 18, 19 and 22 to 38 of the photographs (`IMG_1098_R` to `IMG_1109_L`): the
+twenty pages that follow the ones the chain has read (10-16, 20, 21), in the notebook's order, so the
+text runs on.  454 rows with text, 4,221 words at first reading.  Two of them (29, 30; `IMG_1104_R`,
+`IMG_1105_L`) carry no page number in my mapping; they are read like the others.  Page 28 is the only one
+with reference text, 16 words: it will be scored and is no test.
+
+**Chain.**  Exactly the one measured this morning, no setting changed: arm C's first reading (recogniser
+A1c, which has seen nothing of this notebook; already on disk), `pipeline.py passes layout`, `passes
+text` (writer's order from the record), `passes look --gallery data/ms1927/gallery`, `passes apply`,
+in a fresh run folder `data/ms1927/N20`.  Readers: Opus, the briefs of this morning's readers word for
+word (folder names and page numbers differ), the frozen instruction files.
+* layout: five readers, the two sides of an opening always with the same reader: 17-19 + 22-23;
+  24-27; 28-31; 32-35; 36-38 (this morning: five and four pages a reader);
+* text: two readers, pages 17-27 (nine pages) and 28-38 (eleven; this morning nine pages, 244 rows);
+* image: seven readers, three pages each, the last one two (this morning three pages each).
+Expected cost 2.0 to 2.3M Opus tokens (103k a page this morning).  I do not use X1 or X1p for the first
+reading although these pages are not test pages: 8 of X1's 43 errors of advantage survived the text pass,
+and with arm C the figures measured this morning are figures of the very chain that is run.
+
+**What can be said about the result without a transcription.**  `scripts/ms1927/indicators.py` (new;
+opens no transcription) gives for a set of pages what the run says about itself.  On the nine measured
+pages and on the twenty new ones:
+
+| | rows / words | mean p | errors the confidences predict | H / M / L / U |
+|---|---|---|---|---|
+| first reading, nine measured pages | 221 / 1,791 | 0.762 | 23.8 % | 45.7 29.5 20.0 4.7 |
+| first reading, twenty new pages | 454 / 4,221 | 0.765 | 23.5 % | 46.6 28.8 19.9 4.6 |
+| after the text pass, nine pages | 222 / 1,746 | 0.851 | 14.9 % | 65.1 28.9 6.1 0.0 |
+| after both passes, nine pages | 223 / 1,832 | 0.877 | 12.3 % | 56.9 40.8 2.1 0.2 |
+
+Two things follow before anything is run.  (1) By the recogniser's own confidence the new pages are as
+hard as the measured ones (per page 19.9 to 28.2 %; the two unnumbered pages are the hardest).  (2) The
+confidences are far too high on this notebook: they predict 24 % at first reading where 58 % was
+measured, and 12 % at the end where 24 % was measured (21 % with the chain's own layout record).  They
+were calibrated on the 1929/30 pages, and they do not count missing words or words at the wrong place.
+So the classes printed in the page reports order the words; their numbers are not to be believed here.
+
+**Expectation.**  The text readers change 55 to 75 % of the rows (nine pages: 159 of 236); the image
+readers list at least 80 % of the rows (202 of 236) and leave 4 to 9 % of their checks unsure (27 of
+427); after both passes mean p 0.86 to 0.89 and predicted errors 11 to 14 %; every reader log clean.
+Probability that all of these hold: 0.6 (the most likely miss: one reader working differently from its
+neighbours).  **Rule.**  If they hold, the pages are reported with the measured error of the nine pages
+as the estimate (about one word in four to five, most of it misplaced or struck text and words new to
+the recogniser), and reading the remaining 58 pages is put to the user with the cost measured here.  If
+a reader falls outside (changes almost nothing or almost everything, lists few rows, stops early), its
+pages are named and not counted as read; I do not rerun readers until I have said so here.
+**Product.**  Page reports from `passes apply`, and a copy for the repository under `edition/ms1927/`
+with the reading in the writer's order, struck text marked, every word with its class, and a plain
+statement on top of each page of how wrong such readings were where they could be measured.
