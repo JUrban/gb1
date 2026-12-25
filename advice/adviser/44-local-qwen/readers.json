@@ -77,5 +77,10 @@
     "context": 16384,
     "slots": 1,
     "batch_threads": 14
+  },
+  "choice-agreement": {
+    "model": "intersection of two Qwen4 orders",
+    "protocol": "same text in both presentations or keep first",
+    "inference": false
   }
 }

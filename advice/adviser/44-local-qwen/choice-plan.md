@@ -58,3 +58,34 @@ For denominators use the prior 27,605 and 92,281 output tokens.
 Report rates of agreement, switches, gains, losses and ties,
 including unscored rows for agreement. Freeze both orders on all
 twenty pages before checking answers. No tuning after the fact.
+
+## Reproduction on the private inputs
+
+Use the model and engine revisions from [readers.json](readers.json)
+and the [ordinary server launcher](serve.sh) with the CPU options above,
+the alias `gb1-qwen4-q5-cpu-choice` and loopback port 18766. Disable
+accelerator visibility in this process only. Use separate private
+directories. Copy the following 37 files into an empty packet.
+
+* `INSTRUCTIONS.md` is the standard `config/corrector.md`.
+* `pages/pNNN.txt` consists of the four text files from the
+  [budget pilot](budget-plan.md) and sixteen from the near arm of
+  [the continuation trial](next-plan.md).
+* `continuations/pNNN.txt` consists of the sixteen near excerpts.
+
+The plan checks 40 requests, 578 decisions and a maximum of 12,488
+prompt characters. The reader needs no reference files.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_choice test_choice_eval)
+for mode in plan read
+do
+  python -B "$D/choice.py" "$mode" --packet "$PACKET" --out "$CHOICE" || exit 1
+done
+sha256sum "$CHOICE/frozen.json" > "$CHOICE/answers.sha256"
+python -B "$D/choice.py" replay --packet "$PACKET" --out "$CHOICE"
+python -B "$D/choice_eval.py" --packet "$PACKET" --out "$CHOICE" --data "$DATA" --pilot "$RUN"
+sha256sum --quiet -c "$CHOICE/answers.sha256"
+```
