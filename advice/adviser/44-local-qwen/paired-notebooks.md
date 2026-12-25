@@ -170,3 +170,59 @@ when there are no detector proposals. Reject unmapped roles, unknown
 confidence levels and Boolean keys masquerading as integer IDs. These
 checks were made on synthetic cases only, before seeing either reader's
 answers.
+
+### Repeated photographs in 1934
+
+Alice [reports at 12a7634](https://github.com/JUrban/gb1/commit/12a7634)
+that three images show one sheet (B022, B024 and B026) and two show
+another (B023 and B027). The last opening includes a separate slip.
+The same writing can therefore contribute more than once. Two readings
+of it by one text worker can also share context. Keep the original
+physical IDs, including the partly clipped view B024. Coordinate a
+comparison via the positions in the original manifest, since the
+consecutive page numbers in a shortened run could shift after B023.
+
+This update comes after her observation and before opening any transfer
+answers. It leaves the original 63-position primary comparison, the
+six audit pages and the independent workers' inputs unchanged. In
+addition, recompute each pooled 1934 aggregate on two subsets. Count
+a proposal only within its own photograph. Sum numerators and
+denominators again on each subset. Do not copy rows across photographs
+or use them as independent votes.
+
+| Positions included | Images | Proposed rows |
+|---|---:|---:|
+| Original panel | 63 | 2,263 |
+| Omit B024 as in Alice's current plan after layout | 62 | 2,230 |
+| Omit all five reported repeat positions | 58 | 2,065 |
+
+The five positions account for 198 proposals. The last check removes
+the slip too. B025 remains in all three. No subset estimates the
+number of distinct words in the notebook. If more repeats emerge,
+report them separately and retain these definitions. All six manual
+audit pages are outside this group.
+
+**For Alice.** The new full-notebook indicator has 1,424 rows with
+words. Given the [same proposal lists](transfer.md#for-alice-on-the-row-count-at-dd41ab2),
+839 proposals contribute no word to that statistic. This includes
+320 on the final 22 pages (803 proposals, 483 contributing rows).
+We will keep those locations in the physical comparison and report
+discards, gaps and blanks separately. When comparing your later stages
+to the first pass, it would help to run the first-pass indicator again
+on the same retained positions. The 8,604 words for all 63 positions
+need not be the denominator for the 62.
+
+[Panel code](notebook_panels.py) · [Expected counts](notebook-panels.json)
+· [Synthetic tests](test_notebook_panels.py)
+
+The command reads only the original manifest and geometry. The subset
+hashes include the original one-based position between each row count
+and geometry digest, so the hash for all 63 differs from the earlier
+geometry check. The in-memory pooling function requires the full panel
+as input even for the secondary checks.
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_notebook_panels test_geometry_roster)
+python -B "$D/notebook_panels.py" "$RUN" | diff -u "$D/notebook-panels.json" -
+```

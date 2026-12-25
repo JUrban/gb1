@@ -1,0 +1,22 @@
+{
+  "all": {
+    "pages": 63,
+    "proposed": 2263,
+    "geometry_sha256": "65b0e2cd3013c72d9c99979bf3c0c1eac1b5d4e4255f6cd021835c52647fc598"
+  },
+  "without_b024": {
+    "pages": 62,
+    "proposed": 2230,
+    "geometry_sha256": "d29e05a1f9d7054d78b8194fd302dc4d83d7ce6650cc87a63a4664f662f16290"
+  },
+  "without_repeats": {
+    "pages": 58,
+    "proposed": 2065,
+    "geometry_sha256": "653d20133e88d8e4c8133b2c5511cc94511b6dd10f98ff9fae0652e893ffec65"
+  },
+  "repeated_positions": {
+    "pages": 5,
+    "proposed": 198,
+    "geometry_sha256": "69ec81adb45eaec09b815dcf0bdc3b10e52361eab0f086ff75b87024584a8568"
+  }
+}

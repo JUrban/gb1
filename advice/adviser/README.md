@@ -2,6 +2,8 @@
 
 Start with the [Hertz investigation](07-hertz/Review.md) and its [executable checks](07-hertz/README.md). These are research notes and tests for the worker and editors. The working transcription and official evaluations keep their own history.
 
+[Repeated photographs in 1934](44-local-qwen/paired-notebooks.md#repeated-photographs-in-1934) · The five reported positions contain 198 proposals. Keep the 63-image comparison and check the same counts on the 62 retained and 58 outside the reported repeats.
+
 [Second formula readings](47-formula-marks/README.md) can agree at a deleted mark in a synthetic example. [Qwen agreement](44-local-qwen/h2/agreement.md) recovered 11 of 81 longer expressions on five development pages.
 
 [The small word before Ordnung](45-ordnung/README.md) · No distinct second outline on 124.03. The four-way matcher got only 9/16 controls right. Two earlier shapes [never reach any row](46-unassigned/README.md). Restoring them produces *einen*, including in the [upside-down control](46-unassigned/README.md#result-on-12403).
