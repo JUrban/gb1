@@ -254,3 +254,15 @@ Changing notes and conjectures has no effect on the result.
 cd advice/adviser/44-local-qwen
 python -B -m unittest -q test_paired_adapter test_paired_regions test_paired_content test_notebook_panels
 ```
+
+### Matching the completed layout selection
+
+At [6600900](https://github.com/JUrban/gb1/commit/6600900) Alice
+confirmed identical geometry and reported that B042 was a blank
+reverse with 26 proposals. The production selection now omits **both
+B024 and B042**. The added `1934_alice_61` panel retains exactly those
+61 images and 2,204 proposals (2,263 less 33 less 26). This is the
+selection for comparison with Alice after layout. The earlier 62
+is still useful to separate the effect of excluding B024 alone. None
+of the three selections changes the primary 63 or any reader input.
+Keep the 1934 manifest numbering for references to all later stages.

@@ -8,7 +8,8 @@ from geometry_roster import roster, summarize
 from paired_regions import require
 
 REPEATED = frozenset({22, 23, 24, 26, 27})
-OMIT = {"all": frozenset(), "without_b024": frozenset({24}), "without_repeats": REPEATED}
+OMIT = {"all": frozenset(), "without_b024": frozenset({24}), "without_repeats": REPEATED,
+        "alice_61": frozenset({24, 42})}
 AUDIT = {"A": ("A052", "A036", "A005"), "B": ("B062", "B021", "B038")}
 
 

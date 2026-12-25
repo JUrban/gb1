@@ -10,10 +10,12 @@ class Panels(unittest.TestCase):
         plan = panels(order())
         self.assertEqual({name: len(keys) for name, keys in plan.items()},
                          {"1927": 110, "1927_audit": 3, "1934": 63, "1934_audit": 3,
-                          "1934_without_b024": 62, "1934_without_repeats": 58})
+                          "1934_without_b024": 62, "1934_without_repeats": 58, "1934_alice_61": 61})
         self.assertEqual(set(plan["1934"])-set(plan["1934_without_repeats"]),
                          {"B022", "B023", "B024", "B026", "B027"})
         self.assertEqual(set(plan["1934"])-set(plan["1934_without_b024"]), {"B024"})
+        self.assertEqual(set(plan["1934"])-set(plan["1934_alice_61"]), {"B024", "B042"})
+        self.assertIn("B042", plan["1934_without_repeats"])
         self.assertIn("B025", plan["1934_without_repeats"])
         self.assertTrue(set(plan["1934_audit"]) <= set(plan["1934_without_repeats"]))
         with self.assertRaises(ValueError):

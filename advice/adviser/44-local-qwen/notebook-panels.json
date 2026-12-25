@@ -14,6 +14,11 @@
     "proposed": 2065,
     "geometry_sha256": "653d20133e88d8e4c8133b2c5511cc94511b6dd10f98ff9fae0652e893ffec65"
   },
+  "alice_61": {
+    "pages": 61,
+    "proposed": 2204,
+    "geometry_sha256": "929110e366470483556b7f18c9338c4738f2f2df9b2656f88d06edf7117231a8"
+  },
   "repeated_positions": {
     "pages": 5,
     "proposed": 198,
