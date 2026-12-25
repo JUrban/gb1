@@ -64,7 +64,7 @@ Working notes with every experiment, dead end and decision are in
   this hand's known outlines, brings the folds to 15.1 %.  No additional training data is involved.
   **The six test pages, read once with this chain fixed beforehand: 10.9 % word error, where the chain
   of 23 Dec had 34.1 %** (new recogniser alone 23.4 %, text pass 13.4 %).  The test pages are easier
-  than the average page; the fold figure is the level to expect elsewhere.
+  than the average page; the fold figure is the level to expect elsewhere.  Not yet in the edition.
 * **25 Dec 2026: how much of the reading needs training on this hand?**  A reader that was never trained on
   it and gets only the row images of a page and about a thousand labelled outlines reads at 17 % word error
   (punctuation ignored) on two sets of pages; the trained recogniser has 31 % and 26 % there, and the two
