@@ -147,7 +147,22 @@ plain long formula on those 54 pages is right about nine times in ten; a marked 
 wrong than right in at least one symbol.  The 38 other pages have short formulas only and no second
 reading.
 
-**Which chain made this.**  [`PROVENANCE.json`](PROVENANCE.json) names the chain (gb1 chain v2), the
+**A third look at single letters.**  Many of the marked formulas are one question asked again and again:
+on a page the first reader types one letter and the second another at every place (60 of the 148 marked
+formulas hold such a pair).  For each pair with three or more places on a page (eleven questions on eight
+pages; a twelfth is a word typed two ways and was left out) a third reader was shown the rows with the
+letter blanked, the two candidates in an order drawn at random and not whose they are, and rows of other
+pages on which both readers typed each candidate.  Every row was decided, every question with one voice:
+ten for the first reader's letter and one for the second's (page 95: 𝔏 where the first reader typed 𝔅).
+The 50 formulas that differed in nothing but the letter are printed plain, 4 of them with the letter
+changed; **98 of the 652 stay marked**.  Both earlier readings and the verdict stand in the page's table.
+The judges were tested first on rows of the 1929/30 manuscript with one letter blanked and the key's
+letter among the two candidates: 64 of 66 rows decided, all 64 right, among them 17 rows whose true letter
+had no reference row; at the two others the judge named a third sign, and the ink is with the judge
+against the key both times (`reports/ms1927.md`, section 2k).  A verdict is still a reading by a model,
+of the same kind as the first reader; it is recorded as such.
+
+**Which chain made this.**  [`PROVENANCE.json`](PROVENANCE.json) names the chain (gb1 chain v3: v2, which read the pages, and one stage added, the third look at letters), the
 commit of the code, every stage with its model, the number of readers and their tokens for each of the
 two runs, and for each page the stages it went through.  Every page file names the chain in its
 statement on top.  Results made later with another chain or model carry the same kind of record, so that

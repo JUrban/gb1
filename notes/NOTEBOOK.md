@@ -9201,3 +9201,41 @@ judge, about 55,000 tokens; ten of the rows also stood in the first test, before
 *Expected:* at least 16 of 20 decided, at least 10 of the 12 rows of an unreferenced letter right.
 *Rule:* with 10 or more of the 12 right (and no more than one of the 8 others wrong) the three verdicts
 are applied like the rest; otherwise they are recorded in the page's table and change nothing.
+
+## H15 result: the one-sided check holds too; the third look is in the 1927 edition as stage 10 (25 Dec 2026, 22:51)
+
+**One-sided planted check** (one Opus judge, 65,812 tokens, log clean): 20 of 20 rows decided and right,
+among them all 12 whose true letter had no reference row (certainty 75 to 89 at four rows, 90 or more at
+the rest).  Expected at least 10 of 12; rule met, so the three verdicts for a letter without references
+are applied like the others.  Both planted tests together: 66 rows, 64 decided, 64 right, 2 "another
+sign" (both against slips of the key).
+
+**Applied** (`letters.py apply`, tests `tests/test_letters.py`; 162 of 162 pass).  Eleven verdicts on eight
+pages (positions 85, 91, 95, 96, 97, 99, 101, 102): 54 formulas looked at, **50 settled** (they differed in
+nothing but the letter), 4 printed with the letter changed (page 95, 𝔅 → 𝔏).  Doubtful formulas of four
+or more symbols in the edition: **148 → 98 of 652**.  I looked at one of the four changed rows on the
+photograph afterwards: the sign has a looped top and a flat open foot and is no B.  On the same page the
+judge kept the collator's ℭ against the second reader's 𝔏 in the rows below (no loop at the top): two
+different letters, which the second reader had typed as one.
+
+**How it is recorded.**  `config/chain.json` is now "gb1 chain v3" = v2 (stages 1 to 9, unchanged; the 1934
+reading was made with it and its frozen record says v2) + stage 10 `letters_third`; the brief is
+`config/letter_judge.md`; `edition/ms1927/PROVENANCE.json` lists the stage for the eight pages; each of
+those pages has the verdicts in its table "The formulas, read a second time" with both earlier
+readings; questions, references, answers and keys without images are in `annotations/ms1927/letters/`
+and `annotations/letters_test/`; report section 2k; pipeline report, stage 10.
+
+**Cost.**  Planted tests 253,699 tokens (four judges), the eleven questions 220,400 (four judges): 0.47
+million Opus tokens for H15.  A question costs 20,000 tokens and settled 4.5 formulas on average; a
+second reading of a page costs 52,000 and marks them.
+
+**What it does not settle.**  The judge is the collator's model; ten of eleven verdicts went to the
+collator.  The planted tests say such a judge reads the ink (64 of 64, and twice against the key), not
+that it is independent of the collator's eye.  For 1934 the stage waits: the reading is frozen, and
+the other worker's reader will be a witness of another kind at the same places; the eight questions
+there (41 formulas, one letter on three pages alone 27 of them) are the first thing to put to it.
+
+**For the adviser.**  A check you may want to run against this: your independent reading of the 1927
+pages at the 77 places of `annotations/ms1927/letters/KEY.json` (page, row and token are in the key).
+If your reader has the letter of the verdict at those places more often than the other candidate, that
+is support of another kind; if not, I should know.

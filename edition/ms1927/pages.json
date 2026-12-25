@@ -2230,11 +2230,16 @@
    "not_placed": 0
   },
   "confidence_words": 141,
+  "formulas_third": {
+   "by": "claude-opus-5-6",
+   "questions": 1
+  },
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 18,
    "same": 7,
-   "doubtful": 11
+   "doubtful": 5,
+   "settled_by_third_look": 6
   }
  },
  {
@@ -2450,11 +2455,16 @@
    "not_placed": 0
   },
   "confidence_words": 216,
+  "formulas_third": {
+   "by": "claude-opus-5-6",
+   "questions": 2
+  },
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 10,
    "same": 6,
-   "doubtful": 4
+   "doubtful": 0,
+   "settled_by_third_look": 4
   }
  },
  {
@@ -2586,11 +2596,16 @@
    "not_placed": 0
   },
   "confidence_words": 55,
+  "formulas_third": {
+   "by": "claude-opus-5-6",
+   "questions": 2
+  },
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 24,
    "same": 10,
-   "doubtful": 14
+   "doubtful": 5,
+   "settled_by_third_look": 9
   }
  },
  {
@@ -2620,11 +2635,16 @@
    "not_placed": 0
   },
   "confidence_words": 74,
+  "formulas_third": {
+   "by": "claude-opus-5-6",
+   "questions": 1
+  },
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 28,
    "same": 21,
-   "doubtful": 7
+   "doubtful": 2,
+   "settled_by_third_look": 5
   }
  },
  {
@@ -2688,11 +2708,16 @@
    "not_placed": 0
   },
   "confidence_words": 47,
+  "formulas_third": {
+   "by": "claude-opus-5-6",
+   "questions": 1
+  },
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 21,
    "same": 13,
-   "doubtful": 8
+   "doubtful": 1,
+   "settled_by_third_look": 7
   }
  },
  {
@@ -2756,11 +2781,16 @@
    "not_placed": 0
   },
   "confidence_words": 183,
+  "formulas_third": {
+   "by": "claude-opus-5-6",
+   "questions": 2
+  },
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 12,
    "same": 6,
-   "doubtful": 6
+   "doubtful": 1,
+   "settled_by_third_look": 5
   }
  },
  {
@@ -2858,11 +2888,16 @@
    "not_placed": 0
   },
   "confidence_words": 91,
+  "formulas_third": {
+   "by": "claude-opus-5-6",
+   "questions": 1
+  },
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 14,
    "same": 7,
-   "doubtful": 7
+   "doubtful": 2,
+   "settled_by_third_look": 5
   }
  },
  {
@@ -2892,11 +2927,16 @@
    "not_placed": 0
   },
   "confidence_words": 56,
+  "formulas_third": {
+   "by": "claude-opus-5-6",
+   "questions": 1
+  },
   "formulas_second": {
    "by": "claude-sonnet-5-6",
    "compared": 20,
    "same": 11,
-   "doubtful": 9
+   "doubtful": 0,
+   "settled_by_third_look": 9
   }
  }
 ]

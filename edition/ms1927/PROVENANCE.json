@@ -1,9 +1,9 @@
 {
- "chain": "gb1 chain v2",
+ "chain": "gb1 chain v3",
  "chain_definition": {
-  "name": "gb1 chain v2",
+  "name": "gb1 chain v3",
   "what": "From a photograph of a manuscript page in Gabelsberger shorthand with longhand and formulas to a reading with confidence marks. Described in reports/pipeline.md; the readers' briefs word for word in config/reader_briefs.md.",
-  "frozen": "25 December 2026: no setting was changed for the 1934 manuscript, and nothing of that manuscript was used to change one.",
+  "frozen": "Stages 1 to 9 (gb1 chain v2) were frozen on 25 December 2026 before the 1934 manuscript was read: no setting was changed for it, and nothing of that manuscript was used to change one.",
   "stages": [
    {
     "id": "rows",
@@ -71,10 +71,23 @@
     "brief": "config/formula_reader.md",
     "pages_per_reader": 2,
     "by": "scripts/ms1927/formula_check.py"
+   },
+   {
+    "id": "letters_third",
+    "what": "where the first and the second reading of the formulas have different letters at three or more places of one page, a judge is shown the rows with the letter blanked, the two candidates without whose they are, and rows of other pages where both readers typed each; a letter is taken over when four fifths of the rows go to one candidate at certainty 60 or more, and a formula that then differs in nothing else is printed plain",
+    "model": "claude-opus-5-6",
+    "brief": "config/letter_judge.md",
+    "questions_per_judge": 3,
+    "by": "scripts/ms1927/letters.py",
+    "since": "gb1 chain v3"
    }
-  ]
+  ],
+  "versions": {
+   "gb1 chain v2": "stages 1 to 9. The 1934 reading (frozen at code commit 9161ecb) was made with it, and the 1927 edition as it stood until the evening of 25 December 2026.",
+   "gb1 chain v3": "v2 and stage 10, the third look at single letters (25 December 2026, H15 in notes/NOTEBOOK.md). Nothing in stages 1 to 9 changed."
+  }
  },
- "code_commit": "948371acae2233bb50254dfc77d397051cc6ed03",
+ "code_commit": "d3b519c0b7d612106231a9ddf608c979c447f489",
  "written": "2026-12-25",
  "results": "edition/ms1927: machine reading of 92 pages of the 1927 notebook that have no transcription",
  "source": "photos/PB-Vorl1927 (metadata-free copies of the photographs)",
@@ -140,6 +153,11 @@
      "readers": 25,
      "pages": 50,
      "tokens": 2403843
+    },
+    "letters_third": {
+     "readers": 4,
+     "tokens": 220400,
+     "note": "eleven questions on eight pages; the test of the stage on planted questions (four judges, 253,699 tokens) is not counted here"
     }
    }
   }
@@ -1550,14 +1568,16 @@
     "apply",
     "editor",
     "collation",
-    "formulas_second"
+    "formulas_second",
+    "letters_third"
    ],
    "collation_packet": "v2",
    "formulas_second": {
     "by": "claude-sonnet-5-6",
     "compared": 18,
     "same": 7,
-    "doubtful": 11
+    "doubtful": 5,
+    "settled_by_third_look": 6
    }
   },
   {
@@ -1690,14 +1710,16 @@
     "apply",
     "editor",
     "collation",
-    "formulas_second"
+    "formulas_second",
+    "letters_third"
    ],
    "collation_packet": "v2",
    "formulas_second": {
     "by": "claude-sonnet-5-6",
     "compared": 10,
     "same": 6,
-    "doubtful": 4
+    "doubtful": 0,
+    "settled_by_third_look": 4
    }
   },
   {
@@ -1782,14 +1804,16 @@
     "apply",
     "editor",
     "collation",
-    "formulas_second"
+    "formulas_second",
+    "letters_third"
    ],
    "collation_packet": "v2",
    "formulas_second": {
     "by": "claude-sonnet-5-6",
     "compared": 24,
     "same": 10,
-    "doubtful": 14
+    "doubtful": 5,
+    "settled_by_third_look": 9
    }
   },
   {
@@ -1805,14 +1829,16 @@
     "apply",
     "editor",
     "collation",
-    "formulas_second"
+    "formulas_second",
+    "letters_third"
    ],
    "collation_packet": "v2",
    "formulas_second": {
     "by": "claude-sonnet-5-6",
     "compared": 28,
     "same": 21,
-    "doubtful": 7
+    "doubtful": 2,
+    "settled_by_third_look": 5
    }
   },
   {
@@ -1851,14 +1877,16 @@
     "apply",
     "editor",
     "collation",
-    "formulas_second"
+    "formulas_second",
+    "letters_third"
    ],
    "collation_packet": "v2",
    "formulas_second": {
     "by": "claude-sonnet-5-6",
     "compared": 21,
     "same": 13,
-    "doubtful": 8
+    "doubtful": 1,
+    "settled_by_third_look": 7
    }
   },
   {
@@ -1897,14 +1925,16 @@
     "apply",
     "editor",
     "collation",
-    "formulas_second"
+    "formulas_second",
+    "letters_third"
    ],
    "collation_packet": "v1 (without the notation sheets)",
    "formulas_second": {
     "by": "claude-sonnet-5-6",
     "compared": 12,
     "same": 6,
-    "doubtful": 6
+    "doubtful": 1,
+    "settled_by_third_look": 5
    }
   },
   {
@@ -1966,14 +1996,16 @@
     "apply",
     "editor",
     "collation",
-    "formulas_second"
+    "formulas_second",
+    "letters_third"
    ],
    "collation_packet": "v2",
    "formulas_second": {
     "by": "claude-sonnet-5-6",
     "compared": 14,
     "same": 7,
-    "doubtful": 7
+    "doubtful": 2,
+    "settled_by_third_look": 5
    }
   },
   {
@@ -1989,14 +2021,16 @@
     "apply",
     "editor",
     "collation",
-    "formulas_second"
+    "formulas_second",
+    "letters_third"
    ],
    "collation_packet": "v2",
    "formulas_second": {
     "by": "claude-sonnet-5-6",
     "compared": 20,
     "same": 11,
-    "doubtful": 9
+    "doubtful": 0,
+    "settled_by_third_look": 9
    }
   }
  ]

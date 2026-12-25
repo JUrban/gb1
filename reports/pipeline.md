@@ -31,7 +31,7 @@ Stages 7 to 9 are a second pass, added on 25 December 2026 after the first editi
 pages take about twenty minutes when the readers of a stage work side by side (fourteen reader sessions,
 2.2 million tokens; `reports/ms1927.md`, section 2d).
 
-**Name and record.**  This chain is `gb1 chain v2`; its stages, models and briefs are written down in `config/chain.json`.  Every folder of results carries a `PROVENANCE.json` (`scripts/provenance.py`): the chain, the commit of the code, each stage's model, readers and tokens, and the stages every page went through, so that results of other chains and models can be compared with these later.
+**Name and record.**  This chain is `gb1 chain v3` (v2, stages 1 to 9, read the 1927 notebook and the 1934 manuscript; v3 adds stage 10, the third look at single letters, 25 Dec 2026); its stages, models and briefs are written down in `config/chain.json`.  Every folder of results carries a `PROVENANCE.json` (`scripts/provenance.py`): the chain, the commit of the code, each stage's model, readers and tokens, and the stages every page went through, so that results of other chains and models can be compared with these later.
 
 **What each part is worth** was measured on a notebook the recogniser has no page of (the 1927 notebook,
 pages 1-10, 2,209 words, before the layout step existed; `reports/ms1927.md`, sections 2a and 3b):
@@ -58,6 +58,15 @@ tokens a page, as much as the chain's image stage.  A Sonnet collator kept none 
 pages), and on logic formulas a Sonnet reader typed 57 of 76 right against Opus 67.
 Since 25 December all 92 pages of `edition/ms1927` carry the collated text (1,940 changes, 1,366 of them
 formulas; 5.8 million tokens for the 82 pages collated after the test, 71,000 a page).  What is left of the difference from the draft transcription after it (228 of 1,812 words on the held-back blocks) was put place by place to blind judges: by their verdicts 31 to 56 of the 1,812 words are the chain's errors and most of the rest the draft's; judges of the chain's own kind, so not an error rate (`reports/ms1927.md`, section 2h).  Struck-out text is printed at its place as ~~struck~~ in the page files.
+
+**Stage 10, the third look at single letters** (`scripts/ms1927/letters.py`, brief `config/letter_judge.md`; H15 in the notebook).
+Where the collator and the second formula reader type different letters at three or more places of one page, that is
+one question, and it is asked once: a judge (Opus) sees the rows with the letter blanked, the two candidates without
+whose they are, and rows of other pages where both readers typed each.  On the 1927 edition 60 of 148 doubtful formulas
+held such a pair; eleven questions on eight pages cost 220,000 tokens (20,000 a question) and settled 50 of them, ten
+questions for the collator's letter and one for the second reader's.  Tested beforehand on planted questions from the
+1929/30 key: 64 of 66 rows decided, all 64 right; the other two were slips of the key.  It needs no transcription: the
+references are the manuscript's own formulas on which two readers agree.
 
 **What a whole manuscript costs.**  The 1934 manuscript (63 page images, 61 read through every stage, 25 Dec
 2026, chain frozen beforehand) took 13.7 million tokens over 112 reader sessions: layout 1.75 million, text
