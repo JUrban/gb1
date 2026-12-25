@@ -87,3 +87,11 @@ class Next(unittest.TestCase):
         self.assertEqual(contrast["by_position"]["last_five"]["saved"], 16)
         self.assertEqual(contrast["saved_by_run"], list(map(len, RUNS)))
         self.assertTrue(contrast["qualified"])
+
+
+class EchoTest(unittest.TestCase):
+    def test_only_new_distinctive_terms(self):
+        from next_echo import introduced
+        result = introduced("alte alte", "alte größe, neue neue ab ¤ dann", "dann",
+                            "alte grösse dann neue", "neue")
+        self.assertEqual(result, dict(new=3, in_shown=3, in_control=1, specific=2, specific_to_one_output=1))

@@ -28,3 +28,13 @@ One run improved, three worsened and two tied. The difference in WER points save
 ```bash
 python -B advice/adviser/44-local-qwen/next_check.py --data "$DATA" --out "$NEXT"
 ```
+
+## Did the reader copy from the extra passage?
+
+A retrospective check found **no newly introduced spelling from the supplied block on any of the 13 rows where that condition lost**. On the eight rows where the genuine continuation lost, it was worse than first once, better once and tied six times, with zero net change. The distant condition improved on first by ten errors in aggregate on those rows. This distinguishes a missed correction from an actual regression against the recogniser.
+
+[The check](next_echo.py) counts each sequence of at least three German letters once per row, lowercased with ß mapped to ss. It treats a spelling as new only if absent from the initial row. Of 32 such additions in the near arm, two occurred in the supplied extra block and one of those was also emitted under the distant condition. For far, zero of 40 additions occurred in the supplied block. This check cannot detect altered endings, shorter words, deletions, or indirect influence on the probability of a reading. The corrections also had access to the optical alternatives.
+
+```bash
+python -B advice/adviser/44-local-qwen/next_echo.py --data "$DATA" --out "$NEXT"
+```
