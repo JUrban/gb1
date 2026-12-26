@@ -582,3 +582,31 @@ def test_joins_finds_the_places_and_marks_the_piece_that_changes_its_place():
     assert [(k, r) for k, r, _ in found] == [("meet", [{"c/p:2": "own"}, {"c/p:1": "ahead"}]), ("edge", [{"c/p:3": "stay"}])]
     assert J.marked(["a b c d e", "d e a b c"]) == ["a b c ⟦ d e ⟧", "⟦ d e ⟧ a b c"]
     assert J.marked(["a b c", "c b a"]) == ["a b c", "c b a"] and J.marked(["a b", "b a", "x"]) == ["a b", "b a", "x"]
+
+
+def test_joins_writes_a_ruling_only_for_an_open_place_and_only_when_every_reader_qualifies():
+    # the adviser's note 73-joins: the first scorer wrote known places too and did not ask whether the readers qualify
+    import joins as J, tempfile, argparse, io, contextlib, json
+    d = tempfile.mkdtemp(); places = []; key = {}; known = []
+    for i in range(6):                                       # places 0-3 known (0, 1 the list's order; 2, 3 another), 4 and 5 open
+        places.append(dict(id=f"R/p{i}", run="R", orders=[dict(rulings={}), dict(rulings={f"c/p{i}:1": "stay"})]))
+        key[f"q001.{i + 1}"] = dict(place=f"R/p{i}", letters={"A": i % 2, "B": 1 - i % 2})
+        if i < 4:
+            known.append(f"R/p{i}\t" + ("list" if i < 2 else f"c/p{i}:1=stay") + "\tx")
+    json.dump(places, open(f"{d}/places.json", "w")); json.dump(key, open(f"{d}/key.json", "w")); open(f"{d}/known.tsv", "w").write("\n".join(known) + "\n")
+    letter = lambda i, order: next(l for l, o in key[f"q001.{i + 1}"]["letters"].items() if o == order)
+    def sheet(name, orders, certs):
+        open(f"{d}/{name}.tsv", "w").write("".join(f"q001.{i + 1}\t{letter(i, o)}\t{c}\tat the caret\n" for i, (o, c) in enumerate(zip(orders, certs))))
+        return f"{d}/{name}.tsv"
+    right = [0, 0, 1, 1, 1, 0]                               # the known orders, then `stay` at one open place and the list's order at the other
+    def run(a1, a2):
+        a = argparse.Namespace(key=f"{d}/key.json", answers=f"{a1},{a2}", places=[f"{d}/places.json"], known=f"{d}/known.tsv", rulings=f"{d}/out.tsv", min=70, by="t", need=3, max_wrong=1, sure=80)
+        with contextlib.redirect_stdout(io.StringIO()):
+            J.cmd_score(a)
+        return [l.split("\t")[1] for l in open(f"{d}/out.tsv")]
+    good = sheet("good", right, [90] * 6)
+    assert run(good, sheet("same", right, [75] * 6)) == ["c/p4:1"]                              # the open place only, not the two known ones
+    assert run(good, sheet("low", right, [75, 75, 75, 75, 69, 75])) == []                        # below the certainty asked
+    assert run(good, sheet("slip", [1, 0, 1, 1, 1, 0], [79, 75, 75, 75, 75, 75])) == ["c/p4:1"]    # one known place wrong, not sure: still qualifies
+    assert run(good, sheet("sure", [1, 0, 1, 1, 1, 0], [80, 75, 75, 75, 75, 75])) == []            # wrong when sure: no ruling from this pair
+    assert run(good, sheet("two", [1, 1, 1, 1, 1, 0], [60, 60, 75, 75, 75, 75])) == []             # two known places wrong

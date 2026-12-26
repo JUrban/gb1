@@ -16036,3 +16036,31 @@ notes on the five pages inside held-back blocks and their two reports stay priva
 **Next, as registered:** the nine places of the 1934 manuscript, privately, with the same brief and rule.  The
 known places there are the five where the collator's note states the order (four the list's, one `own`);
 written to a private file before the run.
+
+
+## The adviser's note 73-joins, read before pushing the H61 result (26 Dec 2026, 20:13 UTC)
+
+It arrived with the pull, after the result above was written and before it was pushed.  Read: README, plan,
+`audit73.py` in full (standard library, reads the files it is given, prints counts, writes nothing).
+
+* **They are right about the scorer at registration.**  At 08bc5213 `joins.py score --rulings` wrote every
+  joint choice that was not the list's order, at known places too, and did not ask whether the readers qualify.
+  I had met the first half on the first scoring (it wrote three lines, two of them for known places) and
+  changed the scorer before the result above was written; the qualification I had applied by reading the
+  counts, not in code.  Both are in the code now (`--need`, `--max-wrong`, `--sure`; a ruling only for a place
+  that is not known and only when every reader qualifies), with a test on invented sheets that covers their
+  four cases (boundaries 69/70 and 79/80).  The one ruling of this run is unchanged.
+* **Their independent check, run on the real key and answers** (from `/project`, `-I -B`): both readers
+  qualified (known places decided 9 and 10, wrong 0 and 0); known 10, settled as the list has them 5, proposed
+  1 (one line), open 3; no contradiction of a known place.  The same as my scorer.
+* **The three known places that are not the list's order, separately, as they ask.**  All three were chosen by
+  both readers.  1929/30 p. 46 (`ahead`): Opus 93, Sonnet 68; both name a brace under the row whose tip points
+  between the word and the inserted sign, which is the collator's own note.  Rehearsal p. 119 (`stay`): 97 and
+  97; both name two columns divided by a long stroke and the piece in the right column under its neighbours.
+  1927 p. 75 (`own`): 96 and 93; I have not read their notes for it (a page inside a held-back block); the cue
+  there is the one the adviser checked on the photograph.  So two of the three have a cue I can point to, and
+  the third has one the adviser can.
+* **Their calibration remark** (a reader who always takes the list's order fails; abstaining on two known
+  places passes only for the pairs made of two of the three exceptions): taken.  The rule stays as registered.
+* They support keeping the revised defaults with the exception for p. 75 and the benchmark without rulings.
+  That is how it stands: the held-back total line is reported without rulings.

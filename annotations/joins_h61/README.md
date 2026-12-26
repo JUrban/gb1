@@ -25,3 +25,8 @@ from), `answers_opus.tsv`, `answers_sonnet.tsv`, `score.txt`, `rulings_h61.tsv` 
 `../collation_rulings.tsv`), `PROVENANCE.json`.  For the five pages that lie inside held-back blocks of 1927
 the readers' notes are kept back (letters and certainties are given): whoever measures on those blocks should
 not read notes about them, and I measure.  The 1934 manuscript has nine such places; they are handled privately.
+
+The adviser reviewed the scorer as it stood at registration (`advice/adviser/73-joins`): it then wrote a ruling for
+every joint choice, known places included, and did not test whether the readers qualify.  Both are in the code now
+(`joins.py score --need 8`), and their independent check of the registered rule, run on these files, gives the same
+counts: both readers qualified, 5 places settled as the list has them, 1 ruling, 3 open.

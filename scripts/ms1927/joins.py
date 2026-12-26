@@ -167,7 +167,9 @@ def read_answers(f):
 
 def cmd_score(a):
     """Counts: answers given, agreement of the readers, and against KNOWN.tsv (place id, the rulings of the order
-    that is right as `src=ruling;...` or `list` for the order of the list, source of the knowledge)."""
+    that is right as `src=ruling;...` or `list` for the order of the list, source of the knowledge).  A ruling is
+    written only for a place that is not known, and only when every reader qualifies on the known places (the
+    adviser's note 73-joins: the first version wrote every joint choice)."""
     key = json.load(open(a.key, encoding="utf-8")); places = {p["id"]: p for f in a.places for p in json.load(open(f, encoding="utf-8"))}
     readers = [read_answers(f) for f in a.answers.split(",")]; known = {}
     if a.known:
@@ -178,6 +180,18 @@ def cmd_score(a):
     def order_of(pid, letter):
         return key[pid]["letters"].get(letter)
     cnt = collections.Counter(); rul = []
+    # the rule for a reader, fixed before the run: enough known places decided, at most so many wrong, none wrong when sure
+    qual = []
+    for i, r in enumerate(readers):
+        dec = wrong = sure = 0
+        for pid, k in key.items():
+            if k["place"] in known:
+                l, c, _ = r.get(pid, ("?", 0, "")); o = order_of(pid, l)
+                if o is not None:
+                    dec += 1; bad = places[k["place"]]["orders"][o]["rulings"] != known[k["place"]]; wrong += bad; sure += bad and c >= a.sure
+        qual.append(bool(known) and dec >= a.need and wrong <= a.max_wrong and sure == 0)
+        print(f"   reader {i + 1}  qualifies: {'yes' if qual[-1] else 'no'} (known places decided {dec}, need {a.need}; wrong {wrong}, at most {a.max_wrong}; wrong at {a.sure} or more {sure}, none allowed)")
+    ok = all(qual) and len(readers) > 1
     for pid, k in sorted(key.items()):
         p = places[k["place"]]; picks = [order_of(pid, r.get(pid, ("?", 0, ""))[0]) for r in readers]; certs = [r.get(pid, ("?", 0, ""))[1] for r in readers]
         for i, (o, c) in enumerate(zip(picks, certs)):
@@ -198,6 +212,8 @@ def cmd_score(a):
                 cnt[("readers", f"the same order, both at {a.min} or more")] += 1
                 if k["place"] in known:                         # a known place is not changed by the readers
                     cnt[("readers", "... a known place: " + ("the known order" if p["orders"][picks[0]]["rulings"] == known[k["place"]] else "against the known order"))] += 1
+                elif not ok:
+                    cnt[("readers", "... an open place, but a reader does not qualify: nothing follows")] += 1
                 elif picks[0] != 0:
                     cnt[("readers", "... an open place, not the order of the list: a ruling")] += 1
                     rul += [(p["run"], src, r, pid) for src, r in sorted(p["orders"][picks[0]]["rulings"].items())]
@@ -220,7 +236,9 @@ def main():
     p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_places)
     p = sub.add_parser("packets"); p.add_argument("places", nargs="+"); p.add_argument("--out", required=True); p.add_argument("--seed", type=int, required=True); p.set_defaults(f=cmd_packets)
     p = sub.add_parser("score"); p.add_argument("key"); p.add_argument("answers"); p.add_argument("--places", nargs="+", required=True); p.add_argument("--known")
-    p.add_argument("--rulings"); p.add_argument("--min", type=int, default=70); p.add_argument("--by", default="reader stage H61"); p.set_defaults(f=cmd_score)
+    p.add_argument("--rulings"); p.add_argument("--min", type=int, default=70); p.add_argument("--by", default="reader stage H61")
+    p.add_argument("--need", type=int, required=True, help="known places a reader must decide to qualify"); p.add_argument("--max-wrong", type=int, default=1)
+    p.add_argument("--sure", type=int, default=80, help="a known place wrong at this certainty or more disqualifies"); p.set_defaults(f=cmd_score)
     a = ap.parse_args(); a.f(a)
 
 

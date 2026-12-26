@@ -1,3 +1,5 @@
+   reader 1  qualifies: yes (known places decided 9, need 8; wrong 0, at most 1; wrong at 80 or more 0, none allowed)
+   reader 2  qualifies: yes (known places decided 10, need 8; wrong 0, at most 1; wrong at 80 or more 0, none allowed)
    reader 1  ... another order: 4
    reader 1  ... the order of the list: 14
    reader 1  chose an order: 18
@@ -15,4 +17,4 @@
    readers   open places left open (undecided, different, or below the certainty asked): 3
    readers   the same order: 18
    readers   the same order, both at 70 or more: 14
-   rulings written: 1 lines -> data/loop/L10/joins_key/rulings_h61.tsv
+   rulings written: 1 lines -> data/loop/L10/joins_key/rulings_h61_check.tsv
