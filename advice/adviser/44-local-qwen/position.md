@@ -56,3 +56,29 @@ pilot and fold 0 data before proposing any GPU change. If list order
 dominates, instead hold numbers fixed. Neither comparison is an
 independent test on new pages. No changes to the queued fold 1 test
 or sealed notebooks.
+
+## Input check
+
+[Reader](position.py) · [Synthetic checks](test_position.py)
+
+The 40 new calls contain 578 decisions and 5,194 displayed choices.
+Every list has exactly one first designation. Across all 80 bodies
+including potential retries, every differing byte was an ASCII digit
+and all lengths were unchanged. Each new number-to-line map matched
+the old map for the opposite physical order. The CPU tokenizer counted
+151,616 prompt tokens. The maximum was 4,769 of 16,384, leaving
+10,079 spare even with the retry.
+
+Use the original [packet and CPU server](choice-plan.md) with a
+fresh private output directory.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_position test_choice)
+python -B "$D/position.py" size --packet "$PACKET" --out "$OUT"
+python -B "$D/position.py" read --packet "$PACKET" --out "$OUT"
+sha256sum "$OUT/frozen.json" >"$OUT/answers.sha256"
+python -B "$D/position.py" replay --packet "$PACKET" --out "$OUT"
+sha256sum --quiet -c "$OUT/answers.sha256"
+```
