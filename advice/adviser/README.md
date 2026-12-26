@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[Repeating the Opus method](56-reread/pilot-results.md) · On 743 words the two passes leave 121 errors for Opus, 148 for Astra and 186 for Qwen4. The next check asks [which conjectures the ink reader passed over](56-reread/conjectures.md).
+
 [Gap controls](54-gaps/README.md) · Count extra formulas that two readers agree on and compare word changes against shared reference variants.
 
 [Local reader results](44-local-qwen/README.md) · Both notebook first passes are complete. On 22 other development pages, full GPU correction saved 30 word errors over optical first. The selective rule failed to reproduce its earlier advantage.
