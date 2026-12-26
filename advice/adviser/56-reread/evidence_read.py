@@ -61,7 +61,8 @@ def sizes(server,plan,jobs):
             key,n,limit = ask.image_size(**dict(q,max_tokens=4096))
             check(key==item["pins"][arm][1] and n+limit<=ctx)
             row[arm] = [n,limit]
-        check(row["repeat"]==row["evidence"])
+        if "evidence" in row:
+            check(row["repeat"]==row["evidence"])
         counts.append(row)
     return counts
 

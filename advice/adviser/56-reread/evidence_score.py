@@ -38,24 +38,28 @@ def wire_order(read,path,plan,arm,choices):
 
 
 def gate(root,base,ledger):
-    folder = base/"evidence"
     plan,_ = prepare(root,base,ledger)
+    return sealed(root,base,ledger,base/"evidence",plan,ARMS,VERSION,"q4-order12-")
+
+
+def sealed(root,base,ledger,folder,plan,arms,version,prefix):
+    plan = dict(plan)
     plan["sizes"] = digest((folder/"sizes.json").read_bytes())
     raw = (folder/"plan.json").read_bytes()
     check(decode(raw)==plan)
     seal = decode((folder/"sealed.json").read_bytes())
-    check(seal["plan"]==digest(raw) and set(seal["arms"])==set(ARMS))
+    check(seal["plan"]==digest(raw) and set(seal["arms"])==set(arms))
     read,pin = locked(root,ledger,"native12-inputs")
     sizes,_ = read(base/"native-sizes.json")
     check(plan["parents"]["native12-inputs"]==pin)
     pins = dict(plan["parents"])
     choices,counts = {},{}
-    for arm in ARMS:
-        run = "q4-order12-"+arm
+    for arm in arms:
+        run = prefix+arm
         read,pins[run] = locked(root,ledger,run)
         path = folder/arm
         report,key = read(path/"sealed.json")
-        check(report["arm"]==arm and key==seal["arms"][arm] and report["pipeline"]==VERSION)
+        check(report["arm"]==arm and key==seal["arms"][arm] and report["pipeline"]==version)
         check(report["plan"]==seal["plan"] and sum(report["counts"].values())==len(plan["records"]))
         choices[arm] = {}
         for p in FIRST:

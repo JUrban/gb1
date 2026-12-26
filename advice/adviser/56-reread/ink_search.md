@@ -164,3 +164,41 @@ exact rows, and exact recovery of the 66 missing occurrences
 against both controls. Include errors on rows without missing
 terms to detect distraction. Never substitute a proposal
 directly into the text.
+
+## Additive example sheets
+
+At fd576b4 [the builder](sheet.py) produced identical request
+plans three times. [The evaluator](sheet_coverage.py) reproduced
+the coverage counts twice. Each extra sheet contributes six new
+examples above the 433 originals, so 438 additional cells over
+73 requests. In each condition every original image and label
+is preserved. A source outline must come from another page and
+outside the reserved pages.
+
+| Occurrences covered exactly | Original | Matched supplement | Shifted supplement |
+|---|---:|---:|---:|
+| Missing from optical page (66) | 1 | 7 | 2 |
+| Other lexical tokens (549) | 173 | 173 | 173 |
+| All (615) | 174 | 180 | 175 |
+| Original occurrences lost | 0 | 0 | 0 |
+
+All six new exact matches in the matched condition concern words
+absent from the optical page. This meets the earlier threshold
+for testing Qwen. It does not show that Qwen reads them correctly.
+
+The three conditions rotate through all six orders with one
+client and separate caches. The extra examples have a separate
+grid and matching labels. Both augmented prompts explain that
+a label need not occur in a target. Compare with shifted for
+the effect of matching and with repeat for the joint effect of
+an additional image, labels, instructions and matching.
+
+Use `sheet.py` with the same four arguments as search_grids.py
+to make the new plan. Register it as sheet12-plan. Run
+`sheet_coverage.py` with the three directory arguments to produce
+sheet12-coverage. [The reader](sheet_read.py) takes those three
+arguments followed by `plan`, `size`, `read` or `replay`. Check
+two sizing passes before generation. Require the exact same
+sizes at generation and complete replay before [scoring](sheet_score.py).
+Use a separate receipt for each condition. Keep all private
+material outside version control.
