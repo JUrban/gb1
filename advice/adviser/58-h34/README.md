@@ -53,3 +53,48 @@ cannot be identified. No new reader or transcription.
    mixed rows. Separate row judgments, group verdicts and the one
    unasked row as specified in the [original plan](../44-local-qwen/addendum.md).
    Agreement does not supply a reference transcription.
+
+## Boundary handling, still masked
+
+The structure check used counts, boxes, role and doubt markers
+and sequences reduced to letter versus nonletter. It showed 22
+rows with the same expression counts and lengths and three with
+the same expression counts and one agreeing length. Ten rows
+differ in expression count and four have neither length in common.
+These are diagnostics before resolving boundaries. We have no
+candidate letters, judgments or rows from the other reader.
+
+Record the following decisions before comparing any letters.
+
+* **Direct** means corresponding expression number with all the
+  row's expressions confined to the detector row. The strongest
+  subset has both lengths and both offsets equal. When just the
+  letter count matches, use the letter ordinal. When just the
+  symbol count matches, require a letter at the symbol offset.
+  Disagreement between the axes at equal lengths is unresolved.
+* **Shared or split rows** may use the unique expression with
+  both matching lengths and offsets among regions touching the
+  detector row. If the number of expressions agrees and the
+  target expression is confined to the detector row, another
+  linked expression crossing a boundary does not by itself
+  disqualify the target. Label these mappings separately.
+* **Joined expressions** may use consecutive spans of the same
+  region when the other side has one expression on a single
+  detector row. Drop struck spans and keep insertions. Record
+  internal gaps and the single-axis status explicitly. When
+  all the other side's expressions are described and a region
+  covers more than one detector row, allow a single combined
+  span only if cumulative symbol and letter counts give a
+  unique split at the stated lengths. Check every cut and
+  target offset. Do not silently reuse the same target twice.
+* Retain a location but abstain on a target in a doubtful or
+  cancelled expression. Other nearby doubts do not by themselves
+  make a clear expression uncertain. No search for the closest
+  letter, no re-reading and no forced match on a boundary failure.
+
+[The export](export1934.py) rechecked the 63 first-reading
+receipts against 44686f7, the two full panel digests and each of
+the 39 boxes. It produced the same private tar bytes twice.
+Only the fields requested by the scorer are included. The
+2,071 regions retain their original text and confidence. The
+separate notes, conjectures and contextual readings stay private.
