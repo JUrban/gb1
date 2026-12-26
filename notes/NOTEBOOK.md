@@ -10204,3 +10204,51 @@ chain's form the wrong one at no more than 20 of the 84.
 *Use.*  The last line of the table above; and if the chain's form is the wrong one at more than 20,
 the endings are the chain's largest remaining class of error on this notebook and the next thing to
 work on.
+
+## H21 result: endings are the chain's largest class of error on 1929/30; H22 registered (26 Dec 2026, 00:17)
+
+One Opus reader, 39,268 tokens, tool log clean.  The 84 places where the chain and the transcription
+have the same word in another form, judged inside the transcription's rows, no image:
+
+| | chain's form | transcription's form | either | |
+|---|---|---|---|---|
+| all 84 | 44 | 31 | 9 | 59 % of the 75 decided |
+| at certainty 80 or over | 41 | 27 | 2 | |
+
+*Against what I wrote down.*  The chain's form at 60 to 75 % of the decided: 59 %, just under.
+`either` at 15 to 25 %: 11 %.  The chain's form the wrong one at no more than 20: **31**.  By the
+rule the endings are the next thing to work on: 31 of 2,852 words, against 19 to 37 for whole words.
+
+*What the two sides look like.*  Where the reader takes the chain's form it is nearly always a
+dative the transcription leaves as written ("von prädikate", "mit mehrere argumente", "zwischen
+gegenstände"): a difference of convention, the chain writes finished German.  Where it takes the
+transcription's form it is number (bereich for bereiche, formel for formeln, menge for mengen,
+definitionen for definition) and verb form (liegt for liegen, ersetzen for ersetzt, ausprobieren
+for ausprobiert).
+
+*A limit of this count.*  The reader sat in the transcription's rows.  Where the chain read a whole
+phrase in the other number ("kein element" for "keine elemente") each word of it counts as wrong
+here, though the chain's own row is good German and the question is one of ink.  So 31 is an upper
+count of wrong German in the chain's text.  H22 measures the part that is wrong in the chain's own
+rows, and whether a reader can mend it without the transcription.
+
+**H22: a proofreader of endings in the chain's own rows.**  A stage for the chain, tested where the
+answer is known.  The reader gets the chain's rows of one fold (page order, no image, no
+transcription) and a brief that allows one thing: put a word into another form where its form is
+wrong German and the right one can be named; no other word, nothing added or removed, number of a
+consistent phrase left alone (`S/h22_brief.md`).  Three Opus readers and three Sonnet readers (one
+per fold each; about 105,000 tokens per make), to learn whether the cheaper model is enough.
+
+*Score, against the transcription at aligned words.*  Mended: an ending-only difference becomes the
+transcription's form.  Spoiled: a word that was the transcription's word is changed.  (Some
+"spoiled" will be the transcription's unfinished datives; they are counted as spoiled all the same
+and looked at afterwards.)  Other changes are listed.
+
+*Expected.*  Opus: 10 to 18 mended, 3 to 8 spoiled, most of the spoiled being datives.  Sonnet: more
+changes, more spoiled.
+
+*Rule.*  A make passes with at least 10 mended and at least three mended for one spoiled.  If one
+passes, the stage is written for the chain (after the letters stage; every change recorded in the
+apparatus with the form it replaced) and tried on the development blocks of 1927, where the current
+chain's reading and the draft transcription can be compared word by word.  If none passes: no stage;
+the endings stay as the largest known class and the edition's readme says so.
