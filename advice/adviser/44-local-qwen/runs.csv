@@ -167,3 +167,11 @@ q4-position-route,selective-analysis,position_route.py,9b58d0e,1929-30,offline h
 a1c-amd-timing3,fold-train-timing,../53-folds/fold_train.py,25182db,1929-30,AMD timing on fold 3 training data only without decoding,,a1c-projection3,../53-folds/README.md
 astra-sources-v1,astra-context-audit,context_sources.py,eeb2da3,1927+1934,assignment checks and contextual links after both reviews,,astra-1927-v1-context astra-1934-v1-context astra-1927-v1 astra-1934-v1,parallel.md
 a1c-amd-full3,fold-train-amd,../53-folds/fold_train.py,25182db,1929-30,full optical training with fold 3 and reserved pages excluded,,a1c-projection3,../53-folds/README.md
+q4-cross-s1,qwen4-q5,crossover.py,5c9d194,1929-30,one caller first pass over 64 held-aside image contests in both orders,256,q4-near,crossover.md
+q4-cross-d1,qwen4-q5,crossover.py,5c9d194,1929-30,two callers first pass over 64 held-aside image contests in both orders,256,q4-near,crossover.md
+q4-cross-s2,qwen4-q5,crossover.py,5c9d194,1929-30,one caller second pass over 64 held-aside image contests in both orders,256,q4-near,crossover.md
+q4-cross-d2,qwen4-q5,crossover.py,5c9d194,1929-30,two callers second pass over 64 held-aside image contests in both orders,256,q4-near,crossover.md
+q4-cross-paired,image-repeatability,crossover_eval.py,7641b46,1929-30,interleaved repeatability and elapsed time with observed HTTP overlap,,q4-cross-s1 q4-cross-d1 q4-cross-s2 q4-cross-d2,crossover.md
+a1c-amd-full4,fold-train-amd,../53-folds/fold_train.py,25182db,1929-30,full optical training with fold 4 and reserved pages excluded,,a1c-projection4,../53-folds/README.md
+a1c-read3,fold-read-cpu,../53-folds/fold_read.py,d3d0e15,1929-30,blind optical fold 3 development pages,,a1c-lm3 a1c-images3 a1c-amd-full3,../53-folds/README.md
+a1c-read4,fold-read-cpu,../53-folds/fold_read.py,d3d0e15,1929-30,blind optical fold 4 development pages,,a1c-lm4 a1c-images4 a1c-amd-full4,../53-folds/README.md

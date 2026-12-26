@@ -289,6 +289,14 @@
     "protocol": "100 epochs of 100 nominal steps at batch 24 on R9700 without 1927, use last EMA",
     "inference": false
   },
+  "fold-read-cpu": {
+    "model": "A1-style fold-specific epoch 100 last.pt EMA",
+    "protocol": "blind image-only reading with the matched adapted trigram and no 1927",
+    "weights": "SHA-256 recorded in the training receipt and checked in inputs.json",
+    "language_model": "matched fold LM receipt SHA-256 recorded in inputs.json",
+    "device": "cpu",
+    "nbest": 20
+  },
   "fold-train-timing": {
     "model": "A1-style optical recogniser initialized from p1_fh_r6z_s1 last",
     "protocol": "three epochs of ten nominal steps at batch 24 on R9700 without 1927",
