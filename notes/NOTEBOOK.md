@@ -16541,3 +16541,18 @@ cancelled there" were cancelled on a neighbouring row only, and 20 rows that I s
 their reader once a neighbour's words are not counted in.  Their bound (at most 118 rows could gain credit
 indirectly, zero possible) is met with 1.  Points 2 and 3 of the note (formula pairs and visible words by direct
 link) are not done.
+
+## H62 on 1927 and 1934: how "a step on which the result rests" is decided, fixed before a referee is built (26 Dec 2026, 21:15 UTC)
+
+The registration says a second referee (Opus) is called where the first (Sonnet) says "does not stand" or marks a
+step on which the result rests.  I see those two manuscripts by counts only, so the second condition must be
+decidable by a script: **the label the referee names in its verdict line as the first step that does not follow
+stands in the "what it cites" column of another line of that referee's own table of steps** (a later step cites
+the marked one).  A marked step that nothing cites is a side remark and calls no second referee.  At this moment
+eleven of the twelve referee reports of 1929/30 are in; in the five answers with both reports the two referees
+give the same verdict word, so the economy (one Sonnet referee an answer) is already decided by the rule
+registered above, whatever the twelfth says.  The first reader of 1927 has been started.
+
+A flaw of the referee's hand-in found on the way: the brief lists the one-sentence column before the yes-or-no
+column "is the reader's verdict the right word", and one referee wrote them the other way round.  The scorer now
+reads either order (test added) and counts how often that happened.
