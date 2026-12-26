@@ -1,29 +1,100 @@
 {
- "name": "gb1 chain v3",
+ "name": "gb1 chain v3.1",
  "what": "From a photograph of a manuscript page in Gabelsberger shorthand with longhand and formulas to a reading with confidence marks. Described in reports/pipeline.md; the readers' briefs word for word in config/reader_briefs.md.",
  "frozen": "Stages 1 to 9 (gb1 chain v2) were frozen on 25 December 2026 before the 1934 manuscript was read: no setting was changed for it, and nothing of that manuscript was used to change one.",
  "stages": [
-  {"id": "rows", "what": "page sides and rows found in the photograph", "by": "code (pipeline.py)"},
-  {"id": "first_reading", "what": "every row read by a recogniser trained on other hands and on the 1929/30 manuscript (nothing of 1927 or 1934), decoded with a word-level language model",
-   "model": "A1c", "checkpoint": "models/f2_joint_a1c_p1r6z_s1/last.pt", "checkpoint_sha256": "da9f1266577728fef7d2af606bbd9dae68585eddc8bbacd89cdb6ef2cd7c562a",
-   "language_model": "models/lm_best_all_no27", "hardware": "CPU"},
-  {"id": "layout", "what": "which rows are text, headings, additions, struck passages; where additions belong; the writer's order", "model": "claude-opus-5-6",
-   "brief": "config/reader_briefs.md, Layout", "pages_per_reader": 4, "sees": "page images and the first reading"},
-  {"id": "text", "what": "the first reading corrected as text, row by row, from the recogniser's alternatives", "model": "claude-opus-5-6",
-   "brief": "config/reader_briefs.md, Text", "pages_per_reader": "about 10", "sees": "text only"},
-  {"id": "image", "what": "doubtful words looked at again in the enlarged row, beside outlines of known words", "model": "claude-opus-5-6",
-   "brief": "config/reader_briefs.md, Image", "pages_per_reader": 3, "sees": "row images, the reading, a gallery of word outlines of the 1929/30 manuscript (data/ms1927/gallery)"},
-  {"id": "apply", "what": "answers applied, layout record carried into the running text, confidence marks set", "by": "code (pipeline.py passes apply)"},
-  {"id": "editor", "what": "places that cannot be right as they stand, listed from the text alone", "model": "claude-opus-5-6", "brief": "config/editor.md", "sees": "text only"},
-  {"id": "collation", "what": "every row compared with the enlarged photograph: writing passed over, additions, struck words, and the formulas typed",
-   "model": "claude-opus-5-6", "brief": "config/collation.md", "pages_per_reader": 2, "applied_from_certainty": 60, "by": "scripts/ms1927/collate.py"},
-  {"id": "formulas_second", "what": "every formula typed a second time by a reader who does not see the first reading; a formula of four or more symbols on which the two differ is printed as doubtful",
-   "model": "claude-sonnet-5-6", "brief": "config/formula_reader.md", "pages_per_reader": 2, "by": "scripts/ms1927/formula_check.py"},
-  {"id": "letters_third", "what": "where the first and the second reading of the formulas have different letters at three or more places of one page, a judge is shown the photographs of the rows and nothing typed about them (config/letter_judge_blind.md), the two candidates without whose they are, and rows of other pages where both readers typed each; only rows are asked in which neither letter stands at another place; a letter is taken over when four fifths of the rows go to one candidate at certainty 60 or more, and then only in the rows that went to it; a formula that then differs in nothing else is printed plain",
-   "model": "claude-opus-5-6", "brief": "config/letter_judge_blind.md", "questions_per_judge": 3, "by": "scripts/ms1927/letters.py", "since": "gb1 chain v3"}
+  {
+   "id": "rows",
+   "what": "page sides and rows found in the photograph",
+   "by": "code (pipeline.py)"
+  },
+  {
+   "id": "first_reading",
+   "what": "every row read by a recogniser trained on other hands and on the 1929/30 manuscript (nothing of 1927 or 1934), decoded with a word-level language model",
+   "model": "A1c",
+   "checkpoint": "models/f2_joint_a1c_p1r6z_s1/last.pt",
+   "checkpoint_sha256": "da9f1266577728fef7d2af606bbd9dae68585eddc8bbacd89cdb6ef2cd7c562a",
+   "language_model": "models/lm_best_all_no27",
+   "hardware": "CPU"
+  },
+  {
+   "id": "layout",
+   "what": "which rows are text, headings, additions, struck passages; where additions belong; the writer's order",
+   "model": "claude-opus-5-6",
+   "brief": "config/reader_briefs.md, Layout",
+   "pages_per_reader": 4,
+   "sees": "page images and the first reading"
+  },
+  {
+   "id": "text",
+   "what": "the first reading corrected as text, row by row, from the recogniser's alternatives",
+   "model": "claude-opus-5-6",
+   "brief": "config/reader_briefs.md, Text",
+   "pages_per_reader": "about 10",
+   "sees": "text only"
+  },
+  {
+   "id": "image",
+   "what": "doubtful words looked at again in the enlarged row, beside outlines of known words",
+   "model": "claude-opus-5-6",
+   "brief": "config/reader_briefs.md, Image",
+   "pages_per_reader": 3,
+   "sees": "row images, the reading, a gallery of word outlines of the 1929/30 manuscript (data/ms1927/gallery)"
+  },
+  {
+   "id": "apply",
+   "what": "answers applied, layout record carried into the running text, confidence marks set",
+   "by": "code (pipeline.py passes apply)"
+  },
+  {
+   "id": "editor",
+   "what": "places that cannot be right as they stand, listed from the text alone",
+   "model": "claude-opus-5-6",
+   "brief": "config/editor.md",
+   "sees": "text only"
+  },
+  {
+   "id": "collation",
+   "what": "every row compared with the enlarged photograph: writing passed over, additions, struck words, and the formulas typed",
+   "model": "claude-opus-5-6",
+   "brief": "config/collation.md",
+   "pages_per_reader": 2,
+   "applied_from_certainty": 60,
+   "by": "scripts/ms1927/collate.py"
+  },
+  {
+   "id": "formulas_second",
+   "what": "every formula typed a second time by a reader who does not see the first reading; a formula of four or more symbols on which the two differ is printed as doubtful",
+   "model": "claude-sonnet-5-6",
+   "brief": "config/formula_reader.md",
+   "pages_per_reader": 2,
+   "by": "scripts/ms1927/formula_check.py"
+  },
+  {
+   "id": "letters_third",
+   "what": "where the first and the second reading of the formulas have different letters at three or more places of one page, a judge is shown the photographs of the rows and nothing typed about them (config/letter_judge_blind.md), the two candidates without whose they are, and rows of other pages where both readers typed each; only rows are asked in which neither letter stands at another place; a letter is taken over when four fifths of the rows go to one candidate at certainty 60 or more, and then only in the rows that went to it; a formula that then differs in nothing else is printed plain",
+   "model": "claude-opus-5-6",
+   "brief": "config/letter_judge_blind.md",
+   "questions_per_judge": 3,
+   "by": "scripts/ms1927/letters.py",
+   "since": "gb1 chain v3"
+  },
+  {
+   "id": "joins",
+   "optional": true,
+   "what": "where a collator's list leaves the order of two pieces open (an insertion and moved words at one word; an insertion at the edge of moved words; moved words that an earlier step had put out of the order of their numbers), two readers are shown the page and the possible orders under shuffled letters and asked which the paper shows; places whose order is known (a collator's note, a check on the photograph) are mixed in and a reader counts only if it gets them right; where both choose the same order at certainty 70 or more and it is not the rule's, one line of `annotations/collation_rulings.tsv` places that line of the list",
+   "models": [
+    "claude-opus-5-6",
+    "claude-sonnet-5-6"
+   ],
+   "brief": "config/joins.md",
+   "by": "scripts/ms1927/joins.py",
+   "since": "gb1 chain v3.1"
+  }
  ],
  "versions": {
   "gb1 chain v2": "stages 1 to 9. The 1934 reading (frozen at code commit 9161ecb) was made with it, and the 1927 edition as it stood until the evening of 25 December 2026.",
-  "gb1 chain v3": "v2 and stage 10, the third look at single letters (25 December 2026, H15 in notes/NOTEBOOK.md). Nothing in stages 1 to 9 changed."
+  "gb1 chain v3": "v2 and stage 10, the third look at single letters (25 December 2026, H15 in notes/NOTEBOOK.md). Nothing in stages 1 to 9 changed.",
+  "gb1 chain v3.1": "v3 with three changes of 26 December 2026 in how a collator's list is applied (stage 9): what several lines put at one place stands in the order of the list, new writing belongs to the row its line names, and single lines can be placed by a ruling (annotations/collation_rulings.tsv); and the optional reader stage `joins` that writes such rulings (H61 in notes/NOTEBOOK.md). Built with it: ten pages of edition/ms1927 and four rows of the 1929/30 pages without transcription; every other page is as v3 built it, and v3.1 builds those pages to the same files. The 1934 reading stays as v2 made it."
  }
 }

@@ -16094,3 +16094,57 @@ arise in the public result (both readers chose the list's order at all three pla
 records which places share a line and says so when a ruling falls on one.  In 1934 the nine places lie on nine
 pages; none shares a line.  They also reproduced the fix for expanded words and support the defaults as they
 stand (`order,source`, the exception on p. 75, `stay` by ruling only).
+
+
+## H61 on 1934: both readers qualify; and a third kind of place (26 Dec 2026, 20:24 UTC)
+
+Run as registered at e8effd86 / 69c0d199.  Opus 100,985 tokens and 35 tool calls, Sonnet 109,182 and 46 (the
+completion notices); tool logs checked, no path outside the readers' folders.  Counts only:
+
+| | Opus | Sonnet |
+|---|---|---|
+| places decided (of 9) | 9 | 7 |
+| known places (5): right / wrong / undecided | 5 / 0 / 0 | 4 / 0 / 1 |
+| qualifies | yes | yes |
+
+* The same order at all 7 places both decided; both at 70 or more at 6.
+* Known places: at four both chose the known order at 92 or more.  At the fifth, the one whose known order is
+  `own`, Opus chose it at 90 and Sonnet answered `?`; both reports say that neither printed order fully matches
+  the paper there.
+* Open places (4): one ruling, `stay` at an edge place (93 and 92), written to a private table
+  (`data/ms1934/loop/L10/rulings.tsv`); one edge place settled as the list has it; two left open (a meet place
+  where both chose `own`, Sonnet at 60; an edge place where Opus chose `stay` at 90 and Sonnet answered `?`).
+* **The expectation held** (both qualify), and one conclusion of the public round does not carry over: on 1927
+  no edge insertion stays in its row (0 of 11), on 1934 one of three does by both readers and another by one.
+  The rule "it goes with the words" is a default, not a fact about Bernays's pages; the two-column and
+  side-column layouts are where it fails (the rehearsal page 119, and what the 1934 reports describe by
+  position).  That is the case for a per-place look and against any general switch.
+
+Both rounds together: 28 places, 15 with a known order; Opus right at 14 and undecided at one, Sonnet right at
+14 and undecided at one, no known place wrong; the same order at all 25 places both decided; 2 rulings at the
+13 open places, 6 settled as they are, 5 left open.  513,000 tokens (9,000 a place and reader).
+
+**A third kind of place: inverted.**  The remaining misplacement on p. 101 of 1927 (adviser, note 72-moves)
+is a move whose words the layout step had already put out of the order of their numbers; `collate.py` moves
+words as they stand.  Counted over all lists: 1 in 1927 (p. 101), 1 in 1934, 0 in the rehearsal and the
+1929/30 lists (263 moves in all).  The adviser's advice was not to sort such spans automatically, since the
+layout step may be right; so it is a place for a look, and a new ruling `numbered` (the words in the order of
+their numbers, each with what was inserted at it).  `joins.py places` finds the kind; the earlier places come
+out unchanged.  For p. 101 the ruling is entered on the adviser's check of the photograph and the collator's
+note, as on p. 75.  Checked by word numbers only (the page lies inside a held-back block): the moved words
+stood 7 8 9 10 11 6 and now stand 6 to 11.  One line of `edition/ms1927/p101.md` and of `text.md` changes;
+every other file builds as it was.  The 1934 place of this kind has not been put to a reader.
+
+**The held-back total line** of 1927 (blocks 73-105) is the same with and without the rulings: 559 word
+disagreements of 711 after the collation.  (By oversight the command also printed three per-block lines of
+counts; no words.)
+
+**What the stage lacked.**  At three places (p. 75 of 1927; two of 1934) a reader wrote that neither printed
+order is what the paper shows, and could only answer `?` or take the nearer order.  Those are the places where
+the list itself is wrong or incomplete, and they are worth more than the rulings.  `config/joins.md` now has the
+answer `N` (with where the piece stands and where it belongs), and the scorer lists such places.  Not yet used
+in a run.
+
+**Record.**  The way a list is applied changed today (order at one place, rows of new writing, rulings), so the
+chain has a new name, `gb1 chain v3.1` (`config/chain.json`, with the stage `joins`); the pages and rows built
+with it say so in their `PROVENANCE.json`.  Tests 286 of 286.

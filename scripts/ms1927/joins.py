@@ -16,6 +16,9 @@ Kinds of place
            elsewhere first (ruling `ahead`)
     edge   an insertion behind the last of the words a line moves (or before word one when word one is moved)
            orders: it goes with the words (the rule) / it stays in its row (ruling `stay`)
+    inverted  words a line moves that an earlier step (the layout, another line) has put out of the order of
+           their numbers
+           orders: as they stand (the rule) / in the order of their numbers (ruling `numbered`)
 Orders that give the same text are one; a place with one order left is no place.
 """
 from __future__ import annotations
@@ -68,9 +71,11 @@ def cmd_places(a):
     os.environ["GB_COLLATE_RULINGS"] = "none"               # the orders are made from the list as the collator wrote it
     import collate as C
     C.setup(a.run, a.map); ED = C.all_edits([d for d in a.dirs.split(",") if d]); run = os.path.basename(a.run.rstrip("/"))
+    C.a.out_of_order = []                                    # collate.py notes here the moves whose words stand out of their order
     base, _, _ = C.apply_pages(ED, a.min); places = []; cnt = collections.Counter()
+    inverted = set(C.a.out_of_order); C.a.out_of_order = None
     for name in sorted(ED):
-        for kind, rivals, lines in find_places(ED[name], a.min):
+        for kind, rivals, lines in find_places(ED[name], a.min) + [("inverted", [{e["src"]: "numbered"}], [e]) for e in ED[name] if e["src"] in inverted and e["cert"] >= a.min]:
             cnt[(kind, "found by rule")] += 1
             orders = [dict(rulings={}, tokens=[shown(t) for t in base[name]])]
             for rv in rivals:
@@ -183,7 +188,7 @@ def cmd_score(a):
                 known[p[0]] = {} if p[1] == "list" else dict(x.split("=") for x in p[1].split(";"))
     def order_of(pid, letter):
         return key[pid]["letters"].get(letter)
-    cnt = collections.Counter(); rul = []
+    cnt = collections.Counter(); rul = []; neither = collections.defaultdict(list)
     # the rule for a reader, fixed before the run: enough known places decided, at most so many wrong, none wrong when sure
     qual = []
     for i, r in enumerate(readers):
@@ -199,7 +204,10 @@ def cmd_score(a):
     for pid, k in sorted(key.items()):
         p = places[k["place"]]; picks = [order_of(pid, r.get(pid, ("?", 0, ""))[0]) for r in readers]; certs = [r.get(pid, ("?", 0, ""))[1] for r in readers]
         for i, (o, c) in enumerate(zip(picks, certs)):
-            cnt[(f"reader {i + 1}", "chose an order" if o is not None else "the ink does not show it")] += 1
+            none = readers[i].get(pid, ("?", 0, ""))[0] == "N"     # the paper shows an order, and it is none of those printed: the list is to be looked at again
+            cnt[(f"reader {i + 1}", "chose an order" if o is not None else "none of the orders offered is on the paper" if none else "the ink does not show it")] += 1
+            if none:
+                neither[pid].append(i + 1)
             if o is not None:
                 cnt[(f"reader {i + 1}", "... the order of the list" if o == 0 else "... another order")] += 1
             if k["place"] in known and o is not None:
@@ -229,6 +237,8 @@ def cmd_score(a):
                 cnt[("readers", "open places left open (undecided, different, or below the certainty asked)")] += 1
     for k, v in sorted(cnt.items()):
         print(f"   {k[0]:9s} {k[1]}: {v}")
+    if neither:
+        print("   places where a reader finds none of the orders offered on the paper (the list there needs a second look): " + ", ".join(f"{pid} (reader {'+'.join(map(str, v))})" for pid, v in sorted(neither.items())))
     if a.rulings:
         with open(a.rulings, "w", encoding="utf-8") as f:
             for run, src, r, pid in rul:

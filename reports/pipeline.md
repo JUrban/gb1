@@ -27,11 +27,23 @@ step of the pipeline (`passes`).
 | 9 | the changes of certainty 60 or more applied; page files with the list of changes and the collated running text, formulas typed | `collate.py apply`, `collate.py edition` | CPU | seconds |
 | 10 | formulas typed a second time by a reader who does not see the first reading; a formula of four or more symbols on which the two differ is printed as doubtful, with both readings | a second reader with the row images and `config/formula_reader.md`, then `scripts/ms1927/formula_check.py` | a language model with image input (Sonnet in the measured run) | 48,000 tokens, only on pages with long formulas |
 
+**Where a list leaves an order open (optional, since 26 Dec 2026).**  A list of changes can put two pieces at
+one word, insert text at the edge of words it moves, or move words that the layout stage had already reordered,
+without saying which order is meant.  Stage 9 follows a rule there (the order of the list; the insertion goes
+with the words; the words as they stand).  `scripts/ms1927/joins.py` finds these places by rule (30 in the 257
+lists of the three manuscripts, on 22 pages) and asks two readers which order the paper shows,
+with places of known order mixed in as a test of the readers; where both choose the same order and it is not
+the rule's, one line in `annotations/collation_rulings.tsv` places that line of the list.  Measured (H61): 28
+places, 15 with a known order; the Opus reader was right at 14 and undecided at one, the Sonnet reader right at
+14 with one undecided, none wrong; they chose the same order at all 25 places both decided; 251,000 tokens for
+the Opus readers and 262,000 for the Sonnet readers (9,000 a place and reader).  It moved two places of 13 that were open.  The readers also found three places
+where neither offered order is what the paper shows; the brief now has an answer for that (`N`).
+
 Stages 7 to 9 are a second pass, added on 25 December 2026 after the first edition (notebook, plan H to "packet v2"; `reports/ms1927.md`, section 2g).  The readers were Claude Opus in every measured run; their briefs are in `config/reader_briefs.md`.  Twenty
 pages take about twenty minutes when the readers of a stage work side by side (fourteen reader sessions,
 2.2 million tokens; `reports/ms1927.md`, section 2d).
 
-**Name and record.**  This chain is `gb1 chain v3` (v2, stages 1 to 9, read the 1927 notebook and the 1934 manuscript; v3 adds stage 10, the third look at single letters, 25 Dec 2026); its stages, models and briefs are written down in `config/chain.json`.  Every folder of results carries a `PROVENANCE.json` (`scripts/provenance.py`): the chain, the commit of the code, each stage's model, readers and tokens, and the stages every page went through, so that results of other chains and models can be compared with these later.
+**Name and record.**  This chain is `gb1 chain v3.1` (v2, stages 1 to 9, read the 1927 notebook and the 1934 manuscript; v3 adds stage 10, the third look at single letters, 25 Dec 2026; v3.1 changes how stage 9 places what several lines of a list put at one word and adds the optional reader stage for such places, 26 Dec 2026); its stages, models and briefs are written down in `config/chain.json`.  Every folder of results carries a `PROVENANCE.json` (`scripts/provenance.py`): the chain, the commit of the code, each stage's model, readers and tokens, and the stages every page went through, so that results of other chains and models can be compared with these later.
 
 **26 Dec 2026: stages 8 to 10 on the rows of the 1929/30 manuscript that have no transcription**
 (`reports/gaps2930.md`, `scripts/gaps2930.py`).  The rows are scattered between transcribed ones, so there is no

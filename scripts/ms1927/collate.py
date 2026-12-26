@@ -53,17 +53,19 @@ class Ctx:
 a = Ctx()
 
 
-RULINGS = ("own", "ahead", "stay")
+RULINGS = ("own", "ahead", "stay", "numbered")
 
 
 def rulings(run):
     """{edit (folder/page:line): ruling} for this run: places where a line of a collator's list is to be placed
     otherwise than the general rule does, each with who decided and why (annotations/collation_rulings.tsv; more
-    files, or `none`, in GB_COLLATE_RULINGS).  Three rulings:
+    files, or `none`, in GB_COLLATE_RULINGS).  Four rulings:
       own    on an insertion: the row's own text, directly behind its word and what was inserted there before,
              in front of words moved to that word
       ahead  on a move or on new writing: in front of the row's own insertions at that word
-      stay   on an insertion at a word that is moved: it stays in its row (the option `stay`, for one line)."""
+      stay   on an insertion at a word that is moved: it stays in its row (the option `stay`, for one line)
+      numbered  on a move whose words an earlier step has put out of the order of their numbers: they are
+             moved in the order of their numbers (the rule moves them as they stand)."""
     files = os.environ.get("GB_COLLATE_RULINGS", f"{HERE}/annotations/collation_rulings.tsv"); R = {}
     for f in ([] if files == "none" else files.split(",")):
         if not os.path.exists(f):
@@ -534,8 +536,19 @@ def apply(tokens, edits, rows=(), page=None, moves=None):
                 with_them = {i for i, t in enumerate(T) if t.get("new") and on(t, r) and t.get("anchor") and t["anchor"][0] == r and not t.get("stays")
                              and (t["anchor"][1] in (ks[:-1] if stay else ks) or t.get("part") and t["anchor"][1] in ks
                                   or t["anchor"][1] == 0 and ks[0] == 1 and not stay)}      # what was added at or inside the words moved goes with them (stay: inside only, and the parts of the last word)
+                if idx != sorted(idx) and getattr(a, "out_of_order", None) is not None:   # the words the line names no longer stand in the order of their numbers: joins.py asks for these
+                    a.out_of_order.append(e.get("src"))
                 sel = sorted(set(idx) | with_them)
-                mv = [dict(T[i], by="move", at=(int(tgt.group(1)), int(tgt.group(2)))) for i in sel]
+                order = sel
+                if place == "numbered":                     # the words in the order of their numbers, each with what was added at it
+                    added = collections.defaultdict(list)
+                    for i in sorted(with_them):
+                        added[T[i]["anchor"][1]].append(i)
+                    order = added.pop(0, [])
+                    for i in idx:
+                        order = order + [i] + added.pop(T[i]["k"], [])
+                    order += [i for i in sel if i not in set(order)]
+                mv = [dict(T[i], by="move", at=(int(tgt.group(1)), int(tgt.group(2)))) for i in order]
                 for i in reversed(sel):
                     del T[i]
                 i = after_index(int(tgt.group(1)), int(tgt.group(2)), "ahead" if place == "ahead" else None)

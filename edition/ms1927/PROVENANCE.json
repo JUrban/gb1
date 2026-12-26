@@ -2068,8 +2068,9 @@
    "79": 1,
    "98": 1
   },
-  "tests": "282 of 282",
-  "rulings": "one (annotations/collation_rulings.tsv): on p. 75 the continuation of a row stands in front of a marginal group moved to the same word, by the adviser's check on the photograph (note 72-moves) and the collator's note",
-  "known_places_no_setting_puts_right": "p. 75: the heading of the boxed laws is not at the star; p. 101: one word of a marginal note stands at its end instead of its beginning (an earlier step had reordered the words the move names); both in the adviser's note 72-moves"
+  "tests": "286 of 286",
+  "rulings": "two lines for these pages (annotations/collation_rulings.tsv), both on the adviser's check of the photograph and the collator's note (note 72-moves): p. 75, the continuation of a row stands in front of a marginal group moved to the same word (both readers of the stage H61 chose the same, blind); p. 101, the words of a marginal note are moved in the order of their numbers (the layout step had put the first behind the others; ruling `numbered`, entered later the same day, one line of the page changes)",
+  "known_places_no_setting_puts_right": "p. 75: the heading of the boxed laws is not at the star (the adviser's note 72-moves; at the neighbouring place of H61 one reader wrote that neither printed order is what the paper shows)",
+  "chain": "gb1 chain v3.1"
  }
 }

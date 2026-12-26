@@ -24,7 +24,34 @@ Files: `n79.json`, `n20.json`, `reh.json`, `g1.json` (the places with their orde
 from), `answers_opus.tsv`, `answers_sonnet.tsv`, `score.txt`, `rulings_h61.tsv` (the one ruling, also in
 `../collation_rulings.tsv`), `PROVENANCE.json`.  For the five pages that lie inside held-back blocks of 1927
 the readers' notes are kept back (letters and certainties are given): whoever measures on those blocks should
-not read notes about them, and I measure.  The 1934 manuscript has nine such places; they are handled privately.
+not read notes about them, and I measure.  The 1934 manuscript has nine such places; they were run the same way afterwards, privately (below).
+
+## The 1934 manuscript (counts only; places, answers and packets are private)
+
+Nine places on nine pages (6 meet, 3 edge), five with an order known from the collator's own note (four the
+list's, one `own`).  Registered in the notebook before the run; the same brief and models, each reader alone.
+
+| | Opus | Sonnet |
+|---|---|---|
+| known places (5): right / wrong / undecided | 5 / 0 / 0 | 4 / 0 / 1 |
+| places decided (of 9) | 9 | 7 |
+| qualifies (4 of 5 decided, at most one wrong, none wrong at 80 or more) | yes | yes |
+
+The same order at all 7 places both decided; both at 70 or more at 6.  Open places (4): one ruling (`stay`, an
+edge place, both above 90), one settled as the list has it, two left open (at one both chose `own` but one
+reader at 60; at one Opus chose `stay` and Sonnet left it undecided).  The ruling is in a private table; the
+frozen reading of 1934 is not rebuilt.  Unlike 1927, where no edge insertion stays behind, here one of three
+does by both readers and a second by one: which of the two it is depends on the page, not on a general rule.
+
+## Afterwards: a third kind of place, and an answer the brief lacked
+
+* *Inverted*: words a line moves that an earlier step had put out of the order of their numbers
+  (`joins.py places` now finds them; the adviser's screen in note `72-moves`).  One in 1927 (p. 101, placed by
+  the ruling `numbered` on the adviser's check of the photograph), one in 1934 (not yet put to a reader), none
+  in the 1929/30 lists.
+* At three places (one of 1927, two of 1934) a reader wrote that neither printed order is what the paper shows.
+  The brief had only `?` for that.  `config/joins.md` now has the answer `N`, and the scorer lists such places:
+  there the list itself needs a second look, which no ruling can give.
 
 The adviser reviewed the scorer as it stood at registration (`advice/adviser/73-joins`): it then wrote a ruling for
 every joint choice, known places included, and did not test whether the readers qualify.  Both are in the code now

@@ -610,3 +610,25 @@ def test_joins_writes_a_ruling_only_for_an_open_place_and_only_when_every_reader
     assert run(good, sheet("slip", [1, 0, 1, 1, 1, 0], [79, 75, 75, 75, 75, 75])) == ["c/p4:1"]    # one known place wrong, not sure: still qualifies
     assert run(good, sheet("sure", [1, 0, 1, 1, 1, 0], [80, 75, 75, 75, 75, 75])) == []            # wrong when sure: no ruling from this pair
     assert run(good, sheet("two", [1, 1, 1, 1, 1, 0], [60, 60, 75, 75, 75, 75])) == []             # two known places wrong
+
+
+def test_words_out_of_the_order_of_their_numbers_are_moved_as_they_stand_and_a_ruling_moves_them_by_number():
+    # 1927 p. 101 (the adviser's note 72-moves): the layout had put word one of a marginal note behind its other
+    # words; the collator's move names the words by number and gives the order on the paper in the note
+    T = toks((3, "wenn von der Formel"), (7, "dann wie Zahlen wir können"))
+    T = T[:4] + [T[4 + i] for i in (2, 3, 4, 0, 1)]                # as an earlier step left the row: Zahlen wir können dann wie
+    C.a.out_of_order = []
+    try:
+        out, _ = C.apply([dict(t) for t in T], [dict(edit(7, "move", "1-5", "after r03:2"), src="c/p:1")])
+        assert C.a.out_of_order == ["c/p:1"]                        # joins.py finds the place by this
+        assert text(out) == "wenn von Zahlen wir können dann wie der Formel"
+        out, _ = C.apply([dict(t) for t in T], [dict(edit(7, "move", "1-5", "after r03:2"), src="c/p:1", place="numbered")])
+        assert text(out) == "wenn von dann wie Zahlen wir können der Formel"
+        # what was inserted at one of the words goes behind that word
+        out, _ = C.apply([dict(t) for t in T], [edit(7, "insert", "after 2", "bei"), dict(edit(7, "move", "1-5", "after r03:2"), src="c/p:1", place="numbered")])
+        assert text(out) == "wenn von dann wie bei Zahlen wir können der Formel"
+        C.a.out_of_order = []
+        C.apply(toks(*BASE), [dict(edit(4, "move", "1-3", "after r03:2"), src="c/p:2")])
+        assert C.a.out_of_order == []                               # words in their order: no place
+    finally:
+        C.a.out_of_order = None

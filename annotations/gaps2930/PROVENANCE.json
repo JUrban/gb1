@@ -1310,6 +1310,7 @@
   },
   "raised_by": "the adviser's notes 51-columns and 56-places",
   "no_reader_was_run": true,
-  "tests": "279 of 279"
+  "tests": "279 of 279",
+  "chain": "gb1 chain v3.1"
  }
 }
