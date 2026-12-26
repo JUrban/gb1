@@ -1,0 +1,143 @@
+[
+ {
+  "id": "reh2930/P3060510_R/meet/16",
+  "run": "reh2930",
+  "run_dir": "data/reh2930",
+  "map": "annotations/collation_2930/pages.json",
+  "name": "P3060510_R",
+  "number": 89,
+  "kind": "meet",
+  "rows": [
+   13,
+   14
+  ],
+  "lines": [
+   {
+    "src": "c3/page089:16",
+    "row": 13,
+    "op": "move",
+    "where": "3-12",
+    "text": "after r14:5",
+    "cert": 65
+   },
+   {
+    "src": "c3/page089:17",
+    "row": 14,
+    "op": "insert",
+    "where": "after 5",
+    "text": "~~bei formeln~~",
+    "cert": 65
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "element vorkommt. begriff „allgemeingültig“, bzw „identisch wahr“.",
+    "stretch": "„identisch“ heisst hier: für alle in betracht kommenden logischen funktionen ~~bei~~ ~~formeln~~",
+    "after": "~~bei~~ ~~formeln~~ ~~mit~~ ~~formelvariablen~~ ~~$A(a)$~~ ~~usw.~~ „erfüllbarkeit.“"
+   },
+   {
+    "rulings": {
+     "c3/page089:17": "own"
+    },
+    "before": "element vorkommt. begriff „allgemeingültig“, bzw „identisch wahr“.",
+    "stretch": "~~bei~~ ~~formeln~~ „identisch“ heisst hier: für alle in betracht kommenden logischen funktionen",
+    "after": "~~bei~~ ~~formeln~~ ~~mit~~ ~~formelvariablen~~ ~~$A(a)$~~ ~~usw.~~ „erfüllbarkeit.“"
+   }
+  ]
+ },
+ {
+  "id": "reh2930/P3060525_R/edge/9",
+  "run": "reh2930",
+  "run_dir": "data/reh2930",
+  "map": "annotations/collation_2930/pages.json",
+  "name": "P3060525_R",
+  "number": 119,
+  "kind": "edge",
+  "rows": [
+   0,
+   7
+  ],
+  "lines": [
+   {
+    "src": "c4/page119:9",
+    "row": 7,
+    "op": "move",
+    "where": "1",
+    "text": "after r00:1",
+    "cert": 72
+   },
+   {
+    "src": "c4/page119:20",
+    "row": 7,
+    "op": "insert",
+    "where": "after 1",
+    "text": "$(X)(x) X(x) \\sim (X)(Ex) X(x)$",
+    "cert": 88
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "119. $(X) X \\to A$ einsetzung: $(X) X \\to A \\& B$ $(X) X \\to (X)(Y)(X \\& Y)$ $(X)(Y)(X \\& Y) \\to A \\& B$",
+    "stretch": "$(X)(x) X(x) \\sim (X)(Ex) X(x)$ $A \\& B \\to A$ $(X)(Y)(X \\& Y) \\to A$ $\\to (X) X$ $(X)(Ex) X(x) \\to (Ex) A(x)$ die deduktionsgleichheit von $A(a)$ mit $(x) A(x)$ stellt sich dar durch: $(X)(x) X(x) \\sim (X)(x) X(x)$ wird also ganz selbstverständlich. aber wir haben auch die deduktionsgleichheit von $(x) A(x)$ mit $(Ex) A(x)$",
+    "after": "wir wollen zb ableiten $(X)(Ex) X(x) \\to (X)(x) X(x)$ $\\to (Ex)(A(x) \\& \\overline{A(x)})$ ~~in~~"
+   },
+   {
+    "rulings": {
+     "c4/page119:20": "stay"
+    },
+    "before": "119. $(X) X \\to A$ einsetzung: $(X) X \\to A \\& B$ $(X) X \\to (X)(Y)(X \\& Y)$ $(X)(Y)(X \\& Y) \\to A \\& B$",
+    "stretch": "$A \\& B \\to A$ $(X)(Y)(X \\& Y) \\to A$ $\\to (X) X$ $(X)(Ex) X(x) \\to (Ex) A(x)$ die deduktionsgleichheit von $A(a)$ mit $(x) A(x)$ stellt sich dar durch: $(X)(x) X(x) \\sim (X)(x) X(x)$ wird also ganz selbstverständlich. aber wir haben auch die deduktionsgleichheit von $(x) A(x)$ mit $(Ex) A(x)$ $(X)(x) X(x) \\sim (X)(Ex) X(x)$",
+    "after": "wir wollen zb ableiten $(X)(Ex) X(x) \\to (X)(x) X(x)$ $\\to (Ex)(A(x) \\& \\overline{A(x)})$ ~~in~~"
+   }
+  ]
+ },
+ {
+  "id": "reh2930/P3060525_R/edge/15",
+  "run": "reh2930",
+  "run_dir": "data/reh2930",
+  "map": "annotations/collation_2930/pages.json",
+  "name": "P3060525_R",
+  "number": 119,
+  "kind": "edge",
+  "rows": [
+   0,
+   10
+  ],
+  "lines": [
+   {
+    "src": "c4/page119:15",
+    "row": 10,
+    "op": "move",
+    "where": "1",
+    "text": "after r00:1",
+    "cert": 72
+   },
+   {
+    "src": "c4/page119:23",
+    "row": 10,
+    "op": "insert",
+    "where": "after 1",
+    "text": "$(X)(Ex) X(x) \\to (Ex) A(x)$",
+    "cert": 93
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "$(X) X \\to A \\& B$ $(X) X \\to (X)(Y)(X \\& Y)$ $(X)(Y)(X \\& Y) \\to A \\& B$ $(X)(x) X(x) \\sim (X)(Ex) X(x)$ $A \\& B \\to A$ $(X)(Y)(X \\& Y) \\to A$ $\\to (X) X$",
+    "stretch": "$(X)(Ex) X(x) \\to (Ex) A(x)$ die deduktionsgleichheit von $A(a)$ mit $(x) A(x)$ stellt sich dar durch: $(X)(x) X(x) \\sim (X)(x) X(x)$ wird also ganz selbstverständlich. aber wir haben auch die deduktionsgleichheit von $(x) A(x)$ mit $(Ex) A(x)$ wir wollen zb ableiten $(X)(Ex) X(x) \\to (X)(x) X(x)$",
+    "after": "$\\to (Ex)(A(x) \\& \\overline{A(x)})$ ~~in~~ ~~$(x)(\\overline{A(x)} \\vee A(x)) \\to$~~ $(x)(\\overline{A(x)} \\vee A(x)) \\vee (X)(x) X(x)$ bzw $(Ex)(A(x) \\& \\overline{A(x)}) \\to (X)(x) X(x)$ somit"
+   },
+   {
+    "rulings": {
+     "c4/page119:23": "stay"
+    },
+    "before": "$(X) X \\to A \\& B$ $(X) X \\to (X)(Y)(X \\& Y)$ $(X)(Y)(X \\& Y) \\to A \\& B$ $(X)(x) X(x) \\sim (X)(Ex) X(x)$ $A \\& B \\to A$ $(X)(Y)(X \\& Y) \\to A$ $\\to (X) X$",
+    "stretch": "die deduktionsgleichheit von $A(a)$ mit $(x) A(x)$ stellt sich dar durch: $(X)(x) X(x) \\sim (X)(x) X(x)$ wird also ganz selbstverständlich. aber wir haben auch die deduktionsgleichheit von $(x) A(x)$ mit $(Ex) A(x)$ wir wollen zb ableiten $(X)(Ex) X(x) \\to (X)(x) X(x)$ $(X)(Ex) X(x) \\to (Ex) A(x)$",
+    "after": "$\\to (Ex)(A(x) \\& \\overline{A(x)})$ ~~in~~ ~~$(x)(\\overline{A(x)} \\vee A(x)) \\to$~~ $(x)(\\overline{A(x)} \\vee A(x)) \\vee (X)(x) X(x)$ bzw $(Ex)(A(x) \\& \\overline{A(x)}) \\to (X)(x) X(x)$ somit"
+   }
+  ]
+ }
+]

@@ -1,0 +1,136 @@
+{
+ "q001.1": {
+  "place": "G1/p046/meet/22",
+  "letters": {
+   "A": 0,
+   "B": 1
+  }
+ },
+ "q002.1": {
+  "place": "N20/IMG_1099_R/edge/31",
+  "letters": {
+   "A": 1,
+   "B": 0
+  }
+ },
+ "q003.1": {
+  "place": "N20/IMG_1105_L/edge/4",
+  "letters": {
+   "A": 1,
+   "B": 0
+  }
+ },
+ "q004.1": {
+  "place": "N20/IMG_1108_L/edge/8",
+  "letters": {
+   "A": 0,
+   "B": 1
+  }
+ },
+ "q005.1": {
+  "place": "N79/IMG_1110_R/meet/14",
+  "letters": {
+   "A": 0,
+   "B": 1
+  }
+ },
+ "q005.2": {
+  "place": "N79/IMG_1110_R/edge/9",
+  "letters": {
+   "A": 0,
+   "B": 1
+  }
+ },
+ "q005.3": {
+  "place": "N79/IMG_1110_R/edge/11",
+  "letters": {
+   "A": 1,
+   "B": 0
+  }
+ },
+ "q006.1": {
+  "place": "N79/IMG_1120_S/edge/59",
+  "letters": {
+   "A": 0,
+   "B": 1
+  }
+ },
+ "q007.1": {
+  "place": "N79/IMG_1122_L/edge/4",
+  "letters": {
+   "A": 0,
+   "B": 1
+  }
+ },
+ "q008.1": {
+  "place": "N79/IMG_1129_R/meet/42",
+  "letters": {
+   "A": 0,
+   "B": 1
+  }
+ },
+ "q008.2": {
+  "place": "N79/IMG_1129_R/edge/32",
+  "letters": {
+   "A": 1,
+   "B": 0
+  }
+ },
+ "q008.3": {
+  "place": "N79/IMG_1129_R/edge/42",
+  "letters": {
+   "A": 0,
+   "B": 1
+  }
+ },
+ "q009.1": {
+  "place": "N79/IMG_1139_R/meet/11",
+  "letters": {
+   "A": 0,
+   "B": 1
+  }
+ },
+ "q010.1": {
+  "place": "N79/IMG_1141_R/meet/36",
+  "letters": {
+   "A": 2,
+   "B": 0,
+   "C": 1
+  }
+ },
+ "q011.1": {
+  "place": "N79/IMG_1145_R/edge/5",
+  "letters": {
+   "A": 0,
+   "B": 1
+  }
+ },
+ "q011.2": {
+  "place": "N79/IMG_1145_R/edge/7",
+  "letters": {
+   "A": 1,
+   "B": 0
+  }
+ },
+ "q012.1": {
+  "place": "reh2930/P3060510_R/meet/16",
+  "letters": {
+   "A": 1,
+   "B": 0
+  }
+ },
+ "q013.1": {
+  "place": "reh2930/P3060525_R/edge/9",
+  "letters": {
+   "A": 1,
+   "B": 0
+  }
+ },
+ "q013.2": {
+  "place": "reh2930/P3060525_R/edge/15",
+  "letters": {
+   "A": 0,
+   "B": 1
+  }
+ }
+}

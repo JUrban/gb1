@@ -132,6 +132,8 @@ def cmd_packets(a):
         for x in os.listdir(tmp):
             os.remove(f"{tmp}/{x}")
         os.rmdir(tmp)
+        if os.path.exists(f"{tmp}_index.json"):             # the packet builder's own index of the one page
+            os.remove(f"{tmp}_index.json")
         with open(f"{d}/joins.md", "w", encoding="utf-8") as f:
             f.write(f"# Page q{n:03d}: {len(ps)} place(s)\n\nPictures: `overview.jpg` (the page with its row frames), `rows/` (each row enlarged).  `rows.tsv`: the first reading, words numbered.\n")
             for j, p in enumerate(ps, 1):
@@ -194,9 +196,15 @@ def cmd_score(a):
             cnt[("readers", "the same order" if same else "one or more undecided" if None in picks else "different orders")] += 1
             if same and min(certs) >= a.min:
                 cnt[("readers", f"the same order, both at {a.min} or more")] += 1
-                if picks[0] != 0:
-                    cnt[("readers", "... and it is not the order of the list: a ruling")] += 1
+                if k["place"] in known:                         # a known place is not changed by the readers
+                    cnt[("readers", "... a known place: " + ("the known order" if p["orders"][picks[0]]["rulings"] == known[k["place"]] else "against the known order"))] += 1
+                elif picks[0] != 0:
+                    cnt[("readers", "... an open place, not the order of the list: a ruling")] += 1
                     rul += [(p["run"], src, r, pid) for src, r in sorted(p["orders"][picks[0]]["rulings"].items())]
+                else:
+                    cnt[("readers", "... an open place, the order of the list: settled as it is")] += 1
+            elif k["place"] not in known:
+                cnt[("readers", "open places left open (undecided, different, or below the certainty asked)")] += 1
     for k, v in sorted(cnt.items()):
         print(f"   {k[0]:9s} {k[1]}: {v}")
     if a.rulings:

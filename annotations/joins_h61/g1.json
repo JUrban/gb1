@@ -1,0 +1,49 @@
+[
+ {
+  "id": "G1/p046/meet/22",
+  "run": "G1",
+  "run_dir": "data/gaps2930/G1",
+  "map": "data/gaps2930/G1/map.json",
+  "name": "p046",
+  "number": 46,
+  "kind": "meet",
+  "rows": [
+   10,
+   11
+  ],
+  "lines": [
+   {
+    "src": "c04/page046:22",
+    "row": 11,
+    "op": "move",
+    "where": "1-2",
+    "text": "after r10:4",
+    "cert": 65
+   },
+   {
+    "src": "c04/page046:18",
+    "row": 10,
+    "op": "insert",
+    "where": "after 4",
+    "text": "nur",
+    "cert": 80
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "es gibt sterbliche wir wollen den kalkül",
+    "stretch": "nur in dieser form",
+    "after": "so weit entwickeln wie es für die"
+   },
+   {
+    "rulings": {
+     "c04/page046:22": "ahead"
+    },
+    "before": "es gibt sterbliche wir wollen den kalkül",
+    "stretch": "in dieser form nur",
+    "after": "so weit entwickeln wie es für die"
+   }
+  ]
+ }
+]

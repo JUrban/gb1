@@ -1,0 +1,143 @@
+[
+ {
+  "id": "N20/IMG_1099_R/edge/31",
+  "run": "N20",
+  "run_dir": "data/ms1927/N20",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1099_R",
+  "number": 19,
+  "kind": "edge",
+  "rows": [
+   22,
+   23
+  ],
+  "lines": [
+   {
+    "src": "n20_02/page019:31",
+    "row": 23,
+    "op": "move",
+    "where": "1",
+    "text": "after r22:12",
+    "cert": 78
+   },
+   {
+    "src": "n20_02/page019:32",
+    "row": 23,
+    "op": "insert",
+    "where": "after 1",
+    "text": "$= (A) + (-B) = (A) - (B)$",
+    "cert": 88
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "dar. $(A, B) + (B, A)$ ist gleich 0. $(A, B) = (C+A, C)$ $+ (C, C+B)$",
+    "stretch": "$= (A) + (-B) = (A) - (B)$ für die komplexen zahlen, wenn als paare von allgemeinen reellen zahlen $(A, B)$ erklärt werden, lautet bekanntermassen die definition der summe und des produkts:",
+    "after": "$(A, B) + (C, D) = (A + C, B + D)$ $(A, B) \\cdot (C, D) = (AC - BD, AD + BC)$ zwei zahlen $(A, B)$ und $(C, D)$"
+   },
+   {
+    "rulings": {
+     "n20_02/page019:32": "stay"
+    },
+    "before": "dar. $(A, B) + (B, A)$ ist gleich 0. $(A, B) = (C+A, C)$ $+ (C, C+B)$",
+    "stretch": "für die komplexen zahlen, wenn als paare von allgemeinen reellen zahlen $(A, B)$ erklärt werden, lautet bekanntermassen die definition der summe und des produkts: $= (A) + (-B) = (A) - (B)$",
+    "after": "$(A, B) + (C, D) = (A + C, B + D)$ $(A, B) \\cdot (C, D) = (AC - BD, AD + BC)$ zwei zahlen $(A, B)$ und $(C, D)$"
+   }
+  ]
+ },
+ {
+  "id": "N20/IMG_1105_L/edge/4",
+  "run": "N20",
+  "run_dir": "data/ms1927/N20",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1105_L",
+  "number": 30,
+  "kind": "edge",
+  "rows": [
+   0,
+   1
+  ],
+  "lines": [
+   {
+    "src": "n20_06/page030:4",
+    "row": 1,
+    "op": "move",
+    "where": "1-2",
+    "text": "after r00:1",
+    "cert": 60
+   },
+   {
+    "src": "n20_06/page030:5",
+    "row": 1,
+    "op": "insert",
+    "where": "after 2",
+    "text": "?",
+    "cert": 60
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "28. in dieser",
+    "stretch": "? kommt nun die bedingung vor, dass es ein gesetz von bestimmter art gibt.",
+    "after": "~~$A(x,y)$~~ ~~zb~~ ~~für~~ ~~zahlen~~ ~~$x < y$~~ ~~.~~ durch"
+   },
+   {
+    "rulings": {
+     "n20_06/page030:5": "stay"
+    },
+    "before": "28. in dieser",
+    "stretch": "kommt nun die bedingung vor, dass es ein gesetz von bestimmter art gibt. ?",
+    "after": "~~$A(x,y)$~~ ~~zb~~ ~~für~~ ~~zahlen~~ ~~$x < y$~~ ~~.~~ durch"
+   }
+  ]
+ },
+ {
+  "id": "N20/IMG_1108_L/edge/8",
+  "run": "N20",
+  "run_dir": "data/ms1927/N20",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1108_L",
+  "number": 36,
+  "kind": "edge",
+  "rows": [
+   10,
+   12
+  ],
+  "lines": [
+   {
+    "src": "n20_09/page036:8",
+    "row": 12,
+    "op": "move",
+    "where": "1",
+    "text": "after r10:6",
+    "cert": 85
+   },
+   {
+    "src": "n20_09/page036:9",
+    "row": 12,
+    "op": "insert",
+    "where": "after 1",
+    "text": "prädikat",
+    "cert": 88
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "~~wir~~ ~~können~~ ~~auch~~ ~~direkt~~ ~~so~~ ~~sagen:~~ ein",
+    "stretch": "prädikat heisst, nullzählig wenn es auf kein ding zutrifft",
+    "after": "ein prädikat $P$ heisst 1-zählig, wenn es"
+   },
+   {
+    "rulings": {
+     "n20_09/page036:9": "stay"
+    },
+    "before": "~~wir~~ ~~können~~ ~~auch~~ ~~direkt~~ ~~so~~ ~~sagen:~~ ein",
+    "stretch": "heisst, nullzählig wenn es auf kein ding zutrifft prädikat",
+    "after": "ein prädikat $P$ heisst 1-zählig, wenn es"
+   }
+  ]
+ }
+]

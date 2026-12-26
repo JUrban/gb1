@@ -1,0 +1,592 @@
+[
+ {
+  "id": "N79/IMG_1110_R/meet/14",
+  "run": "N79",
+  "run_dir": "data/ms1927/N79",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1110_R",
+  "number": 41,
+  "kind": "meet",
+  "rows": [
+   11,
+   13
+  ],
+  "lines": [
+   {
+    "src": "n79_02/page041:14",
+    "row": 13,
+    "op": "move",
+    "where": "1-2",
+    "text": "after r11:8",
+    "cert": 75
+   },
+   {
+    "src": "n79_02/page041:13",
+    "row": 11,
+    "op": "insert",
+    "where": "after 8",
+    "text": "hat als die",
+    "cert": 85
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "cantorschen satz, dass die menge der teilmengen",
+    "stretch": "hat als die menge selbst",
+    "after": "man kann sich den sachverhalt noch folgendermassen"
+   },
+   {
+    "rulings": {
+     "n79_02/page041:14": "ahead"
+    },
+    "before": "cantorschen satz, dass die menge der teilmengen",
+    "stretch": "menge selbst hat als die",
+    "after": "man kann sich den sachverhalt noch folgendermassen"
+   }
+  ]
+ },
+ {
+  "id": "N79/IMG_1110_R/edge/9",
+  "run": "N79",
+  "run_dir": "data/ms1927/N79",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1110_R",
+  "number": 41,
+  "kind": "edge",
+  "rows": [
+   10,
+   14
+  ],
+  "lines": [
+   {
+    "src": "n79_02/page041:9",
+    "row": 10,
+    "op": "move",
+    "where": "1-4",
+    "text": "after r14:11",
+    "cert": 75
+   },
+   {
+    "src": "n79_02/page041:8",
+    "row": 10,
+    "op": "insert",
+    "where": "after 0",
+    "text": "bei",
+    "cert": 60
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "scheinen, so führen sie doch zum widerspruch.",
+    "stretch": "bei dem cantorschen satz, dass die menge der teilmengen hat als die menge selbst man kann sich",
+    "after": "den sachverhalt noch folgendermassen illustrieren: denken wir"
+   },
+   {
+    "rulings": {
+     "n79_02/page041:8": "stay"
+    },
+    "before": "scheinen, so führen sie doch zum widerspruch.",
+    "stretch": "dem cantorschen satz, dass die menge der teilmengen hat als die menge selbst man kann sich bei",
+    "after": "den sachverhalt noch folgendermassen illustrieren: denken wir"
+   }
+  ]
+ },
+ {
+  "id": "N79/IMG_1110_R/edge/11",
+  "run": "N79",
+  "run_dir": "data/ms1927/N79",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1110_R",
+  "number": 41,
+  "kind": "edge",
+  "rows": [
+   10,
+   11
+  ],
+  "lines": [
+   {
+    "src": "n79_02/page041:11",
+    "row": 11,
+    "op": "move",
+    "where": "5-8",
+    "text": "after r10:4",
+    "cert": 75
+   },
+   {
+    "src": "n79_02/page041:13",
+    "row": 11,
+    "op": "insert",
+    "where": "after 8",
+    "text": "hat als die",
+    "cert": 85
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "ein prädikat zutrifft, bilden stets eine gesamtheit.",
+    "stretch": "so trivial diese sätze scheinen, so führen sie doch zum widerspruch. bei dem cantorschen satz, dass die menge der teilmengen hat als die",
+    "after": "menge selbst man kann sich den sachverhalt"
+   },
+   {
+    "rulings": {
+     "n79_02/page041:13": "stay"
+    },
+    "before": "ein prädikat zutrifft, bilden stets eine gesamtheit.",
+    "stretch": "hat als die so trivial diese sätze scheinen, so führen sie doch zum widerspruch. bei dem cantorschen satz, dass die menge der teilmengen",
+    "after": "menge selbst man kann sich den sachverhalt"
+   }
+  ]
+ },
+ {
+  "id": "N79/IMG_1120_S/edge/59",
+  "run": "N79",
+  "run_dir": "data/ms1927/N79",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1120_S",
+  "number": 59,
+  "kind": "edge",
+  "rows": [
+   26,
+   27
+  ],
+  "lines": [
+   {
+    "src": "n79_10/page059:59",
+    "row": 26,
+    "op": "move",
+    "where": "1-11",
+    "text": "after r27:19",
+    "cert": 75
+   },
+   {
+    "src": "n79_10/page059:58",
+    "row": 26,
+    "op": "insert",
+    "where": "after 11",
+    "text": "welche $> n$ ist.",
+    "cert": 78
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "teiler einer zahl ist immer eine primzahl.",
+    "stretch": "existenz unendlich vieler primzahlen: d.h. ist $n$ irgend eine zahl, so gibt es eine primzahl $> n$ . diese zunächst betrachte $1\\cdot 2 \\dots n+1$ . diese zahl kann durch keine der zahlen von 2 bis $n$ teilbar sein. der kleinste teiler dieser zahl ist also eine primzahl, welche $> n$ ist.",
+    "after": ""
+   },
+   {
+    "rulings": {
+     "n79_10/page059:58": "stay"
+    },
+    "before": "teiler einer zahl ist immer eine primzahl.",
+    "stretch": "welche $> n$ ist. existenz unendlich vieler primzahlen: d.h. ist $n$ irgend eine zahl, so gibt es eine primzahl $> n$ . diese zunächst betrachte $1\\cdot 2 \\dots n+1$ . diese zahl kann durch keine der zahlen von 2 bis $n$ teilbar sein. der kleinste teiler dieser zahl ist also eine primzahl,",
+    "after": ""
+   }
+  ]
+ },
+ {
+  "id": "N79/IMG_1122_L/edge/4",
+  "run": "N79",
+  "run_dir": "data/ms1927/N79",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1122_L",
+  "number": 110,
+  "kind": "edge",
+  "rows": [
+   5,
+   7
+  ],
+  "lines": [
+   {
+    "src": "n79_12/page110:4",
+    "row": 5,
+    "op": "move",
+    "where": "7-17",
+    "text": "after r07:10",
+    "cert": 88
+   },
+   {
+    "src": "n79_12/page110:3",
+    "row": 5,
+    "op": "insert",
+    "where": "after 17",
+    "text": "?",
+    "cert": 65
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "der grössenreihe als fertiges ganzes kommt zur",
+    "stretch": "geltung da wo die zahl gesamtheit bzw grössen gesamtheit als individuenbereich auftritt ?",
+    "after": "überall da wo von allen zahlen einer"
+   },
+   {
+    "rulings": {
+     "n79_12/page110:3": "stay"
+    },
+    "before": "der grössenreihe als fertiges ganzes kommt zur",
+    "stretch": "? geltung da wo die zahl gesamtheit bzw grössen gesamtheit als individuenbereich auftritt",
+    "after": "überall da wo von allen zahlen einer"
+   }
+  ]
+ },
+ {
+  "id": "N79/IMG_1129_R/meet/42",
+  "run": "N79",
+  "run_dir": "data/ms1927/N79",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1129_R",
+  "number": 75,
+  "kind": "meet",
+  "rows": [
+   20,
+   21
+  ],
+  "lines": [
+   {
+    "src": "n79_19/page075:42",
+    "row": 20,
+    "op": "move",
+    "where": "2-4",
+    "text": "after r21:1",
+    "cert": 60
+   },
+   {
+    "src": "n79_19/page075:44",
+    "row": 21,
+    "op": "insert",
+    "where": "after 1",
+    "text": "\" \" $A \\& \\overline{B}$ \"",
+    "cert": 92
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "ersetzbar $\\overline{A \\vee B}$ \" \" $\\overline{A} \\& \\overline{B}$ \" $\\overline{A \\to B}$",
+    "stretch": "$A \\& A$ durch $A$ $A \\vee A$ \" $A$ \" \" $A \\& \\overline{B}$ \"",
+    "after": "kommutative und assoziative rechnung! $\\circledast$ gesetze: $A \\vee (B \\& C)$"
+   },
+   {
+    "rulings": {
+     "n79_19/page075:44": "own"
+    },
+    "before": "ersetzbar $\\overline{A \\vee B}$ \" \" $\\overline{A} \\& \\overline{B}$ \" $\\overline{A \\to B}$",
+    "stretch": "\" \" $A \\& \\overline{B}$ \" $A \\& A$ durch $A$ $A \\vee A$ \" $A$",
+    "after": "kommutative und assoziative rechnung! $\\circledast$ gesetze: $A \\vee (B \\& C)$"
+   }
+  ]
+ },
+ {
+  "id": "N79/IMG_1129_R/edge/32",
+  "run": "N79",
+  "run_dir": "data/ms1927/N79",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1129_R",
+  "number": 75,
+  "kind": "edge",
+  "rows": [
+   16,
+   23
+  ],
+  "lines": [
+   {
+    "src": "n79_19/page075:32",
+    "row": 16,
+    "op": "move",
+    "where": "1",
+    "text": "after r23:5",
+    "cert": 82
+   },
+   {
+    "src": "n79_19/page075:31",
+    "row": 16,
+    "op": "insert",
+    "where": "after 1",
+    "text": "\" \" $(A \\& B) \\vee (A \\& C)$",
+    "cert": 88
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "sie stets den wert „wahr“ liefert. $\\circledast$",
+    "stretch": "$\\delta$ ) zur erleichterung der feststellung betrachtung der „ersetzbarkeit“. ersetzbar heissen zwei ausdrücke, wenn ihre werte stets übereinstimmen. $\\overline{A \\& B}$ ist durch $\\overline{A} \\vee \\overline{B}$ ersetzbar $\\overline{A \\vee B}$ \" \" $\\overline{A} \\& \\overline{B}$ \" $\\overline{A \\to B}$ $A \\& A$ durch $A$ $A \\vee A$ \" $A$ \" \" $A \\& \\overline{B}$ \" kommutative und assoziative rechnung! $\\circledast$ gesetze: $A \\vee (B \\& C)$ ersetzbar durch $(A \\vee B) \\& (A \\vee C)$ $A \\& (B \\vee C)$ \" \" $(A \\& B) \\vee (A \\& C)$",
+    "after": "jede aussagen verknüpfung ist durch eine konjunktive"
+   },
+   {
+    "rulings": {
+     "n79_19/page075:31": "stay"
+    },
+    "before": "sie stets den wert „wahr“ liefert. $\\circledast$",
+    "stretch": "\" \" $(A \\& B) \\vee (A \\& C)$ $\\delta$ ) zur erleichterung der feststellung betrachtung der „ersetzbarkeit“. ersetzbar heissen zwei ausdrücke, wenn ihre werte stets übereinstimmen. $\\overline{A \\& B}$ ist durch $\\overline{A} \\vee \\overline{B}$ ersetzbar $\\overline{A \\vee B}$ \" \" $\\overline{A} \\& \\overline{B}$ \" $\\overline{A \\to B}$ $A \\& A$ durch $A$ $A \\vee A$ \" $A$ \" \" $A \\& \\overline{B}$ \" kommutative und assoziative rechnung! $\\circledast$ gesetze: $A \\vee (B \\& C)$ ersetzbar durch $(A \\vee B) \\& (A \\vee C)$ $A \\& (B \\vee C)$",
+    "after": "jede aussagen verknüpfung ist durch eine konjunktive"
+   }
+  ]
+ },
+ {
+  "id": "N79/IMG_1129_R/edge/42",
+  "run": "N79",
+  "run_dir": "data/ms1927/N79",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1129_R",
+  "number": 75,
+  "kind": "edge",
+  "rows": [
+   20,
+   21
+  ],
+  "lines": [
+   {
+    "src": "n79_19/page075:42",
+    "row": 20,
+    "op": "move",
+    "where": "2-4",
+    "text": "after r21:1",
+    "cert": 60
+   },
+   {
+    "src": "n79_19/page075:41",
+    "row": 20,
+    "op": "insert",
+    "where": "after 4",
+    "text": "$A \\vee A$ \" $A$",
+    "cert": 88
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "$\\overline{A} \\vee \\overline{B}$ ersetzbar $\\overline{A \\vee B}$ \" \" $\\overline{A} \\& \\overline{B}$ \"",
+    "stretch": "$\\overline{A \\to B}$ $A \\& A$ durch $A$ $A \\vee A$ \"",
+    "after": "$A$ \" \" $A \\& \\overline{B}$ \" kommutative und"
+   },
+   {
+    "rulings": {
+     "n79_19/page075:41": "stay"
+    },
+    "before": "$\\overline{A} \\vee \\overline{B}$ ersetzbar $\\overline{A \\vee B}$ \" \" $\\overline{A} \\& \\overline{B}$ \"",
+    "stretch": "$A \\vee A$ \" $A$ $\\overline{A \\to B}$ $A \\& A$ durch",
+    "after": "$A$ \" \" $A \\& \\overline{B}$ \" kommutative und"
+   }
+  ]
+ },
+ {
+  "id": "N79/IMG_1139_R/meet/11",
+  "run": "N79",
+  "run_dir": "data/ms1927/N79",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1139_R",
+  "number": 91,
+  "kind": "meet",
+  "rows": [
+   15,
+   17
+  ],
+  "lines": [
+   {
+    "src": "n79_26/page091:11",
+    "row": 15,
+    "op": "move",
+    "where": "1",
+    "text": "after r17:7",
+    "cert": 88
+   },
+   {
+    "src": "n79_26/page091:14",
+    "row": 17,
+    "op": "insert",
+    "where": "after 7",
+    "text": "zu",
+    "cert": 88
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "zu $\\mathfrak{A} \\to (a) \\mathfrak{B} a$ vorkommt. bzw der übergang von",
+    "stretch": "$\\mathfrak{B} a \\to \\mathfrak{A}$ zu",
+    "after": "$(Ea) \\mathfrak{B} a \\to \\mathfrak{A}$ wir betrachten die untersten formeln $\\mathfrak{A} \\to \\mathfrak{B} a$"
+   },
+   {
+    "rulings": {
+     "n79_26/page091:14": "own"
+    },
+    "before": "zu $\\mathfrak{A} \\to (a) \\mathfrak{B} a$ vorkommt. bzw der übergang von",
+    "stretch": "zu $\\mathfrak{B} a \\to \\mathfrak{A}$",
+    "after": "$(Ea) \\mathfrak{B} a \\to \\mathfrak{A}$ wir betrachten die untersten formeln $\\mathfrak{A} \\to \\mathfrak{B} a$"
+   }
+  ]
+ },
+ {
+  "id": "N79/IMG_1141_R/meet/36",
+  "run": "N79",
+  "run_dir": "data/ms1927/N79",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1141_R",
+  "number": 95,
+  "kind": "meet",
+  "rows": [
+   23,
+   25
+  ],
+  "lines": [
+   {
+    "src": "n79_28/page095:36",
+    "row": 23,
+    "op": "move",
+    "where": "4",
+    "text": "after r25:1",
+    "cert": 65
+   },
+   {
+    "src": "n79_28/page095:34",
+    "row": 25,
+    "op": "insert",
+    "where": "after 1",
+    "text": "?",
+    "cert": 65
+   },
+   {
+    "src": "n79_28/page095:35",
+    "row": 25,
+    "op": "insert",
+    "where": "after 1",
+    "text": "$(Ec)\\mathfrak{A}c$",
+    "cert": 75
+   },
+   {
+    "src": "n79_28/page095:37",
+    "row": 25,
+    "op": "insert",
+    "where": "after 1",
+    "text": "$(Ec)(\\mathfrak{A}c \\& (\\mathfrak{B}c \\to (a)\\mathfrak{C}c, a))$",
+    "cert": 75
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "variable $a$ wir bekommen $\\mathfrak{A}c \\to (\\mathfrak{B}c \\to \\mathfrak{C}c, a)$ $\\mathfrak{A}c \\to (\\mathfrak{B}c \\to (a)\\mathfrak{C}c, a)$ $\\mathfrak{A}c \\to (\\mathfrak{A}c \\& (\\mathfrak{B}c \\to (a)\\mathfrak{C}c, a))$",
+    "stretch": "? $(Ec)\\mathfrak{A}c$ also $(Ec)(\\mathfrak{A}c \\& (\\mathfrak{B}c \\to (a)\\mathfrak{C}c, a))$",
+    "after": ""
+   },
+   {
+    "rulings": {
+     "n79_28/page095:34": "own",
+     "n79_28/page095:35": "own",
+     "n79_28/page095:37": "own"
+    },
+    "before": "variable $a$ wir bekommen $\\mathfrak{A}c \\to (\\mathfrak{B}c \\to \\mathfrak{C}c, a)$ $\\mathfrak{A}c \\to (\\mathfrak{B}c \\to (a)\\mathfrak{C}c, a)$ $\\mathfrak{A}c \\to (\\mathfrak{A}c \\& (\\mathfrak{B}c \\to (a)\\mathfrak{C}c, a))$",
+    "stretch": "? $(Ec)\\mathfrak{A}c$ $(Ec)(\\mathfrak{A}c \\& (\\mathfrak{B}c \\to (a)\\mathfrak{C}c, a))$ also",
+    "after": ""
+   },
+   {
+    "rulings": {
+     "n79_28/page095:36": "ahead"
+    },
+    "before": "variable $a$ wir bekommen $\\mathfrak{A}c \\to (\\mathfrak{B}c \\to \\mathfrak{C}c, a)$ $\\mathfrak{A}c \\to (\\mathfrak{B}c \\to (a)\\mathfrak{C}c, a)$ $\\mathfrak{A}c \\to (\\mathfrak{A}c \\& (\\mathfrak{B}c \\to (a)\\mathfrak{C}c, a))$",
+    "stretch": "also ? $(Ec)\\mathfrak{A}c$ $(Ec)(\\mathfrak{A}c \\& (\\mathfrak{B}c \\to (a)\\mathfrak{C}c, a))$",
+    "after": ""
+   }
+  ]
+ },
+ {
+  "id": "N79/IMG_1145_R/edge/5",
+  "run": "N79",
+  "run_dir": "data/ms1927/N79",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1145_R",
+  "number": 101,
+  "kind": "edge",
+  "rows": [
+   6,
+   7
+  ],
+  "lines": [
+   {
+    "src": "n79_31/page101:5",
+    "row": 7,
+    "op": "move",
+    "where": "6-11",
+    "text": "after r06:3",
+    "cert": 82
+   },
+   {
+    "src": "n79_31/page101:6",
+    "row": 7,
+    "op": "insert",
+    "where": "after 11",
+    "text": "zahlen",
+    "cert": 85
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "beziehung $<$ können dann wie bei den",
+    "stretch": "zahlen wir das axiom der auswahlgleichheit entbehren entbehrlichkeit des rekursionsschemas: zunächst einführung einer funktion",
+    "after": "$\\varphi(a, b, u, v)$ durch folgende axiome: $a = b \\to \\varphi(a, b, u, v) = u$ wf. beweis"
+   },
+   {
+    "rulings": {
+     "n79_31/page101:6": "stay"
+    },
+    "before": "beziehung $<$ können dann wie bei den",
+    "stretch": "wir das axiom der auswahlgleichheit entbehren entbehrlichkeit des rekursionsschemas: zunächst einführung einer funktion zahlen",
+    "after": "$\\varphi(a, b, u, v)$ durch folgende axiome: $a = b \\to \\varphi(a, b, u, v) = u$ wf. beweis"
+   }
+  ]
+ },
+ {
+  "id": "N79/IMG_1145_R/edge/7",
+  "run": "N79",
+  "run_dir": "data/ms1927/N79",
+  "map": "annotations/ms1927/collation/edition_map.json",
+  "name": "IMG_1145_R",
+  "number": 101,
+  "kind": "edge",
+  "rows": [
+   6,
+   8
+  ],
+  "lines": [
+   {
+    "src": "n79_31/page101:7",
+    "row": 8,
+    "op": "move",
+    "where": "1-4",
+    "text": "after r06:3",
+    "cert": 75
+   },
+   {
+    "src": "n79_31/page101:9",
+    "row": 8,
+    "op": "insert",
+    "where": "after 4",
+    "text": "entbehren",
+    "cert": 60
+   }
+  ],
+  "orders": [
+   {
+    "rulings": {},
+    "before": "den zahlen wir das axiom der auswahlgleichheit",
+    "stretch": "entbehren entbehrlichkeit des rekursionsschemas: zunächst einführung einer funktion",
+    "after": "$\\varphi(a, b, u, v)$ durch folgende axiome: $a = b \\to \\varphi(a, b, u, v) = u$ wf. beweis"
+   },
+   {
+    "rulings": {
+     "n79_31/page101:9": "stay"
+    },
+    "before": "den zahlen wir das axiom der auswahlgleichheit",
+    "stretch": "entbehrlichkeit des rekursionsschemas: zunächst einführung einer funktion entbehren",
+    "after": "$\\varphi(a, b, u, v)$ durch folgende axiome: $a = b \\to \\varphi(a, b, u, v) = u$ wf. beweis"
+   }
+  ]
+ }
+]

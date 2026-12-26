@@ -15983,3 +15983,56 @@ a reserved page; the other 62 (21 words, 7 formula signs, 6 formula positions, 1
 cancellations, 13 other) are appended to the doubts file as the adviser's observations, each with its note as
 the source, unchecked by me and by any reader of Gabelsberger.  Nothing in the transcription or the edition
 changes by it.
+
+
+## H61, the public places: both readers qualify and agree at every place both decided (26 Dec 2026, 20:12 UTC)
+
+Run as registered at 08bc5213.  Two readers, each alone with its own copy of the 13 page packets:
+claude-opus-5-6 (150,045 tokens, 56 tool calls) and claude-sonnet-5-6 (152,474 tokens, 62 tool calls), as the
+completion notices count them.  Tool logs checked: neither opened a path outside its folder.  Scored by
+`scripts/ms1927/joins.py score` with the key and the table of known places written before the run.
+
+| | Opus | Sonnet |
+|---|---|---|
+| places decided (of 19) | 18 | 19 |
+| chose the order of the list / another order | 14 / 4 | 15 / 4 |
+| known places (10): right / wrong / undecided | 9 / 0 / 1 | 10 / 0 / 0 |
+| qualifies (8 or more decided, at most one wrong, none wrong at 80 or more) | yes | yes |
+
+* **Agreement.**  The same order at all 18 places both decided (the letters were shuffled per place, the
+  readers did not see each other).  Both at certainty 70 or more: 14.
+* **Known places.**  At 8 of the 10 both chose the known order at 70 or more; at one Sonnet was at 68 (the
+  1929/30 place, `ahead`); at one Opus answered `?` and Sonnet chose the known order at 55 (p. 75, the second
+  edge place; Opus's report says neither printed order fits the paper there, which is what the adviser's note
+  says of that block: no setting gives the order asked for).  The three known places whose answer is *not* the
+  order of the list (`own` on p. 75, `ahead` on p. 46 of 1929/30, `stay` on rehearsal p. 119) were all chosen
+  by both.  So the readers were not simply choosing the list's order, which they could not know.
+* **Open places (9).**  Five settled as the list has them (pp. 19, 36, 41 twice, 59).  One ruling: `stay` at
+  the other edge place of rehearsal p. 119, both at 97; entered in `annotations/collation_rulings.tsv` (it
+  touches rehearsal builds only, and the key does not tell the two orders apart there).  Three left open by the
+  rule, though both readers chose the list's order at each: pp. 30 and 110 of 1927 and the meet place of
+  rehearsal p. 89, where one reader was below 70 (an unread or half-hidden sign in each report).
+* **What the answers name.**  All 38 answer lines name a mark or a position (a word search for caret, loop,
+  brace, line, frame, column, margin and the like; I did not judge them, and I did not read the notes for the
+  five pages inside held-back blocks).
+
+**What it settles.**  (1) Edge insertions on 1927: at all eleven places the readers who decided chose "goes with
+the words".  `stay` as a general option would have been wrong on every one; it is right on the two-column
+rehearsal page only.  It remains a ruling for single lines.  (2) The ruling `own` on p. 75, which I had entered
+on the adviser's check, is what both readers chose blind.  (3) The list order at pp. 91 and 95, the reason for
+making `order` the default, is what both readers chose blind.  No page of either edition changes by this run:
+the 1927 pages rebuild to the files in place.
+
+**Limits.**  Nineteen places, ten with an answer known beforehand, and of those seven rest on the adviser's
+check, which is one person's look at four photographs.  The two readers are two models of one family reading
+the same packets: their agreement is not two witnesses (H51).  A reader who followed fluent German alone could
+score well here too; the answers naming marks speak against that but do not exclude it.  The adviser's sharper
+test (a matching struck draft against an unrelated one; the joining words named before a change is accepted)
+has not been run.
+
+**Materials:** `annotations/joins_h61/` (places, key, known places, answers, score, provenance).  The readers'
+notes on the five pages inside held-back blocks and their two reports stay private.
+
+**Next, as registered:** the nine places of the 1934 manuscript, privately, with the same brief and rule.  The
+known places there are the five where the collator's note states the order (four the list's, one `own`);
+written to a private file before the run.

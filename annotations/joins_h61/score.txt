@@ -1,0 +1,18 @@
+   reader 1  ... another order: 4
+   reader 1  ... the order of the list: 14
+   reader 1  chose an order: 18
+   reader 1  known places: not decided: 1
+   reader 1  known places: right: 9
+   reader 1  the ink does not show it: 1
+   reader 2  ... another order: 4
+   reader 2  ... the order of the list: 15
+   reader 2  chose an order: 19
+   reader 2  known places: right: 10
+   readers   ... a known place: the known order: 8
+   readers   ... an open place, not the order of the list: a ruling: 1
+   readers   ... an open place, the order of the list: settled as it is: 5
+   readers   one or more undecided: 1
+   readers   open places left open (undecided, different, or below the certainty asked): 3
+   readers   the same order: 18
+   readers   the same order, both at 70 or more: 14
+   rulings written: 1 lines -> data/loop/L10/joins_key/rulings_h61.tsv
