@@ -5,10 +5,12 @@ from unittest.mock import patch
 from pathlib import Path
 import re
 import shutil
+import sys
 
 from proof_pass import current, window
 from material import tree
 from roster import check, digest, decode, put, save_new, roster, FIRST, projection, ROOT
+sys.path.insert(0,str(ROOT/"scripts"))
 import scholar_words as sw
 
 PAIRS = {"r4":[8,9],"r2":[41,42]}
@@ -116,7 +118,7 @@ def pin_files(root,pins):
         check(digest((root/path).read_bytes())==pin)
 
 
-def seal(data,base,out,meta,ink=None):
+def seal(data,base,out,meta,ink=None,*,allow_later=False):
     team = meta["reader"]
     group = PAIRS[team]
     rd = out/"readers"/team
@@ -136,7 +138,7 @@ def seal(data,base,out,meta,ink=None):
             count[str(p)] = len(spots(path,rows,"decisions",prior))
             files.append(path/"decisions.tsv")
         else:
-            check(not (path/"decisions.tsv").exists())
+            check(allow_later or not (path/"decisions.tsv").exists())
             check((path/"argument.md").read_text().strip())
             count[str(p)] = len(prior)
             files.extend([path/"argument.md",path/"forecasts.tsv"])
