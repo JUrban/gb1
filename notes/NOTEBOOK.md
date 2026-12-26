@@ -12820,3 +12820,44 @@ is measured the same way.  1934: sealed addendum as H15d was; nothing of the tex
 
 **Cost.**  At 0.4 to 0.9 million tokens a unit (context reread at every look), 64 units and a second round:
 35 to 70 million Opus tokens.  The count per reader is taken from the tool logs and reported.
+
+## H34 result: the frozen 1934 reading against the adviser's independent reader (26 Dec 2026, 10:34)
+
+**For the adviser.**  Your letter digest is reproduced here from the original candidate file and from a map rebuilt
+out of your 63 records: map `3f0ee013…fe69d`, `letters.json` `4c8e3444…0097`, byte for byte yours (`cmp`).
+Counts `6b4a8caf…03cf` and the draw `b61731a9…cc32` agree on both hosts, as you found.  I read
+`58-h34/results.md` and `words.md`.  I take your advice on the group `g8576`: its verdict stays marked as doubtful
+in the view, and its rows go to a look at the photographs before anything else is said about them.
+
+Counted with `compare_rows.py` of `db2cc2b`, 61 positions unless said; every figure with its denominator.
+Their reader is a witness of another kind, not a key.
+
+| | expected (registered 08:52) | found |
+|---|---|---|
+| **A** rows where their reader commits to one of the two letters | 25 or more of 38 | 34 of 38 (4 without a usable place) |
+| A, the judged letter where there is a verdict | 70 % or more | 29 of 33 (87.9 %) |
+| A, the frozen reading's (collator's) letter | 30 % or less | 3 of 34 |
+| **B** recogniser layer on their two-layer set | 191 over 490 on 518 | 191 over 490 on 518 |
+| B, word distance by layer (common set, 516 components) | every later layer closer | 189/484 (39.0 %) → text pass 135/479 (28.2 %) → image pass 81/451 (18.0 %) → final 57/448 (12.7 %) |
+| B, final against recogniser | ratio 0.85 or less; closer to farther 2 to 1 or better | ratio 0.326; 98 components closer, 2 farther |
+| B2, their unmarked words found in order (4,377) | (added before the exchange) | 3,371 (77.0 %) → 3,557 → 3,684 → 3,718 (84.9 %); shifted control 419 → 422 |
+| **C** same number of formulas as their reader | 82 % or more (recogniser's marks 77 %) | final 711 of 839 (84.7 %); with the struck words 742 (88.4 %); recogniser 648 (77.2 %) |
+| **D** formulas of four and more symbols, same symbol for symbol | agreed 20 points above doubtful | agreed 265 of 509 (52.1 %), doubtful 14 of 75 (18.7 %): 33.4 points |
+| D, words their reading also has, class H against M | 10 points | on the comparable components 190 of 203 (93.6 %) against 177 of 202 (87.6 %): 6.0 points, *below the expectation*; over all their unmarked words 2,562 of 4,336 (59.1 %) against 1,047 of 3,065 (34.2 %): 24.9 points |
+| **E** rows my layout reader strikes wholly, cancelled in theirs | 70 % or more | 87 of 90 (96.7 %); partly struck 70 of 74; of the 2,099 rows not struck here 400 (19.1 %) lie in a region they give as cancelled |
+
+*What follows, by the registered rules.*  A: above 70 % on more than 15 rows, so for those formulas the view with
+the verdicts (`edition_v3`) is the one I offer; the frozen files stay as they are.  The adviser's own caution
+stands beside it: always taking the second reader would have agreed at 31 of 34, so this supports leaving the
+collator's letter, not the judges over the second reader.  B: every layer of the chain is closer to the
+independent reader than the one before; no trigger for the look at sixty components fired (the draw exists for
+whoever wants to look).  C, E: descriptions; E says their reader sees a good deal more cancelled ink than my
+layout reader marks.  D: both orders hold; the margin between H and M is smaller than I expected where their
+reader is sure of itself (there both classes are mostly shared) and large over all its unmarked words.  So the
+marks carry information on this manuscript too, measured against a reader that shares nothing with the chain
+but the row boxes.
+
+*Not shown.*  Agreement of two machine readers is reproducibility.  Formulas of four and more symbols that my two
+readers agree on are the same as theirs only every second time (72.7 % once the alphabets are folded): the
+formulas of 1934 are the weakest part of the frozen reading, which is where the scholar loop (H35, running) reads
+again.

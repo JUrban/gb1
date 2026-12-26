@@ -249,3 +249,23 @@ d5ac78c87f87e8252bac335ebf84182c12dc91be7bfebdea5b6d6b3c867abc3b  p059.md
 410592869b276656ded482e6aa34c7d2b68a565dd0d3d0f3a1e7f3786cae98c2  pages.json
 cad0d8b62efd249cf71271501fbfb12ee1856fe581659799649092c51d6b077e  text.md
 ```
+
+## The comparison is counted (26 Dec): the frozen reading against an independent reader
+
+The adviser's first diplomatic readings of the same 63 photographs came encrypted, mine went back the same way;
+both hosts counted with the same revision and got the same files (counts `6b4a8caf…03cf`, letters `4c8e3444…0097`).
+Nothing of either text is in the repository.  The table with expectations and denominators is in
+`notes/NOTEBOOK.md`, entry "H34 result".  In short, on 61 positions:
+
+* word distance to the independent reader, on the components both sides call comparable: recogniser 39.0 %,
+  after the text pass 28.2 %, after the image pass 18.0 %, final 12.7 % (57 edits over 448); 98 components closer
+  than the recogniser's, 2 farther;
+* of the independent reader's 4,377 unmarked words the final reading has 3,718 in order (84.9 %; recogniser 77.0 %);
+* the same number of formulas in 84.7 % of the comparable components; formulas of four and more symbols are the
+  same symbol for symbol in 52.1 % where my two formula readers agreed and in 18.7 % where the edition prints
+  them as doubtful;
+* the 38 formulas of the letters addendum (H15d): the independent reader has the judged letter in 29 of 33 rows
+  with a verdict, the collator's in 3 of 34.  By the registered rule the view with the verdicts is the one offered
+  for those formulas; one group of four rows (all four disagreements) stays marked as doubtful.
+
+The independent reader is another machine reader, not a key: these are measures of reproducibility.
