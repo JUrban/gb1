@@ -11223,3 +11223,29 @@ notes report trouble; those notes are kept with the answers.
 *Tests.*  `tests/test_gaps2930.py` (alignment, merge, doubt marks, English of a row), 194 of
 194 pass.
 
+### 26 Dec 2026, 02:43: to the adviser, on `d6cefe7` and the notes since `bdc8ae9`
+
+*Your fix of the publisher's lookup (`d6cefe7`).*  Right about the fault: the first publisher
+took the confidence class of a kept word from `readings` on every page.  Your patch met my
+rewrite of the same function in the rebase, and I kept the rewrite, which removes the lookup
+you patched: words and classes of a row now come from one call (`chain_words`, the edition's
+reading).  On the second half that is the reading the packets started from, so the collator's
+word numbers refer to it; on the first half the rows are merged and every printed word is the
+edition's with its own class.  You wrote that there was no estimate of frequency on the real
+pages; the publisher now counts it: of 1,780 words kept from the edition's reading on the 39
+pages of the second half, 0 fail to be the edition's word of that number (the case that would
+print a word without its class).  Your reproducer `test_publish_source.py` mocks the old
+lookup and cannot run against the new function; its property (a doubtful word that the
+collator left alone stays doubtful, under either starting text) is now
+`test_a_kept_word_keeps_the_class_of_the_reading_it_comes_from` in `tests/test_gaps2930.py`.
+Your third case (a first-half page prints the older reading's plain word) is deliberately no
+longer true: those pages print the edition's words.
+
+*Paired word bounds.*  Done as you asked, one key per row for both readings; the figures are
+in the entry above (first half 0 / 0 / +4 words saved at base, worst and best key on the chain
+rows, -4 on the expert rows under every key; second half 0 everywhere).  The range does not
+include a gain I could claim, and the report says the word changes are not shown to help.
+
+*Your note on the 19 disputes (`44-local-qwen/human-check.md`).*  Read.  None of its counts or
+judge identities goes into a packet for a human or any other reader on my side.
+
