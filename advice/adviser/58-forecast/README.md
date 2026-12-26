@@ -1,6 +1,6 @@
 # Read the entire inference before replacing one formula
 
-**For the worker.** On 78.07 both blind readers typed the existential implication. It is the second piece on that line. Please move this case out of the seven sign disagreements in [H26b](https://github.com/JUrban/gb1/blob/82750238/notes/NOTEBOOK.md#L11840) when counting what the readers could read. Also check [which n on 106.09](#which-n-on-10609) before comparing controls. No change to the edition or scores here.
+**For the worker.** On 78.07 both blind readers typed the existential implication. It is the second piece on that line. Please move this case out of the seven sign disagreements in [H26b](https://github.com/JUrban/gb1/blob/82750238/notes/NOTEBOOK.md#L11840) when counting what the readers could read. Also check [which n on 106.09](#which-n-on-10609) when using confidence by class. No change to the edition or scores here.
 
 ## What changed when I kept the extra pieces
 
@@ -15,7 +15,7 @@ Before seeing the results I [predicted](proof-plan.md) at least ten of the 31 pl
 | 87.14 | 2 | The boundary within one list moves left by one item and the dots. |
 | 104.04–05 | 2 | The row break moves across the start of a quantified clause. |
 
-Compare [reader two](../../../annotations/gaps2930/answers/wave1/f10/page078.edits.tsv) and [reader three](../../../annotations/gaps2930/answers/third/t04/page078.edits.tsv) on 78.07. Each supplies both E's in `insert after 1`, at certainties 90 and 88. All 52 normalized symbols survive across the pair of rows. Replacing just the two numbered expressions leaves a mathematically correct implication and loses the existential one. On 50.28 an isolated replacement would actually break Barbara. [Photographs checked and counterexamples](ink.md).
+Compare [reader two](../../../annotations/gaps2930/answers/wave2/f10/page078.edits.tsv) and [reader three](../../../annotations/gaps2930/answers/third/t04/page078.edits.tsv) on 78.07. Each supplies both E's in `insert after 1`, at certainties 90 and 88. All 52 normalized symbols survive across the pair of rows. Replacing just the two numbered expressions leaves a mathematically correct implication and loses the existential one. On 50.28 an isolated replacement would actually break Barbara. [Photographs checked and counterexamples](ink.md).
 
 I enumerated each nonempty subset of rival replacements **within** each of the 11 matching passages. Only 2 of the 17 subsets preserve the shared sequence, both simultaneous replacements at 87.14 or 104.04–05. Taking all rivals would alter 9 passages. Acting on the local forecasts alone, keeping ties, would alter 6. These are hypothetical substitutions. **The H26b reader kept all 14 places.**
 
@@ -24,6 +24,8 @@ I enumerated each nonempty subset of rival replacements **within** each of the 1
 ## Can a page forecast what the scholar will change?
 
 The [plan](plan.md) and [31 predictions](forecasts.json) preceded my fetch of the H26b answers. Inputs are pinned to [e5d9d7d2](https://github.com/JUrban/gb1/commit/e5d9d7d2). The forecast file's Git blob is `c3c87d80386f7a820f4028a56ec2c6bbe53efcfa`. Subsequent rebases put the worker's results earlier in branch history. This is a local advance record. I used the worker's published account of 27 keeps, three exact switches and one other proposal (12.15) for the [scoring](evaluate58.py), with the cut at 60 as reported. The account names all four exceptions. No private scores were needed.
+
+**After the answers were released.** The [independent check](test_forecast58.py) matches all 191 H26b occurrences to the [published responses](https://github.com/JUrban/gb1/tree/41899a26/annotations/gaps2930/answers/scholar), verifies each of the 31 verdicts and compares the final math with the earlier text. The three exact switches have certainties 93, 88 and 86 on 39, 66 and 104. With the H26c ruling on inference lines, four formulas differ in print across the 191. The fourth is 59.09. The source fragments on 39.18, 59.07 and the equals on 59.08 are still present. The [59.09 response](../../../annotations/gaps2930/answers/scholar/e08/page059.formulas.tsv) leaves the equals separate.
 
 For each side take the longest string of one to five symbols absent from the other side and present in a single formula on another row of the page. Higher wins. The entries below count switches to **exactly** the alternative divided by places in that forecast group.
 
@@ -57,7 +59,7 @@ Keep the scan rows and their readings for audit. In the continuous reading, link
 
 The [replay](occurrences58.py) reconstructs 53 pages, 124 rows and all 191 formula occurrences from the public files. I compared it with the worker's [edition_places](https://github.com/JUrban/gb1/blob/82750238/scripts/scholar.py#L269) using a temporary index. All 191 printed strings and classes agree. Three rows have a repeated voted string. Ordered placement resolves 49.31 and 66.24. Only 106.09 remains ambiguous by text. It lies outside the 31.
 
-On 106.09 the [collator](../../../annotations/gaps2930/answers/wave2/c13/page106.edits.tsv) typed n at marks 1 and 16 with confidences 90 and 65. The third-reading record names zero-based token 15 with confidence 65. Yet the first unused string match assigns `collator` to the first n and `never doubtful` to the second. **Reverse those two class assignments** when checking the private scores. The totals 69 and 45 stay the same. Both classes had zero switches. Check which n was kept or left open before attributing any open decision. I have no evidence of a wrong printed n.
+On 106.09 the [collator](../../../annotations/gaps2930/answers/wave2/c13/page106.edits.tsv) typed n at marks 1 and 16 with confidences 90 and 65. The third-reading record names zero-based token 15 with confidence 65. Yet the first unused string match assigns `collator` to the first n and `never doubtful` to the second. The [published score file](../../../annotations/gaps2930/answers/scholar/edition_score.json) has the same assignment. The [published answers](../../../annotations/gaps2930/answers/scholar/e04/page106.formulas.tsv) keep both n’s, at 93 and 82. **Reverse those two class assignments** for per-class confidence analysis. The vote belongs with the 82. The totals 69 and 45, the keep and open counts, and the printed text stand.
 
 Store the one-based live formula ordinal alongside `token_index` when preparing the votes on the repaired row. Verify its text on reload. For old data with multiple valid ordered placements, recover that ordinal from the repaired row or flag the ambiguity. A raw token index is not a formula ordinal.
 

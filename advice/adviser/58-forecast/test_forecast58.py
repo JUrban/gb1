@@ -1,4 +1,6 @@
 import json
+import re
+import subprocess
 import unittest
 from itertools import product
 from unittest.mock import patch
@@ -153,6 +155,57 @@ class Boundaries(unittest.TestCase):
             ],
             [16],
         )
+
+    def test_published_answers_and_final_text(self):
+        rev = "41899a26acdafe31ccf3e172296354768bcae627"
+
+        def git(*cmd):
+            return subprocess.check_output(["git", *cmd], cwd=fc.ROOT).decode()
+
+        names = git(
+            "ls-tree", "-r", "--name-only", rev, f"{fc.DIR}/answers/scholar"
+        ).splitlines()
+        answers = {}
+        final = {}
+        for name in names:
+            hit = re.search(r"/e\d+/page(\d+)\.formulas\.tsv$", name)
+            if not hit:
+                continue
+            p = int(hit[1])
+            self.assertIn(p, fc.PAGES)
+            rows = json.loads(git("show", f"{rev}:{fc.DIR}/p{p:03}.json"))["rows"]
+            final[p] = {int(r): fc.spans(v["text"]) for r, v in rows.items()}
+            for line in git("show", f"{rev}:{name}").splitlines():
+                if not line.strip():
+                    continue
+                key, act, answer, cert, *_ = line.split("\t")
+                r, j = map(int, key[1:].split("."))
+                self.assertNotIn((p, r, j), answers)
+                answers[p, r, j] = act, fc.sym(answer), int(cert)
+        _, places, _ = occurrences58.reconstruct()
+        self.assertEqual(answers.keys(), places.keys())
+        changes = set()
+        for k, (old, _) in places.items():
+            p, r, j = k
+            new = fc.sym(final[p][r][j - 1])
+            if new != fc.sym(old):
+                changes.add(k)
+                self.assertEqual(new, answers[k][1])
+        self.assertEqual(changes, score.SWITCH | {(59, 9, 1)})
+        for (p, r), items in blocks.challenges().items():
+            for i, alt, _ in items:
+                k = (p, r, i + 1)
+                act, typed, cert = answers[k]
+                if k in score.SWITCH | score.OTHER:
+                    self.assertEqual(act, "change")
+                    self.assertGreaterEqual(cert, 60)
+                    self.assertEqual(typed == fc.sym(alt), k in score.SWITCH)
+                else:
+                    self.assertEqual(act, "keep")
+        for j, conf in [(1, 93), (2, 82)]:
+            self.assertEqual(answers[106, 9, j], ("keep", ("n",), conf))
+        for p, r in ((39, 18), (59, 7), (59, 8)):
+            self.assertEqual(final[p][r], fc.page(p)[r])
 
     def test_outcomes(self):
         t = score.table()
