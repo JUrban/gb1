@@ -13,7 +13,8 @@ table); those passages were kept away from everything that reads the photographs
 the run, to measure it.  The writer's pages 1 to 16, 20 and 21 have a transcription and were read earlier
 as development and test pages; they are not among the 92.  Their readings, as they stand in those runs, are in
 [`earlier_pages/`](earlier_pages/README.md) (eighteen pages, kept apart: not one frozen run, no second reading of
-the formulas), so the whole notebook, 110 pages, can be read here.
+the formulas), so the whole notebook, 110 pages, can be read here: [`notebook.md`](notebook.md) has the running
+text of all of them in the writer's order (`scripts/ms1927/whole_notebook.py` joins the two files, no word changed).
 
 ## How far to trust them
 

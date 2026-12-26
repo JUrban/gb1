@@ -8,7 +8,8 @@ the readers' instructions and the second pass were written and tried out with th
 and 21 were test pages: nothing was developed on them, and the transcribed blocks on them were used once, in
 aggregate, to measure the chain.  Their readings lay in the run folders; on 26 December 2026 they were written
 out as they stand ([`scripts/ms1927/earlier_pages.py`](../../../scripts/ms1927/earlier_pages.py)), so that the
-whole notebook can be read in one place: [`text.md`](text.md) has the running text of the eighteen pages.
+whole notebook can be read in one place: [`text.md`](text.md) has the running text of the eighteen pages, and
+[`../notebook.md`](../notebook.md) that of all 110 in the writer's order.
 
 **They are kept apart from the 92 pages on purpose.**  They went through the same chain (recogniser A1c, which
 has seen nothing of this notebook; layout, text and image readers and the editor and collator `claude-opus-5-6`)

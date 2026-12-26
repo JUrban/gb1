@@ -95,7 +95,7 @@ Working notes with every experiment, dead end and decision are in
   count fixed beforehand, so the estimate for these pages is the one measured there: about one word
   in four to five wrong.  The layout step found two cancelled pages and two insertions that belong
   to other pages, each recorded from both ends by readers who did not see each other's pages.
-* **The whole 1927 notebook can now be read in one place** (26 Dec).  The eighteen pages that have a working
+* **The whole 1927 notebook can now be read in one place** (26 Dec; `edition/ms1927/notebook.md`, 110 pages).  The eighteen pages that have a working
   transcription (the writer's 1 to 16, 20, 21) were the development and test pages and were never put with the
   edition; their readings by the same chain are now in `edition/ms1927/earlier_pages/` (3,575 words, 285
   formulas typed), kept apart from the 92 because they are not one frozen run and have no second reading of the
