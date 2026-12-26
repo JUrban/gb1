@@ -7,7 +7,7 @@ A and for B, unlabelled outlines of the candidate word itself from other pages (
 else; no outlines of merely similar words); items.tsv then holds the numbers only.
 Research script as run on 25 Dec 2026 (notebook H19).  The fold galleries (S/h2/gal_fK) and the keys are local
 scratch files; the sheets it wrote are in annotations/outline_judge/."""
-import json, os, re, sys, shutil, collections
+import json, os, re, sys, collections
 sys.path[:0] = ["/project/scripts", "/project/src", "/project/src/htr"]
 import numpy as np, torch
 torch.set_num_threads(4)
@@ -60,30 +60,31 @@ def compose(it, crop, out_png):
     for lab in ("A", "B"):
         d, ex, how = exemplars(it, it["cand"][lab]); ims = []
         if MASKED and how != "same word": ex = []
-        SHOWN.setdefault(it["id"], {})[lab] = len(ex)
         for g, f in ex:
             e = ImageOps.invert(Image.open(f"{d}/{f}").convert("L")); ims.append((g, e.resize((max(1, int(e.width * 2.2)), max(1, int(e.height * 2.2))), Image.LANCZOS)))
-        blocks.append((lab, it["cand"][lab], how, ims)); FILES.setdefault(it["id"], []).extend(f for _, f in ex)
-    H = 40 + big.height + 30 + sum(34 + max([e.height for _, e in ims] + [10]) + 28 for _, _, _, ims in blocks) + 20
+        blocks.append((lab, it["cand"][lab], how, ims, [f for _, f in ex]))
+    H = 40 + big.height + 30 + sum(34 + max([e.height for _, e in ims] + [10]) + 28 for _, _, _, ims, _ in blocks) + 20
     can = Image.new("L", (max(W, big.width + 60), H), 255); d = ImageDraw.Draw(can); y = 6
     d.text((6, y), "THE OUTLINE (cut out of its row; strokes at the edges may belong to neighbours):", fill=0, font=f1); y += 34
     can.paste(big, (30, y)); d.rectangle((26, y - 3, 30 + big.width + 3, y + big.height + 2), outline=0, width=2); y += big.height + 30
     split = y - 12
-    for lab, word, how, ims in blocks:
+    for lab, word, how, ims, files in blocks:
         if MASKED: d.text((6, y), f"{lab}:   outlines of one word, by this hand, from other pages:" if ims else f"{lab}:   (no example)", fill=0, font=f1)
         else: d.text((6, y), f"{lab}: \"{word}\"   outlines of this hand from other pages ({how}):" if ims else f"{lab}: \"{word}\"   (no labelled outline of this word or of words like it)", fill=0, font=f1)
-        y += 34; x = 20; h = max([e.height for _, e in ims] + [10])
+        y += 34; x = 20; h = max([e.height for _, e in ims] + [10]); shown = 0
         for g, e in ims:
             if x + e.width > can.width - 10: break
-            can.paste(e, (x, y)); x += (e.width if MASKED else max(e.width, 12 * len(g))) + 40
+            can.paste(e, (x, y)); x += (e.width if MASKED else max(e.width, 12 * len(g))) + 40; shown += 1
             if not MASKED: d.text((x - (max(e.width, 12 * len(g)) + 40), y + e.height + 2), g, fill=0, font=f2)
+        SHOWN.setdefault(it["id"], {})[lab] = shown; FILES.setdefault(it["id"], []).extend(files[:shown])    # what is on the sheet, not what was found (an outline that would cross the right edge is left off)
         y += h + 28
     can.save(out_png)
     if PARTS:                                            # the same sheet in two pieces: the outline alone, the labelled outlines alone
         for name, box in (("target", (0, 0, can.width, split)), ("gallery", (0, split, can.width, can.height))):
             q = out_png.replace("/items/", f"/{name}/"); os.makedirs(os.path.dirname(q), exist_ok=True); can.crop(box).save(q)
 
-shutil.rmtree(out, ignore_errors=True); T = collections.Counter(); widths = []
+if os.path.exists(out): sys.exit(f"{out} exists: this script writes into a new folder and removes nothing")
+T = collections.Counter(); widths = []
 for it in K:
     j, n = it["id"].split("-"); jd = f"{out}/judge_{j}"; os.makedirs(f"{jd}/items", exist_ok=True)
     p = row_image(it)
