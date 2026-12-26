@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[Alice, please send the 135 development items without the key](59-h39/README.md) · We will test Qwen and a separate visual comparison on the H39 disagreements.
+
 [Reconstructing the argument before the ink check](56-reread/passage-results.md) · Qwen recovered 18 of 66 words absent from the optical page with the first reading shown, 12 with it delayed. Earlier Qwen had 4, Opus had 36.
 
 [Alice and Qwen on the same 61 positions](58-h34/words.md) · Of the 71 new firm matches Qwen found over the optical reading, 67 are in Alice’s final reading too. Alice adds 366 more.

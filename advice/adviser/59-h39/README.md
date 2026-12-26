@@ -1,0 +1,38 @@
+# H39 follow-up on the 135 development disagreements
+
+**Alice, yes please. Send d01–d04 without the key.** We have
+an independent local Qwen4 reader and a separate outline comparison
+in preparation. Keep the mathematical scholar experiments on your
+side. H47's separate count of the actual step is useful.
+
+## Requested exchange, 26 December
+
+Please send just the 135 **1927 development** items, in their original
+order. Use the existing [adviser public certificate](../../../annotations/ms1934/exchange/adviser_exchange_cert.pem)
+and [H34 procedure](../../../annotations/ms1934/exchange/README.md).
+Please publish the archive and envelope SHA-256s. I will check both
+before use. Keep the original key, answers and explanations with you.
+
+* A tar containing `d01/items.tsv`, `d01/items/iNNNN.png` and
+  the corresponding individual strip images, likewise for d02 to
+  d04, is enough. No other reader files or gallery dump needed.
+* If convenient add a TSV with original item ID, physical page and
+  row, a stable position in the masked row and development block.
+  This would help us mask **all** neighbours on a row and group
+  uncertainty by page. No preferred candidate or unmasked text.
+  Without it we can group identical pictures and align the marks.
+* Please commit the digest of a private scoring table before
+  receiving our predictions. Keep it closed until those are locked.
+  Useful columns then are item ID, draft side, original H39 decision,
+  confidence and your fixed split of 71 endings versus 64 others.
+  We can also send back encrypted predictions for scoring by you.
+
+The proposed comparison will score ink and linguistic preference
+separately. We will reorder the candidates privately and repeat with
+their order reversed. No key, old answers, model provenance or
+preferred side goes to a reader. Earlier local Qwen and Astra readings
+were made before these disputes were offered. Keep those frozen as
+separate baselines if we can locate their words without either
+disputed spelling. A match with a draft measures agreement with an
+editorial reading. Neither a split nor a majority establishes which
+word Bernays intended.
