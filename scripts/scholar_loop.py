@@ -2299,36 +2299,62 @@ def cmd_mendref(a):
         print(f"{k}: {T[k]}")
 
 
-def _lab(s):
-    return re.sub(r"[^a-z0-9]+", "", s.lower())
+def _toks(s):
+    """A label as its words and numbers: `**S3**.` -> [s3]; `3 (d)` -> [3, d]; S1.1 and S1a stay one piece each."""
+    return re.findall(r"[a-z0-9]+(?:\.[0-9]+)*", s.lower())
 
 
 def match_label(label, labels):
-    """The label among `labels` that names the same step: exactly (after trimming); else the same once case, blanks and
-    punctuation are dropped; else the only one that begins with it or with which it begins.  -> (label or None, how)."""
-    labels = [x.strip() for x in labels]; label = label.strip()
+    """The label among `labels` that names the same step: exactly (after trimming); else the only one with the same
+    words and numbers (case, blanks and punctuation aside); else the only one that goes on from it, or from which it
+    goes on, by whole words: `Lemma, case 6: the schema` goes on from `Lemma case 6`; S11, S1a and S1.1 do not go on
+    from S1 (the adviser's note 78: a missing answer for S11 was counted through the line of S1).
+    -> (label or None, how)."""
+    labels = [x.strip() for x in labels]; label = label.strip(); t = _toks(label)
     if label in labels:
         return label, "exact"
-    n = {_lab(x): x for x in labels}
-    if _lab(label) and _lab(label) in n:
-        return n[_lab(label)], "loose"
-    cand = [x for x in labels if _lab(x) and _lab(label) and (_lab(x).startswith(_lab(label)) or _lab(label).startswith(_lab(x)))]
+    same = [x for x in labels if t and _toks(x) == t]
+    if len(same) == 1:
+        return same[0], "loose"
+    goes_on = lambda p, q: 0 < len(p) < len(q) and q[:len(p)] == p
+    cand = [x for x in labels if not same and (goes_on(t, _toks(x)) or goes_on(_toks(x), t))]
     return (cand[0], "loose") if len(cand) == 1 else (None, "none")
+
+
+def assign_labels(marks, labels):
+    """{mark: (label, how)} with no label used twice: every exact pair first, then the loose ones among the labels
+    still free.  A label that stands twice in `labels` answers no mark (two lines for one step are looked at by hand)."""
+    labels = [x.strip() for x in labels]; twice = {x for x in labels if labels.count(x) > 1}; free = [x for x in labels if x not in twice]; out = {}
+    for m in marks:
+        if m.strip() in free:
+            out[m] = (m.strip(), "exact"); free.remove(m.strip())
+    for m in marks:
+        if m not in out:
+            lab, how = match_label(m, free)
+            out[m] = (lab, how) if lab is not None else (None, "twice" if m.strip() in twice else "none")
+            if lab is not None:
+                free.remove(lab)
+    return out
 
 
 def mend_join(marks, rows, after_steps=None):
     """Counts by ORIGINAL mark (the adviser's point, 60-mending: a line of mend.tsv for another step is no answer to a
     mark).  rows: lines of mend.tsv; after_steps: lines of the second referee's steps.tsv, or None."""
-    T = collections.Counter(); kinds = ("mended", "corrected", "struck", "kept"); used = set()
+    T = collections.Counter(); kinds = ("mended", "corrected", "struck", "kept"); used = set(); mine = assign_labels(marks, [q[0] for q in rows])
+    after_mine = {}
+    if after_steps is not None:             # the second table: a mark's own label first (it may stand on several lines); the labels no mark owns are shared out once each
+        al = [q[0].strip() for q in after_steps]; own = {m.strip() for m in marks}
+        after_mine = {m: (m.strip(), "exact") for m in marks if m.strip() in al}
+        after_mine.update(assign_labels([m for m in marks if m not in after_mine], [x for x in dict.fromkeys(al) if x not in own]))
     for m in marks:
-        lab, how = match_label(m, [q[0] for q in rows])
+        lab, how = mine[m]
         if lab is None:
-            T["marks without a line in mend.tsv"] += 1; kind = None
+            T["marks without a line in mend.tsv"] += 1; kind = None; T["marks with two lines in mend.tsv (counted as without)"] += how == "twice"
         else:
             used.add(lab); q = next(q for q in rows if q[0].strip() == lab)
             kind = next((k for k in kinds if q[1].lower().startswith(k)), "another wording"); T[f"marks answered: {kind}"] += 1; T["marks answered under a label not spelled the same"] += how == "loose"
         if after_steps is not None:
-            lab2, _ = match_label(m, [q[0] for q in after_steps])       # one line under the label; else the lines `label / part` (mendref --labels)
+            lab2 = after_mine[m][0]                                     # one line under the label; else the lines `label / part` (mendref --labels)
             parts = [q for q in after_steps if q[0].strip() == lab2] if lab2 is not None else [q for q in after_steps if q[0].strip().startswith(m.strip() + " /")]
             r = "step not in the second table" if not parts else "marked again" if any(said_no(q[3]) for q in parts) else "neither yes nor no" if any(said_neither(q[3]) for q in parts) else "follows"
             if lab2 is None and parts:
@@ -2380,21 +2406,27 @@ def step_source(t):
 
 def mend_where(marks, rows, steps_file):
     """Counts over the marked steps of an argued answer (mend.tsv of eight columns, brief scholar_mend_argue.md): what the
-    mender says of the ink of the cited rows and where the missing condition was found, by the reader's source of the step."""
-    T = collections.Counter()
+    mender says of the ink of the cited rows and where the missing condition was found, by the reader's source of the step.
+    A mark counts as answered in full only by a line of its own with all three new columns filled by a word of the brief
+    (the adviser's note 78: eight columns of which three are blank are not an answer)."""
+    T = collections.Counter(); mine = assign_labels(marks, [q[0] for q in rows])
     src = {r[0].strip(): step_source(r[3]) for r in (l.rstrip("\n").split("\t") for l in open(steps_file, encoding="utf-8", errors="replace")) if len(r) >= 4} if os.path.exists(steps_file) else {}
     for m in marks:
-        lab, _ = match_label(m, [q[0] for q in rows]); q = next((q for q in rows if q[0].strip() == lab), None) if lab is not None else None
-        if q is None or len(q) < 8:
+        lab = mine[m][0]; q = next((q for q in rows if q[0].strip() == lab), None) if lab is not None else None
+        if q is None:
             continue
-        by = src.get(match_label(m, list(src))[0] or "", "not in the reader's table")
-        ink = next((w for w in ("as reported", "reads otherwise", "cannot tell", "no rows") if q[6].lower().strip("`* ").startswith(w)), "another wording")
+        q = [y.strip() for y in q] + [""] * 8
+        kind = next((k for k in ("mended", "corrected", "struck", "kept") if q[1].lower().startswith(k)), None)
+        ink = next((w for w in ("as reported", "reads otherwise", "cannot tell", "no rows") if q[6].lower().strip("`* ").startswith(w)), None)
         w8 = q[7].lower().strip("`* ")
-        where = "same rows" if w8.startswith("same rows") else "another place of the notebook" if w8.startswith("page") else "lecture account" if w8.startswith("lecture") else "supplied" if w8.startswith("supplied") else "-" if w8 in ("-", "") else "another wording"
-        kind = next((k for k in ("mended", "corrected", "struck", "kept") if q[1].lower().startswith(k)), "another wording")
-        T["marks with the eight columns"] += 1; T[f"marked steps {by}"] += 1
+        where = ("same rows" if w8.startswith("same rows") else "another place of the notebook" if w8.startswith("page") and re.search(r"p\.?\s*\d+\s*,?\s*r\d+", w8) else
+                 "lecture account" if w8.startswith("lecture") else "supplied" if w8.startswith("supplied") else "-" if w8 == "-" else None)
+        cond = bool(q[5]) and (q[5] != "-" or kind == "kept")
+        if not (kind and ink and where and cond):
+            T["marks with a line whose three new columns are not all filled"] += 1; continue
+        by = src.get(m.strip(), "not in the reader's table")          # the reader's table keeps its labels: an exact join
+        T["marks with the three new columns filled"] += 1; T[f"marked steps {by}"] += 1
         T[f"marked steps {by}: ink {ink}"] += 1; T[f"marked steps {by}: condition {where}"] += 1; T[f"marked steps {by}: {kind}"] += 1
-        T[f"another place of the notebook named with page and row"] += where == "another place of the notebook" and bool(re.search(r"p\.?\s*\d+\s*,?\s*r\d+", q[7]))
     return T
 
 

@@ -393,10 +393,10 @@ def test_where_the_missing_condition_was_found_is_counted_by_the_readers_source(
                 ["S2", "kept", "the referee misreads", "no", "-", "-", "no rows", "-"],
                 ["S3", "corrected", "the row has another sign", "yes", "K04", "the sign", "reads otherwise", "same rows"]]
         T = SL.mend_where(["S1", "S2", "S3", "S9"], rows, f"{d}/steps.tsv")
-    assert T["marks with the eight columns"] == 3 and T["marked steps on the page"] == 2 and T["marked steps supplied"] == 1
+    assert T["marks with the three new columns filled"] == 3 and T["marked steps on the page"] == 2 and T["marked steps supplied"] == 1
     assert T["marked steps on the page: ink reads otherwise"] == 1 and T["marked steps on the page: condition another place of the notebook"] == 1
-    assert T["another place of the notebook named with page and row"] == 1 and T["marked steps supplied: kept"] == 1 and T["marked steps on the page: condition same rows"] == 1
-    assert SL.mend_where(["S1"], [["S1", "mended", "x", "yes", "-"]], "/nonexistent") == {}
+    assert T["marked steps supplied: kept"] == 1 and T["marked steps on the page: condition same rows"] == 1
+    assert SL.mend_where(["S1"], [["S1", "mended", "x", "yes", "-"]], "/nonexistent") == {"marks with a line whose three new columns are not all filled": 1}
 
 
 def test_objections_by_the_readers_source():
@@ -405,3 +405,23 @@ def test_objections_by_the_readers_source():
     T = SL.ref_split(rd, rf)
     assert T["on the page: steps"] == 2 and T["on the page: objected"] == 1 and T["supplied: claim entered as not true"] == 1 and T["supplied: objected"] == 0
     assert T["on the page, where the reader says: yes, objected"] == 1 and T["on the page, where the reader says: in part"] == 1 and T["steps of the reader's table without a line of the referee"] == 1
+
+
+def test_a_line_answers_one_mark_and_s1_is_no_part_of_s11():
+    """The adviser's note 78: with the lines of S1 and S2 only, the marks S11, S12, S15 are not answered."""
+    fake = lambda k: [k, "mended", "a condition", "yes", "-", "a missing hypothesis", "as reported", "same rows"]
+    marks = ["S1", "S2", "S5", "S11", "S12", "S15"]
+    assert SL.match_label("S11", ["S1", "S2"])[0] is None and SL.match_label("S1", ["S11"])[0] is None and SL.match_label("S1", ["S1.1", "S1a"])[0] is None
+    assert SL.match_label("S1", ["S1 / the base case"]) == ("S1 / the base case", "loose") and SL.match_label("**S3**.", ["S3"]) == ("S3", "loose")
+    J = SL.mend_join(marks, [fake("S1"), fake("S2")])
+    assert J["marks answered: mended"] == 2 and J["marks without a line in mend.tsv"] == 4
+    assert SL.mend_where(marks, [fake("S1"), fake("S2")], "/nonexistent")["marks with the three new columns filled"] == 2
+    A = SL.assign_labels(["S3", "S3 (b)"], ["S3"])                    # the exact pair first; the line is not used again
+    assert A["S3"] == ("S3", "exact") and A["S3 (b)"][0] is None
+    assert SL.assign_labels(["S4"], ["S4", "S4"])["S4"] == (None, "twice")
+    blank = [fake("S1")[:5] + ["", "", ""], fake("S2")[:7] + ["page: somewhere"], ["S5", "kept", "the referee misreads", "no", "-", "-", "no rows", "-"]]
+    W = SL.mend_where(marks, blank, "/nonexistent")
+    assert W["marks with the three new columns filled"] == 1 and W["marks with a line whose three new columns are not all filled"] == 2
+    after = [["S1", "yes", "-", "yes", "-"], ["S11", "yes", "-", "no: the case is missing", "-"], ["S2 / first part", "yes", "-", "yes", "-"], ["S2 / second part", "yes", "-", "no", "-"]]
+    J = SL.mend_join(["S1", "S2", "S11"], [fake("S1"), fake("S2"), fake("S11")], after)
+    assert J["second referee on a marked step: marked again"] == 2 and J["second referee on a marked step: follows"] == 1 and J["second referee: marks on steps that had none"] == 0

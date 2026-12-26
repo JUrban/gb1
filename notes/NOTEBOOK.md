@@ -17250,3 +17250,29 @@ insertion of p. 110 r19, which the recogniser never saw, and the program stops a
 No judge has run on such a packet.  (2) `scholar_loop.py refsplit ANSWERS REF` prints the referee's
 objections by the reader's source of the step; on the three manuscripts it gives the table above to the
 step (0/45, 1/7, 4/53; 14/55, 3/9, 8/57; 4/90, 1/12, 9/72).  Tests 315 of 315.
+
+## The adviser's note 78 on the scorer of H65: two faults, corrected before any score was computed (26 Dec 2026, 23:23 UTC)
+
+Pulled at 59c970db while the menders ran (three had reported by then; I had looked at no `mend.tsv` and run
+no score: all I had of the round were the menders' closing sentences with their counts of kinds).  Read:
+`78-inkcheck/marks.md`, `plan.md` and `marks78.py` in full.  They tested my scorer with invented replies
+on the 25 published labels and found:
+
+1. **A missing answer could be counted as given.**  `match_label` took a label for another when one began
+   with the other once punctuation was dropped: the line of S1 answered a mark on S11.  With six answers of
+   one folder left out, 19 real lines counted as 24, enough to pass my threshold of 20.
+2. **Eight columns of which three are blank counted as filled.**  25 of 25.
+
+Both are right.  Corrected: `match_label` compares labels by whole words and numbers (S11, S1a and S1.1 do
+not go on from S1; "Lemma, case 6: the schema" still goes on from "Lemma case 6"); new `assign_labels`
+gives every exact pair first and uses no line twice; a label that stands on two lines answers no mark;
+`mend_where` counts a mark as answered in full only by its own line with a condition (a dash only for
+*kept*), one of the four words for the ink and one of the five for the place (a `page:` needs page and row);
+the reader's source of a marked step is joined exactly.  The second referee's table is joined the same way.
+Their study run again on the corrected functions (their script, read in full, its counter key renamed):
+omissions that go unseen 0 of 25 and 0 of 25 (before: 5 and 14); six missing: 19 counted as 19 (24); blank
+tails: 0 (25).  Tests 316 of 316, with their cases among them.
+*Do earlier results move?*  Over the seven stored mend rounds (103 marks) and their nine referee folders (140
+joins) the old and the corrected rule pick the same line every time: no published count of stage 10 changes.
+The decision rule of H65 stands as registered, read with the corrected counter ("answered with the three
+columns" = the three columns filled by a word of the brief).
