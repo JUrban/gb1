@@ -298,5 +298,15 @@
     "model": "Qwen4 Q5 tokenizer with F16 projector configuration",
     "protocol": "multimodal input and reserve counts on five fixed packets",
     "inference": false
+  },
+  "image-control-errors": {
+    "model": "frozen Qwen4 word substitutions",
+    "protocol": "paired development word errors on matched and rotated images",
+    "inference": false
+  },
+  "image-repeatability": {
+    "model": "frozen Qwen4 image choices",
+    "protocol": "paired ternary picks and two-order editing decisions without a key",
+    "inference": false
   }
 }

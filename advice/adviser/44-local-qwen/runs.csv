@@ -152,3 +152,7 @@ a1c-lm3,adapted-fold,../53-folds/fold_lm.py,f70b08a,1929-30,adapted fold 3 langu
 a1c-lm4,adapted-fold,../53-folds/fold_lm.py,f70b08a,1929-30,adapted fold 4 language model without 1927,,a1c-projection4,../53-folds/README.md
 a1c-cpu-smoke3,fold-train-smoke,../53-folds/fold_train.py,f70b08a,1929-30,small CPU checkpoint test only on fold 3 training data,,a1c-projection3,../53-folds/README.md
 a1c-cpu-smoke4,fold-train-smoke,../53-folds/fold_train.py,25182db,1929-30,CPU checkpoint and timing fields test only on fold 4 training data,,a1c-projection4,../53-folds/README.md
+q4-control-errors,image-control-errors,rival_control_eval.py,47f7042,1929-30,word errors of paired images and repeat against fold 0,,q4-control-image q4-control-rotated q4-rival-image q4-rival-text q4-near q4-far,rival-control.md
+q4-control-recount,image-repeatability,control_stability.py,2844a25,1929-30,unchanged body and changed image on two concurrent runs,,q4-control-image q4-control-rotated q4-rival-image,rival-control.md
+q4-serial-1,qwen4-q5,serial_read.py,9511f00,1929-30,first single-caller pass with both orders over 24 selected contests,256,q4-near,serial.md
+q4-serial-2,qwen4-q5,serial_read.py,9511f00,1929-30,second single-caller pass with both orders over 24 selected contests,256,q4-near,serial.md
