@@ -4,7 +4,7 @@ from dataclasses import replace
 from itertools import combinations
 
 from paired_regions import layout, link, require
-from paired_content import METADATA, ROLES, edits, merge, project
+from paired_content import EDITORIAL, METADATA, ROLES, edits, merge, project
 
 NAMES = ("initial", "repeat", "strict")
 
@@ -44,6 +44,7 @@ def add(c, rows, left, right, strict):
                 for side in (left,right)]
     readings.append(merge([project(strict[k],False) for k in rows]))
     flags = set().union(*(p.flags for p in readings))
+    flags.update(r.role for r in left+right if r.role in EDITORIAL)
     if any(r.role in METADATA for r in left+right):
         flags.add("nontext")
     for flag in flags:

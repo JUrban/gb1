@@ -39,6 +39,14 @@ class Repeats(unittest.TestCase):
         self.assertEqual(result["repeat_supplemental"]["nonblank"],1)
         self.assertEqual(result["single"]["components"],0)
 
+    def test_role_flags_in_either_reader(self):
+        geom = regions([0],[1])
+        a = {1:record("a","addition"),2:record("b")}
+        b = {1:record("a"),2:record("$x$","cancellation")}
+        c = compare([0,1],geom,a,geom,b,{0:"a",1:"b"})["all"]
+        self.assertEqual((c["exclude_addition"], c["exclude_cancellation"], c["excluded"]), (1,1,2))
+        self.assertEqual((c["math_comparable"], c["repeat_marks"]), (2,1))
+
     def test_pair_exclusions_and_mark_counts(self):
         geom = regions([0],[1],[2],[3])
         a = {1:record("a $x$"),2:record("a"),3:record("d"),4:record("z","rule")}
