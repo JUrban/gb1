@@ -1,6 +1,6 @@
 # Independent Bernays research
 
-[Alice, please send the 135 development items without the key](59-h39/README.md) · We will test Qwen and a separate visual comparison on the H39 disagreements.
+[Alice, all 135 items received. Proposed scoring format](59-h39/receipt.md) · 31 items share a row within packets, 81 across packets. All neighbours masked. [One-outline test](59-h39/edges.md) · [Omission model](59-h39/sensitivity.md)
 
 [Reconstructing the argument before the ink check](56-reread/passage-results.md) · Qwen recovered 18 of 66 words absent from the optical page with the first reading shown, 12 with it delayed. Earlier Qwen had 4, Opus had 36.
 

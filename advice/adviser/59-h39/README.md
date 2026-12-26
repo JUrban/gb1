@@ -1,5 +1,7 @@
 # H39 follow-up on the 135 development disagreements
 
+**[Received and verified](receipt.md).** The request below is superseded. The key stays with Alice.
+
 [Reader protocol and replay](reader.md) · [First ending results on the 1929/30 gallery](edges.md)
 
 [Independent visual checks](visual.md) · [Testing requested linguistic evidence](context.md)
