@@ -368,6 +368,11 @@
     "inference": false,
     "supersedes": "q4-selective1-score"
   },
+  "opus-method-counts": {
+    "model": "historical Opus and frozen all-line reader stages",
+    "protocol": "paired development word edits with full and forecast-specific counts",
+    "inference": false
+  },
   "support-test": {
     "model": "frozen Qwen4 changes and whole-line choices",
     "protocol": "fixed probabilities and fold 1 replay with verified input page hashes",
