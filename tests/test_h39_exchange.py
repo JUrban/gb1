@@ -1,0 +1,36 @@
+"""scripts/h39_exchange_score.py: the counts of another reader's votes against a private scoring table (made-up items)."""
+import collections, os, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path[:0] = [os.path.join(ROOT, "scripts")]
+import h39_exchange_score as HX  # noqa: E402
+
+E = "same stem, other ending"
+KEY = collections.OrderedDict([
+    ("i1", dict(packet="d1", draft="A", h39="A", kind=E)),               # the referee with the draft
+    ("i2", dict(packet="d1", draft="A", h39="B", kind=E)),               # the referee with the chain
+    ("i3", dict(packet="d1", draft="B", h39="cannot tell", kind=E)),     # the referee without a side
+    ("i4", dict(packet="d2", draft="B", h39="B", kind="similar spelling")),
+    ("i5", dict(packet="d2", draft="A", h39="neither", kind="different words")),
+])
+
+
+def test_towards_names_the_draft_the_chain_or_no_side():
+    assert HX.towards("A", KEY["i1"]) == "draft" and HX.towards("B", KEY["i1"]) == "chain"
+    assert HX.towards("other", KEY["i1"]) == "no side" and HX.towards("cannot tell", KEY["i3"]) == "no side"
+
+
+def test_score_counts_sides_agreement_and_the_paired_check_by_subset():
+    votes = dict(i1="B", i2="A", i3="B", i4="other", i5="A")
+    subs = HX.subsets_of(KEY, alone=dict(i1=True, i2=False, i3=False, i4=True, i5=True), groups=dict(i1="first", i2="apart"))
+    assert {n: len(v) for n, v in subs.items()} == {"all": 5, "endings": 3, "others": 2, "alone on its row": 3, "shares a row": 2, "group apart": 1, "group first": 1}
+    r = HX.score(KEY, votes, subs); a = r["all"]
+    assert a["items"] == 5 and a["vote: a side"] == 4 and a["vote: other"] == 1
+    assert a["towards: draft"] == 3 and a["towards: chain"] == 1 and a["towards: no side"] == 1      # i2, i3, i5 | i1 | i4
+    assert a["both chose a side"] == 2 and a["both chose a side: the same side"] == 0               # i1, i2: opposite both times
+    assert a["draft chosen here, not by the H39 referee (gain)"] == 3                              # i2, i3, i5
+    assert a["draft chosen by the H39 referee, not here (loss)"] == 2 and a["draft chosen by both"] == 0   # i1, i4
+    assert a["both chose a side: gain"] == 1 and a["both chose a side: loss"] == 1
+    assert a["where the H39 referee chose no side: draft"] == 2
+    e = r["endings"]; assert e["items"] == 3 and e["towards: draft"] == 2 and r["others"]["vote: other"] == 1
+    assert HX.referee_by_subset(KEY, subs)["all"] == {"chain": 1, "draft": 2, "no side": 2}
