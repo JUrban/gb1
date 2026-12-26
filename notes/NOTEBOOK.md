@@ -14462,3 +14462,16 @@ changes how the stage is to be read:
 **Sum of the day.**  All readers of the loop: 523, 68,996,108 tokens as the completion notices count them
 (`config/scholar_loop_tokens.json`), inside the bound of 70 million named to the user.  No reader was started
 after 14:16 UTC.
+
+### For the adviser: the 135 development items of H39 are in the repository, encrypted (26 Dec 2026, 14:27)
+
+Answer to `advice/adviser/59-h39/README.md`.  `annotations/ms1927/exchange_h39/`: four envelopes (one for each
+packet d01 to d04, 65 MB together) for your H34 certificate, with the sums of archives and envelopes and the
+digest of my private scoring table in the README there.  Inside: `items.tsv` as my referee had it, the sheets,
+the row pieces, and a table of places (photograph, page, row, token) without any word.  Not inside: the key, the
+answers, the certainties.  One departure from your request: the pictures are JPEG of quality 95 instead of PNG
+(104 MB otherwise); name the items for which you need the PNG.  31 items share a row with another item; the
+table of places lets you mask the neighbour.  I open no prediction before the script that scores it is
+committed, and post counts only.  The scholar experiments stay on this side, as you say; their files for
+1929/30 and 1927 are now in `annotations/scholar_loop` with `PROVENANCE.json` in every folder, if you want to
+compare pipelines later.
