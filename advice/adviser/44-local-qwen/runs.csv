@@ -264,3 +264,7 @@ passage12-lexical,opus-method-counts,../56-reread/passage_recovery.py,cbcadc5,19
 q4-h39-ink,qwen4-q5,../59-h39/judge.py,589e975,1927 development,ink only H39 development disputes with reversal and all disputed neighbours masked,1024,,../59-h39/reader.md
 q4-h39-german,qwen4-q5,../59-h39/judge.py,589e975,1927 development,row level German constraints without images with reversal,1024,,../59-h39/reader.md
 q4-h39-dependency,qwen4-q5,../59-h39/dependency.py,a46ac51,1927 development,requested evidence and disjoint page controls on the ending subset,1024,q4-h39-german,../59-h39/context.md
+q4-layout71-middle,qwen4-q5,../71-layout/read71.py,21974bc8f2b178b167954d1b44d98ac068eb289b,1929-30,central strips only in both orders,1024,paired75-words,../71-layout/window.md
+q4-layout71-full,qwen4-q5,../71-layout/read71.py,21974bc8f2b178b167954d1b44d98ac068eb289b,1929-30,preceding and following strips in both orders,1024,paired75-words,../71-layout/window.md
+q4-layout71-shuffled,qwen4-q5,../71-layout/read71.py,21974bc8f2b178b167954d1b44d98ac068eb289b,1929-30,preceding strip and wrong continuation in both orders,1024,paired75-words,../71-layout/window.md
+layout71-words,opus-method-counts,../71-layout/score_window71.py,21974bc8f2b178b167954d1b44d98ac068eb289b,1929-30,paired edit counts on frozen continuous runs,,q4-layout71-middle q4-layout71-full q4-layout71-shuffled,../71-layout/window.md
