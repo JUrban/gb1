@@ -243,3 +243,32 @@ cmp "$V/amd-timing.json" <(python -B "$V/fold_gate.py" --folder "$PRIVATE/f3" --
 python -B "$V/fold_train.py" full --folder "$PRIVATE/f3" --out "$PRIVATE/full3"
 sha256sum "$PRIVATE/full3/receipt.json" > "$PRIVATE/full3.sha256"
 ```
+
+## Checking full training cost
+
+[Report generator](fit_report.py) · [Synthetic gauge checks](test_fit_report.py)
+
+For each full fit verify the complete training schedule, page
+exclusions, source hashes and final averaged model on CPU using
+the same checks as the blind decoder. The observed epoch duration
+is the median of the 99 differences of consecutive logged clocks.
+Sample the following fields roughly every eight seconds. Keep the
+log private and supply its digest with the summary.
+
+| CSV column | Measurement |
+|---|---|
+| utc, fit, epoch | Integer UTC seconds, fold number and completed epoch count |
+| gpu_busy, vram | AMD device gpu_busy_percent and mem_info_vram_used (bytes) |
+| avail | MemAvailable from /proc/meminfo (KiB) |
+
+The two memory measures in the report are peak PyTorch reserved
+bytes and the largest sampled whole-device allocation. The latter
+includes allocations outside PyTorch and may miss peaks. Exclude
+samples after epoch 100 from the GPU summary. The busy percentage
+is a median across samples. This measures resource use and does
+not assess recognition quality.
+
+```bash
+python -B -m unittest -q test_fit_report test_fold_read
+python -B fit_report.py "$FOLD" "$MODEL" "$RECEIPT_SHA256" "$SAMPLES"
+```
