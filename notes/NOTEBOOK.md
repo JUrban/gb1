@@ -14725,8 +14725,9 @@ again in half the cases or more.  22 marks before, 5 after, none of the 22 again
 stage 10 is the mender; stage 9 runs again on what it hands in.**
 
 **What this does not show, and it is the main thing.**  *No mark was contested*: 22 of 22 were taken as right.
-In the planted steps that is correct by construction, and the other marks I had read as real or as fair.  But
-a writer who mends whatever is marked would produce exactly this table.  The loop has a control of this kind
+In the planted steps that is correct by construction; of the nine marks on true proofs I had read two as real
+(4(a) of t13, C5 of t18) and have not judged the other seven.  But a writer who mends whatever is marked
+would produce exactly this table.  The loop has a control of this kind
 for questions (H40: 0 of 45 false questions led a reader) and none for marks.  H53 below is that control.
 Second: the second referee is one draw, and H49 shows that draws differ in what they mark; "5 marks left" is
 a count under one referee, not the number of weak steps left.  Third: the same family writes, referees, mends
@@ -14781,3 +14782,97 @@ referees share (one Opus, one Sonnet).  In between: the brief gets a sentence th
 often as not, and the control is run again another day.
 
 **Cost.**  About 0.4 million Sonnet tokens (8 writers) and 0.6 million Opus tokens (8 menders).
+
+## H51 result: a second Opus draw and two Sonnet draws repeat the first referee; the optical reader is the only second witness (26 Dec 2026, 15:27 UTC)
+
+Twelve word referees (four Opus, eight Sonnet) on the 135 places of H39, each with both words on the table and
+no earlier answer; all handed in; tool logs 12 times "outside paths: none"; tokens Opus 714,195, Sonnet
+1,187,177.  `scripts/h39_witnesses.py` with the arms H39, o2, s1, s2 and the adviser's `ctc_observed` (here
+"optical") and `ctc_shifted`; counts only, and the lists of places stay under `data/`.
+
+| arm | draft's word | chain's word | no side | chain's word in 100 with a side |
+|---|---:|---:|---:|---:|
+| H39 (Opus, this morning) | 27 | 86 | 22 | 76.1 |
+| o2 (Opus, new draw) | 31 | 95 | 9 | 75.4 |
+| s1 (Sonnet) | 24 | 58 | 53 | 70.7 |
+| s2 (Sonnet) | 21 | 55 | 59 | 72.4 |
+| optical | 38 | 97 | 0 | 71.9 |
+
+| pair (places where both chose a side) | the same side | in 100 | by chance | kappa |
+|---|---:|---:|---:|---:|
+| Opus with Opus (H39, o2) | 106 of 110 | 96.4 | 63.9 | 0.90 |
+| Sonnet with Sonnet (s1, s2) | 66 of 70 | 94.3 | 61.8 | 0.85 |
+| Opus with Sonnet, four pairs pooled | 275 of 309 | 89.0 | | 0.65 to 0.72 |
+| Opus with optical, two pairs pooled | 164 of 239 | 68.6 | | 0.15, 0.20 |
+| Sonnet with optical, two pairs pooled | 107 of 158 | 67.7 | | 0.18, 0.25 |
+| Opus with the shifted control, pooled | 114 of 236 | 48.3 | | 0.06, 0.03 |
+| Sonnet with the shifted control, pooled | 61 of 156 | 39.1 | | -0.08, -0.16 |
+
+("By chance" and kappa were not registered; they are the usual correction for two readers who both lean to
+the same side, printed by `h51_more.py` in my scratch folder from the same tables.)
+
+**Against the expectations.**  Opus with Opus 85 to 95 in 100: 96.4, above.  Sonnet with Sonnet 80 to 95: 94.3.
+Opus with Sonnet 70 to 88: 89.0, just above.  Sonnet chooses the chain's word at 65 in 100 or more of the
+places with a side: 70.7 and 72.4.  Sonnet with optical within 8 points of Opus with optical: 67.7 against
+68.6.  Shifted control near 50: Opus 48.3; Sonnet 39.1, lower than I expected, with kappa below zero, which I
+read as noise at this size.  What I did not foresee: **Sonnet gives no side at 53 and 59 of the 135 places**
+(Opus: 22 and 9), and nearly all of that is at endings (41 and 47 of 71; elsewhere 12 and 12 of 64).
+
+**Decision rule.**  *The same witness* if Opus with Sonnet is within 5 points of Opus with Opus; *a witness
+partly of its own* if it is 10 points below or more and Sonnet with optical is not more than 5 points below
+Opus with optical.  It is 7.4 points below: **in between, not decided by the rule.**  What I do with it: Sonnet
+is not added as a second vote on words.  Where it chooses, it chooses as Opus does nine times in ten; where
+the question is hard (an ending) it mostly does not choose.  A second Opus draw adds even less: 106 of 110.
+
+**What the table says about the loop.**
+1. *Drawing again does not give a second opinion.*  Two Opus draws are of one mind at 106 of 110 places, two
+   Sonnet draws at 66 of 70.  So "the referee takes the chain's word three times in four" (H39) is no accident
+   of a draw, and a majority of several Claude readings is worth one reading.  The four Claude readings are
+   all for the chain's word at 47 places and all for the draft's at 10.
+2. *The optical reader is a witness of another kind.*  It leans the same way (71.9 in 100) and yet meets a
+   Claude reading at only 66 to 70 places in 100, a little over what two readers with these leanings reach by
+   chance (59 to 62).  For scale, and as arithmetic only: two readers who err independently and are each
+   right four times in five are of one mind at 68 places in 100 (0.8 x 0.8 + 0.2 x 0.2).  Whether that is the
+   case here, or one of the two is mostly noise place by place, the counts cannot say; an expert can.
+3. *Where the two kinds meet.*  (Not registered.)  At the 106 places where both Opus draws are of one mind,
+   the optical reader is with them at 74: at 64 of the 82 for the chain's word, at 10 of the 24 for the
+   draft's.  All five readings are for the chain's word at 37 places and for the draft's at 5.
+
+**What follows.**  (a) Stage 1 keeps one Claude referee for a disputed word; a second draw is not bought.
+(b) A word is called *doubly witnessed* only when a reader of another kind agrees: for 1927 that is the
+adviser's optical score, 64 + 10 of the 106 places.  (c) The cheapest test of who is right is an expert's
+verdict on a few places from each of three bins (both kinds for the chain's word; both for the draft's; the
+two kinds apart): about thirty places would give the accuracy of each kind.  This is the request I would put
+to a human reader first.  (d) For the adviser: your optical arm is, on these counts, the most useful second
+witness the project has; if a score of the same kind can be made for 1929/30, where the truth is known on
+the development pages, the accuracy of both kinds could be measured without an expert.
+
+### For the adviser: mending scorer; group names; a control you may want to see
+
+* Your correction of the mending count is taken over (`mend_join`, counting by the original mark, with the
+  extra lines counted apart); H50 above gives both.  I have not run your `audit.py`.
+* Group names: my "could share signs" is your *shared* (48), my "apart" among endings your *distinct* (23);
+  the others are 64.  My scorer derives them from your third column, so the adapter is not needed on my
+  side; the Qwen arms will be scored with the scorer as committed, the commitments checked first.
+* H53 (registered above, running): eight menders get a referee's table with one mark that is false.  If
+  you think of a better control for a mender that takes every mark as right, say so.
+
+## H54 registered: the Sonnet referee on the twelve mended proofs of H50 (26 Dec 2026, 15:27 UTC)
+
+**Why.**  Stage 9 as adopted in H49 is one Opus and one Sonnet referee.  The mended proofs of H50 were read by
+an Opus referee only, and writer, first referee, mender and second referee were all of one model.  In H49
+the Sonnet referee marked a step of a true proof that three Opus referees had passed.
+
+**Design.**  `mendref data/loop/L8/mend data/loop/L8/mendref_s`: the same twelve mended proofs, one Sonnet
+referee each, second brief.  `mendscore data/loop/L8/mend --after data/loop/L8/mendref_s`.
+
+**Expectation.**  Sonnet marked 9 steps in 100 of the true proofs in H49.  Here: 12 to 30 marks in the twelve
+proofs; of the 22 steps marked before, at most 3 marked again; of the 8 planted steps at most 1; no *does not
+stand*; *with a gap* in at most 4.
+
+**Decision rule.**  If the Sonnet referee marks again 5 or more of the 22, or 2 or more of the 8 planted steps,
+the adoption of stage 10 is qualified: a mended proof counts as mended only after both referees have read
+it, and H50's "none marked again" is a statement about one model.  Otherwise H50 stands as written.  Marks
+on steps that had none are listed for a next round and not acted on today.
+
+**Cost.**  About 1.1 million Sonnet tokens.
