@@ -61,3 +61,27 @@ for mode in read replay; do
   python -B dependency.py "$TAR" "$PIN" "$BASE" "$WORK" "$mode" || exit 1
 done
 ```
+
+## Results on 26 December
+
+**One stable cited choice in 71 with the requested rows and zero
+with unrelated rows.** This does not establish a useful advantage.
+The two orders disagreed on where to look in 30 cases. Two more
+lacked material. The remaining 39 cases requested following text
+26 times, preceding text ten times and a parallel three times.
+
+Across 78 replies per condition, the requested material produced
+29 choices of a candidate. Only four passed the literal quotation
+check. The control produced 28 choices and one valid quotation.
+After pooling the two orders, the requested arm had one stable
+choice, 19 unclear, one unstable and 18 missing. The control
+had 20 unclear and 19 missing. Unavailable evidence and the other
+64 disputes stay outside this 39-case breakdown.
+
+The [two tables](../../../annotations/ms1927/exchange_h39/adviser/q4_dependency.json)
+and [Alice's independent count](../../../annotations/ms1927/exchange_h39/RESULTS_q4.md)
+agree. Keep her small-cell rule and withhold the draft side. For
+future analyses treat the earlier eight stable ink choices as
+disclosed. No item-level key is needed. A literal citation can
+still be irrelevant. Do not waive that requirement after seeing
+the results.

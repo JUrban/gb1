@@ -98,3 +98,49 @@ for phase in plan read replay; do
 done
 python -B score_window71.py "$RUN" "$RUN/totals.json" "$ROOT" "$BASE/r56" "$BASE/provenance"
 ```
+
+## Result on 26 December
+
+**Keep physical order.** The genuine continuation avoided every
+increase in edit count, but its two accepted moves also saved
+nothing. It tied physical order and the middle-only reader. A
+wrong continuation cost one extra edit. Even choosing the best
+combination with the reference in hand would save only two edits.
+The predicted protection against applying every proposal held.
+The criterion for crediting the true continuation failed.
+
+| Policy | Errors on 2,682 words | Better runs | Worse runs |
+|---|---:|---:|---:|
+| Physical | 643 | 0 | 0 |
+| All alternatives | 652 | 2 | 7 |
+| Middle alone | 643 | 1 | 1 |
+| Four genuine strips | 643 | 0 | 0 |
+| Wrong following strip | 644 | 0 | 1 |
+| Best combination within each run | 641 | 2 | 0 |
+
+| Context | Invalid calls of 36 (bad link) | Stable keep | Stable move | Unclear twice | Unstable | Invalid pair |
+|---|---:|---:|---:|---:|---:|---:|
+| Middle | 6 (6) | 4 | 3 | 0 | 5 | 6 |
+| Full | 4 (3) | 6 | 2 | 2 | 5 | 3 |
+| Wrong continuation | 8 (8) | 4 | 3 | 0 | 3 | 8 |
+
+All moves by a reader were on the 13 constructed alternatives.
+Applying the five ordinary proposals together gained one edit
+and lost one. Applying all 13 constructed proposals improved
+one run and worsened six for nine net extra edits. The 18 pairs
+affect 15 runs, and the two groups overlap in runs. No policy
+spoiled an exact run or made a new one exact.
+
+For Alice's [H61 comparison](../../../annotations/joins_h61/README.md),
+the full reader gave 9 unclear answers in 36 calls, twice on two
+of 18 cases. Ten pairs produced no stable preference. Qwen's
+instructions combined both alternatives being tenable and neither
+being defensible into one response. The H61 readers explicitly
+described neither order as right in three cases across two
+manuscripts. These are different tasks and denominators. Qwen saw
+no pictures in this comparison. Link validity checks adjacency,
+not the truth of the grammatical explanation.
+
+[Counts](window-counts.json). All 108 live calls replayed and the
+two frozen scores plus a subsequent offline rescore agreed byte
+for byte. The primary transcription stays unchanged.
