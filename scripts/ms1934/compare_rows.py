@@ -100,17 +100,31 @@ def page(rows, dip, M, layers):
     by_row = collections.defaultdict(list)
     for g in groups:
         for k in g.rows: by_row[k] += [content[i] for i in g.regions]
-    # E. the layout reader's record against the roles of the regions that take the row in
-    for k in ids:
-        la = line[k]["layout"] or dict(roles=[], struck=None); regs = by_row[k]; e = out["layout"]
+    # E. the layout reader's record against the roles of the regions that take the row in.  Twice: by the whole
+    # component (as registered for H34), and by the regions that name the row themselves (`_direct`; the second
+    # worker's note 63-links: in a component of several rows and regions a mark on one row was credited to all)
+    direct = collections.defaultdict(list); several = set()
+    for r in regions:
+        for k in r.rows: direct[k].append(content[r.number])
+    for g in groups:
+        if len(g.rows) > 1 and len(g.regions) > 1: several.update(g.rows)
+
+    def marks(regs):
         texts = [C.project(r.text, True) for r in regs]
-        cancelled = any(r.role == "cancellation" or "cancellation" in p.flags for r, p in zip(regs, texts))
-        no_text = all(r.role in C.METADATA or not p.literal for r, p in zip(regs, texts))
-        added = any(r.role == "addition" or "addition" in p.flags for r, p in zip(regs, texts))
+        return (any(r.role == "cancellation" or "cancellation" in p.flags for r, p in zip(regs, texts)),
+                all(r.role in C.METADATA or not p.literal for r, p in zip(regs, texts)),
+                any(r.role == "addition" or "addition" in p.flags for r, p in zip(regs, texts)), any(r.role == "heading" for r in regs))
+    for k in ids:
+        la = line[k]["layout"] or dict(roles=[], struck=None); e = out["layout"]
         mine = "struck_all" if la["struck"] == "all" else "struck_part" if la["struck"] else "not_struck"
-        e["rows"] += 1; e[mine] += 1; e[mine + "_cancelled_there"] += cancelled
-        for role, there, name in (("apart", no_text, "no_text_there"), ("insertion", added, "addition_there"), ("heading", any(r.role == "heading" for r in regs), "heading_there")):
-            has = role in la["roles"]; e[role if has else "not_" + role] += 1; e[(role if has else "not_" + role) + "_" + name] += there
+        e["rows"] += 1; e[mine] += 1; e["rows_in_a_component_of_several_rows_and_regions"] += k in several
+        for regs, suffix in ((by_row[k], ""), (direct[k], "_direct")):
+            cancelled, no_text, added, heading = marks(regs)
+            e[mine + "_cancelled_there" + suffix] += cancelled
+            for role, there, name in (("apart", no_text, "no_text_there"), ("insertion", added, "addition_there"), ("heading", heading, "heading_there")):
+                has = role in la["roles"]; e[(role if has else "not_" + role) + "_" + name + suffix] += there
+                if not suffix:
+                    e[role if has else "not_" + role] += 1
     if not layers:
         return out
     # the visible-words control pairs a component with the next one of its page

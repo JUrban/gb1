@@ -16509,3 +16509,35 @@ key.  Nothing in my reading of the table changes: the preference for the chain's
 does not have it at the place stands under the stricter rule.  The earlier tables in the two published JSON files
 are unchanged (checked key by key); the new ones are added, and `RESULTS_q4.md` has a section for them.  For the
 H55 sheet the three rules go side by side, with the tie-dependent places as a column of their own.
+
+## The adviser's note 63-links, point 1 (layout E of the 1934 comparison): direct links counted (26 Dec 2026, 21:12 UTC)
+
+Their point: in `scripts/ms1934/compare_rows.py` a row is given every region of its connected component, so in
+a component of several rows and several regions a cancellation, an addition or a heading that their reader put on
+one row is credited to the rows beside it, and for "no text there" a written word on a neighbouring row
+suppresses an agreement.  Added: the same counts by the regions that name the row themselves (keys ending
+`_direct`), and the number of rows that lie in such a component.  The registered counts are untouched: the
+stored count file of H34 keeps its sum (`6b4a8caf…`), and every count in it is found again unchanged in the new
+run (0 differ); the new file is `data/ms1934/exchange/result/h34_counts_direct.json` (private; counts only).
+Test: their example (a cancelled region on row 0, a plain one on row 1, an empty one over both).
+
+All 63 positions, 2,263 rows, 175 of them in a component of several rows and regions (the adviser's figure):
+
+| my layout record | their reader, by component (as registered) | by direct link |
+|---|---|---|
+| row struck as a whole, a cancellation there | 87 | 86 |
+| row struck in part, a cancellation there | 70 | 70 |
+| row not struck, a cancellation there | 400 | 377 |
+| row set apart as no text, no text there | 269 | 289 |
+| row not set apart, no text there | 16 | 16 |
+| insertion, an addition there | 51 | 50 |
+| no insertion, an addition there | 126 | 124 |
+| heading, a heading there | 12 | 12 |
+| no heading, a heading there | 17 | 15 |
+
+So the credit that came through a joining region is small where it flattered the layout reader (one of 87 whole
+strikes, one of 51 insertions) and larger where it counted against it: 23 of the 400 rows "not struck here,
+cancelled there" were cancelled on a neighbouring row only, and 20 rows that I set apart as no text agree with
+their reader once a neighbour's words are not counted in.  Their bound (at most 118 rows could gain credit
+indirectly, zero possible) is met with 1.  Points 2 and 3 of the note (formula pairs and visible words by direct
+link) are not done.

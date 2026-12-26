@@ -96,3 +96,21 @@ def test_the_sample_names_places_only_and_is_the_same_draw_for_the_same_seed():
     a, b = SC.draw(more, 3, 3404), SC.draw(list(reversed(more)), 3, 3404)
     assert a == b and [p[0] for p in a].count("same") == 3 and [p[0] for p in a].count("other") == 3 and SC.draw(more, 3, 1) != a
     assert len(SC.draw(pop, 30, 3404)) == 2
+
+
+def test_a_mark_on_one_row_is_not_credited_to_its_neighbour_through_a_joining_region():
+    # the second worker's note 63-links, layout E: a cancelled region names row 0, a plain one row 1, an empty one both
+    rows = dict(page="B001", image_size=[400, 300], geometry_sha256="g", layers=list(CR.LAYERS), lines=[
+        line(0, "alt", [W("alt", "M", struck=True)], layout=dict(roles=[], struck="all"), final=""),
+        line(1, "neu", [W("neu", "M", struck=True)], layout=dict(roles=[], struck="all"), final="")])
+    R = lambda n, rows_, role, text, conf="high": dict(id=n, rows=rows_, bbox=[0, 0, 50, 10], role=role, text=text, confidence=conf)
+    dip = dict(page="B001", stage="diplomatic", image_size=[400, 300], geometry_sha256="g", lines=[
+        R(1, [0], "cancel", "⟦alt⟧"), R(2, [1], "text", "neu"), R(3, [0, 1], "background", "")])
+    e = CR.page(rows, dip, M, [])["layout"]
+    assert (e["struck_all"], e["struck_all_cancelled_there"], e["struck_all_cancelled_there_direct"]) == (2, 2, 1)
+    assert e["rows_in_a_component_of_several_rows_and_regions"] == 2
+    dip["lines"] = dip["lines"][:2]                                    # without the joining region both counts say one
+    e = CR.page(rows, dip, M, [])["layout"]
+    assert (e["struck_all_cancelled_there"], e["struck_all_cancelled_there_direct"], e["rows_in_a_component_of_several_rows_and_regions"]) == (1, 1, 0)
+    r0, d0 = invented(); e = CR.page(r0, d0, M, [])["layout"]          # on the page of the other tests nothing moves
+    assert all(e[k] == e[k + "_direct"] for k in list(e) if k.endswith("_there"))
