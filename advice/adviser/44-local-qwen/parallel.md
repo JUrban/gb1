@@ -251,3 +251,10 @@ have no effect on the first-reading comparison.
 (cd "$D" && python -B -m unittest -q test_context_sources test_context_record)
 python -B "$D/context_sources.py" --root "$ROOT" --base "$BASE_REL" --ledger "$LEDGER"
 ```
+
+Another contextual reviewer supplied a third additional source link
+after saving the record. The separate note has SHA-256
+`2341b97667a56d8366143685293b6e5fb9ca168e2583abc3a2e283aa3984ce7f`.
+Include it in the source audit. The original parent, contextual record
+and receipt are unchanged. Further [image-only repeats](astra-repeat.md)
+have their own assignments and stay outside this comparison.

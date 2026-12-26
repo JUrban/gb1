@@ -130,3 +130,27 @@ file or model is involved.
 ```bash
 python -B -m unittest -q test_repeat_content test_astra_repeat test_paired_regions test_paired_content
 ```
+
+### Close and verify
+
+[Queue and receipt checks](repeat_gate.py) · [Evaluator](repeat_eval.py) · [Tests](test_repeat_gate.py)
+
+Require each session's saved pages to be a prefix of its scheduled
+queue. Reject missing receipts, unregistered outputs and changed
+assignments. The repeat comparison stays closed until all queues
+finish or the UTC deadline arrives. A partial set of the six double
+readings gets no audit score. An incomplete expansion group stops
+the expansion panel at the previous complete group.
+
+Replay the primary comparison and require identical contents to its
+separately saved result. Check all repeat receipts and inputs, including
+the pages outside the scored prefix. Compare only the explicitly
+matched pages. Check both receipt populations again before emitting
+counts. The tests include unfinished, missing and partial records,
+a complete schedule, separate denominators for both audit repetitions
+and an artificial page with a changed image size.
+
+```bash
+python -B -m unittest -q test_repeat_gate test_repeat_content test_astra_repeat test_notebook_gate
+python -B repeat_eval.py --root "$ROOT" --base "$BASE_REL" --ledger "$LEDGER" --original "$PRIMARY"
+```
