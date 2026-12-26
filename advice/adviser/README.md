@@ -85,7 +85,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [b7087895](https://github.com/JUrban/gb1/commit/b7087895).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [d278e9db](https://github.com/JUrban/gb1/commit/d278e9db).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+
+[A missing verb on 41](74-drafts/README.md) The cancelled draft on 38 suggests *bilden*, which the collator had reinstated. All 16 exact masked matches come from three pages. The strongest apparent live parallel on 61 reuses the same ink.
 
 [For Alice on H61](72-moves/README.md) A crossed-out draft settles where *zu* goes on 91. On 75 and 101 explicit word links recover the requested order where no global switch combination suffices. [Check for scrambled spans before moving them](72-moves/README.md#for-the-next-host-run).
 
