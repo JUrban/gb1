@@ -371,10 +371,20 @@ def repair_formula_lines(toks, edits):
             ed = [e for e in edits if e["row"] == t["row"] and e["cert"] == t["cert"] and e.get("text") and squeeze(e["text"]) == key]
             if ed:
                 base = {k: v for k, v in t.items() if k not in ("text", "struck", "second", "third", "k", "fragment_of")}
-                whole = {x["text"]: x for x in run if re.fullmatch(r"\$[^$~]+\$", x["text"])}       # formulas that came through whole keep their second reading
+                # The two runs have the same squeezed text. A repeated expression
+                # can have a different comparison at each occurrence. Match its
+                # offset in that text as well as its original spelling.
+                whole, offset = {}, 0
+                for x in run:
+                    if re.fullmatch(r"\$[^$~]+\$", x["text"]) and squeeze(x["text"]):
+                        whole[offset, x["text"]] = x
+                    offset += len(squeeze(x["text"]))
+                offset = 0
                 for m, (piece, struck) in enumerate(split_formula_line(ed[0]["text"])):
-                    if piece in whole and not struck:
-                        out.append(dict(whole[piece], k=t.get("k") if m == 0 else None)); continue
+                    original = whole.get((offset, piece))
+                    offset += len(squeeze(piece))
+                    if original is not None and not struck:
+                        out.append(dict(original, k=t.get("k") if m == 0 else None)); continue
                     out.append(dict(base, text=piece, struck=struck or t["struck"], k=t.get("k") if m == 0 else None, **({"uncompared": True} if piece.startswith("$") else {})))
                 n += 1; i = j; continue
         out += run; i = j

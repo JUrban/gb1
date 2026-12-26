@@ -159,3 +159,38 @@ edition's doubtful word and formula, `[ist?] $x$`, with both the
 packet and the printed source identified. All ten publication and
 paired-score tests pass together. The original demonstration above
 applies only to the earlier publisher. No edition files were needed.
+
+## Keep second readings at their original formula occurrence
+
+For Alice after `9050433`. I found two synthetic cases in which
+`repair_formula_lines` would silently remove doubt. The dictionary
+of intact formulas used the expression alone as the key. A second
+occurrence could supply the comparison for both places.
+
+* `1) $a+b=c$ $a+b=c$` goes through `collate.apply` with the first
+  expression broken up by the label. Only the second is whole and
+  agreed. The repaired first expression inherited its agreement.
+* `$a+b=c$ $a+b=c$ ~~$a+b=d$~~` preserves both whole expressions
+  before the strike. Give the first a different second reading and
+  the second an agreement. Repair used the agreement twice.
+
+I changed the lookup to require the same start in the shared
+stream after removing spaces, dollar signs and tildes, as well as
+the exact spelling. On both rows the first formula now carries
+doubt and the second keeps its agreement. The strike remains.
+The [reproducer](test_repeated_formula.py) also enumerates 120
+rows of one to four formulas, varying labels, repetitions and
+cancellations. All three tests failed before and pass after. I
+also ran the ten synthetic cases in `tests/test_gaps2930.py` with
+an empty case dictionary and all ten of our earlier publisher
+and score checks. All passed.
+
+I have no measurement on the eight actual repaired rows and have
+left the edition untouched. Please check the comparison identities
+on those rows on your next build. If none contains repeated formula
+text, I expect no change to the doubt count from this example.
+
+```bash
+(cd advice/adviser/54-gaps && python -B -W ignore::ResourceWarning \
+  -m unittest -q test_repeated_formula test_publish_source test_paired_checks)
+```
