@@ -1,0 +1,236 @@
+{
+  "receipts": {
+    "passage12-words": "bab853888bcaa305591f72d225064c5068505ee80672979791121dfd177eb076",
+    "q4-lookup-delayed": "564db7490e95559c7f6c1aefeb9d8865634e88de3ef710de69ded68fe369997a",
+    "q4-lookup-immediate": "b25e08e39c9fb0a1ae8fba38fd343c9c13587e63e968ecf95cbf6b9809beafe6"
+  },
+  "result": {
+    "delayed": {
+      "absent": {
+        "absent": 66,
+        "exact_gain": 2,
+        "exact_loss": 0,
+        "original_high": 12,
+        "original_low": 12,
+        "related_gain": 2,
+        "related_loss": 0,
+        "repeat_high": 11,
+        "repeat_low": 11,
+        "target_high": 10,
+        "target_low": 10
+      },
+      "changed": {
+        "metrics": {
+          "original": {
+            "added": 16,
+            "errors": 128,
+            "exact": 18,
+            "missing": 32,
+            "sub": 80
+          },
+          "repeat": {
+            "added": 18,
+            "errors": 139,
+            "exact": 21,
+            "missing": 34,
+            "sub": 87
+          },
+          "target": {
+            "added": 17,
+            "errors": 129,
+            "exact": 20,
+            "missing": 32,
+            "sub": 80
+          }
+        },
+        "pages": 11,
+        "rows": 81,
+        "words": 486
+      },
+      "overall": {
+        "metrics": {
+          "original": {
+            "added": 24,
+            "errors": 177,
+            "exact": 56,
+            "missing": 45,
+            "sub": 108
+          },
+          "repeat": {
+            "added": 26,
+            "errors": 188,
+            "exact": 59,
+            "missing": 47,
+            "sub": 115
+          },
+          "target": {
+            "added": 25,
+            "errors": 178,
+            "exact": 58,
+            "missing": 45,
+            "sub": 108
+          }
+        },
+        "pages": 12,
+        "rows": 146,
+        "words": 743
+      },
+      "repeat_vs_original": {
+        "better": 5,
+        "delta": 11,
+        "equal": 138,
+        "interval_pp": [
+          -0.852,
+          5.666
+        ],
+        "lost": 16,
+        "made_exact": 3,
+        "page_better": 2,
+        "page_worse": 1,
+        "saved": 5,
+        "spoiled_exact": 0,
+        "worse": 3
+      },
+      "requests": {
+        "repeat": {
+          "read": 46,
+          "shared": 27
+        },
+        "target": {
+          "read": 46,
+          "shared": 27
+        }
+      },
+      "revised": 46,
+      "target_vs_repeat": {
+        "better": 2,
+        "delta": -10,
+        "equal": 140,
+        "interval_pp": [
+          -5.548,
+          1.019
+        ],
+        "lost": 4,
+        "made_exact": 0,
+        "page_better": 1,
+        "page_worse": 3,
+        "saved": 14,
+        "spoiled_exact": 1,
+        "worse": 4
+      }
+    },
+    "immediate": {
+      "absent": {
+        "absent": 66,
+        "exact_gain": 2,
+        "exact_loss": 0,
+        "original_high": 18,
+        "original_low": 18,
+        "related_gain": 2,
+        "related_loss": 2,
+        "repeat_high": 14,
+        "repeat_low": 14,
+        "target_high": 14,
+        "target_low": 14
+      },
+      "changed": {
+        "metrics": {
+          "original": {
+            "added": 8,
+            "errors": 62,
+            "exact": 12,
+            "missing": 8,
+            "sub": 46
+          },
+          "repeat": {
+            "added": 8,
+            "errors": 65,
+            "exact": 11,
+            "missing": 8,
+            "sub": 49
+          },
+          "target": {
+            "added": 11,
+            "errors": 69,
+            "exact": 11,
+            "missing": 8,
+            "sub": 50
+          }
+        },
+        "pages": 9,
+        "rows": 43,
+        "words": 249
+      },
+      "overall": {
+        "metrics": {
+          "original": {
+            "added": 24,
+            "errors": 176,
+            "exact": 57,
+            "missing": 40,
+            "sub": 112
+          },
+          "repeat": {
+            "added": 24,
+            "errors": 179,
+            "exact": 56,
+            "missing": 40,
+            "sub": 115
+          },
+          "target": {
+            "added": 27,
+            "errors": 183,
+            "exact": 56,
+            "missing": 40,
+            "sub": 116
+          }
+        },
+        "pages": 12,
+        "rows": 146,
+        "words": 743
+      },
+      "repeat_vs_original": {
+        "better": 1,
+        "delta": 3,
+        "equal": 142,
+        "interval_pp": [
+          -0.291,
+          1.247
+        ],
+        "lost": 4,
+        "made_exact": 0,
+        "page_better": 1,
+        "page_worse": 2,
+        "saved": 1,
+        "spoiled_exact": 1,
+        "worse": 3
+      },
+      "requests": {
+        "repeat": {
+          "read": 27,
+          "shared": 46
+        },
+        "target": {
+          "read": 27,
+          "shared": 46
+        }
+      },
+      "revised": 27,
+      "target_vs_repeat": {
+        "delta": 4,
+        "equal": 143,
+        "interval_pp": [
+          0.0,
+          1.239
+        ],
+        "lost": 4,
+        "made_exact": 0,
+        "page_better": 0,
+        "page_worse": 3,
+        "saved": 0,
+        "spoiled_exact": 0,
+        "worse": 3
+      }
+    }
+  }
+}

@@ -53,3 +53,30 @@ python -B lookup_score.py "$ROOT" "$BASE/r56" "$BASE/provenance"
 With a simulated server and invented disputed wording on every
 fifth raw row, both versions changed 32 of 73 requests, shared
 41 and replayed all paired answers. This checks execution only.
+
+## Result on 26 December
+
+[Counts](lookup-counts.json) from two identical scores of
+`lookup12-words`. Only requests whose example grid changed were
+rerun. All 146 new calls completed. Overall scores use the same
+743 words in 146 rows as the passage comparison.
+
+| Draft | Changed queries / 73 | Scored rows / words there | Original errors | Repeat | Targeted |
+|---|---:|---:|---:|---:|---:|
+| Delayed first reading | 46 | 81 / 486 | 177 | 188 | 178 |
+| Immediate first reading | 27 | 43 / 249 | 176 | 179 | 183 |
+
+Delayed, targeted examples saved 14 edits and lost 4 against
+repeat, with only two rows better and four worse. The repeat
+itself had lost 16 and saved 5 against the original. Immediate,
+targeting lost four edits across three rows and saved none.
+Paired intervals for targeting against repeat in percentage
+points were −5.55 to +1.02 and 0 to +1.24 respectively.
+
+For the 66 missing word occurrences each arm gained exact
+gallery examples on two and lost none. Counting stem relatives,
+the changes were +2/−0 delayed and +2/−2 immediate. Actual
+lexical matches went from 12 to 11 to 10 delayed, 18 to 14 to
+14 immediate (original, repeat, targeted). The grid changes did
+little to fill the missing evidence, and variation on repeating
+the requests was large. Keep the matched repeat control.

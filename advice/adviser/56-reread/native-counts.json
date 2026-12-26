@@ -1,0 +1,401 @@
+{
+  "by_strip": {
+    "no_image": {
+      "guided_vs_native": {
+        "delta": 0,
+        "equal": 25,
+        "interval_pp": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "made_exact": 0,
+        "page_better": 0,
+        "page_worse": 0,
+        "saved": 0,
+        "spoiled_exact": 0
+      },
+      "native_vs_repeat": {
+        "delta": 0,
+        "equal": 25,
+        "interval_pp": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "made_exact": 0,
+        "page_better": 0,
+        "page_worse": 0,
+        "saved": 0,
+        "spoiled_exact": 0
+      },
+      "overall": {
+        "metrics": {
+          "guided": {
+            "added": 0,
+            "errors": 2,
+            "exact": 24,
+            "missing": 1,
+            "sub": 1
+          },
+          "native": {
+            "added": 0,
+            "errors": 2,
+            "exact": 24,
+            "missing": 1,
+            "sub": 1
+          },
+          "previous": {
+            "added": 0,
+            "errors": 2,
+            "exact": 24,
+            "missing": 1,
+            "sub": 1
+          },
+          "repeat": {
+            "added": 0,
+            "errors": 2,
+            "exact": 24,
+            "missing": 1,
+            "sub": 1
+          },
+          "strict": {
+            "added": 0,
+            "errors": 2,
+            "exact": 24,
+            "missing": 1,
+            "sub": 1
+          }
+        },
+        "pages": 10,
+        "rows": 25,
+        "words": 28
+      },
+      "repeat_vs_previous": {
+        "delta": 0,
+        "equal": 25,
+        "interval_pp": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "made_exact": 0,
+        "page_better": 0,
+        "page_worse": 0,
+        "saved": 0,
+        "spoiled_exact": 0
+      }
+    },
+    "reduced": {
+      "guided_vs_native": {
+        "better": 2,
+        "delta": 9,
+        "equal": 96,
+        "interval_pp": [
+          0.0,
+          2.96
+        ],
+        "lost": 11,
+        "made_exact": 1,
+        "page_better": 1,
+        "page_worse": 5,
+        "saved": 2,
+        "spoiled_exact": 1,
+        "worse": 5
+      },
+      "native_vs_repeat": {
+        "better": 3,
+        "delta": -3,
+        "equal": 98,
+        "interval_pp": [
+          -1.587,
+          0.413
+        ],
+        "lost": 2,
+        "made_exact": 0,
+        "page_better": 3,
+        "page_worse": 2,
+        "saved": 5,
+        "spoiled_exact": 2,
+        "worse": 2
+      },
+      "overall": {
+        "metrics": {
+          "guided": {
+            "added": 23,
+            "errors": 176,
+            "exact": 22,
+            "missing": 35,
+            "sub": 118
+          },
+          "native": {
+            "added": 22,
+            "errors": 167,
+            "exact": 22,
+            "missing": 38,
+            "sub": 107
+          },
+          "previous": {
+            "added": 26,
+            "errors": 169,
+            "exact": 24,
+            "missing": 38,
+            "sub": 105
+          },
+          "repeat": {
+            "added": 25,
+            "errors": 170,
+            "exact": 24,
+            "missing": 38,
+            "sub": 107
+          },
+          "strict": {
+            "added": 25,
+            "errors": 172,
+            "exact": 22,
+            "missing": 39,
+            "sub": 108
+          }
+        },
+        "pages": 12,
+        "rows": 103,
+        "words": 663
+      },
+      "repeat_vs_previous": {
+        "better": 2,
+        "delta": 1,
+        "equal": 98,
+        "interval_pp": [
+          -0.388,
+          0.59
+        ],
+        "lost": 3,
+        "made_exact": 1,
+        "page_better": 1,
+        "page_worse": 2,
+        "saved": 2,
+        "spoiled_exact": 1,
+        "worse": 3
+      }
+    },
+    "unreduced": {
+      "guided_vs_native": {
+        "delta": 1,
+        "equal": 17,
+        "interval_pp": [
+          0.0,
+          5.128
+        ],
+        "lost": 1,
+        "made_exact": 0,
+        "page_better": 0,
+        "page_worse": 1,
+        "saved": 0,
+        "spoiled_exact": 1,
+        "worse": 1
+      },
+      "native_vs_repeat": {
+        "better": 1,
+        "delta": -1,
+        "equal": 17,
+        "interval_pp": [
+          -5.128,
+          0.0
+        ],
+        "lost": 0,
+        "made_exact": 1,
+        "page_better": 1,
+        "page_worse": 0,
+        "saved": 1,
+        "spoiled_exact": 0
+      },
+      "overall": {
+        "metrics": {
+          "guided": {
+            "added": 3,
+            "errors": 16,
+            "exact": 7,
+            "missing": 6,
+            "sub": 7
+          },
+          "native": {
+            "added": 3,
+            "errors": 15,
+            "exact": 8,
+            "missing": 6,
+            "sub": 6
+          },
+          "previous": {
+            "added": 3,
+            "errors": 15,
+            "exact": 8,
+            "missing": 6,
+            "sub": 6
+          },
+          "repeat": {
+            "added": 3,
+            "errors": 16,
+            "exact": 7,
+            "missing": 5,
+            "sub": 8
+          },
+          "strict": {
+            "added": 3,
+            "errors": 16,
+            "exact": 7,
+            "missing": 6,
+            "sub": 7
+          }
+        },
+        "pages": 7,
+        "rows": 18,
+        "words": 52
+      },
+      "repeat_vs_previous": {
+        "delta": 1,
+        "equal": 17,
+        "interval_pp": [
+          0.0,
+          5.128
+        ],
+        "lost": 1,
+        "made_exact": 0,
+        "page_better": 0,
+        "page_worse": 1,
+        "saved": 0,
+        "spoiled_exact": 1,
+        "worse": 1
+      }
+    }
+  },
+  "guided_vs_native": {
+    "better": 2,
+    "delta": 10,
+    "equal": 138,
+    "interval_pp": [
+      0.289,
+      2.684
+    ],
+    "lost": 12,
+    "made_exact": 1,
+    "page_better": 0,
+    "page_worse": 5,
+    "saved": 2,
+    "spoiled_exact": 2,
+    "worse": 6
+  },
+  "lexical": {
+    "absent": 66,
+    "guided_high": 4,
+    "guided_low": 4,
+    "lexical": 615,
+    "native_high": 5,
+    "native_low": 5,
+    "previous_high": 4,
+    "previous_low": 4,
+    "repeat_high": 5,
+    "repeat_low": 5,
+    "strict_high": 2,
+    "strict_low": 2
+  },
+  "native_vs_repeat": {
+    "better": 4,
+    "delta": -4,
+    "equal": 140,
+    "interval_pp": [
+      -1.541,
+      0.267
+    ],
+    "lost": 2,
+    "made_exact": 1,
+    "page_better": 4,
+    "page_worse": 2,
+    "saved": 6,
+    "spoiled_exact": 2,
+    "worse": 2
+  },
+  "overall": {
+    "metrics": {
+      "guided": {
+        "added": 26,
+        "errors": 194,
+        "exact": 53,
+        "missing": 42,
+        "sub": 126
+      },
+      "native": {
+        "added": 25,
+        "errors": 184,
+        "exact": 54,
+        "missing": 45,
+        "sub": 114
+      },
+      "previous": {
+        "added": 29,
+        "errors": 186,
+        "exact": 56,
+        "missing": 45,
+        "sub": 112
+      },
+      "repeat": {
+        "added": 28,
+        "errors": 188,
+        "exact": 55,
+        "missing": 44,
+        "sub": 116
+      },
+      "strict": {
+        "added": 28,
+        "errors": 190,
+        "exact": 53,
+        "missing": 46,
+        "sub": 116
+      }
+    },
+    "pages": 12,
+    "rows": 146,
+    "words": 743
+  },
+  "receipts": {
+    "astra-r56-look": "2fd2ff6f81da0734ed0b2bd81c8bba371a51ee850632eb2c3babed47021d0ad6",
+    "astra-r56-text": "b78af5b174d9aaa4fb6f9244599442e20813335f5e55089004ddfe7dd2a146a5",
+    "native12-inputs": "e0d6e1eb8930dbdecdcf9c325fe5b356144f2c1f5d134f3eb874e01d6610f629",
+    "paired12-words": "10b7ec6c0e965c8e56c317a52af0be686e734748da2a2bbfea01f9a165204dca",
+    "proof-astra-predict": "307baa86825a1ef8d9150ebef52ba0143f3482d423792becc04540ee90296244",
+    "proof-astra-return": "3de664441fae6fbe9af6d3729513e5c24854d640ef80cba9b8a813bb2faf5cad",
+    "proof-q4-predict": "4c68aac01b5d0b5b67a739b0372245fbeb6933a0d43dda23e0d7cda0c5e8ca03",
+    "proof-q4-return": "e91fc3ac82c3c7368e88323bd58c1c3d9d8d44ee340767ef6bd35eae48001bef",
+    "q4-native12-guided": "ec2a45f92f7262bf1d4f3f23fbf501b617f8a50f8090299dcfb41e9b2c24be3c",
+    "q4-native12-native": "31c9110a8c6224692ba288da2a891f5ee79f4685be47e22aeafa7da75e333ab5",
+    "q4-native12-repeat": "45ca8915780017b75d8aecd2d9a1f9e643f18c9b6fc3cbdae6a3e4d5f701d7da",
+    "q4-r56-pilot-look": "ef2eacb8634b33cf0a6ca21c165724396d63df9a7489ce6d560f233da137492a",
+    "q4-r56-pilot-text": "4af85b154ce40464ab4909b982756ae99380fde0103d4d235488825e31d74f21"
+  },
+  "repeat_vs_previous": {
+    "better": 2,
+    "delta": 2,
+    "equal": 140,
+    "interval_pp": [
+      -0.316,
+      0.844
+    ],
+    "lost": 4,
+    "made_exact": 1,
+    "page_better": 1,
+    "page_worse": 2,
+    "saved": 2,
+    "spoiled_exact": 2,
+    "worse": 4
+  },
+  "requests": {
+    "guided": {
+      "read": 73
+    },
+    "native": {
+      "read": 73
+    },
+    "repeat": {
+      "read": 73
+    }
+  }
+}

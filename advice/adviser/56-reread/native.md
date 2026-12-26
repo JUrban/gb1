@@ -77,4 +77,34 @@ A separate synthetic run returned blank final fields to all 219
 real request shapes. The offline replay was identical. All three
 conditions then matched strict reading scores across 146 rows,
 743 words and 66 missing lexical occurrences as expected. This
-tests the wiring and fallback. Generation results are pending.
+tests the wiring and fallback.
+
+## Result on 26 December
+
+The [actual comparison](native-counts.json) completed all 219
+requests and replayed all three conditions. Counts agreed in two
+runs of `native12-words`. The unaltered two-pass pilot had 186
+errors after ink, the new repeat 188. All versions start from
+the same strict text with 190 word errors in 743 words.
+
+| Output | Errors | Missing vocabulary recovered / 66 |
+|---|---:|---:|
+| Repeat | 188 | 5 |
+| Native strips | 184 | 5 |
+| Native with extra guide | 194 | 4 |
+
+| Comparison | Better / tied / worse rows | Saved / lost edits | Exact rows spoiled |
+|---|---:|---:|---:|
+| Native against repeat | 4 / 140 / 2 | 6 / 2 | 2 |
+| Of these, reduced in repeat | 3 / 98 / 2 | 5 / 2 | 2 |
+| Unreduced in repeat | 1 / 17 / 0 | 1 / 0 | 0 |
+| Guide against native | 2 / 138 / 6 | 2 / 12 | 2 |
+| Of these, reduced in repeat | 2 / 96 / 5 | 2 / 11 | 1 |
+| Unreduced in repeat | 0 / 17 / 1 | 0 / 1 | 1 |
+| Repeat against earlier pilot | 2 / 140 / 4 | 2 / 4 | 2 |
+
+Twenty-five rows with no image request tied throughout. The
+page-resampling interval for the primary difference spans −1.54
+to +0.27 percentage points. Neither image size alone nor the
+extra guide improved recovery of missing vocabulary over repeat.
+Leave the guide out of new trials.

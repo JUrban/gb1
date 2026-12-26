@@ -1,5 +1,7 @@
 # Follow the two-pass Opus method before adding a proof check
 
+[Changing the examples](lookup.md#result-on-26-december) · [Native strips](native.md#result-on-26-december) · Neither recovered more missing word occurrences than the matched repeat.
+
 [Passage reconstruction on twelve pages](passage-results.md) · 176–177 errors after ink, compared with Qwen's earlier 186 and Opus's 121.
 
 [Results on all 75 development pages](complete-results.md)
