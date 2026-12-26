@@ -16397,3 +16397,22 @@ referees each, one of each model, brief `config/scholar_referee_argue.md`, two a
 referee: it said "seven columns" and listed eight; corrected in `config/` for later builds (the folders already
 built keep the old wording; the prompt names eight).  `refscore` now counts the two columns particular to an
 argued matter (is each step where the reader says; is the reader's verdict the right word); test added.
+
+## The count promised in the answer to note 74: missing words beside a struck outline (26 Dec 2026, 20:56 UTC)
+
+Made without a reader, from the collators' packets of 1927 (`rows.tsv` and `edits.tsv` in the 113 packets;
+counts only, no row printed): rows where an editor objected "a word is missing", and whether an outline flagged
+as struck stands on that row or a neighbouring one.
+
+* rows with the objection: 147; at 30 of them a collator inserted a word (certainty 60 or more);
+* with a struck-flagged outline on the row or beside it: 39;
+* of these, a collator declared a struck outline live at 14, and inserted a word at 7;
+* neither at 18, on 14 pages; at 9 of the 18 a collator's note at the row or a neighbour speaks of the struck
+  outline (so it was looked at), at 9 it does not.
+
+So the case of p. 41 is not alone in kind: at 14 of 39 such rows the missing word was an outline wrongly flagged
+as struck, and the collators found it.  What is left for the adviser's "next check" is nine rows where a word is
+said to be missing, a struck-flagged outline stands by, and no collator's note mentions it.  Nine places are a
+small reader job of the kind of H61 (two readers, known places for qualification from the 25 `valid` and the
+`struck` lines); the question would be the adviser's first one only: does the outline survive the cancelling
+stroke.  Not registered yet: the hard matters of the other two manuscripts come first under the two-reader limit.
