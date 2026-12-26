@@ -1394,7 +1394,97 @@ def main():
     p.add_argument("--run", default=os.path.join(HERE, "data/ms1927/LAY")); p.add_argument("--map", default=os.path.join(HERE, "annotations/ms1927/mapping.json")); p.add_argument("--min", type=int, default=60); p.add_argument("--each", action="store_true")
     p.add_argument("--quiet", action="store_true"); p.add_argument("--tag", default="dev"); p.set_defaults(f=cmd_score1927)
     p = sub.add_parser("scorefolds"); p.add_argument("out"); p.add_argument("--min", type=int, default=60); p.add_argument("--each", action="store_true"); p.set_defaults(f=cmd_scorefolds)
+    p = sub.add_parser("ledgerscore"); p.add_argument("out"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_ledgerscore)
     a = ap.parse_args(); a.f(a)
+
+
+def read_ledger(rd):
+    """ledger.tsv of a ledger reader -> [{id, page, place, kind, asserts, claim, result, repair, ink, status, earlier, note}]."""
+    out = []; p = f"{rd}/ledger.tsv"
+    if not os.path.exists(p):
+        return out
+    names = ("id", "page", "place", "kind", "asserts", "claim", "result", "repair", "ink", "status", "earlier", "note")
+    for ln in open(p, encoding="utf-8", errors="replace"):
+        c = [x.strip() for x in ln.rstrip("\n").split("\t")]
+        if len(c) < 7 or not re.fullmatch(r"L\d+[a-z]?", c[0]):
+            continue
+        d = dict(zip(names, c + ["-"] * (len(names) - len(c)))); r = d["result"].upper()
+        d["result"] = "PASS" if r.startswith("PASS") else "FAIL" if r.startswith("FAIL") else "not checkable"
+        e = d["earlier"].lower(); d["earlier"] = next((x for x in ("required", "allowed", "contradicted") if e.startswith(x)), "-")
+        st = d["status"].lower()
+        d["status"] = next((x for x in ("holds as read", "holds with a change", "fails on the paper", "open", "not checkable") if st.startswith(x)), "other")
+        out.append(d)
+    return out
+
+
+def cmd_ledgerscore(a):
+    """The computed ledgers of OUT: sizes, what became of the FAILs, the earlier readers' formula decisions, the
+    readers' changes, the planted errors (OUT/plants), and with --rerun whether checks/run_all.py prints the ledger's
+    results again."""
+    import subprocess
+    from formulas import fnorm
+    T = collections.Counter(); P = collections.Counter(); plants = []; odd = []
+    for u, rd in units(a.out):
+        r = u["reader"]; L = read_ledger(rd); T["units"] += 1; T["units with a ledger"] += bool(L); T["units done"] += os.path.exists(f"{rd}/done.txt")
+        T["units with proofs.md"] += os.path.exists(f"{rd}/proofs.md")
+        for d in L:
+            T["claims"] += 1; T[f"result: {d['result']}"] += 1; T[f"kind: {d['kind'].lower()[:12]}"] += 1
+            if d["result"] == "FAIL":
+                T[f"FAIL, status: {d['status']}"] += 1
+            if d["earlier"] != "-":
+                src = "asked" if d["note"].lower().startswith("asked") else "first" if d["note"].lower().startswith("first") else "unmarked"
+                T[f"earlier decision ({src}): {d['earlier']}"] += 1
+        if a.rerun and os.path.exists(f"{rd}/checks/run_all.py"):
+            try:
+                o = subprocess.run([sys.executable, "-I", "-B", "checks/run_all.py"], cwd=rd, capture_output=True, text=True, timeout=180).stdout
+            except Exception as e:
+                o = ""; T["rerun: did not finish"] += 1
+            got = {}
+            for ln in o.split("\n"):
+                c = [x.strip() for x in ln.split("\t")]
+                if len(c) >= 2 and re.fullmatch(r"L\d+[a-z]?", c[0]):
+                    got[c[0]] = "PASS" if c[1].upper().startswith("PASS") else "FAIL" if c[1].upper().startswith("FAIL") else "other"
+            for d in L:
+                if d["result"] in ("PASS", "FAIL"):
+                    T["rerun: " + ("the same result" if got.get(d["id"]) == d["result"] else "no such line printed" if d["id"] not in got else "another result")] += 1
+                    if d["id"] in got and got[d["id"]] != d["result"]:
+                        odd.append(f"{r} {d['id']}: ledger {d['result']}, rerun {got[d['id']]}")
+        ch = {}
+        for pg in u["pages"]:
+            base = json.load(open(f"{a.out}/base/{pg['name']}.json", encoding="utf-8")); ids = json.load(open(f"{a.out}/ids/{pg['name']}.json"))
+            for c in read_changes(f"{rd}/{pg['pid']}"):
+                ch.setdefault((pg["name"], c["id"]), []).append(c)
+                if c["verdict"] != "keep":
+                    j = ids.get(c["id"]); lay = (base[j].get("layer") or "-") if j is not None else "-"
+                    T[f"changes.tsv: {c['verdict']}, {'formula' if '$' in c['new'] else 'word'}, row type {lay}"] += 1
+        pf = f"{a.out}/plants/{r}.json"
+        for x in (json.load(open(pf)) if os.path.exists(pf) else []):
+            lines = ch.get((x["page"], x["token"]), []); want = fnorm(x["original"].strip().strip(".,;:").strip("$"))
+            def first(c):
+                return fnorm(c["new"].split(" | ")[0].strip().strip(".,;:").strip("$"))
+            row = re.match(r"r\d+", x["token"]).group(0)
+            inled = [d for d in L if row in d["place"] and re.sub(r"\D", "", d["page"]).lstrip("0") == re.sub(r"\D", "", x["page"]).lstrip("0")]
+            if any(c["verdict"] in ("change", "doubt") and first(c) == want for c in lines):
+                res = "restored"
+            elif any(c["verdict"] != "keep" for c in lines):
+                res = "flagged, not restored"
+            elif any(d["result"] == "FAIL" for d in inled):
+                res = "failed in the ledger, no change entered"
+            elif inled:
+                res = "in the ledger, passed or not checkable"
+            else:
+                res = "not in the ledger"
+            x = dict(x, reader=r, result=res); plants.append(x)
+            P["plants"] += 1; P[res] += 1; P[f"{res} | kind {x['kind']}"] += 1; P[f"{res} | row type {x['layer']}"] += 1
+            if not x["whole"]:
+                P[f"{res} | whole.md shows the original"] += 1
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    for k in sorted(P):
+        print(f"{k}: {P[k]}")
+    for x in odd[:20]:
+        print("  ", x)
+    json.dump(dict(counts=dict(T), plants=dict(P), each=plants, odd=odd), open(f"{a.out}/ledgerscore.json", "w"), indent=1, ensure_ascii=False)
 
 
 if __name__ == "__main__":
