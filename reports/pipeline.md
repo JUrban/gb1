@@ -112,6 +112,17 @@ word contains the other, 42 words only the reading has, 26 only the draft.  The 
 reading passes with two other models on twelve pages (743 words): 121 errors for this chain, 148 and 186 for
 theirs, and a short check of the proof moved each by one (`advice/adviser/56-reread/pilot-results.md`).
 
+Three more things were counted on the CPU the same day, without a reader (H31 to H33), and none became a step.
+The recogniser's own frames, scored for every lexicon word at the finished reading's word limits
+(`scripts/frames_second_word.py`): at a wrong word the transcription's word is among the ten best at 24 of 83
+places and its other form among the five best at 44 of 53, but as a judge of endings the frames mend 1 and break
+17, because at one right word in five they prefer another word.  The kind of a word (had the reader a labelled
+outline of it?) as a second attribute of its probability on the notebook (`scripts/ms1927/word_kind.py`): it
+sorts the errors on the development blocks (class M: known 88.7 %, new 74.8 % right) and not on the held-back
+ones (84.9 and 83.5 %), so the notebook keeps the probabilities it has.  Joining two neighbouring words into a
+compound by a word list or by the manuscript's own use (`scripts/join_compounds.py`): 2 mended, 9 broken by the
+list on the three sets together.
+
 **The probability of a word, and the doubt mark** (`scripts/newwords.py`, `reports/newwords.md`; 26 Dec 2026; no reader).
 Each word of the final reading has a probability from a table fitted on held-out folds: by where the word comes
 from and what the image reader did with it, and, since 26 Dec, by whether its spelling occurs in the transcription

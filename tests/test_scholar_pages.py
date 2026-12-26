@@ -63,3 +63,13 @@ def test_a_run_of_words_only_the_reading_has_is_not_scored():
     ok = WK.scored("a b c d".split(), "x a b q c m n o d y".split())
     assert ok == {1: True, 2: True, 3: False, 4: True, 8: True}          # q is charged; m n o is text the draft does not have; x and y lie outside
     assert WK.scored("a b".split(), "c d".split()) == {}
+
+
+def test_two_words_are_joined_by_the_manuscripts_own_use_and_never_across_a_stop():
+    import join_compounds as JC
+    JC._F.update({"takt": 500, "gefühl": 90000, "taktgefühl": 400, "wieder": 800000, "holen": 90000, "wiederholen": 9000, "viel": 900000, "mehr": 900000, "vielmehr": 9000})
+    assert JC.by_rule("takt", "gefühl,", None, None) == "A" and JC.by_rule("viel", "mehr", None, None) == "" and JC.by_rule("takt,", "gefühl", None, None) == ""
+    V1, V2 = JC.own([["das", "schnittaxiom", "gilt"], ["schnittaxiom", "und"], ["ein", "schnitt", "axiom"]])
+    assert JC.by_rule("schnitt", "axiom", V1, V2) == "B" and JC.by_rule("ein", "schnitt", V1, V2) == ""
+    row = ["ein", "schnitt", "axiom", "ist"]; assert JC.joins(row, V1, V2) == [(1, "B")] and JC.joined(row, [1]) == ["ein", "schnittaxiom", "ist"]
+    assert JC.dist("a b c".split(), "a c".split()) == 1

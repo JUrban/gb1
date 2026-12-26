@@ -12503,3 +12503,24 @@ wiederholen at about 1 in 4.
 *Rule.*  A rule (A, B or both together) becomes a step of the editions if on every one of the three sets where
 it joins three or more places it mends at least three for one broken, and in all at least 8.  Then every join
 is recorded in the page's apparatus with the two words as read.  Otherwise no step; the count is reported.
+
+## H33 result: both joining rules break more than they mend; no step (26 Dec 2026, 06:08)
+
+`scripts/join_compounds.py score` (CPU; rules and numbers as registered and pushed in 2bd09c7 before the count):
+
+| | joined by A | mended / broken | joined by B | mended / broken | differences, before → A or B |
+|---|---|---|---|---|---|
+| 1929/30, folds 0 to 2 | 4 | 0 / 4 | 3 | 0 / 3 | 320 → 328 |
+| notebook, development blocks | 1 | 0 / 1 | 1 | 1 / 0 | 264 → 264 |
+| notebook, held-back blocks (sums) | 11 | 2 / 5 | 2 | 0 / 2 | 276 → 285 |
+
+*Against the registration.*  Rule A finds 3 to 5 of the 7 development places: **none**.  Wrong joins at about 1
+in 4: far more.  The bar (three mended for one broken on every set with three or more joins, 8 in all) is missed
+on every set.  **No step.**
+
+*Why, on the pages I may read.*  What the rules join is two small words that happen to spell a third (ein satz,
+bei den, wie der), which a word list cannot tell from a compound, and a verb the draft writes apart (aufrecht
+erhalten).  The compounds I wanted are not neighbours in one row with nothing between them: only grössen reihe
+was, and rule B mended it.  A rule that also shut out the small words would be fitted to what I have just seen,
+and its yield on these pages would be one or two places.  The division of compounds stays a class of difference
+that is named in the report and not acted on.
