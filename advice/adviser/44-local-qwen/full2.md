@@ -90,3 +90,10 @@ use elapsed nanoseconds before rounding.
 python -B "$D/full2_eval.py" --packet "$PACKET" --accelerated "$ACCELERATED" \
     --comparator "$FULL" --data "$DATA" > "$FULL/counts.json"
 ```
+
+## Decision
+
+The [serving check](forward2-gpu.md#result-on-26-december) produced
+317 identical texts. It needed 318. Both the reader and evaluation
+jobs exited with a recorded skip. No full GPU answers were requested
+on this panel. The separate fold 1 test continued as planned.

@@ -1,0 +1,77 @@
+{
+  "pages": 25,
+  "scored": 189,
+  "tokens": 1093,
+  "first": 321,
+  "cpu": 299,
+  "gpu": 297,
+  "all_targets": {
+    "targets": 334,
+    "same": 317,
+    "cpu_only": 9,
+    "gpu_only": 6,
+    "different_switches": 2
+  },
+  "scored_targets": {
+    "targets": 162,
+    "same": 153,
+    "cpu_only": 4,
+    "gpu_only": 3,
+    "different_switches": 2
+  },
+  "gpu_over_cpu": {
+    "saved": 2,
+    "helped": 4,
+    "harmed": 3,
+    "ties": 182,
+    "gross_saved": 5,
+    "gross_cost": 3,
+    "better_pages": 3,
+    "worse_pages": 1,
+    "tied_pages": 20,
+    "unscored_pages": 1,
+    "empty_resamples": 0,
+    "saved_points": 0.183,
+    "ci95": [
+      -0.1773,
+      0.5274
+    ]
+  },
+  "gpu_over_first": {
+    "saved": 24,
+    "helped": 26,
+    "harmed": 4,
+    "ties": 159,
+    "gross_saved": 29,
+    "gross_cost": 5,
+    "better_pages": 12,
+    "worse_pages": 1,
+    "tied_pages": 11,
+    "unscored_pages": 1,
+    "empty_resamples": 0,
+    "saved_points": 2.1958,
+    "ci95": [
+      1.2325,
+      3.1532
+    ]
+  },
+  "cpu_usage": {
+    "failed": 0,
+    "requests": 25,
+    "retries": 0,
+    "prompt": 80953,
+    "generated": 2563
+  },
+  "gpu_usage": {
+    "failed": 0,
+    "requests": 25,
+    "retries": 0,
+    "prompt": 80953,
+    "generated": 2119
+  },
+  "cpu_seconds": 2088.4,
+  "gpu_seconds": 57.404899,
+  "resumed": false,
+  "speed_ratio": 36.3802,
+  "qualified": false
+}

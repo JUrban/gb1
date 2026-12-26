@@ -87,3 +87,38 @@ the same initial string. A positive paired saving favours the GPU.
 python -B "$D/forward2_gpu_eval.py" --packet "$PACKET" --original "$CPU" \
     --accelerated "$GPU" --data "$DATA" >"$GPU/counts.json"
 ```
+
+## Result on 26 December
+
+[Paired counts](forward2-gpu-counts.json) · [Conditional follow-up](full2.md)
+
+**Missed by one matching selection.** The short GPU reader returned
+identical text on 317 of 334 targets (94.91%). The 95% threshold
+requires 318. Of the 17 differences, nine switched away from the
+optical first reading on CPU only, six on GPU only, and two switched
+to different alternatives on both. Among 162 scored targets, 153
+matched, with four, three and two differences respectively.
+
+| Loop | Time in seconds | Prompt tokens | Generated tokens | Word errors |
+|---|---:|---:|---:|---:|
+| Optical first | | | | 321 |
+| CPU sequential | 2,088.4 | 80,953 | 2,563 | 299 |
+| R9700 two slots | 57.405 | 80,953 | 2,119 | 297 |
+
+The R9700 configuration processed these 25 pages 36.38 times as fast.
+All calls succeeded without retries or fallbacks. Over 189 scored
+rows with 1,093 reference words, GPU saved five errors and introduced
+three against CPU. GPU improved three pages, worsened one, and tied
+20, with one page unscored. The paired change in word error percentage
+points saved was 0.183 (page resampling interval −0.177 to 0.527).
+Against optical first, GPU saved 29 and introduced five, improving
+12 pages and worsening one. The saving was 2.196 points (1.233 to
+3.153). No hardware-specific accuracy advantage follows from this.
+Concurrency, library backends and cache state changed together.
+
+Both evaluations agreed byte for byte. A separate recount using
+the saved selections and a second edit-distance implementation
+matched all three error totals and both agreement counts. The GPU
+is a useful fast reader. Preserve its separate runtime identity
+and avoid substituting it for an earlier CPU pass in a reproduction.
+The extra full run on these pages was skipped.
