@@ -123,7 +123,10 @@ the two words is right and that its rates at the planted places hold at real dif
 this reading's word the right one at about 87 % of the decided places (79 to 100 %).  On 26 December the
 same test on the 1929/30 pages was repeated by a reader of another make: it also preferred the machine reading,
 but 14 points less often than these judges (64 % against 78 % of decisions over 130 places), so the 76 of 89 is one make's
-observed preference, and the 87 % follows from it only under the assumptions named.
+observed preference, and the 87 % follows from it only under the assumptions named.  On the 1929/30 pages the two
+makes never disagreed where both were sure, and they parted only in uncertain decisions; read the same way, the
+firm part here is the 38 places where the judge was sure (certainty 90 or over, where it had 41 of 41 planted
+places and 12 of 13 controls of this notebook right): this reading's word 35 times, the draft's 3 times.
 Its controls of a harder kind (the true word against the recogniser's own first word) were at 82 %, under
 the bar set beforehand, and both figures are given in `reports/ms1927.md` (section 2h, H19).  The judge
 is of the same make as this reading's own image stage, so a mistake tied to one outline could be shared;

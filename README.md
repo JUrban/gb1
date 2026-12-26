@@ -132,7 +132,9 @@ Working notes with every experiment, dead end and decision are in
   error under those assumptions).  Endings and missing words are outside this test.  That figure rests on
   judges of one make: on the 1929/30 pages a reader of another make chose the chain's word 14 points less
   often than they did (64 % against 78 %), so the 76 of 89 is one make's observed preference and not a measure of
-  what is right.
+  what is right.  Its firm part, read as on 1929/30: where that judge was sure (certainty 90 or over, where
+  it had 41 of 41 planted places and 12 of 13 controls of this notebook right) it chose the chain's word 35
+  times and the draft's 3 times.
 * **The 1934 manuscript, which nobody has transcribed** (`photos/PB-Lect34LogKalk`; 25 Dec 2026;
   `reports/ms1934_freeze.md`, `annotations/ms1934/`).  The same chain, frozen beforehand (gb1 chain v2,
   `config/chain.json`), on all 63 page images: 61 pages through every stage, 58 with a second reading
