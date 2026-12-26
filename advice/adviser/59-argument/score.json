@@ -1,0 +1,434 @@
+{
+  "base": 101,
+  "pages": {
+    "2": {
+      "base": 20,
+      "joint_costs": {
+        "after": [
+          21,
+          19,
+          21
+        ],
+        "after_without_cantor": [
+          20,
+          20,
+          20
+        ],
+        "first": [
+          23,
+          20,
+          24
+        ],
+        "gap_first": [
+          20,
+          20,
+          20
+        ],
+        "visible_first": [
+          23,
+          20,
+          24
+        ]
+      },
+      "ref_words": 198,
+      "rendered_words": 218,
+      "sites": {
+        "cantor": {
+          "each": [
+            -1
+          ],
+          "first_by_offset": [
+            1,
+            -1,
+            1
+          ]
+        },
+        "case": {
+          "each": [
+            1,
+            1,
+            1
+          ],
+          "first_by_offset": [
+            0,
+            1,
+            1
+          ]
+        },
+        "case-pair": {
+          "each": [
+            1,
+            1,
+            1
+          ],
+          "first_by_offset": [
+            1,
+            1,
+            2
+          ]
+        },
+        "order": {
+          "each": [
+            -2,
+            -1,
+            -1
+          ],
+          "first_by_offset": [
+            0,
+            -2,
+            0
+          ]
+        },
+        "plural": {
+          "each": [
+            1,
+            1
+          ],
+          "first_by_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        "tense": {
+          "each": [
+            -1,
+            0
+          ],
+          "first_by_offset": [
+            1,
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "3": {
+      "base": 25,
+      "joint_costs": {
+        "after": [
+          27,
+          23,
+          27
+        ],
+        "after_without_cantor": [
+          27,
+          23,
+          27
+        ],
+        "first": [
+          29,
+          23,
+          30
+        ],
+        "gap_first": [
+          28,
+          23,
+          28
+        ],
+        "visible_first": [
+          26,
+          25,
+          27
+        ]
+      },
+      "ref_words": 236,
+      "rendered_words": 231,
+      "sites": {
+        "agreement": {
+          "each": [
+            0,
+            0,
+            0
+          ],
+          "first_by_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        "excluded": {
+          "each": [
+            0,
+            -1,
+            0
+          ],
+          "first_by_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        "full": {
+          "each": [
+            0,
+            0,
+            0
+          ],
+          "first_by_offset": [
+            0,
+            0,
+            1
+          ]
+        },
+        "point1": {
+          "each": [
+            -1,
+            0,
+            0
+          ],
+          "first_by_offset": [
+            1,
+            -1,
+            1
+          ]
+        },
+        "point2": {
+          "each": [
+            -1,
+            0,
+            0
+          ],
+          "first_by_offset": [
+            1,
+            -1,
+            1
+          ]
+        }
+      }
+    },
+    "8": {
+      "base": 24,
+      "joint_costs": {
+        "after": [
+          24,
+          24,
+          24
+        ],
+        "after_without_cantor": [
+          24,
+          24,
+          24
+        ],
+        "first": [
+          28,
+          24,
+          25
+        ],
+        "gap_first": [
+          24,
+          24,
+          24
+        ],
+        "visible_first": [
+          28,
+          24,
+          25
+        ]
+      },
+      "ref_words": 156,
+      "rendered_words": 164,
+      "sites": {
+        "axioms": {
+          "each": [
+            0,
+            0,
+            0
+          ],
+          "first_by_offset": [
+            1,
+            0,
+            0
+          ]
+        },
+        "infinite": {
+          "each": [
+            1,
+            3,
+            0
+          ],
+          "first_by_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        "last": {
+          "each": [
+            -1,
+            -1,
+            0
+          ],
+          "first_by_offset": [
+            1,
+            -1,
+            0
+          ]
+        },
+        "purpose": {
+          "each": [
+            0,
+            1,
+            0
+          ],
+          "first_by_offset": [
+            1,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "9": {
+      "base": 32,
+      "joint_costs": {
+        "after": [
+          32,
+          30,
+          32
+        ],
+        "after_without_cantor": [
+          32,
+          30,
+          32
+        ],
+        "first": [
+          34,
+          26,
+          35
+        ],
+        "gap_first": [
+          33,
+          31,
+          34
+        ],
+        "visible_first": [
+          33,
+          27,
+          33
+        ]
+      },
+      "ref_words": 293,
+      "rendered_words": 293,
+      "sites": {
+        "cut": {
+          "each": [
+            -2,
+            0
+          ],
+          "first_by_offset": [
+            0,
+            -2,
+            0
+          ]
+        },
+        "distinct": {
+          "each": [
+            1,
+            1
+          ],
+          "first_by_offset": [
+            1,
+            1,
+            1
+          ]
+        },
+        "inverse": {
+          "each": [
+            0,
+            0,
+            0
+          ],
+          "first_by_offset": [
+            1,
+            0,
+            1
+          ]
+        },
+        "join": {
+          "each": [
+            -1,
+            -2,
+            -1
+          ],
+          "first_by_offset": [
+            0,
+            -1,
+            1
+          ]
+        },
+        "natural": {
+          "each": [
+            -2,
+            -2,
+            -1
+          ],
+          "first_by_offset": [
+            0,
+            -2,
+            0
+          ]
+        },
+        "system": {
+          "each": [
+            -2,
+            -2
+          ],
+          "first_by_offset": [
+            0,
+            -2,
+            0
+          ]
+        }
+      }
+    }
+  },
+  "summary": {
+    "after": {
+      "better": 4,
+      "net": -5,
+      "possible": -5
+    },
+    "gap": {
+      "better": 3,
+      "net": -3,
+      "possible": -5,
+      "tie": 2
+    },
+    "visible": {
+      "better": 6,
+      "net": -5,
+      "possible": -9,
+      "tie": 4,
+      "worse": 4
+    }
+  },
+  "total_costs": {
+    "after": [
+      104,
+      96,
+      104
+    ],
+    "after_without_cantor": [
+      103,
+      97,
+      103
+    ],
+    "first": [
+      114,
+      93,
+      114
+    ],
+    "gap_first": [
+      105,
+      98,
+      106
+    ],
+    "visible_first": [
+      110,
+      96,
+      109
+    ]
+  },
+  "words": 883
+}
