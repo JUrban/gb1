@@ -1,0 +1,337 @@
+{
+  "final_vs_key": {
+    "all": {
+      "different": {
+        "echo_a": 93,
+        "echo_other": 1,
+        "n": 193,
+        "optical_a": 94,
+        "optical_b": 26,
+        "optical_other": 38,
+        "optical_unplaced": 35
+      },
+      "same": {
+        "echo_a": 2159,
+        "echo_other": 5,
+        "echo_unplaced": 2,
+        "n": 2541,
+        "optical_a": 2166,
+        "optical_nonword": 5,
+        "optical_other": 237,
+        "optical_unplaced": 133
+      }
+    },
+    "anchored": {
+      "different": {
+        "echo_a": 76,
+        "echo_other": 1,
+        "n": 159,
+        "optical_a": 77,
+        "optical_b": 25,
+        "optical_other": 33,
+        "optical_unplaced": 24
+      },
+      "same": {
+        "echo_a": 1865,
+        "echo_other": 5,
+        "echo_unplaced": 1,
+        "n": 2180,
+        "optical_a": 1871,
+        "optical_nonword": 5,
+        "optical_other": 208,
+        "optical_unplaced": 96
+      }
+    },
+    "changed_since_text": {
+      "different": {
+        "echo_other": 1,
+        "n": 17,
+        "optical_a": 1,
+        "optical_b": 6,
+        "optical_other": 9,
+        "optical_unplaced": 1
+      },
+      "same": {
+        "echo_other": 5,
+        "n": 41,
+        "optical_a": 5,
+        "optical_other": 32,
+        "optical_unplaced": 4
+      }
+    },
+    "endings": {
+      "different": {
+        "echo_a": 48,
+        "n": 100,
+        "optical_a": 48,
+        "optical_b": 19,
+        "optical_other": 16,
+        "optical_unplaced": 17
+      }
+    },
+    "fold_0": {
+      "different": {
+        "echo_a": 28,
+        "echo_other": 1,
+        "n": 56,
+        "optical_a": 29,
+        "optical_b": 9,
+        "optical_other": 13,
+        "optical_unplaced": 5
+      },
+      "same": {
+        "echo_a": 705,
+        "echo_other": 1,
+        "echo_unplaced": 1,
+        "n": 845,
+        "optical_a": 707,
+        "optical_nonword": 2,
+        "optical_other": 83,
+        "optical_unplaced": 53
+      }
+    },
+    "fold_1": {
+      "different": {
+        "echo_a": 32,
+        "n": 63,
+        "optical_a": 32,
+        "optical_b": 8,
+        "optical_other": 13,
+        "optical_unplaced": 10
+      },
+      "same": {
+        "echo_a": 723,
+        "echo_other": 2,
+        "echo_unplaced": 1,
+        "n": 836,
+        "optical_a": 726,
+        "optical_nonword": 2,
+        "optical_other": 73,
+        "optical_unplaced": 35
+      }
+    },
+    "fold_2": {
+      "different": {
+        "echo_a": 33,
+        "n": 74,
+        "optical_a": 33,
+        "optical_b": 9,
+        "optical_other": 12,
+        "optical_unplaced": 20
+      },
+      "same": {
+        "echo_a": 731,
+        "echo_other": 2,
+        "n": 860,
+        "optical_a": 733,
+        "optical_nonword": 1,
+        "optical_other": 81,
+        "optical_unplaced": 45
+      }
+    },
+    "other_pairs": {
+      "different": {
+        "echo_a": 45,
+        "echo_other": 1,
+        "n": 93,
+        "optical_a": 46,
+        "optical_b": 7,
+        "optical_other": 22,
+        "optical_unplaced": 18
+      }
+    },
+    "unchanged_since_text": {
+      "different": {
+        "echo_a": 93,
+        "n": 166,
+        "optical_a": 93,
+        "optical_b": 20,
+        "optical_other": 28,
+        "optical_unplaced": 25
+      },
+      "same": {
+        "echo_a": 2159,
+        "n": 2448,
+        "optical_a": 2159,
+        "optical_nonword": 2,
+        "optical_other": 201,
+        "optical_unplaced": 86
+      }
+    }
+  },
+  "text_disputes": {
+    "concentration": {
+      "ink_ahead": 18,
+      "leave_one_page_margin": [
+        22,
+        26
+      ],
+      "optical_ahead": 1,
+      "pages": 28,
+      "tied": 9
+    },
+    "groups": {
+      "all": {
+        "agree": 7,
+        "agree_right": 2,
+        "agree_third": 3,
+        "agree_unresolved": 1,
+        "agree_wrong": 1,
+        "ink_a": 42,
+        "ink_b": 7,
+        "ink_located": 47,
+        "ink_other": 3,
+        "ink_right": 32,
+        "ink_unplaced": 7,
+        "ink_wins": 27,
+        "key_a": 32,
+        "key_b": 6,
+        "key_other": 16,
+        "key_unplaced": 5,
+        "n": 59,
+        "oppose": 36,
+        "oppose_third": 7,
+        "optical_a": 11,
+        "optical_b": 41,
+        "optical_located": 48,
+        "optical_other": 5,
+        "optical_right": 4,
+        "optical_unplaced": 2,
+        "optical_wins": 2,
+        "ref_located": 54
+      },
+      "anchored": {
+        "agree": 7,
+        "agree_right": 2,
+        "agree_third": 3,
+        "agree_unresolved": 1,
+        "agree_wrong": 1,
+        "ink_a": 40,
+        "ink_b": 7,
+        "ink_located": 45,
+        "ink_other": 3,
+        "ink_right": 31,
+        "ink_unplaced": 4,
+        "ink_wins": 26,
+        "key_a": 29,
+        "key_b": 5,
+        "key_other": 15,
+        "key_unplaced": 5,
+        "n": 54,
+        "oppose": 34,
+        "oppose_third": 7,
+        "optical_a": 11,
+        "optical_b": 36,
+        "optical_located": 43,
+        "optical_other": 5,
+        "optical_right": 3,
+        "optical_unplaced": 2,
+        "optical_wins": 1,
+        "ref_located": 49
+      },
+      "endings": {
+        "agree": 4,
+        "agree_right": 2,
+        "agree_unresolved": 1,
+        "agree_wrong": 1,
+        "ink_a": 16,
+        "ink_b": 2,
+        "ink_located": 17,
+        "ink_other": 1,
+        "ink_right": 12,
+        "ink_unplaced": 2,
+        "ink_wins": 10,
+        "key_a": 15,
+        "key_b": 3,
+        "key_other": 2,
+        "key_unplaced": 1,
+        "n": 21,
+        "oppose": 14,
+        "oppose_third": 2,
+        "optical_a": 4,
+        "optical_b": 17,
+        "optical_located": 20,
+        "optical_right": 4,
+        "optical_wins": 2,
+        "ref_located": 20
+      },
+      "fold_0": {
+        "agree": 3,
+        "agree_third": 2,
+        "agree_wrong": 1,
+        "ink_a": 23,
+        "ink_b": 3,
+        "ink_located": 26,
+        "ink_other": 3,
+        "ink_right": 17,
+        "ink_unplaced": 7,
+        "ink_wins": 15,
+        "key_a": 19,
+        "key_b": 3,
+        "key_other": 11,
+        "key_unplaced": 3,
+        "n": 36,
+        "oppose": 20,
+        "oppose_third": 4,
+        "optical_a": 5,
+        "optical_b": 27,
+        "optical_located": 29,
+        "optical_other": 2,
+        "optical_right": 1,
+        "optical_unplaced": 2,
+        "optical_wins": 1,
+        "ref_located": 33
+      },
+      "fold_1": {
+        "agree": 4,
+        "agree_right": 2,
+        "agree_third": 1,
+        "agree_unresolved": 1,
+        "ink_a": 19,
+        "ink_b": 4,
+        "ink_located": 21,
+        "ink_right": 15,
+        "ink_wins": 12,
+        "key_a": 13,
+        "key_b": 3,
+        "key_other": 5,
+        "key_unplaced": 2,
+        "n": 23,
+        "oppose": 16,
+        "oppose_third": 3,
+        "optical_a": 6,
+        "optical_b": 14,
+        "optical_located": 19,
+        "optical_other": 3,
+        "optical_right": 3,
+        "optical_wins": 1,
+        "ref_located": 21
+      },
+      "other_pairs": {
+        "agree": 3,
+        "agree_third": 3,
+        "ink_a": 26,
+        "ink_b": 5,
+        "ink_located": 30,
+        "ink_other": 2,
+        "ink_right": 20,
+        "ink_unplaced": 5,
+        "ink_wins": 17,
+        "key_a": 17,
+        "key_b": 3,
+        "key_other": 14,
+        "key_unplaced": 4,
+        "n": 38,
+        "oppose": 22,
+        "oppose_third": 5,
+        "optical_a": 7,
+        "optical_b": 24,
+        "optical_located": 28,
+        "optical_other": 5,
+        "optical_right": 0,
+        "optical_unplaced": 2,
+        "ref_located": 34
+      }
+    }
+  }
+}
