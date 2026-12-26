@@ -12,6 +12,16 @@ Formulas are written in a plain syntax, not in LaTeX:
 
 Binding strength, strongest first: ~ and the quantifiers, &, |, ->, <->.
 
+FOUR TRAPS, found by readers who used this file:
+  * Bernays (as Hilbert and Ackermann) binds "or" closer than "and":  A v B & C v D  on his page is (A | B) & (C | D).
+    This file reads  A | B & C | D  the modern way, as A | (B & C) | D.  Put every bracket yourself, or set
+    logic.OR_FIRST = True (after `import logic`; from_tex and every function below then read "|" closer than "&").
+  * A quantifier takes everything to its right:  all x. P(x) -> Q  is  all x. (P(x) -> Q).  Bracket a quantified
+    antecedent:  (all x. P(x)) -> Q.
+  * One name may not stand both alone and with arguments (A and A(x)) in one formula: rename one of them.
+  * valid_upto and counter return None when the formula HOLDS and a countermodel when it fails; satisfiable_upto
+    returns a model or None.  Test with `is None`, never with `if valid_upto(...)`.
+
 Two-valued propositional logic:   taut(s)  contradiction(s)  equiv(s, t)  follows([premises], s)  counter(s)
 Substitution and inference:       subst(s, {"A": "B -> C"})  instance_of(s, schema)  mp(a, a_imp_b, b)
 Many-valued tables:               matrix_taut(s, tables, designated, values)
@@ -24,6 +34,8 @@ From the page:                    from_tex(r"$\overline{A} \lor B$") gives "~(A)
 Use it from a script in your folder:   import sys; sys.path.insert(0, "tools"); from logic import *
 """
 import itertools, re
+
+OR_FIRST = False      # True: "|" binds closer than "&", as on Bernays's pages
 
 TOK = re.compile(r"\s*(<->|->|[~&|(),.=]|[A-Za-z][A-Za-z0-9_']*)")
 
@@ -58,16 +70,18 @@ def parse(s):
             take(); return ("imp", f, imp())
         return f
 
+    lo, hi = (("&", "and"), ("|", "or")) if OR_FIRST else (("|", "or"), ("&", "and"))
+
     def dis():
         f = con()
-        while peek() == "|":
-            take(); f = ("or", f, con())
+        while peek() == lo[0]:
+            take(); f = (lo[1], f, con())
         return f
 
     def con():
         f = unary()
-        while peek() == "&":
-            take(); f = ("and", f, unary())
+        while peek() == hi[0]:
+            take(); f = (hi[1], f, unary())
         return f
 
     def unary():

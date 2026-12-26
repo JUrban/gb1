@@ -13635,3 +13635,70 @@ and this control's rate; the transcription is not changed.  For formulas the led
 says.  The question stage stays in the pipeline as it is (candidates named), with the false-question control as a
 fixed companion: a batch of real questions is run together with false ones, and the false ones' rate is reported
 with the answers.
+
+### H41 main run: what was changed while it ran (26 Dec 2026, 12:44)
+
+The readers were started as slots came free (never more than 40 at once).  Three departures from the
+registration, all made before the readers concerned were started:
+
+* **h03 was not run.**  The reader of d01 (three pages of prose, no formula in the text) handed in five claims
+  and wrote that pages without formulas could be left out.  A count by script of the units not yet started shows
+  one with fewer than five formulas: h03 (two formulas on two pages).  It was left out.  d01 stays in the counts.
+  Product readers therefore: 70 started today and the two pilots (d02, s07), 72 units.
+* **The checker was mended for the last 27 readers** (n10 to n22 and the fourteen of 1934).  Readers of the first
+  wave reported, independently, that `tools/logic.py` binds "and" closer than "or" while Bernays, like Hilbert
+  and Ackermann, binds "or" closer than "and", so that an unbracketed row of his is silently misread (the readers
+  of c04, c21 and c26 say so and wrote their own parsers); that a quantifier's scope runs to the end of the
+  formula (c22: nine failures of its first run came from that); and that a letter may not stand with and without
+  arguments in one formula (c13).  The head of the file now names these traps, and a switch `OR_FIRST` reads
+  formulas his way; the default is unchanged, so no result of an earlier reader changes.  The prompt of the 27
+  has one sentence more: read the head of the file.  The eleven control readers all had the file as it was.
+* A fourth trap came in later (n20): `valid_upto` returns nothing when the formula *holds*.  That is what its own
+  description says, but the name invites `if valid_upto(...)`.  I scanned the readers' programs by script: 263
+  uses outside the set-aside pilot; 241 compare the result with `None` on the spot or on the next lines; of the
+  other 22 I read the 22 lines and what follows where the scan shows it, and found no use that takes a
+  countermodel for a pass (two readers use the countermodel on purpose, for claims of the form "does not
+  follow").  The warning is now in the head of the file.
+
+## H43 registered: the table of results, from the unit ledgers back to the whole lecture
+
+**Why.**  The loop so far goes from the page to the lecture (unit readers, lecture reader), back to the ink
+(questions), and into calculation (ledgers).  The ledgers are 72 separate pieces: each reader worked alone, several
+found faults in pages of *other* units (four readers point at the same axiom list on p. 22 of 1929/30), and about
+a third of them say that the lecture account is wrong or too strong at some point.  Nobody has yet put the
+calculation back into the account.  That is the last turn of the loop, and its product is what a mathematician
+would ask of an edition of lecture notes: a list of every result with what is known of its proof, and a list of
+the places where the writer himself slipped.
+
+**Design.**  One fresh Opus reader per lecture (1927; 1929/30; 1934, private).  Its folder
+(`scholar_loop.py results SYN DEST --ledgers …`): the account of the lecture as it stood (`lecture_v2.md`), the
+notation, every unit's `ledger.tsv`, `proofs.md`, `method.md`, changes and check programs, a digest made by
+script (every FAIL, every "not checkable", every earlier decision the calculation contradicts, every line or
+paragraph that names the lecture account), and the checker.  No photographs: this reader works on the
+calculation.  Brief: `config/scholar_results.md`.  It hands in `cross.tsv` (matters across units, computed again
+where a program can decide), `results.tsv` (every theorem, derivation, rule and example in order, with one of
+seven statuses and the ledger lines it rests on), `slips.tsv` (faults on the paper, each checked a second time),
+`corrections.tsv` (what the calculation changes in the account), `lecture_v3.md`, `open_v3.md`.
+
+**Measured** (`scholar_loop.py resultscore`): results by status; whether every ledger line a result cites exists,
+and what result that line has; whether the statements given in checker syntax can be read, and whether those that
+are propositional and called proved are identities; faults on the paper by kind and by how they were established;
+corrections by verdict; the reader's own checks run again.
+
+**Expectation.**  1929/30: 150 to 300 results; cited ledger lines exist in 95 % of the cases and more; every
+propositional statement called proved is an identity; 20 to 50 faults on the paper (the ledgers of 1929/30 have 141
+FAIL lines in the 29 units that are in, as the builder prints; most are faults of the transcription or of the
+machine reading, not of the paper).
+
+**Decision rule.**  If more than one cited line in ten does not exist, or more than one in twenty of the
+propositional statements called proved is no identity, the table is a draft and is published as one, with these
+numbers on top.  Otherwise it is the mathematical index of the edition, with the same numbers on top.  The faults
+on the paper go into the edition as editor's notes only where they were computed twice.
+
+**Limits known beforehand.**  The reader is of the same family as all the others; it checks calculations, which
+is where agreement of this family has carried weight so far (planted formula errors; made controls 37 of 37), but
+its *statements* of the results are prose and are checked by nobody.  A PASS in a ledger is a calculation on a
+formalisation that one reader chose.  The 1927 folder contains the fifteen held-back blocks: I look at its counts
+only.
+
+Cost: three readers at about 250 thousand tokens: under 1 million.

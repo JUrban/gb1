@@ -1401,6 +1401,10 @@ def main():
     p.add_argument("--asked"); p.add_argument("--seed", default="42"); p.set_defaults(f=cmd_falseq)
     p = sub.add_parser("falseqscore"); p.add_argument("out"); p.set_defaults(f=cmd_falseqscore)
     p = sub.add_parser("export"); p.add_argument("out"); p.add_argument("dest"); p.add_argument("--plants", action="store_true"); p.set_defaults(f=cmd_export)
+    p = sub.add_parser("doubts"); p.add_argument("--questions", required=True); p.add_argument("--judge", required=True); p.add_argument("--informed", required=True)
+    p.add_argument("--plain", required=True); p.add_argument("--ledger"); p.add_argument("--md"); p.add_argument("--tsv"); p.set_defaults(f=cmd_doubts)
+    p = sub.add_parser("results"); p.add_argument("syn"); p.add_argument("dest"); p.add_argument("--ledgers", required=True); p.add_argument("--note"); p.set_defaults(f=cmd_results)
+    p = sub.add_parser("resultscore"); p.add_argument("dest"); p.set_defaults(f=cmd_resultscore)
     p = sub.add_parser("ledgerscore"); p.add_argument("out"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_ledgerscore)
     a = ap.parse_args(); a.f(a)
 
@@ -1466,6 +1470,156 @@ def cmd_falseqscore(a):
     for k in sorted(T):
         print(f"{k}: {T[k]}")
     json.dump(dict(counts=dict(T), each=each), open(f"{a.out}/falseqscore.json", "w"), indent=1, ensure_ascii=False)
+
+
+def cmd_doubts(a):
+    """The doubts that a question round raises, one line a token: the text as it stands, what the informed and the
+    plain reader put there (certainty), whether the two read alike, and for formulas what the computed ledger says
+    of the reading (required, allowed, contradicted).  Changes on the rows a question names; the transcription is
+    not touched.  Writes --md (a table) and --tsv."""
+    from formulas import fnorm
+    key = json.load(open(f"{a.judge}/key.json")); led = {}; T = collections.Counter()
+    for u, rd in (units(a.ledger) if a.ledger else []):
+        for d in read_ledger(rd):
+            if d["earlier"] != "-":
+                for t in re.findall(r"r\d+\.\d+", d["place"]):
+                    led.setdefault((d["page"][-3:], t), []).append(d)
+    def norm(x):
+        x = x.split(" | ")[0].strip()
+        return "$" + " ".join(map(str, fnorm(x.strip().strip(".,;:").strip("$")))) if "$" in x else re.sub(r"[^a-zäöüß0-9]", "", x.lower())
+    def cell(c):
+        return "-" if not c else f"{'(open) ' if c['verdict'] == 'open' else ''}{c['new'].split(' | ')[0]} ({c['cert']})"
+    rows = []
+    for k, l in enumerate(open(a.questions, encoding="utf-8").read().split("\n"), 1):
+        c = l.split("\t"); q = f"Q{k}"
+        if q not in key or len(c) < 7:
+            continue
+        unit = c[0]; page = c[1].strip()[:3]; rws = set(re.findall(r"\br\d+", c[2]))
+        bp = f"{a.informed}/base/p{page}.json"
+        if not os.path.exists(bp):
+            T["questions without a page file"] += 1; continue
+        base = json.load(open(bp, encoding="utf-8")); ids = json.load(open(f"{a.informed}/ids/p{page}.json")); arms = []
+        for out in (a.informed, a.plain):
+            ch = {}
+            for x in read_changes(f"{out}/readers/{unit}/page{page}"):
+                if x["verdict"] != "keep" and x["id"].split(".")[0] in rws:
+                    ch.setdefault(x["id"] + ("+" if x["ins"] else ""), x)
+            arms.append(ch)
+        T["questions"] += 1; T["questions with a line on the rows asked about"] += bool(arms[0] or arms[1])
+        for t in sorted(set(arms[0]) | set(arms[1]), key=lambda t: [int(x) for x in re.findall(r"\d+", t)] + [t.endswith("+")]):
+            j = ids.get(t.rstrip("+")); old = "(insertion after) " + base[j]["text"] if t.endswith("+") and j is not None else base[j]["text"] if j is not None else "?"
+            lay = (base[j].get("layer") or "-") if j is not None else "-"; A, B = arms[0].get(t), arms[1].get(t)
+            alike = bool(A and B and "open" not in (A["verdict"], B["verdict"]) and norm(A["new"]) == norm(B["new"]))
+            L = led.get((page, t.rstrip("+")), []); calc = ", ".join(sorted({d["earlier"].lower() for d in L})) or "-"
+            form = any("$" in x["new"] for x in (A, B) if x)
+            T["lines"] += 1; T[f"lines, row type {lay}"] += 1; T[f"{'formula' if form else 'word'}: {'read alike twice' if alike else 'one arm only' if not (A and B) else 'two readings'}"] += 1
+            if form:
+                T[f"formula, the ledger: {calc if L else 'no line'}"] += 1
+            rows.append([q, page, t, lay, old, cell(A), cell(B), "alike" if alike else "one arm" if not (A and B) else "differ", calc if form else ""])
+    head = ["question", "page", "token", "row", "as it stands", "informed reader (certainty)", "plain reader (certainty)", "the two", "calculation"]
+    if a.tsv:
+        open(a.tsv, "w", encoding="utf-8").write("\t".join(head) + "\n" + "".join("\t".join(r) + "\n" for r in rows))
+    if a.md:
+        esc = lambda x: x.replace("|", "\\|")
+        open(a.md, "w", encoding="utf-8").write("| " + " | ".join(head) + " |\n|" + "---|" * len(head) + "\n" + "".join("| " + " | ".join(esc(x) for x in r) + " |\n" for r in rows))
+    for k_ in sorted(T):
+        print(f"{k_}: {T[k_]}")
+
+
+def cmd_results(a):
+    """The folder of the reader who turns the unit ledgers of one lecture into the table of results
+    (config/scholar_results.md): DEST/lecture/ from the whole-lecture reader's folder SYN, DEST/units/UNIT/ with what
+    each ledger reader of --ledgers handed in, DEST/digest.md (FAILs, not checkable, contradicted earlier decisions,
+    everything that names the lecture account), the checker."""
+    os.makedirs(f"{a.dest}/lecture"); os.makedirs(f"{a.dest}/tools"); os.makedirs(f"{a.dest}/checks")
+    shutil.copyfile(f"{HERE}/config/scholar_results.md", f"{a.dest}/TASK.md"); shutil.copyfile(f"{HERE}/config/scholar_tools/logic.py", f"{a.dest}/tools/logic.py")
+    src = "lecture_v2.md" if os.path.exists(f"{a.syn}/lecture_v2.md") else "lecture.md"; shutil.copyfile(f"{a.syn}/{src}", f"{a.dest}/lecture/lecture.md")
+    for f in ("notation.md", "order.tsv", "open.md"):
+        if os.path.exists(f"{a.syn}/{f}"):
+            shutil.copyfile(f"{a.syn}/{f}", f"{a.dest}/lecture/{f}")
+    if a.note:
+        shutil.copyfile(a.note, f"{a.dest}/NOTE.md")
+    dig = ["# Digest of the unit ledgers (made by a script)", ""]; n = 0; T = collections.Counter()
+    for out in a.ledgers.split(","):
+        for u, rd in units(out):
+            L = read_ledger(rd)
+            if not L:
+                T["units without a ledger"] += 1; continue
+            r = u["reader"]; dst = f"{a.dest}/units/{r}"; os.makedirs(dst, exist_ok=True); n += 1
+            for f in ("ledger.tsv", "proofs.md", "method.md", "done.txt"):
+                if os.path.exists(f"{rd}/{f}"):
+                    shutil.copyfile(f"{rd}/{f}", f"{dst}/{f}")
+            for pg in u["pages"]:
+                if os.path.exists(f"{rd}/{pg['pid']}/changes.tsv"):
+                    os.makedirs(f"{dst}/{pg['pid']}", exist_ok=True); shutil.copyfile(f"{rd}/{pg['pid']}/changes.tsv", f"{dst}/{pg['pid']}/changes.tsv")
+            if os.path.isdir(f"{rd}/checks"):
+                for f in sorted(os.listdir(f"{rd}/checks")):
+                    if f.endswith(".py") and os.path.getsize(f"{rd}/checks/{f}") < 200_000:
+                        os.makedirs(f"{dst}/checks", exist_ok=True); shutil.copyfile(f"{rd}/checks/{f}", f"{dst}/checks/{f}")
+            done = open(f"{rd}/done.txt", encoding="utf-8", errors="replace").read().strip().split("\n")[0] if os.path.exists(f"{rd}/done.txt") else "(no done.txt)"
+            dig += [f"## {r} ({', '.join(pg['pid'] for pg in u['pages'])})", "", done[:400], ""]
+            line = lambda d: f"* {d['id']} {d['page']} {d['place']} [{d['kind']}] {d['asserts']} || claim: {d['claim'][:300]} || repair: {d['repair'][:200]} || {d['status']} || {d['note'][:500]}"
+            for head, sel in (("FAIL", lambda d: d["result"] == "FAIL"), ("not checkable", lambda d: d["result"] not in ("PASS", "FAIL")),
+                              ("earlier decisions the calculation contradicts", lambda d: "contradict" in d["earlier"].lower()),
+                              ("ledger lines that name the lecture account", lambda d: "lecture" in (d["note"] + d["asserts"]).lower() and d["result"] == "PASS")):
+                X = [d for d in L if sel(d)]; T[head] += len(X)
+                if X:
+                    dig += [f"**{head}**", ""] + [line(d) for d in X] + [""]
+            if os.path.exists(f"{rd}/proofs.md"):
+                P = [b.strip() for b in re.split(r"\n\s*\n", open(f"{rd}/proofs.md", encoding="utf-8", errors="replace").read()) if re.search(r"(?i)lecture(\.md|/| account)", b)]
+                T["paragraphs of proofs.md that name the lecture account"] += len(P)
+                if P:
+                    dig += ["**proofs.md on the lecture account**", ""] + [b[:1500] for b in P] + [""]
+    open(f"{a.dest}/digest.md", "w", encoding="utf-8").write("\n".join(dig) + "\n")
+    print(f"{a.dest}: units {n}, digest {len(' '.join(dig).split())} words; " + "; ".join(f"{k} {v}" for k, v in sorted(T.items())))
+
+
+def cmd_resultscore(a):
+    """What the reader of the table of results handed in: results by status, whether the ledger lines they cite exist
+    and what result those lines have, whether the statements given in checker syntax can be read (and, where they are
+    propositional, are identities), faults on the paper, corrections, matters across units, and its own checks rerun."""
+    import subprocess
+    lg = _logic(); T = collections.Counter(); led = {}
+    for r in sorted(os.listdir(f"{a.dest}/units")) if os.path.isdir(f"{a.dest}/units") else []:
+        led[r] = {d["id"]: d["result"] for d in read_ledger(f"{a.dest}/units/{r}")}
+    def rows(f, n):
+        p = f"{a.dest}/{f}"
+        return [c + ["-"] * (n - len(c)) for c in ([x.strip() for x in l.rstrip("\n").split("\t")] for l in open(p, encoding="utf-8", errors="replace")) if len(c) >= 3] if os.path.exists(p) else []
+    for c in rows("results.tsv", 9):
+        st = c[6].lower(); st = next((k for k in ("proved on the page with a repair", "proved on the page", "stated, proof supplied", "stated, tested only", "stated, not checked", "fails as written", "left open") if st.startswith(k)), "other status")
+        T["results"] += 1; T[f"results: {st}"] += 1; cited = [(m.group(1), i) for m in re.finditer(r"(\w+):\s*((?:L\d+[a-z]?[,\s]*)+)", c[7]) for i in re.findall(r"L\d+[a-z]?", m.group(2))]
+        T["results that cite no ledger line"] += not cited
+        for r, i in cited:
+            T["ledger lines cited"] += 1; T["ledger lines cited: " + ("no such line" if i not in led.get(r, {}) else led[r][i])] += 1
+            if st.startswith("proved on the page") and led.get(r, {}).get(i) == "FAIL":
+                T["cited as proved, FAIL in the ledger"] += 1
+        if c[5] not in ("-", ""):
+            T["statements in checker syntax"] += 1
+            try:
+                f = lg.parse(c[5]); T["statements in checker syntax: read"] += 1
+                if not lg._signature(f)[0] and not lg._signature(f)[1] and st.startswith("proved"):
+                    T["propositional and proved: " + ("an identity" if lg.taut(c[5]) else "not an identity")] += 1
+            except Exception:
+                T["statements in checker syntax: not read"] += 1
+    for f, n, col, name in (("slips.tsv", 10, 4, "faults on the paper"), ("corrections.tsv", 5, 3, "corrections"), ("cross.tsv", 8, 6, "matters across units")):
+        for c in rows(f, n):
+            T[name] += 1; T[f"{name}: {c[col].lower()[:40]}"] += 1
+    for c in rows("slips.tsv", 10):
+        T[f"faults on the paper, established: {c[7].lower()[:30]}"] += 1
+    if os.path.exists(f"{a.dest}/checks/run_all.py"):
+        try:
+            o = subprocess.run([sys.executable, "-I", "-B", "checks/run_all.py"], cwd=a.dest, capture_output=True, text=True, timeout=300).stdout
+        except Exception:
+            o = ""; T["own checks: did not finish"] += 1
+        for ln in o.split("\n"):
+            c = [x.strip() for x in ln.split("\t")]
+            if len(c) >= 2 and re.fullmatch(r"[A-Z]\d+[a-z]?", c[0]):
+                T["own checks: " + ("PASS" if c[1].upper().startswith("PASS") else "FAIL" if c[1].upper().startswith("FAIL") else "other")] += 1
+    for f in ("lecture_v3.md", "open_v3.md", "method.md", "done.txt"):
+        T[f"{f}: words"] = len(open(f"{a.dest}/{f}", encoding="utf-8", errors="replace").read().split()) if os.path.exists(f"{a.dest}/{f}") else 0
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    json.dump(dict(T), open(f"{a.dest}/resultscore.json", "w"), indent=1, sort_keys=True)
 
 
 def cmd_export(a):

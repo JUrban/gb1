@@ -90,3 +90,16 @@ def test_ledger_lines_are_read_with_their_result_and_status():
         L = SL.read_ledger(d)
     assert [x["result"] for x in L] == ["PASS", "FAIL", "not checkable"]
     assert L[1]["status"] == "holds with a change" and L[1]["earlier"] == "required" and L[2]["status"] == "-" or L[2]["status"] == "other"
+
+
+def test_checker_binding_order_switch():
+    """Bernays binds "or" closer than "and": the checker reads it his way only when told to."""
+    lg = SL._logic()
+    assert lg.equiv("A | B & C | D", "A | (B & C) | D")
+    lg.OR_FIRST = True
+    try:
+        assert lg.equiv("A | B & C | D", "(A | B) & (C | D)")
+        assert lg.valid_upto("(all x. P(x)) -> P(a)", 2) is None
+    finally:
+        lg.OR_FIRST = False
+    assert lg.valid_upto("P(a) -> all x. P(x)", 2) is not None
