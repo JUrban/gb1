@@ -1,0 +1,10 @@
+# Which term must survive the merge?
+
+Before looking at H26b or these photos I read the published pre-H26b variants including the collators' notes. Several apparently independent challenges share a region. Follow the 31 second = third challenges back to the unabridged formula-reader edits, keeping every extra formula. I will compare streams before and after a hypothetical replacement of only the challenged span. No publication. Count literal equality of `fnorm` streams separately from reordering or adding structure at a row break.
+
+* **50.27–28**. Barbara. A node with S and not P either has M or lacks M. The upper premise excludes the first case, the lower excludes the second. I predict two different left-side negatives, an M and a barred-M case at right and a shared conclusion under a brace. Substituting only the proposed rival on 50.28 would repeat the earlier premise and lose the entire second case. If the photograph has only one live line with the other struck through, withdraw this interpretation. Check all Boolean assignments and ablate the disputed line.
+* **78.06–07**. I predict two conclusions under a common antecedent, one universal and one existential. If the lower arrow or its two E's are missing or cancelled this is wrong. Check the whole argument against both complete readings as well as just the two numbered alternatives.
+* **66.17**. The nearby derivation substitutes a fresh letter, then a for b, and yields a starred B(a). Expect German B(b), not C(b), in the insertion. Look for a spine and lower bowl near b as against an open C. Keep the possibility of an actual C.
+* **101.11**. Retain the earlier [A,A forecast](../30-domains/README.md) separately. That study already saw the image. On 11.16 the worker has already proposed looking at C. Neither counts as a new example.
+
+These checks are independent of the reader's new decisions, conditional on seeing the earlier alternatives. I expect at least ten of 31 supposed rival answers to reduce to the same stream when all pieces of a row or adjacent pair are retained.
