@@ -1,0 +1,501 @@
+{
+  "confusable": {
+    "all_votes": {
+      "paired": {
+        "matrix": [
+          [
+            3,
+            0
+          ],
+          [
+            1,
+            10
+          ]
+        ],
+        "order": [
+          true,
+          false
+        ]
+      },
+      "readers": {
+        "opus": {
+          "counts": {
+            "neither": 11,
+            "transcription": 3
+          },
+          "retained": 14
+        },
+        "sol": {
+          "counts": {
+            "lost": 3,
+            "neither": 7,
+            "transcription": 4
+          },
+          "retained": 14
+        }
+      },
+      "total": 14
+    },
+    "both_same_word": 3,
+    "high": {
+      "paired": {
+        "matrix": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            14
+          ]
+        ],
+        "order": [
+          true,
+          false
+        ]
+      },
+      "readers": {
+        "opus": {
+          "counts": {
+            "neither": 3
+          },
+          "retained": 3
+        },
+        "sol": {
+          "counts": {
+            "neither": 5
+          },
+          "retained": 5
+        }
+      },
+      "total": 14
+    },
+    "repeats": {
+      "opus": {
+        "matrix": [
+          [
+            0,
+            3,
+            7
+          ],
+          [
+            0,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "order": [
+          "first",
+          "second",
+          "open"
+        ]
+      },
+      "sol": {
+        "matrix": [
+          [
+            0,
+            3,
+            6
+          ],
+          [
+            0,
+            1,
+            3
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "order": [
+          "first",
+          "second",
+          "open"
+        ]
+      }
+    }
+  },
+  "distant": {
+    "all_votes": {
+      "paired": {
+        "matrix": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            16
+          ]
+        ],
+        "order": [
+          true,
+          false
+        ]
+      },
+      "readers": {
+        "opus": {
+          "counts": {
+            "lost": 1,
+            "neither": 17
+          },
+          "retained": 18
+        },
+        "sol": {
+          "counts": {
+            "chain": 2,
+            "lost": 5,
+            "neither": 11
+          },
+          "retained": 18
+        }
+      },
+      "total": 18
+    },
+    "both_same_word": 0,
+    "high": {
+      "paired": {
+        "matrix": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            18
+          ]
+        ],
+        "order": [
+          true,
+          false
+        ]
+      },
+      "readers": {
+        "opus": {
+          "counts": {
+            "neither": 4
+          },
+          "retained": 4
+        },
+        "sol": {
+          "counts": {
+            "lost": 1,
+            "neither": 6
+          },
+          "retained": 7
+        }
+      },
+      "total": 18
+    },
+    "repeats": {
+      "opus": {
+        "matrix": [
+          [
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            2
+          ]
+        ],
+        "order": [
+          "first",
+          "second",
+          "open"
+        ]
+      },
+      "sol": {
+        "matrix": [
+          [
+            0,
+            0,
+            10
+          ],
+          [
+            2,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            0
+          ]
+        ],
+        "order": [
+          "first",
+          "second",
+          "open"
+        ]
+      }
+    }
+  },
+  "positive": {
+    "all_votes": {
+      "paired": {
+        "matrix": [
+          [
+            15,
+            0
+          ],
+          [
+            7,
+            2
+          ]
+        ],
+        "order": [
+          true,
+          false
+        ]
+      },
+      "readers": {
+        "opus": {
+          "counts": {
+            "lost": 1,
+            "neither": 2,
+            "same": 6,
+            "true": 15
+          },
+          "joint_pass": false,
+          "retained": 24
+        },
+        "sol": {
+          "counts": {
+            "decoy": 6,
+            "same": 2,
+            "true": 16
+          },
+          "joint_pass": false,
+          "retained": 24
+        }
+      },
+      "total": 24
+    },
+    "both_same_word": 15,
+    "high": {
+      "paired": {
+        "matrix": [
+          [
+            8,
+            0
+          ],
+          [
+            5,
+            11
+          ]
+        ],
+        "order": [
+          true,
+          false
+        ]
+      },
+      "readers": {
+        "opus": {
+          "counts": {
+            "true": 8
+          },
+          "joint_pass": false,
+          "retained": 8
+        },
+        "sol": {
+          "counts": {
+            "same": 2,
+            "true": 13
+          },
+          "joint_pass": false,
+          "retained": 15
+        }
+      },
+      "total": 24
+    },
+    "repeats": {
+      "opus": {
+        "matrix": [
+          [
+            15,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            6
+          ]
+        ],
+        "order": [
+          "first",
+          "second",
+          "open"
+        ]
+      },
+      "sol": {
+        "matrix": [
+          [
+            14,
+            1,
+            0
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            1,
+            4,
+            2
+          ]
+        ],
+        "order": [
+          "first",
+          "second",
+          "open"
+        ]
+      }
+    }
+  },
+  "replaced": {
+    "all_votes": {
+      "paired": {
+        "matrix": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            26
+          ]
+        ],
+        "order": [
+          true,
+          false
+        ]
+      },
+      "readers": {
+        "opus": {
+          "counts": {
+            "lost": 1,
+            "neither": 28,
+            "transcription": 3
+          },
+          "retained": 32
+        },
+        "sol": {
+          "counts": {
+            "chain": 2,
+            "lost": 8,
+            "neither": 18,
+            "transcription": 4
+          },
+          "retained": 32
+        }
+      },
+      "total": 32
+    },
+    "both_same_word": 3,
+    "high": {
+      "paired": {
+        "matrix": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            32
+          ]
+        ],
+        "order": [
+          true,
+          false
+        ]
+      },
+      "readers": {
+        "opus": {
+          "counts": {
+            "neither": 7
+          },
+          "retained": 7
+        },
+        "sol": {
+          "counts": {
+            "lost": 1,
+            "neither": 11
+          },
+          "retained": 12
+        }
+      },
+      "total": 32
+    },
+    "repeats": {
+      "opus": {
+        "matrix": [
+          [
+            0,
+            3,
+            17
+          ],
+          [
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            4
+          ]
+        ],
+        "order": [
+          "first",
+          "second",
+          "open"
+        ]
+      },
+      "sol": {
+        "matrix": [
+          [
+            0,
+            3,
+            16
+          ],
+          [
+            2,
+            1,
+            9
+          ],
+          [
+            0,
+            0,
+            1
+          ]
+        ],
+        "order": [
+          "first",
+          "second",
+          "open"
+        ]
+      }
+    }
+  }
+}
