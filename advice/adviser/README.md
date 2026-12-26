@@ -22,7 +22,7 @@
 
 [All three folds](56-reread/complete-results.md) · On 3,247 words Qwen4 reduced errors from 951 to 864 to 851. Opus reached 630 then 491. The biggest gap opens during contextual reading.
 
-[Qwen image controls](56-reread/options.md) · The local command can now compare whole-page context, original strips and evidence-first replies. Existing requests stay identical with the switches off.
+[Evidence before final wording](56-reread/evidence.md) · Qwen made 187 word errors against 189 on a fresh repeat and 186 in the archive. Both gains survive removing fallback rows. Keep the [image controls](56-reread/options.md) optional.
 
 [Does a confirmation mean the word is right?](56-reread/checks.md) · On twelve pages 50 of 171 uniquely located confirmations conflict with every minimum word alignment. [Adding a second gallery](56-reread/ink_search.md) presents seven missing word occurrences versus two in the shifted control, with transcription scores still pending.
 

@@ -1,0 +1,144 @@
+{
+  "groups": {
+    "both": {
+      "changed": 5,
+      "overall": {
+        "metrics": {
+          "evidence": {
+            "added": 28,
+            "errors": 179,
+            "exact": 31,
+            "missing": 43,
+            "sub": 108
+          },
+          "repeat": {
+            "added": 28,
+            "errors": 181,
+            "exact": 31,
+            "missing": 43,
+            "sub": 110
+          },
+          "strict": {
+            "added": 28,
+            "errors": 182,
+            "exact": 29,
+            "missing": 44,
+            "sub": 110
+          }
+        },
+        "pages": 12,
+        "rows": 117,
+        "words": 686
+      },
+      "paired": {
+        "better": 2,
+        "delta": -2,
+        "equal": 115,
+        "interval_pp": [
+          -0.656,
+          0.0
+        ],
+        "lost": 0,
+        "made_exact": 0,
+        "page_better": 2,
+        "page_worse": 0,
+        "saved": 2,
+        "spoiled_exact": 0
+      }
+    },
+    "fallback": {
+      "changed": 0,
+      "overall": {
+        "metrics": {
+          "evidence": {
+            "added": 0,
+            "errors": 6,
+            "exact": 0,
+            "missing": 1,
+            "sub": 5
+          },
+          "repeat": {
+            "added": 0,
+            "errors": 6,
+            "exact": 0,
+            "missing": 1,
+            "sub": 5
+          },
+          "strict": {
+            "added": 0,
+            "errors": 6,
+            "exact": 0,
+            "missing": 1,
+            "sub": 5
+          }
+        },
+        "pages": 2,
+        "rows": 4,
+        "words": 29
+      },
+      "paired": {
+        "delta": 0,
+        "equal": 4,
+        "interval_pp": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "made_exact": 0,
+        "page_better": 0,
+        "page_worse": 0,
+        "saved": 0,
+        "spoiled_exact": 0
+      }
+    },
+    "no_request": {
+      "changed": 0,
+      "overall": {
+        "metrics": {
+          "evidence": {
+            "added": 0,
+            "errors": 2,
+            "exact": 24,
+            "missing": 1,
+            "sub": 1
+          },
+          "repeat": {
+            "added": 0,
+            "errors": 2,
+            "exact": 24,
+            "missing": 1,
+            "sub": 1
+          },
+          "strict": {
+            "added": 0,
+            "errors": 2,
+            "exact": 24,
+            "missing": 1,
+            "sub": 1
+          }
+        },
+        "pages": 10,
+        "rows": 25,
+        "words": 28
+      },
+      "paired": {
+        "delta": 0,
+        "equal": 25,
+        "interval_pp": [
+          0.0,
+          0.0
+        ],
+        "lost": 0,
+        "made_exact": 0,
+        "page_better": 0,
+        "page_worse": 0,
+        "saved": 0,
+        "spoiled_exact": 0
+      }
+    }
+  },
+  "receipts": {
+    "q4-order12-evidence": "a12c46d70a99d89f2b112f86a232e0314444fd251100b4561c0718ca2daf6e59",
+    "q4-order12-repeat": "e4d45628161a354986fe9422dfa898c94c92a3c23c1fc6e7bca2f1277483092d"
+  }
+}

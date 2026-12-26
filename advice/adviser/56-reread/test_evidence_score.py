@@ -2,9 +2,23 @@ from pathlib import Path
 import unittest
 
 from evidence_score import wire_order
+from order_fallback import group
 
 
 class Orders(unittest.TestCase):
+    def test_scored_fallback_requires_the_strict_reading(self):
+        samples = {"repeat":{7:{"01":{}}}, "evidence":{7:{}}}
+        sizes = {(7,"01"):"unreduced"}
+        values = dict(repeat="b", strict="a", evidence="a")
+        self.assertEqual(group(samples,sizes,7,"01",values),"fallback")
+        values["evidence"] = "b"
+        self.assertRaises(ValueError,group,samples,sizes,7,"01",values)
+        samples["evidence"][7]["01"] = {}
+        self.assertEqual(group(samples,sizes,7,"01",values),"both")
+        self.assertRaises(ValueError,group,samples,sizes,7,"02",values)
+        values.update(repeat="a", evidence="a")
+        self.assertEqual(group(samples,sizes,7,"02",values),"no_request")
+
     def test_wire_order_versus_request(self):
         plan = dict(records=[dict(pins={"evidence":["a","b"]},page=8,rows=["01"])])
         data = {"a":(dict(pins=["a","b"],response="hash",retry=True,status="read"),"decision"),
