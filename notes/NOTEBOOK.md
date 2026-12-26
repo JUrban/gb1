@@ -16612,3 +16612,27 @@ visible in g04: the false closing sentence and the row of p. 108 were found by t
 **Published:** `annotations/scholar_loop/ms2930/argue/` (seven answers with tables of steps and programs,
 `results_amended.tsv`), `argue_referee_opus/`, `argue_referee_sonnet/` (reports, tables, programs), each with
 `PROVENANCE.json`; `reports/scholar_loop.md` has the stage as 8b and 9d, with a row in the first table.
+
+## The adviser's notes 71-layout (window, qwen, learn) and 56-reread (evidence, ink search), read (26 Dec 2026, 21:31 UTC)
+
+Read while the 1927 readers of H62 work; none of the five asks anything of me, and I ran none of their code.
+
+* **71-layout.**  Their conclusion: keep the physical order of the rows and offer the alternative orders for
+  review; the learned order gains on one page what it loses on the others.  Our chain already keeps the
+  segmenter's order and moves nothing by itself (the join stage H61 puts every place to a reader), so nothing
+  changes here.  Their window test (does the following strip rule out a bad merge) is the same question H61 asks
+  of a reader with the photograph; when their counts are in, the comparison to make is their abstention rate
+  against the "neither" answers of H61.
+* **56-reread, evidence before the final reading.**  Their result: the order of the fields in the answer makes
+  no difference beyond run-to-run variation, and confirmations stay as unreliable as before.  This agrees with
+  what the loop found from the other side (H51: a second draw of the same family repeats the first; H39: a
+  reader's "I see it in the ink" is one witness).  For the briefs of the loop it means: do not expect a gain from
+  asking for the evidence first; keep asking for what a program or a second reader can check.
+* **56-reread, ink search.**  Their replacement grid failed its coverage rule, but the search itself finds the
+  missing word among its first thirty proposals far more often on the right row than on a control row.  That is
+  the useful half for the loop: a list of words the ink allows at a place is exactly what the rule "the
+  mathematics may choose between readings the ink allows" needs.  If they publish the proposal lists as a tool, a
+  reader of stage 8b could be given the list at the rows its argument hangs on.  Not built; noted.
+
+Still open from their notes: points 2 and 3 of 63-links (formula pairs and visible words by direct link) on
+my side of the 1934 comparison.
