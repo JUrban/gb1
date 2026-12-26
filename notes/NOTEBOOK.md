@@ -17082,3 +17082,51 @@ asked, and the order in which to look: the ink of the cited rows, then the rest 
 reader's own argument.  The next entry registers it.  Their matched control on one matter of 1929/30 (the
 same argument on the archived machine reading of its rows) is the right design for "does a worse reading make
 page steps fail"; it is theirs to propose and mine to run, after the mend round, if the user's budget allows.
+
+## H64 registered: the ink predictions of the three H63 answers, checked by judges who know nothing of the argument (26 Dec 2026, 23:04 UTC)
+
+**Why.**  The loop's claim is that the argument tells you where to look at the ink again.  The three answers of
+H63 each end with a prediction that can be wrong: (s01) the outline at 98 r18.6 is the one in brackets at the
+end of 110 r19, a row the reader never saw as an image (it came through the search, as text); (s02) no letter
+A stands at 111 r11.11 nor before the "Dinge" of the Nachbereich in 111 r14, while the "Ding" before b has
+one; (s03) 40 r12.1 begins as 38 r16.12 does and not as the dotted word of 38 r11 (the reader's doubt against
+the expert's bracketed word there rests on it).  Nobody has checked them.
+
+**Design.**  New script `scripts/inkcheck.py` (build, score) and brief `config/inkcheck_judge.md`.  A judge
+gets row photographs at twice their size with a ruler, no text of any row, no page numbers, and is told
+nothing of the lecture or of any claim; it need not read shorthand.
+*Part 1, six tasks in shuffled order*, each a target outline under a red bracket and three other rows: find
+outlines that are the same sign or have the same beginning, and name the one closest, or `none`.  Two tasks
+are the predictions (P1: target 98 r18, rows 110 r19, 110 r15, 98 r17; P3: target 40 r12, rows 38 r16, 38 r11,
+38 r15).  Two are positive controls where the transcription has the target's word again (C1 "unabhängiges" of
+40 r12 in 38 r11 and 38 r17; C2 "Dingen" of 111 r11 in 111 r14 three times and in 110 r18).  Two are negative
+controls where it has it in none of the three rows (N1 "Versuch", N2 "vollständiges").
+*Part 2, six rows*: list every sign in ordinary notation with its place and what stands after it.  Two rows
+are the prediction (111 r11, 111 r14), four are controls (111 r12 with A, a, ε; 111 r13 with none; 38 r15;
+110 r15).
+Two judges on the same packet, one Sonnet and one Opus, each in its own folder with the usual rules; the key
+(`key.json`) stays outside the folders.  The spans of targets and partners I set by eye on the row images
+after reading the predictions: I am not blind, the judges are.  None of the six reserved pages is used.
+
+**Scoring, fixed now.**  A span a judge gives names an outline of the key if the two overlap by at least half
+of the shorter.  A positive control is right if the judge's closest outline is a partner; a negative one if
+the judge answers `none`.  P1 holds for a judge if its closest outline is the bracketed one of 110 r19 and
+it calls it the same sign.  P3 holds if its closest outline is the one of 38 r16; it fails if it is the dotted
+word of 38 r11, another outline, or none.  P2 holds if the judge lists no A in 111 r11, exactly one A in
+111 r14 at the place before the outline that b follows, and says that a shorthand outline follows it.
+A judge counts if it has at least three of the four controls of part 1 right.  A prediction is *confirmed* if
+every judge that counts confirms it, *refuted* if every such judge refutes it, else *undecided*.
+
+**Expectation.**  P1 confirmed by both (the two outlines look alike to me, and I know the claim).  P2 confirmed
+by both: it is the easy one, a Latin A is hard to miss.  P3 by at least one of the two: the rival shares the
+stem after its detached sign, so a judge can prefer it.  Controls: the positive ones right for both judges;
+I expect the negative ones to be the weak side (a judge asked to find tends to find), at least one wrong
+answer among the four.
+
+**Decision rule.**  If at least two of the three predictions are confirmed and none refuted, with at least one
+judge counting: the two closing items of the H63 brief (one prediction about the ink that another reader can
+check; the strongest objection) go into the standard brief of stage 8b, and the blind check is entered in the
+report as stage 8c with this script.  If a prediction is refuted, the answer's reading that rests on it is
+entered as contradicted in the doubts file and the stage is still kept (it did its work).  If no judge counts,
+nothing is concluded about the predictions and the design has failed.  Three predictions are an existence
+test of the procedure, not a rate.
