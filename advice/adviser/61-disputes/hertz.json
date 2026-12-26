@@ -1,0 +1,38 @@
+{
+  "-ungen": {
+    "at_least_target": 4,
+    "measured": 18,
+    "median": 1.8388,
+    "n": 18,
+    "pages": 11
+  },
+  "der": {
+    "at_least_target": 3,
+    "measured": 135,
+    "median": 0.9434,
+    "n": 148,
+    "pages": 66
+  },
+  "die": {
+    "at_least_target": 2,
+    "measured": 106,
+    "median": 0.9238,
+    "n": 123,
+    "pages": 50
+  },
+  "height_ratio": 2.0345,
+  "untersuchung": {
+    "at_least_target": 0,
+    "measured": 1,
+    "median": 2.0192,
+    "n": 1,
+    "pages": 1
+  },
+  "überlegung": {
+    "at_least_target": 2,
+    "measured": 4,
+    "median": 1.9537,
+    "n": 4,
+    "pages": 4
+  }
+}

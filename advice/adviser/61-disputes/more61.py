@@ -46,7 +46,7 @@ def report():
         if y is not None and y not in c.pair:
             raise ValueError("outside choices")
 
-        def cost(word):
+        def cost(word, k=k, a=a, q=q):
             return distance(ref[k], a[: q.i] + (word,) + a[q.i + 1 :])
 
         base = cost(old)

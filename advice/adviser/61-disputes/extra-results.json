@@ -1,0 +1,42 @@
+{
+  "agreement": {
+    "abstain": 1,
+    "changes": 4,
+    "harm": 0,
+    "possible": 5,
+    "save": 3,
+    "sites": 25
+  },
+  "all": {
+    "abstain": 1,
+    "changes": 4,
+    "harm": 0,
+    "possible": 5,
+    "save": 3,
+    "sites": 27
+  },
+  "further_page": {
+    "abstain": 0,
+    "changes": 0,
+    "harm": 0,
+    "possible": 1,
+    "save": 0,
+    "sites": 6
+  },
+  "not_agreement": {
+    "abstain": 0,
+    "changes": 0,
+    "harm": 0,
+    "possible": 0,
+    "save": 0,
+    "sites": 2
+  },
+  "seen_page": {
+    "abstain": 1,
+    "changes": 4,
+    "harm": 0,
+    "possible": 4,
+    "save": 3,
+    "sites": 21
+  }
+}
