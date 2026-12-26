@@ -1569,10 +1569,10 @@ def main():
     p = sub.add_parser("mendjoin"); p.add_argument("mend"); p.add_argument("mref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--brief", default="scholar_mendjoin.md"); p.set_defaults(f=cmd_mendjoin)
     p = sub.add_parser("mendjoinscore"); p.add_argument("dest"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_mendjoinscore)
     p = sub.add_parser("falsemark"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--brief", default="scholar_falsemark.md"); p.set_defaults(f=cmd_falsemark)
-    p = sub.add_parser("mendref"); p.add_argument("mend"); p.add_argument("dest"); p.add_argument("--brief", default="scholar_referee2.md")
+    p = sub.add_parser("mendref"); p.add_argument("mend"); p.add_argument("dest"); p.add_argument("--brief", default="scholar_referee2.md"); p.add_argument("--unmended", action="store_true", help="control: the folders hold the answers as they were before mending")
     p.add_argument("--labels", action="store_true", help="give the referee the labels of the first table (labels.tsv) to keep: then mendscore --after needs no join"); p.set_defaults(f=cmd_mendref)
     p = sub.add_parser("mendscore"); p.add_argument("mend"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true")
-    p.add_argument("--after", help="the folder of the second referees (mendref)"); p.set_defaults(f=cmd_mendscore)
+    p.add_argument("--after", help="the folder of the second referees (mendref)"); p.add_argument("--out", help="file name for the counts in MEND (default mendscore.json)"); p.set_defaults(f=cmd_mendscore)
     p = sub.add_parser("refsplit"); p.add_argument("answers"); p.add_argument("ref"); p.add_argument("--steps", default="steps.tsv"); p.set_defaults(f=cmd_refsplit)
     p = sub.add_parser("ledgerscore"); p.add_argument("out"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_ledgerscore)
     p = sub.add_parser("history"); p.add_argument("mend", nargs="+"); p.add_argument("--last"); p.add_argument("--also", action="append"); p.add_argument("--show", action="store_true")
@@ -2267,6 +2267,7 @@ def cmd_mendref(a):
     cfg = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config"); out = []; T = collections.Counter()
     for x in json.load(open(f"{a.mend}/readers/index.json")):
         src = f"{a.mend}/readers/{x['reader']}"
+        plain = getattr(a, "unmended", False)                 # control: the answer as the first referee had it, for a second draw of the referee
         if not os.path.exists(f"{src}/done.txt") or not os.path.exists(f"{src}/answer_v2.md"):
             T["not handed in"] += 1; continue
         d = f"{a.dest}/readers/{x['reader']}"; os.makedirs(f"{d}/checks")
@@ -2275,23 +2276,24 @@ def cmd_mendref(a):
         for f in ("proof", "tools", "units", "tables"):
             if os.path.isdir(f"{src}/{f}"):
                 shutil.copytree(f"{src}/{f}", f"{d}/{f}", symlinks=True)
-        shutil.copy(f"{src}/answer_v2.md", f"{d}/proof/answer.md")
+        if not plain:
+            shutil.copy(f"{src}/answer_v2.md", f"{d}/proof/answer.md")
         for f in ("steps", "verdict", "changes"):             # an argued answer (stage 8b) is mended with its table, verdict line and readings
-            if os.path.exists(f"{src}/{f}_v2.tsv"):
+            if os.path.exists(f"{src}/{f}_v2.tsv") and not plain:
                 shutil.copy(f"{src}/{f}_v2.tsv", f"{d}/proof/{f}.tsv"); T[f"with the mender's {f}"] += 1
-        if os.path.exists(f"{src}/checks/run_all.py"):        # the mender's programs replace the first reader's
+        if os.path.exists(f"{src}/checks/run_all.py") and not plain:        # the mender's programs replace the first reader's
             shutil.rmtree(f"{d}/proof/checks", ignore_errors=True); shutil.copytree(f"{src}/checks", f"{d}/proof/checks", symlinks=True); T["with the mender's programs"] += 1
         shutil.copy(os.path.join(cfg, a.brief), f"{d}/TASK.md")
         if os.path.exists(f"{d}/tools/search.py"):            # the mender had the search: the referee can open the rows a step cites
             if os.path.exists(f"{d}/tools/NEED_FIRST"):
                 os.remove(f"{d}/tools/NEED_FIRST")
-            open(f"{d}/TASK.md", "a", encoding="utf-8").write(open(os.path.join(cfg, "scholar_search", "REFEREE_MEND.md"), encoding="utf-8").read()); T["with the search tool"] += 1
+            open(f"{d}/TASK.md", "a", encoding="utf-8").write(open(os.path.join(cfg, "scholar_search", "REFEREE_PLAIN.md" if plain else "REFEREE_MEND.md"), encoding="utf-8").read()); T["with the search tool"] += 1
         if getattr(a, "labels", False):                       # the labels of the table the mender was given, and no other column of it
             st, _ = _steps(f"{src}/referee/steps.tsv")
             open(f"{d}/labels.tsv", "w", encoding="utf-8").write("".join(q[0].strip() + "\n" for q in st))
             open(f"{d}/TASK.md", "a", encoding="utf-8").write(open(os.path.join(cfg, "scholar_referee_labels.md"), encoding="utf-8").read()); T["with the labels of the first table"] += 1
-        out.append(dict(reader=x["reader"], of=x["of"], verdict=x.get("verdict"), planted=bool(x.get("planted")), flaw=x.get("flaw"), brief=a.brief, mended=True, marks_before=x["marks"]))
-        T["folders for second referees"] += 1
+        out.append(dict(reader=x["reader"], of=x["of"], verdict=x.get("verdict"), planted=bool(x.get("planted")), flaw=x.get("flaw"), brief=a.brief, mended=not plain, marks_before=x["marks"]))
+        T["folders for second referees"] += 1; T["of them with the answer as it was before mending (control)"] += plain
     json.dump(out, open(f"{a.dest}/readers/index.json", "w"), indent=1, ensure_ascii=False)
     if any(x["planted"] for x in out):
         json.dump([x["reader"] for x in out if x["planted"]], open(f"{a.dest}/planted.json", "w"))
@@ -2684,7 +2686,7 @@ def cmd_mendscore(a):
                 print(f"      second referee: {v}; marked {[q[0][:44] for q in marked]}")
     for k in sorted(T):
         print(f"{k}: {T[k]}")
-    json.dump(dict(T), open(f"{a.mend}/mendscore.json", "w"), indent=1)
+    json.dump(dict(T), open(f"{a.mend}/{getattr(a, 'out', None) or 'mendscore.json'}", "w"), indent=1)
 
 
 def objected_lines(ws):

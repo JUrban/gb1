@@ -17347,3 +17347,72 @@ two-pass local reader against the Opus chain on the development folds, with audi
 reader (reduced strips, a fixed grid of examples).  Their totals: optical reading 951 word errors on 3,247
 words, local reader after ink 851, Opus after ink 491.  Nothing in them asks me for a run; none of their
 code run.
+
+## H65 result: the mender of an argued answer passes its rule; what the round does not show (26 Dec 2026, 23:44 UTC)
+
+Five Sonnet second referees on the mended answers (brief `scholar_referee_argue.md`, the first referees'
+prompt, plus the search tool and its note), two at a time: 640,862 tokens, 141 tool calls, "outside paths:
+none" for all five.  With the menders 1,358,234 tokens.  Scored by `mendscore … --rerun --after` and
+`refsplit … --steps steps_v2.tsv` (stored as `mendscore_h65.json`, `refsplit.json`); counts only.
+
+| | expected | found |
+|---|---|---|
+| second referees' verdicts | no *does not stand* | 5 of 5 *stands, with a gap* (the first referees: the same 5) |
+| of the 25 marks, marked again | at most 4 | **2** (both on steps the reader had supplied) |
+| objections on page steps | at most 6 | **3** of 45 (before: 14 of 47) |
+| all objections | | 9 of 102 steps (before: 25 of 102): lecture 1 of 6 (3 of 8), supplied 5 of 47 (8 of 47) |
+| claims entered as not true | | 0 (before: 7) |
+| marks on steps that had none | | 7 (page 3, lecture 1, supplied 3) |
+
+**The rule** (at least 20 of 25 answered with the three columns: 24; at most 5 marked again: 2): the brief
+`scholar_mend_argue.md` with the search tool **is adopted** as the mender of stage 8b.  The label 10b that
+the registration named is already in use in the report (the referee of a mended proof); it is entered as
+**10d**.  **The diagnosis** (0 of 14 *reads otherwise*): the first referees' objections to page steps on
+1927 are not objections to the machine reading.  None of the 14 comes back; the second referees, who opened
+the cited rows (5 of 5 searched, 106 calls), enter the page steps as where the reader says in 36 of 45 and
+*in part* in 9, none as *no*.
+
+**What the round does not show.**  (1) The verdict word does not move: five times *stands, with a gap*
+before, five times after, certainty 70 to 82 both times.  Mending changes which steps are marked, not what
+the referee says of the whole.  (2) Seven new marks, all on steps whose line of the table the mender had
+not touched (the menders changed 3 unmarked lines; no label was dropped or added).  Those are the second
+draw of the referee seeing what the first passed: 7 of the 77 steps the first referee had passed.  (3) So a
+second draw alone would not have marked all 25 again either.  If the two draws were exchangeable and the
+mending did nothing, as many marks should go as come: 7.  23 went.  A sign test on 23 against 7 gives 0.005
+two-sided; the steps of one answer are not independent, and the second referees had a tool the first had
+not, so this is an indication and not the control.  On the one answer that had a second first referee (the
+Opus one of H62) the two agree on 3 of the Sonnet referee's 8 marks.
+
+One slip to record: my counting script printed the second column of the referees' search logs, so four
+two-word search phrases of the referees came before my eyes.  Nothing else of the answers or reports has.
+
+## H66 registered: the control H65 lacks, a second referee draw on the unmended answers (26 Dec 2026, 23:44 UTC)
+
+*Question.*  Of the 25 marks, how many does a second Sonnet referee with the search tool make again when
+the answer has **not** been mended?  Only the difference to that number is the mender's.
+
+*Design.*  The same five answers of 1927 as the first referees had them, one new Sonnet referee each, the
+prompt and brief of the H65 second referees, the same tool and rows file.  Built by
+`mendref data/loop/L11/mend_argue/r1927 data/loop/L11/mend_argue/ref_unmended --brief scholar_referee_argue.md
+--unmended` (new option: `proof/` stays the reader's; the tool note is `config/scholar_search/REFEREE_PLAIN.md`,
+which is `REFEREE_MEND.md` without the words "The answer you are given was revised once by its writer, who
+had"; a test checks both).  Two at a time.  About 640,000 Sonnet tokens.  Scored by
+`mendscore data/loop/L11/mend_argue/r1927 --after data/loop/L11/mend_argue/ref_unmended --out mendscore_h66.json`
+(the join of the 25 marks with the control referee's table; the labels are the reader's own) and `refsplit`
+on the reader's tables.  Counts only, as for all of 1927.
+
+*Expectation.*  Marked again 12 to 18 of 25 (exchangeability says 18; the tool may let a referee find the
+missing condition itself and pass the step, which lowers it); of the 14 page-step marks 6 to 11 again; new
+marks on steps the first referee passed 5 to 10; all five *stands, with a gap* or one *does not stand*.
+
+*Rule.*  Marked again without mending:
+* **10 or more:** the fall to 2 is in the main the mender's; stage 10d stays as adopted and the report gives
+  both numbers.
+* **5 or fewer:** the fall is the draw and the tool.  The report then says of the mender only that it
+  answers the marks and names its sources; the criterion "the second referee marks at most 5 again" is
+  withdrawn as uninformative, and what is tried next is the search tool for the *first* referee of stage 9d.
+* **6 to 9:** both; the report gives both numbers, the stage stays, and a later round counts a mender as
+  successful only if it leaves at most half of what the control draw leaves.
+
+*What it cannot show.*  One draw an arm, one family, five answers.  The note for the control referee differs
+from the second referees' by one clause.

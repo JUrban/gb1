@@ -425,3 +425,24 @@ def test_a_line_answers_one_mark_and_s1_is_no_part_of_s11():
     after = [["S1", "yes", "-", "yes", "-"], ["S11", "yes", "-", "no: the case is missing", "-"], ["S2 / first part", "yes", "-", "yes", "-"], ["S2 / second part", "yes", "-", "no", "-"]]
     J = SL.mend_join(["S1", "S2", "S11"], [fake("S1"), fake("S2"), fake("S11")], after)
     assert J["second referee on a marked step: marked again"] == 2 and J["second referee on a marked step: follows"] == 1 and J["second referee: marks on steps that had none"] == 0
+
+
+def test_the_control_folder_holds_the_answer_as_it_was_before_mending():
+    import tempfile, argparse, json
+    with tempfile.TemporaryDirectory(dir=os.path.dirname(os.path.abspath(__file__))) as d:
+        src = f"{d}/mend/readers/g01"; os.makedirs(f"{src}/proof/checks"); os.makedirs(f"{src}/checks"); os.makedirs(f"{src}/tools")
+        for name, text in (("ITEM.md", "item"), ("lecture_v3.md", "lecture"), ("done.txt", "done"), ("answer_v2.md", "the mended answer"), ("steps_v2.tsv", "S1\tx\ty\tsupplied\t-\thand\n"),
+                           ("proof/answer.md", "the first answer"), ("proof/steps.tsv", "S1\tx\ty\ton the page\t-\thand\n"), ("proof/checks/run_all.py", "print('first')\n"),
+                           ("checks/run_all.py", "print('mended')\n"), ("tools/search.py", "pass\n"), ("tools/NEED_FIRST", "")):
+            open(f"{src}/{name}", "w").write(text)
+        json.dump([dict(reader="g01", of="g01", marks=["S1"])], open(f"{d}/mend/readers/index.json", "w"))
+        for dest, plain in (("ref", False), ("ctl", True)):
+            SL.cmd_mendref(argparse.Namespace(mend=f"{d}/mend", dest=f"{d}/{dest}", brief="scholar_referee_argue.md", unmended=plain, labels=False))
+        rd = lambda p: open(f"{d}/{p}").read()
+        assert rd("ref/readers/g01/proof/answer.md") == "the mended answer" and rd("ctl/readers/g01/proof/answer.md") == "the first answer"
+        assert "supplied" in rd("ref/readers/g01/proof/steps.tsv") and "on the page" in rd("ctl/readers/g01/proof/steps.tsv")
+        assert "mended" in rd("ref/readers/g01/proof/checks/run_all.py") and "first" in rd("ctl/readers/g01/proof/checks/run_all.py")
+        assert "revised once" in rd("ref/readers/g01/TASK.md") and "revised once" not in rd("ctl/readers/g01/TASK.md") and "tools/search.py" in rd("ctl/readers/g01/TASK.md")
+        assert not os.path.exists(f"{d}/ctl/readers/g01/tools/NEED_FIRST") and not os.path.exists(f"{d}/ctl/readers/g01/mend.tsv")
+        i = json.load(open(f"{d}/ctl/readers/index.json"))[0]
+        assert i["mended"] is False and i["marks_before"] == ["S1"]
