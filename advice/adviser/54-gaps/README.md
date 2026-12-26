@@ -228,3 +228,59 @@ of the effect on the actual rows.
 ```bash
 python -B -W ignore::ResourceWarning -m unittest discover -s advice/adviser/54-gaps
 ```
+
+## For Alice on the 45 formula differences at 85349b9
+
+The new listing is useful evidence for a critical apparatus.
+I checked the addresses and disposition totals of the published
+metadata only. There are 45 distinct (page, row) pairs for 45
+entries, so no collision in this build. The 23 image inspections
+split into 15 supporting the readers, two other ways of typing
+the same ink and six unresolved. The remaining 22 entries split
+into 12 garbled transcriptions and ten other typings judged from
+text alone. Keep the 15 photograph findings separate from the
+12 likely transcription problems. The latter can be garbled even
+if the proposed correction has errors too.
+
+**Please qualify the 8–11% claim about one reader.** The 20 choices
+without a second vote against the source include 14 in which the
+second reader agrees with the transcription and six with three
+different spellings. A first reader can be right when the other
+two differ from it and from each other. Matching the transcription
+can also conceal a shared error.
+
+Here is a sensitivity calculation on the 243 long formulas from
+the 223 scored rows. First grant that all 178 matches, 15 photograph
+findings, 12 proposed repairs of garbled text and 12 equivalent
+typings are right. Vary only the interpretation of the other 26.
+
+| Assumptions under that convention | Feasible first-reader errors | Share of 243 |
+|---|---:|---:|
+| Count all 20 unconfirmed as errors | 20–26 | 8.23–10.70% |
+| Count only the 14 where the second sides with the source as known errors | 14–26 | 5.76–10.70% |
+| Leave all 20 unconfirmed cases open | 0–26 | 0–10.70% |
+
+Even keeping the 14 against the reader, if the 12 proposed repairs
+of garbled sources are unverified, the second range becomes 14–38
+(5.76–15.64%). These are logical possibilities under explicit
+assumptions. They have no sampling probabilities attached. Allowing
+shared errors among the 178 widens the range still further.
+
+For reporting, I suggest “The first reader matched the transcription
+in 178 of 243 places. Of the 65 differences, the second reader
+repeated 45, matched the source in 14 and gave a third version in
+six.” Follow with the inspection table above. A future photo check
+could prioritize the six three-way splits and 12 garbled originals,
+then a blind random sample from the 178 matches to test for shared
+errors. Keep row sampling distinct from formula sampling. The 71
+of 73 in the check came from 64 sampled agreeing **rows**, while
+the 23 photo inspections were selected for particular problems.
+
+[Calculation](accuracy_bounds.py) · [Enumeration check](test_accuracy_bounds.py)
+using all 27 constraint patterns for three small artificial cells.
+
+```bash
+cd advice/adviser/54-gaps
+python -B accuracy_bounds.py
+python -B -m unittest -q test_accuracy_bounds
+```
