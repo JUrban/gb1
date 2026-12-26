@@ -1,0 +1,68 @@
+{
+  "panels": {
+    "pilot": {
+      "groups": {
+        "unsupported": {
+          "emitted": 13,
+          "unscored": 5,
+          "undeclared": 2,
+          "n": 7,
+          "hits": 3,
+          "short_kept": 6
+        },
+        "supported": {
+          "emitted": 17,
+          "unscored": 4,
+          "undeclared": 2,
+          "n": 11,
+          "hits": 10,
+          "short_kept": 0
+        }
+      },
+      "short_failed": 0
+    },
+    "fold0": {
+      "groups": {
+        "unsupported": {
+          "emitted": 67,
+          "unscored": 43,
+          "undeclared": 5,
+          "n": 22,
+          "hits": 8,
+          "short_kept": 16
+        },
+        "supported": {
+          "emitted": 50,
+          "unscored": 27,
+          "undeclared": 5,
+          "n": 19,
+          "hits": 6,
+          "short_kept": 0
+        }
+      },
+      "short_failed": 0
+    }
+  },
+  "groups": {
+    "unsupported": {
+      "hits": 11,
+      "n": 29,
+      "ratio": [
+        12,
+        31
+      ]
+    },
+    "supported": {
+      "hits": 16,
+      "n": 30,
+      "ratio": [
+        17,
+        32
+      ]
+    }
+  },
+  "constant": [
+    28,
+    61
+  ]
+}

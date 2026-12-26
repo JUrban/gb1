@@ -54,7 +54,7 @@ def events(first, final, ref, decl):
         addressed = (i is not None and len(exact) == 1 and reported == exact[0]
                      and first.count(src) == final.count(dest) == 1 and clean.get(i) == j and j in unique)
         correct = None if ref is None else gold[j] is not None and ref[gold[j]] == dest
-        yield dict(kind="inserted" if src is None else "substitution", category=cat,
+        yield dict(position=j, kind="inserted" if src is None else "substitution", category=cat,
                    preferred_category=preferred_cat, reversed_category=reverse[j][1],
                    sure=reported[2] if reported else None, preferred_sure=preferred[2] if preferred else None,
                    reversed_sure=matches[-1][2] if matches else None,

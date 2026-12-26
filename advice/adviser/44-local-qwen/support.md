@@ -52,3 +52,38 @@ separate from the existing group-routing test. It measures the
 correctness of emitted edits and says nothing about deleted words
 or omissions. No modification of a reading, displayed confidence
 or notebook procedure.
+
+## Fit on 20 pages
+
+[Implementation](support.py) · [Frozen counts](support-fit.json) · [Checks](test_support.py)
+
+| Panel | Supported hits | Unsupported hits | Difference in percentage points |
+|---|---:|---:|---:|
+| Four pilot pages | 10/11 | 3/7 | +48.1 |
+| Sixteen fold 0 pages | 6/19 | 8/22 | −4.8 |
+| Pooled training sample | 16/30 | 11/29 | +15.4 |
+
+**The effect reversed on fold 0.** The pooling rule was fixed in
+advance, so carry the two fractions **17/32** and **12/31** into the
+next test. The pilot and fold 0 also differ in recogniser conditions
+and whether a continuation is supplied. The pooled difference does
+not show that the feature will transfer. In all 30 supported scored
+cases the short reader changed the line. There were no forward
+fallbacks. Two runs of the fit agreed and reproduced the original
+token counts, raw and table scores, and the anchored subset before
+joining support.
+
+Use the original [pilot](README.md), [continuations](next-plan.md)
+and [numbered choices](choice-plan.md). The second command reads
+only the sealed [fold 1 experiment](selective1.md) and its score
+file after completion. Its estimates come from the checked-in
+counts. Both steps are offline.
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_support test_confidence_audit test_shared_words test_selective1_eval)
+python -B "$D/support.py" fit --data "$DATA" --pilot "$RUN" --later "$NEXT" \
+    --packet "$EARLY" --choice "$CHOICE" > "$WORK/fit.json"
+cmp "$D/support-fit.json" "$WORK/fit.json"
+python -B "$D/support.py" test --data "$DATA" --packet "$FOLD1" --out "$SHORT" --gpu "$FULL"
+```
