@@ -22,19 +22,22 @@ def parse(lines):
 
 
 def convert(root, expected):
+    return remap(root, expected, MAP, REV, FOLDERS, order(resources()))
+
+
+def remap(root, expected, map_sha, revision, folders, originals):
     raw = (root/"map.json").read_bytes()
-    require(digest(raw) == MAP, "Unexpected packet map")
+    require(digest(raw) == map_sha, "Unexpected packet map")
     mapping = json.loads(raw)
-    require(mapping["revision"] == REV, "Unexpected source revision")
+    require(mapping["revision"] == revision, "Unexpected source revision")
     folder = root/"reader"
     for name, value in mapping["inputs"].items():
         require(digest((folder/name).read_bytes()) == value, "Reader input changed")
     raw = (folder/"answers.tsv").read_bytes()
     require(digest(raw) == expected, "Unexpected reader digest")
     rows = parse(raw.decode().splitlines())
-    originals = order(resources())
-    require(len(rows) == len(originals) == 132, "Incomplete reading")
-    result = {k: {} for k in FOLDERS}
+    require(len(rows) == len(originals) == len(mapping["sheets"]), "Incomplete reading")
+    result = {k: {} for k in folders}
     for key, values in rows.items():
         item = mapping["sheets"][key]
         path = item["path"]
@@ -45,12 +48,15 @@ def convert(root, expected):
     return result
 
 
-def export(result, out):
+def export(result, out, roster=None):
+    if roster is None:
+        roster = {folder: IDS for folder in FOLDERS}
+    require(result.keys() == roster.keys(), "Different folders")
     hashes = []
-    for key in FOLDERS:
+    for key, ids in roster.items():
         answers = result[key]
-        require(sorted(answers) == list(IDS), "Unexpected roster")
-        payload = "".join("\t".join((i, *answers[i]))+"\n" for i in IDS).encode()
+        require(sorted(answers) == list(ids), "Unexpected roster")
+        payload = "".join("\t".join((i, *answers[i]))+"\n" for i in ids).encode()
         target = out/key/"answers.tsv"
         target.parent.mkdir(parents=True, exist_ok=True)
         if not target.exists():
