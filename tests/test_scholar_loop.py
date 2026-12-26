@@ -190,3 +190,12 @@ def test_join_counts_takes_the_table_over_the_joiners_word():
     assert t["the joiner's word differs from the table"] == 1 and t["marked again: same matter"] == 1
     assert t["second referee: marks on steps marked before"] == 2 and t["second referee: marks on steps that had none"] == 1
     assert SL.join_counts(["9"], [["9", "nine | ten", "follows", "-"]], (["nine"], []))["lines named that are not in the second table"] == 1
+
+
+def test_mend_join_reads_a_step_cut_into_parts_under_its_label():
+    marks = ["2.8", "C3", "4(a)"]; rows = [["2.8", "mended", "", "yes", "x"], ["C3", "mended", "", "yes", "x"], ["4(a)", "corrected", "", "no", "x"]]
+    after = [["2.8 / first case", "", "", "yes"], ["2.8 / second case", "", "", "no: the case is not covered"], ["C3 / (1)", "", "", "yes"], ["C3 / (2)", "", "", "yes"],
+             ["4(a)", "", "", "yes"], ["5", "", "", "no: new"], ["2.80", "", "", "no: another step"]]
+    T = SL.mend_join(marks, rows, after)
+    assert T["second referee on a marked step: marked again"] == 1 and T["second referee on a marked step: follows"] == 2
+    assert T["marked steps found in the second table as parts (label / part)"] == 2 and "second referee on a marked step: step not in the second table" not in T

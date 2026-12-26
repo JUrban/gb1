@@ -15167,3 +15167,30 @@ tokens (at most 1.6 million).  The afternoon in all: Opus 75 readers, 6,320,834 
 **Checked from outside.**  The adviser's `60-mending/audit.py` (read in full, then run on the folders of H50)
 gives 22 marks, 19 answered *mended* and 3 *corrected*, 3 extra rows, and no step marked before that the
 second referee enters as "no": the counts of H50.
+
+## H57 registered: the referee of a mended proof is given the labels of the first table, so that no join is needed (26 Dec 2026, 16:20 UTC)
+
+**Why.**  Counting the marks that come back needs a join of two referees' tables, and it cost a reader a proof
+(about 37 thousand tokens) because the second referee names and cuts the steps in its own way: on the 1927
+proofs of H52 the script found 2 of 16 marks under their label.  The cheaper way, noted in the report as not
+tried: tell the referee the labels.
+
+**Design.**  `mendref --labels` writes `labels.tsv` (the first column of the table the mender was given: labels
+only, no mark, no reason) and adds `config/scholar_referee_labels.md` to the brief: the same step keeps its
+label; a step cut into several lines keeps the label, then ` / ` and a word of the referee's own; other steps
+get new labels.  `mendscore --after` now reads the lines `label / part` as the parts of one step (test
+added).  Run on the four once-mended 1927 proofs of H52 (16 marks), a new Sonnet referee each, second brief.
+Beside it stand the Sonnet referees of H52 on the same proofs without labels: 2 of 16 marks found by label;
+by the joiners 12 follow, 3 are marked again, 1 is not treated; 10 of 109 steps marked; *stands* 1, *with a
+gap* 3.
+
+**Expectation.**  At least 14 of the 16 marks are found under their label (one line or parts); the referees
+mark between 6 and 14 steps; between 1 and 5 of the 16 are marked again.
+
+**Decision rule.**  If at least 14 of 16 are found by label and the number of steps marked lies between 5 and
+15 (four proofs cannot show more than that the labels do not visibly change how a referee marks):
+`mendref --labels` becomes the way the referee of a mended proof is run, and the join stage stays as the
+fallback for marks the script does not find.  Otherwise the join stage stays as it is.
+
+**Cost.**  Four Sonnet referees, about 0.4 million tokens; with it the Sonnet total of the afternoon stays
+inside the two amounts I announced (6.0 and 1.6 million).  Started before 16:40; counts only (1927).

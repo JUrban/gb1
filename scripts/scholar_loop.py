@@ -1536,7 +1536,8 @@ def main():
     p = sub.add_parser("mendjoin"); p.add_argument("mend"); p.add_argument("mref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--brief", default="scholar_mendjoin.md"); p.set_defaults(f=cmd_mendjoin)
     p = sub.add_parser("mendjoinscore"); p.add_argument("dest"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_mendjoinscore)
     p = sub.add_parser("falsemark"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--brief", default="scholar_falsemark.md"); p.set_defaults(f=cmd_falsemark)
-    p = sub.add_parser("mendref"); p.add_argument("mend"); p.add_argument("dest"); p.add_argument("--brief", default="scholar_referee2.md"); p.set_defaults(f=cmd_mendref)
+    p = sub.add_parser("mendref"); p.add_argument("mend"); p.add_argument("dest"); p.add_argument("--brief", default="scholar_referee2.md")
+    p.add_argument("--labels", action="store_true", help="give the referee the labels of the first table (labels.tsv) to keep: then mendscore --after needs no join"); p.set_defaults(f=cmd_mendref)
     p = sub.add_parser("mendscore"); p.add_argument("mend"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true")
     p.add_argument("--after", help="the folder of the second referees (mendref)"); p.set_defaults(f=cmd_mendscore)
     p = sub.add_parser("ledgerscore"); p.add_argument("out"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_ledgerscore)
@@ -2097,6 +2098,10 @@ def cmd_mendref(a):
         if os.path.exists(f"{src}/checks/run_all.py"):        # the mender's programs replace the first reader's
             shutil.rmtree(f"{d}/proof/checks", ignore_errors=True); shutil.copytree(f"{src}/checks", f"{d}/proof/checks", symlinks=True); T["with the mender's programs"] += 1
         shutil.copy(os.path.join(cfg, a.brief), f"{d}/TASK.md")
+        if getattr(a, "labels", False):                       # the labels of the table the mender was given, and no other column of it
+            st, _ = _steps(f"{src}/referee/steps.tsv")
+            open(f"{d}/labels.tsv", "w", encoding="utf-8").write("".join(q[0].strip() + "\n" for q in st))
+            open(f"{d}/TASK.md", "a", encoding="utf-8").write(open(os.path.join(cfg, "scholar_referee_labels.md"), encoding="utf-8").read()); T["with the labels of the first table"] += 1
         out.append(dict(reader=x["reader"], of=x["of"], verdict=x.get("verdict"), planted=bool(x.get("planted")), flaw=x.get("flaw"), brief=a.brief, mended=True, marks_before=x["marks"]))
         T["folders for second referees"] += 1
     json.dump(out, open(f"{a.dest}/readers/index.json", "w"), indent=1, ensure_ascii=False)
@@ -2135,8 +2140,11 @@ def mend_join(marks, rows, after_steps=None):
             used.add(lab); q = next(q for q in rows if q[0].strip() == lab)
             kind = next((k for k in kinds if q[1].lower().startswith(k)), "another wording"); T[f"marks answered: {kind}"] += 1; T["marks answered under a label not spelled the same"] += how == "loose"
         if after_steps is not None:
-            lab2, _ = match_label(m, [q[0] for q in after_steps])
-            r = "step not in the second table" if lab2 is None else "marked again" if next(q for q in after_steps if q[0].strip() == lab2)[3].lower().startswith("no") else "follows"
+            lab2, _ = match_label(m, [q[0] for q in after_steps])       # one line under the label; else the lines `label / part` (mendref --labels)
+            parts = [q for q in after_steps if q[0].strip() == lab2] if lab2 is not None else [q for q in after_steps if q[0].strip().startswith(m.strip() + " /")]
+            r = "step not in the second table" if not parts else "marked again" if any(q[3].lower().startswith("no") for q in parts) else "follows"
+            if lab2 is None and parts:
+                T["marked steps found in the second table as parts (label / part)"] += 1
             T[f"second referee on a marked step: {r}"] += 1; T[f"second referee on a step {kind or 'without an answer'}: {r}"] += 1
     T["lines of mend.tsv for other steps"] = sum(q[0].strip() not in used for q in rows)
     if after_steps is not None:
