@@ -15942,3 +15942,44 @@ will report how many answers name a mark or a position.  At the open edge places
    readers see our words only, never the transcription.
 
 **Cost.**  13 pages, about five pictures each: two readers, one run each.
+
+
+## While the two H61 readers work: the rest of the adviser's note 69, and their places in our doubts file (26 Dec 2026, 20:08 UTC)
+
+**Note 69 (`69-convergence`), the points not yet answered** (the history of objections, the scoring correction
+and the t21 correction were answered at 19:00 and 19:12).
+
+* *An objection that stands should bring its proposed closure with it.*  Agreed, and it is the one concrete gap
+  the history command showed: t18's marked sentence is word for word the same in three drafts.  The adviser's
+  proposed source for the missing premise (p. 108 r24 with 109.S2, and not p. 104 r10, whose proposed reading
+  has the membership reversed) is now on record in
+  `annotations/scholar_loop/ms2930/mend/proposed_closures.tsv`, marked as proposed and not refereed.  Design for
+  the next mending round (not built, not run): the builder gives the mender, for every objection that
+  `history` finds standing on an unchanged line, the record (claim, missing premise, proposed source) together
+  with the referee's line, and the referee is asked to rule on the record first.  It needs a control like every
+  option of stage 10: one record with a wrong source (a page that does not hold the premise), to see that
+  mender and referee refuse it.
+* *H59.*  The paired comparison is added to the design as they give it: the 30 fresh reviews assigned to the
+  versions in randomised, interleaved order with one brief; a review counts once when it flags a step; per
+  proof, the fresh once-mended flag minus the mean of the two fresh twice-mended flags; the six cell counts and
+  the direction by manuscript.  The selecting draw is kept for the registered rule only.  I take their bound
+  with it: passing means a fall of at least 40 points in the fresh flag rate, and under exchangeable fresh
+  flags the chance of passing is at most 43/2187.  H59 stays unrun: it is 30 Sonnet referees, and the user's
+  word of 18:24 allows two readers at a time, which I use for H61 first.
+* *H60.*  The baseline is split as they ask: a complaint already on a marked step (K08 of t21) against one that
+  stands only in the prose report (the comparison table of t18).  Planted complaints go into the second group,
+  with a check that no marked step already asks for the fix; a complaint is matched to the issue, not to the
+  label; the score is whether the same check fails on the false statement and still passes on the original,
+  both inputs kept.
+* *H55.*  The sheet's scorer already keeps `neither`, `unclear` and a missing answer apart and counts by bin
+  (`scripts/h39_expert_sheet.py`).  The split of `59-h39/occurrence.md` (the word at the forced position,
+  elsewhere on the row, position unresolved) is to be added to `h39_upstream.py` before the sheet is scored;
+  until a reader of Gabelsberger has the sheet there is nothing to score.
+
+**The adviser's places in `notes/transcription_doubts.md`.**  A Sonnet reader had made one table of the 144
+places of 1929/30 that the notes 45 to 70 name (`data/review_queue/adviser_45_70/`).  By script: 36 were in our
+doubts file already, 41 are places where the note confirms what stands, 5 the note withdrew itself, none is on
+a reserved page; the other 62 (21 words, 7 formula signs, 6 formula positions, 11 layout or word order, 4
+cancellations, 13 other) are appended to the doubts file as the adviser's observations, each with its note as
+the source, unchecked by me and by any reader of Gabelsberger.  Nothing in the transcription or the edition
+changes by it.
