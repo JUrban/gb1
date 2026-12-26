@@ -151,8 +151,10 @@ python pipeline.py local text --out OUT --jobs 2 --reasoning-budget 2048 --prese
 The first command checks that each text request fits in one slot on the running server, including
 the answer and reasoning allowance. It generates no replies. If any request is too large it lists the
 affected groups and exits with an error. The second runs the reader and the third verifies completed
-answers offline. For optional layout and image review, run
-`local layout` and `local look` immediately after preparing the corresponding stage. Check layout findings
+answers offline. After preparing an optional image stage, run
+`python pipeline.py local layout --out OUT --check-context` or
+`python pipeline.py local look --out OUT --check-context` to count the actual images with their prompts.
+This requires the local server's multimodal chat token counter. Omit `--check-context` to read. Check layout findings
 before using them to rearrange rows. The [four-page development results](../advice/adviser/44-local-qwen/budget.md)
 give a first indication of text accuracy. Local confidence values remain provisional. An image confirmation
 alone adds no confidence credit for this reader following the [wrong-strip check](../advice/adviser/44-local-qwen/foil.md).

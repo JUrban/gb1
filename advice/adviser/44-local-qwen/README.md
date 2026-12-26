@@ -61,18 +61,27 @@ Use a fresh private output directory, a [local llama-server](runtime.md) on 127.
 ```bash
 umask 077
 python pipeline.py passes layout --out "$RUN"
+python pipeline.py local layout --out "$RUN" --check-context
 python pipeline.py local layout --out "$RUN" --jobs 2
 # Inspect layout answers before allowing them to change reading order.
 python pipeline.py passes text --out "$RUN"
 python pipeline.py local text --out "$RUN" --check-context
 python pipeline.py local text --out "$RUN" --jobs 2
 python pipeline.py passes look --out "$RUN" --gallery "$GALLERY"
+python pipeline.py local look --out "$RUN" --check-context
 python pipeline.py local look --out "$RUN" --jobs 2
 # Inspect edits and evidence before applying.
 python pipeline.py passes apply --out "$RUN"
 ```
 
-Use the same page selection, context mode and reasoning budget for the check and the read. The check calls the loopback server's `/apply-template` and `/tokenize` endpoints and compares each request plus its output allowance with the per-slot context from `/props`. A negative `minimum_spare` means at least one request is too large. It neither writes to the pass nor checks model file identity. It covers prepared text requests only. Keep the server and settings fixed and use `--verify-cache` separately after generation.
+Use the same page selection, context mode and reasoning budget for the check and the read. For text the check uses the loopback server's `/apply-template` and `/tokenize` endpoints. For layout and image review it submits the exact request, including the inline pictures, to `/v1/chat/completions/input_tokens`. This requires a server that supports image counting, such as the tested b13710 build. Missing or invalid counts stop the check. It compares each prompt plus its full generation allowance with the per-slot context from `/props`. A negative `minimum_spare` means at least one request is too large. No reply is generated or written. Check model file identity separately, keep the server and settings fixed and use `--verify-cache` after generation.
+
+On the three completed pilot layout pages (1, 2, 3) and four image review pages (30, 53, 89, 118), the server counts matched all 32 cached prompt lengths individually. These checks use the original prepared views, including gallery examples. Target rows in layout count the numbered rows shown. The image review count includes only rows with a prepared strip that will be sent.
+
+| Stage | Requests | Images sent | Prompt tokens | Largest prompt plus output allowance | Spare in 16,384 |
+|---|---:|---:|---:|---:|---:|
+| Layout | 3 | 12 | 14,705 | 6,999 | 9,385 |
+| Image review | 29 | 109 | 48,590 | 3,828 | 12,556 |
 
 On the [four-page pilot](budget.md) with a 2,048-token reasoning allowance, the check matched all 17 recorded prompt lengths. The 76 target rows required 81,964 input tokens across requests. The largest request needed 9,860 tokens including the output allowance, leaving 6,524 in the 16,384-token slot. Recheck on your own build.
 

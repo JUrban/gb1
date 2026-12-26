@@ -316,8 +316,8 @@ def _prompt(page: int, rows: list[Row], positions: list[int], examples: list[tup
     return "\n\n".join(parts)
 
 
-def read_page(folder: Path, page: int, ask: Callable) -> dict:
-    """Use only one page's prepared look material and return an image-pass answer."""
+def look_groups(folder: Path, page: int):
+    """Yield the actual row and gallery batches without asking for an answer."""
     root = folder.resolve()
     stem = f"p{page:03d}"
     relative = Path("pages") / f"{stem}.txt"
@@ -340,8 +340,6 @@ def read_page(folder: Path, page: int, ask: Callable) -> dict:
     if missing:
         LOGGER.info("%s: %d rows have no prepared strip", stem, missing)
 
-    reviewed = {}
-    fallbacks = Counter()
     for start in range(0, len(targets), BATCH_SIZE):
         batch = targets[start:start + BATCH_SIZE]
         positions = [pos for pos, _ in batch]
@@ -353,9 +351,17 @@ def read_page(folder: Path, page: int, ask: Callable) -> dict:
         # At a 16 px token stride, a full batch plus gallery uses at most 3276
         # image tokens before model-specific framing tokens.
         tag = f"look-{stem}-r{batch_rows[0].key}-{batch_rows[-1].key}"
-        reply = ask(system=SYSTEM, prompt=_prompt(page, rows, positions, examples), images=images,
-                    schema=_schema(page, batch_rows), max_tokens=512 + 384 * len(batch_rows), tag=tag)
-        answers = _check_shapes(reply, page, batch_rows, tag)
+        yield batch_rows, dict(system=SYSTEM, prompt=_prompt(page, rows, positions, examples), images=images,
+                               schema=_schema(page, batch_rows), max_tokens=512 + 384 * len(batch_rows), tag=tag)
+
+
+def read_page(folder: Path, page: int, ask: Callable) -> dict:
+    """Use only one page's prepared look material and return an image-pass answer."""
+    stem = f"p{page:03d}"
+    reviewed = {}
+    fallbacks = Counter()
+    for batch_rows, request in look_groups(folder, page):
+        answers = _check_shapes(ask(**request), page, batch_rows, request["tag"])
         for row in batch_rows:
             answer, reason = _validate_row(row, answers[row.key])
             if reason:

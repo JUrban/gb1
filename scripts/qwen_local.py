@@ -142,6 +142,17 @@ class Ask:
             raise ValueError("Local server returned invalid token IDs")
         return hashlib.sha256(body).hexdigest(), len(tokens), decode(body)["max_tokens"]
 
+    def image_size(self, **request):
+        """Count the complete body with llama-server's multimodal chat tokenizer."""
+        if not request["images"]:
+            raise ValueError("Image sizing requires prepared views")
+        body = self.body(**request)
+        data = self.server.request("/v1/chat/completions/input_tokens", body)
+        n = data.get("input_tokens") if isinstance(data, dict) else None
+        if type(n) is not int or n <= 0:
+            raise ValueError("Local server returned an invalid image prompt length")
+        return hashlib.sha256(body).hexdigest(), n, decode(body)["max_tokens"]
+
     def __call__(self, *, system, prompt, images, schema, max_tokens, tag):
         body = self.body(system=system, prompt=prompt, images=images, schema=schema,
                          max_tokens=max_tokens, tag=tag)
@@ -265,32 +276,59 @@ def selected_pages(folder, pages):
     return pages
 
 
-def check_text_context(folder, server, pages=None, context="page"):
-    """Count all planned requests including the generation reserve, before starting a pass."""
-    from qwen_text import text_groups
+def planned_requests(stage, folder, pages, context):
+    """Reuse the inference builders. Keep at most one page of images in memory."""
+    if stage == "text":
+        from qwen_text import text_groups
+        instructions = (folder / "INSTRUCTIONS.md").read_text(encoding="utf-8")
+        for p in pages:
+            text = (folder / "pages" / f"p{p:03d}.txt").read_text(encoding="utf-8")
+            yield from text_groups(text, instructions, p, context)
+    elif stage == "look":
+        from qwen_look import look_groups
+        for p in pages:
+            yield from look_groups(folder, p)
+    elif stage == "layout":
+        from qwen_layout import layout_request
+        for p in pages:
+            yield layout_request(folder, p)
+    else:
+        raise ValueError("Unknown reader")
+
+
+def check_context(stage, folder, server, pages=None, context="page"):
+    """Count all planned requests including the generation reserve, without inference."""
+    if stage != "text" and context != "page":
+        raise ValueError("Group context applies only to text passes")
     pages = selected_pages(folder, pages)
     server.check()
     window = server.request("/props")["default_generation_settings"]["n_ctx"]
     if type(window) is not int or window <= 0:
         raise ValueError("Local server did not report a positive per-slot context")
-    instructions = (folder / "INSTRUCTIONS.md").read_text(encoding="utf-8")
     reader = Ask(server, None)
-    longest = total = calls = nrows = required = 0
+    size = reader.text_size if stage == "text" else reader.image_size
+    longest = total = calls = nrows = required = images = 0
     overflow = []
-    for p in pages:
-        text = (folder / "pages" / f"p{p:03d}.txt").read_text(encoding="utf-8")
-        for targets, req in text_groups(text, instructions, p, context):
-            _, n, limit = reader.text_size(**req)
-            nrows += len(targets)
-            calls += 1
-            total += n
-            longest = max(longest, n)
-            required = max(required, n + limit)
-            if n + limit > window:
-                overflow.append(req["tag"])
-    return dict(pages=len(pages), target_rows=nrows, requests=calls, prompt_tokens=total,
-                longest_prompt=longest, context_per_slot=window, required=required,
-                minimum_spare=window-required, oversized_requests=overflow)
+    for targets, req in planned_requests(stage, folder, pages, context):
+        _, n, limit = size(**req)
+        nrows += len(targets)
+        images += len(req["images"])
+        calls += 1
+        total += n
+        longest = max(longest, n)
+        required = max(required, n + limit)
+        if n + limit > window:
+            overflow.append(req["tag"])
+    report = dict(pages=len(pages), target_rows=nrows, requests=calls, prompt_tokens=total,
+                  longest_prompt=longest, context_per_slot=window, required=required,
+                  minimum_spare=window-required, oversized_requests=overflow)
+    if stage != "text":
+        report["images"] = images
+    return report
+
+
+def check_text_context(folder, server, pages=None, context="page"):
+    return check_context("text", folder, server, pages, context)
 
 
 def run(stage, folder, server, pages=None, context="page", jobs=1, preserve_spacing=False, profile=None):
@@ -326,7 +364,7 @@ def arguments(parser):
     check.add_argument("--verify-cache", action="store_true",
                        help="offline check of completed local answers against inputs and cache, no writes")
     check.add_argument("--check-context", action="store_true",
-                       help="text only, count exact prompt and output budgets on the server without generation")
+                       help="count prompt and output budgets on the server without generation")
     parser.add_argument("--timeout", type=int, default=600, help="loopback socket timeout in seconds (default 600)")
     parser.add_argument("--port", type=int, default=PORT, help="llama-server on 127.0.0.1 only")
     parser.add_argument("--reader-profile", type=Path, help="private run identity JSON with verified model hashes")
@@ -340,9 +378,9 @@ def main(a):
         raise ValueError("Expected a positive socket timeout")
     server = client(a.port, a.alias, timeout=a.timeout, reasoning_budget=a.reasoning_budget)
     if a.check_context:
-        if a.step != "text":
-            raise ValueError("--check-context supports prepared text passes only")
-        report = check_text_context(a.out / "passes/text", server, pages, a.context)
+        if a.step != "text" and a.preserve_formula_spacing:
+            raise ValueError("Formula spacing applies only to text passes")
+        report = check_context(a.step, a.out / "passes" / a.step, server, pages, a.context)
         print(json.dumps(report, indent=2))
         if report["oversized_requests"]:
             raise SystemExit("Some requests exceed the active context window")

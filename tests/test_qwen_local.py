@@ -409,3 +409,89 @@ def test_timeout_affects_transport_only():
         assert run.call_args.args[2].timeout == seconds
     with raises(ValueError):
         local.main(p.parse_args(base + ["--timeout", "0"]))
+
+
+def test_layout_preflight_uses_generation_body_and_reasoning_budget():
+    from PIL import Image
+    import qwen_layout
+
+    class Tokenizer:
+        model = "local"
+        reasoning_budget = 512
+        size = 100
+
+        def check(self):
+            pass
+
+        def request(self, route, body=None):
+            if route == "/props":
+                return {"default_generation_settings": {"n_ctx": 2660}}
+            assert route == "/v1/chat/completions/input_tokens"
+            self.body = body
+            return dict(input_tokens=self.size)
+
+    with tempfile.TemporaryDirectory() as d:
+        folder = Path(d)
+        pages = folder / "pages"
+        pages.mkdir()
+        (pages / "p002.txt").write_text("PAGE 002\n\nrow 00 | (nothing read)\nrow 03 | 1:ein 2:¤\n")
+        for suffix, _ in qwen_layout.VIEWS:
+            Image.new("L", (48, 40), 220).save(pages / f"p002{suffix}.jpg")
+        server = Tokenizer()
+        plan = local.check_context("layout", folder, server)
+        assert plan["images"] == 4 and plan["target_rows"] == 2 and plan["requests"] == 1
+        assert plan["minimum_spare"] == 0 and not plan["oversized_requests"]
+
+        def reply(**request):
+            assert local.Ask(server, None).body(**request) == server.body
+            return dict(page=2, page_number=None, rows=[], marks=[], continues_at=None, order=None, remarks="")
+
+        qwen_layout.read_page(folder, 2, reply)
+        server.size += 1
+        assert local.check_context("layout", folder, server)["oversized_requests"] == ["layout/p002"]
+        for server.size in (0, True, 3.5, None):
+            with raises(ValueError):
+                local.check_context("layout", folder, server)
+        with raises(ValueError):
+            local.check_context("layout", folder, server, context="group")
+        assert not (folder / "local").exists()
+
+
+def test_look_preflight_counts_complete_and_short_batches_and_skips_missing_strips():
+    from PIL import Image
+
+    class Tokenizer:
+        model = "local"
+
+        def __init__(self):
+            self.inputs = []
+
+        def check(self):
+            pass
+
+        def request(self, route, body=None):
+            if route == "/props":
+                return {"default_generation_settings": {"n_ctx": 1800}}
+            assert route == "/v1/chat/completions/input_tokens"
+            data = local.decode(body)
+            parts = data["messages"][1]["content"]
+            self.inputs.append((sum(c["type"] == "image_url" for c in parts), data["max_tokens"]))
+            return {"input_tokens": 200}
+
+    with tempfile.TemporaryDirectory() as d:
+        folder = Path(d)
+        (folder / "pages").mkdir()
+        (folder / "rows/p008").mkdir(parents=True)
+        page = "PAGE 008\n\n" + "\n\n".join(f"row {i:02}\n  first : wort\n  now   : wort" for i in range(5))
+        (folder / "pages/p008.txt").write_text(page+"\n")
+        server = Tokenizer()
+        assert local.check_context("look", folder, server)["requests"] == 0
+        for i in (0, 1, 3, 4):
+            Image.new("L", (64, 10), 80).save(folder / f"rows/p008/r{i:02}.jpg")
+        before = {p: p.read_bytes() for p in folder.rglob("*") if p.is_file()}
+        plan = local.check_context("look", folder, server)
+        assert server.inputs == [(3, 1664), (1, 896)]
+        assert plan["requests"] == 2 and plan["images"] == plan["target_rows"] == 4
+        assert plan["minimum_spare"] == -64 and plan["oversized_requests"] == ["look-p008-r00-03"]
+        assert before == {p: p.read_bytes() for p in folder.rglob("*") if p.is_file()}
+        assert not (folder / "local").exists()

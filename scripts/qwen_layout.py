@@ -310,8 +310,8 @@ def validate_answer(answer, page, counts):
     return answer
 
 
-def read_page(folder: Path, page: int, ask) -> dict:
-    """Send the selected page and return a compatible layout_pass.py answer."""
+def layout_request(folder: Path, page: int):
+    """Build the same four views for preflight and inference."""
     if type(page) is not int or page < 1:
         raise ValueError("layout page must be a positive integer")
     folder = Path(folder)
@@ -325,6 +325,11 @@ def read_page(folder: Path, page: int, ask) -> dict:
               "numbered bottom half, plain whole page. The halves overlap. Color only distinguishes frames. "
               "Frames are generous and may include ink from another row.\n\n"
               "Numbered reading (¤ marks a formula or symbol):\n" + text)
-    answer = ask(system=SYSTEM, prompt=prompt, images=images, schema=_schema(page, counts),
-                 max_tokens=MAX_TOKENS, tag=f"layout/{name}")
-    return validate_answer(answer, page, counts)
+    return counts, dict(system=SYSTEM, prompt=prompt, images=images, schema=_schema(page, counts),
+                        max_tokens=MAX_TOKENS, tag=f"layout/{name}")
+
+
+def read_page(folder: Path, page: int, ask) -> dict:
+    """Send the selected page and return a compatible layout_pass.py answer."""
+    counts, request = layout_request(folder, page)
+    return validate_answer(ask(**request), page, counts)
