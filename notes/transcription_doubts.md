@@ -575,3 +575,19 @@ note stands.  The transcription is not changed.
 | p. 4, row 23 | nothing | "definition durch rekursion" between "vollständige induktion als schlussprinzip" and "die erweiterung des …" | Not looked at by me. |
 | p. 6, the second number row | `-3^1, -2^1, -1^1 0^1, 1^1 …` | `-3', -2', -1' 0', 1' …` | Typing: the ink has primes (the formula reader: "all seven primes are plain"). |
 | TeX lines 801, 864, 884 | vonAxiomen, denGrössen, derAddition | von axiomen, den grössen, der addition | A space is missing. |
+
+## The transcriber's own question marks on 1929/30, beside the blind machine reading (26 Dec 2026)
+
+`transcription/unresolved.tsv` lists 28 words that the transcriber marked with a question mark.  Seven stand in
+rows for which a reading exists that was made without the transcription (the blind fold readings; the six test
+pages and the pages of the two folds without a blind reading are left out).  Status: one independent machine
+reading per place; the figure after the word is the edition's probability for it.
+
+| id | place | transcription | blind reading | |
+|---|---|---|---|---|
+| U0002 | 2.07 | müsse? | müsse (0.62) | the same word |
+| U0538 | 58.03 | und? | und (0.96) | the same word |
+| U1310 | 125.10 | Anzahlen? | anzahlen (0.73) | the same word |
+| U0067 | 16.10 | "Ersetzbarkeit der drei lauter? durch die eine $…$" | letzten (0.62) | another word, and one that makes the phrase German: the last three replaced by the one |
+| U0473 | 51.28 | also? | no word of its own at the place (the reading goes from "Variablenwerte," on) | nothing to add |
+| U0890, U1256 | 84.06, 120.05 | eg?, keine? | no word there | nothing to add |

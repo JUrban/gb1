@@ -12548,3 +12548,11 @@ count stays comparable with everything measured before, and the held-back blocks
 effect there I could not check word by word.  It is said in the report.  The places are entered in
 `notes/transcription_doubts.md` for the editors, with the formula of page 7 (`a'+c=a'`, which I also saw on
 the photograph: the draft's `c'` is a slip).
+
+## The transcriber's 28 question marks beside the blind reading: seven can be compared (26 Dec 2026, 06:12)
+
+A look for places where the machine reading can serve the editors directly.  `transcription/unresolved.tsv` has
+28 doubtful words; 7 are on test pages (not looked at), 11 on pages without a blind reading, 3 in rows that are
+not scored.  Of the 7 that can be compared: the blind reading has the same word at 3 (müsse, und, Anzahlen), no
+word at 3, and at one another word that mends the phrase (16.10: "der drei letzten durch die eine" for "der drei
+lauter?").  Entered in `notes/transcription_doubts.md`.  Too few places to count anything on.
