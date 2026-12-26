@@ -24,6 +24,8 @@ tokens, sources).
                            1929/30 two an answer, for 1927 one and a second where the script rule calls one
     argue_search/, argue_search_referee_sonnet/     H63 (1929/30): three of those matters argued again by readers with a search
                            over the rows of the whole lecture; first.md (the view before the first search), search_log.tsv
+    inkcheck/h64/          H64 (1929/30): the ink predictions of those three answers, checked by two judges who were told
+                           nothing of the argument (spec.json, key.json, the judges' answers, score.json)
     referee/               stage 9: a referee for each proof of stage 8; folders ending in x were given a proof with an
                            error put in on purpose (flaw.tsv says which)
     referee_second_brief/  H47, H48: the brief that tests every step against what it cites (steps.tsv); for 1929/30

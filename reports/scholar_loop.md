@@ -76,6 +76,7 @@ a control.  A reader gets one folder (`TASK.md`, the pages, the photographs) and
 | 7b | a second table, made without the first | the same | `results` again | the same | `resultscompare` |
 | 8 | agenda turn: one reader for each open matter of the table | `scholar_next.md` | `nextturn` | `answer.md`, `checks/run_all.py`, `verdict.tsv`, `changes.tsv` | `nextscore --rerun --amend --referee` |
 | 8b | the matters no program decides: one reader for each item of section (b) of that list (H62) | `scholar_argue.md` | `nextturn --sections b` | `answer.md`, `steps.tsv` (the argument step by step), `checks/run_all.py`, `verdict.tsv`, `changes.tsv` | `nextscore --rerun` |
+| 8c | the answer's prediction about the ink, checked by judges who are told nothing of the argument (H64) | `inkcheck_judge.md` | `inkcheck.py build SPEC DEST NAMES` | `answers.tsv`, `best.tsv`, `signs.tsv` | `inkcheck.py score` |
 | 9 | referee of each proof of stage 8 | `scholar_referee2.md` (adopted in H47; the first brief, `scholar_referee.md`, is kept for comparison) | `referee --brief scholar_referee2.md` | `report.md`, `steps.tsv`, `checks/run_all.py`, `referee.tsv` | `refscore --rerun --show` |
 | 9c | control: proofs with one step made wrong | `scholar_flaw.md`, `scholar_flaw_reason.md` (writers) | `referee --flaw … `, then `--planted` | `answer_flawed.md`, `flaw.tsv` | `refscore` |
 | 9b | a second referee of the other model (H49) | the same brief, reader `claude-sonnet-5-6` | `referee --brief scholar_referee2.md` into a second folder | the same | `refscore` |
@@ -456,7 +457,8 @@ p. 103 that the classes of p. 109 replace); a standing phrase found on three pag
 A reader with `whole.md` alone could have found all of it by reading 119 pages; with the tool it costs no more
 tokens than without.  The part of the trial that produced something new is not the search but the two things
 the brief asks beside it: each answer now names one place in the ink where a blind reader can prove it wrong,
-and the objection its writer finds strongest.
+and the objection its writer finds strongest.  Both are duties of the standard brief since H64 (stage 8c
+below checks the first).
 
 *Controls on the trial itself.*  The view was written before the first search in all three records, and the
 file did not change afterwards (one state in each log); no reader read the packed rows file directly; no call
@@ -464,6 +466,50 @@ was refused; no reserved page is in the rows file or in a log.  *Limits.*  Three
 once by the same model without the tool; the count looked in two columns of six; one reader carries the wider
 count; both arms had the running text.  Cost: readers 431,404, referees 322,451; 753,855 in all.
 Files: `annotations/scholar_loop/ms2930/argue_search/` and `argue_search_referee_sonnet/`.
+
+### Stage 8c: what the answer says the ink must show, checked blind (H64)
+
+*In.*  The prediction that closes an answer of stage 8b (since H64 a duty of the standard brief, with a
+one-line `prediction.tsv`), written down as a spec: a target outline by row and span, three rows to search,
+and controls.
+*Does.*  `scripts/inkcheck.py build` makes a packet of row photographs at twice their size with a ruler: no
+text, no page numbers, nothing of the argument.  A judge (brief `config/inkcheck_judge.md`) who need not read
+shorthand names the outlines of the rows that are the *same sign* as the target or have the *same beginning*,
+and the closest one or `none`; for rows of the second kind it lists every sign in ordinary notation with its
+place.  `inkcheck.py score` compares with the key, which never enters a judge's folder: a span names an outline
+of the key if the two overlap by half of the shorter.
+*Measured (H64), 1929/30:* the three predictions of the H63 answers, two positive controls from the
+transcription (the target's word stands again in a row), two negative ones (it stands in none), six rows for
+signs; one Sonnet and one Opus judge.  Design, scoring and expectation were registered before the run.
+
+| | Sonnet judge | Opus judge |
+|---|---|---|
+| positive controls | 2 of 2 | 2 of 2 |
+| negative controls | 1 of 2 | 1 of 2 |
+| the outline of p. 98 r18 is the bracketed one of p. 110 r19 | closest: that one, *same sign* (85) | closest: that one, *same sign* (93) |
+| the first outline of p. 40 r12 begins as the one of p. 38 r16, not as the dotted word of p. 38 r11 | closest: p. 38 r16, *same beginning* (65); none of r11 | the same (85); none of r11 |
+| no letter A in p. 111 r11; one in r14, before the outline that b follows | so | so |
+| signs of the key found, of 14 | 14 | 13 |
+
+**All three predictions are confirmed by both judges.**  The first is the one that shows what the stage is
+for: its reader had the row of p. 110 only as text, through the search; the argument (the page makes a choice
+and names no principle) said that the doubtful word of p. 98 must be the word written in brackets beside the
+axiom of p. 110; two judges who knew none of this found that outline among three rows and called it the same
+sign.  The third supports *no prefix* at p. 40 r12 and does not choose between the stems (the transcription
+has one stem at both places too); the doubts file says so.  The second is true and easy.
+
+*What the controls say.*  Both judges gave one negative control the same outline as *same beginning*, with low
+certainty (35 and 50) and for the same strokes.  It is counted as a wrong answer.  The control was chosen by
+word (the target's word stands in none of the rows), and a row without the word can hold an outline that
+starts with the same sign; so this packet does not measure the judges' false alarms for *same beginning*.  For
+*same sign* no judge named a wrong outline in any task.  In the signs task both judges take one
+shorthand sign for a capital C; the Sonnet judge also lists shorthand strokes as Greek letters in three rows,
+the Opus judge one stray digit.  No judge lists an A that the key does not have.
+*Limits.*  Three predictions: the procedure exists and can fail (a wrong partner, a rival, `none` are all
+possible answers), a rate it is not.  The spans of targets and partners were set by eye by someone who knew
+the predictions; the judges did not.  Not yet built from `prediction.tsv` by program: the page folders have no
+positions of single outlines.  Cost: 244,859 tokens for both judges.
+Files: `annotations/scholar_loop/ms2930/inkcheck/h64/` (spec, key, the judges' answers, score, provenance).
 
 ### Stage 9: the referee, and its control (H46 to H48)
 
@@ -729,6 +775,9 @@ scholar_loop.py referee ARG REFA --brief scholar_referee_argue.md ; scholar_loop
 scholar_loop.py refscore REFA --rerun ; scholar_loop.py refscore REFB --rerun
 scholar_loop.py nextscore ARG --rerun --amend RES --referee REFA,REFB [--hold R097]     # a line changes only where no referee says: does not stand
 python scripts/scholar_publish_argue.py ARG DEST --manuscript … --entry … --tokens TOKENS.json --referee opus=REFA=opus --referee sonnet=REFB=sonnet
+# 8c. the blind check of what an answer says the ink must show (brief config/inkcheck_judge.md): SPEC names the
+#     target outline, the rows to search and controls; the key stays outside the judges' folders
+python scripts/inkcheck.py build SPEC CHECK j_sonnet j_opus ; python scripts/inkcheck.py score CHECK --show
 # 9. two referees for each proof (one Opus, one Sonnet: build REF twice), with planted errors as the control
 #    (briefs scholar_referee2.md, scholar_flaw_reason.md)
 scholar_loop.py referee NEXT REF --brief scholar_referee2.md --flawbrief scholar_flaw_reason.md --flaw NAME,NAME,…            # folders for referees, and for writers of an error

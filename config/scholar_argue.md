@@ -105,7 +105,16 @@ page`.
 
 * `answer.md`: the claim; the page's argument in your words; the complete proof (or where it stops); what it
   needs that the page does not name; the log of your rounds between argument and ink; what remains open.  At
-  most 1,400 words.
+  most 1,400 words.  Two closing items belong to them:
+  **Prediction about the ink**: one thing that the photographs must show if your answer is right, and that
+  can turn out false: that an outline of your pages is the same sign as an outline elsewhere, or begins as it
+  does and not as a third one; or that a sign in ordinary notation stands, or does not stand, at a place.
+  A judge who knows nothing of your argument and does not read shorthand will be shown the rows and asked a
+  neutral question.
+  **Strongest objection**: the best case against your own verdict, and your answer to it in a sentence.
+* `prediction.tsv`, tab-separated, no header, the prediction once more as one line:
+
+      same sign; same beginning; sign stands; sign absent<TAB>the place (p098 r18.6: the sixth token of the row as `text.md` numbers them)<TAB>the place it is to be compared with (p110 r19.18), or the sign (`A`)<TAB>a place it must NOT match, if your claim sets one against another (`-` if none)<TAB>what in your answer falls if the prediction fails
 * `steps.tsv`, tab-separated, no header, one line a step of the complete argument, in order:
 
       label (S1, S2, …)<TAB>rows of the page (p103 r07-r09; `-` if none)<TAB>what the step says, in one sentence<TAB>where it is from<TAB>what it uses that the page does not name (`-` if nothing)<TAB>how you checked it

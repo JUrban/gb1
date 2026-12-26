@@ -1,0 +1,18 @@
+t01	A	none	none	no	85	no outline with the initial stroke, t-loop, e and deep g loop
+t01	B	none	none	no	75	nearest is a short group after z-dot, lacks the initial stroke and the g descender
+t01	C	1420-1585	same beginning	no	70	initial stroke, loop and e agree; then long upstroke instead of the g descender
+t02	A	none	none	no	85	no wave plus large rising loop
+t02	B	none	none	no	90	nothing with this shape
+t02	C	none	none	no	65	the word with a big D loop begins with a curl and goes down differently
+t03	A	520-765	same beginning	yes: s-like stroke with dot	80	zigzag and high upstroke agree; ends in h-like hook instead of o loop
+t03	B	1050-1280	same sign	yes: s-like stroke with dot	95	all strokes agree including final o loop
+t03	C	none	none	no	90	nothing with this zigzag
+t04	A	280-425	same beginning	no	35	long upstroke and small wave agree; no second upstroke or raised sign
+t04	B	none	none	no	92	nothing with the long upstroke
+t04	C	none	none	no	85	long strokes there have no small loops and raised ending
+t05	A	none	none	no	88	nothing with s-curl joined to o loop
+t05	B	428-488	same sign	no	85	s-curl and o loop agree; stands after an opening bracket
+t05	C	none	none	no	88	nothing with this shape
+t06	A	none	none	no	80	no oval loop with hump and descent
+t06	B	383-480	same beginning	no	65	oval loop, hump and descent agree; ends in a hook without the extra wave
+t06	C	1840-1915	same beginning	no	40	loop, hump and descent agree; no final wave; stands after A

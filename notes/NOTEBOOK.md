@@ -17130,3 +17130,53 @@ report as stage 8c with this script.  If a prediction is refuted, the answer's r
 entered as contradicted in the doubts file and the stage is still kept (it did its work).  If no judge counts,
 nothing is concluded about the predictions and the design has failed.  Three predictions are an existence
 test of the procedure, not a rate.
+
+## H64 result: all three ink predictions confirmed by both blind judges; one negative control failed for both (26 Dec 2026, 23:09 UTC)
+
+Two judges (claude-sonnet-5-6: 130,431 tokens, 40 tool calls; claude-opus-5-6: 114,428, 35; logs: no path
+outside the folders), scored by `inkcheck.py score` with the rules registered above.
+
+| | Sonnet judge | Opus judge |
+|---|---|---|
+| positive controls (C1, C2) | 2 of 2 | 2 of 2 |
+| negative controls (N1, N2) | 1 of 2 | 1 of 2 |
+| P1: 98 r18.6 is the bracketed outline of 110 r19 | closest outline is that one, *same sign*, 85 | the same, *same sign*, 93 |
+| P3: 40 r12.1 begins as 38 r16.12, not as the dotted word of 38 r11 | closest is 38 r16, *same beginning*, 65; no outline of 38 r11 named | the same, 85; none of 38 r11 named |
+| P2: no A in 111 r11; one A in 111 r14, before the outline that b follows | none; one, a shorthand outline after it, then b | none; one, a shorthand outline after it, then b |
+| formula signs of the six rows found (of 14 in the key) | 14 | 13 |
+
+Both judges count (three of four controls).  **P1, P2 and P3 are confirmed.**  Against the expectation: P1 and
+P2 as expected; P3 by both and not by one; the positive controls right; the negative side weak as expected
+(two wrong answers of four).
+
+*The failed control.*  Both judges gave N2 the same outline of 98 r17 as *same beginning*, with low certainty
+(35 and 50), and both for the same strokes (a long rising stroke from below and a small wave).  By the rule it
+is a wrong answer and is counted as one.  My reading afterwards, not checked by anyone who reads the system:
+the control asked for a row without the *word*, and a row without the word can still hold an outline that
+starts with the same sign.  A negative control for "same beginning" has to be chosen by first sign, not by
+word; with the transcription alone I cannot do that.  So the false-alarm rate of the judges for *same
+beginning* is not measured by this packet; for *same sign* nothing wrong was named in any of the six tasks.
+
+*What each confirmation is worth.*  P1 is the strong one: the reader never saw 110 r19 as an image (the row
+came through the search as text), the judges found the bracketed outline among three rows and called it the
+same sign.  That ties the uncertain word of 98 r18 to a place where the sentence fixes it.  P2 is true and
+easy.  P3 is confirmed as worded, and the judges also saw no detached sign before the target (both answer no);
+that supports *no prefix* at 40 r12.1.  It does not choose between the stems: the expert transcription has the
+same stem at 40 r12 and 38 r16 as well.  The Opus judge misses one sign of the key by the span rule (its b
+begins 40 units early); both judges take one shorthand sign of 110 r15 for a capital C; the Sonnet judge also
+lists shorthand strokes as Greek letters in three rows, the Opus judge one stray digit (no A among any of
+them).
+
+**Decision, by the rule.**  Three confirmed, none refuted, both judges counting: (1) the two closing items are
+now in the standard brief of stage 8b (`config/scholar_argue.md`), with a one-line `prediction.tsv`
+(kind, place, partner or sign, the place it must not match, what falls if it fails); the scorer counts them;
+the search note no longer asks for them separately.  (2) The blind check is stage 8c in the report.  The
+spans are still set by hand from the row images; the next step for the stage is to cut them from the token
+positions of the page folders so that `prediction.tsv` builds the packet.  (3) `notes/transcription_doubts.md`:
+the line on p. 40 rows 12–13 gains the check.  Published: `annotations/scholar_loop/ms2930/inkcheck/h64`
+(spec, key, answers, score, provenance; no images).  Cost: 244,859 tokens.
+
+*Beside it.*  `search_rows` now reads page texts that have no layer column (1927, 1934); the rows file of
+1929/30 rebuilt from `ledger/p2930` is byte-identical to the one H63 used.  (`ledger/c2930` holds the
+planted texts of the control and must not be used for a rows file: my first comparison took it and differed
+in 26 rows, all plants.)  Tests 311 of 311.

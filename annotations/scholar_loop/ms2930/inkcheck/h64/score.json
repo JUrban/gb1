@@ -1,0 +1,323 @@
+{
+ "j_opus": {
+  "counts": {
+   "test: right": 2,
+   "test: tasks": 2,
+   "negative: right": 1,
+   "negative: tasks": 2,
+   "positive: right": 2,
+   "positive: tasks": 2,
+   "negative: wrong: an outline named where there is none": 1,
+   "signs expected, found": 13,
+   "signs expected": 14,
+   "signs listed where the row is said to have none of that kind": 0
+  },
+  "tasks": {
+   "P3 (s03): 40 r12.1 begins as 38 r16.12 does, not as the dotted word of 38 r11": {
+    "kind": "test",
+    "verdict": "right",
+    "named": "C 1420-1580",
+    "relation": "same beginning",
+    "certainty": "85",
+    "sign_before_target": "no",
+    "listed": {
+     "partner": 1
+    }
+   },
+   "N1: 'Versuch' of 38 r11, in none of the three rows": {
+    "kind": "negative",
+    "verdict": "right",
+    "named": "none",
+    "relation": "none",
+    "certainty": "65",
+    "sign_before_target": "no",
+    "listed": {}
+   },
+   "C1: 'unabhängiges' of 40 r12 again in 38 r11 and 38 r17 (expert transcription)": {
+    "kind": "positive",
+    "verdict": "right",
+    "named": "B 1045-1282",
+    "relation": "same sign",
+    "certainty": "96",
+    "sign_before_target": "yes: s-shaped hook and a dot",
+    "listed": {
+     "partner": 2
+    }
+   },
+   "N2: 'vollständiges' of 38 r15, in none of the three rows": {
+    "kind": "negative",
+    "verdict": "wrong: an outline named where there is none",
+    "named": "A 275-425",
+    "relation": "same beginning",
+    "certainty": "50",
+    "sign_before_target": "no",
+    "listed": {
+     "another outline": 1
+    }
+   },
+   "P1 (s01): 98 r18.6 is the outline in brackets at the end of 110 r19": {
+    "kind": "test",
+    "verdict": "right",
+    "named": "B 425-487",
+    "relation": "same sign",
+    "certainty": "93",
+    "sign_before_target": "no",
+    "listed": {
+     "partner": 1
+    }
+   },
+   "C2: 'Dingen' of 111 r11 again in 111 r14 (three times) and 110 r18 (both machine readings)": {
+    "kind": "positive",
+    "verdict": "right",
+    "named": "B 380-483",
+    "relation": "same beginning",
+    "certainty": "78",
+    "sign_before_target": "no",
+    "listed": {
+     "partner": 4
+    }
+   },
+   "P2b (s02): in 111 r14 one letter A, before the outline that b follows, and no other": {
+    "kind": "signs",
+    "found": 1,
+    "of": 2,
+    "unexpected": 0,
+    "listed": [
+     "A 293-357 > a shorthand outline",
+     "b 532-592 > punctuation"
+    ]
+   },
+   "Q1: 111 r12 (A, a, epsilon)": {
+    "kind": "signs",
+    "found": 3,
+    "of": 3,
+    "unexpected": 0,
+    "listed": [
+     "A 298-355 > a shorthand outline",
+     "a 518-563 > a shorthand outline",
+     "ε 708-747 > punctuation"
+    ]
+   },
+   "Q3: 38 r15 (a, arrow, a)": {
+    "kind": "signs",
+    "found": 2,
+    "of": 2,
+    "unexpected": 0,
+    "listed": [
+     "a 1488-1537 > another such sign: 0",
+     "0 1514-1546 > another such sign: →",
+     "→ 1553-1622 > another such sign: a",
+     "a 1667-1706 > another such sign: 1",
+     "1 1713-1740 > nothing"
+    ]
+   },
+   "Q4: 110 r15 (x, y, z, x, z, m)": {
+    "kind": "signs",
+    "found": 6,
+    "of": 6,
+    "unexpected": 0,
+    "listed": [
+     "( 525-585 > another such sign: (",
+     "( 556-582 > another such sign: x",
+     "x 578-620 > punctuation",
+     "y 630-673 > another such sign: )",
+     ") 672-697 > punctuation",
+     "z 731-793 > another such sign: )",
+     ") 784-823 > punctuation",
+     "C 940-1029 > another such sign: (",
+     "( 1062-1108 > another such sign: x",
+     "x 1090-1130 > punctuation",
+     "z 1168-1208 > another such sign: )",
+     ") 1205-1240 > a shorthand outline",
+     "a 1360-1400 > a shorthand outline",
+     ") 1411-1478 > another such sign: m",
+     "m 1510-1575 > another such sign: 2",
+     "2 1602-1634 > nothing"
+    ]
+   },
+   "Q2: 111 r13 (no formula sign)": {
+    "kind": "signs",
+    "found": 0,
+    "of": 0,
+    "unexpected": 0,
+    "listed": [
+     "2 1408-1441 > a shorthand outline"
+    ]
+   },
+   "P2a (s02): no letter A in 111 r11": {
+    "kind": "signs",
+    "found": 1,
+    "of": 1,
+    "unexpected": 0,
+    "listed": [
+     "2 40-99 > another such sign: )",
+     ") 99-131 > a shorthand outline"
+    ]
+   }
+  }
+ },
+ "j_sonnet": {
+  "counts": {
+   "test: right": 2,
+   "test: tasks": 2,
+   "negative: right": 1,
+   "negative: tasks": 2,
+   "positive: right": 2,
+   "positive: tasks": 2,
+   "negative: wrong: an outline named where there is none": 1,
+   "signs expected, found": 14,
+   "signs expected": 14,
+   "signs listed where the row is said to have none of that kind": 0
+  },
+  "tasks": {
+   "P3 (s03): 40 r12.1 begins as 38 r16.12 does, not as the dotted word of 38 r11": {
+    "kind": "test",
+    "verdict": "right",
+    "named": "C 1420-1585",
+    "relation": "same beginning",
+    "certainty": "65",
+    "sign_before_target": "no",
+    "listed": {
+     "partner": 1
+    }
+   },
+   "N1: 'Versuch' of 38 r11, in none of the three rows": {
+    "kind": "negative",
+    "verdict": "right",
+    "named": "none",
+    "relation": "none",
+    "certainty": "65",
+    "sign_before_target": "no",
+    "listed": {}
+   },
+   "C1: 'unabhängiges' of 40 r12 again in 38 r11 and 38 r17 (expert transcription)": {
+    "kind": "positive",
+    "verdict": "right",
+    "named": "B 1050-1280",
+    "relation": "same sign",
+    "certainty": "95",
+    "sign_before_target": "yes: s-like stroke with dot",
+    "listed": {
+     "partner": 2
+    }
+   },
+   "N2: 'vollständiges' of 38 r15, in none of the three rows": {
+    "kind": "negative",
+    "verdict": "wrong: an outline named where there is none",
+    "named": "A 280-425",
+    "relation": "same beginning",
+    "certainty": "30",
+    "sign_before_target": "no",
+    "listed": {
+     "another outline": 1
+    }
+   },
+   "P1 (s01): 98 r18.6 is the outline in brackets at the end of 110 r19": {
+    "kind": "test",
+    "verdict": "right",
+    "named": "B 428-488",
+    "relation": "same sign",
+    "certainty": "85",
+    "sign_before_target": "no",
+    "listed": {
+     "partner": 1
+    }
+   },
+   "C2: 'Dingen' of 111 r11 again in 111 r14 (three times) and 110 r18 (both machine readings)": {
+    "kind": "positive",
+    "verdict": "right",
+    "named": "B 383-480",
+    "relation": "same beginning",
+    "certainty": "60",
+    "sign_before_target": "no",
+    "listed": {
+     "partner": 2
+    }
+   },
+   "P2b (s02): in 111 r14 one letter A, before the outline that b follows, and no other": {
+    "kind": "signs",
+    "found": 2,
+    "of": 2,
+    "unexpected": 0,
+    "listed": [
+     "η 40-105 > a shorthand outline",
+     "A 295-355 > a shorthand outline",
+     "b 538-600 > punctuation"
+    ]
+   },
+   "Q1: 111 r12 (A, a, epsilon)": {
+    "kind": "signs",
+    "found": 3,
+    "of": 3,
+    "unexpected": 0,
+    "listed": [
+     "A 300-355 > a shorthand outline",
+     "a 520-562 > a shorthand outline",
+     "ε 710-745 > punctuation"
+    ]
+   },
+   "Q3: 38 r15 (a, arrow, a)": {
+    "kind": "signs",
+    "found": 2,
+    "of": 2,
+    "unexpected": 0,
+    "listed": [
+     "a 1495-1540 > another sign: 0",
+     "0 1522-1545 > another sign: →",
+     "→ 1558-1625 > another sign: a",
+     "a 1672-1720 > another sign: 1",
+     "1 1715-1740 > nothing"
+    ]
+   },
+   "Q4: 110 r15 (x, y, z, x, z, m)": {
+    "kind": "signs",
+    "found": 6,
+    "of": 6,
+    "unexpected": 0,
+    "listed": [
+     "π 40-105 > punctuation",
+     "( 530-560 > another sign: (",
+     "( 555-580 > another sign: x",
+     "x 582-610 > punctuation",
+     "y 635-672 > another sign: )",
+     ") 675-690 > punctuation",
+     "z 735-785 > another sign: )",
+     ") 788-810 > punctuation",
+     "C 940-1028 > another sign: (",
+     "( 1062-1100 > another sign: x",
+     "x 1100-1130 > punctuation",
+     "z 1175-1208 > punctuation",
+     "∫ 1245-1370 > a shorthand outline",
+     "a 1365-1395 > another sign: α",
+     "α 1405-1445 > another sign: )",
+     ") 1445-1485 > another sign: m",
+     "m 1515-1610 > another sign: =",
+     "= 1612-1635 > nothing"
+    ]
+   },
+   "Q2: 111 r13 (no formula sign)": {
+    "kind": "signs",
+    "found": 0,
+    "of": 0,
+    "unexpected": 0,
+    "listed": [
+     "δ 545-615 > a shorthand outline",
+     "η 720-775 > punctuation",
+     "σ 930-995 > a shorthand outline",
+     "f 1310-1415 > another sign: 2",
+     "2 1410-1440 > a shorthand outline"
+    ]
+   },
+   "P2a (s02): no letter A in 111 r11": {
+    "kind": "signs",
+    "found": 1,
+    "of": 1,
+    "unexpected": 0,
+    "listed": [
+     "2 42-95 > another sign: )",
+     ") 100-130 > punctuation"
+    ]
+   }
+  }
+ }
+}

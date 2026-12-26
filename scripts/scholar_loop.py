@@ -1874,9 +1874,9 @@ def search_rows(ledgers, reserved=()):
                     continue
                 seen.add(n)
                 for l in open(f, encoding="utf-8", errors="replace"):
-                    m = re.match(r"(r\d+)\s*\|\s*(\S+)\s*\|\s*(.*)$", l.rstrip("\n"))
+                    m = re.match(r"(r\d+)\s*\|\s*(?:([MT–-])\s*\|\s*)?(.*)$", l.rstrip("\n"))      # 1927 and 1934 have no column for the layer: all is the chain's reading
                     if m and m.group(3).strip() not in ("", "(not text)"):
-                        rows.append((x["reader"], n, m.group(1), m.group(2), re.sub(r"\s+", " ", m.group(3).strip())))
+                        rows.append((x["reader"], n, m.group(1), m.group(2) or "M", re.sub(r"\s+", " ", m.group(3).strip())))
     return sorted(rows, key=lambda r: (r[1], r[2]))
 
 
@@ -2035,6 +2035,12 @@ def cmd_nextscore(a):
                         ca = [(n, w) for n, w in cited_pages(" ; ".join(r[1:])) if n not in mine]
                         T[f"{k}: steps that cite a page outside the reader's units, in any column"] += bool(ca); T[f"{k}: steps that cite a page outside the reader's units, in any column, with a row"] += any(w for _, w in ca)
                     outside |= {(x["reader"], n) for n, _ in cp}
+        if k == "argue" and os.path.exists(f"{d}/prediction.tsv"):   # H64: the prediction about the ink, for the blind check (scripts/inkcheck.py)
+            pr = [r for r in (l.rstrip("\n").split("\t") for l in open(f"{d}/prediction.tsv", encoding="utf-8", errors="replace")) if len(r) >= 3 and r[0].strip()]
+            T["argue: answers with a prediction about the ink"] += bool(pr)
+            for r in pr[:1]:
+                kind = next((w for w in ("same sign", "same beginning", "sign stands", "sign absent") if r[0].strip().lower().startswith(w)), "another wording")
+                T[f"argue: prediction: {kind}"] += 1; T["argue: prediction that names a place with a token"] += bool(re.search(r"p\.?\s*\d+\s*,?\s*r\d+\.\d+", r[1]))
         if os.path.exists(f"{d}/tools/search.py"):                 # H63: the search tool in the folder
             log = [l.rstrip("\n").split("\t") for l in open(f"{d}/search_log.tsv", encoding="utf-8", errors="replace")] if os.path.exists(f"{d}/search_log.tsv") else []
             T[f"{k}: search: readers with the tool"] += 1; T[f"{k}: search: readers who called it"] += bool([l for l in log if l[0] != "refused"])

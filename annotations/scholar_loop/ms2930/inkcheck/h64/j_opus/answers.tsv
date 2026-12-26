@@ -1,0 +1,20 @@
+t01	A	none	none	no	88	no wave + tall stroke + loop beginning
+t01	B	none	none	no	85	no outline with the same first strokes
+t01	C	1420-1580	same beginning	no	85	small wave, tall stroke, e-loop agree; then a rising stroke with thick head instead of the descending loop
+t02	A	none	none	no	88	no wave with small loop and big arch
+t02	B	none	none	no	85	no wave with small loop and big arch
+t02	C	none	none	no	65	1105-1200 has a wave and a tall return stroke but lacks the small filled loop and the wide arch
+t03	A	515-740	same beginning	yes: s-shaped hook and a dot	88	hook, dot, zigzag n-wave and tall stroke agree; ends in a short wave instead of the closed loop
+t03	B	1045-1282	same sign	yes: s-shaped hook and a dot	96	all strokes agree, including the final loop
+t03	C	none	none	no	85	no hook with dot and zigzag
+t04	A	275-425	same beginning	no	50	long rising stroke from below and small u-wave agree; then an arch with thick end instead of loop and long rising stroke
+t04	B	none	none	no	88	no long rising stroke with u-wave
+t04	C	none	none	no	82	no long rising stroke with u-wave
+t05	A	none	none	no	85	no s-hook joined to c with loop
+t05	B	425-487	same sign	no	93	s-hook, c-curve and thick closing loop all agree; stands in the row below, in brackets
+t05	C	none	none	no	88	no s-hook joined to c with loop
+t06	A	none	none	no	82	no narrow loop followed by arch
+t06	B	380-483	same beginning	no	78	filled narrow loop, arch and falling stroke agree; ends in a plain hook, the target adds a small wave
+t06	B	868-980	same beginning	no	62	loop, arch, falling stroke agree; extra small stroke at the start, no final wave
+t06	B	1577-1667	same beginning	no	72	loop, arch, falling stroke agree; no final wave
+t06	C	1843-1915	same beginning	no	70	loop, arch, falling stroke agree; short end without wave

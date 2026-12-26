@@ -25,6 +25,5 @@ the claim as you read it; where the page's argument stops or what it leaves out;
 you think right and why; and what you expect the rest of the lecture to hold.  At least 300 characters.
 
 In `answer.md`, add a section `## What the search changed`: for each thing you looked for, whether you found it
-and where, and whether it changed the view of `first.md`.  Give there one prediction about the ink that someone
-can check (a token of your pages that must read so and so if you are right), and the strongest objection to
-your own answer.  These two belong to the 1,400 words.
+and where, and whether it changed the view of `first.md`.  The prediction about the ink and the strongest
+objection that the brief asks for may rest on what the search found.  The section belongs to the 1,400 words.
