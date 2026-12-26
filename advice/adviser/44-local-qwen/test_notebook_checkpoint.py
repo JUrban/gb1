@@ -1,10 +1,21 @@
 """Synthetic identifiers and digests only."""
 from unittest import TestCase
 
-from notebook_checkpoint import initial_all, initial_qwen, initial_1934, prefix, summary, order
+from notebook_checkpoint import complete, initial_all, initial_qwen, initial_1934, prefix, summary, order
 
 
 class Prefix(TestCase):
+    def test_complete(self):
+        names = complete(order())
+        self.assertEqual(sum(map(len,names.values())),1041)
+        expected = initial_all(order())
+        for year in (1927,1934):
+            name = f"astra-{year}-v1"
+            self.assertEqual(names.pop(name+"-context"), expected[name])
+        self.assertEqual(names,expected)
+        with self.assertRaises(ValueError):
+            complete(order()[::-1])
+
     def test_roster(self):
         names = prefix(order())
         self.assertEqual(sum(map(len, names.values())), 644)
