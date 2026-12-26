@@ -1,0 +1,196 @@
+{
+  "102.13": {
+    "English": "to add? $\\to P(y))$",
+    "after": "$\\to P(y))$ hinzuzunehmen?",
+    "balance": [
+      1,
+      0,
+      1
+    ],
+    "before": "hinzuzunehmen? ¤",
+    "before_en": "to add? ¤"
+  },
+  "49.19": {
+    "added": {
+      "$M$": [
+        4
+      ],
+      "$\\overline{M}$": [
+        6
+      ],
+      "$e i o$": [
+        12
+      ]
+    },
+    "before": {
+      "$M$": [
+        4,
+        6
+      ],
+      "$e i o$": [
+        12
+      ]
+    },
+    "placed": [
+      "$M$",
+      "$\\overline{M}$",
+      "$e i o$"
+    ]
+  },
+  "changed": [
+    [
+      13,
+      24,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      15,
+      7,
+      1,
+      0,
+      1,
+      true
+    ],
+    [
+      18,
+      18,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      19,
+      6,
+      1,
+      0,
+      1,
+      true
+    ],
+    [
+      19,
+      8,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      19,
+      16,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      27,
+      20,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      28,
+      16,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      29,
+      25,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      29,
+      26,
+      2,
+      0,
+      0,
+      false
+    ],
+    [
+      47,
+      8,
+      1,
+      0,
+      1,
+      true
+    ],
+    [
+      48,
+      5,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      48,
+      10,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      48,
+      11,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      50,
+      12,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      50,
+      22,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      71,
+      8,
+      1,
+      0,
+      0,
+      false
+    ],
+    [
+      80,
+      4,
+      1,
+      0,
+      0,
+      false
+    ]
+  ],
+  "totals": {
+    "changed": 18,
+    "excluded_dollars": 1,
+    "formulas_after": 326,
+    "formulas_before": 323,
+    "marks_after": 11,
+    "marks_before": 30,
+    "other_position_change": 0,
+    "rows": 189
+  }
+}
