@@ -13588,3 +13588,48 @@ amendment (rows with a mere `keep` may carry a plant).  Changed before the main 
 The expectation for the control stays (50 to 80 % restored).  It is now a measure of calculation and ink alone,
 without an argument written by an earlier reader, so if it moves it moves down.  Cost: 71 product readers and 11
 control readers at about 130 thousand tokens: about 10.7 million.
+
+## H42 result: asked a false question, the readers keep the transcription at 45 of 45 places (26 Dec 2026, 12:33)
+
+`scholar_loop.py falseqscore data/loop/L4/falseq` prints: false questions 45; the transcription stands 45; the
+transcription stands at certainty 75 and more 45.  No reader took a false word, none took another word, none left
+a place open, and no reader wrote a `changes.tsv`.  Log check of the 15 writers and 15 readers: 30 times "outside
+paths: none"; 1,648,403 tokens together.
+
+**Against the registration.**  Expected: the false word taken at 20 to 50 % of the places.  Found: 0 of 45.  The
+expectation was wrong, and wrong in the direction that matters for the method: by the decision rule (15 % and
+less) the answers of H40 are not explained by compliance with the question, and its word doubts are listed with
+their proposed readings and this rate beside them.
+
+**The two checks I had promised.**
+* *Were the false questions weaker than the real ones?*  Not by the measures I can print.  The false words are
+  closer to the transcribed words than the rivals of the real questions were: letter similarity of the first two
+  candidates (difflib ratio, single-word pairs) median 0.74 for the 45 false questions against 0.44 for the 53
+  real questions of that form; same first letter in 25 of 45 against 19 of 53.  The reasons were written to the
+  same pattern, from ten real questions as examples.
+* *Certainties.*  The readers were as sure when they refused as when they followed: false questions median 97
+  (36 of 45 at 95 and more, lowest 80); H40 informed arm median 94.5 (45 of 90 at 95 and more, lowest 42), plain
+  arm median 93.
+
+**What this does and does not show.**  It shows that this kind of reader does not give way to a question because
+it is asked and argued: at places where the transcription is sound it says so, with the reason in the ink, 45
+times of 45 (with none in 45 the rate is below 7 % at the usual 95 % bound).  So the 82 of 90 of H40 is not the
+question speaking.  It does *not* show that the 82 are right.  What H37 and H39 found stays: two readers of this
+family read alike, errors included, so the two arms of H40 are one witness.  The places of H40 differ from these
+45 in one respect that I cannot remove: they were found because the argument of the lecture breaks there, and
+most of them had already been doubted by a unit reader who looked at the ink.  A place where both the argument
+and a first look go against the transcription is a place where the transcription may well be wrong, or where
+this family of readers misreads in a repeatable way; the control cannot tell these apart.  An expert's look at a
+sample of the 82 can, and nothing else I have can.
+
+**Differences of form between H42 and H40, for the record.**  The reason of a false question begins with
+`SUPPORTS <word>:` (one reader mentions the mark); the real questions have no such mark.  The readers' folders
+had the same faults as in H40 (`.png` named where the rows are `.jpg`; `gallery2/`, `sigla.png` named but
+absent), and nine of the fifteen readers report that the gallery had no cutting of one of the two words (my count
+of the reports), as in H40.
+
+**Use.**  The doubts list of 1929/30 will give, for each place of H40, the proposed reading, "read alike twice",
+and this control's rate; the transcription is not changed.  For formulas the ledger (H41) adds what calculation
+says.  The question stage stays in the pipeline as it is (candidates named), with the false-question control as a
+fixed companion: a batch of real questions is run together with false ones, and the false ones' rate is reported
+with the answers.
