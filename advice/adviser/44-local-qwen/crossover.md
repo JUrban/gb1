@@ -96,3 +96,20 @@ both orders' joint replacement changes and win counts by block.
 Check the original report and timing decision before releasing any
 new counts. No changes to the decision thresholds. If the original
 comparison is withheld, withhold this diagnostic too.
+
+[Overlap check](crossover_overlap.py) · [Synthetic interval tests](test_crossover_overlap.py)
+
+Rebuild SDDS and DSSD directly from round position. Group
+responses by the digest of the submitted bytes, verify four
+presentations of each digest and map back to physical addresses
+to recount the decision requiring both orders. Count outstanding
+requests between consecutive endpoints. This agreed with direct
+per-tick enumeration on all 3,375 ordered triples of nonempty
+intervals on a five-tick clock. Durations in the output correspond
+to zero, one and two outstanding client calls, in that order.
+Run after two identical copies of the original report.
+
+```bash
+python -B -m unittest -q test_crossover_overlap test_crossover_eval test_crossover
+python -B crossover_overlap.py "$FRESH"
+```
