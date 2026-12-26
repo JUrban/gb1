@@ -73,3 +73,20 @@ sha256sum "$FULL/frozen.json" > "$FULL/answers.sha256"
 python -B "$D/full2.py" replay --packet "$PACKET" --out "$FULL"
 sha256sum --quiet -c "$FULL/answers.sha256"
 ```
+
+## Score only after both freezes
+
+[Scorer](full2_eval.py) · [Checks](test_full2_eval.py)
+
+Check the two ledger entries and raw cache digests. The scorer
+then verifies both page archives by replay and checks the
+original projections against the fold sources. A positive
+`short_over_full.saved` favours the short reader. Use the same
+10,000 paired page draws as for the CPU study. Timing thresholds
+use elapsed nanoseconds before rounding.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_full2_eval test_full2 test_forward2_gpu_eval)
+python -B "$D/full2_eval.py" --packet "$PACKET" --accelerated "$ACCELERATED" \
+    --comparator "$FULL" --data "$DATA" > "$FULL/counts.json"
+```
