@@ -1,0 +1,1 @@
+stands, with a gap	98	3(d)	yes	2	10	The statement is true and the method right, but step 2 restricts d_p to variables occurring in X or Y, so 3(d) and III 3 fail (3-world countermodel); taking d_p for every p in P, as the program does, closes the gap.

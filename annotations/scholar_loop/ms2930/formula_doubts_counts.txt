@@ -1,0 +1,8 @@
+a ledger line fails with the formula as typed: 61
+more than one proposal: 12
+places: 76
+proposed (also) by a reader who had no earlier proposal before it: 52
+proposed by one kind of reader: 22
+proposed by three kinds and more: 26
+proposed by two kinds: 28
+the typed token is no formula (brackets, a foreign sign): 22

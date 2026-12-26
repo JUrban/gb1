@@ -1,0 +1,10 @@
+r05.1	keep	$(X)(X(a) \seq X(b))$	97	read sign by sign, as typed	identity of p. 116
+r06.4	open	=. | Gleichheit.	70	two level strokes and a point on the line	the sentence breaks off; equality of predicates is the likely sense
+r09.1	keep	$(x)(A(x) \seq B(x))$	98	as typed; the struck sign before it is the f with lowered (x,y) of r18, not a shorthand word	inclusion
+r10.1	doubt	$(x)(y)(A(x,y) \sim B(y,x))$	98	the last bracket has y (descender) first, then comma and x	converse relation; with B(x,y) the example says nothing new
+r11.1	doubt	$(x)(y)(B(x,y) \sim A(x))$	98	B(x,y) ~ A(x) and one closing bracket, all clear	the transcribed string is not well formed; relation between a two-place and a one-place predicate
+r14.1	keep	$\frT\frr\fra\frn\frs_{x,y}A(x,y)$	96	as typed; blotted sign (struck &) before it	transitivity
+r15.1+	doubt	:	93	two points on the line, a gap after A(x,y)	the definition of Eind was announced and not written
+r16.1	keep	$\frU\frm\frk\fre\fri\frn\frd_{x,y}A(x,y) \sim \frE\fri\frn\frd_{x,y}A(x,y)\,\&\,\frE\fri\frn\frd_{x,y}A(y,x)$	95	last member cramped, y before x	one-one needs the converse
+r17.1	keep	$\frE\fri\frn\frd_{x,y}A(x,y)\,\&\,(x)(Ey)A(x,y)$	97	as typed	left side of the definition finished in r18
+r18.1	doubt	$\sim \mathfrak{F}_{(x,y)}A(x,y)$	88	letter with cross-stroke and roof, a German f, unlike his Latin capitals; (x,y) half size and lowered, like the index of Trans and Eind	F(x,y)A(x,y) is no formula; r17-r18 define the sign F of p. 121

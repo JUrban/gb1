@@ -1,0 +1,10 @@
+1	r09.1+	argument→ink	example missing	formula and ist zweizählig identisch	doubt
+1	r13.3+	argument→ink	example missing	formula	doubt
+1	r11.6	argument→ink	A or B in the last two members? B fails for 2 members	A over B	keep
+1	r12.2	ink→argument	is the formula true for 3 members?	drei-zählig; computed true for 1,2,3, false for 4	keep
+2	r03.4	argument→ink	why just 4?	figure 4 twice (r03, r08); proof gives exactly 4	keep
+2	r03.2	argument→ink	den or einen?	level stroke as eine r02.4	doubt
+2	r05.10	argument→ink	Komponente, Komplexe, Glieder?	kom-n-t	keep
+2	r15.2	ink→argument	mindestens and höchstens zweizählig: which formula?	r13 at least 2, r14 at most 2; für den added later	open (division of the sentence)
+2	r17.1	argument→ink	trivially true as it stands: (x)(y)?	(x)(Ey) clear	keep
+3	-	-	nothing new	-	keep

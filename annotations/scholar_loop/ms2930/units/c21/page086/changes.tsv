@@ -1,0 +1,42 @@
+r02.0+	keep	$\overline{A_{kk}}$	95	the end of r03, framed a second time; no ink of its own	
+r03.1	keep	$\overline{A_{11}} \& \overline{A_{22}} \dots \& \overline{A_{kk}}$	96	sign by sign; two short dashes, no & before them	k-fold transform of (x) not-A(x,x)
+r04.1	keep	$\& (\overline{A_{12}} \vee \overline{A_{23}} \vee A_{13})$	98	sign by sign	instance x,y,z = 1,2,3 of transitivity
+r05.1	keep	$\& (\overline{A_{13}} \vee \overline{A_{32}} \vee A_{12})$	96	first index of the first A corrected by him, the 1 is on top (probably from 2)	instance 1,3,2; with any other index it would not be an instance
+r06.3	keep	wahr	97	as the cuttings of "wahr"	the brace r08 joins the whole formula: it is identically true
+r07.1	keep	$\vdots$	95	three marks	
+r09.1	keep	$\& \overline{A_{12}} \vee \overline{A_{21}} \vee A_{11}$	98	no brackets written	instance 1,2,1; same clause form as r04, brackets left out
+r10.1	keep	$\to (\overline{A_{11}} \& \overline{A_{12}} \& \dots \& \overline{A_{1k}})$	97	sign by sign	first disjunct of the transform of (Ex)(y) not-A(x,y)
+r11.1	keep	$\vee (\overline{A_{21}} \& \overline{A_{22}} \& \dots \& \overline{A_{2k}})$	97	sign by sign	
+r12.1	keep	$\vdots$	95	dots, continued above r13	
+r13.1	keep	$\vee (\overline{A_{k1}} \& \overline{A_{k2}} \& \dots \& \overline{A_{kk}})$	97	sign by sign	
+r14.1	keep	anderen	88	like "anderen"; with the next outline = "andernfalls"	start of the indirect proof
+r14.3	keep	hätten	88	two parallel strokes with an n at the foot; no cutting	irrealis with "wäre"
+r14.7	keep	Verteilung	96	as the cutting	one word: Wertverteilung
+r14.8	keep	wo	75	flat hook with a point at the end; "wo" or "weil", not "wobei"	relative clause to Wertverteilung
+r14.15	keep	wäre	95	the raised short stroke of the cutting of "wäre"	irrealis
+r15.1	keep	$A_{1 n_1}$	97	A, 1, n with index 1	false first disjunct gives an n_1 with A_{1 n_1} true
+r15.3	keep	~~$A_{2 n_2}, \dots, A_{k n_k}$~~	88	struck by one line, readable without doubt; a few irregular dots stand below the whole row, perhaps marks of restoration	it says the same for the other disjuncts and is mathematically right; he strikes it to renumber step by step
+r16.1	keep	$n_1 \neq 1$	97	inserted under the line, bounded by a curve	from A_{11} false
+r17.1	keep	$A_{n_1, n_2}$	93	struck out, readable	
+r17.3	change	wahr	95	the sign of r15.2 and r22.2	the next link of the chain is true
+r17.5	keep	$A_{n_2, 1}$	92	struck out, readable	would give with A_{1 n_1}, A_{n_1 n_2} the false A_{11}
+r17.6	change	falsch	95	same outline as r22.4	the first backward step
+r17.8	keep	$A_{n_2, n_1}$	92	struck out, readable	
+r17.9	change	falsch	94	same outline as r22.4, the stroke of deletion through it	
+r18.1	keep	$A_{n_2, n_3}$ $n_2 \neq n_1, 1$	90	struck out; an arrow leads from the semicolon of r17 to n_2; the index of the last n is written over	
+r19.1	keep	$n_3 \neq n_2, n_1, 1$	90	struck out, readable	
+r20.2	keep	Beschränkung	88	one outline, the same on r23 and on 87 r04; no cutting	standing phrase before a renumbering
+r20.4	keep	Allgemeinheit	90	begins like the cuttings of "allgemein"	
+r20.5	change	könnte	62	the outline of the cuttings of "konnte"; umlaut not distinguished in the ink (the expert writes "konnte" for the same outline also at 87 r16 and p. 33, where the sense is "könnte")	an assumption that is open to us, not a past fact
+r20.6	keep	ich	93	as the cuttings	
+r20.7	keep	annehmen	95	as the cutting of "annehmen"	renumbering: n_1 = 2
+r20.8	keep	$n_1 = 2$	97	sign by sign	
+r22.1	keep	$A_{12}$	97	the A is r21, the index r22	
+r22.3	keep	$A_{21}$	92	the 1 is only a thick point	else A_{12} & A_{21} would give A_{11}; clause r09
+r23.1	keep	$A_{2 n_2}$	97	sign by sign	second disjunct false
+r23.2	keep	wahr;	96	as r22.2, then a semicolon	
+r23.3	keep	$n_2 \neq 1, 2$	97	sign by sign	A_{21}, A_{22} are false
+r24.1	keep	$A_{23}$	95	sign by sign	
+r24.3	keep	$A_{3 n_3}$	94	sign by sign	
+r24.5	keep	$n_3 \neq 3, 2, 1$	97	sign by sign	needs A_{33}, A_{32}, A_{31} false: see the line below
+r24.6+	change	~~schließlich $A_{k,n_k}$ wahr~~ $A_{32}$, $A_{31}$ falsch.	86	a whole line at the lower edge of the sheet has no frame (seen on overview.jpg and at the foot of rows/r24_a.jpg, cut by the edge); struck: outline of the cuttings of "schliesslich", A with index k and n, "wahr"; not struck: A_{32}, A_{31} and "falsch"	exactly the reason for n_3 ≠ 3, 2, 1, and the case r = 3 of 87 r03

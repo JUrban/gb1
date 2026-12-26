@@ -1,0 +1,23 @@
+r01.1	keep	$a \neq b \& \dots \& Zw(b,a,d)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	premisses of (9) renamed
+r02.1	keep	$\to Zw(b,a,c) \vee Zw(c,a,d)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	(9) with a,b exchanged and c,d exchanged
+r03.1	keep	[$a	96	the bar covers Zw(b,a,c) only; nothing doubtful	from r01-r02
+r03.2	keep	\neq	96	the bar covers Zw(b,a,c) only; nothing doubtful	from r01-r02
+r03.3	keep	b	96	the bar covers Zw(b,a,c) only; nothing doubtful	from r01-r02
+r03.4	keep	\&	96	the bar covers Zw(b,a,c) only; nothing doubtful	from r01-r02
+r03.5	keep	\dots	96	the bar covers Zw(b,a,c) only; nothing doubtful	from r01-r02
+r03.6	keep	\&	96	the bar covers Zw(b,a,c) only; nothing doubtful	from r01-r02
+r03.7	keep	Zw(b,a,d)	90	the bar covers Zw(b,a,c) only; nothing doubtful ; the opening bracket of Zw(b,a,d) is missing or merged with b	from r01-r02
+r03.8	keep	\&	96	the bar covers Zw(b,a,c) only; nothing doubtful	from r01-r02
+r03.9	keep	\overline{Zw(b,a,c)}	96	the bar covers Zw(b,a,c) only; nothing doubtful	from r01-r02
+r03.10	keep	\to	96	the bar covers Zw(b,a,c) only; nothing doubtful	from r01-r02
+r03.11	keep	Zw(c,a,d)$?]	96	the bar covers Zw(b,a,c) only; nothing doubtful	from r01-r02
+r04.1	keep	$Zw(a,b,c) \& Zw(b,a,d) \to Zw(c,a,d)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	the theorem
+r05.1	keep	(durch	95	like durch	
+r05.2	keep	den	70	only the short foot stroke at the end of "durch"; no separate outline	ending not written; grammar wants den
+r05.3	keep	Syllogismus<sup>?</sup>).	97	stroke for stroke like the three cuttings of Syllogismus; unlike Kettenschluss, Schlußschema, Aussagenkalkül	several lower sentences are fed into one upper sentence: the syllogism of page 31
+r16.1	doubt	$A(r) \ : \ r = c$	99	a plain opening bracket before r	typing slip of the transcription; same form as r18, r20
+r17.1	keep	$a = b \to (a = c \to b = c)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	instance for A(r): r=c
+r18.1	keep	$A(r) \ : \ Zw(r,c,d)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r19.1	keep	$a = b \to (Zw(a,c,d) \to Zw(b,c,d))$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	instance
+r20.1	keep	$A(r) \ : \ Zw(c,r,d)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r21.1	keep	$a = b \to (Zw(c,a,d) \to Zw(c,b,d))$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	instance

@@ -1,0 +1,2 @@
+claims listed 23, PASS 19, FAIL 1, not checkable 3, repairs shown in the ink 4 (the unread formulas)
+unread formulas on your pages 4, read 4, left unread 0

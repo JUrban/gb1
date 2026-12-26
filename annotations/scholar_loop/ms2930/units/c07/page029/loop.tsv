@@ -1,0 +1,8 @@
+1	r09.1	argument→ink	A->A must be 0; with "B" as second entry it is A	ink has 0	doubt
+1	r18.1	ink→argument	formula differs from the transcription	III 3; checks: always 0	doubt
+1	r14-r17	argument→ink	A->(B->A) = Max(Max(A-B,0)-A, 0)	three lines (A-B)-A, 0-A, 0 and = 0	doubt on r15.2
+1	r05.0+ r06.2+	ink→argument	untranscribed outlines	durch eine; im	doubt
+2	r07.1	argument→ink	"haben Zahlwerte im ... von 0 bis 1 einschliesslich der Grenzen": Intervall, Bereich?	not "Bereich"; consonants n-t-r-v-l fit	change
+2	r22.1	argument→ink	one bracket too many	it pairs with the last bracket of r26	keep
+2	r19.2	argument→ink	setze, setzt, setzen	stem certain, ending not written	change
+3	all axioms	argument→ink	calculated all formulas of I-IV on the values k/12 and 0, 1/2, 1 (chk.py)	all 0 except I 2 (maximum 1/2)	keep

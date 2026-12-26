@@ -1,0 +1,23 @@
+{
+ "pipeline": "scholar loop (meaning and ink, with calculation)",
+ "model": "claude-opus-5-6",
+ "harness": "Claude Code sub-agents, one folder a reader, no network",
+ "notebook": "notes/NOTEBOOK.md",
+ "report": "reports/scholar_loop.md",
+ "manuscript": "ms1927",
+ "stage": "units",
+ "brief": "config/scholar_loop.md",
+ "registered_and_reported": "H35",
+ "readers": 28,
+ "readers_had": "28 units of the 1927 notebook: the chain's own reading (no transcription is used), photographs, cuttings, notation",
+ "sources": [
+  "data/loop/L1/d27",
+  "data/loop/L1/h27",
+  "data/loop/L1/n20",
+  "data/loop/L1/n79"
+ ],
+ "tokens": {
+  "readers": 28,
+  "tokens": 7548314
+ }
+}

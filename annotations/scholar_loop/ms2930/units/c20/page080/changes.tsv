@@ -1,0 +1,35 @@
+r04.1	keep	„$a<c$“	97	low and high quotation marks, a, <, c, sign by sign	defines the order from the ternary relation
+r04.2	keep	durch	96	same as the cuttings of durch	„a<c“ defined by ...
+r04.3	keep	$(Ex)\alpha(a,x,c)$	97	x and c clear; the second ( touches alpha	a<c iff a+x=c for some x; same order of arguments as r11
+r05.1	keep	definiert	92	same beginning (d, long upstroke, f-n) as the cuttings of definition and definierte, ended with a short t-hook	stands between r04.1 and r04.2 in the line: „a<c“ definiert durch (Ex)...
+r06.1	keep	$\alpha(a,b,c) \& \alpha(c,d,r) \& \alpha(b,d,s)$	96	the third argument of the second member was first e, blotted, and r written above it; a blotted small sign after d	a+b=c, c+d=r, b+d=s: with r the conclusion a+s=r is associativity; r is needed in r07
+r07.1	keep	$\to \alpha(a,s,r)$	97	arrow, a, s, r clear	(a+b)+d = a+(b+d)
+r07.2	keep	assoziatives	85	a - s - z - t outline ending in the same loop as r08.2	name of the law of r06/r07; ending as in kommutatives
+r07.3	keep	Gesetzes	72	ends in a closed loop exactly like the three cuttings of gesetzes, unlike gesetze (no loop) and unlike r08.3 (no loop)	slip? the heading wants the nominative Gesetz as in r08; the ink has the s-loop
+r08.1	keep	$\alpha(a,b,c) \to \alpha(b,a,c)$	97	sign by sign	commutativity
+r08.2	keep	kommutatives	88	k-m-t outline with final loop; recurs in p. 81 r07 without the loop (kommutative)	names the formula
+r08.3	keep	Gesetz	90	g-prefix and s-tz, no final loop; like gesetze without anything after it	nominative
+r09.1	keep	$(x)(y)(Ez)\alpha(x,y,z)$	98	sign by sign; the brace at the left ends beside this row	existence of the sum, third axiom under the brace
+r10.1	keep	$a<b \& b<c \to a<c$	97	sign by sign, full stop after it	the theorem to be proved
+r11.1	keep	$(Ex)\alpha(a,x,b) \& (Ey)\alpha(b,y,c)$	97	sign by sign	definition of < put into r10, with x and y as different bound variables
+r12.1	keep	$\to (Ez)\alpha(a,z,c)$	97	sign by sign	the same
+r13.1	keep	$\alpha(a,r,b) \& \alpha(b,s,c) \& \alpha(r,s,d)$	96	the b in the first member is written over something, the rest clear	instance of r06: r for b, b for c, s for d, c for r, d for s
+r14.1	keep	$\to \alpha(a,d,c)$	97	sign by sign	conclusion of the instance
+r15.1	keep	$\alpha(r,s,d) \to \{\alpha(a,r,b) \& \alpha(b,s,c)$	97	opening brace { clear	exportation of r13/r14 with the third member in front
+r16.1	keep	$\to \alpha(a,d,c)\}$	97	closing brace } clear	the same
+r17.1	keep	beiderseits	85	begins like the cuttings of beide, then s-t with a hook; no cutting of the word	d stands on both sides of the implication of r15 and is bound on both
+r17.2	keep	$d$	95	longhand d	the variable that occurs only at the marked places
+r17.3	keep	binden	82	v-shaped b and e with a small n-hook; like the cutting of binden (p. 117) and, in outline, also like bilden	only binden gives sense with a variable and (Ez)
+r17.4	keep	durch	96	same as the cuttings	
+r17.5	keep	$(Ez)$	97	clear, full stop after it	
+r18.1	keep	$(Ez)\alpha(r,s,z)$	97	sign by sign	left side of the bound implication
+r18.2	keep	wird	92	raised c, same as the cuttings	
+r18.3	keep	aus	92	same as the cuttings of aus; und looks nearly the same	aus ... erhalten
+r18.4	keep	$(x)(y)(Ez)\alpha(x,y,z)$	95	the z in (Ez) is written over a blotted letter	axiom r09, instantiated x:=r, y:=s
+r18.5	keep	erhalten	94	same as the cuttings	
+r19.1	keep	also	93	same as two of the cuttings	
+r19.2	keep	folgt	93	same as the cuttings	
+r19.3	keep	durch	95	joined with the next word	
+r19.4	keep	das	88	e joined to durch, like the cuttings of das	das Schlußschema
+r19.5	keep	Schlußschema	96	same as the four cuttings of schlussschema; the cuttings of schema lack the first part	modus ponens on r17 and r18
+r20.1	keep	$(Ez)(\alpha(a,r,b) \& \alpha(b,s,c) \to \alpha(a,z,c))$	97	large brackets round the whole implication	(Ez) still stands in front of the implication: the transformation of p. 81 moves it

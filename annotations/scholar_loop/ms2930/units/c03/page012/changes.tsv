@@ -1,0 +1,83 @@
+r03.1	keep	$\mathfrak{A}(\mathfrak{S}_1, \dots, \mathfrak{S}_n) \& \mathfrak{B}(\mathfrak{S}_1 \dots \mathfrak{S}_n) \& -$	97	read sign by sign: A(S_1, ..., S_n) & B(S_1 ... S_n) & and a dash	conjunction of the given relations
+r04.1	keep	$- - \& \mathfrak{K}(\mathfrak{S}_1 \dots \mathfrak{S}_n) \to \mathfrak{S}_1$	97	short dash, long dash, & K(S_1 ... S_n), arrow, S_1	the implication whose value is discussed
+r05.1	keep	muss	95	like the cuttings	main verb of rows 3-5
+r05.2	keep	jedenfalls	95	like the cuttings	-
+r05.3	keep	den	93	like the cuttings	-
+r05.4	keep	Wert	95	like the cuttings	-
+r05.5	keep	wahr	95	like the cuttings	-
+r05.6	keep	haben	93	like the cuttings	-
+r05.7	keep	und	95	like the cuttings	-
+r05.8	keep	zwar	95	like the cutting	-
+r05.9	keep	ganz	93	like the cuttings	-
+r05.10	keep	unabhängig	95	like both cuttings	-
+r05.11	keep	davon	93	no cutting; da- (as in damit, dadurch) joined to the outline of von	unabhängig davon, welche
+r05.12	keep	welche	92	level tail as in the cuttings of welche, not the short foot of wenn	-
+r05.13	keep	Sätze	95	like the cuttings	-
+r06.1	keep	genommen	93	like the cuttings, tail longer	-
+r06.2	keep	sind	95	like the cuttings	-
+r06.3	keep	also	95	like the cuttings	-
+r06.4	keep	muss	95	like the cuttings	-
+r07.1	keep	$\mathfrak{A}(A_1 \dots A_n) \& \dots \& \mathfrak{K}(A_1 \dots A_n) \to A_1$	97	Latin A with indices 1 and n inside, A_1 at the end: variables in place of the sentences	the step from sentences to variables: the whole point of the proof
+r08.1	keep	identisch	96	like the cuttings	-
+r08.2	keep	wahr	96	like the cuttings	-
+r08.3	keep	sein	94	long wave as in the cuttings	-
+r09.1	change	Falschheit	94	like both cuttings (p. 11); written above the line over a blotted word	the falsity of S_1 is supposed compatible with the relations: indirect proof
+r10.1	keep	umgekehrt	95	like the cuttings	the converse begins
+r10.2	keep	sei	93	long level stroke as in the cuttings	-
+r10.3	keep	dies	90	plain long loop, like the cuttings of diese, without the ring of dieses	-
+r10.4	keep	der	94	like the cuttings	-
+r10.5	keep	Fall	95	like the cuttings	-
+r10.6	keep	wenn	92	open at the top, short foot	-
+r10.7	keep	dann	82	closed loop at the top: dann or denn, which look alike in the cuttings	if then S_1 false were compatible ...
+r10.8	keep	die	93	like the cuttings	-
+r10.8+	change	~~Annahme~~	60	one struck outline between die and the blot, not in the machine reading; what shows is like Annahme in row 15	first version of the sentence; the edited text does not need it
+r10.9	change	~~Falschheit~~	70	the word in the line itself is blotted out (the initial f with its long tail is visible); the valid word is the insertion of row 9	one Falschheit only is wanted
+r10.10	keep	von	95	like the cuttings	-
+r11.1	keep	$\mathfrak{S}_1$	97	S with index 1	-
+r11.2	keep	mit	94	like the cuttings	-
+r11.3	keep	den	85	not a separate outline: the raised hook at the end of mit	mit den: dative plural
+r11.4	keep	bekannten	78	no cutting; b-, then the arch and n of kann, rising t, hook for -en	the relations that are given
+r11.5	keep	Beziehungen	96	like the cuttings, -en written below	-
+r11.6	keep	$\mathfrak{A}(\dots), \dots, \mathfrak{K}(\dots)$	96	A( . . . ), . . . , K( . . . )	-
+r12.1	keep	verträglich	92	no cutting; hook and long stroke as at the start of Vertauschung, vertraut, Verteilung (ver-t), then the body of eintragen and übertragen (-trag-)	compatibility is what the sentence is about: mit ... verträglich
+r12.2	keep	wäre	90	short thick tick exactly like the one cutting of wäre	unreal condition
+r12.3	keep	so	95	like the cuttings	-
+r12.4	keep	müsste	88	closed ring of muss/müssen with a rising t	unreal consequence
+r12.5	keep	es	94	like the cuttings	-
+r12.6	keep	eine	93	like the cuttings	-
+r12.7	keep	Kombination	88	no cutting; k-arch, m-b, rising end	-
+r12.8	keep	von	95	like the cuttings	-
+r12.9	keep	Wahrheitswerten	90	outline of Wahrheitswerte (p. 11 row 9) with a hook at the end; below it a small struck sign	-
+r13.1	keep	$\underline{\mathfrak{S}_1 = \text{falsch}}$	93	S_1, a thick = written over, falsch crossing the rule below	the value assignment with S_1 false
+r13.2	keep	$\mathfrak{S}_2 \dots$	93	S_2 and two dots	-
+r13.3	change	-	93	nothing stands after S_2 and the two dots; falsch belongs to S_1 above the rule and only reaches below it	only the value of S_1 is prescribed
+r14.1	keep	geben	90	no cutting; the outline of gibt with -en, i.e. gegeben without ge-	es müsste ... geben
+r14.2	keep	welche	88	level tail as in the cuttings of welche	relative to Kombination
+r14.3	keep	$\mathfrak{A}, \mathfrak{B}, \dots, \mathfrak{K}$	96	A, B, ..., K	-
+r14.4	keep	den	86	short raised stroke, slightly arched, like two of the cuttings of den	-
+r14.5	keep	Wert	95	like the cuttings	-
+r15.1	change	$\mathfrak{S}_n$	93	S with index n; the two strokes above it belong to the dots between S_2 and S_n	last entry of the list
+r15.2	change	$=$	92	equality sign	-
+r15.3	change	-	85	nothing after the equality sign before the brace	the value is left blank: any value
+r15.4	keep	wahr	95	like the cuttings	-
+r15.5	open	erteilt | geben | haben	20	two parallel long slanting strokes, the second with a foot (-en?); quite unlike the four cuttings of hat, unlike haben, hatten, gibt, liefern	a verb with den Wert wahr is needed; the sense is not in doubt
+r15.6	keep	das	94	like the cuttings	-
+r15.7	keep	steht	95	like the cuttings	-
+r15.8	keep	aber	95	like the cuttings	-
+r15.9	keep	im	94	like the cuttings	-
+r15.10	keep	Widerspruch	96	the beginning of Widerspruchsfreiheit and widerspruchsvoll	-
+r15.11	keep	mit	95	like the cuttings	-
+r15.12	keep	unserer	94	down stroke at the end as in the one cutting of unserer	-
+r15.13	keep	Annahme	92	like annehmen (92) with comma	the assumption is the one of row 10
+r16.1	keep	dass	95	like the cuttings	-
+r16.2	keep	die	95	like the cuttings	-
+r16.3	keep	obige	93	like the cutting	-
+r16.4	keep	Formel	93	written over, but the arch and ring of Formel are clear	-
+r16.5	keep	identisch	95	like the cuttings	-
+r16.6	keep	wahr	94	blotted, like the cuttings	-
+r16.7	keep	ist	95	like the cuttings	-
+r18.8+	doubt	sich	90	the insertion of row 17 stands above the line, its stroke leads between das and auf	das sich auf Sätze im Ganzen bezieht; the token of row 17 belongs here
+r19.5+	doubt	durch	96	after the comma the outline of durch, as on p. 9 row 17	lässt sich durch eine identische Formel darstellen: without it the sentence has no construction
+r21.1	open	Wenn | Dann	45	open at the top like the cuttings of wenn; dann and denn have a closed loop	neither gives a complete sentence with the rest; the sense (the converse) is clear
+r21.3+	doubt	für	72	a long slanting stroke between umgekehrt and jede that the transcription leaves out; like the cuttings of für	to each identical formula there belongs an inference principle
+r21.9	doubt	darstellt	65	the end is short; both darstellen cuttings have a long wave for -en that is missing here; before it a struck word beginning like Herstellung	finite verb; the construction of the sentence stays uncertain

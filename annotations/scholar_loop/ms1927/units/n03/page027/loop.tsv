@@ -1,0 +1,13 @@
+round	token	direction	question or observation	what the ink shows	outcome
+1	r16.2	argument→ink	A nominal phrase without article: durch da resultierende verfahren	durch has an attached e: durch das	change
+1	r19.3	argument→ink	Why should we not have to consider how M is given, if the next sentence says it?	a long slanting stroke: nicht, or für, or a mere separator	open
+1	r20.1	argument→ink	zwar alone cannot open the sentence	upper sign + tall z + thick hook	change
+1	r21.6	ink→argument	Two unread signs between the formulas?	one written question mark only	change
+1	r21.5	ink→argument	Indices of the recursion	n+1 everywhere, no successor stroke; consistent in r21 to r23	keep
+1	r22.9	ink→argument	Do the bound places match?	a_0=b_0, a_1=b_1, …, a_n=b_n	keep
+2	r20.1	ink→argument	Compare with und zwar on page 29 r23	same parts in the same order	change
+2	r16.2	ink→argument	Compare with durch die (r13) and the struck durch das (r17)	the ending is that of das	change
+2	r12.10	argument→ink	insbesondere or nämlich?	equal to the gallery forms of insbesondere	keep
+2	r18	ink→argument	A small looped mark in the left margin beside the struck r17	a reference mark; no counterpart found in the folder, not carried by the reading	open
+2	r19.5	ink→argument	The sign looks like die	the same form is zu before the infinitive in r04	keep
+3	r19.3	argument→ink	Is there a word for hier or nun?	both have quite different forms in the gallery	open

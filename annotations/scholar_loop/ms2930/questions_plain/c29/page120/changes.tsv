@@ -1,0 +1,7 @@
+r03.1	change	$(X)(EY)(x)((\overline{X(x)} \lor \overline{Y(x)}) \,\&\,(X(x) \lor Y(x)))$	95	four crosses as arguments; double brackets	Y is the complement of X
+r05.12	change	~~Form…~~	88	heavy strokes through the outline; stem from below the line under them	(mit freien Formelvariablen)
+r14.1	change	$(EY)\{(Ex)(y)\,\overline{Y(y,x)} \,\&\,(x)(y)(u)(v)[Y(x,u)\,\&\,Y(y,u)\,\&\,Y(v,x) \seq$	95	four all-signs, three atoms, arrow	one-to-one map onto a proper part
+r15.1	change	$\seq Y(v,y)]\,\&\,(x)(Ey)Y(x,y)\}$	96	arrow repeated, Y(v,y) and square bracket	continuation of r14
+r17.6	change	$X]$	93	foot and stem of square bracket at the edge	closes the bracket after (EY)
+r18.4	change	als	95	second open loop, four cuttings of als	als Formel für die zugehörigen Prädikate:
+r18.5	change	Formel	93	hook without the wave of -n	same

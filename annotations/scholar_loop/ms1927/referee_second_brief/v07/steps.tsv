@@ -1,0 +1,26 @@
+1, one quantifier	yes	definition: cut formula, same letter, Ka and Kb of an axiom	yes
+1, axiom	yes	rule of the procedure (91 r25)	yes
+1, obstacle	yes	92 r06-r15	yes
+1, if a list grows	yes	rule of the procedure	yes
+1, If it ends, all is right	yes	closed lists; instances of B1&..&Bk -> Bi; identities; detachments; 92	no: the equality axioms with quantified A are not named; needed: both sides have the same lists and t, u the same value (available, by the definition of one quantifier)
+1, It ends if there is no circle	yes	definition of e -> c; lists filled one after the other	yes
+2, E1	yes	the two chained formulas, the rule; K03, K04	yes
+2, E2	yes	first line: x+1 in Y; third line: y+1 in Y for y in Y	yes
+2, E2, lists for each value	yes	K13	yes
+2, E3	yes	the two rules, each using the other's quantifier at the next number; K07, K08	yes
+2, Is E2 the first?	no	(a)Ba outside other quantifiers in G; the two can be split (K09)	no: K09 needs every place of (a)Ba in G to be rising; without this the splitting fails (J04), and one obstacle can force a circle (J01-J03); condition not available
+3, rank and constants	yes	definition	yes
+3, Lemma 1, starting formulas	yes	S, K, N; all is not-there-is-not	yes
+3, Lemma 1, detachment	yes	unite the sets, other variables 0	yes
+3, Lemma 1, rule for there-is	yes	c for the eigenvariable, add S	yes
+3, Lemma 1, equality axioms	yes	induction on A	yes
+3, Lemma 1, all cases covered	yes	induction on the proof	no: putting formulas for formula letters is no case; needed: these substitutions are first moved up to the starting formulas, eigenvariables renamed (available: tree of 91 r11-r12)
+3, Lemma 2, choice of c	yes	constants of highest rank n in D	no: a K without its constant in D gives nothing to choose; n must run over the constants whose S or K stands in D (available; the program does it)
+3, Lemma 2, 1	yes	c of highest rank; only a higher rank could contain (Ex)B	no: needs the highest rank over all (Ex)B of S and K, see the line before (available)
+3, Lemma 2, 2	yes	step 1	yes
+3, Lemma 2, 3	yes	step 2 and: c is not in B	no: step 2 has not-B(ti), not B(c); needs from step 1 that N follows from D0 and B(c) (available, B(c) gives every B(ti) -> B(c))
+3, Lemma 2, 4	yes	steps 2 and 3, cases	yes
+3, Lemma 2, 5	yes	no rank rises, others of rank n unchanged; induction on (n, number)	no: as 'constants in D' the number need not fall, since ti may contain c (J08); true for constants whose S or K stands in D (available)
+3, End	yes	Lemma 2; constants 0; N right for all numerals; m detachments	yes
+4, Induction	not decided	Goedel's second theorem	no: 'as simple as' has no exact sense; needed: the bound and the reduction are provable in the system itself; nothing in the proof rests on it
+4, R214	yes	sections 2 and 3 without induction; the gap with induction	yes

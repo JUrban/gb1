@@ -1,0 +1,1 @@
+claims listed 62; PASS 58; FAIL 3; not checkable 1; repairs shown in the ink 6 (L07, L12, L27, L28, L38, L56)

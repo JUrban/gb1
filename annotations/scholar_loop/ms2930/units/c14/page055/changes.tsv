@@ -1,0 +1,49 @@
+r02.1	change	~~(A)~~	90	a bracketed letter A, blotted and struck through, in the margin above (A)	false start of the label (A)
+r02.2	change	-	90	no such word on the paper (placeholder)	
+r02.3	change	-	90	placeholder	
+r02.4	change	-	90	placeholder	
+r03.2	open	„$b$ liegt | „$b$ (outline unread)	55	between b and "zwischen" one outline: small closed loop below the line, crossing rising stroke, thick short downstroke at the end. The end is like the one cutting of "liegt"; the loop below is not in it. Unlike ist, steht, gilt, geht, kommt, folgt	a verb of position is needed: b ... zwischen a und c
+r03.3	keep	zwischen	97	like the cuttings of zwischen	middle argument is the one between
+r04.1	keep	(A)	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	symmetry
+r04.2	keep	$Zw(a,b,c) \to Zw(c,b,a)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	Huntington A
+r05.1	keep	(B)	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r05.2	keep	$a \neq b \& b \neq c \& c \neq a \to \{Zw(b,a,c) \vee Zw(c,a,b)$	96	first two arguments b,a written over other letters, but b,a is what stands; the brace { is there; no comma visible between c and a of the second Zw	all six orders occur exactly once over r05-r06 only with b,a,c here
+r06.1	keep	$\vee Zw(a,b,c) \vee Zw(c,b,a) \vee Zw(a,c,b) \vee Zw(b,c,a)\}$	97	read sign by sign from the enlarged row: letters, brackets, bars as typed	remaining four orders; brace closes
+r07.1	keep	(C)	97	the C has a heavy lower end, same form as in (C') r22	
+r07.2	keep	$a \neq b \& b \neq c \& c \neq a$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r08.1	keep	$\to (Zw(a,b,c) \to \overline{Zw(a,c,b)})$	98	bar over Zw(a,c,b) only; bracket opened after the arrow and closed after the bar	at most one of b, c is the middle one
+r09.1	keep	(D)	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r09.2	keep	$Zw(a,b,c) \to a \neq b \& b \neq c \& c \neq a$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	betweenness only for distinct points
+r10.1	keep	(9)	96	figure 9, same form as in the page number 59 and in (9') r25, unlike his letters	Huntington's postulate has the number 9; the expert reads (9) on 56.19
+r10.2	open	$a \neq b \& b \neq c \& c \neq d \& a \neq c \& a \neq d \& b \neq d$ | $a \neq b \& b \neq c \& a \neq c \& c \neq d \& a \neq d \& b \neq d$	60	first alternative is the order of the writing; a line loops under "c≠d" and over "& a≠c": the sign for exchanging two neighbours	logically the same; after the exchange the three conditions on a,b,c stand first and those on d last, which is how (9') drops the first three
+r11.1	keep	$\to \{Zw(a,b,c) \to (Zw(a,b,d) \vee Zw(d,b,c))\}$	96	three closing signs crowded at the page edge: ) ) }	well formed only with all three
+r12.1	keep	dazu:	97	like the three cuttings of dazu	
+r12.2	keep	Axiome<sup>?</sup>	97	like the cuttings of axiome	
+r12.3	keep	der	95	like der	
+r12.4	keep	Gleichheit<sup>?</sup>	88	begins like Gleichung- in Gleichungsaxiome (57.12), other ending; no cutting of Gleichheit	the four formulas are equality axioms; also possible: Gleichung
+r12.5	keep	$a = a$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	reflexivity
+r13.1	keep	$a = b \to (a = c \to b = c)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	with a=a gives symmetry and transitivity
+r14.1	keep	$a = b \to (Zw(a,c,d) \to Zw(b,c,d))$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	first place of Zw
+r15.1	keep	$a = b \to (Zw(c,a,d) \to Zw(c,b,d))$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	second place of Zw; the third follows by (A)
+r18.1	keep	(B')	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r18.2	keep	$a \neq b \& b \neq c \& c \neq a \to \{Zw(b,a,c)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	one representative of each pair under (A)
+r19.1	keep	$\vee Zw(c,b,a) \vee Zw(a,c,b)\}$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r20.1	change	-	90	only the prime of the label (C'), already typed in r22	
+r20.2	change	-	90	placeholder	
+r20.3	change	-	90	placeholder	
+r20.4	change	-	90	placeholder	
+r21.1	change	-	85	the barred Zw(a,c,b) of r22, already typed there	
+r21.2	change	-	90	placeholder	
+r21.3	change	-	90	placeholder	
+r21.4	change	-	90	placeholder	
+r22.1	keep	(C')	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r22.2	keep	$Zw(a,b,c) \to \overline{Zw(a,c,b)}$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	(C) with its hypothesis dropped, which (D) allows
+r23.1	change	-	90	only the bar over Zw(a,b,a) of r24	
+r23.2	change	-	90	placeholder	
+r23.3	change	-	90	placeholder	
+r23.4	change	-	90	placeholder	
+r24.1	keep	(D')	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r24.2	keep	$\overline{Zw(a,b,a)}$	98	bar over the whole, arguments a,b,a	enough for (D), see argument S9
+r25.1	keep	(9')	97	9 with a bold prime	
+r25.2	keep	$a \neq d \& b \neq d \& c \neq d \to \{Zw(a,b,c)$	97	read sign by sign from the enlarged row: letters, brackets, bars as typed	conditions on d only
+r26.1	keep	$\to (Zw(a,b,d) \vee Zw(d,b,c))\}$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	

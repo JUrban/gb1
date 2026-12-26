@@ -1,0 +1,24 @@
+r02.11	keep	umgewandelt	90	um, ge-stroke, w-nd group.	The proof is changed into another.
+r03.2	keep	mehr	90	Hook with thick descending stroke without foot; man has a horizontal foot.	The last epsilon disappears.
+r03.3	open	benutzen | benutzt	55	b-stroke, n-wave, looped tz; ending not written.	slip? With darf either a passive (werden missing) or a subject is wanting; the sense is clear.
+r03.4	keep	darf	85	Small raised closed sign, like the one on p. 105 r13; wird would be an open c.	Condition on the new proof.
+r04.6	keep	wf.-beweis	92	Wf. with hyphen inserted above, joined to the word for proof.	Consistency proof as a by-product.
+r05.4	keep	$\varepsilon_a \mathfrak{A}a$	96	Clear.	The unrestricted epsilon.
+r06.8	keep	$\delta(a,0)=a, \delta(a,b')=\delta\delta(a,b)$	94	Written in the other order; a line exchanges the two.	Recursion: start, then step.
+r07.5	keep	$\delta(b,a)\neq 0$	97	b before a.	a < b means b minus a is not 0.
+r08.7	change	folgende	74	Group fo-l-g-e; the ending -en is not written and the gallery has the same outline for both; the argument decides.	A list of theorems follows, not one.
+r08.8	change	sätze	74	Singular and plural have the same outline in the gallery; the argument decides.	A list of theorems follows.
+r09.1	keep	$\delta(0,c)=0$	98	Clear.	Induction on c.
+r10.1	keep	$\delta(a,b)\neq 0\to a=b+\delta(a,b)$	98	Clear, underlined.	Used in most later steps.
+r12.1	keep	$\delta(a',b')=\delta(a,b)$	98	Clear.	Induction on b.
+r13.1	keep	$\delta(a+c,b+c)=\delta(a,b)$	98	Clear.	Induction on c.
+r14.4	keep	$\delta(a+b,b)=a, \delta(a,a)=0 \quad (a<b\to a\neq b)$	96	Clear.	Special cases of r13.
+r16.1	keep	$\delta(a,b)\neq 0\to\delta(a',b)\neq 0 \quad (b<a\to b<a')$	97	Clear.	Derived with r10.
+r17.1	keep	$\delta(a',b)\neq 0\to\delta(a',b)=(\delta(a,b))'$	97	Outer stroke large and clear.	Derived with r10.
+r18.1	keep	$\delta(\delta(a,b),c)=\delta(a,b+c)$	98	Clear.	Proved by the cases of r19.
+r19.2	keep	$1. \delta(a,b)\neq 0, 2. \delta(a,b+c)\neq 0, 3. \delta(a,b)=\delta(a,b+c)=0)$	95	All signs seen.	The cases are exhaustive.
+r20.3	keep	$(\overline{a<b \& b<a})$	94	Bar over the whole; first version struck out.	Asymmetry.
+r23.2	keep	$\delta(a,b)=0 \& \delta(b,a)=0\to a=b$	96	First equals sign corrected, thick.	Trichotomy.
+r24.1	keep	$(a<b \vee b<a \vee a=b)$	98	Clear.	Trichotomy.
+r26.3	keep	$a\neq b\to a<b \vee b<a$	97	Clear.	Consequence of r24.
+r27.1	keep	$\delta(a,b)=0 \rightleftarrows a\leq b$	96	Two arrows, less-or-equal sign.	Consequence.

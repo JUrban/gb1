@@ -1,0 +1,10 @@
+r19.10	doubt	Beziehungen	78	the second stroke has the notch in the middle (3-form) that all eight cuttings of "Beziehung(en)" have; the one cutting of "Bezeichnungen" and three of four of "Bezeichnung" go down smoothly (the fourth is p. 92 r20.2, itself doubtful); foot of -en is there	what is switched off is the meaning of the basic relations Pu, Gr, Inc, =, which r20-23 replace by variables; "Bezeichnungen" would also make sense, so this rests on the ink
+r24.1	open	~~Im ⟨…⟩ der ⟨…⟩~~ | ~~⟨…⟩~~	30	five outlines, all struck out: the first like "im", the second a short descending stroke (für? or a comma), the third not identified, the fourth like "der", the last begins like Be-/Bez- under three strokes	deleted start of a sentence before "Frage der Vollständigkeit"; nothing depends on it
+r08.1	keep	$x = y \seq ({\it Gr}(x) \seq{\it Gr}(y))$	85	only "→ (Gr(x) → Gr(y))" is written under the arrow of r07; antecedent understood from r07	the antecedent is needed: without it Gr(x) → Gr(y) would be claimed
+r09.1	keep	$x = y \seq ({\it Inc}(x,z) \seq{\it Inc}(y,z))$	85	only "→ (Inc(x,z) → Inc(y,z))" is written	as r08
+r10.1	keep	$x = y \seq ({\it Inc}(z,x) \seq{\it Inc}(z,y))$	85	only "→ (Inc(z,x) → Inc(z,y))" is written	as r08
+r17.6	keep	$\frA_1\,\&\, \dots \&\, \frA_k \seq \frS$	97	A_1 & .. & A_k → S, no mark above the A	contrast with p. 92 r18, where the A carry a tilde
+r25.6	keep	Nur	95	final downstroke as in the cuttings of "nur"	completeness known only by trial
+r25.7	keep	empirisch	75	no cutting; cannot tell	fits "Nur ... ausprobiert"
+r25.8	keep	ausprobiert.	75	no cutting; raised "aus" and the beginning of the outline "Problem"	as before
+r25.3	keep	Vollständigkeit	80	no cutting; long outline with the tail of -keit	the question answered in 1930 by Gödel

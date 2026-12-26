@@ -1,0 +1,31 @@
+r01.1	keep	$\overline{\overline{A}}$	97	two bars	end of the heading of r02
+r03.1	keep	$\overline{A} \to (A \to \overline{B})$	97	bars over the first A and over B	ex falso with negated conclusion; that is what A->--A yields
+r04.1	keep	$(A \to \overline{A}) \to (A \to (A \to \overline{B}))$	96	bracket after the third arrow written over a dot; two closing brackets	I 4 applied to r03
+r05.1	change	$\underline{A \to (A \to B) \to (A \to \overline{B})}$	80	slip? no outer bracket, no bar over the first B, bar over the second; the inference rule is drawn right below, as in the rows of p. 26 typed with \underline	needed: (A->(A->-B))->(A->-B), instance of I 2; the letters are kept as written, only the rule is added
+r06.1	keep	$(A \to \overline{A}) \to (A \to \overline{B})$	97	bars as typed	chain
+r07.1	change	~~$A \to \overline{A} \to A$~~	55	A, arrow, bar-A crossed by two long strokes; second arrow not crossed; then an A overwritten beyond recognition	given up start of r08/r09
+r07.2	change	-	93	editor remark, no ink	
+r07.3	change	-	93	editor remark, no ink	
+r07.4	change	-	93	editor remark, no ink	
+r08.1	change	$\underline{(A \to \overline{B}) \to (\overline{\overline{B}} \to \overline{A})}$	85	1, 2, 1 bars as typed; inference rule drawn below	V 1 with -B for B
+r09.1	keep	$(A \to \overline{A}) \to (\overline{\overline{B}} \to \overline{A})$	97	1, 2, 1 bars	chain of r06, r08
+r10.1	change	~~$(\overline{\overline{B}} \to \overline{A}) \to ((B \to \overline{\overline{B}}) \to (B \to \overline{A}))$~~	72	letters and brackets as typed (an overwritten A before the last bracket); a big X starts at the first and last letters and runs down to r14, a line from this row ends in an arrow head at r15	the detour r10-r14 is cancelled; r15 applies to r09
+r11.0+	change	~~Vertauschung~~	82	struck outline in the left margin, like all three cuttings of "vertauschung" (hooked stem, loop, long tail)	names the exchange of antecedents, I 3
+r11.1	keep	~~$(B	70	struck formula (B->--B)	
+r11.3	keep	\overline{\overline{B}})$~~	70	bars covered by the cancelling strokes	premise A->--A with B
+r12.1	change	~~$(A \to \overline{A}) \to ((B \to \overline{\overline{B}}) \to (B \to \overline{A}))$~~	66	letters, bars and brackets as typed; lies inside the big X	cancelled detour
+r13.1	change	~~Anwendung von I 3) und Schlußschema ergibt:~~	85	the line begins at the left (inside the box of r11): "Anwendung von I 3) und" thickly struck, then the same outlines "Schlußschema", "ergibt", colon as in r15	first version of r15
+r13.2	change	-	90	editor remark, no ink	
+r13.3	change	-	90	editor remark, no ink	
+r13.4	change	-	90	editor remark, no ink	
+r14.1	change	~~$(A \to \overline{A}) \to (B \to \overline{A})$~~	62	letters as typed; both diagonals of the X end at this row	last line of the cancelled detour
+r15.1	keep	Anwendung	94	like the cuttings	
+r15.3	change	I	95	longhand I with bar and foot	axiom group I
+r15.4	keep	3)	94	longhand 3 and bracket	I 3 exchanges antecedents: exactly r09 to r16
+r15.6	keep	Schlußschema	90	Schluss- twice looped + schema as in the gallery	
+r16.1	keep	$\overline{\overline{B}} \to ((A \to \overline{A}) \to \overline{A})$	95	2, 1, 1 bars; second A written over a blot	I 3 on r09
+r17.1	change	$\underline{B \to \overline{\overline{B}}}$	70	0 and 2 bars; rule below (r18)	the assumption A->--A, with B
+r19.1	keep	$B \to ((A \to \overline{A}) \to \overline{A})$	97	0, 1, 1 bars	chain
+r20.1	keep	für	93	long slanting stroke like the cuttings	
+r20.3	keep	einsetzen	86	tail closes in a loop with a short end stroke, like "einsetzen", unlike the open tail of "einsetzung"	
+r20.4	keep	$(A \to \overline{\overline{A}})$.	96	two bars	a provable formula in place of B, so that the antecedent can be detached

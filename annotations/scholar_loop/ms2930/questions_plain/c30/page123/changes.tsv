@@ -1,0 +1,3 @@
+r10.1	change	$(x)(y)(A(x,y) \sim B(y,x))$	97	y before x in the last bracket	Beziehungen zwischen Prädikaten
+r11.1	change	$(x)(y)(B(x,y) \sim A(x))$	97	B first, A with x alone	Beziehungen zwischen Prädikaten
+r18.1	change	$\sim \mathfrak{F}_{(x,y)} A(x,y)$	92	small lowered (x,y) at the foot of F	abbreviation of row 17

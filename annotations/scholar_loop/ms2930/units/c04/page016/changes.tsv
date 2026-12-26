@@ -1,0 +1,15 @@
+r03.7	keep	Unübersichtlichkeit.	88	detached "un" sign before "über-sicht-lich-keit", exactly as in the cuttings of "Unmöglichkeit" and "Unabhängigkeit"; it is not a separate "und"	the step strains (one expects a gain in clarity), but the ink has the negative word
+r04.5	keep	_Gegenteil_	85	"gegen" as in "gegenseitige", "Teil" as in its cutting; underlined	sense of the remark stays open, the reading does not
+r10.1	doubt	Entbehrlichkeit	95	already on record; again the cutting of "Entbehrlichkeit" (p. 9) and of "entbehrlich" (p. 28) stroke for stroke	I add the proof: the third formula is derived from the first two in eleven lines (unit.md, D2), so "Notwendigkeit" would be false
+r10.8	doubt	letzten	85	l, high t, and at the top the flat -en hook of "ersten" (2 cuttings); the genuine cutting of "lauter" (p. 23) ends with a heavy downstroke for -er; the other cutting is this very word	the three LAST formulas (contraposition and the two laws of double negation) can be replaced by the one formula of r11 (proof: unit.md, D3); "der drei lauter durch die eine" is no German
+r11.1	keep	$(\overline{B} \seq \overline{A}) \seq(A \seq B)$	98	as typed	the one formula that replaces three
+r12.5	keep	$(A \seq B) \seq ((B \seq C) \seq (A \seq C))$	97	as typed	first axiom of Łukasiewicz
+r13.1	doubt	$A \seq (\overline{A} \seq B)$	98	an opening bracket stands clearly between the first arrow and A-bar; the transcription has only the closing one	not well formed without it; same formula on p. 21, S II
+r14.1	keep	$(\overline{A} \seq A) \seq A$.	98	as typed	third axiom of Łukasiewicz
+r17.1	keep	$(A / B / C) / \{(D / (D / D)) / (E / B / (A / E / A / E))\}$	94	letters, brackets and order as typed. The strokes have different lengths, which the typing loses: short in B/C, E/B, A/E, A/E; longer after A, after E/B, between the two A/E; very long after the first bracket. It is the Sheffer stroke of p. 9	read by length: (A|(B|C)) | {(D|(D|D)) | ((E|B) | ((A|E)|(A|E)))}, Nicod's axiom, a tautology; with (A|B)|C it is none (both checked)
+r18.1	keep	$\overline{A \vee A} \vee A$	97	one bar over A v A	Taut of Principia
+r19.1	keep	$\{(A \to (B \to A)) \to [((\overline{C} \to (Q \to \overline{P})) \to \{(C \to (Q \to R)) \to ((P \to Q) \to (P \to R))\}) \to T]\} \to$	94	read sign by sign, two lines; bars over the first C and the first P only; the closing brackets after the first R are blotted at the edge; the last group is ) ) } ) (covers tokens 1 to 28)	with r22 a tautology (checked), and letter for letter Łukasiewicz's single axiom; the doubt mark can go
+r20.1	keep	$\overline{A} \vee (B \vee A)$	98	bar over A only	Add
+r20.2	keep	$\overline{A \vee B} \vee (B \vee A)$	98	bar over A v B	Perm
+r21.1	keep	$\overline{\overline{A} \vee B} \vee (\overline{C \vee A} \vee (C \vee B))$	94	short bar over A and long bar over A-bar v B; bar over C v A; the foot of the line is cut off by the edge of the leaf (right half seen on the photograph and in the image of r20)	Sum
+r22.1	keep	$\to (U \to T)$	94	arrow, ( U -> T ), foot cut off; the arrow at the end of r19 is repeated at the new line	end of the single axiom

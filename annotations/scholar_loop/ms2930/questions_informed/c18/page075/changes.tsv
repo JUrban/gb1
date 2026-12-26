@@ -1,0 +1,2 @@
+r04.1+	change	$(Ex)(Ey)(\mathfrak{A}(x,y) \vee \mathfrak{B}(x,y))$	95	plain after the colon, no bars	the formula transformed in r05-r07
+r23.6+	change	$\overline{(x)}(Ey) \mathfrak{A}(x,y) \sim (Ex)\overline{(Ey)} \mathfrak{A}(x,y)$.	95	plain after the colon; bars over (x) and (Ey) only; full stop	continued in r24

@@ -1,0 +1,12 @@
+1	r18.2	argument→ink	p. 82 uses Sol(A) as known; where is it defined? The brace over the formula of r20 needs a name	over the tip of the brace: S, o, l (gone over several times), then (A) in round brackets	change
+1	r18.2	ink→argument	a second, crossed-out group stands left of it in the row	a V-like insertion sign and a small group (perhaps a page reference) heavily struck; not part of the text	keep
+1	r01.9	argument→ink	what was identity so far, if not formalised? interpretation, or something like notation	small in-hook, t-stem, p-stroke, long rising stroke with hook = -ation	keep
+1	r07.2	argument→ink	does the row announce a consequence?	fo-l-g with the -ung tail, then a colon run together	keep
+1	r08.1	ink→argument	read sign by sign; substitution A(x):=x=c in r05	a=b -> ((a=c) -> (b=c))	keep
+1	r11.1	argument→ink	must be r08 with a for c	(a=b) -> ((a=a) -> (b=a))	keep
+1	r13.1	argument→ink	must be r08 with a and b exchanged	b=a, a small blot, -> (b=c -> a=c)	keep
+1	r14.1	ink→argument	curved line from r12 to r14	shows that symmetry is applied to pass from r13 to r14	keep
+1	r17.2	argument→ink	S10 needs basic relation, not another word	g with r-n-d, then long hook of -ation	keep
+2	r20.3	argument→ink	proved, not postulated: erwiesen or bewiesen	begins with the small v-hook of the prefix er- (as in the word for replaceability in r06), no b-stroke	keep
+2	r20.4	ink→argument	which variables are bound in the uniqueness part	(Ea)Aa & (b)(c)(Ab & Ac -> b=c); the c in the second quantifier is written over another letter	keep
+2	r23.5	argument→ink	must be A applied to the epsilon term	A ( eps with index a, A a )	keep

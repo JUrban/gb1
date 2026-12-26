@@ -1,0 +1,2 @@
+r02.1	doubt	$A, A(a), A(a,b)$	97	after b a short closing bracket, no comma; nothing follows	L15
+r18.1	change	$A(a) \lor \overline{A}(a)$	96	heavy short bar over the second A only, not over (a)	L17

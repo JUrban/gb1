@@ -1,0 +1,7 @@
+1	r01.3	argument→ink	is the letter the formula variable A or the Fraktur sign for an arbitrary formula?	cursive A twice, identical with r08 and r14	doubt
+1	r08.3	argument→ink	"einige A sind B" would be (Ex)(A(x)&B(x)); is a member missing?	nothing missing: (Ex)B(x); the struck draft in r05 had (Ex)A(x)	keep
+1	r14-r22	ink→argument	all formulas read sign by sign	as typed; every line follows from the lines above	keep
+1	r17.1	ink→argument	what is the unread formula?	an inference bar	change
+1	r23.2	argument→ink	r22 is not yet r14: what bridges them? Candidates Umformung, Formeln, Importation, Exportation	Umformung: hook at the start, ung-stroke at the cut edge	change
+2	r10	argument→ink	does the row say that the Aristotelian judgement is not to be written (x)(A(x)->B(x))?	a blot after Aristoteles, then darf das allgemeine Urteil nicht so dargestellt werden (bei uns)	keep
+2	r14.1	argument→ink	with Umformung the derivation closes; is (Ex) in the front member his?	(Ex) inserted above the line, clear	keep

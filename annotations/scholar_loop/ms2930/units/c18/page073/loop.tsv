@@ -1,0 +1,5 @@
+1	r02-r08, r11-r22	ink→argument	formulas read from the ink, each inference checked	all as typed	keep
+1	r11.2	argument→ink	no proof of r11 on the page: what stands behind the brace? Aufgabe, zusammen, Übung	auf + gab: "Aufgabe!"	keep
+1	r12.1, r12.2	argument→ink	"daraus umgekehrt": umgekehrt with respect to what?	"umgekehrt" certain; the order of -> and v is reversed against r07, r08	keep
+2	r15.1	ink→argument	dots under (z)	he marks the innermost quantifier, which is treated first	keep
+2	all	argument→ink	nothing new		keep

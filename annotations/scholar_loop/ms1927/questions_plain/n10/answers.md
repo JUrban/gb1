@@ -1,0 +1,9 @@
+## Q17 (page059, r27.19+)
+
+Looked at rows/r27_b (45-76 % of the width) and the foot of the overview, enlarged. After 'diese zunächst' stands one outline in the line, neither struck nor inserted, the pen running dry, closed by a full stop. One faint outline closed by a full stop: short curved downstroke with rising stroke (= un-, as in 'unendlich' of the same row), u-shaped b, a descender with a closed loop below (sch/z-type) crossing back to a small hook, then a very faint small loop and a rise to a dark dot. un-b-looped descender agrees with 'unbeschränkte' p061 r04.3 and, less well, 'unbegrenzt' (its g has no loop, the loop comes only at the z). None of the cuttings of 'bestimmt/bestimmte/bestimmung' (high loop, no descender) nor 'unvollständige' (long rise, no descender) resembles it. The faint end does not show n-k-t clearly.
+
+Compared: unbegrenzt, unbeschränkte (cut from p061 r04), unvollständige, bestimmt(e/en/ung), begriff, begründet, bezieht, bezeichnung, beschaffenheit, beschleunigen, beispiel, unabhängig. There is no cutting of 'unbestimmt' itself; it is judged from un- and 'bestimmt'.
+
+Answer: of the two families the ink supports the one about being unbounded (about 75 for the family, 45 for 'unbeschränkt' itself). Another un-be- word with sch or z cannot be excluded, because the end is faint. For the argument: the existence claim 'a prime > n' would first be called unbounded (no bound given for the search). That the statement is 'incomplete' is not said by this word.
+
+After the full stop the row goes on, which the chain left out: a sign like 'aber' (blotted), then an outline beginning with w or b, unread, up to the bracket. 'welche > n ist' to the right of the bracket belongs to the insertion of r26. A continuation 'aber ...' (a bound can be given) would fit, but I do not read it.

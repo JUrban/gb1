@@ -1,0 +1,30 @@
+0 derivable = path	yes	induction on derivations; K01	yes
+0 class of m>=2 has a cycle through all m; a cycle lies in one class	yes	definition of class (R closed)	yes
+0 (i) = some class has 3 or more elements	yes	the two facts before it	yes
+0 if (i) fails, the further element of (ii) is outside {a,b}	yes	(i) as class size	yes
+0 (P) a path leaving a class never returns	yes	otherwise the outside element would belong to it (path in R, R closed)	yes
+0 thinning to an independent system	yes	R finite	yes
+1(i) R with the inside of C replaced by H generates R	yes	none named; H is a cycle through all of C, so gives every pair inside C, loops too	yes
+1(i) paths between elements of C use only H	yes	(P)	yes
+1(i) no sentence of H is dispensable, so T inside C is H	yes	line before; c_i has only the one arrow of H inside C	yes
+1(i) H' likewise	yes	symmetry (reversed cycle)	yes
+1(i) H differs from H', so T differs from T'	yes	m >= 3; T, T' inside C are H, H'	yes
+1(ii) both a->c and b->c are in R	yes	{a,b} a class, R closed	yes
+1(ii) the dropped b->d are recovered	yes	b->a, a->d	yes
+1(ii) T has nothing from b outward, something from a outward	yes	b->d dropped; the path from a to c must leave the class	yes
+1(ii) exchange gives T' different from T	yes	exchange of a and b; line before	yes
+1(ii) link running into the class	yes	reversal of all arrows (the rule is symmetric under it)	yes
+2 classes have one or two elements, two-element classes have no outside link	yes	neither (i) nor (ii) holds	yes
+2 (alpha) is in every S	yes	path stays in {a,b} (no outside link)	yes
+2 (beta) is in every S	yes	path stays in [a]={a} (P)	yes
+2 (gamma) is in every S	yes	path without z->z; first step x->z; nothing between x and y	yes
+2 M generates: two-element classes	yes	(alpha)	yes
+2 M generates: nothing between x and y	yes	(gamma)	yes
+2 M generates: z between is alone in its class	yes	z has links (to x and y outside its class); two-element classes have none	yes
+2 M generates: fewer elements between x and z, and between z and y	yes	w->z->y, w different from y, z itself drops out; likewise for z,y by reversal	yes
+2 M generates: x->y	yes	induction hypothesis for x->z, z->y; rule	yes
+2 conclusion: M is independent	yes	every axiom system contains M	yes
+2 conclusion: an independent S equals M	yes	S contains M, M generates R	yes
+remark: a->a not counted, delete (beta)	yes	none given; loops then neither needed nor derivable, shortened paths give the same steps	yes
+page's sentence: n=2 allowed	yes	K10; part 2, K12	yes
+page's sentence: n>=3 demanded	yes	part 1; K11	yes

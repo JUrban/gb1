@@ -1,0 +1,19 @@
+r05.4	keep	$St(Cajus)$	94	St (Cajus) in longhand.	A constant put for the variable in the predicate "mortal".
+r05.6	keep	den	68	Raised short wave; also "einen" possible.	Article to the following.
+r05.7	keep	sterblichen	58	st with loop, a small loop, and the -lich tail.	The joke on the school example of the mortal Cajus.
+r05.8	open	cajus | einmal | nämlich	42	n- or m-like start, a high stroke, a ring on the line; no C as in the longhand name on the same row.	"(must not quite withhold the mortal Cajus)" is a sentence only with the name; the outline alone does not give it.
+r05.11	keep	vorenthalten	86	Long descender v-r, n, t-rise, and h-l-t with -en, as "enthalten" in the gallery.	Object: the hackneyed example.
+r07.5	keep	individuum	88	Two-storey outline, as "individuen" in the gallery.	Values of the variable.
+r08.13	keep	unsinnig	72	un-/aus- sign and a heavy ring with a tail.	Without a fixed domain a formula with a free variable has no sense.
+r10.1	keep	$(<(x,y) \& <(y,z)) \to <(x,z)$	96	Outer bracket, <(x,y), &, <(y,z), closing bracket, arrow, <(x,z).	Transitivity with free variables.
+r12.3	keep	explizite	90	Same start and pl-z-t as in the gallery "explizite"; "implizite" begins otherwise.	The generality implicit in free variables is now written explicitly by (x).
+r14.1	keep	$(x)(y)(z)(<(x,y) \& <(y,z) \to <(x,z))$	96	Three bracketed variables, a large bracket around the whole.	Universal closure of r10; & binds closer than the arrow, so the inner bracket of r10 may drop.
+r16.1	keep	gebundenen	68	slip? ge-tick, b, e-loop and a clear n-hook below, exactly the gallery "gebundenen".	The accusative without article would be "gebundene"; the n is on the paper.
+r17.6	keep	$(Ex) A(x)$	98	(E x), A(x).	Existence sign.
+r18.1	keep	$(Ex) A(x,y)$	98	(E x), A(x,y).	There is a thing standing to y in the relation A: y stays free.
+r19.5	keep	steht	94	Gallery form of "steht".	"das zu y in der beziehung A steht".
+r18.13	open	die | nämlich die | einmal die	50	A blotted group of strokes with a small outline (n, high stroke, ring) led in above the line; no clear e-loop of the article.	Object "the number-theoretic axioms"; the article is needed, the insertion is unread.
+r20.6	keep	$Seq$	97	Seq in longhand.	Basic relation of successor, as on page 68.
+r20.13	keep	$=(x,y)$	96	= (x,y), equality written as a relation before its arguments.	Identity as a formal relation, needed for the uniqueness parts of the axioms.
+r21.1	keep	$(x)(Ey) S(x,y), (Ex)(y) \overline{S(y,x)}$	96	(x)(Ey) S(x,y); (Ex)(y) with a bar over the whole S(y,x); S short for Seq.	With S(a,b) = "b follows a": every number has a successor; some number follows none. Orders are right.
+r22.0+	open	aufgabe | auf seite	35	auf-sign with a small outline, a dot, and a long underline.	May announce the exercise (write the remaining axioms), as page 52 has one; it does not touch the argument.

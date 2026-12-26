@@ -1,0 +1,52 @@
+r03.1	keep	$r s \to u$	98	read sign by sign, every letter and the arrow plain	axiom
+r04.1	keep	$a b \to r$	98	read sign by sign, every letter and the arrow plain	minor
+r04.2	keep	$s t \to v$	98	read sign by sign, every letter and the arrow plain	axiom
+r05.1	keep	$b c d \to s$	98	read sign by sign, every letter and the arrow plain	minor
+r06.1	keep	$u v \to w$	98	read sign by sign, every letter and the arrow plain	axiom
+r08.1	keep	$c d \to t$	98	read sign by sign, every letter and the arrow plain	minor
+r09.1	keep	$r s t \to w$	98	read sign by sign, every letter and the arrow plain	follows from rs->u, st->v, uv->w
+r10.1	keep	$r s t \to w$	98	read sign by sign, every letter and the arrow plain	the derived major
+r12.1	keep	$a b c d \to w$	98	read sign by sign, every letter and the arrow plain	follows
+r13.2	keep	$a b \to r$	98	read sign by sign, every letter and the arrow plain	left column
+r14.1	keep	$a b c d \to a$	98	read sign by sign, every letter and the arrow plain	right column, trivial
+r16.1	keep	$a b c d \to b$	98	read sign by sign, every letter and the arrow plain	trivial
+r17.1	keep	$b c d \to s$	98	read sign by sign, every letter and the arrow plain	left column
+r18.1	keep	$a b \to r$	98	read sign by sign, every letter and the arrow plain	major, right column
+r19.1	keep	$r s \to u$	98	read sign by sign, every letter and the arrow plain	major, left column
+r21.1	keep	$a b c d \to r$	98	read sign by sign, every letter and the arrow plain	follows from r14, r16, r18
+r22.1	keep	$a b c d \to u$	98	read sign by sign, every letter and the arrow plain	follows from r13, r17, r19
+r23.1	keep	$a b c d \to b$	98	read sign by sign, every letter and the arrow plain	trivial
+r24.1	keep	$b c d \to s$	98	read sign by sign, every letter and the arrow plain	minor
+r25.1	keep	$a b c d \to c$	98	read sign by sign, every letter and the arrow plain	trivial
+r26.5	keep	$a b c d \to d$	98	read sign by sign, every letter and the arrow plain	trivial
+r27.1	keep	$s t \to v$	98	read sign by sign, every letter and the arrow plain	major
+r28.1	keep	$b c d \to s$	98	read sign by sign, every letter and the arrow plain	major
+r30.1	keep	$b c d \to v$	98	read sign by sign, every letter and the arrow plain	from bcd->s, cd->t, st->v
+r30.2	keep	$a b c d \to s$	98	read sign by sign, every letter and the arrow plain	from r23, r25, r26, r28
+r31.1	keep	$a b c d \to u$	98	read sign by sign, every letter and the arrow plain	repeated from r22
+r31.2	keep	$a b c d \to c$	98	read sign by sign, every letter and the arrow plain	trivial
+r33.1	keep	$b c d \to v$	98	read sign by sign, every letter and the arrow plain	repeated from r30
+r34.1	keep	$c d \to t$	98	read sign by sign, every letter and the arrow plain	major
+r36.1	keep	$u v \to w$	98	read sign by sign, every letter and the arrow plain	major
+r36.2	keep	$a b c d \to t$	98	read sign by sign, every letter and the arrow plain	from r31, r32, r34
+r38.1	keep	$a b c d \to w$	98	read sign by sign, every letter and the arrow plain	from r31, r33, r36
+r39.1	keep	$a b c d \to s$	98	read sign by sign, every letter and the arrow plain	repeated from r30
+r39.2	keep	$s t \to v$	98	read sign by sign, every letter and the arrow plain	major
+r40.1	keep	$a b c d \to v$	98	read sign by sign, every letter and the arrow plain	from abcd->t, abcd->s, st->v
+r41.1	keep	$a b c d \to r$	98	read sign by sign, every letter and the arrow plain	repeated from r21
+r42.1	keep	$a b c d \to s$	98	read sign by sign, every letter and the arrow plain	repeated from r30
+r42.2	keep	$r s \to u$	98	read sign by sign, every letter and the arrow plain	major
+r43.1	keep	$a b c d \to u$	98	read sign by sign, every letter and the arrow plain	from r41, r42; under the bar, whole on the check sheet
+r45.1	keep	$a b c d \to v$	98	read sign by sign, every letter and the arrow plain	repeated from r40
+r45.2	keep	$u v \to w$	98	read sign by sign, every letter and the arrow plain	major
+r45.3	keep	$a b c d \to w$	98	read sign by sign, every letter and the arrow plain	end formula, with a full stop
+r13.1	keep	dessen	85	same outline as p. 34 r06.2; no cutting	"Statt dessen": r15 and r13 are one heading
+r15.1	keep	statt	96	like its cuttings	
+r26.1	keep	$c d \to t$	97	c, d, arrow, t plain (covers tokens 1-4); the doubt can go	minor for st -> v in the left column
+r32.1	keep	$a b c d \to d$	90	last letter thick, d written over (or into) a t	trivial minor needed for cd -> t; a t here would anticipate r36
+r39.3	open	~~$a b c d \to t$~~ | ~~$a b c d \to r$~~ | ~~$a b c d \to v$~~	50	a b c d and arrow sure; last letter under the thick stroke: a stem with an arm, not decidable	cancelled and replaced by abcd -> v (r40); r would be the start of the next inference (r41)
+r44.1	change	-	90	the row image shows only the left half of the formula of r43 (and tops of r45)	r43 has the whole formula
+r44.2	change	-	95	a remark of the machine	
+r44.3	change	-	95	as r44.2	
+r02.1	keep	Ausschaltung	88	no cutting; fits	heading
+r02.3	keep	Obersätze	95	like the outline on p. 37 r01	the major rst -> w is what is removed

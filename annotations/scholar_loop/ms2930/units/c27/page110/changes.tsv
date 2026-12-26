@@ -1,0 +1,53 @@
+r01.4	keep	Dinge	98	like the dinge cuttings	class names of p.108
+r01.5	change	wird	88	the small raised open c; wird and werden cuttings have the same sign (these c's are as wide as wird)	impersonal singular: für Γ-Dinge wird ... "Menge" gesagt; ending not written
+r01.7	keep	folgenden	98	like folgenden	fits the step
+r01.16	keep	gesagt.	90	ge + s-loop + stroke, no cutting; like Aussage	closing verb of the convention
+r02.1	keep	\cancel{2)	95	number 2) plain under the long strike	fits the step
+r02.2	change	es gibt die Menge aller	97	five outlines plainly legible under the strike, identical with the opening of r05 and r07 (es, gibt, die, Menge, aller)	the axiom he first wanted; superfluous because dom of 4) already is this class
+r02.3	keep	$A$	98	Latin A under the strike	fits the step
+r02.4	change	Dinge	97	same outline as Dinge in r01 and r06, no hyphen before it	fits the step
+r03.1	keep	2)	88	blackened digit over an earlier one, final form 2	follows 1) of p.109
+r03.8	keep	Vereinigungsmenge	95	Verein + g + Menge; same outline again p.112 r06; underlined	fits the step
+r03.11	keep	Durchschnitt,	95	begins like durch, then sch-n-t; again p.112 r07; underlined	fits the step
+r04.3	keep	Teilmenge	97	like the cutting of Teilmenge	fits the step
+r04.8	keep	Restmenge.	90	r with st-loop + Menge, underlined, unlike Komplementmenge; same outline p.112 r07	relative complement of a subset
+r05.8	keep	$(x,x)$,	98	( x , x ) two crosses	diagonal
+r05.11+	change	~~$A$ und die $B$~~	88	after "die" the signs A, und, die, B struck by two lines, then repeated at the head of r06	fits the step
+r06.7	keep	durchläuft.	97	like the cutting of durchläuft	fits the step
+r07.8	keep	$(x,y)$,	98	( x , y )	fits the step
+r07.10	keep	$x \varepsilon y$.	98	x ε y, epsilon as elsewhere, no eta	the elementhood relation as a class
+r08.10	keep	„vorbereich“	93	vor + bereich, both parts like their cuttings	domain; needed in IV 2)
+r08.10+	change	~~den „Nachbereich“~~	72	heavily struck: raised den, quotation marks, long outline like Nachbereich p.111 r13	p.112 r08 says that this demand is not needed
+r09.3	keep	„konverse“	85	first part like konvergent (kon-ver), then s; not umkehr- , not invers	explained as Menge der vertauschten Paare
+r09.8+	change	~~Menge der zweiten Elemente~~	85	Menge, der, zweiten struck in r09, Elemente struck at the head of r10	explanation of the struck Nachbereich
+r10.4	keep	vertauschten	88	ver + tausch-hook + en, as in Vertauschung	converse relation
+r10.8	keep	$m$	97	m, three arches	fits the step
+r10.10	keep	$n$	96	n, two arches	fits the step
+r11.8	keep	$m$,	97	m	fits the step
+r11.12	keep	$n$	97	n	product m × n
+r12.1	keep	7)	85	blackened, final form 7	p.112 r09 cites 7) and 8)
+r12.7	keep	$((x,y),z)$	98	((x,y),z), both openings together	fits the step
+r12.14	keep	$(x,z)$	97	(x,z)	fits the step
+r13.1	keep	sowie	90	so-loop with down-stroke, like the first cutting of sowie	fits the step
+r13.5	keep	$(y,z)$.	98	(y,z)	fits the step
+r14.1	keep	8)	85	blackened figure, corrected; final 8	p.112 r09 cites 7) and 8)
+r14.7	keep	$((x,y),z)$	96	((x,y),z), a chance dot under z	fits the step
+r14.9	keep	irgend	88	i-r-g-nd stroke, no cutting; fits no form of ein or weiter	arbitrary second class of pairs
+r14.12	keep	$m$	95	m written above a blotted earlier letter	fits the step
+r14.13	keep	von	97	like von	fits the step
+r15.6	keep	$((x,y),z)$,	98	((x,y),z)	fits the step
+r15.8	keep	$(x,z)$	98	(x,z)	fits the step
+r15.9	keep	Element	95	Element von, written above a struck passage (zu a ...)	fits the step
+r15.11	keep	$m$	95	m above a blotted letter	same m as in r14
+r16.1	keep	sowie	90	as in r13; after it one blotted letter	fits the step
+r16.5	keep	„,	85	ditto mark under ((x,y),z), then a comma	fits the step
+r16.7	keep	$(y,z)$	98	(y,z)	fits the step
+r16.10	keep	$m$	88	m written into a blotted letter	same m as r14
+r18.13	keep	0	95	zero with the hook, as 0 elsewhere	choice is only possible from non-empty sets
+r18.14	keep	verschiedenen	96	like verschiedene, verschiedenen	fits the step
+r18.16	change	-	75	no stroke between A and Dinge; a small blot-like double stroke stands after Dinge at the margin	fits the step
+r18.17	keep	Dinge	96	like Dinge	fits the step
+r19.1	keep	9)	90	9) below a blackened 8); it is the number of the axiom that begins in r18	fits the step
+r19.13	keep	$(x,y)$	98	(x,y)	fits the step
+r19.16	keep	$y \varepsilon x$	97	y ε x, y first	second member is an element of the first: choice
+r19.18	keep	(Auswahl!)	85	aus-hook + w-l loop, exclamation mark, brackets; unlike also, Aussage	the axiom is choice

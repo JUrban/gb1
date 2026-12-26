@@ -1,0 +1,17 @@
+r04.13	change	-	80	A drawing: a vertical thread with end bars and beside it an arrow pointing upwards.	Case 1: the substitution is carried from the lower formula to the upper one.
+r05.2	keep	zweiten	93	Hook -en at the end is written.	Case 2.
+r05.5	keep	$\mathfrak{S}, \mathfrak{S}\to\mathfrak{T} / \mathfrak{T}; \mathfrak{S}, \mathfrak{S}\to\mathfrak{T} / \mathfrak{T}$	90	Twice the same inference: as a V-shaped tree and as a schema with a line.	Modus ponens.
+r06.6	change	zweiten	78	z with straight stroke, no -en hook: ending not written.	"in der ... Prämisse" needs the dative; the word itself is certain.
+r06.11	keep	$\mathfrak{T}$	95	Same sign as in r05.	Variables of the conclusion are fixed first.
+r06.18	keep	bereits	94	Inserted above the line with a bracket.	Fits.
+r07.9	keep	$\mathfrak{S}$	93	Kurrent S as in r05.	Variables common to S and T.
+r12.17	keep	solchen	80	Small double loop at the row end, short form.	Innermost delta in such a functional.
+r13.7	keep	$\delta 0$	96	Clear.	First reduction rule.
+r13.10	change	$0$	97	A single clear zero before the comma.	delta 0 = 0, as p.83.
+r13.12	keep	$\delta \mathfrak{k}'$	86	The k is written over another letter; the stroke is clear.	Second rule.
+r13.15	keep	$\mathfrak{k}$	87	Same overwritten letter without stroke.	Predecessor of k'.
+r14.7	keep	formeln	86	Underlined with "numerische"; ending not written.	Plural.
+r15.8	keep	erhalten	88	Straight end: ending not written.	"erhalten geblieben".
+r16.1	change	eventuell	95	The same J-shaped sign as p.87 r22.11 and gallery "eventuell"; "ja" would have a thick foot loop.	The initial formulas possibly no longer arise by substitution; only the equality axiom is affected, so "ja" would claim too much.
+r18.4	keep	welche	85	Rounded w-siglum.	Relative clause.
+r18.8	keep	1.	95	Clear 1. followed by a deletion.	Axioms of the first kind.

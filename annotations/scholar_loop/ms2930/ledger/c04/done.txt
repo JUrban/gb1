@@ -1,0 +1,1 @@
+claims listed 56, PASS 47, FAIL 5, not checkable 4, repairs shown in the ink 9 (tokens entered in changes.tsv; one more, page 16 r10.1, was already on record)

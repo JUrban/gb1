@@ -1,0 +1,20 @@
+{
+ "pipeline": "scholar loop (meaning and ink, with calculation)",
+ "model": "claude-opus-5-6",
+ "harness": "Claude Code sub-agents, one folder a reader, no network",
+ "notebook": "notes/NOTEBOOK.md",
+ "report": "reports/scholar_loop.md",
+ "manuscript": "ms2930",
+ "stage": "referee: a second reader tries to break each proof of the agenda turn",
+ "brief": "config/scholar_referee2.md (planted errors: config/scholar_flaw_reason.md, and two of H46)",
+ "registered_and_reported": "H47",
+ "readers": 16,
+ "readers_had": "the item, the pages with photographs, the first reader's answer, verdict and programs; not the other referees, not the record of a planted error",
+ "sources": [
+  "data/loop/L7/ref2"
+ ],
+ "tokens": {
+  "readers": 28,
+  "tokens": 2131305
+ }
+}

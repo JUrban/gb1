@@ -1,0 +1,17 @@
+{
+ "pipeline": "scholar loop (meaning and ink, with calculation)",
+ "model": "claude-opus-5-6",
+ "harness": "Claude Code sub-agents, one folder a reader, no network",
+ "notebook": "notes/NOTEBOOK.md",
+ "report": "reports/scholar_loop.md",
+ "manuscript": "ms1927",
+ "stage": "lecture",
+ "brief": "config/scholar_synthesis.md",
+ "registered_and_reported": "H35 to H40",
+ "readers": 1,
+ "readers_had": "every unit reader's outline, unit summary, arguments and changes; in the second version also the answers of the question round",
+ "sources": [
+  "data/loop/L1/syn1927"
+ ],
+ "tokens": "see the notebook"
+}

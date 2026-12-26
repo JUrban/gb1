@@ -1,0 +1,1 @@
+claims listed 60, PASS 53, FAIL 6, not checkable 1, repairs shown in the ink 2 (60 r05.2; 60 r19.1–r19.2)

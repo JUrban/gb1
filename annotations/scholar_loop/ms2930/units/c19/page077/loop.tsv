@@ -1,0 +1,14 @@
+round	token	argument→ink or ink→argument	question or observation	what the ink shows	outcome
+1	r05.1	ink→argument	what was struck?	three outlines; none of nine candidates fits	open
+1	r06.1	argument→ink	is x renamed in both places?	u in (Eu) and in ℭ(u,z)	keep
+1	r08.1	ink→argument	große, gewisse, also, jetzt?	hook + long stroke as in grosser	keep
+1	r08.7	ink→argument	voran or vorne?	cannot be told apart	open
+1	r08.13	argument→ink	nötig or notwendig?	short form without -wend-	keep
+1	r10.4	argument→ink	Zusammenfassung, Zusammensetzung, Zusammenstellung?	zusammen + fassung (as in Auffassung)	keep
+1	r12.1	argument→ink	bar and arrow together would be false; which sign is valid?	arrow struck, ∨ above	keep
+1	r12.4	ink→argument	evtl, ja, jetzt, man, aber?	identical with eventuell	change
+1	r14.3	ink→argument	wichtige, andere?	body of Wichtigkeit	keep
+1	r15.1	argument→ink	order of the signs after the arrow (only (y)(Ex) is derivable)	(x)(Ey) blotted out, (y)(Ex) above	keep
+1	r19.1	argument→ink	which argument is bound?	x corrected in the first place, b in the second	keep
+2	r16.3	ink→argument	is zu written?	no separate sign; cutting of beweisen looks the same	keep
+2	r08.7	argument→ink	does p.79 r13 decide between vorne and voran?	same outline there, no help	open

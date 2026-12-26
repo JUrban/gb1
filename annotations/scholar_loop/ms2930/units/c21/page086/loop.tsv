@@ -1,0 +1,10 @@
+1	r17.3	ink→argument	three unread outlines in the struck line	wahr / falsch / falsch, as on r22	change
+1	r24.6+	ink→argument	ink below the last frame	a further line, partly struck	change
+1	r24.6+	argument→ink	n_3 ≠ 3, 2, 1 needs A_31, A_32 false: is it said?	yes, in the unframed line	change
+1	r05.1	argument→ink	is the corrected index 1 or 2?	1 on top	keep
+1	r14.8	argument→ink	wo, wobei, weil?	not wobei	keep
+1	r20.5	argument→ink	why the past "konnte ich"?	same outline as konnte; ending/umlaut not shown	change
+2	r15.3	ink→argument	dots under the row: restored?	irregular, also under the unstruck A_{1 n_1}	keep
+2	r20.0+	ink→argument	struck outline before "ohne"	unreadable, one sign	open
+2	-	argument→ink	which formula is transformed? page 85 is not in the folder	its last two lines show through the paper: mirrored one reads (x)A(x,x) with a bar, (x)(y)(z)(A(x,y) & A(y,z) → A(x,z)), and → (Ex)(y)A(x,y) with a bar	keep
+3	-	argument→ink	brute force: the k-fold formula is identical for k = 1, 2, 3, 4	nothing new	keep

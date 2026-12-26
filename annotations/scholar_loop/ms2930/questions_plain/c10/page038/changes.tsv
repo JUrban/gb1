@@ -1,0 +1,5 @@
+r06.4+	change	$a_0 \to a_k \} k, n = 1, 2, 3 \dots$	96	formula and brace right of the colon	Das abgeschlossene Satzsystem lautet: a_0 -> a_k
+r08.4	change	und	82	one s-shaped sign stands for tokens 4 and 5	Triviale Sätze und Sätze, die aus 1) durch
+r08.5	change	-	90	no second outline between the two Sätze	Triviale Sätze und Sätze, die aus 1) durch
+r14.8	change	$a_{k+1} \to a_k$	96	digit 1 without loop	Es bleiben allein nur übrig die Sätze a_{k+1} -> a_k
+r17.1	change	folgendes	90	agrees with the cuttings of folgendes, folgende	hier folgendes System von unabhängigen Axiomen

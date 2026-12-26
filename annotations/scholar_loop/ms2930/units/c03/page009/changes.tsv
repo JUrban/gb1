@@ -1,0 +1,12 @@
+r01.1	keep	Methode	90	the full outline (tall stroke, m-t-h-d) differs from the short cuttings of Methode on later pages, but is unlike Möglichkeit, Mathematik, Entscheidung	the page opens with a procedure for testing a formula
+r02.4+	doubt	immer	92	between Ausdruck and den stands a separate blotted outline that the transcription leaves out; it has the closed knot and hook of both cuttings of immer (p. 51, p. 92), unlike stets, jedenfalls, schon, zunächst	the method decides whether an expression ALWAYS has the value true (identical formula); without the word there is nothing to decide, a truth function has a value only for given arguments
+r05.6	keep	$\overline{\overline{A}\,\&\,\overline{B}}$	98	two short bars and one long one	correct (De Morgan)
+r06.6	keep	$\overline{\overline{A}\lor \overline{B}}$	98	two short bars and one long one	correct (De Morgan)
+r10.1	keep	$\overline{A}\lor \overline{B} A\, \vert \,B \overline{A}$	95	three separate groups: A-bar v B-bar; A/B; A-bar	table of definitions: A/B stands for A-bar v B-bar; then A-bar is the same as A/A
+r11.1	keep	$\overline{A}\,\&\, \overline{B} A \circ\! B A \,\&\, B$	95	A-bar & B-bar; A, small ring, B; then, right of a curved separating line, A & B	the ring is the dual connective (neither-nor); A & B begins the next equation
+r11.4	keep	$A \vert B\, {\Big \vert} A \vert B$	96	middle stroke longer than the outer ones: it is the main connective	(A/B)/(A/B) = not(A/B) = A & B: correct
+r12.4	keep	$A \vert A {\Big \vert} \,B \vert B$	96	long middle stroke	(A/A)/(B/B) = A v B: correct
+r13.4	keep	$A {\Big \vert} \,B \vert B$	96	long first stroke	A/(B/B) = A-bar v B: correct
+r16.0+	doubt	Ausgezeichnete konjunktive Normalform.	95	three outlines and a full stop open the line: the first and third as in row 15, the middle one as konjunktiven on p. 10 rows 10 and 14	both distinguished forms are named, and both are used on pp. 10-11
+r16.4	keep	Übereinstimmung	95	like the only cutting	two distinguished normal forms agree if and only if the truth functions do
+r17.1	keep	durch	95	like the cuttings	-

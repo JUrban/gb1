@@ -1,0 +1,21 @@
+r04.2	keep	gehört	96	the stroke after b is the "ge" of this word, as in its third cutting; no comma	b gehört zu der Kette
+r04.7+	doubt	inbezug auf $A(x,y)$:	85	second outline same as "auf"; the first has the start in-, a b and the looped z joined to a g-stroke; then A(x,y) and a colon	the chain needs its relation
+r05.1	keep	$\mathfrak{K}_{x,y}(a,b; A(x,y))$	95	German K, x,y below it	K for Kette
+r06.1	keep	$\sim (X)\{X(a) \& (u)(v)(X(u) \& A(u,v) \to X(v))$	97	as typed	heredity
+r07.1	keep	$\to X(b)\}$	98	as typed	closes the brace
+r08.1	doubt	Hiermit Definition	92	two outlines; the first same as the cuttings of "hiermit", its second half is the sign of "mit"; "Hauptmangel" begins with a deep loop	the definition is given by means of the chain; there is no other one it could be the main one of
+r09.1	change	$(EY)(Ex)(Eind_{u,v} Y(u,v) \& (y) \mathfrak{K}_{u,v}(x,y; Y(u,v)))$	92	index corrected to u,v; after Y a struck (x,y) with u,v above; three closing brackets	every thing in the chain of x
+r09.2	change	-	85	part of the formula now typed in r09.1	one formula
+r09.3	change	-	85	part of the formula now typed in r09.1	one formula
+r09.4	change	-	85	part of the formula now typed in r09.1	one formula
+r09.5	change	-	85	part of the formula now typed in r09.1	one formula
+r09.6	change	-	85	part of the formula now typed in r09.1	one formula
+r10.1	keep	Anzahlen	94	same as both cuttings of "Anzahl", with -en; the query can go	numbers as properties of predicates
+r11.1	open	Urleitungsformeln | Erhaltungsformeln | Herleitungsformeln	30	begins with hook and bar as "Urteil"; then a shape with a dot as -hal- in "erhalten"; ends like "Ableitung" with s; not "Ausgangsformeln"	none of these gives a clear sense
+r12.1	change	~~noch höhere Stufen $(\mathfrak{X})(\mathfrak{X}(A) \to \mathfrak{X}(B))$ Einsetzung für~~	68	"noch", "Einsetzung", "für" and "Stufe" (with n) like their cuttings; the middle word has the long bar and h of "höchstens" and a final n; German X three times; a struck sign before the bracket and one before the arrow; after "für" half a sign	identity of predicates by a variable of the next level
+r12.2	change	-	85	placeholder	no word
+r12.3	change	-	85	placeholder	no word
+r12.4	change	-	85	placeholder	no word
+r13.1	keep	$M(A) \to M(B)$	93	as typed, a struck sign before M(B)	instance of the struck formula of r12
+r14.1	keep	$A(a) \to B(a), \overline{A(a)} \to \overline{B(a)}$	95	as typed, both bars clear	two substitutions for M
+r15.1	keep	$(x)(A(x) \sim B(x))$	97	as typed	result

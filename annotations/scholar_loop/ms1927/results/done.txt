@@ -1,0 +1,1 @@
+results 237: proved on the page 83; proved with a repair 25; proof supplied by a reader 53; tested only 49; not checked 12; fails as written 11; left open 4 | faults on the paper 44 (40 computed twice, 3 function read, 1 by hand) | corrections to the account 22 (3 wrong, 18 too strong, 1 undecided) | matters across units 50 (41 agree, 5 different readings, 4 open)

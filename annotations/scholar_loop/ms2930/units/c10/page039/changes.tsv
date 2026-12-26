@@ -1,0 +1,31 @@
+r01.11	doubt	eine	85	short flat dash like all cuttings of "eine"; "den" is a wave in its cuttings	"über eine Menge a": the set is introduced here, so the indefinite article is needed
+r04.1	doubt	zur	85	short stem with the r-hook set directly on it, same outline as r02.8 and r10.3, transcribed "zur"; the cuttings of "dieser" have a longer stem and an extra stroke	"gehören" needs "zur Menge"; "dieser Menge gehören" is not a construction
+r04.7	doubt	$a_k$	97	no arrow before a_k	the clause names the element that must also belong to the set; an arrow makes no sense
+r07.16	doubt	der	82	fused outline: stem of "zu" with the thick-footed loop of "der"	feminine: zu der Menge
+r08.7	open	oder | wo | wahr	40	a tall open hook running up into a closed loop with thick foot; the cuttings of "wahr" are a tiny single hook, so "wahr" is not it; "oder" is nearest but its first part is smaller	the sentence has its predicate "erfüllt" in r09; what is needed here is a link to the formula ("die ersten Axiome, oder/also a_0...a_{k-1} -> a_k, k=1,...,4")
+r09.1	doubt	$a_0 \dots a_{k-1} \seq a_k, k = 1, \dots, 4$	97	a_0 - - - a_{k-1} -> a_k , k = 1, ..., 4: indices k-1 and k, no a_5 in the row	as transcribed the page would say that a_0...a_4 -> a_5 is satisfied, which r12 denies; needed are the four earlier axioms
+r09.3+	doubt	das	85	e-shaped sign at the end of the row, like the cuttings of "das"	weil das betreffende a_k zur Menge gehört
+r10.1	change	betreffende	72	one tall outline: be-tr at the top as in the cutting of "betrachteten", ending in the -de loop; no final n seen; no cutting of the word	subject with "das" of r09: the consequent a_k is true, so the axiom holds
+r10.2	keep	$a_k$	97	read sign by sign, every index and arrow clear	consequent
+r10.3	keep	zur	93	like the cuttings	zur Menge
+r10.4	change	Menge	95	opens with a hook like the cuttings of "Menge", no closed loop as in "Ding"	membership interpretation
+r10.5	change	gehört	80	ends in the thick r-hook like r11.13 (transcribed "gehört"), not in the n-wave of "gehören" in r04 and r08	singular after "das betreffende a_k"
+r10.6	keep	und	93	as the cuttings	joins the two groups
+r10.7	keep	die	93	as the cuttings	die für k>=6
+r10.8	keep	für	95	as the cuttings	
+r10.9	keep	$k \geq 6$	96	k, > with two strokes under it, 6	the axioms after the fifth have a_5 among the premises
+r10.10	keep	sind	95	as the cuttings	
+r10.11	keep	auch	92	as the cuttings	
+r10.12	change	erfüllt	93	same outline as in r09 and r12	vacuously satisfied
+r10.13	keep	weil	94	as the cuttings; comma before it	reason follows in r11
+r11.6	open	fordern | fordert	55	thick last loop, no n-wave visible and no t-stroke either: ending not written	plural subject "die für k>=6", "sie": grammar asks for "fordern"
+r11.11	doubt	zur	85	same outline as r02.8 and r10.3	dass 5 zur Menge gehört
+r11.14	keep	Ebenso	95	like all four cuttings of "ebenso"	the second family is satisfied too
+r16.1	keep	$a_{\frac{p}{q}} \to a_{\frac{p'}{q'}}$	97	read sign by sign, every index and arrow clear, primes on both p and q	dense ordering
+r16.2	keep	für	96	long stroke	
+r16.3	keep	$\frac{p}{q} < \frac{p'}{q'}$	97	read sign by sign, every index and arrow clear	direction agrees with 3/4 -> 7/8
+r16.4	change	also	90	like the last cuttings of "also"	introduces the instance
+r16.5	keep	zB	95	z and b as in the cuttings	
+r17.1	keep	$a_{\frac{3}{4}} \to a_{\frac{7}{8}}$	96	read sign by sign, every index and arrow clear	3/4 < 7/8
+r18.1	keep	$\frac{7}{8}$	95	7 with cross stroke over 8; it is the index of r17	not a formula of its own
+r19.2	doubt	bleibt	88	ends in the long t-stroke like "gehört"; the cuttings of "bleiben" end in the n-wave	singular: bleibt ... überhaupt nichts übrig

@@ -1,0 +1,11 @@
+# Page 17: rules, choice of starting formulas, compression, the formula 𝔉
+
+* **S1** (r01–r06, remark, `holds`). With the rules (1) start from identical formulas or axioms, (2) substitution, (3) Schlußschema, and with no axioms admitted, only identical formulas are obtained. *Reconstruction:* a substitution instance of a formula always true is always true; if 𝔖 and 𝔖 → 𝔗 are always true, so is 𝔗, since true → false is false.
+* **S2** (r06, `holds`). Question: which formulas suffice as starting formulas, i.e. yield *all* identical formulas?
+* **S3** (r07, reference). Frege's system (page 16) and that of Principia Mathematica.
+* **S4** (r08–r11, remark, `holds`). The formulas have their clear interpretation only when implication is introduced; the rule of inference too singles out implication. It fits Principia, whose primitives are ∨ and negation: page 16 lists its axioms with negation and ∨ written out. "(Definition of implication and conjunction.)": the abbreviations are to be given.
+* **S5** (r12–r13). Further in the direction of compression ("Zusammendrängen"): Nicod's formula, one starting formula with one connective.
+* **S6** (r14–r16, `conflict` as transcribed, `holds` as read here). The rule that goes with it: from A and A | (B | C) infer C. A | (B | C) is false exactly if A is true and B | C is true, i.e. B & C false; so it means A → B & C, as the page says. For the meaning the *first* stroke must be principal, and on the paper it is clearly the longer. "Hier werden A und B auf einmal eliminiert": the rule removes A and B in one step. The transcription has "A und B C eliminiert"; C is not eliminated, it is the conclusion, and on the paper it stands centred under the rule of the scheme.
+* **S7** (r17). Now implication as primitive sign, and our own scheme (modus ponens).
+* **S8** (r18 and the addition of r17, `holds` as read here). Let any two expressions 𝔄, 𝔅 be given; 𝔘 does not occur *in them*. The addition is tied by a brace to the end of the line "𝔄, 𝔅", so it is the condition on the variable 𝔘.
+* **S9** (r19, definition). 𝔉 := [𝔄 → (𝔅 → 𝔘)] → 𝔘. *Reconstruction:* if 𝔄, 𝔅 are identical, so is 𝔉: with both true, the bracket has the value of 𝔘. The sentence runs on to page 18.

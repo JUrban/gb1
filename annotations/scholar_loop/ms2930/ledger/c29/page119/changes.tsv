@@ -1,0 +1,3 @@
+r09.1	doubt	$(X)(Y)(X\,\&\,Y) \seq A$	98	the stroke starts left of the formula, runs on well past the last letter and lies directly under the row above: the inference line under r07 and r08; the negation bars of the page (r11, r13, r14) cover one member only	L07
+r11.1	doubt	$\seq (Ex)(A(x) \,\&\, \overline{A(x)})$	97	looped sign with a tail between the two members, not the open angle of r13	L17
+r14.2	doubt	$(Ex)(A(x) \,\&\, \overline{A(x)}) \seq (X)(x)X(x)$	97	same looped sign, directly under the two open angles of r13	L20

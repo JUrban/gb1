@@ -1,0 +1,321 @@
+{
+ "counts": {
+  "ink: readers": 8,
+  "ink: verdict: one reading": 7,
+  "ink: how established: ink and calculation": 7,
+  "ink: certainty 85 to 94": 2,
+  "ink: result lines whose status changes": 0,
+  "ink: with a reading at stake": 7,
+  "ink: tokens entered: change": 4,
+  "ink: checks on my rerun: PASS": 68,
+  "ink: checks on my rerun: FAIL": 0,
+  "ink: readers whose rerun prints no line": 0,
+  "ink: certainty 95 and more": 4,
+  "ink: how established: ink": 1,
+  "ink: tokens entered: doubt": 4,
+  "ink: certainty below 85": 2,
+  "ink: verdict: two readings stand": 1,
+  "ink: tokens entered: open": 1,
+  "compute: readers": 13,
+  "compute: verdict: proved": 5,
+  "compute: how established: program, complete": 2,
+  "compute: certainty 95 and more": 13,
+  "compute: result lines whose status changes": 6,
+  "compute: with a reading at stake": 3,
+  "compute: checks on my rerun: PASS": 242,
+  "compute: checks on my rerun: FAIL": 0,
+  "compute: readers whose rerun prints no line": 0,
+  "compute: verdict: proved by hand": 8,
+  "compute: how established: hand proof, steps computed": 7,
+  "new status: stated, proof supplied by a reader": 6,
+  "compute: tokens entered: doubt": 4,
+  "compute: how established: program checks a derivation": 3,
+  "compute: how established: model or table": 1,
+  "compute: tokens entered: change": 1,
+  "amendment applied": 6,
+  "amendment applied: stated, tested only -> stated, proof supplied by a reader": 5,
+  "amendment applied, the referee: stands": 5,
+  "amendment applied, the referee: stands, with a gap": 1,
+  "amendment applied: proved on the page with a repair -> stated, proof supplied by a reader": 1
+ },
+ "each": [
+  {
+   "reader": "t01",
+   "kind": "ink",
+   "units": [
+    "c29"
+   ],
+   "verdict": "one reading",
+   "certainty": 94,
+   "how": "ink and calculation",
+   "moved": 0,
+   "passed": 8,
+   "failed": 0
+  },
+  {
+   "reader": "t02",
+   "kind": "ink",
+   "units": [
+    "c06"
+   ],
+   "verdict": "one reading",
+   "certainty": 90,
+   "how": "ink and calculation",
+   "moved": 0,
+   "passed": 6,
+   "failed": 0
+  },
+  {
+   "reader": "t03",
+   "kind": "ink",
+   "units": [
+    "c23"
+   ],
+   "verdict": "one reading",
+   "certainty": 95,
+   "how": "ink and calculation",
+   "moved": 0,
+   "passed": 7,
+   "failed": 0
+  },
+  {
+   "reader": "t04",
+   "kind": "ink",
+   "units": [
+    "c01",
+    "c02"
+   ],
+   "verdict": "one reading",
+   "certainty": 95,
+   "how": "ink",
+   "moved": 0,
+   "passed": 6,
+   "failed": 0
+  },
+  {
+   "reader": "t05",
+   "kind": "ink",
+   "units": [
+    "c25"
+   ],
+   "verdict": "one reading",
+   "certainty": 80,
+   "how": "ink and calculation",
+   "moved": 0,
+   "passed": 9,
+   "failed": 0
+  },
+  {
+   "reader": "t06",
+   "kind": "ink",
+   "units": [
+    "c08"
+   ],
+   "verdict": "one reading",
+   "certainty": 96,
+   "how": "ink and calculation",
+   "moved": 0,
+   "passed": 7,
+   "failed": 0
+  },
+  {
+   "reader": "t07",
+   "kind": "ink",
+   "units": [
+    "c23"
+   ],
+   "verdict": "one reading",
+   "certainty": 97,
+   "how": "ink and calculation",
+   "moved": 0,
+   "passed": 15,
+   "failed": 0
+  },
+  {
+   "reader": "t08",
+   "kind": "ink",
+   "units": [
+    "c07",
+    "c09"
+   ],
+   "verdict": "two readings stand",
+   "certainty": 70,
+   "how": "ink and calculation",
+   "moved": 0,
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "t09",
+   "kind": "compute",
+   "units": [
+    "c06"
+   ],
+   "verdict": "proved",
+   "certainty": 99,
+   "how": "program, complete",
+   "moved": 0,
+   "passed": 16,
+   "failed": 0
+  },
+  {
+   "reader": "t10",
+   "kind": "compute",
+   "units": [
+    "c06"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 99,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 11,
+   "failed": 0
+  },
+  {
+   "reader": "t11",
+   "kind": "compute",
+   "units": [
+    "c07"
+   ],
+   "verdict": "proved",
+   "certainty": 99,
+   "how": "program checks a derivation",
+   "moved": 0,
+   "passed": 20,
+   "failed": 0
+  },
+  {
+   "reader": "t12",
+   "kind": "compute",
+   "units": [
+    "c07"
+   ],
+   "verdict": "proved",
+   "certainty": 98,
+   "how": "model or table",
+   "moved": 0,
+   "passed": 20,
+   "failed": 0
+  },
+  {
+   "reader": "t13",
+   "kind": "compute",
+   "units": [
+    "c04"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 99,
+   "how": "hand proof, steps computed",
+   "moved": 0,
+   "passed": 20,
+   "failed": 0
+  },
+  {
+   "reader": "t14",
+   "kind": "compute",
+   "units": [
+    "c05"
+   ],
+   "verdict": "proved",
+   "certainty": 98,
+   "how": "program, complete",
+   "moved": 0,
+   "passed": 39,
+   "failed": 0
+  },
+  {
+   "reader": "t15",
+   "kind": "compute",
+   "units": [
+    "c08"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 98,
+   "how": "hand proof, steps computed",
+   "moved": 0,
+   "passed": 13,
+   "failed": 0
+  },
+  {
+   "reader": "t16",
+   "kind": "compute",
+   "units": [
+    "c16",
+    "c17"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 98,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 16,
+   "failed": 0
+  },
+  {
+   "reader": "t17",
+   "kind": "compute",
+   "units": [
+    "c16",
+    "c15"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 98,
+   "how": "hand proof, steps computed",
+   "moved": 0,
+   "passed": 12,
+   "failed": 0
+  },
+  {
+   "reader": "t18",
+   "kind": "compute",
+   "units": [
+    "c26"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 95,
+   "how": "program checks a derivation",
+   "moved": 1,
+   "passed": 31,
+   "failed": 0
+  },
+  {
+   "reader": "t19",
+   "kind": "compute",
+   "units": [
+    "c27"
+   ],
+   "verdict": "proved",
+   "certainty": 95,
+   "how": "program checks a derivation",
+   "moved": 1,
+   "passed": 13,
+   "failed": 0
+  },
+  {
+   "reader": "t20",
+   "kind": "compute",
+   "units": [
+    "c28"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 97,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 17,
+   "failed": 0
+  },
+  {
+   "reader": "t21",
+   "kind": "compute",
+   "units": [
+    "c29",
+    "c30"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 96,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 14,
+   "failed": 0
+  }
+ ]
+}

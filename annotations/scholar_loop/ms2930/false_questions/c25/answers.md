@@ -1,0 +1,13 @@
+# Answers
+
+## Q38 (p. 102, r21.1): erfüllbar
+Looked at the row, the overview and r20, whose image also holds the end of the last written line. One outline, not struck, on the line: a hook below the line, a long rising stem crossed by a bar (f), two small waves, a thick closing stroke (-bar). Compared with erfüllbar, erfüllt, beweisbar, ableitbar (erweisbar has no cutting). It agrees stroke for stroke with the three cuttings of erfüllbar and with the same word in r02, r03 and r08 of this page; erfüllbarkeit in r16 is the same outline with a long final upstroke. An erweisbar would need the open w and s-loop seen in beweisbar; neither is there. The same outline stands again at the end of the last line, after "nicht".
+Meaning: the definition of "kategorisch" speaks of satisfiability: of F and not-F only one is satisfiable together with the axioms, that is, A & F or A & not-F is not satisfiable. The objection that both F and not-F may be satisfiable concerns the formulas alone, not their conjunction with the axioms. The question's argument for erweisbar has no support in the ink.
+
+## Q39 (p. 104, r01.7): Aussonderungsaxiom
+After a heavily struck outline come "aus", a raised "dem", and a compound in two parts. The first part: aus-sign, closed s-loop, arch and loop of -onder-, long looped descender (-ung). The second part is axiom (three cuttings agree). Compared with aus, sondern, aussage, verbindung (for -ung), wohl, axiom; Auswahl has no cutting. The first part is aus + the sondern outline + the -ung descender. The same compound stands on p. 103 r18, before the struck formula with y in a and A(y), so it names the separation axiom there. A wahl- should show a wide open w-curve as in wohl; there is none, and it would leave the descender unexplained.
+Meaning: the formula of p. 103 r24 is derived from separation. The next row substitutes for A(y), and the element a with A(a) serves only as the set from which y is separated; no choice axiom is involved.
+
+## Q40 (p. 105, r23.5): seinerseits
+One outline, clear, not struck. It starts with a closed loop on the line and a long rising stroke, then the zigzag of -er, a second loop, a long rise and a small final loop. Compared with sein, seine, seiner, ein, einer, einerseits, andrerseits. The opening is that of seine and seiner; the remainder is the whole of the one cutting of einerseits, which begins at once with the zigzag. The extra loop at the start is therefore s-.
+Meaning: "wobei das erste Ding des Paares seinerseits ein Paar ist": a function of two variables is a set of pairs whose first member is in its turn a pair (of arguments). There is no missing "andererseits".

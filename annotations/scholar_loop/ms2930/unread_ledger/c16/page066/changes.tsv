@@ -1,0 +1,6 @@
+r12.1	change	$(x)A(x) \seq A(a)$	97	(x), Latin A, (x), long arrow, Latin A, (a): the last letter is a closed bowl, unlike the tall looped b of the row below	L31
+r14.1	doubt	$(y)A(y) \seq A(b)$	96	the last letter has the tall looped upstroke and the bowl of the b in r13, not the open curve of a c	L33
+r23.4	doubt	-	85	in this row only the loop of the insertion stands between the words; the formula is the one of r24.2 and would be printed twice	L36
+r24.2	change	$\mathfrak{B}^*(a)$	94	in the insertion below the row: German B, a heavy star at its upper right, crossed by the tail of the word above, then (a)	L36
+r24.7	open	dann | denn	50	small e-loop with a hook; the cuttings of both words look the same	L38
+r24.11	open	$\mathfrak{B}^*$ | $\mathfrak{B}^{**}$	60	one star is seen; no verb particle and no stroke of negation follow; a short raised dash stands above, before the letter	L38

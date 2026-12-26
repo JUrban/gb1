@@ -1,0 +1,14 @@
+1	r01.12	argument→ink	the numeral at which the value is computed: 𝔨, 𝔷, or n	two rising strokes, cross-stroke, short foot, no descender	change
+1	r01.16	argument→ink	value of what? y at that numeral	y, bracket, the same letter, bracket	change
+1	r05.1	ink→argument	sign by sign	y0 = 𝔞 & (n)(y(n') = 𝔟(y(n), n))	keep
+2	r06.1	argument→ink	object of "formulate": neuter "this" or feminine/plural?	bare stem of the demonstrative, no ending (the gallery shows a hook for -r, -n, a loop for -s)	change
+1	r08.6	argument→ink	"regard it as part of a recursion": as	horizontal stroke, thick crossing, short rising stroke: a corrected sign, not the usual looped one	keep
+1	r08.7	ink→argument	part?	acute angle with long foot, as the gallery cutting	keep
+1	r09.1	ink→argument	sign by sign	δ0 = 0, δ(a') = a	keep
+1	r10.8	ink→argument	two-place δ	δ(a,b)	keep
+1	r16.3	ink→argument	unequal sign?	equality sign crossed by a thick stroke	keep
+1	r14.1	ink→argument	bound variable and bar	c < a → bar over A, c corrected; brackets round the first a cancelled	keep
+1	r12.1	ink→argument	what is abbreviated?	𝔄a over a brace spanning Aa & (c)(…)	keep
+2	r13	ink→argument	struck box at the margin, only its first word read	two lines: instead of 𝔄 write 𝔎, instead of 𝔅 write 𝔄, exclamation mark	keep
+1	r17.2	ink→argument	sign by sign	(a)(b)(𝔄a & 𝔄b → a = b), underlined; two cancelled signs before it	keep
+1	r18.1	ink→argument	sign by sign	(Eb)Ab → (Ea)𝔄a, underlined	keep

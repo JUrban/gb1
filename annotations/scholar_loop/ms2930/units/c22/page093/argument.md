@@ -1,0 +1,14 @@
+# Page 93: examples for all-signs only; the case of existence signs only
+
+* **S1** (r02 to r05). Example: (x)(y)(A(x,y) & B(x) → A(x,y)). Put 1, 2: A(1,2) & B(1) → A(1,2), in short A₁₂ & B₁ → A₁₂, identically true. *Holds* (p & q → p).
+* **S2** (r06). A(a,b) & B(a) → A(a,b) "usw." *Holds.* This is the way back: substitute A(a,b), B(a) for the letters A₁₂, B₁ in the identity, then bind b and a. "usw." stands for the two bindings (reconstruction). So the formula is derivable, not only valid.
+* **S3** (r07 to r10). On the other hand (Ex)A(x) → (x)A(x). Transformations: (x)¬A(x) ∨ (y)A(y), then (x)(y)(¬A(x) ∨ A(y)). *Holds:* replace the implication by ¬…∨…, use ¬(Ex)A(x) ~ (x)¬A(x) (p. 75), rename the second x, move the all-signs to the front (p. 73). The bars in the ink are in the right places.
+* **S4** (r11, r12). ¬A₁ ∨ A₂ is not identically true. Φ(1) true, Φ(2) false. *Holds:* this makes ¬A₁ ∨ A₂ false, and on the domain {1,2} the function Φ makes (Ex)A(x) true and (x)A(x) false. The counter-example is read off from the failed identity, as in step 2 on p. 92.
+* **S5** (r13). Second case: (Ex)(Ey)𝔄(x,y), 𝔄 without all-signs or existence signs.
+* **S6** (r14 to r16). Functions which give the same value for all systems of arguments: 𝔄(1,1) must be identically true. This is the *necessity* of the criterion. *Holds*; proof in key words, completed here: suppose 𝔄(1,1) is false for some truth values of A₁, B₁₁, …. In any domain take the constant functions with these values. Then 𝔄(x,y) has for every x, y the value of 𝔄(1,1), that is, false; so (Ex)(Ey)𝔄(x,y) is false. Constant functions do the work of the domain with one thing, and they show failure in *every* domain.
+* **S7** (r17, r18). "Dann aber": then also (x)𝔄(x,x) is identically true, so also (Ex)𝔄(x,x), and a fortiori (Ex)(Ey)𝔄(x,y). This is the *sufficiency*. *Holds:* from the identity 𝔄(1,1) get 𝔄(a,a) by substitution, hence (x)𝔄(x,x) and 𝔄(a,a) → (Ex)𝔄(x,x); from 𝔄(a,a) → (Ey)𝔄(a,y) → (Ex)(Ey)𝔄(x,y) the last. The machine reading had "dann wahr ist auch … identisch wahr" (*conflict*, two predicates); the ink has "aber".
+* **S8** (r19 to r23). Example: (Ex)(Ey)(¬A(x) ∨ A(y)), which can be transformed into (Ex)¬A(x) ∨ (Ey)A(y), into ¬(x)A(x) ∨ (Ex)A(x), or (x)A(x) → (Ex)A(x). *Holds* (pp. 74, 75). The test gives ¬A₁ ∨ A₁, an identity, so the formula is valid (the text does not write this instance). With the prefix (x)(y) the same matrix fails (S4).
+
+**Result.** (x)…𝔄 with n all-signs is valid iff 𝔄(1,…,n) is an identity; (Ex)…𝔄 is valid iff 𝔄(1,…,1) is an identity. In both cases valid = derivable. S7 and S8 use that the domain is not empty (p. 68).
+
+**Next** (p. 94): (x)(y)(Eu)(Ev)(Ew)𝔄(x,y,u,v,w) by the domain {1,2}: the disjunction of the 2³ = 8 formulas 𝔄(1,2,i,j,k) must be an identity. Both cases of p. 93 are contained in it.

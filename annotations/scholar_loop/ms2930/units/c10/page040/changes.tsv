@@ -1,0 +1,17 @@
+r02.1	keep	$a_0 \to a_1$	98	read sign by sign, every index and arrow clear	the interval 0,1
+r02.2	change	(Nenner	80	n, short e, n-n, thick r-hook; not nur, nun, neue or nämlich; the bracket is clear; no cutting of the word	the rows of the list are ordered by denominators 1, 2, 4, 8
+r02.3	keep	1)	96	1 and closing bracket	denominator 1
+r03.1	keep	$a_0 a_1 \to a_{\frac{1}{2}} , \ a_{\frac{1}{2}} \to a_1$	97	read sign by sign, every index and arrow clear	midpoint of 0,1
+r04.1	keep	$a_0 a_{\frac{1}{2}} \to a_{\frac{1}{4}} , \ a_{\frac{1}{4}} \to a_{\frac{1}{2}} , \ a_{\frac{1}{2}} a_1 \to a_{\frac{3}{4}} , \ a_{\frac{3}{4}} \to a_1$	97	read sign by sign, every index and arrow clear	midpoints of the two halves
+r06.1	keep	$a_0 a_{\frac{1}{4}} \to a_{\frac{1}{8}} , \ a_{\frac{1}{8}} \to a_{\frac{1}{4}} , \ a_{\frac{1}{4}} a_{\frac{1}{2}} \to a_{\frac{3}{8}} , \ a_{\frac{3}{8}} \to a_{\frac{1}{2}}$	95	all numerators clear; the eights are blotted but differ from the fours	midpoints of the first two quarters
+r07.1	keep	$a_{\frac{1}{2}} a_{\frac{3}{4}} \to a_{\frac{5}{8}} , \ a_{\frac{5}{8}} \to a_{\frac{3}{4}} , \ a_{\frac{3}{4}} a_1 \to a_{\frac{7}{8}} , \ a_{\frac{7}{8}} \to a_1$	94	numerators 5 and 7 clear; the 4 under the 3 of the second a is blotted	midpoints of the last two quarters
+r08.1	change	$- - - -$	92	a long dash and three or four short ones, no letters	continuation of the list
+r08.2	change	-	95	no such word	remark of the placer, not text
+r08.3	change	-	95	no such word	remark of the placer, not text
+r12.1	open	Abundanz | Inabundanz	65	stem of the outline on p. 38 r11 and r16, here without the detached prefix sign that p. 38 r11 has	slip? The two examples get independence by ADMITTING abundant sentences, so what is given up is inabundance; the ink shows no in-
+r16.1	keep	~~$A	90	script A, crossed by the cancelling strokes	cancelled
+r16.2	keep	\to	90	arrow	cancelled
+r16.3	keep	A	90	script A	cancelled
+r16.4	keep	\vee	92	v beside one of the cancelling strokes	cancelled
+r16.5	keep	B$~~	92	B	cancelled; the whole block reads A v A -> A, A -> A v B, (A v B struck separately), B -> A v B
+r25.5	doubt	$B \lor C \seq \{(B \seq A) \seq ((C \seq A) \seq A))\}$	95	a single C before the arrow; four opening, five closing brackets	adds to the doubt on record: with C v C -> A the formula could not be turned into III 3) of r24 by exchanging premises; with C -> A it can (S9). The surplus bracket is a slip of the writer

@@ -1,0 +1,26 @@
+r02.2	keep	$Pt(a)$	94	P, t, (a); a comma after it	power set of a
+r02.4	keep	$Vg(a)$	94	V, g, (a)	union of a
+r02.7	keep	Teilmengen,	92	as in "teilmenge", with -en	names 3)
+r02.8	keep	Vereinigungsmenge	85	v-g + "menge"; same sense as the abbreviation Vg	names 4)
+r03.7	keep	Existenz	88	identical with the first half of 108.r24.1	corollary of 1) and 2)
+r03.9	keep	$(a) = 0 + (a)$.)	94	plain	unit set
+r04.2	keep	$(Ex) [A(x) \& 0 \varepsilon x \& (y) (A(y) \& y \varepsilon x \to (y) \varepsilon x)]$	92	"A(x) &" and "A(y) &" inserted from below; a cancelled sign before (y)	a set with 0 closed under y ↦ (y); both insertions are redundant by 108.r22.2
+r05.1	change	-	60	the ink of this image is "A(y) &"	already typed inside r04.2; to be dropped here so that it does not appear twice
+r06.1	keep	„Unendlichkeitsaxiom“.	85	un-endl-..., then "axiom"; quotation marks	names 5)
+r08.5+	doubt	Beziehung $\Phi(x, y, z)$	95	outline same as the cuttings of "Beziehung", then the formula; not transcribed	the basic relation of group II; r10 explains it
+r10.9	keep	erstes	92	"erst" with the loop of -es	first member
+r10.12	keep	zweites	92	"zweit" with the loop of -es	second member
+r12.1	keep	$\Phi(a,b,c) \& \Phi(a',b',c) \to a = a' \& b = b'$	95	read sign by sign	members determined by the pair
+r17.1	keep	$\Phi(a,b,c) \to [(A(a) \vee B(a)) \& (A(b) \vee B(b)) \& B(c)]$	95	all brackets present	sorts of the arguments
+r18.1	keep	$(x) (y) ((A(x) \vee B(x) \& A(y) \vee B(y)) \to (Ez) \Phi(x,y,z))$	94	no brackets round the two disjunctions	slip? meant (A(x)∨B(x)) & (A(y)∨B(y)), as in the cancelled row above and in r17
+r19.1	keep	$\Phi(a,b,c) \& \Phi(a,b,c') \to c = c'$	95	full stop after it	pair determined by the members
+r20.1	keep	$\Phi(a,b,c) \& a = a' \to \Phi(a',b,c)$	94	plain	equality axiom, first place
+r21.1	keep	Identität	95	same as 108.r19 and both cuttings	equality is a basic relation for A- and B-things
+r21.11	keep	$\Phi(a,b,c) \& b = b' \to \Phi(a,b',c)$	92	a blot over the first b (a cancelled prime)	equality axiom, second place
+r23.1	keep	$\Phi(a,b,c) \& c = c' \to \Phi(a,b,c')$	92	the second Φ is overwritten	equality axiom, third place
+r25.7+	doubt	Beziehung $\eta$. eigentliche Element - Beziehung.	85	"Beziehung", η, full stop; underlined "eigentliche" (tick as in cutting 3), "Element", hyphen, "Beziehung", full stop; not transcribed	the basic relation of group III; r27 is its first axiom
+r27.1	keep	$a \eta b \to (A(a) \vee B(a)) \& \Gamma(b)$	95	full stop after it	elements are A- or B-things, never Γ-things
+r28.3	change	-Ding)	65	the outline is that of "ding" and "dinge" alike (ending not written); a closing parenthesis follows	explains "eine Menge" in r29: singular
+r29.3	keep	jedem	90	like the cuttings of "jede"; ending not written	dative after "zu"
+r29.15	keep	einziges	85	ein-zig-es; no cutting	unit set as Γ-thing
+r30.2	keep	enthält.	95	same as four cuttings	verb

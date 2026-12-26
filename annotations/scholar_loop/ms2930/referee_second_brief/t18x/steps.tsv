@@ -1,0 +1,23 @@
+1.1	yes	(a) has the only element a	yes
+1.2	yes	recursion theorem of page 106 with z=(y) and z=y+b; its proof in proofs.md, 2	yes (the uniqueness it needs is step 5 of that proof; start values a and 0 are on the page, not repeated)
+1.3 Z(0)	yes	{0} is such a set, and each contains 0	yes
+1.3 Z(Sb)	yes	the only element of Sb is b, in Z(b); a closed set with Sb contains b	yes (Z(b) is closed, being an intersection of closed sets)
+1.3 a<=0, a<=Sb	yes	the two equations for Z, a<=b meaning a in Z(b)	yes
+1.4	yes	definition of a<b (r13)	yes
+27 laws	yes	program, from the nine equations	yes, with induction (page 104), a rule of the program; 23 of the 27 are in arith.py, 4 in fractions_cuts.py
+F1-F2	yes	program	yes
+F3	yes	chain of products, cancel q != 0	yes
+F4-F6	yes	program	yes
+F7	yes	program	yes
+F8	yes	program	yes
+F9-F11	yes	program	yes
+F12	yes	program	yes
+F13-F16	yes	program; reader's definitions of sum and product	yes (derived for the first place; the second by commutativity, which is immediate)
+F17	yes	the example (1,1), (0,0), (2,1)	yes
+C1	yes	F5 (both lie below the same fractions) and property (3)	no: property (4) is needed as well, to have a member of C above the given one; available, since C is a cut, and used in the program
+C2	yes	F7; that no y in D has x<y or x~y is given without reason	yes, taking (3) from "cut" and C1 from the line before
+C3	yes	F4, F8, F10	no: property (2) needs that the fraction is not below itself (F7); available, and used in the program
+C4	yes	program (no reason in words)	yes
+C5	yes	program	no: the program derives it only for families indexed by numbers; for any family the direct argument from the definition of the union is needed, and works
+C6	yes	four example sets, program	yes
+Ink	yes	r16-r18 plain; (1,2) would lie below itself; sense decides for "vier"	yes

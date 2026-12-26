@@ -1,0 +1,30 @@
+r15.1	keep	man	95	z-form with a rightward foot, as the gallery man (nun is smaller with a break downwards)	subject of "beweist"
+r15.2	keep	beweist	96	the outline of beweis ending in a high rising t-stroke	announces the list 1)-8)
+r15.3	keep	übrigens	93	same outline as r19.11; contains the gallery outline of übrig	particle, no constraint
+r16.2	keep	$p\alpha + q\alpha = (p + q) \cdot \alpha$	98	all signs clear; number rewritten to 1)	distributivity over the multiplier
+r14.2	keep	$p(\alpha + \beta) = p \cdot \alpha + p \cdot \beta$	97	all signs clear; the second plus has a loop; number rewritten to 2)	distributivity over the magnitudes
+r17.2	keep	$p \cdot (q\alpha) = (p \cdot q) \cdot \alpha = q \cdot (p\alpha)$	98	all signs clear	associativity, then symmetry in p, q
+r18.2	keep	$p \cdot \frac{\alpha}{n} = \frac{p \cdot \alpha}{n}$	98	all signs clear	follows from 3) and uniqueness of the n-th part
+r18.3	keep	(wegen	85	bracket, then w with a high arch; no gallery cutting of the word	the bracket states the reason for 4)
+r18.4	keep	$n \cdot \frac{\alpha}{n} = \alpha$	93	the last alpha is written heavily over another letter, but its two right-hand arms are visible	definition of the n-th part
+r19.1	keep	entweder	97	identical with the gallery	pairs with oder
+r19.2	keep	naiver	68	n-stroke, small round vowel, long descender of v/f with r-foot; no gallery cutting	page 10 allows the number concept only in a primitive, concrete sense, which fits
+r19.3	keep	anzahlbegriff	96	anzahl and begriff side by side, both as in the gallery	alternative to induction
+r19.7	keep	vollständiger	93	as gallery, joined to mit; ending as in the feminine dative	induction
+r19.8	keep	induktion	95	as gallery	induction
+r19.13	keep	für	92	slanting stroke with the small loop of die at its foot (für die in one outline)	governs the equation(s) for which induction is needed
+r19.14	keep	die	88	written as the loop at the foot of für	article
+r19.15	keep	dritte	92	tall d-r-loop over a small loop with a foot, exactly the gallery dritten; no trace of "drei ersten" (which would show the e-shaped drei and the gamma-shaped erste)	slip? strictly 1) and 2) also need induction if multiples are defined by recursion; the ink has the ordinal, and the phrase is underlined
+r19.16	keep	gleichung	90	gl with descender as in gleichungsaxiome of the gallery; no plural ending visible	singular agrees with dritte
+r19.17	keep	nötig	85	n with high final arch and stop, shorter than the gallery notwendig	predicate
+r20.2	keep	$\frac{\alpha}{n} + \frac{\beta}{n} = \frac{\alpha + \beta}{n}$	99	clear	from 2)
+r21.2	keep	$\frac{\alpha}{m \cdot n} = \frac{(\frac{\alpha}{m})}{n}$	99	clear	from 3)
+r22.2	keep	$p \cdot \frac{\alpha}{m} = q \cdot \frac{\alpha}{n}$	98	clear, two deletions before it	multiply by m n
+r23.6	keep	$n \cdot p = m \cdot q$	99	clear	cross-multiplication matches 7)
+r24.2	keep	$p \cdot \frac{\alpha}{m} < q \cdot \frac{\alpha}{n}$	98	clear, first fraction pale and retraced	order version of 7)
+r25.6	keep	$n \cdot p < m \cdot q$	99	clear	cross-multiplication matches 8)
+r25.10	keep	gewöhnlichen	95	inserted above the line; same as the gallery	the numbers are the ordinary ones, not the magnitudes
+r26.2	keep	braucht	95	small raised s-like sign, as gallery; a deleted sign follows nur	it is enough to prove one direction
+r26.6	keep	hälfte	88	h with long f-stroke; no gallery cutting	the if-direction; the converse follows by trichotomy
+r26.12	keep	folgt	95	as gallery	converse by trichotomy
+r26.15	keep	weiteres	96	as gallery	idiom

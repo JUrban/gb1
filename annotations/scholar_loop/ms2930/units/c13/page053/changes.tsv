@@ -1,0 +1,9 @@
+r01.2	doubt	$(A \to B) \to (\overline{B} \to \overline{A})$	98	short bar over a bare A, then the closing bracket; no (a)	this is the formula before the substitution (p. 22, V 1)
+r03.1	doubt	$(A(a) \to B(a)) \to (\overline{B(a)} \to \overline{A(a)})$	98	long bar over A(a), the (a) is plain	result of A := A(a), B := B(a) at every place
+r04.8	open	dafür | darauf	55	small hook with a long downstroke, like the cutting of "dafür" but near to "auf" (r05.4) too	grammar would prefer "hat man darauf zu achten"; same sense
+r08.1	keep	$<$	96	$<(a,b) \& <(b,c) \to <(a,c)$, all letters clear	transitivity, the example
+r11.1	keep	$<(a,b) \& <(b,a) \to <(a,a)$	97	all letters clear	c := a in r08: correct at both places of c
+r14.1	open	Formel | Formeln	60	ends in the closed loop of "Formel"; the plural (last word of the row) has a flat tail	slip? The verb in r15 is plural "entstehen"
+r15.1	keep	entstehen	80	with the tail for -en, unlike the cuttings of "entsteht"	plural subject
+r23.7	doubt	„Ersetzungsregeln“!	85	outline identical with both cuttings of "Ersetzungsregeln" (p. 54 r05), and like "Ersetzung"	the calculation laws are equivalences and so allow replacement; the name used on pp. 54 and 65
+r26.1	keep	zwei	95	like its three cuttings; stands between "als" and "Gliedern" of r25	"auch bei mehr als zwei Gliedern"

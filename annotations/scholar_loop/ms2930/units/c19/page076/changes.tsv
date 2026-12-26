@@ -1,0 +1,65 @@
+r06.4+	doubt	$(x)(Ey)(z) \mathfrak{A}(x,y,z)$	97	formula stands on the row after zu, no token for it; signs clear, first argument x small	target of the transition; a one-sided one because of (Ey)
+r07.1	keep	„	92	two small strokes under Übergang von, like his ditto marks in r27	ditto for 'Übergang von'
+r07.2	keep	$\mathfrak{A}(a,b) \to \mathfrak{B}(a,b)$	96	ditto mark (two strokes) at the left margin, then read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	start of the transition closed in r08
+r08.1	keep	zu	95	'zu' like the cutting-type of zu; read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	rule of p.70: same quantifiers on both sides of the implication
+r08.2	keep	$(Ex)(y) \mathfrak{A}(x,y) \to (Ex)(y) \mathfrak{B}(x,y)$	96	'zu' like the cutting-type of zu; read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	rule of p.70: same quantifiers on both sides of the implication
+r09.1	keep	$A(a) \sim \overline{\overline{A(a)}}$	96	small addition above r12; two bars, reaching from A to over (a), so over the whole A(a)	identical formula from which r12 comes by rule 2
+r10.1	keep	ebenso	95	outlines compared with cuttings of ebenso, Äquivalenz, Beispiel	sentence 'ebenso für die Äquivalenz. Beispiel:'
+r10.2	keep	Äquivalenz.	96	same outline as four cuttings, final loop included; unlike Implikation	'ebenso für die Äquivalenz' (p.70)
+r10.3	keep	Beispiel:	95	outlines compared with cuttings of ebenso, Äquivalenz, Beispiel	sentence 'ebenso für die Äquivalenz. Beispiel:'
+r11.1	keep	für	95	one joined outline: für-stroke with the loop of die, like the cuttings	belongs between r10.1 and r10.2
+r11.2	keep	die	95	one joined outline: für-stroke with the loop of die, like the cuttings	belongs between r10.1 and r10.2
+r12.1	keep	$(x) A(x) \sim (x) \overline{\overline{A}}(x)$,	96	the two bars stand over the letter A only, short, not over (x); ebenso and für like their cuttings	rule 2 applied to r09
+r12.2	keep	ebenso	95	the two bars stand over the letter A only, short, not over (x); ebenso and für like their cuttings	rule 2 applied to r09
+r12.3	keep	für	95	the two bars stand over the letter A only, short, not over (x); ebenso and für like their cuttings	rule 2 applied to r09
+r12.4	keep	$(Ex)$.	96	the two bars stand over the letter A only, short, not over (x); ebenso and für like their cuttings	rule 2 applied to r09
+r14.1	keep	$\mathfrak{A}(a,b,c) : (x)(y)(z) \mathfrak{A}(x,y,z)$	96	a colon stands between the formulas, full stop at the end; no arrow, no ~	colon = 'deduction-equal with'; correct, since only universal quantifiers are prefixed
+r15.2	keep	Überführbarkeit.	97	the f-stroke crosses the small s-like sign: his über; plain aus has no crossing stroke	taken to the ink as control for p.79 r11.2
+r16.1	keep	$(x)(y) \mathfrak{A}(x,y)$	96	überführbar: cross sign + f-stroke, like the cuttings of überführt/überführbar; 'in' like its cuttings; formula signs clear	rule 3 of p.79
+r16.2	keep	überführbar	95	überführbar: cross sign + f-stroke, like the cuttings of überführt/überführbar; 'in' like its cuttings; formula signs clear	rule 3 of p.79
+r16.3	keep	in	95	überführbar: cross sign + f-stroke, like the cuttings of überführt/überführbar; 'in' like its cuttings; formula signs clear	rule 3 of p.79
+r16.4	keep	$(y)(x) \mathfrak{A}(x,y)$	96	überführbar: cross sign + f-stroke, like the cuttings of überführt/überführbar; 'in' like its cuttings; formula signs clear	rule 3 of p.79
+r17.1	keep	ebenso	95	ebenso like cuttings; Seinszeichen (raised wavy stroke with loop + Zeichen) like four cuttings	'ebenso für das Seinszeichen'
+r17.2	keep	Seinszeichen.	97	like all four cuttings	ebenso (Ex)(Ey) with (Ey)(Ex)
+r18.1	keep	für	95	joined outline für + das like the cuttings	reads between r17.1 and r17.2
+r18.2	keep	das	95	joined outline für + das like the cuttings	reads between r17.1 and r17.2
+r19.1	keep	$(x)(\mathfrak{A} \to \mathfrak{B}(x))$	96	same outline for überführbar as r16; read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	x must not occur in the first letter; proved p.73
+r19.2	keep	überführbar	96	same outline as r16.2 and r26.3	rule of transformation
+r19.3	keep	in	95	same outline for überführbar as r16; read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	x must not occur in the first letter; proved p.73
+r19.4	keep	$\mathfrak{A} \to (x) \mathfrak{B}(x)$	96	same outline for überführbar as r16; read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	x must not occur in the first letter; proved p.73
+r20.1	keep	achten	72	no cutting; begins like Art (a + long upstroke), ch-downstroke, ending -en; Betrachtung ends quite differently, so not Achtung; Hinweis, nicht are unlike	warning before the use of the rules
+r20.2	keep	auf	95	like the four cuttings	achten auf
+r20.3	keep	Kollision	87	no cutting; k + double l + s-loop + the -ion arc of Konjunktion and Funktion	the condition x not in the first letter; p.58 has the same word
+r20.4	keep	der	95	short sign like the cuttings of der	genitive article to Variablen
+r21.1	keep	Variablen.	95	like the cuttings of Variablen	genitive to Kollision
+r22.1	keep	$(x)(\mathfrak{A} \vee \mathfrak{B}(x))$	96	a struck sign before the second German A; rest clear	rule for disjunction, p.73
+r22.2	keep	überführbar	96	same outline as r16.2	rule of transformation
+r22.3	keep	in	95	a struck sign before the second German A; rest clear	rule for disjunction, p.73
+r22.4	keep	$\mathfrak{A} \vee (x) \mathfrak{B}(x)$	96	a struck sign before the second German A; rest clear	rule for disjunction, p.73
+r23.1	keep	beides	93	the four cuttings of beide + a closed s-loop; no hump before the loop (contrast p.78 r24.2)	'beides' = rules for implication and disjunction
+r23.2	keep	auch	95	upper parts of the joint row r23/24	'beides auch für das Seinszeichen'
+r23.3	keep	Seins	96	raised wavy stroke with loop = first part of Seinszeichen	one word with r24.3: Seinszeichen
+r24.1	keep	für	95	für, das, Zeichen like their cuttings	'beides auch für das Seinszeichen'
+r24.2	keep	das	95	für, das, Zeichen like their cuttings	'beides auch für das Seinszeichen'
+r24.3	keep	Zeichen.	95	für, das, Zeichen like their cuttings	'beides auch für das Seinszeichen'
+r25.1	keep	entsprechend	95	like the two cuttings of entsprechend; no s-loop as in entsprechendes	corresponding rules for the conjunction
+r25.2	keep	für	95	struck (x) at the left; für die Konjunktion like the cuttings	p.72: proved there for the conjunction
+r25.3	keep	die	95	struck (x) at the left; für die Konjunktion like the cuttings	p.72: proved there for the conjunction
+r25.4	keep	Konjunktion.	95	struck (x) at the left; für die Konjunktion like the cuttings	p.72: proved there for the conjunction
+r26.1	keep	ferner:	95	ferner like three cuttings; all brackets present, no outer bracket on the right-hand side	p.74
+r26.2	keep	$(x)(\mathfrak{A}(x) \& \mathfrak{B}(x))$	96	ferner like three cuttings; all brackets present, no outer bracket on the right-hand side	p.74
+r26.3	keep	überführbar	95	ferner like three cuttings; all brackets present, no outer bracket on the right-hand side	p.74
+r26.4	keep	in	95	ferner like three cuttings; all brackets present, no outer bracket on the right-hand side	p.74
+r26.5	keep	$(x) \mathfrak{A}(x) \& (x) \mathfrak{B}(x)$	96	ferner like three cuttings; all brackets present, no outer bracket on the right-hand side	p.74
+r27.1	keep	$(Ex)(\mathfrak{A}(x) \vee \mathfrak{B}(x))$	96	two ditto marks under überführbar and in; E written over another sign in the second (Ex)	p.74
+r27.2	keep	„	95	two ditto marks under überführbar and in; E written over another sign in the second (Ex)	p.74
+r27.3	keep	„	95	two ditto marks under überführbar and in; E written over another sign in the second (Ex)	p.74
+r27.4	keep	$(Ex) \mathfrak{A}(x) \vee (Ex) \mathfrak{B}(x)$	96	two ditto marks under überführbar and in; E written over another sign in the second (Ex)	p.74
+r28.1	keep	$\overline{(x)} \mathfrak{A}(x)$	96	bar over (x) only on the left; on the right bar over the whole German A(x)	p.75 (2a),(2b)
+r28.2	keep	überführbar	96	same outline as r16.2	rule of transformation
+r28.3	keep	in	94	short z-like sign as in r16	überführbar in
+r28.4	keep	$(Ex) \overline{\mathfrak{A}(x)}$	96	bar over (x) only on the left; on the right bar over the whole German A(x)	p.75 (2a),(2b)
+r29.1	keep	$\overline{(Ex)} \mathfrak{A}(x)$	96	bar over (Ex) only on the left; two ditto marks; on the right bar over the whole German A(x); full stop	p.75 (1a),(1b)
+r29.2	keep	„	95	bar over (Ex) only on the left; two ditto marks; on the right bar over the whole German A(x); full stop	p.75 (1a),(1b)
+r29.3	keep	„	95	bar over (Ex) only on the left; two ditto marks; on the right bar over the whole German A(x); full stop	p.75 (1a),(1b)
+r29.4	keep	$(x) \overline{\mathfrak{A}(x)}$	96	bar over (Ex) only on the left; two ditto marks; on the right bar over the whole German A(x); full stop	p.75 (1a),(1b)

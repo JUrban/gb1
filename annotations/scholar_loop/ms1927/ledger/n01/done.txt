@@ -1,0 +1,1 @@
+claims 48, PASS 41, FAIL 3, not checkable 4, repairs shown in the ink 4 tokens (p. 17 r12.12, r16.5, r17.4; p. 18 r15.7)

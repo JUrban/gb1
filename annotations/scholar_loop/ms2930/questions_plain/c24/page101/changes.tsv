@@ -1,0 +1,2 @@
+r09.1+	change	$(Ex)(y)(F(x,y) \vee \overline{F(y,x)})$ ist zweizählig identisch	93	long bar only over the second F; zweizählig and identisch like the cuttings	Beispiel: $(Ex)(y)(F(x,y) \vee \overline{F(y,x)})$ ist zweizählig identisch
+r13.3+	change	$(Ex)(Ey)((x \neq y) \& (z)(A(x) \& A(y) \to A(z)))$	92	inner brackets round x≠y visible; (z) stands before the implication	Hinzunahme der Identität. $(Ex)(Ey)((x \neq y) \& (z)(A(x) \& A(y) \to A(z)))$

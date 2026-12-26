@@ -1,0 +1,4 @@
+# formulas that were changed in this reader's page text on purpose, as a control (page, token, kind, original, planted)
+p083	r17.1	sign	$A_1\,\&\,A_2 \seq A_1$	$A_1\,\lor\,A_2 \seq A_1$
+p083	r12.1	sign	$\overline{A_1 \& A_2} \sim \overline{A_1} \vee \overline{A_2}$	$\overline{A_1 \lor A_2} \sim \overline{A_1} \vee \overline{A_2}$
+p083	r18.1	sign	$A_1\,\&\,A_2 \seq A_2$	$A_1\,\lor\,A_2 \seq A_2$

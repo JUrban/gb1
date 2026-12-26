@@ -1,0 +1,2 @@
+r05.1	change	$(a)(A(a) \& Ba) \to (a)Ba$	82	after the a that follows the opening bracket of A stands a small sign inked over several times, at the foot of the line where the closing bracket belongs; the large bracket closes only after Ba. If the sign is a cancelled bracket, the meaning is the same	L04, L05
+r24.1	open	$\overline{(a)} Aa \to (Ea)\overline{Aa}$ | $\overline{(a)} Aa \to (Ea)\overline{A}a$	55	the last bar begins over the stem of A and ends over the middle of a; the calculation cannot choose, both are one formula	L27

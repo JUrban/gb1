@@ -1,0 +1,1 @@
+stands	98	-	yes	0	13	r30 follows from I 1, I 2, I 4 and (¬A→¬B)→(B→A) without I 3; every step was rederived in explicit lines by an independent program, and I 3 itself follows too.

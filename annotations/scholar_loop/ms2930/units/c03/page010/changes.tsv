@@ -1,0 +1,15 @@
+r07.2+	open	ist | .	55	a heavy blot between the formula and identisch, wider than his full stops, with a point to the right and one to the lower left: it could be the small zigzag of ist run together, but sits lower than the cuttings	ist completes the sentence: A & B -> A ist identisch wahr
+r07.4	doubt	wahr	96	c-shaped, thick below, standing upright: the four cuttings of wahr; wie leans and is thin at the top	A & B -> A is identically TRUE; war (past tense) makes no sense
+r08.1	doubt	also	90	small double loop between two level strokes with a long tail: like the cuttings of also (p. 68, 42, 60) and row 6 of p. 12; the cuttings of sowie that look alike are this row and row 17 themselves, the one from p. 41 is quite different	contraposition (row 6) applied to A & B -> A GIVES A-bar -> A-bar v B-bar: a consequence, not a second item in a list
+r08.3	keep	$\overline{A} \seq \overline{A} \lor \overline{B}$	97	three bars, all single	contrapositive of A & B -> A by De Morgan
+r09.0+	doubt	also auch $A \seq A \lor B$	96	two ditto marks under the two words of row 8, then A -> A v B without bars, then the full stop	the third formula of the series; from row 8 by putting A-bar, B-bar for A, B
+r12.6	doubt	$\overline{A}\lor B \lor (C \,\&\, \overline{C})$	97	after B a bracket struck out, then v, then (C & C-bar): the sign outside the bracket is v, the one inside &	a false disjunct leaves A-bar v B unchanged, and distribution gives row 13; the transcribed (C v C-bar) as a conjunct would not lead to row 13
+r13.1	doubt	also	90	same outline as r08.1 and r17.1; the other cutting of sowohl (p. 18) is quite different	the expansion follows from row 12 by distribution: "hence [the same] as"
+r13.3	keep	$\overline{A}\lor B \lor C \ \&\ \overline{A} \lor B \lor \overline{C}$	97	no brackets on the paper	brackets round the two disjunctions are left out
+r14.7	keep	normal	88	slip? only the normal part is written, the stroke for -form as in row 10 is missing	Normalform is meant
+r15.1	keep	komplementaren	90	no other cutting; same stem as r04.2 on p. 11	the elementary terms that do not occur
+r16.4	keep	$\overline{A} \lor B$	95	the v is written heavily over another sign (perhaps &)	A -> B = A-bar v B; after it two outlines and a struck phrase (das heisst Negation von ?)
+r17.1	doubt	also	90	same outline as r08.1	the three missing disjunctions ARE the negation just announced
+r17.2	doubt	$\underbrace{(A \lor B)\,\&\,(A \lor \overline{B})\,\&\,(\overline{A} \lor \overline{B})}$	95	an opening bracket stands before the first A; the brace below runs from under the first v to the end of the line	three complete terms, the whole of which is simplified in row 18
+r18.1	keep	$A\,\&\,(\overline{A} \lor \overline{B})$	98	as typed	(A v B) & (A v B-bar) = A
+r19.1	keep	$(A\,\&\,\overline{A}) \lor (A\,\&\,\overline{B}), \ A\,\&\,\overline{B}$	98	as typed	distribution, then the false term dropped

@@ -1,0 +1,1 @@
+stands	95	-	yes	1	9	D2 -> D2W -> D1 -> not finite is correctly proved without choice, countable choice suffices for the way back and the three permutation models are right; K08 names but does not test the non-transitivity of 2x (true), and run_all.py needs tools/ on its path.

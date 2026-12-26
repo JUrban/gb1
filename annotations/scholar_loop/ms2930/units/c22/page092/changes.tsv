@@ -1,0 +1,17 @@
+r17.5	doubt	können	93	flat raised wave without the final downstroke of all four "nur"; same as the cuttings of "können" and as "können" in r01 of this page, also raised	the sentence has no finite verb with "nur"; the step says that closed axioms may be put in place of the given ones
+r20.2	doubt	Beziehung	90	notch in the middle of the second stroke as in all cuttings of "Beziehung"; three of the four cuttings of "Bezeichnung" have none and the fourth is this very word	validity and satisfiability are not a dual notation but stand in the dual relation of p. 89 r18-19 (F valid iff not-F not satisfiable); cf. p. 119 "die Beziehungen zwischen Erfüllbarkeit und Allgemeingültigkeit"
+r21.8	doubt	Erfüllbarkeit	97	one outline, same as r20.4; the tail for -keit once	doubled ending is a typing slip of the transcription
+r08.2	doubt	wann	58	outline like the cuttings of "wenn"; no cutting of "wann", which has the same consonants and would look alike	"Frage, wann eine Formel identisch wahr": an indirect question needs wann (or ob, which is a different sign)
+r18.1	keep	dann	92	same as the cuttings of "dann"	consequence of r17
+r18.2	keep	Ableitbarkeit	96	dot before the stroke belongs to the outline, as in the cuttings and r16	
+r18.3	keep	von	97	same	
+r18.4	keep	[$\tilde{\mathfrak{A}}_1	90	fraktur A with a wavy stroke above, index 1; the plain fraktur A in r15 has no such stroke; wavy, not a straight negation bar	a changed sign for the changed (closed) axioms of r17; a negation bar would make the implication false in sense
+r18.5	keep	\&	97	seen	
+r18.6	keep	\dots	97	two strokes and a point	
+r18.7	keep	\&	95	seen, crossed by a descender of r17	
+r18.8	keep	\tilde{\mathfrak{A}}_k	90	the same wavy stroke; index k	as r18.4
+r18.9	keep	\to	98	arrow	
+r18.10	keep	\mathfrak{S}$?].	95	fraktur S and full stop; no further sign, the bracket and question mark can go	the theorem to be derived, as in r16
+r13.1	keep	$\overline{(Ex)}\Phi(x) (Ex)\Phi(x) (x)\Phi(x) \overline{(x)}\Phi(x)$	97	four separate formulas; bar over (Ex) in the first and over (x) in the fourth only	in the order of r12: empty, not empty, complement empty, complement not empty
+r03.1	keep	$(x)(y)(z)\frA(x,y,z) \frA(1,2,3)$	97	two formulas with a wide space	criterion: the first is valid iff the second is an identity
+r21.3	keep	Unabhängigkeit	96	same as the cuttings, with the sign for un-	dual to r20

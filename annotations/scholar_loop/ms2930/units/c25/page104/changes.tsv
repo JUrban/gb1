@@ -1,0 +1,31 @@
+r03.1	keep	$(u)(A(u) \to y \varepsilon u)$	97	read sign by sign on the check sheet; agrees with the typed formula	the substitution for A(y)
+r03.2	keep	so	80	one outline sodass: s-loop + e	
+r03.5	keep	erhält:	92	same as the cuttings of erhält	a line leads from here to the formula in r04
+r04.4	change	zu benutzen:	66	two outlines: a short stroke with top loop, as zu inside einzusetzen (r02.7), then the body of Benutzung without -ung; colon	'Man hat ... nur ... einzusetzen ... und die Formel zu benutzen': the infinitive needs zu; the formula used is r06-r07
+r04.5	keep	[$(Ex)(y)[y	92	E blotted, a of 'y e a' blotted; order x, y clear	instance of separation; belongs behind 'erhält:'
+r04.13	keep	(u)(A(u)$?]	90	line leads down to the continuation	
+r05.4	keep	u)]$?]	92	round and square bracket both there	
+r06.1	keep	$A(a) \to [b \varepsilon a \& (u)(A(u) \to b \varepsilon u)$	94	both b written over an earlier y	holds
+r07.1	keep	$\sim (u)(A(u) \to b \varepsilon u)]$	97	read sign by sign on the check sheet; agrees with the typed formula	holds
+r10.1	keep	$(Ex)\{(Ey)((z) \overline{y \varepsilon z} \& y \varepsilon x)$	90	slip? y with its descender, epsilon, z; bar over epsilon and z; nothing suggests z e y	as written it is contradictory (take z = x); meant is z e y negated, i.e. y is the null set
+r11.1	keep	$\& (y)(y \varepsilon x \to (Ez)[(u)(u \varepsilon z \sim u = y) \& (z \varepsilon x)])\}$	95	(u) written over another letter; brackets ] ) } at the end	x is closed under y -> (y)
+r13.1	keep	$0,$	92	read sign by sign on the check sheet; agrees with the typed formula	series 0, (0), ...
+r14.2	keep	Durchschnitt	90	body of p. 103 r21 without -s	
+r14.6	keep	dieser	93	von and dieser written together; like the cuttings of dieser	property: contains 0 and with y also (y)
+r14.7	keep	Eigenschaft	94	like all cuttings of the word	
+r14.7+	change	$\mathfrak{E}$	82	inserted above with a brace ending behind Eigenschaft: arm at the top, middle bar, foot; the same letter as in r23.6; not struck out	names the property of the intersected sets, which r23 needs
+r15.9	keep	diesem	88	zu and diesem joined	
+r15.12	keep	$\mathfrak{D}$.	92	same as D in r22	label of the intersection
+r16.1	change	„nächstfolgende“	90	the closing quotation mark stands above the end of the word, before von	the quoted name is only 'nächstfolgende'
+r17.1	keep	$(a) \neq 0$	96	read sign by sign on the check sheet; agrees with the typed formula	Peano axiom
+r17.2	keep	$(a) = (b) \to a = b$	96	read sign by sign on the check sheet; agrees with the typed formula	Peano axiom
+r18.3	change	(x)(y) A(x)	62	(y) is inserted above; the single slanting stroke behind it is his insertion mark (same stroke with 'a, b' on p. 102 r09 and with '& Z(x)' here); no second bracket and no closing bracket behind A(y)	the formula needs a bracket round A(x) & ... -> A(y); he did not write its end
+r18.5	keep	\mathfrak{Z}(x)	90	inserted below, Fraktur Z as in r20	
+r18.7	keep	(z)(z	92	before it a blotted (y)	
+r18.15	keep	A(y)$?]	92	no closing bracket after it	
+r19.1	keep	$\to$	95	long arrow	main implication
+r20.1	keep	$(\mathfrak{Z}(a) \to A(a))$	96	read sign by sign on the check sheet; agrees with the typed formula	conclusion of induction
+r22.9	keep	$\frD$,	92	like r15.12	subset of D separated by A
+r22.13	keep	$A$	96	read sign by sign on the check sheet; agrees with the typed formula	
+r23.3	doubt	besitzt	84	begins with a large open bow like the third cutting of besteht; ersetzt and ersetzen in all six cuttings from other pages begin with the small er-angle; the rest s-tz is common to both	the induction proof needs: this set HAS property E, therefore it contains D; 'ersetzt die Eigenschaft' proves nothing
+r23.6	keep	$\frE$.	88	same letter as the insertion over r14.7	E is the property defining the sets whose intersection is D

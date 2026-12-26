@@ -1,0 +1,1 @@
+stands, with a gap	95	7	yes	0	10	The theorem is right, but step 7 (and 8 with it) says that x is not in G1(a) because a was put for x throughout K1(x), which does not exclude an x bound inside B; the unused hypothesis that K[B] and K[A] are formulas (p. 63 r21) closes it.

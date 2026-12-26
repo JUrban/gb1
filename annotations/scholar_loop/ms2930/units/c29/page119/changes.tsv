@@ -1,0 +1,18 @@
+r08.3	keep	wollen	93	short raised stroke with a thickened, rising end, as in all three cuttings of "wollen"; "können" and "nun" are waves with more turns	announces the derivation that follows; "können" would also fit, the ink decides
+r11.1	doubt	$\seq (Ex)(A(x) \,\&\, \overline{A(x)})$	97	the connective is the looped & with a tail, as in r14 and in A&B on the same page; the v of r12 and r13 is an open angle without a loop	with v the last step (r14) would be a false implication; with & the consequent is refutable, which is what the proof needs
+r12.1	change	~~⟨…⟩: $(x)(\overline{A(x)} \lor A(x)) \to$~~	85	struck out: one shorthand outline (with a dot inside), a colon, then (x), a bracket, A(x) with bar, v, A(x), bracket, arrow; the outline is like none of about forty candidates compared (ableitbar, nach, durch, nämlich, dann, umformung ...)	false start of r13: he wants to weaken the provable (x)(¬A v A) by a disjunct
+r12.2	change	-	85	placeholder of the machine row, covered by r12.1	none
+r12.3	change	-	85	placeholder of the machine row, covered by r12.1	none
+r12.4	change	-	85	placeholder of the machine row, covered by r12.1	none
+r13.1	keep	$(x)(\overline{A(x)} \lor A(x)) \lor (X)(x)X(x)$	96	bar over the first A(x) only; both connectives are open v	provable disjunct plus arbitrary second disjunct
+r14.2	doubt	$(Ex)(A(x) \,\&\, \overline{A(x)}) \seq (X)(x)X(x)$	97	looped & between A(x) and barred A(x), quite unlike the v of r13 directly above	r14 is r13 rewritten: the negation of (x)(¬A v A) is (Ex)(A & ¬A); with v the antecedent is provable and the formula false
+r17.1+	open	~~freien~~ | ~~vorkommenden~~	55	a scribbled-over outline between einzigen and Formelvariablen; the long initial stroke and first angle are those of "freien"	a cancelled word; the sentence does not need it
+r17.8	doubt	Individuenvariablen	88	two outlines, identical with both cuttings of "Individuenvariablen" and with "Individuen" + "Variablen"	the lecture calls them Individuenvariablen throughout (pp. 52, 53, 63)
+r19.1	keep	$\overline{(X)}(Y)\frA(X,Y) \sim (EX)(EY)\overline{\frA(X,Y)}$	94	the ~ stands above a cancelled arrow; bar over (X) only and over A(X,Y)	the equivalence is provable, the arrow would be only half of it
+r21.10	doubt	(allerdings	95	loop, then the high closed loop with tail: like all four cuttings of "allerdings"; "in der" (r16.6-7 on this page) looks quite different	opens the restriction "admittedly not as a general formula"
+r21.11	doubt	-	90	no further outline between "allerdings" and the stroke "nicht"	belongs to r21.10
+r21.12+	doubt	als	93	a separate outline between "nicht" and "allgemeinen", the double loop of all cuttings of "als"; no word of the transcription stands for it	nicht als allgemeine Formel, sondern mit A
+r21.13	doubt	allgemeine	85	same outline as the cuttings of "allgemeine"; ending hardly distinguished	grammar after "als"
+r22.1	doubt	Formel,	90	the arch ends in a small filled loop as in the four cuttings of "Formel"; "Form" ends open	a statement about all A cannot be one formula, since there are no bound variables for second-stage expressions
+r22.2	doubt	sondern mit	95	two outlines, each like its cuttings	two words
+r22.4	doubt	also von	95	two outlines, each like its cuttings	two words

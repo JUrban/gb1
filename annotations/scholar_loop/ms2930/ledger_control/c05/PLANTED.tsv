@@ -1,0 +1,4 @@
+# formulas that were changed in this reader's page text on purpose, as a control (page, token, kind, original, planted)
+p019	r10.11	bar	$C \to (D \to C)$,	$C \to (D \to \overline{C})$,
+p019	r18.3	bar	$\mathfrak{U} \to (A \to (B \to A))$	$\mathfrak{U} \to (A \to (B \to \overline{A}))$
+p018	r15.1	sign	$\mathfrak{A} \to (\mathfrak{B} \to (\mathfrak{A} \to \mathfrak{B}))$	$\mathfrak{A} \to (\mathfrak{B} \lor (\mathfrak{A} \to \mathfrak{B}))$

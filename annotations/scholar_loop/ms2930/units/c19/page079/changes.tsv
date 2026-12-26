@@ -1,0 +1,43 @@
+r03.1	keep	$\mathfrak{A}(a,b)$	96	read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	starting formula
+r04.1	keep	$(x)(Ey) \mathfrak{A}(x,y)$	96	cancelled mark at the left; read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	one-sided binding
+r05.1	keep	der	95	a cancelled sign first; der, lässt, sich, machen, wenn, nur like the cuttings; rückgängig and machen underlined	universal binding can be undone
+r05.2	keep	Prozess	90	no cutting; pr-bow as in four cuttings of Problem + z + s-loop	the binding of the variables
+r05.3	keep	lässt	95	a cancelled sign first; der, lässt, sich, machen, wenn, nur like the cuttings; rückgängig and machen underlined	universal binding can be undone
+r05.4	keep	sich	95	a cancelled sign first; der, lässt, sich, machen, wenn, nur like the cuttings; rückgängig and machen underlined	universal binding can be undone
+r05.5	keep	rückgängig	86	no cutting; the middle is the gang-body of Übergang, -ig at the end; underlined	rückgängig machen
+r05.6	keep	machen,	95	a cancelled sign first; der, lässt, sich, machen, wenn, nur like the cuttings; rückgängig and machen underlined	universal binding can be undone
+r05.7	keep	wenn	95	a cancelled sign first; der, lässt, sich, machen, wenn, nur like the cuttings; rückgängig and machen underlined	universal binding can be undone
+r05.8	keep	nur	95	a cancelled sign first; der, lässt, sich, machen, wenn, nur like the cuttings; rückgängig and machen underlined	universal binding can be undone
+r06.1	keep	Allzeichen	95	Allzeichen, sind, also, Übergang, von like the cuttings; semicolon	completes r05
+r06.2	keep	vorgesetzt	92	like vorgesetzte in r02, without the final -te stroke	vorgesetzt sind
+r06.3	keep	sind;	95	Allzeichen, sind, also, Übergang, von like the cuttings; semicolon	completes r05
+r06.4	keep	also	95	Allzeichen, sind, also, Übergang, von like the cuttings; semicolon	completes r05
+r06.5	keep	Übergang	95	Allzeichen, sind, also, Übergang, von like the cuttings; semicolon	completes r05
+r06.6	keep	von	95	Allzeichen, sind, also, Übergang, von like the cuttings; semicolon	completes r05
+r07.1	keep	$(x)(y) \mathfrak{A}(x,y)$	96	read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	only universal signs
+r08.1	keep	zu	95	first sign is zu (loop below, long upstroke), like the four cuttings, not für	'Übergang von ... zu'
+r08.2	keep	$\mathfrak{A}(a,b)$	96	first sign is zu (loop below, long upstroke), like the four cuttings, not für	'Übergang von ... zu'
+r09.1+	doubt	Vorsetzen von Allzeichen bzw Seinszeichen auf beide Seiten einer	84	nine outlines stand after 2) without wording: vor + setz (ending short, unlike Voraussetzung), then von, Allzeichen, bzw, Seinszeichen, auf, beide, Seiten, einer, each like its cuttings	runs on into r10 'Implikation oder einer Äquivalenz': the rule of p.70, p.76 r07-r12; parallel list p.115; p.65 (transcribed) has 'auf beide Seiten einer Implikation'
+r10.1	keep	Implikation	95	all four outlines like their cuttings	end of rule 2
+r10.2	keep	oder	95	all four outlines like their cuttings	end of rule 2
+r10.3	keep	einer	95	all four outlines like their cuttings	end of rule 2
+r10.4	keep	Äquivalenz.	95	all four outlines like their cuttings	end of rule 2
+r11.1	keep	Folgerung:	96	like the cutting of Folgerung; underlined	corollary to rule 2
+r11.2	change	Ausführbarkeit	88	the first sign is plain aus (as in the cuttings of aus, Ausdruck): the f-stroke starts from it. In all three cuttings of überführbar/-keit and in p.76 r15 the stroke crosses the sign from the left; in r15 of this page über is the separate cross	p.70: 'wir können Umformungen auch hinter den all und Seinszeichen ausführen'; 'Überführbarkeit von Umformungen' says nothing
+r11.3	keep	von	95	von, hinter, all, und like the cuttings	corollary of rule 2
+r11.4	keep	Umformungen	95	the four cuttings of Umformung with an -en foot	p.70
+r11.5	keep	hinter	95	von, hinter, all, und like the cuttings	corollary of rule 2
+r11.6	keep	all	95	von, hinter, all, und like the cuttings	corollary of rule 2
+r11.7	keep	und	95	von, hinter, all, und like the cuttings	corollary of rule 2
+r11.8	keep	Seinszeichen.	97	like the cuttings	all und Seinszeichen
+r12.1+	doubt	Vertauschung aufeinander folgender Allzeichen bzw aufeinander folgender Seinszeichen.	88	seven outlines without wording: Vertauschung like three cuttings; auf + ander joined; folgende like its cuttings, with a short r-stroke at the end; Allzeichen, bzw, Seinszeichen like theirs; full stop	(x)(y) with (y)(x), (Ex)(Ey) with (Ey)(Ex): p.76 r16-r18
+r13.1+	doubt	Verteilung vorne stehender Zeichen auf Glieder mit getrennten Variablen.	80	Verteilung like the cutting of p.74; vorne or voran (not distinguishable) + stehende(r) + Zeichen + auf; Glieder and mit like three and four cuttings; ge + trenn (as in Trennung) + ten; Variablen, full stop	the rule used p.73 and p.77 r06-r07
+r14.0+	doubt	Umformungen.	92	margin word before the brace round rules 3-5: Umformung with -en foot, full stop	3-5 are transformations in the sense of p.71, as the margin remark in r15 says
+r14.1+	doubt	Verteilung von Allzeichen auf Konjunktionsglieder	92	Verteilung, von, Allzeichen, auf, Konjunktionsglieder(n), each like its cuttings	(x)(A(x)&B(x)) ~ (x)A(x)&(x)B(x): p.74, p.76 r26
+r15.1	keep	(„Überführbarkeit“)	96	cross sign for über, then führbarkeit, in quotation marks and brackets	names the relation for rules 3-5
+r15.2	keep	„	92	ditto mark under Verteilung	Verteilung
+r15.3	keep	von	95	von, Seinszeichen, auf like the cuttings; ditto mark for Verteilung	second half of rule 5
+r15.4	keep	Seinszeichen	95	von, Seinszeichen, auf like the cuttings; ditto mark for Verteilung	second half of rule 5
+r15.5	keep	auf	95	von, Seinszeichen, auf like the cuttings; ditto mark for Verteilung	second half of rule 5
+r15.6	keep	Disjunktionsglieder	96	same as the cutting of Disjunktionsglieder	(Ex) over a disjunction: p.76 r27
+r16.1+	doubt	Bildung der Negation.	80	three outlines and full stop; der and Negation like the cuttings; the first is the same outline as Bindung in r02, but bilden, bildet, Bildungen are written with the same body, so Bindung is equally possible	only the forming of the negation (p.75, p.76 r28-r29) makes a rule; the parallel list on p.115 has (machine reading) 'Bildung der Negation'

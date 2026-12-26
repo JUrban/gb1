@@ -1,0 +1,11 @@
+# Answers
+
+**Q32 (108 r07.2, r08.2).** Looked at the heading in the overview and both row images, enlarged, and set it beside the places on p. 104 r12 and p. 120 r04-r06.
+The ordinal is a loop with a straight upstroke; a level tick leaves the upstroke to the right below its tip. The "erste" cutting from p. 105 has exactly this; "eigentliche" has the same kind of tick, while "eigentlichen" and "ersten" (p. 120 r05, r06; cuttings 1 and 4) finish in a small turned-over wave. "erster" on p. 104 finishes in a short downstroke. One unticked "ersten" (p. 120 r04, cuttings 2 and 3) shows that the ending can be left out, but a tick is not an omission.
+The article hangs on the foot of "auf". P. 120 r06 has "auf der" twice in the same ligature: there the shaft bends right at the foot. Here it is straight and slants left, as "die" does in r13 and r14 of this page. It is thickly inked, perhaps retouched, so it is a little less sure alone; the two signs are independent and agree.
+Meaning: a reduction *to* the first stage. The formula variable of the replacement axiom above is to be eliminated by coding the axiom system. The usage of pp. 104 and 120 does not speak against this, since "Stufe" itself is not in doubt. What exactly he counts as first stage is not settled by this heading.
+
+**Q79 (107 r03.1+).** The row does not end with "Insbesondere" (which agrees with three cuttings). After a gap: Fraktur A, (x, y, z), two dots, z = (y). No correction, no letter before "(y)". So the step is the successor, and the next row's a + n follows from the recursion of p. 106. p. 121 r14 was not examined.
+
+**Q80 (108 r19.6+, 109 r08.5+, r25.7+).** In each heading, after a wide gap in the same row:
+I "Identität, epsilon-Beziehung." (only "Identität" underlined); II "Beziehung Phi(x, y, z)" (no underline, no stop); III "Beziehung eta. eigentliche Element-Beziehung." (from "eigentliche" on underlined; its tick runs into the wavy line of the row above). Every word was compared with its cuttings and agrees. So each group names its basic relations, and eta, not epsilon, is called the proper element relation. That fits group IV on p. 111, which links them. Identity is listed as a basic relation in group I.

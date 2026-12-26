@@ -1,0 +1,17 @@
+round	token	direction	question or observation	what the ink shows	decision
+1	r13.4+	ink→argument	S4: a word before (0)+A=A that nobody read	slanting stroke with a small loop on it, then the loop with falling stroke that ends einsetzung and voraussetzung	change
+1	r18.6	argument→ink	S7: between "erhält man" and "eindeutig eine folge" an adverb is needed, not a noun: umkehrbar, notwendig, sukzessiv, rekursiv	begins with the small v of re-, an arc (k), a small angle (ur), a loop (s) and a stroke falling to the left	open
+1	r04.3	argument→ink	third condition	the stacked outline of dritten in the gallery plus a final s-loop	keep
+1	r20.11	ink→argument	one outline more than words before "darstellung"	die followed closely by a separate tall down-stroke	open
+1	r19.2	argument→ink	n=1 must give 10 M_1=(a_1)+M_2: is the prime on M or on n?	prime to the right of the index n, set high, at the height of the top of M	open
+1	r14.11	ink→argument	sign by sign	(a_1) < (10) M_1	keep
+1	r13.4	ink→argument	< or ≦	< with two bars under it	keep
+1	r01.3	argument→ink	successor index in condition 1	both second indices are k with a stroke to their right	keep
+2	r18.6	argument→ink	rekursiv against fortsetzung	reflexiv in the gallery begins and ends in the same way (v ... loop, falling stroke); fortsetzung would need the long f; umkehrbar ends in a wide c	change
+2	r20.11	argument→ink	S8: "die darstellung ..., wobei die periode 0 vermieden wird": diejenige?	the tall stroke is the jenig- of dasjenige	change
+2	r19.5	argument→ink	same prime in the second formula	prime again right of n, somewhat lower	change
+2	r24.1	argument→ink	same recursion for base 2	prime right of n and high	change
+2	r31.9	ink→argument	faint words at the lower edge	wieder and gewisse exactly as in the gallery	keep
+2	r27.1	ink→argument	one or two strokes after the figure	figure 1 and two closing strokes, as 2)) in r31 and 3)) on page 17	change
+3	r19.2	argument→ink	new letter with a prime on M, or successor index n'?	M, then n, then the stroke right of n: if the prime belonged to M it would stand over the n; k' in r01 is written the same way	change
+3	r29.1	argument→ink	S10: f(k), g(k) belong to an increasing sequence	m, n, t with raised ending, then wachsende	keep

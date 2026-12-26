@@ -1,0 +1,22 @@
+# reader, kind of item, section and number in open_v3.md, units, pages
+t01	ink	(a) 2	c29	121
+t02	ink	(a) 3	c06	22
+t03	ink	(a) 4	c23	94
+t04	ink	(a) 5	c01, c02	4, 5
+t05	ink	(a) 6	c25	104
+t06	ink	(a) 8	c08	32, 33
+t07	ink	(a) 9	c23	97
+t08	ink	(a) 10	c07, c09	28, 36
+t09	compute	(c) 1	c06	22
+t10	compute	(c) 2	c06	24
+t11	compute	(c) 3	c07	26
+t12	compute	(c) 4	c07	28
+t13	compute	(c) 5	c04	16
+t14	compute	(c) 6	c05	20
+t15	compute	(c) 7	c08	31
+t16	compute	(c) 8	c16, c17	65, 71
+t17	compute	(c) 9	c16, c15	66, 62
+t18	compute	(c) 10	c26	107
+t19	compute	(c) 11	c27	111, 112
+t20	compute	(c) 12	c28	118
+t21	compute	(c) 13	c29, c30	120, 124

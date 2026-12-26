@@ -1,0 +1,3 @@
+r06.3	doubt	$(A \seq (B \seq C)) \seq ((A \seq B) \seq (A \seq C))$	98	the letter after the inner bracket is the B of the later (A -> B), not the hooked C	L45
+r10.8	open	lauter | letzten	50	hooked rising stroke with a short bend to the right at the top; close to the one cutting of lauter, no cutting of letzten to compare; the calculation holds for the last three formulas	L50
+r13.1	doubt	$A \seq (\overline{A} \seq B)$	97	opening bracket after the first arrow, before the barred A	L53

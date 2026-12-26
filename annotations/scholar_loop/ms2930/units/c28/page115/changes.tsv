@@ -1,0 +1,126 @@
+r01.1	keep	es	95	short sign, no cutting on the sheet; the form he uses for this word elsewhere on these pages	agrees with grammar and step
+r01.2	keep	ergeben	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r01.3	keep	sich	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r01.4	keep	ganz	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r01.5	keep	dieselben	93	like the four cuttings of "dieselbe" (h-like stem) with one more hook for -en; unlike "denselben", "demselben"	the rules for bound formula variables are the same as those for bound individual variables
+r01.6	keep	Regeln	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r01.7	keep	wie	92	small slanting stroke with thick foot, like the cuttings of "wie"; after it one word is struck out	"dieselben ... wie"
+r01.8	keep	für	92	long slanting stroke like "für", joined to the next sign	comparison with the earlier calculus
+r01.9	keep	den	88	small wave on the foot of "für", like the cuttings of "den"; compare "für das" in r07, where the joined sign is an e-loop	"für den Kalkül": masculine accusative
+r01.10	keep	Kalkül	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r01.11	keep	mit	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r01.12	keep	Individuenvariablen.	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r02.1	keep	(Bindung	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r02.2	keep	freier	88	outline of "freie/freien"/"frei" with a thick point at the end; no cutting of "freier"; ending hardly written	genitive plural after "Bindung"; ending decided by grammar
+r02.3	keep	Variablen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r02.4	keep	durch	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r02.5	keep	vorgesetzte	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r02.6	keep	Allzeichen,	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r02.7	keep	oder	93	like the cuttings of "oder"; one sign before it is struck out	the two bindings are alternatives
+r02.8	keep	durch	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r02.9	keep	vorgesetzte	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r02.10	keep	Seinszeichen.	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r03.1	keep	umgekehrt:	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r03.2	keep	weglassen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r03.3	keep	der	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r03.4	keep	Allzeichen.	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r03.5	keep	vorsetzen	94	same as the cutting of "vorsetzen", without the last hook; not "einsetzen"	putting quantifiers before both sides of an implication, cf. pp. 69, 79
+r03.6	keep	von	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r03.7	keep	all	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r03.8	keep	und	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r03.9	keep	Seinszeichen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r03.10	keep	auf	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r03.11	keep	beiden	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r04.1	keep	Seiten	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r04.2	keep	einer	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r04.3	keep	Implikation	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r04.4	keep	oder	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r04.5	keep	Äquivalenz	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r05.1	keep	Verteilung	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r05.2	keep	der	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r05.3	keep	all	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r05.4	keep	und	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r05.5	keep	Seinszeichen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r05.6	keep	auf	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r05.7	keep	konjunktionsglieder	92	K-j-n-ktion + s + "glieder"; second part same as cuttings of "Glieder"; parallel in build to "Disjunktionsglieder" beside it	distribution over the terms of a conjunction, formula r06
+r05.8	keep	und	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r05.9	keep	auf	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r05.10	keep	disjunktionsglieder.	95	same as the cutting of "Disjunktionsglieder"	(EX) over disjunction
+r06.1	keep	$(X)(\mathfrak{A}(X) \& \mathfrak{B}(X)) \sim (X)(\mathfrak{A}(X) \& X \mathfrak{B}(X))$	88	sign by sign: (X)(A(X) & B(X)) ~ (X)(A(X) & X B(X)); on the right one bracket opened directly after (X), X before B stands without brackets, two brackets close at the end; the bracket after the second B is fused with the letter	slip? the distribution law needs (X)A(X) & (X)B(X) on the right (p. 74 for x); he opened a bracket too early and left the quantifier (X) before B unbracketed; ink kept
+r07.1	keep	entsprechend	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r07.2	keep	für	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r07.3	keep	das	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r07.4	keep	Seinszeichen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r07.5	keep	bei	82	joined to "der": first stroke straight and tall as in "bei", then the sign "der"; the cuttings of "oder" have a shorter rounder first stroke, so not certain	"für das Seinszeichen bei der Disjunktion" gives the dual law; "oder Disjunktion" gives no sense
+r07.6	keep	der	86	second part of the joined outline, same as "der"	see r07.5
+r07.7	keep	Disjunktion.	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r07.8	keep	Bildung	88	narrow b-l loop plus -ung as in the cutting of "Bildungen"; the cutting of "Bindung" (and r02.1) is wider and rounder; a dash stands before the word	rule for the negation of (X), (EX), as on p. 75; "Bindung der Negation" would be senseless
+r07.9	keep	der	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r07.10	keep	Negation.	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r08.1	keep	Normalform.	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r08.2	keep	Vertauschbarkeit	92	first part same as the cuttings of "Vertauschung", ending -barkeit instead of -ung (compare "Beweisbarkeit")	exchange of like neighbouring quantifiers, cf. p. 62
+r08.3	keep	aufeinanderfolgender	90	"auf" (hook with long stem) + "einander" (wave with loop) + "folgende" all three like their cuttings; "hinter" has another beginning	the law holds for neighbouring quantifiers of the same kind only; the sentence leaves that to the hearer
+r08.4	keep	Allzeichen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r08.5	keep	und	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r08.6	keep	Seinszeichen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r09.1	keep	neues	92	like the cuttings of "neue/neuen" with an s-loop at the end	what is new against the first-order calculus is that formula variables carry arguments
+r09.2	keep	durch	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r09.3	keep	das	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r09.4	keep	auftreten	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r09.5	keep	der	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r09.6	keep	Argumente:	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r09.7	keep	Beispiel:	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r09.8	keep	man	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r09.9	keep	habe	93	like both cuttings of "habe", unlike "hat"/"haben"	"man habe (X)A(X)": hypothesis of the example
+r10.1	keep	$(X) \mathfrak{A}(X)$	95	(X) A(X): capital X with foot stroke, Fraktur A	hypothesis; X without argument
+r10.2	keep	daraus	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r10.3	keep	erhält	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r10.4	keep	man	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r10.5	keep	$\mathfrak{A}(A)$	95	Fraktur A, bracket, script A, bracket	removal of the quantifier
+r10.6	keep	daraus	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r10.7	keep	durch	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r10.8	keep	Einsetzung	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r11.1	keep	$\mathfrak{A}(A(a))$	95	Fraktur A( script A(a) ), both brackets closed	substitution of A(a) for the variable A without argument
+r11.2	keep	hieraus	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r11.3	keep	$(x) \mathfrak{A}(A(x))$	95	(x) small x, Fraktur A( script A(x) )	binding of a
+r11.4	keep	und	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r11.5	keep	daraus	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r12.1	keep	$(X)(x) \mathfrak{A}(X(x))$	95	(X)(x) A(X(x)); large X, small x clearly distinguished	binding of A( )
+r13.1	keep	zB	95	short sign, no cutting on the sheet; the form he uses for this word elsewhere on these pages	agrees with grammar and step
+r13.2	keep	aus	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r13.3	keep	$A \to A$	95	script A, arrow, script A	identical formula
+r13.4	keep	erhält	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r13.5	keep	man	93	same as the cuttings of "man"	subject
+r13.6	keep	so	95	short sign, no cutting on the sheet; the form he uses for this word elsewhere on these pages	agrees with grammar and step
+r13.7	keep	$(X)(x)(X(x) \to X(x))$	95	(X)(x)(X(x) -> X(x)), all brackets there	case A(A) = A -> A of r10 to r12
+r14.1	keep	man	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r14.2	keep	kann	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r14.3	keep	aber	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r14.4	keep	aus	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r14.5	keep	$\mathfrak{A} A(a)$	90	a blotted sign, then Fraktur A and script A(a) without a bracket between them	slip? means A(A(a)) of r11, brackets left out
+r14.6	keep	auch	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r14.7	keep	zunächst	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r14.8	keep	$(X) \mathfrak{A}(X(a))$	94	(X) A(X(a)); X overwritten, small a	binding A( ) first instead of a
+r15.1	keep	und	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r15.2	keep	daraus	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r15.3	keep	$(x)(X) \mathfrak{A}(X(x))$	95	(x)(X) A(X(x)): small x first, then large X	binding a afterwards; together with r12 the exchange of (X) and (x)
+r15.4	keep	ableiten.	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r15.5	keep	es	95	short sign, no cutting on the sheet; the form he uses for this word elsewhere on these pages	agrees with grammar and step
+r15.6	keep	gilt	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r15.7	keep	die	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r15.8	keep	Vertauschbarkeit	92	same outline as r08.2	gives r12 ~ r15
+r15.9	keep	aufeinanderfolgender	91	same outline as r08.3, here with the downstroke of -er at the end	see r08.3
+r16.1	keep	Allzeichen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.2	keep	auch	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.3	keep	zwischen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.4	keep	Individuenvariablen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.5	keep	und	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.6	keep	Formelvariablen.	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r17.1	keep	es	95	short sign, no cutting on the sheet; the form he uses for this word elsewhere on these pages	agrees with grammar and step
+r17.2	keep	gilt	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r17.3	keep	nun	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r17.4	keep	auch	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r17.5	keep	wieder	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r17.6	keep	unser	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r17.7	change	voriger	82	long upstroke, thick downstroke, then R: this is the cutting of "voriges" (p. 120) without its s-loop, ending in the -er stroke; no trace of an h; no cutting of "früher(er)" exists	sense hardly changes ("unser voriger/früherer Hilfssatz"); decided by the ink; same phrase "unser voriges Problem" on p. 120
+r17.8	keep	Hilfssatz.	95	two outlines, like the cutting of "Hilfssatzes" (p. 98) and "Satz"	the only Hilfssatz named so far is the "Skolemsche Hilfssatz" of pp. 95, 98

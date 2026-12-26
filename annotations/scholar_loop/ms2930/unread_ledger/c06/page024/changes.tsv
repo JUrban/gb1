@@ -1,0 +1,2 @@
+r24.1	change	$A \& w = A \lor f = A$	98	A & w, equality sign, A v f with the long f, equality sign, A	L35
+r28.3	change	$u \lor (u \seq f) = u \lor f = u$	98	u v (u arrow f), equality sign, u v f, equality sign, u; the full stop after it is outside the formula	L40

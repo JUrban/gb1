@@ -1,0 +1,94 @@
+r02.1	keep	der	94	same as its cuttings	fits the sentence
+r02.2	keep	Übergang	94	same as its cuttings	fits the sentence
+r02.3	keep	von	94	same as its cuttings	fits the sentence
+r02.4	keep	$\mathfrak{A}(a)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r02.5	keep	zu	94	same as its cuttings	fits the sentence
+r02.6	keep	$(x)\mathfrak{A}(x)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r02.7	keep	durch	94	same as its cuttings	fits the sentence
+r02.8	keep	vorsetzen	90	same as the one cutting of vorsetzen (69): long stroke from below, og-body; joined to the foot of "durch"; the final -en is not written	S1: the formula A v non-A is put in front of A(a)
+r02.9	keep	von	94	same as its cuttings	fits the sentence
+r02.10	keep	$A \vee \overline{A}$,	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r03.1	keep	was	94	same as its cuttings	fits the sentence
+r03.2	keep	nachher	88	first half like the four cuttings of "nach", second half like the -her of "daher"	S1: afterwards the antecedent is dropped again
+r03.3	keep	wieder	94	same as its cuttings	fits the sentence
+r03.4	keep	weggelassen	90	weg- as in the cuttings of "weglassen", then the ge-stroke and the -lassen body of "zugelassenen"	S1: detachment of the provable antecedent
+r03.5	keep	werden	94	same as its cuttings	fits the sentence
+r03.6	keep	kann.	94	same as its cuttings	fits the sentence
+r04.4+	open	Achtung auf die Vermeidung von Kollisionen. | Richtung auf die Vermeidung von Kollisionen. | Betrachtung auf die Vermeidung von Kollisionen.	62	adds to the doubt on record: level first stroke, unlike the falling check of "Richtung" (17) and without the bet- of "Betrachtung"; second sign has the hook of "auf"; third has the body of "Vermehrung" (32)	the renaming rule is there for this purpose; 58 ends on Vermeidung von Kollisionen, 76 reads "achten auf Kollision der Variablen"; "Richtung" gives no sense
+r06.1	keep	Analogie	95	two dots and the same body as three cuttings of "Analogie"; before it an addition mark	S3
+r06.2	keep	$\sum_{n=1}^{k} \varphi(n,1) + \dots + \sum_{n=1}^{k} \varphi(n,100)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r07.1	keep	$100$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r07.2	keep	$k$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r08.1	keep	$=$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r09.1	keep	$\sum_{m=1}^{100}	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r09.2	keep	\sum_{n=1}^{k}	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r09.3	keep	\varphi(n,m)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r10.1	keep	$\sum_{n} \sum_{n} \varphi(n,n)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r10.2	keep	wäre	92	a single steep tick, same as the cutting of "wäre"	S4: conditional
+r10.3	keep	sinnlos	90	begins like the two cuttings of "Sinn", then -los	S4
+r11.1	keep	Zweideutigkeiten	78	two outlines: "zwei" as in four cuttings; second = "deut-" as in Deutung/eindeutig plus -igkeit- and plural -en; "Deutungen" would lack the extra stroke	S5: heads the example with two readings
+r12.1	keep	$\sum_{n} \sum_{n} (n+2n)^n$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r13.1	keep	kann	94	same as its cuttings	fits the sentence
+r13.2	keep	einerseits	95	same as the cutting	S5
+r14.1	keep	bedeuten	90	be-deut as in "Bedeutung"/"gleichbedeutend", with final -en	S5
+r14.2	keep	$\sum_{n} \sum_{m} (n+2m)^n$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r15.1	keep	oder	94	same as its cuttings	fits the sentence
+r15.2	keep	$\sum_{n} \sum_{m} (n+2m)^m$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r16.1	keep	ebenso	94	same as its cuttings	fits the sentence
+r16.2	keep	beim	94	same as its cuttings	fits the sentence
+r16.3	keep	Allzeichen	94	same as its cuttings	fits the sentence
+r17.1	keep	$(x)(x)(\mathfrak{A}(x) \vee \mathfrak{B}(x,x))$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r18.1	keep	könnte	90	same as the two cuttings of "konnte" (umlaut not written)	S6; conditional demanded by the sense
+r19.1	keep	stehen	85	like the cuttings of steht/stehen; ending not written clearly	S6
+r19.2	keep	für	94	same as its cuttings	fits the sentence
+r19.3	keep	$(x)(y)(\mathfrak{A}(x) \vee \mathfrak{B}(x,y))$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r20.1	keep	oder	94	same as its cuttings	fits the sentence
+r20.2	keep	für	94	same as its cuttings	fits the sentence
+r20.3	keep	$(x)(y)(\mathfrak{A}(x) \vee \mathfrak{B}(y,x))$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r21.1	keep	oder	94	same as its cuttings	fits the sentence
+r21.2	keep	für	94	same as its cuttings	fits the sentence
+r21.3	keep	$(x)(y)(\mathfrak{A}(x) \vee \mathfrak{B}(y,y))$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r22.1	keep	Bemerkung:	94	same as its cuttings	fits the sentence
+r22.2	keep	$\mathfrak{A}(x)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r22.3	keep	für	94	same as its cuttings	fits the sentence
+r22.4	keep	sich	94	same as its cuttings	fits the sentence
+r22.5	keep	ist	94	same as its cuttings	fits the sentence
+r23.1	keep	nur	94	same as its cuttings	fits the sentence
+r23.2	keep	ein	94	same as its cuttings	fits the sentence
+r23.3	keep	„Ausdruck“,	94	same as its cuttings	fits the sentence
+r23.4	keep	nicht	94	same as its cuttings	fits the sentence
+r23.5	keep	eine	94	same as its cuttings	fits the sentence
+r23.6	keep	Formel.	94	same as its cuttings	fits the sentence
+r24.1	keep	unselbstständiger	88	un- as in "unabhängig", selbst- as in "selbst"/"selbstverständlich", then ständ- with an ending	S7: A(x) is only part of a formula
+r24.2	keep	Bestandteil.	95	same as the cutting	S7
+r24.3	keep	$(x)\mathfrak{A}(x)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r24.4	keep	eigentlich	92	body same as three cuttings of "eigentliche"	S8
+r24.5	keep	nur	94	same as its cuttings	fits the sentence
+r24.6	keep	eine	94	same as its cuttings	fits the sentence
+r24.7	keep	Aussage	94	same as its cuttings	fits the sentence
+r24.8	keep	über	94	same as its cuttings	fits the sentence
+r24.9	keep	$\mathfrak{A}$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r25.1	change	-	65	no full stop but a small cancelled blot in front of the formula; the sentence of r24 ends without a stop	nothing
+r25.2	keep	$\Pi(\mathfrak{A})$	93	Pi with a heavy cross-bar, gone over; (A) in German type	S8: quantifier as operator on a predicate
+r25.3	keep	dieses	94	same as its cuttings	fits the sentence
+r25.4	keep	Symbol	94	same as its cuttings	fits the sentence
+r25.5	keep	würde	94	same as its cuttings	fits the sentence
+r25.6	keep	aber	94	same as its cuttings	fits the sentence
+r25.7	keep	keine	94	same as its cuttings	fits the sentence
+r25.8	keep	Einsetzung	94	same as its cuttings	fits the sentence
+r25.9	keep	gestatten	72	ge-stroke, then a tall st-loop, partly overwritten; no cutting	S8: substitution would not be possible
+r25.10	keep	bei	94	same as its cuttings	fits the sentence
+r26.1	keep	Prädikate?	94	same as its cuttings	fits the sentence
+r26.2	keep	die	94	same as its cuttings	fits the sentence
+r26.3	keep	nicht	94	same as its cuttings	fits the sentence
+r26.4	keep	durch	94	same as its cuttings	fits the sentence
+r26.5	keep	ein	94	same as its cuttings	fits the sentence
+r26.6	keep	Symbol	94	same as its cuttings	fits the sentence
+r26.7	keep	dargestellt	95	same as three cuttings	S8
+r26.8	keep	sind.	95	same as four cuttings of "sind"	S8
+r27.1	keep	.	85	no usable cutting; outline count fits	fits the sentence
+r27.2	keep	ferner	95	same as three cuttings	S9
+r27.3	keep	wäre	92	same tick as in r10 and the cutting	S9
+r27.4	change	es	80	the tall stroke is the peak of the insertion mark (level line, peak, bow to the right) round the words written below; what remains is a dash with a loop, like the four cuttings of "es", not like "etwa"	S9 needs a subject for "wäre mehrdeutig"
+r27.4+	change	im allgemeinen	93	below the line, inside the insertion mark: tall "im" as in four cuttings (100, 88, 22), then al-ge-meinen exactly as in "allgemeinen"/"allgemeine" (62.r13)	S9: with one subject the sign Pi(A) would be unambiguous, in general it is not; leads straight to 60 r01
+r27.5	keep	mehrdeutig.	88	begins like "mehr", ends like "eindeutig"	S9

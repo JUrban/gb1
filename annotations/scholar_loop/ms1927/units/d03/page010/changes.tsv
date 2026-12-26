@@ -1,0 +1,35 @@
+r01.3	keep	dedekindsche	93	d-d-k-n-d outline as p. 9 r24.7, with sch-ending.	Refers to axiom 6.
+r02.3	keep	„unendlich	95	Quotation marks, un-e outline and rising stroke: gallery "unendlich".	Infinitely small magnitudes.
+r02.6	keep	ausgeschlossen	90	aus-hook, ge-stroke, sch-l-s.	Archimedes follows from the cut axiom.
+r03.3	keep	garantiert	78	g-r-n-t outline with long final rise; no gallery word.	Existence of a magnitude.
+r03.9	keep	einheitsgrösse	90	Wave of "ein" with h-t hook, then "Groesse".	Unit for the ratio.
+r05.8	keep	zum	90	z-stroke with m.	"zum Ausdruck bringen".
+r05.9	keep	ausdruck	96	Identical with the gallery.	As before.
+r06.2	keep	begriff	88	b-g outline, written over "Anzahl" and underlined with it: one word "Anzahlbegriff".	The number concept is needed for 6a.
+r06.7	keep	primitiven	82	p-bow, r-m-t-v; no gallery word.	Restricted use of number.
+r06.8	keep	konkreten	80	k-n-k-r-t outline; no gallery word.	As before.
+r08.3	keep	$\alpha$	96	alpha, beta stand above a cancelled a, b.	Magnitudes have Greek letters.
+r08.7	keep	zwei	96	z-loop, long stroke.	Any two magnitudes.
+r08.14	keep	vielfaches	85	f-stroke, double loop with s.	A multiple of alpha.
+r10.1	keep	$\alpha + \alpha + \dots + \alpha$	98	Three dots, clear.	Sum of equal terms.
+r11.7	keep	$\beta$	97	Clear.	Archimedes.
+r11.9	keep	(„archimedisches	90	a-r-ch-m-d-s outline in quotation marks.	Name of 6a.
+r12.1	keep	6b)	96	6b), then a second cancelled 6b).	Counterpart of 6a.
+r12.11	keep	adjunktion	90	a-d-j-n-t outline; the same stem in r14.17.	Extension of the system.
+r12.12	keep	idealer	85	i-d-a-l-r outline.	Ideal elements.
+r13.3	keep	passender	82	Large p-bow with s and raised end-loop.	A new definition of addition for the new elements.
+r13.7	keep	für	88	Inserted below the line, "fuer den" in one outline.	"fuer den erweiterten Bereich".
+r13.14	keep	-	95	Long dash between 1) and 6a).	All requirements from 1) to 6a).
+r13.15	keep	6a)	96	6, a, bracket.	Archimedes must be among the preserved axioms, otherwise 6b would be false.
+r17.10	keep	zwei	96	z-loop, long stroke, after a cancelled word.	6* and 6**.
+r18.2	keep	$*$	97	Star with bracket.	Second part on p. 12 has two stars.
+r18.12	keep	gleicher	88	g-l-ch outline; ending not written.	Equal parts.
+r19.4	keep	$\alpha = \beta + \beta + \dots + \beta$	98	Clear.	Division of alpha.
+r20.3	keep	-	93	Long dash after the full stop.	A new sentence; the proof remark.
+r20.14	keep	eindeutig	95	As p. 9 r21.4; underlined with the next word.	Needed for the notation alpha/m.
+r21.1	change	-	90	The d-loop with a long tail at the left edge is not a separate word: its tail runs down into the foot below and up again to the raised end at the right.	It is the first half of "Definitionen"; "dazu" has no place here.
+r22.1	change	definitionen	90	d-loop, long tail, foot, long rise, raised hook with n-foot, colon: identical with "Definitionen" on p. 8 r26.7; the singular "Definition" lacks the n-foot at the top.	Two notions follow: part and multiple.
+r21.3	keep	$m$	96	Clear.	Number of terms.
+r22.6	keep	$m$	96	Clear, followed by the f-stroke of "fache".	alpha is the m-fold.
+r22.18	keep	$\frac{\alpha}{m}$	97	alpha over m.	The m-th part.
+r23.5	keep	$m \cdot \beta$	97	m, dot, beta; before it a cancelled beta·m.	The m-fold.

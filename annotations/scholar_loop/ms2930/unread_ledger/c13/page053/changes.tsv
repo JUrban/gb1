@@ -1,0 +1,4 @@
+r01.2	doubt	$(A \seq B) \seq (\overline{B} \seq \overline{A})$	97	last member a bare A under a short bar, then the thick closing bracket; no argument	L19
+r03.1	doubt	$(A(a) \seq B(a)) \seq (\overline{B(a)} \seq \overline{A(a)})$	97	last member A with (a), one long bar over all of it	L20
+r08.3	change	$(b,c) \seq <$	97	bracket, b, comma, c, bracket, long arrow, then < before (a,c)	L21
+r11.1	change	$< (a,b) \,\&\,< (b,a) \seq < (a,a)$	97	second < thickened, second bracket b comma a, long arrow, < with (a,a)	L22

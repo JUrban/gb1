@@ -1,0 +1,11 @@
+## Q5 (008 r04.9)
+Row image r04, right half, enlarged. The adjective is two outlines, neither struck nor written over. The first starts with a small hook, falls steeply to the base line and goes on in two small hooks with a thickened end. The second is the outline of the cuttings of "Glieder", with an added raised ending (-rige). Compared for the first part: ein, eine, eindeutig, einfach, einzählige, einzelnen, einteilung, einstelligen, keine, zwei, mehr, nur, nun, unendlich, soll. The ein- words all begin with a long flat wave running into the next sign, and that is not here. The n of "nun"/"nur" and the double l of "soll" give n-u-ll. There is no cutting of "null" itself, so the reading rests on these strokes.
+For the page: the always false function is the disjunction with no member at all, no field being true (r03-r04). "Andere Darstellung" with A & not-A in r05 then offers a different representation, because the empty disjunction cannot be written down; it is not an example of a one-member disjunction. The argument for "eingliedrige" is not supported.
+
+## Q6 (007 r08.9)
+Row image r08, right half. One outline: a 2-shaped sign with a foot, small loop, long rise to a small zigzag, descending ung-stroke. It agrees with all four cuttings of "Herstellung" (pp. 10, 75, 77, 79). "Darstellung" was compared in the cutting of p. 120 and directly in p. 8 r05.7: the rest of the word is the same, but it begins with a closed loop on a d-stem. Only the first sign differs, and here it is her-.
+For the page: the heading speaks of producing the normal form, which fits the numbered steps from r10 on.
+
+## Q7 (005 r17.2)
+Row image r17, left half. After "Grosser" stand two outlines, then a comma: "vor" and "teil" (tall stroke, flat rise, thick dot). They agree with the cutting of "Vorteil" (p. 57); the second also with "Teil", "Gegenteil", "Bestandteil". "Urteil" begins with a hooked long flat stroke at the top before the t; nothing of this stands between or above the two outlines. The space between them holds no ink.
+For the page: it is a great advantage that one needs no previous knowledge; r18 limits this (a capacity for mathematical thinking is presupposed). "allerdings" is a concession to the advantage and does not need "Vorurteil".

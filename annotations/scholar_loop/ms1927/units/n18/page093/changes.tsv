@@ -1,0 +1,32 @@
+r02.3	keep	beschränkte	78	be-sch joined, then r-k-t with raised ending.	The epsilon tied to proved Sol, in contrast to the unrestricted choice (page 81).
+r02.4	keep	$\varepsilon_a \mathfrak{A} a$	96	Clear.	Term introduced.
+r02.10	keep	$\mathfrak{Sol} \mathfrak{A}$	93	Latin Sol struck out, German S written above; underlined.	Existence and uniqueness for A.
+r04.2	keep	$\varepsilon_a (\mathfrak{A} a)$	95	With brackets.	Term.
+r06.4	keep	$\mathfrak{A} \varepsilon_a \mathfrak{A} a$	95	Clear.	New initial formula.
+r07.1	change	dieses	62	ending not written: bare diese-sign.	Refers to neuter das A; seinerseits is masculine/neuter.
+r07.10	keep	dürfen	72	Raised small sign with crossing bar, close to würden in the gallery.	A permission rule: only such epsilon may be used.
+r07.14	keep	$Sol \mathfrak{A}$	88	Here the S is Latin and was not corrected.	Same condition.
+r08.3	keep	$\varepsilon_a \mathfrak{B} a$	94	Clear.	Earlier epsilon.
+r08.8	keep	$\mathfrak{Sol} \mathfrak{B}$	90	S corrected to German.	Condition.
+r10.1	keep	$\varepsilon_a \mathfrak{A} a,c$	93	Written under the struck bracketed version, no brackets; c has a hook as all his c.	Term with a parameter.
+r09.7	keep	für	50	slip? Second long slanted stroke, equal to the first one, between c and gesetzt.	One für would do; the stroke may be a doubled für or a separating mark.
+r09.9	keep	$\varepsilon_b \mathfrak{B} b$	93	Clear.	Closed term put for c.
+r11.3	keep	$\varepsilon_b \mathfrak{B} a,b$	92	Bracketed version struck, repeated above without brackets.	Term containing the outer bound a.
+r12.2	keep	$\mathfrak{Sol} \mathfrak{A}$	90	S corrected.	May contain parameter.
+r13.2	keep	$\varepsilon_a (\mathfrak{A} a, \varepsilon_b (\mathfrak{B} a,b))$	94	Brackets balance.	Nested term.
+r14.2	keep	$\mathfrak{Sol}_b \mathfrak{B} a,b$	93	Index b clear.	For the parameter a, first condition.
+r15.3	keep	$\mathfrak{Sol}_a \mathfrak{A} a, \varepsilon_b (\mathfrak{B} a,b)$	93	Index a, inner index b.	Second condition.
+r16.1	keep	$\mathfrak{Sol}_a \mathfrak{A} (a,c)$	92	Index a retouched.	The general solvability is not needed.
+r17.2	keep	$\varepsilon_b (\mathfrak{B} a,b) =$	93	B retouched.	Example.
+r18.1	keep	$\varepsilon_a \mathfrak{A} (a,c) =$	92	slip? The ink has a both as bound index and in "of a and c" at the row end.	The value cannot depend on the bound a; the notation of the example is loose.
+r18.6	keep	gemeinsamer	85	ge + mein-s-m + er.	Explains why Sol fails for coprime numbers.
+r19.1	change	dieses	62	ending not written: bare diese-sign.	das zweite epsilon.
+r19.5	open	hier | man | nun | noch	42	Small h-like hook overwritten by a black angular r-sign, close to hier drawn upright.	Any light adverb; the statement is that the term is not admissible because Sol fails.
+r19.11	keep	$\varepsilon_a (\mathfrak{A} a, \varepsilon_b (\mathfrak{B} a,b))$	92	Inner index b joined to the bracket.	Common divisors of a and its least divisor exist.
+r21.14	open	ausschaffen | ausschalten | herausschaffen | wegschaffen | entfernen	45	Begins with the s-sign of aus, then two descending loops, the second blotted, as in the schaffen of page 91 r13, r19; entfernen would start with the ent-wave and one f.	A verb of elimination.
+r23.8	keep	$\varepsilon (\mathfrak{A})$	93	Clear.	Abbreviated name.
+r23.7	change	dieses	62	ending not written: bare diese-sign.	dieses epsilon.
+r24.8	keep	durch	95	Clear gallery form.	Going through the proof from the beginning.
+r25.6	keep	$\mathfrak{B}$	93	After a blotted word.	The initial formula.
+r25.9	keep	$\varepsilon (\mathfrak{A})$	94	Clear.	Occurs in B.
+r25.11	keep	$\mathfrak{B} \varepsilon$	92	Clear.	Shows the place of epsilon.

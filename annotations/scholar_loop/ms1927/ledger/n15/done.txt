@@ -1,0 +1,1 @@
+83 claims listed: 79 PASS, 2 FAIL, 2 not checkable; repairs shown in the ink: 2 (78 r05.1, 81 r15.5); 1 fault on the paper (78 r23.1); 1 open (78 r24.1)

@@ -1,0 +1,25 @@
+The item / One note	yes	brackets at 055 r32 and after 108 r01; the word at the head of 108	yes
+What there is to show	yes	the note is a definition; numbers from 1 (page 47)	yes
+A, first paragraph: exactly one solution (K01)	yes	induction on b; f(a,b) fixes f(a,b')	no: gives at most one; existence also needs that 1 is no successor and that successors of different numbers differ (available for the numbers)
+A, first paragraph: sum and product (K02)	yes	the two recursions	yes
+A, second paragraph: a+b' needs the own value (K03)	yes	terms in the successor alone are x+c or constant	no: other earlier functions are not considered; closed by the bound 'within C of an argument or of 1'
+A, second paragraph: a.b' needs + as an earlier function (K03)	no	terms in the successor alone are x+c or constant	no: only the successor as sole earlier function is excluded; P(a,b)=a+b' and the predecessor also serve
+A, second paragraph: preceding functions to be taken with the own value	yes	the need of the own value for the sum	yes
+B, lemma, depth 0	yes	threshold 1	yes
+B, lemma, step, c near some a_i	yes	alike for T; triangle inequality; base point 1	yes
+B, lemma, step, c far from all	yes	d = greatest b + T	yes
+B, lemma, induction on q	yes	depth 0 and the step	yes
+B, consequence 1	yes	the lemma and the listed tuples	yes
+B, consequence 2: r positive and finite	yes	R not empty; some R fails; third condition	yes
+B, consequence 2: R(x,y) exactly when x/y<r	yes	third and fourth conditions	yes
+B, consequence 2: like pairs on both sides of r	yes	the lemma; pairs with x, y, |x-y| large	yes
+B, closing remark	yes	consequences 1 and 2; the wording of S(R)	yes
+C1, rationals	yes	q.x<p.y as repeated addition; the pair (x+p,y+q)	yes
+C1, irrationals not obtained	yes	Presburger's elimination, cited as such; constancy in a cone	yes
+C2	yes	the pair (3x+4y,2x+3y) keeps x^2-2y^2	yes
+C3, moduli coprime	yes	v a multiple of n!; a common prime divides (i-j)v	yes
+C3, some u leaves the remainders c_i	yes	coprime moduli; c_i not above v	yes
+C3, remainder is a formula in + and .	yes	form of division with remainder	yes
+C3, f(a,b)=c expressed; induction on the construction	yes	the coding of finite sequences	yes
+C4	yes	both sides multiplied out	yes
+Outcome	yes	A, B, C2-C4 proved above; C1 for irrationals cited	no: the two reasons in A have to be completed as above

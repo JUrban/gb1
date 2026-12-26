@@ -1,0 +1,2 @@
+r04.1+	change	$(Ex)(Ey)(\mathfrak{A}(x,y) \vee \mathfrak{B}(x,y))$	96	every sign clear, no bars, no full stop	ZB: $(Ex)(Ey)(\mathfrak{A}(x,y) \vee \mathfrak{B}(x,y))$
+r23.6+	change	$\overline{(x)}(Ey) \mathfrak{A}(x,y) \sim (Ex)\overline{(Ey)} \mathfrak{A}(x,y)$	95	bars over (x) and over the second (Ey) only; full stop at the end	Anwendung auf mehrere voran stehende Zeichen: $\overline{(x)}(Ey) \mathfrak{A}(x,y) \sim (Ex)\overline{(Ey)} \mathfrak{A}(x,y)$.

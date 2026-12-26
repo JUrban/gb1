@@ -1,0 +1,24 @@
+r03.1	keep	beiden	93	Flat b-stroke running into a d-loop, exactly the gallery outline of "beide"; no n is written.	"auf beiden Seiten"; ending not written, grammar decides.
+r03.3	keep	dieselbe	96	Small h-like outline with a long flat ending, the same as the four gallery cuttings of "dieselbe"; the blot before it is a cancelled sign.	S1 needs: the same number on both sides.
+r04.6	keep	reihenfolge	95	Deep tick, long arch, small foot, then the "folge" outline: matches the gallery cutting.	The list is an order of proofs.
+r04.9	keep	$a+(b+c)=(a+b)+c \quad (c)$	98	Every sign clear, (c) at the right.	Associativity by induction on c.
+r05.1	keep	$1+a=a+1 \quad (a)$	98	Clear; a cancelled letter stands before the 1.	Needed as base of commutativity.
+r05.2	keep	$a+b=b+a \quad (a)$	98	Clear.	Induction on a uses the line before.
+r08.1	keep	$a\cdot(b+c)=a\cdot b+a\cdot c \quad (c)$	98	Clear.	Left distributivity on c.
+r09.1	keep	$a\cdot(b\cdot c)=(a\cdot b)\cdot c \quad (c)$	97	Clear; the bracket is run into the dot.	Uses the line before.
+r10.1	keep	$1\cdot a=a\cdot 1 \quad (a)$	98	Clear.	Base of commutativity of the product.
+r12.1	keep	$a'b=a\cdot b+b \quad (b)$	97	Prime on a, no dot between a' and b, bracket has b.	Step lemma for commutativity, induction on b is right.
+r14.1	keep	$a\cdot b=b\cdot a \quad (a)$	98	Clear in r12/r13.	Induction on a.
+r15.1	keep	hieraus	93	h-arch with the small s-hook of "aus" below: gallery form.	Consequence of the lines above.
+r15.2	keep	direkt	75	d-loop, small r-tick, high t-stroke; no gallery word to compare.	No new induction is needed for right distributivity.
+r15.3	keep	$(b+c)a=b\cdot a+c\cdot a$	97	Clear, no dot after the bracket.	Follows from left distributivity and commutativity.
+r19.2	keep	$1+c=c+1=c'$	96	A cancelled sign stands before the second equality sign; prime on the last c clear.	Shows 1+c is a successor.
+r23.1	keep	$a'+c=a'$	97	Primes on both a, none on c.	The hypothesis a'<a'.
+r23.4	keep	$c+a'=a',\ (c+a)'=a'$	97	A cancelled a stands before it; prime after the bracket clear.	Commutativity, then the recursion equation.
+r24.1	keep	$c+a=a$	98	No primes.	Axiom 3 of p. 5 removes the primes.
+r29.18	keep	welche	88	Low w-hook with flat ending; the gallery "welche" has the flat ending, "wenn" the falling foot.	"jede Zahlenmenge, welche n enthaelt".
+r30.9	keep	insbesondere	93	Short n-tick, tall k-like stroke, closing loop: gallery "insbesondere"; "naemlich" (r29.4) is longer with a rising end.	The two-element set is a special case.
+r30.13	keep	zwei	88	Overwritten: a z-loop with a blot, long stroke to the right as in "zwei".	S7 speaks of two different numbers.
+r30.16	keep	stets	88	Two loops one above the other: gallery "stets".	One of the two is always the smaller.
+r38.6	keep	übliche	88	Crossed tick with e and long ending, like the gallery "ueblichen".	The usual number theory.
+r38.12	keep	an	82	A small wave written above the cancelled words.	"Reichtum an Gedanken und Problemen".

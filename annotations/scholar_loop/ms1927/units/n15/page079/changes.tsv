@@ -1,0 +1,39 @@
+r01.1	keep	$\overline{A} b \to (Ea) \overline{A} a$	95	short heavy bars over both A	axiom for (Ea) with the negated predicate
+r01.3	keep	$(a) A a \to A b$	88	clear; the zigzag that cancels the line below reaches up into it but starts below its letters	axiom for (a); kept, though it is used only for the converse
+r03.1	keep	$\overline{(Ea)} \overline{A} a \to \overline{\overline{A}} b \to A b$	95	one bar over (Ea), one over A, double bar over the A before b; on the next line -> Ab under it	contraposition, then double negation
+r03.2	keep	$\overline{(Ea)} \overline{A} a \to (a) A a$	96	bar over (Ea), separate bar over A, -> (a)Aa without any bar	rule for (a) applied to b
+r06.1	keep	umkehrung:	95	as in the gallery, with colon	direction (Ea)not-A -> not (a)A
+r06.2	keep	$(Ea) \overline{A} a \to \overline{(a)} A a$	96	bar over A only on the left, bar over (a) only on the right	converse of 78 r24
+r08.1	keep	$\overline{A} b \to \overline{(a)} A a$	95	bar over A, bar over (a)	premiss for the rule for (Ea)
+r09.6	keep	aus	80	written at the end of the row below the line, s-form	source of the formula
+r10.1	keep	$(a) A a \to A b$	97	no bars	axiom for (a), contraposed gives r08
+r11.1	keep	$(a) A a \rightleftarrows (a) \overline{\overline{A}} a$	96	double bar over the last A only	replacement of A by its double negation under (a)
+r12.1	keep	$(Ea) A a \rightleftarrows (Ea) \overline{\overline{A}} a$	95	the double bar is small and its two strokes nearly touch	same under (Ea)
+r13.1	keep	$\overline{(Ea)} A a \to (a) \overline{A} a$	96	bar over (Ea), none over the first A, bar over the A on the right	r03 for the negated predicate with r11 and r12
+r14.2	keep	mehrere	93	mehr-form with following e	formulas with two parameters
+r14.3	keep	parameter	90	p-stroke, m-form, rising t-stroke with r-hook	heading
+r15.1	keep	$(a) (b) A(a, b) \to (b) (a) A(a, b)$	97	clear	interchange of two universal quantifiers
+r16.2	keep	$(b) A(a, b) \to A(a, c)$	96	last argument c	axiom for (b)
+r17.1	keep	$(a) (b) A(a, b) \to (a) A(a, c)$	96	c in the last place	rule for (a)
+r18.1	keep	$\to (c) (a) A(a, c)$	96	(c)(a)A(a,c)	c does not occur on the left
+r18.3	keep	nun	72	a flat wave, longer than the usual nun and without its last angle; einen or den would not fit before rechts	adverb before the renaming
+r18.7	keep	$c$	94	small c	the renamed variable
+r18.9	keep	$b$	95	b with full stop	new name of the variable
+r19.2	keep	beweist	92	double u-hook and long stroke with loop, as Beweis in the gallery	verb
+r20.1	keep	$(Ea) (Eb) A(a, b) \to (Eb) (Ea) A(a, b)$	97	(Ea)(Eb) and (Eb)(Ea), clear	dual of r15
+r21.2	keep	sind	93	as sind in the gallery	plural verb
+r21.3	keep	allzeichen	96	identical with Allzeichen in the gallery	mixed quantifiers do not commute
+r21.6	keep	beispiel.	95	as Beispiel in the gallery	an example was to be given orally
+r22.1	keep	seinszeichen	96	identical with Seinszeichen in the gallery	mixed quantifiers do not commute
+r22.2	keep	vertauschbar	85	v-hook, t-form, z-loop and heavy end; the sentence is underlined	predicate of the sentence
+r23.12	keep	$(Ea) \mathfrak{A} a$	95	Gothic A	the abbreviation
+r23.13	keep	nur	93	as nur in the gallery (last stroke goes straight down)	mere notation
+r23.3	keep	formel	95	as Formel in the gallery	the axiom Ab -> (Ea)Aa
+r23.5	keep	regel	95	as Regel in the gallery	the rule from Ba -> A to (Ea)Ba -> A
+r23.8	keep	werden	90	raised c	passive with the next word
+r23.9	keep	beweisbar,	88	beweis-hook and bar-ending	the (Ea)-axioms become theorems
+r24.1	keep	schreibweise	88	schreib-form with following w-hook and s-loop; the same outline as 81 r07.2	mere notation
+r24.3	keep	$\overline{(a)} \overline{\mathfrak{A}} a$	94	bar over (a), a small blot, bar over Gothic A	definition of (Ea) by (a) and negation
+r24.4	keep	auffassen.	95	as auffassen in the gallery	verb
+r24.6	keep	sinne	93	as Sinn in the gallery	qualification
+r24.8	keep	ersetzbarkeit.)	95	as Ersetzbarkeit in the gallery	definition as interchangeability of two expressions

@@ -1,0 +1,1 @@
+claims listed 63; PASS 56; FAIL 4; not checkable 3; repairs shown in the ink 3 of the 4 failures (6 tokens entered: page 38 five, page 39 one), 1 fault on the paper

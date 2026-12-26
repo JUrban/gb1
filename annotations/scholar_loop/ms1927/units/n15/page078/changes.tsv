@@ -1,0 +1,39 @@
+r01.1	keep	anwendung	90	falling wave, then a narrow loop with straight descender, as in Anwendung	heading of the right-hand column: application of the rule just derived to Aa & Ba -> Aa
+r02.2	keep	rechts	95	v-stroke with the tall closed loop, identical with the gallery form of rechts	only the right-hand side is renamed
+r02.7	keep	erhält	95	small hook, 2-form and rising t-stroke, as erhält in the gallery	introduces the result (a)Aa -> (a)Ba
+r02.9	keep	$Aa \& Ba \to Aa$	95	a struck (a) stands before it; then A a & B a -> A a, clear	propositional formula to which the quantifier rule is applied
+r03.1	keep	$(a)\mathfrak{A}a \to (a)\mathfrak{B}(a)$	95	Gothic A and Gothic B, last a in brackets; the bracketed (a) before each is clear	end of the derivation begun on the preceding page
+r03.2	keep	$(a)(Aa \& Ba) \to (a)Aa$	96	(a) partly re-inked, then (Aa & Ba) -> (a)Aa	instance of the rule for r02.9
+r04.1	keep	ebenso	93	same outline as ebenso in the gallery	second conjunct treated in the same way
+r04.2	keep	findet	80	long f-stroke, small loop, rising t-stroke; no l and no final hook of folgt	verb of the sentence with man; folgt would not take man
+r05.1	change	$(a)(A(a) \& Ba) \to (a)Ba$	82	after A stands (a followed by a small inked-over stroke at the place of the closing bracket; the bracket after a therefore closed the argument and was half cancelled (he was going over to Aa); the big bracket closes only after Ba	the reading A(a & Ba) is ill formed; the parallel r03 needs (Aa & Ba) under (a)
+r07.1	keep	$(a)(Aa \& Ba) \to (a)Aa \& (a)Ba$	96	every sign clear: (a)(Aa & Ba) -> (a)Aa & (a)Ba	the two implications combined
+r08.1	keep	umkehrung.	93	same outline as Umkehrung in the gallery; the long line parts it, as belonging to the right column, from the next words	the converse of r07 holds too
+r08.2	keep	entsprechende	93	as entsprechende in the gallery	announces the (Ea)-case
+r08.3	keep	duale	95	as duale in the gallery	duality of (a) and (Ea)
+r09.3	keep	$\mathfrak{A}a \to \mathfrak{B}(a)$	95	Gothic A a -> Gothic B (a)	premiss of the dual rule
+r10.2	keep	folgt	90	f-stroke, wave and g-end; a blotted star-like cancellation stands above it, no word	inference by the chain rule
+r10.3	keep	wegen	85	w-hook and g-stroke, no final n written	names the formula used
+r10.4	keep	$\mathfrak{B}b \to (Ea)\mathfrak{B}a$	93	Bb -> (Ea)Ba; the a in (Ea) is written over another letter, probably b	axiom for (Ea)
+r11.1	keep	$\mathfrak{A}b \to (Ea)\mathfrak{B}a$	96	Gothic A b -> (Ea) Gothic B a	chain rule from r09 (a replaced by b) and r10
+r11.5	keep	daher	93	as daher in the gallery	the rule for (Ea) now applies
+r11.7	keep	$(Eb)\mathfrak{A}b \to (Ea)\mathfrak{B}a$	96	(Eb) Gothic A b -> (Ea) Gothic B a, clear	rule for (Ea) with variable b
+r12.2	keep	liefert:	95	as liefert in the gallery	verb to Umbenennung
+r12.3	keep	$(Ea)\mathfrak{A}a \to (Ea)\mathfrak{B}a$	96	clear	renaming of b into a on the left
+r13.1	keep	$(Ea)(Aa \vee Ba) \rightleftarrows (Ea)Aa \vee (Ea)Ba$	97	upper arrow to the right, lower to the left; (Ea)(Aa v Ba), (Ea)Aa v (Ea)Ba	dual of the distribution over &
+r14.1	keep	$(Aa \& Bb) \to Aa$	95	a cancelled (a) in front; then (Aa & Bb) -> Aa	propositional formula
+r15.1	keep	$\to Bb$	96	arrow, B b	second conjunct
+r17.1	keep	$(a)(Aa \& Bb) \to (a)Aa \} (a)(Aa \& Bb)$	92	(a)(Aa & Bb) -> (a)Aa, brace, (a)(Aa & Bb); the last formula runs on in the next row	quantifier rule; Bb does not contain a
+r18.1	keep	$\to Bb \quad \to ((a)Aa \& Bb)$	92	-> Bb below the first formula; to the right -> ((a)Aa & Bb), continuing the formula after the brace	both conclusions joined
+r19.2	keep	umkehrung.	94	as Umkehrung in the gallery	the converse holds as well
+r20.7	keep	$\vee$	93	the sign v between German quotation marks	the four combinations (a),(Ea) with &, v
+r21.1	keep	$(a)(\mathfrak{A} \to \mathfrak{B}(a)) \rightleftarrows (\mathfrak{A} \to (a)\mathfrak{B}a)$	95	first letter re-inked: a Latin A turned into Gothic A; the rest is clear, each side in brackets	equivalence for the consequent
+r22.5	keep	$a$	95	small a	condition that a is not in A
+r22.8	keep	soll.	85	short raised sign, then a full stop	condition on A
+r22.9	change	aufgabe!	93	to the right of a brace that spans r21 to r23: hook at the top going into a down-stroke, then a small m-like double wave, and an exclamation mark; exactly the outline of Aufgabe in the gallery	the two equivalences are set as an exercise; no proof is given
+r23.1	keep	$(a)(\mathfrak{B}a \to \mathfrak{A}) \rightleftarrows (Ea)(\mathfrak{B}a \to \mathfrak{A})$	93	slip? the bracket opens plainly between (Ea) and the second B, and closes after A: (Ea)(Ba -> A)	the valid law is ((Ea)Ba -> A); as written the implication from right to left is false, so the big bracket stands one sign too late
+r24.1	open	$\overline{(a)} Aa \to (Ea)\overline{Aa}$ | $\overline{(a)} Aa \to (Ea)\overline{A}a$	60	bar over (a), a cancelled sign, Aa; on the right the bar starts over the stem of A and reaches over a; it could also be typed as bar over A alone, which means the same	the negated universal statement gives a counterexample
+r25.2	keep	genügt	95	ge-stroke and wave with g-end, as genügt in the gallery	reduction by contraposition
+r25.3	keep	abzuleiten	95	dot, zu-loop, rising stroke with final hook, as abzuleiten in the gallery; a cancelled word stands before it	what must be derived
+r25.4	keep	$\overline{(Ea)}\, \overline{A}a \to (a)A(a)$	95	bar over (Ea), a second, separate bar over A, then -> (a)A(a)	contrapositive of r24
+r25.8	keep	geht	85	raised n-like wave of geht, before so and a colon	the proof follows on the next page

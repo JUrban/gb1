@@ -1,0 +1,30 @@
+r00.7	keep	$P$	96	P above the line with insertion stroke.	P is the hereditary predicate.
+r00.13	keep	falls	93	f-stroke, l-hump, small ring: as gallery "falls".	Heredity is a conditional inside a conditional.
+r02.2	change	-	93	Between P and the auf-stroke there is only empty paper; the nearest stroke is the foot of "auf ein".	"falls P auf ein ding a zutrifft"; the token has to go.
+r02.8	keep	$F(a,b)$	96	F(a,b).	P(a) and F(a,b) imply P(b).
+r05.6	keep	$n$	95	n, two humps.	P(m), P hereditary, therefore P(n).
+r07.2	change	selbe	76	Small filled 6-form with a flat straight bar to the right; gallery "selbes" is 6-form plus flat bar, gallery "solche" has a second curl at the end, which is absent here.	"diese selbe beziehung kann auch so formuliert werden": the converse wording of the same relation.
+r07.9	keep	$n$	95	n before "gehört", m after "mit".	Same relation Phi(m,n).
+r08.4	keep	$\Phi(m,n)$	96	Greek capital Phi with cross bars, (m, n).	Phi(m,n): n lies in every class containing m and closed under F.
+r11.3	keep	$\Phi(0,n)$	96	Phi(0, n), a clear ring.	n finite iff Phi(0,n).
+r12.6	keep	$\Phi(0,n)$	96	Phi(0,n).	Hypothesis of the theorem.
+r12.7	keep	besteht	95	Tall b with loop and arch, as gallery "besteht" and r13.11.	"wenn Phi(0,n) besteht".
+r12.8	change	-	88	Only one w-n sign stands here, above the line, held by the insertion fork; it is the same sign that is counted as r11.5.	"wenn Phi(0,n) besteht, wenn also n eine endliche anzahl ist": one wenn too many.
+r11.5	keep	wenn	93	wenn above the line, with insertion fork before "also".	The one inserted wenn.
+r13.3	keep	$a$	94	a above the line with insertion stroke after "anzahl".	a := number of the m with Phi(m,n).
+r13.10	keep	$\Phi(m,n)$	95	Phi(m,n).	The segment 0..n.
+r13.17	keep	$F(n,a)$	95	F(n,a).	F(n,a) = "a folgt auf n", agrees with page 36 r19.
+r15.1	keep	$\Phi(m,n)$	95	Phi(m,n); below, "prädikat von m" is underlined.	n+1 := extension of "equinumerous with {m: Phi(m,n)}".
+r16.9	keep	$0, 1, \dots, n$	96	0, 1, dots, n.	n+1 things.
+r17.3	keep	$(n+1)$	96	(n+1), then -zähligen.	Same.
+r18.1	change	folgenden	82	f-l-g-e outline, the same form as gallery "folgenden"; no separate ending.	Every finite number has a successor; ending not written.
+r20.5	keep	$\Phi(m,n)$	95	Phi(m,n).	Definition of the ancestral.
+r20.7	change	derjenigen	93	e-loop and separate long rising l-stroke; "durch" would be one closed d-loop with an arched top; identical with page 34 r01.13.	Induction follows from the definition of Phi and from that of finite number.
+r21.7	keep	fast	84	f-stroke with a loop and long t-rise.	With finite := Phi(0,n) induction is almost a tautology.
+r23.1	keep	dass	95	e-form "das(s)", inserted in a box above r24.	First remark of the comparison.
+r23.8	keep	den	88	Small high wave, as "den" on page 38 r03.	Object of the verb r23.10.
+r23.9	keep	ausgangspunkt	93	s-n-g-o train followed by a long p-hook: the first part is that of the gallery "ausgangsformel", the second the hook of the gallery "punkt".	One-one correspondence is the common starting point of Dedekind and Frege.
+r23.10	change	liefert	87	Upright stroke with a hook at the top and a flat foot: as gallery "liefert"; "bildet" (gallery) is a v-form with e-loop, "gibt" an x-form with rise.	"... auch die umkehrbar eindeutige abbildung den ausgangspunkt liefert".
+r23.11	keep	ferner	90	f-stroke, two humps, r-hook, half covered by the box line.	Second remark of the comparison.
+r24.15	keep	$\Phi(m,n)$	92	Phi(m,n), comma blotted.	Definition of Phi compared with that of the chain.
+r25.7	keep	$m$	94	m under the line, in the box "eines dinges m".	The chain of m is {n: Phi(m,n)}.

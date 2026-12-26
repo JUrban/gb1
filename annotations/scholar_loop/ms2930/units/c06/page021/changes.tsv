@@ -1,0 +1,10 @@
+r01.1	doubt	Für das	95	A plain slanted stroke with no cross-bar, joined to an open e: the sign für plus the sign das. All four cuttings of jedes and all four of jede have the crossed t-like top, and jedes also a final loop; none of this is here. The same ligature with die instead of das stands in r16 of this page (für die).	"Every system of formulas with →, ¯ suffices" is false. "For the system of formulas with →, ¯ the following suffices as initial formulas:" is what the two braces S I and S II deliver, and r16 repeats the heading for → alone.
+r02.1	keep	$((A \to B) \to C) \to (\overline{A} \to C)$	98	Read sign by sign: two opening brackets, A → B, closing, → C, closing, long arrow, bracket, A with bar, → C, bracket. An inked-out sign with arrow stands before it.	First member of S I: whatever follows from A→B follows from A-bar.
+r04.1	keep	$(\overline{A} \to C) \to [(B \to C) \to ((A \to B) \to C)]$	98	Square brackets are his; bar over the first A only; round brackets as typed.	Third member of S I (proof by cases); needed exactly in this form.
+r07.1	keep	$A \to (\overline{A} \to B)$	98	Bar over the second A only; one pair of brackets.	Second axiom of Lukasiewicz's system.
+r08.1	keep	$(\overline{A} \to A) \to A$	98	Bar over the first A only.	Third axiom of Lukasiewicz's system.
+r10.10	keep	diesen	90	Long z-like stroke with the ending -en, like the three cuttings of diesen; underlined together with von.	"von diesen" = of the identical formulas in →, ¯: a finite basis among the infinitely many.
+r12.3	keep	nach	93	Small entry wave and tall loop, like nach; auch has a c-like double start, durch a loop at the foot.	"nach demselben Prinzip".
+r12.4	keep	demselben	90	The sign dem (as in the four cuttings) plus the ending -en, built like derselben on page 22, r18 (der + -en). The question mark can go.	The same principle as for finitely many formulas on page 20.
+r15.1	keep	$(\overline{A} \to \overline{B}) \to (B \to A)$	98	Two bars, over A and over B in the first bracket.	Converse contraposition, third axiom of S III.
+r19.1	keep	$((A \to B) \to A) \to A$	99	No bars, brackets as typed.	Peirce's formula; without it → is only positive.

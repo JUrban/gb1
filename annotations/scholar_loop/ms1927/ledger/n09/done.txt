@@ -1,0 +1,1 @@
+45 claims listed, 37 PASS, 2 FAIL, 6 not checkable, 5 repairs shown in the ink (all repeat changes of the first reader; 1 required by calculation)

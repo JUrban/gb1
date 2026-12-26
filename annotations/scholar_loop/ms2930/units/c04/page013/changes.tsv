@@ -1,0 +1,34 @@
+r03.9	doubt	Reziproken	93	initial r-stroke, then exactly the z-loop + long p-stroke that ends his "Prinzip" (gallery prinzip, 2 cuttings), then a k-hook and -en; nothing of "dual" (gallery dual/duale/dualität: small upright d with l) is in it; the only cuttings of "Rezidualen" are this same word	Euler: finitely many primes would make the sum of the RECIPROCALS of the whole numbers converge; "Rezidualen" gives no true and no known statement
+r05.4	doubt	Reziproken	93	same outline as r03.9, stroke for stroke	the refuted consequent has to be the same sentence as in r03
+r10.5	doubt	Reziproken	93	same outline as r03.9, with the i-dot set over the z-stroke	T must be the consequent of the first premise
+r11.7	keep	$\overline{\frS}$.	95	fraktur S with bar, full stop after it	contraposition: conclusion non-S
+r12.5	keep	$(A \seq B)\,\&\,\overline{B} \seq \overline{A}$	98	( A -> B ) & B-bar -> A-bar, bars over single letters only	modus tollens as identical formula; tautology (checked)
+r14.1	doubt	$(\overline{A} \lor B)\,\&\,\overline{B} \seq \overline{A}$	97	after the struck "A ->" there is a tall, clear opening bracket before A-bar; the transcription has only the closing one	without it the formula is not well formed
+r15.1	keep	$\overline{A}\,\&\,\overline{B} \seq \overline{A}$	98	A-bar & B-bar -> A-bar	the disjunct B & B-bar has been dropped as always false
+r19.6	doubt	spitzwinklig	95	same outline as in r16.5 and r21.4	only a typing slip of the transcription (spitzwinkilig)
+r19.7+	doubt	stumpfwinklig oder	96	between the two "oder" stands the outline of r17.5 (stumpfwinklig), and "oder" is written twice; the row has one word pair more than the transcription	the disjunction must have the three cases of r16-r18; with two cases the inference to r20 would not use r17 (note of the row already says that the pair is missing)
+r20.4	doubt	seine	94	small s-loop with a long flat rising stroke and a hook: like both cuttings of "seine", unlike "die" (upright small loop, as in r16.10 and r24.2)	the premise r19 speaks of "das Dreieck", so "seine Höhen" fits; "die" is not impossible, the ink decides
+r21.1	keep	$\mathfrak{S}_1$: $\Delta$	97	fraktur S, index 1, colon, drawn triangle; no bracket (covers tokens 1 and 2)	abbreviation of the first case; the doubt mark can go
+r21.3	keep	ist	97	same as the three cuttings	copula
+r21.4	keep	spitzwinklig	96	same outline as r16.5	first case
+r21.5	keep	$\mathfrak{S}_1 \to \mathfrak{T}$	98	S, index 1, arrow, T	first premise symbolically
+r22.1	keep	$\mathfrak{S}_2$: $\Delta$	97	S, index 2, colon, triangle (tokens 1 and 2)	second case; the doubt mark can go
+r22.3	keep	ist	97	same as the cuttings	copula
+r22.4	keep	stumpfwinklig	96	same outline as r17.5	second case
+r22.5	keep	$\mathfrak{S}_2 \to \mathfrak{T}$	98	S, index 2, arrow, T	second premise
+r23.1	keep	$\mathfrak{S}_3$: $\Delta$	96	S, index 3 (small open hook), colon, triangle (tokens 1 and 2)	third case; the doubt mark can go
+r23.3	keep	ist	97	same as the cuttings	copula
+r23.4	keep	rechtwinklig	96	same outline as r18.5: r-stroke, high ch-t stroke, -winklig	third case; the question mark can go
+r23.5	keep	$\mathfrak{S}_3 \to \mathfrak{T}$	97	S, index 3, arrow, T	third premise
+r24.1	change	$\mathfrak{T}$:	97	fraktur T and ONE colon; the typed token has two	abbreviation of the common consequent
+r24.2	keep	die	97	same as the cuttings	article
+r24.3	keep	Höhen	96	same outline as r16.11 and r20.5	subject of T
+r24.4	keep	des	96	raised small hook like the three cuttings	genitive
+r24.5	keep	Dreiecks	92	the Dreieck outline of r16.3 closed with a thick point = s	genitive after "des"; the question mark can go
+r24.6	keep	$\Delta$	97	drawn triangle	name of the triangle
+r24.7	keep	schneiden	96	same as r16.8	verb
+r24.8	keep	sich	97	same as the cuttings	verb
+r24.9	keep	in	95	joined with the next word, as in r16 and r20	in einem Punkt
+r24.10	keep	einem	96	same as the cuttings	in einem Punkt
+r24.11	keep	Punkt	96	long p-curve as in r16.14, r20.8	in einem Punkt
+r24.12	keep	$\frac{\mathfrak{S}_1 \vee \mathfrak{S}_2 \vee \mathfrak{S}_3}{\mathfrak{T}}$	97	S1 v S2 v S3, a long rule, T under it	last premise and conclusion; the rule closes the whole column S1->T, S2->T, S3->T, S1vS2vS3

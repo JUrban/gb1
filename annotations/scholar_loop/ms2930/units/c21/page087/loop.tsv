@@ -1,0 +1,8 @@
+1	r23.1	argument→ink	"erfüllbar" of a formula with a fixed relation: erfüllbar or erfüllt?	no -bar	doubt
+1	r16.8	argument→ink	Wäre ... so konnte?	umlaut not shown	doubt
+1	r24.2	argument→ink	bracket of r23 not closed	closed on the paper	doubt
+1	r10.3	argument→ink	soll or muss?	soll	keep
+1	r09.1	argument→ink	which transitivity instance gives A_{r+1,r}?	the one written	keep
+1	r14.2	ink→argument	finden, folgern, schließen?	f + ind	keep
+2	r05.1	argument→ink	does the induction need more than r03? yes: A_{r-1,r}, A_{r-2,r-1} true	stands on r05 for the earlier steps, not repeated	keep
+2	r25.0+	ink→argument	struck outline before "Es würde"	unreadable	open

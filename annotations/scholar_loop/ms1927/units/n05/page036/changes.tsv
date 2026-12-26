@@ -1,0 +1,23 @@
+r01.9	keep	$B$	97	Latin capital B with underline-like foot.	Extension of "equinumerous with B".
+r04.9	keep	zu	80	zu-stroke with a low arch and a dot, one outline; gallery "hinzusehen" has zu + arch in the same way.	"wichtig für uns ist nur, zu sehen, wie ...".
+r04.10	keep	sehen	78	See r04.9; "zeigen" (gallery) begins with a different, larger z.	Same.
+r06.6	keep	nullzähligkeit	90	The ring before it is the short sign for "was" (as page 35 r05.1); then n-ll-z-g-t.	0-numbered, 1-numbered, (n+1)-numbered have to be explained.
+r07.3	keep	allgemein	88	Low hook, short stroke, 2-like hook, wave: the same outline as "allgemeinen" on page 38 r16.8.	General case after 0 and 1.
+r07.4	keep	$(n+1)$	97	(n+1) followed by a hyphen; a cancelled word before it.	The recursion step.
+r13.3	keep	$P$	97	Latin P above the line with insertion stroke.	P is the predicate in "1-numbered".
+r14.3	keep	$y$	96	x-like sign heavily cancelled, y written above.	P(y) iff y = x; the correction shows the writer kept x and y apart.
+r15.4	keep	$Q$	95	Latin Q.	number of Q follows number of P.
+r15.11	keep	$P$	96	Latin P.	Same.
+r16.9	keep	$Q$	95	Q.	Exists x: Q(x) and for all y (P(y) iff y not= x and Q(y)).
+r16.12	keep	$P$	95	P, after a cancelled sign.	Same.
+r17.4	keep	$y$	96	A cancelled sign, then y.	y different from x.
+r17.11	keep	$Q$	95	Q.	P is Q without x.
+r18.3	keep	nun	85	Three-part zigzag ending in a small stroke to the right (nun); r04.8 and r19.3 end in a thick down-stroke (nur).	"hiermit ist nun noch nicht gezeigt": either would do, the ink has nun.
+r19.6	keep	$F(m,n)$	97	F(m,n) with latin F, m three-humped, n two-humped.	F(m,n): n follows m.
+r19.8	keep	$n$	96	n (two humps); before "folgt" a cancelled sign.	"n folgt auf m", agrees with F(n,a) on page 37 r13.
+r20.4	keep	$m,n$	95	m, comma, n; the raised "sind" follows; a longer cancelled beginning stands before it.	m is the number of P, n that of Q.
+r21.8	keep	eben	72	Short stroke with a cross stroke at half height and a small foot; no gallery form.	"die eben angegebene beziehung" is the one of r16-r17.
+r22.3	keep	nun	88	Ends to the right on the line, not in a thick down-stroke.	Next definition: the ancestral.
+r23.2	keep	relation	85	r-l-t outline with high stroke and arch, quite unlike "beziehung" r21.10.	"die relation definieren: m gehört ..."
+r24.2	keep	$m$	96	m with three humps; after "mit" an n with two; the cancelled first version in r22 had n and m the other way round with "beginnenden".	m precedes or equals n; the converse wording is given on page 37 r07.
+r24.6	keep	$n$	96	n.	Same.

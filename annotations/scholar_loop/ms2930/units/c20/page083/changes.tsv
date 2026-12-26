@@ -1,0 +1,22 @@
+r02.2	keep	$A_1, B_2, B_{12}$	80	between the 1 and the 2 of the last index a faint speck, perhaps a comma: B_{1,2}	abbreviates A(1), B(2), B(1,2); in r09 the indices have no comma
+r04.2	doubt	-	80	heavily blotted outline with a cross stroke running into it: cancelled; the long loop below fits diese or dieser	bei jeder solchen Ersetzung stands in the insertion r05, which replaces it
+r05.1	doubt	jede solche	92	two outlines: the first is exactly the cuttings of jede, the second those of solche	jeder solchen Ersetzung: every choice of 1 or 2 for the free variables, p. 82 r22; endings not written
+r04.13	doubt	-	85	after identisch only two small signs: in (on the line) and one raised sign before Variablen	identisch in den Variablen
+r04.14	keep	den	75	raised sign, in shape rather like the cuttings of dem	plural Variablen needs den
+r06.1	doubt	$A,B,A_1,B_1,B_2$	96	the fourth letter is B with index 1, same letter as the fifth	the propositional variables are A, B and the indexed ones, one series for each letter
+r07.2+	doubt	$(Ex)(y)A(x,y) \seq (y)(Ex)A(x,y)$	97	after the colon a cancelled (x), then this formula, clear to the right edge	the example whose two-valued form is r08 and r09
+r08.1	keep	$((y)A(1,y) \vee (y)A(2,y)) \to ((Ex)A(x,1) \& (Ex)A(x,2))$	95	double brackets on both sides; the last bracket is cut by the edge	outer signs of the formula replaced: (Ex) by v, (y) by &
+r09.1	keep	$(A_{11} \& A_{12}) \vee (A_{21} \& A_{22}) \to (A_{11} \vee A_{21}) \& (A_{12} \vee A_{22})$	94	indices read one by one; the last index and bracket touch the edge	inner signs replaced
+r10.1	keep	dieses	95	same as the cuttings of dieses (closed loop)	
+r10.2	keep	ist	93	raised, same	
+r10.3	keep	in	88	joined with der	in der Tat
+r10.4	keep	der	88	joined with in	
+r10.5	keep	Tat	95	same	
+r10.6	keep	eine	94	same	
+r10.7	keep	identische	96	same	computed: r09 is a tautology
+r10.8	keep	Formel	96	same	
+r11.1	keep	$\overline{(x)}A(x) \sim (Ex)\overline{A(x)}$	97	left bar over (x) only, right bar over A(x)	his way of writing the negated universal sign, as on p. 75
+r12.1	keep	$\overline{A_1 \& A_2} \sim \overline{A_1} \vee \overline{A_2}$	97	one long bar on the left, two short ones on the right	two-valued form of r11
+r13.1	keep	$(x)(A \vee B(x)) \sim A \vee (x)B(x)$	97	sign by sign	p. 73
+r14.1	keep	$(A \vee B_1) \& (A \vee B_2) \sim A \vee (B_1 \& B_2)$	97	sign by sign	two-valued form of r13: a distributive law
+r14.2	keep	usw	96	same as the cuttings of usw, with full stop	

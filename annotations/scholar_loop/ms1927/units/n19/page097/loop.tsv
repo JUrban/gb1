@@ -1,0 +1,8 @@
+1	r03.1	argument→ink	Is the bound ≤ b and is the bar only on the last A?	yes	keep
+1	r13.2	argument→ink	Name for existence and uniqueness must be Sol	German S with hook	change
+1	r09.1	ink→argument	One outline or two before durch?	a high loop and the outline of beweis	keep
+1	r10.6	argument→ink	Brackets round the second member?	not written	keep
+1	r18.1	argument→ink	Index A left, B right?	yes	keep
+2	r09.2	argument→ink	Is it der beweis or zu beweisen?	the gallery cutting of beweisen has the same high loop in front	keep
+2	r19.1	ink→argument	Index on a separate row	belongs to 𝔎	keep
+2	r22.7	ink→argument	Long struck piece before the last two words	begins with a relative clause about ε(A); given up	keep

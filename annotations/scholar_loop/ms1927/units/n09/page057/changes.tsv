@@ -1,0 +1,17 @@
+r00.7	keep	zu	78	Slip? Plain long stroke with loop, not struck; the word after it is blotted out, a further sign too.	Not needed by the sentence; left over from the cancelled phrase.
+r01.1	keep	1,	95	Figure one and comma.	First numeral.
+r01.2	keep	11	95	Two ones, nothing after them.	Second numeral.
+r03.2	keep	$a+b$	96	a, plus, b.	Term defined.
+r03.4	keep	das	92	Written above a cancelled article.	Article of the new noun.
+r03.5	change	zeichen,	90	Above the cancelled words one descending stroke with a small loop and hook, the gallery form of zeichen; zahlzeichen in r00, r05 and r06 has two descending strokes.	That a+b is a numeral is stated only in r06, so the definition says sign.
+r06.7	keep	ein zahlzeichen	95	Here two descending strokes: the full word.	The result to be recognised.
+r09.1	keep	$a \cdot b$	95	a, point, b.	Term defined.
+r09.4	change	zeichen,	93	The full word for numeral is struck through and the short outline for zeichen is written below it, set off by a bracket.	That it is a numeral follows only in r11.
+r11.8	keep	zahlzeichen	95	Two descending strokes.	The consequence.
+r12.9	keep	$a+(b+c) = (a+b)+c$	95	All signs present; the last c is cramped at the edge.	Associative law.
+r13.2	keep	heisst,	90	das and the open hook, the same abbreviation as on page 54.	Explains the formula.
+r13.11	keep	dasselbe	82	Loop like das with a two-part tail, like one gallery example; dann would be close.	Equality of two numerals; followed by wie.
+r15.2	keep	$a(b+c) = a \cdot b + a \cdot c$	96	As typed; no point after the first a.	Distributive law on the right factor.
+r16.5	keep	immer	90	Small crossed double loop, as in the gallery.	Formulas are always only communications.
+r17.1	keep	$a \cdot (b \cdot c) = (a \cdot b) \cdot c$	96	As typed, all points visible.	Associative law of multiplication.
+r19.10	keep	welche	90	Plain sign; a struck phrase follows, part of it reaching below the line.	Continues with the first row of page 58.

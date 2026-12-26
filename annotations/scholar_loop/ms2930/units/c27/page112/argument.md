@@ -1,0 +1,18 @@
+# Page 112: remaining axioms, simplifications, foundation, ordinals
+
+* **S1** (r01, r04, r05) After the definition of = "it is then only necessary to demand" a = b & a ε c → b ε c and a = b & a η c → b η c. Holds: replacement on the *right* of ε is contained in the definition; replacement on the left is a real axiom, for ε and for η.
+* **S2** (r02-03, struck) a = b → (x)(a ε x → b ε x): the first of these with a bound variable. Equivalent to r04.
+* **S3** The equivalence a = b ~ (x)(a ε x ~ b ε x) of p. 108 is now provable for A-things (*reconstruction*): → by r04 and symmetry; ← put x = (a): a ε (a), so b ε (a), so b = a.
+* **S4** (r06-07) 3a) For "eigentliche Mengen" (the Γ-things, as against the Mengen-Dinge) the union is obtained from intersection and remainder. Holds, *reconstruction:* with V from p. 110 S5, m ∪ n = V − ((V − m) ∩ (V − n)).
+* **S5** (r08) 3b) The existence of the Nachbereich need not be demanded. Holds: domain of the converse.
+* **S6** (r09-10) 3c) In place of 7) and 8) one needs only: from a class of ((x,y),z) the class of the (x,(y,z)). Holds; the text only claims it. *Reconstruction.* Write α for this operation, ˘ for converse.
+  1. Rotation ρ: α, then ˘, turns ((x,y),z) into ((y,z),x). Applied twice it gives ((z,x),y).
+  2. (y,z) of 7): domain of ρ(R).
+  3. (x,z) of 7): domain of ρρ(R) is the class of (z,x); converse.
+  4. {((x,y),z) : (y,z) ∈ m} = ρρ applied to m × V, whose elements are ((y,z),x): one ρ gives ((z,x),y), the next ((x,y),z). Intersect with R: second part of 8).
+  5. {((x,y),z) : (x,z) ∈ m}: elements ((z,x),y) of m˘ × V; one ρ gives ((x,y),z). Intersect with R: first part of 8).
+  Used: 2), 3), 5), 6) and α. The reverse re-bracketing (x,(y,z)) → ((x,y),z) is ˘ followed by ρρ, so the direction chosen is immaterial.
+* **S7** (r12-13) Possible addition, von Neumann's axiom: every non-empty set a has an element that contains no element of a as element. Foundation: a ≠ 0 → (Ex)(x ε a & x ∩ a = 0). Holds.
+* **S8** (r15-17) Definition of ordinals: a is an ordinal if for all b: b ε a if and only if b is a vollzählige (transitive) proper subset of a. (r17-18) Transitive: with every element c the set also has the elements of c "zu Elementen". With the transcribed "zu enthalten hat" the clause was a **conflict** (ungrammatical, unlike the ink); with "zu Elementen hat" it holds.
+* **S9** The definition is right without foundation (*reconstruction*). Ordinals in the usual sense: transitive sets, well-ordered by ε. Such an a satisfies it: its elements are transitive proper subsets, and a transitive proper subset b is the least element of a − b. Conversely let a satisfy it. Its elements are subsets, so a is transitive. Let W be the set of elements of a that are ordinals in the usual sense; W is a transitive set of ordinals, so an ordinal. Were W ≠ a, W would be a transitive proper subset of a, so W ε a, so W ε W, impossible for an ordinal. So a = W. "echte" is needed: otherwise a ε a for the transitive set a.
+* **S10** (r19-20) With foundation a shorter definition suffices: a set is an ordinal if it itself, and likewise each of its elements, is transitive. Holds, *reconstruction:* only comparability is missing. Suppose some element of a is comparable (by ε or =) not with all elements of a; take x ε-minimal of this kind, then y ε-minimal among those incomparable with x. If u ε x, then u is comparable with y; u = y or y ε u would give y ε x; so u ε y. If u ε y, then u is comparable with x; u = x or x ε u would give x ε y; so u ε x. So x = y, contradiction. With foundation ε then well-orders a. Conversely clear from S9.

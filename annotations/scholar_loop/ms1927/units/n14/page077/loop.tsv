@@ -1,0 +1,9 @@
+1	r10.1	argument→ink	Instance of A->(B->A) with B a tautology?	as typed	keep
+1	r12.1	argument→ink	Conclusion of the detachment under the rule	as typed	keep
+1	r14.1	argument→ink	Is the tautology written under or before the conditional?	da-loop, long rise, hook; the bend of unter is missing, as in the one gallery specimen of darunter	open
+2	r14.1	ink→argument	Compare vor and unter	vor has the same hook without a preceding bend	open
+1	r16.8	argument→ink	Plural needed	n not written	keep
+1	r16.7	ink→argument	Sign looks like wenn	the gallery has the same sign for welche	keep
+1	r20.7	argument→ink	Result of exportation	as typed	keep
+1	r24.1	ink→argument	Order of the two columns	rule under r25 leads by a line to the right column: premisses left, conclusions right	keep
+2	r24.2	argument→ink	Generalised variable must be b	(b) B b, clear	keep

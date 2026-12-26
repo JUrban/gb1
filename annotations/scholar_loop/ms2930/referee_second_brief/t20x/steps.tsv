@@ -1,0 +1,16 @@
+Item (statement)	yes	page 118, r15-r18	yes: the page's claim, for arbitrary formulas; the page asserts it as a replacement ("statt ... haben wir jetzt") and gives no proof
+The calculus	yes	pages 064 and 114	yes, but the list leaves out renaming of bound variables, which case 8 then treats as a rule
+Lemma, case 1	yes	basic formula, identical formula G -> (P -> G), detachment	yes
+Lemma, case 2	yes	P -> P is identical	yes
+Lemma, case 3	yes	the two earlier lines and an identical formula	yes
+Lemma, case 4	yes	P has no free variable (P closed)	yes
+Lemma, case 5	yes	importation; variable not in U (condition of the given step) and not in P (P closed)	yes
+Lemma, case 6	yes	"by the condition on the given step"	no: that condition gives only that the variable is not in U; that it is not in P needs the hypothesis that P is closed, which the lemma has but the step does not name
+Lemma, case 7	yes	importation or exchange, then the converse rule, which has no condition	yes
+Lemma, case 8	yes	renaming acts on a part of a formula; clashes removed in P beforehand	yes (P is renamed back at the end by the same rule)
+Theorem, =>: cl A gives A	yes	(x)A(x) -> A(a); converse rule with a derivable antecedent, detached	yes
+Theorem, =>: hence B, by binding cl B	yes	the given derivation of B from A; binding	yes (binding without antecedent is page 067, by the same device of a derivable antecedent)
+Theorem, =>: cl A -> cl B, and back, the equivalence	yes	the lemma, cl A and cl B closed	yes
+Theorem, <=	yes	binding, detachment of cl B, dropping	yes
+A limit of the claim "entbehren"	yes	Goedel's theorem; consistency of arithmetic provable on the second stage	yes, on cited known theorems and if arithmetic is consistent; not used in the proof
+Reading r17.1	not decided	the shape of the ink	yes: the proof does not depend on the letter

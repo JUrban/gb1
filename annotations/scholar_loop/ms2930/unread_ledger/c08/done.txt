@@ -1,0 +1,2 @@
+claims listed 45, PASS 38, FAIL 6, not checkable 1, repairs shown in the ink 9 (5 unread formulas, 2 transcribed formulas, 2 headings already on record)
+unread formulas 5 (4 marked ¤, 1 marked ⟨…⟩), read 5, left unread 0

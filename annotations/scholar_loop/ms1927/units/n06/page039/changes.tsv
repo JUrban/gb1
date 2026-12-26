@@ -1,0 +1,22 @@
+r01.2	change	dies	70	Bare d-s sign without the tail of diesen and without the loop of dieses.	No noun fits "diese"; "dies" refers to the contradiction just announced; ending not written.
+r02.7	open	hierbei | dabei | selbst | hier	35	Overwritten word: angular start and long flat rising stroke, under or over it a small loop with a steep stroke.	The sentence needs no word here; an adverb meaning "in doing this" fits best.
+r03.3	keep	vergrösserung	92	v-r, high arch as in grössere, stroke for -ung.	The process that raises the number.
+r03.11	keep	vorherigen	85	v-r with long upstroke, h-r, g-n.	Frege's successor counts the preceding numbers.
+r05.4	keep	kantor	88	Shorthand k-n-t with raised -or, as on page 40 r14.	The power set theorem.
+r06.4	change	-	85	Only one dash stands between a and zähligen, not two.	One hyphen: a-zählig; the second dash token is to go.
+r15.7+	change	„	75	Small low tick before the next word.	Pairs with the closing mark after Anzahl.
+r16.3	keep	$\mathfrak{A}$	95	German A written above the line.	A is the greater set.
+r16.5	keep	grösserzählig	88	Arch of grösser over a corrected place, then zählig.	The notion being defined.
+r16.9	keep	$\mathfrak{B}$	95	German B above the line.	B is the smaller set.
+r18.1	keep	$\mathfrak{B}$	95	German B as in the notation sheet.	B is embedded in A.
+r18.5	keep	$\mathfrak{A}$	95	German A after von.	B is embedded in A.
+r18.9	keep	$\mathfrak{A}$	95	German A after nicht.	A is not embedded in B.
+r18.13	keep	$\mathfrak{B}$	95	German B, followed by a struck-out word.	A is not embedded in B.
+r18.14+	open	ist | -	65	A raised trace at the very edge of the photograph, cut off.	The conditional clause needs its verb.
+r19.10	keep	überhaupt	92	The f-like sign closed by an arc; same sign as page 42 r04.9.	Every number whatever, not only the finite ones.
+r19.19	keep	gibt	93	Same sign as in page 40 r01.	There is a greater one.
+r21.7	keep	repräsentierende	90	Ends in a raised -nde sign.	A set representing the number.
+r21.15	keep	$V$	97	Latin capital V with serifs.	Name of the union.
+r22.6	keep	gehört,	93	g-stroke, long flat arch, comma.	Membership condition for V.
+r22.12	keep	jener	82	High j-stroke with r-hook.	One of those representing sets.
+r23.12	keep	$v$	94	Small v with a hook over a deletion.	Number of V.

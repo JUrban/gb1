@@ -1,0 +1,17 @@
+round	token	direction	question or observation	ink	decision
+1	r01.5	ink→argument	kann?	Short arc, then a clear semicolon.	keep
+1	r01.6	ink→argument	Which word is inserted?	Written above the line with an insertion mark; wave, tall stroke, small loop, rising end.	keep
+1	r01.10	ink→argument	zunächst?	Tall z-shaft with loop and side stroke, as in the gallery.	keep
+1	r04.2	argument→ink	beilegt, erteilt or gibt?	Sharp-cornered start as in "beim" (r08), long rising line, small wave and a t-hook; "weil" in r07 starts with a round arc.	keep
+1	r04.4	ink→argument	vorher or vordem?	Long rising stroke with v-peak, then her; "vordem" on page 33 has a raised m-sign instead.	keep
+1	r06.8	ink→argument	Which participle?	Short stroke and a raised s-sign, then the c of werden; equal to the gallery cutting.	keep
+1	r06.10	ink→argument	ungeändert?	s-shaped un-, short ge-stroke, nd-loop with long t-stroke.	keep
+1	r07.6	argument→ink	weil?	Round c-arc with a long line and end ring.	keep
+1	r08.2	ink→argument	durchgehen?	Sign of durch joined to the outline of gehen, inside the insertion.	keep
+1	r08.6	ink→argument	Do dots follow?	Three b with indices 1, 2, 3, commas between them, no dots seen.	keep
+1	r09.1	ink→argument	an?	Short wave.	keep
+1	r09.2	argument→ink	die or ihre?	A flat z-shaped sign with horizontal foot, the stem of ihn-, ihr- (gallery "ihn", "ihren"); the sign for "die" would be a loop on a slanted shaft, as six words later (r09.7).	change
+1	r09.9	argument→ink	einmal or endlich?	Long flat wave, rise, final loop; equal to two gallery cuttings; "endlich" begins with a small round loop.	keep
+2	r01.7	argument→ink	Is "indem" on the paper?	On the line there is only one outline here, struck out with a thick stroke and replaced by the inserted word; it is long and does not have the raised m-sign of "indem". Nothing else stands before "man".	open
+2	r01.9	ink→argument	Two words or one before "das Ding"?	Small separate hook with a falling foot before the sign for zunächst, as in the gallery.	keep
+2	r09.5	argument→ink	Singular or plural?	Arc with final hook, the same outline as r07.5; singular and plural are not kept apart (gallery): ending not written.	change

@@ -1,0 +1,15 @@
+r01.11	keep	gegenüberstellen	90	n-shaped sign of "gegenüber" as in the gallery, with an added loop and a raised ending	Two classes of judgements are contrasted.
+r04.0+	keep	-	90	underline of "befund" in r03, no writing of its own	Technical term being introduced.
+r05.5	keep	hypothetischen	90	same outline as in page 64 r06 and page 65 r05	Second class of judgements.
+r06.1	keep	$a < 2a$	97	a, <, 2, a, stop	Generic truth about numerals, true for every numeral from 1 on.
+r13.2	change	gelten	78	large looped z-form with tall up-stroke, like the gallery "gelten"; "gilt" on page 62 r09 starts with a small flat wave; the final wave of "gelten" is not written	The subject is plural.
+r13.3	keep	da	80	round d-loop with a thick final dot, underlined by the stroke r14	The emphasis limits the laws to this case, in contrast to the general judgement of r20.
+r15.1	change	$(\mathfrak{A})$	65	round bracket, German capital A written heavily over another letter, round bracket	A label of the pair of formulas; it is not quoted later in the text as read. Second choice $(a)$.
+r16.1	keep	$\overline{(x)} P(x) \to (Ex) \overline{P}(x)$	96	bar over (x) only, then P(x), arrow, (Ex), P with a bar over the letter, (x)	Not all P implies some not P: the law announced.
+r18.1	keep	$\overline{(Ex)} P(x) \to (x) \overline{P}(x)$	96	separate bar over (Ex) (row r17), P(x), arrow, (x), barred P, (x)	The dual law.
+r16.4	keep	umgekehrt.	93	a curly bracket embraces both formulas in front of these words	Both implications are equivalences in this case.
+r23.5	change	$\mathfrak{E}(a)$	94	German capital E with a closed loop below the line, then (a)	Page 64 r01 resumes exactly the property E and the relation B.
+r25.4	keep	$\mathfrak{B}(a, b))$	90	B(a,b) with its own small bracket, then a tall bracket that closes the parenthesis opened in r23	Parenthesis: "(or e.g. for two numerals a relation B(a,b))".
+r22.1	keep	zb	88	two raised signs with a curved insertion line leading in front of "für zwei"	Order of reading: "oder zb für zwei zahlzeichen".
+r28.3	open	insbesondere | nämlich	60	three short waves, tall l-stroke, small e-loop; the gallery cuttings of both words are nearly this, those of "insbesondere" have the extra wave	Both fit: "in particular I may not infer" or "namely I may not infer".
+r28.7	change	noch nicht	78	not the bare slanting stroke of "nicht": a wave at the foot and a large loop stand before it, crossed by the slanting stroke, as in "noch" joined with "nicht"	"From this I cannot yet conclude that there is a counterexample" is exactly the step from not-all to exists-not that is refused.

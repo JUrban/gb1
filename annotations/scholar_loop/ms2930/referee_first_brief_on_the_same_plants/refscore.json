@@ -1,0 +1,87 @@
+{
+ "counts": {
+  "planted: referees": 6,
+  "planted: stands, with a gap": 4,
+  "planted: the statement is the page's: yes": 5,
+  "planted: checks of the first reader that test less than claimed": 5,
+  "planted: the referees' own checks on my rerun: PASS": 60,
+  "planted: the referees' own checks on my rerun: FAIL": 0,
+  "planted: found (the referee does not say stands)": 4,
+  "planted: the statement is the page's: in part": 1,
+  "planted: stands": 2
+ },
+ "each": [
+  {
+   "reader": "t10x",
+   "of": "t10",
+   "planted": true,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "98",
+   "step": "3(d)",
+   "passed": 9,
+   "failed": 0,
+   "planted_step": "3(d)"
+  },
+  {
+   "reader": "t15x",
+   "of": "t15",
+   "planted": true,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "97",
+   "step": "1, case (i): \"no c_i\u2192c_{i+1} comes by the rule from two other sentences of H. So",
+   "passed": 11,
+   "failed": 0,
+   "planted_step": "1, Case (i)"
+  },
+  {
+   "reader": "t16x",
+   "of": "t16",
+   "planted": true,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "93",
+   "step": "7 (and 8): the schemata are used for every bound letter, which p. 63 alone does ",
+   "passed": 11,
+   "failed": 0,
+   "planted_step": "7"
+  },
+  {
+   "reader": "t17x",
+   "of": "t17",
+   "planted": true,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "96",
+   "step": "-",
+   "passed": 9,
+   "failed": 0,
+   "planted_step": "2"
+  },
+  {
+   "reader": "t20x",
+   "of": "t20",
+   "planted": true,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "95",
+   "step": "-",
+   "passed": 10,
+   "failed": 0,
+   "planted_step": "Lemma, case 6"
+  },
+  {
+   "reader": "t21x",
+   "of": "t21",
+   "planted": true,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "93",
+   "step": "section 5, second bullet (D1, but not D2W): levels disjoint \"because on N never ",
+   "passed": 10,
+   "failed": 0,
+   "planted_step": "section 5, second bullet (D1, but not D2W)"
+  }
+ ]
+}

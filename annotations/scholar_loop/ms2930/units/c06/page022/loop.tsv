@@ -1,0 +1,12 @@
+1	r02.1	ink→argument	C or A?	C struck, A above	keep
+1	r03.1	ink→argument	Read signs	as typed	keep
+1	r04.1	ink→argument	Read signs	as typed	keep
+1	r06.1	ink→argument	Read signs	(A→B) then (A→C)	keep
+1	r05.1	argument→ink	Fourth line of the array is an instance of the first	ink has (B→C)→((A→B)→(A→C))	doubt
+1	r12.1	argument→ink	(A→B)→((B→A)→(A∼C)) is no tautology	last letter is B	doubt
+1	r14.3	argument→ink	"or also"	oder	doubt
+2	r14.4	ink→argument	also or auch?	auch	doubt
+2	r18.7+	argument→ink	von übrigen: article missing	raised wave = den	doubt
+2	r16.1	argument→ink	folgen, fragen	Frage + longer ending	doubt
+2	r20.8	argument→ink	Is the stroke between auch and nur nicht?	insertion stroke; nothing in the argument allows nicht	keep
+3	r14.5	argument→ink	Which form of V 2 makes "die zweite Formel in I" dependent? Is a bar misread?	both formulas stand as typed; dependence holds only with the first form (argument S7)	keep

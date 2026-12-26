@@ -1,0 +1,27 @@
+r01.1	keep	$f(0) = \mathfrak{a} \to \mathfrak{g}_{f,n}(0) = \mathfrak{a}$	95	First German a more like u, second clear; underlined.	From g(0)=f(0).
+r03.1	keep	$a < n \to a' < n'$	97	All clear; < without tail.	Gives a prime != n prime.
+r04.1	keep	$\to \mathfrak{g}_{f,n}(a') = f(a') \& \mathfrak{g}_{f,n}(a) = f(a)$	95	Prime on the first two arguments, none on the last two.	Below n prime g agrees with f.
+r05.1	keep	$a < n \to (f(a') = \mathfrak{b}(f(a), a) \to \mathfrak{g}_{f,n}(a') = \mathfrak{b}(\mathfrak{g}_{f,n}(a), a))$	95	All signs seen.	Replacement of f by g in the recursion equation.
+r06.1	keep	$(a < n \to f a' = \mathfrak{b}(f(a), a)) \to (a < n \to \mathfrak{g}_{f,n}(a') = \mathfrak{b} \mathfrak{g}_{f,n}(a), a)$	92	The bracket after the second b is not written; the last bracket closes the large one.	Distribution of the premise a<n.
+r07.1	keep	$\to (a < n' \to \mathfrak{g}_{f,n}(a') = \mathfrak{b} \mathfrak{g}_{f,n}(a), a)$	93	n with a prime here, against n in r06; bracket again omitted.	Adds the case a=n, r27 of page 101.
+r09.2	keep	$a < n' \to a < n \vee a = n$	95	n overwritten at both places, disjunction clear.	Justifies the step to n prime.
+r10.3	keep	$(a)$	96	Clear.	Generalisation on both sides.
+r11.1	keep	$\mathfrak{A} f, n \to \mathfrak{A} \mathfrak{g}_{f,n}, n'$	96	Prime on the last n.	Induction step for the matrix.
+r12.1	keep	$(Ef) \mathfrak{A} f, n \to \mathfrak{A} \mathfrak{g}_{f,n}, n'$	90	slip? (Ef) stands plainly on the left and g with index f, n on the right; the row is underlined.	f would be bound on the left and free on the right; the rule for (Ef) allows this only after the right side has become (Ef)A f,n prime.
+r14.1	keep	$\mathfrak{A} g, n' \to (Ef) \mathfrak{A} f, n'$	95	Latin g; a blot before f.	Choice formula with free function variable g.
+r14.6	keep	$g(a)$	95	Latin g.	The variable replaced.
+r14.8	keep	$\mathfrak{g}_{f,n}(a)$	94	German g with index.	The expression put in for it.
+r15.3	keep	$\mathfrak{A} \mathfrak{g}_{f,n}, n' \to (Ef) \mathfrak{A} f, n'$	94	The stroke above the index is the comma of the main line.	Result of the substitution.
+r16.1	keep	$(Ef) \mathfrak{A} f, n \to (Ef) \mathfrak{A} f, n'$	96	Clear.	Induction step.
+r16.6	keep	$(Ef) \mathfrak{A} f, 0$	96	Zero with tail.	Base of page 101.
+r17.5	keep	induktionsschema	94	induktions + schema, underlined.	Induction on n.
+r17.9	keep	variabler	88	variabl with final r-foot.	mit freier Variabler n.
+r18.7	keep	$a'$	96	Prime clear; the phrase is underlined.	slip? of the argument, not of the pen: a is bound in A f,n, so a prime may not be put for n there.
+r18.13	keep	$a < a'$	96	Clear.	Follows the substitution of r18.7.
+r18.16	keep	stets	85	st-loop with s, joined to the next word.	stets erfuellt.
+r18.17	keep	erfüllt	88	er-f-ue-l-t, joined to stets.	a<a prime is always true.
+r20.1	keep	überflüssig	78	Crossed beginning (ueber) and long rising end; overwritten.	The premise is dropped.
+r20.6	keep	gewünschte	80	Prefix stroke ge, w with cross stroke, sch-loop, t with final e.	The formula of page 101 r12.
+r21.1	keep	$(Ef)\{f(0) = \mathfrak{a} \& (a)(f(a') = \mathfrak{b}(f(a), a))\}$	96	Clear.	The goal of page 101.
+r21.3	keep	$(Ef) \mathfrak{B} f$	94	German B with upper loop.	Abbreviation used in r22.
+r22.8	keep	$\varepsilon_f \mathfrak{B} f$	95	Epsilon with index f, German B, f; underlined.	The recursion function by the choice axiom.

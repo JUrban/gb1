@@ -1,0 +1,19 @@
+r01.8	open	und | nur eine | auch	40	one small upright s-shaped sign standing alone, the form of "und"/"aus"; not the raised dash of "eine" and not the zigzag of "nur"	slip? The sentence needs "eine" (or "nur eine"); the ink does not show it.
+r01.11	change	davon	82	d-loop whose tail is crossed by the little "von" sign, then a comma	Governs the clause "dass ein bestimmter stoff bekannt ist"; page 66 also says "mitteilung ... von".
+r04.8	keep	wieder	90	the epsilon-shaped sign of r05 and r08 above an insertion line leading behind "hat"	Repeats the verdict given for the general judgement on page 64.
+r03.1	keep	finiten	92	"finiten" above, with a wedge between "präzisen" and "inhalt"	"keinen präzisen finiten inhalt".
+r05.2	keep	könnten	80	raised small sign with long up-stroke, not the double wave used for "können" in r07	Parallel to "könnte man sagen" of page 64.
+r05.8	keep	$(Ex) P(x)$	97	(Ex) P(x), no bar	What is negated is the existential statement.
+r06.2	keep	$x$	93	small cross x	Bound variable of the stipulation.
+r06.12	keep	$\overline{P}(x)$	96	bar over P only	Not-P for every presented thing.
+r08.1+	open	- | nun	70	tiny u-like sign with a tail, blotted, under the raised "können"; perhaps an abandoned beginning or the place mark of the insertion	"dann können wir aber wieder nicht erwarten" is complete without it.
+r10.4	keep	erst	88	same outline as in "erst recht" on page 62 r15	erst ... jetzt: first case, second case.
+r10.10	keep	$\overline{(x)} P(x)$	96	bar over (x) only	The negation defined on page 64.
+r11.1	keep	$\overline{(x)} P(x) \vee (x) P(x)$	96	valid part: barred (x), P(x), v, (x) P(x). Struck part: (x) with two bars, P(x), arrow, (x) P(x)	The disjunction replaced an earlier formula of double negation.
+r13.4	keep	jetzt	82	two joined up-strokes, distinct from the c of "wir" and the stroke of "nicht" after it	Answers "erst" in r10.
+r13.12	keep	$\overline{(Ex)} P(x)$	96	strong separate bar over (Ex)	The negation defined in r05-r06.
+r14.1	keep	$\overline{(Ex)} P(x) \vee (Ex) P(x)$	96	valid part: barred (Ex), P(x), v, (Ex) P(x). Struck part: (Ex) with two bars, P(x), arrow, (Ex) P(x)	Same replacement as in r11.
+r15.12	keep	doppelten	93	d-p group with long up-stroke, then the outline of "verneinung"; nothing of "ausgeschlossen" (r17)	slip? The sentence fits the struck formulas, not the disjunctions now standing.
+r17.4	keep	dritten	94	identical with the gallery cuttings	Name of the principle.
+r17.5	keep	gelte	88	cross-stroke at the end of the up-stroke as in "könnte" page 64	Reported speech.
+r16.6	keep	missverständlich	85	mis-sign and "verständlich" written apart	Bernays prefers his own formulation to Brouwer's.

@@ -1,0 +1,15 @@
+r00.0+	change	92	90	92 with stop and bracket at the top left; no token in the reading.	Places the leaf between p. 91 and p. 93.
+r08.1	keep	dasselbe	92	Looks like his dann; the same abbreviation stands inserted in r22.	First case: the same numeral for a and b.
+r09.11	change	herauskommen	55	Begins with the small v-hook he uses for er-, then the k-mm group; the prefix aus- would be an s-shape. Alternative auskommen; ending not written.	After muss an infinitive meaning that the same results for Aa and Ab.
+r10.9	change	$\mathfrak{U} \to (\mathfrak{W} \to \mathfrak{W})$	62	Structure capital, arrow, bracket, twice the same capital: certain. First letter hooked U, no round A; second with two low points and closing bow, W rather than V.	With equal numerals Aa and Ab become the same formula.
+r11.9	keep	$\mathfrak{a} = \mathfrak{b} \to \mathfrak{A}$	94	Small German a and b, German A with round start.	False antecedent.
+r13.4	keep	$\mathfrak{S} \to \mathfrak{T}$	96	S, arrow, T.	Correctness passes through the inference.
+r15.9	keep	gar	74	Hook with a thick descending r-stroke; ja would have a crossing.	Stress on the unchanged end formula.
+r15.5	keep	wurde	88	Small raised s-like sign, as in the gallery.	Past process.
+r17.7	keep	$Z0, Za \to Za'$	97	Clear.	Axioms for Z.
+r19.1	keep	$Za \to a = a$	97	Clear.	Self-equality only for numbers.
+r20.1	change	$a = b \to (Aa \to Ab)$	72	The premise Za & Zb is struck twice, the arrow after it is blotted and the last outer bracket too; the arrow below only leads across the deletion. In the reading as it stood an arrow without antecedent remained.	The axiom is correct without premise, since an equation between non-numerals is false.
+r21.1	keep	$Za \to a' \neq 0$	97	Clear.	Number axiom under Z.
+r21.2	keep	$Za \to \delta a' = a$	93	First Za struck, second below with an oblique arrow.	Needs the premise, as a = a does.
+r22.1	keep	$\mathfrak{a} = \mathfrak{b}$	95	Small German letters.	Definition for arbitrary functionals.
+r23.4	keep	$Z\mathfrak{a}$	93	Z with small German a.	Definition of correctness for Z.

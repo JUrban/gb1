@@ -1,0 +1,4 @@
+# formulas that were changed in this reader's page text on purpose, as a control (page, token, kind, original, planted)
+p041	r13.5	sign	$(p\lor q) \& (p \lor r) \seq p \lor (q\& r)$	$(p\lor q) \& (p \lor r) \seq p \& (q\& r)$
+p040	r24.1	letter	$(B \seq A) \seq ((C \seq A) \seq (B \lor C \seq A))$	$(B \seq A) \seq ((B \seq A) \seq (B \lor C \seq A))$
+p041	r07.1	sign	$A \seq (B \seq A\& B)$	$A \lor (B \seq A\& B)$

@@ -1,0 +1,19 @@
+r01.1	open	- | $F$	55	A pole with two short bars at its upper right, larger than a letter, joined by a line to "Zu S. 21.!"; page 32 (zu S. 25, zu S. 28) and page 33 have poles of the same kind with bars or caps.	An insertion mark that ties this passage to p. 21; no F occurs in the argument.
+r02.1	keep	nämlich	85	Wave, tall stroke, small loop, rising end stroke; same as the gallery cuttings; "insbesondere" would end in an e-loop.	"insbesondere" would suit the sense (induction as the special case of the axioms), but the ink is clear.
+r03.11	keep	$\mathfrak{P}$	75	A crossed, looped capital on a slanted shaft, the same six times on the page.	Arbitrary predicate, written as a metavariable.
+r04.5	keep	dieses	75	Plain sign of diese-, no ending; ending not written.	Refers to the neuter "Prädikat".
+r07.9	keep	auf	88	Sign of auf joined to that of das.	P passes from a numeral to its successor.
+r07.11	keep	folgende	85	Long start stroke, small u-wave, r-sign, e-loop; equal to the gallery cutting.	The successor numeral.
+r07.15	keep	$1$	82	The figure 1, crowded and touched by the stroke of the insertion mark that follows.	The successor arises by appending the stroke 1.
+r07.15+	change	daraus	84	Above the line, in the fork of an insertion mark standing after the 1: an e-loop with a thick s-knot below it, exactly the sign for this word on page 30 (r15, "das daraus logisch gebildete"). The reading has nothing for it.	"auf das folgende, durch Anhängen von 1 daraus entstehende Zahlzeichen": it says from which numeral the successor arises, which the induction step needs.
+r08.11	keep	betrachtetes	85	be-, tr with tall zigzag, raised end ring for -es; like the gallery cutting of "betrachteten".	The given numeral 11...1 of r05.
+r11.4	keep	zum	80	A cancelled sign, then z-shaft with m-hook.	Transition from ordinal to cardinal.
+r11.10	keep	zahlen	72	z-shaft with a dot, without the n-wave that this word has on page 33 r18; ending not written.	The plural verbs "sind" and "haben" (r12) need the plural.
+r12.2	keep	so	78	s-ring with open hook.	"sowie auch von unserem jetzigen Standpunkt".
+r12.14	keep	charakter	78	Long k-arc, r-wave, tall t-stroke at the edge.	Object of "haben", continued by "von Ordinalzahlen".
+r15.1	keep	es	80	slip? Short bar ending in a ring, the same as r18.2; no sign for "sei" beside or above it.	The sentence needs "Es sei eine konkrete Gesamtheit vorgelegt"; the verb is not on the paper.
+r15.2	keep	eine	72	slip? One short high flat bar, the same as "eine" on page 32 r10; "sei" would be a longer rising stroke.	One sign where the sentence needs two (sei eine).
+r18.4	keep	gezeigt	85	slip? ge-, z-loop, long rising t-stroke, then directly the comma; no c-shaped sign for "werden".	"es muss gezeigt werden, dass": the auxiliary is missing on the paper.
+r19.3	keep	reihenfolge	85	b/r-stroke with long line and hook, then the f-stroke of folge.	Independence of the order of counting is the claim.
+r22.1	keep	$a_1 \ a_{11} \dots a_k$	80	a with index 1, a with index 11 (two strokes), three dots, a with a heavily overwritten k; no commas.	The indices are the numerals themselves, 1, 11, ..., k.
+r22.5	keep	$b_1 \ b_{11} \dots b_m$	76	b with index 1, b with index 11, faint dots, b with a wavy index like m.	A second enumeration whose last number is not yet known to equal k; a different letter is right.

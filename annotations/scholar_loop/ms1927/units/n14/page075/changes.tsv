@@ -1,0 +1,33 @@
+r04.1	keep	können	88	Wavy sign with a down-stroke, standing over a caret after the first word of r05; the same sign is in r12.4.	Auxiliary needed by the infinitive in r05.6.
+r05.14	keep	ist.	85	Raised ist-sign; the plural sign (r06.11) has a loop; the grey bar above it is show-through.	The verb belongs to the singular "variable capable of only two values".
+r06.3	keep	$A \& B$	99	A ampersand B.	Truth condition of conjunction.
+r07.1	keep	$A \vee B$	99	A wedge B, the wedge written over.	Truth condition of disjunction.
+r08.1	keep	$\overline{A}$	99	A with bar.	Truth condition of negation.
+r09.6	keep	$\overline{A} \vee B$	99	Bar over A only, wedge B.	Definition of the arrow from page 74.
+r09.9	keep	heisst	95	h followed by a long s-loop, as in the gallery.	Restates the definition as a truth condition.
+r11.1	keep	$A \rightleftarrows B$	98	Two arrows one above the other, upper to the right, lower to the left; a further long arrow after B is struck.	Biconditional.
+r11.6	keep	$(A \to B) \& (B \to A)$	99	(A arrow B) ampersand (B arrow A).	Value of the biconditional.
+r12.7	keep	ausprobieren	92	aus-sign attached to the prob-stroke with verbal ending; the gallery word for the participle has the same frame.	Noun after "durch": by trying out.
+r12.12	keep	für	90	Down-slash run together with the looped article; the same ligature opens the remark at 077 r16.2.	For the possible values of the variables.
+r12.13	keep	die	90	Same ligature: the loop is the article.	As before.
+r13.1	keep	durch	85	Prefix standing high and close to the next outline: one compound verb durchprobieren.	The modal of r12.4 lacks any other infinitive; the verb takes the value as its object.
+r13.2	keep	probieren.	85	prob-stroke with verbal ending, immediately after the prefix.	Second part of the compound infinitive; read as preposition plus noun the sentence would have no verb.
+r13.13	keep	sie	93	Loop low, rising stroke, loop high, as in the gallery.	Criterion of universal validity: true for all assignments.
+r14.4	keep	$\circledast$	80	The circled star stands inside the frame that begins at the right, directly before the word of r14.5, not after the full stop of the sentence.	It opens the framed insertion and answers the star at r23.2; in the running text it goes with r14.5, after the commutative and associative laws.
+r15.2	keep	$A \vee (B \& C)$	98	A wedge (B ampersand C).	First distributive law, needed for the conjunctive normal form.
+r15.5	keep	$(A \vee B) \& (A \vee C)$	97	(A wedge B) ampersand (A wedge C), signs corrected but legible.	Correct distributive law.
+r16.1	keep	$A \& (B \vee C)$	97	A ampersand (B wedge C); the ampersand is written over.	Second distributive law.
+r16.4	keep	$(A \& B) \vee (A \& C)$	98	(A ampersand B) wedge (A ampersand C).	Correct distributive law.
+r17.3	keep	zur	88	zu with the r-hook.	Purpose of the notion of replaceability.
+r17.4	keep	erleichterung	70	er-hook, l, long rising ei/t stroke and the -ung tail.	To ease the decision.
+r17.13	keep	ausdrücke,	93	aus, dr, ck with the vowel shown by the rise, as in the gallery.	What is replaceable are two expressions.
+r19.1	keep	$\overline{A \& B}$	99	One bar over the whole of A ampersand B.	De Morgan.
+r19.4	keep	$\overline{A} \vee \overline{B}$	99	Separate bars over A and B, wedge between.	De Morgan.
+r20.1	keep	$\overline{A \vee B}$	99	One bar over A wedge B.	De Morgan.
+r20.4	keep	$\overline{A} \& \overline{B}$	99	Separate bars, ampersand.	De Morgan.
+r21.1	keep	$\overline{A \to B}$	99	One bar over A arrow B.	Negated conditional.
+r21.4	keep	$A \& \overline{B}$	99	No bar on A, bar on B, ampersand.	Correct negation of the conditional.
+r20.6	keep	$A \& A$	98	A ampersand A.	Idempotence.
+r20.9	keep	$A \vee A$	98	A wedge A, ditto mark, A.	Idempotence.
+r24.6	keep	ablesen,	88	Dot (ab), then l and the s-loop.	Reading validity off the normal form.
+r25.6	keep	erfüllbarkeit.)	94	er-hook, f-stroke, barkeit-ending, as in the gallery.	Dual use of the disjunctive form.

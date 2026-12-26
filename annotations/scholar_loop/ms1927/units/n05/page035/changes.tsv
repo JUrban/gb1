@@ -1,0 +1,18 @@
+r01.12	keep	die	80	The auf-stroke ends in a small foot (article joined on); the underlined noun has the same long ending as "ordinalzahl" r01.6, not the short outline of "anzahl" (r04.5).	Contrast ordinal number (Dedekind) / cardinal number (Frege).
+r02.8	keep	sinn	88	6-form with long flat top stroke.	"die frage nach dem sinn des anzahlbegriffes".
+r23.2	keep	müssen	92	Closed low ring with a flag, as gallery "müssen"; below the line.	Remark on concept and extension.
+r23.3	keep	hierbei	93	h-r with long rising end stroke, as gallery "hierbei".	Same remark.
+r24.14	keep	art	88	Art and "durch einen" are written in one train: v-form with high stroke (gallery "art"), then d-loop, high stroke, wave.	An extension can be defined by many concepts.
+r25.3	keep	sein	88	A long wave (sein) running into the kann-arch.	"durch einen begriff definiert sein kann".
+r07.2	keep	hat	85	Thick short stroke, thicker than any sign near it: a cancelled beginning; then the arch "hat".	"ferner hat es keine unmittelbare bedeutung"; nothing is missing.
+r11.1+	change	erwähnen	85	w-hook with the er-mark set on top, then n: er-w-n; the gallery "erwähnung" begins in the same way (hook with mark on top).	The box is a memo to the lecturer ("mention Cantor!") at the definition of equinumerosity; it is not part of the sentence on the sets.
+r11.1	keep	cantor	93	Latin letters in a drawn box; the comma above it belongs to r10.	Belongs to the memo, not between "durch sie" and "definierten mengen".
+r12.10	keep	äquivalenz	88	Between quotation marks: q-v outline with "ae" start.	Cantor's term for one-one correspondence of sets.
+r12.12	keep	mengen	94	M-form with flat end wave, same as r12.2.	Equivalence of the sets defined by the two concepts.
+r15.12	change	allen	86	all- outline with flat end stroke; the case ending is not to be distinguished.	The number is the property common to all concepts of this number; ending not written.
+r15.13	change	begriffen	86	begriff outline with crossed ring, no ending visible.	Same; ending not written.
+r16.11	keep	$B$	97	Latin capital B.	The number of B := the property of being equinumerous with B.
+r19.2	keep	$G$	88	Capital with a closed lower bar and descending tail; the C of "Cantor" on this page is curled with a loop and has no tail.	If B and G are equinumerous, the two predicates "equinumerous with B" and "with G" have the same extension.
+r19.15	keep	nehmen	80	zu-stroke joined to n and a small hook, as gallery "hinzunahme" without its first part; "gewinnen" (page 38 r16) has ge-w at the start and is excluded, "bekommen" begins with a hook and arch.	Frege takes the extension in order to have something unique.
+r14.14	keep	definition	90	definition, durch with abbreviation dot, abstr- with dot.	Definition by abstraction.
+r25.14	keep	$2$	94	2.	Different definitions of the number 2.

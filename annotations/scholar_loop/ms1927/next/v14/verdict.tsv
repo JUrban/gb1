@@ -1,0 +1,1 @@
+compute	proved by hand	95	hand proof, steps computed	-	88 r08.12: zahlersetzung → spezielle ersetzung	12	The removal of free variables of page 88 holds with quantifier and eps axioms for the whole piece below the lowest quantifier rules and inductions, if replacements are closed and taken up to the letters of bound variables.

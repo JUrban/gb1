@@ -1,0 +1,7 @@
+# Answers
+
+**Q10 (p. 28 r03.1).** Looked at the row enlarged, above p. 29 r10 (&), p. 29 r11 (v) and p. 28 r07 (v). The sign between the last A and B has a small loop above, a bowl below and a stroke running out to the right. That is the & of p. 29 r10; every v compared is a bare angle of two strokes. No correction, nothing inserted. The formula is A -> (B -> A & B), and the transcription's "v" is wrong here. So the remark offers a replacement for the third conjunction formula, as the text says ("Statt der dritten Formel unter II").
+
+**Q11 (p. 29 r09.1).** Compared the last sign before the closing bracket with the 0 of r08 and r17 and with the two B in the same row. It is one slanting oval with a short flourish at the top right; it has neither the stem nor the bows of B. The definition is A -> B = Max((B - A), 0), and the transcription's "B" is wrong. The brace of r14-r17 has 0 as the last line of a maximum, which fits this definition.
+
+**Q12 (p. 29 r18.1).** Read sign by sign: (A -> C) -> ((B -> C) -> (A v B -> C)), followed by "auch stets = 0.". The v is small and open, there is no loop, and the letter after the first arrow is C (as in r22), not B. The second reading named in the question, (B->C) -> ((A->B) -> (A->C)), is not there, and neither is the transcription's (A->B) -> ((B->C) -> (A->C)): that one stands on r22, with its own remark. So III 3 is explicitly said to have the value 0 throughout, and the proof does cover it.

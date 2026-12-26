@@ -1,0 +1,19 @@
+Formulas differing only in bound letters count as the same	yes	renaming of bound variables, page 76	yes (a convention; renaming is a rule on pages 76 and 114)
+Lemma, first half: phi[c:=u]t = (phi t)[c:=ut]	yes	induction on phi; c not in chi	yes (also uses that c is no letter of any value of t, which holds because c is a hole)
+Lemma, second half: (Hr)t = H(rt)	yes	induction on H; first half; definition of rt	yes
+Theorem, frame: induction on the tree, all closed s at once	yes	the proof is a tree (page 87)	yes
+Axiom F: take Fs	yes	definition of a closed s	yes
+Repetition, renaming: same s above	yes	the convention on bound letters	yes
+Substitution r: above, use rs	yes	lemma; s closed	yes (s must be total, as the Statement says)
+Detachment: same s in both premises	yes	(S->T)s = Ss->Ts	yes
+Quantifier rule: conclusion, premise under s*, rule applies; dual rule the same	yes	s* = s without a; s closed	yes (As* = As uses 'a not free in A', which is part of the rule in the Statement; the new premise is had from the old by one more substitution s*)
+Induction: K0 treated further, stop at Ka->Ka', t closed	yes	'as before'	yes (with the usual schema, a in K only in its places; that K0 is treated further goes beyond the definition of the end piece, harmless)
+Point 4: the form (a)Ka -> Kb, Kb -> (Ea)Ka with K, b closed	yes	putting K and b into the axiom	yes
+Next step of page 91: numerals z for a, end formula As->(Bs*)z	yes	the theorem, applied to the proof above the obstacle	yes (s with z for a is closed)
+The proof never looks at the shape of the axioms	yes	the case Axiom F	yes
+Bound letters: letter by letter the replacement can fail; remedy renaming	yes	example; page 76	yes (with eps terms, lettering by depth leaves some axioms instances only up to renaming; the convention covers this)
+The page 91 expansion is not affected	yes	nothing	yes (K, b and the list are closed, so putting in and expanding commute up to bound letters; K11 tries it only without eps)
+Obstacles are necessary	yes	countermodels, K08	yes
+Closed values are necessary	yes	K09: an open formula can break the condition on a	yes (for the method as described; another way round would be to rename a)
+Page 88 r08: numerals alone leave formula variables	yes	a numeral cannot stand for a formula variable, K07	yes (the reading of the ink itself I could not compare: the gallery in my folder lacks both words)
+Page 99: no quantifier rules, so the whole tree; one eps can become several	yes	page 114; K12	yes (condition 'induction not used as a rule' is named)

@@ -1,0 +1,7 @@
+r03.1	change	$(X)(EY)(x)(\overline{X(x)} \lor \overline{Y(x)}) \,\&\,(X(x) \lor Y(x)))$	95	crossed x in all four atoms, double bracket at the end; only one opening bracket is written after (x), given as it stands	formula
+r05.12	change	~~keine?~~	90	two strokes through the outline	(mit freien Formelvariablen)
+r14.1	change	$(EY)\{(Ex)(y)\,\overline{Y(y,x)} \,\&\,(x)(y)(u)(v)[Y(x,u)\,\&\,Y(y,u)\,\&\,Y(v,x) \to$	98	four all-signs, three atoms	formula
+r15.1	change	$\to Y(v,y)] \,\&\,(x)(Ey)Y(x,y)\}$	98	arrow, Y(v,y), square bracket at the head of the row	formula
+r17.6	change	$X]$	95	square bracket after X at the right edge	vollst. Ind.(Y) für alle X]
+r18.4	change	als	97	double loop	als Formel für die zugehörigen Prädikate:
+r18.5	change	Formel	95	upturned l, no n-wave	same

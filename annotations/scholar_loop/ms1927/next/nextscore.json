@@ -1,0 +1,261 @@
+{
+ "counts": {
+  "ink: readers": 6,
+  "ink: verdict: one reading": 6,
+  "ink: how established: ink and calculation": 6,
+  "ink: certainty 85 to 94": 4,
+  "ink: result lines whose status changes": 1,
+  "ink: with a reading at stake": 4,
+  "ink: tokens entered: keep": 1,
+  "ink: checks on my rerun: PASS": 51,
+  "ink: checks on my rerun: FAIL": 0,
+  "ink: readers whose rerun prints no line": 0,
+  "ink: certainty below 85": 1,
+  "ink: tokens entered: change": 2,
+  "new status: stated, proof supplied by a reader": 11,
+  "ink: tokens entered: doubt": 2,
+  "ink: tokens entered: open": 1,
+  "ink: certainty 95 and more": 1,
+  "compute: readers": 10,
+  "compute: verdict: proved by hand": 5,
+  "compute: how established: hand proof, steps computed": 5,
+  "compute: certainty 85 to 94": 1,
+  "compute: result lines whose status changes": 10,
+  "compute: with a reading at stake": 2,
+  "compute: checks on my rerun: PASS": 163,
+  "compute: checks on my rerun: FAIL": 0,
+  "compute: readers whose rerun prints no line": 0,
+  "compute: verdict: proved": 5,
+  "compute: how established: program checks a derivation": 5,
+  "compute: certainty 95 and more": 9,
+  "compute: tokens entered: open": 1,
+  "compute: tokens entered: change": 1,
+  "amendment not applied: an ink item": 1,
+  "amendment applied": 9,
+  "amendment applied: fails as written -> stated, proof supplied by a reader": 1,
+  "amendment applied, the referee: stands, with a gap": 1,
+  "amendment applied: proved on the page with a repair -> stated, proof supplied by a reader": 3,
+  "amendment applied, the referee: stands": 8,
+  "amendment applied: stated, tested only -> stated, proof supplied by a reader": 3,
+  "amendment applied: proved on the page -> stated, proof supplied by a reader": 1,
+  "amendment applied: stated, not checked -> stated, proof supplied by a reader": 1,
+  "amendment not applied: the line has that status already": 1
+ },
+ "each": [
+  {
+   "reader": "v01",
+   "kind": "ink",
+   "units": [
+    "n19"
+   ],
+   "verdict": "one reading",
+   "certainty": 88,
+   "how": "ink and calculation",
+   "moved": 0,
+   "passed": 7,
+   "failed": 0
+  },
+  {
+   "reader": "v02",
+   "kind": "ink",
+   "units": [
+    "n18"
+   ],
+   "verdict": "one reading",
+   "certainty": 82,
+   "how": "ink and calculation",
+   "moved": 0,
+   "passed": 6,
+   "failed": 0
+  },
+  {
+   "reader": "v03",
+   "kind": "ink",
+   "units": [
+    "n09",
+    "n21"
+   ],
+   "verdict": "one reading",
+   "certainty": 92,
+   "how": "ink and calculation",
+   "moved": 1,
+   "passed": 8,
+   "failed": 0
+  },
+  {
+   "reader": "v04",
+   "kind": "ink",
+   "units": [
+    "n03",
+    "n04"
+   ],
+   "verdict": "one reading",
+   "certainty": 97,
+   "how": "ink and calculation",
+   "moved": 0,
+   "passed": 13,
+   "failed": 0
+  },
+  {
+   "reader": "v05",
+   "kind": "ink",
+   "units": [
+    "n11"
+   ],
+   "verdict": "one reading",
+   "certainty": 88,
+   "how": "ink and calculation",
+   "moved": 0,
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "v06",
+   "kind": "ink",
+   "units": [
+    "n01",
+    "n03"
+   ],
+   "verdict": "one reading",
+   "certainty": 93,
+   "how": "ink and calculation",
+   "moved": 0,
+   "passed": 7,
+   "failed": 0
+  },
+  {
+   "reader": "v07",
+   "kind": "compute",
+   "units": [
+    "n18"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 92,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 13,
+   "failed": 0
+  },
+  {
+   "reader": "v08",
+   "kind": "compute",
+   "units": [
+    "n19"
+   ],
+   "verdict": "proved",
+   "certainty": 97,
+   "how": "program checks a derivation",
+   "moved": 1,
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "v09",
+   "kind": "compute",
+   "units": [
+    "n20",
+    "n19"
+   ],
+   "verdict": "proved",
+   "certainty": 98,
+   "how": "program checks a derivation",
+   "moved": 0,
+   "passed": 12,
+   "failed": 0
+  },
+  {
+   "reader": "v10",
+   "kind": "compute",
+   "units": [
+    "h01"
+   ],
+   "verdict": "proved",
+   "certainty": 96,
+   "how": "program checks a derivation",
+   "moved": 5,
+   "passed": 26,
+   "failed": 0
+  },
+  {
+   "reader": "v11",
+   "kind": "compute",
+   "units": [
+    "d03",
+    "h01"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 97,
+   "how": "hand proof, steps computed",
+   "moved": 2,
+   "passed": 19,
+   "failed": 0
+  },
+  {
+   "reader": "v12",
+   "kind": "compute",
+   "units": [
+    "n05"
+   ],
+   "verdict": "proved",
+   "certainty": 98,
+   "how": "program checks a derivation",
+   "moved": 0,
+   "passed": 26,
+   "failed": 0
+  },
+  {
+   "reader": "v13",
+   "kind": "compute",
+   "units": [
+    "n19"
+   ],
+   "verdict": "proved",
+   "certainty": 98,
+   "how": "program checks a derivation",
+   "moved": 0,
+   "passed": 19,
+   "failed": 0
+  },
+  {
+   "reader": "v14",
+   "kind": "compute",
+   "units": [
+    "n17",
+    "n18"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 95,
+   "how": "hand proof, steps computed",
+   "moved": 0,
+   "passed": 12,
+   "failed": 0
+  },
+  {
+   "reader": "v15",
+   "kind": "compute",
+   "units": [
+    "n12"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 95,
+   "how": "hand proof, steps computed",
+   "moved": 1,
+   "passed": 15,
+   "failed": 0
+  },
+  {
+   "reader": "v16",
+   "kind": "compute",
+   "units": [
+    "n21",
+    "n09"
+   ],
+   "verdict": "proved by hand",
+   "certainty": 95,
+   "how": "hand proof, steps computed",
+   "moved": 0,
+   "passed": 11,
+   "failed": 0
+  }
+ ]
+}

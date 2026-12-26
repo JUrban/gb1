@@ -1,0 +1,2 @@
+r05.1	change	$(A \seq (B \seq C)) \seq (B \seq (A \seq C))$	98	numeral I and the brace at the left belong to the group; the formula stands alone on the third line of the brace: A arrow (B arrow C), long arrow, (B arrow (A arrow C)); all letters clear	L10
+r12.1	doubt	$(A \seq B) \seq ((B \seq A) \seq (A \sim B))$	98	last letter is B with its stem and two bows, like the first B of the row; no C (he writes C with a loop at the top and one below)	L13

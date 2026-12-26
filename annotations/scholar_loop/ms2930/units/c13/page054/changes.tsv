@@ -1,0 +1,39 @@
+r01.1	keep	und	70	the same small sign as r01.3	slip? "bei Anwendung ... auf Konjunktion und Disjunktion" is meant; "auf" has a long downstroke, not here
+r01.5	doubt	Bildung	88	b with raised i and the ending -ung: the cutting of "Bildungen" without its plural hook, and close to "Bindung"	forming the negation of conjunction and disjunction (De Morgan); p. 115 has "Bildung der Negation"
+r02.1	change	-	85	a single small outline, struck through several times; nothing legible below	belongs to no sentence
+r03.5	open	Formen | Formeln	55	flat tail as in "Formeln"; the l-loop is weak, "Formen" has no cutting	four forms of contraposition: A→B, A→B̄, Ā→B, Ā→B̄
+r07.1	keep	$\frA \sim \overline{\frB}$	97	bar over the second letter only	valid
+r08.1	keep	$\overline{\frA \sim \frB}$	97	one bar over the whole	valid
+r10.4	doubt	ihnen	75	like the cutting of "ihnen"; the "ihren" cutting is this very outline	dative needed: to them (the rules) corresponds an identical formula
+r11.2	doubt	entnehmen	95	stroke for stroke the cutting of "entnehmen" (p. 60): ent- and raised "nehmen"	"Hier entnehmen wir aus der identischen Formel umgekehrt die Regel"; "entgegen" gives no sentence
+r14.1	keep	für	93	like the cuttings, joined with "die"; caret in r15	inserted after "besser"
+r14.2	keep	die	93	like the cuttings	-
+r14.3	keep	Darstellung	95	same as both cuttings	"für die Darstellung"
+r15.1	keep	es	85	small sign after the insertion mark F	subject
+r15.2	keep	ist	95	raised z-like sign as in the cuttings	verb
+r15.3	keep	besser	88	be + ss; no cutting	comparative required by "wegzulassen"
+r15.4	keep	die	94	like the cuttings; stands after "zunächst" (r16.1) and before a small struck sign and "Formelvariablen"	"zunächst die Formelvariablen"
+r15.5	keep	wegzulassen	90	weg-zu-lass, the "zu" corrected by overwriting	states the plan of pp. 55-57
+r15.6	keep	dadurch	95	as the cutting	-
+r15.7	keep	entsteht	95	as the three cuttings	-
+r16.1	keep	zunächst	95	as the cuttings; underlined	provisional: formula variables return on p. 57
+r16.2	keep	Formelvariablen	96	as the cuttings; underlined	object
+r17.1	keep	ein	95	as the cuttings	-
+r17.2	change	engerer	72	a wide wave like the -ng of "hängt", "gedrängt", then a thick downstroke for -r; the cuttings of "neue", "neuen" have an s-shaped sign for eu that is missing here; unlike "einfach"	leaving out the formula variables narrows the domain
+r17.3	keep	Bereich	97	as the cuttings	-
+r17.4	keep	der	95	as the cuttings	-
+r17.5	keep	für	95	as the cuttings	-
+r17.6	keep	verschiedene	95	as the cuttings	-
+r17.7	keep	elementare	95	as the cutting with raised ending	-
+r17.8	keep	Theorien	96	as the cutting	-
+r17.9	keep	ausreicht	92	aus + reich + t: like "ausreichen" and "erreicht" together	verb of the relative clause
+r18.1	keep	zB	93	like the cuttings	-
+r18.2	keep	für	90	hangs below the row, joined with "die"	-
+r18.4	keep	Theorie	93	like "Theorien" without the plural ending	-
+r18.6	keep	Zwischenbeziehung	96	as the cutting	subject of p. 55
+r19.1	keep	Huntington	99	in longhand	p. 55: "Axiomensystem von Huntington"
+r19.2	keep	bei	94	joined with "der", as the cuttings	-
+r19.5	keep	Existenz	92	x-ist-nz; no cutting	compound with r20.1: Existenzsätze
+r20.1	keep	Sätze	90	stands at the left in the box of r19, below "Huntington"	existence statements are left out: all axioms of p. 55 are free of quantifiers
+r20.2	keep	ausgeschaltet	92	aus-ge-schalt; same stem as "ausschalten" p. 53 r12	-
+r20.3	keep	werden	95	as the cuttings	-

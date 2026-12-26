@@ -1,0 +1,14 @@
+r08.3	doubt	überführbar	92	three signs: crossed ü, crossed f, and a thick hook; the hook is the sign for -bar in the cuttings of überführbar and Überführbarkeit; wie has a thin slanting stroke instead	defined on p. 71, used so on p. 76: "ist überführbar in"; "überführt wie in" is no German
+r08.4	doubt	-	90	the hook belongs to r08.3 as -bar	
+r09.3	doubt	überführbar	90	ditto marks under r08	
+r09.4	doubt	-	88	only two ditto marks stand here (ist, überführbar)	
+r08.1	keep	$(x)(\frA(x)\,\&\,\frB)$	96	Gothic A and B; B without argument	x not in B, p. 72
+r09.1	keep	$(x)(\frA(x)\,\&\,\frB(x))$	95	Gothic A and B; the argument of the first B is blotted	p. 74
+r10.2	keep	$(x)(A(x) \lor \overline{B(x)} \lor \dots \lor)$	95	read sign by sign, agrees with what is typed	member of the conjunctive normal form behind (x)
+r11.1	open	Erledigtes | Erledigung des | Erleds?	45	stem of Erledigung (r11.4) without -ung, with the final loop of s	a term for an all-sign standing before an elementary disjunction; r11.4 gives its counterpart in quotation marks
+r11.4	keep	„Erledigung“	93	same stem as r11.1 with -ung	
+r11.7	keep	Bestandteil	94	like besteht and Teil joined	
+r11.8	keep	$(Ex)(\overline{A(x)}\,\&\dots )$	95	read sign by sign, agrees with what is typed; bar over A(x)	
+r17.2	keep	Disjunktionsglied	88	d-s-j as in the cuttings of disjunktiv, unlike Konjunktions- in r14	slip? the members of the conjunctive normal form are meant, each of them a disjunction
+r20.1	keep	$(x)(y)\dots (u)(Ev)\frA(x,y,\dots,u,v)$	95	read sign by sign, agrees with what is typed; all bars and brackets as typed	all existence members united into one (Ev)
+r21.5	doubt	erledigt	86	begins with the sign of er- (as in ersetzt, erläutert, Erledigung), then the l-e-d of Erledigung with an upstroke; ge- is a separate slanting stroke in gelangt, gesetzt, gebracht and is not there	the sense is the same; the word takes up Erledigung of r11

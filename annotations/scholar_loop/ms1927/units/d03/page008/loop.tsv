@@ -1,0 +1,11 @@
+1	r09.15	argument→ink	4) has "kleinste"; 5) should be its counterpart "groesste"; "letzte"?	Flat top stroke + down-stroke + crossed t = "groesste" as on p. 9 r27.15.	change
+1	r01.13	argument→ink	"so hat man zu folgende Axiome" is ungrammatical	Outline fits "zu" and "z.B." equally; no separate b.	open
+1	r23.2	argument→ink	"zu dem ? Zwecke": letzteren, besagten, genannten?	Starts with l-tick, ends in r-n; no v-wave.	change
+1	r11.13	argument→ink	3) is false for some infinite ordered sets; does "unbegrenzte" or "ohne letztes" stand there?	No b, no g: it is "unendliche".	keep
+1	r20	ink→argument	What do the cancelled formulas define?	delta(1)=1, delta(a')=a, delta(a,1)=delta a, delta(a,b')=delta(delta(a,b)): truncated difference that stops at 1.	keep
+2	r24.10	argument→ink	Why "vorteilhaft" to begin with 0? S8 answers; is it 0 in the ink?	Closed oval, 0.	keep
+2	r27.15	ink→argument	Thick sign between a and b	< with two strokes below.	keep
+2	r27.10	argument→ink	"definieren", "darstellen" or "erklaeren"?	Same beginning as "Definition"; no s-loop.	keep
+2	r17.8	argument→ink	"wenn ... folgt" or "aus ... folgt"?	w-hook, "wenn".	keep
+2	r11.1	ink→argument	Doubt mark on (1)	Bracket and 1 clear.	keep
+2	r01.13	argument→ink	Compare "zu" of r06 and r24 with r01	Same form; not decidable by ink.	open

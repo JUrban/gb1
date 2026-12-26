@@ -1,0 +1,16 @@
+r09.2	change	$\mathfrak{K}_A a$	90	Overwritten German capital with the upper right hook of K, a beside it, Latin A below.	Names the formula that follows; depends on A and a.
+r10.1	change	$(Sol \mathfrak{K}_A)$	92	What was read as a hat is the hook of the German K, as in the clean K of page 85 r05-r11.	Solvability of the predicate just abbreviated.
+r11.10	change	$\varepsilon_a \mathfrak{K}_A a$	91	ε with index a, the overwritten K, a, index A.	Rule 2)) yields the description of that predicate.
+r14.3	change	$\mathfrak{K}_A(\kappa_a A a)$	92	Overwritten K, index A, bracket κ_a Aa.	The defining formula of a description.
+r15.1	change	$(a)(A a \rightleftarrows B a) \to \mathfrak{K}_A(\kappa_a B a)$	92	K with index A inserted above a struck letter by a wedge.	Step to extensionality of κ.
+r24.5	change	$\mathfrak{F} b$	93	F with cross-stroke and hook followed by b; same sign as page 85 r01-r02.	Name of the formula for the induction on b.
+r07.1	keep	zu	93	Small looped stroke joined to the verb as in r23.	Hint at the proof by cases.
+r07.2	keep	beweisen	93	Long flat stroke before the final loop as in the gallery; the participle is short.	Hint at the proof by cases.
+r04.1	keep	$(E a)((E b) A b \to \mathfrak{A} a)$	98	Clear.	Quantifier pulled forward.
+r06.1	keep	$(E a)(((E b) A b \to \mathfrak{A} a) \& (\overline{(E b)} A b \to a = 0))$	98	Clear, bar over the quantifier only.	Totalised least number.
+r09.4	keep	$((E b) A b \to \mathfrak{A} a) \& (\overline{(E b)} A b \to a = 0)$	97	Clear above a long brace; one bracket cancelled.	Formula abbreviated.
+r12.6	keep	$\kappa_a A a$	97	Clear.	Least-number function.
+r16.1	keep	$(E b) A b \to \mathfrak{A} \kappa_a A a$	97	German A.	First conjunct.
+r18.1	keep	$A b \to A \kappa_a A a$	97	Latin A.	Choice axiom for κ.
+r17.1	keep	$" \to (\kappa_a A a = \kappa_a B a)$	95	Ditto strokes for the premise of r15.	Equality of choice for κ.
+r24.1	keep	$(a)(A a \to A a') \to (A 0 \to A b)$	97	Clear, last b corrected.	Induction axiom with premises exchanged.

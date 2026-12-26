@@ -1,0 +1,43 @@
+r02.1	keep	~~$(x)(y)(z)$~~	95	(x)(y)(z), heavily struck out	false start
+r05.1	keep	$A(a,b) \vee \overline{A(a,b)}$	98	read sign by sign, letters, brackets, bars and arrows as typed; long bar over the whole A(a,b)	substitution instance of A v not-A
+r05.2	keep	(Einsetzung	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r05.3	keep	in	93	the small z-shaped sign of 'in' (three cuttings), not an equality sign	Einsetzung in A v not-A
+r05.4	keep	$A \vee \overline{A}$)	97	read sign by sign, letters, brackets, bars and arrows as typed	the identical formula substituted into
+r06.1	keep	$(y)(A(a,y) \vee \overline{A(a,y)})$	98	read sign by sign, letters, brackets, bars and arrows as typed	binding of b, from r05
+r07.1	keep	$(x)(y)(A(x,y) \vee \overline{A(x,y)})$	98	read sign by sign, letters, brackets, bars and arrows as typed	binding of a, from r06
+r08.1	keep	ebenso	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r08.2	keep	$(x)(y)(A(x,y) \to (B(x) \to A(x,y)))$	97	read sign by sign, letters, brackets, bars and arrows as typed; both closing brackets are there	A->(B->A) with A(a,b), B(a), then both variables bound
+r09.1	keep	$(x)(y)(z)(A(x) \to (B(y,z) \to A(x)))$	97	read sign by sign, letters, brackets, bars and arrows as typed	same with A(a), B(b,c)
+r10.1	keep	Vertauschung<sup>?</sup>:	95	like both cuttings of 'Vertauschung' (sheet of r19) and the outline in r19	heading of the derivation: the order of the all-signs is changed
+r10.2	keep	$(x)(y)(z)A(x,y,z) \to (y)(z)A(a,y,z)$	95	read sign by sign, letters, brackets, bars and arrows as typed; the last y and z are written over something else	(x)C(x)->C(a) with (y)(z)A(a,y,z) for C(a)
+r11.1	keep	$(y)(z)A(a,y,z) \to (z)A(a,b,z)$	98	read sign by sign, letters, brackets, bars and arrows as typed	same formula, second variable
+r12.1	keep	$(z)A(a,b,z) \to A(a,b,c)$	98	read sign by sign, letters, brackets, bars and arrows as typed	same formula, third variable
+r14.1	keep	$(x)(y)(z)A(x,y,z) \to A(a,b,c)$	98	read sign by sign, letters, brackets, bars and arrows as typed	chain inference r10-r12
+r15.1	keep	$\to (x)A(x,b,c)$	93	both x are heavy and written over another letter; x is what he left standing	binding of a: allowed, a does not occur in the front member
+r16.1	keep	$\to (z)(x)A(x,b,z)$	98	read sign by sign, letters, brackets, bars and arrows as typed	binding of c
+r17.1	keep	$\to (y)(z)(x)A(x,y,z)$	97	read sign by sign, letters, brackets, bars and arrows as typed	binding of b
+r20.0+	doubt	$\mathfrak{A}(a) \to \mathfrak{B}(a)$	96	left half of the row: a struck A(a), then clearly Fraktur A(a), arrow, Fraktur B(a), then a small arrow pointing to the figure on the right; no token stands for it	it is the premise of both figures below: without it r24 does not follow from r22, r23
+r20.1	keep	ersetz	70	closed lower loop as in the cuttings of 'ersetzen' and 'ersetzt', while 'Ersetzung' has the open ung-hook; no ending written	ending not written; the sense is: (x) is to be replaced by (Ex) and conversely
+r22.1	keep	$(x)\mathfrak{A}(x) \to \mathfrak{A}(a)$	97	read sign by sign, letters, brackets, bars and arrows as typed; the second Fraktur A is faint	starting formula
+r23.1	keep	$\mathfrak{B}(a) \to (Ex)\mathfrak{B}(x)$	97	read sign by sign, letters, brackets, bars and arrows as typed	starting formula for (Ex)
+r24.1	keep	$(x)\mathfrak{A}(x) \to \mathfrak{B}(a)$	98	read sign by sign, letters, brackets, bars and arrows as typed	chain with the premise in r20
+r24.2	keep	$\mathfrak{A}(a) \to (Ex)\mathfrak{B}(x)$	96	read sign by sign, letters, brackets, bars and arrows as typed; the a is blotted	chain with the premise in r20
+r25.1	keep	$(x)\mathfrak{A}(x) \to (x)\mathfrak{B}(x)$	97	read sign by sign, letters, brackets, bars and arrows as typed	schema for (x)
+r25.2	keep	$(Ex)\mathfrak{A}(x) \to (Ex)\mathfrak{B}(x)$	97	read sign by sign, letters, brackets, bars and arrows as typed	schema for (Ex)
+r26.1	keep	Voraussetzung	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r26.2	keep	$a$	97	letter a	sentence is grammatical and says what the step needs
+r26.3	keep	kommt	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r26.4	keep	in	85	fused with 'der' into one outline	sentence is grammatical and says what the step needs
+r26.5	keep	der	82	fused with 'in' into one outline	sentence is grammatical and says what the step needs
+r26.6	keep	Ausgangsformel	96	like its cuttings on the check sheet	the condition is on the premise in r20, the Ausgangsformel
+r26.7	keep	nur	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r26.8	keep	an<sup>?</sup>	80	small curved sign with a drop, like 'an' in p. 71 r06; no cutting	an den Argumentstellen vorkommen
+r26.9	keep	den	92	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r26.10	keep	argumentstellen<sup>?</sup>	92	no cutting of this word; outline fits, judged by its parts and the sentence; the same outline in p. 70 r02	the condition of the schemata, p. 63
+r26.11	keep	vor,	94	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r26.12	keep	und	93	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r26.13	keep	$x$	97	letter x	sentence is grammatical and says what the step needs
+r26.14	keep	kommt<sup>?</sup>	94	like r26.3 and its cuttings	sentence is grammatical and says what the step needs
+r26.15	keep	darin	92	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r26.16	keep	nicht	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r26.17	keep	vor.	94	like its cuttings on the check sheet	sentence is grammatical and says what the step needs

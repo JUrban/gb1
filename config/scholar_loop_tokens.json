@@ -107,6 +107,18 @@
   "readers": 11,
   "tokens": 892581
  },
+ "ms2930/referee_second_brief": {
+  "readers": 28,
+  "tokens": 2131305
+ },
+ "ms1927/referee_second_brief": {
+  "readers": 5,
+  "tokens": 463609
+ },
+ "ms1934/referee_second_brief": {
+  "readers": 9,
+  "tokens": 807361
+ },
  "the three whole-lecture readers, both versions": {
   "readers": 3,
   "tokens": 633268
@@ -120,8 +132,8 @@
   "tokens": 1965945
  },
  "all readers of the loop": {
-  "readers": 481,
-  "tokens": 65593833
+  "readers": 523,
+  "tokens": 68996108
  },
  "note": "tokens as the completion notices of the readers count them: a lower bound on what is billed; model claude-opus-5-6"
 }

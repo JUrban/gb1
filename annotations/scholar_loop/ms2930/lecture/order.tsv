@@ -1,0 +1,41 @@
+page	place in the lecture	follows page	evidence	sure|likely|guess
+001 r15	introduction	001 r14	the sentence runs on without a break into the top of p. 2 (c01)	sure
+003, insertion at the end	introduction, reasons for the cool reception	004 end	belongs with the head of p. 5, which completes the introduction	likely
+005 r01-r06	introduction, limits of Aristotelian logic	004 r19	p. 5 r06 refers to "S. 4"; confirmed by p. 4 r19; the literature entry stands there	sure
+005 r02.3+	same	005 r01.6	the adjective tokenised in r01 belongs in the gap of r02 (c02)	sure
+012 r17	remark on sentences as wholes	012 r18, before "auf"	insertion above the line, joined by a stroke (c03)	sure
+016 r17-r22	formal derivation, the single axiom	to be read with 017-020	the long formula has the shape of the formula built on p. 19 r05 to p. 20 r06	likely
+016 margin "Erst später bringen"	negation formula and replacement of the last three Frege formulas	021 S III and 026 r11-r30	that is where the matter is carried out	likely
+017 ref. "S. 16"	formal derivation	016	page reference confirmed: Nicod is named on p. 16	sure
+027 r01-r20	negation axioms, converse direction	026 r14	forked arrow and subject: proof that V gives the single axiom, before the conclusion of p. 26 is used (c07)	likely
+027 r10-r14	cancelled detour	replaced by 027 r15-r20	crossed out by the writer; last lines give the shorter way	sure
+028 box beside r17/r19	uniqueness of "or"	028 r21-r22	the box completes the sentence at the lower edge (c07)	likely
+040 r15-042 r19	positive calculus: axiom or schema for & and v	takes up 022 and 028, not Hertz	a new subject set between Hertz's theory and its supplement on pp. 43-44; uses only pp. 22, 28	sure
+042 r01	negation table	041 r24	completes the remark on the constants w and f	sure
+043-044	Hertz, supplement on the Goclenian proof	037 r12	the names Aristotelian and Goclenian are given here to the two normal forms of pp. 36-37	likely
+051 r24-r25 "Siehe P. 54"	passage to variables with arguments	054 r14-r20	same insertion sign on both pages; confirmed	sure
+054 r14-r20	explanation of identical formulas with arguments	051 r23 (or 053 r12)	sign F on p. 51; the content also explains p. 53 r12, so the writer may have used it at either place	likely
+057 ref. "S. 52"	kinds of variables	052 r01-r04	confirmed; the distinction A, A( ), A( , ) stands there	sure
+058 r08 ref. "S. 59"	quantifiers, collisions	059 r01-r04	confirmed: rule of renaming	sure
+062 r13-r20	derived schema with other variables	066 r25	p. 66 ends "anschließend S. 62"; the letters c, B** of p. 62 are introduced only on p. 66; read 066 r11-r25, then 062 r13-r20	sure
+063	survey of the calculus	060-062	a recapitulation of pp. 52-62, probably beginning a new lecture hour	likely
+065	derived rules	repeats 053-054	recapitulation; the held-back p. 64 lies between	likely
+076	three kinds of relation between formulas	recapitulates 065-075	says so in r02	sure
+079	list of six rules	recapitulates 070-077	each rule has its proof there	sure
+081 r11-r12	geometry axioms	replaced by 081 r14	cancelled first version of the axiom of the joining line (c20)	sure
+083 r05	k-zählig identisch	replaces the words struck in 083 r04	insertion (c20)	sure
+092 r07-r21 "Rekapitulation"	decision problem	092 r05; r01-r05 is continued by 093	the recapitulation repeats pp. 89-90 and interrupts the case of the prefix of all-signs	likely
+097 ref. "S. 98"	Skolem normal form, Löwenheim	098	confirmed	sure
+095 r03	cancelled reference to Löwenheim	098	the theorem is given only there	likely
+104 r12 "Axiome erster Stufe!"	set theory, status of axioms with a formula variable	to be read with 108 r07-r08 and 114	only place before p. 114 where a stage of formulas is named	likely
+108 r09 ref. "S. 111"	codification of set theory	111 r10 ff.	confirmed: supplements and improvements	sure
+109 (group II), 108 r20-r23 (identity), 110 (III, single axioms)	codification of set theory	partly replaced by 111 r10-112 r11	the supplements make pairs into sets, define identity by extensionality and drop axioms; both versions should be kept side by side	sure
+110 r02	cancelled axiom	replaced by the rest of 110	crossed out	sure
+115	rules of the second stage	repeats 079 for bound formula variables	same order of rules	sure
+115 r17 "voriger Hilfssatz"	second stage	095 r06-r23 (perhaps the held-back 113)	Skolem's lemma is the only lemma so named (p. 98 r08); p. 118 r17-r18 states it with a bound variable	guess
+120 r16-r17	countability	replaced by 121 r20-r22	corrected so that the first thing is the same in all conditions	sure
+121 r02	equivalence of the definitions of infinity	answered in part by 124, footnote	the footnote gives one direction by Dedekind's "<"	likely
+121 r03-r06, r17-r19; 122 r11-r15	second stage	no successor	cancelled drafts (c29); the first is trivial or false, the finiteness formula holds in every domain	sure
+124 r10-r17	infinity without identity	repeats and explains 120 r11-r15	the same clause in the ink of p. 120 r14	likely
+125 r12	outlook	no successor	cancelled row	sure
+025, 045, 064, 085, 091, 113	held back	024, 044, 063, 084, 090, 112	not in the folder on purpose; see open.md for what the argument needs from them	sure

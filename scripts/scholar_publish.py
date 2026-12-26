@@ -52,7 +52,7 @@ README = """# The scholar loop: what its readers wrote
 
 Made by `scripts/scholar_publish.py` from the readers' folders; nothing here is edited by hand.  The method, the
 stages and what each is measured to do: `reports/scholar_loop.md`.  Registration and result of every experiment:
-`notes/NOTEBOOK.md`, entries H35 to H47.  Every folder has a `PROVENANCE.json` (stage, brief, model, readers,
+`notes/NOTEBOOK.md`, entries H35 to H48.  Every folder has a `PROVENANCE.json` (stage, brief, model, readers,
 tokens, sources).
 
     ms2930/   Mathematische Logik 1929/30 (on the expert transcription; six pages are held back and are in no folder)
@@ -70,8 +70,9 @@ tokens, sources).
     next/                  stage 8: one reader for each open matter of the table of results; results_amended.tsv
     referee/               stage 9: a referee for each proof of stage 8; folders ending in x were given a proof with an
                            error put in on purpose (flaw.tsv says which)
-    referee_second_brief/, referee_first_brief_on_the_same_plants/     H47: a brief that tests every step against
-                           what it cites, on errors made to order, beside the first brief on the same errors
+    referee_second_brief/  H47, H48: the brief that tests every step against what it cites (steps.tsv); for 1929/30
+                           on errors made to order (folders ending in x) and on the proofs as handed in
+    referee_first_brief_on_the_same_plants/     H47: the first brief on the same errors
     ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
     ms2930/agenda_doubts.tsv                  what the readers of stage 8 entered at the ink
 
@@ -271,7 +272,8 @@ def main():
             ("ms2930", f"{D}/L6/referee/r2930", "referee", "H46", "config/scholar_referee.md (planted errors: config/scholar_flaw.md)"),
             ("ms1927", f"{D}/L6/referee/r1927", "referee", "H46", "config/scholar_referee.md"),
             ("ms2930", f"{D}/L7/ref2", "referee_second_brief", "H47", "config/scholar_referee2.md (planted errors: config/scholar_flaw_reason.md, and two of H46)"),
-            ("ms2930", f"{D}/L7/ref1", "referee_first_brief_on_the_same_plants", "H47", "config/scholar_referee.md (the plants of referee_second_brief)")):
+            ("ms2930", f"{D}/L7/ref1", "referee_first_brief_on_the_same_plants", "H47", "config/scholar_referee.md (the plants of referee_second_brief)"),
+            ("ms1927", f"{D}/L7/ref2_1927", "referee_second_brief", "H48", "config/scholar_referee2.md")):
         idx = os.path.join(HERE, rf, "readers", "index.json")
         if not os.path.exists(idx):
             continue
@@ -298,7 +300,7 @@ def main():
         prov(dst, manuscript=ms, stage="referee: a second reader tries to break each proof of the agenda turn", brief=brief,
              registered_and_reported=entry, readers=len(rows) - 1,
              readers_had="the item, the pages with photographs, the first reader's answer, verdict and programs; not the other referees, not the record of a planted error",
-             sources=[rf], tokens=tokens.get(f"{ms}/referee", "see the notebook") if name == "referee" else tokens.get("ms2930/referee, the second brief and its plants (H47)", "see the notebook"))
+             sources=[rf], tokens=tokens.get(f"{ms}/referee", "see the notebook") if name == "referee" else tokens.get(f"{ms}/referee_second_brief", "see the notebook"))
     doubts_tables(os.path.join(DEST, "ms2930"), env)
     open(os.path.join(DEST, "README.md"), "w", encoding="utf-8").write(README)
     n = sum(len(fs) for _, _, fs in os.walk(DEST)); size = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(DEST) for f in fs)

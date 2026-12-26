@@ -1,0 +1,20 @@
+r02.4	change	enthalten	88	Same outline (ent- + h + lt stroke) as r15.6 (infinitive) and r15.12 (singular); no ending is written.	"derjenigen ketten, welche ein bestimmtes ding a enthalten": plural subject; ending not written, grammar decides.
+r01.13	keep	derjenigen	92	Small e-loop followed by a long rising l-stroke; same family as the gallery cuttings of "derjenigen".	The chain of a is the intersection of all those chains that contain a.
+r04.6	keep	$\mathfrak{S}$	95	German capital with looped foot and small flag at top right, as S in N2 of the notation sheet.	S is the infinite system of theorem 1.
+r07.5	keep	jedenfalls	90	Tall looped stroke descending far below the line, as the gallery "jedenfalls" and r01.6.	S has in any case a subsystem with the properties of the number series.
+r08.8	keep	$\varphi$	97	Greek phi, identical to the phi of r09.18 and r11.13.	phi maps S one-one onto a proper part of itself.
+r09.10	keep	$b$	96	Above the line, inside the insertion: b, with a dot-like stroke after it; the cancelled text under it had phi(a).	For every b in S: a is not phi(b).
+r09.18	keep	$\varphi(b)$	96	phi, bracket, b with full loop, bracket, full stop.	a different from phi(b) for all b, i.e. a in S minus phi(S).
+r10.5	keep	$\mathfrak{K}$	93	German K with flag at top right, the same letter as r15.2.	K is the chain of a; it reappears in the induction clause r15.
+r11.10	keep	$n'$	97	n with a clear prime.	n-prime is interpreted as phi(n), as in the axioms of page 5.
+r11.13	keep	$\varphi(n)$	95	phi(n), n clearly n and not a.	n-prime := phi(n).
+r14.7	keep	$\varphi(b)$	94	phi(b), b slightly heavy, followed directly by the word for "übereinstimmt".	1 is not a successor because a is not in phi(S).
+r15.6	keep	enthalten	95	ent-h-lt outline, then "zu" and the long stroke "sein".	Minimality of K gives induction.
+r16.2	keep	braucht	92	Small raised s-like hook with heavy foot, as both gallery cuttings of "braucht".	Only the existence of an infinite system remains to be shown.
+r17.10	keep	unendlich	96	u-n-e-loop-l outline ending on the line, same as the attribute in r16.12 and as the gallery "unendlich".	Theorem 2: the totality of objects of thought is infinite.
+r18.2	keep	inbegriff	90	The crossed ring is the end of the ff-stroke, as in every "begriff" of pages 35 and 36; nothing is struck.	"der inbegriff aller objekte des denkens".
+r19.6	keep	einem	90	The von-hook runs on into a long wave ending in the m-hook: von and einem in one stroke, as gallery "einem".	The relation starts from an arbitrary object.
+r19.7	keep	gegenstand	88	n/g-shape, small ring, rising stroke, raised e-loop: the same outline as r19.14.	Object and thought of the object are the two sides of the relation.
+r19.11	keep	$a$	85	A small latin a above the end of "gedanken", with a long insertion stroke between "gedanken" and "an"; no such mark at the first "gegenstand".	slip? The variable is wanted after "von einem gegenstand" (r19.7) or after the second "gegenstand"; the ink puts it here.
+r19.15	keep	$\varphi(a)$	95	phi, bracket, a, bracket, full stop.	phi(a) stands in apposition to "dem gedanken an den gegenstand": phi(a) is the thought of a.
+r16.16	keep	verlangten	78	v-start, l-loop stroke, g/n-hook: long outline, compatible with verlangt-; no gallery form.	"in dem verlangten sinn": infinite in the sense of the definition of page 33.

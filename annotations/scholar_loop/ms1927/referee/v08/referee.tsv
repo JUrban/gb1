@@ -1,0 +1,1 @@
+stands	96	-	yes	1	9	The derivation of induction from axioms (I), (II), the added axiom and five recursions free of epsilon is correct in every line on an independent replay; the kernel misses a check for captured bound variables, but no line makes use of that.

@@ -1,0 +1,31 @@
+r04.1	keep	$r s \to u$	98	read sign by sign, every letter and the arrow plain	minor
+r05.1	keep	$s t \to v$	98	read sign by sign, every letter and the arrow plain	minor
+r06.1	keep	$u v \to w$	98	read sign by sign, every letter and the arrow plain	major
+r07.1	keep	$r s t \to w$	98	read sign by sign, every letter and the arrow plain	derived major
+r08.1	keep	$a b \to r$	98	read sign by sign, every letter and the arrow plain	minor, axiom
+r09.1	keep	$b c d \to s$	98	read sign by sign, every letter and the arrow plain	minor, axiom; s thickly corrected
+r10.1	keep	$c d \to t$	98	read sign by sign, every letter and the arrow plain	minor, axiom
+r03.1	doubt	Andere	75	ending not written; the same bare sign stands for "anderen" in r15.3 and r16.3	"Normalform" is feminine: Andere Normalform
+r03.8	doubt	liegt	62	ending not written; the cuttings of "liegt" and "liegen" look alike and both fit	"diese" is then the normal form: this form was present in the original arrangement (first figure of p. 36). With the plural the sentence says only that axioms are there, which is empty
+r03.12	doubt	Anordnung	93	low flat middle without the tall d-stroke; same as the one cutting of "Anordnung" (p. 22), unlike all four cuttings of "Anwendung", which rise high in the middle (also p. 35 r18.5)	the two figures of p. 36 differ in the order of the same inferences; r04-r12 repeat the first one; "Anwendung" has nothing to refer to
+r12.0+	doubt	$a b c d \to w$.	97	formula and full stop stand plainly under the inference stroke before "Vorteil"	conclusion of the figure r04-r10; the transcription left it out
+r12.2	keep	der	88	like the cuttings of "der" (closed head, foot turned), not like "die" or "das"	
+r12.3	doubt	direkten	75	ending not written; the outline is the same	"Vorteil der direkten Fortsetzung"
+r12.4	keep	Fortsetzung	92	"fort" as in "Fortschreitens" + "setzung" as in Einsetzung	the conclusion of each step is the major of the next
+r21.3	doubt	zB	92	tokens 3 and 4 together: long z-stroke and a small b-hook, the same pair as in the cuttings of "zB" (pp. 10, 11, 12, 82). The one cutting filed under "speziell" is this very word	"Es sei zB A aus B ableitbar"; "speziell bei" gives no sentence
+r21.4	doubt	-	90	second letter of zB; the cuttings of "bei" have a long rising stroke, this has none	see r21.3
+r21.6	doubt	aus	90	lower part a full bowl to the right, as in "aus" p. 35 r17, r20, r22; "und" (p. 35 r22.1) has a zigzag with the foot running left	A and B are axioms, so "A und B ableitbar" is idle; the replacement by A, A->B gives independence exactly when A is derivable from B (if B were derivable from A, A->B would be derivable and nothing gained)
+r22.4	doubt	so	96	same as the four cuttings of "so"	„wenn A, so B“
+r23.3	keep	$A \to B$	98	plain	the replacing axiom
+r23.7	keep	weil	92	like the cuttings	
+r23.9	keep	bereits	92	like the cuttings	
+r15.16	keep	besagt	80	no cutting; fits	
+r16.8	keep	entsteht	95	like both cuttings	
+r16.12	keep	Vorderglied	97	like the cuttings	definition: add an element to the antecedent
+r16.15	keep	hinzufügt	88	no cutting; "hin" + "zu" + "füg"	as r16.12
+r17.1	keep	Existenz	80	no cutting; x-s-t outline fits	a theorem title like r18
+r18.4	keep	Vermeidbarkeit	85	no cutting; last part as in Unabhängigkeit	the example a b -> w, a -> b (see argument S8) shows what the theorem can say
+r18.8	keep	Beweis	96	like the cuttings	
+r01.4	keep	Obersätze	96	like the cuttings	true of both columns of p. 36
+r01.8	keep	Untersätze	96	like the cuttings	as r01.4
+r20.3	keep	$A, B, C \dots$	93	C corrected	

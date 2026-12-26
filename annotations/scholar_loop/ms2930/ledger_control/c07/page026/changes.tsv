@@ -1,0 +1,3 @@
+r02.1	doubt	$(A \seq \overline{A}) \seq \overline{A}$	99	tall opening bracket before the first A, one closing bracket after the barred A, none at the end	L01
+r12.1	doubt	$\underline{(\overline{A} \seq \overline{\overline{A}}) \seq \overline{\overline{A}}}$	99	opening bracket stands clearly before the first barred A	L06
+r30.5	change	$I$	98	longhand upright with a foot stroke and a bar above, his numeral I; then 4) and a full stop	L18

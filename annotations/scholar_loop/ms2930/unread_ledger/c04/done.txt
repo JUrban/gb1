@@ -1,0 +1,2 @@
+claims listed 61, PASS 53, FAIL 5, not checkable 3, repairs shown in the ink 10
+unread formulas 4, read 4 (one of them is a brace, not a formula), left unread 0

@@ -1,0 +1,42 @@
+r02.1	keep	$(a) (A(a) \rightleftarrows B(a)) \& Sol(A)$	93	(a)(A(a) <-> B(a)) & Sol(A); the first (a) is re-inked and runs into the lower arrow	Sol is invariant under equivalence
+r03.2	keep	erkennt	85	er-hook followed by nn-wave	main verb of the claim
+r03.3	keep	leicht	85	l-stroke with tall narrow return, much like Licht in the gallery	the claim is left to the reader
+r03.4	keep	$\to Sol(B)$	96	-> Sol(B)	conclusion of the claim
+r04.1	keep	$Sol(A) \& (a) (A a \rightleftarrows B a)$	93	a first Sol(A) & is struck; then Sol( with a heavily overwritten letter, final state Latin A; Aa with re-inked a	only Sol(A) is needed as premiss, because r02 supplies Sol(B)
+r05.1	keep	(1)	93	figure 1 in brackets to the right of a brace that spans r04 to r06	label used again on the next page
+r06.1	keep	$\to \varepsilon_a A a = \varepsilon_a B a$	96	both epsilon with subscript a	the equality of the two described things
+r07.2	keep	$B \varepsilon_a B a \to A \varepsilon_a B a$	95	B eps_a Ba -> A eps_a Ba	equivalence applied to eps_a Ba
+r08.1	keep	$A(\varepsilon_a B a) \& A(\varepsilon_a A a)$	95	A(eps_a Ba) & A(eps_a Aa)	both things have the property A
+r08.3	keep	zu	78	tall stroke with loop below, the gallery form of zu; zwei has in the gallery a long level stroke to the right after the loop, which is missing here	zwei would suit the two individuals 0, 1 better, but the ink has zu, a heading: now to the individuals 0, 1
+r08.4	keep	individuen	96	as Individuen in the gallery	the domain contains 0 and 1
+r08.5	keep	$0, 1$	95	0, 1 with comma	values of the function beta
+r08.8	keep	unwesentlich.)	80	short un-hook, then the outline of wesentlich as in the gallery; both words underlined	any two distinct names would do
+r09.1	keep	$\to \varepsilon_a A a = \varepsilon_a B a$	95	clear	uniqueness from Sol(A)
+r10.2	keep	sei	93	long rising line, as sei in the sigla	assumption
+r10.5	keep	aussage.	95	as Aussage elsewhere on these pages	the Gothic A is a statement, without the variable a
+r12.1	keep	$Sol_a ((\mathfrak{A} \to a = 0) \& (\overline{\mathfrak{A}} \to a = 1))$	95	Sol with subscript a, large outer brackets, bar only over the second A	existence and uniqueness of the truth value
+r14.1	keep	$\mathfrak{B}(a)$	95	Gothic B (a) under a brace that spans the whole conjunction	abbreviation
+r15.2	keep	$\mathfrak{A} \to \mathfrak{B} 0$	95	Gothic A -> Gothic B 0	0 = 0 and the assumption A
+r15.4	keep	$\mathfrak{B} 0 \to (Ea) \mathfrak{B} a$	95	B0 -> (Ea)Ba	axiom for (Ea)
+r16.1	keep	$\mathfrak{A} \to (Ea) \mathfrak{B} a$	95	clear	chain rule
+r16.2	keep	$\overline{\mathfrak{A}} \to \mathfrak{B} 1$	93	bar over A; B1	1 = 1 and the assumption not-A
+r17.1	keep	$\overline{\mathfrak{A}} \to (Ea) \mathfrak{B} a$	95	bar over A	chain rule
+r17.2	keep	$\mathfrak{A} \vee \overline{\mathfrak{A}} \to (Ea) \mathfrak{B} a$	95	A v bar-A -> (Ea)Ba	proof by cases
+r17.4	keep	$\underline{\underline{(Ea) \mathfrak{B} a}}$	93	a single rule stands directly below and a second just under it	first half of Sol, excluded middle removed
+r19.1	keep	$\mathfrak{A} \to (\mathfrak{B}(b) \to b = 0)$	92	between B(b) and b = 0 a blotted sign, replaced by an arrow written above it	under A the thing can only be 0
+r20.1	keep	$\mathfrak{A} \to (\mathfrak{B} b \& \mathfrak{B} c \to b = c)$	95	preceded by a brace joining r19 and r21	b = 0 and c = 0 give b = c
+r21.1	keep	$\mathfrak{A} \to (\mathfrak{B}(c) \to c = 0)$	95	c on both sides; the zero is re-inked	the same for c
+r22.2	keep	$\overline{\mathfrak{A}} \to (\mathfrak{B} b \& \mathfrak{B} c \to b = c)$	95	bar over A	the same with 1
+r23.1	keep	$\underline{(b) (c) (\mathfrak{B} b \& \mathfrak{B} c \to b = c)}$	95	underlined once	second half of Sol
+r23.6	keep	$Sol \mathfrak{B}$	94	Sol and Gothic B without bracket	both halves
+r24.2	keep	können	85	a wave above the line, over a blotted sign on the line, as können in the gallery	permission to form the epsilon term
+r24.3	keep	daher	95	as daher in the gallery	consequence
+r24.4	keep	bilden	85	as bilden in the gallery without the final n	introduction rule for the epsilon symbol
+r24.5	keep	$\varepsilon_a \mathfrak{B} a$	95	epsilon with subscript a, Gothic B a	the term
+r24.7	keep	$\varepsilon \mathfrak{B}$	95	after a struck eps(B): epsilon and Gothic B, no subscript	short form
+r25.4	keep	$\mathfrak{B} \varepsilon \mathfrak{B}$	95	Gothic B, epsilon, Gothic B	defining property of the epsilon term
+r26.1	keep	$\mathfrak{A} \to \varepsilon \mathfrak{B} = 0$	95	clear, = 0	first conjunct of B(eps B)
+r27.1	keep	$\overline{\mathfrak{A}} \to \varepsilon \mathfrak{B} = 1$	95	bar over A, = 1; a brace closes both rows	second conjunct
+r28.2	keep	$\varepsilon_a ((\mathfrak{A} \to a = 0) \& (\overline{\mathfrak{A}} \to a = 1))$	95	subscript a, two opening brackets, bar over the second A	definiendum written out
+r28.3	keep	möge	80	shallow bowl above the line, the beginning of Möglichkeit on the next page without its long end	introduces a stipulation
+r29.1	keep	$\beta(\mathfrak{A})$	95	beta (Gothic A), below the struck first version beta_a Aa	name of the truth-value function

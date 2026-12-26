@@ -1,0 +1,98 @@
+r01.1	keep	$\mathfrak{A}(a,b,c) \to \mathfrak{B}(a,b,c)$	98	read sign by sign, letters, brackets, bars and arrows as typed	premise
+r02.1	keep	die	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r02.2	keep	drei	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r02.3	keep	Variablen	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r02.4	keep	mögen<sup>?</sup>	72	a single shallow arc, unlike the cuttings of 'sollen', 'müssen', 'können', 'seien'; no cutting of 'mögen'	a requirement on a, b, c is wanted; the same sign serves for x, y, z in token 11
+r02.5	keep	nur	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r02.6	keep	in	94	the z-shaped sign of in	sentence is grammatical and says what the step needs
+r02.7	keep	den	93	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r02.8	keep	argumentstellen<sup>?</sup>	92	no cutting of this word; outline fits, judged by its parts and the sentence; same outline as p. 69 r26	condition of the schemata
+r02.9	keep	auftreten,	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r02.10	keep	$x, y, z$	97	letters x, y, z	sentence is grammatical and says what the step needs
+r02.11	keep	mögen<sup>?</sup>	72	the same arc as token 4	sentence is grammatical and says what the step needs
+r02.12	keep	nicht	94	long slanting stroke as in the cuttings	sentence is grammatical and says what the step needs
+r03.1	keep	vorkommen.	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r03.2	keep	wir	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r03.3	keep	können	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r03.4	keep	zunächst	93	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r03.5	keep	übergehen<sup>?</sup>	93	stem like the four cuttings of 'Übergang', with a wider last arch; unlike 'überführt'	wir können zunächst übergehen zu
+r03.6	keep	zu	94	like the cuttings of zu	sentence is grammatical and says what the step needs
+r04.1	keep	~~[$(x)\mathfrak{A}(x,b,c)	85	struck; Fraktur A; the first argument is an a turned into x; a second bracket or x is begun after the arrow	false start: binding a first would leave (x) as the innermost sign, he wants (x)(Ey)(z), so z must be bound first
+r05.1	keep	$(z)\mathfrak{A}(a,b,z) \to (z)\mathfrak{B}(a,b,z)$	98	read sign by sign, letters, brackets, bars and arrows as typed	rule of p. 69 (left figure) for c, z
+r06.1	keep	von	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r06.2	keep	da	95	as in r08 and p. 71 r19	sentence is grammatical and says what the step needs
+r06.3	keep	zB	88	like the cuttings of 'zB' (looped z, small b above) and the end of p. 71 r17; the b is a shorter hook here	one of several possible next steps: b could also be bound by (y)
+r06.4	keep	zu	94	like the cuttings of zu	sentence is grammatical and says what the step needs
+r07.1	keep	$(Ey)(z)\mathfrak{A}(a,y,z) \to (Ey)(z)\mathfrak{B}(a,y,z)$	98	read sign by sign, letters, brackets, bars and arrows as typed	rule of p. 69 (right figure) for b, y
+r08.1	keep	von	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r08.2	keep	da	95	as r06.2	sentence is grammatical and says what the step needs
+r08.3	keep	zu:	95	zu and a colon	sentence is grammatical and says what the step needs
+r08.4	keep	$(x)(Ey)(z)\mathfrak{A}(x,y,z) \to (x)(Ey)(z)\mathfrak{B}(x,y,z)$	98	read sign by sign, letters, brackets, bars and arrows as typed	rule of p. 69 (left figure) for a, x
+r11.1	keep	Folgerung:	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r11.2	keep	man	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r11.3	keep	habe	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r11.4	keep	$\mathfrak{A}(a,b,c) \sim \mathfrak{B}(a,b,c)$	98	read sign by sign, letters, brackets, bars and arrows as typed	premise of the consequence
+r12.1	keep	auf	94	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r12.2	keep	Grund	88	no cutting of this word; outline fits, judged by its parts and the sentence	auf Grund des Aussagenkalküls
+r12.3	keep	des	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r12.4	keep	Aussagenkalküls	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r12.5	keep	(durch	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r12.6	keep	Einsetzung	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r12.7	keep	in	92	z-shaped sign of in	sentence is grammatical and says what the step needs
+r12.8	keep	eine	94	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r12.9	keep	identische	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r12.10	keep	Formel)	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r13.1	keep	dann	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r13.2	keep	ergibt	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r13.3	keep	sich	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r14.1	keep	$(x)(Ey)(z)\mathfrak{A}(x,y,z) \sim (x)(Ey)(z)\mathfrak{B}(x,y,z)$	98	read sign by sign, letters, brackets, bars and arrows as typed	consequence
+r15.1	change	identische	90	outline like the cuttings of 'identisch' / 'identische'; a line leads from it down in front of 'Umformungen'	attribute of Umformungen: only transformations by identical formulas have been justified, r11-r14; ending not written
+r16.1	keep	das	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r16.2	keep	heißt:	90	the small hook with colon, his abbreviation; same in r18	sentence is grammatical and says what the step needs
+r16.3	keep	wir	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r16.4	keep	können	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r16.5	keep	Umformungen	93	stem of 'Umformung' (cuttings in r17) with an additional small foot, the plural	sentence is grammatical and says what the step needs
+r16.6	keep	auch	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r16.7	keep	hinter	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r16.8	keep	den	93	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r16.9	keep	all	94	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r16.10	keep	und	94	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r16.11	keep	Seinszeichen	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r16.12	keep	ausführen.	88	no cutting of this word; outline fits, judged by its parts and the sentence	sentence is grammatical and says what the step needs
+r17.1	keep	wie	92	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r17.2	keep	ist	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r17.3	keep	aber	96	like its cuttings on the check sheet; a blotted outline follows	sentence is grammatical and says what the step needs
+r17.4	keep	der	94	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r17.5	keep	Begriff	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r17.6	keep	der	94	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r17.7	keep	Umformung	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r17.8	keep	im	92	no cutting of this word; outline fits, judged by its parts and the sentence	sentence is grammatical and says what the step needs
+r17.9	keep	Prädikatenkalkül	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r17.10	keep	zu	85	the looped z, run together with the next outline	sentence is grammatical and says what the step needs
+r17.11	keep	präzisieren<sup>?</sup>?	97	exactly the cutting of 'präzisieren'; one question mark follows	sentence is grammatical and says what the step needs
+r18.1	keep	im	93	as r17.8	sentence is grammatical and says what the step needs
+r18.2	keep	Aussagenkalkül	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r18.3	keep	haben	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r18.4	keep	wir	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r18.5	keep	Ersetzbarkeit,	97	like its cuttings on the check sheet; underlined	sentence is grammatical and says what the step needs
+r18.6	keep	das	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r18.7	keep	heißt	90	as r16.2	sentence is grammatical and says what the step needs
+r18.8	keep	Übereinstimmung	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r18.9	keep	der	94	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r18.10	keep	Wahrheitsfunktionen.	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r19.1	keep	diese	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r19.2	keep	fällt<sup>?</sup>	88	no cutting; begins like 'falls', ends in the rising t	fällt ... zusammen mit
+r19.3	keep	sachlich	82	no cutting; begins like 'Sachverhalt' (big s-loop with ch), unlike 'schliesslich' and 'sämtlich'	the two notions differ in sense and agree in extension
+r19.4	keep	zusammen	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r19.5	keep	mit	93	like 'mit', with the hook of 'der' joined to it	sentence is grammatical and says what the step needs
+r19.6	keep	der	85	joined to 'mit'	sentence is grammatical and says what the step needs
+r19.7	keep	Beweisbarkeit	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r19.8	keep	der	95	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r19.9	keep	Äquivalenz.	97	like its cuttings on the check sheet; after the stop two or three struck outlines, perhaps 'im Sinne d'	sentence is grammatical and says what the step needs
+r19.10	keep	dieser	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r19.11	keep	Begriff	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r19.12	keep	lässt	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r20.1	keep	sich	97	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r20.2	keep	hier	96	like its cuttings on the check sheet	sentence is grammatical and says what the step needs
+r20.3	keep	verallgemeinern<sup>?</sup>.	95	the stem of the cuttings of 'Verallgemeinerung', without the ung-hook; the v in front distinguishes it from 'allgemeinen'	sentence is grammatical and says what the step needs
+r20.4	keep	„Überführbarkeit“	97	like its cuttings on the check sheet	the notion defined at the top of p. 71

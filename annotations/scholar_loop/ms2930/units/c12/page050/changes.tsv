@@ -1,0 +1,50 @@
+r00.1	keep	$a i i$	97	clear	datisi
+r02.1	keep	$e i o$	97	clear	ferison
+r03.1	keep	$i a i$	97	clear	disamis
+r04.1	keep	$o a o$.	96	clear, point at the right	bocardo
+r05.2	keep	$\overline{P} \to \overline{M}$	97	both bars	contraposition of M -> P
+r05.3	keep	$P \to M$	97	no bars	camenes
+r06.3	keep	$\overline{M} \to \overline{S}$	96	both bars	contraposition of S -> M
+r06.6	keep	$\overline{S \to P}$	91	no bar on a letter; long line = rule of inference	-
+r06.9	keep	dies	82	as diese, without ending	dies gibt
+r06.11	keep	$M \to \overline{S}$	96	bar over S	camenes, minor premiss
+r07.1	keep	$\overline{S \to \overline{P}}$	92	bar over P	-
+r08.3	keep	nichts	82	stroke of nicht with a loop (s)	any further exchange puts a negated letter in front
+r08.5	keep	vertauscht	90	as p. 49 r19.7	-
+r08.6	change	werden.	88	sign of werden, a small blot, a point; no exclamation or question mark	-
+r08.9	keep	$a e e$	97	clear	camenes
+r09.1	keep	zweite	92	same form as p. 47 r14.4 and the cutting	-
+r09.3	keep	$P \to \overline{M}$	97	bar over M; the cancelled figure at the left has the bar scratched out	e-sentence, contraposition of M -> non-P
+r10.1	keep	$+(M \& S)$	97	no bar	fresison
+r11.1	keep	$\overline{+(S \& \overline{P})}$	92	bar over P	-
+r12.8	keep	$+(P \& M)$	97	no bar; a struck +(P & M) at the far right	dimatis
+r13.1	keep	$M \to S$	94	scratched-out signs before M and after S (brackets of a first +( ))	dimatis
+r14.1	keep	$\overline{+(S \& P)}$	91	+ and (S stand in the image of r13	-
+r15.3	keep	dürfen	72	small raised d with a cross stroke; not können, not sollen	-
+r15.7	keep	ihre	85	as p. 48 r23.7	-
+r15.14	keep	vorne	95	same as the cuttings	each letter is once the subject of an implication, and subjects may not be negated
+r16.9	keep	Möglichkeiten	95	same wave as in r00/r01	-
+r16.10	keep	$e i o$.	97	clear	fresison
+r17.1	keep	$i a i$	96	clear	dimatis
+r21.1+	change	$P \to M$	96	clear formula after ZB	first premiss of bamalip, missing in the transcription
+r22.1	keep	$M \to S$	97	clear	-
+r22.2	keep	liefert	88	as the cuttings liefern	-
+r22.4	keep	$P \to S$,	97	clear	chain rule
+r22.8	keep	$+(P \& S)$	94	S retraced	from P -> S by the Aristotelian inference
+r23.3	keep	$+(S \& P)$,	96	clear	exchange of the members
+r23.7	keep	$P \to M$	97	clear	-
+r23.8	keep	$M \to S$	97	clear	-
+r24.1	keep	$\overline{+(S \& P)}$	91	clear	-
+r24.2	keep	„bamalip“.	95	longhand between quotation marks: b a m a l i p	aai of the fourth figure
+r25.1	keep	Brentano:	72	shorthand; the only cutting is longhand; b-r with n-t fits	doctrine that general judgements are negative existential ones
+r26.1	keep	Methode	92	same as the last two cuttings of Methode	-
+r26.2	change	von	93	the usual sign; no colon here, the colon stands after Brentano (r25)	Methode von Brentano:
+r26.6	keep	negative	85	begins like the cuttings of Negation, ends in a v-stroke	-
+r26.7	keep	Existenz	82	no cutting; ex-st-nz	negative Existenzsätze
+r26.9	keep	$A \to B$:	95	colon after it	-
+r26.10	keep	$-(A \& \overline{B})$	97	minus sign, bar over B	there is no A that is not B
+r27.1	keep	barbara	85	longhand, written slantwise along the margin beside the struck figure MP, SM, SP	-
+r27.2	keep	wird	82	raised hook, sign of werden	-
+r27.5	keep	$-(M \& \overline{P}), -(M \& S \& \overline{P})$	95	a letter struck after the first M; bars over P only	premiss MaP and its weakening
+r28.1	keep	$-(S \& \overline{M}), -(\overline{M} \& S \& \overline{P})$	95	bars over M, over M and P	premiss SaM and its weakening
+r28.9	keep	$-(S \& \overline{P})$	97	after the brace; bar over P	conclusion SaP

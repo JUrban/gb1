@@ -1,0 +1,12 @@
+# Page 88 (notebook p. 91): second and third step
+
+S1 (r02) Conclusion of p. 87 S10. `holds`
+S2 (r03) The tree allows the removal of all variables (second step). It works from the end formula upwards; in a tree every formula has only one successor, so substitutions never conflict. (This reason is mine; the text says only that the threads make it possible.) `holds`
+S3 (r04) Case 1 (repetition/substitution): the upper formula is identified with the lower one, i.e. the substitution is carried out already above. The drawing at the row end, a thread with an arrow upwards, shows this. `holds`
+S4 (r05-r08) Case 2 (S, S→T / T): 𝔗 is already without variables. In the second premise the variables occurring in 𝔗 get the replacements they had in the end formula of the inference; if they also occur in 𝔖, the same is done in 𝔖 (in both premises). Variables occurring only in 𝔖 are replaced by arbitrary numerals. `holds`; `gap`: the text speaks only of number replacements. For *formula variables* occurring only in 𝔖 one must put any numerical formula, e.g. 0=0.
+S5 (r09-r10) The figure stays a tree of the same kind; the initial formulas still arise from axioms by substitution, since substitutions compose. `holds`
+S6 (r11-r13) Third step, removal of δ. In the empty place of δ stands a functional without variables. An innermost δ has a numeral as argument. Rules: δ0 := 0, δ𝔨' := 𝔨. Repetition leaves only numerals. `holds`
+S7 (r14) Now all formulas are numerical. (No other function signs are present yet; recursion comes on p. 89.) `holds`
+S8 (r15-r16) The tree need no longer be of the old kind, in so far as the initial formulas *possibly* no longer arise from an axiom by substitution. Case in point: a=b → (Aa→Ab). E.g. for A𝔵 the formula δ𝔵=0 and a=0', b=0' it becomes 0'=0' → (0=0 → 0=0), but for unequal 𝔪, 𝔫 the reduced pair need not have the form A𝔪, A𝔫. With "eventuell" instead of "ja" the text says exactly this; the other axioms remain instances or become true equations. `holds`
+S9 (r17-r18) But every initial formula is richtig. For axioms of the first kind at once: the reduction acts alike on equal prime formulas, so a tautology stays a tautology. `holds`
+S10 (continued on image page 115, notebook p. 92) a=a; 0-axiom: 𝔨'≠0 true; δ-axiom: δ𝔨'=𝔨 becomes 𝔨=𝔨; equality axiom: if 𝔞, 𝔟 reduce to the same numeral, A𝔞 and A𝔟 reduce to the same formula; if not, the antecedent is falsch. Modus ponens preserves richtig, hence the end formula, which the process did not change, is richtig. `holds` (context only)

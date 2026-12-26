@@ -1,0 +1,8 @@
+r04.2	keep	Satz	70	cuttings of Satz and Sätze look the same	ending not written; Sätze would do as well
+r11.1	keep	Axiomatisches	92	axiom- as in r13.4, then -atisches	term only; definition missing on the page
+r13.4	keep	Axiomsysteme	90	axiom- and system; no word for "independent" before or after it	the theorem needs independent axiom systems
+r14.8	keep	„zyklisches“	85	the only cutting is this outline itself; the end is -sches rather than a bare -us	adjective without noun: the formula of the next row stands for the noun
+r15.1	keep	$a_1 \seq a_2, a_2 \seq a_3, \dots, a_{n-1} \seq a_n, a_n \seq a_1$	96	indices 1 2, 2 3, n-1 n, n 1	cycle closes
+r19.4	keep	$a\,b \seq a,\ a\,b\,c \seq b$	96	a letter after the first a is struck out	both are trivial sentences
+r22.1	doubt	$a\,b\,d \seq c$	98	third letter has the tall straight stem of d; the last letter is a low c	immediate inference adds a new element d to ab->c (same example on p. 32 r22-r27); abc->c would be trivial; the row note says so already
+r29.1	keep	$a\,b\,c\,d\,r\,e\,f\,u \seq v$	97	eight letters, r after d	r stays because it belongs to the antecedent of ref->t; p. 32 r16 refers to it

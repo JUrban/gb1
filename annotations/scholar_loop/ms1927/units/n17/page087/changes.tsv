@@ -1,0 +1,17 @@
+r00.8	keep	$A$	94	A followed by a deleted sign.	The same A with several arguments.
+r00.14	keep	$Aa$	95	A, Latin a, then a deleted sign.	One formula with nominal argument a.
+r03.4	keep	elementarformeln	85	el-m-t plus formel; the word on p.90 r16 has the same beginning; ending not written.	Class 1 of the axioms: the elementary logical formulas.
+r03.10	keep	$a' \neq 0$	97	Clear.	Axiom of p.82.
+r04.1	keep	$\delta a' = a$	97	Clear; brace joins it with r03.10 under 3.	Axiom of the predecessor function.
+r06.1	keep	$0 \neq 0$	97	Clear.	Assumed end formula.
+r09.7	keep	heisst	85	Only the short h-siglum after "das": abbreviated d.h.; written out the word is 2-o (r10.5).	Explanation of "numerische Formel".
+r10.5	keep	heissen	92	h with long stroke and s-loop, gallery "heissen".	Definition of numeral.
+r14.3	keep	$0 \neq 0$	97	Clear.	Its falsity gives consistency.
+r14.7	open	wollen | nun	72	A very short raised stroke with thick end; gallery "wollen" is a stroke with a tiny loop, here perhaps blotted; no clear loop.	Sense is the same either way: statement of the aim.
+r18.5	keep	früheren	82	f-r-h outline after a deletion; ending not written.	Two earlier formulas.
+r19.7	keep	erhalten	92	As gallery "erhält/erhalten"; ending not written.	Third case.
+r20.1	change	-	75	Not writing: a drawing, one straight thread with end marks and a V of two lines meeting below.	Pictures of case 1 (one predecessor) and case 2 (two premises).
+r22.1	keep	formeln	86	formel sign without -n.	"mit lauter Formeln" needs the plural.
+r22.3	keep	dritten	95	Same as gallery "dritten".	Only case 3 stops the regress.
+r22.11	change	eventuell	96	A J-shaped sign inside the bracket, identical with gallery "eventuell"; no i, no dot.	"Possibly some formulas of the proof are not used at all": exactly what the resolution can yield.
+r22.14	keep	gewisse	92	Gallery "gewisse".	Fits.

@@ -1,0 +1,3 @@
+r05.1	doubt	${\rm I.} \left\{ \begin{array}{lr} A \seq (B\seq A) \\ (A \seq (A \seq B)) \seq (A \seq B) \\ (A \seq (B \seq C)) \seq (B \seq (A \seq C)) \\ (B \seq C) \seq ((A \seq B) \seq (A \seq C)) \end{array} \right.$	98	fourth line only: after the long arrow a double bracket, A arrow B, closing bracket, long arrow, bracket, A arrow C; the letter after the second long arrow is A, with crossbar	L18
+r12.1	doubt	$(A \seq B) \seq ((B \seq A) \seq (A \sim B))$	98	last letter: upright stem with two bowls, the same B as in the first bracket; no looped C	L23
+r13.2	doubt	$(A \seq B) \seq(\overline{B} \seq \overline{A})$	99	between A and B in the first bracket a horizontal stroke with arrow head, no v	L24

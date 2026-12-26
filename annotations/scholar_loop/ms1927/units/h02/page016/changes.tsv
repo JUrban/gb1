@@ -1,0 +1,43 @@
+r01.3	keep	$(m_k, n_k) < (m_{k'}, n_{k'})$	97	Both later indices are k with a prime.	Strictly increasing sequence.
+r03.5	keep	$(m_k, n_k)$	99	Clear.	Terms lie in M.
+r04.3	keep	drittens	96	Gallery dritten plus final loop.	Third condition.
+r04.11	keep	einem	93	Joined to von; hook of -em.	"von einem paar übertroffen".
+r04.13	keep	$(m_k, n_k)$	99	Clear.	Cofinality.
+r04.14	keep	übertroffen	92	Raised über, tr- with loop below.	Every pair of M is exceeded.
+r06.1	keep	dezimalbruch	95	Corrected above a struck word; same outline as r20.15.	Decimal representation.
+r07.1	keep	die	96	Usual siglum, the words before it are struck.	Article of darstellung.
+r09.4	keep	positive	90	Inserted low between the lines: p-s-t with descender.	Greatest positive whole number, otherwise 0.
+r10.1	keep	$(a_0) < M$	98	Clear strict sign.	Strictness gives M_1 > 0.
+r12.1	keep	$(a_0) + M_1 = M$	98	Clear.	Definition of M_1.
+r12.4	keep	$a_0 = 0 : M_1 = M$	96	Colon after 0 clear; whole remark in brackets.	Case a_0=0.
+r13.4	keep	$M_1 \leqq (1)$	97	< with two bars.	Maximality of a_0.
+r13.4+	change	festsetzung	84	Slanting stroke with a loop (fest-), then the loop with falling stroke of -setzung as in einsetzung.	(0)+A=A is a stipulation, since (0) is not a positive real.
+r13.5	keep	$(0) + A = A$	95	Clear, underlined and bracketed.	Convention that makes a_0=0 fit.
+r14.7	keep	$a_1$	95	Written above a struck (a_1).	A number, not a real, hence no brackets.
+r14.11	keep	$(a_1) < (10) M_1$	98	Clear.	First digit.
+r15.4	keep	$a_1 < 10$	98	Clear, double underline; the struck version had brackets.	10 M_1 ≦ (10).
+r17.1	keep	$10 M_1 = (a_1) + M_2, M_2 \leqq (1)$	97	Clear.	Second step.
+r18.6	change	rekursiv	90	Small v of re-, arc of k, angle, s-loop and the falling -iv stroke as in reflexiv; fortsetzung would begin with a long f.	An adverb is needed; the sequence is defined by recursion.
+r18.7	keep	eindeutig	95	ein- with d-t and raised hook.	Each step determines the next.
+r18.10	keep	$a_1, a_2, a_3, \dots$	98	Clear.	Digit sequence.
+r19.2	change	$10 M_n = (a_n) + M_{n'}$	70	Prime stands to the right of the index n, though high; were it on M it would stand above the n.	For n=1 it must be 10 M_1=(a_1)+M_2, and n' is the successor in this lecture.
+r19.4	change	$M_{n'} \leqq (1), a_n < 10$	70	Prime right of n; the rest clear.	M_{n+1} ≦ (1) as M_2 ≦ (1) in r17.
+r20.9	keep	dies	85	Siglum of diese without further ending; ending not written.	"dies ist diejenige darstellung".
+r20.11	change	diejenige	90	After die a second tall stroke, the jenig- of dasjenige; bare die has none.	Points forward to the clause that excludes the period 0.
+r21.3	keep	periode	92	p-r-d under the line, underlined.	Exclusion of terminating expansions.
+r21.5	keep	vermieden	88	v-m-d; ending not written.	All M_n > 0 excludes the period 0.
+r23.7	keep	$a_n = 0$	98	Clear.	Binary digits.
+r24.1	change	$2 M_n = (a_n) + M_{n'}$	70	Prime right of the index n and high.	Same recursion as r19 with base 2.
+r25.1	keep	$2 M_n \leqq (1)$	96	< with two short bars.	Digit 0.
+r25.3	keep	$> (1)$	98	Clear.	Digit 1.
+r26.1	keep	$(a_0) + M_1 = M$	98	Clear, closed by a large bracket.	Start of the recursion.
+r27.1	change	1))	65	Figure 1 followed by two strokes, as 2)) in r31.	Numbering 1)), 2)), 3)) of the comparison.
+r28.2	keep	vergleichung	92	ver-gl-ch and -ung.	Heading of the comparison.
+r28.10	keep	$m, n$	98	Clear.	Characteristic function of a set of pairs.
+r29.1	keep	monoton	90	m-n-t with raised ending.	Condition 1 of the fundamental sequence.
+r29.4	keep	unbegrenzt	86	un-, then b-gr with descender and rising t.	Terms stay below M.
+r30.3	keep	bestimmte	90	Raised be-, st-m-t and raised -e.	Properties of normal sets.
+r31.3	keep	funktionenpaar	90	funktionen with the p-sign attached.	f gives numerators, g denominators.
+r31.4	keep	$f(k), g(k)$	95	f written over another letter; g(k) clear.	f(k)=m_k, g(k)=n_k.
+r31.9	keep	wieder	96	As gallery.	Parallel to r30.
+r31.10	keep	gewisse	95	As gallery.	Parallel to page 17.

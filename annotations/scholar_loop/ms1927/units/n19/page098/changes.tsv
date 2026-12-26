@@ -1,0 +1,40 @@
+r00.2	keep	für	88	Down stroke with a small loop at its foot: preposition and article together.	Heading.
+r00.4	keep	auswahlfunktion!	93	auswahl and funktion written close.	Heading of the three axioms.
+r03.1	keep	$Ab \to A \varepsilon_a (Aa)$	97	As typed.	Axiom (I).
+r04.1	keep	$Ab \to \varepsilon_a Aa \leq b$	96	Behind a struck form with b < ε_a Aa.	Axiom (II), least number.
+r05.1	keep	$\varepsilon_a Aa \neq 0 \to A \varepsilon_a (Aa)$	97	≠ clear.	Axiom (III), default value 0.
+r07.2	keep	$(a)(Aa \rightleftarrows Ba) \to \varepsilon_a Aa = \varepsilon_a Ba$	95	The a after A is written over b.	Extensionality.
+r07.3	keep	beweisbar.	88	beweis with a short hooked end for -bar.	A theorem now, no longer an axiom.
+r09.1	keep	$(\overline{A} \varepsilon_a Aa \to \overline{A}b \quad \overline{A} \varepsilon_a Aa \to \varepsilon_a Aa = 0$	93	Two formulas side by side; the opening bracket is the large one round the proof.	Contrapositions of (I) and (III).
+r10.1	keep	$\to \overline{B}b \quad \overline{A} \varepsilon_a Aa \to \overline{B} \varepsilon_a (Ba)$	95	Bars over both B and over the first A.	Left and right column.
+r11.1	keep	$\to \overline{B} \varepsilon_a (Ba) \quad \to \varepsilon_a Ba = 0$	95	As typed.	Left and right column.
+r12.2	keep	$(a)(Aa \rightleftarrows Ba)$	96	As typed, underlined, exclamation mark after it.	Assumption of the proof.
+r13.1	keep	$\overline{A} \varepsilon_a (Aa) \to \varepsilon_a (Aa) = \varepsilon_a (Ba)$	97	As typed.	Both values 0.
+r15.1	keep	$A \varepsilon_a (Ba) \to \varepsilon_a (Aa) \leq \varepsilon_a (Ba)$	96	≤ with two strokes.	Axiom (II).
+r14.1	keep	$\{ \overline{A} \varepsilon_a (Ba) \to \overline{B} \varepsilon_a (Ba) \to \varepsilon_a Aa = \varepsilon_a Ba$	94	Brace at the left; the second arrow stands on a line of its own.	Second case.
+r16.1	keep	$B \varepsilon_a (Aa) \to \varepsilon_a (Ba) \leq \varepsilon_a (Aa) \quad \overline{B} \varepsilon_a (Aa) \to \varepsilon_a Aa = \varepsilon_a Ba$	95	Bar over the B of the right half only.	The same for B.
+r17.1	keep	$A \varepsilon_a (Ba) \& B(\varepsilon_a Aa) \to \varepsilon_a (Aa) = \varepsilon_a (Ba)$	95	As typed; an ε written over a letter.	Antisymmetry.
+r17.4	open	zur | zuerst | als	45	The deep loop of zu, on its top a small crossed sign with foot, not the plain hook of zur in the gallery.	Any word that makes the proof an exercise fits.
+r17.5	keep	aufgabe	90	High zigzag stroke and u-shaped end, the same as the gallery cutting.	The proof is left to the hearer.
+r19.2	keep	induktionsschema	94	Same outline as on page 95; before it two struck signs.	Subject of claim 2.
+r19.3	keep	entbehrlich	91	Outline of the gallery cutting, after a struck word.	Predicate of the claim.
+r19.5	keep	hinzunahme	88	hinzu and a short outline for nahme.	Condition of the claim.
+r19.8	keep	$a \neq 0 \to a = (\delta a)'$	95	a ≠ 0 → a = (δa)', written at the edge a row lower.	The axiom added.
+r20.2	open	liege | liegt	58	Hook and high point with a foot running to the right; no raised t.	Both moods give the hypothesis; ending not written.
+r20.4	keep	$A0, Aa \to Aa'$	96	A0 , Aa → Aa'.	Premisses of the induction.
+r21.5	keep	$\varepsilon_a (\overline{A}a) = 0$	95	= 0, no stroke through the sign.	First case; the list breaks off here.
+r22.1	keep	$\varepsilon_a (\overline{A}a) = 0$	95	= 0 again, two clean strokes without a cross stroke.	First case written once more, so that ≠ is not wanted.
+r22.3	change	$\varepsilon_a \overline{A}a = (\delta(\varepsilon_a \overline{A}a))'$	90	One comma only stands between the two formulas; it was typed twice.	Second case, from the added axiom.
+r23.6	keep	$A \varepsilon_a (\overline{A}a) \to Ab$	94	Bar over the A in the bracket; a bar over the last A is blotted out.	Contraposition of (I) for Ā.
+r24.1	keep	$A0 \to A \varepsilon_a (\overline{A}a) \}$	94	As typed, a brace joins it with r23.	ε_a Āa = 0.
+r24.4	keep	$Ab$	96	A b, underlined.	Conclusion of the induction.
+r25.6	keep	$a \neq 0 \to \delta(a, \delta a) = \delta((\delta a)', \delta a) = \delta(1,0)$	92	As typed, the last bracket at the edge.	Computation of δ(a,δa).
+r26.1	keep	$= 1 \neq 0$	96	= 1 ≠ 0.	Value of the difference.
+r27.1	keep	$\overline{a \leq \delta a}$	96	One long bar over the whole.	Negation of a ≤ δa.
+r28.1	keep	$\varepsilon_a \overline{A}a \neq 0 \to \overline{A}(\varepsilon_a \overline{A}a)$	94	The A twice written over an earlier ε or c.	Axiom (III) for Ā.
+r29.1	keep	$\to \overline{A} \delta(\varepsilon_a \overline{A}a) \to$	93	Bars over both A; a second arrow after it.	Contraposed induction step.
+r29.2	keep	(wegen	82	Short outline, open bow and falling stroke, inside the bracket.	Gives the reason.
+r29.3	keep	$Aa \to Aa'$	95	Aa → Aa'.	Second premiss.
+r30.1	keep	$\to \varepsilon_a \overline{A}a \leq \delta(\varepsilon_a \overline{A}a)$	95	≤ with two strokes, δ clear.	Axiom (II) for Ā.
+r30.2	keep	widerspruch.	90	Outline beginning like wieder, then a deep loop.	r27 is contradicted.
+r30.5	keep	$\varepsilon_a \overline{A}a = 0$	96	= 0, underlined.	Second case is impossible.

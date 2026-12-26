@@ -1,0 +1,53 @@
+S01	c04	15	r03, r06	slip of the pen	ζ as eighth coefficient letter	θ, as in the dual row; ζ is the sixth	computed twice	c04:L27	no truth value depends on it
+S02	c05	19	r05 (with p. 17 r17-r19)	unstated condition	𝔊 uses the letter U that is already the variable of 𝔉; the condition "do not occur in 𝔉" then fails: ((C->(D->C))->(((A->(B->U))->U)->V))->(U->V)	a new letter for the outer U, or 𝔉 with another variable	computed twice	c05:L22	with one letter 𝔊 is identical whatever 𝔄, 𝔅 are and yields nothing
+S03	c05	20	r13.4-r13.6	struck by the writer himself	A ~ B replaced by A	conjunction with both members	computed twice	c05:L50	struck on the page
+S04	c06	22	r20.8-r20.11	claim too strong	there is only one dependence, that of I 2	I 3, (A->(B->C))->(B->(A->C)), also follows from I 1, I 4 and V 1-3	computed twice	c06:L22,L24	my own derivation and own tables; rests on the word read "nur" (c06: not shown to be "nicht")
+S05	c06	23	r16	slip of the pen	(P1->(P2->...->(Pk->Ph) with three opening brackets and one closing	(P1->(P2->...->(Pk->Ph)))	computed once, function read	c06:L28	a count; r09 and r12 have the brackets
+S06	c07	27	r05	slip of the pen	A->(A->B)->(A->~B): a bar and brackets missing	(A->(A->~B))->(A->~B)	computed twice	c07:L33,L34	the only instance of I 2 that leads from r04 to r06
+S07	c08	30	r13.6	slip of the pen	the conjuncts of 𝔉 (not in normal form)	the conjuncts of the normal form 𝔑	computed twice	c08:L08,L09	example 𝔉 = A->B
+S08	c08	31	r13-r16	claim too strong	different axiom systems exactly if there is a cycle	different independent axiom systems exactly if there is a cycle of three or more, or a two-cycle connected with a further element	computed twice	c08:L16-L18	"independent" is not said; the direction from different systems to a cycle holds for independent systems. Tested on all systems up to 3 (mine) and 4 (c08) elements
+S09	c09	35	r20	slip of the pen	S from P2, P7, P8, P9	S from P2, P6, P7, P8	computed twice	c09:L23	-
+S10	c09	35	r26	struck by the writer himself	formula of the example without its conclusion, refutable	the formula of r23, with K as last member	computed twice	c09:L30	struck on the page
+S11	c09, c10	37	r17	unstated condition	there is an independent inabundant axiom system	for finite closed systems; fails for the system of p. 38	computed twice	c09:L54; c10:L07-L09	the infinite case by argument, on the page itself
+S12	c09	37	r20-r24	unstated condition	if A follows from B, putting A, A->B for A, B produces independence	only if A does not follow from the other axioms and B not from these with A	computed twice	c09:L58	434 of 2401 cases, exactly those of the two provisos
+S13	c10	40	r25	slip of the pen	B|C->((B->A)->((C->A)->A))) with one closing bracket too many	B|C->((B->A)->((C->A)->A))	computed twice	c10:L37	-
+S14	c10, c11	41-42	p. 41 r09, r15-r22; p. 42 r19	unstated condition	the simple schema for & cannot replace II 3	true if group IV is absent; with IV the schema gives II 3	computed twice	c10:L61; c11:L05	-
+S15	c12	47	r20.9-r20.22	unstated condition	from "everything is M" follow the pairs with +	only if there is an A and a B	computed twice	c12:L10,L11	the consequence he draws (no relation of A and B follows) is right
+S16	c12	48	r18.1	slip of the pen	S&P as conclusion of darii, without the sign +	+(S&P)	computed twice	c12:L26	rows r14-r16 have the sign
+S17	c12	49	r20	step does not follow	S and P must not be exchanged, since otherwise the conclusion would be of the form ¬P→S	the exchange in S->~P gives P->~S, the same judgment, and so the admissible mood eae	computed twice	c12:L39,L40	the reason would fit the exchange of S with ~P; the list of moods is not affected
+S18	c14	56	r19	step does not follow	(9) with c and d exchanged gives the formula used	a and b must be exchanged as well	computed twice	c14:L29	p. 57 r01-r02 has the right formula
+S19	c15	60	r06	slip of the pen	initial formula for the all-sign	for the existence sign: A(a) -> ex x. A(x)	by hand	c15:L14	the check is trivial: the formula written has (Ex)
+S20	c15	60	r13-r14	slip of the pen	1 for b and 0 for a	0 for b and 1 for a	computed twice	c15:L19	harmless, the refutation of the unrestricted schema stands
+S21	c15	61	r16	slip of the pen	(ex x. A(x)) -> Cx)	(ex x. A(x)) -> C(x)	computed twice	c15:L35	-
+S22	c16	66	r22	struck by the writer himself	step from 𝔄→𝔅*(a) to 𝔄→(x)𝔅*(x) while x is already bound in 𝔅*	first exchange x and y (r23-r25)	computed twice	c16:L49	struck on the page
+S23	c16	66	r24	slip of the pen	the sentence breaks off: "x in 𝔅*"	x does not occur in 𝔅* after the exchange	by hand	c16:L52	the calculation shows what must be meant, not what words he left out
+S24	c17	68	r08	slip of the pen	under (all x. (A(x)->B(x))) the member ex x. B(x) stands where the inference of r06-r07 has the subject	ex x. A(x) or ex x. (A(x)&B(x))	computed twice	c17:L04	the struck draft in r05 has the fitting letter; the point of r09 is untouched
+S25	c17	71	r05-r08	unstated condition	replacing the part 𝔄 by 𝔅 leaves the formula transformable	if 𝔄 is transformable into 𝔅	computed twice	c17:L54	understood from r02
+S26	c17	71	r26	slip of the pen	bar on the first letter, a repetition of r25	the other direction, bar on the second letter	computed twice	c17:L67	-
+S27	c18	72	r25, r26	slip of the pen	nested antecedents without brackets; taken from the left ((all x. A(x))->B)->A(a)&B, false in one thing	(all x. A(x)) -> (B -> A(a)&B)	computed twice	c18:L19,L21	perhaps a tacit convention, grouping to the right, that is stated nowhere in the pages seen
+S28	c18	74	r23	slip of the pen	the same: ((all x. B(x)) -> all x. A(x)) -> all x. (A(x)&B(x))	(all x. B(x)) -> ((all x. A(x)) -> all x. (A(x)&B(x)))	computed twice	c18:L56	as S27
+S29	c19	79	r17	unstated condition	with the six rules every formula gets a prenex normal form	renaming of bound letters must be added	computed twice	c19:L74	p. 64, held back, may have the rule; p. 59 demands different letters
+S30	c22	90	r06-r10	unstated condition	list of equality axioms without one for = itself	add x=y -> (x=z -> y=z)	computed twice	c22:L18	a fault only where = is replaced by a variable (r23); pp. 55, 57, 102, 103 have it
+S31	c23	94	r11, r12	slip of the pen	H(o,t t,o,t) and the like: two commas missing	H(o,t,t,o,t)	computed twice	c23:L08	-
+S32	c23	96	r17	slip of the pen	(A x,y,u1,v1)	A(x,y,u1,v1)	computed twice	c23:L31	-
+S33	c23	97	r05	unstated condition	the quantifiers can be driven inwards to elementary formulas	for formulas with one-place letters only	computed twice	c23:L47	p. 100 has the restriction
+S34	c23	97	r17	slip of the pen	"Disjunktionsglied" goes into the form (x)...(x)(Ey)	a member that is itself a disjunction does; a member of a disjunction, a conjunction, does not	computed twice	c23:L44,L45	right if the word is taken as "member that is a disjunction"
+S35	c24	99	r21	slip of the pen	if the correlation closes the formula is k-valued identical	k-valued satisfiable	computed twice	c24:L21	counterexample all x. ex u. (A(x)&A(u)); r17 has the right word
+S36	c25	104	r10	slip of the pen	the first thing y of the set x is to satisfy: for all z not y ε z	for all z not z ε y (y has no elements), as pp. 108-109	computed twice	c25:L30,L31	as written refuted in every domain
+S37	c25	104	r18	slip of the pen	(A(0) & (x)(y)(A(x)&Z(x)&... -> A(y)) -> (Z(a)->A(a)): one bracket open	closing bracket after A(y)	computed twice	c25:L37,L38	-
+S38	c25	105	r05	claim too strong	every number has a predecessor	every number except 0	computed twice	c25:L42,L43	-
+S39	c25	105	r12	slip of the pen	Φ(a,b,c) & Φ(d,e,c) -> a=d & b=c	b=e	computed twice	c25:L45,L46	p. 109 has the right form
+S40	c25	105	r18	slip of the pen	y ε b stands outside (Ev)(Ey)	bracket after (Ey), closed at the end	computed twice	c25:L49,L50	-
+S41	c26	106	r05	unstated condition	"or also": every pair of b with first member x has second member y	for x in the domain of b	computed twice	c26:L01	outside the domain every y would be the value
+S42	c26	108	r03	slip of the pen	(z) reaches over the first atom only	(z) before a bracket round the whole equivalence	computed twice	c26:L22-L24	not harmless: as written the scheme gives Russell's contradiction
+S43	c27	111	r11-r16	unstated condition	the range of a single-valued class of pairs over a set is that of a set	if the second members are sets	computed twice	c27:L10,L11	removed by supplement 1 on the same page
+S44	c28	115	r06	slip of the pen	(X)(A(X) & X B(X)): a stray X	the second letter without it	computed twice	c28:L08,L09	-
+S45	c28	115	r14	slip of the pen	F(A(a)) without its bracket	F(A(a))	computed twice	c28:L16	-
+S46	c29	119	r01	struck by the writer himself	A->A&B	A&B->A, by way of (X)X	computed twice	c29:L01	struck on the page
+S47	c29	119	r12	struck by the writer himself	an arrow before a refutable member	-	computed twice	c29:L18	struck on the page
+S48	c29	120	r16-r17	unstated condition	the last member (induction) does not name the thing from which it starts	from some thing x; it need not be tied to the first thing, being provably the same	computed twice	c29:L43-L45	p. 121 r20-r22 ties it
+S49	c29	121	r04-r06	struck by the writer himself	every irreflexive relation is contained in an irreflexive transitive one	false already for two things related both ways	computed twice	c29:L49	struck on the page
+S50	c29	121	r17-r19	struck by the writer himself	definition of finiteness that is true in every domain	-	computed twice	c29:L58	struck on the page; in general by hand: put X for Y
+S51	c29	122	r06	slip of the pen	(EY)[ ... without its closing bracket	] at the end	computed once, function read	c29:L74	-
+S52	c30	124	r01	slip of the pen	an & with nothing after it	no &, or the missing third property of an order (connexity)	computed twice	c30:L17	the cut, r02-r08, has connexity
+S53	c30	124	r20-r23	unstated condition	"<" by chains of the first thing is an order in which everything has a successor	on the chain of the first thing only; the others must be put below it	computed twice	c30:L36	a loop outside the chain makes "<" reflexive there

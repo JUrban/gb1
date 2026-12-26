@@ -1,0 +1,13 @@
+r02.4	keep	stellt	92	A blotted sign, then st with -llt.	-
+r03.1	keep	$(Ex)(A(x,y) \& \overline{B(x,y)})$	97	(Ex), large bracket, A(x,y), &, bar over the whole of B(x,y).	x bound, y free: hence a predicate of y, as the row says.
+r03.8	keep	¤	85	A large V-shaped caret, no word: the insertion mark that refers to the leaf numbered 47, where "einschaltung zu s. 45" stands.	Place of the insertion on free predicate variables and induction.
+r06.3	keep	zu	84	A tall slanting stroke with a small upper loop directly before "entschädigen"; the lower loop of "zu" is not visible.	"versuchen, uns dafür zu entschädigen": the infinitive needs it.
+r08.4	keep	ganzen	92	Inserted above the line, 7-shaped sign with -en hook, as in the gallery.	The whole numbers as individuals.
+r08.11	keep	die	88	Small loop on a stem, the usual article.	"die für die variable eingesetzt werden können".
+r10.10	keep	genannte	72	Detached ge-tick, double n-curve and a rising t-stroke.	Refers back to the logical operations of page 45 and 46.
+r10.11	keep	logische	90	Gallery form of "logisch".	Logical formation from Seq and =.
+r10.12	keep	form	76	Large arch ending in an open 2-shaped hook, as gallery "form"; "formel" has a closed ring at the end.	"durch die genannte logische form ... gewonnen": the form is a formula with one free variable (r02).
+r11.1	keep	$Seq$	97	Seq in longhand.	Basic relation.
+r11.3	keep	$=$	96	Two parallel strokes; a blotted sign before it.	Second basic relation.
+r17.1	change	-	85	Two long diagonals cross the whole lower half of the page from r13 to r22; this word lies in the crossed-out field, one diagonal ends on it.	It belongs to "ε_x A(x) ist ein ding, welches nur von A abhängt", which is cancelled.
+r21.1	change	-	85	Second line of the recursion scheme, broken off after y, crossed by the same diagonal.	Unfinished second clause of R(x,y,z), cancelled with the passage; it has no place in the running text.

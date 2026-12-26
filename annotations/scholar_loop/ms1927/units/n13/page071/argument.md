@@ -1,0 +1,10 @@
+# Page 71 (his number 70): argument
+
+* **S1** (r00-r01) *Decision.* From the finite standpoint the identification of consistency with existence is given up. Follows from p. 70 S7-S8. `holds`
+* **S2** (r00.15, r02) *Decision.* Consistency is to be understood in a purely negative sense. `holds`
+* **S3** (r02-r04) *Definition.* Consistency means: the axioms do not lead to a contradiction, or more exactly: inference from the axioms does not lead to one. `holds`. New against p. 70: the notion is now deductive.
+* **S4** (r05-r07) *Consequence.* So a proof of consistency requires the simultaneous consideration of the mathematical axioms and of logical inference, as Hilbert already declared necessary in his Heidelberg lecture (1904). Follows from S3, since the definition speaks of inference. `holds`
+* **S5** (r08-r12) *Claim.* A finite consistency proof is possible in principle if and only if (1) the axioms can be represented by finite objects, (2) logical inference can be represented by finite processes. `holds` as a condition on the statement of the problem (without it the assertion of S3 has no finite sense). Read literally as a sufficient condition for the *existence* of a proof it is not justified; "grundsätzlich" must bear that weight. My comment, not his.
+* **S6** (r13-r15) *Condition 1 is met*: with the logical formula language the axioms can be written down; "that is the one discovery" of the logical calculus. Carried out on pp. 46-47. `holds`
+* **S7** (r16-r18) *Condition 2 is met*: the other discovery is that the courses of proof in logical inference can be reduced to a quite restricted, enumerable series of processes. `holds`; "aufzählbare" is an insertion below the row, its place marked before "reihe".
+* **S8** (r19-r20, p. 72 r00-r01) *Explanation.* A mathematical proof can be formally imitated by a figure, more exactly a sequence of formulas, in which the formation of a formula from the preceding ones is restricted by quite definite formal rules (comparable to rules of a game). `holds`; this is the notion of formal proof defined on p. 86.

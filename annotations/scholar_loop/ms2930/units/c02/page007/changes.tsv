@@ -1,0 +1,17 @@
+r00.4	doubt	wie	98	the short slanting sign of "wie" as in all rows of p. 6; "als" is a flat stroke with a double loop	"dieselbe Wahrheitsfunktion wie" is his fixed phrase
+r03.1	keep	$\underline{(A \lor B)} \,\&\, B\,\&\, \underline{(C \lor B)} \,\&\, \underline{(C \lor A)} \,\&\, C\,\&\, (D \lor A)$	95	this is what the row itself has, read sign by sign; the last two members of the transcribed token stand in the next row (r04)	the eight members; underlined exactly those that are absorbed
+r04.1	keep	$\& \underline{(D \vee B)} \& \underline{(D \vee C)}$	97	& ( D v B ) & ( D v C ), a line under each bracket	rest of the product; both absorbed
+r05.1	keep	$(A \lor B)\,\&\,B$	96	read sign by sign; small dots under A, B, B	absorption
+r06.1	keep	$(A \,\&\, B)\lor B$	96	read sign by sign	absorption, dual
+r07.4	doubt	$B\,\&\,C\,\&\,(A \lor D)$	99	B & C & ( A v D ), every sign clear	what is left after deleting the underlined members
+r08.1	open	Die | -	50	a black blot; whether a word was meant or cancelled cannot be told	as heading the phrase also begins well with "Verbindung"
+r08.4	keep	den	80	not a separate sign: flag at the top of "mit", as in p. 5 r06	grammar
+r08.7	keep	Negation	95	like the cuttings; followed by a full stop	the stop ends the first heading
+r08.8	doubt	-	72	after the full stop an upright stroke that begins at the height of the letters and runs down into the next row; "für" (r12, p. 6 r10) starts at the base line and slants. It is a dividing line like his other separating curves	two entries: "Verbindung mit den Gesetzen der Negation." (left, with A&Ā, A∨Ā) and "Herstellung der konjunktiven und disjunktiven Normalform:"
+r11.5	keep	auf	85	like "auf", with "die" joined below	shift the negation on to the variables
+r12.4	doubt	Rechengesetze	97	one compound, equal to the cuttings of "Rechengesetze" (p. 6 r10, p. 65)	the Rechengesetze für &, ∨ of p. 6 are what step 3 applies; "rechte Gesetze" do not exist
+r12.5	doubt	-	95	second half of the same compound	contained in Rechengesetze
+r15.1	keep	$(\overline{A} \lor B)\,\&\,(\overline{B} \lor A)$	97	bars over the first A and the B of the second bracket	A→B as Ā∨B
+r15.2	doubt	konjunktive	80	same outline as the cutting of "konjunktive"; no r-hook at the foot: ending not written	apposition: nominative "konjunktive Normalform"
+r16.1	keep	$(\overline{A}\,\&\,\overline{B}) \lor (B\,\&\,\overline{B}) \lor (\overline{A}\,\&\, A) \lor (B\,\&\,A)$	97	bars checked one by one	complete product of r15
+r18.1	keep	$(A \,\&\,B) \lor (\overline{A}\,\&\,\overline{B})$	97	read sign by sign	remaining members

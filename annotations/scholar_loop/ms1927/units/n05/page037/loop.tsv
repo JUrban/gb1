@@ -1,0 +1,30 @@
+1	r00.7	ink→argument	Inserted letter.	P above the line with insertion stroke.	keep
+1	r00.13	ink→argument	falls or wenn?	f-stroke, l-hump, small ring: as gallery "falls".	keep
+1	r02.2	argument→ink	A minus sign between "P" and "auf ein ding a" has no sense.	Between P and the auf-stroke there is only empty paper; the nearest stroke is the foot of "auf ein".	change
+1	r02.8	argument→ink	Heredity needs F between a and b.	F(a,b).	keep
+1	r05.6	argument→ink	Conclusion must be about n.	n, two humps.	keep
+1	r07.2	argument→ink	"diese solche beziehung" is not German; the sentence restates the same relation.	Small filled 6-form with a flat straight bar to the right; gallery "selbes" is 6-form plus flat bar, gallery "solche" has a second curl at the end, which is absent here.	change
+1	r07.9	argument→ink	Converse wording: n belongs to the series beginning with m.	n before "gehört", m after "mit".	keep
+1	r08.4	ink→argument	Letter and arguments.	Greek capital Phi with cross bars, (m, n).	keep
+1	r11.3	ink→argument	First argument zero?	Phi(0, n), a clear ring.	keep
+1	r12.6	ink→argument	Same formula.	Phi(0,n).	keep
+1	r12.7	ink→argument	Doubted by the chain.	Tall b with loop and arch, as gallery "besteht" and r13.11.	keep
+1	r12.8	argument→ink	The reading has "wenn" twice ("wenn wenn also").	Only one w-n sign stands here, above the line, held by the insertion fork; it is the same sign that is counted as r11.5.	change
+1	r11.5	ink→argument	The inserted sign.	wenn above the line, with insertion fork before "also".	keep
+1	r13.3	ink→argument	Inserted letter.	a above the line with insertion stroke after "anzahl".	keep
+1	r13.10	argument→ink	The counted things are the m, so m must be the first argument.	Phi(m,n).	keep
+1	r13.17	argument→ink	Order of the arguments: a follows n.	F(n,a).	keep
+1	r15.1	ink→argument	Formula in the definition of the successor.	Phi(m,n); below, "prädikat von m" is underlined.	keep
+1	r16.9	ink→argument	Series.	0, 1, dots, n.	keep
+1	r17.3	ink→argument	Formula.	(n+1), then -zähligen.	keep
+1	r18.1	argument→ink	"die existenz einer folgenden bewiesen": the article asks for -n.	f-l-g-e outline, the same form as gallery "folgenden"; no separate ending.	change
+1	r20.5	ink→argument	Formula.	Phi(m,n).	keep
+1	r20.7	argument→ink	"und durch der endlichen anzahl" is ungrammatical; wanted: "derjenigen" (sc. definition).	e-loop and separate long rising l-stroke; "durch" would be one closed d-loop with an arched top; identical with page 34 r01.13.	change
+1	r21.7	ink→argument	fast or something else?	f-stroke with a loop and long t-rise.	keep
+1	r23.1	ink→argument	Doubted by the chain.	e-form "das(s)", inserted in a box above r24.	keep
+1	r23.8	ink→argument	Doubted by the chain.	Small high wave, as "den" on page 38 r03.	keep
+1	r23.9	ink→argument	Doubted by the chain.	s-n-g-o train followed by a long p-hook: the first part is that of the gallery "ausgangsformel", the second the hook of the gallery "punkt".	keep
+2	r23.10	argument→ink	After "den ausgangspunkt": bildet, liefert or gibt?	Upright stroke with a hook at the top and a flat foot: as gallery "liefert"; "bildet" (gallery) is a v-form with e-loop, "gibt" an x-form with rise.	change
+2	r23.11	ink→argument	Doubted by the chain.	f-stroke, two humps, r-hook, half covered by the box line.	keep
+1	r24.15	ink→argument	Formula at the edge.	Phi(m,n), comma blotted.	keep
+1	r25.7	ink→argument	The letter in the insertion.	m under the line, in the box "eines dinges m".	keep

@@ -1,0 +1,16 @@
+1	r15.7	argument→ink	a0 may be 0, but whole numbers begin with 1: "(>= 0)", "(auch 0)", "(eventuell 0)"?	Bracket, J-like sign, 0, bracket. No > and no bar below	open
+2	r15.7	ink→argument	Which short word is the J-like sign?	Sign with a slanting bar at the top and a stroke curving down to the left like a J, then 0, all in brackets; identical with "eventuell"/"evt" in the gallery.	change
+1	r04.14	argument→ink	Definition of the real is by Normalmenge; does r04 have it?	"normal" followed by a long descender with o-l-g, as "folge", "folgen", "folgt" in the gallery; r05.5 "normalmenge" has the double wave of "menge"	keep
+1	r17.13	argument→ink	"vorkommen" (the numbers) or "vorkommt" (the greatest)?	Arch closing with the short bar, as "vorkommt" in the gallery; "vorkommen" has a further wave	keep
+1	r06.2	argument→ink	"zahlen aus M" or "mengen aus M"?	Double wave with final n: "mengen"; "zahlen" would begin with a loop below the line	keep
+2	r06.12	ink→argument	"diejenige" against "derjenigen"	e-loop, tall stroke, short foot; pronoun of "menge, welche"	keep
+1	r18.1	argument→ink	Index n prime, needed for the recursion step	b with index n and a small stroke at upper right	keep
+1	r20.4	argument→ink	a with index n prime	a with index n and a small stroke	keep
+1	r20.1	ink→argument	Blotted sign between a0 and =	Comma and a second a cancelled; reads a0 = b0	keep
+1	r21.4	argument→ink	The other case must give 1	b, index n prime, =, 1, full stop	keep
+2	r00.9	ink→argument	Name of the axiom	Outline of "axioms" exactly as in the gallery; 7.) clear; a blotted small sign between "standpunkt" and "des"	keep
+2	r02.2	ink→argument	Overwritten sign	"zu" corrected to "in" when "gehört" was struck and replaced by "vorkommt"	keep
+2	r12.7	ink→argument	Sign after the word	Bar inked twice above the full stop: a small cancelled word; nothing to be read	keep
+3	r18.9	ink→argument	Small insertion above a blotted "den"	Wave and rising stroke, the same as p. 17 r16.11	keep
+3	r21.10	ink→argument	Two words, one outline	"in" and "die" joined, after a blotted sign; "form" follows	keep
+3	r07.3	ink→argument	"durch den" or "durch denjenigen" before the inserted words	Outline of "durch" with a small wave below for "den", then the insertion bracket	keep

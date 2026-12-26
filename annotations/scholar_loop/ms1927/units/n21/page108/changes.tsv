@@ -1,0 +1,21 @@
+r00.1	keep	52)	95	Page number "52.)" followed by a full line of 13 outlines that the text of this page does not carry.	The line is the end of an insertion for ms p. 46; whole.md prints it at the foot of page 50 and r01 continues it; no word is lost.
+r01.1	keep	funktionen	92	f-stroke, n, k-t rise and raised -n; same outline as inside the compound in r00.	Closes the inserted clause on recursion: values obtained by substitution from preceding functions.
+r03.3	keep	$R$	97	Latin capital R.	The relation defining a real number.
+r03.7	keep	$S(R)$	97	S, bracket, R, bracket.	The condition on R introduced on ms p. 46.
+r03.11	keep	46	95	"S. 46.)" clearly written.	S(R) is indeed introduced on ms p. 46.
+r06.11	keep	einheitliche	70	Long ein-wave, descending stroke, small hook and forked end (-liche); h and t are not separately visible.	One system now covers integers, reals and set theory.
+r08.11	keep	wieder	95	Epsilon-shaped sign, identical with the four gallery cuttings.	Back at an axiom system again.
+r10.9	keep	jedenfalls	94	j-stroke crossed by loop with f-descender, identical with the gallery cuttings.	The existence claim is in any case no easier to see.
+r15.10	keep	wenn	88	Small w-n sign as in the gallery.	Introduces the hypothesis on correlated things.
+r15.11	keep	$a$	96	Latin a.	First member of the correlated pair.
+r15.13	keep	$a'$	96	Latin a with a prime.	Second member of the pair; slip? the formula also needs b, b', which the ink does not have.
+r15.15	keep	die	82	Small looped sign for die, not a letter b.	slip? the step wants "b, b'" as a second correlated pair before or here; only the article is written.
+r16.5	keep	$Seq(a, b)$	95	Seq (a, b) in Latin letters.	Successor relation in the first system.
+r16.7	keep	$Seq(a', b')$	95	Seq (a', b') with both primes visible.	Its image in the second system.
+r19.9	keep	deren	88	d-loop with short n-wave, as gallery deren.	Relative clause: each of which.
+r19.11	keep	den	94	Short raised wave, the sign for den.	Dative article to the axioms.
+r19.13	keep	axiomen	90	Full outline of axiom with an -en hook.	Dative plural required.
+r19.14	keep	axiomen	70	The same outline once more, lower and smaller at the edge of the sheet; not struck.	slip? dittography at the line end; the sentence needs the word once.
+r20.4	keep	skolem	97	Longhand Th. Skolem.	Skolem 1922.
+r22.16	open	nachträglich | einheitlich | einfach | sogar	15	Small n-wave rising to a sharp peak, straight descender without loop, small hook and rising end like -lich; not sogar (gallery: s-loop, g, r).	Adverb to abzählen; the theorem (countable model) does not depend on it.
+r22.17	keep	abzählen	94	Dot (ab-), z-loop, l, n; underlined together with the dot.	Countability is the point of the theorem, hence the underline.

@@ -1,0 +1,21 @@
+r03.12	change	Anordnung	94	low middle, no tall stroke; like the cuttings of Anordnung and Wohlordnung	in der ursprünglichen Anordnung
+r13.4	change	Abundante	95	wave a, b-stroke, und-loop, nt	wird durch Hinzufügung eines Elements im Vorderglied erklärt
+r13.9	change	abundant	95	wave a, b-stroke, und-loop, nt	wird durch Hinzufügung eines Elements im Vorderglied erklärt
+r17.4	change	inabundanten	95	detached in, dot = ab, then b, und-loop, nt; one word (covers tokens 4-15)	eines unabhängigen inabundanten Axiomensystems
+r17.5	change	-	95	belongs to r17.4	see r17.4
+r17.6	change	-	95	belongs to r17.4; tokens 6-14 are an editor's remark, not ink	see r17.4
+r17.7	change	-	95	belongs to r17.4; tokens 6-14 are an editor's remark, not ink	see r17.4
+r17.8	change	-	95	belongs to r17.4; tokens 6-14 are an editor's remark, not ink	see r17.4
+r17.9	change	-	95	belongs to r17.4; tokens 6-14 are an editor's remark, not ink	see r17.4
+r17.10	change	-	95	belongs to r17.4; tokens 6-14 are an editor's remark, not ink	see r17.4
+r17.11	change	-	95	belongs to r17.4; tokens 6-14 are an editor's remark, not ink	see r17.4
+r17.12	change	-	95	belongs to r17.4; tokens 6-14 are an editor's remark, not ink	see r17.4
+r17.13	change	-	95	belongs to r17.4; tokens 6-14 are an editor's remark, not ink	see r17.4
+r17.14	change	-	95	belongs to r17.4; tokens 6-14 are an editor's remark, not ink	see r17.4
+r17.15	change	-	95	belongs to r17.4	see r17.4
+r18.5	change	abundanter	95	wave a, b-stroke, und-loop, nt	Vermeidbarkeit abundanter Sätze
+r19.1	change	inabundanten	94	in joined before the wave, then the stem of r18.5	beim Beweis von inabundanten Sätzen
+r21.3	change	zB	96	long looped z and small b-hook (covers tokens 3-4)	Es sei zB A aus B ableitbar
+r21.4	change	-	95	second letter of zB; no rising stroke as in bei	see r21.3
+r21.6	change	aus	90	smooth S with full bowl as p. 35 r17, r20, r22	see r21.3
+r23.6	change	abundant	95	wave a, b-stroke, und-loop, nt	A -> B ist hier abundant, weil B bereits gilt

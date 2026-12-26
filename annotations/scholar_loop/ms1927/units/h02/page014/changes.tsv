@@ -1,0 +1,25 @@
+r01.12	keep	$M+X=(k)$	99	All signs clear.	Archimedean axiom M < (k).
+r02.1	keep	lösbar	95	Same lös- as in the next box, with -bar.	"M+X=(k) lösbar ist".
+r14.3	keep	hiernach	80	First sign as in hiermit, then nach; demnach would begin with the small upright hook of dem.	M as least bound is inferred from axiom 7.
+r14.5	keep	kleinste	98	Same outline as in the gallery.	Supremum property.
+r14.8	keep	grösser	97	Usual outline.	M exceeds all (m/n) of the set.
+r15.4	keep	$(\frac{m}{n})$	99	Fraction in brackets.	The rationals of the normal set.
+r18.8	keep	$(m,n)$	99	Clear; a small sign before it is struck.	Pairs of the normal set.
+r19.13	keep	übereinstimmen	93	über- crossed, long line, raised ending; ending hardly written.	The pairs coincide with those below M.
+r20.1	keep	mit	95	Tall narrow outline of mit, joined to the next word.	"übereinstimmen mit".
+r20.2	change	denjenigen	90	After the wave of den the pen rises to a short tall stroke, the jenig- of dasjenige and derjenigen; bare den would end in the wave.	Antecedent of "für welche (m/n) kleiner ist als M".
+r21.4	keep	$(\frac{m}{n})$	99	Clear.	(m/n) < M.
+r21.7	keep	$M$	90	M whose last stroke ends in an extra loop; no index.	Same M as in r19.
+r27.1	keep	loslösung	92	Long l, two loops, -ung.	The axioms are detached from the definition.
+r27.4	keep	definition	96	Initial loop of de- under the line, as in the gallery.	Definition of the reals by normal sets.
+r27.6	keep	statuierung	72	Looped high st- stem, two raised points, -ung; aufstellung would begin with auf.	Laying down 1)-7) as axioms.
+r29.2	keep	selbstständiges	88	selbst with raised stroke, then ständ-, final s.	Independent axiom system.
+r29.3	open	axiomensystem | axiomsystem	55	axiom with a final wave, then system: the same outline as r30.3.	Either word fits; only consistency with r30.3 speaks for the first.
+r29.4	keep	möglich	96	Long shallow curve with the small point, as in the gallery.	Such an axiom system is possible.
+r30.3	keep	axiomensystem	85	axiom with final wave, system.	Object of the reduction.
+r30.6	keep	tiefere	82	t-stem with two points at the foot; ending not written.	The magnitude axioms lie below 1)-7).
+r30.7	keep	schicht	82	sch with descender and raised narrow final loop.	Layer of axioms.
+r30.11	change	denen	82	Raised sign with two waves; den has one.	Pronoun for "axiomen" with the genitive "der grössenlehre".
+r30.13	keep	grössenlehre	92	gröss- followed by lehr-.	Theory of magnitudes of page 9.
+r30.14	keep	zurückgeführt	88	zurück clear, führ- cut by the edge of the paper.	Verb of "wird ... auf ... zurückgeführt".
+r24.13	keep	1	99	Figure 1.	Whole numbers begin with 1.

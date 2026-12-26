@@ -1,0 +1,1 @@
+claims listed 42; PASS 31; FAIL 0 (one first formalisation failed, L32a); not checkable 11; repairs shown in the ink 2 words (1 ledger line, L42)

@@ -1,0 +1,4 @@
+# formulas that were changed in this reader's page text on purpose, as a control (page, token, kind, original, planted)
+p042	r12.11	sign	$(w \to a) \to ((w \to b) \to (w \to a \& b))$	$(w \to a) \to ((w \to b) \to (w \lor a \& b))$
+p042	r17.2	sign	$(a \to f) \to ((b \to f) \to (a \vee b \to f))$	$(a \to f) \to ((b \to f) \lor (a \vee b \to f))$
+p042	r10.1	letter	$(A \seq B) \seq((A \seq C) \seq(A \seq B\,\&\,C))$	$(A \seq A) \seq((A \seq C) \seq(A \seq B\,\&\,C))$

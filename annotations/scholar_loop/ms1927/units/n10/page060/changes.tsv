@@ -1,0 +1,14 @@
+r00.5	keep	primzahlen	95	Big bracket-like pr, z with loop, final wave -en.	The p_i are primes.
+r01.6	keep	$< 2$	98	Clear.	1+1/p+...+1/p^n < 2.
+r01.11	keep	$< 2^k$	98	Clear, k raised.	k factors, each < 2.
+r03.5	keep	$n \leq 2^{(2^{k+1})}$	97	Rewritten after a struck 2^{(2^k)+1}.	Number of doublings needed is 2^{k+1}.
+r04.2	keep	dieser	80	The sign ends in the thick r-hook of "dieser".	slip? "In diesen" (numbers) is what the sentence needs.
+r04.9	keep	$(2^{k+1})$	96	k+1 written over a blot.	2^m > N for m > 2^{k+1}.
+r05.1	keep	$= 2^{k+1}$	97	Clear, led by a line to the end of row 7.	Choice of the exponents.
+r12.1	keep	$2^k > \prod_{\nu=1}^{k} (1 + \frac{1}{p_\nu} + \dots + \frac{1}{p_\nu^{(2^{k+1})}})$	96	Read sign by sign; index nu clear.	Upper bound of the product.
+r14.1	keep	$> \sum_{n=1}^{2^{(2^{k+1})}} \frac{1}{n} = 1 + \frac{1}{2} + (\frac{1}{3} + \frac{1}{4})$	96	Upper limit stands in the small row above the sum.	The product contains all these reciprocals.
+r17.1	keep	$+ \dots + (\frac{1}{2^{(2^{k+1}-1)}+1} + \dots + \frac{1}{2^{(2^{k+1})}})$	95	Read sign by sign.	Last dyadic block.
+r20.1	keep	$> \frac{1}{2} (2^{k+1}) = 2^k$	98	Clear.	2^{k+1} blocks, each at least 1/2.
+r22.9	keep	ganz	85	Short hook identical with "ganz" in the gallery.	Emphasis: wholly in the finite.
+r25.4	keep	grössere	88	Long flat start, angular descent, r-hook, as in the gallery; "andere" has a small loop.	A prime greater than the first k primes; gives the bound for the next prime.
+r26.12	keep	beengt	68	be-sign with a foot (not the bare slash of ge-), low ng-hook, long t.	Restriction by the finite inference; "behindert" on S. 53 would show h and d.

@@ -1,0 +1,4 @@
+r08.1	doubt	$A\,\&\,B \seq A$	97	the first letter is the script A with its cross stroke, the same shape as the A after the arrow; the B after & is quite different	L06, L07
+r09.1	doubt	$(X)(Y)(X\,\&\,Y) \seq A$	97	no bar: the long line above starts left of the formula, stands clear of it, runs on past the A and belongs under r08 as the line of the inference	L08
+r11.1	doubt	$\seq (Ex)(A(x) \,\&\, \overline{A(x)})$	97	between the two members the looped & as in r08; not the small open v of r13	L21
+r14.2	doubt	$(Ex)(A(x) \,\&\, \overline{A(x)}) \seq (X)(x)X(x)$	97	looped & between A(x) and the barred A(x), against the v in r13 directly above	L18, L20, L21

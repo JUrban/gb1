@@ -1,0 +1,35 @@
+r03.1+	doubt	$\mathfrak{A}(x, y, z) : z = (y)$	95	the formula stands plainly after "Insbesondere"; the transcription has a gap here	the instance of 𝔄 that yields a + n
+r04.3	keep	$a + n$	95	written above a cancelled n + a	start value a, n steps
+r04.4	keep	dasjenige	90	same outline as the transcribed "dasjenige" on 108.r05	antecedent of "welches"
+r04.8	keep	zweites	92	"zweite" cuttings plus the loop of -es, as in 109.r10	second member of the pair
+r05.4	keep	$(n, f(n))$	92	two closing parentheses; the letter is f here without question	the pair of page 106 r23
+r05.9	change	$\mathfrak{A}$)	93	a closing parenthesis stands after 𝔄 and before "auftritt"	closes "(für dieses a und 𝔄"; "auftritt" belongs to the relative clause
+r05.10	keep	auftritt	85	"auf" + "tritt", full stop	verb of the relative clause
+r07.1	keep	wählen	72	w (as in "wir" next to it) with a small loop for l; unlike "setzen" and "nehmen"	a new choice of 𝔄 and a
+r07.5	keep	$\mathfrak{A}(x, y, z) : z = y + b$	92	the last letter is a b, tall loop, over an earlier a	the step adds b; a is used for the start value in the next row
+r08.4	keep	die	90	under a cancelled piece	die Zahl 0
+r08.5	keep	Zahl	92	same as the cuttings	start value 0
+r08.12	keep	$b \cdot n$	90	b over an earlier a, dot, n	f(0) = 0 and f((n)) = f(n) + b give b·n
+r09.1	keep	usw.	95	same as the three cuttings of "usw" shown at r18	further recursive functions
+r10.1	change	-	60	the outlines are "für Zahlen", inserted above r11/r12	already typed as r11.3-4; to be dropped here so that it does not appear twice
+r11.2	keep	„kleiner“	85	the same outline in r16; quotation marks	the relation being defined
+r12.1	keep	$a \leq b$.	95	< with two strokes under it	the relation defined; < comes in r13
+r12.2	keep	Abkürzung	95	same as the cutting shown at r17	definition as abbreviation
+r12.7	keep	den	92	same as the cuttings of "den"	unter den Zahlen
+r12.8	keep	Zahlen	80	the outline ends as in "Zahl"; the -en is not visible	slip? or ending not written: "unter den" asks for the plural
+r13.1	keep	$0$	85	blotted oval with the exit stroke of his 0	von 0 bis b
+r13.2	keep	bis	88	same as 106.r15.4	initial segment
+r13.5	keep	$a < b \sim (a \leq b \& a \neq b)$	95	read sign by sign	correct
+r14.1	change	Eigenschaften.	90	the small hook at the foot is that of the three "eigenschaften" cuttings and of r19.9; full stop	the properties of the order are only named
+r15.1	keep	Brüche.	85	br + ch; the same outline in r16, r18, r19	pairs of numbers, order and equality by cross products
+r15.2	keep	geordnete	88	ge + ordn + -ete, final tick	m and n play different parts in r17
+r15.6	keep	$\neq 0$.	95	plain	numerator and denominator both different from 0: positive fractions
+r16.5	keep	$(m, n) < (p, q)$	95	plain	numerator first, see r17
+r17.3	keep	$q \cdot m < p \cdot n$	95	plain	m/n < p/q
+r18.1	keep	Gleichwertigkeit	75	begins like "gleichbedeutend"; then w-r-t and a high ending, longer than "Gleichheit" would be	(m,n) and (p,q) need not be the same pair
+r18.4	keep	$q \cdot m = p \cdot n$	95	plain	m/n = p/q
+r19.8	keep	vier	85	like cuttings 1 and 3 of "vier"	four properties of a cut
+r21.1	keep	(Verweis	82	ver + the ending of "hinweis"	reference
+r21.4	keep	nächstens	68	n-ch-st-s; no cutting	a book about to appear
+r21.5	keep	erscheinende	72	er-sch + long stroke + ending; no cutting	participle before "Buch"
+r21.8	open	Landau.) | ⟨Name⟩.)	50	no cutting; the outline v-e-s begins like "bildet" and does not show an obvious L	fits Landau, Grundlagen der Analysis (1930), but that is outside knowledge

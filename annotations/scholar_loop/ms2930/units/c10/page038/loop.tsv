@@ -1,0 +1,9 @@
+1	r08.4-5	argument→ink	what are the "triviale Sätze die aus Sätze"?	one s-shaped sign between the two "Sätze": und	doubt
+1	r14.8	argument→ink	a_{k+l}->a_k is dependent for l>1, why should it remain?	digit 1, not l	doubt
+1	r13.2	argument→ink	is l meant here?	clear l with loop, the second one written over another sign	keep
+1	r06.4+	ink→argument	formula right of "lautet:" absent from the tokens	a_0->a_k, brace, k,n=1,2,3...	doubt
+2	r02.2	argument→ink	does k start at 0 or 1?	drawing: no arrow head between 1 and 0; k=1,2,3	keep
+2	r22.1	argument→ink	k-1 or k+1 in the overwritten index?	k-1; same formula clean on p. 39 r03	keep
+2	r03.1	ink→argument	beides?	beide + -es loop	keep
+2	r17.4-5	ink→argument	endings	n-wave on both	doubt
+3	all	argument→ink	completeness and independence derived (S7-S9)	nothing new	keep

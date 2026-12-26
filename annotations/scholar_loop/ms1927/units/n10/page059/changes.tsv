@@ -1,0 +1,20 @@
+r01.1	keep	$(b+c)+b = b+(b+c)$	98	All signs clear.	a+b = b+a with a = b+c substituted.
+r01.4	keep	$b+c = c+b$	98	Clear, framed by an insertion line.	Symmetric form of the reduced equation.
+r04.7	open	derselben | der | dieser	55	After the loop of "der" there is a further small hook with a thick up-stroke, which plain "von der" (page 61, row 10) lacks.	"von derselben Form wie die zu beweisende" is the idiom; "der ... wie" is possible.
+r04.10	keep	die	92	Single slanting loop, the sign for "die".	Article to "zu beweisende".
+r06.5	change	anfänglichen	70	Wave (an), long f-rise from below, n-hook and an extra final wave with hook as in "-lichen"; "verfahren" is shorter and ends after the n.	(b+c) = a is a part of the initial figure a+b; a feminine adjective in the genitive is needed.
+r06.12	keep	abspaltung	80	Dot for ab-, looped sp, l, long hanging -ung.	The descent takes summands away.
+r07.2	keep	1	85	Plain figure 1, repeated in the struck words behind it.	Each step removes at least a 1, and numerals are built by appending 1.
+r09.6	keep	direkter	80	High end with a thick short down-stroke, the ending -er.	Second, more direct argument.
+r15.20	change	schluss	60	sch with a closed round loop and no further stroke, like "schluss" in the gallery; "schliessen" carries a stroke on top of the loop.	Both fit the sentence ("im finiten ... zulässig"); the outline decides.
+r16.13	keep	$(a+b)\cdot c = ac+bc$	97	All signs clear.	Right distributivity from commutativity of addition.
+r18.2	keep	division	82	d-loop, v, s-loop and the hook of -ion as in "induktion".	Heading of what follows; struck beside it is a definition of q(a,b), r(a,b).
+r19.1	keep	ist	93	Raised small sign for "ist".	Verb of "in der Reihe ... ist zuerst eine".
+r20.3	keep	$\geq a$	97	> over two strokes, then a.	First multiple reaching a.
+r21.2	keep	$b\cdot q < a < b(q+1)$	97	Clear after the struck q·b<.	a lies strictly between two consecutive multiples.
+r22.1	keep	$a = b\cdot q + r < b\cdot q + q, r < q$	85	q with clear descender in both places; a small sign like = stands low before <.	slip? b(q+1) = b·q+b, so b·q+b and r<b would be correct.
+r24.6	keep	$11, 111, \dots, a$	97	Strokes counted: two, three.	The search starts at 2, so the divisor 1 is excluded.
+r25.12	keep	$1\cdot 2 \dots n+1$	95	Clear in the box.	Euclid's number n!+1.
+r26.8	keep	ist	93	Raised small sign after "Zahl".	Verb of the sentence.
+r27.19+	open	unbeschränkt | unbestimmt | unbewiesen	30	A word follows that the reading omits: s-sign (un- or aus-), be-, looped descender, small loop, faint rise ending in a dot; its start matches "unbeschränkte" on page 61, row 4.	A predicate to "diese zunächst" is needed; from the finite standpoint the claim is at first without a bound.
+r25.10+	change	aber man	70	At the end of row 27, before the arrow that runs to "betrachte", stand the wedge for "aber" (thick) and the sign for "man".	Without a subject "betrachte" hangs in the air.

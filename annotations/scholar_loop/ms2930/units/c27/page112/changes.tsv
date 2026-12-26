@@ -1,0 +1,34 @@
+r01.2+	doubt	dann	93	eight outlines for seven words: between braucht and nur stands the sign of dann, the same as twice in r16	after the definition on p.111 only the two substitution axioms remain: es braucht dann nur noch
+r02.1	keep	~~$a	95	a=b → (x)(a ε x → b ε x), struck; one blotted sign before the second arrow	fits the step
+r04.1	keep	$a = b \& a \varepsilon c \to b \varepsilon c$	98	a = b & a ε c → b ε c	not derivable from the definition, hence demanded
+r05.1	keep	$a = b \& a \eta c \to b \eta c$	98	a = b & a η c → b η c, both times the long-tailed eta	the same for classes
+r06.2	keep	a)	88	small a) set lower	series a) b) c)
+r06.5	keep	Bildung	90	like Bildungen without its ending	fits the step
+r06.6	keep	eigentlicher	93	like eigentlichen with the raised r-ending; unlike endlichen	the Mengen of group III as against the Mengen-Dinge
+r07.1	keep	$m$,	98	m	fits the step
+r07.2	keep	$n$	97	n	fits the step
+r07.6	keep	durchschnittes	93	like Durchschnitt p.110 r03 with s-ending; a struck sign before des	union by de Morgan
+r07.8	keep	Restmenge	93	same as p.110 r04	fits the step
+r07.9	keep	herstellen.	85	her + st + len	fits the step
+r08.1	keep	b)	93	b)	fits the step
+r08.3	keep	Existenz	85	ex-st beginning with raised z	fits the step
+r08.5	keep	nachbereichs	95	nach + bereichs as p.111 r14	range = domain of the converse
+r08.6	keep	braucht	95	raised hook like braucht	fits the step
+r08.7	keep	nicht	97	like nicht	fits the step
+r09.1	change	c)	90	small letter, like c in r04	fits the step
+r09.4	keep	Forderungen	90	forder- with ung-ending	fits the step
+r09.5	keep	7)	95	7 with cross-stroke	the axioms 7) and 8) of p.110
+r09.7	keep	8)	95	8	fits the step
+r09.8	keep	braucht	72	the raised hook of braucht with a long t-stroke, which the cuttings do not have; unlike bekommt, genügt, fordert	fits the step
+r10.6	keep	$((x,y),z)$	97	((x,y),z)	fits the step
+r10.7	keep	stets	93	like stets	fits the step
+r10.10	keep	der	95	der written above with an insertion mark	fits the step
+r10.11	keep	$(x,(y,z))$.	97	(x,(y,z)), three brackets as typed	re-bracketing suffices, see S6
+r12.9	keep	jede	80	like jede; no r visible, the sense wants jeder (ending not written)	fits the step
+r15.2	doubt	der	82	looped sign like der, unlike the open angle of von, which stands at the end of the same row	Definition der [struck word] Ordnungszahlen
+r16.11	keep	vollzählige	93	voll + zählig, as r17, r20	fits the step
+r16.12	keep	echte	88	e-ch-t	without echte, a itself would be an element of a
+r18.9	doubt	Elementen	95	e-l-m-t outline of Element with raised en, as in the same row twice; quite unlike enthält and enthalten (en-t-h-l-t); the second cutting of enthalten is this very place	zugleich mit jedem Element c auch die Elemente von c zu Elementen hat: only so is the sentence grammatical
+r19.6	doubt	vorher | vorhin	52	vor + h with final hook, open to vorher (like vorhergehenden, daher) and vorhin; unlike vorhanden	refers to the axiom of r12-13
+r19.8+	doubt	von	96	the open angle of von stands just below the line between Axioms and Neumann	des ... genannten Axioms von Neumann
+r20.7+	doubt	auch	93	so, wie, then the outline of auch, then jedes, ihrer: five outlines for three tokens	so wie auch jedes ihrer Elemente

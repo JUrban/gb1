@@ -1,0 +1,9 @@
+# Page 73 (his number 72): argument
+
+* **S1** (r00) The solution necessarily involves a kind of renunciation. `holds` (from p. 72 S8: one cannot show as true what one does not believe)
+* **S2** (r01-r03) Kant does not want to show positively that reality behaves in accordance with those principles, but only that in the course of our experience we cannot come into collision with them. (Whether he succeeded is left open.) `holds`
+* **S3** (r04-r06) So Hilbert too does not want to show positively that there is a system of things with the connection-properties which the axioms of analysis demand, but only that in operating with the idea of such a system we do not come to contradictions. `holds`: this is the renunciation of p. 71 S1-S2 (existence given up, negative sense kept).
+* **S4** (r07-r08) A further analogy: Hilbert's proof theory demands the confrontation of mathematics and metamathematics. `holds`
+* **S5** (r09-r11) *Definitions.* Mathematics = the ordinary mathematics to be founded, translated into the formal. Metamathematics = the finite theory which is to furnish a consistency proof for it. `holds`
+* **S6** (r11-r13) This corresponds to the opposition of critique and system in Kant's philosophy, worked out more sharply by his pupil Fries and recently by Nelson: system ~ mathematics, critique ~ metamathematics. `holds`; the clause lacks its "ist" (slip or ellipsis).
+* **S7** (r14-r18) *Programme.* Before approaching the consistency proof two things are to be considered, corresponding to the two points of p. 71: (1) how can logical inference be formalised? (2) how are the axioms of arithmetic formalised? This order is preferable to the earlier one. `holds`: p. 71 had axioms = 1, inference = 2; here it is reversed, which is what r18 says; page 111 (his 73, the next page) and p. 74 begin with propositional inference, pp. 114 and 82 take up the axioms.

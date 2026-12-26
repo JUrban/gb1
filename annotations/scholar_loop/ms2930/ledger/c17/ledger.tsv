@@ -1,0 +1,70 @@
+L01	068	r01.3	provable	(x)A(x)->(Ex)A(x) is a formula of the calculus	(all x. A(x)) -> ex x. A(x)	PASS	-	-	holds as read	-	derivation supplied, not on the page; no countermodel up to 4 is evidence, the derivation is the proof
+L02	068	r01-r02	domain	The formula presupposes that the domain has at least one thing	same formula in domains of 0 and 1	PASS	-	-	holds as read	-	-
+L03	068	r06-r07	step	With the Aristotelian presupposition 'some A are B' follows from 'all A are B', and 'there is an A' from that	(all x. (A(x)->B(x))) & (ex x. A(x)) -> ex x. (A(x) & B(x)); (ex x. (A(x) & B(x))) -> ex x. A(x)	PASS	-	-	holds as read	-	no countermodel up to 3; for one-place formulas with two letters four things would decide it; the inference is elementary
+L04	068	r08.3	other	The formula represents the inference of r06-r07 schematically	under all x. (A(x)->B(x)): (ex x. B(x)) <-> (ex x. (A(x) & B(x)))	FAIL	r08.3: last member (Ex)B(x) -> would be (Ex)A(x) or (Ex)(A(x)&B(x))	not shown 98	fails on the paper	-	the last letter is a plain B; the struck draft in r05 had the letter that fits; T row; loose drafting, the point of r09 is untouched
+L05	068	r08-r09	domain	The formula of r08 does not hold for us	(all x. (A(x) -> B(x))) -> ex x. B(x)	PASS	-	-	holds as read	-	a countermodel refutes; underivability by p. 84
+L06	068	r05	domain	The struck formula of r05 would serve r09 equally	(all x. (A(x) -> B(x))) -> ex x. A(x)	PASS	-	-	holds as read	-	struck on the paper; nothing depends on it
+L07	068	r10-r11	domain	Aristotle's universal judgement must not be represented as with us	(all x. (A(x) -> B(x))) -> ex x. (A(x) & B(x))	PASS	-	-	holds as read	-	-
+L08	068	r14.1	provable	The formula will be derived	(A -> ex x. B(x)) -> ex x. (A -> B(x))	PASS	-	-	holds as read	-	no countermodel up to 4 is evidence, the derivation is the proof
+L09	068	r15.1	axiom	Identical formula, start of the derivation	B(a) -> (A -> B(a)) instance of B -> (A -> B)	PASS	-	-	holds as read	-	-
+L10	068	r16.1	axiom	Starting formula for (Ex)	(A -> B(a)) -> ex x. (A -> B(x)) instance of C(a) -> ex x. C(x)	PASS	-	-	holds as read	-	-
+L11	068	r17-r18	step	Under the bar: follows from r15 and r16	chain(r15, r16) = B(a) -> ex x. (A -> B(x))	PASS	-	-	holds as read	-	-
+L12	068	r19.1	step	Follows from r18	schema (Ex): (ex x. B(x)) -> ex x. (A -> B(x))	PASS	-	-	holds as read	-	first version of the schema test asked that x occur nowhere in the premise and failed here; corrected once: x must not occur in the member that is bound (p. 63 has a condition on a only)
+L13	068	r20.1	axiom	Identical formula	~A -> (A -> B(a)) instance of ~A -> (A -> B)	PASS	-	-	holds as read	-	-
+L14	068	r21.1	step	Follows from r20 (with r16)	chain(r20, r16) = ~A -> ex x. (A -> B(x))	PASS	-	-	holds as read	-	r16 is used a second time without being repeated
+L15	068	r22.1	step	Follows from r21 and r19	schema of the disjunction: ~A | (ex x. B(x)) -> ex x. (A -> B(x))	PASS	-	-	holds as read	-	-
+L16	068	r23	step	By the last word r22 passes into r14	~A | F replaced by A -> F in the front member of r22 = r14	PASS	-	-	holds as read	required	first: the word is not decided by the program, but r22 differs from r14 and exactly this transformation closes the gap; no second look at the word
+L17	068	r01.3	reading	first: formula variable A for the Fraktur letter	A(x) as formula variable; as any formula, e.g. A(x) & ~B(x)	PASS	-	-	holds as read	allowed	first: both readings give the same claims; the ink decides it, not the calculation
+L18	069	r05	step	Substitution in A v not-A	A(a,b) | ~A(a,b) instance of A | ~A	PASS	-	-	holds as read	-	-
+L19	069	r06	step	Prefixing (y)	all y. (A(a,y) | ~A(a,y)) from r05	PASS	-	-	holds as read	-	-
+L20	069	r07	step	Prefixing (x)	all x. all y. (A(x,y) | ~A(x,y)) from r06	PASS	-	-	holds as read	-	-
+L21	069	r08.2	provable	Obtained likewise from a formula of the propositional calculus	all x. all y. (A(x,y) -> (B(x) -> A(x,y)))	PASS	-	-	holds as read	-	two steps supplied
+L22	069	r09.1	provable	Likewise	all x. all y. all z. (A(x) -> (B(y,z) -> A(x)))	PASS	-	-	holds as read	-	three steps supplied
+L23	069	r10.2	axiom	Starting formula	(all x. all y. all z. A(x,y,z)) -> all y. all z. A(a,y,z)	PASS	-	-	holds as read	-	-
+L24	069	r11.1	axiom	Starting formula	(all y. all z. A(a,y,z)) -> all z. A(a,b,z)	PASS	-	-	holds as read	-	-
+L25	069	r12.1	axiom	Starting formula	(all z. A(a,b,z)) -> A(a,b,c)	PASS	-	-	holds as read	-	-
+L26	069	r13-r14	step	Under the bar: follows from r10-r12	(all x. all y. all z. A(x,y,z)) -> A(a,b,c)	PASS	-	-	holds as read	-	-
+L27	069	r15.1	step	Follows from r14	... -> all x. A(x,b,c)	PASS	-	-	holds as read	-	both x are written over another letter: x is the letter the next row requires
+L28	069	r16.1	step	Follows from r15	... -> all z. all x. A(x,b,z)	PASS	-	-	holds as read	-	-
+L29	069	r17.1	step	Follows from r16; the all-signs are exchanged	... -> all y. all z. all x. A(x,y,z)	PASS	-	-	holds as read	-	no countermodel up to 2
+L30	069	r18.1-r18.4	provable	The same exchange for the existence signs	(ex y. ex z. ex x. A(x,y,z)) -> ex x. ex y. ex z. A(x,y,z)	PASS	-	-	holds as read	-	derivation supplied by the program from r10-r17
+L31	069	r18.5-r21	other	Duality: exchanging the sides of the implication and (x) with (Ex) turns the figure on the left into the one on the right	dual of r20, r22, r24.1, r25.1 = r20, r23, r24.2, r25.2 up to the names A, B	PASS	-	-	holds as read	-	-
+L32	069	r19-r21	other	The same operation on the starting formulas and schemata	dual of (all x. A(x)) -> A(a) and of C -> all x. B(x)	PASS	-	-	holds as read	-	the remark does not say that & and v change places too; correct for the formulas of this page
+L33	069	r22-r23	axiom	Both are starting formulas	(all x. A(x)) -> A(a); B(a) -> ex x. B(x)	PASS	-	-	holds as read	-	-
+L34	069	r24	step	Under the bars: r24 follows from what stands above it (as the text has it)	chain among r22, r23 only	FAIL	r20.0+: nothing -> \mathfrak{A}(a) \to \mathfrak{B}(a)	shown 98	holds with a change the ink shows	required	the text as it stands has no premise; ink: Fraktur A(a), arrow, Fraktur B(a), left of the marginal remark; T row, hence doubt
+L35	069	r20.0+	reading	asked: both readers and first propose the same premise A(a)->B(a)	X(a) -> Y(a) for X, Y among A, B between r22 and r24.1 and between r24.2 and r23	PASS	r20.0+: as in the line before	shown 98	holds with a change the ink shows	required	asked: both proposals are the same formula; first has it too
+L36	069	r24.1	step	Follows from r22 and the premise	(all x. A(x)) -> B(a)	PASS	-	-	holds with a change the ink shows	-	with r20.0+
+L37	069	r24.2	step	Follows from the premise and r23	A(a) -> ex x. B(x)	PASS	-	-	holds with a change the ink shows	-	with r20.0+
+L38	069	r25.1	step	Follows from r24.1	(all x. A(x)) -> all x. B(x)	PASS	-	-	holds as read	-	first version of the schema test asked that x occur nowhere in the premise and failed here; corrected once: x must not occur in the member that is bound (p. 63 has a condition on a only)
+L39	069	r25.2	step	Follows from r24.2	(ex x. A(x)) -> ex x. B(x)	PASS	-	-	holds as read	-	-
+L40	069	r20-r25	domain	The premise, true for every a, gives both formulas of r25	(all x. (A(x) -> B(x))) -> each formula of r25	PASS	-	-	holds as read	-	semantic cross-check; no countermodel up to 3
+L41	069	r26	other	Presupposition: a only at the argument places, x not in the starting formula	the rule applied with a elsewhere, and with x already bound in the premise	PASS	-	-	holds as read	-	sufficiency lies in the lines r24-r25; here necessity, by one example for each part. The row cut off below r26 is not read
+L42	070	r01, r05	step	From the premise r01	(all z. A(a,b,z)) -> all z. B(a,b,z)	PASS	-	-	holds as read	-	-
+L43	070	r06-r07	step	From there	(ex y. all z. A(a,y,z)) -> ex y. all z. B(a,y,z)	PASS	-	-	holds as read	-	-
+L44	070	r08	step	From there	(all x. ex y. all z. A(x,y,z)) -> all x. ex y. all z. B(x,y,z)	PASS	-	-	holds as read	-	-
+L45	070	r06.3	count	'For example': other signs would do as well	all 8 prefixes Qx Qy Qz before both sides	PASS	-	-	holds as read	-	-
+L46	070	r04	reading	first: the struck beginning with (x) is a false start	6 orders of binding against the prefix (x)(Ey)(z)	PASS	-	-	holds as read	allowed	first: (x) first is allowed by the rule but does not lead to r08
+L47	070	r09	step	The same for the equivalence	(all z. A(a,b,z)) <-> all z. B(a,b,z), and with (Ez), from A(a,b,c) <-> B(a,b,c)	PASS	-	-	holds as read	-	steps supplied
+L48	070	r11-r14	step	Consequence: r14 from r11	(all x. ex y. all z. A(x,y,z)) <-> all x. ex y. all z. B(x,y,z)	PASS	-	-	holds as read	-	-
+L49	070	r08, r14	domain	The two results are valid under their premises	r14 with B = A, r08 with A contained in B	PASS	-	-	holds as read	-	no countermodel up to 2
+L50	070	r15-r16	equivalence	Identical transformations can be carried out behind all- and existence signs	6 identical equivalences with R(a,b), S(b), behind (x)(y), (x)(Ey), (Ex)(y), (Ex)(Ey)	PASS	-	-	holds as read	-	instances; the general statement is the rule of r14
+L51	070	r18-r19	equivalence	Agreement of the truth functions coincides with the equivalence A ~ B being identical	equal truth tables <=> taut(A <-> B)	PASS	-	-	holds as read	-	finite sample; general by the definition of ~
+L52	070	r19	provable	... and with its provability	-	not checkable	-	-	not checkable	-	needs completeness of the propositional calculus, p. 24
+L53	071	r03-r04	provable	Transformability is reflexive, symmetric, transitive	A<->A; (A<->B)->(B<->A); (A<->B)&(B<->C)->(A<->C)	PASS	-	-	holds as read	-	-
+L54	071	r05-r08	equivalence	If A is a propositional part of S and T arises by putting B for A everywhere, S is transformable into T	S <-> S[B/A] for all S in A, C with up to two layers of connectives	FAIL	r06: before the clause a condition 'A in B überführbar' would be needed	not shown 90	fails on the paper	-	the condition 'if A is transformable into B' is not in the ink of r05-r09 (one struck passage before r09.1 not read); evidently understood from r02; an omission, not a misreading
+L55	071	r09	equivalence	A&C is transformable into B&C	(A <-> B) -> (A & C <-> B & C)	PASS	-	-	holds as read	-	under the condition A ~ B
+L56	071	r10	equivalence	AvC into BvC	(A <-> B) -> (A | C <-> B | C)	PASS	-	-	holds as read	-	under the condition A ~ B
+L57	071	r11	equivalence	not-A into not-B	(A <-> B) -> (~A <-> ~B)	PASS	-	-	holds as read	-	under the condition A ~ B
+L58	071	r09-r11	step	These three cases give the statement of r05-r08	-> and <-> by ~, &, |; commutativity	PASS	-	-	holds as read	-	the induction on the structure of S is supplied
+L59	071	r12-r14	step	If A(a) is transformable into B(a), then (x)A(x) into (x)B(x)	(all x. A(x)) <-> all x. B(x) from A(a) <-> B(a)	PASS	-	-	holds as read	-	condition on a and x as on p. 69; the case (Ex) is not mentioned
+L60	071	r15-r16	step	If A is transformable into B, each can be derived from the other	A<->B, A / B; A<->B, B / A	PASS	-	-	holds as read	-	-
+L61	071	r16-r17	other	From derivability both ways transformability does not follow	the pairs A(a), (x)A(x) and A, not-A	PASS	-	-	holds as read	-	by the two examples; underivability rests on p. 84
+L62	071	r18-r19	step	From A(a) to (x)A(x) and back	generalisation; starting formula and detachment	PASS	-	-	holds as read	-	-
+L63	071	r20-r21	provable	(x)A(x) ~ A(a) is not derivable	(all x. A(x)) <-> A(a)	PASS	-	-	holds as read	-	countermodel; that derivable formulas hold in every finite domain is p. 84
+L64	071	r21-r23	step	Otherwise A(a)->(x)A(x) would be derivable	A(a) -> all x. A(x) from r20 by (A<->B)->(B->A)	PASS	-	-	holds as read	-	-
+L65	071	r22	provable	A(a)->(x)A(x) is not derivable	A(a) -> all x. A(x)	PASS	-	-	holds as read	-	the page only presupposes it (p. 67 end)
+L66	071	r25	step	From A not-A is derivable, by substitution	subst(A, A := ~A)	PASS	-	-	holds as read	-	-
+L67	071	r26.1-r26.4	step	The second half of the example: derivability the other way	r26 read 'not-A from A' with r25 'from A not-A': do they give both directions?	FAIL	r26.2, r26.4: \overline{A}, A -> would be A, \overline{A}	not shown 97	fails on the paper	-	first: bars as read. The bar is plainly over the first A and there is none over the second: slip of the pen for 'A from not-A'. The sign r26.1 (und or aus, nearly alike) does not change the letters; if both signs are aus, 'from not-A' stands first, the right direction, and the second aus is the slip
+L68	071	r26	step	The derivation meant by the example exists	A from ~A by A := ~A and double negation; ~A from A	PASS	-	-	holds as read	-	checks the sense, not the reading
+L69	071	r26.6	provable	A ~ not-A is not derivable	A <-> ~A	PASS	-	-	holds as read	-	-
+L70	069	r26 (below)	other	A row cut off by the photograph names a and x once more	-	not checkable	-	-	not checkable	-	not readable, so nothing to compute

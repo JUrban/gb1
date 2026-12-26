@@ -1,0 +1,26 @@
+1.1	yes	G, T:=K; form of the brace	yes
+1.2	yes	G, K1 for K, T:=K	yes
+1.3	yes	step 1 with U:=F, step 2, detachment, U:= the theorem itself	yes
+1.4	yes	K twice, G with T:=W->F, K as theorem for U and W	yes
+1.5	yes	F with C:=P, a case of K	yes
+1.6	yes for N; no for the remark that A->t is a case of K	F substituted, K and S, 'cases of K'	no: A->t needs a detachment of t->(A->t) with the theorem t; the step names t as a theorem, so the premise is at hand
+1.lines	yes	K03, proofs.txt	yes
+2.1	yes	the axiom, detached	yes
+2.2	yes	(i) on the axiom, (i) on the result	yes
+2.3	yes	(ii) on the axiom, its pi as the P of (ii)	yes
+2.4	yes	step 3 with P:=(A/(B/C))/(Sigma1/pi(D1)), (ii)	yes
+2.5	yes for pi(D); the minor premise only for one Sigma1	'a case of 3, since pi(D) has the form A/(B/C)', Nicod's rule	no: needs Sigma1:=(E/D)/((D/E)/(D/E)), the Sigma belonging to pi(D); free to choose by step 4, but not said
+2.6	yes	(i) on 5	yes
+2.7	yes	step 6 (X->Z from X/(Y/Z)), C:=B, E:=~C, exchange	yes
+2.8	yes	three stroke facts without a reason (program K04); step 5 for ~A, exchanged	yes, with the derivations of K04 for the stroke facts
+2.9	yes	Lukasiewicz's three, section 3	yes
+2.lines	yes	K04, K05	yes
+3.Lukasiewicz	yes	program K06, proofs.txt	yes
+3.Whitehead-Russell	yes	a case of r20; program K07, proofs.txt	yes
+4(a)	no as worded (substitution); yes when restricted to detachment X, X->Y : Y with ready-made theorems	induction on the length, K and S	no: needs the proviso that hypotheses are not substituted into, and for Nicod only detachment with Y=Z (or (X/(Y/Z))->(X->Z) as a theorem)
+4(b)	yes	programs K08-K12	yes
+4(c)	yes	induction on the structure, (b), X->~~X	yes
+4(d)	yes	(c), (a), proof by cases	yes, with (a) as repaired
+4.Nicod and Whitehead-Russell in their own signs	yes	(b) for the stroke, for v and the bar	yes
+4.procedure	yes	programs K13-K18	yes
+4.converse	yes	program K19	yes

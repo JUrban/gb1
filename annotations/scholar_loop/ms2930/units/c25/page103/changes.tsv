@@ -1,0 +1,28 @@
+r04.2	keep	$\mathfrak{A} \to \mathfrak{F}$	97	read sign by sign on the check sheet; agrees with the typed formula	A & not-F unsatisfiable
+r04.4	keep	$\mathfrak{A} \to \overline{\mathfrak{F}}$	97	bar over F only	A & F unsatisfiable
+r05.1	keep	es	90	like es on p. 102 r11; before it several struck outlines	
+r05.2	keep	bleibt	85	b-l with the tall t-stroke	
+r06.5	keep	ableitbar	94	dot and long stroke with r-hook, the outline of ableitbar on p. 104 r01	completeness question
+r09.3	keep	$a \varepsilon b, a = b$.	96	read sign by sign on the check sheet; agrees with the typed formula	the two primitive relations
+r11.1	change	Prädikat,	70	the end stroke is crossed level as in the cutting of Prädikat; the four cuttings of Prädikate end in a hook	one example follows
+r11.3	keep	$a \neq a$.	93	no full stop is visible; the bracket stroke follows	predicate that gives the empty set
+r12.1	keep	$a = b \& a = c \to b = c$	97	read sign by sign on the check sheet; agrees with the typed formula	equality
+r12.2	keep	$a = b \& a \varepsilon c \to b \varepsilon c$	97	read sign by sign on the check sheet; agrees with the typed formula	congruence, element place
+r13.1	keep	$b = c \& a \varepsilon b \to a \varepsilon c$	95	first b blotted over another letter	congruence, set place
+r14.1	keep	0-menge,	90	0, hyphen, outline of Menge	null set
+r14.4	keep	Elements	90	outline of Element with genitive loop	
+r15.3	change	„$M + (a)$“.	95	plain longhand: quotation mark, capital M, +, (a), quotation mark, full stop	names the operation 'adjoin an element to a set'; written a + (b) on p. 108
+r16.1	keep	höhere	80	h-r outline; no cutting	
+r16.2	keep	Prozesse	80	p-r-z-s; no cutting	operations beyond adjunction
+r18.1	keep	Aussonderungsaxiom.	92	same as p. 104 r01.7	formula in r20
+r18.1+	change	~~$(Ex)(y)(A(y) \& y \varepsilon a \sim y \varepsilon x)$~~	88	struck out by two lines; '& y e a' is inserted above with a caret	first unrestricted comprehension, then corrected, then replaced by r20
+r19.1	change	~~$(x,(x,y))$ geordnetes ⟨Menge⟩ Paar.~~	72	all struck out: the formula; ge- + the ord- sign of Anordnung/Wohlordnung + ending -es; Menge struck separately; then the outline of Paar as in its cutting	a set-theoretic definition of the ordered pair, dropped here (p. 105 takes the pair as primitive, p. 111 defines it)
+r19.2	change	-	90	placeholder, not on the paper	
+r19.3	change	-	90	placeholder, not on the paper	
+r19.4	change	-	90	placeholder, not on the paper	
+r20.1	keep	$(Ex)(y)(y \varepsilon x \sim y \varepsilon a \& A(y))$	97	read sign by sign on the check sheet; agrees with the typed formula	separation axiom
+r21.0+	open	Existenz | Axiom | System	55	one more outline at the paper's edge left of the row, seen only in the overview: initial stroke, two s-loops, tall hook, final downstroke; unlike the cuttings of Axiom, and with more strokes than System; no cutting of Existenz	'... des Durchschnitts' needs a noun; r22 states the existence
+r21.2	keep	„durchschnitts“	90	d-r-ch, sch, n, t with -s loop; same body as p. 104 r14, r15	r22 is the intersection of the elements of a
+r22.1	keep	$(Ex)(x \varepsilon a) \to (Ex)(y)[(y \varepsilon x) \sim (u)(u \varepsilon a \to y \varepsilon u)]$	97	read sign by sign on the check sheet; agrees with the typed formula	holds, needs a non-empty
+r23.1	keep	Verallgemeinerung:	92	ver-, allgemein, -ung in order	
+r24.1	keep	$(Ex) A(x) \to (Ex)(y)[(y \varepsilon x) \sim (u)(A(u) \to y \varepsilon u)]$	95	lower edge cut, all signs legible	derived on p. 104

@@ -1,0 +1,1 @@
+r19.1	change	$((A \seq B) \seq A) \seq A$	98	two opening brackets, A arrow B, bracket, arrow A, bracket, arrow A; same line as page 24 r17	L08

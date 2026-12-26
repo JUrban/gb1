@@ -1,0 +1,8 @@
+r08.2	doubt	$\mathfrak{A} \to \mathfrak{B}(a)$, $\mathfrak{B}(a) \to \mathfrak{A}$	98	both arguments in the upper line are his closed latin a with a tail, as in A(a) of r07; the crosses x stand only in the lower line r09. The transcription has B(x) twice	premises of the two schemata: B(x) alone is no formula (r21), and the next line speaks of the place of a 'in der ersten Formel'
+r09.1	keep	$\frA \seq (x)\frB(x) (Ex) \frB(x) \seq \frA$	98	read sign by sign: A -> (x)B(x) and (Ex)B(x) -> A, x in all places	conclusions of the two schemata
+r10.5	doubt	der	85	after the cancelled sign one joined outline, the same as 'in der' in r14 (tokens 5-6); 'der' and 'die' have the same loop, so the ink allows both	'a darf ... nur ... vorkommen' asks for the dative: in der ersten Formel
+r10.6	doubt	ersten	70	ending not written; outline as in the cutting of erste	dative after in der
+r15.1	doubt	der	85	single loop sign, the same shape as the cuttings of der and of die	'die Argumente der Formelvariablen': with 'die Formelvariablen' the relative clause has two subjects
+r15.4	doubt	.	90	a round dot on the line, no dash	end of the sentence
+r16.3	keep	Einsetzung	90	same as the cuttings and as Einsetzung in r13 and r14	neutral variables serve the exact description of substitution (page 57)
+r21.11	keep	auch	96	like its cuttings	formation clause for quantified formulas

@@ -1,0 +1,1 @@
+claims listed 40; PASS 33; FAIL 2; not checkable 5; repairs shown in the ink 2 (both page 041, both words the reading had passed over)

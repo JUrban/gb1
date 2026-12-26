@@ -1,0 +1,15 @@
+1	r05.5	argument→ink	No finite verb after es: ist, wo, dass?	Hook with closed blot = es; not ist, wo or dass	keep
+1	r05.5+	ink→argument	An unread long bowl stands above the line between es and nur	Bowl without hook at its start, so not wo; meaning unknown in round 1	open
+2	r05.5+	ink→argument	The same bowl occurs on page 101 as moeglich and Moeglichkeit	Gallery moeglich = this bowl + l; without the l it is moege	change
+2	r05.10	argument→ink	moege demands the infinitive	auf + tr-t with thick end; the hook of -en is not clear	change
+1	r08.1	ink→argument	Overwritten capital: Latin or German A?	Latin A corrected into German A; German A in the other formulas	keep
+1	r10.1	argument→ink	Must be epsilon <= a, since r22 concludes delta = 0	<= clear	keep
+1	r13.3	argument→ink	Is the first replacement called tentative?	pr(o)be + weise	keep
+1	r13.5	ink→argument	What are the blots around epsilon?	Before it a struck sign; after it an insertion stroke with ueber+all	keep
+1	r14.5	ink→argument	Struck formula after dass	epsilon_a A a struck out, the reading rightly omits it	keep
+1	r19.1	argument→ink	damit is doubted; is a temporal word needed?	No da-loop; equals jetzt	change
+1	r19.16	argument→ink	Third kind must be proved next	Equals dritten	keep
+1	r20.4	ink→argument	Word is longer than nach in r15 and r17	der is joined to it	change
+2	r20.8	argument→ink	Is z1 or z0 meant? Blots stand at the index	Subscript 1, blots are struck superscripts	keep
+2	r22.9	argument→ink	Order of arguments: delta(z0,z1), not delta(z1,z0)	z0 first	keep
+2	r18.10	argument→ink	machen or auch	m-stroke, no loop: machen	keep

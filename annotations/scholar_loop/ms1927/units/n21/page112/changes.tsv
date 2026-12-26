@@ -1,0 +1,40 @@
+r00.6	keep	übersichtliche	85	Barred s, second s, ch-rise, -lich-e; begins like gallery übersicht.	The truth-value and normal-form method.
+r00.7	keep	lösung	88	Small hook and long flat l, s, -ung.	Solution of the decision problem for propositional logic.
+r04.12	keep	$\frac{\mathfrak{S} \quad \mathfrak{S} \to \mathfrak{T}}{\mathfrak{T}}$	95	German S; below it German S, arrow, T; line; German T.	Modus ponens with metavariables.
+r06.1	keep	$A \& B \& \dots \& K \to S$	94	A & B & dots & K, arrow, Latin S.	General form of a principle of inference.
+r07.6	keep	$A \to (B \to (C \to \dots \to (K \to S))) \dots )$	90	As typed; three brackets, dots, a last bracket.	Exportation.
+r08.2	keep	$A \& B \to S$	95	All signs clear.	Case of two premises.
+r08.6	keep	$(\overline{A} \vee \overline{B}) \vee S$	95	Two bars, bracket, v, S.	By A→B = not-A v B and De Morgan.
+r09.1	keep	$\overline{A} \vee (\overline{B} \vee S)$	95	Two bars, inner bracket.	Associativity.
+r09.3	keep	$A \to (B \to S)$	95	All signs clear.	Back to the arrow, twice.
+r14.1	open	dies | diese	55	The bare sign d-s; ending not written.	slip? none: the clause has no noun, so the neuter pronoun is the grammatical choice.
+r14.4	keep	weisen	80	w-s with a small final wave.	In various ways.
+r14.8	keep	5	95	Figure 5 above the f-stroke.	Principia has five formulas.
+r14.12	keep	entbehrlich	95	n, t-rise, b-r and long -lich stroke, as gallery.	Associativity is redundant (Bernays 1926).
+r15.6	keep	$A \to B$	92	First letter overwritten, A.	The implication abbreviates a disjunction.
+r15.8	keep	$\overline{A} \vee B$	94	Bar over A.	Definition of implication in Principia.
+r16.1	keep	$A \vee A \to A$	96	All signs clear.	Taut.
+r17.1	keep	$A \to B \vee A$	96	B stands before A.	Add.
+r18.1	keep	$(A \vee B) \to (B \vee A)$	94	The first v is overwritten.	Perm.
+r19.1	keep	$(B \to C) \to (A \vee B) \to (A \vee C)$	90	No outer bracket round the last implication.	slip? the outer bracket is missing: (B→C)→((A∨B)→(A∨C)); Sum.
+r16.6	keep	mit	85	The long double stroke with a wave on top, one contracted outline.	Negation is inseparably interwoven with the positive connectives.
+r16.7	keep	den	80	The wave on the same outline.	Dative article.
+r18.3	keep	ist	90	The 2-shaped sign stands a little higher, between es and von.	Predicate of the sentence.
+r18.7	keep	formel	75	f-stroke, m and closed l-loop, no -n wave (compare r14.9 formeln).	slip? the step speaks of several formulas; ending not written.
+r19.8	keep	für	85	Long f-stroke with the loop of das attached: für das.	Relation of & and v to inference.
+r19.11	change	entbehren	80	Small n, long t-rise, b-r hook on top, no -lich stroke: the beginning of entbehrlich in r14.12; arbeiter would begin with an a-r outline and has no such rise.	For inference & and v can be dispensed with: the axioms that follow contain only the arrow (and negation).
+r20.1	keep	$A$	90	A, first sign of the formula continued in r21.	A→(B→A).
+r21.1	keep	$\to (B \to A)$	95	Arrow, bracket, B, arrow, A, bracket.	Same formula.
+r22.1	keep	$A \to (\overline{A} \to B)$	90	Second A corrected, with bar.	Ex contradictione quodlibet.
+r23.1	keep	$(A \to (A \to B)) \to (A \to B)$	94	First arrow corrected from v.	Contraction.
+r24.1	keep	$(A \to (B \to C)) \to (B \to (A \to C))$	94	As typed; a dash stands before it.	Exchange of premises.
+r24.2	keep	$(\overline{A} \to A) \to A$	94	Bar over the first A.	Consequentia mirabilis.
+r24.2+	change	bzw	85	After a long stroke that closes the two formulas stands the y-shaped sign for bzw. with a point; a curved line leads from it to the formula at the right of r25.	The pair r25.2, r26.1 is an equivalent alternative to r22.1, r24.2.
+r24.3	change	keine	90	Long arch with down-stroke and small end, identical with the gallery cuttings of keine.	With the arrow primitive no replacement rule is needed, in contrast to r15.
+r24.4	keep	regel	95	r-g-l with point.	The rule of r15.
+r24.5	open	über | für | +	40	An upright cross on the line before the word, in the hand of the note.	A preposition linking rule and replaceability is wanted; a plus gives no sense after keine.
+r24.6	keep	ersetzbarkeit	94	er-s-z-b-r with -keit stroke.	The rule meant is that of r15.
+r24.6+	change	erforderlich	72	A third line under it, unread so far: er, long f-rise, d-loop, r, long -lich stroke, full stop.	Completes the note: no rule is required.
+r25.1	keep	$(B \to C) \to ((A \to B) \to (A \to C))$	94	As typed; dash before it, last bracket redrawn.	Syllogism.
+r25.2	keep	$(A \to B) \to ((A \to \overline{B}) \to \overline{A})$	94	Bars over the second B and the last A.	Reductio.
+r26.1	keep	$\overline{\overline{A}} \to A$	95	Two bars over the first A.	Double negation.

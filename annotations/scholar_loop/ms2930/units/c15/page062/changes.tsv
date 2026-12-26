@@ -1,0 +1,39 @@
+r02.1	keep	$(x)(y) A(x,y) \to (y) A(a,y)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r03.1	keep	$\underline{(y) A(a,y) \to A(a,b)}$	96	as typed; the stroke begins left of the formula and ends under the b	S1, second premise of the chain inference
+r04.1	change	-	90	only the inference stroke under row 3 and the two tails of its y	no formula stands here
+r04.2	change	-	90	see r04.1	placeholder
+r04.3	change	-	90	see r04.1	placeholder
+r04.4	change	-	90	see r04.1	placeholder
+r05.1	keep	$(x)(y) A(x,y) \to A(a,b)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r06.1	keep	$\to (x) A(x,b)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r07.1	keep	$\to (x) A(x,a)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r08.1	keep	$\to (y) A(y,a)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r09.1	keep	$\to (x)(y) A(y,x)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r10.1	keep	nun	85	small steep zigzag, like the first cutting of "nun", smaller	S6
+r10.2	keep	erst	95	same as cuttings	S6: order matters, z must come first
+r10.3	keep	Umbenennung	97	same as cuttings	S6
+r10.4	keep	von	94	same as its cuttings	fits the sentence
+r10.5	keep	$x$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r10.6	keep	in	88	z-shaped small sign; like the cuttings of "in"	S6: checked by carrying the three renamings out
+r10.7	keep	$z$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r10.8	keep	dann	94	same as its cuttings	fits the sentence
+r10.9	keep	von	94	same as its cuttings	fits the sentence
+r10.10	keep	$y$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r10.11	keep	in	94	same as its cuttings	fits the sentence
+r10.12	keep	$x$,	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r10.13	keep	dann	94	same as its cuttings	fits the sentence
+r10.14	keep	von	94	same as its cuttings	fits the sentence
+r10.15	keep	$z$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r10.16	keep	in	94	same as its cuttings	fits the sentence
+r10.17	keep	$y$.	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r11.1	keep	wir	94	same as its cuttings	fits the sentence
+r11.2	keep	erhalten	97	same as cuttings	S6
+r12.1	keep	$(x)(y) A(x,y) \to (y)(x) A(x,y)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r15.6	keep	$c$	88	c with a small hook at the top	S8: takes back the substitution of c for a on 66
+r15.8	doubt	und innerhalb	90	two outlines with a cancelled sign between them	run together in the transcription, no change of sense
+r15.9	keep	$(x)\frB\overset{**}{(x)}$	90	(x) B, two stars above, (x) below	S8: the B** of 66
+r17.1	keep	$\frA \seq (y)\frB(y)$	97	as typed, no stars	S8
+r18.1	doubt	Unser	95	loop with an s-body and a down-stroke with blob: same as both cuttings of "unser" (17, 120); all four cuttings of "usw" end in a rising arch and have no down-stroke	"usw Schema gilt" is ungrammatical; the schema of 58 is meant: S9
+r18.8+	doubt	freien	96	a full outline without a word in the transcription: long stroke from below, kink, long wave: same as the cuttings of "freien"	S9: a is a free variable, set against "gebundenen" in r19
+r19.4	keep	gebundenen	95	same as cuttings	S9
+r20.8	keep	Seins-Zeichens.	94	like the cuttings of "Seinszeichen", final -s written	S10

@@ -1,6 +1,6 @@
 # The scholar loop: meaning and ink, with a calculation between them
 
-*26 December 2026.  Experiments H35 to H44 of `notes/NOTEBOOK.md`.  Model of every reader: `claude-opus-5-6`,
+*26 December 2026.  Experiments H35 to H48 of `notes/NOTEBOOK.md`.  Model of every reader: `claude-opus-5-6`,
 run as a sub-agent with one folder, no network.  Products: `annotations/scholar_loop/` (1927 notebook and
 1929/30 lecture; the 1934 manuscript stays private, counts only).*
 
@@ -28,13 +28,21 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Does the calculation improve agreement with a key where the reading is our own? | No.  1927, all keyed blocks: word differences and formula symbols exactly as before. | H41 |
 | Can the loop read a formula nobody read? | Yes, from photograph and argument: of 48 formulas hidden in the text, 30 come back sign for sign, and of the 18 others 13 are typography or a fault of the typed key.  The calculation adds nothing to that (29). | H44 |
 | What does the mathematics of the lectures come to? | 1929/30: 294 results, 55 faults on the paper, 22 corrections of the lecture account.  1927: 237, 44, 22.  1934: 196, 41, 29. | H43 |
+| Does a second reader make the same table? | The faults, yes: 53 of the first table's 55 are in the second, 52 of the second's 53 in the first.  The list of results, no: 294 against 198, cut differently over the same pages. | H43b |
+| Can the open matters of a table be settled? | One reader for each: 34 of 34 matters of calculation come back proved (12 by a program that checks a derivation or is complete, 22 by hand with the steps computed), 573 checks pass on my rerun, none comes back refuted; 18 of 20 questions to the ink come back with one reading. | H45 |
+| Does anyone check those proofs? | A referee for each, with programs of its own: 29 of 34 stand, 5 stand with a named gap, none falls; 376 independent checks, no counterexample.  Of 6 proofs with an error put in on purpose the referees catch 4, each at the planted step. | H46 |
+| Which errors get past a referee? | Both that got past claim something true for a reason that does not give it.  Eight such errors made to order: the first brief names 4 of 8.  A second brief, in which the referee must enter every step in a table and test it against exactly what it cites, names 7 of 8 and marks all 8 in the table, at a price of 9 marks in 173 steps of the true proofs; it calls no true proof fallen.  The verdict line does not carry this, the table does. | H46, H47 |
+| Does that brief carry over to the other two manuscripts? | It refutes nothing there either (14 hand proofs, 162 checks of its own, none fails), and it names a gap again in all 3 proofs where the first brief had named one.  But it names one in 11 of 14, and marks 35 of 278 steps: under it *stands, with a gap* is the usual verdict and no longer sorts proofs.  The table of steps sorts, and it needs a column saying whether the result rests on the marked step. | H48 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
 included; it is not led astray by an argued question; it does not find its own wrong words.  What the loop adds
 lies elsewhere: the argument of every page written out, an account of each lecture with its notation, questions
 to the ink that come from the mathematics, a ledger of every claim a program can decide, the list of places where
-a typed or read formula cannot stand, a table of results with what is known of each proof, and the places where
-the writer himself slipped.
+a typed or read formula cannot stand, a table of results with what is known of each proof, the places where
+the writer himself slipped, and for the matters the pages leave open a proof with its programs and a referee's
+report.  **For the mathematics there is a second kind of witness that the shorthand does not have:** a program,
+and a reader whose task is to break the proof.  The loop is strongest where it can pass from the first kind of
+evidence to the second, and the stages are ordered to do that.
 
 ## 2. The stages
 
@@ -52,7 +60,11 @@ a control.  A reader gets one folder (`TASK.md`, the pages, the photographs) and
 | 6 | computed ledger | `scholar_ledger.md` (+ `scholar_ledger_2930.md`), checker `scholar_tools/logic.py` | `round2 --variant ledger` | `ledger.tsv`, `checks/run_all.py`, `proofs.md`, `changes.tsv` | `ledgerscore --rerun` |
 | 6c | control: planted errors | the same, `--plant 3 --bare` | | | `ledgerscore` |
 | 7 | table of results | `scholar_results.md` | `results` | `results.tsv`, `slips.tsv`, `corrections.tsv`, `cross.tsv`, `lecture_v3.md`, `open_v3.md` | `resultscore` |
-| 8 | doubts list | | `doubts` | a table: place, both arms' readings, the calculation | |
+| 7b | a second table, made without the first | the same | `results` again | the same | `resultscompare` |
+| 8 | agenda turn: one reader for each open matter of the table | `scholar_next.md` | `nextturn` | `answer.md`, `checks/run_all.py`, `verdict.tsv`, `changes.tsv` | `nextscore --rerun --amend --referee` |
+| 9 | referee of each proof of stage 8 | `scholar_referee2.md` (adopted in H47; the first brief, `scholar_referee.md`, is kept for comparison) | `referee --brief scholar_referee2.md` | `report.md`, `steps.tsv`, `checks/run_all.py`, `referee.tsv` | `refscore --rerun --show` |
+| 9c | control: proofs with one step made wrong | `scholar_flaw.md`, `scholar_flaw_reason.md` (writers) | `referee --flaw … `, then `--planted` | `answer_flawed.md`, `flaw.tsv` | `refscore` |
+| 10 | doubts list | | `doubts` | a table: place, both arms' readings, the calculation | |
 
 Also built and measured, as instruments and not as stages: masked reading (`round2 --variant masked`,
 `maskscore`, H37), two readings of one place (`pairs`, `pairscore`, H39), hidden formulas
@@ -185,6 +197,141 @@ derives the third of the first group from the first, the fourth and the negation
 results reader runs the derivation again.  If that stands, the page's count is wrong.  It is the kind of
 statement that should now go to someone who knows the lecture.
 
+**A second table (H43b).**  A second results reader, with a folder built again and without the first one's
+output, lists 198 results where the first lists 294 (proved on the page 48 against 104, with a repair 77 against
+89), over the same pages (112 of 115 in common).  How finely a lecture is cut into results is the reader's
+choice, so a count of "results proved" compares nothing across readers; the status of a named result does.  The
+faults on the paper are found again almost entirely (53 of 55, 52 of 53).  Both readers start from the same
+digest of the ledgers' FAIL lines, so this says that a results reader neither loses nor invents faults on the
+way; the independent evidence for the faults remains the planted control of stage 6.
+
+### Stage 8: the agenda turn (H45)
+
+Every table of results ends in `open_v3.md`, the reader's own list of what should be done next: places where the
+ink should be looked at again, and matters a calculation could settle.  The agenda turn takes that list
+literally.
+
+*In.*  One item, with the lines of the tables it cites; the folders of at most two units as their ledger readers
+left them (pages, photographs, first reading, ledger, programs); the lecture account; the checker; the three
+tables.  Items that name more than five pages are left to a person (`nextturn … --broad 5`).
+*Does.*  A matter of calculation: writes down the statement, proves or refutes it, and writes programs that check
+every calculation the proof uses; says which result line changes status.  A question to the ink: looks at the
+rows, decides between the readings at stake and enters them as changes, doubts or open.
+*Measured.*
+
+| | 1929/30 | 1927 | 1934 |
+|---|---:|---:|---:|
+| matters of calculation | 13 | 10 | 11 |
+| proved (a program checks a derivation, or is complete) / proved by hand (steps computed) | 5 / 8 | 5 / 5 | 2 / 9 |
+| refuted, partly, not reached | 0 | 0 | 0 |
+| their checks on my rerun, PASS / FAIL | 242 / 0 | 163 / 0 | 168 / 0 |
+| questions to the ink | 8 | 6 | 6 |
+| one reading / two stand / not legible | 7 / 1 / 0 | 6 / 0 / 0 | 5 / 0 / 1 |
+
+This is the first stage in which a reader has one question.  The same matters were "not checkable" or "tested
+only" for readers who had four pages and forty claims; with one matter and fifty minutes a reader writes a
+derivation of a hundred checked lines, a set of independence tables, or an induction whose every case a program
+builds.  Examples from 1929/30 (p. 22: each of the sixteen axioms independent of its own and the preceding
+groups, and the page's "only one dependence" wrong, with the ink read as "auch nur eine Abhängigkeit"; p. 24:
+what follows from groups I to IV in the implication sign alone follows from group I; p. 31: the sharp form of the
+cycle theorem for every finite number of elements; p. 71: replacement in contexts of any depth with the two
+conditions the page does not write; p. 111: separation from replacement).
+*Limits.*  "34 of 34 proved, 32 at certainty 95 or more" is not what a hard agenda looks like: the matters were
+open because earlier readers ran out of budget, and this family does not say "not reached".  Several items prove
+a sharpened statement after finding that the page's sentence fails; the table keeps "fails as written" for the
+sentence.  And 22 of the 34 proofs are prose whose calculations, not whose argument, a program checks.  Hence
+stage 9.  The answers to the ink items are a further reading by the same family: they go to the doubts list as
+"asked from the table of results" and change no table.
+
+### Stage 9: the referee, and its control (H46, H47)
+
+*In.*  The item, the pages with their photographs, and under `proof/` what the first reader handed in: the answer,
+the verdict, the programs.
+*Does.*  Asks whether the statement proved is the statement of the page; goes through the proof step by step;
+runs the first reader's programs and reads whether each tests what it says; writes a program of its own, not
+using the first reader's code, that tries to refute the statement and one lemma; decides *stands*, *stands, with
+a gap* (naming the step) or *does not stand*.
+*Control.*  For six proofs a writer makes a version with exactly one step changed so that it no longer follows,
+statement, conclusion and programs untouched; six more referees get these in folders that look like the others.
+*Measured (H46).*
+
+| | 1929/30 | 1927 | 1934 |
+|---|---:|---:|---:|
+| proofs as handed in | 13 | 10 | 11 |
+| stands / with a gap / does not stand | 11 / 2 / 0 | 9 / 1 / 0 | 9 / 2 / 0 |
+| the statement proved is the page's: yes / in part | 11 / 2 | 9 / 1 | 9 / 2 |
+| checks of the first reader that test less than they say | 11 | 13 | 11 |
+| the referees' own checks on my rerun, PASS / FAIL | 163 / 0 | 97 / 0 | 116 / 0 |
+| planted errors found, at the planted step | 4 of 6 | | |
+
+The four that were found are steps that now claim something false; each referee refutes the step with a case of
+its own, and three add that the first reader's program does the right thing and so never tested the text.  The
+two that were passed are steps that claim something true for a reason that does not give it: the lemma still
+holds, every program passes, a search for counterexamples finds nothing, and the referee does not ask whether
+the reason is a reason.
+*What a referee's word is worth.*  A named step with a case against it is strong evidence (4 of 4, and none
+raised against a true counterpart).  *Stands* is weaker than it sounds: it says that the statement survives an
+independent search and that no step claims a falsehood the referee could exhibit.  The line between *stands*
+and *stands, with a gap* is not reproducible (two referees of the same sentence differ).  No statement of 34 was
+refuted by 376 independent checks: the best evidence here that the proofs supplied by readers prove true
+statements, and no evidence that each proof is complete.
+*The rule that follows.*  `nextscore --amend RES --referee REF` changes a line of the table of results only where
+every check of the first reader passes on a rerun and a referee lets the proof stand; the amended table names
+both readers and the referee's verdict (22 lines in the three manuscripts; 3 of them with a named gap).
+
+*The second brief (H47).*  The limit just named was tested on purpose.  For the eight proofs of 1929/30 that
+came back *proved by hand*, a writer made a version in which one step keeps a true claim and loses the reason
+that gives it (`scholar_flaw_reason.md`: the writer must name a situation in which all that the step now cites
+holds and the claim fails); two of the eight are the plants that got past in H46.  The second brief
+(`scholar_referee2.md`) differs from the first in one duty: a table `steps.tsv` with a line for every step and
+two separate questions, *is the claim true* and *does it follow from exactly what the step cites*, with the test
+"find a situation in which all that is cited holds and the claim fails".
+
+| | second brief | first brief |
+|---|---:|---:|
+| plants read | 8 | 6 (and 2 in H46) |
+| the planted step is the step named in `referee.tsv` | 7 | 4 (and 0 of 2) |
+| the planted step is marked in `steps.tsv` | 8 | no table |
+| true proofs: *stands* / *with a gap* / *does not stand* | 6 / 2 / 0 | 6 / 2 / 0 (H46) |
+| true proofs: steps listed, steps marked | 173, 9 (in 4 of 8 proofs) | |
+| checks of the referees on my rerun, PASS / FAIL | 174 / 0 | 60 / 0 |
+
+Three things follow.  (1) The two briefs differ less in what a referee sees than in what it must write down: a
+referee of the first brief saw a missing reason and wrote *stands* ("should add"), a referee of the second
+brief named the planted step and wrote *stands* too ("a reason to write out, not a gap").  The verdict line is
+the wrong place to look for an error of reason.  (2) The table is the right place: 8 of 8, and each mark says
+what is missing.  The 9 marks in the true proofs are of the same kind (a case cited as an axiom's that is not
+one, a law used and not cited, cases computed where the general argument is wanted); in each what is missing is
+in the proof or a line away, and 3 of the 9 are not marked by the second referee of the same proof.  (3) The two
+gaps named in true proofs are the two that the first brief's referees named in H46, at the same places: a gap
+that two referees under two briefs name is worth mending in the edition's commentary.
+One run in each cell, eight proofs, one family writing proofs, plants and reports; a referee of the second brief
+costs what one of the first costs (about 86,000 tokens).  The second brief is the brief of stage 9.
+
+*The second brief on the other two manuscripts (H48).*  The 14 hand proofs of 1927 (5) and 1934 (9), as handed
+in, no plants (the bound of tokens left no room for them).
+
+| | 1927 | 1934 | both |
+|---|---:|---:|---:|
+| *stands* / *stands, with a gap* / *does not stand* | 1 / 4 / 0 | 2 / 7 / 0 | 3 / 11 / 0 |
+| steps listed, steps marked | 113, 16 | 165, 19 | 278, 35 |
+| proofs with a mark / with three and more | 4 / 3 | 9 / 3 | 13 / 6 |
+| steps whose claim is entered as not true as worded | 3 | 4 | 7 (in 6 proofs) |
+| first brief *with a gap*, second brief again | 1 of 1 | 2 of 2 | 3 of 3 |
+| first brief *stands*, second brief *with a gap* | 3 of 4 | 5 of 7 | 8 of 11 |
+| the referees' own checks on my rerun, PASS / FAIL | 63 / 0 | 99 / 0 | 162 / 0 |
+
+I had expected a gap in 2 to 5 of the 14 and marks on one step in twenty; it came to 11 and to one in eight.
+The four 1934 steps entered as not true, which I read, are each a rule or property stated with a condition
+left out; in 6 of the 14 final messages the referee says that what it marks lies in a supplement on which the
+result does not rest.  So the proofs of these manuscripts carry more additions beyond their item, and the table
+has no place to say whether a marked step carries the result.  What this changes: under the second brief the
+verdict *stands, with a gap* is the usual one and sorts nothing; the list of marked steps is what stage 9 hands
+back; and before it goes to a first reader for mending, `steps.tsv` needs a fifth column, *does the result of
+the item rest on this step*.  That column is not tested.
+*Not built yet.*  The marked steps are not handed back to the first reader to mend.  That is the next stage, and
+the first in which the loop would turn on proofs as it already turns on readings.
+
 ### Hidden formulas (H44)
 
 *Asked.*  Can the loop read a formula that nobody has read?  In 12 units of 1929/30, four formulas each of
@@ -225,7 +372,16 @@ scholar_loop.py round2 OUT1 CTL --units … --variant ledger --plant 3 --bare
 scholar_loop.py ledgerscore LED --rerun ; scholar_loop.py ledgerscore CTL --rerun
 # 7. the table of results
 scholar_loop.py results SYN RES --ledgers LED ; scholar_loop.py resultscore RES
-# 8. the doubts list and the export
+# 7b. optionally a second table from a folder built again, and the comparison
+scholar_loop.py results SYN RES2 --ledgers LED ; scholar_loop.py resultscompare RES RES2
+# 8. the agenda turn: one reader for each open matter of RES/open_v3.md (brief config/scholar_next.md)
+scholar_loop.py nextturn RES NEXT --ledgers LED --broad 5
+# 9. a referee for each proof, with planted errors as the control (briefs scholar_referee2.md, scholar_flaw_reason.md)
+scholar_loop.py referee NEXT REF --brief scholar_referee2.md --flawbrief scholar_flaw_reason.md --flaw NAME,NAME,…            # folders for referees, and for writers of an error
+scholar_loop.py referee NEXT REF --brief scholar_referee2.md --flaw NAME,NAME,… --planted  # after the writers: referees for the changed proofs
+scholar_loop.py refscore REF --rerun --show
+scholar_loop.py nextscore NEXT --rerun --amend RES --referee REF     # NEXT/results_amended.tsv
+# 10. the doubts list and the export
 scholar_loop.py doubts --questions SYN/questions.tsv --judge J --informed Q --plain QP --ledger LED --md … --tsv …
 python scripts/scholar_publish.py
 ```
@@ -238,11 +394,38 @@ is registered in the notebook with its expectation and decision rule before a re
 
 Tokens as the completion notices count them (a lower bound on what is billed), `claude-opus-5-6`:
 
-@@TOKENS@@
+<!-- tokens -->
+| stage | 1929/30 | 1927 | 1934 |
+|---|---:|---:|---:|
+| units, first round | 9,474,808 (30) | 7,548,314 (28) | 4,251,002 (15) |
+| questions, informed | 2,478,762 (30) | 1,132,702 (14) | 1,031,562 (12) |
+| questions, plain | 2,583,179 (30) | 1,225,294 (14) | 1,044,821 (12) |
+| false questions (control) | 1,648,403 (30) |  |  |
+| ledger | 3,754,410 (30) | 3,264,429 (27) | 2,198,876 (15) |
+| ledger with planted errors (control) | 1,238,591 (11) |  |  |
+| hidden formulas, ledger arm | 1,377,304 (12) |  |  |
+| hidden formulas, eye and argument | 690,159 (12) |  |  |
+| table of results | 143,688 (1) | 364,684 (1) | 134,758 (1) |
+| a second table of results | 179,666 (1) |  |  |
+| agenda turn | 1,986,699 (21) | 1,616,989 (16) | 1,609,835 (17) |
+| referees | 1,535,768 (19) | 903,065 (10) | 892,581 (11) |
+| writers of the planted errors | 216,613 (6) |  |  |
+| referees, second brief (1929/30: with its writers, its plants and the first brief beside it) | 2,131,305 (28) | 463,609 (5) | 807,361 (9) |
+| **sum** | 29,439,355 | 16,519,086 | 11,970,796 |
+
+Tokens (readers).  Not in the table:
+* the three whole-lecture readers, both versions: 633,268 (3)
+* second rounds on pages with a key (H36), masked reading (H37), pairs (H39), judges: 8,467,658 (45)
+* pilot folders set aside (fold pages of 1929/30, a ledger pilot): 1,965,945 (7)
+
+**All readers of the loop: 523, 68,996,108 tokens.**
+<!-- /tokens -->
 
 For a manuscript of 120 pages (30 units) the stages that are kept cost about: units 9.5 million, whole lecture
 0.2, questions in two arms 5.1, false-question control 1.6, ledger 3.8, ledger control 1.2, results 0.15 to
-0.4: about 21 million tokens.
+0.4, agenda turn 2.0, referees with their control 1.8: about 25 million tokens (a referee of the second brief costs
+what one of the first costs).  The agenda turn and the
+referees are a seventh of that and produce the only proofs that anyone but their writer has read.
 
 ## 5. Known flaws, and what the next run should change
 
@@ -271,6 +454,21 @@ For a manuscript of 120 pages (30 units) the stages that are kept cost about: un
   enough to bend a score (H44).  Scores against it are lower bounds.
 * **Briefs.**  The ledger brief should name the pages without formulas so that they can be skipped, should give
   the mark for a formula that is kept, and should say how a brace over several rows is typed.
+* **Nothing comes back refuted or unfinished.**  34 of 34 open matters "proved", 32 at 95 or more.  The matters
+  were easy, and the family is sure of itself; both are true.  A harder agenda (the items naming many pages,
+  which were left out) would show which weighs more.
+* **A referee's verdict passes a true claim with a bad reason.**  See stage 9: the second brief's table of steps
+  marks such steps (8 of 8 planted), its verdict line does not always (7 of 8), and the first brief's verdict
+  catches half.  *Stands* does not mean "complete"; read `steps.tsv`.
+* **Programs and prose drift apart.**  Referees found about one check a proof that tests less than its line
+  says (35 in 34), and proofs whose program does the right thing where the text does not.  The brief of the
+  agenda turn should ask, for every check, which sentence of the proof it tests.
+* **The first agenda run had no tables in the folders** of 1927 and 1934, so readers took result numbers from the
+  account; 4 of 20 lines so named had the status already.  The builder now copies the tables.  In the first
+  referee run the first reader's programs did not start from inside `proof/` (paths); the builder now links
+  `tools/` and `units/` there.
+* **How a lecture is cut into results is not reproducible** (stage 7): compare statuses of named results, never
+  counts.
 
 ## 6. Where things are
 
@@ -278,5 +476,8 @@ For a manuscript of 120 pages (30 units) the stages that are kept cost about: un
 * `scripts/scholar_loop.py`: builders and scorers.  `scripts/scholar_publish.py`: the export.
 * `tests/test_scholar_loop.py`: tests of builders, scorers and checker.
 * `annotations/scholar_loop/ms2930`, `ms1927`: what the readers wrote, stage by stage, each folder with
-  `PROVENANCE.json`; `ms2930/doubts.md`: the doubts on the transcription with the calculation beside them.
-* `notes/NOTEBOOK.md`, entries H35 to H44: registration and result of every experiment, with the departures.
+  `PROVENANCE.json`; `ms2930/doubts.md`: the doubts on the transcription with the calculation beside them;
+  `next/` the proofs of the agenda turn with `results_amended.tsv`; `referee/` the referees' reports, and in the
+  folders ending in `x` the proof with the planted error and `flaw.tsv`; `referee_second_brief/` the same for the
+  second brief, with `steps.tsv`; `ms2930/agenda_doubts.tsv` what the readers of stage 8 entered at the ink.
+* `notes/NOTEBOOK.md`, entries H35 to H48: registration and result of every experiment, with the departures.

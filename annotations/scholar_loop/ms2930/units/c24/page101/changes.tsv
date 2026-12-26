@@ -1,0 +1,30 @@
+r03.2	doubt	einen	68	a short level stroke, the same as eine in r02.4 and as the cuttings of eine; the cuttings of den are waves (~); ending not written	the remark is about any one domain with at least 4 members; den Bereich von mindestens 4 names a domain that is not there
+r05.10	keep	Komponente	75	begins like Komplex, then n-t with flag: Kompo-nent-; ending not written	plural Komponenten: the disjunction members with one and the same variable
+r08.2	keep	weniger	88	like the cutting weniger	"mindestens 4" / "weniger als 4"
+r09.1+	doubt	$(Ex)(y)(F(x,y) \vee \overline{F(y,x)})$ ist zweizählig identisch	93	stands in the ink after the colon and is missing in the transcription. The first F has only its own top stroke, the second has a second stroke above it: bar over F(y,x) alone. Words: ist, zweizählig, identisch, all like their cuttings	true for 1 and 2 members, false for 3 (cycle)
+r10.1	keep	$(Ex)(y)(A(x,x) \vee \overline{A(y,y)} \vee A(x,y) \vee \overline{A(y,x)}$	96	bars over A(y,y) and A(y,x) only; the big bracket stays open and closes in r11	fits
+r11.1	keep	$\&$	95	clear	fits
+r11.2	keep	$B(x,x)$	96	clear	fits
+r11.3	keep	$\vee$	96	clear	fits
+r11.4	keep	$\overline{B(y,y)}$	96	bar over the whole	fits
+r11.5	keep	$\vee$	96	clear	fits
+r11.6	keep	$A(x,y)$	85	letter written over: the darker upper strokes with the crossbar are an A over a first B	with A the formula is identical for 3 members, as r12 says; with B it fails already for 2
+r11.7	keep	$\vee$	96	clear	fits
+r11.8	keep	$\overline{A(y,x)})$	85	the same correction of B into A; bar over the whole; closing big bracket and stop	as r11.6
+r12.1	keep	ist	94	like its cuttings on the check sheet	fits
+r12.2	keep	dreizählig	94	drei + zählig, both like cuttings	computed: true for 1, 2, 3 members, false for 4
+r12.3	keep	identisch.	94	like its cuttings on the check sheet	fits
+r13.3+	doubt	$(Ex)(Ey)((x \neq y) \& (z)(A(x) \& A(y) \to A(z)))$	88	stands in the ink after Identität., small and squeezed, missing in the transcription; the inner bracket round x≠y is probable, the scope of (z) is clear	true exactly for domains with at least 2 members
+r14.1	keep	$[(Ex)(Ey)(A(x) \& A(y) \& x \neq y) \to (z) A(z)]$	88	square brackets; a sign blotted out after (Ey); x of x≠y corrected; (z) inserted above the line before A(z); the last strokes could be ) and ]	true exactly for at most 2 members; (z) must stand before A(z)
+r15.1	keep	mindestens	94	like its cuttings on the check sheet	fits
+r15.2	keep	zweizählig	90	like the cutting, no -en; a struck word after it (outline of identisch)	r16+r15: für den mindestens zweizählig(en) und auch höchstens zweizähligen Individuenbereich identisch
+r15.3	keep	und	94	like its cuttings on the check sheet	fits
+r15.4	keep	auch	93	like its cuttings	fits
+r15.5	keep	höchstens	94	like its cuttings on the check sheet	fits
+r15.6	keep	zwei	94	like its cuttings on the check sheet	fits
+r15.7	keep	zähligen	94	like its cuttings on the check sheet	fits
+r15.8	keep	Individuenbereich	94	like its cuttings on the check sheet	fits
+r15.9	keep	identisch.	94	like its cuttings on the check sheet	fits
+r16.1	keep	für	93	one outline für+den in the left margin, before r15.1	fits
+r16.2	keep	den	88	fused with für	fits
+r17.1	keep	$(x)(Ey)(A(x) \& A(y) \to x = y)$	96	A(y) struck between (Ey) and the bracket; prefix (x)(Ey) clear	trivially true (take y = x); purpose open

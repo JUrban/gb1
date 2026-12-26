@@ -1,0 +1,71 @@
+{
+ "counts": {
+  "as handed in: referees": 5,
+  "as handed in: stands, with a gap": 4,
+  "as handed in: the statement is the page's: in part": 1,
+  "as handed in: checks of the first reader that test less than claimed": 5,
+  "as handed in: steps listed": 113,
+  "as handed in: steps said not to follow from what they cite": 16,
+  "as handed in: the referees' own checks on my rerun: PASS": 63,
+  "as handed in: the referees' own checks on my rerun: FAIL": 0,
+  "as handed in: the statement is the page's: yes": 4,
+  "as handed in: stands": 1
+ },
+ "each": [
+  {
+   "reader": "v07",
+   "of": "v07",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "88",
+   "step": "section 2, 'Is E2 the first?' (then Lemma 2: choice of c, step 3, step 5)",
+   "passed": 11,
+   "failed": 0
+  },
+  {
+   "reader": "v11",
+   "of": "v11",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "96",
+   "step": "E, first point (both classes non-empty by 6a))",
+   "passed": 15,
+   "failed": 0
+  },
+  {
+   "reader": "v14",
+   "of": "v14",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "90",
+   "step": "-",
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "v15",
+   "of": "v15",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "90",
+   "step": "What the program adds, K14 (V 2 depends on V 1)",
+   "passed": 14,
+   "failed": 0
+  },
+  {
+   "reader": "v16",
+   "of": "v16",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "72",
+   "step": "A, first paragraph (existence) and A, second paragraph (K03)",
+   "passed": 13,
+   "failed": 0
+  }
+ ]
+}

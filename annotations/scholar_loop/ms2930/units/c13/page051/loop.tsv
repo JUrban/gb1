@@ -1,0 +1,11 @@
+1	r03.2+	argument→ink	one premise only, and an unread sign between the two inferences	two typed-out premises +(S&M) and "bzw" between them	change
+1	r04.1	ink→argument	is the stroke a negation?	one long stroke through the whole width: inference line; no bar over P	keep
+1	r05.1	argument→ink	which rule yields it?	formula clear; rule -A / -(A&B) stands in r10/r12	keep
+1	r07.2+	ink→argument	unread words before the four figures; tried zB, überhaupt, entsprechend, unmittelbar, Regeln, Umformung	none like it; second outline looks like the start of the struck "Schlussweise"	open
+2	r07.2+	argument→ink	"... Schlüsse": einfachste, unmittelbare, allgemeine, eigentliche?	"einfachste" exact	change
+2	r08-r14	ink→argument	with the heading the figures are the primitive inferences: do they give the derivation?	yes, three of the four; the fourth is what Barbara on p. 50 needs	keep
+1	r25.5	argument→ink	"Hinzu" with "P. 54." is odd	German cursive "Siehe"; the sign F below recurs on p. 54 r15	doubt
+1	r26.1	argument→ink	x-2 makes the identity false	x-y	doubt
+1	r27.1	ink→argument	argument letter	u, not a	doubt
+1	r28.8	argument→ink	sentence with "dieselbe ... also" does not support p. 52; tried wie, als, so, ebenso, bzw, auch	same outline as r28.4, none of these	open
+2	r28.4	argument→ink	besondere, dieselbe, beide, solche, bestimmte?	cutting of "besonders" fits both places	doubt

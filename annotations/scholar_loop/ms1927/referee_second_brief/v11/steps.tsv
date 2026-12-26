@@ -1,0 +1,23 @@
+Conventions	yes	1)-4); m(x+z)=mx+mz (K01)	yes
+A1	yes	6a) for delta; alpha/m by 6*); K02	yes
+A2	yes	6a) for u; least number	yes
+A3, p=1	yes	A1 (u<delta), p=1; K03	yes
+A3, p>1, and conclusion beta<p*alpha/m<gamma	yes	p least, A1; K04	yes
+B1	yes	6a), alpha/m from 6*), definition of cut; K06	yes
+B2	yes	6**) on the cut of B1; K07	yes
+B3, beta in I	yes	A and B2; K08	yes
+B3, beta in II	yes	'likewise', A and B2; K09	yes
+B, end (6) holds, not both)	yes	B3; A; K11	yes
+B, remark (one alpha only; both steps fail without c)	yes	inspection; K10	yes
+C, without 6**)	yes	positive rationals, r^2<2; K12	yes
+C, without 6a)	yes	lexicographic pairs of reals; K13 (samples)	yes
+C, without 6*)	yes	positive whole a+b*sqrt2; K14 (samples); density	yes
+D, 6a)	yes	6) on the cut 'below some n*alpha'; K15	yes
+D, 6*)	yes	5) for small epsilon; 6) on {x: mx<=alpha}; K16	yes
+D, 6**)	yes	6) on the extended cut; K17 (greatest only)	yes
+E, first point: both classes non-empty	yes	6a)	no: also 5) in the old system, or 6*) there; available (standing axiom 5, or D from 6))
+E, first point: old magnitude between beta and c	yes	A in the extension with an old alpha; K18	no: also 6*) for the old alpha with old parts; available by D from 6)
+E, second point: f finite, positive, additive	yes	6a); common multiples; greatest p, q; K19	yes
+E, second point: 6) holds	yes	f increasing; positive reals satisfy 1)-6a); 6b)	yes
+E, summary of equivalences	yes	B, D, E	yes
+What rests on argument alone; 'only the last part of E presupposes the real numbers'	no	-	no: the second model of C also uses the reals; nothing in the proof depends on this remark

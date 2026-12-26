@@ -1,0 +1,7 @@
+1	r02.2	argument→ink	what is numbered 1?	Nenner 1; next rows 2, 4, 8	change
+1	r03-r07	argument→ink	do all sentences follow the midpoint pattern?	yes, all fourteen	keep
+1	r08.1	ink→argument	"formula, not transcribed"	only dashes	change
+2	r12.1	argument→ink	which is given up, abundance or inabundance?	no prefix sign	open
+2	r25.5	argument→ink	does r24 follow from r25?	only with C -> A; ink has it	doubt
+2	r16, r17	ink→argument	what was cancelled?	A v A -> A, A -> A v B, B -> A v B	keep
+3	r11	argument→ink	does the drawing fit the axioms?	arrows left to right on 0-1, halves, quarters, eighths	keep

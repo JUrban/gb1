@@ -1,0 +1,29 @@
+r00.5	keep	$\mathfrak{A}\varepsilon$	94	After two blots; clear.	First kind of initial formula.
+r02.1	keep	$(Ea)(\mathfrak{A}a \& \mathfrak{B}a)$	96	Clear.	Translation of B(epsilon).
+r04.2	keep	$Sol\ \mathfrak{A}$	88	Latin S.	Hypothesis.
+r05.2	change	wird	88	Only the raised c-sign, which stands for wird as well as werden.	Subject is the singular die Einsetzung.
+r05.5	change	früheres	82	f with crossed rü and h-sign, as in früheren page 92 r19; vorher (page 91 r11) has no crossing. Ending not written.	At most an earlier epsilon is still substituted; earlier ones are eliminated afterwards.
+r06.2	keep	$\mathfrak{B}$	95	Clear.	Case B = A.
+r06.4	keep	$\mathfrak{A}$	95	Clear.	Case B = A.
+r08.1+	change	können	90	Between wir and the article there is a further thick raised wave; two waves stand there and only one was read.	wir können den Schluss anwenden.
+r09.2	keep	$\mathfrak{B}a$	95	Clear.	First premise.
+r09.3	keep	$\underline{\mathfrak{B}a \to (\mathfrak{A}a \to \mathfrak{A}a \& \mathfrak{B}a)}$	95	Clear with inference line.	Tautology, second premise.
+r11.1	keep	$\mathfrak{A}a \to \mathfrak{A}a \& \mathfrak{B}a$	95	Clear.	Modus ponens.
+r12.4	change	früher	85	f with crossed rü, then h-sign; the crossing is plain, vorher has none.	Refers to the rule shown on page 78.
+r13.1	keep	$(Ea)\mathfrak{A}a \to (Ea)(\mathfrak{A}a \& \mathfrak{B}a)$	95	A blot after the first quantifier; clear.	Existential introduction on both sides.
+r14.1	keep	$Sol\ \mathfrak{A} \to (Ea)(\mathfrak{A}a \& \mathfrak{B}a)$	92	Latin S.	Sol contains the existence part.
+r15.2	keep	schlüsse	72	schl with following ss-loop; underlined; the ending could also be that of schliessen.	Heading, numbered 1 to 3.
+r15.4	keep	$\mathfrak{S}\varepsilon$	94	Clear.	Premise.
+r15.6	keep	$\underline{\mathfrak{S}\varepsilon \to \mathfrak{T}\varepsilon}$	94	Clear with line.	Premise.
+r15.7	keep	$\mathfrak{T}\varepsilon$	94	Clear.	Conclusion.
+r16.1	keep	$(Ea)(\mathfrak{A}a \& \mathfrak{S}a)$	95	A struck S before the bracket.	Translated premise.
+r17.1	keep	$(Ea)(\mathfrak{A}a \& (\mathfrak{S}a \to \mathfrak{T}a))$	95	Brackets balance.	Translated premise.
+r18.1	change	aus	82	The small s-sign that serves for aus and for und; compare r04, where aus Sol A stands with the same sign.	"From Sol A one obtains" the next formula; und gives no construction.
+r18.2	keep	$Sol\ \mathfrak{A}$	80	S here has the German form.	Uniqueness part used.
+r19.1	keep	$\mathfrak{A}b \& \mathfrak{A}c \to (Ab \to Ac)$	95	A blot after the bracket.	From uniqueness and the equality axiom.
+r21.1	keep	$\mathfrak{A}b \& Ab \to (\mathfrak{A}c \to Ac)$	96	Clear.	Propositional rearrangement.
+r22.1	keep	$(Eb)(\mathfrak{A}b \& Ab) \to (\mathfrak{A}c \to Ac)$	96	Clear.	b does not occur on the right.
+r23.1	keep	$\to (\mathfrak{A}c \& Bc \to Ac \& Bc)$	95	Clear.	Add Bc on both sides.
+r24.1	keep	$\to (\mathfrak{A}c \& Bc \to \mathfrak{A}c \& Ac \& Bc)$	95	Second German A retouched.	Keep Ac of the premise.
+r26.10	keep	$Bc : \mathfrak{S}c \to \mathfrak{T}c$	88	The variable after B is a c written over a b.	Substitution for B.
+r26.7	keep	$\mathfrak{S}b$	93	Clear.	Substitution for A.

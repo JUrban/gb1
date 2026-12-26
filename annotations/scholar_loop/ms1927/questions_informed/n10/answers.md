@@ -1,0 +1,9 @@
+# Q17 (page059 r27.19+)
+
+Looked at: rows/r27_b.png (50-62 % of its width), enlarged; the same place in overview.jpg; page061 r04 for 'unbeschränkte'.
+
+Seen: after 'diese zunächst' one outline in the line, partly in faint ink, not struck and not inserted. one outline: un-hook, steep b joined to a stem that goes only a little below the foot of the b and comes back in a narrow loop with a short tick to the right (as gr in begründet/begründung), small ring at mid-height, faint rise ending in a thick point (-t); then a full stop. unbeschränkte (p061 r04) has the same un-be- but a much deeper looped sch and a long wave before the t, absent here; bestimmt has a high stem with a loop at the top and no descender; unvollständige begins un+v, without b. After the full stop come a short wedge-shaped outline (aber) and 'man', from which the frame line leads to 'betrachte'.
+
+Compared: unbegrenzt, beschränken, unbeschränkte (p061), bestimmt/-e/-en, unvollständige, begründet, begründung, gründe, bewiesen, bezieht, bezeichnet, behauptung, schliessen, verschieden, unterscheidet, unentbehrlich. Best agreement: 'begründet' with the un-hook before it. Against it: the ring lies under the rising line, while in the cutting of 'begründet' the rise leaves from the foot of the loop; there is only one cutting of 'begründet', none of 'unbegründet'; the row lies at the lower edge of the photograph, so the foot of the descender may be cut slightly.
+
+Meaning: the sentence would say only that the claim is at first without a proof, 'but consider 1·2···n+1' then supplies it. It would then not be an early use of the term of pages 064-066 (incomplete communication), and no remark on an unbounded search. The ink gives no support to 'unvollständig' or 'unbestimmt'. Pages 064-066 are not in the folder as images.

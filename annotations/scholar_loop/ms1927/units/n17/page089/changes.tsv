@@ -1,0 +1,20 @@
+r02.13	keep	vor	85	v-r stroke; with the small raised dem that follows one composite word "vordem".	"As before".
+r03.8	keep	restlos	86	Underlined with "nicht mehr"; r-st and raised los.	delta 0 now remains.
+r04.1	keep	$\delta(\mathfrak{a}')$	94	delta, bracket, kurrent a, stroke; underlined.	Only this shape is reduced.
+r04.2	change	steht	94	Gallery "steht"; the rest of the row is struck out.	Verb of the clause.
+r05.8	keep	$\delta\mathfrak{a}'$	94	Clear.	Rule.
+r05.10	keep	$\mathfrak{a}$	94	Clear.	Rule.
+r06.9	keep	nur	90	Siglum "nur", not "mehr" (which starts with a 2-shape, p.90 r01.12).	With Z some formulas stay non-numerical.
+r11.3	keep	$1 = 0', 2 = 0''$	97	Clear.	Definitions of numerals.
+r14.7	keep	$\psi$	96	Clear.	Function introduced by recursion.
+r14.8	keep	kommenden	85	k-m with -ende, as the second half of gallery "vorkommenden".	Functions coming before psi.
+r15.4	keep	betrachten	92	Dense strokes look like a deletion but are exactly gallery "betrachten".	Verb of the sentence.
+r21.8	change	letzten	70	Inserted above the line: short downstroke, sharp turn, long rise, -en hook. "ersten" always has a loop at the foot (gallery, struck word at the start of r21); here there is none. l + t + en fits.	Going backwards from the end one meets the last, i.e. lowest, conclusion of the induction schema.
+r22.1	change	$\mathfrak{K}0$	82	Loop, tall stem with hooked top, no open A-form; identical with the letter typed K on p.90 r00.7. The A of p.90 r10 is an open loop without hook.	One formula of the induction schema on both pages.
+r23.1	change	$\mathfrak{K}(\mathfrak{z} - 1)$	82	Same letter; z - 1 clear.	Premise of the last step.
+r24.5	change	$\frac{\mathfrak{K}0 \quad \mathfrak{K}a \to \mathfrak{K}a'}{\mathfrak{K}\mathfrak{z}}$	81	Same hooked letter four times; the rest as typed.	Induction schema with numerical conclusion.
+r24.10	change	$\frac{\mathfrak{K}0 \to \mathfrak{K}0'}{\mathfrak{K}1}$	81	Same letter; 0' and 1 clear.	First replacing inference.
+r24.12	change	$\frac{\mathfrak{K}(\mathfrak{z} - 1) \to \mathfrak{K}\mathfrak{z}}{\mathfrak{K}\mathfrak{z}}$	81	Same letter; last sign partly cut by the edge.	Last replacing inference.
+r25.1	change	-	72	A Y-shaped mark: insertion or reference mark, no word.	Points to the schema above.
+r25.2	change	genauer	90	ge-stroke, n-a-u, r: as p.86 r00.5 and gallery "genauen".	A note to himself under the schema.
+r25.3	open	bezeichnen | beschreiben	72	be-form, lower loop, en-wave. Gallery "bezeichnet" has this beginning; "schreiben" ends in a raised b-stroke, which is missing.	The numeral in the conclusion (or the place of a) is to be denoted more exactly.

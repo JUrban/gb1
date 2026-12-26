@@ -1,0 +1,22 @@
+r17.1	keep	$x \to x = f \to x = w$	96	read sign by sign, every index and arrow clear; f written over a blot	v(f->x)=w, v(x->x)=w
+r18.1	keep	für	95	long stroke	
+r18.2	keep	$x \neq y, \ x \neq f$	96	read sign by sign, every index and arrow clear; f blotted	the remaining cases of the implication
+r18.3	keep	ist	94	like the cuttings	
+r18.4	keep	$x \to y = y$.	96	read sign by sign, every index and arrow clear	checked by computing: all formulas I get w
+r19.1	keep	(insbesondere	94	like the cuttings	
+r19.2	keep	stets	95	like the three cuttings	
+r19.3	keep	$x \to w = w , \ w \to x = x$	95	read sign by sign, every index and arrow clear; closing bracket after it	instances of r17 and r18; the bracket opened in r19.1 is closed here
+r19.3+	change	)	95	closing bracket at the end of the row	closes the bracket of r19.1
+r20.1	keep	$w \& x = x \vee f = x \& x = x \vee x = x$	96	read sign by sign, every index and arrow clear	w is unit of &, f of v, both idempotent
+r21.1	keep	$f \& x = f , \ w \vee x = w$	95	read sign by sign, every index and arrow clear; full stop after it	
+r21.2	change	kommutativ	87	opens like the cuttings of "kommen", then t-t and a long f/v downstroke; no cutting of the word	needed: the table gives w&x, x v f, f&x, w v x on one side only
+r22.1	keep	für	95	long stroke	
+r22.2	change	$x, y = a, b, c;$	85	after c a blot and a semicolon	separates the range from the condition
+r22.3	keep	$x \neq y$	96	read sign by sign, every index and arrow clear	
+r22.4	keep	ist	94	like the cuttings	
+r22.5	keep	$x \& y = f$	96	read sign by sign, every index and arrow clear; comma after it	different middle values meet in f
+r22.6	keep	$x \vee y = w$.	96	read sign by sign, every index and arrow clear	and join in w
+r12.1	keep	$(p\&(q \lor r)) \seq (p \&q) \lor (p\& r)$	97	read sign by sign, every index and arrow clear	value f at p,q,r = a,b,c: refuted by the table
+r13.5	keep	$(p\lor q) \& (p \lor r) \seq p \lor (q\& r)$	97	read sign by sign, every index and arrow clear	value a at p,q,r = a,b,c: refuted
+r05.2	keep	$A \seq (B \seq B)$	96	read sign by sign, every index and arrow clear	second premise of the schema with C := B
+r24.1	keep	$A \seq w, f \seq A, w \seq A \lor \overline{A}, A \& \overline{A} \seq f$	96	read sign by sign, every index and arrow clear	all four get w with the negation table of p. 42

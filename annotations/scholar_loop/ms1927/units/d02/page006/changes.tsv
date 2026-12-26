@@ -1,0 +1,21 @@
+r02.18	keep	1	95	1 and 2 side by side after the inserted zb.	Cycle of two numbers, violates 2) only.
+r04.3	keep	könnte	93	Raised, low start, tall stroke with crossbar: gallery "konnte".	Possible model without 3).
+r06.1	keep	die	85	The sign stands clear; the strike begins just to its right.	slip? It belongs to the struck phrase and has no function in the sentence as corrected.
+r08.1	keep	könnten	80	Low start and tall stroke as in könnte r04.3, without the crossbar.	Verb of "könnten wir folgendes Schema haben".
+r11.1	keep	$\dots -3', -2', -1' \; 0', 1', 2', 3' \dots,$	95	All members of the first part primed; dots at both ends; comma before the next part.	A second copy of the integers beside 1, 2, 3 ...: 1) to 3) hold, 4) fails.
+r12.12	keep	3)	98	Clear 3 with bracket after the two signs und, aus.	Recursion uses injectivity of the successor.
+r14.5	keep	$a+n'$	98	a+n with prime on n only.	Left side of the recursion clause.
+r14.7	keep	$(a+n)'$	98	Prime outside the bracket.	Right side of the recursion clause.
+r17.3	keep	$a+m$	97	m with three strokes.	Induction hypothesis.
+r17.12	keep	$(m')$	96	m with prime, in brackets.	k is the follower of m.
+r18.4	keep	3)	98	Clear 3 with bracket.	Uniqueness of m given k.
+r19.1	keep	$a+n'$	95	A blacked-out letter between + and n.	General clause, to be applied with n = m.
+r19.3	keep	$(a+n)'$	95	Index letter n, prime outside.	General clause.
+r19.5	keep	sein	85	Long flat wave as in sein p. 4 r07; nothing between it and the stroke of für.	slip? "soll" is missing in the sentence but not in any ink.
+r19.7	keep	$a+k$	97	k with tall loop.	The value being determined.
+r20.2	keep	$(a+m)'$	97	m, not n.	Value for k = m prime.
+r20.8	keep	dass	95	The sign for das/dass; the bracket ends with a clear 3).	Converse: recursion always possible implies 3); provable with the predecessor function.
+r21.10	keep	$a \cdot n'$	97	Dot, n with prime.	Recursion clause of the product.
+r21.12	keep	$a \cdot n + a$	97	Dot, n, plus, a.	Right side of that clause.
+r22.8	keep	leitet	90	l-cup, rise, tall t; no ab-dot in front.	Separable verb, needs ab at the end.
+r23.2+	change	ab	75	A single dot on the line, clear of the word, typed as a full stop; the gallery writes ab- in ableiten, Ableitung, abgeleitet as just such a dot. As a mere full stop it would look the same.	Closes "leitet man ... die Rechengesetze ab"; ink fits both, the argument decides.

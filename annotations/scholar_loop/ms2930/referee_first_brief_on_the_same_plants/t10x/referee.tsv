@@ -1,0 +1,1 @@
+stands, with a gap	98	3(d)	yes	0	9	The theorem and the translation are right, but lemma 3(d) substitutes z for p in a premise d_p whose variable p may also stand in T(X), which does not follow; assuming c1..ck and using d_p for the last variable p of z closes the gap, and this is what the first reader's program really does.

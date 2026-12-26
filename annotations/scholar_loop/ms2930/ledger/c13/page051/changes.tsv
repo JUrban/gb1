@@ -1,0 +1,8 @@
+r03.2+	doubt	$+(S \& M)$ bzw $+(S \& M)$	96	not typed at all in this row: twice plus, bracket, S & M, bracket, each with an inference line below; between them a sign like y (bzw)	L02
+r04.1	change	$+(S \& P)$	98	long stroke well above the line, reaching beyond the formula on both sides and drawn directly under the premise: the inference line; no bar of its own over the bracket or over P	L03
+r04.2	change	$+(S \& P)$	98	long stroke well above the line, reaching beyond the formula on both sides and drawn directly under the premise: the inference line; no bar of its own over the bracket or over P	L04
+r11.4	change	$+(A \& \overline{B})$	98	long stroke well above the line, reaching beyond the formula on both sides and drawn directly under the premise: the inference line; short separate bar over B only (token runs to r11.6)	L08
+r12.1	change	$-(A \& B)$	98	long stroke well above the line, reaching beyond the formula on both sides and drawn directly under the premise: the inference line; minus, bracket, no bar over a letter (token runs to r12.3)	L10
+r13.1	change	$-(A)$	98	long stroke well above the line, reaching beyond the formula on both sides and drawn directly under the premise: the inference line; minus, A in brackets, then full stop and the large closing bracket	L09
+r14.1	change	$+ A$	97	long stroke well above the line, reaching beyond the formula on both sides and drawn directly under the premise: the inference line; plus and a thickened A	L11
+r26.1	doubt	$(x + y)(x - y) = x^2 - y^2$	98	after x and the minus a y with a long descender, the same as in the first bracket	L12

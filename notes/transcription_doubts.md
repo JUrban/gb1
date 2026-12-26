@@ -591,3 +591,35 @@ reading per place; the figure after the word is the edition's probability for it
 | U0067 | 16.10 | "Ersetzbarkeit der drei lauter? durch die eine $…$" | letzten (0.62) | another word, and one that makes the phrase German: the last three replaced by the one |
 | U0473 | 51.28 | also? | no word of its own at the place (the reading goes from "Variablenwerte," on) | nothing to add |
 | U0890, U1256 | 84.06, 120.05 | eg?, keine? | no word there | nothing to add |
+
+## The scholar loop: places where readers who argue from the mathematics read the transcription otherwise (26 Dec 2026, notebook H38 to H45)
+
+Three tables in `annotations/scholar_loop/ms2930/`, all made by `scripts/scholar_publish.py` from what the
+readers of the loop handed in (report: `reports/scholar_loop.md`).  The transcription is not changed by any of
+them.  The six test pages are in none.
+
+* `doubts.md` (and `doubts.tsv`): the question round.  90 questions that the whole-lecture reader put to the
+  ink, each read twice from the photograph, once by a reader who had the question's reason and once by a reader
+  who had only the place.  143 lines, 135 of them on transcribed rows.  Words: read alike by both 83, two
+  readings 7, one reader only 5.  Formulas: read alike by both 27, two readings 19 (the strings are compared as typed, so the same formula written with another arrow sign counts as two), one reader only 2.  For the formulas the last column gives the
+  calculation: *required* (24) where a line of the ledger fails with the formula as typed and holds with the
+  reading; *allowed* (15) where both hold; no line of the ledger on 9.
+* `formula_doubts.tsv`: every formula of a transcribed row that a reader of any stage reads otherwise, with who
+  proposes it.  76 places; proposed by one kind of reader 22, by two kinds 28, by three and more 26; at 61 a line
+  of the ledger fails with the formula as typed; at 22 the typed token is no formula as it stands (brackets that
+  do not close, a foreign sign); 52 are proposed (also) by a reader who had no earlier proposal before it.
+* `agenda_doubts.tsv`: what the readers of the agenda turn entered at the ink when an open matter of the table
+  of results sent them back to a page.  14 places: 8 on transcribed rows (entered as doubts), 6 on rows of
+  the machine reading.
+
+What these are worth.  All readers are of one family (`claude-opus-5-6`), and that family reads reproducibly,
+its errors included (H36, H39, H43b): two readers who agree are one witness, not two.  The independent evidence
+is of another kind and exists for formulas only: a line of the ledger that fails as typed and holds as read is
+a calculation anyone can rerun (`ledger/UNIT/checks`), and the planted-error control found 26 of 26 such
+errors.  For words there is no such control; the false-question control says only that the readers do not
+follow a leading question (0 of 45).  The rule of the loop stands for every line: the mathematics may choose
+between readings that the ink allows; it may not put on the page what the ink does not show.
+
+For an expert with an hour: the 24 lines marked *required* in `doubts.md`, then the lines of
+`formula_doubts.tsv` whose calculation column says *fails as typed* and whose proposal comes from three kinds of
+reader.

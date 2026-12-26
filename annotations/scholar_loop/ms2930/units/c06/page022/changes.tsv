@@ -1,0 +1,16 @@
+r02.1	keep	$A$	97	The last letter of the first formula was a C, struck through; A is written above it.	With C the formula A → (B → C) would be no tautology.
+r03.1	keep	$A \to (B \to A)$	98	A → (B → [C struck, A above]).	First axiom of I, used on pages 18, 26 and 28 in this form.
+r04.1	keep	$(A \to (A \to B)) \to (A \to B)$	99	Brackets as typed.	Contraction; it is the "zweite Formel in I" of r20/r21 and of page 29.
+r06.1	keep	$(B \to C) \to ((A \to B) \to (A \to C))$	99	Read sign by sign: first inner bracket A → B, second A → C.	Prefixing form of the syllogism; follows page 26 "I 4".
+r05.1	doubt	${\rm I.} \left\{ \begin{array}{lr} A \to (B \to A) \\ (A \to (A \to B)) \to (A \to B) \\ (A \to (B \to C)) \to (B \to (A \to C)) \\ (B \to C) \to ((A \to B) \to (A \to C)) \end{array} \right.$	99	Fourth line in the ink: (B→C) → ((A→B) → (A→C)). The transcription has ((A→C) → (B→C)).	(B→C) → ((A→C) → (B→C)) is a mere instance of the first formula; I would then lack every chain inference.
+r09.1	keep	$(A\to B) \to ((A \to C)\to (A \to B \& C))$	98	As typed.	II 3.
+r09.2	keep	$(B \to A) \to ((C \to A) \to (B\lor C \to A))$	95	The last bracket(s) run into the edge of the paper.	III 3, dual of II 3; same formula on page 40.
+r12.1	doubt	$(A \to B) \to ((B \to A) \to (A \sim B))$	99	The last letter is a clear B with the wide bow, like the B of the first bracket; the C of this page looks different.	With C the formula is falsified by A = B = true, C = false.
+r14.3	doubt	oder	98	Like all four cuttings of oder; "or" is an English slip of the typist.	Alternative second axiom for V.
+r14.4	doubt	auch	94	Small double start and tall loop, like the cuttings of auch; the true cuttings of also are flat.	"oder auch A → A-double-bar".
+r14.5	keep	$A \to \overline{\overline{A}}$	98	Two bars over the second A.	Equivalent to (A → A-bar) → A-bar over I 1–4, V 1; page 26/27 prove both directions.
+r16.1	doubt	Fragen	85	Long f-stroke, r-hook, g and -en: like frage with a longer ending; one of the two folgen cuttings is this very word.	Already on record. What follows is a question (independence), nothing is deduced.
+r18.7+	doubt	den	97	A raised short wave stands between von and übrigen; it is the sign of the four cuttings of den and the same as in r21.5.	"von den übrigen derselben Axiomgruppe".
+r19.3	keep	denen	90	A longer wave than den.	"und von denen der vorhergehenden Axiomgruppen".
+r20.8	keep	nur	90	auch is written above, nur below a long slanting stroke. The stroke is longer than nicht and hooked at the foot; it is the insertion stroke.	"auch nur eine": exactly one dependence is then named; "nicht nur eine" would contradict r20/21.
+r20.11	doubt	vorhanden	80	Already on record; no cutting of vorhaben on the sheet.	Only vorhanden gives a sentence.

@@ -1,0 +1,19 @@
+r01.1	keep	~~$k u v w \to r$~~	97	struck through with a double line	premature first step
+r02.1	keep	$g u v r \to s$	97	clear	axiom of p. 43
+r03.1	keep	$u v w r f k s \to s$	97	clear, to the right of r02	trivial major
+r05.1	keep	$g u v w r f k \to s$	97	clear	syllogism of r02, r03
+r06.1	keep	$k u v w \to r$	97	clear; inference line below; tokens 1 to 6 are this formula	axiom
+r08.1	keep	$g u v w f k \to s$	97	clear	r replaced
+r09.1	keep	$a b c \to u$	97	clear	axiom
+r10.1	keep	$c d \to v$	97	clear	axiom
+r11.1	keep	$d f \to w$	97	clear	axiom
+r12.1	keep	$\to k$	97	clear; right part of the formula in r13	axiom g i -> k
+r13.1	keep	$g i \to k$	97	whole formula visible in the image of r13; inference line below	axiom
+r14.1	keep	$a b c d f g i \to s$	97	clear, f and g close together	u, v, w, k replaced
+r15.1	keep	$h \to$	97	middle part of the formula in r16	axiom g h -> f
+r16.1	keep	$g h \to f$	97	whole formula visible; inference line below	axiom
+r17.1	keep	$a b c d g h i \to s$	97	clear	the sentence to be proved
+r25.1	keep	$\underline{B \seq C }$	96	the stroke is the inference line of A -> B, B -> C / A -> C	chain rule
+r26.1	keep	$\overline{\overline{B} \seq \overline{A}}$	96	two short bars over B and A; the long stroke above is the inference line	contraposition; no negation of the whole
+r31.1	keep	$\overline{A\;\&\,C \seq B\,\&\,C }$	96	the long stroke belongs to A -> B above it as inference line	monotony rule
+r29.9	doubt	folgt	95	same outline as "folgt" in r21 and r32; the t is not raised	"forlg" is a typing slip of the transcription

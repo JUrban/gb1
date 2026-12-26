@@ -1,0 +1,2 @@
+r04.1+	doubt	$(Ex)(Ey)(\mathfrak{A}(x,y) \vee \mathfrak{B}(x,y))$	95	after the colon: (Ex)(Ey), large bracket, German A with (x,y), v, German B with (x,y), closing bracket; every sign legible, no token for it	L70
+r23.6+	doubt	$\overline{(x)}(Ey) \mathfrak{A}(x,y) \sim (Ex)\overline{(Ey)} \mathfrak{A}(x,y)$	95	after the colon: short bar over (x) only, (Ey), German A with (x,y), wave, (Ex), bar over (Ey), German A with (x,y), full stop; no token for it	L91

@@ -1,0 +1,20 @@
+r04.3	keep	$Sq(x,y)$,.	85	Sq(x,y), then the bow of the insertion mark and a point	basic relation
+r05.6	keep	umkehrbar	95	same as cuttings	one-one
+r05.7	keep	eindeutig.	95	same as cuttings	agrees with the step
+r05.8	keep	$(x)(Ey)Sq(x,y)$	95	(x)(Ey) Sq(x,y), squeezed in at the right end	replaces the struck-out axiom of r06
+r06.1	keep	$(x)\overline{Sq(x,0)}$.	95	bar over the whole Sq(x,0); small mark after the point; then struck out: (x)(x ≠ 0 -> (Ey)Sq(y,x))	0 has no predecessor
+r07.4	keep	$(Ey)(x)\overline{Sq(x,y)}$.)	95	as typed, bar over the whole	existence of a beginning
+r08.1	keep	_Nur	68	n with a second member going steeply down into a thick end, closer to "nur" than to "nun", whose tail runs out to the right; alternative "Nun"	both make sense ("nun noch" even better), therefore no doubt raised
+r08.2	keep	noch	95	same as cuttings	agrees with the step
+r09.1	keep	$A(0)\,\&\, (x)(y)(A(x)\,\&\,Sq(x,y) \seq A(y)) \seq A(a)$	95	as typed; (y) is written above the line with a pointer	induction axiom; without (y) the y would be free
+r11.1	keep	Definition	95	same as elsewhere; after it one blotted sign, struck out	agrees with the step
+r11.2	keep	des	93	like the three cuttings of "des"	the genitive needs a neuter noun: speaks for "Zahl-Seins"
+r11.3	keep	Zahl	95	same as cuttings	agrees with the step
+r11.4	doubt	Seins	92	wave with a small loop at the end: exactly the first part of "Seinszeichen" (four cuttings), i.e. "sein" (r14, three cuttings) + s; the only cutting of "eins" comes from "Eins-Zeichen", which is itself "Seins-Zeichen"	"Definition des Zahl eins" is ungrammatical and false: what is defined in r12 to r16 is Z(a), "a eine Zahl sein"; read "zur Definition des Zahl-Seins nimmt"; compare "Mensch-sein", "Sterblich-sein" on p. 44
+r12.12	keep	diese	90	no s-loop, like "diese", unlike "dieses" in r13	refers to "Formel": the antecedent-and-conclusion formula shall hold for all A
+r12.14	keep	alle	94	same as cuttings	agrees with the step
+r13.8	keep	dieses	94	with s-loop, like the cuttings of "dieses"	agrees with the step
+r14.2	keep	sein“	95	plain wave like the cuttings of "sein", without the loop of r11.4	gives the comparison for r11.4
+r16.3	keep	$Z(a) \sim (X)[X(0)\,\&\, (x)(y)(X(x)\,\&\, Sq(x,y) \seq X(y)) \seq X(a)]$	95	sign by sign as typed, square bracket closes at the margin	definition of number
+r18.2	keep	$(x)(y)(Z(x)\,\&\, Sq(x,y) \seq Z(y))$	95	as typed	closure of Z
+r19.2	doubt	$Z(a)\,\&\, Sq(a,b) \seq Z(b)$.	94	one closing bracket after b, then the point; no second bracket	no bracket is open: the transcribed formula is not well formed

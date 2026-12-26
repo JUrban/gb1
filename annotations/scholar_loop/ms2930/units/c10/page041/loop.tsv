@@ -1,0 +1,6 @@
+1	r17-r22	argument→ink	is the table complete and does it validate I, II 1), 2), III?	every sign clear; computed: yes	keep
+1	r12, r13	argument→ink	are both distributive formulas refuted?	formulas as typed; at (a,b,c) values f and a	keep
+1	r21.2	ink→argument	kommutativ?	komm-t-t-v; needed by the table	change
+2	r22.2	ink→argument	sign after c	semicolon	change
+2	r09.4	argument→ink	which schema is "das obige"?	obige clear: the one of p. 40, not that of r04-r06	keep
+3	r24.1	argument→ink	does the remark hold?	with p. 42 r01: yes, computed	keep

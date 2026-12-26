@@ -1,0 +1,10 @@
+- Both directions were needed. Argument→ink found the two readings that mattered on page 61 ("Begründer", then "heutigen") and "anfänglichen" on page 59; ink→argument found the words omitted at the foot of page 59.
+- Chain effect: once "Begründer" stood, "in its ... form" became a new question, and the ink answered it at once.
+- The formulas were nearly all right already. Checking them as mathematics produced one slip of the writer (q for b in the remainder) and no misreading.
+- The ink answers well when the gallery has the word or its first half (andere, grössere, schluss, heuristische, Begründung in the same page).
+- It does not answer for faint words whose spelling is not in the gallery (page 59, row 27), nor for case endings.
+- Same-page comparison was more useful than the gallery for rare words.
+- To the next reader: look at the end of every row next to a box or arrow; that is where words are lost. Compare "der" and "derselben", "schluss" and "schliessen".
+- Certainties are my own estimates and have not been checked against any edition.
+- Missing: gallery cuttings for finit, dessen, bezeichnen, beziehen, Reihe, heutig; the photographs of pages 109 and 110, which belong to the same argument.
+- Rows 10–27 of page 58 belong to page 57 and have no numbered tokens there; I looked at them only in the overview and did not edit them.

@@ -1,0 +1,26 @@
+r02.1	keep	$(Ea) \mathfrak{B}(a) \to \mathfrak{A}$	98	(E a) B(a) arrow A, German letters.	Conclusion of the dual rule begun on page 76.
+r01.4	keep	$(a)$	98	(a).	Universal operator.
+r01.6	keep	$(Ea)$	98	(E a).	Existential operator.
+r03.1	keep	forderungen!	88	for-stroke, d and the plural blot-ending below the line; underlined.	The axioms and rules, taken as demands, fix the operators.
+r05.4	keep	früher	85	f-stroke crossed by r, then h-er.	Refers back to parameters in page 74.
+r05.5	keep	dürfen	90	Small looped sign with a cross-stroke, the same at r07.2 and r16.5.	Permission for parameters.
+r07.11	keep	wirkungsbereichen?	88	Same outline as in 076 r21 and r22; ending not written.	Operators bring their scopes with them.
+r09.1	keep	$\mathfrak{A}(a)$	98	German A(a).	First premiss of the detachment.
+r10.1	keep	$\mathfrak{A}a \to (\overline{A} \vee A \to \mathfrak{A}(a))$	98	German A a arrow (A-bar wedge A arrow German A(a)).	Instance of A -> (B -> A).
+r12.1	keep	$\overline{A} \vee A \to \mathfrak{A}a$	98	A-bar wedge A arrow German A a, under a rule.	Conclusion by detachment.
+r13.4	keep	$\overline{A} \vee A \to (a) \mathfrak{A}a$	98	A-bar wedge A arrow (a) German A a.	Generalisation; the antecedent does not contain a.
+r14.1	open	darunter | davor | darüber	58	da-loop running straight into a long rise with a sharp hook; the hook without the u-bend is also how vor looks.	The tautology is set down as the other premiss of the detachment; the position word is immaterial to the proof.
+r14.4	keep	$\overline{A} \vee A$	98	Bar over the first A only.	The tautology serving as second premiss.
+r14.11	keep	schlussschema	90	Schluss with sch-m drawn into it.	The schema S, S->T / T.
+r15.1	keep	$(a) \mathfrak{A}a$	99	(a) German A a.	Derived rule: from A(a) to (a)A(a).
+r16.7	keep	welche	88	c with a short tail, the sign used for all forms of welch-.	Arbitrary formulas may be substituted.
+r16.8	keep	formeln?	82	Stem ending in the l-loop; the plural n is not written.	The plural is required by the verb form and by r16.7; ending not written.
+r17.3	keep	$\mathfrak{B} \to (\mathfrak{C} \to \mathfrak{A}(a))$	98	German B arrow (C arrow A(a)).	Premiss.
+r18.6	keep	$\mathfrak{B} \& \mathfrak{C} \to \mathfrak{A}a$	98	German B ampersand C arrow A a.	Importation.
+r19.5	keep	$\mathfrak{B} \& \mathfrak{C} \to (a) \mathfrak{A}a$	98	German B ampersand C arrow (a) A a.	Generalisation.
+r20.7	keep	$\mathfrak{B} \to (\mathfrak{C} \to (a) \mathfrak{A}a)$	98	German B arrow (C arrow (a) A a).	Exportation.
+r21.3	keep	$\mathfrak{A}a \to \mathfrak{B}a$	98	German A a arrow B a.	Premiss.
+r23.1	keep	$(a) \mathfrak{A}a \to \mathfrak{A}b$	98	(a) A a arrow A b.	Instance of the axiom of page 76.
+r25.1	keep	$\mathfrak{A}b \to \mathfrak{B}b$	98	A b arrow B b, under it a rule leading to the right-hand column.	Premiss with b put for a.
+r24.1	keep	$(a) \mathfrak{A}a \to \mathfrak{B}b$	98	(a) A a arrow B b.	Chain inference.
+r24.2	keep	$(a) \mathfrak{A}a \to (b) \mathfrak{B}b$	98	(a) A a arrow (b) B b, one line lower.	Generalisation on b.

@@ -1,0 +1,63 @@
+r05.1	keep	$a b e f \to t$	98	read sign by sign, every letter and the arrow plain	minor
+r06.1	keep	$b c d \to s$	98	read sign by sign, every letter and the arrow plain	minor
+r07.1	keep	$a b \to r$	98	read sign by sign, every letter and the arrow plain	minor
+r08.1	keep	$r s t u \to v$	98	read sign by sign, every letter and the arrow plain	major, u accessory
+r10.1	keep	$a b c d e f u \to v$	98	read sign by sign, every letter and the arrow plain	union of the minors and u
+r11.1	keep	$A \to (B \to (E \to (F \to T)))$	97	brackets counted: they close correctly; the bar on F is the head of the letter, no negation (covers tokens 1-9)	translation of abef -> t
+r11.10	keep	$\mathfrak{P}_1$	95	the same P-sign as in rows 12-24, index 1	
+r12.1	keep	$B \to (C \to (D \to S))$	97	plain, brackets close (covers tokens 1-7)	bcd -> s
+r12.8	keep	$\mathfrak{P}_2$	97	index 2	
+r12.9	keep	$A \to (B \to (C \to (D \to (E \to (F \to (U \to V))))))$	92	crowded against the page edge; V half cut off; six closing strokes run down the edge beside r13	translation of abcdefu -> v; six brackets opened
+r13.1	keep	$A \to (B \to R)$	97	plain (covers tokens 1-5)	ab -> r
+r13.6	keep	$\mathfrak{P}_3$	97	index 3	
+r13.7	keep	$= \mathfrak{K}$.	92	equality sign, German capital, full stop; same capital in r24	name of the formula above it
+r14.1	keep	$R \to (S \to (T \to (U \to V)))$	96	S written thickly over something; brackets close (covers tokens 1-9)	rstu -> v
+r14.10	keep	$\mathfrak{P}_4$	97	index 4	
+r15.12	keep	$\mathfrak{P}_{10}$	97	index 1 and 0 plain	sixth variable, tenth premise
+r16.2	keep	$\mathfrak{P}_{11}$	97	two strokes 1 1	U is premise 11
+r17.1	keep	aus	95	like the cuttings, bowl open to the left	
+r17.2	keep	$\mathfrak{P}_1, \dots, \mathfrak{P}_{11}$	97	plain	
+r17.3	keep	ist	96	like the cuttings	
+r17.4	keep	$V$	96	the V of r14	what is to be derived
+r18.1	keep	ohne	97	same as the cuttings	modus ponens only: the definition of p. 23
+r18.2	keep	Einsetzung	97	same as the cuttings	modus ponens only: the definition of p. 23
+r18.3	keep	allein	97	same as the cuttings	modus ponens only: the definition of p. 23
+r18.4	keep	durch	97	same as the cuttings	modus ponens only: the definition of p. 23
+r18.5	keep	Anwendung	97	same as the cuttings	modus ponens only: the definition of p. 23
+r18.6	keep	des	97	same as the cuttings	modus ponens only: the definition of p. 23
+r19.1	keep	schlussschemas	93	"schluss" as in the cuttings, joined with the "schema" outline; no cutting	p. 23: only repetition and the inference schema
+r19.2	keep	ableitbar.	97	same as the cuttings	
+r19.3	keep	nämlich	97	same	
+r19.4	keep	man	97	same	
+r19.5	keep	erhält	97	same	
+r19.6	keep	zunächst	97	same	
+r19.7	keep	$T$	97	plain	
+r19.9	keep	$\mathfrak{P}_1, \mathfrak{P}_5, \mathfrak{P}_6, \mathfrak{P}_9, \mathfrak{P}_{10}$	97	indices 1 5 6 9 10 plain	T needs A, B, E, F: correct
+r20.1	keep	dann	95	same as the cuttings	
+r20.2	keep	$S$	97	plain	
+r20.4	keep	$\mathfrak{P}_2, \mathfrak{P}_7, \mathfrak{P}_8, \mathfrak{P}_9$	95	slip? the ink has 2, 7, 8, 9; the last figure is the same 9 as in r15 and r19	slip? S comes from B->(C->(D->S)) and needs B, C, D, that is P2, P6, P7, P8; P9 is E
+r21.1	keep	dann	95	same as the cuttings	
+r21.4	keep	$\mathfrak{P}_3, \mathfrak{P}_5, \mathfrak{P}_6$	95	indices 3 5 6; the 3 is flat	R needs A, B: correct
+r22.1	keep	und	93	like the cuttings, foot to the left	
+r22.2	keep	schließlich	96	same as the two cuttings spelled "schliesslich"	
+r22.5	keep	$\mathfrak{P}_4, R, S, T, \mathfrak{P}_{11}$	97	plain, full stop after it	V needs R, S, T, U: correct
+r23.1	keep	somit	92	same as the one cutting	conclusion
+r23.2	keep	ist	93	like the cuttings	
+r23.3	keep	$\mathfrak{P}_1 \to (\mathfrak{P}_2 \to \dots \to (\mathfrak{P}_{11} \to V))$	97	dots and two closing brackets plain	form demanded on p. 23 (outer brackets abbreviated by the dots)
+r24.1	open	d.h. | das heisst	70	two signs: "das" as in its cuttings, then a small hook open to the left (h); not the full outline of "heisst"	the same expression, short form
+r24.2	keep	die	96	like the cuttings	
+r24.3	keep	Formel	97	the hook under the row is whole here and like the four cuttings; the doubt can go	names the formula that follows
+r24.4	keep	$\mathfrak{P}_1 \to (\mathfrak{P}_2 \to (\mathfrak{P}_3 \to (\mathfrak{P}_4 \to \mathfrak{K})))$	97	three brackets open, three close; last letter the capital of r13	the formula of r23 with P5..P11 = A,B,C,D,E,F,U written out
+r24.5	keep	eine	93	short dash like the cuttings	
+r24.6	keep	eigentliche	97	like all three cuttings; same outline as r04.1	the term defined on p. 23; the doubt can go
+r24.6+	change	Implikationsformel.	96	on the page, right of the cut row: the outline of r04.2, both words underlined, then the full stop that was cut out as r25	the noun is missing without it
+r25.1	change	-	90	the row holds only the full stop of r24	
+r25.2	change	-	95	no such ink, a remark of the machine	
+r25.3	change	-	95	as r25.2	
+r25.4	change	-	95	as r25.2	
+r26.1	change	~~$\{A \to (B \to (E \to (F \to T)))\} \to \{(B \to (C \to (D \to S))) \to [(A \to (B \to R)) \to (R \to (S \to (T \to (U \to V))))]\}$~~	60	two rows struck out at the foot (seen on overview.jpg; the row image holds one arrow of it); letters and arrows sure, shape of the outer brackets not	P1 -> (P2 -> (P3 -> P4)) written out: the conclusion K is missing, therefore cancelled and replaced by r24
+r26.2	change	-	95	a remark of the machine	
+r26.3	change	-	95	as r26.2	
+r26.4	change	-	95	as r26.2	
+r04.3	doubt	dar	90	short sign ending at the foot, like the one cutting of "dar"; the four cuttings of "das" and the "das" of r03.1 run out to the right at the foot	"stellt sich durch eine … dar" needs dar; "das" is ungrammatical
+r03.7	keep	zugelassenen	85	no cutting; "zu" + "lassen" outline	

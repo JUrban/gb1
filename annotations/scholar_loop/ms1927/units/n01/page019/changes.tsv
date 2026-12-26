@@ -1,0 +1,21 @@
+r02.7+	change	immer	91	A sign like an 8 with a cross stroke at its foot between "satzes" and "vermeiden", the same as "immer" in the gallery; the reading has nothing for it.	"Man kann ... immer vermeiden, aber dann meist nur ...": the contrast wants it.
+r03.16	change	speziellen	92	Long stroke rising to the right, narrow loop below the line, short stroke at the crossing; identical with "speziell(en)" in the gallery; "fall" opens the next row. "Einzelnen" or "gegebenen" would be long outlines on the line.	The proof is repeated in the special case at hand; ending not written.
+r03.15	keep	dem	96	High 2-shaped sign.	Article before "speziellen fall".
+r21.5	change	welche	90	The sign is the same for "welche" and "wenn", so the ink allows both.	"wenn" leaves the clause without a subject; the relative pronoun to "zahlen" makes it whole.
+r11.1	open	- | wie | und	68	Short flat hook far out in the left margin, separated from the row; "und" would be a small s-shape.	Main clause with the verb in second place: no conjunction fits; probably a margin mark.
+r22.5	keep	bekanntermassen	91	"bekannt" with er-hook, then m-ss and final wave.	Adverb to "lautet".
+r14.1	keep	ferner	95	As in the gallery.	Adds equality to the operations.
+r12.1	keep	$(A, B) + (C, D) = (A+C, B+D)$	97	Every sign clear and as read.	Sum of differences.
+r13.1	keep	$(A, B) \cdot (C, D) = (AC + BD, AD + BC)$	97	Every sign clear and as read.	Product of differences.
+r15.1	keep	$A + D = B + C$	97	Every sign clear and as read.	Equality of differences.
+r18.2	keep	$A + D < B + C$	97	Every sign clear and as read.	Order of differences.
+r14.12	keep	$(A, A)$	97	Every sign clear and as read.	Zero.
+r16.12	keep	$(A+B, A)$	97	Every sign clear and as read.	The positive real B.
+r17.2	keep	$(A, A+B)$	97	Every sign clear and as read.	The number -B.
+r20.1	keep	$(A, B) + (B, A)$	97	Every sign clear and as read.	Equals zero.
+r22.1	keep	$(A, B) = (C+A, C)$	97	Every sign clear and as read.	First part of the decomposition.
+r23.1	keep	$+ (C, C+B)$	97	Every sign clear and as read.	Second part of the decomposition.
+r23.2	keep	$= (A) + (-B) = (A) - (B)$	97	Every sign clear and as read.	Follows from the two boxed definitions.
+r24.1	keep	$(A, B) + (C, D) = (A + C, B + D)$	97	Every sign clear and as read.	Complex sum; upright capitals, a cancelled B before C.
+r25.1	keep	$(A, B) \cdot (C, D) = (AC - BD, AD + BC)$	97	Every sign clear and as read.	Complex product.
+r27.1	keep	$(A, B) = (A, 0) + (0, 1) \cdot (B, 0) = A + Bi$	96	Every sign clear and as read.	Normal form of a complex number.

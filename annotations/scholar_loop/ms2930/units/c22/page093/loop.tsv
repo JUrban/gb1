@@ -1,0 +1,10 @@
+1	r17.2	argument→ink	two predicates "wahr" in one clause; candidates wahr, aber, oder, über	aber	change
+1	r14.5	argument→ink	Argumente, Argumentstellen, Argumentsysteme	Argument + System	keep
+1	r14.6	argument→ink	den, denselben, einen	den and denselben alike in the cuttings	keep
+1	r03.1	ink→argument	blot after B(x: one or two arguments?	second argument deleted; r04 has B(1)	keep
+1	r09.1	argument→ink	bar over (x) or over A(x)?	over A(x); correct negation of (Ex)A(x)	keep
+1	r21.2	argument→ink	bar over (x) or over A(x)?	over (x); equivalent to (Ex) with bar over A(x) in r20	keep
+2	r18.4	argument→ink	recht or auch	pointed foot: recht	keep
+2	r12.3	argument→ink	counter-model needs A_1 true, A_2 false	Phi(1) wahr, Phi(2) falsch	keep
+2	r17.2	ink→argument	with "aber": second half of the proof (sufficiency) begins here	fits: r16 "muss" is the necessity	change
+3	r06.2	argument→ink	is the return to (x)(y) written?	only usw	keep

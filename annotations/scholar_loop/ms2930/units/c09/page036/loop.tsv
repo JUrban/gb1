@@ -1,0 +1,6 @@
+1	r03-r12	ink→argument	first figure: a derived major rst -> w	both inferences correct	keep
+1	r13-r38 left	argument→ink	read by columns, not by rows: is each a syllogism?	yes, all three	keep
+1	r14-r45 right	argument→ink	six inferences, all antecedents abcd?	yes; rows 39-45 continue below the end of the left column	keep
+1	r32.1	argument→ink	trivial minor: d or t?	d, corrected	keep
+2	r39.3	argument→ink	what did he cancel?	last letter covered; r, t or v	open
+2	r44	ink→argument	an untranscribed formula?	no, the left half of r43	change

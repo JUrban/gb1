@@ -1,0 +1,25 @@
+r01.13	open	zb | zu	55	Long z-stroke with lower loop and a short tick to the right; the writer uses the same outline for "zu" and (without the separate b) for "z.b." in the gallery.	"so hat man zu folgende Axiome" is not a sentence; "z.B. folgende Axiome" is.
+r05.2	keep	es	95	Usual small hook.	Axiom 3 begins "es gibt eine Zahl".
+r06.9	keep	grössere	96	Flat top, slanting down-stroke, r-foot and ending.	No greatest number.
+r07.8	keep	kleinste	97	Long wavy k-l outline with raised crossed st.	Well-ordering.
+r09.15	change	grösste	92	Flat top stroke, steep down-stroke, then raised crossed t: the outline of "groesste" on p. 9 r27.15 and the beginning of "groessere" in r06.9; "letzte" would begin with the small l-tick and no top stroke.	Axiom 5 is the counterpart of 4 (kleinste): bounded sets have a greatest number.
+r08.1	keep	gemeint	85	g-stroke, m-arch, falling long n and t.	Limits 4 and 5 to non-empty sets.
+r09.17	keep	beidemal	85	"beide" outline with an ending; stands in the bracketed remark at the right.	Both axioms 4 and 5.
+r10.2	keep	zahlenmengen	90	The compound of r07/r09 and a full stop; no question mark is there; ending not written.	Plural by grammar.
+r11.1	keep	(1)	93	Bracket, 1 (thickened), bracket; the opening bracket closes in r12.	Begins the remark on generality.
+r11.13	keep	unendliche	85	s-like "un", e-loop, raised stroke with cross-bar: the gallery cutting "unendliche" is the same.	slip? 3) does not hold for every infinite ordered set (omega+1); only the converse is true.
+r12.4	keep	wohlgeordnete	95	Large w-bow with thick end, then "geordnete".	4) is well-ordering.
+r13.13	keep	ersten	93	Crossed loop with rising hook, written above a cancelled word.	The successor system of p. 5.
+r15.3	keep	„implizite	85	Quotation marks, i-m-p outline with t.	Contrast to "explizite" r19.3, which has the additional first stroke.
+r17.6	keep	$a < a'$	97	Prime clear.	Links < with the successor.
+r17.8	keep	wenn	90	w-hook with foot.	slip? "wenn ... folgt" is a mixed construction ("aus ... folgt"); the ink has the w-hook, not the s of "aus".
+r18.4	keep	rekursion	85	r-k-r outline, inserted above the cancelled line.	Exercise 3 asks for a recursion.
+r23.2	change	letzteren	62	Begins with one small l-tick, then a long rise to a small r-n wave. "verfahren" in the gallery begins with a full v-wave before the rise; here only the tick of "lauten" (r25) is there.	"zu dem verfahren Zwecke" is not German; the explicit definition is the latter of the two ways.
+r24.2	keep	zwecke	85	zw-outline with k-foot and ending.	"zu dem ... Zwecke ist es vorteilhaft".
+r24.10	keep	$0$	95	Closed oval.	The 0 lets delta distinguish a<=b.
+r26.9	keep	$a + b, a \cdot b, a < b$	97	Clear.	The three definitions of p. 6 and 7.
+r27.9	keep	$\delta(a,b)$	97	Same delta as in the cancelled r20-r22; blot before it.	Truncated difference.
+r27.10	keep	definieren	78	d-loop, long rise, small r-n wave; the noun on p. 9 r24.9 has the same beginning. "darstellen" would show the s-loop at the foot.	Define by recursion.
+r27.12	keep	$= 0$	97	Clear.	Value 0 marks a<=b.
+r27.15	keep	$a \leq b$	92	A thick corrected < with two strokes below.	With < alone the case a=b would be a-b=0 anyway; both are consistent, the ink has the strokes.
+r28.4	keep	$a - b$	98	Clear.	Difference for a>b.

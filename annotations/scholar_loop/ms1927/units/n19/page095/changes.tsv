@@ -1,0 +1,34 @@
+r01.1	keep	$\mathfrak{A}c \& (\mathfrak{S}c \to \mathfrak{T}c) \to \mathfrak{A}c \& \mathfrak{S}c \& (\mathfrak{S}c \to \mathfrak{T}c)$	97	Sign by sign as typed; a blotted sign at the left margin is struck out.	Instance of the lemma of the page before with 𝔖 and 𝔖→𝔗.
+r02.1	keep	$\to \mathfrak{A}c \& \mathfrak{T}c$	98	Arrow, 𝔄c & 𝔗c.	Consequent weakened after modus ponens.
+r03.1	keep	$(Ec)(\mathfrak{A}c \& (\mathfrak{S}c \to \mathfrak{T}c)) \to (Ec)(\mathfrak{A}c \& \mathfrak{T}c)$	98	As typed, all brackets present.	Rule for the existential sign applied to r01–r02.
+r04.5	keep	$(Ea)\mathfrak{T}a$	93	(E a) 𝔗 a and nothing between: no room for 𝔄a &.	slip? The step gives (Ea)(𝔄a & 𝔗a); the writer drops the first conjunct.
+r05.1	keep	ebenso	85	Outline with two loops and a high end, as for ebenso.	The same conclusion in the case that ε is only in 𝔗.
+r05.5	keep	$(Ea)\mathfrak{T}a$	94	Same form as in r04, clearly without 𝔄a.	slip? Again the short form for (Ea)(𝔄a & 𝔗a).
+r05.11	keep	$\mathfrak{T}$	96	𝔗 with the crossed stem.	ε only in the consequent: conclusion keeps ε.
+r05.15	keep	$\mathfrak{S}$	95	𝔖 with its hook.	Case distinction needs 𝔖 here.
+r06.4	keep	$\mathfrak{S}$	96	𝔖 with its hook.	ε only in the antecedent.
+r06.8	keep	$\mathfrak{T}$	96	𝔗.	The conclusion is then free of ε.
+r06.14	keep	$\mathfrak{T}$	96	𝔗 alone, no variable after it.	Conclusion 𝔗 itself, as it does not contain ε.
+r08.1	change	$\mathfrak{K}(\varepsilon, 0)$	85	𝔎 ( ε , then a tall leaning oval filled with ink over an earlier letter with stroke, closing bracket.	First premiss of the induction schema; r10 has its replacement with 0.
+r09.1	keep	$\mathfrak{K}(\varepsilon, a) \to \mathfrak{K}(\varepsilon, a')$	96	𝔎(ε,a) → 𝔎(ε,a'), the first closing bracket shrunk to a tick.	Second premiss of the schema.
+r10.3	keep	$(Ea)(\mathfrak{A}a \& \mathfrak{K}a, 0)$	95	After a struck 𝔎a,0) stands (𝔄a & 𝔎a,0).	Replacement of the first premiss.
+r11.1	keep	$(Eb)(\mathfrak{A}b \& (\mathfrak{K}b, a \to \mathfrak{K}b, a'))$	95	The & stands above a struck sign; left of it two struck drafts.	Replacement of the second premiss.
+r13.1	keep	$(Ec)(\mathfrak{A}c \& \underbrace{(\mathfrak{K}c, a \to \mathfrak{K}c, a')}_{\mathfrak{B}c})$	95	As typed, the brace with 𝔅c under it.	Renaming b to c and abbreviation 𝔅c.
+r14.1	keep	$(Eb)(\mathfrak{A}b \& \mathfrak{K}(b, a) \to$	90	After b, an a whose prime is blotted out; only one closing bracket before the arrow.	Antecedent with a, not a'; the second bracket is missing in the ink.
+r15.1	keep	$\to (\mathfrak{A}c \& \mathfrak{B}c \to \mathfrak{A}c \& \mathfrak{K}(c, a) \& \mathfrak{B}c)$	95	Struck (Ec) before the bracket; then as typed with 𝔎(c,a) squeezed in.	Lemma with A := 𝔎(.,a), B := 𝔅.
+r16.1	keep	$\to (\mathfrak{A}c \& \mathfrak{B}c \to \mathfrak{A}c \& \mathfrak{K}c, a')$	97	As typed, prime on the last a clear.	Modus ponens inside the conjunction.
+r17.1	keep	$\to ((Ec)(\mathfrak{A}c \& \mathfrak{B}c) \to (Ec)(\mathfrak{A}c \& \mathfrak{K}c, a'))$	97	As typed.	Rule for the existential sign.
+r18.4	keep	$(Eb)(\mathfrak{A}b \& \mathfrak{K}b, a) \to (Eb)(\mathfrak{A}b \& \mathfrak{K}b, a')$	95	In the second half every b is written over another letter, probably c.	Conclusion renamed from c to b.
+r19.8	keep	$(Eb)(\mathfrak{A}b \& \mathfrak{K}b, a)$	97	As typed, no prime.	Conclusion of the induction schema.
+r20.2	keep	$\mathfrak{B} \to \mathfrak{C}a$	94	After a struck 𝔄 with arrow: 𝔅 → ℭa.	General form of the rule.
+r20.4	keep	$\mathfrak{B}\varepsilon \to \mathfrak{C}\varepsilon, a$	96	𝔅ε → ℭε,a.	The rule with ε in it.
+r21.1	keep	$\mathfrak{B}\varepsilon \to (a)\mathfrak{C}(\varepsilon, a)$	96	𝔅ε → (a) ℭ(ε,a).	Conclusion of the rule.
+r22.1	keep	$(Eb)(\mathfrak{A}b \& (\mathfrak{B}b \to \mathfrak{C}b, a))$	97	As typed.	Replacement of the premiss.
+r22.4	change	überhaupt	90	Short outline: a double bow open to the left with a cross stroke through its upper part, the same as the gallery cutting of überhaupt.	𝔄 has no free variables at all, stronger than the condition on 𝔅 that follows.
+r22.13	keep	$a$	92	A Latin a at the edge of the page.	The variable generalised.
+r23.3	keep	$\mathfrak{A}c \to (\mathfrak{B}c \to \mathfrak{C}c, a)$	93	The letter after ℭ is a c written over b.	The lemma turns b into c.
+r24.1	keep	$\mathfrak{A}c \to (\mathfrak{B}c \to (a)\mathfrak{C}c, a)$	96	As typed.	Generalisation over a.
+r25.1	keep	$\mathfrak{A}c \to (\mathfrak{A}c \& (\mathfrak{B}c \to (a)\mathfrak{C}c, a))$	96	As typed, both closing brackets there.	𝔄c repeated as conjunct.
+r25.2	change	andrerseits	92	Wave falling into a small loop, a blotted round sign on the line and a long rising stroke with a loop at the end: the gallery cutting of andrerseits has every part.	A second fact, (Ec)𝔄c from Sol 𝔄, is set beside the implication.
+r25.3	keep	$(Ec)\mathfrak{A}c$	94	(E c) 𝔄c, the c thick.	Existence half of Sol 𝔄.
+r25.4	keep	$(Ec)(\mathfrak{A}c \& (\mathfrak{B}c \to (a)\mathfrak{C}c, a))$	93	(Ec)(𝔄c & (𝔅c → (a) ℭc,a)) with two closing brackets.	Replaced conclusion of the rule.

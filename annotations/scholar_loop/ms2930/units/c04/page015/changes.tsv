@@ -1,0 +1,35 @@
+r01.1	keep	Nachtrag:	90	same outline as "Nachträge" p. 43	addition to the normal forms of pp. 8-11
+r01.2	doubt	$\varphi(A, B, C)$	88	a first letter overwritten with a long-stemmed phi, then (A, B, C); the same phi stands clean in r04, r08	the function whose normal form follows in r02-r03
+r02.1	keep	$(\alpha \vee A \vee B \vee C) \& (\beta \vee A \vee \overline{B} \vee C)$	97	as typed; bar over B only; a struck sign above alpha	alpha at (f,f,f), beta at (f,w,f): the bar has to be on B, and is
+r03.1	keep	$\& (\gamma \vee - -) - \& (\zeta \vee \overline{A} \vee \overline{B} \vee \overline{C})$	94	& ( gamma v, two dashes, ), dash, & ( zeta v three barred letters	last of the eight clauses; an eighth coefficient would be theta, but the ink has zeta here and in r06
+r04.1	keep	$\varphi(f, f, f) = \alpha$	97	phi(f, f, f) = alpha; a struck sign before it, a stray dot before alpha	only the first clause has all its A, B, C members false
+r05.1	keep	$\varphi(f, w, f) = \beta$	97	phi(f, w, f) = beta	agrees with the clause A v B-bar v C
+r05.2	keep	Koeffizientenbestimmung.	88	first part = the word of r06.14 without -en; second part = "bestimmt" (cutting) with the -ung ending of Beziehung	"determination of the coefficients"; the question mark can go
+r05.3	keep	es	94	small hook as elsewhere	es bleiben
+r05.4	keep	bleiben	94	like the second cutting	es bleiben
+r05.5	keep	in	95	joined with "der"	in der
+r05.6	keep	der	95	like the third cutting (in der)	in der
+r06.2	keep	$\varphi(w, w, w) = \zeta$	94	phi(w, w, w) = zeta; the final letter is taller than in r03 but has the same hook at the foot (covers tokens 2 to 6)	coefficient of the clause with three bars, therefore the letter of r03; the doubt mark can go
+r06.7	keep	konjunktiven	95	like the cuttings, k-arc at the start, not the d of "disjunktiven"	r02-r03 is a conjunction of clauses
+r06.8	keep	Normalform	97	same	reads on in the sentence of the row
+r06.9	keep	nur	96	same	reads on in the sentence of the row
+r06.10	keep	die	96	same	reads on in the sentence of the row
+r06.11	keep	Glieder	96	same	reads on in the sentence of the row
+r06.12	keep	mit	94	same; the next word is joined to it	reads on in the sentence of the row
+r06.13	change	dem	90	joined to "mit": the 2-shaped m-hook of all four cuttings of "dem"; "den" is a flat wavelet in all cuttings	"mit dem Koeffizienten f": one value, named in r07
+r06.14	keep	Koeffizienten	88	k-arc, f, z, t, -en hook; same stem as r05.2	dative singular; the question mark can go
+r07.1	keep	„$f$“	95	f in quotation marks	a clause with coefficient w is true and drops out
+r07.2	keep	stehen.	93	same as the cutting, full stop	reads on in the sentence of the row
+r08.1	keep	$\varphi(A, B, C) : \psi_1(B, C) \vee A \& \psi_2(B, C) \vee \overline{A}$	97	as typed; a struck sign before the colon; no brackets round the two disjunctions	v binds closer than &; expansion by A, true for every phi (checked)
+r09.1	keep	$\varphi(f, B, C) = \psi_1(B, C)$	97	the f is written over the bracket; index 1	put A = f in r08
+r10.1	keep	$\varphi(w, B, C) = \psi_2(B, C)$	98	as typed, index 2	put A = w in r08
+r11.1	doubt	Entsprechend	88	ends in the plain d-loop like both cuttings of "entsprechend"; two real cuttings of "entsprechendes" close with a clear s-point, which is missing here (the third cutting is this very word)	goes with an uninflected "dual"
+r11.2	doubt	dual	85	d-l with a point; "duale" has an e-hook; no cutting of a noun "Dual"; a struck sign stands before it	"Entsprechend dual für disjunktive Normalform": there is no noun "das Dual" in his usage elsewhere ("dazu duale", "duale Beziehung", "Dualität")
+r13.2	keep	Ausführung	60	au(s)- and the -ung curve are there; the f-stroke that "Durchführung" (p. 2) shows is not; no cutting of the word itself	sense right: the inference is carried out formally in r15-r18
+r13.4	keep	Schlusses.	90	like the second half of the three cuttings of "Kettenschlusses"; "Schliessens" has two loops more	the inference of p. 13
+r13.5	doubt	Hierzu Regel:	92	two outlines. The first is the cutting of "hierzu" (h-hook + "zu"), and has nothing of the crossed f of "Hilfe" (4 cuttings) or "Hilfssatz"; the second is "Regel"	what follows is no auxiliary rule but the complete procedure: identical formula, substitution, inference schema (listed again on p. 17 as "unsere Regeln")
+r14.5	keep	Schlußschema	96	like the four cuttings	third component of the rule
+r15.1	keep	$(A \to B) \to (\overline{B} \to \overline{A})$	98	as typed	identical formula from p. 14 r14
+r16.1	keep	$(\mathfrak{S} \to \mathfrak{T}) \to (\overline{\mathfrak{T}} \to \overline{\mathfrak{S}})$	98	fraktur S, T; bars over single letters	substitution S for A, T for B
+r17.1	keep	$\frac{\mathfrak{S} \to \mathfrak{T}}{\overline{\mathfrak{T}} \to \overline{\mathfrak{S}}}$	97	as typed, long rule	schema applied to r16 and the premise S->T
+r18.1	keep	$\frac{\overline{\mathfrak{T}}}{\overline{\mathfrak{S}}}$.	97	as typed, full stop	schema applied to r17 (conclusion) and the premise T-bar

@@ -1,0 +1,3 @@
+r10.2	change	$\frA \lor \frB \seq \frC$	97	German A, small v, German B, arrow, German C with its hooked top; no brackets	L14
+r13.4	change	$(\frA \seq \frB) \& (\frB \seq \frA)$	97	bracket, German A, arrow, German B, bracket, and-sign, bracket, German B, arrow, German A, bracket	L16
+r14.3	doubt	$(\overline{\frA} \lor \frB) \& (\overline{\frB} \lor \frA)$	96	after the last German A a closing bracket stands on the paper	L17

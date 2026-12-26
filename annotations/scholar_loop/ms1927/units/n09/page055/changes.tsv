@@ -1,0 +1,17 @@
+r02.1	change	universelle	74	Starts with the sign for v, small zigzag, a ring for s and a short raised tail; no separate mark for -en. No gallery form.	Singular: one function on all sets, from the strengthened axiom.
+r02.2	keep	mengenfunktion.	95	The outlines of set and function, underlined, full stop.	V maps sets to elements.
+r02.4	keep	abgeleitet	88	Dot and outline ending in a bare rising stroke, exactly the gallery form without -e.	Heading style; the participle needs no ending.
+r02.5	keep	prädikatenfunktion	93	Outlines of predicate and function.	ε maps predicates to things.
+r04.1	keep	$P(x)$	97	Italic P, bracketed x.	Predicate of one variable.
+r07.1	keep	eine	80	Short thick dash at the margin inside the insertion line, before the sign for von der.	Article of the non-empty set.
+r10.4	keep	$\varepsilon_x P(x)$	96	Epsilon with subscript x, P(x).	The only element.
+r13.6	keep	$(x)(P(x) \rightleftarrows Q(x)) \to (\varepsilon_x P(x) = \varepsilon_x Q(x))$	96	Every sign present, double arrow written as two arrows, brackets balanced.	Same extent, same representative.
+r16.4	keep	$P(y) \to P(\varepsilon_x P(x))$	97	y with tail on the left, epsilon with subscript x on the right.	Choice from a non-empty extent.
+r17.13	change	$P$	97	A single Latin capital P, same form as in the rows above.	The predicate whose extent need no longer be a set.
+r18.7	keep	sozusagen	68	The sign for so, then a short outline with a crossed upright and a small hook; no gallery form. Bare so with another adverb would look the same at the start.	Hedge before the claim that set theory is eliminated.
+r18.9	keep	mengentheoretische	92	As in the gallery: set, then the outline of theoretisch; underlined.	What disappears from the axiom.
+r18.10	keep	ganz	93	Sign like a figure 1, same as in the gallery.	Wholly eliminated.
+r20.4	keep	axiom	97	Same outline as in r18 and r22.	The formula of the next row.
+r21.1	keep	$P(y) \to P(\varepsilon_x P(x))$	97	Sign for sign as in r16.	Logical axiom of choice.
+r24.10	keep	prädikate:	94	Outline of predicate with a cross-stroke at the top for the ending, as in the gallery; colon.	Equivalent predicates, plural.
+r26.1	keep	$(x)(P(x) \rightleftarrows Q(x)) \to (\varepsilon_x P(x) = \varepsilon_x Q(x))$	96	Q written here in a more open form, but the same letter twice.	Same formula as r13.

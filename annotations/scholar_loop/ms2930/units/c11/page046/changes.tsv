@@ -1,0 +1,62 @@
+r02.3	doubt	„	93	low opening quotation mark	opens the quotation closed at the end of the row; token 4 has no sign of its own
+r05.1	keep	für	90	two cancelled signs come first and are not words of the sentence; then "für" and "das" joined in one low outline, exactly as in N2 ("Bedeutung für das Schliessen")	what the rule is for
+r05.2	keep	das	88	the e-like part of the joined outline	-
+r05.3	keep	Schliessen	85	sch + raised s-loop as in the cuttings of "Schliessen" (in "Schluss" the loop is low); final -en not written	"das" excludes "Schluss"
+r05.4	keep	brauchen	95	same as cuttings, raised	-
+r05.8	keep	Regel	95	same as four cuttings; no n as in "Regeln"	one rule follows
+r06.1	keep	$A \to B$	97	clear	first premise
+r06.2	keep	Beispiel:	95	same as cuttings; written above an opening bracket "(" that stands before "alle"	-
+r06.3	keep	alle	94	same as cuttings	universal premise
+r06.4	keep	Menschen	88	the outline of "Mensch" in "Mensch-sein" (p. 44 r20); ending not written	-
+r06.6	keep	sterblich	94	the outline of "Sterblich-sein" (p. 44 r21)	-
+r07.1	keep	$+(A)$	97	clear	second premise
+r08.1	keep	$+(B)$	97	clear, under the inference line	conclusion
+r08.4	keep	Menschen	90	as in r06; inference line below	example of +(A)
+r09.3	keep	Sterbliche	90	as in r06; the ending is not distinguishable	example of +(B)
+r10.3	keep	den	90	written above a cancelled outline	-
+r10.7	keep	weit	90	the outline of "weitere" without ending	so weit ... wie
+r10.8	keep	entwickeln	94	same stem as "entwickelten", "Entwicklung"; ending -n	-
+r10.13	keep	Gewinnung	95	same as cutting	continued by r13 "aristotelischen", r14 "Schlüsse"
+r11.1	keep	in	85	tokens 1 to 3 stand under a brace whose stroke leads up behind "Kalkül": an insertion there	den Kalkül in dieser Form nur so weit entwickeln
+r11.2	keep	dieser	94	like cuttings, with the in-stroke joined in front	-
+r11.4	keep	bejahend	86	be- and the -end sign as in "entsprechend"; no cutting	heads the column a, i
+r11.5	keep	verneinend	84	long n-wave, -end sign as in "entsprechend"; no cutting	heads the column e, o
+r12.1	change	$a \mid e$	95	longhand a and e, a vertical and a horizontal line crossing between them and the row below	the universal forms
+r12.2	keep	allgemein	95	same as cutting	row a, e
+r13.1	keep	aristotelischen	95	same outline as p. 43 r01	-
+r14.1	keep	Schlüsse	90	"Schluss" with changed ending; no cutting of the plural	-
+r14.2	keep	erforderlich	88	stem as "fordert", long end-stroke for -lich	-
+r14.3	keep	ist	94	same as cuttings; full stop follows	-
+r14.3+	change	$i \mid o$	95	longhand i and o, lower row of the cross	the particular forms
+r14.4	keep	partikulär	93	same as the cutting of "partikulare" (p. 58)	row i, o
+r15.1	open	~~zwei~~ | ~~zunächst~~	45	begins like the cuttings of "zwei" (z with long upstroke); the rest is overrun by the cancelling strokes	struck out, nothing depends on it
+r16.1	keep	$A \to B \mid A \to \overline{B}$	97	bar only over the second B; tokens 1 to 7 are this formula	forms a, e
+r17.1	keep	$+(A \& B) \mid +(A \& \overline{B})$	97	clear	forms i, o
+r18.1	keep	barb.	96	longhand	barbara
+r18.2	keep	cel.	96	longhand	celarent
+r18.3	keep	dar.	96	longhand	darii
+r18.4	keep	ferio	96	longhand, no point	ferio
+r19.1	keep	ces.	96	longhand	cesare
+r19.2	keep	camest.	95	"came" with "st." squeezed in below	camestres
+r19.3	keep	fest.	96	longhand	festino
+r19.4	change	bar.	95	small b as in "barb."	baroco
+r20.1	keep	darap.	94	longhand	darapti
+r20.2	keep	disa	88	last letter blotted, no point	disamis
+r20.3	keep	datisi	95	longhand	datisi
+r20.4	keep	fel.	96	longhand	felapton
+r20.5	keep	boc.	96	longhand	bocardo
+r20.6	keep	feriso	94	ends in o, no n	slip or abbreviation of ferison
+r20.7	keep	(darapti,	96	longhand; one large bracket spans r20 and r21	needs non-empty M
+r20.8	keep	felapton	95	longhand	needs non-empty M
+r21.1	keep	bamal.	95	longhand	bamalip
+r21.2	keep	camenes	94	end written downwards	camenes
+r21.3	keep	dim.	96	longhand	dimatis
+r21.4	keep	fesap.	95	longhand	fesapo
+r21.5	keep	fresison	95	longhand	fresison
+r21.6	keep	bamalip	96	longhand	needs non-empty P
+r21.7	keep	fesapo)	95	longhand, closing bracket	needs non-empty M
+r22.1	keep	$I$	96	Roman numeral with strokes above and below	first figure
+r23.1	keep	$IV$	96	one stroke above, point after it	fourth figure
+r24.1	keep	$II \ III \ M P \ P M \ M P \ P M$	95	II stands above the second pair, III above the third; before the last pair a cancelled M P	major premises of I, II, III, IV
+r25.1	keep	$\underline{S M} \ \underline{S M} \ \underline{M S} \ \underline{M S}$	96	the last M written over another letter; four inference lines	minor premises
+r26.1	keep	$S P \ S P \ S P \ S P$	96	three pairs in the image of this row, the fourth in the image of r25	conclusions

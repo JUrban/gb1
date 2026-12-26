@@ -1,0 +1,75 @@
+r04.3	doubt	mehreren	75	after mehrere a wave and an upturned stroke (-n)	dative after bei
+r04.4	doubt	Gliedern	82	after the loop of Glieder a written wave -n; 'Glieder' on page 67 r03 ends at the loop	dative after bei; compare page 53 (auch bei mehr als zwei Gliedern)
+r06.2	doubt	$\mathfrak{A} \sim \mathfrak{B}$, $\mathfrak{A} \sim \mathfrak{C}$; $\mathfrak{B} \sim \mathfrak{C}$	97	order in the ink: A~B, A~C, then a semicolon, then B~C	premises before the semicolon, conclusion after it: from A~B and A~C follows B~C. In the transcribed order the premises and conclusion change (also a valid rule, but not his)
+r09.1	keep	Zu	75	long loop of zu with a short flat stroke, not the hooked r of 'zur' (page 67 r08, page 63 r16)	slip? The sentence wants 'Zur'; the ink looks like zu + n
+r11.1	keep	durch	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r11.2	keep	Einsetzung	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r11.3	keep	bekommen	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r11.4	keep	wir	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r11.5	keep	aus	88	small s-shaped sign like aus in the gallery, after a cancelled outline	aus (x)A(x) -> A(a)
+r14.1	doubt	$(y)A(y) \to A(b)$	96	same letter as the b in A(b) of r13: tall loop with closed bowl; his c has neither	by renaming (page 59) from (x)A(x) -> A(b) only the bound variable changes; A(c) would need a further substitution
+r15.1+	doubt	es kommt in $\mathfrak{A} \to \mathfrak{B}(b)$ die Variable $b$ nur an der Argumentstelle	82	after a cancelled sign: es (stroke with hook, like the cuttings), kommt, in, A -> B(b), die, Variable, b, nur, an der, Argumentstelle; every outline like its cuttings; these words have no token	the hypothesis of the derived schema; continued by vor. in r16. Mood (es komme) not written
+r16.1	keep	vor.	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r16.2	keep	wir	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r16.3	keep	setzen	92	written above a cancelled first attempt at the same word; like its cutting	substitution for a
+r16.4	keep	dann	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r16.5	keep	für	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r16.6	keep	$a$,	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r16.7	keep	sofern	90	like the one cutting of sofern (loop, arch, downstroke)	a may be absent from the formula: then nothing is to be done
+r16.8	keep	es	92	like the cuttings	refers to a
+r16.9	keep	auftritt,	88	stem of auftreten with t-ending; comma after it. The rest of the line to the right is cancelled	condition on a
+r17.1	keep	$y$	90	y, before it a cancelled (y); the same letter is his sign for bzw, but here a subject is needed	y must be new in B(b), otherwise the renaming at the end collides
+r17.2	keep	kommt	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r17.3	keep	nicht	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r17.4	keep	in	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r17.5	keep	$\mathfrak{B}(b)$	88	cramped capital like his other B; b in brackets	y foreign to B(b)
+r17.6	keep	vor	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r18.1	keep	eine	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r18.2	keep	sonst	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r18.3	keep	nicht	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r18.4	keep	vorkommende	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r18.5	keep	Variable,	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r18.6	keep	etwa	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r18.7	keep	$c$	94	open c, no loop	the parked variable, taken back on page 62: a for c
+r18.8	keep	ein,	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r18.9	keep	und	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r18.10	keep	dann	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r19.1	keep	setzen	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r19.2	keep	wir	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r19.3	keep	für	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r19.4	keep	$b$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r19.5	keep	ein	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r19.6	keep	$a$.	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r19.7	keep	so	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r19.8	keep	bekommen	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r19.9	keep	wir.	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r20.1	keep	$\mathfrak{A}^* \to \mathfrak{B}^*(a)$	98	stars over both letters, a in brackets	result of a:=c, then b:=a
+r21.1	keep	$a$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r21.2	keep	kommt	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r21.3	keep	nur	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r21.4	keep	an	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r21.5	keep	der	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r21.6	keep	Argumentstelle	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r21.7	keep	vor.	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r21.7+	open	~~somit bekommen wir~~ | ~~so bekommen wir~~	60	cancelled after the full stop: so- with an appended stroke like mit, bekommen, wir; no token	false start: he noticed that x may still occur in B* and cancelled the immediate use of the schema (r22 too)
+r22.1	keep	~~$\mathfrak{A}^* \to (x)\mathfrak{B}^*(x)$~~	94	one star each, cancelled by two strokes	would be allowed only if x is foreign to B*(a); replaced by r25
+r23.1	keep	nun	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r23.2	keep	vertauschen	90	the outline of Vertauschung in the cuttings without the final -ung	swap of the bound variables x and y
+r23.3	keep	wir	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r23.4	change	-	80	no formula stands between wir and durch in this row; there is only the insertion mark, whose text is in row 24 below	the formula belongs to the insertion: innerhalb B*(a)
+r23.5	keep	durch	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r24.1	keep	innerhalb	78	n-stroke, r, h-l-b loop; no cutting; before it a cancelled outline	page 62 says the same step with innerhalb
+r24.2	change	$\mathfrak{B}^*(a)$	86	after innerhalb in the encircled insertion: B, star, a in brackets, the star touched by the tail of Umbenennung	nun vertauschen wir (innerhalb B*(a)) durch Umbenennung x gegen y
+r24.3	keep	Umbenennung	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r24.4	keep	$x$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r24.5	keep	gegen	90	two arches, the same as in the cuttings of dagegen and Gegenteil; unlike mit and und	exchange of x and y
+r24.6	keep	$y$.	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r24.7	keep	dann	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r24.8	keep	kommt	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r24.9	keep	$x$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r24.10	keep	in	85	small hook as in the cuttings of in (ist looks alike); no slash 'nicht' before it	slip? The step needs: x kommt in B* nicht (mehr) vor. No nicht and no vor in the ink
+r24.11	keep	$\mathfrak{B}^*$	90	one star; the sentence stops here, the rest of the line is empty	slip? unfinished sentence; only without x may the schema be used with x
+r25.1	keep	$\mathfrak{A}^* \to (x)\mathfrak{B}^{**}(x)$	97	one star on A, two on B, x in both places	the schema applied to A* -> B**(a)
+r25.2	keep	anschließend	85	an + the stem of schliessen in the cuttings + raised -end; unlike andrerseits	reference to the continuation
+r25.3	keep	S.	95	longhand S with stop	page reference
+r25.4	keep	62.	97	62 with stop, then his insertion mark (slash with two short strokes), the same mark as before Nun on page 62	page 62 takes up A* -> (x)B**(x)

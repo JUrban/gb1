@@ -1,0 +1,39 @@
+r03.4	doubt	folgende	70	folg + end; no -en written (ending not written)	grammar: "auf mehrere hintereinander folgende Allzeichen"
+r04.1+	doubt	$(Ex)(Ey)(\mathfrak{A}(x,y) \vee \mathfrak{B}(x,y))$	95	colon and formula stand on the row, plainly legible; the row has no token for them	S1: the formula whose conversion follows
+r05.1	keep	$(Ey)(\mathfrak{A}(a,y) \vee \mathfrak{B}(a,y)) \sim ((Ey) \mathfrak{A}(a,y) \vee (Ey) \mathfrak{B}(a,y))$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S1
+r06.1	keep	$(Ex)(Ey)(\mathfrak{A}(x,y) \vee \mathfrak{B}(x,y)) \sim (Ex)((Ey) \mathfrak{A}(x,y) \vee (Ey) \mathfrak{B}(x,y))$	96	the first x of the third matrix is written over an a	S1
+r07.1	keep	$\sim ((Ex)(Ey) \mathfrak{A}(x,y) \vee (Ex)(Ey) \mathfrak{B}(x,y))$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed; full stop	S1
+r10.1	keep	$\overline{(x)} \overline{A(x)} \to (Ex) A(x)$	93	bar over (x), bar over A(x); an arrow leads here from the end of r13	S5
+r11.1	keep	$A(a) \to (Ex) A(x)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S2
+r11.2	keep	$\overline{(x)} \overline{\overline{A(x)}} \to (Ex) \overline{A(x)}$	93	bar over (x), two bars over A(x); on the right a bar over A(x) only	S5: r10 with not-A for A
+r12.1	keep	(1a)	85	the letter is corrected; an a on top	S2; r14 refers to it as (1a)
+r12.2	keep	$\overline{(Ex)} A(x) \to \overline{A(a)}$	96	bar over (Ex) only, bar over A(a)	S2
+r12.3	keep	(2b)	80	the letter is blotted; b	S5; r16 refers to it as (2b)
+r12.4	keep	$\overline{(x)} A(x) \to (Ex) \overline{A(x)}$	94	blot before it; bar over (x); bar over the last A(x)	S5
+r13.1	keep	$\to (x) \overline{A(x)}$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S2
+r14.1	keep	$(x) A(x) \to A(a)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S3
+r14.2	keep	(1a),	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	fits; nothing hangs on it
+r14.3	keep	(1b)	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	fits; nothing hangs on it
+r14.4	keep	zusammen	94	same as cuttings	fits; nothing hangs on it
+r14.5	keep	geben	85	no cutting; the same sign as the second half of "Aufgabe" on p. 73 r11	S6: (1a) and (1b) together give the equivalence
+r15.1	keep	$\overline{A(a)} \to \overline{(x)} A(x)$	96	bar over A(a), bar over (x) only	S3
+r15.2	keep	$\overline{(Ex)} A(x) \sim (x) \overline{A(x)}$	95	bar over (Ex) only, bar over the last A(x)	S6
+r16.1	keep	(2a)	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	fits; nothing hangs on it
+r16.2	keep	$(Ex) \overline{A(x)} \to \overline{(x)} A(x)$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S3
+r16.3	keep	(2a),	95	read sign by sign from the row: letters, brackets, bars and arrows as typed	fits; nothing hangs on it
+r16.4	keep	(2b)	94	read sign by sign from the row: letters, brackets, bars and arrows as typed	fits; nothing hangs on it
+r16.5	keep	zusammen	94	same as cuttings	fits; nothing hangs on it
+r16.6	keep	geben	85	same sign as r14.5	S6
+r17.1	keep	Kontraposition	95	same as the two cuttings of "Kontraposition"	S4
+r17.2	keep	$(x) A(x) \to \overline{(Ex)} \overline{A(x)}$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S4
+r17.3	keep	$\overline{(x)} A(x) \sim (Ex) \overline{A(x)}$	95	bar over (x); bar over the last A(x)	S6
+r18.1	keep	$(x) \overline{A(x)} \to \overline{(Ex)} \overline{\overline{A}}(x)$	95	one bar over (Ex); two short bars over A	S4: r17 with not-A for A
+r19.1	keep	(1b)	93	the figure is written over	S4
+r19.2	keep	$\to \overline{(Ex)} A(x)$	96	left side understood from r18	S4
+r20.1	keep	(nämlich	94	same as cuttings	fits; nothing hangs on it
+r20.2	keep	$A(a) \sim \overline{\overline{A}}(a)$	93	the last a is corrected (from x?)	S4
+r21.1	keep	$(Ex) A(x) \sim (Ex) \overline{\overline{A}}(x)$	95	read sign by sign from the row: letters, brackets, bars and arrows as typed	S4
+r22.1	keep	$\overline{(Ex)} A(x) \sim \overline{(Ex)} \overline{\overline{A}}(x)$	95	read sign by sign from the row: letters, brackets, bars and arrows as typed; full stop and closing bracket of the remark begun in r20	S4
+r23.6	doubt	Zeichen:	95	same z-ch outline as in all cuttings of "Zeichen"	typing slip in the transcription
+r23.6+	doubt	$\overline{(x)}(Ey) \mathfrak{A}(x,y) \sim (Ex)\overline{(Ey)} \mathfrak{A}(x,y)$	93	after the colon, plainly legible; bar over (x), bar over (Ey); no token for it	S7: r24 continues this formula and hangs in the air without it
+r24.1	keep	$\sim (Ex)(y) \overline{\mathfrak{A}(x,y)}$	95	one bar over the whole of A(x,y); full stop	S7

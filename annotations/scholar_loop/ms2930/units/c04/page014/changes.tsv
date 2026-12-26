@@ -1,0 +1,44 @@
+r01.1	keep	die	97	same as the cuttings	"die identische Formel lautet hier:"
+r01.2	keep	identische	97	same	reads on in the sentence of the row
+r01.3	keep	Formel	97	same	reads on in the sentence of the row
+r01.4	keep	lautet	94	like the second cutting (l, high t with final downstroke)	reads on in the sentence of the row
+r01.5	keep	hier	97	same	reads on in the sentence of the row
+r02.1	keep	$((A \to D) \& (B \to D) \& (C \to D)$	97	tall outer bracket, (A->D)&(B->D)&(C->D), then a sign struck out; the outer bracket stays open	its closing partner is the second bracket of r03
+r03.1	keep	$\& (A \vee B \vee C)) \to D$	97	& ( A v B v C, a small and a tall closing bracket, arrow, D	closes the bracket of r02
+r04.1	keep	$(\overline{A} \vee D) \& \dots$	95	( A-bar v D ) & then dashes and a dot	A->D replaced by A-bar v D, likewise the other two
+r05.1	keep	$((\overline{A} \& \overline{B} \& \overline{C}) \vee D) \& A \vee B \vee C \to D$	97	three single bars; no brackets round A v B v C	v binds closer than & here; distribution of "v D"
+r06.1	keep	$(\overline{A \vee B \vee C} \& (A \vee B \vee C)) \vee (D \& (A \vee B \vee C))$	98	one long bar over A v B v C; brackets as typed	De Morgan and distribution over &
+r07.1	keep	$\to D$	98	arrow, D	continuation of r06
+r08.1	keep	$D \& (A \vee B \vee C) \to D$.	98	as typed, full stop	the always false first disjunct is dropped
+r09.1	keep	ist	97	same	"ist in der Tat identisch wahr."
+r09.2	keep	in	96	joined with "der", like the third cutting of der	reads on in the sentence of the row
+r09.3	keep	der	96	see r09.2	reads on in the sentence of the row
+r09.4	keep	Tat	97	same	reads on in the sentence of the row
+r09.5	keep	identisch	97	same	reads on in the sentence of the row
+r09.6	keep	wahr.	97	same, full stop	reads on in the sentence of the row
+r10.1	change	Importat.	94	longhand, capital I, "mportat", full stop; arrows lead from the left formula of r11 over the word down to the right one	A->(B->C) into A&B->C is importation; abbreviation of Importation, capital written
+r10.2	change	Exportat.	94	longhand, capital E, "xportat", full stop; arrows lead from the right formula of r11 back to the left one	A&B->C into A->(B->C) is exportation
+r11.1	keep	Andere	97	same as the cuttings	other verification
+r11.2	keep	Verifikation:	88	ver-, i, f, k, high -tion ending as in Negation; colon	other verification
+r11.2+	doubt	$A \to (B \to C)$ dieselbe Wahrheitsfunktion wie $A \& B \to C$	96	the rest of the row is not transcribed: formula A->(B->C); then the outline of "dieselbe" (4 cuttings), of "Wahrheitsfunktion" (4 cuttings, stroke for stroke), of "wie" (3 cuttings); then A&B->C at the edge	the claim that r10 names and r12 proves
+r12.1	keep	beides	93	"beide" (4 cuttings) + the s-point of "anderes"	both formulas of r11
+r12.2	keep	dasselbe	93	same as the shorthand cutting	reads on in the sentence of the row
+r12.3	keep	wie	97	same	reads on in the sentence of the row
+r12.4	keep	$\overline{A} \vee \overline{B} \vee C$.	98	bars over A and over B only, C bare, full stop	both sides reduce to this
+r13.1	keep	also	95	same outline as "also" in p. 13 r07 and r20	the question mark can go
+r13.2	keep	statt	97	same	statt ... auch
+r13.3	keep	$(A \to B) \& \overline{B} \to \overline{A}$	98	as typed	formula of p. 13 r12
+r14.1	keep	auch	97	same	reads on in the sentence of the row
+r14.2	keep	$(A \to B) \to (\overline{B} \to \overline{A})$	98	as typed	exportation of r13
+r15.1	keep	statt	97	same	reads on in the sentence of the row
+r15.2	keep	$(A \to D) \& (B \to D) \& (C \to D) \& (A \vee B \vee C) \to D$	97	as typed; the second & is a mere hook	formula of r02-r03
+r16.1	keep	auch	97	same	reads on in the sentence of the row
+r16.2	keep	$(A \to D) \& (B \to D) \& (C \to D) \to (A \vee B \vee C \to D)$	96	as typed; last bracket at the edge of the leaf	exportation of r15
+r17.1	keep	beidemal	88	"beide" + the ending of "einmal" (looped m-l, two cuttings); not the s-point of r12.1	both in r14 and in r16
+r17.2	keep	ist	96	written above a struck-out sign	reads on in the sentence of the row
+r17.3	keep	auch	97	same	reads on in the sentence of the row
+r17.4	keep	die	95	same	reads on in the sentence of the row
+r17.5	keep	Äquivalenz	95	like all three cuttings; underlined by him	the main arrow of r14 and of r16 may be turned round: both are identically true as equivalences (checked)
+r17.6	keep	identisch	97	same	reads on in the sentence of the row
+r17.7	keep	wahr.	97	same, full stop	reads on in the sentence of the row
+r18.1	doubt	Schlussprinzipien:	85	ends with the -en hook after the p-stroke; "Schlussprinzip" (p. 12) and "Prinzip" (2 cuttings) end with the bare p-stroke	two principles are named: contraposition and disjunctive inference

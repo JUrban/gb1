@@ -1,0 +1,16 @@
+r03.10	keep	$A\varepsilon_a\overline{A}a$	98	One bar only, over the A after the epsilon.	(a)Aa says that A holds of the critical counterexample.
+r04.6	keep	$A\varepsilon_a Aa$	98	No bar.	Definition of there-is.
+r06.1	keep	$Ab \to (Ea)Aa$	99	Clear.	The axiom of choice rewritten.
+r07.1	keep	$\overline{A}b \to \overline{A}\varepsilon_a\overline{A}a, (a)Aa \to Ab$	97	Three bars in the first formula, none in the second; comma between.	Second is the contraposition of the first.
+r08.4	keep	$\mathfrak{A} \to \mathfrak{B}a$	97	German A, arrow, German B, a.	Premise of the rule for all.
+r09.4	keep	$\mathfrak{A} \to \mathfrak{B}(\varepsilon_a\overline{\mathfrak{B}}a)$	97	Bar over the inner B only.	Substitution of the epsilon of the negation.
+r10.1	keep	$\mathfrak{A} \to (a)\mathfrak{B}a$	98	Clear.	Conclusion of the rule.
+r11.9	keep	$\mathfrak{B}\varepsilon_a\mathfrak{B}a \to \mathfrak{A}$	97	Clear, no bar.	Dual rule.
+r11.11	keep	$(Ea)\mathfrak{B}a \to \mathfrak{A}$	97	Clear.	Dual rule, conclusion.
+r16.2	keep	$n'$	98	n with stroke.	Successor operation.
+r17.8	keep	aufgestellt	85	Auf, the separate ge-stroke and the st-ll group.	The existence axiom need not be set up as a formula.
+r18.1	keep	$a = b \to a' = b'$	99	Clear.	Compatibility of equality with the successor.
+r18.5	keep	gleichheitsaxiom	66	Stem gl with a tail closing in an s-loop; the second candidate gleichungsaxiom looks the same in the gallery.	Both names denote formula I2.
+r19.11	keep	gleichheit	82	Tail long to the left without loop, as in the gallery compound with -gleichheit.	Properties required of equality.
+r21.3	keep	zunächst	95	Looped z with short cross stroke, as four times in the gallery.	First the general formula, then the substitution.
+r21.4	keep	$(a = b \to (c = a' \to c = b'))$	96	After both c a mark is deleted; strokes on a and b clear.	A(x) := c = x' in the axiom.

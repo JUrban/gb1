@@ -1,0 +1,51 @@
+r01.6	keep	einheiten	90	written above a deleted compound (probably masseinheiten): falling wave, descender of einheit, n-hook at the foot; grössen starts with a level bar instead	the pair formulas that follow mention no unit
+r01.7	keep	ganz	94	as gallery	
+r01.8	keep	unabhängig	97	as gallery	claim proved by r02-r06
+r02.1	keep	$M+N$	98	clear	
+r02.7	keep	$(p \cdot n + q \cdot m, m \cdot n)$	98	every sign clear	p/m + q/n
+r03.3	change	-	88	no comma between the bracket and zu; the next stroke is the long zu	the comma would split "(p,m) zu M"
+r03.10	change	-	85	the small stroke after N is the ge- of gehört, written the same way in r06 and r11	the comma would split subject and verb
+r03.11	keep	gehört.	90	as r06, but without the final t-stroke	
+r04.3	keep	echte	92	as gallery echten; ending not written	M smaller than N is proper inclusion
+r04.4	keep	teilmenge	97	as gallery	
+r05.4	change	-	80	the only dot is the multiplication dot in M·N; after N there is blank paper	a full stop would cut the sentence
+r05.9	keep	$(p \cdot q, m \cdot n)$	98	clear	p/m times q/n
+r08.4	keep	$(p,m)$	94	the m stands above a blackened letter	the pair must have the letters of p < m
+r08.8	keep	$p < m$	98	clear	p/m < 1
+r08.12	keep	$\left(\frac{m}{n}\right)$	97	clear	rational real
+r09.11	keep	$p < 2 \cdot m$	98	clear	p/m < 2
+r09.14	keep	$\left(\frac{m}{n}\right)$	97	clear	
+r11.1	keep	$(m,n)$	97	clear	(m/n) < M iff (m,n) in M: true because M has no greatest pair
+r11.6	keep	$\sqrt{2}$	98	clear	
+r11.16	keep	$p^2 < 2m^2$	98	clear	(p/m)^2 < 2
+r13.1	keep	zahlen,	82	the shape of the singular zahl; ending not written	plural required by "das system der"
+r13.6	keep	gelangen,	93	as the same word on page 11, r11	
+r13.9	keep	eigenschaften:	92	as gallery without the n-foot; ending not written; a colon follows	announces 1)-7)
+r14.5	keep	addition	93	a-d with looped final	
+r14.11	keep	das	92	open e-shape, not the closed loop of die	slip? the verb is plural (r15.2)
+r14.16	keep	gesetz	75	the gallery gesetze looks the same; ending not written	agrees with das
+r15.2	keep	sind	90	sign of sind, not of ist	slip? three laws are meant, the article is singular
+r16.1	keep	2.)	97	clear 2 with stop and bracket	second property in the list
+r16.2	keep	$M+N$	98	clear	
+r19.1	keep	$M + X = N$	98	clear	
+r19.3	keep	$N + X = M$	98	clear	
+r20.4	keep	zugleich	95	as gallery	
+r20.5	open	sein kann | eintritt	55	a wave that dips and rises into a short arch with a small hook down; no tall t or tr as in the gallery eintragen; sein has the wave, kann the arch with the hook	both say that the two cases exclude each other
+r20.6	keep	folgt	94	as gallery	from 2)
+r20.9	keep	vorigen)	90	as gallery vorigen	2) with associativity gives the contradiction
+r20.10	keep	(hierdurch	90	as the second part of one gallery cutting	
+r20.11	keep	wieder	95	as gallery	the order was defined the same way for magnitudes on page 9
+r20.12	keep	$<, >$	96	clear, in quotation marks	
+r24.1	keep	$M \cdot E = M$	97	clear; script E	neutral element
+r24.8	keep	(dass	92	bracket and the plain sign of dass	clause depends on folgt
+r25.4	keep	$M \cdot X = E$	97	clear	inverse
+r25.12	change	aus	78	the stroke before aus is the tail of a line coming down from folgt, not a bracket; only one closing bracket follows, and it belongs to "(dass"	one bracket opened, one closed
+r25.14	keep	vorigen)	92	as gallery voriges with n-ending	uniqueness follows from 1)-3)
+r26.2	keep	$E = (1)$	95	clear; E and 1 retraced	
+r26.5	keep	$M = (n)$	97	clear	
+r26.9	keep	$M + E = (n')$	97	clear, stroke on n visible	successor of page 5
+r27.2	keep	$(n) \cdot M = (1)$	93	(n)·M is written below a deleted M·(n); in the right bracket a k is blackened and 1 put beside it	definition of 1/n
+r27.6	keep	$M = \left(\frac{1}{n}\right)$	93	k blackened, 1 beside it	
+r27.11	keep	$\left(\frac{k'}{n}\right) = \left(\frac{k}{n}\right) + \left(\frac{1}{n}\right)$	94	the stroke on the first k is clear, the last fraction runs into the margin	distributive law
+r27.12	keep	$(n) \cdot \left(\frac{k}{n}\right) = (k)$	97	clear	
+r28.1	keep	$\left(\frac{1}{n}\right) \cdot (k) = \left(\frac{k}{n}\right)$	98	clear	definition of k/n

@@ -1,0 +1,28 @@
+r02.0+	change	und	72	a sign of its own before "daraus", written over, upper curl like "und"; other reading: a cancelled "daraus" or "aus"	und daraus bekommen wir durch Einsetzung
+r13.2	change	~~Ersetzung	85	like the four cuttings of "Ersetzung"; "Einsetzung" begins with a long wave	Ersetzung von … durch …, parallel to "statt der Ersetzbarkeit"
+r03.1	change	$\mathfrak{C} \to (\mathfrak{C} \to \mathfrak{F})$	97	sign by sign; ℭ as on page 19	instance of r01
+r03.2	change	-	90	part of the formula of r03.1	split formula
+r03.3	change	-	90	part of the formula of r03.1	split formula
+r03.4	change	-	90	part of the formula of r03.1	split formula
+r03.5	change	-	90	part of the formula of r03.1	split formula
+r14.6	change	$\overline{A} \vee B$~~	93	bar over A visible, struck through	r13
+r14.7	change	-	88	part of the formula of r14.6	split formula
+r14.8	change	-	88	part of the formula of r14.6	split formula
+r00.1	keep	$\{(C \to (D \to C)) \to (\mathfrak{F} \to (\mathfrak{V} \to \mathfrak{F}))\} \to (\mathfrak{U} \to (\mathfrak{V} \to \mathfrak{F}))$	98	sign by sign; second 𝔉 written over	𝔊 with 𝔙→𝔉 for 𝔙
+r01.5	keep	$\mathfrak{U} \to (\mathfrak{V} \to \mathfrak{F})$	98	sign by sign	modus ponens
+r02.1	keep	daraus	80	e with a rounded foot	from r01
+r03.8	keep	zweimalige	90	begins like "zwei", then mal-	two premises ℭ
+r03.11	keep	Schlußschemas:	90	same outline as r01, with final s	Genitive
+r04.3	keep	$\mathfrak{F}$.	98	German F	result
+r05.4	keep	gestattet	88	same outline as page 19 r02, r04	fits
+r05.11	keep	$A \to (B \to A)$	98	sign by sign	second result
+r06.9	keep	$\mathfrak{B}$.	97	"und von" inserted above a cancelled sign	page 18
+r13.1	keep	$(A \to B) \sim (\overline{A} \vee B)$	98	bar over A only	law
+r13.6	keep	$A$	85	only A before the end of the struck-out line	slip? the replacement breaks off
+r14.1	keep	$(A \sim B) \to (\overline{A} \sim \overline{B})$	98	two separate bars	congruence for negation
+r15.1	keep	$(A \sim B) \to ((A \& C) \sim (B \& C))$	98	sign by sign	congruence for &
+r15.2	keep	$(A \vee \overline{A}) \vee B$	98	bar over the second A	conjunct of the normal form
+r16.1	keep	$\to ((C \& A) \sim (C \& B))$	98	sign by sign	congruence for &
+r16.2	keep	$A \to (B \to A \& B)$	98	sign by sign	joins conjuncts
+r17.1	keep	ebenso	95	same as cuttings	likewise
+r18.1	keep	$((A \to B) \& (B \to A)) \to (A \sim B)$	98	sign by sign	converse of r09, r10

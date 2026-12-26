@@ -1,0 +1,16 @@
+Rules used	yes	63 r08-r10, r13, r21; 59 r04-r05	yes (wording of renaming reconstructed, standard, as used in 62 r10)
+Lemma 1	yes	induction on F; formula concept	yes
+Lemma 2, atom	yes	x is a bound letter	yes
+Lemma 2, connective	yes	parts one after the other (hypothesis of induction)	yes
+Lemma 2, Qw G(w)	yes	y not in F; hypothesis for G(e); only x and y are touched	yes
+Lemma 2, Qx G(x)	yes	formula concept; y not in F; renaming	yes
+Lemma 2, inside a larger formula	yes	no enclosing quantifier binds x or y	yes
+1	yes	66 r16, r18; Lemma 1; c new	yes
+2	yes	b only at the argument place (hypothesis), after the closing line of 1	yes (with the line directly before, a occurs nowhere; the hypothesis on b alone would not do)
+3	yes	y not in B(b); Lemma 2	yes
+4	yes	schema; conditions by 2 and 3	yes
+5	yes	c was new; line 4	yes
+6	yes	z new; Lemma 2 with x absent; then y absent	yes
+Being-sign	yes	same steps with the other schema; 1-3, 5, 6 independent of side and quantifier	yes
+Other letters	yes	selection of steps: 1, 2, 4, 5 and 3, 4, 6	yes
+Nothing can be spared	yes	examples K06-K12	yes (K12 tests only part of the rules of 63; the rest is immediate)

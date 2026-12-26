@@ -1,0 +1,5 @@
+r03.1	doubt	$A \seq (B \seq A \& B)$	99	between the last A and B a looped ampersand with a tail to the right, as in page 29 r10; not the small open v of page 28 r07	L34
+r04.6	doubt	$A \seq (B \seq A)$	99	first letter has the pointed top and the cross stroke of A, the same as the last letter; only the middle one is B	L35
+r06.9	change	$I$	96	after an upright S (S curve) a longhand I with foot stroke and bar above, then a full stop: S I as on page 21	L43
+r08.1	change	$\overline{A} \to (A \to B)$	99	letter under the bar is A, with the cross stroke, like the A in the bracket	L38
+r10.1	change	$(\overline{A} \to C) \to [(B \to C) \to ((A \to B) \to C)]$	99	second letter in the square bracket is the looped C, the same as before the first closing bracket and at the end	L40

@@ -1,0 +1,46 @@
+r00.5	keep	fall	95	Long falling stroke with the raised small sign, as in the gallery.	A case is finished.
+r00.9	keep	$\mathfrak{A} $	95	German 𝔄.	The formula belonging to ε.
+r00.13	keep	$\varepsilon \mathfrak{A} $	94	ε 𝔄 without index.	The ε considered so far.
+r00.14	keep	gehört	85	Bow running into a small double sign, the last stroke turned down; t not raised.	The 𝔄 to which ε𝔄 belongs.
+r01.3	keep	$\varepsilon_a \mathfrak{A} (a,u)$	96	ε with small a, 𝔄(a,u).	ε with a parameter u.
+r01.13	open	gleichungsaxiom | gleichungsaxiome	60	First part ends in the down loop of -ung, then axiom; the last stroke may or may not carry an ending.	One axiom is meant and beim asks for the dative singular; ending not written.
+r02.5	keep	2.	93	2 and point.	Induction schema was inference 2 on the page before.
+r02.6	keep	3.	93	3 and point, the 3 small.	All-sign rule was inference 3.
+r02.10	keep	einsetzung	95	Outline of the gallery cutting, with its down loop.	Treated in r11–r13.
+r03.1	keep	$u=v \to (A \varepsilon(u) \to A \varepsilon(v))$	97	As typed; a struck sign before u.	Instance of the axiom of equality.
+r04.4	keep	$(Ea)(Eb)(\mathfrak{A} (a,u) \& \mathfrak{A} (b,v) \& (u=v \to (Aa \to Ab)))$	95	After a struck u=v as typed, closing brackets crowded at the edge.	Replacement of r03 with two bound variables.
+r05.1	keep	$\mathfrak{A} (b,v) \& u=v \to \mathfrak{A} b,u$	97	As typed, last letter u.	Equality applied to 𝔄.
+r07.1	keep	$\mathfrak{A} (a,u) \& \mathfrak{A} b,v \& u=v \to$	95	As typed; after v a blotted sign; the old end a=b is struck.	Antecedent of the first step.
+r06.1	keep	$\mathfrak{A} (a,u) \& \mathfrak{A} (b,u)$	96	𝔄(a,u) & 𝔄(b,u), written above the struck a=b.	Both with u, so that uniqueness applies.
+r09.1	keep	$\mathfrak{A} (a,u) \& \mathfrak{A} (b,u) \to a=b$	97	As typed.	Uniqueness half of Sol.
+r10.1	keep	$\to (Aa \to Ab)$	97	As typed.	Equality axiom.
+r11.2	keep	$\mathfrak{B} \varepsilon(u)$	94	A blotted letter struck out, then 𝔅 ε(u).	Formula into which is substituted.
+r12.1	open	$\mathfrak{B} \varepsilon(\mathfrak{k})$ | $\mathfrak{B} \varepsilon(k)$	57	Stem with thickened middle, a second loop as high as the stem, a foot to the right; the Latin k of the next page has a smaller second loop.	A term substituted for u is written with a German letter elsewhere in the lecture.
+r12.5	keep	$(Ea)(\mathfrak{A} (a,u) \& \mathfrak{B} a)$	95	As typed, u.	Replacement before the substitution.
+r13.1	open	$(Ea)(\mathfrak{A} a,\mathfrak{k} \& \mathfrak{B} a)$ | $(Ea)(\mathfrak{A} a,k \& \mathfrak{B} a)$	57	The same letter as in r12, second loop large.	Same term as in r12.
+r14.1	keep	zu	85	The descending loop of zu.	Heading of the second item.
+r14.2	keep	fall	88	Down stroke with small raised sign, as in r00.	Refers to the inference called 2.
+r15.2	keep	$\mathfrak{K} \varepsilon(u),u \to \mathfrak{K} \varepsilon(u'),u'$	96	As typed, both primes clear.	Induction step with ε depending on u.
+r16.1	change	-	65	A single flat bow below the margin word, beside a blotted, struck sign; no letter.	No step needs anything here; it only marks the inserted heading.
+r17.1	keep	$(Ea)(Eb)(\mathfrak{A} (a,u) \& \mathfrak{A} (b,u') \& (\mathfrak{K} a,u \to \mathfrak{K} b,u'))$	97	As typed.	Replacement of the step, formula (1).
+r18.1	keep	$\mathfrak{A} (a,u) \& A(a,u) \to (\mathfrak{A} c,u \to A(c,u))$	93	The 𝔄 before c is written heavily over another capital; both A(…) Latin.	Uniqueness, formula (2).
+r19.4	keep	$\mathfrak{A} a,u \& \mathfrak{K} a,u \to (Eb)(\mathfrak{A} (b,u') \& \mathfrak{K} (b,u'))$	96	As typed, framed by a line.	The formula aimed at.
+r20.4	keep	(1)	94	(1), above the line with an insertion hook.	Refers to r17.
+r20.5	keep	$(Ea)[\mathfrak{A} a,u \& (Eb)(\mathfrak{A} b,u' \& (\mathfrak{K} a,u \to \mathfrak{K} b,u'))]$	93	After b a blot, then u with prime crowded, dots; the rest clear.	(Eb) drawn inside.
+r22.3	keep	(2)	94	(2), above the line with an insertion hook.	Refers to r18.
+r22.4	keep	$\mathfrak{A} c,u \to (Eb)(\mathfrak{A} b,u' \& (\mathfrak{K} c,u \to \mathfrak{K} b,u'))$	95	After u a struck sign, after b a blotted prime; the rest as typed.	(2) applied to r20.
+r23.1	keep	$\to (Eb)(\mathfrak{K} c,u \to \mathfrak{K} b,u' \& \mathfrak{A} b,u')$	97	As typed.	Propositional change under (Eb).
+r24.1	keep	$\mathfrak{A} c,u \& \mathfrak{K} c,u \to (Eb)(\mathfrak{K} b,u' \& \mathfrak{A} b,u')$	97	As typed.	Reaches the framed formula with c.
+r25.6	keep	$\mathfrak{B} \varepsilon(u) \to \mathfrak{C} \varepsilon(u), \varepsilon(v), v$	92	ε(u) small, ε(u),ε(v), v.	Premiss of the rule.
+r25.8	keep	$\mathfrak{B} \varepsilon(u) \to (v) \mathfrak{C} \varepsilon(u) \varepsilon(v), v$	92	ε(u) ε(v), v without comma between the first two.	Conclusion of the rule.
+r26.4	keep	$(Ea)(Eb) \mathfrak{A} (a,u) \& \mathfrak{A} b,v \& (\mathfrak{B} a \to \mathfrak{C} a,b,v)$	90	After & a struck sign; no bracket after (Eb).	Replacement of the premiss.
+r26.5	keep	zu	88	Descending loop of zu with a small sign attached to its stem.	von … zu.
+r26.6	keep	der	82	The small looped sign on the stem of zu: article.	Dative after zu.
+r26.8	keep	$(Ea)[\mathfrak{A} a,u \& (\mathfrak{B} a \to (v)(Eb)(\mathfrak{A} b,v$	93	(v)(Eb)(𝔄b,v at the edge, continued in r28.	Aim of the rule.
+r28.1	keep	$\& \mathfrak{C} a,b,v))]$	90	& ℭa,b, v with crowded brackets.	End of the formula of r26.
+r27.1	open	von der | aus der | die	45	Short stroke rising to the right crossed near its middle, with a leg down to the right; not the looped sign of die.	The new formula is obtained from the first one, so a preposition is wanted.
+r27.2	change	ersten	62	Small loop below with two arms, the right one long: the sign of erst-; ending not written.	Dative after the preposition; the first of the two formulas of r26.
+r27.4	keep	gewinnt	72	Short down stroke (ge-) and an outline like that of wenn: ge-winn-.	One formula obtained from another.
+r27.6	open	$(Ea)\{\mathfrak{A} a,u \& (\mathfrak{B} a \to (Eb)(\mathfrak{A} b,v \& \mathfrak{C} a,b,v))\}$ | $(Ea)\{\mathfrak{A} a,u \& (\mathfrak{B} a \to (Eb)(\mathfrak{A} b,v \& \mathfrak{C} a,b,c))\}$	64	The last letter is a blot with an arm rising to the right, perhaps v over an earlier c; before it a,b clear.	Only v is available: the antecedent has 𝔄b,v and ℭ depends on v; c would have no quantifier or premiss.
+r29.1	keep	$(Ea)(\mathfrak{A} (a,u) \& Aa) \to (\mathfrak{A} (c,u) \to \mathfrak{A} (c,u) \& Ac)$	94	Thick & over another sign; the rest as typed.	Uniqueness, as r18.
+r29.5	keep	$(Ec) \mathfrak{A} c,u$	95	(E c) 𝔄c,u.	Existence half of Sol.

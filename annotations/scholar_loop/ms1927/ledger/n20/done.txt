@@ -1,0 +1,1 @@
+claims listed 56, PASS 49, FAIL 2, not checkable 5, repairs shown in the ink 1 (already the first reader's; allowed, not required)

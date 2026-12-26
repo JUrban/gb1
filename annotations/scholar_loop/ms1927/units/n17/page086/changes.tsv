@@ -1,0 +1,24 @@
+r00.0+	change	bisher	80	Overview: above-left of r00, cut by the photo edge, stands a word outline us-2-r; it agrees with the first half of the gallery word "bisherigen".	A remark on what the lecture had so far is announced by "nur"; the word is outside every row frame.
+r00.1	keep	nur	88	Hump, down, up, long slanting downstroke without a foot: the siglum "nur".	"So far only ... attempts" needs nur.
+r00.2	change	heuristische	93	h (2-form), long rising stroke, r, s-loop, raised -isch stroke with hook: same build as gallery "heuristische"; the row was unread.	The choice axioms and kappa of the pages before were heuristic; now the formalism is made precise.
+r00.3	keep	ansätze	88	Short an-wave, s-loop, closed lower loop, as gallery "ansätze"; "einsetzung" would begin with a long flat ein-stroke and end in an open -ung.	Noun to "heuristische".
+r00.4	change	nun	84	Last stroke bends out into a foot to the right as in p.90 r04.1 and p.89 r19.1; "nur" (r00.1, p.88 r13.2) ends in a straight downstroke.	Contrast "so far only heuristic - now a more exact determination".
+r00.5	keep	genauere	93	Prefix stroke ge, n-a-u, r with crossing and end stroke e.	Fits.
+r01.5	keep	engeren	85	en-g-wave as expected, not in gallery.	Opposed to the "weiterer Begriff" of r15.
+r02.4	keep	$\varphi$	97	Clear phi with long descender.	Sign for a function of individuals.
+r03.2	keep	$a, b$	97	a, b above the line with insertion stroke.	Basic variables.
+r04.3+	change	leerstellen	94	On the line below "ausgefüllten" stand two outlines nobody read: flat stroke with hook (gallery "leer") and st-l-n; the same pair is read "leerstelle" on p.88 r12.	A function sign with filled empty places is a functional; without the noun the sentence is broken.
+r04.7	keep	anhängen	88	an-h-ng-en wave.	Numerals arise by attaching the stroke.
+r04.13	keep	entstehen	85	Ends like gallery "entsteht"; ending not written.	Plural subject "figuren".
+r06.15	keep	die	92	p-shaped siglum to the right of the dividing line: it belongs to the inset (r02, r04.1-3, r05), before r06.1 "ausfüllung".	"Die Ausfüllung geschieht wieder durch Funktionale."
+r06.8	keep	$A$	95	Latin script A.	Formula variable.
+r08.1	keep	$Aa, A(a, b)$	96	All signs clear.	Examples of prime formulas of the second kind.
+r09.3	keep	primformeln	85	prim + formel, plural ending not written.	"aus" needs the plural.
+r11.4	keep	formeln	85	formel sign, ending not written.	"Folge von Formeln".
+r12.13	keep	b)	90	b written over another letter, two strokes.	Second of three cases.
+r16.1	keep	$a, b, 0, 1, 2, \varphi$	96	All signs clear; a longer beginning on the row above is struck out.	Basic signs of the wider concept.
+r17.3	keep	$Z$	97	Z twice.	Predicate "is a number", p.82.
+r20.1	keep	variable	93	Underlined together with the preceding "freie".	Free, not bound occurrence.
+r20.6	keep	$\varepsilon_a(a = 0)$	95	epsilon, small a, bracket a = 0.	Example where a is bound, hence not admitted.
+r21.2	keep	$\mathfrak{a}$	90	Kurrent small a (ur-shape), different from Latin a in r22.	Arbitrary functional.
+r22.3	keep	$A\mathfrak{a}$	92	A with kurrent a.	Substitution for A with a functional.

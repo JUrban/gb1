@@ -14404,3 +14404,61 @@ only its verdict is used.
 not that the marks are right.  About 1.3 million tokens; the sum of all readers of the loop would be about 69
 million, inside the bound of 70 named to the user.  These are the last readers of today (none is started after
 15:00 UTC).
+
+## H48 result: no proof falls; the second brief names a small gap in 11 of 14, far more than expected (26 Dec 2026, 14:25)
+
+**What ran.**  14 referees of the second brief on the hand proofs of 1927 (5) and 1934 (9), proofs as handed in.
+Tool logs: no path outside the folders in any of the 14.  Tokens 1,270,970 (1927: 463,609; 1934: 807,361).
+`refscore --rerun` on both folders; the lines on marks and on the two briefs side by side are a count of mine
+over `steps.tsv` and the two `referee.tsv` of each proof.
+
+| | 1927 | 1934 | both |
+|---|---:|---:|---:|
+| referees | 5 | 9 | 14 |
+| *stands* | 1 | 2 | 3 |
+| *stands, with a gap* | 4 | 7 | 11 |
+| *does not stand* | 0 | 0 | 0 |
+| the statement is the page's: yes / in part | 4 / 1 | 7 / 2 | 11 / 3 |
+| steps listed | 113 | 165 | 278 |
+| steps marked as not following from exactly what they cite | 16 | 19 | 35 |
+| proofs with a mark / with three and more | 4 / 3 | 9 / 3 | 13 / 6 |
+| steps whose claim is entered as not true | 3 | 4 | 7 |
+| checks of the first reader that test less than claimed | 5 | 15 | 20 |
+| the referees' own checks on my rerun, PASS / FAIL | 63 / 0 | 99 / 0 | 162 / 0 |
+| first brief *with a gap* (H46), second brief *with a gap* again | 1 of 1 | 2 of 2 | 3 of 3 |
+| first brief *stands* (H46), second brief *with a gap* | 3 of 4 | 5 of 7 | 8 of 11 |
+
+**Against the registration.**  None *does not stand*: as expected.  All checks pass on rerun: as expected.  A gap
+again in the three proofs that had one: 3 of 3 (expected at least 2).  *With a gap*: expected 2 to 5 of 14, came
+11.  Marks: expected one step in twenty in about half of the proofs, came one in eight (35 of 278) in 13 of 14.
+Two of five expectations are wrong, and wrong in the same direction: on these two manuscripts the second brief
+finds something to mark in nearly every proof.
+
+**What the marks are.**  For 1934 I read the four steps whose claim is entered as not true (privately; nothing
+of them is quoted here): each is a sentence that states a rule or a property with a condition left out; with
+the condition it is true, and the condition is on the page or elsewhere in the proof; none carries the result
+of its item.  For 1927 I take the counts and do not read.  From the referees' final messages (my count): in 6 of
+the 14 the referee says that what it marks lies in a supplement or a side remark on which the result does not
+rest.  So the higher rate is at least partly the first readers' doing: the proofs of these two manuscripts
+carry more additions beyond their item than those of 1929/30 (5 marks in 100 steps there, 13 here), and the
+table has no place to say whether a marked step carries the result.  Whether the referees of this run were
+also stricter I cannot tell from one run.
+
+**Decision.**  By the rule: no *does not stand*, so **the second brief is the brief of stage 9 for all three
+manuscripts**; the marks are 13 in 100, under the 15 at which the table would have been called too noisy to
+hand back.  The amended tables of results stay as they are (every verdict begins with *stands*).  But the run
+changes how the stage is to be read:
+
+1. Under the second brief *stands, with a gap* is the usual verdict (11 of 14 here, 2 of 8 in 1929/30).  It no
+   longer sorts proofs.  What sorts is the table: which steps, how many, and whether the claim itself is wrong.
+2. The table needs one more column before it is handed back to a first reader: does the result of the item rest
+   on this step.  Without it a slip in a side remark and a hole in the argument look alike.  Not tested today
+   (the bound of tokens is reached); it is the first thing to try next, on the plants of H47.
+3. Seven sentences in proofs that a referee of the first brief let stand are entered as false as worded.  That
+   is what a second witness is for, and it is also a measure of the first one: *stands* under the first brief
+   went with a sentence that is false as worded somewhere in the hand-in in 6 of 14 proofs (five with one such
+   sentence, one with two; a count of mine over `steps.tsv`).
+
+**Sum of the day.**  All readers of the loop: 523, 68,996,108 tokens as the completion notices count them
+(`config/scholar_loop_tokens.json`), inside the bound of 70 million named to the user.  No reader was started
+after 14:16 UTC.

@@ -1,0 +1,27 @@
+r02.1	keep	Bei	95	like the cuttings	row and next row are one line: Bei Hinzunahme der Formeln V [small blot] wird aber II 3) ableitbar
+r04.10	keep	genügen	90	slip? the final n is written, like the cuttings of "genügen", unlike "genügt"	grammar wants "genügt" (die Hinzunahme); attracted by "Formeln"
+r06.2	doubt	zeigt	95	already on record; new: begins exactly like the cutting of "zeigen" (long z with upstroke), then a t-stroke; no sch-	the calculation that follows proves the claim, so it "shows itself"; "scheitert" reverses the sense
+r11.3+	doubt	$A = w$	97	clear at the right end of the row; also seen in r12	first line of the braced substitution
+r12.1	keep	$A = w, \ B = a$	97	read sign by sign; tokens 1 to 7 are this one formula, braced with C = b	with C = b it refutes II 3)
+r12.8	keep	so	93	outline as in other rows	consequent of "setzen wir"
+r12.9	keep	bekommen	95	same as cuttings	-
+r12.10	keep	wir	95	same as cuttings; colon follows	-
+r12.11	keep	$(w \to a) \to ((w \to b) \to (w \to a \& b))$	97	all brackets seen; two closing at the end	II 3) with A=w, B=a, C=b
+r13.1	keep	$C = b$	97	clear	-
+r13.2	keep	$a \to (b \to a \& b)$	96	a cancelled sign before the second a; tokens 2 to 8 are this formula	w->x = x three times
+r14.1	keep	$a \to (b \to f) = a \to f = f$	97	clear, full stop at the end	a&b = f, then b->f = f, a->f = f
+r15.1	keep	man	95	same as cuttings	-
+r15.2	keep	beachte	78	be- as in "betrachten" but without the tr-element, ch-loop as in "auch", short end; no cutting of the word itself; no comma visible	introduces "dass die Formel ... ergibt"
+r15.3	keep	dass	93	the e-like sign of the dass cuttings in r06	-
+r15.5	keep	Formel	97	same as cuttings	-
+r15.6	keep	$(B \to A) \to ((C \to A) \to (B \vee C \to A))$	97	two opening brackets partly run together; as in N5 of the notation sheet	III 3)
+r16.3	keep	entsprechenden	95	same outline as "entsprechend(e)"; ending not written	grammar after "bei der"
+r16.4	keep	Einsetzung	96	same as cuttings	-
+r16.5	keep	$A = f, \ B = a, \ C = b$	97	clear; a cancelled outline follows	dual of the substitution in r12
+r17.1	keep	ergibt:	96	same as cuttings, colon	-
+r17.2	keep	$(a \to f) \to ((b \to f) \to (a \vee b \to f))$	97	every bracket seen	III 3) under A=f, B=a, C=b
+r18.1	keep	$= f \to (f \to (w \to f)) = f \to (f \to f) = f \to w = w$	97	clear; full stop	avb = w, w->f = f, f->f = w, f->w = w
+r21.8	keep	gewöhnliche	95	like "gewöhnlichen" in the gallery and the struck word in r25	-
+r21.11	keep	Unmöglichkeit	96	un-sign + the long curve of "Möglichkeit"	Lewis: ~p = p is impossible
+r22.3	doubt	$\sim\!(p \,\& -q)$	96	before q a straight stroke, the same as in r24 and in -p of r21, not the wave that opens the formula; a small cancelled sign stands before it	Lewis: strict implication = impossibility of (p and ordinary not-q); differs from the material one only in the outer sign
+r23.1+	doubt	„	93	ditto mark under "implication", visible in the r22 image and on the page	material implication

@@ -1,0 +1,22 @@
+r04.1	doubt	$(x)A(x) \seq A(a)$	98	opening bracket plainly there	slip of typing
+r07.2	doubt	haben wir eine Formel $\mathfrak{A} \to \mathfrak{B}(A)$	96	the outlines haben, wir, eine, Formel like their cuttings; then Fraktur A, arrow, Fraktur B as in N6 and N7, (A) with Latin script A	premise of the rule whose conclusion is r09
+r08.1	keep	und	93	like und	fits the step
+r08.2	keep	kommt	97	like kommt	fits the step
+r08.5	keep	an	85	an and der joined in one outline	fits the step
+r08.6	keep	der	85	as before	variable condition of p.63
+r08.7	keep	Argumentstelle	96	like Argumentstelle	fits the step
+r09.1	keep	$\mathfrak{A} \to (X) \mathfrak{B}(X)$	97	Fraktur A → (X) Fraktur B (X), capital X	fits the step
+r10.1	keep	aufstellen.	88	auf + stellen, both like cuttings	fits the step
+r10.4	keep	$\mathfrak{A} \to (X) \mathfrak{B}(X)$	96	as r09	fits the step
+r10.7	keep	$\mathfrak{A} \to \mathfrak{B}(A)$	95	Fraktur A → Fraktur B (A)	fits the step
+r11.1	keep	entnehmen.	95	like entnehmen	fits the step
+r11.3	keep	Regel	95	like Regel, no n-ending	fits the step
+r11.6	keep	Seinszeichen	96	like Seinszeichen	fits the step
+r12.1	keep	nächste	78	nach-stroke with st-t; unlike nach, Nachweis, auch	fits the step
+r12.4	keep	$\mathfrak{A}(A)$	96	Fraktur A (A)	fits the step
+r13.1	keep	$(X) \mathfrak{A}(X) \to (X) \mathfrak{A}(X)$	96	(X)𝔄(X), one blotted sign, → (X)𝔄(X)	instance of A → A
+r14.2	keep	entnehmen	94	like entnehmen	fits the step
+r14.4	keep	$(X) \mathfrak{A}(X) \to \mathfrak{A}(A)$	97	(X)𝔄(X) → 𝔄(A)	by the converse rule
+r15.2	keep	entnehmen	94	like entnehmen	fits the step
+r15.5	keep	$(EX) \mathfrak{A}(X) \to (EX) \mathfrak{A}(X)$	96	(EX)𝔄(X) → (EX)𝔄(X)	fits the step
+r16.1	keep	$\mathfrak{A}(A) \to (EX) \mathfrak{A}(X)$	97	𝔄(A) → (EX)𝔄(X), full stop	fits the step

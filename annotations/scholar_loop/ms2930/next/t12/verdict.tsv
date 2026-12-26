@@ -1,0 +1,1 @@
+compute	proved	98	model or table	-	r03.1: $A \seq (B \seq A \lor B)$ → $A \seq (B \seq A \,\&\, B)$	20	A three-valued table satisfies I 2-4, II, III, IV, V and refutes I 1, while with A->(B->A&B) for II 3 I 1 follows from I 4 and II 1; R071 keeps its status with both halves shown; if A->~~A is taken for V 2, I 1 is derivable from the others.

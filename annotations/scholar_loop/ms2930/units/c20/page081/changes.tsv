@@ -1,0 +1,42 @@
+r02.1	keep	und	92	same as the cuttings of und	continues p. 80 r19/r20
+r02.2	keep	durch	96	same	
+r02.3	keep	Umformung	96	same as all three cuttings	(Ez) is moved into the consequent, p. 73
+r03.1	keep	$\alpha(a,r,b) \& \alpha(b,s,c) \to (Ez)\alpha(a,z,c)$	97	sign by sign	p. 80 r20 with (Ez) moved
+r04.1	keep	durch	96	same	
+r04.2	keep	zweimalige	88	zw-m-l outline; no cutting	the schema is used once for r and once for s
+r04.3	keep	Anwendung	96	same	
+r04.4	keep	des	92	raised hook, same	
+r04.5	keep	Schemas	96	same as the cutting of schemas (final loop)	
+r04.6	keep	für	84	f-stroke inserted below the line between Schemas and Seinszeichen, joined with das	
+r04.7	keep	das	82	e joined to the f-stroke; the same small insertion as on pp. 75, 76, 110	
+r04.8	keep	Seinszeichen	96	same as the three cuttings	
+r04.9	keep	in	92	same as p. 82 r01.4	
+r04.10	keep	Verbindung	96	same	
+r04.11	keep	mit	96	same	
+r04.11+	open	~~Importation und~~ | ~~⟨…⟩~~	45	a cancelled outline follows mit: m-shaped beginning and long loop as in the cuttings of importation, a small s-sign (und) at its end, all struck through	he begins the next row with Exportation und Importation: probably he first wrote them in the other order
+r05.1	keep	Exportation	96	same as both cuttings	first step needed
+r05.2	keep	und	92	same	
+r05.3	keep	Importation	95	same as the cuttings	last step needed
+r05.4	keep	ergibt	95	same	
+r05.5	keep	sich	96	same	
+r05.6	keep	nun	94	same	
+r06.1	keep	$(Ex)\alpha(a,x,b) \& (Ey)\alpha(b,y,c) \to (Ez)\alpha(a,z,c)$	97	sign by sign, full stop	the theorem of p. 80 r11/r12
+r07.1	keep	das	92	same	
+r07.2	keep	kommutative	88	outline of p. 80 r08.2 without the final loop	weak ending after das
+r07.3	keep	Gesetz	92	same outline as p. 80 r08.3	
+r07.4	keep	wird	94	raised c, same as the cuttings of wird	the underlining covers wird nicht gebraucht
+r07.5	keep	nicht	95	long stroke, same	true: the derivation uses only associativity and existence of the sum
+r07.6	keep	gebraucht	94	ge-stroke and raised s-sign, same as the cutting of gebraucht; unlike gegeben, genommen, gesetzt	
+r10.1	keep	$x = y$	90	x, two short strokes, y; no stroke through the equality sign. It stands just under the full stop between Gr(x) and Inc(x,y) of r09	belongs to the list of basic relations in r09 (Pu, Gr, Inc, x = y, exactly the list of p. 90), not to the cancelled formula: equality is needed for r16/r17
+r11.1	keep	~~$(x)(y)({\it	88	(x)(y)( clear; after the bracket a first Pu(x) is blotted out and written again	
+r11.7	keep	(Ez)\{{\it	88	(E, then a blotted y, then z ), then {	bound variable changed from y to z because y is already bound
+r11.8	keep	Gr}(z)	88	Gr(z) under the cancelling line	superfluous after r13, since Inc(x,z) already gives Gr(z)
+r12.2	change	Ink}(x,z)\})$~~	75	after J-n an unmistakable k (upright, loop, foot), quite unlike the open c of Inc in r14, r16 and r17; in r09 and r13 the last letter is a blotted c written over just such a sign	he first abbreviated Ink(zidenz) and then went over to Inc; no change of meaning
+r14.1	doubt	$(x)(y)({\it Pu}(x) \,\&\, {\it Pu}(y) \seq (Ez)({\it Inc}(x,z)\,\&\,{\it Inc}(y,z)))$	97	the second predicate is Pu, letter for letter like the first; (Ez) with a clear z; three closing brackets	as transcribed the variable z is free, (Ex) binds nothing useful and a line would be incident; the ink has the axiom that two points lie on a common line
+r15.1	keep	$(z)(u)$	95	clear, joined by a brace to the place after (x)(y) of r16	z and u must be bound: uniqueness of the line
+r17.1	doubt	$\,\&\,{\it Inc}(x,u)\,\&\,{\it Inc}(y,u) \seq z = u)$	92	large closing bracket at the right edge	closes the bracket opened before x ≠ y in r16
+r20.4	doubt	$\frA$ und $\overline{\frA}$	85	between the two letters stands an s-shaped sign like the cuttings of und, not the straight stroke of his comma	𝔄 und ¬𝔄 nicht beide ableitbar
+r21.1	open	Würde | Es werde | über	45	one dark outline, an s with a loop and a cross stroke; the only independent cutting of würde (an s crossed by a stroke) is alike but without the loop; wird and werden (c) are excluded, also man, nun, nämlich	the sentence needs an announcement of the replacement: (x)A(x) and (x)(Ey)A(x,y) are to be replaced by A
+r21.2	keep	$(x)A(x), (x)(Ey)A(x,y)$	92	the first A is a Latin A written over a German 𝔄	formula variables with arguments lose them
+r21.3	keep	ersetzt	93	like the cuttings	
+r22.4	keep	mit	93	same	ending of verschiedene(r) not written

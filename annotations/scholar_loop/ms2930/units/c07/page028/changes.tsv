@@ -1,0 +1,40 @@
+r03.1	doubt	$A \seq (B \seq A \,\&\, B)$	98	the sign between the last A and B is his looped "&" as on p. 29 r10, not the small v of r07	"instead of the third formula under II" (conjunction): with "v" the formula would neither replace II 3 nor make A->(B->A) dispensable by II 1
+r05.1	change	außerdem	92	like the cutting of "ausserdem" including the raised second sign	
+r05.4	keep	duale	93	like both cuttings	
+r05.8	keep	verloren	78	"ver" + l + r-n wave; no cutting	would be lost: III 3 is the exact dual of II 3, not of A->(B->A&B)
+r05.9	change	gehen.	85	like the cutting of "geht" (ending not written)	"wuerde ... verloren gehen"
+r06.5	keep	dem	93	like the cuttings	
+r06.6	change	vorher	82	same beginning as "vorhergehenden" (p. 22): v, r, h	the system meant stands on p. 21
+r06.7	change	betrachteten	93	like the cutting	
+r06.9	change	S I.	93	longhand S and longhand I with bar and foot, full stop	p. 21 names its first system "S I."; its three formulas are exactly r10, r11, r12
+r07.3	keep	$\overline{A} \lor B$	96	bar over A only	
+r07.9	keep	aus	88	written above the line with an insertion mark over a blotted word	
+r08.1	keep	$\overline{A} \to (A \to B)$	97	as typed	III 1 with -A for A
+r09.1	keep	$B \to (A \to B)$	97	as typed	III 2
+r10.1	keep	$(\overline{A} \to C) \to [(B \to C) \to ((A \to B) \to C)]$	97	square bracket outside, two round ones inside	III 3; third formula of S I
+r11.1	keep	$((A \to B) \to C) \to (\overline{A} \to C)$	97	B overwritten, bar over the A of the second bracket	from r08 by suffixing; first formula of S I
+r12.1	keep	$((A \to B) \to C) \to (B \to C)$	97	no bar	from r09 by suffixing; second formula of S I
+r14.1	keep	$A \to A \circ B$	96	small o; a cancelled mark before the first A	
+r14.4	change	entsprechenden	90	like the cutting of "entsprechende" (ending not written)	
+r16.1	keep	$(A \to C) \to (B \to C) \to (A \circ B \to C)$	94	after (A->C) a blotted sign (an "&" or bracket) is cancelled; no bracket was put in its place	slip? needed (A->C)->((B->C)->(AoB->C))
+r16.2	keep	drei	93	like the cuttings	
+r17.1	open	$B$ | ⟨insertion mark⟩	60	two things in the row: the B that ends the formula of r18, and in the box a long stroke with two cross bars. The same stroke with two bars closes the last line of the page (r22) and stands before "Nun" on p. 62, where p. 66 has a passage to insert: it is his reference mark, not a word	the box belongs at the end of the last sentence of the page
+r17.2	change	beider	72	b-hook, long connecting stroke, then the "der" sign: like "beide"/"beiden" at the start, unlike the short tight "oder"	genitive after the noun of r22: "... beider Verknuepfungen in einem Kalkuel"
+r17.3	change	Verknüpfungen	88	like the cutting of p. 1, with the plural foot; no comma seen	
+r18.4	keep	$A \lor B \to A \circ B$	95	the last B lies in the box of r17	III 3 with C := AoB
+r19.1	keep	$A \circ B \to A \lor B$	97	as typed	the same with the roles exchanged
+r19.3	change	einem	75	n-wave written above the line between "in" and "Kalkuel"; looks like "einen", ending decided by grammar	dative after "in"
+r19.4	keep	Kalkül!	92	like the cuttings	
+r20.3	keep	$A \circ (A \to B)$,	95	as typed	
+r20.7	keep	$A \lor (A \to B)$	95	as typed; dot under the v	not derivable from I to IV: p. 24, value u
+r21.0+	change	~~hat man~~	75	struck: the same two signs as at the start of r20	false start
+r21.1	keep	genügen	90	like the cuttings	
+r21.2	keep	zwei	93	like the cuttings	
+r21.3	change	„oder“-Verknüpfungen	87	"oder" in quotation marks, hyphen; two words blotted out, above them inserted the outline of r17.3	
+r21.4	keep	unseren	92	like the cutting	
+r21.8	keep	diese	90	like the cuttings	
+r21.9	open	äquivalent | gleichwertig | vertauschbar	20	one connected outline (wave, two tall loops, short downstroke), unlike "überführbar", "ersetzbar", "äquivalenz", "notwendig", "logisch", "identisch"; it is certainly not "in"	predicate saying that each implies the other (r18, r19)
+r21.9+	change	einander	85	at the right edge above the line, with an insertion stroke; like all three cuttings of "einander"	"so sind diese einander ..."
+r22.0+	change	dabei aber Voraussetzung	72	a last line, cut by the lower edge and not in the text: some cut-off outlines, then d-b-ei, "aber" (like the cuttings), "Voraussetzung" (like all four cuttings)	names the condition of the result: both connectives in one calculus
+r22.1	change	des	68	the outlines of "es" and "des" are alike in the gallery	genitive after "Voraussetzung"
+r22.2	open	Vereinigens | Vereinigtseins | Vorhandenseins	30	begins like "Vereinigung" (p. 27 r21: v, long stroke, n-g), ends in a thick loop (s) and is followed by the reference mark	noun governing "beider Verknuepfungen in einem Kalkuel!" of the box

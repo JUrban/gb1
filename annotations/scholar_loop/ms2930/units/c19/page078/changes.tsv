@@ -1,0 +1,42 @@
+r02.1	keep	$(x)(y) A(x,y) \to (x) A(x,x)$	96	read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	diagonal formula
+r03.1	keep	$(x)(y) A(x,y) \to A(a,b)$	96	read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	two uses of (x)A(x) -> A(a)
+r04.1	keep	$\to A(a,a)$	96	arrow, A(a,a), Einsetzung in round brackets	b replaced by a
+r04.2	keep	(Einsetzung)	95	arrow, A(a,a), Einsetzung in round brackets	b replaced by a
+r05.1	keep	$\to (x) A(x,x)$	96	(x) A(x,x) and full stop	scheme for the universal sign
+r06.1	keep	$(x)(A(x) \to B(x)) \to ((x) A(x) \to (x) B(x))$	96	whole row: $(x)(A(x) \to B(x)) \to ((x) A(x) \to (x) B(x))$, all brackets there	proved in r08-r15
+r07.1	keep	$\to ((Ex) A(x) \to (Ex) B(x))$	96	whole row: $\to ((Ex) A(x) \to (Ex) B(x))$; long bracket and a thin one touching E, second (Ex) written over (x); two closing brackets	companion formula, proved 'entsprechend' (r15)
+r08.1	keep	$(x)(A(x) \to B(x)) \to (A(a) \to B(a))$	96	read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	(x)A(x) -> A(a) with A(r) -> B(r) put in
+r09.1	keep	~~$A(a) \to (x) A(x$~~	96	struck by one line, breaks off after A(x; no closing bracket	false start; this implication would not be derivable
+r10.1	keep	$A(a) \to ((x)(A(x) \to B(x)) \to B(a))$	96	(x) and bracket pairs complete	r08 with antecedents exchanged
+r11.1	keep	$(x) A(x) \to A(a)$	96	read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	starting formula
+r13.1	keep	$(x) A(x) \to ((x)(A(x) \to B(x)) \to B(a))$	96	line r12 above it marks the inference; brackets complete	chain inference from r11 and r10
+r14.1	keep	$\to ((x)(A(x) \to B(x)) \to (x) B(x))$	96	brackets complete, (x) B(x) at the end	scheme for the universal sign behind two antecedents (p.67)
+r15.1	keep	Vertauschung	95	outlines like the cuttings; a long dash after the full stop	last step to r06
+r15.2	keep	der	95	outlines like the cuttings; a long dash after the full stop	last step to r06
+r15.3	keep	Vorderglieder.	95	outlines like the cuttings; a long dash after the full stop	last step to r06
+r15.4	keep	-	92	a plain long dash	separates proof and remark
+r15.5	keep	entsprechend	95	outlines like the cuttings; a long dash after the full stop	last step to r06
+r15.6	keep	für	95	outlines like the cuttings; a long dash after the full stop	last step to r06
+r15.7	keep	das	95	outlines like the cuttings; a long dash after the full stop	last step to r06
+r15.8	keep	Seinszeichen.	95	outlines like the cuttings; a long dash after the full stop	last step to r06
+r16.1	keep	Formeln	95	Formeln, für, die like the cuttings; colon	announces r17-r20
+r16.2	keep	für	95	Formeln, für, die like the cuttings; colon	announces r17-r20
+r16.3	keep	die	95	Formeln, für, die like the cuttings; colon	announces r17-r20
+r16.4	keep	Schlussfiguren	96	same as the cutting of Schlussfigur (schluss + figur), with a plural foot	the two figures of p.61 as formulas
+r17.1	keep	$(x)(A(x) \to B(x)) \& (x)(B(x) \to C(x))$	96	read sign by sign: brackets, commas, letters, bars and arrow are all there as typed; third letter is C	premises of barbara
+r18.1	keep	$\to (x)(A(x) \to C(x))$	96	read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	conclusion of barbara
+r19.1	keep	$(x)(A(x) \to B(x)) \& (Ex)(A(x) \& C(x))$	96	read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	premises of the darii type
+r20.1	keep	$\to (Ex)(B(x) \& C(x))$	96	read sign by sign: brackets, commas, letters, bars and arrow are all there as typed	its conclusion
+r21.1	keep	$(x)(A(x) \to B) \sim ((Ex) A(x) \to B)$	96	a thick dot stands before ~ (no counterpart in r22; blot or separating dot); brackets as typed	B without x
+r22.1	keep	$(Ex)(A(x) \to B) \sim ((x) A(x) \to B)$	96	a struck sign in front of (Ex); brackets as typed	B without x; needs a non-empty domain
+r24.1	keep	Vergleich	85	like the only cutting (struck there); Nachweis unlike	noun without verb, as often in these notes
+r24.2	change	beidemal	85	written above the line with an insertion hook: beide, then a hump and a filled loop, exactly the ending of the three cuttings of einmal; p.76 r23 beides has no hump	'beides' leaves the sentence ungrammatical; the bracket at the left points from r21 and r22 to this row: both times
+r24.3	keep	durch	95	durch, Herstellung, der, Normalform, auf, beiden, Seiten, Äquivalenz like the cuttings; Vergleich like the one struck cutting	method of proof for r21, r22
+r24.4	keep	Herstellung	95	durch, Herstellung, der, Normalform, auf, beiden, Seiten, Äquivalenz like the cuttings; Vergleich like the one struck cutting	method of proof for r21, r22
+r24.5	keep	der	95	durch, Herstellung, der, Normalform, auf, beiden, Seiten, Äquivalenz like the cuttings; Vergleich like the one struck cutting	method of proof for r21, r22
+r24.6	keep	Normalform	95	durch, Herstellung, der, Normalform, auf, beiden, Seiten, Äquivalenz like the cuttings; Vergleich like the one struck cutting	method of proof for r21, r22
+r24.7	keep	auf	95	durch, Herstellung, der, Normalform, auf, beiden, Seiten, Äquivalenz like the cuttings; Vergleich like the one struck cutting	method of proof for r21, r22
+r24.8	keep	beiden	95	durch, Herstellung, der, Normalform, auf, beiden, Seiten, Äquivalenz like the cuttings; Vergleich like the one struck cutting	method of proof for r21, r22
+r24.9	keep	Seiten	95	durch, Herstellung, der, Normalform, auf, beiden, Seiten, Äquivalenz like the cuttings; Vergleich like the one struck cutting	method of proof for r21, r22
+r24.10	keep	der	95	durch, Herstellung, der, Normalform, auf, beiden, Seiten, Äquivalenz like the cuttings; Vergleich like the one struck cutting	method of proof for r21, r22
+r24.11	keep	Äquivalenz.	95	durch, Herstellung, der, Normalform, auf, beiden, Seiten, Äquivalenz like the cuttings; Vergleich like the one struck cutting	method of proof for r21, r22

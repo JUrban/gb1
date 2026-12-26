@@ -1,0 +1,28 @@
+r02.1	change	~~Beispiel: „Wenn jedes Pferd 5 Füsse hat, so haben zwei Pferde~~	90	eleven signs, each like its cuttings: Beispiel: Wenn jedes Pferd 5 Füsse hat, so haben zwei Pferde; "jedes" is blotted, has a cancelled correction above and a dotted line below (restored); one line through all	first draft of r07; continued by r04 "11 Füsse“"
+r02.2	change	-	95	placeholder, no ink of its own	contained in r02.1
+r02.3	change	-	95	placeholder, no ink of its own	contained in r02.1
+r02.4	change	-	95	placeholder, no ink of its own	contained in r02.1
+r03.1	open	~~[wenn?] ⟨…⟩~~ | ~~⟨…⟩~~	30	two struck outlines; the first resembles "wenn" but starts with a straight stroke; the second is covered by the cancelling loop	interlinear correction in the draft; nothing depends on it
+r03.2	change	-	95	placeholder, no ink of its own	contained in r03.1
+r03.3	change	-	95	placeholder, no ink of its own	contained in r03.1
+r03.4	change	-	95	placeholder, no ink of its own	contained in r03.1
+r04.1	keep	11	97	two strokes, digit 11	end of the draft sentence
+r04.2	keep	Füsse“	95	like the cuttings of "Füsse", closing quotation mark; not struck	end of the draft sentence
+r06.1	change	~~„Wenn jedes Pferd 5 Füsse hat, so haben zwei Pferde 8 Füsse~~	93	eleven signs, each like its cuttings; opening mark, no closing mark; one line through all	second draft, of r08
+r06.2	change	-	95	placeholder, no ink of its own	contained in r06.1
+r06.3	change	-	95	placeholder, no ink of its own	contained in r06.1
+r06.4	change	-	95	placeholder, no ink of its own	contained in r06.1
+r07.4	doubt	5	96	the digit 5, not a word	same word, only the notation: digit as 11 in the same row; without weight for the sense
+r08.4	doubt	5	96	the digit 5, not a word	as r07.4
+r07.11	keep	11	97	digits 11	false consequent; 10 would be the arithmetically consequent number
+r08.11	keep	8	96	digit 8	true consequent
+r10.4	keep	$A\,\&\,(B\,\&\, C)$	95	all signs and both brackets there	associativity
+r12.1	doubt	$(A\,\&\,B)\lor C$	97	one opening and one closing bracket, round A&B; nothing after C	the extra bracket makes the formula ill formed
+r12.7	keep	$(A\lor C) \,\&\,(B\lor C)$	96	read sign by sign	distributive law
+r13.7	open	ist | hat | an	45	a short raised sign with a heavy end does stand between "wahr" and the comma; like "ist" (also p. 8 r22.1) or "an", not the open hook of "hat"	the sentence asks for "hat"; if "ist": slip?. The supplement in brackets hides that something is written
+r15.1	keep	$(A \lor B)\,\&\,C$	97	read sign by sign	second distributive law
+r15.5	doubt	$(A\,\&\,C) \lor (B \,\&\,C)$	98	( A & C ) v ( B & C ), every sign clear	the transcription has a gap and two wrong letters; only this is the same truth function as (A∨B)&C
+r18.2	keep	dualistische	60	same outline that the gallery has (only this one); quite unlike "distributiven"	struck; goes with the duality of S8
+r19.2	doubt	distributive	95	identical with the two cuttings of "distributiven" (p. 42) and with p. 8 r25.4 except for the ending; "Darstellung" ends in a down curve	Two distributive laws have just been written (r12, r15); that is why the analogy to +, · is double
+r19.3	doubt	-	95	no sign between this outline and "Gesetze"; the strokes for "für" are absent	"Zwei distributive Gesetze!"
+r19.4	keep	Gesetze!	96	like the cuttings, exclamation mark	-

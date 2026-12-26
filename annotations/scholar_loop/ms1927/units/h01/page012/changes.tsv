@@ -1,0 +1,42 @@
+r07.6	keep	$(p,m)$	98	clear, with its own closing bracket	pair
+r07.7	change	-	93	only one closing bracket stands after m, and it belongs to the pair in token 6; a second would show as another arc before gleich	a stray bracket has no function
+r07.13	keep	$(q,n)$	98	clear	second pair
+r08.4	keep	$p \cdot n$	98	clear	agrees with 7) and 8) of page 11
+r08.10	keep	$q \cdot m$	98	clear	agrees with 7) and 8) of page 11
+r08.18	open	u. | o.	60	small bowl open at the top with an inward hook at the left, no closed ring; the blackened mark at the foot of page 11 ends in the same bowl	the inserted passage stands at the top of page 11, which would suit oben; the bowl itself looks like u
+r11.1	keep	sie	90	round s with rising stroke after the insertion mark	subject: the set of pairs of the insertion of page 15
+r11.4	keep	mindestens	96	as gallery	non-emptiness
+r12.8	keep	kein	93	long arch with a hook, as gallery	no greatest pair
+r13.7	keep	kleinere.	94	the word is clear; the word after it is scratched out	downward closed
+r13.13	keep	„normalmenge“.	97	normal as in the gallery normalform, menge; quotation marks and underline	term defined
+r15.14	keep	$(p,m)$	98	clear	numerator first
+r16.3	keep	$p \cdot \frac{\alpha}{m} < \beta$	98	clear	lower class of beta
+r16.11	keep	grössen	90	form of the singular; ending not written	plural after zwei
+r16.12	keep	gehören	93	as gallery	verb
+r17.1	keep	verschiedene	95	as gallery; a scratched-out zwei stands before it	injectivity
+r18.13	keep	kleinste	96	as gallery	least upper bound
+r19.1	keep	allen	88	the outline of alle with n-ending	dative after unter
+r19.4	keep	ist	90	raised ist; a heavy blot follows it	verb
+r20.1	keep	$p \cdot \frac{\alpha}{m} < \beta$	98	clear	condition on an upper bound; strict because a normal set has no greatest pair
+r20.2	keep	genügen.	90	same as one gallery genügen; the n is not written, so genügt would look alike	plural verb with welche = grössen
+r20.7	keep	6	97	clear, with two crosses above	the restricted cut axiom of page 11
+r21.8	keep	einheitsgrösse	90	einheit, a joining dash, grösse; underlined	unit alpha
+r23.2	keep	heisst	96	as gallery	naming
+r23.3	keep	ihre	80	n-like sign on the line, lower than ist, close to the gallery ihn, ihren	refers to jeder grösse; "ist" would stand raised
+r24.5	keep	summe	95	as gallery	followed by the definition of M+N
+r24.6	keep	und	96	as sigla	
+r24.7	keep	produkt,	90	pr-bow, d, long t-stroke; no gallery cutting	followed by the definition of the product
+r24.8	keep	inhaltlich:	92	as gallery inhaltliche	the definition by magnitudes comes before the one by pairs
+r25.10	keep	$M+N$	98	clear	sum
+r25.14	keep	$\beta + \gamma$	98	clear; gamma with an entry hook	sum of the magnitudes
+r26.5	keep	$M \cdot N$	98	clear	product
+r26.7+	open	zahl | zu | $\gamma$	45	one more outline stands between masszahl and derjenigen: a long loop with a thick dot, without the entry hook of the two gammas in r25; the reading passes over it	not needed; if zahl, a repetition of the last syllable (slip?), if zu, "die masszahl zu derjenigen grösse"
+r26.8	keep	derjenigen	88	d with rising stroke, as the gallery dasjenige and derjenigen; ending not written	genitive with grösse; relative clause follows
+r26.10	keep	$\eta$	96	clear: n with a long descender	new magnitude, a letter not used before
+r27.4	keep	$\alpha$	97	clear	unit in which the product is measured
+r27.12	keep	$\beta$	97	clear	unit in which eta has the measure N
+r27.15	keep	$N$	97	clear	eta : beta = N, beta : alpha = M
+r28.4	keep	$\alpha, \beta$	97	clear	ordered pair of magnitudes
+r28.10	keep	„verhältnis“	93	as gallery with -nis added above, in quotation marks	ratio
+r28.13	keep	$\beta$	97	clear	beta to alpha: the measure of beta in the unit alpha
+r28.16	keep	ausdrückt.	92	ausdruck as gallery with final t	verb

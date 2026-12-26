@@ -1,0 +1,2 @@
+# formulas that were changed in this reader's page text on purpose, as a control (page, token, kind, original, planted)
+p009	r14.3	bar	$(A \lor \overline{A})\,\&\,(B \lor \overline{B})\,\&\,(C \lor \overline{C})$	$(A \lor \overline{A})\,\&\,(B \lor \overline{B})\,\&\,(\overline{C} \lor \overline{C})$

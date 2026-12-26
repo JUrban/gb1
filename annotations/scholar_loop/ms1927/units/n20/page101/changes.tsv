@@ -1,0 +1,31 @@
+r01.7	keep	theorie	85	th-stem with r-ie strokes; no gallery cutting of the bare word.	die Theorie der Wohlordnung.
+r01.13	keep	zahlen	80	z with a thick l-point as in zahl on page 100 r06; ending not written (r02 has it with -en).	Genitive plural after der.
+r02.5	keep	independente	85	in + d, large p-hook, e-n-d-n-t with final e; underlined with the next word.	Contrast: directly, not through sets of numbers.
+r02.11	keep	möglich	95	Shallow bowl with small l at the end, above the line at the right edge: equals the gallery word.	Predicate of ist ... moeglich.
+r04.1	keep	möglichkeit	93	Same bowl with l and long upstroke: gallery moeglichkeit.	Heads the marginal remark.
+r04.3+	change	der funktionen	85	Between wohlordnung and axiomat- a line leads up to an insertion der + funktion with the hook of the plural, cut by the edge of the photograph; not read at all before.	Only a well-ordering of the functions makes the next sentence (choice as for numbers) follow.
+r04.4	keep	axiomatisch	85	axiom + t-stroke, the end cut by the edge.	axiomatisch (zu) postulieren.
+r06.1	open	postulieren | die postulierung | zu postulieren	58	A loop-stem like die, then p-hook, s, rising t, u, r with hook; one outline or two.	Any of the three gives the same sense; the end of the row before is cut off.
+r06.2	keep	beziehung	94	Same outline as the gallery word.	An order relation is taken as primitive.
+r06.3	change	$\prec$	85	Sign with a horizontal tail to the left and a curved lower arm, as in a before b on page 100; the < of page 102 has no tail.	The relation orders functions, so it is not the < of numbers.
+r07.2	keep	dann	92	dann sign.	Consequence of the postulate.
+r08.5	keep	entbehren	80	Only the beginning ent- is on the photograph.	As in r04 of page 100.
+r08.5+	change	und brauchen auch nicht die variablen für funktionen-funktionen	68	A whole third line in the marginal box was not read: und, brauchen (gallery: s with n-wave), auch, nicht (short, on the line), die, variabl- (gallery), fuer (long, below the line), funktionen, hyphen; then only the first downstroke of a second f-word before the edge.	With a postulated ordering the choice axiom with its predicate variable for functions (end of page 117) is not needed.
+r07.8	keep	rekursionsschemas	93	rekursions + schema + s, underlined.	Title of the new topic.
+r07.12	keep	funktion	93	Gallery word.	phi of four arguments.
+r10.1	keep	$a = b \to \varphi(a, b, u, v) = u$	97	All signs clear.	Definition by cases.
+r10.4	keep	leicht	85	l with two long strokes, underlined remark at the right.	The new axioms are verifiable for numerals.
+r11.1	keep	$a \neq b \to \varphi(a, b, u, v) = v$	97	Struck equality sign, v at the end.	Second case.
+r12.1	keep	$(Ef)(f(0) = \mathfrak{a} \& (a)(f(a') = \mathfrak{b}(f(a), a)))$	96	German a and b, prime clear, three closing brackets.	The theorem to be proved.
+r13.1	keep	annahme	85	an + n-a-m with final e; bracket before it.	a and b are fixed given expressions.
+r15.1	keep	$\mathfrak{A} f, n$	96	Over a brace which begins after (Ef).	A(f,n) names the matrix only, not the existential formula.
+r16.1	keep	$(Ef)\{f(0) = \mathfrak{a} \& (a)(a < n \to f(a') = \mathfrak{b}(f(a), a))\}$	92	First written with <=; the double stroke below < is scratched out by five short strokes.	With < the case n=0 is vacuous and the induction step works; <= would be false for the start with r17.
+r17.9	keep	$\underbrace{\varphi(a, 0, \mathfrak{a}, 0)}_{\mathfrak{g}_0(a)}$	93	Arguments a, 0, German a, 0; below the brace a German letter with descender, index 0.	Value a at 0, value 0 elsewhere.
+r19.7	keep	formel	93	Clear.	beweisbare Formel.
+r20.2	keep	$\mathfrak{g}_0(0) = \mathfrak{a}$	93	German g (body like his German a, with descender), index 0.	First conjunct of A(g0,0).
+r21.1	keep	$\mathfrak{A}(\mathfrak{g}_0, 0)$	95	After a struck beginning.	Induction base before quantification.
+r22.1	keep	$\mathfrak{A} \mathfrak{g}_0, 0 \to (Ef) \mathfrak{A} f, 0$	95	All clear, a blot at the end.	Instance of A g -> (Ef)A f.
+r23.4	keep	$\varphi(a, n', \mathfrak{b}(f(n), n), f(a))$	95	Order of arguments a, n prime, b(f(n),n), f(a).	Changes f at n prime only.
+r25.1	keep	$\mathfrak{g}_{f,n}(a)$	94	Index f, n; no prime on the index.	Name of the changed function.
+r26.4	keep	$a \neq n' \to \mathfrak{g}_{f,n}(a) = f(a)$	96	Prime on n clear.	Second axiom for phi.
+r27.1	keep	$\mathfrak{g}_{f,n}(0) = f(0) \quad \mathfrak{g}_{f,n}(n') = \mathfrak{b}(f(n), n) = \mathfrak{b}(\mathfrak{g}_{f,n}(n), n)$	94	All signs read; German b twice.	Uses 0 != n prime and n != n prime.

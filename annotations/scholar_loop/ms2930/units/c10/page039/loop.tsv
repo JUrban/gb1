@@ -1,0 +1,10 @@
+1	r09.1	argument→ink	a_5 axiom called satisfied and, in r12, not satisfied	general formula with k=1,...,4	doubt
+1	r04.7	argument→ink	what is "auch -> a_k"?	no arrow	doubt
+1	r01.11	ink→argument	den / eine	flat dash: eine	doubt
+1	r04.1, r11.11	argument→ink	dieser or zur Menge gehören	outline of r02.8 zur	doubt
+2	r09.3+	ink→argument	extra sign at the end of r09	das	doubt
+2	r10.1, r10.5	ink→argument	with "das" the clause becomes singular	no n on either outline	change
+2	r08.7	argument→ink	"wahr" and "erfüllt" are two predicates for one subject	not like "wahr"; nearest "oder"	open
+2	r19.2	ink→argument	bleiben nichts?	t-stroke: bleibt	doubt
+3	r12.1	argument→ink	is a_{k+1}->a_k true also at k=4 and 5?	index k+1 clear; true: 4 is in M; 6 is not	keep
+3	r16.1-3	argument→ink	direction of the ordering	smaller to larger, as 3/4 -> 7/8	keep

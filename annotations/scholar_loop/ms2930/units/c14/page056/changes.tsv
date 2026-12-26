@@ -1,0 +1,31 @@
+r01.1	keep	$Zw(a,b,c) \& Zw(b,a,d) \to Zw(c,a,d)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	the theorem
+r02.1	keep	$Zw(a,b,c) \to Zw(c,b,a)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	(A)
+r03.1	keep	$Zw(b,a,d) \to Zw(d,a,b)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	(A) renamed
+r04.1	keep	Können	96	like können	
+r04.2	keep	also	95	like also; written above with an insertion hook	
+r04.3	keep	ableiten	97	point and long rising stroke, like ableiten	
+r05.1	keep	wir	96	like wir; the hook of the insertion stands after it, so the sentence runs: Können wir also ableiten	order of words only
+r05.2	keep	$Zw(c,b,a)\,\&\, Zw(d,a,b) \seq c \neq d$,	97	read sign by sign from the enlarged row: letters, brackets, bars as typed	proved in r10-r18
+r07.1	keep	$Zw(a,b,c)\,\&\,Zw(b,a,d) \seq c \neq d$	97	read sign by sign from the enlarged row: letters, brackets, bars as typed	from r05 by r02, r03
+r09.1	change	~~$d = \quad Zw(c,b,a) \to$~~	85	d = blotted out, then Zw(c,b,a) and an arrow, all struck	false start of r10
+r09.2	change	-	90	placeholder	
+r09.3	change	-	90	placeholder	
+r09.4	change	-	90	placeholder	
+r10.1	keep	$c = d \to (Zw(c,b,a) \to Zw(d,b,a))$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	equality axiom, first place
+r12.1	keep	$Zw(d,b,a) \to \overline{Zw(d,a,b)}$	98	bar (cut into r11) over Zw(d,a,b)	(C') with d,b,a
+r13.1	keep	$c = d \& Zw(c,b,a) \to Zw(d,b,a)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	importation from r10
+r15.1	keep	$c = d \& Zw(c,b,a) \to \overline{Zw(d,a,b)}$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	chain of r13 and r12
+r16.1	keep	$Zw(d,a,b) \to c \neq d \vee \overline{Zw(c,b,a)}$	98	bar over Zw(c,b,a) only	contraposition and De Morgan
+r17.1	keep	$Zw(d,a,b) \to (Zw(c,b,a) \to c \neq d)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r18.1	keep	$Zw(c,b,a) \& Zw(d,a,b) \to c \neq d$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	importation, exchange of premisses
+r19.7	keep	$c$	97	c	
+r19.9	keep	$d$	97	d	slip? the step on page 57 also exchanges a and b; the ink has only c and d
+r19.11	keep	(9)):	85	(9 then a thin stroke, then a large bracket: the thin stroke is the inner closing bracket, the large one closes the remark. No bold raised prime as in (9') on page 55	first suspected (9'); a≠b in 57.1 also speaks for the full (9)
+r20.1	keep	$Zw(a,b,c) \& Zw(b,a,d) \to a \neq b \& a \neq c \& b \neq c$	97	last letter a closed c, not o	
+r21.1	keep	$\& a \neq d \& b \neq d \& c \neq d$	97	read sign by sign from the enlarged row: letters, brackets, bars as typed	six inequalities
+r22.1	keep	$Zw(a,b,c) \to \overline{Zw(b,a,c)}$	94	one bar over Zw(b,a,c); the wavy line above it only separates it from r21	a second negation would make it false
+r23.1	change	~~$a \neq b \& \dots \& Zw(b,a,d) \to Zw$~~	88	struck through: a≠b &, points, & Zw(b,a,d) → Zw, then nothing	start of what 57.1-2 writes out
+r23.2	change	-	90	placeholder	
+r23.3	change	-	90	placeholder	
+r23.4	change	-	90	placeholder	
+r24.2	keep	Kettenschluss	96	like the cuttings of Kettenschluss, last part at the paper edge	r22 is a chain of implications

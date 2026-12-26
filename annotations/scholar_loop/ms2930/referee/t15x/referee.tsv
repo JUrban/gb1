@@ -1,0 +1,1 @@
+stands, with a gap	97	part 1, case (ii): "T contains the sentence a→c"	in part	3	11	The sharp theorem is true for all finite systems, but in case (ii) T need not contain a→c (a↔b, a→d→c); dropping all sentences from b to the outside instead of only b→c closes the gap, and that is what the programs really do.

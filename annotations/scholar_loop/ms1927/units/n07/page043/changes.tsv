@@ -1,0 +1,17 @@
+r01.16	keep	betreffenden	68	A tall two-storey sign (two y-like strokes one above the other) with a small lowered d/r+e below; no gallery sample, but it is one word before "aussage".	The passage from predicates to sets is allowed only in a statement where the predicate may be exchanged; the sentence needs an attributive word here.
+r02.7	keep	ersetzt	95	Small v-shaped prefix joined to o and a descending loop, as in the three gallery samples of "ersetzt"; "gesetzt" has a detached tick in front.	Replaceability by an equivalent predicate is exactly the condition for the passage to sets.
+r03.4	keep	$\mathfrak{E}$	88	German capital with cross stroke and closed lower loop, twice the same on the row; same letter as on page 42.	Page 42 calls the defining property by this letter.
+r03.8	keep	$\mathfrak{E}$	88	Same form as r03.4.	Same property.
+r05.8	keep	invarianz	90	Underlined outline, descending start and final g-loop; the same outline returns in r09.5 and, with t, in r07.2.	Sets express the invariance of a statement under change of predicate with the same extension.
+r10.1	keep	$\frac{df(x,y)}{dt} = \frac{\partial f}{\partial x} \frac{dx}{dt} + \frac{\partial f}{\partial y} \frac{dy}{dt}$	97	df with small (x,y) over dt, =, round d f over round d x, dx over dt, +, the same in y.	Chain rule for f(x(t),y(t)); correct.
+r10.6	keep	parameter	90	"für jeden parameter" is underlined as a whole; the last outline has a sharp descender and a raised hook.	The invariance is the independence of the parameter t.
+r10.12	keep	dessen	85	Flat stroke ending in a closed ring, the same outline as "etwas" in r22.1 and the gallery.	Only "statt dessen" is grammatical; the outline fits both.
+r11.2	keep	$df = \frac{\partial f}{\partial x} dx + \frac{\partial f}{\partial y} dy$	98	df = round d f over round d x, dx, +, round d f over round d y, dy.	Total differential, the parameter-free form of r10.
+r11.6	keep	haben	90	The half-round sign stands above a corrected blot, before "dabei".	Verb of the sentence on the differentials.
+r14.1	keep	verstümmelte	88	The upper loop is joined by a stem to the lower part; one outline, and page 44 r12.11 has the identical one.	Predicate = mutilated statement, taken up again on page 44.
+r17.2	keep	$x$	97	Plain x after the opening quotation marks; the quotation runs to the marks after "rot".	Subject replaced by a variable, as r14 announced.
+r17.6	keep	heisst	80	Only the short half-round sign, which alone is "hat/haben"; the spelled "heisst" of the gallery is quite different.	After "das" it is the abbreviation of "das heisst"; hat/haben gives no sentence.
+r18.10	keep	erheben	88	Small v-shaped prefix (er-) joined to the outline of "gibt/heb"; without the prefix it would be "gibt".	Fits "einspruch ... gegen diese auffassung".
+r19.8	keep	unserem	82	Outline s-r, the gallery form of "unser"; the ending is not written (in r22.3 the m is written).	Dative after "von"; ending not written.
+r19.9	keep	urteilen	90	Long angular outline with a falling stem and "-len"; the same outline returns on page 44 r19.1.	Independence of our judging and thinking is what the objector claims for "red".
+r22.1	keep	etwas	94	Flat stroke with ring, identical with the four gallery samples.	Properties may express something independent of thought.

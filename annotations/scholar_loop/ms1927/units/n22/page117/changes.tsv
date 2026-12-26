@@ -1,0 +1,20 @@
+r01.12	keep	$\mathfrak{A}\mathfrak{z}$	92	German A at the end of the row, German z in the next frame.	Reduction for a numeral.
+r04.7	keep	$\varepsilon_a \mathfrak{A}a$	97	Clear.	First epsilon.
+r05.6	keep	$\mathfrak{A}b$	95	German A, b.	Matrix of the first epsilon.
+r06.7	change	überlagerung	60	The l is a filled shaded blob as in zahlen- of r21, where the shading marks the vowel a; the gallery word for überlegung has a thin l. The r is not written, so überlegung stays possible.	Nested epsilon terms are laid over each other; a deliberation does not take place in an expression.
+r07.1	keep	$\varepsilon_a (\mathfrak{A} \varepsilon_b (\mathfrak{B}a,b), a)$	96	All signs and brackets seen.	Inner term depends on the outer bound variable.
+r08.3	keep	$\varepsilon_b \mathfrak{B}(a,b)$	97	Clear.	Function of a.
+r12.5	open	ist | in	62	Raised sign with two short strokes, his shape and height for ist; in is nearly the same sign placed lower.	With in the row would be a heading like phrase explained by the example of r13.
+r13.1	keep	$fa$	95	f with cross stroke, a.	Example of a function variable with its argument.
+r14.6	change	funktional	86	After the stem a raised l-shaped end closed by a small loop, as on p. 92 r19; the plural and the compound s look different.	What is substituted for a function variable with argument is a functional.
+r14.10	change	welchem	85	c-shape closed at the foot, the welch- sign of p. 101 r02; so would have its loop at the lower left and a high bow.	The substituted functional must contain the basic variable.
+r14.12	keep	betreffende	80	b-tr-f group above the line-end word.	The argument variable concerned.
+r16.1	keep	$(a)(Eb) \mathfrak{A}a,b \to (Ef)(a) \mathfrak{A}a,f(a)$	96	Corrected a,b above the deletion.	The theorem of choice to be proved.
+r17.1	keep	$(Eb) \mathfrak{A}a,b \to \mathfrak{A}a,\varepsilon_b (\mathfrak{A}a,b)$	96	A sign after the first b is struck out.	Axiom of choice with parameter.
+r20.1	keep	$(a)(Eb) \mathfrak{A}a,b \to (a) \mathfrak{A}a,\varepsilon_b (\mathfrak{A}a,b)$	97	Clear.	Generalised r17.
+r20.2	change	-	72	Only a small a below the row, crossed out, and the large brace before the marginal note.	Nothing is missing in the formula.
+r21.1	keep	abzählbaren	92	Dot, z-hl, bar stroke; underlined.	One set of numbers for each a.
+r22.1	keep	$(a) \mathfrak{A}a,g(a) \to (Ef)(a) \mathfrak{A}a,f(a)$	97	Clear.	Existence formula for functions.
+r23.5	keep	$\varepsilon_b (\mathfrak{A}a,b)$	97	Clear.	Term put for g(a).
+r24.1	keep	$(a) \mathfrak{A}a \varepsilon_b (\mathfrak{A}a,b) \to (Ef)(a) \mathfrak{A}a,f(a)$	95	slip? No comma after the first a.	r22 after substitution.
+r27.3	keep	höhere	88	Long h-sweep and second h-r hook, like the gallery word höhen.	A variable of higher type.

@@ -1,0 +1,3 @@
+r03.1	change	$(x)(a < x)$	98	Bracketed x, then a bracket with a, the less-than sign and x; the last bracket is a nearly straight stroke, nothing is corrected.	The counterpart of $(x)(x < a)$ in the same row: the same predicate with 'all' referring to the other subject.
+r05.2	change	$(x)(Ey)(x < y)$	98	Bracketed x, bracketed E y, then x, less-than sign, y in brackets; the full stop stands apart and is already in the text.	An example of combining an all-sign with an existence sign, on the predicate of row 3.
+r08.1	change	$(Ex)\frB(x) \seq \frA$	97	Bracketed E x, the same looped capital B as in row 7 with (x), arrow, the capital A of row 7; no bar or stroke.	The lower formula of the rule for the existence sign, whose upper formula $\frB(a) \seq \frA$ stands in row 7.

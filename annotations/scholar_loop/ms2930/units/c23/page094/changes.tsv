@@ -1,0 +1,46 @@
+r02.1	keep	$(x)(y)(Eu)(Ev)(Ew) \mathfrak{A}(x,y,u,v,w)$	98	read sign by sign, agrees with what is typed; round Gothic A	prefix with two all-signs before three existence signs, the case treated
+r03.1	keep	Anwendung	97	like all cuttings of Anwendung	
+r03.3	keep	zweizähligen	90	a first outline is blotted out; above it stands the outline zwei (hook with long rising stroke), as in the cuttings of zweizählig/zweizählige; then zähligen as in the cuttings	two all-variables, so the two-element domain
+r03.9	keep	Werte	90	body of the cuttings of Wert, with a small foot added at the top: ending -e written	plural after deren
+r03.10	keep	sich	97	like the cuttings of sich	
+r03.11	keep	nicht	95	single long slanting stroke as in the cuttings of nicht	
+r03.12	keep	ändern,	78	small loop with a tick in front; no cutting to compare	verb wanted after "deren Werte sich nicht"
+r04.1	keep	wenn	92	open hook, like wenn, unlike dann (closed loop)	
+r04.3	keep	Dinge	95	like the cuttings of Dinge	
+r04.4	open	außer einem | $a$ ⟨…⟩ den | $a$, $y$ den	35	three signs, not one: a large longhand-like a; then a blotted-out sign with a new sign above it (small loop and long slanting stroke, like y); then a small wave, most like the cuttings of den, shorter than einen, unlike einem. The cutting of ausserdem begins differently, so the ink does not support außer	the step needs: functions that do not change when all things except one are put for one another (these are exactly the functions of a two-element domain blown up); only the sense, not the ink, gives außer einem
+r05.1	keep	füreinander	95	long stroke of für joined to the outline of the cuttings of einander; it stands in row 4 before gesetzt	belongs into r04 between tokens 4 and 5
+r04.5	keep	gesetzt	95	like the cutting of gesetzt	
+r04.6	keep	werden.	95	like the cuttings of werden	
+r07.1	keep	für	93	long stroke of für with the wave of einen at its foot	"identisch wahr ist für einen mehr als k-zähligen Individuenbereich": the sentence needs it
+r07.2	keep	einen	93	see r07.1; one fused outline	
+r10.1	keep	$\mathfrak{A}(1,2,1,1,1) \vee \mathfrak{A}(1,2,2,2,2)$	97	read sign by sign, agrees with what is typed; one digit blotted out before the first 1 of the second group	triples 111 and 222
+r11.1	keep	$\vee \mathfrak{A}(1,2,1,2,2) \vee \mathfrak{A}(1,2\ 2,1,2) \vee \mathfrak{A}(1,2,2,2,1)$	95	read sign by sign, agrees with what is typed; the comma after the second argument of the middle member is not written (slip of the pen)	triples 122, 212, 221
+r12.1	keep	$\vee \mathfrak{A}(1,2,1,1,2) \vee \mathfrak{A}(1,2,1,2\ 1) \vee \mathfrak{A}(1,2,2,1,1)$	95	read sign by sign, agrees with what is typed; comma missing between the last two arguments of the middle member (slip of the pen)	triples 112, 121, 211: with r10, r11 all eight
+r13.1	keep	$\mathfrak{A}(a,b,a,b,a) \to (Eu)(Ev)(Ew) \mathfrak{A}(a,b,u,v,w)$	97	read sign by sign, agrees with what is typed	instance of the existence axiom, three times; corresponds to the member 121
+r14.1	keep	8	95	the figure 8, clear	eight triples, eight implications
+r14.2	keep	solche	93	like the cuttings of solche	
+r14.3	keep	Formeln.	96	like the cuttings of Formeln, with its ending	
+r14.5	keep	Benutzung	95	like the cutting of Benutzung	
+r14.7	keep	disjunktiven	95	like the cuttings of disjunktiven	
+r14.8	keep	Schemas	95	like the cutting of Schemas; a first attempt before it is blotted out	schema of disjunction, p. 66
+r14.9	keep	bekommt	96	like the cuttings of bekommt	
+r15.1	keep	$(Eu)(Ev)(Ew) \mathfrak{A}(a,b,u,v,w)$	97	read sign by sign, agrees with what is typed	
+r16.2	keep	Bindung	94	like the cutting of Bindung	
+r16.4	keep	Variablen	96	like the cuttings of Variablen	
+r16.5	keep	$a, b$	97	longhand a, b	
+r16.7	keep	Allzeichen.	95	like the cuttings of Allzeichen	back to (x)(y)
+r17.4	keep	Bedingung	96	like the cuttings of Bedingung	
+r17.5	keep	notwendig	96	like the cuttings of notwendig	
+r18.1	keep	und	95	like the cuttings of und; not a colon	
+r18.2	keep	hinreichend.	96	like both cuttings of hinreichend	necessity and sufficiency are both proved above
+r19.1	keep	Beispiel:	96	like the cuttings of Beispiel; underlined	
+r20.1	keep	$(x)(y) A(x,y) \to (x) A(x,x)$	96	read sign by sign, agrees with what is typed; a sign is blotted out before the second (x)	formula of p. 78
+r21.1	keep	rechts	92	like the cutting of rechts; unlike auch, durch	the variable of the right-hand side is renamed
+r21.2	keep	Umbenennung	96	like both cuttings of Umbenennung; a blot before it	
+r21.5	keep	in	93	like the cuttings of in; not an equality sign	
+r21.6	keep	$z$.	93	longhand z	z is the bound variable of r23
+r22.1	keep	Umformung:	97	like all four cuttings of Umformung	
+r23.1	keep	$(z)(Ex)(Ey)(\overline{A(x,y)} \vee A(z,z))$	97	read sign by sign, agrees with what is typed; bar over A(x,y) only	prenex form of r20
+r24.1	keep	$\overline{A(1,1)} \vee A(1,1)$	97	read sign by sign, agrees with what is typed; bar over the first member only	one all-variable, so the one-element domain decides
+r24.5	keep	daher	95	like the cuttings of daher	
+r24.6	keep	allgemeingültig.	96	like the cuttings of allgemeingültig	

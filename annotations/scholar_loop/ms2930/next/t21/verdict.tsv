@@ -1,0 +1,1 @@
+compute	proved by hand	96	hand proof, steps computed	R279: stated, proof supplied by a reader	-	14	In every domain D2 implies D2 without identity implies D1 implies not finite (each step checked by program); the way back needs countable choice, which suffices, and without choice no arrow reverses (by hand).

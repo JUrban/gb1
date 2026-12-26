@@ -1,0 +1,25 @@
+r00.1	keep	$A(x), B(x,y)$	97	read sign by sign on the check sheet; agrees with the typed formula	names the predicate variables of the formula treated
+r02.1	keep	$\mathfrak{A}(A, B, =)$	96	read sign by sign on the check sheet; agrees with the typed formula	formula built from A, B and identity
+r02.2	keep	erfüllbar.	96	like all cuttings of the word	hypothesis of S2
+r02.4	keep	auch	95	like all cuttings of the word	conclusion follows
+r03.2	keep	$\mathfrak{A}(A, B, I)$	92	the letter is his capital I/J with curl, the same sign throughout r04-r12	variable I put for =
+r04.1	keep	$\& (x) I(x,x) \& (x)(y)(z)(I(x,y) \& \dots)$	93	after I(x,y) & come two dashes, a dot and a closing bracket: abbreviated on the paper	first and second equality axiom; completed from p. 103 r12
+r05.1	keep	$\& (x)(y)(A(x) \& I(x,y) \to A(y))$	96	a blotted sign before the arrow; second A overwritten	congruence for A
+r06.1	keep	$\& (x)(y)(z)(B(x,y) \& I(y,z) \to B(x,z))$	96	the I is overwritten, the rest clear	congruence for B, second place
+r07.1	keep	$\& (x)(y)(z)(B(x,z) \& I(x,y) \to B(y,z))$	96	read sign by sign on the check sheet; agrees with the typed formula	congruence for B, first place
+r08.10	keep	klasseneinteilung	96	same as the cutting of Klasseneinteilung	the quotient
+r08.11	keep	vornehmen,	85	stroke of vor joined to the outline of nehmen	fits
+r08.12	keep	so	78	one outline 'sodass': e of dass with a small initial stroke, not the free-standing 'so'	sodass or dass, same sense
+r09.5	keep	selben	88	like the cuttings of selbes (small loop and wavy tail), unlike derselben, einer	a and b in the same class
+r10.6	keep	$I(a,b)$	95	read sign by sign on the check sheet; agrees with the typed formula	defines the classes
+r11.2	keep	warum	80	no cutting; unlike was, wenn, man, nun	a question about what goes wrong
+r11.4	keep	es	85	like es, unlike als and man	
+r11.6	keep	einfach	94	same as the second cutting of einfach; a struck sign stands before it	
+r12.1	keep	$\& (x)(y)(P(x) \& I(x,y)$	94	P with a heavy re-inked bow	one formula with a free P in place of all the congruences
+r13.2	keep	hinzuzunehmen?	90	hinzu as in the cuttings, then a separate zu-stroke, then nehmen	closes the question
+r15.2	keep	Axiome	85	outline of Axiom; ending not written	plural demanded by mehrere, können
+r16.1	keep	zusammengefasst	80	no cutting; z, g, f in order	Axiome ... durch Konjunktion ... zusammengefasst
+r16.4	keep	=	95	two short strokes between the words	Widerspruchsfreiheit identified with Erfüllbarkeit
+r19.10	doubt	Variabel	90	the long upstroke with the r-b outline is the one of Variable/Variablen in all eight cuttings, only without the ending; vor in the cuttings has no b-stem; hyphen, then lassen	'Vorwahl-lassen' is no word and gives no sense; the definition needs the primitive predicates left variable (as on p. 90)
+r19.11	keep	-	90	short hyphen	Variabel-lassen, a noun after beim
+r21.6+	doubt	oder $\frA\,\&\,\overline{\frF}$ ist nicht erfüllbar.	96	written at the end of the last line, visible on the sheet of r20: oder, A & F with bar, ist, nicht, erfüllbar, full stop	only missing from the row (the note at r20/r21 says so), not from the paper; without it the definition is cut off

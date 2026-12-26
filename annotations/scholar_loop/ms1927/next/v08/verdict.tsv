@@ -1,0 +1,1 @@
+compute	proved	97	program checks a derivation	R228: stated, proof supplied by a reader	-	10	The three axioms (only the first two are needed), the added axiom and five recursions free of epsilon and of predicates give induction, by a derivation of 167 lines checked line by line; the proof on the page keeps its gap at r25.

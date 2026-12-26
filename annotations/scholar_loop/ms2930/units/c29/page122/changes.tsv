@@ -1,0 +1,15 @@
+r02.1	keep	$(EY)[(x) \overline{Y(x,x)} \& Trans_{x,y} Y(x,y)$	95	as typed; between & and the longhand Trans a cancelled (x)(y); small x,y at the foot of Trans	irreflexive and transitive
+r03.1	keep	$\& (x)(y)(x = y \vee Y(x,y) \vee Y(y,x))$	97	as typed	linear order
+r04.1	keep	$\& (U)(V)[(x)(U(x) \sim \overline{V(x)}) \& (Ex) U(x) \& (Ex) V(x)$	95	as typed; a blotted sign after (x); bar over V(x)	U, V complementary, neither empty
+r05.1	keep	$\& (x)(y)(U(x) \& V(y) \to Y(x,y)) \& (x)(y)(V(x) \& Y(x,y) \to V(y))$	94	as typed; the last letters are cramped at the edge, V(y)	U lies before V; V closed upwards (follows from the rest)
+r06.1	keep	$\to (Ex)(y)(Y(x,y) \sim V(y)) \& (Ey)(x)(Y(x,y) \sim U(x))]$	95	as typed; one square bracket at the end	U has a last, V a first element; the bracket of (EY)[ is not closed
+r07.12	doubt	.	70	a point on the line like the other full stops; the hyphens of the row (r07.10) are long level strokes	end of the sentence
+r08.4+	open	~~$(x)(Ey)\overline{Y(x,y)}$~~ | -	88	after the four ditto marks a cancelled formula with a bar over Y(x,y)	slip corrected by the writer: every x has some y not after it is true anyway; r09 replaces it
+r09.1	keep	$(Ex)(y)\overline{Y(x,y)}\,\&\,(Ex)(y)\overline{Y(y,x)}$,	96	both bars; y in the last atom written over an x	a last and a first element
+r11.1	keep	[$(EY)(\mathfrak{F}_{xy}	88	(EY), large round bracket, script F with small x y	Y a function
+r11.5+	change	\& (x)\overline{Y(x,x)}	72	an & and a term scribbled over: (x), Y with bar, bracket with x and a second letter overwritten (x or y); the & joins to r12 by a line	no thing goes over into itself; cancelled as not needed
+r11.4	keep	\mathfrak{F}_{(x,y)}	85	script F with small (x,y) at the foot	the converse a function too
+r12.1	keep	~~$\&	90	read as a whole: & (U)(V), then the square bracket that begins r13	as typed
+r13.1	keep	~~$[(Ex)	93	read as a whole: [(Ex)U(x) & (Ex)V(x) & (x)(U(x) ~ V(x) with bar)	division into two non-empty parts
+r14.1	keep	~~[$\to	88	read as a whole from the page photograph (the row picture holds only its right half): arrow, (Ex)(Ey){Y(x,y) & [(U(x) & V(y)) v (V(x) & U(y)) and several retraced brackets	first writing of r15
+r15.1	keep	~~[$\to	92	read as a whole: → (Ex)(Ey){Y(x,y) & {(U(x) & V(y)) v (V(x) & U(y))}}]) ; a second bracket after (Ex is run together	Y leads across every division

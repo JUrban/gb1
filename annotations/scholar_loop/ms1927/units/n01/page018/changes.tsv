@@ -1,0 +1,17 @@
+r15.7	change	(eventuell $0$)	90	Sign with a slanting bar at the top and a stroke curving down to the left like a J, then 0, all in brackets; identical with "eventuell"/"evt" in the gallery. A >= would show an angle and a bar.	a0 is a whole number that may be 0, while the lecture's whole numbers begin with 1.
+r04.14	keep	normalfolge	85	"normal" plus long descender with o, l, g; the "menge" of r05 looks quite different.	slip? The argument asks for "normalmenge", which r05 takes up as "jene normalmenge".
+r17.13	keep	vorkommt	88	Outline of "vorkommt" without the wave of "vorkommen".	Relative clause belongs to "die grösste", the greatest a0 that occurs.
+r06.2	keep	mengen	93	Double wave with final n, no loop below the line.	Members of M are themselves normal sets.
+r06.12	keep	diejenige	90	e-loop, tall stroke and foot; ending not written.	Antecedent of "menge, welche".
+r00.9	keep	axioms	96	Matches the gallery cutting.	Axiom 7) of p. 14 is what is applied.
+r00.10	keep	$7$	97	Barred 7 with full stop and bracket.	Axiom 7) of p. 14.
+r01.10	keep	$(\frac{m}{n}) < G$	97	All signs clear.	The lower fractions of G are the pairs of the normal set.
+r02.2	keep	in	88	"in" written over "zu".	Goes with "vorkommt", which replaces a struck "gehört".
+r14.1	keep	$a_0, a_1 a_2 a_3 \dots$	96	Clear; a blot after index 1 cancels a comma.	Digits of the dual fraction.
+r15.9	keep	$a_n = 0$	96	Clear.	Digits are 0 or 1.
+r18.1	keep	$b_{n'}$	95	Index n with prime stroke.	Recursion step from n to n'.
+r18.9	keep	denjenigen	87	Inserted sign above a blotted "den", same as p. 17 r16.11.	Antecedent of "für die".
+r20.1	keep	$a_0 = b_0, a_1 = b_1, \dots,$	96	Clear; a second a is cancelled.	Agreement with b up to place n.
+r20.4	keep	$a_{n'}$	95	Index n with prime stroke.	The next digit is tested.
+r21.4	keep	$b_{n'} = 1$	96	Clear.	Other case of the definition.
+r21.10	keep	in	90	"in die" in one outline.	"in die form einer rekursion zu bringen".

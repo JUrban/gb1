@@ -1,0 +1,28 @@
+r00.0+	change	88)	93	Two eights and a bow at the upper left, not in the reading.	Page number between 87 and the next.
+r12.8	change	wurde	92	Small s-shaped sign raised above the line, the same as the gallery cutting; the conjunction would stand on the line.	The clause has only a participle and needs its auxiliary.
+r13.10	change	früher	72	Outline identical with page 82 r08.2 (slant, cross, end hook), where it is read this way; vorher would lack the cross.	Refers to p. 8, where the least number is an axiom of the order.
+r14.13	change	muss	92	Flag running into a closed oval, as three gallery cuttings; schon has a crossbar and a descender.	Without induction the predecessor formula is no longer provable and has to be an axiom.
+r14.14	keep	man	96	Usual sign.	Subject.
+r14.15	keep	aber	96	Angle open to the right.	Restriction.
+r15.4	keep	einführen	93	Wave with crossed upstroke; ending not written.	Infinitive after the modal verb.
+r16.11	keep	schwächere	80	Looped sch, long rising stroke and w-like end.	The function condition of r21 is weaker than the least-number principle.
+r17.1	change	dies	78	Bare demonstrative; ending not written, diese would look the same.	Refers to the statement of r16.
+r17.2	keep	sieht	72	Loop with high hook; hardly different from the short word at the end of the clause.	The clause needs a verb with the object "this".
+r02.2	keep	$\mathfrak{F}b \to \mathfrak{F}b'$	97	Clear.	Induction step for 𝔉.
+r02.7	keep	$(a)(Aa \to Aa')$	97	First line of a braced formula.	Premise of the instance.
+r03.1	keep	$\to (Ab \to Ab')$	97	Second line of the braced formula.	Conclusion of the instance.
+r05.3	keep	$\mathfrak{K}1$	97	Clear.	Start of the induction at 1.
+r06.5	keep	$a \neq 0 \to \mathfrak{K}a$	97	Clear.	Claim.
+r07.4	keep	$\mathfrak{K}(a') = \mathfrak{A}a$	96	Clear.	Shift of the predicate.
+r08.1	keep	$\mathfrak{A}a \to \mathfrak{A}a', \mathfrak{A}0$	96	Clear.	Premises of the schema.
+r09.4	keep	$a \neq 0 \to a = (\delta a)'$	98	Prime outside the bracket.	Predecessor formula.
+r10.1	keep	$\to (\mathfrak{K}(\delta a)' \to \mathfrak{K}a)$	97	Clear, arrow thickened.	Second consequent of r09.
+r11.1	keep	$\mathfrak{K}(\delta a)' \to (a \neq 0 \to \mathfrak{K}a)$	97	Clear.	Premises exchanged.
+r12.7	keep	$(Ab \to (Ea)\mathfrak{A}a)$	97	Clear.	Least-number principle.
+r18.1	keep	$\overline{A}b \to \overline{A}0 \vee (Ea)(Aa \& \overline{A}a')$	98	Bars on the first, second and fourth A.	Contraposition of induction.
+r19.1	keep	$Ab \to A0 \vee (Ea)(\overline{A}a \& Aa')$	98	Bar on the third A only.	Negation exchanged.
+r21.1	keep	$\{ Ab \to A \varepsilon_a Aa, \varepsilon_a Aa = b' \to \overline{A}b \}$	96	Two lines in braces, bar over the last A.	The two properties used in the proof.
+r22.1	keep	$a \neq 0 \to a = (\delta a)'$	97	Clear.	Needed when the chosen number is not 0.
+r22.2	keep	verschärfung	88	Prefix ver-, looped sch, falling -ung stroke.	The second property goes beyond the choice axiom.
+r22.3	keep	des	90	Small raised hook.	Genitive.
+r22.4	keep	logischen	95	As the gallery cuttings.	Term of page 55 and 81.

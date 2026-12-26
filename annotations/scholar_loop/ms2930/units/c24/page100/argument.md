@@ -1,0 +1,11 @@
+# Page 100
+
+**S1** (r01-r03) Let Phi(a,b,c), Psi(a,b), X(a) be, say, the satisfying logical functions. The formula variables of the example have thus 3, 2 and 1 arguments. holds.
+**S2** (r03-r07) In the domain of numbers three functions Phi1(k,l,m), Psi1(k,l), X1(k) are defined, so that their value for a number, a pair, a triple of numbers agrees with the value of the original functions for the things (pairs, triples of things) named by these numbers. Well defined by 99 S13. holds.
+**S3** (r07-r08) Then our formula is satisfied by Phi1, Psi1, X1 for the domain of the numbers. Reconstruction: given k,l,m, let n be the greatest of them. The triple is treated at some stage, its things x,y,z have the pair u,v, and u,v carry numbers p,q after that stage. A(x,y,z,u,v) is true, so by S2 A is true of k,l,m,p,q. holds. **Result**: a formula of the form (x)(y)(z)(Eu)(Ev)A satisfiable, but in no finite domain, is satisfiable in the domain of the numbers. With pp. 95-97: Löwenheim's theorem for every formula of the first order.
+**S4** (r09, r11-r12) Theorem on satisfiability in the finite: every formula of the one-place predicate calculus that is satisfiable at all is satisfiable in the finite.
+**S5** (r12-r13) Equivalent: every formula (of that calculus, insertion r14-r15) identical in the finite is allgemeingültig. By contraposition applied to the negation (p. 89). holds.
+**S6** (r13-r16) Remark: already proved that every formula of that calculus identical in the finite is even ableitbar (the decision method of p. 97 yields a derivation); but here by a simpler consideration. holds; the earlier proof is on p. 97 only sketched.
+**S7** (r17-r18) Let P, Q, ..., T be the formula variables, k in number, satisfied by Phi, Psi, ..., Omega. holds. (Formula variables without argument do not matter.)
+**S8** (r19-r20) Possible distributions of values 2^k; division into classes. Things for which all k functions have the same values go into one class: at most 2^k non-empty classes. holds.
+**S9** (r20-r21) Satisfiability for an at most 2^k-membered domain. Reconstruction: take the classes as things, Phi'(class of a) = Phi(a). By induction on the formula the value is unchanged; for (x), (Ex) because every class is the class of some thing. holds. The page gives only the catchwords.

@@ -1,0 +1,2 @@
+r05.1	doubt	${\rm I.} \left\{ \begin{array}{lr} A \seq (B\seq A) \\ (A \seq (A \seq B)) \seq (A \seq B) \\ (A \seq (B \seq C)) \seq (B \seq (A \seq C)) \\ (B \seq C) \seq ((A \seq B) \seq (A \seq C)) \end{array} \right.$	99	fourth line: inner brackets are A, arrow, B with its double bow, then A, arrow, looped C	L12
+r12.1	doubt	$(A \seq B) \seq ((B \seq A) \seq (A \sim B))$	99	last letter has the upright and the two bows of the B in the first bracket, no C loop	L17

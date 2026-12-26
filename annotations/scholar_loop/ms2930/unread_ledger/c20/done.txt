@@ -1,0 +1,2 @@
+claims 42, PASS 39, FAIL 1, not checkable 2, repairs shown in the ink 11 (4 unread formulas, 1 doubt on a transcribed row, 6 question marks removed)
+unread formulas 4, read 4, left unread 0

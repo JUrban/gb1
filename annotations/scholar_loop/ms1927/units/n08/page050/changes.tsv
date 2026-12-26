@@ -1,0 +1,22 @@
+r22.6	change	gar	92	Outline and following stroke are identical with p. 51 r01.1 and r12.6, both 'gar nicht'; 'nicht mehr' has the stroke first in the gallery.	V does not belong to the formed relations at all; 'mehr nicht' is no German word order.
+r22.7	keep	nicht	96	Long simple rising stroke.	Negation is required: V quantifies over relations.
+r14.11	open	verträglichkeit | ähnlichkeit | äquivalenz	58	Zigzag start as in the gallery words with ver-t, then peak, small loop and a long rising stroke as in all words in -keit; 'zwischen' would be one small loop.	With 'zweier prädikate' a noun is needed that names a relation between predicates.
+r14.12	change	zweier	95	Loop with long rise and a hook at the end, equal to gallery 'zweier' and to p. 52 r04; 'zwei' has no hook.	Genitive after the noun.
+r14.13	keep	prädikaten	60	Ending not written; stem clear.	Grammar after 'zweier' wants 'prädikate'.
+r14.6	change	.	85	Only a dot stands after the underlined S(R).	The bracket belongs to the formula.
+r14.5	keep	$S(R)$	97	S(R) underlined.	Abbreviates the four requirements.
+r17.9	change	(mit der	90	Bracket, 'mit' and a raised 'der' at its top.	'with the defining relation V'.
+r17.10	change	definierenden	85	Stem and participle ending as read; case ending not written.	Dative after 'mit der'.
+r17.12	keep	$V(x,y))$	95	V(x,y) underlined, dot, closing bracket.	Name of the union relation.
+r11.1	keep	einschaltung	72	Flat 'ein', sch-loop, rise with a hook down.	Refers to the note 'zu S. 46' on his p. 51.
+r11.4+	open	hier! | ja!	70	A separate thick h with an exclamation mark under 'S. 51'.	Marks the place of the insertion, as h does on p. 53.
+r08.2	keep	$(Ex)(Ey)R(x,y)$	98	All signs clear.	Not empty.
+r10.1	keep	$\dots \overline{R(x,y)}$	90	Two dashes and a dot as ditto marks under (Ex)(Ey), long bar over R(x,y).	Not all pairs; the prefix is (Ex)(Ey).
+r12.1	keep	$(x)(y)(u)(v)((u \cdot y < v \cdot x) \& R(x,y) \to R(u,v))$	97	Every sign as typed.	Closed under smaller fractions.
+r13.1	keep	$(x)(y)\{R(x,y) \to (Eu)(Ev)(R(u,v) \& (xv < yu))\}$	96	Every sign as typed.	No greatest fraction.
+r15.8	keep	$(x)(P(x) \rightleftarrows Q(x))$	97	Double arrow, clear.	Equivalence of predicates.
+r20.1	keep	$V(x,y): (ER)(P(R) \& S(R) \& R(x,y))$	97	'& S(R)' inserted below with a pointer.	Union of the reals of the set P.
+r04.13	keep	würde	93	s-shape with a cross stroke, as gallery 'würde'.	Conditional: the theory is only sketched.
+r01.11	keep	unsern	88	Small s-loop with r; ending not written.	Accusative after 'in'.
+r06.2	keep	äquivalente	92	Zigzag start, long loop, -ent.	Different relations can give the same real.
+r22.12	keep	gebildet	93	ge-stroke, b, ld with rise.	The class of p. 55 r28.

@@ -1,0 +1,35 @@
+r00.1	change	formeln	65	Arch and stem of the word for formula, no wave for the plural n; ending not written (compare r09.2, where the wave is there).	Heading of the six formulas in r02-r04.
+r00.6	keep	aus	82	Small s-shaped sign after the point of the arrow; it opens a separate remark ruled off below.	Ex falso: out of two opposed statements everything follows.
+r00.8	keep	entgegengesetzten	85	ent-gegen as in the gallery, then ge-setz with a long final stroke.	A and its negation.
+r00.12	keep	beliebige	88	be-l-b outline, as in the gallery.	Any statement whatever.
+r02.1	keep	$A \& B \to A$	99	A ampersand B arrow A.	Conjunction elimination.
+r01.3	keep	$A \to A \vee B$	99	A arrow A wedge B.	Disjunction introduction.
+r03.1	keep	$A \& B \to B$	99	A ampersand B arrow B.	Conjunction elimination.
+r03.2	keep	$B \to A \vee B$	98	B arrow A wedge B, the last B corrected.	Disjunction introduction.
+r04.1	keep	$A \to (B \to A \& B)$	99	A arrow (B arrow A ampersand B).	Conjunction introduction.
+r04.2	keep	$(A \to C) \to ((B \to C) \to (A \vee B \to C))$	98	All three conditionals and the closing double bracket are there.	Disjunction elimination.
+r07.1	keep	$A \to \overline{\overline{A}}$	95	A arrow A with two bars; after it, low on the line, a small z-like sign, apparently struck, which the reading does not account for.	Exercise 1.
+r08.1	keep	$(A \to B) \to (\overline{B} \to \overline{A})$	99	(A arrow B) arrow (B-bar arrow A-bar).	Exercise 2, contraposition.
+r07.3	keep	$\mathfrak{A}$	96	German A.	Schematic expression.
+r07.5	keep	$\mathfrak{B}$	96	German B.	Schematic expression.
+r08.3	keep	$\mathfrak{A} \to \mathfrak{B}, \mathfrak{B} \to \mathfrak{A}$	97	German A arrow B, comma, B arrow A.	Replaceability amounts to both conditionals being valid.
+r10.3	keep	$\mathfrak{U} \to \mathfrak{V}$	88	Arrow between a three-stroke letter and one with a looped head and tall arch; the first is the same in all three formulas.	First premiss.
+r11.1	keep	$\mathfrak{U} \to \mathfrak{W}$	86	Same first letter; the last letter has a blotted additional loop.	Second premiss, must differ from r10.3 on the right.
+r11.4	keep	$\mathfrak{U} \to \mathfrak{V} \& \mathfrak{W}$	88	First letter, arrow, single-looped letter, ampersand, double-looped letter.	Rule: conclusions combine to a conjunction.
+r14.5	keep	bei	88	b-hook drawn out to the right; two or three outlines before it are struck.	Modes of inference in which the difference counts.
+r16.2	keep	stadien.	72	st-loop, long stroke, thickened foot, looped d and ending on the line; the word in r17.1 has a different, curled second part.	Heading for the three stages 1)), 2)), 3)).
+r16.8	keep	dasjenige	88	das, then the drawn out dem-/jen-part.	Stage 2: the definite description.
+r17.1	keep	vorstufe.	92	vor-stroke, then the curled outline of Stufe as in the gallery; underlined.	Preliminary stage: substitution for free variables.
+r19.2	keep	$(a) A a \to A b$	98	(a) A a arrow A b; before it A(a) struck.	Axiom of the universal quantifier.
+r20.1	change	-	86	The bracket under this insertion ends in a caret at the right end of r22, not in r21.	In r21 the phrase is complete without it.
+r20.2	change	-	86	As r20.1: moved to after r22.7.	As r20.1.
+r20.3	change	-	86	As r20.1: moved to after r22.7.	As r20.1.
+r22.7+	change	des zugehörigen operators	86	Caret of the bracket under r20 points here.	Bound variables are renamed within the scope of the operator that binds them.
+r22.1	keep	umbenennung	88	um-ben-n-ung outline, underlined together with the next two words.	Renaming of bound variables.
+r23.2	keep	umkehrung:	95	um and the kehrung-tail, as in the gallery.	The rule is the converse of the axiom in r19.
+r25.1	keep	$\mathfrak{A} \to \mathfrak{B}(a)$	98	German A arrow B(a).	Premiss of the generalisation rule.
+r24.1	keep	$\mathfrak{A}$	96	German A written above a struck small letter, joined to it by a line.	The side condition concerns the antecedent.
+r25.7	keep	nicht	95	Long slash; the insertion "als freie variable" enters directly after it.	Variable condition.
+r26.4	keep	$\mathfrak{A} \to (a) \mathfrak{B}(a)$	98	German A arrow (a) B(a).	Conclusion of the rule.
+r27.3	keep	$A b \to (E a) A a$	98	A b arrow (E a) A a.	Axiom of the existential quantifier.
+r28.3	keep	$\mathfrak{B}(a) \to \mathfrak{A}$	98	German B(a) arrow A.	Premiss of the dual rule.

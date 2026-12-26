@@ -1,0 +1,26 @@
+r01.11	keep	die	95	Thin die-loop with long stem.	Object of einfuehren.
+r02.1	keep	$A \varepsilon_a (Aa) \rightleftarrows (Ea) Aa$	98	Latin A, epsilon with a below, bracket, double arrow, (Ea), Aa; no bar.	Defines the existential quantifier by the choice function.
+r03.1	keep	$A \varepsilon_a (\overline{A}a) \rightleftarrows (a) Aa$	98	One bar only, over the A inside the bracket; none on the first A or on the right.	The dual equivalence needs exactly this bar.
+r05.5	keep	es	85	Short horizontal stroke with a hook closed to a blot: the es of the gallery, not ist (no foot to the right).	Subject of the clause es moege ... auftreten.
+r05.5+	change	möge	90	A long shallow bowl stands high after es and was not read at all; it is the outline of moeglich in the gallery without its l.	The clause es nur ein einziges ... had no finite verb.
+r05.10	change	auftreten	80	auf + tr-t, the last upstroke ends in a thickening; ending not written out (gallery auftreten has a small hook there).	After moege the infinitive is required.
+r06.4	keep	der	90	Small loop with thick foot, attached to the end of mit.	mit der Formel.
+r08.1	keep	$\mathfrak{A}\mathfrak{a} \to \mathfrak{A}\varepsilon_a \mathfrak{A}a$	93	The last capital was first Latin A and is overwritten into German A; the argument on the left is the German a.	First kind of initial formula: instance of the choice axiom.
+r08.5	keep	$\mathfrak{c}, \dots, \mathfrak{k}$	85	c-like sign with cross stroke, comma, dots with a blotted sign under them, k with loop.	Finitely many terms occur in the proof figure.
+r09.1	keep	$\varepsilon_a \mathfrak{A}a \neq 0 \to \mathfrak{A}\varepsilon_a \mathfrak{A}a$	97	Struck equality sign and 0 are clear.	Second kind.
+r10.1	keep	$\mathfrak{A}\mathfrak{a} \to \varepsilon_a \mathfrak{A}a \leq \mathfrak{a}$	96	Less-than over a double stroke (the strokes joined by a blot), then German a.	Third kind; r22 uses it as delta(z0,z1)=0.
+r13.3	keep	probeweise	93	Large open C with be-loop as in Problem, followed by the outline of weise with a final e; wird inserted above.	A tentative first replacement, revised in r18.
+r13.5	keep	überall	85	Crossed f-sign of ueber with a thick loop (alle), written above at an insertion stroke.	All occurrences must be replaced at once.
+r13.11	keep	muss	90	Horizontal stroke running into an open oval.	The figure must consist of true formulas unless a first-kind formula fails.
+r11.14	keep	ausführung	80	aus + f with a second long downstroke, on the brace inserted between muss and aus.	nach Ausfuehrung der Reduktion.
+r15.12	keep	$\mathfrak{A}0$	97	German A and zero.	The antecedent is true, the consequent A0 false.
+r17.6	keep	$\mathfrak{z}_0$	96	German z with subscript 0.	The least numeral with the property.
+r17.7	keep	stossen	82	Tall outline with an st-loop at the top and s-loop at the end.	auf ein z0 stossen.
+r18.10	keep	machen	88	m-stroke with the two long ch-strokes, no loop at the start (not auch).	Verb of die Reduktion noch einmal machen.
+r19.1	change	jetzt	88	Tick to the left and a steep V: identical with jetzt in the gallery; damit would begin with the e-like da, which is absent.	Marks the second replacement against the first; mit alone gives no sentence.
+r19.16	keep	dritten	94	Loop at the top, long downstroke, double loop and n: identical with the three gallery cuttings.	Third kind of formula.
+r20.4	change	nach der	85	After the two strokes of nach a thick loop with foot (der) is joined; r15 and r17 have nach without it.	nach der Reduktion.
+r20.9	keep	liefert	95	Same outline as the gallery word.	a yields the numeral z1.
+r20.12	keep	$\mathfrak{A}\mathfrak{z}_1$	93	Subscript 1; a blot above it is a struck superscript.	Only true antecedents matter for the third kind.
+r22.2	keep	$\mathfrak{z}_0''''$	92	Four separate strokes above the line.	z1 is z0 or arises from it by strokes.
+r22.9	keep	$\delta(\mathfrak{z}_0 \mathfrak{z}_1) = 0$	93	No comma between the two z.	delta(a,b)=0 is a<=b (page 116).

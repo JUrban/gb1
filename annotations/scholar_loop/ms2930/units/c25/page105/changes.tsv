@@ -1,0 +1,37 @@
+r01.2	keep	Folgerungen:	85	f-l-g-r with -ungen foot	
+r03.6	keep	„nächstfolgenden“	90	same as p. 104 r16.1	
+r03.7	keep	verschieden.	88	v-sch-d-n; no cutting	holds by induction
+r04.1	change	-	90	only the closing quotation mark of r05.5, already typed there	
+r04.2	change	-	90	placeholder, not on the paper	
+r04.3	change	-	90	placeholder, not on the paper	
+r04.4	change	-	90	placeholder, not on the paper	
+r05.5	keep	„Vorgänger“.	85	vor-stroke, g-ng, r	slip? true only for numbers other than 0; no such restriction in the ink
+r05.10	keep	neben	85	n-b after tritt	Phi is a third primitive relation
+r06.1	keep	Funktionsbegriff.	86	Funktion with -s loop, then the outline of Begriff (p. 102 r19)	heading
+r06.3	keep	$\Phi(a, b, c)$	95	a struck sign before it	
+r07.1	change	Paar.	90	the single large outline of r06.2 (cutting of Paar) with full stop; the same ink, count it once	heading; the pair is introduced next
+r07.2	change	-	90	placeholder, not on the paper	
+r07.3	change	-	90	placeholder, not on the paper	
+r07.4	change	-	90	placeholder, not on the paper	
+r08.4	keep	bilden	90	like bildet/bilden; ending not written, plural by grammar	
+r09.1	keep	$(x)(y)[(Ez) \Phi(x, y, z) \& (u)(v)(\Phi(x, y, u) \& \Phi(x, y, v)$	95	x in the first Phi blotted	pair exists and is unique
+r10.1	keep	$\to u = v)]$	97	read sign by sign on the check sheet; agrees with the typed formula	
+r11.1	change	~~$(x)\, \Phi(x,y,z) \& ($~~	60	struck out; first bracket filled with a blot; breaks off after & and one stroke	false start of r12
+r11.2	change	-	90	placeholder, not on the paper	
+r11.3	change	-	90	placeholder, not on the paper	
+r11.4	change	-	90	placeholder, not on the paper	
+r12.1	keep	$\Phi(a, b, c) \& \Phi(d, e, c) \to a = d \& b = c$	93	slip? e written above a struck b; the last letter is plainly c	needed is b = e; he corrected the hypothesis (first b, then e) and not the conclusion; p. 109 has b = b'
+r13.1	keep	~~$\Phi(a,	92	struck out by one long line	would be superseded by r12
+r14.1	keep	$(Ex)(y)[y \varepsilon x \sim (Eu)(Ev)(u \varepsilon a \& v \varepsilon a \& \Phi(u, v, y))]$	96	read sign by sign on the check sheet; agrees with the typed formula	set of pairs from a
+r15.1	keep	das	94	e as das; before it struck 'was heißt'	
+r15.2	change	heißt:	88	the bow alone; the transcription has 'das heisst' for the same two outlines on p. 102 r21 and p. 103 r02 (abbreviation)	reading of r14 in words; 'das hat:' gives no sentence
+r15.10	keep	Elementen	90	inserted above with von, brace before a	
+r15.13	keep	gebildeten	88	ge- + bild + t	
+r16.7	keep	Funktion,	95	two blotted signs before the comma	
+r16.12	keep	definiert	85	begins like Definition and definierte (hook, f, n), then r; no t-stroke	definition of function
+r17.1	keep	$(Ex)\{(y)[y \varepsilon b \to (Eu)(Ev)(u \varepsilon x \& v \varepsilon x \& \Phi(u, v, y))]$	95	the arrow stands above a struck equivalence sign	-> is right: ~ would make b all pairs
+r18.1	keep	$\& (u)(u \varepsilon x \to (Ev)(Ey) \Phi(u, v, y) \& y \varepsilon b)\}$	92	slip? no bracket after (Ey); after & a blotted beginning	(Ev)(Ey) must govern y e b too
+r19.1	keep	~~[$(x)(y)(u)(v)(w)(x	88	struck; a blotted y before x	
+r20.1	keep	$\& (x)(y)(u)(v)(w)(x \varepsilon b \& y \varepsilon b \& \Phi(u, v, x) \& \Phi(u, w, y)$	96	read sign by sign on the check sheet; agrees with the typed formula	single-valued
+r21.1	keep	$\to x = y)$	96	read sign by sign on the check sheet; agrees with the typed formula	implies v = w by r12
+r24.2	keep	Paar	95	like r07 and r08.9	function of two variables

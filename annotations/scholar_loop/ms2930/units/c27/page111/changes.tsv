@@ -1,0 +1,35 @@
+r00.3	keep	„zusammengehörens“	88	zusammen + gehören + s, all parts like cuttings, in quotation marks	name of the relation between sets and classes
+r00.9	keep	$\Gamma$	97	Γ	fits the step
+r02.2	keep	grundbeziehung	95	Grund- as in Grundzeichen + Beziehung	the relation is definable, hence not primitive
+r03.7	keep	$m$	93	m above a blotted correction	fits the step
+r03.10	change	-	85	plain gap between Γ and Dinges, no hyphen	fits the step
+r03.11	keep	Dinges)	95	Ding + s loop	fits the step
+r03.15	keep	demselben	85	small raised sign after und	einem und demselben
+r03.16	keep	$A$	93	A above a blotted letter	fits the step
+r04.3	keep	-	97	hyphen there	fits the step
+r04.5	change	haben	88	the bare hook; hat and haben cuttings do not differ, and the same hook is read haben in r12	subject is alle Elemente, plural; ending not written
+r04.9	keep	$m$	95	m above a struck letter	fits the step
+r04.15	keep	sodass	93	so + dass, joined; again r14	fits the step
+r05.1	keep	$(x) (x \eta m \sim x \varepsilon a)$	96	(x)(x η m ~ x ε a): long-tailed eta, blot before m, ~, epsilon, one closing bracket	a represents m
+r06.1	keep	(Aussonderungsaxiom.)	97	like the cutting of Aussonderungsaxiom, underlined	fits the step
+r08.1	keep	~~[$(Ex)	88	(Ex) struck by a long line	fits the step
+r09.1	keep	$\Gamma(m) \& (Ex) [A(x) \& (y) (y \eta m \to y \varepsilon x)]$	96	Γ(m) & (Ex)[A(x) & (y)(y η m → y ε x)], every bracket there	m is included in some set
+r10.1	keep	$\to (Ex) [A(x) \& (y) (y \eta m \sim y \varepsilon x)]$	88	→ (Ex [A(x)& (y)(y η m ~ y ε x)]; A(x) & inserted above the line; the closing bracket of (Ex is overwritten by the square one	a set coextensive with m
+r11.10	keep	denjenigen	88	den- + jenigen; like derjenigen with another beginning	fits the step
+r11.12	keep	gebildet,	92	ge + bildet	fits the step
+r12.4	change	-	85	no hyphen between A and Dinge; one blotted letter before A	fits the step
+r12.6	keep	$a$	98	a	fits the step
+r12.9	keep	-	97	hyphen there	fits the step
+r13.13	keep	nachbereich	93	nach + bereich	fits the step
+r14.1	keep	ebenfalls	72	short contraction with long down-stroke; unlike auch, wieder, ebenso; ends like andernfalls	fits the step
+r14.4	change	-	88	no hyphen between A and Ding	fits the step
+r14.6	keep	$b$,	98	b	fits the step
+r14.7	keep	sodass	93	as r04	fits the step
+r14.11	keep	nachbereichs	93	nach + bereichs	fits the step
+r15.3	keep	$b$	98	b	fits the step
+r15.5	keep	der	85	"in" and "der" joined in one outline	fits the step
+r16.1	keep	(Ersetzungsaxiom.)	97	first part like Ersetzung (not aus-), second like Axiom	the replacement axiom
+r18.12	keep	erklärt	85	er + kl + rt; unlike erläutert, erhalten, ersetzt	fits the step
+r20.4	keep	$((x),(0,(y)))$	95	((x),(0,(y))): zero with hook, three closing brackets after y	a correct ordered pair, see S8
+r21.5	keep	definiert	88	same beginning as Definition, short ending	fits the step
+r22.1	keep	$a = b \sim A(a) \& A(b) \& (x) (x \varepsilon a \sim x \varepsilon b)$	95	a=b ~ A(a)&A(b)&(x)(x ε a ~ x ε b); first x after the bracket corrected	extensionality as definition

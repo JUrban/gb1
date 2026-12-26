@@ -1,0 +1,15 @@
+1	r02.11	ink→argument	read the row against the gallery	um-ge-w-nd group; before it the word for proof; the reading stands	keep
+1	r03.4	argument→ink	last sign before the stop: wird, ist or darf	small raised closed e-shape: in the gallery and on p. 105 r13 the sign for darf; wird is an open c	keep
+1	r03.3	argument→ink	with darf a passive or an infinitive without object is needed	b-stroke, n-wave, looped tz: stem benutz-, ending not written	open
+2	r03.2	argument→ink	could the sign be man, which would supply the subject?	ends in a thick descending stroke without foot: mehr, not man	keep
+1	r06.8	argument→ink	recursion needs start and step	step written first, start after it, a transposition line round both	keep
+1	r08.7	argument→ink	one theorem or a list? A dozen formulas follow	fo-l-g-e group; the gallery has the same shape for both endings	change
+1	r08.8	argument→ink	singular or plural	s with looped tz; singular and plural identical in the gallery	change
+1	r10.1	argument→ink	S6: a = b + delta(a,b)	every sign seen; underlined	keep
+1	r12.1	ink→argument	strokes	both arguments on the left with a stroke, none on the right	keep
+1	r13.2	ink→argument	ditto marks	three ditto signs repeat by induction on	keep
+1	r17.1	argument→ink	where is the outer stroke?	after the closing outer bracket: (delta(a,b))'	keep
+1	r19.2	argument→ink	do the three cases exhaust?	1. != 0, 2. != 0, 3. both = 0: yes	keep
+1	r20.3	ink→argument	extent of the bar	bar over the whole, above a struck first version a > b & b > a; replacement below	keep
+2	r23.2	argument→ink	S14 needs both equal 0	first equals sign thickened over a former sign (probably not-equal), second clear	keep
+2	r27.1	ink→argument	sign on the right	double arrow, a <= b	keep

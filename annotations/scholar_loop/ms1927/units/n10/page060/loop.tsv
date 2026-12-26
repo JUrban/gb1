@@ -1,0 +1,14 @@
+1	r04.2	argument→ink	the antecedent is "die Zahlen n": plural "diesen" expected	in- joined to the sign of "dieser" with a clear thick r-hook at the end	keep
+1	r01.6	ink→argument	formula	< 2	keep
+1	r01.11	ink→argument	formula	< 2 with raised k	keep
+1	r03.5	ink→argument	formula; heavy correction before it	struck 2^((2^k)+1), arrow, new 2^((2^{k+1})): consistent with S5, S6	keep
+1	r04.9	ink→argument	formula	(2 with k+1 written over a blot)	keep
+1	r12.1	argument→ink	exponent must be n_i = 2^{k+1}, index nu	k over the product sign, nu=1 below, 1+1/p_nu + -- + 1/p_nu^{(2^{k+1})}, bar under +1	keep
+1	r14.1	argument→ink	upper limit must be 2^{(2^{k+1})}	the limit stands above in a separate row, corrected from 2^k	keep
+1	r17.1	argument→ink	last group must start at 2^{(2^{k+1}-1)}+1	1/(2^{(2^{k+1}-1)}+1) with +1 below on the denominator line	keep
+1	r20.1	argument→ink	bound (1/2) times number of groups	> 1/2 (2^{k+1}) = 2^k	keep
+1	r25.4	argument→ink	grössere, andere or keine der?	long flat start, angular descent, r-hook: the gallery form of "grössere"; "als" follows clearly	keep
+2	r26.12	argument→ink	beengt, gehemmt (S. 57) or behindert (S. 53)?	short be-sign with a foot, then n/ng-hook dipping low and a long t-rise; ge- would be a bare slash	keep
+2	r26.2	ink→argument	struck word before and small words under it	the struck outline is replaced below the line by "zeigt sich"	keep
+2	r22.9	ink→argument	short sign before "im"	short hook of "ganz" as in the gallery	keep
+2	r00.5	ink→argument	word marked doubtful	pr-z outline of "primzahl" with -en stroke, full stop	keep

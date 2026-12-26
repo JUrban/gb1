@@ -1,0 +1,101 @@
+r01.5	doubt	noch	97	one outline of two parts: exactly the four cuttings of noch, joined to the plain stroke of nicht	noch nicht ... fertig, denn es fehlt uns
+r01.6	keep	nicht	97	the stroke at the end of the joined outline, like nicht	
+r02.7	keep	partikulare?	92	the only cutting is this very word; p-r-t-k-l can be followed	particular against universal judgment
+r03.2	keep	Urteil??	96	like Urteil in r02 and at the end of the row	
+r03.2+	doubt	im	96	an outline without a word in the transcription, exactly like the four cuttings of im; unlike als, um, ein	what free variables cannot express is the universal judgment inside the antecedent, (x)A(x) → B
+r03.4	keep	[und?]	97	like und	
+r03.5	keep	das??	97	like das	
+r03.5+	doubt	negierte	87	an outline without a word in the transcription: beginning exactly as in Negation, end exactly as in definierte (-nierte with the flag on t). Not negative (compare -ive in disjunktive)	r10 shows that a bar over A(a) says "for no a", not "not for all a"; so the negated universal judgment is missing
+r04.1	keep	$\mathfrak{A}(a) \to \mathfrak{B}$	97	before it a struck A(a) → and a beginning	
+r05.1	keep	$a$	97	as typed	
+r05.2	keep	kommt	96	like kommt	
+r05.3	keep	in	95	like in	
+r05.4	keep	$\mathfrak{B}$	97	same letter as in N7	
+r05.5	keep	nicht	96	like nicht	
+r05.6	keep	vor,	96	like vor	
+r05.7	keep	entspricht	97	like entspricht	
+r05.8	keep	der	94	like der	
+r05.9	keep	Aussage:	93	like the start of Aussage-; colon	
+r06.1	keep	wenn	97	like wenn	
+r06.2	keep	für	97	like für	
+r06.3	keep	irgend<sup>?</sup>	85	no cutting; vowel-less i-r-g stroke before ein; unlike jedes, jede	A(a) → B means (Ex)A(x) → B
+r06.4	keep	ein	95	like ein	
+r06.6	keep	[$\mathfrak{A}(a)$?],	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r06.7	keep	so	97	no cutting on the sheet; same outline as so in 56.6 and in r08	
+r06.8	keep	ist	96	like ist	
+r06.9	keep	$\mathfrak{B}$.	97	as typed	
+r07.1	keep	$\mathfrak{A}(a) \to \mathfrak{B}(a)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r07.2	keep	entspricht	96	like entspricht; a blotted sign before it	
+r07.4	keep	Aussage,	96	like Aussage	
+r08.3	keep	[ein?]	92	short raised stroke like the first cutting of ein	
+r08.5	keep	$\mathfrak{A}a$,	95	no brackets round a	bracket omitted by him
+r08.7	keep	ist	95	like ist	
+r08.9	keep	auch	96	like auch	
+r08.10	keep	$\mathfrak{B}(a)$.	97	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r09.1	keep	für<sup>?</sup>	94	like für, joined to the next word	
+r09.2	keep	dasselbe<sup>?</sup>	94	like the cutting of dasselbe; inserted between ist and a and underlined	so ist für dasselbe a auch B(a): this is what binds the two places
+r10.1	keep	$\overline{\mathfrak{A}(a)}$	98	bar over the whole formula	
+r10.2	keep	stellt	95	like stellt	
+r10.3	keep	dar:	94	like dar	
+r10.5	keep	kein	96	like kein	
+r10.8	keep	$\mathfrak{A}(a)$.	97	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r11.1	keep	gestattet<sup>?</sup>	88	not a separate word: it goes on from the two signs at the end of the underlined part of r13 (ge- and st-), written upwards for want of room; no cutting	welche keine Einsetzung gestattet; belongs after r13.1, the full stop after it
+r12.2	keep	brauchen	96	like brauchen	
+r12.4	keep	Variable,	95	like Variable	
+r12.5	keep	welche<sup>?</sup>	95	like the four cuttings of welche, unlike der, die	
+r12.6	keep	keine	97	like keine; the underlining begins here	
+r13.1	keep	Einsetzung.	96	like Einsetzung; the full stop stands only after gestattet (r11)	
+r13.2	keep	gebundene<sup>?</sup>	95	like gebundenen	introduces the name: bound variables
+r13.3	keep	Variablen.	95	like Variablen	
+r14.1	change	Erweiterung	92	like the two cuttings of Erweiterung; the bracket at the far left lies beyond the paper edge, on the neighbouring leaf	marginal heading, as on 57.9
+r14.2	keep	des	95	like des	
+r14.3	keep	$(x)\mathfrak{A}(x)$.	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r14.4	change	Einsetzen	58	short wave and closed lower loop, exactly like the cutting of einsetzen; Einsetzung and Ersetzung (four cuttings each) end in an open hook to the left; ersetz- begins with a sharp downstroke which is not here	the rule that follows replaces A(a) by (x)A(x)
+r14.5	keep	Regel	96	like Regel	
+r14.6	keep	$\mathfrak{A}(a)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r14.7	keep	kann,	96	like kann; after it durch, blotted out, because the condition was put in first	
+r14.8	keep	wenn<sup>?</sup>	95	like wenn, unlike dann, denn	condition: only when A(a) stands by itself
+r15.1	keep	Begriffs<sup>?</sup>	96	like Begriffs on 57.10	
+r16.1	keep	Formel<sup>?</sup>	95	like Formel, underlined, full stop	the notion of formula now admits (x)A(x)
+r17.1	keep	$(x)\mathfrak{A}(x)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r17.2	keep	ersetzt	96	like ersetzt	
+r17.3	keep	werden	95	raised hook like werden	
+r17.5	keep	umgekehrt.	97	like umgekehrt	deduktionsgleich, page 72
+r18.1	keep	[Vermeidung?]	85	v-r-m start and -ung end; no cutting	
+r18.2	keep	von	95	like von	
+r18.3	keep	es	94	like es	
+r18.4	keep	für	96	like für	
+r18.5	keep	sich	96	like sich	
+r18.6	keep	steht,	96	like steht	
+r18.7	keep	durch	96	like durch; goes on in r17	
+r19.1	change	Kollisionen!	90	k-l ... s-i-o-n readable, exclamation mark; no cutting	collisions of bound variables, taken up on 59
+r19.1+	change	S. 59.	90	after a sign with two cross bars: S. 59.	page 59 has the example of the double sums under the same sign
+r20.1	keep	$\mathfrak{A}(a) \to \mathfrak{B}(a)$	98	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r21.1	open	da | daraus | darf	55	one loop and a short heavy foot stroke to the right: like the third cutting of da; daraus has two loops, darf no foot stroke	from r20 the formula of r21 is to be derived; all three give sense
+r21.2	keep	ableiten	97	like ableiten	
+r21.3	keep	$(x)\mathfrak{A}(x) \to (x)\mathfrak{B}(x)$	97	the (x) before B is squeezed in, but there	derived in argument S9
+r22.1	keep	Analogie	97	like Analogie	
+r22.2	keep	zur	96	like zur	
+r22.3	keep	Konjunktion:	97	like Konjunktion	
+r22.4	keep	$A \& B \to A$	96	read sign by sign from the enlarged row: letters, brackets, bars as typed	
+r23.1	keep	$(x)A(x) \to A(a)$	98	Latin A, not German; two dots above the arrow stand between r22 and r23	axiom with a formula variable
+r24.1	keep	[$\mathfrak{A}	93	read sign by sign from the enlarged row: letters, brackets, bars as typed	premiss of the schema
+r24.2	keep	\to	93	read sign by sign from the enlarged row: letters, brackets, bars as typed	premiss of the schema
+r24.3	keep	\mathfrak{B}(a)	93	read sign by sign from the enlarged row: letters, brackets, bars as typed	premiss of the schema
+r24.4	keep	\qquad	93	read sign by sign from the enlarged row: letters, brackets, bars as typed	premiss of the schema
+r24.5	keep	\mathfrak{U}	93	V written over a blot; no bracket round V → B(a) visible	slip? brackets omitted: U → (V → B(a)), cf. r27
+r24.6	keep	\to	93	V written over a blot; no bracket round V → B(a) visible	slip? brackets omitted: U → (V → B(a)), cf. r27
+r24.7	keep	\mathfrak{V}	93	V written over a blot; no bracket round V → B(a) visible	slip? brackets omitted: U → (V → B(a)), cf. r27
+r24.8	keep	\to	93	V written over a blot; no bracket round V → B(a) visible	slip? brackets omitted: U → (V → B(a)), cf. r27
+r24.9	keep	\mathfrak{B}(a)$?]	93	V written over a blot; no bracket round V → B(a) visible	slip? brackets omitted: U → (V → B(a)), cf. r27
+r25.1	keep	[$\mathfrak{A}	95	read sign by sign from the enlarged row: letters, brackets, bars as typed	conclusion of the schema
+r25.2	keep	\to	95	read sign by sign from the enlarged row: letters, brackets, bars as typed	conclusion of the schema
+r25.3	keep	(x)\mathfrak{B}(x)	95	read sign by sign from the enlarged row: letters, brackets, bars as typed	conclusion of the schema
+r25.4	keep	\qquad	95	read sign by sign from the enlarged row: letters, brackets, bars as typed	conclusion of the schema
+r25.5	keep	\mathfrak{U}	95	read sign by sign from the enlarged row: letters, brackets, bars as typed	importation
+r25.6	keep	\&	95	read sign by sign from the enlarged row: letters, brackets, bars as typed	importation
+r25.7	keep	\mathfrak{V}	95	read sign by sign from the enlarged row: letters, brackets, bars as typed	importation
+r25.8	keep	\to	95	read sign by sign from the enlarged row: letters, brackets, bars as typed	importation
+r25.9	keep	\mathfrak{B}(a)$?]	95	read sign by sign from the enlarged row: letters, brackets, bars as typed	importation
+r26.1	keep	$\mathfrak{U} \& \mathfrak{V} \to (x)\mathfrak{B}(x)$	96	x corrected, but clear	schema applied
+r27.1	keep	$\mathfrak{U} \to (\mathfrak{V} \to (x)\mathfrak{B}(x))$	96	read sign by sign from the enlarged row: letters, brackets, bars as typed	exportation

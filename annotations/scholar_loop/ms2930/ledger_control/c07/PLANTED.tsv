@@ -1,0 +1,4 @@
+# formulas that were changed in this reader's page text on purpose, as a control (page, token, kind, original, planted)
+p028	r04.6	letter	$A \seq (B \seq A)$	$B \seq (B \seq A)$
+p028	r08.1	letter	$\overline{A} \to (A \to B)$	$\overline{B} \to (A \to B)$
+p028	r10.1	letter	$(\overline{A} \to C) \to [(B \to C) \to ((A \to B) \to C)]$	$(\overline{A} \to C) \to [(B \to B) \to ((A \to B) \to C)]$

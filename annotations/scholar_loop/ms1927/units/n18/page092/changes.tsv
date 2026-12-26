@@ -1,0 +1,33 @@
+r04.1	keep	$\mathfrak{A} \to \mathfrak{B} \mathfrak{z}_1 \& \dots \& \mathfrak{B} \mathfrak{z}_k$	94	Both z are written over earlier letters; indices 1 and k clear.	Finite conjunction replacing the all-statement.
+r04.4	change	$\mathfrak{b}_1 \dots \mathfrak{b}_k$	93	b with index 1, three dots, German b with index k; same letters as page 91 r24.	The functionals b1..bk are those reduced to numerals z1..zk.
+r05.2	keep	$\mathfrak{z}_1 \dots \mathfrak{z}_k$	96	Clear.	Numerals.
+r07.1	keep	$\mathfrak{A} \to \mathfrak{B} \mathfrak{z}_1, \dots, \mathfrak{A} \to \mathfrak{B} \mathfrak{z}_k$	95	Clear.	The k separate formulas.
+r09.1	keep	$(A \to B) \to ((A \to C) \to (A \to B \& C))$	96	Second A retouched; brackets balance.	Tautology that collects the k formulas by k-1 uses.
+r11.2	keep	$\mathfrak{A} \to \mathfrak{B} \mathfrak{z}_1 \& \dots \& \mathfrak{B} \mathfrak{z}_k$	94	Clear.	Result.
+r12.3	keep	$\mathfrak{A} \& \mathfrak{B} \& \mathfrak{C}$	93	Third letter is the angular German C of the notation sheet.	Bracket convention.
+r12.5	keep	$(\mathfrak{A} \& \mathfrak{B}) \& \mathfrak{C}$	93	Clear.	Bracket convention.
+r13.1	keep	wir	72	slip? Only the c-sign; no verb (haben) stands before or after it.	Sentence lacks haben: "we now have to go back from the formulas"; the verb seems forgotten.
+r13.7	keep	$\mathfrak{A} \to \mathfrak{B} \mathfrak{z}_1, \dots, \mathfrak{A} \to \mathfrak{B} \mathfrak{z}_n$	82	slip? The last index is an n-shaped double hump, not the k of r07 and r11.	The number of numerals is k everywhere else.
+r13.8	keep	zurück	88	Same as gallery form.	Going backwards in the tree.
+r13.9	change	zugehen	75	Before the two humps of gehen (compare r16, r14) stands a tall loop with a crossing left stroke, the infixed zu as in anzuwenden r20; bare gehen has no tall stroke.	zurückzugehen: an infinitive with zu.
+r15.1	keep	$\mathfrak{B} a \to \mathfrak{A}$	95	Clear.	Dual rule.
+r15.3	keep	$(Ea) \mathfrak{B} a \to \mathfrak{A}$	94	Second a faint.	Dual rule.
+r16.15	keep	jedem	80	jede-form; ending not written.	bei jedem Schritt.
+r17.5	keep	unreduzierte	90	un + reduz + t, underlined with its noun.	Same term as page 90.
+r19.1	open	¤ | bis hier | halt	10	In the left margin before a double vertical rule: a looped tall stroke, two humps, slanted strokes, an exclamation mark; under it five short lines. It is not the start of the sentence.	A marginal instruction about the ruled passage, not part of the argument.
+r19.12	keep	jetzige	72	jetzt-sign with raised hook at its end; a cancelled mark below.	The present procedure against the earlier one.
+r19.16	keep	früheren	92	f with crossed rü, then h-sign and n.	Earlier procedure for induction (page 89/90).
+r20.7	keep	rückgang	78	Begins with the crossed x used for rü in früheren, not with the barred sign of über in übergang r03.	Movement from the end formula upwards.
+r20.8	open	überlegen | übersehen | übergehen	35	Barred über-sign, a small rising stroke with a filled loop, then a large 2-shaped end; neither gallery übersehen nor überlegung fits fully.	An adverb or infinitive between Rückgang and bis zu; the argument does not need the word.
+r21.5	keep	ein	85	durch and ein are written in one outline with a flat final stroke.	durch ein Induktionsschema.
+r22.7	keep	behandelbares	85	behand-l-bar with final loop.	An end piece that can be treated.
+r23.1	change	hierzu	85	One outline: small h-hook running into the long descending zu; identical with gallery hierzu; in diesem would need two outlines.	Opens the description: for this purpose we first remove the free variables.
+r23.2	change	-	85	There is no second outline here, only two blotted-out words.	Belongs to r23.1.
+r23.6	keep	zeichen	80	slip? und is followed directly by zeichen; the flat sein-stroke of r21 is not there.	Must mean seinszeichen, since the disjunctions correspond to them.
+r23.9	keep	$\&$	95	Clear.	For all.
+r23.12	keep	$\vee$	95	Clear.	For existence.
+r23.15	keep	können	85	und, a blot, raised wave: können.	Main verb.
+r23.16	keep	hierauf	88	hier with descending auf.	Afterwards the reduction.
+r24.0+	change	schaffen	72	At the start of the inserted line stands a thickened outline of the same build as schaffen in wegschaffen (page 91 r19); not read so far.	weg in r24.5 needs its verb.
+r24.1+	change	erst	78	Between wir and the article a small crossed loop, the gallery form of erst; not read so far.	First remove variables, then replace quantifiers, then reduce.
+r24.14	keep	sodann	90	Clear.	Order of steps.

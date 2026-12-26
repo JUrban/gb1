@@ -1,0 +1,11 @@
+1	r04.1	argument→ink	Both equalities are needed, for a prime and for a	Primes as read	keep
+1	r06.1	ink→argument	Brackets do not balance after the second b	One bracket fewer than required; short writing b g(a), a	keep
+1	r07.1	argument→ink	Must be n prime on the right	Prime present	keep
+1	r07.0+	ink→argument	Struck beginnings in r07 and r09	beiderseits kann (a) vorgesetzt werden, and wir erhalten somit: struck, written again in r10 after the case a=n was added	keep
+1	r12.1	argument→ink	f free on the right after being bound: should it read (Ef)A f,n prime?	Ink plainly has g with index f, n	keep
+2	r12.1	argument→ink	Is there a sign that the row was cancelled or corrected?	Blot before the bracket, underline, no correction; r14-r16 give the correct order	keep
+1	r14.1	argument→ink	Latin or German g?	Latin in r14.1 and r14.6, German in r14.8	keep
+1	r18.7	argument→ink	Which term is put for n: a prime, or a new variable b?	a with prime, repeated in a<a prime	keep
+2	r18.7	argument→ink	The substitution captures the bound a; could b prime or n stand there?	No; the words stets erfuellt confirm a<a prime	keep
+1	r20.6	argument→ink	gewuenschte or gesuchte	w-curve with cross stroke and sch-loop	keep
+1	r21.3	ink→argument	New letter B not introduced before	It abbreviates the matrix of r21.1	keep

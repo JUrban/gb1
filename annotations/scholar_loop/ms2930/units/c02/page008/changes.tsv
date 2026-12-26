@@ -1,0 +1,23 @@
+r02.5	keep	2	85	2 written over the end of the word "falsch"	field 2 = A falsch, B wahr, agrees with r05
+r05.1	keep	$\overline{A}\,\&\,B$	97	bar over A only	field 2
+r06.1	keep	$A\,\&\,\overline{B}$	96	bar over A cancelled, bar over B	field 3
+r10.7	keep	diese	75	joined to "von"; no n visible: ending not written	grammar: "von diesen Wahrheitsfunktionen"
+r11.2	doubt	die	85	"in" joined to the small sign of "die" (cf. "über die" p. 5 r10); the tall looped stroke of "diese" (r10.7) is missing	"werden in die Disjunktion als Glieder aufgenommen": the disjunction being formed
+r12.1	change	~~Ebenso~~	75	under the cancelling strokes the zigzag, small loop and arch of the four cuttings of "ebenso"	false start of r13 "Ganz ebenso"
+r12.2	change	-	95	placeholder, no ink of its own	contained in r12.1
+r12.3	change	-	95	placeholder, no ink of its own	contained in r12.1
+r12.4	change	-	95	placeholder, no ink of its own	contained in r12.1
+r13.9	keep	darstellende	75	"dar-st-" with a raised ending in -e; no "zu"; "dargestellte" has a quite different outline	slip? the function to be represented (darzustellende) is meant
+r17.1	keep	$\overline{A}\,\&\,B\,\&\,C, \ A\,\&\,\overline{B}\,\&\,C, A\,\&\,B\,\&\,\overline{C}$	97	bars checked one by one	one bar each
+r18.1	keep	$A\,\&\,\overline{B}\,\&\,\overline{C}, \ \overline{A}\,\&\,B\,\&\,\overline{C}, \ \overline{A}\,\&\,\overline{B}\,\&\,C, \ \overline{A}\,\&\,\overline{B}\,\&\,\overline{C}$	97	bars checked one by one; first A has a cancelled bar	with r16, r17 the eight combinations
+r19.1	doubt	8	96	the digit 8, as in p. 6 r08	eight conjunctions for three variables; "first field" has no meaning here
+r19.2	doubt	Felder.	88	"Feld" with a heavier, hooked end than the four cuttings of "Feld" in r04-r07	plural after 8
+r19.10	keep	aus	92	joined to "diesen", as in the cuttings	-
+r19.12	keep	speziellen	65	looped stroke like the other cutting of "speziellen"	the eight given ones; sense secured either way
+r20.4	doubt	Disjunktive	78	same foot as the cuttings of "disjunktive"; ending not written	heading in the nominative
+r22.1	keep	ist	92	raised sign; under the brace the earlier version "ist" with ditto marks still stands	-
+r23.1	keep	$\overline{A\,\&\,B\,\&\,C}$	97	one bar over the whole	De Morgan
+r23.2	keep	$\overline{A\,\&\,B} \lor \overline{C}$	97	bar over A&B, separate bar over C	first step of De Morgan
+r23.3	keep	$\overline{A} \lor \overline{B} \lor \overline{C}$	97	three single bars	second step
+r24.7	keep	$\overline{A\lor B} \,\&\, \overline{C}$	97	bar over A v B, separate bar over C	dual
+r25.4	doubt	distributiven	97	adds to the record: same outline as p. 6 r19.2, right after the two distributive laws were written down	the two distributive laws of p. 6; one follows from the other by De Morgan

@@ -1,0 +1,14 @@
+r05.2+	keep	-	80	A small raised sign, gone over thickly, stands after "falsch": a deleted small word.	With the verb at the end of r05 no word is needed here; wäre (15) or ist would also fit if it was not deleted.
+r05.4	keep	$\overline{A}(R)$	98	Bar over A, clearly apart from the bracket.	The second half of S2 is the negation of the first.
+r06.1	keep	schematisch	88	sch, wave, l-loop of -tisch as in problematisch p. 72.	Announces the formula.
+r06.2	open	tat | hätten | deuten	30	Two parallel long strokes with thick feet, not joined by a hook as in the Tat of r07.	A verb is wanted before "wir:"; the word read makes no sentence, and none of the candidates is confirmed.
+r07.1	keep	$(Ind)(R)\overline{A}(R)$	97	Every sign as typed.	States that no domain and relation satisfy A.
+r07.2	change	-	93	No second closing bracket on the paper, only a point before the next sentence.	The formula is complete; a further bracket would be unbalanced.
+r09.1	keep	$(E\,Ind)(E\,R)A(R)$	97	E with long top stroke within both brackets, A without bar.	Classical negation of the formula in r07.
+r11.2	keep	erfüllbar	90	Thick final hook of -bar as in the gallery.	Satisfiability is what r14 names.
+r12.10	keep	dual	90	Outline as in the gallery.	The two versions are exchanged by negation.
+r14.1	keep	allgemeingültigkeit	97	Underlined; same outline as the gallery.	Validity of the negation is dual to satisfiability.
+r15.6	keep	vollkommen	85	voll- with the arch of kommen; the thick dash after it is a deletion.	The step is the same quantifier duality.
+r16.1	keep	$\overline{(x)}P(x)$	97	Bar over the quantifier only.	Premiss of the transition of pp. 63-64.
+r16.3	keep	$(Ex)\overline{P}(x)$	97	Bar over P only.	Conclusion of the same transition.
+r16.11	keep	anerkannten	78	Final long t-stroke; ending not written.	Refers back to pp. 63-65; present tense (anerkennen) is less likely with this stroke.

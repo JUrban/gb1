@@ -1,0 +1,1 @@
+claims listed 57; PASS 37; FAIL 14; not checkable 6; repairs shown in the ink 11 tokens (12 FAIL lines; the other 2 FAILs concern page 22, not in the folder)

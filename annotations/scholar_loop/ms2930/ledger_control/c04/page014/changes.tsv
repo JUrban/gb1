@@ -1,0 +1,3 @@
+r14.2	change	$(A \to B) \to (\overline{B} \to \overline{A})$	98	no bar over the first A, its top is clear; the bars over the later B and A are plain	L26
+r16.2	change	$(A \to D) \& (B \to D) \& (C \to D) \to (A \vee B \vee C \to D)$	98	third member ends in the same looped D as the first two, not in C	L28
+r17.5	change	äquivalenz	93	underlined outline; opening zigzag, long down-stroke and final loop as in the four cuttings of this word, unlike umkehrung	L29

@@ -1,0 +1,6 @@
+r02.5	change	$(x)(A(x) \lor \overline{A(x)})$	97	small (x), tall opening bracket, A with an overwritten argument x, v, A(x) under a long bar, tall closing bracket	L51
+r03.6	doubt	$(X)(x)(X(x) \lor \overline{X(x)})$	98	tall closing bracket after the barred member, clear of its small bracket; the X written over an earlier A both times	L62
+r04.5	change	$(EX)(y)X(y)$	97	after a struck-out first attempt: (EX) large, small (y) with descender, X with small (y)	L53
+r09.7	change	$A(c) \lor \overline{A(c)}$	98	A(c), v, A(c) under a short bar, comma; no outer brackets	L55
+r10.1	doubt	$(y)(A(y) \lor \overline{A(y)})$	98	tall closing bracket after the barred A(y), then a full stop	L63
+r16.4	change	$\frA(A,B,a)$	97	the round capital he uses for the German A, bracket, A, comma, B, comma at the fold, small a, closing bracket	L58

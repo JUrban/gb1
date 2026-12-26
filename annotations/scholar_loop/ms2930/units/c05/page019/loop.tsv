@@ -1,0 +1,11 @@
+1	r12.3, r13.3	argument→ink	"ergibt 𝔊 die Einsetzung" is ungrammatical; what does the insertion say?	insertion over a brace between "ergibt" and "die": sich, aus, German G, durch; no 𝔊 on the line itself	change
+1	r08.4, r08.5	argument→ink	which letters does r09 need? 𝔉 for D, C for 𝔙	D clear; C written above a struck-out C→(D→C)	change
+1	r05.3-6	ink→argument	four variables	a struck-out A, then C, D, 𝔘, 𝔙	change
+2	r08	ink→argument	the struck-out piece after 𝔙	", 𝔉 für 𝔘": abandoned plan, moved to r13	change
+2	r18	ink→argument	struck-out words at the start	hieraus kann abgeleitet werden, all four like their cuttings	change
+2	r03.3	ink→argument	diejenige	joined to "auf"; like "dasjenige", "derjenigen" in the second part	keep
+2	r02.11, r04.2	ink→argument	gestattet	prefix stroke for "ge" as in "genügt", "gestaltung"; twice here and on page 20	keep
+2	r16.14	ink→argument	d.h.	two small signs, d and h; unlike "also", "dann", "heisst"	keep
+2	r20.3	ink→argument	werde, wird, werden	like "wird" but with a final stroke	keep
+2	r05	argument→ink	𝔘 not in 𝔉, but 𝔉 of page 17 contains 𝔘	the letter is the same on both pages	keep
+3	all rows	argument→ink	derivation checked mechanically with a fresh letter in 𝔉	agrees; with the same letter it fails	keep

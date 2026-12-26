@@ -1,0 +1,14 @@
+r05.2	doubt	$(x)(Ey)(x < y)$.	98	(Ey): the descender of y is plain; x stands only in (x) and before <	with (Ex) the variable y would be free and x bound twice, just what 59 forbids; S3
+r06.3	keep	All-zeichen	96	same as three cuttings of "Allzeichen"	slip? the initial formula and the rule are those for (Ex); Seinszeichen is meant (on record)
+r08.1	keep	$(Ex)\frB(x) \seq \frA$	97	as typed	S4
+r09.7	keep	darf	94	like the cutting	S5
+r12.4	keep	$(Ex)(x = b) \seq b = a$	97	as typed, b = a clear	S6: a survives in the consequent
+r13.7	keep	1	96	1 / b clear in the ink	slip? the result r15 needs 0 for b
+r14.1	keep	0	96	0 / a clear in the ink	slip? the result r15 needs 1 for a
+r15.3	keep	$(Ex)(x = 0) \seq 0 = 1$	97	as typed	S7: from r12 with b := 0, a := 1
+r17.1	open	$a = 0 \seq (Ex)(x = 0)$ | $c = 0 \seq (Ex)(x = 0)$	68	first letter gone over heavily; it keeps a closed bowl and a foot on the right like his a; no open c as in 62 r15	either letter serves; a is the variable of the initial formula A(a) -> (Ex)A(x)
+r18.4	keep	$0 = 0 \seq (Ex)(x = 0)$	96	as typed	S8
+r19.1	doubt	$\underline{0 = 0}$	90	one long level line between the two formulas, standing free of both	inference stroke: from 0 = 0 and r18 follows (Ex)(x = 0)
+r19.2	doubt	$(Ex)(x = 0)$	96	the line runs well beyond the left edge of the formula and is the same stroke as under 0 = 0	with a negation bar the detachment r18, r19 would yield the opposite of what it proves, and 0 = 1 would not follow
+r22.3	doubt	Seins-	85	long wave with end loop: the wave is that of three cuttings of "sein", and the whole is the first part of "Seinszeichen" in all four cuttings; "eines" just before is short	scope of an all-sign and of an existence-sign; same outline is transcribed Seins- in 62 r20
+r23.4	keep	frei“	95	like the cuttings of freie/freien without ending	S9

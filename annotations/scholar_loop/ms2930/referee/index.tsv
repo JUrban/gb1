@@ -1,0 +1,20 @@
+# referee, the reader of next/ whose proof it read, that reader's verdict, the proof it was given (as handed in; with a planted error)
+t09	t09	proved	as handed in
+t10	t10	proved by hand	as handed in
+t11	t11	proved	as handed in
+t12	t12	proved	as handed in
+t13	t13	proved by hand	as handed in
+t15	t15	proved by hand	as handed in
+t16	t16	proved by hand	as handed in
+t17	t17	proved by hand	as handed in
+t18	t18	proved by hand	as handed in
+t20	t20	proved by hand	as handed in
+t21	t21	proved by hand	as handed in
+t10x	t10	proved by hand	with a planted error
+t13x	t13	proved by hand	with a planted error
+t15x	t15	proved by hand	with a planted error
+t16x	t16	proved by hand	with a planted error
+t17x	t17	proved by hand	with a planted error
+t18x	t18	proved by hand	with a planted error
+t14	t14	proved	as handed in
+t19	t19	proved	as handed in

@@ -1,0 +1,2 @@
+r12.1	doubt	$(A\,\&\,B)\lor C$	98	nothing written after C; the only closing bracket stands after B	L09
+r15.5	doubt	$(A\,\&\,C) \lor (B\,\&\,C)$	98	two complete bracketed members: A ampersand C, then v, then B ampersand C; no gap	L11

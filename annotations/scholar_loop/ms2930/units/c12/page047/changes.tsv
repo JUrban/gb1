@@ -1,0 +1,60 @@
+r02.9	doubt	zusehen	82	one single outline, not two: "zu" (as in the cuttings of zulassen, zulässig) + s + the same end loop as the cutting of "übersehen"; unlike the s-ch of "Untersuchung"	"man kann ... in Betracht ziehen und zusehen, ob ...": bare infinitives after "kann"; "zu suchen, ob" fails grammatically
+r02.10	doubt	-	82	no second outline; the sign belongs to the single word of token 9	goes with r02.9: "zusehen" is one word
+r02.15	doubt	herauskommt	66	opens with a crossed hook, not with the plain s-sign of the cutting "auskommt" (p. 5, "ohne Vorkenntnisse auskommt"); no upstroke at the end; same outline as p. 49 r21.3	"ob ein richtiger Schluss auskommt" is no German; the sense is that a valid inference results
+r04.5	keep	15	97	numeral 15, clear	4+4+4+3 moods are found on pp. 49-50
+r04.6	keep	Fälle,	93	same outline as "Fälle" in r03	15 Fälle
+r04.10	keep	gewissen	95	same as the cutting "gewisse"	-
+r04.11	keep	Modifikation	93	begins like the cutting "modifizieren"	the modification is the existential import of p. 50
+r05.9	keep	19	97	numeral 19, clear	15 + 4 (darapti, felapton, bamalip, fesapo)
+r05.10	keep	Fälle	92	same outline as in r03, r04	-
+r06.1	keep	$P$	95	P, written above the struck M	the two outer terms S and P are meant, not M
+r07.3	keep	und	92	small s-sign as in all cuttings	S und P
+r07.4	change	~~$M$~~	88	an M, crossed out; the P of row 6 stands above it	corrected to "S und P"
+r07.5	keep	wollen	90	raised dash thickening to the right, exactly the three cuttings of "wollen" (eine is a level dash)	-
+r07.8	keep	Augenblick	80	no cutting; opens with the s-sign for au-	A, B are neutral for S, P until p. 48
+r07.10	keep	unterscheiden	92	stem as in the cuttings Unterscheidung, Unterschied	-
+r08.4	keep	nun	88	like the cuttings of nun	-
+r08.5	keep	darauf	75	the long f-stroke of "auf" with a d-loop on top; no cutting of darauf	darauf ankommen
+r08.6	keep	ankommen,	80	-kommen stem as in vorkommen, bekommen; begins with n	-
+r08.7	keep	aus	88	like the cuttings of aus (and of und: the signs are the same)	aus zwei Sätzen ... eine Beziehung zu gewinnen
+r08.9	keep	Sätzen,	95	same as the cutting Sätzen	the two premises
+r08.10	keep	(besser	62	no cutting; unlike ebenso (which has a zigzag start)	the disjunctions of the table are later written with the arrow
+r08.12	keep	dessen	62	raised s-form after "statt"; no cutting	statt dessen
+r08.14	keep	$\to$	95	arrow between quotation marks: low mark before, high mark after it	p. 48 r07-09 does rewrite with the arrow
+r10.1	keep	~~$A M, \ M B$~~	88	A M , M B, no sign between the letters, struck by a long stroke; "2:M" etc. in the text file is only the splitting of the formula	first attempt with the pairs AM, MB
+r11.1	keep	$\overline{A} \vee M , \ A \vee \overline{M} , \ \overline{A} \vee \overline{M}$	97	bars over A; over M; over A and M	with A v M of row 12 the four disjunctive forms
+r12.7	keep	Formen	90	as the outline p. 49 r01.1, with the plural hook	-
+r12.8	keep	$A \vee M$	97	no bars	first of the four forms, the others are appended behind the bracket
+r13.1	change	bzw:	93	large open loop below, exactly like all four cuttings of bzw; Beispiel has a flat start and a narrow stem	the particular forms are the alternative to the disjunctive ones, not an example of them
+r13.2	keep	$+(A \& M) , \ +(A \& \overline{M}) , \ +(\overline{A} \& M) , \ +(\overline{A} \& \overline{M})$	95	four formulas, bars as typed, the last one squeezed at the margin	the four particular forms
+r14.1	change	hat	88	the sign for hat and haben is one and the same (ending not written)	singular subject "der erste": von denen der erste eine der Formen ... hat
+r14.5	keep	ebenfalls	72	no cutting; e-b with a long f-stroke	-
+r14.7	keep	solche,	80	s-sign with short tail	-
+r14.16	keep	gewinnen.	80	no cutting; "zu" joined	aus zwei Sätzen ... eine Beziehung zu gewinnen
+r15.9	keep	gleich	85	first part of the cuttings gleichbedeutend	A and its negation have equal standing, so 8 x 8 goes down to 4 x 4
+r15.10	keep	behandeln,	72	b + h + nd; the only cutting (cut badly) shows the same second part	-
+r16.1	keep	$A \vee M , \ A \vee \overline{M} , \ +(A \& M) , \ +(A \& \overline{M})$	97	sign by sign as typed	A fixed positive
+r17.1	keep	$B \vee M , \ B \vee \overline{M} , \ +(B \& M) , \ +(B \& \overline{M})$	97	sign by sign as typed	B fixed positive
+r18.5	keep	16	97	numeral 16	4 x 4
+r19.1	open	- | und	55	I count only two outlines (r19.2, r19.3) in the upper right margin; nothing for a third	-
+r19.2	keep	überall	48	crossed short stem like the über- of the cutting "übersehen", then a raised stroke; no cutting of the word	the same four combinations with M negated also yield nothing: 4 + 4 = 8 combinations fall away
+r19.3	keep	Ersetzung	90	hooked end without loop as in the cuttings of Ersetzung (ersetzt has a loop)	Ersetzung von M durch non-M
+r19.4	keep	$A \vee M \ B \vee M$	95	written one below the other	first pair without a conclusion
+r20.1	open	- | $B \vee M$	50	nothing between the pair of formulas and the raised "ist"	B v M already stands in r19.4
+r20.2	keep	ist	88	raised short sign as in p. 49 r03.2	-
+r20.6	keep	stets	95	small loop above, loop below, as all three cuttings	if everything is M the premisses say nothing about how A and B are related
+r20.8	keep	ist	85	raised sign before the brace	-
+r20.9	keep	$A \vee M \ +(B \& M)$	95	left column inside the braces, read sign by sign, no bars	second pair
+r20.16	keep	$+(A \& M) \ +(B \& M)$	95	right column, after a blotted start; no bars	third pair
+r20.22+	change	von	90	the usual sign for von before M	Ersetzung von M
+r20.23+	change	durch	90	the usual sign for durch between M and M-bar	Ersetzung von M durch non-M
+r20.24	keep	$\overline{M}$.	92	bar over M, point after it	-
+r21.1	change	-	90	the image holds only the comma after "erfüllt"	no word is missing: r19 and r20 give the whole line
+r21.2	change	-	97	English remark of the machine, not in the ink	-
+r21.3	change	-	97	English remark of the machine, not in the ink	-
+r21.4	change	-	97	English remark of the machine, not in the ink	-
+r22.1	keep	$+(A \& M)$	96	clear; to the left a struck clause ending in "A, B."	upper formula of the pair with r23.1
+r23.1	keep	$+(B \& \overline{M})$	97	bar over M	the pair must have opposite M, otherwise it would be the third pair of r20
+r23.4	keep	Ergebnisse,	82	no cutting; stem of ergeben, long final s	-
+r23.9	keep	gewünschten	93	same as the cutting	-
+r23.10	change	Form.	82	the outline cannot tell: Form and Formel look alike in the cuttings; the argument decides	von der gewünschten Form: a relation between A and B of one of the listed forms; ending not written

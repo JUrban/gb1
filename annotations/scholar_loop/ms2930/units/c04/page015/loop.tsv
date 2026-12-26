@@ -1,0 +1,8 @@
+1	r01.2	argument→ink	which function has the normal form r02-r03?	phi(A,B,C), first letter overwritten	doubt
+1	r02-r06	argument→ink	are alpha, beta, zeta at the right places?	bars and argument values agree	keep
+1	r06.13	argument→ink	"mit den Koeffizienten f stehen": f is one value	the joined hook is "dem"	change
+1	r13.5	argument→ink	"Hilfsregel" for what p. 17 calls "unsere Regeln"? Candidates Hilfsregel, Hierzu Regel, Drei Regeln, Schlussregel	cutting of "hierzu" + "Regel"	doubt
+2	r11.1, r11.2	ink→argument	no s-point at the end of "Entsprechend"	like "entsprechend"; so "dual" is no noun	doubt
+2	r13.2, r13.4	ink→argument	Ausführung without an f? Schlusses or Schliessens?	Ausführung not comparable; Schlusses like Kettenschlusses	keep
+2	r03, r06.6	argument→ink	eight clauses need alpha to theta, the last is called zeta	zeta both times	keep (loose naming, no error)
+3	r08-r10	argument→ink	how does this belong to the coefficients?	psi1, psi2 play the part of coefficients for one variable; formulas as typed	keep

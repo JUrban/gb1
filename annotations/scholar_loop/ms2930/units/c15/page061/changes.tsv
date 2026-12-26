@@ -1,0 +1,43 @@
+r03.1	keep	$(x)(\mathfrak{A}(x) \to \mathfrak{B}(x))$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r04.1	keep	$(x)(\mathfrak{B}(x) \to \mathfrak{C}(x))$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r05.1	change	Daraus	66	e-loop, shoulder, then a short drop ending in a blob: the drop is that of "hieraus" (60.12); one cutting of "da" (2.11) is also similar, the cutting of "daraus" (13.11) is more compressed	S2: derivation from the two premises; "da leiten wir ab" has no function here
+r05.2	keep	leiten	93	like "ableiten" without the dot	S2
+r05.3	keep	wir	94	same as its cuttings	fits the sentence
+r05.4	keep	ab	90	same sign closes r12; no cutting	S2
+r05.5	keep	$\mathfrak{A}(a) \to \mathfrak{B}(a)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r06.1	keep	$\mathfrak{B}(a) \to \mathfrak{C}(a)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r07.1	change	daraus	66	same outline as r05.1	S3
+r07.2	keep	durch	88	like the cuttings of "durch"; its foot carries a further small wave	S3
+r07.3	keep	den	70	no outline of its own: the wave at the foot of "durch", shaped like "den"	S3
+r07.4	keep	Kettenschluss	96	same as two cuttings	S3
+r08.1	keep	$\mathfrak{A}(a) \to \mathfrak{C}(a)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r09.1	keep	und	94	same as its cuttings	fits the sentence
+r09.2	keep	weiter	92	same as the cuttings of "weitere"/"weiteren" without ending	S4
+r09.3	keep	$(x)(\mathfrak{A}(x) \to \mathfrak{C}(x))$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r10.1	keep	$(x)(\mathfrak{A}(x) \to \mathfrak{B}(x))$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r11.1	keep	$(Ex)(\mathfrak{A}(x) \& \mathfrak{C}(x))$	88	last letter corrected (B gone over into C); before the formula a cancelled sign	C is needed: S6 multiplies the first premise by C
+r12.1	keep	wir	94	same as its cuttings	fits the sentence
+r12.2	keep	leiten	93	like r05.2	S6
+r12.3	keep	aus	94	same as its cuttings	fits the sentence
+r12.4	keep	der	94	same as its cuttings	fits the sentence
+r12.5	keep	ersten	94	same as its cuttings	fits the sentence
+r12.6	keep	Formel	94	same as its cuttings	fits the sentence
+r12.7	keep	ab	85	no usable cutting; outline count fits	fits the sentence
+r13.1	keep	$\mathfrak{A}(a) \to \mathfrak{B}(a)$,	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r13.2	keep	$\mathfrak{A}(a) \& \mathfrak{C}(a) \to \mathfrak{B}(a) \& \mathfrak{C}(a)$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r14.1	keep	$\mathfrak{B}(a) \& \mathfrak{C}(a) \to (Ex)(\mathfrak{B}(x) \& \mathfrak{C}(x))$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r15.1	keep	der	94	same as its cuttings	fits the sentence
+r15.2	keep	Kettenschluss	94	same as its cuttings	fits the sentence
+r15.3	keep	liefert:	96	same as the cutting, colon follows	S8
+r15.4	keep	$\mathfrak{A}(a) \& \mathfrak{C}(a) \to (Ex)(\mathfrak{B}(x) \& \mathfrak{C}(x))$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r16.1	keep	$(Ex)(\mathfrak{A}(x) \& \mathfrak{C}(x)) \to (Ex)(\mathfrak{B}(x) \& \mathfrak{C} x))$	70	in the last C the opening bracket before x is missing or run into the hook of the letter; two closing brackets	slip? C(x) meant
+r17.1	keep	und	94	same as its cuttings	fits the sentence
+r17.2	keep	erhalten	94	same as its cuttings	fits the sentence
+r17.3	keep	nun	92	same as cuttings	S10
+r17.4	keep	nach	93	same as cuttings	S10
+r17.4+	open	wir | dem	52	one more small raised sign between "nach" and the last word, not in the text: an open c exactly like four cuttings of "wir"; "dem" is a 2-shaped sign in all cuttings	"erhalten" lacks its subject, so "wir" put in later above the line; "nach dem Schlußschema" would be the smoother phrase
+r17.5	keep	Schlußschema	96	same as four cuttings	S10
+r17.6	keep	$(Ex)(\mathfrak{B}(x) \& \mathfrak{C}(x)).$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r19.4	keep	Schlussverfahren,	90	no cutting; Schluss- plain	S11
+r20.1	keep	$(x)(A(x) \to B(x)) \& (x)(B(x) \to C(x)) \to (x)(A(x) \to C(x))$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation
+r21.1	keep	$(x)(A(x) \to B(x)) \& (Ex)(A(x) \& C(x)) \to (Ex)(B(x) \& C(x)).$	96	read sign by sign: brackets, letters, arrows as typed	fits the derivation

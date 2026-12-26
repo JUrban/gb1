@@ -1,0 +1,5 @@
+r03.1	doubt	$(X)(EY)(x)((\overline{X(x)} \lor \overline{Y(x)}) \,\&\,(X(x) \lor Y(x)))$	97	opening bracket after (x) doubled; the bracket before the & retraced; the last two arguments are the same crossed x as the first two, an open angle between them; two closing brackets at the end	L27
+r12.1	doubt	$\&\,(x)(Ey)Y(x,y)]$	95	after the small closing bracket of Y(x,y) only the tall square one	L34
+r14.1	doubt	$(EY)\{(Ex)(y)\,\overline{Y(y,x)} \,\&\,(x)(y)(u)(v)[Y(x,u)\,\&\,Y(y,u)\,\&\,Y(v,x) \seq$	97	four small quantifiers, square bracket, three members joined by two looped signs, the arrow cut by the edge	L36
+r15.1	doubt	$\seq Y(v,y)]\,\&\,(x)(Ey)Y(x,y)\}$	96	row opens with an arrow (repeated from r14) and one more member closed by a square bracket; at the end only the curly bracket	L36, L40
+r17.6	doubt	$X]$	92	lower half and hook of a square bracket after the X at the edge	L46

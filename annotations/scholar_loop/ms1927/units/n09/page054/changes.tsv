@@ -1,0 +1,20 @@
+r02.12	keep	der	90	Small looped sign before the quotation marks.	Genitive before the empty set.
+r03.5	keep	$(a)$	97	Bracketed Latin a.	Unit set of a, first adjunction to the empty set.
+r03.10	keep	endlich	94	Hook, open loop and rising tail, as in the gallery for this word.	Finitely many adjunctions.
+r03.11	keep	viele	94	Long rising stroke with small loop at the top, as in the gallery.	Same.
+r04.12	change	hat	80	Single small open hook, the sign used both for the singular and the plural; ending not written.	Subject of the relative clause is the set, so singular.
+r07.1	keep	$x+(x)$	96	x, plus, bracketed x; an insertion loop follows it.	Successor step of the axiom of infinity.
+r09.5	keep	4)	95	Figure 4 with bracket; no 5) follows.	5) would be expected too but is covered by the word "then".
+r09.13	keep	analysis	75	Two dots on the line, then an outline ending in two small loops; no gallery form of the shorthand word.	Foundation of analysis fits axioms 2 to 5, and set theory follows in the next row.
+r12.3	keep	dieses	92	Long looped stroke with small ring at the right, as in the gallery; a blotted sign after it is cancelled.	Refers to the axiom just named.
+r13.5	keep	transfinit	85	First part like the prefix in the gallery word transitiv, then a separate outline for finit.	Well-ordering theorem as transfinite counting.
+r15.7	keep	elementfremden	90	The outline of element followed by a second part; nothing between it and the next word for set.	Slip? non-emptiness of the elements is also needed and is not written.
+r16.10	keep	$\mathfrak{T}(\mathfrak{V}(\mathfrak{M}))$	93	German T like a crossed 7, German V, German M, two closing brackets.	Set of all subsets of the union.
+r16.12	open	nun | nur	58	Short falling zigzag; the last stroke ends in a blot without the clear tail of nun, but also without the sharp corner of nur.	A second step after "first" asks for now.
+r16.14	change	derjenigen	93	Open e-loop followed by one single straight stroke down; the sign for durch (r24 end) has a doubled, looped final stroke.	The set of those subsets which meet every element in exactly one element.
+r18.8	keep	$\mathfrak{V}(\mathfrak{M})$	95	German V and M, then an exclamation mark.	Representatives lie in the union.
+r20.17	keep	0,	95	Oval zero and comma.	Product zero only if a factor is zero.
+r22.1	keep	$a_1 \dots a_m \quad b_1 \dots b_n \quad \vdots \quad k_1 \dots k_s$	94	Three lines with indices 1..m, 1..n, 1..s and a colon of dots between.	Finite families.
+r22.5+	change	gleich	85	Faint outline before the product: a z-like hook with a narrow doubled rising stroke, the beginning of gleichbedeutend in the gallery; no word was read there.	The number of sets of representatives equals the product.
+r22.6	keep	$m \cdot n \cdot \dots \cdot s$	93	m, n, dots, a blotted s, with points between.	Product of the numbers of elements.
+r25.4+	change	durch ein element repräsentiert wird	93	After the insertion mark the row goes on to the edge of the page: durch, ein, element, the outline of the representatives with a participle stroke, wird, full stop; cut off in the row picture, visible in the overview.	Completes the strengthened axiom.

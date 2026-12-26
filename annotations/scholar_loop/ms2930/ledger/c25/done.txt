@@ -1,0 +1,1 @@
+claims listed 55, PASS 45 (5 of them checks of repairs), FAIL 7, not checkable 3, repairs shown in the ink 1 (102 r21.6+); 1 place open (104 r18.3)

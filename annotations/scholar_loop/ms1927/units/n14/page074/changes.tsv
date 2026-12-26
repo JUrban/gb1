@@ -1,0 +1,17 @@
+r01.8	keep	festgehaltene	80	Underlined; f with s-loop, then the short ge-stroke, h(al)t and a wave ending; same ge-stroke as in r10.13 and r16.14.	The relation holds for each fixed system of parameter values; the weak ending is grammar.
+r03.1	keep	$(R(a,b) \to S(a,c)) \& (S(a,c) \to T(a,b,c))$	98	Script R(a,b), S(a,c), S(a,c), T(a,b,c); the T is written over a blotted letter, but its bar and stem are clear.	Premiss of the chain inference with parameters held fixed.
+r04.1	keep	$\to (R(a,b) \to T(a,b,c))$	99	Arrow, bracket, R(a,b) arrow T(a,b,c), bracket, all signs clear.	Conclusion of the chain inference from r03.
+r07.5	keep	elementaren	92	Same outline as r08.1, with a wave ending.	Elementary inferences as opposed to transfinite ones.
+r07.6	keep	schlüsse,	75	Thick descending J-stroke, a corrected middle, then the s-loop with a rising end; the frame is that of the gallery word for inference, overwritten.	Object of "we obtain all elementary ..."; needs the plural for inferences.
+r07.10	keep	erstens	65	After the figure 1. a looped st-stroke rising to a small wave and a final s-loop: the written-out ending of the ordinal, so 1. and this sign are one word (1.stens).	First of two requirements; the second is marked by 2. alone in r08.
+r08.10	keep	einem	78	Small m-hook with a blotted-out stroke above it.	From one inference principle to the actual inference.
+r08.11	keep	schlussprinzip	95	J with loop, then the two descending strokes of Prinzip, as in the gallery.	Principle (a formula) against inference (a step).
+r09.6	open	heisst | hat	70	slip? A single rising hook with a left tail, the usual sign for hat/haben; heisst at 075 r09.9 is h followed by a long s-loop.	Only "that is, to detach the premisses" makes sense; perhaps an abbreviated d.h.
+r09.9	keep	abzusondern.	88	Dot on the line (prefix ab, as in 075 r24.6 and 077 r18.6), then zu, son, der.	Modus ponens detaches the premisses.
+r10.9	keep	richtungen	88	Outline with the plural blot-ending below the line.	Treated in many directions.
+r12.6	keep	$\&, \vee, \to$	98	Ampersand, wedge, arrow, separated by commas.	The positive connectives, before negation is added.
+r15.1	keep	$A \to B$	99	A arrow B.	Definiendum.
+r15.5	keep	$\overline{A} \vee B$	99	Bar over A only, wedge, B.	Definiens of the material conditional.
+r16.4	keep	$A \to B$	99	A arrow B.	The conditional also where usage gives it no sense.
+r17.1	keep	sprachgebrauch	85	Looped spr-stroke with the ch-arch, then a detached ge-stroke and a raised s-shaped sign, all one compound.	Contrast of the technical arrow with ordinary usage.
+r18.5	keep	1.	95	The figure 1. with a small blotted-out sign before it.	Refers to problem 1 of r07/r10.

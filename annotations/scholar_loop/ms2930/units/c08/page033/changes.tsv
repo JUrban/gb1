@@ -1,0 +1,28 @@
+r02.2	doubt	$a b \to u$	98	a b -> u, plain	first minor premise; same sentence in r07; the row has it untranscribed
+r03.1	keep	$c d \to v$	98	c d	minor premise
+r04.1	keep	$p q u v \to w$	98	p q u v; u open above, v curled	major premise; p, q accessory
+r06.1	keep	$a b c d p q \to w$	98	six letters, w	conclusion: u, v replaced by ab, cd
+r07.1	keep	$a b \to u$	98	a b, u	minor premise as in r02
+r08.1	keep	$c d \to v$	98	c d, v	minor premise as in r03
+r09.1	keep	$p q \to p$	98	p on both sides	trivial sentence for p
+r10.1	keep	$p q \to q$	98	q at the end, no top hook	trivial sentence for q
+r11.1	keep	$p q u v \to w$	98	p q u v, w	major premise as in r04
+r13.1	keep	$a b c d p q \to w$	98	six letters; a full stop follows	same conclusion as r06
+r14.1	doubt	Vermeidung	88	same outline as p. 32 r28; nothing like the arch of mehr	already on record; new support: the example r15-r25 gets rid of a trivial major premise
+r15.1	keep	$a b \to r$	98	r as in r17	minor premise
+r16.1	keep	$b c \to s$	98	b c, s	minor premise
+r17.1	keep	$r s \to r$	98	r s, r	trivial major premise, as the heading says
+r19.1	keep	$a b c \to r$	98	a b c, r	conclusion by syllogism
+r20.1	keep	$a b c \to r$	98	a b c, r; struck sign before, struck passage (two outlines, a b -> r c) after	the sentence to be got in another way
+r21.1	keep	wird	90	raised hook, like the cuttings of wird in r29; wir stands on the line (r28)	abc->r wird erhalten: subject is the formula of r20
+r21.2	keep	erhalten	95	like all three cuttings	fits
+r21.3	keep	durch	90	durch and den in one outline, as in r28 "durch den Syllogismus"	fits
+r21.4	keep	den	85	ending joined to durch; same as r28	ending
+r21.5	keep	Schluss	96	like all cuttings	a syllogism follows
+r21.6	keep	$a b c \to a$	98	last letter a, not c	trivial minor premise
+r22.1	keep	$a b c \to b$	98	last letter b	trivial minor premise
+r23.1	keep	$a b \to r$	98	two letters only	former minor premise, now major
+r25.1	keep	$a b c \to r$	98	a b c, r	same conclusion as r19
+r27.9	doubt	$a\,b\,c \seq r$	98	a b c -> r, c plain between b and the arrow	"then abc->r is trivial too"; with ab->r the sentence repeats itself; the row note says so already
+r30.1	doubt	Normalform	96	-form as in Formel, Form	typing error (Normalfrom)
+r30.11	doubt	übereinstimmen	62	begins with über + ein as in übereinstimmt p. 30 r05; then a filled loop, long upstroke and the m-hook, as st-em in System; not the tall st of stimmt; no cutting of the word itself	all minor premises have the same antecedent: p. 34 (abcd throughout), p. 43 "dasselbe Vorderglied"

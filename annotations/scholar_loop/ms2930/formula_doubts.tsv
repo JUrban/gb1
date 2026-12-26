@@ -1,0 +1,78 @@
+# Formulas of transcribed rows of 1929/30 that a reader of the loop reads otherwise.  Made by scripts/scholar_publish.py.
+# page, token, as typed in the transcription, proposed reading, who proposes it, different proposals, calculation, is the typed token a formula
+006	r12.1	$(A\,\&\,B)\lor C)$	$(A\,\&\,B)\lor C$	ledger; ledger, bare folder	1	fails as typed	no
+006	r15.5	$(\,\&\,B) \lor (A \,\&\,C)$	$(A\,\&\,C) \lor (B\,\&\,C)$	ledger; ledger, bare folder	1	fails as typed	yes
+007	r07.4	$B\,\&\,C\,\&\,A ﬂor D)$	$B\,\&\,C\,\&\,(A \lor D)$	hidden, eye and argument; hidden, ledger; ledger	1	fails as typed	no
+010	r12.6	$\overline{A}\lor B)\,\&\,(C \lor \overline{C})$	$\overline{A} \lor B \lor (C\,\&\,\overline{C})$	ledger; ledger, bare folder; question, informed; question, plain	1	fails as typed	no
+010	r17.2	$A\underbrace{\lor B)\,\&\,(A \lor \overline{B})\,\&\,(\overline{A} \lor \overline{B}})$	$\underbrace{(A \lor B)\,\&\,(A \lor \overline{B})\,\&\,(\overline{A} \lor \overline{B})}$	ledger	1	fails as typed	no
+011	r08.4	$\frA$.	$\frU$	question, informed	2	-	yes
+011	r09.2	$\frS\,\&\,\frT \seq \frA$	$\frS\,\&\,\frT \seq \frU$	question, informed	2	-	yes
+011	r11.2	$\frA$	$\frU$	question, informed	2	-	yes
+011	r14.1	$\left. \begin{array}{lr} \frA(\frS_1,\frS_2, \dots \frS_n) \\ \frB( - - - ) \\ \cdot \\ \frC( - - - ) \end{array} \right\} {\rm gegeben}$	$\left. \begin{array}{lr} \frA(\frS_1,\frS_2, \dots \frS_n) \\ \frB( - - - ) \\ \cdot \\ \frK( - - - ) \end{array} \right\} {\rm gegeben}$	ledger	1	fails as typed	yes
+013	r14.1	$\overline{A} \lor B)\,\&\,\overline{B} \seq \overline{A}$	$(\overline{A} \lor B)\,\&\,\overline{B} \seq \overline{A}$	ledger; ledger, bare folder	1	fails as typed	no
+016	r11.2	$\left. \begin{array}{lr} \\ \\ \end{array} \right\}$	$\Big\}$	hidden, ledger	2	-	yes
+016	r13.1	$A \seq \overline{A} \seq B)$	$A \seq (\overline{A} \seq B)$	ledger; ledger, bare folder	1	fails as typed	no
+017	r14.4	$\underline{A \ \vert \ B \ \vert \ C}$	$\frac{A \ \vert \ B \ \vert \ C}{C}$	ledger, bare folder	4	fails as typed	yes
+017	r15.6	$C$	stands above, below the line of r14.4 (conclusion of the schema); the sentence has only $A$ und $B$	ledger, bare folder	2	fails as typed	yes
+022	r05.1	${\rm I.} \left\{ \begin{array}{lr} A \seq (B\seq A) \\ (A \seq (A \seq B)) \seq (A \seq B) \\ (A \seq (B \seq C)) \seq (B \seq (A \seq C)) \\ (B \seq C) \seq ((A \seq C) \seq (B \seq C)) \end{array} \right.$	${\rm I.} \left\{ \begin{array}{lr} A \seq (B\seq A) \\ (A \seq (A \seq B)) \seq (A \seq B) \\ (A \seq (B \seq C)) \seq (B \seq (A \seq C)) \\ (B \seq C) \seq ((A \seq B) \seq (A \seq C)) \end{array} \right.$	ledger; ledger, bare folder; question, plain	4	fails as typed	yes
+022	r12.1	$(A \seq B) \seq ((B \seq A) \seq (A \sim C))$	$(A \seq B) \seq ((B \seq A) \seq (A \sim B))$	ledger; ledger, bare folder; question, informed; question, plain	1	fails as typed	yes
+023	r16.1	$\frP_1 \seq (\frP_2 \seq \dots \seq (\frP_t \seq \frP_k)$	$(\frP_1 \seq (\frP_2 \seq \dots \seq (\frP_k \seq \frP_h)$	ledger; ledger, bare folder; question, plain	2	fails as typed	no
+026	r02.1	$(A \seq \overline{A}) \seq \overline{A})$	$(A \seq \overline{A}) \seq \overline{A}$	ledger; ledger, bare folder	1	fails as typed	no
+026	r12.1	$\underline{\overline{A} \seq \overline{\overline{A}}) \seq \overline{\overline{A}}}$	$\underline{(\overline{A} \seq \overline{\overline{A}}) \seq \overline{\overline{A}}}$	ledger; ledger, bare folder	1	fails as typed	no
+028	r03.1	$A \seq (B \seq A \lor B)$	$A \seq (B \seq A \& B)$	ledger; ledger, bare folder; question, informed; question, plain	1	fails as typed	yes
+029	r09.1	$A \seq B = {\rm Max}((B - A), B)$	$A \seq B = {\rm Max}((B - A), 0)$	ledger; ledger, bare folder; question, informed; question, plain	1	fails as typed	yes
+029	r18.1	$(A \seq B) \seq ((B \seq C) \seq (A \seq C))$	$(A \seq C) \seq ((B \seq C) \seq (A \lor B \seq C))$	ledger; question, informed; question, plain	1	-	yes
+031	r22.1	$a\,b\,c \seq c$.	$a\,b\,d \seq c$	ledger; ledger, bare folder	1	fails as typed	yes
+032	r13.1	$\underline{ r\,s\,t\,u \seq v}$	$r\,s\,t\,u \seq v$	hidden, ledger	1	-	yes
+032	r22.2	$\left. \begin{array}{lr} a\,b \seq c \\ a\,b\,d \seq c \end{array} \right\} :$	$a\,b \seq c$	hidden, eye and argument; hidden, ledger	1	-	yes
+032	r23.1	$a\,b\,d \seq a$	$\left. a\,b\,d \seq c \right\} : \quad a\,b\,d \seq a$	ledger, bare folder	1	-	yes
+033	r27.9	$a\,b\, \seq r$	$a\,b\,c \seq r$	ledger; ledger, bare folder	1	fails as typed	yes
+038	r14.8	$a_{k+l} \seq a_k$	$a_{k+1} \seq a_k$	ledger; ledger, bare folder; question, informed; question, plain	1	fails as typed	yes
+039	r04.7	$\seq a_k$	$a_k$	ledger, bare folder	1	fails as typed	yes
+039	r09.1	$a_0 a_1 a_2 a_3 a_4 \seq a_5, k = 1, 2, 3 ,4$	$a_0 \dots a_{k-1} \seq a_k , \ k = 1, \dots , 4$	ledger; ledger, bare folder; question, informed; question, plain	1	fails as typed	yes
+042	r22.3	$\sim\!(p \,\&\sim\!q)$	$\sim\!(p \,\&\, -q)$	hidden, eye and argument; hidden, ledger; ledger; ledger, bare folder; question, informed; question, plain	1	fails as typed	yes
+043	r15.1	$a\,b\,c \seq u g\,h \seq f$	$a\,b\,c \seq u \qquad g\,h \seq f$	ledger	1	fails as typed	yes
+043	r16.1	$c\,d \seq v g\,i \seq k$	$c\,d \seq v \qquad g\,i \seq k$	ledger	1	fails as typed	yes
+043	r17.1	$d\,f \seq w g\,u\,v\,r \seq s$	$d\,f \seq w \qquad g\,u\,v\,r \seq s$	ledger	1	fails as typed	yes
+044	r26.1	$\overline{\overline{B} \seq \overline{A}}$	$\overline{B} \seq \overline{A}$	ledger; ledger, bare folder	1	fails as typed	yes
+044	r31.1	$\overline{A\;\&\,C \seq B\,\&\,C }$	$A\;\&\,C \seq B\,\&\,C$	hidden, eye and argument; hidden, ledger; ledger; ledger, bare folder	1	fails as typed	yes
+051	r26.1	$(x + y)(x - 2) = x^2 - y^2$	$(x + y)(x - y) = x^2 - y^2$	hidden, eye and argument; hidden, ledger; ledger	1	fails as typed	yes
+052	r02.1	$A, A(a), A(a,b,$	$A, A(a), A(a,b)$	ledger; ledger, bare folder	1	fails as typed	no
+053	r01.2	$(A \seq B) \seq (\overline{B} \seq \overline{A(a)})$	$(A \seq B) \seq (\overline{B} \seq \overline{A})$	ledger; ledger, bare folder	1	fails as typed	yes
+053	r03.1	$(A(a) \seq B(a)) \seq (\overline{B(a)} \seq \overline{A})$	$(A(a) \seq B(a)) \seq (\overline{B(a)} \seq \overline{A(a)})$	ledger; ledger, bare folder	1	fails as typed	yes
+057	r16.1	$A)r) \ : \ r = c$	$A(r) \ : \ r = c$	ledger; ledger, bare folder	1	fails as typed	no
+060	r05.2	$(x)(Ex)(x < y)$.	$(x)(Ey)(x < y)$	hidden, eye and argument; hidden, ledger; ledger	1	fails as typed	yes
+060	r19.1	$0 = 0$	$\underline{0 = 0}$	ledger; question, informed; question, plain	1	fails as typed	yes
+060	r19.2	$\overline{(Ex)(x = 0)}$	$(Ex)(x = 0)$	ledger; ledger, bare folder; question, informed; question, plain	1	fails as typed	yes
+062	r15.9	$(x)\frB\overset{**}{(x)}$	$(x)\frB(x)$	hidden, eye and argument; hidden, ledger	1	-	yes
+063	r05.2	$\underline{\frA \seq \frB}$	$\frac{\frA \seq \frB}{\frB}$	ledger, bare folder	2	fails as typed	yes
+063	r08.2	$\frA \seq \frB(x) \frB(x) \seq \frA$	$\mathfrak{A} \to \mathfrak{B}(a)$, $\mathfrak{B}(a) \to \mathfrak{A}$	ledger; question, informed; question, plain	2	fails as typed	yes
+065	r14.3	$(\overline{\frA} \lor \frB) \& (\overline{\frB} \lor \frA$	$(\overline{\frA} \lor \frB) \& (\overline{\frB} \lor \frA)$	ledger, bare folder	2	fails as typed	no
+066	r06.2	$\frA \sim \frB, \frB \sim \frC, \frA \sim \frC$	$\mathfrak{A} \sim \mathfrak{B}$, $\mathfrak{A} \sim \mathfrak{C}$; $\mathfrak{B} \sim \mathfrak{C}$	question, informed; question, plain	1	-	yes
+066	r14.1	$(y)A(y) \seq A(c)$	$(y)A(y) \seq A(b)$	ledger; ledger, bare folder	1	fails as typed	yes
+081	r14.1	$(x)(y)({\it Pu}(x)\,\&\,{\it Gr}(y) \seq (Ex)({\it Inc}(x,z)\,\&\,{\it Inc}(y,z))$	$(x)(y)({\it Pu}(x)\,\&\,{\it Pu}(y) \seq (Ez)({\it Inc}(x,z)\,\&\,{\it Inc}(y,z)))$	ledger; ledger, bare folder; question, informed; question, plain	1	fails as typed	no
+081	r17.1	$\,\&\,{\it Inc}(x,u)\,\&\,{\it Inc}(y,u) \seq z = u$	$\,\&\,{\it Inc}(x,u)\,\&\,{\it Inc}(y,u) \seq z = u)$	ledger	1	fails as typed	yes
+083	r06.1	$A,B,A_1,A_2,B_2$	$A, B, A_1, B_1, B_2$	hidden, eye and argument; hidden, ledger	1	-	yes
+084	r13.2	$(Ex)(A(x)\,\&\,B(x)\,\&\,(Ex)(A(x)\,\&\,\overline{B(x)}) \seq (x)A(x)$	$(Ex)(A(x)\,\&\,B(x))\,\&\,(Ex)(A(x)\,\&\,\overline{B(x)})$	ledger	1	fails as typed	no
+084	r15.1	$(A_1\,\&\,B_1)\! \lor\! (A_2\,\&\,B_2 \& )\ \& \ (A_1\,\&\,\overline{B_1}) \! \lor \! (A_2\,\&\,\overline{B_2}) \seq A_1\,\&\,A_2$	$(A_1\,\&\,B_1) \lor (A_2\,\&\,B_2)\,\&\,(A_1\,\&\,\overline{B_1}) \lor (A_2\,\&\,\overline{B_2})$	ledger	1	fails as typed	yes
+084	r17.10	$A_2 \sim A_1$,	$A_2$ ein $A_1$	question, informed; question, plain	1	-	yes
+084	r18.2	$B_2 \sim B_1$,	$B_2$ ein $B_1$	question, informed; question, plain	1	-	yes
+087	r24.2	$(x,z)$	$(x,z))$	ledger	1	fails as typed	yes
+102	r21.6+	(insertion after) $\frA\,\&\,\frF$	oder $\frA\,\&\,\overline{\frF}$ ist nicht erfüllbar.	question, informed; question, plain	1	fails as typed	yes
+114	r04.1	$x)A(x) \seq A(a)$	$(x)A(x) \seq A(a)$	ledger	1	fails as typed	no
+117	r19.2	$Z(a)\,\&\, Sq(a,b) \seq Z(b))$.	$Z(a)\,\&\, Sq(a,b) \seq Z(b)$	ledger; ledger, bare folder	1	fails as typed	no
+118	r02.5	$(x)(A(x) \lor \overline{A(x)}$	$(x)(A(x) \lor \overline{A(x)})$	hidden, eye and argument; hidden, ledger; ledger	1	fails as typed	no
+118	r03.6	$(X)(x)(X(x) \lor \overline{X(x)}$	$(X)(x)(X(x) \lor \overline{X(x)})$	ledger; ledger, bare folder	1	fails as typed	no
+118	r04.5	$(EX)(x)X(x)$.	$(EX)(y)X(y)$	hidden, eye and argument; hidden, ledger	1	-	yes
+118	r10.1	$(y)(A(y) \lor \overline{A(y)}$	$(y)(A(y) \lor \overline{A(y)})$	ledger; ledger, bare folder	1	fails as typed	no
+119	r09.1	$\overline{(X)(Y)(X\,\&\,Y) \seq A}$	$(X)(Y)(X\,\&\,Y) \seq A$	ledger; ledger, bare folder	1	fails as typed	yes
+119	r11.1	$\seq (Ex)(A(x) \lor \overline{A(x)})$	$\seq (Ex)(A(x) \,\&\, \overline{A(x)})$	ledger; ledger, bare folder; question, informed; question, plain	1	fails as typed	yes
+119	r14.2	$(Ex)(A(x) \lor \overline{A(x)}) \seq (X)(x)X(x)$	$(Ex)(A(x) \,\&\, \overline{A(x)}) \seq (X)(x)X(x)$	ledger; ledger, bare folder; question, informed; question, plain	1	fails as typed	yes
+120	r03.1	$(X)(EY)(x)(\overline{X(x)} \lor \overline{Y(x)}) \,\&\,(X(a) \o9r Y(a))$	$(X)(EY)(x)((\overline{X(x)} \lor \overline{Y(x)}) \,\&\,(X(x) \lor Y(x)))$	ledger; ledger, bare folder; question, plain	2	fails as typed	yes
+120	r12.1	$\&\,(x)(Ey)Y(x,y))]$	$\&\,(x)(Ey)Y(x,y)]$	ledger	1	fails as typed	no
+120	r14.1	$(EY)\{(Ex)(y)\,\overline{Y(y,x)} \,\&\,(x)(y)(z)[Y(x,y)\,\&\,Y(y,z) \seq Y(x,z)]$	$(EY)\{(Ex)(y)\,\overline{Y(y,x)} \,\&\,(x)(y)(u)(v)[Y(x,u)\,\&\,Y(y,u)\,\&\,Y(v,x) \seq$	ledger; ledger, bare folder; question, informed; question, plain	1	fails as typed	yes
+120	r15.1	$\&\,(x)(Ey)Y(x,y))\}$	$\seq Y(v,y)]\,\&\,(x)(Ey)Y(x,y)\}$	ledger; ledger, bare folder	1	fails as typed	no
+120	r17.6	$X$	$X]$	ledger; question, informed; question, plain	1	fails as typed	yes
+123	r10.1	$(x)(y)(A(x,y) \sim B(x,y))$	$(x)(y)(A(x,y) \sim B(y,x))$	question, informed; question, plain	1	-	yes
+123	r11.1	$(x)(y)(ABx,y) \sim A(x,y))$	$(x)(y)(B(x,y) \sim A(x))$	hidden, eye and argument; hidden, ledger; ledger; question, informed; question, plain	1	fails as typed	no
+123	r18.1	$\sim F(x,y)\,A(x,y)$	$\sim \mathfrak{F}_{(x,y)}A(x,y)$	ledger; question, informed; question, plain	1	fails as typed	yes

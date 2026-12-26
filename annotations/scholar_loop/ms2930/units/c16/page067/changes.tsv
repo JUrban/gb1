@@ -1,0 +1,105 @@
+r01.1	keep	bei	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r01.2	keep	dem	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r01.3	keep	Schema	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r01.4	keep	Allzeichen	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r01.5	keep	kommt	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r01.6	keep	die	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r01.7	keep	Bemerkung	93	like the cuttings; written with die above the line and drawn in before hinzu	subject of kommt hinzu
+r01.8	keep	hinzu,	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r01.9	keep	dass	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r01.10	keep	statt	93	like the cuttings	generalisation of the antecedent
+r01.11	change	$\mathfrak{A}$	84	two strokes: an open loop and a separate downstroke with foot, as in the A of r09 and r11; his latin a (r05, r12) is one closed loop with a tail. Smaller than the A in formulas	only the antecedent A of the schema can be replaced by several Vorderglieder; the free variable a cannot
+r01.12	keep	auch	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r01.13	keep	mehrere	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r01.14	keep	Vorder	85	beginning of Vorderglied, no hyphen visible; completed by Glieder in the next row	Vorder-glieder
+r02.1	keep	für	95	für and das written as one sign; its place is between Schema and Allzeichen of r01	bei dem Schema für das Allzeichen
+r02.2	keep	das	95	see r02.1	see r02.1
+r03.1	keep	Glieder	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r03.2	keep	stehen	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r03.3	keep	können,	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r03.4	keep	und	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r03.5	keep	andrerseits,	94	like the cutting	second generalisation
+r03.6	keep	dass	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r03.7	keep	überhaupt	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r03.8	keep	kein	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r03.9	keep	Vorderglied	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r03.10	keep	zu	92	like the cuttings	zu stehen braucht
+r03.11	keep	stehen	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r03.12	keep	braucht:	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r04.1	keep	wir	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r04.2	keep	können	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r05.1	keep	von	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r05.2	keep	$\mathfrak{B}(a)$	96	after a cancelled letter	premise without antecedent
+r05.3	keep	zu	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r05.4	keep	$(x)\mathfrak{B}(x)$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r05.5	keep	übergehen,	85	the outline of Übergang with a different ending; no cutting	rule from B(a) to (x)B(x)
+r05.6	keep	falls	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r05.7	keep	$a$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r06.1	keep	nur	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r06.2	keep	an	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r06.3	keep	der	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r06.4	keep	Argumentstelle	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r06.5	keep	und	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r06.6	keep	$x$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r06.7	keep	nicht	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r06.8	keep	in	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r06.9	keep	$\mathfrak{B}(a)$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r06.10	keep	vorkommt.	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r07.1	keep	(ebenso	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r07.2	keep	mit	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r07.3	keep	$b, y$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r07.4	keep	!)	94	no cutting with this spelling; read from the row image, fits its neighbours	fits the sentence and the step
+r08.1	keep	weglassen	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r08.2	keep	von	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r08.3	keep	Allzeichen	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r08.4	keep	und	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r08.5	keep	Übergang	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r08.6	keep	zur	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r08.7	keep	freien	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r08.8	keep	Variablen	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r08.9	keep	ohne	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r08.10	keep	besondere	85	b-s sign, no cutting; the last three outlines are underlined	the elimination rule needs no condition on a
+r08.11	keep	Bedingung	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r09.1	keep	das	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r09.2	keep	heißt	85	only a small hook, his short sign for h-words (it is hat in notation N1); after das it is das heißt	explains r08
+r09.3	keep	Übergang	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r09.4	keep	von	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r09.5	keep	$(x)\mathfrak{A}(x)$,	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r09.6	keep	bzw	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r09.7	keep	$(y)\mathfrak{A}(y)$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r09.8	keep	zu	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r09.9	keep	$\mathfrak{A}(a)$.	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r10.1	keep	nämlich	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r10.2	keep	Einsetzung	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r10.3	keep	in	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r10.4	keep	$(x)A(x) \to A(a)$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r10.5	keep	und	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r10.6	keep	Anwendung	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r10.7	keep	des	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r10.8	keep	Schlussschemas.	92	Schluss and Schema as in the gallery, ending s not visible	modus ponens
+r11.1	keep	Übergang	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r11.2	keep	von	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r11.3	keep	$\mathfrak{A}(a)$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r11.4	keep	zu	95	like the cuttings; before A(a) a cancelled latin A a	rule
+r11.5	keep	$(Ex)\mathfrak{A}(x)$,	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r11.6	keep	falls	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r11.7	keep	$x$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r11.8	keep	nicht	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r11.9	keep	in	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r11.10	keep	$\mathfrak{A}(a)$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r12.1	keep	vorkommt,	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r12.2	keep	(keine	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r12.3	keep	Voraussetzung	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r12.4	keep	über	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r12.5	keep	das	85	written together with über	keine Voraussetzung über das Auftreten
+r12.6	keep	auftreten	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r12.7	keep	von	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r12.8	keep	$a$	96	read sign by sign: same signs, brackets and letters	fits the sentence and the step
+r12.9	keep	!)	94	no cutting with this spelling; read from the row image, fits its neighbours	fits the sentence and the step
+r18.1+	doubt	aus $\mathfrak{A}(a) \to \mathfrak{A}(a)$. können wir entnehmen:	88	aus, formula with a on both sides, a dot, können, wir, entnehmen (like the cutting of page 60), colon; no token for them	source of the four formulas of r19 and r20
+r19.1	keep	$\mathfrak{A}(a) \to (Ex)\mathfrak{A}(x)$,	97	read sign by sign	from A(a) -> A(a) by r13
+r19.2	keep	$(x)\mathfrak{A}(x) \to \mathfrak{A}(a)$	95	last argument blotted but a	dual of r13
+r20.1	keep	aber	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r20.2	keep	nicht:	94	same outline as the gallery cuttings of this spelling; count of outlines in the row agrees	fits the sentence and the step
+r20.3	keep	$(Ex)\mathfrak{A}(x) \to \mathfrak{A}(a)$	93	crossed by slanting strokes	not derivable; the strokes mark it as wrong, not as deleted
+r20.4	keep	$\mathfrak{A}(a) \to (x)\mathfrak{A}(x)$	93	crossed by slanting strokes	not derivable; as r20.3

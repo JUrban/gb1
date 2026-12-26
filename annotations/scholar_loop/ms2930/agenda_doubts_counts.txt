@@ -1,0 +1,6 @@
+by a reader of an item of kind compute: 5
+by a reader of an item of kind ink: 9
+change, on a row of layer M: 5
+doubt, on a row of layer T: 8
+open, on a row of layer M: 1
+places entered: 14

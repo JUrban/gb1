@@ -1,0 +1,4 @@
+r02.1	doubt	$(A \seq \overline{A}) \seq \overline{A}$	97	one bracket opens before the first A and one closes after the first barred A; after the last barred A only a full stop	L03, L04
+r12.1	doubt	$\underline{(\overline{A} \seq \overline{\overline{A}}) \seq \overline{\overline{A}}}$	98	opening bracket at the left edge of the row, touching the first A	L10, L11
+r30.5	change	I	96	longhand capital I with a head stroke and a foot stroke	L25 (allowed, not required)
+r30.6	change	4).	96	figure 4, bracket, full stop	L25 (allowed, not required)

@@ -1,0 +1,10 @@
+# Page 25
+
+S1 (r03-r05; joined to p. 24 r20 by the same sign, r02). To appeal to *axiomatic* geometry would be circular: its freedom from contradiction is reduced to that of arithmetic; and our consideration was meant to get beyond axiomatics altogether. **holds** after the correction of r04.12. The small word r03.10 stays open and does not affect the inference.
+S2 (r07-r09). Result: to treat the unbounded series of numerals 1, 11, ... as a closed totality is a genuine and by no means self-evident assumption. **holds**. The "als" at the end of r07 is left over from the cancelled first version.
+S3 (r10). With this assumption we are essentially back at the axiomatic standpoint. **holds**: it posits a system of things, which was what § 2 wanted to avoid.
+S4 (r11-r12). With the real numbers it goes likewise; here too a method of eliminating the axiomatic assumptions seems to offer itself. **holds**.
+S5 (r13-r15). The reals are representable by the normal sets; the axioms were obtained by defining addition and multiplication, *and smaller and greater*, directly for normal sets and then finding that the axioms hold. **holds** after the correction of r14.15 and r14.17; it was a **gap** before. P. 13 does exactly this: M+N = {(pn+qm, mn)}, MN = {(pq, mn)}, M<N iff M is a proper subset of N; then properties 1)-7).
+S6 (r16-r18). The normal sets were certain sets of pairs with 4 properties (p. 12: at least one pair; not all pairs; no greatest pair; with each pair every smaller one). Taking them as the reals we do not need the axioms. **holds**: 4 is the right number.
+S7 (insert, image p. 32 = ms. p. 30). Instead one may take dual fractions. For reals x with 0<x<=1, written with 0 before the point and without period 0, they correspond one to one to the infinite subsets of the whole numbers: n is in the set iff the n-th digit is 1. **holds**: excluding period 0 is excluding finite sets; 1 = 0,111... is the full set.
+S8 (r18). But a difficulty like the former one arises (p. 26: the system of all normal sets, or all subsets, must be taken as definite). **holds**.

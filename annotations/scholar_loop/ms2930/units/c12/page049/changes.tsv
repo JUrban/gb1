@@ -1,0 +1,65 @@
+r01.1	keep	Formen	88	form + n	eine der vier Formen a, e, i, o
+r01.3	change	haben.	82	hat and haben are one sign (cf. p. 47 r18.2 haben); ending not written	the verb hangs on "muss": die Prämissen und der Schlusssatz muss eine der vier Formen a, e, i, o haben
+r03.1	keep	$\overline{M} \to P$	97	bar over M only	a negated subject is none of a, e, i, o
+r03.5	keep	zulässig.	96	same as the cutting	-
+r04.1	change	I.	95	Roman numeral I with serifs and point	numbering of the four figures: I, II, III, IV
+r04.5	keep	$\overline{P}$	97	bar over P	gives celarent, ferio
+r04.6	keep	genommen	95	same as the cuttings	-
+r04.8	keep	$a, a, a$	97	clear	barbara
+r05.1	keep	erste	90	same as the cuttings of erste	-
+r06.1	keep	$e, a, e$	97	clear	celarent
+r07.11	keep	abgeändert	88	ab-ge- + änd-r-t	-
+r07.13	keep	$a i i$	97	clear	darii
+r08.1	keep	$e i o$	97	clear	ferio
+r09.2	keep	Anwendung	88	n-w-nd with -ung; a struck P -> M before it	-
+r09.4	keep	Kontraposition	97	same as both cuttings	-
+r10.1	keep	$P \to M$	97	no bars; at the left a struck line with non-P	to be contraposed
+r11.1	keep	$\overline{\overline{M} \to \overline{P}}$	92	bars over M and over P; the long line is the rule of inference	contraposition of P -> M
+r11.2	keep	$\overline{M} \to \overline{P}$	97	both bars	-
+r12.1	keep	$S \to \overline{M}$	97	bar over M	-
+r12.2	keep	$+(S \& \overline{M})$	97	bar over M	-
+r13.1	keep	$\overline{S \to \overline{P}}$	92	bar over P, long line = rule of inference	chain rule
+r13.2	keep	$\overline{+(S \& \overline{P})}$	92	bar over P	second schema
+r14.4	keep	$P \to M$	97	no bars	camestres
+r14.5	keep	$P \to M$	97	no bars	baroco
+r15.1	keep	$S \to \overline{M}$	97	bar over M	-
+r16.1	keep	$+(S \& \overline{M})$	97	bar over M	-
+r16.2	keep	$a e e$	97	clear	camestres
+r16.3	keep	$\overline{S \to \overline{P}}$	92	bar over P only; long line = rule of inference	conclusion of the left figure
+r17.1	keep	$\overline{+(S \& \overline{P})}$	92	bar over P	-
+r17.2	keep	$e a e$	97	clear	cesare, by M / non-M
+r18.1	keep	$a o o$	95	both o corrected or retraced	baroco
+r19.4	change	$M$	95	a clear M stands between nur and the corrected word	hier kann nur M mit non-M vertauscht werden
+r19.5	keep	mit	65	written over another word, illegible in detail	in r24 the same phrase has mit
+r19.6	change	$\overline{M}$	95	bar over the second M	gives P -> non-M, S -> M (cesare) and P -> non-M, +(S & M) (festino)
+r19.7	keep	vertauscht	90	stem of Vertauschung	-
+r19.12	keep	$e i o$	97	clear	festino
+r20.1	change	~~III.~~	85	Roman III between two lines, scratched out, point	the numeral was set too early; III follows in r22
+r20.10	open	angängig, | gestattet, | geeignet,	45	no cuttings; the word begins with a long slanting stroke like the ge- of genommen, genügt, which speaks against an-	any of them gives the sense "not permissible"
+r20.16	keep	den	82	short raised dash as in the first cutting of den	von den betrachteten Formen
+r21.2	keep	Formen	85	form + n	-
+r21.3	change	herauskommt.	68	same outline as p. 47 r02.15; begins with a crossed hook, unlike the cutting of auskommt	"weil sonst kein Satz ... herauskommt": none of the forms results
+r21.4	keep	$(\overline{P} \to S)$	95	bar over P, none over S	slip? it is S -> non-P with the two members exchanged; exchanging the letters only would give P -> non-S, which is equivalent to an e-sentence
+r22.1	keep	III.	98	as the cuttings	-
+r23.1	keep	$M \to P$	97	clear	-
+r24.1	keep	$\overline{M} \to \overline{S}$	95	both bars	contraposition of S -> M
+r24.4	keep	diese	88	as the cuttings	-
+r24.14	keep	zulässigen	93	same outline as r03.5 and the cutting of zulässig	-
+r25.1	keep	$\overline{S \to P}$	92	no bar on a letter, long line = rule of inference	-
+r26.1	keep	$M \to P$	97	clear	datisi
+r27.1	keep	$+(M \& S)$	95	blot before M, no bar	converted minor premiss
+r27.4	keep	erstens	85	like the cuttings of ersten; before it a struck "auch S mit"	"ferner" follows in the next row
+r27.7	keep	$\overline{P}$	97	bar	-
+r27.9	keep	werden:	93	as the cuttings, colon	-
+r28.1	keep	$M \to \overline{P}$	97	bar over P	ferison
+r28.7	keep	vertauscht	90	as in r19.7	-
+r28.9	change	-	80	nothing but the colon stands after werden	the formulas follow in r29
+r29.1	keep	$\overline{+(S \& P)}$	92	no bar on a letter	-
+r29.2	keep	$+(M \& S)$	97	clear	-
+r29.3	keep	$+(M \& P)$	97	no bar	disamis
+r29.4	keep	$+(M \& \overline{P})$	96	bar over P	bocardo
+r30.1	keep	$\overline{+(S \& \overline{P})}$	92	bar over P	ferison
+r31.1	keep	$M \to S$	96	clear	disamis, minor premiss
+r31.4	keep	$M \to S$	96	clear	bocardo, minor premiss
+r31.7	keep	$\overline{+(S \& P)}$	91	no bar on P	disamis
+r32.1	keep	$\overline{+(S \& \overline{P})}$	92	thick bar over P	bocardo

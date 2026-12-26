@@ -1,0 +1,21 @@
+r08.7	change	dritte	95	Loop above a long down-stroke with a crossed foot, identical with the three gallery cuttings of the inflected ordinal; ending not written.	δ(a')=a replaces the axiom of injectivity, number 3) in the list of p. 5.
+r03.8	keep	individuums	75	Two-storey outline whose lower part has u, m-stroke and a closing s-loop; the plural stem (page 84 r20) stops earlier and has no loop.	0 is introduced as an individual sign; compound with the next row, so only the form of the joint is in question.
+r16.3	keep	individuenaussagezeichens	60	Stem written as in r03.8 but without final loop, so the joint may be singular (individuums-); the rest is clear.	Z is a predicate sign for individuals; the joint does not matter to the sense.
+r05.1	keep	$a' \neq 0$	99	All signs clear.	Axiom 2) after introducing 0.
+r07.10	keep	$\overline{a' = 0}$	98	Bar over the whole equation.	Explains the inequality sign.
+r07.7	keep	zb	88	Two signs, z-stroke and small b-hook, as on the sigla sheet.	An example is given.
+r08.2	keep	früher	85	Slanting stroke with a cross and an end hook; the same outline as page 85 r13.	Refers back to p. 6 on inverting the successor function.
+r10.1	keep	$\delta(a') = a$	99	Clear.	Defining axiom of δ.
+r11.6	keep	$a' = b' \to a = b$	99	Clear.	Derivable from equality and δ.
+r13.1	keep	$A 0 \& (a)(A a \to A a') \to A b$	98	Clear.	Induction as one formula.
+r14.11	keep	nichts	85	After a cancelled sign a closed loop with a long rising stroke.	Condition for doing without a number predicate.
+r14.12	keep	anderes	93	Outline with closing loop as the gallery cutting.	Goes with the word before.
+r18.6	keep	$Z a \to a' \neq 0$	98	Clear.	Relativised axiom.
+r19.1	keep	$Z a \to \delta(a') = a$	98	Clear.	Relativised axiom.
+r20.1	keep	$A 0 \& (a)(A a \to A a') \to (Z b \to A b)$	98	Clear.	Relativised induction.
+r21.4	keep	voraussetzen	90	Ends in the loop, without the -ung stroke.	Za & Zb is to be presupposed in the equality axiom.
+r21.5	keep	$Z a \& Z b$	97	Clear.	Both terms of the equation must be numbers.
+r22.2	keep	$y 0 = \mathfrak{a}$	96	y, 0, equals, German a.	Initial value.
+r23.1	keep	$y(n') = \mathfrak{b}(y(n), n)$	96	The n are corrected but legible.	Recursion step.
+r22.5	keep	$y(a, 0) = \mathfrak{a}(a)$	97	Clear.	Initial value with parameter.
+r24.1	keep	$y(a, n') = \mathfrak{b}(y(a, n), n, a)$	97	Clear; last bracket at the edge.	Step with parameter.

@@ -1,0 +1,1 @@
+compute	proved by hand	97	hand proof, steps computed	R270: stated, proof supplied by a reader	-	17	For a premise without free variables the premise can be put before every line of a derivation, so two formulas are deductively equal exactly when the equivalence of their closures is derivable (derivability taken with bound formula variables on both sides).

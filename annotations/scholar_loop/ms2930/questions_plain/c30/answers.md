@@ -1,0 +1,9 @@
+# Answers
+
+**Q88 (123 r10, r11, r18).** Rows enlarged. (a) The last bracket is (y,x): the y with its descender stands first. (b) Row 11 is (x)(y)(B(x,y) ~ A(x)); after A there is one x and then the two closing brackets. (c) Row 18: ~, a letter F, small lowered (x,y) in brackets, then A(x,y). The letter is the F of 121 r07/r14 ("function"), unlike the initial sign of 124 r02. Meaning: row 10 says that B is the converse of A, row 11 that B does not depend on its second place; row 18 abbreviates row 17 (single-valued and everywhere defined) as "A is a function". Whether F is typed as German or script is an editorial matter; the index is certain.
+
+**Q89 (124 r14.5).** Compared: abgeleitet, abgeschlossen, entsprechend, entspricht, schlecht, schon, gemacht, gebracht. The dot, the ge-stroke, the sch-loop and the -cht wedge give abgeschwächt. The w is not separately shown (no cutting of the word exists). Nothing represents -ochen. Meaning: the demand is weakened so that it can be expressed without identity; row 17 is that weaker condition.
+
+**Q90 (125 r08.1).** Compared: Hauptmangel, überhaupt, hiermit, hier, hierbei, hierdurch, hierzu. The form is that of hiermit; the one cutting of Haupt- is close but rounder and deeper. "Hiermit Definition von ...": the definition of "at most countable" is made by means of the chain just defined, and is not marked as a principal definition.
+
+**Q91 (125 r11.1).** Compared: Ableitung, Urteil, ursprünglich, Herstellung, Umformung, Umkehrung, Einteilung, Einsetzungs-, Vertauschungs-, Gleichungs-, Ausgangsformeln. -leitungs- and Formeln are well supported. The first sign is a hook with a level stroke, as ur-. Herleitungsformeln would be the commoner word and cannot be excluded; Gleichungs-, Vertauschungs-, Einsetzungs- and Ausgangs- do not fit. The row alone does not say which formulas are meant.

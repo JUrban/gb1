@@ -1,0 +1,7 @@
+## Q56 (047 r02.9, r02.15)
+Between the und-sign and the comma stands one connected outline, not two words. It has the long looped z of zu, a small ring (s) and the arch with angular foot that also ends the preceding ziehen. The cutting of übersehen has the same ring and ending; Untersuchung has the ring too, but its stem runs on into a long down-stroke. There is no cutting of suchen or zusehen itself. The reading is zusehen.
+
+r02.15 begins with a straight falling tick and a closed knot, followed by the arch of kommt. The single auskommt cutting and the cuttings of aus begin with an s-shaped hook, which is missing here. The tick and knot agree with the start of erst (er + s), so the prefix is (h)er-(au)s. The identical outline is on page 49, r21.3. There is no cutting of herauskommt; the reading rests on the strokes. For the argument: one goes through the combinations and sees whether a valid inference results.
+
+## Q57 (048 r19.5)
+After noch there is one straight slanting stroke from the base line far down through the underline. In r10 of the same page the same stroke in the same low position stands twice between letters (P für B, S für A-bar). The cuttings of für and nicht are both bare slanting strokes, and only the position separates them; the position here is that of für. So the sentence asks which further figures can be derived from the main figures; it does not deny anything. The blotted first word of the sentence (r17.1, Wie in the transcription) was not asked about and I did not settle it; für goes better with Was.

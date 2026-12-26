@@ -1,0 +1,20 @@
+round	token	direction	question or observation	ink	decision
+1	r01.1	ink→argument	Is F a letter of the mathematics?	A pole with two short bars at its upper right, larger than a letter, joined by a line to "Zu S. 21.!"; page 32 (zu S. 25, zu S. 28) and page 33 have poles of the same kind with bars or caps.	open
+1	r02.1	argument→ink	nämlich or insbesondere?	Wave, tall stroke, small loop, rising end stroke; same as the gallery cuttings; "insbesondere" would end in an e-loop.	keep
+1	r03.11	ink→argument	Which letter?	A crossed, looped capital on a slanted shaft, the same six times on the page.	keep
+1	r04.5	argument→ink	dieses (Prädikat), es, or a name?	Plain sign of diese-, no ending; ending not written.	keep
+1	r07.9	ink→argument	Same shape as in r04 and r06?	Sign of auf joined to that of das.	keep
+1	r07.11	ink→argument	Is it "folgende"?	Long start stroke, small u-wave, r-sign, e-loop; equal to the gallery cutting.	keep
+1	r07.15	ink→argument	Is the figure 1 struck out?	The figure 1, crowded and touched by the stroke of the insertion mark that follows.	keep
+1	r07.15+	ink→argument	What is the sign above the end of the line?	Above the line, in the fork of an insertion mark standing after the 1: an e-loop with a thick s-knot below it, exactly the sign for this word on page 30 (r15, "das daraus logisch gebildete"). The reading has nothing for it.	change
+1	r08.11	ink→argument	betrachtetes or vorgelegtes?	be-, tr with tall zigzag, raised end ring for -es; like the gallery cutting of "betrachteten".	keep
+1	r11.4	argument→ink	zum or zur?	A cancelled sign, then z-shaft with m-hook.	keep
+1	r11.10	argument→ink	Singular or plural?	z-shaft with a dot, without the n-wave that this word has on page 33 r18; ending not written.	keep
+1	r12.2	ink→argument	so or sowohl?	s-ring with open hook.	keep
+1	r12.14	ink→argument	Does the noun fit "haben den ... von Ordinalzahlen"?	Long k-arc, r-wave, tall t-stroke at the edge.	keep
+1	r19.3	ink→argument	reihenfolge?	b/r-stroke with long line and hook, then the f-stroke of folge.	keep
+1	r22.1	ink→argument	Is the second index 2 or 11?	a with index 1, a with index 11 (two strokes), three dots, a with a heavily overwritten k; no commas.	keep
+1	r22.5	ink→argument	Is the last index m or k?	b with index 1, b with index 11, faint dots, b with a wavy index like m.	keep
+2	r15.1	argument→ink	Where is the verb of "es ... vorgelegt"?	slip? Short bar ending in a ring, the same as r18.2; no sign for "sei" beside or above it.	keep
+2	r15.2	argument→ink	eine or sei?	slip? One short high flat bar, the same as "eine" on page 32 r10; "sei" would be a longer rising stroke.	keep
+2	r18.4	argument→ink	Is "werden" written?	slip? ge-, z-loop, long rising t-stroke, then directly the comma; no c-shaped sign for "werden".	keep

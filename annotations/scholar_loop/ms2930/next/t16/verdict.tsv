@@ -1,0 +1,1 @@
+compute	proved by hand	98	hand proof, steps computed	R150: stated, proof supplied by a reader	-	16	Replacement holds in contexts of any depth, quantifiers included, by induction on the formula, provided A ~ B is provable and the result is a formula (x not in B(a)); neither condition is written at the place on p. 71.

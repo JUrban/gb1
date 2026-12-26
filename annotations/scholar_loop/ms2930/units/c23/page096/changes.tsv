@@ -1,0 +1,25 @@
+r01.1	keep	$\mathfrak{A}(x,u,v)$	95	read sign by sign, agrees with what is typed; the brace spans (Ey)(Ez)(w)B(…) in r03	names the part that takes the place of A(x,u,v) of p. 95
+r02.1	keep	Anwendung	96	like the cuttings of Anwendung	
+r03.1	keep	$(Ex)(u)(v)(Ey)(Ez)(w) \mathfrak{B}(x,u,v,y,z,w)$	96	read sign by sign, agrees with what is typed; the six-place letter is the looped Gothic B of N6 and N7, not the C of N4; a struck-out letter before it	prefix (Ex)(u)(v)(Ey)(Ez)(w)
+r04.1	keep	ist	94	like the cuttings of ist	
+r04.2	keep	deduktionsgleich	97	like the cuttings of deduktionsgleich	
+r05.1	keep	$(x)(u)(v)((Ey)(Ez)(w) \mathfrak{B}(x,u,v,y,z,w) \to A(x,u,v))$	97	read sign by sign, agrees with what is typed; the six-place letter is the looped Gothic B of N6 and N7, not the C of N4	lemma of p. 95 applied
+r06.1	keep	$\to (Ex)(u)(v) A(x,u,v)$	97	read sign by sign, agrees with what is typed	
+r07.1	keep	Umformung:	97	like the cuttings of Umformung	
+r08.1	keep	$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(\mathfrak{B}(x,\dots,w) \& \overline{A(x,u,v)})$	96	read sign by sign, agrees with what is typed; bar over A(x,u,v) only; the six-place letter is the looped Gothic B of N6 and N7, not the C of N4	negation of the antecedent
+r09.1	keep	$\vee (Ex)(u_1)(v_1) A(x,u_1,v_1)$	95	read sign by sign, agrees with what is typed; an arrow-like mark above (u_1)(v_1) without meaning for the formula	u, v renamed so that the all-signs can be drawn forward
+r10.1	change	$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(u_1)(v_1)((\mathfrak{B}(\dots w) \& \overline{A(\dots)}) \vee A(x,u_1,v_1))$	94	the formula as typed, but one formula and without doubt: two opening brackets before B (the outer one traced twice), one closing after the barred member, two at the right edge; the last indices are blotted but legible	the prenex form of r08 v r09; tokens 2 to 6 are pieces of the same formula
+r10.2	change	-	90	part of r10.1	
+r10.3	change	-	90	part of r10.1	
+r10.4	change	-	90	part of r10.1	
+r10.5	change	-	90	part of r10.1	
+r10.6	change	-	90	part of r10.1	
+r11.1	keep	ebenso	96	like the cuttings of ebenso	
+r11.2	keep	ist	95	like the cuttings of ist	
+r12.1	keep	$(Ex)(Ey)(u)(v)(Ez)(w) \mathfrak{B}(x,u,v,y,z,w)$	96	read sign by sign, agrees with what is typed; a blot before (Ez); the six-place letter is the looped Gothic B of N6 and N7, not the C of N4	second example: two existence signs before the all-signs
+r13.1	keep	deduktionsgleich	97	like the cuttings of deduktionsgleich	
+r13.2	keep	mit	96	like the cuttings of mit	
+r14.1	keep	$(Ex)(Ey)(Eu)(Ev)(Ez)(w)(u_1)(v_1)\{(\mathfrak{B}(x,u,v,y,z,w)$	96	read sign by sign, agrees with what is typed; brace, then round bracket; a brace-like line leads on to r17	
+r17.1	keep	$\& \overline{A(x,y,u,v)}) \vee (A  x,y,u_1,v_1)\}$	94	read sign by sign, agrees with what is typed; slip? he writes (A x,y,u_1,v_1) with the bracket before the letter; a first version without y is struck out above	A now has four arguments x,y,u,v, since two existence signs precede (u)(v)
+r18.7	doubt	die	84	straight stem with a loop at the top like the cuttings of die; the cuttings of der have a bent foot	"hinter die Seinszeichen gebracht" (motion, plural)
+r21.9	doubt	die	84	fused with auf, the same sign as "auf die" on p. 97 r18	"in Hinsicht auf die Erfüllbarkeit"

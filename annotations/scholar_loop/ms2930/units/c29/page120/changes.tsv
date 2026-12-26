@@ -1,0 +1,14 @@
+r02.1	doubt	Formeln	80	arch with small loop and a short -n: same as the cuttings of "Formeln"; the only cutting of "formulieren" is this very kind of outline and is not longer	"Formulieren wie folgend" is no sentence; "Formeln wie folgende:" announces r03
+r02.3	doubt	folgende	65	same as the cutting of "folgende"; "folgend" cutting is alike (ending not written apart)	grammar after Formeln wie
+r03.1	doubt	$(X)(EY)(x)((\overline{X(x)} \lor \overline{Y(x)}) \,\&\, (X(x) \lor Y(x)))$	94	two strokes for the opening bracket, two brackets at the end; the last two arguments are the same crossed x as the first two; v between them; the bracket before & is retraced	with a free a the prefix (x) would not reach the second conjunct; with x it says: every X has a complement Y
+r05.12	doubt	-	88	a word crossed out by three slanting strokes; what is under them has a long descending stem and an arch; "keine" is a flat line with a hook	formulas of the first stage carry free formula variables, that is what distinguishes them; "with no free formula variables" would leave only formulas of predicate symbols
+r11.1	keep	$\to Y(x,z))$	97	arrow, Y(x,z), one large bracket; closes the bracket opened in r10 before Y(x,y)	end of the transitivity clause; the T row r10 already contains it
+r12.1	doubt	$\&\,(x)(Ey)Y(x,y)]$	92	after Y(x,y) only the square bracket	the round bracket was already closed in r11
+r13.9	doubt	eine	85	a single short level stroke as in r05.6 and r13.5; "einer" has a wave	Abbildung (des Bereichs) auf eine echte Teilmenge
+r13.10	keep	echten	60	same outline as the only cutting; ending not written apart	with "eine" one says echte; ending not written
+r14.1	doubt	$(EY)\{(Ex)(y)\,\overline{Y(y,x)} \,\&\,(x)(y)(u)(v)[Y(x,u)\,\&\,Y(y,u) \,\&\, Y(v,x) \seq Y(v,y)]$	96	four quantifiers (x)(y)(u)(v), three atoms Y(x,u), Y(y,u), Y(v,x); r15 begins with the arrow and Y(v,y) and a square bracket	transitivity instead would not define infinity: it holds for a domain of two things (Y(1,2), Y(2,2)); the ink has one-to-one-ness without identity, the same formula as on p. 124
+r15.1	doubt	$\&\,(x)(Ey)Y(x,y)\}$	92	after Y(x,y) only the curly bracket	brackets match
+r17.6	doubt	$X]$	90	a square bracket after X at the edge	closes the bracket opened after (EY) in r16
+r18.4	doubt	als	90	double loop as in all four cuttings of "als"; "alle" has one loop and a level end	"all formulas for the predicates" is not what follows; the next page needs one formula
+r18.5	doubt	Formel	88	ends in the filled loop of "Formel", without the -n of the cuttings of "Formeln"	equivalence of two sets as a formula for the predicates belonging to them
+r18.8	keep	zugehörige	60	one outline, no cutting from elsewhere	ending not written; grammar: zugehörigen

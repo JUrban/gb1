@@ -1,0 +1,9 @@
+round	token	argument→ink or ink→argument	question or observation	what the ink shows	outcome
+1	r06.1	ink→argument	machine reading in doubt as a whole	all signs and brackets as typed	keep
+1	r07.1	ink→argument	brackets and second quantifier	(Ex) written over (x); double bracket	keep
+1	r14.1	argument→ink	S11 needs (x)B(x) and both brackets	there	keep
+1	r16.4	ink→argument	Schlussfiguren, Schlussweisen?	like Schlussfigur	keep
+1	r21.1	ink→argument	dot before ~	thick dot, no counterpart in r22; without meaning for the formula	keep
+1	r24.2	argument→ink	"Vergleich beides durch" has no construction: beider, beiderseits, beides, beidemal?	hump and filled loop after beide	open
+2	r24.2	argument→ink	arrow from both formulas: "both times" fits; compare einmal	ending identical with einmal; the -seits words have a long upstroke, absent here	change
+2	r24.1	argument→ink	Vergleich or Nachweis?	like Vergleich	keep

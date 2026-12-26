@@ -1,0 +1,1 @@
+stands, with a gap	95	5, second model (D1, but not D2W): the levels are pairwise disjoint 'because on N never K(x,x)'	yes	2	11	All results are right; the disjointness of the levels does not follow from irreflexivity (n -> n+1, n+2 is a counterexample to the inference) but from section 2, 2 by descent to E, which closes the gap.

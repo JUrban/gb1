@@ -1,0 +1,21 @@
+r16.10	change	$\mathfrak{F}$	98	German F, same as page 17 r19 and page 19 r03	𝔘 is replaced in 𝔉; r17 is the result
+r10.5	change	einsetzen	85	one outline like the cutting; only the capital is wrong	verb: "indem wir für A einsetzen"
+r10.10	change	einsetzen	93	"ein" and "setzen" side by side	for B is put C
+r06.2	keep	und	88	like "und" in r01, r07, r08; "aus" and "in" look different	slip? one expects "in" or "aus" A→(B→A); as it stands: by substitution, and by the formula
+r08.6	keep	wir	95	same as cuttings	erhalten wir ferner
+r08.7	keep	ferner	95	same as cuttings	second consequence of K
+r09.1	keep	$C \to (A \to (B \to A))$,	98	sign by sign	derived in r10–r12
+r10.1	keep	indem	95	"in" with raised "dem", as the cutting from page 3	gives the substitution
+r10.6	keep	$A \to (B \to A)$	98	sign by sign	K for A
+r10.11	keep	$C$,	98	Latin C with comma	C for B
+r11.3	keep	$(A \to (B \to A)) \to \{C \to (A \to (B \to A))\}$	98	sign by sign, braces as typed	instance of K
+r12.3	keep	braucht	85	small raised sign, as in the cuttings	und nun braucht nur noch …
+r13.5	keep	die	92	joined to "in"	in die Formel
+r13.7	keep	$C \to (A \to (B \to A))$	98	sign by sign	as derived
+r14.6	keep	$\mathfrak{A}$,	98	German A after a colon	for C and B
+r14.8	keep	setzen	95	inserted above the line with "wir"	fits
+r14.13	keep	$\mathfrak{B}$,	98	German B after a colon	for A
+r15.1	keep	$\mathfrak{A} \to (\mathfrak{B} \to (\mathfrak{A} \to \mathfrak{B}))$	98	sign by sign	result of r14
+r17.1	keep	$\{\mathfrak{A} \to (\mathfrak{B} \to (\mathfrak{A} \to \mathfrak{B}))\} \to (\mathfrak{A} \to \mathfrak{B})$	98	sign by sign; closing brace written over a parenthesis	𝔉 with 𝔄→𝔅 for 𝔘
+r18.3	keep	liefert	94	same as r07 and page 20 r01	modus ponens
+r18.12	keep	$\mathfrak{B}$.	98	German B	end of the proof

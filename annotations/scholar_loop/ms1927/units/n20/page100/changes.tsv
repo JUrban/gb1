@@ -1,0 +1,24 @@
+r01.2	keep	$Ag \to A \varepsilon_f Af$	96	g with long loop, epsilon with subscript f, Af.	Choice axiom one type higher.
+r02.3	keep	auswahlgleichheit	92	Outline auswahl as in r01, then gleich with a joined descending ending.	Names the formula of r03.
+r03.1	keep	$(g)(Ag \rightleftarrows Bg) \to (a)((\varepsilon_f Af)(a) = (\varepsilon_f Bf)(a))$	94	(a) and the large bracket run into the arrow; all signs present.	Extensionality of choice; equality of functions is expressed argumentwise.
+r04.1	keep	dieses	90	diese + s-loop.	das Axiom.
+r04.2	keep	können	88	High arch as in kann; ending not written.	wir requires the plural.
+r05.3	keep	zahlenmenge	90	Written above the struck phrase, set off by insertion strokes.	The set to be ordered consists of numbers.
+r06.4	keep	zahlvariablen	88	Two outlines, zahl and variabl; ending not written.	f(a,b) has two number arguments.
+r08.1	keep	$f(a,b) = 0$	97	Clear zero with tail.	Value for non-members.
+r09.2	keep	wenn	93	Small wenn sign under the line below f(a,a)=1.	The condition is written under the formula and belongs to it.
+r09.4	keep	zur	94	zu with r-hook.	zur Menge.
+r09.5	keep	menge	95	Same outline as in r08.	Members get value 1 on the diagonal.
+r09.6	keep	gehört	94	Same outline as in r08, with final t.	As r08.
+r09.9	keep	$a \prec b$	95	Order sign with a horizontal tail to the left.	Order relation, not <.
+r10.1	keep	$a \succ b$	95	Mirror image with the tail to the right.	Value 3 is the converse of value 2.
+r10.7	keep	sowohl	90	so + wohl, underlined insertion after the brace.	Both cases presuppose membership.
+r11.13	keep	oder	85	Open bowl with e-loop: oder, not und.	sonst 1: the alternative value.
+r12.12	keep	$\mathfrak{A}(h,f)$	96	German A, h, f, doubly underlined.	Abbreviation used in r19.
+r15.4	keep	$h(a) = 1 \to f(a,a) = 1$	96	All signs clear.	Segment is a subset of the ordered set.
+r16.1	keep	$h(a) = 1 \& f(a,b) = 3 \to h(b) = 1.$	95	a and b overwritten heavily, value 3 is plain.	f(a,b)=3 means a after b, so the segment is closed downwards.
+r17.1	keep	$(h(a) = 0 \vee h(a) = 1.)$	96	Bracketed; disjunction sign thickened.	h is a characteristic function.
+r20.1	keep	$\& (Ea)(h(a) = 0 \& f(a,a) = 1)$	96	& stands under a struck arrow and quantifier.	The segment is proper.
+r23.1	keep	$\to (Ea)(b)(h(b) = 0 \& f(b,b) = 1 \rightleftarrows (f(a,b) = 1 \vee$	95	All signs and brackets seen; a, b in this order.	a is the least member outside the segment.
+r24.1	keep	$f(a,b) = 2))\}$	96	2 clear; two round brackets and one curly bracket.	Value 2 is a before b.
+r25.4	keep	folgt	90	f-l with final upstroke; dots of ink on a faded row.	A first element follows on every (proper) segment.

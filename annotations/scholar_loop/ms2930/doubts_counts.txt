@@ -1,0 +1,16 @@
+formula, the ledger: allowed: 15
+formula, the ledger: allowed, contradicted, required: 1
+formula, the ledger: no line: 9
+formula, the ledger: required: 23
+formula: one arm only: 2
+formula: read alike twice: 27
+formula: two readings: 19
+lines: 143
+lines, row type -: 1
+lines, row type M: 7
+lines, row type T: 135
+questions: 90
+questions with a line on the rows asked about: 88
+word: one arm only: 5
+word: read alike twice: 83
+word: two readings: 7

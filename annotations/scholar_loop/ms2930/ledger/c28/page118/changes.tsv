@@ -1,0 +1,3 @@
+r02.5	doubt	$(x)(A(x) \lor \overline{A(x)})$	97	after the small bracket of the last (x) a long closing bracket, as tall as the opening one, reaching up to the negation bar	L45
+r03.6	doubt	$(X)(x)(X(x) \lor \overline{X(x)})$	97	long closing bracket at the right end, clear of the negation bar	L46
+r10.1	doubt	$(y)(A(y) \lor \overline{A(y)})$.	97	long closing bracket after the barred term, then a point	L47

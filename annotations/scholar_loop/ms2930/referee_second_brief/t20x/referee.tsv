@@ -1,0 +1,1 @@
+stands, with a gap	96	Lemma, case 6	yes	0	8	Case 6 infers that the variable is not in P -> U from the condition on the given step, which speaks only of U; that it is not in P needs the hypothesis that P is closed, which the lemma has, so the gap closes in one clause and the theorem is right.

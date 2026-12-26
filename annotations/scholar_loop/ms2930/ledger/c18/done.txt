@@ -1,0 +1,1 @@
+92 claims listed; 88 PASS; 3 FAIL; 1 not checkable; 2 repairs shown in the ink (page 75, r04.1+ and r23.6+)

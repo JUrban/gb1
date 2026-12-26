@@ -1,0 +1,2 @@
+r05.1	change	${\rm I.} \left\{ \begin{array}{lr} A \seq (B\seq A) \\ (A \seq (A \seq B)) \seq (A \seq B) \\ (A \seq (B \seq C)) \seq (B \seq (A \seq C)) \\ (B \seq C) \seq ((A \seq B) \seq (A \seq C)) \end{array} \right.$	97	fourth line of the brace reads ((A -> B) -> (A -> C))	Kettenschluss with the premise B -> C first
+r12.1	change	$(A \seq B) \seq ((B \seq A) \seq (A \sim B))$	98	last letter is B, as the other B of the row	third formula of the equivalence group

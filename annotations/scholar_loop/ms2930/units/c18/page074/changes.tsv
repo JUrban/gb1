@@ -1,0 +1,73 @@
+r03.5	doubt	Seinszeichen	70	raised "eins" + zeichen: the very outline which the transcription renders "Seinszeichen" on pp. 75 and 97 (four cuttings); the ink does not separate the two words	(Ex) is the Seinszeichen everywhere else, also p. 75 r03; a matter of uniform rendering
+r04.6	doubt	Seinszeichen.	70	the same outline as r03.5	as r03.5
+r05.1	change	Besondere	60	the same outline as p. 72 r12.1: straight slanting stroke, filled loop at the foot, exit to the right. The cuttings of "dieselbe" have the loop at the TOP of the stroke and a flat wave at the foot; the cutting of "besonders" has the loop at the foot	S2: headline of the new pair of rules; "dieselbe Regel" would also make sense
+r05.2	keep	Regel	93	same as cuttings (singular)	fits; nothing hangs on it
+r05.3	keep	für	95	same as cuttings	fits; nothing hangs on it
+r05.4	keep	Konjunktion	96	same as cuttings	fits; nothing hangs on it
+r05.5	keep	und	95	same as cuttings	fits; nothing hangs on it
+r05.6	keep	Disjunktion	96	same as cuttings	fits; nothing hangs on it
+r05.7	keep	:	70	a dash over a dot; colon or dash	fits; nothing hangs on it
+r05.8	keep	zunächst	90	same as cuttings; "diese" has the cross-stroke higher and begins differently	S2
+r05.9	keep	Formeln.	95	same as cuttings	fits; nothing hangs on it
+r06.1	keep	$(x)(A(x) \& B(x)) \sim ((x) A(x) \& (x) B(x))$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S2
+r07.1	keep	$A(a) \& B(a) \to A(a)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed; struck-out "(x)" before it	S3
+r08.1	keep	dieses	95	same as cuttings of "dieses"	S4
+r08.2	keep	ist	93	small raised sign, as in the cuttings of "ist"	fits; nothing hangs on it
+r08.3	keep	dual	92	same as the cutting of "dual" (p. 15)	S4: the half r07 to r11 dualises into r27 to r30
+r08.4	keep	umformbar.	92	um + form as in the cuttings of "Umformung", with -bar as in "überführbar"	S4
+r09.1	keep	$(x)(A(x) \& B(x)) \to (x) A(x)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S3
+r10.1	keep	ebenso	95	same as cuttings	S3
+r10.2	keep	$(x)(A(x) \& B(x)) \to (x) B(x)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed; bar below	S3
+r11.1	keep	$(x)(A(x) \& B(x)) \to (x) A(x) \& (x) B(x)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S3
+r11.2	keep	also	93	bracket, then the outline of the cuttings of "also"	S4
+r11.3	change	untere Ableitung	85	two outlines: the first is "unter" exactly (four cuttings, also Untersatz, Unterscheidung), the second, with its initial dot, is "Ableitung" exactly (four cuttings); ending of "untere" not written	S4: since r07-r11 can be dualised, the derivation further down (r27-r30) need not be given
+r12.1	keep	nicht	95	long stroke, as in the cuttings of "nicht"	S4
+r12.2	keep	expl.	96	in longhand "expl."	explizit
+r12.3	keep	nötig.)	85	begins like "notwendig" (n + t), without -wend; full stop and closing bracket	S4
+r13.1	keep	$A(a) \to (B(a) \to (A(a) \& B(a)))$	96	the & is written over another sign; three closing brackets	S5
+r13.2	keep	einfacher:	90	like the cutting of "einfachere", colon after it	S6: heading of the right-hand column
+r14.1	keep	$(x) A(x) \to A(a)$	95	read sign by sign from the row: letters, brackets, bars and arrows as typed	S6
+r15.1	keep	$(x) A(x) \to A(a)$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S5
+r16.1	keep	$(x) A(x) \to (B(a) \to A(a) \& B(a))$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S5
+r16.2	keep	$(x) B(x) \to B(a)$	95	read sign by sign from the row: letters, brackets, bars and arrows as typed	S6
+r17.1	keep	$B(a) \to ((x) A(x) \to A(a) \& B(a))$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S5
+r17.2	keep	$(x) A(x) \& (x) B(x)$	93	second "(x)" written over something	S6
+r18.1	keep	$\to A(a) \& B(a)$	95	read sign by sign from the row: letters, brackets, bars and arrows as typed	S6
+r19.1	keep	$(x) B(x) \to B(a)$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S5
+r20.1	keep	$\to (x)(A(x) \& B(x))$	95	read sign by sign from the row: letters, brackets, bars and arrows as typed	S6
+r22.1	keep	$(x) B(x) \to ((x) A(x) \to A a \& B a)$	96	he writes "Aa & Ba" without brackets round the arguments	S5
+r23.1	keep	$\to (x) A(x) \to (x)(A(x) \& B(x))$	95	no brackets round "(x)A(x) -> (x)(...)"	slip? to be read (x)B(x) -> ((x)A(x) -> (x)(A(x) & B(x))), as r22 shows; S5
+r23.2	keep	diese	93	same as cuttings	S6: this (derivation)
+r23.3	keep	ist	90	small raised sign as in the cuttings of "ist"	fits; nothing hangs on it
+r23.4	change	dualisierbar.	75	begins with the outline of "dual" (cuttings p. 15 and "duale"), then a small s-loop, then -bar; "ableitbar" would begin with a dot and "leit", and there is neither	S6: the short proof dualises line by line into r25, r26; says the same as r08
+r24.1	keep	$(x) A(x) \& (x) B(x) \to (x)(A(x) \& B(x))$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S5, S6
+r25.1	keep	$A(a) \vee B(a) \to (Ex) A(x) \vee (Ex) B(x)$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed; struck-out "(x)A(x)" before it	S7
+r26.1	keep	$(Ex)(A(x) \vee B(x)) \to (Ex) A(x) \vee (Ex) B(x)$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S7
+r27.1	keep	$A(a) \to A(a) \vee B(a)$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed; an angular bracket opens before it and closes after r30	S8
+r28.1	keep	$(Ex) A(x) \to (Ex)(A(x) \vee B(x))$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S8
+r29.1	keep	$(Ex) B(x) \to (Ex)(A(x) \vee B(x))$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S8
+r30.1	keep	$(Ex) A(x) \vee (Ex) B(x) \to (Ex)(A(x) \vee B(x))$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S8
+r31.1	keep	Bedeutung	95	same as cuttings	S9
+r31.2	keep	als	95	same as cuttings	fits; nothing hangs on it
+r31.3	keep	assoziativen	85	as-o-z ... -tiven, the ending as in "konjunktiven", "distributiven"; no cutting	S9
+r31.4	keep	und	93	same as cuttings	fits; nothing hangs on it
+r31.5	keep	kommutativen	85	k-m ... -tiven; no cutting	S9
+r31.6	keep	Gesetzes.	95	same as cuttings of "Gesetzes"	fits; nothing hangs on it
+r31.7	keep	(einfache	90	like the cutting of "einfachere"; opening bracket	S9
+r31.8	keep	inhaltliche	95	same as the cutting of "inhaltliche"	fits; nothing hangs on it
+r32.1	keep	Beispiele!)	95	same as the cutting of "Beispiele"	S9
+r33.1	keep	Ausdehnung	95	same as the cutting; a loop and stroke put r33 between "als" and "assoziativen" of r31	S9: "Bedeutung als Ausdehnung des assoziativen und kommutativen Gesetzes"
+r33.2	keep	des	92	same as cuttings of "des"	fits; nothing hangs on it
+r34.1	keep	die	95	same as cuttings	fits; nothing hangs on it
+r34.2	keep	Formeln	95	same as cuttings	fits; nothing hangs on it
+r34.3	keep	gelten	93	same as cuttings of "gelten" (g-l-t); -en hook not visible	S10
+r34.4	keep	nicht,	95	same as cuttings	S10
+r34.5	keep	wenn	93	same as cuttings	fits; nothing hangs on it
+r34.6	keep	$(x)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	fits; nothing hangs on it
+r34.7	keep	mit	95	same as cuttings	fits; nothing hangs on it
+r34.8	keep	$\vee$	95	a sign blotted out before the v	S10
+r34.9	keep	$(Ex)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	fits; nothing hangs on it
+r34.10	keep	mit	95	same as cuttings	fits; nothing hangs on it
+r34.11	keep	$\&$	96	read sign by sign from the row: letters, brackets, bars and arrows as typed	S10
+r34.12	keep	zusammengenommen	95	same as the cuttings of "zusammen" and "genommen"	S10
+r34.13	keep	werden.	75	c-shaped sign: "werden" and "wird" look alike	"wird" would fit "(x) mit v, (Ex) mit &" as well

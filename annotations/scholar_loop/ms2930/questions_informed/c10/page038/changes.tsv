@@ -1,0 +1,5 @@
+r06.4+	change	$a_0 \to a_k$	98	plainly written right of the colon, above the formula of r07, joined to it by a brace	the closed system includes the sentences from a_0
+r07.2+	change	$\Big\}\ k,n = 1,2,3\dots$	96	brace over both formulas, then k,n = 1,2,3 and dots	range of the indices
+r08.4	change	und	91	one s-shaped sign between the two outlines 'Sätze'; no 'die' beside it	trivial sentences and sentences got from 1)
+r08.5	change	-	95	no second outline	goes with r08.4
+r14.8	change	$a_{k+1} \seq a_k$	97	digit 1 without loop, as r02 and r20; unlike the l of r13	only neighbouring sentences remain

@@ -1,0 +1,2 @@
+r11.1	doubt	$(x)(y)(B(x,y) \sim A(x))$	98	after the bracket a B with (x,y), the sign ~, then A with (x) alone and one closing bracket; no A before B, no y in the last argument	L04
+r18.1	doubt	$\sim \mathfrak{F}_{(x,y)}A(x,y)$	92	stem with cross-stroke and hooked roof (no Latin capital F); (x,y) small and set low, then A(x,y) in full size	L08

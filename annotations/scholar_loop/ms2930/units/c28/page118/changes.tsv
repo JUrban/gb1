@@ -1,0 +1,18 @@
+r02.5	doubt	$(x)(A(x) \lor \overline{A(x)})$	97	long closing bracket at the end is there	the transcribed formula has one bracket too few
+r03.6	doubt	$(X)(x)(X(x) \lor \overline{X(x)})$	97	long closing bracket is there; both X are written over an original script A	as r02.5
+r04.3	keep	$(x)A(x)$	95	small x both times	agrees with the step
+r04.5	doubt	$(EX)(y)X(y)$.	95	after the struck-out (EX)(x)(A(x)): (EX)(y)X(y), both small letters with the long tail of his y; the x of the struck-out version has none	r08 has the same formula and its antecedent has y; the transcription (x) is an alphabetic variant, so nothing false, but not what stands there
+r06.3	keep	zweiten	93	like the cuttings, with the ordinal hook; a blotted sign follows	(EX)(y)X(y)
+r08.1	doubt	$(y)A(y) \seq (EX)(y)X(y)$	96	four small y, all with tail	literal instance of A(A) -> (EX)A(X) (p. 114) with A(A) = (y)A(y); with (x) on the right a renaming would come in between
+r09.2	keep	$A(c)$	94	script A(c)	agrees with the step
+r09.7	keep	$A(c) \lor \overline{A(c)}$,	95	bar over the second term only, comma	makes the antecedent derivable
+r10.1	doubt	$(y)(A(y) \lor \overline{A(y)})$.	96	closing bracket and a point are there	bracket as in r02.5; the point ends the sentence before "Diese Formel"
+r10.2	doubt	Diese	95	long f-like stem with cross stroke: "diese" (four cuttings); "die" is the short loop	"Diese Formel ist aber ableitbar" points to the formula just written, the antecedent
+r10.9	keep	das	95	same as cuttings, unlike "Hinterglied"	the antecedent is cut off
+r13.4	keep	vorigen	90	like the cutting of "vorigen"; a struck-out word stands before it	the assertion of validity used up to now
+r13.7	keep	Allgemeingültigkeit	95	same as cuttings	agrees with the step
+r13.12	keep	Beweisbarkeit	95	same as cuttings; underlined twice	key word of the passage
+r16.4	keep	$\frA(A,B,a)$	95	as typed	agrees with the step
+r17.1	doubt	$\frB(A,B,C,a,b)$	96	last letter: tall loop with foot, his b as in "a = b" (p. 116) and Sq(a,b), Z(b) (p. 117 r19); a cancelled Fraktur A stands before the formula	two individual variables a, b answer to (x)(y) in r18; e is not a letter used for variables here
+r18.2	keep	$(X)(Y)(x)\,\frA(X,Y,x) \sim (X)(Y)(Z)(x)(y)\frB(X,Y,Z,x,y)$	95	as typed; (x)(y) inserted above with a bow	closures of both formulas
+r20.1	keep	$(X)X \sim (X)(Y)(X\,\&\,Y)$.	95	as typed	closures of A and A & B

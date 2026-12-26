@@ -1,0 +1,26 @@
+r02.1	keep	$M \to P$	98	M, arrow, P; no bar over P	major premise of the first-figure syllogism a-i-i
+r02.2	keep	$-(M \& \overline{P})$	98	minus, bracket, M & P with a separate short bar over P	Brentano form of M→P: there is no M that is not P
+r03.1	keep	Ableitung	95	dot + outline as in all three cuttings	announces the derivation
+r03.2+	change	$+(S \& M)$ bzw $+(S \& M)$	95	in the box of r03, not typed: left "+(S & M)" with an inference stroke under it, then an outline like all cuttings of "bzw" (y-shape; unlike durch, oder, mit, aus), then right "+(S & M)", again with an inference stroke	second premise of both versions; without it the inference has only one premise
+r04.1	keep	$\overline{+(S \& P)}$	90	plus, (S & P), P WITHOUT a bar of its own; the long stroke above belongs to the inference, not a negation	conclusion "some S are P"
+r04.2	keep	$\overline{+(S \& P)}$	90	the same on the right; the note under the row ("P-bar") is wrong, there is no bar over P	conclusion of the Brentano version
+r05.1	keep	$-(M \& S \& \overline{P})$	98	minus, three members, bar over P only	intermediate step: from -(M & P̄) by -A / -(A & B)
+r06.1	keep	$(M \& S \& \overline{P}) \vee (M \& S \& P)$	95	struck by one long line; bar over the first P only	abandoned: splitting of M & S into two cases
+r07.1	keep	$+ M$	55	struck; plus, then a letter with several upright strokes: M rather than A	no argument, abandoned start
+r07.2+	change	(einfachste Schlüsse:	88	after the open bracket two outlines not typed: the first is the cutting of "einfachste" (p. 61) stroke for stroke, the second is "Schluss" as in its four cuttings; then a colon. Plural by grammar (ending not written)	four inference figures follow, the elementary ones from which the derivation is built; the bracket is closed in r13
+r08.1	keep	$-(A \& B)$	97	no bar	first premise of -(A&B), +A / +(A&B̄)
+r08.2	keep	$-(A \& B)$	97	no bar	first premise of -(A&B), -(A&B̄) / -A
+r09.1	keep	$+(A)$	97	plus, A in brackets	second premise, left figure
+r10.1	keep	$-A$	95	minus and A without brackets; stroke below is the inference stroke	premise of -A / -(A&B)
+r11.1	keep	$-(A \& \overline{B})$	95	right half, above the stroke: minus, bar over B	second premise of the right figure
+r11.4	keep	$\overline{+(A \& \overline{B})}$	95	left half, below the stroke: plus, short bar over B; the long stroke is the inference	conclusion of -(A&B), +A
+r12.1	keep	$\overline{-(A \& B)}$	93	minus, no bar over B; upper stroke = inference	conclusion from -A
+r12.4	keep	$+(A \& B)$	95	plus, no bar; inference stroke below	premise of +(A&B) / +A
+r13.1	keep	$\overline{-(A)}$	93	minus, (A), full stop, large closing bracket of the whole parenthesis; stroke above = inference	conclusion of the right figure
+r14.1	keep	$\overline{+ A}$	93	plus and a thickened A; stroke above = inference	conclusion from +(A&B)
+r25.5	doubt	Siehe	93	not shorthand but German cursive: S, i, e, h with long loop, e. Nothing in common with the two cuttings of "hinzu"	goes with "P. 54." (r24): "Siehe P. 54.", underlined, then the insertion sign F, which stands again before p. 54 r15
+r26.1	doubt	$(x + y)(x - y) = x^2 - y^2$	98	second factor plainly x - y, the same y as in the first	with x - 2 the identity is false
+r27.1	doubt	$(f(u) + g(u))(f(u) - g(u)) = f^2(u) - g^2(u)$	80	the argument is six times two short upstrokes open at the top; his a (p. 52 r02, r18, r19) has a closed bowl	indifferent: any argument letter serves
+r28.4	doubt	besondere	85	small b-like outline without the tail to the right that all cuttings of "dieselbe" have; like the cutting of "besonders" (ending not written)	the contrast is A as against A(a), A(a,b): mathematics has a separate notation for variable values and a separate one for variable functions
+r28.8	doubt	besondere	83	inserted above the line, the same b-like outline as r28.4; unlike "also", "so", "wie"	"besondere Bezeichnung für Variablenwerte, besondere für variable Funktionen"
+r29.1	keep	beliebig	82	resembles "belieb" of p. 82, unlike "bestimmt"	number of arguments is arbitrary, hence 0 is allowed (p. 52)

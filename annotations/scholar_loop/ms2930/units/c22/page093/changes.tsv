@@ -1,0 +1,60 @@
+r03.1	keep	$(x)(y)(A(x,y) \& B(x) \to A(x,y))$	93	& written over an arrow; after "B(x" a comma and a second argument blotted out, the bracket closes there; bracket after (y) closes at the end	instances in r04-r06 have B with one argument: agrees
+r04.1	keep	$A(1,2) \& B(1) \to A(1,2)$	98	sign by sign as typed; 1 written over in B(1)	x→1, y→2
+r05.1	keep	$A_{12} \& B_1 \to A_{12}$	98	indices 12, 1, 12	abbreviation of p. 83
+r05.2	keep	identisch	95	same outline as r11.4, r16.3 and the cuttings there	
+r05.3	keep	wahr	95	round hook, as the cuttings of "wahr"	
+r06.1	keep	$A(a,b) \& B(a) \to A(a,b)$	98	a, b clear; no index	free variables put back for the numerals
+r06.2	keep	usw	95	like all cuttings of "usw", unlike "so"	the binding of a, b by (x)(y) is left to the hearer
+r07.1	keep	dagegen	97	same as three cuttings	counter-example follows
+r08.1	keep	$(Ex) A(x) \to (x) A(x)$	98	no bars	
+r09.1	keep	$(x) \overline{A(x)} \vee (y) A(y)$	97	bar over A(x), not over (x); y in both places on the right	implication removed, second x renamed
+r10.1	keep	$(x)(y)(\overline{A(x)} \vee A(y))$	97	bar over A(x) only; one large bracket	
+r11.1	keep	$\overline{A_1} \vee A_2$	96	bar over A (index 1 hangs below it)	
+r11.2	keep	ist	96	same as cuttings	
+r11.3	keep	nicht	96	same as cuttings	
+r11.4	keep	identisch	96	same as cuttings	
+r11.5	keep	wahr.	96	same as cuttings	
+r12.1	keep	$\Phi(1)$	97	capital Phi with both serifs, no bar	
+r12.2	keep	wahr,	92	round hook; a little more angular than in r11	
+r12.3	keep	$\Phi(2)$	97	capital Phi; 2 written over; a struck-out A with an index above it	
+r12.4	keep	falsch.	96	same as cuttings; not Falschheit	makes the second disjunct false: counter-model
+r13.1	keep	$(Ex)(Ey) \mathfrak{A}(x,y)$	98	fraktur A	
+r14.1	keep	Funktionen	96	same	
+r14.2	keep	die	95	same	
+r14.3	keep	für	95	same	
+r14.4	keep	alle	95	same	
+r14.5	keep	argumentsysteme	92	first part = cuttings of "Argument", second part = cuttings of "System"	the function has several arguments, therefore systems of arguments; ending not written
+r14.6	keep	denselben	68	one small wave; the cuttings of "den" and of "denselben" (p. 6, 7) both look like it	"den Wert liefern" would lack the value; constancy is what the step needs
+r14.7	keep	Wert	97	same	
+r15.1	keep	liefern:	96	with the part in r14 = cuttings of "liefern", foot for -n; colon	
+r16.1	keep	$\mathfrak{A}(1,1)$	97	fraktur A, twice 1; the sign before it is struck out	
+r16.2	keep	muss	95	same as cuttings	
+r16.3	keep	identisch	95	same as cuttings	
+r16.4	keep	wahr	95	same as cuttings	
+r16.5	keep	sein.	95	same as cuttings	
+r17.1	keep	dann	92	like the cuttings of "dann" (and of "denn", which is written alike)	consequence, not reason
+r17.2	change	aber	86	sharp corner with a straight thick second stroke, like the four cuttings of "aber" and p. 92 r09.8; "wahr" in the same row (r17.7) is a round hook	"dann wahr ist auch ... identisch wahr" has the predicate twice; "Dann aber ist auch ..." as on p. 33, p. 42
+r17.3	keep	ist	96	same	
+r17.4	keep	auch	95	same	
+r17.5	keep	$(x) \mathfrak{A}(x,x)$	97	x twice	from the identity A(1,1) by A(a,a)
+r17.6	keep	identisch	92	the end is a loop without the cross stroke of the cuttings, otherwise the same	
+r17.7	keep	wahr,	95	round hook, comma	
+r17.8	keep	also	95	like the second and third cutting	
+r17.9	keep	auch	96	same	
+r18.1	keep	$(Ex) \mathfrak{A}(x,x)$	97	as typed	
+r18.2	keep	und	96	same	
+r18.3	keep	erst	95	same	
+r18.4	keep	Recht	90	no cutting; sharp foot and long loop, the beginning of "rechts" and "rechten"; "auch" has a rounded, doubled foot	"erst recht": from (Ex)A(x,x) to (Ex)(Ey)A(x,y) the claim gets weaker
+r18.5	keep	$(Ex)(Ey) \mathfrak{A}(x,y)$.	97	as typed; full stop	
+r19.1	keep	Beispiel:	96	same as r02.1	
+r19.2	keep	$(Ex)(Ey)(\overline{A(x)} \vee A(y))$	96	a struck-out sign before the large bracket; bar over A(x) only	
+r20.1	keep	was	95	same as cuttings	
+r20.2	keep	überführbar	95	same as cuttings	
+r20.3	keep	ist	95	same as cuttings	
+r20.4	keep	in	95	same as cuttings	
+r20.5	keep	$(Ex) \overline{A(x)} \vee (Ey) A(y)$,	97	bar over A(x) only	distribution of the signs over the disjunction, p. 74
+r21.1	keep	in	92	as r20.4	
+r21.2	keep	$\overline{(x)} A(x) \vee (Ex) A(x)$	97	bar over (x) only, second sign (Ex)A(x), y renamed to x	p. 75, rule (2)
+r22.1	keep	bzw	95	same as four cuttings	joins r21 and r23
+r23.1	keep	$(x) A(x) \to (Ex) A(x)$	98	as typed	
+r02.1	keep	Beispiel:	97	same; after it a struck-out start (x)(y) A(x,	

@@ -1,0 +1,4 @@
+r03.1	change	$(x)(a < x)$	97	(x), opening bracket, a, <, x, short upright closing bracket; the same signs as in the formula to the right with a and x exchanged	L06
+r05.2	change	$(x)(Ey)(x < y)$	97	(x), (E y) with the long tail of y, (x < y); the full stop stands apart at the right	L07
+r08.1	change	$(Ex)\frB(x) \seq \frA$	97	(E x), the letter B of r07 with (x), arrow, the letter A of r07	L09
+r19.2	doubt	$(Ex)(x = 0)$	97	the stroke starts left of 0 = 0 and runs under that whole formula, close to it: a stroke of inference between premise and conclusion, not a negation bar	L16

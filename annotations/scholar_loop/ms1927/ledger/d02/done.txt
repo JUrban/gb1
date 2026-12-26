@@ -1,0 +1,1 @@
+claims listed 53, PASS 50, FAIL 1, not checkable 2, repairs shown in the ink 0

@@ -1,0 +1,1 @@
+compute	proved	99	program checks a derivation	X66: stated, proof supplied by a reader (was open)	-	20	r30 follows from I 1, I 2, I 4 and (¬A→¬B)→(B→A) without I 3, by way of A→((A→B)→B); I 3 itself follows from these four too; without I 2, I 4 or the new formula the step fails even if r25 and r29 are granted.

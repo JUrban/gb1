@@ -1,0 +1,1 @@
+92 claims listed, 83 PASS, 6 FAIL, 3 not checkable, 5 FAILs repaired by 4 changes shown in the ink (p26 r02, p26 r12, p28 r03, p29 r09), 1 slip on the paper (p27 r05)

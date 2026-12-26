@@ -1,0 +1,8 @@
+# Page 1: argument (last version)
+
+* **S1** (r00–r05) If Hilbert has now undertaken a new foundation of mathematics, the occasion is not that the methods of pure mathematics are in discord or obscurity, as they were before rigorous methods and concept formations had been found in analysis, when a special mathematical tact was needed to carry out limit processes correctly. Status: `holds`. A disclaimer, not an inference.
+* **S2** (r06–r08) Today inference in arithmetic and analysis is a definite, sharp and teachable procedure, at least as regards understanding and checking the single steps. Status: `holds`; it is the reason for S1.
+* **S3** (r08–r11) So the newer foundational inquiries do not concern the working of mathematics but questions of methodical *inference*, bordering on philosophy through the problem what kind of knowledge pure mathematics is. Status: `holds` after r10.1 schlusses → schliessens.
+* **S4** (r12–r15) The strengthened impulse came from Dedekind and Frege, who both aimed to derive the principles of number theory from general logic. Status: `holds`.
+* **S5** (r16–r18) Both theories, in which the idea of the actual infinite underlying Cantor's set theory was pushed to the extreme, proved untenable through the paradoxes of set theory. Status: `gap`: one adverb after "so" is unread (r17.8). The read "ist" cannot stand, since the clause ends in "wurde"; the sense is not affected.
+* **S6** (r19, continued page 2 r00) The essential mathematical ideas of the theories could be preserved, and so there arose ... Status: `holds`. r20 is a pencil mark, unread; the heading above r00 is "Vorlesung", also pencil.

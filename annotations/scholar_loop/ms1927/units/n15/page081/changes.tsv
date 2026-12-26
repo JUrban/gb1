@@ -1,0 +1,60 @@
+r01.11	keep	aussage.	95	underlined	contrast of predicate and statement
+r01.14	keep	allerdings	95	as allerdings in the gallery	qualification: parameters are allowed
+r01.2	keep	$\varepsilon_a$	95	epsilon with subscript a	function of a predicate
+r01.8	keep	$\beta$	95	Greek beta with long descender	function of a statement
+r03.1	keep	$\beta(\mathfrak{A}a)$	95	beta(Gothic A a)	a statement with parameter a
+r03.10	keep	null	88	n-wave with final hook, after it a cancelled sign and ist above the line	value 0 for true
+r03.13	open	die | jene | diejenigen	65	fused with the preceding stroke of für: only a rise and a second down-stroke; no separate loop of die	die or jene; the relative clause follows
+r04.12	keep	$\mathfrak{A}$	93	re-inked Gothic A	value 1 where A is false
+r04.6	change	diejenigen	64	after the stroke of für stands an e-loop, then a rise and a second long down-stroke; this is the shape of dasjenige and derjenigen in the gallery, while die would be a single p-like sign, as in r03	the correlative of the following relative clause
+r05.1	keep	$\beta((a)\mathfrak{A}a)$	95	beta((a) Gothic A a)	truth value of the universal statement
+r05.9	keep	immer	93	re-inked 8-like sign, as immer in the gallery	reading of (a)
+r06.1	keep	$\beta((Ea)\mathfrak{A}a)$	95	beta((Ea) Gothic A a)	truth value of the existential statement
+r06.13	keep	erfüllt	80	er-stroke, f and rising t-stroke; without the predicate word	reading of (Ea)
+r06.17	keep	keines.	88	kein-arc with final s-loop	the opposite case
+r07.1	keep	$\neq$	95	equality sign with a slanting stroke	definiendum
+r07.4	keep	$\overline{=}$	94	equality sign under a long bar	definiens
+r09.10	keep	insbesondere	95	as insbesondere in the gallery	special case
+r09.13	keep	$0 \neq 0$	95	0, unequal sign, 0	special formula
+r09.4	keep	$\overline{\mathfrak{A}}$	95	bar over Gothic A	contradictory pair
+r09.8	keep	abgeleitet	95	dot, ge-stroke, leit with long t, as abgeleitet in the gallery	participle with werden
+r10.10	keep	$0 = 0$	95	no slanting stroke	the contradictory of 0 unequal 0
+r10.12	keep	was	95	open 0-form, as was in the gallery	relative clause
+r10.15	keep	$a = a$	95	clear	axiom of identity
+r10.17	keep	einsetzung	95	as Einsetzung in the gallery, joined to durch	0 for a
+r10.4	keep	$0 \neq 0$	95	0, unequal sign, 0	premiss of the converse
+r10.9	keep	dazu	80	d-loop joined to the zu-stroke	supplement
+r11.11	keep	$\overline{\mathfrak{A}}$	95	bar over Gothic A	contradiction derived
+r11.12	keep	ableiten.	72	slip? between the dot of ab and leit stands the ge-stroke, as in abgeleitet of r09, but the end is a detached small hook and not the t; literally abgeleiten	infinitive with können is needed
+r13.1	keep	widerspruchs	90	as the beginning of widerspruchsvoll in the gallery	the notion explained here
+r13.7	keep	beweisbarkeit	88	beweisbar followed by a long keit-stroke	provability
+r13.9	keep	$0 \neq 0$	95	0, unequal sign, 0; the whole sentence is underlined	the formula standing for contradiction
+r15.10	keep	$\varepsilon_a$	95	epsilon with subscript a	the symbol introduced
+r15.4	keep	bedingung	90	ding-form with ung-descender, as Bedingung in the gallery	names what is dropped
+r15.5	change	$Sol$	96	Latin letters S o l, written as in 80 r03 and r04, without argument	the condition that existence and uniqueness are proved is dropped
+r17.11	keep	auswahl	90	same outline as the first part of r22.2 and r30.3	choice in place of uniqueness
+r17.12	keep	postuliert	78	written in the margin below a cancelled insertion: p, o, s, t, u, l	verb of the vielmehr clause
+r17.3	keep	erstens	82	a cancelled sign before it; then r-loop, long rise and s-loop	answers to zweitens in r19
+r17.5	keep	eindeutigkeit	93	identical with eindeutigkeit as formed from eindeutig in the gallery plus keit-stroke	first half of the liberalisation
+r17.7	keep	vielmehr	94	as vielmehr in the gallery, a cancelled sign after it	contrast
+r17.9	keep	möglichkeit	95	as Möglichkeit in the gallery	with the next two words underlined
+r19.3	keep	$A \varepsilon_a A a$	95	A eps_a Aa	property of the epsilon term
+r19.5	keep	gefordert	95	as gefordert in the gallery	verb
+r19.8	keep	bedingung,	95	as Bedingung in the gallery	existence only
+r21.1	keep	axiom!	95	Axiom with exclamation mark	name of the axiom
+r22.1	keep	logisches	88	log-form with loop end, double underline	name of the axiom, as earlier in the lecture
+r22.2	keep	auswahl	90	the outline of r17.11	name of the axiom
+r23.1	keep	$(Ea) A a \to A \varepsilon_a A a$	93	(Ea)Aa -> A eps_a Aa; the second subscript is small	first form of the axiom of choice
+r23.4	keep	$A b \to A \varepsilon_a A a$	95	Ab -> A eps_a Aa, underlined	equivalent form without quantifier
+r25.12	keep	umfang	85	um-hook and f-stroke ending in a; underlined	the content of r28
+r25.16	keep	bestimmt	95	as bestimmt in the gallery	predicate of the clause
+r25.2	keep	nun	90	n with angular second part	the restriction that follows
+r25.3	keep	wollen	88	short raised stroke with heavy end, as wollen in the gallery	a requirement
+r25.5	keep	wenigstens	78	w-form, blotted middle, s-loop	uniqueness is weakened, not dropped
+r25.8	keep	$\varepsilon_a A a$	95	epsilon with subscript a	subject of the clause
+r25.9	keep	eindeutig	95	as eindeutig in the gallery	dependence on the extension alone
+r27.7	keep	$(1)$	95	figure 1 in brackets	formula (1) of the page before
+r27.9	keep	vorher	85	v-stroke with her-form	refers to the page before
+r28.1	keep	$(a)(A(a) \rightleftarrows B a) \to (\varepsilon_a A a = \varepsilon_a B a)$	95	A(a) with brackets, Ba without; the right side in its own brackets	extensionality of the epsilon symbol, now without Sol(A)
+r30.1	keep	axiom	95	the outline of r21.1	caption of r28
+r30.3	keep	auswahlgleichheit	80	Auswahl-form, then a heavily re-inked end with descender	name of the axiom, as earlier in the lecture

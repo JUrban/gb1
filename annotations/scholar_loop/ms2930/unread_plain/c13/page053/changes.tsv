@@ -1,0 +1,2 @@
+r08.3	change	$(b,c) \seq <$	97	After the sign < of token 2 stand (b,c), a long arrow, and a second < directly before the (a,c) of token 4.	The transitivity of <, written with the predicate symbol in front; the token supplies the second premise's arguments, the arrow and the predicate sign of the conclusion.
+r11.1	change	$<(a,b) \,\&\, <(b,a) \seq <(a,a)$	98	All signs are clear; the first < is faint and the second is blotted, both still recognisable.	The transitivity formula of r08 with a put for c, as r10 announces.

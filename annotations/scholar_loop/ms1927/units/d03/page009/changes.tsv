@@ -1,0 +1,32 @@
+r00.1	keep	natur	85	n-tick, long rise, flat top with hook; stands alone in the right margin and is continued by r02.	"die ... naturgemaesse Art".
+r01.6	keep	analysis	80	Dots of "an" and a rising a-l-s outline; the gallery has only a longhand cutting.	Title subject of the next pages.
+r02.2	keep	art	95	n-like tick and long rise: gallery "Art"; the same in r05.6.	naturgemaesse Art.
+r02.9	keep	begründen	80	b-hook, crossed g-r, d-loop; preceded by the same "zu" sign as in p. 7 r29.13.	"die Groessenlehre zu begruenden".
+r02.10	open	stetige | sogenannte	68	Round s-t head, tall narrow stroke up and down to the line; taller than "sagen" in r18.8. "stets", "stehen" have another shape. No cutting of "stetig" in the gallery.	A detached keyword before "Groessenreihe"; continuity (axiom 6) is the aim of the page.
+r02.12	keep	reihe	93	Deep tick, long arch, hook: the second half of "Zahlenreihe" (p. 8 r24, gallery); it belongs with the word before to one compound "Groessenreihe".	Row of magnitudes.
+r06.9	keep	$\alpha+\beta=\gamma$	97	Clear, gamma thickened.	A relation between three magnitudes.
+r08.4	keep	ungetrennte	85	s-like "un", g-stroke, t-r-n-t outline.	The relation is not split into + and =.
+r09.7	keep	$\alpha+\beta$	98	Clear.	Sign of the composition.
+r11.9	keep	und	97	Small s-hook between alpha and beta.	Two magnitudes are named.
+r11.11	keep	zwei	97	z-loop with long stroke to the right: gallery "zwei".	"sind alpha und beta zwei Groessen".
+r12.3	keep	$\alpha+\beta$	97	Clear.	Associativity and commutativity of the composition.
+r13.4	keep	$\alpha+\beta$	97	Clear.	Axiom 3 excludes a zero magnitude.
+r14.13	keep	addition	88	a-d-t outline as on p. 7 r32.6.	alpha arises from beta by adding a magnitude.
+r16.2	keep	$\beta$	95	beta written above a cancelled b, with an insertion stroke.	First case: alpha = beta+xi.
+r16.8	keep	$\beta$	95	beta before a cancelled b.	Second case: beta = alpha+xi.
+r18.14	keep	$\beta$	95	beta, then a cancelled b.	alpha greater than beta in the first case.
+r18.16	keep	bzw	95	y-like outline: gallery "bzw".	The converse way of speaking.
+r18.21	keep	umgekehrt	95	Small tick, g-stroke, k-r-t outline: same as the gallery.	Second case.
+r18.24	keep	fall	80	f-stroke with l and a small closing loop: "Falle" is possible.	"im zweiten Fall(e)".
+r19.9	keep	$<\alpha$	97	Clear.	Irreflexivity is axiom 3.
+r20.2	keep	1)	93	Inserted below the line with "und" and an insertion stroke.	Closure under + is needed for transitivity.
+r20.14	keep	$\alpha<\gamma$	97	Clear.	Transitivity.
+r21.4	keep	eindeutig	95	Long wave, d-loop, long rise with hook: gallery "eindeutig".	One is smaller, one greater, not both.
+r21.5	keep	immer	93	Loop crossed by a small stroke: gallery "immer".	Any two magnitudes.
+r21.17	keep	weiter	90	w-bow with long rise and r: like "weiteres" in the gallery.	A further consequence.
+r22.13	keep	5)	93	5, bracket, colon.	Axiom 5 follows in r23.
+r24.7	keep	dedekind	92	d-d-k-n-d outline, underlined.	Author of the cut axiom; p. 10 r01 has the adjective.
+r27.15	keep	grösste	95	Top stroke, down-stroke, raised crossed t.	First class: greatest element.
+r28.3	keep	kleinste	97	Same outline as p. 7 r30.4.	Second class: smallest element.
+r28.13	keep	erzeugt	85	z-loop with long rise; no gallery word.	The cut is produced by the magnitude.
+r25.4	keep	grössere	96	Top stroke, down-stroke, r-foot, ending.	Second class of the cut; that the classes are not empty is not said.

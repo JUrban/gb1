@@ -1,0 +1,18 @@
+The calculus (list of rules)	yes	pages 064 and 114 as transcribed	yes (whole.md, pages 064 and 114; the (EX) rules are the page's "corresponding rule"; page 114 has no photograph in the folder)
+The calculus (closed, cl)	yes	definition; "no rule acts on proper names"	yes (page 064: substitution is for variables only)
+Lemma, case 1 (basic formula)	yes	G -> (P -> G), Schlußschema	yes
+Lemma, case 2 (G is P)	yes	P -> P is identical	yes
+Lemma, case 3 (Schlußschema)	yes	(P->U) -> ((P->(U->G)) -> (P->G)), induction hypothesis for both lines	yes
+Lemma, case 4 (substitution)	yes	same substitution in P -> Gj; P has no free variable	yes (fails for open P: A, not-A)
+Lemma, case 5 (all-schema)	yes	importation, schema, exportation; variable not in U by the rule's condition, not in P because P is closed	yes (fails for open P: A(a), (x)A(x))
+Lemma, case 6 (Eins-schema)	yes	exchange of antecedents, schema, exchange back; variable not in P -> U	yes
+Lemma, case 7 (converse rules of page 114)	yes	importation or exchange, then the rule, which has no condition	yes (the changing back afterwards is not mentioned but is the same as in 5 and 6)
+Lemma, case 8 (renaming)	yes	rename in the part G; rename in P beforehand if there is a clash	yes (the precaution is not even needed: P stands beside G, never inside its scope; if it is used, P is renamed back at the end)
+Theorem => (cl A gives A)	yes	(x)A(x) -> A(a) with substitution; converse rule with a derivable antecedent	yes
+Theorem => (A gives B, then cl B by binding)	yes	hypothesis; "by binding"	yes (binding without antecedent is the schema with the derivable antecedent named one sentence earlier; pages 067 and 115 have it as a rule)
+Theorem => (cl A -> cl B)	yes	the lemma, cl A closed	yes
+Theorem => (cl B -> cl A, equivalence)	yes	"in the same way", from the other half of deductive equality	yes (the case is the same with the letters exchanged)
+Theorem <=	yes	bind A to cl A, detach cl B with the equivalence, drop to B; likewise back	yes
+A limit (first stage gives the equivalence)	yes	the theorem; first-stage derivations are derivations of the second stage	yes
+A limit (the way back gives only the second stage; Peano example)	yes	Gödel's theorem and "known theorems"	yes, as an appeal to standard theorems (second-order arithmetic with full comprehension proves the consistency of Peano arithmetic); not part of the proof
+Reading r17.1 (b for e)	yes	ink of page 118 r17 against Sq(a,b) in page 117 r19	yes (same tall loop in both photographs; the proof does not depend on it)

@@ -1,0 +1,1 @@
+compute	proved	98	program checks a derivation	-	-	12	The recursion theorem (102 r21, r22) follows by f_n = eps_f A(f,n), F(x)=f_x(x) from 098 r03, 100 r01, 101 r10-r11, the two successor axioms and either 098 r04 or induction, with the order defined as on page 037 and no recursion schema.

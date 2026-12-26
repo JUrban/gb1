@@ -1,0 +1,71 @@
+r01.1	keep	Anwendung	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r02.1	keep	$X(b))$	85	X(b) and two closing strokes, the second lower and shorter, running into the bracket of the struck-out sign below; could be a comma	closes the bracket opened in r03
+r03.1	keep	$a = b \to (X) (X(a) \to$	95	struck sign (x), then a = b -> (X)(X(a) -> , the last term struck out and replaced by r02	consequence of a=b -> (A(a) -> A(b)) by binding A
+r04.1	keep	~~$a 2:= 3:b 4:\to 5:(X)$~~	95	struck out by two or three lines; the long line ending below is the pointer to r10	abandoned start
+r05.1	keep	$[a = b \to (A(a) \to A(b))$	95	[ a = b -> (A(a) -> A(b)); the square bracket closes in r09	second axiom of equality, p. 57
+r06.1	keep	$\to (\overline{A(b)} \to \overline{A(a)})$	95	-> ( A(b) -> A(a) ), a separate bar over each term, bars cover letter and argument	contraposition of r05
+r07.1	keep	für	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r07.2	keep	$A(c)$	94	script A(c), small c	name form for the substitution
+r07.3	keep	Einsetzen	88	tail closed to a loop like the cutting of "einsetzen"; the cuttings of "Einsetzung" have an open tail	"für A(c) einsetzen ..."
+r07.4	keep	$\overline{A(c)}$.	95	script A(c) with a bar over the whole	with it r06 becomes a=b -> (A(b) -> A(a)) after removal of double negation
+r08.1	keep	$a = b \to (X) (X(b) \to X(a))$	93	a = b -> (X)(X(b) -> X(a)); b and a both overwritten, final letters clear	converse implication, as the substitution demands
+r09.1	keep	$\to (X) (X(a) \sim X(b))]$	95	-> (X)(X(a) ~ X(b)) ], double tail on the arrow	conjunction of r03 and r08
+r10.1	keep	$(X)(X(a) \to X(b)) \to (A(a) \to A(b))$	95	first and third connective: a ~ struck out and an arrow written above; the middle arrow original	instantiation of (X); first drafted with ~
+r11.1	keep	~~$A(a) 2:\to$~~	93	struck out; the letter in the bracket is a, not c	abandoned
+r12.1	keep	für	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r12.2	keep	$A(c)$	94	script A(c)	predicate "equal to a"
+r12.3	keep	Einsetzung:	93	open tail like the cuttings of "Einsetzung"	A(c) := a = c
+r12.4	keep	$a = c$;	95	a = c ;	A(a) becomes a=a, A(b) becomes a=b
+r12.5	keep	wir	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r12.6	keep	bekommen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r12.7	keep	so	95	short sign, no cutting on the sheet; the form he uses for this word elsewhere on these pages	agrees with grammar and step
+r13.1	keep	$(X) (X(a) \to X(b)) \to (a = a \to a = b)$	95	(X)(X(a) -> X(b)) -> (a = a -> a = b); a sign struck out before the third arrow; first arrow thick over something else	r10 with the substitution
+r14.1	keep	daraus	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r14.2	keep	bekommen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r14.3	keep	wir:	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r14.4	keep	$(X)(X(a) \to X(b)) \to a = b$.	95	(X)(X(a) -> X(b)) -> a = b .	premise a=a cut off
+r15.1	keep	somit:	94	like the cutting of "somit"; "damit" begins with a loop to the left	conclusion from both implications
+r15.2	keep	$a = b \sim (X) (X(a) \to X(b))$	95	a = b ~ (X)(X(a) -> X(b)); from its end a line runs up to r06	r03 and r14 together
+r16.1	keep	wir	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.2	keep	können	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.3	keep	diese	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.4	keep	Formel	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.5	keep	als	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.6	keep	Definition	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.7	keep	nehmen,	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.8	keep	dann	90	like the cuttings of "dann", which are hardly to be told from "denn"	"dann" by sense: consequence of taking the formula as definition
+r16.9	keep	die	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r16.10	keep	Formeln	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r17.1	keep	$a = a, \quad a = b \& a = c \to b = c$	95	a = a ,   a = b & a = c -> b = c; the point after c belongs to the next word	first axiom of equality and the comparison axiom of p. 55
+r17.2	keep	ableitbar.	95	point + long upstroke + -bar, exactly like the cuttings of "ableitbar", where the point is part of the word	slip? the verb "sind" is not written
+r18.1	keep	(das	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r18.2	keep	wesentliche	93	like the cuttings of "wesentlich" with a longer end	nominalised adjective
+r18.3	keep	ist	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r18.4	keep	hier,	95	same as the cuttings of "hier", unlike "nun", "nur"	comment on the step r10
+r18.5	keep	dass	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r18.6	keep	wir	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r18.7	keep	das	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r18.8	keep	Hinterglied	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r18.9	keep	der	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r18.10	keep	Formel	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r18.11	keep	$a = b \to (A(a) \to A(b))$	90	crowded at the margin, letters overwritten: a = b -> (A(a) -> A(b))	the axiom of r05
+r19.1	keep	nach	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r19.2	keep	der	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r19.3	keep	Bindung	92	like the cutting of "Bindung" and p. 115 r02.1; the narrow loop of "Bildung" is missing	binding of A; underlined "nach der Bindung der Variablen A"
+r19.4	keep	der	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r19.5	keep	Variablen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r19.6	keep	$A$	95	script A, end of the underlining; a blotted sign follows	agrees with the step
+r19.7	keep	als	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r19.8	keep	Prämisse	93	like the cuttings of "Prämissen" without the ending hook	(X)(X(a)->X(b)) as antecedent in r10, r14
+r19.9	keep	nehmen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r19.10	keep	können.)	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r20.1	keep	inhaltlich	90	like the cuttings of "inhaltlichen/Inhalt" with one hook for -lich	adverb
+r20.2	keep	unbefriedigendes	85	s-shaped "un" + b + fr + d-g-nd + s-loop: parts agree with the word; no cutting to compare	nominalised: what is unsatisfactory about such definitions
+r20.3	keep	solcher	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r20.4	keep	Definitionen.	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r20.5	keep	mengentheoretischer	93	"Mengen" + second part same as the cutting of "mengentheoretische"	ending not written
+r20.6	keep	Standpunkt;	92	"Stand" as in the cutting of "Stande", below it the k-t hook of "-punkt" as in "Gesichtspunkt"	standpoint from which the totality of logical functions is given
+r20.7	keep	Gesamtheit	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r20.8	keep	der	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r20.9	keep	logischen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step
+r20.10	keep	Funktionen	95	same outline as the cuttings of this word on the check sheet	agrees with grammar and step

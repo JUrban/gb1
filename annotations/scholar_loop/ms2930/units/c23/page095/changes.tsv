@@ -1,0 +1,50 @@
+r03.1	open	~~nämlich~~ | ~~nach~~	45	struck out; tail and tall stroke like the cuttings of nämlich, partly covered by the deletion	cancelled reference; a period or dot follows
+r03.2	change	~~Abhandlung~~	70	struck out; begins with the separate dot that stands for ab- (as in ableitbar, abhängig), then h, l-loop and the ending -ung; unlike Erwähnung, Anwendung, Untersuchung, Bemerkung	"Abhandlung von Löwenheim": a reference that he then replaced by the theorem of Skolem
+r03.3	change	~~von~~	92	like the cuttings of von	
+r03.4	change	~~Löwenheim.~~	97	longhand, legible under the stroke	
+r05.2	doubt	die	85	fused with auf; the foot is a loop on a slanting stem as in "auf die" p. 97 r18, not the open e of das	plural: the all-signs follow all the existence signs; the examples r21 and p. 96 have several
+r05.4	doubt	stehenden	82	the same outline as r04.11, there transcribed stehenden (ending not written)	goes with die
+r05.5	doubt	Seinszeichen	80	the same outline as on p. 96 r18 and p. 97 r01, r02, r05, there transcribed Seinszeichen; the cuttings of Eins-Zeichen and Seinszeichen do not differ	one term for (Ex) throughout
+r06.1+	doubt	$A(c)$ kommt nicht in $\mathfrak{A}$ vor! dann ist	83	right half of the row, not transcribed: longhand A(c); kommt and nicht like the cuttings; in; Gothic A; vor like the cuttings; exclamation mark; closed loop with n-foot like dann (wenn is an open hook); small zigzag like ist. A wavy stroke leads from here to the formula r08	the lemma is false without this proviso (take the negation of A for the Gothic A); "dann ist (formula r08) deduktionsgleich mit (x)A(x)" is the sentence that r08 and r10 need
+r08.1	keep	$(x)(\mathfrak{A}(x) \to A(x)) \to (x) A(x)$	98	read sign by sign, agrees with what is typed; first A Gothic, the others roman	
+r10.1	keep	deduktionsgleich	97	like the cuttings; underlined	
+r10.3	keep	$(x) \mathfrak{A}(x)$.	97	Gothic A	A Gothic: the given formula
+r12.1	keep	nämlich	96	like the cuttings of nämlich	
+r12.2	keep	$(x)(\mathfrak{A}(x) \to A(x)) \to ((x) \mathfrak{A}(x) \to (x) A(x))$	97	read sign by sign, agrees with what is typed; closing bracket after the first implication written over the bracket of (x)	p. 78 with Gothic A put for A
+r14.0+	change	ist	88	small zigzag in the margin (row r13, counted as no text), like the cuttings of ist; not a dot	"nämlich … ist ableitbar" needs its verb
+r14.1	keep	ableitbar.	97	like the cuttings, with the dot for ab-	
+r14.3	keep	können	93	like the cuttings of können	
+r14.5	keep	Vorderglieder	95	like the cuttings of Vorderglieder	
+r14.6	keep	vertauscht	94	the cuttings of Vertauschung without -ung	p. 65 rule 3
+r14.8	keep	somit	90	loop of so with mit behind it, like the cutting of somit; unlike damit, sonst, sooft	conclusion
+r14.9	keep	erhalten	94	like the cuttings of erhalten	
+r15.1	keep	$(x) \mathfrak{A}(x)$	97	Gothic A	
+r15.3	keep	gewünschte	92	like the cutting of gewünschten: separate ge-, wünsch, upper ending -te	the formula r08 is what is wanted
+r15.5	keep	andrerseits	95	like the cutting of andrerseits	
+r15.10	keep	$(x) \mathfrak{A}(x)$,	97	Gothic A	converse direction
+r16.1	change	indem	90	the two signs in and raised dem, exactly like the cutting of indem	"indem wir in der Formel … für A(c) einsetzen": the subordinate clause that r18 completes
+r16.2	change	-	90	taken into r16.1	
+r16.4	keep	in	90	one outline in der: sign of in with the loop of der	
+r16.5	keep	der	90	see r16.4	feminine before Formel
+r17.1	keep	$(x)(\mathfrak{A}(x) \to A(x)) \to (x) A(x)$	97	read sign by sign, agrees with what is typed	
+r18.1	keep	für	93	long stroke; a blot follows	
+r18.2	keep	$A(c)$	95	roman A, argument c	
+r18.3	keep	Einsetzen	90	stroke of ein joined to setzen, like the cutting of einsetzen; no -ung, no ge-	verb at the end of the indem-clause
+r18.4	keep	$\mathfrak{A}(c)$,	96	Gothic A	substitution of the Gothic A for the roman A
+r18.6	keep	$(x)(\mathfrak{A}(x) \to \mathfrak{A}(x))$	97	both letters Gothic	the antecedent after the substitution is provable
+r19.1	keep	ebenso	96	like the cuttings of ebenso	
+r19.2	keep	ergibt	96	like the cuttings of ergibt	
+r19.5	keep	[eine?]	88	short stroke above a blotted-out sign: the stroke is eine as in the cuttings; the blot was probably die	the following formula is a new example
+r21.1	keep	$(Ex)(u)(v) \mathfrak{A}(x,u,v)$	96	read sign by sign, agrees with what is typed; the second argument was y, struck out, u written above	
+r22.2	keep	ist	94	like the cuttings of ist	
+r23.1	keep	$(x)(u)(v)(\mathfrak{A}(x,u,v) \to A(x,u,v))$	97	read sign by sign, agrees with what is typed	
+r24.1	keep	$\to (Ex)(u)(v) A(x,u,v)$	97	read sign by sign, agrees with what is typed	
+r25.1	keep	vorausgesetzt,	92	vor, aus and gesetzt: like Voraussetzung with ge- put in and without -ung	
+r25.4	keep	Formelvariable	95	like the cuttings of Formelvariable	
+r25.6	keep	[mit?]	93	like the cuttings of mit	lead word of "mit den drei Argumenten"
+r25.6+	change	den	68	the upstroke of mit ends in a small wave like den, which the cuttings of mit do not have; compare the fused "mit einer" in r04	"die Formelvariable A mit den drei Argumenten"
+r25.7	keep	drei	95	like the cuttings of drei	
+r25.8	keep	Argumenten	92	like the cuttings of Argumente with the raised ending	dative plural
+r25.9	keep	nicht	95	single stroke as nicht	
+r25.11	keep	$\mathfrak{A}(x,u,v)$	96	read sign by sign, agrees with what is typed	
+r25.12	keep	vorkommt.	93	like the cutting of vorkommt	

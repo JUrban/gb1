@@ -1,0 +1,13 @@
+# Answers
+
+**Q41 (page 9, r02).** Row image and check sheet. A full outline stands on the line between "Ausdruck" and the raised small wave "den"; not struck, not inserted. Compared with immer, stets, dabei, beliebig, allgemein, für, bei: it agrees with both cuttings of "immer" and with nothing else. The page asks for a method to determine whether an expression always has the value "wahr", i.e. whether it is identically true.
+
+**Q42 (page 10, r08, r13, r17).** The three first outlines are the same word. Compared with also, sowohl, sowie, so, wie, als: it has the double loop and long end stroke of "also"; "als" ends in its loop, "sowohl" and "sowie" begin with a loop and are built differently. One cutting under "also" is an "auch" and one a formula; the other three agree, as does page 30 r12. So each row states a consequence: r08 "also auch" (from the preceding formula by substitution), r13 "also wie" (the distributed form), r17 "also" (the complementary members as normal form of the negation).
+
+**Q43 (page 10, r12).** The formula reads A-bar v B, a struck closing bracket, v, then (C & C-bar). The v and the & are quite unlike each other and both clear. A contradiction is thus added disjunctively, which leaves the truth function unchanged, and distribution gives r13. The transcription's version has the signs exchanged and an unmatched bracket that he cancelled.
+
+**Q44 (page 11, r08, r09, r11).** The three letters are alike: hook at top left, down, up, down with foot. The A of r14 on the same page, those of page 12 and those of pages 54 and 67 have a left bow without such a hook. That tells against A. Of the letters with a hook at the start U fits best (left part as in the U of notation row N3, no closing stroke as V would need); its right part is without the loop that N3 has, so R (of which the folder has no specimen) and a hooked A are not excluded. U would also continue S, T. Nothing in the argument changes: it is the conclusion from S and T; but the letter would be distinct from the A(S1 ... Sn) of r14, which names a premise.
+
+**Q45 (page 11, r19/r20).** The outline is in one piece: "ent" and, raised at the end of the t-stroke, "nehmen". Compared with entnehmen, nehmen, annehmen, entbehrlich, entwicklung, entsteht, entfernung, enthalten. It belongs in r20 between "logisch" and "kann": whether something can be gathered from these (premises) by logic alone.
+
+**Q46 (page 12, r21).** Row image and overview both show the stroke. It is "für"; the row image here does contain it, contrary to the note in text.md. The sentence says that for every identical formula, conversely, there is a principle of inference. (Not asked: token 1 lacks the loop of the "dann" cuttings.)

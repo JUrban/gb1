@@ -1,0 +1,30 @@
+r01.1	change	-	55	The large X that cancels r01-r09 starts on this outline; it reads dieser and is cancelled with the rest.	The whole first attempt (r01-r09) is replaced from the arrow at r11 on, so the word goes with it.
+r01.2	open	gemäss | gewisser | wie	45	A short ge-stroke, then a hooked rising sign with an open final loop; one word written in two parts, not two words. Inside the cancelled block.	The transition "results by substitution ... the formula": a preposition with dative such as gemäss is wanted.
+r01.3	change	-	50	This outline is the second half of the word begun by the short stroke r01.2 (ge- is written detached).	No second word is needed before the article.
+r07.1	change	gewöhnliche	75	Detached ge-stroke (crossed by the cancelling line), then w with a long wavy tail; identical with the gallery cutting of this word. Cancelled with the block.	Contrast: the ordinary inference schema and also the induction schema keep their character.
+r12.3	keep	möglich	95	Long shallow bowl with a small notch near the right end, exactly the gallery form.	Resolution into a tree is possible as before.
+r13.7	keep	vom	90	Looks like a German A but smaller, same as the gallery cutting for vom.	Going back from the end.
+r13.9	keep	her	85	Small h-sign alone.	vom Ende her: the direction of the elimination.
+r14.6	keep	hindernis	90	Same outline as on page 92 r16, r20.	The quantifier rule is the obstacle, like the induction schema on page 90.
+r16.1	keep	$\mathfrak{A} \to \mathfrak{B} a$	95	German A, arrow, German B; after it a bracketed letter is blotted out and a small a is set above.	Premise of the all-rule.
+r17.2	keep	$\mathfrak{A} \to (a) \mathfrak{B} a$	97	All signs clear.	Conclusion of the all-rule.
+r15.1	keep	$\mathfrak{B} a \to \mathfrak{A}$	95	Written over the line, B retouched; clear.	Premise of the existence rule.
+r17.9	keep	$(Ea) \mathfrak{B} a \to \mathfrak{A}$	97	All signs clear.	Conclusion of the existence rule.
+r18.4	keep	untersten	80	unter with a small loop attached at the top right; ending not written.	The lowest obstacles, those first met from the end formula, must be treated first.
+r18.13	open	allen | den | diesen	65	One very small slanted, filled loop: the short sign for all; not the flat wave of den.	In all formulas between obstacle and end formula the free variables can be removed.
+r20.4+	change	dritten	88	Between the article and Schritt stands, raised, a small e-loop crossed by a slanting stroke that ends in a heavy blot: the gallery form of dritten, not read so far.	The third step is the reduction of the functionals (page 88), and r27 returns to exactly that.
+r20.6	keep	ausführen	85	aus joined to the crossed descender used for führ.	The step is carried out after the preparation.
+r21.1	keep	$(a) Aa \to Ab \quad Ab \to (Ea) Aa$	96	All signs clear, Latin A, b.	The two quantifier axioms.
+r22.4	keep	$(a) \mathfrak{K} a \to \mathfrak{K} \mathfrak{b}$	92	German K with hat stroke; final letter with descending German b form.	Instance with a functional b.
+r22.6	keep	$\mathfrak{K} \mathfrak{b} \to (Ea) \mathfrak{K} a$	92	Same letters; last part pale but legible.	Dual instance.
+r23.11	keep	$\mathfrak{b}$	90	German b.	The substituted functional.
+r24.8	keep	$\mathfrak{b}_1 \dots \mathfrak{b}_k$	92	Index 1; second index is a retouched k.	Finite list of functionals of the end piece.
+r24.7	keep	seien	88	Flat raised stroke with small hook.	They are given names.
+r25.7	keep	$\&$	97	Clear.	All becomes conjunction.
+r25.15	keep	$\vee$	97	Clear.	Existence becomes disjunction.
+r25.20	keep	$\mathfrak{b}_\nu$	88	Index is a small blotted v-shape.	Runs over the list.
+r26.5	keep	$(a) \mathfrak{K} a \to \mathfrak{K} \mathfrak{b} , \; \mathfrak{K} \mathfrak{b} \to (Ea) \mathfrak{K} a$	94	Clear, comma between.	Both become propositional identities.
+r26.8	change	formeln	62	ending not written: the word ends in the loop of the singular; page 92 r08 has the added plural wave.	Several formulas go over into several; the relative clause has a plural.
+r27.2	change	elementarformeln	62	ending not written: ends in a loop like r26.8.	aus logischen ... requires the plural; page 92 r08 has it written out.
+r27.4	keep	werden	75	The c-sign, which serves for wird and werden.	Plural subject.
+r27.15	keep	reduzieren	93	Underlined, clear.	This is the announced third step.

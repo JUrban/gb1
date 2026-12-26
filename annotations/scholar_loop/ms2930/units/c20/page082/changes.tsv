@@ -1,0 +1,40 @@
+r01.1	keep	$(x)A(x) \to A(a)$	97	sign by sign	the axiom for the universal sign
+r01.2	keep	geht	93	same as the cutting	
+r01.3	keep	über	85	small crossed sign, like the first cutting	geht über in
+r01.4	keep	in	92	same as the cuttings of in; ist is written the same way	
+r01.5	keep	$A \to A$.	97	clear	quantifier and argument dropped on both sides
+r02.1	keep	$\mathfrak{A} \to \mathfrak{B}(a)$	95	German letters; the a is written over a blot	premiss of the schema
+r02.2	keep	überhaupt	93	same as the cutting	
+r02.3	keep	keine	95	same	
+r02.4	keep	Veränderung	80	ver-stroke, r, ung; shorter than Verbindung (no b) and unlike Vertauschung, Verallgemeinerung, Voraussetzung; no cutting of the word	both lines of the schema become the same formula
+r02.5	keep	man	93	same	
+r02.6	keep	erhält	95	same	
+r02.7	keep	also	93	same	
+r02.8	keep	nur	92	same	
+r03.1	keep	$\mathfrak{A} \to (x)\mathfrak{B}(x)$	95	sign by sign	conclusion of the schema
+r04.1	keep	identische	96	same	
+r04.2	keep	Formeln	96	same	
+r04.3	keep	allerdings	95	same	
+r04.4	keep	hat	94	same	
+r04.5	keep	dieser	96	same	
+r04.6	keep	Beweis	96	same	
+r04.7	keep	keine	95	same	
+r04.8	keep	große	90	same as the cutting of grosser without its r-hook	
+r04.9	keep	Tragweite	80	t-stroke, r, g/w, t; no cutting; unlike Bedeutung	a restriction on the value of the proof is announced by allerdings
+r04.10	change	]	95	square bracket with a hook above and a foot below	closes the square bracket that opens p. 81 r20: the whole consistency argument is one bracketed remark
+r07.1	keep	$(x)A(x) \vee \overline{A(a)}$	97	bar over the whole of A(a)	true in one-element domains, false for A(1) wahr, A(2) falsch, a = 1
+r09.0+	change	ist	88	the dark sign left of the row (box r08, called a blot) has the zigzag of the cuttings of ist and stands exactly as the ist before r11, in the same darker ink	subject is the formula r07: ist einzählig, aber nicht zweizählig identisch, parallel to r11
+r09.1	keep	einzählig	94	ein-sign joined to the outline zählig of r06	computed: identically true for k = 1
+r09.2	keep	aber	95	same	
+r09.3	keep	nicht	95	same	
+r09.4	keep	zweizählig	95	same as the cutting	computed: fails for k = 2
+r09.5	keep	identisch	96	same	
+r10.1	keep	$(x)A(x) \vee (x)(\overline{A(x)} \vee B(x)) \vee (x)(\overline{A(x)} \vee \overline{B(x)})$	96	bars over the first A(x) in brackets, none over the first B(x), then over A(x) and over B(x)	computed: a counterexample needs exactly three different things
+r11.1	keep	ist	90	same as the cuttings, darker ink, added in front	
+r11.2	keep	zweizählig	95	same	computed: true for k = 2
+r11.3	keep	aber	95	same	
+r11.4	keep	nicht	95	same	
+r11.5	keep	dreizählig	90	d-sign with loop before zählig, clearly different from zwei and ein	computed: false for k = 3
+r11.6	keep	identisch	96	same	
+r22.10	keep	bzw	95	y-shaped sign, same as the cuttings of bzw, unlike oder	
+r22.11+	doubt	gesetzt werden.	94	below the row, cut by the edge: ge-stroke with s-tz, raised c, full stop; same as the cuttings of gesetzt and werden	kann ... gesetzt werden: the row has no infinitive otherwise (the expert has the words, they are only not placed on a row)

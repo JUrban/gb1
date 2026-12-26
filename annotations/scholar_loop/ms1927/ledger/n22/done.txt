@@ -1,0 +1,1 @@
+80 claims listed; 69 PASS, 3 FAIL, 8 not checkable; repairs shown in the ink: 5 (L14, L32, L40, L46, L74); 1 slip on the paper (L77)

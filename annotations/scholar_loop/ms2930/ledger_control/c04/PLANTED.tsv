@@ -1,0 +1,4 @@
+# formulas that were changed in this reader's page text on purpose, as a control (page, token, kind, original, planted)
+p014	r16.2	letter	$(A \to D) \& (B \to D) \& (C \to D) \to (A \vee B \vee C \to D)$	$(A \to D) \& (B \to D) \& (C \to C) \to (A \vee B \vee C \to D)$
+p014	r14.2	bar	$(A \to B) \to (\overline{B} \to \overline{A})$	$(\overline{A} \to B) \to (\overline{B} \to \overline{A})$
+p016	r06.3	letter	$(A \seq (B \seq C)) \seq ((A \seq B) \seq (A \seq C))$	$(A \seq (C \seq C)) \seq ((A \seq B) \seq (A \seq C))$

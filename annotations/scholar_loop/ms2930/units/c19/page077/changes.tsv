@@ -1,0 +1,60 @@
+r03.1	keep	$(x)(Ey) \mathfrak{B}(x,y) \to (Ex)(z) \mathfrak{C}(x,z)$	96	read sign by sign: brackets, commas, letters, bars and arrow are all there as typed; German B and C	starting formula
+r04.1	keep	$(Ex)(y) \overline{\mathfrak{B}(x,y)} \vee (Ex)(z) \mathfrak{C}(x,z)$	96	bar reaches over B(x,y) only; ∨; second German letter is C	r03 with the implication resolved and the negation moved inwards
+r05.1	open	⟨…⟩	10	three outlines struck by a double zigzag, full stop; the middle one begins like auf; first and third begin like Art/achten; Umbenennung, Variablen, Anwendung, Voranziehen are all unlike	a remark on renaming would fit here, but the ink does not give it
+r06.1	keep	$(Ex)(y) \overline{\mathfrak{B}(x,y)} \vee (Eu)(z) \mathfrak{C}(u,z)$	96	u in both places: (Eu) and C(u,z)	renaming x to u, needed before the quantifiers are moved out
+r07.1	keep	$(Ex)(y)(Eu)(z)(\overline{\mathfrak{B}(x,y)} \vee \mathfrak{C}(u,z))$	96	one large bracket pair round the disjunction; bar over B(x,y) only	r06 by rule 4
+r08.1	keep	große	88	hook and long downstroke as in the cutting of grosser, without its -er foot	gross freedom in the order
+r08.2	keep	Willkürlichkeit	85	no cutting; w + two l-hooks + k-r body + the long -keit upstroke	6 of the 24 orders are admissible
+r08.3	keep	in	95	outline like the cuttings (Reihenfolge, stehenden, Zeichen, ist, nur, dass) or the usual short sign; the row has as many outlines as words, full stop after Zeichen	freedom in the order of the prefixed signs
+r08.4	keep	der	95	outline like the cuttings (Reihenfolge, stehenden, Zeichen, ist, nur, dass) or the usual short sign; the row has as many outlines as words, full stop after Zeichen	freedom in the order of the prefixed signs
+r08.5	keep	Reihenfolge	95	outline like the cuttings (Reihenfolge, stehenden, Zeichen, ist, nur, dass) or the usual short sign; the row has as many outlines as words, full stop after Zeichen	freedom in the order of the prefixed signs
+r08.6	keep	der	95	outline like the cuttings (Reihenfolge, stehenden, Zeichen, ist, nur, dass) or the usual short sign; the row has as many outlines as words, full stop after Zeichen	freedom in the order of the prefixed signs
+r08.7	open	voran | vorne	55	vor + n-hook; the two cuttings of vorne (p.95, 97) and the beginning of voranziehen (p.74, 75) are both like it	p.75 has 'voran stehende', p.95 'vorne stehenden'; same meaning
+r08.8	keep	stehenden	95	outline like the cuttings (Reihenfolge, stehenden, Zeichen, ist, nur, dass) or the usual short sign; the row has as many outlines as words, full stop after Zeichen	freedom in the order of the prefixed signs
+r08.9	keep	Zeichen.	95	outline like the cuttings (Reihenfolge, stehenden, Zeichen, ist, nur, dass) or the usual short sign; the row has as many outlines as words, full stop after Zeichen	freedom in the order of the prefixed signs
+r08.10	keep	es	95	outline like the cuttings (Reihenfolge, stehenden, Zeichen, ist, nur, dass) or the usual short sign; the row has as many outlines as words, full stop after Zeichen	freedom in the order of the prefixed signs
+r08.11	keep	ist	95	outline like the cuttings (Reihenfolge, stehenden, Zeichen, ist, nur, dass) or the usual short sign; the row has as many outlines as words, full stop after Zeichen	freedom in the order of the prefixed signs
+r08.12	keep	nur	95	outline like the cuttings (Reihenfolge, stehenden, Zeichen, ist, nur, dass) or the usual short sign; the row has as many outlines as words, full stop after Zeichen	freedom in the order of the prefixed signs
+r08.13	keep	nötig,	90	begins like notwendig, ends short with the -ig stroke; comma follows	es ist nur nötig, dass
+r08.14	keep	dass	95	outline like the cuttings (Reihenfolge, stehenden, Zeichen, ist, nur, dass) or the usual short sign; the row has as many outlines as words, full stop after Zeichen	freedom in the order of the prefixed signs
+r09.1	keep	$(Ex)$	96	vor (long upstroke with small hook), und, dass, steht like their cuttings; symbols clear	the only restriction on the order
+r09.2	keep	vor	95	vor (long upstroke with small hook), und, dass, steht like their cuttings; symbols clear	the only restriction on the order
+r09.3	keep	$(y)$	96	vor (long upstroke with small hook), und, dass, steht like their cuttings; symbols clear	the only restriction on the order
+r09.4	keep	und	95	vor (long upstroke with small hook), und, dass, steht like their cuttings; symbols clear	the only restriction on the order
+r09.5	keep	dass	95	vor (long upstroke with small hook), und, dass, steht like their cuttings; symbols clear	the only restriction on the order
+r09.6	keep	$(Eu)$	96	vor (long upstroke with small hook), und, dass, steht like their cuttings; symbols clear	the only restriction on the order
+r09.7	keep	vor	95	vor (long upstroke with small hook), und, dass, steht like their cuttings; symbols clear	the only restriction on the order
+r09.8	keep	$(z)$	96	vor (long upstroke with small hook), und, dass, steht like their cuttings; symbols clear	the only restriction on the order
+r09.9	keep	steht.	95	vor (long upstroke with small hook), und, dass, steht like their cuttings; symbols clear	the only restriction on the order
+r10.1	keep	andere	95	andere, Art, der like their cuttings	introduces the second normal form
+r10.2	keep	Art	95	andere, Art, der like their cuttings	introduces the second normal form
+r10.3	keep	der	95	andere, Art, der like their cuttings	introduces the second normal form
+r10.4	keep	Zusammenfassung	95	zusammen like four cuttings + fass-ung like the end of the cuttings of Auffassung; unlike Zusammensetzung, Zusammenstellung	the two (Ex) are put together
+r11.1	keep	$(Ex)((y) \overline{\mathfrak{B}(x,y)} \vee (z) \mathfrak{C}(x,z))$	96	double bracket after (Ex): large one and the one of (y); large bracket closed at the end	the two (Ex) are drawn together by rule 5 (existential sign over disjunction)
+r12.1	keep	$(Ex)(y)(z)(\overline{\mathfrak{B}(x,y)} \vee \mathfrak{C}(x,z))$	96	arrow struck out, ∨ written above it; hier, kann, auch, wieder, die like their cuttings	r11 by rule 4
+r12.2	keep	hier	95	arrow struck out, ∨ written above it; hier, kann, auch, wieder, die like their cuttings	r11 by rule 4
+r12.3	keep	kann	95	arrow struck out, ∨ written above it; hier, kann, auch, wieder, die like their cuttings	r11 by rule 4
+r12.4	change	eventuell	85	identical with the two cuttings of eventuell (and with evt on another page): slanting stroke with hook to the left below	the transcription writes the sign out as eventuell
+r12.5	keep	auch	95	arrow struck out, ∨ written above it; hier, kann, auch, wieder, die like their cuttings	r11 by rule 4
+r12.6	keep	wieder	95	arrow struck out, ∨ written above it; hier, kann, auch, wieder, die like their cuttings	r11 by rule 4
+r12.7	keep	die	95	arrow struck out, ∨ written above it; hier, kann, auch, wieder, die like their cuttings	r11 by rule 4
+r13.1	keep	Implikation	95	Implikation like the cuttings	'die Implikation eingeführt werden'
+r13.2	keep	eingeführt	94	ein like its cuttings + ge-stroke + führt like the end of überführt	Implikation eingeführt werden
+r13.3	keep	werden	97	like the four cuttings; full stop and long dash follow	kann ... eingeführt werden
+r14.1	keep	noch	95	noch and Formeln like the cuttings	heading of the next part
+r14.2	keep	einzelne	85	like the cutting of einzelnen; ending -en or -e not distinguishable	ending by grammar
+r14.3	keep	wichtige	88	same body as the cutting of Wichtigkeit, without the -keit stroke	ending by grammar
+r14.4	keep	Formeln.	95	noch and Formeln like the cuttings	heading of the next part
+r15.1	keep	$(Ex)(y) A(x,y) \to (y)(Ex) A(x,y)$	96	after the arrow (x)(Ey) is blotted out and (y)(Ex) written above; argument order (x,y) on both sides	the valid direction of the exchange
+r16.1	keep	es	95	es, genügt like the cuttings; colon	by the scheme for the existential sign
+r16.2	keep	genügt	95	es, genügt like the cuttings; colon	by the scheme for the existential sign
+r16.3	keep	zu	60	no separate sign; the outline of the only cutting of beweisen looks the same, so zu is in the outline or left out	grammar asks for it
+r16.4	keep	beweisen:	92	like the cutting	es genügt zu beweisen
+r17.1	keep	$(y) A(a,y) \to (y)(Ex) A(x,y)$	96	(y) after the arrow is written over another sign; rest clear	premise of the scheme for (Ex)
+r18.1	keep	und	95	each outline like its three cuttings; the sign at the lower right is 'aus', not a comma	'und dieses folgt ohne weiteres aus'
+r18.2	keep	dieses	95	like the three cuttings, s-loop at the end	refers to r17
+r18.3	keep	folgt	95	each outline like its three cuttings; the sign at the lower right is 'aus', not a comma	'und dieses folgt ohne weiteres aus'
+r18.4	keep	ohne	95	each outline like its three cuttings; the sign at the lower right is 'aus', not a comma	'und dieses folgt ohne weiteres aus'
+r18.5	keep	weiteres	95	each outline like its three cuttings; the sign at the lower right is 'aus', not a comma	'und dieses folgt ohne weiteres aus'
+r18.6	keep	aus	95	each outline like its three cuttings; the sign at the lower right is 'aus', not a comma	'und dieses folgt ohne weiteres aus'
+r19.1	keep	$A(a,b) \to (Ex) A(x,b)$	96	first argument corrected, x set above; second argument b, thickened	instance of A(a) -> (Ex)A(x)

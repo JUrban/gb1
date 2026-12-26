@@ -1,0 +1,9 @@
+1	r03.1+	argument→ink	which instance of 𝔄 gives a + n?	𝔄(x,y,z) : z = (y), not transcribed	doubt
+1	r05.9	ink→argument	the parenthesis typed is never closed	closing parenthesis after 𝔄	change
+1	r07.5	argument→ink	z = y + a or y + b?	b over a; only b keeps the start value a free	keep
+1	r08.12	argument→ink	does the recursion give the product typed?	b·n, as the recursion asks	keep
+1	r14.1	ink→argument	Eigenschaft or Eigenschaften?	hook of the plural	change
+2	r12.8	argument→ink	plural after "unter den"	ending of "Zahl"	keep
+2	r18.1	ink→argument	Gleichheit, Gleichwertigkeit or Äquivalenz?	not "Äquivalenz"; starts as "gleich-"	keep
+2	r21.8	ink→argument	is the name Landau?	cannot be told	open
+3	-	argument→ink	a further round over all rows	nothing new	keep

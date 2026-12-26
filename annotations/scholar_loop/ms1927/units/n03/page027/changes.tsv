@@ -1,0 +1,22 @@
+r07.2	keep	solche	85	The usual short form of solch with a small end.	Every fraction of the kind just introduced.
+r09.1	keep	welche	75	The sign common to welche and wenn; its long tail to the right agrees with the gallery forms of welche.	Relative clause on the function: its values are 0 or 1.
+r09.2	keep	0	97	A figure 0; then oder and a figure 1.	Digits of a dyadic fraction.
+r09.6	keep	endliches	88	Written above a scratched-out word of r10 with an insertion mark; form of endlich in the gallery.	The law is finite although the sequence is not: this is the point of the attempted justification.
+r12.10	keep	insbesondere	95	Begins with s-n and not with the wave of nämlich; equal to the three gallery forms.	The supremum theorem is the special case examined.
+r13.5	keep	dies	85	Tall sign of dies/diese before geschieht.	Refers to the proof of the supremum theorem.
+r16.2	change	durch das	88	The outline of durch carries an attached e-shaped ending; the same outline stands in the struck r17 for durch das, while durch die in r13 ends in the differently shaped sign for die.	The noun verfahren needs its article: durch das da resultierende verfahren. The struck sign after it is a separate false start.
+r16.4	keep	resultierende	85	r, loop, s, rise, ending -nde; the first half equals the gallery form of resultate.	The procedure for dyadic fractions which results from the union (page 18).
+r19.3	open	nicht | hier | -	45	One long straight slanting stroke close under the raised sign of haben: the form of nicht (also of für). It could be a separating stroke.	slip? The next sentences do consider how M is given, so a denial is unexpected; the ink offers no better word.
+r19.4	keep	zunächst	90	Tall z with a tail to the right, equal to the gallery.	First point of the examination.
+r19.5	keep	zu	82	Short crossed stroke; the same small form stands for zu before an infinitive in r04 of this page.	haben … zu betrachten.
+r19.6	keep	betrachten	85	Deep v with a raised hook at the left, loop at the right, n-ending: gallery form with ending.	Introduces the question how M is given.
+r19.11	keep	$M$	97	A plain M after a blotted small sign.	The set of dyadic fractions whose supremum is formed.
+r20.1	change	und zwar	72	A short sign on top runs into a tall z with loop and ends in a thick downward hook; page 29 r23.10 shows the same three parts for und zwar. A bare zwar would lack the upper sign.	The verbless sentence answers the question just put; und zwar is what German requires here.
+r20.7	keep	$B$	97	A plain Latin B, then a full stop.	Name of the condition used in r22.
+r21.5	keep	$b_{n+1}$	96	b with the index n+1 written out.	Digit of the supremum, page 18, where the index is written with the successor stroke.
+r21.6	keep	?	90	A written question mark.	The sentence wie bestimmt sich nun … is a question.
+r21.7	change	-	88	Between the two formulas stands only one sign, the question mark (the stroke touching it comes down from the row above).	Nothing is missing; the answer begins with the formula.
+r21.8	keep	$b_{n+1}$	96	b with index n+1.	Subject of the answer.
+r22.7	keep	$a_0=b_0$	95	a, 0, equals, b, 0; before it a short cancelled dash.	Agreement in the places already determined.
+r22.9	keep	$a_1=b_1, \dots, a_n=b_n$	95	All indices legible; dots between commas.	Agreement up to n, as on page 18.
+r23.6	keep	$a_{n+1}=1$	94	a with index n+1, equals, 1.	The new digit is 1 iff some member has it.

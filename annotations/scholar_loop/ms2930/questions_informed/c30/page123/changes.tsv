@@ -1,0 +1,3 @@
+r10.1	change	$(x)(y)(A(x,y) \sim B(y,x))$	98	descender letter first in the last bracket	A is the converse of B
+r11.1	change	$(x)(y)(B(x,y) \sim A(x))$	98	B(x,y), then A with x alone	a two-place predicate agreeing with a one-place one
+r18.1	change	$\sim \mathfrak{F}_{(x,y)}A(x,y)$	93	F of p. 121 r07, small lowered (x,y)	r17 and r18 together define F

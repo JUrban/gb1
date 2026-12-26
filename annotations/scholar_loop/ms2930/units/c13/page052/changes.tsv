@@ -1,0 +1,10 @@
+r01.9	keep	0	95	a clear zero before "Argumente"	propositional variables as functions of no argument
+r02.1	doubt	$A, A(a), A(a,b)$	85	the last sign is a short stroke curved like his closing bracket after (a), not like the comma after a	the list of three stages is well formed only with the closing bracket
+r03.7	doubt	andere	92	the outline is that of all cuttings of "andere", "anderer", "anderen"; the only cutting of "niedere" is cut from this page	necessity of the distinction: A is ANOTHER variable than A( ); no order of rank among the variables is defined or used
+r04.3	doubt	andere	92	same outline as r03.7	A( ) another one than A( , ); taken up on p. 57 ("Unterscheidung von A, A( ), A( , ) S. 52")
+r05.3	keep	einem	92	inserted above the line with caret; like the cuttings	one argument as against several
+r06.2	doubt	$<( , )$	96	after < a bracket, a comma, a bracket, with empty places	predicate symbol with its two empty places, which r10 calls to be filled in ("ausgefüllte Stellen")
+r10.4	keep	ausgefüllte	80	aus-ge-f..., no cutting; a cancelled outline follows	a prime formula needs its places filled
+r16.1	keep	$A \lor \overline{A}$	98	bar over the second A	identical formula into which one substitutes
+r18.1	keep	$A(a) \lor \overline{A}(a)$	96	short bar over the letter A only	result of A := A(a); bar over the letter equals bar over A(a)
+r19.1	keep	$A(a,b) \lor \overline{A}(a,b)$	96	bar over the letter A only	result of A := A(a,b)

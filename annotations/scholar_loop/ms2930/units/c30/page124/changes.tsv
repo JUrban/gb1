@@ -1,0 +1,27 @@
+r01.1	change	$Ord A(x,y) = (x) \overline{A(x,x)} \& Trans_{x,y} A(x,y) \&$	75	a clear & stands under "(x)"; a small sign before A is struck; index x,y; "Ord" stands left of the frame	a third member (connexity) was begun here and put into the next formula instead (r05)
+r02.1	keep	$\mathfrak{S}(B, C; A)$	93	the letter is the German S of notation row N2 and N9; the mark after the bracket is the start of the guide line to r06	S for Schnitt
+r03.4	change	bestimmen	90	slanting stem with loop on top and n at the foot, same as the cutting of "bestimmt"; unlike "liefern" and "bilden"	B and C determine a cut
+r03.5	keep	einen	93	same as the cuttings	object of bestimmen
+r03.6	keep	Schnitt	95	same as the cutting from p. 125	announced by the sign S
+r03.7	change	für die	70	long slash like "für", with a second short sign joined at the foot as in "für den" p. 125 r08; "auf" has a hook on top and no foot	für die Ordnung A
+r03.8	keep	Ordnung	90	same as the second part of "Wohlordnung" p. 125 r17	A is the order
+r05.1	keep	$\& (x)(y)(x = y \vee A(x,y) \vee A(y,x))$	95	as typed; both A thickly written over another letter	connexity, inserted after Ord A(x,y)
+r06.1	keep	$\sim Ord_{x,y} A(x,y) \& (Ex) B(x) \& (Ex) C(x) \& (x)(B(x) \sim \overline{C(x)})$	94	as typed; bar over C(x), last bracket at the edge of the leaf	two non-empty complementary classes
+r07.1	keep	$\& (x)(y)(B(x) \& C(y) \to A(x,y)) \& (x)(y)(C(x) \& A(x,y)$	95	as typed; guide line to r08	B before C
+r08.1	keep	$\to C(y))$	97	as typed	closes the bracket of r07
+r10.1	keep	$(EY)[Ord_{x,y} Y(x,y) \& (x)(Ey) Y(x,y)]$	97	as typed; first Y written over another letter	same as p. 120
+r12.1	keep	$(EY)(Umkeind_{x,y} Y(x,y) \& (x)(Ey) Y(x,y)$	97	as typed	one-one and total
+r13.1	keep	$\& (Ey)(x) \overline{Y(x,y)})$	96	bar over all of Y(x,y); after the bracket the footnote sign	some thing is no value
+r14.5	doubt	abgeschwächt	90	point (ab), short stroke (ge), loop of sch, and the steep double stroke of -cht exactly as in "gebracht" and "entspricht"; nothing of -ochen	r17 is weaker than Umkeind; "abgesprochen" gives no sense
+r16.2+	doubt	$Umkeind Y(x,y)$	96	longhand Umkeind and Y(x,y), no index	object of "statt"
+r17.1	change	nur	92	same as the four cuttings of "nur"; a point or colon below it	only this weaker condition
+r17.2	keep	$(x)(y)(u)(v)(Y(x,u) \& Y(y,u) \& Y(v,x) \to Y(v,y))$	96	read sign by sign, as typed	weakening of Umkeind without identity, proved sufficient
+r19.1	change	-	72	the outline between the lines is "gleichbedeutend" (like both cuttings), which the transcription already has as r20.9; nothing of it is struck	not to be typed twice
+r19.2	change	-	85	placeholder	no word
+r19.3	change	-	85	placeholder	no word
+r19.4	change	-	85	placeholder	no word
+r20.9	keep	gleichbedeutend	93	written above the line (r19), like the cuttings	links Übergang with mit der Einführung
+r21.1	change	~~Einführung~~	68	heavily struck; the wave, the slanting stroke and the crossing arc of "Einführung" as in r20.12 are visible	first start of the word, repeated after "mit der"
+r21.2	change	-	85	placeholder; the angular sign before the struck word stays unread (insertion bracket or struck sign)	no word needed
+r21.3	change	-	85	placeholder	no word
+r21.4	change	-	85	placeholder	no word

@@ -1,0 +1,6 @@
+r05.4	change	$A \seq (B \seq A)$	98	A, arrow, bracket, B, arrow, A, bracket; every sign plain	L37
+r07.2	change	$(A \seq (B \seq C)) \seq (B \seq (A \seq C))$	98	on the photograph between r06 and r08: A arrow (B arrow C) in double bracket, long arrow, bracket B arrow (A arrow C)); every sign plain	L39
+r09.1	change	$A \seq \overline{\overline{A}},\ \overline{\overline{A}} \seq A$	97	A arrow A with two bars, comma, A with two bars arrow A, full stop; both pairs of bars plain	L41
+r10.8	open	lauter | letzten	45	a short rising stroke with a dot at the foot and a hook at the top; it matches the one cutting of lauter (p. 23), there is none of letzten; the sense asks for letzten	L44
+r11.2	change	$\Big\}$	85	a tall curly closing brace spanning r10 and r11; the three outlines after it are the three transcribed words (two agree with their cuttings), so no formula is left	L46
+r13.1	doubt	$A \seq (\overline{A} \seq B)$	98	an opening bracket stands before the barred A; the transcription has only the closing one	L48

@@ -1,0 +1,2 @@
+52 claims listed, 46 PASS, 5 FAIL, 1 not checkable, 4 repairs shown in the ink
+5 unread formulas on these pages, 5 read, 0 left unread

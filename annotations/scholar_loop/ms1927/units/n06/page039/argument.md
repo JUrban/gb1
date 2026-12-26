@@ -1,0 +1,10 @@
+# Page 39 (his number 37): Cantor's theorem and the set V
+
+S1 (r01-r03) Announcement: the contradiction claimed at the end of page 38 is to be obtained in the simplest possible form. The process that increases a number is not to be "counting the preceding numbers" (Frege's device: the numbers up to n are n+1 many) but forming the set of all subsets. Status: holds. One word (r02.7) between "wollen wir" and "als" is overwritten and stays open; the sentence is complete without it.
+S2 (r04-r07) Cantor's theorem: if a is any finite or infinite number, the subsets of a set with a elements have a number greater than a. Status: holds (cited, not proved).
+S3 (r15) A definition of "greater number" is needed; it runs parallel to that of equinumerosity. Status: holds. The passage r15-r18 stands lower on the page and is brought here by an insertion sign.
+S4 (r16-r18) Definition: A is greater than B iff B is equinumerous with a subset of A but A is not equinumerous with a subset of B. In modern notation: B <= A and not A <= B. Status: holds. The definition is asymmetric at once and needs no Cantor-Bernstein theorem. The first version (A itself not mappable onto B, but a subset of A is) is struck out. The closing "ist" is at the edge of the photograph.
+S5 (r12-r13, r11) The theorem and its proof can be put entirely into Frege's vocabulary. Status: holds as a claim; no proof is given. (Struck out before it, r08-r10: a formulation of the theorem by one-to-one correlation.)
+S6 (r19) Hence to every number whatever, not only to every finite one, there is a greater. Status: holds, from S2.
+S7 (r20-r22) Take all numbers together; choose for each a representing set; V is the set of the things that are an element of at least one representing set (the union). Status: holds as a construction. Tacit assumptions: the totality of all numbers exists, one representative can be chosen for each number at once, and the union exists.
+S8 (r23) V has every representing set as a subset. Let v be the number which (continued on page 40) belongs to V. Status: holds.

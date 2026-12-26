@@ -1,0 +1,32 @@
+r01.4	keep	$b$	95	b, underlined together with nach.	Induction variable is the bound b of r03.
+r01.5	keep	beweist	93	Same outline as beweis in the gallery.	Main verb; ending not written.
+r03.1	keep	$(Ek)(Ak \& k \leq b) \to (Ea)(Aa \& (c)(c<a \to \overline{A} c))$	97	As typed; ≤ with two strokes, bar over the last A only.	Statement proved by induction.
+r04.2	keep	hieraus	93	Outline of the gallery cutting.	Put k = b.
+r04.3	keep	$Ab \to (Ea)(Aa \& (c)(c<a \to \overline{A} c))$	97	As typed.	Least number principle.
+r05.1	keep	$\mathfrak{A} a$	97	𝔄a under a brace over Aa & (c)(…).	Abbreviation.
+r06.3	keep	$(Eb)Ab \to (Ea) \mathfrak{A} a, (Ea)((Eb)Ab \to \mathfrak{A} a)$	95	Two formulas, a comma between; before the sentence a struck sign.	Existential premiss, then prenex form.
+r07.3	keep	$(a)(b)(\mathfrak{A} a \& \mathfrak{A} b \to a=b)$	97	As typed.	Uniqueness of the least number.
+r08.1	keep	$(Ea)(((Eb)Ab \to \mathfrak{A} a) \& (\overline{(Eb)} Ab \to a=0))$	96	Bar over (Eb) only; the brackets doubled.	Total version with default value 0.
+r09.1	keep	zu	68	High narrow loop crossed at its foot, standing before the verb without the deep loop of zu.	Parallel remark on manuscript p. 87 has the same construction.
+r09.2	keep	beweisen	72	Outline of beweis, ending not written; the gallery cutting of beweisen begins with the same high loop.	The formula is still to be proved, by cases.
+r09.5	keep	$(Eb)Ab$	95	b written over a blot.	First case.
+r09.7	keep	$\overline{(Eb)} Ab$	96	Bar over (Eb).	Second case.
+r10.3	keep	zur	93	zu with the hook of -r.	Fixed phrase.
+r10.6	keep	$((Eb)Ab \to \mathfrak{A} a) \& \overline{(Eb)} Ab \to a=0$	95	No brackets round the second member.	Conjunction to be abbreviated.
+r11.1	keep	$\mathfrak{K} _A a$	96	𝔎 with Latin A as index.	Name of the conjunction.
+r11.6	keep	$(Ea) \mathfrak{K} _A a$	96	After a struck Sol 𝔎_A.	Existence, from r08.
+r12.2	keep	(wiederum	90	Sign of wieder with a tail.	The same case distinction as in r09.
+r12.5	keep	$\mathfrak{K} _A a \& \mathfrak{K} _A b \to a=b$	97	As typed.	Uniqueness of 𝔎_A.
+r13.1	keep	mithin	88	Outline as expected, rising end with a hook.	Conclusion from existence and uniqueness.
+r13.2	change	$\mathfrak{Sol} \mathfrak{K} _A$	93	First letter is the German S with its hook at the top, as in 𝔖c two pages before; then o l.	Existence and uniqueness together are called Sol since manuscript p. 82.
+r13.8	keep	$\varepsilon_a \mathfrak{K} _A a = \kappa_a Aa$	96	ε with index a, 𝔎_A a = κ_a Aa.	Definition of κ.
+r14.1	keep	$\mathfrak{K} _A \kappa_a(Aa)$	95	Behind a struck beginning.	ε-formula for 𝔎_A.
+r15.1	keep	$(Eb)Ab \to \mathfrak{A} \kappa_a Aa$	95	As typed, 𝔄 German.	First member of 𝔎_A.
+r16.1	keep	$Ab \to A \kappa_a Aa$	97	Framed; Latin A.	First selection axiom.
+r17.4	keep	$(a)(Aa \rightleftarrows Ba) \to$	95	As typed; the continuation is struck.	Premiss of extensionality.
+r18.1	keep	$\to (\mathfrak{K} _A c \rightleftarrows \mathfrak{K} _B c), \mathfrak{K} _B(\kappa_a Ba)$	94	Struck brackets round the first c; the two arrows of ⇄; index B in the second half.	𝔎 depends only on the extension.
+r19.1	keep	$(a)(Aa \rightleftarrows Ba) \to \mathfrak{K} _A(\kappa_a Ba)$	93	Index A stands low, on a row of its own.	r18 with c := κ_a Ba.
+r21.1	keep	$(a)(Aa \rightleftarrows Ba) \to \kappa_a Aa = \kappa_a Ba$	97	Framed, as typed.	Equality of choice.
+r22.1	keep	$\kappa(A)$	92	κ with bracket, Latin A.	The function just defined.
+r22.5	keep	eigenschaften	93	Outline of the gallery cutting.	Both framed formulas.
+r22.7	keep	auswahlfunktion.	90	Two outlines written close: auswahl and funktion.	End of the sentence after a struck clause.

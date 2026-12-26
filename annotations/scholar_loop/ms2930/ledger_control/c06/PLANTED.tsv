@@ -1,0 +1,4 @@
+# formulas that were changed in this reader's page text on purpose, as a control (page, token, kind, original, planted)
+p021	r07.1	letter	$A \to (\overline{A} \to B)$	$A \to (\overline{B} \to B)$
+p024	r28.2	sign	$A \lor (A \seq B)$.	$A \lor (A \lor B)$.
+p022	r13.2	sign	$(A \seq B) \seq(\overline{B} \seq \overline{A})$	$(A \lor B) \seq(\overline{B} \seq \overline{A})$

@@ -1,0 +1,21 @@
+r02.5	keep	ganz	80	Small hook with a separate tick; the gallery form has the hook only.	Praise of the finite procedure in elementary number theory.
+r06.5	keep	$r_1, r_2, \dots$	97	r with index 1, r with index 2, dots.	The increasing sequence of rationals.
+r07.11	keep	$n$	95	Latin n.	The integer bound.
+r07.14	keep	$a$	95	Latin a.	The bound taken as a magnitude.
+r08.1	keep	$r_\nu < n$	95	r with Greek nu, less-than, n.	Boundedness.
+r08.3	keep	$< a$	95	less-than and a, inside brackets.	Variant with a magnitude as bound.
+r08.9	keep	$n$	95	Latin n.	Second alternative: every n is exceeded from some place on.
+r09.14	keep	es	90	Sign for es after a semicolon-like mark (dot over comma).	A new main clause begins after the semicolon.
+r10.8	keep	solche	85	s-loop with flat end.	Such an alternative has no finite sense.
+r14.1	open	im | nun | man	55	Figure-2 shape with a small tick at the foot; im in the gallery ends flat, man has a full wave.	Opening of the sentence that qualifies the preceding prohibition.
+r14.2	open	einzelnen | zwar | übrigen	35	A bare long z-stroke with loop below the line; no ein-wave and no r-hook, so at most an abbreviation.	The clause is concessive and is answered by jedoch.
+r14.7	keep	meist	94	m, s-loop, long t-stroke, as in the gallery.	Most considerations can be translated.
+r15.2	keep	eulerscher	85	eu-l sign with -sch ending; the word before it is blotted out.	Euler's product argument follows.
+r16.2	keep	$p_1 \dots p_k$	96	p with index 1, dots, p with index k (the k corrected).	Assumed complete list of primes.
+r18.1	keep	$\prod_{\nu=1}^{k} \frac{1}{1 - \frac{1}{p_\nu}} = \prod_{\nu=1}^{k} (1 + \frac{1}{p_\nu} + \frac{1}{p_\nu^2} + \dots)$	94	Two products from nu=1 to k; 1 over 1-1/p_nu; geometric series with exponent 2; a struck sum stands at the left.	Geometric series in each factor; correct.
+r21.1	keep	$= \sum_{n=1}^{\infty} \frac{1}{n}$	95	Equality sign, Sigma, n=1 below, infinity above (r20), 1/n.	Unique factorisation; equality because all primes are assumed to be listed.
+r25.5	keep	wenden	88	w-n-d outline.	To give the proof a finite turn.
+r26.8	keep	grössenvergleichung	85	Sign for gross followed by the compound with -ung.	Fractions are compared through the products of numerator and denominator.
+r27.6	keep	$(1 + \frac{1}{p_1} + \frac{1}{p_1^2} + \dots + \frac{1}{p_1^{n_1}})$	94	All signs as typed; the exponent n_1 stands beside the denominator.	First finite factor.
+r28.1	keep	$\cdot (1 + \frac{1}{p_2} + \dots + \frac{1}{p_2^{n_2}})$	94	Dot, bracket, 1 + 1/p_2 + dots + 1/p_2 with exponent n_2.	Second finite factor.
+r29.1	keep	$\cdot \dots \cdot (1 + \frac{1}{p_k} + \dots + \frac{1}{p_k^{n_k}})$	92	A row of dots and dashes, dot, bracket, factor with p_k and exponent n_k at the edge.	Last finite factor; continued on ms p. 58.

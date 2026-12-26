@@ -1,0 +1,2 @@
+r01.12	change	$0, \frac{1}{2}, 1$	98	Clear 0, comma, a small fraction 1 over 2 with a bar, comma, 1; no full stop after it.	Three values that replace the interval from 0 to 1 and still refute the formula of page 29, where the counterexample used 1/2 and 1.
+r17.2	change	$A \lor \overline{\overline{A}} \lor A \lor A$	97	Four letters A joined by three small v; over the second A two separate bars, the other three have none.	The disjunction of r15 with not-A put for B (under its bar, hence two bars) and A put for C and E.

@@ -1,0 +1,15 @@
+r18.2	change	$Sol(A)$	74	Above the point of the brace stand S, o, l, retraced, followed by (A); the other sign of the row, further left, is struck out completely.	The brace over the formula of r20 gives it the name used from p. 82 on.
+r01.9	keep	interpretation	78	in-hook, t, p-stroke and the long hooked rise of -ation; no sign of another stem.	Contrast between contentual understanding and formalisation.
+r04.1	keep	$a = a$	99	Three signs, clear.	First identity axiom.
+r05.1	keep	$a = b \to (Aa \to Ab)$	99	All signs clear.	Second identity axiom.
+r07.2	keep	folgerung:	90	f-o-l-g with the hanging -ung tail, then two dots run together.	r08 is an instance of r05.
+r08.1	keep	$a = b \to ((a = c) \to (b = c))$	98	Every sign and both double brackets seen.	A(x) := x = c in r05.
+r11.1	keep	$(a = b) \to ((a = a) \to (b = a))$	98	Every sign seen.	r08 with c := a.
+r12.1	keep	$a = b \to b = a$	99	Clear.	Detach a = a from r11.
+r13.1	keep	$b = a \to (b = c \to a = c)$	97	Clear; a blot after the first a is no sign.	r08 with a and b exchanged.
+r14.1	keep	$(a = b) \& (b = c) \to a = c$	98	Clear; the grey spot above the last equals sign lies in the paper.	r12 with r13 and importation.
+r17.2	keep	grundrelation	90	g-r-n-d group followed by the hooked -ation rise.	The remark is about basic relations other than the agreement.
+r20.3	keep	erwiesen	85	Small v-shaped er- at the start, then w-ie-s; bewiesen would begin with the long b-stroke.	The unique existence must be proved before the symbol is introduced.
+r20.4	keep	$(Ea) Aa \& (b)(c)(Ab \& Ac \to b = c)$	98	Every sign seen; the c of the quantifier is corrected.	Existence and uniqueness.
+r22.7	keep	$\varepsilon_a Aa$	98	Epsilon with subscript a, A, a; then a blotted sign and a full stop.	The new symbol.
+r23.5	keep	$A(\varepsilon_a Aa)$	98	Clear.	Defining property of the symbol.

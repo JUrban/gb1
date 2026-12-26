@@ -1,0 +1,2 @@
+r01.2	doubt	$(A \seq B) \seq (\overline{B} \seq \overline{A})$	98	short bar over a bare A, the closing bracket directly after it; no (a)	L23
+r03.1	doubt	$(A(a) \seq B(a)) \seq (\overline{B(a)} \seq \overline{A(a)})$	98	long bar over A and a plainly written (a), then the closing bracket	L24

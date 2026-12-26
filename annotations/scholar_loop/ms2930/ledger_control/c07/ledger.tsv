@@ -1,0 +1,59 @@
+L01	page026	r02.1	provable	a formula at disposal for deriving A -> nnA	(A -> nA) -> nA)	FAIL	r02.1: opening bracket missing -> $(A \seq \overline{A}) \seq \overline{A}$	shown 99	holds with a change the ink shows	-	transcribed row, so a doubt; the paper has the bracket, only the typed formula lacks it
+L02	page026	r01-r14	provable	A -> nnA is derivable from contraposition and (A -> nA) -> nA	the whole chain r05, r07, r09, r10, r12, r14 with I 1	PASS	-	-	holds with a change the ink shows	-	r12 taken with the bracket of L06; I 1 and the chain rule are used besides the two formulas named
+L03	page026	r05.2-r07.2	step	derived rule: from A->B and B->C follows A->C	premisses and conclusion, reduced to I 4 and detachment	PASS	-	-	holds as read	-	r08 is only the inference stroke
+L04	page026	r05-r09	step	B -> (nB -> nA) follows from the two formulas above it	chain(B->(A->B), (A->B)->(nB->nA))	PASS	-	-	holds as read	-	-
+L05	page026	r10.1	step	A -> (nA -> nnA) follows by substitution	substitution B:=A, A:=nA in r09	PASS	-	-	holds as read	-	-
+L06	page026	r12.1	axiom	instance of (A -> nA) -> nA	nA -> nnA) -> nnA	FAIL	r12.1: opening bracket missing -> $\underline{(\overline{A} \seq \overline{\overline{A}}) \seq \overline{\overline{A}}}$	shown 99	holds with a change the ink shows	-	transcribed row, so a doubt; bracket plain on the paper
+L07	page026	r14.1	step	A -> nnA follows from r10 and r12	chain(r10, r12)	PASS	-	-	holds with a change the ink shows	-	r12 with the bracket of L06
+L08	page026	r16.2	axiom	starting formula of the second derivation	(nA -> nB) -> (B -> A)	PASS	-	-	holds as read	-	row r15 is the right half of this formula, nothing missing
+L09	page026	r17.5	provable	nB -> (B -> A) is derived first	chain(nB -> (nA -> nB), r16)	PASS	-	-	holds as read	-	the page does not write the I 1 instance down
+L10	page026	r19.4	step	follows from r17 by substitution	substitution B:=nA, A:=nnnA in r17	PASS	-	-	holds as read	-	-
+L11	page026	r20.1	axiom	instance of r16	substitution B:=nnA in r16	PASS	-	-	holds as read	-	-
+L12	page026	r22.1	step	follows from r19 and r20	chain(r19, r20)	PASS	-	-	holds as read	-	-
+L13	page026	r23.1	axiom	instance of the contraction formula	instance of (A->(A->B))->(A->B)	PASS	-	-	holds as read	-	-
+L14	page026	r25.1	step	nnA -> A follows from r22 and r23	detachment	PASS	-	-	holds as read	-	-
+L15	page026	r26.4	step	nnnA -> nA by substitution from r25	substitution A:=nA	PASS	-	-	holds as read	-	-
+L16	page026	r27.1	axiom	instance of r16	substitution A:=nnA, B:=A in r16	PASS	-	-	holds as read	-	-
+L17	page026	r29.1	step	A -> nnA follows from r26 and r27	detachment	PASS	-	-	holds as read	-	-
+L18	page026	r30	step	(A->B) -> (nnA->nnB) is obtained with the help of a numbered formula of group I	derivation from r25, r29 with I 4	PASS	r30.5: i -> $I$	shown 98	holds as read	-	the numeral is a longhand I with bars and the 4 is right: the step needs the fourth formula of group I (I 3 only to permute it)
+L19	page026	r31.1	axiom	instance of r16	substitution A:=nA, B:=nB in r16	PASS	-	-	holds as read	-	-
+L20	page026	r33.1	step	contraposition follows from r30 and r31	chain(r30, r31)	PASS	-	-	holds as read	-	-
+L21	page027	r01-r20	provable	(A -> nA) -> nA is derivable from A -> nnA	the whole derivation r03-r20	FAIL	r05.1: inner $B$ -> $\overline{B}$	not shown 97	fails on the paper	-	every step goes through once the pen slip of r05 (L24) is mended; the struck versions r07, r11, r13 are left out
+L22	page027	r03.1	step	nA -> (A -> nB) is available	I 3 on page 26 r09 renamed	PASS	-	-	holds as read	-	also r17 of page 26 with I 3 and a double negation
+L23	page027	r04.1	step	follows from r03	prefix A to both sides of r03	PASS	-	-	holds as read	-	-
+L24	page027	r05.1	axiom	instance of the contraction formula, the middle premiss	(A -> (A -> B)) -> (A -> nB)	FAIL	r05.1: inner $B$ -> $\overline{B}$	not shown 97	fails on the paper	-	first formalisation A -> ((A->B) -> (A->nB)), grouped to the right, was wrong (it fails as well): the outer bracket is left out on the paper. The first B has no bar in the ink, the last one has: slip of the pen, meant is nB
+L25	page027	r06.1	step	follows from r04 and r05	chain(r04, r05)	FAIL	r05.1: inner $B$ -> $\overline{B}$	not shown 97	fails on the paper	-	consequence of L24; with nB in r05 the step is in order, r06 itself is right
+L26	page027	r08.1	axiom	instance of contraposition	instance of (A->B)->(nB->nA)	PASS	-	-	holds as read	-	-
+L27	page027	r09.1	step	follows from r06 and r08	chain(r06, r08)	PASS	-	-	holds as read	-	-
+L28	page027	r10.1	axiom	instance of a formula of group I	instance of (B->C)->((A->B)->(A->C))	PASS	-	-	holds as read	-	evidence for the damaged fourth formula of group I on page 22: a direct instance if that formula is (B->C)->((A->B)->(A->C)), as the machine-read row there has it; with the order of page 29 r22 one use of I 3 more
+L29	page027	r12.1	step	follows from r09 and r10	chain(r09, r10)	PASS	-	-	holds as read	-	belongs to the version he crossed out
+L30	page027	r14.1	step	follows from r12	I 3 on r12, then B -> nnB detached	PASS	-	-	holds as read	-	belongs to the version he crossed out
+L31	page027	r15-r16	step	application of a numbered formula of group I and detachment give nnB -> ((A->nA)->nA)	I 3 on r09, detachment	PASS	r15.3: i -> $I$	shown 98	holds as read	-	only the third formula of I gives the step; longhand I with bars, then 3)
+L32	page027	r17-r19	step	follows from r16 and B -> nnB	chain(r17, r16)	PASS	-	-	holds as read	-	-
+L33	page027	r20	step	putting A -> nnA for B gives the result	substitution in r19, detachment with A -> nnA	PASS	-	-	holds as read	-	-
+L34	page028	r01-r03	provable	this formula can replace the third formula under II	II 3 derivable after replacing it by A -> (B -> A v B)	FAIL	r03.1: $\lor$ -> $\&$: $A \seq (B \seq A \& B)$	shown 99	holds with a change the ink shows	-	transcribed row, so a doubt; the sign is his & and not v. Refuted by a two-valued table in which A & B is always false
+L35	page028	r04.6	provable	the formula of group I that becomes dispensable	B -> (B -> A)	FAIL	r04.6: first $B$ -> $A$: $A \seq (B \seq A)$	shown 99	holds with a change the ink shows	-	transcribed row, so a doubt; the first letter is a plain A
+L36	page028	r03-r04	step	after the replacement A -> (B -> A) is dispensable	derivation from A->(B->A&B), A&B->A by I 3, I 4	PASS	-	-	holds with a change the ink shows	-	uses the changes of L34 and L35; I 1 and I 2 are not used
+L37	page028	r05	other	the dual relation to III would be lost by the replacement	structural dual of II 1-3 against III 1-3	PASS	-	-	holds as read	-	r03 taken with &; first word of r05 uncertain, the claim does not depend on it
+L38	page028	r08.1	equivalence	follows from III 1 when nA v B is replaced by A -> B	nB -> (A -> B)	FAIL	r08.1: $\overline{B}$ -> $\overline{A}$: $\overline{A} \to (A \to B)$	shown 99	holds with a change the ink shows	-	letter under the bar is A, the same A as in the bracket
+L39	page028	r09.1	equivalence	follows from III 2 by the same replacement	B -> (A -> B)	PASS	-	-	holds as read	-	-
+L40	page028	r10.1	equivalence	follows from III 3 by the same replacement	(nA -> C) -> ((B -> B) -> ((A -> B) -> C))	FAIL	r10.1: $(B \to B)$ -> $(B \to C)$	shown 99	holds with a change the ink shows	-	second letter in the bracket is the same C as in the first and last bracket
+L41	page028	r11.1	provable	formula belonging to the system S I	((A -> B) -> C) -> (nA -> C)	PASS	-	-	holds as read	-	I 4 applied to r08 (with nA)
+L42	page028	r12.1	provable	formula belonging to the system S I	((A -> B) -> C) -> (B -> C)	PASS	-	-	holds as read	-	I 4 applied to r09
+L43	page028	r06, r10-r12	equivalence	relation of III to a system considered before	r11, r12, r10 = the three formulas of S I on page 21	PASS	r06.9: unread -> $I$	shown 96	holds with a change the ink shows	-	r10 with the change of L40; ink S and a longhand I with bars: S I, the name used on page 21
+L44	page028	r14-r16	table	the three formulas for o correspond to those for v	all 16 truth functions against the three formulas	PASS	-	-	holds as read	-	in r16 a sign before the second arrow is overwritten; grouping to the right
+L45	page028	r18.4	step	A v B -> A o B results	III 3 with A o B for C, two detachments	PASS	-	-	holds as read	-	-
+L46	page028	r19.1	step	A o B -> A v B results	r16 with A v B for C, two detachments	PASS	-	-	holds as read	-	-
+L47	page028	r20	step	whoever has A o (A->B) gets A v (A->B)	r19 with A->B for B, detachment	PASS	-	-	holds as read	-	A v (A->B) is the formula page 24 shows not to follow from I-IV
+L48	page028	r21-r22	step	two or-connectives that satisfy the formulas are equivalent	from the formulas for O and P: O -> P and P -> O	PASS	-	-	holds as read	-	words of r21-r22 partly doubtful; the claim is taken from what is legible
+L49	page029	r09.1	table	value of A -> B	Max(B - A, B)	FAIL	r09.1: second place $B$ -> $0$: $A \seq B = {\rm Max}((B - A), 0)$	shown 99	holds with a change the ink shows	-	transcribed row, so a doubt; ink a plain 0, like the 0 of r08
+L50	page029	r01-r04, r09-r12	provable	contraction is independent of the other formulas of I-IV	value 0 of 13 formulas, value not 0 of r02	PASS	-	-	holds with a change the ink shows	-	r09 with the 0 of L49; no countermodel at values k/12, a proof for all values of [0,1] is in proofs.md; IV 3 with A ~ B at the end (page 22 is typed with C); I 4 taken in both orders
+L51	page029	r08	step	0 is the distinguished value	detachment keeps the value 0	PASS	-	-	holds with a change the ink shows	-	r09 with the 0 of L49; with r09 as transcribed it also keeps it, but I 1 is not 0
+L52	page029	r15.2	table	the example has the value 0	A -> (B -> A)	PASS	-	-	holds with a change the ink shows	-	r09 with the 0 of L49; fails with r09 as transcribed
+L53	page029	r13-r17	arithmetic	the value is the maximum of the three lines after the brace, which is 0	Max((A-B)-A, 0-A, 0) = 0	PASS	-	-	holds with a change the ink shows	-	r13, r14, r16, r17 read as one brace; r09 with the 0 of L49
+L54	page029	r18.1	table	the formula always has the value 0	(A->B)->((B->C)->(A->C))	PASS	-	-	holds with a change the ink shows	-	r09 with the 0 of L49. The ink of r18 plainly shows another formula, III 3: (A->C)->((B->C)->(AvB->C)); it is also always 0, so the calculation does not require the change and no doubt is entered
+L55	page029	r19-r20	arithmetic	value of the contraction formula at A = 1/2, B = 1	((A->(A->B))->(A->B)) = (1-1/2)-((1-1/2)-1/2)	PASS	-	-	holds with a change the ink shows	-	r09 with the 0 of L49; with r09 as transcribed the value would be 1
+L56	page029	r21	arithmetic	the value is 1/2 and not 0	1/2 - 0 = 1/2	PASS	-	-	holds as read	-	-
+L57	page029	r24.3	arithmetic	difference of the two values	(C-A)-(C-B) = B-A	PASS	-	-	holds as read	-	-
+L58	page029	r23-r26	table	(B->C)->(A->C) is B-A, or 0, or C-A with B >= C >= A	all orders of A, B, C on the grid	PASS	-	-	holds with a change the ink shows	-	r09 with the 0 of L49
+L59	page029	r26	table	the whole expression is 0 since B-A >= C-A	(A->B)->((B->C)->(A->C))	PASS	-	-	holds with a change the ink shows	-	r09 with the 0 of L49; the first bracket of r22 opens the remark that closes in r26

@@ -1,0 +1,32 @@
+r03.1	change	~~⟨…⟩ ⟨…⟩ ⟨…⟩ Beweisbarkeit der Formel:~~	72	six outlines struck through; the last three are like the cuttings of "Beweisbarkeit", "der" and "Formel" (a flat stroke of the cancelling runs under the last); the first resembles "nach" or "auch", the third begins like "Problem" but ends differently, a dot follows it	heading of the cancelled formula r05
+r03.2	change	-	72	placeholder, covered by r03.1	none
+r03.3	change	-	72	placeholder, covered by r03.1	none
+r03.4	change	-	72	placeholder, covered by r03.1	none
+r04.1	keep	~~$\&	93	read as a whole: & (x), Y(x,x) with bar, struck and circled, led by a line to the & before Trans	irreflexivity added to transitivity
+r05.1	keep	~~$(X)(EY)[(x)(y)(X(x,y)	93	read as a whole: (X)(EY)[(x)(y)(X(x,y) → Y(x,y)) & Trans(Y)] and a dot, struck	every relation is contained in a transitive one
+r06.1	keep	~~$(x)	92	read as a whole: (x), X(x,x) with bar, arrow; struck; its place is after (X)	hypothesis inserted before (EY)
+r07.1	keep	$\mathfrak{F}(Y)$	92	script F, (Y), above the same label cancelled; brace under it over all of r11 after (EY)[	abbreviation used in r14
+r11.1	keep	[$(EY)[(x)(Ey)	93	read as a whole: (EY)[(x)(Ey) Y(x,y) & (x)(y)(z)(Y(x,y) & Y(x,z) → y=z ; the row runs to the edge of the sheet	total and single-valued: Y is a function
+r11.10	keep	z)]$?]	70	of z only the left part is on the photograph; no bracket is visible, a trace of ink stands lower at the edge	brackets needed by the formula, not seen
+r12.1	change	~~zB in der Zahlentheorie Existenz der Summe:~~	92	zB, in der (joined), Zahlentheorie as in r13 and its cutting, then the outlines of Existenz, der, and the hooked loop of both cuttings of "Summe", colon; all struck	same words as r13 in another order
+r12.2	change	-	92	placeholder, covered by r12.1	none
+r12.3	change	-	92	placeholder, covered by r12.1	none
+r12.4	change	-	92	placeholder, covered by r12.1	none
+r13.2	doubt	der	90	the token holds two outlines: der, and the one of r13.2+	supports the doubt on record
+r13.2+	doubt	Summe	93	hooked loop like both cuttings of "Summe" and the last word of r12	the formula r14-r16 is exactly the recursion for the sum
+r14.1	keep	$(x)(EY)[\mathfrak{F}(Y) \& (z)(Y(0,z) \to z = x)$	94	(x)(EY)[, script F(Y), &, small (z), a retraced bracket, Y(0,z) with corrected 0, arrow, z = x, bracket	value for 0 is x
+r15.1	keep	$\& (y)(z)(u)(v)(Y(y,u) \& Y(z,v)$	95	as typed; a line leads on to r16	y+x = u, z+x = v
+r16.1	keep	$\& Sq(y,z) \to Sq(u,v))]$	95	as typed; Sq twice in script, round bracket, square bracket	successor goes to successor
+r17.1	change	~~Endlichkeitsdefinition:~~	78	two outlines and a colon crossed by the slanting strokes (they lie in the picture of r19): first "Endlichkeit" as in its cuttings with a small loop at the end, second "Definition" as in all four cuttings	heading of r18-r19
+r17.2	change	-	78	placeholder, covered by r17.1	none
+r17.3	change	-	78	placeholder, covered by r17.1	none
+r17.4	change	-	78	placeholder, covered by r17.1	none
+r18.1	keep	~~$(X)\{(Y)[(x)(Y(x)	93	read as a whole: (X){(Y)[(x)(Y(x) → X(x)) & (Ex) Y(x) with bar; X(x) written over another letter; a blotted sign ends the row	hypothesis on Y: contained in X and not everything
+r19.1	keep	~~$\to	93	read as a whole: → (Ex)(Y(x) with bar & X(x))] → (x)X(x)}	as typed; the formula is valid in every domain, see argument
+r20.1	keep	[$Umk.	92	read as a whole: Umk. eind.(Y) & (x)(Ey)Y(x,y), in longhand above the cancelled part of r21, with a line leading to its place before & (Ex)	one-to-one and total
+r21.1	keep	[$(EY)(	75	(EY), then a tall opening bracket running into the cancelled part; round or curly cannot be told	opens the scope of (EY)
+r21.1+	change	~~$\mathfrak{F}_{x,y}(Y(x,y)) \& \mathfrak{F}_{x,y}(Y(y,x))$~~	88	under one thick stroke: script F with small x,y, (Y(x,y)), &, script F with small x,y, (Y(y,x))	both Y and its converse a function; contradicts the next clause "x is no image", hence cancelled and replaced by r20
+r21.3	keep	(Ex)\{(y)	92	curly bracket after (Ex), then (y)	x stays bound down to Z(x)
+r21.4	keep	\overline{Y(y,x)}	94	bar over the whole; y before x	x has no predecessor
+r21.6	keep	(Z)[Z(x)	94	capital Z with crossbar, square bracket, Z(x)	induction from x
+r22.1	keep	$\& (u)(v)(Z(u) \& Y(u,v) \to Z(v)) \to (w) Z(w)]$	93	as typed, round brackets; after Z(w) the square bracket at the edge, no further bracket visible; the & repeats the one that ends r21	induction clause; } and the closing bracket of (EY) are not seen

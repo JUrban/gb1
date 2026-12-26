@@ -1,0 +1,19 @@
+r04.2	change	wäre	96	Short thick stroke falling to the right, raised: the gallery sign for "wäre", same as page 44 r16.3; "ist" is a small wavy hook (r04.9).	A typical example of such a merely apparent reduction would be the following: unreal mood, since it is refuted at once.
+r03.13+	change	bloss	72	Above the line a small b-curve joined to a closed ring (ss, as in "schluss"), with an underline that runs down before the word below.	"bloss scheinbare zurückführung": sharpens the point that the reduction to logic is only apparent.
+r02.8+	open	- | sie	60	After "stehen" a small sign blotted out with several strokes; it cannot be read.	slip? The subject "sie" (the predicates) is needed; it may be the blotted sign.
+r02.4	keep	formale	87	Outline of "form" with an l-ending.	Predicates as logical formations are formal objects like the numerals.
+r05.10	keep	$\frac{\mathfrak{A} \quad \mathfrak{A} \to \mathfrak{B}}{\mathfrak{B}}$	93	Three storeys: A; A arrow B; line; B, all German capitals; the two premisses stand one below the other.	Modus ponens; first link of the chain.
+r06.11	keep	$\frac{\mathfrak{B} \to \mathfrak{C}}{\mathfrak{C}}$	94	B arrow C, line, C; the C lacks the upper loop of B and has the small hook; the schema is written directly under the B of r05.	With the B above as its other premiss this is the chain prolonged by one link.
+r07.4	keep	ganz	92	Gallery form of "ganz".	-
+r08.7	keep	feld	95	Gallery form of "feld".	The field of logical formations.
+r10.12	keep	deren	85	e-loop with hook; first gallery sample of "deren"; "dann" looks alike.	"mit hilfe deren aus grundprädikaten ... abgeleitet werden".
+r12.6	keep	gebrauchen	88	Detached ge-tick and a raised s-form, the sign of "brauchen".	The logical signs needed later.
+r13.6	keep	ständig	68	st with upper loop, joined to a looped e/nd; "stets" would end in a ring below.	The logical notations have changed constantly: list of names follows.
+r14.1	keep	algebraische	90	Begins with the al-loop as "algebra" in the gallery; "logische" above r13.2 has none.	Algebraic notation (Boole, Schröder) first, then Peano, Frege, Russell: historically right.
+r15.4	keep	$A(x) \& B(x)$	98	Latin A(x), &, B(x).	Explained by "sowohl ... wie".
+r15.8	keep	sowohl	85	Above the line, led in after "hat".	Meaning of conjunction.
+r17.3	keep	$<(x,y) \quad Zw(x,y,z)$	94	< before the bracket, (x,y); then Zw(x,y,z), written in longhand.	Examples of a two-place and a three-place relation: less and between.
+r18.4	keep	$A(x) \vee B(x)$	98	A(x), v, B(x).	"at least one of A, B holds of x".
+r20.1	keep	$\overline{A(x)}$	92	The bar covers the whole A(x), not only A.	Negation of the statement.
+r20.7	open	schliessen | schluss | schlussfolgern	48	The short outline "schl"+ring, as in "kettenschluss" r06.7, without the rising tail that "schliessen" has in the gallery; before it "für" with an attached e (das).	The implication is the relation fundamental for inferring; the article asks for the infinitive, the outline is nearer to the noun (then slip? in the article).
+r20.10	keep	$A(x) \to B(x)$	98	A(x), arrow, B(x), comma; continued on the next page.	Explained in page 46 r01.

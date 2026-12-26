@@ -1,0 +1,1 @@
+stands, with a gap	97	3 (d)	yes	0	10	Lemma 3 (d) puts z for the variable p in d_p, which is a premise there (and p may occur in T(X), T(Y)), so the step does not follow; it is closed by writing z as c₁,…,cₖ⇒p (step 2), assuming the c's and using d_p unchanged, which is what the program does, and all other steps hold.

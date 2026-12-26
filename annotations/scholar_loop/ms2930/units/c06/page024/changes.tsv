@@ -1,0 +1,14 @@
+r02.4	keep	aus	95	s-sign as in r11, r18, r25.	"aus I ableitbar".
+r07.1	keep	keine	96	Long flat bow with end hook, as in the cuttings.	Groups II–IV add no new pure implication formula; page 30 relies on it.
+r11.7	keep	neue	90	Like the cutting.	Negation adds e.g. Peirce's formula.
+r13.5	doubt	unserer	95	One sign, not two: the figure-of-eight of unser with the r-stroke hanging from it; identical with the cutting of unserer.	"mit Hilfe unserer Zeichen →, &, ∨, ∼, ¯ ausdrückbaren"; "mit Hilfe aus der Zeichen" is ungrammatical.
+r13.6	doubt	-	95	No separate sign der stands between unserer and Zeichen.	Belongs to the word before.
+r20.3	keep	$A \to w = w \quad w \to A = A$	97	Two equations with a gap.	Rows/columns of the table.
+r21.1	keep	$A \to A = w \quad f \to A = w$	97	Two equations with a gap.	Same.
+r22.4	keep	$u \to f = f$	98	Clear.	The only entry not fixed by the others: it makes the third value behave so that Peirce fails.
+r23.4	keep	$A \& A = A \lor A = A$	97	Clear.	Table of & and ∨.
+r24.1	keep	$A \& w = A \lor f = A$	98	Clear.	Same.
+r25.7	keep	$A \& f = f, A \lor w = w$	98	Clear.	Same; the tables are then complete.
+r27.2	keep	$((u \to f) \to u) \to u = (f \to u) \to u = w \to u = u$	98	Clear.	Computed: correct.
+r28.1	keep	Ebenso	94	Like the four cuttings.	Second formula not derivable from I–IV.
+r28.3	keep	$u \lor (u \to f) = u \lor f = u$	98	Clear.	Computed: correct.

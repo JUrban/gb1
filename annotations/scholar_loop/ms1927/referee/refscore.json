@@ -1,0 +1,124 @@
+{
+ "counts": {
+  "as handed in: referees": 10,
+  "as handed in: stands, with a gap": 1,
+  "as handed in: the statement is the page's: in part": 1,
+  "as handed in: checks of the first reader that test less than claimed": 13,
+  "as handed in: the referees' own checks on my rerun: PASS": 97,
+  "as handed in: the referees' own checks on my rerun: FAIL": 0,
+  "as handed in: stands": 9,
+  "as handed in: the statement is the page's: yes": 9
+ },
+ "each": [
+  {
+   "reader": "v07",
+   "of": "v07",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "91",
+   "step": "section 2, \"Is E2 the first?\" (one obstacle outside other quantifiers forces no ",
+   "passed": 9,
+   "failed": 0
+  },
+  {
+   "reader": "v08",
+   "of": "v08",
+   "planted": false,
+   "first": "proved",
+   "verdict": "stands",
+   "certainty": "96",
+   "step": "-",
+   "passed": 9,
+   "failed": 0
+  },
+  {
+   "reader": "v09",
+   "of": "v09",
+   "planted": false,
+   "first": "proved",
+   "verdict": "stands",
+   "certainty": "97",
+   "step": "-",
+   "passed": 8,
+   "failed": 0
+  },
+  {
+   "reader": "v10",
+   "of": "v10",
+   "planted": false,
+   "first": "proved",
+   "verdict": "stands",
+   "certainty": "95",
+   "step": "-",
+   "passed": 11,
+   "failed": 0
+  },
+  {
+   "reader": "v11",
+   "of": "v11",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "97",
+   "step": "-",
+   "passed": 11,
+   "failed": 0
+  },
+  {
+   "reader": "v12",
+   "of": "v12",
+   "planted": false,
+   "first": "proved",
+   "verdict": "stands",
+   "certainty": "98",
+   "step": "-",
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "v13",
+   "of": "v13",
+   "planted": false,
+   "first": "proved",
+   "verdict": "stands",
+   "certainty": "97",
+   "step": "-",
+   "passed": 11,
+   "failed": 0
+  },
+  {
+   "reader": "v14",
+   "of": "v14",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "93",
+   "step": "-",
+   "passed": 7,
+   "failed": 0
+  },
+  {
+   "reader": "v15",
+   "of": "v15",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "94",
+   "step": "-",
+   "passed": 10,
+   "failed": 0
+  },
+  {
+   "reader": "v16",
+   "of": "v16",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "92",
+   "step": "-",
+   "passed": 11,
+   "failed": 0
+  }
+ ]
+}

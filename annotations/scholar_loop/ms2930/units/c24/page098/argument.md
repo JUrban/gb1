@@ -1,0 +1,13 @@
+# Page 98
+
+**S1** (r01-r02) Example for the method of p. 97: the mood Darii, ((x)(M(x)->P(x)) & (Ex)(S(x) & M(x))) -> (Ex)(S(x) & P(x)). holds.
+**S2** (r03) "Umformung": the implication becomes a disjunction, negation goes inward: (Ex)(M(x) & not P(x)) v (x)(not S(x) v not M(x)) v (Ex)(S(x) & P(x)). Follows by the rules of pp. 75-76. holds.
+**S3** (r04) Prenex form (x)(Ey){not S(x) v not M(x) v (M(y) & not P(y)) v (S(y) & P(y))}. The two (Ex) are joined into one (Ey), because (Ex) distributes over v (p. 74); (x) is drawn in front, no variable collides. holds.
+**S4** (r05) The arguments are dropped: not S v not M v (M & not P) v (S & P). By p. 94 a formula (x)(Ey)A(x,y) is allgemeingültig if and only if A(1,1) is identical; with one thing 1 the letters S(1), M(1), P(1) are propositional variables. The page does not say this; it is the rule of pp. 93-94 (reconstruction of the link). holds.
+**S5** (r06) Distribution: (M & not P) v (S & P) = (M v S) & (not P v S) & (M v P) [& (not P v P), omitted]. Checked factor by factor. holds.
+**S6** (r07) "identische Formel": with not S v not M in front, each of the three factors contains M or S, so each disjunction contains a pair X, not X. Hence Darii is allgemeingültig. holds. End of the example (dash).
+**S7** (r08) New subject: Skolem's lemma (pp. 95-97, dual form: as to satisfiability every formula may be replaced by one with all (x) before all (Ex)) applied to the theorem of Löwenheim.
+**S8** (r09-r13) Example: (x)(y)(z)(Eu)(Ev)A(x,y,z,u,v) (formula in the ink, not in the transcription) sei erfüllbar, aber nicht in einem endlichen Bereich erfüllbar. Infinite domain of individuals, definite logical functions that satisfy it. holds as assumption. The finite case is the trivial one for the theorem.
+**S9** (r15-r16 left) One of the individuals is taken as "1". holds.
+**S10** (r17-r18, r14, r16 right) To every triple x,y,z of things let an ordered pair u,v be correlated so that A(x,y,z,u,v) gets the value wahr; "bestimmte Auswahl" underlined. Exists since the formula is satisfied; that one correlation is fixed for all triples at once is the axiom of choice (he underlines the word, he does not name the axiom). The marginal note is brought in by the sign V after "zugeordnet". holds.
+**S11** (r19-r21) Ordering of the number triples: first by the greatest number in them, for the rest so that the triple goes first in which the first of the non-agreeing numbers is smaller. Example: 1,1,4 after 1,3,1 (4 > 3), but 1,2,3 before 1,3,1 (both greatest 3, then 2 < 3). holds: order type omega, the triples with greatest number at most n come first, n^3 of them.

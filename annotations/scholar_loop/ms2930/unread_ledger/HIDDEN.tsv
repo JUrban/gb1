@@ -1,0 +1,49 @@
+# formulas of transcribed rows that were hidden as unread in both arms (unit, page, token, signs, the formula)
+c02	p008	r17.1	18	$\overline{A}\,\&\,B\,\&\,C, \ A\,\&\,\overline{B}\,\&\,C, A\,\&\,B\,\&\,\overline{C}$
+c02	p005	r22.3	5	$\&, \lor, \seq, \stackrel{\textstyle -}{\ }$
+c02	p007	r18.1	13	$(A \,\&\,B) \lor (\overline{A}\,\&\,\overline{B})$
+c02	p007	r07.4	10	$B\,\&\,C\,\&\,A ﬂor D)$
+c04	p016	r11.2	23	$\left. \begin{array}{lr} \\ \\ \end{array} \right\}$
+c04	p016	r07.2	19	$(A \seq (B \seq C)) \seq ( B \seq (A \seq C))$
+c04	p016	r05.4	7	$A \seq (B \seq A)$
+c04	p016	r09.1	14	$A \seq \overline{\overline{A}}, \overline{\overline{A}} \seq A$.
+c06	p024	r24.1	9	$A \& w = A \lor f = A$
+c06	p022	r05.1	85	${\rm I.} \left\{ \begin{array}{lr} A \seq (B\seq A) \\ (A \seq (A \seq B)) \seq (A \seq B) \\ (A \seq (B \seq C)) \seq (B \seq (A \seq C)) \\ (B \seq C) \seq ((A \seq C) \seq (B \seq C)) \end{array} \right.$
+c06	p024	r28.3	13	$u \lor (u \seq f) = u \lor f = u$.
+c06	p021	r19.1	11	$((A \seq B) \seq A) \seq A$
+c08	p030	r01.12	5	$0, \frac{1}{2}, 1$
+c08	p032	r13.1	9	$\underline{ r\,s\,t\,u \seq v}$
+c08	p030	r17.2	11	$A \lor \overline{\overline{A}} \lor A \lor A$
+c08	p032	r22.2	31	$\left. \begin{array}{lr} a\,b \seq c \\ a\,b\,d \seq c \end{array} \right\} :$
+c11	p043	r17.1	10	$d\,f \seq w g\,u\,v\,r \seq s$
+c11	p043	r22.13	7	$a\,b\,c\,d\,g\,h\,i$
+c11	p042	r22.3	7	$\sim\!(p \,\&\sim\!q)$
+c11	p044	r31.1	10	$\overline{A\;\&\,C \seq B\,\&\,C }$
+c13	p051	r26.1	18	$(x + y)(x - 2) = x^2 - y^2$
+c13	p053	r11.1	17	$<(a,b)\,\&\,<(b,a) \seq <(a,a)$
+c13	p053	r08.3	6	$(b,c) \seq <$
+c13	p052	r18.1	10	$A(a) \lor \overline{A}(a)$
+c15	p060	r05.2	12	$(x)(Ex)(x < y)$.
+c15	p060	r03.1	8	$(x)(a < x)$
+c15	p060	r08.1	10	$(Ex)\frB(x) \seq \frA$
+c15	p062	r15.9	14	$(x)\frB\overset{**}{(x)}$
+c16	p065	r13.4	11	$(\frA \seq \frB) \& (\frB \seq \frA)$
+c16	p066	r12.1	12	$(x)A(x) \seq A(a)$
+c16	p065	r10.2	5	$\frA \lor \frB \seq \frC$
+c16	p063	r20.3	6	$\seq, \&,\lor, ^-, \sim$
+c20	p083	r02.2	12	$A_1, B_2, B_{12}$
+c20	p083	r18.1	11	$A_1\,\&\,A_2 \seq A_2$
+c20	p083	r06.1	11	$A,B,A_1,A_2,B_2$
+c20	p081	r09.3	23	${\it Pu}(x),{\it Gr}(x).{\it Inc}(x,y)$
+c22	p090	r05.2	26	${\it Pu}(x),{\it Gr}(x),{\it Inc}(x,y), x = y$
+c22	p092	r21.4	5	$_{\Big \}}$
+c22	p092	r16.4	14	${\it Pu},{\it Gr}, =,{\it Inc}$
+c22	p089	r03.1	14	$(x)(\Phi(x) \seq \Psi(x))$
+c28	p118	r04.5	11	$(EX)(x)X(x)$.
+c28	p118	r16.4	6	$\frA(A,B,a)$
+c28	p118	r02.5	16	$(x)(A(x) \lor \overline{A(x)}$
+c28	p118	r09.7	12	$A(c) \lor \overline{A(c)}$,
+c30	p123	r05.1	14	$(X)(X(a) \seq X(b))$
+c30	p123	r11.1	19	$(x)(y)(ABx,y) \sim A(x,y))$
+c30	p123	r17.1	27	$\frE\fri\frn\frd_{x,y}A(x,y)\,\&\,(x)(Ey)A(x,y)$
+c30	p123	r09.1	14	$(x)(A(x) \seq B(x))$

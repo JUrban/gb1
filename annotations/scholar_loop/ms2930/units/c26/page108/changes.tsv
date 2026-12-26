@@ -1,0 +1,19 @@
+r03.1	keep	$(x) [x \varepsilon a \to (Ey) ((z) A(x,z) \sim z = y)]$	92	a cancelled sign after the arrow; no bracket after (z)	slip? the scope of (z) must be the whole equivalence: (z)(A(x,z) ~ z = y)
+r04.1	keep	$\to (Eu) (v) [v \varepsilon u \sim (Ew) (w \varepsilon a \& A(w,v))]$	95	read sign by sign	the image set
+r07.2	doubt	erste	60	the cross-tick high on the right is that of the second "erste" cutting; "ersten" cuttings 1 and 4 end in a hook for -en instead, 2 and 3 are cut off there	"Reduktion auf die erste Stufe": the scheme with the formula variable A is to be replaced by axioms without it; "auf der ersten Stufe" does not say that
+r08.2	open	die | der	50	heavily overwritten sign	goes with r07.2
+r15.5	open	zu | streng zu | stets zu	45	upper loop, tick on the left, thick foot: not the "zu" of the four cuttings (loop below); it looks like the beginning of "steht" and "Stufe"	"unterscheiden" is an infinitive (long stroke for ei), so "sind zu unterscheiden" is needed
+r15.6	keep	unter	95	same as the cuttings; run together with the next outline	unterscheiden
+r16.1	keep	scheiden	90	as in the cuttings of "unterscheidung", with -en	unterscheiden
+r16.3	keep	mengen-	92	same as "mengen"; hyphen; the low quotation mark is under "die"	the set-things: sets that are A-things
+r19.6+	doubt	Identität, $\varepsilon$ - Beziehung.	93	three more outlines in the same row: "Identität" (underlined) like both cuttings, a comma, ε, hyphen, "Beziehung", full stop; not transcribed	the basic relations of group I; group II adds Φ, group III adds η
+r21.1	keep	$a = a, \quad a = b \& a = c \to b = c$	95	the last letter is cut in the row image and stands whole in r22	as on page 103
+r22.1	keep	$A(a) \& A(b) \to \{ a = b \sim (x) (a \varepsilon x \sim b \varepsilon x)$	94	the curly bracket spans this row and r23	the premise governs both equivalences
+r22.2	keep	$a \varepsilon b \to A(a) \& A(b)$	95	boxed at the right; three letters corrected	ε holds between A-things only
+r23.1	keep	$a = b \sim (x) (x \varepsilon a \sim x \varepsilon b)$	95	plain	extensionality
+r24.1	keep	Existenz-Axiome:	85	first outline identical with 109.r03.7 "Existenz"; hyphen; "axiome"	heads 1) to 5)
+r24.3	keep	$(Ex) (A(x) \& (y) (A(y) \to \overline{y \varepsilon x}))$:	90	"(A(x) &" and "A(y) →" written below and brought in by brackets; the bar covers y ε x only; two closing parentheses	an A-thing without elements
+r25.1	change	-	60	the ink of this image is "(A(x) &", the insertion	already typed inside r24.3; to be dropped here so that it does not appear twice
+r26.3	keep	eines	92	same as the cuttings	genitive
+r26.4	keep	Dinges	90	"ding" with -es	genitive
+r26.6	keep	$a + (b)$	90	b blotted, written over another letter	the set a enlarged by the element b

@@ -1,0 +1,13 @@
+# Page 102: eliminating identity; categorical axiom systems
+
+* **S1** (r00, r02) Setting. A formula 𝔄(A, B, =) of the predicate calculus with a one-place A, a two-place B and identity. *holds*
+* **S2** (r02–r07) Claim, first half. If 𝔄(A,B,=) is satisfiable, so is the formula without identity
+  𝔄* := 𝔄(A,B,I) & (x)I(x,x) & (x)(y)(z)(I(x,y) & … ) & (x)(y)(A(x) & I(x,y) → A(y)) & (x)(y)(z)(B(x,y) & I(y,z) → B(x,z)) & (x)(y)(z)(B(x,z) & I(x,y) → B(y,z)).
+  *holds*: interpret I as identity. The dots are on the paper; p. 103 r12 supplies them: I(x,y) & I(x,z) → I(y,z). (reconstruction)
+* **S3** (r08–r10) Converse. If 𝔄* is satisfiable, divide the individuals into classes: a, b belong to the same class if and only if I(a,b) is true. *holds*; the text stops here. Reconstruction of the rest:
+  1. I is an equivalence relation: from I(x,y) and I(x,x) the second axiom gives I(y,x); with symmetry, I(x,y), I(y,z) give I(x,z).
+  2. By r05–r07 the truth of A(x), B(x,y) depends only on the classes of x and y; so A, B are defined on the classes.
+  3. By induction on 𝔄 each part has the same value for individuals as for their classes; I becomes identity of classes. So 𝔄(A,B,=) is satisfied in the domain of classes.
+* **S4** (r11–r13) Question to the class: why is it not enough to add simply (x)I(x,x) & (x)(y)(P(x) & I(x,y) → P(y))? *gap*: no answer is written. Reconstruction: P is a free predicate variable. In a question of satisfiability it is enough that *some* P fulfils the formula, and a P true of everything does; the condition then says nothing about A and B. Example: (x)(y)(x=y) & (Ex)A(x) & (Ex)Ā(x) is not satisfiable, but with I for =, I always true and P always true the enlarged formula is. As an *axiom* in derivations the same formula is good, since there P may be replaced by any formula. To say it by a formula one must bind P, which is done on p. 116.
+* **S5** (r14–r16) Back to the axiomatic method: several axioms can be joined by conjunction into one formula; consistency = satisfiability. *holds* for axioms without free variables (condition stated on p. 90). "Consistency" is meant semantically here.
+* **S6** (r17–r21) Definition. A system 𝔄 is "categorical" if of two formulas 𝔉, 𝔉̄ containing only the concepts of the theory, *when the primitive predicates are left variable*, only one is satisfiable together with the axioms: either 𝔄 & 𝔉 or 𝔄 & 𝔉̄ is not satisfiable. *holds* with the reading "Variabel-lassen" (r19.10) and the end of the last line (r21.6+); a *conflict* with "Vorwahl-lassen". This is not isomorphism of all models: it is what Fraenkel and Carnap then called non-forkability (Nichtgabelbarkeit).

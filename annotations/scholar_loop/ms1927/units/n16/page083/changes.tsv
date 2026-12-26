@@ -1,0 +1,17 @@
+r01.12	change	$\mathfrak{k}$	80	Letter with two ascending strokes, cross-stroke and small foot: small German k; a German z would have a descender.	A sign for the given numeral.
+r01.16	change	$y(\mathfrak{k})$	85	y, open bracket, the same letter as token 12, closing bracket.	The value of the recursively defined function at that numeral.
+r06.1	change	dies	65	Bare demonstrative without ending; diese would look the same, ending not written.	Refers to the whole statement just made; a feminine or plural has nothing to refer to.
+r08.6	keep	als	72	Corrected sign: horizontal, thick crossing, rising stroke; the usual loop is not clear.	Regard it as part of a recursion.
+r08.7	keep	teil	94	Sharp angle with long foot as in the gallery.	The axiom is the second half of the recursion.
+r03.2	keep	müssen	88	Round loop with a flag above, as in the gallery.	Contrast with contentual theory.
+r05.1	keep	$y 0 = \mathfrak{a} \& (n)(y(n') = \mathfrak{b}(y(n), n))$	97	All signs legible, one y corrected.	Conjunction of the recursion equations.
+r07.9	keep	$\delta(a') = a$	98	Clear.	Axiom of page 82.
+r09.1	keep	$\delta 0 = 0, \delta(a') = a$	98	Clear.	Instance of the schema.
+r09.2	keep	auffassen	95	Same outline as the gallery cuttings.	Closes the sentence.
+r10.8	keep	$\delta(a, b)$	97	Clear.	Two-place difference.
+r10.11	keep	$a < b$	97	Clear.	Order defined from it.
+r16.3	keep	$a \neq b \to a < b \vee b < a$	97	Unequal sign made by a thick stroke through the equality sign.	Comparability, needed for uniqueness of the least number.
+r12.1	keep	$\mathfrak{A} a$	98	German A over the brace.	Abbreviation for the least-number property.
+r14.1	keep	$A b \to (E a)\{A a \& (c)(c < a \to \overline{A} c)\}$	97	Bar over the last A, c corrected.	Least-number principle.
+r17.2	keep	$(a)(b)(\mathfrak{A} a \& \mathfrak{A} b \to a = b)$	98	Clear.	Uniqueness.
+r18.1	keep	$(E b) A b \to (E a) \mathfrak{A} a$	98	Clear.	Existence with hypothesis bound.

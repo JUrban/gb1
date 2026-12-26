@@ -1,0 +1,20 @@
+{
+ "pipeline": "scholar loop (meaning and ink, with calculation)",
+ "model": "claude-opus-5-6",
+ "harness": "Claude Code sub-agents, one folder a reader, no network",
+ "notebook": "notes/NOTEBOOK.md",
+ "report": "reports/scholar_loop.md",
+ "manuscript": "ms2930",
+ "stage": "ledger_control",
+ "brief": "config/scholar_ledger.md + config/scholar_ledger_2930.md",
+ "registered_and_reported": "H41",
+ "readers": 11,
+ "readers_had": "eleven units with 26 one-sign errors planted in formulas (PLANTED.tsv); bare folders: page text, photographs, checker, no earlier reader's files",
+ "sources": [
+  "data/loop/L4/ledger/ctl2930"
+ ],
+ "tokens": {
+  "readers": 11,
+  "tokens": 1238591
+ }
+}

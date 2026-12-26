@@ -1,0 +1,2 @@
+r10.2	change	$\frA \lor \frB \seq \frC$	98	Script A, small v, script B, arrow, script C, without brackets.	The rule for a disjunction as antecedent, to be replaced by the conjunction of the two implications that stands after durch.
+r13.4	change	$(\frA \seq \frB) \& (\frB \seq \frA)$	98	Bracket, script A, arrow, script B, bracket, ampersand, bracket, script B (somewhat blotted), arrow, script A, bracket.	The equivalence resolved into the two implications; the next row gives the same with negation and disjunction.

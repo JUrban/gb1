@@ -1,0 +1,4 @@
+r05.1	change	$(X)(X(a) \to X(b))$	97	capital X with crossing strokes three times, (a), arrow, (b) with a high loop, large closing bracket	L01
+r09.1	change	$(x)(A(x) \to B(x))$	97	after a struck sign with index: (x), large bracket, A(x), arrow, B(x), bracket; script A with cross stroke, B with two bows	L02
+r11.1	change	$(x)(y)(B(x,y) \sim A(x))$	97	(x)(y), large bracket, B(x,y), wave of equivalence, A(x), bracket; no y after A	L04
+r17.1	change	$\frE\fri\frn\frd_{x,y}A(x,y)\,\&\,(x)(Ey)A(x,y)$	96	the same German-hand sign as in r15 with index x,y; A(x,y), &, (x), (Ey), A(x,y); no bar	L06

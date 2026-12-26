@@ -1,0 +1,17 @@
+# reader, kind of item, section and number in open_v3.md, units, pages
+v01	ink	(a) 1	n19	96
+v02	ink	(a) 2	n18	91, 92
+v03	ink	(a) 3	n09, n21	55, 108
+v04	ink	(a) 4	n03, n04	29, 30
+v05	ink	(a) 5	n11	65
+v06	ink	(a) 6	n01, n03	18, 28
+v07	compute	(c) 1	n18	91, 92
+v08	compute	(c) 2	n19	98
+v09	compute	(c) 3	n20, n19	101, 102, 98, 100
+v10	compute	(c) 4	h01	13
+v11	compute	(c) 5	d03, h01	10, 12
+v12	compute	(c) 6	n05	37
+v13	compute	(c) 7	n19	96
+v14	compute	(c) 8	n17, n18	88, 91
+v15	compute	(c) 9	n12	68
+v16	compute	(c) 10	n21, n09	108, 55

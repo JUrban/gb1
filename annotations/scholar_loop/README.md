@@ -1,0 +1,40 @@
+# The scholar loop: what its readers wrote
+
+Made by `scripts/scholar_publish.py` from the readers' folders; nothing here is edited by hand.  The method, the
+stages and what each is measured to do: `reports/scholar_loop.md`.  Registration and result of every experiment:
+`notes/NOTEBOOK.md`, entries H35 to H48.  Every folder has a `PROVENANCE.json` (stage, brief, model, readers,
+tokens, sources).
+
+    ms2930/   Mathematische Logik 1929/30 (on the expert transcription; six pages are held back and are in no folder)
+    ms1927/   the 1927 notebook (on our own machine reading)
+
+    units/                 stage 1: the argument of every page, proposals, the loop record
+    lecture/               stages 3 and 5: the account of the whole lecture, notation, order, questions
+    questions_informed/, questions_plain/     stage 4: the lecture's questions at the ink, two arms
+    false_questions/       the control of stage 4: questions that argue for a wrong word
+    ledger/                stage 6: every claim a program can decide, the programs, the proofs
+    ledger_control/        the control of stage 6: formulas changed on purpose (PLANTED.tsv in each reader's folder)
+    unread_ledger/, unread_plain/     formulas hidden as unread (HIDDEN.tsv), two arms
+    results/               stage 7: the table of results, the faults on the paper, corrections of the account
+    results_second/        the same by a second reader who did not see the first
+    next/                  stage 8: one reader for each open matter of the table of results; results_amended.tsv
+    referee/               stage 9: a referee for each proof of stage 8; folders ending in x were given a proof with an
+                           error put in on purpose (flaw.tsv says which)
+    referee_second_brief/  H47, H48: the brief that tests every step against what it cites (steps.tsv); for 1929/30
+                           on errors made to order (folders ending in x) and on the proofs as handed in
+    referee_first_brief_on_the_same_plants/     H47: the first brief on the same errors
+    ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
+    ms2930/agenda_doubts.tsv                  what the readers of stage 8 entered at the ink
+
+**How to read these files.**  Everything here is the work of readers of one family (`claude-opus-5-6`).  A reading
+"shown in the ink" is that family's testimony and no more; the 1929/30 transcription is never changed, and every
+proposal on a transcribed row is a doubt for an expert to judge.  A proof "supplied by a reader" or "proved by
+hand" in `ledger/` and `results/` has been checked by nobody but its writer, apart from the calculations its
+`checks/run_all.py` runs; the proofs in `next/` have each been read by one referee of the same family
+(`referee/`), and the report says how many errors put in on purpose such referees find.
+
+**1927.**  The folders of the units h01, h02 and n01 to n22 cover pages on which this project measures readings
+against a working transcription that is kept private.  Whoever measures on those pages should not read these
+files word by word.
+
+The 1934 manuscript went through the same stages; its files are not published, only counts (see the report).

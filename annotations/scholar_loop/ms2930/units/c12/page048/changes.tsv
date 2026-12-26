@@ -1,0 +1,51 @@
+r02.1+	change	~~$A \vee \overline{M}$~~	92	second column, clearly readable under the slanting strokes	the pair (A v non-M, B v M) is the first one with A and B exchanged, so it had to go
+r02.1	keep	$A \vee M$	97	no bar	with B v non-M below it
+r02.2	keep	$A \vee M$	95	one struck sign after A; no bar on M	with +(B & non-M) below it
+r02.3	keep	$A \vee \overline{M}$	97	bar over M	with +(B & M) below it
+r03.1	keep	$B \vee \overline{M}$	97	bar over M	yields -(non-A & non-B)
+r03.1+	change	~~$B \vee M$~~	88	struck with the formula above it; no bar	lower half of the cancelled second column
+r03.2	keep	$+(B \& \overline{M})$	97	bar over M	-
+r03.3	keep	$+(B \& M)$	97	no bar	-
+r04.2	keep	drei,	93	same as the cuttings	3 + 3 = 6
+r04.4	keep	daraus	95	same	-
+r04.11	keep	entstehen.	95	stem of the cuttings "entsteht", ending of "stehen"	-
+r05.4	keep	dritte	85	no cutting; d-r with t	second and third column differ only by M / non-M
+r05.13	keep	mit	92	long v-shape like all cuttings of mit	-
+r06.4	keep	wesentliche	85	stem and raised end like both cuttings of "wesentlich"	-
+r06.4+	change	~~Schlussfiguren~~	80	struck; Schluss + figur as in the cutting "Schlussfigur"	he replaces the word: these are pairs of premisses, not yet figures
+r06.5	keep	Zusammenstellungen,	72	"zusammen" is certain, plural -ungen fits; the middle is more like st than like the l of the one cutting	alternatives Zusammensetzungen (its middle is a closed s) and Zusammenhänge do not fit the ink
+r07.0+	change	~~$M \to \overline{A}$~~	90	struck, bar over A readable	false start
+r07.1	keep	$M \to B$	97	no bars	= B v non-M
+r07.2	keep	$M \to A$	97	no bars	= A v non-M
+r08.1	keep	~~$B -$~~	85	B and the beginning of an arrow, struck	false start, second line of r07.0+
+r09.1	keep	$\overline{A} \to M$	96	the letter is A with a bar (the note's "S-bar?" is wrong)	= A v M
+r09.2	keep	$+(B \& M)$	97	no bar	-
+r10.3	keep	in	85	"in der" is one outline, as in r11	-
+r10.6	keep	$P$	96	P, long stroke "für" below the line, B	-
+r10.11	keep	$\overline{A}$,	96	bar over A	non-A -> M must become S -> M
+r11.1	keep	$M \to P$	97	clear	barbara, major premiss
+r11.9	keep	$A$	95	no bar	M -> A becomes M -> P
+r11.13	keep	$B$,	95	no bar	+(B & M) becomes +(S & M)
+r12.1	keep	$S \to M$	97	clear; the rule of inference is drawn below it	-
+r13.1	keep	$\overline{S \to P}$	90	the overline is the rule of inference, there is no bar on a letter	follows by the chain rule
+r14.2	keep	Formalisierung:	82	begins like the cutting "Formalismus" (form + al + is), then the hook of -ung	announces the derivation at the right
+r15.1	keep	$+(S \& M)$	97	clear	minor premiss i
+r15.2	keep	$S \& M \to S \& P$	97	clear, no brackets	follows from M -> P
+r16.1	keep	$\overline{+(S \& P)}$	90	an M struck before P; overline = rule of inference	darii
+r16.2	keep	$+(S \& M)$	97	clear	-
+r17.1	keep	Wie	85	the short stroke of wie; before it stands a crossed-out sign that is the open ring of "was"	he began "Was können nun ... noch für weitere Figuren" and changed the first word only
+r17.0+	change	~~Was~~	70	blotted sign: a ring crossed by two strokes; the cuttings of was are such rings	explains the "für" of r19.5
+r18.1	keep	$\overline{S \& P}$.	88	slip? there is no + and no bracket in the ink; the overline is the rule of inference	the step needs +(S & P)
+r19.5	doubt	für	80	the stroke starts at the line and runs far below it through the underlining, as "für" does in P/B, S/A of r10 and r11; nicht always stands above the line (p. 47 r07, p. 49 r03)	the question asks which further figures can be derived; "noch nicht weitere" says the opposite; "(was) noch für weitere Figuren"
+r21.2+	change	es kann $M$ durch $\overline{M}$, $P$ durch $\overline{P}$, $S$ durch $\overline{S}$	93	after the question mark: signs of es, kann, then the letter pairs each with "durch"; bars over the second letters	missing in the transcription; r22 "ersetzt werden" is its verb
+r22.6	keep	ja	78	short word, no cutting	-
+r22.8	keep	beliebige	85	no cutting; b-l-b stem	the assignment of A, B to S, P is free
+r22.9	keep	Zuordnung	85	zu + ordn + -ung	-
+r22.15+	change	und	90	small s-sign between S and P	zu S und P
+r23.7	keep	ihre	82	like the cutting "ihren" without ending	-
+r23.8	keep	Rollen	90	same as the cutting "Rolle" with n	-
+r23.9	keep	vertauschen.	90	stem of Vertauschung with -en	-
+r23.13	keep	Prämisse	90	same as the cuttings of Prämissen	exchange of the two members of a premiss (conversion, contraposition)
+r24.1	keep	einschränkende	85	ein-schr-nk-end, no cutting	-
+r24.2	keep	Bedingungen:	90	cutting Bedingung plus loop for the plural	-
+r24.8	keep	muss	88	flat ring as in the cuttings	-

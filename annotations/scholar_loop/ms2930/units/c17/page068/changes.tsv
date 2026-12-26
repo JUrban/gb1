@@ -1,0 +1,16 @@
+r01.3	doubt	$(x)A(x) \to (Ex)A(x)$	90	both letters are the pointed cursive A with a crossbar, the same as in r05, r08, r14-r22 and N1, N5; his Fraktur A (N3, N4, N7, p. 69 r22, p. 71 r02) is a round loop with a tail and looks quite different	a formula of the calculus, chained from the two starting formulas (x)A(x)->A(a) and A(a)->(Ex)A(x) of p. 63, which have the formula variable A; in r08 and r14 the transcription has the italic letter for the same shape
+r08.3	keep	$(x)(A(x) \seq B(x)) \seq (Ex)B(x)$	97	read sign by sign, letters, brackets, bars and arrows as typed; the last member is (Ex)B(x), only B is written	for 'einige A sind B' one would expect (Ex)(A(x)&B(x)), for 'es gibt A' (Ex)A(x) (so the struck draft in r05); what stands is a weaker consequence, and it too is underivable
+r14.1	keep	$(A \to (Ex)B(x)) \to (Ex)(A \to B(x))$	97	read sign by sign, letters, brackets, bars and arrows as typed; (Ex) is added above the line with an insertion stroke, in front of a B that carries a leftover opening bracket	the formula announced by "Wir werden ableiten"; conclusion of r15-r23
+r15.1	keep	$B(a) \to (A \to B(a))$	98	read sign by sign, letters, brackets, bars and arrows as typed	identical formula B->(A->B) with B(a) for B
+r16.1	keep	$(A \to B(a)) \to (Ex)(A \to B(x))$	98	read sign by sign, letters, brackets, bars and arrows as typed	starting formula C(a)->(Ex)C(x) with A->B(c) for C(c)
+r17.1	change	-	95	only the horizontal inference bar under r16, no signs	bar of the chain inference r15, r16 / r18
+r17.2	change	-	95	placeholder, nothing written	
+r17.3	change	-	95	placeholder, nothing written	
+r17.4	change	-	95	placeholder, nothing written	
+r18.1	keep	$B(a) \to (Ex)(A \to B(x))$	98	read sign by sign, letters, brackets, bars and arrows as typed	chain inference from r15, r16
+r19.1	keep	$(Ex)B(x) \to (Ex)(A \to B(x))$	98	read sign by sign, letters, brackets, bars and arrows as typed	schema for (Ex) applied to r18; a stands only at the argument place
+r20.1	keep	$\overline{A} \to (A \to B(a))$	98	read sign by sign, letters, brackets, bars and arrows as typed; the bar is over the first A only	identical formula
+r21.1	keep	$\overline{A} \to (Ex)(A \to B(x))$	97	read sign by sign, letters, brackets, bars and arrows as typed; bar over the first A only	chain inference from r20 and r16
+r22.1	keep	$\overline{A} \vee (Ex)B(x) \to (Ex)(A \to B(x))$	92	the row image shows only not-A v (Ex...; the rest read on the overview, where the lower halves are cut by the edge of the photograph: B(x) -> (Ex)(A -> B(x))	schema of disjunction on r21, r19
+r23.1	change	-	92	one outline only; its first hook belongs to the outline of r23.2	
+r23.2	change	Umformung.	95	hook, long rising stroke, loop, and the beginning of the ung-stroke going down at the cut edge: like all four cuttings of 'Umformung'; the cuttings of 'Formeln' have no hook in front and end in a flat n; a full stop follows on the right	the last step: not-A v (Ex)B(x) is transformed into A->(Ex)B(x), which turns r22 into the announced formula r14

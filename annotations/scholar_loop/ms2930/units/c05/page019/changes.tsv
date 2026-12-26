@@ -1,0 +1,48 @@
+r12.2	change	aus	95	round closed foot like the cuttings of "aus"	ergibt sich aus 𝔊 durch die Einsetzung
+r12.3	change	$\mathfrak{G}$	97	German G as in r06 and r16	the substitution is made in 𝔊
+r12.4	change	durch	95	same as cuttings	see r12.2
+r12.4+	change	~~in $\mathfrak{G}$~~	75	heavily struck out above "die Formel" at the right end	replaced by the insertion
+r13.3	change	-	90	between "ergibt" and "die" on the line there is only the brace of the insertion; the one 𝔊 is in the insertion (r12.3)	𝔊 is counted twice
+r05.2+	change	~~$A$~~	85	struck-out Latin A before C	A is in use in K
+r05.3	change	$C$,	97	Latin C	variables of 𝔊
+r05.4	change	$D$,	97	Latin D	variables of 𝔊
+r05.5	change	$\mathfrak{U}$,	95	same letter as in r06	variables of 𝔊
+r05.6	change	$\mathfrak{V}$	95	same letter as in r06	variables of 𝔊
+r08.4	change	$D$,	97	Latin D with comma	r09 has 𝔉 in the place of D
+r08.4+	change	~~$C \to (D \to C)$~~	80	hatched out; C written above with a hook	abandoned: comes in two steps
+r08.5	change	$C$	95	C above the struck-out formula	r09 has C in the place of 𝔙
+r08.7+	change	~~, $\mathfrak{F}$ für $\mathfrak{U}$~~	90	three signs struck through, legible	r09 still has 𝔘; the substitution comes in r13
+r08.8	change	ergibt:	96	same as cuttings, colon	introduces r09
+r18.0+	change	~~hieraus kann abgeleitet werden~~	85	each like its cuttings under the line; before it another cancelled sign	replaced by "außerdem auch"
+r02.5	keep	finden,	88	"zu" as in page 18 r12, then f-…; same in r03	eine Formel zu finden
+r02.11	keep	gestattet	88	stroke for "ge" and st-t	needed
+r03.1	keep	zurückgeführt	95	first part like "zurück", then ge-führt	reduction of the task
+r03.3	keep	diejenige	85	joined to "auf"; second part like "dasjenige"	auf diejenige (Aufgabe)
+r03.7	keep	finden	88	same as r02	as r02
+r04.2	keep	gestattet	88	same as r02	as r02
+r06.3	keep	$\{(C \to (D \to C)) \to (\mathfrak{F} \to \mathfrak{V})\} \to (\mathfrak{U} \to \mathfrak{V})$:	98	sign by sign	definition of 𝔊, used in all instances
+r06.4	keep	„$\mathfrak{G}$“	95	German G in quotation marks	name of the formula
+r07.1	change	~~$A \to (B \to A) \to$~~	93	legible under the strokes	false start of the instance with K
+r07.2	change	-	90	part of the formula of r07.1	split formula
+r07.3	change	-	90	part of the formula of r07.1	split formula
+r07.4	change	-	90	part of the formula of r07.1	split formula
+r07.5	change	-	90	part of the formula of r07.1	split formula
+r07.6	change	-	90	part of the formula of r07.1	split formula
+r09.1	keep	$\{(C \to (\mathfrak{F} \to C)) \to (\mathfrak{F} \to C)\} \to (\mathfrak{U} \to C)$	98	sign by sign; first C written over another letter	instance of 𝔊
+r10.4	keep	$\mathfrak{C}$	96	loop below and hook above, as ℭ in N4; not 𝔅	abbreviation of C→(D→C)
+r10.11	keep	$C \to (D \to C)$,	98	sign by sign	fits S6
+r10.12	keep	ergibt	95	same as cuttings	introduces r11
+r11.1	keep	$\{(\mathfrak{C} \to (\mathfrak{F} \to \mathfrak{C})) \to (\mathfrak{F} \to \mathfrak{C})\} \to (\mathfrak{U} \to \mathfrak{C})$	98	sign by sign	r09 with ℭ for C
+r13.15	keep	die	95	same as cuttings	die Formel
+r13.16	keep	Formel	95	same as cuttings	introduces r14
+r14.1	keep	$(\mathfrak{C} \to (\mathfrak{F} \to \mathfrak{C})) \to (\mathfrak{F} \to \mathfrak{C})$	97	𝔉 above a cancelled 𝔘	premise of r11
+r15.7	keep	$\mathfrak{U} \to \mathfrak{C}$.	98	sign by sign	modus ponens
+r16.14	keep	d.h.	82	two signs, d and h; unlike "also", "dann"	ℭ is written out in r17
+r17.3	keep	damit	93	same as the cuttings on the sheet of page 20 r06	renaming
+r18.1	keep	außerdem	93	same as the cutting from page 3	second consequence of r15
+r18.2	keep	auch:	95	same as cuttings	fits
+r18.3	keep	$\mathfrak{U} \to (A \to (B \to A))$	98	sign by sign	r15 renamed
+r19.4	keep	$(C \to (D \to C)) \to (\mathfrak{F} \to (\mathfrak{V} \to \mathfrak{F}))$	98	sign by sign	premise of page 20 r00
+r20.3	keep	werde	78	like "wird", with an added final stroke	in 𝔊 werde … eingesetzt, so bekommen wir
+r20.6	keep	eingesetzt	94	same as r16 and the cuttings	fits
+r20.7	keep	$(\mathfrak{V} \to \mathfrak{F})$,	98	sign by sign	fits page 20 r00

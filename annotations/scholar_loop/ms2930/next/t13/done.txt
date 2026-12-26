@@ -1,0 +1,1 @@
+proved by hand (derivations of K, S, N by program; induction by hand); 20 of 20 checks pass

@@ -1,0 +1,4 @@
+r10.1	doubt	$(A \seq B) \seq((A \seq C) \seq(A \seq B\,\&\,C))$	99	second letter of the first bracket is the same B (stem and two bows) as in B & C, unlike the script A before it	L08
+r12.11	change	$(w \to a) \to ((w \to b) \to (w \to a \& b))$	98	between the last w and a an arrow with shaft and head, no v	L09
+r17.2	change	$(a \to f) \to ((b \to f) \to (a \vee b \to f))$	98	after (b -> f) a long arrow with head; the v stands only between a and b	L13
+r22.3	doubt	$\sim\!(p \,\&\, -q)$	97	before q a short straight stroke like the minus of row 24, unlike the waved sign at the head of the formula; between & and it a blotted-out sign	L16

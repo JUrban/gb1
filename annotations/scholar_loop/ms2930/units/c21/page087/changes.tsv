@@ -1,0 +1,35 @@
+r02.2	keep	sei	96	rising stroke of the cuttings; the struck A before it is a false start	supposition of the induction
+r02.3	keep	schon	95	as the cuttings	
+r02.4	keep	erkannt	80	er- with k, n and t; not "bewiesen", not "erhalten"; no cutting	supposed already established for r
+r03.1	keep	$A_{r1}, A_{r2}, \dots A_{r,r}$	97	sign by sign; no comma before the last A	induction hypothesis
+r03.3	keep	$r < k$	97	sign by sign	
+r04.1	keep	$A_{rs}$	94	the s thickened	the r-th disjunct is false, so some A_{rs} is true, s > r
+r04.8	keep	$s = r+1$	96	sign by sign	renumbering among the indices > r
+r05.1	keep	$A_{r\,r+1}$	97	no comma between r and r+1	
+r05.3	keep	nun	92	as the cuttings of "nun"; struck outline before it	
+r06.1	keep	$A_{r+1,r}$	98	sign by sign	else with A_{r,r+1} the false A_{rr} would follow
+r06.2	keep	falsch	97	as the cuttings	
+r07.1	keep	$A_{r+1,r-1}$	96	sign by sign	
+r07.5	keep	hätten	85	the two parallel strokes of 86 r14, without the n	
+r07.7	keep	da	88	as the 2nd and 3rd cutting of "da"	gives the reason, the clause r09
+r09.1	keep	$\overline{A_{r+1,r-1}} \vee \overline{A_{r-1,r}} \vee A_{r+1,r}$	97	bars (r08) over the first two members only	transitivity for r+1, r-1, r
+r10.2	keep	sein	92	long wave of "sein" run together with the next word	the clause stands in the premise, which is supposed true
+r10.3	keep	soll	92	ends like the cuttings of "soll"; "muss" is a ring	
+r11.3	keep	Konsequenz	85	k-ns-q...z in one outline; no cutting	
+r11.5	keep	$A_{r+1,r}$	98	sign by sign	contradicts r06
+r11.7	keep	wäre	95	short raised stroke	
+r13.1	keep	$A_{r+1,r-2}$	97	sign by sign	
+r13.3	keep	weil	90	as the cuttings	
+r13.5	keep	$A_{r+1,r-1}$	96	sign by sign	from A_{r+1,r-2} and A_{r-2,r-1}
+r13.8	keep	müsste	90	"sein" joined to the ring of "muss" with raised t	irrealis
+r14.2	keep	finden	82	f with the "ind" of the cuttings of "sind"; not "folgern"; no cutting	
+r14.4	keep	$A_{r+1,1}, A_{r+1,2}, \dots$	96	sign by sign, two dashes	induction conclusion
+r14.7	keep	$A_{r+1,r+1}$	96	sign by sign	false by irreflexivity
+r15.1	keep	endlich	95	as the cuttings; a struck sign before it	
+r15.4	keep	$A_{k,1}, \dots, A_{kk}$	97	sign by sign	the case r+1 = k
+r15.6	keep	entgegen	95	as the cutting	
+r15.7	keep	unserer	95	as the cutting	
+r15.8	keep	Annahme	88	the outline of "annehmen"	the last disjunct was supposed false
+r16.8	doubt	könnte	70	same outline as "konnte"; the ink does not show the umlaut (ending not written)	after "Wäre die Formel ableitbar" the irrealis is needed
+r23.1	doubt	erfüllt	92	ends after the l-loops as in both cuttings of "erfüllt"; the two other cuttings of "erfüllbar" end in the angle of -bar, which is missing here (the third is this place)	(x) not-<(x,x) holds for the numbers under a fixed reading of <: it is satisfied, not satisfiable
+r24.2	doubt	$(x,z))$	98	two closing brackets, a small and a tall one	closes the bracket opened after (z) on r23

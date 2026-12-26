@@ -1,0 +1,27 @@
+r01.8	doubt	Auftreten	95	same outline as the three cuttings of "auftreten" (auf + tt + raised -en hook)	slip of the typescript: "mit dem Auftreten der freien Variablen" (S1)
+r08.8	doubt	deduktionsgleich,	95	same outline as in r02 and r03	typing slip in the transcription (letters transposed)
+r09.1	doubt	durch	95	same as all cuttings of "durch"; no ending written	typing slip: "durch einander ersetzbar"
+r10.1	keep	ableitbare	90	dot + leit + bar, like the cuttings of "ableitbar"; written above the struck-out word	S5 needs exactly this word: only DERIVABLE formulas are pairwise convertible
+r12.1	doubt	Besondere	72	one closed outline: tall slanting stroke, small closed loop at its foot, short exit to the right; unlike every cutting of "also" (flat a-l-o); like the single cutting of "besonders" (p. 33). The same outline stands on p. 74 r05.1	underlined heading of the catalogue of convertibility rules pp. 72-75; "Also Regeln ..." is no consequence of S5
+r14.1	keep	$A(a) \& B \to A(a)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed; struck-out "(x)" before it	S7, axiom II
+r15.1	keep	$(x)(A(x) \& B) \to (x) A(x)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S7
+r16.1	keep	die	95	same as cuttings	fits; nothing hangs on it
+r16.2	keep	Übergänge	90	same outline as four cuttings of "Übergang"; plural ending not written	the steps r14 to r21
+r16.3	keep	gehen	85	no cutting of "gehen", but the second half of the cutting of "umgehen" (p. 3) is the same outline; unlike gelten, gilt, folgen, kommen, gehören	S9: the transitions go through for (Ex) as well; true, derived in argument.md
+r16.4	keep	alle	90	same as cuttings	fits; nothing hangs on it
+r17.1	keep	$A(a) \& B \to B$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S7
+r18.1	keep	auch	95	same as cuttings	fits; nothing hangs on it
+r18.2	keep	für	95	same as cuttings	fits; nothing hangs on it
+r18.3	keep	$(Ex)$	98	read sign by sign from the row: letters, brackets, bars and arrows as typed	S9
+r19.1	keep	$(x)(A(x) \& B) \to B$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S7
+r21.1	keep	$(x)(A(x) \& B) \to (x) A(x) \& B$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S7, schema of the conjunction
+r22.1	keep	$A(a) \to (B \to A(a) \& B)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S8
+r22.2	keep	$A(a) \to (B \to (Ex)(A(x) \& B))$	85	the last signs "& B" are squeezed down the margin; whether two closing brackets are there cannot be seen	S9, second half for (Ex)
+r23.1	keep	$(x) A(x) \to A(a)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S8
+r23.2	keep	$(Ex) A(x) \& B \to (Ex)(A(x) \& B)$	95	broken over two lines: "(Ex)A(x) & B ->", under it "(Ex)(A(x) & B)"	S9
+r25.1	keep	$(x) A(x) \to B \to (A(a) \& B)$	95	no bracket before the first B; brackets only around "A(a) & B"	slip? to be read (x)A(x) -> (B -> (A(a) & B)), as r22 shows
+r26.1	keep	$(x) A(x) \to B \to (x)(A(x) \& B)$	95	again no bracket before B	slip? to be read (x)A(x) -> (B -> (x)(A(x) & B))
+r27.1	keep	$(x) A(x) \& B \to (x)(A(x) \& B)$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S8, importation
+r28.1	keep	man	62	like "man" but without its final wave; also like the longer cuttings of "im"	"man hat (formula)" is the natural introduction; "im" gives no sentence
+r28.2	keep	hat	88	same as four cuttings of "hat"	S8
+r28.3	keep	$(x)(A(x) \& B) \sim (x) A(x) \& B$	97	read sign by sign from the row: letters, brackets, bars and arrows as typed	S8, union of r21 and r27

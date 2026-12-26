@@ -1,0 +1,31 @@
+r01.5	open	sofern | sooft	60	loop + long arm; like the one cutting of "sooft" (p. 11) and nothing in the outline separates the two words	already on record; "sofern man (A->B)->(-B->-A) zur Verfuegung hat" is what the sentence needs (a condition, not a repetition)
+r02.1	doubt	$(A \seq \overline{A}) \seq \overline{A}$	96	one bracket after the first bar-A, none after the last; only a full stop follows	unbalanced as transcribed; this is formula V 2 of p. 22
+r12.1	doubt	$\underline{(\overline{A} \seq \overline{\overline{A}}) \seq \overline{\overline{A}}}$	97	opening bracket plainly there at the left edge of the row	unbalanced as transcribed; instance of (A->-A)->-A with -A for A
+r15.1	change	$(B \to A)$	95	right half of the underlined formula of r16, cut off as a separate row (it is already typed in r16)	(-A->-B)->(B->A)
+r15.2	change	-	93	editor remark, no ink	
+r15.3	change	-	93	editor remark, no ink	
+r15.4	change	-	93	editor remark, no ink	
+r16.1	change	aus	94	small s-shaped sign like all cuttings of "aus" (r01.4)	"aus (...) leitet man zunaechst ab"
+r16.2	keep	$\underline{(\overline{A} \to \overline{B}) \to (B \to A)}$	97	single bars over A and B in the first bracket, none in the second; underlined	converse contraposition, the single axiom that replaces group V
+r17.1	change	leitet	88	upstroke + long downstroke, the stem of "ableitung"/"ableiten" without the dot; no cutting of its own	verb with "ab" at the end
+r17.3	keep	zunächst	93	like the three cuttings	
+r17.4	keep	ab:	85	short sign + colon	separable prefix of "leitet"
+r17.5	keep	$\overline{B} \to (B \to A)$,	97	one bar over the first B only; comma	from -B->(-A->-B) and r16
+r17.5+	change	~~$B \to$~~	60	after the comma a B and a stroke/arrow, both crossed out; missing in the text	false start of the next line
+r19.4	keep	$\overline{\overline{A}} \to (\overline{A} \to \overline{\overline{\overline{A}}})$	95	2, 1 and 3 bars (upper bars of the last A run into r18)	r17 with -A for B and ---A for A
+r20.1	keep	$\underline{(\overline{A} \to \overline{\overline{\overline{A}}}) \to (\overline{\overline{A}} \to A)}$	96	1, 3, 2, 0 bars; rule below	r16 with --A for B
+r22.1	keep	$\overline{\overline{A}} \to (\overline{\overline{A}} \to A)$	97	2, 2, 0 bars	chain of r19 and r20
+r23.1	keep	$\underline{(\overline{\overline{A}} \to (\overline{\overline{A}} \to A)) \to (\overline{\overline{A}} \to A)}$	97	2, 2, 0; 2, 0 bars; rule below	instance of I 2
+r25.1	keep	$\overline{\overline{A}} \to A$	97	2 and 0 bars, full stop	modus ponens
+r26.2	keep	Einsetzung	93	like the cuttings of "einsetzung" (open tail)	
+r26.3	keep	daraus	88	like r19.1 and the cutting	
+r26.4	keep	$\overline{\overline{\overline{A}}} \to \overline{A}$.	96	3 bars and 1 bar	r25 with -A for A
+r27.1	keep	$\underline{(\overline{\overline{\overline{A}}} \to \overline{A}) \to (A \to \overline{\overline{A}})}$	96	3, 1, 0, 2 bars; rule below	r16 with --A for A, A for B
+r29.1	keep	$A \to \overline{\overline{A}}$	96	two bars; a full stop follows	modus ponens
+r30.1	keep	$(A \to B) \to (\overline{\overline{A}} \to \overline{\overline{B}})$	96	0, 0, 2, 2 bars	from r25, r29 by chaining
+r30.2	keep	mit	93	like the cuttings	
+r30.3	keep	Hilfe	93	like the cuttings (three times the same outline)	
+r30.5	change	I	95	longhand capital I with bar and foot, as in r15 of p. 27 and on p. 22	axiom group I
+r30.6	change	4).	94	longhand 4 and bracket, full stop	I 4 = (B->C)->((A->B)->(A->C)), the prefixing law, which is what the step needs
+r31.1	keep	$\underline{(\overline{\overline{A}} \to \overline{\overline{B}}) \to (\overline{B} \to \overline{A})}$	96	2, 2, 1, 1 bars; rule below	r16 with -A, -B
+r33.1	keep	$(A \to B) \to (\overline{B} \to \overline{A})$	95	0, 0, 1, 1 bars; lower edge cut	chain

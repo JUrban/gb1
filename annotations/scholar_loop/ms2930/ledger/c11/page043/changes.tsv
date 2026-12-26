@@ -1,0 +1,3 @@
+r15.1	doubt	$a\,b\,c \seq u \qquad g\,h \seq f$	97	wide gap between u and g, about as wide as the arrow with its spaces: two formulas in a row	L29
+r16.1	doubt	$c\,d \seq v \qquad g\,i \seq k$	97	wide gap between v and g: two formulas in a row	L29
+r17.1	doubt	$d\,f \seq w \qquad g\,u\,v\,r \seq s$	97	wide gap between w and g: two formulas in a row	L29

@@ -1,0 +1,33 @@
+1	r04.1	ink→argument	Finite conjunction replacing the all-statement.	Both z are written over earlier letters; indices 1 and k clear.	keep
+1	r04.4	ink→argument	The functionals b1..bk are those reduced to numerals z1..zk.	b with index 1, three dots, German b with index k; same letters as page 91 r24.	change
+1	r05.2	argument→ink	Numerals.	Clear.	keep
+1	r07.1	ink→argument	The k separate formulas.	Clear.	keep
+1	r09.1	argument→ink	Tautology that collects the k formulas by k-1 uses.	Second A retouched; brackets balance.	keep
+1	r11.2	ink→argument	Result.	Clear.	keep
+1	r12.3	ink→argument	Bracket convention.	Third letter is the angular German C of the notation sheet.	keep
+1	r12.5	ink→argument	Bracket convention.	Clear.	keep
+1	r13.7	ink→argument	The number of numerals is k everywhere else.	slip? The last index is an n-shaped double hump, not the k of r07 and r11.	keep
+1	r13.8	ink→argument	Going backwards in the tree.	Same as gallery form.	keep
+1	r15.1	argument→ink	Dual rule.	Clear.	keep
+1	r15.3	argument→ink	Dual rule.	Second a faint.	keep
+1	r16.15	argument→ink	bei jedem Schritt.	jede-form; ending not written.	keep
+1	r19.16	argument→ink	Earlier procedure for induction (page 89/90).	f with crossed rü, then h-sign and n.	keep
+1	r22.7	ink→argument	An end piece that can be treated.	behand-l-bar with final loop.	keep
+1	r23.9	ink→argument	For all.	Clear.	keep
+1	r23.12	ink→argument	For existence.	Clear.	keep
+1	r23.15	argument→ink	Main verb.	und, a blot, raised wave: können.	keep
+1	r23.16	argument→ink	Afterwards the reduction.	hier with descending auf.	keep
+1	r24.14	ink→argument	Order of steps.	Clear.	keep
+2	r17.5	argument→ink	Same term as page 90.	un + reduz + t, underlined with its noun.	keep
+2	r19.12	argument→ink	The present procedure against the earlier one.	jetzt-sign with raised hook at its end; a cancelled mark below.	keep
+2	r20.7	argument→ink	Movement from the end formula upwards.	Begins with the crossed x used for rü in früheren, not with the barred sign of über in übergang r03.	keep
+2	r21.5	argument→ink	durch ein Induktionsschema.	durch and ein are written in one outline with a flat final stroke.	keep
+2	r23.1	argument→ink	Opens the description: for this purpose we first remove the free variables.	One outline: small h-hook running into the long descending zu; identical with gallery hierzu; in diesem would need two outlines.	change
+2	r23.2	argument→ink	Belongs to r23.1.	There is no second outline here, only two blotted-out words.	change
+3	r13.1	argument→ink	Sentence lacks haben: "we now have to go back from the formulas"; the verb seems forgotten.	slip? Only the c-sign; no verb (haben) stands before or after it.	keep
+3	r13.9	argument→ink	zurückzugehen: an infinitive with zu.	Before the two humps of gehen (compare r16, r14) stands a tall loop with a crossing left stroke, the infixed zu as in anzuwenden r20; bare gehen has no tall stroke.	change
+3	r19.1	ink→argument	A marginal instruction about the ruled passage, not part of the argument.	In the left margin before a double vertical rule: a looped tall stroke, two humps, slanted strokes, an exclamation mark; under it five short lines. It is not the start of the sentence.	open
+3	r20.8	argument→ink	An adverb or infinitive between Rückgang and bis zu; the argument does not need the word.	Barred über-sign, a small rising stroke with a filled loop, then a large 2-shaped end; neither gallery übersehen nor überlegung fits fully.	open
+3	r23.6	argument→ink	Must mean seinszeichen, since the disjunctions correspond to them.	slip? und is followed directly by zeichen; the flat sein-stroke of r21 is not there.	keep
+3	r24.0+	argument→ink	weg in r24.5 needs its verb.	At the start of the inserted line stands a thickened outline of the same build as schaffen in wegschaffen (page 91 r19); not read so far.	change
+3	r24.1+	ink→argument	First remove variables, then replace quantifiers, then reduce.	Between wir and the article a small crossed loop, the gallery form of erst; not read so far.	change

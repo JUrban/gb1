@@ -1,0 +1,9 @@
+# Q22 (060, r19)
+
+Where: row image r19_a, and the right column of the overview (r15 to r19) enlarged; for comparison 063 r05 (schema), 062 r03/r04, 058 r10 and 059 r02.
+
+What is there: "0 = 0"; under it one long thin stroke, unbroken and falling very slightly to the right, with a small thickening at its right end; under it "(Ex)(x = 0)". There is only this one line. In the row image (476 px wide) it runs from about x = 40 to 412. "0 = 0" stands from about 105 to 285, the lower formula from about 80 to 435. So the stroke begins clearly left of both formulas, goes far beyond "0 = 0" on the right, and ends before the closing bracket of the lower formula. It is fitted to neither formula. It lies in the middle of a narrow gap; the second opening bracket below reaches up to it.
+
+Candidates: (a) inference stroke, (b) negation bar over the lower formula, (c) underlining of "0 = 0" alone. The stroke of the schema on 063 r05 (A, A -> B, stroke, B) is the same: thin, long, overhanging on the left, close under the upper line. So is the stroke on 062 r04. His certain negation bars (058 r10 over A(a), 059 r02 over the second A) are heavier, begin to the right of the letter's left edge and overhang on the right; the stroke here does the opposite. (c) is excluded by the length on the right. The position alone would not absolutely forbid (b), since a bar could be drawn too far left, but nothing in the ink speaks for it.
+
+Meaning: r18 (right) gives 0 = 0 -> (Ex)(x = 0), r19 adds the premise 0 = 0, and below the stroke stands the conclusion (Ex)(x = 0), by the schema of page 63. With the conclusion unnegated, it goes with the formula of r15, (Ex)(x = 0) -> 0 = 1, to give "0 = 1" on the left (r18). With a negation bar this derivation would break off. The overline in the transcription is therefore the inference stroke typed as a bar; the words of the row's own note ("inference stroke") agree with the ink. The signs themselves stand as transcribed.

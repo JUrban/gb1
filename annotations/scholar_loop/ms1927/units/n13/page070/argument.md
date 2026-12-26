@@ -1,0 +1,12 @@
+# Page 70 (his number 69): argument
+
+Context: the axioms of number theory have been written with one basic relation Seq(x,y) ("y follows x"), pp. 46-47; p. 69 announced that "existence = consistency" is a transfinite principle and began to say why.
+
+* **S1** (r01-r03) *Definition.* The axioms are certain statements about Seq, referred to the domain of individuals. Their conjunction is called A(Seq). `holds`
+* **S2** (r03-r05) *Claim.* A contradiction between the axioms would consist in this: for every relation R(x,y) and every system of things, A(R) is false, i.e. Ā(R) is true. Seq is replaced by a variable R because the axioms say nothing else about it (p. 69, last rows). `holds` as a definition of inconsistency by content (unsatisfiability); it is not yet the deductive notion of p. 71.
+* **S3** (r06-r07) *Formula.* (Ind)(R) Ā(R): for all domains Ind and all relations R over Ind, not A(R). Well formed: Ind is a variable for domains, R for binary relations on the domain, the bar covers A. It says exactly S2. `holds`. The connecting words "schematically ... we:" have a verb that is not securely read (r06.2). `gap` (wording only)
+* **S4** (r07-r09) *Inference, transfinite.* The opposite of S3, "that is, the consistency", can be recast from the transfinite standpoint as (E Ind)(E R) A(R). By the dualities not-(x)P(x) -> (Ex) not-P(x), used twice, and double negation for A(R). `holds` (classically)
+* **S5** (r10-r11) *Paraphrase.* The axioms are satisfiable by a certain domain and a certain relation R. `holds`
+* **S6** (r12-r14) *Remark.* This is a typical example of the two equivalent, dually corresponding versions of the decision problem (Entscheidungsproblem) of mathematical logic: as the problem of universal validity [of Ā(R)] and as the problem of satisfiability [of A(R)]. A is satisfiable iff not-A is not valid. `holds`
+* **S7** (r15-r16) *Diagnosis.* This logical transition is wholly of the same kind as the one mentioned earlier (pp. 63-64) from not-(x)P(x) to (Ex) not-P(x), which "we did not recognise from the finite standpoint". `holds`: S4 is two applications of it, of higher type.
+* **S8** (r17-r18) *Sharpening.* The transfinite stands here even on a much higher level of abstraction: the existence concerned is not that of numbers but of domains of individuals and of relations. `holds`: the quantifiers of S3/S4 are of second order and range over domains besides.

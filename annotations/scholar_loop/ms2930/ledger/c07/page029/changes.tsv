@@ -1,0 +1,2 @@
+r09.1	doubt	$A \seq B = {\rm Max}((B - A), 0)$	98	after the comma a small round 0 with a short tail, then the bracket; no B	L75, L76
+r18.1	doubt	$(A \seq C) \seq ((B \seq C) \seq (A \lor B \seq C))$	98	first bracket A, arrow, C; second B, arrow, C; third A, small v, B, arrow, C; two closing brackets	L85 (allowed, not required)

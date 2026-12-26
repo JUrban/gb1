@@ -1,0 +1,14 @@
+round	token	direction	question or observation	ink	decision
+1	r00.2	argument→ink	Is the verb "kommt"?	Arc open below, lower half covered by the sheet.	keep
+1	r00.10	ink→argument	What noun does the existence clause quantify?	Short stroke, small ring, long descender cut at the edge: ge-setz.	keep
+1	r01.3	argument→ink	Which noun follows "in dieser"?	Only a long rising hairline survives, cut off by the folded corner of the sheet lying on top; its upper half is seen in r00; this is how the long stroke of a word in vor- begins.	change
+1	r03.1	ink→argument	To which text do the words in the left margin belong?	e-loop with long double stroke, the usual sign.	keep
+1	r03.2	ink→argument	Same question.	Small loop on a slanted shaft. Below it stand the beginnings of two inserted words, the second like "von", cut by the sheet.	keep
+1	r06.1	ink→argument	Same question.	Short bar ending in a ring; on the underlying page, a long horizontal bar below it runs under the sheet.	keep
+1	r11.1	ink→argument	Same question.	z-like shaft with cross loop at the far left margin, a cancelled sign beside it.	keep
+2	r07.1	argument→ink	Which line of p. 28 begins here?	A high wide arc falling to the right and cut by the edge of the sheet; the same start as the high wave for this word on page 33 r14; "ein" would be a flatter wave on the line.	change
+2	r11.2	argument→ink	Why are single words of a cancelled sentence still counted as text?	Stands on the cancelled upper sheet, in the line through which a long horizontal stroke runs, and under the large cross.	change
+2	r11.3	argument→ink	As r11.2.	As r11.2: cancelled with its line and with the sheet.	change
+2	r11.4	argument→ink	As r11.2.	The letter y is there, but on the cancelled sheet, under the horizontal stroke.	change
+2	r11.5	argument→ink	As r11.2.	Crossed by the horizontal stroke and by the cross; not legible with certainty.	change
+2	r12.1	argument→ink	As r11.2.	Heavily scribbled out word at the beginning of the line, on the cancelled sheet.	change
