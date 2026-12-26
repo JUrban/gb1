@@ -31,7 +31,7 @@ def seal(root,base,ledger):
     return grids["requests"],objects["gallery12-coverage"],pins
 
 
-def table(queries):
+def table(queries,extra=0):
     by_row = {}
     volume = Counter()
     for i,query in enumerate(queries):
@@ -41,7 +41,10 @@ def table(queries):
         labels = {m:set(query["labels"][m]) for m in METHODS}
         original = labels["original"]
         for m in METHODS:
-            check(len(labels[m])==len(query["labels"][m])==len(original))
+            added = extra if m!="original" else 0
+            check(len(labels[m])==len(query["labels"][m])==len(original)+added)
+            if added:
+                check(query["labels"][m][:len(original)]==query["labels"]["original"])
             volume[m+"_changed"] += int(original!=labels[m])
             volume[m+"_replaced"] += len(labels[m]-original)
         for key,a,b in zip(query["rows"],query["matched"],query["shifted"],strict=True):
@@ -69,9 +72,8 @@ def one(c,word,bank,displayed):
                 c[f"{m}_top{n}"] += int(word in proposals[m][:n])
 
 
-def evaluate(root,base,ledger):
-    queries,previous,pins = seal(root,base,ledger)
-    by_row,volume = table(queries)
+def summarize(root,base,queries,previous,pins,extra=0):
+    by_row,volume = table(queries,extra)
     check(len(queries)==73 and len(by_row)==212)
     counts = {g:Counter() for g in GROUPS}
     for p in FIRST:
@@ -102,6 +104,10 @@ def evaluate(root,base,ledger):
     proceed = (absent["matched"]>max(absent["original"],absent["shifted"]) and
                total["matched"]>=total["original"])
     return dict(counts=counts,total=total,volume=volume,proceed=proceed,receipts=pins)
+
+
+def evaluate(root,base,ledger):
+    return summarize(root,base,*seal(root,base,ledger))
 
 
 if __name__=="__main__":
