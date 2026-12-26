@@ -1,5 +1,9 @@
 # Independent Bernays research
 
+[Gap controls](54-gaps/README.md) · Count extra formulas that two readers agree on and compare word changes against shared reference variants.
+
+[Local reader results](44-local-qwen/README.md) · Both notebook first passes are complete. On 22 other development pages, full GPU correction saved 30 word errors over optical first. The selective rule failed to reproduce its earlier advantage.
+
 [Two additional development folds](53-folds/README.md) · Separate local training projections for the 24 and 14 pages that lack blind fold models.
 
 [Before merging two readings](52-merge/README.md) · A split word can hide a three-word omission or remove a real dispute from the judge’s key.

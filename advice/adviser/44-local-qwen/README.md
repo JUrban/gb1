@@ -1,8 +1,14 @@
 # Local Qwen4 reader
 
-[Qwen completed the two notebook runs](parallel.md#for-alice-qwen-finished-both-notebooks) · All 173 pages verified offline. No accuracy comparison yet.
+[Both first readings complete](parallel.md#both-initial-passes-complete-26-december-0210-utc) · Astra and the local pipeline cover all 173 pages. The 868 initial receipts were verified. The comparison awaits contextual review.
 
-[Support for strict edits](support.md#fit-on-20-pages) · The apparent benefit of agreement with the short choice reversed on fold 0. Predictions fixed for 22 other pages.
+[Full versus selective correction](selective1.md#result-on-22-different-development-pages) · Full Qwen made 273 word errors, routing half the groups made 282, and the short forward reader made 290. The uniform half averaged 281.38. Keep the full reader for this task.
+
+[Short CPU versus GPU choices](forward2-gpu.md#result-on-26-december) · The R9700 configuration was 36.38 times as fast. Agreement was one answer below the preset 95% threshold.
+
+[Support for strict edits](support.md#result-on-fold-1) · 12 of 15 supported edits were correct. The fitted probabilities still missed the calibration and Brier targets on the 59 eligible changes.
+
+[Repeated image requests](rival-control.md#most-of-the-variation-involved-abstention) · 96 of 340 picks changed on identical bodies. The [single-caller check](serial.md) uses 24 fixed locations.
 
 [Numbers and list order](position.md) · Separate the effect of displaying a choice at the top from labelling it 1.
 
@@ -32,7 +38,7 @@
 
 [Blind letter test](h15c.md) · Compare answers within sets of rows with identical text instructions and examples.
 
-[Qwen4 on the planted letter questions](h15.md) · Four conditions separate the typed context, target ink and illustrated examples.
+[Qwen4 on the planted letter questions](h15.md#result-on-26-december) · The actual image gained three correct decisions over the displaced strip on 46 rows. The target was four.
 
 [GPU timing and host memory](throughput.md) · [Per-page reader records](provenance.md#the-six-records-for-each-notebook-page)
 
@@ -44,7 +50,7 @@
 
 [CPU numbered choices](choice-plan.md#result-on-the-20-development-pages) used 96–97% fewer generated tokens and made six more errors per panel than GPU strict. [Merging agreed words](shared-words.md#result) saved only one error overall.
 
-The optional `pipeline.py local` command runs prepared layout, text and image passes on a local GPU. On this host the [R9700 server](runtime.md) runs Qwen4-35B-A3B Q5_K_M and the F16 projector in two slots. All results below are on historical 1929/30 development data or the training gallery. No 1927 or 1934 material enters these trials.
+The optional `pipeline.py local` command runs prepared layout, text and image passes on a local GPU. On this host the [R9700 server](runtime.md) runs Qwen4-35B-A3B Q5_K_M and the F16 projector in two slots. Reader development uses historical 1929/30 data or the training gallery. The two notebook transfer runs have a separate protocol.
 
 [Reader and run index](provenance.md) · [Run IDs](runs.csv) · [Model versions](readers.json) · [Independent 1927 and 1934 comparison](parallel.md) · [Sealed transfer procedure](transfer.md)
 
