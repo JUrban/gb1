@@ -1,5 +1,6 @@
 """Separate evaluator of frozen guesses. Does not emit the draft or its alignment."""
 
+import itertools
 import json
 import os
 import re
@@ -16,12 +17,10 @@ ROOT = Path(__file__).resolve().parents[3]
 BASE = "a08be80e693560d255f647270a5e934881feb561"
 PAGES = (2, 3, 8, 9)
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "src")]
-import itertools
-
 from score1927 import pieces, words
 
 
-def machine(p):
+def rendered(p):
     if p not in PAGES:
         raise ValueError(p)
     path = f"edition/ms1927/earlier_pages/p{p:03}.md"
@@ -31,7 +30,11 @@ def machine(p):
         .strip()
         .splitlines()[-1]
     )
-    return words(re.sub(r"~~.*?~~|\$[^$]*\$", " ", line))
+    return re.sub(r"~~.*?~~|\$[^$]*\$", " ¤ ", line)
+
+
+def machine(p):
+    return words(rendered(p))
 
 
 def sites(p, tokens):

@@ -1,0 +1,154 @@
+{
+  "pages": {
+    "2": {
+      "base": [
+        20,
+        20
+      ],
+      "first": [
+        20,
+        20
+      ],
+      "ink": [
+        19,
+        19
+      ],
+      "visible_except_compounds": [
+        20,
+        20
+      ],
+      "worker": [
+        20,
+        20
+      ],
+      "worker_plus_ink": [
+        19,
+        19
+      ],
+      "worker_plus_ink_plus_spacing": [
+        19,
+        19
+      ]
+    },
+    "3": {
+      "base": [
+        25,
+        23
+      ],
+      "first": [
+        23,
+        21
+      ],
+      "ink": [
+        23,
+        21
+      ],
+      "visible_except_compounds": [
+        25,
+        23
+      ],
+      "worker": [
+        25,
+        23
+      ],
+      "worker_plus_ink": [
+        23,
+        21
+      ],
+      "worker_plus_ink_plus_spacing": [
+        23,
+        21
+      ]
+    },
+    "8": {
+      "base": [
+        24,
+        22
+      ],
+      "first": [
+        24,
+        22
+      ],
+      "ink": [
+        24,
+        22
+      ],
+      "visible_except_compounds": [
+        24,
+        22
+      ],
+      "worker": [
+        22,
+        20
+      ],
+      "worker_plus_ink": [
+        22,
+        20
+      ],
+      "worker_plus_ink_plus_spacing": [
+        22,
+        20
+      ]
+    },
+    "9": {
+      "base": [
+        32,
+        24
+      ],
+      "first": [
+        26,
+        24
+      ],
+      "ink": [
+        30,
+        22
+      ],
+      "visible_except_compounds": [
+        33,
+        25
+      ],
+      "worker": [
+        32,
+        24
+      ],
+      "worker_plus_ink": [
+        30,
+        22
+      ],
+      "worker_plus_ink_plus_spacing": [
+        24,
+        22
+      ]
+    }
+  },
+  "total": {
+    "base": [
+      101,
+      89
+    ],
+    "first": [
+      93,
+      87
+    ],
+    "ink": [
+      96,
+      84
+    ],
+    "visible_except_compounds": [
+      102,
+      90
+    ],
+    "worker": [
+      99,
+      87
+    ],
+    "worker_plus_ink": [
+      94,
+      82
+    ],
+    "worker_plus_ink_plus_spacing": [
+      88,
+      82
+    ]
+  }
+}

@@ -33,8 +33,8 @@ def region(page, rect):
     return density(PHOTO[page])[y // 2 : (v + 1) // 2, x // 2 : (u + 1) // 2]
 
 
-def centre(tag):
-    p, (x, y, u, v) = BOX[tag]
+def centre(tag, boxes=BOX):
+    p, (x, y, u, v) = boxes[tag]
     return p, (x + u) / 2, (y + v) / 2
 
 
@@ -77,10 +77,10 @@ def peaks(scores, origin, omit, n=100):
         erase(x, y, 12)
 
 
-def search(query, flip=False, fixed=False):
+def search(query, flip=False, fixed=False, boxes=BOX):
     # The other BOX entries are used only after this function returns.
-    p, x, y = centre(query)
-    template = region(*BOX[query])
+    p, x, y = centre(query, boxes)
+    template = region(*boxes[query])
     if flip:
         template = np.fliplr(template).copy()
     scales = (1,) if fixed else (0.8, 1, 1.2)
@@ -93,8 +93,8 @@ def search(query, flip=False, fixed=False):
     return sorted(results, reverse=True)[:100]
 
 
-def locate(hits, target):
-    p, x, y = centre(target)
+def locate(hits, target, boxes=BOX):
+    p, x, y = centre(target, boxes)
     for rank, (_, q, u, v) in enumerate(hits, 1):
         if p == q and abs(x - u) <= 22 and abs(y - v) <= 22:
             return rank

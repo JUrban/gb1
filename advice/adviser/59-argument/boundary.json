@@ -1,0 +1,49 @@
+{
+  "pages": {
+    "2": {
+      "all_joins": 20,
+      "all_splits": 20,
+      "clear_joins": 20,
+      "either": 20,
+      "either_after_three": 20,
+      "strict": 20,
+      "three_predictions": 20
+    },
+    "3": {
+      "all_joins": 25,
+      "all_splits": 23,
+      "clear_joins": 25,
+      "either": 23,
+      "either_after_three": 23,
+      "strict": 25,
+      "three_predictions": 25
+    },
+    "8": {
+      "all_joins": 22,
+      "all_splits": 24,
+      "clear_joins": 22,
+      "either": 22,
+      "either_after_three": 22,
+      "strict": 24,
+      "three_predictions": 24
+    },
+    "9": {
+      "all_joins": 24,
+      "all_splits": 32,
+      "clear_joins": 24,
+      "either": 24,
+      "either_after_three": 24,
+      "strict": 32,
+      "three_predictions": 26
+    }
+  },
+  "total": {
+    "all_joins": 91,
+    "all_splits": 99,
+    "clear_joins": 91,
+    "either": 89,
+    "either_after_three": 89,
+    "strict": 101,
+    "three_predictions": 95
+  }
+}
