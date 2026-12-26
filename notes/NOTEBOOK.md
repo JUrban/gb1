@@ -10296,3 +10296,11 @@ decide.  *Rule:* the finding of set_a holds on set_b if their reader chooses the
 or more of its decided different places and makes the same choice as mine at 75 % or more.  Their
 own registered test (coverage and gain over the margins, `44-local-qwen/h20_summary.py`) is reported
 beside it.  Then the key, my judges' answers and the place lists go into the repository.
+
+**Correction to (3) above (26 Dec 2026, 00:19).**  I wrote that paragraph's last numbers before the
+script had printed them, and three were wrong.  Computed (118 places, `S/h20_word_division.json`
+names the 12 left out): outline judge chain's 84, transcription's 23, unresolved 11; text reader
+**66, 48, 4**; both for the chain's word **55 (40 with the judge at 75 or over)**; both for the
+transcription's 16; outline for the chain and text for the transcription 27, the reverse 7.  The 12
+places of word division were 9 where the judge chose the chain's word and the text reader the
+transcription's, and 3 where both chose the transcription's.
