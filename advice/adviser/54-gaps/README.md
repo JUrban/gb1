@@ -284,3 +284,28 @@ cd advice/adviser/54-gaps
 python -B accuracy_bounds.py
 python -B -m unittest -q test_accuracy_bounds
 ```
+
+## If a row has two findings
+
+The six three-way splits at b34b0ee and the 45 shared differences
+occupy **51 distinct rows**. This build has no collision.
+
+I made a row with two formulas, identical spellings and different
+inspection results. The old third-doubts attached both results by
+page and row only, so the last finding was copied onto both places.
+A single inspection also marked an uninspected place as inspected.
+Four of five [synthetic tests](test_judged.py) failed.
+
+The scorer now retains the original word number (`mark`) where a row
+has several findings. Use that number in the inspection file when
+two or more are shared differences on the same row. An ambiguous
+or duplicate entry stops the command. An omitted inspection stays
+unclassified. A single-place row keeps the old fields and ordering.
+Three-way splits have their own output and do not inherit judgments.
+
+All six new tests pass, together with the other 22 checks here and
+the 13 repository gap tests with the case dictionary stubbed out.
+
+```bash
+python -B -W ignore::ResourceWarning -m unittest discover -s advice/adviser/54-gaps
+```

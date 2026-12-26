@@ -852,6 +852,38 @@ def cmd_third_recheck(a):
     print(f"{len(summary)} pages | rows {len(rows)} (differing {len(diff)}, agreeing {len(rows) - len(diff)})")
 
 
+def judge_places(doubts, three, notes):
+    """Keep distinct findings on one row separate, even when the formulas have identical spelling."""
+    at = collections.defaultdict(set)
+    addresses = set()
+    for d in doubts + three:
+        address = (d["page"], d["row"], d["mark"])
+        if address in addresses or type(d["mark"]) is not int or d["mark"] < 1:
+            raise ValueError(f"{address}: invalid or repeated formula mark")
+        addresses.add(address)
+    for d in doubts:
+        at[d["page"], d["row"]].add(d["mark"])
+    judged = {}
+    for j in notes:
+        key = (j["page"], j["row"])
+        marks = at.get(key, set())
+        if not marks:                   # a note outside this run
+            continue
+        mark = j.get("mark")
+        if mark is None and len(marks) == 1:
+            mark, = marks              # legacy row-only finding
+        if type(mark) is not int or mark not in marks or (key, mark) in judged:
+            raise ValueError(f"{key}: supply one judgment per formula mark")
+        judged[key, mark] = j
+    for d in doubts:
+        j = judged.get(((d["page"], d["row"]), d["mark"]), {})
+        d["kind"] = j.get("kind", "not sorted"); d["seen"] = j.get("seen", ""); d["looked_at"] = bool(j.get("looked_at"))
+    counts = collections.Counter((d["page"], d["row"]) for d in doubts + three)
+    for d in doubts + three:
+        if counts[d["page"], d["row"]] == 1:
+            del d["mark"]              # leave the original single-place files unchanged
+
+
 def cmd_third_doubts(a):
     """The transcribed rows after two readers: FROM/differing.json (the first reader's formulas against the
     transcription) and the second reader's lists on the run folder OUT.  Prints the counts and writes
@@ -884,13 +916,10 @@ def cmd_third_doubts(a):
                   "both readers the same, not the transcription's" if first is not None and f[1] == first else "three readings" if first is not None else "second reader has another, first had none")
             T[("formulas the first reader typed otherwise", st)] += 1
             if st.startswith("both readers"):
-                doubts.append(dict(page=r["page"], row=lid, transcription=d["transcription"], first=d["third"], second=f[2]))
+                doubts.append(dict(page=r["page"], row=lid, mark=d["mark"], transcription=d["transcription"], first=d["third"], second=f[2]))
             elif st == "three readings":                # neither reader has the transcription's formula, and they differ: open
-                three.append(dict(page=r["page"], row=lid, transcription=d["transcription"], first=d["third"], second=f[2]))
-    judged = {(j["page"], j["row"]): j for j in json.load(open(a.judged, encoding="utf-8"))} if getattr(a, "judged", None) else {}
-    for d in doubts:                                    # what a look at the place showed, where somebody looked (a hand-kept file)
-        j = judged.get((d["page"], d["row"]), {})
-        d["kind"] = j.get("kind", "not sorted"); d["seen"] = j.get("seen", ""); d["looked_at"] = bool(j.get("looked_at"))
+                three.append(dict(page=r["page"], row=lid, mark=d["mark"], transcription=d["transcription"], first=d["third"], second=f[2]))
+    judge_places(doubts, three, json.load(open(a.judged, encoding="utf-8")) if getattr(a, "judged", None) else [])
     json.dump(doubts, open(f"{a.out}/doubts.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump(three, open(f"{a.out}/three_readings.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if getattr(a, "dest", None):
@@ -924,7 +953,7 @@ def main():
     p.add_argument("--by", default="?"); p.set_defaults(f=cmd_third_score)
     p = sub.add_parser("third-recheck"); p.add_argument("out"); p.add_argument("--from", dest="src", required=True); p.add_argument("--seed", type=int, default=3012); p.set_defaults(f=cmd_third_recheck)
     p = sub.add_parser("third-doubts"); p.add_argument("out"); p.add_argument("dirs"); p.add_argument("--from", dest="src", required=True)
-    p.add_argument("--judged", help="JSON list of {page, row, kind, seen, looked_at}: what a look at a place showed"); p.add_argument("--dest", help="the list for the edition builder")
+    p.add_argument("--judged", help="JSON list of {page, row, kind, seen, looked_at}. Include mark (word number) for multiple findings on a row"); p.add_argument("--dest", help="the list for the edition builder")
     p.add_argument("--by", default="?,?", help="the two readers' models, first,second"); p.set_defaults(f=cmd_third_doubts)
     p = sub.add_parser("publish"); p.add_argument("out"); p.add_argument("applied"); p.add_argument("dest")
     p.add_argument("--third", help="third_readings.json of `third-score`"); p.add_argument("--english", help="id TAB English, ids pNNN_lLL"); p.add_argument("--english-by", default="?")
