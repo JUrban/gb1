@@ -215,3 +215,39 @@ records. The separate visual audit is outside both counts.
 ```bash
 python -B notebook_checkpoint.py --root "$ROOT" --ledger "$LEDGER" --all-first --check initial-both.json
 ```
+
+### Source links in the second pass
+
+The page receipt links a contextual reading to its own diplomatic
+parent. For the other first readings actually used, retain a second,
+private index. Record the assigned group, Astra session number, page,
+assignment digest, original and revised digests, page receipt, tool
+and instruction digests, plus the hashes for other first readings
+consulted. An assignment makes up to two extra first readings
+available at each end of its section, within the same notebook.
+Availability does not imply use.
+
+Two reviewers reported a further page recalled within their own
+group after they had saved a revision. I recorded separate dated
+addenda, one per notebook, each bound to the assignment, page,
+revision, contextual receipt and additional first reading. No
+revision or earlier receipt was overwritten. Retain the distinction
+between a link supplied at the time and one reported later. The
+audit checks the early addenda against their original commitments.
+It cannot verify unreported reliance on memory.
+
+[Source audit](context_sources.py) · [Synthetic checks](test_context_sources.py)
+
+The full audit waits for the same 1,041 receipts as the comparison,
+verifies both seals and replays Qwen offline first. It checks all
+16 groups against the original physical roster, checks the reviewer
+did not receive a page from their own independent visual map, verifies
+the first and contextual archives, and replays the original patch
+tool for each page. The default report contains only totals. Keep
+the output of `--private` in the private ledger. These source records
+have no effect on the first-reading comparison.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_context_sources test_context_record)
+python -B "$D/context_sources.py" --root "$ROOT" --base "$BASE_REL" --ledger "$LEDGER"
+```
