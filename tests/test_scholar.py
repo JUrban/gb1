@@ -129,3 +129,19 @@ for _c in (Rule, Apply):                               # scripts/run_tests.py ru
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def test_a_third_reading_goes_to_the_occurrence_it_was_made_at():
+    import scholar as SC
+    row = "$n$ ist die zahl der glieder und $m$ die der felder, so dass $n$ gilt"
+    fs, used = SC.pair_third(row, [dict(text="$n$", token_index=12, second="$u$", third="$n$")])
+    assert fs == ["$n$", "$m$", "$n$"] and list(used) == [2]
+    fs, used = SC.pair_third(row, [dict(text="$n$", token_index=1, second="$u$", third="$n$")])
+    assert list(used) == [0]
+    # two entries of one spelling: each gets its own occurrence, in whatever order they are listed
+    fs, used = SC.pair_third(row, [dict(text="$n$", token_index=12, second="a", third="b"), dict(text="$n$", token_index=0, second="c", third="d")])
+    assert used[2]["second"] == "a" and used[0]["second"] == "c"
+    # no position recorded: the first free occurrence, as before
+    assert list(SC.pair_third(row, [dict(text="$n$", second="a", third="b")])[1]) == [0]
+    # a formula with a stop after it is still one formula
+    assert SC.pair_third("so gilt $a = b$. ferner $c$", [dict(text="$c$", token_index=4)])[0] == ["$a = b$", "$c$"]

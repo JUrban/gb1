@@ -266,6 +266,20 @@ def cmd_score(a):
     json.dump(lines, open(f"{a.out}/score_{a.arm}_{a.min}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def pair_third(text, entries):
+    """The formulas of a printed row and, for each third reading of the row, which of them it belongs to:
+    (formulas, {number of the formula, from 0: entry}).  A formula whose spelling stands more than once in the row
+    is told apart by the entry's place among the row's tokens (`token_index`): the nearest free one is taken."""
+    toks = re.findall(r"\$[^$]*\$[^\s$]*|\S+", text); at = [i for i, t in enumerate(toks) if t.startswith("$")]
+    fs = [re.match(r"\$[^$]*\$", toks[i]).group(0) for i in at]; used = {}
+    for e in entries:
+        free = [j for j, f in enumerate(fs) if j not in used and f == e["text"]]
+        if free:
+            k = e.get("token_index")
+            used[min(free, key=lambda j: (abs(at[j] - k) if k is not None else 0, j))] = e
+    return fs, used
+
+
 def edition_places(out, arm="d"):
     """The formulas of the edition packets with the three earlier readings of those that two readers typed
     differently: [{page, row, n, first, second, third, same_as, mark}] (n = number of the formula in its row)."""
@@ -274,11 +288,7 @@ def edition_places(out, arm="d"):
         name = f"p{x['page']:03d}"; rows = {int(k): v for k, v in json.load(open(f"{HERE}/annotations/gaps2930/{name}.json", encoding="utf-8"))["rows"].items()}
         for lid in x["rows"]:
             raw = rows[lid]["text"]; text = " ".join(re.sub(r"\[(\$[^$]*\$)\?\]", r"\1", raw.replace("<sup>?</sup>", "")).split())
-            fs = re.findall(r"\$[^$]*\$", text); used = {}
-            for e in R.get(name, {}).get(f"{lid:02d}", []):
-                j = next((j for j, f in enumerate(fs) if j not in used and f == e["text"]), None)
-                if j is not None:
-                    used[j] = e
+            fs, used = pair_third(text, R.get(name, {}).get(f"{lid:02d}", []))
             for j, f in enumerate(fs):
                 e = used.get(j)
                 places.append(dict(page=x["page"], row=lid, n=j + 1, first=f, second=e["second"] if e else None, third=e["third"] if e else None,

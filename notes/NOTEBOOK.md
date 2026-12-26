@@ -12154,3 +12154,58 @@ independent evidence for the machine's word (page 8 row 25 distributiven, page 4
 zeigt).  Five more are endings (glied/glieder, disjunktive/disjunktiver, sheffers/sheffersches,
 dargestellter/dargestellte, werden/wird), which the script often does not write.  Across the three folds 3
 rows have no reading at all and 2 are far too short (20 of the 95 tokens without partner).
+
+## Where the second word could come from: the recogniser's own alternatives hold it at 53 of 221 wrong words (26 Dec 2026, 05:24)
+
+No reader, no tokens; a count on the three blind folds with the scratch script `h29_oracle.py` (the finished
+blind reading against the transcription, words with letters only, formula marks and unpaired tokens left out).
+
+| | |
+|---|---|
+| words compared | 2,762 |
+| the reading has another word or form than the transcription | 221 |
+| ... another form of the same word (same first four letters) | 99 |
+| ... another word | 122 |
+| the transcription's word is among the recogniser's alternatives for that word | 53 (38 of the forms, 15 of the other words) |
+| ... or anywhere in the twenty best readings of the row | 79 |
+| the pair (word read, true word) occurs in the two other folds | 19 |
+| alternatives or pair table | 63 |
+| right words that have an alternative too (the judge's load) | 622, with 1,209 alternatives in all |
+| folds 1 and 2, 153 wrong words: on offer and the gallery has a cutting of the true word | 30 (cuttings of both words: 13) |
+
+So a judge who chooses between the word as read and the recogniser's alternatives could at best reach 53 of
+the 221, would have to judge 622 right words for it, and has cuttings of both words for about one in ten.  The
+image pass already saw these alternatives at the words it was sent to.  Where the reading is still wrong, the
+right word was mostly never on offer: at 107 of the 122 other words not among the alternatives, and no reader
+of H27 or H28 thought of it.  With the recogniser line closed earlier (a better first reading was worth half a
+point after the text pass, three times) this closes the search for a further machine stage for the words: I
+have none left that the measurements support.
+
+*The lost row.*  The row of page 42 that no stage read (12 words) is a fault of the fold chain only.  In the
+published left-out rows every row went to a reader with the photograph: of 1,031 rows in the page files 33
+hold neither a word nor a formula, and all 33 are formulas struck out on the paper; 14 formula marks on 14 rows
+are left unread and say so.
+
+*Correction to the H27 entry above.*  I wrote that the reader "expected nullgliedrige".  Its forecast doubted
+the word for another reason (candidates "glied der" and the word as read); the right word came on the return
+to the ink, from the short wave of "null" at the start of the outline and from the sense (true in no field,
+so no members).  The forecast found the place; ink and sense together found the word.
+
+## Read from the adviser: their H27 on the same four pages, the bound on what forecasts can give, formulas in view (26 Dec 2026, 05:24)
+
+`advice/adviser/56-reread/h27.md`, `math.md`, `word_score.py` (read; nothing of theirs run).
+
+* They run my word procedure on their own readers' output of pages 8, 9, 41, 42 and add a bound: how many
+  errors the forecast lists could remove if the right proposal were always chosen.  For my two readers that
+  bound is small by the count I have: of 11 forecasts at scored words 3 stand at a wrong word and none lists
+  the transcription's word; both repairs came from the return to the ink.  My figures for H28 and the count
+  above are in this notebook for their comparison; I have not seen theirs.
+* `math.md` is right about a weakness of my H27: step one showed `¤` for every formula, so the reader had to
+  follow an argument without its notation.  The fold readings have no typed formulas; the edition's left-out
+  rows do.  Their crossed test (typed notation against placeholders) answers what my test could not, and I do
+  not repeat it.
+* The open point of their formula review: `edition_places` now pairs a third reading with the occurrence it
+  was made at (`pair_third`, by the recorded place among the row's tokens; test added).  Of 146 third readings
+  4 stand at a formula whose spelling occurs twice in its row and 2 have fewer readings than occurrences; the
+  old and the new pairing differ at one row (page 106 row 9, two `$n$`), where the scholar kept both and
+  nothing was done in print.  No published figure changes.

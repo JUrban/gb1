@@ -87,6 +87,22 @@ pages: 4 changed in print, 9 doubt marks resolved, none of the 45 control formul
 tokens.  Its gains came from ink the line cutter had cut off a formula and from letters settled by the sense of the
 sentence.  `reports/gaps2930.md`, "A reader who follows the argument".
 
+**The same reader for the words: tried twice, not a stage** (`scripts/scholar_words.py`, briefs
+`config/scholar_words.md` and `config/scholar_verify.md`; H27, H28, 26 Dec 2026; answers in
+`annotations/scholar_words`).  Four pages the recogniser had not seen (8, 9, 41, 42; 361 tokens of the
+transcription, 63 differences, of which 19 are a wrong word or form).  *By the sense first* (H27): the reader
+writes the argument and forecasts the places that cannot be right without seeing a photograph, then gets the ink
+for them.  21 forecasts, 11 at scored words, 3 of them at a wrong word, none naming the right one; after the ink 2
+words repaired, none broken.  *By the ink first* (H28): every word of every row beside two cuttings of the same
+word from other pages.  5 places listed, all three at scored words wrong; 1 repaired, none broken.  Both readers
+are safe and find little: the wrong words that are left make sense, and to say that an outline is not a given
+word a reader needs the other word to compare with.  That word is not on offer either: on the three blind folds
+the transcription's word is among the recogniser's alternatives at 53 of 221 wrong words (15 of the 122 that are
+another word, 38 of the 99 that are another form).  About 0.37 million tokens for both tests.  What the 63
+differences on the four pages are: 16 formula marks, numbers and punctuation, 12 words of one row the fold chain
+lost (the edition's chain reads such rows from the photograph), 5 spelling or punctuation, 5 endings, 3 words for
+which `notes/transcription_doubts.md` holds independent evidence against the transcription.
+
 **The probability of a word, and the doubt mark** (`scripts/newwords.py`, `reports/newwords.md`; 26 Dec 2026; no reader).
 Each word of the final reading has a probability from a table fitted on held-out folds: by where the word comes
 from and what the image reader did with it, and, since 26 Dec, by whether its spelling occurs in the transcription
