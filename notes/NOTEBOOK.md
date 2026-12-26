@@ -16636,3 +16636,35 @@ Read while the 1927 readers of H62 work; none of the five asks anything of me, a
 
 Still open from their notes: points 2 and 3 of 63-links (formula pairs and visible words by direct link) on
 my side of the 1934 comparison.
+
+## H62 on 1927, the readers' round: six matters argued on our own reading (26 Dec 2026, 21:33 UTC)
+
+Six Opus readers, one a matter, two at a time, the prompt as registered (the reply without words or formulas of
+the notebook).  I see this round by counts only: three of the six items take units in the held-back blocks.
+Tool logs: no path outside a reader's folder in any of the six.  Tokens 1,118,122 (158,973 to 218,512 a
+reader), 35 to 52 tool calls.  Counts from `nextscore --rerun` on `data/loop/L11/argue/r1927`:
+
+| | 1927 | 1929/30 (above) |
+|---|---:|---:|
+| answers with a table of steps | 6 of 6 | 7 of 7 |
+| verdicts | sound with a supplement 3; stated without proof 2; gap 1 | posed as a question 3; sound with a supplement 1; stated without proof 2; two senses stand 1 |
+| steps | 121 | 121 |
+| on the page (of these read anew) / from elsewhere in the lecture / supplied | 55 (7) / 9 / 57 | 51 (5) / 9 / 61 |
+| steps said to be on the page that name no row | 3 | 0 |
+| steps that use something the page does not name | 62 | 65 |
+| steps checked by program / by hand / not checked | 58 / 51 / 12 | 85 / 34 / 2 |
+| checks on my rerun, PASS / FAIL | 62 / 0 | 70 / 0 |
+| readings entered: kept / left open / changed | 39 / 3 / 8 | 28 / 6 / 2 |
+| certainty | 66 to 84 | 74 to 91 |
+| result lines whose status would change | 11 | 4 |
+
+Against the expectation (set for the fourteen answers of 1927 and 1934 together; 1934 is still to come): all six
+have a table; none says "sound as written"; all six say "hand proof, steps computed"; five of six certainties
+are below 80.  One point goes the other way so far: the share of steps on the page is not smaller than on
+1929/30 (55 of 121 against 51 of 121).  What is different on our own reading shows elsewhere: the readers
+changed 8 readings (2 on the expert transcription), three steps said to be on the page name no row, twelve
+steps are checked by nothing, and the certainties are lower throughout.  Eleven status changes are proposed,
+which is many for six answers; the referees are asked about each (the ninth column, new in this round).
+
+Next: one Sonnet referee an answer (all six claim a hand proof), an Opus referee where the script rule calls
+one; the 1934 readers run in the other slot.
