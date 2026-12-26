@@ -1,0 +1,260 @@
+{
+  "both": {
+    "all": {
+      "different": 1,
+      "left_only": 1,
+      "neither_decides": 76,
+      "right_only": 6,
+      "same": 51
+    },
+    "alone": {
+      "different": 1,
+      "left_only": 1,
+      "neither_decides": 27,
+      "right_only": 3,
+      "same": 22
+    },
+    "endings": {
+      "different": 1,
+      "left_only": 0,
+      "neither_decides": 42,
+      "right_only": 2,
+      "same": 26
+    },
+    "optical_astra": {
+      "different": 1,
+      "left_only": 40,
+      "neither_decides": 79,
+      "right_only": 3,
+      "same": 12
+    },
+    "others": {
+      "different": 0,
+      "left_only": 1,
+      "neither_decides": 34,
+      "right_only": 4,
+      "same": 25
+    },
+    "shared": {
+      "different": 0,
+      "left_only": 0,
+      "neither_decides": 49,
+      "right_only": 3,
+      "same": 29
+    },
+    "strict_astra": {
+      "different": 1,
+      "left_only": 45,
+      "neither_decides": 74,
+      "right_only": 3,
+      "same": 12
+    }
+  },
+  "both_astra_ctc": {
+    "both": 7,
+    "neither": 2,
+    "net": 5,
+    "omit_one_net": [
+      3,
+      5
+    ],
+    "pages": 7,
+    "real_only": 6,
+    "shift_only": 1,
+    "total": 16
+  },
+  "both_astra_template": {
+    "both": 3,
+    "neither": 4,
+    "net": -3,
+    "omit_one_net": [
+      -3,
+      -1
+    ],
+    "pages": 6,
+    "real_only": 0,
+    "shift_only": 3,
+    "total": 10
+  },
+  "both_optical_ctc": {
+    "both": 25,
+    "neither": 4,
+    "net": 12,
+    "omit_one_net": [
+      10,
+      13
+    ],
+    "pages": 10,
+    "real_only": 18,
+    "shift_only": 6,
+    "total": 53
+  },
+  "both_optical_template": {
+    "both": 11,
+    "neither": 7,
+    "net": -3,
+    "omit_one_net": [
+      -4,
+      -1
+    ],
+    "pages": 9,
+    "real_only": 1,
+    "shift_only": 4,
+    "total": 23
+  },
+  "both_strict_ctc": {
+    "both": 25,
+    "neither": 5,
+    "net": 14,
+    "omit_one_net": [
+      11,
+      15
+    ],
+    "pages": 10,
+    "real_only": 21,
+    "shift_only": 7,
+    "total": 58
+  },
+  "both_strict_template": {
+    "both": 11,
+    "neither": 7,
+    "net": -2,
+    "omit_one_net": [
+      -3,
+      0
+    ],
+    "pages": 9,
+    "real_only": 1,
+    "shift_only": 3,
+    "total": 22
+  },
+  "current": {
+    "all": {
+      "different": 1,
+      "left_only": 1,
+      "neither_decides": 65,
+      "right_only": 6,
+      "same": 62
+    },
+    "alone": {
+      "different": 1,
+      "left_only": 1,
+      "neither_decides": 27,
+      "right_only": 3,
+      "same": 22
+    },
+    "endings": {
+      "different": 1,
+      "left_only": 0,
+      "neither_decides": 34,
+      "right_only": 2,
+      "same": 34
+    },
+    "optical_astra": {
+      "different": 2,
+      "left_only": 48,
+      "neither_decides": 68,
+      "right_only": 3,
+      "same": 14
+    },
+    "others": {
+      "different": 0,
+      "left_only": 1,
+      "neither_decides": 31,
+      "right_only": 4,
+      "same": 28
+    },
+    "shared": {
+      "different": 0,
+      "left_only": 0,
+      "neither_decides": 38,
+      "right_only": 3,
+      "same": 40
+    },
+    "strict_astra": {
+      "different": 2,
+      "left_only": 53,
+      "neither_decides": 63,
+      "right_only": 3,
+      "same": 14
+    }
+  },
+  "current_astra_ctc": {
+    "both": 9,
+    "neither": 2,
+    "net": 4,
+    "omit_one_net": [
+      2,
+      5
+    ],
+    "pages": 7,
+    "real_only": 6,
+    "shift_only": 2,
+    "total": 19
+  },
+  "current_astra_template": {
+    "both": 5,
+    "neither": 4,
+    "net": -3,
+    "omit_one_net": [
+      -3,
+      -1
+    ],
+    "pages": 6,
+    "real_only": 0,
+    "shift_only": 3,
+    "total": 12
+  },
+  "current_optical_ctc": {
+    "both": 28,
+    "neither": 5,
+    "net": 9,
+    "omit_one_net": [
+      7,
+      10
+    ],
+    "pages": 10,
+    "real_only": 20,
+    "shift_only": 11,
+    "total": 64
+  },
+  "current_optical_template": {
+    "both": 13,
+    "neither": 7,
+    "net": -2,
+    "omit_one_net": [
+      -3,
+      0
+    ],
+    "pages": 9,
+    "real_only": 2,
+    "shift_only": 4,
+    "total": 26
+  },
+  "current_strict_ctc": {
+    "both": 28,
+    "neither": 6,
+    "net": 11,
+    "omit_one_net": [
+      8,
+      13
+    ],
+    "pages": 10,
+    "real_only": 23,
+    "shift_only": 12,
+    "total": 69
+  },
+  "current_strict_template": {
+    "both": 13,
+    "neither": 7,
+    "net": -1,
+    "omit_one_net": [
+      -2,
+      1
+    ],
+    "pages": 9,
+    "real_only": 2,
+    "shift_only": 3,
+    "total": 25
+  }
+}

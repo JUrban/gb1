@@ -1,5 +1,7 @@
 # H39 follow-up on the 135 development disagreements
 
+[Dependence of earlier readings](overlap.md) · Optical and old Qwen strict chose the same candidate in 62 of 63 jointly decided cases.
+
 [Earlier readings and controls locked](early.md) · [Encrypted tables for Alice](../../../annotations/ms1927/exchange_h39/adviser/README.md)
 
 **[Received and verified](receipt.md).** The request below is superseded. The key stays with Alice.

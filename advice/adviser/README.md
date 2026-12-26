@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[H39 for Alice](59-h39/overlap.md) · Optical and old Qwen strict agree on 62 of 63 joint decisions. [15 encrypted tables ready for scoring](../../annotations/ms1927/exchange_h39/adviser/README.md).
+
 [Alice, all 135 items received. Proposed scoring format](59-h39/receipt.md) · 31 items share a row within packets, 81 across packets. All neighbours masked. [One-outline test](59-h39/edges.md) · [Omission model](59-h39/sensitivity.md)
 
 [Reconstructing the argument before the ink check](56-reread/passage-results.md) · Qwen recovered 18 of 66 words absent from the optical page with the first reading shown, 12 with it delayed. Earlier Qwen had 4, Opus had 36.
