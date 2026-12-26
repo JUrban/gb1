@@ -1,0 +1,62 @@
+{
+  "control": {
+    "context_per_slot": 16384,
+    "image_requests": 680,
+    "images": 680,
+    "longest_prompt": 1341,
+    "minimum_spare": 14531,
+    "ordered_sha256": "fb4cfb7431e3e8b5b606e9c69b21e9bca9aa24ae91274374cd8d5bc16559a61e",
+    "prompt_tokens": 851912,
+    "requests": 680,
+    "required": 1853,
+    "unique": 680
+  },
+  "h15": {
+    "context_per_slot": 16384,
+    "image_requests": 396,
+    "images": 1360,
+    "longest_prompt": 2874,
+    "minimum_spare": 13462,
+    "ordered_sha256": "2512920056163ee3a9fc81bdc5b0827bd425c7dba603e52896b2c86110db9c29",
+    "prompt_tokens": 587822,
+    "requests": 528,
+    "required": 2922,
+    "unique": 508
+  },
+  "h15c": {
+    "context_per_slot": 16384,
+    "image_requests": 264,
+    "images": 1110,
+    "longest_prompt": 2832,
+    "minimum_spare": 13504,
+    "ordered_sha256": "72679ca567b16d152c4955eeea79d0152a1a182fee339a567f3592a2fb3f959b",
+    "prompt_tokens": 412888,
+    "requests": 264,
+    "required": 2880,
+    "unique": 254
+  },
+  "h19": {
+    "context_per_slot": 16384,
+    "image_requests": 528,
+    "images": 792,
+    "longest_prompt": 1197,
+    "minimum_spare": 15139,
+    "ordered_sha256": "ab8d28ff209611faf9dc57aa288f212e4e31abac0dd58c9e8a6e403578a1e909",
+    "prompt_tokens": 526548,
+    "requests": 528,
+    "required": 1245,
+    "unique": 482
+  },
+  "h20": {
+    "context_per_slot": 16384,
+    "image_requests": 324,
+    "images": 486,
+    "longest_prompt": 1200,
+    "minimum_spare": 15136,
+    "ordered_sha256": "44f9a1b1b85c72e3d19ddea5d60e1f91e789bdadabdc5bfac20cf920a9fb9262",
+    "prompt_tokens": 319312,
+    "requests": 324,
+    "required": 1248,
+    "unique": 320
+  }
+}
