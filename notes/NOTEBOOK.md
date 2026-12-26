@@ -16086,3 +16086,11 @@ frozen reading of 1934 is not rebuilt.
 **Expectation.**  Both qualify, as on the public places.  This is the first test of the stage on a manuscript
 whose known answers come from collators' notes only, with no check by the adviser behind them: a known answer
 may itself be wrong, and a joint contradiction at 70 or more is reported, not resolved.
+
+*Added 20:15 UTC, before the 1934 readers start.*  The push of this registration was refused once (the
+adviser had pushed); pulled and read first: their addition to `73-joins` on p. 41 of 1927, where one insertion
+line belongs to two places, so that a `stay` there would undo the join the other place asks about.  It does not
+arise in the public result (both readers chose the list's order at all three places of p. 41).  `joins.py` now
+records which places share a line and says so when a ruling falls on one.  In 1934 the nine places lie on nine
+pages; none shares a line.  They also reproduced the fix for expanded words and support the defaults as they
+stand (`order,source`, the exception on p. 75, `stay` by ruling only).

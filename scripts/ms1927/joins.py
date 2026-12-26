@@ -92,6 +92,10 @@ def cmd_places(a):
                                lines=[dict(src=e["src"], row=e["row"], op=e["op"], where=e["where"], text=e["text"] if e["op"] != "move" else e["text"], cert=e["cert"]) for e in lines],
                                orders=orders))
             cnt[(kind, "places with two orders or more")] += 1; cnt[(kind, f"... with {len(orders)} orders")] += 1
+    for p in places:                                         # a line of the list in two places: their answers act on each other
+        mine = {e["src"] for e in p["lines"]}
+        p["shares_a_line_with"] = [q["id"] for q in places if q is not p and q["name"] == p["name"] and mine & {e["src"] for e in q["lines"]}]
+        cnt[("all", "places that share a line of the list with another place (to be ruled together)")] += bool(p["shares_a_line_with"])
     json.dump(places, open(a.out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print(f"{run}: {len(ED)} lists, {len(places)} places on {len({p['name'] for p in places})} pages -> {a.out}")
     for k, v in sorted(cnt.items()):
@@ -216,6 +220,8 @@ def cmd_score(a):
                     cnt[("readers", "... an open place, but a reader does not qualify: nothing follows")] += 1
                 elif picks[0] != 0:
                     cnt[("readers", "... an open place, not the order of the list: a ruling")] += 1
+                    if p.get("shares_a_line_with"):         # the adviser's note 73-joins, p. 41: a ruling here can undo a join asked about elsewhere
+                        cnt[("readers", "... of these, at a place that shares a line with another place: look at both before using it")] += 1
                     rul += [(p["run"], src, r, pid) for src, r in sorted(p["orders"][picks[0]]["rulings"].items())]
                 else:
                     cnt[("readers", "... an open place, the order of the list: settled as it is")] += 1
