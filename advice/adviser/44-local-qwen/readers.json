@@ -36,6 +36,11 @@
     "protocol": "prefer the side with stronger printed gallery category",
     "inference": false
   },
+  "outline-target": {
+    "model": "frozen Qwen4 word choices",
+    "protocol": "paired choices with and without the target in both orders",
+    "inference": false
+  },
   "outline-agreement": {
     "model": "frozen outline choices",
     "protocol": "independent matched comparison and gallery control",

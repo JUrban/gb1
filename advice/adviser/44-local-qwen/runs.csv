@@ -124,3 +124,4 @@ q4-h20-gallery-forward,qwen4-q5,h20_read.py,d6cdc78,1929-30,set B example panels
 q4-h20-gallery-reverse,qwen4-q5,h20_read.py,d6cdc78,1929-30,set B example panels alone swapped order on all 81 items,0,,h20.md
 q4-h20-target-forward,qwen4-q5,h20_read.py,d6cdc78,1929-30,set B outline and example panels original order on all 81 items,0,,h20.md
 q4-h20-target-reverse,qwen4-q5,h20_read.py,d6cdc78,1929-30,set B outline and example panels swapped order on all 81 items,0,,h20.md
+q4-h19-paired,outline-target,outline_eval.py,a07f57c,1929-30,paired target and gallery effects on 132 development words,,q4-h19-gallery-forward q4-h19-gallery-reverse q4-h19-target-forward q4-h19-target-reverse,h19.md
