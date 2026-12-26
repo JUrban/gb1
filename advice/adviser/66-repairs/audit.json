@@ -1,0 +1,257 @@
+{
+  "coverage": {
+    "distinct_trees": 74,
+    "editable": 113,
+    "large": 217,
+    "pages": 24,
+    "parsed": 736,
+    "plantable": 112,
+    "plantable M": 62,
+    "plantable T": 50,
+    "rows": 106,
+    "tautology": 113,
+    "tokens": 2180
+  },
+  "disputes": {
+    "another way of typing the same ink": {
+      "neither true": 1,
+      "same Boolean function": 0,
+      "same tree": 0,
+      "total": 12,
+      "unparsed": 11
+    },
+    "not decided from the photograph": {
+      "total": 6,
+      "unparsed": 6
+    },
+    "photograph: the readers' formula": {
+      "both true": 1,
+      "only first reader true": 1,
+      "reader as original": 0,
+      "same Boolean function": 1,
+      "same tree": 0,
+      "total": 15,
+      "unparsed": 13
+    },
+    "unbalanced or garbled as typed": {
+      "total": 12,
+      "unparsed": 12
+    }
+  },
+  "edits": {
+    "all": {
+      "fails": 971,
+      "legal": 1480,
+      "still_true": 509
+    },
+    "bar": {
+      "fails": 366,
+      "legal": 444,
+      "still_true": 78
+    },
+    "letter": {
+      "fails": 307,
+      "legal": 655,
+      "still_true": 348
+    },
+    "sign": {
+      "fails": 298,
+      "legal": 381,
+      "still_true": 83
+    }
+  },
+  "inverse": {
+    "M": {
+      "mass": 62.0,
+      "mean": {
+        "guess": 0.34717,
+        "many": 0.23743,
+        "miss": 0.0,
+        "over_two": 0.756093,
+        "query": 0.704512,
+        "random_site": 0.539539,
+        "sites": 2.477279,
+        "trees": 4.372824,
+        "unique_given_kind": 0.307066,
+        "unique_given_site": 0.385919,
+        "unique_score": 0.06225,
+        "unique_tree": 0.123541
+      },
+      "raw": {
+        "guess": 176.105686,
+        "many": 164,
+        "miss": 0,
+        "over_two": 408,
+        "query": 391,
+        "random_site": 285.592857,
+        "sites": 1409,
+        "trees": 2515,
+        "trials": 540,
+        "unique_given_kind": 130,
+        "unique_given_site": 177,
+        "unique_score": 39,
+        "unique_tree": 49
+      }
+    },
+    "T": {
+      "mass": 50.0,
+      "mean": {
+        "guess": 0.342332,
+        "many": 0.239984,
+        "miss": 0.0,
+        "over_two": 0.76973,
+        "query": 0.694651,
+        "random_site": 0.510695,
+        "sites": 2.655921,
+        "trees": 4.553825,
+        "unique_given_kind": 0.306444,
+        "unique_given_site": 0.372,
+        "unique_score": 0.04,
+        "unique_tree": 0.13
+      },
+      "raw": {
+        "guess": 114.736624,
+        "many": 163,
+        "miss": 0,
+        "over_two": 369,
+        "query": 293,
+        "random_site": 183.104762,
+        "sites": 1344,
+        "trees": 2317,
+        "trials": 431,
+        "unique_given_kind": 99,
+        "unique_given_site": 131,
+        "unique_score": 10,
+        "unique_tree": 21
+      }
+    },
+    "all": {
+      "mass": 112.0,
+      "mean": {
+        "guess": 0.34501,
+        "many": 0.23857,
+        "miss": 0.0,
+        "over_two": 0.762181,
+        "query": 0.70011,
+        "random_site": 0.526662,
+        "sites": 2.557029,
+        "trees": 4.453628,
+        "unique_given_kind": 0.306789,
+        "unique_given_site": 0.379705,
+        "unique_score": 0.052317,
+        "unique_tree": 0.126424
+      },
+      "raw": {
+        "guess": 290.84231,
+        "many": 327,
+        "miss": 0,
+        "over_two": 777,
+        "query": 684,
+        "random_site": 468.697619,
+        "sites": 2753,
+        "trees": 4832,
+        "trials": 971,
+        "unique_given_kind": 229,
+        "unique_given_site": 308,
+        "unique_score": 49,
+        "unique_tree": 70
+      }
+    },
+    "bar": {
+      "mass": 33.5,
+      "mean": {
+        "guess": 0.274909,
+        "many": 0.301421,
+        "miss": 0.0,
+        "over_two": 0.831272,
+        "query": 0.90642,
+        "random_site": 0.506233,
+        "sites": 2.506491,
+        "trees": 4.692656,
+        "unique_given_kind": 0.029851,
+        "unique_given_site": 0.117271,
+        "unique_score": 0.016584,
+        "unique_tree": 0.016584
+      },
+      "raw": {
+        "guess": 95.52096,
+        "many": 144,
+        "miss": 0,
+        "over_two": 303,
+        "query": 333,
+        "random_site": 176.433333,
+        "sites": 988,
+        "trees": 1865,
+        "trials": 366,
+        "unique_given_kind": 9,
+        "unique_given_site": 39,
+        "unique_score": 5,
+        "unique_tree": 5
+      }
+    },
+    "letter": {
+      "mass": 33.0,
+      "mean": {
+        "guess": 0.275106,
+        "many": 0.118855,
+        "miss": 0.0,
+        "over_two": 0.924242,
+        "query": 0.808838,
+        "random_site": 0.478605,
+        "sites": 2.356614,
+        "trees": 4.337927,
+        "unique_given_kind": 0.069481,
+        "unique_given_site": 0.094444,
+        "unique_score": 0.042713,
+        "unique_tree": 0.042713
+      },
+      "raw": {
+        "guess": 93.874315,
+        "many": 53,
+        "miss": 0,
+        "over_two": 263,
+        "query": 245,
+        "random_site": 150.083333,
+        "sites": 763,
+        "trees": 1296,
+        "trials": 307,
+        "unique_given_kind": 49,
+        "unique_given_site": 62,
+        "unique_score": 21,
+        "unique_tree": 21
+      }
+    },
+    "sign": {
+      "mass": 45.5,
+      "mean": {
+        "guess": 0.447323,
+        "many": 0.279121,
+        "miss": 0.0,
+        "over_two": 0.593773,
+        "query": 0.469353,
+        "random_site": 0.576558,
+        "sites": 2.739595,
+        "trees": 4.361556,
+        "unique_given_kind": 0.682801,
+        "unique_given_site": 0.779819,
+        "unique_score": 0.085592,
+        "unique_tree": 0.26801
+      },
+      "raw": {
+        "guess": 101.447036,
+        "many": 130,
+        "miss": 0,
+        "over_two": 211,
+        "query": 106,
+        "random_site": 142.180952,
+        "sites": 1002,
+        "trees": 1671,
+        "trials": 298,
+        "unique_given_kind": 171,
+        "unique_given_site": 207,
+        "unique_score": 23,
+        "unique_tree": 44
+      }
+    }
+  }
+}
