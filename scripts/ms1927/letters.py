@@ -282,6 +282,24 @@ def disputed(a, b, u, v):
     return out
 
 
+def judge_folders(rows, per, apart=True):
+    """The judge folder (1, 2, …) of each question, `per` to a folder in the order given.  `rows` is, for each
+    question, the set of rows it shows.  With `apart`, two questions that show the same row never share a folder:
+    where the rows are printed as typed, the letter one question blanks stands in the other's row (the adviser's
+    note 52-letter-sites).  Without questions that share a row the folders are the same either way."""
+    if not apart:
+        return [i // per + 1 for i in range(len(rows))]
+    have = []; out = []
+    for rs in rows:
+        rs = set(rs)
+        for j, (n, seen) in enumerate(have):
+            if n < per and not seen & rs:
+                have[j] = (n + 1, seen | rs); out.append(j + 1); break
+        else:
+            have.append((1, rs)); out.append(len(have))
+    return out
+
+
 def cmd_packet(argv):
     """Questions from collated lists: letters.py packet OUT KEY.json RUN:LISTS [RUN:LISTS ...] [--min 3] [--per-judge 3]"""
     from PIL import Image
@@ -330,9 +348,18 @@ def cmd_packet(argv):
         return any(swap(typed(L[name][k]["text"]), u, lambda x: BOX)[1] == fnorm(L[name][k]["text"]).count(u) for k in toks)
     left = [q for q in Q if not askable(q[0], q[1], q[3])]; Q = [q for q in Q if askable(q[0], q[1], q[3])]
     if left: print(len(left), "pair(s) left out: the letter stands inside a word typed as one group")
-    key = []; nj = max(1, -(-len(Q) // per))
+    def shown_rows(name, u, v, toks):
+        """the rows a question shows (as the loop below finds them)"""
+        rs = set()
+        for k in toks:
+            t = L[name][k]; a, b = fnorm(t["text"]), fnorm(t["second"]["text"])
+            if swap(typed(t["text"]), u, lambda x: BOX)[1] == a.count(u) and disputed(a, b, u, v):
+                rs.add((t.get("pg") or name, t["row"]))
+        return rs
+    jof = judge_folders([shown_rows(*q) for q in Q], per, apart=not blind)     # blind judges see no typed row: their folders stay as they were built
+    key = []; nj = max(jof, default=1)
     for qi, (name, u, v, toks) in enumerate(Q, 1):
-        jf = f"{out}/j{(qi - 1) // per + 1}"; d = f"{jf}/q{qi}"; os.makedirs(f"{d}/rows", exist_ok=True); os.makedirs(f"{d}/refs", exist_ok=True)
+        jf = f"{out}/j{jof[qi - 1]}"; d = f"{jf}/q{qi}"; os.makedirs(f"{d}/rows", exist_ok=True); os.makedirs(f"{d}/refs", exist_ok=True)
         lab = dict(zip("AB", rnd.sample([u, v], 2))); marks = {}; rows_ = collections.OrderedDict()
         for k in toks:
             t = L[name][k]; a, b = fnorm(t["text"]), fnorm(t["second"]["text"]); w = disputed(a, b, u, v)

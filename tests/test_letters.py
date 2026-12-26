@@ -128,3 +128,18 @@ def test_a_blind_question_says_so_on_the_page_and_a_question_without_rows_change
         assert "the photographs of 2 rows and nothing typed about them" in sec and "with the letter blanked" not in sec
         assert "2 more rows of the page, in which one of the two letters also stands at another place, were not asked and keep the mark." in sec
         assert "Such rows are not asked; nothing changed." in sec and "0 rows" not in sec
+
+
+def test_two_questions_that_show_the_same_row_do_not_share_a_judge_folder():
+    # the adviser's note 52-letter-sites: where rows are printed as typed, the letter one question blanks
+    # stands in the other question's row
+    rows = [{("p1", 3), ("p1", 4)}, {("p1", 4)}, {("p2", 1)}, {("p1", 3)}, {("p3", 2)}]
+    assert L.judge_folders(rows, 3, apart=False) == [1, 1, 1, 2, 2]          # as the packets were built
+    got = L.judge_folders(rows, 3)
+    assert got == [1, 2, 1, 2, 1]
+    for i in range(len(rows)):
+        for j in range(i):
+            assert got[i] != got[j] or not rows[i] & rows[j]
+    assert max(got.count(k) for k in set(got)) <= 3
+    free = [{("p", n)} for n in range(7)]
+    assert L.judge_folders(free, 3) == L.judge_folders(free, 3, apart=False) == [1, 1, 1, 2, 2, 2, 3]   # nothing shared: the same folders
