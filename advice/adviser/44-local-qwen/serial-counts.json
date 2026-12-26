@@ -1,0 +1,111 @@
+{
+  "failures": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "retries": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "serial_wall_seconds": [
+    229.507,
+    235.82
+  ],
+  "parallel": {
+    "presentations": 48,
+    "different": 14,
+    "unsure": 11,
+    "direct": 3,
+    "equal_cache_lengths": 47,
+    "different_at_equal_length": 14,
+    "locations": 24,
+    "replacements": [
+      3,
+      2
+    ],
+    "different_edits": 1,
+    "calls": [
+      {
+        "picks": {
+          "unsure": 16,
+          "draft": 24,
+          "rival": 8
+        },
+        "cache_tokens": {
+          "70": 48
+        },
+        "prompt": 59432,
+        "generated": 12579,
+        "sum_request_seconds": 423.242
+      },
+      {
+        "picks": {
+          "unsure": 19,
+          "draft": 22,
+          "rival": 7
+        },
+        "cache_tokens": {
+          "0": 1,
+          "70": 47
+        },
+        "prompt": 59432,
+        "generated": 12658,
+        "sum_request_seconds": 360.971
+      }
+    ]
+  },
+  "serial": {
+    "presentations": 48,
+    "different": 0,
+    "unsure": 0,
+    "direct": 0,
+    "equal_cache_lengths": 39,
+    "different_at_equal_length": 0,
+    "locations": 24,
+    "replacements": [
+      2,
+      2
+    ],
+    "different_edits": 0,
+    "calls": [
+      {
+        "picks": {
+          "draft": 23,
+          "unsure": 18,
+          "rival": 7
+        },
+        "cache_tokens": {
+          "0": 2,
+          "70": 46
+        },
+        "prompt": 59432,
+        "generated": 12260,
+        "sum_request_seconds": 229.166
+      },
+      {
+        "picks": {
+          "unsure": 18,
+          "draft": 23,
+          "rival": 7
+        },
+        "cache_tokens": {
+          "70": 41,
+          "1189": 1,
+          "1221": 2,
+          "1233": 1,
+          "1274": 1,
+          "1304": 1,
+          "1307": 1
+        },
+        "prompt": 59432,
+        "generated": 12260,
+        "sum_request_seconds": 235.493
+      }
+    ]
+  },
+  "qualified": true
+}

@@ -70,3 +70,44 @@ Report the sum of individual request times for each panel and the
 wall duration of each complete serial pass. Count prompt tokens as
 reported by the server, including reused prefixes. A changed answer
 at the same prefix length is a descriptive check only.
+
+## Result on 26 December
+
+**Every serial choice repeated.** The same selected requests gave
+14 changes in the two earlier concurrent passes. This meets the
+criterion for a larger timed comparison. Keep the two-slot server
+and existing default while that experiment is pending.
+
+[Counts](serial-counts.json) · [Reader](serial_read.py) · [Scorer](serial_eval.py)
+
+| Across passes | Two outstanding | One outstanding |
+|---|---:|---:|
+| Changed choices out of 48 | 14 | 0 |
+| Changes involving unsure | 11 | 0 |
+| Direct changes | 3 | 0 |
+| Equal reused prefix length | 47 | 39 |
+| Changed at equal length | 14 | 0 |
+| Both orders favoured replacement, first / second | 3 / 2 | 2 / 2 |
+| Changed replacement decisions out of 24 | 1 | 0 |
+
+All 48 bodies, image digests and addresses matched across the four
+presentations of each request. The live reader used separate caches
+and a single uninterrupted session. No retries or failed attempts.
+Both offline scores matched byte for byte. The live counts come
+from the two sealed records containing 48 answers each. The same
+log also contains eight synthetic entries from startup tests.
+
+| Serve mode | Pass | Prompt | Generated | Sum of individual seconds | Wall seconds |
+|---|---:|---:|---:|---:|---:|
+| Two outstanding | 1 | 59,432 | 12,579 | 423.242 | unavailable |
+| Two outstanding | 2 | 59,432 | 12,658 | 360.971 | unavailable |
+| One outstanding | 1 | 59,432 | 12,260 | 229.166 | 229.507 |
+| One outstanding | 2 | 59,432 | 12,260 | 235.493 | 235.820 |
+
+The two serial passes each gave 23 draft, seven rival and 18
+unsure answers. Different reused prefix lengths did not prevent
+the same choices here. Equal prefix lengths did not ensure them
+in the concurrent runs. We checked final choices. We have no
+basis for claiming identical hidden states or a particular
+numerical cause. The earlier and later sessions differed in time,
+order and other calls. No reference words entered this measurement.
