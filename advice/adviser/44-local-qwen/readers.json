@@ -317,6 +317,16 @@
     "protocol": "private source index after the full notebook gate including separate addenda",
     "inference": false
   },
+  "context-changes": {
+    "model": "frozen gpt-6.3-astra diplomatic readings and contextual revisions",
+    "protocol": "field differences from the verified original parents by notebook",
+    "inference": false
+  },
+  "notebook-primary": {
+    "model": "frozen gpt-6.3-astra first, A1c optical and Qwen4 Q5 strict",
+    "protocol": "original matched components after both volumes, six layers and offline replay",
+    "inference": false
+  },
   "fold-train-smoke": {
     "model": "A1-style optical recogniser initialized from p1_fh_r6z_s1 last",
     "protocol": "two nominal steps per epoch for two CPU epochs without 1927",
