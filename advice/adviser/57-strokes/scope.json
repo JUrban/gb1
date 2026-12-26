@@ -18,6 +18,17 @@
       "joint_roots": [
         1
       ],
+      "missing_all_letters": [
+        "AA"
+      ],
+      "missing_one_letter": [
+        [
+          "A"
+        ],
+        [
+          "A"
+        ]
+      ],
       "operands": "AA",
       "operators_alone": [
         "1000",
@@ -40,12 +51,35 @@
       ],
       "without_target_values": [
         "1100"
+      ],
+      "without_target_with_observed_root": [
+        "1100"
       ]
     },
     {
       "alone": 6,
       "joint_roots": [
         2
+      ],
+      "missing_all_letters": [
+        "ABAB",
+        "ABBA",
+        "BAAB",
+        "BABA"
+      ],
+      "missing_one_letter": [
+        [
+          "A"
+        ],
+        [
+          "B"
+        ],
+        [
+          "A"
+        ],
+        [
+          "B"
+        ]
       ],
       "operands": "ABAB",
       "operators_alone": [
@@ -93,12 +127,33 @@
         "0001",
         "1010",
         "1100"
+      ],
+      "without_target_with_observed_root": [
+        "0001"
       ]
     },
     {
       "alone": 8,
       "joint_roots": [
         2
+      ],
+      "missing_all_letters": [
+        "AABB",
+        "BBAA"
+      ],
+      "missing_one_letter": [
+        [
+          "A"
+        ],
+        [
+          "A"
+        ],
+        [
+          "B"
+        ],
+        [
+          "B"
+        ]
       ],
       "operands": "AABB",
       "operators_alone": [
@@ -149,12 +204,33 @@
         "1010",
         "1100",
         "1110"
+      ],
+      "without_target_with_observed_root": [
+        "0111"
       ]
     },
     {
       "alone": 1,
       "joint_roots": [
         1
+      ],
+      "missing_all_letters": [
+        "AAB",
+        "ABA",
+        "ABB"
+      ],
+      "missing_one_letter": [
+        [
+          "A"
+        ],
+        [
+          "A",
+          "B"
+        ],
+        [
+          "A",
+          "B"
+        ]
       ],
       "operands": "ABB",
       "operators_alone": [
@@ -181,6 +257,9 @@
       ],
       "without_target_values": [
         "1011",
+        "1101"
+      ],
+      "without_target_with_observed_root": [
         "1101"
       ]
     }

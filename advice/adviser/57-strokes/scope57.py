@@ -50,6 +50,36 @@ def solve(leaves=LEAVES, goals=GOALS, allowed=None):
             yield op, grouping
 
 
+def mask(i, stroke):
+    """Further probes after seeing the ink. Learn the connective on the other rows."""
+    word = LEAVES[i]
+    other = LEAVES[:i] + LEAVES[i + 1 :]
+    goals = GOALS[:i] + GOALS[i + 1 :]
+    ops = {op for op, _ in solve(other, goals)}
+
+    def values(candidate):
+        return {(root(t), output(t, op)) for t in trees(candidate) for op in ops}
+
+    def completions(j):
+        return [
+            c
+            for c in "AB"
+            if any(v == GOALS[i] for _, v in values(word[:j] + c + word[j + 1 :]))
+        ]
+
+    return {
+        "missing_one_letter": [completions(j) for j in range(len(word))],
+        "missing_all_letters": [
+            "".join(letters)
+            for letters in product("AB", repeat=len(word))
+            if (stroke, GOALS[i]) in values("".join(letters))
+        ],
+        "without_target_with_observed_root": sorted(
+            {v for s, v in values(word) if s == stroke}
+        ),
+    }
+
+
 def run():
     joint = list(solve())
     ops = {op for op, _ in joint}
@@ -79,6 +109,8 @@ def run():
         )
     # The observations come in only now.
     reported = (1, 2, 2, 1)
+    for i, stroke in enumerate(reported):
+        by_row[i].update(mask(i, stroke))
     root_sets = [{r} for r in reported]
     opposite = [
         set(range(1, len(w))) - {r} if len(w) > 2 else {1}

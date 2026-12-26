@@ -58,6 +58,8 @@ def key_rows(p, macros):
 
 def parts(ops, marks):
     """Word numbers from the recheck reader. Fill non-math positions with inert words."""
+    if any(o["op"] == "insert" and o["where"] != f"after {marks[-1]}" for o in ops):
+        raise ValueError("insertion separated from the final mark")
     if [int(o["where"]) for o in ops if o["op"] == "formula"] != marks or any(
         o["op"] not in ("formula", "insert")
         or not re.fullmatch(r"\$[^$]+\$", o["text"])
@@ -167,7 +169,6 @@ def score():
         projected = [
             [(m, tex) for m, tex in seq if m is not None] for seq in (ref, a, b)
         ]
-        merged = a
         if any(m is None for m, _ in a):
             fixes["has_insert"].append(addr)
             if len(ref) == 1:
@@ -187,9 +188,9 @@ def score():
         def norm(t, sheffer=k in SHEFFER):
             return notation(t, sheffer)
 
-        annotated_a = annotated(k, extra[k]) if k in SHEFFER else merged
+        annotated_a = annotated(k, extra[k]) if k in SHEFFER else a
         layers = {
-            "marked": [tuple(map(sym, dict(s).values())) for s in projected],
+            "marked": [tuple((m, sym(t)) for m, t in s) for s in projected],
             "ordered": [stream(s) for s in (ref, a, b)],
             "notation": [stream(s, norm) for s in (ref, a, b)],
             "notes": [stream(s, norm) for s in (ref, annotated_a, b)],
