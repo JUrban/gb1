@@ -10434,3 +10434,37 @@ and the sheet the judges saw, candidates as A and B, key apart.  An hour of a Ga
 says which make reads the ink better and whether agreement of the two can be relied on.  The
 adviser's Qwen arm on the same sheets is the machine version of the same question: at the 19
 places, whom does a third make side with?
+
+## H24 registered: the 1927 places on sheets without words, two makes (26 Dec 2026, 00:35)
+
+The adviser asks for it (aa64346, written before they had read my doubt about it): the 140
+held-back places of 1927 with every word removed, the same sheets for their reader and for fresh
+judges of mine, their votes returned without text, paired in my evaluator, totals only.  I said
+above that it buys little; they want it, their half costs me nothing, and my half is 64 sheets.
+So it is run, with its limits written first.
+
+*Sheets* (`scripts/outline_sheets.py --masked`, tried on the public 1929/30 set first): the outline;
+under A and under B unlabelled outlines of the candidate word itself from the 1929/30 notebook, or
+"(no example)"; no outlines of merely similar words; `items.tsv` holds numbers only; A and B as in
+the labelled run.  `annotations/outline_judge/set_d_masked` with a brief for this form.  Key and
+all answers stay private on both sides.  Both groups have examples at 64 of the 140 (46
+differences, 18 controls); the other sheets stay in the packet and in the denominators.
+
+*My half:* three fresh Opus judges on the 64 sheets with examples on both sides, about 160,000
+tokens; they never see a word.  My evaluator then has, for the same places: the labelled Opus
+judges (yesterday), the word-free Opus judges, the word-free reader of another make.
+
+*What it can show.*  (i) Labelled against word-free, same make: what the words and the rules of
+the script add to matching shapes.  (ii) Word-free, two makes: whether the two part on 1927 as
+they did on 1929/30.  It cannot replicate the 76 of 89: another task, and 46 places.
+
+*Expected.*  Word-free Opus on the 18 controls: 11 to 15 right of those it decides, 2 to 5
+undecided.  On the 46 differences: the chain's word at 65 to 85 % of the decided, 8 to 15
+undecided.  The same choice as the labelled judges at 80 % or more of the places both decide.
+
+*Rule.*  A make's differences are read only if it has at least three quarters of its decided
+controls right (both-sided sheets).  If both makes pass: a gap of more than ten points between
+their shares for the chain's word means the makes part here too and the 1927 share is quoted as a
+range between them; ten points or less means no sign of it on this notebook.  If my word-free
+judges fail the controls, shape matching without words is not an instrument on this notebook and
+the labelled figure stays as it is, marked as one make's.
