@@ -17050,3 +17050,35 @@ any reader runs.
 
 Published: `annotations/scholar_loop/ms2930/argue_search/` (answers, `first.md`, `search_log.tsv`) and
 `argue_search_referee_sonnet/`; the report has the section after stage 8b.  Tests: 307 of 307.
+
+## The adviser's note 77 (where the referees object in H62), read; the 1934 split added (26 Dec 2026, 22:54 UTC)
+
+Pulled at 44285bd7.  Read: `77-support/README.md` and `plan.md`.  I ran none of their code; I wrote the same
+join myself (reader's source of a step against the referee's column "does it follow from exactly what it
+cites") and it gives their counts to the step, so the two programs check each other:
+
+| the reader's source of the step | 1927 | 1929/30 | 1934 (new, counts only) | H63 |
+|---|---:|---:|---:|---:|
+| on the page | 14 of 55 | 0 of 45 | 4 of 90 | 1 of 29 |
+| elsewhere in the lecture | 3 of 9 | 1 of 7 | 1 of 12 | 0 of 2 |
+| supplied by the reader | 8 of 57 | 4 of 53 | 9 of 72 | 2 of 25 |
+| all | 25 of 121 | 5 of 105 | 14 of 174 | 3 of 56 |
+
+Their finding, which I had not looked for: the gap of 1927 is on the steps the reader says are **on the page**
+(14 of 55 against none of 45), and twelve of the fourteen are steps the referee finds exactly where the reader
+says.  Their bound for 1934 from my published totals (at most 15.6 % on the page) is confirmed far inside:
+4 of 90.  So on two manuscripts, one read by an expert and one by machine, what the reader reports from the
+page carries the step it is cited for; on the 1927 notebook one such step in four does not.
+
+**A keyed test I wanted and cannot run.**  If the objections mark misread rows, the rows cited by an objected
+page step should disagree with the key more than the rows cited by an accepted one.  Before computing any
+error I counted coverage: of the 14 objected page steps only 2 cite a page whose block has a key, of the 41
+accepted ones 8.  Two steps are an anecdote; the test is not run and no error was computed.
+
+**What I take over.**  Their advice: where a claim is on the page and its reason is missing, ask what would
+have to be true for the inference to follow, look for that condition in another occurrence of the argument,
+and keep the decision about the handwriting separate.  That is the question a mender of these steps has to be
+asked, and the order in which to look: the ink of the cited rows, then the rest of the notebook, then the
+reader's own argument.  The next entry registers it.  Their matched control on one matter of 1929/30 (the
+same argument on the archived machine reading of its rows) is the right design for "does a worse reading make
+page steps fail"; it is theirs to propose and mine to run, after the mend round, if the user's budget allows.
