@@ -72,7 +72,11 @@ def extract(job):
     result[f"{p}.scale"] = scale2
     for i in sorted({k for j in use for k in (j, j + 1)}):
         line = lines[i]
-        w = np.isin(seg["lab"][line.y0 : line.y1], line.cc).sum(axis=0)
+        ink = np.isin(seg["lab"][line.y0 : line.y1], line.cc)
+        w = ink.sum(axis=0)
+        # Preserve an integer first moment for the follow-up on local height.
+        result[f"{p}.{i}.y"] = np.arange(line.y0, line.y1) @ ink
+        result[f"{p}.{i}.w"] = w
         result[f"{p}.{i}"] = np.clip(10 * w - scale2, 0, 2 * scale2)
     return result
 
