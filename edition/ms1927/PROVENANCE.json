@@ -2068,7 +2068,8 @@
    "79": 1,
    "98": 1
   },
-  "known_place_where_the_new_order_reads_worse": "p. 75: the continuation of a row now stands behind a marginal group moved to the same word; left to the reader stage that asks the ink (collation_rulings.tsv)",
-  "tests": "282 of 282"
+  "tests": "282 of 282",
+  "rulings": "one (annotations/collation_rulings.tsv): on p. 75 the continuation of a row stands in front of a marginal group moved to the same word, by the adviser's check on the photograph (note 72-moves) and the collator's note",
+  "known_places_no_setting_puts_right": "p. 75: the heading of the boxed laws is not at the star; p. 101: one word of a marginal note stands at its end instead of its beginning (an earlier step had reordered the words the move names); both in the adviser's note 72-moves"
  }
 }

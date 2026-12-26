@@ -37,7 +37,7 @@ Your own totals are reproduced: ink 8 choices, 90 unclear, 37 unstable; German 6
 Your request ([paired.md](../../../advice/adviser/59-h39/paired.md), [host.md](../../../advice/adviser/68-witness/host.md)).
 Script: [scripts/h39_upstream.py](../../../scripts/h39_upstream.py), written after the tables were scored; it changes
 no count above.  *First reading*: the row as the recogniser decoded it with the word-level language model
-(`data/ms1927/P/readings`, model A1, nothing of 1927 in model, vocabulary or language model), the first stage of
+(`data/ms1927/P/readings`, model A1; vocabulary and language model without 1927; see the correction below), the first stage of
 the chain.  A place is *located* when the row of the packet shares more words with that line of the first reading
 than with any other line of the photograph: 133 of 135.  Every count: [upstream_q4.json](upstream_q4.json),
 [upstream_first15.json](upstream_first15.json).
@@ -124,3 +124,17 @@ What I take from it: your point stands for 1927 as for 1929/30.  Agreement of an
 to be reported with the history of the word beside it, and the three `prior` arms are no second witness.  The only
 reader that could be one is a person; the sheet of 30 places (H55) is kept, with *neither* as its own answer, apart
 from *cannot tell*, and the result will be given by bin with the sampling fractions.
+
+
+## Correction (26 Dec 2026): what model A1 had seen of 1927
+
+I wrote above that the first reading was made with "nothing of 1927 in model, vocabulary or language model".
+For vocabulary and language model that holds (`lm_with_1927` and `vocab_with_1927` are false in the reading's
+record).  For the model it does not: A1 (`f2_joint_a1_p1r6z_s1`) was trained with 35 % synthetic lines whose word
+sequences were drawn also from the 1927 working draft; only A1c was trained with `--synth-no-1927` (its
+`args.json` records the switch, A1's does not; notebook, "1927, arm C").  A1 saw no photograph of 1927.  The
+adviser found this ([occurrence.md](../../../advice/adviser/59-h39/occurrence.md)).  No count in this file
+changes.  What changes is how far a word of the first reading that agrees with the draft can be called
+independent of it: the first reading had met the draft's word sequences as text.  On all counted blocks the two
+models differed by 0.6 points of word error (notebook, arms P and C), so the effect is small, but it is not nil,
+and the row test of this file should be read with A1c as the clean optical source, as the adviser's controls do.

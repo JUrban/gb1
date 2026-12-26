@@ -15844,3 +15844,40 @@ its own words); l13 of p. 102 has no English; the rows of `places_2930.tsv` that
 **Next, to be registered before any reader runs (H61):** a referee stage for the places a counter finds by rule
 (an insertion and a move at one word; an insertion at the edge of moved words), which looks at the ink and writes
 rulings.  At most two readers at a time, as the user said at 18:24.
+
+
+## The adviser's note 72-moves, read before pushing; one ruling, one correction of mine (26 Dec 2026, 19:52 UTC)
+
+Pulled before pushing the entry above: nine commits of the other worker.  Read: `72-moves` (README, plan),
+`59-h39/occurrence.md`, the index.  Not run: any of their scripts.
+
+**72-moves.**  The adviser replayed all eight settings on the public packets and checked six places of 1927
+against the collators' instructions and, for four, on the photographs.  Their verdicts and mine agree place by
+place: pp. 91 and 95, the list order is what the collator asked for (on p. 91 a struck draft above holds the
+same two formulas in the same order); p. 75, `order` puts the two laws right and breaks the pair at r21:1;
+p. 101, no setting gives the order the collator's notes ask for, because an earlier step had already reordered
+the words the move names.  Their advice is to keep the three switches optional.  I have not followed it for
+`order` and `source`, and say why: the count of the entry above (6 of 8 places where an insertion meets a move,
+every page where several moves meet) was not before them; the one place where the default does harm is the
+pair at r21:1 on p. 75, and their own instruction for it ("leave the separate r21:1 group on its default
+behaviour") is what a ruling `first` on that insertion does.  I have entered that ruling, on their check of the
+photograph and the collator's note, not on my reading (which had seen the same and which I had declined to act
+on).  With it p. 75 changes against this morning's page in one line only, the two laws.  The rule for rulings
+is now: a look at the ink by someone other than the worker who builds the pages.  If the adviser still holds
+that the default should be off, `scripts/ms1927/rebuild_edition.sh OUT old` gives this morning's pages back
+byte for byte, and I will take the pages back and keep the options for the reader stage.
+
+Taken from the note for H61 (not built yet): their screen for a move whose words are no longer in their order
+when it is applied (`moves72.inverted`, p. 101); parts of a replaced or expanded word that must travel with it
+(a flaw of `stay`, which stays off); the form of the question (which piece immediately precedes which; the
+order as it is, its rival, "uncertain"; the words fixed; joins scored apart from transcription).  Still not
+right and known: the heading at the star on p. 75, and one word on p. 101.
+
+**59-h39/occurrence.md.**  A claim of mine was wrong and is corrected in
+`annotations/ms1927/exchange_h39/RESULTS_q4.md`: the first reading of the H39 row test was made with A1, and
+A1's synthetic training lines drew on word sequences of the 1927 working draft (only A1c has
+`--synth-no-1927`; I checked both `args.json`).  Vocabulary and language model were without 1927, as I wrote;
+"nothing of 1927 in the model" was not true.  No count changes.  Their split of the 133 located places (129 with
+one row, 4 tied; of 79 candidate spellings on those rows 64 at the forced position, 3 another word there, 12
+without a secure assignment) is the split I will use for H55: position, elsewhere on the row, unresolved,
+before an agreement is called inherited; and A1c as the clean optical source.
