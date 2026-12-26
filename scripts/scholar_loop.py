@@ -212,7 +212,7 @@ def cmd_gallery(a):
     import pipeline
     from edition import machine
     from earlier_pages import marks_of
-    core = lambda w: re.sub(r"[^a-zäöüß]", "", w.lower())
+    core = CORE
     index = collections.defaultdict(list); os.makedirs(a.out, exist_ok=True); n = 0
     for run, mp in zip(a.run.split(","), a.map.split(",")):
         mapping = C.page_numbers(mp); marks = marks_of(run, machine.calibration(pipeline.defaults()["calibration"]))
@@ -239,6 +239,127 @@ def cmd_gallery(a):
                     fn = f"p{num:03d}_r{row:02d}_w{k:02d}.png"; c.save(f"{a.out}/{fn}"); index[key].append(fn); n += 1
     json.dump(index, open(f"{a.out}/index.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     print(f"{a.out}: {n} cuttings of {len(index)} spellings")
+
+
+CORE = lambda w: re.sub(r"[^a-zäöüß]", "", w.lower())
+
+
+def check_sheets(d, tokens, ids, galleries, number, W=1500):
+    """d/check/rNN.png: the row, and under it for every word of the reading up to three cuttings of the same word
+    from elsewhere (never from this page).  galleries = [(folder, index, mark)]."""
+    from PIL import Image, ImageDraw, ImageFont, ImageOps
+    font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 19)
+    rows = collections.defaultdict(list)
+    for tid, i in ids.items():
+        r, j = tid[1:].split("."); rows[int(r)].append((int(j), tokens[i]["text"]))
+    os.makedirs(f"{d}/check", exist_ok=True); n = with_ = 0
+    for r, ts in sorted(rows.items()):
+        parts = sorted(f for f in os.listdir(f"{d}/rows") if re.fullmatch(rf"r{r:02d}_[ab]\.(png|jpg)", f))
+        if not parts:
+            continue
+        ims = []
+        for f in parts:
+            im = Image.open(f"{d}/rows/{f}").convert("L"); s = min(2.0, W / im.width)
+            ims.append(im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS))
+        groups = []
+        for j, t in sorted(ts):
+            key = CORE(t)
+            if "$" in t or "¤" in t or len(key) < 3:
+                continue
+            cuts = []; star = ""
+            for gdir, gix, mark in galleries:
+                for f in gix.get(key, []):
+                    m = re.match(r"p(\d+)_r", f)
+                    if (m and int(m.group(1)) == number) or len(cuts) >= 3:
+                        continue
+                    c = Image.open(f"{gdir}/{f}").convert("L")
+                    if sum(c.resize((8, 8)).getdata()) / 64 < 110:
+                        c = ImageOps.invert(c)
+                    cuts.append(c.resize((max(1, round(c.width * 84 / c.height)), 84), Image.LANCZOS)); star = star or mark
+                if cuts:
+                    break
+            n += 1; with_ += bool(cuts)
+            label = f"{j}:{key}{star}" + ("" if cuts else " –")
+            groups.append((label, cuts, max(int(font.getlength(label)) + 8, sum(c.width + 6 for c in cuts))))
+        lines = [[]]; x = 0
+        for g in groups:
+            if x + g[2] + 22 > W and lines[-1]:
+                lines.append([]); x = 0
+            lines[-1].append(g); x += g[2] + 22
+        H = sum(im.height + 6 for im in ims) + 8 + 114 * len([l for l in lines if l])
+        sheet = Image.new("L", (W, H), 255); dr = ImageDraw.Draw(sheet); y = 0
+        for im in ims:
+            sheet.paste(im, (0, y)); y += im.height + 6
+        dr.line((0, y, W, y), fill=120, width=2); y += 8
+        for l in lines:
+            x = 0
+            for label, cuts, w in l:
+                dr.text((x, y), label, fill=0, font=font); cx = x
+                for c in cuts:
+                    sheet.paste(c, (cx, y + 26)); cx += c.width + 6
+                x += w + 22
+            y += 114
+        sheet.save(f"{d}/check/r{r:02d}.png")
+    return n, with_
+
+
+def link_tree(src, dst):
+    os.makedirs(dst, exist_ok=True)
+    for f in os.listdir(src):
+        try:
+            os.link(f"{src}/{f}", f"{dst}/{f}")
+        except OSError:
+            shutil.copyfile(f"{src}/{f}", f"{dst}/{f}")
+
+
+def cmd_round2(a):
+    """A second reader's folders for units of OUT1: the pages as issued (not the first reader's working files), the
+    first reader's results under first/ (not for --variant proof), cuttings from the manuscript itself, check sheets."""
+    index1 = {u["reader"]: u for u in json.load(open(f"{a.out1}/readers/index.json"))}
+    ixf = f"{a.out}/readers/index.json"; index = json.load(open(ixf)) if os.path.exists(ixf) else []
+    for sub in ("base", "ids"):
+        os.makedirs(f"{a.out}/{sub}", exist_ok=True)
+    brief = dict(proof="scholar_loop_proof.md", repeat="scholar_loop.md").get(a.variant, "scholar_loop_round2.md")
+    for reader in a.units.split(","):
+        u = index1[reader]; src = f"{a.out1}/readers/{reader}"; rd = f"{a.out}/readers/{reader}"
+        assert not os.path.exists(rd), f"{rd} is there already"; os.makedirs(rd)
+        gal = a.gallery or f"{src}/gallery"; gals = [(f"{rd}/gallery", json.load(open(f"{gal}/index.json", encoding="utf-8")), "")]
+        link_tree(gal, f"{rd}/gallery")
+        if a.gallery2:
+            link_tree(a.gallery2, f"{rd}/gallery2"); gals.append((f"{rd}/gallery2", json.load(open(f"{a.gallery2}/index.json", encoding="utf-8")), "*"))
+        for f in ("title.md", "NOTE.md", "sigla.png") + (() if a.variant == "proof" else ("whole.md",)):
+            if os.path.exists(f"{src}/{f}"):
+                shutil.copyfile(f"{src}/{f}", f"{rd}/{f}")
+        shutil.copytree(f"{src}/notation", f"{rd}/notation", copy_function=shutil.copyfile)
+        shutil.copyfile(f"{HERE}/config/{brief}", f"{rd}/TASK.md")
+        os.makedirs(f"{rd}/tools"); shutil.copyfile(f"{HERE}/config/scholar_tools/compare.py", f"{rd}/tools/compare.py")
+        if a.variant in ("referee", "continue"):
+            os.makedirs(f"{rd}/first")
+            for f in ("outline.md", "unit.md"):
+                if os.path.exists(f"{src}/{f}"):
+                    shutil.copyfile(f"{src}/{f}", f"{rd}/first/{f}")
+        n = w = 0
+        for pg in u["pages"]:
+            pid, name = pg["pid"], pg["name"]; d = f"{rd}/{pid}"; os.makedirs(f"{d}/rows")
+            for f in sorted(os.listdir(f"{src}/{pid}")):
+                if f in ("text.md", "overview.jpg") or re.fullmatch(r"sheet_\d+-\d+\.png", f):
+                    shutil.copyfile(f"{src}/{pid}/{f}", f"{d}/{f}")
+            for f in sorted(os.listdir(f"{src}/{pid}/rows")):
+                if re.fullmatch(r"r\d+_[ab]\.(png|jpg)", f):
+                    shutil.copyfile(f"{src}/{pid}/rows/{f}", f"{d}/rows/{f}")
+            if a.variant in ("referee", "continue"):
+                os.makedirs(f"{rd}/first/{pid}")
+                for f in ("argument.md", "changes.tsv", "loop.tsv"):
+                    if os.path.exists(f"{src}/{pid}/{f}"):
+                        shutil.copyfile(f"{src}/{pid}/{f}", f"{rd}/first/{pid}/{f}")
+            for sub in ("base", "ids"):
+                shutil.copyfile(f"{a.out1}/{sub}/{name}.json", f"{a.out}/{sub}/{name}.json")
+            if a.variant != "repeat":
+                x, y = check_sheets(d, json.load(open(f"{a.out}/base/{name}.json", encoding="utf-8")), json.load(open(f"{a.out}/ids/{name}.json")), gals, pg["number"])
+                n += x; w += y
+        index.append(dict(u, variant=a.variant, first=a.out1))
+        print(f"{reader} ({a.variant}): {len(u['pages'])} pages, words on the check sheets {n}, with cuttings {w}")
+    json.dump(index, open(ixf, "w"), indent=1, ensure_ascii=False)
 
 
 # ---------------------------------------------------------------- what comes back
@@ -470,6 +591,8 @@ def main():
     p = sub.add_parser("folds"); p.add_argument("out"); p.add_argument("--units", required=True); p.add_argument("--prefix", default="k"); p.add_argument("--first", type=int, default=1); p.set_defaults(f=cmd_folds)
     p = sub.add_parser("gallery"); p.add_argument("out"); p.add_argument("--run", required=True); p.add_argument("--map", required=True); p.add_argument("--per", type=int, default=5)
     p.add_argument("--only"); p.set_defaults(f=cmd_gallery)
+    p = sub.add_parser("round2"); p.add_argument("out1"); p.add_argument("out"); p.add_argument("--units", required=True)
+    p.add_argument("--variant", required=True, choices=("referee", "continue", "proof", "repeat")); p.add_argument("--gallery"); p.add_argument("--gallery2"); p.set_defaults(f=cmd_round2)
     p = sub.add_parser("collect"); p.add_argument("out"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_collect)
     p = sub.add_parser("score1927"); p.add_argument("out"); p.add_argument("--blocks", default=""); p.add_argument("--plan")
     p.add_argument("--run", default=os.path.join(HERE, "data/ms1927/LAY")); p.add_argument("--map", default=os.path.join(HERE, "annotations/ms1927/mapping.json")); p.add_argument("--min", type=int, default=60); p.add_argument("--each", action="store_true")
