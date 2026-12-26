@@ -1,0 +1,1173 @@
+{
+  "archived_rows": 540,
+  "archived_spellings_differ": [
+    [
+      44,
+      29
+    ],
+    [
+      104,
+      8
+    ],
+    [
+      125,
+      11
+    ]
+  ],
+  "detail_columns": [
+    "approx",
+    "first_count",
+    "second_count",
+    "overlap",
+    "physical",
+    "merge",
+    "no_gaps",
+    "no_guard",
+    "align2_same_ids"
+  ],
+  "moved_or_displaced": {
+    "1.06": [
+      1,
+      9,
+      4,
+      0,
+      12,
+      12,
+      12,
+      12,
+      null
+    ],
+    "1.13": [
+      1,
+      11,
+      2,
+      0,
+      6,
+      6,
+      6,
+      6,
+      null
+    ],
+    "100.13": [
+      1,
+      11,
+      1,
+      1,
+      10,
+      10,
+      10,
+      1,
+      true
+    ],
+    "104.21": [
+      0,
+      1,
+      11,
+      1,
+      1,
+      1,
+      1,
+      1,
+      true
+    ],
+    "107.01": [
+      1,
+      2,
+      7,
+      1,
+      8,
+      8,
+      8,
+      1,
+      null
+    ],
+    "108.07": [
+      1,
+      2,
+      8,
+      1,
+      2,
+      2,
+      2,
+      1,
+      null
+    ],
+    "11.12": [
+      0,
+      2,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      null
+    ],
+    "11.19": [
+      1,
+      1,
+      12,
+      1,
+      7,
+      0,
+      0,
+      0,
+      null
+    ],
+    "117.03": [
+      0,
+      2,
+      3,
+      0,
+      4,
+      4,
+      4,
+      4,
+      null
+    ],
+    "118.12": [
+      1,
+      3,
+      12,
+      1,
+      21,
+      21,
+      21,
+      3,
+      true
+    ],
+    "119.04": [
+      1,
+      3,
+      8,
+      1,
+      3,
+      3,
+      3,
+      17,
+      null
+    ],
+    "119.17": [
+      1,
+      10,
+      1,
+      1,
+      1,
+      9,
+      9,
+      9,
+      null
+    ],
+    "12.17": [
+      0,
+      1,
+      12,
+      1,
+      8,
+      8,
+      8,
+      2,
+      null
+    ],
+    "123.07": [
+      1,
+      1,
+      12,
+      0,
+      7,
+      7,
+      7,
+      7,
+      null
+    ],
+    "124.22": [
+      1,
+      1,
+      4,
+      1,
+      0,
+      4,
+      4,
+      4,
+      null
+    ],
+    "125.02": [
+      0,
+      1,
+      2,
+      1,
+      2,
+      0,
+      0,
+      0,
+      null
+    ],
+    "17.15": [
+      0,
+      4,
+      2,
+      1,
+      2,
+      2,
+      2,
+      1,
+      null
+    ],
+    "17.17": [
+      0,
+      9,
+      5,
+      0,
+      20,
+      20,
+      20,
+      20,
+      null
+    ],
+    "24.05": [
+      0,
+      1,
+      7,
+      1,
+      7,
+      0,
+      0,
+      0,
+      null
+    ],
+    "24.13": [
+      0,
+      7,
+      5,
+      1,
+      35,
+      0,
+      0,
+      0,
+      null
+    ],
+    "24.18": [
+      0,
+      6,
+      2,
+      1,
+      0,
+      12,
+      12,
+      12,
+      null
+    ],
+    "24.25": [
+      0,
+      6,
+      8,
+      1,
+      12,
+      12,
+      12,
+      25,
+      null
+    ],
+    "26.03": [
+      0,
+      3,
+      1,
+      1,
+      3,
+      1,
+      0,
+      1,
+      true
+    ],
+    "32.19": [
+      0,
+      1,
+      3,
+      1,
+      3,
+      0,
+      0,
+      0,
+      null
+    ],
+    "4.13": [
+      0,
+      5,
+      10,
+      0,
+      50,
+      50,
+      50,
+      50,
+      null
+    ],
+    "40.09": [
+      1,
+      3,
+      4,
+      1,
+      12,
+      12,
+      12,
+      0,
+      null
+    ],
+    "40.12": [
+      1,
+      5,
+      3,
+      1,
+      15,
+      15,
+      15,
+      2,
+      null
+    ],
+    "42.02": [
+      1,
+      7,
+      2,
+      1,
+      11,
+      0,
+      1,
+      0,
+      null
+    ],
+    "43.01": [
+      0,
+      3,
+      7,
+      1,
+      7,
+      7,
+      7,
+      0,
+      null
+    ],
+    "48.19": [
+      1,
+      6,
+      1,
+      1,
+      0,
+      6,
+      6,
+      6,
+      null
+    ],
+    "5.01": [
+      1,
+      6,
+      4,
+      1,
+      3,
+      3,
+      3,
+      1,
+      null
+    ],
+    "5.07": [
+      1,
+      1,
+      9,
+      1,
+      1,
+      1,
+      1,
+      2,
+      null
+    ],
+    "5.11": [
+      1,
+      1,
+      10,
+      1,
+      7,
+      7,
+      7,
+      7,
+      null
+    ],
+    "5.12": [
+      1,
+      10,
+      3,
+      0,
+      9,
+      9,
+      9,
+      9,
+      null
+    ],
+    "51.15": [
+      0,
+      7,
+      1,
+      1,
+      4,
+      4,
+      4,
+      1,
+      null
+    ],
+    "51.24": [
+      0,
+      1,
+      5,
+      1,
+      5,
+      0,
+      0,
+      0,
+      null
+    ],
+    "53.09": [
+      0,
+      1,
+      3,
+      1,
+      0,
+      3,
+      3,
+      3,
+      true
+    ],
+    "53.18": [
+      0,
+      3,
+      2,
+      0,
+      6,
+      6,
+      6,
+      6,
+      true
+    ],
+    "53.25": [
+      1,
+      10,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      true
+    ],
+    "56.04": [
+      1,
+      3,
+      1,
+      1,
+      2,
+      2,
+      2,
+      2,
+      null
+    ],
+    "57.09": [
+      0,
+      3,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      null
+    ],
+    "59.04": [
+      1,
+      4,
+      2,
+      1,
+      2,
+      2,
+      2,
+      3,
+      null
+    ],
+    "6.10": [
+      0,
+      5,
+      5,
+      1,
+      9,
+      9,
+      9,
+      14,
+      null
+    ],
+    "6.11": [
+      0,
+      5,
+      5,
+      0,
+      10,
+      10,
+      10,
+      10,
+      null
+    ],
+    "60.11": [
+      0,
+      1,
+      3,
+      1,
+      3,
+      2,
+      3,
+      2,
+      null
+    ],
+    "60.13": [
+      0,
+      7,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      null
+    ],
+    "60.15": [
+      0,
+      2,
+      2,
+      1,
+      0,
+      2,
+      4,
+      2,
+      null
+    ],
+    "62.13": [
+      0,
+      12,
+      1,
+      1,
+      11,
+      11,
+      11,
+      1,
+      null
+    ],
+    "63.01": [
+      1,
+      5,
+      1,
+      1,
+      2,
+      0,
+      0,
+      0,
+      null
+    ],
+    "63.10": [
+      0,
+      12,
+      1,
+      1,
+      3,
+      3,
+      3,
+      0,
+      null
+    ],
+    "63.17": [
+      1,
+      4,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      null
+    ],
+    "65.19": [
+      1,
+      12,
+      10,
+      1,
+      9,
+      9,
+      9,
+      68,
+      null
+    ],
+    "68.02": [
+      1,
+      8,
+      11,
+      0,
+      24,
+      24,
+      24,
+      24,
+      null
+    ],
+    "68.03": [
+      1,
+      11,
+      1,
+      1,
+      7,
+      7,
+      7,
+      1,
+      null
+    ],
+    "69.18": [
+      0,
+      8,
+      5,
+      1,
+      0,
+      1,
+      0,
+      1,
+      null
+    ],
+    "7.16": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      0,
+      null
+    ],
+    "72.03": [
+      0,
+      3,
+      3,
+      1,
+      9,
+      9,
+      9,
+      2,
+      null
+    ],
+    "72.04": [
+      0,
+      3,
+      2,
+      1,
+      0,
+      6,
+      6,
+      6,
+      null
+    ],
+    "72.10": [
+      1,
+      1,
+      8,
+      0,
+      3,
+      3,
+      3,
+      3,
+      null
+    ],
+    "75.02": [
+      0,
+      2,
+      7,
+      1,
+      6,
+      2,
+      2,
+      2,
+      null
+    ],
+    "8.03": [
+      1,
+      5,
+      10,
+      0,
+      20,
+      20,
+      20,
+      20,
+      null
+    ],
+    "8.04": [
+      0,
+      10,
+      6,
+      0,
+      24,
+      24,
+      24,
+      24,
+      null
+    ],
+    "8.05": [
+      0,
+      6,
+      4,
+      0,
+      8,
+      8,
+      8,
+      8,
+      null
+    ],
+    "8.08": [
+      0,
+      10,
+      1,
+      1,
+      8,
+      8,
+      8,
+      1,
+      null
+    ],
+    "8.13": [
+      0,
+      10,
+      4,
+      1,
+      20,
+      20,
+      20,
+      32,
+      null
+    ],
+    "8.21": [
+      0,
+      3,
+      4,
+      1,
+      12,
+      0,
+      0,
+      0,
+      null
+    ],
+    "82.14": [
+      0,
+      12,
+      2,
+      1,
+      14,
+      14,
+      14,
+      3,
+      null
+    ],
+    "83.04": [
+      1,
+      15,
+      1,
+      1,
+      13,
+      13,
+      13,
+      1,
+      null
+    ],
+    "87.18": [
+      0,
+      3,
+      2,
+      1,
+      0,
+      6,
+      6,
+      6,
+      null
+    ],
+    "88.15": [
+      1,
+      9,
+      2,
+      0,
+      8,
+      8,
+      8,
+      8,
+      null
+    ],
+    "90.19": [
+      1,
+      10,
+      6,
+      0,
+      30,
+      30,
+      30,
+      30,
+      null
+    ],
+    "90.20": [
+      1,
+      6,
+      2,
+      1,
+      6,
+      6,
+      6,
+      10,
+      null
+    ],
+    "97.14": [
+      1,
+      1,
+      10,
+      1,
+      9,
+      9,
+      9,
+      1,
+      null
+    ]
+  },
+  "order": {
+    "known": {
+      "best_gate": 5,
+      "best_overlap_gate": 0,
+      "boundaries": 24,
+      "comparisons": 712,
+      "damaged_ordinary": 0,
+      "displaced": 4,
+      "exclusive": 6,
+      "exclusive_displaced": 3,
+      "fixed": 2,
+      "improved": 3,
+      "introduced": 0,
+      "merge": 5,
+      "moved": 3,
+      "no_gaps": 5,
+      "no_guard": 10,
+      "overlap": 9,
+      "overlap_displaced": 4,
+      "physical": 23,
+      "recovered": 18,
+      "worsened": 0
+    },
+    "other": {
+      "best_gate": 485,
+      "best_overlap_gate": 242,
+      "boundaries": 718,
+      "comparisons": 28519,
+      "damaged_ordinary": 8,
+      "displaced": 61,
+      "exclusive": 61,
+      "exclusive_displaced": 14,
+      "fixed": 8,
+      "improved": 11,
+      "introduced": 53,
+      "merge": 533,
+      "moved": 21,
+      "no_gaps": 535,
+      "no_guard": 1599,
+      "overlap": 137,
+      "overlap_displaced": 44,
+      "physical": 561,
+      "recovered": 81,
+      "worsened": 9
+    },
+    "other_approx": {
+      "best_gate": 252,
+      "best_overlap_gate": 119,
+      "boundaries": 272,
+      "comparisons": 11791,
+      "damaged_ordinary": 2,
+      "displaced": 31,
+      "exclusive": 14,
+      "exclusive_displaced": 5,
+      "fixed": 2,
+      "improved": 3,
+      "introduced": 20,
+      "merge": 270,
+      "moved": 6,
+      "no_gaps": 270,
+      "no_guard": 1083,
+      "overlap": 63,
+      "overlap_displaced": 22,
+      "physical": 262,
+      "recovered": 12,
+      "worsened": 3
+    },
+    "other_clean": {
+      "best_gate": 233,
+      "best_overlap_gate": 123,
+      "boundaries": 446,
+      "comparisons": 16728,
+      "damaged_ordinary": 6,
+      "displaced": 30,
+      "exclusive": 47,
+      "exclusive_displaced": 9,
+      "fixed": 6,
+      "improved": 8,
+      "introduced": 33,
+      "merge": 263,
+      "moved": 15,
+      "no_gaps": 265,
+      "no_guard": 516,
+      "overlap": 74,
+      "overlap_displaced": 22,
+      "physical": 299,
+      "recovered": 69,
+      "worsened": 6
+    },
+    "other_f012": {
+      "best_gate": 308,
+      "best_overlap_gate": 195,
+      "boundaries": 390,
+      "comparisons": 17047,
+      "damaged_ordinary": 5,
+      "displaced": 35,
+      "exclusive": 33,
+      "exclusive_displaced": 8,
+      "fixed": 4,
+      "improved": 6,
+      "introduced": 33,
+      "merge": 338,
+      "moved": 12,
+      "no_gaps": 341,
+      "no_guard": 903,
+      "overlap": 70,
+      "overlap_displaced": 23,
+      "physical": 369,
+      "recovered": 64,
+      "worsened": 5
+    },
+    "other_f34": {
+      "best_gate": 177,
+      "best_overlap_gate": 47,
+      "boundaries": 328,
+      "comparisons": 11472,
+      "damaged_ordinary": 3,
+      "displaced": 26,
+      "exclusive": 28,
+      "exclusive_displaced": 6,
+      "fixed": 4,
+      "improved": 5,
+      "introduced": 20,
+      "merge": 195,
+      "moved": 9,
+      "no_gaps": 194,
+      "no_guard": 696,
+      "overlap": 67,
+      "overlap_displaced": 21,
+      "physical": 192,
+      "recovered": 17,
+      "worsened": 4
+    }
+  },
+  "pages": 113,
+  "pages_with_overlap": 111,
+  "primary_pages": {
+    "better": 7,
+    "omit_one_net": [
+      -2,
+      36
+    ],
+    "pages": 93,
+    "worse": 8
+  },
+  "replay": {
+    "known": {
+      "boundaries": 19,
+      "final_after": 23,
+      "final_before": 25,
+      "final_better": 1,
+      "final_moves": 2,
+      "final_worse": 0,
+      "first_after": 69,
+      "first_before": 69,
+      "first_better": 0,
+      "first_moves": 1,
+      "first_worse": 0,
+      "text_after": 35,
+      "text_before": 35,
+      "text_better": 0,
+      "text_moves": 1,
+      "text_worse": 0,
+      "words": 223
+    },
+    "other": {
+      "boundaries": 247,
+      "final_after": 407,
+      "final_before": 411,
+      "final_better": 5,
+      "final_moves": 10,
+      "final_worse": 3,
+      "first_after": 817,
+      "first_before": 816,
+      "first_better": 3,
+      "first_moves": 9,
+      "first_worse": 3,
+      "text_after": 497,
+      "text_before": 499,
+      "text_better": 4,
+      "text_moves": 9,
+      "text_worse": 3,
+      "words": 3084
+    }
+  },
+  "replay_changes": {
+    "125.02": {
+      "final": [
+        2,
+        0
+      ],
+      "first": [
+        2,
+        1
+      ],
+      "text": [
+        2,
+        1
+      ]
+    },
+    "24.05": {
+      "final": [
+        3,
+        1
+      ]
+    },
+    "24.13": {
+      "final": [
+        10,
+        3
+      ],
+      "first": [
+        10,
+        4
+      ],
+      "text": [
+        10,
+        3
+      ]
+    },
+    "24.18": {
+      "final": [
+        0,
+        4
+      ],
+      "first": [
+        0,
+        4
+      ],
+      "text": [
+        0,
+        4
+      ]
+    },
+    "26.03": {
+      "final": [
+        2,
+        2
+      ],
+      "first": [
+        2,
+        2
+      ],
+      "text": [
+        2,
+        2
+      ]
+    },
+    "51.24": {
+      "final": [
+        3,
+        1
+      ]
+    },
+    "57.09": {
+      "final": [
+        2,
+        2
+      ],
+      "first": [
+        2,
+        2
+      ],
+      "text": [
+        2,
+        2
+      ]
+    },
+    "60.11": {
+      "final": [
+        3,
+        3
+      ],
+      "first": [
+        3,
+        3
+      ],
+      "text": [
+        3,
+        3
+      ]
+    },
+    "60.15": {
+      "final": [
+        0,
+        2
+      ],
+      "first": [
+        3,
+        4
+      ],
+      "text": [
+        3,
+        4
+      ]
+    },
+    "75.02": {
+      "final": [
+        4,
+        3
+      ],
+      "first": [
+        5,
+        4
+      ],
+      "text": [
+        4,
+        3
+      ]
+    },
+    "8.21": {
+      "final": [
+        2,
+        0
+      ],
+      "first": [
+        4,
+        4
+      ],
+      "text": [
+        2,
+        0
+      ]
+    },
+    "87.18": {
+      "final": [
+        0,
+        4
+      ],
+      "first": [
+        0,
+        4
+      ],
+      "text": [
+        0,
+        4
+      ]
+    }
+  },
+  "warning_pages": 3
+}
