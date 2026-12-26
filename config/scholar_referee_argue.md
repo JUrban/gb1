@@ -80,7 +80,7 @@ invents a gap.  If you call a step wrong, show why (a counterexample to the step
 * `report.md`, at most 700 words: the statement and whether it is the page's; the steps you checked and what
   you found at each doubtful one; what the programs really test; what your own program tested.
 * `checks/run_all.py`: your own checks, one line each, `J01 PASS …` or `J01 FAIL …`; under a minute.
-* `referee.tsv`, tab-separated, no header, exactly one line with seven columns:
+* `referee.tsv`, tab-separated, no header, exactly one line with eight columns:
 
       verdict (stands; stands, with a gap; does not stand)<TAB>certainty 0 to 100<TAB>the first step that does not follow or the gap, by its label (`-` if none)<TAB>is the statement proved the statement of the page (yes; in part; no)<TAB>checks of the first reader that test less than claimed (number)<TAB>your own checks (number)<TAB>one sentence<TAB>is the reader's verdict the right word (yes; no: which word is)
 

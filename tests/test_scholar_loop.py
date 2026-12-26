@@ -294,3 +294,22 @@ def test_a_claim_no_program_decides_is_its_own_kind_and_its_table_of_steps_is_co
         assert c["argue: steps that use what the page does not name"] == 1 and c["argue: steps said to be on the page that name no row"] == 1
         assert c["argue: steps checked: by program"] == 2 and c["argue: steps checked: by hand"] == 1 and c["argue: steps checked: not checked"] == 1
         assert c["amendment applied"] == 1                                                    # a proof with a supplement may amend a line (after the referees, in the run)
+
+
+def test_referee_scorer_counts_the_columns_of_an_argued_matter():
+    import argparse, json
+    with tempfile.TemporaryDirectory() as d:
+        os.makedirs(os.path.join(d, "readers", "g01"))
+        json.dump([dict(reader="g01", of="g01", verdict="posed as a question", planted=False, brief="scholar_referee_argue.md"),
+                   dict(reader="g02", of="g02", verdict="gap", planted=False, brief="scholar_referee_argue.md")], open(os.path.join(d, "readers", "index.json"), "w"))
+        g = os.path.join(d, "readers", "g01")
+        open(os.path.join(g, "referee.tsv"), "w").write("stands, with a gap\t82\tS3\tyes\t1\t2\ta side remark needs a premise\tyes\n")
+        open(os.path.join(g, "steps.tsv"), "w").write("S1\tyes\trow 3\tyes\tyes\nS2\tyes\tS1\tyes\tin part: the page has half\nS3\tnot decided\tS2\tno: a premise\t-\nS4\tyes\tS3\tyes\tno: it is on another page\n")
+        open(os.path.join(g, "done.txt"), "w").write("x\n")
+        SL.cmd_refscore(argparse.Namespace(dest=d, rerun=False, show=False))
+        c = json.load(open(os.path.join(d, "refscore.json")))
+        k = c["counts"]; h = "as handed in: "
+        assert k[h + "referees"] == 2 and k[h + "not handed in"] == 1 and k[h + "stands, with a gap"] == 1
+        assert k[h + "the reader's verdict is the right word: yes"] == 1 and k[h + "steps said not to follow from what they cite"] == 1
+        assert (k[h + "steps where the reader says: yes"], k[h + "steps where the reader says: in part"], k[h + "steps where the reader says: no"], k[h + "steps where the reader says: not applicable (supplied)"]) == (1, 1, 1, 1)
+        assert h + "steps on which the result is said to rest" not in k and c["each"][0]["right_word"] == "yes"

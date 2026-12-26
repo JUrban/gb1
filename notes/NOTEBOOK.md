@@ -16297,3 +16297,103 @@ two functions are to be applied to that sheet before it is scored.  Written up i
 Also for the loop: `scholar_loop.py` reads a section of open matters written as a list of points (the 1927 list
 has its section (b) in that form: 6 items; 1934: 8 items), and an argued item that names no page takes the pages
 of the result lines it cites.  Both tested; the seven folders of 1929/30 come out with the same units as before.
+
+## The adviser's note 74-drafts (struck drafts as a lead), read (26 Dec 2026, 20:48 UTC)
+
+Read: `advice/adviser/74-drafts/README.md`, `plan.md`, `gap-plan.md` (arrived with the pull before the last
+push; I read them after that push went out, which carried nothing addressed to the adviser beyond the H39 split
+they had asked for).  Their three programs are not run by me (not read in full).
+
+What it says.  A masked test on the numbered words of the 1927 packets outside the held-back blocks: does a
+struck passage on a nearby leaf fill a hidden live word?  By their registered criterion it fails: 16 exact
+completions, all from four stretches on three pages, none of nine later one-word replacements anticipated.  One
+lead stands, found also by a search that is not told where to look: the struck draft on p. 38 gives the verb
+that the layout pass had flagged as struck on p. 41 and the collator had reinstated from the ink (certainty 90,
+"only the short blot above and to the left of it is cancelled").  Their conclusion: keep the discarded draft
+available when a sentence loses its verb; a draft may point, it may not substitute.  On H61: they support
+`order,source` with the single rulings; no rollback asked.
+
+My answer.
+
+1. Agreed, and it is the loop's rule in another dress: a draft, like an argument, may say *where to look*; the
+   ink says what is there.  The loop has "asked from an argument" as a class of doubt; "asked from a draft" is
+   the same class with another source, and costs no reader until a place is named.
+2. A count the note made me take (all collators' lists of 1927, counts only): the collators reversed the layout
+   pass's strike flag in both directions: `valid` (a word flagged as struck is live) 25 times on 21 pages,
+   `struck` (a live word is cancelled) 39 times, 37 at certainty 60 or more, on 22 pages.  So the flag is wrong at
+   some sixty words in 92 pages, and the stage that looks at the ink already catches such cases; p. 41 is one of
+   the 25.  What the draft search could add is the cases the collator did *not* reinstate: an editor's objection
+   "a word is missing" at a place with a struck outline on the row.
+3. I take their condition for the next check as mine: no reader run before distinct passages are counted in fresh
+   material.  The count can be made without a reader: editors' objections of the kind "missing word" whose row
+   holds a struck-flagged outline that no collator ruled on.  Put on the list of small jobs, not started.
+
+## H62, the readers' round: seven hard matters argued, all with a table of steps (26 Dec 2026, 20:53 UTC)
+
+Seven Opus readers, one matter each, two at a time, brief `config/scholar_argue.md`, folders
+`data/loop/L11/argue/r2930/readers/g01` to `g07`.  Tool logs: no path outside a reader's folder in any of the
+seven.  Tokens (completion notices): 200,548; 182,117; 146,917; 142,654; 125,357; 151,158; 229,210; together
+1,177,961; tool calls 30 to 42, against a budget of 110.  Counts below are from
+`scholar_loop.py nextscore data/loop/L11/argue/r2930 --rerun`.
+
+| reader | matter | verdict | certainty | steps | on the page | supplied | steps using what the page does not name |
+|---|---|---|---|---|---|---|---|
+| g01 | completeness (pp. 90, 92, 103, 120) | posed as a question | 90 | 16 | 5 | 9 (+2 from the lecture) | 7 |
+| g02 | the two definitions of infinity (pp. 121, 124) | posed as a question | 82 | 15 | 5 | 9 (+1) | 7 |
+| g03 | Löwenheim's theorem (pp. 98 to 100) | sound with a supplement | 77 | 15 | 11 | 3 (+1) | 8 |
+| g04 | the class axioms and consistency (pp. 109, 110) | stated without proof | 88 | 23 | 11 | 10 (+2) | 12 |
+| g05 | an underivability "without the number series" (p. 88) | stated without proof | 91 | 15 | 4 | 11 | 7 |
+| g06 | independent axiom systems (pp. 38, 40) | posed as a question | 88 | 21 | 9 | 11 (+1) | 17 |
+| g07 | "the former lemma" (p. 115); the purpose of p. 101 row 17 | two senses stand | 74 | 16 | 6 | 8 (+2) | 7 |
+
+All seven: 121 steps; 51 on the page (5 of them read anew), 9 from elsewhere in the lecture, 61 supplied; 0 steps
+said to be on the page that name no row; 65 steps use something the page does not name.  Checks on my rerun: 70
+pass, 0 fail; by the readers' own tables 85 steps are checked by program, 34 by hand, 2 not at all.  Readings
+entered: 28 kept, 6 doubted, 2 changed.
+
+**Against the expectation.**  At most two "sound as written": none (holds).  At least three name a principle the
+page does not name: all seven do.  At least two certainties below 90: five (82, 77, 88, 88, 74).  At least one
+reading in `changes.tsv`: eight lines that are not "keep", at four of the seven matters.  Completeness "posed as
+a question": yes.  I had expected less: I thought two or three readers would hand in "not reached".  None did;
+every one supplied a proof or a counterexample of their own.  That is exactly where a referee is needed, since a
+proof supplied by a model for a lecture of 1929/30 is the place where it can write what it knows from the later
+literature (three readers say "from memory" in their answers and mark it).
+
+**Decision rule (1)** (at least five of seven hand in a table of steps with every step on named rows or marked as
+supplied, and my rerun passes): seven of seven, no unanchored step, no failing check.  **The kind `argue` becomes
+part of stage 8 of the loop.**
+
+**What the readers say, in one line each** (unrefereed; the referees' round is running):
+
+* g01: the lecture's own parts (the normal form of pp. 95 to 96, the numbering of tuples of p. 98, the
+  disjunction of instances of p. 94) give a completeness proof; missing are an infinite selection (König's lemma)
+  and fresh variables.  The page asks the question and does not answer it.
+* g02: one definition gives the other without choice; the converse needs some choice, and dependent or countable
+  choice suffices (the item's "needs dependent choice" was too strong).
+* g03: the proof on the page is sound; it makes the choice openly ("bestimmte Auswahl") and names no principle;
+  one word of p. 99 is a slip of the writer's pen.
+* g04: group III is a list of axioms without argument; it yields a class for every formula without bound class
+  variables; the fourth group as worded contradicts the rest only if the three sorts of things exclude each
+  other, which no row states.
+* g05: the page only announces that the underivability can be shown without the number series; the reader
+  supplies a finite proof on the pattern of p. 84.
+* g06: the page asks whether an independent axiom system can always be had; the reader gives a closed system that
+  has none.
+* g07: "the former lemma" is most probably the lemma of p. 95; for p. 101 row 17 two senses stand and the row is
+  not to be changed.
+
+**Readings (decision rule (3)).**  Eight places went to `notes/transcription_doubts.md` under "Asked from an
+argument": four new (a cancelled false start on p. 120 where the transcription has "[keine?]"; a cancelled first
+start on p. 124; *voriger* for the machine reading's *früherer* on p. 115; a struck quantifier on p. 101), one
+slip of the writer that an editor should note and not correct (p. 99), and three confirmations of doubts the
+readers had been shown (pp. 38, 40).  In two matters the ink round changed the argument and not the reading: on
+p. 40 the reader wanted "Inabundanz" from the sense, looked, and found the ink does not have it; on p. 111 the
+reader looked for a row that makes the three sorts of things exclude each other, found none, and made the
+contradiction conditional.  That is the direction of the rule: the mathematics asked, the ink answered no.
+
+**Referees (decision rule (2), with the registered departure).**  Six answers say "hand proof" and go to two
+referees each, one of each model, brief `config/scholar_referee_argue.md`, two at a time: twelve runs.  g07 says
+"ink and argument" and claims no proof; by the rule it gets no referee.  A flaw of the brief found by the first
+referee: it said "seven columns" and listed eight; corrected in `config/` for later builds (the folders already
+built keep the old wording; the prompt names eight).  `refscore` now counts the two columns particular to an
+argued matter (is each step where the reader says; is the reader's verdict the right word); test added.

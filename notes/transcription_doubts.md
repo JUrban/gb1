@@ -702,3 +702,22 @@ or the edition was changed on the strength of this table.
 | 119 | 119.19–20 (not said) | formula position | not said | initial bars appear over the first binder, right-hand bars over the formula application; a diplomatic transcription should record those physical extents | argued | Physical bar extents on photograph | `48-alphabets/README.md § Why 119 breaks the rule` |
 | 119 | rows 3, 5, 6, 7, 8, 9, 10 (not said) | layout or word order | applied order 3, 6, 10, 9, 8, 7, 5 | left-column fragments belong in order 3,5,6,7,8,9,10; right-column additions in rows 7, 8 and 10 | argued | Photograph confirms; collator notes request file order; only this order with proofs on 118 reads forward first | `51-columns/README.md § The instructions and what happened` |
 | 122 | 122.11 (zero-based) | cancellation | cancelled row | sign written twice, first low x,y before Y(x,y), then small parenthesised pair before Y(y,x); evidence of notation only | argued | Photograph | `57-strokes/README.md § What is the sign on 123.18?` |
+
+## Asked from an argument: the hard matters of 1929/30 (26 Dec 2026, notebook H62)
+
+Seven readers each worked out one matter of the lecture that no program decides (brief
+`config/scholar_argue.md`) and went back to the photographs where the argument hung on a reading.  Nothing here
+changes the transcription.  The readers had the page texts with the doubts already on record, so a line that
+repeats an earlier doubt is a confirmation by someone who knew it, not an independent reading.  Certainty is the
+reader's own.
+
+| page | row, word | what stands now | what the reader saw, and what the argument has to do with it | certainty | new? |
+|---|---|---|---|---|---|
+| 120 | 5, word 12 | transcription: "(mit [keine?] freien" | a word crossed by slanting strokes: a false start, by its stem and arch probably *Formel* as in row 4; nothing is to be read between *mit* and *freien*.  The argument: formulas of the first stage are to have free formula variables, so "keine" would make the question miss the formulas it is about | 90 | new as a cancelled word; the reader knew that earlier readers doubted "keine" |
+| 124 | 21, word 1 | not transcribed | under four or five cancelling strokes a first start of *Einführung* (as in row 20); no remark on choice is hidden there, which the argument had asked | 80 | new |
+| 115 | 17, word 7 | machine reading: *früherer* (doubtful) | *voriger*, by the cutting of *voriges* (p. 120, line 4); the sense is the same ("unser voriger Hilfssatz"), and on p. 120 the same word points back seventeen pages, so it does not mean the page before | 86 | new |
+| 99 | 21, word 11 | machine reading: *identisch* | the ink has *identisch* (the reader keeps it).  The argument needs *erfüllbar*: "otherwise the formula would be satisfiable for k things" is what contradicts the assumption; with *identisch* the sentence is false (the reader gives a formula).  A slip of the writer, to be noted by an editor and not corrected | 96 for the ink | new as a slip |
+| 101 | 14 | machine reading: the formula as typed | a struck *(z)* is visible in the prefix: the writer mended a quantifier in this row himself.  It bears on row 17, whose prefix as written makes the formula valid for every number of things | seen, not rated | new |
+| 38 | 14, word 8 | transcription: `a_{k+l}` (letter l) | the index is the figure 1 (short straight stem as in rows 2 and 20; the l of row 13 is a tall loop).  The argument: with 1 these are exactly the sentences no axiom system without superfluous premises can lack; with l they would depend on one another | 97 | on the list (line "38, 14"); confirmed |
+| 38 | 11 and 16 | transcription: "in ab wendnts", "evidenter" | *inabundantes*, *abundanter* | 88 | on the list; confirmed |
+| 40 | 12–13 | transcription: "[Vertauschung?] auf die [Evidenz?]" | *Verzicht auf die Abundanz*: no *in-* sign and no dot as on p. 38 row 11.  The sense wants "giving up the *restriction on* abundance"; the ink does not have it, so the looseness is the writer's and is not to be mended | 80, 87 | on the list; confirmed |

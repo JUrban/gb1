@@ -2468,10 +2468,12 @@ def cmd_refscore(a):
         if not os.path.exists(f"{d}/done.txt") or not os.path.exists(f"{d}/referee.tsv"):
             T[f"{g}: not handed in"] += 1; continue
         c = next(([y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f"{d}/referee.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3), [])
-        c += ["-"] * (7 - len(c)); v = c[0].lower().strip("`* ")
+        c += ["-"] * (8 - len(c)); v = c[0].lower().strip("`* ")
         v = "does not stand" if v.startswith("does not") else "stands, with a gap" if "gap" in v else "stands" if v.startswith("stands") else "another wording"
         T[f"{g}: {v}"] += 1; T[f"{g}: the statement is the page's: {c[3].lower()[:8]}"] += 1
         T[f"{g}: checks of the first reader that test less than claimed"] += int(m.group()) if (m := re.search(r"\d+", c[4])) else 0
+        if x.get("brief") == "scholar_referee_argue.md":
+            T[f"{g}: the reader's verdict is the right word: " + ("yes" if c[7].lower().startswith("yes") else "no" if c[7].lower().startswith("no") else "not said")] += 1
         ok = bad = 0
         if os.path.exists(f"{d}/steps.tsv"):            # the second brief: one line a step, column 4 says whether it follows from what it cites
             st = [l.rstrip("\n").split("\t") for l in open(f"{d}/steps.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3]
@@ -2479,7 +2481,13 @@ def cmd_refscore(a):
             T[f"{g}: steps entered as neither yes nor no"] += sum(said_neither(q[3]) for q in st)
             T[f"{g}: steps whose claim is entered as not true"] += sum(bool(re.match(r"no(?!t)", q[1].strip().lower())) for q in st)
             marked = [q for q in st if said_no(q[3])]
-            if any(len(q) >= 5 for q in st):            # the third brief: column 5 says whether the result of the item rests on the step
+            if x.get("brief") == "scholar_referee_argue.md":      # an argued matter: column 5 says whether the step is where the reader says
+                w = [q[4].strip().lower() if len(q) >= 5 else "" for q in st]
+                T[f"{g}: steps where the reader says: yes"] += sum(y.startswith("yes") for y in w)
+                T[f"{g}: steps where the reader says: in part"] += sum(y.startswith("in part") for y in w)
+                T[f"{g}: steps where the reader says: no"] += sum(bool(re.match(r"no(?!t)", y)) for y in w)
+                T[f"{g}: steps where the reader says: not applicable (supplied)"] += sum(y in ("-", "") for y in w)
+            elif any(len(q) >= 5 for q in st):          # the third brief: column 5 says whether the result of the item rests on the step
                 T[f"{g}: marked steps on which the result rests"] += sum(len(q) >= 5 and q[4].strip().lower().startswith("yes") for q in marked)
                 T[f"{g}: marked steps on which the result does not rest"] += sum(len(q) >= 5 and said_no(q[4]) for q in marked)
                 T[f"{g}: steps on which the result is said to rest"] += sum(len(q) >= 5 and q[4].strip().lower().startswith("yes") for q in st)
@@ -2493,6 +2501,8 @@ def cmd_refscore(a):
             ok = len(re.findall(r"(?m)^\S+\s+PASS\b", o)); bad = len(re.findall(r"(?m)^\S+\s+FAIL\b", o))
             T[f"{g}: the referees' own checks on my rerun: PASS"] += ok; T[f"{g}: the referees' own checks on my rerun: FAIL"] += bad
         e = dict(reader=x["reader"], of=x["of"], planted=x["planted"], first=x["verdict"], verdict=v, certainty=c[1], step=c[2][:80], passed=ok, failed=bad)
+        if x.get("brief") == "scholar_referee_argue.md":
+            e["right_word"] = c[7][:80]
         if x["planted"]:
             f = f"{x.get('flaw') or a.dest + '/flaw/' + x['of']}/flaw.tsv"
             e["planted_step"] = open(f, encoding="utf-8", errors="replace").read().split("\t")[0].strip()[:80] if os.path.exists(f) else "?"
