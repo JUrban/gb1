@@ -63,3 +63,25 @@ totals independently. Preserve the six reserved pages outside
 this experiment. Reaching the Opus count on a subset does not
 establish parity across the original 70 scored pages. These are
 development results even if every page is completed.
+
+## Inputs
+
+[Text packets](roster.py) · [Ink packets](material.py) · [Checks](test_material.py)
+
+Rebuild text with the original `correct.row_block` on a projection
+limited to the optical fields. Historical blind files can also
+contain scoring labels. The outputs of `projection` exclude those
+fields before either packet builder sees the lines. For the image
+pass run `look_again.build` with five strips per sheet, the strict
+reading of the same model, its conjectures where different, four
+optical alternatives and a fresh gallery. Check the original row
+images byte for byte. The separate gallery for each fold excludes
+the entire fold, the six reserved pages and all 12 primary images.
+This last restriction also protects the second session from seeing
+other targets. These exclusions yielded 1,729, 1,788 and 1,749
+examples of 931, 984 and 933 spellings.
+
+The four Astra text assignments have three, four, three and two
+pages. For image review swap sessions 1 and 2, and 3 and 4.
+Each works in an isolated folder. The earlier unprompted Astra
+readings of 1927 and 1934 remain outside both pipelines.
