@@ -83,3 +83,15 @@ With a simulated server and unchanged text, both versions passed
 on deliberate removal of a cached draft. The original pilot
 answers still replay unchanged after factoring out the common
 runner. This tests the machinery only.
+
+Score only after all six new receipts and the original
+`paired12-words` are available. Run twice for `passage12-words`.
+
+```bash
+python -B -m unittest -q test_passage_score test_passage test_conjectures test_compare
+python -B passage_score.py "$ROOT" "$BASE/r56" "$BASE/provenance"
+```
+
+The report includes conjectural rows, formula count changes on
+all and scored rows separately, and whether the ink reading
+also beats every offered optical row when the draft does.
