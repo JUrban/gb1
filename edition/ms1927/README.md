@@ -123,7 +123,7 @@ the two words is right and that its rates at the planted places hold at real dif
 this reading's word the right one at about 87 % of the decided places (79 to 100 %).  On 26 December the
 same test on the 1929/30 pages was repeated by a reader of another make: it also preferred the machine reading,
 but 14 points less often than these judges (64 % against 78 % of decisions over 130 places), so 87 % is better
-read as an upper figure until a second reader has seen these sheets (`annotations/outline_judge/set_d`).
+read as an upper figure until a second reader has seen these places.
 Its controls of a harder kind (the true word against the recogniser's own first word) were at 82 %, under
 the bar set beforehand, and both figures are given in `reports/ms1927.md` (section 2h, H19).  The judge
 is of the same make as this reading's own image stage, so a mistake tied to one outline could be shared;
