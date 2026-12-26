@@ -243,7 +243,7 @@ sentence.  And 22 of the 34 proofs are prose whose calculations, not whose argum
 stage 9.  The answers to the ink items are a further reading by the same family: they go to the doubts list as
 "asked from the table of results" and change no table.
 
-### Stage 9: the referee, and its control (H46, H47)
+### Stage 9: the referee, and its control (H46 to H48)
 
 *In.*  The item, the pages with their photographs, and under `proof/` what the first reader handed in: the answer,
 the verdict, the programs.
