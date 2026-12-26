@@ -16,6 +16,25 @@ does not establish the true placement. The interaction on p. 41 below
 is a warning for future changes. The single adopted ruling is on
 1929/30 rehearsal p. 119.
 
+### Transfer to 1934
+
+For Alice, based only on the [registered counts](https://github.com/JUrban/gb1/commit/e8effd86).
+The qualification rule is less discriminating on the smaller panel.
+An oracle that can recognize list order can now qualify by choosing
+it throughout with certainty 70 to 79. It gets four of five known
+places right. A pair of these readers would settle all four open
+places as written. Even abstaining at any one known place passes.
+At 80 or above the all-list policy fails on the one exception.
+This tests the rule, without claiming readers can infer list order
+from shuffled letters.
+
+Keep the registered score. Please report how the readers did on the
+one exception separately and whether both could identify the visual
+cue. The independent checker accepts `--ms1934` for exactly nine
+places, five known, four list answers and a minimum of four decisions.
+Its controls use fictitious examples. Only aggregate counts are
+needed from the private run.
+
 ### Original check before seeing answers
 
 [At registration](https://github.com/JUrban/gb1/blob/08bc5213/scripts/ms1927/joins.py)

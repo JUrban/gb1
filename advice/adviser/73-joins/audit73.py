@@ -58,18 +58,18 @@ def answers(path, key):
     return out
 
 
-def qualify(votes, known):
+def qualify(votes, known, need=8):
     wrong = [votes[p][1] for p, gold in known.items() if votes[p][0] not in (None, gold)]
     decided = sum(votes[p][0] is not None for p in known)
     high = sum(c >= 80 for c in wrong)
     return dict(decided=decided, wrong=len(wrong), wrong80=high,
-                qualified=decided >= 8 and len(wrong) <= 1 and high == 0)
+                qualified=decided >= need and len(wrong) <= 1 and high == 0)
 
 
-def classify(votes, known):
+def classify(votes, known, need=8):
     require(len(votes) == 2 and set(votes[0]) == set(votes[1]) and known.keys() <= votes[0].keys(),
             "need two complete answer sheets")
-    results = [qualify(v, known) for v in votes]
+    results = [qualify(v, known, need) for v in votes]
     qualified = all(r["qualified"] for r in results)
     counts, decisions = Counter(), {}
     for pid, (x, cx) in votes[0].items():
@@ -89,11 +89,12 @@ def classify(votes, known):
     return dict(readers=results, counts=dict(counts)), decisions
 
 
-def audit(keyfile, placefiles, knownfile, answerfiles):
+def audit(keyfile, placefiles, knownfile, answerfiles, *, ms1934=False):
+    size, calibration, list_count, need = (9,5,4,4) if ms1934 else (19,10,7,8)
     key = load(keyfile)
     places = distinct((p["id"], p) for f in placefiles for p in load(f))
-    require(len(key) == len(places) == 19 and {k["place"] for k in key.values()} == places.keys(),
-            "expected one entry for each of the 19 H61 places")
+    require(len(key) == len(places) == size and {k["place"] for k in key.values()} == places.keys(),
+            "expected one entry for each registered H61 place")
     for p in key.values():
         orders = places[p["place"]]["orders"]
         n = len(orders)
@@ -101,9 +102,10 @@ def audit(keyfile, placefiles, knownfile, answerfiles):
                 sorted(p["letters"].values()) == list(range(n)) and orders[0]["rulings"] == {},
                 "bad permutation or list order")
     gold = truth(knownfile, places)
-    require(len(gold) == 10 and list(gold.values()).count(0) == 7, "unexpected calibration split")
+    require(len(gold) == calibration and list(gold.values()).count(0) == list_count,
+            "unexpected calibration split")
     known = {pid: gold[k["place"]] for pid, k in key.items() if k["place"] in gold}
-    result, proposals = classify([answers(f, key) for f in answerfiles], known)
+    result, proposals = classify([answers(f, key) for f in answerfiles], known, need)
     touched = set()
     for pid, i in proposals.items():
         p = places[key[pid]["place"]]
@@ -120,5 +122,7 @@ if __name__ == "__main__":
     cli.add_argument("known", type=Path)
     cli.add_argument("answers", nargs=2, type=Path)
     cli.add_argument("--places", nargs="+", required=True, type=Path)
+    cli.add_argument("--ms1934", action="store_true", help="use the 9-place private registration")
     args = cli.parse_args()
-    print(json.dumps(audit(args.key, args.places, args.known, args.answers), indent=2, sort_keys=True))
+    print(json.dumps(audit(args.key, args.places, args.known, args.answers, ms1934=args.ms1934),
+                     indent=2, sort_keys=True))

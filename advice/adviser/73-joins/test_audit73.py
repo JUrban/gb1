@@ -58,6 +58,34 @@ def compare(fault=0, confidence=70):
 
 
 class Cases(unittest.TestCase):
+    def test_smaller_calibration_list_policy(self):
+        gold = {i:int(i==4) for i in range(5)}
+        for certainty, passes in ((70,True), (79,True), (80,False)):
+            vote = {i:(0,certainty) for i in range(9)}
+            report, proposals = audit.classify([vote,vote],gold,need=4)
+            self.assertEqual(report["readers"][0]["qualified"],passes)
+            self.assertEqual(report["counts"].get("settled_list",0),4 if passes else 0)
+            self.assertFalse(proposals)
+        for abstain in gold:
+            vote = {i:(None if i==abstain else 0,79) for i in gold}
+            self.assertTrue(audit.qualify(vote,gold,need=4)["qualified"])
+        vote = {i:(None if i in (0,4) else 0,79) for i in gold}
+        self.assertFalse(audit.qualify(vote,gold,need=4)["qualified"])
+
+    def test_smaller_panel_end_to_end(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            key, tables, truth, sheets = synthetic(Path(tmp),0)
+            table, = tables
+            table.write_text(json.dumps(audit.load(table)[:9]))
+            key.write_text(json.dumps(dict(list(audit.load(key).items())[:9])))
+            lines = truth.read_text().splitlines()
+            truth.write_text("\n".join(lines[:4]+lines[7:8]))
+            for sheet in sheets:
+                sheet.write_text("\n".join(sheet.read_text().splitlines()[:10]))
+            self.assertRaises(ValueError,audit.audit,key,tables,truth,sheets)
+            result = audit.audit(key,tables,truth,sheets,ms1934=True)
+            self.assertEqual(result["counts"],dict(known=5,settled_list=3,proposed=1))
+
     def test_published_counts(self):
         data = Path(__file__).resolve().parents[3] / "annotations/joins_h61"
         paths = [data/(s+".json") for s in ("n79","n20","reh","g1")]
