@@ -29,3 +29,27 @@ version with the original to gauge run variation. Count how many
 words absent from the optical page gained or lost an exact or
 related example and give the lexical matches in that group.
 Do not pick a version by page.
+
+## Replay
+
+[Reader](lookup.py) · [Scoring](lookup_score.py) · [Grid coverage](gallery_audit.md)
+
+Each of `q4-lookup-delayed` and `q4-lookup-immediate` has separate
+`repeat` and `target` directories, and a common manifest recording
+the labels and request digests. Both depend on the three sealed
+steps of the corresponding passage run. The report
+`lookup12-words` also requires the primary passage comparison.
+
+```bash
+python -B -m unittest -q test_lookup test_lookup_score test_gallery_audit
+for arm in delayed immediate; do
+  for mode in plan read replay; do
+    python -B lookup.py "$ROOT" "$BASE/r56" "$BASE/provenance" "$arm" "$mode" || exit 1
+  done
+done
+python -B lookup_score.py "$ROOT" "$BASE/r56" "$BASE/provenance"
+```
+
+With a simulated server and invented disputed wording on every
+fifth raw row, both versions changed 32 of 73 requests, shared
+41 and replayed all paired answers. This checks execution only.
