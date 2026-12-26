@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[Two additional development folds](53-folds/README.md) · Separate local training projections for the 24 and 14 pages that lack blind fold models.
+
 [Before merging two readings](52-merge/README.md) · A split word can hide a three-word omission or remove a real dispute from the judge’s key.
 
 [The 142 disputed words](51-word-judges/README.md) · Seven of the 23 extra edition votes in the text-only test reflect net switches between the offered words. Sixteen involve other responses.

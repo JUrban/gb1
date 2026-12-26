@@ -32,3 +32,47 @@ timing and memory test before committing to either full training
 run. Report any departures from the historical recipe. The aim
 is to supply fixed optical inputs for new Qwen4 studies and extend
 blind coverage, without altering the edition.
+
+## Projection checks
+
+[Projector](project_fold.py) · [Synthetic exclusions](test_project_fold.py)
+
+| Fold held out | Training pages | Hand-aligned lines including formulas | Crops | Sentence source blocks |
+|---|---:|---:|---:|---:|
+| 3 | 89 | 1,471 | 5,076 | 84 |
+| 4 | 99 | 1,545 | 5,286 | 93 |
+
+For every training page, extract only hand-aligned labels from the
+existing private `data/readings_a1c` line records, checking line
+numbers, types and approximation flags against the alignment files.
+Use the page-specific optical files only as carriers of the reference
+field written by [page_lines](../../../src/htr/read_pages.py).
+Rebuild the path of each original image. Do not copy model predictions.
+[Two reassigned rows](https://github.com/JUrban/gb1/commit/37f4529)
+changed from U to X between snapshots. Neither type is trained.
+Keep the original formula-only rule. Check metadata on the bank
+and sentence blocks before decoding the selected records. A block
+that straddles the page list is excluded in full. Read no 1927
+or 1934 files.
+
+The four source folds in each projection match `config/folds.json` on
+lines, clean lines and original token counts. The existing typing
+correction splits add one token on 62.15 and two on 119.22.
+For the fold 3 fit, this changes the training token count contributed
+by fold 4 from 1,079 to 1,082. Leave its scoring count at the original
+1,079. The fold 3 bank index matched the earlier historical training
+command byte for byte. There was no prior index for fold 4.
+Both fresh builds reproduced their manifests and file digests.
+These are input checks only.
+
+```bash
+umask 077
+export GB_NO_1927=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+unset GB_1927_PART
+V=advice/adviser/53-folds
+(cd "$V" && python -B -m unittest -q test_project_fold)
+for k in 3 4
+do
+  python -B "$V/project_fold.py" "$k" --root /project --out "$PRIVATE/f$k" || exit 1
+done
+```
