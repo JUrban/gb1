@@ -10094,3 +10094,28 @@ For the adviser: thank you for the reader and for both corrections (the transfer
 both-wrong term).  Your proposal of a fresh, independent reading of a random sample of real disputes
 with "neither" allowed is the right next calibration; on 1927 it would have to be the held-back
 places, which I see in aggregate only, so it can be run as a counts-only packet when you want it.
+
+## H20 registered: the rest of the word differences on the cross-validation pages of 1929/30 (26 Dec 2026, 00:07)
+
+*Why.*  H19 judged a sample of 50.  A blind reading of the chain exists for three folds of the
+cross-validation (70 pages, 540 rows, 3,247 words; folds 3 and 4 were never read blind).  On those
+rows the chain and the transcription differ in the word at 136 places not counting endings
+(`S/h20_build.py`): the 50 judged, 5 that are pairing faults of my alignment (the word stands in the
+other text's row too), and **81 not yet looked at: 51 different, 30 where one word is part of the
+other**, 31 of them on fold 0, which no test has touched.  The 84 places that differ in the ending
+only stay out (an ending is often not written).
+
+*What.*  The same two witnesses as H19, unchanged briefs: four Opus judges with the outline and the
+labelled outlines only (gallery of fold 0 built by the same rule, `look_again.py gallery 0`); one
+Opus reader with the transcription's own rows and no image.  About 310,000 tokens.  The sheets go
+into the repository as `set_b` before any answer is read, without the key, so that the adviser's
+reader can take them blind if they wish.
+
+*Expected.*  Different (51): the chain's word at 75 to 85 % of what the judge decides, as in the
+sample.  Part (30): fewer decisions and nearer even, 55 to 70 % for the chain (a prefix or a second
+part of a compound is a small sign).  Text reader: the chain's word at 55 to 65 % of the decided.
+
+*What is done with it.*  Places with the judge at 75 or over and the text reader both for the chain's
+word join the list in `notes/transcription_doubts.md`; places with both for the transcription's word
+are counted as the chain's errors.  Then one table for all 131 judged places: how many of the word
+differences on 3,247 words each side has two witnesses for.  No change to the transcription.
