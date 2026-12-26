@@ -48,8 +48,14 @@ a real place of `set_a` or `set_b`, but the outline in the frame is a third word
 same fold where chain and transcription agree, of about the same width; the right answer there is `neither`.
 The other 24 are ordinary planted places copied from `set_c`.  Which sheet is which is in the key, held back
 until an independent reader has answered or declined (sha256
-`3dc9765ee89b81508db253826dbfe8d3b81a1124b9b85b057cdec61764141fd0`).  1929/30 only, no test page, no gallery
-outline from the page of a replaced outline.
+`3dc9765ee89b81508db253826dbfe8d3b81a1124b9b85b057cdec61764141fd0`).  *Sources, checked by script:* 1929/30
+only.  The 32 replaced outlines stand on 22 pages and the 24 copied places on 16, none of them one of the six
+reserved test pages (25, 45, 64, 85, 91, 113) or a development page (30, 53, 89, 118).  The labelled outlines of
+the 32 come from 64 pages, none reserved and none a development page; each sheet's labelled outlines come from
+the gallery of its fold, which holds no page of that fold, so none is from the page of the outline shown or
+from the page of the pair it was borrowed from (counted: 0).  A third word is always one on which the chain's
+reading and the transcription agree.  The 24 copied sheets are byte-identical to their `set_c` originals, whose
+sources are certified in `MANIFEST.json`.
 
 **Results** (`python scripts/outline_score.py` prints them from the files here).  Two readers of different
 make judged every sheet blind: three Opus judges a set (`claude-opus-5-6`, 229,165 and 194,782 tokens, each in

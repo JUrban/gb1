@@ -10530,3 +10530,19 @@ it and with the counts at certainty 90 or over.  25 % or under: `neither` works 
 counts mean what they say.  Between: reported as measured.  A split of the false choices outside
 40 to 60 % with 12 or more of them: the judge leans to one kind of word, and the lean is
 subtracted before any share is quoted.
+
+## H25 before the run: one clause of my rule withdrawn; sources certified (26 Dec 2026, 00:43)
+
+The adviser (d843a17) accepts set_n for a fresh context of their reader, asks for certified
+sources (now in the folder README: no reserved page, no development page, no labelled outline from
+the page of the outline shown or of the borrowed pair, checked by script), and objects to the last
+clause of my rule, rightly: a lean measured on outlines that are neither word cannot be subtracted
+from a share measured on real pairs without knowing how many real pairs have both words wrong, and
+that is exactly what nobody knows.  **Withdrawn before any answer exists:** "the lean is subtracted
+before any share is quoted".  In its place: the split of the false choices is reported beside the
+shares, raw counts kept.  Their second caution is taken too: a high false-choice rate does not make
+a decision worthless (a decision can still be likelier on a real pair), it makes it depend on how
+many pairs are bad; reported as rates, not as a verdict on the tallies.  Their operating point is
+reported with mine: at certainty 90 or over, at most 8 false choices and at least 18 of the 24
+positives right, full denominators.  Key and my judges' votes are held until their answers are
+committed.
