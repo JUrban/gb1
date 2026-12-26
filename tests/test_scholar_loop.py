@@ -294,6 +294,30 @@ def test_a_claim_no_program_decides_is_its_own_kind_and_its_table_of_steps_is_co
         assert c["argue: steps that use what the page does not name"] == 1 and c["argue: steps said to be on the page that name no row"] == 1
         assert c["argue: steps checked: by program"] == 2 and c["argue: steps checked: by hand"] == 1 and c["argue: steps checked: not checked"] == 1
         assert c["amendment applied"] == 1                                                    # a proof with a supplement may amend a line (after the referees, in the run)
+        # the registered rule of H62: a line is amended only where no referee says the proof does not stand; an answer
+        # that only says the page asks a question, but supplies a hand proof, counts as a claim of a proof
+        w("verdict.tsv", "argue\tposed as a question\t80\thand proof, steps computed\tR001: stated, proof supplied by a reader\t-\t1\ta sentence\n")
+        def referee(name, line):
+            g = os.path.join(d, name, "readers", "g01"); os.makedirs(g, exist_ok=True)
+            json.dump([dict(reader="g01", of="g01", verdict="posed as a question", planted=False, brief="scholar_referee_argue.md")], open(os.path.join(d, name, "readers", "index.json"), "w"))
+            if line:
+                open(os.path.join(g, "referee.tsv"), "w").write(line); open(os.path.join(g, "done.txt"), "w").write("x\n")
+            return os.path.join(d, name)
+        ra = referee("ra", "stands, with a gap\t82\tS3\tyes\t1\t2\ta gap\tyes\n"); rb = referee("rb", "stands\t90\t-\tyes\t0\t2\tfine\tyes\n")
+        def amended(refs):
+            SL.cmd_nextscore(argparse.Namespace(dest=nx, rerun=True, amend=res, referee=refs))
+            return json.load(open(os.path.join(nx, "nextscore.json")))["counts"], open(os.path.join(nx, "results_amended.tsv"), encoding="utf-8").read()
+        c, text = amended(f"{ra},{rb}")
+        assert c["amendment applied"] == 1 and "stands, with a gap (stands, with a gap / stands)" in text
+        rc = referee("rc", "does not stand\t80\tS2\tyes\t0\t2\tS2 is false\tno\n")
+        c, text = amended(f"{ra},{rc}")
+        assert "amendment applied" not in c and c["amendment not applied: the referee does not let the proof stand"] == 1
+        rd0 = referee("rd", "")                                                               # the second referee has not handed in
+        c, text = amended(f"{ra},{rd0}")
+        assert "amendment applied" not in c and c["amendment not applied: no referee's verdict"] == 1
+        w("verdict.tsv", "argue\ttwo senses stand\t70\tink and argument\tR001: stated, proof supplied by a reader\t-\t1\ta sentence\n")
+        c, text = amended(f"{ra},{rb}")
+        assert "amendment applied" not in c and c["amendment not applied: the verdict is not a proof or a refutation"] == 1
 
 
 def test_referee_scorer_counts_the_columns_of_an_argued_matter():

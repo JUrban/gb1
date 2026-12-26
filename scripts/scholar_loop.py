@@ -1965,21 +1965,27 @@ def cmd_nextscore(a):
                 T[f"{k}: steps checked: " + ("by program" if "program" in how or re.search(r"\bk\d", how) else "by hand" if "hand" in how else "not checked" if "not" in how else "another wording")] += 1
         each.append(dict(reader=x["reader"], kind=k, units=x["units"], verdict=verdict, certainty=cert, how=c[3], moved=len(moved), passed=ok, failed=bad, pairs=pairs, steps=steps))
     ref = {}                    # with --referee: what the referee of each reader's proof said (the proofs as handed in, not the planted ones)
-    if a.referee:
-        for x in json.load(open(f"{a.referee}/readers/index.json")):
-            d = f"{a.referee}/readers/{x['reader']}"
+    rfolders = a.referee.split(",") if a.referee else []        # several folders (one a referee model): every one must have a verdict
+    several = collections.defaultdict(list)
+    for rf in rfolders:
+        for x in json.load(open(f"{rf}/readers/index.json")):
+            d = f"{rf}/readers/{x['reader']}"
             if x["planted"] or not os.path.exists(f"{d}/done.txt") or not os.path.exists(f"{d}/referee.tsv"):
                 continue
             c = next(([y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f"{d}/referee.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3), [])
             if c:
                 v = c[0].lower().strip("`* "); c += ["-"] * 4
-                ref[x["of"]] = ("does not stand" if v.startswith("does not") else "stands, with a gap" if "gap" in v else "stands" if v.startswith("stands") else "another wording", c[3].lower()[:8])
+                several[x["of"]].append(("does not stand" if v.startswith("does not") else "stands, with a gap" if "gap" in v else "stands" if v.startswith("stands") else "another wording", c[3].lower()[:8]))
+    worst = ["does not stand", "another wording", "stands, with a gap", "stands"]
+    for r, vs in several.items():
+        if len(vs) == len(rfolders):        # the verdict that counts is the worst one; with one folder, that referee's
+            ref[r] = (min((v for v, _ in vs), key=worst.index), vs[0][1]) if len(vs) == 1 else (min((v for v, _ in vs), key=worst.index) + " (" + " / ".join(v for v, _ in vs) + ")", " / ".join(q for _, q in vs))
     if a.amend:                 # the table of results with the status changes of the compute items whose checks all pass on the rerun
         rows = [l.rstrip("\n").split("\t") for l in open(f"{a.amend}/results.tsv", encoding="utf-8", errors="replace")]
         at = {r[0].strip(): r for r in rows if len(r) >= 7}; new = {}
         for e in each:
             for i, st in e["pairs"]:
-                why = ("an ink item" if e["kind"] == "ink" else "the verdict is not a proof or a refutation" if not e["verdict"].startswith(("proved", "refuted", "sound", "claim fails")) else
+                why = ("an ink item" if e["kind"] == "ink" else "the verdict is not a proof or a refutation" if not (e["verdict"].startswith(("proved", "refuted", "sound", "claim fails")) or e["kind"] == "argue" and e["how"].lower().startswith("hand proof")) else
                        "a check fails or none ran on my rerun" if e["failed"] or not e["passed"] and e["kind"] != "argue" else      # an argument no program decides may have nothing to run
                        "no referee's verdict" if a.referee and e["reader"] not in ref else
                        "the referee does not let the proof stand" if a.referee and not ref[e["reader"]][0].startswith("stands") else "no such line in the table" if i not in at else
