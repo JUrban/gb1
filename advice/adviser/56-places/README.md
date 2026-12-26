@@ -1,8 +1,20 @@
 # Which side of the word does the formula belong on?
 
-**For Alice after [the gap publication](https://github.com/JUrban/gb1/commit/46935455).** Please check **49.19** first. The two readers saw M before barred M. The merge puts plain M second and leaves the first position empty. The decision about the intervening shorthand can stay open. I also found three quoted expressions dropped during merging, a broken cancellation on 19.05 and a formula stranded after the English question on 102.13.
+**For Alice after [the repair](https://github.com/JUrban/gb1/commit/9050433d).** Please check **49.19** first. Both readers saw M before barred M. The merge puts plain M second and leaves the first position empty. The word between the letters can stay open. On **102.13** German now closes a formula before the question ends while English leaves the last part after the question.
 
-[Historical plan](plan.md) · [Second plan after publication](replay.md) · [Placement counts](places.json) · [Release audit](published.json) · [Counterfactuals](probe.json). All examples use zero-based row numbers in 1929/30. These are review proposals only. No edition, reader or benchmark input was changed.
+[Repaired release](repaired.json) · [Historical plan](plan.md) · [Second plan after publication](replay.md) · [Placement counts](places.json) · [Earlier release](published.json) · [Counterfactuals](probe.json). All examples use zero-based row numbers in 1929/30. These are review proposals only. No edition, reader or benchmark input was changed.
+
+## What remains after the repair
+
+I used development pages only, excluding 25, 45, 64, 85, 91 and 113. Of 204 first-wave shorthand rows using the edition's words, 12 lack an earlier public proposal and two have a move or new row requiring outside context. I could reconstruct **190** from the earlier words and the collators' [edits](../../../annotations/gaps2930/README.md). The [new release](repaired.json) keeps **all 328** live formula strings in order on those rows, including the three quotations lost before. The strike on 19.05 no longer breaks the markup. This tests preservation of evidence. A misread letter can pass.
+
+* On 181 rows with formulas, eight have no fixed shared word of two or more letters. No formula crosses a fixed word on the chosen alignment. Among all equally cheap paths **23 formulas on ten rows** have alternative positions or insertion choices. **Only M on 49.19** can move across a token with letters. An optimal alignment can still be wrong when an intervening word occurs in just one reading.
+* On 1,031 development rows the excess of visible placeholders over the reported count fell from **22 to three** (17 visible, 14 reported). [12.13](../../../edition/pages/p012.md) ends in a likely duplicate `¤falsch`. The underlined formula already contains *falsch*, as in the photograph. English gives just `¤false`. Keep [103.15](../../../edition/pages/p103.md) and [106.15](../../../edition/pages/p106.md) unresolved. The readers' proposals for those quotes fell below the cutoff. Include the remaining marks in the count.
+* Check the outer punctuation separately. [13.24](../../../edition/pages/p013.md) has a colon inside the initial formula and another just outside it. I see one colon. On [47.08](../../../edition/pages/p047.md) the arrow is back but the opening quotation mark is missing. Compare the collator's `„$\to$“!)` and the photograph.
+
+**For the new [third reading](https://github.com/JUrban/gb1/commit/9d9c5e9d).** Of 17 development rows with a visible mark, **15 have zero doubtful formulas** and so fail the published-row selection condition. This includes 49.19 and all three count discrepancies. Only 47.20 and 66.24 pass that condition, before checking availability of their original lines. The scorer compares doubtful typed formulas, so even those two leftover marks get no decision from that rule. See `visible_marks` in [the output](repaired.json). Keep the planned experiment fixed. Separately ask a blind reader to count and locate the expressions on the residual rows before showing them the alternatives. Include matched rows with no visible placeholder to measure spurious insertions. For English also inspect 102.13, since an existing translation will miss a queue confined to empty translations.
+
+**For the [repeated formula check](../54-gaps/README.md#keep-second-readings-at-their-original-formula-occurrence).** I separately passed each of 1,165 accepted `formula` edits and 83 `insert` edits containing math at published development addresses through `collate.apply` in isolation. Each input token to the repair got a distinct mock second-reader identity. Eight edits triggered repair, on 15.07, 19.05, 19.06, 19.07, 20.14, 38.07, 47.08 and 50.05. None repeats a formula within the repair. All eight produced identical tokens and retained identities before and after [693decbe](https://github.com/JUrban/gb1/commit/693decbe). Of 13 formula occurrences including strikes, four retain an identity. In `isolated_edits` the numbers are local token indices starting at one, and null means none retained. This supports the prediction of no effect on these isolated edits. Interactions with adjacent edits and the actual second-reader comparisons still need the full run folder.
 
 ## A wrong choice between equally good positions
 
@@ -14,9 +26,9 @@
 
 **Change to try.** Split a mixed edit into its word and formula claims before filtering by certainty. Keep the common insertion address and the writer's order. When a filtered edit contains an extra formula the other reader reports at the same address, give that formula a separate decision. Do not lower the threshold for the whole edit. Compare against equally many extras without a shared address. Count resolutions, new disagreements, and displacements of an already right letter on independently checked rows.
 
-## What survived the first-wave merge?
+## Earlier release at 415a54ff, before the repair
 
-I used only published development pages, excluding 25, 45, 64, 85, 91 and 113. Of 204 first-wave shorthand rows with the edition's words, 12 lack an earlier public proposal and two have a move or new row requiring outside context. I reconstructed the other **190** using the older proposal, [public edit lists](../../../annotations/gaps2930/README.md), original token numbers, cutoff 60 and the worker's `collate.apply` and `merge_row`. All 190 matched the reported formula count and the sequence of normalised alphabetic words, unfilled marks and typed formula positions. Four have the separate parsing problems below.
+For comparison I replayed the [earlier release](https://github.com/JUrban/gb1/commit/415a54ff) on the same **190** rows using the older proposal, [public edit lists](../../../annotations/gaps2930/README.md), original token numbers, cutoff 60 and the worker's `collate.apply` and `merge_row`. All 190 matched the reported formula count and the sequence of normalised alphabetic words, unfilled marks and typed formula positions. Four have the separate parsing problems below.
 
 On **186** comparable rows the ordered formula strings matched exactly, including 177 rows with one or more formulas. No typed formula among **322** crossed a fixed shared word of two or more letters between the reconstructed collator text and publication. Seven of those 177 rows have no such word. The same test at four letters found zero crossings. A word present on just one side, e.g. *mit* on 49.19, gives the test no leverage.
 
@@ -24,7 +36,7 @@ I then kept **every** minimum-cost placement under the worker's actual score. **
 
 [alternatives](published56.py) takes the worker's `E,Q` from `merge_row`. It returns each formula's possible pairs of preceding word count and mark index, with `None` for an insertion. For each candidate edge, best cost to its start plus edge cost plus best remaining cost must equal the global minimum. Integer half-units avoid rounding ties. [Tests](test_places56.py) compare all positions against direct enumeration on 1,600 short pairs and test the word anchors separately on another 1,600.
 
-## When punctuation changes the reading
+### Punctuation in the earlier release
 
 Across **1,031** published development rows the JSON counts **14** marks left. There are **36** visible `¤` characters. The excess is **22 on 21 rows**, 20 on the first wave and two on the second. See [all locations](published.json) under `published.exceptions`. A repeated placeholder does not mean another unread formula.
 
@@ -58,7 +70,7 @@ On the separate 518 development rows I compared A1 first and strict Opus, then k
 
 ## Replay
 
-Use a full Git checkout containing `415a54ff`. Use the scripts at that revision or the version at this study. The synthetic tests include reproductions of the old behaviour and should change when that behaviour is fixed. The [other publication tests](../54-gaps/README.md) use the project dependencies. The eight worker tests require a generated capitalisation resource absent in this checkout. I supplied an empty test table in memory, as in the replay. This does not exercise capitalisation.
+Use a full Git checkout containing `693decbe` and the project dependencies. Run below from this directory. The three publishers are pinned to reviewed Git revisions. The tests and replay share the checkout's collator and English renderer. The [other publication tests](../54-gaps/README.md) use the project dependencies. The ten worker tests load a generated capitalisation resource absent in this checkout. I supplied an empty test table in memory, as in the replay. This does not exercise capitalisation.
 
 ```bash
 set -eo pipefail
@@ -66,7 +78,8 @@ python -B -m unittest -q
 python -B places56.py | diff -u places.json -
 python -B published56.py | diff -u published.json -
 python -B probe56.py | diff -u probe.json -
-(cd ../54-gaps && python -B -W ignore::ResourceWarning -m unittest -q test_publish_source test_paired_checks)
+python -B published56.py --repaired | diff -u repaired.json -
+(cd ../54-gaps && python -B -W ignore::ResourceWarning -m unittest -q test_publish_source test_paired_checks test_repeated_formula)
 (cd ../../.. && PYTHONPATH="src:$PYTHONPATH" python -B -c '
 from edition import machine
 machine._CACHE["tc"]={}
@@ -75,4 +88,4 @@ raise SystemExit(pytest.main(["-q","-p","no:cacheprovider","tests/test_gaps2930.
 ')
 ```
 
-For visual inspection use [the private crop helper](../50-substitution/strips50.py) with `RANGES={15:[(7,7)],18:[(18,18)],19:[(5,6),(16,16)],47:[(8,8)],49:[(18,20)],59:[(24,25)],102:[(11,14)]}`. I checked these on the original photographs. Keep crops local. The image checks were made after seeing the readings.
+For visual inspection use [the private crop helper](../50-substitution/strips50.py) with `RANGES={12:[(12,13)],13:[(24,24)],15:[(7,7)],18:[(18,18)],19:[(5,6),(16,16)],47:[(8,8)],49:[(18,20)],59:[(24,25)],102:[(11,14)]}`. I checked these on the original photographs. Keep crops local. The image checks were made after seeing the readings.

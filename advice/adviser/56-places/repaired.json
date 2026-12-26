@@ -345,5 +345,160 @@
         ]
       ]
     }
-  }
+  },
+  "visible_marks": [
+    {
+      "address": [
+        12,
+        13
+      ],
+      "doubtful_formulas": 0,
+      "reported": 0,
+      "visible": 1
+    },
+    {
+      "address": [
+        18,
+        16
+      ],
+      "doubtful_formulas": 0,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        19,
+        12
+      ],
+      "doubtful_formulas": 0,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        28,
+        6
+      ],
+      "doubtful_formulas": 0,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        28,
+        17
+      ],
+      "doubtful_formulas": 0,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        29,
+        7
+      ],
+      "doubtful_formulas": 0,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        46,
+        12
+      ],
+      "doubtful_formulas": 0,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        47,
+        7
+      ],
+      "doubtful_formulas": 0,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        47,
+        19
+      ],
+      "doubtful_formulas": 0,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        47,
+        20
+      ],
+      "doubtful_formulas": 2,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        49,
+        19
+      ],
+      "doubtful_formulas": 0,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        49,
+        20
+      ],
+      "doubtful_formulas": 0,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        49,
+        28
+      ],
+      "doubtful_formulas": 0,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        66,
+        24
+      ],
+      "doubtful_formulas": 2,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        94,
+        4
+      ],
+      "doubtful_formulas": 0,
+      "reported": 1,
+      "visible": 1
+    },
+    {
+      "address": [
+        103,
+        15
+      ],
+      "doubtful_formulas": 0,
+      "reported": 0,
+      "visible": 1
+    },
+    {
+      "address": [
+        106,
+        15
+      ],
+      "doubtful_formulas": 0,
+      "reported": 0,
+      "visible": 1
+    }
+  ]
 }

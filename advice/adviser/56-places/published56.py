@@ -436,6 +436,17 @@ def run(rev=GAP):
     report = {"published": audit(proposals(NEW), rev), "replay": replay(rev)}
     if rev == FIX:
         report["isolated_edits"] = repaired_edits()
+        # Only the published-row arm of third-run, before the given-line check.
+        report["visible_marks"] = [
+            {
+                "address": [p, r],
+                "visible": visible(d["text"]).count(MARK),
+                "reported": d["marks_left"],
+                "doubtful_formulas": d["doubtful_formulas"],
+            }
+            for (p, r), d in sorted(published(FIX).items())
+            if MARK in visible(d["text"])
+        ]
     return report
 
 

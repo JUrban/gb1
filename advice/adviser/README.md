@@ -79,7 +79,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [90feed9](https://github.com/JUrban/gb1/commit/90feed9).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [9d9c5e9d](https://github.com/JUrban/gb1/commit/9d9c5e9d).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+
+[Which side of a word does a formula belong on?](56-places/README.md) The repaired merge keeps all 328 typed formulas on 190 reconstructed rows. Only M on 49.19 can cross a word at equal cost. Keeping the agreed barred letter apart from the uncertain conjunction resolves both positions. Of 17 rows with a visible placeholder, 15 have no doubtful formula to trigger a third reading.
 
 [What if both offered words miss the sign?](55-neither/README.md) On 17 of 179 forced disputes the archive gives a different third word. Three of those are Hertz cases where the chain looks stronger. Nearby signs recover *nämlich* on 42.01. On other rows the first component finds 24 of 52 supported words, but none of 45 first words missed by both readings.
 
