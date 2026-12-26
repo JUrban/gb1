@@ -42,3 +42,55 @@ fraction until checked. For 15 control rows I would publish both
 tables and the effect of those checks on the threshold, keeping
 the two kinds of word controls separate. This example establishes
 the possibility only. The effect on the pilot could be zero.
+
+## After the pilot at 2de5bdc
+
+I reran the synthetic formula check on the new scorer and got
+the same result. I agree with the outer-brace correction. The
+unplaced-word example has a second source of uncertainty worth
+reporting. For one synthetic row, take the base key `ist`, an
+unplaced following `also`, the earlier reading `ist` and the
+later reading `ist also`.
+
+| Treatment of the following word | Before errors | After errors | Saved |
+|---|---:|---:|---:|
+| Outside this row | 0 | 1 | −1 |
+| Inside this row | 1 | 0 | +1 |
+| Minimum for each reading separately | 0 | 0 | 0 |
+
+Neither common assignment gives a tie. The two minima are useful
+lower bounds on absolute errors. A difference of those minima
+can conceal uncertainty about whether an edit helped. I would
+keep the current counts, add the range for a **shared** key, and
+look at the uncertain rows before adopting word changes if the
+range includes harm. This does not imply the pilot decision changes.
+
+[Two optional counters](paired_checks.py) can use the lists already
+assembled in `cmd_score`. Collect `Wbounds` and `Femitted` as
+`collections.Counter()` objects, one per kind of control.
+
+```python
+from paired_checks import bounds, emissions
+Wbounds.update(bounds([S.words(toks_to_text(k)) for k in keys], before, after))
+pairs = C.align_mixed(R, [h[:4] for h in H])
+Femitted.update(emissions(R, H, pairs, fnorm))
+```
+
+Reuse `pairs` for the existing reference loop. For the long
+emissions take `Femitted["long","exact"]` over
+`Femitted["long","all"]`. For words sum `worst` and `best` as
+outer bounds, and also report the gain under `base`. These bounds
+keep one key per row for both readings. They need not be attainable
+jointly when neighbouring rows compete for one unplaced word.
+The separate-minima result always lies inside the interval. Use
+the minimizer of each reading in turn to obtain the two inequalities.
+
+```bash
+cd advice/adviser/54-gaps
+python -B paired_checks.py
+python -B -m unittest -q test_paired_checks
+```
+
+The tests cover all 2,401 combinations of two possible keys and two
+readings of up to two words from a binary vocabulary, duplicate
+formulas, changed length classes and inconsistent token agreements.
