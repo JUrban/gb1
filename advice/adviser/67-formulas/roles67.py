@@ -41,8 +41,8 @@ def look_ahead(candidates, second, later):
     return {t for t in candidates if (t, second) in set(permutations(pair))}
 
 
-def test_roles(options, context):
-    """Context contains no H41 originals. Choice of links is retrospective."""
+def apply_roles(options, context):
+    """Context omits every intervention address. Choice of links is retrospective."""
     a, b, c = (24, 28, 2), (28, 4, 6), (28, 8, 1)
     assert set(options) == {a, b, c}
     group = group_one(context[22, 5, 1])
@@ -82,7 +82,7 @@ def check():
         if len(local) == 1 and gold not in local:
             options[x.address] = candidates
             mistakes[x.address] = (x, gold, next(iter(local)))
-    tests = test_roles(options, {k: t for k, t in text.items() if k not in omit})
+    tests = apply_roles(options, {k: t for k, t in text.items() if k not in omit})
     out = {}
     for addr, criteria in tests.items():
         x, gold, predicted = mistakes[addr]

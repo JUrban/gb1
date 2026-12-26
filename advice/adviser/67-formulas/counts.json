@@ -871,7 +871,7 @@
   "H44": {
     "by": {
       "all": {
-        "arrow_agree_wrong_key": 12,
+        "arrow_agree_off_key": 12,
         "arrow_both": 30,
         "arrow_ledger": 31,
         "arrow_ledger_only": 1,
@@ -881,7 +881,7 @@
         "n": 48,
         "repeat": 4,
         "repeat_arrow": 4,
-        "strict_agree_wrong_key": 14,
+        "strict_agree_off_key": 14,
         "strict_both": 28,
         "strict_ledger": 29,
         "strict_ledger_only": 1,
@@ -889,7 +889,7 @@
         "strict_plain_only": 2
       },
       "no_repeat": {
-        "arrow_agree_wrong_key": 12,
+        "arrow_agree_off_key": 12,
         "arrow_both": 27,
         "arrow_ledger": 28,
         "arrow_ledger_only": 1,
@@ -899,7 +899,7 @@
         "n": 44,
         "repeat": 0,
         "repeat_arrow": 0,
-        "strict_agree_wrong_key": 14,
+        "strict_agree_off_key": 14,
         "strict_both": 25,
         "strict_ledger": 26,
         "strict_ledger_only": 1,
@@ -907,7 +907,7 @@
         "strict_plain_only": 1
       },
       "no_repeat_arrow": {
-        "arrow_agree_wrong_key": 12,
+        "arrow_agree_off_key": 12,
         "arrow_both": 27,
         "arrow_ledger": 28,
         "arrow_ledger_only": 1,
@@ -917,7 +917,7 @@
         "n": 44,
         "repeat": 0,
         "repeat_arrow": 0,
-        "strict_agree_wrong_key": 14,
+        "strict_agree_off_key": 14,
         "strict_both": 25,
         "strict_ledger": 26,
         "strict_ledger_only": 1,
@@ -925,7 +925,7 @@
         "strict_plain_only": 1
       },
       "repeat": {
-        "arrow_agree_wrong_key": 0,
+        "arrow_agree_off_key": 0,
         "arrow_both": 3,
         "arrow_ledger": 3,
         "arrow_ledger_only": 0,
@@ -935,7 +935,7 @@
         "n": 4,
         "repeat": 4,
         "repeat_arrow": 4,
-        "strict_agree_wrong_key": 0,
+        "strict_agree_off_key": 0,
         "strict_both": 3,
         "strict_ledger": 3,
         "strict_ledger_only": 0,
@@ -943,7 +943,7 @@
         "strict_plain_only": 1
       },
       "repeat_arrow": {
-        "arrow_agree_wrong_key": 0,
+        "arrow_agree_off_key": 0,
         "arrow_both": 3,
         "arrow_ledger": 3,
         "arrow_ledger_only": 0,
@@ -953,7 +953,7 @@
         "n": 4,
         "repeat": 4,
         "repeat_arrow": 4,
-        "strict_agree_wrong_key": 0,
+        "strict_agree_off_key": 0,
         "strict_both": 3,
         "strict_ledger": 3,
         "strict_ledger_only": 0,

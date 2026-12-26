@@ -171,7 +171,7 @@ def classify(key, a, b):
                 label + "_both": int(hit_a and hit_b),
                 label + "_ledger_only": int(hit_a and not hit_b),
                 label + "_plain_only": int(hit_b and not hit_a),
-                label + "_agree_wrong_key": int(both and a[i] == b[i] and not hit_a),
+                label + "_agree_off_key": int(both and a[i] == b[i] and not hit_a),
             }
         )
     out["both_wrote"] = int(a is not None and b is not None)
