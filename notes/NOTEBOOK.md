@@ -12209,3 +12209,41 @@ so no members).  The forecast found the place; ink and sense together found the 
   4 stand at a formula whose spelling occurs twice in its row and 2 have fewer readings than occurrences; the
   old and the new pairing differ at one row (page 106 row 9, two `$n$`), where the scholar kept both and
   nothing was done in print.  No published figure changes.
+
+## H29 registered: the reader who follows the argument on the 1927 notebook, where a tenth of the words still differ (26 Dec 2026, 05:36; nothing run yet)
+
+*Why.*  H27 and H28 were run where the chain is strongest: pages of the hand the recogniser was trained on, 19
+wrong words in 361, and with `¤` in place of every formula (the adviser's objection in `56-reread/math.md`,
+which I accept).  I closed the word line there and then declined the reader for the 1927 notebook on a cost
+estimate.  That was the wrong order: the notebook is where the reading is weak (after the second pass 276 of
+2,207 words of the ten development pages differ from the draft, 12.5 %; the collators' 18 word replacements
+repaired 3), its text has the formulas typed, and the development pages have a key.  So the test is run there
+before anything is said about the notebook.
+
+*Design* (`scripts/ms1927/scholar_pages.py`, brief `config/scholar_pages.md`, test on invented words in
+`tests/test_scholar_pages.py`).  Run LAY, the collated word lists as published in
+`edition/ms1927/earlier_pages` (collators' edits from certainty 60).  Two Opus readers, pages 2 and 3, 8 and 9
+of the notebook (development pages; two pairs of consecutive pages, so that the argument runs on; none borders
+on a held-back page).  Step 1 without photographs: the page in the order of the running text, words numbered by
+their place in the row, formulas typed, the chain's doubt marks, the neighbouring pages as context; the reader
+writes the argument and up to 30 forecasts per page.  The forecasts are frozen.  Step 2: the collator's images
+of the page (overview, rows four to a sheet, every row enlarged), cuttings of the word as read and of the
+candidates from the 1929/30 gallery (nothing of 1927 in it), the gallery; keep, change or open.  Changes at
+certainty 60 or more become one more list of edits after the collators' and are scored with the collation's
+own scorer against the draft without its cancelled words.  A reader sees no transcription; `GB_NO_1927=1`.
+
+*Baseline* (`scholar_pages.py score` with empty answers): 96 of 883 words differ (blocks 2, 3, 8, 9: 20, 23, 24,
+29); formulas 38 of 38 symbol for symbol.
+
+*Expected.*  The text is weaker here and the formulas are in view, so more than on 1929/30: of the forecasts at
+a word at least 40 in 100 stand where the reading does not match the draft, and at a quarter of those a
+candidate is the draft's word.  After the ink at least 8 differences fewer of 96, at least three repaired for
+one broken.
+
+*Rule.*  8 or more fewer and three to one: the other six development pages (1, 4, 5, 6, 7, 10) as a
+confirmation with the same brief; if the rate holds there, the stage goes on the notebook's 110 pages, and I say
+what it costs before the first reader of that run starts.  2 or fewer: the reader is closed for the notebook's
+words as well, on a measurement and not on an estimate.  In between: I read what was repaired and broken (these
+are development pages), revise the brief once at most, and confirm on fresh development pages.  The draft is a
+working draft: every change counted as broken is read against the photograph by me before it is called an error.
+Estimated cost 200 to 260 thousand tokens.
