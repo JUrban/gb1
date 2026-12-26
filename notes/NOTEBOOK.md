@@ -12421,3 +12421,27 @@ the ending than the text and image readers already used.  That is H18 again, now
 frames hold more than the stored alternatives did (29 % against 12 % for other words), but a judge would have to
 look at ten candidates at every doubtful word to gain a quarter of the other-word places, about 1 word in 100;
 with the judges' measured false choices on words that are neither (3 and 6 of 32) that does not pay.
+
+## H32 registered: does the kind of a word (had the reader an outline of it?) sort the notebook's errors too (26 Dec 2026, 06:05; nothing run yet; CPU only)
+
+*Why.*  The readers cannot lower the count further (H27 to H31), so what the edition can still do for its reader
+is say better *where* it is likely to be wrong.  On 1929/30 that was W7: a word whose spelling the image reader
+had no labelled outline of is right far less often, and the edition of the machine-read rows prints such a word
+with a raised question mark.  For the notebook the code says "the table was not tested there", and the notebook's
+edition prints its class-M words plain.  The notebook has a key on 24 blocks; the test is free.
+
+*Design* (`scripts/ms1927/word_kind.py`).  The chain's words of the notebook pages that hold a block of the
+draft, before collation (the class belongs to the chain's word), each with the probability it came with and
+with the probability of the 1929/30 table for its category and kind (`config/look_again_calibration_kind.json`,
+fitted on folds 0 to 2 of 1929/30, nothing of 1927 in it; kind by the transcription of 1929/30, which is what the
+notebook's gallery was cut from).  Right or wrong by a plain alignment with the draft; a run of three or more
+words that only the reading has is not scored (the draft has no text there).  Development blocks 1 to 10 and the
+fifteen held-back blocks apart; of the held-back ones only sums are printed.
+
+*Expected.*  Known words right at 88 % or more, new words at 68 to 80 %; log loss lower with the kind on both
+sets; of the errors, the 15 % least sure words hold more with the kind than without.
+
+*Rule.*  The kind goes into the notebook's edition (a class-M word under 0.80 gets the raised question mark, as
+in 1929/30; no word changes) if on the held-back blocks and on the development blocks alike (a) the log loss
+with the kind is lower and (b) within class M new words are right at least 8 points less often than known ones.
+If it holds, the same rule is proposed for the 1934 reading as a sealed addendum, not applied by me now.
