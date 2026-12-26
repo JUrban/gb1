@@ -1021,12 +1021,16 @@ def cmd_pairs(a):
         rng.shuffle(its); k = max(1, round(len(its) / a.per)) if its else 0
         for r in range(k):
             rd = f"{a.out}/readers/{'d' if ms == '1927' else 'p'}{r + 1:02d}"; os.makedirs(f"{rd}/items"); rows = []
+            link_tree(a.gallery2, f"{rd}/gallery", own_patterns([(it["page"], None) for it in its[r::k]]) if ms == "2930" else ())
+            os.makedirs(f"{rd}/tools"); shutil.copyfile(f"{HERE}/config/scholar_tools/compare.py", f"{rd}/tools/compare.py")
             for it in its[r::k]:
                 n += 1; iid = f"i{n:04d}"; flip = rng.random() < 0.5; A, B = (it["y"], it["x"]) if flip else (it["x"], it["y"]); cA, cB = (it["cy"], it["cx"]) if flip else (it["cx"], it["cy"])
                 word = it["sub"] != "formula"
                 if "$" not in A and "$" not in B:
                     A, B = A.lower(), B.lower()
                 pair_sheet(f"{rd}/items/{iid}.png", it["parts"], [(f"A: {A}" if word else "A: see items.tsv", cA), (f"B: {B}" if word else "B: see items.tsv", cB)])
+                for f in it["parts"]:
+                    shutil.copyfile(f, f"{rd}/items/{iid}_{os.path.splitext(os.path.basename(f))[0][-1]}{os.path.splitext(f)[1]}")
                 rows.append("\t".join([iid, it["sub"], A, B, it["line"]]))
                 key[iid] = dict(source=it["source"], sub=it["sub"], page=it["page"], tid=it["tid"], A=A, B=B, x="B" if flip else "A", right=None if it["right"] is None else ("A" if (it["right"] == "y") == flip else "B"),
                                 cert=it.get("cert"), reader=it.get("reader"), ms=ms, packet=os.path.basename(rd)); summary[f"{ms} {it['source']} {it['sub']}"] += 1

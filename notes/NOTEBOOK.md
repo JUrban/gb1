@@ -13225,3 +13225,13 @@ questions put by a reader of the whole lecture, an arm that was told the expecte
 reach the expected answer equally often (12 of 21 each) and agree wherever both decide (12 of 12).  If you have a
 reader whose errors are independent of ours (another model, or your human reader), the 135 two-word places of the
 development blocks would be the cheapest place to learn something: I can send the item list without the key.
+
+### H39, amended before the start (26 Dec 2026, 11:47)
+
+Counting the built items showed that for 62 of the 135 places of 1927 the expert-labelled gallery has no cutting of
+either word (both: 41, one: 32); for the 1929/30 doubts both words have cuttings in 89 of 159, one in 63.  An item
+with no cutting would test only what the referee knows of the script unaided.  So each packet also gets the whole
+expert-labelled gallery (for 1929/30 packets without the pages of the packet's items) and the compare tool, and the
+brief says to look up words that share the beginning or the ending where a word has no cutting of its own, and to
+answer "cannot tell" where the outline shows no stroke for either ending.  Items, key, measures, expectations and
+decision rules are unchanged.  The packets came out as 4 for 1927 and 11 for 1929/30: 15 referees, not 16.

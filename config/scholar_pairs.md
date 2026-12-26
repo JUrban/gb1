@@ -9,8 +9,8 @@ plausible mistake; sometimes nobody knows.  Both readings were made by readers w
 ## Rules
 
 Open nothing outside your folder and write nothing outside it (no temporary folder either).  No network, no git,
-no sub-agents.  The only program you may run is `/project/rocm-venv/bin/python -I -B` (with PIL), on a script you
-wrote into your folder or with `-c`, for example to enlarge a piece of an item's picture.  Keep the output of
+no sub-agents.  The only program you may run is `/project/rocm-venv/bin/python -I -B` (with PIL): on
+`tools/compare.py`, on a script you wrote into your folder, or with `-c`.  Keep the output of
 commands short.  Never leave a command waiting for input; never end a command with a bare `cat` or an unclosed
 here-document.  Look at images with your file-reading tool.
 
@@ -26,6 +26,15 @@ here-document.  Look at images with your file-reading tool.
   word from *other* pages, where the folder has any (none: no cutting exists; that says nothing against the
   word).  The cuttings were cut by a machine: one may be shifted or carry a piece of a neighbour, and one in
   twenty is a different word.  Trust two that agree.
+* `items/iNNNN_a.png` (and `iNNNN_b.png` for a wide row): the pieces of the row by themselves, for enlarging.
+* `gallery/index.json`: spelling (lower case, letters only) → files of cuttings in `gallery/`, from pages that an
+  expert has read (the pages of your items are left out).  `tools/compare.py`:
+
+      /project/rocm-venv/bin/python -I -B tools/compare.py look.png items/i0123_a.png 0.30 0.55 wort1 wort2 wort3
+
+  puts the piece of the row between 30 % and 55 % of its width, enlarged, above the cuttings of each word you
+  name.  Use it where A or B has no cutting of its own: look up words that share a part with it (the same
+  beginning, the same ending) with a line of Python on the index.
 * `notation/`: how he writes letters and signs in formulas (`notation.md` and two pictures).  Read it before the
   first formula item.
 
@@ -37,7 +46,9 @@ here-document.  Look at images with your file-reading tool.
    length, where it ends.  This shorthand leaves out most vowels and many endings.
 3. Compare with the cuttings of A and of B: same strokes in the same order, same position on the line, same
    length?  Where a word has no cutting, ask which strokes of the outline would be which sounds of that word.
-   Enlarge the place with a few lines of PIL when the picture is too small.
+   Enlarge the place when the picture is too small.  Where A and B differ only in an ending, look at how he
+   writes each ending in two or three other words, and whether the outline has such a stroke at its end; this
+   shorthand often writes no ending at all, and then the answer is `cannot tell`.
 4. For a formula: read the signs at the place one by one from the ink (letters, indices, bars, brackets, dots),
    then see which typing has them.  For `missing`: is there ink at the mark that the row as read does not
    account for, and can it be what the other reading says?
