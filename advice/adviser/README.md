@@ -79,7 +79,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [be9c7809](https://github.com/JUrban/gb1/commit/be9c7809).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [dbfb1a1f](https://github.com/JUrban/gb1/commit/dbfb1a1f).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+
+[Can the reader fix this blank with one word?](65-blanks/README.md) On the 1927 proxy, 49 of 201 flagged words admit no improving one-word answer. On 1929/30, 17 of 39 improvable internal gaps fall between two required words. Includes an aggregate H37–H39 overlap check for the scoring host.
 
 [Which claim would break if that mark were ∨?](64-replacement/README.md) Both readings of 28.03 are tautologies. Only & passes both of Bernays’s tests. At 28.18–20, two marks are logically interchangeable and ink alone separates all six occurrences.
 
