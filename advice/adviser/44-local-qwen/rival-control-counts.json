@@ -1,0 +1,116 @@
+{
+  "scores": {
+    "image": {
+      "rows": 97,
+      "initial": 188,
+      "errors": 185,
+      "changed": 6,
+      "helped": 4,
+      "harmed": 1,
+      "neutral": 1,
+      "saved_by_run": [
+        1,
+        0,
+        0,
+        2,
+        1,
+        -1
+      ]
+    },
+    "rotated": {
+      "rows": 97,
+      "initial": 188,
+      "errors": 187,
+      "changed": 6,
+      "helped": 3,
+      "harmed": 2,
+      "neutral": 1,
+      "saved_by_run": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ]
+    },
+    "original": {
+      "rows": 97,
+      "initial": 188,
+      "errors": 184,
+      "changed": 6,
+      "helped": 5,
+      "harmed": 1,
+      "neutral": 0,
+      "saved_by_run": [
+        1,
+        0,
+        0,
+        2,
+        1,
+        0
+      ]
+    }
+  },
+  "orders": {
+    "image": {
+      "failed": 0,
+      "prompt_tokens": 425956,
+      "completion_tokens": 88949,
+      "seconds": 2437.84,
+      "both_unsure": 37,
+      "one_unsure": 36,
+      "both_draft": 64,
+      "both_rival": 17,
+      "always_A": 7,
+      "always_B": 9
+    },
+    "rotated": {
+      "failed": 0,
+      "prompt_tokens": 425956,
+      "completion_tokens": 87706,
+      "seconds": 2413.83,
+      "both_unsure": 39,
+      "one_unsure": 45,
+      "both_draft": 56,
+      "both_rival": 16,
+      "always_B": 10,
+      "always_A": 4
+    }
+  },
+  "correct_vs": {
+    "rotated": {
+      "wins": 3,
+      "losses": 1,
+      "tied": 93,
+      "savings": 2,
+      "same_changes": 9,
+      "different_changes": 15,
+      "different_scored": 6
+    },
+    "original": {
+      "wins": 0,
+      "losses": 1,
+      "tied": 96,
+      "savings": -1,
+      "same_changes": 12,
+      "different_changes": 9,
+      "different_scored": 2
+    }
+  },
+  "decision": {
+    "savings_by_run": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      -1
+    ],
+    "qualified": false
+  },
+  "same_as_original": 161,
+  "stable": true,
+  "changed_picks": 96,
+  "retries": 0
+}

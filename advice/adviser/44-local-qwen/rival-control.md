@@ -104,5 +104,44 @@ of the three picks and a missing reply, and 961 short sequence pairs.
 
 ```bash
 (cd "$D" && python -B -m unittest -q test_control_recount)
-python -B "$D/control_recount.py" --packet "$PACKET" --out "$OUT" --data "$DATA"
+python -B "$D/control_recount.py" --packet "$PACKET" --out "$CONTROL" --data "$DATA"
 ```
+
+## The correct strip missed the target by one word
+
+**Stop here for this intervention.** On 545 words the fresh correct
+image saved three errors over leaving strict alone (188 to 185).
+The required saving was four. It beat the wrong image by two, winning
+three physical runs and losing one. The paired savings were +1, 0,
+0, +1, +1, −1. An independent calculation from the raw picks confirmed
+both totals, the numbers of edits and all six differences. The
+original correct-image arm reached 184 on these pages. Repeating it
+does not supply a second sample of handwriting.
+
+[Sealed aggregate report](rival-control-counts.json)
+
+| Quantity | Own image again | Different row |
+|---|---:|---:|
+| Word errors on 97 scored rows | 185 | 187 |
+| Scored edits helping / harming / neutral | 4 / 1 / 1 | 3 / 2 / 1 |
+| Both orders choose the rival, of 170 | 17 | 16 |
+| Both keep the draft | 64 | 56 |
+| Both abstain | 37 | 39 |
+| One abstains | 36 | 45 |
+| Both choose the same letter despite reversed words | 16 | 14 |
+| Prompt tokens | 425,956 | 425,956 |
+| Generated tokens | 88,949 | 87,706 |
+
+Changing the strip changed 15 of 170 edit decisions. Of the six
+that could be scored, three favoured the correct strip, one favoured
+the other strip and two tied. The fresh correct arm reproduced
+161/170 of the earlier binary actions, above the 160 requirement,
+but only **12 of 21** rows changed in either run were changed in both.
+Individual picks differed on 96/340 presentations of the same
+questions. The serving order and batches differed. This variation
+limits any claim about what the model saw in the ink.
+
+The two-slot reading took 2,440.0 seconds for 680 calls, with zero
+failures and no retries. Per-arm seconds in the report sum overlapping
+requests. All 680 answers and the older comparison replayed offline.
+No notebook or production reading changed.
