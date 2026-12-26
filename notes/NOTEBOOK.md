@@ -15388,3 +15388,8 @@ badly (one entry of 18 beside three of 0 and 1), so I should give it by proof, a
 mender's brief a fifth duty, to mend each or say why not, scored like the steps.  It needs its own planted
 control (a proof with a check made empty on purpose) before it is adopted, and readers, which I do not start
 today.
+
+*(Added 16:42 UTC.)*  How common the construction is, by a crude text screen over every distinct `run_all.py`
+of the loop: the words `is None or` stand in 20 of 281 programs of 1929/30 and 1927 (11 reader folders) and in
+6 of 79 of 1934 (6 folders).  The words can stand in sound code as well; I have read only t18's.  It gives the
+list of programs a run on weak checks would start from, no more.
