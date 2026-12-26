@@ -13509,8 +13509,10 @@ exact, before any reader has run:
 * "Rows that carry a first-round decision" means a `change`, `doubt` or `open` of the first reader; a row where
   the first reader only wrote `keep` can carry a plant.  (With `keep` counted as a decision only 19 plants in 8
   units were possible, all on transcribed rows.)
-* The build gives **26 plants in 11 units**: 20 on transcribed rows (letter 6, bar 6, sign 8) and 6 on machine-read
-  rows (letter 3, bar 2, sign 1).  The other 19 units hold no free tautology.  For 25 plants `whole.md` shows the
+* The build gives **26 plants in 11 units**: 12 on transcribed rows (letter 5, bar 2, sign 5) and 14 on machine-read
+  rows (letter 6, bar 3, sign 5), as the build script counts them.  (The first version of this note, pushed in
+  `a9176fe`, gave a split that I had written down before the script printed it; it was wrong and is replaced
+  here, still before any reader has run.)  The other 19 units hold no free tautology.  For 25 plants `whole.md` shows the
   planted formula as `text.md` does; for one (p. 21, r17.1) the row could not be matched in `whole.md`, which still
   shows the original there: that plant is reported separately.  On a machine-read row "the original" is the
   chain's formula, which the first reader kept.
