@@ -16,8 +16,10 @@ import collate as C, scholar_pages as SP   # noqa: E402
 from correct import pairs                   # noqa: E402
 
 
-def kinds(r, h):
-    """Counter of the kinds, and the places as (kind, draft's word(s), reading's word(s))."""
+def kinds(r, h, either=False):
+    """Counter of the kinds, and the places as (kind, draft's word(s), reading's word(s)).  The unpaired word must
+    stand on the side on which it is joined (the word before in front, the word after behind); `either` is the
+    count as it was until 26 Dec 2026, which took both orders (the adviser's note 59-argument)."""
     pr = pairs(r, h); K = collections.Counter(); out = []; used = set()
     hit = [n for n, (i, j) in enumerate(pr) if i is not None and j is not None and r[i] == h[j]]
     lo, hi = (hit[0], hit[-1]) if hit else (0, -1)
@@ -27,8 +29,9 @@ def kinds(r, h):
         x, y = r[i], h[j]; kind = None
         for m in (n - 1, n + 1):                                  # the unpaired neighbour that completes the longer word
             if 0 <= m < len(pr) and m not in used:
-                a, b = pr[m]
-                if a is None and b is not None and (h[b] + y == x or y + h[b] == x) or b is None and a is not None and (r[a] + x == y or x + r[a] == y):
+                a, b = pr[m]; join = (lambda u, v: u + v) if m < n else (lambda u, v: v + u)       # the neighbour before is joined in front
+                if either and (a is None and b is not None and (h[b] + y == x or y + h[b] == x) or b is None and a is not None and (r[a] + x == y or x + r[a] == y)) \
+                        or a is None and b is not None and join(h[b], y) == x or b is None and a is not None and join(r[a], x) == y:
                     used.add(m); kind = "division"; break
         if kind is None:
             kind = "another form (same first four letters)" if x[:4] == y[:4] else "one word contains the other" if x in y or y in x else "another word"
@@ -45,12 +48,13 @@ def kinds(r, h):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("run"); ap.add_argument("dirs"); ap.add_argument("--blocks", required=True); ap.add_argument("--map", default=SP.M)
-    ap.add_argument("--min", type=int, default=60); ap.add_argument("-v", action="store_true"); a = ap.parse_args()
+    ap.add_argument("--min", type=int, default=60); ap.add_argument("-v", action="store_true"); ap.add_argument("--either", action="store_true", help="the count as it was: the joined word in either order")
+    a = ap.parse_args()
     C.setup(a.run, a.map, key=True); ED = C.all_edits(a.dirs.split(",")); T = collections.Counter()
     for b in [int(x) for x in a.blocks.split(",")]:
         e, N, A, _ = SP.block_state(b, ED, a.min)
         r = C.S.words(C.a.refnc[b]); h = [w for n in C.block_pages(b) for w in C.wordlist(A[n])]
-        K, out = kinds(r, h); T.update(K); T["words of the draft"] += len(r); T["differences by the scorer"] += e
+        K, out = kinds(r, h, a.either); T.update(K); T["words of the draft"] += len(r); T["differences by the scorer"] += e
         if a.v:
             print(f"block {b}:", [(k, x, y) for k, x, y in out])
     for k, v in T.most_common():

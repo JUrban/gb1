@@ -2024,7 +2024,8 @@ def cmd_referee(a):
             continue
         c = next(([y.strip() for y in l.split("\t")] for l in open(f"{src}/verdict.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3), ["", ""])
         v = c[1].lower().strip("`* ")
-        if not v.startswith(("proved", "refuted", "sound", "claim fails")):      # an argued item (H62) is refereed when it claims a proof or a countermodel
+        hand = x["kind"] == "argue" and len(c) > 3 and c[3].lower().startswith("hand proof")    # an answer of another verdict that hands in a proof of its own
+        if not v.startswith(("proved", "refuted", "sound", "claim fails")) and not hand:      # an argued item (H62) is refereed when it claims a proof or a countermodel
             T[f"{x['kind']} items left out: the verdict claims no proof ({v[:30]})" if x["kind"] == "argue" else "compute items left out: verdict partly or not reached"] += 1; continue
         if a.planted:
             fw = next((f"{b}/flaw/{x['reader']}" for b in flawfrom if os.path.exists(f"{b}/flaw/{x['reader']}/answer_flawed.md")), None)

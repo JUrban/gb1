@@ -632,3 +632,14 @@ def test_words_out_of_the_order_of_their_numbers_are_moved_as_they_stand_and_a_r
         assert C.a.out_of_order == []                               # words in their order: no place
     finally:
         C.a.out_of_order = None
+
+
+def test_a_divided_word_counts_as_division_only_in_the_order_of_reading():
+    # the adviser's note 59-argument: "der bau haus hier" against "der hausbau hier" is no division
+    import difference_kinds as DK
+    K, _ = DK.kinds("die grössenreihe ist".split(), "die grössen reihe ist".split())
+    assert K["division"] == 1 and K["word only the reading has"] == 0
+    K, _ = DK.kinds("der hausbau hier".split(), "der bau haus hier".split())
+    assert K["division"] == 0
+    K, _ = DK.kinds("der hausbau hier".split(), "der bau haus hier".split(), either=True)
+    assert K["division"] == 1                                    # as it was counted before

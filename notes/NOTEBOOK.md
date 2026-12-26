@@ -16222,3 +16222,22 @@ argument", never into the transcription.  (4) 1927 and 1934 follow only if (1) h
 tables and, for whoever reads it later, the answer itself.  The readers are of the family that read the pages,
 so a reading they confirm is a second reading of that family.  What they say about the literature is from
 memory and is to be marked so.
+
+
+## H62, a departure registered before any referee is built: an answer that hands in a proof is refereed whatever its verdict (26 Dec 2026, 20:37 UTC)
+
+The first two readers are back (the completeness question; the two definitions of infinity; 200,548 and 182,117
+tokens; logs clean).  Both verdicts are `posed as a question`, at 90 and 82, and both answers contain what the
+rule of the registration did not foresee: a proof of the reader's own for the answer to the question (a
+completeness proof assembled from parts the lecture has, with the one principle it lacks named; proofs of both
+directions for the definitions of infinity and an argument that one direction is not derivable without a choice
+principle).  The rule sent only `sound …` verdicts to referees.  Left as it is, the most far-reaching claims of
+the run would go unchecked.  So, before any referee folder exists: **every answer whose line says `hand proof`
+goes to two referees, one of each model**, with the brief `config/scholar_referee_argue.md` (the second brief's
+table of steps, and a third question for every step: is it where the reader says it is, on the page or
+supplied).  Nothing else of the registration changes.  No count of the run has been made yet.
+
+One other thing while reading the two answers: the reader of the completeness question entered a doubt on a
+transcribed row (p. 120 r05.12: the transcription's bracketed, queried word is a cancelled false start, by the
+strokes) and says itself that it knew the earlier readers' opinion when it looked.  It goes to the doubts list
+as one reading of this family, as registered.
