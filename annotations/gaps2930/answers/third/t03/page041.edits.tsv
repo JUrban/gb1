@@ -1,0 +1,9 @@
+r04	formula	1	$\mathfrak{A} \to (\mathfrak{A}' \to \mathfrak{B})$	92	
+r04	formula	5	$A \to (B \to A)$	92	
+r05	formula	1	$\underline{\mathfrak{A} \to (\mathfrak{A}' \to \mathfrak{C})}$	92	line drawn under it
+r05	insert	after 1	$A \to (B \to B)$	92	second formula at the right of the row, no mark
+r07	formula	1	$A \to (B \to A \& B)$	95	
+r12	formula	1	$(p \& (q \vee r)) \to (p \& q) \vee (p \& r)$	95	
+r15	formula	3	$w, f, a, b, c$	85	a small sign like = (perhaps struck) stands before w
+r15	formula	9	$w$	92	
+r24	formula	1	$A \to w, f \to A, w \to A \vee \overline{A}, A \& \overline{A} \to f$	92	

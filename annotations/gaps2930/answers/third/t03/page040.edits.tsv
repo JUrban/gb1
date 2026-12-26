@@ -1,0 +1,5 @@
+r24	formula	1	$(B \to A) \to ((C \to A) \to (B \vee C \to A))$	95	
+r19	formula	1	$\underline{\mathfrak{A} \to \mathfrak{C}}$	90	left schema, own line under it
+r19	insert	after 1	$\underline{\mathfrak{C} \to \mathfrak{A}}$	90	right schema of the row, own line
+r20	formula	1	$\mathfrak{A} \to \mathfrak{B} \& \mathfrak{C}$	90	
+r20	insert	after 1	$\mathfrak{B} \vee \mathfrak{C} \to \mathfrak{A}$	90	right formula of the row

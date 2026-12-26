@@ -1,0 +1,8 @@
+r14	formula	1	$(y) A(y) \to A(b)$	95	
+r17	insert	after 0	$y$	65	single letter in the added line above the struck words
+r17	insert	after 1	$\mathfrak{B}(b)$	80	no mark in the reading
+r24	insert	after 2	$\mathfrak{B}^*(a)$	65	in the lower left addition, closed by a bracket
+r24	insert	after 2	$x$	65	x before the sign read as bzw
+r24	insert	after 3	$y$	70	y after that sign
+r24	formula	6	$x$	80	
+r24	formula	8	$\mathfrak{B}^*$	85	

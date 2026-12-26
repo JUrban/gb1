@@ -24,18 +24,18 @@
   "05": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\& (\\overline{A_{13}} \\vee \\overline{A_{32}} \\vee A_{12})$?]",
+   "text": "$\\& (\\overline{A_{13}} \\vee \\overline{A_{32}} \\vee A_{12})$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": true
   },
   "07": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\vdots$?]",
+   "text": "$\\vdots$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": true
   },
@@ -69,9 +69,9 @@
   "12": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\vdots$?]",
+   "text": "$\\vdots$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": true
   },
@@ -217,6 +217,16 @@
   "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 17 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 17.  5 formulas only the second reader has are listed below the table.",
   "",
   "Only in the second reading: l09 $\\vdots$; l15 $A_{2 n_2}, \\dots, A_{k n_k}$; l18 $A_{n_2, n_3} \\quad n_2 \\neq n_1, 1$; l19 $n_3 \\neq n_2, n_1, 1$; l24 $A_{32} \\cdot A_{21}$.",
+  ""
+ ],
+ "third": [
+  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (3 of 3 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (0), another formula (0) or none (0), the mark stays.",
+  "",
+  "| row | first reading (printed) | second reading | third reading | now |",
+  "|---|---|---|---|---|",
+  "| l05 | $\\& (\\overline{A_{13}} \\vee \\overline{A_{32}} \\vee A_{12})$ | $\\& (\\overline{A_{13}} \\vee \\overline{A_{32}} \\vee A_{12})$ | $\\& (\\overline{A_{13}} \\lor \\overline{A_{32}} \\lor A_{12})$ | printed plain |",
+  "| l07 | $\\vdots$ | $\\vdots$ | $\\vdots$ | printed plain |",
+  "| l12 | $\\vdots$ | $\\vdots$ | $\\vdots$ | printed plain |",
   ""
  ]
 }

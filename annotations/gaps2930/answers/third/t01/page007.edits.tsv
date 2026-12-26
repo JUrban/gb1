@@ -1,0 +1,8 @@
+r02	formula	1	$(A \& B \& C) \lor (B \& C \& D)$	95	
+r05	formula	1	$(A \lor B) \& B$	95	small dots under A, B, B not typed
+r05	formula	6	$B$	97	
+r06	formula	1	$(A \& B) \lor B$	95	
+r06	formula	6	$B$	97	
+r14	formula	1	$(A \to B) \& (B \to A)$	97	
+r15	formula	1	$(\overline{A} \lor B) \& (\overline{B} \lor A)$	96	
+r16	formula	1	$(\overline{A} \& \overline{B}) \lor (B \& \overline{B}) \lor (\overline{A} \& A) \lor (B \& A)$	93	

@@ -1,0 +1,9 @@
+r11	formula	1	$\underline{+ (A)}$	80	also framed as r09; stroke under it
+r11	insert	after 1	$+ (A \& \overline{B})$	95	conclusion under the stroke
+r11	insert	after 1	$\underline{- (A \& \overline{B})}$	92	right column premise; its conclusion is r13
+r12	formula	1	$\underline{- A}$	88	also framed as r10; no brackets; stroke under it
+r12	insert	after 1	$- (A \& B)$	92	conclusion under the stroke
+r12	insert	after 1	$\underline{+ (A \& B)}$	92	second small schema; its conclusion is r14
+r13	formula	1	$- (A)$	95	the large closing bracket after it closes the bracket of the text
+r14	formula	1	$+ A$	92	no brackets
+r27	formula	1	$(f(u) + g(u))(f(u) - g(u)) = f^2(u) - g^2(u)$	92	argument letter u could be n

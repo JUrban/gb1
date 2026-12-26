@@ -1,0 +1,36 @@
+p012_l09	[Falsity?]
+p039_l16	$a_{\frac{p}{q}} \to a_{\frac{p'}{q'}}$ for $\frac{p}{q} < \frac{p'}{q'}$ [thus?] e.g.
+p049_l22	III.
+p050_l05	IV. [$\overline{P} \to \overline{M}$?] $P \to M$
+p074_l34	the formulas do not hold if $(x)$ with $\vee$ $(Ex)$ with $\&$ are taken together.
+p075_l14	$(x) A(x) \to A(a)$ (1a), (1b) together [give?]
+p075_l16	(2a) $(Ex) \overline{A(x)} \to \overline{(x)} A(x)$ (2a), (2b) together give
+p076_l12	$(x) A(x) \sim (x) \overline{\overline{A}}(x)$, likewise for $(Ex)$.
+p076_l22	$(x)(\mathfrak{A} \vee \mathfrak{B}(x))$ convertible into [$\mathfrak{A} \vee (x) \mathfrak{B}(x)$?]
+p077_l18	and [this?] follows without further ado from
+p095_l19	likewise it results that [a?] formula
+p099_l10	number not yet used for naming, thus with $2$ or with $3$.
+p099_l11	let us assume $u_{111}$ is $2$, $v_{111}$ is $3$.
+p104_l16	“next following of $a$: “ $(a)$”.
+p105_l05	every number has a “predecessor”. “ $\Phi$” appears alongside “ $\varepsilon$” and “ $=$”
+p105_l16	what does it mean: “ $b$ is a function that is defined in a set”?
+p106_l07	Theorems: if $\mathfrak{A}(x, y, z)$ is a proposition which, for fixed $x, y$,
+p106_l10	which for $0$ has the value $a$ and for all $y$, where still $(y)$ to the
+p106_l15	Definition of “number up to $x$”: “¤ belongs as element to
+p107_l15	Fractions. ordered pairs of numbers $\neq 0$.
+p108_l16	separate the “set- things”; these are $A$ - things
+p108_l24	existence axioms: 1) [$(Ex) (A(x) \& (y) (A(y) \to \overline{y \varepsilon x}))$?]: “ $0$”.
+p108_l26	2) Adjunction of a thing “ $a + (b)$”.
+p109_l10	“ $z$ is the pair which has $x$ as first, $y$ as second element”.
+p109_l21	Identity “ $=$” for $A$ and $B$ - things. $\Phi(a,b,c) \& b = b' \to \Phi(a,b',c)$
+p109_l28	( $\Gamma$ -things
+p110_l11	of all pairs where the first element belongs to $m$, the second to $n$.
+p110_l18	there is a set of pairs where as first elements all $A$ - things different from 0
+p111_l01	IV.
+p111_l12	to an $A$ - thing $a$ have the $\varepsilon$ - relation, and each of these things occurs
+p111_l14	likewise an $A$ - thing $b$, so that the things of the range (Nachbereich) are precisely those things
+p112_l07	$m$, $n$ produce with the help of the intersection and remainder set.
+p115_l07	correspondingly for the existential quantifier (Seinszeichen) in the disjunction. Formation of the negation.
+p116_l12	for $A(c)$ substitution: $a = c$; in this way we get
+p116_l14	from this we get: $(X)(X(a) \to X(b)) \to a = b$.
+p124_l03	(“$B$, $C$ yield a cut [on?] order $A$”)

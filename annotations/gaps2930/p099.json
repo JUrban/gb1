@@ -46,7 +46,8 @@
    "doubtful_formulas": 0,
    "marks_left": 0,
    "words_changed": true,
-   "at_marks": null
+   "at_marks": null,
+   "english": "number not yet used for naming, thus with $2$ or with $3$."
   },
   "11": {
    "kind": "U",
@@ -56,7 +57,8 @@
    "doubtful_formulas": 0,
    "marks_left": 0,
    "words_changed": true,
-   "at_marks": null
+   "at_marks": null,
+   "english": "let us assume $u_{111}$ is $2$, $v_{111}$ is $3$."
   },
   "17": {
    "kind": "U",
@@ -119,6 +121,10 @@
  },
  "second": [
   "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 6 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 6.",
+  ""
+ ],
+ "third": [
+  "English of l10, l11 in block F: claude-sonnet-5-6, with the edition's translation guide and its structural check (formulas, marks and doubt marks survive); these rows are new or changed in this pass and the edition's own translator has not seen them.",
   ""
  ]
 }

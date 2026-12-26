@@ -1,0 +1,4 @@
+r02	formula	5	$(Ex)(y) \mathfrak{A}(x,y)$	93	
+r05	formula	7	$\mathfrak{A}(x,y)$	93	
+r11	formula	1	$\& B(x,x) \vee \overline{B(y,y)} \vee B(x,y) \vee \overline{B(y,x)})$	78	last two letters overwritten (A and B), B taken as final
+r14	formula	1	$[(Ex)(Ey)(A(x) \& A(y) \& x \neq y) \to (z) A(z)]$	80	struck sign after (Ey); (z) written above the arrow

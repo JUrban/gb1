@@ -1,0 +1,3 @@
+r03	formula	1	$(X)(EY)(x)((\overline{X(x)} \vee \overline{Y(x)}) \& (X(x) \vee Y(x)))$	72	opening double bracket and heavy retraced middle bracket
+r11	formula	1	$\to Y(x,z))$	65	frame also holds Y(x,y) \& Y(y,z) above, which the context row r10 already has
+r12	formula	1	$\& (x)(Ey)Y(x,y)]$	92	

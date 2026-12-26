@@ -140,7 +140,7 @@
   "applied": 23
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 12 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 8; of the other 4, 2 differ only in a letter that a third look settled (below) and are printed plain, 2 are printed as doubtful in the running text; the second reading is given here.",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 12 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 8; of the other 4, 2 differ only in a letter that a third look settled (below) and are printed plain, 2 were doubtful after this second reading (for what is printed now see the third reading below); the second reading is given here.",
   "",
   "| row | first reading | second reading | third look at one letter |",
   "|---|---|---|---|",
@@ -150,6 +150,14 @@
   "| l14 | $\\overline{A} \\vee B$ | no formula typed at this place |  |",
   "",
   "*Third look* (claude-opus-5-6; `scripts/ms1927/letters.py`): the two readings have `\\mathfrak{F}` and `F` at 5 places of this page.  A judge was shown the photographs of 3 rows and nothing typed about them, the two candidates without being told whose they are, and rows of other pages where both readers typed each (2 for `\\mathfrak{F}`, 1 for `F`).  Verdict: `\\mathfrak{F}` in 3 of 3 rows; the letter is printed so.",
+  ""
+ ],
+ "third": [
+  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (0 of 1 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (0), another formula (1) or none (0), the mark stays.",
+  "",
+  "| row | first reading (printed) | second reading | third reading | now |",
+  "|---|---|---|---|---|",
+  "| l03 | $\\mathfrak{C} \\to (\\mathfrak{C} \\to \\mathfrak{F})$ | $L \\to (L \\to F)$ | $\\mathfrak{L} \\to (\\mathfrak{L} \\to \\mathfrak{F})$ | marked as doubtful |",
   ""
  ]
 }

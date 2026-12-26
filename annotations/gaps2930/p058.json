@@ -169,18 +169,18 @@
   "26": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\mathfrak{U} \\& \\mathfrak{V} \\to (x)\\mathfrak{B}(x)$?]",
+   "text": "$\\mathfrak{U} \\& \\mathfrak{V} \\to (x)\\mathfrak{B}(x)$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": true
   },
   "27": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\mathfrak{U} \\to (\\mathfrak{V} \\to (x)\\mathfrak{B}(x))$?]",
+   "text": "$\\mathfrak{U} \\to (\\mathfrak{V} \\to (x)\\mathfrak{B}(x))$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": true
   }
@@ -196,7 +196,7 @@
   "doubt only, not applied": 6
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 17 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 14; the other 3 are printed as doubtful in the running text, and the second reading is given here.  2 formulas only the second reader has are listed below the table.",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 17 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 14; the other 3 were doubtful after this second reading (for what is printed now see the third reading below), and the second reading is given here.  2 formulas only the second reader has are listed below the table.",
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
@@ -205,6 +205,18 @@
   "| l25 | $\\mathfrak{A} \\to (x)\\mathfrak{B}(x) \\qquad \\mathfrak{U} \\& \\mathfrak{V} \\to \\mathfrak{B}(a)$ | $\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$ |",
   "",
   "Only in the second reading: l24 $\\mathfrak{U} \\to \\mathfrak{V} \\to \\mathfrak{B}(a)$; l25 $\\mathfrak{U} \\& \\mathfrak{V} \\to \\mathfrak{B}(a)$.",
+  ""
+ ],
+ "third": [
+  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (2 of 5 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (2), another formula (1) or none (0), the mark stays.",
+  "",
+  "| row | first reading (printed) | second reading | third reading | now |",
+  "|---|---|---|---|---|",
+  "| l06 | $\\mathfrak{A}(a)$ | $a$ | $a \\mathfrak{A}(a)$ | marked as doubtful |",
+  "| l24 | $\\mathfrak{A} \\to \\mathfrak{B}(a) \\qquad \\mathfrak{U} \\to \\mathfrak{V} \\to \\mathfrak{B}(a)$ | $\\mathfrak{A} \\to \\mathfrak{B}(a)$ | $\\mathfrak{A} \\to \\mathfrak{B}(a)$ | marked as doubtful |",
+  "| l25 | $\\mathfrak{A} \\to (x)\\mathfrak{B}(x) \\qquad \\mathfrak{U} \\& \\mathfrak{V} \\to \\mathfrak{B}(a)$ | $\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$ | $\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$ | marked as doubtful |",
+  "| l26 | $\\mathfrak{U} \\& \\mathfrak{V} \\to (x)\\mathfrak{B}(x)$ | $\\mathfrak{U} \\& \\mathfrak{V} \\to (x) \\mathfrak{B}(x)$ | $\\mathfrak{U} \\& \\mathfrak{V} \\to (x) \\mathfrak{B}(x)$ | printed plain |",
+  "| l27 | $\\mathfrak{U} \\to (\\mathfrak{V} \\to (x)\\mathfrak{B}(x))$ | $\\mathfrak{U} \\to (\\mathfrak{V} \\to (x) \\mathfrak{B}(x))$ | $\\mathfrak{U} \\to (\\mathfrak{V} \\to (x) \\mathfrak{B}(x))$ | printed plain |",
   ""
  ]
 }

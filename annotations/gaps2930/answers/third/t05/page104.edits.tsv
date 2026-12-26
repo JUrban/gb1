@@ -1,0 +1,4 @@
+r04	formula	5	$(Ex)(y)[y \varepsilon x \sim y \varepsilon a$	55	formula continues in r05; long line above taken as separator, not a negation bar; E retraced
+r05	formula	1	$\& (u)(A(u) \to y \varepsilon u)]$	68	closing brackets crowded
+r15	formula	12	$\mathfrak{D}$	85	
+r18	formula	1	$A(0) \& (x)(y) A(x) \& \mathfrak{Z}(x) \& (z)(z \varepsilon y \sim z = x) \to A(y)$	50	(y) and \& Z(x) inserted; slash after (y) may be a bracket; Z could be Latin

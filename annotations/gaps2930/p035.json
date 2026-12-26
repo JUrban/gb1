@@ -69,9 +69,9 @@
   "13": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$A \\to (B \\to R)$?] $\\mathfrak{P}_3$ [$= \\mathfrak{K}$?].",
+   "text": "[$A \\to (B \\to R)$?] $\\mathfrak{P}_3$ $= \\mathfrak{K}$.",
    "formulas": 3,
-   "doubtful_formulas": 2,
+   "doubtful_formulas": 1,
    "marks_left": 0,
    "formulas_only": true
   },
@@ -182,12 +182,12 @@
   "24": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "d.h. die [Formel?] [$\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$?] eine [eigentliche?]",
+   "text": "d.h. die [Formel?] $\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$ eine [eigentliche?]",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "at_marks": [
-    null
+    "$\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$"
    ],
    "words_changed": false
   }
@@ -203,7 +203,7 @@
   "doubt only, not applied": 4
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 19 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 13; the other 6 are printed as doubtful in the running text, and the second reading is given here.",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 19 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 13; the other 6 were doubtful after this second reading (for what is printed now see the third reading below), and the second reading is given here.",
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
@@ -213,6 +213,21 @@
   "| l14 | $R \\to (S \\to (T \\to (U \\to V)))$ | $R \\to (S \\to (T \\to (U \\to V))) \\quad \\mathfrak{P}_4$ |",
   "| l15 | $\\mathfrak{P}_{10}$ | no formula typed at this place |",
   "| l16 | $\\mathfrak{P}_{11}$ | no formula typed at this place |",
+  ""
+ ],
+ "third": [
+  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (2 of 8 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (4), another formula (0) or none (2), the mark stays.",
+  "",
+  "| row | first reading (printed) | second reading | third reading | now |",
+  "|---|---|---|---|---|",
+  "| l11 | $A \\to (B \\to (E \\to (F \\to T)))$ | $A \\to (B \\to (E \\to (F \\to T))) : \\mathfrak{P}_1$ | $A \\to (B \\to (E \\to (F \\to T))) : \\mathfrak{P}_1$ | marked as doubtful |",
+  "| l12 | $B \\to (C \\to (D \\to S))$ | $B \\to (C \\to (D \\to S)) \\quad \\mathfrak{P}_2$ | $B \\to (C \\to (D \\to S)) \\quad \\mathfrak{P}_2$ | marked as doubtful |",
+  "| l13 | $A \\to (B \\to R)$ | $A \\to (B \\to R) \\quad \\mathfrak{P}_3$ | $A \\to (B \\to R) \\quad \\mathfrak{P}_3$ | marked as doubtful |",
+  "| l13 | $= \\mathfrak{K}$ | $= \\mathfrak{K}$ | $= \\mathfrak{K}$ | printed plain |",
+  "| l14 | $R \\to (S \\to (T \\to (U \\to V)))$ | $R \\to (S \\to (T \\to (U \\to V))) \\quad \\mathfrak{P}_4$ | $R \\to (S \\to (T \\to (U \\to V))) \\quad \\mathfrak{P}_4$ | marked as doubtful |",
+  "| l15 | $\\mathfrak{P}_{10}$ | none or not compared | no formula typed at this place | marked as doubtful |",
+  "| l16 | $\\mathfrak{P}_{11}$ | none or not compared | no formula typed at this place | marked as doubtful |",
+  "| l24 | $\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$ | $\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$ | $\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$ | printed plain |",
   ""
  ]
 }

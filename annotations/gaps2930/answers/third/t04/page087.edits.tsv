@@ -1,0 +1,6 @@
+r04	formula	1	$A_{r\sigma}$	85	sigma looks like 6
+r04	formula	8	$\sigma = r+1$	90	
+r14	formula	4	$A_{r+1,1}$	90	
+r14	formula	6	$A_{r+1,2}, \dots, A_{r+1,r+1}$	88	
+r23	formula	3	$(x)(y)(z)(<(x,y) \& <(y,z)$	88	first < blotted; closing bracket is in r24
+r24	formula	1	$\to <(x,z))$	93	

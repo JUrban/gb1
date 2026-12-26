@@ -25,14 +25,16 @@ Working notes with every experiment, dead end and decision are in
   (`reports/gaps2930.md`).  The transcription leaves 1,310 rows out: 635 with shorthand, where the pages had a
   machine reading with every formula as a mark `¤`, and 675 that hold formulas only, where they had nothing.
   Two readers typed the formulas of all of them independently from the row photographs (the later stages of the
-  chain, which had only been run on the 1927 notebook): 1,319 formulas now stand on 92 pages, 146 of them
-  marked `[$…$?]` because a reader was unsure or the two typed differently.  On 87 transcribed rows hidden
+  chain, which had only been run on the 1927 notebook): 1,319 formulas now stand on 92 pages.  146 of them were
+  doubtful because a reader was unsure or the two typed differently; a third, blind reading cleared 68 of these
+  (where it is the first reading symbol for symbol), and 78 are marked `[$…$?]`.  On 87 transcribed rows hidden
   among the work, 80 formulas of four or more symbols were typed alike by both readers; 69 are the
   transcription's symbol for symbol, and of the other 11, looked at in the photographs, 8 are slips of the
   transcription (`notes/transcription_doubts.md`), 2 another way of typing the same ink and 1 a reader's miss.
   The same pass's changes to the *words* are not shown to help on the controls and are marked as one reader's.
-  Nobody has checked these rows against the manuscript.  5.97 million reader tokens and 0.10 million for a third
-  look at letters; no GPU.
+  The 36 rows whose words changed have English again.  Nobody has checked these rows against the manuscript.
+  5.97 million reader tokens and 0.10 million for a third look at letters, 1.15 million for the third reading
+  and 0.04 million for the English; no GPU.
 * **Does another training target help?  No** (`reports/probe_targets.md`): small readers on frozen features of
   another hand's recogniser, asked for a written-form key in place of the spelling, do not learn Bernays's hand
   from fewer lines and name fewer of the unseen words (spelling 16 %, consonant key 11 %); what moves unseen

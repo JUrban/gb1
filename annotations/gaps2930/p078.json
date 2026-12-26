@@ -195,7 +195,7 @@
   "applied": 19
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 17 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 15; the other 2 are printed as doubtful in the running text, and the second reading is given here.  2 formulas only the second reader has are listed below the table.",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 17 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 15; the other 2 were doubtful after this second reading (for what is printed now see the third reading below), and the second reading is given here.  2 formulas only the second reader has are listed below the table.",
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
@@ -203,6 +203,15 @@
   "| l07 | $\\to ((Ex) A(x) \\to (Ex) B(x))$ | $\\to ((x) A(x) \\to (x) B(x))$ |",
   "",
   "Only in the second reading: l07 $\\to ((Ex) A(x) \\to (Ex) B(x))$; l09 $A(a) \\to (x) A(x$.",
+  ""
+ ],
+ "third": [
+  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (0 of 2 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (2), another formula (0) or none (0), the mark stays.",
+  "",
+  "| row | first reading (printed) | second reading | third reading | now |",
+  "|---|---|---|---|---|",
+  "| l06 | $(x)(A(x) \\to B(x)) \\to ((x) A(x) \\to (x) B(x))$ | $(x) (A(x) \\to B(x))$ | $(x)(A(x) \\to B(x))$ | marked as doubtful |",
+  "| l07 | $\\to ((Ex) A(x) \\to (Ex) B(x))$ | $\\to ((x) A(x) \\to (x) B(x))$ | $\\to ((x) A(x) \\to (x) B(x))$ | marked as doubtful |",
   ""
  ]
 }

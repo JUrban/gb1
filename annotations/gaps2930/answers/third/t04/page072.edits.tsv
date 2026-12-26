@@ -1,0 +1,2 @@
+r22	formula	1	$A(a) \to (B \to A(a) \& B)$	93	
+r22	insert	after 1	$A(a) \to (B \to (Ex)(A(x) \& B))$	60	end runs downward out of the enlargement; number of closing brackets uncertain; inner argument could be a

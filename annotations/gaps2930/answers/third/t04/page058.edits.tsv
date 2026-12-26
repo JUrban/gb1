@@ -1,0 +1,8 @@
+r06	formula	5	$a \mathfrak{A}(a)$	65	small a before the German A; it may be meant as a separate a
+r06	formula	9	$\mathfrak{B}$	90	
+r24	formula	1	$\mathfrak{A} \to \mathfrak{B}(a)$	92	
+r24	insert	after 1	$\mathfrak{U} \to \mathfrak{V} \to \mathfrak{B}(a)$	75	second letter V heavily overwritten; short strokes under U and V taken as no bars
+r25	formula	1	$\mathfrak{A} \to (x) \mathfrak{B}(x)$	92	
+r25	insert	after 1	$\mathfrak{U} \& \mathfrak{V} \to \mathfrak{B}(a)$	75	short dash over U and dot over V, not typed as bars
+r26	formula	1	$\mathfrak{U} \& \mathfrak{V} \to (x) \mathfrak{B}(x)$	85	cramped
+r27	formula	1	$\mathfrak{U} \to (\mathfrak{V} \to (x) \mathfrak{B}(x))$	85	cramped

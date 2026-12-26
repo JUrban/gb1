@@ -1,0 +1,16 @@
+r05	formula	1	$\overline{P} \to \overline{M}$	94	IV. before it is a label
+r05	insert	after 1	$P \to M$	92	upper premise of the second schema
+r06	formula	5	$\underline{\overline{M} \to \overline{S}}$	90	stroke under it; a brace joins the schema
+r06	insert	after 5	$S \to P$	90	conclusion under the stroke
+r06	insert	after 5	$\underline{M \to \overline{S}}$	88	second schema; its conclusion lies in frame r07
+r11	formula	1	$+ (S \& \overline{P})$	92	right column under the stroke; the same formula at the left is struck
+r14	formula	1	$+ (S \& P)$	70	frame holds only the end, & P); the whole formula is typed, frame r13 overlaps it
+r24	insert	after 0	$P \to M$	88	small schema before the quoted word; no mark
+r24	insert	after 0	$\underline{M \to S}$	88	stroke under it
+r24	insert	after 0	$+ (S \& P)$	82	conclusion under the stroke
+r27	delete	2		55	no formula of its own: a struck column, barbara written sideways, and the formulas typed under r28
+r28	formula	1	$- (M \& \overline{P})$	90	a struck letter between M and &
+r28	insert	after 1	$- (M \& S \& \overline{P})$	92	
+r28	insert	after 1	$- (S \& \overline{M})$	92	second line
+r28	insert	after 1	$- (\overline{M} \& S \& \overline{P})$	92	second line
+r28	insert	after 1	$- (S \& \overline{P})$	92	right of the brace joining the two right formulas

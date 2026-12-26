@@ -1,0 +1,37 @@
+id	German
+p012_l09	[Falschheit?]
+p039_l16	$a_{\frac{p}{q}} \to a_{\frac{p'}{q'}}$ für $\frac{p}{q} < \frac{p'}{q'}$ [also?] zB
+p049_l22	III.
+p050_l05	IV. [$\overline{P} \to \overline{M}$?] $P \to M$
+p074_l34	die Formeln gelten nicht, wenn $(x)$ mit $\vee$ $(Ex)$ mit $\&$ zusammengenommen werden.
+p075_l14	$(x) A(x) \to A(a)$ (1a), (1b) zusammen [geben?]
+p075_l16	(2a) $(Ex) \overline{A(x)} \to \overline{(x)} A(x)$ (2a), (2b) zusammen geben
+p076_l12	$(x) A(x) \sim (x) \overline{\overline{A}}(x)$, ebenso für $(Ex)$.
+p076_l22	$(x)(\mathfrak{A} \vee \mathfrak{B}(x))$ überführbar in [$\mathfrak{A} \vee (x) \mathfrak{B}(x)$?]
+p077_l18	und [dieses?] folgt ohne weiteres aus
+p095_l19	ebenso ergibt sich, dass [eine?] Formel
+p099_l10	noch nicht zur Benennung gebrauchten Zahl, also mit $2$ oder mit $3$.
+p099_l11	nehmen wir an $u_{111}$ sei $2$, $v_{111}$ sei $3$.
+p104_l16	„nächstfolgende von $a$: „ $(a)$“.
+p105_l05	jede Zahl hat einen „Vorgänger“. „ $\Phi$“ tritt neben „ $\varepsilon$“ und „ $=$“
+p105_l16	was heißt: „ $b$ ist eine Funktion, die in einer Menge definiert ist“?
+p106_l07	Sätze: wenn $\mathfrak{A}(x, y, z)$ eine Aussage ist, die bei festem $x, y$,
+p106_l10	die für $0$ den Wert $a$ hat und für alle $y$, wo noch $(y)$ zum
+p106_l15	Definition von „Zahl bis $x$“: „¤ gehört als Element zu
+p107_l15	Brüche. geordnete Paare von Zahlen $\neq 0$.
+p108_l16	scheiden die „mengen- Dinge“; diese sind $A$ - Dinge
+p108_l24	existenzaxiome: 1) [$(Ex) (A(x) \& (y) (A(y) \to \overline{y \varepsilon x}))$?]: „ $0$“.
+p108_l26	2) Hinzunahme eines Dinges „ $a + (b)$“.
+p109_l10	„ $z$ ist das Paar, welches $x$ als erstes, $y$ als zweites Element hat“.
+p109_l21	Identität „ $=$“ für $A$ und $B$ - Dinge. $\Phi(a,b,c) \& b = b' \to \Phi(a,b',c)$
+p109_l28	( $\Gamma$ -dinge
+p110_l11	aller Paare, wo das erste Element zu $m$, das zweite zu $n$ gehört.
+p110_l18	es gibt eine Menge von Paaren, wo als erste Elemente alle von 0 verschiedenen $A$ - Dinge
+p111_l01	IV.
+p111_l12	zu einem $A$ - Dinge $a$ die $\varepsilon$ - Beziehung haben, und tritt jedes dieser Dinge
+p111_l14	ebenfalls ein $A$ - Ding $b$, sodass die Dinge des nachbereichs gerade diejenigen Dinge sind,
+p112_l07	$m$, $n$ mit Hilfe des durchschnittes und Restmenge herstellen.
+p115_l07	entsprechend für das Seinszeichen bei der Disjunktion. Bildung der Negation.
+p116_l12	für $A(c)$ Einsetzung: $a = c$; wir bekommen so
+p116_l14	daraus bekommen wir: $(X)(X(a) \to X(b)) \to a = b$.
+p124_l03	(„ $B$, $C$ liefern einen Schnitt [auf?] Ordnung $A$“)

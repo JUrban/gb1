@@ -1,0 +1,13 @@
+r11	formula	1	$\overline{M} \to \overline{P}$	95	left column, conclusion under the stroke
+r11	insert	after 1	$\overline{M} \to \overline{P}$	95	right column
+r16	formula	1	$\underline{S \to \overline{M}}$	55	S to M-bar also lies in frame r15; drop if typed there
+r16	insert	after 1	$S \to \overline{P}$	80	left conclusion under the stroke
+r16	insert	after 1	$\underline{+ (S \& \overline{M})}$	80	right column premise, stroke under it
+r16	insert	after 1	$a e e$	45	mood letters at the right of the line; may count as text
+r24	formula	1	$M \to P$	92	upper premise; a brace joins it with the next line; the conclusion S to P is in frame r25
+r24	insert	after 1	$\overline{M} \to \overline{S}$	90	lower premise, stroke under it
+r24	formula	9	$M$	92	
+r24	formula	11	$\overline{M}$	92	the V-like sign between the two is taken as word 10
+r31	formula	1	$\underline{M \to S}$	85	middle column, stroke under it
+r31	insert	after 1	$+ (S \& P)$	85	conclusion of the middle column
+r31	insert	after 1	$\underline{M \to S}$	80	right column; the conclusions of the left and right columns lie in frames r30 and r32

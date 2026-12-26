@@ -1,0 +1,26 @@
+r26	formula	1	$a\,b \to r$	92	frame r26 takes in the whole two-column derivation; the lines follow as inserts, left column first
+r26	insert	after 1	$b\,c\,d \to s$	80	left column, inside the r26 crop
+r26	insert	after 1	$r\,s \to u$	80	left column, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to u$	80	left column, inside the r26 crop
+r26	insert	after 1	$b\,c\,d \to s$	80	left column, inside the r26 crop
+r26	insert	after 1	$c\,d \to t$	80	left column, inside the r26 crop
+r26	insert	after 1	$s\,t \to v$	80	left column, inside the r26 crop
+r26	insert	after 1	$b\,c\,d \to v$	80	left column, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to u$	80	left column, inside the r26 crop
+r26	insert	after 1	$b\,c\,d \to v$	80	left column, inside the r26 crop
+r26	insert	after 1	$u\,v \to w$	80	left column, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to w$	80	left column, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to a$	75	right column of the vertical rule, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to b$	75	right column of the vertical rule, inside the r26 crop
+r26	insert	after 1	$a\,b \to r$	75	right column of the vertical rule, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to r$	75	right column of the vertical rule, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to b$	75	right column of the vertical rule, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to c$	75	right column of the vertical rule, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to d$	75	right column of the vertical rule, inside the r26 crop
+r26	insert	after 1	$b\,c\,d \to s$	75	right column of the vertical rule, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to s$	75	right column of the vertical rule, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to c$	75	right column of the vertical rule, inside the r26 crop
+r26	insert	after 1	$c\,d \to t$	75	right column of the vertical rule, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to t$	75	right column of the vertical rule, inside the r26 crop
+r26	insert	after 1	$a\,b\,c\,d \to s$	75	right column of the vertical rule, inside the r26 crop
+r32	formula	1	$a\,b\,c\,d \to d$	92	last d overwritten with a heavy stroke (looks partly like t)

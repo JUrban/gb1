@@ -1,0 +1,3 @@
+r05	formula	1	$\mathfrak{K}_{x,y}(a,b; A(x,y))$	80	
+r09	formula	1	$(EY)(Ex)(\mathfrak{Eind}_{u,v} Y(u,v) \& (y) \mathfrak{K}_{u,v}(x,y; Y(u,v)))$	68	x,y overwritten by u,v
+r13	formula	1	$M(A) \to M(B)$	55	M(A) lies left of the frame (in r12); struck word between; block is crossed through

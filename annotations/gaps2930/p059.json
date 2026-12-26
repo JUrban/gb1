@@ -20,12 +20,12 @@
   "06": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "[Analogie?] [$\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$?]",
+   "text": "[Analogie?] $\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "at_marks": [
-    null
+    "$\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$"
    ],
    "words_changed": false
   },
@@ -194,11 +194,20 @@
   "doubt only, not applied": 9
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 16 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 15; the other 1 are printed as doubtful in the running text, and the second reading is given here.",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 16 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 15; the other 1 were doubtful after this second reading (for what is printed now see the third reading below), and the second reading is given here.",
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
   "| l09 | $\\sum_{m=1} \\sum_{n=1} \\varphi(n,m)$ | $\\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$ |",
+  ""
+ ],
+ "third": [
+  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (1 of 2 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (0), another formula (1) or none (0), the mark stays.",
+  "",
+  "| row | first reading (printed) | second reading | third reading | now |",
+  "|---|---|---|---|---|",
+  "| l06 | $\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$ | $\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$ | $\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$ | printed plain |",
+  "| l09 | $\\sum_{m=1} \\sum_{n=1} \\varphi(n,m)$ | $\\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$ | $= \\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$ | marked as doubtful |",
   ""
  ]
 }

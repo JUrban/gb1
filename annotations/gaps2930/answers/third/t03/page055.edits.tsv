@@ -1,0 +1,9 @@
+r04	formula	1	(A) $Zw(a, b, c) \to Zw(c, b, a)$	97	(A) is the label
+r05	formula	1	(B) $a \neq b \& b \neq c \& c \neq a \to \{Zw(b, a, c) \vee Zw(c a, b)$	80	no comma between c and a; second letter of the first Zw could be b; brace closes in r06
+r07	formula	1	(C) $a \neq b \& b \neq c \& c \neq a$	92	label letter C has a flourish; goes on in r08
+r09	formula	1	(D) $Zw(a, b, c) \to a \neq b \& b \neq c \& c \neq a$	96	
+r10	formula	1	(9) $a \neq b \& b \neq c \& c \neq d \& a \neq c \& a \neq d \& b \neq d$	85	loops round c neq d and a neq c look like a mark to swap them; typed in the order written
+r18	formula	1	(B') $a \neq b \& b \neq c \& c \neq a \to \{Zw(b, a, c)$	95	brace closes in r19
+r22	formula	1	(C') $Zw(a, b, c) \to \overline{Zw(a, c, b)}$	95	conclusion also framed as r21
+r24	formula	1	(D') $\overline{Zw(a, b, a)}$	96	formula also framed as r23
+r25	formula	1	(9') $a \neq d \& b \neq d \& c \neq d \to \{Zw(a, b, c)$	90	last c is small and unclear; goes on in r26

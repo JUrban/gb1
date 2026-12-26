@@ -1,0 +1,4 @@
+r02	formula	1	$A, A(a), A(a, b)$	97	
+r16	formula	1	$A \vee \overline{A}$	96	
+r18	formula	1	$A(a) \vee \overline{A}(a)$	96	bar over A only
+r19	formula	1	$A(a, b) \vee \overline{A}(a, b)$	95	bar over A only

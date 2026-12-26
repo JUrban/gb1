@@ -18,12 +18,12 @@
   "17": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "[$y$?] kommt nicht in [$C(b)$?] vor",
+   "text": "$y$ kommt nicht in [$C(b)$?] vor",
    "formulas": 2,
-   "doubtful_formulas": 2,
+   "doubtful_formulas": 1,
    "marks_left": 0,
    "at_marks": [
-    null,
+    "$y$",
     null
    ],
    "words_changed": false
@@ -96,14 +96,14 @@
   "24": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "innerhalb ¤ Umbenennung [$x$?] [gegen?] [$y$?]. dann kommt $x$ in $\\mathfrak{B}^*$",
+   "text": "innerhalb ¤ Umbenennung $x$ [gegen?] $y$. dann kommt $x$ in $\\mathfrak{B}^*$",
    "formulas": 4,
-   "doubtful_formulas": 2,
+   "doubtful_formulas": 0,
    "marks_left": 1,
    "at_marks": [
     null,
-    null,
-    null,
+    "$x$",
+    "$y$",
     "$x$",
     "$\\mathfrak{B}^*$"
    ],
@@ -132,7 +132,7 @@
   "doubt only, not applied": 5
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 4 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 2; the other 2 are printed as doubtful in the running text, and the second reading is given here.  2 formulas only the second reader has are listed below the table.",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 4 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 2; the other 2 were doubtful after this second reading (for what is printed now see the third reading below), and the second reading is given here.  2 formulas only the second reader has are listed below the table.",
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
@@ -140,6 +140,18 @@
   "| l23 | $\\mathfrak{B}^*(a)$ | no formula typed at this place |",
   "",
   "Only in the second reading: l22 $\\mathfrak{A}^* \\to (x) \\mathfrak{B}^*(x)$; l24 $\\mathfrak{B}^*(a)$.",
+  ""
+ ],
+ "third": [
+  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (3 of 5 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (1), another formula (0) or none (1), the mark stays.",
+  "",
+  "| row | first reading (printed) | second reading | third reading | now |",
+  "|---|---|---|---|---|",
+  "| l17 | $y$ | none or not compared | $y$ | printed plain |",
+  "| l17 | $C(b)$ | $\\mathfrak{B}(b)$ | $\\mathfrak{B}(b)$ | marked as doubtful |",
+  "| l23 | $\\mathfrak{B}^*(a)$ | none or not compared | no formula typed at this place | marked as doubtful |",
+  "| l24 | $x$ | $x$ | $x$ | printed plain |",
+  "| l24 | $y$ | $y$ | $y$ | printed plain |",
   ""
  ]
 }

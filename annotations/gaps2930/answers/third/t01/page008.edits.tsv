@@ -1,0 +1,6 @@
+r05	formula	1	$\overline{A} \& B$	97	
+r05	formula	8	$A \& \overline{A}$	97	
+r16	formula	1	$A \& B \& C$	98	
+r17	formula	1	$\overline{A} \& B \& C, A \& \overline{B} \& C, A \& B \& \overline{C}$	95	
+r18	formula	1	$A \& \overline{B} \& \overline{C}, \overline{A} \& B \& \overline{C}, \overline{A} \& \overline{B} \& C; \overline{A} \& \overline{B} \& \overline{C}$	70	first A: blot above it, taken as a cancelled bar; bar over third A merges with the letter
+r23	formula	1	$\overline{A \& B \& C} = \overline{A \& B} \lor \overline{C} = \overline{A} \lor \overline{B} \lor \overline{C}$	75	the two = signs are tiny, at the foot of the carets tying in the words of r22 and r21

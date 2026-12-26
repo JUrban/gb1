@@ -1,0 +1,6 @@
+r07	formula	1	$A \to (\overline{A} \to B)$	95	second line of the braced system; first line belongs to r06
+r14	formula	1	$(A \to (B \to C)) \to ((A \to B) \to (A \to C))$	96	
+r15	formula	1	$(\overline{A} \to \overline{B}) \to (B \to A)$	97	
+r17	formula	1	$A \to (B \to A)$	98	
+r18	formula	1	$(A \to B) \to ((B \to C) \to (A \to C))$	96	
+r19	formula	1	$((A \to B) \to A) \to A$	97	

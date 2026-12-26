@@ -1,0 +1,9 @@
+r07	formula	1	$a\,b \to r$	94	
+r08	formula	1	$r\,e\,f \to t$	93	
+r10	formula	1	$a\,b\,e\,f \to t$	97	
+r11	formula	1	$b\,c\,d \to s$	97	
+r13	formula	1	$r\,s\,t\,u \to v$	93	
+r15	formula	1	$a\,b\,c\,d\,e\,f\,u \to v$	97	
+r24	formula	1	$a\,b\,d \to b$	98	
+r25	formula	1	$a\,b \to c$	98	
+r27	formula	1	$a\,b\,d \to c$	98	

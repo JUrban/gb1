@@ -6,18 +6,18 @@
   "15": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\mathfrak{B}(- - -)$?] [$\\vdots$?]",
+   "text": "$\\mathfrak{B}(- - -)$ [$\\vdots$?]",
    "formulas": 2,
-   "doubtful_formulas": 2,
+   "doubtful_formulas": 1,
    "marks_left": 0,
    "formulas_only": true
   },
   "16": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\mathfrak{K}(---)$?]",
+   "text": "$\\mathfrak{K}(---)$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": true
   }
@@ -28,11 +28,21 @@
   "applied": 2
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 2 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 1; the other 1 are printed as doubtful in the running text, and the second reading is given here.",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 2 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 1; the other 1 were doubtful after this second reading (for what is printed now see the third reading below), and the second reading is given here.",
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
   "| l16 | $\\mathfrak{K}(---)$ | $\\mathfrak{C} ( - - - )$ |",
+  ""
+ ],
+ "third": [
+  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (2 of 3 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (0), another formula (0) or none (1), the mark stays.",
+  "",
+  "| row | first reading (printed) | second reading | third reading | now |",
+  "|---|---|---|---|---|",
+  "| l15 | $\\mathfrak{B}(- - -)$ | $\\mathfrak{B} ( - - - )$ | $\\mathfrak{B} (- - -)$ | printed plain |",
+  "| l15 | $\\vdots$ | none or not compared | no formula typed at this place | marked as doubtful |",
+  "| l16 | $\\mathfrak{K}(---)$ | $\\mathfrak{C} ( - - - )$ | $\\mathfrak{K} (- - -)$ | printed plain |",
   ""
  ]
 }

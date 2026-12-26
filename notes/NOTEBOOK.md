@@ -11350,3 +11350,53 @@ translator for those rows.
 *Third formula reading:* five `claude-sonnet-5-6` sessions started on the 365 rows of
 `data/gaps2930/G3` (packets of 68 to 76 rows on 12 to 24 pages).
 
+### 26 Dec 2026, 03:17: the third reading of the doubtful formulas: results; the second reader of the transcribed rows started
+
+*Sessions.*  Five `claude-sonnet-5-6` sessions, 1,152,685 tokens (225,594 / 199,297 / 219,513 / 246,543 /
+261,738), 148 to 166 tool calls each, every tool log "outside paths: none".  One reader (t03) reports a shell
+command of theirs that ended in a bare `cat` and hung; they stopped it themselves.
+
+*The 146 doubtful formulas* (`gaps2930.py third-score`):
+
+| why it was doubtful | formulas | third reading = first | = second | another formula | none |
+|---|---|---|---|---|---|
+| first reader unsure, second the same | 46 | 31 | | 15 | 0 |
+| second reader typed another | 82 | 31 | 31 | 19 | 1 |
+| second reader had none | 16 | 5 | | 3 | 8 |
+| not compared (line typed again) | 2 | 2 | | 0 | 0 |
+| together | 146 | 69 (47.3 %) | 31 (21.2 %) | 37 | 9 |
+
+Both expectations hold (40 to 60 % and 15 to 30 %).  What I did not expect: where the first two readers
+differ, the third sides with each of them equally often (31 and 31) and types a third formula 19 times.  These
+are the hard formulas, and a majority of two in three says little on them.  The 31 on which the two readers of
+the same model agree keep their mark, as the rule says.
+
+*The check before applying.*  Twelve of the 69, drawn with seed 3012: p011 r15, p016 r17, p021 r07, p036 r26,
+p055 r04, p055 r09, p072 r22, p086 r12, p105 r12, p107 r13, p110 r16, p116 r03.  In the photographs: nine are
+what the ink has, sign for sign (p072 as far as the enlargement reaches; p116 is the part of a formula that lies
+in the row, its end is written above the line and is typed in row 2 of the page).  Two I cannot decide from the
+ink: p086, two dots one above the other typed as `\vdots`, and p107, a figure written over and typed `0`.  One,
+p110 r16, is a letter written over another with a small sign above it that none of the three readers typed.
+None is plainly wrong, so the rule (not applied if two or more are) lets it be applied.  p110 r16 keeps its
+mark by hand (`annotations/gaps2930/answers/third/kept_doubtful.json`; block G says why).  The sample is small:
+with none or one of twelve not right, the share of wrong ones among the 68 is under 22 % or 34 % (one-sided,
+95 %).  Block G of every page concerned shows all three readings of each formula.
+
+*Applied.*  `publish --third`: 68 formulas lose their mark; **78 of the 1,319 are printed as doubtful, where
+146 were.**  A bug found on the way: in a row that has the same formula twice (p106 r09) the third reading went
+to the first of the two; it now goes to the doubtful one.  Tests 200 of 200.
+
+*The transcribed rows (the search for slips), first reader.*  241 rows given; the scorer leaves 18 out (the marks
+of the row do not match the transcription's formulas), 223 are read.  Formulas of four or more symbols: 178 of
+243 are the transcription's symbol for symbol (73.3 %; four to ten symbols 91 of 120, eleven and more 87 of
+123); of one to three symbols 23 of 24.  **The expectation of 80 to 90 % is not met.**  It is above the 70 %
+under which I said I would stop.  The 65 that differ (64 rows) hold three things: another way of typing the same
+ink (the first in the list is a bare negation bar), slips of the transcription, and misreadings.  The second
+reader separates them.
+
+*The second reader.*  One packet of 128 rows on 50 pages: the 64 rows and 64 of the 159 rows on which the first
+reader had the transcription's formulas (seed 3012), to one `claude-opus-5-6` session, the last of the twenty.
+Checked before the start: no `$` in any `rows.tsv` of the packet, and no line of a `context.tsv` is a row under
+test.  The first packet builder took one agreeing row for every two; the plan says as many, and that is what
+was built.
+

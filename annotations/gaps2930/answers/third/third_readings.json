@@ -1,0 +1,1381 @@
+{
+ "by": "claude-sonnet-5-6",
+ "pages": {
+  "p011": {
+   "15": [
+    {
+     "text": "$\\mathfrak{B}(- - -)$",
+     "second": "$\\mathfrak{B} ( - - - )$",
+     "third": "$\\mathfrak{B} (- - -)$",
+     "same_as": "collator",
+     "cert": 75
+    },
+    {
+     "text": "$\\vdots$",
+     "second": null,
+     "third": null,
+     "same_as": "none",
+     "cert": 75
+    }
+   ],
+   "16": [
+    {
+     "text": "$\\mathfrak{K}(---)$",
+     "second": "$\\mathfrak{C} ( - - - )$",
+     "third": "$\\mathfrak{K} (- - -)$",
+     "same_as": "collator",
+     "cert": 65
+    }
+   ]
+  },
+  "p012": {
+   "15": [
+    {
+     "text": "$\\mathfrak{S}_n = \\dots$",
+     "second": "$\\mathfrak{S} _n = -$",
+     "third": "$\\mathfrak{S}_n = -$",
+     "same_as": "second",
+     "cert": 70
+    }
+   ]
+  },
+  "p013": {
+   "21": [
+    {
+     "text": "$\\mathfrak{S}_1: \\Delta$",
+     "second": "$\\mathfrak{S}_1 : \\triangle$",
+     "third": "$\\mathfrak{S}_1 : \\triangle$",
+     "same_as": "second",
+     "cert": 93
+    }
+   ],
+   "22": [
+    {
+     "text": "$\\mathfrak{S}_2: \\Delta$",
+     "second": "$\\mathfrak{S}_2 : \\triangle$",
+     "third": "$\\mathfrak{S}_2 : \\triangle$",
+     "same_as": "second",
+     "cert": 93
+    }
+   ],
+   "23": [
+    {
+     "text": "$\\mathfrak{S}_3: \\Delta$",
+     "second": "$\\mathfrak{S}_3 : \\triangle$",
+     "third": "$\\mathfrak{S}_3 : \\triangle$",
+     "same_as": "second",
+     "cert": 92
+    }
+   ]
+  },
+  "p015": {
+   "03": [
+    {
+     "text": "$\\& (\\gamma \\vee - -) - \\& (\\zeta \\vee \\overline{A} \\vee \\overline{B} \\vee \\overline{C})$",
+     "second": "$\\,\\&\\, (\\gamma \\lor - - ) \\,\\&\\, (\\zeta \\lor \\overline{A} \\lor \\overline{B} \\lor \\overline{C})$",
+     "third": "$\\& (\\gamma \\lor - -) - \\& (\\zeta \\lor \\overline{A} \\lor \\overline{B} \\lor \\overline{C})$",
+     "same_as": "collator",
+     "cert": 87
+    }
+   ],
+   "06": [
+    {
+     "text": "$\\varphi(w, w, w) = \\zeta$",
+     "second": "$\\vdots$",
+     "third": null,
+     "same_as": "none",
+     "cert": 90
+    }
+   ]
+  },
+  "p016": {
+   "17": [
+    {
+     "text": "$(A / B / C) / \\{(D / (D / D)) / (E / B / (A / E / A / E))\\}$",
+     "second": "$(A | B | C) | \\{ (D | (D | D)) | (E | B | (A | E | A | E)) \\}$",
+     "third": "$(A/B/C) / \\{(D/(D/D)) / (E/B/(A/E / A/E))\\}$",
+     "same_as": "collator",
+     "cert": 88
+    }
+   ],
+   "19": [
+    {
+     "text": "$\\{(A \\to (B \\to A)) \\to [((\\overline{C} \\to (Q \\to \\overline{P})) \\to \\{(C \\to (Q \\to R)) \\to ((P \\to Q) \\to (P \\to R))\\}) \\to T]\\} \\to$",
+     "second": "$\\{ (A \\to (B \\to A)) \\to [(((\\overline{C} \\to (Q \\to \\overline{P})) \\to \\{ (C \\to (Q \\to R)) \\to ((P \\to Q) \\to (P \\to R)) \\}) \\to T] \\} \\to$",
+     "third": "$\\{(A \\to (B \\to A)) \\to [((\\overline{C} \\to (Q \\to \\overline{P})) \\to \\{((C \\to (Q \\to R)) \\to ((P \\to Q) \\to (P \\to R)))\\}) \\to T]\\} \\to (U \\to T)$",
+     "same_as": "neither",
+     "cert": 80
+    }
+   ]
+  },
+  "p019": {
+   "05": [
+    {
+     "text": "$C, D, \\mathfrak{U}, \\mathfrak{V}$",
+     "second": "$C, D, \\mathfrak{U}, \\mathfrak{V}$",
+     "third": "$\\mathfrak{C}, \\mathfrak{D}, \\mathfrak{U}, \\mathfrak{V}$",
+     "same_as": "neither",
+     "cert": 78
+    }
+   ],
+   "08": [
+    {
+     "text": "$\\mathfrak{F}$",
+     "second": "$F$",
+     "third": "$\\mathfrak{F}$",
+     "same_as": "collator",
+     "cert": 78
+    },
+    {
+     "text": "$D$",
+     "second": "$D$",
+     "third": "$\\mathfrak{D}$",
+     "same_as": "neither",
+     "cert": 78
+    },
+    {
+     "text": "$C$",
+     "second": "$C$",
+     "third": "$\\mathfrak{C}$",
+     "same_as": "neither",
+     "cert": 78
+    },
+    {
+     "text": "$\\mathfrak{V}$",
+     "second": "$\\mathfrak{V}$",
+     "third": "$\\mathfrak{V}$",
+     "same_as": "collator",
+     "cert": 78
+    }
+   ]
+  },
+  "p020": {
+   "03": [
+    {
+     "text": "$\\mathfrak{C} \\to (\\mathfrak{C} \\to \\mathfrak{F})$",
+     "second": "$L \\to (L \\to F)$",
+     "third": "$\\mathfrak{L} \\to (\\mathfrak{L} \\to \\mathfrak{F})$",
+     "same_as": "neither",
+     "cert": 87
+    }
+   ]
+  },
+  "p021": {
+   "07": [
+    {
+     "text": "$A \\to (\\overline{A} \\to B)$",
+     "second": "$A \\to (\\overline{A} \\to B)$",
+     "third": "$A \\to (\\overline{A} \\to B)$",
+     "same_as": "collator",
+     "cert": 78
+    }
+   ]
+  },
+  "p022": {
+   "03": [
+    {
+     "text": "$A \\to (B \\to A)$",
+     "second": "$A \\to (B \\to A)$",
+     "third": "$A \\to (B \\to A)$",
+     "same_as": "collator",
+     "cert": 78
+    }
+   ]
+  },
+  "p029": {
+   "16": [
+    {
+     "text": "$= \\{ 0 - A = 0$",
+     "second": "$= \\{ \\; 0 - A \\quad = 0$",
+     "third": "$= {\\rm Max}: \\left\\{ \\begin{array}{l} (A - B) - A \\\\ 0 - A \\\\ 0 \\end{array} \\right. = 0$",
+     "same_as": "neither",
+     "cert": 65
+    }
+   ]
+  },
+  "p035": {
+   "11": [
+    {
+     "text": "$A \\to (B \\to (E \\to (F \\to T)))$",
+     "second": "$A \\to (B \\to (E \\to (F \\to T))) : \\mathfrak{P}_1$",
+     "third": "$A \\to (B \\to (E \\to (F \\to T))) : \\mathfrak{P}_1$",
+     "same_as": "second",
+     "cert": 90
+    }
+   ],
+   "12": [
+    {
+     "text": "$B \\to (C \\to (D \\to S))$",
+     "second": "$B \\to (C \\to (D \\to S)) \\quad \\mathfrak{P}_2$",
+     "third": "$B \\to (C \\to (D \\to S)) \\quad \\mathfrak{P}_2$",
+     "same_as": "second",
+     "cert": 90
+    }
+   ],
+   "13": [
+    {
+     "text": "$A \\to (B \\to R)$",
+     "second": "$A \\to (B \\to R) \\quad \\mathfrak{P}_3$",
+     "third": "$A \\to (B \\to R) \\quad \\mathfrak{P}_3$",
+     "same_as": "second",
+     "cert": 90
+    },
+    {
+     "text": "$= \\mathfrak{K}$",
+     "second": "$= \\mathfrak{K}$",
+     "third": "$= \\mathfrak{K}$",
+     "same_as": "collator",
+     "cert": 65
+    }
+   ],
+   "14": [
+    {
+     "text": "$R \\to (S \\to (T \\to (U \\to V)))$",
+     "second": "$R \\to (S \\to (T \\to (U \\to V))) \\quad \\mathfrak{P}_4$",
+     "third": "$R \\to (S \\to (T \\to (U \\to V))) \\quad \\mathfrak{P}_4$",
+     "same_as": "second",
+     "cert": 88
+    }
+   ],
+   "15": [
+    {
+     "text": "$\\mathfrak{P}_{10}$",
+     "second": null,
+     "third": null,
+     "same_as": "none",
+     "cert": 90
+    }
+   ],
+   "16": [
+    {
+     "text": "$\\mathfrak{P}_{11}$",
+     "second": null,
+     "third": null,
+     "same_as": "none",
+     "cert": 90
+    }
+   ],
+   "24": [
+    {
+     "text": "$\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$",
+     "second": "$\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$",
+     "third": "$\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$",
+     "same_as": "collator",
+     "cert": 75
+    }
+   ]
+  },
+  "p036": {
+   "26": [
+    {
+     "text": "$c d \\to t$",
+     "second": "$c d \\to t$",
+     "third": "$a\\,b \\to r$",
+     "same_as": "neither",
+     "cert": 75
+    },
+    {
+     "text": "$a b c d \\to d$",
+     "second": "$a b c d \\to d$",
+     "third": "$a\\,b\\,c\\,d \\to d$",
+     "same_as": "collator",
+     "cert": 75
+    }
+   ],
+   "32": [
+    {
+     "text": "$a b c d \\to d$",
+     "second": "$a b c d \\to d$",
+     "third": "$a\\,b\\,c\\,d \\to d$",
+     "same_as": "collator",
+     "cert": 75
+    }
+   ]
+  },
+  "p038": {
+   "02": [
+    {
+     "text": "$a_0 \\to a_k$",
+     "second": "$a_0 \\to a_k : \\quad a_{k+1} \\to a_k$",
+     "third": "$a_0 \\to a_k$",
+     "same_as": "collator",
+     "cert": 92
+    },
+    {
+     "text": "$a_{k+1} \\to a_k$",
+     "second": null,
+     "third": "$a_{k+1} \\to a_k$",
+     "same_as": "collator",
+     "cert": 92
+    }
+   ],
+   "07": [
+    {
+     "text": "$a_{k+n} \\to a_k$",
+     "second": null,
+     "third": "$a_{k+n} \\to a_k$",
+     "same_as": "collator",
+     "cert": 88
+    }
+   ],
+   "22": [
+    {
+     "text": "$a_0 \\dots a_{k-1} \\to a_k$",
+     "second": "$a_0 \\dots a_{k-1} \\to a_k$",
+     "third": "$a_0 \\dots a_{k-1} \\to a_k$",
+     "same_as": "collator",
+     "cert": 72
+    }
+   ]
+  },
+  "p039": {
+   "17": [
+    {
+     "text": "$a_{\\frac{3}{4}} \\to a$",
+     "second": "$a_{\\frac{3}{4}} \\to a_{\\frac{7}{8}}$",
+     "third": "$a_{\\frac{3}{4}} \\to a_{\\frac{7}{8}}$",
+     "same_as": "second",
+     "cert": 92
+    }
+   ]
+  },
+  "p042": {
+   "12": [
+    {
+     "text": "$A = w, \\ B = a$",
+     "second": "$A = w, B = a, C = b$",
+     "third": "$A = w, B = a, C = b$",
+     "same_as": "second",
+     "cert": 85
+    }
+   ],
+   "13": [
+    {
+     "text": "$a \\to (b \\to a \\& b)$",
+     "second": null,
+     "third": null,
+     "same_as": "none",
+     "cert": 94
+    }
+   ]
+  },
+  "p044": {
+   "03": [
+    {
+     "text": "$u v w r f k s \\to s$",
+     "second": "$\\underline{u v w r f k s \\to s}$",
+     "third": "$u v w r f k s \\to s$",
+     "same_as": "collator",
+     "cert": 94
+    }
+   ],
+   "06": [
+    {
+     "text": "$k u v w \\to r$",
+     "second": "$\\underline{k u v w \\to r}$",
+     "third": "$\\underline{k u v w \\to r}$",
+     "same_as": "second",
+     "cert": 94
+    }
+   ],
+   "12": [
+    {
+     "text": "$\\to k$",
+     "second": null,
+     "third": null,
+     "same_as": "none",
+     "cert": 75
+    }
+   ],
+   "13": [
+    {
+     "text": "$g i \\to k$",
+     "second": "$\\underline{g i \\to k}$",
+     "third": "$\\underline{g i \\to k}$",
+     "same_as": "second",
+     "cert": 94
+    }
+   ],
+   "15": [
+    {
+     "text": "$h \\to$",
+     "second": null,
+     "third": null,
+     "same_as": "none",
+     "cert": 75
+    }
+   ],
+   "16": [
+    {
+     "text": "$g h \\to f$",
+     "second": "$\\underline{g h \\to f}$",
+     "third": "$\\underline{g h \\to f}$",
+     "same_as": "second",
+     "cert": 94
+    }
+   ]
+  },
+  "p046": {
+   "07": [
+    {
+     "text": "$+(A)$",
+     "second": "$\\underline{+(A)}$",
+     "third": "$+ (A)$",
+     "same_as": "collator",
+     "cert": 96
+    }
+   ],
+   "16": [
+    {
+     "text": "$A \\to B \\mid A \\to \\overline{B}$",
+     "second": "$\\underline{A \\to B} \\mid \\underline{A \\to \\overline{B}}$",
+     "third": "$A \\to B$",
+     "same_as": "neither",
+     "cert": 93
+    }
+   ],
+   "24": [
+    {
+     "text": "$II \\ III \\ M P \\ P M \\ M P \\ P M$",
+     "second": "$M P \\quad P M \\quad M P \\quad P M$",
+     "third": "$M P$",
+     "same_as": "neither",
+     "cert": 80
+    }
+   ]
+  },
+  "p047": {
+   "20": [
+    {
+     "text": "$A \\vee M \\ +(B \\& M)$",
+     "second": "$M$",
+     "third": "$\\{A \\vee M, +(B \\& M)\\}$",
+     "same_as": "neither",
+     "cert": 88
+    },
+    {
+     "text": "$+(A \\& M) \\ +(B \\& M)$",
+     "second": null,
+     "third": "$\\{+(A \\& M), +(B \\& M)\\}$",
+     "same_as": "neither",
+     "cert": 88
+    }
+   ],
+   "22": [
+    {
+     "text": "$+(A \\& M)$",
+     "second": "$A, B$",
+     "third": "$+ (A \\& \\overline{M})$",
+     "same_as": "neither",
+     "cert": 90
+    }
+   ],
+   "23": [
+    {
+     "text": "$+(B \\& \\overline{M})$",
+     "second": "$+(A \\& M), +(B \\& \\overline{M})$",
+     "third": "$+ (B \\& \\overline{M})$",
+     "same_as": "collator",
+     "cert": 94
+    }
+   ]
+  },
+  "p049": {
+   "11": [
+    {
+     "text": "$\\overline{\\overline{M} \\to \\overline{P}}$",
+     "second": "$\\overline{\\overline{M} \\to \\overline{P}}$",
+     "third": "$\\overline{M} \\to \\overline{P}$",
+     "same_as": "neither",
+     "cert": 75
+    },
+    {
+     "text": "$\\overline{M} \\to \\overline{P}$",
+     "second": "$\\overline{M} \\to \\overline{P}$",
+     "third": "$\\overline{M} \\to \\overline{P}$",
+     "same_as": "collator",
+     "cert": 75
+    }
+   ],
+   "16": [
+    {
+     "text": "$\\overline{S \\to \\overline{P}}$",
+     "second": "$a e e$",
+     "third": "$\\underline{+ (S \\& \\overline{M})}$",
+     "same_as": "neither",
+     "cert": 80
+    }
+   ],
+   "24": [
+    {
+     "text": "$\\overline{M} \\to \\overline{S}$",
+     "second": "$M \\to P$",
+     "third": "$M \\to P$",
+     "same_as": "second",
+     "cert": 92
+    }
+   ],
+   "31": [
+    {
+     "text": "$M \\to S$",
+     "second": "$M \\to S$",
+     "third": "$\\underline{M \\to S}$",
+     "same_as": "neither",
+     "cert": 78
+    },
+    {
+     "text": "$M \\to S$",
+     "second": "$\\overline{+(S \\& P)}$",
+     "third": "$+ (S \\& P)$",
+     "same_as": "neither",
+     "cert": 78
+    },
+    {
+     "text": "$\\overline{+(S \\& P)}$",
+     "second": "$M \\to S$",
+     "third": "$\\underline{M \\to S}$",
+     "same_as": "neither",
+     "cert": 78
+    }
+   ]
+  },
+  "p050": {
+   "05": [
+    {
+     "text": "$\\overline{P} \\to \\overline{M}$",
+     "second": null,
+     "third": "$\\overline{P} \\to \\overline{M}$",
+     "same_as": "collator",
+     "cert": 90
+    }
+   ],
+   "06": [
+    {
+     "text": "$\\overline{M} \\to \\overline{S}$",
+     "second": "$\\overline{S \\to P}$",
+     "third": "$S \\to P$",
+     "same_as": "neither",
+     "cert": 82
+    },
+    {
+     "text": "$\\overline{S \\to P}$",
+     "second": "$M \\to \\overline{S}$",
+     "third": "$\\underline{M \\to \\overline{S}}$",
+     "same_as": "neither",
+     "cert": 82
+    },
+    {
+     "text": "$M \\to \\overline{S}$",
+     "second": "$\\overline{M} \\to \\overline{S}$",
+     "third": "$\\underline{\\overline{M} \\to \\overline{S}}$",
+     "same_as": "neither",
+     "cert": 92
+    }
+   ],
+   "11": [
+    {
+     "text": "$\\overline{+(S \\& \\overline{P})}$",
+     "second": "$\\overline{+(S \\& \\overline{P})}$",
+     "third": "$+ (S \\& \\overline{P})$",
+     "same_as": "neither",
+     "cert": 78
+    }
+   ],
+   "14": [
+    {
+     "text": "$\\overline{+(S \\& P)}$",
+     "second": null,
+     "third": "$+ (S \\& P)$",
+     "same_as": "neither",
+     "cert": 75
+    }
+   ],
+   "24": [
+    {
+     "text": "$\\overline{+(S \\& P)}$",
+     "second": null,
+     "third": "$+ (S \\& P)$",
+     "same_as": "neither",
+     "cert": 80
+    }
+   ],
+   "27": [
+    {
+     "text": "$-(M \\& \\overline{P}), -(M \\& S \\& \\overline{P})$",
+     "second": null,
+     "third": null,
+     "same_as": "none",
+     "cert": 88
+    }
+   ],
+   "28": [
+    {
+     "text": "$-(S \\& \\overline{M}), -(\\overline{M} \\& S \\& \\overline{P})$",
+     "second": "$-(M \\& \\overline{P})$",
+     "third": "$- (M \\& \\overline{P})$",
+     "same_as": "second",
+     "cert": 90
+    }
+   ]
+  },
+  "p051": {
+   "11": [
+    {
+     "text": "$-(A \\& \\overline{B})$",
+     "second": "$\\overline{+(A \\& \\overline{B})}$",
+     "third": "$\\underline{+ (A)}$",
+     "same_as": "neither",
+     "cert": 80
+    },
+    {
+     "text": "$\\overline{+(A \\& \\overline{B})}$",
+     "second": "$-(A \\& \\overline{B})$",
+     "third": "$\\underline{- (A \\& \\overline{B})}$",
+     "same_as": "neither",
+     "cert": 80
+    }
+   ],
+   "12": [
+    {
+     "text": "$\\overline{-(A \\& B)}$",
+     "second": "$\\overline{-(A \\& B)}$",
+     "third": "$\\underline{- A}$",
+     "same_as": "neither",
+     "cert": 78
+    },
+    {
+     "text": "$+(A \\& B)$",
+     "second": "$+(A \\& B)$",
+     "third": "$- (A \\& B)$",
+     "same_as": "neither",
+     "cert": 78
+    }
+   ],
+   "13": [
+    {
+     "text": "$\\overline{-(A)}$",
+     "second": "$\\overline{-(A)}$",
+     "third": "$- (A)$",
+     "same_as": "neither",
+     "cert": 78
+    }
+   ],
+   "14": [
+    {
+     "text": "$\\overline{+ A}$",
+     "second": "$\\overline{+A}$",
+     "third": "$+ A$",
+     "same_as": "neither",
+     "cert": 78
+    }
+   ]
+  },
+  "p055": {
+   "04": [
+    {
+     "text": "$Zw(a,b,c) \\to Zw(c,b,a)$",
+     "second": "$(A) \\quad Zw(a,b,c) \\to Zw(c,b,a)$",
+     "third": "$Zw(a, b, c) \\to Zw(c, b, a)$",
+     "same_as": "collator",
+     "cert": 96
+    }
+   ],
+   "05": [
+    {
+     "text": "$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c) \\vee Zw(c,a,b)$",
+     "second": "$(B) \\quad a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{ Zw(b,a,c) \\vee Zw(ca,b)$",
+     "third": "$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b, a, c) \\vee Zw(c a, b)$",
+     "same_as": "collator",
+     "cert": 85
+    }
+   ],
+   "07": [
+    {
+     "text": "$a \\neq b \\& b \\neq c \\& c \\neq a$",
+     "second": "$(C) \\quad a \\neq b \\& b \\neq c \\& c \\neq a$",
+     "third": "$a \\neq b \\& b \\neq c \\& c \\neq a$",
+     "same_as": "collator",
+     "cert": 96
+    }
+   ],
+   "09": [
+    {
+     "text": "$Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$",
+     "second": "$(D) \\quad Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$",
+     "third": "$Zw(a, b, c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$",
+     "same_as": "collator",
+     "cert": 96
+    }
+   ],
+   "10": [
+    {
+     "text": "$a \\neq b \\& b \\neq c \\& c \\neq d \\& a \\neq c \\& a \\neq d \\& b \\neq d$",
+     "second": "$(9) \\quad a \\neq b \\& b \\neq c \\& a \\neq c \\& c \\neq d \\& a \\neq d \\& b \\neq d$",
+     "third": "$a \\neq b \\& b \\neq c \\& c \\neq d \\& a \\neq c \\& a \\neq d \\& b \\neq d$",
+     "same_as": "collator",
+     "cert": 85
+    }
+   ],
+   "18": [
+    {
+     "text": "$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c)$",
+     "second": "$(B') \\quad a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{ Zw(b,a,c)$",
+     "third": "$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b, a, c)$",
+     "same_as": "collator",
+     "cert": 95
+    }
+   ],
+   "22": [
+    {
+     "text": "$Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$",
+     "second": "$(C') \\quad Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$",
+     "third": "$Zw(a, b, c) \\to \\overline{Zw(a, c, b)}$",
+     "same_as": "collator",
+     "cert": 95
+    }
+   ],
+   "24": [
+    {
+     "text": "$\\overline{Zw(a,b,a)}$",
+     "second": "$(D') \\quad \\overline{Zw(a,b,a)}$",
+     "third": "$\\overline{Zw(a, b, a)}$",
+     "same_as": "collator",
+     "cert": 95
+    }
+   ],
+   "25": [
+    {
+     "text": "$a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a,b,c)$",
+     "second": "$(9') \\quad a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{ Zw(a,b,c)$",
+     "third": "$a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a, b, c)$",
+     "same_as": "collator",
+     "cert": 94
+    }
+   ]
+  },
+  "p056": {
+   "13": [
+    {
+     "text": "$c = d \\& Zw(c,b,a) \\to Zw(d,b,a)$",
+     "second": "$\\underline{c = d \\& Zw(c,b,a) \\to Zw(d,b,a)}$",
+     "third": "$c = d \\& Zw(c, b, a) \\to Zw(d, b, a)$",
+     "same_as": "collator",
+     "cert": 96
+    }
+   ]
+  },
+  "p057": {
+   "03": [
+    {
+     "text": "$a \\neq b \\& \\dots \\& Zw(b,a,d) \\& \\overline{Zw(b,a,c)} \\to Zw(c,a,d)$",
+     "second": "$a \\neq b \\& \\dots \\& Zw b,a,d) \\& \\overline{Zw(b,a,c)} \\to Zw(c,a,d)$",
+     "third": "$a \\neq b \\& \\dots \\& Zw b,a,d) \\& \\overline{Zw(b,a,c)} \\to Zw(c,a,d)$",
+     "same_as": "second",
+     "cert": 94
+    }
+   ]
+  },
+  "p058": {
+   "06": [
+    {
+     "text": "$\\mathfrak{A}(a)$",
+     "second": "$a$",
+     "third": "$a \\mathfrak{A}(a)$",
+     "same_as": "neither",
+     "cert": 95
+    }
+   ],
+   "24": [
+    {
+     "text": "$\\mathfrak{A} \\to \\mathfrak{B}(a) \\qquad \\mathfrak{U} \\to \\mathfrak{V} \\to \\mathfrak{B}(a)$",
+     "second": "$\\mathfrak{A} \\to \\mathfrak{B}(a)$",
+     "third": "$\\mathfrak{A} \\to \\mathfrak{B}(a)$",
+     "same_as": "second",
+     "cert": 65
+    }
+   ],
+   "25": [
+    {
+     "text": "$\\mathfrak{A} \\to (x)\\mathfrak{B}(x) \\qquad \\mathfrak{U} \\& \\mathfrak{V} \\to \\mathfrak{B}(a)$",
+     "second": "$\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$",
+     "third": "$\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$",
+     "same_as": "second",
+     "cert": 68
+    }
+   ],
+   "26": [
+    {
+     "text": "$\\mathfrak{U} \\& \\mathfrak{V} \\to (x)\\mathfrak{B}(x)$",
+     "second": "$\\mathfrak{U} \\& \\mathfrak{V} \\to (x) \\mathfrak{B}(x)$",
+     "third": "$\\mathfrak{U} \\& \\mathfrak{V} \\to (x) \\mathfrak{B}(x)$",
+     "same_as": "collator",
+     "cert": 72
+    }
+   ],
+   "27": [
+    {
+     "text": "$\\mathfrak{U} \\to (\\mathfrak{V} \\to (x)\\mathfrak{B}(x))$",
+     "second": "$\\mathfrak{U} \\to (\\mathfrak{V} \\to (x) \\mathfrak{B}(x))$",
+     "third": "$\\mathfrak{U} \\to (\\mathfrak{V} \\to (x) \\mathfrak{B}(x))$",
+     "same_as": "collator",
+     "cert": 72
+    }
+   ]
+  },
+  "p059": {
+   "06": [
+    {
+     "text": "$\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$",
+     "second": "$\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$",
+     "third": "$\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$",
+     "same_as": "collator",
+     "cert": 65
+    }
+   ],
+   "09": [
+    {
+     "text": "$\\sum_{m=1} \\sum_{n=1} \\varphi(n,m)$",
+     "second": "$\\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$",
+     "third": "$= \\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$",
+     "same_as": "neither",
+     "cert": 85
+    }
+   ]
+  },
+  "p061": {
+   "13": [
+    {
+     "text": "$\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$",
+     "second": "$\\mathfrak{A}(a) \\to \\mathfrak{B}(a), \\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$",
+     "third": "$\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$",
+     "same_as": "collator",
+     "cert": 92
+    },
+    {
+     "text": "$\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$",
+     "second": null,
+     "third": "$\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$",
+     "same_as": "collator",
+     "cert": 92
+    }
+   ]
+  },
+  "p066": {
+   "17": [
+    {
+     "text": "$y$",
+     "second": null,
+     "third": "$y$",
+     "same_as": "collator",
+     "cert": 65
+    },
+    {
+     "text": "$C(b)$",
+     "second": "$\\mathfrak{B}(b)$",
+     "third": "$\\mathfrak{B}(b)$",
+     "same_as": "second",
+     "cert": 65
+    }
+   ],
+   "23": [
+    {
+     "text": "$\\mathfrak{B}^*(a)$",
+     "second": null,
+     "third": null,
+     "same_as": "none",
+     "cert": 75
+    }
+   ],
+   "24": [
+    {
+     "text": "$x$",
+     "second": "$x$",
+     "third": "$x$",
+     "same_as": "collator",
+     "cert": 72
+    },
+    {
+     "text": "$y$",
+     "second": "$y$",
+     "third": "$y$",
+     "same_as": "collator",
+     "cert": 72
+    }
+   ]
+  },
+  "p070": {
+   "02": [
+    {
+     "text": "$x, y, z$",
+     "second": "$x,y,z$",
+     "third": "$x, y, z$",
+     "same_as": "collator",
+     "cert": 75
+    }
+   ]
+  },
+  "p072": {
+   "22": [
+    {
+     "text": "$A(a) \\to (B \\to (Ex)(A(x) \\& B))$",
+     "second": "$A(a) \\to (B \\to (Ex) (A(x) \\& B))$",
+     "third": "$A(a) \\to (B \\to (Ex)(A(x) \\& B))$",
+     "same_as": "collator",
+     "cert": 70
+    }
+   ]
+  },
+  "p076": {
+   "22": [
+    {
+     "text": "$\\mathfrak{A} \\vee (x) \\mathfrak{B}(x)$",
+     "second": null,
+     "third": "$\\mathfrak{A} \\lor (x) \\mathfrak{B}(x)$",
+     "same_as": "collator",
+     "cert": 93
+    }
+   ]
+  },
+  "p078": {
+   "06": [
+    {
+     "text": "$(x)(A(x) \\to B(x)) \\to ((x) A(x) \\to (x) B(x))$",
+     "second": "$(x) (A(x) \\to B(x))$",
+     "third": "$(x)(A(x) \\to B(x))$",
+     "same_as": "second",
+     "cert": 93
+    }
+   ],
+   "07": [
+    {
+     "text": "$\\to ((Ex) A(x) \\to (Ex) B(x))$",
+     "second": "$\\to ((x) A(x) \\to (x) B(x))$",
+     "third": "$\\to ((x) A(x) \\to (x) B(x))$",
+     "same_as": "second",
+     "cert": 86
+    }
+   ]
+  },
+  "p081": {
+   "15": [
+    {
+     "text": "$(z)(u)$",
+     "second": "$(z)(u)$",
+     "third": "$({\\it Pu}(x) \\& {\\it Pu}(y) \\to (Ez)({\\it Inc}(x,z) \\& {\\it Inc}(y,z)))$",
+     "same_as": "neither",
+     "cert": 72
+    }
+   ]
+  },
+  "p082": {
+   "01": [
+    {
+     "text": "$(x)A(x) \\to A(a)$",
+     "second": "$(x)A(x) \\to A(a)$",
+     "third": "$(x) A(x) \\to A(a)$",
+     "same_as": "collator",
+     "cert": 72
+    },
+    {
+     "text": "$A \\to A$",
+     "second": "$A \\to A$",
+     "third": "$A \\to A$",
+     "same_as": "collator",
+     "cert": 72
+    }
+   ]
+  },
+  "p086": {
+   "05": [
+    {
+     "text": "$\\& (\\overline{A_{13}} \\vee \\overline{A_{32}} \\vee A_{12})$",
+     "second": "$\\& (\\overline{A_{13}} \\vee \\overline{A_{32}} \\vee A_{12})$",
+     "third": "$\\& (\\overline{A_{13}} \\lor \\overline{A_{32}} \\lor A_{12})$",
+     "same_as": "collator",
+     "cert": 78
+    }
+   ],
+   "07": [
+    {
+     "text": "$\\vdots$",
+     "second": "$\\vdots$",
+     "third": "$\\vdots$",
+     "same_as": "collator",
+     "cert": 75
+    }
+   ],
+   "12": [
+    {
+     "text": "$\\vdots$",
+     "second": "$\\vdots$",
+     "third": "$\\vdots$",
+     "same_as": "collator",
+     "cert": 75
+    }
+   ]
+  },
+  "p087": {
+   "04": [
+    {
+     "text": "$A_{rs}$",
+     "second": "$A_{r\\sigma}$",
+     "third": "$A_{r\\sigma}$",
+     "same_as": "second",
+     "cert": 85
+    },
+    {
+     "text": "$s = r+1$",
+     "second": "$\\sigma = r+1$",
+     "third": "$\\sigma = r+1$",
+     "same_as": "second",
+     "cert": 90
+    }
+   ],
+   "14": [
+    {
+     "text": "$A_{r+1,1}, A_{r+1,2}, \\dots$",
+     "second": "$A_{r+1,1}$",
+     "third": "$A_{r+1,1}$",
+     "same_as": "second",
+     "cert": 90
+    },
+    {
+     "text": "$A_{r+1,r+1}$",
+     "second": "$A_{r+1,2}, \\dots, A_{r+1,r+1}$",
+     "third": "$A_{r+1,2}, \\dots, A_{r+1,r+1}$",
+     "same_as": "second",
+     "cert": 92
+    }
+   ]
+  },
+  "p092": {
+   "18": [
+    {
+     "text": "$\\tilde{\\mathfrak{A}}_1 \\& \\dots \\& \\tilde{\\mathfrak{A}}_k \\to \\mathfrak{S}$",
+     "second": "$\\tilde{\\mathfrak{A}}_1 \\& \\dots \\& \\tilde{\\mathfrak{A}}_k \\to \\mathfrak{S}$",
+     "third": "$\\mathfrak{A}_1 \\& \\dots \\& \\mathfrak{A}_k \\to \\mathfrak{S}$",
+     "same_as": "neither",
+     "cert": 72
+    }
+   ]
+  },
+  "p096": {
+   "10": [
+    {
+     "text": "$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(u_1)(v_1)((\\mathfrak{B}(\\dots w) \\& \\overline{A(\\dots)}) \\vee A(x,u_1,v_1))$",
+     "second": "$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(u_1)(v_1)((\\mathfrak{B}(\\dots w) \\& \\overline{A(\\dots)}) \\lor A(x,u_1,v_1))$",
+     "third": "$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(u_1)(v_1)((\\mathfrak{B}(\\dots w) \\& \\overline{A(\\dots)}) \\vee A(x,u_1,v_1)$",
+     "same_as": "neither",
+     "cert": 75
+    }
+   ]
+  },
+  "p098": {
+   "04": [
+    {
+     "text": "$(x)(Ey)\\{\\overline{S(x)} \\vee \\overline{M(x)} \\vee (M(y) \\& \\overline{P(y)}) \\vee (S(y) \\& P(y))\\}$",
+     "second": "$(x)(Ey)\\{ \\overline{S(x)} \\lor \\overline{M(x)} \\lor (M(y) \\& \\overline{P(y)}) \\lor (S(y) \\& P(y) \\}$",
+     "third": "$(x)(Ey)\\{\\overline{S(x)} \\vee \\overline{M(x)} \\vee (M(y) \\& \\overline{P(y)}) \\vee (S(y) \\& P(y))\\}$",
+     "same_as": "collator",
+     "cert": 90
+    }
+   ]
+  },
+  "p101": {
+   "11": [
+    {
+     "text": "$\\& B(x,x) \\vee \\overline{B(y,y)} \\vee A(x,y) \\vee \\overline{A(y,x)})$",
+     "second": "$\\& B(x,x) \\lor \\overline{B(y,y)} \\lor B(x,y) \\lor \\overline{B(y,x)}).$",
+     "third": "$\\& B(x,x) \\vee \\overline{B(y,y)} \\vee B(x,y) \\vee \\overline{B(y,x)})$",
+     "same_as": "second",
+     "cert": 75
+    }
+   ],
+   "14": [
+    {
+     "text": "$[(Ex)(Ey)(A(x) \\& A(y) \\& x \\neq y) \\to (z) A(z)]$",
+     "second": "$[(Ex)(Ey)(A(x) \\& A(y) \\& x \\neq y) \\to (z) A(z)]$",
+     "third": "$[(Ex)(Ey)(A(x) \\& A(y) \\& x \\neq y) \\to (z) A(z)]$",
+     "same_as": "collator",
+     "cert": 72
+    }
+   ]
+  },
+  "p103": {
+   "04": [
+    {
+     "text": "$\\mathfrak{A} \\to \\mathfrak{F}$",
+     "second": "$\\mathfrak{A} \\to \\mathfrak{F}$",
+     "third": "$\\mathfrak{A} \\to \\mathfrak{F}$",
+     "same_as": "collator",
+     "cert": 75
+    },
+    {
+     "text": "$\\mathfrak{A} \\to \\overline{\\mathfrak{F}}$",
+     "second": "$\\mathfrak{A} \\to \\overline{\\mathfrak{F}}$",
+     "third": "$\\mathfrak{A} \\to \\overline{\\mathfrak{F}}$",
+     "same_as": "collator",
+     "cert": 75
+    }
+   ],
+   "09": [
+    {
+     "text": "$a \\varepsilon b, a = b$",
+     "second": "$a \\varepsilon b$",
+     "third": "$a \\varepsilon b, a = b$",
+     "same_as": "collator",
+     "cert": 92
+    }
+   ]
+  },
+  "p104": {
+   "04": [
+    {
+     "text": "$(Ex)(y)[y \\varepsilon x \\sim y \\varepsilon a \\& (u)(A(u)$",
+     "second": "$(Ex) (y) [y \\varepsilon x \\sim y \\varepsilon a$",
+     "third": "$(Ex)(y)[y \\varepsilon x \\sim y \\varepsilon a$",
+     "same_as": "second",
+     "cert": 85
+    }
+   ],
+   "05": [
+    {
+     "text": "$\\to y \\varepsilon u)]$",
+     "second": "$\\& (u) (A(u) \\to y \\varepsilon u)]$",
+     "third": "$\\& (u)(A(u) \\to y \\varepsilon u)]$",
+     "same_as": "second",
+     "cert": 80
+    }
+   ],
+   "15": [
+    {
+     "text": "$\\mathfrak{N}$",
+     "second": "$\\mathfrak{D}$",
+     "third": "$\\mathfrak{D}$",
+     "same_as": "second",
+     "cert": 65
+    }
+   ],
+   "18": [
+    {
+     "text": "$A(0) \\& (x)(y)(A(x) \\& \\mathfrak{Z}(x) \\& (z)(z \\varepsilon y \\sim z = x) \\to A(y)$",
+     "second": "$A(0) \\& (x) (y) A(x) \\& \\mathfrak{Z}(x) \\& (z) (z \\varepsilon y \\sim z = x) \\to A(y)$",
+     "third": "$A(0) \\& (x)(y) A(x) \\& \\mathfrak{Z}(x) \\& (z)(z \\varepsilon y \\sim z = x) \\to A(y)$",
+     "same_as": "second",
+     "cert": 68
+    }
+   ]
+  },
+  "p105": {
+   "12": [
+    {
+     "text": "$\\Phi(a, b, c) \\& \\Phi(d, e, c) \\to a = d \\& b = c$",
+     "second": "$\\Phi (a, b, c) \\& \\Phi (d, e, c) \\to a = d \\& b = c$",
+     "third": "$\\Phi(a,b,c) \\& \\Phi(d,e,c) \\to a = d \\& b = c$",
+     "same_as": "collator",
+     "cert": 75
+    }
+   ],
+   "18": [
+    {
+     "text": "$\\& (u)(u \\varepsilon x \\to (Ev)(Ey) \\Phi(u, v, y) \\& y \\varepsilon b)\\}$",
+     "second": "$\\& (u) (u \\varepsilon x \\to (Ev) (Ey) \\Phi (u, v, y) \\& y \\varepsilon b) \\}$",
+     "third": "$\\& (u)(u \\varepsilon x \\to (Ev)(Ey) \\Phi(u,v,y) \\& y \\varepsilon b)\\}$",
+     "same_as": "collator",
+     "cert": 72
+    }
+   ]
+  },
+  "p106": {
+   "09": [
+    {
+     "text": "$n$",
+     "second": "$n$",
+     "third": "$n$",
+     "same_as": "collator",
+     "cert": 65
+    }
+   ]
+  },
+  "p107": {
+   "13": [
+    {
+     "text": "$0$",
+     "second": "$0$",
+     "third": "$0$",
+     "same_as": "collator",
+     "cert": 78
+    }
+   ]
+  },
+  "p108": {
+   "24": [
+    {
+     "text": "$(Ex) (A(x) \\& (y) (A(y) \\to \\overline{y \\varepsilon x}))$",
+     "second": "$(Ex) (y) (\\overline{y \\varepsilon x})$",
+     "third": "$(Ex)(A(x) \\& (y)(A(y) \\to \\overline{y \\varepsilon x}))$",
+     "same_as": "collator",
+     "cert": 85
+    }
+   ]
+  },
+  "p109": {
+   "04": [
+    {
+     "text": "$(Ex) [A(x) \\& 0 \\varepsilon x \\& (y) (A(y) \\& y \\varepsilon x \\to (y) \\varepsilon x)]$",
+     "second": "$(Ex) [ 0 \\varepsilon x \\& (y) (y \\varepsilon x \\to y + (y) \\varepsilon x) ]$",
+     "third": "$(Ex)[A(x) \\& 0 \\varepsilon x \\& (y)(A(y) \\& y \\varepsilon x \\to (y) \\varepsilon x)]$",
+     "same_as": "collator",
+     "cert": 87
+    }
+   ],
+   "20": [
+    {
+     "text": "$\\Phi(a,b,c) \\& a = a' \\to \\Phi(a',b,c)$",
+     "second": "$\\{ \\Phi(a, b, c) \\& a = a' \\to \\Phi(a', b, c)$",
+     "third": "$\\Phi(a,b,c) \\& a = a' \\to \\Phi(a',b,c)$",
+     "same_as": "collator",
+     "cert": 91
+    }
+   ]
+  },
+  "p110": {
+   "16": [
+    {
+     "text": "$m$",
+     "second": "$n$",
+     "third": "$m$",
+     "same_as": "collator",
+     "cert": 70
+    }
+   ]
+  },
+  "p111": {
+   "10": [
+    {
+     "text": "$\\to (Ex) [A(x) \\& (y) (y \\eta m \\sim y \\varepsilon x)]$",
+     "second": "$\\to (Ex [ A(x) \\& (y) (y \\eta m \\sim y \\varepsilon x) ]$",
+     "third": "$\\to (Ex)[A(x) \\& (y)(y \\eta m \\sim y \\varepsilon x)]$",
+     "same_as": "collator",
+     "cert": 90
+    }
+   ]
+  },
+  "p116": {
+   "02": [
+    {
+     "text": "$X(b))$",
+     "second": "$X(b)$",
+     "third": "$X(b))$",
+     "same_as": "collator",
+     "cert": 88
+    }
+   ],
+   "03": [
+    {
+     "text": "$a = b \\to (X) (X(a) \\to$",
+     "second": "$a = b \\to (X) (X(a) \\to )$",
+     "third": "$a = b \\to (X)(X(a) \\to$",
+     "same_as": "collator",
+     "cert": 88
+    }
+   ]
+  },
+  "p120": {
+   "11": [
+    {
+     "text": "$\\to Y(x,z))$",
+     "second": null,
+     "third": "$\\to Y(x,z))$",
+     "same_as": "collator",
+     "cert": 90
+    }
+   ]
+  },
+  "p121": {
+   "07": [
+    {
+     "text": "$\\mathfrak{F}(Y)$",
+     "second": "$F(Y)$",
+     "third": "$\\mathfrak{F}(Y)$",
+     "same_as": "collator",
+     "cert": 65
+    }
+   ],
+   "11": [
+    {
+     "text": "$(EY)[(x)(Ey) Y(x,y) \\& (x)(y)(z)(Y(x,y) \\& Y(x,z) \\to y = z)]$",
+     "second": "$(EY)[(x)(Ey) Y(x,y) \\& (x)(y)(z)(Y(x,y) \\& Y(x,z) \\to y = z$",
+     "third": "$(EY)[(x)(Ey)Y(x,y) \\& (x)(y)(z)(Y(x,y) \\& Y(x,z) \\to y = z$",
+     "same_as": "second",
+     "cert": 80
+    }
+   ],
+   "14": [
+    {
+     "text": "$(x)(EY)[\\mathfrak{F}(Y) \\& (z)(Y(0,z) \\to z = x)$",
+     "second": "$(x)(EY)[F(Y) \\& (z)(Y(0,z) \\to z = x)$",
+     "third": "$(x)(EY)[\\mathfrak{F}(Y) \\& (z)(Y(0,z) \\to z = x)$",
+     "same_as": "collator",
+     "cert": 74
+    }
+   ],
+   "16": [
+    {
+     "text": "$\\& Sq(y,z) \\to Sq(u,v))]$",
+     "second": "$\\& Sq(y,z) \\to Sq(u,v))]$",
+     "third": "$\\& Sq(y,z) \\to Sq(u,v))]$",
+     "same_as": "collator",
+     "cert": 72
+    }
+   ],
+   "20": [
+    {
+     "text": "$Umk. eind.(Y) \\& (x)(Ey) Y(x,y)$",
+     "second": "$\\text{Umk. eind.}(Y) \\& (x)(Ey) Y(x,y)$",
+     "third": "$(Y) \\& (x)(Ey)Y(x,y)$",
+     "same_as": "neither",
+     "cert": 90
+    }
+   ],
+   "21": [
+    {
+     "text": "$(EY)( \\& (Ex)\\{(y) \\overline{Y(y,x)} \\& (Z)[Z(x) \\&$",
+     "second": "$(EY) \\& (Ex)\\{(y) \\overline{Y(y,x)} \\& (Z)[Z(x) \\&$",
+     "third": "$(EY) \\& (Ex)(y) \\overline{Y(y,x)} \\& (Z)[Z(x) \\&$",
+     "same_as": "neither",
+     "cert": 66
+    }
+   ]
+  },
+  "p125": {
+   "05": [
+    {
+     "text": "$\\mathfrak{K}_{x,y}(a,b; A(x,y))$",
+     "second": "$K_{x,y}(a, b; A(x,y))$",
+     "third": "$\\mathfrak{K}_{x,y}(a,b; A(x,y))$",
+     "same_as": "collator",
+     "cert": 88
+    }
+   ],
+   "09": [
+    {
+     "text": "$(EY)(Ex)(Eind_{u,v} Y(u,v) \\& (y) \\mathfrak{K}_{u,v}(x,y; Y(u,v)))$",
+     "second": "$(EY)(Ex)(Eind_{u,v} Y(u,v) \\& (y) K_{u,v}(x,y; Y(u,v)))$",
+     "third": "$(EY)(Ex)(\\mathfrak{Eind}_{u,v} Y(u,v) \\& (y) \\mathfrak{K}_{u,v}(x,y; Y(u,v)))$",
+     "same_as": "neither",
+     "cert": 82
+    }
+   ],
+   "13": [
+    {
+     "text": "$M(A) \\to M(B)$",
+     "second": "$M(A) \\to M(B)$",
+     "third": "$M(A) \\to M(B)$",
+     "same_as": "collator",
+     "cert": 72
+    }
+   ]
+  }
+ }
+}

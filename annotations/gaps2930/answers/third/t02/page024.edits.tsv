@@ -1,0 +1,17 @@
+r15	formula	1	$\to, \&, \lor, \sim, \overline{\ }$	90	last sign is a lone bar (negation)
+r17	formula	1	$((A \to B) \to A) \to A$	97	
+r20	formula	2	$w, f, u$	92	small truth values w, f, u
+r20	insert	after 2	$A \to w = w$	95	
+r20	insert	after 2	$w \to A = A$	95	
+r21	formula	1	$A \to A = w$	94	
+r21	insert	after 1	$f \to A = w$	95	
+r22	formula	3	$w$	95	
+r22	formula	5	$u \to f = f$	96	
+r23	formula	3	$\&, \lor$	95	
+r23	insert	after 3	$A \& A = A \lor A = A$	96	
+r24	formula	1	$A \& w = A \lor f = A$	97	
+r25	formula	7	$A \& f = f$	94	line right of the large closing brace, under r24
+r25	insert	after 7	$A \lor w = w$	94	same line, after a comma
+r27	formula	2	$((u \to f) \to u) \to u = (f \to u) \to u = w \to u = u$	90	two opening brackets at the start stand close together
+r28	formula	2	$A \lor (A \to B)$	97	
+r28	formula	4	$u \lor (u \to f) = u \lor f = u$	95	

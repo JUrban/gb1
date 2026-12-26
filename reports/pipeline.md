@@ -38,6 +38,9 @@ pages take about twenty minutes when the readers of a stage work side by side (f
 editor stage; the reader gets the expert's transcription of the other rows of the page as context, and
 transcribed rows hidden among the work serve as controls.  1,319 formulas typed on 92 pages at about 63,000
 reader tokens a page; of 80 control formulas of four or more symbols that both readers typed alike, 79 hold.
+A third, blind reading of the formulas that were still doubtful (146) cleared 68 of them, at 1.15 million
+tokens for 365 rows; where the first two readers had typed different formulas, the third sided with each
+equally often, so a third reader of the same kind does not decide such a formula.
 
 **What each part is worth** was measured on a notebook the recogniser has no page of (the 1927 notebook,
 pages 1-10, 2,209 words, before the layout step existed; `reports/ms1927.md`, sections 2a and 3b):

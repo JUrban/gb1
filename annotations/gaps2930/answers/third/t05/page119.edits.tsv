@@ -1,0 +1,10 @@
+r05	formula	2	$(X)X \to A \& B$	90	
+r09	formula	1	$(X)(Y)(X \& Y) \to A$	92	
+r10	formula	1	$\to (X)X$	92	
+r11	formula	1	$\to (Ex)(A(x) \& \overline{A(x)})$	85	
+r13	formula	1	$(x)(\overline{A(x)} \vee A(x)) \vee (X)(x)X(x)$	85	extent of bar
+r15	formula	7	$(X)(Ex)X(x) \to (X)(x)X(x)$	90	
+r16	formula	2	$\mathfrak{A}(A,B)$	90	
+r16	formula	8	$A, B$	85	
+r19	formula	1	$\overline{(X)}(Y) \mathfrak{A}(X,Y) \sim (EX)(EY) \overline{\mathfrak{A}(X,Y)}$	72	arrow overwritten with \sim; bar over (X) only
+r20	formula	1	$\overline{(EX)}(EY) \mathfrak{A}(X,Y) \sim (X)(Y) \overline{\mathfrak{A}(X,Y)}$	80	first bar over (EX) only

@@ -1,0 +1,6 @@
+r07	formula	1	$\mathfrak{F}(Y)$	80	
+r11	formula	1	$(EY)[(x)(Ey)Y(x,y) \& (x)(y)(z)(Y(x,y) \& Y(x,z) \to y = z$	80	runs off the page edge; closing brackets not seen
+r14	formula	1	$(x)(EY)[\mathfrak{F}(Y) \& (z)(Y(0,z) \to z = x)$	78	bracket after (z) heavy
+r16	formula	1	$\& Sq(y,z) \to Sq(u,v))]$	90	
+r20	formula	1	Umk. eind. $(Y) \& (x)(Ey)Y(x,y)$	80	inserted line
+r21	formula	1	$(EY) \& (Ex)(y) \overline{Y(y,x)} \& (Z)[Z(x) \&$	45	live text only; struck operators (replaced by r20) and the crossed-out line above left out; possible brace after (EY)

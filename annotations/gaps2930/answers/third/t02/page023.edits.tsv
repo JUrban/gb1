@@ -1,0 +1,8 @@
+r07	formula	1	$A \to B$	97	
+r07	insert	after 1	$A \to (B \to C)$	97	second formula after a comma
+r08	formula	1	$A \to (B \to (C \to D))$	96	
+r12	formula	5	$\mathfrak{E}$	75	capital with crossbar; could be plain E or a German F
+r12	formula	9	$\mathfrak{P}_1, \dots, \mathfrak{P}_k$	85	looped P, German hand likelier than plain P
+r13	formula	3	$\mathfrak{P}_1 \to (\mathfrak{P}_2 \to \dots \to (\mathfrak{P}_k \to \mathfrak{E}))$	85	P and E as in r12
+r16	formula	1	$(\mathfrak{P}_1 \to (\mathfrak{P}_2 \to \dots \to (\mathfrak{P}_k \to \mathfrak{P}_h)$	75	one closing bracket only; last index h (could be k)
+r18	formula	1	$\mathfrak{P}_h \to (\mathfrak{P}_k \to \mathfrak{P}_h)$	80	first index overwritten (blot), read as h

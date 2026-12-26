@@ -1,0 +1,7 @@
+r09	formula	5	$A(a)$	93	
+r11	formula	1	$a$	93	
+r11	formula	10	$A(a)$	93	
+r12	formula	6	$\Phi(a)$	75	written small; could be phi
+r13	formula	5	$\Phi(a) \& \Psi(a)$	85	strokes at top and foot of Phi taken as serifs, not a bar
+r14	formula	1	$\Phi(a) \lor \Psi(a)$	85	same serif stroke on Phi
+r14	insert	after 1	$\overline{\Phi(a)}$	92	

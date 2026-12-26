@@ -1,0 +1,2 @@
+r12	formula	1	$(A \& B) \lor C$	95	
+r12	formula	7	$(A \lor C) \& (B \lor C)$	95	

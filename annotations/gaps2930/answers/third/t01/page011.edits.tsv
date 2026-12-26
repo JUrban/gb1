@@ -1,0 +1,6 @@
+r03	formula	1	$(\overline{A} \& B) \lor (\overline{A} \& \overline{B}) \lor (A \& B)$	95	
+r09	formula	2	$\mathfrak{S} \& \mathfrak{T} \to \mathfrak{A}$	96	
+r15	formula	1	$\mathfrak{B} (- - -)$	85	row 2 of the braced column; three long dashes; vertical dots below not typed
+r16	formula	1	$\mathfrak{K} (- - -)$	70	one long line between the brackets; letter could be \mathfrak{C} (context types C)
+r17	formula	3	$\mathfrak{S}_1 \& \mathfrak{S}_2 \& \mathfrak{S}_3 \& \overline{\mathfrak{S}_4}$	93	bar reaches over letter and index
+r17	formula	6	$\mathfrak{S}_5 \lor \mathfrak{S}_6$	96	

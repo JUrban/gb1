@@ -1,0 +1,10 @@
+r20	insert	after 0	$A \vee M$	93	upper premise at the left, no mark
+r20	insert	after 0	$B \vee M$	93	lower premise at the left, no mark
+r20	formula	3	$M$	90	the M in the middle of the text under the premises
+r20	insert	after 4	$\{A \vee M, +(B \& M)\}$	75	left column inside one large bracket pair; braces stand for the drawn brackets
+r20	insert	after 4	$\{+(A \& M), +(B \& M)\}$	75	right column in the same bracket pair; a struck sign before the first +; no bar over either M
+r20	formula	6	$M$	80	at the far right under the bracket
+r20	insert	after 6	$\overline{M}$	80	follows a small joining sign, taken as a word
+r22	formula	1	$+ (A \& \overline{M})$	75	bar over M merged with the letter; before it A, B. with a line through it, taken as struck
+r23	formula	1	$+ (B \& \overline{M})$	93	
+r23	delete	7		55	the sign after nicht looks like a shorthand word (a small alpha shape), followed by 16; no formula seen

@@ -105,3 +105,9 @@ def test_what_a_translation_of_a_row_must_keep():
     assert G.MT_FEATS(g) == G.MT_FEATS("thus [$a = b$?] ⟨…⟩ and ¤ [true?]")
     for bad in ("thus [$a = c$?] ⟨…⟩ and ¤ [true?]", "thus [$a = b$?] and ¤ [true?]", "thus [$a = b$?] ⟨…⟩ and ¤ true", "thus [$a = b$?] ⟨…⟩ and [true?]"):
         assert G.MT_FEATS(g) != G.MT_FEATS(bad), bad
+
+
+def test_a_kept_mark_stays_although_the_third_reading_is_the_first():
+    t = dict(text="$m$", cert=70, struck=False, k=2, row=1, second=dict(same=False, text="$n$"))
+    assert not G.formula_doubt(dict(t, third_reading=dict(same_as="collator")))
+    assert G.formula_doubt(dict(t, third_reading=dict(same_as="collator", kept="a small sign above the letter")))

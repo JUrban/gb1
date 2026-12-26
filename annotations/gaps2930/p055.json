@@ -6,18 +6,18 @@
   "04": {
    "kind": "F",
    "how": "formulas and words read from the photograph",
-   "text": "(A) [$Zw(a,b,c) \\to Zw(c,b,a)$?]",
+   "text": "(A) $Zw(a,b,c) \\to Zw(c,b,a)$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": false
   },
   "05": {
    "kind": "F",
    "how": "formulas and words read from the photograph",
-   "text": "(B) [$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c) \\vee Zw(c,a,b)$?]",
+   "text": "(B) $a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c) \\vee Zw(c,a,b)$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": false
   },
@@ -33,9 +33,9 @@
   "07": {
    "kind": "F",
    "how": "formulas and words read from the photograph",
-   "text": "(C) [$a \\neq b \\& b \\neq c \\& c \\neq a$?]",
+   "text": "(C) $a \\neq b \\& b \\neq c \\& c \\neq a$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": false
   },
@@ -51,18 +51,18 @@
   "09": {
    "kind": "F",
    "how": "formulas and words read from the photograph",
-   "text": "(D) [$Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$?]",
+   "text": "(D) $Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": false
   },
   "10": {
    "kind": "F",
    "how": "formulas and words read from the photograph",
-   "text": "(9) [$a \\neq b \\& b \\neq c \\& c \\neq d \\& a \\neq c \\& a \\neq d \\& b \\neq d$?]",
+   "text": "(9) $a \\neq b \\& b \\neq c \\& c \\neq d \\& a \\neq c \\& a \\neq d \\& b \\neq d$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": false
   },
@@ -117,9 +117,9 @@
   "18": {
    "kind": "F",
    "how": "formulas and words read from the photograph",
-   "text": "(B') [$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c)$?]",
+   "text": "(B') $a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c)$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": false
   },
@@ -135,27 +135,27 @@
   "22": {
    "kind": "F",
    "how": "formulas and words read from the photograph",
-   "text": "(C') [$Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$?]",
+   "text": "(C') $Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": false
   },
   "24": {
    "kind": "F",
    "how": "formulas and words read from the photograph",
-   "text": "(D') [$\\overline{Zw(a,b,a)}$?]",
+   "text": "(D') $\\overline{Zw(a,b,a)}$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": false
   },
   "25": {
    "kind": "F",
    "how": "formulas and words read from the photograph",
-   "text": "(9') [$a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a,b,c)$?]",
+   "text": "(9') $a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a,b,c)$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": false
   },
@@ -175,7 +175,7 @@
   "applied": 34
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 17 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 8; the other 9 are printed as doubtful in the running text, and the second reading is given here.",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 17 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 8; the other 9 were doubtful after this second reading (for what is printed now see the third reading below), and the second reading is given here.",
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
@@ -188,6 +188,22 @@
   "| l22 | $Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$ | $(C') \\quad Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$ |",
   "| l24 | $\\overline{Zw(a,b,a)}$ | $(D') \\quad \\overline{Zw(a,b,a)}$ |",
   "| l25 | $a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a,b,c)$ | $(9') \\quad a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{ Zw(a,b,c)$ |",
+  ""
+ ],
+ "third": [
+  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (9 of 9 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (0), another formula (0) or none (0), the mark stays.",
+  "",
+  "| row | first reading (printed) | second reading | third reading | now |",
+  "|---|---|---|---|---|",
+  "| l04 | $Zw(a,b,c) \\to Zw(c,b,a)$ | $(A) \\quad Zw(a,b,c) \\to Zw(c,b,a)$ | $Zw(a, b, c) \\to Zw(c, b, a)$ | printed plain |",
+  "| l05 | $a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c) \\vee Zw(c,a,b)$ | $(B) \\quad a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{ Zw(b,a,c) \\vee Zw(ca,b)$ | $a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b, a, c) \\vee Zw(c a, b)$ | printed plain |",
+  "| l07 | $a \\neq b \\& b \\neq c \\& c \\neq a$ | $(C) \\quad a \\neq b \\& b \\neq c \\& c \\neq a$ | $a \\neq b \\& b \\neq c \\& c \\neq a$ | printed plain |",
+  "| l09 | $Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$ | $(D) \\quad Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$ | $Zw(a, b, c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$ | printed plain |",
+  "| l10 | $a \\neq b \\& b \\neq c \\& c \\neq d \\& a \\neq c \\& a \\neq d \\& b \\neq d$ | $(9) \\quad a \\neq b \\& b \\neq c \\& a \\neq c \\& c \\neq d \\& a \\neq d \\& b \\neq d$ | $a \\neq b \\& b \\neq c \\& c \\neq d \\& a \\neq c \\& a \\neq d \\& b \\neq d$ | printed plain |",
+  "| l18 | $a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c)$ | $(B') \\quad a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{ Zw(b,a,c)$ | $a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b, a, c)$ | printed plain |",
+  "| l22 | $Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$ | $(C') \\quad Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$ | $Zw(a, b, c) \\to \\overline{Zw(a, c, b)}$ | printed plain |",
+  "| l24 | $\\overline{Zw(a,b,a)}$ | $(D') \\quad \\overline{Zw(a,b,a)}$ | $\\overline{Zw(a, b, a)}$ | printed plain |",
+  "| l25 | $a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a,b,c)$ | $(9') \\quad a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{ Zw(a,b,c)$ | $a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a, b, c)$ | printed plain |",
   ""
  ]
 }

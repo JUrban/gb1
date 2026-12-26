@@ -1,0 +1,7 @@
+r07	formula	1	$+ (A)$	96	premise above the stroke
+r16	formula	1	$A \to B$	95	left column of the table
+r16	insert	after 1	$A \to \overline{B}$	95	right column, right of the vertical stroke
+r24	formula	1	$M P$	92	figure I; the roman numerals I-IV are labels and not typed
+r24	insert	after 1	$P M$	92	figure II
+r24	insert	after 1	$M P$	92	figure III
+r24	insert	after 1	$P M$	90	figure IV; a struck M stands before P

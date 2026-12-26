@@ -1,0 +1,2 @@
+r06	formula	1	$\sum_{n=1}^{k} \varphi(n,1) + \dots + \sum_{n=1}^{k} \varphi(n,100)$	95	
+r09	formula	1	$= \sum_{m=1}^{100} \sum_{n=1}^{k} \varphi(n,m)$	80	leading = is the mark framed as r08; blot at end of first sum bar ignored

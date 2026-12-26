@@ -1,0 +1,10 @@
+r03	formula	1	$A \to (B \to A)$	85	C struck with a heavy stroke, A written above (part in frame r02, a slash-like stroke beside it)
+r08	formula	1	$A \& B \to B$	97	
+r08	insert	after 1	$B \to A \lor B$	96	second formula at right; first B retouched
+r09	formula	1	$(A \to B) \to ((A \to C) \to (A \to B \& C))$	95	
+r09	insert	after 1	$(B \to A) \to ((C \to A) \to (B \lor C \to A)$	65	page edge: only one closing bracket clearly visible at the end, a second may be cut off
+r10	formula	2	$(A \sim B) \to (A \to B)$	94	first sign between A and B has a thick loop, read as sim
+r11	formula	1	$\dots \to (B \to A)$	95	leading dots stand for the repeated antecedent
+r12	formula	1	$(A \to B) \to ((B \to A) \to (A \sim B))$	95	
+r13	formula	2	$(A \to B) \to (\overline{B} \to \overline{A})$	96	bar over B starts at the bracket, taken as over B only
+r15	formula	1	$\overline{\overline{A}} \to A$	98	

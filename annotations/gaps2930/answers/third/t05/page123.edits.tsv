@@ -1,0 +1,7 @@
+r05	formula	1	$(X)(X(a) \to X(b))$	95	
+r10	formula	1	$(x)(y)(A(x,y) \sim B(y,x))$	93	
+r11	formula	1	$(x)(y)(B(x,y) \sim A(x))$	90	
+r15	formula	1	$\mathfrak{Eind}._{x,y} A(x,y):$	82	German-script word
+r16	formula	1	$\mathfrak{Umkeind}._{x,y} A(x,y) \sim \mathfrak{Eind}._{x,y} A(x,y) \& \mathfrak{Eind}_{x,y} A(y,x)$	70	end crowded at page edge
+r17	formula	1	$\mathfrak{Eind}_{x,y} A(x,y) \& (x)(Ey) A(x,y)$	85	
+r18	formula	1	$\sim \mathfrak{F}_{(x,y)} A(x,y)$	50	operator letter: F or small German f

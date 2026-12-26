@@ -69,5 +69,13 @@
   "",
   "Only in the second reading: l11 $(x)(y)({\\it Pu}(x)\\,\\&\\,{\\it Pu}(y) \\to (Ez)\\{{\\it Gr}(z)\\,\\&$; l12 ${\\it Inc}(x,z)\\})$.",
   ""
+ ],
+ "third": [
+  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (0 of 1 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (0), another formula (1) or none (0), the mark stays.",
+  "",
+  "| row | first reading (printed) | second reading | third reading | now |",
+  "|---|---|---|---|---|",
+  "| l15 | $(z)(u)$ | $(z)(u)$ | $({\\it Pu}(x) \\& {\\it Pu}(y) \\to (Ez)({\\it Inc}(x,z) \\& {\\it Inc}(y,z)))$ | marked as doubtful |",
+  ""
  ]
 }

@@ -1,0 +1,9 @@
+r05	formula	4	$A \to (B \to A)$	98	
+r06	formula	3	$(A \to (B \to C)) \to ((A \to B) \to (A \to C))$	96	
+r08	formula	1	$(A \to B) \to (\overline{B} \to \overline{A})$	97	
+r09	formula	1	$A \to \overline{\overline{A}}, \overline{\overline{A}} \to A$	97	
+r12	formula	5	$(A \to B) \to ((B \to C) \to (A \to C))$	95	
+r13	formula	1	$A \to (\overline{A} \to B)$	97	
+r14	formula	1	$(\overline{A} \to A) \to A$	97	
+r17	formula	1	$(A/B/C) / \{(D/(D/D)) / (E/B/(A/E / A/E))\}$	90	stroke lengths (grouping) not rendered; E is the script E
+r19	formula	1	$\{(A \to (B \to A)) \to [((\overline{C} \to (Q \to \overline{P})) \to \{((C \to (Q \to R)) \to ((P \to Q) \to (P \to R)))\}) \to T]\} \to (U \to T)$	65	very dense brackets; arrow doubled at line breaks typed once; last line (-> (U -> T)) lies in frame r22; long line left of the formula is a column divider

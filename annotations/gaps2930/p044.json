@@ -24,9 +24,9 @@
   "03": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$u v w r f k s \\to s$?]",
+   "text": "$u v w r f k s \\to s$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": true
   },
@@ -145,7 +145,7 @@
   "applied": 16
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 12 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 8; the other 4 are printed as doubtful in the running text, and the second reading is given here.  1 formulas only the second reader has are listed below the table.",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 12 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 8; the other 4 were doubtful after this second reading (for what is printed now see the third reading below), and the second reading is given here.  1 formulas only the second reader has are listed below the table.",
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
@@ -155,6 +155,19 @@
   "| l16 | $g h \\to f$ | $\\underline{g h \\to f}$ |",
   "",
   "Only in the second reading: l01 $k u v w \\to r$.",
+  ""
+ ],
+ "third": [
+  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (1 of 6 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (3), another formula (0) or none (2), the mark stays.",
+  "",
+  "| row | first reading (printed) | second reading | third reading | now |",
+  "|---|---|---|---|---|",
+  "| l03 | $u v w r f k s \\to s$ | $\\underline{u v w r f k s \\to s}$ | $u v w r f k s \\to s$ | printed plain |",
+  "| l06 | $k u v w \\to r$ | $\\underline{k u v w \\to r}$ | $\\underline{k u v w \\to r}$ | marked as doubtful |",
+  "| l12 | $\\to k$ | none or not compared | no formula typed at this place | marked as doubtful |",
+  "| l13 | $g i \\to k$ | $\\underline{g i \\to k}$ | $\\underline{g i \\to k}$ | marked as doubtful |",
+  "| l15 | $h \\to$ | none or not compared | no formula typed at this place | marked as doubtful |",
+  "| l16 | $g h \\to f$ | $\\underline{g h \\to f}$ | $\\underline{g h \\to f}$ | marked as doubtful |",
   ""
  ]
 }

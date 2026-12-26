@@ -1,0 +1,5 @@
+r02	formula	1	$(A \to (A \to B)) \to (A \to B)$	98	
+r10	formula	1	$A \& B = {\rm Max}(A, B)$	97	
+r11	formula	1	$A \lor B = {\rm Min}(A, B)$	97	
+r12	formula	1	$A \sim B = |A - B|$	97	
+r16	formula	1	$= {\rm Max}: \left\{ \begin{array}{l} (A - B) - A \\ 0 - A \\ 0 \end{array} \right. = 0$	75	"Max:" (frame r13, curve under it) stands over the brace column; the third entry 0 is in frame r17; a struck scribble left of the brace is left out

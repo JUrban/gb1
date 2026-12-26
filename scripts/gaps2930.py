@@ -336,8 +336,9 @@ def formula_doubt(t):
     x = t["text"]
     if not x.startswith("$") or t.get("cert") is None:
         return False
-    if (t.get("third_reading") or {}).get("same_as") == "collator":       # a third, blind reader typed the collator's formula symbol for symbol
-        return False
+    th = t.get("third_reading") or {}
+    if th.get("same_as") == "collator" and not th.get("kept"):            # a third, blind reader typed the collator's formula symbol for symbol
+        return False                                                      # ("kept": a look at the photograph found a reason to keep the mark)
     if t.get("uncompared"):                            # typed again from the collator's line (`repair_formula_lines`): no second reading belongs to it
         return t["cert"] < 80 or len(C.fnorm(x) or ()) >= C.SECOND_FROM
     sec = t.get("second")
@@ -536,6 +537,10 @@ def cmd_publish(a):
     os.makedirs(a.dest, exist_ok=True); T = collections.Counter()
     cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
     third = json.load(open(a.third, encoding="utf-8")) if a.third else dict(pages={}, by=None)
+    for k in json.load(open(a.third_keep, encoding="utf-8")) if a.third_keep else []:      # formulas whose mark is kept after a look at the photograph
+        for e in (third["pages"].get(k["name"]) or {}).get(k["row"], []):
+            if e["text"] == k["text"]:
+                e["kept"] = k["reason"]
     tsv = lambda path: dict(l.rstrip("\n").split("\t")[:2] for l in open(path, encoding="utf-8") if "\t" in l) if path else {}
     en = tsv(a.english)
     for s in json.load(open(f"{a.out}/summary.json")):
@@ -631,15 +636,16 @@ def cmd_publish(a):
         if shown:
             n = collections.Counter(e["same_as"] for _, e in shown)
             for e in (e for _, e in shown):
-                T[f"third reading of a doubtful formula: {e['same_as']}"] += 1
+                T[f"third reading of a doubtful formula: {e['same_as']}"] += 1; T["   mark kept after a look at the photograph"] += bool(e.get("kept"))
             second = [x.replace("are printed as doubtful in the running text", "were doubtful after this second reading (for what is printed now see the third reading below)") for x in second]
             tl = [f"**A third reading of the doubtful formulas** ({third.get('by') or '?'}; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two "
                   f"readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol "
-                  f"({n['collator']} of {len(shown)} on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the "
+                  f"({n['collator']} of {len(shown)} on this page) the formula is now printed without a mark: two readers of two models typed it alike"
+                  f"{' (one such formula on this page keeps its mark: see the table)' if any(e.get('kept') for _, e in shown) else ''}.  Where it is the "
                   f"second reading ({n['second']}), another formula ({n['neither']}) or none ({n['none']}), the mark stays.", "",
                   "| row | first reading (printed) | second reading | third reading | now |", "|---|---|---|---|---|"]
             tl += [f"| l{lid:02d} | {cell(e['text'])} | {cell(e['second']) if e['second'] else 'none or not compared'} | {cell(e['third']) if e['third'] else 'no formula typed at this place'} | "
-                   f"{'printed plain' if e['same_as'] == 'collator' else 'marked as doubtful'} |" for lid, e in shown] + [""]
+                   f"{'marked as doubtful (' + e['kept'] + ')' if e.get('kept') else 'printed plain' if e['same_as'] == 'collator' else 'marked as doubtful'} |" for lid, e in shown] + [""]
         if any(r.get("english") for r in rows.values()):
             tl += [f"English of {', '.join('l' + k for k in sorted(rows) if rows[k].get('english'))} in block F: {a.english_by}, with the edition's translation guide "
                    "and its structural check (formulas, marks and doubt marks survive); these rows are new or changed in this pass and the edition's own translator has not seen them.", ""]
@@ -819,10 +825,11 @@ def cmd_third_score(a):
 
 def cmd_third_recheck(a):
     """Run folder for the second reader of the transcribed rows: every row of FROM/differing.json and, so that the
-    reader cannot take every row for a suspect, one row of FROM/agreeing.json for every two of them (drawn by --seed)."""
+    reader cannot take every row for a suspect and so that its own agreement with the transcription is measured, as
+    many rows of FROM/agreeing.json (drawn by --seed)."""
     import shutil
     diff = json.load(open(f"{a.src}/differing.json", encoding="utf-8")); agree = json.load(open(f"{a.src}/agreeing.json", encoding="utf-8"))
-    rnd = random.Random(a.seed); rnd.shuffle(agree); rows = [dict(r, kind="differing") for r in diff] + [dict(r, kind="agreeing") for r in agree[:(len(diff) + 1) // 2]]
+    rnd = random.Random(a.seed); rnd.shuffle(agree); rows = [dict(r, kind="differing") for r in diff] + [dict(r, kind="agreeing") for r in agree[:len(diff)]]
     for sub in ("pages", "lines", "context", "readings_corrected", "readings_corrected_layout_marked", "readings_corrected_layout_survive"):
         os.makedirs(f"{a.out}/{sub}", exist_ok=True)
     by = collections.defaultdict(dict)
@@ -906,6 +913,7 @@ def main():
     p = sub.add_parser("third-doubts"); p.add_argument("out"); p.add_argument("dirs"); p.add_argument("--from", dest="src", required=True); p.set_defaults(f=cmd_third_doubts)
     p = sub.add_parser("publish"); p.add_argument("out"); p.add_argument("applied"); p.add_argument("dest")
     p.add_argument("--third", help="third_readings.json of `third-score`"); p.add_argument("--english", help="id TAB English, ids pNNN_lLL"); p.add_argument("--english-by", default="?")
+    p.add_argument("--third-keep", help="JSON list of {name, row, text, reason}: formulas that stay marked although the third reading is the first")
     p.set_defaults(f=cmd_publish)
     a = ap.parse_args(); a.f(a)
 

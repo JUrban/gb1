@@ -1,0 +1,4 @@
+r01	formula	12	$0, \frac{1}{2}, 1$	97	
+r15	formula	1	$A \lor \overline{B} \lor C \lor E$	95	
+r17	formula	2	$A \lor \overline{\overline{A}} \lor A \lor A$	90	two bars over the second A, the letter runs into them
+r17	formula	7	$A$	96	

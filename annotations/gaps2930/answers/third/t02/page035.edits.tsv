@@ -1,0 +1,9 @@
+r11	formula	1	$A \to (B \to (E \to (F \to T))) : \mathfrak{P}_1$	92	top strokes of F and T are part of the letters; P could be plain
+r12	formula	1	$B \to (C \to (D \to S)) \quad \mathfrak{P}_2$	92	
+r12	insert	after 1	$A \to (B \to (C \to (D \to (E \to (F \to (U \to V))))))$	60	small long formula at right, runs past the frame; number of closing strokes (stacked down into r13) hard to count
+r13	formula	1	$A \to (B \to R) \quad \mathfrak{P}_3$	93	
+r13	insert	after 1	$= \mathfrak{K}$	65	at right, under the long formula of r12 which it names; letter could be R or Q
+r14	formula	1	$R \to (S \to (T \to (U \to V))) \quad \mathfrak{P}_4$	90	S overwritten and blotted
+r15	formula	1	$A : \mathfrak{P}_5, B : \mathfrak{P}_6, C : \mathfrak{P}_7, D : \mathfrak{P}_8, E : \mathfrak{P}_9, F : \mathfrak{P}_{10}$	95	
+r16	formula	1	$U : \mathfrak{P}_{11}$	95	
+r24	insert	after 3	$\mathfrak{P}_1 \to (\mathfrak{P}_2 \to (\mathfrak{P}_3 \to (\mathfrak{P}_4 \to \mathfrak{K})))$	70	formula has no mark, stands before the dash; last letter as in r13 (K, R or Q)

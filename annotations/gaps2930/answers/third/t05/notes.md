@@ -1,0 +1,11 @@
+Formulas I could not settle (details in the last column of each edits.tsv):
+- page092 r13: strokes on Phi (serif or bar); r18: stroke over the Fraktur A (bar or tilde).
+- page096 r10: end at the page edge; A Latin or Fraktur.
+- page097 r11: possible bar over A.
+- page104 r04/r05: split formula, line above r04; r18: insertions, possible bracket, letter Z.
+- page106 r09: second mark (small n in an inserted note).
+- page107 r13: first sign (0); page110 r16: m or n.
+- page120 r11: frame overlaps the expert's row r10; typed only the second line.
+- page121 r21: frame mixes struck and live text; page121 r11 runs off the page.
+- page123 r18: operator letter.
+- page125 r13: formula starts outside the frame; block is crossed through.

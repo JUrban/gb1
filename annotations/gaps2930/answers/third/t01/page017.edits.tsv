@@ -1,0 +1,4 @@
+r14	formula	3	$\frac{\begin{array}{c} A \\ A / B / C \end{array}}{C}$	88	two premises stacked over one line, conclusion below (the C lies in frame r15)
+r14	formula	5	$A \to B \& C$	96	
+r19	formula	3	$[\mathfrak{A} \to (\mathfrak{B} \to \mathfrak{U})] \to \mathfrak{U}$	93	a blotted letter before the inner U left out
+r19	formula	8	$\mathfrak{F}$	65	small letter at the row end; F likelier, could be another capital

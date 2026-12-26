@@ -1,0 +1,2557 @@
+[
+ {
+  "page": 5,
+  "name": "p005",
+  "row": 22,
+  "kind": "transcribed",
+  "given": "einführung von ¤ als wahrheitsfunktionen."
+ },
+ {
+  "page": 6,
+  "name": "p006",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "¤ stellt dieselbe wahrheitsfunktion dar wie ¤ ."
+ },
+ {
+  "page": 7,
+  "name": "p007",
+  "row": 2,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 7,
+  "name": "p007",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "¤ hat denselben wahrheitswert wie ¤"
+ },
+ {
+  "page": 7,
+  "name": "p007",
+  "row": 6,
+  "kind": "transcribed",
+  "given": "¤ hat denselben wahrheitswert wie ¤ ."
+ },
+ {
+  "page": 7,
+  "name": "p007",
+  "row": 14,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 7,
+  "name": "p007",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "¤ konjunktiver normalform."
+ },
+ {
+  "page": 7,
+  "name": "p007",
+  "row": 16,
+  "kind": "transcribed",
+  "given": "¤ falsch"
+ },
+ {
+  "page": 8,
+  "name": "p008",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "¤ im zweiten feld wahr. andere darstellung ¤ ."
+ },
+ {
+  "page": 8,
+  "name": "p008",
+  "row": 16,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 8,
+  "name": "p008",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 8,
+  "name": "p008",
+  "row": 18,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 8,
+  "name": "p008",
+  "row": 23,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 4,
+  "kind": "transcribed",
+  "given": "mit ¤ kommt man aus"
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "¤ ist dieselbe wahrheitsfunktion wie ¤"
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 6,
+  "kind": "transcribed",
+  "given": "¤ ist dieselbe wahrheitsfunktion wie ¤"
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 7,
+  "kind": "transcribed",
+  "given": "¤ ist dieselbe wahrheitsfunktion wie ¤"
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "daher genügt ¤ ."
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "¤ dasselbe wie ¤"
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 11,
+  "kind": "transcribed",
+  "given": "¤ dasselbe wie ¤"
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "¤ dasselbe wie ¤"
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 13,
+  "kind": "transcribed",
+  "given": "¤ dasselbe wie ¤"
+ },
+ {
+  "page": 9,
+  "name": "p009",
+  "row": 14,
+  "kind": "transcribed",
+  "given": "entwicklung von ¤"
+ },
+ {
+  "page": 10,
+  "name": "p010",
+  "row": 3,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 10,
+  "name": "p010",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 10,
+  "name": "p010",
+  "row": 6,
+  "kind": "transcribed",
+  "given": "¤ ist dieselbe wahrheitsfunktion wie ¤"
+ },
+ {
+  "page": 10,
+  "name": "p010",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "sowie auch ¤"
+ },
+ {
+  "page": 10,
+  "name": "p010",
+  "row": 11,
+  "kind": "transcribed",
+  "given": "beispiel ¤"
+ },
+ {
+  "page": 10,
+  "name": "p010",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "¤ ist dieselbe wahrheitsfunktion wie ¤"
+ },
+ {
+  "page": 10,
+  "name": "p010",
+  "row": 13,
+  "kind": "transcribed",
+  "given": "sowohl wie ¤"
+ },
+ {
+  "page": 10,
+  "name": "p010",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "sowie ¤"
+ },
+ {
+  "page": 10,
+  "name": "p010",
+  "row": 18,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 10,
+  "name": "p010",
+  "row": 19,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 11,
+  "name": "p011",
+  "row": 3,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 11,
+  "name": "p011",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "dann ¤ jedenfalls „wahr“, wenn wir die wahrheitswerte eintragen."
+ },
+ {
+  "page": 11,
+  "name": "p011",
+  "row": 15,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 11,
+  "name": "p011",
+  "row": 16,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 11,
+  "name": "p011",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "zb wenn ¤ , so ¤"
+ },
+ {
+  "page": 12,
+  "name": "p012",
+  "row": 15,
+  "kind": "doubtful",
+  "given": "¤ wahr th. das steht aber im disp mit hr annahme"
+ },
+ {
+  "page": 13,
+  "name": "p013",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 13,
+  "name": "p013",
+  "row": 21,
+  "kind": "doubtful",
+  "given": "¤ ist ftzwinklig¤"
+ },
+ {
+  "page": 13,
+  "name": "p013",
+  "row": 22,
+  "kind": "doubtful",
+  "given": "¤ ist für innig ¤"
+ },
+ {
+  "page": 13,
+  "name": "p013",
+  "row": 23,
+  "kind": "doubtful",
+  "given": "¤ ist rechtwinklig ¤"
+ },
+ {
+  "page": 15,
+  "name": "p015",
+  "row": 3,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 15,
+  "name": "p015",
+  "row": 6,
+  "kind": "doubtful",
+  "given": "¤ konjunktive normalform nur die glieder mit geplanten"
+ },
+ {
+  "page": 16,
+  "name": "p016",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "system von frege: ¤"
+ },
+ {
+  "page": 16,
+  "name": "p016",
+  "row": 6,
+  "kind": "transcribed",
+  "given": "aus „begriffsschrift“ ¤"
+ },
+ {
+  "page": 16,
+  "name": "p016",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 16,
+  "name": "p016",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "¤ ."
+ },
+ {
+  "page": 16,
+  "name": "p016",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "anderes system von lukasiew. ¤"
+ },
+ {
+  "page": 16,
+  "name": "p016",
+  "row": 13,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 16,
+  "name": "p016",
+  "row": 14,
+  "kind": "transcribed",
+  "given": "¤ ."
+ },
+ {
+  "page": 16,
+  "name": "p016",
+  "row": 17,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 16,
+  "name": "p016",
+  "row": 19,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 17,
+  "name": "p017",
+  "row": 14,
+  "kind": "transcribed",
+  "given": "schema dazu: ¤ bedeutung: ¤"
+ },
+ {
+  "page": 17,
+  "name": "p017",
+  "row": 19,
+  "kind": "transcribed",
+  "given": "man bildet ¤ . aus dieser formel ¤"
+ },
+ {
+  "page": 18,
+  "name": "p018",
+  "row": 4,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 19,
+  "name": "p019",
+  "row": 5,
+  "kind": "doubtful",
+  "given": "es ein ¤ , die variable, die nicht in ¤ vorkommen."
+ },
+ {
+  "page": 19,
+  "name": "p019",
+  "row": 8,
+  "kind": "doubtful",
+  "given": "einsetzung , ist für den in ergibt."
+ },
+ {
+  "page": 20,
+  "name": "p020",
+  "row": 3,
+  "kind": "doubtful",
+  "given": "von und durch zeile anwendung schlussschema:"
+ },
+ {
+  "page": 20,
+  "name": "p020",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 20,
+  "name": "p020",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 21,
+  "name": "p021",
+  "row": 7,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 21,
+  "name": "p021",
+  "row": 14,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 21,
+  "name": "p021",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 21,
+  "name": "p021",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 21,
+  "name": "p021",
+  "row": 18,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 21,
+  "name": "p021",
+  "row": 19,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 22,
+  "name": "p022",
+  "row": 3,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 22,
+  "name": "p022",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 22,
+  "name": "p022",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 22,
+  "name": "p022",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "iv ¤"
+ },
+ {
+  "page": 22,
+  "name": "p022",
+  "row": 11,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 22,
+  "name": "p022",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 22,
+  "name": "p022",
+  "row": 13,
+  "kind": "transcribed",
+  "given": "v ¤"
+ },
+ {
+  "page": 22,
+  "name": "p022",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 23,
+  "name": "p023",
+  "row": 7,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 23,
+  "name": "p023",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 23,
+  "name": "p023",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "die andere formel lautet ¤ , die prämissen ¤ ,"
+ },
+ {
+  "page": 23,
+  "name": "p023",
+  "row": 13,
+  "kind": "transcribed",
+  "given": "dann soll ¤"
+ },
+ {
+  "page": 23,
+  "name": "p023",
+  "row": 16,
+  "kind": "transcribed",
+  "given": "¤ und i sind auch"
+ },
+ {
+  "page": 23,
+  "name": "p023",
+  "row": 18,
+  "kind": "transcribed",
+  "given": "¤ nach unseren regeln (einsetzung,"
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "¤ ausdrückbaren identischen formeln abgeleitet werden."
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "¤ ."
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 20,
+  "kind": "transcribed",
+  "given": "wertung: ¤"
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 21,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 22,
+  "kind": "transcribed",
+  "given": "ausgezeichneter wert ¤ . ¤"
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 23,
+  "kind": "transcribed",
+  "given": "definition von ¤"
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 24,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 25,
+  "kind": "transcribed",
+  "given": "die aus i, ii, iii, iv ¤"
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 27,
+  "kind": "transcribed",
+  "given": "dagegen: ¤"
+ },
+ {
+  "page": 24,
+  "name": "p024",
+  "row": 28,
+  "kind": "transcribed",
+  "given": "ebenso ¤ . ¤ ."
+ },
+ {
+  "page": 26,
+  "name": "p026",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 26,
+  "name": "p026",
+  "row": 6,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 26,
+  "name": "p026",
+  "row": 7,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 26,
+  "name": "p026",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 26,
+  "name": "p026",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 26,
+  "name": "p026",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 28,
+  "name": "p028",
+  "row": 3,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 29,
+  "name": "p029",
+  "row": 2,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 29,
+  "name": "p029",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 29,
+  "name": "p029",
+  "row": 11,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 29,
+  "name": "p029",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 29,
+  "name": "p029",
+  "row": 16,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 30,
+  "name": "p030",
+  "row": 1,
+  "kind": "transcribed",
+  "given": "hier würden statt der werte 0 bis 1 die drei werte ¤"
+ },
+ {
+  "page": 30,
+  "name": "p030",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "¤ . diese formel ist ableitbar (mit hinzunahme"
+ },
+ {
+  "page": 30,
+  "name": "p030",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "sich ¤ daraus aber ergibt sich ¤ und hieraus durch"
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 6,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 18,
+  "kind": "transcribed",
+  "given": "problemstellung. komplexe als vorderglieder ¤ ."
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 19,
+  "kind": "transcribed",
+  "given": "logisch selbstverständliche sätze ¤ usw."
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 21,
+  "kind": "transcribed",
+  "given": "schluss ¤"
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 24,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 25,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 26,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 27,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 31,
+  "name": "p031",
+  "row": 29,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 32,
+  "name": "p032",
+  "row": 7,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 32,
+  "name": "p032",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 32,
+  "name": "p032",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 32,
+  "name": "p032",
+  "row": 11,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 32,
+  "name": "p032",
+  "row": 13,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 32,
+  "name": "p032",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 32,
+  "name": "p032",
+  "row": 24,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 32,
+  "name": "p032",
+  "row": 25,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 32,
+  "name": "p032",
+  "row": 27,
+  "kind": "transcribed",
+  "given": "¤ ."
+ },
+ {
+  "page": 35,
+  "name": "p035",
+  "row": 11,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 35,
+  "name": "p035",
+  "row": 12,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 35,
+  "name": "p035",
+  "row": 13,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 35,
+  "name": "p035",
+  "row": 14,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 35,
+  "name": "p035",
+  "row": 15,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 35,
+  "name": "p035",
+  "row": 16,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 35,
+  "name": "p035",
+  "row": 24,
+  "kind": "doubtful",
+  "given": "das hat die eigentliche"
+ },
+ {
+  "page": 36,
+  "name": "p036",
+  "row": 26,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 36,
+  "name": "p036",
+  "row": 32,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 38,
+  "name": "p038",
+  "row": 1,
+  "kind": "transcribed",
+  "given": "unendlich viele elemente ¤"
+ },
+ {
+  "page": 38,
+  "name": "p038",
+  "row": 2,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 38,
+  "name": "p038",
+  "row": 7,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 38,
+  "name": "p038",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "diese liefern aber kein vollständiges axiomsystem; denn schon ¤"
+ },
+ {
+  "page": 38,
+  "name": "p038",
+  "row": 22,
+  "kind": "doubtful",
+  "given": "und ¤"
+ },
+ {
+  "page": 39,
+  "name": "p039",
+  "row": 4,
+  "kind": "transcribed",
+  "given": "dieser ding gehören, so muss auch ¤ dazu gehören."
+ },
+ {
+  "page": 39,
+  "name": "p039",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "¤ erfüllt. aber ¤ ist nicht erfüllt."
+ },
+ {
+  "page": 39,
+  "name": "p039",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 39,
+  "name": "p039",
+  "row": 17,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 40,
+  "name": "p040",
+  "row": 19,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 40,
+  "name": "p040",
+  "row": 20,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 40,
+  "name": "p040",
+  "row": 24,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 41,
+  "name": "p041",
+  "row": 4,
+  "kind": "transcribed",
+  "given": "¤ nämlich man hat ¤"
+ },
+ {
+  "page": 41,
+  "name": "p041",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 41,
+  "name": "p041",
+  "row": 7,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 41,
+  "name": "p041",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 41,
+  "name": "p041",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "nämlich: wertung ¤ . der ausgezeichnete wert ist ¤ ."
+ },
+ {
+  "page": 41,
+  "name": "p041",
+  "row": 24,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 42,
+  "name": "p042",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 42,
+  "name": "p042",
+  "row": 12,
+  "kind": "doubtful",
+  "given": "¤ , so been werden ¤"
+ },
+ {
+  "page": 42,
+  "name": "p042",
+  "row": 13,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 42,
+  "name": "p042",
+  "row": 24,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 43,
+  "name": "p043",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 43,
+  "name": "p043",
+  "row": 16,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 43,
+  "name": "p043",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 43,
+  "name": "p043",
+  "row": 18,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 43,
+  "name": "p043",
+  "row": 19,
+  "kind": "transcribed",
+  "given": "es soll abgeleitet werden ¤"
+ },
+ {
+  "page": 43,
+  "name": "p043",
+  "row": 21,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 44,
+  "name": "p044",
+  "row": 3,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 44,
+  "name": "p044",
+  "row": 6,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 44,
+  "name": "p044",
+  "row": 12,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 44,
+  "name": "p044",
+  "row": 13,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 44,
+  "name": "p044",
+  "row": 15,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 44,
+  "name": "p044",
+  "row": 16,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 44,
+  "name": "p044",
+  "row": 25,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 44,
+  "name": "p044",
+  "row": 26,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 46,
+  "name": "p046",
+  "row": 7,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 46,
+  "name": "p046",
+  "row": 16,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 46,
+  "name": "p046",
+  "row": 24,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 47,
+  "name": "p047",
+  "row": 20,
+  "kind": "doubtful",
+  "given": "erfülle wenn ¤ falle von ¤"
+ },
+ {
+  "page": 47,
+  "name": "p047",
+  "row": 22,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 47,
+  "name": "p047",
+  "row": 23,
+  "kind": "doubtful",
+  "given": "¤ es zur ergebnt, aber nicht ¤ der gewet formel."
+ },
+ {
+  "page": 49,
+  "name": "p049",
+  "row": 11,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 49,
+  "name": "p049",
+  "row": 16,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 49,
+  "name": "p049",
+  "row": 24,
+  "kind": "doubtful",
+  "given": "¤ auf diese gibt auch bei vertauschung von ¤ mit ¤ keine zu lassen figur."
+ },
+ {
+  "page": 49,
+  "name": "p049",
+  "row": 31,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 50,
+  "name": "p050",
+  "row": 5,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 50,
+  "name": "p050",
+  "row": 6,
+  "kind": "doubtful",
+  "given": "schlussweise die f “ ¤"
+ },
+ {
+  "page": 50,
+  "name": "p050",
+  "row": 11,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 50,
+  "name": "p050",
+  "row": 14,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 50,
+  "name": "p050",
+  "row": 24,
+  "kind": "doubtful",
+  "given": "alice“."
+ },
+ {
+  "page": 50,
+  "name": "p050",
+  "row": 27,
+  "kind": "doubtful",
+  "given": "so ¤"
+ },
+ {
+  "page": 50,
+  "name": "p050",
+  "row": 28,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 51,
+  "name": "p051",
+  "row": 11,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 51,
+  "name": "p051",
+  "row": 12,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 51,
+  "name": "p051",
+  "row": 13,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 51,
+  "name": "p051",
+  "row": 14,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 51,
+  "name": "p051",
+  "row": 27,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 52,
+  "name": "p052",
+  "row": 2,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 52,
+  "name": "p052",
+  "row": 16,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 52,
+  "name": "p052",
+  "row": 18,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 52,
+  "name": "p052",
+  "row": 19,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 53,
+  "name": "p053",
+  "row": 1,
+  "kind": "transcribed",
+  "given": "aus ¤"
+ },
+ {
+  "page": 53,
+  "name": "p053",
+  "row": 3,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 53,
+  "name": "p053",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "¤ ."
+ },
+ {
+  "page": 53,
+  "name": "p053",
+  "row": 11,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 54,
+  "name": "p054",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "¤ durch ¤"
+ },
+ {
+  "page": 55,
+  "name": "p055",
+  "row": 4,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 55,
+  "name": "p055",
+  "row": 5,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 55,
+  "name": "p055",
+  "row": 7,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 55,
+  "name": "p055",
+  "row": 9,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 55,
+  "name": "p055",
+  "row": 10,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 55,
+  "name": "p055",
+  "row": 18,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 55,
+  "name": "p055",
+  "row": 22,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 55,
+  "name": "p055",
+  "row": 24,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 55,
+  "name": "p055",
+  "row": 25,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 56,
+  "name": "p056",
+  "row": 7,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 56,
+  "name": "p056",
+  "row": 13,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 57,
+  "name": "p057",
+  "row": 3,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 57,
+  "name": "p057",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "erweiterung des primformel: ¤"
+ },
+ {
+  "page": 57,
+  "name": "p057",
+  "row": 14,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 57,
+  "name": "p057",
+  "row": 16,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 58,
+  "name": "p058",
+  "row": 6,
+  "kind": "doubtful",
+  "given": "wenn für eg ein ¤ , so ist ¤ ."
+ },
+ {
+  "page": 58,
+  "name": "p058",
+  "row": 24,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 58,
+  "name": "p058",
+  "row": 25,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 58,
+  "name": "p058",
+  "row": 26,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 58,
+  "name": "p058",
+  "row": 27,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 59,
+  "name": "p059",
+  "row": 6,
+  "kind": "doubtful",
+  "given": "nlog¤"
+ },
+ {
+  "page": 59,
+  "name": "p059",
+  "row": 9,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 60,
+  "name": "p060",
+  "row": 3,
+  "kind": "transcribed",
+  "given": "¤ und ¤"
+ },
+ {
+  "page": 60,
+  "name": "p060",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "zusammensetzungen ¤ ."
+ },
+ {
+  "page": 60,
+  "name": "p060",
+  "row": 6,
+  "kind": "transcribed",
+  "given": "für das all-zeichen ausgangsformel: ¤"
+ },
+ {
+  "page": 60,
+  "name": "p060",
+  "row": 7,
+  "kind": "transcribed",
+  "given": "regel ¤"
+ },
+ {
+  "page": 60,
+  "name": "p060",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 60,
+  "name": "p060",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "sollten wir hieraus ¤"
+ },
+ {
+  "page": 60,
+  "name": "p060",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "wir würden ¤"
+ },
+ {
+  "page": 60,
+  "name": "p060",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 60,
+  "name": "p060",
+  "row": 18,
+  "kind": "transcribed",
+  "given": "0 = 1. ¤"
+ },
+ {
+  "page": 60,
+  "name": "p060",
+  "row": 19,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 61,
+  "name": "p061",
+  "row": 13,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 62,
+  "name": "p062",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 63,
+  "name": "p063",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "schema: ¤"
+ },
+ {
+  "page": 63,
+  "name": "p063",
+  "row": 7,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 63,
+  "name": "p063",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 63,
+  "name": "p063",
+  "row": 20,
+  "kind": "transcribed",
+  "given": "zusammensetzung durch ¤"
+ },
+ {
+  "page": 63,
+  "name": "p063",
+  "row": 21,
+  "kind": "transcribed",
+  "given": "wenn ¤ eine formel ist, die ¤ nicht enthält, so auch ¤ , ¤ ,"
+ },
+ {
+  "page": 65,
+  "name": "p065",
+  "row": 7,
+  "kind": "transcribed",
+  "given": "ersetzung von ¤ durch ¤ ."
+ },
+ {
+  "page": 65,
+  "name": "p065",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "ersetzung von ¤ durch ¤"
+ },
+ {
+  "page": 65,
+  "name": "p065",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "von ¤ durch ¤"
+ },
+ {
+  "page": 65,
+  "name": "p065",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "von ¤ durch ¤"
+ },
+ {
+  "page": 65,
+  "name": "p065",
+  "row": 13,
+  "kind": "transcribed",
+  "given": "von ¤ durch ¤"
+ },
+ {
+  "page": 65,
+  "name": "p065",
+  "row": 14,
+  "kind": "transcribed",
+  "given": "bzw durch ¤"
+ },
+ {
+  "page": 65,
+  "name": "p065",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 65,
+  "name": "p065",
+  "row": 16,
+  "kind": "transcribed",
+  "given": "ersetzung von ¤ durch ¤ ersetzung von ¤ durch ¤ bzw ¤"
+ },
+ {
+  "page": 66,
+  "name": "p066",
+  "row": 14,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 66,
+  "name": "p066",
+  "row": 17,
+  "kind": "doubtful",
+  "given": "r"
+ },
+ {
+  "page": 66,
+  "name": "p066",
+  "row": 23,
+  "kind": "doubtful",
+  "given": "nun vertun wir durch"
+ },
+ {
+  "page": 66,
+  "name": "p066",
+  "row": 24,
+  "kind": "doubtful",
+  "given": "ersten enge bzw. denn kommt ¤ in ¤"
+ },
+ {
+  "page": 67,
+  "name": "p067",
+  "row": 16,
+  "kind": "transcribed",
+  "given": "¤ zu ¤"
+ },
+ {
+  "page": 70,
+  "name": "p070",
+  "row": 2,
+  "kind": "doubtful",
+  "given": "die drei variablen m nur in den argumentstelle auftreten, nicht"
+ },
+ {
+  "page": 72,
+  "name": "p072",
+  "row": 22,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 76,
+  "name": "p076",
+  "row": 22,
+  "kind": "doubtful",
+  "given": "¤ überführbar"
+ },
+ {
+  "page": 78,
+  "name": "p078",
+  "row": 6,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 78,
+  "name": "p078",
+  "row": 7,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 81,
+  "name": "p081",
+  "row": 13,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 81,
+  "name": "p081",
+  "row": 15,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 81,
+  "name": "p081",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 81,
+  "name": "p081",
+  "row": 18,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 81,
+  "name": "p081",
+  "row": 21,
+  "kind": "transcribed",
+  "given": "würde? ¤ ersetzt durch ¤"
+ },
+ {
+  "page": 82,
+  "name": "p082",
+  "row": 1,
+  "kind": "doubtful",
+  "given": "."
+ },
+ {
+  "page": 83,
+  "name": "p083",
+  "row": 2,
+  "kind": "transcribed",
+  "given": "kürzer ¤ usw"
+ },
+ {
+  "page": 83,
+  "name": "p083",
+  "row": 20,
+  "kind": "transcribed",
+  "given": "so auch ¤"
+ },
+ {
+  "page": 84,
+  "name": "p084",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "die nicht ¤ - zählig identisch, also gewiss nicht ableitbar sind."
+ },
+ {
+  "page": 84,
+  "name": "p084",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "denn die ¤ - zählige umformung entsteht aus der ¤ - zähligen, in dem für jede"
+ },
+ {
+  "page": 84,
+  "name": "p084",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "anstelle von ¤ da index 1 steht."
+ },
+ {
+  "page": 84,
+  "name": "p084",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "diese ist die zweizählige umformung setzen wir hier für ¤ ,"
+ },
+ {
+  "page": 86,
+  "name": "p086",
+  "row": 5,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 86,
+  "name": "p086",
+  "row": 7,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 86,
+  "name": "p086",
+  "row": 12,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 87,
+  "name": "p087",
+  "row": 4,
+  "kind": "doubtful",
+  "given": "¤ wahr. ohne beschränkung der allgemeinheit sei ¤"
+ },
+ {
+  "page": 87,
+  "name": "p087",
+  "row": 14,
+  "kind": "doubtful",
+  "given": "wir finden also ¤ , ¤ falsch."
+ },
+ {
+  "page": 87,
+  "name": "p087",
+  "row": 23,
+  "kind": "transcribed",
+  "given": "erfüllbar. ebenso ¤"
+ },
+ {
+  "page": 87,
+  "name": "p087",
+  "row": 24,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 88,
+  "name": "p088",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "was ist wert für ¤ bei variable a? wertverlauf."
+ },
+ {
+  "page": 88,
+  "name": "p088",
+  "row": 11,
+  "kind": "transcribed",
+  "given": "¤ durchläuft die dinge des individuenbereichs. für jeden hat ¤ entweder den wert"
+ },
+ {
+  "page": 88,
+  "name": "p088",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "„wahr“ oder „falsch“. „logische funktion“. ¤"
+ },
+ {
+  "page": 88,
+  "name": "p088",
+  "row": 13,
+  "kind": "transcribed",
+  "given": "zusammensetzung von logische funktionen ¤"
+ },
+ {
+  "page": 88,
+  "name": "p088",
+  "row": 14,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 89,
+  "name": "p089",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "¤ hat den wert wahr dann und nur dann, wenn"
+ },
+ {
+  "page": 89,
+  "name": "p089",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "zb ¤ im bereich der positiven ganzen zahlen 1, 2, 3, …"
+ },
+ {
+  "page": 89,
+  "name": "p089",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "dieser logischen funktion entspricht die menge der paare ¤ , bei welchen"
+ },
+ {
+  "page": 89,
+  "name": "p089",
+  "row": 11,
+  "kind": "transcribed",
+  "given": "¤ hat den wert wahr dann und nur dann, wenn in der"
+ },
+ {
+  "page": 90,
+  "name": "p090",
+  "row": 7,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 90,
+  "name": "p090",
+  "row": 20,
+  "kind": "transcribed",
+  "given": "also allgemeingültigkeit von statt pu variable ¤"
+ },
+ {
+  "page": 92,
+  "name": "p092",
+  "row": 3,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 92,
+  "name": "p092",
+  "row": 13,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 92,
+  "name": "p092",
+  "row": 18,
+  "kind": "doubtful",
+  "given": "dann ableitbarkeit von ¤ ."
+ },
+ {
+  "page": 96,
+  "name": "p096",
+  "row": 10,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 97,
+  "name": "p097",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "¤ ist überführt wie in ¤"
+ },
+ {
+  "page": 97,
+  "name": "p097",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "schliesslich ¤"
+ },
+ {
+  "page": 97,
+  "name": "p097",
+  "row": 11,
+  "kind": "transcribed",
+  "given": "erleds? allzeichen. entsprechend „erledigung“ der seinszeichen. bestandteil ¤"
+ },
+ {
+  "page": 97,
+  "name": "p097",
+  "row": 20,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 98,
+  "name": "p098",
+  "row": 4,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 101,
+  "name": "p101",
+  "row": 2,
+  "kind": "transcribed",
+  "given": "bemerkung: wenn eine formel ¤"
+ },
+ {
+  "page": 101,
+  "name": "p101",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "in der ausgezeichneten konjunktive normalform von ¤ nur die komponente?"
+ },
+ {
+  "page": 101,
+  "name": "p101",
+  "row": 11,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 101,
+  "name": "p101",
+  "row": 14,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 103,
+  "name": "p103",
+  "row": 4,
+  "kind": "doubtful",
+  "given": "entweder ¤ oder ¤ allgemeingültig ist."
+ },
+ {
+  "page": 103,
+  "name": "p103",
+  "row": 9,
+  "kind": "doubtful",
+  "given": "element beziehung ¤ ."
+ },
+ {
+  "page": 104,
+  "name": "p104",
+  "row": 4,
+  "kind": "doubtful",
+  "given": "und die formel benutzen: ¤"
+ },
+ {
+  "page": 104,
+  "name": "p104",
+  "row": 5,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 104,
+  "name": "p104",
+  "row": 15,
+  "kind": "doubtful",
+  "given": "eine menge heisst „endliche zahl“, wenn sie zu diesem durchschnitt gehört. ¤ ."
+ },
+ {
+  "page": 104,
+  "name": "p104",
+  "row": 18,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 105,
+  "name": "p105",
+  "row": 12,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 105,
+  "name": "p105",
+  "row": 18,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 106,
+  "name": "p106",
+  "row": 9,
+  "kind": "doubtful",
+  "given": "¤ eine zahl ist, so gibt es eine funktion, die im bereich der zahlen bis ¤ definiert ist,"
+ },
+ {
+  "page": 107,
+  "name": "p107",
+  "row": 13,
+  "kind": "doubtful",
+  "given": "¤ bis ¤ vor . ¤"
+ },
+ {
+  "page": 108,
+  "name": "p108",
+  "row": 24,
+  "kind": "doubtful",
+  "given": "existenzaxiome: 1) ¤ : „¤“."
+ },
+ {
+  "page": 109,
+  "name": "p109",
+  "row": 4,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 109,
+  "name": "p109",
+  "row": 20,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 110,
+  "name": "p110",
+  "row": 16,
+  "kind": "doubtful",
+  "given": "sowie die menge derjenigen „ , wo ¤ element von ¤ ist."
+ },
+ {
+  "page": 111,
+  "name": "p111",
+  "row": 10,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 114,
+  "name": "p114",
+  "row": 4,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 116,
+  "name": "p116",
+  "row": 2,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 116,
+  "name": "p116",
+  "row": 3,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 117,
+  "name": "p117",
+  "row": 4,
+  "kind": "transcribed",
+  "given": "bereich beziehung ¤ ,. eigenname 0."
+ },
+ {
+  "page": 117,
+  "name": "p117",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "axiome: die beziehung ¤ ist umkehrbar eindeutig. ¤"
+ },
+ {
+  "page": 117,
+  "name": "p117",
+  "row": 7,
+  "kind": "transcribed",
+  "given": "(oder ohne eigennamen: ¤ .)"
+ },
+ {
+  "page": 117,
+  "name": "p117",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 117,
+  "name": "p117",
+  "row": 16,
+  "kind": "transcribed",
+  "given": "wir bekommen ¤"
+ },
+ {
+  "page": 117,
+  "name": "p117",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "nun kann man ableiten ¤"
+ },
+ {
+  "page": 117,
+  "name": "p117",
+  "row": 18,
+  "kind": "transcribed",
+  "given": "ferner ¤"
+ },
+ {
+  "page": 117,
+  "name": "p117",
+  "row": 19,
+  "kind": "transcribed",
+  "given": "bzw. ¤ ."
+ },
+ {
+  "page": 118,
+  "name": "p118",
+  "row": 2,
+  "kind": "transcribed",
+  "given": "die allgemeingültigkeit der formel ¤"
+ },
+ {
+  "page": 118,
+  "name": "p118",
+  "row": 3,
+  "kind": "transcribed",
+  "given": "wird dargestellt durch die formel ¤"
+ },
+ {
+  "page": 118,
+  "name": "p118",
+  "row": 8,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 118,
+  "name": "p118",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "für ¤ setzen wir nun ein ¤ , dann steht links"
+ },
+ {
+  "page": 118,
+  "name": "p118",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "¤ die formel ist aber ableitbar, so dass das vorderglied"
+ },
+ {
+  "page": 118,
+  "name": "p118",
+  "row": 16,
+  "kind": "transcribed",
+  "given": "statt zu sagen ¤ ist deduktionsgleich mit"
+ },
+ {
+  "page": 118,
+  "name": "p118",
+  "row": 18,
+  "kind": "transcribed",
+  "given": "äquivalenz ¤"
+ },
+ {
+  "page": 118,
+  "name": "p118",
+  "row": 20,
+  "kind": "transcribed",
+  "given": "¤ ."
+ },
+ {
+  "page": 119,
+  "name": "p119",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "einsetzung: ¤ aber wir haben auch die deduktionsgleichheit von"
+ },
+ {
+  "page": 119,
+  "name": "p119",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 119,
+  "name": "p119",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 119,
+  "name": "p119",
+  "row": 11,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 119,
+  "name": "p119",
+  "row": 13,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 119,
+  "name": "p119",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "somit ergibt sich durch den kettenschluss ¤"
+ },
+ {
+  "page": 119,
+  "name": "p119",
+  "row": 16,
+  "kind": "transcribed",
+  "given": "allgemeineres: ¤ sei eine formel in der ¤ die"
+ },
+ {
+  "page": 119,
+  "name": "p119",
+  "row": 19,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 119,
+  "name": "p119",
+  "row": 20,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 120,
+  "name": "p120",
+  "row": 3,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 120,
+  "name": "p120",
+  "row": 11,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 120,
+  "name": "p120",
+  "row": 12,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 121,
+  "name": "p121",
+  "row": 7,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 121,
+  "name": "p121",
+  "row": 11,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 121,
+  "name": "p121",
+  "row": 14,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 121,
+  "name": "p121",
+  "row": 16,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 121,
+  "name": "p121",
+  "row": 20,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 121,
+  "name": "p121",
+  "row": 21,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 122,
+  "name": "p122",
+  "row": 9,
+  "kind": "transcribed",
+  "given": "¤ ,"
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 5,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 10,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 11,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 15,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 16,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 17,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 123,
+  "name": "p123",
+  "row": 18,
+  "kind": "transcribed",
+  "given": "¤"
+ },
+ {
+  "page": 125,
+  "name": "p125",
+  "row": 5,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 125,
+  "name": "p125",
+  "row": 9,
+  "kind": "doubtful",
+  "given": "¤"
+ },
+ {
+  "page": 125,
+  "name": "p125",
+  "row": 13,
+  "kind": "doubtful",
+  "given": "¤"
+ }
+]

@@ -1,0 +1,5 @@
+r08	formula	1	$(x)(\mathfrak{A}(x) \& \mathfrak{B})$	92	
+r08	formula	6	$(x) \mathfrak{A}(x) \& \mathfrak{B}$	92	
+r10	formula	2	$(x)(A(x) \vee \overline{B(x)} \vee \dots \vee)$	82	A, B Latin (alt. German A)
+r11	formula	8	$(Ex)(A(x) \& \dots)$	55	flat stroke over A may be a bar; last bracket at the edge
+r20	formula	1	$(x)(y) \dots (u)(Ev) \mathfrak{A}(x,y,\dots,u,v)$	92	

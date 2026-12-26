@@ -1,0 +1,10 @@
+r05	formula	2	$\frac{\mathfrak{A} \to \mathfrak{B}}{\mathfrak{B}}$	88	the premise A above belongs to frame r04; brace at left not typed
+r07	formula	1	$(x) A(x) \to A(a)$	95	
+r07	insert	after 1	$A(a) \to (Ex) A(x)$	95	
+r09	formula	1	$\mathfrak{A} \to (x) \mathfrak{B}(x)$	93	
+r09	insert	after 1	$(Ex) \mathfrak{B}(x) \to \mathfrak{A}$	93	
+r20	formula	3	$\to, \&, \lor, \overline{\ \ }, \sim$	85	list of signs; the bar stands alone
+r21	formula	2	$\mathfrak{A}(a)$	92	
+r21	formula	7	$x$	85	
+r21	formula	12	$(x) \mathfrak{A}(x)$	95	
+r21	formula	14	$(Ex) \mathfrak{A}(x)$	95	

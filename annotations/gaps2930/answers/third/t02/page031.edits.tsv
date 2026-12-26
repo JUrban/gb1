@@ -1,0 +1,11 @@
+r06	formula	1	$b \to c$	98	underlined as second premise
+r15	formula	1	$a_1 \to a_2, a_2 \to a_3, \dots, a_{n-1} \to a_n, a_n \to a_1$	95	
+r18	formula	5	$(a\,b\,c) \to d$	96	
+r19	formula	4	$a\,b \to a$	85	a blot or struck sign stands after the last a, left out
+r19	insert	after 4	$a\,b\,c \to b$	94	second formula after a comma, before usw.
+r21	formula	2	$a\,b \to c$	97	
+r24	formula	1	$a\,b \to r$	92	last letter r (could be x)
+r25	formula	1	$b\,c\,d \to s$	70	first letter written over another (a?) ; a struck sign after d, left out
+r26	formula	1	$r\,e\,f \to t$	92	
+r27	formula	1	$r\,s\,t\,u \to v$	93	
+r29	formula	1	$a\,b\,c\,d\,r\,e\,f\,u \to v$	92	

@@ -1,0 +1,12 @@
+r03	formula	1	$(A \to B) \& (B \to C) \& (C \to A)$	97	
+r05	formula	1	$(B \to A) \& (C \to B) \& (A \to C)$	97	
+r06	formula	1	$A \to B$	98	
+r06	formula	6	$\overline{B} \to \overline{A}$	97	
+r08	formula	3	$\overline{A} \to \overline{A} \lor \overline{B}$	95	
+r11	formula	2	$(\overline{A} \lor B) \& (\overline{B} \lor C) \& (\overline{C} \lor A)$	93	some opening brackets faint
+r12	formula	1	$\overline{A} \lor B$	97	
+r12	formula	6	$\overline{A} \lor B \lor (C \& \overline{C})$	80	after the first B a small struck stroke (cancelled bracket?), left out
+r13	formula	3	$\overline{A} \lor B \lor C \& \overline{A} \lor B \lor \overline{C}$	94	no brackets on paper
+r17	formula	2	$(A \lor B) \& (A \lor \overline{B}) \& (\overline{A} \lor \overline{B})$	96	long brace drawn under it
+r18	formula	1	$A \& (\overline{A} \lor \overline{B})$	96	
+r19	formula	1	$(A \& \overline{A}) \lor (A \& \overline{B}), A \& \overline{B}$	95	

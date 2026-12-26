@@ -1,0 +1,9 @@
+r02	formula	5	$(x)(A(x) \vee \overline{A(x)})$	92	
+r03	formula	6	$(X)(x)(X(x) \vee \overline{X(x)})$	82	X written over A
+r08	formula	1	$(y) A(y) \to (EX)(y) X(y)$	92	
+r09	formula	2	$A(c)$	80	argument could be another small letter
+r09	formula	7	$A(c) \vee \overline{A(c)}$	80	
+r10	formula	1	$(y)(A(y) \vee \overline{A(y)})$	90	
+r16	formula	4	$\mathfrak{A}(A,B,a)$	90	
+r18	formula	2	$(X)(Y)(x) \mathfrak{A}(X,Y,x) \sim (X)(Y)(Z)(x)(y) \mathfrak{B}(X,Y,Z,x,y)$	72	(x)(y) inserted above with a brace
+r20	formula	1	$(X)X \sim (X)(Y)(X \& Y)$	92	

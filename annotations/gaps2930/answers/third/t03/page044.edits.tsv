@@ -1,0 +1,8 @@
+r03	formula	1	$u v w r f k s \to s$	95	the long line under it belongs to frame r04
+r06	formula	1	$\underline{k u v w \to r}$	92	long line under it
+r12	delete	1		90	repeated frame: the arrow and k belong to r13
+r13	formula	1	$\underline{g i \to k}$	92	long line under it
+r15	delete	1		90	repeated frame: h and arrow belong to r16
+r16	formula	1	$\underline{g h \to f}$	92	long line under it
+r25	formula	1	$\underline{B \to C}$	90	long line under it (the rule stroke)
+r26	formula	1	$\overline{B} \to \overline{A}$	90	the frame holds the conclusion at the right, under the stroke below r24

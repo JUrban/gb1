@@ -1,0 +1,17 @@
+r07	formula	3	$\mathfrak{A} \to (\mathfrak{A} \to \mathfrak{B})$	93	
+r07	formula	5	$\mathfrak{A} \to \mathfrak{B}$	95	
+r08	formula	3	$\mathfrak{A} \to (\mathfrak{B} \& \mathfrak{C})$	93	
+r08	formula	5	$(\mathfrak{A} \to \mathfrak{B}) \& (\mathfrak{A} \to \mathfrak{C})$	93	
+r09	formula	2	$\mathfrak{A} \to (\mathfrak{B} \lor \mathfrak{C})$	90	a small stroke above B taken as part of the letter
+r09	formula	4	$(\mathfrak{A} \to \mathfrak{B}) \lor (\mathfrak{A} \to \mathfrak{C})$	93	
+r10	formula	2	$\mathfrak{A} \lor \mathfrak{B} \to \mathfrak{C}$	93	
+r10	formula	4	$(\mathfrak{A} \to \mathfrak{C}) \& (\mathfrak{B} \to \mathfrak{C})$	90	closing square bracket of the group r08-r10 not typed
+r13	formula	2	$\mathfrak{A} \sim \mathfrak{B}$	95	
+r13	formula	4	$(\mathfrak{A} \to \mathfrak{B}) \& (\mathfrak{B} \to \mathfrak{A})$	95	
+r14	formula	3	$(\overline{\mathfrak{A}} \lor \mathfrak{B}) \& (\overline{\mathfrak{B}} \lor \mathfrak{A})$	92	
+r15	formula	1	$(\mathfrak{A} \& \mathfrak{B}) \lor (\overline{\mathfrak{A}} \& \overline{\mathfrak{B}})$	93	
+r16	formula	3	$\mathfrak{A} \sim \mathfrak{B}$	93	
+r16	formula	5	$\mathfrak{B} \sim \mathfrak{A}$	90	struck line runs just below, not through the formula
+r16	formula	8	$\mathfrak{A} \sim \overline{\mathfrak{B}}$	90	
+r16	formula	10	$\overline{\mathfrak{A} \sim \mathfrak{B}}$	90	one long bar
+r16	formula	12	$\overline{\mathfrak{A}} \sim \mathfrak{B}$	90	

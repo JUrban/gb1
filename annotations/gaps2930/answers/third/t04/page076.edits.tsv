@@ -1,0 +1,2 @@
+r22	formula	1	$(x)(\mathfrak{A} \lor \mathfrak{B}(x))$	95	
+r22	insert	after 2	$\mathfrak{A} \lor (x) \mathfrak{B}(x)$	90	a crossed-out sign stands before it

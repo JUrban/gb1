@@ -1,0 +1,4 @@
+r03	formula	1	$a \neq b \& \dots \& Zw b,a,d) \& \overline{Zw(b,a,c)} \to Zw(c,a,d)$	80	no opening bracket seen after the first Zw
+r09	formula	4	$A, A(b), \dots$	85	A taken as the Latin script letter
+r14	formula	1	$a = b \to (A(a) \to A(b))$	95	
+r16	formula	1	$A(r) : r = c$	85	r could be read as x

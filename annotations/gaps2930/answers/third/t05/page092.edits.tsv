@@ -1,0 +1,3 @@
+r03	formula	1	$(x)(y)(z) \mathfrak{A}(x,y,z) \quad \mathfrak{A}(1,2,3)$	92	two formulas under one mark
+r13	formula	1	$\overline{(Ex)} \Phi(x) \quad (Ex) \Phi(x) \quad (x) \Phi(x), \overline{(x)} \Phi(x)$	72	strokes on top and foot of Phi taken as serifs; could be a bar over Phi in the first three
+r18	formula	4	$\mathfrak{A}_1 \& \dots \& \mathfrak{A}_k \to \mathfrak{S}$	50	a stroke over each A: may be \overline{\mathfrak{A}}_1, \overline{\mathfrak{A}}_k or a tilde

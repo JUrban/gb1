@@ -1,0 +1,5 @@
+r10	formula	1	$(A \to B) \to ((A \to C) \to (A \to B \& C))$	93	last closing bracket shaped like ]
+r12	formula	1	$A = w, B = a, C = b$	85	three lines with one brace at the right; third line lies in frame r13; b could be e
+r12	formula	6	$(w \to a) \to ((w \to b) \to (w \to a \& b))$	90	
+r13	formula	1	$a \to (b \to a \& b)$	85	a crossed sign before the second a, taken as struck
+r24	formula	1	$-(p \& -q)$	93	blot before the minus, not typed

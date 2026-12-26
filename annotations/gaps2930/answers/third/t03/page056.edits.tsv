@@ -1,0 +1,2 @@
+r07	formula	1	$Zw(a, b, c) \& Zw(b, a, d) \to c \neq d$	97	
+r13	formula	1	$c = d \& Zw(c, b, a) \to Zw(d, b, a)$	97	the rule stroke under it is frame r14

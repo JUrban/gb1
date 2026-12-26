@@ -1,0 +1,9 @@
+r15	formula	1	$a b c \to u$	96	
+r15	insert	after 1	$g h \to f$	96	second column
+r16	formula	1	$c d \to v$	96	
+r16	insert	after 1	$g i \to k$	96	second column
+r17	formula	1	$d f \to w$	96	
+r17	insert	after 1	$g u v r \to s$	94	second column
+r18	formula	1	$k u v w \to r$	96	
+r19	formula	5	$a b c d g h i \to s$	93	a struck letter between g and h, not typed
+r21	formula	1	$u v w r f k s \to s$	95	

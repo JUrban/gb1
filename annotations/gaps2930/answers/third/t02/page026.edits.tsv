@@ -1,0 +1,8 @@
+r05	formula	1	$B \to (A \to B)$	97	
+r05	insert	after 1	$\mathfrak{A} \to \mathfrak{B}$	90	right column, first line of an inference figure; German letters; A retouched
+r06	formula	1	$\mathfrak{B} \to \mathfrak{C}$	85	right column, second premise, underlined by the inference line; C is the letter with the crossed top
+r07	formula	1	$(A \to B) \to (\overline{B} \to \overline{A})$	97	
+r07	insert	after 1	$\mathfrak{A} \to \mathfrak{C}$	90	right column, conclusion below the inference line
+r09	formula	1	$B \to (\overline{B} \to \overline{A})$	97	
+r10	formula	1	$A \to (\overline{A} \to \overline{\overline{A}})$	97	
+r12	formula	1	$(\overline{A} \to \overline{\overline{A}}) \to \overline{\overline{A}}$	85	double bar of the last A lies in frame r11, heavy strokes

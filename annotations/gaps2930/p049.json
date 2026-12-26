@@ -85,9 +85,9 @@
   "11": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\overline{\\overline{M} \\to \\overline{P}}$?] [$\\overline{M} \\to \\overline{P}$?]",
+   "text": "[$\\overline{\\overline{M} \\to \\overline{P}}$?] $\\overline{M} \\to \\overline{P}$",
    "formulas": 2,
-   "doubtful_formulas": 2,
+   "doubtful_formulas": 1,
    "marks_left": 0,
    "formulas_only": true
   },
@@ -202,7 +202,8 @@
    "formulas": 0,
    "doubtful_formulas": 0,
    "marks_left": 0,
-   "formulas_only": false
+   "formulas_only": false,
+   "english": "III."
   },
   "23": {
    "kind": "F",
@@ -320,7 +321,7 @@
   "doubt only, not applied": 7
  },
  "second": [
-  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 24 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 21; the other 3 are printed as doubtful in the running text, and the second reading is given here.  2 formulas only the second reader has are listed below the table.",
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 24 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 21; the other 3 were doubtful after this second reading (for what is printed now see the third reading below), and the second reading is given here.  2 formulas only the second reader has are listed below the table.",
   "",
   "| row | first reading (printed) | second reading |",
   "|---|---|---|",
@@ -329,6 +330,22 @@
   "| l31 | $\\overline{+(S \\& P)}$ | $M \\to S$ |",
   "",
   "Only in the second reading: l19 $\\overline{M}$; l24 $\\overline{M} \\to \\overline{S}$.",
+  ""
+ ],
+ "third": [
+  "**A third reading of the doubtful formulas** (claude-sonnet-5-6; `scripts/gaps2930.py third-score`).  A third reader, who saw neither of the two readings, typed the formulas of the rows that held a doubtful formula.  Where the third reading is the first reading symbol for symbol (1 of 7 on this page) the formula is now printed without a mark: two readers of two models typed it alike.  Where it is the second reading (1), another formula (5) or none (0), the mark stays.",
+  "",
+  "| row | first reading (printed) | second reading | third reading | now |",
+  "|---|---|---|---|---|",
+  "| l11 | $\\overline{\\overline{M} \\to \\overline{P}}$ | $\\overline{\\overline{M} \\to \\overline{P}}$ | $\\overline{M} \\to \\overline{P}$ | marked as doubtful |",
+  "| l11 | $\\overline{M} \\to \\overline{P}$ | $\\overline{M} \\to \\overline{P}$ | $\\overline{M} \\to \\overline{P}$ | printed plain |",
+  "| l16 | $\\overline{S \\to \\overline{P}}$ | $a e e$ | $\\underline{+ (S \\& \\overline{M})}$ | marked as doubtful |",
+  "| l24 | $\\overline{M} \\to \\overline{S}$ | $M \\to P$ | $M \\to P$ | marked as doubtful |",
+  "| l31 | $M \\to S$ | $M \\to S$ | $\\underline{M \\to S}$ | marked as doubtful |",
+  "| l31 | $M \\to S$ | $\\overline{+(S \\& P)}$ | $+ (S \\& P)$ | marked as doubtful |",
+  "| l31 | $\\overline{+(S \\& P)}$ | $M \\to S$ | $\\underline{M \\to S}$ | marked as doubtful |",
+  "",
+  "English of l22 in block F: claude-sonnet-5-6, with the edition's translation guide and its structural check (formulas, marks and doubt marks survive); these rows are new or changed in this pass and the edition's own translator has not seen them.",
   ""
  ]
 }

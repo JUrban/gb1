@@ -1,0 +1,7 @@
+r01	formula	4	$a_0, a_1 a_2, a_3 \dots$	85	no comma visible between a_1 and a_2; long row of dashes and dots
+r02	formula	1	$a_0 \to a_k$	97	
+r02	insert	after 1	$a_{k+1} \to a_k$	96	second formula after the colon
+r07	formula	1	$a_{k+n} \to a_k$	94	1) in front taken as item number
+r15	formula	9	$a_0 \to a_1$	97	
+r22	formula	2	$a_0 \dots a_{k-1} \to a_k$	85	index k-1 is crowded and blotted; small marks above a_0 taken as strays from the line above
+r22	insert	after 2	$k = 1, 2, \dots$	95	at the right, after the usw. sign

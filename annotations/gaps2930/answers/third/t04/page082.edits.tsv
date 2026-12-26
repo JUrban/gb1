@@ -1,0 +1,2 @@
+r01	insert	after 0	$(x) A(x) \to A(a)$	93	
+r01	insert	after 0	$A \to A$	90	after some shorthand words in the same line

@@ -74,7 +74,8 @@
    "doubtful_formulas": 0,
    "marks_left": 0,
    "words_changed": true,
-   "at_marks": null
+   "at_marks": null,
+   "english": "$(x) A(x) \\to A(a)$ (1a), (1b) together [give?]"
   },
   "15": {
    "kind": "F",
@@ -93,7 +94,8 @@
    "doubtful_formulas": 0,
    "marks_left": 0,
    "words_changed": true,
-   "at_marks": null
+   "at_marks": null,
+   "english": "(2a) $(Ex) \\overline{A(x)} \\to \\overline{(x)} A(x)$ (2a), (2b) together give"
   },
   "17": {
    "kind": "U",
@@ -197,6 +199,10 @@
  },
  "second": [
   "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 21 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 21.",
+  ""
+ ],
+ "third": [
+  "English of l14, l16 in block F: claude-sonnet-5-6, with the edition's translation guide and its structural check (formulas, marks and doubt marks survive); these rows are new or changed in this pass and the edition's own translator has not seen them.",
   ""
  ]
 }

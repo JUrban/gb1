@@ -1,0 +1,7 @@
+r13	formula	1	$(x)(y)({\it Inc}(x,y) \to {\it Pu}(x) \& {\it Gr}(y))$	93	
+r15	formula	1	$({\it Pu}(x) \& {\it Pu}(y) \to (Ez)({\it Inc}(x,z) \& {\it Inc}(y,z)))$	85	the leading (x)(y) lies in frame r14; second predicate is Pu in the ink, not Gr
+r17	formula	1	$\& {\it Inc}(x,u) \& {\it Inc}(y,u) \to z = u)$	95	
+r18	formula	1	$Zw(x,y,z)$	95	
+r18	insert	after 1	$Kg(x,y; u,v)$	90	small raised stroke at the K not typed
+r21	formula	2	$(x) A(x), (x)(Ey) A(x,y)$	80	first A written over another letter
+r21	formula	5	$A$	90	
