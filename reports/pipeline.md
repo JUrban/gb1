@@ -75,7 +75,7 @@ an instrument beside it).  Where two readings have different words at one outlin
 alone, cut out of its row at the place a forced alignment gives, and labelled outlines of both words from other
 pages; no sentence and nothing typed about the row.  It is the one judge form here that passed controls a reader
 without the image could not pass: at planted places with a known answer it was right at 55 of 58 (1929/30) and 63 of
-66 (1927 development blocks), for either kind of word, and at 68 of 68 where it gave a certainty of 90 or over.  It
+66 (1927 development blocks), for either kind of word, and at 76 of 76 where it gave a certainty of 90 or over.  It
 costs about 3,000 tokens a place.  Uses so far: the differences between the chain and the two transcriptions (it
 sides with the chain at 40 of 46 on 1929/30 and at 76 of 89 on 1927; 21 places of the finished transcription went
 to `notes/transcription_doubts.md`), and, when the other worker's independent reading of the 1934 manuscript is
