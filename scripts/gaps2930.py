@@ -225,7 +225,7 @@ def cmd_score(a):
     S = C.S
     M = macros_of(open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read())
     controls = json.load(open(f"{a.out}/controls.json", encoding="utf-8"))
-    W = collections.defaultdict(collections.Counter); F = collections.Counter(); seen = 0
+    W = collections.defaultdict(collections.Counter); F = collections.Counter(); E = collections.Counter(); seen = 0
     cls = lambda n: "1-3" if n <= 3 else "4-10" if n <= 10 else "11+"
     for c in controls:
         p = f"{a.applied}/{c['name']}.json"
@@ -266,11 +266,12 @@ def cmd_score(a):
                 R += [("w", w, w) for w in S.words(t["t"])]
         H = []
         for t in toks:
+            several = len(re.findall(r"\$[^$]+\$", t["text"])) > 1          # the second reading is the token's, not each formula's
             for part in re.findall(r"\$[^$]*\$|[^$]+", t["text"]):
                 if part.startswith("$") and len(part) > 1:
                     f = fnorm(part)
                     if f:
-                        H.append(("m", tuple(f), part, True, t.get("second"), t.get("third")))
+                        H.append(("m", tuple(f), part, True, t.get("second"), t.get("third"), several))
                 else:
                     for piece in re.split(r"(¤)", part):
                         if piece == "¤":
@@ -278,7 +279,20 @@ def cmd_score(a):
                         else:
                             H += [("w", w, w, True, None, None) for w in S.words(piece)]
         nkey = sum(r[0] == "m" for r in R); F["formulas of the transcription on the control rows"] += nkey
-        for i, j in C.align_mixed(R, [h[:4] for h in H]):
+        pairs = C.align_mixed(R, [h[:4] for h in H])
+        # The other side of the same count (the adviser's note 54-gaps): every formula the readers produced on a control
+        # row, by its own length, against the formula of the transcription at its place, if there is one.  The table below
+        # counts at the places of the transcription and cannot see a formula that both readers typed and the key lacks.
+        for i, j in pairs:
+            if j is None or H[j][0] != "m" or H[j][1] == ("¤",):
+                continue
+            h = H[j]; sec = h[4]
+            st = ("in a token with several formulas" if h[6] else "no second reading" if sec is None else "two readings the same" if sec["same"] else
+                  "second reader has another" if sec["text"] else "second reader has none")
+            how = ("no formula of the transcription at its place" if i is None or R[i][0] != "m" else
+                   "exact" if R[i][1] == h[1] else "differs")
+            E[(cls(len(h[1])), st, how)] += 1
+        for i, j in pairs:
             if i is None or R[i][0] != "m":
                 continue
             k = cls(len(R[i][1]))
@@ -300,6 +314,16 @@ def cmd_score(a):
             e, o = F[(k, st, "exact")], F[(k, st, "off")]
             if e + o:
                 print(f"   {k:5s} symbols | {st:26s} | {e + o:4d} | symbol for symbol as the transcription {e:4d} | not {o:4d}")
+    print("  formulas the readers produced on these rows, by their own length:", sum(E.values()))
+    HOW = ("exact", "differs", "no formula of the transcription at its place")
+    for k in ("1-3", "4-10", "11+"):
+        for st in ("two readings the same", "second reader has another", "second reader has none", "no second reading", "in a token with several formulas"):
+            n = [E[(k, st, h)] for h in HOW]
+            if sum(n):
+                print(f"   {k:5s} symbols | {st:32s} | {sum(n):4d} | as the transcription {n[0]:4d} | differs {n[1]:4d} | the transcription has no formula there {n[2]:4d}")
+    n = [sum(E[(k, "two readings the same", h)] for k in ("4-10", "11+")) for h in HOW]
+    print(f"  agreed formulas of four or more symbols that the readers produced: {sum(n)}; as the transcription {n[0]}"
+          + (f" ({100 * n[0] / sum(n):.1f} %, counting every other one as wrong until it is looked at)" if sum(n) else " (none: no evidence)"))
 
 
 def formula_doubt(t):

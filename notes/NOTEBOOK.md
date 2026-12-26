@@ -11070,3 +11070,23 @@ size shows in its controls (agreed formulas right under 80 % in that packet alon
 more control formulas) is reported apart.
 *Then:* `letters.py pairs` and the blind third look where a page has a pair; the rows go into
 the edition's pages (`annotations/gaps2930`, blocks D, E and G) with a provenance file.
+
+### 26 Dec 2026, 02:16: the adviser's note 54-gaps accepted: a second table over what the readers produced
+
+The adviser showed with a synthetic one-row control (`advice/adviser/54-gaps`, read in full, then
+run) that my control table counts only at the places of the transcription: a formula both readers
+typed where the key has none never reaches it, so the table cannot give the share of agreed
+readings that are right.  Correct.  `gaps2930.py score` now prints a second table over every
+formula the readers produced on a control row, by its own length and by the second reading,
+against the formula of the transcription at its place: the same, different, or no formula of the
+transcription there; a token that holds several formulas is kept apart, since its second reading
+is the token's.  Their check now tells the two cases apart (1 of 1 and 1 of 2).
+*On the pilot:* 25 formulas produced on the control rows; agreed, of four or more symbols: 18,
+as the transcription 17 (the other is page 83 row 6, where the photograph has the readers'
+index); of one to three symbols 7: 4 as the transcription, 1 different, 2 with no formula of the
+transcription at their place (the second half of the comma case, and dots after the list of
+page 83).
+*The rule of the full run is counted on this second table, conservatively:* agreed formulas of
+four or more symbols that the readers produced, the share that is the transcription's, every
+other one counted as wrong until I have looked at it; both tables are published, the two kinds
+of word controls apart.  Registered before the full run starts.
