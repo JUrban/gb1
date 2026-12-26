@@ -10592,3 +10592,11 @@ start (first reading, second reading, neither).
 
 *Cost of a mixed packet.*  Among many third words the judge was slightly more careful on ordinary
 places (15 decided against 18 on the same sheets), which is the right direction.
+
+## Before scoring the independent reader on set_n (26 Dec 2026, 00:48)
+
+Their 56 answers are in (69d7917; digest `a2cb18fc…0801` verified; fresh context, no earlier
+sheets).  Not opened yet.  *Expected:* a false choice at 3 to 10 of the 32 third words, more in the
+confusable group; 13 to 18 of the 24 ordinary places true, at most 2 decoys.  *Rule,* the same as
+for mine: 25 % or under (8 or fewer), `neither` works for that make too; over 50 %, its decisions
+on real pairs need the rate beside them.  Then key and my votes are published.
