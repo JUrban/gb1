@@ -11636,3 +11636,84 @@ fold; they have seen the ten pages' *neighbours*, not the pages (except 89, as a
 
 The stage stays in the edition on the registered rule.  If you read the six-page figure as the one that counts,
 the mark is still a better ordering of doubt by log loss there, and the size of the gap is open.
+
+## H26 registered: a reader who follows the argument and goes back to the ink, on formulas (26 Dec 2026, 04:32; nothing run yet)
+
+**Why.**  The user's question of today: the early finding was that reading as a person does, thinking about
+what Bernays wanted to say (the mathematics included) and going back and forth between that and the ink, is the
+strongest approach; has it been followed on all three manuscripts?  Honest answer: in part.  Every page has had
+one round of alternation (text pass without the image, image pass, on 1927 and 1934 an editor and a collator
+with the editor's doubts).  But each stage is one reader's one pass, the left-out rows of 1929/30 had no editor
+at all, and **the formulas were kept away from the mathematics on purpose**: the collator's brief says "do not
+correct or complete the mathematics", the second and third formula readers and the letter judges are blind to
+the text.  I did that for the handoff's rule (no guessing from the mathematics) and because the planted test of
+H15 showed that a reader with the typed row gets 65 of 66 letters right without any ink.  The second fact cuts
+both ways: it also says that the argument knows the letter.  The rule itself allows what was left out:
+"context can rank two sign-supported candidates; it cannot substitute for sign evidence".
+
+Where it shows.  Formulas are the chain's weakest figure: one blind reader types about one formula in ten
+otherwise than the ink (report, 5.8 to 10.7 %), and where two blind readers differ a third sides with each
+equally often.  An example met today: page 11, row 16 prints a German K; the array it belongs to runs A, B, C in
+the transcription two rows above, and the second reader typed C; the third reading agreed with the first and
+the mark came off.
+
+Also counted today, offline, before this plan (no reader): what the 15.1 % of the fold readings is made of
+(491 of 3,247 words): another word 104, same word in another form 78, one part of the other 40, punctuation or
+ß only 49, a formula mark, number or letter on one side 66, words only the reading has 59, words only the
+transcription has 95 (of which 27 words of four letters or more; the two rows I looked at are struck or
+corrected ink that the transcription keeps).  Three ideas for words fell at their ceilings: a choice between
+the chain's new word and the alternatives on record (the transcription's word is among them at 11 of 199
+places), the nearest known words (10 of 59), recurring unfamiliar words read together (about 20 tokens in
+3,211, mostly alignment).  For words nothing with a ceiling over half a point is left on this manuscript.
+
+**The stage ("scholar").**  One reader per page.  It gets the page's text in reading order, the photograph of
+the page, enlarged cuts of the rows under review and the notation sheets.  Order of work, in the brief
+(`config/scholar.md`): read the whole page and write down what it argues; for each formula say what the
+argument needs before looking; then look at every formula in the ink, going back and forth; keep or change.  A
+change needs ink.  The mathematics may choose between readings the ink allows and may not put on the page what
+the ink does not show; where the argument wants one sign and the ink plainly has another, the ink stands and
+the note says "slip?".
+
+**Test with known answers** (`scripts/scholar.py places|packets|score`, run folder `data/scholar/T1`).  The
+third formula reading of the gap run typed, blind, the formulas of 241 transcribed rows
+(claude-sonnet-5-6), and a second blind reader (claude-opus-5-6) typed 128 of them again.  On the 19 pages
+that hold such a place, all rows of that reading are given to the scholar as machine-read rows with the first
+reader's formulas typed in; the other rows of the page are the expert's transcription.  136 formulas:
+
+| class | formulas | truth |
+|---|---|---|
+| E: first reader not as the transcription, second reader has the transcription's | 14 | the transcription's |
+| X: first reader not as the transcription, second reader another formula again | 7 (one of 1-3 symbols) | the transcription's |
+| C: first reader as the transcription | 87 (12 of 1-3 symbols) | that formula |
+| S: both readers alike against the transcription, photograph looked at: the readers' | 15 | the first reader's |
+| S2: the same, the transcription's formula garbled as typed | 4 | the first reader's |
+| open (not decided earlier, or another way of typing) | 9 | none; reported apart |
+
+Two arms, same pages, same text files: **D**, the scholar as described (4 Opus sessions, 4 to 5 pages each, 65
+images in all); **S**, the same task without any photograph (1 Opus session, `config/scholar_sense_only.md`):
+what the argument alone finds, and the control that H15 taught me to run.  Estimated cost 0.5 to 0.6 million
+tokens.
+
+*What I expect, at certainty 60 or more.*  D: 9 to 13 of the 14 E repaired, 1 to 3 of the 7 X, at most 4 of
+the 106 right formulas (C, S, S2) changed.  S: 4 to 8 of the 21 wrong ones repaired symbol for symbol, 3 to 10
+right ones changed (among them some of the 19 places where the transcription slips: no reader of the text
+alone can know that the ink has the odd form).
+
+*A selection effect, said beforehand.*  The E places are by their definition places that an Opus reader with
+the ink has already read right once, blind.  So D's repairs at E say that the scholar does not do worse than a
+second blind reading there; what a second blind reading cannot do is tell which of two differing readings to
+print, and that is what the scholar is for.  The X places (both blind readers off) are the ones a blind reading
+does not reach; there are seven.
+
+*Rule.*  The stage is adopted for the editions if D, at certainty 60 or more, repairs at least 10 of the 21
+wrong formulas and changes at most a third as many right ones as it repairs, and no more than 5 of the 106.
+Then: (1) the 1929/30 pages with machine-read formulas on which two readers differed or one was unsure, each
+change printed with its note and listed in block G with the reading it replaces; (2) the cost of the same pass
+over the 1927 notebook and the 1934 manuscript is put to the user before it is spent.  If D fails and S passes
+the same rule, the argument alone is used to choose among existing readings of the ink, never to write a
+formula no reader typed.  If neither passes: no stage, and the report says what the argument could and could
+not decide.
+
+*Limits known now.*  The test rows have the transcription's words, cleaner than a machine row's.  The context
+rows are the expert's and carry slips of their own (about one formula in nine).  Pages 53 and 118 are
+development pages of the recogniser (no bearing on formulas).  The six test pages are not in the set.
