@@ -369,3 +369,60 @@ planted places (50 of 55 decided) and chose the machine reading at 19 of these 2
 differences it decided.  The two it gives to the transcription: page 17 row 17, and page 37 row 19, where the
 labelled outlines themselves come from this transcription's "evident" (see the Hertz comparison above).
 Over all 50 places the three witnesses agree on the machine reading at 23 and on the transcription's word at 4.
+
+## The other word differences on the cross-validation pages, read by two outline readers of different make (H20, 26 Dec 2026)
+
+The section above took a sample of 50 places.  These are the remaining 81 places on the same 70 pages where the
+machine reading (read blind, by a recogniser that had not seen the page) has another word than this transcription,
+endings apart: 51 different words and 30 where one word is part of the other (12 of those differ only in word
+division and are left out below).  Three witnesses, none of whom saw the others' answers: an Opus judge and the
+other worker's independent reader (gpt-6.2-sol), each with the outline alone and labelled outlines of both words
+from other pages; and a reader with this transcription's rows and no image.  Sheets, key and all answers:
+`annotations/outline_judge/set_b`; `python scripts/outline_score.py`.
+
+Over the 69 places the Opus judge chose the machine reading at 45 and the transcription at 17; the independent
+reader at 37 and 26.  The two made the same choice at 45 of the 58 places both decided; where they differ the
+independent reader goes to the transcription 11 times and to the machine reading twice.  **So the list below is
+the places both chose the machine reading (31; one more, page 51 row 28, is a fault of my pairing of the two
+texts and is left out).**  The reader of the transcription's own text chose the machine reading at 19 of them,
+the transcription at 11, and was undecided at 1: where the last column says "transcription", the outline looks
+like the machine reading's word to two readers while the sentence speaks for the transcription's, and that is weak
+ground for a doubt (the shape is what led the recogniser too).  The column before it says how each word was shown
+to the outline readers: where only related words could be shown, the outline readers had less to go on.
+
+| page | row | transcription | machine reading | Opus judge | independent reader | labelled outlines | reader of the transcription's own text |
+|---|---|---|---|---|---|---|---|
+| 1 | 14 | hinzusehen. logische → **hinzusehen** | **umzusetzen** | 70 | 79 | related words only | machine reading (60): umzusetzen takes an object |
+| 2 | 13 | wir sie schlecht übersehen. im allgemeinen, brauchen wir durch das → **brauchen** | **gebrauch** | 85 | 68 | transcription's better | machine reading (60): brauchen does not fit überblicken |
+| 3 | 14 | aber sehr dürftig. → **dürftig** | **übrig** | 72 | 93 | machine reading's better | transcription (96): allerdings contrasts with dürftig |
+| 3 | 16 | weitere entwicklung, aber erst im zusammenhang mit diesen bekommt er seine → **entwicklung** | **entwickelungen** | 88 | 87 | transcription's better | machine reading (86): plural taken up by diesen |
+| 4 | 18 | müssen?. hinweis auf übersetzungen von hertz. → **müssen** | **lassen** | 92 | 99 | both words shown | machine reading (86): nicht unerörtert lassen |
+| 5 | 9 | insbesondere erscheint das verhältnis der logik und mathematik in einer neuen licht. → **der** | **von** | 93 | 99 | both words shown | machine reading (91): Verhältnis von X und Y |
+| 14 | 18 | schlussprinzip: „kontraposition“, disjunktiver schluss. → **schlussprinzip** | **schlussprinzipien** | 84 | 95 | transcription's better | transcription (54): one principle named, singular heading |
+| 16 | 3 | trennung von formeln und regeln. daher unübersichtlichkeit. → **unübersichtlichkeit** | **übersichtlichkeit** | 80 | 79 | related words only | machine reading (66): separating formulas and rules gives clarity |
+| 17 | 2 | 1. ausgehend von identische formeln oder axiome → **ausgehend** | **ausgehen** | 78 | 96 | machine reading's better | machine reading (72): noun, parallel to Einsetzung |
+| 17 | 12 | weitergehend → **weitergehend** | **weitergehen** | 88 | 96 | related words only | transcription (66): participle heading with direction |
+| 17 | 13 | in die richtung des zusammendrängens. formel von nicod → **die** | **der** | 88 | 98 | both words shown | machine reading (68): in der Richtung |
+| 24 | 13 | können alle mit hilfe aus der zeichen → **der** | **unserer** | 85 | 99 | transcription's better | machine reading (62): mit Hilfe unserer Zeichen |
+| 26 | 1 | ableitung von ¤ aus: sofern man ¤ → **sofern** | **sooft** | 94 | 99 | machine reading's better | transcription (68): sofern man zur Verfügung hat |
+| 37 | 22 | ¤ , „wenn ¤ , si ¤ “. das ist eine triviale form der herstellung → **si** | **so** | 87 | 99 | machine reading's better | machine reading (97): wenn, so |
+| 41 | 2 | und dieses gelangt mit hilfe des schemas und der formeln i. → **gelangt** | **gelingt** | 62 | 57 | related words only | machine reading (94): dieses gelingt mit Hilfe |
+| 84 | 11 | variable, in welcher ¤ als index vorkommt die variablen eingesetzt hat, weil stets → **hat** | **werden** | 95 | 99 | both words shown | machine reading (70): no man in clause, so passive |
+| 87 | 23 | erfüllbar. ebenso ¤ → **erfüllbar** | **erfüllt** | 94 | 99 | both words shown | transcription (60): satisfiability is the usual topic |
+| 90 | 3 | zurück uf den begriff ¤ - zählig identisch. → **uf** | **auf** | 88 | 99 | machine reading's better | machine reading (98): zurück auf |
+| 90 | 14 | ¤ satz. → **satz** | **sätze** | 88 | 97 | both words shown | transcription (56): singular label for one formula |
+| 95 | 2 | allgemeine resultate. → **allgemeine** | **allgemeinere** | 93 | 99 | both words shown | undecided (50): both forms fit |
+| 95 | 4 | jede formel ist deduktionsgleich mit einer solchen, wo die vorne stehenden all-zeichen sämtlich → **stehenden** | **voranstehenden** | 85 | 99 | transcription's better | transcription (87): vorne stehenden |
+| 96 | 18 | so können sukzessiv alle allzeichen hinter der seinszeichen gebracht werden, → **der** | **die** | 90 | 99 | both words shown | machine reading (90): hinter with accusative, plural |
+| 104 | 8 | mit allem bisherigen kommt man noch nicth über das endliche hinüber. → **nicth** | **nicht** | 88 | 91 | machine reading's better | machine reading (97): the other is a misspelling |
+| 104 | 22 | dann: wir betrachten die menge derjenigen elemente von ¤ , welche die eigenschaft ¤ → **dann** | **denn** | 52 | 61 | both words shown | transcription (93): dann: introduces the step |
+| 112 | 18 | element ¤ auch die elemente von ¤ zu enthalten hat. → **enthalten** | **elementen** | 95 | 99 | related words only | machine reading (94): zu Elementen hat |
+| 114 | 6 | einer formelvariablen zulassen. daher etwas andere auffassung. → **auffassung** | **fassung** | 88 | 96 | transcription's better | machine reading (76): etwas andere Fassung |
+| 120 | 2 | formulieren wie folgend → **formulieren** | **formeln** | 84 | 99 | machine reading's better | transcription (76): formulieren wie folgend |
+| 120 | 4 | wir können jetzt unser voriges problem, ob jede allgemeingültige formel der ersten stufe → **jetzt** | **mit** | 96 | 99 | machine reading's better | transcription (97): jetzt; mit is ungrammatical |
+| 120 | 13 | andere darstellung: es gibt eine umkehrbare abbildung auf einer echten teilmenge. → **umkehrbare** | **eindeutige** (the machine reading has *umkehrbar eindeutige abbildung*: the transcription lacks the second word) | 95 | 99 | related words only | transcription (57): umkehrbar (eindeutige) Abbildung |
+| 120 | 18 | äquivalenz zweier mengen, alle formeln für die zugehörige prädikate. → **alle** | **als** | 95 | 99 | both words shown | machine reading (85): als Formeln |
+| 125 | 11 | urleitungsformeln?. entsprechende verrallgemeinerung. → **verrallgemeinerung** | **verallgemeinerung** | 88 | 99 | machine reading's better | machine reading (96): correct spelling |
+
+Both outline readers for the transcription's word, 13 places (the machine reading in brackets; it is wrong there unless noted): p. 1 row 10 besteht (bestand) [text reader: machine reading]; p. 4 row 18 übersetzungen (die); p. 5 row 5 engsten (lauten); p. 5 row 11 literatur (natur); p. 8 row 19 speziellen (zu); p. 9 row 9 sheffersches (sheffers); p. 16 row 11 später (zuletzt); p. 42 row 1 nämlich (indem); p. 42 row 19 besteht (steht); p. 51 row 15 schlussweise (schluss) [text reader: machine reading]; p. 60 row 22 eins (seins) [text reader: machine reading]; p. 104 row 8 hinüber (hinaus) [text reader: machine reading]; p. 125 row 11 urleitungsformeln (formeln) [text reader: machine reading].
+

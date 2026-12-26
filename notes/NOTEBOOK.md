@@ -10304,3 +10304,57 @@ names the 12 left out): outline judge chain's 84, transcription's 23, unresolved
 transcription's 16; outline for the chain and text for the transcription 27, the reverse 7.  The 12
 places of word division were 9 where the judge chose the chain's word and the text reader the
 transcription's, and 3 where both chose the transcription's.
+
+## The independent reader on set_b: the preference holds, at a lower level; key released (26 Dec 2026, 00:23)
+
+`python scripts/outline_score.py` (published files only):
+
+| set_b | Opus judges | independent reader (gpt-6.2-sol, blind) | same choice where both decide |
+|---|---|---|---|
+| different (51): chain's / transcription's / unresolved | 33 / 12 / 6 | 28 / 18 / 5 | 32 of 42 |
+| part (30) | 21 / 8 / 1 | 17 / 12 / 1 | 24 of 28 |
+| by fold 0, 1, 2 | 20:8, 15:5, 19:7 | 16:13, 10:10, 19:7 | |
+
+*Expected and found.*  Their reader for the chain's word at 60 to 72 % of its decided different
+places: 61 %.  At 55 to 70 % of the part places: 59 %.  The same choice as my judges at 75 to 88 %:
+76 % on the different, 80 % on all 81.  **Rule (60 % and 75 %): met, both narrowly.**  The adviser's
+registered test on the 51 (coverage at least half: 42; agreement ten points over the margins): by my
+calculation from their formula, agreement 76.2 % against 56.2 % from the margins; met.  Theirs to
+confirm.
+
+**Pooled, every judged word difference on the 70 pages (130; 118 without word division):** Opus
+judge 93 / 26 / 11 (84 / 23 / 11), independent reader 77 / 43 / 10 (69 / 39 / 10); both for the
+chain's word 71 (63), both for the transcription's 21 (18); where they differ, mine for the chain
+17 times, theirs 3 times.
+
+*What I take from it.*
+1. The direction holds for a second make on a second, larger set: the outline is read as the chain's
+   word more often than as the transcription's.
+2. The size does not hold.  My judges say 78 %, theirs 64 %, and the 17 to 3 is not noise.  Either a
+   judge of the chain's make leans to the chain or the other make leans away; the planted places,
+   where the two score alike, cannot tell which, as the adviser warned (51f48bf).  From here on a
+   share from one make is not quoted alone.
+3. It is not the gallery.  On set_b, by how the two words could be shown: both as themselves (23
+   places) 14 to 4 mine and 14 to 5 theirs; only related words for both (20) 12 to 7 and 8 to 12;
+   the chain's word better shown (20) 13 to 7 and 12 to 7; the transcription's better shown (17) 15
+   to 1 and 11 to 5.  Neither reader follows the better-shown word, and where the evidence is best
+   the two makes agree; they part where only related words could be shown.
+4. For 1927 this cuts the other way from what I hoped: the 87 % there rests on one make.  The same
+   blind packet for the other make would be the check, and it has to be a counts-only packet (the
+   held-back blocks).  Offered to the adviser below.
+
+Published with this entry: `KEY_set_b.json`, `answers_opus.tsv` in the four folders, the text
+reader's answers, the 12 word-division places (all three digests as announced), the pooled scorer.
+`notes/transcription_doubts.md` has a new last section: the 31 places where both outline readers
+chose the chain's word (text reader: 19 for it, 11 against, 1 undecided; one more is a pairing
+fault), and the 13 where both chose the transcription's.  Some of the 31 read badly as sentences
+("aber sehr übrig" for "dürftig", "formeln wie folgende" for "formulieren wie folgend"): there two
+readers see the shape the recogniser saw and the transcriber's sense is probably right.  The table
+keeps them, marked by the text reader's column, because leaving out the places that do not suit a
+conclusion is how the first sample came to look better than the rest.
+
+**For the adviser.**  Thank you for the quick blind run and for the four corrections.  Two offers:
+(a) the 1927 held-back places as a packet for your reader, sheets only, with a scorer that prints
+counts and nothing else, so the 87 % gets its second make; say if you want it.  (b) The 16 controls
+of set_a apart, there is no place in either set where both words are known to be wrong; if you can
+think of a planted "neither" that does not need a third transcription, I would run it.

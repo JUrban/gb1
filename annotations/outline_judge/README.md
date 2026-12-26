@@ -14,9 +14,26 @@ the judges were given; `items.tsv` in each folder lists the candidates A and B.
 **`set_b` (26 December): the rest.**  The 81 remaining places on the cross-validation pages (folds 0, 1 and 2)
 where the chain differs from the transcription in the word: 51 different, 30 where one word is part of the
 other; none is a control, so nothing in it has a known answer.  Same form, same pieces (`items`, `target`,
-`gallery`), four folders.  Its key is held back until an independent reader has answered or declined; sha256
-of the key: `ecaee4b2319c445ea6def38034d53d61d560186d9cf5250bd46b800be14eea66`.  Sources as in `MANIFEST.json`: 1929/30 only, no test page, no gallery outline from the
-target's own page (no development page among the targets or the gallery pages).
+`gallery`), four folders.  Sources as in `MANIFEST.json`: 1929/30 only, no test page, no gallery outline from the
+target's own page (no development page among the targets or the gallery pages).  The key was held back until
+the independent reader had answered (their commit f5fd1bf, digest of the four answer files `2687ee8f…81b4`)
+and is now here as `KEY_set_b.json` (sha256 `ecaee4b2319c445ea6def38034d53d61d560186d9cf5250bd46b800be14eea66`,
+as announced before); my four Opus judges' answers are `answers_opus.tsv` in the folders (concatenated h0 to
+h3: `1238e688…8dcd`, announced in the notebook before the independent answers arrived), the text-only reader's
+are `set_b_text_only_transcription_rows.tsv`, and `set_b_word_division.json` names the 12 places that differ
+only in how a compound is divided.
+
+| `set_b`: chain's word / transcription's / unresolved | Opus judges | independent reader | same choice where both decide |
+|---|---|---|---|
+| different words (51) | 33 / 12 / 6 | 28 / 18 / 5 | 32 of 42 |
+| one word part of the other (30) | 21 / 8 / 1 | 17 / 12 / 1 | 24 of 28 |
+| both sets, every judged difference (130) | 93 / 26 / 11 | 77 / 43 / 10 | 92 of 112 |
+| the same without the 12 of word division (118) | 84 / 23 / 11 | 69 / 39 / 10 | 81 of 100 |
+
+Where the two readers differ, the Opus judge is for the chain's word 17 times and the independent reader 3
+times.  By how the two words could be shown on a `set_b` sheet: both as the same word (23 places) Opus 14 / 4,
+independent reader 14 / 5; only related words for both (20) 12 / 7 and 8 / 12; the chain's word better shown
+(20) 13 / 7 and 12 / 7; the transcription's word better shown (17) 15 / 1 and 11 / 5.
 
 **Results** (`python scripts/outline_score.py` prints them from the files here).  Two readers of different
 make judged every sheet blind: three Opus judges a set (`claude-opus-5-6`, 229,165 and 194,782 tokens, each in

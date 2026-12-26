@@ -1,0 +1,1703 @@
+[
+{
+"fold": 1,
+"page": 44,
+"row": 20,
+"ref": "menschsein",
+"hyp": "sein",
+"sent": "aus dem mensch ____",
+"nth": 4,
+"of": 4,
+"kind": "part",
+"ref_i": 2,
+"cand": {
+"A": "menschsein",
+"B": "sein"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-01"
+},
+{
+"fold": 2,
+"page": 120,
+"row": 4,
+"ref": "jetzt",
+"hyp": "mit",
+"sent": "wir können ____ unser früheres problem ob jede allgemeingültige formel der ersten stufe",
+"nth": 3,
+"of": 13,
+"kind": "different",
+"ref_i": 2,
+"cand": {
+"A": "mit",
+"B": "jetzt"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h1-01"
+},
+{
+"fold": 0,
+"page": 90,
+"row": 14,
+"ref": "satz",
+"hyp": "sätze",
+"sent": "¤ ____",
+"nth": 2,
+"of": 2,
+"kind": "different",
+"ref_i": 1,
+"cand": {
+"A": "sätze",
+"B": "satz"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h2-01"
+},
+{
+"fold": 0,
+"page": 112,
+"row": 18,
+"ref": "enthalten",
+"hyp": "elementen",
+"sent": "element ¤ auch die elemente von ¤ zu ____ hat",
+"nth": 9,
+"of": 10,
+"kind": "different",
+"ref_i": 8,
+"cand": {
+"A": "enthalten",
+"B": "elementen"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h3-01"
+},
+{
+"fold": 2,
+"page": 1,
+"row": 10,
+"ref": "besteht",
+"hyp": "bestand",
+"sent": "die ursprüngliche idee ____ vielmehr darin eine formelsprache",
+"nth": 4,
+"of": 8,
+"kind": "different",
+"ref_i": 3,
+"cand": {
+"A": "bestand",
+"B": "besteht"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h0-02"
+},
+{
+"fold": 2,
+"page": 2,
+"row": 5,
+"ref": "haben",
+"hyp": "hat",
+"sent": "dies hatte mehrere gründe 1 einerseits ____ sich wohl mancher",
+"nth": 7,
+"of": 10,
+"kind": "different",
+"ref_i": 6,
+"cand": {
+"A": "haben",
+"B": "hat"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h1-02"
+},
+{
+"fold": 0,
+"page": 104,
+"row": 8,
+"ref": "nicth",
+"hyp": "nicht",
+"sent": "mit allem bisherigen kommt man noch ____ über das endliche hinaus",
+"nth": 7,
+"of": 11,
+"kind": "different",
+"ref_i": 6,
+"cand": {
+"A": "nicht",
+"B": "nicth"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h2-02"
+},
+{
+"fold": 1,
+"page": 51,
+"row": 28,
+"ref": "also",
+"hyp": "werte",
+"sent": "in der mathematik bezeichnung für variable ____ für variable funktionen dabei aber ist die zahl der argumente",
+"nth": 7,
+"of": 17,
+"kind": "different",
+"ref_i": 7,
+"cand": {
+"A": "also",
+"B": "werte"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h3-02"
+},
+{
+"fold": 2,
+"page": 122,
+"row": 7,
+"ref": "genommen",
+"hyp": "hinzugenommen",
+"sent": "wird noch ____ ¤ , so haben wir unendlich abzählbar",
+"nth": 3,
+"of": 10,
+"kind": "part",
+"ref_i": 3,
+"cand": {
+"A": "hinzugenommen",
+"B": "genommen"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h0-03"
+},
+{
+"fold": 1,
+"page": 87,
+"row": 23,
+"ref": "erfüllbar",
+"hyp": "erfüllt",
+"sent": "____ ebenso ¤",
+"nth": 1,
+"of": 3,
+"kind": "different",
+"ref_i": 0,
+"cand": {
+"A": "erfüllt",
+"B": "erfüllbar"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h1-03"
+},
+{
+"fold": 0,
+"page": 104,
+"row": 23,
+"ref": "ersetzt",
+"hyp": "besitzt",
+"sent": "hat diese ____ die eigenschaft ¤.",
+"nth": 3,
+"of": 6,
+"kind": "different",
+"ref_i": 2,
+"cand": {
+"A": "besitzt",
+"B": "ersetzt"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h2-03"
+},
+{
+"fold": 0,
+"page": 5,
+"row": 9,
+"ref": "der",
+"hyp": "von",
+"sent": "insbesondere erscheint das verhältnis ____ logik und mathematik in einem neuen licht",
+"nth": 5,
+"of": 12,
+"kind": "different",
+"ref_i": 4,
+"cand": {
+"A": "von",
+"B": "der"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h3-03"
+},
+{
+"fold": 2,
+"page": 16,
+"row": 3,
+"ref": "unübersichtlichkeit",
+"hyp": "übersichtlichkeit",
+"sent": "trennung von formeln und regeln daher und ____",
+"nth": 8,
+"of": 8,
+"kind": "part",
+"ref_i": 6,
+"cand": {
+"A": "unübersichtlichkeit",
+"B": "übersichtlichkeit"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-04"
+},
+{
+"fold": 0,
+"page": 114,
+"row": 6,
+"ref": "auffassung",
+"hyp": "fassung",
+"sent": "einer formelvariablen zulassen daher etwas andere ____",
+"nth": 7,
+"of": 7,
+"kind": "part",
+"ref_i": 6,
+"cand": {
+"A": "fassung",
+"B": "auffassung"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h1-04"
+},
+{
+"fold": 1,
+"page": 84,
+"row": 11,
+"ref": "hat",
+"hyp": "werden",
+"sent": "variable in welcher ¤ als index vorkommt die variable eingesetzt ____ wo stets",
+"nth": 11,
+"of": 13,
+"kind": "different",
+"ref_i": 10,
+"cand": {
+"A": "hat",
+"B": "werden"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h2-04"
+},
+{
+"fold": 1,
+"page": 92,
+"row": 17,
+"ref": "stelle",
+"hyp": "anstelle",
+"sent": "____ der axiome können solche ohne freie variablen gesetzt werden",
+"nth": 1,
+"of": 10,
+"kind": "part",
+"ref_i": 1,
+"cand": {
+"A": "stelle",
+"B": "anstelle"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h3-04"
+},
+{
+"fold": 0,
+"page": 90,
+"row": 3,
+"ref": "uf",
+"hyp": "auf",
+"sent": "zurück ____ den begriff ¤ zählig identisch",
+"nth": 2,
+"of": 7,
+"kind": "part",
+"ref_i": 1,
+"cand": {
+"A": "uf",
+"B": "auf"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-05"
+},
+{
+"fold": 2,
+"page": 41,
+"row": 23,
+"ref": "genommen",
+"hyp": "hinzugenommen",
+"sent": "bemerkung die unabhängigkeit gilt auch noch wenn ____ werden ¤ bei schröder",
+"nth": 8,
+"of": 12,
+"kind": "part",
+"ref_i": 7,
+"cand": {
+"A": "genommen",
+"B": "hinzugenommen"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h1-05"
+},
+{
+"fold": 2,
+"page": 41,
+"row": 3,
+"ref": "vorliegendes",
+"hyp": "folgendes",
+"sent": "bei der konjunktion würde genügen ____ schema",
+"nth": 6,
+"of": 7,
+"kind": "different",
+"ref_i": 5,
+"cand": {
+"A": "folgendes",
+"B": "vorliegendes"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h2-05"
+},
+{
+"fold": 1,
+"page": 92,
+"row": 15,
+"ref": "ausgehen",
+"hyp": "ausgehend",
+"sent": "2 ____ von der axiomatik ¤ axiome",
+"nth": 2,
+"of": 7,
+"kind": "part",
+"ref_i": 1,
+"cand": {
+"A": "ausgehen",
+"B": "ausgehend"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h3-05"
+},
+{
+"fold": 2,
+"page": 41,
+"row": 2,
+"ref": "gelangt",
+"hyp": "gelingt",
+"sent": "und dieses ____ mit hilfe des schemas und der formeln i",
+"nth": 3,
+"of": 11,
+"kind": "different",
+"ref_i": 2,
+"cand": {
+"A": "gelangt",
+"B": "gelingt"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-06"
+},
+{
+"fold": 0,
+"page": 4,
+"row": 1,
+"ref": "stanleyjevons",
+"hyp": "jevons",
+"sent": "w stanley ____ 1847",
+"nth": 3,
+"of": 4,
+"kind": "part",
+"ref_i": 1,
+"cand": {
+"A": "stanleyjevons",
+"B": "jevons"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h1-06"
+},
+{
+"fold": 0,
+"page": 4,
+"row": 18,
+"ref": "müssen",
+"hyp": "lassen",
+"sent": "____ hinweis auf die von hertz",
+"nth": 1,
+"of": 6,
+"kind": "different",
+"ref_i": 0,
+"cand": {
+"A": "lassen",
+"B": "müssen"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h2-06"
+},
+{
+"fold": 2,
+"page": 75,
+"row": 2,
+"ref": "einander",
+"hyp": "hintereinander",
+"sent": "____",
+"nth": 1,
+"of": 1,
+"kind": "part",
+"ref_i": 1,
+"cand": {
+"A": "einander",
+"B": "hintereinander"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h3-06"
+},
+{
+"fold": 1,
+"page": 44,
+"row": 21,
+"ref": "sterblichsein",
+"hyp": "sein",
+"sent": "folgt das sterblich ____",
+"nth": 4,
+"of": 4,
+"kind": "part",
+"ref_i": 2,
+"cand": {
+"A": "sterblichsein",
+"B": "sein"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-07"
+},
+{
+"fold": 2,
+"page": 17,
+"row": 12,
+"ref": "weitergehend",
+"hyp": "weitergehen",
+"sent": "____",
+"nth": 1,
+"of": 1,
+"kind": "part",
+"ref_i": 0,
+"cand": {
+"A": "weitergehend",
+"B": "weitergehen"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h1-07"
+},
+{
+"fold": 1,
+"page": 95,
+"row": 4,
+"ref": "stehenden",
+"hyp": "voranstehenden",
+"sent": "jede formel ist deduktionsgleich mit einer solchen wo die ____ allzeichen sämtlich",
+"nth": 10,
+"of": 12,
+"kind": "part",
+"ref_i": 10,
+"cand": {
+"A": "stehenden",
+"B": "voranstehenden"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h2-07"
+},
+{
+"fold": 0,
+"page": 3,
+"row": 11,
+"ref": "ausstellten",
+"hyp": "herausstellten",
+"sent": "erfreute sich an gewissen analogien zur algebra die sich ____",
+"nth": 10,
+"of": 10,
+"kind": "part",
+"ref_i": 9,
+"cand": {
+"A": "herausstellten",
+"B": "ausstellten"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h3-07"
+},
+{
+"fold": 1,
+"page": 37,
+"row": 13,
+"ref": "evidente",
+"hyp": "abundante",
+"sent": "begriff des satzsystems ____ sätze ein satz heisst abundant wenn er",
+"nth": 4,
+"of": 11,
+"kind": "different",
+"ref_i": 3,
+"cand": {
+"A": "evidente",
+"B": "abundante"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-08"
+},
+{
+"fold": 1,
+"page": 37,
+"row": 13,
+"ref": "evident",
+"hyp": "abundant",
+"sent": "begriff des satzsystems abundante sätze ein satz heisst ____ wenn er",
+"nth": 9,
+"of": 11,
+"kind": "different",
+"ref_i": 8,
+"cand": {
+"A": "evident",
+"B": "abundant"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h1-08"
+},
+{
+"fold": 1,
+"page": 47,
+"row": 2,
+"ref": "auskommt",
+"hyp": "herauskommt",
+"sent": "¤ in betracht ziehen und zusehen ob ein richtiger schluss ____ auf diese weise",
+"nth": 11,
+"of": 14,
+"kind": "part",
+"ref_i": 14,
+"cand": {
+"A": "herauskommt",
+"B": "auskommt"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h2-08"
+},
+{
+"fold": 1,
+"page": 8,
+"row": 19,
+"ref": "speziellen",
+"hyp": "zu",
+"sent": "8 felder jede wahrheitsfunktion von ¤ kann als disjunktion aus diesen ____",
+"nth": 12,
+"of": 12,
+"kind": "different",
+"ref_i": 11,
+"cand": {
+"A": "zu",
+"B": "speziellen"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h3-08"
+},
+{
+"fold": 0,
+"page": 5,
+"row": 15,
+"ref": "hilbertackermann",
+"hyp": "ackermann",
+"sent": "hilbert - ____",
+"nth": 3,
+"of": 3,
+"kind": "part",
+"ref_i": 0,
+"cand": {
+"A": "hilbertackermann",
+"B": "ackermann"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-09"
+},
+{
+"fold": 0,
+"page": 55,
+"row": 1,
+"ref": "zwischenbeziehung",
+"hyp": "beziehung",
+"sent": "axiomensystem von huntington für die zwischen ____",
+"nth": 7,
+"of": 7,
+"kind": "part",
+"ref_i": 5,
+"cand": {
+"A": "zwischenbeziehung",
+"B": "beziehung"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h1-09"
+},
+{
+"fold": 0,
+"page": 3,
+"row": 12,
+"ref": "indem",
+"hyp": "dem",
+"sent": "in ____ man oder und in parallele setzte mit",
+"nth": 2,
+"of": 9,
+"kind": "part",
+"ref_i": 0,
+"cand": {
+"A": "indem",
+"B": "dem"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h2-09"
+},
+{
+"fold": 0,
+"page": 4,
+"row": 17,
+"ref": "erörtern",
+"hyp": "unerörtert",
+"sent": "hier nicht ____",
+"nth": 3,
+"of": 3,
+"kind": "different",
+"ref_i": 3,
+"cand": {
+"A": "erörtern",
+"B": "unerörtert"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h3-09"
+},
+{
+"fold": 0,
+"page": 5,
+"row": 5,
+"ref": "engsten",
+"hyp": "lauten",
+"sent": "die verfolgung dieser probleme bringt die theoretische logik in ____",
+"nth": 10,
+"of": 10,
+"kind": "different",
+"ref_i": 9,
+"cand": {
+"A": "engsten",
+"B": "lauten"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-10"
+},
+{
+"fold": 2,
+"page": 1,
+"row": 14,
+"ref": "hinzusehen",
+"hyp": "umzusetzen",
+"sent": "____ logische",
+"nth": 1,
+"of": 2,
+"kind": "different",
+"ref_i": 0,
+"cand": {
+"A": "hinzusehen",
+"B": "umzusetzen"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h1-10"
+},
+{
+"fold": 2,
+"page": 125,
+"row": 11,
+"ref": "verrallgemeinerung",
+"hyp": "verallgemeinerung",
+"sent": "hinaus formeln entsprechende ____",
+"nth": 4,
+"of": 4,
+"kind": "different",
+"ref_i": 2,
+"cand": {
+"A": "verrallgemeinerung",
+"B": "verallgemeinerung"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h2-10"
+},
+{
+"fold": 0,
+"page": 56,
+"row": 8,
+"ref": "hierzu",
+"hyp": "hinzu",
+"sent": "____ folgendes",
+"nth": 1,
+"of": 2,
+"kind": "different",
+"ref_i": 0,
+"cand": {
+"A": "hierzu",
+"B": "hinzu"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h3-10"
+},
+{
+"fold": 2,
+"page": 42,
+"row": 19,
+"ref": "besteht",
+"hyp": "steht",
+"sent": "es ____ also in dieser hinsicht keine dualität",
+"nth": 2,
+"of": 8,
+"kind": "part",
+"ref_i": 1,
+"cand": {
+"A": "besteht",
+"B": "steht"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-11"
+},
+{
+"fold": 1,
+"page": 84,
+"row": 10,
+"ref": "dem",
+"hyp": "indem",
+"sent": "denn die zählige umformung entsteht aus der ¤ zähligen ____ für jede",
+"nth": 10,
+"of": 12,
+"kind": "part",
+"ref_i": 13,
+"cand": {
+"A": "indem",
+"B": "dem"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h1-11"
+},
+{
+"fold": 1,
+"page": 95,
+"row": 2,
+"ref": "allgemeine",
+"hyp": "allgemeinere",
+"sent": "____ resultate",
+"nth": 1,
+"of": 2,
+"kind": "part",
+"ref_i": 0,
+"cand": {
+"A": "allgemeinere",
+"B": "allgemeine"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h2-11"
+},
+{
+"fold": 0,
+"page": 4,
+"row": 15,
+"ref": "einen",
+"hyp": "den",
+"sent": "zu denen man durch ____ mathematischen formalismus gedrängt wird",
+"nth": 5,
+"of": 9,
+"kind": "different",
+"ref_i": 4,
+"cand": {
+"A": "den",
+"B": "einen"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h3-11"
+},
+{
+"fold": 2,
+"page": 123,
+"row": 12,
+"ref": "axiomsystem",
+"hyp": "axiomensystem",
+"sent": "jedes ____ der ersten stufe lässt sich auffassen als eine solche beziehung zwischen den",
+"nth": 2,
+"of": 14,
+"kind": "different",
+"ref_i": 1,
+"cand": {
+"A": "axiomsystem",
+"B": "axiomensystem"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-12"
+},
+{
+"fold": 0,
+"page": 3,
+"row": 14,
+"ref": "dürftig",
+"hyp": "übrig",
+"sent": "aber sehr ____",
+"nth": 3,
+"of": 3,
+"kind": "different",
+"ref_i": 2,
+"cand": {
+"A": "dürftig",
+"B": "übrig"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h1-12"
+},
+{
+"fold": 0,
+"page": 24,
+"row": 13,
+"ref": "der",
+"hyp": "unserer",
+"sent": "können alle mit hilfe ____ zeichen",
+"nth": 5,
+"of": 6,
+"kind": "different",
+"ref_i": 5,
+"cand": {
+"A": "der",
+"B": "unserer"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h2-12"
+},
+{
+"fold": 1,
+"page": 37,
+"row": 22,
+"ref": "si",
+"hyp": "so",
+"sent": "¤ , wenn ¤ , ____ ¤ “. das ist eine triviale form der herstellung",
+"nth": 6,
+"of": 15,
+"kind": "different",
+"ref_i": 5,
+"cand": {
+"A": "so",
+"B": "si"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h3-12"
+},
+{
+"fold": 2,
+"page": 43,
+"row": 5,
+"ref": "haben",
+"hyp": "hat",
+"sent": "____ wie der zu beweisende satz",
+"nth": 1,
+"of": 6,
+"kind": "different",
+"ref_i": 0,
+"cand": {
+"A": "haben",
+"B": "hat"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-13"
+},
+{
+"fold": 2,
+"page": 2,
+"row": 3,
+"ref": "wissenschaften",
+"hyp": "wissenschaftlichen",
+"sent": "dieser erfolg ist von der ____ und insbesondere von der mathematischen welt freilich",
+"nth": 6,
+"of": 13,
+"kind": "different",
+"ref_i": 5,
+"cand": {
+"A": "wissenschaftlichen",
+"B": "wissenschaften"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h1-13"
+},
+{
+"fold": 2,
+"page": 17,
+"row": 13,
+"ref": "die",
+"hyp": "der",
+"sent": "in ____ richtung des zusammendrängens formel von nicod",
+"nth": 2,
+"of": 8,
+"kind": "different",
+"ref_i": 1,
+"cand": {
+"A": "der",
+"B": "die"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h2-13"
+},
+{
+"fold": 1,
+"page": 8,
+"row": 11,
+"ref": "diese",
+"hyp": "die",
+"sent": "in ____ disjunktion als glied aufgenommen für deren",
+"nth": 2,
+"of": 8,
+"kind": "part",
+"ref_i": 1,
+"cand": {
+"A": "diese",
+"B": "die"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h3-13"
+},
+{
+"fold": 1,
+"page": 96,
+"row": 18,
+"ref": "der",
+"hyp": "die",
+"sent": "so können sukzessive alle allzeichen hinter ____ seinszeichen gebracht werden",
+"nth": 7,
+"of": 10,
+"kind": "different",
+"ref_i": 6,
+"cand": {
+"A": "der",
+"B": "die"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-14"
+},
+{
+"fold": 2,
+"page": 125,
+"row": 11,
+"ref": "urleitungsformeln",
+"hyp": "formeln",
+"sent": "hinaus ____ entsprechende verallgemeinerung",
+"nth": 2,
+"of": 4,
+"kind": "part",
+"ref_i": 0,
+"cand": {
+"A": "urleitungsformeln",
+"B": "formeln"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h1-14"
+},
+{
+"fold": 2,
+"page": 17,
+"row": 2,
+"ref": "ausgehend",
+"hyp": "ausgehen",
+"sent": "1 ____ von identischen formeln oder axiomen",
+"nth": 2,
+"of": 7,
+"kind": "part",
+"ref_i": 1,
+"cand": {
+"A": "ausgehen",
+"B": "ausgehend"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h2-14"
+},
+{
+"fold": 0,
+"page": 4,
+"row": 14,
+"ref": "gründe",
+"hyp": "grund",
+"sent": "3 weiterer ____ abweichung von der üblichen bedeutung der logischen termini",
+"nth": 3,
+"of": 11,
+"kind": "different",
+"ref_i": 2,
+"cand": {
+"A": "gründe",
+"B": "grund"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h3-14"
+},
+{
+"fold": 0,
+"page": 104,
+"row": 23,
+"ref": "haben",
+"hyp": "hat",
+"sent": "____ diese besitzt die eigenschaft ¤.",
+"nth": 1,
+"of": 6,
+"kind": "different",
+"ref_i": 0,
+"cand": {
+"A": "haben",
+"B": "hat"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-15"
+},
+{
+"fold": 2,
+"page": 41,
+"row": 23,
+"ref": "wird",
+"hyp": "werden",
+"sent": "bemerkung die unabhängigkeit gilt auch noch wenn hinzugenommen ____ ¤ bei schröder",
+"nth": 9,
+"of": 12,
+"kind": "different",
+"ref_i": 8,
+"cand": {
+"A": "werden",
+"B": "wird"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h1-15"
+},
+{
+"fold": 2,
+"page": 120,
+"row": 13,
+"ref": "umkehrbare",
+"hyp": "eindeutige",
+"sent": "andere darstellung es gibt eine umkehrbar ____ abbildung auf eine echte teilmenge",
+"nth": 7,
+"of": 12,
+"kind": "different",
+"ref_i": 5,
+"cand": {
+"A": "umkehrbare",
+"B": "eindeutige"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h2-15"
+},
+{
+"fold": 1,
+"page": 84,
+"row": 5,
+"ref": "der",
+"hyp": "derselben",
+"sent": "identisch nach ____ methode ergibt sich dass jede solche formel ¤ - zählig",
+"nth": 3,
+"of": 13,
+"kind": "part",
+"ref_i": 2,
+"cand": {
+"A": "derselben",
+"B": "der"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h3-15"
+},
+{
+"fold": 2,
+"page": 14,
+"row": 18,
+"ref": "schlussprinzip",
+"hyp": "schlussprinzipien",
+"sent": "____ kontraposition disjunktiver schluss",
+"nth": 1,
+"of": 4,
+"kind": "part",
+"ref_i": 0,
+"cand": {
+"A": "schlussprinzip",
+"B": "schlussprinzipien"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-16"
+},
+{
+"fold": 2,
+"page": 42,
+"row": 1,
+"ref": "nämlich",
+"hyp": "indem",
+"sent": "____ man setzt ¤",
+"nth": 1,
+"of": 4,
+"kind": "different",
+"ref_i": 0,
+"cand": {
+"A": "indem",
+"B": "nämlich"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h1-16"
+},
+{
+"fold": 0,
+"page": 60,
+"row": 12,
+"ref": "sollten",
+"hyp": "wollten",
+"sent": "____ wir hieraus ¤",
+"nth": 1,
+"of": 4,
+"kind": "different",
+"ref_i": 0,
+"cand": {
+"A": "sollten",
+"B": "wollten"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h2-16"
+},
+{
+"fold": 0,
+"page": 104,
+"row": 8,
+"ref": "hinüber",
+"hyp": "hinaus",
+"sent": "mit allem bisherigen kommt man noch nicht über das endliche ____",
+"nth": 11,
+"of": 11,
+"kind": "different",
+"ref_i": 10,
+"cand": {
+"A": "hinüber",
+"B": "hinaus"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h3-16"
+},
+{
+"fold": 0,
+"page": 104,
+"row": 22,
+"ref": "dann",
+"hyp": "denn",
+"sent": "____ wir betrachten die menge derjenigen elemente von ¤, welche die eigenschaft ¤",
+"nth": 1,
+"of": 13,
+"kind": "different",
+"ref_i": 0,
+"cand": {
+"A": "denn",
+"B": "dann"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h0-17"
+},
+{
+"fold": 2,
+"page": 82,
+"row": 17,
+"ref": "bekommen",
+"hyp": "zurückbekommen",
+"sent": "____",
+"nth": 1,
+"of": 1,
+"kind": "part",
+"ref_i": 1,
+"cand": {
+"A": "bekommen",
+"B": "zurückbekommen"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h1-17"
+},
+{
+"fold": 2,
+"page": 2,
+"row": 13,
+"ref": "brauchen",
+"hyp": "gebrauch",
+"sent": "wir sie schlecht übersehen im gewöhnlichen ____ werden durch das",
+"nth": 7,
+"of": 10,
+"kind": "different",
+"ref_i": 6,
+"cand": {
+"A": "gebrauch",
+"B": "brauchen"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h2-17"
+},
+{
+"fold": 2,
+"page": 16,
+"row": 11,
+"ref": "später",
+"hyp": "zuletzt",
+"sent": "¤ erst ____ bringen",
+"nth": 3,
+"of": 4,
+"kind": "different",
+"ref_i": 2,
+"cand": {
+"A": "zuletzt",
+"B": "später"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h3-17"
+},
+{
+"fold": 1,
+"page": 51,
+"row": 15,
+"ref": "schlussweise",
+"hyp": "schluss",
+"sent": "____ ¤ . des buches von hillebrand",
+"nth": 1,
+"of": 7,
+"kind": "part",
+"ref_i": 0,
+"cand": {
+"A": "schluss",
+"B": "schlussweise"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h0-18"
+},
+{
+"fold": 0,
+"page": 26,
+"row": 1,
+"ref": "sofern",
+"hyp": "sooft",
+"sent": "ableitung von ¤ aus ____ man ¤",
+"nth": 5,
+"of": 7,
+"kind": "different",
+"ref_i": 4,
+"cand": {
+"A": "sooft",
+"B": "sofern"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h1-18"
+},
+{
+"fold": 0,
+"page": 5,
+"row": 13,
+"ref": "methode",
+"hyp": "gebilde",
+"sent": "____ neue einblicke",
+"nth": 1,
+"of": 3,
+"kind": "different",
+"ref_i": 0,
+"cand": {
+"A": "gebilde",
+"B": "methode"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h2-18"
+},
+{
+"fold": 0,
+"page": 4,
+"row": 18,
+"ref": "übersetzungen",
+"hyp": "die",
+"sent": "lassen hinweis auf ____ von hertz",
+"nth": 4,
+"of": 6,
+"kind": "different",
+"ref_i": 3,
+"cand": {
+"A": "die",
+"B": "übersetzungen"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h3-18"
+},
+{
+"fold": 2,
+"page": 120,
+"row": 18,
+"ref": "alle",
+"hyp": "als",
+"sent": "äquivalenz zweier mengen ____ formel für die zugehörigen prädikate",
+"nth": 4,
+"of": 9,
+"kind": "different",
+"ref_i": 3,
+"cand": {
+"A": "als",
+"B": "alle"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h0-19"
+},
+{
+"fold": 2,
+"page": 1,
+"row": 5,
+"ref": "wird",
+"hyp": "werden",
+"sent": "analogie zur theoretischen physik zum ausdruck gebracht ____ in der tat hat diese",
+"nth": 8,
+"of": 13,
+"kind": "different",
+"ref_i": 7,
+"cand": {
+"A": "wird",
+"B": "werden"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h1-19"
+},
+{
+"fold": 0,
+"page": 3,
+"row": 16,
+"ref": "entwicklung",
+"hyp": "entwickelungen",
+"sent": "weiteren ____ aber erst im zusammenhang mit diesen bekommt er seine",
+"nth": 2,
+"of": 11,
+"kind": "different",
+"ref_i": 1,
+"cand": {
+"A": "entwicklung",
+"B": "entwickelungen"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h2-19"
+},
+{
+"fold": 0,
+"page": 60,
+"row": 22,
+"ref": "eins",
+"hyp": "seins",
+"sent": "allzeichens eines ____",
+"nth": 3,
+"of": 3,
+"kind": "part",
+"ref_i": 2,
+"cand": {
+"A": "seins",
+"B": "eins"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h3-19"
+},
+{
+"fold": 2,
+"page": 120,
+"row": 2,
+"ref": "formulieren",
+"hyp": "formeln",
+"sent": "____ wie folgende",
+"nth": 1,
+"of": 3,
+"kind": "different",
+"ref_i": 0,
+"cand": {
+"A": "formulieren",
+"B": "formeln"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h0-20"
+},
+{
+"fold": 1,
+"page": 51,
+"row": 25,
+"ref": "hinzu",
+"hyp": "siehe",
+"sent": "analogie zur algebraischen identität ____",
+"nth": 5,
+"of": 5,
+"kind": "different",
+"ref_i": 4,
+"cand": {
+"A": "siehe",
+"B": "hinzu"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h1-20"
+},
+{
+"fold": 0,
+"page": 5,
+"row": 11,
+"ref": "literatur",
+"hyp": "natur",
+"sent": "____",
+"nth": 1,
+"of": 1,
+"kind": "different",
+"ref_i": 0,
+"cand": {
+"A": "literatur",
+"B": "natur"
+},
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"id": "h2-20"
+},
+{
+"fold": 1,
+"page": 9,
+"row": 9,
+"ref": "sheffersches",
+"hyp": "sheffers",
+"sent": "____ symbol",
+"nth": 1,
+"of": 2,
+"kind": "part",
+"ref_i": 0,
+"cand": {
+"A": "sheffers",
+"B": "sheffersches"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h3-20"
+},
+{
+"fold": 0,
+"page": 57,
+"row": 12,
+"ref": "gleichungsaxiome",
+"hyp": "gleichheitsaxiome",
+"sent": "vorteil der vereinfachung der ____",
+"nth": 5,
+"of": 5,
+"kind": "different",
+"ref_i": 4,
+"cand": {
+"A": "gleichheitsaxiome",
+"B": "gleichungsaxiome"
+},
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"id": "h0-21"
+}
+]

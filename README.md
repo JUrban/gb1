@@ -117,7 +117,12 @@ Working notes with every experiment, dead end and decision are in
   30 of 47; 21 places with both witnesses are listed as doubts about the transcription.  The other
   worker's reader of another make (gpt-6.2-sol), given the same sheets blind, passed the planted test
   too and chose the chain's word at 33 of 46, the same choice as the first judge at 37 of the 43 places
-  both decided.  On the held-back blocks of the 1927 notebook the judge preferred the chain's word in
+  both decided.  Extended on 26 Dec to every word difference on the 70 pages read blind (130 places): the
+  first judge chose the chain's word at 93 and the transcription's at 26, the reader of another make at 77
+  and 43, both together at 71 and 21.  The sample of 50 had flattered the chain (the other 81 places gave
+  73 % and 60 %, not 87 % and 72 %), and the two makes differ in how strongly they prefer it; that they
+  prefer it stands for both.  52 places of the finished transcription are now listed as doubts, 18 as the
+  chain's errors.  On the held-back blocks of the 1927 notebook the judge preferred the chain's word in
   76 of 89 decisions; assuming one word is right and the planted rates carry over from places where
   the sources agree to places where they differ, the implied share right is 87 % (79 to 100 %, sampling
   error under those assumptions).  Endings and missing words are outside this test.

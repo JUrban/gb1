@@ -1,6 +1,6 @@
-"""Score the outline-only judgments in annotations/outline_judge (notebook H19): the independent reader's answers
-(answers.tsv, gpt-6.2-sol, the other worker's run sol-h19) and the three Opus judges' (answers_opus.tsv), against the keys,
-and place by place against each other.   usage: python scripts/outline_score.py"""
+"""Score the outline-only judgments in annotations/outline_judge (notebook H19 and H20): the independent reader's answers
+(answers.tsv, gpt-6.2-sol, the other worker's runs sol-h19 and sol-h20) and the Opus judges' (answers_opus.tsv), against
+the keys, and place by place against each other.   usage: python scripts/outline_score.py"""
 import collections, json, os, re
 D = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "annotations", "outline_judge")
 
@@ -43,7 +43,54 @@ def main():
             cats = ("reading", "reference", "unresolved"); Y = collections.Counter({(a, b): v for (_, a, b), v in X.items()})
             both = sum(Y[(a, b)] for a in cats[:2] for b in cats[:2]); same = Y[("reading", "reading")] + Y[("reference", "reference")]
             print("set_a differences, Opus judge (rows) by independent reader (columns), chain's / transcription's / unresolved:", table(Y, cats), f"| both decide {both}, same choice {same}")
+    out["set_b"] = set_b()
+    out["pooled"] = pooled()
     return out
+
+
+def pooled():
+    """Every judged word difference on the cross-validation pages: set_a's 50 without r1-19 (a fault of the pairing:
+    the word stands in the other row too) and set_b's 81; with and without set_b's 12 places of word division."""
+    cats = ("reading", "reference", "unresolved"); R = []
+    for name, folders in (("set_a", ("r0", "r1", "r2")), ("set_b", ("h0", "h1", "h2", "h3"))):
+        K = {it["id"]: it for it in json.load(open(f"{D}/KEY_{name}.json", encoding="utf-8"))}
+        div = set(json.load(open(f"{D}/set_b_word_division.json"))) if name == "set_b" else set()
+        for j in folders:
+            A = {"sol": read(f"{D}/{name}/judge_{j}/answers.tsv"), "opus": read(f"{D}/{name}/judge_{j}/answers_opus.tsv")}
+            for n in A["opus"]:
+                it = K[f"{j}-{n:02d}"]
+                if it["kind"] == "control" or it["id"] == "r1-19": continue
+                R.append((it["role"].get(A["opus"][n][0], "unresolved"), it["role"].get(A["sol"][n][0], "unresolved"), it["id"] in div))
+    for lab, rows in (("all judged differences", R), ("without the 12 of word division", [r for r in R if not r[2]])):
+        X = collections.Counter((a, b) for a, b, _ in rows); Y = [[X[(a, b)] for b in cats] for a in cats]
+        o = [sum(Y[i]) for i in range(3)]; q = [sum(Y[i][k] for i in range(3)) for k in range(3)]; both = sum(Y[i][k] for i in (0, 1) for k in (0, 1))
+        print(f"pooled, {lab} ({len(rows)}): Opus judge chain's {o[0]} / transcription's {o[1]} / unresolved {o[2]} ({100 * o[0] / (o[0] + o[1]):.0f} %); independent reader {q[0]} / {q[1]} / {q[2]} ({100 * q[0] / (q[0] + q[1]):.0f} %)")
+        print(f"pooled, {lab}: Opus (rows) by independent reader (columns): {Y} | both decide {both}, same choice {Y[0][0] + Y[1][1]} ({100 * (Y[0][0] + Y[1][1]) / both:.0f} %); where they differ: Opus for the chain {Y[0][1]}, the independent reader for the chain {Y[1][0]}")
+    return R
+
+
+def set_b():
+    """The remaining 81 differences (notebook H20): no place has a known answer.  Kinds: different, part."""
+    K = {it["id"]: it for it in json.load(open(f"{D}/KEY_set_b.json", encoding="utf-8"))}
+    div = set(json.load(open(f"{D}/set_b_word_division.json")))
+    cats = ("reading", "reference", "unresolved"); T = collections.Counter(); X = collections.Counter(); hi = collections.Counter()
+    for j in ("h0", "h1", "h2", "h3"):
+        A = {"sol": read(f"{D}/set_b/judge_{j}/answers.tsv"), "opus": read(f"{D}/set_b/judge_{j}/answers_opus.tsv")}
+        for n in A["opus"]:
+            it = K[f"{j}-{n:02d}"]; r = {w: it["role"].get(A[w][n][0], "unresolved") for w in A}
+            groups = [it["kind"], "fold %d" % it["fold"], "all 81"] + (["without the 12 of word division"] if it["id"] not in div else ["word division only"])
+            for g in groups:
+                for w in A:
+                    T[(g, w, r[w])] += 1
+                    if A[w][n][1] >= 90: hi[(g, w, r[w])] += 1
+                X[(g, r["opus"], r["sol"])] += 1
+    for g in ("different", "part", "all 81", "without the 12 of word division", "word division only", "fold 0", "fold 1", "fold 2"):
+        for w in ("opus", "sol"):
+            a, b, u = (T[(g, w, c)] for c in cats)
+            print(f"set_b {w:5s} {g}: chain's {a} / transcription's {b}, unresolved {u}  ({100 * a / max(1, a + b):.0f} % of {a + b} decided; at certainty 90 or over {hi[(g, w, 'reading')]} / {hi[(g, w, 'reference')]})")
+        Y = [[X[(g, a, b)] for b in cats] for a in cats]; both = sum(Y[i][k] for i in (0, 1) for k in (0, 1))
+        print(f"set_b {g}: Opus judge (rows) by independent reader (columns): {Y} | both decide {both}, same choice {Y[0][0] + Y[1][1]}")
+    return T, X
 
 
 if __name__ == "__main__":

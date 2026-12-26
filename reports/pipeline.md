@@ -76,9 +76,12 @@ alone, cut out of its row at the place a forced alignment gives, and labelled ou
 pages; no sentence and nothing typed about the row.  It is the one judge form here that passed controls a reader
 without the image could not pass: at planted places with a known answer it was right at 55 of 58 (1929/30) and 63 of
 66 (1927 development blocks), for either kind of word, and at 76 of 76 where it gave a certainty of 90 or over.  It
-costs about 3,000 tokens a place.  Uses so far: the differences between the chain and the two transcriptions (it
-sides with the chain at 40 of 46 on 1929/30 and at 76 of 89 on 1927; 21 places of the finished transcription went
-to `notes/transcription_doubts.md`), and, when the other worker's independent reading of the 1934 manuscript is
+costs about 3,000 tokens a place.  Uses so far: the differences between the chain and the two transcriptions (on 1929/30
+it sides with the chain at 93 of 119 decisions over every word difference of 70 pages, a reader of another make given
+the same sheets blind at 77 of 120; at 76 of 89 on 1927; 52 places of the finished transcription went to
+`notes/transcription_doubts.md`).  The make of the judge matters for the size of the preference, not for its direction:
+where the two differ the Opus judge is for the chain 17 times and the other 3 times, so a single make's share should
+not be quoted alone, and, when the other worker's independent reading of the 1934 manuscript is
 frozen, the places where the two readings differ.  Earlier judge forms that showed the typed row are withdrawn: a
 reader given the typed row and no photograph reproduced their verdicts.
 
