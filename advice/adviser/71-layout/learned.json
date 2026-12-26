@@ -1,0 +1,562 @@
+{
+  "x": {
+    "by_fold": {
+      "0": {
+        "boundaries": 150,
+        "damaged_ordinary": 1,
+        "exact_fixes": 2,
+        "improved": 2,
+        "learned": 143,
+        "moves": 6,
+        "physical": 180,
+        "worsened": 2
+      },
+      "1": {
+        "boundaries": 119,
+        "damaged_ordinary": 2,
+        "exact_fixes": 1,
+        "improved": 1,
+        "learned": 100,
+        "moves": 3,
+        "physical": 100,
+        "worsened": 2
+      },
+      "2": {
+        "boundaries": 121,
+        "damaged_ordinary": 1,
+        "exact_fixes": 1,
+        "improved": 1,
+        "learned": 91,
+        "moves": 2,
+        "physical": 89,
+        "worsened": 1
+      },
+      "3": {
+        "boundaries": 166,
+        "damaged_ordinary": 3,
+        "exact_fixes": 1,
+        "improved": 3,
+        "learned": 90,
+        "moves": 6,
+        "physical": 86,
+        "worsened": 3
+      },
+      "4": {
+        "boundaries": 162,
+        "damaged_ordinary": 1,
+        "exact_fixes": 3,
+        "improved": 4,
+        "learned": 96,
+        "moves": 5,
+        "physical": 106,
+        "worsened": 1
+      }
+    },
+    "counts": {
+      "boundaries": 718,
+      "damaged_ordinary": 8,
+      "exact_fixes": 8,
+      "improved": 11,
+      "learned": 520,
+      "moves": 22,
+      "physical": 561,
+      "worsened": 9
+    },
+    "moves": {
+      "11.12": [
+        2,
+        0
+      ],
+      "124.22": [
+        0,
+        4
+      ],
+      "125.02": [
+        2,
+        0
+      ],
+      "23.17": [
+        0,
+        6
+      ],
+      "24.05": [
+        7,
+        0
+      ],
+      "24.13": [
+        35,
+        0
+      ],
+      "32.19": [
+        3,
+        0
+      ],
+      "40.09": [
+        12,
+        0
+      ],
+      "48.19": [
+        0,
+        6
+      ],
+      "53.09": [
+        0,
+        3
+      ],
+      "57.09": [
+        1,
+        1
+      ],
+      "59.04": [
+        2,
+        2
+      ],
+      "60.15": [
+        0,
+        2
+      ],
+      "63.17": [
+        2,
+        1
+      ],
+      "65.16": [
+        0,
+        7
+      ],
+      "68.03": [
+        7,
+        5
+      ],
+      "7.16": [
+        1,
+        0
+      ],
+      "72.03": [
+        9,
+        2
+      ],
+      "72.04": [
+        0,
+        6
+      ],
+      "8.21": [
+        12,
+        0
+      ],
+      "87.18": [
+        0,
+        6
+      ],
+      "90.20": [
+        6,
+        9
+      ]
+    },
+    "omit_one_net": [
+      -1,
+      48
+    ],
+    "pages_better": 10,
+    "pages_worse": 8,
+    "replay": {
+      "final": {
+        "boundaries": 247,
+        "improved": 4,
+        "learned": 404,
+        "moves": 7,
+        "physical": 411,
+        "worsened": 2
+      },
+      "first": {
+        "boundaries": 247,
+        "improved": 2,
+        "learned": 814,
+        "moves": 6,
+        "physical": 816,
+        "worsened": 2
+      },
+      "text": {
+        "boundaries": 247,
+        "improved": 3,
+        "learned": 494,
+        "moves": 6,
+        "physical": 499,
+        "worsened": 2
+      }
+    },
+    "replay_moves": {
+      "125.02": {
+        "final": [
+          2,
+          0
+        ],
+        "first": [
+          2,
+          1
+        ],
+        "text": [
+          2,
+          1
+        ]
+      },
+      "24.05": {
+        "final": [
+          3,
+          1
+        ]
+      },
+      "24.13": {
+        "final": [
+          10,
+          3
+        ],
+        "first": [
+          10,
+          4
+        ],
+        "text": [
+          10,
+          3
+        ]
+      },
+      "57.09": {
+        "final": [
+          2,
+          2
+        ],
+        "first": [
+          2,
+          2
+        ],
+        "text": [
+          2,
+          2
+        ]
+      },
+      "60.15": {
+        "final": [
+          0,
+          2
+        ],
+        "first": [
+          3,
+          4
+        ],
+        "text": [
+          3,
+          4
+        ]
+      },
+      "8.21": {
+        "final": [
+          2,
+          0
+        ],
+        "first": [
+          4,
+          4
+        ],
+        "text": [
+          2,
+          0
+        ]
+      },
+      "87.18": {
+        "final": [
+          0,
+          4
+        ],
+        "first": [
+          0,
+          4
+        ],
+        "text": [
+          0,
+          4
+        ]
+      }
+    }
+  },
+  "xy": {
+    "by_fold": {
+      "0": {
+        "boundaries": 150,
+        "damaged_ordinary": 0,
+        "exact_fixes": 2,
+        "improved": 4,
+        "learned": 136,
+        "moves": 5,
+        "physical": 180,
+        "worsened": 1
+      },
+      "1": {
+        "boundaries": 119,
+        "damaged_ordinary": 1,
+        "exact_fixes": 1,
+        "improved": 1,
+        "learned": 94,
+        "moves": 2,
+        "physical": 100,
+        "worsened": 1
+      },
+      "2": {
+        "boundaries": 121,
+        "damaged_ordinary": 2,
+        "exact_fixes": 0,
+        "improved": 1,
+        "learned": 92,
+        "moves": 3,
+        "physical": 89,
+        "worsened": 2
+      },
+      "3": {
+        "boundaries": 166,
+        "damaged_ordinary": 3,
+        "exact_fixes": 1,
+        "improved": 3,
+        "learned": 85,
+        "moves": 6,
+        "physical": 86,
+        "worsened": 3
+      },
+      "4": {
+        "boundaries": 162,
+        "damaged_ordinary": 2,
+        "exact_fixes": 4,
+        "improved": 6,
+        "learned": 85,
+        "moves": 9,
+        "physical": 106,
+        "worsened": 3
+      }
+    },
+    "counts": {
+      "boundaries": 718,
+      "damaged_ordinary": 8,
+      "exact_fixes": 8,
+      "improved": 15,
+      "learned": 492,
+      "moves": 25,
+      "physical": 561,
+      "worsened": 10
+    },
+    "moves": {
+      "100.13": [
+        10,
+        2
+      ],
+      "11.12": [
+        2,
+        0
+      ],
+      "119.04": [
+        3,
+        9
+      ],
+      "124.22": [
+        0,
+        4
+      ],
+      "18.05": [
+        0,
+        6
+      ],
+      "23.17": [
+        0,
+        7
+      ],
+      "24.05": [
+        7,
+        0
+      ],
+      "24.13": [
+        35,
+        0
+      ],
+      "32.19": [
+        3,
+        0
+      ],
+      "40.09": [
+        12,
+        0
+      ],
+      "5.01": [
+        3,
+        1
+      ],
+      "53.09": [
+        0,
+        3
+      ],
+      "59.04": [
+        2,
+        3
+      ],
+      "60.11": [
+        3,
+        2
+      ],
+      "62.13": [
+        11,
+        1
+      ],
+      "63.01": [
+        2,
+        0
+      ],
+      "63.17": [
+        2,
+        1
+      ],
+      "65.16": [
+        0,
+        1
+      ],
+      "65.17": [
+        0,
+        1
+      ],
+      "66.03": [
+        0,
+        5
+      ],
+      "68.03": [
+        7,
+        1
+      ],
+      "7.16": [
+        1,
+        0
+      ],
+      "8.21": [
+        12,
+        0
+      ],
+      "83.04": [
+        13,
+        6
+      ],
+      "87.18": [
+        0,
+        6
+      ]
+    },
+    "omit_one_net": [
+      27,
+      76
+    ],
+    "pages_better": 13,
+    "pages_worse": 9,
+    "replay": {
+      "final": {
+        "boundaries": 247,
+        "improved": 3,
+        "learned": 404,
+        "moves": 5,
+        "physical": 411,
+        "worsened": 1
+      },
+      "first": {
+        "boundaries": 247,
+        "improved": 1,
+        "learned": 815,
+        "moves": 6,
+        "physical": 816,
+        "worsened": 2
+      },
+      "text": {
+        "boundaries": 247,
+        "improved": 2,
+        "learned": 495,
+        "moves": 6,
+        "physical": 499,
+        "worsened": 2
+      }
+    },
+    "replay_moves": {
+      "24.05": {
+        "final": [
+          3,
+          1
+        ]
+      },
+      "24.13": {
+        "final": [
+          10,
+          3
+        ],
+        "first": [
+          10,
+          4
+        ],
+        "text": [
+          10,
+          3
+        ]
+      },
+      "43.01": {
+        "first": [
+          6,
+          6
+        ],
+        "text": [
+          6,
+          6
+        ]
+      },
+      "60.11": {
+        "final": [
+          3,
+          3
+        ],
+        "first": [
+          3,
+          3
+        ],
+        "text": [
+          3,
+          3
+        ]
+      },
+      "60.15": {
+        "first": [
+          3,
+          4
+        ],
+        "text": [
+          3,
+          4
+        ]
+      },
+      "8.21": {
+        "final": [
+          2,
+          0
+        ],
+        "first": [
+          4,
+          4
+        ],
+        "text": [
+          2,
+          0
+        ]
+      },
+      "87.18": {
+        "final": [
+          0,
+          4
+        ],
+        "first": [
+          0,
+          4
+        ],
+        "text": [
+          0,
+          4
+        ]
+      }
+    }
+  }
+}
