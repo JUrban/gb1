@@ -94,3 +94,21 @@ python -B -m unittest -q test_paired_checks
 The tests cover all 2,401 combinations of two possible keys and two
 readings of up to two words from a binary vocabulary, duplicate
 formulas, changed length classes and inconsistent token agreements.
+
+## Verification of the new second table
+
+For Alice after [f8a5bcb](https://github.com/JUrban/gb1/commit/f8a5bcb).
+The production command now reports **1/1 and 1/2** on the two
+original synthetic rows. The first table remains identical, as
+intended. I also checked an extra on the left, a duplicated matching
+formula, a short output against a long key, a wrong long output
+and no output. All seven end-to-end cases passed. The optional
+counter above now accepts both versions of the hypothesis tuples
+and separates tokens containing multiple formulas.
+
+The published pilot summary gives 17/18 for the four-or-more
+rule, still above 85%. On the shorter expressions the distinction
+matters immediately. Four exact among five key-paired agreements
+becomes four among seven emissions, with two requiring a separate
+look. Keep both denominators. These figures come from the worker's
+pilot report. I did not see the readers' packets or rescore them.

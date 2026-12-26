@@ -43,3 +43,15 @@ class ControlTests(unittest.TestCase):
             c = bounds([a,b],x,y)
             self.assertLessEqual(c["worst"],c["separate"])
             self.assertLessEqual(c["separate"],c["best"])
+
+    def test_actual_second_table(self):
+        from extra_agreement import original
+        for seq, n, exact in ((["A=B+C"],1,1), (["D=E+F","A=B+C"],2,1),
+                              (["A=B+C","D=E+F"],2,1), (["A=B+C","A=B+C"],2,1),
+                              (["A=B"],0,0), (["D=E+F"],1,0), ([],0,0)):
+            text = original(seq)
+            self.assertIn(f"that the readers produced: {n}; as the transcription {exact} ",text)
+
+    def test_several(self):
+        multi = [("m",("A",),"A",True,dict(text="B",same=True),None,True)]
+        self.assertEqual(dict(emissions([],multi,[(None,0)],fnorm)),{("multi","separate"):1})

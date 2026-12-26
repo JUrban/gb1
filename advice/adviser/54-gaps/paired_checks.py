@@ -15,7 +15,10 @@ def emissions(reference, reading, pairs, normalize):
     for i,j in pairs:
         if j is None or b[j][0] != "m" or b[j][1] == ("¤",):
             continue
-        _,symbols,raw,_,second,third = b[j]
+        _,symbols,raw,_,second,third,*several = b[j]
+        if several and several[0]:
+            c["multi","separate"] += 1
+            continue
         if second is None or not second["same"]:
             continue
         if not second.get("text") or tuple(normalize(second["text"])) != symbols:
