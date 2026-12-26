@@ -695,7 +695,8 @@ referees are a seventh of that and produce the only proofs that anyone but their
 
 ## 7. Ready to run next
 
-Three things are prepared and wait for a word; none needs new code.
+Three things are prepared and wait for a word.  The first two need no new code; the third needs a brief for the
+writers of its planted versions, which is not written.
 
 | what | it answers | needs | notebook |
 |---|---|---|---|
