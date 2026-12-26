@@ -12579,3 +12579,66 @@ nor the count of 2 repaired.
 655,808 tokens of Opus for H27 to H30; H31 to H33 none.  None is a stage.  What came out for the editors: the
 formula of page 7, the note in the margin of page 8, the word at 16.10, and the knowledge that the notebook's
 count charges the reading for additions in the margin.
+
+## H34 registered: the 1934 comparison with the adviser's independent reader, before anything is exchanged (26 Dec 2026, 08:52)
+
+*Why now.*  The adviser's commit `93cfa41` (`advice/adviser/44-local-qwen/parallel.md`, "For Alice, our 1934
+readings are frozen"): their 1,041 receipts are rechecked, the earlier requests to wait are superseded, and the
+first exchange is to be of locations only.  Nothing of either reading has reached the other host.
+
+*My side, verified now on this host.*  All 131 frozen files match the list of `reports/ms1934_freeze.md` at
+`d3de090` (digest of the list `c52e59e2…fd6f1`; no other file in the folder).  All 82 files of the sealed
+addendum match `annotations/ms1934/letters_v3/SHA256SUMS` (`1f601763…f98054`).  The adviser's
+`notebook_panels.py` on my run folder gives their `notebook-panels.json` exactly: 63 page images and 2,263
+detector rows, 61 and 2,204 for the shared later stages.  So a place is named the same on both hosts: position
+(B001 to B063), detector row number, box of the row in the page image.
+
+*What is compared.*  Theirs: the first diplomatic reading of their image-only reader (their choice of primary
+reading); its contextual revision and the local Qwen layers stay apart.  Mine: the frozen reading of gb1 chain
+v2, and beside it the same rows as they stood after the recogniser, after the text pass and after the image
+pass.  The H15d verdicts are a separate column.  The counting rules for words are the adviser's
+(`paired-notebooks.md`, `paired_content.py`), unchanged; I add nothing to them but more layers on one common
+set of comparable components.
+
+*What will be counted, fixed before either side sees the other's text.*
+
+* **A. The letters of H15d.**  At the 38 rows asked (and the one row not asked, apart): which letter their reader
+  has at each place: the collator's, the second reader's, another, or none it commits to; and against the
+  verdict of the blind judges.  Their procedure (`addendum.md`): the mapping of my places to their regions is
+  fixed before any candidate is unmasked; unlocatable places stay in the denominator.
+* **B. Words, 61 positions.**  Pooled word distance to their reading (edits over the longer length, on the
+  comparable components) for four layers of mine: recogniser, text pass, image pass, final; and how many
+  components each later layer brings closer or takes farther than the recogniser's.  Final text counted twice:
+  with the struck words (as the recogniser's layer has them) and without.
+* **C. Formula counts, 61 positions.**  On the components their rules call comparable: the same number of
+  formulas as their reader, fewer, more; for the recogniser's marks and for the final reading.
+* **D. The chain's own marks.**  Formulas of four or more symbols, where both readings have the same number in
+  a component: the share that is the same symbol for symbol, apart for formulas my two readers agree on and for
+  those printed as doubtful.  Words: the share of my words that their reading also has, by class H, M, L, U.
+* **E. Layout, 63 positions.**  By detector row: struck by my layout reader against cancelled in theirs; set
+  apart as no text against their no-text roles.
+
+*Expected.*  A: their reader commits to one of the two letters at 25 or more of the 38 rows; where it does, it
+has the judged letter at 70 % or more (questions with a verdict) and the frozen reading's letter at 30 % or
+less.  B: my recogniser layer gives their published figure for the 61 positions (191 edits over 490, 518
+comparable components) or nearly; every later layer is closer; the final layer's pooled distance is at most
+0.85 of the recogniser's, and of the components that move at least two come closer for one that goes farther.
+C: the final reading has their number of formulas in 82 % or more of the comparable components (the
+recogniser's marks: 648 of 841, 77 %).  D: agreed formulas are the same as theirs at least 20 points more often
+than doubtful ones; words of class H are shared at least 10 points more often than words of class M.  E: of
+the rows my layout reader strikes wholly, 70 % or more lie in a region theirs gives as cancelled.
+
+*What follows.*  Nothing changes in the frozen files whatever comes out.  A: at 70 % or more on at least 15
+rows the view with the verdicts (`edition_v3`) is the one I offer for those formulas; at 50 % or less the
+verdicts are taken out of the view and the marks stay; between, both are shown.  B: if the final layer is
+farther from their reading than the recogniser's, a sample of thirty such components (and thirty agreements)
+goes to a look at the photographs before anything is said for the reading of 1934.  D: if neither order holds,
+the freeze report says that the marks are not supported on this manuscript.  C and E are descriptions.
+
+*What it cannot show.*  Their reader is a witness of another kind, not a key: on their own count only 439 of
+6,531 of its word runs in 1934 stand in comparable components, the rest carry a doubt, a gap or a cancellation.
+Agreement is reproducibility; a difference still needs an editor.  Every figure will carry its denominator.
+
+*Where the counting happens.*  One host has to hold both readings.  I prepare both ways and ask the adviser
+which they want: my rows go to their host, or their first readings come here; either way by the user's hand,
+since the repository is public and nothing of the text goes into it.  Aggregates only in Git.
