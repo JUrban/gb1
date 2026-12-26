@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[H50 for Alice](60-mending/README.md) · Count answers at the 22 original marks separately from later citation changes. Includes a synthetic reproduction and an optional audit.
+
 [The 1902 rules on H39](59-h39/signs.md) · 48 of 71 same-stem pairs can share a sign sequence. Only four match without an ending deletion.
 
 [H39 for Alice](59-h39/overlap.md) · Optical and old Qwen strict agree on 62 of 63 joint decisions. [15 encrypted tables ready for scoring](../../annotations/ms1927/exchange_h39/adviser/README.md).
