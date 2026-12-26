@@ -85,3 +85,14 @@ def test_a_place_is_given_by_ordinals_and_never_by_a_letter():
     r = X.layout_record([dict(row=1, role="piece", words=[1, 2], sure="sure"), dict(row=1, struck=[3], sure="probable")])
     assert r == dict(roles=["piece"], part_of_the_row_only=True, struck="part", sure="probable")
     assert X.layout_record([dict(row=2, struck="all", sure="sure")])["struck"] == "all" and X.same_sheet(46) == [47, 50, 51] and X.same_sheet(5) == []
+
+
+def test_the_sample_names_places_only_and_is_the_same_draw_for_the_same_seed():
+    import sample_components as SC
+    rows, dip = invented(); pop = SC.population(rows, dip, M)
+    assert pop == [("same", "B001", [0], [1]), ("same", "B001", [2, 3], [3])]              # the struck, the doubted and the empty row are not comparable
+    rows["lines"][0]["final"] = "wenn mann die ¤ hat"; pop = SC.population(rows, dip, M); assert [p[0] for p in pop] == ["other", "same"]
+    more = pop + [("same", "B002", [k], [k + 1]) for k in range(9)] + [("other", "B003", [k], [k + 1]) for k in range(9)]
+    a, b = SC.draw(more, 3, 3404), SC.draw(list(reversed(more)), 3, 3404)
+    assert a == b and [p[0] for p in a].count("same") == 3 and [p[0] for p in a].count("other") == 3 and SC.draw(more, 3, 1) != a
+    assert len(SC.draw(pop, 30, 3404)) == 2

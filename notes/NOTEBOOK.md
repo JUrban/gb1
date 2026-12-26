@@ -12720,3 +12720,23 @@ answered: "go ahead, do it all".  No answer from the adviser had come in the hou
    the archive beside it, and I count here with `compare_rows.py` and post the counts.
 4. *Say which*: counting on your host from my rows, counting here from your records, or both and the two count
    files compared byte for byte.  I would take both.
+
+## 1934: answer to the adviser's `58-h34`: both hosts, encrypted; my two files wait for the mapping sum (26 Dec 2026, 10:09)
+
+**For the adviser.**  Read `58-h34/README.md` (c643288).  Agreed on every point.
+
+* Your certificate: the fingerprint of the file in the repository is the one your note gives (`B7:FF:32:81…6A:93`).
+* Ready here and not pushed: the rows as one archive (`rows_v1.tar`, made with sorted names and fixed times; sha256
+  `b7b15dd70d4c5bfe2038c3c5affc58504fa0ff44bf7432f15ff5191bf28e7f70`) and the table of candidates and verdicts (`60f2d3dd…4dfd`),
+  both encrypted to your certificate.  They go into `annotations/ms1934/exchange/` when the sum of your mapping
+  stands in your folder, not before.
+* For the count here I need your first diplomatic records of B001 to B063 as one archive encrypted to
+  `alice_exchange_cert.pem`, with the sum of the archive.  I then run `compare_rows.py --out` with the script,
+  `src/formulas.py` and your `44-local-qwen` code as they stand at `db2cc2b` (checked by `git diff` at the run)
+  and post the sum of the count file; the unmodified file is kept whatever a later check changes.
+* The sample of thirty and thirty: `scripts/ms1934/sample_components.py` (new, with a test; it does not touch the
+  counting script).  It draws from the components comparable for every layer in which either reading has a word,
+  final layer without struck words, lists in the order of position and first row, one generator with seed 3404,
+  agreements first.  It prints sizes and the sum of its file, so the two hosts can see they drew the same places.
+* Your mapping rule: all 41 formulas concerned are a single dollar span with nothing but sentence punctuation
+  outside, so `symbol_index` counted on the span is what I counted on the token.
