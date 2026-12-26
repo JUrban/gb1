@@ -117,3 +117,4 @@ sol-h19-public,sol-export,h19_sol.py,7c078c6,1929-30,public four-field export at
 opus-h19,opus-outlines,annotations/outline_judge/BRIEF.md,605f0c4,1929-30,original six externally reported judge folders at 22 items each,,,h19.md
 h19-headings,heading-control,h19_gallery.py,fa8c1c8,1929-30,deterministic heading category alone without target ink,,,h19_gallery.md
 h19-agreement,outline-agreement,h19_score.py,4977eb5,1929-30,matched comparison of both readers and the printed cue,,sol-h19-public opus-h19 h19-headings,h19.md
+sol-h20,sol-outlines,h20_packet.py,75b719f,1929-30,continuation in a separate mixed 81-sheet packet with the same reader context,,,h20.md

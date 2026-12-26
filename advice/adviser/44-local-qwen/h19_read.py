@@ -28,11 +28,11 @@ def digest(b):
     return sha256(b).hexdigest()
 
 
-def cases(packet):
+def cases(packet, *, expected=None, count=132):
     raw = (packet/"questions.json").read_bytes()
-    require(digest(raw) == PACKET, "Different questions")
+    require(digest(raw) == (expected or PACKET), "Different questions")
     items = decode(raw)
-    require(set(items) == {f"{i:03d}" for i in range(1, 133)}, "Incomplete packet")
+    require(set(items) == {f"{i:03d}" for i in range(1, count+1)}, "Incomplete packet")
     photos = {}
     def image(key):
         if key not in photos:
@@ -82,8 +82,8 @@ def read(out, server, job):
                 file=fail.relative_to(out).as_posix())
 
 
-def run(packet, out, mode):
-    jobs = cases(packet)
+def run(packet, out, mode, *, expected=None, count=132):
+    jobs = cases(packet, expected=expected, count=count)
     if mode == "prepare":
         ask = Ask(Client(True), None)
         hashes = [digest(ask.body(**req)) for _, req in jobs]
@@ -98,7 +98,7 @@ def run(packet, out, mode):
     start = time.monotonic()
     with ThreadPoolExecutor(max_workers=2) as pool:
         rows = list(pool.map(lambda j: read(out, server, j), jobs))
-    body = dict(packet=PACKET, model=ALIAS, responses=rows)
+    body = dict(packet=expected or PACKET, model=ALIAS, responses=rows)
     if not server.replay:
         save_new(path, body)
     require(path.read_bytes() == encoded(body)+b"\n", "Changed response or packet")
