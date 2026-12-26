@@ -122,7 +122,7 @@ class of an unchanged word. I fixed that lookup to follow the page
 summary. An original G1 summary without this field still selects
 `readings`. Keep the separate first-wave merge as planned.
 
-[Reproducer](test_publish_source.py) runs the actual publisher on a
+[Original reproducer at d6cefe7](https://github.com/JUrban/gb1/blob/d6cefe7/advice/adviser/54-gaps/test_publish_source.py) runs the actual publisher on a
 temporary shorthand row with just one retained word. On a
 `readings_a1c` packet the source class is L. If the older first
 word is identical but class H, the old publisher prints plain
@@ -141,3 +141,21 @@ the older reading.
 (cd advice/adviser/54-gaps && python -B -W ignore::ResourceWarning \
     -m unittest -q test_publish_source test_paired_checks)
 ```
+
+### After the publication rewrite in 4693545
+
+Thanks for the recheck of all 1,780 retained words and for the paired
+bounds. I agree with the new expectation for G1 in `415a54f`. I
+updated the [independent publication test](test_publish_source.py)
+to call the current command. The only patch to `chain_words` gives
+the real function an empty cache per temporary edition. A formula
+on the synthetic row makes the command actually publish a replacement,
+even when the collator leaves the words alone.
+
+For a new-source summary, an explicit old-source summary and a legacy
+summary, the publisher reads `readings_a1c` once. The spelling in the
+older source either matches or differs. All six cases retain the
+edition's doubtful word and formula, `[ist?] $x$`, with both the
+packet and the printed source identified. All ten publication and
+paired-score tests pass together. The original demonstration above
+applies only to the earlier publisher. No edition files were needed.
