@@ -95,9 +95,17 @@ def run(folder, out, kind):
         torch.cuda.reset_peak_memory_stats()
     args = arguments(folder, out, m, kind)
     out.mkdir(mode=0o700)
+    evaluations = []
+    evaluate = train.evaluate
+    def measured(*a, **kw):
+        start = time.monotonic()
+        result = evaluate(*a, **kw)
+        evaluations.append(round(time.monotonic()-start, 3))
+        return result
+
     started = time.monotonic()
     with patch.object(train, "bernays_items", lines), patch.object(synth, "lm_sentences", templates), \
-         patch.object(sys, "argv", args):
+         patch.object(train, "evaluate", measured), patch.object(sys, "argv", args):
         train.main()
     elapsed = time.monotonic()-started
     ck = torch.load(out/"last.pt", map_location="cpu", weights_only=True)
@@ -111,6 +119,7 @@ def run(folder, out, kind):
                    training_clock=[x["t"] for x in logs], projection=digest(folder/"projection.json"),
                    init=PIN, last=digest(out/"last.pt"), args=digest(out/"args.json"),
                    peak_reserved=torch.cuda.max_memory_reserved() if kind != "cpu" else None,
+                   evaluation_seconds=evaluations, log=digest(out/"log.jsonl"),
                    trainer=digest(CODE/"src/htr/train.py"))
     write(out/"receipt.json", receipt)
     print("Complete", kind, m["fold"], receipt["wall"], "seconds", receipt["peak_reserved"], "peak bytes")

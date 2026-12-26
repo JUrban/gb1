@@ -138,3 +138,17 @@ HIP_VISIBLE_DEVICES="" CUDA_VISIBLE_DEVICES="" OMP_NUM_THREADS=4 HTR_THREADS=4 \
 # Run on a free R9700 only
 python -B "$V/fold_train.py" timing --folder "$PRIVATE/f3" --out "$PRIVATE/timing"
 ```
+
+[Treatment of timing results](fold_gate.py) · [Boundary checks](test_fold_gate.py)
+
+Use the training log's rounded clock for the two warm intervals.
+The wrapper times the raw and averaged model evaluations separately
+on the final epoch and reports residual setup and checkpoint time
+together. The preflight checks of training data and model identity
+are outside this timer. Validate the log and output hashes and reject
+a missing, incomplete or different run.
+
+```bash
+(cd "$V" && python -B -m unittest -q test_fold_gate)
+python -B "$V/fold_gate.py" --folder "$PRIVATE/f3" --out "$PRIVATE/timing"
+```
