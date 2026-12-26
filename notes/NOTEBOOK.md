@@ -15572,3 +15572,95 @@ The referee of H39 prefers the chain's word also where the decoded row had the d
 is not repeating the first reading; but it is of the model of the chain's later stages.  The sheet for a person
 (H55) stays as built: *neither* is its own answer apart from *cannot tell*, and I will report by bin with the
 sampling fractions and with this split beside each place's bin.
+
+
+## Four checks the adviser asked for; two of them correct what I wrote (26 Dec 2026, 19:00 UTC)
+
+No reader was started for any of this: all four are counts over files that exist.
+
+### 1. Objections through the drafts of a proof (note 69-convergence): `scholar_loop.py history`
+
+The adviser's point: I counted marks round by round, and a count cannot tell an objection that was answered
+from one that a new referee raises against a sentence nobody touched.  Their case is t18: the same sentence
+gets no, yes, no.  New command, with two tests:
+
+    scholar_loop.py history MEND [MEND2] --last REF [--also I=REF ...] [--show] [--out JSON]
+
+A proof is its drafts (as handed in, mended once, mended twice).  Every line of a referee's table that says no
+is joined to a line of the draft it was written about: by a label of the proof (F17, C2, K08) that stands in
+the line as a word, else by the words of the column "what it cites" (three or more, 60 % of them in the line;
+headings are no steps).  A line of a draft is the same line as one of the draft before when it is the same
+string.  For every mark the script then says whether its line is new or changed in that draft or stood before,
+and what the tables on the draft before said of that very line.
+
+True proofs, the three sources together (17 proofs; counts from the three `history.json`, summed by script):
+
+| after a repair (drafts one and two), marks of the referees | |
+|---|---:|
+| all | 45 |
+| joined to a line of the proof | 35 |
+| on a line new or changed in that draft | 12 |
+| on a line that stood word for word in the draft before, and a table line had said yes to it there | 16 |
+| on a line that stood word for word, of which no table line had spoken | 7 |
+| on a line that stood word for word and was marked in the draft before | 0 |
+
+By source (joined marks after the first repair: new or changed / stood and passed / stood and not spoken of):
+1929/30 1 / 2 / 0, 1927 6 / 7 / 2, 1934 3 / 5 / 4; after the second repair 1929/30 0 / 1 / 0, 1934 2 / 1 / 1.
+The planted proofs of 1929/30 (8): 2 / 4 / 2, and 2 marks on a line marked before.
+
+**What it says.**  After a repair, 23 of the 35 marks that can be placed are objections to sentences the mender
+did not touch, and 16 of them to sentences the referee before had passed.  None is a marked sentence left
+standing.  So the menders do what they are asked, and the marks that remain are mostly the next referee's
+own: a count of marks after mending measures the referee's draw more than the repair.  That is H58 (three
+draws: 10, 6, 3 marks on the same four proofs) seen from the other side, and it is the adviser's finding that
+on unchanged submissions a second model repeats 12 of 22 objections.
+
+The adviser's case is found by the script: in the last draft of t18 one mark stands on a line unchanged since
+the proof was handed in, and the tables say of it *no and yes* (two referees of the first draft), *yes*
+(after the first repair), *no* (after the second).  It is the only such mark in the true proofs of 1929/30;
+1927 has none in its last drafts, 1934 has two marks on unchanged lines, neither marked before.
+
+**Limits.**  Ten of the 45 marks are joined to no line (a referee names a step in its own words).  The join by
+words is rough.  A line that stands unchanged can rest on a program that changed, and "passed" is what a table
+line said that was joined to it, which may have been about another side of the sentence.
+
+**Consequence for the pipeline.**  The unit of stage 10 is the proof with the list of its objections, not the
+round.  A referee of a mended proof should be given the objections on the table and asked of each: answered,
+or open, and by what; and may add its own, which are counted apart.  Whether a mender has finished is then
+the number of *open old* objections, and the new ones measure the referee.  H59 gets the adviser's two
+additions (the two versions of each proof randomised and interleaved for one referee; the paired comparison
+beside the rule).  H60's baseline is split by whether the weak check was named on a marked step (below).
+
+### 2. H40: the plain arm was handed the pages the hidden columns name.  Confirmed, fixed in the builder
+
+The adviser (note 64-replacement) read the builder: the pages from outside a unit were chosen from all five
+columns of a question, also in the arm that is shown only three.  Counted on the folders as they were built:
+93 pages were put under `other/` in 28 of the 30 units, the same in both arms, and **89 of the 93 are named by
+no question of the unit in a column the plain arm sees**.  59 of the 90 questions have such a page; for 57 no
+page they were given is named in a visible column at all.
+
+So in H40 the plain arm did not read the candidates and the reason, but it was handed the comparison the
+questioner had in mind.  My sentence "the two arms write the same word at 83 places" stands as a count; as
+evidence that the answer does not come from the question it is weaker than I wrote, and the report now says
+so.  Not touched: H38 (1934) and the false-question control H42, whose folders have no outside pages (0
+folders with `other/`).  The builder now takes, for each arm, the pages named in the columns that arm is shown
+(`question_pages`, with a test).
+
+### 3. H43: does the binding of *or* and *and* change the count of identities?  No
+
+The checker reads `a & b | c` as (a & b) | c unless `logic.OR_FIRST` is set; on Bernays's pages it is the other
+way.  The four tables of results hold 380 statements in checker syntax; all are read; 43 have both signs; in
+none does the reading change with the switch (the readers wrote the brackets).  As a check of the check, the
+switch does change `a & b | c`.  The identities counted in H43 stand.
+
+### 4. The weak check of t21 was not repaired "unasked" (correction)
+
+At 16:49 I wrote that a mender had repaired three weak checks of t21 without being asked.  The adviser is
+right that this is wrong for the first: the referee's table marks step 6 with the words that K08 does not
+test transitivity for the second relation, so the complaint was **on a marked step**, and the mender answered
+it in its line for step 6.  K10 and K11 are cited by that same step and the mender's line deals with them
+there (a new check for the order of section 2).  So of my four remarks: one on a marked step, two on checks
+that the marked step cites, one apart from any marked step (t18's table of statements), and that one is the
+one still open.  **No case of a repair that nobody asked for remains.**  The sentence in the report is
+changed.  For H60 this splits the baseline: weak checks named on a marked step (the mender is asked about the
+step) and weak checks named only in the report's prose (nobody asks).

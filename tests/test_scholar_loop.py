@@ -233,3 +233,34 @@ def test_mend_join_keeps_an_abstention_apart_from_a_mark():
     T = SL.mend_join(["s1", "s2"], rows, after)
     assert T["second referee on a marked step: neither yes nor no"] == 1 and T["second referee on a marked step: marked again"] == 1
     assert T["second referee: marks on steps that had none"] == 0 and T["second referee: steps entered as neither yes nor no"] == 2
+
+
+def test_link_step_joins_a_table_line_to_the_line_of_the_proof_by_label_or_by_words():
+    proof = ["## Step 1, by hand: the nine equations", "1. S a = (a) != 0, and S is one-to-one: (a) has the only element a.", "* F13-F16: the sum and the product respect ~ and <.", "By F13 the order is total."]
+    assert SL.link_step(["Step 1, 1", "yes", "(a) has the only element a", "no: gives one-to-one only"], proof) == (1, "words")
+    assert SL.link_step(["F13-F16", "yes", "the sum and the product respect the order", "no"], proof) == (2, "label")
+    assert SL.link_step(["Step 9", "yes", "program", "no"], proof) == (None, None)
+    assert SL.link_step(["Step 1", "yes", "by hand the nine equations", "no"], proof)[0] != 0          # a heading is no step
+
+
+def test_proof_history_follows_an_objection_on_an_unchanged_line_through_three_drafts():
+    # the adviser's case (advice/adviser/69-convergence): the same sentence gets no, yes, no
+    keep = "1. S a = (a) != 0, and S is one-to-one: (a) has the only element a."
+    d0 = [keep, "2. The sum respects the order by case."]; d1 = [keep, "2. The sum respects the order: see K3."]; d2 = list(d1)
+    row = lambda v, c="(a) has the only element a": ["Step 1, 1", "yes", c, v]
+    other = lambda v, c: ["Step 2", "yes", c, v]
+    tables = [[("first", [row("yes"), other("no", "the sum respects the order by case")]), ("second", [row("no")])],
+              [("first", [row("yes, citing page 104"), other("yes", "the sum respects the order see K3")])],
+              [("last", [row("no"), other("not decided", "the sum respects the order see K3")])]]
+    T, marks = SL.proof_history([d0, d1, d2], tables)
+    last = [m for m in marks if m["draft"] == 2]
+    assert len(last) == 1 and last[0]["stood_from"] == 0 and last[0]["marked_earlier"] and not last[0]["marked_before"]
+    assert last[0]["said_before"] == {0: ["no", "yes"], 1: ["yes"]}
+    assert T["last draft: marks on a line that stood before and was marked in an earlier draft (an objection that stands)"] == 1
+    assert T["draft 0: marked lines changed or gone in the next draft"] == 1 and T["draft 0: marked lines that stand word for word in the next draft: follows"] == 1
+
+
+def test_the_plain_arm_gets_only_the_pages_its_own_columns_name():
+    c = ["c07", "page 20", "r05, word 3", "Is the word as on page 21?", "as on page 86 / as on pp. 88-89", "page 120 r14 uses it", "3"]
+    assert SL.question_pages(c, informed=False) == {20, 21}
+    assert SL.question_pages(c, informed=True) >= {20, 21, 86, 88, 89, 120}

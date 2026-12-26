@@ -394,6 +394,14 @@ def question_sheet(path, unit, informed, weight):
     return "\n".join(out) + "\n", n
 
 
+def question_pages(c, informed):
+    """The pages a line of questions.tsv names in the columns its reader is shown: page, place and question; in the
+    informed arm also the candidates and the reason.  (Until 26 Dec 2026 both arms got the pages of all five
+    columns: in H40 89 of the 93 pages put under other/ were named only in the two columns the plain arm does
+    not see, so that arm was handed the comparison the questioner had in mind; the adviser's note 64.)"""
+    return named_pages(" ".join(c[1:6] if informed else c[1:4]))
+
+
 def named_pages(t):
     """Page numbers a question names: 'page 86', 'pages 016, 034 and 038', 'pp. 86–88', 'p55/p58', '120 r14'."""
     out = set()
@@ -526,7 +534,7 @@ def cmd_round2(a):
                         where.setdefault(pg["number"], (f"{o}/readers/{uu['reader']}", pg))
             for c in (l.split("\t") for l in open(a.questions, encoding="utf-8").read().split("\n")):
                 if len(c) >= 7 and c[0] == reader and c[6].strip().isdigit() and int(c[6]) >= a.weight:
-                    cnt.update(n_ for n_ in named_pages(" ".join(c[1:6])) if n_ in where and n_ not in mine)
+                    cnt.update(n_ for n_ in question_pages(c, v == "questions") if n_ in where and n_ not in mine)
             extra = [where[n_] for n_, _ in cnt.most_common(a.extra)]
         own = own_patterns([(pg["number"], pg["name"]) for pg in u["pages"]] + [(pg["number"], pg["name"]) for _, pg in extra])
         gal = a.gallery or f"{src}/gallery"; gix, left = link_tree(gal, f"{rd}/gallery", own); gals = [(f"{rd}/gallery", gix, "")]
@@ -1542,6 +1550,8 @@ def main():
     p = sub.add_parser("mendscore"); p.add_argument("mend"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true")
     p.add_argument("--after", help="the folder of the second referees (mendref)"); p.set_defaults(f=cmd_mendscore)
     p = sub.add_parser("ledgerscore"); p.add_argument("out"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_ledgerscore)
+    p = sub.add_parser("history"); p.add_argument("mend", nargs="+"); p.add_argument("--last"); p.add_argument("--also", action="append"); p.add_argument("--show", action="store_true")
+    p.add_argument("--out"); p.set_defaults(f=cmd_history)
     a = ap.parse_args(); a.f(a)
 
 
@@ -2242,6 +2252,117 @@ def programs_answers(lines):
         w = c[1].lower().strip("`* ") if len(c) > 1 else ""
         T[next((k for k in ("mended", "reworded", "kept") if w.startswith(k)), "another wording")] += 1
     return T
+
+
+_HW = lambda t: set(re.findall(r"[A-Za-zÄÖÜäöüß]{3,}|\d+", t.lower()))
+
+
+def link_step(row, lines):
+    """The line of a proof that a referee's table line speaks of: (index, how), how one of `label`, `words`, None.
+    By a label of the proof (letters with digits: F17, C2, K08) that stands in a line as a word; among several such
+    lines, and without such a label, by the words of the column `what it cites` (three or more, 60 % of them in the line)."""
+    cites = _HW(row[2]) if len(row) > 2 else set(); over = [-1 if l.startswith("#") else len(cites & _HW(l)) for l in lines]      # a heading is no step
+    for lab in re.findall(r"(?<![A-Za-z0-9])[A-Za-z]{1,3}\d+[a-z]?(?![A-Za-z0-9])", row[0]):
+        hit = [i for i, l in enumerate(lines) if not l.startswith("#") and re.search(r"(?<![A-Za-z0-9])" + re.escape(lab) + r"(?![A-Za-z0-9])", l)]
+        if hit:
+            return max(hit, key=lambda i: (over[i], -i)), "label"
+    if len(cites) >= 3 and lines:
+        i = max(range(len(lines)), key=lambda i: (over[i], -i))
+        if over[i] >= 0.6 * len(cites):
+            return i, "words"
+    return None, None
+
+
+def proof_history(drafts, tables):
+    """One proof through its drafts.  drafts: d0..dn, each a list of lines; tables[i]: the referees' tables on draft i,
+    a list of (name, rows).  Returns counts and the marks: every line of a table that says no, with the line of the
+    draft it speaks of, whether that line stood word for word in the draft before and whether it was marked there,
+    and what became of it in the next draft.  A line is the same line when it is the same string: a mender who
+    changes one word makes a new line, and a line that stands unchanged can still rest on something that changed."""
+    T = collections.Counter(); marks = []; linked = []
+    for i, d in enumerate(drafts):
+        L = {}                                           # line -> verdicts of the tables on this draft
+        for name, rows in tables[i]:
+            for q in rows:
+                j, how = link_step(q, d)
+                if j is not None:
+                    L.setdefault(d[j], []).append("no" if said_no(q[3]) else "neither" if said_neither(q[3]) else "yes")
+        linked.append(L)
+    for i, d in enumerate(drafts):
+        for name, rows in tables[i]:
+            for q in rows:
+                if not said_no(q[3]):
+                    continue
+                j, how = link_step(q, d); T[f"draft {i}: marks"] += 1; T[f"draft {i}: marks " + (f"joined to a line of the proof by {how}" if how else "not joined to a line")] += 1
+                m = dict(draft=i, table=name, label=q[0], line=d[j] if j is not None else None, how=how); marks.append(m)
+                if j is None:
+                    continue
+                if i > 0:
+                    stood = d[j] in set(drafts[i - 1]); m["stood_before"] = stood
+                    if stood:
+                        v = linked[i - 1].get(d[j], []); was = "no" in v; m["marked_before"] = was
+                        T[f"draft {i}: marks on a line that stood word for word in the draft before: " + ("marked there too" if was else "passed there (a table line said yes)" if "yes" in v else "no table line spoke of it there")] += 1
+                    else:
+                        T[f"draft {i}: marks on a line new or changed in this draft"] += 1
+                    m["stood_from"] = min(k for k in range(i + 1) if d[j] in set(drafts[k]))
+                    # what every table said of this very line in the drafts before (the adviser's case: no, yes, no)
+                    m["said_before"] = {k: sorted(linked[k].get(d[j], [])) for k in range(i) if d[j] in set(drafts[k])}
+                    m["marked_earlier"] = any("no" in v for v in m["said_before"].values())
+                if i + 1 < len(drafts):
+                    stays = d[j] in set(drafts[i + 1]); m["stays"] = stays
+                    if stays:
+                        v = linked[i + 1].get(d[j], []); r = "marked again" if "no" in v else "neither yes nor no" if "neither" in v else "follows" if v else "no table line joined to it"
+                        m["then"] = r; T[f"draft {i}: marked lines that stand word for word in the next draft: {r}"] += 1
+                    else:
+                        T[f"draft {i}: marked lines changed or gone in the next draft"] += 1
+    n = len(drafts) - 1; last = [m for m in marks if m["draft"] == n and m["line"] is not None]
+    T["last draft: marks on a line that stood before and was marked in an earlier draft (an objection that stands)"] = sum(bool(m.get("stood_before") and m.get("marked_earlier")) for m in last) if n else 0
+    T["last draft: marks on a line that stood before and was never marked before"] = sum(bool(m.get("stood_before") and not m.get("marked_earlier")) for m in last) if n else 0
+    T["last draft: marks on a line new or changed in it"] = sum(m.get("stood_before") is False for m in last) if n else 0
+    return T, marks
+
+
+def cmd_history(a):
+    """history MEND [MEND2 ...] --last REF [--also I=REF ...]: the history of every objection across the drafts of a
+    proof (the adviser's note 69-convergence).  MEND folders in the order of the rounds: each holds the draft its
+    mender was given (proof/answer.md), the table handed back (referee/steps.tsv) and the mended draft (answer_v2.md).
+    --last: the referees of the last draft.  --also I=REF: one more folder of referees who read draft I (0 = as handed in).
+    Prints counts; --show prints the marks of the last draft that stand on an unchanged line (labels and lines)."""
+    lines = lambda f: [l.strip() for l in open(f, encoding="utf-8", errors="replace") if l.strip()] if os.path.exists(f) else []
+    also = collections.defaultdict(list)
+    for x in a.also or []:
+        i, f = x.split("=", 1); also[int(i)].append(f)
+    idx = [{x["reader"]: x for x in json.load(open(f"{m}/readers/index.json"))} for m in a.mend]; T = collections.Counter(); out = {}
+    for name, x in idx[0].items():
+        g = "planted" if x.get("planted") else "as handed in"; drafts, tables = [], []
+        for k, m in enumerate(a.mend):
+            d = f"{m}/readers/{name}"
+            if name not in idx[k] or not os.path.exists(f"{d}/done.txt") or not os.path.exists(f"{d}/answer_v2.md"):
+                break
+            if not drafts:
+                drafts.append(lines(f"{d}/proof/answer.md"))
+            tables.append([(f"{m} (handed back)", _steps(f"{d}/referee/steps.tsv")[0])]); drafts.append(lines(f"{d}/answer_v2.md"))
+        if not drafts:
+            T[f"{g}: proofs without a mended draft"] += 1; continue
+        tables.append([])
+        for i in range(len(drafts)):
+            for f in also.get(i, []) + ([a.last] if i == len(drafts) - 1 and a.last else []):
+                rows = _steps(f"{f}/readers/{name}/steps.tsv")[0] if os.path.exists(f"{f}/readers/{name}/done.txt") else []
+                if rows and all(rows != r for _, r in tables[i]):          # the table handed back is a copy of one of these
+                    tables[i].append((f, rows))
+        t, marks = proof_history(drafts, tables); T[f"{g}: proofs"] += 1; T[f"{g}: proofs with {len(drafts)} drafts"] += 1
+        for k, v in t.items():
+            T[f"{g}: {k}"] += v
+        stands = [m for m in marks if m["draft"] == len(drafts) - 1 and m.get("stood_before")]
+        T[f"{g}: proofs whose last draft has a mark on an unchanged line"] += bool(stands); out[name] = marks
+        if a.show:
+            for m in stands:
+                said = "; ".join(f"draft {k}: {', '.join(v) or 'no table line'}" for k, v in m["said_before"].items())
+                print(f"   {name}: [{m['label'][:40]}] stood since draft {m['stood_from']} ({said}): {m['line'][:120]}")
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    if a.out:
+        json.dump(dict(counts=dict(T), marks=out), open(a.out, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
 
 
 def cmd_mendscore(a):

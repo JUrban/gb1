@@ -145,7 +145,10 @@ the expected readings, in the *plain* arm the place only.
 *Measured (H40, 1929/30).*  60 readers, 5.1 million tokens.  Both arms decide 85 of 90 questions and agree on 84.
 At 82 of 90 questions the answer is a change on a transcribed row, and the two arms write the same word at 83
 places.  That is one family agreeing with itself, so every such place carries the mark **read alike twice**, and
-nothing more.
+nothing more.  And the plain arm was less plain than intended: it was not shown the candidates and the reason,
+but 89 of the 93 pages it was handed from outside its unit were chosen by those two columns (counted on the
+folders, 26 Dec; the adviser's note 64).  The builder now gives each arm the pages named in the columns it is
+shown; the 1934 round and the control below had no outside pages.
 *Control (H42).*  Fifteen writers made 45 questions that argue for a wrong word, in the form of the real ones;
 fifteen fresh readers answered them.  The transcription stood 45 times.  So agreement with a question is not
 produced by the question; but a false question's word is on average closer in spelling to the true one than a
@@ -528,6 +531,7 @@ scholar_loop.py mend REF MEND                                         # one mend
 scholar_loop.py mendref MEND MREF                                     # folders for new referees (second brief), without the first referee's files
 scholar_loop.py mendscore MEND --rerun --show --after MREF           # by original mark: answered how; verdicts and marks of the new referee
 scholar_loop.py mendjoin MEND MREF JOIN ; scholar_loop.py mendjoinscore JOIN   # a reader joins the two tables (brief scholar_mendjoin.md); marked again or not
+scholar_loop.py history MEND [MEND2] --last MREF2 --also 1=MREF --show   # every mark through the drafts: on a changed line, or on one that stood (and what was said of it before)
 scholar_loop.py falsemark REF FM                                      # writers of one false mark for each true proof (brief scholar_falsemark.md)
 scholar_loop.py mend REF MENDF --false FM ; scholar_loop.py mendscore MENDF --rerun    # read the false marks yourself first
 scholar_loop.py mendref MEND MREF --labels                           # built, not adopted (H57): the referee keeps the first table's labels, no join needed
@@ -648,9 +652,12 @@ referees are a seventh of that and produce the only proofs that anyone but their
   tables (`mendjoin`).  Giving the referee the labels removes that need but may make it milder (H57); the
   control, a second draw without labels on the same proofs, has not been run.
 * **Weak programs are not asked about.**  A referee is asked how many of the writer's checks test less than they
-  say; the mender is asked about the marked *steps* only.  It reads the referee's report and may repair a weak
-  check unasked (on the two 1929/30 proofs with such remarks, three of four were, by my reading), but nothing
-  asks for it, answers it line by line or scores it, and the largest case slipped through twice.  By proof and by
+  say; the mender is asked about the marked *steps* only.  Where a referee names the weak check on a marked step,
+  the mender answers it with the step (so on t21 of 1929/30: one check named on the marked step and two cited by
+  it, all three dealt with in the mender's line for that step).  A weak check named only in the prose of the
+  report is not asked about, not answered line by line and not scored, and the one such case I read (t18's table
+  of statements) slipped through twice.  I had called the repairs on t21 "unasked"; they were not (corrected
+  26 Dec after the adviser's note 69).  By proof and by
   script: of the 13 round-one proofs whose first referee names a weak program, 12 still carry such a remark from
   the referee of the mended proof (a different referee, and possibly about another program); in round two, 7
   of 9 (`mendscore --after` prints these lines).  In one proof of 1929/30 a dozen checks print `derived: …`
