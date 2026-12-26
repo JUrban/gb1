@@ -133,3 +133,4 @@ q4-image-size,image-sizing,vision_size.py,60dbb1a,1929-30,preflight of all 2324 
 q4-compact-labels-size,prompt-sizing,compact_labels.py,22925d5,1929-30,all original choices in replacement form with shorter number labels,,a1-dev a1-fold0 a1-forward2,compact-labels.md
 q4-labels,qwen4-cpu-choice,labels_reader.py,22925d5,1929-30,forward whole-line choice with shorter labels and reversible replacements,0,a1-forward2,compact-labels.md
 sol-h25,sol-outlines,h25_packet.py,ff35794,1929-30,independent context in a new 56-sheet address space,,,h25.md
+q4-labels-paired,labels-paired,labels_eval.py,4c126a4,1929-30,word changes and timing for reversible replacements with shorter labels,,a1-forward2 q4-forward2 q4-labels,compact-labels.md

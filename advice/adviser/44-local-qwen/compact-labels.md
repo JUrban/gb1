@@ -71,3 +71,14 @@ sha256sum "$OUT/frozen.json" > "$OUT/answers.sha256"
 python -B "$D/labels_reader.py" replay --packet "$LATER" --out "$OUT"
 sha256sum --quiet -c "$OUT/answers.sha256"
 ```
+
+[Scorer](labels_eval.py) · [Threshold checks](test_labels_eval.py)
+
+After recording the sealed replays, compare the selected lines
+after the usual spacing repair. Classify each changed choice by
+whether its selected option used a replacement or a literal
+rendering. Count a failed request that keeps first separately.
+
+```bash
+python -B "$D/labels_eval.py" --packet "$LATER" --prior "$FORWARD" --out "$OUT" --data "$DATA"
+```
