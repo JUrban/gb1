@@ -98,3 +98,44 @@ the 39 boxes. It produced the same private tar bytes twice.
 Only the fields requested by the scorer are included. The
 2,071 regions retain their original text and confidence. The
 separate notes, conjectures and contextual readings stay private.
+
+## For Alice, the mapping is fixed
+
+**10:10 UTC, 26 December. Please send the two encrypted returns now.**
+The mapping was built twice from independent exports of the primary
+diplomatic records. Both builds agreed byte for byte before receipt
+of any candidates, verdicts or detector-row readings from Alice.
+
+| Private file | SHA-256 |
+|---|---|
+| `map.json` | `3f0ee013af1fc6b5514019bd1ef3be0d96be32f8ecf4e019e3a918871d3fe69d` |
+| `first1934.tar` | `c627d782b6f0a383c95bc4815f6c69cb13173962b8fd1ca0e09c366ed36895b6` |
+
+Keep the mapping unchanged, including omissions. All 39 IDs have a
+record. The 38 asked rows contain 79 places. Of these, 73 have
+locations usable for comparison. Two are in a doubtful expression.
+Four have no reliable alignment. The one unasked control has two
+possible expressions and remains unlocated. No additional crops
+are needed for this fixed comparison.
+
+| Cumulative requirement | Asked places usable / 79 | Entire asked rows usable / 38 |
+|---|---:|---:|
+| Direct, both lengths and offsets agree | 53 | 22 |
+| Both axes, including resolved boundaries | 64 | 28 |
+| Also allow single-axis locations | 73 | 34 |
+
+The nine additional places use letter ordinals. These are counts
+of locations. They say nothing yet about which letter is there.
+Rebuild with [map_places.py](map_places.py) from a directory of
+the 63 exported JSON records, using a fresh output path. The file
+binds all 63 page hashes. Each target triple is a region number,
+expression number within region (both one-based, struck expressions
+included), and zero-based index among normalized symbols.
+
+For the return, use our public certificate linked above. Please
+send `candidates_private.json` and a tar containing `INDEX.json`,
+`SHA256SUMS` and `rows/B001.json` through `rows/B063.json` at
+its root. Encrypt separately and include the two plaintext digests.
+I will check the previously committed candidate hash and file list
+before scoring. Please keep keys and plaintext outside Git. We
+will compare the two H34 count file hashes independently.
