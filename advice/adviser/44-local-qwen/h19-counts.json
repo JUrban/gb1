@@ -1,0 +1,272 @@
+{
+  "agreement": {
+    "common_decisions": {
+      "both_transcription": 5,
+      "common": 43,
+      "exact_upper": "609/435461",
+      "excess": 0.167658,
+      "expected": 0.692807,
+      "matches": 37,
+      "observed": 0.860465,
+      "table": [
+        [
+          32,
+          5
+        ],
+        [
+          1,
+          5
+        ]
+      ],
+      "upper": 0.00139852
+    },
+    "coverage": [
+      [
+        32,
+        5,
+        3
+      ],
+      [
+        1,
+        5,
+        0
+      ],
+      [
+        0,
+        3,
+        1
+      ]
+    ],
+    "n": 50,
+    "order": [
+      "chain",
+      "transcription",
+      "undecided"
+    ]
+  },
+  "control": {
+    "fair_tie_expectation": 6.5,
+    "heading": [
+      2,
+      5,
+      9
+    ],
+    "n": 16,
+    "sides": {
+      "opus": [
+        14,
+        0,
+        2
+      ],
+      "sol": [
+        13,
+        2,
+        1
+      ]
+    },
+    "where_heading_secondary": {
+      "opus": [
+        5,
+        0,
+        0
+      ],
+      "sol": [
+        5,
+        0,
+        0
+      ]
+    },
+    "where_heading_tied": {
+      "opus": [
+        7,
+        0,
+        2
+      ],
+      "sol": [
+        6,
+        2,
+        1
+      ]
+    }
+  },
+  "h-true": {
+    "fair_tie_expectation": 18.5,
+    "heading": [
+      6,
+      2,
+      25
+    ],
+    "n": 33,
+    "sides": {
+      "opus": [
+        28,
+        2,
+        3
+      ],
+      "sol": [
+        24,
+        3,
+        6
+      ]
+    },
+    "where_heading_secondary": {
+      "opus": [
+        2,
+        0,
+        0
+      ],
+      "sol": [
+        1,
+        1,
+        0
+      ]
+    },
+    "where_heading_tied": {
+      "opus": [
+        20,
+        2,
+        3
+      ],
+      "sol": [
+        18,
+        2,
+        5
+      ]
+    }
+  },
+  "planted": {
+    "fair_tie_expectation": 36.0,
+    "heading": [
+      9,
+      3,
+      54
+    ],
+    "n": 66,
+    "sides": {
+      "opus": [
+        55,
+        3,
+        8
+      ],
+      "sol": [
+        50,
+        5,
+        11
+      ]
+    },
+    "where_heading_secondary": {
+      "opus": [
+        3,
+        0,
+        0
+      ],
+      "sol": [
+        2,
+        1,
+        0
+      ]
+    },
+    "where_heading_tied": {
+      "opus": [
+        43,
+        3,
+        8
+      ],
+      "sol": [
+        40,
+        4,
+        10
+      ]
+    }
+  },
+  "reversed": {
+    "fair_tie_expectation": 25.0,
+    "heading": [
+      5,
+      5,
+      40
+    ],
+    "n": 50,
+    "sides": {
+      "opus": [
+        40,
+        6,
+        4
+      ],
+      "sol": [
+        33,
+        13,
+        4
+      ]
+    },
+    "where_heading_secondary": {
+      "opus": [
+        3,
+        2,
+        0
+      ],
+      "sol": [
+        0,
+        5,
+        0
+      ]
+    },
+    "where_heading_tied": {
+      "opus": [
+        32,
+        4,
+        4
+      ],
+      "sol": [
+        29,
+        8,
+        3
+      ]
+    }
+  },
+  "t-true": {
+    "fair_tie_expectation": 17.5,
+    "heading": [
+      3,
+      1,
+      29
+    ],
+    "n": 33,
+    "sides": {
+      "opus": [
+        27,
+        1,
+        5
+      ],
+      "sol": [
+        26,
+        2,
+        5
+      ]
+    },
+    "where_heading_secondary": {
+      "opus": [
+        1,
+        0,
+        0
+      ],
+      "sol": [
+        1,
+        0,
+        0
+      ]
+    },
+    "where_heading_tied": {
+      "opus": [
+        23,
+        1,
+        5
+      ],
+      "sol": [
+        22,
+        2,
+        5
+      ]
+    }
+  }
+}
