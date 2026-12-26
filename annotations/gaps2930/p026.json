@@ -6,7 +6,7 @@
   "16": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "aus $\\underline{(\\overline{A} \\to \\overline{B}) \\to (B \\to A)}$",
+   "text": "aus<sup>?</sup> $\\underline{(\\overline{A} \\to \\overline{B}) \\to (B \\to A)}$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -18,7 +18,7 @@
   "17": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "leitet man zunächst ab: $\\overline{B} \\to (B \\to A)$,",
+   "text": "leitet<sup>?</sup> man zunächst ab: $\\overline{B} \\to (B \\to A)$,",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -108,7 +108,7 @@
   "30": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$(A \\to B) \\to (\\overline{\\overline{A}} \\to \\overline{\\overline{B}})$ mit Hilfe von i 4).",
+   "text": "$(A \\to B) \\to (\\overline{\\overline{A}} \\to \\overline{\\overline{B}})$ mit Hilfe von i<sup>?</sup> 4<sup>?</sup>).",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

@@ -33,7 +33,7 @@
   "05": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\varphi(f, w, f) = \\beta$ koeffizientenbestimmung. es bleiben in der",
+   "text": "$\\varphi(f, w, f) = \\beta$ koeffizientenbestimmung<sup>?</sup>. es bleiben in der",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -45,7 +45,7 @@
   "06": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\vdots$ [$\\varphi(w, w, w) = \\zeta$?] konjunktiven Normalform nur die Glieder mit den Koeffizienten",
+   "text": "$\\vdots$ [$\\varphi(w, w, w) = \\zeta$?] konjunktiven Normalform nur die Glieder mit den Koeffizienten<sup>?</sup>",
    "formulas": 2,
    "doubtful_formulas": 1,
    "marks_left": 0,

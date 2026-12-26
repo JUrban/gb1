@@ -6,7 +6,7 @@
   "03": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$(u)(A(u) \\to y \\varepsilon u)$ so dass man erhält:",
+   "text": "$(u)(A(u) \\to y \\varepsilon u)$ so<sup>?</sup> dass man erhält<sup>?</sup>:",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -84,7 +84,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$(0), \\dots$ Durchschnitt aller Mengen von dieser Eigenschaft.",
+   "text": "$(0), \\dots$ Durchschnitt aller Mengen von dieser<sup>?</sup> [Eigenschaft.?]",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -96,7 +96,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "eine Menge heißt „endliche Zahl“, wenn sie zu diesem Durchschnitt gehört. [$\\mathfrak{N}$?].",
+   "text": "eine Menge heißt „endliche Zahl“, wenn sie zu diesem<sup>?</sup> Durchschnitt gehört. [$\\mathfrak{N}$?].",
    "formulas": 1,
    "doubtful_formulas": 1,
    "marks_left": 0,
@@ -108,7 +108,7 @@
   "16": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "„nächstfolgende von $a$: „ $(a)$“.",
+   "text": "„nächstfolgende<sup>?</sup> von $a$: „ $(a)$“.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

@@ -6,7 +6,7 @@
   "07": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "¤ von 0 bis 1 einschließlich der Grenzen.",
+   "text": "¤ von 0<sup>?</sup> bis 1 einschließlich der Grenzen<sup>?</sup>.",
    "formulas": 0,
    "doubtful_formulas": 0,
    "marks_left": 1,
@@ -129,7 +129,7 @@
   "26": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$C - A$. dann aber ergibt der gesamte Ausdruck 0, da $B - A \\geq C - A$.)",
+   "text": "$C - A$. dann aber ergibt der gesamte Ausdruck 0<sup>?</sup>, da $B - A \\geq C - A$.)",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

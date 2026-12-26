@@ -67,7 +67,7 @@
   "10": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "Vertauschung: $(x)(y)(z)A(x,y,z) \\to (y)(z)A(a,y,z)$",
+   "text": "Vertauschung<sup>?</sup>: $(x)(y)(z)A(x,y,z) \\to (y)(z)A(a,y,z)$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -169,7 +169,7 @@
   "26": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "Voraussetzung $a$ kommt in der Ausgangsformel nur an den argumentstellen vor, und $x$ kommt darin nicht vor.",
+   "text": "Voraussetzung $a$ kommt in der Ausgangsformel nur an<sup>?</sup> den argumentstellen<sup>?</sup> vor, und $x$ kommt<sup>?</sup> darin nicht vor.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

@@ -6,7 +6,7 @@
   "06": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "Beziehung von III zu dem vorher betrachteten System ¤.",
+   "text": "Beziehung von III zu dem vorher<sup>?</sup> betrachteten<sup>?</sup> System ¤<sup>?</sup>.",
    "formulas": 0,
    "doubtful_formulas": 0,
    "marks_left": 1,
@@ -76,7 +76,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$A \\to A \\circ B$ dazu die entsprechenden",
+   "text": "$A \\to A \\circ B$ dazu die entsprechenden<sup>?</sup>",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -110,7 +110,7 @@
   "17": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "¤ oder Verknüpfungen,",
+   "text": "¤ oder<sup>?</sup> Verknüpfungen<sup>?</sup>,",
    "formulas": 0,
    "doubtful_formulas": 0,
    "marks_left": 1,

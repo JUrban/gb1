@@ -79,6 +79,13 @@ for a reader without the photograph.  A first form that also showed the judge th
 answered its test from the typed rows alone (65 of 66).  The stage needs no transcription: the references are the
 manuscript's own formulas on which two readers agree.
 
+**The probability of a word, and the doubt mark** (`scripts/newwords.py`, `reports/newwords.md`; 26 Dec 2026; no reader).
+Each word of the final reading has a probability from a table fitted on held-out folds: by where the word comes
+from and what the image reader did with it, and, since 26 Dec, by whether its spelling occurs in the transcription
+the gallery was cut from.  A word without a labelled outline is right 76 % of the time on the folds, the others
+92 %.  Printed plain from 0.80, with a raised question mark from 0.60, as `[Wort?]` below.  Tested on nine pages
+outside the fit; applied to the rows of the 1929/30 manuscript without transcription only.
+
 **A word judge without a sentence** (`scripts/outline_sheets.py`; H19 in the notebook; not a stage of the chain,
 an instrument beside it).  Where two readings have different words at one outline, a judge (Opus) is shown the outline
 alone, cut out of its row at the place a forced alignment gives, and labelled outlines of both words from other

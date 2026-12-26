@@ -6,7 +6,7 @@
   "06": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$A \\to B$ Beispiel: alle Menschen sind sterblich",
+   "text": "$A \\to B$ Beispiel<sup>?</sup>: alle<sup>?</sup> Menschen<sup>?</sup> sind sterblich<sup>?</sup>",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -27,7 +27,7 @@
   "08": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$+(B)$ es gibt Menschen",
+   "text": "$+(B)$ es gibt Menschen<sup>?</sup>",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

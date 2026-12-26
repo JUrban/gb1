@@ -6,7 +6,7 @@
   "08": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "und der Formel $A \\to (B \\to A)$ erhalten wir ferner",
+   "text": "und der Formel $A \\to (B \\to A)$ erhalten wir<sup>?</sup> ferner",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -27,7 +27,7 @@
   "10": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "indem wir für $A$ Einsetzen $A \\to (B \\to A)$ und für $B$ [Einsetzen?] $C$,",
+   "text": "indem<sup>?</sup> wir für $A$ Einsetzen $A \\to (B \\to A)$ und für $B$ [Einsetzen?] $C$,",
    "formulas": 4,
    "doubtful_formulas": 0,
    "marks_left": 0,

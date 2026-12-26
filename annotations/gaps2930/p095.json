@@ -39,7 +39,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$(x) \\mathfrak{A}(x)$ die gewünschte Formel. andrerseits erhalten wir aus dieser $(x) \\mathfrak{A}(x)$,",
+   "text": "$(x) \\mathfrak{A}(x)$ die gewünschte<sup>?</sup> Formel. andrerseits erhalten wir aus dieser $(x) \\mathfrak{A}(x)$,",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -61,7 +61,7 @@
   "18": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "für $A(c)$ Einsetzen $\\mathfrak{A}(c)$, weil $(x)(\\mathfrak{A}(x) \\to \\mathfrak{A}(x))$ ableitbar ist.",
+   "text": "für $A(c)$ Einsetzen<sup>?</sup> $\\mathfrak{A}(c)$, weil $(x)(\\mathfrak{A}(x) \\to \\mathfrak{A}(x))$ ableitbar ist.",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -113,7 +113,7 @@
   "25": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "vorausgesetzt, dass die Formelvariable $A$ [mit?] drei Argumenten nicht in $\\mathfrak{A}(x,u,v)$ vorkommt.",
+   "text": "vorausgesetzt<sup>?</sup>, dass die Formelvariable $A$ [mit?] drei Argumenten<sup>?</sup> nicht in $\\mathfrak{A}(x,u,v)$ vorkommt<sup>?</sup>.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

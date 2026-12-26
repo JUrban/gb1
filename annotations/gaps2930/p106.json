@@ -6,7 +6,7 @@
   "04": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "was heißt „der Wert von $b$ für $x$ ist $y$“",
+   "text": "was heißt „der<sup>?</sup> Wert von $b$ für $x$ ist $y$“",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -42,7 +42,7 @@
   "07": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "Sätze: wenn $\\mathfrak{A}(x, y, z)$ eine Aussage ist, die bei festem $x, y$,",
+   "text": "Sätze<sup>?</sup>: wenn $\\mathfrak{A}(x, y, z)$ eine Aussage ist, die bei festem $x, y$,",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -53,7 +53,7 @@
   "08": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "die Zahlen sind, für eine und nur eine Zahl $z$ erfüllt ist und wenn $a$",
+   "text": "die Zahlen sind, für eine und nur eine Zahl $z$ erfüllt ist und wenn<sup>?</sup> $a$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -66,7 +66,7 @@
   "09": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$n$ eine Zahl ist, so gibt es eine Funktion, die im Bereich der Zahlen bis $n$ definiert ist,",
+   "text": "$n$ eine Zahl ist, so gibt es eine Funktion, die im Bereich der Zahlen bis<sup>?</sup> $n$ definiert<sup>?</sup> ist,",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -79,7 +79,7 @@
   "10": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "die für $0$ den Wert $a$ hat und für alle $y$, wo noch $(y)$ zum",
+   "text": "die für $0$ den Wert $a$ hat und für alle $y$, wo noch $(y)$ zum<sup>?</sup>",
    "formulas": 4,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -90,7 +90,7 @@
   "11": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "Definitionsbereich gehört, die Bedingung erfüllt, dass für die zu $y$ und $(y)$ die",
+   "text": "Definitionsbereich gehört, die Bedingung erfüllt, dass für die zu<sup>?</sup> $y$ und $(y)$ die",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -103,7 +103,7 @@
   "12": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "zugehörigen Funktionswerte $f(y), f((y))$ in der Beziehung [stehen:?] $\\mathfrak{A}(y, f(y), f((y)))$.",
+   "text": "zugehörigen<sup>?</sup> Funktionswerte<sup>?</sup> $f(y), f((y))$ in der Beziehung [stehen:?] $\\mathfrak{A}(y, f(y), f((y)))$.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -116,7 +116,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "Definition von „Zahl bis $x$“: „¤ gehört als Element zu",
+   "text": "Definition von „Zahl bis $x$“: „¤<sup>?</sup> gehört als Element zu",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

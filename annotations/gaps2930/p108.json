@@ -24,7 +24,7 @@
   "16": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "scheiden die „mengen- Dinge“; diese sind $A$ - Dinge",
+   "text": "scheiden<sup>?</sup> die „mengen- Dinge“; diese sind $A$ - Dinge",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -62,7 +62,7 @@
   "24": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "existenzaxiome: 1) $(Ex) (A(x) \\& (y) (A(y) \\to \\overline{y \\varepsilon x}))$: „ $0$“.",
+   "text": "existenzaxiome<sup>?</sup>: 1) $(Ex) (A(x) \\& (y) (A(y) \\to \\overline{y \\varepsilon x}))$: „ $0$“.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

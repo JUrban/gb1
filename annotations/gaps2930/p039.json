@@ -6,7 +6,7 @@
   "10": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "[betreffenden?] $a_k$ zur [Ding?] gehören und die für $k \\geq 6$ sind auch erfüllt, weil",
+   "text": "[betreffenden?] $a_k$ zur [Ding?] gehören und die für $k \\geq 6$ sind auch erfüllt<sup>?</sup>, weil",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

@@ -40,7 +40,7 @@
   "10": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "„ $z$ ist das Paar, welches $x$ als erstes, $y$ als zweites Element hat“.",
+   "text": "„ $z$ ist das Paar, welches $x$ als erstes<sup>?</sup>, $y$ als zweites<sup>?</sup> Element hat“.",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -96,7 +96,7 @@
   "21": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "Identität „ $=$“ für $A$ und $B$ - Dinge. $\\Phi(a,b,c) \\& b = b' \\to \\Phi(a,b',c)$",
+   "text": "Identität<sup>?</sup> „ $=$“ für $A$ und $B$ - Dinge. $\\Phi(a,b,c) \\& b = b' \\to \\Phi(a,b',c)$",
    "formulas": 4,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -125,7 +125,7 @@
   "28": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "( $\\Gamma$ -dinge",
+   "text": "( $\\Gamma$ -dinge<sup>?</sup>",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -136,7 +136,7 @@
   "29": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "1) zu jedem $A$ - Dinge gibt es eine Menge, welche dieses Ding als einziges",
+   "text": "1) zu jedem<sup>?</sup> $A$ - Dinge gibt es eine Menge, welche dieses Ding als einziges",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

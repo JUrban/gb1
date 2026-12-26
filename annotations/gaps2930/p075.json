@@ -89,7 +89,7 @@
   "16": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "(2a) $(Ex) \\overline{A(x)} \\to \\overline{(x)} A(x)$ (2a), (2b) zusammen geben",
+   "text": "(2a) $(Ex) \\overline{A(x)} \\to \\overline{(x)} A(x)$ (2a), (2b) zusammen geben<sup>?</sup>",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

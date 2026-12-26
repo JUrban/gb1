@@ -51,7 +51,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$(A \\vee B_1) \\& (A \\vee B_2) \\sim A \\vee (B_1 \\& B_2)$ usw.",
+   "text": "$(A \\vee B_1) \\& (A \\vee B_2) \\sim A \\vee (B_1 \\& B_2)$ usw<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

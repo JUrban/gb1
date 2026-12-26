@@ -283,7 +283,7 @@ def build_page(page: int, manifest: dict, readings: dict | None = None, ctx: dic
         if fns:
             L.append("Footnotes of the transcriber: " + "; ".join("{Ed.: " + re.sub(r"\\ed[lr]\\?", "", f["t"]).strip() + "} (after “" + render(toks, range(max(0, f["at"] - 3), f["at"])) + "”)" for f in fns) + "\n")
         if mr and mr["e"]:
-            L.append("Machine proposals for the untranscribed lines (see block G; `[Wort?]` doubtful, `⟨Wort?⟩` very doubtful, `¤` a formula "
+            L.append("Machine proposals for the untranscribed lines (see block G; `Wort`<sup>?</sup> a word that is right about seven times in ten, most often one the readers had no labelled outline of; `[Wort?]` doubtful, `⟨Wort?⟩` very doubtful, `¤` a formula "
                      "not read, `$…$` a formula typed by the chain's second pass, `[$…$?]` one of which a reader was unsure or which two readers typed differently):\n")
             L += mr["e"] + [""]
         L.append("## F. English translation\n")
@@ -299,7 +299,7 @@ def build_page(page: int, manifest: dict, readings: dict | None = None, ctx: dic
     else:
         L.append("No expert transcription.\n")
         if mr and mr["e"]:
-            L.append("Machine proposals (see block G; `[Wort?]` doubtful, `⟨Wort?⟩` very doubtful, `¤` a formula not read, `$…$` a formula "
+            L.append("Machine proposals (see block G; `Wort`<sup>?</sup> a word that is right about seven times in ten, most often one the readers had no labelled outline of; `[Wort?]` doubtful, `⟨Wort?⟩` very doubtful, `¤` a formula not read, `$…$` a formula "
                      "typed by the chain's second pass, `[$…$?]` one of which a reader was unsure or which two readers typed differently):\n")
             L += mr["e"] + [""]
         L.append("## F. English translation\n")
@@ -366,7 +366,7 @@ def main():
         head = ["# Hs 973:212 — index of pages\n",
                 "Lines: with transcription (T), shorthand without transcription (U), formula lines outside the transcription (F). "
                 "Machine proposals exist for U lines only; their words are counted by confidence class "
-                "(H ≥ 0.90, M ≥ 0.60, L ≥ 0.30, U < 0.30; see `reports/calibration.md`).  The last column counts the formulas that the "
+                "(H ≥ 0.90, M ≥ 0.60, L ≥ 0.30, U < 0.30; see `reports/calibration.md`; a word of class M under 0.80 is printed with a raised question mark, `reports/newwords.md`).  The last column counts the formulas that the "
                 "chain's second pass typed in rows without transcription, U and F alike, from the photograph (two readers; "
                 "`reports/gaps2930.md`); *doubtful* are those the two readers did not type alike or the first was unsure of.\n",
                 "| page | state | T | U | F | lines with a machine proposal | proposal words by class | formulas typed in rows without transcription |", "|---|---|---|---|---|---|---|---|"]

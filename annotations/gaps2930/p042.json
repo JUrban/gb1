@@ -37,7 +37,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "man beachte, dass die Formel $(B \\to A) \\to ((C \\to A) \\to (B \\vee C \\to A))$",
+   "text": "man beachte<sup>?</sup>, dass<sup>?</sup> die Formel $(B \\to A) \\to ((C \\to A) \\to (B \\vee C \\to A))$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -49,7 +49,7 @@
   "16": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "bei der entsprechenden Einsetzung $A = f, \\ B = a, \\ C = b$",
+   "text": "bei der entsprechenden<sup>?</sup> Einsetzung $A = f, \\ B = a, \\ C = b$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

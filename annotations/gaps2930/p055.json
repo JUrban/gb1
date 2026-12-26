@@ -78,7 +78,7 @@
   "12": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "dazu: Axiome der Gleichheit $a = a$",
+   "text": "dazu: Axiome<sup>?</sup> der Gleichheit<sup>?</sup> $a = a$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

@@ -6,7 +6,7 @@
   "02": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "der Übergang von $\\mathfrak{A}(a)$ zu $(x)\\mathfrak{A}(x)$ durch vorsetzen von $A \\vee \\overline{A}$,",
+   "text": "der Übergang von $\\mathfrak{A}(a)$ zu $(x)\\mathfrak{A}(x)$ durch vorsetzen<sup>?</sup> von $A \\vee \\overline{A}$,",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -59,7 +59,7 @@
   "10": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\sum_{n} \\sum_{n} \\varphi(n,n)$ wäre sinnlos.",
+   "text": "$\\sum_{n} \\sum_{n} \\varphi(n,n)$ wäre<sup>?</sup> sinnlos<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -80,7 +80,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "bedeuten $\\sum_{n} \\sum_{m} (n+2m)^n$",
+   "text": "bedeuten<sup>?</sup> $\\sum_{n} \\sum_{m} (n+2m)^n$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -161,7 +161,7 @@
   "24": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "[unselbstständiger?] Bestandteil. $(x)\\mathfrak{A}(x)$ eigentlich nur eine Aussage über $\\mathfrak{A}$",
+   "text": "[unselbstständiger?] Bestandteil. $(x)\\mathfrak{A}(x)$ eigentlich<sup>?</sup> nur eine Aussage über $\\mathfrak{A}$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -174,7 +174,7 @@
   "25": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": ". $\\Pi(\\mathfrak{A})$ dieses Symbol würde aber keine Einsetzung gestatten bei",
+   "text": ". $\\Pi(\\mathfrak{A})$ dieses Symbol würde aber keine Einsetzung gestatten<sup>?</sup> bei",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

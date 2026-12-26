@@ -33,6 +33,13 @@ Working notes with every experiment, dead end and decision are in
   transcription (`notes/transcription_doubts.md`), 2 another way of typing the same ink and 1 a reader's miss.
   The same pass's changes to the *words* are not shown to help on the controls and are marked as one reader's.
   The 36 rows whose words changed have English again.  Nobody has checked these rows against the manuscript.
+  **Words the readers had no labelled outline of now carry a doubt mark** (`reports/newwords.md`, 26 Dec): a word
+  whose spelling occurs nowhere in the transcription is right 76 % of the time on the folds, the others 92 %.
+  With that in each word's probability, on nine pages kept out of the fit the plain-printed words differ from
+  the transcription at 5.9 % (before 8.1 %) and the marked ones at 31 %; 576 of the 3,330 words of the machine
+  proposals carry the mark.  No word is changed by it.  Five ways of adding a reader's vote, counted on stored
+  readings, find at most one in eight of the remaining differences, and at six in ten of them an independent
+  reader of the ink has the chain's word, not the transcription's.
   The same readers, given 241 rows the expert *has* transcribed, list 45 formulas that two readers of two models
   typed alike and not as the transcription: 27 are slips of the transcription (15 seen in the photograph, 12
   unbalanced or garbled as typed), 12 another way of typing, 6 undecided; about one formula in nine of four or

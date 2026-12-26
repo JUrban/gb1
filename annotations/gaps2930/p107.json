@@ -6,7 +6,7 @@
   "04": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "dann ist $a + n$ dasjenige Ding, welches als zweites Element zusammen mit $n$",
+   "text": "dann ist $a + n$ dasjenige<sup>?</sup> Ding, welches als zweites Element zusammen mit $n$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -19,7 +19,7 @@
   "05": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "in einem Paar $(n, f(n))$ (für dieses $a$ und $\\mathfrak{A}$ auftritt.",
+   "text": "in einem Paar $(n, f(n))$ (für dieses $a$ und $\\mathfrak{A}$ auftritt<sup>?</sup>.",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -33,7 +33,7 @@
   "07": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "wählen wir nun für $\\mathfrak{A}(x, y, z) : z = y + b$",
+   "text": "wählen<sup>?</sup> wir nun für $\\mathfrak{A}(x, y, z) : z = y + b$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -59,7 +59,7 @@
   "12": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$a \\leq b$. Abkürzung für $a$ kommt unter den Zahlen von",
+   "text": "$a \\leq b$. Abkürzung<sup>?</sup> für $a$ kommt unter den<sup>?</sup> Zahlen<sup>?</sup> von",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -72,7 +72,7 @@
   "13": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$0$ bis $b$ vor. $a < b \\sim (a \\leq b \\& a \\neq b)$",
+   "text": "$0$ bis<sup>?</sup> $b$ vor. $a < b \\sim (a \\leq b \\& a \\neq b)$",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -86,7 +86,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "Brüche. geordnete Paare von Zahlen $\\neq 0$.",
+   "text": "Brüche<sup>?</sup>. geordnete Paare von Zahlen $\\neq 0$.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -97,7 +97,7 @@
   "16": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "Beziehung kleiner für Brüche. $(m, n) < (p, q)$",
+   "text": "Beziehung kleiner für Brüche<sup>?</sup>. $(m, n) < (p, q)$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -121,7 +121,7 @@
   "18": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "Gleichwertigkeit von Brüchen: $q \\cdot m = p \\cdot n$ usw.",
+   "text": "Gleichwertigkeit<sup>?</sup> von Brüchen<sup>?</sup>: $q \\cdot m = p \\cdot n$ usw.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

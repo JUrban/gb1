@@ -15,7 +15,7 @@
   "02": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "die drei Variablen mögen nur in den argumentstellen auftreten, $x, y, z$ mögen nicht",
+   "text": "die drei Variablen mögen<sup>?</sup> nur in den argumentstellen<sup>?</sup> auftreten, $x, y, z$ mögen<sup>?</sup> nicht",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -83,16 +83,6 @@
    "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": true
-  },
-  "15": {
-   "kind": "U",
-   "how": "the edition's words, formulas from the second pass",
-   "text": "[identisch?]",
-   "formulas": 0,
-   "doubtful_formulas": 0,
-   "marks_left": 0,
-   "at_marks": [],
-   "words_changed": false
   }
  },
  "differences": [

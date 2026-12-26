@@ -75,7 +75,7 @@
   "09": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "zwei Individuen $a,b$ zur selben Klasse gehören,",
+   "text": "zwei Individuen $a,b$ zur selben<sup>?</sup> Klasse gehören,",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -99,7 +99,7 @@
   "11": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "Frage: warum geht es nicht, einfach die Formel $(x) I(x,x)$",
+   "text": "Frage: warum geht es nicht, einfach<sup>?</sup> die Formel $(x) I(x,x)$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -120,7 +120,7 @@
   "13": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$\\to P(y))$ hinzuzunehmen?",
+   "text": "$\\to P(y))$ hinzuzunehmen<sup>?</sup>?",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

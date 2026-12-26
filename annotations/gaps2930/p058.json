@@ -28,7 +28,7 @@
   "06": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "wenn für irgend ein $a$ [$\\mathfrak{A}(a)$?], so ist $\\mathfrak{B}$.",
+   "text": "wenn für irgend<sup>?</sup> ein $a$ [$\\mathfrak{A}(a)$?], so ist $\\mathfrak{B}$.",
    "formulas": 3,
    "doubtful_formulas": 1,
    "marks_left": 0,
@@ -74,7 +74,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "(Erweiterung des $(x)\\mathfrak{A}(x)$. Einsetzung: Regel $\\mathfrak{A}(a)$ kann, wenn",
+   "text": "(Erweiterung<sup>?</sup> des $(x)\\mathfrak{A}(x)$. Einsetzung<sup>?</sup>: Regel $\\mathfrak{A}(a)$ kann, wenn<sup>?</sup>",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

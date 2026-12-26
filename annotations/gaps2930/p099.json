@@ -28,7 +28,7 @@
   "09": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "ist $v_{111} \\neq 1$ und $\\neq u_{111}$, so bezeichnen wir es mit der kleinsten",
+   "text": "ist $v_{111} \\neq 1$ und $\\neq u_{111}$, so bezeichnen wir es mit der kleinsten<sup>?</sup>",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -63,7 +63,7 @@
   "17": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "die Formel drei zählig erfüllbar wäre. es mögen die Zahlen $4$ bis $k$",
+   "text": "die Formel drei zählig erfüllbar wäre<sup>?</sup>. es mögen<sup>?</sup> die Zahlen $4$ bis $k$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -76,7 +76,7 @@
   "18": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "gebraucht werden. nun betrachten wir die Tripel von 11 4 bis $k k k$.",
+   "text": "gebraucht<sup>?</sup> werden. nun betrachten wir die Tripel<sup>?</sup> von 11 4 bis<sup>?</sup> $k k k$.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -88,7 +88,7 @@
   "21": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "Benennung gebraucht werden, weil sonst die Formel $k$ - zählig identisch wäre.",
+   "text": "Benennung<sup>?</sup> gebraucht<sup>?</sup> werden, weil sonst die Formel $k$ - zählig identisch wäre<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

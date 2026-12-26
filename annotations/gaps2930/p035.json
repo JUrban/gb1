@@ -118,7 +118,7 @@
   "19": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "schlussschemas ableitbar. nämlich man erhält zunächst $T$ aus $\\mathfrak{P}_1, \\mathfrak{P}_5, \\mathfrak{P}_6, \\mathfrak{P}_9, \\mathfrak{P}_{10}$",
+   "text": "schlussschemas<sup>?</sup> ableitbar. nämlich man erhält zunächst $T$ aus $\\mathfrak{P}_1, \\mathfrak{P}_5, \\mathfrak{P}_6, \\mathfrak{P}_9, \\mathfrak{P}_{10}$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -182,7 +182,7 @@
   "24": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "d.h. die [Formel?] $\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$ eine [eigentliche?]",
+   "text": "d.h<sup>?</sup>. die [Formel?] $\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$ eine [eigentliche?]",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

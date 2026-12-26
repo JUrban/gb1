@@ -932,7 +932,7 @@ def cmd_third_doubts(a):
         print("   " + " | ".join(k), v)
 
 
-FOR_MT = lambda text: " ".join(re.sub(r"⟨[^⟩]*\?⟩", "⟨…⟩", re.sub(r"~~.*?~~", " ", text)).split())    # a row as it is given to a translator
+FOR_MT = lambda text: " ".join(re.sub(r"⟨[^⟩]*\?⟩", "⟨…⟩", re.sub(r"~~.*?~~", " ", text.replace("<sup>?</sup>", ""))).split())    # a row as it is given to a translator (struck text and the raised question marks left out)
 MT_FEATS = lambda t: (sorted(re.findall(r"\$[^$]*\$", t)), t.count("¤"), t.count("⟨…⟩"), len(re.findall(r"\[[^\]\[]*\?\]", t)))
 
 

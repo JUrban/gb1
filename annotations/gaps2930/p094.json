@@ -93,7 +93,7 @@
   "21": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "rechts Umbenennung von $x$ in $z$.",
+   "text": "rechts<sup>?</sup> Umbenennung von $x$ in $z$.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

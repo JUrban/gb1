@@ -78,7 +78,7 @@
   "13": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "dessen $a b \\to r$",
+   "text": "dessen<sup>?</sup> $a b \\to r$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

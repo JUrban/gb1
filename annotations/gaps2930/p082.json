@@ -6,7 +6,7 @@
   "01": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$(x)A(x) \\to A(a)$ geht über in $A \\to A$.",
+   "text": "$(x)A(x) \\to A(a)$ geht über in<sup>?</sup> $A \\to A$.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -19,7 +19,7 @@
   "02": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\mathfrak{A} \\to \\mathfrak{B}(a)$ überhaupt keine Veränderung. man erhält also nur",
+   "text": "$\\mathfrak{A} \\to \\mathfrak{B}(a)$ überhaupt keine Veränderung<sup>?</sup>. man erhält also nur",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

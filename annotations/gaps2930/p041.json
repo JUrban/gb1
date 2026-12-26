@@ -49,7 +49,7 @@
   "21": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$f \\& x = f , \\ w \\vee x = w$ kommutativ.",
+   "text": "$f \\& x = f , \\ w \\vee x = w$ kommutativ<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

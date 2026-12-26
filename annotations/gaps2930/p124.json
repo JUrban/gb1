@@ -24,13 +24,13 @@
   "03": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "(„ $B$, $C$ liefern einen Schnitt [auf?] Ordnung $A$“)",
+   "text": "(„ $B$, $C$ liefern einen Schnitt auf<sup>?</sup> Ordnung $A$“)",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
    "words_changed": true,
    "at_marks": null,
-   "english": "(“$B$, $C$ yield a cut [on?] order $A$”)"
+   "english": "(“ $B$, $C$ yield a cut on order $A$”)"
   },
   "05": {
    "kind": "F",
@@ -98,7 +98,7 @@
   "17": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "nur $(x)(y)(u)(v)(Y(x,u) \\& Y(y,u) \\& Y(v,x) \\to Y(v,y))$",
+   "text": "nur<sup>?</sup> $(x)(y)(u)(v)(Y(x,u) \\& Y(y,u) \\& Y(v,x) \\to Y(v,y))$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

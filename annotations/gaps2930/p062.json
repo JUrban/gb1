@@ -69,7 +69,7 @@
   "10": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "nun erst Umbenennung von $x$ in $z$ dann von $y$ in $x$, dann von $z$ in $y$.",
+   "text": "nun<sup>?</sup> erst Umbenennung von $x$ in $z$ dann von $y$ in $x$, dann von $z$ in $y$.",
    "formulas": 6,
    "doubtful_formulas": 0,
    "marks_left": 0,

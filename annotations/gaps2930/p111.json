@@ -6,7 +6,7 @@
   "00": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "Beziehung des „zusammengehörens“ eines $A$ Dinges mit einem $\\Gamma$ - Dinge.",
+   "text": "Beziehung des „zusammengehörens<sup>?</sup>“ eines $A$ Dinges mit einem $\\Gamma$ - Dinge.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -29,7 +29,7 @@
   "03": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "1) wenn alle Elemente einer Menge $m$ (eines $\\Gamma$ - Dinges) zu einem und demselben $A$ Ding",
+   "text": "1) wenn alle Elemente einer Menge $m$ (eines $\\Gamma$ -<sup>?</sup> Dinges<sup>?</sup>) zu einem und demselben<sup>?</sup> $A$ Ding",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -43,7 +43,7 @@
   "04": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "die $\\varepsilon$ - Beziehung hat, so gehört zu $m$ ein $A$ - Ding $a$, sodass",
+   "text": "die $\\varepsilon$ -<sup>?</sup> Beziehung hat, so gehört zu $m$ ein $A$ - Ding $a$, sodass<sup>?</sup>",
    "formulas": 4,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -94,7 +94,7 @@
   "12": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "zu einem $A$ - Dinge $a$ die $\\varepsilon$ - Beziehung haben, und tritt jedes dieser Dinge",
+   "text": "zu einem $A$ - Dinge $a$ die $\\varepsilon$ -<sup>?</sup> Beziehung haben, und tritt jedes dieser Dinge",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -105,7 +105,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "ebenfalls ein $A$ - Ding $b$, sodass die Dinge des nachbereichs gerade diejenigen Dinge sind,",
+   "text": "ebenfalls<sup>?</sup> ein $A$ - Ding<sup>?</sup> $b$, sodass<sup>?</sup> die Dinge des nachbereichs<sup>?</sup> gerade diejenigen Dinge sind,",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -116,7 +116,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "welche zu $b$ in der $\\varepsilon$ - Beziehung stehen.",
+   "text": "welche zu $b$ in der $\\varepsilon$ -<sup>?</sup> Beziehung stehen.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -129,7 +129,7 @@
   "18": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "nachträge. 1) ausschaltung der $B$ - Dinge. „das Paar“ $(x,y)$ wird erklärt",
+   "text": "nachträge. 1) ausschaltung der $B$ - Dinge. „das Paar“ $(x,y)$ wird erklärt<sup>?</sup>",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

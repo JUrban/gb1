@@ -6,7 +6,7 @@
   "08": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "und kommt $A$ nur an der Argumentstelle vor, so können wir die Formel",
+   "text": "und<sup>?</sup> kommt $A$ nur an<sup>?</sup> der<sup>?</sup> Argumentstelle vor, so können wir die Formel",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -27,7 +27,7 @@
   "10": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "aufstellen. Umkehrung: aus $\\mathfrak{A} \\to (X) \\mathfrak{B}(X)$ können wir $\\mathfrak{A} \\to \\mathfrak{B}(A)$",
+   "text": "aufstellen<sup>?</sup>. Umkehrung: aus $\\mathfrak{A} \\to (X) \\mathfrak{B}(X)$ können wir $\\mathfrak{A} \\to \\mathfrak{B}(A)$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -40,7 +40,7 @@
   "12": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "nächste Anwendung: ist $\\mathfrak{A}(A)$ eine Formel, so haben wir",
+   "text": "nächste<sup>?</sup> Anwendung: ist $\\mathfrak{A}(A)$ eine Formel, so haben wir",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -61,7 +61,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "hieraus entnehmen wir: $(X) \\mathfrak{A}(X) \\to \\mathfrak{A}(A)$",
+   "text": "hieraus entnehmen<sup>?</sup> wir: $(X) \\mathfrak{A}(X) \\to \\mathfrak{A}(A)$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -73,7 +73,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "ebenso entnehmen wir aus $(EX) \\mathfrak{A}(X) \\to (EX) \\mathfrak{A}(X)$",
+   "text": "ebenso entnehmen<sup>?</sup> wir aus $(EX) \\mathfrak{A}(X) \\to (EX) \\mathfrak{A}(X)$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

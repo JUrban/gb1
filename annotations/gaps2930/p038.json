@@ -15,7 +15,7 @@
   "03": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "beides für $k = 1, 2, 3, \\dots$",
+   "text": "beides<sup>?</sup> für $k = 1, 2, 3, \\dots$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -63,7 +63,7 @@
   "22": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$a_0 \\dots a_{k-1} \\to a_k$ usw. $k = 1, 2, \\dots$",
+   "text": "$a_0 \\dots a_{k-1} \\to a_k$ usw<sup>?</sup>. $k = 1, 2, \\dots$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

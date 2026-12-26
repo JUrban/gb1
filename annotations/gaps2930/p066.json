@@ -6,7 +6,7 @@
   "16": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "vor. wir setzen dann für $a$, [sofern?] es [auftritt,?]",
+   "text": "vor. wir setzen dann für $a$, sofern<sup>?</sup> es [auftritt,?]",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -86,7 +86,7 @@
   "23": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "nun vertauschen wir [$\\mathfrak{B}^*(a)$?] durch",
+   "text": "nun vertauschen<sup>?</sup> wir [$\\mathfrak{B}^*(a)$?] durch",
    "formulas": 1,
    "doubtful_formulas": 1,
    "marks_left": 0,
@@ -96,7 +96,7 @@
   "24": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "innerhalb ¤ Umbenennung $x$ [gegen?] $y$. dann kommt $x$ in $\\mathfrak{B}^*$",
+   "text": "innerhalb<sup>?</sup> ¤ Umbenennung $x$ [gegen?] $y$. dann kommt $x$ in $\\mathfrak{B}^*$",
    "formulas": 4,
    "doubtful_formulas": 0,
    "marks_left": 1,
@@ -112,7 +112,7 @@
   "25": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\mathfrak{A}^* \\to (x)\\mathfrak{B}^{**}(x)$ anschließend S. 62.",
+   "text": "$\\mathfrak{A}^* \\to (x)\\mathfrak{B}^{**}(x)$ anschließend<sup>?</sup> S<sup>?</sup>. 62.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

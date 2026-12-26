@@ -42,7 +42,7 @@
   "07": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$m$, $n$ mit Hilfe des durchschnittes und Restmenge herstellen.",
+   "text": "$m$, $n$ mit Hilfe des durchschnittes<sup>?</sup> und Restmenge herstellen.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

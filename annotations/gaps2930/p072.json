@@ -108,7 +108,7 @@
   "28": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "[man?] [hat?] $(x)(A(x) \\& B) \\sim (x) A(x) \\& B$",
+   "text": "man<sup>?</sup> hat<sup>?</sup> $(x)(A(x) \\& B) \\sim (x) A(x) \\& B$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

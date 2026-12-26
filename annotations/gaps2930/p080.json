@@ -28,7 +28,7 @@
   "07": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\to \\alpha(a,s,r)$ assoziatives [Gesetzes?]",
+   "text": "$\\to \\alpha(a,s,r)$ assoziatives<sup>?</sup> [Gesetzes?]",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -40,7 +40,7 @@
   "08": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\alpha(a,b,c) \\to \\alpha(b,a,c)$ kommutatives Gesetz",
+   "text": "$\\alpha(a,b,c) \\to \\alpha(b,a,c)$ kommutatives<sup>?</sup> Gesetz<sup>?</sup>",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -124,7 +124,7 @@
   "17": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "beiderseits $d$ binden durch $(Ez)$",
+   "text": "beiderseits $d$ binden<sup>?</sup> durch $(Ez)$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

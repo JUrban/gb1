@@ -6,7 +6,7 @@
   "01": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "Formen $a, e, i, o$ hat.",
+   "text": "Formen<sup>?</sup> $a, e, i, o$ hat.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -18,7 +18,7 @@
   "03": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\overline{M} \\to P$ ist zB nicht zulässig.",
+   "text": "$\\overline{M} \\to P$ ist zB nicht zulässig<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -53,7 +53,7 @@
   "07": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "in der zweiten Schlussweise kann auch nur $P$ in $\\overline{P}$ abgeändert werden. $a i i$",
+   "text": "in der zweiten Schlussweise kann auch nur $P$ in $\\overline{P}$ abgeändert<sup>?</sup> werden. $a i i$",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -158,7 +158,7 @@
   "19": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "hier kann nur ¤ [mit?] $M$ vertauscht werden. wir bekommen so $e i o$",
+   "text": "hier kann nur ¤ mit<sup>?</sup> $M$ vertauscht<sup>?</sup> werden. wir bekommen so $e i o$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 1,
@@ -172,7 +172,7 @@
   "20": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "¤ die Vertauschung von $S$ mit $P$ ist nicht angängig, weil sonst kein Satz von den",
+   "text": "¤ die Vertauschung von $S$ mit $P$ ist nicht angängig<sup>?</sup>, weil sonst kein Satz von den<sup>?</sup>",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 1,
@@ -186,7 +186,7 @@
   "21": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "betrachteten Formen auskommt. $(\\overline{P} \\to S)$",
+   "text": "betrachteten Formen<sup>?</sup> auskommt<sup>?</sup>. $(\\overline{P} \\to S)$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -249,7 +249,7 @@
   "27": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$+(M \\& S)$ hier kann erstens $P$ durch $\\overline{P}$ ersetzt werden:",
+   "text": "$+(M \\& S)$ hier kann erstens<sup>?</sup> $P$ durch $\\overline{P}$ ersetzt werden<sup>?</sup>:",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -263,7 +263,7 @@
   "28": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$M \\to \\overline{P}$ ferner kann $S$ mit $P$ vertauscht werden: ¤",
+   "text": "$M \\to \\overline{P}$ ferner kann $S$ mit $P$ vertauscht<sup>?</sup> werden: ¤",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 1,

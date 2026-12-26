@@ -15,7 +15,7 @@
   "07": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "entsprechend für das Seinszeichen bei der Disjunktion. Bildung der Negation.",
+   "text": "entsprechend für das Seinszeichen bei<sup>?</sup> der Disjunktion. Bildung der Negation.",
    "formulas": 0,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -61,7 +61,7 @@
   "13": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "zB aus $A \\to A$ erhält man so $(X)(x)(X(x) \\to X(x))$",
+   "text": "zB aus $A \\to A$ erhält man<sup>?</sup> so $(X)(x)(X(x) \\to X(x))$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -87,7 +87,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "und daraus $(x)(X) \\mathfrak{A}(X(x))$ ableiten. es gilt die Vertauschbarkeit aufeinanderfolgender",
+   "text": "und daraus $(x)(X) \\mathfrak{A}(X(x))$ ableiten. es gilt die Vertauschbarkeit<sup>?</sup> aufeinanderfolgender<sup>?</sup>",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

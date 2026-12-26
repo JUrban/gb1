@@ -37,7 +37,7 @@
   "05": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "der zweite und dritte Fall unterscheiden sich nur durch Vertauschung von $M$ [mit?] $\\overline{M}$. so",
+   "text": "der zweite und dritte<sup>?</sup> Fall unterscheiden sich nur durch Vertauschung von $M$ [mit?] $\\overline{M}$. so",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -77,7 +77,7 @@
   "10": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "setzen wir in der ersten $P$ für $B$, $S$ für $\\overline{A}$, so bekommen wir",
+   "text": "setzen wir in<sup>?</sup> der ersten $P$ für $B$, $S$ für $\\overline{A}$, so bekommen wir",
    "formulas": 4,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -129,7 +129,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$M \\to P$ Formalisierung: $M \\to P$",
+   "text": "$M \\to P$ Formalisierung<sup>?</sup>: $M \\to P$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -169,7 +169,7 @@
   "22": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "ersetzt werden; ferner hatten wir ja eine beliebige Zuordnung von $A$ und $B$ zu $S$ $P$",
+   "text": "ersetzt werden; ferner hatten wir ja<sup>?</sup> eine beliebige Zuordnung von $A$ und $B$ zu $S$ $P$",
    "formulas": 4,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -179,7 +179,7 @@
   "23": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "also können noch $P$ und $S$ ihre Rollen vertauschen. ferner in jeder [Prämisse?] Vertauschung der Glieder.",
+   "text": "also können noch $P$ und $S$ ihre<sup>?</sup> Rollen<sup>?</sup> vertauschen. ferner in jeder [Prämisse?] Vertauschung der Glieder.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -192,7 +192,7 @@
   "24": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "einschränkende Bedingungen: die Prämissen und der schlusssatz [muss?] eine der vier",
+   "text": "einschränkende<sup>?</sup> Bedingungen: die Prämissen und der schlusssatz [muss?] eine der vier",
    "formulas": 0,
    "doubtful_formulas": 0,
    "marks_left": 0,

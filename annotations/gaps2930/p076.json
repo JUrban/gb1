@@ -69,7 +69,7 @@
   "19": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$(x)(\\mathfrak{A} \\to \\mathfrak{B}(x))$ überführbar in $\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$",
+   "text": "$(x)(\\mathfrak{A} \\to \\mathfrak{B}(x))$ überführbar<sup>?</sup> in $\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -82,7 +82,7 @@
   "22": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$(x)(\\mathfrak{A} \\vee \\mathfrak{B}(x))$ überführbar in $\\mathfrak{A} \\vee (x) \\mathfrak{B}(x)$",
+   "text": "$(x)(\\mathfrak{A} \\vee \\mathfrak{B}(x))$ überführbar<sup>?</sup> in $\\mathfrak{A} \\vee (x) \\mathfrak{B}(x)$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -115,7 +115,7 @@
   "28": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$\\overline{(x)} \\mathfrak{A}(x)$ überführbar in $(Ex) \\overline{\\mathfrak{A}(x)}$",
+   "text": "$\\overline{(x)} \\mathfrak{A}(x)$ überführbar<sup>?</sup> in<sup>?</sup> $(Ex) \\overline{\\mathfrak{A}(x)}$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

@@ -24,7 +24,7 @@
   "05": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$A_{12} \\& B_1 \\to A_{12}$ identisch wahr.",
+   "text": "$A_{12} \\& B_1 \\to A_{12}$ identisch<sup>?</sup> wahr<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -36,7 +36,7 @@
   "06": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$A(a,b) \\& B(a) \\to A(a,b)$ usw.",
+   "text": "$A(a,b) \\& B(a) \\to A(a,b)$ usw<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -121,7 +121,7 @@
   "17": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "[dann?] wahr ist auch $(x) \\mathfrak{A}(x,x)$ identisch wahr, also auch",
+   "text": "dann<sup>?</sup> wahr<sup>?</sup> ist auch $(x) \\mathfrak{A}(x,x)$ identisch wahr<sup>?</sup>, also auch",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -133,7 +133,7 @@
   "18": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$(Ex) \\mathfrak{A}(x,x)$ und erst Recht $(Ex)(Ey) \\mathfrak{A}(x,y)$.",
+   "text": "$(Ex) \\mathfrak{A}(x,x)$ und erst Recht<sup>?</sup> $(Ex)(Ey) \\mathfrak{A}(x,y)$.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

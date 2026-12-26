@@ -15,7 +15,7 @@
   "07": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "Übersicht: $S$ und ¤ wollen wir im Augenblick nicht unterscheiden.",
+   "text": "Übersicht: $S$ und<sup>?</sup> ¤ wollen<sup>?</sup> wir im Augenblick<sup>?</sup> nicht unterscheiden<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 1,
@@ -28,7 +28,7 @@
   "08": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "zunächst soll es nun darauf ankommen aus zwei Sätzen, (besser statt dessen mit $\\to$“!)",
+   "text": "zunächst soll es nun<sup>?</sup> darauf ankommen<sup>?</sup> aus<sup>?</sup> zwei Sätzen<sup>?</sup>, (besser<sup>?</sup> statt dessen mit $\\to$“!)",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -58,7 +58,7 @@
   "12": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "von denen der erste eine der Formen $A \\vee M$",
+   "text": "von denen der erste eine der Formen<sup>?</sup> $A \\vee M$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -82,7 +82,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "haben und der zweite ebenfalls eine solche, eine entsprechende Beziehung zwischen $A$ und $B$ zu gewinnen.",
+   "text": "haben<sup>?</sup> und der zweite ebenfalls<sup>?</sup> eine solche<sup>?</sup>, eine entsprechende Beziehung zwischen $A$ und $B$ zu gewinnen.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -95,7 +95,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "hier können wir zunächst wieder $A$ mit $\\overline{A}$ gleich behandeln, ebenso $B$ mit $\\overline{B}$.",
+   "text": "hier können wir zunächst wieder $A$ mit $\\overline{A}$ gleich<sup>?</sup> behandeln<sup>?</sup>, ebenso $B$ mit $\\overline{B}$.",
    "formulas": 4,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -128,7 +128,7 @@
   "19": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "¤ [überall?] Ersetzung $A \\vee M \\ B \\vee M$",
+   "text": "¤ [überall?] Ersetzung<sup>?</sup> $A \\vee M \\ B \\vee M$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 1,
@@ -141,7 +141,7 @@
   "20": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "¤ [ist?] erfüllt, wenn $M$ stets erfüllt [ist?] [$A \\vee M \\ +(B \\& M)$?] [$+(A \\& M) \\ +(B \\& M)$?] $M$ $\\overline{M}$",
+   "text": "¤ ist<sup>?</sup> erfüllt, wenn $M$ stets<sup>?</sup> erfüllt ist<sup>?</sup> [$A \\vee M \\ +(B \\& M)$?] [$+(A \\& M) \\ +(B \\& M)$?] $M$ $\\overline{M}$",
    "formulas": 5,
    "doubtful_formulas": 2,
    "marks_left": 1,
@@ -160,7 +160,7 @@
   "23": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$+(B \\& \\overline{M})$ liefern zwar Ergebnisse, aber nicht von der gewünschten Formel.",
+   "text": "$+(B \\& \\overline{M})$ liefern zwar Ergebnisse<sup>?</sup>, aber nicht von der gewünschten<sup>?</sup> Formel<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

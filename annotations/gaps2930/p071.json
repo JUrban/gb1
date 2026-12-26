@@ -18,7 +18,7 @@
   "07": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "oder mehreren stellen in $\\mathfrak{S}$ vor, und entsteht",
+   "text": "oder mehreren<sup>?</sup> stellen<sup>?</sup> in $\\mathfrak{S}$ vor, und entsteht",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -30,7 +30,7 @@
   "08": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\mathfrak{T}$ aus $\\mathfrak{S}$, indem überall $\\mathfrak{A}$ durch $\\mathfrak{B}$ ersetzt wird, so ist $\\mathfrak{S}$ in $\\mathfrak{T}$ überführbar.",
+   "text": "$\\mathfrak{T}$ aus $\\mathfrak{S}$, indem<sup>?</sup> überall $\\mathfrak{A}$ durch $\\mathfrak{B}$ ersetzt wird, so ist $\\mathfrak{S}$ in $\\mathfrak{T}$ überführbar.",
    "formulas": 6,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -47,7 +47,7 @@
   "09": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "nämlich $\\mathfrak{A} \\& \\mathfrak{C}$ ist überführbar in $\\mathfrak{B} \\& \\mathfrak{C}$",
+   "text": "nämlich $\\mathfrak{A} \\& \\mathfrak{C}$ ist<sup>?</sup> überführbar<sup>?</sup> in $\\mathfrak{B} \\& \\mathfrak{C}$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -154,7 +154,7 @@
   "19": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "können wir zu $(x)A(x)$ und von da [zurückgelangen.?]",
+   "text": "können<sup>?</sup> wir zu $(x)A(x)$ und von da [zurückgelangen.?]",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -187,7 +187,7 @@
   "25": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "bereits Unterschied im Aussagenkalkül. aus $A$ ableitbar $\\overline{A}$ (Einsetzung),",
+   "text": "bereits Unterschied<sup>?</sup> im Aussagenkalkül. aus $A$ ableitbar $\\overline{A}$ (Einsetzung),",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -200,7 +200,7 @@
   "26": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "aus $\\overline{A}$ aus $A$. aber $A \\sim \\overline{A}$ nicht ableitbar.",
+   "text": "aus<sup>?</sup> $\\overline{A}$ aus<sup>?</sup> $A$. aber $A \\sim \\overline{A}$ nicht ableitbar.",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,

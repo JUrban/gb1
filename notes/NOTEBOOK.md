@@ -11534,3 +11534,67 @@ with a raised question mark (the present rule prints everything from 0.60 plain)
 No word is changed by this.  If (a) or (b) fails: no change, and it is said.
 
 *Cost.*  No reader, no tokens; CPU only.
+
+## W7 run: the kind of a word passes its test on nine pages; a raised question mark in the edition (26 Dec 2026, 04:07)
+
+Plan of the entry above, run once.  `scripts/newwords.py fit` and `confirm`; figures from their output.
+
+**Deviation from the plan, before the test was read:** the plan named ten pages.  Page 89 is in fold 0 (the folds
+cover the development pages), so it is no test of a table fitted on folds 0-2.  The test is on the other nine
+(25, 30, 45, 53, 64, 85, 91, 113, 118); page 89 is printed apart and not counted.
+
+| nine pages, 1,050 tokens, 94 not as the transcription | category alone | with kind |
+|---|---|---|
+| log loss | 0.2661 | 0.2600 |
+| Brier | 0.0736 | 0.0718 |
+| errors among the 10 / 15 / 20 % least sure | 37.2 / 42.3 / 48.5 | 36.5 / 46.8 / 55.5 |
+
+By kind: new 107 tokens, 79.4 % as the transcription; once 56, 82.1 %; known 781, 93.9 %.  Class M: new 56 of
+70 = 80.0 %, not new 221 of 251 = 88.0 %, a gap of 8.0 points.
+
+*Expectations:* new 70 to 82 %: met (79.4).  Known 90 % or more: met (93.9; once and known together 93.1).  Log
+loss lower: met.  More errors among the 15 % least sure: met (46.8 against 42.3); at 10 % it is not better.
+*Decision rule:* (a) log loss lower: yes.  (b) gap in class M of 8 points or more: 8.0, so yes, by a hair, and
+unevenly (six test pages 3.9 points, three development pages 22.7).  The stage is taken, and the narrowness is
+said wherever it is reported.  *Test 1* (leave one fold out, not independent): log loss 0.3386 without, 0.3399
+with kind, not lower; errors among the 15 % least sure 135.0 against 147.3.
+
+**What the printing rule does on the nine pages.**  Before: 1,030 words plain, 83 of them not as the
+transcription (8.1 %), 20 in brackets.  Now: 935 plain with 55 (5.9 %), 100 with the raised question mark with 31
+(31.0 %), 15 in brackets with 8.  The same rule on the old table would mark 175 words with 35 (20.0 %).
+
+**In the edition** (`src/edition/machine.py`: `kind_table`, `corrected_words`, `markup`).  Applied to rows of
+this manuscript without transcription only; the 1927 and 1934 chains and transcribed rows are untouched (two
+tests of those chains failed while the table was applied everywhere, which is how the limit got in).  Of the
+3,330 words of the machine proposals 2,712 are plain, 576 carry the mark, 42 are bracketed (before: 3,278 plain,
+52 bracketed).  358 words are new and 186 occur once in the transcription.
+
+Two things found while putting it in, both in the report:
+* The edition lowers probabilities of rows without transcription (the relation of the reviewed sample, carried
+  over from the previous chain as an assumption).  186 of the 576 marks are words whose table value is 0.81 to
+  0.82.  Without the lowering 390 words would be marked.
+* 30 words move between `[Wort?]` and the mark (20 out, 10 in; cells "image <70" and "K- | unsure", a few tokens
+  each).  That changes the bracket count of 25 proposal rows and one row of the second pass, whose stored English
+  no longer passed the structural check.  Translated again: one Sonnet session, 34,462 tokens, 6 tool calls, log
+  shows no path outside its folder; 26 of 26 pass.  `annotations/gaps2930/answers/english2/`.
+* One row (p070 r15) whose only content was a bracketed word is no longer among the rows of the second pass: its
+  word now carries the mark and the edition's own row stands.  1,031 rows, 374 with shorthand.
+
+`gaps2930.py publish` run again with the same inputs: 198 rows differ by raised marks only, 12 by a word that
+changed its mark, 821 are the same; formulas, doubtful formulas and the third readings are unchanged (1,319, 78).
+Tests 207 of 207 (seven new in `tests/test_newwords.py`); the adviser's tests below.  Edition rebuilt
+(`--readings=readings_a1c`, 125 pages), `transcription/machine_readings.tsv` rewritten (595 rows, all with
+English).  Provenance: `annotations/gaps2930/PROVENANCE.json` (44 sessions, 7,423,973 tokens).
+
+**What this is and is not.**  It is the first use of something a human reader knows about their own reading:
+"I have never seen this word in this hand."  It orders doubt better; it reads no word better.  On first choices
+the five counts of the entry above stand: nothing we can vote with finds more than one in eight of the remaining
+differences, and at six in ten of them an independent reader of the ink has the chain's word.
+
+**Open, in order of what I would do next.**  (1) The same attribute for the 1927 and 1934 editions, where words
+without an outline are a fifth of the text: needs its own test on the 1927 development blocks (the gap there was
+measured: 90 % against 75 %).  (2) A look at a random sample of marked and unmarked words in rows without
+transcription by someone who reads the script: the only way to replace "as the transcription" by "as the paper"
+and to check the lowering for those rows.  (3) For new words that are compounds or inflected forms of known
+ones, outlines of the parts from the writer's own words (the bank of 5,687 parts exists) shown to the image
+reader: the one reading method not yet tried on this class.

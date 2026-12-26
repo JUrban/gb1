@@ -27,7 +27,7 @@
   "03": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "[$\\mathfrak{C} \\to (\\mathfrak{C} \\to \\mathfrak{F})$?] und durch zweimalige Anwendung des schlussschemas:",
+   "text": "[$\\mathfrak{C} \\to (\\mathfrak{C} \\to \\mathfrak{F})$?] und durch zweimalige<sup>?</sup> Anwendung des schlussschemas<sup>?</sup>:",
    "formulas": 1,
    "doubtful_formulas": 1,
    "marks_left": 0,
@@ -51,7 +51,7 @@
   "05": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "die Formel $\\mathfrak{G}$ gestattet also die Ableitung von $\\mathfrak{F}$ und $A \\to (B \\to A)$",
+   "text": "die Formel $\\mathfrak{G}$ gestattet<sup>?</sup> also die Ableitung von $\\mathfrak{F}$ und $A \\to (B \\to A)$",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,

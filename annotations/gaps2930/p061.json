@@ -45,7 +45,7 @@
   "07": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "[da?] durch den Kettenschluss",
+   "text": "[da?] durch<sup>?</sup> [den?] Kettenschluss",
    "formulas": 0,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -112,7 +112,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "der Kettenschluss liefert: $\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to (Ex)(\\mathfrak{B}(x) \\& \\mathfrak{C}(x))$",
+   "text": "der Kettenschluss liefert<sup>?</sup>: $\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to (Ex)(\\mathfrak{B}(x) \\& \\mathfrak{C}(x))$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -133,7 +133,7 @@
   "17": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "und erhalten nun nach Schlußschema $(Ex)(\\mathfrak{B}(x) \\& \\mathfrak{C}(x)).$",
+   "text": "und erhalten nun<sup>?</sup> nach<sup>?</sup> Schlußschema<sup>?</sup> $(Ex)(\\mathfrak{B}(x) \\& \\mathfrak{C}(x)).$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

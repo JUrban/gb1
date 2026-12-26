@@ -132,7 +132,7 @@
   "21": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "wird erhalten durch den Schluss $a b c \\to a$",
+   "text": "wird<sup>?</sup> erhalten durch den Schluss $a b c \\to a$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

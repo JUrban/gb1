@@ -6,7 +6,7 @@
   "02": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "Aufgabe eine Formel zu finden, welche $\\mathfrak{A}$ und $\\mathfrak{B}$ abzuleiten gestattet",
+   "text": "Aufgabe eine Formel zu finden, welche $\\mathfrak{A}$ und $\\mathfrak{B}$ abzuleiten gestattet<sup>?</sup>",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -19,7 +19,7 @@
   "03": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "zurückgeführt auf diejenige, eine Formel zu finden, welche $\\mathfrak{F}$ und $A \\to (B \\to A)$",
+   "text": "zurückgeführt auf diejenige<sup>?</sup>, eine Formel zu finden<sup>?</sup>, welche $\\mathfrak{F}$ und $A \\to (B \\to A)$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -91,7 +91,7 @@
   "10": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "weitere Einsetzung von $\\mathfrak{C}$ für $C$: $\\mathfrak{C}$ zur Abkürzung für $C \\to (D \\to C)$, ergibt",
+   "text": "weitere Einsetzung von $\\mathfrak{C}$ für $C$: $\\mathfrak{C}$ zur Abkürzung für $C \\to (D \\to C)$, ergibt<sup>?</sup>",
    "formulas": 4,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -127,7 +127,7 @@
   "13": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "andrerseits ergibt $\\mathfrak{G}$ die Einsetzung von $\\mathfrak{C}$ für $\\mathfrak{V}$ und von $\\mathfrak{F}$ für $\\mathfrak{U}$ die Formel",
+   "text": "andrerseits ergibt $\\mathfrak{G}$ die Einsetzung von $\\mathfrak{C}$ für $\\mathfrak{V}$ und von $\\mathfrak{F}$ für $\\mathfrak{U}$ die<sup>?</sup> Formel<sup>?</sup>",
    "formulas": 5,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -158,7 +158,7 @@
   "16": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "hier kann nun für $\\mathfrak{U}$ eingesetzt werden $\\mathfrak{G}$, und so bekommen wir $\\mathfrak{C}$, d.h.",
+   "text": "hier kann nun für $\\mathfrak{U}$ eingesetzt werden $\\mathfrak{G}$, und so bekommen wir $\\mathfrak{C}$, d.h<sup>?</sup>.",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -172,7 +172,7 @@
   "17": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$C \\to (D \\to C)$ und damit $A \\to (B \\to A)$",
+   "text": "$C \\to (D \\to C)$ und damit<sup>?</sup> $A \\to (B \\to A)$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -209,7 +209,7 @@
   "20": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "in $\\mathfrak{G}$ werde für $\\mathfrak{V}$ eingesetzt $(\\mathfrak{V} \\to \\mathfrak{F})$, so bekommen wir:",
+   "text": "in $\\mathfrak{G}$ werde<sup>?</sup> für $\\mathfrak{V}$ eingesetzt<sup>?</sup> $(\\mathfrak{V} \\to \\mathfrak{F})$, so bekommen wir:",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,

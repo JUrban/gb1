@@ -32,7 +32,7 @@
   "05": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$A_{r\\,r+1}$ wahr. nun ergibt sich",
+   "text": "$A_{r\\,r+1}$ wahr. nun<sup>?</sup> ergibt sich",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -44,7 +44,7 @@
   "06": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$A_{r+1,r}$ falsch",
+   "text": "$A_{r+1,r}$ falsch<sup>?</sup>",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -56,7 +56,7 @@
   "07": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$A_{r+1,r-1}$ falsch; denn sonst hätten wir, da",
+   "text": "$A_{r+1,r-1}$ falsch; denn sonst hätten<sup>?</sup> wir, da",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -77,7 +77,7 @@
   "11": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": ", die Konsequenz, dass $A_{r+1,r}$ wahr wäre.",
+   "text": ", die Konsequenz<sup>?</sup>, dass $A_{r+1,r}$ wahr wäre<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -89,7 +89,7 @@
   "13": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$A_{r+1,r-2}$ falsch, weil sonst $A_{r+1,r-1}$ wahr sein müsste usw.",
+   "text": "$A_{r+1,r-2}$ falsch, weil sonst $A_{r+1,r-1}$ wahr sein müsste<sup>?</sup> usw.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -102,7 +102,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "wir finden also [$A_{r+1,1}, A_{r+1,2}, \\dots$?], [$A_{r+1,r+1}$?] falsch.",
+   "text": "wir finden<sup>?</sup> also [$A_{r+1,1}, A_{r+1,2}, \\dots$?], [$A_{r+1,r+1}$?] falsch.",
    "formulas": 2,
    "doubtful_formulas": 2,
    "marks_left": 0,
@@ -115,7 +115,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "endlich ergibt sich: $A_{k,1}, \\dots, A_{kk}$ falsch, entgegen unserer Annahme.",
+   "text": "endlich ergibt sich: $A_{k,1}, \\dots, A_{kk}$ falsch, entgegen<sup>?</sup> unserer<sup>?</sup> Annahme<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

@@ -43,7 +43,7 @@
   "11": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "$\\mathfrak{S}_1$ mit den bekannten Beziehungen $\\mathfrak{A}(\\dots), \\dots, \\mathfrak{K}(\\dots)$",
+   "text": "$\\mathfrak{S}_1$ mit den<sup>?</sup> bekannten<sup>?</sup> Beziehungen $\\mathfrak{A}(\\dots), \\dots, \\mathfrak{K}(\\dots)$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -66,7 +66,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "geben, welche $\\mathfrak{A}, \\mathfrak{B}, \\dots, \\mathfrak{K}$ den Wert",
+   "text": "geben<sup>?</sup>, welche $\\mathfrak{A}, \\mathfrak{B}, \\dots, \\mathfrak{K}$ den<sup>?</sup> Wert",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -78,7 +78,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "[$\\mathfrak{S}_n = \\dots$?] wahr hat. das steht aber im Widerspruch mit unserer Annahme,",
+   "text": "[$\\mathfrak{S}_n = \\dots$?] wahr [hat.?] das steht aber im Widerspruch<sup>?</sup> mit unserer<sup>?</sup> Annahme<sup>?</sup>,",
    "formulas": 1,
    "doubtful_formulas": 1,
    "marks_left": 0,

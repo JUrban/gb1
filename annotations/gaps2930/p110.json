@@ -6,7 +6,7 @@
   "01": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "für $\\Gamma$ - Dinge werden im folgenden immer „ Menge“ für $B$ - Dinge „Paar“ gesagt.",
+   "text": "für $\\Gamma$ - Dinge werden<sup>?</sup> im folgenden immer „ Menge“ für $B$ - Dinge „Paar“ gesagt<sup>?</sup>.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -32,7 +32,7 @@
   "06": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$A$ und die $B$ - Dinge durchläuft.",
+   "text": "$A$ und die $B$ -<sup>?</sup> Dinge durchläuft<sup>?</sup>.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -58,7 +58,7 @@
   "10": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": ", Menge der vertauschten Paare.) 6) sind $m$ und $n$ Mengen, so gibt es die Menge",
+   "text": ", Menge der vertauschten<sup>?</sup> Paare.) 6) sind $m$ und $n$ Mengen, so gibt es die Menge",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -82,7 +82,7 @@
   "12": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "7) zu jeder Menge von Paaren $((x,y),z)$ gibt es die Menge der Paare $(x,z)$",
+   "text": "7<sup>?</sup>) zu jeder Menge von Paaren $((x,y),z)$ gibt es die Menge der Paare $(x,z)$",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -95,7 +95,7 @@
   "13": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "sowie die der Paare $(y,z)$.",
+   "text": "sowie<sup>?</sup> die der Paare $(y,z)$.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -107,7 +107,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "[8)?] zu jeder Menge von Paaren $((x,y),z)$ und [irgend?] einer Menge $m$ von Paaren",
+   "text": "[8)?] zu jeder Menge von Paaren $((x,y),z)$ und [irgend?] einer Menge $m$ von<sup>?</sup> Paaren",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -134,7 +134,7 @@
   "16": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "sowie die Menge derjenigen „, wo $(y,z)$ Element von [$m$?] ist.",
+   "text": "sowie<sup>?</sup> die Menge derjenigen „, wo $(y,z)$ Element von [$m$?] ist.",
    "formulas": 2,
    "doubtful_formulas": 1,
    "marks_left": 0,
@@ -147,7 +147,7 @@
   "18": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "es gibt eine Menge von Paaren, wo als erste Elemente alle von 0 verschiedenen $A$ - Dinge",
+   "text": "es gibt eine Menge von Paaren, wo als erste Elemente alle von 0 verschiedenen<sup>?</sup> $A$ - Dinge<sup>?</sup>",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -158,7 +158,7 @@
   "19": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "9) auftreten, und zwar jedes nur einmal, und wo für jedes Paar $(x,y)$ die Beziehung $y \\varepsilon x$ besteht. [(Auswahl!)?]",
+   "text": "9<sup>?</sup>) auftreten, und zwar jedes nur einmal, und wo für jedes Paar $(x,y)$ die Beziehung $y \\varepsilon x$ besteht. [(Auswahl!)?]",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,

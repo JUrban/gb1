@@ -16,6 +16,10 @@ Report: `reports/gaps2930.md`.  How it was made, by which models, at what cost: 
   `kept_doubtful.json` a mark kept after a look at the photograph).  The same lists hold these readers' formulas
   for 241 transcribed rows (the search for slips in the transcription's formulas, see the report).
 * `answers/english/`: the 36 rows whose words changed, as given to the translator, and the translations.
+* `answers/english2/`: 26 rows translated again on 26 Dec, after 30 words changed between `[Wort?]` and the raised
+  question mark (`reports/newwords.md`); 25 of them are rows of `transcription/machine_readings.tsv`.
+* In `text`, `Wort<sup>?</sup>` is a word of the edition whose probability is under 0.80 (from 0.60); most often a
+  word the readers had no labelled outline of.  `[Wort?]` is under 0.60.
 * `answers/recheck/`: the second reader (`o01`, another model) of 128 transcribed rows: the 64 on which the first
   reader's formula was not the transcription's (`answers/third/differing.json`) and 64 others; `rows.json` the
   rows given, `looked_at.json` what a look at each of the 45 agreed places showed.

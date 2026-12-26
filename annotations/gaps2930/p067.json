@@ -6,7 +6,7 @@
   "01": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "bei dem Schema Allzeichen kommt die [Bemerkung?] hinzu, dass [statt?] $a$ auch mehrere vorder",
+   "text": "bei dem Schema Allzeichen kommt die [Bemerkung?] hinzu, dass [statt?] $a$ auch mehrere vorder<sup>?</sup>",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -18,7 +18,7 @@
   "05": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "von $\\mathfrak{B}(a)$ zu $(x)\\mathfrak{B}(x)$ übergehen, falls $a$",
+   "text": "von $\\mathfrak{B}(a)$ zu $(x)\\mathfrak{B}(x)$ übergehen<sup>?</sup>, falls $a$",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -71,7 +71,7 @@
   "10": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "nämlich Einsetzung in $(x)A(x) \\to A(a)$ und Anwendung des schlussschemas.",
+   "text": "nämlich Einsetzung in $(x)A(x) \\to A(a)$ und Anwendung des schlussschemas<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

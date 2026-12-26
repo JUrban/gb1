@@ -1,0 +1,376 @@
+{
+ "note": "Probability that a word is right after the image pass, by where it comes from (look_again.marks2) and by whether its spelling occurs in the transcription the reader's gallery was cut from: new (nowhere), once, known (twice or more); scripts/newwords.py fit.  A cell is smoothed towards its category with weight 8; formula marks, numbers and single letters keep the category's value.  Fitted on fold readings of arm a1_lmb, folds 0,1,2, Opus text pass and Opus image pass.",
+ "arm": "a1_lmb",
+ "folds": [
+  0,
+  1,
+  2
+ ],
+ "tokens": 3211,
+ "overall": 0.8766739333540953,
+ "categories": {
+  "C | confirmed 85+": {
+   "n": 292,
+   "right": 230,
+   "p": 0.7868
+  },
+  "C | confirmed <85": {
+   "n": 43,
+   "right": 29,
+   "p": 0.6873
+  },
+  "C | unchecked": {
+   "n": 50,
+   "right": 38,
+   "p": 0.7595
+  },
+  "C | unlisted": {
+   "n": 1,
+   "right": 1,
+   "p": 0.7837
+  },
+  "C | unsure": {
+   "n": 27,
+   "right": 14,
+   "p": 0.5729
+  },
+  "K+ | confirmed 85+": {
+   "n": 115,
+   "right": 103,
+   "p": 0.8989
+  },
+  "K+ | confirmed <85": {
+   "n": 15,
+   "right": 11,
+   "p": 0.8072
+  },
+  "K+ | unchecked": {
+   "n": 1444,
+   "right": 1374,
+   "p": 0.9515
+  },
+  "K+ | unlisted": {
+   "n": 315,
+   "right": 302,
+   "p": 0.9584
+  },
+  "K+ | unsure": {
+   "n": 11,
+   "right": 7,
+   "p": 0.7666
+  },
+  "K- | confirmed 85+": {
+   "n": 90,
+   "right": 70,
+   "p": 0.7821
+  },
+  "K- | confirmed <85": {
+   "n": 9,
+   "right": 5,
+   "p": 0.6852
+  },
+  "K- | unchecked": {
+   "n": 410,
+   "right": 348,
+   "p": 0.8484
+  },
+  "K- | unlisted": {
+   "n": 159,
+   "right": 135,
+   "p": 0.8482
+  },
+  "K- | unsure": {
+   "n": 12,
+   "right": 7,
+   "p": 0.6825
+  },
+  "image 70-84": {
+   "n": 53,
+   "right": 37,
+   "p": 0.6919
+  },
+  "image 85+": {
+   "n": 119,
+   "right": 89,
+   "p": 0.7418
+  },
+  "image <70": {
+   "n": 18,
+   "right": 10,
+   "p": 0.5849
+  },
+  "image ?": {
+   "n": 28,
+   "right": 5,
+   "p": 0.2835
+  }
+ },
+ "kinds": {
+  "C": 0.7566,
+  "K+": 0.9456,
+  "K-": 0.8312,
+  "image": 0.6509
+ },
+ "cells": {
+  "C | confirmed 85+ || known": {
+   "n": 103,
+   "right": 90,
+   "p": 0.8675
+  },
+  "C | confirmed 85+ || new": {
+   "n": 141,
+   "right": 103,
+   "p": 0.7335
+  },
+  "C | confirmed 85+ || once": {
+   "n": 37,
+   "right": 30,
+   "p": 0.8065
+  },
+  "C | confirmed <85 || known": {
+   "n": 7,
+   "right": 5,
+   "p": 0.6999
+  },
+  "C | confirmed <85 || new": {
+   "n": 25,
+   "right": 15,
+   "p": 0.6212
+  },
+  "C | confirmed <85 || once": {
+   "n": 11,
+   "right": 9,
+   "p": 0.7631
+  },
+  "C | unchecked || known": {
+   "n": 11,
+   "right": 10,
+   "p": 0.8461
+  },
+  "C | unchecked || new": {
+   "n": 23,
+   "right": 18,
+   "p": 0.7767
+  },
+  "C | unchecked || once": {
+   "n": 10,
+   "right": 8,
+   "p": 0.782
+  },
+  "C | unsure || known": {
+   "n": 10,
+   "right": 6,
+   "p": 0.588
+  },
+  "C | unsure || new": {
+   "n": 14,
+   "right": 6,
+   "p": 0.4811
+  },
+  "C | unsure || once": {
+   "n": 1,
+   "right": 1,
+   "p": 0.6204
+  },
+  "K+ | confirmed 85+ || known": {
+   "n": 81,
+   "right": 74,
+   "p": 0.9123
+  },
+  "K+ | confirmed 85+ || new": {
+   "n": 13,
+   "right": 10,
+   "p": 0.8186
+  },
+  "K+ | confirmed 85+ || once": {
+   "n": 19,
+   "right": 17,
+   "p": 0.896
+  },
+  "K+ | confirmed <85 || known": {
+   "n": 12,
+   "right": 10,
+   "p": 0.8229
+  },
+  "K+ | confirmed <85 || new": {
+   "n": 2,
+   "right": 1,
+   "p": 0.7457
+  },
+  "K+ | confirmed <85 || once": {
+   "n": 1,
+   "right": 0,
+   "p": 0.7175
+  },
+  "K+ | unchecked || known": {
+   "n": 1190,
+   "right": 1146,
+   "p": 0.9629
+  },
+  "K+ | unchecked || new": {
+   "n": 96,
+   "right": 90,
+   "p": 0.9386
+  },
+  "K+ | unchecked || once": {
+   "n": 85,
+   "right": 76,
+   "p": 0.8991
+  },
+  "K+ | unlisted || known": {
+   "n": 215,
+   "right": 206,
+   "p": 0.9581
+  },
+  "K+ | unlisted || new": {
+   "n": 16,
+   "right": 13,
+   "p": 0.8611
+  },
+  "K+ | unlisted || once": {
+   "n": 9,
+   "right": 8,
+   "p": 0.9216
+  },
+  "K+ | unsure || known": {
+   "n": 9,
+   "right": 6,
+   "p": 0.7137
+  },
+  "K+ | unsure || new": {
+   "n": 1,
+   "right": 0,
+   "p": 0.6814
+  },
+  "K- | confirmed 85+ || known": {
+   "n": 48,
+   "right": 39,
+   "p": 0.8082
+  },
+  "K- | confirmed 85+ || new": {
+   "n": 28,
+   "right": 21,
+   "p": 0.7571
+  },
+  "K- | confirmed 85+ || once": {
+   "n": 12,
+   "right": 9,
+   "p": 0.7629
+  },
+  "K- | confirmed <85 || known": {
+   "n": 7,
+   "right": 4,
+   "p": 0.6321
+  },
+  "K- | confirmed <85 || new": {
+   "n": 1,
+   "right": 1,
+   "p": 0.7202
+  },
+  "K- | confirmed <85 || once": {
+   "n": 1,
+   "right": 0,
+   "p": 0.6091
+  },
+  "K- | unchecked || known": {
+   "n": 215,
+   "right": 191,
+   "p": 0.8869
+  },
+  "K- | unchecked || new": {
+   "n": 50,
+   "right": 40,
+   "p": 0.8067
+  },
+  "K- | unchecked || once": {
+   "n": 33,
+   "right": 28,
+   "p": 0.8485
+  },
+  "K- | unlisted || known": {
+   "n": 74,
+   "right": 68,
+   "p": 0.912
+  },
+  "K- | unlisted || new": {
+   "n": 8,
+   "right": 7,
+   "p": 0.8616
+  },
+  "K- | unlisted || once": {
+   "n": 8,
+   "right": 7,
+   "p": 0.8616
+  },
+  "K- | unsure || known": {
+   "n": 3,
+   "right": 1,
+   "p": 0.5872
+  },
+  "K- | unsure || new": {
+   "n": 5,
+   "right": 3,
+   "p": 0.6507
+  },
+  "K- | unsure || once": {
+   "n": 1,
+   "right": 1,
+   "p": 0.7177
+  },
+  "image 70-84 || known": {
+   "n": 21,
+   "right": 17,
+   "p": 0.7771
+  },
+  "image 70-84 || new": {
+   "n": 23,
+   "right": 14,
+   "p": 0.6302
+  },
+  "image 70-84 || once": {
+   "n": 4,
+   "right": 3,
+   "p": 0.7113
+  },
+  "image 85+ || known": {
+   "n": 48,
+   "right": 43,
+   "p": 0.8738
+  },
+  "image 85+ || new": {
+   "n": 21,
+   "right": 14,
+   "p": 0.6874
+  },
+  "image 85+ || once": {
+   "n": 11,
+   "right": 6,
+   "p": 0.6281
+  },
+  "image <70 || known": {
+   "n": 6,
+   "right": 4,
+   "p": 0.6199
+  },
+  "image <70 || new": {
+   "n": 5,
+   "right": 3,
+   "p": 0.5907
+  },
+  "image <70 || once": {
+   "n": 4,
+   "right": 3,
+   "p": 0.6399
+  },
+  "image ? || known": {
+   "n": 2,
+   "right": 1,
+   "p": 0.3268
+  },
+  "image ? || new": {
+   "n": 1,
+   "right": 0,
+   "p": 0.252
+  }
+ }
+}

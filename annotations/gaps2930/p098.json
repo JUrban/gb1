@@ -54,7 +54,7 @@
   "14": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "sodass $\\mathfrak{A}(x,y,z,u,v)$",
+   "text": "sodass<sup>?</sup> $\\mathfrak{A}(x,y,z,u,v)$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -66,7 +66,7 @@
   "17": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "ferner sei jedem Tripel von Dingen $x,y,z$ ein",
+   "text": "ferner sei jedem<sup>?</sup> Tripel<sup>?</sup> von Dingen $x,y,z$ ein",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -78,7 +78,7 @@
   "18": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "geordnetes Paar $u,v$ zugeordnet. bestimmte Auswahl.",
+   "text": "geordnetes Paar $u,v$ zugeordnet<sup>?</sup>. bestimmte<sup>?</sup> Auswahl<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

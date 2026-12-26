@@ -51,7 +51,7 @@
   "07": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "für $A(c)$ Einsetzen $\\overline{A(c)}$.",
+   "text": "für $A(c)$ Einsetzen<sup>?</sup> $\\overline{A(c)}$.",
    "formulas": 2,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -131,7 +131,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "somit: $a = b \\sim (X) (X(a) \\to X(b))$",
+   "text": "somit<sup>?</sup>: $a = b \\sim (X) (X(a) \\to X(b))$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -143,7 +143,7 @@
   "17": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$a = a, \\quad a = b \\& a = c \\to b = c$ ableitbar.",
+   "text": "$a = a, \\quad a = b \\& a = c \\to b = c$ ableitbar<sup>?</sup>.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -155,7 +155,7 @@
   "18": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "(das wesentliche ist hier, dass wir das Hinterglied der Formel $a = b \\to (A(a) \\to A(b))$",
+   "text": "(das wesentliche ist hier<sup>?</sup>, dass wir das Hinterglied der Formel $a = b \\to (A(a) \\to A(b))$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -167,7 +167,7 @@
   "19": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "nach der Bindung der Variablen $A$ als Prämisse nehmen können.)",
+   "text": "nach der Bindung<sup>?</sup> der Variablen $A$ als Prämisse nehmen können.)",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

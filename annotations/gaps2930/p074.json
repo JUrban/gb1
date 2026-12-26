@@ -57,7 +57,7 @@
   "13": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$A(a) \\to (B(a) \\to (A(a) \\& B(a)))$ einfacher:",
+   "text": "$A(a) \\to (B(a) \\to (A(a) \\& B(a)))$ einfacher<sup>?</sup>:",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -141,7 +141,7 @@
   "23": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$\\to (x) A(x) \\to (x)(A(x) \\& B(x))$ diese [ist?] [ableitbar.?]",
+   "text": "$\\to (x) A(x) \\to (x)(A(x) \\& B(x))$ diese ist<sup>?</sup> [ableitbar.?]",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -216,7 +216,7 @@
   "34": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "die Formeln gelten nicht, wenn $(x)$ mit $\\vee$ $(Ex)$ mit $\\&$ zusammengenommen werden.",
+   "text": "die Formeln gelten<sup>?</sup> nicht, wenn $(x)$ mit $\\vee$ $(Ex)$ mit $\\&$ zusammengenommen<sup>?</sup> werden.",
    "formulas": 4,
    "doubtful_formulas": 0,
    "marks_left": 0,

@@ -6,7 +6,7 @@ confidences on held-out pages (src/htr/calibrate.py -> models/lm/calibration.jso
 Confidence classes (calibrated probability that the word is right):
 
     H >= 0.90   printed plainly
-    M >= 0.60   printed plainly, alternatives listed
+    M >= 0.60   printed plainly from 0.80, with a raised question mark below (Wort<sup>?</sup>); alternatives listed
     L >= 0.30   printed as [Wort?], alternatives listed
     U <  0.30   printed as ⟨Wort?⟩; treated as unread in the running text and never translated
 
@@ -149,6 +149,26 @@ def words_of(line, cal=None, page=None, untranscribed=False):
     return out
 
 
+MID = 0.80            # a word of class M under this probability is printed with a raised question mark
+MID_MARK = "<sup>?</sup>"
+KIND_CAL = f"{ROOT}/config/look_again_calibration_kind.json"
+
+
+def kind_table(path=None):
+    """(table, vocabulary, kind, kind_p) of scripts/newwords.py: the probability of a word after both passes by its
+    category and by whether its spelling occurs in the transcription the readers' gallery was cut from (all pages
+    but the test pages).  (None, ...) when the table is not there."""
+    key = ("kind_table", path or KIND_CAL)
+    if key not in _CACHE:
+        if os.path.exists(key[1]):
+            sys.path.insert(0, f"{ROOT}/scripts")
+            import newwords
+            _CACHE[key] = (json.load(open(key[1], encoding="utf-8")), newwords.vocabulary(without=newwords.TEST), newwords.kind, newwords.kind_p)
+        else:
+            _CACHE[key] = (None, None, None, None)
+    return _CACHE[key]
+
+
 def corrected_words(line, page=None, untranscribed=False):
     """Tokens of a line that went through the corrector (scripts/correct.py apply): the corrector's strict
     reading, each word with the probability that it is right from the corrector's own calibration on folds
@@ -158,11 +178,19 @@ def corrected_words(line, page=None, untranscribed=False):
     The calibration comes from transcribed rows; `untranscribed` applies the same shift as for the recogniser
     alone, which was measured for the previous chain (an assumption until a review of the new readings)."""
     _, rc = review_data() if page is not None else ({}, None)
+    kt, vocab, kind_of, kind_p = kind_table()
     out = []
     for w in line["corrected"]["words"]:
         tok = w["tok"]
         fixed = tok == FORMULA or not tok.strip(PUNCT)
         p = 1.0 if fixed else float(w["p"])
+        kd = None
+        if untranscribed and not fixed and kt is not None and w.get("cat") in kt["categories"]:
+            # a word of the image pass's table in a row of this manuscript that has no transcription: its cell
+            # category x kind (new / once / known in the gallery vocabulary).  Other readings (the 1927 and 1934
+            # chains, transcribed rows) keep the probability they came with: the table was not tested there.
+            kd = kind_of(tok, vocab)
+            p = kind_p(kt, w["cat"], kd)
         p_machine = p
         if untranscribed and p < 1.0:
             p = u_shift(rc, p)
@@ -177,8 +205,15 @@ def corrected_words(line, page=None, untranscribed=False):
         out.append(dict(tok=tok, p=p, cls=conf_class(p), alts=sorted(merged.items(), key=lambda x: -x[1]),
                         drop=sum(q for a, q in (w.get("alts") or []) if a == "∅"), support=None, in_vocab=None,
                         review=None, p_machine=p_machine, review_better="", review_note="",
-                        source=w["cat"], guess=w.get("guess")))
+                        source=w["cat"], guess=w.get("guess"), kind=kd,
+                        mid=bool(kd is not None and conf_class(p) == "M" and p < MID)))
     return out
+
+
+def mid_marked(t):
+    """The word with the raised question mark before its closing punctuation."""
+    core = t.rstrip(PUNCT)
+    return (core + MID_MARK + t[len(core):]) if core else t
 
 
 SPOILED = 0.08        # share of the corrector's changes that replaced a right word (44 of 572 on three folds)
@@ -192,7 +227,7 @@ def markup(words) -> str:
         if w["tok"] == FORMULA:
             parts.append("¤")
         elif w["cls"] in ("H", "M"):
-            parts.append(t)
+            parts.append(mid_marked(t) if w.get("mid") else t)
         elif w["cls"] == "L":
             parts.append(f"[{t}?]")
         else:
@@ -402,7 +437,9 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
     if props:
         G.append("**Machine proposals for untranscribed lines.** Reading of the ink by the recogniser (`reports/recogniser.md`), "
                  "ranked with a lexicon and a language model. p = calibrated probability that the word is right "
-                 "(`reports/calibration.md`); class H ≥ 0.90, M ≥ 0.60, L ≥ 0.30, U < 0.30. "
+                 "(`reports/calibration.md`); class H ≥ 0.90, M ≥ 0.60, L ≥ 0.30, U < 0.30.  A word of class M under 0.80 carries a raised question mark in the proposal: "
+                 "its probability comes from where the word comes from and from whether its spelling occurs anywhere in the transcription, that is, whether the "
+                 "readers had a labelled outline of it (`reports/newwords.md`). "
                  "*review* = verdict of a reader who compared the ink with known outlines of the word without knowing the context "
                  "(`annotations/review/`, `reports/review.md`): same, similar, rejected (with the candidate whose outlines the reader found closer, if any); it is part of p; "
                  "an empty cell means that the line was not in the review sample or that no outline of the word is known; "

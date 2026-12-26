@@ -6,7 +6,7 @@
   "05": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "jede Zahl hat einen „Vorgänger“. „ $\\Phi$“ tritt neben „ $\\varepsilon$“ und „ $=$“",
+   "text": "jede Zahl hat einen „Vorgänger<sup>?</sup>“. „ $\\Phi$“ tritt neben<sup>?</sup> „ $\\varepsilon$“ und „ $=$“",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -17,7 +17,7 @@
   "06": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "Funktionsbegriff. Paar. $\\Phi(a, b, c)$",
+   "text": "Funktionsbegriff<sup>?</sup>. Paar. $\\Phi(a, b, c)$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -29,7 +29,7 @@
   "08": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "$a$ und $b$ bilden in dieser Reihenfolge das Paar $c$.",
+   "text": "$a$ und $b$ bilden<sup>?</sup> in dieser Reihenfolge das Paar $c$.",
    "formulas": 3,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -88,7 +88,7 @@
   "15": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "das hat: „es gibt die Menge der aus den Elementen von $a$ gebildeten Paare.“",
+   "text": "das hat: „es gibt die Menge der aus den Elementen<sup>?</sup> von $a$ gebildeten<sup>?</sup> Paare.“",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -100,7 +100,7 @@
   "16": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "was heißt: „ $b$ ist eine Funktion, die in einer Menge definiert ist“?",
+   "text": "was heißt: „ $b$ ist eine Funktion, die in einer Menge definiert<sup>?</sup> ist“?",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,

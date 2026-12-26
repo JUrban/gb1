@@ -69,7 +69,7 @@
   "12": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "beides dasselbe wie $\\overline{A} \\vee \\overline{B} \\vee C$.",
+   "text": "beides<sup>?</sup> dasselbe wie $\\overline{A} \\vee \\overline{B} \\vee C$.",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -81,7 +81,7 @@
   "13": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "[also?] statt $(A \\to B) \\& \\overline{B} \\to \\overline{A}$",
+   "text": "also<sup>?</sup> statt $(A \\to B) \\& \\overline{B} \\to \\overline{A}$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
@@ -129,7 +129,7 @@
   "17": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "beidemal ist auch die [Äquivalenz?] identisch wahr.",
+   "text": "beidemal<sup>?</sup> ist auch die [Äquivalenz?] identisch wahr.",
    "formulas": 0,
    "doubtful_formulas": 0,
    "marks_left": 0,

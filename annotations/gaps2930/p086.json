@@ -126,7 +126,7 @@
   "20": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "ohne Beschränkung der Allgemeinheit konnte ich annehmen $n_1 = 2$",
+   "text": "ohne Beschränkung der Allgemeinheit konnte ich annehmen<sup>?</sup> $n_1 = 2$",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
