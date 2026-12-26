@@ -13976,3 +13976,73 @@ doubts list as "asked from the table of results".
 them and may give a reader a folder without the axioms it needs (the running text of the manuscript is in every
 unit folder).  A reader that needs a third unit says so.  The proof of an induction "by hand" is checked by
 nobody but its writer; the verdict `proved by hand` is counted apart from `proved`.
+
+## H44 result: hidden formulas are read back; the calculation adds nothing to eye and argument; the key is the weaker side (26 Dec 2026, 13:19)
+
+All 24 readers handed in (12 units, the same 48 hidden formulas in both arms).  Tokens: ledger arm 1,377,304,
+eye-and-argument arm 690,159.  Logs: 23 without a path outside the folder; the ledger reader of c06 reports
+itself that a command overran its time and the shell wrote its output under the scratch folder (not opened).
+
+`scholar_loop.py maskfscore`, the count as registered (sign for sign after `fnorm`):
+
+| | ledger arm | eye and argument |
+|---|---:|---:|
+| the same sign for sign | 29 | 30 |
+| another formula | 19 | 17 |
+| nothing written | 0 | 1 |
+| another formula at certainty 95 and more | 16 | 13 |
+
+Expected: eye and argument 55 to 70 % (found 30 of 48, 63 %); ledger arm 70 to 85 % (found 29 of 48, 60 %:
+**below**); at most one "another formula" in ten at certainty 95 and more (found 16 and 13 of 48: **not met**).
+
+**By the decision rule**: the ledger arm is not ten points above (it is one formula below), so reading unread
+formulas does **not** become a duty of the ledger stage; a reader with the argument and the photograph does as
+well at half the tokens.  And since more than one in five of the better arm's formulas are "another formula" at
+certainty 95 and more, formulas filled in this way are published as proposals only.
+
+### The second count (made after seeing the first; labelled so in the scorer)
+
+`\seq` and `\to` counted as one sign, and the hidden token classed by what was typed: the same 31 (ledger) and
+32 (eye and argument); another formula 17 and 15.  Where the hidden token is a formula as typed (39): the same
+28 and 28, another 11 and 10.
+
+The two arms against each other (`--other`): the same formula at 42 of the 47 places where both wrote one; of
+these 30 are the transcription's and **12 are not**.  Two different formulas at 5 places.
+
+### The 18 places where an arm differs from the transcription: my reading of the three strings
+
+I have not looked at the ink of any of them; this is a reading of the typed token and the two answers.
+
+* Notation or layout only (5): a bare negation bar typed in three different ways, a brace over rows, a mark above
+  a bracket.
+* The typed token is faulty and both arms write the sound formula (6): a ligature in place of the "or" with its
+  bracket lost (p. 7), `x - 2` where the identity needs `x - y` (p. 51), `(x)(Ex)` where the second letter must
+  be `y` (p. 60), a bracket never closed (p. 118), a garbled `(ABx,y)` (p. 123), and the fourth axiom of group I
+  (p. 22), where the eye-and-argument reader writes the chain formula that the control ledger had found.
+* The doubt earlier readers had already raised, written again by both arms without seeing it (2): the inner
+  negation on p. 42, the long stroke on p. 44.
+* Equivalent or open (2): another bound letter (p. 118), `B_1` for `A_2` in a list of letters (p. 83).
+* Misses (3 places, 4 answers): both arms give only the first of two formulas under a brace (p. 32); the ledger
+  arm gives one of the four axioms (p. 22) and drops an underline (p. 32); the other arm leaves one list of
+  signs unwritten (p. 92).
+
+**No answer in either arm is a wrong sign in a formula whose typed form is sound.**  What the registered count
+calls "another formula" is, with three misses of extent, either typography or a fault of the key.
+
+### What this shows, and what it does not
+
+1. A formula in ordinary notation that is hidden in the text is read back from the photograph and the argument.
+   That is the easy part of these manuscripts (the shorthand is the hard part), but it is the part where the
+   machine-read rows and the 1927 and 1934 pages have their `¤` marks.
+2. The calculation does not add to it.  Every ledger reader says it had seen the ink before it computed
+   candidates, and the readers report that the calculation left exactly one candidate for about half of the
+   formulas; for the rest the ink chose among several.  Its use is the other one, shown in H41: it says which
+   typed formulas cannot stand.
+3. The typed key is wrong more often than the readers: 6 of the 48 hidden tokens (one in eight) are faulty as
+   typed, on top of the two doubts.  Scores of formulas against this key are lower bounds, and H31 to H33 (56
+   formulas reread) should be read with that in mind.
+4. Not shown: anything about formulas where the photograph is unclear.  The hidden tokens are a random draw from
+   transcribed rows, which an expert could read.
+
+Consequence for the pipeline: the `¤` tokens of formula rows go to a reader of the plain kind with the argument
+(`config/scholar_unread.md`), as proposals with a certainty; no calculation is required for them.

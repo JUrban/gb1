@@ -26,8 +26,8 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Does a **calculation** find wrong formulas? | 26 of 26 planted one-sign errors found and restored, by readers with no earlier proposal before them. | H41 |
 | What else did those readers find? | 26 typed formulas of the expert transcription that fail a calculation as they stand, in 44 pages; ten of them are no formula as typed. | H41 |
 | Does the calculation improve agreement with a key where the reading is our own? | No.  1927, all keyed blocks: word differences and formula symbols exactly as before. | H41 |
-| Can the loop read a formula nobody read? | @@H44ROW@@ | H44 |
-| What does the mathematics of the lectures come to? | 1929/30: 294 results, 55 faults on the paper, 22 corrections of the lecture account.  1927: 237, 44, 22.  @@H43ROW1934@@ | H43 |
+| Can the loop read a formula nobody read? | Yes, from photograph and argument: of 48 formulas hidden in the text, 30 come back sign for sign, and of the 18 others 13 are typography or a fault of the typed key.  The calculation adds nothing to that (29). | H44 |
+| What does the mathematics of the lectures come to? | 1929/30: 294 results, 55 faults on the paper, 22 corrections of the lecture account.  1927: 237, 44, 22.  1934: 196, 41, 29. | H43 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
 included; it is not led astray by an argued question; it does not find its own wrong words.  What the loop adds
@@ -173,7 +173,7 @@ rewrites the account.
 |---|---:|---|---:|---:|---:|
 | 1929/30 | 294 | 104 / 89 / 73 / 8 / 2 / 11 / 7 | 55 (45) | 22 | 70 |
 | 1927 | 237 | 83 / 25 / 53 / 49 / 12 / 11 / 4 | 44 (40) | 22 | 50 |
-@@H43TAB1934@@
+| 1934 | 196 | 80 / 20 / 54 / 25 / 6 / 5 / 6 | 41 (38) | 29 | 53 |
 
 Every ledger line the tables cite exists (1,629 and 1,210 citations); every statement given in checker syntax can
 be read (138 and 51), and every propositional one that is called proved is an identity (40 and 10).  The
@@ -187,7 +187,22 @@ statement that should now go to someone who knows the lecture.
 
 ### Hidden formulas (H44)
 
-@@H44TEXT@@
+*Asked.*  Can the loop read a formula that nobody has read?  In 12 units of 1929/30, four formulas each of
+transcribed rows were replaced by `¤` in the page text and the running text (48 formulas; the photographs
+untouched).  Two arms on the same folders: a ledger reader who is to compute the candidates first, and a reader
+with the argument and the photograph only (`config/scholar_unread.md`), at half the budget.
+*Measured.*  Sign for sign the same as the transcription: 29 of 48 (ledger) and 30 of 48 (eye and argument).  The
+two arms write the same formula at 42 places, and at 12 of these it is not the transcription's.  I read all 18
+places where an arm differs: five are typography (a bare bar typed three ways, a brace), six are faults of the
+typed token where both arms write the sound formula (`x - 2` where the identity needs `x - y`; `(x)(Ex)` for
+`(x)(Ey)`; a bracket never closed; a ligature in place of the "or"), two are doubts that earlier readers had
+raised at the same place, two are equivalent or open, three are misses of extent (one formula of two under a
+brace).  No answer is a wrong sign in a formula whose typed form is sound.
+*Decided, by the rule registered before.*  Reading unread formulas is not made a duty of the ledger stage: the
+calculation adds nothing to eye and argument here, and every ledger reader had looked at the ink before
+computing.  Filled formulas are published as proposals with a certainty.
+*Limit.*  The hidden formulas are ones an expert could read; nothing is shown for places where the photograph is
+unclear.
 
 ## 3. How to run it on a manuscript
 
