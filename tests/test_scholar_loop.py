@@ -337,6 +337,11 @@ def test_referee_scorer_counts_the_columns_of_an_argued_matter():
         assert k[h + "the reader's verdict is the right word: yes"] == 1 and k[h + "steps said not to follow from what they cite"] == 1
         assert (k[h + "steps where the reader says: yes"], k[h + "steps where the reader says: in part"], k[h + "steps where the reader says: no"], k[h + "steps where the reader says: not applicable (supplied)"]) == (1, 1, 1, 1)
         assert h + "steps on which the result is said to rest" not in k and c["each"][0]["right_word"] == "yes"
+        open(os.path.join(g, "referee.tsv"), "w").write("stands\t88\t-\tyes\t1\t9\tno: sound as written is the word\tEvery step follows.\n")     # the last two columns the other way round
+        SL.cmd_refscore(argparse.Namespace(dest=d, rerun=False, show=False))
+        c = json.load(open(os.path.join(d, "refscore.json")))
+        assert c["counts"][h + "the reader's verdict is the right word: no"] == 1 and c["counts"][h + "referees who wrote the last two columns in the other order"] == 1
+        assert c["each"][0]["right_word"].startswith("no: sound")
 
 
 def test_a_formula_stands_elsewhere_only_as_a_formula_of_its_own():

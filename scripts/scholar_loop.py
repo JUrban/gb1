@@ -2494,6 +2494,9 @@ def cmd_refscore(a):
         T[f"{g}: {v}"] += 1; T[f"{g}: the statement is the page's: {c[3].lower()[:8]}"] += 1
         T[f"{g}: checks of the first reader that test less than claimed"] += int(m.group()) if (m := re.search(r"\d+", c[4])) else 0
         if x.get("brief") == "scholar_referee_argue.md":
+            yn = lambda z: bool(re.match(r"(yes|no)\b", z.strip().lower()))
+            if not yn(c[7]) and yn(c[6]):               # a referee who put the sentence last and the yes or no before it
+                c[6], c[7] = c[7], c[6]; T[f"{g}: referees who wrote the last two columns in the other order"] += 1
             T[f"{g}: the reader's verdict is the right word: " + ("yes" if c[7].lower().startswith("yes") else "no" if c[7].lower().startswith("no") else "not said")] += 1
         ok = bad = 0
         if os.path.exists(f"{d}/steps.tsv"):            # the second brief: one line a step, column 4 says whether it follows from what it cites
