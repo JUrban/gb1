@@ -211,3 +211,6 @@ q4-h27-forecast,qwen4-q5,../56-reread/local_words.py,8d575cd,1929-30,argument an
 q4-h27-ink,qwen4-q5,../56-reread/local_words.py,8d575cd,1929-30,return to native strips with candidate examples and page overview,2048,q4-h27-forecast,../56-reread/h27.md
 astra-h27-score,opus-method-counts,../56-reread/word_score.py,5a66c6f,1929-30,word proposals and intervention on Astra own two-pass pages with complete phrase bounds,,paired12-words astra-h27-forecast astra-h27-ink,../56-reread/h27.md
 q4-h27-score,opus-method-counts,../56-reread/word_score.py,5a66c6f,1929-30,word proposals and intervention on Qwen own two-pass pages with complete phrase bounds,,paired12-words q4-h27-forecast q4-h27-ink,../56-reread/h27.md
+astra-math-copy,astra,../56-reread/math_pass.py,0062072,1929-30,notation only from native pages and strips for crossed comparison,,,../56-reread/math.md
+astra-math-forecast,astra,../56-reread/math_pass.py,0062072,1929-30,crossed argument and word forecasts with and without early access to copied symbols,,astra-math-copy astra-f2-text astra-f2-look,../56-reread/math.md
+astra-math-return,astra,../56-reread/math_pass.py,0062072,1929-30,word decisions on both matched readings after seeing the original handwriting,,astra-math-forecast,../56-reread/math.md
