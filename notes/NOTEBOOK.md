@@ -13622,8 +13622,10 @@ and a first look go against the transcription is a place where the transcription
 this family of readers misreads in a repeatable way; the control cannot tell these apart.  An expert's look at a
 sample of the 82 can, and nothing else I have can.
 
-**Differences of form between H42 and H40, for the record.**  The reason of a false question begins with
-`SUPPORTS <word>:` (one reader mentions the mark); the real questions have no such mark.  The readers' folders
+**Differences of form between H42 and H40, for the record.**  None that I can find in the questions: the reason
+of a false question begins with `SUPPORTS <word>:`, and so do the real ones (94 of the 111 reasons in the
+lecture reader's question file begin with "supports" in some spelling; an earlier version of this paragraph,
+pushed in `48ecff0`, said the real questions had no such mark, which was wrong).  The readers' folders
 had the same faults as in H40 (`.png` named where the rows are `.jpg`; `gallery2/`, `sigla.png` named but
 absent), and the readers report that the gallery had no cutting of one of the two words at some of their places,
 as in H40 (all eleven of the reports I recounted say so; the first four I did not recount).
