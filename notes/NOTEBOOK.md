@@ -15393,3 +15393,9 @@ today.
 of the loop: the words `is None or` stand in 20 of 281 programs of 1929/30 and 1927 (11 reader folders) and in
 6 of 79 of 1934 (6 folders).  The words can stand in sound code as well; I have read only t18's.  It gives the
 list of programs a run on weak checks would start from, no more.
+
+*(Added 16:43 UTC.)*  I read the screen's hits on 1929/30: twelve distinct lines in eight proofs, and **one** of
+them is this construction, t18's own; the rest is ordinary code (a partial function passing on "no value", a
+loop leaving a case out).  So the screen is no measure, and the weakness as found is one proof's, as the
+referees' entries by proof (0, 1, 18, 0) already said.  The gap in stage 10 stands as described: what a referee
+finds in the programs is not handed back.

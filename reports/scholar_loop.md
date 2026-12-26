@@ -281,6 +281,10 @@ statement, conclusion and programs untouched; six more referees get these in fol
 | the referees' own checks on my rerun, PASS / FAIL | 163 / 0 | 97 / 0 | 116 / 0 |
 | planted errors found, at the planted step | 4 of 6 | | |
 
+The line on checks that test less than they say is each referee's own number and its sums are carried by single
+entries: on four mended 1929/30 proofs an Opus referee enters 0, 0, 0, 0 and a Sonnet referee 0, 1, 18, 0 (see
+"Weak programs are not handed back" below).  Read it by proof.
+
 The four that were found are steps that now claim something false; each referee refutes the step with a case of
 its own, and three add that the first reader's program does the right thing and so never tested the text.  The
 two that were passed are steps that claim something true for a reason that does not give it: the lemma still
