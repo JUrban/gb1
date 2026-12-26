@@ -24,8 +24,9 @@ def selection(stage):
 
 
 def path(base,stage,passage,p):
-    if passage=="text":
-        return base/"text"
+    if passage in ("text","draft"):
+        return base/passage
+    check(passage=="look")
     return base/stage/"look"/f"f{roster()[1][p]}"
 
 
@@ -78,20 +79,20 @@ def identity(server,req):
     return [digest(Ask(server,None).body(**dict(req,max_tokens=n))) for n in (req["max_tokens"],4096)]
 
 
-def schedule(base,stage,passage,client):
+def schedule(base,stage,passage,client,factory=requests,pipeline=MODE):
     plan = {}
     for p in selection(stage):
         folder = path(base,stage,passage,p)
-        plan[str(p)] = [identity(client,r) for _,r in requests(folder,passage,p)]
-    return dict(pipeline=MODE,stage=stage,passage=passage,budget=BUDGET,requests=plan)
+        plan[str(p)] = [identity(client,r) for _,r in factory(folder,passage,p)]
+    return dict(pipeline=pipeline,stage=stage,passage=passage,budget=BUDGET,requests=plan)
 
 
-def sizes(base,stage,passage,server,plan):
+def sizes(base,stage,passage,server,plan,factory=requests):
     ctx = server.request("/props")["default_generation_settings"]["n_ctx"]
     ask = Ask(server,None)
     total = images = peak = ncall = rows = 0
     for p in selection(stage):
-        qs = requests(path(base,stage,passage,p),passage,p)
+        qs = factory(path(base,stage,passage,p),passage,p)
         for (t,r),pins in zip(qs,plan["requests"][str(p)],strict=True):
             count = ask.image_size if r["images"] else ask.text_size
             key,n,limit = count(**dict(r,max_tokens=4096))
@@ -144,7 +145,7 @@ def one(client,work,passage,p,targets,req,pins,recorded,validator=validate):
     return changes,decision
 
 
-def process(client,work,base,stage,passage,p,plan):
+def process(client,work,base,stage,passage,p,plan,factory=requests,validator=validate):
     folder = path(base,stage,passage,p)
     file = folder/"answers"/f"p{p:03d}.json"
     marker = work/"pages"/file.name
@@ -152,8 +153,8 @@ def process(client,work,base,stage,passage,p,plan):
     if marker.exists():
         check(file.exists())
     decisions,rows = [],{}
-    for (targets,req),pins in zip(requests(folder,passage,p),plan["requests"][str(p)],strict=True):
-        changes,decision = one(client,work,passage,p,targets,req,pins,recorded)
+    for (targets,req),pins in zip(factory(folder,passage,p),plan["requests"][str(p)],strict=True):
+        changes,decision = one(client,work,passage,p,targets,req,pins,recorded,validator)
         check(rows.keys().isdisjoint(changes))
         decisions.append(decision)
         rows.update(changes)
@@ -181,9 +182,7 @@ def prepare_look(data,base,stage):
 
 
 def run(data,base,stage,passage,mode):
-    server = Client(replay=mode!="read",timeout=1800)
     pages = selection(stage)
-    work = base/stage/(passage+"-log")
     if mode=="prepare":
         if passage=="look":
             prepare_look(data,base,stage)
@@ -197,7 +196,15 @@ def run(data,base,stage,passage,mode):
         for k in range(3):
             info = decode((base/stage/f"material-{k}.json").read_bytes())
             check(info["inputs"]==tree(base/stage/"look"/f"f{k}"))
-    plan = schedule(base,stage,passage,server)
+    batch(base,stage,passage,mode)
+
+
+def batch(base,stage,passage,mode,factory=requests,validator=validate,pipeline=MODE):
+    """Run a packet after its own preparation and source checks."""
+    server = Client(replay=mode!="read",timeout=1800)
+    pages = selection(stage)
+    work = base/stage/(passage+"-log")
+    plan = schedule(base,stage,passage,server,factory,pipeline)
     n = sum(map(len,plan["requests"].values()))
     if mode=="plan":
         print("Planned",stage,passage,n)
@@ -207,14 +214,14 @@ def run(data,base,stage,passage,mode):
         check(not (work/"sealed.json").exists())
     pin = bind(work/"plan.json",plan,server.replay)
     if not server.replay:
-        bind(work/"sizes.json",sizes(base,stage,passage,server,plan),False)
+        bind(work/"sizes.json",sizes(base,stage,passage,server,plan,factory),False)
     tick = time.monotonic()
     with ThreadPoolExecutor(max_workers=2) as pool:
-        results = list(pool.map(lambda p:process(server,work,base,stage,passage,p,plan),pages))
+        results = list(pool.map(lambda p:process(server,work,base,stage,passage,p,plan,factory,validator),pages))
     counts = Counter(d["status"] for _,items in results for d in items)
     check(n==sum(counts.values()))
     status = dict(plan=pin,pages={str(p):r for p,(r,_) in zip(pages,results,strict=True)},
-                  counts=counts,mode=MODE,sizes=digest((work/"sizes.json").read_bytes()))
+                  counts=counts,mode=pipeline,sizes=digest((work/"sizes.json").read_bytes()))
     seal = bind(work/"sealed.json",status,server.replay)
     print("Completed",stage,passage,mode,n,dict(counts),seal,round(time.monotonic()-tick,2),flush=True)
 
