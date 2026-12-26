@@ -166,3 +166,4 @@ map-1934-astra,astra,parallel.md,790461d,1934,astra-visual-map-v1 preselected si
 q4-position-route,selective-analysis,position_route.py,9b58d0e,1929-30,offline half-call selection using fixed option labels,,q4-position-paired q4-selective,position.md
 a1c-amd-timing3,fold-train-timing,../53-folds/fold_train.py,25182db,1929-30,AMD timing on fold 3 training data only without decoding,,a1c-projection3,../53-folds/README.md
 astra-sources-v1,astra-context-audit,context_sources.py,eeb2da3,1927+1934,assignment checks and contextual links after both reviews,,astra-1927-v1-context astra-1934-v1-context astra-1927-v1 astra-1934-v1,parallel.md
+a1c-amd-full3,fold-train-amd,../53-folds/fold_train.py,25182db,1929-30,full optical training with fold 3 and reserved pages excluded,,a1c-projection3,../53-folds/README.md

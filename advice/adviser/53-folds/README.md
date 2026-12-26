@@ -211,3 +211,35 @@ python -B "$V/fold_read.py" "$k" --folder "$PRIVATE/images$k" \
   --lm "$PRIVATE/lm$k" --model "$PRIVATE/full$k" --pin "$RECEIPT_SHA256" \
   --out "$PRIVATE/blind$k" --workers 5
 ```
+
+## AMD timing result on 26 December
+
+**The R9700 qualified.** The three cumulative training clocks were
+24, 32 and 39 seconds. The two warm intervals were eight and seven
+seconds for ten nominal steps each. The slower rate was 0.8 seconds
+per nominal step against a limit of 1.5. Peak PyTorch reservation
+was 15,382,609,920 bytes (14.33 GiB) against a 15 GiB limit.
+The trial sampled line, word and synthetic losses with finite values.
+
+[Checked timing counts](amd-timing.json) · [Prospective Qwen test](neighbours.md)
+
+The wrapper recorded 62.45 seconds, including 0.858 and 1.251
+seconds for the two final evaluations. Setup and saving together
+accounted for about 21.34 seconds. The timing check was repeated
+against the original checkpoint, logs and argument file. All three
+evaluations of the rule matched. No trial checkpoint enters the
+blind reader. Extrapolating the slower warm interval gives about
+8,000 seconds for 10,000 nominal steps before periodic evaluations.
+The short timing sample makes that a planning estimate.
+
+The private Qwen queue finished before the trial. Use exclusive
+GPU time for the first full fit on fold 3, with the original
+initializer and a new destination. Keep the CPU smoke, AMD timing
+and full training under separate IDs. Decoding still requires
+the full fit receipt and the final averaged model.
+
+```bash
+cmp "$V/amd-timing.json" <(python -B "$V/fold_gate.py" --folder "$PRIVATE/f3" --out "$PRIVATE/timing")
+python -B "$V/fold_train.py" full --folder "$PRIVATE/f3" --out "$PRIVATE/full3"
+sha256sum "$PRIVATE/full3/receipt.json" > "$PRIVATE/full3.sha256"
+```

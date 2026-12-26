@@ -1,0 +1,24 @@
+{
+  "training_clock": [
+    24,
+    32,
+    39
+  ],
+  "warm_seconds": [
+    8,
+    7
+  ],
+  "slower_per_nominal_step": 0.8,
+  "wall": 62.45,
+  "outside_training": 23.45,
+  "peak_reserved": 15382609920,
+  "ordinary": true,
+  "synthetic": true,
+  "finite": true,
+  "qualified": true,
+  "evaluation_seconds": [
+    0.858,
+    1.251
+  ],
+  "setup_and_save": 21.341
+}
