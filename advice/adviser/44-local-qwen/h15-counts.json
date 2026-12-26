@@ -1,0 +1,1810 @@
+{
+  "original": {
+    "arms": {
+      "examples": {
+        "assertion_accuracy": 0.6129,
+        "assertions": 31,
+        "correct": 19,
+        "flags": {
+          "any_length": 0,
+          "any_other": 18,
+          "any_unsure": 0,
+          "disagree": 15,
+          "opposite_letters": 7
+        },
+        "letter_accuracy": 0.90476,
+        "letters": 21,
+        "n": 46,
+        "opposite": 2,
+        "orders": {
+          "forward": {
+            "assertion_accuracy": 0.56522,
+            "assertions": 46,
+            "correct": 26,
+            "letter_accuracy": 0.78788,
+            "letters": 33,
+            "n": 46,
+            "opposite": 7,
+            "other": 13,
+            "unresolved": 0,
+            "wrong": 20
+          },
+          "reverse": {
+            "assertion_accuracy": 0.56522,
+            "assertions": 46,
+            "correct": 26,
+            "letter_accuracy": 0.83871,
+            "letters": 31,
+            "n": 46,
+            "opposite": 5,
+            "other": 15,
+            "unresolved": 0,
+            "wrong": 20
+          }
+        },
+        "other": 10,
+        "unresolved": 15,
+        "wrong": 12
+      },
+      "own": {
+        "assertion_accuracy": 0.57143,
+        "assertions": 21,
+        "correct": 12,
+        "flags": {
+          "any_length": 0,
+          "any_other": 14,
+          "any_unsure": 0,
+          "disagree": 25,
+          "opposite_letters": 11
+        },
+        "letter_accuracy": 0.57143,
+        "letters": 21,
+        "n": 46,
+        "opposite": 9,
+        "orders": {
+          "forward": {
+            "assertion_accuracy": 0.52174,
+            "assertions": 46,
+            "correct": 24,
+            "letter_accuracy": 0.58537,
+            "letters": 41,
+            "n": 46,
+            "opposite": 17,
+            "other": 5,
+            "unresolved": 0,
+            "wrong": 22
+          },
+          "reverse": {
+            "assertion_accuracy": 0.47826,
+            "assertions": 46,
+            "correct": 22,
+            "letter_accuracy": 0.59459,
+            "letters": 37,
+            "n": 46,
+            "opposite": 15,
+            "other": 9,
+            "unresolved": 0,
+            "wrong": 24
+          }
+        },
+        "other": 0,
+        "unresolved": 25,
+        "wrong": 9
+      },
+      "shift": {
+        "assertion_accuracy": 0.32143,
+        "assertions": 28,
+        "correct": 9,
+        "flags": {
+          "any_length": 0,
+          "any_other": 21,
+          "any_unsure": 0,
+          "disagree": 18,
+          "opposite_letters": 8
+        },
+        "letter_accuracy": 0.52941,
+        "letters": 17,
+        "n": 46,
+        "opposite": 8,
+        "orders": {
+          "forward": {
+            "assertion_accuracy": 0.26087,
+            "assertions": 46,
+            "correct": 12,
+            "letter_accuracy": 0.4,
+            "letters": 30,
+            "n": 46,
+            "opposite": 18,
+            "other": 16,
+            "unresolved": 0,
+            "wrong": 34
+          },
+          "reverse": {
+            "assertion_accuracy": 0.36957,
+            "assertions": 46,
+            "correct": 17,
+            "letter_accuracy": 0.56667,
+            "letters": 30,
+            "n": 46,
+            "opposite": 13,
+            "other": 16,
+            "unresolved": 0,
+            "wrong": 29
+          }
+        },
+        "other": 11,
+        "unresolved": 18,
+        "wrong": 19
+      },
+      "text": {
+        "assertion_accuracy": 0.17391,
+        "assertions": 23,
+        "correct": 4,
+        "flags": {
+          "any_length": 0,
+          "any_other": 28,
+          "any_unsure": 6,
+          "disagree": 22,
+          "opposite_letters": 6
+        },
+        "letter_accuracy": 0.4,
+        "letters": 10,
+        "n": 46,
+        "opposite": 6,
+        "orders": {
+          "forward": {
+            "assertion_accuracy": 0.2093,
+            "assertions": 43,
+            "correct": 9,
+            "letter_accuracy": 0.36,
+            "letters": 25,
+            "n": 46,
+            "opposite": 16,
+            "other": 18,
+            "unresolved": 3,
+            "wrong": 34
+          },
+          "reverse": {
+            "assertion_accuracy": 0.28571,
+            "assertions": 42,
+            "correct": 12,
+            "letter_accuracy": 0.63158,
+            "letters": 19,
+            "n": 46,
+            "opposite": 7,
+            "other": 23,
+            "unresolved": 4,
+            "wrong": 30
+          }
+        },
+        "other": 13,
+        "unresolved": 23,
+        "wrong": 19
+      }
+    },
+    "changed_image_count": 10,
+    "chose_shifted_letter": {
+      "examples": 2,
+      "own": 3,
+      "shift": 4,
+      "text": 0
+    },
+    "different_letter": 26,
+    "paired": {
+      "examples_over_own": {
+        "gained": 12,
+        "lost": 5,
+        "net": 7,
+        "transitions": {
+          "right_to_right": 7,
+          "right_to_unresolved": 4,
+          "right_to_wrong": 1,
+          "unresolved_to_right": 8,
+          "unresolved_to_unresolved": 9,
+          "unresolved_to_wrong": 8,
+          "wrong_to_right": 4,
+          "wrong_to_unresolved": 2,
+          "wrong_to_wrong": 3
+        }
+      },
+      "own_over_shift": {
+        "gained": 12,
+        "lost": 9,
+        "net": 3,
+        "transitions": {
+          "right_to_unresolved": 7,
+          "right_to_wrong": 2,
+          "unresolved_to_right": 7,
+          "unresolved_to_unresolved": 9,
+          "unresolved_to_wrong": 2,
+          "wrong_to_right": 5,
+          "wrong_to_unresolved": 9,
+          "wrong_to_wrong": 5
+        }
+      },
+      "own_over_text": {
+        "gained": 12,
+        "lost": 4,
+        "net": 8,
+        "transitions": {
+          "right_to_unresolved": 4,
+          "unresolved_to_right": 7,
+          "unresolved_to_unresolved": 13,
+          "unresolved_to_wrong": 3,
+          "wrong_to_right": 5,
+          "wrong_to_unresolved": 8,
+          "wrong_to_wrong": 6
+        }
+      }
+    },
+    "questions": {
+      "1": {
+        "examples_over_own": {
+          "gained": 4,
+          "lost": 0,
+          "net": 4,
+          "transitions": {
+            "unresolved_to_right": 2,
+            "unresolved_to_unresolved": 2,
+            "wrong_to_right": 2
+          }
+        },
+        "own_over_shift": {
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "transitions": {
+            "right_to_unresolved": 1,
+            "unresolved_to_unresolved": 1,
+            "unresolved_to_wrong": 1,
+            "wrong_to_unresolved": 2,
+            "wrong_to_wrong": 1
+          }
+        },
+        "own_over_text": {
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "transitions": {
+            "unresolved_to_unresolved": 2,
+            "unresolved_to_wrong": 1,
+            "wrong_to_unresolved": 2,
+            "wrong_to_wrong": 1
+          }
+        }
+      },
+      "2": {
+        "examples_over_own": {
+          "gained": 1,
+          "lost": 1,
+          "net": 0,
+          "transitions": {
+            "right_to_right": 3,
+            "right_to_unresolved": 1,
+            "unresolved_to_right": 1,
+            "unresolved_to_wrong": 1
+          }
+        },
+        "own_over_shift": {
+          "gained": 4,
+          "lost": 0,
+          "net": 4,
+          "transitions": {
+            "unresolved_to_right": 2,
+            "unresolved_to_unresolved": 2,
+            "wrong_to_right": 2
+          }
+        },
+        "own_over_text": {
+          "gained": 4,
+          "lost": 0,
+          "net": 4,
+          "transitions": {
+            "unresolved_to_right": 3,
+            "unresolved_to_unresolved": 2,
+            "wrong_to_right": 1
+          }
+        }
+      },
+      "3": {
+        "examples_over_own": {
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "transitions": {
+            "right_to_right": 1,
+            "right_to_unresolved": 1,
+            "unresolved_to_wrong": 1,
+            "wrong_to_unresolved": 2,
+            "wrong_to_wrong": 1
+          }
+        },
+        "own_over_shift": {
+          "gained": 2,
+          "lost": 2,
+          "net": 0,
+          "transitions": {
+            "right_to_unresolved": 1,
+            "right_to_wrong": 1,
+            "unresolved_to_right": 2,
+            "wrong_to_wrong": 2
+          }
+        },
+        "own_over_text": {
+          "gained": 2,
+          "lost": 1,
+          "net": 1,
+          "transitions": {
+            "right_to_unresolved": 1,
+            "unresolved_to_wrong": 1,
+            "wrong_to_right": 2,
+            "wrong_to_wrong": 2
+          }
+        }
+      },
+      "4": {
+        "examples_over_own": {
+          "gained": 2,
+          "lost": 1,
+          "net": 1,
+          "transitions": {
+            "right_to_right": 1,
+            "right_to_wrong": 1,
+            "unresolved_to_right": 1,
+            "unresolved_to_wrong": 2,
+            "wrong_to_right": 1
+          }
+        },
+        "own_over_shift": {
+          "gained": 2,
+          "lost": 0,
+          "net": 2,
+          "transitions": {
+            "unresolved_to_right": 1,
+            "unresolved_to_unresolved": 1,
+            "wrong_to_right": 1,
+            "wrong_to_unresolved": 2,
+            "wrong_to_wrong": 1
+          }
+        },
+        "own_over_text": {
+          "gained": 2,
+          "lost": 2,
+          "net": 0,
+          "transitions": {
+            "right_to_unresolved": 2,
+            "unresolved_to_right": 1,
+            "wrong_to_right": 1,
+            "wrong_to_unresolved": 1,
+            "wrong_to_wrong": 1
+          }
+        }
+      },
+      "5": {
+        "examples_over_own": {
+          "gained": 2,
+          "lost": 0,
+          "net": 2,
+          "transitions": {
+            "right_to_right": 1,
+            "unresolved_to_right": 2,
+            "unresolved_to_unresolved": 2
+          }
+        },
+        "own_over_shift": {
+          "gained": 1,
+          "lost": 2,
+          "net": -1,
+          "transitions": {
+            "right_to_unresolved": 2,
+            "unresolved_to_unresolved": 2,
+            "wrong_to_right": 1
+          }
+        },
+        "own_over_text": {
+          "gained": 1,
+          "lost": 0,
+          "net": 1,
+          "transitions": {
+            "unresolved_to_unresolved": 3,
+            "wrong_to_right": 1,
+            "wrong_to_unresolved": 1
+          }
+        }
+      },
+      "6": {
+        "examples_over_own": {
+          "gained": 2,
+          "lost": 1,
+          "net": 1,
+          "transitions": {
+            "right_to_unresolved": 1,
+            "unresolved_to_right": 1,
+            "unresolved_to_unresolved": 1,
+            "unresolved_to_wrong": 1,
+            "wrong_to_right": 1
+          }
+        },
+        "own_over_shift": {
+          "gained": 1,
+          "lost": 2,
+          "net": -1,
+          "transitions": {
+            "right_to_unresolved": 1,
+            "right_to_wrong": 1,
+            "unresolved_to_right": 1,
+            "unresolved_to_unresolved": 1,
+            "wrong_to_unresolved": 1
+          }
+        },
+        "own_over_text": {
+          "gained": 1,
+          "lost": 0,
+          "net": 1,
+          "transitions": {
+            "unresolved_to_right": 1,
+            "unresolved_to_unresolved": 2,
+            "wrong_to_unresolved": 1,
+            "wrong_to_wrong": 1
+          }
+        }
+      },
+      "7": {
+        "examples_over_own": {
+          "gained": 1,
+          "lost": 1,
+          "net": 0,
+          "transitions": {
+            "right_to_right": 1,
+            "right_to_unresolved": 1,
+            "unresolved_to_right": 1,
+            "unresolved_to_unresolved": 1,
+            "unresolved_to_wrong": 1,
+            "wrong_to_wrong": 1
+          }
+        },
+        "own_over_shift": {
+          "gained": 2,
+          "lost": 1,
+          "net": 1,
+          "transitions": {
+            "right_to_unresolved": 1,
+            "unresolved_to_right": 1,
+            "wrong_to_right": 1,
+            "wrong_to_unresolved": 2,
+            "wrong_to_wrong": 1
+          }
+        },
+        "own_over_text": {
+          "gained": 2,
+          "lost": 0,
+          "net": 2,
+          "transitions": {
+            "unresolved_to_right": 2,
+            "unresolved_to_unresolved": 2,
+            "unresolved_to_wrong": 1,
+            "wrong_to_unresolved": 1
+          }
+        }
+      },
+      "8": {
+        "examples_over_own": {
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "transitions": {
+            "unresolved_to_unresolved": 3,
+            "unresolved_to_wrong": 2,
+            "wrong_to_wrong": 1
+          }
+        },
+        "own_over_shift": {
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "transitions": {
+            "right_to_unresolved": 1,
+            "unresolved_to_unresolved": 2,
+            "unresolved_to_wrong": 1,
+            "wrong_to_unresolved": 2
+          }
+        },
+        "own_over_text": {
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "transitions": {
+            "right_to_unresolved": 1,
+            "unresolved_to_unresolved": 2,
+            "wrong_to_unresolved": 2,
+            "wrong_to_wrong": 1
+          }
+        }
+      }
+    },
+    "split": {
+      "illustrated": {
+        "arms": {
+          "examples": {
+            "assertion_accuracy": 0.6129,
+            "assertions": 31,
+            "correct": 19,
+            "flags": {
+              "any_length": 0,
+              "any_other": 18,
+              "any_unsure": 0,
+              "disagree": 15,
+              "opposite_letters": 7
+            },
+            "letter_accuracy": 0.90476,
+            "letters": 21,
+            "n": 46,
+            "opposite": 2,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": 0.56522,
+                "assertions": 46,
+                "correct": 26,
+                "letter_accuracy": 0.78788,
+                "letters": 33,
+                "n": 46,
+                "opposite": 7,
+                "other": 13,
+                "unresolved": 0,
+                "wrong": 20
+              },
+              "reverse": {
+                "assertion_accuracy": 0.56522,
+                "assertions": 46,
+                "correct": 26,
+                "letter_accuracy": 0.83871,
+                "letters": 31,
+                "n": 46,
+                "opposite": 5,
+                "other": 15,
+                "unresolved": 0,
+                "wrong": 20
+              }
+            },
+            "other": 10,
+            "unresolved": 15,
+            "wrong": 12
+          },
+          "own": {
+            "assertion_accuracy": 0.57143,
+            "assertions": 21,
+            "correct": 12,
+            "flags": {
+              "any_length": 0,
+              "any_other": 14,
+              "any_unsure": 0,
+              "disagree": 25,
+              "opposite_letters": 11
+            },
+            "letter_accuracy": 0.57143,
+            "letters": 21,
+            "n": 46,
+            "opposite": 9,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": 0.52174,
+                "assertions": 46,
+                "correct": 24,
+                "letter_accuracy": 0.58537,
+                "letters": 41,
+                "n": 46,
+                "opposite": 17,
+                "other": 5,
+                "unresolved": 0,
+                "wrong": 22
+              },
+              "reverse": {
+                "assertion_accuracy": 0.47826,
+                "assertions": 46,
+                "correct": 22,
+                "letter_accuracy": 0.59459,
+                "letters": 37,
+                "n": 46,
+                "opposite": 15,
+                "other": 9,
+                "unresolved": 0,
+                "wrong": 24
+              }
+            },
+            "other": 0,
+            "unresolved": 25,
+            "wrong": 9
+          },
+          "shift": {
+            "assertion_accuracy": 0.32143,
+            "assertions": 28,
+            "correct": 9,
+            "flags": {
+              "any_length": 0,
+              "any_other": 21,
+              "any_unsure": 0,
+              "disagree": 18,
+              "opposite_letters": 8
+            },
+            "letter_accuracy": 0.52941,
+            "letters": 17,
+            "n": 46,
+            "opposite": 8,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": 0.26087,
+                "assertions": 46,
+                "correct": 12,
+                "letter_accuracy": 0.4,
+                "letters": 30,
+                "n": 46,
+                "opposite": 18,
+                "other": 16,
+                "unresolved": 0,
+                "wrong": 34
+              },
+              "reverse": {
+                "assertion_accuracy": 0.36957,
+                "assertions": 46,
+                "correct": 17,
+                "letter_accuracy": 0.56667,
+                "letters": 30,
+                "n": 46,
+                "opposite": 13,
+                "other": 16,
+                "unresolved": 0,
+                "wrong": 29
+              }
+            },
+            "other": 11,
+            "unresolved": 18,
+            "wrong": 19
+          },
+          "text": {
+            "assertion_accuracy": 0.17391,
+            "assertions": 23,
+            "correct": 4,
+            "flags": {
+              "any_length": 0,
+              "any_other": 28,
+              "any_unsure": 6,
+              "disagree": 22,
+              "opposite_letters": 6
+            },
+            "letter_accuracy": 0.4,
+            "letters": 10,
+            "n": 46,
+            "opposite": 6,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": 0.2093,
+                "assertions": 43,
+                "correct": 9,
+                "letter_accuracy": 0.36,
+                "letters": 25,
+                "n": 46,
+                "opposite": 16,
+                "other": 18,
+                "unresolved": 3,
+                "wrong": 34
+              },
+              "reverse": {
+                "assertion_accuracy": 0.28571,
+                "assertions": 42,
+                "correct": 12,
+                "letter_accuracy": 0.63158,
+                "letters": 19,
+                "n": 46,
+                "opposite": 7,
+                "other": 23,
+                "unresolved": 4,
+                "wrong": 30
+              }
+            },
+            "other": 13,
+            "unresolved": 23,
+            "wrong": 19
+          }
+        },
+        "changed_image_count": 10,
+        "chose_shifted_letter": {
+          "examples": 2,
+          "own": 3,
+          "shift": 4,
+          "text": 0
+        },
+        "different_letter": 26,
+        "paired": {
+          "examples_over_own": {
+            "gained": 12,
+            "lost": 5,
+            "net": 7,
+            "transitions": {
+              "right_to_right": 7,
+              "right_to_unresolved": 4,
+              "right_to_wrong": 1,
+              "unresolved_to_right": 8,
+              "unresolved_to_unresolved": 9,
+              "unresolved_to_wrong": 8,
+              "wrong_to_right": 4,
+              "wrong_to_unresolved": 2,
+              "wrong_to_wrong": 3
+            }
+          },
+          "own_over_shift": {
+            "gained": 12,
+            "lost": 9,
+            "net": 3,
+            "transitions": {
+              "right_to_unresolved": 7,
+              "right_to_wrong": 2,
+              "unresolved_to_right": 7,
+              "unresolved_to_unresolved": 9,
+              "unresolved_to_wrong": 2,
+              "wrong_to_right": 5,
+              "wrong_to_unresolved": 9,
+              "wrong_to_wrong": 5
+            }
+          },
+          "own_over_text": {
+            "gained": 12,
+            "lost": 4,
+            "net": 8,
+            "transitions": {
+              "right_to_unresolved": 4,
+              "unresolved_to_right": 7,
+              "unresolved_to_unresolved": 13,
+              "unresolved_to_wrong": 3,
+              "wrong_to_right": 5,
+              "wrong_to_unresolved": 8,
+              "wrong_to_wrong": 6
+            }
+          }
+        }
+      },
+      "unillustrated": {
+        "arms": {
+          "examples": {
+            "assertion_accuracy": null,
+            "assertions": 0,
+            "correct": 0,
+            "flags": {},
+            "letter_accuracy": null,
+            "letters": 0,
+            "n": 0,
+            "opposite": 0,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": null,
+                "assertions": 0,
+                "correct": 0,
+                "letter_accuracy": null,
+                "letters": 0,
+                "n": 0,
+                "opposite": 0,
+                "other": 0,
+                "unresolved": 0,
+                "wrong": 0
+              },
+              "reverse": {
+                "assertion_accuracy": null,
+                "assertions": 0,
+                "correct": 0,
+                "letter_accuracy": null,
+                "letters": 0,
+                "n": 0,
+                "opposite": 0,
+                "other": 0,
+                "unresolved": 0,
+                "wrong": 0
+              }
+            },
+            "other": 0,
+            "unresolved": 0,
+            "wrong": 0
+          },
+          "own": {
+            "assertion_accuracy": null,
+            "assertions": 0,
+            "correct": 0,
+            "flags": {},
+            "letter_accuracy": null,
+            "letters": 0,
+            "n": 0,
+            "opposite": 0,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": null,
+                "assertions": 0,
+                "correct": 0,
+                "letter_accuracy": null,
+                "letters": 0,
+                "n": 0,
+                "opposite": 0,
+                "other": 0,
+                "unresolved": 0,
+                "wrong": 0
+              },
+              "reverse": {
+                "assertion_accuracy": null,
+                "assertions": 0,
+                "correct": 0,
+                "letter_accuracy": null,
+                "letters": 0,
+                "n": 0,
+                "opposite": 0,
+                "other": 0,
+                "unresolved": 0,
+                "wrong": 0
+              }
+            },
+            "other": 0,
+            "unresolved": 0,
+            "wrong": 0
+          },
+          "shift": {
+            "assertion_accuracy": null,
+            "assertions": 0,
+            "correct": 0,
+            "flags": {},
+            "letter_accuracy": null,
+            "letters": 0,
+            "n": 0,
+            "opposite": 0,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": null,
+                "assertions": 0,
+                "correct": 0,
+                "letter_accuracy": null,
+                "letters": 0,
+                "n": 0,
+                "opposite": 0,
+                "other": 0,
+                "unresolved": 0,
+                "wrong": 0
+              },
+              "reverse": {
+                "assertion_accuracy": null,
+                "assertions": 0,
+                "correct": 0,
+                "letter_accuracy": null,
+                "letters": 0,
+                "n": 0,
+                "opposite": 0,
+                "other": 0,
+                "unresolved": 0,
+                "wrong": 0
+              }
+            },
+            "other": 0,
+            "unresolved": 0,
+            "wrong": 0
+          },
+          "text": {
+            "assertion_accuracy": null,
+            "assertions": 0,
+            "correct": 0,
+            "flags": {},
+            "letter_accuracy": null,
+            "letters": 0,
+            "n": 0,
+            "opposite": 0,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": null,
+                "assertions": 0,
+                "correct": 0,
+                "letter_accuracy": null,
+                "letters": 0,
+                "n": 0,
+                "opposite": 0,
+                "other": 0,
+                "unresolved": 0,
+                "wrong": 0
+              },
+              "reverse": {
+                "assertion_accuracy": null,
+                "assertions": 0,
+                "correct": 0,
+                "letter_accuracy": null,
+                "letters": 0,
+                "n": 0,
+                "opposite": 0,
+                "other": 0,
+                "unresolved": 0,
+                "wrong": 0
+              }
+            },
+            "other": 0,
+            "unresolved": 0,
+            "wrong": 0
+          }
+        },
+        "changed_image_count": 0,
+        "chose_shifted_letter": {
+          "examples": 0,
+          "own": 0,
+          "shift": 0,
+          "text": 0
+        },
+        "different_letter": 0,
+        "paired": {
+          "examples_over_own": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0,
+            "transitions": {}
+          },
+          "own_over_shift": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0,
+            "transitions": {}
+          },
+          "own_over_text": {
+            "gained": 0,
+            "lost": 0,
+            "net": 0,
+            "transitions": {}
+          }
+        }
+      }
+    }
+  },
+  "repeated": {
+    "appearances": 40,
+    "bodies": 508,
+    "inconsistent_groups": 6,
+    "repeated_groups": 20
+  },
+  "rows_in_both": 10,
+  "rule": {
+    "advance": false,
+    "questions_improved": 3,
+    "retain_examples": false
+  },
+  "single": {
+    "arms": {
+      "examples": {
+        "assertion_accuracy": 0.27273,
+        "assertions": 11,
+        "correct": 3,
+        "flags": {
+          "any_length": 0,
+          "any_other": 13,
+          "any_unsure": 0,
+          "disagree": 9,
+          "opposite_letters": 4
+        },
+        "letter_accuracy": 1.0,
+        "letters": 3,
+        "n": 20,
+        "opposite": 0,
+        "orders": {
+          "forward": {
+            "assertion_accuracy": 0.25,
+            "assertions": 20,
+            "correct": 5,
+            "letter_accuracy": 0.55556,
+            "letters": 9,
+            "n": 20,
+            "opposite": 4,
+            "other": 11,
+            "unresolved": 0,
+            "wrong": 15
+          },
+          "reverse": {
+            "assertion_accuracy": 0.4,
+            "assertions": 20,
+            "correct": 8,
+            "letter_accuracy": 0.8,
+            "letters": 10,
+            "n": 20,
+            "opposite": 2,
+            "other": 10,
+            "unresolved": 0,
+            "wrong": 12
+          }
+        },
+        "other": 8,
+        "unresolved": 9,
+        "wrong": 8
+      },
+      "own": {
+        "assertion_accuracy": 0.6,
+        "assertions": 15,
+        "correct": 9,
+        "flags": {
+          "any_length": 0,
+          "any_other": 3,
+          "any_unsure": 0,
+          "disagree": 5,
+          "opposite_letters": 3
+        },
+        "letter_accuracy": 0.64286,
+        "letters": 14,
+        "n": 20,
+        "opposite": 5,
+        "orders": {
+          "forward": {
+            "assertion_accuracy": 0.6,
+            "assertions": 20,
+            "correct": 12,
+            "letter_accuracy": 0.63158,
+            "letters": 19,
+            "n": 20,
+            "opposite": 7,
+            "other": 1,
+            "unresolved": 0,
+            "wrong": 8
+          },
+          "reverse": {
+            "assertion_accuracy": 0.5,
+            "assertions": 20,
+            "correct": 10,
+            "letter_accuracy": 0.58824,
+            "letters": 17,
+            "n": 20,
+            "opposite": 7,
+            "other": 3,
+            "unresolved": 0,
+            "wrong": 10
+          }
+        },
+        "other": 1,
+        "unresolved": 5,
+        "wrong": 6
+      },
+      "shift": {
+        "assertion_accuracy": 0.45455,
+        "assertions": 11,
+        "correct": 5,
+        "flags": {
+          "any_length": 0,
+          "any_other": 4,
+          "any_unsure": 0,
+          "disagree": 9,
+          "opposite_letters": 6
+        },
+        "letter_accuracy": 0.5,
+        "letters": 10,
+        "n": 20,
+        "opposite": 5,
+        "orders": {
+          "forward": {
+            "assertion_accuracy": 0.4,
+            "assertions": 20,
+            "correct": 8,
+            "letter_accuracy": 0.44444,
+            "letters": 18,
+            "n": 20,
+            "opposite": 10,
+            "other": 2,
+            "unresolved": 0,
+            "wrong": 12
+          },
+          "reverse": {
+            "assertion_accuracy": 0.45,
+            "assertions": 20,
+            "correct": 9,
+            "letter_accuracy": 0.52941,
+            "letters": 17,
+            "n": 20,
+            "opposite": 8,
+            "other": 3,
+            "unresolved": 0,
+            "wrong": 11
+          }
+        },
+        "other": 1,
+        "unresolved": 9,
+        "wrong": 6
+      },
+      "text": {
+        "assertion_accuracy": 0.5,
+        "assertions": 4,
+        "correct": 2,
+        "flags": {
+          "any_length": 0,
+          "any_other": 10,
+          "any_unsure": 4,
+          "disagree": 15,
+          "opposite_letters": 5
+        },
+        "letter_accuracy": 0.66667,
+        "letters": 3,
+        "n": 20,
+        "opposite": 1,
+        "orders": {
+          "forward": {
+            "assertion_accuracy": 0.3125,
+            "assertions": 16,
+            "correct": 5,
+            "letter_accuracy": 0.55556,
+            "letters": 9,
+            "n": 20,
+            "opposite": 4,
+            "other": 7,
+            "unresolved": 4,
+            "wrong": 11
+          },
+          "reverse": {
+            "assertion_accuracy": 0.42105,
+            "assertions": 19,
+            "correct": 8,
+            "letter_accuracy": 0.53333,
+            "letters": 15,
+            "n": 20,
+            "opposite": 7,
+            "other": 4,
+            "unresolved": 1,
+            "wrong": 11
+          }
+        },
+        "other": 1,
+        "unresolved": 16,
+        "wrong": 2
+      }
+    },
+    "changed_image_count": 4,
+    "chose_shifted_letter": {
+      "examples": 0,
+      "own": 2,
+      "shift": 4,
+      "text": 1
+    },
+    "different_letter": 12,
+    "paired": {
+      "examples_over_own": {
+        "gained": 0,
+        "lost": 6,
+        "net": -6,
+        "transitions": {
+          "right_to_right": 3,
+          "right_to_unresolved": 4,
+          "right_to_wrong": 2,
+          "unresolved_to_unresolved": 2,
+          "unresolved_to_wrong": 3,
+          "wrong_to_unresolved": 3,
+          "wrong_to_wrong": 3
+        }
+      },
+      "own_over_shift": {
+        "gained": 7,
+        "lost": 3,
+        "net": 4,
+        "transitions": {
+          "right_to_right": 2,
+          "right_to_unresolved": 3,
+          "unresolved_to_right": 4,
+          "unresolved_to_wrong": 5,
+          "wrong_to_right": 3,
+          "wrong_to_unresolved": 2,
+          "wrong_to_wrong": 1
+        }
+      },
+      "own_over_text": {
+        "gained": 8,
+        "lost": 1,
+        "net": 7,
+        "transitions": {
+          "right_to_right": 1,
+          "right_to_unresolved": 1,
+          "unresolved_to_right": 7,
+          "unresolved_to_unresolved": 4,
+          "unresolved_to_wrong": 5,
+          "wrong_to_right": 1,
+          "wrong_to_wrong": 1
+        }
+      }
+    },
+    "questions": {
+      "1": {
+        "examples_over_own": {
+          "gained": 0,
+          "lost": 3,
+          "net": -3,
+          "transitions": {
+            "right_to_unresolved": 1,
+            "right_to_wrong": 2,
+            "unresolved_to_wrong": 1,
+            "wrong_to_wrong": 1
+          }
+        },
+        "own_over_shift": {
+          "gained": 3,
+          "lost": 0,
+          "net": 3,
+          "transitions": {
+            "unresolved_to_right": 1,
+            "unresolved_to_wrong": 1,
+            "wrong_to_right": 2,
+            "wrong_to_unresolved": 1
+          }
+        },
+        "own_over_text": {
+          "gained": 3,
+          "lost": 0,
+          "net": 3,
+          "transitions": {
+            "unresolved_to_right": 2,
+            "unresolved_to_unresolved": 1,
+            "unresolved_to_wrong": 1,
+            "wrong_to_right": 1
+          }
+        }
+      },
+      "2": {
+        "examples_over_own": {
+          "gained": 0,
+          "lost": 2,
+          "net": -2,
+          "transitions": {
+            "right_to_unresolved": 2,
+            "unresolved_to_wrong": 1,
+            "wrong_to_unresolved": 1,
+            "wrong_to_wrong": 1
+          }
+        },
+        "own_over_shift": {
+          "gained": 1,
+          "lost": 1,
+          "net": 0,
+          "transitions": {
+            "right_to_right": 1,
+            "right_to_unresolved": 1,
+            "unresolved_to_right": 1,
+            "unresolved_to_wrong": 2
+          }
+        },
+        "own_over_text": {
+          "gained": 1,
+          "lost": 0,
+          "net": 1,
+          "transitions": {
+            "right_to_right": 1,
+            "unresolved_to_right": 1,
+            "unresolved_to_unresolved": 1,
+            "unresolved_to_wrong": 1,
+            "wrong_to_wrong": 1
+          }
+        }
+      },
+      "3": {
+        "examples_over_own": {
+          "gained": 0,
+          "lost": 0,
+          "net": 0,
+          "transitions": {
+            "right_to_right": 1,
+            "unresolved_to_unresolved": 1,
+            "wrong_to_unresolved": 2,
+            "wrong_to_wrong": 1
+          }
+        },
+        "own_over_shift": {
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "transitions": {
+            "right_to_right": 1,
+            "right_to_unresolved": 1,
+            "unresolved_to_wrong": 2,
+            "wrong_to_wrong": 1
+          }
+        },
+        "own_over_text": {
+          "gained": 1,
+          "lost": 0,
+          "net": 1,
+          "transitions": {
+            "unresolved_to_right": 1,
+            "unresolved_to_unresolved": 1,
+            "unresolved_to_wrong": 3
+          }
+        }
+      },
+      "4": {
+        "examples_over_own": {
+          "gained": 0,
+          "lost": 1,
+          "net": -1,
+          "transitions": {
+            "right_to_right": 2,
+            "right_to_unresolved": 1,
+            "unresolved_to_unresolved": 1,
+            "unresolved_to_wrong": 1
+          }
+        },
+        "own_over_shift": {
+          "gained": 3,
+          "lost": 1,
+          "net": 2,
+          "transitions": {
+            "right_to_unresolved": 1,
+            "unresolved_to_right": 2,
+            "wrong_to_right": 1,
+            "wrong_to_unresolved": 1
+          }
+        },
+        "own_over_text": {
+          "gained": 3,
+          "lost": 1,
+          "net": 2,
+          "transitions": {
+            "right_to_unresolved": 1,
+            "unresolved_to_right": 3,
+            "unresolved_to_unresolved": 1
+          }
+        }
+      }
+    },
+    "split": {
+      "illustrated": {
+        "arms": {
+          "examples": {
+            "assertion_accuracy": 0.2,
+            "assertions": 5,
+            "correct": 1,
+            "flags": {
+              "any_length": 0,
+              "any_other": 6,
+              "any_unsure": 0,
+              "disagree": 3,
+              "opposite_letters": 1
+            },
+            "letter_accuracy": 1.0,
+            "letters": 1,
+            "n": 8,
+            "opposite": 0,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": 0.125,
+                "assertions": 8,
+                "correct": 1,
+                "letter_accuracy": 0.33333,
+                "letters": 3,
+                "n": 8,
+                "opposite": 2,
+                "other": 5,
+                "unresolved": 0,
+                "wrong": 7
+              },
+              "reverse": {
+                "assertion_accuracy": 0.375,
+                "assertions": 8,
+                "correct": 3,
+                "letter_accuracy": 1.0,
+                "letters": 3,
+                "n": 8,
+                "opposite": 0,
+                "other": 5,
+                "unresolved": 0,
+                "wrong": 5
+              }
+            },
+            "other": 4,
+            "unresolved": 3,
+            "wrong": 4
+          },
+          "own": {
+            "assertion_accuracy": 0.5,
+            "assertions": 6,
+            "correct": 3,
+            "flags": {
+              "any_length": 0,
+              "any_other": 1,
+              "any_unsure": 0,
+              "disagree": 2,
+              "opposite_letters": 1
+            },
+            "letter_accuracy": 0.5,
+            "letters": 6,
+            "n": 8,
+            "opposite": 3,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": 0.5,
+                "assertions": 8,
+                "correct": 4,
+                "letter_accuracy": 0.5,
+                "letters": 8,
+                "n": 8,
+                "opposite": 4,
+                "other": 0,
+                "unresolved": 0,
+                "wrong": 4
+              },
+              "reverse": {
+                "assertion_accuracy": 0.5,
+                "assertions": 8,
+                "correct": 4,
+                "letter_accuracy": 0.57143,
+                "letters": 7,
+                "n": 8,
+                "opposite": 3,
+                "other": 1,
+                "unresolved": 0,
+                "wrong": 4
+              }
+            },
+            "other": 0,
+            "unresolved": 2,
+            "wrong": 3
+          },
+          "shift": {
+            "assertion_accuracy": 0.33333,
+            "assertions": 3,
+            "correct": 1,
+            "flags": {
+              "any_length": 0,
+              "any_other": 1,
+              "any_unsure": 0,
+              "disagree": 5,
+              "opposite_letters": 4
+            },
+            "letter_accuracy": 0.33333,
+            "letters": 3,
+            "n": 8,
+            "opposite": 2,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": 0.5,
+                "assertions": 8,
+                "correct": 4,
+                "letter_accuracy": 0.5,
+                "letters": 8,
+                "n": 8,
+                "opposite": 4,
+                "other": 0,
+                "unresolved": 0,
+                "wrong": 4
+              },
+              "reverse": {
+                "assertion_accuracy": 0.25,
+                "assertions": 8,
+                "correct": 2,
+                "letter_accuracy": 0.28571,
+                "letters": 7,
+                "n": 8,
+                "opposite": 5,
+                "other": 1,
+                "unresolved": 0,
+                "wrong": 6
+              }
+            },
+            "other": 0,
+            "unresolved": 5,
+            "wrong": 2
+          },
+          "text": {
+            "assertion_accuracy": 0.33333,
+            "assertions": 3,
+            "correct": 1,
+            "flags": {
+              "any_length": 0,
+              "any_other": 4,
+              "any_unsure": 1,
+              "disagree": 5,
+              "opposite_letters": 1
+            },
+            "letter_accuracy": 0.5,
+            "letters": 2,
+            "n": 8,
+            "opposite": 1,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": 0.28571,
+                "assertions": 7,
+                "correct": 2,
+                "letter_accuracy": 0.5,
+                "letters": 4,
+                "n": 8,
+                "opposite": 2,
+                "other": 3,
+                "unresolved": 1,
+                "wrong": 5
+              },
+              "reverse": {
+                "assertion_accuracy": 0.5,
+                "assertions": 8,
+                "correct": 4,
+                "letter_accuracy": 0.66667,
+                "letters": 6,
+                "n": 8,
+                "opposite": 2,
+                "other": 2,
+                "unresolved": 0,
+                "wrong": 4
+              }
+            },
+            "other": 1,
+            "unresolved": 5,
+            "wrong": 2
+          }
+        },
+        "changed_image_count": 1,
+        "chose_shifted_letter": {
+          "examples": 0,
+          "own": 2,
+          "shift": 2,
+          "text": 1
+        },
+        "different_letter": 6,
+        "paired": {
+          "examples_over_own": {
+            "gained": 0,
+            "lost": 2,
+            "net": -2,
+            "transitions": {
+              "right_to_right": 1,
+              "right_to_wrong": 2,
+              "unresolved_to_unresolved": 1,
+              "unresolved_to_wrong": 1,
+              "wrong_to_unresolved": 2,
+              "wrong_to_wrong": 1
+            }
+          },
+          "own_over_shift": {
+            "gained": 3,
+            "lost": 1,
+            "net": 2,
+            "transitions": {
+              "right_to_unresolved": 1,
+              "unresolved_to_right": 2,
+              "unresolved_to_wrong": 3,
+              "wrong_to_right": 1,
+              "wrong_to_unresolved": 1
+            }
+          },
+          "own_over_text": {
+            "gained": 3,
+            "lost": 1,
+            "net": 2,
+            "transitions": {
+              "right_to_unresolved": 1,
+              "unresolved_to_right": 2,
+              "unresolved_to_unresolved": 1,
+              "unresolved_to_wrong": 2,
+              "wrong_to_right": 1,
+              "wrong_to_wrong": 1
+            }
+          }
+        }
+      },
+      "unillustrated": {
+        "arms": {
+          "examples": {
+            "assertion_accuracy": 0.33333,
+            "assertions": 6,
+            "correct": 2,
+            "flags": {
+              "any_length": 0,
+              "any_other": 7,
+              "any_unsure": 0,
+              "disagree": 6,
+              "opposite_letters": 3
+            },
+            "letter_accuracy": 1.0,
+            "letters": 2,
+            "n": 12,
+            "opposite": 0,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": 0.33333,
+                "assertions": 12,
+                "correct": 4,
+                "letter_accuracy": 0.66667,
+                "letters": 6,
+                "n": 12,
+                "opposite": 2,
+                "other": 6,
+                "unresolved": 0,
+                "wrong": 8
+              },
+              "reverse": {
+                "assertion_accuracy": 0.41667,
+                "assertions": 12,
+                "correct": 5,
+                "letter_accuracy": 0.71429,
+                "letters": 7,
+                "n": 12,
+                "opposite": 2,
+                "other": 5,
+                "unresolved": 0,
+                "wrong": 7
+              }
+            },
+            "other": 4,
+            "unresolved": 6,
+            "wrong": 4
+          },
+          "own": {
+            "assertion_accuracy": 0.66667,
+            "assertions": 9,
+            "correct": 6,
+            "flags": {
+              "any_length": 0,
+              "any_other": 2,
+              "any_unsure": 0,
+              "disagree": 3,
+              "opposite_letters": 2
+            },
+            "letter_accuracy": 0.75,
+            "letters": 8,
+            "n": 12,
+            "opposite": 2,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": 0.66667,
+                "assertions": 12,
+                "correct": 8,
+                "letter_accuracy": 0.72727,
+                "letters": 11,
+                "n": 12,
+                "opposite": 3,
+                "other": 1,
+                "unresolved": 0,
+                "wrong": 4
+              },
+              "reverse": {
+                "assertion_accuracy": 0.5,
+                "assertions": 12,
+                "correct": 6,
+                "letter_accuracy": 0.6,
+                "letters": 10,
+                "n": 12,
+                "opposite": 4,
+                "other": 2,
+                "unresolved": 0,
+                "wrong": 6
+              }
+            },
+            "other": 1,
+            "unresolved": 3,
+            "wrong": 3
+          },
+          "shift": {
+            "assertion_accuracy": 0.5,
+            "assertions": 8,
+            "correct": 4,
+            "flags": {
+              "any_length": 0,
+              "any_other": 3,
+              "any_unsure": 0,
+              "disagree": 4,
+              "opposite_letters": 2
+            },
+            "letter_accuracy": 0.57143,
+            "letters": 7,
+            "n": 12,
+            "opposite": 3,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": 0.33333,
+                "assertions": 12,
+                "correct": 4,
+                "letter_accuracy": 0.4,
+                "letters": 10,
+                "n": 12,
+                "opposite": 6,
+                "other": 2,
+                "unresolved": 0,
+                "wrong": 8
+              },
+              "reverse": {
+                "assertion_accuracy": 0.58333,
+                "assertions": 12,
+                "correct": 7,
+                "letter_accuracy": 0.7,
+                "letters": 10,
+                "n": 12,
+                "opposite": 3,
+                "other": 2,
+                "unresolved": 0,
+                "wrong": 5
+              }
+            },
+            "other": 1,
+            "unresolved": 4,
+            "wrong": 4
+          },
+          "text": {
+            "assertion_accuracy": 1.0,
+            "assertions": 1,
+            "correct": 1,
+            "flags": {
+              "any_length": 0,
+              "any_other": 6,
+              "any_unsure": 3,
+              "disagree": 10,
+              "opposite_letters": 4
+            },
+            "letter_accuracy": 1.0,
+            "letters": 1,
+            "n": 12,
+            "opposite": 0,
+            "orders": {
+              "forward": {
+                "assertion_accuracy": 0.33333,
+                "assertions": 9,
+                "correct": 3,
+                "letter_accuracy": 0.6,
+                "letters": 5,
+                "n": 12,
+                "opposite": 2,
+                "other": 4,
+                "unresolved": 3,
+                "wrong": 6
+              },
+              "reverse": {
+                "assertion_accuracy": 0.36364,
+                "assertions": 11,
+                "correct": 4,
+                "letter_accuracy": 0.44444,
+                "letters": 9,
+                "n": 12,
+                "opposite": 5,
+                "other": 2,
+                "unresolved": 1,
+                "wrong": 7
+              }
+            },
+            "other": 0,
+            "unresolved": 11,
+            "wrong": 0
+          }
+        },
+        "changed_image_count": 3,
+        "chose_shifted_letter": {
+          "examples": 0,
+          "own": 0,
+          "shift": 2,
+          "text": 0
+        },
+        "different_letter": 6,
+        "paired": {
+          "examples_over_own": {
+            "gained": 0,
+            "lost": 4,
+            "net": -4,
+            "transitions": {
+              "right_to_right": 2,
+              "right_to_unresolved": 4,
+              "unresolved_to_unresolved": 1,
+              "unresolved_to_wrong": 2,
+              "wrong_to_unresolved": 1,
+              "wrong_to_wrong": 2
+            }
+          },
+          "own_over_shift": {
+            "gained": 4,
+            "lost": 2,
+            "net": 2,
+            "transitions": {
+              "right_to_right": 2,
+              "right_to_unresolved": 2,
+              "unresolved_to_right": 2,
+              "unresolved_to_wrong": 2,
+              "wrong_to_right": 2,
+              "wrong_to_unresolved": 1,
+              "wrong_to_wrong": 1
+            }
+          },
+          "own_over_text": {
+            "gained": 5,
+            "lost": 0,
+            "net": 5,
+            "transitions": {
+              "right_to_right": 1,
+              "unresolved_to_right": 5,
+              "unresolved_to_unresolved": 3,
+              "unresolved_to_wrong": 3
+            }
+          }
+        }
+      }
+    }
+  }
+}
