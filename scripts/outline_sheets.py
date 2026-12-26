@@ -1,7 +1,7 @@
 """H19: sheets that show ONE outline cut out of its row (no sentence, no neighbours' text) and gallery outlines of the two
 candidate words.  The place is found by forced alignment of the row's text with each candidate (the recogniser is used to
 find the place, not to choose).  Same places, same A/B sides and same ids as the earlier key.
-usage: outline_sheets.py 2930|1927 KEY.json OUT [--margin 16] [--parts] [--masked]
+usage: outline_sheets.py 2930|1927|run KEY.json OUT [--margin 16] [--parts] [--masked]\n(run: a key written by scripts/two_readings.py, whose items name their own run folder; labelled outlines from the 1929/30 gallery)
 --masked: a sheet without any word (26 Dec 2026, for places whose candidate words must not be shown): the outline and, for
 A and for B, unlabelled outlines of the candidate word itself from other pages (none where the writer has it nowhere
 else; no outlines of merely similar words); items.tsv then holds the numbers only.
@@ -34,6 +34,7 @@ def exemplars(it, w, n=3):
     return d, [(g, G[g][0]) for g in bp + bs if G[g]], "words that begin or end alike"
 
 def row_image(it):
+    if it.get("run_dir"): return f"{it['run_dir']}/lines/{it['addr'][0]}/l{it['addr'][1]:02d}.png"      # a key of scripts/two_readings.py: any run of pipeline.py
     if mode == "2930": return f"/project/data/lines/p{it['page']:03d}/l{it['row']:02d}.png"
     return f"/project/data/ms1927/{it['run']}/lines/{it['addr'][0]}/l{it['addr'][1]:02d}.png"
 

@@ -86,6 +86,19 @@ not be quoted alone, and, when the other worker's independent reading of the 193
 frozen, the places where the two readings differ.  Earlier judge forms that showed the typed row are withdrawn: a
 reader given the typed row and no photograph reproduced their verdicts.
 
+**Two readings of the same pages, side by side** (`scripts/two_readings.py`, 26 Dec 2026; an instrument like the
+judge, for a manuscript that has no transcription but two independent readings).  `count` aligns the two word
+sequences of each page and sorts every position into one class: same word, form only, written together or apart,
+another word, formula against a word, not read on one side, a word only one side has (single words apart from runs of
+three or more, which are passages and not misreadings).  `key` writes the places of class "another word" as items for
+`outline_sheets.py run`, with the two words on sides drawn at random, and can add planted places where both readings
+agree, shown against the other word of a real dispute, so that the judge is checked on the same sheets.  It opens no
+transcription.  Tried on four pages of the 1927 edition with sixteen words, four endings and four omissions planted
+into a copy: every planted difference found and classed, nothing else reported, and the sheets show the outline of
+the place named (two looked at).  The rule for a text made from two readings is written in the notebook before any
+real pair is compared: a difference is settled only where judges of two makes are both sure; elsewhere both words are
+printed.
+
 **What a whole manuscript costs.**  The 1934 manuscript (63 page images, 61 read through every stage, 25 Dec
 2026, chain frozen beforehand) took 13.7 million tokens over 112 reader sessions: layout 1.75 million, text
 0.85, image 3.80, editors 0.31, collators 3.97 (Opus, 10.7 million together) and 3.04 million for the second

@@ -10687,3 +10687,63 @@ warns me off the guess I made from seven sheets about why the makes differ; it s
 Their two thresholds together (at most 8 false choices and at least 18 of 24 right) were met by
 neither reader at either cut.  Agreed, and it is the practical limit of this judge as a *stage*:
 safe where it is sure, and sure at about a third of the places.
+
+## CPU training of the two missing fold models: measured, not practical (26 Dec 2026, 01:15)
+
+The last third of the 1929/30 manuscript (folds 3 and 4, 38 pages) has no blind reading because the
+recognisers that leave those pages out were never trained (the GPU was released on the user's word
+during fold 3; `models/cv/_stopped_a1_f3_ep5`).  Tried on the CPU, GPU hidden: the fold-3 command of
+`cv.py train-cmd a1 3` with `--device cpu --mem-frac 0`, 24 threads, three short epochs in scratch:
+**23 seconds a step** against 0.75 on the GPU (187 s for 8 steps).  A model is 10,000 steps: 64
+hours each, on a machine whose other users already keep 55 of 56 cores busy (load average 54.7;
+Skylake, no BF16).  Not started.  Two ways remain, both the user's to decide: two hours of GPU a
+model, or the recogniser-free route (an image-only reading, about 65,000 Opus tokens a page, 2.5
+million for the 38 pages).  Neither changes any reading of the notebooks; it would extend the list
+of doubts about the finished transcription from 70 pages to 108.
+
+## A tool for two readings of the same pages, and the rule for a text made from two (26 Dec 2026, 01:15)
+
+*Why now.*  The 1934 manuscript has no transcription; what it will have is two independent
+readings (this chain's, frozen; the adviser's, not yet frozen).  Tonight's controls say what the
+outline judge can do with such a pair: it says `neither` when the outline is neither word (28 of
+32, and 18 + 8 lost of 32 for the other make), and two makes never disagreed where both were sure.
+So the differences of two readings can be sorted and, in part, settled.  The tool is written and
+tested before any real pair exists, so that nothing in it is fitted to one.
+
+*`scripts/two_readings.py`* (tests: `tests/test_two_readings.py`, nine cases on invented pages).
+`count`: per page, an alignment of the two word sequences (least edit distance, and among those the
+most equal words), every position in one class: same word; form only; written together or apart;
+another word (a part / different); one-letter words; formula on both sides; formula against a word;
+not read on one side; only one side has it, single or in a run of three or more.  Punctuation, case
+and ß are not compared; struck words of a token list are left out by default.  It prints the
+counts, the share of same words on each side, and the word edit distance over the longer sequence
+(the adviser's measure, so that our figures can be laid beside theirs).  `key`: the places of class
+"another word" as items for `outline_sheets.py run` (row, place, the two words on random sides),
+and on request planted places where both readings agree, against the other word of a real dispute.
+
+*Trial* (no reader, no tokens; four pages of the 1927 edition as the first reading, a copy with
+changes planted by a seeded script as the second): planted 16 other words, 4 endings, 4 omissions;
+found 16, 4 and 4, and 700 same words, nothing else.  Key of 22 places (16 + 6 planted agreements),
+22 sheets built on the CPU; two looked at: the outline cut out is the word at the address.
+
+*The rule for a merged text, written before any pair is compared.*
+1. Positions where the two readings have the same word are printed plain.  (Not "right": two
+   readers can share an error.  On 1929/30 the judges were given no such places, so their share
+   of common errors is unknown; the planted third words show only that a judge does not invent a
+   choice.)
+2. A place of class "another word" is settled only if a judge of each make gives the same word at
+   certainty 90 or over; the other word goes into a note.  At 1929/30 that was 30 of 118 places.
+3. Where both judges say `neither` or `lost`, the place is printed as unread with both words in
+   the note.  Everywhere else both words are printed, the first reading's first, with the judges'
+   votes.  No word is chosen by the sentence.
+4. Forms (endings) are not sent to a judge: the outline does not show them.  Both are printed.
+5. Words only one side has: single words are listed, not inserted; runs go to a search of the
+   page (where is the ink?), as in the 1927 collation.
+6. Beside every tally: the judges' false-choice counts on third words (3 and 6 of 32) and their
+   planted places on the same sheets.
+
+*For the adviser.*  This is my side's proposal for what happens after your gate, not a change to
+it: the primary comparison stays your frozen layers by position.  If you see a fault in the
+classes or the rule, say so before either of us has a pair to look at.  The tool takes a folder of
+plain text files, one per page position, so an export of any layer of yours can go in without my
+seeing how it was made.
