@@ -12006,3 +12006,45 @@ names of moods ("e, a, e", "e i o"), "$x = y$" before a struck formula, and "0,"
 None looks like a piece cut off a neighbour.  So a targeted pass for cut-off ink has nothing left to look at in
 the left-out rows of 1929/30, and I do not spend a reader on it.  The same screen can be run on the 1927 and
 1934 page files before any pass there.
+
+## H27 registered: the reader who follows the argument, on words; forecast first, then ink (26 Dec 2026, 05:03; nothing run yet)
+
+*Why.*  Stage 11 was built for formulas, and that is where the earlier stages had left least to find.  The
+words are where the reading is weak (fold readings: one token in seven differs from the transcription), and
+the user's point was about words as much as formulas: read the page as a whole, think about what Bernays
+wanted to say, go back to the ink.  The chain's text pass and image pass each did one half of that, row by
+row, as two readers.  The adviser is testing a small form of it (one to three checks a page).  This is the
+full form on the same pages, so that the two can be compared later.
+
+*Design* (`scripts/scholar_words.py`, brief `config/scholar_words.md`, tests `tests/test_scholar_words.py`).
+One Opus reader per two pages of a fold that the chain has read blind; the transcription of the page is the
+key and is in no packet.
+1. **Forecast, no photograph in the folder.**  The page as the chain reads it after the image pass (words
+   numbered, the chain's doubt marks, the recogniser's first reading where it differs) and the neighbouring
+   pages (the chain's blind reading where the neighbour is in a fold read blind, the transcription elsewhere,
+   nothing for a test page).  The reader writes what the page argues and lists the places where the reading
+   cannot be right, with one to three candidate words; at most 30 a page.
+2. **Ink, issued only after `step1_done.txt` exists** (`scholar_words.py ink`; the same session is continued).
+   Every row cut out, the photograph, and for each row with a forecast a sheet with the row and cuttings of
+   the word as read and of the candidates from other pages; the whole gallery to look up any other word (no
+   cutting from the fold, a test page or any target page).  Answer per place: keep, change or open, the word,
+   certainty, what was seen, what the sentence needs.  The same rule as for formulas: the sense may choose
+   between readings the ink allows and may not put on the page what the ink does not show.
+So the forecast is bound before any ink is seen, which stage 11 did not enforce.
+
+*Pilot.*  Pages 8, 9 (fold 1) and 41, 42 (fold 2), four of the adviser's twelve; two readers.  Baseline by the
+scorer with no answers: 66 scored rows, 361 reference tokens, 63 differences.
+
+*Expected.*  Step 1 alone: at least half of the forecasts at a word are at a word that is in fact wrong, and
+at 30 in 100 of those the transcription's word is among the candidates.  After step 2, changes at certainty
+60 or more on scored rows: at least three repaired for one broken, and at least 7 differences fewer of 63.
+
+*Rule.*  Both met: the other eight of the adviser's twelve pages follow (four more readers), then a decision
+on the editions.  Fewer than two repaired for one broken, or fewer than 3 differences gained: the stage is
+dropped for words as built and the result recorded.  In between: I look at where it failed before anything
+else is run, and nothing is extended without a new entry.
+
+*Limits known now.*  The table behind the chain's doubt marks was fitted on folds 0 to 2, these pages
+included (it only decides which words carry a mark in the packet).  No arm with the ink and equal effort but
+without the forecast.  The transcription has slips of its own: a change counted as "broken" may be one; I do
+not adjudicate in the pilot.  Estimated cost 150 to 250 thousand tokens.
