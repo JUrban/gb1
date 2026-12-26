@@ -159,3 +159,17 @@ receipts. No paired outcomes were computed at this checkpoint.
 |---|---|
 | `frozen.json` | `54db2ef4aaefa58238c1893c791f5a147a2a662c1b1b308267792b6a07fe6fa8` |
 | `plan.json` | `cf7e186dbaca1620a031012f79120a4e69c5c1d532f4a514bb514a5a24361254` |
+
+### Page binding correction before scores
+
+The first scoring attempt completed both reader replays, then raised
+`KeyError: pages` on the first page before calculating any score.
+Its test fixture had included packet hashes in the ranking plan.
+The live ranking procedure retains the group addresses and ranks,
+and stores the hashes separately. Recompute the page hashes over the
+exact packet bytes after verifying their equality with the source
+projection. Require each recorded GPU source digest to agree. Check
+the page roster and test rejection of a stale digest with the actual
+plan layout. No request, answer, threshold, ranking or source changed.
+The initial scoring file was empty. The dependent support check also
+uses this corrected reader replay before evaluating its fixed estimates.

@@ -2,6 +2,7 @@
 from argparse import ArgumentParser
 from collections import Counter
 from contextlib import redirect_stdout
+from hashlib import sha256
 import json
 from pathlib import Path
 import sys
@@ -47,15 +48,15 @@ def costs(g, call):
                    targets=len(g["targets"]), gpu_retries=len(attempts)-1, gpu_failed=int(call["status"] != "read"))
 
 
-def summarize(plan, choices, usage, pages, sources):
+def summarize(plan, choices, usage, pages, sources, packet_hashes):
     before, forward, strict = {}, {}, {}
     sizes = {p: 0 for p in pages}
-    require(set(pages) == set(sources), "different page roster")
+    require(set(pages) == set(sources) == set(packet_hashes), "different page roster")
     for p, rows in sources.items():
         ids = [r["line"] for r in rows]
         require(all(type(i) is int and i >= 0 for i in ids) and ids == sorted(set(ids)), "row order")
         page = pages[p]
-        require(page["page"] == p and page["source"] == plan["pages"][str(p)], "wrong page")
+        require(page["page"] == p and page["source"] == packet_hashes[p], "wrong page")
         for r in rows:
             i = r["line"]
             k = p, i
@@ -117,13 +118,14 @@ def evaluate(packet, out, gpu, data):
         full.run(packet, gpu, full.Client(True))
     pages = {p: decode((gpu/f"pages/p{p:03d}.json").read_bytes()) for p in short.PAGES}
     hashes = decode((packet/"sources.json").read_bytes())
-    sources = {}
+    sources, packet_hashes = {}, {}
     for p, rows, sha in short.records(data):
-        require(sha == hashes[str(p)] and short.prepared(p, rows).encode() ==
-                (packet/f"pages/p{p:03d}.txt").read_bytes(), "changed projection")
+        raw = (packet/f"pages/p{p:03d}.txt").read_bytes()
+        require(sha == hashes[str(p)] and short.prepared(p, rows).encode() == raw, "changed projection")
+        packet_hashes[p] = sha256(raw).hexdigest()
         sources[p] = rows
     require(set(sources) == set(pages) and len(choices) == 317 and len(plan["groups"]) == 71, "wrong panel")
-    result = summarize(plan, choices, usage, pages, sources)
+    result = summarize(plan, choices, usage, pages, sources, packet_hashes)
     require((result["first"], result["scored"], result["tokens"]) == (303, 165, 1078), "wrong references")
     failed = {p for p in pages for arm in short.ARMS if
               decode((out/arm/f"pages/p{p:03d}.json").read_bytes())["status"] not in ("read", "empty")}

@@ -38,10 +38,11 @@ class Evaluate(unittest.TestCase):
             pages[p] = dict(page=p, source="ok", calls=[call], rows={"01": {"strict": "b" if i < 2 else "c"}})
             sources[p] = [dict(line=1, lm_text="a", text="b", approx=i == 1), dict(line=2, lm_text="x", text="x")]
             choices[p, 1] = dict(first="a", forward="a" if i < 2 else "b")
-        plan = dict(keep=2, groups=groups, pages={str(p): "ok" for p in pages},
+        packet_hashes = {p:"ok" for p in pages}
+        plan = dict(keep=2, groups=groups,
                     ranks={m: [0,1,2,3] for m in ("order_changes", *CONTROLS)})
         usage = {a: Counter(requests=4, prompt=30, output=8) for a in ("forward","reverse")}
-        d = summarize(plan, choices, usage, pages, sources)
+        d = summarize(plan, choices, usage, pages, sources, packet_hashes)
         trial = d["routing"]["methods"]["order_changes"]
         self.assertEqual((d["scored"], d["tokens"], d["first"]), (7,7,3))
         self.assertEqual((trial["errors"], trial["generated"], trial["prompt"], trial["gpu_retries"]), (0,40,75,1))
@@ -50,7 +51,9 @@ class Evaluate(unittest.TestCase):
         self.assertEqual(d["paired"]["first"]["better_pages"], 3)
         self.assertFalse(d["qualified"])
         with self.assertRaises(ValueError):
-            summarize(plan, choices, usage, pages, {**sources, 10: sources[10]*2})
+            summarize(plan, choices, usage, pages, {**sources, 10: sources[10]*2}, packet_hashes)
+        with self.assertRaisesRegex(ValueError, "wrong page"):
+            summarize(plan, choices, usage, pages, sources, {**packet_hashes, 10:"stale"})
         groups[0]["targets"] = [3]
         with self.assertRaises(ValueError):
-            summarize(plan, choices, usage, pages, sources)
+            summarize(plan, choices, usage, pages, sources, packet_hashes)
