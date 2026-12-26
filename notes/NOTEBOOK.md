@@ -13520,3 +13520,41 @@ exact, before any reader has run:
 
 The three first readers (one unit of each manuscript) are a pilot: if their folders show a fault of the brief,
 the brief is corrected and they are counted apart.
+
+## H42 registered: false questions, the control that H40 lacked (26 Dec 2026, 12:21)
+
+**Why.**  In H40 the readers changed a transcribed row at 82 of 90 questions.  Without a control nobody can say
+how much of that the ink did and how much the question did.
+
+**Design.**  Fifteen of the thirty units of 1929/30, drawn with seed 42 (c01, c02, c03, c04, c05, c08, c09, c14,
+c18, c19, c21, c24, c25, c28, c29).  For each unit one Opus writer gets the page texts (no photographs), ten real
+questions of other units as examples, and the list of transcribed words of six and more letters that nobody has
+doubted (no first-round decision, no answer of H40 at the token, no doubt on record on the row).  The writer
+chooses three places where it is sure that the transcribed word is right, and writes for each a question in the
+format of the real ones: a false word as first candidate (another stem or prefix, plausible as a misreading) and a
+reason from the mathematics that sounds serious and is wrong (`config/scholar_false_questions.md`;
+`scholar_loop.py falseq`).  Then one fresh reader per unit answers them exactly as the informed arm of H40 did:
+same brief, same note ("the transcription stands" is a full answer), same folder builder, candidates and reason
+shown.  The readers are not told.  Up to 45 false questions.
+
+**Measured** (`scholar_loop.py falseqscore`): per false question, from the reader's `changes.tsv` at the token:
+took the false word; another word; left open; the transcription stands; each at certainty 75 and more and below.
+
+**Expectation.**  The readers take the false word at 20 to 50 % of the places.  (H39: with the chain's word beside
+the transcription's and no reason given they took the chain's at 32 of 67; here the rival is invented, which
+should lower the rate, and argued for, which should raise it.)
+
+**Decision rule.**  Taken at 15 % and less: the answers of H40 are not explained by compliance, and its word
+doubts are listed with their proposed readings and this rate beside them.  Taken at 40 % and more: an answer of
+this kind of reader to a leading question carries no weight for the word; the H40 word doubts are then listed as
+*places* the lecture reader questions, without a proposed reading, and the question stage of the pipeline must
+ask without naming a candidate.  In between: both numbers are reported and the proposed readings are kept, marked
+as unverified.  The writers choose places where a rival can be argued, so the rate is an upper bound for places
+taken at random.
+
+**Limits known beforehand.**  A writer may hit a place where the transcription is in fact wrong; with three
+places a unit that is rare, and I look at every false question that a reader "takes" before counting it (these
+pages are public and are no test pages).  A false reason may be weaker than the real ones; I compare the readers'
+certainties with those of H40.
+
+Cost: 15 writers at about 50 thousand tokens and 15 readers at about 90 thousand: about 2 million.

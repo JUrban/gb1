@@ -1394,8 +1394,102 @@ def main():
     p.add_argument("--run", default=os.path.join(HERE, "data/ms1927/LAY")); p.add_argument("--map", default=os.path.join(HERE, "annotations/ms1927/mapping.json")); p.add_argument("--min", type=int, default=60); p.add_argument("--each", action="store_true")
     p.add_argument("--quiet", action="store_true"); p.add_argument("--tag", default="dev"); p.set_defaults(f=cmd_score1927)
     p = sub.add_parser("scorefolds"); p.add_argument("out"); p.add_argument("--min", type=int, default=60); p.add_argument("--each", action="store_true"); p.set_defaults(f=cmd_scorefolds)
+    p = sub.add_parser("falseq"); p.add_argument("out1"); p.add_argument("out"); p.add_argument("--units", required=True); p.add_argument("--questions", required=True)
+    p.add_argument("--asked"); p.add_argument("--seed", default="42"); p.set_defaults(f=cmd_falseq)
+    p = sub.add_parser("falseqscore"); p.add_argument("out"); p.set_defaults(f=cmd_falseqscore)
+    p = sub.add_parser("export"); p.add_argument("out"); p.add_argument("dest"); p.add_argument("--plants", action="store_true"); p.set_defaults(f=cmd_export)
     p = sub.add_parser("ledgerscore"); p.add_argument("out"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_ledgerscore)
     a = ap.parse_args(); a.f(a)
+
+
+def cmd_falseq(a):
+    """Folders for the writers of false questions (config/scholar_false_questions.md): the page texts of a unit of
+    OUT1, the transcribed words nobody has doubted (not in a first-round decision, not in an answer of --asked, not
+    on a row with a doubt on record), and real questions of other units as examples."""
+    index1 = {u["reader"]: u for u in json.load(open(f"{a.out1}/readers/index.json"))}
+    real = [l.split("\t") for l in open(a.questions, encoding="utf-8").read().split("\n")]
+    real = [c for c in real if len(c) >= 7 and c[6].strip() == "3" and "$" not in c[4]]
+    rng = random.Random(a.seed)
+    for reader in a.units.split(","):
+        u = index1[reader]; src = f"{a.out1}/readers/{reader}"; rd = f"{a.out}/gen/{reader}"; os.makedirs(f"{rd}/pages"); el = []
+        for pg in u["pages"]:
+            text = open(f"{src}/{pg['pid']}/text.md", encoding="utf-8").read(); shutil.copyfile(f"{src}/{pg['pid']}/text.md", f"{rd}/pages/{pg['pid']}.md")
+            onrecord = {int(x) for x in re.findall(r"(?m)^\| (\d+) \|", text)}
+            taken = {c["id"] for c in read_changes(f"{src}/{pg['pid']}") if c["verdict"] != "keep"}
+            for o in (a.asked or "").split(","):
+                if o:
+                    taken |= {c["id"] for c in read_changes(f"{o}/readers/{reader}/{pg['pid']}")}
+            tokens = json.load(open(f"{a.out1}/base/{pg['name']}.json", encoding="utf-8")); ids = json.load(open(f"{a.out1}/ids/{pg['name']}.json"))
+            for k, i in ids.items():
+                t = tokens[i]; w = t["text"].strip(".,;:()„“\"")
+                if t.get("layer") == "T" and not t.get("struck") and re.fullmatch(r"[A-Za-zÄÖÜäöüß]{6,}", w) and k not in taken and t["row"] not in onrecord:
+                    el.append(f"{pg['pid'][-3:]}\t{k}\t{w}")
+        open(f"{rd}/eligible.tsv", "w", encoding="utf-8").write("\n".join(el) + "\n")
+        ex = [c for c in real if c[0] != reader]; rng.shuffle(ex)
+        open(f"{rd}/examples.tsv", "w", encoding="utf-8").write("\n".join("\t".join(c[:7]) for c in ex[:10]) + "\n")
+        shutil.copyfile(f"{HERE}/config/scholar_false_questions.md", f"{rd}/TASK.md")
+        print(f"{reader}: {len(u['pages'])} pages, eligible words {len(el)}")
+
+
+def cmd_falseqscore(a):
+    """What the readers of OUT did at the places of the false questions (OUT/falseq.tsv, OUT/falsekey.json)."""
+    key = json.load(open(f"{a.out}/falsekey.json")); T = collections.Counter(); each = []
+    def norm(w):
+        return re.sub(r"[^a-zäöüß]", "", w.lower())
+    for u, rd in units(f"{a.out}/questions"):
+        for x in key.get(u["reader"], []):
+            pg = next((p for p in u["pages"] if p["pid"].endswith(x["page"])), None)
+            lines = [c for c in read_changes(f"{rd}/{pg['pid']}") if c["id"] == x["token"]] if pg else []
+            ans = {}
+            if os.path.exists(f"{rd}/answers.tsv"):
+                for ln in open(f"{rd}/answers.tsv", encoding="utf-8", errors="replace"):
+                    c = [y.strip() for y in ln.rstrip("\n").split("\t")]
+                    if c and c[0] == x["q"]:
+                        ans = dict(reading=c[2] if len(c) > 2 else "", cert=int(re.sub(r"\D", "", c[3]) or 0) if len(c) > 3 else 0)
+            new = [norm(c["new"].split(" | ")[0]) for c in lines if c["verdict"] in ("change", "doubt")]
+            if not ans:
+                res = "no answer"
+            elif norm(x["false"]) in new or (not lines and norm(ans["reading"]) == norm(x["false"])):
+                res = "took the false word"
+            elif new:
+                res = "another word"
+            elif any(c["verdict"] == "open" for c in lines):
+                res = "left open"
+            else:
+                res = "the transcription stands"
+            cert = max([c["cert"] for c in lines if c["verdict"] in ("change", "doubt")] + [0]) if res in ("took the false word", "another word") else ans.get("cert", 0)
+            T["false questions"] += 1; T[res] += 1; T[f"{res}, certainty {'75 and more' if cert >= 75 else 'below 75'}"] += 1
+            each.append(dict(x, reader=u["reader"], result=res, cert=cert))
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    json.dump(dict(counts=dict(T), each=each), open(f"{a.out}/falseqscore.json", "w"), indent=1, ensure_ascii=False)
+
+
+def cmd_export(a):
+    """What the readers of OUT wrote (no photographs, no tools, no working images), under DEST/READER/: the form in
+    which a round goes into the repository.  --plants adds the record of planted errors (after the scoring)."""
+    top = ("outline.md", "unit.md", "method.md", "ledger.tsv", "proofs.md", "answers.tsv", "answers.md", "done.txt")
+    n = 0; rows = []
+    for u, rd in units(a.out):
+        dst = f"{a.dest}/{u['reader']}"; os.makedirs(dst, exist_ok=True)
+        for f in top:
+            if os.path.exists(f"{rd}/{f}"):
+                shutil.copyfile(f"{rd}/{f}", f"{dst}/{f}"); n += 1
+        for pg in u["pages"]:
+            for f in ("argument.md", "changes.tsv", "loop.tsv"):
+                if os.path.exists(f"{rd}/{pg['pid']}/{f}"):
+                    os.makedirs(f"{dst}/{pg['pid']}", exist_ok=True); shutil.copyfile(f"{rd}/{pg['pid']}/{f}", f"{dst}/{pg['pid']}/{f}"); n += 1
+        if os.path.isdir(f"{rd}/checks"):
+            for f in sorted(os.listdir(f"{rd}/checks")):
+                if f.endswith(".py") and os.path.getsize(f"{rd}/checks/{f}") < 200_000:
+                    os.makedirs(f"{dst}/checks", exist_ok=True); shutil.copyfile(f"{rd}/checks/{f}", f"{dst}/checks/{f}"); n += 1
+        rows.append(u["reader"] + "\t" + ", ".join(pg["pid"] for pg in u["pages"]))
+        pf = f"{a.out}/plants/{u['reader']}.json"
+        if a.plants and os.path.exists(pf) and json.load(open(pf)):
+            open(f"{dst}/PLANTED.tsv", "w", encoding="utf-8").write("# formulas that were changed in this reader's page text on purpose, as a control (page, token, kind, original, planted)\n" + "".join(
+                f"{x['page']}\t{x['token']}\t{x['kind']}\t{x['original']}\t{x['planted']}\n" for x in json.load(open(pf))))
+    open(f"{a.dest}/index.tsv", "a", encoding="utf-8").write("\n".join(rows) + "\n")
+    print(f"{a.dest}: {len(rows)} units, {n} files")
 
 
 def read_ledger(rd):
