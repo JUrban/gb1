@@ -15664,3 +15664,57 @@ that the marked step cites, one apart from any marked step (t18's table of state
 one still open.  **No case of a repair that nobody asked for remains.**  The sentence in the report is
 changed.  For H60 this splits the baseline: weak checks named on a marked step (the mender is asked about the
 step) and weak checks named only in the report's prose (nobody asks).
+
+
+## Words that change their place: the adviser's three mechanisms as options of `collate.py`, measured (26 Dec 2026, 19:10 UTC)
+
+The adviser's note 51-columns shows on page 119 of 1929/30 (a rehearsal page: two columns, the collator sends
+seven pieces of the left column behind one word) that `collate.apply` does three things the collator did not
+ask for.  All three are now options, `--moves order,stay,source` on `apply` and `score`, **off by default**:
+
+* `order`: several moves to one place stand in the order of the edit list (they stood in reverse).
+* `stay`: text inserted at the edge of words that are moved (behind the last of them, or before word one when
+  word one moves) stays in its row; text inserted between two words that both move goes with them.  If the row
+  held nothing but the words moved, what is inserted stands behind the row above.
+* `source`: the words of a `new` line belong to the row the line names when that row is a frame of the page;
+  their place in the order of reading is the one given.
+
+Tests: five new ones in `tests/test_collate.py`; 276 of 276 pass.  With no option the build is byte for byte
+the build of the committed code (72 + 20 pages of 1927, 8 rehearsal pages).
+
+**Measured on the pages that have a key** (every combination; `S/moves8b`, the scorers as they are).
+
+1929/30 rehearsal, facing pages (46 formulas, 433 symbols; words wrong 23 with every combination):
+
+| moved words treated by | formulas symbol for symbol | off | unread | extra | symbols wrong |
+|---|---:|---:|---:|---:|---:|
+| as published | 35 | 10 | 1 | 0 | 54 |
+| order | 36 | 9 | 1 | 0 | 64 |
+| stay | 36 | 9 | 1 | 0 | 37 |
+| source | 35 | 10 | 1 | 0 | 54 |
+| order + stay | 38 | 7 | 1 | 0 | 27 |
+| order + source | 38 | 7 | 1 | 1 | 31 |
+| stay + source | 36 | 10 | 0 | 0 | 37 |
+| order + stay + source | **39** | 7 | 0 | 0 | **11** |
+
+The unseen rehearsal pages do not change with any combination (words wrong 18, formulas 28 of 42, symbols
+wrong 37 of 306).  So the adviser's reconstruction is confirmed with my scorer: the three together take the
+wrong symbols from 54 to 11, and each alone does little or harm (order alone: 64).
+
+1927, the nine held-back blocks 73 to 105 (the total line only): `order` changes one block, words disagreeing
+558 -> 559 of 711 and formula symbols wrong 383 -> 372; `stay` and `source` change nothing there.  The six
+early held-back blocks: no combination changes the total line.
+
+**What the options would change in what is published** (same words in another order, no edit becomes
+inapplicable): with all three, 9 of the 72 and 4 of the 20 published 1927 pages change the order of words and
+2 more change only the row of a word; `order` alone 7 and 0; `stay` alone 5 and 4.  Addresses counted with the
+adviser's `destinations51.py` (read in full, run from /project with `-I -B`): 1927 as they report (12 of 92
+pages with one of the three conditions); the gap pages of 1929/30: 86 edit files, 28 moves, 2 `new`, 151
+insertions, 2 pages with a condition (2 shared places, 1 `new` with another row, no insertion at a moved
+word); 1934, by my own count of the same three conditions on the stored lists: 61 pages, 95 moves, 6 `new`,
+154 insertions, 7 pages (4 shared places, 4 insertions at a moved word).
+
+**Not adopted as the default yet, and why.**  The gain is one page whose collator wrote down what was meant.
+On 1927 the key does not decide (one word against eleven symbols in one block, nothing for `stay`), and `stay`
+is a guess about what a collator meant by "after word 1" when word 1 goes elsewhere.  The adviser recommends
+asking at the ink for the flagged groups, not a global rule; my numbers say the same.  Registered next (H61).

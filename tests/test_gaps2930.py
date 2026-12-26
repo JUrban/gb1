@@ -58,6 +58,12 @@ def test_english_of_a_row_after_the_second_pass():
     assert machine.second_pass_english(row, "also ¤ instead of ¤") == "also $a = b$ instead of ¤"
     assert machine.second_pass_english(dict(row, at_marks=["$a = b$"]), "also ¤ instead of ¤") == "also ¤ instead of ¤"   # does not fit: left as it was
     assert machine.second_pass_english(dict(row, words_changed=True), "also ¤") is None
+    # the formula fits by number but stands at another place among the words than in the reading translated: no English
+    moved = dict(kind="U", formulas_only=False, text="$\\to P(y))$ hinzuzunehmen<sup>?</sup>?", at_marks=["$\\to P(y))$"])
+    assert machine.second_pass_english(moved, "to add? ¤", "hinzuzunehmen<sup>?</sup>? ¤") is None
+    assert machine.second_pass_english(moved, "¤ to add?", "¤ hinzuzunehmen<sup>?</sup>?") == "$\\to P(y))$ to add?"
+    assert machine.formula_places("wenn $a$ und ¤, so [$b$ ?].") == ["w", "m", "w", "m", "w", "m"]
+    assert machine.formula_places("$a$ wahr, ~~[$b, c$?]~~") == ["m", "w"]                    # a struck formula is no place
     assert machine.second_pass_english(dict(kind="F", formulas_only=True, text="$a$"), None) == "$a$"
     assert machine.second_pass_english(dict(kind="U", formulas_only=False, text="x $a$"), None) is None
 

@@ -372,10 +372,20 @@ def transcription_formulas(page: int):
     return [d for d in _TF["places"] if d["page"] == page], _TF.get("readers") or []
 
 
-def second_pass_english(r, old):
+def formula_places(text):
+    """Where the formulas of a row stand among its words: a list of "m" (a formula or a formula mark) and "w".
+    What is struck out is left aside (the translation never had it)."""
+    t = re.sub(r"<sup>\?</sup>|~~.*?~~", "", text or "")
+    return ["m" if x.startswith("$") or "¤" in x else "w" for x in re.findall(r"\$[^$]*\$|[^\s$]+", t) if x.startswith("$") or "¤" in x or re.search(r"\w", x)]
+
+
+def second_pass_english(r, old, old_de=None):
     """English for a row after the second pass.  A row of formulas alone needs none and is repeated.  A row with words
     keeps the translation made of those words, with the typed formulas at its marks where they fit one to one; if the
-    second pass changed a word the old translation no longer holds and nothing is given."""
+    second pass changed a word the old translation no longer holds and nothing is given.  Nor is it given when the
+    formulas fit by number but stand at other places among the words than in the reading that was translated
+    (`old_de`): the old sentence would then carry them in an order the row does not have (p. 102, l13: the end of
+    a formula before the last word, translated as after it; the adviser's note 56-places)."""
     if r.get("english"):                               # translated in the second pass itself (a row whose words are new or changed)
         return r["english"]
     if r["kind"] == "F" or r.get("formulas_only"):
@@ -384,6 +394,8 @@ def second_pass_english(r, old):
         return None
     at = r.get("at_marks")
     if at and old.count("¤") == len(at):
+        if old_de is not None and formula_places(old_de) != formula_places(r["text"]):
+            return None
         parts = old.split("¤")
         return "".join(x + (f or "¤") for x, f in zip(parts, at)) + parts[-1]
     return old
@@ -410,13 +422,12 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
                     "machine proposal after a second pass against the photograph")
             D[lid] = [f"  \n  <sub>{what} (not part of the transcription): {r['text']}</sub>"]
             E.append(f"- l{lid:02d}: {r['text']}")
-            t = second_pass_english(r, (en or {}).get((page, lid)))
+            pr = proposal(lines[lid], cal, page) if kinds[lid] == "U" and lid in lines else None
+            t = second_pass_english(r, (en or {}).get((page, lid)), pr["text"] if pr else None)
             if t:
                 Fb.append(f"- l{lid:02d}: {t}")
-            if kinds[lid] == "U" and lid in lines:
-                pr = proposal(lines[lid], cal, page)
-                if pr is not None:
-                    props[lid] = pr                # the word table of block G shows the reading before the second pass
+            if pr is not None:
+                props[lid] = pr                    # the word table of block G shows the reading before the second pass
             continue
         if kinds.get(lid) != "U" or lid not in lines:
             continue

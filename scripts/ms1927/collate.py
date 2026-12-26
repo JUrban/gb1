@@ -46,7 +46,7 @@ def page_numbers(path):
 
 class Ctx:
     """The run being worked on; `key` is filled by the evaluator's commands only."""
-    run = None; mapping = {}; names = []; ref = []; nums = []; refnc = {}; fkey = {}
+    run = None; mapping = {}; names = []; ref = []; nums = []; refnc = {}; fkey = {}; moves = frozenset()
 
 
 a = Ctx()
@@ -346,15 +346,52 @@ def formula_parts(t, formula, cert):
     return result
 
 
-def apply(tokens, edits, rows=(), page=None):
-    """(tokens after the edits, edits that could not be applied).  `rows`: the row frames of the page; text for one of
+MOVES = ("order", "stay", "source")
+
+
+def apply(tokens, edits, rows=(), page=None, moves=None):
+    """(tokens after the edits, edits that could not be applied).  `moves` (default: the run's setting, a.moves,
+    empty): how words that change their place are treated, any of
+      order   several moves to one place stand in the order of the edit list, as several insertions do.  Without
+              it each move goes directly behind the word named, so later moves stand before earlier ones.
+      stay    text inserted at the edge of words that are moved (behind the last of them, or before word one when
+              word one is moved) stays in its row; text inserted between two words that both move goes with them.
+              Without it everything inserted at a moved word goes with it, whichever edit comes first.
+      source  the words of a `new` line belong to the row the line names, when that row is a frame of the page;
+              their place in the order of reading is the one given.  Without it they get the row of that place.
+    With none of them the pages come out as published; that stays the default until the places they change have
+    been measured and looked at (the adviser's note 51-columns; notebook, 26 Dec 2026).  `rows`: the row frames of the page; text for one of
     them in which nothing was read is placed after the row above.  A row that is not among them is no address.
     `page`: the page the edits speak of.  A list can hold words of several pages (the layout step puts a passage
     at its mark on another page), and row 12, word 3 of one page is not row 12, word 3 of another: with `page`,
     only words of that page are addressed, and what is inserted belongs to it."""
-    T = [dict(t) for t in tokens]; skipped = []
+    T = [dict(t) for t in tokens]; skipped = []; moves = frozenset(getattr(a, "moves", ()) if moves is None else moves)
+    assert moves <= set(MOVES), moves; list_order = "order" in moves; stay = "stay" in moves; source = "source" in moves
     def on(t, row):
         return t["row"] == row and (page is None or t.get("pg", page) == page)
+    def put_at(t, row):                                      # a word added to stand at a place in `row` (its own row may be another: source)
+        return t.get("dest", t["row"]) == row and (page is None or t.get("pg", page) == page)
+    def edge(i):                                             # T[i] was moved and what follows it is not the next word of the same move
+        t = T[i]; n = T[i + 1] if i + 1 < len(T) else None
+        return t.get("by") == "move" and not (n is not None and n.get("by") == "move" and n.get("at") == t.get("at") and n["row"] == t["row"] and n.get("k") == (t.get("k") or 0) + 1)
+    def home(row, k):
+        """index after which text stays that is inserted behind word k of `row` when that word has moved away:
+        behind the last word of the row before it that is still there (and what was put there), else before the
+        first word of the row that is still there.  When no word of the row is left (a row that held only the
+        words moved, and the text inserted is all that stands there now): behind what stayed there before, else
+        behind the nearest row above of which something is left; None when there is no such row."""
+        left = [i for i, t in enumerate(T) if on(t, row) and t.get("by") != "move" and t["k"] is not None]
+        before = [i for i in left if T[i]["k"] < k]
+        if not left:
+            stayed = [i for i, t in enumerate(T) if on(t, row) and t.get("by") != "move" and t.get("new") and t.get("anchor", (None,))[0] == row]
+            above = [t["row"] for t in T if t["row"] < row and on(t, t["row"]) and t.get("by") != "move"]
+            return max(stayed) if stayed else max(i for i, t in enumerate(T) if on(t, max(above)) and t.get("by") != "move") if above else None
+        if not before:
+            return min(left) - 1
+        i = max(before)
+        while i + 1 < len(T) and T[i + 1].get("new") and on(T[i + 1], row) and T[i + 1].get("anchor", (None, 0))[0] == row and T[i + 1]["anchor"][1] <= k:
+            i += 1
+        return i
     def find(row, k):
         for i, t in enumerate(T):
             if on(t, row) and t["k"] == k:
@@ -370,12 +407,14 @@ def apply(tokens, edits, rows=(), page=None):
         if k == 0:
             ix = [i for i, t in enumerate(T) if on(t, row) and t["k"] is not None]
             return (min(ix) - 1) if ix else None
-        i = find(row, k)
+        k0 = k; i = find(row, k)
         while i is None and k > 1:
             k -= 1; i = find(row, k)
         if i is None:
             return None
-        while i + 1 < len(T) and T[i + 1].get("new") and on(T[i + 1], row) and T[i + 1].get("anchor") == (row, k):
+        # past what was already put there: text inserted at this word, and words moved to it (`at`): several moves
+        # to one place then stand in the order of the edit list, like several insertions (they stood in reverse)
+        while i + 1 < len(T) and (list_order and T[i + 1].get("at") in ((row, k), (row, k0)) or T[i + 1].get("new") and put_at(T[i + 1], row) and T[i + 1].get("anchor") == (row, k)):
             i += 1
         return i
     for e in edits:
@@ -387,9 +426,15 @@ def apply(tokens, edits, rows=(), page=None):
             i = after_index(r, ints[0])
             if i is None:
                 skipped.append(e); continue
+            if stay and ints[0] > 0 and (j := find(r, ints[0])) is not None and edge(j) and home(r, ints[0]) is not None:
+                i = home(r, ints[0])                         # behind the last of the words moved: it stays in the row
+            elif stay and ints[0] == 0 and (j := find(r, 1)) is not None and T[j].get("by") == "move" and home(r, 1) is not None:
+                i = home(r, 1)                               # before word one, which has moved: it stays in the row
             nt = new_toks(e["text"], r, e["cert"])
             for t in nt:
                 t["anchor"] = (r, ints[0])
+                if i >= 0 and T[i].get("at"):               # inserted into words that were moved: part of what stands at that place
+                    t["at"] = T[i]["at"]
             T[i + 1:i + 1] = nt
         elif op == "new":
             if not tgt:
@@ -397,9 +442,12 @@ def apply(tokens, edits, rows=(), page=None):
             i = after_index(int(tgt.group(1)), int(tgt.group(2)))
             if i is None:
                 skipped.append(e); continue
-            nt = new_toks(e["text"], int(tgt.group(1)), e["cert"])
+            own = source and r in rows and r != int(tgt.group(1))       # the line names a frame of the page for the writing itself
+            nt = new_toks(e["text"], r if own else int(tgt.group(1)), e["cert"])
             for t in nt:
                 t["anchor"] = (int(tgt.group(1)), int(tgt.group(2)))
+                if own:
+                    t["dest"] = int(tgt.group(1))
             T[i + 1:i + 1] = nt
         else:
             ks = list(range(ints[0], (ints[1] if len(ints) > 1 and ints[1] >= ints[0] else ints[0]) + 1))
@@ -437,9 +485,9 @@ def apply(tokens, edits, rows=(), page=None):
                     skipped.append(e); continue
                 before_move = T.copy()
                 with_them = {i for i, t in enumerate(T) if t.get("new") and on(t, r) and t.get("anchor") and t["anchor"][0] == r
-                             and (t["anchor"][1] in ks or t["anchor"][1] == 0 and ks[0] == 1)}      # what was added at or inside the words moved goes with them
+                             and (t["anchor"][1] in (ks[:-1] if stay else ks) or t["anchor"][1] == 0 and ks[0] == 1 and not stay)}      # what was added at or inside the words moved goes with them (stay: inside only)
                 sel = sorted(set(idx) | with_them)
-                mv = [dict(T[i], by="move") for i in sel]
+                mv = [dict(T[i], by="move", at=(int(tgt.group(1)), int(tgt.group(2)))) for i in sel]
                 for i in reversed(sel):
                     del T[i]
                 i = after_index(int(tgt.group(1)), int(tgt.group(2)))
@@ -964,13 +1012,14 @@ def main():
     p = sub.add_parser("packet"); p.add_argument("run"); p.add_argument("out"); p.add_argument("--numbers"); p.add_argument("--names"); p.add_argument("--editor"); p.add_argument("--editor-rows")
     p.add_argument("--map", default=M); p.add_argument("--gallery", default=os.path.join(HERE, "data/ms1927/gallery"))
     p.add_argument("--notation", help="folder with notation_1.png, notation_2.png, notation.md (config/notation): added to the packet with a paragraph of the brief"); p.set_defaults(f=packet)
-    p = sub.add_parser("apply"); p.add_argument("run"); p.add_argument("dirs"); p.add_argument("--out", required=True); p.add_argument("--min", type=int, default=60); p.add_argument("--map", default=M); p.set_defaults(f=cmd_apply)
+    p = sub.add_parser("apply"); p.add_argument("run"); p.add_argument("dirs"); p.add_argument("--out", required=True); p.add_argument("--min", type=int, default=60); p.add_argument("--map", default=M)
+    p.add_argument("--moves", default="", help="how moved words are treated: any of order,stay,source (see apply); default none, as published"); p.set_defaults(f=cmd_apply)
     p = sub.add_parser("edition"); p.add_argument("run"); p.add_argument("dir"); p.add_argument("--applied", required=True); p.add_argument("--note")
     p.add_argument("--only", help="page names, comma-separated: only these pages"); p.add_argument("--skip", help="page names, comma-separated: all but these"); p.set_defaults(f=cmd_edition)
     p = sub.add_parser("score"); p.add_argument("run"); p.add_argument("dirs"); p.add_argument("--blocks", required=True); p.add_argument("--min", type=int, default=60)
-    p.add_argument("-v", action="store_true"); p.add_argument("--map", default=M); p.set_defaults(f=cmd_score)
+    p.add_argument("-v", action="store_true"); p.add_argument("--map", default=M); p.add_argument("--moves", default=""); p.set_defaults(f=cmd_score)
     p = sub.add_parser("score-plan"); p.add_argument("plan"); p.add_argument("dirs"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_score_plan)
-    args = ap.parse_args(); args.f(args)
+    args = ap.parse_args(); a.moves = frozenset(x for x in getattr(args, "moves", "").split(",") if x); assert a.moves <= set(MOVES), f"--moves: any of {MOVES}"; args.f(args)
 
 
 if __name__ == "__main__":

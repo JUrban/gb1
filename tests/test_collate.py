@@ -51,6 +51,63 @@ def test_move_and_new_go_to_another_row():
     assert text(T) == "wenn also von der Formel hier ab ~~nun~~ gilt ¤"
 
 
+def test_several_moves_to_one_place_stand_in_the_order_of_the_edit_list():
+    # the adviser's case (advice/adviser/51-columns): fragments of a left column, all sent after the same word
+    rows = [(0, "Seite"), (3, "eins"), (5, "zwei"), (6, "drei rechts"), (7, "vier")]
+    e = [edit(3, "move", "1", "after r00:1"), edit(5, "move", "1", "after r00:1"), edit(6, "move", "1", "after r00:1"), edit(7, "move", "1", "after r00:1")]
+    T, skipped = C.apply(toks(*rows), e, moves={"order"})
+    assert text(T) == "Seite eins zwei drei vier rechts" and not skipped
+    assert text(C.apply(toks(*rows), e)[0]) == "Seite vier drei zwei eins rechts"        # the default: as the published pages were made
+    # a new piece of writing between two moves keeps its place in the list too
+    e = [edit(3, "move", "1", "after r00:1"), edit(4, "new", "after r00:1", "neu"), edit(5, "move", "1", "after r00:1")]
+    T, _ = C.apply(toks(*rows), e, moves={"order"})
+    assert text(T) == "Seite eins neu zwei drei rechts vier"
+
+
+def test_an_insertion_into_moved_words_does_not_break_the_order_of_later_moves():
+    rows = [(0, "Seite"), (3, "eins"), (5, "zwei"), (6, "drei")]
+    e = [edit(3, "move", "1", "after r00:1"), edit(3, "insert", "after 1", "dazu"), edit(5, "move", "1", "after r00:1"), edit(6, "move", "1", "after r00:1")]
+    T, _ = C.apply(toks(*rows), e, moves={"order"})
+    assert text(T) == "Seite eins dazu zwei drei"
+
+
+def test_text_inserted_behind_a_moved_word_stays_in_its_row_whichever_edit_comes_first():
+    # two columns: the first word of rows 7 and 8 belongs to the left column, what is added behind it to the right one
+    rows = [(0, "Seite"), (7, "links rechts weiter"), (8, "unten mehr")]
+    mv, ins = edit(7, "move", "1", "after r00:1"), edit(7, "insert", "after 1", "dazu")
+    for e in ([mv, ins], [ins, mv]):
+        assert text(C.apply(toks(*rows), e)[0]) == "Seite links dazu rechts weiter unten mehr"           # default: it goes with the word
+        assert text(C.apply(toks(*rows), e, moves={"stay"})[0]) == "Seite links rechts weiter unten mehr".replace("rechts", "dazu rechts")
+    # before word one, which is moved: stays as well; two such insertions keep the order of the list
+    e = [mv, edit(7, "insert", "after 0", "vorn"), edit(7, "insert", "after 1", "dazu")]
+    assert text(C.apply(toks(*rows), e, moves={"stay"})[0]) == "Seite links vorn dazu rechts weiter unten mehr"
+    # between two words that both move: goes with them under either rule
+    e = [edit(7, "insert", "after 1", "mitten"), edit(7, "move", "1-2", "after r08:2")]
+    for m in ((), {"stay"}):
+        assert text(C.apply(toks(*rows), e, moves=m)[0]) == "Seite weiter unten mehr links mitten rechts"
+    # the row held only the word moved (the adviser's page 119: the right column was not read at all): what is
+    # inserted is all that stands there now, behind the row above; two such insertions in the order of the list
+    rows = [(0, "Seite"), (6, "oben"), (7, "links"), (8, "unten")]
+    for e in ([mv, ins], [ins, mv]):
+        assert text(C.apply(toks(*rows), e, moves={"stay"})[0]) == "Seite links oben dazu unten"
+        assert text(C.apply(toks(*rows), e)[0]) == "Seite links dazu oben unten"
+    assert text(C.apply(toks(*rows), [mv, ins, edit(7, "insert", "after 1", "noch")], moves={"stay"})[0]) == "Seite links oben dazu noch unten"
+    # no row above of which something is left: it goes with the word
+    rows = [(7, "links"), (8, "unten ende")]
+    assert text(C.apply(toks(*rows), [edit(7, "move", "1", "after r08:2"), ins], moves={"stay"})[0]) == "unten ende links dazu"
+
+
+def test_new_writing_keeps_the_row_its_line_names_when_that_row_is_a_frame():
+    rows = [(0, "Seite"), (3, "drei"), (6, "sechs")]
+    e = [edit(3, "new", "after r00:1", "neu"), edit(6, "new", "after r00:1", "noch")]
+    T, _ = C.apply(toks(*rows), e, rows=(0, 3, 6))
+    assert text(T) == "Seite neu noch drei sechs" and [t["row"] for t in T if t.get("new")] == [0, 0]      # default: the row of the place
+    T, _ = C.apply(toks(*rows), e, rows=(0, 3, 6), moves={"source"})
+    assert text(T) == "Seite neu noch drei sechs" and [t["row"] for t in T if t.get("new")] == [3, 6]      # same order, own rows
+    T, _ = C.apply(toks(*rows), [edit(9, "new", "after r00:1", "neu")], rows=(0, 3, 6), moves={"source"})
+    assert [t["row"] for t in T if t.get("new")] == [0]                                                     # row 9 is no frame: the row of the place
+
+
 def test_an_edit_without_its_word_is_reported_and_changes_nothing():
     T, skipped = C.apply(toks(*BASE), [edit(7, "delete", "2"), edit(4, "move", "1", "somewhere")])
     assert text(T) == text(toks(*BASE)) and len(skipped) == 2
