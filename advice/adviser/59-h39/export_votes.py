@@ -60,7 +60,7 @@ def early(work):
 
 
 def emit(dest,streams):
-    dest.mkdir(exist_ok=True,mode=0o700)
+    dest.mkdir(parents=True,exist_ok=True,mode=0o700)
     summary = {}
     for name,pin,rows in streams:
         raw = tab(rows)

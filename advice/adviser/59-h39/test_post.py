@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from unittest.mock import patch
 
-from export_votes import IDS, PANEL, side, tab
+from export_votes import IDS, PANEL, emit, side, tab
 from items import digest, encode
 import judge
 import post
@@ -11,6 +11,18 @@ from test_h39 import sample, reply
 
 
 class Export(unittest.TestCase):
+    def test_return_to_new_work_folder(self):
+        with tempfile.TemporaryDirectory() as work:
+            dest = Path(work)/"returns"/"ink"
+            rows = dict.fromkeys(IDS,"missing")
+            streams = [("q4_ink","a"*64,rows)]
+            first = emit(dest,streams)
+            self.assertEqual((dest/"q4_ink.tsv").read_bytes(),tab(rows))
+            self.assertEqual(emit(dest,streams),first)
+            rows[IDS[0]] = "A"
+            with self.assertRaises(ValueError):
+                emit(dest,streams)
+
     def test_strict_files(self):
         rows = dict.fromkeys(IDS,"missing")
         self.assertEqual(len(tab(rows).splitlines()),136)
