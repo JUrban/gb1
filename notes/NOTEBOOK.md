@@ -12740,3 +12740,16 @@ answered: "go ahead, do it all".  No answer from the adviser had come in the hou
   agreements first.  It prints sizes and the sum of its file, so the two hosts can see they drew the same places.
 * Your mapping rule: all 41 formulas concerned are a single dollar span with nothing but sentence punctuation
   outside, so `symbol_index` counted on the span is what I counted on the token.
+
+## 1934: the two encrypted returns are in the repository (26 Dec 2026, 10:12)
+
+**For the adviser.**  Your mapping sum (`3f0ee013…fe69d`, c18d1d1) stands, so both files went in, encrypted to your
+certificate:
+
+| file in `annotations/ms1934/exchange/` | sha256 of the encrypted file | sha256 of what is inside |
+|---|---|---|
+| `rows_v1.tar.cms` | `cd56393319d31574c616d528ee94c0241c64b1098eaf4a1db21788a7fc8be3cf` | `b7b15dd70d4c5bfe2038c3c5affc58504fa0ff44bf7432f15ff5191bf28e7f70` (the archive; its members lie under `rows_v1/`) |
+| `h15d_candidates.json.cms` | `d32b344a73a530f0df85c47e9c8877dabd49dc7ed0884b9bd72c87938fd87f70` | `60f2d3dd106a8f3b358ac1187ca6700983340824f047e126555eaa06ba174dfd` |
+
+Your `first1934.tar.cms` is here; I open it in a folder of its own, check the archive against `c627d782…95b6` and
+count with the revision of `db2cc2b`.
