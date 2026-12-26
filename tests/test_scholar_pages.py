@@ -20,3 +20,20 @@ def test_decisions_become_edits_and_the_page_text_keeps_the_addresses():
     out, sk = C.apply(T, [g], rows={7, 8}, page="P"); assert [t["text"] for t in out if not t["struck"]][:3] == ["die", "formel,", "$A$"] and not sk
     g = dict(SP.as_edit(E(ins=True, new="nicht", k=5)), src="t"); out, sk = C.apply(T, [g], rows={7, 8}, page="P")
     assert [t["text"] for t in out if not t["struck"]][:4] == ["die", "formeln,", "nicht", "$A$"]
+
+
+def test_formulas_are_numbered_in_reading_order_and_exchanged_in_place():
+    T = [dict(text="also", row=4, k=1, struck=False, pg="P"), dict(text="$a<b$,", row=4, k=2, struck=False, pg="P"), dict(text="$x$", row=4, k=3, struck=True, pg="P"),
+         dict(text="$c$", row=1, k=1, struck=False, pg="Q"), dict(text="wo¤", row=5, k=None, struck=False, pg="P", new=True)]
+    text, fmap = SP.formula_text(7, "P", T, {"Q": 8})
+    assert fmap == {1: 1, 2: 4} and "r04  also F1:$a<b$," in text and "(page 8, r01)  $c$" in text and "r05  F2:wo¤" in text
+    assert SP.put_formula("$a<b$,", "$a \\leq b$") == "$a \\leq b$," and SP.put_formula("wo¤", "a+b") == "wo$a+b$" and SP.put_formula("$a$", " $b$ ") == "$b$"
+
+
+def test_formula_answers_are_read_with_their_numbers(tmp=None):
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        open(f"{d}/formulas.tsv", "w", encoding="utf-8").write("F1\tkeep\t$a<b$\t95\tclear\tfits\nF2\tchange\t$a+b$\t70 %\tplus seen\tneeded\nnote\tx\ty\tz\n")
+        open(f"{d}/expectations.tsv", "w", encoding="utf-8").write("F2\t$a+b$\tthe sum is meant\n")
+        A = SP.formula_answers(d); assert [(q["n"], q["verdict"], q["cert"]) for q in A] == [(1, "keep", 95), (2, "change", 70)]
+        assert SP.doubts(d) == [dict(n=2, expected="$a+b$", reason="the sum is meant")]

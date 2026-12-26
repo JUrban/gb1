@@ -12284,3 +12284,28 @@ words of the same meaning or the same shape that fit the sentence.  At 17 the dr
 (about half of those are slips of the draft's typing, the others rare compounds the reading shortened).  A reader
 for the sense has nothing to object to at such places, and three tests now say the same: H27 2 of 63, H28 1 of
 63, H29 2 of 96 differences, no word broken in any of them, 0.56 million tokens together.
+
+## H30 registered: the reader who follows the argument on the formulas of the 1927 notebook (26 Dec 2026, 05:46; nothing run yet)
+
+*Why.*  Stage 11 was measured on 1929/30 only (4 of 205 formulas changed in print) and I did not take it to the
+notebook, again on an estimate.  The notebook's formulas have a key on eighteen pages: on the fifteen held-back
+blocks 130 of 160 are as the draft has them, so there is more to find than on 1929/30, and what the reader does
+there can be counted instead of guessed.
+
+*Design* (`scholar_pages.py fpackets / fink / fscore`, brief `config/scholar_formulas.md`, tests on invented
+formulas).  The page after the second pass, formulas numbered F1, F2, ... in the order of the running text, the
+neighbouring pages as context.  Step 1 without photographs: the argument, and a line for every formula the
+reader doubts (what the argument needs there).  Frozen.  Step 2: the collator's images of the page and the two
+notation sheets; every formula looked at; keep, change or open.  A change at certainty 60 or more replaces the
+formula in the collated list; scored with the collation's own formula scorer against the draft.
+
+*Step A, development pages 6 and 7* (one Opus reader; I may read everything).  Baseline: the reading has 73
+formulas; of the draft's 70 at those places 63 are typed symbol for symbol, 4 otherwise, 3 have no formula of
+the reading at the place (the reader cannot reach those: it answers numbered formulas).  *Expected:* at least 2
+of the 4 become exact, at most 1 of the 63 is broken, and at least half of the step-1 doubts stand at a formula
+that is not as the draft has it.
+
+*Step B, only if A gains 2 or more and breaks at most 1:* the seven collated test pages (12 to 16, 20, 21, run
+C10_TL2), sums only.  *Rule:* 5 or more exact formulas gained net there: the stage goes on the notebook's pages
+with formulas, the cost stated before the first reader starts.  No net gain in A, or more broken than repaired
+in A or B: closed for the notebook's formulas, on a measurement.  Estimated cost of A 100 to 130 thousand tokens.

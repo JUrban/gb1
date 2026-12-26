@@ -9,6 +9,8 @@ the collated word lists of scripts/ms1927/collate.py), with the formulas typed, 
     scholar_pages.py packets RUN OUT --dirs D1,D2,... --pages "2,3;8,9" [--map M] [--min 60]
     scholar_pages.py ink RUN OUT [--map M] [--gallery data/ms1927/gallery]
     scholar_pages.py score RUN OUT --dirs D1,D2,... --blocks 2,3,8,9 [--map M] [--min 60] [-v]     (evaluator: opens the key)
+    scholar_pages.py fpackets | fink | fscore ...          the same three steps for the formulas (notebook H30): the
+                                                           reader's files are expectations.tsv and formulas.tsv
 
 RUN is a run folder of the notebook, D1,... the collators' packet folders whose edits make the text the reader is
 given (the same list for all three commands).  `--pages`: the writer's page numbers, one group per reader.  The
@@ -261,8 +263,171 @@ def cmd_score(a):
     json.dump(dict(counts=dict(T), changes=changes), open(f"{a.out}/score_{a.min}.json", "w"), indent=1, ensure_ascii=False)
 
 
+# ---------------------------------------------------------------------------------------------- formulas (H30)
+
+is_formula = lambda t: "$" in t["text"] or "¤" in t["text"]
+PROBE_FORMULA = "$Q^{9}_{9} \\equiv 9$"
+
+
+def formula_text(num, name, tokens, number_of):
+    """(text.md of a page with its formulas numbered F1, F2, ... in the order of the running text, {number: index in the list})."""
+    out = [f"# Page {num} of the notebook, as read", "",
+           "Rows in the order of the running text.  `F7:$…$` is formula 7 of the page as an earlier reader typed it; `F7:¤` a formula nobody read.",
+           "`(page N, rNN)` rows belong to another page and stand here at the writer's mark (context only).", ""]
+    at = {id(t): i for i, t in enumerate(tokens)}; fmap = {}
+    for (pg, row), ts in segments(tokens, name):
+        own = pg == name; parts = []
+        for t in ts:
+            if own and is_formula(t):
+                fmap[len(fmap) + 1] = at[id(t)]; parts.append(f"F{len(fmap)}:{t['text']}")
+            else:
+                parts.append(t["text"])
+        out.append((f"r{row:02d}" if own else f"(page {number_of.get(pg, pg)}, r{row:02d})") + "  " + " ".join(parts))
+    return "\n".join(out) + "\n", fmap
+
+
+def put_formula(old, new):
+    """The token with its formula replaced: an unread mark is filled, a typed formula exchanged; what follows it stays."""
+    new = new.strip()
+    new = new if new.startswith("$") else f"${new}$"
+    if "¤" in old:
+        return old.replace("¤", new, 1)
+    m = re.match(r"^(\$[^$]*\$)(.*)$", old, re.S)
+    return new + (m.group(2) if m else "")
+
+
+def formula_answers(d):
+    """pageNNN/formulas.tsv: F7, keep|change|open, formula, certainty, ink, argument."""
+    out = []
+    if os.path.exists(f"{d}/formulas.tsv"):
+        for ln in open(f"{d}/formulas.tsv", encoding="utf-8"):
+            c = [x.strip() for x in ln.rstrip("\n").split("\t")]; m = re.fullmatch(r"F(\d+)", c[0]) if c else None
+            if m and len(c) >= 4:
+                cert = re.sub(r"[^0-9]", "", c[3])
+                out.append(dict(n=int(m.group(1)), verdict=c[1].lower(), formula=c[2], cert=int(cert) if cert else 0, ink=c[4] if len(c) > 4 else "", argument=c[5] if len(c) > 5 else ""))
+    return out
+
+
+def doubts(d):
+    """pageNNN/expectations.tsv of step 1: F7, what the argument needs, reason."""
+    out = []
+    if os.path.exists(f"{d}/expectations.tsv"):
+        for ln in open(f"{d}/expectations.tsv", encoding="utf-8"):
+            c = [x.strip() for x in ln.rstrip("\n").split("\t")]; m = re.fullmatch(r"F(\d+)", c[0]) if c else None
+            if m:
+                out.append(dict(n=int(m.group(1)), expected=c[1] if len(c) > 1 else "", reason=c[2] if len(c) > 2 else ""))
+    return out
+
+
+def cmd_fpackets(a):
+    toks, _ = collated(a.run, a.map, a.dirs.split(","), a.min)
+    by_number = {C.a.mapping.get(n): n for n in C.a.names if C.a.mapping.get(n) is not None}; number_of = {n: k for k, n in by_number.items()}
+    index = []; os.makedirs(f"{a.out}/base", exist_ok=True); os.makedirs(f"{a.out}/fmap", exist_ok=True)
+    for i, pages in enumerate([[int(x) for x in g.split(",")] for g in a.pages.split(";")], 1):
+        rd = f"{a.out}/readers/f{i:02d}"; nf = nu = 0
+        for num in pages:
+            name = by_number[num]; d = f"{rd}/page{num:03d}"; os.makedirs(d, exist_ok=True)
+            text, fmap = formula_text(num, name, toks[name], number_of)
+            json.dump(toks[name], open(f"{a.out}/base/{name}.json", "w", encoding="utf-8"), ensure_ascii=False); json.dump(fmap, open(f"{a.out}/fmap/{name}.json", "w"))
+            open(f"{d}/text.md", "w", encoding="utf-8").write(text); nf += len(fmap); nu += sum("¤" in toks[name][i_]["text"] for i_ in fmap.values())
+            for q, fn in ((num - 1, "before.md"), (num + 1, "after.md")):
+                if q in by_number and by_number[q] in toks:
+                    open(f"{d}/{fn}", "w", encoding="utf-8").write(plain_text(q, by_number[q], toks[by_number[q]]))
+        shutil.copyfile(f"{HERE}/config/scholar_formulas.md", f"{rd}/TASK.md")
+        index.append(dict(reader=f"f{i:02d}", pages=pages, names=[by_number[p] for p in pages], run=os.path.basename(os.path.abspath(a.run))))
+        print(f"f{i:02d}: pages {pages} | formulas {nf}, of them unread marks {nu}")
+    json.dump(index, open(f"{a.out}/readers/index.json", "w"), indent=1)
+
+
+def cmd_fink(a):
+    index = json.load(open(f"{a.out}/readers/index.json"))
+    todo = [x for x in index if os.path.exists(f"{a.out}/readers/{x['reader']}/step1_done.txt") and not os.path.exists(f"{a.out}/readers/{x['reader']}/STEP2_READY.txt")]
+    img = f"{a.out}/img"
+    if todo and not os.path.exists(f"{img}_index.json"):
+        C.packet(types.SimpleNamespace(run=a.run, out=img, numbers=",".join(str(p) for x in index for p in x["pages"]), names=None, editor=None, editor_rows=None,
+                                       map=a.map, gallery=a.gallery, notation=None))
+    for x in todo:
+        rd = f"{a.out}/readers/{x['reader']}"; os.makedirs(f"{rd}/step1_frozen", exist_ok=True); nd = 0
+        for num in x["pages"]:
+            d = f"{rd}/page{num:03d}"
+            assert os.path.exists(f"{d}/argument.md"), f"{d}: no argument.md"
+            for fn in ("argument.md", "expectations.tsv"):
+                if os.path.exists(f"{d}/{fn}"):
+                    shutil.copyfile(f"{d}/{fn}", f"{rd}/step1_frozen/page{num:03d}.{fn}")
+            nd += len(doubts(d)); src = f"{img}/page{num:03d}"
+            for f in sorted(os.listdir(src)):
+                if f == "overview.jpg" or f.startswith("sheet_"):
+                    shutil.copyfile(f"{src}/{f}", f"{d}/{f}")
+            if not os.path.exists(f"{d}/rows"):
+                shutil.copytree(f"{src}/rows", f"{d}/rows", copy_function=shutil.copyfile)
+        os.makedirs(f"{rd}/notation", exist_ok=True)
+        for f in ("notation_1.png", "notation_2.png", "notation.md"):
+            shutil.copyfile(f"{HERE}/config/notation/{f}", f"{rd}/notation/{f}")
+        open(f"{rd}/STEP2_READY.txt", "w").write("Step 2: the photographs are in your page folders now.  Go on with TASK.md, step 2.\n")
+        print(f"{x['reader']}: expectations {nd} | step 2 issued")
+
+
+def cmd_fscore(a):
+    C.setup(a.run, a.map, key=True); ED0 = C.all_edits(a.dirs.split(",")); index = json.load(open(f"{a.out}/readers/index.json")); T = collections.Counter(); changes = []
+    block_of = lambda name: max(b for b in C.a.nums if b <= C.a.mapping[name]); read = set(ED0)
+    count = lambda b, A: C.formulas(b, A, read)[0]
+    def with_text(A, name, i, text):
+        B = dict(A); B[name] = [dict(t) for t in A[name]]; B[name][i]["text"] = text
+        return B
+    for b in [int(x) for x in a.blocks.split(",")]:
+        e0, N, A0, _ = block_state(b, ED0, a.min); f0 = count(b, A0); A1 = {n: [dict(t) for t in L] for n, L in A0.items()}
+        for x in index:
+            for num, name in zip(x["pages"], x["names"]):
+                if block_of(name) != b:
+                    continue
+                d = f"{a.out}/readers/{x['reader']}/page{num:03d}"; fmap = {int(k): v for k, v in json.load(open(f"{a.out}/fmap/{name}.json")).items()}
+                base = json.load(open(f"{a.out}/base/{name}.json", encoding="utf-8"))
+                assert [t["text"] for t in base] == [t["text"] for t in A0[name]], f"{name}: the lists are not those of the packet"
+                was_exact = lambda i: count(b, with_text(A0, name, i, put_formula(A0[name][i]["text"], PROBE_FORMULA)))["exact"] < f0["exact"]
+                T["formulas of the pages"] += len(fmap); dd = doubts(d); T["step 1: formulas doubted"] += len(dd)
+                for q in dd:
+                    if q["n"] in fmap:
+                        i = fmap[q["n"]]; un = "¤" in A0[name][i]["text"]
+                        T["   an unread mark" if un else "   typed as the draft has it" if was_exact(i) else "   not as the draft has it"] += 1
+                ans = formula_answers(d); T["formulas answered"] += len({q["n"] for q in ans if q["n"] in fmap})
+                for q in ans:
+                    if q["n"] not in fmap:
+                        T["answers with a number the page does not have"] += 1; continue
+                    i = fmap[q["n"]]; old = A0[name][i]["text"]; un = "¤" in old
+                    v = "change" if q["verdict"].startswith("change") else "open" if q["verdict"].startswith("open") else "keep"
+                    if un and v == "keep" and q["formula"].strip() not in ("", "¤", "$¤$"):
+                        v = "change"                                 # a formula typed at an unread mark is a change
+                    T[f"decision: {v}"] += 1
+                    if v != "change":
+                        T[f"   {v}: " + ("an unread mark" if un else "typed as the draft has it" if was_exact(i) else "not as the draft has it")] += 1
+                        continue
+                    if q["cert"] < a.min:
+                        T["changes below the certainty, not applied"] += 1; continue
+                    new = put_formula(old, q["formula"]); fx = count(b, with_text(A0, name, i, new))
+                    res = ("repaired" if fx["exact"] > f0["exact"] else "broken" if fx["exact"] < f0["exact"] else
+                           "nearer the draft" if fx["wrong"] < f0["wrong"] else "farther from the draft" if fx["wrong"] > f0["wrong"] else "no change in the count")
+                    T[f"change alone ({'at an unread mark' if un else 'of a typed formula'}): {res}"] += 1; A1[name][i]["text"] = new
+                    changes.append(dict(page=num, n=q["n"], was=old, now=new, cert=q["cert"], result=res))
+                    if a.v:
+                        print(f"   [{res}] page {num} F{q['n']} ({q['cert']}): {old}  ->  {new}")
+        f1 = count(b, A1); e1 = C.errs(b, A1, "nocancel")[0]
+        print(f"block {b}: formulas symbol for symbol {f0['exact']} -> {f1['exact']} of {f0['n']}; unread {f0['unread']} -> {f1['unread']}; symbols wrong {f0['wrong']} -> {f1['wrong']} of {f0['symbols']}; "
+              f"read where the draft has none {f0['extra']} -> {f1['extra']}; words that differ {e0} -> {e1} of {N}")
+        for k in ("n", "exact", "unread", "wrong", "symbols"):
+            T[f"draft formulas: {k} before"] += f0[k]; T[f"draft formulas: {k} after"] += f1[k]
+    for k, v in T.items():
+        print(f"{k}: {v}")
+    json.dump(dict(counts=dict(T), changes=changes), open(f"{a.out}/fscore_{a.min}.json", "w"), indent=1, ensure_ascii=False)
+
+
 def main():
     ap = argparse.ArgumentParser(); sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("fpackets"); p.add_argument("run"); p.add_argument("out"); p.add_argument("--dirs", required=True); p.add_argument("--pages", required=True)
+    p.add_argument("--map", default=M); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_fpackets)
+    p = sub.add_parser("fink"); p.add_argument("run"); p.add_argument("out"); p.add_argument("--map", default=M)
+    p.add_argument("--gallery", default=os.path.join(HERE, "data/ms1927/gallery")); p.set_defaults(f=cmd_fink)
+    p = sub.add_parser("fscore"); p.add_argument("run"); p.add_argument("out"); p.add_argument("--dirs", required=True); p.add_argument("--blocks", required=True)
+    p.add_argument("--map", default=M); p.add_argument("--min", type=int, default=60); p.add_argument("-v", action="store_true"); p.set_defaults(f=cmd_fscore)
     p = sub.add_parser("packets"); p.add_argument("run"); p.add_argument("out"); p.add_argument("--dirs", required=True); p.add_argument("--pages", required=True)
     p.add_argument("--map", default=M); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_packets)
     p = sub.add_parser("ink"); p.add_argument("run"); p.add_argument("out"); p.add_argument("--map", default=M)
