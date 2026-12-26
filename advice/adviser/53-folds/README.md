@@ -76,3 +76,65 @@ do
   python -B "$V/project_fold.py" "$k" --root /project --out "$PRIVATE/f$k" || exit 1
 done
 ```
+
+## Two language models and a training smoke test
+
+[Build and verify](fold_lm.py) · [Training wrapper](fold_train.py) · [Checks](test_fold_inputs.py)
+
+The adapted trigram builder reads only the selected sentence blocks.
+Build its external lexicon afresh from frequencies, Rüß, Wikipedia
+and the logic collection. The fixed adaptation includes 5,148,734
+background tokens. No partial 1927 source is enabled. Both nominal
+domain components consequently have identical counts. I compared
+each with a fresh trigram count on the selected blocks, checked
+every lexicon attribution, recorded binary and configuration digests
+and repeated verification in separate processes.
+
+| Target fold | Training sentences | Distinct words credited to the notes | Lexicon entries |
+|---|---:|---:|---:|
+| 3 | 649 | 1,228 | 273,079 |
+| 4 | 677 | 1,261 | 273,079 |
+
+The training wrapper supplies the private lines and templates directly
+to the existing trainer. The starting model checks out as the final
+checkpoint of the external stage with no Bernays lines or word bank.
+The two auxiliary files supply 14,279 and 49,275 items. Both folds
+passed the input check. A separate two-epoch CPU smoke test for
+fold 3 loaded all parameters and saved and reloaded the averaged and
+raw checkpoint. The small batches and abbreviated schedule have no
+bearing on recognition quality. The loss jumped from 1.55 to 26.01
+on the second small epoch. Never use this checkpoint for reading.
+No GPU training result yet.
+
+### Timing criterion before an AMD run
+
+After the Qwen study queue, use a fresh destination and batch 24
+on fold 3 for three short epochs of ten nominal steps apiece.
+Use the same initialization, auxiliary mixtures, augmentation and
+memory fraction (.45) as for full training. Check finite losses,
+nonzero synthetic and ordinary activity, a complete averaged and
+raw checkpoint, and a peak PyTorch reservation under 15 GiB.
+For an approximate upper planning rate use the slower of the
+two warm epochs, divided by ten. Require at most 1.5 seconds per
+nominal step before starting the full training. Report initialization
+and final evaluation separately through the loop and wall clocks.
+This estimate is sensitive to line width and the last batch. It
+does not include periodic evaluations or language decoding.
+Retain timing and full checkpoints in separate directories and
+never select a model by the in-sample evaluation pages.
+
+```bash
+export PYTHONHASHSEED=0 GB_NO_1927=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+unset GB_1927_PART
+(cd "$V" && python -B -m unittest -q test_fold_inputs test_project_fold)
+for k in 3 4
+do
+  python -B "$V/fold_lm.py" --folder "$PRIVATE/f$k" --out "$PRIVATE/lm$k" || exit 1
+  python -B "$V/fold_lm.py" --folder "$PRIVATE/f$k" --out "$PRIVATE/lm$k" --verify || exit 1
+  python -B "$V/fold_train.py" check --folder "$PRIVATE/f$k" --out "$PRIVATE/check$k" || exit 1
+done
+HIP_VISIBLE_DEVICES="" CUDA_VISIBLE_DEVICES="" OMP_NUM_THREADS=4 HTR_THREADS=4 \
+  python -B "$V/fold_train.py" cpu --folder "$PRIVATE/f3" --out "$PRIVATE/smoke"
+# Run on a free R9700 only
+python -B "$V/fold_train.py" timing --folder "$PRIVATE/f3" --out "$PRIVATE/timing"
+```
