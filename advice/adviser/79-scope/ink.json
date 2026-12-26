@@ -1,0 +1,233 @@
+{
+  "all_neighbours": [
+    {
+      "address": [
+        18,
+        7,
+        4
+      ],
+      "cosine": 0.9574,
+      "offset": 0.3623,
+      "word": "nun"
+    },
+    {
+      "address": [
+        94,
+        8,
+        9
+      ],
+      "cosine": 0.957,
+      "offset": -0.2914,
+      "word": "einen"
+    },
+    {
+      "address": [
+        114,
+        5,
+        0
+      ],
+      "cosine": 0.9517,
+      "offset": -1.5169,
+      "word": "können"
+    },
+    {
+      "address": [
+        82,
+        13,
+        5
+      ],
+      "cosine": 0.949,
+      "offset": -0.3671,
+      "word": "den"
+    },
+    {
+      "address": [
+        3,
+        8,
+        4
+      ],
+      "cosine": 0.9488,
+      "offset": -0.0403,
+      "word": "können"
+    },
+    {
+      "address": [
+        108,
+        13,
+        3
+      ],
+      "cosine": 0.9465,
+      "offset": -0.6964,
+      "word": "können"
+    },
+    {
+      "address": [
+        88,
+        1,
+        5
+      ],
+      "cosine": 0.9445,
+      "offset": 0.2762,
+      "word": "nur"
+    },
+    {
+      "address": [
+        96,
+        18,
+        1
+      ],
+      "cosine": 0.9388,
+      "offset": -1.0814,
+      "word": "können"
+    }
+  ],
+  "candidates": {
+    "können": {
+      "address": [
+        114,
+        5,
+        0
+      ],
+      "cosine": 0.9517,
+      "eligible": 13,
+      "mean_local": -0.5913,
+      "offset": -1.5169,
+      "used": 13,
+      "word": "können"
+    },
+    "müssen": {
+      "address": [
+        82,
+        14,
+        1
+      ],
+      "cosine": 0.7477,
+      "eligible": 4,
+      "mean_local": 0.0147,
+      "offset": 0.0289,
+      "used": 4,
+      "word": "müssen"
+    },
+    "nun": {
+      "address": [
+        18,
+        7,
+        4
+      ],
+      "cosine": 0.9574,
+      "eligible": 14,
+      "mean_local": 0.1145,
+      "offset": 0.3623,
+      "used": 13,
+      "word": "nun"
+    },
+    "nur": {
+      "address": [
+        88,
+        1,
+        5
+      ],
+      "cosine": 0.9445,
+      "eligible": 24,
+      "mean_local": 0.2345,
+      "offset": 0.2762,
+      "used": 24,
+      "word": "nur"
+    }
+  },
+  "component": 36373,
+  "extended": {
+    "height_gate": {
+      "?": {
+        "können": 1
+      },
+      "können": {
+        "können": 11,
+        "skip": 2
+      },
+      "müssen": {
+        "müssen": 3,
+        "nur": 1
+      },
+      "nun": {
+        "müssen": 1,
+        "nun": 11,
+        "nur": 1
+      },
+      "nur": {
+        "können": 2,
+        "nun": 1,
+        "nur": 21
+      }
+    },
+    "shape": {
+      "?": {
+        "nun": 1
+      },
+      "können": {
+        "können": 13
+      },
+      "müssen": {
+        "müssen": 4
+      },
+      "nun": {
+        "müssen": 1,
+        "nun": 11,
+        "nur": 1
+      },
+      "nur": {
+        "können": 2,
+        "nun": 1,
+        "nur": 21
+      }
+    }
+  },
+  "methods": {
+    "aspect": {
+      "target": "nur",
+      "validation": {
+        "können": [
+          8,
+          13
+        ],
+        "nur": [
+          24,
+          24
+        ]
+      }
+    },
+    "local": {
+      "target": "können",
+      "validation": {
+        "können": [
+          9,
+          11
+        ],
+        "nur": [
+          22,
+          24
+        ]
+      }
+    },
+    "shape": {
+      "target": "können",
+      "validation": {
+        "können": [
+          13,
+          13
+        ],
+        "nur": [
+          22,
+          24
+        ]
+      }
+    }
+  },
+  "n_other": 4246,
+  "offset": -0.5737,
+  "target": [
+    92,
+    17,
+    4
+  ]
+}

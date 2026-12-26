@@ -1,0 +1,585 @@
+{
+  "all": {
+    "n": 540,
+    "reference_cues": 211,
+    "reference_nonempty": 137,
+    "review": {
+      "agreed_despite_other_word_changes": 9,
+      "agreed_error": 11,
+      "caught": 2,
+      "earlier_correct": 1,
+      "flags": 22,
+      "lexical_changes": 287,
+      "random_expected": 0.843
+    },
+    "stages": {
+      "a1": {
+        "added_on_empty": 8,
+        "different": 32,
+        "different_on_positive": 24,
+        "edits": 33
+      },
+      "image": {
+        "added_on_empty": 0,
+        "different": 13,
+        "different_on_positive": 13,
+        "edits": 13
+      },
+      "text": {
+        "added_on_empty": 0,
+        "different": 15,
+        "different_on_positive": 15,
+        "edits": 16
+      }
+    },
+    "transitions": {
+      "image_breaks": 1,
+      "image_fixes": 3,
+      "text_breaks": 0,
+      "text_fixes": 17
+    }
+  },
+  "errors": {
+    "a1": 951,
+    "image": 491,
+    "text": 630
+  },
+  "family": {
+    "condition": {
+      "n": 540,
+      "reference_cues": 68,
+      "reference_nonempty": 58,
+      "review": {
+        "agreed_despite_other_word_changes": 5,
+        "agreed_error": 5,
+        "caught": 1,
+        "earlier_correct": 1,
+        "flags": 12,
+        "lexical_changes": 287,
+        "random_expected": 0.251
+      },
+      "stages": {
+        "a1": {
+          "added_on_empty": 6,
+          "different": 16,
+          "different_on_positive": 10,
+          "edits": 16
+        },
+        "image": {
+          "added_on_empty": 2,
+          "different": 6,
+          "different_on_positive": 4,
+          "edits": 6
+        },
+        "text": {
+          "added_on_empty": 2,
+          "different": 8,
+          "different_on_positive": 6,
+          "edits": 8
+        }
+      },
+      "transitions": {
+        "image_breaks": 1,
+        "image_fixes": 3,
+        "text_breaks": 0,
+        "text_fixes": 8
+      }
+    },
+    "negative": {
+      "n": 540,
+      "reference_cues": 43,
+      "reference_nonempty": 38,
+      "review": {
+        "agreed_despite_other_word_changes": 2,
+        "agreed_error": 3,
+        "caught": 0,
+        "earlier_correct": 0,
+        "flags": 2,
+        "lexical_changes": 287,
+        "random_expected": 0.014
+      },
+      "stages": {
+        "a1": {
+          "added_on_empty": 1,
+          "different": 5,
+          "different_on_positive": 4,
+          "edits": 5
+        },
+        "image": {
+          "added_on_empty": 0,
+          "different": 3,
+          "different_on_positive": 3,
+          "edits": 3
+        },
+        "text": {
+          "added_on_empty": 0,
+          "different": 3,
+          "different_on_positive": 3,
+          "edits": 3
+        }
+      },
+      "transitions": {
+        "image_breaks": 0,
+        "image_fixes": 0,
+        "text_breaks": 0,
+        "text_fixes": 2
+      }
+    },
+    "scope": {
+      "n": 540,
+      "reference_cues": 50,
+      "reference_nonempty": 46,
+      "review": {
+        "agreed_despite_other_word_changes": 4,
+        "agreed_error": 4,
+        "caught": 0,
+        "earlier_correct": 0,
+        "flags": 4,
+        "lexical_changes": 287,
+        "random_expected": 0.056
+      },
+      "stages": {
+        "a1": {
+          "added_on_empty": 3,
+          "different": 8,
+          "different_on_positive": 5,
+          "edits": 8
+        },
+        "image": {
+          "added_on_empty": 0,
+          "different": 4,
+          "different_on_positive": 4,
+          "edits": 4
+        },
+        "text": {
+          "added_on_empty": 0,
+          "different": 5,
+          "different_on_positive": 5,
+          "edits": 5
+        }
+      },
+      "transitions": {
+        "image_breaks": 0,
+        "image_fixes": 1,
+        "text_breaks": 0,
+        "text_fixes": 3
+      }
+    },
+    "status": {
+      "n": 540,
+      "reference_cues": 42,
+      "reference_nonempty": 35,
+      "review": {
+        "agreed_despite_other_word_changes": 0,
+        "agreed_error": 1,
+        "caught": 0,
+        "earlier_correct": 0,
+        "flags": 3,
+        "lexical_changes": 287,
+        "random_expected": 0.0
+      },
+      "stages": {
+        "a1": {
+          "added_on_empty": 2,
+          "different": 4,
+          "different_on_positive": 2,
+          "edits": 4
+        },
+        "image": {
+          "added_on_empty": 0,
+          "different": 1,
+          "different_on_positive": 1,
+          "edits": 1
+        },
+        "text": {
+          "added_on_empty": 0,
+          "different": 1,
+          "different_on_positive": 1,
+          "edits": 1
+        }
+      },
+      "transitions": {
+        "image_breaks": 0,
+        "image_fixes": 0,
+        "text_breaks": 0,
+        "text_fixes": 3
+      }
+    },
+    "variable": {
+      "n": 540,
+      "reference_cues": 8,
+      "reference_nonempty": 8,
+      "review": {
+        "agreed_despite_other_word_changes": 0,
+        "agreed_error": 0,
+        "caught": 0,
+        "earlier_correct": 0,
+        "flags": 1,
+        "lexical_changes": 287,
+        "random_expected": 0.0
+      },
+      "stages": {
+        "a1": {
+          "added_on_empty": 1,
+          "different": 1,
+          "different_on_positive": 0,
+          "edits": 1
+        },
+        "image": {
+          "added_on_empty": 0,
+          "different": 0,
+          "different_on_positive": 0,
+          "edits": 0
+        },
+        "text": {
+          "added_on_empty": 0,
+          "different": 0,
+          "different_on_positive": 0,
+          "edits": 0
+        }
+      },
+      "transitions": {
+        "image_breaks": 0,
+        "image_fixes": 0,
+        "text_breaks": 0,
+        "text_fixes": 1
+      }
+    }
+  },
+  "folds": [
+    {
+      "n": 186,
+      "reference_cues": 90,
+      "reference_nonempty": 54,
+      "review": {
+        "agreed_despite_other_word_changes": 5,
+        "agreed_error": 5,
+        "caught": 1,
+        "earlier_correct": 0,
+        "flags": 9,
+        "lexical_changes": 101,
+        "random_expected": 0.535
+      },
+      "stages": {
+        "a1": {
+          "added_on_empty": 3,
+          "different": 14,
+          "different_on_positive": 11,
+          "edits": 15
+        },
+        "image": {
+          "added_on_empty": 0,
+          "different": 6,
+          "different_on_positive": 6,
+          "edits": 6
+        },
+        "text": {
+          "added_on_empty": 0,
+          "different": 7,
+          "different_on_positive": 7,
+          "edits": 8
+        }
+      },
+      "transitions": {
+        "image_breaks": 0,
+        "image_fixes": 1,
+        "text_breaks": 0,
+        "text_fixes": 7
+      }
+    },
+    {
+      "n": 165,
+      "reference_cues": 61,
+      "reference_nonempty": 43,
+      "review": {
+        "agreed_despite_other_word_changes": 2,
+        "agreed_error": 3,
+        "caught": 1,
+        "earlier_correct": 1,
+        "flags": 7,
+        "lexical_changes": 88,
+        "random_expected": 0.239
+      },
+      "stages": {
+        "a1": {
+          "added_on_empty": 1,
+          "different": 9,
+          "different_on_positive": 8,
+          "edits": 9
+        },
+        "image": {
+          "added_on_empty": 0,
+          "different": 4,
+          "different_on_positive": 4,
+          "edits": 4
+        },
+        "text": {
+          "added_on_empty": 0,
+          "different": 4,
+          "different_on_positive": 4,
+          "edits": 4
+        }
+      },
+      "transitions": {
+        "image_breaks": 1,
+        "image_fixes": 1,
+        "text_breaks": 0,
+        "text_fixes": 5
+      }
+    },
+    {
+      "n": 189,
+      "reference_cues": 60,
+      "reference_nonempty": 40,
+      "review": {
+        "agreed_despite_other_word_changes": 2,
+        "agreed_error": 3,
+        "caught": 0,
+        "earlier_correct": 0,
+        "flags": 6,
+        "lexical_changes": 98,
+        "random_expected": 0.122
+      },
+      "stages": {
+        "a1": {
+          "added_on_empty": 4,
+          "different": 9,
+          "different_on_positive": 5,
+          "edits": 9
+        },
+        "image": {
+          "added_on_empty": 0,
+          "different": 3,
+          "different_on_positive": 3,
+          "edits": 3
+        },
+        "text": {
+          "added_on_empty": 0,
+          "different": 4,
+          "different_on_positive": 4,
+          "edits": 4
+        }
+      },
+      "transitions": {
+        "image_breaks": 0,
+        "image_fixes": 1,
+        "text_breaks": 0,
+        "text_fixes": 5
+      }
+    }
+  ],
+  "lexical": {
+    "cue": {
+      "a1": {
+        "added": 27,
+        "missing": 29,
+        "reference": 211
+      },
+      "image": {
+        "added": 12,
+        "missing": 20,
+        "reference": 211
+      },
+      "text": {
+        "added": 15,
+        "missing": 24,
+        "reference": 211
+      }
+    },
+    "other": {
+      "a1": {
+        "added": 554,
+        "missing": 620,
+        "reference": 2650
+      },
+      "image": {
+        "added": 228,
+        "missing": 280,
+        "reference": 2650
+      },
+      "text": {
+        "added": 302,
+        "missing": 364,
+        "reference": 2650
+      }
+    }
+  },
+  "outside_g01": {
+    "n": 470,
+    "reference_cues": 151,
+    "reference_nonempty": 109,
+    "review": {
+      "agreed_despite_other_word_changes": 5,
+      "agreed_error": 7,
+      "caught": 0,
+      "earlier_correct": 0,
+      "flags": 19,
+      "lexical_changes": 254,
+      "random_expected": 0.374
+    },
+    "stages": {
+      "a1": {
+        "added_on_empty": 8,
+        "different": 26,
+        "different_on_positive": 18,
+        "edits": 26
+      },
+      "image": {
+        "added_on_empty": 0,
+        "different": 7,
+        "different_on_positive": 7,
+        "edits": 7
+      },
+      "text": {
+        "added_on_empty": 0,
+        "different": 10,
+        "different_on_positive": 10,
+        "edits": 10
+      }
+    },
+    "transitions": {
+      "image_breaks": 0,
+      "image_fixes": 3,
+      "text_breaks": 0,
+      "text_fixes": 16
+    }
+  },
+  "residuals": {
+    "104.08": {
+      "final": [
+        "all",
+        "noch",
+        "nicht"
+      ],
+      "flagged": true,
+      "image_checks": 2,
+      "reference": [
+        "all",
+        "noch"
+      ]
+    },
+    "104.22": {
+      "final": [],
+      "flagged": false,
+      "image_checks": 4,
+      "reference": [
+        "dann"
+      ]
+    },
+    "112.01": {
+      "final": [
+        "dann",
+        "nur",
+        "noch"
+      ],
+      "flagged": false,
+      "image_checks": 2,
+      "reference": [
+        "nur",
+        "noch"
+      ]
+    },
+    "120.05": {
+      "final": [
+        "beweisbar",
+        "wenn",
+        "frei"
+      ],
+      "flagged": false,
+      "image_checks": 2,
+      "reference": [
+        "beweisbar",
+        "wenn",
+        "kein",
+        "frei"
+      ]
+    },
+    "120.18": {
+      "final": [],
+      "flagged": false,
+      "image_checks": 1,
+      "reference": [
+        "all"
+      ]
+    },
+    "26.01": {
+      "final": [],
+      "flagged": false,
+      "image_checks": 1,
+      "reference": [
+        "sofern"
+      ]
+    },
+    "4.18": {
+      "final": [],
+      "flagged": false,
+      "image_checks": 2,
+      "reference": [
+        "muss"
+      ]
+    },
+    "42.25": {
+      "final": [],
+      "flagged": false,
+      "image_checks": 1,
+      "reference": [
+        "nicht"
+      ]
+    },
+    "60.06": {
+      "final": [],
+      "flagged": false,
+      "image_checks": 2,
+      "reference": [
+        "all"
+      ]
+    },
+    "87.23": {
+      "final": [],
+      "flagged": false,
+      "image_checks": null,
+      "reference": [
+        "erf\u00fcllbar"
+      ]
+    },
+    "92.08": {
+      "final": [
+        "frage"
+      ],
+      "flagged": true,
+      "image_checks": 1,
+      "reference": [
+        "frage",
+        "wenn"
+      ]
+    },
+    "92.17": {
+      "final": [
+        "kann",
+        "ohne",
+        "frei"
+      ],
+      "flagged": false,
+      "image_checks": 2,
+      "reference": [
+        "nur",
+        "ohne",
+        "frei"
+      ]
+    },
+    "95.04": {
+      "final": [
+        "jed",
+        "s\u00e4mtlich"
+      ],
+      "flagged": false,
+      "image_checks": 1,
+      "reference": [
+        "jed",
+        "all",
+        "s\u00e4mtlich"
+      ]
+    }
+  },
+  "token_count": 3247
+}

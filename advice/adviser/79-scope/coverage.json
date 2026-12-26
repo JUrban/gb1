@@ -1,0 +1,121 @@
+{
+  "held": {
+    "120.05": "uncertain in edition",
+    "90.17": "placeholder counts differ",
+    "90.20": "placeholder counts differ",
+    "92.20": "placeholder counts differ"
+  },
+  "paired": 16,
+  "shown": 27,
+  "steps": {
+    "S1": {
+      "a1_cue": [
+        "92.17"
+      ],
+      "a1_word": [
+        "90.16",
+        "90.17",
+        "92.15",
+        "92.17"
+      ],
+      "image_cue": [
+        "92.17"
+      ],
+      "image_word": [
+        "90.16",
+        "90.17",
+        "92.15",
+        "92.17"
+      ],
+      "paired": 7,
+      "text_cue": [
+        "92.17"
+      ],
+      "text_word": [
+        "90.16",
+        "90.17",
+        "92.15",
+        "92.17"
+      ],
+      "usable": 6
+    },
+    "S2": {
+      "a1_cue": [],
+      "a1_word": [
+        "90.20",
+        "92.20"
+      ],
+      "image_cue": [],
+      "image_word": [
+        "90.20",
+        "92.20"
+      ],
+      "paired": 2,
+      "text_cue": [],
+      "text_word": [
+        "90.20",
+        "92.20"
+      ],
+      "usable": 0
+    },
+    "S3": {
+      "a1_cue": [
+        "90.25"
+      ],
+      "a1_word": [
+        "90.25"
+      ],
+      "image_cue": [],
+      "image_word": [
+        "90.25"
+      ],
+      "paired": 1,
+      "text_cue": [],
+      "text_word": [],
+      "usable": 1
+    },
+    "S4": {
+      "a1_cue": [],
+      "a1_word": [
+        "103.02"
+      ],
+      "image_cue": [],
+      "image_word": [],
+      "paired": 2,
+      "text_cue": [],
+      "text_word": [
+        "103.02"
+      ],
+      "usable": 2
+    },
+    "S5": {
+      "a1_cue": [
+        "120.05"
+      ],
+      "a1_word": [
+        "120.04",
+        "120.05",
+        "120.06"
+      ],
+      "image_cue": [
+        "120.05"
+      ],
+      "image_word": [
+        "120.04",
+        "120.05",
+        "120.06"
+      ],
+      "paired": 4,
+      "text_cue": [
+        "120.05"
+      ],
+      "text_word": [
+        "120.04",
+        "120.05",
+        "120.06"
+      ],
+      "usable": 3
+    }
+  },
+  "usable": 12
+}
