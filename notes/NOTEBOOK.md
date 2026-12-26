@@ -15504,3 +15504,10 @@ unasked (all of t21's) and one was left (t18's table, 16 statements)**.  My read
 count by script.  The first paragraph of "A gap in stage 10" claimed too much in saying such findings are "not
 handed back": they are in the report the mender reads, and this mender acted on them; they are not asked for,
 not answered line by line and not scored, and the largest one slipped through twice.
+
+*(Added 16:50 UTC.)*  The same question by script, by proof, over the 17 true proofs of round one: of the 13
+whose first referee names a weak program, **12 still carry such a remark from the Sonnet referee of the mended
+proof and 1 (t21) carries none**; of the 4 without a remark before, 2 get one after.  Two cautions: the referee
+before is Opus and the one after Sonnet, and a remark after may be about another program (the mender adds
+checks).  With my reading of t21 and t18 it says: unasked repair happens and is the exception.  This is the
+baseline of H60's arm (a).
