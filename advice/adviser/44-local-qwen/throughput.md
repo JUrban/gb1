@@ -172,3 +172,28 @@ counter resets and invalid samples in the interval.
 python -B "$D/sustained.py" "$PRIVATE/server.log" "$PRIVATE/machine.csv" \
     --offset 23050 --utc 1798233249 --duration 5400
 ```
+
+## Three hours with both readers active
+
+[Three-hour series](sustained-3h.json) from 21:14:09 UTC on
+25 December to 00:14:09 UTC on 26 December. The GPU server
+averaged **82.55 observed generated tokens per wall second**
+across its two slots. The two halves measured independently
+gave 81.36 and 83.75. Their five-minute windows exactly reproduced
+all 36 in the combined calculation, ranging from 64.92 to 91.25.
+The new series includes the earlier 90 minutes.
+
+The holder retained 15,341,780 KiB. GPU busy was 83% at the
+median of 2,159 hardware observations. Server reads rose by
+6,799,360 bytes in the three hours. The CPU queue completed a
+two-order test and began the shorter-stretch run in the second
+half. This extends the evidence of sustained service during CPU
+work. The rates combine multiple page lengths and difficulty
+levels. No change was made to the running server for this check.
+
+```bash
+python -B "$D/sustained.py" "$PRIVATE/server.log" "$PRIVATE/machine.csv" \
+    --offset 23050 --utc 1798233249 --duration 10800
+python -B "$D/sustained.py" "$PRIVATE/server.log" "$PRIVATE/machine.csv" \
+    --offset 28450 --utc 1798238649 --duration 5400
+```
