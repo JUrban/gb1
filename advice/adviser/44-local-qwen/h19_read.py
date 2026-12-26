@@ -99,7 +99,8 @@ def execute(jobs, out, mode, packet_digest):
     path = out/"frozen.json"
     server = Client(mode == "replay")
     require(server.replay or not path.exists(), "Use replay for sealed answers")
-    server.check()
+    if not server.replay:
+        server.check()
     start = time.monotonic()
     with ThreadPoolExecutor(max_workers=2) as pool:
         rows = list(pool.map(lambda j: read(out, server, j), jobs))

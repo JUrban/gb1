@@ -60,6 +60,21 @@ class Trial(TestCase):
                 with self.assertRaises(ValueError):
                     reader.read(out, reader.Client(True), (job[0], dict(req, prompt="different")))
 
+    def test_replay_never_probes_server(self):
+        req = dict(system="compare", prompt="word", images=[picture(Image.new("L", (50, 50)))],
+                   schema=reader.SCHEMA, max_tokens=48, tag="trial")
+        jobs = [("gallery/reverse/001", req)]
+        with TemporaryDirectory() as d, redirect_stdout(StringIO()):
+            out = Path(d)
+            stub = Stub('{"pick":"A"}')
+            with patch.object(reader, "Client", return_value=stub), patch.object(stub, "check") as check:
+                live = reader.execute(jobs, out, "read", "packet")
+                check.assert_called_once_with()
+            with patch.object(reader.Client, "request", side_effect=AssertionError):
+                self.assertEqual(live, reader.execute(jobs, out, "replay", "packet"))
+                with self.assertRaises(ValueError):
+                    reader.execute(jobs, out, "replay", "different")
+
     def test_blind_roster(self):
         with TemporaryDirectory() as d:
             root = Path(d)
