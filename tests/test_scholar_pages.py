@@ -56,3 +56,10 @@ def test_two_forms_of_one_word_are_told_from_two_words():
     assert not FS.same_stem("beweis", "bewegung") and not FS.same_stem("der", "den") and not FS.same_stem("satz", "satz") and not FS.same_stem("zeigt", "folgt")
     q = dict(x="mengen", y="menge", in_lex=True, support=0.01, alts=[("mengen", 0.5), ("menge", 0.01)])
     assert FS.best_form(q) == ("mengen", 50.0) and dict(FS.rule([q], 10)) == {"changed": 1, "mended": 1} and not FS.rule([q], 100)
+
+
+def test_a_run_of_words_only_the_reading_has_is_not_scored():
+    import word_kind as WK
+    ok = WK.scored("a b c d".split(), "x a b q c m n o d y".split())
+    assert ok == {1: True, 2: True, 3: False, 4: True, 8: True}          # q is charged; m n o is text the draft does not have; x and y lie outside
+    assert WK.scored("a b".split(), "c d".split()) == {}

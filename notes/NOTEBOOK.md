@@ -12445,3 +12445,33 @@ sets; of the errors, the 15 % least sure words hold more with the kind than with
 in 1929/30; no word changes) if on the held-back blocks and on the development blocks alike (a) the log loss
 with the kind is lower and (b) within class M new words are right at least 8 points less often than known ones.
 If it holds, the same rule is proposed for the 1934 reading as a sealed addendum, not applied by me now.
+
+## H32 result: the kind sorts the errors on the development blocks and not on the held-back ones; not adopted for the notebook (26 Dec 2026, 06:05)
+
+*Order of events, to be exact.*  The registration above was committed before the run (c106c75 in my clone) but
+its push was refused: the other worker had pushed in between and my pull stopped on two uncommitted files.  The
+run followed in the same command.  So the registration reached the repository together with this result, not
+before it.
+
+`scripts/ms1927/word_kind.py` (CPU; sums only for the held-back blocks):
+
+| | development blocks | held-back blocks |
+|---|---|---|
+| words of the chain with a probability / wrong | 2,165 / 223 = 10.3 % | 1,799 / 220 = 12.2 % |
+| known / once / new: right | 93.6 / 85.2 / 78.3 % | 90.2 / 81.6 / 81.4 % |
+| class M, known / new: right | 88.7 / 74.8 % | 84.9 / 83.5 % |
+| log loss as it came / with the kind | 0.3052 / 0.2955 | 0.3586 / 0.3594 |
+| wrong words among the 15 % least sure, as it came / with the kind | 78 / 100 | 73 / 68 |
+| class M: with the question mark / without, right | 70.8 / 90.2 % | 77.1 / 87.5 % |
+
+*Against the registration.*  Known words 88 % or more: met on both.  New words 68 to 80 %: 78.3 % and 81.4 %,
+the second just over.  (a) Log loss lower with the kind: on the development blocks yes, on the held-back blocks
+**no**.  (b) Class M, new at least 8 points under known: 13.9 points on the development blocks, **1.4 on the
+held-back ones**.  The rule asked for both on both sets: **not adopted**; the notebook's edition keeps the
+probabilities it has, and nothing is proposed for 1934.
+
+*What it says.*  Over all classes a new word is still wrong about twice as often as a known one on both sets
+(21.7 against 6.4 % and 18.6 against 9.8 %), but on the held-back pages the chain's own classes already carry
+that: inside class M nothing is left for the kind to add.  The table of 1929/30 would have moved question marks
+onto right words there.  A calibration fitted on one manuscript and checked on the pages one built on is not yet
+a calibration for the next; that is the same lesson as H5's off-development test.
