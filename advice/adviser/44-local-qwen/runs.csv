@@ -140,3 +140,4 @@ h25-agreement,outline-agreement,h25_score.py,106693f,1929-30,paired third-word s
 q4-h25-target-forward,qwen4-q5,h25_read.py,6670126,1929-30,32 third-word substitutions with original candidate order,0,,h25.md
 q4-h25-target-reverse,qwen4-q5,h25_read.py,6670126,1929-30,32 third-word substitutions with swapped candidate order,0,,h25.md
 q4-h25-paired,outline-target,h25_qwen_eval.py,dbb4662,1929-30,paired image controls on 32 substitutions and original 24 positives,,q4-h19-paired q4-h20-paired q4-h25-target-forward q4-h25-target-reverse,h25.md
+q4-human-subset,outline-target,human_qwen.py,75627e2,1929-30,39 selected items and all 100 shared decisions with fixed-margin comparison,,q4-h19-paired q4-h20-paired h19-agreement h20-agreement,human-check.md
