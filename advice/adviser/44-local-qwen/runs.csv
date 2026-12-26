@@ -217,3 +217,5 @@ astra-math-return,astra,../56-reread/math_pass.py,0062072,1929-30,word decisions
 astra-math-score,opus-method-counts,../56-reread/math_eval.py,90573fd,1929-30,word error contrast for early versus later access to notation across four matched pages,,paired25-words astra-math-copy astra-math-forecast astra-math-return,../56-reread/math.md
 three12-words,opus-method-counts,../56-reread/three.py,234bb7d,1929-30,agreement over Opus on twelve pages and proposal bounds,,paired12-words,../56-reread/three.md
 three25-words,opus-method-counts,../56-reread/three.py,234bb7d,1929-30,agreement over Opus on all fold 2 pages and proposal bounds,,paired25-words,../56-reread/three.md
+guesses12-words,opus-method-counts,../56-reread/conjectures.py,99d610d,1929-30,strict and conjectural readings on the twelve matched pages for all three models,,paired12-words,../56-reread/conjectures.md
+guesses75-words,opus-method-counts,../56-reread/conjectures.py,99d610d,1929-30,strict and conjectural readings for Opus and Qwen4 on the full development panel,,paired75-words,../56-reread/conjectures.md
