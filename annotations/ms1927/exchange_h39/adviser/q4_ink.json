@@ -1,0 +1,37 @@
+{
+  "arm": "ink",
+  "counts": {
+    "all": {
+      "choice": 8,
+      "unclear": 90,
+      "unstable": 37
+    },
+    "endings": {
+      "choice": 3,
+      "unclear": 52,
+      "unstable": 16
+    },
+    "others": {
+      "choice": 5,
+      "unclear": 38,
+      "unstable": 21
+    }
+  },
+  "plan": "a2ffae532528e3f672f4fdf5b79421341625f1c8d43fe83a1dcf5a94cef1dafd",
+  "requests": {
+    "read": 270
+  },
+  "seal": "99eee544822f7e7cdb343b524da4e1313659f775470e29f4eb240fbd3595c365",
+  "tsvs": {
+    "q4_ink": {
+      "counts": {
+        "choice": 8,
+        "unclear": 90,
+        "unstable": 37
+      },
+      "envelope_sha256": "8c3e52b172697c65c4e0cf22f58e01ce2740a4ec287e523b272d1df661fb1679",
+      "parent": "99eee544822f7e7cdb343b524da4e1313659f775470e29f4eb240fbd3595c365",
+      "sha256": "0ca0bc2d78046e3dd4d154760ef6cdce298092f5649a14156d87533cd0960e5e"
+    }
+  }
+}
