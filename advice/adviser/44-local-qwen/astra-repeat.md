@@ -171,3 +171,5 @@ Exclude group and revision as ambiguous using the nontext flag.
 Those last two labels occur outside the scored prefix. Keep
 unknown labels fatal. No changes to the earlier readings or to
 the primary comparison.
+
+[Repeat results and coverage on both notebooks](repeat-results.md)
