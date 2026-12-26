@@ -66,3 +66,8 @@ def test_tokens_are_aligned_with_the_recognisers_words():
     assert A[0] == (57, 169) and A[1] == (183, 203) and A[4] == (607, 661) and A[5] == (701, 795)
     assert K.align_spans(["eins", "(Zusatz!)", "zwei"], [("eins", 1, 5), ("zwei", 9, 14)]) == [(1, 5), None, (9, 14)]
     assert K.judge_find(dict(kind="negative", rows={}), ["t01", "A 1-9", "same beginning", "40", "no"], [])[0].endswith("(as same beginning)")
+
+
+def test_how_a_word_begins_for_the_negative_controls():
+    assert K.begins("Unabhängiges") == {"u", "n"} and K.begins("Zerlegung") == {"z"} and K.begins("") == set()
+    assert K.begins("Ableitung") & K.begins("beweisbar") == {"b"} and not K.begins("Formel") & K.begins("Satz")

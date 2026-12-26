@@ -281,6 +281,13 @@ def place_of(s):
     return None if not m else tuple(int(x) for x in m.groups() if x is not None)
 
 
+def begins(w):
+    """The letters a word may begin with in the shorthand, as far as its spelling tells: its first letter and, when
+    that is a vowel (which the shorthand mostly shows on the consonant that follows), its first consonant too."""
+    w = norm(w); v = "aeiouäöüy"
+    return {w[0]} | {next((c for c in w if c not in v), w[0])} if w else set()
+
+
 def cmd_spec(a):
     P = Pages(a.pages, a.readings); rnd = random.Random(a.seed); find, signs, need = [], [], []
     given = {k.replace(" ", "").lower(): [int(x) for x in v.split("-")] for k, v in (x.split("=") for x in a.span or [])}
@@ -351,10 +358,14 @@ def cmd_spec(a):
         if sum(t["kind"] == "negative" for t in find) >= a.controls:
             break
         n, r, k = occ[w][0]; other = [m for m in sorted(pages) if m != n] or [n]
-        fill = fillers(other[0], r, [w[:3]], 3, {(n, r)})
+        # H64: a negative control chosen by word (no word of the rows begins with the same three letters) drew the same
+        # false "same beginning" from both judges.  Now no word of the three rows may begin with the same letter, or
+        # with the same first consonant; words for which a page has no three such rows are passed over.
+        clear = lambda n2, r2: not any(begins(t) & begins(w) for t in P.tokens(n2)[r2][1] if norm(t))
+        fill = [x for x in fillers(other[0], r, [w[:3]], 99, {(n, r)}) if clear(other[0], x)][:3]
         if (n, r) in used or len(fill) < 3:
             continue
-        find.append(dict(id=f"control: '{w}' of p{n} r{r}; no word of the three rows begins with '{w[:3]}'", kind="negative", target=dict(page=n, row=r, image=P.image(n, r), span=P.spans(n, r)[k - 1]), rows=[row(other[0], x) for x in fill]))
+        find.append(dict(id=f"control: '{w}' of p{n} r{r}; no word of the three rows begins with {' or '.join(sorted(begins(w)))}", kind="negative", target=dict(page=n, row=r, image=P.image(n, r), span=P.spans(n, r)[k - 1]), rows=[row(other[0], x) for x in fill]))
     for n in sorted(pages):                         # rows for the signs: the single letters of the formulas of a row, without places
         for r, (layer, toks) in sorted(P.tokens(n).items()):
             if sum(x.get("control") for x in signs if x.get("control")) >= a.controls + 1 or any((x["page"], x["row"]) == (n, r) for x in signs):

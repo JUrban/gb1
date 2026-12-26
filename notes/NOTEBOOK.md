@@ -17295,3 +17295,15 @@ judges).  Two of their points are for the next packet and not done: negative con
 someone has checked, and separate final choices for a full match and a shared beginning.  One slip of mine
 they noticed: for the failed control I quoted the Sonnet judge's certainty from the line of the outline (35);
 its final choice says 30.  Tests 316 of 316.
+
+## Stage 8c: negative controls by how a word begins (26 Dec 2026, 23:30 UTC)
+
+While the second referees of H65 ran.  The one control both judges of H64 failed was chosen by word: no word
+of its three rows began with the same three letters, which leaves rows full of words with the same first
+sign.  `inkcheck.py spec` now takes for a negative control only rows in which no word begins with the same
+letter or, when the word begins with a vowel, with the same first consonant (`begins`); words for which a
+page has no three such rows are passed over.  Trial on the three H63 predictions (`S/h64/auto/spec_try4.json`,
+no judge run): two negative controls are still found (their rows hold no word in d; none in i or n), the
+test tasks have the spans and rows of the earlier trial.  This is a rule on letters, not on signs: a prefix
+sign shared by words that are spelt differently is not excluded, and whether the judges' false alarms for
+*same beginning* fall is for the next packet to show.  Tests 317 of 317.
