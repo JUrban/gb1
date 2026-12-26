@@ -126,3 +126,67 @@ def validate(answer,p,now,predicted=None):
                   row["decision"] in {"keep","change","open"} and
                   (row["decision"]=="change")==(row["final"]!=now[key]))
     return rows
+
+
+def packet(folder,p):
+    return decode((folder/f"pages/p{p:03d}.json").read_bytes())
+
+
+def seal_answers(folder,pages,inputs,allow_missing=False):
+    check(inputs==tree(folder))
+    check(sorted(f.name for f in (folder/"answers").glob("*.json"))==
+          [f"p{p:03d}.json" for p in pages])
+    answers = {}
+    counts = {}
+    for p in pages:
+        current_page = packet(folder,p)
+        now = target(current_page,p)
+        path = folder/f"answers/p{p:03d}.json"
+        raw = path.read_bytes()
+        answer = decode(raw)
+        if allow_missing and answer==dict(page=p,rows={}):
+            rows = {}
+        else:
+            rows = validate(answer,p,now,current_page.get("forecast"))
+        path.chmod(0o400)
+        answers[str(p)] = digest(raw)
+        counts[str(p)] = len(rows)
+    return dict(pages=pages,answers=answers,counts=counts,inputs=inputs)
+
+
+def return_packet(data,galleries,folder,seal,out,pages):
+    check(pages and pages==sorted(set(pages)) and set(pages)<=set(seal["pages"])<=set(FIRST))
+    k, = {roster()[1][p] for p in pages}
+    check(tree(folder)==seal["inputs"])
+    (out/"pages").mkdir(parents=True)
+    (out/"answers").mkdir()
+    (out/"original").mkdir()
+    put(out/"INSTRUCTIONS.md",RETURN.encode())
+    brief = (ROOT/"config/look_again.md").read_text()
+    script = brief[brief.index("## How the script works"):brief.index("## What to deliver")]
+    put(out/"SCRIPT.md",script.encode())
+    for p in pages:
+        label = f"p{p:03d}"
+        base = packet(folder,p)
+        raw = (folder/f"answers/{label}.json").read_bytes()
+        check(digest(raw)==seal["answers"][str(p)])
+        forecast_rows = decode(raw)["rows"]
+        save_new(out/f"pages/{label}.json",dict(base,forecast=forecast_rows))
+        src = data/f"pages/{label}.png"
+        check(src.is_file() and not src.is_symlink())
+        put(out/f"original/{label}.png",src.read_bytes())
+        (out/"rows"/label).mkdir(parents=True)
+        for key in target(base,p):
+            src = data/"linecrops"/label/f"l{key}.jpg"
+            if src.is_file():
+                check(not src.is_symlink())
+                put(out/"rows"/label/f"r{key}.jpg",src.read_bytes())
+            else:
+                check(key not in forecast_rows)
+    gallery = galleries/f"f{k}"
+    (out/"gallery").mkdir()
+    for f in sorted(gallery.iterdir()):
+        check(f.is_file() and not f.is_symlink())
+        put(out/"gallery"/f.name,f.read_bytes())
+    check(tree(gallery)==tree(out/"gallery"))
+    return tree(out)
