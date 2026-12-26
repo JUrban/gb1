@@ -1,10 +1,13 @@
 """Frozen H41 formula-only prediction and H44 exact-copy controls."""
 
 import json
+import sys
 from collections import Counter, defaultdict
 from fractions import Fraction
 from functools import cache
+from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "66-repairs"))
 from inverse66 import analyze, evaluate, inverse
 
 from controls67 import (
