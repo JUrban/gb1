@@ -1,0 +1,39 @@
+{
+  "arm": "dependency",
+  "counts": {
+    "after": 26,
+    "before": 10,
+    "control_decided": 0,
+    "control_invalid_citation": 27,
+    "different": 30,
+    "no_material": 2,
+    "parallel": 3,
+    "requested_decided": 1,
+    "requested_invalid_citation": 25,
+    "total": 71
+  },
+  "requests": "95c64347124d4e08db8ba6c4d8ffb3ba3dc0a7f3fc3242c330ed660232536346",
+  "seal": "829a9f72fc68aac949666e9d3e99e8bf6bc399c5ea6ff349bcf0eda4d32e8db5",
+  "tsvs": {
+    "q4_dependency_control": {
+      "counts": {
+        "missing": 115,
+        "unclear": 20
+      },
+      "envelope_sha256": "80ccd652bd93eb29852f47e302c6c7465acecf00c039b1880fd1d418258155a3",
+      "parent": "829a9f72fc68aac949666e9d3e99e8bf6bc399c5ea6ff349bcf0eda4d32e8db5",
+      "sha256": "529bc4acd47c22806728d6b8d6daaf08cd141b3e020cda786a0720361a953120"
+    },
+    "q4_dependency_requested": {
+      "counts": {
+        "choice": 1,
+        "missing": 114,
+        "unclear": 19,
+        "unstable": 1
+      },
+      "envelope_sha256": "99b8936a4456b5271bd57b7ef1fe64562439d616030e5efef78077f301fe7575",
+      "parent": "829a9f72fc68aac949666e9d3e99e8bf6bc399c5ea6ff349bcf0eda4d32e8db5",
+      "sha256": "95b86a71d36366dc26911c36cdac670e03ef59ba90997b00c4d92b60754ef3ea"
+    }
+  }
+}
