@@ -163,3 +163,4 @@ q4-selective1-score-v2,selective1-score,selective1_eval.py,980050c,1929-30,fold 
 q4-support-test-v2,support-test,support.py,980050c,1929-30,fixed predictions on fold 1 strict edits using verified packets,,q4-support-fit q4-selective1-score-v2,support.md
 map-1927-astra,astra,parallel.md,790461d,1927,astra-visual-map-v1 preselected six-page audit A052 A036 A005,,,parallel.md
 map-1934-astra,astra,parallel.md,790461d,1934,astra-visual-map-v1 preselected six-page audit B062 B021 B038,,,parallel.md
+q4-position-route,selective-analysis,position_route.py,9b58d0e,1929-30,offline half-call selection using fixed option labels,,q4-position-paired q4-selective,position.md
