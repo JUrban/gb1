@@ -297,6 +297,11 @@
     "device": "cpu",
     "nbest": 20
   },
+  "neighbour-paired": {
+    "model": "frozen fold-specific blind optical outputs and strict Qwen4 Q5 corrections",
+    "protocol": "paired full and first-only neighbouring alternatives across development folds 3 and 4",
+    "inference": false
+  },
   "fold-train-timing": {
     "model": "A1-style optical recogniser initialized from p1_fh_r6z_s1 last",
     "protocol": "three epochs of ten nominal steps at batch 24 on R9700 without 1927",

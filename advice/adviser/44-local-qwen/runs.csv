@@ -179,3 +179,8 @@ repeat-r1-astra,astra,astra_repeat.py,0fc5297,1927+1934,astra-image-repeat-v1 r1
 repeat-r2-astra,astra,astra_repeat.py,0fc5297,1927+1934,astra-image-repeat-v1 r2 separate image-only diplomatic readings,,,astra-repeat.md
 repeat-r3-astra,astra,astra_repeat.py,0fc5297,1927+1934,astra-image-repeat-v1 r3 separate image-only diplomatic readings,,,astra-repeat.md
 repeat-r4-astra,astra,astra_repeat.py,0fc5297,1927+1934,astra-image-repeat-v1 r4 separate image-only diplomatic readings,,,astra-repeat.md
+q4-neighbours3-full,qwen4-q5,../53-folds/neighbour_read.py,681a693,1929-30,fold 3 strict edits with full context,2048,a1c-read3,../53-folds/neighbours.md
+q4-neighbours3-first,qwen4-q5,../53-folds/neighbour_read.py,681a693,1929-30,fold 3 strict edits with only first alternatives on neighbouring rows,2048,a1c-read3,../53-folds/neighbours.md
+q4-neighbours4-full,qwen4-q5,../53-folds/neighbour_read.py,681a693,1929-30,fold 4 strict edits with full context,2048,a1c-read4,../53-folds/neighbours.md
+q4-neighbours4-first,qwen4-q5,../53-folds/neighbour_read.py,681a693,1929-30,fold 4 strict edits with only first alternatives on neighbouring rows,2048,a1c-read4,../53-folds/neighbours.md
+q4-neighbours-paired,neighbour-paired,../53-folds/neighbour_eval.py,681a693,1929-30,both folds and the 35 pages outside the pilot with all scored detector rows,,q4-neighbours3-full q4-neighbours3-first q4-neighbours4-full q4-neighbours4-first,../53-folds/neighbours.md
