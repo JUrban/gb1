@@ -16416,3 +16416,39 @@ said to be missing, a struck-flagged outline stands by, and no collator's note m
 small reader job of the kind of H61 (two readers, known places for qualification from the 25 `valid` and the
 `struck` lines); the question would be the adviser's first one only: does the outline survive the cancelling
 stroke.  Not registered yet: the hard matters of the other two manuscripts come first under the two-reader limit.
+
+## H62 on 1927 and 1934, registered (26 Dec 2026, 20:57 UTC)
+
+Decision rule (4) of H62: the other two manuscripts follow if rule (1) holds.  It holds (seven of seven).
+Registered before a folder is built.  At this moment three of the twelve referee reports of 1929/30 are in (both
+referees of g01: "stands, with a gap", the same step; the Sonnet referee of g02: "stands").
+
+**Design.**  The same builder and brief.  1927: the six items of section (b) of the table's list of open
+matters, `scholar_loop.py nextturn data/loop/L5/results/r1927 data/loop/L11/argue/r1927 --ledgers
+(d27, h27, n20, n79) --sections b --broad 8 --maxunits 4 --prefix g`, built with `GB_NO_1927=1`; the folders
+hold the chain's own reading and the photographs, no transcription.  Five of the six items name no page; they
+take the pages of the result lines they cite (the fallback added today).  1934: the eight items, the same command
+on `data/ms1934/loop/L5/results` with the ledger folders of `data/ms1934/loop/L4/ledger`, into
+`data/ms1934/loop/L11/argue`; nothing of it leaves `data/ms1934`.  One Opus reader an item, two at a time, 110
+tool calls; the prompt of H62 with the closing sentence of the 1927 and 1934 prompts (no words or formulas of the
+manuscript in the reply, nothing on what the pages are about).  I see both manuscripts by counts only: verdict
+word, certainty, the counts of the steps tables, the checks on my rerun.  Three of the six items of 1927 take
+units that lie in held-back blocks; no key is in any folder (the loop on 1927 never had one).
+
+**Referees.**  As registered for 1929/30 (every answer that says "hand proof" to two referees, one of each model),
+with one economy fixed now: if in the 1929/30 round the two referees of an answer give the same verdict word for
+at least five of the six answers, the answers of 1927 and 1934 get one referee each, Sonnet (the cheaper), and a
+second (Opus) only where the first says "does not stand" or marks a step on which the result rests.  Otherwise
+two each.
+
+**Expectation.**  After 1929/30 I no longer expect "not reached".  I expect: all fourteen hand in a table of
+steps; at most two "sound as written"; at least ten name something the page does not name; a smaller share of
+steps on the page than in 1929/30 (there 51 of 121), since these pages are our own machine reading and the
+1927 items mostly name results, not rows; certainties lower than in 1929/30 (there 74 to 91), with at least four
+below 80.
+
+**Decision rule.**  (1) A result line is amended only where no referee says the proof does not stand.
+(2) Readings at stake stay in the answers' `changes.tsv` (1927: published with the answers, as the earlier
+stages of 1927 were; 1934: private) and change no reading of the edition.  (3) If fewer than ten of the fourteen
+hand in a table with every step anchored or marked as supplied and passing checks, the kind `argue` is marked in
+the report as tested on an expert transcription only.
