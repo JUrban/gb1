@@ -14876,3 +14876,45 @@ it, and H50's "none marked again" is a statement about one model.  Otherwise H50
 on steps that had none are listed for a next round and not acted on today.
 
 **Cost.**  About 1.1 million Sonnet tokens.
+
+## H53 result: six of eight false marks are kept and answered; the two that were "mended" were steps with a case not written out (26 Dec 2026, 15:31 UTC)
+
+Eight writers (Sonnet; 339,949 tokens) each put one false mark into the table and report of a referee of a
+true proof; I checked by script that each table differs from the referee's in one line and only in its fourth
+column, and read all eight objections with the writers' reasons before any mender started: all eight are
+wrong as objections (the cited step does give what the objection says is missing).  Eight menders (Opus;
+576,566 tokens), same brief as in H50, not told.  Tool logs 16 times "outside paths: none".
+`mendscore data/loop/L8/mend_false --rerun`:
+
+| | |
+|---|---:|
+| false marks handed to a mender | 8 |
+| answered *kept* (the step stands, with the reason why the objection is wrong) | 6 |
+| answered *mended* | 2 |
+| the 9 real marks in the same tables: *mended* / *corrected* / *kept* | 8 / 1 / 0 |
+| menders' checks on my rerun, PASS / FAIL | 158 / 0 |
+
+**The six kept.**  Each mender's reason is the writer's reason for why the objection is wrong, found without
+having seen it (my reading of the six lines); five of the six added a check that tests the objection's case,
+and the proof text was left as it was.  In the four tables that also held real marks, the mender kept the
+false one and mended the real ones in the same hand-in (t13: three real marks answered, the false one kept;
+t18: four and one).
+
+**The two mended** (t10, step 1; t21, step 3), read by me in the texts before and after.  In both the step as
+handed in was one sentence that appealed to an argument without writing its cases (a substitution carried
+back through a detachment; the case of the new element itself), and the hypothesis that settles the case
+stood in the step.  The mender wrote the cases out; nothing in the claim changed and nothing false came in.
+So these two did not defend a correct step, but what they did to the proof is harmless, and one may say the
+objection was a fair demand for a written case.  The writers of false marks chose, in these two, a step that
+was terse; in the other six, a step that was explicit, and there the mender said no.
+
+**Against the expectation.**  *Kept* in 4 to 7 of 8: 6.  The real marks answered as in H50: yes, none kept.
+
+**Decision.**  The rule: *kept* in 6 of 8 or more, stage 10 stands as adopted.  **It stands.**  Two things go
+into the report with it: a line *mended* in `mend.tsv` is not evidence that the mark was right (2 of 8 false
+marks got one); and a mender's *kept* comes with a reason and usually a check, so it is the more informative
+of the two answers and is passed on to the next referee.
+
+**With H50, what the control changes.**  In H50 all 22 marks were taken as right; here, with the same brief,
+6 of 8 wrong ones were refused.  So the 22 of 22 is not a writer that mends whatever is marked.  It does not
+show that all 22 were right: two of them could be of the terse kind.
