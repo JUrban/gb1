@@ -74,3 +74,19 @@ as an excluded region under the original parser.
 ```bash
 python -B -m unittest -q test_visible_words
 ```
+
+[Private evaluation procedure](visible_eval.py) · [Binding checks](test_visible_eval.py)
+
+First verify the private source index from the contextual review.
+Check the published primary counts on the original layers before
+using a revised record. Match geometry and bind all data to the
+seals. Count only original regions with proposals. Compare local
+lengths to retained Astra words on all groups, even when no such
+word remains. The page-level sign refers to the difference in
+maximum match length summed over the selected components of that
+page. Include a page in a subset only if it has such a component.
+
+```bash
+python -B -m unittest -q test_visible_eval test_visible_words test_paired_adapter test_notebook_gate test_context_sources
+python -B visible_eval.py --root "$ROOT" --base "$BASE_REL" --ledger "$LEDGER" --original paired-counts.json --index "$PRIVATE_INDEX"
+```
