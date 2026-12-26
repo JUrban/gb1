@@ -15530,3 +15530,8 @@ baseline of H60's arm (a).
 *(Added 16:52 UTC.)*  The by-proof count above is now part of the scorer: `mendscore MEND --after MREF` prints
 "weak programs by proof: a remark / no remark before, a remark / none after" (function `weak_entry`, one
 test; 267 of 267 pass).  Run on the three folders of round one it gives the counts written above (12, 1, 2, 2).
+
+*(Added 16:52 UTC.)*  The same lines for round two (Sonnet referee before and after, so the two entries are of
+one model): of the 9 proofs with a remark before, 7 still carry one after and 2 (both 1934) carry none; the one
+proof without a remark before has one after.  Both rounds together: 22 proofs with a remark before, 19 with
+one after.

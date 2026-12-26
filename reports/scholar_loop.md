@@ -652,7 +652,8 @@ referees are a seventh of that and produce the only proofs that anyone but their
   check unasked (on the two 1929/30 proofs with such remarks, three of four were, by my reading), but nothing
   asks for it, answers it line by line or scores it, and the largest case slipped through twice.  By proof and by
   script: of the 13 round-one proofs whose first referee names a weak program, 12 still carry such a remark from
-  the referee of the mended proof (a different referee, and possibly about another program).  In one proof of 1929/30 a dozen checks print `derived: …`
+  the referee of the mended proof (a different referee, and possibly about another program); in round two, 7
+  of 9 (`mendscore --after` prints these lines).  In one proof of 1929/30 a dozen checks print `derived: …`
   without comparing the statement (the table they are compared with has 10 labels).  Three of the proof's four
   referees say so, the first of them before any mending (it read the uncompared statements itself and found them
   right); the Opus referee of the once-mended proof does not.  It went through both rounds of mending untouched.
