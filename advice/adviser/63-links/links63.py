@@ -146,6 +146,7 @@ def page(rows, dip):
     lines = {item["line"]: item for item in rows["lines"]}
     links = {r.number: frozenset(r.rows) for r in geometry}
     result = defaultdict(Counter)
+    sequences = defaultdict(list)
     for g in M.R.link(ids, geometry):
         if not g.rows:
             continue
@@ -165,6 +166,9 @@ def page(rows, dip):
             local = [
                 (w, j) for j in g.rows for w in M.C.project(lines[j][k], False).words
             ]
+            sequences[k].append(
+                (tuple(w for w, _ in visible), tuple(w for w, _ in local))
+            )
             c = compare(visible, local)
             require(
                 g.kind == "many" or c["loss"] == c["indirect_mandatory"] == 0,
@@ -178,6 +182,27 @@ def page(rows, dip):
         require(result["layout"][key] == value, "layout mismatch")
     for k in layers:
         tag = "visible:" + k
+        pairs = sequences[k]
+        if len(pairs) > 1:
+            c = result[tag]
+            for (a, b), (next_a, next_b) in zip(
+                pairs, pairs[1:] + pairs[:1], strict=True
+            ):
+                c.update(
+                    control_components=1,
+                    control_retained=len(next_a),
+                    next_region=M.V.common(next_a, b)[0],
+                    next_local=M.V.common(a, next_b)[0],
+                )
+            require(
+                c["control_components"] == official[tag]["control_components"]
+                and c["control_retained"] == official[tag]["control_retained"],
+                "control population",
+            )
+            require(
+                c["next_region"] == official[tag]["control_matched"],
+                "worker rotation changed",
+            )
         for key in ("components", "retained", "words", "matched", "mandatory"):
             require(result[tag][key] == official[tag][key], "word mismatch")
     if layers:

@@ -1,0 +1,42 @@
+{
+  "first": {
+    "absolute_difference": 23,
+    "components": 531,
+    "equal": 43,
+    "higher_next_local": 11,
+    "higher_next_region": 7,
+    "matched": 2186,
+    "next_local": 168,
+    "next_region": 169,
+    "pages": 61,
+    "retained": 2853
+  },
+  "image_pass": {
+    "absolute_difference": 17,
+    "components": 531,
+    "equal": 50,
+    "higher_next_local": 2,
+    "higher_next_region": 9,
+    "matched": 2546,
+    "next_local": 171,
+    "next_region": 184,
+    "pages": 61,
+    "retained": 2853
+  },
+  "omitted": {
+    "pages": 9,
+    "retained": 51
+  },
+  "text_pass": {
+    "absolute_difference": 21,
+    "components": 531,
+    "equal": 47,
+    "higher_next_local": 6,
+    "higher_next_region": 8,
+    "matched": 2450,
+    "next_local": 174,
+    "next_region": 183,
+    "pages": 61,
+    "retained": 2853
+  }
+}
