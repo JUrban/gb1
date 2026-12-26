@@ -143,6 +143,8 @@
       },
       "can_improve": 161,
       "errors": 228,
+      "excluded_roles_charged": 31,
+      "excluded_roles_free": 18,
       "hyp": 1966,
       "probe_negative": 214,
       "ref": 1935,

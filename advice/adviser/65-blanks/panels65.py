@@ -17,8 +17,10 @@ sys.path[:0] = [
     str(ROOT / "src"),
     str(ROOT / "scripts"),
     str(HERE.parent / "62-neighbours"),
+    str(HERE.parent / "57-probes"),
     str(HERE.parent / "56-reread"),
 ]
+from probe_paths import audit
 from scholar_loop import CORE
 from score1927 import pieces, words
 
@@ -153,6 +155,14 @@ def notebook():
                 phase.update({len(hyp) + j: v for j, v in offsets.items()})
                 hyp.extend(text)
             counts = measure(ref, hyp, phase, excerpt)
+            if excerpt:
+                cost, roles = audit(ref, hyp)
+                assert cost == counts["errors"]
+                _, req, rep = probe(ref, hyp, True, 2)
+                for j in phase:
+                    assert bool(req & (1 << j)) == (roles[j] == {"match"})
+                    if not (req | rep) & (1 << j):
+                        counts["excluded_roles_" + "_".join(sorted(roles[j]))] += 1
             total.update(counts)
             detail[str(p)] = summary(counts)["all"] | {"errors": counts["errors"]}
         out[label] = {"summary": summary(total), "by_block": detail}
