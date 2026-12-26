@@ -41,7 +41,9 @@ def fragments():
     (pages 39 and 59 in H26b).  Candidates for a targeted pass, not findings."""
     import glob
     from formulas import fnorm
-    n = pages = 0; rows_all = 0
+    n = pages = 0; rows_all = 0; cov = 0; seen = collections.defaultdict(set)
+    for e in json.load(open("/project/annotations/gaps2930/answers/scholar/edition_score.json", encoding="utf-8")):
+        seen[e["page"]].add(e["row"])                   # rows the reader of stage 11 looked at
     for f in sorted(glob.glob("/project/annotations/gaps2930/p[0-9]*.json")):
         R = {int(k): v["text"] for k, v in json.load(open(f, encoding="utf-8"))["rows"].items()}; hit = 0
         fs = {k: re.findall(r"\$[^$]*\$", re.sub(r"\[(\$[^$]*\$)\?\]", r"\1", t)) for k, t in R.items()}
@@ -50,9 +52,10 @@ def fragments():
             rows_all += 1
             rest = re.sub(r"\[?\$[^$]*\$\??\]?", "", t).strip(" .,;:")
             if fs[k] and not rest and size[k] <= 3 and any(size.get(k + d, 0) >= 4 for d in (-2, -1, 1, 2)):
-                hit += 1
+                hit += 1; pg = int(f[-8:-5])
+                cov += k in seen[pg] or any(k + d in seen[pg] for d in (-2, -1, 1, 2) if size.get(k + d, 0) >= 4)
         n += hit; pages += bool(hit)
-    print(f"rows that hold only a formula of at most 3 symbols next to a row with a longer formula: {n} on {pages} pages (of {rows_all} rows)")
+    print(f"rows that hold only a formula of at most 3 symbols next to a row with a longer formula: {n} on {pages} pages (of {rows_all} rows); {cov} of them are, or stand next to, a row the reader of stage 11 saw")
 
 
 if len(sys.argv) > 1 and sys.argv[1] == "fragments":

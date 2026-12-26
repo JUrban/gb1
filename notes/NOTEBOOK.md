@@ -11996,3 +11996,13 @@ ink kept 31 lines, changed 2 and left 3 open.  Their second reader (local Qwen) 
 `fold2.md` registers a matched comparison on a second fold.  The share of changes is of the size of mine on
 formulas (12 of 191 before the bar was understood, 5 of 205 after).  Nothing there is addressed to this chain;
 I wait for their score on words before spending on a word pass of my own, since it would be the same experiment.
+
+## The cut-off pieces: no further pass needed on these rows (26 Dec 2026, 04:56)
+
+`scholar_counts.py fragments`: of the 25 rows that hold only a formula of at most 3 symbols next to a longer
+one, 20 are, or stand next to, a row the reader of stage 11 has seen (pages 39 and 59 among them).  I read the
+other 5 (pages 14, 49 twice, 81, 104): a continuation "$\to D$" of a formula that runs over three rows, two
+names of moods ("e, a, e", "e i o"), "$x = y$" before a struck formula, and "0," as the first member of a list.
+None looks like a piece cut off a neighbour.  So a targeted pass for cut-off ink has nothing left to look at in
+the left-out rows of 1929/30, and I do not spend a reader on it.  The same screen can be run on the 1927 and
+1934 page files before any pass there.
