@@ -484,26 +484,45 @@ def align_rows(E, Q):
     return out[::-1]
 
 
-def merge_row(words, toks):
+def merge_row(words, toks, leads=None):
     """A row with shorthand whose packet started from another reading than the edition's: the edition's words stay,
     the formulas of the second pass go to the edition's formula marks by an alignment of the two rows.  A formula the
     edition has no mark for is put between the words where the alignment has it.  Where the collator, who never saw
-    the edition's word, wrote another word, the edition's word is printed as doubtful and the place is listed."""
+    the edition's word, wrote another word, the edition's word is printed as doubtful and the place is listed.
+    `leads`, if a list is given, gets for every mark the opening quotation mark or bracket put before its formula."""
     from edition import machine
     from ms1927.running_text import join_punctuation
     live = [t for t in toks if not t["struck"] and (t["text"].startswith("$") or t["text"] == "¤" or NORM(t["text"]))]
     # a word that the second pass typed inside a formula of this row (\text{falsch}): a mark with that word glued to it is that formula
     inside = {NORM(x) for t in live if t["text"].startswith("$") for x in re.findall(r"\\text\{([^}]*)\}", t["text"])} - {""}
     mark = lambda tok: "¤" in tok and (not NORM(tok.replace("¤", "")) or NORM(tok.replace("¤", "")) in inside)   # a formula mark, also one inside quotation marks or before a full stop
-    def at_mark(tok, f, shown):
+    OPEN = {"„": "“”\"", "»": "«", "‚": "‘", "(": ")", "[": "]"}
+    def lead_of(t):
+        """The opening quotation mark or bracket that the collator wrote directly before a formula of this row."""
+        i = next((n for n, x in enumerate(toks) if x is t), 0)
+        while i > 0:
+            i -= 1
+            if not toks[i]["struck"]:
+                x = toks[i]["text"]
+                return x if toks[i].get("row") == t.get("row") and x and all(c in OPEN for c in x) else ""
+        return ""
+    def at_mark(tok, f, shown, lead="", after=""):
         """The edition's token with the formula in place of its mark: a word that stands inside the formula is not
-        repeated behind it (p. 12 l13), nor a colon, full stop or comma with which the formula ends (p. 13 l24)."""
+        repeated behind it (p. 12 l13), nor a colon, full stop or comma with which the formula ends (p. 13 l24).  An
+        opening quotation mark or bracket that the collator wrote before the formula is put there if the edition's
+        token, or the marks that follow it (`after`), close it and do not open it (p. 47 l08)."""
         head, tail = tok.split("¤", 1)
         if NORM(tok.replace("¤", "")) in inside:
             head, tail = re.sub(r"\w+", "", head), re.sub(r"\w+", "", tail)
         if tail[:1] and tail[0] in ":.,;" and f.rstrip("$ ").endswith(tail[0]):
             tail = tail[1:]
-        return head + shown + tail
+        put = ""
+        for c in lead:
+            if c not in head and any(x in tail + after for x in OPEN[c]):
+                put += c; st["opening marks of the collator put before a formula"] += 1
+        if leads is not None:
+            leads.append(put)
+        return head + put + shown + tail
     ei = [k for k, w in enumerate(words) if mark(w["tok"]) or NORM(w["tok"])]
     E = [("m",) if mark(words[k]["tok"]) else ("w", NORM(words[k]["tok"])) for k in ei]
     Q = [("m",) if t["text"].startswith("$") or t["text"] == "¤" else ("w", NORM(t["text"])) for t in live]
@@ -520,10 +539,13 @@ def merge_row(words, toks):
         k = ei[i]; w = words[k]; last = k
         if mark(w["tok"]):
             if t is not None and t["text"].startswith("$"):
-                pieces[k] = at_mark(w["tok"], t["text"], f"[{t['text']} ?]" if formula_doubt(t) else t["text"]); at_marks.append(None if formula_doubt(t) else t["text"])
+                pieces[k] = at_mark(w["tok"], t["text"], f"[{t['text']} ?]" if formula_doubt(t) else t["text"], lead_of(t),
+                                     words[k + 1]["tok"] if k + 1 < len(words) and not NORM(words[k + 1]["tok"]) and "¤" not in words[k + 1]["tok"] else ""); at_marks.append(None if formula_doubt(t) else t["text"])
                 st["formulas at a mark of the edition"] += 1; st["formulas"] += 1; st["doubtful formulas"] += formula_doubt(t)
             else:
                 pieces[k] = "¤" if w["tok"] == "¤" else None; at_marks.append(None); st["marks left"] += 1
+                if leads is not None:
+                    leads.append("")
             continue
         if t is not None and t.get("cert") is not None and not t["text"].startswith("$"):
             if NORM(t["text"]) == NORM(w["tok"]):
@@ -597,9 +619,12 @@ def cmd_publish(a):
                 T["   of these, rows where the second pass typed a formula"] += bool(fs)
                 continue
             if state == "ok" and start != EDITION:
-                text, st, diffs, at = merge_row(words, toks)
+                leads = []
+                text, st, diffs, at = merge_row(words, toks, leads)
                 r.update(how="the edition's words, formulas from the second pass", text=text, formulas=st["formulas"], doubtful_formulas=st["doubtful formulas"],
                          marks_left=st["marks left"], at_marks=at if not st["formulas put between words"] else None, words_changed=False)
+                if any(leads) and not st["formulas put between words"]:
+                    r["lead_marks"] = leads              # the English gets the same opening marks (machine.second_pass_english)
                 differences += [f"| l{lid:02d} | {cell(x) or '(no word)'} | {cell(y)} | {c} |" for x, y, c in diffs]
                 for k, v in st.items():
                     T[k] += v

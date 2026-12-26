@@ -28,14 +28,17 @@
   "08": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "zunächst soll es nun<sup>?</sup> darauf ankommen<sup>?</sup> aus<sup>?</sup> zwei Sätzen<sup>?</sup>, (besser<sup>?</sup> statt dessen mit $\\to$“!)",
+   "text": "zunächst soll es nun<sup>?</sup> darauf ankommen<sup>?</sup> aus<sup>?</sup> zwei Sätzen<sup>?</sup>, (besser<sup>?</sup> statt dessen mit „$\\to$“!)",
    "formulas": 1,
    "doubtful_formulas": 0,
    "marks_left": 0,
    "at_marks": [
     "$\\to$"
    ],
-   "words_changed": false
+   "words_changed": false,
+   "lead_marks": [
+    "„"
+   ]
   },
   "10": {
    "kind": "F",

@@ -397,7 +397,8 @@ def second_pass_english(r, old, old_de=None):
         if old_de is not None and formula_places(old_de) != formula_places(r["text"]):
             return None
         parts = old.split("¤")
-        return "".join(x + (f or "¤") for x, f in zip(parts, at)) + parts[-1]
+        lead = r.get("lead_marks") or [""] * len(at)       # an opening quotation mark or bracket the second pass put before a formula
+        return "".join(x + ("" if x.rstrip().endswith(ld) else ld) + (f or "¤") for x, f, ld in zip(parts, at, lead)) + parts[-1]
     return old
 
 

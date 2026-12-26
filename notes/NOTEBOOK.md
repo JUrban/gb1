@@ -16938,3 +16938,21 @@ and put it in by the chain's own way, not by hand in the page file:
 
 Still open from that list: the opening quotation mark of p. 47 l08; the rows of `places_2930.tsv` that belong
 in `notes/transcription_doubts.md`.
+
+## The opening quotation mark of p. 47 l08 (26 Dec 2026, 22:26 UTC)
+
+The second item of that list.  The collator wrote the formula of that row between a low and a high quotation
+mark; the edition's own tokens have the formula mark and, as a token of its own, the closing mark with what
+follows.  `merge_row` keeps the edition's tokens and puts the formula at the mark, so the opening mark, which
+only the collator has, was dropped.  New rule, as narrow as the case: an opening quotation mark or bracket that
+the collator wrote directly before a formula is put before it if the edition's tokens close it (in the mark's
+token or in the marks that follow) and do not open it.  The row's English gets the same mark (`lead_marks` in
+the page file, read by `second_pass_english`).
+
+Check: `publish` into new folders with the new code gives 95 of the 96 published files byte for byte and
+p047.json with that one row changed (the counter "opening marks of the collator put before a formula": 1 in the
+whole lecture); p047.md differs in the three lines of that row (block D, block E, English); `edition/index.md`
+unchanged; a test for the rule and for its two non-cases (nothing closes the mark; the edition opens it
+itself); tests 306 of 306.
+
+Left of the list: the rows of `places_2930.tsv` that belong in `notes/transcription_doubts.md`.

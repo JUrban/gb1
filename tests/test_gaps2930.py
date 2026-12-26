@@ -129,3 +129,24 @@ def test_a_word_or_a_colon_inside_the_typed_formula_is_not_printed_again_behind_
     assert text.startswith("$\\mathfrak{T}:$ die")
     text, _, _, _ = G.merge_row([W("¤:"), W("die")], [T("$\\mathfrak{T}$", 90), T("die")])
     assert text.startswith("$\\mathfrak{T}$: die")                                     # a colon the formula does not hold stays
+
+
+def test_opening_mark_before_a_formula():
+    """p. 47 l08: the collator wrote a low quotation mark before the formula; the edition's own tokens have only the
+    closing one, as a token of its own.  The opening mark is put before the formula, in the row and in its English;
+    nothing is added where the edition's tokens close nothing or open the mark themselves."""
+    from edition import machine
+    leads = []
+    text, st, _, at = G.merge_row([W("mit"), W("¤"), W("“!)")], [T("mit"), T("„"), T("$\\to$", 88), T("“!)")], leads)
+    assert text.endswith("mit „$\\to$“!)") and at == ["$\\to$"] and leads == ["„"], (text, at, leads)
+    assert st["opening marks of the collator put before a formula"] == 1
+    row = dict(kind="U", at_marks=at, lead_marks=leads, words_changed=False, text=text)
+    assert machine.second_pass_english(row, "with ¤ “!)") == "with „$\\to$ “!)"
+    assert machine.second_pass_english(dict(row, lead_marks=None), "with ¤ “!)") == "with $\\to$ “!)"
+    leads = []
+    text, st, _, _ = G.merge_row([W("mit"), W("¤"), W("gilt")], [T("mit"), T("„"), T("$a$", 88), T("gilt")], leads)      # nothing closes it
+    assert "„" not in text and leads == [""], (text, leads)
+    leads = []
+    text, st, _, _ = G.merge_row([W("„¤“", "L"), W("stehen.")], [T("„"), T("$f$", 82), T("“"), T("stehen.")], leads)       # the edition opens it itself
+    assert text.count("„") == 1 and leads == [""], (text, leads)
+
