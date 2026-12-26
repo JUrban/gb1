@@ -13090,3 +13090,138 @@ the measure of how far the reason steers the eye).
 reader, who revises the lecture; where the arms differ the place is listed open with both readings.  Nothing
 enters the text of an edition.
 Cost: 52 readers, 5 to 7 million tokens.  The 1934 answers stay private; counts only in public.
+
+## H37 result: a reader who never saw the chain's word writes the same word, wrong ones included.  H38 for 1927.  H39 registered (26 Dec 2026, 11:43)
+
+### H37 as registered
+
+Three fresh Opus readers on the development units d01 to d03 (pages 1 to 10 of 1927), every fourth word of three and
+more letters replaced by a blank in the page text, on the check sheets and in the running text of the whole lecture;
+brief `config/scholar_loop_masked.md`; scorer `scripts/scholar_loop.py maskscore`.  Tool logs: three times
+"outside paths: none" (one flagged string is a file name of the reader's own, no such file exists at the root);
+764,513 tokens.  Before believing the result I looked for a leak in one folder: page text, check sheets, row
+sheets and the running text show the blank and no cutting for a hidden word.
+
+| hidden words | the chain's word | another word | left open |
+|---|---:|---:|---:|
+| the chain has right: 449 | 447 | 1 (one difference more) | 1 |
+| the chain has wrong: 58 | 54 | 2 (one difference fewer each) | 2 |
+
+(a) 447 of 449 (99.6 %; expected 80 to 92).  (b) 2 of 58 repaired (3.4 %; expected 20 to 40).  (c) word
+differences on the development blocks 264 before; with the readers' words in place 264 at certainty 75 and more,
+263 at 90 and more, 263 with all of them.  The readers' certainty does not separate the wrong words: of the 54 wrong
+words written again, 40 carry certainty 90 and more.
+
+**By the registered rule** (b) is below 15 %: hiding the word does not help; no "read blind, then compare" stage is
+built.
+
+**What it means, and it is more than the rule foresaw.**  The expectation was wrong in both directions because it
+assumed that seeing the chain's word holds a reader to it.  It does not: without the word the reader arrives at the
+same word in 501 of 507 places.  Reading by this reader with these aids is *reproducible*, and its errors are
+reproducible too.  So the 4 of 5 wrong words that the second-round readers kept (H36) were not kept out of
+deference; a fresh reader would have written them.  Two explanations are left, and they call for different work:
+
+1. the right word never comes to the reader's mind, but shown next to the wrong one it would be recognised in the
+   ink (then the missing piece is a source of alternatives);
+2. the ink, as this reader can read it, does not separate the two words (then no further round of the same reader
+   helps, whatever the prompt).
+
+A look at the 135 places of the development blocks where the chain's word and the working draft's stand one for
+one (script count): 71 are the same stem with another ending (the shorthand leaves most endings out), 30 are words
+of similar spelling, 19 different words, 15 two short words.  More than half of the remaining differences are thus
+of a kind where explanation 2 is likely on the face of it.
+
+One more suspicion to carry along: the cuttings of the 1927 gallery are filed under the *chain's* reading of 1927.
+Where the chain misreads an outline the same way every time, its cuttings confirm the misreading.  H39 therefore
+uses expert-labelled cuttings only.
+
+### H38, the 1927 half (the 1934 judge is still at work)
+
+All 52 question readers are back (1927: 14 units in two arms; 1934: 12 units in two arms); tool logs: 49 times
+"outside paths: none", three flagged strings that are not paths (looked at: words after a slash, a dot).  A
+separate Opus judge (brief `config/scholar_judge.md`; it sees the two answers of each question as reader 1 and
+reader 2, the arm drawn by coin) compared the answers; `scripts/scholar_loop.py judge` and `judgescore`.
+
+1927, 21 questions: decided at certainty 75 and more: informed arm 13, plain arm 15.  Both decided: 12, and in all
+12 the judge finds the same answer.  One arm decided: 4 (same 1, partly 3).  Neither: 5.  Over all 21: same 16,
+partly 4, different 1.  The questioner's first reading is the answer of 12 questions in the informed arm and of 12
+in the plain arm (another named reading 3 and 5, a reading not named 4 and 1, open 2 and 3).
+
+Against the registration: both arms decide 50 to 70 %: met (13 and 15 of 21).  Agreement where both decide 70 to
+85 %: exceeded (12 of 12).  The informed arm reaches the expected reading at least 10 points more often: **not
+met**, the two arms reach it equally often.  Telling the reader why the question is asked, and what the questioner
+expects, did not move the answers; it produced more readings the questioner had not named (4 against 1).
+
+Twelve answers therefore count as settled by the ink under the registered rule and go back to the whole-lecture
+reader.  What the readers themselves reported as the main flaw of the folders: a question often names a second
+place on another page for comparison, and the folder holds only the unit's own pages (so said 13 of the 14
+informed readers of 1927 in their hand-backs, by my count of the reports, and most of 1934).  A question folder
+should carry every page the question names.
+
+### The whole-lecture reader of 1929/30
+
+Back at 11:33; log clean; 193,479 tokens.  `data/loop/L1/syn2930`: the lecture in 7,305 words, an order table,
+notation in 2,256 words, 111 questions for the ink (36 of weight 3, 54 of weight 2, 21 of weight 1) in all 30
+units.  Its report names doubts of the unit readers that the whole lecture supports and three that it does not
+support; two unit readers contradict each other on one definition near the end and it sides with the one who read
+the clause in the ink, after computing small cases.  Not verified by me.
+
+### H39 (registered before any reader is started): two readings of one place.  Does the ink decide once the right word is on the table?
+
+**Design.**  One item is one place, the row of the photograph, and two readings A and B in an order drawn by coin.
+The referee is told that sense decides nothing and is asked which of the two the ink shows; answers A, B, neither
+or cannot tell, with a certainty.  Brief `config/scholar_pairs.md`; builder `scripts/scholar_loop.py pairs`, scorer
+`pairscore`; the key lies outside the readers' folders.  Under each word the item shows up to six cuttings of that
+word from the 1929/30 gallery, whose labels come from the expert transcription (the page's own cuttings left out);
+no cuttings from the chain's own reading of 1927.
+
+* **1927, development blocks only** (the working draft decides): all 135 places where the chain's word and the
+  draft's stand one for one.  4 packets.  No held-back block is touched.
+* **1929/30**: the 295 doubts the unit readers raised against the expert transcription that can be put as two
+  readings (159 a word for a word, 60 a word or formula said to be missing, 76 a formula), mixed with 109
+  controls on rows without a doubt, where the transcription is taken as right: 67 places where the blind chain
+  read another word (only where that word is a word with cuttings), 5 where the blind chain has a word the
+  transcription has not, and 37 made formula controls (the transcription's formula with one letter exchanged for
+  another).  The referee cannot tell a doubt from a control and sees neither the argument behind a doubt nor who
+  raised it.  12 packets.  Test pages are in no packet.
+
+**Measured.**  1927: how often the referee chooses the draft's word, in all and for the four kinds of difference
+(same stem other ending 71, similar spelling 30, different words 19, two short words 15), and by the referee's
+certainty.  1929/30: on the controls how often the transcription is chosen; on the doubts how often the doubt is
+chosen, by kind and by the certainty of the reader who raised it.
+
+**Expectation.**  1927 in all 55 to 70 % for the draft's word (a coin gives 50); same stem with another ending 45
+to 60 %; similar spelling and different words 70 to 85 %.  Controls: transcription chosen for 75 to 90 % of the
+words and 85 to 95 % of the made formulas.  Doubts: the doubt chosen for 40 to 60 % of the words, 50 to 70 % of
+the formulas, 30 to 50 % of the missing pieces.
+
+**Decision.**  (i) If on the 64 places of 1927 that are not a matter of the ending the referee is right in 75 %
+and more, explanation 1 holds there: build a stage that supplies alternatives (from the chain's own repaired
+confusions and the recogniser's list) and sends each pair to a referee, and test it on the held-back blocks in
+sums.  Below 60 %: explanation 2; no further agent round for words is built, and the limit is written into the
+report.  Between: report only.  (ii) If the endings come out at 60 % and less, the report gives every later word
+count twice, with and without differences of ending; the registered count stays the first.  (iii) 1929/30: a doubt
+counts as *confirmed blind* when the referee chooses its reading at certainty 75 and more.  If the referee chooses
+the transcription on 80 % and more of the word controls, the confirmed doubts go to `notes/transcription_doubts.md`
+with that mark and the others without it; if the doubts are chosen no more often than the controls' wrong side
+plus 15 points, the unit readers' doubts are as a class no better than a second machine reading, and only the
+doubts the whole-lecture reader supports are listed.  The transcription is not changed in any case.
+
+**Limits known beforehand.**  The working draft of 1927 is not proved; one referee per item, no repeat; a made
+formula control can often be told by sense, so it bounds the referee from above; word controls are limited to
+words that have cuttings.
+
+Cost: 16 readers, about 5 million tokens.
+
+### For the adviser
+
+Nothing new of yours came with the last pull.  Three things from today that bear on your design of independent
+readers.  First, H37: an Opus reader given the page with every fourth word blanked writes the chain's word in 501
+of 507 places, and in 54 of the 58 places where that word differs from the 1927 draft.  Two readers of this kind
+agreeing is therefore weak evidence that a word is right; independence in the sense of "did not see the other
+answer" is not independence of error.  Second, H36: a reader shown a wrong word changes about one in five and
+keeps the rest at high certainty, so a veto by such a reader is worth little either.  Third, H38 for 1927: on
+questions put by a reader of the whole lecture, an arm that was told the expected answer and an arm that was not
+reach the expected answer equally often (12 of 21 each) and agree wherever both decide (12 of 12).  If you have a
+reader whose errors are independent of ours (another model, or your human reader), the 135 two-word places of the
+development blocks would be the cheapest place to learn something: I can send the item list without the key.

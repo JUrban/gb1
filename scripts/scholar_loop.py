@@ -223,7 +223,6 @@ def cmd_gallery(a):
             name = m["name"]; num = mapping.get(name)
             if num is None or name in seen or (only and name not in only) or not os.path.exists(f"{run}/readings/{name}.json"):
                 continue
-            seen.add(name)
             boxes = {l["line"]: l["bbox"] for l in json.load(open(f"{run}/lines/{name}.json"))["lines"]}
             first = {l["line"]: l for l in json.load(open(f"{run}/readings/{name}.json", encoding="utf-8"))["lines"]}
             rows = marks(name)
@@ -237,6 +236,7 @@ def cmd_gallery(a):
                     if w.get("cls") != "H" or len(key) < 3 or core(s[0]) != key:
                         continue
                     cand[key].append((run, name, f"{name}__r{row:02d}_w{k:02d}.png", (int(x0 + s[1] * sc) - 14, y0 - 4, int(x0 + s[2] * sc) + 14, y1 + 4)))
+                    seen.add(name)        # a later run supplies a photograph only if this one gave no cutting of it
     index = {}; todo = collections.defaultdict(list)
     for key, cs in cand.items():
         pick = cs if len(cs) <= a.per else [cs[(i * len(cs)) // a.per] for i in range(a.per)]
@@ -806,6 +806,333 @@ def cmd_compare1927(a):
         json.dump(dict(T), open(a.save, "w"), indent=1, ensure_ascii=False, sort_keys=True)
 
 
+def cmd_maskscore(a):
+    """Hidden-word reading (round2 --variant masked) on 1927 development units against the working draft: of the
+    hidden words the chain has right, how many the reader gives the same; of those it has wrong, how many the
+    reader's word repairs; and the count of differences with all the reader's words at certainty 75+ and 90+ put in
+    the chain's place.  A token is wrong when nonsense in its place leaves the count of differences where it was."""
+    import collate as C
+    T = collections.Counter(); idx = {}; hid = {}; run = mp = None
+    for x, rd in units(a.out):
+        run, mp = x["run"], x["map"]; hid.update(json.load(open(f"{a.out}/masked/{x['reader']}.json")))
+        for p in x["pages"]:
+            idx[p["name"]] = (rd, p["pid"])
+    norm = lambda t: " ".join(re.sub(r"[^a-zäöüß0-9 ]", "", re.sub(r"<[^>]+>", "", t).lower()).split())
+    for b in sorted(int(x) for x in a.blocks.split(",")):
+        C.setup(run, mp, key=True); lists = C.run_lists(); pg = C.block_pages(b)
+        if not pg or not any(n in idx for n in pg):
+            continue
+        A0 = {n: (json.load(open(f"{a.out}/base/{n}.json", encoding="utf-8")) if n in idx else lists[n]) for n in pg}
+        e0 = C.errs(b, A0, "nocancel")[0]; alls = {75: dict(A0), 90: dict(A0), 0: dict(A0)}
+        for n in pg:
+            if n not in idx:
+                continue
+            base = A0[n]; ids = json.load(open(f"{a.out}/ids/{n}.json")); rd, pid = idx[n]
+            ch = [c for c in read_changes(f"{rd}/{pid}") if not c["ins"] and c["id"] in hid.get(n, ())]; first = {}
+            T["lines about words that were not hidden"] += sum(1 for c in read_changes(f"{rd}/{pid}") if c["ins"] or c["id"] not in hid.get(n, ()))
+            for k, c in enumerate(ch):
+                first.setdefault(c["id"], (k, c))
+            for tid in hid.get(n, ()):
+                i = ids[tid]; L = [dict(x) for x in base]; L[i]["text"] = "qqxqq"; B = dict(A0); B[n] = L
+                w = "wrong" if C.errs(b, B, "nocancel")[0] <= e0 else "right"; T["hidden words"] += 1; T[f"hidden words the chain has {w}"] += 1
+                if tid not in first:
+                    T[f"chain {w}: no line"] += 1; continue
+                k, c = first[tid]; new = c["new"].strip()
+                if c["verdict"] != "change" or not norm(new):
+                    T[f"chain {w}: left open"] += 1; continue
+                cb = "90+" if c["cert"] >= 90 else "75-89" if c["cert"] >= 75 else "below 75"
+                if norm(new) == norm(base[i]["text"]):
+                    res = "the chain's word"
+                else:
+                    B = dict(A0); B[n] = apply_changes(base, ids, ch, 0, only=k)[0]; ex = C.errs(b, B, "nocancel")[0]
+                    res = "another word, one difference fewer" if ex < e0 else "another word, one difference more" if ex > e0 else "another word, the count stays"
+                T[f"chain {w}: {res}"] += 1; T[f"chain {w}, certainty {cb}: {res}"] += 1
+            keep = [c for k, c in enumerate(ch) if first[c["id"]][0] == k]
+            for m in alls:
+                alls[m][n] = apply_changes(base, ids, keep, m)[0]
+        T["word differences before"] += e0
+        for m in sorted(alls):
+            T[f"word differences with the reader's words at certainty {m}+ in place"] += C.errs(b, alls[m], "nocancel")[0]
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    json.dump(dict(T), open(f"{a.out}/maskscore.json", "w"), indent=1, ensure_ascii=False, sort_keys=True)
+
+
+def pair_sheet(path, parts, cands, W=1500):
+    """An item's picture: the row, and under it a line for each candidate with its cuttings."""
+    from PIL import Image, ImageDraw, ImageFont, ImageOps
+    font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 22); ims = []
+    for f in parts:
+        im = Image.open(f).convert("L"); sc = min(2.0, W / im.width)
+        ims.append(im.resize((round(im.width * sc), round(im.height * sc)), Image.LANCZOS))
+    H = sum(im.height + 6 for im in ims) + 10 + 124 * len(cands); sheet = Image.new("L", (W, H), 255); dr = ImageDraw.Draw(sheet); y = 0
+    for im in ims:
+        sheet.paste(im, (0, y)); y += im.height + 6
+    dr.line((0, y, W, y), fill=120, width=2); y += 10
+    for label, cuts in cands:
+        dr.text((4, y + 40), label[:34], fill=0, font=font); x = 470
+        for f in cuts:
+            c = Image.open(f).convert("L")
+            if sum(c.resize((8, 8)).getdata()) / 64 < 110:
+                c = ImageOps.invert(c)
+            c = c.resize((max(1, round(c.width * 108 / c.height)), 108), Image.LANCZOS)
+            if x + c.width > W:
+                break
+            sheet.paste(c, (x, y)); x += c.width + 12
+        y += 124
+    sheet.save(path)
+
+
+def cmd_pairs(a):
+    """Items of two readings for one place: which does the ink show?  --dev OUT1: places of 1927 units where the chain's
+    word and the working draft's differ (a key decides).  --folds OUT1 with --edition OUT2: places of 1929/30 fold
+    pages where the blind chain's word and the transcription's differ, shown on the transcription's row (the
+    transcription is taken as right; rows that carry a doubt are left out).  --doubts OUT2: the readers' doubts about
+    the transcription.  OUT/readers/pNN: TASK.md, items.tsv, items/iNNNN.png; OUT/key.json stays outside the folders."""
+    import random, difflib
+    rng = random.Random(a.seed); strip = lambda w: re.sub(r"^[\[(„\"]+|[\]).,;:!?“\"]+$", "", re.sub(r"<[^>]+>", "", w))
+    items = {"1927": [], "2930": []}
+    cut = lambda gal, ix, w, own, n: [f"{gal}/{f}" for f in ix.get(CORE(w), []) if not any(re.search(p_, f) for p_ in own)][:n]
+
+    def row_line(tokens, ids, row, tid, after=False):
+        inv = {i: k for k, i in ids.items()}; out = []
+        for i, t in enumerate(tokens):
+            if t.get("struck") or t["row"] != row or i not in inv:
+                continue
+            out.append("⟦?⟧" if inv[i] == tid and not after else t["text"] + (" ⟦?⟧" if inv[i] == tid and after else ""))
+        return " ".join(out) if tid.split(".")[1] != "0" else "⟦?⟧ " + " ".join(out)
+
+    def parts_of(folder, row):
+        d = f"{folder}/rows"; return [f"{d}/{f}" for f in sorted(os.listdir(d)) if re.fullmatch(rf"r{row:02d}_[ab]\.(png|jpg)", f)]
+
+    if a.dev:
+        import collate as C
+        index = json.load(open(f"{a.dev}/readers/index.json")); where = {pg["name"]: (u["reader"], pg) for u in index for pg in u["pages"]}
+        g1 = a.gallery; x1 = json.load(open(f"{g1}/index.json", encoding="utf-8")) if g1 else {}; g2 = a.gallery2; x2 = json.load(open(f"{g2}/index.json", encoding="utf-8"))
+        for b in sorted(int(x) for x in a.blocks.split(",")):
+            C.setup(index[0]["run"], index[0]["map"], key=True); lists = C.run_lists(); H = []
+            for n in C.block_pages(b):
+                if n not in where:
+                    continue
+                toks = json.load(open(f"{a.dev}/base/{n}.json", encoding="utf-8"))
+                for i, t in enumerate(toks):
+                    if not t.get("struck"):
+                        ws = C.S.words(re.sub(r"\$[^$]*\$", "¤", t["text"])); H += [(w, n, i, len(ws)) for w in ws]
+            R = C.S.words(C.a.refnc[b])
+            for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, R, [h[0] for h in H], autojunk=False).get_opcodes():
+                if op != "replace" or i2 - i1 != j2 - j1:
+                    continue
+                for k in range(i2 - i1):
+                    w, n, i, nw = H[j1 + k]; key = R[i1 + k]; reader, pg = where[n]
+                    ids = json.load(open(f"{a.dev}/ids/{n}.json")); inv = {v: kk for kk, v in ids.items()}
+                    if nw != 1 or "¤" in (w, key) or i not in inv or len(CORE(w)) < 2 or len(CORE(key)) < 2:
+                        continue
+                    toks = json.load(open(f"{a.dev}/base/{n}.json", encoding="utf-8")); tid = inv[i]; row = toks[i]["row"]; own = own_patterns([(pg["number"], n)])
+                    folder = f"{a.dev}/readers/{reader}/{pg['pid']}"; pr = parts_of(folder, row)
+                    if pr:
+                        items["1927"].append(dict(source="dev", sub="word", page=pg["number"], tid=tid, x=w, y=key, right="y", parts=pr, line=row_line(toks, ids, row, tid),
+                                                  cx=((cut(g1, x1, w, own, 3) if g1 else []) + cut(g2, x2, w, (), 6))[:6], cy=((cut(g1, x1, key, own, 3) if g1 else []) + cut(g2, x2, key, (), 6))[:6]))
+    if a.doubts:
+        index = json.load(open(f"{a.doubts}/readers/index.json")); g = a.gallery2; gx = json.load(open(f"{g}/index.json", encoding="utf-8")); doubted = set()
+        for u in index:
+            for pg in u["pages"]:
+                folder = f"{a.doubts}/readers/{u['reader']}/{pg['pid']}"; toks = json.load(open(f"{a.doubts}/base/{pg['name']}.json", encoding="utf-8"))
+                ids = json.load(open(f"{a.doubts}/ids/{pg['name']}.json")); own = own_patterns([(pg["number"], None)])
+                for c in read_changes(folder):
+                    if c["verdict"] != "doubt":
+                        continue
+                    row = int(c["id"][1:].split(".")[0]); doubted.add((pg["number"], row)); new = c["new"].strip(); old = toks[ids[c["id"]]]["text"] if c["id"] in ids else None
+                    if not new or (old is None and c["id"].split(".")[1] != "0") or not parts_of(folder, row) or (c["id"] in ids and toks[ids[c["id"]]].get("layer") != "T"):
+                        continue
+                    form = "$" in new or bool(old and "$" in old and not c["ins"])
+                    if c["ins"]:
+                        sub = "missing"; x = "–"; y = new
+                    elif form:
+                        sub = "formula"; x = old; y = new
+                    elif len(new.split()) == 1 and len(old.split()) == 1 and new != "-":
+                        sub = "word"; x = strip(old); y = strip(new)
+                        if CORE(x) == CORE(y):
+                            continue
+                    else:
+                        continue
+                    if x == y:
+                        continue
+                    items["2930"].append(dict(source="doubt", sub=sub, page=pg["number"], tid=c["id"] + ("+" if c["ins"] else ""), x=x, y=y, right=None, cert=c["cert"], reader=u["reader"],
+                                              parts=parts_of(folder, row), line=row_line(toks, ids, row, c["id"], after=c["ins"]),
+                                              cx=cut(g, gx, x, own, 6) if sub == "word" else [], cy=cut(g, gx, y, own, 6) if sub != "formula" and len(y.split()) == 1 else []))
+        if a.folds:
+            # controls: places where the blind chain and the transcription differ, shown on the transcription's row
+            import scholar_words as SW
+            from formulas import fnorm
+            notag = lambda w: re.sub(r"<[^>]+>", "", w); ctl = {"word": [], "missing": [], "formula": []}; skipped = 0
+            kbase = {pg["number"]: pg["name"] for u in json.load(open(f"{a.folds}/readers/index.json")) for pg in u["pages"]}
+            for u in index:
+                for pg in u["pages"]:
+                    if SW.fold_of(pg["number"]) not in (0, 1, 2):
+                        continue
+                    try:
+                        rows = SW.page_reading(pg["number"])
+                    except (AssertionError, FileNotFoundError):
+                        continue
+                    toks = json.load(open(f"{a.doubts}/base/{pg['name']}.json", encoding="utf-8")); ids = json.load(open(f"{a.doubts}/ids/{pg['name']}.json")); inv = {v: k for k, v in ids.items()}
+                    folder = f"{a.doubts}/readers/{u['reader']}/{pg['pid']}"; own = own_patterns([(pg["number"], None)])
+                    blindf = collections.defaultdict(list)
+                    if pg["number"] in kbase:
+                        for t in json.load(open(f"{a.folds}/base/{kbase[pg['number']]}.json", encoding="utf-8")):
+                            if not t.get("struck"):
+                                blindf[t["row"]] += [x for x in re.findall(r"\$[^$]*\$", t["text"]) if fnorm(x.strip("$"))]
+                    for rw in rows:
+                        r = rw["row"]
+                        if (pg["number"], r) in doubted or not parts_of(folder, r):
+                            continue
+                        row = [(i, t) for i, t in enumerate(toks) if t["row"] == r and not t.get("struck") and i in inv]
+                        if not row or any(t.get("layer") != "T" or "<sup>" in t["text"] for _, t in row):
+                            continue
+                        for i, t in row:
+                            # the chain has no formulas of its own on these pages: a made control, the transcription's
+                            # formula with one letter exchanged for another
+                            m = re.fullmatch(r"(\$[^$]*\$)[.,;:]?", t["text"]); L = [x for x in re.finditer(r"(?<![\\A-Za-z])[A-Za-z](?![A-Za-z])", m.group(1))] if m else []
+                            if len(L) >= 3 and len(fnorm(m.group(1).strip("$"))) >= 5:
+                                q = rng.choice(L); same = sorted({x.group(0) for x in L if x.group(0) != q.group(0) and x.group(0).isupper() == q.group(0).isupper()})
+                                new = rng.choice(same) if same else chr(ord(q.group(0)) + (1 if q.group(0) not in "zZ" else -1)); x = m.group(1); y = x[:q.start()] + new + x[q.end():]
+                                if fnorm(y.strip("$")) != fnorm(x.strip("$")):
+                                    ctl["formula"].append(dict(source="control", sub="formula", page=pg["number"], tid=inv[i], x=x, y=y, right="x", parts=parts_of(folder, r),
+                                                               line=row_line(toks, ids, r, inv[i]), cx=[], cy=[]))
+                        T = [(CORE(notag(t["text"])), i) for i, t in row if "$" not in t["text"] and "¤" not in t["text"] and len(t["text"].split()) == 1 and CORE(notag(t["text"]))]
+                        Hh = [(CORE(w), w) for w in rw["toks"] if "$" not in w and "¤" not in w and "\\" not in w and CORE(w)]
+                        if not T or not Hh or difflib.SequenceMatcher(None, [w for w, _ in T], [w for w, _ in Hh], autojunk=False).ratio() < 0.6:
+                            skipped += 1; continue
+                        for op, i1, i2, j1, j2 in difflib.SequenceMatcher(None, [w for w, _ in T], [w for w, _ in Hh], autojunk=False).get_opcodes():
+                            if op == "replace" and i2 - i1 == j2 - j1:
+                                for k in range(i2 - i1):
+                                    w, i = T[i1 + k]; alt = Hh[j1 + k][0]
+                                    if len(w) >= 2 and len(alt) >= 2 and cut(g, gx, alt, own, 1):
+                                        ctl["word"].append(dict(source="control", sub="word", page=pg["number"], tid=inv[i], x=strip(notag(toks[i]["text"])), y=strip(Hh[j1 + k][1]), right="x", parts=parts_of(folder, r),
+                                                                line=row_line(toks, ids, r, inv[i]), cx=cut(g, gx, w, own, 6), cy=cut(g, gx, alt, own, 6)))
+                            elif op == "insert" and j2 - j1 == 1 and i1 >= 1 and len(Hh[j1][0]) >= 2 and cut(g, gx, Hh[j1][0], own, 1):
+                                i = T[i1 - 1][1]
+                                ctl["missing"].append(dict(source="control", sub="missing", page=pg["number"], tid=inv[i] + "+", x="–", y=strip(Hh[j1][1]), right="x", parts=parts_of(folder, r),
+                                                           line=row_line(toks, ids, r, inv[i], after=True), cx=[], cy=cut(g, gx, Hh[j1][0], own, 6)))
+            print(f"controls found: word {len(ctl['word'])}, missing {len(ctl['missing'])}, formula {len(ctl['formula'])}; rows left out because the chain's row and the transcription's have too little in common: {skipped}")
+            for sub, n_ in (("word", a.controls), ("missing", a.controls // 4), ("formula", a.controls // 4)):
+                L = ctl[sub]; rng.shuffle(L); items["2930"] += L[:n_]
+    key = {}; n = 0; brief = open(f"{HERE}/config/scholar_pairs.md", encoding="utf-8").read(); summary = collections.Counter()
+    for ms, its in items.items():
+        rng.shuffle(its); k = max(1, round(len(its) / a.per)) if its else 0
+        for r in range(k):
+            rd = f"{a.out}/readers/{'d' if ms == '1927' else 'p'}{r + 1:02d}"; os.makedirs(f"{rd}/items"); rows = []
+            for it in its[r::k]:
+                n += 1; iid = f"i{n:04d}"; flip = rng.random() < 0.5; A, B = (it["y"], it["x"]) if flip else (it["x"], it["y"]); cA, cB = (it["cy"], it["cx"]) if flip else (it["cx"], it["cy"])
+                word = it["sub"] != "formula"
+                if "$" not in A and "$" not in B:
+                    A, B = A.lower(), B.lower()
+                pair_sheet(f"{rd}/items/{iid}.png", it["parts"], [(f"A: {A}" if word else "A: see items.tsv", cA), (f"B: {B}" if word else "B: see items.tsv", cB)])
+                rows.append("\t".join([iid, it["sub"], A, B, it["line"]]))
+                key[iid] = dict(source=it["source"], sub=it["sub"], page=it["page"], tid=it["tid"], A=A, B=B, x="B" if flip else "A", right=None if it["right"] is None else ("A" if (it["right"] == "y") == flip else "B"),
+                                cert=it.get("cert"), reader=it.get("reader"), ms=ms, packet=os.path.basename(rd)); summary[f"{ms} {it['source']} {it['sub']}"] += 1
+            open(f"{rd}/items.tsv", "w", encoding="utf-8").write("\n".join(rows) + "\n"); open(f"{rd}/TASK.md", "w", encoding="utf-8").write(brief)
+            shutil.copytree(f"{HERE}/config/notation", f"{rd}/notation", copy_function=shutil.copyfile)
+            print(f"{rd}: {len(rows)} items")
+    json.dump(key, open(f"{a.out}/key.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    for k_ in sorted(summary):
+        print(f"{k_}: {summary[k_]}")
+
+
+def cmd_pairscore(a):
+    """The referees' answers against OUT/key.json: on keyed items how often the right reading was chosen; on doubts how
+    often the doubt was chosen over the transcription, by kind and by the certainty of the reader who raised it."""
+    key = json.load(open(f"{a.out}/key.json", encoding="utf-8")); T = collections.Counter(); ans = {}
+    for rd in sorted(os.listdir(f"{a.out}/readers")):
+        f = f"{a.out}/readers/{rd}/answers.tsv"
+        if os.path.exists(f):
+            for l in open(f, encoding="utf-8"):
+                c = l.rstrip("\n").split("\t")
+                if len(c) >= 3 and c[0].strip() in key:
+                    v = c[1].strip().lower(); cert = int(re.sub(r"\D", "", c[2]) or 0)
+                    ans[c[0].strip()] = ("A" if v == "a" else "B" if v == "b" else "neither" if v.startswith("neither") else "cannot tell", cert)
+    for iid, k in key.items():
+        if iid not in ans:
+            T[f"{k['ms']} {k['source']} {k['sub']}: no answer"] += 1; continue
+        v, cert = ans[iid]; name = f"{k['ms']} {k['source']} {k['sub']}"
+        if k["right"]:
+            res = "the right one" if v == k["right"] else "the wrong one" if v in "AB" else v
+        else:
+            res = "the transcription" if v == k["x"] else "the doubt" if v in "AB" else v
+        T[f"{name}: {res}"] += 1
+        if v in "AB":
+            T[f"{name}, referee's certainty {'90+' if cert >= 90 else '75-89' if cert >= 75 else 'below 75'}: {res}"] += 1
+        if k["source"] == "doubt":
+            T[f"{name}, raised at {'85+' if (k['cert'] or 0) >= 85 else 'below 85'}: {res}"] += 1
+    for k_ in sorted(T):
+        print(f"{k_}: {T[k_]}")
+    json.dump(dict(counts=dict(T), answers={i: list(v) for i, v in ans.items()}), open(f"{a.out}/pairscore.json", "w"), indent=1, ensure_ascii=False, sort_keys=True)
+
+
+def _answers_of(dirs, unit):
+    """answers.tsv of a unit's question reader in one of the round folders: {Qn: [answer, reading, certainty, ink]}."""
+    for d in dirs:
+        f = f"{d}/readers/{unit}/answers.tsv"
+        if os.path.exists(f):
+            out = {}
+            for l in open(f, encoding="utf-8", errors="replace"):
+                c = [x.strip() for x in l.rstrip("\n").split("\t")]
+                if re.fullmatch(r"Q\d+", c[0]) and len(c) >= 2:
+                    c += [""] * (5 - len(c)); out[c[0]] = [c[1], c[2], int(re.sub(r"\D", "", c[3]) or 0), c[4]]
+            return out
+    return {}
+
+
+def cmd_judge(a):
+    """The judge's folder for the question round: OUT/judge/items.md with, for every question of weight --weight and
+    more, the two arms' answers as reader 1 and reader 2 (which is which drawn by coin: OUT/key.json)."""
+    import random
+    rng = random.Random(a.seed); inf = a.informed.split(","); pla = a.plain.split(","); key = {}; out = ["# Questions and the two answers", ""]
+    for k, l in enumerate(open(a.questions, encoding="utf-8").read().split("\n"), 1):
+        c = l.split("\t")
+        if len(c) < 7 or not c[6].strip().isdigit() or int(c[6]) < a.weight:
+            continue
+        q = f"Q{k}"; A = _answers_of(inf, c[0]).get(q); B = _answers_of(pla, c[0]).get(q); flip = rng.random() < 0.5
+        key[q] = dict(unit=c[0], weight=int(c[6]), informed=2 if flip else 1, cert_informed=A[2] if A else None, cert_plain=B[2] if B else None)
+        if not A or not B:
+            key[q]["missing"] = True; continue
+        out += [f"## {q} ({c[1]})", "", f"Place: {c[2]}", "", f"Question: {c[3]}", "", f"Readings the questioner had thought of: {c[4]}", ""]
+        for n, r in ((1, B if flip else A), (2, A if flip else B)):
+            out += [f"### reader {n}", "", f"answer: {r[0]}", "", f"reading: {r[1]}", "", f"certainty: {r[2]}", "", f"ink: {r[3]}", ""]
+    os.makedirs(f"{a.out}/judge"); open(f"{a.out}/judge/items.md", "w", encoding="utf-8").write("\n".join(out) + "\n")
+    shutil.copyfile(f"{HERE}/config/scholar_judge.md", f"{a.out}/judge/TASK.md"); json.dump(key, open(f"{a.out}/key.json", "w"), indent=0)
+    print(f"questions {len(key)}, with both answers {sum(1 for v in key.values() if not v.get('missing'))}")
+
+
+def cmd_judgescore(a):
+    """The judge's verdicts against OUT/key.json, as registered for the question round: decided (certainty --min
+    and more) by arm, agreement where both decide, how often each arm gives the questioner's first reading."""
+    key = json.load(open(f"{a.out}/key.json")); T = collections.Counter(); V = {}
+    for l in open(f"{a.out}/judge/verdicts.tsv", encoding="utf-8"):
+        c = [x.strip().lower() for x in l.rstrip("\n").split("\t")]
+        if c[0].upper() in key and len(c) >= 4:
+            V[c[0].upper()] = c[1:4]
+    for q, k in key.items():
+        T["questions"] += 1
+        if k.get("missing") or q not in V:
+            T["without both answers or without a verdict"] += 1; continue
+        same, r1, r2 = V[q]; ki, kp = (r2, r1) if k["informed"] == 2 else (r1, r2); di = k["cert_informed"] >= a.min; dp = k["cert_plain"] >= a.min
+        T["compared"] += 1; T[f"informed: decided at {a.min}+"] += di; T[f"plain: decided at {a.min}+"] += dp; T[f"all: {same}"] += 1
+        T[f"informed: kind {ki}"] += 1; T[f"plain: kind {kp}"] += 1
+        if di and dp:
+            T["both decided"] += 1; T[f"both decided: {same}"] += 1
+        elif di or dp:
+            T["one decided"] += 1; T[f"one decided: {same}"] += 1
+        else:
+            T["neither decided"] += 1; T[f"neither decided: {same}"] += 1
+        for arm, kk, d in (("informed", ki, di), ("plain", kp, dp)):
+            if d:
+                T[f"{arm}, decided: kind {kk}"] += 1
+    for k_ in sorted(T):
+        print(f"{k_}: {T[k_]}")
+    json.dump(dict(counts=dict(T), settled=sorted(q for q, k in key.items() if q in V and not k.get("missing") and V[q][0] == "same" and k["cert_informed"] >= a.min and k["cert_plain"] >= a.min)),
+              open(f"{a.out}/judgescore.json", "w"), indent=1, sort_keys=True)
+
+
 def cmd_scorefolds(a):
     import scholar_words as SW
     T = collections.Counter(); each = []
@@ -879,6 +1206,13 @@ def main():
     p.add_argument("--gallery", default=GALLERY); p.set_defaults(f=cmd_edition2930)
     p = sub.add_parser("compare1927"); p.add_argument("--outs", required=True); p.add_argument("--labels", required=True); p.add_argument("--blocks", required=True)
     p.add_argument("--run", required=True); p.add_argument("--map", required=True); p.add_argument("--min", type=int, default=60); p.add_argument("--save"); p.set_defaults(f=cmd_compare1927)
+    p = sub.add_parser("pairs"); p.add_argument("out"); p.add_argument("--dev"); p.add_argument("--blocks", default="1,2,3,4,6,7,8,9,10"); p.add_argument("--doubts"); p.add_argument("--folds")
+    p.add_argument("--gallery"); p.add_argument("--gallery2", default=GALLERY); p.add_argument("--per", type=int, default=36); p.add_argument("--seed", type=int, default=39); p.add_argument("--controls", type=int, default=150); p.set_defaults(f=cmd_pairs)
+    p = sub.add_parser("judge"); p.add_argument("out"); p.add_argument("--questions", required=True); p.add_argument("--informed", required=True); p.add_argument("--plain", required=True)
+    p.add_argument("--weight", type=int, default=2); p.add_argument("--seed", type=int, default=38); p.set_defaults(f=cmd_judge)
+    p = sub.add_parser("judgescore"); p.add_argument("out"); p.add_argument("--min", type=int, default=75); p.set_defaults(f=cmd_judgescore)
+    p = sub.add_parser("maskscore"); p.add_argument("out"); p.add_argument("--blocks", default="1,2,3,4,6,7,8,9,10"); p.set_defaults(f=cmd_maskscore)
+    p = sub.add_parser("pairscore"); p.add_argument("out"); p.set_defaults(f=cmd_pairscore)
     p = sub.add_parser("collect"); p.add_argument("out"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_collect)
     p = sub.add_parser("score1927"); p.add_argument("out"); p.add_argument("--blocks", default=""); p.add_argument("--plan")
     p.add_argument("--run", default=os.path.join(HERE, "data/ms1927/LAY")); p.add_argument("--map", default=os.path.join(HERE, "annotations/ms1927/mapping.json")); p.add_argument("--min", type=int, default=60); p.add_argument("--each", action="store_true")
