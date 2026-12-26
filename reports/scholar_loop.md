@@ -652,6 +652,8 @@ referees are a seventh of that and produce the only proofs that anyone but their
   without comparing the statement (the table they are compared with has 10 labels).  Three of the proof's four
   referees say so, the first of them before any mending (it read the uncompared statements itself and found them
   right); the Opus referee of the once-mended proof does not.  It went through both rounds of mending untouched.
+  A run shows it: with a wrong statement filed under an uncompared label all 42 checks of the twice-mended proof
+  still print PASS, and with a compared statement changed one prints FAIL.
   It is the large case of a common one: in 13 of the 17 true proofs handed to a mender in round one, and in 9 of
   10 in round two, the referee's table names at least one weak program.  The
   change to try is built as `mend --programs` (`config/scholar_mend_programs.md`) and **has not been run**: it needs
