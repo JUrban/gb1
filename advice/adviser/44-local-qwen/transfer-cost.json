@@ -1,0 +1,26 @@
+{
+  "counters_sha256": "dd3f286a8a4af00a6f7bd1fd84d680b35f6adcefcc38e4796a9ea5c4b7a1a04e",
+  "generated": 1435965,
+  "generated_per_wall_second": 82.041,
+  "volumes": {
+    "A": {
+      "calls": 496,
+      "generated": 940081,
+      "maximum_generated": 2938,
+      "maximum_request_ms": 566434,
+      "pages": 110,
+      "rows": 2755,
+      "total_request_ms": 22424094
+    },
+    "B": {
+      "calls": 300,
+      "generated": 495884,
+      "maximum_generated": 2934,
+      "maximum_request_ms": 422107,
+      "pages": 63,
+      "rows": 2263,
+      "total_request_ms": 12502532
+    }
+  },
+  "wall_seconds": 17503.0
+}

@@ -12,14 +12,15 @@ from h19_read import run, decode
 from h19_score import truth, KINDS
 
 
-def index(rows, count):
-    items = {f"{i:03d}": {arm: {} for arm in ARMS} for i in range(1, count+1)}
+def index(rows, count, arms=ARMS):
+    require(tuple(arms) in (ARMS, ("target",)), "Unexpected arms")
+    items = {f"{i:03d}": {arm: {} for arm in arms} for i in range(1, count+1)}
     for row in rows:
         arm, side, i = row["address"].split("/")
-        require(i in items and arm in ARMS and side in ORDERS and side not in items[i][arm],
+        require(i in items and arm in arms and side in ORDERS and side not in items[i][arm],
                 "Unknown or duplicate assignment")
         items[i][arm][side] = row["pick"]
-    require(len(rows) == count*len(ORDERS)*len(ARMS), "Missing decisions")
+    require(len(rows) == count*len(ORDERS)*len(arms), "Missing decisions")
     return items
 
 
@@ -49,14 +50,14 @@ def costs(rows, out):
     return {arm: dict(v, unique=len(bodies[arm])) for arm, v in counts.items()}
 
 
-def sealed(packet, out, replay, count, expected_unique):
+def sealed(packet, out, replay, count, expected_unique, arms=ARMS):
     h = (out/"answers.sha256").read_text().split()[0]
     require(digest((out/"frozen.json").read_bytes()) == h, "Seal missing or changed")
     with redirect_stdout(io.StringIO()):
         rows = replay(packet, out, "replay")
     require(digest((out/"frozen.json").read_bytes()) == h, "Changed during replay")
     require(len({r["request"] for r in rows}) == expected_unique, "Unexpected request count")
-    items = index(rows, count)
+    items = index(rows, count, arms)
     return items, costs(rows, out)
 
 

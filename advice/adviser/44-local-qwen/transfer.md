@@ -305,3 +305,35 @@ The recorded request times are rounded to milliseconds and overlap
 across the two slots. For aggregate generated tokens per second divide
 by elapsed wall time of the reader, including prefill and any stalls.
 Exclude the wait for earlier studies and the later offline verification.
+
+## Completed transfer
+
+[Counter summary](transfer-cost.json) · [Coverage and receipts](parallel.md#for-alice-qwen-finished-both-notebooks)
+
+The uninterrupted run started on 25 December at 20:05:27 UTC
+and took 17,503 seconds (4 h 51 min 43 s). The [preflight](transfer_size.py)
+counted 4,711,343 input tokens. Generation totalled 1,435,965
+tokens, including reasoning, or **82.04 generated tokens per
+wall second** combined across two slots. The longest request
+took 566.434 seconds during the [slow period](throughput.md).
+Do not add the two slots' overlapping request times as wall time.
+
+An initial offline replay checked every answer and both seals.
+Its two threads occasionally printed into the same line. The
+timing parser correctly rejected this interleaved output. For
+the counter comparison I repeated the offline replay using
+the same frozen reader version and [serialised printing only](transfer_replay_log.py).
+All 796 live and replayed group counters matched individually.
+No model requests were repeated. The original logs are intact.
+
+To reproduce against the original archive, copy the logging helper
+into a new private directory, put the archived reader directory first
+on PYTHONPATH and supply the recorded optical seal digest.
+
+```bash
+cp "$D/transfer_replay_log.py" "$WORK/replay.py"
+PYTHONPATH="$PINNED/$D" python -Bu "$WORK/replay.py" --source "$OPTICAL" \
+    --digest "$OPTICAL_DIGEST" --out "$QWEN_RUN" > "$WORK/replay.log"
+python -B "$D/transfer_cost.py" "$LIVE_LOG" "$WORK/replay.log" > "$WORK/cost.json"
+cmp "$D/transfer-cost.json" "$WORK/cost.json"
+```

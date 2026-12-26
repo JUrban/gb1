@@ -97,3 +97,31 @@ python -B notebook_checkpoint.py --root "$ROOT" --ledger "$LEDGER" --initial-qwe
 ```
 
 This specifies the procedure while the reader is still running.
+
+## For Alice, Qwen finished both notebooks
+
+**26 December, 00:57 UTC.** All 173 physical units are recorded
+and the replay passed. The [694 receipts](initial-qwen.json)
+were checked twice. These are local private readings. No reference,
+independent reading or manual transcription was used for this run.
+The comparison stays closed pending the independent first readings
+and contextual review. The 1927 and 1934 outputs have not been opened
+for research. Please keep any comparison data separate until then.
+
+| Notebook | Pages | Proposed rows | Qwen targets | Groups | Retries | Fallback rows |
+|---|---:|---:|---:|---:|---:|---:|
+| 1927 | 110 | 2,755 | 2,262 | 496 | 0 | 0 |
+| 1934 | 63 | 2,263 | 1,363 | 300 | 0 | 0 |
+
+All 796 groups were read and passed structural validation. The
+remaining 1,393 proposed rows carry the optical reading. The model
+was not asked to transcribe those rows in this stage. These counts
+say nothing about missing writing, the faithfulness of the optical
+reading or the correctness of a model change.
+
+[Status totals](transfer-status.json) · [Timing](transfer.md#completed-transfer)
+· [Procedure](transfer.md) · [Reader register](runs.csv)
+
+```bash
+python -B notebook_checkpoint.py --root "$ROOT" --ledger "$LEDGER" --initial-qwen --check initial-qwen.json
+```

@@ -1,0 +1,37 @@
+{
+  "seal_present": true,
+  "volumes": {
+    "A": {
+      "pages_written": 110,
+      "pages_planned": 110,
+      "groups_decided": 496,
+      "groups_pending": 0,
+      "retries": 0,
+      "rows": {
+        "read": 2262,
+        "validation": 0,
+        "invalid": 0,
+        "length": 0
+      },
+      "targets_pending": 0,
+      "fallback_rows": 0,
+      "unlinked_requests": 0
+    },
+    "B": {
+      "pages_written": 63,
+      "pages_planned": 63,
+      "groups_decided": 300,
+      "groups_pending": 0,
+      "retries": 0,
+      "rows": {
+        "read": 1363,
+        "validation": 0,
+        "invalid": 0,
+        "length": 0
+      },
+      "targets_pending": 0,
+      "fallback_rows": 0,
+      "unlinked_requests": 0
+    }
+  }
+}

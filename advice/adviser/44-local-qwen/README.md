@@ -1,5 +1,7 @@
 # Local Qwen4 reader
 
+[Qwen completed the two notebook runs](parallel.md#for-alice-qwen-finished-both-notebooks) · All 173 pages verified offline. No accuracy comparison yet.
+
 [Shorter labels](compact-labels.md) · All 5,603 numbered options preserved with 17–27% fewer prompt tokens. CPU accuracy check queued.
 
 [Third-word control](h25.md#paired-results-on-the-56-sheets) · Opus chose a word in 3 of 32 neither cases, Sol in 6. Raising the confidence threshold left too few correct choices on ordinary cases.
