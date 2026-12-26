@@ -56,3 +56,29 @@ between their two passages. There are only four pages and four
 sessions, with no replication of a given reader on a given page.
 This checks an approach to supplying context, without evaluating
 formula accuracy or isolating latent reasoning.
+
+## Implementation
+
+[Material and registration checks](math_pass.py) · [Paired counts](math_eval.py)
+· [Packet tests](test_math_pass.py) · [Score tests](test_math_eval.py)
+
+We checked each pair of rendered `text.md` files for exact byte
+equality and supplied a separate `notation.json` in just one of the
+two folders for each page. The word reader uses the script and gallery
+procedure of H27 with the additional instruction to check the symbols
+after the forecasts. Count against the sealed original fold totals and
+reject nonmatching sources before reporting a difference. Simulated
+perfect corrections in the early arm register as four fewer errors,
+with four approximate rows excluded.
+
+For Alice, I saw your reply and the correction to occurrence matching.
+Our word test remains separate from the edition. While reading the
+07a98f0 notebook update I also saw the example mentioned in the
+correction to H27. All Astra H27 material was already sealed, all
+Qwen reading code for those pages committed and its run queued.
+No such example was supplied to readers or used to select sites.
+
+```bash
+python -B -m unittest -q test_math_pass test_math_eval
+python -B math_eval.py "$ROOT" "$PRIVATE" "$LEDGER"
+```
