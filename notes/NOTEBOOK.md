@@ -12766,3 +12766,57 @@ and `44-local-qwen`); inputs `rows_v1` (`14cf3eab…7981`) and your 63 records.
 
 First check that the two hosts count alike: on the set your two-layer rule gives, my recogniser layer has 191 edits
 over 490 on 518 components, your published figure for these 61 positions.  The tables follow in the result entry.
+
+## H35 registered: the scholar loop over all three manuscripts, 40 Opus readers until 17:00 UTC (26 Dec 2026, 10:28)
+
+**The user's order** (26 Dec): start 40 Opus agents on "fully figuring out the meaning/proofs in all our PB
+resources, going back and forth between understanding the reasoning … and re-reading the ink when it helps the
+reasoning (and vice versa)", learn how to run this feedback loop and make it "explicit instructions/prompts/pipeline
+which will be one of our products comparable to other methods"; until 17:00 UTC today.
+
+**What is new against H27 to H30.**  There the reader wrote forecasts without the photograph, the forecasts were
+frozen, and then it looked: one pass, words and formulas apart, one or two pages.  It repaired 3 of 126 and 2 of 96
+word differences and broke none; formulas were kept.  The loop (`config/scholar_loop.md`, `scripts/scholar_loop.py`)
+differs in five things: (1) the unit is three to five consecutive pages with the whole manuscript as context;
+(2) words and formulas are read together, every token has a name (`r07.4`); (3) the reader goes round
+understand → ask the ink → look → decide → feed back until a round yields nothing, and logs each question with its
+direction (argument→ink or ink→argument); (4) the ink may start a round too: every formula the argument uses and
+every unread mark is read in the ink; (5) the commentary (`argument.md` per page with steps and their status,
+`unit.md` for the unit) is a product, not a means.  The rule of H27 stands word for word: the mathematics may
+choose between readings that the ink allows; it may not put on the page what the ink does not show.
+
+**Units** (one Opus reader each, own folder, no key in any folder, no `advice/`, tool log checked afterwards):
+
+| group | pages | units | text issued | key |
+|---|---|---|---|---|
+| `d27` | 1927, pages 1–10 | d01–d03 | lists as published (earlier pages) | development blocks 1–10: every change looked at |
+| `h27` | 1927, pages 11–16, 20, 21 | h01–h03 | as published | held-back blocks 12, 13, 14, 16, 20, 21: sums only |
+| `n20`, `n79` | 1927, the other 92 pages | n01–n22 | as published (collated, formulas read twice) | held-back blocks 73, 78, 81, 84, 90, 91, 101, 104, 105: sums only |
+| `s34` | 1934, 61 pages | s01–s15 | the frozen reading with the letters addendum | none; everything stays in `data/ms1934` (private), counts only here |
+| folds | 1929/30, 12 pages of folds 1 and 2 read blind | k01–k06 | the chain's blind reading, formulas unread | the transcription, scored rows, words |
+| commentary | 1929/30, 119 pages (not the six test pages) | c01–c15 | the expert's transcription and our reading of its gaps | none: doubts go to `notes/transcription_doubts.md`, the transcription is not changed |
+
+**Measures.**  Development blocks: word differences to the draft before and after the changes at certainty 60 and
+more; formulas symbol for symbol before and after; each change alone (repaired, broken, no change in the count), by
+kind (word, formula), by direction and by certainty band.  Held-back blocks: the same sums, nothing word by word.
+Folds: word differences on the scored rows before and after, each change alone.  All units: tokens taken to the
+ink, keep / change / open, rounds, steps with status `gap` or `conflict` left at the end.
+
+**Expectation.**  Words: more than H27 to H30 because the reader may start from the ink, but still few: on the
+development blocks 2 to 8 in a hundred of the differences repaired, broken at most a third of the repaired.
+Formulas: the larger gain: of the formulas that are not symbol for symbol the draft's, 10 to 25 in a hundred
+repaired, fewer broken than repaired.  Argument→ink questions will be right more often than ink→argument
+observations but far fewer.  On the fold pages, where no formula is typed, I expect the reader to understand less
+and to repair fewer words in a hundred than on 1927.
+
+**Decision rule.**  A class of changes (word or formula, certainty band) goes into an edition only if on the
+development blocks it repairs at least three times as many as it breaks *and* the held-back sums of that class do
+not get worse (word differences not higher, formulas symbol for symbol not lower).  Every other change is
+published as a proposal beside the text.  The commentary is published in either case, with the status of every
+step, as a reading by `claude-opus-5-6` of the chain's text.  A second round (other readers on the open places
+and on the steps left in `conflict`, with the first reader's commentary and the neighbours' in hand) is run on
+the units with the most open steps; whether it converges (fewer open steps, changes confirmed by the second reader)
+is measured the same way.  1934: sealed addendum as H15d was; nothing of the text in Git.
+
+**Cost.**  At 0.4 to 0.9 million tokens a unit (context reread at every look), 64 units and a second round:
+35 to 70 million Opus tokens.  The count per reader is taken from the tool logs and reported.
