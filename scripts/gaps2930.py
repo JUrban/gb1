@@ -107,11 +107,13 @@ def cmd_run(a):
     names, mapping, controls, summary = [], {}, [], []
     for page in want:
         d = page_data(page, man); kinds = line_kinds(d, image_formulas(page))
-        got = machine.load_page(page, "readings"); lines = got[0] if got else {}
-        work = {}
+        got = machine.load_page(page, a.readings); lines = got[0] if got else {}
+        work = {}; no_ink = 0
         for lid, k in sorted(kinds.items()):
             l = lines.get(lid)
             if k == "U":
+                if l and (l.get("corrected") or {}).get("emptied"):
+                    no_ink += 1; continue                  # the chain's image reader found no text of the row's own: the edition has no proposal there
                 work[lid] = " ".join(w["tok"] for w in machine.words_of(l, None, page, untranscribed=True)) if l else ""
             elif k == "F":
                 seen = (l.get("corrected") or {}).get("text") or l.get("lm_text") or "" if l else ""
@@ -160,7 +162,8 @@ def cmd_run(a):
         for sub in ("readings_corrected", "readings_corrected_layout_marked", "readings_corrected_layout_survive"):
             json.dump(dict(lines=out_lines), open(f"{a.out}/{sub}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False)
         names.append(dict(name=name)); mapping[name] = page
-        summary.append(dict(page=page, name=name, U=sum(kinds[l] == "U" for l in work), F=sum(kinds[l] == "F" for l in work), controls=len(chosen),
+        summary.append(dict(page=page, name=name, starting_text=a.readings, rows_without_ink_of_their_own=no_ink,
+                            U=sum(kinds[l] == "U" for l in work), F=sum(kinds[l] == "F" for l in work), controls=len(chosen),
                             marks=sum(t.count("¤") for t in work.values()), context_rows=len(trans) - len(chosen)))
     json.dump(names, open(f"{a.out}/pages.json", "w")); json.dump(dict(pages=mapping), open(f"{a.out}/map.json", "w"))
     json.dump(controls, open(f"{a.out}/controls.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
@@ -430,7 +433,10 @@ def cmd_publish(a):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0]); sub = ap.add_subparsers(dest="cmd", required=True)
-    p = sub.add_parser("run"); p.add_argument("out"); p.add_argument("--pages"); p.add_argument("--controls", type=int, default=2); p.add_argument("--seed", type=int, default=30); p.set_defaults(f=cmd_run)
+    p = sub.add_parser("run"); p.add_argument("out"); p.add_argument("--pages"); p.add_argument("--controls", type=int, default=2); p.add_argument("--seed", type=int, default=30); 
+    p.add_argument("--readings", default="readings_a1c", help="folder under data/ with the reading the rows start from: the edition's is readings_a1c "
+                   "(the chain of 25 Dec); the first run folder, G1, was built from `readings`, an older reading, by mistake")
+    p.set_defaults(f=cmd_run)
     p = sub.add_parser("groups"); p.add_argument("out"); p.add_argument("--rows", type=int, default=45); p.add_argument("--max-pages", type=int, default=4)
     p.add_argument("--skip", help="pages already done, comma-separated"); p.add_argument("--packets", type=int, help="exactly so many packets, evenly filled")
     p.set_defaults(f=cmd_groups)

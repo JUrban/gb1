@@ -11090,3 +11090,39 @@ page 83).
 four or more symbols that the readers produced, the share that is the transcription's, every
 other one counted as wrong until I have looked at it; both tables are published, the two kinds
 of word controls apart.  Registered before the full run starts.
+
+### 26 Dec 2026, 02:24: a mistake in the run folder found while the first wave ran: the shorthand rows started from an older reading
+
+*First wave:* packets 1 to 8 (pages 1 to 71 without the pilot's), 8 collators and 8 second
+formula readers, all 16 tool logs clean.
+
+*The mistake.*  `gaps2930.py run` took the starting words of the rows with shorthand from
+`data/readings`, the recogniser's reading of 23 Dec.  The edition is built from
+`data/readings_a1c`, the chain of 25 Dec (recogniser A1, text pass, look-again pass).  I found
+it when a rebuild of three edition pages with the builder's default folder did not reproduce the
+published pages (with `--readings=readings_a1c` it reproduces them byte for byte).  Counted over
+the 635 rows with shorthand: 595 have a proposal of the chain, and the starting words the
+packets had differ from it by 39.2 % of its words (word distance 1,296 against 3,303 words);
+the number of formula marks is the same in 420 of the 595 rows.  28 further rows are rows where
+the chain's image reader found no ink of the row's own, and the packets gave them all the same.
+*What it touches.*  Not the 675 formula-only rows, and not the formulas of any row: both formula
+readers worked on the same rows.  It touches the words: on the pilot's pages and the first
+wave's the collator checked and corrected a worse reading than the one the edition already has.
+The controls with "the chain's blind reading" did get the chain's reading, so they measure the
+collator on a better starting text than the work rows had; as controls of the formulas they
+stand, as controls of the word changes they do not speak for these pages.
+*What I do with it.*
+1. **Pilot and first wave (57 pages):** the edition keeps the chain's words.  The second pass
+   gives the formulas, put at the chain's formula marks by an alignment of the two word
+   sequences, and one more thing: where the collator, who never saw the chain's word, wrote
+   another word with its own certainty, the place is listed and the chain's word is printed as
+   doubtful.  The registered rule about taking the collators' word changes does not apply to
+   these pages.
+2. **Second wave (40 pages, 72 to 125 without the pilot's):** new run folder `data/gaps2930/G2`
+   from `readings_a1c` (`--readings`, now the default), new packets 9 to 15 (582 rows with 22
+   controls; 21 rows without ink of their own left out, page 119 has no row left).  Here the
+   collators' word changes apply to the edition's own reading and the registered rule decides
+   on them, counted on this wave's controls.
+*Expected for the merge on the first 57 pages:* in the rows where both readings have the same
+number of formula marks every formula finds its mark; in the others some formulas have to be
+placed between words by the alignment, and I will report how many.
