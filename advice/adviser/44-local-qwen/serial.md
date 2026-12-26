@@ -56,3 +56,17 @@ python -B serial_read.py replay --packet "$PACKET" --out "$FRESH"
 The live command requires a new output directory. Both passes share
 only the input plan and server. Replay checks each cache against the
 seal before recomputing the two answer lists offline.
+
+Use the following after the frozen serial answers and seal have
+also been hashed in `$FRESH/answers.sha256`, frozen first.
+
+```sh
+python -B serial_eval.py --packet "$PACKET" --out "$FRESH" --prior "$ORIGINAL" --control "$REPEAT"
+```
+
+The two concurrent panels were interleaved with other calls, so a
+wall time for their 48 selected requests alone is unavailable.
+Report the sum of individual request times for each panel and the
+wall duration of each complete serial pass. Count prompt tokens as
+reported by the server, including reused prefixes. A changed answer
+at the same prefix length is a descriptive check only.
