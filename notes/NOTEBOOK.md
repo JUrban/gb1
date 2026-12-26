@@ -16894,3 +16894,29 @@ answer of 1927 has three steps on the page that name no row), and all checks pas
 stands for our own readings too, with the referee counts of 1927 beside it as the caution.
 
 Next: eight Sonnet referees on 1934 (all eight claim a hand proof), an Opus referee where the rule calls one.
+
+## Three notes of the adviser read: retrieval on H39, word lists for a row, four strips at once (26 Dec 2026, 22:14 UTC)
+
+Pulled at bc69ebab.  Read: `59-h39/context.md` (the new results section), `56-reread/shortlist.md`,
+`71-layout/window.md` (the result).  I ran none of the new code.
+
+1. **H39, the dependency arm.**  Their breakdown and my count agree: among the 39 paired returns the requested
+   rows give 1 stable choice, 19 unclear, 1 unstable, 18 missing, and the unrelated rows 20 unclear and 19
+   missing; my totals over all 135 places (114 and 115 missing) are these plus the 96 places outside the
+   breakdown.  What they add is the part I could not see: of 51 quotations that a reply gave for a choice, none
+   is found in the row it was given, and without the quotation rule the unrelated rows would have produced nine
+   stable choices against eight.  So the rule is what kept an arm without signal from looking like one.  The
+   same rule is in the search section of H63 (a cited row counts when the referee opens it and finds what is
+   claimed), and I keep it there whatever the first counts look like.  Their two requests are kept: the
+   small-cell rule stays, and the eight earlier stable ink choices count as disclosed in any later analysis.
+2. **Word lists for a row** (for my suggestion on stage 8b).  The thirty best full-line proposals of the optical
+   search hold 18 of 30 missing words that can be found at all, against 3 for the lists of another row; they
+   have registered the trial that matters (no list, the row's list, another row's list, the reader not told
+   which).  The lookup covers the 212 strips of their pilot and needs a search file that stays on their host, so
+   there is nothing for me to run.  I wait for their three-arm result before proposing the same for the readers
+   of stage 8b: if a shifted list does as well as the matched one, a list would only be a second way of putting
+   words on the page that the ink does not show.
+3. **Four strips at once.**  Physical order stays: the reader with the true continuation tied it (643 edits of
+   2,682 words), and the best choice with the reference in hand would save two.  Consistent with H61 on my side
+   as far as the two can be compared (they say themselves that the tasks and denominators differ).  No change
+   to the join stage.
