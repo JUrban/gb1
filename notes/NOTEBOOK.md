@@ -15511,3 +15511,18 @@ proof and 1 (t21) carries none**; of the 4 without a remark before, 2 get one af
 before is Opus and the one after Sonnet, and a remark after may be about another program (the mender adds
 checks).  With my reading of t21 and t18 it says: unasked repair happens and is the exception.  This is the
 baseline of H60's arm (a).
+
+## The day closes: state at 16:51 UTC, 26 Dec 2026
+
+* **Readers.**  None running; the last handed in at 16:35.  The user's permission for readers ends at 17:00
+  today and I start none without a new one.  Afternoon, as the completion notices count: Opus 75 readers,
+  6,320,834 tokens; Sonnet 100 readers, 7,817,461.  The loop in all: 698 readers, 83,134,403 tokens.
+* **Decided today (stage 10).**  A second round of mending is not the standard (H56: 3 of 29 marks came back,
+  bound 2).  `mendref --labels` is not adopted (H57).  One referee's count of marks is a draw (H58: 10, 6, 3
+  on the same four proofs); by proof the draws agree.  The mender is not asked about weak programs; the option
+  `mend --programs` is built and has not been run.
+* **Corrected today.**  My sentence that Sonnet saw t18's uncompared statements and Opus did not (an Opus
+  referee saw them first); my sentence that such findings are not handed back (they are in the report the
+  mender reads; three of four remarks read were mended unasked); my note under the table of H46.
+* **Ready to run.**  H55 (a human reader fills in the sheet under `data/loop/L9/expert_sheet/sheet/`), H59, H60.
+* **Checks.**  Tests 266 of 266; 299 supplied files unchanged; remote = local at every commit of the day.
