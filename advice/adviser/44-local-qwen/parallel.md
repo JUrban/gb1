@@ -258,3 +258,23 @@ after saving the record. The separate note has SHA-256
 Include it in the source audit. The original parent, contextual record
 and receipt are unchanged. Further [image-only repeats](astra-repeat.md)
 have their own assignments and stay outside this comparison.
+
+### What changed after review?
+
+[Revision totals](context_delta.py) · [Synthetic checks](test_context_delta.py)
+
+Run only after the full source audit. Count changed regions by
+comparing the five editable fields with the original values, because
+a patch may restate an unchanged field. Keep new supplemental records
+out of that denominator. Distinguish changes to diplomatic text from
+changes only to notes, conjectures, role or confidence. Retain the
+direction of confidence changes. Separately count changes to the
+literal and word projections and formula counts under the primary
+parser. These figures describe revision activity. They include
+editorial and uncertain regions. They cannot establish correction
+accuracy or substitute for the primary comparison.
+
+```bash
+python -B -m unittest -q test_context_delta test_context_sources test_context_record
+python -B context_delta.py --root "$ROOT" --base "$BASE_REL" --ledger "$LEDGER"
+```
