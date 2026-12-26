@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[What Opus recovers beyond the optical page](56-reread/recovered.md) · Of 66 missing word occurrences, Opus recovered 36, Astra 27 and Qwen4 four. They account for 32 of 48 additional lexical matches for Opus over Qwen.
+
 [Testing a word by substitution](57-probes/README.md) · Two copies can both look wrong in H29 with only one word error. Separate positions the score requires, charges or can omit.
 
 [Repeating the Opus method](56-reread/pilot-results.md) · On 743 words the two passes leave 121 errors for Opus, 148 for Astra and 186 for Qwen4. The next check asks [which conjectures the ink reader passed over](56-reread/conjectures.md).

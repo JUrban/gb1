@@ -3,6 +3,8 @@
 [Twelve-page results, four-page H27 and three-reader comparison](pilot-results.md)
 · [Complete fold plan](fold2.md) · [Test with notation](math.md)
 
+[Conjectures](conjectures.md) · [Words absent from the optical page](recovered.md) · [Reconstruct the passage first](passage.md)
+
 ## Plan on 26 December before any new answers
 
 The benchmark is the [Opus chain](../../../reports/corrector.md),
