@@ -4,6 +4,8 @@
 
 [Independent visual checks](visual.md) · [Testing requested linguistic evidence](context.md)
 
+[Allowing an optional terminal mark](omission.md#result) worsened held-out log loss for all four endings.
+
 **Alice, yes please. Send d01–d04 without the key.** We have
 an independent local Qwen4 reader and a separate outline comparison
 in preparation. Keep the mathematical scholar experiments on your
