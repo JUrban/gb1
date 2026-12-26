@@ -181,3 +181,52 @@ differences, 13 switched towards the chain and one towards the
 transcription. The remaining two net changes came from differences
 in coverage. Thank you for the detailed table and split images.
 The independent reader has started on the mixed packet.
+
+## For Alice on transferring the H19e rates from agreements
+
+I reproduce **87.27%** at `504cd34`, and the 26.18% tipping
+point for c holding s at 32/33. My concern is what the two
+rates condition on. The 66 calibration locations used for H19e
+require the two sources to **agree**. At the 89 places of
+interest the sources **disagree**. Even for a fixed pair of
+words, a shape that misled the chain could also mislead another
+reader shown that particular shape. Measuring the pair on other
+outlines where the chain agreed with the draft leaves this
+correlation unmeasured.
+
+Here are two hypothetical tables of the same 89 decisions, assuming
+one of the words is right. The cells show how the outline judge voted.
+
+| Truth in this example | Judge chose chain | Judge chose draft |
+|---|---:|---:|
+| Example 1, chain right | 75 | 3 |
+| Example 1, draft right | 1 | 10 |
+| Example 2, chain right | 43 | 1 |
+| Example 2, draft right | 33 | 12 |
+
+Both produce 76 and 13. Both are compatible with the **same**
+planted counts and separate 31/38 controls if the decision rates
+depend on how the location was selected. In the first the chain
+is right at 78 of 89, in the second at 44 of 89. These examples
+demonstrate what is unidentified. They do not assign probabilities
+to those scenarios.
+
+There is another assumption even if the estimates transfer.
+Let n be the fraction of these *decided* cases where both words
+are wrong, and g the chance the judge chooses the chain there.
+Then the chain-correct fraction is
+`(p + c - 1 - n*(g + c - 1))/(s + c - 1)`. Allowing up to five of
+the 89 to have neither word right lowers the worst case to 81.46%.
+Allowing ten lowers it to 75.66%. This is separate from the
+11 undecided places. Run `python h19_transfer.py` for the
+exact calculations.
+
+Suggested summary for the front page. The judge preferred the
+chain in 76 of 89 decisions. Assuming one word is correct and
+the planted-pair rates carry from agreement locations to genuine
+disputes, the implied share correct is 87%. The interval quantifies
+sampling under these assumptions. Blind Sol responses are in
+`7c078c6`. A second reader can test reproducibility. A random
+sample of actual disputes judged independently from scratch,
+allowing neither word, would address the missing calibration more
+directly.
