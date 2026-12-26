@@ -1,0 +1,129 @@
+{
+  "ctc_adjusted": {
+    "counts": {
+      "choice": 133,
+      "missing": 2
+    },
+    "parent": "3bc54c12cef87f378408ea35d366da58c7169cb672bd41abcdc9901b5388e25d",
+    "sha256": "c8b6e9f1888d79acf5e74c94c6fa218fe5e0fc7e8f70fce5553d2e67f09ffc70"
+  },
+  "ctc_observed": {
+    "counts": {
+      "choice": 135
+    },
+    "parent": "3bc54c12cef87f378408ea35d366da58c7169cb672bd41abcdc9901b5388e25d",
+    "sha256": "4d7c29b08dbfefc490be2ab2cafef3b63878f0ba24fec0bb1bced950687d7cbc"
+  },
+  "ctc_shifted": {
+    "counts": {
+      "choice": 133,
+      "missing": 2
+    },
+    "parent": "3bc54c12cef87f378408ea35d366da58c7169cb672bd41abcdc9901b5388e25d",
+    "sha256": "94aa2a98062a37d40ca2d7d976036c65ecda545ec358481c717eb68ec23e71fc"
+  },
+  "prior_astra_both": {
+    "counts": {
+      "choice": 16,
+      "missing": 114,
+      "other": 5
+    },
+    "parent": "94cf4618fba22dda6b0c230a492593bc55809dc0a5224191e7503fcd70fb1e4b",
+    "sha256": "c051352c973b21e70f26666101f7d963e1ddc8c4b0066a34306c8f64ff75e618"
+  },
+  "prior_astra_current": {
+    "counts": {
+      "choice": 19,
+      "missing": 107,
+      "other": 9
+    },
+    "parent": "94cf4618fba22dda6b0c230a492593bc55809dc0a5224191e7503fcd70fb1e4b",
+    "sha256": "f04bc398b5fec237595854ab5c386f941c48b75425d690286e5871af3f7a8550"
+  },
+  "prior_astra_shifted": {
+    "counts": {
+      "missing": 125,
+      "other": 10
+    },
+    "parent": "94cf4618fba22dda6b0c230a492593bc55809dc0a5224191e7503fcd70fb1e4b",
+    "sha256": "3a1654f31f3c95402b5936175de20423bf2aed726e366f04034775f4ad4e3c83"
+  },
+  "prior_optical_both": {
+    "counts": {
+      "choice": 53,
+      "missing": 41,
+      "other": 41
+    },
+    "parent": "94cf4618fba22dda6b0c230a492593bc55809dc0a5224191e7503fcd70fb1e4b",
+    "sha256": "863931550838bb74f8cbae8c4785dd2bf9f764701d152f4a37249272aee623ea"
+  },
+  "prior_optical_current": {
+    "counts": {
+      "choice": 64,
+      "missing": 24,
+      "other": 47
+    },
+    "parent": "94cf4618fba22dda6b0c230a492593bc55809dc0a5224191e7503fcd70fb1e4b",
+    "sha256": "64d1b041fba8132c6b56b3fef2474f1cac5c188f758f968c0f4fcf941468de08"
+  },
+  "prior_optical_shifted": {
+    "counts": {
+      "choice": 1,
+      "missing": 128,
+      "other": 6
+    },
+    "parent": "94cf4618fba22dda6b0c230a492593bc55809dc0a5224191e7503fcd70fb1e4b",
+    "sha256": "a068b906cca015c74eb671fd169d501247695c37a9146da61853a1f7a71c6589"
+  },
+  "prior_strict_both": {
+    "counts": {
+      "choice": 58,
+      "missing": 40,
+      "other": 37
+    },
+    "parent": "94cf4618fba22dda6b0c230a492593bc55809dc0a5224191e7503fcd70fb1e4b",
+    "sha256": "5cb7bbdd38799817921799f1d6eb7e97e9cbf4a584524b3959603ac332b9d778"
+  },
+  "prior_strict_current": {
+    "counts": {
+      "choice": 69,
+      "missing": 23,
+      "other": 43
+    },
+    "parent": "94cf4618fba22dda6b0c230a492593bc55809dc0a5224191e7503fcd70fb1e4b",
+    "sha256": "e250fd635bdfc2a4800316c5cf1af08c3153312d8a38360bae6bc678033b1e20"
+  },
+  "prior_strict_shifted": {
+    "counts": {
+      "choice": 1,
+      "missing": 128,
+      "other": 6
+    },
+    "parent": "94cf4618fba22dda6b0c230a492593bc55809dc0a5224191e7503fcd70fb1e4b",
+    "sha256": "a068b906cca015c74eb671fd169d501247695c37a9146da61853a1f7a71c6589"
+  },
+  "template_adjusted": {
+    "counts": {
+      "choice": 41,
+      "missing": 94
+    },
+    "parent": "3bc54c12cef87f378408ea35d366da58c7169cb672bd41abcdc9901b5388e25d",
+    "sha256": "a2c216df19775bf37e7ddf3fad938d8892d197b7d02db9c6813e046ac8a6c344"
+  },
+  "template_observed": {
+    "counts": {
+      "choice": 41,
+      "missing": 94
+    },
+    "parent": "3bc54c12cef87f378408ea35d366da58c7169cb672bd41abcdc9901b5388e25d",
+    "sha256": "e708cd4fbd4c56eebd4999ea4375a26618edb49fa0b79a5052a1b87475f7c4ad"
+  },
+  "template_shifted": {
+    "counts": {
+      "choice": 41,
+      "missing": 94
+    },
+    "parent": "3bc54c12cef87f378408ea35d366da58c7169cb672bd41abcdc9901b5388e25d",
+    "sha256": "d6fc2f6c1ff84b2b86c5c6f15ffa1a886b664f79f566945765c504316d65f6ae"
+  }
+}
