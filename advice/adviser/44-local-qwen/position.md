@@ -150,3 +150,36 @@ rule and decision thresholds. Predict fewer gains than the previous
 F versus R signal. This is diagnostic only. The [22-page follow-up](selective1.md)
 has already rejected F versus R. Do not select either by pooling
 the familiar panels or launch a new GPU pass based on this check.
+
+### Selection by changes at fixed numbers
+
+[Replay and comparison](position_route.py) · [Counts](position-route-counts.json)
+
+Holding each number fixed changed which groups got the full GPU pass.
+Six of the nine pilot groups and 14 of the 24 fold 0 groups overlapped
+the original selection. The new rule saved fewer errors on both panels,
+as predicted. It failed the selection criteria on both.
+
+| Panel | F alone | Full | F vs R ranking | F vs B ranking | Saved / added vs F | Uniform mean | Uniform ties or wins |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Pilot | 68 | 66 | 65 | 66 | 3 / 1 | 66.94 | 39.37% |
+| Fold 0 | 191 | 188 | 187 | 190 | 3 / 2 | 189.50 | 71.88% |
+
+The new ranking gave 256 errors overall. The three unchanged controls
+gave 257 for disagreement, 255 for length and 259 for switches.
+Pilot usage was 76,629 prompt and 17,951 generated tokens, saving 35.0%
+of full generation. Fold 0 used 220,206 and 51,021, saving 44.7%.
+These are sums from cached calls. Reversing the list detects sensitivity
+to the display, with little evidence here that those calls deserve
+priority for review. Keep the existing default.
+
+Two offline replays matched byte for byte. Use the same private
+directories as above and in [the earlier test](selective-choice.md).
+
+```bash
+(cd "$D" && python -B -m unittest -q test_position_route test_selective_eval test_position_eval)
+python -B "$D/position_route.py" --packet "$PACKET" --choice "$CHOICE" \
+    --grouping "$TRIAGE" --selection "$SELECTION" --data "$DATA" \
+    --pilot "$PILOT" --later "$LATER" --position "$OUT" >"$OUT/route.json"
+cmp "$OUT/route.json" "$D/position-route-counts.json"
+```
