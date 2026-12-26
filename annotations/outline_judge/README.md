@@ -11,6 +11,13 @@ the judges were given; `items.tsv` in each folder lists the candidates A and B.
 | `set_a` | 1929/30, pages the recogniser had not seen (folds 1 and 2): 50 places where the finished chain differs from the transcription in the word, and 16 controls (chain and transcription agree; the other candidate is the recogniser's first word) | 66 |
 | `set_c` | the same pages: places drawn at random from the transcription alone where it has one word of such a pair; the other candidate is the pair's other word; 33 in each direction | 66 |
 
+**`set_b` (26 December): the rest.**  The 81 remaining places on the cross-validation pages (folds 0, 1 and 2)
+where the chain differs from the transcription in the word: 51 different, 30 where one word is part of the
+other; none is a control, so nothing in it has a known answer.  Same form, same pieces (`items`, `target`,
+`gallery`), four folders.  Its key is held back until an independent reader has answered or declined; sha256
+of the key: `ecaee4b2319c445ea6def38034d53d61d560186d9cf5250bd46b800be14eea66`.  Sources as in `MANIFEST.json`: 1929/30 only, no test page, no gallery outline from the
+target's own page (development page 89 is among the targets of fold 0).
+
 **Results** (`python scripts/outline_score.py` prints them from the files here).  Two readers of different
 make judged every sheet blind: three Opus judges a set (`claude-opus-5-6`, 229,165 and 194,782 tokens, each in
 a folder of its own; `answers_opus.tsv`), and the other worker's independent reader (gpt-6.2-sol, their run
