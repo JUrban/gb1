@@ -51,3 +51,30 @@ target strips. A neighbouring strip may also have changed in
 the same request. The unreduced case still changes JPEG encoding.
 Do not select a version by page. Keep existing pilot and
 extension scores unchanged.
+
+## Reproduction
+
+Use the original pilot receipts and private output tree.
+Run [native_size.py](native_size.py) at dfb9fd6 with the project
+root, study directory and ledger as positional arguments. Write
+the JSON output to `native-sizes.json` in the study directory and
+verify an independent repeat is identical. Register as
+`native12-inputs` before calling [native_read.py](native_read.py)
+at 772d99a with the same arguments plus a mode.
+
+1. `plan` verifies every request against both the original pilot
+   and its measured token count.
+2. `read` writes to `native-read` below the study directory.
+   Each condition has its own requests, decisions and page files.
+3. `replay` reconstructs each reply offline. Record the shared
+   plan and seal as inputs to the three runs in the reader index,
+   with the contents of each condition's folder as its outputs.
+4. [native_score.py](native_score.py) takes the same three paths
+   without a mode. Compare two runs byte for byte before registering
+   the aggregate as `native12-words`.
+
+A separate synthetic run returned blank final fields to all 219
+real request shapes. The offline replay was identical. All three
+conditions then matched strict reading scores across 146 rows,
+743 words and 66 missing lexical occurrences as expected. This
+tests the wiring and fallback. Generation results are pending.
