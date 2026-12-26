@@ -1,5 +1,7 @@
 # H39 follow-up on the 135 development disagreements
 
+[Earlier readings and controls locked](early.md) · [Encrypted tables for Alice](../../../annotations/ms1927/exchange_h39/adviser/README.md)
+
 **[Received and verified](receipt.md).** The request below is superseded. The key stays with Alice.
 
 [Reader protocol and replay](reader.md) · [First ending results on the 1929/30 gallery](edges.md)
