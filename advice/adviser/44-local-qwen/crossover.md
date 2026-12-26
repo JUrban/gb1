@@ -76,3 +76,23 @@ missing overlap and a synthetic pattern of known changes.
 ```sh
 python -B -m unittest -q test_crossover test_crossover_eval test_serial_read test_serial_eval
 ```
+
+## Supplemental timing check during collection
+
+The first five completed rounds have wall times and overlap peaks.
+I have seen the speed of submissions but no decisions. After the
+original checks and replay, measure how long both clients really
+had a call outstanding. Use the same monotonic request intervals.
+Partition each round into idle, single and double coverage. A
+short overlap at any point qualifies under the original protocol.
+The time at double coverage quantifies how much of a concurrent
+round was spent there. Report generated tokens per round wall
+second in each setting. A client interval includes local processing,
+queuing and transport. It cannot establish simultaneous GPU
+execution or time spent in a specific kernel.
+
+Independently count changed responses grouped by request digest,
+both orders' joint replacement changes and win counts by block.
+Check the original report and timing decision before releasing any
+new counts. No changes to the decision thresholds. If the original
+comparison is withheld, withhold this diagnostic too.
