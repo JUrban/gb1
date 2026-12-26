@@ -10637,3 +10637,33 @@ the reverse; and theirs split by its own certainty.  Next entry.
 
 Published: `KEY_set_n.json`, `answers_opus.tsv` in the three folders (both digests as announced),
 results in the folder README and in the report.
+
+## Where the two makes part: only in what they are unsure of (26 Dec 2026, 00:49)
+
+From the published answers, no new run.  The 118 real word differences (word division and the
+pairing fault left out), each judge's choices by its own certainty:
+
+| certainty | Opus: chain's / transcription's | independent reader: chain's / transcription's |
+|---|---|---|
+| 90 or over | 29 / 2 (94 %) | 51 / 16 (76 %) |
+| 75 to 89 | 31 / 12 (72 %) | 13 / 12 (52 %) |
+| under 75 | 24 / 9 (73 %) | 5 / 11 (31 %) |
+
+- Both at 90 or over: 30 places.  **Both for the chain's word 28, both for the transcription's 2,
+  disagreements 0.**
+- Of the 19 disagreements none has both at 90 or over (theirs is at 90 or over at 6, mine at 1).
+- Where mine left a place open (11) theirs chose the transcription's word 5 times, the chain's 3;
+  where theirs left one open (10) mine chose the chain's 5 times, the transcription's twice.
+- Known answers at 90 or over: mine 35 of 35 on set_c and 8 of 8 on set_n; theirs 44 of 45 and 13
+  of 13.  Below 90 theirs was 6 decoys to 3 true on set_n's ordinary sheets.
+
+So the two findings of tonight fit together.  The judges agree completely where both are sure, and
+there the chain's word is the outline's 28 times in 30.  They part in the decisions one of them is
+unsure of, and the unsure decisions of their reader are the ones that go to the transcription
+(below 90 it is 18 for the chain's word and 23 for the transcription's, where mine is 55 to 21).
+The share for all 118 places is therefore not fixed by either make; the share for the clear places
+is, as far as two makes and planted places can fix anything.  The transfer caveat stands: planted
+places are places of agreement.
+
+For the doubts file: its two lists already carry both certainties per place; the 28 are the rows
+with both at 90 or over.
