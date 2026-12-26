@@ -183,7 +183,23 @@ class Ask:
         return record["answer"]
 
 
-def bind_reader(folder, stage, server, context, preserve_spacing, profile):
+LOOK_OPTIONS = ("original_strips", "checks_first", "whole_page")
+
+
+def _look_options(stage, options):
+    """Keep inactive options out of historical reader identities."""
+    if options is None:
+        return {}
+    if (not isinstance(options, dict) or options.keys() - set(LOOK_OPTIONS)
+            or any(type(v) is not bool for v in options.values())):
+        raise ValueError("Invalid look options")
+    enabled = {k: True for k in LOOK_OPTIONS if options.get(k)}
+    if enabled and stage != "look":
+        raise ValueError("Original strips, checks first and whole page apply only to look passes")
+    return enabled
+
+
+def bind_reader(folder, stage, server, context, preserve_spacing, profile, look_options=None):
     """Pin new passes before inference. Old caches remain verifiable without relabelling."""
     path = folder / "local/reader.json"
     offline = isinstance(server, VerifyCache)
@@ -203,11 +219,14 @@ def bind_reader(folder, stage, server, context, preserve_spacing, profile):
     if not path.exists():
         if offline or any((folder / "local" / sub).is_dir() and any((folder / "local" / sub).glob("*.json"))
                           for sub in ("requests", "pages")):
+            if look_options:
+                raise ValueError("Cannot assign new look options to an unbound cache")
             if profile is not None:
                 raise ValueError("Cannot assign a profile to an existing or unbound cache")
             return None
     options = dict(alias=server.model, stage=stage, context=context, preserve_spacing=preserve_spacing,
                    seed=4441, temperature=0.0, reasoning_budget=getattr(server, "reasoning_budget", 0))
+    options.update(_look_options(stage, look_options))
     code = {name: hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()
             for name in ("qwen_local.py", f"qwen_{stage}.py")}
     if not path.exists():
@@ -229,7 +248,7 @@ def bind_reader(folder, stage, server, context, preserve_spacing, profile):
     return hashlib.sha256(raw).hexdigest()
 
 
-def read_one(folder, stage, page, server, context, preserve_spacing=False, reader_sha256=None):
+def read_one(folder, stage, page, server, context, preserve_spacing=False, reader_sha256=None, look_options=None):
     fn = f"p{page:03d}.json"
     out = folder / "answers" / fn
     stats = folder / "local" / "pages" / fn
@@ -248,7 +267,7 @@ def read_one(folder, stage, page, server, context, preserve_spacing=False, reade
         answer = qwen_layout.read_page(folder, page, ask)
     elif stage == "look":
         import qwen_look
-        answer = qwen_look.read_page(folder, page, ask)
+        answer = qwen_look.read_page(folder, page, ask, **(look_options or {}))
     else:
         raise ValueError("Unknown reader")
     record = dict(stage=stage, page=page, model=server.model, calls=ask.calls,
@@ -276,7 +295,7 @@ def selected_pages(folder, pages):
     return pages
 
 
-def planned_requests(stage, folder, pages, context):
+def planned_requests(stage, folder, pages, context, look_options=None):
     """Reuse the inference builders. Keep at most one page of images in memory."""
     if stage == "text":
         from qwen_text import text_groups
@@ -287,7 +306,7 @@ def planned_requests(stage, folder, pages, context):
     elif stage == "look":
         from qwen_look import look_groups
         for p in pages:
-            yield from look_groups(folder, p)
+            yield from look_groups(folder, p, **(look_options or {}))
     elif stage == "layout":
         from qwen_layout import layout_request
         for p in pages:
@@ -296,10 +315,11 @@ def planned_requests(stage, folder, pages, context):
         raise ValueError("Unknown reader")
 
 
-def check_context(stage, folder, server, pages=None, context="page"):
+def check_context(stage, folder, server, pages=None, context="page", *, look_options=None):
     """Count all planned requests including the generation reserve, without inference."""
     if stage != "text" and context != "page":
         raise ValueError("Group context applies only to text passes")
+    look_options = _look_options(stage, look_options)
     pages = selected_pages(folder, pages)
     server.check()
     window = server.request("/props")["default_generation_settings"]["n_ctx"]
@@ -309,7 +329,7 @@ def check_context(stage, folder, server, pages=None, context="page"):
     size = reader.text_size if stage == "text" else reader.image_size
     longest = total = calls = nrows = required = images = 0
     overflow = []
-    for targets, req in planned_requests(stage, folder, pages, context):
+    for targets, req in planned_requests(stage, folder, pages, context, look_options):
         _, n, limit = size(**req)
         nrows += len(targets)
         images += len(req["images"])
@@ -331,17 +351,20 @@ def check_text_context(folder, server, pages=None, context="page"):
     return check_context("text", folder, server, pages, context)
 
 
-def run(stage, folder, server, pages=None, context="page", jobs=1, preserve_spacing=False, profile=None):
+def run(stage, folder, server, pages=None, context="page", jobs=1, preserve_spacing=False, profile=None,
+        *, look_options=None):
     if jobs < 1 or jobs > 8:
         raise ValueError("Use one to eight simultaneous pages")
     if stage != "text" and (context != "page" or preserve_spacing):
         raise ValueError("Context and formula spacing apply only to text passes")
+    look_options = _look_options(stage, look_options)
     pages = selected_pages(folder, pages)
     server.check()
-    binding = bind_reader(folder, stage, server, context, preserve_spacing, profile)
+    binding = bind_reader(folder, stage, server, context, preserve_spacing, profile, look_options)
     start = time.monotonic()
     with concurrent.futures.ThreadPoolExecutor(max_workers=jobs) as pool:
-        results = list(pool.map(lambda p: read_one(folder, stage, p, server, context, preserve_spacing, binding), pages))
+        results = list(pool.map(lambda p: read_one(folder, stage, p, server, context, preserve_spacing,
+                                                   binding, look_options), pages))
     calls = [c for result in results for c in result["calls"]]
     if isinstance(server, VerifyCache):
         print(f"Verified {stage}: {len(results)} completed pages, {len(calls)} cached requests offline")
@@ -357,6 +380,9 @@ def arguments(parser):
     parser.add_argument("--pages", help="comma-separated prepared page numbers (default all)")
     parser.add_argument("--context", choices=("page", "group"), default="page", help="group is the text ablation")
     parser.add_argument("--jobs", type=int, default=1, help="concurrent pages, match server slots")
+    parser.add_argument("--original-strips", action="store_true", help="send prepared row JPEGs unchanged (look only)")
+    parser.add_argument("--checks-first", action="store_true", help="request evidence before final wording (look only)")
+    parser.add_argument("--whole-page", action="store_true", help="supply the current page reading for context (look only)")
     parser.add_argument("--preserve-formula-spacing", action="store_true",
                         help="text only: keep detached punctuation after formula markers")
     parser.add_argument("--reasoning-budget", type=int, default=0, help="optional extra inference tokens per request (default off)")
@@ -373,6 +399,7 @@ def arguments(parser):
 
 def main(a):
     pages = [int(p) for p in a.pages.split(",")] if a.pages is not None else None
+    look_options = {k: getattr(a, k, False) for k in LOOK_OPTIONS}
     client = VerifyCache if a.verify_cache else Server
     if a.timeout <= 0:
         raise ValueError("Expected a positive socket timeout")
@@ -380,13 +407,15 @@ def main(a):
     if a.check_context:
         if a.step != "text" and a.preserve_formula_spacing:
             raise ValueError("Formula spacing applies only to text passes")
-        report = check_context(a.step, a.out / "passes" / a.step, server, pages, a.context)
+        report = check_context(a.step, a.out / "passes" / a.step, server, pages, a.context,
+                               look_options=look_options)
         print(json.dumps(report, indent=2))
         if report["oversized_requests"]:
             raise SystemExit("Some requests exceed the active context window")
         return
     profile = decode(a.reader_profile.read_bytes()) if a.reader_profile else None
-    run(a.step, a.out / "passes" / a.step, server, pages, a.context, a.jobs, a.preserve_formula_spacing, profile)
+    run(a.step, a.out / "passes" / a.step, server, pages, a.context, a.jobs, a.preserve_formula_spacing, profile,
+        look_options=look_options)
 
 
 if __name__ == "__main__":

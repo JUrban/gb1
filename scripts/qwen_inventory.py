@@ -4,7 +4,7 @@ from hashlib import sha256
 from pathlib import Path
 import re
 
-from scripts.qwen_local import decode
+from scripts.qwen_local import LOOK_OPTIONS, decode
 from scripts.qwen_sources import packet
 
 STAGES = ("layout", "text", "look")
@@ -29,8 +29,10 @@ def metadata(folder, stage):
                 not re.fullmatch("[0-9a-f]{64}", str(profile.get("weights_sha256", "")))):
             raise ValueError(f"Invalid {stage} profile")
         profile = {k: v for k, v in profile.items() if k in PROFILE and isinstance(v, str)}
-    return dict(reader_sha256=sha256(raw).hexdigest(), id=item["id"],
-                settings={k: v for k, v in options.items() if k in SETTINGS and type(v) in (str, bool, int, float)},
+    settings = {k: v for k, v in options.items() if k in SETTINGS and type(v) in (str, bool, int, float)}
+    if stage == "look":
+        settings.update({k: True for k in LOOK_OPTIONS if options.get(k) is True})
+    return dict(reader_sha256=sha256(raw).hexdigest(), id=item["id"], settings=settings,
                 code={k: item["code"][k] for k in ("qwen_local.py", f"qwen_{stage}.py")}, profile=profile)
 
 

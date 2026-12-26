@@ -1,5 +1,9 @@
 # Independent Bernays research
 
+[Qwen image controls](56-reread/options.md) · The local command can now compare whole-page context, original strips and evidence-first replies. Existing requests stay identical with the switches off.
+
+[Does a confirmation mean the word is right?](56-reread/checks.md) · On twelve pages 50 of 171 uniquely located confirmations conflict with every minimum word alignment. [Adding a second gallery](56-reread/ink_search.md) presents seven missing word occurrences versus two in the shifted control, with transcription scores still pending.
+
 [What Opus recovers beyond the optical page](56-reread/recovered.md) · Of 66 missing word occurrences, Opus recovered 36, Astra 27 and Qwen4 four. They account for 32 of 48 additional lexical matches for Opus over Qwen.
 
 [Testing a word by substitution](57-probes/README.md) · Two copies can both look wrong in H29 with only one word error. Separate positions the score requires, charges or can omit.

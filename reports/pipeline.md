@@ -239,6 +239,21 @@ before using them to rearrange rows. The [four-page development results](../advi
 give a first indication of text accuracy. Local confidence values remain provisional. An image confirmation
 alone adds no confidence credit for this reader following the [wrong-strip check](../advice/adviser/44-local-qwen/foil.md).
 
+Three experimental switches work independently on the local image pass.
+`--whole-page` supplies the current reading across the page and asks the reader to
+check rival interpretations against the target ink. `--original-strips` sends the
+prepared JPEGs unchanged, including any metadata. `--checks-first` puts checks before
+the final text in each row's response schema. The usual edit checks still apply.
+The [development study](../advice/adviser/56-reread/options.md) describes the
+differences from the research readers. Use a fresh prepared look pass for a new
+configuration and repeat the same switches for preflight, reading and replay.
+
+```bash
+python pipeline.py local look --out OUT --whole-page --original-strips --checks-first --reasoning-budget 2048 --check-context
+python pipeline.py local look --out OUT --whole-page --original-strips --checks-first --reasoning-budget 2048
+python pipeline.py local look --out OUT --whole-page --original-strips --checks-first --reasoning-budget 2048 --verify-cache
+```
+
 Use `python pipeline.py readers --out OUT` for a read-only [inventory of local readers](../advice/adviser/44-local-qwen/provenance.md#look-up-an-existing-run).
 It shows which packets supplied corrected pages, including rows routed across page boundaries,
 and flags edited or missing answers. For model hashes and run names supply a reader profile

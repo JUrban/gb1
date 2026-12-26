@@ -224,11 +224,12 @@ def _object(properties: dict) -> dict:
     return {"type": "object", "properties": properties, "required": list(properties), "additionalProperties": False}
 
 
-def _schema(page: int, rows: list[Row]) -> dict:
+def _schema(page: int, rows: list[Row], *, checks_first=False) -> dict:
     text = {"type": "string"}
     check = _object({"word": text, "verdict": {"type": "string", "enum": list(VERDICTS)},
                      "to": text, "seen": text, "sure": {"type": "integer", "minimum": 0, "maximum": 100}})
-    row = _object({"final": text, "checks": {"type": "array", "items": check}})
+    checks = {"type": "array", "items": check}
+    row = _object({"checks": checks, "final": text} if checks_first else {"final": text, "checks": checks})
     return _object({"page": {"type": "integer", "enum": [page]}, "rows": _object({r.key: row for r in rows})})
 
 
@@ -316,7 +317,18 @@ def _prompt(page: int, rows: list[Row], positions: list[int], examples: list[tup
     return "\n\n".join(parts)
 
 
-def look_groups(folder: Path, page: int):
+def _strip(path: Path, original: bool) -> bytes:
+    if not original:
+        return _jpeg(_thumbnail(path, ROW_SIZE))
+    data = path.read_bytes()
+    with Image.open(BytesIO(data)) as image:
+        if image.format != "JPEG":
+            raise ValueError("Original row strips must be prepared JPEGs")
+        image.verify()
+    return data
+
+
+def look_groups(folder: Path, page: int, *, original_strips=False, checks_first=False, whole_page=False):
     """Yield the actual row and gallery batches without asking for an answer."""
     root = folder.resolve()
     stem = f"p{page:03d}"
@@ -325,6 +337,13 @@ def look_groups(folder: Path, page: int):
     if path is None:
         raise FileNotFoundError(root / relative)
     rows = _parse_page(path.read_text(encoding="utf-8"), page)
+    prefix = ""
+    if whole_page:
+        # Use only the blind working text. In particular, never quote known rows.
+        current = "\n".join(f"{r.key} {r.now}" for r in rows if r.now)
+        prefix = ("Follow the argument across the page. Consider which rival wording would change "
+                  "the reasoning, then check what distinguishes it in the target ink. "
+                  "Context alone cannot justify a change.\nCurrent reading of the page\n" + current + "\n\n")
     gallery = _gallery_index(root, page)
     targets = []
     missing = 0
@@ -345,22 +364,23 @@ def look_groups(folder: Path, page: int):
         positions = [pos for pos, _ in batch]
         batch_rows = [rows[pos] for pos in positions]
         examples = _gallery_examples(root, batch_rows, gallery)
-        images = [_jpeg(_thumbnail(image, ROW_SIZE)) for _, image in batch]
+        images = [_strip(image, original_strips) for _, image in batch]
         if examples:
             images.append(_gallery_sheet(examples))
-        # At a 16 px token stride, a full batch plus gallery uses at most 3276
-        # image tokens before model-specific framing tokens.
+        # The default 1440 x 160 strips and gallery use at most 3276 image
+        # tokens at a 16 px stride. Preflight original strips on the model.
         tag = f"look-{stem}-r{batch_rows[0].key}-{batch_rows[-1].key}"
-        yield batch_rows, dict(system=SYSTEM, prompt=_prompt(page, rows, positions, examples), images=images,
-                               schema=_schema(page, batch_rows), max_tokens=512 + 384 * len(batch_rows), tag=tag)
+        yield batch_rows, dict(system=SYSTEM, prompt=prefix + _prompt(page, rows, positions, examples), images=images,
+                               schema=_schema(page, batch_rows, checks_first=checks_first),
+                               max_tokens=512 + 384 * len(batch_rows), tag=tag)
 
 
-def read_page(folder: Path, page: int, ask: Callable) -> dict:
+def read_page(folder: Path, page: int, ask: Callable, **look_options) -> dict:
     """Use only one page's prepared look material and return an image-pass answer."""
     stem = f"p{page:03d}"
     reviewed = {}
     fallbacks = Counter()
-    for batch_rows, request in look_groups(folder, page):
+    for batch_rows, request in look_groups(folder, page, **look_options):
         answers = _check_shapes(ask(**request), page, batch_rows, request["tag"])
         for row in batch_rows:
             answer, reason = _validate_row(row, answers[row.key])
