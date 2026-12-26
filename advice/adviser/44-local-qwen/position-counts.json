@@ -1,0 +1,343 @@
+{
+  "panels": {
+    "pilot": {
+      "all": {
+        "rows": 76,
+        "switches": {
+          "forward": 23,
+          "top": 13,
+          "bottom": 40,
+          "reverse": 49
+        },
+        "pairs": {
+          "order_one": {
+            "away": 19,
+            "back": 2,
+            "other": 8,
+            "changed": 29,
+            "net": 17,
+            "points": 22.3684
+          },
+          "order_last": {
+            "away": 36,
+            "back": 0,
+            "other": 3,
+            "changed": 39,
+            "net": 36,
+            "points": 47.3684
+          },
+          "number_top": {
+            "away": 1,
+            "back": 11,
+            "other": 3,
+            "changed": 15,
+            "net": -10,
+            "points": -13.1579
+          },
+          "number_bottom": {
+            "away": 10,
+            "back": 1,
+            "other": 5,
+            "changed": 16,
+            "net": 9,
+            "points": 11.8421
+          }
+        },
+        "order_pp": 34.8684,
+        "number_pp": -0.6579,
+        "interaction_pp": 25.0,
+        "larger": "order"
+      },
+      "scored_targets": {
+        "rows": 56,
+        "switches": {
+          "forward": 19,
+          "top": 9,
+          "bottom": 27,
+          "reverse": 33
+        },
+        "pairs": {
+          "order_one": {
+            "away": 10,
+            "back": 2,
+            "other": 5,
+            "changed": 17,
+            "net": 8,
+            "points": 14.2857
+          },
+          "order_last": {
+            "away": 24,
+            "back": 0,
+            "other": 2,
+            "changed": 26,
+            "net": 24,
+            "points": 42.8571
+          },
+          "number_top": {
+            "away": 0,
+            "back": 10,
+            "other": 2,
+            "changed": 12,
+            "net": -10,
+            "points": -17.8571
+          },
+          "number_bottom": {
+            "away": 7,
+            "back": 1,
+            "other": 1,
+            "changed": 9,
+            "net": 6,
+            "points": 10.7143
+          }
+        },
+        "order_pp": 28.5714,
+        "number_pp": -3.5714,
+        "interaction_pp": 28.5714,
+        "larger": "order"
+      },
+      "scored": 61,
+      "words": 420,
+      "errors": {
+        "first": 76,
+        "forward": 68,
+        "top": 70,
+        "bottom": 78,
+        "reverse": 78
+      },
+      "usage": {
+        "forward": {
+          "requests": 4,
+          "retries": 0,
+          "failed": 0,
+          "output": 499,
+          "prompt": 17113
+        },
+        "reverse": {
+          "requests": 4,
+          "retries": 0,
+          "failed": 0,
+          "output": 462,
+          "prompt": 17113
+        },
+        "top": {
+          "requests": 4,
+          "retries": 0,
+          "failed": 0,
+          "prompt": 17113,
+          "output": 388
+        },
+        "bottom": {
+          "requests": 4,
+          "retries": 0,
+          "failed": 0,
+          "prompt": 17113,
+          "output": 499
+        }
+      },
+      "relative": {
+        "forward": {
+          "saved": 8,
+          "helped": 11,
+          "harmed": 4,
+          "ties": 46,
+          "gross_saved": 12,
+          "gross_cost": 4
+        },
+        "top": {
+          "saved": 6,
+          "helped": 6,
+          "harmed": 1,
+          "ties": 54,
+          "gross_saved": 7,
+          "gross_cost": 1
+        },
+        "bottom": {
+          "saved": -2,
+          "helped": 8,
+          "harmed": 8,
+          "ties": 45,
+          "gross_saved": 9,
+          "gross_cost": 11
+        },
+        "reverse": {
+          "saved": -2,
+          "helped": 10,
+          "harmed": 11,
+          "ties": 40,
+          "gross_saved": 11,
+          "gross_cost": 13
+        }
+      }
+    },
+    "fold0": {
+      "all": {
+        "rows": 213,
+        "switches": {
+          "forward": 69,
+          "top": 71,
+          "bottom": 107,
+          "reverse": 130
+        },
+        "pairs": {
+          "order_one": {
+            "away": 57,
+            "back": 19,
+            "other": 23,
+            "changed": 99,
+            "net": 38,
+            "points": 17.8404
+          },
+          "order_last": {
+            "away": 73,
+            "back": 14,
+            "other": 26,
+            "changed": 113,
+            "net": 59,
+            "points": 27.6995
+          },
+          "number_top": {
+            "away": 14,
+            "back": 12,
+            "other": 6,
+            "changed": 32,
+            "net": 2,
+            "points": 0.939
+          },
+          "number_bottom": {
+            "away": 44,
+            "back": 21,
+            "other": 28,
+            "changed": 93,
+            "net": 23,
+            "points": 10.7981
+          }
+        },
+        "order_pp": 22.77,
+        "number_pp": 5.8685,
+        "interaction_pp": 9.8592,
+        "larger": "order"
+      },
+      "scored_targets": {
+        "rows": 81,
+        "switches": {
+          "forward": 31,
+          "top": 33,
+          "bottom": 39,
+          "reverse": 49
+        },
+        "pairs": {
+          "order_one": {
+            "away": 16,
+            "back": 8,
+            "other": 9,
+            "changed": 33,
+            "net": 8,
+            "points": 9.8765
+          },
+          "order_last": {
+            "away": 22,
+            "back": 6,
+            "other": 12,
+            "changed": 40,
+            "net": 16,
+            "points": 19.7531
+          },
+          "number_top": {
+            "away": 6,
+            "back": 4,
+            "other": 1,
+            "changed": 11,
+            "net": 2,
+            "points": 2.4691
+          },
+          "number_bottom": {
+            "away": 16,
+            "back": 6,
+            "other": 7,
+            "changed": 29,
+            "net": 10,
+            "points": 12.3457
+          }
+        },
+        "order_pp": 14.8148,
+        "number_pp": 7.4074,
+        "interaction_pp": 9.8765,
+        "larger": null
+      },
+      "scored": 97,
+      "words": 545,
+      "errors": {
+        "first": 201,
+        "forward": 191,
+        "top": 195,
+        "bottom": 194,
+        "reverse": 195
+      },
+      "usage": {
+        "forward": {
+          "requests": 16,
+          "retries": 0,
+          "failed": 0,
+          "output": 1205,
+          "prompt": 58695
+        },
+        "reverse": {
+          "requests": 16,
+          "retries": 0,
+          "failed": 0,
+          "output": 1239,
+          "prompt": 58695
+        },
+        "top": {
+          "requests": 16,
+          "retries": 0,
+          "failed": 0,
+          "prompt": 58695,
+          "output": 1130
+        },
+        "bottom": {
+          "requests": 16,
+          "retries": 0,
+          "failed": 0,
+          "prompt": 58695,
+          "output": 1143
+        }
+      },
+      "relative": {
+        "forward": {
+          "saved": 10,
+          "helped": 12,
+          "harmed": 2,
+          "ties": 83,
+          "gross_saved": 12,
+          "gross_cost": 2
+        },
+        "top": {
+          "saved": 6,
+          "helped": 11,
+          "harmed": 5,
+          "ties": 81,
+          "gross_saved": 11,
+          "gross_cost": 5
+        },
+        "bottom": {
+          "saved": 7,
+          "helped": 12,
+          "harmed": 8,
+          "ties": 77,
+          "gross_saved": 16,
+          "gross_cost": 9
+        },
+        "reverse": {
+          "saved": 6,
+          "helped": 14,
+          "harmed": 13,
+          "ties": 70,
+          "gross_saved": 20,
+          "gross_cost": 14
+        }
+      }
+    }
+  },
+  "larger": "order"
+}

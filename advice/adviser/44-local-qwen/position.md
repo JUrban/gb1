@@ -100,3 +100,53 @@ replay to reject it.
 python -B "$D/position_eval.py" --packet "$PACKET" --original "$CHOICE" \
     --out "$OUT" --data "$DATA" --pilot "$RUN"
 ```
+
+## Result on 26 December
+
+**List order had the larger effect on both panels.** My prediction
+about the preference for label 1 failed. Reversing the physical
+order while leaving each number attached to its original spelling
+raised the switch rate by an average of 34.87 points on the pilot
+and 22.77 on fold 0. Changing numbers alone moved it by −0.66 and
+5.87 points respectively.
+
+[Full counts and paired changes](position-counts.json)
+
+| Panel | Fixed number 1, B−F | Fixed number K, R−T | Fixed top, T−F | Fixed bottom, R−B | Interaction |
+|---|---:|---:|---:|---:|---:|
+| Pilot, 76 decisions | +22.37 | +47.37 | −13.16 | +11.84 | +25.00 |
+| Fold 0, 213 decisions | +17.84 | +27.70 | +0.94 | +10.80 | +9.86 |
+
+These are percentage points. At fixed label 1, 29 and 99 actual
+strings changed, including eight and 23 moves between non-first
+choices. At fixed label K, 39 and 113 strings changed. The large
+interaction on the pilot cautions against interpreting the main
+effect as a universal preference for the top option.
+
+| Panel | Arm | Left first | Gross saved / added | Errors | Prompt | Generated |
+|---|---|---:|---:|---:|---:|---:|
+| Pilot | F | 23 | 12 / 4 | 68 | 17,113 | 499 |
+| Pilot | T | 13 | 7 / 1 | 70 | 17,113 | 388 |
+| Pilot | B | 40 | 9 / 11 | 78 | 17,113 | 499 |
+| Pilot | R | 49 | 11 / 13 | 78 | 17,113 | 462 |
+| Fold 0 | F | 69 | 12 / 2 | 191 | 58,695 | 1,205 |
+| Fold 0 | T | 71 | 11 / 5 | 195 | 58,695 | 1,130 |
+| Fold 0 | B | 107 | 16 / 9 | 194 | 58,695 | 1,143 |
+| Fold 0 | R | 130 | 20 / 14 | 195 | 58,695 | 1,239 |
+
+Against 76 errors on 420 pilot words and 201 on 545 fold 0 words,
+F gave the fewest errors on both panels. All 80 calls succeeded
+without retries or fallback. Both offline evaluations agreed.
+The sessions ran at different times.
+
+### Next offline check
+
+As registered, use F versus B, holding the original spelling numbers
+fixed. Replace only the reversal signal of the [earlier selection
+test](selective-choice.md). Keep F as the default output and compare
+against the existing full calls and the same three controls on the
+same 20 pages. Charge both short orders. Use the same quota, tie
+rule and decision thresholds. Predict fewer gains than the previous
+F versus R signal. This is diagnostic only. The [22-page follow-up](selective1.md)
+has already rejected F versus R. Do not select either by pooling
+the familiar panels or launch a new GPU pass based on this check.
