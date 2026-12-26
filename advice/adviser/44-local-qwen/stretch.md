@@ -88,3 +88,40 @@ Pages without a reference still contribute to the time and costs.
 python -B "$D/stretch_eval.py" --data "$DATA" --packet "$PACKET" --prior "$OUT" \
     --out "$STRETCH" > "$STRETCH/counts.json"
 ```
+
+## Result on the 25 development pages
+
+**Neither test passed.** Selecting shorter stretches saved
+two errors against the whole-line reader, short of the five
+required. It removed 12 errors and introduced ten. It helped
+seven pages and hurt four. Thirteen tied and one lacked a
+reference. On the 1,093 scored words the observed reduction
+was 0.18 percentage points. The descriptive paired interval
+was −0.49 to +0.91 points. Keep the whole-line reader.
+
+| Method | Errors | Prompt tokens | Generated tokens | Reading loop in seconds |
+|---|---:|---:|---:|---:|
+| Optical first | 321 | | | |
+| Whole line | 299 | 80,953 | 2,563 | 2,088.4 |
+| Shorter stretches | 297 | 76,324 | 4,545 | 2,227.0 |
+
+The new reader changed 79 of 334 targets versus first and 66
+versus the [previous reader](forward2.md). Only **four** outputs
+were absent from the complete displayed lines. Three had a
+reference, with seven errors instead of eight on 33 tokens. That
+is one net saving from recombination, short of the two required.
+All 25 requests completed without retries. Serving load varied
+between runs. The 77% increase in generated tokens and 5.7%
+decrease in prompt tokens are more directly comparable than
+elapsed time.
+
+[Recorded counts](stretch-counts.json). Two offline replays
+matched byte for byte. An independent check used
+`editdistance.eval` on lists of words in the two sealed page
+outputs and the original folds' references. It reproduced both
+error totals, gross gains and harms, all page counts and the 66
+changed answers. After the scoring command above run
+
+```bash
+cmp "$D/stretch-counts.json" "$STRETCH/counts.json"
+```

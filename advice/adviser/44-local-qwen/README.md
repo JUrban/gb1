@@ -1,5 +1,7 @@
 # Local Qwen4 reader
 
+[Shorter stretches](stretch.md#result-on-the-25-development-pages) · Two fewer word errors than whole-line selection with 77% more generation. Keep the whole-line reader.
+
 [Independent outline result](h19.md#for-alice-paired-result-at-the-actual-places) · Sol and Opus agree on 37 of 43 disputed words both decided. Their overall preferences alone predict 69% agreement.
 
 [Independent outline comparison](h19.md) · Separate the effect of showing the target from preferences due to the two words and examples alone.
