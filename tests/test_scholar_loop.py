@@ -337,3 +337,11 @@ def test_referee_scorer_counts_the_columns_of_an_argued_matter():
         assert k[h + "the reader's verdict is the right word: yes"] == 1 and k[h + "steps said not to follow from what they cite"] == 1
         assert (k[h + "steps where the reader says: yes"], k[h + "steps where the reader says: in part"], k[h + "steps where the reader says: no"], k[h + "steps where the reader says: not applicable (supplied)"]) == (1, 1, 1, 1)
         assert h + "steps on which the result is said to rest" not in k and c["each"][0]["right_word"] == "yes"
+
+
+def test_a_formula_stands_elsewhere_only_as_a_formula_of_its_own():
+    text = "Text mit A und $A \\to B$, dann $(A \\to B) \\to C$ und noch $A\\to B$. Ein Abschnitt."
+    assert SL.stands_elsewhere("$A \\to B$.", text) == (2, 1)
+    assert SL.stands_elsewhere("$A$", text) == (0, 3)                 # the letter A in running text is no formula
+    assert text.count("A") == 5                                       # what the count of the bare string would have said
+    assert SL.stands_elsewhere("$X$", text) == (0, 0)

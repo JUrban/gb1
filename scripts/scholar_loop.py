@@ -21,7 +21,7 @@ them.  Nothing but `score1927` and `scorefolds` opens a transcription.
 """
 from __future__ import annotations
 
-import argparse, collections, difflib, json, os, random, re, shutil, subprocess, sys, types
+import argparse, collections, difflib, glob, json, os, random, re, shutil, subprocess, sys, types
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [os.path.join(HERE, "scripts"), os.path.join(HERE, "src"), HERE, os.path.join(HERE, "scripts", "ms1927"), os.path.join(HERE, "scripts", "ms1934")]
@@ -676,9 +676,19 @@ def mask_formulas(a, reader, u, rd, rng):
         open(f"{rd}/whole.md", "w", encoding="utf-8").write(whole)
     rest = (whole or "") + "".join(open(f"{rd}/{pg['pid']}/text.md", encoding="utf-8").read() for pg in u["pages"])
     for x in done:                                               # does the same formula still stand somewhere the reader can see?
-        x["elsewhere"] = rest.count(bare(x))
+        x["elsewhere"] = rest.count(bare(x))                     # as registered for H44: the bare string anywhere in the text
+        x["elsewhere_as_a_formula"], x["elsewhere_inside_a_longer_formula"] = stands_elsewhere(x["original"], rest)
     os.makedirs(f"{a.out}/masks", exist_ok=True); json.dump(done, open(f"{a.out}/masks/{reader}.json", "w"), indent=1, ensure_ascii=False)
     return done
+
+
+def stands_elsewhere(formula, text):
+    """How often a formula stands in a text as a formula of its own, and how often inside a longer one: the
+    formulas of the text are what stands between dollar signs, compared without blanks.  (A count of the bare
+    string in the text counts a short formula wherever its letters occur.)"""
+    b = re.sub(r"\s+", "", formula.strip().strip(".,;:").strip("$").strip())
+    fs = [re.sub(r"\s+", "", m) for m in re.findall(r"\$([^$]+)\$", text)]
+    return sum(f == b for f in fs), sum(b in f and f != b for f in fs) if b else 0
 
 
 def cmd_maskfscore(a):
@@ -726,6 +736,11 @@ def cmd_maskfscore(a):
             if res2 != "nothing written" and cert is not None and keykind == "a formula as typed":
                 T[f"second count | the hidden token is a formula as typed | certainty " + ("95 and more" if cert >= 95 else "below 95") + f" | {res2}"] += 1
             T[res] += 1; T[f"{res} | " + ("stands elsewhere in the folder" if x.get("elsewhere") else "stands nowhere else")] += 1
+            # the same question asked exactly (added 26 Dec 2026; the count above stays as registered): from the folder as the reader had it
+            texts = [f"{rd}/whole.md"] + sorted(glob.glob(f"{rd}/page*/text.md")) + sorted(glob.glob(f"{rd}/p*/text.md"))
+            rest = "".join(open(f, encoding="utf-8", errors="replace").read() for f in dict.fromkeys(texts) if os.path.exists(f))
+            own, inside = stands_elsewhere(x["original"], rest)
+            T[f"exact count | {res} | " + ("stands elsewhere as a formula of its own" if own else "stands elsewhere only inside a longer formula" if inside else "stands nowhere else as a formula")] += 1
             T[f"{res} | " + ("5 to 9 signs" if x["signs"] < 10 else "10 to 19 signs" if x["signs"] < 20 else "20 signs and more")] += 1
             if cert is not None and res != "nothing written":
                 T[f"{res} | certainty " + ("95 and more" if cert >= 95 else "85 to 94" if cert >= 85 else "below 85")] += 1
