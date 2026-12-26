@@ -1,0 +1,94 @@
+{
+  "1927": {
+    "zu": {
+      "all": 0,
+      "left": 0,
+      "loop": 2,
+      "missing": 0,
+      "n": 2,
+      "omit_angle": 0,
+      "omit_length_cap": 0,
+      "omit_loop": 0,
+      "right": 0
+    },
+    "zunächst": {
+      "all": 3,
+      "left": 0,
+      "loop": 3,
+      "missing": 0,
+      "n": 3,
+      "omit_angle": 3,
+      "omit_length_cap": 3,
+      "omit_loop": 3,
+      "right": 3
+    }
+  },
+  "1929": {
+    "zb": {
+      "all": 1,
+      "left": 0,
+      "loop": 7,
+      "missing": 0,
+      "n": 7,
+      "omit_angle": 1,
+      "omit_length_cap": 1,
+      "omit_loop": 1,
+      "right": 1
+    },
+    "zu": {
+      "all": 2,
+      "left": 0,
+      "loop": 15,
+      "missing": 1,
+      "n": 29,
+      "omit_angle": 2,
+      "omit_length_cap": 2,
+      "omit_loop": 2,
+      "right": 2
+    },
+    "zum": {
+      "all": 0,
+      "left": 0,
+      "loop": 4,
+      "missing": 0,
+      "n": 5,
+      "omit_angle": 1,
+      "omit_length_cap": 0,
+      "omit_loop": 0,
+      "right": 1
+    },
+    "zunächst": {
+      "all": 6,
+      "left": 0,
+      "loop": 6,
+      "missing": 0,
+      "n": 6,
+      "omit_angle": 6,
+      "omit_length_cap": 6,
+      "omit_loop": 6,
+      "right": 6
+    },
+    "zur": {
+      "all": 4,
+      "left": 0,
+      "loop": 7,
+      "missing": 0,
+      "n": 10,
+      "omit_angle": 4,
+      "omit_length_cap": 6,
+      "omit_loop": 4,
+      "right": 6
+    },
+    "zwei": {
+      "all": 0,
+      "left": 0,
+      "loop": 9,
+      "missing": 0,
+      "n": 10,
+      "omit_angle": 0,
+      "omit_length_cap": 0,
+      "omit_loop": 0,
+      "right": 0
+    }
+  }
+}

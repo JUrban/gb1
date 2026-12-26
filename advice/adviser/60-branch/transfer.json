@@ -1,0 +1,639 @@
+{
+  "combined": {
+    "zb": {
+      "other": 6,
+      "zu": 1,
+      "zunächst": 0
+    },
+    "zu": {
+      "other": 3,
+      "zu": 26,
+      "zunächst": 0
+    },
+    "zum": {
+      "other": 5,
+      "zu": 0,
+      "zunächst": 0
+    },
+    "zunächst": {
+      "other": 0,
+      "zu": 0,
+      "zunächst": 6
+    },
+    "zur": {
+      "other": 10,
+      "zu": 0,
+      "zunächst": 0
+    },
+    "zwei": {
+      "other": 10,
+      "zu": 0,
+      "zunächst": 0
+    }
+  },
+  "components": {
+    "1927": {
+      "auc": 0.9123,
+      "calls": {
+        "zb": 1,
+        "zu": 14,
+        "zum": 4,
+        "zunächst": 6,
+        "zur": 4,
+        "zwei": 9
+      },
+      "individual": [
+        0.6897,
+        0.7931,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "omit_one_positive": [
+        0.8944,
+        0.9577
+      ],
+      "pairs": 171,
+      "points": 156.0
+    },
+    "aspect": {
+      "auc": 0.5965,
+      "individual": [
+        0.2414,
+        0.2759,
+        0.5,
+        0.7931,
+        0.8519,
+        0.931
+      ],
+      "omit_one_positive": [
+        0.5282,
+        0.669
+      ],
+      "pairs": 171,
+      "points": 102.0
+    },
+    "left": {
+      "auc": 0.5409,
+      "calls": {
+        "zb": 4,
+        "zu": 17,
+        "zum": 5,
+        "zunächst": 6,
+        "zur": 8,
+        "zwei": 10
+      },
+      "individual": [
+        0.431,
+        0.5172,
+        0.5172,
+        0.5357,
+        0.5926,
+        0.6552
+      ],
+      "omit_one_positive": [
+        0.5176,
+        0.5634
+      ],
+      "pairs": 171,
+      "points": 92.5
+    },
+    "missing": 1,
+    "other_pages": {
+      "auc": 0.8655,
+      "calls": {
+        "zb": 4,
+        "zu": 9,
+        "zum": 2,
+        "zunächst": 5,
+        "zur": 3,
+        "zwei": 4
+      },
+      "individual": [
+        0.4138,
+        0.8621,
+        0.9643,
+        0.9655,
+        1.0,
+        1.0
+      ],
+      "omit_one_positive": [
+        0.838,
+        0.9577
+      ],
+      "pairs": 171,
+      "points": 148.0
+    },
+    "right": {
+      "auc": 0.7602,
+      "calls": {
+        "zb": 3,
+        "zu": 17,
+        "zum": 5,
+        "zunächst": 6,
+        "zur": 9,
+        "zwei": 6
+      },
+      "individual": [
+        0.5862,
+        0.75,
+        0.7586,
+        0.7586,
+        0.7778,
+        0.931
+      ],
+      "omit_one_positive": [
+        0.7254,
+        0.7958
+      ],
+      "pairs": 171,
+      "points": 130.0
+    }
+  },
+  "components_visual": {
+    "zb": {
+      "other": 0,
+      "zu": 7,
+      "zunächst": 0
+    },
+    "zu": {
+      "other": 15,
+      "zu": 14,
+      "zunächst": 0
+    },
+    "zum": {
+      "other": 5,
+      "zu": 0,
+      "zunächst": 0
+    },
+    "zunächst": {
+      "other": 0,
+      "zu": 0,
+      "zunächst": 6
+    },
+    "zur": {
+      "other": 10,
+      "zu": 0,
+      "zunächst": 0
+    },
+    "zwei": {
+      "other": 10,
+      "zu": 0,
+      "zunächst": 0
+    }
+  },
+  "context": {
+    "zb": {
+      "other": 6,
+      "zu": 0,
+      "zunächst": 1
+    },
+    "zu": {
+      "other": 5,
+      "zu": 24,
+      "zunächst": 0
+    },
+    "zum": {
+      "other": 5,
+      "zu": 0,
+      "zunächst": 0
+    },
+    "zunächst": {
+      "other": 3,
+      "zu": 0,
+      "zunächst": 3
+    },
+    "zur": {
+      "other": 9,
+      "zu": 1,
+      "zunächst": 0
+    },
+    "zwei": {
+      "other": 10,
+      "zu": 0,
+      "zunächst": 0
+    }
+  },
+  "outlines": {
+    "zb": [
+      7,
+      7
+    ],
+    "zu": [
+      29,
+      24
+    ],
+    "zum": [
+      5,
+      5
+    ],
+    "zunächst": [
+      6,
+      6
+    ],
+    "zur": [
+      10,
+      10
+    ],
+    "zwei": [
+      10,
+      8
+    ]
+  },
+  "pages": 42,
+  "scores": {
+    "35": {
+      "1927": {
+        "auc": 0.6842,
+        "calls": {
+          "zb": 1,
+          "zu": 14,
+          "zum": 0,
+          "zunächst": 5,
+          "zur": 8,
+          "zwei": 8
+        },
+        "individual": [
+          0.4643,
+          0.5172,
+          0.6552,
+          0.7586,
+          0.8519,
+          0.8621
+        ],
+        "omit_one_positive": [
+          0.6479,
+          0.7273
+        ],
+        "pairs": 171,
+        "points": 117.0
+      },
+      "aspect": {
+        "auc": 0.7193,
+        "individual": [
+          0.2759,
+          0.4828,
+          0.7586,
+          0.8148,
+          1.0,
+          1.0
+        ],
+        "omit_one_positive": [
+          0.662,
+          0.8099
+        ],
+        "pairs": 171,
+        "points": 123.0
+      },
+      "left": {
+        "auc": 0.7544,
+        "calls": {
+          "zb": 3,
+          "zu": 11,
+          "zum": 5,
+          "zunächst": 5,
+          "zur": 7,
+          "zwei": 10
+        },
+        "individual": [
+          0.3448,
+          0.6552,
+          0.7931,
+          0.8889,
+          0.8929,
+          0.9655
+        ],
+        "omit_one_positive": [
+          0.7113,
+          0.838
+        ],
+        "pairs": 171,
+        "points": 129.0
+      },
+      "missing": 5,
+      "other_pages": {
+        "auc": 0.5556,
+        "calls": {
+          "zb": 0,
+          "zu": 3,
+          "zum": 0,
+          "zunächst": 1,
+          "zur": 4,
+          "zwei": 3
+        },
+        "individual": [
+          0.1724,
+          0.2069,
+          0.4483,
+          0.7407,
+          0.7857,
+          1.0
+        ],
+        "omit_one_positive": [
+          0.4648,
+          0.6338
+        ],
+        "pairs": 171,
+        "points": 95.0
+      },
+      "right": {
+        "auc": 0.6784,
+        "calls": {
+          "zb": 2,
+          "zu": 9,
+          "zum": 2,
+          "zunächst": 4,
+          "zur": 8,
+          "zwei": 3
+        },
+        "individual": [
+          0.2143,
+          0.2414,
+          0.7586,
+          0.8621,
+          1.0,
+          1.0
+        ],
+        "omit_one_positive": [
+          0.6127,
+          0.7692
+        ],
+        "pairs": 171,
+        "points": 116.0
+      }
+    },
+    "50": {
+      "1927": {
+        "auc": 0.6404,
+        "calls": {
+          "zb": 3,
+          "zu": 12,
+          "zum": 1,
+          "zunächst": 4,
+          "zur": 9,
+          "zwei": 9
+        },
+        "individual": [
+          0.1667,
+          0.4138,
+          0.7586,
+          0.7586,
+          0.8276,
+          0.8929
+        ],
+        "omit_one_positive": [
+          0.5909,
+          0.7292
+        ],
+        "pairs": 171,
+        "points": 109.5
+      },
+      "aspect": {
+        "auc": 0.7515,
+        "individual": [
+          0.1667,
+          0.3448,
+          0.9655,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "omit_one_positive": [
+          0.7007,
+          0.8611
+        ],
+        "pairs": 171,
+        "points": 128.5
+      },
+      "left": {
+        "auc": 0.7456,
+        "calls": {
+          "zb": 3,
+          "zu": 14,
+          "zum": 1,
+          "zunächst": 4,
+          "zur": 8,
+          "zwei": 7
+        },
+        "individual": [
+          0.1667,
+          0.5172,
+          0.8276,
+          0.931,
+          1.0,
+          1.0
+        ],
+        "omit_one_positive": [
+          0.6937,
+          0.8542
+        ],
+        "pairs": 171,
+        "points": 127.5
+      },
+      "missing": 15,
+      "other_pages": {
+        "auc": 0.7573,
+        "calls": {
+          "zb": 1,
+          "zu": 1,
+          "zum": 0,
+          "zunächst": 4,
+          "zur": 3,
+          "zwei": 1
+        },
+        "individual": [
+          0.1667,
+          0.3448,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "omit_one_positive": [
+          0.7077,
+          0.8681
+        ],
+        "pairs": 171,
+        "points": 129.5
+      },
+      "right": {
+        "auc": 0.8041,
+        "calls": {
+          "zb": 3,
+          "zu": 11,
+          "zum": 1,
+          "zunächst": 5,
+          "zur": 8,
+          "zwei": 4
+        },
+        "individual": [
+          0.1667,
+          0.6207,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "omit_one_positive": [
+          0.7641,
+          0.9236
+        ],
+        "pairs": 171,
+        "points": 137.5
+      }
+    },
+    "65": {
+      "1927": {
+        "auc": 0.5058,
+        "calls": {
+          "zb": 0,
+          "zu": 5,
+          "zum": 2,
+          "zunächst": 1,
+          "zur": 6,
+          "zwei": 3
+        },
+        "individual": [
+          0.3448,
+          0.3448,
+          0.3448,
+          0.3519,
+          0.7241,
+          0.9286
+        ],
+        "omit_one_positive": [
+          0.4231,
+          0.5387
+        ],
+        "pairs": 171,
+        "points": 86.5
+      },
+      "aspect": {
+        "auc": 0.5234,
+        "individual": [
+          0.3448,
+          0.3448,
+          0.3448,
+          0.3519,
+          0.7586,
+          1.0
+        ],
+        "omit_one_positive": [
+          0.4301,
+          0.5599
+        ],
+        "pairs": 171,
+        "points": 89.5
+      },
+      "left": {
+        "auc": 0.5292,
+        "calls": {
+          "zb": 2,
+          "zu": 4,
+          "zum": 2,
+          "zunächst": 1,
+          "zur": 7,
+          "zwei": 5
+        },
+        "individual": [
+          0.3448,
+          0.3448,
+          0.3448,
+          0.3519,
+          0.7931,
+          1.0
+        ],
+        "omit_one_positive": [
+          0.4371,
+          0.5669
+        ],
+        "pairs": 171,
+        "points": 90.5
+      },
+      "missing": 37,
+      "other_pages": {
+        "auc": 0.4649,
+        "calls": {
+          "zb": 0,
+          "zu": 2,
+          "zum": 0,
+          "zunächst": 0,
+          "zur": 1,
+          "zwei": 3
+        },
+        "individual": [
+          0.3448,
+          0.3448,
+          0.3448,
+          0.3519,
+          0.6897,
+          0.7143
+        ],
+        "omit_one_positive": [
+          0.4161,
+          0.4894
+        ],
+        "pairs": 171,
+        "points": 79.5
+      },
+      "right": {
+        "auc": 0.5351,
+        "calls": {
+          "zb": 0,
+          "zu": 4,
+          "zum": 3,
+          "zunächst": 1,
+          "zur": 7,
+          "zwei": 2
+        },
+        "individual": [
+          0.3448,
+          0.3448,
+          0.3448,
+          0.3519,
+          0.8276,
+          1.0
+        ],
+        "omit_one_positive": [
+          0.4441,
+          0.5739
+        ],
+        "pairs": 171,
+        "points": 91.5
+      }
+    }
+  },
+  "visual": {
+    "zb": {
+      "other": 5,
+      "zu": 1,
+      "zunächst": 1
+    },
+    "zu": {
+      "other": 21,
+      "zu": 7,
+      "zunächst": 1
+    },
+    "zum": {
+      "other": 5,
+      "zu": 0,
+      "zunächst": 0
+    },
+    "zunächst": {
+      "other": 6,
+      "zu": 0,
+      "zunächst": 0
+    },
+    "zur": {
+      "other": 9,
+      "zu": 1,
+      "zunächst": 0
+    },
+    "zwei": {
+      "other": 9,
+      "zu": 1,
+      "zunächst": 0
+    }
+  }
+}

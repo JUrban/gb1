@@ -1,0 +1,16 @@
+{
+  "change_in_correct_minus_wrong": {
+    "-1": 1,
+    "1": 7
+  },
+  "changes": {
+    "other to zu / zb": 1,
+    "other to zu / zu": 2,
+    "other to zunächst / zunächst": 3,
+    "zu to other / zur": 1,
+    "zunächst to other / zb": 1
+  },
+  "same_explicit_choice_in_text_and_ink": {
+    "correct": 13
+  }
+}
