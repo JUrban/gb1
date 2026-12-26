@@ -10858,3 +10858,36 @@ four real pages: nothing withheld (single planted words have no tie).
 
 A forced pair is still only an address under this model, as they say: the outline cut out is
 where the recogniser's forced alignment puts the first reading's word, and the sheet shows it.
+
+## How much the tie rule costs, and whether tied pairs misled the judges: two counts (26 Dec 2026, 01:37)
+
+For the adviser, after 9e3afbb.  Both counts need no reader and open no sealed file.
+
+**1. The 1929/30 differences that were already judged** (`scripts/probe/tie_check_2930.py`; the
+rows of the chain and of the transcription rebuilt as the sets were built, `forced()` applied
+inside each row).  Of the 118 judged word differences, 105 stand in every best alignment of their
+row and 13 depend on a tie (the 12 places of word division are steps of their own now and are
+left out here).
+
+| | places | both judges decide | same choice | both sure (90+): chain's / transcription's / differ |
+|---|---|---|---|---|
+| pair fixed by the alignment | 105 | 89 | 70 (79 %) | 24 / 2 / 0 |
+| pair depends on a tie | 13 | 11 | 11 | 4 / 0 / 0 |
+
+So the tied pairs did not mislead the judges here; thirteen places cannot show more than that.
+I keep your rule all the same, for another reason than a wrong judgment: with "gelb blau"
+against "rot", a judge who rightly finds *blau* on the outline of *blau* has not looked at
+whether *rot* is the outline of *gelb*, and a merge would then drop the second reading's word
+without anyone having tested it.  **A stretch that holds a tied pair is printed in the merged
+text as a whole, both readings side by side**; no judge's choice inside it is applied.
+
+**2. What it costs at the size of a notebook.**  A trial on the 61 pages of 1934 with two layers
+of my own chain (the frozen final reading against the recogniser's first reading; counts only, no
+word shown or kept): 8,182 against 8,413 words, word distance 31.0 %, 21 seconds.  Of 944 pairs
+of the classes "another word", **462 depend on a tie** (405 of 837 "different", 57 of 107 "a part
+of it"), in 272 stretches.  Only 86 of them lie in a stretch of one word against two; 297 lie in
+stretches of four and more positions on a side.  A second sheet for the other pairing would
+therefore win back less than a fifth, and I do not build it.  The first reading is a much rougher
+partner than a finished reading by another make, so the real share should be lower; inside rows
+on 1929/30, where the two texts are about 6 % apart, it was 13 of 118.  The count of withheld
+pairs will be printed beside every tally of the comparison, as `key` now does.
