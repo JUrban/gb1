@@ -238,3 +238,4 @@ paired-image-repeats-v2,notebook-repeats,repeat_eval.py,a1e9d99,1927+1934,extend
 ink-search12,a1-pilot-ctc,../56-reread/ink_search.py,ffe4e1d,1929-30,rank new gallery words on all 212 pilot strips by full line CTC,,q4-r56-pilot-text q4-r56-pilot-look,../56-reread/ink_search.md
 ink-search-grids,opus-method-counts,../56-reread/search_grids.py,6b54dc4,1929-30,render actual matched and shifted Qwen request bodies from sealed line searches,,ink-search12,../56-reread/ink_search.md
 ink-search-coverage,opus-method-counts,../56-reread/search_coverage.py,6b54dc4,1929-30,prior availability and gains or losses on the same lexical targets,,ink-search-grids gallery12-coverage,../56-reread/ink_search.md
+ink-search12-fast,a1-pilot-ctc,../56-reread/splice.py,d6444c0,1929-30,shared CTC prefix search with direct rescoring and concurrent single-line reads,,q4-r56-pilot-text q4-r56-pilot-look,../56-reread/ink_search.md
