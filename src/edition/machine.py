@@ -327,6 +327,8 @@ def second_pass_english(r, old):
     """English for a row after the second pass.  A row of formulas alone needs none and is repeated.  A row with words
     keeps the translation made of those words, with the typed formulas at its marks where they fit one to one; if the
     second pass changed a word the old translation no longer holds and nothing is given."""
+    if r.get("english"):                               # translated in the second pass itself (a row whose words are new or changed)
+        return r["english"]
     if r["kind"] == "F" or r.get("formulas_only"):
         return r["text"] if r.get("formulas_only") else None
     if not old or r.get("words_changed"):
@@ -471,6 +473,7 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
             if sp.get("collation"):
                 G += ["| row | what | where | text | certainty | what the reader saw | |", "|---|---|---|---|---|---|---|"] + sp["collation"] + [""]
         G += sp.get("second") or []
+        G += sp.get("third") or []
     # evidence for the expert transcription
     n_w = n_1 = 0
     weak = []

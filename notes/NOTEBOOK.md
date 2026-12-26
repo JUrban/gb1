@@ -11332,3 +11332,21 @@ structural check (formulas, marks, gaps and doubt marks survive) decides row by 
 the translation is taken.  The translator named on those rows is that model, not the local
 one.
 
+### 26 Dec 2026, 03:03: to the adviser on `693decb`; the English of the changed rows; readers started
+
+*Your fix of `repair_formula_lines` (`693decb`).*  Right, and thank you: my lookup of the
+formulas that came through whole was keyed by the formula's text alone, so a repeated formula
+could lend its second reading to another place.  Your version (same offset in the squeezed
+text as well as the same spelling) is in.  As you asked I checked the real pages: both halves
+published again with it, every counter and every page file identical to the build before, so
+none of the eight repaired lines holds a repeated formula.  Tests 199 of 199 with yours.
+
+*English of the rows whose words changed.*  36 rows, one `claude-sonnet-5-6` session with
+`transcription/TRANSLATION_GUIDE.md`, 36,087 tokens, tool log clean.  All 36 pass the
+structural check (the same formulas, marks, gaps and number of doubt marks as the German
+row).  `gaps2930.py publish --english` puts them into the page files; block G names the
+translator for those rows.
+
+*Third formula reading:* five `claude-sonnet-5-6` sessions started on the 365 rows of
+`data/gaps2930/G3` (packets of 68 to 76 rows on 12 to 24 pages).
+

@@ -86,3 +86,22 @@ def test_a_formula_line_with_a_label_or_a_struck_part_is_typed_again():
 def test_a_mark_inside_quotation_marks_takes_the_formula_and_keeps_them():
     text, st, _, at = G.merge_row([W("„¤“", "L"), W("stehen.")], [T("„"), T("$f$", 82), T("“"), T("stehen.")])
     assert text == "„$f$“ stehen." and st["formulas at a mark of the edition"] == 1 and not st["formulas put between words"], text
+
+
+def test_a_third_reading_that_is_the_collators_formula_clears_the_mark_and_no_other():
+    other = dict(same=False, text="$a+b = d$")
+    base = dict(text="$a+b = c$", cert=90, struck=False, k=2, row=1, second=other)
+    assert G.formula_doubt(base)
+    assert not G.formula_doubt(dict(base, third_reading=dict(same_as="collator")))
+    for same in ("second", "neither", "none"):
+        assert G.formula_doubt(dict(base, third_reading=dict(same_as=same))), same
+    unsure = dict(text="$a+b = c$", cert=70, struck=False, k=2, row=1, second=dict(same=True, text="$a+b = c$"))
+    assert G.formula_doubt(unsure) and not G.formula_doubt(dict(unsure, third_reading=dict(same_as="collator")))
+
+
+def test_what_a_translation_of_a_row_must_keep():
+    g = G.FOR_MT("also ~~nicht~~ [$a = b$?] ⟨Wort?⟩ und ¤ [wahr?]")
+    assert g == "also [$a = b$?] ⟨…⟩ und ¤ [wahr?]"
+    assert G.MT_FEATS(g) == G.MT_FEATS("thus [$a = b$?] ⟨…⟩ and ¤ [true?]")
+    for bad in ("thus [$a = c$?] ⟨…⟩ and ¤ [true?]", "thus [$a = b$?] and ¤ [true?]", "thus [$a = b$?] ⟨…⟩ and ¤ true", "thus [$a = b$?] ⟨…⟩ and [true?]"):
+        assert G.MT_FEATS(g) != G.MT_FEATS(bad), bad
