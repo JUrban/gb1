@@ -82,3 +82,21 @@ sha256sum "$OUT/frozen.json" >"$OUT/answers.sha256"
 python -B "$D/position.py" replay --packet "$PACKET" --out "$OUT"
 sha256sum --quiet -c "$OUT/answers.sha256"
 ```
+
+## Comparison
+
+[Scorer](position_eval.py) · [Contrast checks](test_position_eval.py)
+
+The scorer replays all four arms from their separate caches, then
+rebuilds the original reference panels and requires the entire
+previous report to match. The synthetic checks cover all 81 combinations
+of four decisions with three spellings. A separate local exercise
+returning number 1 for every new choice retained the optical favourite
+throughout B. Appending a newline to one simulated response caused
+replay to reject it.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_position_eval test_position test_choice test_choice_eval)
+python -B "$D/position_eval.py" --packet "$PACKET" --original "$CHOICE" \
+    --out "$OUT" --data "$DATA" --pilot "$RUN"
+```

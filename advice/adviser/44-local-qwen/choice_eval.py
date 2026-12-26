@@ -76,6 +76,12 @@ def evaluate(packet, out, data, pilot):
     run(packet, out, Client(True))
     answers = {k: applications(packet, out, p[0]) for k, p in PANELS.items()}
     require([len(answers[k][0]) for k in ("pilot", "fold0")] == [76, 213], "wrong target count")
+    refs = references(packet, data, pilot)
+    result = {panel: measure(answers[panel][0], ref, answers[panel][1], panel) for panel, ref in refs.items()}
+    return dict(panels=result, qualified=all(v["qualified"] for v in result.values()))
+
+
+def references(packet, data, pilot):
     source = {p: rows for p, rows, _ in inputs(pilot / "readings")}
     source.update({p: rows for p, rows, _ in records(data)})
     for p in [*PILOT, *TARGETS]:
@@ -89,11 +95,7 @@ def evaluate(packet, out, data, pilot):
     original = {k: (v["first"], v["ref"]) for k, v in refs.items()}
     more = {(p, r["line"]): (r.get("lm_text") or "", r["text"]) for p in TARGETS
             for r in source[p] if (r.get("text") or "").strip() and not r.get("approx")}
-    result = {}
-    for panel, ref in [("pilot", original), ("fold0", more)]:
-        choices, usage = answers[panel]
-        result[panel] = measure(choices, ref, usage, panel)
-    return dict(panels=result, qualified=all(v["qualified"] for v in result.values()))
+    return dict(pilot=original, fold0=more)
 
 
 if __name__ == "__main__":
