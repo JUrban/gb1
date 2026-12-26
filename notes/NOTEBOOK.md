@@ -11283,3 +11283,52 @@ untouched by the repairs.  Tests: 197 of 197.
 before): rows whose words the second pass changed or read for the first time.  The edition's
 translator is a local model that ran on the GPU, which is released; I have not run it.
 
+## Plan: a third, blind reading of the doubtful formulas, and a search for slips in the transcription's own formulas (26 Dec 2026, 02:57; before any reader)
+
+*Why.*  Two things were left open after the second pass.  (1) 146 formulas are printed as
+doubtful, most because the two readers typed them differently; the page then gives both and
+decides nothing.  (2) On the hidden controls 8 of 80 formulas that two readers typed alike
+turned out to be slips of the transcription.  The edition's transcribed rows carry the
+transcription's formulas as they are, so the same rate over all of them would be a few dozen
+places where the edition prints something the ink does not have.
+
+*One run for both* (`gaps2930.py third-run`, run folder `data/gaps2930/G3`): 365 rows on 91
+pages, which a reader cannot tell apart: 124 rows of the second pass that hold a doubtful
+formula, given as the first readers got them, and 241 transcribed rows with a formula of four
+or more symbols (clean alignment, no editorial mark, not on a test page, not a control of the
+earlier runs), given as the expert's words with a mark for every formula.  The context file
+of a page leaves the 241 rows out.  Readers: `claude-sonnet-5-6` with the sheet of the second
+formula reading (`config/formula_reader.md`), five packets; estimate 0.9 million tokens.
+
+*Rule for the doubtful formulas*, fixed now.  The condition measured on the controls is "an
+Opus reading and an independent Sonnet reading are the same symbol for symbol" (79 of 80).
+So: where the third reader types the *collator's* formula symbol for symbol, the formula is
+printed plain and block G says so.  Where the third reader types the *second reader's*
+formula, nothing changes in print: the two are the same model and may share a habit (σ for s,
+the alphabet of a capital); the three readings are listed.  Where it types something else or
+nothing, nothing changes.  *Check before applying:* I draw 12 of the formulas the rule would
+settle (seed 3012) and look at them in the photographs; if 2 or more are not what the ink has,
+the rule is not applied and the third readings are only listed.
+
+*Rule for the transcription's formulas.*  Where the third reader types a formula of four or
+more symbols otherwise than the transcription, the row goes to a second blind reader of
+another model (the one Opus session left of the twenty), mixed with as many rows where the
+first reader agreed with the transcription.  A place where both type the same formula and it
+is not the transcription's is entered in `notes/transcription_doubts.md` as "two readers of
+two models agree against the transcription", with both formulas.  I do not look at each one;
+the entry quotes what the controls gave for exactly this condition (8 slips of the
+transcription, 2 typing conventions, 1 readers' miss among 11).  The transcription is not
+changed, and the edition's transcribed rows keep its formulas; block G of the page gets a line.
+
+*Expected.*  Doubtful formulas: the third reader types the collator's at 40 to 60 % of them,
+the second reader's at 15 to 30 %.  Transcribed rows: the single reader is as the
+transcription at 80 to 90 % of the formulas of four or more symbols; after the second reader
+15 to 35 formulas stand against the transcription.  If the first figure is under 70 % the
+reader is worse here than on the controls and I say so before using anything.
+
+*Also now:* the 36 rows of the second pass that have words and no English go to one
+`claude-sonnet-5-6` session with `transcription/TRANSLATION_GUIDE.md`; the edition's
+structural check (formulas, marks, gaps and doubt marks survive) decides row by row whether
+the translation is taken.  The translator named on those rows is that model, not the local
+one.
+

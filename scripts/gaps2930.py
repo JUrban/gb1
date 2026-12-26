@@ -336,6 +336,8 @@ def formula_doubt(t):
     x = t["text"]
     if not x.startswith("$") or t.get("cert") is None:
         return False
+    if (t.get("third_reading") or {}).get("same_as") == "collator":       # a third, blind reader typed the collator's formula symbol for symbol
+        return False
     if t.get("uncompared"):                            # typed again from the collator's line (`repair_formula_lines`): no second reading belongs to it
         return t["cert"] < 80 or len(C.fnorm(x) or ()) >= C.SECOND_FROM
     sec = t.get("second")
@@ -614,6 +616,138 @@ def cmd_publish(a):
         print(f"{k}: {v}")
 
 
+def cmd_third_run(a):
+    """Run folder for a third, blind reading of formulas (26 Dec 2026).  Two kinds of rows that the reader cannot tell
+    apart: rows of the second pass with a formula printed as doubtful (kind "doubtful"; given as the first readers got
+    them), and transcribed rows with a formula of four or more symbols, clean alignment, no editorial mark, not on a
+    test page and not a control of the earlier runs (kind "transcribed"; the expert's words, formulas as marks)."""
+    import alignfmt
+    from edition.build import page_data
+    from formulas import fnorm, macros_of, expand
+    from lmtext import toks_to_text
+    M = macros_of(open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read())
+    man = {m["page"]: m for m in json.load(open(f"{HERE}/annotations/pages_manifest.json"))}
+    old = {(c["page"], c["row"]) for g in (a.g1, a.g2) for c in json.load(open(f"{g}/controls.json", encoding="utf-8"))}
+    for sub in ("pages", "lines", "context", "readings_corrected", "readings_corrected_layout_marked", "readings_corrected_layout_survive"):
+        os.makedirs(f"{a.out}/{sub}", exist_ok=True)
+    names, mapping, summary, third = [], {}, [], []
+    for page in sorted(man):
+        name = name_of(page); rows, kind = {}, {}
+        pp = f"{a.published}/{name}.json"
+        if os.path.exists(pp):
+            pub = json.load(open(pp, encoding="utf-8")); src = a.g1 if pub["starting_text"] == "readings" else a.g2
+            given = {l["line"]: l["lm_text"] for l in json.load(open(f"{src}/readings_corrected/{name}.json", encoding="utf-8"))["lines"]}
+            for lid, r in pub["rows"].items():
+                if r["doubtful_formulas"] and int(lid) in given:
+                    rows[int(lid)] = given[int(lid)]; kind[int(lid)] = "doubtful"
+        al = alignfmt.load(page) or {}; blk = alignfmt.block_of(page) if al else None; trans = {}
+        for lid, rec in sorted(al.items()):
+            if isinstance(rec["spec"], list):
+                toks = [blk["tokens"][i] for i in rec["spec"] if i < len(blk["tokens"])]
+                if toks:
+                    trans[lid] = (toks, bool(rec.get("approx")))
+        if page not in TEST:
+            for lid, (toks, approx) in trans.items():
+                if approx or lid in rows or (page, lid) in old or any(t.get("ed") or t.get("cancelled") or t["k"] not in ("w", "p", "m") for t in toks):
+                    continue
+                if max([len(fnorm(expand(t["t"], M)) or ()) for t in toks if t["k"] == "m"] or [0]) >= 4:
+                    rows[lid] = toks_to_text(toks); kind[lid] = "transcribed"
+        if not rows:
+            continue
+        with open(f"{a.out}/context/{name}.tsv", "w", encoding="utf-8") as f:
+            f.write("row\tthe expert's transcription (not your task)\n")
+            for lid, (toks, _) in sorted(trans.items()):
+                if kind.get(lid) != "transcribed":
+                    f.write(f"r{lid:02d}\t{expert_text(toks, lambda tex: '$' + tex + '$', M)}\n")
+        d = page_data(page, man); dst = f"{a.out}/pages/{name}.png"
+        if not os.path.lexists(dst):
+            os.symlink(f"{HERE}/data/pages/{name}.png", dst)
+        json.dump(dict(lines=[dict(line=l["line"], bbox=[int(v) for v in l["bbox"]]) for l in d["lines"]]), open(f"{a.out}/lines/{name}.json", "w"))
+        out_lines = [dict(line=lid, lm_text=text, layout_sources=[[name, lid, k] for k in range(1, len(text.split()) + 1)]) for lid, text in sorted(rows.items())]
+        for sub in ("readings_corrected", "readings_corrected_layout_marked", "readings_corrected_layout_survive"):
+            json.dump(dict(lines=out_lines), open(f"{a.out}/{sub}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False)
+        names.append(dict(name=name)); mapping[name] = page
+        third += [dict(page=page, name=name, row=lid, kind=kind[lid], given=rows[lid]) for lid in sorted(rows)]
+        summary.append(dict(page=page, name=name, starting_text="third", rows_without_ink_of_their_own=0, U=len(rows), F=0, controls=0,
+                            marks=sum(t.count("¤") for t in rows.values()), context_rows=sum(kind.get(l) != "transcribed" for l in trans)))
+    json.dump(names, open(f"{a.out}/pages.json", "w")); json.dump(dict(pages=mapping), open(f"{a.out}/map.json", "w"))
+    json.dump([], open(f"{a.out}/controls.json", "w")); json.dump(summary, open(f"{a.out}/summary.json", "w"), indent=1)
+    json.dump(third, open(f"{a.out}/third.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    c = collections.Counter(x["kind"] for x in third)
+    print(f"{len(summary)} pages | rows {len(third)} ({', '.join(f'{k}: {v}' for k, v in sorted(c.items()))}) | formula marks {sum(s['marks'] for s in summary)}")
+
+
+def third_lists(out, dirs):
+    """The readers' formula lines applied to the run's own rows: {page name: tokens}, and their edit lines."""
+    import collate as C
+    C.setup(out, f"{out}/map.json"); ED = C.all_edits([d for d in dirs.split(",") if d])
+    ED = {n: [e for e in es if e["op"] in ("formula", "insert", "delete", "new")] for n, es in ED.items()}
+    return C.apply_pages(ED, 0)[0], ED
+
+
+def row_formulas(toks):
+    """[(index, symbols, text, mark)] of the formulas of one row that are not struck out (formula_check's form)."""
+    import formula_check as FC
+    return [(i, FC.symbols(t["text"]), t["text"], t.get("k")) for i, t in enumerate(toks) if not t["struck"] and FC.FORMULA.match(t["text"]) and FC.symbols(t["text"])]
+
+
+def cmd_third_score(a):
+    """The third reading against the two earlier ones (rows of kind "doubtful") and against the transcription (rows of
+    kind "transcribed").  Writes OUT/third_readings.json for `publish --third` and OUT/differing.json, the transcribed
+    rows where the reader typed a formula of four or more symbols otherwise than the transcription."""
+    import alignfmt
+    import formula_check as FC
+    from formulas import fnorm, macros_of, expand
+    M = macros_of(open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read())
+    lists, ED = third_lists(a.out, a.dirs); T = collections.Counter(); readings = collections.defaultdict(dict); differing = []
+    cls = lambda n: "1-3" if n <= 3 else "4-10" if n <= 10 else "11+"
+    for r in json.load(open(f"{a.out}/third.json", encoding="utf-8")):
+        name, lid = r["name"], r["row"]
+        if name not in ED:
+            T[f"rows not read ({r['kind']})"] += 1; continue
+        mine, _ = repair_formula_lines([t for t in lists.get(name, []) if t["row"] == lid and (t.get("pg") or name) == name], ED[name])
+        F3 = row_formulas(mine)
+        if r["kind"] == "transcribed":
+            al = alignfmt.load(r["page"]); blk = alignfmt.block_of(r["page"])
+            key = [expand(t["t"], M) for t in (blk["tokens"][i] for i in al[lid]["spec"] if i < len(blk["tokens"])) if t["k"] == "m" and not t.get("cancelled")]
+            marks = [k for k, w in enumerate(r["given"].split(), 1) if "¤" in w]
+            if len(marks) != len(key):
+                T["transcribed rows whose marks do not match the transcription's formulas: left out"] += 1; continue
+            T["transcribed rows read"] += 1; at = {f[3]: f for f in F3 if f[3] is not None}; row_diff = []
+            for k, tex in zip(marks, key):
+                sym = tuple(fnorm(tex) or ()); c = cls(len(sym)); f = at.get(k)
+                st = "none" if f is None else "same" if f[1] == sym else "differs"
+                T[("key", c, st)] += 1
+                if len(sym) >= 4 and st != "same":
+                    row_diff.append(dict(mark=k, transcription=tex, third=f[2] if f else None))
+            T["formulas the reader typed without a mark on transcribed rows"] += sum(f[3] is None for f in F3)
+            if row_diff:
+                differing.append(dict(page=r["page"], name=name, row=lid, given=r["given"], formulas=row_diff))
+            continue
+        ap = next((f"{d}/{name}.json" for d in a.applied.split(",") if os.path.exists(f"{d}/{name}.json")), None)
+        A = json.load(open(ap, encoding="utf-8"))
+        toks, _ = repair_formula_lines([t for t in A["tokens"] if t["row"] == lid and (t.get("pg") or name) == name], A.get("edits") or [])
+        F1 = row_formulas(toks); out = []
+        for i, j in FC.pair_by_mark(F1, F3):
+            if i is None:
+                continue
+            t = toks[F1[i][0]]
+            if not formula_doubt(t):
+                continue
+            sec = (t.get("second") or {}).get("text"); third = F3[j] if j is not None else None
+            same = ("none" if third is None else "collator" if third[1] == F1[i][1] else
+                    "second" if sec and FC.symbols(sec) == third[1] else "neither")
+            T[("doubtful", "second reader had " + ("another" if sec else "none" if t.get("second") else "no comparison") if not (t.get("second") or {}).get("same") else "collator unsure, second the same", same)] += 1
+            out.append(dict(text=t["text"], second=sec, third=third[2] if third else None, same_as=same, cert=t.get("cert")))
+        if out:
+            readings[name][f"{lid:02d}"] = out
+    json.dump(dict(by=a.by, pages=readings), open(f"{a.out}/third_readings.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(differing, open(f"{a.out}/differing.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    for k, v in sorted(T.items(), key=lambda kv: str(kv[0])):
+        print(k if isinstance(k, str) else " | ".join(k), v)
+    print(f"transcribed rows with a formula of four or more symbols typed otherwise or not at all: {len(differing)} ({sum(len(d['formulas']) for d in differing)} formulas)")
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0]); sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("run"); p.add_argument("out"); p.add_argument("--pages"); p.add_argument("--controls", type=int, default=2); p.add_argument("--seed", type=int, default=30); 
@@ -625,6 +759,10 @@ def main():
     p.set_defaults(f=cmd_groups)
     p = sub.add_parser("context"); p.add_argument("out"); p.add_argument("packets", nargs="+"); p.set_defaults(f=cmd_context)
     p = sub.add_parser("score"); p.add_argument("out"); p.add_argument("applied"); p.set_defaults(f=cmd_score)
+    p = sub.add_parser("third-run"); p.add_argument("out"); p.add_argument("--published", default=f"{HERE}/annotations/gaps2930")
+    p.add_argument("--g1", default=f"{HERE}/data/gaps2930/G1"); p.add_argument("--g2", default=f"{HERE}/data/gaps2930/G2"); p.set_defaults(f=cmd_third_run)
+    p = sub.add_parser("third-score"); p.add_argument("out"); p.add_argument("dirs"); p.add_argument("--applied", required=True, help="folders of the collated lists, comma-separated")
+    p.add_argument("--by", default="?"); p.set_defaults(f=cmd_third_score)
     p = sub.add_parser("publish"); p.add_argument("out"); p.add_argument("applied"); p.add_argument("dest"); p.set_defaults(f=cmd_publish)
     a = ap.parse_args(); a.f(a)
 
