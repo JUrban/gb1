@@ -206,24 +206,27 @@ def cmd_folds(a):
 
 def cmd_gallery(a):
     """Cuttings of words from the manuscript itself: words the recogniser placed in the row (its spans) that no later
-    reader changed and that the chain marks as sure (class H).  OUT/index.json: spelling -> files pNNN_rRR_wKK.png."""
+    reader changed and that the chain marks as sure (class H).  OUT/index.json: spelling -> files NAME__rRR_wKK.png,
+    NAME the photograph, so that a page's own cuttings can be kept away from its reader.  Several runs: a photograph
+    is taken from the first run that has it.  Per spelling at most --per cuttings, spread over the manuscript."""
     from PIL import Image
     import collate as C
     import pipeline
     from edition import machine
     from earlier_pages import marks_of
     core = CORE
-    index = collections.defaultdict(list); os.makedirs(a.out, exist_ok=True); n = 0
+    cand = collections.defaultdict(list); os.makedirs(a.out, exist_ok=True); n = 0; seen = set()
     for run, mp in zip(a.run.split(","), a.map.split(",")):
         mapping = C.page_numbers(mp); marks = marks_of(run, machine.calibration(pipeline.defaults()["calibration"]))
         only = set(a.only.split(",")) if a.only else None
         for m in json.load(open(f"{run}/pages.json")):
             name = m["name"]; num = mapping.get(name)
-            if num is None or (only and name not in only) or not os.path.exists(f"{run}/readings/{name}.json"):
+            if num is None or name in seen or (only and name not in only) or not os.path.exists(f"{run}/readings/{name}.json"):
                 continue
+            seen.add(name)
             boxes = {l["line"]: l["bbox"] for l in json.load(open(f"{run}/lines/{name}.json"))["lines"]}
             first = {l["line"]: l for l in json.load(open(f"{run}/readings/{name}.json", encoding="utf-8"))["lines"]}
-            pg = None; rows = marks(name)
+            rows = marks(name)
             for row, ws in rows.items():
                 l = first.get(row) or {}; sp = l.get("spans") or []
                 if row not in boxes or not ws or len(sp) != len(ws) or not l.get("w"):
@@ -231,20 +234,33 @@ def cmd_gallery(a):
                 x0, y0, x1, y1 = boxes[row]; sc = (x1 - x0) / l["w"]
                 for k, (w, s) in enumerate(zip(ws, sp), 1):
                     key = core(w["tok"])
-                    if w.get("cls") != "H" or len(key) < 3 or core(s[0]) != key or len(index[key]) >= a.per:
+                    if w.get("cls") != "H" or len(key) < 3 or core(s[0]) != key:
                         continue
-                    if pg is None:
-                        pg = Image.open(f"{run}/pages/{name}.png").convert("L")
-                    c = pg.crop((max(0, int(x0 + s[1] * sc) - 14), max(0, y0 - 4), min(pg.width, int(x0 + s[2] * sc) + 14), min(pg.height, y1 + 4)))
-                    fn = f"p{num:03d}_r{row:02d}_w{k:02d}.png"; c.save(f"{a.out}/{fn}"); index[key].append(fn); n += 1
+                    cand[key].append((run, name, f"{name}__r{row:02d}_w{k:02d}.png", (int(x0 + s[1] * sc) - 14, y0 - 4, int(x0 + s[2] * sc) + 14, y1 + 4)))
+    index = {}; todo = collections.defaultdict(list)
+    for key, cs in cand.items():
+        pick = cs if len(cs) <= a.per else [cs[(i * len(cs)) // a.per] for i in range(a.per)]
+        index[key] = [c[2] for c in pick]
+        for run, name, fn, box in pick:
+            todo[(run, name)].append((fn, box))
+    for (run, name), cs in todo.items():
+        pg = Image.open(f"{run}/pages/{name}.png").convert("L")
+        for fn, (bx0, by0, bx1, by1) in cs:
+            pg.crop((max(0, bx0), max(0, by0), min(pg.width, bx1), min(pg.height, by1))).save(f"{a.out}/{fn}"); n += 1
     json.dump(index, open(f"{a.out}/index.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
-    print(f"{a.out}: {n} cuttings of {len(index)} spellings")
+    print(f"{a.out}: {n} cuttings of {len(index)} spellings from {len(seen)} photographs")
 
 
 CORE = lambda w: re.sub(r"[^a-zäöüß]", "", w.lower())
 
 
-def check_sheets(d, tokens, ids, galleries, number, W=1500):
+def own_patterns(pages):
+    """Patterns of the cutting files that come from these pages (number, photograph): by the photograph's name in the
+    manuscript's own cuttings, by the page number in those of 1929/30."""
+    return [rf"^{re.escape(name)}__r\d" for _, name in pages if name] + [rf"p0*{num}_[rl]\d" for num, _ in pages if num is not None]
+
+
+def check_sheets(d, tokens, ids, galleries, number, W=1500, name=None):
     """d/check/rNN.png: the row, and under it for every word of the reading up to three cuttings of the same word
     from elsewhere (never from this page).  galleries = [(folder, index, mark)]."""
     from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -252,7 +268,7 @@ def check_sheets(d, tokens, ids, galleries, number, W=1500):
     rows = collections.defaultdict(list)
     for tid, i in ids.items():
         r, j = tid[1:].split("."); rows[int(r)].append((int(j), tokens[i]["text"]))
-    os.makedirs(f"{d}/check", exist_ok=True); n = with_ = 0
+    os.makedirs(f"{d}/check", exist_ok=True); n = with_ = 0; own = own_patterns([(number, name)])
     for r, ts in sorted(rows.items()):
         parts = sorted(f for f in os.listdir(f"{d}/rows") if re.fullmatch(rf"r{r:02d}_[ab]\.(png|jpg)", f))
         if not parts:
@@ -263,14 +279,15 @@ def check_sheets(d, tokens, ids, galleries, number, W=1500):
             ims.append(im.resize((round(im.width * s), round(im.height * s)), Image.LANCZOS))
         groups = []
         for j, t in sorted(ts):
-            key = CORE(t)
+            key = CORE(re.sub(r"<[^>]+>", "", t))
+            if t == MASK:
+                label = f"{j}:{MASK}"; groups.append((label, [], int(font.getlength(label)) + 8)); continue
             if "$" in t or "¤" in t or len(key) < 3:
                 continue
             cuts = []; star = ""
             for gdir, gix, mark in galleries:
                 for f in gix.get(key, []):
-                    m = re.match(r"p(\d+)_r", f)
-                    if (m and int(m.group(1)) == number) or len(cuts) >= 3:
+                    if len(cuts) >= 3 or any(re.search(pat, f) for pat in own):
                         continue
                     c = Image.open(f"{gdir}/{f}").convert("L")
                     if sum(c.resize((8, 8)).getdata()) / 64 < 110:
@@ -303,42 +320,122 @@ def check_sheets(d, tokens, ids, galleries, number, W=1500):
     return n, with_
 
 
-def link_tree(src, dst):
-    os.makedirs(dst, exist_ok=True)
-    for f in os.listdir(src):
+def link_tree(src, dst, own=()):
+    """The cuttings of SRC in DST, without those that come from the reader's own pages (patterns OWN); the index
+    goes with them.  Returns the index and how many cuttings were left out."""
+    os.makedirs(dst, exist_ok=True); out = 0
+    index = json.load(open(f"{src}/index.json", encoding="utf-8")); keep = {}
+    for key, fs in index.items():
+        ok = [f for f in fs if not any(re.search(pat, f) for pat in own)]; out += len(fs) - len(ok)
+        if ok:
+            keep[key] = ok
+    for f in {f for fs in keep.values() for f in fs}:
         try:
             os.link(f"{src}/{f}", f"{dst}/{f}")
         except OSError:
             shutil.copyfile(f"{src}/{f}", f"{dst}/{f}")
+    json.dump(keep, open(f"{dst}/index.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+    return keep, out
+
+
+MASK = "▢"
+
+
+def mask_page(d, tokens, ids, every, offset, count):
+    """Hide every EVERY-th word token of three letters and more in D/text.md.  Returns the hidden token names and
+    the token list with the blanks (for the check sheets and the context); COUNT runs on over the unit."""
+    order = sorted(ids, key=lambda k: (int(k[1:].split(".")[0]), int(k.split(".")[1]))); hidden = []
+    for tid in order:
+        t = tokens[ids[tid]]["text"]
+        if "$" in t or "¤" in t or len(CORE(t)) < 3:
+            continue
+        count[0] += 1
+        if count[0] % every == offset:
+            hidden.append(tid)
+    lines = open(f"{d}/text.md", encoding="utf-8").read().split("\n"); masked = [dict(t) for t in tokens]
+    for tid in hidden:
+        r, j = tid[1:].split("."); done = False
+        for k, l in enumerate(lines):
+            if l.startswith(f"r{int(r):02d} | "):
+                new, n = re.subn(rf"(?<= ){j}:\S+", f"{j}:{MASK}", l, count=1)
+                if n:
+                    lines[k] = new; done = True; break
+        assert done, (d, tid)
+        masked[ids[tid]]["text"] = MASK
+    open(f"{d}/text.md", "w", encoding="utf-8").write("\n".join(lines).replace("as the chain reads it", "as the chain reads it, every fourth word hidden"))
+    return hidden, masked
+
+
+def mask_whole(whole, pages):
+    """The context file with the reader's own pages replaced by their text with the blanks.  A page's section is found
+    by its text, not its number (the context may count the leaves differently)."""
+    import difflib
+    parts = re.split(r"(?m)^(## .*)$", whole); heads = parts[1::2]; bodies = parts[2::2]
+    for label, tokens, masked in pages:
+        want = plain(tokens, None).split()
+        best = max(range(len(bodies)), key=lambda i: difflib.SequenceMatcher(None, want, bodies[i].split(), autojunk=False).ratio() if abs(len(bodies[i].split()) - len(want)) < 0.5 * len(want) + 20 else 0)
+        r = difflib.SequenceMatcher(None, want, bodies[best].split(), autojunk=False).ratio()
+        assert r > 0.6, (label, heads[best], r)
+        bodies[best] = "\n\n" + plain(masked, None) + "\n\n"
+    return parts[0] + "".join(h + b for h, b in zip(heads, bodies))
+
+
+def question_sheet(path, unit, informed, weight):
+    """QUESTIONS.md for a unit from the whole-lecture reader's questions.tsv (unit, page, place, question,
+    candidates, reason, weight); numbers Qn are the line numbers of that file, the same in both arms."""
+    out = ["# Questions for your pages", ""]; n = 0
+    for k, l in enumerate(open(path, encoding="utf-8").read().split("\n"), 1):
+        c = l.split("\t")
+        if len(c) < 7 or c[0] != unit or not c[6].strip().isdigit() or int(c[6]) < weight:
+            continue
+        n += 1; out += [f"## Q{k} ({c[1]})", "", f"Place: {c[2]}", "", f"Question: {c[3]}", ""]
+        if informed:
+            out += [f"Readings the reader of the whole lecture thought of (no privilege; add your own): {c[4]}", "", f"Why it matters: {c[5]}", ""]
+    return "\n".join(out) + "\n", n
 
 
 def cmd_round2(a):
-    """A second reader's folders for units of OUT1: the pages as issued (not the first reader's working files), the
-    first reader's results under first/ (not for --variant proof), cuttings from the manuscript itself, check sheets."""
+    """Folders for a further reading of units of OUT1: the pages as issued (not the first reader's working files),
+    cuttings from the manuscript itself without those of the reader's own pages, check sheets.  Variants: referee and
+    continue (with the first reader's results under first/), proof (check sheets only), repeat (the first brief
+    again), masked (every fourth word hidden: --every, --offset), questions and questions_plain (the questions of the
+    whole-lecture reader that concern the unit: --questions FILE, --weight)."""
     index1 = {u["reader"]: u for u in json.load(open(f"{a.out1}/readers/index.json"))}
     ixf = f"{a.out}/readers/index.json"; index = json.load(open(ixf)) if os.path.exists(ixf) else []
     for sub in ("base", "ids"):
         os.makedirs(f"{a.out}/{sub}", exist_ok=True)
-    brief = dict(proof="scholar_loop_proof.md", repeat="scholar_loop.md").get(a.variant, "scholar_loop_round2.md")
-    for reader in a.units.split(","):
+    v = a.variant; withfirst = v in ("referee", "continue", "questions")
+    brief = dict(proof="scholar_loop_proof.md", repeat="scholar_loop.md", masked="scholar_loop_masked.md", questions="scholar_loop_questions.md",
+                 questions_plain="scholar_loop_questions.md").get(v, "scholar_loop_round2.md")
+    wanted = a.units.split(",")
+    if a.units == "all" and a.questions:
+        wanted = sorted({c[0] for c in (l.split("\t") for l in open(a.questions, encoding="utf-8").read().split("\n"))
+                         if len(c) >= 7 and c[6].strip().isdigit() and int(c[6]) >= a.weight and c[0] in index1})
+    for reader in wanted:
         u = index1[reader]; src = f"{a.out1}/readers/{reader}"; rd = f"{a.out}/readers/{reader}"
         assert not os.path.exists(rd), f"{rd} is there already"; os.makedirs(rd)
-        gal = a.gallery or f"{src}/gallery"; gals = [(f"{rd}/gallery", json.load(open(f"{gal}/index.json", encoding="utf-8")), "")]
-        link_tree(gal, f"{rd}/gallery")
+        own = own_patterns([(pg["number"], pg["name"]) for pg in u["pages"]])
+        gal = a.gallery or f"{src}/gallery"; gix, left = link_tree(gal, f"{rd}/gallery", own); gals = [(f"{rd}/gallery", gix, "")]
         if a.gallery2:
-            link_tree(a.gallery2, f"{rd}/gallery2"); gals.append((f"{rd}/gallery2", json.load(open(f"{a.gallery2}/index.json", encoding="utf-8")), "*"))
-        for f in ("title.md", "NOTE.md", "sigla.png") + (() if a.variant == "proof" else ("whole.md",)):
+            gix2, _ = link_tree(a.gallery2, f"{rd}/gallery2"); gals.append((f"{rd}/gallery2", gix2, "*"))
+        for f in ("title.md", "NOTE.md", "sigla.png") + (() if v == "proof" else ("whole.md",)):
             if os.path.exists(f"{src}/{f}"):
                 shutil.copyfile(f"{src}/{f}", f"{rd}/{f}")
         shutil.copytree(f"{src}/notation", f"{rd}/notation", copy_function=shutil.copyfile)
-        shutil.copyfile(f"{HERE}/config/{brief}", f"{rd}/TASK.md")
+        task = open(f"{HERE}/config/{brief}", encoding="utf-8").read()
+        if v.startswith("questions"):
+            task = re.sub(r"(?s)<!--informed-->(.*?)<!--/informed-->\n?", (lambda m: m.group(1)) if v == "questions" else "", task)
+            task = re.sub(r"(?s)<!--plain-->(.*?)<!--/plain-->\n?", (lambda m: m.group(1)) if v == "questions_plain" else "", task)
+            qs, nq = question_sheet(a.questions, reader, v == "questions", a.weight)
+            open(f"{rd}/QUESTIONS.md", "w", encoding="utf-8").write(qs)
+        open(f"{rd}/TASK.md", "w", encoding="utf-8").write(task)
         os.makedirs(f"{rd}/tools"); shutil.copyfile(f"{HERE}/config/scholar_tools/compare.py", f"{rd}/tools/compare.py")
-        if a.variant in ("referee", "continue"):
+        if withfirst:
             os.makedirs(f"{rd}/first")
             for f in ("outline.md", "unit.md"):
                 if os.path.exists(f"{src}/{f}"):
                     shutil.copyfile(f"{src}/{f}", f"{rd}/first/{f}")
-        n = w = 0
+        n = w = 0; count = [0]; hidden = {}; forwhole = []
         for pg in u["pages"]:
             pid, name = pg["pid"], pg["name"]; d = f"{rd}/{pid}"; os.makedirs(f"{d}/rows")
             for f in sorted(os.listdir(f"{src}/{pid}")):
@@ -347,18 +444,148 @@ def cmd_round2(a):
             for f in sorted(os.listdir(f"{src}/{pid}/rows")):
                 if re.fullmatch(r"r\d+_[ab]\.(png|jpg)", f):
                     shutil.copyfile(f"{src}/{pid}/rows/{f}", f"{d}/rows/{f}")
-            if a.variant in ("referee", "continue"):
+            if withfirst:
                 os.makedirs(f"{rd}/first/{pid}")
                 for f in ("argument.md", "changes.tsv", "loop.tsv"):
                     if os.path.exists(f"{src}/{pid}/{f}"):
                         shutil.copyfile(f"{src}/{pid}/{f}", f"{rd}/first/{pid}/{f}")
             for sub in ("base", "ids"):
                 shutil.copyfile(f"{a.out1}/{sub}/{name}.json", f"{a.out}/{sub}/{name}.json")
-            if a.variant != "repeat":
-                x, y = check_sheets(d, json.load(open(f"{a.out}/base/{name}.json", encoding="utf-8")), json.load(open(f"{a.out}/ids/{name}.json")), gals, pg["number"])
+            tokens = json.load(open(f"{a.out}/base/{name}.json", encoding="utf-8")); ids = json.load(open(f"{a.out}/ids/{name}.json"))
+            if v == "masked":
+                hidden[name], shown = mask_page(d, tokens, ids, a.every, a.offset, count); forwhole.append((pid, tokens, shown)); tokens = shown
+            if v != "repeat":
+                x, y = check_sheets(d, tokens, ids, gals, pg["number"], name=name)
                 n += x; w += y
-        index.append(dict(u, variant=a.variant, first=a.out1))
-        print(f"{reader} ({a.variant}): {len(u['pages'])} pages, words on the check sheets {n}, with cuttings {w}")
+        if v == "masked":
+            os.makedirs(f"{a.out}/masked", exist_ok=True); json.dump(hidden, open(f"{a.out}/masked/{reader}.json", "w"), indent=0)
+            open(f"{rd}/whole.md", "w", encoding="utf-8").write(mask_whole(open(f"{src}/whole.md", encoding="utf-8").read(), forwhole))
+        index.append(dict(u, variant=v, first=a.out1))
+        print(f"{reader} ({v}): {len(u['pages'])} pages, words on the check sheets {n}, with cuttings {w}, own cuttings left out {left}"
+              + (f", hidden {sum(map(len, hidden.values()))}" if v == "masked" else "") + (f", questions {nq}" if v.startswith("questions") else ""))
+    json.dump(index, open(ixf, "w"), indent=1, ensure_ascii=False)
+
+
+def cmd_synth(a):
+    """A folder for the reader of the whole lecture: every unit's outline, commentary, arguments and decisions
+    (no photographs), and the manuscript as the chain reads it."""
+    os.makedirs(f"{a.out}/units"); rows = []; whole = title = None
+    for out1 in a.outs.split(","):
+        for u in json.load(open(f"{out1}/readers/index.json")):
+            src = f"{out1}/readers/{u['reader']}"; dst = f"{a.out}/units/{u['reader']}"; os.makedirs(dst)
+            for f in ("outline.md", "unit.md", "method.md"):
+                if os.path.exists(f"{src}/{f}"):
+                    shutil.copyfile(f"{src}/{f}", f"{dst}/{f}")
+            for pg in u["pages"]:
+                os.makedirs(f"{dst}/{pg['pid']}")
+                for f in ("argument.md", "changes.tsv"):
+                    if os.path.exists(f"{src}/{pg['pid']}/{f}"):
+                        shutil.copyfile(f"{src}/{pg['pid']}/{f}", f"{dst}/{pg['pid']}/{f}")
+            rows.append(u["reader"] + "\t" + ", ".join(pg["pid"] for pg in u["pages"]))
+            whole = whole or f"{src}/whole.md"; title = title or f"{src}/title.md"
+    open(f"{a.out}/units/index.tsv", "w").write("\n".join(rows) + "\n")
+    shutil.copyfile(a.whole or whole, f"{a.out}/whole.md"); shutil.copyfile(title, f"{a.out}/title.md")
+    shutil.copyfile(f"{HERE}/config/scholar_synthesis.md", f"{a.out}/TASK.md")
+    print(f"{a.out}: {len(rows)} units")
+
+
+TEST2930 = (25, 45, 64, 85, 91, 113)
+
+
+def edition_rows(p):
+    """The rows of a published 1929/30 page (edition/pages/pNNN.md, block D): [(row, layer, text, notes)] with
+    layer T (the expert's transcription), M (a machine reading where the transcription has nothing) or – (no text);
+    and the page's list of doubts already on record."""
+    rows = []; doubts = []; inD = False
+    for ln in open(f"{HERE}/edition/pages/p{p:03d}.md", encoding="utf-8"):
+        ln = ln.rstrip("\n")
+        if ln.startswith("## "):
+            inD = ln.startswith("## D")
+            continue
+        if not inD:
+            continue
+        m = re.match(r"- \*\*l(\d+)!?\*\* ?(.*)", ln)
+        if m:
+            rows.append([int(m.group(1)), "T", m.group(2).strip(), []]); continue
+        if ln.startswith("| ") and not ln.startswith("| line") and not ln.startswith("|---"):
+            doubts.append(ln); continue
+        m = re.match(r"\s*<sub>(.*?)</sub>\s*$", ln)
+        if m and rows:
+            t = m.group(1); r = rows[-1]
+            mm = re.match(r"(machine proposal|formulas read from the photograph|read from the photograph in a second pass)[^:]*\(not part of the transcription\): (.*)", t)
+            if mm:
+                r[1] = "M"; r[2] = mm.group(2).strip()
+            elif t.startswith("note:"):
+                r[3].append(t)
+            elif t.startswith("formulas and longhand read from the image"):
+                r[1] = "M"
+    for r in rows:
+        if r[2].startswith("—") or r[2].startswith("⟨not aligned⟩"):
+            r[1] = "–"
+        elif r[2].startswith("⟨…⟩") and r[1] == "T":
+            r[1] = "M"
+    return rows, doubts
+
+
+def cmd_edition2930(a):
+    """Units of published 1929/30 pages: the transcription on its rows, the machine readings of the rows it leaves
+    out, photographs, check sheets with cuttings from other pages.  No test page, in the units or in the context."""
+    from PIL import Image, ImageDraw, ImageFont
+    font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 26)
+    units = [[int(x) for x in g.split(",")] for g in a.units.split(";")]
+    tok = lambda t: re.findall(r"\$[^$]*\$[.,;:)]*|\S+", t)
+    pages = [p for p in range(1, 126) if p not in TEST2930 and os.path.exists(f"{HERE}/edition/pages/p{p:03d}.md")]
+    whole = ["# Bernays, Mathematische Logik, lecture manuscript 1929/30: the pages as they stand (the expert's working transcription; "
+             "rows it leaves out as machine readers read them, in ⟦…⟧; six pages are held back and missing)", ""]
+    R = {p: edition_rows(p) for p in pages}
+    for p in pages:
+        whole += [f"## Page {p}", ""] + [(t if l == "T" else f"⟦{t}⟧") for _, l, t, _ in R[p][0] if l != "–"] + [""]
+    whole = "\n".join(whole) + "\n"
+    gal = a.gallery; gix = json.load(open(f"{gal}/index.json", encoding="utf-8"))
+    for sub in ("base", "ids"):
+        os.makedirs(f"{a.out}/{sub}", exist_ok=True)
+    ixf = f"{a.out}/readers/index.json"; index = json.load(open(ixf)) if os.path.exists(ixf) else []
+    for i, ps in enumerate(units, a.first):
+        reader = f"{a.prefix}{i:02d}"; rd = f"{a.out}/readers/{reader}"; assert not os.path.exists(rd), f"{rd} is there already"
+        os.makedirs(rd); pids = []; nt = nm = nw = nc = 0
+        link_tree(gal, f"{rd}/gallery", own_patterns([(p, None) for p in ps]))
+        for p in ps:
+            assert p not in TEST2930 and p in R
+            rows, doubts = R[p]; name = f"p{p:03d}"; pid = f"page{p:03d}"; d = f"{rd}/{pid}"; os.makedirs(f"{d}/rows")
+            T = []; lines = [f"# Page {p}, as it stands", ""]
+            if doubts:
+                lines += ["Doubts about the transcription already on record (line | transcription | supported by the ink | how tested):", ""] + doubts + [""]
+            for r, layer, text, notes in rows:
+                if layer == "–":
+                    lines.append(f"r{r:02d} | – | (not text)")
+                else:
+                    ts = tok(text); k0 = len(T)
+                    T += [dict(row=r, k=k, text=t, struck=False, layer=layer) for k, t in enumerate(ts, 1)]
+                    lines.append(f"r{r:02d} | {layer} | " + " ".join(f"{k}:{t}" for k, t in enumerate(ts, 1)))
+                    nt += len(ts); nm += len(ts) if layer == "M" else 0
+                lines += [f"      {n}" for n in notes]
+                src = f"{HERE}/data/linecrops/p{p:03d}/l{r:02d}.jpg"
+                if os.path.exists(src):
+                    shutil.copyfile(src, f"{d}/rows/r{r:02d}_a.jpg")
+            open(f"{d}/text.md", "w", encoding="utf-8").write("\n".join(lines) + "\n")
+            json.dump(T, open(f"{a.out}/base/{name}.json", "w", encoding="utf-8"), ensure_ascii=False)
+            ids = {f"r{t['row']:02d}.{t['k']}": j for j, t in enumerate(T)}; json.dump(ids, open(f"{a.out}/ids/{name}.json", "w"))
+            boxes = {int(l["line"]): l["bbox"] for l in json.load(open(f"{HERE}/data/lines/p{p:03d}.json"))["lines"] if l.get("bbox")}
+            im = Image.open(f"{HERE}/data/pages/p{p:03d}.png").convert("L"); dr = ImageDraw.Draw(im)
+            for r, (x0, y0, x1, y1) in boxes.items():
+                dr.rectangle((x0, y0, x1, y1), outline=110, width=2); dr.text((max(0, x0 - 60), y0 + 4), f"r{r:02d}", fill=0, font=font)
+            sc = 1400 / im.width; im.resize((1400, round(im.height * sc)), Image.LANCZOS).save(f"{d}/overview.jpg", quality=86)
+            x, y = check_sheets(d, T, ids, [(gal, gix, "")], p); nw += x; nc += y
+            pids.append(dict(pid=pid, name=name, number=p))
+        open(f"{rd}/title.md", "w", encoding="utf-8").write("Paul Bernays, Mathematische Logik, lecture manuscript, Göttingen, winter semester 1929/30 (ETH Hs 973:212)\n")
+        open(f"{rd}/whole.md", "w", encoding="utf-8").write(whole)
+        os.makedirs(f"{rd}/notation")
+        for f in ("notation_1.png", "notation_2.png", "notation.md"):
+            shutil.copyfile(f"{HERE}/config/notation/{f}", f"{rd}/notation/{f}")
+        shutil.copyfile(f"{HERE}/config/scholar_loop_2930.md", f"{rd}/TASK.md")
+        os.makedirs(f"{rd}/tools"); shutil.copyfile(f"{HERE}/config/scholar_tools/compare.py", f"{rd}/tools/compare.py")
+        index.append(dict(reader=reader, pages=pids, kind="edition2930", title="1929/30"))
+        print(f"{reader}: pages {ps} | tokens {nt}, of them machine-read {nm} | words on check sheets {nw}, with cuttings {nc}")
     json.dump(index, open(ixf, "w"), indent=1, ensure_ascii=False)
 
 
@@ -375,7 +602,7 @@ def read_changes(d):
         if not m or len(c) < 3:
             continue
         cert = re.sub(r"[^0-9]", "", c[3]) if len(c) > 3 else ""
-        v = c[1].lower(); v = "change" if v.startswith("change") else "open" if v.startswith("open") else "keep"
+        v = c[1].lower(); v = "change" if v.startswith("change") else "open" if v.startswith("open") else "doubt" if v.startswith("doubt") else "keep"
         out.append(dict(id=m.group(1), ins=bool(m.group(2)), verdict=v, new=c[2], cert=int(cert) if cert else 0,
                         ink=c[4] if len(c) > 4 else "", argument=c[5] if len(c) > 5 else ""))
     return out
@@ -526,6 +753,59 @@ def cmd_score1927(a):
     json.dump(dict(blocks=want, counts=dict(T), each=each if not a.quiet else []), open(f"{a.out}/score1927_{a.tag}_{a.min}.json", "w"), indent=1, ensure_ascii=False)
 
 
+def cmd_compare1927(a):
+    """Several readings of the same development units side by side: which of the wrong word tokens each made a
+    suspect (a token is wrong when nonsense in its place leaves the count of differences where it was), what
+    each did with them, and how the changes fare alone, by who proposed them and by how many proposed the same."""
+    import collate as C
+    outs = a.outs.split(","); labels = a.labels.split(","); T = collections.Counter()
+    idx = {o: {p["name"]: (rd, p["pid"]) for x, rd in units(o) for p in x["pages"]} for o in outs}; o0 = outs[0]
+    norm = lambda t: " ".join(re.sub(r"[^a-zäöüß0-9$\\ ]", "", t.lower()).split())
+    for b in sorted(int(x) for x in a.blocks.split(",")):
+        C.setup(a.run, a.map, key=True); lists = C.run_lists(); pg = C.block_pages(b)
+        if not pg or not any(n in idx[o0] for n in pg):
+            continue
+        A0 = {n: (json.load(open(f"{o0}/base/{n}.json", encoding="utf-8")) if n in idx[o0] else lists[n]) for n in pg}
+        e0 = C.errs(b, A0, "nocancel")[0]
+        for n in pg:
+            if n not in idx[o0]:
+                continue
+            base = A0[n]; ids = json.load(open(f"{o0}/ids/{n}.json")); wrong = set(); words = set()
+            for tid, i in ids.items():
+                t = base[i]["text"]
+                if "$" in t or "¤" in t:
+                    continue
+                words.add(tid); L = [dict(x) for x in base]; L[i]["text"] = "qqxqq"; B = dict(A0); B[n] = L
+                if C.errs(b, B, "nocancel")[0] <= e0:
+                    wrong.add(tid)
+            T["word tokens"] += len(words); T["word tokens that are wrong"] += len(wrong)
+            props = collections.defaultdict(dict)
+            for o, lab in zip(outs, labels):
+                if n not in idx[o]:
+                    continue
+                rd, pid = idx[o][n]; ch = read_changes(f"{rd}/{pid}"); first = {}
+                for c in ch:
+                    if not c["ins"]:
+                        first.setdefault(c["id"], c)
+                for tid in words:
+                    c = first.get(tid); T[f"{lab}: {'wrong' if tid in wrong else 'right'} tokens: " + (c["verdict"] if c else "not a suspect")] += 1
+                for k, c in enumerate(ch):
+                    if c["verdict"] == "change" and c["cert"] >= a.min and "$" not in c["new"] and not (c["id"] in ids and c["id"] not in words):
+                        props[(c["id"], c["ins"], norm(c["new"]))][lab] = (o, k)
+            for key, who in props.items():
+                o, k = next(iter(who.values())); rd, pid = idx[o][n]
+                B = dict(A0); B[n] = apply_changes(base, ids, read_changes(f"{rd}/{pid}"), a.min, only=k)[0]
+                ex = C.errs(b, B, "nocancel")[0]; res = "repaired" if ex < e0 else "broken" if ex > e0 else "no change in the count"
+                T[f"word change proposed by {len(who)} of {len(outs)}: {res}"] += 1
+                for lab in who:
+                    T[f"{lab}: word change alone: {res}"] += 1
+                T[f"word change by {'+'.join(l for l in labels if l in who)}: {res}"] += 1
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    if a.save:
+        json.dump(dict(T), open(a.save, "w"), indent=1, ensure_ascii=False, sort_keys=True)
+
+
 def cmd_scorefolds(a):
     import scholar_words as SW
     T = collections.Counter(); each = []
@@ -591,8 +871,14 @@ def main():
     p = sub.add_parser("folds"); p.add_argument("out"); p.add_argument("--units", required=True); p.add_argument("--prefix", default="k"); p.add_argument("--first", type=int, default=1); p.set_defaults(f=cmd_folds)
     p = sub.add_parser("gallery"); p.add_argument("out"); p.add_argument("--run", required=True); p.add_argument("--map", required=True); p.add_argument("--per", type=int, default=5)
     p.add_argument("--only"); p.set_defaults(f=cmd_gallery)
-    p = sub.add_parser("round2"); p.add_argument("out1"); p.add_argument("out"); p.add_argument("--units", required=True)
-    p.add_argument("--variant", required=True, choices=("referee", "continue", "proof", "repeat")); p.add_argument("--gallery"); p.add_argument("--gallery2"); p.set_defaults(f=cmd_round2)
+    p = sub.add_parser("round2"); p.add_argument("out1"); p.add_argument("out"); p.add_argument("--units", required=True); p.add_argument("--questions")
+    p.add_argument("--weight", type=int, default=2); p.add_argument("--every", type=int, default=4); p.add_argument("--offset", type=int, default=2)
+    p.add_argument("--variant", required=True, choices=("referee", "continue", "proof", "repeat", "masked", "questions", "questions_plain")); p.add_argument("--gallery"); p.add_argument("--gallery2"); p.set_defaults(f=cmd_round2)
+    p = sub.add_parser("synth"); p.add_argument("out"); p.add_argument("--outs", required=True); p.add_argument("--whole"); p.set_defaults(f=cmd_synth)
+    p = sub.add_parser("edition2930"); p.add_argument("out"); p.add_argument("--units", required=True); p.add_argument("--prefix", default="c"); p.add_argument("--first", type=int, default=1)
+    p.add_argument("--gallery", default=GALLERY); p.set_defaults(f=cmd_edition2930)
+    p = sub.add_parser("compare1927"); p.add_argument("--outs", required=True); p.add_argument("--labels", required=True); p.add_argument("--blocks", required=True)
+    p.add_argument("--run", required=True); p.add_argument("--map", required=True); p.add_argument("--min", type=int, default=60); p.add_argument("--save"); p.set_defaults(f=cmd_compare1927)
     p = sub.add_parser("collect"); p.add_argument("out"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_collect)
     p = sub.add_parser("score1927"); p.add_argument("out"); p.add_argument("--blocks", default=""); p.add_argument("--plan")
     p.add_argument("--run", default=os.path.join(HERE, "data/ms1927/LAY")); p.add_argument("--map", default=os.path.join(HERE, "annotations/ms1927/mapping.json")); p.add_argument("--min", type=int, default=60); p.add_argument("--each", action="store_true")

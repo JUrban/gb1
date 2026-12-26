@@ -12876,7 +12876,7 @@ tool saved the output under `/home` by itself (they report it and say they did n
 
 | | tokens | taken to the ink | changes (words, formulas) | word differences | formulas the same |
 |---|---|---|---|---|---|
-| 1927 development blocks 1–10 (3 units) | 2,463 | 219 | 11, 0 | 264 → 261 of 2,195 | 126 → 126 |
+| 1927 development blocks 1–10 (3 units) | 2,463 | 208 | 11, 0 | 264 → 261 of 2,195 | 126 → 126 |
 | 1927 held-back blocks 12–21, sums only (3 units) | 1,368 | 232 | 19, 5 | 143 → 138 of 1,102 | 67 → 67 of 80 |
 | 1927 held-back blocks 73–105, sums only (in 17 units) | 12,345 | 1,572 | 129, 35 | 85 → 76 of 710 | 50 → 50 of 67 |
 | 1927 pages 17–38 (5 units, no key used) | 3,860 | 360 | 43, 8 | | |
@@ -12930,7 +12930,7 @@ spellings for 1927, 1,218 of 516 for 1934 (the first round had only cuttings fro
 check sheet for every row**: the row, and under it for every word of the reading up to three cuttings of the
 same word from other pages (never the same page).  The question changes from "can this outline be that word?"
 to "does it look like the other times he wrote it?", which is a comparison of two pictures and needs no reading
-of shorthand.  75 to 88 % of the words of three letters and more have a cutting.  (c) `tools/compare.py`: a
+of shorthand.  70 to 88 % of the words of three letters and more have a cutting.  (c) `tools/compare.py`: a
 piece of a row above all cuttings of two to four candidate words.
 
 *Three designs*, each on the same twelve units (1927 development d01–d03, 1927 held-back h01–h03, fold pages
@@ -12967,3 +12967,126 @@ the held-back sum does not get worse; otherwise no second round for corrections 
 the commentary (the 1929/30 pages, one synthesis per manuscript).  What enters an edition is decided as
 registered in H35, class by class, with the shared changes as one more class.  Cost: 36 readers, 9 to 11
 million tokens; the registered 35 to 70 million for H35 stands as the bound for everything today.
+
+## H36 result: a second round with check sheets repairs little more; the readers keep four of five wrong words they look at. H37 and H38 registered (26 Dec 2026, 11:15)
+
+All 36 second-round readers are back (12 referees, 12 continued first readers, 12 proof-readers), every folder with
+`done.txt`. Scored exactly as registered.  (Correction to the entry before: the first round took 208 word tokens
+to the ink on the development blocks, not 219, and 70 to 88 % of the words of three letters and more have a
+cutting, not 75 to 88 %; both lines are corrected above.)
+
+| | 1927 development blocks 1–10: word differences (264 before) | each word change alone: repaired / broken / no change | 1927 held-back blocks 12–21, sums (143 before) | fold pages 1929/30: word differences (86 before) | fold, each alone: repaired / broken | fold formulas the same / compared |
+|---|---|---|---|---|---|---|
+| first round (H35) | 261 | 6 / 3 / 2 | 138 | 84 | 4 / 2 | 35 / 58 |
+| referee | 259 | 9 / 4 / 4 | 136 | 80 | 7 / 1 | 35 / 58 |
+| first reader continued | 259 | 10 / 5 / 4 | 136 | 83 | 5 / 2 | 35 / 58 |
+| proof-reader | 257 | 11 / 4 / 4 | 140 | 78 | 10 / 2 | 38 / 60 |
+
+No formula count moved on the keyed 1927 pages in any design (exact 126 of 145 before and after on the development
+blocks, 67 before and after on the held-back blocks).
+
+**Which wrong words did they notice, and what did they do with them** (`scholar_loop.py compare1927`, new; a
+word token counts as wrong when nonsense in its place leaves the count of differences where it was: 265 of the
+2,322 word tokens of the development pages):
+
+| reading | wrong tokens among its suspects | of these changed / kept / left open | right tokens among its suspects | of these changed |
+|---|---|---|---|---|
+| first round | 57 | 6 / 44 / 7 | 93 | 2 |
+| referee | 86 | 12 / 70 / 4 | 168 | 2 |
+| first reader continued | 99 | 11 / 81 / 7 | 199 | 2 |
+| proof-reader | 51 | 16 / 28 / 7 | 62 | 3 |
+
+The same word change proposed by two or more of the four readings: 8 repaired, 4 broken, 3 without effect on the
+count; proposed by one reading only: 10 repaired, 4 broken, 5 without effect.
+
+**Against the registration.** Check sheets were to bring 40 % of the wrong words among the suspects: they brought
+86 and 99 of 265 with the argument and 51 of 265 without it, so no.  Referee and continued reader were to repair
+12 to 30 differences and break at most half as many: 9 and 10 repaired, 4 and 5 broken, so no.  The proof-reader
+was to repair 8 to 20 and break up to as many: 11 and 4, yes.  Referee and continued reader within 5 words of each
+other: yes (both 259).  Shared changes four times as often right as wrong: no (8 to 4).  Fold formulas 38 to 45 of
+58: no for the two designs with the argument (35 of 58), 38 of 60 for the proof-reader.
+
+**Decision by the registered rule.** Net gain on the development blocks: proof-reader 7, referee 5, continued
+reader 5.  The differences are below 5, so the tie goes to the referee, and its net gain is below 8: no second
+round for corrections is run over the other units, and no class of changes enters an edition.  The corrections of
+all four readings stay proposals beside the text.
+
+**What this teaches about the loop.** The first round looked at one wrong word in five and the check sheets
+raised that to one in three, but the larger loss is one step later: a reader who has the argument and looks at a
+wrong word keeps it four times out of five (44 of 57, 70 of 86, 81 of 99), the proof-reader without the argument
+one time in two (28 of 51).  Agreement between readings does not help, since they share the cause.  Two
+explanations fit: the printed word holds the eye (the reader sees in the outline what the text says), or the reader
+cannot read these outlines without a word to test and so can only confirm.  They ask for different remedies, and
+H37 separates them.
+
+Known flaw of the second-round folders, reported by several readers: for rare words the only cutting on a check
+sheet was sometimes the place under test itself (the cuttings of the four 1927 runs number the pages by two
+different maps, so leaving out "this page" by number missed some).  Repaired now: cuttings carry the name of their
+photograph (`own1927v2`: 1,997 cuttings of 800 spellings from 110 photographs; 1934: 1,306 of 516 from 61), a
+page's own cuttings are left out by that name on the check sheets, and `tools/compare.py` leaves out the cuttings
+of the reader's own pages.  The H36 numbers above were measured with the flaw.
+
+Tool logs: the 24 fresh readers 5,327,582 tokens, all without a path outside their folder; the 12 continued
+readers end at 3,132,672 tokens of context (2,528,616 at the end of the first round), 11 clean and d01 with the
+`/home` entry already recorded for its first round.  One referee (h02) reports that a command of its own was
+refused once and that it had first filled the column "judged the same" of `rows.tsv` by script and then replaced
+it by a table typed from the sheets; several others say the column was filled by rule, so that column is not
+evidence of anything.
+
+### The first round on the 1929/30 manuscript (brief `config/scholar_loop_2930.md`)
+
+Thirty readers, units of four consecutive pages, the six test pages left out of every folder and of the context.
+Rows the expert transcribed are never changed (a failing step plus ink gives a `doubt`); rows only the machine
+read can be changed.  All thirty handed in everything; logs without a path outside the folders; 9,474,808 tokens.
+119 pages with an argument; 4,245 of 12,486 tokens taken to the ink; on machine-read rows 262 word changes and 84
+formula changes; doubts about the transcription 226 words and 102 formulas; open 47 words and 10 formulas;
+commentary (`unit.md`) 37,510 words.  The doubts are candidates for `notes/transcription_doubts.md`, not
+changes.  Two flaws in these folders reported by the readers: a word carrying a query mark in the transcription got
+no cuttings on its check sheet (the mark went into the spelling looked up), and `tools/compare.py` could show the
+doubted word itself as its own specimen.
+
+### The readers of the whole lecture (brief `config/scholar_synthesis.md`)
+
+One reader per manuscript got every unit's outline, commentary, arguments and decisions, no photographs, and wrote
+the order of the leaves, the lecture as one argument, the notation, what stays open, and questions for the ink.
+1927: order of all 110 leaves, lecture 5,519 words, 34 questions (weight 3: 5, weight 2: 16, weight 1: 13).  1934:
+order of the leaves, 38 questions (5, 18, 15); the text stays private.  504,129 tokens for both.  These questions
+are the outer loop: the lecture read as a whole sends the reader back to named places.
+
+### H37 (registered): does the printed word hold the eye?  Masked reading on the development pages
+
+**Design.** Units d01 to d03 (development blocks 1 to 10).  A fresh reader gets the pages as issued, but in
+`text.md` every fourth word token of three letters and more is replaced by a blank, in the context file too; no
+first reader's files; check sheets carry cuttings for the words that are shown and a blank label where a word is
+hidden.  For each blank the reader writes candidates from the sentence and the argument first, then looks at the
+ink, compares cuttings of the candidates and decides on a word or leaves it open.  Brief
+`config/scholar_loop_masked.md`.
+**Measured** against the working draft: (a) of the hidden words the chain has right, how many the reader gives the
+same; (b) of the hidden words the chain has wrong, how many the reader repairs; (c) the effect on the count of
+putting the reader's word wherever its certainty is 75 and more, and 90 and more.
+**Expectation.** (a) 80 to 92 %; (b) 20 to 40 % (the readers who saw the word changed 6 of 57 and 12 of 86);
+(c) at 75 and more a loss, at 90 and more between −5 and +10.
+**Decision.** If (b) is 25 % or more and (a) 90 % or more, the printed word was the obstacle: build "read blind,
+then compare the two words where they differ" and test it on the held-back blocks in sums.  If (b) is below 15 %,
+the readers cannot read these outlines unaided, hiding the word does not help, and the ink side of the loop stays
+check sheets and cuttings with corrections as proposals.  Between the two: report, no further build today.
+Cost: 3 readers, about 1 million tokens.
+
+### H38 (registered): the outer loop.  The questions of the whole-lecture readers go back to the ink, in two arms
+
+**Design.** The questions of weight 2 and 3 (1927: 21 in 14 units; 1934: 23 in 12 units).  Each unit with such
+questions gets two fresh readers with the unit's folder (pages as issued, both sets of cuttings, check sheets,
+compare tool).  **Informed** arm: place, question, the candidates and the reason the whole-lecture reader gave, and
+the first reader's files.  **Plain** arm: place and question only, no candidates, no reason, no first reader's
+files.  Each answers in `answers.tsv`: what stands there, certainty, the ink evidence.  Brief
+`config/scholar_loop_questions.md`.
+**Measured.** Per question: decided (certainty 75 and more) or not, in each arm; on the questions both decide,
+whether they read the same; how often each arm arrives at the first candidate of the whole-lecture reader.  Only
+five of the 1927 questions lie on keyed pages, too few for a score against the draft.
+**Expectation.** Both arms decide 50 to 70 % of the questions; where both decide they agree on 70 to 85 %; the
+informed arm arrives at the expected reading at least 10 points more often than the plain arm (that difference is
+the measure of how far the reason steers the eye).
+**Use.** An answer both arms give at 75 and more counts as settled by the ink and goes back to the whole-lecture
+reader, who revises the lecture; where the arms differ the place is listed open with both readings.  Nothing
+enters the text of an edition.
+Cost: 52 readers, 5 to 7 million tokens.  The 1934 answers stay private; counts only in public.
