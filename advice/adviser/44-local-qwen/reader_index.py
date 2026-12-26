@@ -23,6 +23,8 @@ def require(ok, message):
 
 
 def procedure(name):
+    if name == "annotations/outline_judge/BRIEF.md":
+        return name
     if name == "astra-independent-v1":
         name = "parallel.md"
     require(re.fullmatch(r"[a-z0-9_./-]+", name), "Invalid procedure")

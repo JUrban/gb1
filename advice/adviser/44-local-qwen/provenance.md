@@ -244,3 +244,18 @@ can be batches, settings or pages, so the count alone cannot show
 completion. The local staging and smoke-test identities are
 outside the experiment registry. Use the separate ledger verifier
 to check the files themselves and the actual links between units.
+
+## Outline comparisons
+
+Each public `answers.tsv` beside the six original item lists in
+sets A and C is a conversion of the single Sol reading. Each
+`answers_opus.tsv` is Alice's separately published result, one
+Opus judge per location. The ledger records the latter as an
+external attribution based on the published model name and
+precommitted digests. It cannot verify the hosted inference
+environment. The heading control and Qwen conditions have
+separate records. For the paired counts run
+
+```bash
+python -B "$D/reader_index.py" --run h19-agreement
+```
