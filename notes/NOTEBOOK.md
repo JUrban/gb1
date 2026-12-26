@@ -17307,3 +17307,43 @@ no judge run): two negative controls are still found (their rows hold no word in
 test tasks have the spans and rows of the earlier trial.  This is a rule on letters, not on signs: a prefix
 sign shared by words that are spelt differently is not excluded, and whether the judges' false alarms for
 *same beginning* fall is for the next packet to show.  Tests 317 of 317.
+
+## H65, the menders' side (second referees running) (26 Dec 2026, 23:32 UTC)
+
+Five Opus menders, one after the other in pairs (limit of two agents); logs: 717,372 tokens, 175 tool calls,
+"outside paths: none" for all five.  Scored with the corrected scorer (`mendscore … --rerun`); I have read
+no answer and no line of a table, only the counts and the form of the three fixed columns.
+
+| | expected | found |
+|---|---|---|
+| hand-ins | 5 of 5 | 5 of 5 |
+| marks answered by a line of their own | | 25 of 25 (mended 15, corrected 10, struck 0, kept 0) |
+| … with the three new columns filled | at least 22 | **24** (the 25th line lacks a tab between two columns) |
+| kept | at most 4 | 0 |
+| page-step marks (14): ink *reads otherwise* | 2 to 5 | **0** (*as reported* 14) |
+| page-step marks: condition found at another place, page and row named | at least 3 | **7** |
+| page-step marks: condition *supplied* | at least 5 | 4 (same rows 2, none named 1) |
+| menders who called the search | 5 | 5 (open 79, words 37, row 11, formula 2 calls) |
+| menders' checks run again | | 75 pass, 0 fail |
+
+The other marks: 3 on steps the reader had from the lecture account (ink as reported 2, no rows 1; condition
+at another place 1, supplied 1, none 1), 7 on supplied steps (no rows 7; condition at another place 2,
+supplied 5).  Lines of `mend.tsv` for steps that had no mark: 3.  Every mender added reading lines
+(`changes_v2.tsv`; the scorer counts 18 new ones, by whole line 20: keep 16, change 2, open 2).  No mender
+changed `first.md` after the first search.
+
+**Two of my expectations missed, in the same direction.**  I expected the menders to find the reading wrong
+under some of the marked page steps; they report the ink as the reader had it under all fourteen, and what
+the referees missed stands, in half of them, in another row of the notebook: for 5 of these 7 on a page
+outside the reader's units, for 2 on a page the reader had (counted from the page numbers of the last
+column against the folders).  By the registered rule (at most 2 of 14 *reads otherwise*) the machine reading
+is not what the first referees objected to on 1927; for five marks the reader's reach is, for the rest the
+reader's care in citing.  This is the menders' own account and waits for the
+second referees, who open the cited rows.
+
+The adviser's remaining notes of `56-reread` read meanwhile (lookup, native, passage, passage-results,
+recovered, conjectures, complete-results, three, checks, options, gallery_audit, fold2, proof): their
+two-pass local reader against the Opus chain on the development folds, with audits of what reached the local
+reader (reduced strips, a fixed grid of examples).  Their totals: optical reading 951 word errors on 3,247
+words, local reader after ink 851, Opus after ink 491.  Nothing in them asks me for a run; none of their
+code run.
