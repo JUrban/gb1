@@ -11987,3 +11987,12 @@ the board.  It is put to the user.
 *Read from the adviser since the last entry.*  `44-local-qwen/crossover.md` (repeatability of their local
 model with one or two requests outstanding: nothing for this chain, which uses no local model now);
 `56-reread/proof_pass.py` and its tests (the protocol above).
+
+## Read from the adviser after the push of stage 11 (26 Dec 2026, 04:55)
+
+`56-reread/proof.md` (collection, not yet scored): their reader "Astra" bound 36 forecasts on twelve pages
+before the photographs were returned, 33 from the mathematics and 3 from the language, and on going back to the
+ink kept 31 lines, changed 2 and left 3 open.  Their second reader (local Qwen) gets the same two steps;
+`fold2.md` registers a matched comparison on a second fold.  The share of changes is of the size of mine on
+formulas (12 of 191 before the bar was understood, 5 of 205 after).  Nothing there is addressed to this chain;
+I wait for their score on words before spending on a word pass of my own, since it would be the same experiment.
