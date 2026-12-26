@@ -1,0 +1,331 @@
+{
+  "example": {
+    "frequency": "der",
+    "options": 37,
+    "retrieval": {
+      "component": {
+        "hits": [
+          [
+            0.995091169,
+            {
+              "box": [
+                1224,
+                2430,
+                1235,
+                2441
+              ],
+              "inside": [
+                "axiom"
+              ],
+              "key": [
+                43,
+                20,
+                1,
+                225
+              ]
+            }
+          ],
+          [
+            0.992019735,
+            {
+              "box": [
+                1019,
+                1024,
+                1029,
+                1032
+              ],
+              "inside": [
+                "sind"
+              ],
+              "key": [
+                43,
+                9,
+                1,
+                93
+              ]
+            }
+          ]
+        ],
+        "probe": {
+          "box": [
+            1846,
+            226,
+            1857,
+            237
+          ],
+          "inside": [
+            ""
+          ],
+          "key": [
+            42,
+            1,
+            1,
+            33
+          ]
+        },
+        "word": "axiome"
+      },
+      "component_first": {
+        "hits": [
+          [
+            0.958716135,
+            {
+              "box": [
+                852,
+                887,
+                953,
+                931
+              ],
+              "inside": [
+                "n\u00e4mlich"
+              ],
+              "key": [
+                42,
+                8,
+                1,
+                103
+              ]
+            }
+          ],
+          [
+            0.919325891,
+            {
+              "box": [
+                225,
+                1807,
+                332,
+                1857
+              ],
+              "inside": [
+                "n\u00e4mlich"
+              ],
+              "key": [
+                41,
+                15,
+                1,
+                185
+              ]
+            }
+          ]
+        ],
+        "probe": {
+          "box": [
+            207,
+            174,
+            285,
+            219
+          ],
+          "inside": [
+            "n\u00e4mlich"
+          ],
+          "key": [
+            42,
+            1,
+            1,
+            16
+          ]
+        },
+        "word": "n\u00e4mlich"
+      },
+      "token": {
+        "hits": [
+          [
+            0.992019735,
+            {
+              "box": [
+                1019,
+                1024,
+                1029,
+                1032
+              ],
+              "inside": [
+                "sind"
+              ],
+              "key": [
+                43,
+                9,
+                0,
+                4
+              ]
+            }
+          ],
+          [
+            0.989129224,
+            {
+              "box": [
+                1517,
+                402,
+                1528,
+                412
+              ],
+              "inside": [
+                "satz"
+              ],
+              "key": [
+                43,
+                3,
+                0,
+                8
+              ]
+            }
+          ]
+        ],
+        "probe": {
+          "box": [
+            1846,
+            226,
+            1857,
+            237
+          ],
+          "inside": [
+            ""
+          ],
+          "key": [
+            42,
+            1,
+            0,
+            18
+          ]
+        },
+        "word": "unters\u00e4tze"
+      },
+      "token_first": {
+        "hits": [
+          [
+            0.917333966,
+            {
+              "box": [
+                904,
+                1106,
+                956,
+                1151
+              ],
+              "inside": [
+                "von"
+              ],
+              "key": [
+                41,
+                10,
+                0,
+                4
+              ]
+            }
+          ],
+          [
+            0.903375813,
+            {
+              "box": [
+                757,
+                883,
+                807,
+                929
+              ],
+              "inside": [
+                "dann"
+              ],
+              "key": [
+                42,
+                8,
+                0,
+                2
+              ]
+            }
+          ]
+        ],
+        "probe": {
+          "box": [
+            207,
+            174,
+            285,
+            219
+          ],
+          "inside": [
+            "n\u00e4mlich"
+          ],
+          "key": [
+            42,
+            1,
+            0,
+            0
+          ]
+        },
+        "word": "die"
+      }
+    }
+  },
+  "predictions": "beab01335622ed694560fb989ede38d30b446edd4d440dd04086af0b551a1ae1",
+  "retrieval": {
+    "first": {
+      "chain_only": 13,
+      "rival_only": 1,
+      "third": 3,
+      "unpaired": 2
+    },
+    "hit_rows": {
+      "component_first": [
+        [
+          42,
+          1
+        ]
+      ]
+    },
+    "n": {
+      "chain_only": 135,
+      "ending": 8,
+      "rival_only": 8,
+      "third": 17,
+      "unpaired": 11
+    },
+    "scores": {
+      "chain_only": {
+        "any_candidates": 128,
+        "component_first_proposals": 12,
+        "component_proposals": 128,
+        "frequency_proposals": 128,
+        "possible": 0,
+        "token_first_proposals": 12,
+        "token_proposals": 128
+      },
+      "ending": {
+        "any_candidates": 8,
+        "component_proposals": 8,
+        "frequency_proposals": 8,
+        "possible": 0,
+        "token_proposals": 8
+      },
+      "rival_only": {
+        "any_candidates": 7,
+        "component_proposals": 7,
+        "frequency_proposals": 7,
+        "possible": 0,
+        "token_proposals": 7
+      },
+      "third": {
+        "any_candidates": 16,
+        "component_first_hit": 1,
+        "component_first_proposals": 3,
+        "component_proposals": 16,
+        "frequency_proposals": 16,
+        "possible": 1,
+        "token_first_proposals": 3,
+        "token_proposals": 16
+      },
+      "unpaired": {
+        "any_candidates": 11,
+        "component_first_proposals": 2,
+        "component_proposals": 11,
+        "frequency_proposals": 11,
+        "possible": 0,
+        "token_first_proposals": 2,
+        "token_proposals": 11
+      }
+    }
+  },
+  "without_six": {
+    "median_length": 7,
+    "median_ratio": 0.5,
+    "n": 11,
+    "one_edit": 1,
+    "ratio_at_most_half": 6
+  }
+}
