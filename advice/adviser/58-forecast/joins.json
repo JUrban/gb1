@@ -1,0 +1,67 @@
+{
+  "distinct_alternatives_by_place": 119,
+  "links": [
+    {
+      "also_copies_equals_from": null,
+      "entry": 1,
+      "from_row": 18,
+      "occurrence": 1,
+      "offsets_after_optional_equals": [
+        [
+          9,
+          "_"
+        ]
+      ],
+      "page": 39,
+      "row": 17,
+      "versions": [
+        "second",
+        "third"
+      ]
+    },
+    {
+      "also_copies_equals_from": null,
+      "entry": 1,
+      "from_row": 7,
+      "occurrence": 1,
+      "offsets_after_optional_equals": [
+        [
+          7,
+          "^"
+        ],
+        [
+          20,
+          "^"
+        ]
+      ],
+      "page": 59,
+      "row": 9,
+      "versions": [
+        "second"
+      ]
+    },
+    {
+      "also_copies_equals_from": 8,
+      "entry": 1,
+      "from_row": 7,
+      "occurrence": 1,
+      "offsets_after_optional_equals": [
+        [
+          7,
+          "^"
+        ],
+        [
+          20,
+          "^"
+        ]
+      ],
+      "page": 59,
+      "row": 9,
+      "versions": [
+        "third"
+      ]
+    }
+  ],
+  "listed": 146,
+  "located": 145
+}

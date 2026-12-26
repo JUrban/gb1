@@ -1,0 +1,86 @@
+{
+  "classes": {
+    "collator": 69,
+    "neither": 37,
+    "never doubtful": 45,
+    "none": 9,
+    "second": 31
+  },
+  "p106_r09_collator_mark_cert": [
+    [
+      1,
+      90
+    ],
+    [
+      16,
+      65
+    ]
+  ],
+  "p106_r09_vote_cert": 65,
+  "p106_r09_worker_order": [
+    "collator",
+    "never doubtful"
+  ],
+  "pages": 53,
+  "places": 191,
+  "rows": 124,
+  "rows_with_repeated_voted_text": [
+    {
+      "assigned": [
+        1,
+        2,
+        3
+      ],
+      "ordered_options": [
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "page": 49,
+      "row": 31,
+      "token_indices": [
+        0,
+        1,
+        2
+      ]
+    },
+    {
+      "assigned": [
+        1,
+        2
+      ],
+      "ordered_options": [
+        [
+          1,
+          2
+        ]
+      ],
+      "page": 66,
+      "row": 24,
+      "token_indices": [
+        1,
+        3
+      ]
+    },
+    {
+      "assigned": [
+        1
+      ],
+      "ordered_options": [
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "page": 106,
+      "row": 9,
+      "token_indices": [
+        15
+      ]
+    }
+  ]
+}

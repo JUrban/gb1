@@ -1,0 +1,258 @@
+{
+  "all": {
+    "both_sides_same_row": 1,
+    "counts": {
+      "print": {
+        "keep": 10,
+        "places": 10,
+        "rows": 10
+      },
+      "rival": {
+        "keep": 10,
+        "places": 13,
+        "rows": 13,
+        "switch": 3
+      },
+      "tie": {
+        "keep": 7,
+        "other": 1,
+        "places": 8,
+        "rows": 7
+      }
+    },
+    "difference": 0.23076923076923078
+  },
+  "earlier": {
+    "both_sides_same_row": 1,
+    "counts": {
+      "print": {
+        "keep": 8,
+        "places": 8,
+        "rows": 8
+      },
+      "rival": {
+        "keep": 8,
+        "places": 10,
+        "rows": 10,
+        "switch": 2
+      },
+      "tie": {
+        "keep": 11,
+        "other": 1,
+        "places": 13,
+        "rows": 12,
+        "switch": 1
+      }
+    },
+    "difference": 0.2
+  },
+  "later": {
+    "both_sides_same_row": 1,
+    "counts": {
+      "print": {
+        "keep": 11,
+        "places": 11,
+        "rows": 11
+      },
+      "rival": {
+        "keep": 10,
+        "places": 13,
+        "rows": 13,
+        "switch": 3
+      },
+      "tie": {
+        "keep": 6,
+        "other": 1,
+        "places": 7,
+        "rows": 6
+      }
+    },
+    "difference": 0.23076923076923078
+  },
+  "no_singletons": {
+    "both_sides_same_row": 1,
+    "counts": {
+      "print": {
+        "keep": 10,
+        "places": 10,
+        "rows": 10
+      },
+      "rival": {
+        "keep": 10,
+        "places": 11,
+        "rows": 11,
+        "switch": 1
+      },
+      "tie": {
+        "keep": 7,
+        "other": 1,
+        "places": 10,
+        "rows": 9,
+        "switch": 2
+      }
+    },
+    "difference": 0.09090909090909091
+  },
+  "non_identical": {
+    "both_sides_same_row": 0,
+    "counts": {
+      "print": {
+        "keep": 4,
+        "places": 4,
+        "rows": 4
+      },
+      "rival": {
+        "keep": 4,
+        "places": 7,
+        "rows": 7,
+        "switch": 3
+      },
+      "tie": {
+        "keep": 5,
+        "other": 1,
+        "places": 6,
+        "rows": 5
+      }
+    },
+    "difference": 0.42857142857142855
+  },
+  "page_check": {
+    "nominated": [
+      35,
+      39,
+      42,
+      44,
+      66,
+      87,
+      104
+    ],
+    "pages": 16,
+    "triples": 560,
+    "triples_covered": 35
+  },
+  "shifts": {
+    "at_least_primary": 2,
+    "defined": 15,
+    "median": 0.0,
+    "rates": [
+      [
+        0,
+        9,
+        1,
+        7
+      ],
+      [
+        0,
+        4,
+        0,
+        7
+      ],
+      [
+        0,
+        4,
+        0,
+        7
+      ],
+      [
+        0,
+        8,
+        0,
+        7
+      ],
+      [
+        0,
+        4,
+        0,
+        3
+      ],
+      [
+        1,
+        4,
+        0,
+        7
+      ],
+      [
+        0,
+        7,
+        0,
+        7
+      ],
+      [
+        0,
+        4,
+        1,
+        7
+      ],
+      [
+        0,
+        4,
+        0,
+        7
+      ],
+      [
+        0,
+        9,
+        1,
+        4
+      ],
+      [
+        0,
+        4,
+        1,
+        6
+      ],
+      [
+        0,
+        6,
+        0,
+        5
+      ],
+      [
+        0,
+        4,
+        0,
+        4
+      ],
+      [
+        0,
+        10,
+        0,
+        8
+      ],
+      [
+        2,
+        8,
+        0,
+        7
+      ]
+    ]
+  },
+  "worker_sign": {
+    "both_sides_same_row": 0,
+    "counts": {
+      "print": {
+        "keep": 1,
+        "places": 1,
+        "rows": 1
+      },
+      "rival": {
+        "places": 3,
+        "rows": 3,
+        "switch": 3
+      },
+      "tie": {
+        "keep": 3,
+        "places": 3,
+        "rows": 2
+      }
+    },
+    "difference": 1.0
+  },
+  "worker_sign_in_exact": [
+    [
+      78,
+      7,
+      1
+    ]
+  ]
+}
