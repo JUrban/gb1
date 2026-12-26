@@ -11740,3 +11740,99 @@ Agreed: at 10 / 15 / 20 % of the nine pages the kind table catches 36.5 / 46.8 /
 also found that `corrected_words` loaded the private vocabulary for rows that do not use it, which fails in a
 clean checkout, and fixed it in `src/edition/machine.py` with a test (f327174).  Thank you; the fix is in my
 tree and both test suites are run below.
+
+## H26 result: no right formula changed, every left-out formula found; and my test held few real misreadings (26 Dec 2026, 04:39)
+
+Five Opus readers, tool logs clean ("outside paths: none" for all five): four with the photographs (arm D;
+107,360 + 98,591 + 97,859 + 89,016 = 392,826 tokens, 156 tool calls) and one with the text alone (arm S; 76,439
+tokens).  Every reader wrote an account of each page's argument first; one of them noted that on one page it had
+opened the images before writing it.  136 formulas on 19 pages, every one answered; D: 124 keep, 12 change,
+none open; S: 131 keep, none changed, 5 open.  `scripts/scholar.py score`, at certainty 60 (at 80 the same):
+
+| class | formulas | arm D, with the photographs | arm S, text alone |
+|---|---|---|---|
+| right: first reader as the transcription | 87 | 87 kept | 87 kept |
+| right: the transcription slips (photograph looked at earlier) | 15 | 15 kept | 15 kept |
+| right: the transcription's formula garbled as typed | 4 | 4 kept | 4 kept |
+| E: first reader not as the transcription, second reader has the transcription's | 14 | 10 repaired, 4 left | 14 left |
+| X: first reader not as the transcription, second reader another again | 7 | 1 changed (not the key symbol for symbol), 6 left | 7 left |
+| open or another way of typing | 9 | 9 left | 9 left |
+
+*By the registered rule* D passes: 10 of 21 repaired (the bar was 10), no right formula changed (allowed: a
+third of the repairs and at most 5 of 106).  S changes nothing and so neither repairs nor breaks.
+
+*What the test turned out to contain* (found when I read the 21 "wrong" places after the scoring; this is the
+important part).  The first blind reader was hardly ever wrong at them:
+
+* **At 10 of the 21 the first reader had typed the whole formula, in two pieces**, the second as an insertion
+  after the mark, where the transcription has one token for two formulas side by side.  The earlier scorer
+  compared mark by mark and called it a difference; my packet builder then gave the scholar only the piece at
+  the mark.  So these ten are an accidental planted test: a formula removed from the typed row.  The scholar
+  put it back **at all ten**, nine symbol for symbol as two blind readers and the transcription have it, the
+  tenth with italics typed otherwise.  The reader without photographs named the missing formula from the
+  argument alone at two of them (page 63: "Formeln" and the two schemata of the next row ask for a second) and
+  left them open, as it should without ink.
+* 8 are ways of typing, or which piece of a two-column row belongs to which mark: a lone bar as `^-` or
+  `\overline{\ }` (2), an underlined premise (1), the long and the short Sheffer stroke and the columns of
+  page 9 (5).  The scholar left all eight as typed.
+* **2 are real**: a bar over A(x) that the first reader missed (page 97, row 11), which the scholar repaired
+  from the ink ("a distinct horizontal stroke above the A"; the argument allows both, "so the ink decides"),
+  and a letter that is a German F for the first reader, a small f for the second and a plain F in the
+  transcription (page 123, row 18), which the scholar left at certainty 75, saying it could also be an f.
+* One change outside these: a comma in an index (page 123), which the comparison does not count.
+
+So the test shows three things and not a fourth.  (1) The scholar does not disturb right formulas: 0 of 106,
+and among them 19 where the transcription itself slips, which no reader "corrected" toward the expected form.
+(2) It finds what is missing from a typed row, 10 of 10, and the argument alone already points at some.  (3) Its
+notes do what the user's description asks: a prediction from the argument, then the stroke seen, then the
+decision.  (4) Whether it repairs *misread signs* is not measured: there were two.
+
+**A correction to the gap report that follows from this.**  `reports/gaps2930.md` says the first blind reader
+typed 178 of 243 formulas as the transcription and differed at 65, and gives 5.8 to 10.7 % as the range of
+one blind reader's error.  Counted again with a formula typed in two pieces taken as one, and a lone bar or an
+underline typed either way (`scripts/formula_recount.py`): **189 of 243 the same, 54 differing** (9 were two pieces, 2
+the bar or the underline).  Of the 54 the second reader has the first reader's formula at 46 (the 45 of the
+report and one more), the transcription's at 3 and a third version at 5.  Of those eight, one is a real
+misreading, one an open letter, six are typing or the columns of page 9.  So a blind formula reader's
+established error on these rows is 1 or 2 of 243, with the 6 undecided places of the report on top: under 4 %,
+not "about one in ten".  The adviser's bounds (`54-gaps/accuracy_bounds.py`) were computed from my counts
+and inherit the fault; the report is corrected below and says so.  This also takes away part of my reason for
+calling formulas the chain's weakest figure: on rows the expert transcribed, the blind readers are better
+than I had counted.  Where two readers *differ* on the left-out rows (146 formulas) the question stands.
+
+## H26b registered: the scholar on the 53 pages of 1929/30 where two formula readers differed (26 Dec 2026, 04:39; nothing run yet)
+
+By the rule of H26 the stage goes to the edition's pages.  Because the test could not show whether the scholar
+repairs misread signs, this run is built so that it shows that too, without a key.
+
+*What is read.*  The 124 left-out rows on 53 pages that held a formula doubtful after two readings.  Packets as
+in H26 (`scholar.py packets data/scholar/P1 --edition --rows …`, eight Opus readers, six or seven pages each):
+the page's text (the expert's rows, the machine-read rows as printed, doubt marks taken out), the photograph,
+the marked rows enlarged, the notation sheets.  The scholar sees the printed formula only: **not** the second or
+the third reading, and not that a formula was ever doubtful.  191 formulas in these rows: 146 that two readers
+typed differently or the first was unsure of (78 of them printed with a doubt mark today), 45 never doubtful.
+Estimated cost 0.6 to 0.7 million tokens.
+
+*What it can show.*  At 31 places the second and the third blind reader (both claude-sonnet-5-6) typed the same
+formula and the printed one (the collator's, claude-opus-5-6) is another.  If the scholar, who knows nothing of
+this, changes the printed formula to exactly theirs, three looks of two models and two kinds agree against one.
+At 68 places the third reader sided with the printed formula and the mark came off: a change there is the
+scholar against two blind readings.  The 45 never doubtful formulas are the control for meddling.
+
+*Expected.*  Of the 31: changed to the other two readers' formula at 12 to 22.  Of the 68: changed at no more
+than 8.  Of the 45: changed at no more than 2.  Of all 191: 15 to 30 formulas that no reader has typed (the
+hard ones, where three readers gave three formulas 37 times).
+
+*What is printed* (fixed now; conservative: a formula changes in print only when two independent looks at the
+ink agree on it):
+1. scholar's formula = the second or the third reader's, symbol for symbol, and not the printed one, at
+   certainty 60 or more: that formula is printed.  Without a mark if both blind readers have it; with the doubt
+   mark if one has it.  The formula it replaces goes to block G.
+2. scholar changes a formula whose mark had come off (third = first), or one never doubtful: the printed
+   formula stays, the doubt mark is set, the scholar's formula and note go to block G.
+3. scholar's formula is one no reader typed: block G only; a mark that is there stays, none is added unless
+   case 2 applies.
+4. scholar keeps the printed formula: nothing changes in print (a mark stays; the test did not show that a
+   "keep" is evidence).  `open`: as keep, and noted in block G.
+The transcription is not touched.  If more than 8 of the 68 or more than 2 of the 45 are changed, I look at
+those places in the photographs before anything is applied and report what I find.

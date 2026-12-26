@@ -130,10 +130,26 @@ def cmd_packets(a):
     so that the readers get like loads; the key stays in OUT/key.json."""
     import shutil
     from PIL import Image, ImageDraw, ImageFont, ImageOps
-    key = json.load(open(f"{a.out}/key.json", encoding="utf-8")); first = json.load(open(f"{a.out}/first_reader_rows.json", encoding="utf-8"))
+    key = json.load(open(f"{a.out}/key.json", encoding="utf-8")) if not a.edition else []
+    first = json.load(open(f"{a.out}/first_reader_rows.json", encoding="utf-8")) if not a.edition else {}
     pages = sorted({p["page"] for p in key if p["status"] in ("E", "S")}) if not a.pages else [int(x) for x in a.pages.split(",")]
     font = lambda n: ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", n)
     loads = []; index = []
+    if a.edition:                                        # the edition's machine-read rows: every row of the pages named that holds a formula picked by --rows
+        pick = json.load(open(a.rows, encoding="utf-8")) if a.rows else None
+        for page in pages:
+            name = f"p{page:03d}"; listed = {}; numbers = {}
+            rows = json.load(open(f"{HERE}/annotations/gaps2930/{name}.json", encoding="utf-8"))["rows"]
+            for lid, r in rows.items():
+                if not r.get("formulas") or (pick is not None and int(lid) not in pick.get(name, [])):
+                    continue
+                text = " ".join(re.sub(r"\[(\$[^$]*\$)\?\]", r"\1", r["text"].replace("<sup>?</sup>", "")).split())
+                fl = [(j, j, m) for j, m in enumerate(re.findall(r"\$[^$]*\$", text), 1)]
+                if fl:
+                    listed[int(lid)] = text; numbers[int(lid)] = fl
+            if listed:
+                loads.append((len(listed), page, page_rows(page, listed), listed, numbers))
+        pages = []
     for page in pages:
         name = f"p{page:03d}"; listed = {}; numbers = {}
         for k, r in first.items():
@@ -163,7 +179,8 @@ def cmd_packets(a):
         shutil.copyfile(f"{HERE}/config/{'scholar_sense_only' if a.no_ink else 'scholar'}.md", f"{rd}/TASK.md")
         if a.no_ink:
             continue
-        boxes = {l["line"]: l["bbox"] for l in json.load(open(f"{G3}/lines/p{page:03d}.json"))["lines"]}
+        bp = next(f"{g}/lines/p{page:03d}.json" for g in (G3, f"{HERE}/data/gaps2930/G1", f"{HERE}/data/gaps2930/G2") if os.path.exists(f"{g}/lines/p{page:03d}.json"))
+        boxes = {l["line"]: l["bbox"] for l in json.load(open(bp))["lines"]}
         im = Image.open(f"{HERE}/data/pages/p{page:03d}.png").convert("L"); W, H = im.size
         sc = 1200 / W; ov = im.resize((1200, int(H * sc)), Image.LANCZOS).convert("RGB"); dr = ImageDraw.Draw(ov)
         for lid, (x0, y0, x1, y1) in sorted(boxes.items()):
@@ -253,7 +270,8 @@ def main():
     ap = argparse.ArgumentParser(); sub = ap.add_subparsers(dest="cmd", required=True)
     p = sub.add_parser("places"); p.add_argument("out"); p.set_defaults(f=cmd_places)
     p = sub.add_parser("packets"); p.add_argument("out"); p.add_argument("--readers", type=int, default=4); p.add_argument("--arm", default="d"); p.add_argument("--no-ink", action="store_true")
-    p.add_argument("--pages"); p.set_defaults(f=cmd_packets)
+    p.add_argument("--pages"); p.add_argument("--edition", action="store_true", help="rows of annotations/gaps2930 (the edition's machine-read rows) in place of the test rows")
+    p.add_argument("--rows", help="with --edition: JSON {page name: [rows]} of the rows to mark; default every row with a formula"); p.set_defaults(f=cmd_packets)
     p = sub.add_parser("score"); p.add_argument("out"); p.add_argument("folders"); p.add_argument("--arm", default="d"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_score)
     a = ap.parse_args(); a.f(a)
 
