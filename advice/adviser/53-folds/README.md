@@ -152,3 +152,10 @@ a missing, incomplete or different run.
 (cd "$V" && python -B -m unittest -q test_fold_gate)
 python -B "$V/fold_gate.py" --folder "$PRIVATE/f3" --out "$PRIVATE/timing"
 ```
+
+The second CPU exercise used the fold 4 training projection. It
+ran for 45.52 seconds inside the wrapper, including 12.21 and
+10.76 seconds for the two evaluation passes. All three sampled
+source categories appeared in the second epoch. This checks the
+additional timing fields. Keep this small checkpoint out of the
+decoder too.

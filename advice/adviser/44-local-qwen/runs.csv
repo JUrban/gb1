@@ -151,3 +151,4 @@ a1c-projection4,fold-inputs,../53-folds/project_fold.py,a21ec53,1929-30,training
 a1c-lm3,adapted-fold,../53-folds/fold_lm.py,f70b08a,1929-30,adapted fold 3 language model without 1927,,a1c-projection3,../53-folds/README.md
 a1c-lm4,adapted-fold,../53-folds/fold_lm.py,f70b08a,1929-30,adapted fold 4 language model without 1927,,a1c-projection4,../53-folds/README.md
 a1c-cpu-smoke3,fold-train-smoke,../53-folds/fold_train.py,f70b08a,1929-30,small CPU checkpoint test only on fold 3 training data,,a1c-projection3,../53-folds/README.md
+a1c-cpu-smoke4,fold-train-smoke,../53-folds/fold_train.py,25182db,1929-30,CPU checkpoint and timing fields test only on fold 4 training data,,a1c-projection4,../53-folds/README.md
