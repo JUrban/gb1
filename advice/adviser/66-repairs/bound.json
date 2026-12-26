@@ -1,0 +1,92 @@
+{
+  "scoring sequence": {
+    "by group": {
+      "M bar": {
+        "at least ambiguous": 0,
+        "controls": 3,
+        "rows permitting uniqueness": 5
+      },
+      "M letter": {
+        "at least ambiguous": 0,
+        "controls": 6,
+        "rows permitting uniqueness": 6
+      },
+      "M sign": {
+        "at least ambiguous": 0,
+        "controls": 5,
+        "rows permitting uniqueness": 9
+      },
+      "T bar": {
+        "at least ambiguous": 1,
+        "controls": 1,
+        "rows permitting uniqueness": 0
+      },
+      "T letter": {
+        "at least ambiguous": 3,
+        "controls": 5,
+        "rows permitting uniqueness": 2
+      },
+      "T sign": {
+        "at least ambiguous": 0,
+        "controls": 6,
+        "rows permitting uniqueness": 6
+      }
+    },
+    "joint lower bounds": {
+      "M": {
+        "also max three per page": 0,
+        "distinct rows": 0
+      },
+      "T": {
+        "also max three per page": 4,
+        "distinct rows": 4
+      }
+    },
+    "lower bound by kind": 4
+  },
+  "tree": {
+    "by group": {
+      "M bar": {
+        "at least ambiguous": 0,
+        "controls": 3,
+        "rows permitting uniqueness": 5
+      },
+      "M letter": {
+        "at least ambiguous": 0,
+        "controls": 6,
+        "rows permitting uniqueness": 6
+      },
+      "M sign": {
+        "at least ambiguous": 0,
+        "controls": 5,
+        "rows permitting uniqueness": 16
+      },
+      "T bar": {
+        "at least ambiguous": 1,
+        "controls": 1,
+        "rows permitting uniqueness": 0
+      },
+      "T letter": {
+        "at least ambiguous": 3,
+        "controls": 5,
+        "rows permitting uniqueness": 2
+      },
+      "T sign": {
+        "at least ambiguous": 0,
+        "controls": 6,
+        "rows permitting uniqueness": 13
+      }
+    },
+    "joint lower bounds": {
+      "M": {
+        "also max three per page": 0,
+        "distinct rows": 0
+      },
+      "T": {
+        "also max three per page": 4,
+        "distinct rows": 4
+      }
+    },
+    "lower bound by kind": 4
+  }
+}
