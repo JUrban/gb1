@@ -12475,3 +12475,31 @@ probabilities it has, and nothing is proposed for 1934.
 that: inside class M nothing is left for the kind to add.  The table of 1929/30 would have moved question marks
 onto right words there.  A calibration fitted on one manuscript and checked on the pages one built on is not yet
 a calibration for the next; that is the same lesson as H5's off-development test.
+
+## H33 registered: compounds the reading writes as two words (26 Dec 2026, 06:06; nothing run yet; CPU only)
+
+*Why.*  `difference_kinds.py` on the notebook's development blocks: 14 places where the same ink is divided
+otherwise, 28 of the 264 differences.  Read one by one (development pages): 7 are compounds the reading has in
+two words (takt gefühl, weg gelassen twice, natur gemässe, grössen reihe, schnitt axiom, schnitt axioms), 4 are
+two spellings of one thing (indem / in dem, sodass / so dass), 3 are the draft's own typing (vonaxiomen,
+dengrössen, deraddition).  The writer sets the parts of a compound apart now and then (the readers' sign sheet
+says so), so the division is a question of German, not of ink, and no stage of the chain is asked to join words.
+Those 7 places are more than H27 to H30 mended together.
+
+*Design* (`scripts/join_compounds.py`; no reader).  Two neighbouring words of one row, no stop between them,
+each of three letters or more, are written as one word when
+A. the joined word stands in the general word list (`data/ext/freq/de_full.txt`, ß as ss) and is not rare
+   beside its parts: its count is at least a twentieth of the count of the rarer part; or
+B. the joined word occurs as one word at least twice elsewhere in the same manuscript's reading and at least
+   as often as the two words side by side.
+Both rules and their numbers are fixed here, before any count.  Scored with the scorers already in use, each
+join alone and all together: on the blind fold readings of 1929/30 (folds 0 to 2), on the notebook's nine
+development blocks, and on the fifteen held-back blocks in sums.
+
+*Expected.*  Rule A finds 3 to 5 of the 7 development places (grössenreihe and schnittaxiom are not in a
+general list); B finds one or two more; on the folds 2 to 6 joins; wrong joins of the kind wieder holen /
+wiederholen at about 1 in 4.
+
+*Rule.*  A rule (A, B or both together) becomes a step of the editions if on every one of the three sets where
+it joins three or more places it mends at least three for one broken, and in all at least 8.  Then every join
+is recorded in the page's apparatus with the two words as read.  Otherwise no step; the count is reported.
