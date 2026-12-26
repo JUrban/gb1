@@ -127,8 +127,8 @@ Working notes with every experiment, dead end and decision are in
   the sources agree to places where they differ, the implied share right is 87 % (79 to 100 %, sampling
   error under those assumptions).  Endings and missing words are outside this test.  That figure rests on
   judges of one make: on the 1929/30 pages a reader of another make chose the chain's word 14 points less
-  often than they did (64 % against 78 %), so until the 1927 places have a second reader 87 % is better read as an upper
-  figure.
+  often than they did (64 % against 78 %), so the 76 of 89 is one make's observed preference and not a measure of
+  what is right.
 * **The 1934 manuscript, which nobody has transcribed** (`photos/PB-Lect34LogKalk`; 25 Dec 2026;
   `reports/ms1934_freeze.md`, `annotations/ms1934/`).  The same chain, frozen beforehand (gb1 chain v2,
   `config/chain.json`), on all 63 page images: 61 pages through every stage, 58 with a second reading

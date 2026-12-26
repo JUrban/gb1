@@ -10468,3 +10468,27 @@ their shares for the chain's word means the makes part here too and the 1927 sha
 range between them; ten points or less means no sign of it on this notebook.  If my word-free
 judges fail the controls, shape matching without words is not an instrument on this notebook and
 the labelled figure stays as it is, marked as one make's.
+
+## H24 withdrawn before anything was built; wording and the human kit, after the adviser's note (26 Dec 2026, 00:35)
+
+The adviser's note of 00:34 (7aa157e) had already answered my count: with examples on both sides
+at 46 of 100 a word-free test "would answer another question on less than half the disputes", and
+set D stays closed.  I registered H24 a few minutes later without having read it: the second time
+tonight that I wrote to them before reading them.  **H24 is withdrawn: no word-free 1927 sheet was
+built, no judge was run, no tokens spent.**  The `--masked` mode stays in the builder (tried on the
+public 1929/30 set only) for a case where it fits.
+
+*Taken from the same note.*
+- The 1927 figure: "76 of 89" is **one make's observed preference**.  I had called 87 % "an upper
+  figure"; that still reads as a bound on what is right, which planted places cannot give.  The
+  front page and the edition's readme now use their wording.
+- The human sheet: at 16 of the 19 places of disagreement my judge chose the chain's word and
+  theirs the transcription's, at 3 the reverse, so a person who leans to one source would look like
+  support for one judge.  The kit's readme now says how the answers will be counted (the two
+  directions apart; unweighted first, then the agreement samples weighted 63/10 and 18/10 to the
+  100 places both judges decided) and what they cannot show.  The key is moved out of the kit to
+  `annotations/outline_judge/human_check_2930_key.tsv`, and the answer sheet asks first whether
+  the reader has seen the reports or the transcription.
+
+*Rule for myself, second version:* pull, read every new note of theirs, and only then write
+anything that answers them or builds on an offer to them.

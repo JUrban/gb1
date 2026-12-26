@@ -8,6 +8,7 @@ Chosen by rule from the published keys and answers: every place where the two ju
 draw (seed 26) of ten places where both chose the machine reading's word and ten where both chose the transcription's.
 Places that differ only in word division and the one place whose pairing is at fault are left out.  For each place a
 sheet shows the row with its neighbours (data/lines, cut from the photographs) and the outline sheet the judges saw.
+The key is written apart from the kit, to annotations/outline_judge/human_check_2930_key.tsv.
 Nothing here is new evidence; it is the form in which a person can check the two judges."""
 import collections, json, os, random, re, sys
 from PIL import Image, ImageDraw, ImageFont, ImageOps
@@ -53,7 +54,7 @@ def main():
     rows_md = [f"# {len(pick)} places of the 1929/30 manuscript: which word does the outline show?", "", "Instructions: [README.md](README.md).  Write your answers into `answers.tsv`.", "",
                "| no. | page | row | outline no. | A | B | sheet |", "|---|---|---|---|---|---|---|"]
     key = ["no.\tthe machine reading's word\tthe transcription's word\tOpus judge chose\tcertainty\tindependent reader chose\tcertainty\tset and sheet of the judges"]
-    ans = ["no.\tyour choice (A, B, neither, cannot tell)\tyour own reading, if neither\tremark"]
+    ans = ["# Before you start, please say here whether you have read this repository's reports or the transcription of these pages: ", "no.\tyour choice (A, B, neither, cannot tell)\tyour own reading, if neither\tremark"]
     for q, p in enumerate(pick, 1):
         ims = []
         for dr, lab in ((-1, "row above"), (0, "THE ROW"), (1, "row below")):
@@ -76,7 +77,7 @@ def main():
         key.append(f"{q:02d}\t{lab['reading']}\t{lab['reference']}\t{ch(p['opus'])}\t{p['opus_cert']}\t{ch(p['sol'])}\t{p['sol_cert']}\t{p['set']} judge_{p['folder']} {p['n']:02d}")
         ans.append(f"{q:02d}\t\t\t")
     open(f"{OUT}/places.md", "w", encoding="utf-8").write("\n".join(rows_md) + "\n")
-    open(f"{OUT}/key.tsv", "w", encoding="utf-8").write("\n".join(key) + "\n")
+    open(f"{D}/human_check_2930_key.tsv", "w", encoding="utf-8").write("\n".join(key) + "\n")
     if not os.path.exists(f"{OUT}/answers.tsv"): open(f"{OUT}/answers.tsv", "w", encoding="utf-8").write("\n".join(ans) + "\n")
     print(f"judged places: {len(P)} | the judges differ: {len(differ)} | both for the machine reading: {len(both_c)} | both for the transcription: {len(both_t)} | on the sheet: {len(pick)}")
     print("pages on the sheet:", sorted({p["page"] for p in pick}))
