@@ -45,6 +45,15 @@ def initial_qwen(pages):
     return units
 
 
+def initial_all(pages):
+    """All 173 physical units in both first passes, with no revision or audit-map dependency."""
+    pages = list(pages)
+    units = {"packet-prep": ["batch"], **initial_qwen(pages)}
+    for year, letter in ((1927,"A"),(1934,"B")):
+        units[nr.stages(year)["first"]] = [k for k in pages if k[0] == letter]
+    return units
+
+
 def summary(units, hashes):
     records = {}
     for run, keys in units.items():
@@ -55,11 +64,11 @@ def summary(units, hashes):
     return dict(format=1, runs=records)
 
 
-def snapshot(root, ledger, *, only_1934=False, only_qwen=False):
+def snapshot(root, ledger, *, only_1934=False, only_qwen=False, all_first=False):
     pages = order()
-    require(not (only_1934 and only_qwen), "Choose one checkpoint")
+    require(sum((only_1934, only_qwen, all_first)) <= 1, "Choose one checkpoint")
     select = initial_qwen if only_qwen else initial_1934 if only_1934 else prefix
-    units = select(pages)
+    units = initial_all(pages) if all_first else select(pages)
     hashes = nr.inventory(ledger, nr.expected(), pages)
     report = summary(units, hashes)
     for run, keys in units.items():
@@ -76,10 +85,11 @@ if __name__ == "__main__":
     p.add_argument("--ledger", type=Path, required=True)
     p.add_argument("--check", type=Path)
     modes = p.add_mutually_exclusive_group()
+    modes.add_argument("--all-first", action="store_true", help="both first passes without contextual revisions")
     modes.add_argument("--initial-qwen", action="store_true", help="entire A1c and Qwen transfer on both notebooks")
     modes.add_argument("--initial-1934", action="store_true", help="all 63 initial pages, excluding contextual review")
     a = p.parse_args()
-    result = snapshot(a.root, a.ledger, only_1934=a.initial_1934, only_qwen=a.initial_qwen)
+    result = snapshot(a.root, a.ledger, only_1934=a.initial_1934, only_qwen=a.initial_qwen, all_first=a.all_first)
     if a.check:
         require(json.loads(a.check.read_bytes()) == result, "Checkpoint mismatch")
         print("Verified", sum(row["receipts"] for row in result["runs"].values()), "receipts")

@@ -1,7 +1,7 @@
 """Synthetic identifiers and digests only."""
 from unittest import TestCase
 
-from notebook_checkpoint import initial_qwen, initial_1934, prefix, summary, order
+from notebook_checkpoint import initial_all, initial_qwen, initial_1934, prefix, summary, order
 
 
 class Prefix(TestCase):
@@ -46,3 +46,13 @@ class Prefix(TestCase):
         self.assertNotEqual(recorded, summary(units, {**hashes, "run/B": "x"*64}))
         with self.assertRaises(ValueError):
             summary(units, {"run/A": "a"*64})
+
+    def test_both_readers(self):
+        names = initial_all(order())
+        self.assertEqual(len(names), 11)
+        self.assertEqual(sum(map(len,names.values())), 868)
+        for year in (1927,1934):
+            self.assertEqual(names[f"astra-{year}-v1"],names[f"q4-{year}-v1-strict"])
+        self.assertFalse(any("context" in k for k in names))
+        with self.assertRaises(ValueError):
+            initial_all(order()[:-1])

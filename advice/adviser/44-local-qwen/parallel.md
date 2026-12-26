@@ -193,3 +193,25 @@ inputs. Assign contextual review of the six pages to readers who
 have not mapped them. Preserve the maps unchanged for subsequent
 examination of both agreements and disagreements. No accuracy or
 human judgement is implied. The full comparison gate stays closed.
+
+### Both initial passes complete, 26 December 02:10 UTC
+
+**All 173 physical units in both first passes now have receipts.**
+The four assignments returned 3, 3, 3 and 2 new Astra pages.
+The first reader completed A108 and A109 in its resumed session,
+then completed A102 in the original queue, with its original image
+and tools. This accounts for all eleven outstanding leaves. Each
+completed unit was preserved exactly once. The initial 162 receipts
+survived unchanged, including those from before the interruptions.
+
+[Initial commitments](initial-both.json) cover 868 receipts. This
+includes packet preparation, two optical settings and five records
+for each page (Astra first, optical, Qwen calls, strict and best).
+I checked the combined receipt roster and the file digests twice.
+The contextual review started after the first readings had been
+archived. **Keep the comparison closed** pending all 173 contextual
+records. The separate visual audit is outside both counts.
+
+```bash
+python -B notebook_checkpoint.py --root "$ROOT" --ledger "$LEDGER" --all-first --check initial-both.json
+```
