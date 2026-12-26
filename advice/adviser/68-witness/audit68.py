@@ -1,9 +1,10 @@
 """Does consulting the upstream decoder arbitrate disagreements? Counts only."""
 
 import json
+import tarfile
 from collections import Counter, defaultdict
 
-from panel68 import contests, load, sites, strata, vote
+from panel68 import ROOT, contests, load, singles, sites, strata, tokens, vote
 
 SIDES = {"a", "b"}
 
@@ -79,9 +80,97 @@ def reverse(rows, refs):
     return out
 
 
+def answers(rows):
+    """Read only Opus image replies for development pages already in the archive panel."""
+    out = {}
+    with tarfile.open(ROOT / "reports/correct_a1_lmb_look_v1.tar.gz") as arc:
+        for fold, page in sorted({(r.fold, r.page) for r in rows}):
+            with arc.extractfile(f"look_v1_opus/f{fold}/p{page:03d}.json") as f:
+                page_data = json.load(f)
+            assert int(page_data["page"]) == page
+            for key, reply in page_data["rows"].items():
+                k = fold, page, int(key)
+                assert k not in out
+                out[k] = reply
+    return out
+
+
+def confirmed(r, reply):
+    """Which final words are inside uniquely placed, intact, explicitly confirmed spans?"""
+    assert tokens((reply.get("final") or "").strip()) == r.final
+    fixed = singles(r.text, r.final)
+    out = set()
+    for chk in reply.get("checks", []):
+        if chk["verdict"] != "confirmed":
+            continue
+        phrase = tokens(chk["word"])
+        n = len(phrase)
+        src = [k for k in range(len(r.text) - n + 1) if r.text[k : k + n] == phrase]
+        if not n or len(src) != 1 or src[0] not in fixed:
+            continue
+        j = fixed[src[0]]
+        if (
+            all(fixed.get(src[0] + k) == j + k for k in range(n))
+            and r.final[j : j + n] == phrase
+        ):
+            out.update(range(j, j + n))
+    return out
+
+
+def forward(rows, refs):
+    """Exploratory. Lock agreement and the intermediate votes before looking at the key."""
+    out = defaultdict(Counter)
+    pages = defaultdict(set)
+    replies = answers(rows)
+    excluded = {
+        (w["page"], w["line"])
+        for w in json.loads((ROOT / "config/label_doubts.json").read_text())["words"]
+    }
+    for line in (ROOT / "annotations/typos.tsv").read_text().splitlines():
+        if line and not line.startswith("#"):
+            excluded.add(tuple(map(int, line.split("\t")[-1].split("."))))
+    for r in rows:
+        reply = replies.get(r.address)
+        explicit = (
+            confirmed(r, reply) if reply and reply.get("final", "").strip() else set()
+        )
+        for s in sites(r.final, r.first, agreements=True):
+            if s.pair[0] != s.pair[1]:
+                continue
+            groups = ["decoded_final"]
+            if vote(s, r.text) == "a":
+                groups.append("also_text")
+                if r.sonnet is not None:
+                    groups.append("also_text_sonnet_available")
+                    if vote(s, r.sonnet) == "a":
+                        groups.append("all_four")
+                        if (r.page, r.line) not in excluded:
+                            groups.append("all_four_filtered")
+                        if not reply or not reply.get("final", "").strip():
+                            groups.append("all_four_no_reply")
+                        elif s.i in explicit:
+                            groups.append("all_four_confirmed")
+                        else:
+                            groups.append("all_four_rest")
+            key = vote(s, refs[r.address])
+            for name in groups:
+                for g in [name] + ([name + "_anchored"] if s.anchored else []):
+                    out[g]["n"] += 1
+                    out[g]["key_" + key] += 1
+                    if key == "other":
+                        pages[g].add(r.page)
+    for g in out:
+        out[g]["pages_with_other"] = len(pages[g])
+    return out
+
+
 def analyze():
     rows, refs = load()
-    return {"text_disputes": summarize(rows, refs), "final_vs_key": reverse(rows, refs)}
+    return {
+        "text_disputes": summarize(rows, refs),
+        "final_vs_key": reverse(rows, refs),
+        "forward": forward(rows, refs),
+    }
 
 
 if __name__ == "__main__":

@@ -159,6 +159,120 @@
       }
     }
   },
+  "forward": {
+    "all_four": {
+      "key_a": 1426,
+      "key_other": 57,
+      "key_unplaced": 18,
+      "n": 1501,
+      "pages_with_other": 24
+    },
+    "all_four_anchored": {
+      "key_a": 1098,
+      "key_other": 48,
+      "key_unplaced": 8,
+      "n": 1154,
+      "pages_with_other": 24
+    },
+    "all_four_confirmed": {
+      "key_a": 121,
+      "key_other": 14,
+      "key_unplaced": 6,
+      "n": 141,
+      "pages_with_other": 12
+    },
+    "all_four_confirmed_anchored": {
+      "key_a": 97,
+      "key_other": 11,
+      "key_unplaced": 3,
+      "n": 111,
+      "pages_with_other": 10
+    },
+    "all_four_filtered": {
+      "key_a": 1400,
+      "key_other": 56,
+      "key_unplaced": 18,
+      "n": 1474,
+      "pages_with_other": 24
+    },
+    "all_four_filtered_anchored": {
+      "key_a": 1079,
+      "key_other": 47,
+      "key_unplaced": 8,
+      "n": 1134,
+      "pages_with_other": 24
+    },
+    "all_four_no_reply": {
+      "key_a": 244,
+      "key_other": 9,
+      "key_unplaced": 1,
+      "n": 254,
+      "pages_with_other": 6
+    },
+    "all_four_no_reply_anchored": {
+      "key_a": 244,
+      "key_other": 9,
+      "key_unplaced": 1,
+      "n": 254,
+      "pages_with_other": 6
+    },
+    "all_four_rest": {
+      "key_a": 1061,
+      "key_other": 34,
+      "key_unplaced": 11,
+      "n": 1106,
+      "pages_with_other": 16
+    },
+    "all_four_rest_anchored": {
+      "key_a": 757,
+      "key_other": 28,
+      "key_unplaced": 4,
+      "n": 789,
+      "pages_with_other": 16
+    },
+    "also_text": {
+      "key_a": 2159,
+      "key_other": 93,
+      "key_unplaced": 44,
+      "n": 2296,
+      "pages_with_other": 40
+    },
+    "also_text_anchored": {
+      "key_a": 1639,
+      "key_other": 81,
+      "key_unplaced": 20,
+      "n": 1740,
+      "pages_with_other": 39
+    },
+    "also_text_sonnet_available": {
+      "key_a": 1428,
+      "key_other": 60,
+      "key_unplaced": 18,
+      "n": 1506,
+      "pages_with_other": 24
+    },
+    "also_text_sonnet_available_anchored": {
+      "key_a": 1098,
+      "key_other": 51,
+      "key_unplaced": 8,
+      "n": 1157,
+      "pages_with_other": 24
+    },
+    "decoded_final": {
+      "key_a": 2166,
+      "key_other": 94,
+      "key_unplaced": 45,
+      "n": 2305,
+      "pages_with_other": 40
+    },
+    "decoded_final_anchored": {
+      "key_a": 1644,
+      "key_other": 82,
+      "key_unplaced": 21,
+      "n": 1747,
+      "pages_with_other": 39
+    }
+  },
   "text_disputes": {
     "concentration": {
       "ink_ahead": 18,
