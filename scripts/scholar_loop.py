@@ -24,7 +24,7 @@ from __future__ import annotations
 import argparse, collections, json, os, re, shutil, sys, types
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path[:0] = [os.path.join(HERE, "scripts"), os.path.join(HERE, "src"), HERE, os.path.join(HERE, "scripts", "ms1927")]
+sys.path[:0] = [os.path.join(HERE, "scripts"), os.path.join(HERE, "src"), HERE, os.path.join(HERE, "scripts", "ms1927"), os.path.join(HERE, "scripts", "ms1934")]
 PUNCT = ".,;:!?)“\""
 GALLERY = os.path.join(HERE, "data/ms1927/gallery")
 
@@ -204,6 +204,43 @@ def cmd_folds(a):
     json.dump(index, open(ixf, "w"), indent=1, ensure_ascii=False)
 
 
+def cmd_gallery(a):
+    """Cuttings of words from the manuscript itself: words the recogniser placed in the row (its spans) that no later
+    reader changed and that the chain marks as sure (class H).  OUT/index.json: spelling -> files pNNN_rRR_wKK.png."""
+    from PIL import Image
+    import collate as C
+    import pipeline
+    from edition import machine
+    from earlier_pages import marks_of
+    core = lambda w: re.sub(r"[^a-zäöüß]", "", w.lower())
+    index = collections.defaultdict(list); os.makedirs(a.out, exist_ok=True); n = 0
+    for run, mp in zip(a.run.split(","), a.map.split(",")):
+        mapping = C.page_numbers(mp); marks = marks_of(run, machine.calibration(pipeline.defaults()["calibration"]))
+        only = set(a.only.split(",")) if a.only else None
+        for m in json.load(open(f"{run}/pages.json")):
+            name = m["name"]; num = mapping.get(name)
+            if num is None or (only and name not in only) or not os.path.exists(f"{run}/readings/{name}.json"):
+                continue
+            boxes = {l["line"]: l["bbox"] for l in json.load(open(f"{run}/lines/{name}.json"))["lines"]}
+            first = {l["line"]: l for l in json.load(open(f"{run}/readings/{name}.json", encoding="utf-8"))["lines"]}
+            pg = None; rows = marks(name)
+            for row, ws in rows.items():
+                l = first.get(row) or {}; sp = l.get("spans") or []
+                if row not in boxes or not ws or len(sp) != len(ws) or not l.get("w"):
+                    continue
+                x0, y0, x1, y1 = boxes[row]; sc = (x1 - x0) / l["w"]
+                for k, (w, s) in enumerate(zip(ws, sp), 1):
+                    key = core(w["tok"])
+                    if w.get("cls") != "H" or len(key) < 3 or core(s[0]) != key or len(index[key]) >= a.per:
+                        continue
+                    if pg is None:
+                        pg = Image.open(f"{run}/pages/{name}.png").convert("L")
+                    c = pg.crop((max(0, int(x0 + s[1] * sc) - 14), max(0, y0 - 4), min(pg.width, int(x0 + s[2] * sc) + 14), min(pg.height, y1 + 4)))
+                    fn = f"p{num:03d}_r{row:02d}_w{k:02d}.png"; c.save(f"{a.out}/{fn}"); index[key].append(fn); n += 1
+    json.dump(index, open(f"{a.out}/index.json", "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+    print(f"{a.out}: {n} cuttings of {len(index)} spellings")
+
+
 # ---------------------------------------------------------------- what comes back
 
 def read_changes(d):
@@ -324,13 +361,15 @@ def cmd_score1927(a):
         jobs = {int(b): (a.run, a.map) for b in a.blocks.split(",")}
     want = sorted(jobs); T = collections.Counter(); each = []
     for b in want:
-        C.setup(*jobs[b], key=True)
+        C.setup(*jobs[b], key=True); lists = C.run_lists()
         if True:
-            pg = C.block_pages(b)
-            if not pg or not all(n in page for n in pg):
+            pg = C.block_pages(b)                            # a block can run over pages that are not in these units:
+            if not pg or not any(n in page for n in pg):     # those are taken from the run as they are, before and after
                 continue
             A0 = {}; A1 = {}; CH = {}
             for n in pg:
+                if n not in page:
+                    A0[n] = A1[n] = lists[n]; T["pages of the blocks outside the units"] += 1; continue
                 x, rd, p = page[n]; base = json.load(open(f"{a.out}/base/{n}.json", encoding="utf-8")); ids = json.load(open(f"{a.out}/ids/{n}.json"))
                 CH[n] = (base, ids, read_changes(f"{rd}/{p['pid']}"), read_loop(f"{rd}/{p['pid']}")); A0[n] = base; A1[n] = apply_changes(base, ids, CH[n][2], a.min)[0]
             read = set(pg); e0, N = C.errs(b, A0, "nocancel"); e1, _ = C.errs(b, A1, "nocancel")
@@ -341,7 +380,7 @@ def cmd_score1927(a):
             if not a.quiet:
                 print(f"block {b}: word differences {e0} -> {e1} of {N}; formulas symbol for symbol {f0.get('exact', 0)} -> {f1.get('exact', 0)} of {f0.get('n', 0)}, "
                       f"unread {f0.get('unread', 0)} -> {f1.get('unread', 0)}, symbols wrong {f0.get('wrong', 0)} -> {f1.get('wrong', 0)}")
-            for n in pg:
+            for n in CH:
                 base, ids, ch, lp = CH[n]; way = {}
                 for l in lp:
                     way.setdefault(l["id"], l["way"])
@@ -395,7 +434,30 @@ def cmd_scorefolds(a):
                 T[f"change alone: {res}"] += 1; T[f"change alone, {w}: {res}"] += 1
                 T[f"change alone, certainty {'90+' if c['cert'] >= 90 else '75-89' if c['cert'] >= 75 else '60-74'}: {res}"] += 1
                 each.append(dict(page=p["number"], id=c["id"], way=w, cert=c["cert"], result=res))
-    for k in sorted(T):
+            # formulas: the transcription's formulas of each line (edition page, table C) against the reader's, in order
+            from formulas import fnorm, dist
+            from compare_rows import fold
+            want = collections.defaultdict(list)
+            for ln in open(f"{HERE}/edition/pages/p{p['number']:03d}.md", encoding="utf-8"):
+                m = re.match(r"\| l(\d+) \| `(.*)` \|\s*$", ln)
+                if m and fnorm(m.group(2)):
+                    want[int(m.group(1))].append(fnorm(m.group(2)))
+            got = collections.defaultdict(list)
+            for t in A1:
+                if not t.get("struck"):
+                    got[t["row"]] += [fnorm(x) for x in re.findall(r"\$([^$]*)\$", t["text"]) if fnorm(x)]
+            for r in sorted(set(want) | set(got)):
+                T["formulas of the transcription"] += len(want[r]); T["formulas of the reader"] += len(got[r])
+                if want[r] and len(want[r]) == len(got[r]):
+                    for x, y in zip(want[r], got[r]):
+                        T["formulas compared (rows with the same number of formulas)"] += 1; T["   symbol for symbol the same"] += x == y
+                        T["   the same once the alphabets are folded"] += [fold(v) for v in x] == [fold(v) for v in y]
+                        T["   symbols of the longer"] += max(len(x), len(y)); T["   symbols that differ"] += dist(x, y)
+                        if len(x) >= 4:
+                            T["   of four and more symbols"] += 1; T["   of four and more symbols, the same"] += x == y
+                elif want[r]:
+                    T["formulas of the transcription on rows where the numbers differ"] += len(want[r])
+    for k in T:
         print(f"{k}: {T[k]}")
     json.dump(dict(counts=dict(T), each=each), open(f"{a.out}/scorefolds_{a.min}.json", "w"), indent=1, ensure_ascii=False)
 
@@ -406,6 +468,8 @@ def main():
     p.add_argument("--units", required=True); p.add_argument("--title", required=True); p.add_argument("--prefix", default="u"); p.add_argument("--first", type=int, default=1)
     p.add_argument("--gallery", default=GALLERY); p.add_argument("--whole"); p.set_defaults(f=cmd_packets)
     p = sub.add_parser("folds"); p.add_argument("out"); p.add_argument("--units", required=True); p.add_argument("--prefix", default="k"); p.add_argument("--first", type=int, default=1); p.set_defaults(f=cmd_folds)
+    p = sub.add_parser("gallery"); p.add_argument("out"); p.add_argument("--run", required=True); p.add_argument("--map", required=True); p.add_argument("--per", type=int, default=5)
+    p.add_argument("--only"); p.set_defaults(f=cmd_gallery)
     p = sub.add_parser("collect"); p.add_argument("out"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_collect)
     p = sub.add_parser("score1927"); p.add_argument("out"); p.add_argument("--blocks", default=""); p.add_argument("--plan")
     p.add_argument("--run", default=os.path.join(HERE, "data/ms1927/LAY")); p.add_argument("--map", default=os.path.join(HERE, "annotations/ms1927/mapping.json")); p.add_argument("--min", type=int, default=60); p.add_argument("--each", action="store_true")
