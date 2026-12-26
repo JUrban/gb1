@@ -1,0 +1,37 @@
+# Blinded word requests
+
+One item per turn, no conversation history. The [packet reader](items.py)
+groups raw strips by their byte digests across folders. At each position
+marked in any row of the group, withhold the other lines' words. Require
+identical surviving neighbours and unique positions. Withhold an item
+with inconsistent context in both arms. Label it missing in the totals.
+
+[Two prompts](judge.py) use X and Y in an order determined by sorting
+the spellings and flipping by a hash of the item and image, then the
+reverse order. Cut off the original printed labels on the example bands
+and redraw both. No item or folder name reaches the model. The same
+request bytes may share a cache entry within an arm. Keep a response
+only with a completed stop and valid fields. A malformed or truncated
+response counts as missing. Stop on transport or integrity errors.
+
+Use the existing loopback Qwen4 Q5_K_M server with the visual projector,
+one client, temperature zero, seed 4441, budget 1,024 reasoning tokens
+plus 640 for the answer. Preserve content, finish reason, input digests
+and usage privately. The paired output is in the original **anonymous**
+A/B convention for comparison on the sending host. Only its digest and
+aggregates are public. Run from this directory, using a fresh private
+destination and the sender's plaintext archive SHA-256.
+
+```bash
+python -B -m unittest -q test_h39
+for arm in ink german; do
+  for mode in plan read replay; do
+    python -B judge.py "$TAR" "$PIN" "$WORK" "$arm" "$mode" || exit 1
+  done
+done
+```
+
+The two local synthetic calls used a blank row, invented language
+example and two artificial comparison marks. The German response
+followed case government. The handwriting response abstained. This
+checks the machinery only.
