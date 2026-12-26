@@ -1,7 +1,7 @@
 
 ## A search over the whole manuscript
 
-The reader had `tools/search.py`, and so have you (`tools/lecture_rows.tsv`: every page that is in any unit, row
+The reader had `tools/search.py`, and so have you (`tools/lecture_rows.bin`, packed: every page that is in any unit, row
 by row, as read).  `/project/rocm-venv/bin/python -I -B tools/search.py open PAGE FIRST LAST` prints rows of a
 page; `row`, `words` and `formula` search (see the head of the file).
 

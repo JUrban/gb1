@@ -33,6 +33,29 @@ def test_the_shape_of_a_formula_keeps_signs_and_forgets_letters():
     assert sh(r"(x)(Ey) R(x,y) \to (Ey)(x) R(x, y)") == "∀ ∃ P → ∃ ∀ P"      # (x) after a quantifier is a quantifier, after a letter an argument
     assert sh(r"\overline{(x) A_1(x)} \sim (Ex) \overline{A_1(x)}") == "¬ ∀ P ↔ ∃ ¬ P"
     assert sh(r"A \,\&\, B") == "P ∧ P" != sh(r"A \vee B")
+    assert sh(r"A \sim B") == "P ↔ P" == sh(r"A \equiv B")                    # between two operands: the equivalence (the adviser's note 76)
+    assert sh(r"(A \vee B) \sim \sim C") == "( P ∨ P ) ↔ ¬ P" and sh(r"\sim A \to B") == "¬ P → P"
+
+
+def test_among_rows_of_one_shape_the_same_pattern_of_letters_stands_first():
+    assert S.pattern(S.shape(r"A \& B \to A", letters=True)[1]) == (0, 1, 0) != S.pattern(S.shape(r"A \& B \to B", letters=True)[1])
+    with tempfile.TemporaryDirectory() as d:
+        f = os.path.join(d, "lecture_rows.tsv")
+        open(f, "w", encoding="utf-8").write("unit\tpage\trow\tlayer\ttext\n" + "c1\t5\tr01\tT\t1:$C \\& D \\to D$\n" + "c1\t6\tr02\tT\t1:$C \\& D \\to C$\n")
+        buf = io.StringIO()
+        with contextlib.redirect_stdout(buf):
+            S.main(["formula", r"A \& B \to A"], corpus=f, folder=d)
+        hits = [l for l in buf.getvalue().split("\n") if l.startswith("p. ")]
+        assert hits[0].startswith("p. 6 r02") and "(3.5)" in hits[0] and hits[1].startswith("p. 5 r01") and "(3.0)" in hits[1]
+
+
+def test_the_rows_file_may_be_packed():
+    import zlib
+    with tempfile.TemporaryDirectory() as d:
+        raw = open(corpus(d), "rb").read(); os.remove(os.path.join(d, "lecture_rows.tsv"))
+        open(os.path.join(d, "lecture_rows.bin"), "wb").write(zlib.compress(raw))
+        C = S.Corpus(os.path.join(d, "lecture_rows.bin"))
+        assert len(C.rows) == len(ROWS) and C.rows[1]["shapes"][0][:5] == ["∃", "P", "∨", "∃", "P"]
 
 
 def test_words_are_compared_without_their_endings_and_formulas_are_set_apart():
@@ -88,7 +111,8 @@ def test_the_tool_waits_for_the_first_view_where_the_folder_asks_for_it():
     import shutil
     with tempfile.TemporaryDirectory() as d:
         os.makedirs(f"{d}/tools"); shutil.copy(os.path.join(HERE, "config", "scholar_search", "search.py"), f"{d}/tools/search.py")
-        shutil.copy(corpus(d), f"{d}/tools/lecture_rows.tsv"); open(f"{d}/tools/NEED_FIRST", "w").write("x")
+        import zlib
+        open(f"{d}/tools/lecture_rows.bin", "wb").write(zlib.compress(open(corpus(d), "rb").read())); open(f"{d}/tools/NEED_FIRST", "w").write("x")
         sp = importlib.util.spec_from_file_location("search_in_folder", f"{d}/tools/search.py"); T = importlib.util.module_from_spec(sp); sp.loader.exec_module(T)
         buf = io.StringIO()
         with contextlib.redirect_stdout(buf):

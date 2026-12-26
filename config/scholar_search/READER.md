@@ -1,8 +1,9 @@
 
 ## A search over the whole manuscript (new in this round)
 
-`tools/search.py` finds rows on other pages of the manuscript.  Its file, `tools/lecture_rows.tsv`, holds every
-page that is in any unit, row by row, as read: the same text as `whole.md`, with the names of the rows.
+`tools/search.py` finds rows on other pages of the manuscript.  Its file, `tools/lecture_rows.bin`, holds every
+page that is in any unit, row by row, as read: the same text as `whole.md`, with the names of the rows.  It is
+packed: read it through the tool, not directly.
 
     /project/rocm-venv/bin/python -I -B tools/search.py row 97 r20          rows like this row (its words, its formula shapes)
     /project/rocm-venv/bin/python -I -B tools/search.py words 'Bindung Negation' --from 79
@@ -10,7 +11,8 @@ page that is in any unit, row by row, as read: the same text as `whole.md`, with
     /project/rocm-venv/bin/python -I -B tools/search.py open 74 r20 r34     the rows of a page as read
 
 Every answer is two lists: rows NEAR the page you ask from (up to four pages away) and rows ELSEWHERE.  A formula
-is compared by its shape: quantifiers, connectives and brackets count, letters do not.
+is compared by its shape: quantifiers, connectives and brackets; among rows of the same shape, those whose
+letters repeat in the same pattern as yours stand first.
 
 Use it where your argument needs something the page does not give: where the rule is stated that a step uses,
 where a word is used again, where a formula of this shape stands.  A row it returns is a lead and no more.  Open

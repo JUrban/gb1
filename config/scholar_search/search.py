@@ -1,12 +1,12 @@
 #!/usr/bin/env python
 """Find rows elsewhere in the manuscript: where a word is used, where a rule is stated, where a formula of a given
-shape stands.  It reads one file, `lecture_rows.tsv` beside it (unit, page, row, layer, text: the pages as read, the
-same text your units hold), and nothing else.  It finds leads.  It decides nothing: a row it returns is a machine or
+shape stands.  It reads one file beside it, `lecture_rows.bin` (packed; unit, page, row, layer, text: the pages as
+read, the same text your units hold), and nothing else.  It finds leads.  It decides nothing: a row it returns is a machine or
 expert reading like any other, to be looked at before it is cited.
 
     python tools/search.py row PAGE ROW            rows that share words or formula shapes with that row and its neighbours
     python tools/search.py words 'Bindung Negation'      rows that hold these words (any inflection)
-    python tools/search.py formula '(Ex) A(x) \\vee (Ex) B(x)'     rows with a formula of that shape (letters do not matter)
+    python tools/search.py formula '(Ex) A(x) \\vee (Ex) B(x)'     rows with a formula of that shape (the same shape with the same pattern of letters first)
     python tools/search.py open PAGE [FIRST LAST]  the rows of a page as read
 
 Every search prints two lists and keeps them apart: rows on the pages NEAR the one you ask from (up to four pages
@@ -14,7 +14,7 @@ away; with `words` and `formula` give `--from PAGE`), and rows ELSEWHERE.  A nea
 a distant one is where a rule was introduced.  `-n` sets how many rows a list shows (8).  Each call is written to
 `search_log.tsv` in your folder, so that it can be counted afterwards which of your citations came from a search.
 """
-import argparse, collections, hashlib, math, os, re, sys
+import argparse, collections, hashlib, math, os, re, sys, zlib
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STOP = set("""der die das des den dem ein eine einer einen einem eines und oder aber auch nicht ist sind war wird werden wir man es er sie
@@ -41,51 +41,66 @@ def split_row(text):
     return [w for w in words if len(w) >= 3 and w not in STOP], formulas
 
 
-def shape(tex):
-    """The skeleton of a formula: quantifiers, connectives and brackets, every predicate with its arguments one `P`.
-    `(x)` is the universal and `(Ex)` the existential sign, as the manuscript writes them."""
+def shape(tex, letters=False):
+    r"""The skeleton of a formula: quantifiers, connectives and brackets, every predicate with its arguments one `P`.
+    `(x)` is the universal and `(Ex)` the existential sign, as the manuscript writes them.  `\sim` between two
+    operands is the equivalence, before an operand the negation.  With `letters`, also the letter each term stands
+    for (None for a sign), so that `A & B -> A` and `A & B -> B` can be told apart."""
     t = re.sub(r"\\(?:[,!;: ]|quad|qquad|left|right|displaystyle)", " ", tex)
     t = re.sub(r"\\(?:mathfrak|mathrm|mathcal|mathbf|text)\s*\{([^{}]*)\}", r"\1", t)
     t = re.sub(r"_\{[^{}]*\}|_[A-Za-z0-9]|\^\{[^{}]*\}|\^[A-Za-z0-9]|'", "", t)
     t = re.sub(r"\(\s*E\s*[a-z]\s*\)|\\exists\s*[a-z]", " ∃ ", t)
     t = re.sub(r"(?<![A-Za-z}\)])\(\s*[a-z]\s*\)|\\forall\s*[a-z]", " ∀ ", t)
     t = re.sub(r"([A-Za-zΑ-ω]|\\[A-Za-z]+)\s*\(\s*[a-z0-9](?:\s*,\s*[a-z0-9])*\s*\)", r"\1", t)      # P(x, y) -> P
-    for pat, sym in ((r"\\overline|\\bar|\\neg|\\lnot|\\sim(?=\s*[A-Z(])", "¬"), (r"\\lor|\\vee", "∨"), (r"\\&|\\land|\\wedge|&", "∧"),
-                     (r"\\to|\\rightarrow|\\supset|\\seq|\\Rightarrow", "→"), (r"\\sim|\\leftrightarrow|\\equiv|\\Leftrightarrow", "↔"), (r"=", "=")):
+    for pat, sym in ((r"\\overline|\\bar|\\neg|\\lnot", "¬"), (r"\\lor|\\vee", "∨"), (r"\\&|\\land|\\wedge|&", "∧"),
+                     (r"\\to|\\rightarrow|\\supset|\\seq|\\Rightarrow", "→"), (r"\\leftrightarrow|\\equiv|\\Leftrightarrow", "↔"), (r"\\sim", "~"), (r"=", "=")):
         t = re.sub(pat, f" {sym} ", t)
-    out = []
-    for tok in re.findall(r"[∃∀¬∨∧→↔=()]|\\[A-Za-z]+|[A-Za-z]|\d+", t):
-        if tok in "∃∀¬∨∧→↔=()":
-            out.append(tok)
+    out = []; names = []
+    for tok in re.findall(r"[∃∀¬∨∧→↔=()~]|\\[A-Za-z]+|[A-Za-z]|\d+", t):
+        if tok == "~":                                # after an operand it joins two formulas, before one it denies
+            out.append("↔" if out and out[-1] in ("P", "v", "n", ")") else "¬"); names.append(None)
+        elif tok in "∃∀¬∨∧→↔=()":
+            out.append(tok); names.append(None)
         elif tok.startswith("\\") or tok.isalpha():
-            out.append("P" if tok[-1].isupper() or tok.startswith("\\") else "v")
+            out.append("P" if tok[-1].isupper() or tok.startswith("\\") else "v"); names.append(tok)
         else:
-            out.append("n")
-    slim = []
-    for tok in out:                                   # runs of letters are one term
+            out.append("n"); names.append(tok)
+    slim = []; who = []
+    for tok, nm in zip(out, names):                   # runs of letters are one term
         if tok in "Pvn" and slim and slim[-1] in "Pvn":
-            slim[-1] = "P" if "P" in (tok, slim[-1]) else slim[-1]
+            slim[-1] = "P" if "P" in (tok, slim[-1]) else slim[-1]; who[-1] += nm
         else:
-            slim.append(tok)
-    return slim
+            slim.append(tok); who.append(nm)
+    return (slim, who) if letters else slim
+
+
+def pattern(who):
+    """The letters of a formula by first appearance: A & B -> A is (0, 1, 0)."""
+    first = {}
+    return tuple(first.setdefault(w, len(first)) for w in who if w is not None)
 
 
 def grams(seq, n=3):
     return {tuple(seq[i:i + n]) for i in range(max(0, len(seq) - n + 1))} or ({tuple(seq)} if seq else set())
 
 
+def places(big, small):
+    return [i for i in range(len(big) - len(small) + 1) if big[i:i + len(small)] == small] if small else []
+
+
 def contains(big, small):
-    return any(big[i:i + len(small)] == small for i in range(len(big) - len(small) + 1)) if small else False
+    return bool(places(big, small))
 
 
 class Corpus:
     def __init__(self, path):
         self.rows = []
-        for l in open(path, encoding="utf-8"):
-            c = l.rstrip("\n").split("\t")
+        raw = open(path, "rb").read(); text = (zlib.decompress(raw) if path.endswith(".bin") else raw).decode("utf-8")
+        for l in text.split("\n"):
+            c = l.split("\t")
             if len(c) >= 5 and c[1].isdigit():
-                words, formulas = split_row(c[4])
-                self.rows.append(dict(unit=c[0], page=int(c[1]), row=c[2], layer=c[3], text=c[4], words=words, shapes=[shape(f) for f in formulas]))
+                words, formulas = split_row(c[4]); sw = [shape(f, letters=True) for f in formulas]
+                self.rows.append(dict(unit=c[0], page=int(c[1]), row=c[2], layer=c[3], text=c[4], words=words, shapes=[a for a, _ in sw], who=[b for _, b in sw]))
         df = collections.Counter(w for r in self.rows for w in set(r["words"]))
         self.idf = {w: math.log((1 + len(self.rows)) / (1 + n)) for w, n in df.items()}
         self.at = {(r["page"], r["row"]): i for i, r in enumerate(self.rows)}
@@ -100,9 +115,10 @@ class Corpus:
                 hits.append((s, i))
         return hits
 
-    def by_shape(self, q, skip=(), part=False):
+    def by_shape(self, q, skip=(), part=False, who=None):
         """Rows with a formula that holds the shape `q`; with `part`, also rows whose formula is a part of `q` (a row
-        asks with its whole formula, and the rule it uses may be one side of it)."""
+        asks with its whole formula, and the rule it uses may be one side of it).  A row that holds the shape with the
+        letters repeating as in `who` (the letters of `q`) stands before one that holds the shape with other letters."""
         hits = []; qg = grams(q); bare = [t for t in q if t not in "()"]
         if len(bare) < 2:
             return hits
@@ -110,9 +126,11 @@ class Corpus:
             if (r["page"], r["row"]) in skip:
                 continue
             best = 0.0
-            for s in r["shapes"]:
-                sb = [t for t in s if t not in "()"]
-                best = max(best, 3.0 if contains(s, q) else 2.0 if contains(sb, bare) else len(qg & grams(s)) / len(qg) if len(q) >= 3 else 0.0)
+            for s, w in zip(r["shapes"], r["who"]):
+                sb = [t for t in s if t not in "()"]; at = places(s, q)
+                best = max(best, 3.0 if at else 2.0 if contains(sb, bare) else len(qg & grams(s)) / len(qg) if len(q) >= 3 else 0.0)
+                if at and who is not None and len(pattern(who)) >= 2 and any(pattern(w[i:i + len(q)]) == pattern(who) for i in at):
+                    best = max(best, 3.5)
                 if part and len(sb) >= 4 and (contains(q, s) or contains(bare, sb)):
                     best = max(best, 1.5)
             if best >= 0.5:
@@ -141,7 +159,8 @@ def main(argv=None, corpus=None, folder=None):
             print("Write first.md first (the claim as you read it, where the argument stops, the alternatives, what you expect elsewhere; at least 300 characters).  See TASK.md.")
             _log(top, ["refused", a.what, "", "", "", ""]); return None
         mark = hashlib.sha256(body.encode()).hexdigest()[:12]
-    C = Corpus(corpus or os.path.join(HERE, "lecture_rows.tsv")); out = []; near = far = 0
+    C = Corpus(corpus or next(f for f in (os.path.join(HERE, "lecture_rows.bin"), os.path.join(HERE, "lecture_rows.tsv")) if os.path.exists(f) or f.endswith(".tsv")))
+    out = []; near = far = 0
     if a.what == "open":
         p = int(a.args[0]); lo, hi = (a.args[1], a.args[2]) if len(a.args) >= 3 else ("", "~")
         rows = [r for r in C.rows if r["page"] == p and lo <= r["row"] <= hi]
@@ -156,13 +175,13 @@ def main(argv=None, corpus=None, folder=None):
                 if 0 <= j < len(C.rows) and C.rows[j]["page"] == p:
                     for w in set(C.rows[j]["words"]):
                         weights[w] = max(weights[w], w8)
-                    shapes += C.rows[j]["shapes"] if j == i else []
+                    shapes += list(zip(C.rows[j]["shapes"], C.rows[j]["who"])) if j == i else []
             skip = {(p, r["row"]) for r in C.rows if r["page"] == p}
             hits = collections.defaultdict(float)
             for s, k in C.by_words(weights, skip):
                 hits[k] += s
-            for q in shapes:
-                for s, k in C.by_shape(q, skip, part=True):
+            for q, w in shapes:
+                for s, k in C.by_shape(q, skip, part=True, who=w):
                     hits[k] += 2 * s
             out.append(f"# rows like p. {p} {row} (its words and formula shapes; the page itself is left out)")
             near, far = C.show([(s, k) for k, s in hits.items()], p, a.n, out)
@@ -173,8 +192,9 @@ def main(argv=None, corpus=None, folder=None):
         out.append("# rows with: " + " ".join(sorted(weights)) + "  (the number before the point: how many of the words the row holds)")
         near, far = C.show(hits, a.page, a.n, out)
     else:
-        q = shape(" ".join(a.args)); out.append("# rows with a formula of the shape: " + " ".join(q))
-        near, far = C.show(C.by_shape(q), a.page, a.n, out)
+        q, w = shape(" ".join(a.args), letters=True)
+        out.append("# rows with a formula of the shape: " + " ".join(q) + "  (3.5: the shape with the letters repeating as in yours; 3.0: the shape; below: parts of it)")
+        near, far = C.show(C.by_shape(q, who=w), a.page, a.n, out)
     print("\n".join(out))
     _log(top, [a.what, " ".join(a.args), str(a.page or ""), str(near), str(far), mark])
     return out

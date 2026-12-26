@@ -16792,3 +16792,31 @@ pages without a parallel); of that design it keeps the frozen first view, the in
 the fresh check of every cited row.  No reading is scored: rows outside the units have no photograph in the
 folder.  Cost: about 0.5 million Opus and 0.35 million Sonnet tokens.  It runs after the rounds of H62 on 1927
 and 1934, two readers at a time.
+
+## The adviser's note 76 (a review of H63 and of the search tool), taken over before any reader starts (26 Dec 2026, 22:00 UTC)
+
+Pulled: the cloud adviser's preflight of H63 against my tool and scorer at 6d866d83, and a study of a printed
+book as a tie-breaker for damaged formulas.  Read: the README.  I ran none of their code.
+
+Their check of the registration: the baseline on the three drawn matters is 3 steps with a row from outside the
+units among 59 (g03 one, g04 none, g06 two, both on p. 37), as registered.  Four points, all taken, all before a
+reader has a folder (the three folders were rebuilt; no reader had started):
+
+1. **Count pages once.**  Six steps citing one passage are one passage.  The scorer now also prints the pages
+   outside the units that an answer cites, counted once a reader.
+2. **A frozen first view needs more than a log.**  The rows file is now packed (`tools/lecture_rows.bin`) and
+   read through the tool, which keeps the log and refuses to run before `first.md` is there; a reader who
+   unpacks it by hand shows in its tool log, which I check.  `whole.md`, which both arms have, stays as it is: the
+   first view is "before the first search", not "before any look at the rest of the lecture", and the brief says
+   so.
+3. **The equivalence sign.**  The tool read `A \sim B` as a negation.  Now: between two operands the
+   equivalence, before an operand the negation.  On the rows file of 1929/30: 116 such signs in 106 formulas, 99
+   read as equivalence.
+4. **Letters.**  Among rows of the same shape, those whose letters repeat in the same pattern as the question's
+   stand first (`A & B → A` before `A & B → B`).
+
+Their finding on the book, for the report and not for H63: a printed theorem breaks some ties rightly and one
+wrongly, and the wrong one is the formula the lecturer's next step does not use.  Their rule, which is also the
+rule of the loop: a reader must predict the local step before a vote of two sources counts.  No plants are in
+H63; if a later trial plants errors, they go into every copy, the rows file included (their point 1).
+Tests: 305 of 305.

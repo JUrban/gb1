@@ -21,7 +21,7 @@ them.  Nothing but `score1927` and `scorefolds` opens a transcription.
 """
 from __future__ import annotations
 
-import argparse, collections, difflib, glob, json, os, random, re, shutil, subprocess, sys, types
+import argparse, collections, difflib, glob, json, os, random, re, shutil, subprocess, sys, types, zlib
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [os.path.join(HERE, "scripts"), os.path.join(HERE, "src"), HERE, os.path.join(HERE, "scripts", "ms1927"), os.path.join(HERE, "scripts", "ms1934")]
@@ -1933,7 +1933,8 @@ def cmd_nextturn(a):
         shutil.copytree(os.path.join(cfg, "scholar_tools"), f"{d}/tools", ignore=shutil.ignore_patterns("__pycache__"))
         shutil.copy(os.path.join(cfg, a.brief or ("scholar_argue.md" if kind == "argue" else "scholar_next.md")), f"{d}/TASK.md")
         if a.search:                    # H63: the search tool and the rows of the whole manuscript as the units hold them
-            shutil.copy(os.path.join(cfg, "scholar_search", "search.py"), f"{d}/tools/search.py"); shutil.copy(a.search, f"{d}/tools/lecture_rows.tsv")
+            shutil.copy(os.path.join(cfg, "scholar_search", "search.py"), f"{d}/tools/search.py")
+            open(f"{d}/tools/lecture_rows.bin", "wb").write(zlib.compress(open(a.search, "rb").read(), 9))        # packed: read through the tool, which keeps the log
             open(f"{d}/tools/NEED_FIRST", "w").write("the search runs once first.md is written\n")
             with open(f"{d}/TASK.md", "a", encoding="utf-8") as f:
                 f.write(open(os.path.join(cfg, "scholar_search", "READER.md"), encoding="utf-8").read())
@@ -1981,7 +1982,7 @@ def cited_pages(text):
 def cmd_nextscore(a):
     """What the readers of the open matters handed in: verdicts by kind, how established, result lines whose status
     changes, readings at stake, and with --rerun what checks/run_all.py prints now."""
-    T = collections.Counter(); each = []
+    T = collections.Counter(); each = []; outside = set()
     for x in json.load(open(f"{a.dest}/readers/index.json")):
         d = f"{a.dest}/readers/{x['reader']}"; k = x["kind"]; T[f"{k}: readers"] += 1
         if not os.path.exists(f"{d}/done.txt"):
@@ -2030,6 +2031,7 @@ def cmd_nextscore(a):
                 if len(r) >= 4:
                     cp = [(n, w) for n, w in cited_pages(r[1] + " ; " + r[3]) if n not in mine]
                     T[f"{k}: steps that cite a page outside the reader's units"] += bool(cp); T[f"{k}: steps that cite a page outside the reader's units, with a row"] += any(w for _, w in cp)
+                    outside |= {(x["reader"], n) for n, _ in cp}
         if os.path.exists(f"{d}/tools/search.py"):                 # H63: the search tool in the folder
             log = [l.rstrip("\n").split("\t") for l in open(f"{d}/search_log.tsv", encoding="utf-8", errors="replace")] if os.path.exists(f"{d}/search_log.tsv") else []
             T[f"{k}: search: readers with the tool"] += 1; T[f"{k}: search: readers who called it"] += bool([l for l in log if l[0] != "refused"])
@@ -2089,6 +2091,8 @@ def cmd_nextscore(a):
                 f.write("\t".join(r + [st, by]) + "\n")
     for e in each:
         e.pop("pairs")
+    if outside:                 # one page cited in six steps is one page (the adviser's note 76)
+        T["argue: pages outside the reader's units that are cited, counted once a reader"] = len(outside)
     for k in sorted(T):
         print(f"{k}: {T[k]}")
     json.dump(dict(counts=dict(T), each=each), open(f"{a.dest}/nextscore.json", "w"), indent=1)
