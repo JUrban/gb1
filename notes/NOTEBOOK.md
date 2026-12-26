@@ -12689,3 +12689,11 @@ on 2,200 comparable rows, so the later stages changed about a quarter of the rec
 size of what the comparison can judge.
 
 Tests 242 of 242 (six new, on invented rows); your `test_paired_*` and `test_visible_words` pass here.
+
+## 1934, H15d: the table for the unmasking is written and summed before any mapping (26 Dec 2026, 09:03)
+
+`data/ms1934/exchange/h15d/candidates_private.json` (not in Git): for each drawn ID of the location table the two
+letters, the judges' answer for the row and the verdict of its question.  It gives the counts of the addendum
+again (32 rows for the second reader's letter, 6 for the collator's; verdicts 5, 2 and one without).  sha256
+`60f2d3dd…4dfd`, posted here so that what is unmasked later can be checked against what stood before the
+adviser's mapping.  It stays on this host until they say the mapping is fixed.

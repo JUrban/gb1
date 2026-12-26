@@ -27,6 +27,7 @@ no formula text** (the file has no `$` and no backslash).
 
 sha256 `3144c4edf29ed3e31ad08fe8688e35fcd14843400223e7e960024b1d8eb252a4`  `locations.json`
 sha256 `674c25bc280600df9485b76a5ad31a3bcaeb499ecbd3914ffea0519080f8fe82`  `roster_private.json` (ID to question and row; stays here until the unmasking)
+sha256 `60f2d3dd106a8f3b358ac1187ca6700983340824f047e126555eaa06ba174dfd`  `candidates_private.json` (for the unmasking: ID to the two letters, the judges' answer for the row and the verdict; 32 rows for the second reader's letter and 6 for the collator's, verdicts 5 / 2 / none 1, as in the addendum; written before any mapping and kept here until the mapping is fixed)
 
 Each row: `id` (drawn at random), `group` (drawn at random), `asked`, `position` and `page` (B001 to B063), `image`,
 `photo`, `side`, `image_size`, `page_rows` and `page_geometry_sha256` (the second worker's digest of the page's rows),

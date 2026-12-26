@@ -2,6 +2,8 @@
 
     exchange.py locations OUT     the places of the letter questions of H15d: position, detector row, box, ordinals.
                                   No letter, no candidate, no verdict.  Beside it a private roster (ID -> question, row).
+    exchange.py candidates OUT    for the unmasking, in the folder of `locations`: ID -> the two letters, the judges' answer and
+                                  verdict.  Private until the mapping on the other host is fixed.
     exchange.py rows OUT          the reading by detector row in five layers (recogniser, text pass, image pass, final
                                   with and without struck words), the final tokens and the layout reader's record
     exchange.py check OUT         the files of OUT against its SHA256SUMS
@@ -152,6 +154,29 @@ def cmd_locations(out):
     for f in ("locations.json", "roster_private.json"): print(f"{sha(os.path.join(out, f))}  {f}")
 
 
+def cmd_candidates(out):
+    """The table for the unmasking, keyed by the drawn IDs of locations.json: the two letters, the judge's answer for the
+    row and the verdict of the question.  Written beside the roster and kept there until the mapping on the other host is fixed."""
+    import letters as Lt
+    if os.path.exists(f"{out}/candidates_private.json"):
+        sys.exit(f"{out}/candidates_private.json is there already")
+    key = {q["q"]: q for q in json.load(open(f"{ADDENDUM}/KEY.json", encoding="utf-8"))}; roster = json.load(open(f"{out}/roster_private.json", encoding="utf-8"))
+    loc = {r["id"]: r for r in json.load(open(f"{out}/locations.json", encoding="utf-8"))["rows"]}
+    A = Lt.answers_of(sorted(f"{ADDENDUM}/judges/{j}" for j in os.listdir(f"{ADDENDUM}/judges")))
+    V = {n: Lt.verdict(q, A)[0] for n, q in key.items()}; rows = {}; c = collections.Counter()
+    for rid, e in sorted(roster["rows"].items()):
+        q = key[e["question"]]; a = A.get((q["q"], e["row"])) if e["row"] else None
+        said = q["label"].get(a[0].upper()) if a else None; win = V[q["q"]]
+        rows[rid] = dict(group=loc[rid]["group"], asked=loc[rid]["asked"], collator=Lt.tex_of(q["collator"]), second=Lt.tex_of(q["second"]),
+                         judge_for_the_row=said, certainty=a[1] if a else None, verdict_of_the_question=win,
+                         judged_letter=Lt.tex_of(q[win]) if win else None)
+        if loc[rid]["asked"]: c["rows_for_" + str(said)] += 1
+    for n, w in V.items(): c["verdict_" + str(w)] += 1
+    dump(dict(schema="gb1-h15d-candidates-v1", locations_sha256=sha(f"{out}/locations.json"), addendum_list_sha256=sha(f"{ADDENDUM}/SHA256SUMS"), rows=rows),
+         f"{out}/candidates_private.json")
+    print({k: c[k] for k in sorted(c)}); print(f"{sha(out + '/candidates_private.json')}  candidates_private.json")
+
+
 # ------------------------------------------------------------------------------------------------ the reading by row
 
 def literal(tokens, with_struck):
@@ -254,7 +279,7 @@ def cmd_check(out):
 
 
 if __name__ == "__main__":
-    cmds = dict(locations=cmd_locations, rows=cmd_rows, check=cmd_check)
+    cmds = dict(locations=cmd_locations, candidates=cmd_candidates, rows=cmd_rows, check=cmd_check)
     if len(sys.argv) != 3 or sys.argv[1] not in cmds:
         sys.exit(__doc__)
     cmds[sys.argv[1]](sys.argv[2])
