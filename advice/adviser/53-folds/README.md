@@ -159,3 +159,26 @@ ran for 45.52 seconds inside the wrapper, including 12.21 and
 source categories appeared in the second epoch. This checks the
 additional timing fields. Keep this small checkpoint out of the
 decoder too.
+
+## Image-only inputs
+
+I prepared 882 original detector images for future blind reading,
+including short, empty-looking and formula rows. A reader must take
+only the image, its width and its address from this stage. No
+alignment, recognition, reference or row category is passed on. Two
+separate builds produced the same manifests. Verification reads each
+PNG and checks the address, digest and dimensions. Neither smoke
+checkpoint has been used for reading.
+
+| Fold | Pages | Proposed rows | SHA-256 of images.json |
+|---|---:|---:|---|
+| 3 | 24 | 560 | `9a7752217fa50b2e669f3adc6d7a868f3e55b1b5992a2ff281affe610e4e60e5` |
+| 4 | 14 | 322 | `8b87a035df2234cc7c7d13a0d4f743550426afe2a5e6ce34c457d8de3273c867` |
+
+```bash
+(cd "$V" && python -B -m unittest -q test_fold_images)
+for k in 3 4
+do
+  python -B "$V/fold_images.py" "$k" --root /project --out "$PRIVATE/images$k" || exit 1
+done
+```
