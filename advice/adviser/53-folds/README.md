@@ -297,3 +297,42 @@ The two language models and optical passes have separate identities.
 The timing pilot, intermediate models and best-on-development model
 are excluded from the paired comparison. No evaluation readings
 were examined for this report.
+
+### What the trained model reads
+
+The fold 3 recognizer has 9,963,036 parameters. Its [front
+end](../../../src/htr/model.py) starts with a grayscale image of
+a single line, height 96, and seven convolutional blocks after
+the stem. Each two pixels along the line yield one frame. Six
+256-dimensional Conformer-style layers combine local convolutions
+and four-head attention. The CTC output has 60 classes including
+the blank. Targets here use lower-case characters with the special
+[formula marker](../../../src/htr/charset.py). The architecture
+can assign a sequence of letters to one shorthand outline without
+hand-aligned letter boxes.
+
+The [decoder](fold_read.py) applies a separate language model and
+lexicon, retaining up to 20 alternatives. Reading the 560 proposals
+on 24 held-out development pages on CPU took 239.4 seconds inside
+the decoder wrapper with five workers. The check and registration
+completed at 04:07 UTC. Run `a1c-read3` has 653 inputs and 51
+outputs, including drafts, optical projections and the seal.
+This is before the Qwen4 passes. The two pages used to monitor
+training were also in the training data. Their logged scores
+cannot estimate held-out word errors.
+
+Verify the parameter count without loading any page text, from
+the repository root with the fitted model directory in `MODEL`.
+
+```bash
+PYTHONPATH=src python -B - "$MODEL" <<'PY'
+from pathlib import Path
+import sys, torch
+from htr.charset import vocab_size
+from htr.model import build_model
+ck = torch.load(Path(sys.argv[1]) / "last.pt", weights_only=True, map_location="cpu")
+net = build_model(vocab_size(), ck["args"])
+net.load_state_dict(ck["model"])
+print(sum(p.numel() for p in net.parameters()), len(net.layers), net.head)
+PY
+```
