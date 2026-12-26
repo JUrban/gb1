@@ -13277,3 +13277,101 @@ against the transcription is entered in `notes/transcription_doubts.md` as raise
 confirmed by two independent readers at the ink; the transcription is not changed.
 
 Cost: 60 readers and one judge, about 5 million tokens.
+
+## H39 result: with both words on the table the referee takes the machine's word three times in four (26 Dec 2026, 11:59)
+
+Fifteen Opus referees (4 packets of 1927, 11 of 1929/30), all 539 items answered; `scripts/scholar_loop.py
+pairscore data/loop/L3/pairs2` (now with the kind of difference, `pair_kind`).  Tool logs: 14 times "outside
+paths: none"; one flagged string is the reader's own folder written with escaped slashes in a `sed` call (that
+reader made a copy of the compare tool in its folder with `sed`, which the rules did not allow; nothing outside
+was touched).  2,195,391 tokens.  Twelve of fifteen wrote `answers.tsv` in one go at the end.
+
+### 1927, development blocks: 135 places where the chain's word and the working draft's stand one for one
+
+| kind of difference | the draft's word | the chain's word | cannot tell | neither |
+|---|---:|---:|---:|---:|
+| same stem, other ending (71) | 14 | 40 | 17 | 0 |
+| similar spelling (30) | 3 | 23 | 4 | 0 |
+| different words (19) | 9 | 9 | 0 | 1 |
+| two short words (15) | 1 | 14 | 0 | 0 |
+| all (135) | 27 | 86 | 21 | 1 |
+
+Not a matter of the ending (64): the draft's word 13, the chain's 46.  By the referee's certainty: 90 and more: 5
+for the draft, 41 for the chain; 75 to 89: 12 and 32; below 75: 10 and 13.  Expected: 55 to 70 % for the draft's
+word.  Found: 20 % (24 % of the 113 decided).  The more certain the referee, the more often it is the chain's word.
+
+### 1929/30
+
+| items | the transcription | the other reading | cannot tell | neither |
+|---|---:|---:|---:|---:|
+| control, word: the blind chain's word against the transcription (67) | 16 | 32 | 18 | 1 |
+| control, missing: a word only the blind chain has (5) | 0 | 5 | 0 | 0 |
+| control, made formula: one letter exchanged (37) | 37 | 0 | 0 | 0 |
+| doubt, word (159) | 8 | 139 | 11 | 1 |
+| doubt, missing (60) | 1 | 58 | 1 | 0 |
+| doubt, formula (76) | 0 | 75 | 1 | 0 |
+
+Expected on the word controls: the transcription in 75 to 90 %.  Found: 24 % (33 % of the 48 decided).
+
+### Before believing it
+
+* **A swapped key?**  Looked at 14 development items and 10 controls against `key.json` and `items.tsv`: the
+  sides are as recorded.
+* **A leak of the chain's side?**  Found one: the row "as read" that an item shows is the chain's row, so two
+  items of one row in one packet show each other's chain word.  31 of the 135 development items have such a
+  neighbour: there the draft's word is chosen 2 times against 23.  Without a neighbour (104 items): 25 against
+  63.  The flaw made it worse and does not explain it.  (The builder should blank every item place of the row.)
+* **Missing cuttings?**  Where both words have expert-labelled cuttings (41 items): 8 for the draft, 29 for the
+  chain.  Where neither has (62): 11 and 37.  The cuttings do not move the choice.
+
+### By the registered rules
+
+(i) The 64 places that are not a matter of the ending: 13 right (20 %), below 60 %: **explanation 2; no stage
+that supplies alternatives and sends pairs to a referee is built, and the limit goes into the report.**
+(ii) The endings: 14 of 71 (20 %), at most 60 %: **every later word count is given twice, with and without
+differences of ending.**
+(iii) Word controls 16 of 67, below 80 %: **no doubt gets the mark "confirmed blind" from this referee.**  The
+doubts are chosen in 87 % of the word items, the chain's word on the controls in 48 %; that is more than 15
+points apart, so the clause "no better than a second machine reading" does not apply either: the unit readers'
+doubts stay what they were, doubts of a reader, and the transcription is not changed.
+
+### What it means
+
+The referee is not a second witness.  It is the same eye asked again.  The items were chosen as the places where
+that eye, in the chain, had settled on a word other than the key's; shown the key's word next to it, with
+labelled cuttings of both, it settles on its own word again in three of four decided places, and more firmly
+the more certain it is.  H37 (a reader who never saw the chain's word writes it anyway) and H39 are one finding
+from two sides: **this reader's word reading is reproducible, and no arrangement of the same reader (hide the
+word, show the alternative, add cuttings, ask a fresh agent) makes it more than one witness.**
+
+Three things can lie behind the 3 to 1, and this experiment does not separate them:
+
+1. the eye is wrong in the same way each time (the reading of the outline is at fault);
+2. the key is wrong or editorial at many of these places: the working draft of 1927 is known to have slips
+   (earlier doubts on record), and a transcriber writes out endings that the shorthand leaves out, so "what the
+   ink shows" and "what the transcription prints" need not be the same thing at 71 of the 135 places;
+3. the chain's word is the more ordinary German at the place, and the referee, told that sense decides nothing,
+   still leans to it (one control row has the same word twice; the referee read it once each way).
+
+What would separate them is a witness of another kind: a person who reads the script, or a reader of another
+model family.  **For the adviser:** the 135 development items (row picture, two words, no key) are in
+`data/loop/L3/pairs2/readers/d01` to `d04` here; if your referee is of another family, its answers on these items
+would tell which of the three it is.  Say the word and I put the item list (without pictures of held-back
+blocks; these are development blocks only) into the repository.
+
+**Consequence for H38 and H40.**  "Settled by the ink" (two readers, both certain, same answer) was the wrong
+name.  Two readers of one family agreeing is the reproducibility measured here, not a second confirmation.  From
+now on the mark reads **"read alike twice"**, and the report says which kind of place it is: for a letter or sign
+of a formula the made controls stand at 37 of 37 and earlier formula tests were high, so there agreement carries
+weight; for a shorthand word it carries no more than the first reading did.  What the loop adds for words is
+therefore not confirmation by rereading but the other direction: the mathematics and the whole lecture saying
+which places cannot be as read.
+
+### The lecture, second version (1927 and 1934)
+
+Both whole-lecture readers took the answers of the question round back (continued agents; `revision.tsv`,
+`lecture_v2.md`, `questions_v2.tsv`, `revision.md` in their folders).  Their own counts, not verified: 1927:
+12 settled and 9 open; the reader's first candidate confirmed 10, overturned 2, undecided 9; effect on the
+argument none 9, local 10, a step of a proof 2; 30 questions for a next round (22 remaining, 8 new).  1934
+(private; counts only): 14 and 9; confirmed 8, overturned 6, undecided 9; none 12, local 9, step 2; 31
+questions (24 remaining, 7 new).  Tokens 202,256 and 109,944.

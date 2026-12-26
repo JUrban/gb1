@@ -21,7 +21,7 @@ them.  Nothing but `score1927` and `scorefolds` opens a transcription.
 """
 from __future__ import annotations
 
-import argparse, collections, json, os, re, shutil, sys, types
+import argparse, collections, difflib, json, os, re, shutil, sys, types
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path[:0] = [os.path.join(HERE, "scripts"), os.path.join(HERE, "src"), HERE, os.path.join(HERE, "scripts", "ms1927"), os.path.join(HERE, "scripts", "ms1934")]
@@ -1080,6 +1080,18 @@ def cmd_pairs(a):
         print(f"{k_}: {summary[k_]}")
 
 
+def pair_kind(x, y):
+    """How two candidate words differ: same stem other ending, two short words, similar spelling, different words."""
+    x = x.lower(); y = y.lower(); cp = 0
+    while cp < min(len(x), len(y)) and x[cp] == y[cp]:
+        cp += 1
+    if cp >= 3 and cp >= min(len(x), len(y)) - 3:
+        return "same stem, other ending"
+    if max(len(x), len(y)) <= 4:
+        return "two short words"
+    return "similar spelling" if difflib.SequenceMatcher(None, x, y).ratio() >= 0.6 else "different words"
+
+
 def cmd_pairscore(a):
     """The referees' answers against OUT/key.json: on keyed items how often the right reading was chosen; on doubts how
     often the doubt was chosen over the transcription, by kind and by the certainty of the reader who raised it."""
@@ -1105,6 +1117,11 @@ def cmd_pairscore(a):
             T[f"{name}, referee's certainty {'90+' if cert >= 90 else '75-89' if cert >= 75 else 'below 75'}: {res}"] += 1
         if k["source"] == "doubt":
             T[f"{name}, raised at {'85+' if (k['cert'] or 0) >= 85 else 'below 85'}: {res}"] += 1
+        if k["sub"] == "word" and k["right"]:
+            kd = pair_kind(k["A"], k["B"]); T[f"{name}, {kd}: {res}"] += 1
+            T[f"{name}, {'the ending' if kd.startswith('same stem') else 'not the ending'}: {res}"] += 1
+            if v in "AB" and cert >= 75:
+                T[f"{name}, {'the ending' if kd.startswith('same stem') else 'not the ending'}, at 75+: {res}"] += 1
     for k_ in sorted(T):
         print(f"{k_}: {T[k_]}")
     json.dump(dict(counts=dict(T), answers={i: list(v) for i, v in ans.items()}), open(f"{a.out}/pairscore.json", "w"), indent=1, ensure_ascii=False, sort_keys=True)
