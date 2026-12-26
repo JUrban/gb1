@@ -91,3 +91,18 @@ as in the [original experiment](rival-plan.md).
 python -B "$D/rival_control_eval.py" --data "$DATA" --source "$NEXT" \
     --packet "$PACKET" --prior "$PICKS" --out "$CONTROL"
 ```
+
+### Independent check after the common seal
+
+The [recount](control_recount.py) reads the original A, B and X
+picks from the caches. It uses no interpreted answer or scorer
+module. In the first order the rival must receive B and in the
+second A. Recalculate word distance on the 16 source pages and
+compare all six differences by physical run to the earlier score
+file. [Checks](test_control_recount.py) cover all 16 combinations
+of the three picks and a missing reply, and 961 short sequence pairs.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_control_recount)
+python -B "$D/control_recount.py" --packet "$PACKET" --out "$OUT" --data "$DATA"
+```
