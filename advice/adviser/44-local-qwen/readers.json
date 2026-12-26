@@ -269,6 +269,11 @@
     "protocol": "decoder prefix counts and choice retention on three panels",
     "inference": false
   },
+  "choice-position": {
+    "model": "frozen Qwen4 choices in four displays",
+    "protocol": "paired effects of option numbering and position on pilot and fold 0",
+    "inference": false
+  },
   "image-sizing": {
     "model": "Qwen4 Q5 tokenizer with F16 projector configuration",
     "protocol": "multimodal input and reserve counts on five fixed packets",
