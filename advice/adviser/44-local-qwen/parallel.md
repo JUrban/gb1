@@ -292,3 +292,35 @@ before computing agreement. The extra readings remain separate.
 ```bash
 python -B notebook_checkpoint.py --root "$ROOT" --ledger "$LEDGER" --complete --check complete-notebooks.json
 ```
+
+### What the contextual readings changed on 26 December
+
+[Source counts](context-counts.json) · [Change counts](context-changes.json)
+· [First-reading comparison](paired-results.md)
+
+All 173 revised records passed replay against their own first
+readings. There are 679 source links in the records and three
+in the separately recorded addenda. The four readers handled
+54, 43, 41 and 35 pages. Every page cites at least one other
+first reading. The two private source indexes matched byte for
+byte, as did the two change reports.
+
+| Notebook | Original regions | Changed | Text changed | Word projection changed | Formula count changed | Confidence up / down |
+|---|---:|---:|---:|---:|---:|---:|
+| 1927 | 2,648 | 1,373 | 1,122 | 735 | 44 | 130 / 16 |
+| 1934 | 2,071 | 670 | 545 | 329 | 17 | 119 / 7 |
+
+Across the two books, 1,064 of 4,719 original regions changed
+their word sequence. This includes editorial material and readings
+with explicit doubts. Word changes affected 105 of 110 pages and
+59 of 63 pages, respectively. A further five and sixteen supplemental
+records are outside the original regions. The confidence scale
+rose in 249 of its 272 changes. That tendency makes it particularly
+important to check changes against independent evidence before
+using a confidence increase to choose a reading.
+
+The source and revision runs are `astra-sources-v1` and
+`context-changes-v1`. Reproduce the two public files with
+`context_sources.py` (default output) and `context_delta.py`
+as above. The private source index includes page identifiers and
+stays with the private receipts.

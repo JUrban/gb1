@@ -1,0 +1,17 @@
+{
+  "coverage": {
+    "A": 110,
+    "B": 63
+  },
+  "pages": 173,
+  "readers": {
+    "r1": 54,
+    "r2": 43,
+    "r3": 41,
+    "r4": 35
+  },
+  "sources": {
+    "addendum": 3,
+    "record": 679
+  }
+}
