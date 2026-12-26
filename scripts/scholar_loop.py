@@ -611,6 +611,8 @@ def cmd_round2(a):
                 taken.update((name, c["id"]) for c in read_changes(f"{src}/{pid}") if c["verdict"] != "keep")
         if v == "ledger" and a.plant:
             nplant = len(plant(a, reader, u, rd, random.Random(f"{a.seed}:{reader}"), taken))
+        if v == "ledger" and a.mask:
+            nplant = len(mask_formulas(a, reader, u, rd, random.Random(f"{a.seed}:{reader}")))
         if v == "masked":
             os.makedirs(f"{a.out}/masked", exist_ok=True); json.dump(hidden, open(f"{a.out}/masked/{reader}.json", "w"), indent=0)
             open(f"{rd}/whole.md", "w", encoding="utf-8").write(mask_whole(open(f"{src}/whole.md", encoding="utf-8").read(), forwhole))
@@ -619,6 +621,100 @@ def cmd_round2(a):
               + (f", hidden {sum(map(len, hidden.values()))}" if v == "masked" else "") + (f", questions {nq}, other pages {len(extra)}" if v.startswith("questions") else "")
               + (f", formulas asked about {nasked}, planted {nplant}" if v == "ledger" else ""))
     json.dump(index, open(ixf, "w"), indent=1, ensure_ascii=False)
+
+
+def mask_formulas(a, reader, u, rd, rng):
+    """Hides up to a.mask whole formulas of transcribed rows behind the mark of an unread formula, in the reader's
+    page texts and in the running text (text.md and whole.md); one a row, five signs and more, none that the page
+    text quotes outside its rows.  The record goes to OUT/masks/READER.json, outside the reader's folder."""
+    from formulas import fnorm
+    cand = []
+    for pg in u["pages"]:
+        tokens = json.load(open(f"{a.out}/base/{pg['name']}.json", encoding="utf-8")); ids = json.load(open(f"{a.out}/ids/{pg['name']}.json"))
+        rowsof = collections.defaultdict(list)
+        for k, i in ids.items():
+            rowsof[tokens[i]["row"]].append((int(k.split(".")[1]), k, i))
+        text = open(f"{rd}/{pg['pid']}/text.md", encoding="utf-8").read()
+        for k, i in ids.items():
+            t = tokens[i]; m = re.fullmatch(r"\$([^$]+)\$([.,;:]?)", t["text"].strip())
+            if t.get("struck") or t.get("layer") != "T" or not m or len(fnorm(m.group(1))) < 5:
+                continue
+            if any(m.group(1).strip() in ln for ln in text.split("\n") if not re.match(r"r\d+ ", ln)):
+                continue
+            cand.append((pg, k, i, t, "¤" + m.group(2), sorted(rowsof[t["row"]])))
+    rng.shuffle(cand); done = []; rows_used = set()
+    whole = open(f"{rd}/whole.md", encoding="utf-8").read() if os.path.exists(f"{rd}/whole.md") else None
+    for pg, k, i, t, new, row in cand:
+        if len(done) >= a.mask or any((pg["name"], r) in rows_used for r in (t["row"] - 1, t["row"], t["row"] + 1)):
+            continue
+        f = f"{rd}/{pg['pid']}/text.md"; lines = open(f, encoding="utf-8").read().split("\n"); n = k.split(".")[1]
+        pat = rf"(^|[ |]){n}:{re.escape(t['text'])}( |$)"
+        hit = [j for j, ln in enumerate(lines) if re.match(rf"r{t['row']:02d} ", ln) and re.search(pat, ln)]
+        if len(hit) != 1:
+            continue
+        if whole is not None:                                    # hidden in the running text too, or not hidden at all
+            texts = [json.load(open(f"{a.out}/base/{pg['name']}.json", encoding="utf-8"))[ii]["text"] for _, _, ii in row]
+            old = " ".join(texts); neu = " ".join(new if ii == i else x for x, (_, _, ii) in zip(texts, row))
+            sec = re.search(rf"(?ms)^## Page {pg['number']}\n.*?(?=^## Page |\Z)", whole)
+            if not (sec and sec.group(0).count(old) == 1):
+                continue
+            whole = whole[:sec.start()] + sec.group(0).replace(old, neu, 1) + whole[sec.end():]
+        j = hit[0]; lines[j] = re.sub(pat, lambda m: f"{m.group(1)}{n}:{new}{m.group(2)}", lines[j], count=1)
+        open(f, "w", encoding="utf-8").write("\n".join(lines))
+        done.append(dict(page=pg["name"], pid=pg["pid"], token=k, layer=t.get("layer"), original=t["text"], signs=len(fnorm(t["text"].strip().strip(".,;:").strip("$")))))
+        rows_used.add((pg["name"], t["row"]))
+    bare = lambda x: x["original"].strip().strip(".,;:").strip("$").strip()
+    if whole is not None:
+        open(f"{rd}/whole.md", "w", encoding="utf-8").write(whole)
+    rest = (whole or "") + "".join(open(f"{rd}/{pg['pid']}/text.md", encoding="utf-8").read() for pg in u["pages"])
+    for x in done:                                               # does the same formula still stand somewhere the reader can see?
+        x["elsewhere"] = rest.count(bare(x))
+    os.makedirs(f"{a.out}/masks", exist_ok=True); json.dump(done, open(f"{a.out}/masks/{reader}.json", "w"), indent=1, ensure_ascii=False)
+    return done
+
+
+def cmd_maskfscore(a):
+    """Hidden formulas (round2 --variant ledger --mask): what the reader of each folder wrote for the hidden token,
+    against the formula of the transcription: the same sign for sign, the same truth function or valid together
+    (where the checker can read both), another formula, nothing."""
+    from formulas import fnorm, dist
+    lg = _logic(); T = collections.Counter(); each = []
+    for u, rd in units(a.out):
+        r = u["reader"]; pf = f"{a.out}/masks/{r}.json"
+        if not os.path.exists(pf):
+            continue
+        T["units"] += 1; T["units done"] += os.path.exists(f"{rd}/done.txt")
+        for x in json.load(open(pf)):
+            T["hidden formulas"] += 1; orig = x["original"].strip().strip(".,;:").strip("$").strip()
+            got = [c for c in read_changes(f"{rd}/{x['pid']}") if c["id"] == x["token"] and c["verdict"] != "keep"]
+            new = got[0]["new"].split(" | ")[0].strip() if got else ""; cert = got[0]["cert"] if got else None
+            m = re.search(r"\$([^$]+)\$", new); body = (m.group(1) if m else new).strip()
+            if not got or not body or "¤" in body:
+                res = "nothing written"
+            elif fnorm(body) == fnorm(orig):
+                res = "the same sign for sign"
+            else:
+                res = "another formula"
+                try:
+                    f, g = lg.from_tex("$" + orig + "$"), lg.from_tex("$" + body + "$")
+                    if f and g and lg.equiv(f, g):
+                        res = "the same truth function, written otherwise"
+                except Exception:
+                    pass
+            d = dist(fnorm(body), fnorm(orig)) if res == "another formula" else 0
+            T[res] += 1; T[f"{res} | " + ("stands elsewhere in the folder" if x.get("elsewhere") else "stands nowhere else")] += 1
+            T[f"{res} | " + ("5 to 9 signs" if x["signs"] < 10 else "10 to 19 signs" if x["signs"] < 20 else "20 signs and more")] += 1
+            if cert is not None and res != "nothing written":
+                T[f"{res} | certainty " + ("95 and more" if cert >= 95 else "85 to 94" if cert >= 85 else "below 85")] += 1
+            if res == "another formula":
+                T["another formula | signs that differ"] += d; T["another formula | signs of the hidden formulas"] += x["signs"]
+                T["another formula | " + ("one sign differs" if d == 1 else "two or three differ" if d <= 3 else "more differ")] += 1
+            if got and got[0]["verdict"] == "open":
+                T["entered as open"] += 1
+            each.append(dict(x, reader=r, result=res, reading=new, certainty=cert, differ=d))
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    json.dump(dict(counts=dict(T), each=each), open(f"{a.out}/maskfscore.json", "w"), indent=1, ensure_ascii=False)
 
 
 def cmd_synth(a):
@@ -1377,7 +1473,7 @@ def main():
     p = sub.add_parser("round2"); p.add_argument("out1"); p.add_argument("out"); p.add_argument("--units", required=True); p.add_argument("--questions")
     p.add_argument("--weight", type=int, default=2); p.add_argument("--every", type=int, default=4); p.add_argument("--offset", type=int, default=2)
     p.add_argument("--variant", required=True, choices=("referee", "continue", "proof", "repeat", "masked", "questions", "questions_plain", "ledger")); p.add_argument("--gallery"); p.add_argument("--gallery2"); p.add_argument("--others", help="OUT1 folders whose pages a question may name"); p.add_argument("--extra", type=int, default=6); p.add_argument("--note"); p.add_argument("--lecture", help="the whole-lecture reader's folder (for the ledger)")
-    p.add_argument("--asked", help="question-round folders whose formula answers the ledger computes"); p.add_argument("--plant", type=int, default=0)
+    p.add_argument("--asked", help="question-round folders whose formula answers the ledger computes"); p.add_argument("--plant", type=int, default=0); p.add_argument("--mask", type=int, default=0, help="hide this many whole formulas of transcribed rows")
     p.add_argument("--seed", default="41")
     p.add_argument("--bare", action="store_true", help="no first/, lecture/ or asked/: the page, the photographs and the checker only"); p.set_defaults(f=cmd_round2)
     p = sub.add_parser("synth"); p.add_argument("out"); p.add_argument("--outs", required=True); p.add_argument("--whole"); p.set_defaults(f=cmd_synth)
@@ -1405,6 +1501,7 @@ def main():
     p.add_argument("--plain", required=True); p.add_argument("--ledger"); p.add_argument("--md"); p.add_argument("--tsv"); p.set_defaults(f=cmd_doubts)
     p = sub.add_parser("results"); p.add_argument("syn"); p.add_argument("dest"); p.add_argument("--ledgers", required=True); p.add_argument("--note"); p.set_defaults(f=cmd_results)
     p = sub.add_parser("resultscore"); p.add_argument("dest"); p.set_defaults(f=cmd_resultscore)
+    p = sub.add_parser("maskfscore"); p.add_argument("out"); p.set_defaults(f=cmd_maskfscore)
     p = sub.add_parser("ledgerscore"); p.add_argument("out"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_ledgerscore)
     a = ap.parse_args(); a.f(a)
 

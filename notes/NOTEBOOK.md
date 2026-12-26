@@ -13702,3 +13702,75 @@ formalisation that one reader chose.  The 1927 folder contains the fifteen held-
 only.
 
 Cost: three readers at about 250 thousand tokens: under 1 million.
+
+## H41: the control is in (all 26 planted errors restored).  H44 registered: formulas nobody read (26 Dec 2026, 12:55)
+
+### The control of H41, as the scorer prints it
+
+`ledgerscore data/loop/L4/ledger/ctl2930 --rerun`, all eleven control units: 541 claims, 452 PASS, 70 FAIL (59 hold
+with a change, 11 fail on the paper), 19 not checkable; my rerun of every reader's `checks/run_all.py` prints the
+ledger's result for 522 of 522.  **Plants: 26, restored 26** (letter 11, sign 11, bar 4; 14 on machine-read rows,
+12 on transcribed rows).  Registered: 50 to 80 % restored expected, decision at 50 %.  The result is above the
+expectation, and the rule is met: the ledger is a fixed stage, and a formula doubt may carry "required by
+calculation and shown in the ink".  The full H41 entry (product ledgers, the 1927 score, the deviations, the
+doubts list) follows when the product scores are printed.
+
+What the same readers entered at places where nothing was planted (`S/ctl_unplanted.py`, counts by script; the
+readers had no earlier reader's proposals in their folders): 41 lines.  26 are on **typed formulas of the expert
+transcription**, and for all 26 a ledger line fails with the formula as it stands; ten of these tokens are not
+well formed as typed (a bracket without its partner, a command that does not exist), sixteen are well formed and
+fail a calculation.  24 of the 26 carry certainty 95 and more.  Twelve lines fill machine-read rows or gaps, three
+are on words.  Whether the ink shows what these readers say is for someone who reads the script; that the typed
+formula cannot be what the lecture needs is computed.
+
+Two ledgers of the same pages (`S/two_ledgers.py`): on the eleven units the control reader (no proposals) and the
+product reader (earlier proposals in the folder) both entered a formula at 32 unplanted tokens, the same formula
+at 27 of them (the five others differ in how the answer is written, as far as I read the list: a numeral with
+and without dollar signs, a stroke as a fraction or an underline); 6 formula lines only in the control ledger, 19
+only in the product ledger.
+
+### H44 (registered before any reader is started): formulas nobody read
+
+**Why.**  The ledger repairs a formula that is *wrong*.  It leaves alone a formula that is *not there*: on the
+1927 development blocks the score after the ledger is what it was before (`score1927 data/loop/L4/ledger/d27`:
+formulas unread 14 before, 14 after; no formula count moved), and the machine-read rows of 1929/30 and the two
+other manuscripts are full of `¤`.  Reading an unread formula is the place where the loop between meaning and
+ink should do most: the argument often determines the formula, and the ink then only has to confirm it.  No
+measurement of that exists.
+
+**Design.**  Twelve units of 1929/30 (c02, c04, c06, c08, c11, c13, c15, c16, c20, c22, c28, c30).  In each, four
+whole formulas of transcribed rows (five signs and more, one a row, no neighbouring rows) are replaced by `¤` in
+the page text and in the running text (`round2 … --variant ledger --bare --mask 4`, seed 41; a trial build gave
+four in each of these units; the record of the hidden formulas is outside the readers' folders).  Bare folders: no
+earlier reader's files.  Two arms, the same hidden formulas, fresh Opus readers:
+
+* **ledger**: the ledger brief with a section on unread formulas (`config/scholar_ledger_2930_unread.md`):
+  compute what fits in the place, then read the ink, the ink decides;
+* **eye and argument**: `config/scholar_unread.md`: follow the argument, then read the ink; no program that
+  computes with formulas.
+
+**Measured** (`scholar_loop.py maskfscore`): for each hidden formula what the reader wrote against the
+transcription's formula: the same sign for sign (after the normalisation of `src/formulas.py`), the same truth
+function written otherwise (where the checker reads both), another formula (with the number of signs that
+differ), nothing; by length, by certainty, and by whether the same formula stands elsewhere in the folder.
+
+**Expectation.**  Eye and argument: 55 to 70 % the same sign for sign (blind readers typed 35 of 58 formulas of
+the fold pages the same in H35).  Ledger: 70 to 85 %.  Of the formulas entered at certainty 95 and more, at most
+one in ten is another formula, in both arms.
+
+**Decision rule.**  If the ledger arm is ten points or more above the other, reading unread formulas becomes a
+duty of the ledger stage and the section goes into its brief.  If not, unread formulas stay with the ordinary
+reader and the ledger only checks them.  In both cases the share of other formulas among those entered at
+certainty 95 and more is what a `¤` filled by the loop is worth, and it is published with every such formula.  If
+that share is above one in five in the better arm, filled formulas are published as proposals only.
+
+**Limits.**  The transcription's formula is the key, and the control of H41 has just shown that typed formulas of
+the transcription are themselves sometimes faulty; a reader who writes the right formula where the key is wrong
+counts as "another formula".  I shall look at every such case.  Hidden formulas come from transcribed rows, which
+are the more legible pages.  Both arms are of one family.
+
+Cost: 24 readers at about 140 thousand tokens: about 3.4 million.  Account before this: about 47.1 million before
+the ledger main run; 79 ledger readers 9.86 million by the log check (77 of 79 logs "outside paths: none"; the two
+flags are the slips the readers reported themselves: an output file under the scratch folder after a bare `cat`,
+and a command touching `/tmp/x` that the permission check stopped); two more ledger readers and three results
+readers are not yet counted.  Bound for today: 70 million.
