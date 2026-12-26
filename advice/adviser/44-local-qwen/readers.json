@@ -269,6 +269,11 @@
     "protocol": "decoder prefix counts and choice retention on three panels",
     "inference": false
   },
+  "choice-support": {
+    "model": "frozen Qwen4 changes and whole-line choices",
+    "protocol": "token support under all optimal alignments and two smoothed rates",
+    "inference": false
+  },
   "choice-position": {
     "model": "frozen Qwen4 choices in four displays",
     "protocol": "paired effects of option numbering and position on pilot and fold 0",
