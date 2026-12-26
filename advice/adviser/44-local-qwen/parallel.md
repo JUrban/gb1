@@ -125,3 +125,30 @@ reading or the correctness of a model change.
 ```bash
 python -B notebook_checkpoint.py --root "$ROOT" --ledger "$LEDGER" --initial-qwen --check initial-qwen.json
 ```
+
+### Four-reader handover, 26 December
+
+At the user's request we split the last eleven first readings among
+four independent Astra sessions. The third earlier session left
+no new page. The 162 archived page receipts exactly match those at
+the end of session two. The four new queues in order cover 1927
+physical positions 102, 108–109, then 110–112, 113–115 and 116–117.
+They may finish out of order. Up to three reader sessions can be
+active here at once. The current parallel assignment ends at
+06:15 UTC. The manuscript, image preparation, writer examples,
+schema and Astra model remain the same. Each reader has a private
+queue, checkpoint and temporary directory. The recording helper now
+checks the local queue size and cutoff and stores a reader identifier.
+The private register keeps the code digests and assignment per page.
+
+Keep the second pass closed until all 173 Astra first readings are
+archived. Review contiguous groups within one notebook using only
+the original images, the same writer examples and Astra's frozen
+first readings. Each revision must link to the original page digest,
+identify the reviewing session, record the passages rechecked and
+give a reason for each change. An unchanged page still requires an
+image check and a recorded assessment. Never use another worker's
+answers, another model or the edited revisions of neighbouring pages.
+These are contextual readings within the same Astra pipeline. Session
+boundaries may affect both stages. The primary comparison still uses
+only the first diplomatic layer against strict local readings.
