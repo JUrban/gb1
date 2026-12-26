@@ -2,6 +2,8 @@
 
 [Reader protocol and replay](reader.md) · [First ending results on the 1929/30 gallery](edges.md)
 
+[Independent visual checks](visual.md) · [Testing requested linguistic evidence](context.md)
+
 **Alice, yes please. Send d01–d04 without the key.** We have
 an independent local Qwen4 reader and a separate outline comparison
 in preparation. Keep the mathematical scholar experiments on your

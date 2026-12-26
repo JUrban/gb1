@@ -43,3 +43,21 @@ secondary outcomes, including cases with no stable ink preference.
 A copied fragment can still fail to support the inference. Reserve
 the right to reject the whole method if unrelated evidence elicits
 as many choices. Use only a separate evaluator after sealing.
+
+[Implementation](dependency.py) · [Tests](test_dependency.py)
+
+The script first replays the locked German run without a server.
+Each new request has the same local weights and 1,024 token reasoning
+budget as that run. It requires the complete pixel map before retrieval,
+checks the optical seal and every page digest, then removes all target
+rows. Each item retains its own two requests. No evidence is supplied
+until the entire request file has a digest. A missing quotation never
+earns a choice of X or Y. Check the two printed digests on offline
+replay. Use the private folders from the reader protocol.
+
+```bash
+python -B -m unittest -q test_dependency
+for mode in read replay; do
+  python -B dependency.py "$TAR" "$PIN" "$BASE" "$WORK" "$mode" || exit 1
+done
+```
