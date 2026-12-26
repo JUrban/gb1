@@ -1931,7 +1931,21 @@ def cmd_nextscore(a):
                 o = ""; T[f"{k}: rerun ran out of time"] += 1
             ok = len(re.findall(r"(?m)^\S+\s+PASS\b", o)); bad = len(re.findall(r"(?m)^\S+\s+FAIL\b", o))
             T[f"{k}: checks on my rerun: PASS"] += ok; T[f"{k}: checks on my rerun: FAIL"] += bad; T[f"{k}: readers whose rerun prints no line"] += (ok + bad == 0)
-        each.append(dict(reader=x["reader"], kind=k, units=x["units"], verdict=verdict, certainty=cert, how=c[3], moved=len(moved), passed=ok, failed=bad, pairs=pairs))
+        steps = {}
+        if k == "argue":                                    # H62: the table of steps of an argument no program decides
+            st_rows = [[y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f"{d}/steps.tsv", encoding="utf-8", errors="replace")] if os.path.exists(f"{d}/steps.tsv") else []
+            st_rows = [r + ["-"] * (6 - len(r)) for r in st_rows if len(r) >= 3 and re.match(r"S\d", r[0])]
+            T[f"{k}: with a table of steps"] += bool(st_rows)
+            for r in st_rows:
+                src = r[3].lower()
+                cat = ("on the page, read anew" if "anew" in src else "on the page" if src.startswith("on the page") else "supplied" if src.startswith("supplied")
+                       else "from the lecture" if src.startswith("from the lecture") else "another wording")
+                steps[cat] = steps.get(cat, 0) + 1; T[f"{k}: steps: {cat}"] += 1
+                T[f"{k}: steps that use what the page does not name"] += r[4] not in ("-", "")
+                T[f"{k}: steps said to be on the page that name no row"] += cat.startswith("on the page") and not re.search(r"r\d", r[1])
+                how = r[5].lower()
+                T[f"{k}: steps checked: " + ("by program" if "program" in how or re.search(r"\bk\d", how) else "by hand" if "hand" in how else "not checked" if "not" in how else "another wording")] += 1
+        each.append(dict(reader=x["reader"], kind=k, units=x["units"], verdict=verdict, certainty=cert, how=c[3], moved=len(moved), passed=ok, failed=bad, pairs=pairs, steps=steps))
     ref = {}                    # with --referee: what the referee of each reader's proof said (the proofs as handed in, not the planted ones)
     if a.referee:
         for x in json.load(open(f"{a.referee}/readers/index.json")):
@@ -1947,8 +1961,8 @@ def cmd_nextscore(a):
         at = {r[0].strip(): r for r in rows if len(r) >= 7}; new = {}
         for e in each:
             for i, st in e["pairs"]:
-                why = ("an ink item" if e["kind"] != "compute" else "the verdict is not a proof or a refutation" if not e["verdict"].startswith(("proved", "refuted")) else
-                       "a check fails or none ran on my rerun" if e["failed"] or not e["passed"] else
+                why = ("an ink item" if e["kind"] == "ink" else "the verdict is not a proof or a refutation" if not e["verdict"].startswith(("proved", "refuted", "sound", "claim fails")) else
+                       "a check fails or none ran on my rerun" if e["failed"] or not e["passed"] and e["kind"] != "argue" else      # an argument no program decides may have nothing to run
                        "no referee's verdict" if a.referee and e["reader"] not in ref else
                        "the referee does not let the proof stand" if a.referee and not ref[e["reader"]][0].startswith("stands") else "no such line in the table" if i not in at else
                        "another wording than the seven statuses" if st == "another wording" else "the line has that status already" if at[i][6].strip().lower() == st else "")
@@ -1992,7 +2006,7 @@ def cmd_referee(a):
         for f in ("ITEM.md", "lecture_v3.md"):
             if os.path.exists(f"{src}/{f}"):
                 shutil.copy(f"{src}/{f}", f"{d}/{f}")
-        for f in ("answer.md", "verdict.tsv", "changes.tsv"):
+        for f in ("answer.md", "verdict.tsv", "changes.tsv", "steps.tsv"):
             if os.path.exists(f"{src}/{f}"):
                 shutil.copy(f"{src}/{f}", f"{d}/proof/{f}")
         shutil.copytree(f"{src}/checks", f"{d}/proof/checks", ignore=shutil.ignore_patterns("__pycache__"))
@@ -2006,12 +2020,12 @@ def cmd_referee(a):
 
     for x in idx:
         src = f"{a.next}/readers/{x['reader']}"
-        if x["kind"] != "compute" or not os.path.exists(f"{src}/done.txt") or not os.path.exists(f"{src}/verdict.tsv") or (only and x["reader"] not in only):
+        if x["kind"] not in ("compute", "argue") or not os.path.exists(f"{src}/done.txt") or not os.path.exists(f"{src}/verdict.tsv") or (only and x["reader"] not in only):
             continue
         c = next(([y.strip() for y in l.split("\t")] for l in open(f"{src}/verdict.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3), ["", ""])
         v = c[1].lower().strip("`* ")
-        if not v.startswith(("proved", "refuted")):
-            T["compute items left out: verdict partly or not reached"] += 1; continue
+        if not v.startswith(("proved", "refuted", "sound", "claim fails")):      # an argued item (H62) is refereed when it claims a proof or a countermodel
+            T[f"{x['kind']} items left out: the verdict claims no proof ({v[:30]})" if x["kind"] == "argue" else "compute items left out: verdict partly or not reached"] += 1; continue
         if a.planted:
             fw = next((f"{b}/flaw/{x['reader']}" for b in flawfrom if os.path.exists(f"{b}/flaw/{x['reader']}/answer_flawed.md")), None)
             if x["reader"] in flaw and fw and not os.path.isdir(f"{a.dest}/readers/{x['reader']}x"):

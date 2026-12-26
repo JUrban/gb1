@@ -264,3 +264,29 @@ def test_the_plain_arm_gets_only_the_pages_its_own_columns_name():
     c = ["c07", "page 20", "r05, word 3", "Is the word as on page 21?", "as on page 86 / as on pp. 88-89", "page 120 r14 uses it", "3"]
     assert SL.question_pages(c, informed=False) == {20, 21}
     assert SL.question_pages(c, informed=True) >= {20, 21, 86, 88, 89, 120}
+
+
+def test_a_claim_no_program_decides_is_its_own_kind_and_its_table_of_steps_is_counted():
+    # H62: section (b) of the list of open matters; the reader hands in the argument step by step
+    import argparse, json
+    with tempfile.TemporaryDirectory() as d:
+        f = os.path.join(d, "open_v3.md")
+        open(f, "w", encoding="utf-8").write("## (a) Ink\n\n1. Page 3, r02.\n\n## (b) Claims that no such program can decide\n\n1. Completeness, page 3 (R001).\n2. Another, page 4.\n\n## (c) Compute\n\n1. Page 3: a table.\n")
+        assert [(s, n) for s, n, _ in SL.next_items(f)] == [("a", 1), ("c", 1)]                 # as before unless asked
+        assert [(s, n) for s, n, _ in SL.next_items(f, ("b",))] == [("b", 1), ("b", 2)]
+        nx = os.path.join(d, "next"); rd = os.path.join(nx, "readers", "g01"); os.makedirs(os.path.join(rd, "checks"))
+        json.dump([dict(reader="g01", kind="argue", section="b", number=1, units=["c01"], pages=[3], cited=["R001"])], open(os.path.join(nx, "readers", "index.json"), "w"))
+        w = lambda name, text: open(os.path.join(rd, name), "w", encoding="utf-8").write(text)
+        w("steps.tsv", "S1\tp003 r02-r03\tthe claim\ton the page\t-\tby hand\nS2\t-\ta lemma\tsupplied\ta choice of infinitely many things\tprogram K01\n"
+                       "S3\tp003 r05\tthe step\ton the page, read anew\t-\tsmall cases K01\nS4\t-\tsaid to be there\ton the page\t-\tnot checked\n")
+        w("verdict.tsv", "argue\tsound with a supplement\t80\thand proof, steps computed\tR001: stated, proof supplied by a reader\t-\t1\ta sentence\n")
+        w("done.txt", "x\n"); w("checks/run_all.py", "print('K01 PASS x')\n")
+        res = os.path.join(d, "res"); os.makedirs(res)
+        open(os.path.join(res, "results.tsv"), "w", encoding="utf-8").write("R001\tc01\t3\tr04\ttheorem\tthe statement\tleft open by the page\tL01\t-\n")
+        SL.cmd_nextscore(argparse.Namespace(dest=nx, rerun=True, amend=res, referee=None))
+        c = json.load(open(os.path.join(nx, "nextscore.json")))["counts"]
+        assert c["argue: verdict: sound with a supplement"] == 1 and c["argue: with a table of steps"] == 1
+        assert c["argue: steps: on the page"] == 2 and c["argue: steps: supplied"] == 1 and c["argue: steps: on the page, read anew"] == 1
+        assert c["argue: steps that use what the page does not name"] == 1 and c["argue: steps said to be on the page that name no row"] == 1
+        assert c["argue: steps checked: by program"] == 2 and c["argue: steps checked: by hand"] == 1 and c["argue: steps checked: not checked"] == 1
+        assert c["amendment applied"] == 1                                                    # a proof with a supplement may amend a line (after the referees, in the run)
