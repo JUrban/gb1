@@ -1,0 +1,41 @@
+{
+  "panels": {
+    "fold0": {
+      "largest": 3528,
+      "longer": 0,
+      "options": 1913,
+      "original": 58695,
+      "pages": 16,
+      "previous": 52271,
+      "qualified": true,
+      "replacements": 1124,
+      "saved_percent": 17.463,
+      "tokens": 48445
+    },
+    "fold2": {
+      "largest": 3407,
+      "longer": 0,
+      "options": 3006,
+      "original": 80953,
+      "pages": 25,
+      "previous": 70644,
+      "qualified": true,
+      "replacements": 1778,
+      "saved_percent": 20.161,
+      "tokens": 64632
+    },
+    "pilot": {
+      "largest": 3493,
+      "longer": 0,
+      "options": 684,
+      "original": 17113,
+      "pages": 4,
+      "previous": 13850,
+      "qualified": true,
+      "replacements": 478,
+      "saved_percent": 27.061,
+      "tokens": 12482
+    }
+  },
+  "qualified": true
+}

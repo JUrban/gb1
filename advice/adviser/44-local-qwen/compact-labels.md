@@ -36,3 +36,38 @@ and losses and how often the changed answer selected a replacement
 versus a full line. Freeze and replay before comparing. No change
 to the production pipeline. This revisits the same development
 pages and cannot establish generalisation.
+
+## Prompt check passed
+
+[Sizing](compact_labels.py) · [Counts](compact-label-counts.json) · [Reader](labels_reader.py) · [Tests](test_compact_labels.py)
+
+Each label change saved two more prompt tokens. Two runs of the
+three-way comparison agreed on all 45 pages. All 5,603 options
+round-tripped with no losses. Of those, 3,380 use the single
+replacement rule. No page grew. The CPU tokenizer independently
+matched the 64,632 tokens and 3,407 maximum on the 25-page packet.
+The longest request leaves 11,441 tokens even with the 1,536-token
+retry in a 16,384-token slot. These are size results only.
+
+| Panel | Original | Replacement | Shorter labels with replacement | Saved vs original |
+|---|---:|---:|---:|---:|
+| Pilot | 17,113 | 13,850 | 12,482 | 27.06% |
+| Fold 0 | 58,695 | 52,271 | 48,445 | 17.46% |
+| Fold 2 | 80,953 | 70,644 | 64,632 | 20.16% |
+
+Use the [original inputs](compact.md) and [CPU server](choice-plan.md).
+Record the timer and the fact of any restart in the answer seal.
+
+```bash
+umask 077
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_compact_labels test_no_default test_choice test_compact)
+python -B "$D/compact_labels.py" --packet "$EARLY" --later "$LATER"
+for step in size read
+do
+  python -B "$D/labels_reader.py" "$step" --packet "$LATER" --out "$OUT" || exit 1
+done
+sha256sum "$OUT/frozen.json" > "$OUT/answers.sha256"
+python -B "$D/labels_reader.py" replay --packet "$LATER" --out "$OUT"
+sha256sum --quiet -c "$OUT/answers.sha256"
+```

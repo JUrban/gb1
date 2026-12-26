@@ -28,11 +28,16 @@ def edit(job, server):
 
 
 def run(packet, out, server, *, size=False):
+    return execute(packet, out, server, ARM, edit, size=size)
+
+
+def execute(packet, out, server, arm, make_job, *, size=False, timed=False):
+    """Reuse the same CPU transport and replay checks across single-prompt changes."""
     require(server.model == choice.MODEL and server.port == 18766 and server.reasoning_budget == 0,
             "Unexpected CPU configuration")
     jobs, bodies = {}, {}
     for p in PAGES:
-        jobs[p], digests = edit(design(packet, p), server)
+        jobs[p], digests = make_job(design(packet, p), server)
         bodies.update({f"{p}/{limit}": digest for limit, digest in digests.items()})
     require(len(set(bodies.values())) == 2*len(jobs), "Duplicate request")
     if size:
@@ -46,25 +51,38 @@ def run(packet, out, server, *, size=False):
         return
     if not server.replay:
         server.check()
+    started = out/"started.json"
+    if timed and not server.replay:
+        resumed = started.exists() or (out/arm).exists()
+        if not started.exists():
+            save_new(started, dict(arm=arm))
     start = time.monotonic()
     pages = {}
     for p, job in jobs.items():
-        rec = choice.send(job, out, p, ARM, server)
-        check_transport(job, rec, out/ARM, server)
+        rec = choice.send(job, out, p, arm, server)
+        check_transport(job, rec, out/arm, server)
         if rec["calls"]:
             limit = (768, 1536)[len(rec["failures"])]
             require(rec["calls"][0]["sha256"] == bodies[f"{p}/{limit}"], "Different call")
-        path = out/ARM/f"pages/p{p:03d}.json"
+        path = out/arm/f"pages/p{p:03d}.json"
         if not path.exists() and not server.replay:
             save_new(path, rec)
         require(decode(path.read_bytes()) == rec, "Changed selection")
         pages[p] = rec
+    if timed and not server.replay:
+        elapsed = time.monotonic()-start
+        if not (out/"wall.json").exists():
+            save_new(out/"wall.json", dict(resumed=resumed, seconds=elapsed))
     files = {f.relative_to(out).as_posix(): sha256(f.read_bytes()).hexdigest()
-             for f in sorted((out/ARM).rglob("*.json"))}
+             for f in sorted((out/arm).rglob("*.json"))}
     require(len(files) == sum(1+len(r["calls"])+len(r["failures"]) for r in pages.values()),
             "Extra or missing files")
     frozen = out/"frozen.json"
     seal = dict(files=files, bodies=bodies)
+    if timed:
+        require(decode(started.read_bytes()) == dict(arm=arm), "Unexpected reader")
+        seal["timing"] = {name: sha256((out/name).read_bytes()).hexdigest()
+                          for name in ("started.json", "wall.json")}
     if not frozen.exists() and not server.replay:
         save_new(frozen, seal)
     require(decode(frozen.read_bytes()) == seal, "Changed cache or request")
