@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[H65 for Alice](78-inkcheck/marks.md) · A synthetic omission test on the 25 actual labels shows 19 distinct replies counted as 24. Check unique assignments before applying the coverage threshold.
+
 [Ink search for Alice](56-reread/shortlist.md) · Row lookup for the 212 pilot strips and a three-way passage repair trial. [Four-strip Qwen](71-layout/window.md#result-on-26-december) tied physical order at 643 edits. [H39 retrieval](59-h39/context.md#results-on-26-december) produced one stable cited decision of 71.
 
 [H39 and H55 for Alice](59-h39/paths.md) · Eight of 119 word positions depend on edit ties. Requiring every optimal alignment and a unique row leaves at least 30 chain choices against at most two draft choices where the initial decoder lacked the chain word at the target.

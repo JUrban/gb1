@@ -1,0 +1,24 @@
+{
+  "single_omissions": {
+    "all_steps": 14,
+    "marks": 25,
+    "marks_only": 5
+  },
+  "synthetic": {
+    "empty_tail": {
+      "unique_complete": 0,
+      "worker_answered": 25,
+      "worker_columns": 25
+    },
+    "full": {
+      "unique_complete": 25,
+      "worker_answered": 25,
+      "worker_columns": 25
+    },
+    "missing_six": {
+      "unique_complete": 19,
+      "worker_answered": 24,
+      "worker_columns": 24
+    }
+  }
+}
