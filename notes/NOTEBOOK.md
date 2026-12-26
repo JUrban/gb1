@@ -15881,3 +15881,64 @@ A1's synthetic training lines drew on word sequences of the 1927 working draft (
 one row, 4 tied; of 79 candidate spellings on those rows 64 at the forced position, 3 another word there, 12
 without a secure assignment) is the split I will use for H55: position, elsewhere on the row, unresolved,
 before an agreement is called inherited; and A1c as the clean optical source.
+
+
+## H61 registered: a reader is asked which order the ink shows, at the joins a list leaves open (26 Dec 2026, 20:06 UTC)
+
+**First, one finding that changes what I wrote at 19:10 and above.**  The adviser's second point in `72-moves`
+is right and explains my "`stay` is wrong on pp. 19, 71, 109 of 1929/30": there the collator had *replaced* word
+one by several words and then moved it, and `stay` left the extra words behind as if they were a separate
+insertion.  They are parts of the numbered word.  Fixed (`collate.py`: the words of a replaced or expanded word
+move with it, whichever line comes first; test added).  After the fix `stay` changes no page of the 1929/30 rows
+at all, keeps its gain on the rehearsal pages (formulas symbol for symbol 38 -> 39 of 46, symbols wrong 31 -> 11
+of 433, unseen pages and the held-back total line unchanged) and changes 5 + 3 pages of 1927.  What is left of
+`stay` is a true question about the ink, place by place.  It stays off as a default; it becomes a ruling per line.
+
+**Rulings** (`annotations/collation_rulings.tsv`, per line of a list): `own` (an insertion stands in front of
+words moved to its word), `ahead` (moved words or new writing stand in front of the row's insertions there),
+`stay` (an insertion at a word that moves stays in its row).  `first` of the last entry is `own` now.  Both
+editions rebuild to the files in place.
+
+**The places, found by rule** (`scripts/ms1927/joins.py places`, certainty 60 or more, from the lists as the
+collators wrote them):
+
+* *meet*: words moved to a word (or new writing put there) and an insertion behind the same word;
+* *edge*: an insertion behind the last of the words a line moves (or before word one when word one moves).
+
+A place counts when the rulings give two orders or more of the same words.  Public lists: 19 places on 13 pages
+(1927: 15 on 10 pages, of them 4 meet and 11 edge; 1929/30 rehearsal: 3 on 2 pages; 1929/30 rows without
+transcription: 1; two more found there give the same text in every order).  1934 comes after this run, privately.
+
+**Design.**  One packet per page: what a collator had (overview with row frames, rows enlarged, the first
+reading with numbered words) and, per place, the same words in two or three orders under letters drawn with a
+seed (61); the piece that changes its place is marked.  The reader does not see the collator's list or notes,
+the key, or which order is the rule's.  Brief: `config/joins.md` (find the pieces on the paper, name the mark or
+position that shows the order, `?` if the paper does not show it; the words are not to be judged).  Two readers,
+one Opus and one Sonnet, each alone with the 13 pages; no more than these two at a time, as the user said.
+
+**Known places (10 of the 19)**, from a source that is not the reader, kept in a private file before the run:
+the adviser's check on the photographs in `72-moves` (7 places on pp. 75, 91, 95, 101: 6 times the order of the
+list, once `own`), the collator's own note where it states the order (2: p. 41 list order, 1929/30 p. 46
+`ahead`), and the key of rehearsal p. 119 (1: `stay`, which scores 39 against 38 formulas and 11 against 31
+wrong symbols).  By answer: the order of the list 7, another order 3.  The other 9 are open: 7 edge places of
+1927, and on the rehearsal pages one meet and one edge place where the key does not tell the orders apart.
+
+**Expectation.**  A reader that looks at the ink gets 8 or more of the 10 known places.  A reader that follows
+fluent German alone will also do well on most; the column "what shows it" is there to tell the two apart, and I
+will report how many answers name a mark or a position.  At the open edge places I expect both answers to occur.
+
+**Decision rule, fixed now.**
+1. A reader *qualifies* if it decides at least 8 of the 10 known places, is wrong on at most one of those, and
+   on none at certainty 80 or more.
+2. At an open place a ruling is written when both readers qualify, both choose the same order at certainty 70
+   or more, and that order is not the order of the list.  Where both choose the order of the list at 70 or
+   more, the place is settled as it is.  Anything else stays as it is and is listed as open.
+3. Known places are not changed by this run.  If both qualified readers contradict a known answer at 70 or
+   more, I report it to the adviser and change nothing.
+4. If no reader qualifies: no ruling; the packet form is at fault or the task is not one for this reader, and I
+   say which by the answers.
+5. The held-back total line of 1927 goes on being reported without rulings.  Several of the pages lie inside
+   held-back blocks (pp. 19, 75, 91, 95, 101); I build their packets by script and do not print them.  The
+   readers see our words only, never the transcription.
+
+**Cost.**  13 pages, about five pictures each: two readers, one run each.

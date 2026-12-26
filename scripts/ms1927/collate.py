@@ -53,11 +53,17 @@ class Ctx:
 a = Ctx()
 
 
+RULINGS = ("own", "ahead", "stay")
+
+
 def rulings(run):
     """{edit (folder/page:line): ruling} for this run: places where a line of a collator's list is to be placed
     otherwise than the general rule does, each with who decided and why (annotations/collation_rulings.tsv; more
-    files, or `none`, in GB_COLLATE_RULINGS).  One ruling so far: `first`, the text stands directly behind the word
-    named, in front of whatever else is put there."""
+    files, or `none`, in GB_COLLATE_RULINGS).  Three rulings:
+      own    on an insertion: the row's own text, directly behind its word and what was inserted there before,
+             in front of words moved to that word
+      ahead  on a move or on new writing: in front of the row's own insertions at that word
+      stay   on an insertion at a word that is moved: it stays in its row (the option `stay`, for one line)."""
     files = os.environ.get("GB_COLLATE_RULINGS", f"{HERE}/annotations/collation_rulings.tsv"); R = {}
     for f in ([] if files == "none" else files.split(",")):
         if not os.path.exists(f):
@@ -65,7 +71,7 @@ def rulings(run):
         for line in open(f, encoding="utf-8"):
             p = [x.strip() for x in line.rstrip("\n").split("\t")]
             if len(p) >= 3 and not p[0].startswith("#") and p[0] == os.path.basename(run.rstrip("/")):
-                assert p[2] in ("first",), f"{f}: unknown ruling {p[2]!r}"
+                assert p[2] in RULINGS, f"{f}: unknown ruling {p[2]!r}"
                 R[p[1]] = p[2]
     return R
 
@@ -356,7 +362,7 @@ def formula_parts(t, formula, cert):
     for x, supplied in parts:
         piece = dict(t, text=x)
         if result:
-            piece.update(k=None, new=True, anchor=(t["row"], t["k"]))
+            piece.update(k=None, new=True, anchor=(t["row"], t["k"]), part=True)       # part of the numbered word: it moves when the word moves
         if supplied:
             piece.pop("fragment_of", None)
             piece["cert"] = cert
@@ -424,9 +430,11 @@ def apply(tokens, edits, rows=(), page=None, moves=None):
             if on(t, row) and t["k"] == k:
                 return i
         return None
-    def after_index(row, k, direct=False):
-        """index after which to insert: the token (row, k), followed by tokens already put there.  `direct`:
-        directly behind the word itself, in front of whatever was put there (a placement ruling `first`)."""
+    def after_index(row, k, mode=None):
+        """index after which to insert: the token (row, k), followed by tokens already put there.  `mode` (a
+        placement ruling for the line): `own`, behind the word and the row's own insertions there, in front of
+        words that came from elsewhere; `ahead`, behind the word and what came from elsewhere before, in front of
+        the row's own insertions."""
         if row in rows and not any(on(t, row) for t in T):      # a frame in which nothing was read: after the row above
             above = [t["row"] for t in T if t["row"] < row and on(t, t["row"])]
             if above:
@@ -442,7 +450,12 @@ def apply(tokens, edits, rows=(), page=None, moves=None):
             return None
         # past what was already put there: text inserted at this word, and words moved to it (`at`): several moves
         # to one place then stand in the order of the edit list, like several insertions (they stood in reverse)
-        while not direct and i + 1 < len(T) and (list_order and T[i + 1].get("at") in ((row, k), (row, k0)) or T[i + 1].get("new") and put_at(T[i + 1], row) and T[i + 1].get("anchor") == (row, k)):
+        def came(t):                                          # words moved to this place, what was added among them, new writing put here
+            return t.get("at") in ((row, k), (row, k0)) or t.get("elsewhere") and t.get("anchor") == (row, k)
+        def own(t):                                           # the row's own text inserted behind this word
+            return t.get("new") and put_at(t, row) and t.get("anchor") == (row, k) and not t.get("elsewhere")
+        while i + 1 < len(T) and (mode != "own" and (list_order or mode == "ahead") and came(T[i + 1]) or mode != "ahead" and own(T[i + 1])
+                                  or mode is None and T[i + 1].get("new") and put_at(T[i + 1], row) and T[i + 1].get("anchor") == (row, k)):
             i += 1
         return i
     for e in edits:
@@ -450,9 +463,10 @@ def apply(tokens, edits, rows=(), page=None, moves=None):
         tgt = re.search(r"r(\d+)\s*[:,]\s*(\d+)", e["where"] if op == "new" else e["text"])
         if op in ("keep",) or not ints and op != "new":
             continue
-        first = e.get("place") == "first"                   # a placement ruling for this edit (see rulings)
+        place = e.get("place")                               # a placement ruling for this line (see rulings)
+        stay = "stay" in moves or place == "stay"
         if op == "insert":
-            i = after_index(r, ints[0], direct=first)
+            i = after_index(r, ints[0], "own" if place == "own" else None)
             if i is None:
                 skipped.append(e); continue
             if stay and ints[0] > 0 and (j := find(r, ints[0])) is not None and edge(j) and home(r, ints[0]) is not None:
@@ -462,19 +476,21 @@ def apply(tokens, edits, rows=(), page=None, moves=None):
             nt = new_toks(e["text"], r, e["cert"])
             for t in nt:
                 t["anchor"] = (r, ints[0])
+                if place == "stay":
+                    t["stays"] = True                        # a later move of its word leaves it in the row
                 if i >= 0 and T[i].get("at"):               # inserted into words that were moved: part of what stands at that place
                     t["at"] = T[i]["at"]
             T[i + 1:i + 1] = nt
         elif op == "new":
             if not tgt:
                 skipped.append(e); continue
-            i = after_index(int(tgt.group(1)), int(tgt.group(2)), direct=first)
+            i = after_index(int(tgt.group(1)), int(tgt.group(2)), "ahead" if place == "ahead" else None)
             if i is None:
                 skipped.append(e); continue
             own = source and r in rows and r != int(tgt.group(1))       # the line names a frame of the page for the writing itself
             nt = new_toks(e["text"], r if own else int(tgt.group(1)), e["cert"])
             for t in nt:
-                t["anchor"] = (int(tgt.group(1)), int(tgt.group(2)))
+                t["anchor"] = (int(tgt.group(1)), int(tgt.group(2))); t["elsewhere"] = True
                 if own:
                     t["dest"] = int(tgt.group(1))
             T[i + 1:i + 1] = nt
@@ -503,7 +519,9 @@ def apply(tokens, edits, rows=(), page=None, moves=None):
                 first = min(idx); st = T[first]["struck"]; kk = T[first]["k"]
                 nt = new_toks(e["text"], r, e["cert"])
                 for t in nt:
-                    t["struck"] = st or t["struck"]; t["anchor"] = (r, kk)
+                    t["struck"] = st or t["struck"]; t["anchor"] = (r, kk); t["part"] = True      # the words of one numbered word: they move when it moves
+                    if T[first].get("at"):
+                        t["at"] = T[first]["at"]                # the word had been moved: its replacement stands at that place
                 if nt:
                     nt[0]["k"] = kk; nt[0].pop("new", None)
                 for i in sorted(idx, reverse=True):
@@ -513,13 +531,14 @@ def apply(tokens, edits, rows=(), page=None, moves=None):
                 if not tgt:
                     skipped.append(e); continue
                 before_move = T.copy()
-                with_them = {i for i, t in enumerate(T) if t.get("new") and on(t, r) and t.get("anchor") and t["anchor"][0] == r
-                             and (t["anchor"][1] in (ks[:-1] if stay else ks) or t["anchor"][1] == 0 and ks[0] == 1 and not stay)}      # what was added at or inside the words moved goes with them (stay: inside only)
+                with_them = {i for i, t in enumerate(T) if t.get("new") and on(t, r) and t.get("anchor") and t["anchor"][0] == r and not t.get("stays")
+                             and (t["anchor"][1] in (ks[:-1] if stay else ks) or t.get("part") and t["anchor"][1] in ks
+                                  or t["anchor"][1] == 0 and ks[0] == 1 and not stay)}      # what was added at or inside the words moved goes with them (stay: inside only, and the parts of the last word)
                 sel = sorted(set(idx) | with_them)
                 mv = [dict(T[i], by="move", at=(int(tgt.group(1)), int(tgt.group(2)))) for i in sel]
                 for i in reversed(sel):
                     del T[i]
-                i = after_index(int(tgt.group(1)), int(tgt.group(2)), direct=first)
+                i = after_index(int(tgt.group(1)), int(tgt.group(2)), "ahead" if place == "ahead" else None)
                 if i is None:
                     T = before_move
                     skipped.append(e); continue

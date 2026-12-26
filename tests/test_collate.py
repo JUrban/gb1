@@ -515,10 +515,22 @@ def test_an_insertion_and_a_move_to_one_word_stand_in_the_order_of_the_list_and_
         assert text(C.apply(toks(*rows), e, moves=())[0]) == "Spalte links ihr Rest eins zwei Rand"
     assert text(C.apply(toks(*rows), [mv, ins])[0]) == "Spalte links eins zwei ihr Rest Rand"       # the default: the order of the list
     assert text(C.apply(toks(*rows), [ins, mv])[0]) == "Spalte links ihr Rest eins zwei Rand"
-    # a ruling `first` on the insertion: directly behind its word, in front of the words moved there
-    assert text(C.apply(toks(*rows), [mv, dict(ins, place="first")])[0]) == "Spalte links ihr Rest eins zwei Rand"
-    # and on a move: in front of what was inserted there before (1929/30, p. 46)
-    assert text(C.apply(toks(*rows), [ins, dict(mv, place="first")])[0]) == "Spalte links eins zwei ihr Rest Rand"
+    # a ruling `own` on the insertion: behind its word, in front of the words moved there
+    assert text(C.apply(toks(*rows), [mv, dict(ins, place="own")])[0]) == "Spalte links ihr Rest eins zwei Rand"
+    # a ruling `ahead` on a move: in front of what was inserted there before (1929/30, p. 46)
+    assert text(C.apply(toks(*rows), [ins, dict(mv, place="ahead")])[0]) == "Spalte links eins zwei ihr Rest Rand"
+    # several insertions and a move between them in the list (1927, p. 95): `own` on each insertion gathers them in front
+    i2 = edit(1, "insert", "after 1", "noch", 80)
+    assert text(C.apply(toks(*rows), [ins, mv, i2])[0]) == "Spalte links ihr Rest eins zwei noch Rand"
+    assert text(C.apply(toks(*rows), [ins, mv, dict(i2, place="own")])[0]) == "Spalte links ihr Rest noch eins zwei Rand"
+    # two moves under `ahead` keep the order of the list, in front of the insertion
+    m0 = edit(0, "move", "1", "after r1:1", 80)
+    assert text(C.apply(toks(*rows), [ins, dict(mv, place="ahead"), dict(m0, place="ahead")])[0]) == "links eins zwei Spalte ihr Rest Rand"
+    # a ruling `stay` on an insertion at a word that moves: it stays in the row, whichever line comes first
+    edge = edit(2, "insert", "after 3", "bleibt", 80)
+    for e in ([mv, dict(edge, place="stay")], [dict(edge, place="stay"), mv]):
+        assert text(C.apply(toks(*rows), e)[0]) == "Spalte links eins zwei Rand bleibt", e
+    assert text(C.apply(toks(*rows), [mv, edge])[0]) == "Spalte links eins zwei bleibt Rand"            # without it: it goes with the word
     # two groups moved there still stand in the order of the list
     mv2 = edit(0, "move", "1", "after r1:1", 80)
     assert text(C.apply(toks(*rows), [mv, ins, mv2], moves=("order",))[0]) == "links eins zwei ihr Rest Spalte Rand"
@@ -527,10 +539,10 @@ def test_an_insertion_and_a_move_to_one_word_stand_in_the_order_of_the_list_and_
 def test_rulings_are_read_for_the_run_they_name(tmp_path=None):
     import tempfile
     d = tempfile.mkdtemp(); f = os.path.join(d, "r.tsv")
-    open(f, "w", encoding="utf-8").write("# run\tedit\truling\tby\twhy\nN79\tn79_19/page075:44\tfirst\tthe collator's note\tx\nG1\tc04/page046:22\tfirst\tthe collator's note\ty\n")
+    open(f, "w", encoding="utf-8").write("# run\tedit\truling\tby\twhy\nN79\tn79_19/page075:44\town\tthe collator's note\tx\nG1\tc04/page046:22\tahead\tthe collator's note\ty\n")
     old = os.environ.get("GB_COLLATE_RULINGS"); os.environ["GB_COLLATE_RULINGS"] = f
     try:
-        assert C.rulings("data/ms1927/N79") == {"n79_19/page075:44": "first"} and C.rulings("data/gaps2930/G1/") == {"c04/page046:22": "first"}
+        assert C.rulings("data/ms1927/N79") == {"n79_19/page075:44": "own"} and C.rulings("data/gaps2930/G1/") == {"c04/page046:22": "ahead"}
         os.environ["GB_COLLATE_RULINGS"] = "none"; assert C.rulings("data/ms1927/N79") == {}
     finally:
         os.environ.pop("GB_COLLATE_RULINGS") if old is None else os.environ.__setitem__("GB_COLLATE_RULINGS", old)
@@ -548,3 +560,25 @@ def test_the_same_formula_one_row_apart_is_the_same_formula():
     assert first[2]["second"]["text"] is None and [x["text"] for x in extra] == ["$x$"]        # a single letter is not paired across rows
     far = [mk(3, 1, "also"), mk(5, None, f)]
     assert F.compare([mk(3, 1, "also"), mk(3, None, f)], far, None, neighbours=True)[0]["same, one row apart"] == 0  # two rows apart: not
+
+
+def test_the_words_of_a_replaced_word_move_with_it_also_under_stay():
+    # the adviser's note 72-moves: a word replaced by several and then moved was torn apart by `stay` (1929/30 pp. 19, 71)
+    rows = ((0, "Seite"), (1, "x unten"), (2, "ziel"))
+    rp = edit(1, "replace", "1", "eins zwei drei", 80); mv = edit(1, "move", "1", "after r2:1", 80)
+    for moves in ((), ("order", "source"), ("order", "stay", "source")):
+        assert text(C.apply(toks(*rows), [rp, mv], moves=moves)[0]) == "Seite unten ziel eins zwei drei", moves
+        assert text(C.apply(toks(*rows), [mv, rp], moves=moves)[0]) == "Seite unten ziel eins zwei drei", moves
+    # a separate insertion behind the moved word is another matter: it stays under `stay`
+    ins = edit(1, "insert", "after 1", "dazu", 80)
+    assert text(C.apply(toks(*rows), [rp, ins, mv], moves=("stay",))[0]) == "Seite dazu unten ziel eins zwei drei"
+
+
+def test_joins_finds_the_places_and_marks_the_piece_that_changes_its_place():
+    import joins as J
+    mv = dict(edit(2, "move", "2-3", "after r1:1", 80), src="c/p:1"); ins = dict(edit(1, "insert", "after 1", "ihr Rest", 80), src="c/p:2")
+    edge = dict(edit(2, "insert", "after 3", "bleibt", 80), src="c/p:3"); low = dict(edit(2, "insert", "after 3", "kaum", 40), src="c/p:4")
+    found = J.find_places([mv, ins, edge, low], 60)
+    assert [(k, r) for k, r, _ in found] == [("meet", [{"c/p:2": "own"}, {"c/p:1": "ahead"}]), ("edge", [{"c/p:3": "stay"}])]
+    assert J.marked(["a b c d e", "d e a b c"]) == ["a b c ⟦ d e ⟧", "⟦ d e ⟧ a b c"]
+    assert J.marked(["a b c", "c b a"]) == ["a b c", "c b a"] and J.marked(["a b", "b a", "x"]) == ["a b", "b a", "x"]
