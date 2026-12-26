@@ -1,0 +1,2 @@
+Row r17: the inserted "+die" after "ja" (no number) looks wrong: the sentence should run "diese art des unendlichen ist es ja auch, die durch die cantorsche mengenlehre ...".
+Step 2: the remark on r17 above is withdrawn. The ink has "ja", then "die" with "auch" inserted above before it, then a comma and a second "die": "es ja auch die, die durch die cantorsche mengenlehre ...". The inserted "+die" is right, but "auch" (r16) belongs before it.

@@ -1,0 +1,26 @@
+[
+ {
+  "reader": "s01",
+  "pages": [
+   2,
+   3
+  ],
+  "names": [
+   "IMG_1091_L",
+   "IMG_1091_R"
+  ],
+  "run": "LAY"
+ },
+ {
+  "reader": "s02",
+  "pages": [
+   8,
+   9
+  ],
+  "names": [
+   "IMG_1094_L",
+   "IMG_1094_R"
+  ],
+  "run": "LAY"
+ }
+]

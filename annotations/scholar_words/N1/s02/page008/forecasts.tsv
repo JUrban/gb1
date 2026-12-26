@@ -1,0 +1,4 @@
+r01	13	zu	etwa | zunächst | -	grammar	"so hat man zu folgende axiome" does not parse: the accusative "folgende axiome" is the object of "hat" and leaves no place for "zu".
+r09	15	letzte?	grösste	sense	The axiom is the counterpart of 4) "eine kleinste zahl" for sets bounded above, and the relation is spoken of as kleiner and grösser throughout.
+r23	1	dem	diesem | dem	grammar	The sentence needs the phrase "zu diesem zwecke", pointing back to the explicit definition by recursion.
+r23	2	verfahren	letzteren | letzten | -	grammar	"zu dem verfahren zwecke" is no German: between "dem" and "zwecke" only an adjective can stand, pointing to the second of the two ways.

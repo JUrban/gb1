@@ -1,5 +1,5 @@
 {
- "what": "Two tests of a reasoning reader for the words of pages the recogniser had not seen (1929/30, pages 8, 9, 41, 42). Not a stage of the chain: neither met its registered expectation.",
+ "what": "Three tests of a reasoning reader for words: two on pages of 1929/30 the recogniser had not seen (8, 9, 41, 42), one on development pages of the 1927 notebook (2, 3, 8, 9). Not a stage of the chain: none met its registered expectation.",
  "input_reading": "gb1 chain v3, blind fold reading: recogniser A1 fold models (CPU) -> text pass (claude-opus-5-6, no image) -> image pass (claude-opus-5-6, image and gallery)",
  "runs": {
   "W1": {
@@ -19,10 +19,21 @@
    "sessions": 2,
    "tokens": 204877,
    "result": "63 -> 62 differences (1 repaired, 0 broken; 63 -> 63 by the scoring as registered)"
+  },
+  "N1": {
+   "notebook": "H29",
+   "manuscript": "1927 notebook, development pages 2, 3, 8, 9 (run LAY after the second pass, as in edition/ms1927/earlier_pages)",
+   "design": "as W1, with the formulas typed in the text; after the forecasts one read-through of the page against the row sheets",
+   "brief": "config/scholar_pages.md",
+   "reader": "claude-opus-5-6",
+   "sessions": 2,
+   "tokens": 194916,
+   "result": "96 -> 94 words that differ from the working draft, of 883 (2 repaired, 0 broken)",
+   "scoring": "scripts/ms1927/scholar_pages.py score"
   }
  },
  "gallery": "word cuttings of 1929/30 from pages outside the fold, the six test pages and the four target pages",
  "scoring": "scripts/scholar_words.py score / kinds, against the expert transcription; changes at certainty 60 or more",
- "tokens_total": 367697,
+ "tokens_total": 562613,
  "not_in_this_folder": "photograph cuttings and packets (data/scholar/W1, V1; derived, not in git)"
 }

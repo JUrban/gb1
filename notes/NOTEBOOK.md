@@ -12247,3 +12247,40 @@ words as well, on a measurement and not on an estimate.  In between: I read what
 are development pages), revise the brief once at most, and confirm on fresh development pages.  The draft is a
 working draft: every change counted as broken is read against the photograph by me before it is called an error.
 Estimated cost 200 to 260 thousand tokens.
+
+## H29 result: on the 1927 notebook the forecasts are better aimed, and the reader still repairs 2 of 96; closed for its words (26 Dec 2026, 05:43)
+
+Two Opus readers (`sn_s01`, `sn_s02`; 194916 tokens for both steps; 64 and 52 tool calls; no path outside
+their folders; forecasts unchanged after the photographs were issued).  `scholar_pages.py score`:
+
+| | |
+|---|---|
+| forecasts (step 1, no photograph), four pages | 13 (11 at a word, 2 of a missing word) |
+| at a word: the word as read does not stand in the draft there | 5 of 11 |
+| ... and a candidate is the draft's word | 2 of 5 |
+| missing word: a candidate is a word the draft has there | 1 of 2 |
+| decisions after the ink: keep / change / open | 8 / 3 / 5 |
+| changes at certainty 60 or more: repaired / broken | 2 / 0 (one more change, at 50, not applied) |
+| keep at a word that stands / does not stand in the draft | 5 / 2 |
+| open at a word that stands / does not stand in the draft | 2 / 2 |
+| words that differ from the draft, 883 | 96 before, 94 after |
+| formulas symbol for symbol | 38 of 38 before and after |
+
+*Against the registration.*  Forecasts at a wrong place, 40 in 100: 5 of 11, met.  A candidate right at a
+quarter of those: 2 of 5, met.  Eight differences fewer and three to one: 2 fewer, 2 to 0, **not met**.  By the
+rule (2 or fewer) the reader is closed for the words of the notebook as well.  How step 2 was run: after the
+forecasts each reader was also told to read the rest of the page once against the row sheets; that gave two
+further open places and no change.
+
+*Reading.*  With the formulas in view and a weaker text the forecasts are aimed better than on 1929/30 (5 of 11
+against 3 of 11; the right word named twice against never), so the adviser's objection was sound.  The yield
+does not follow, because the reader makes few forecasts: 13 on pages where 96 words differ.  What is left is of
+the same kind as on 1929/30, and now I can show it.  On the nine development blocks (2,195 words of the draft,
+264 differences after the second pass, counted with a plain alignment): 77 another word, 72 another form of the
+same word, 33 where one word contains the other (compounds and word division), 52 words only the reading has,
+30 words of the draft without partner.  At 160 of the 182 places with two different words both words are German
+words (a general word list of 346,276 forms and the recogniser's lexicon); the reading's wrong words there are
+words of the same meaning or the same shape that fit the sentence.  At 17 the draft's word is in neither list
+(about half of those are slips of the draft's typing, the others rare compounds the reading shortened).  A reader
+for the sense has nothing to object to at such places, and three tests now say the same: H27 2 of 63, H28 1 of
+63, H29 2 of 96 differences, no word broken in any of them, 0.56 million tokens together.
