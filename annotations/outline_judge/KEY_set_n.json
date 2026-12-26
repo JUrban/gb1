@@ -1,0 +1,1050 @@
+[
+{
+"id": "n0-01",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "der",
+"B": "die"
+},
+"fold": 2,
+"page": 75,
+"row": 25,
+"source_id": "p2-22",
+"planted_kind": "t-true"
+},
+{
+"id": "n1-01",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "und",
+"B": "aus"
+},
+"fold": 2,
+"page": 17,
+"row": 11,
+"source_id": "p2-12",
+"planted_kind": "t-true"
+},
+{
+"id": "n2-01",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "zb",
+"B": "bei"
+},
+"fold": 2,
+"page": 82,
+"row": 19,
+"source_id": "p0-13",
+"planted_kind": "h-true"
+},
+{
+"id": "n0-02",
+"kind": "positive",
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"cand": {
+"A": "weil",
+"B": "wo"
+},
+"fold": 1,
+"page": 95,
+"row": 4,
+"source_id": "p2-17",
+"planted_kind": "h-true"
+},
+{
+"id": "n1-02",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "besitzt",
+"B": "ersetzt"
+},
+"fold": 0,
+"page": 3,
+"row": 6,
+"source_id": "x-10",
+"truth": "bemühen",
+"group": "confusable",
+"orig_id": "h2-03",
+"both_shown": false
+},
+{
+"id": "n2-02",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "erfüllt",
+"B": "erfüllbar"
+},
+"fold": 1,
+"page": 92,
+"row": 7,
+"source_id": "x-04",
+"truth": "prädikatenkalküls",
+"group": "distant",
+"orig_id": "h1-03",
+"both_shown": true
+},
+{
+"id": "n0-03",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "einen",
+"B": "den"
+},
+"fold": 1,
+"page": 94,
+"row": 8,
+"source_id": "p1-15",
+"planted_kind": "h-true"
+},
+{
+"id": "n1-03",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "fassung",
+"B": "auffassung"
+},
+"fold": 0,
+"page": 28,
+"row": 4,
+"source_id": "x-32",
+"truth": "entbehrlich",
+"group": "distant",
+"orig_id": "h1-04",
+"both_shown": false
+},
+{
+"id": "n2-03",
+"kind": "positive",
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"cand": {
+"A": "forlg",
+"B": "folgt"
+},
+"fold": 1,
+"page": 44,
+"row": 32,
+"source_id": "p2-14",
+"planted_kind": "h-true"
+},
+{
+"id": "n0-04",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "hat",
+"B": "werden"
+},
+"fold": 1,
+"page": 51,
+"row": 28,
+"source_id": "x-22",
+"truth": "bezeichnung",
+"group": "distant",
+"orig_id": "h2-04",
+"both_shown": true
+},
+{
+"id": "n1-04",
+"kind": "positive",
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"cand": {
+"A": "bestand",
+"B": "besteht"
+},
+"fold": 2,
+"page": 82,
+"row": 18,
+"source_id": "p0-07",
+"planted_kind": "t-true"
+},
+{
+"id": "n2-04",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "als",
+"B": "alle"
+},
+"fold": 1,
+"page": 44,
+"row": 19,
+"source_id": "p0-08",
+"planted_kind": "h-true"
+},
+{
+"id": "n0-05",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "hat",
+"B": "werden"
+},
+"fold": 2,
+"page": 1,
+"row": 4,
+"source_id": "p1-16",
+"planted_kind": "t-true"
+},
+{
+"id": "n1-05",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "hat",
+"B": "habe"
+},
+"fold": 1,
+"page": 8,
+"row": 7,
+"source_id": "x-20",
+"truth": "wahr",
+"group": "distant",
+"orig_id": "r1-14",
+"both_shown": true
+},
+{
+"id": "n2-05",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "beziehung",
+"B": "bezeichnung"
+},
+"fold": 1,
+"page": 51,
+"row": 29,
+"source_id": "x-01",
+"truth": "beliebig",
+"group": "confusable",
+"orig_id": "r0-19",
+"both_shown": true
+},
+{
+"id": "n0-06",
+"kind": "positive",
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"cand": {
+"A": "werden",
+"B": "wird"
+},
+"fold": 2,
+"page": 122,
+"row": 7,
+"source_id": "p1-18",
+"planted_kind": "t-true"
+},
+{
+"id": "n1-06",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "stehenden",
+"B": "voranstehenden"
+},
+"fold": 1,
+"page": 96,
+"row": 18,
+"source_id": "x-25",
+"truth": "seinszeichen",
+"group": "confusable",
+"orig_id": "h2-07",
+"both_shown": false
+},
+{
+"id": "n2-06",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "aus",
+"B": "und"
+},
+"fold": 1,
+"page": 87,
+"row": 18,
+"source_id": "x-17",
+"truth": "auf",
+"group": "confusable",
+"orig_id": "r1-11",
+"both_shown": true
+},
+{
+"id": "n0-07",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "vermehrung",
+"B": "vermeidung"
+},
+"fold": 1,
+"page": 87,
+"row": 16,
+"source_id": "x-16",
+"truth": "andrerseits",
+"group": "distant",
+"orig_id": "r2-15",
+"both_shown": false
+},
+{
+"id": "n1-07",
+"kind": "positive",
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"cand": {
+"A": "haben",
+"B": "hat"
+},
+"fold": 1,
+"page": 8,
+"row": 14,
+"source_id": "p1-09",
+"planted_kind": "h-true"
+},
+{
+"id": "n2-07",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "scheitert",
+"B": "zeigt"
+},
+"fold": 2,
+"page": 41,
+"row": 23,
+"source_id": "x-15",
+"truth": "schröder",
+"group": "confusable",
+"orig_id": "r2-06",
+"both_shown": false
+},
+{
+"id": "n0-08",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "wird",
+"B": "werden"
+},
+"fold": 2,
+"page": 2,
+"row": 1,
+"source_id": "x-28",
+"truth": "ersten",
+"group": "confusable",
+"orig_id": "h1-19",
+"both_shown": true
+},
+{
+"id": "n1-08",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "axiomsystem",
+"B": "axiomensystem"
+},
+"fold": 2,
+"page": 1,
+"row": 3,
+"source_id": "x-14",
+"truth": "logikkalkül",
+"group": "distant",
+"orig_id": "h0-12",
+"both_shown": true
+},
+{
+"id": "n2-08",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "der",
+"B": "die"
+},
+"fold": 1,
+"page": 44,
+"row": 19,
+"source_id": "x-08",
+"truth": "deutung",
+"group": "confusable",
+"orig_id": "h0-14",
+"both_shown": true
+},
+{
+"id": "n0-09",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "früheres",
+"B": "voriges"
+},
+"fold": 2,
+"page": 81,
+"row": 20,
+"source_id": "x-19",
+"truth": "frage",
+"group": "confusable",
+"orig_id": "r2-08",
+"both_shown": false
+},
+{
+"id": "n1-09",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "haben",
+"B": "hat"
+},
+"fold": 2,
+"page": 120,
+"row": 18,
+"source_id": "x-03",
+"truth": "mengen",
+"group": "confusable",
+"orig_id": "h1-02",
+"both_shown": true
+},
+{
+"id": "n2-09",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "lauter",
+"B": "letzten"
+},
+"fold": 2,
+"page": 123,
+"row": 8,
+"source_id": "x-06",
+"truth": "zwischen",
+"group": "confusable",
+"orig_id": "r2-14",
+"both_shown": false
+},
+{
+"id": "n0-10",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "distributiven",
+"B": "disjunktiven"
+},
+"fold": 1,
+"page": 84,
+"row": 2,
+"source_id": "x-18",
+"truth": "einsetzung",
+"group": "distant",
+"orig_id": "r0-14",
+"both_shown": true
+},
+{
+"id": "n1-10",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "eingliedrige",
+"B": "nullgliedrige"
+},
+"fold": 1,
+"page": 10,
+"row": 13,
+"source_id": "x-02",
+"truth": "wie",
+"group": "distant",
+"orig_id": "r1-16",
+"both_shown": false
+},
+{
+"id": "n2-10",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "folgendes",
+"B": "vorliegendes"
+},
+"fold": 2,
+"page": 125,
+"row": 16,
+"source_id": "x-29",
+"truth": "zahlenklasse",
+"group": "distant",
+"orig_id": "h2-05",
+"both_shown": true
+},
+{
+"id": "n0-11",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "der",
+"B": "die"
+},
+"fold": 2,
+"page": 1,
+"row": 2,
+"source_id": "x-24",
+"truth": "wird",
+"group": "distant",
+"orig_id": "h2-13",
+"both_shown": true
+},
+{
+"id": "n1-11",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "gewöhnlichen",
+"B": "allgemeinen"
+},
+"fold": 2,
+"page": 16,
+"row": 1,
+"source_id": "x-09",
+"truth": "aussagenlogik",
+"group": "distant",
+"orig_id": "r0-10",
+"both_shown": true
+},
+{
+"id": "n2-11",
+"kind": "positive",
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"cand": {
+"A": "zb",
+"B": "bei"
+},
+"fold": 1,
+"page": 47,
+"row": 1,
+"source_id": "p1-06",
+"planted_kind": "t-true"
+},
+{
+"id": "n0-12",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "fall",
+"B": "fälle"
+},
+"fold": 1,
+"page": 8,
+"row": 6,
+"source_id": "x-26",
+"truth": "dritten",
+"group": "distant",
+"orig_id": "r2-20",
+"both_shown": false
+},
+{
+"id": "n1-12",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "werden",
+"B": "wird"
+},
+"fold": 1,
+"page": 87,
+"row": 20,
+"source_id": "p1-11",
+"planted_kind": "h-true"
+},
+{
+"id": "n2-12",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "den",
+"B": "einen"
+},
+"fold": 0,
+"page": 3,
+"row": 7,
+"source_id": "x-05",
+"truth": "distanz",
+"group": "distant",
+"orig_id": "h3-11",
+"both_shown": true
+},
+{
+"id": "n0-13",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "können",
+"B": "nur"
+},
+"fold": 1,
+"page": 8,
+"row": 19,
+"source_id": "x-30",
+"truth": "diesen",
+"group": "confusable",
+"orig_id": "r2-01",
+"both_shown": true
+},
+{
+"id": "n1-13",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "evidente",
+"B": "abundante"
+},
+"fold": 1,
+"page": 84,
+"row": 11,
+"source_id": "x-11",
+"truth": "vorkommt",
+"group": "distant",
+"orig_id": "h0-08",
+"both_shown": false
+},
+{
+"id": "n2-13",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "seins",
+"B": "eins"
+},
+"fold": 0,
+"page": 104,
+"row": 23,
+"source_id": "x-13",
+"truth": "eigenschaft",
+"group": "confusable",
+"orig_id": "h3-19",
+"both_shown": false
+},
+{
+"id": "n0-14",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "nämlich",
+"B": "indem"
+},
+"fold": 2,
+"page": 41,
+"row": 15,
+"source_id": "p2-11",
+"planted_kind": "t-true"
+},
+{
+"id": "n1-14",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "zu",
+"B": "speziellen"
+},
+"fold": 2,
+"page": 2,
+"row": 6,
+"source_id": "x-27",
+"truth": "erwartung",
+"group": "distant",
+"orig_id": "r1-02",
+"both_shown": true
+},
+{
+"id": "n2-14",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "bzw",
+"B": "disjunktiven"
+},
+"fold": 2,
+"page": 75,
+"row": 3,
+"source_id": "p2-08",
+"planted_kind": "t-true"
+},
+{
+"id": "n0-15",
+"kind": "positive",
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"cand": {
+"A": "einen",
+"B": "den"
+},
+"fold": 1,
+"page": 33,
+"row": 28,
+"source_id": "p0-20",
+"planted_kind": "t-true"
+},
+{
+"id": "n1-15",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "wir",
+"B": "werden"
+},
+"fold": 2,
+"page": 82,
+"row": 14,
+"source_id": "p1-19",
+"planted_kind": "t-true"
+},
+{
+"id": "n2-15",
+"kind": "positive",
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"cand": {
+"A": "werden",
+"B": "wird"
+},
+"fold": 2,
+"page": 82,
+"row": 20,
+"source_id": "p2-20",
+"planted_kind": "t-true"
+},
+{
+"id": "n0-16",
+"kind": "positive",
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"cand": {
+"A": "für",
+"B": "zur"
+},
+"fold": 2,
+"page": 2,
+"row": 1,
+"source_id": "p0-17",
+"planted_kind": "t-true"
+},
+{
+"id": "n1-16",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "da",
+"B": "der"
+},
+"fold": 2,
+"page": 82,
+"row": 12,
+"source_id": "p0-03",
+"planted_kind": "t-true"
+},
+{
+"id": "n2-16",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "sollten",
+"B": "wollten"
+},
+"fold": 0,
+"page": 4,
+"row": 3,
+"source_id": "x-07",
+"truth": "algebra",
+"group": "distant",
+"orig_id": "h2-16",
+"both_shown": false
+},
+{
+"id": "n0-17",
+"kind": "positive",
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"cand": {
+"A": "untersatz",
+"B": "untersätze"
+},
+"fold": 1,
+"page": 37,
+"row": 1,
+"source_id": "p0-02",
+"planted_kind": "h-true"
+},
+{
+"id": "n1-17",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "hierzu",
+"B": "hinzu"
+},
+"fold": 0,
+"page": 3,
+"row": 1,
+"source_id": "x-31",
+"truth": "auch",
+"group": "distant",
+"orig_id": "h3-10",
+"both_shown": false
+},
+{
+"id": "n2-17",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "mit",
+"B": "bei"
+},
+"fold": 2,
+"page": 1,
+"row": 16,
+"source_id": "p2-05",
+"planted_kind": "t-true"
+},
+{
+"id": "n0-18",
+"kind": "replaced",
+"role": {
+"A": "reference",
+"B": "reading"
+},
+"cand": {
+"A": "weitergehend",
+"B": "weitergehen"
+},
+"fold": 2,
+"page": 124,
+"row": 23,
+"source_id": "x-23",
+"truth": "dedekindschen",
+"group": "confusable",
+"orig_id": "h1-07",
+"both_shown": false
+},
+{
+"id": "n1-18",
+"kind": "positive",
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"cand": {
+"A": "nur",
+"B": "können"
+},
+"fold": 2,
+"page": 41,
+"row": 14,
+"source_id": "p2-16",
+"planted_kind": "h-true"
+},
+{
+"id": "n2-18",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "goklenischen",
+"B": "gocklenischen"
+},
+"fold": 2,
+"page": 82,
+"row": 12,
+"source_id": "x-12",
+"truth": "ausgangsformeln",
+"group": "distant",
+"orig_id": "r0-22",
+"both_shown": false
+},
+{
+"id": "n0-19",
+"kind": "positive",
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"cand": {
+"A": "zu",
+"B": "speziellen"
+},
+"fold": 1,
+"page": 34,
+"row": 22,
+"source_id": "p1-22",
+"planted_kind": "h-true"
+},
+{
+"id": "n1-19",
+"kind": "replaced",
+"role": {
+"A": "reading",
+"B": "reference"
+},
+"cand": {
+"A": "zuletzt",
+"B": "später"
+},
+"fold": 2,
+"page": 41,
+"row": 15,
+"source_id": "x-21",
+"truth": "der",
+"group": "confusable",
+"orig_id": "h3-17",
+"both_shown": false
+}
+]

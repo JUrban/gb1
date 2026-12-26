@@ -10600,3 +10600,40 @@ sheets).  Not opened yet.  *Expected:* a false choice at 3 to 10 of the 32 third
 confusable group; 13 to 18 of the 24 ordinary places true, at most 2 decoys.  *Rule,* the same as
 for mine: 25 % or under (8 or fewer), `neither` works for that make too; over 50 %, its decisions
 on real pairs need the rate beside them.  Then key and my votes are published.
+
+## set_n scored for both makes; key and votes released (26 Dec 2026, 00:49)
+
+`python scripts/outline_score.py` (published files):
+
+| | Opus judges | independent reader (gpt-6.2-sol, fresh context) |
+|---|---|---|
+| the 32 third words: A or B / neither / lost | 3 / 28 / 1 | 6 / 18 / 8 |
+| at certainty 90 or over | 0 / 7 / 0 | 0 / 11 / 1 |
+| confusable (14): A or B | 3 | 4 |
+| distant (18): A or B | 0 | 2 |
+| the 24 ordinary places: true / decoy / open | 15 / 0 / 9 | 16 / 6 / 2 |
+| false choices by kind of word: chain's / transcription's | 0 / 3 | 2 / 4 |
+
+*Expected and found for their reader.*  A false choice at 3 to 10: 6.  More in the confusable
+group: 4 of 14 against 2 of 18.  13 to 18 true: 16.  At most 2 decoys: **6**.  *Rule:* 8 or fewer
+false choices, so `neither` works for that make too; it prefers `lost` where mine says `neither`.
+The adviser's own expectation (A or B on at least 16 of the 32) was further off than mine, in the
+same direction: we both thought the judges would guess.
+
+*Paired.*  The three sheets my judges chose a word on are three of their six, and the two makes
+chose the same wrong word each time (voriges for an outline of frage, und for auf, scheitert for
+schröder): those third words do look like a candidate.  On the 24 ordinary sheets the two makes
+agree wherever mine decided (15 of 15 true).  **On the nine my judges left open theirs decided
+seven: one true, six decoy.**
+
+*What I take from it, with the size of the sample said first (24 sheets, one run of each make).*
+Where the outline gives little, my judges abstain and theirs decides, and those extra decisions
+were worse than chance here.  If that carries to real pairs it would explain part of the gap
+between the makes (79 % against 64 %): a judge that also decides the hard places adds decisions
+that are near coin tosses, which pulls its share toward the middle.  It would not explain a gap
+with a direction (16 to 3), and it is a guess from seven sheets.  What can be checked without a
+new run: on set_a and set_b, the places my judges left open (11) and what theirs did there, and
+the reverse; and theirs split by its own certainty.  Next entry.
+
+Published: `KEY_set_n.json`, `answers_opus.tsv` in the three folders (both digests as announced),
+results in the folder README and in the report.

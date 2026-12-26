@@ -46,9 +46,23 @@ given to any reader.  A form without words is being discussed in the notebook.
 three folders, same form and pieces.  On 32 of them the two candidates and their labelled outlines are those of
 a real place of `set_a` or `set_b`, but the outline in the frame is a third word's, taken from a place on the
 same fold where chain and transcription agree, of about the same width; the right answer there is `neither`.
-The other 24 are ordinary planted places copied from `set_c`.  Which sheet is which is in the key, held back
-until an independent reader has answered or declined (sha256
-`3dc9765ee89b81508db253826dbfe8d3b81a1124b9b85b057cdec61764141fd0`).  *Sources, checked by script:* 1929/30
+The other 24 are ordinary planted places copied from `set_c`.  Which sheet is which is in `KEY_set_n.json`
+(sha256 `3dc9765ee89b81508db253826dbfe8d3b81a1124b9b85b057cdec61764141fd0`, announced before), released
+after the independent reader's answers were committed (their 69d7917, a fresh context that had seen no earlier
+sheet; digest `a2cb18fc…0801`); my three Opus judges' votes are `answers_opus.tsv` (concatenated n0 to n2:
+`dec228d3…b2b2`, announced before).
+
+| `set_n` | Opus judges | independent reader |
+|---|---|---|
+| the 32 third words: A or B / neither / lost | 3 / 28 / 1 | 6 / 18 / 8 |
+| the same at certainty 90 or over | 0 / 7 / 0 | 0 / 11 / 1 |
+| third word begins or ends like a candidate (14): A or B | 3 | 4 |
+| third word unlike both (18): A or B | 0 | 2 |
+| the 24 planted places: true / decoy / left open | 15 / 0 / 9 | 16 / 6 / 2 |
+
+The three sheets where the Opus judges chose a word are three of the six where the independent reader did.  On
+the nine planted sheets the Opus judges left open the independent reader decided seven, six of them for the
+decoy.  *Sources, checked by script:* 1929/30
 only.  The 32 replaced outlines stand on 22 pages and the 24 copied places on 16, none of them one of the six
 reserved test pages (25, 45, 64, 85, 91, 113) or a development page (30, 53, 89, 118).  The labelled outlines of
 the 32 come from 64 pages, none reserved and none a development page; each sheet's labelled outlines come from
