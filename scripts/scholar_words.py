@@ -180,6 +180,14 @@ def cmd_ink(a):
         rd = f"{a.out}/readers/{x['reader']}"
         if not os.path.exists(f"{rd}/step1_done.txt"):
             print(x["reader"], "step 1 not finished: nothing written"); continue
+        if os.path.exists(f"{rd}/STEP2_READY.txt"):
+            print(x["reader"], "step 2 material is there already: left as it is"); continue
+        if not os.path.exists(f"{rd}/step1_frozen"):       # the forecasts as they stood before any ink was issued
+            os.makedirs(f"{rd}/step1_frozen")
+            for p_ in x["pages"]:
+                for fn in ("argument.md", "forecasts.tsv"):
+                    if os.path.exists(f"{rd}/page{p_:03d}/{fn}"):
+                        shutil.copyfile(f"{rd}/page{p_:03d}/{fn}", f"{rd}/step1_frozen/page{p_:03d}.{fn}")
         gal = f"{a.out}/gallery_f{x['fold']}"
         if not os.path.exists(f"{gal}/index.json"):       # no crop from the fold, a test page or any page that is a target here
             subprocess.run([sys.executable, "-W", "ignore", "-B", f"{HERE}/scripts/look_again.py", "gallery", str(x["fold"]), gal, "--ban", ",".join(map(str, targets))], check=True)
@@ -280,6 +288,13 @@ def cmd_score(a):
                 # step 1 alone: what the forecasts knew before any ink
                 from correct import pairs
                 o2r = {j: i for i, j in pairs(ref, r["toks"]) if j is not None and i is not None}
+                # does the look at the ink tell right words from wrong ones, also where it cannot name the word?
+                for dd in mine:
+                    if dd["ins"] or not (1 <= dd["k"] <= len(r["toks"])):
+                        continue
+                    i = o2r.get(dd["k"] - 1); wrong = i is None or ref[i] != r["toks"][dd["k"] - 1]
+                    v = "change" if dd in live else "open" if dd["verdict"].startswith("open") else "keep"
+                    T[f"at a word of a scored row, verdict {v}: the word as read is {'wrong' if wrong else 'right'}"] += 1
                 for f in fby.get(li, []):
                     if f["ins"] or not (1 <= f["k"] <= len(r["toks"])):
                         T["forecast of a missing word, or misnumbered"] += 1; continue
@@ -297,8 +312,100 @@ def cmd_score(a):
     json.dump(dict(counts=dict(T), pages=per_page, changes=detail), open(f"{a.out}/score_{a.min}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def cmd_kinds(a):
+    """What the differences between the chain's reading and the transcription are on the pages of a run, by kind
+    (counts only), and how many of each kind stand at a forecast or at a decision of the readers."""
+    from correct import pairs
+    core = lambda t: re.sub(r"[^a-zäöüß]", "", t or "")
+    K, F, D = collections.Counter(), collections.Counter(), collections.Counter()
+    for x in json.load(open(f"{a.out}/readers/index.json")):
+        for p in x["pages"]:
+            d = f"{a.out}/readers/{x['reader']}/page{p:03d}"
+            fc = {(f["row"], f["k"]) for f in forecasts(d) if not f["ins"]}
+            dc = {(f["row"], f["k"]) for f in decisions(d) if not f["ins"] and not f["verdict"].startswith("keep")}
+            for r in page_reading(p):
+                if r["ref"] is None:
+                    continue
+                for i, j in pairs(r["ref"], r["toks"]):
+                    x1 = r["ref"][i] if i is not None else None; y = r["toks"][j] if j is not None else None
+                    if x1 == y:
+                        continue
+                    kind = ("token only the reading has" if x1 is None else "token of the transcription without partner" if y is None else
+                            "formula mark, number or punctuation" if "¤" in x1 or "¤" in y or not core(x1) or not core(y) else
+                            "punctuation or spelling only" if core(x1) == core(y) else
+                            "same beginning (another form or ending)" if core(x1)[:4] == core(y)[:4] else "another word")
+                    K[kind] += 1; F[kind] += j is not None and (r["row"], j + 1) in fc; D[kind] += j is not None and (r["row"], j + 1) in dc
+    for k, v in K.most_common():
+        print(f"{k}: {v} | at a forecast: {F[k]} | at a change or an open of the reader: {D[k]}")
+
+
+def cmd_verify(a):
+    """Packets of H28: every word of every row against cuttings of the same word from other pages.  One sheet per
+    row: the row, and under it, word by word, up to two cuttings of the word as read."""
+    from PIL import Image, ImageDraw, ImageFont
+    import subprocess
+    from look_again import core
+    font = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", 22)
+    small = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 18)
+    groups = [[int(x) for x in g.split(",")] for g in a.groups.split(";")]; index = []; targets = sorted(p for g in groups for p in g)
+    for i, pages in enumerate(groups, 1):
+        k = fold_of(pages[0]); assert all(fold_of(p) == k for p in pages)
+        rd = f"{a.out}/readers/v{i:02d}"; os.makedirs(rd, exist_ok=True); gal = f"{a.out}/gallery_f{k}"
+        if not os.path.exists(f"{gal}/index.json"):
+            subprocess.run([sys.executable, "-W", "ignore", "-B", f"{HERE}/scripts/look_again.py", "gallery", str(k), gal, "--ban", ",".join(map(str, targets))], check=True)
+        ix = json.load(open(f"{gal}/index.json", encoding="utf-8"))
+        if not os.path.exists(f"{rd}/gallery"):
+            shutil.copytree(gal, f"{rd}/gallery", copy_function=shutil.copyfile)
+        n = words = shownw = 0
+        for p in pages:
+            d = f"{rd}/page{p:03d}"; os.makedirs(f"{d}/verify", exist_ok=True)
+            open(f"{d}/text.md", "w", encoding="utf-8").write(page_text(p))
+            im = Image.open(f"{HERE}/data/pages/p{p:03d}.png").convert("L"); s_ = 1400 / max(im.size)
+            im.resize((round(im.width * s_), round(im.height * s_)), Image.LANCZOS).save(f"{d}/overview.jpg", quality=88)
+            for r in page_reading(p):
+                if not r["toks"] or not r["crop"] or not any(core(t) and "¤" not in t for t in r["toks"]):
+                    continue
+                W = 1500; strip = Image.open(f"{HERE}/data/linecrops/p{p:03d}/l{r['row']:02d}.jpg").convert("RGB")
+                if strip.width > W - 20:
+                    strip = strip.resize((W - 20, max(1, round(strip.height * (W - 20) / strip.width))), Image.LANCZOS)
+                cells = []
+                for j, t in enumerate(r["toks"], 1):
+                    if "¤" in t or not core(t):
+                        continue
+                    words += 1
+                    cs = [Image.open(f"{gal}/{fn}").convert("RGB") for fn in ix.get(core(t), [])[:2]]
+                    cs = [c if c.height <= 110 else c.resize((max(1, round(c.width * 110 / c.height)), 110), Image.LANCZOS) for c in cs]
+                    shownw += bool(cs); cells.append((f"{j}: {t}" + ("" if cs else "  (no cutting)"), cs))
+                # lay the cells out in lines
+                lines, cur, x = [], [], 10
+                for label, cs in cells:
+                    w = int(max(sum(c.width + 8 for c in cs), small.getlength(label))) + 26
+                    if x + w > W - 10 and cur:
+                        lines.append(cur); cur, x = [], 10
+                    cur.append((x, label, cs)); x += w
+                if cur:
+                    lines.append(cur)
+                H = 34 + strip.height + 12 + sum(28 + max([c.height for _, _, cs in ln for c in cs] or [0]) + 14 for ln in lines) + 8
+                sheet = Image.new("RGB", (W, H), "white"); dr = ImageDraw.Draw(sheet)
+                dr.text((8, 6), f"row {r['row']:02d}", fill=(150, 0, 0), font=font); sheet.paste(strip, (10, 34)); y = 34 + strip.height + 12
+                for ln in lines:
+                    h = max([c.height for _, _, cs in ln for c in cs] or [0])
+                    for x, label, cs in ln:
+                        dr.text((x, y), label, fill=(0, 0, 120), font=small); xx = x
+                        for c in cs:
+                            sheet.paste(c, (xx, y + 26)); xx += c.width + 8
+                    y += 28 + h + 14
+                sheet.save(f"{d}/verify/r{r['row']:02d}.jpg", quality=90); n += 1
+        shutil.copyfile(f"{HERE}/config/scholar_verify.md", f"{rd}/TASK.md")
+        index.append(dict(reader=f"v{i:02d}", pages=pages, fold=k))
+        print(f"v{i:02d}: pages {pages} | sheets {n} | words {words}, with a cutting of the word as read {shownw}")
+    json.dump(index, open(f"{a.out}/readers/index.json", "w"), indent=1)
+
+
 def main():
     ap = argparse.ArgumentParser(); sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("kinds"); p.add_argument("out"); p.set_defaults(f=cmd_kinds)
+    p = sub.add_parser("verify"); p.add_argument("out"); p.add_argument("--groups", required=True); p.set_defaults(f=cmd_verify)
     p = sub.add_parser("packets"); p.add_argument("out"); p.add_argument("--groups", required=True, help='pages of each reader, e.g. "8,9;41,42"'); p.set_defaults(f=cmd_packets)
     p = sub.add_parser("ink"); p.add_argument("out"); p.set_defaults(f=cmd_ink)
     p = sub.add_parser("score"); p.add_argument("out"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_score)

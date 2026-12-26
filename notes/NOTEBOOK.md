@@ -12060,3 +12060,60 @@ earlier readings differ between the two occurrences (page 49 row 31, page 66 row
 all of those stage 11 did nothing; the one row with an action (page 51 row 4) has the same action at both.  So
 no printed formula depends on the pairing.  An occurrence number from the collator in `third_readings.json`
 would be the proper repair; noted, not done.
+
+## H27 result: reading for the sense finds almost nothing the chain has left; dropped for words as built (26 Dec 2026, 05:10)
+
+Two Opus readers (`sw_w01`, `sw_w02`; 162820 tokens for both steps; no path outside their folders; the forecasts
+are byte for byte what they were before the ink was issued).  `scholar_words.py score` and `kinds`:
+
+| | |
+|---|---|
+| forecasts (step 1, no photograph), four pages | 21 |
+| of these at a word of a scored row | 11 |
+| ... where the word as read is in fact wrong | 3 |
+| ... and the transcription's word among the candidates | 0 |
+| decisions after the ink: keep / change / open | 16 / 2 / 4 |
+| changes on scored rows: repaired / no better, no worse / broken | 1 / 1 / 0 |
+| differences to the transcription, 361 tokens: before / after | 63 / 62 |
+| keep at a scored word: word right / wrong | 8 / 0 |
+| open at a scored word: word right / wrong | 1 / 1 |
+
+*Against the registration.*  Half of the forecasts at a wrong word: 3 of 11, **not met**.  The right word among
+the candidates at 30 in 100 of those: 0 of 3, **not met**.  At least 7 differences fewer: 1, **not met**.  By
+the rule the stage is dropped for words as built; no extension.
+
+*What it shows.*  The 63 differences on these pages are: 16 a formula mark, number or punctuation, 16 a token
+of the transcription without partner, 14 another word, 7 a token only the reading has, 5 punctuation or
+spelling only, 5 another form of the same word.  So 19 of 361 tokens are a wrong word or form.  The readers'
+forecasts stood at 3 of those 19 and at none of the missing or added tokens.  The chain's text pass has
+already made every sentence read well; what is still wrong is wrong in a way that makes sense, and a reader
+who goes by the sense passes over it.  The one repair is of the kind the user described: the row says that
+the function that is always false appears as a disjunction with no members, the reading had "eingliedrige",
+the reader expected "nullgliedrige", found the short n-wave of "null" in the ink and changed it (the image
+pass had confirmed "eingliedrige" at 90).  It is one word in four pages for 162820 tokens.
+Where the reader looked at the ink it judged well (8 of 8 kept words right, both changes at wrong words), so
+the weak step is finding the places, not judging them.
+
+## H28 registered: every word against the writer's own outlines, starting from the ink (26 Dec 2026, 05:10; nothing run yet)
+
+*Why.*  H27 says the wrong words cannot be found from the sense.  Then they have to be found in the ink, and
+that means looking at every word, not at the ones somebody doubts.  The image pass saw every row but compared
+single words with cuttings only where it was asked to; in the folds the largest group of wrong words is in
+words nobody compared (K+ unchecked: 70 of the 491 differences).
+
+*Design* (`scholar_words.py verify`, brief `config/scholar_verify.md`).  Same four pages, same key, two new
+Opus readers.  One sheet per row: the row cut out of the photograph, and under it for every word up to two
+cuttings of the same word from other pages (none from the fold, a test page or a target page); 66 sheets, 335
+words, 283 of them with a cutting.  The reader walks along the row, matches outline to word, and lists only
+the places that are not as read: `change` with the word it found (looked up in the gallery), or `open` when
+the outline is not the word as read and it cannot say what it is.  The sense may choose between words whose
+outlines both fit, and no more.
+
+*Expected.*  Of the places listed (change or open) on scored rows, at least half are at a word that is in fact
+wrong.  Of the 19 wrong words or forms at least 6 are listed.  Changes at certainty 60 or more: at least three
+repaired for one broken, and at least 5 differences fewer of 63.
+
+*Rule.*  All met: the adviser's other eight pages follow, then the left-out rows of the edition.  Otherwise the
+check of every word by a reader of this kind is closed as well; what then remains for the words is a better
+recogniser (the GPU, the user's decision) and a check by someone who reads the script.  Estimated cost 200
+to 260 thousand tokens.
