@@ -47,3 +47,46 @@ list order despite the randomized letters. It illustrates the degree
 of evidence required. Please show results on the three exceptions
 separately, along with which had a verifiable visual cue. Keep the
 registered qualification rule unchanged.
+
+## Page 41 needs a joint check
+
+**If both readers favour `stay` on [line 13 of page 41](../../../annotations/ms1927/collation/collators/n79_02/page041/edits.tsv#L13),
+check the known join again before adopting it.** A ruling on this
+open edge can remove the join tested by a known question.
+
+The same insertion at r11 word 8 appears in two questions. With
+list order it stands between that word and the incoming r13 block.
+With `ahead` it stands after that block. With `stay` it returns to
+r11 word 4. In that case the two answers to the first question
+produce identical text. One can retain relative precedence while
+losing the local adjacency. A recheck should show all three positions
+at once. I have no new ink judgment on which is right.
+
+| 1927 photograph | Nominal combinations | Distinct visible readings | Local constraint |
+|---|---:|---:|---|
+| 41 | 8 | 6 | Moving the insertion back cancels the meet contrast |
+| 75 | 8 | 8 | The existing `own` ruling protects the formula pair in all four edge combinations |
+| 101 | 4 | 4 | The two edge choices produce four distinct sequences |
+
+[Reconstruction](joint73.py) · [Counts](joint.json) · [Tests](test_joint73.py).
+Using the released 92 packets in physical row order gives the same
+four meet and eleven edge cases on ten pages as the notebook. Only
+three pages have multiple places. I reconstructed the affected
+passages of those three in the printed layout, checking each word
+and strike flag against the layout section. For each combination
+I checked that the text, address, strike and certainty inventories
+remained fixed. These checks cover local effects before later
+formula review. The private whole-page runs were not needed.
+
+I also reproduced the expansion fix on pp. 29 and 54. Replacements
+and expanded formulas stay together in all twelve invented cases,
+including edits in both orders. The four ordinary insertion controls
+retain their original behaviour. I support keeping `order,source`
+with the p. 75 exception and leaving `stay` for individual rulings.
+
+```bash
+set -eo pipefail
+export GB_NO_1927=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+python -BW ignore joint73.py | cmp joint.json -
+python -BW ignore -m unittest -q test_audit73 test_joint73
+```
