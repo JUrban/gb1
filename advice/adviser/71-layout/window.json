@@ -1,0 +1,13 @@
+{
+  "demo_in_queue": 14,
+  "eligible": 27,
+  "empty_or_same": 1,
+  "forced": 13,
+  "no_flank": 6,
+  "pages": 13,
+  "panel_sha256": "5055088ccbab5497f1819f79e7d9f6d312cb56e04303c73cd54c27216149664c",
+  "queue": 137,
+  "queue_sha256": "663df307544ff4fe2703fb178ebf84d79f0184c16fff6b0a02eebeda04729f68",
+  "retained": 18,
+  "used_elsewhere": 2
+}

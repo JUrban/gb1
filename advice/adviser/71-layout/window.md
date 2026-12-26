@@ -65,3 +65,36 @@ Prediction: the four-strip condition spoils fewer runs than applying
 all alternatives. To credit the true continuation, require fewer
 edits than both other reader conditions and physical order. Small
 numbers make this a pilot. Keep the primary reading unchanged.
+
+## Frozen panel
+
+[Two builds](window.json) on the model host reproduced identical
+panel and queue digests. Of 27 boundaries, six lack an outer strip
+with readable tokens, one lacks a lexical contrast, and two would
+reuse a central strip. This leaves 18 on 13 pages. Five proposals
+are spontaneous and 13 are constructed alternatives. Each of the
+three contexts has two orders per case. The 108-call request
+manifest has SHA-256
+`6066267521d69c2e9f2ced588264809b3f76303cd231365a38a84c1f36fea8d2`.
+All 108 synthetic abstentions replayed and reproduced the physical
+baseline. No Qwen answer was used to select the cases.
+
+The [queue and panel](window71.py) stay private. The queue retains
+both physical pointers even when the model would keep detector order.
+The [reader](read71.py) sees randomized word IDs in place of page
+and line identifiers. A four-strip window can span rows outside
+the scored central pair. The [scorer](score_window71.py) reads
+only the frozen replies and verifies them offline before scoring.
+From this directory on the model host:
+
+```bash
+set -eo pipefail
+umask 077
+export GB_NO_1927=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+python -B -m unittest -q test_window71
+python -B window71.py "$TMP/profiles.npz" "$RUN" "$ROOT" "$BASE/r56" "$BASE/provenance" | cmp window.json -
+for phase in plan read replay; do
+  python -B read71.py "$RUN" "$phase"
+done
+python -B score_window71.py "$RUN" "$RUN/totals.json" "$ROOT" "$BASE/r56" "$BASE/provenance"
+```
