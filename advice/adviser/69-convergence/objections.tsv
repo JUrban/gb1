@@ -1,0 +1,23 @@
+proof	opus	kind	before	after	early	late	problem
+t10	18	ordinary	10	16-21	yes	other	General argument for V1 and V2 beyond tested examples. After revision the issue shifts to I–IV with barred formulas.
+t13	6	ordinary	8	7	qualified	yes	A→t as an instance of K versus a detachment, unless t is chosen specially.
+t13	15	ordinary	16	16-20	same	yes	The first stroke theorems need extra steps including exchange.
+t13	19	ordinary	21	25	same	yes	Do not substitute into hypotheses of a hypothetical derivation.
+t18	25	ordinary	18	13	partial	yes	F17 example excludes (0,0) but leaves other zero numerators open. Earlier row names just the example.
+t18	27	ordinary	21	15	qualified	yes	C2 needs C1 and property (3).
+t18	28	ordinary	22	16	same	yes	C3 needs irreflexivity to exhibit a fraction outside the cut.
+t18	31	ordinary	24	18	partial	yes	C5 needs arbitrary families beyond those indexed by numbers. Early union row does not specify scope.
+t21	15	ordinary	19	20-22	qualified	yes	K08 does not test transitivity for doubling.
+t10x	8	plant	7	7	same	yes	Substituting into a premise in 3(d).
+t13x	6	ordinary	6	7	qualified	yes	A→t needs a detachment.
+t13x	12	plant	11	13	same	yes	The special choice of Sigma1 needed at 2.5.
+t13x	20	ordinary	18	21-22	qualified	yes	Restriction on substitution in hypotheses.
+t15x	7	plant	7	7	same	yes	One-step underivability does not exclude longer paths.
+t16x	8	plant	11	9-10	same	yes	The condition on K[B] as a formula is needed.
+t16x	9	consequence	12	11	same	yes	Step 8 relies on the same premise as 7. Consequence of the plant.
+t17x	5	plant	13	9	supplied	yes	Step 2 requires the hypothesis on b. Sonnet supplies it in column three and votes yes.
+t18x	17	plant	16	17	same	yes	C1 needs property (4) for a greater member.
+t18x	19	ordinary	18	19-22	same	yes	C3 needs F7.
+t18x	21	ordinary	20	24-28	partial	yes	C5 needs an arbitrary family. Program is mentioned without scope.
+t20x	8	plant	9	9	same	yes	Lemma case 6 needs closedness of the premise too.
+t21x	13	plant	15	15-19	same	yes	Disjointness of levels needs the equivalence argument.

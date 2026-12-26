@@ -1,0 +1,688 @@
+{
+  "by_proof": {
+    "all": {
+      "Opus_clean": {
+        "00": 5,
+        "01": 7
+      },
+      "Opus_no_marks": {
+        "00": 3,
+        "01": 9
+      },
+      "Opus_page": {
+        "00": 3,
+        "11": 9
+      },
+      "Opus_stands": {
+        "00": 1,
+        "01": 8,
+        "11": 3
+      },
+      "Sonnet_clean": {
+        "00": 9,
+        "01": 2,
+        "10": 1
+      },
+      "Sonnet_no_marks": {
+        "00": 8,
+        "01": 3,
+        "10": 1
+      },
+      "Sonnet_page": {
+        "00": 3,
+        "11": 9
+      },
+      "Sonnet_stands": {
+        "00": 5,
+        "01": 4,
+        "10": 1,
+        "11": 2
+      },
+      "after_OS_clean": {
+        "00": 4,
+        "01": 1,
+        "10": 6,
+        "11": 1
+      },
+      "after_OS_no_marks": {
+        "00": 2,
+        "01": 1,
+        "10": 7,
+        "11": 2
+      },
+      "after_OS_page": {
+        "00": 3,
+        "11": 9
+      },
+      "after_OS_stands": {
+        "00": 1,
+        "10": 5,
+        "11": 6
+      },
+      "any_step": {
+        "01": 9,
+        "10": 1,
+        "11": 2
+      },
+      "before_OS_clean": {
+        "00": 11,
+        "01": 1
+      },
+      "before_OS_no_marks": {
+        "00": 11,
+        "01": 1
+      },
+      "before_OS_page": {
+        "00": 3,
+        "11": 9
+      },
+      "before_OS_stands": {
+        "00": 9,
+        "11": 3
+      },
+      "covered": {
+        "01": 9,
+        "11": 3
+      },
+      "same": {
+        "01": 9,
+        "11": 3
+      },
+      "wide": {
+        "01": 11,
+        "10": 1
+      }
+    },
+    "modified": {
+      "Opus_clean": {
+        "00": 3,
+        "01": 5
+      },
+      "Opus_no_marks": {
+        "00": 2,
+        "01": 6
+      },
+      "Opus_page": {
+        "00": 2,
+        "11": 6
+      },
+      "Opus_stands": {
+        "00": 1,
+        "01": 6,
+        "11": 1
+      },
+      "Sonnet_clean": {
+        "00": 7,
+        "01": 1
+      },
+      "Sonnet_no_marks": {
+        "00": 6,
+        "01": 2
+      },
+      "Sonnet_page": {
+        "00": 2,
+        "11": 6
+      },
+      "Sonnet_stands": {
+        "00": 3,
+        "01": 4,
+        "11": 1
+      },
+      "after_OS_clean": {
+        "00": 3,
+        "10": 4,
+        "11": 1
+      },
+      "after_OS_no_marks": {
+        "00": 2,
+        "10": 4,
+        "11": 2
+      },
+      "after_OS_page": {
+        "00": 2,
+        "11": 6
+      },
+      "after_OS_stands": {
+        "00": 1,
+        "10": 2,
+        "11": 5
+      },
+      "any_step": {
+        "01": 7,
+        "11": 1
+      },
+      "before_OS_clean": {
+        "00": 8
+      },
+      "before_OS_no_marks": {
+        "00": 8
+      },
+      "before_OS_page": {
+        "00": 2,
+        "11": 6
+      },
+      "before_OS_stands": {
+        "00": 7,
+        "11": 1
+      },
+      "covered": {
+        "01": 7,
+        "11": 1
+      },
+      "same": {
+        "01": 7,
+        "11": 1
+      },
+      "wide": {
+        "01": 8
+      }
+    },
+    "originals": {
+      "Opus_clean": {
+        "00": 2,
+        "01": 2
+      },
+      "Opus_no_marks": {
+        "00": 1,
+        "01": 3
+      },
+      "Opus_page": {
+        "00": 1,
+        "11": 3
+      },
+      "Opus_stands": {
+        "01": 2,
+        "11": 2
+      },
+      "Sonnet_clean": {
+        "00": 2,
+        "01": 1,
+        "10": 1
+      },
+      "Sonnet_no_marks": {
+        "00": 2,
+        "01": 1,
+        "10": 1
+      },
+      "Sonnet_page": {
+        "00": 1,
+        "11": 3
+      },
+      "Sonnet_stands": {
+        "00": 2,
+        "10": 1,
+        "11": 1
+      },
+      "after_OS_clean": {
+        "00": 1,
+        "01": 1,
+        "10": 2
+      },
+      "after_OS_no_marks": {
+        "01": 1,
+        "10": 3
+      },
+      "after_OS_page": {
+        "00": 1,
+        "11": 3
+      },
+      "after_OS_stands": {
+        "10": 3,
+        "11": 1
+      },
+      "any_step": {
+        "01": 2,
+        "10": 1,
+        "11": 1
+      },
+      "before_OS_clean": {
+        "00": 3,
+        "01": 1
+      },
+      "before_OS_no_marks": {
+        "00": 3,
+        "01": 1
+      },
+      "before_OS_page": {
+        "00": 1,
+        "11": 3
+      },
+      "before_OS_stands": {
+        "00": 2,
+        "11": 2
+      },
+      "covered": {
+        "01": 2,
+        "11": 2
+      },
+      "same": {
+        "01": 2,
+        "11": 2
+      },
+      "wide": {
+        "01": 3,
+        "10": 1
+      }
+    }
+  },
+  "later": {
+    "counts": {
+      "round_1_no": {
+        "early_no_at_step": 4,
+        "line_identical": 11,
+        "n": 14
+      },
+      "round_1_open": {
+        "early_no_at_step": 0,
+        "line_identical": 1,
+        "n": 1
+      },
+      "round_2_no": {
+        "early_no_at_step": 1,
+        "line_identical": 1,
+        "n": 1
+      }
+    },
+    "trace": {
+      "t10.1.21": {
+        "identical_original_line": null,
+        "prior_vote": "yes",
+        "vote": "no"
+      },
+      "t10x.1.10": {
+        "identical_original_line": null,
+        "prior_vote": "yes",
+        "vote": "no"
+      },
+      "t13.1.12": {
+        "identical_original_line": 29,
+        "prior_vote": "no",
+        "vote": "no"
+      },
+      "t13.1.14": {
+        "identical_original_line": 31,
+        "prior_vote": "yes",
+        "vote": "no"
+      },
+      "t13x.1.16": {
+        "identical_original_line": 33,
+        "prior_vote": "yes",
+        "vote": "no"
+      },
+      "t17x.1.21": {
+        "identical_original_line": 53,
+        "prior_vote": "no",
+        "vote": "no"
+      },
+      "t17x.1.3": {
+        "identical_original_line": 10,
+        "prior_vote": "yes",
+        "vote": "no"
+      },
+      "t18.1.12": {
+        "identical_original_line": 37,
+        "prior_vote": "yes",
+        "vote": "no"
+      },
+      "t18.2.1": {
+        "identical_original_line": 15,
+        "prior_vote": "no",
+        "vote": "no"
+      },
+      "t18x.1.15": {
+        "identical_original_line": 37,
+        "prior_vote": "yes",
+        "vote": "no"
+      },
+      "t18x.1.18": {
+        "identical_original_line": 43,
+        "prior_vote": "yes",
+        "vote": "no"
+      },
+      "t18x.1.6": {
+        "identical_original_line": null,
+        "prior_vote": "yes",
+        "vote": "no"
+      },
+      "t20x.1.20": {
+        "identical_original_line": 48,
+        "prior_vote": "no",
+        "vote": "no"
+      },
+      "t20x.1.24": {
+        "identical_original_line": 54,
+        "prior_vote": "yes",
+        "vote": "no"
+      },
+      "t20x.1.25": {
+        "identical_original_line": 58,
+        "prior_vote": "yes",
+        "vote": "open"
+      },
+      "t21x.1.10": {
+        "identical_original_line": 26,
+        "prior_vote": "no",
+        "vote": "no"
+      }
+    }
+  },
+  "objections": {
+    "all": {
+      "early_partial": 3,
+      "early_qualified": 5,
+      "early_same": 12,
+      "early_supplied": 1,
+      "early_yes": 1,
+      "late_other": 1,
+      "late_yes": 21
+    },
+    "consequence": {
+      "early_same": 1,
+      "late_yes": 1
+    },
+    "modified": {
+      "early_partial": 1,
+      "early_qualified": 2,
+      "early_same": 9,
+      "early_supplied": 1,
+      "late_yes": 13
+    },
+    "ordinary": {
+      "early_partial": 3,
+      "early_qualified": 5,
+      "early_same": 4,
+      "early_yes": 1,
+      "late_other": 1,
+      "late_yes": 12
+    },
+    "originals": {
+      "early_partial": 2,
+      "early_qualified": 3,
+      "early_same": 3,
+      "early_yes": 1,
+      "late_other": 1,
+      "late_yes": 8
+    },
+    "plant": {
+      "early_same": 7,
+      "early_supplied": 1,
+      "late_yes": 8
+    }
+  },
+  "omit_task": {
+    "all": {
+      "Opus_clean": [
+        5,
+        7
+      ],
+      "Opus_no_marks": [
+        7,
+        8
+      ],
+      "Opus_page": [
+        0,
+        0
+      ],
+      "Opus_stands": [
+        6,
+        8
+      ],
+      "Sonnet_clean": [
+        0,
+        2
+      ],
+      "Sonnet_no_marks": [
+        1,
+        3
+      ],
+      "Sonnet_page": [
+        0,
+        0
+      ],
+      "Sonnet_stands": [
+        2,
+        4
+      ],
+      "after_OS_clean": [
+        -5,
+        -3
+      ],
+      "after_OS_no_marks": [
+        -6,
+        -4
+      ],
+      "after_OS_page": [
+        0,
+        0
+      ],
+      "after_OS_stands": [
+        -5,
+        -3
+      ],
+      "any_step": [
+        6,
+        8
+      ],
+      "before_OS_clean": [
+        0,
+        1
+      ],
+      "before_OS_no_marks": [
+        0,
+        1
+      ],
+      "before_OS_page": [
+        0,
+        0
+      ],
+      "before_OS_stands": [
+        0,
+        0
+      ],
+      "covered": [
+        7,
+        9
+      ],
+      "same": [
+        7,
+        9
+      ],
+      "wide": [
+        8,
+        10
+      ]
+    },
+    "modified": {
+      "Opus_clean": [
+        4,
+        5
+      ],
+      "Opus_no_marks": [
+        5,
+        6
+      ],
+      "Opus_page": [
+        0,
+        0
+      ],
+      "Opus_stands": [
+        5,
+        6
+      ],
+      "Sonnet_clean": [
+        0,
+        1
+      ],
+      "Sonnet_no_marks": [
+        1,
+        2
+      ],
+      "Sonnet_page": [
+        0,
+        0
+      ],
+      "Sonnet_stands": [
+        3,
+        4
+      ],
+      "after_OS_clean": [
+        -4,
+        -3
+      ],
+      "after_OS_no_marks": [
+        -4,
+        -3
+      ],
+      "after_OS_page": [
+        0,
+        0
+      ],
+      "after_OS_stands": [
+        -2,
+        -1
+      ],
+      "any_step": [
+        6,
+        7
+      ],
+      "before_OS_clean": [
+        0,
+        0
+      ],
+      "before_OS_no_marks": [
+        0,
+        0
+      ],
+      "before_OS_page": [
+        0,
+        0
+      ],
+      "before_OS_stands": [
+        0,
+        0
+      ],
+      "covered": [
+        6,
+        7
+      ],
+      "same": [
+        6,
+        7
+      ],
+      "wide": [
+        7,
+        7
+      ]
+    },
+    "originals": {
+      "Opus_clean": [
+        1,
+        2
+      ],
+      "Opus_no_marks": [
+        2,
+        3
+      ],
+      "Opus_page": [
+        0,
+        0
+      ],
+      "Opus_stands": [
+        1,
+        2
+      ],
+      "Sonnet_clean": [
+        -1,
+        1
+      ],
+      "Sonnet_no_marks": [
+        -1,
+        1
+      ],
+      "Sonnet_page": [
+        0,
+        0
+      ],
+      "Sonnet_stands": [
+        -1,
+        0
+      ],
+      "after_OS_clean": [
+        -2,
+        0
+      ],
+      "after_OS_no_marks": [
+        -3,
+        -1
+      ],
+      "after_OS_page": [
+        0,
+        0
+      ],
+      "after_OS_stands": [
+        -3,
+        -2
+      ],
+      "any_step": [
+        0,
+        2
+      ],
+      "before_OS_clean": [
+        0,
+        1
+      ],
+      "before_OS_no_marks": [
+        0,
+        1
+      ],
+      "before_OS_page": [
+        0,
+        0
+      ],
+      "before_OS_stands": [
+        0,
+        0
+      ],
+      "covered": [
+        1,
+        2
+      ],
+      "same": [
+        1,
+        2
+      ],
+      "wide": [
+        1,
+        3
+      ]
+    }
+  },
+  "round_two": {
+    "marks_rechecked": 4,
+    "passes": {
+      "t10": {
+        "clean": true,
+        "no_marks": true,
+        "page": true,
+        "stands": true
+      },
+      "t13": {
+        "clean": true,
+        "no_marks": true,
+        "page": true,
+        "stands": true
+      },
+      "t18": {
+        "clean": false,
+        "no_marks": false,
+        "page": false,
+        "stands": false
+      }
+    },
+    "t18_singleton": [
+      "no",
+      "yes",
+      "no"
+    ]
+  }
+}

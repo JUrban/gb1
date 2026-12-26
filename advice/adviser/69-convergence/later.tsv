@@ -1,0 +1,17 @@
+proof	round	sonnet	prose	earlier	comment
+t10	1	21	54	10	Barred formulas in I–IV. Same step as the earlier Opus mark but a different problem.
+t13	1	12	29	12	The wrong instance of Sigma in 2.4.
+t13	1	14	31	14	Swap needs rule (i) and an identity.
+t18	1	12	37	17	Congruence in the second argument and closure.
+t10x	1	10	49	10	Cover all instances of V1 and V2.
+t13x	1	16	36	14	The three stroke theorems.
+t17x	1	3	10	3	Heading versus wording of the renaming rule.
+t17x	1	21	54	25	K12 and the remaining rules.
+t18x	1	6	27	7	Source of induction beyond the nine equations.
+t18x	1	15	37	14	Congruence in the second argument.
+t18x	1	18	43	17	Extra premises for C2.
+t20x	1	20	48	22	K17 and consistency.
+t20x	1	24	56	24	Recursion axioms.
+t20x	1	25	60	25	Reading r17.1. Undecided, outside the proof.
+t21x	1	10	26	10	Footnote, now the number of missing predecessors. Earlier no concerns what is legible.
+t18	2	1	15	2	Why a singleton differs from zero. Sonnet first objected on this very proof in H49.
