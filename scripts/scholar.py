@@ -291,7 +291,7 @@ BAR_NOTE = "the bar is the ruled line of the inference: formula and mark as befo
 
 
 def without_bar(tex):
-    """`$\overline{X}$` with the bar over the whole formula -> `$X$`; None for anything else (a barred single letter too)."""
+    r"""`$\overline{X}$` with the bar over the whole formula -> `$X$`; None for anything else (a barred single letter too)."""
     m = re.fullmatch(r"\$\s*\\overline\{(.*)\}\s*\$", tex or "")
     if not m:
         return None
@@ -311,6 +311,9 @@ def verdict_and_act(p, an, minimum=60, bar_pages=(), sy=None, line_noted=False):
     or where, on the pages of the syllogisms, the scholar takes a bar over the whole formula for the ruled line of
     the inference (H26c: every reader saw that stroke; the argument chooses what it is)."""
     f1, f2, f3, fs = sy(p["first"]), sy(p["second"]), sy(p["third"]), sy(an["formula"])
+    if an["verdict"].startswith("change") and not fs:
+        # A missing third reading and a blank proposal cannot corroborate each other.
+        raise ValueError(f"Empty scholar change on page {p['page']}, row {p['row']}, formula {p['n']}")
     if an["verdict"].startswith("open"):
         v = "open"
     elif not an["verdict"].startswith("change") or fs == f1 or an["cert"] < minimum:

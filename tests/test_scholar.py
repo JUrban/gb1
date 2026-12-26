@@ -14,6 +14,12 @@ class Rule(unittest.TestCase):
     def act(self, p, an, **k):
         return scholar.verdict_and_act(p, an, sy=SY, **k)[1]
 
+    def test_absence_is_not_a_vote(self):
+        p = P("none", second="$a \\to c$")
+        with self.assertRaises(ValueError):
+            self.act(p, A("change", ""))
+        self.assertEqual(self.act(p, A("change", p["second"])), "print the scholar's formula with the doubt mark")
+
     def test_two_blind_readers_and_the_scholar(self):
         p = P("second", second="$a \\to c$", third="$a\\to c$")
         self.assertEqual(self.act(p, A("change", "$a \\to c$")), "print the scholar's formula, no mark")
@@ -77,6 +83,44 @@ class Apply(unittest.TestCase):
     def test_a_formula_that_is_not_in_the_row_stops_the_run(self):
         with self.assertRaises(ValueError):
             gaps2930.apply_scholar(self.row(), [self.place("block G only", first="$z$")], "p007", 3)
+
+    def test_second_identical_formula_when_first_answer_is_missing(self):
+        row = self.row()
+        row.insert(1, dict(row[1], struck=True))
+        row[3]["text"] = row[2]["text"]
+        second = self.place("print the scholar's formula with the doubt mark", n=2)
+        gaps2930.apply_scholar(row, [second], "p007", 3)
+        self.assertEqual([i for i,t in enumerate(row) if "scholar" in t], [3])
+        self.assertEqual(row[2]["text"], second["first"])
+        self.assertEqual(row[3]["text"], second["answer"])
+
+    def test_every_subset_of_repeated_occurrences(self):
+        from itertools import product
+        checked = 0
+        for length in range(1,6):
+            for values in product(("$a$","$b$"),repeat=length):
+                for mask in range(1 << length):
+                    row = [dict(text=v, struck=False, cert=90) for v in values]
+                    wanted = [i for i in range(length) if (mask >> i) & 1]
+                    places = [self.place("print the scholar's formula, no mark", f"$c_{i}$", i+1, values[i])
+                              for i in reversed(wanted)]
+                    gaps2930.apply_scholar(row,places,"p007",3)
+                    self.assertEqual([i for i,t in enumerate(row) if "scholar" in t], wanted)
+                    self.assertEqual([t["text"] for t in row],
+                                     [f"$c_{i}$" if i in wanted else v for i,v in enumerate(values)])
+                    checked += 1
+        self.assertEqual(checked,1364)
+
+    def test_no_partial_edits_on_missing_duplicate_or_blank(self):
+        action = "print the scholar's formula, no mark"
+        first = self.place(action)
+        for bad in (self.place(action, n=2, first="$z$"),
+                    self.place(action, n=1, first="$c$"),
+                    self.place(action, n=2, first="$c$", answer="")):
+            row = self.row()
+            with self.assertRaises(ValueError):
+                gaps2930.apply_scholar(row, [first,bad], "p007", 3)
+            self.assertEqual(row,self.row())
 
 
 for _c in (Rule, Apply):                               # scripts/run_tests.py runs module-level test_* functions

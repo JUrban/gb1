@@ -810,12 +810,27 @@ def apply_scholar(toks, places, name, lid):
     """Attach the scholar's answers (scripts/scholar.py edition-score: the formulas of a printed row in order) to the
     row's formula tokens, and put its formula in print where the registered rule says so (notebook H26b: only where a
     blind reader had typed the same formula).  Returns the places attached."""
-    fs = [t for t in toks if not t["struck"] and t["text"].startswith("$")]; left = list(fs); out = []
+    fs = [t for t in toks if not t["struck"] and t["text"].startswith("$")]
+    indices = collections.defaultdict(list)
+    for i, t in enumerate(fs, 1):
+        indices[t["text"]].append(i)
+    # Numbering belongs to the printed row. A missing answer leaves a gap.
+    # Resolve against the unedited tokens before changing even one formula.
+    matches, seen, used, out = [], set(), set(), []
     for p in sorted(places, key=lambda p: p["n"]):
-        t = next((t for t in left if t["text"] == p["first"]), None)
-        if t is None:
-            raise ValueError(f"{name} row {lid}: the scholar's formula {p['n']} ({p['first']}) is not among the row's formulas. Repeat edition-score.")
-        left.remove(t); t["scholar"] = dict(verdict=p["verdict"], act=p["act"], formula=p["answer"], cert=p["cert"], note=p["note"], was=t["text"])
+        n = p["n"]
+        hits = indices[p["first"]]
+        # A unique spelling can still be located if a preceding token is absent.
+        i = hits[0] if len(hits) == 1 else n
+        if type(n) is not int or n < 1 or n in seen or i not in hits or i in used:
+            raise ValueError(f"{name} row {lid}: cannot locate the scholar's formula {n} unambiguously. Repeat edition-score.")
+        if p["act"].startswith("print the scholar's formula") and not (p["answer"] or "").strip():
+            raise ValueError(f"{name} row {lid}: empty replacement for formula {n}. Repeat edition-score.")
+        seen.add(n)
+        used.add(i)
+        matches.append((fs[i - 1], p))
+    for t, p in matches:
+        t["scholar"] = dict(verdict=p["verdict"], act=p["act"], formula=p["answer"], cert=p["cert"], note=p["note"], was=t["text"])
         if p["act"].startswith("print the scholar's formula"):
             t["text"] = p["answer"]
         out.append(t["scholar"])
