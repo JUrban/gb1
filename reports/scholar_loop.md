@@ -651,7 +651,9 @@ referees are a seventh of that and produce the only proofs that anyone but their
   say; the mender is handed the marked *steps* only.  In one proof of 1929/30 a dozen checks print `derived: …`
   without comparing the statement (the table they are compared with has 10 labels).  Three of the proof's four
   referees say so, the first of them before any mending (it read the uncompared statements itself and found them
-  right); the Opus referee of the once-mended proof does not.  It went through both rounds of mending untouched.  The
+  right); the Opus referee of the once-mended proof does not.  It went through both rounds of mending untouched.
+  It is the large case of a common one: in 13 of the 17 true proofs handed to a mender in round one, and in 9 of
+  10 in round two, the referee's table names at least one weak program.  The
   change to try is built as `mend --programs` (`config/scholar_mend_programs.md`) and **has not been run**: it needs
   a planted control first (a check emptied on purpose, and a false complaint about a sound one).
 * **A referee's verdict passes a true claim with a bad reason.**  See stage 9: the second brief's table of steps

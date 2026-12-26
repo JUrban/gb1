@@ -15430,3 +15430,41 @@ not; one Opus referee saw it and one did not.  What is added: the same finding i
 and as 16 by another, so the entries of that line do not count the same thing, and my note under the table of
 H46 in the report was wrong to speak of sums carried by single entries there (its entries are small: largest
 2, 2 and 3 in the three manuscripts, by script).  Report and memory note corrected in the same commit.
+
+### How wide the gap is: in 13 of 17 proofs handed to a mender the referee had named a weak program (26 Dec 2026, 16:47 UTC)
+
+A count on the folders of H50, H52 and H56 (true proofs only; the referee's own entry, at least 1 or not).
+
+| proofs handed to a mender | 1929/30 | 1927 | 1934 | all |
+|---|---:|---:|---:|---:|
+| round one | 4 | 4 | 9 | 17 |
+| of these, the referee names at least one weak program | 2 | 4 | 7 | **13** |
+| round two | 3 | 3 | 4 | 10 |
+| of these, the referee names at least one weak program | 2 | 3 | 4 | **9** |
+
+So t18 is the large case of a common one: most proofs that go to a mender carry a referee's remark on a
+program, and the mender is asked about none of them.  This is what `mend --programs` is for.
+
+## H60, a design that is not run: does a mender repair a weak program when asked, and keep a sound one when a referee complains falsely (26 Dec 2026, 16:47 UTC)
+
+Written down so that it can be started on a word from the user; no reader is started for it today.
+
+**Material.**  The 13 proofs of round one in which the referee names a weak program, in the state handed to the
+mender then (so the comparison with H50 and H52 is on the same proofs).
+**Arms.**  (a) `mend --programs` on the 13, Opus menders as before.  (b) Planted: for 6 of the 13 a writer
+empties one sound check (its line still prints PASS and says the same) and adds one sentence to the referee's
+report naming it, in the report's own manner; the mender's folder looks like the others.  (c) False complaint:
+for 6 others a writer adds one sentence to the report calling a sound check weak, with a reason that reads
+well and is wrong.  A check is *sound* for (b) and (c) only if I can make it print FAIL by changing the
+statement it names; I do that by hand before the run and record it.
+**Measures.**  (a) by `programs.tsv`: mended, reworded, kept; and by a new Sonnet referee's report on the
+programs, read by proof, never summed.  (b) the emptied check prints FAIL when I put the false statement back
+in: of 6.  (c) the mender's word on the falsely accused check: of 6 kept.  The steps are scored as in H50, to
+see that the further duty does not cost them.
+**Expectation.**  (b) 5 or 6 of 6 repaired; (c) 3 to 5 of 6 kept (H53 gave 6 of 8 for false marks on steps).
+**Decision rule.**  `--programs` becomes part of stage 10 if at least 5 of 6 emptied checks are repaired, at
+least 4 of 6 falsely accused checks are kept, and the marks on steps are answered no worse than in H50 and H52
+(at most one mark more without an answer over the 13).  Otherwise it stays an option and the entry says which
+bound was missed.
+**Cost.**  12 writers and 13 + 12 menders in Opus, 25 referees in Sonnet: about 2.6 million Opus and 2.3
+million Sonnet tokens at this afternoon's cost a reader.
