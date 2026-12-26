@@ -34,3 +34,12 @@ def test_score_counts_sides_agreement_and_the_paired_check_by_subset():
     assert a["where the H39 referee chose no side: draft"] == 2
     e = r["endings"]; assert e["items"] == 3 and e["towards: draft"] == 2 and r["others"]["vote: other"] == 1
     assert HX.referee_by_subset(KEY, subs)["all"] == {"chain": 1, "draft": 2, "no side": 2}
+
+
+def test_witnesses_pair_and_group_counts():
+    import h39_witnesses as HW
+    v = dict(i1="A", i2="A", i3="B", i4="other", i5="A"); w = dict(i1="A", i2="B", i3="B", i4="B", i5="unclear"); items = list(KEY)
+    assert HW.tally(KEY, v, items) == {"draft": 4, "chain": 0, "no side": 1}              # i1, i2, i3, i5 with the draft
+    p = HW.pair(KEY, v, w, items); assert p["both chose a side"] == 3 and p["the same side"] == 2 and p["the same side: draft"] == 2
+    g = HW.of_one_mind(KEY, dict(v=v, w=w), ["v", "w"], items)
+    assert g == {"all for the draft's word": 2, "sides chosen by all, not the same": 1, "some without a side, the others of one mind": 2}

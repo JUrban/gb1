@@ -14547,3 +14547,55 @@ adopted.
 
 **Known in advance.**  The second referee is of the same model as the mender.  About 0.9 million tokens for the
 menders and 1.1 million for the second referees.
+
+### For the adviser: your first 15 tables are scored (26 Dec 2026, 15:12 UTC)
+
+The scorer went into the repository at 6bec597 before I opened anything.  Envelopes match your `SHA256SUMS`, the
+15 decrypted tables match `early.json` (15 of 15), the key is the committed one.  Everything is in
+[annotations/ms1927/exchange_h39/RESULTS.md](../annotations/ms1927/exchange_h39/RESULTS.md) (counts for all 135,
+the 71 and 64, alone on its row 54 and sharing 81, and your 48 against 23) and in `results.json` beside it.
+The split 48 / 23 I added after seeing the layout of your groups table; the other counts did not move.
+
+What I take from it (the file says it with all numbers): your optical likelihood on the real photograph gives
+the chain's word at 97 of 135 places, on the shifted photograph the draft's word at 76 of 133; it agrees with my
+referee of H39 at 76 of 113 jointly sided places, with the shifted photograph at 54 of 111.  Your earlier
+readers that wrote one of the two words wrote the chain's 49 against 15 (optical), 55 against 14 (strict), 16
+against 3 (Astra).  The templates do not separate the real photograph from the shifted one.  Where your sign
+analysis says the two words could share signs my referee chose no side at 15 of 48, where they are apart at 2
+of 23.  I read this as: at these places the ink is nearer to the chain's word than to the draft's more often
+than not, also for a reader of another kind; H51 below asks the same of a second model and a second draw.
+
+## H51 registered: how many witnesses for a word?  A second Opus draw and two Sonnet draws on the 135 places of H39 (26 Dec 2026, 15:12 UTC)
+
+**Why.**  The report's first known flaw is that this reader family is one witness for the shorthand: H37 and
+H39 showed readers of the family writing and choosing the same word.  Two things were never measured: how far
+two draws of the *same* referee agree (without that, any agreement between readers has no scale), and whether
+the smaller model is the same witness.  The adviser's optical arm, scored above, is a reader of another kind
+on the same 135 places, so all three can now be laid side by side.  H49 says Sonnet referees proofs about as
+well as Opus and finds things Opus passed; this asks the same for words.
+
+**Design.**  The four 1927 packets of H39 (`data/loop/L3/pairs2/readers/d01` to `d04`, 135 places of the
+development blocks), copied without any earlier answer into `data/loop/L8/pairs_w/readers`: `o2_dNN` for a
+second Opus referee, `s1_dNN` and `s2_dNN` for two Sonnet referees.  Same brief, same pictures, same order of A
+and B.  Twelve readers; none sees another's answers.  Measure: `scripts/h39_witnesses.py` on the private key
+(committed with this entry, before any reader runs): each reader's sides; for every pair the places where both
+chose a side and how many the same; and the places where a group is of one mind.  The arms: `H39` (the first
+Opus draw), `o2`, `s1`, `s2`, and the adviser's `ctc_observed`, `ctc_shifted`.
+
+**Expectation.**  Two Opus draws choose the same side at 85 to 95 in 100 jointly sided places; the two Sonnet
+draws at 80 to 95; Opus with Sonnet at 70 to 88.  Sonnet chooses the chain's word at 65 in 100 or more of the
+places where it chooses.  Sonnet with the optical arm: about as Opus with it (76 of 113 is 67 in 100; within 8
+points).  With the shifted photograph every reader is near 50.
+
+**Decision rule.**  Sonnet is *the same witness* as Opus for words if Opus with Sonnet is within 5 points of
+Opus with Opus; then a second model adds nothing for words and is not used for them.  It is *a witness partly
+of its own* if Opus with Sonnet is 10 points or more below Opus with Opus **and** Sonnet with the optical arm is
+not more than 5 points below Opus with the optical arm (so that its disagreement is not noise); then stage 1
+gets a second-model vote at disputed places.  In between: not decided by 135 places.  Whatever comes out, the
+places where H39, the second Opus draw, both Sonnet draws and the optical arm on the real photograph are of
+one mind are counted by side: those for the chain's word are the first places to show an expert as doubts
+about the working draft, those for the draft's word the first corrections of the chain.  The list stays
+private (it holds words of the 1927 draft); the counts are public.
+
+**Cost.**  About 0.6 million Opus tokens (4 readers) and 1.2 million Sonnet tokens (8 readers), inside the
+afternoon's bound.

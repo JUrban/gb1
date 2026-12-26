@@ -9,7 +9,9 @@ DIR     decrypted tables, one `NAME.tsv` an arm, header `item<TAB>vote`, 135 lin
         (a side) or one of other, neither, unclear, unstable, missing, tie.
 --commit   the sender's commitments ({NAME: {"sha256": ...}}): every table is checked against it before it is read.
 --tars     the private packets (dNN/locations.tsv): which items stand alone on their row of the manuscript.
---groups   the sender's table item<TAB>group<TAB>production (how the two words could share signs).
+--groups   the sender's table item<TAB>group<TAB>production (how the two words could share signs).  (This split was
+           added after the tables were opened, when the layout of that table was seen: it adds subsets and changes
+           no count of the other subsets.)
 
 Each dispute sets a word of the chain's reading against a word of the 1927 working draft; one of A, B is the draft's
 word ("draft"), the other the chain's ("chain").  This script prints counts and nothing else: no item, no side, no word.
@@ -101,7 +103,8 @@ def main():
     groups = None
     if a.groups:
         g = list(csv.reader(open(a.groups, encoding="utf-8"), delimiter="\t")); assert g[0][:2] == ["item", "group"], g[0]
-        groups = {r[0]: r[1] for r in g[1:]}
+        # group and, within it, whether the two words could share a sign sequence (any production but `apart`)
+        groups = {r[0]: r[1] + (", apart" if len(r) > 2 and r[2] == "apart" else ", could share signs" if len(r) > 2 else "") for r in g[1:]}
         # the sender's finer column, counted for the referee only
         fine = collections.Counter((r[2] if len(r) > 2 else "-", towards(key[r[0]]["h39"], key[r[0]])) for r in g[1:] if r[0] in key)
     subs = subsets_of(key, alone, groups); res = collections.OrderedDict()
