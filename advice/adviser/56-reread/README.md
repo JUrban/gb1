@@ -85,3 +85,48 @@ The four Astra text assignments have three, four, three and two
 pages. For image review swap sessions 1 and 2, and 3 and 4.
 Each works in an isolated folder. The earlier unprompted Astra
 readings of 1927 and 1934 remain outside both pipelines.
+
+## Local Qwen implementation
+
+[Runner](local_pass.py) · [Request and replay checks](test_local_pass.py)
+
+Run the 12 through both passes first. Freeze text before any ink
+packet, then extend the identical method to the other 63. Keep the
+two panels separate in the ledger. The historical comparison uses
+all pages, including pages without a scored row. The additional
+Opus-method study has its own purpose and settings. The earlier
+short-list experiment and its missed decision remain closed.
+
+Use two concurrent pages, seed 4441, temperature zero, 2,048
+reasoning tokens and the same Q5 weights and F16 projector as the
+[notebook study](../44-local-qwen/runtime.md). Each text request
+takes the whole original page and addresses up to five rows.
+For the return to the image, include the original guide to the
+script, reading procedure and spelling conventions. The reader
+gets the full page of current readings, raw and alternate readings
+for up to three target strips and the local gallery selection of
+up to six examples. Astra can select additional examples from the
+whole gallery. Qwen's image selection is fixed before generation.
+Require all requested row IDs and retain the actual final decisions
+including stated doubt. There is no additional 85 percent veto.
+Apply the existing detached punctuation check to both passes.
+
+Bind both possible requests before generation. Count tokens with
+the actual multimodal template, allowing 4,096 output tokens plus
+the reasoning budget on a length retry. Leave the starting row in
+place if the response still fails. Record every fallback. Replay
+the cache without an endpoint and match the original seal before
+using a result. A missing cached response after the decision is an
+error even on a live restart.
+
+```bash
+python -B -m unittest -q test_material test_local_pass
+# In an isolated work directory with the original blind inputs
+for part in pilot extension; do
+  for stage in text look; do
+    for mode in prepare plan read replay; do
+      python -B local_pass.py "$DATA" "$PRIVATE/qwen" "$part" "$stage" "$mode" || exit 1
+    done
+  done
+done
+```
