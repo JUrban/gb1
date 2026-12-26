@@ -1,0 +1,7 @@
+# Do earlier readers point to missed words?
+
+[Initial results](late.json) on the 1929/30 development rows give pooled gains of 216, 238, 290 and 312 for 1, 0–1, 1–2 and 0–2 permitted words respectively. That suggests asking about a neighbouring gap. This extension follows those aggregates, before testing the earlier passes as gap selectors.
+
+Work only on those same 540 lexical rows. Each row of m words has m+1 boundaries, including both ends. Does inserting one word there ever reduce global cost? Count how often the two existing neighbours of an internal opportunity are both required. Place words lost between the optical and final readings, and between text and final, at every boundary compatible with any least-cost alignment. Count a conservative alternative with only one intervening earlier word between two fixed matches or row edges. No draft access for either rule. Report hits at the location, hits with an actual earlier spelling, the expected counts of both under all circular shifts within the same row including zero, and joint gains with perfect vetoes. Count damage from accepting every unique offer too. No copying or training.
+
+Prediction for the union of the two broad rules. Locations outperform rotation by a factor of two. Submitted spellings together can save fewer than half the errors that arbitrary single words can at those same locations. If only the first holds, these are promising **requests for a fresh reading** rather than answers. If neither holds, try targeting independent signs, not past edits.

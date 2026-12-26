@@ -1,0 +1,302 @@
+{
+  "excerpt": {
+    "by_block": {
+      "1": {
+        "errors": 27,
+        "gain_01": 23,
+        "gain_02": 27,
+        "gain_11": 20,
+        "gain_12": 27,
+        "negative": 23,
+        "repairable": 21,
+        "required": 189,
+        "unrepairable": 2
+      },
+      "2": {
+        "errors": 20,
+        "gain_01": 19,
+        "gain_02": 20,
+        "gain_11": 19,
+        "gain_12": 20,
+        "negative": 37,
+        "repairable": 18,
+        "required": 166,
+        "unrepairable": 19
+      },
+      "3": {
+        "errors": 25,
+        "gain_01": 19,
+        "gain_02": 25,
+        "gain_11": 19,
+        "gain_12": 25,
+        "negative": 19,
+        "repairable": 19,
+        "required": 187,
+        "unrepairable": 0
+      },
+      "4": {
+        "errors": 50,
+        "gain_01": 42,
+        "gain_02": 49,
+        "gain_11": 40,
+        "gain_12": 49,
+        "negative": 38,
+        "repairable": 25,
+        "required": 375,
+        "unrepairable": 13
+      },
+      "6": {
+        "errors": 22,
+        "gain_01": 18,
+        "gain_02": 22,
+        "gain_11": 16,
+        "gain_12": 22,
+        "negative": 17,
+        "repairable": 17,
+        "required": 138,
+        "unrepairable": 0
+      },
+      "7": {
+        "errors": 28,
+        "gain_01": 20,
+        "gain_02": 28,
+        "gain_11": 19,
+        "gain_12": 28,
+        "negative": 20,
+        "repairable": 16,
+        "required": 186,
+        "unrepairable": 4
+      },
+      "8": {
+        "errors": 24,
+        "gain_01": 22,
+        "gain_02": 24,
+        "gain_11": 18,
+        "gain_12": 24,
+        "negative": 22,
+        "repairable": 14,
+        "required": 129,
+        "unrepairable": 8
+      },
+      "9": {
+        "errors": 32,
+        "gain_01": 27,
+        "gain_02": 32,
+        "gain_11": 24,
+        "gain_12": 32,
+        "negative": 25,
+        "repairable": 22,
+        "required": 254,
+        "unrepairable": 3
+      }
+    },
+    "summary": {
+      "0": {
+        "gain_01": 49,
+        "gain_02": 64,
+        "gain_11": 42,
+        "gain_12": 59,
+        "negative": 53,
+        "repairable": 41,
+        "required": 398,
+        "unrepairable": 12
+      },
+      "1": {
+        "gain_01": 37,
+        "gain_02": 58,
+        "gain_11": 32,
+        "gain_12": 55,
+        "negative": 41,
+        "repairable": 31,
+        "required": 418,
+        "unrepairable": 10
+      },
+      "2": {
+        "gain_01": 50,
+        "gain_02": 69,
+        "gain_11": 42,
+        "gain_12": 62,
+        "negative": 55,
+        "repairable": 42,
+        "required": 404,
+        "unrepairable": 13
+      },
+      "3": {
+        "gain_01": 47,
+        "gain_02": 66,
+        "gain_11": 39,
+        "gain_12": 58,
+        "negative": 52,
+        "repairable": 38,
+        "required": 404,
+        "unrepairable": 14
+      },
+      "all": {
+        "gain_01": 190,
+        "gain_02": 227,
+        "gain_11": 175,
+        "gain_12": 227,
+        "negative": 201,
+        "repairable": 152,
+        "required": 1624,
+        "unrepairable": 49
+      },
+      "can_improve": 161,
+      "errors": 228,
+      "hyp": 1966,
+      "probe_negative": 214,
+      "ref": 1935,
+      "scored": 8
+    }
+  },
+  "global": {
+    "by_block": {
+      "1": {
+        "errors": 27,
+        "gain_01": 23,
+        "gain_02": 26,
+        "gain_11": 20,
+        "gain_12": 23,
+        "negative": 23,
+        "repairable": 21,
+        "required": 189,
+        "unrepairable": 2
+      },
+      "2": {
+        "errors": 40,
+        "gain_01": 37,
+        "gain_02": 38,
+        "gain_11": 20,
+        "gain_12": 20,
+        "negative": 37,
+        "repairable": 18,
+        "required": 166,
+        "unrepairable": 19
+      },
+      "3": {
+        "errors": 25,
+        "gain_01": 19,
+        "gain_02": 24,
+        "gain_11": 19,
+        "gain_12": 24,
+        "negative": 19,
+        "repairable": 19,
+        "required": 187,
+        "unrepairable": 0
+      },
+      "4": {
+        "errors": 50,
+        "gain_01": 42,
+        "gain_02": 47,
+        "gain_11": 38,
+        "gain_12": 40,
+        "negative": 38,
+        "repairable": 25,
+        "required": 375,
+        "unrepairable": 13
+      },
+      "6": {
+        "errors": 22,
+        "gain_01": 18,
+        "gain_02": 20,
+        "gain_11": 16,
+        "gain_12": 18,
+        "negative": 17,
+        "repairable": 17,
+        "required": 138,
+        "unrepairable": 0
+      },
+      "7": {
+        "errors": 28,
+        "gain_01": 20,
+        "gain_02": 25,
+        "gain_11": 19,
+        "gain_12": 23,
+        "negative": 20,
+        "repairable": 16,
+        "required": 186,
+        "unrepairable": 4
+      },
+      "8": {
+        "errors": 24,
+        "gain_01": 22,
+        "gain_02": 23,
+        "gain_11": 16,
+        "gain_12": 16,
+        "negative": 22,
+        "repairable": 14,
+        "required": 129,
+        "unrepairable": 8
+      },
+      "9": {
+        "errors": 32,
+        "gain_01": 27,
+        "gain_02": 32,
+        "gain_11": 22,
+        "gain_12": 27,
+        "negative": 25,
+        "repairable": 22,
+        "required": 254,
+        "unrepairable": 3
+      }
+    },
+    "summary": {
+      "0": {
+        "gain_01": 53,
+        "gain_02": 68,
+        "gain_11": 42,
+        "gain_12": 58,
+        "negative": 53,
+        "repairable": 41,
+        "required": 398,
+        "unrepairable": 12
+      },
+      "1": {
+        "gain_01": 41,
+        "gain_02": 62,
+        "gain_11": 32,
+        "gain_12": 53,
+        "negative": 41,
+        "repairable": 31,
+        "required": 418,
+        "unrepairable": 10
+      },
+      "2": {
+        "gain_01": 55,
+        "gain_02": 73,
+        "gain_11": 42,
+        "gain_12": 60,
+        "negative": 55,
+        "repairable": 42,
+        "required": 404,
+        "unrepairable": 13
+      },
+      "3": {
+        "gain_01": 52,
+        "gain_02": 69,
+        "gain_11": 39,
+        "gain_12": 56,
+        "negative": 52,
+        "repairable": 38,
+        "required": 404,
+        "unrepairable": 14
+      },
+      "all": {
+        "gain_01": 208,
+        "gain_02": 235,
+        "gain_11": 170,
+        "gain_12": 191,
+        "negative": 201,
+        "repairable": 152,
+        "required": 1624,
+        "unrepairable": 49
+      },
+      "can_improve": 161,
+      "errors": 248,
+      "hyp": 1966,
+      "probe_negative": 214,
+      "ref": 1935,
+      "scored": 8
+    }
+  }
+}

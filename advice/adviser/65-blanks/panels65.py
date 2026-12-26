@@ -17,6 +17,7 @@ sys.path[:0] = [
     str(ROOT / "src"),
     str(ROOT / "scripts"),
     str(HERE.parent / "62-neighbours"),
+    str(HERE.parent / "56-reread"),
 ]
 from scholar_loop import CORE
 from score1927 import pieces, words
