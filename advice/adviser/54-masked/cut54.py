@@ -92,7 +92,7 @@ def extract(panel, words):
     return kinds, sides
 
 
-def load():
+def load(*, visit=None):
     require(
         ac.REV.startswith("d0217f2") and b.REV.startswith("326f182"),
         "unexpected packet revisions",
@@ -122,6 +122,8 @@ def load():
 
             query = target(picture("target"))
             kinds, sides = extract(picture("gallery"), words)
+            if visit is not None:
+                visit(path, query, sides)
             records[path] = (
                 kinds,
                 describe(query),
