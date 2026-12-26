@@ -102,14 +102,15 @@ def public_1927():
     return pages
 
 
-def key_1927():
-    """Only the evaluator invokes this, stopping at the page 10 marker."""
+def key_1927(*, worker=False):
+    """The proxy stops at marker 10. The H37 evaluator includes block 10."""
     if os.environ.get("GB_NO_1927"):
         raise RuntimeError("Use a separate evaluation process to score 1927.")
     from lmtext import toks_to_text
     from ref1927 import MARK
     from texparse import tokenize_block
 
+    boundary = 12 if worker else 10
     with (ROOT / "PB-MathLog27-30.tex").open() as stream:
         for line in stream:
             if line.strip().startswith(r"\section*{Mathematische Logik 1927?}"):
@@ -117,14 +118,16 @@ def key_1927():
         lines = []
         for line in stream:
             lines.append(line)
-            if any(int(m[1]) == 10 for m in MARK.finditer("".join(lines[-4:]))):
+            if any(int(m[1]) >= boundary for m in MARK.finditer("".join(lines[-4:]))):
                 break
     body = "".join(lines)
     starts = [
         (1, 0, 0),
         *((int(m[1]), m.start(), m.end()) for m in MARK.finditer(body)),
     ]
-    assert [p for p, _, _ in starts] == [1, 2, 3, 4, 6, 7, 8, 9, 10]
+    assert [p for p, _, _ in starts] == [1, 2, 3, 4, 6, 7, 8, 9, 10] + (
+        [12] if worker else []
+    )
     blocks = {}
     for (p, _, start), (n, stop, _) in pairwise(starts):
         keep = [
