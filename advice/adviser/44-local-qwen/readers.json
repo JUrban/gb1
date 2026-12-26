@@ -289,6 +289,11 @@
     "protocol": "three epochs of ten nominal steps at batch 24 on R9700 without 1927",
     "inference": false
   },
+  "astra-context-audit": {
+    "model": "frozen gpt-6.3-astra first and contextual records",
+    "protocol": "private source index after the full notebook gate including separate addenda",
+    "inference": false
+  },
   "fold-train-smoke": {
     "model": "A1-style optical recogniser initialized from p1_fh_r6z_s1 last",
     "protocol": "two nominal steps per epoch for two CPU epochs without 1927",
