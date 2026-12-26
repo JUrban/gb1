@@ -48,6 +48,41 @@ SYN_FILES = ("lecture.md", "lecture_v2.md", "notation.md", "order.tsv", "questio
 RES_FILES = ("results.tsv", "slips.tsv", "corrections.tsv", "cross.tsv", "lecture_v3.md", "open_v3.md", "method.md", "done.txt", "digest.md", "resultscore.json")
 
 
+README = """# The scholar loop: what its readers wrote
+
+Made by `scripts/scholar_publish.py` from the readers' folders; nothing here is edited by hand.  The method, the
+stages and what each is measured to do: `reports/scholar_loop.md`.  Registration and result of every experiment:
+`notes/NOTEBOOK.md`, entries H35 to H45.  Every folder has a `PROVENANCE.json` (stage, brief, model, readers,
+tokens, sources).
+
+    ms2930/   Mathematische Logik 1929/30 (on the expert transcription; six pages are held back and are in no folder)
+    ms1927/   the 1927 notebook (on our own machine reading)
+
+    units/                 stage 1: the argument of every page, proposals, the loop record
+    lecture/               stages 3 and 5: the account of the whole lecture, notation, order, questions
+    questions_informed/, questions_plain/     stage 4: the lecture's questions at the ink, two arms
+    false_questions/       the control of stage 4: questions that argue for a wrong word
+    ledger/                stage 6: every claim a program can decide, the programs, the proofs
+    ledger_control/        the control of stage 6: formulas changed on purpose (PLANTED.tsv in each reader's folder)
+    unread_ledger/, unread_plain/     formulas hidden as unread (HIDDEN.tsv), two arms
+    results/               stage 7: the table of results, the faults on the paper, corrections of the account
+    results_second/        the same by a second reader who did not see the first
+    next/                  stage 8: one reader for each open matter of the table of results
+    ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
+
+**How to read these files.**  Everything here is the work of readers of one family (`claude-opus-5-6`).  A reading
+"shown in the ink" is that family's testimony and no more; the 1929/30 transcription is never changed, and every
+proposal on a transcribed row is a doubt for an expert to judge.  A proof "supplied by a reader" or "proved by
+hand" has been checked by nobody but its writer, apart from the calculations its `checks/run_all.py` runs.
+
+**1927.**  The folders of the units h01, h02 and n01 to n22 cover pages on which this project measures readings
+against a working transcription that is kept private.  Whoever measures on those pages should not read these
+files word by word.
+
+The 1934 manuscript went through the same stages; its files are not published, only counts (see the report).
+"""
+
+
 def prov(folder, **kw):
     kw = dict(pipeline="scholar loop (meaning and ink, with calculation)", model=MODEL, harness="Claude Code sub-agents, one folder a reader, no network",
               notebook="notes/NOTEBOOK.md", report="reports/scholar_loop.md", **kw)
@@ -168,7 +203,38 @@ def main():
             prov(dst, manuscript=ms, stage="results", brief="config/scholar_results.md", registered_and_reported="H43", readers=1,
                  readers_had="the lecture account (second version), every unit's ledger, proofs, method and check programs, a digest made by script; no photographs",
                  sources=[res], tokens=tokens.get(f"{ms}/results", "see the notebook"))
+    for ms, res2 in (("ms2930", f"{D}/L5/results/r2930b"),):                # a second table of results, made without the first
+        if os.path.exists(os.path.join(HERE, res2, "done.txt")):
+            dst = os.path.join(DEST, ms, "results_second"); os.makedirs(dst, exist_ok=True)
+            for f in RES_FILES + ("resultscompare.json",):
+                if os.path.exists(os.path.join(HERE, res2, f)):
+                    shutil.copyfile(os.path.join(HERE, res2, f), os.path.join(dst, f))
+            prov(dst, manuscript=ms, stage="results, a second reader", brief="config/scholar_results.md", registered_and_reported="H43b", readers=1,
+                 readers_had="the same folder as the first results reader, built again by the same command, without the first one's output",
+                 sources=[res2], tokens=tokens.get(f"{ms}/results_second", "see the notebook"))
+    for ms, nx in (("ms2930", f"{D}/L6/next/r2930"), ("ms1927", f"{D}/L6/next/r1927")):     # the agenda turn: one reader an open matter
+        idx = os.path.join(HERE, nx, "readers", "index.json")
+        if not os.path.exists(idx):
+            continue
+        dst = os.path.join(DEST, ms, "next"); os.makedirs(dst, exist_ok=True); rows = ["# reader, kind of item, section and number in open_v3.md, units, pages"]
+        for x in json.load(open(idx)):
+            rd = os.path.join(HERE, nx, "readers", x["reader"]); d2 = os.path.join(dst, x["reader"]); os.makedirs(d2, exist_ok=True)
+            for f in ("ITEM.md", "answer.md", "verdict.tsv", "changes.tsv", "done.txt"):
+                if os.path.exists(os.path.join(rd, f)):
+                    shutil.copyfile(os.path.join(rd, f), os.path.join(d2, f))
+            ck = os.path.join(rd, "checks")
+            for f in sorted(os.listdir(ck)) if os.path.isdir(ck) else []:
+                if f.endswith((".py", ".txt")) and os.path.getsize(os.path.join(ck, f)) < 200_000:
+                    os.makedirs(os.path.join(d2, "checks"), exist_ok=True); shutil.copyfile(os.path.join(ck, f), os.path.join(d2, "checks", f))
+            rows.append(f"{x['reader']}\t{x['kind']}\t({x['section']}) {x['number']}\t{', '.join(x['units'])}\t{', '.join(map(str, x['pages']))}")
+        open(os.path.join(dst, "index.tsv"), "w", encoding="utf-8").write("\n".join(rows) + "\n")
+        if os.path.exists(os.path.join(HERE, nx, "nextscore.json")):
+            shutil.copyfile(os.path.join(HERE, nx, "nextscore.json"), os.path.join(dst, "nextscore.json"))
+        prov(dst, manuscript=ms, stage="next: one reader for each open matter of the table of results", brief="config/scholar_next.md", registered_and_reported="H45",
+             readers=len(rows) - 1, readers_had="the item with the lines of the tables it cites, the ledger readers' folders of at most two units (pages, photographs, first reader, ledger, programs), the account, a checker",
+             sources=[nx], tokens=tokens.get(f"{ms}/next", "see the notebook"))
     doubts_tables(os.path.join(DEST, "ms2930"), env)
+    open(os.path.join(DEST, "README.md"), "w", encoding="utf-8").write(README)
     n = sum(len(fs) for _, _, fs in os.walk(DEST)); size = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(DEST) for f in fs)
     print(f"{DEST.replace(HERE + '/', '')}: {n} files, {size / 1e6:.1f} MB")
 

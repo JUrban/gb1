@@ -27,12 +27,15 @@ search.  Look at images with your file-reading tool.
   lines of the table of results, of the faults on the paper and of the matters across units that it cites.
 * `units/UNIT/`: the folder of each unit of pages your item names, as its ledger reader left it:
   `pageNNN/text.md` (the page as read, every token with a name such as `r07.3`; rows marked `T` are an expert's
-  transcription, rows marked `M` a machine reading), `pageNNN/overview.jpg` and `pageNNN/rows/` (photographs),
+  transcription, rows marked `M` a machine reading; where no row carries a mark, every row is a machine reading), `pageNNN/overview.jpg` and `pageNNN/rows/` (photographs),
   `gallery/` (cuttings of words of the same hand, where there are any), `notation/`, `whole.md` (the running
   text of the manuscript), `first/` (the first reader's argument and changes), `lecture/`, and the ledger
   reader's own work: `ledger.tsv`, `proofs.md`, `checks/` (its programs; you may import them), `method.md`,
   `pageNNN/changes.tsv`.
 * `lecture_v3.md`: the account of the whole lecture after the table of results.
+* `tables/`: the whole table of results (`results.tsv`: id, unit, pages, title, statement, statement for the
+  checker, status, ledger lines, note), the faults on the paper (`slips.tsv`) and the matters across units
+  (`cross.tsv`).  Name a result line only by the number it has there.
 * `tools/logic.py`: a small checker (truth tables, substitution, detachment, many-valued tables, validity over
   small domains).  **Read its head before you use it: it names four traps.**  Bernays binds "or" closer than
   "and".  You may write whatever program you need beside it.
@@ -92,5 +95,6 @@ repair`, `stated, proof supplied by a reader`, `stated, tested only`, `stated, n
 
       page<TAB>r07.4<TAB>change, doubt or open<TAB>what stands there (a formula between dollar signs in the LaTeX of text.md; a word in lower case)<TAB>certainty<TAB>ink: what you saw, the strokes<TAB>argument
 
-  (`doubt` on rows marked `T`, `change` on rows marked `M`.)
+  (`doubt` on rows marked `T`, `change` on rows marked `M` or unmarked; `keep` for a reading you were asked
+  about and confirm.)
 * last, `done.txt` with one line: the verdict and the number of checks that pass.

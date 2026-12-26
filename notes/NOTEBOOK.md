@@ -14046,3 +14046,41 @@ calls "another formula" is, with three misses of extent, either typography or a 
 
 Consequence for the pipeline: the `¤` tokens of formula rows go to a reader of the plain kind with the argument
 (`config/scholar_unread.md`), as proposals with a certainty; no calculation is required for them.
+
+## H46 registered: a referee for every proof of the agenda turn, with planted errors as the control (26 Dec 2026, 13:27)
+
+**Why.**  The readers of H45 are coming back within minutes with proofs: derivations checked line by line,
+independence tables, and many inductions "by hand" whose calculations a program checks and whose argument
+nobody checks.  (The H45 counts follow when the last readers are in; this registration uses none of them.)  A
+proof that only its writer has read is the weak point of the stage, and it is a weakness of the same kind as
+"read alike twice": one family agreeing with itself.  The check that exists for proofs and does not exist for
+readings is adversarial: a second reader whose task is to break it, with programs of its own.
+
+**Design.**  `scholar_loop.py referee NEXT DEST`: for every compute item whose verdict is *proved*, *proved by
+hand* or *refuted*, a folder with the item, the pages, and the first reader's work under `proof/`.  Brief
+`config/scholar_referee.md`: is the statement proved the statement of the page; does every step follow; do the
+programs test what they are said to test; an own program, not using the first reader's code, that tries to
+refute the statement and one lemma.  One line of `referee.tsv`: *stands*, *stands, with a gap* (which step),
+*does not stand*.  All three manuscripts (1927 and 1934 by counts).
+
+**Control.**  For the first six items of 1929/30, in the order of their names, whose verdict is *proved by hand*,
+a writer makes a version of the proof with exactly one step changed so that it no longer follows, the statement,
+the conclusion and the programs untouched (`config/scholar_flaw.md`; the step and the reason go into `flaw.tsv`,
+which no referee sees).  Six further referees get these versions in folders that look like the others.  I read
+the six `flaw.tsv` lines before the referees are scored, to see that the error is a real one.
+
+**Expectation.**  Planted errors found (the referee does not say *stands*): 4 to 6 of 6, and the step named is
+the planted one in at least 3.  On the proofs as handed in: *stands* for 60 to 85 %, *stands, with a gap* for
+most of the rest, *does not stand* for at most three of about 34; "the statement is the page's: in part" for a
+quarter (the first readers often prove a sharpened or repaired form).
+
+**Decision rule.**  If at least 4 of the 6 planted errors are found, the referee is the closing stage: a result
+line may be amended only by a proof that a referee lets stand (with or without a named gap that it closes), and
+the amendment names both readers.  A proof a referee calls *does not stand* goes back to the agenda with the
+referee's reason.  If fewer than 4 are found, referee verdicts are reported and give no mark, and "proved by
+hand" stays "checked by its writer only".
+
+**Known in advance.**  Six is a small control.  A planted error may be easier or harder to see than a real one,
+and a writer may fail to make a real error (that is why I read them).  The referees are of the same family as
+the provers; what makes them a different kind of witness is the task and their own programs, not their make.
+About 46 readers, 3 to 4 million tokens.
