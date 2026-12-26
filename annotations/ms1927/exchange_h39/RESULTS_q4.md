@@ -126,6 +126,45 @@ reader that could be one is a person; the sheet of 30 places (H55) is kept, with
 from *cannot tell*, and the result will be given by bin with the sampling fractions.
 
 
+## Is the word at the place, or only somewhere on the row? (added 26 Dec 2026)
+
+Your request in [71-layout](../../../advice/adviser/71-layout/README.md) and [occurrence.md](../../../advice/adviser/59-h39/occurrence.md):
+the table above counts a spelling anywhere in the decoded row; a spelling on the row is not yet the word at the
+place, and a row matched by a tie is not a row matched uniquely.  Both are now split, by a function added to the
+same script (`position`, `tied`; tested on invented rows in `tests/test_h39_exchange.py`).  The counts above are
+reproduced unchanged; the new tables are in the same two JSON files.
+
+*Rows.*  Of the 133 located rows, 129 are located by a unique best line and 4 by a line that ties
+with another line of the photograph; 2 are not located.
+
+*Places.*  The row of the packet is aligned with the decoded row twice, once with each of the two words put at
+the marked place (minimum word edits).  When both alignments pair the place with the same decoded word, that
+word is *the decoded word at the place*; otherwise the place is *unresolved*.
+
+| located places | decoded word at the place: the chain's | the draft's | neither word | place unresolved | the chain's word in the decoded row: at the place | elsewhere on the row | unresolved | the draft's word in the decoded row: at the place | elsewhere on the row | unresolved |
+|---|---|---|---|---|---|---|---|---|---|---|
+| all (133) | 49 | 16 | 54 | 14 | 49 | 0 | 7 | 16 | 3 | 4 |
+| endings, could share signs (48) | 14 | 10 | 13 | 11 | 14 | 0 | 6 | 10 | 0 | 4 |
+| endings, apart (23) | 9 | 3 | 11 | 0 | 9 | 0 | 0 | 3 | 1 | 0 |
+| others (62) | 26 | 3 | 30 | 3 | 26 | 0 | 1 | 3 | 2 | 0 |
+
+Who chose what, by the decoded word at the place (all bins; resolved places only):
+
+| who chose | at the place: the chain's word; chose chain | chose draft | no side | at the place: the draft's word; chose chain | chose draft | no side | at the place: neither; chose chain | chose draft | no side |
+|---|---|---|---|---|---|---|---|---|---|
+| the referee of H39 | 38 | 7 | 4 | 8 | 4 | 4 | 32 | 13 | 9 |
+| `q4_german` | 15 | 4 | 30 | 6 | 0 | 10 | 27 | 2 | 25 |
+| `q4_ink` | 2 | 2 | 45 | 1 | 1 | 14 | 2 | 0 | 52 |
+
+Read with care (these are 119 places, split nine ways).  Where the first reading has the chain's word at the
+place, the referee of H39 chose it at 38 of 49; that part of its agreement with the chain can be the first
+reading's own history and is no second witness, as you said.  Where the first reading does not have the chain's
+word at the place (the draft's word there, or neither), the referee still chose the chain's word at 40 places
+and the draft's at 17, and your German arm the chain's at 33 and the draft's at 2.  So the preference for the
+chain's word is not only an echo of the first reading; what it is an echo of (the later stages of the chain, which
+both the referee and the chain's readers share as models) this table cannot say.  A human reader's sheet can.
+The same two functions will be applied to the expert sheet (H55) before it is scored, as you asked.
+
 ## Correction (26 Dec 2026): what model A1 had seen of 1927
 
 I wrote above that the first reading was made with "nothing of 1927 in model, vocabulary or language model".

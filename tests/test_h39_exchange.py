@@ -43,3 +43,16 @@ def test_witnesses_pair_and_group_counts():
     p = HW.pair(KEY, v, w, items); assert p["both chose a side"] == 3 and p["the same side"] == 2 and p["the same side: draft"] == 2
     g = HW.of_one_mind(KEY, dict(v=v, w=w), ["v", "w"], items)
     assert g == {"all for the draft's word": 2, "sides chosen by all, not the same": 1, "some without a side, the others of one mind": 2}
+
+
+def test_a_spelling_on_the_row_is_not_yet_the_word_at_the_place():
+    # the adviser's notes 59-h39/occurrence and 71-layout: forced position, elsewhere on the row, unresolved; ties
+    import h39_upstream as U
+    lines = [dict(lm_text="die dinge sind den dingen gleich"), dict(lm_text="etwas ganz anderes hier"), dict(lm_text="die dinge sind den dingen gleich")]
+    item = dict(A="dinge", B="dingen", row="die ⟦?⟧ sind den dingen gleich")
+    assert U.position(item, lines, 0) == {"A": "at the place", "B": "elsewhere on the row"}        # both spellings are on the row; the place has A
+    item2 = dict(A="menge", B="dingen", row="die ⟦?⟧ sind den dingen gleich")
+    assert U.position(item2, lines, 0) == {"A": "not on the row", "B": "elsewhere on the row"}      # the place has neither word
+    assert U.position(dict(A="x", B="y", row="⟦?⟧ ganz ohne halt"), [dict(lm_text="")], 0) is None   # nothing to pair the place with
+    assert U.tied(item["row"], lines, 0) and not U.tied(item["row"], lines[:2], 0)
+    assert U.link("a b c".split(), "a x c".split(), 1) == 1 and U.link("a b c".split(), "a c".split(), 1) is None

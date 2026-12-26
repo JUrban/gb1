@@ -282,5 +282,159 @@
   "decoded row has the chain's word: chose draft": 2,
   "decoded row has the chain's word: chose no side": 23,
   "decoded row has the draft's word: chose no side": 3
+ },
+ "rows": {
+  "... by a unique best line": 129,
+  "... tied with another line": 4,
+  "row located in the first reading": 133,
+  "row not located": 2
+ },
+ "all | at the place": {
+  "place resolved: the decoded word there is neither word": 54,
+  "place resolved: the decoded word there is the chain's": 49,
+  "place resolved: the decoded word there is the draft's": 16,
+  "place unresolved": 14,
+  "the chain's word is in the decoded row: at the place": 49,
+  "the chain's word is in the decoded row: place unresolved": 7,
+  "the draft's word is in the decoded row: at the place": 16,
+  "the draft's word is in the decoded row: elsewhere on the row": 3,
+  "the draft's word is in the decoded row: place unresolved": 4
+ },
+ "all | the referee of H39 | by the word at the place": {
+  "decoded word at the place is neither: chose chain": 32,
+  "decoded word at the place is neither: chose draft": 13,
+  "decoded word at the place is neither: chose no side": 9,
+  "decoded word at the place is the chain's: chose chain": 38,
+  "decoded word at the place is the chain's: chose draft": 7,
+  "decoded word at the place is the chain's: chose no side": 4,
+  "decoded word at the place is the draft's: chose chain": 8,
+  "decoded word at the place is the draft's: chose draft": 4,
+  "decoded word at the place is the draft's: chose no side": 4
+ },
+ "all | q4_german | by the word at the place": {
+  "decoded word at the place is neither: chose chain": 27,
+  "decoded word at the place is neither: chose draft": 2,
+  "decoded word at the place is neither: chose no side": 25,
+  "decoded word at the place is the chain's: chose chain": 15,
+  "decoded word at the place is the chain's: chose draft": 4,
+  "decoded word at the place is the chain's: chose no side": 30,
+  "decoded word at the place is the draft's: chose chain": 6,
+  "decoded word at the place is the draft's: chose no side": 10
+ },
+ "all | q4_ink | by the word at the place": {
+  "decoded word at the place is neither: chose chain": 2,
+  "decoded word at the place is neither: chose no side": 52,
+  "decoded word at the place is the chain's: chose chain": 2,
+  "decoded word at the place is the chain's: chose draft": 2,
+  "decoded word at the place is the chain's: chose no side": 45,
+  "decoded word at the place is the draft's: chose chain": 1,
+  "decoded word at the place is the draft's: chose draft": 1,
+  "decoded word at the place is the draft's: chose no side": 14
+ },
+ "endings, could share signs | at the place": {
+  "place resolved: the decoded word there is neither word": 13,
+  "place resolved: the decoded word there is the chain's": 14,
+  "place resolved: the decoded word there is the draft's": 10,
+  "place unresolved": 11,
+  "the chain's word is in the decoded row: at the place": 14,
+  "the chain's word is in the decoded row: place unresolved": 6,
+  "the draft's word is in the decoded row: at the place": 10,
+  "the draft's word is in the decoded row: place unresolved": 4
+ },
+ "endings, could share signs | the referee of H39 | by the word at the place": {
+  "decoded word at the place is neither: chose chain": 6,
+  "decoded word at the place is neither: chose draft": 2,
+  "decoded word at the place is neither: chose no side": 5,
+  "decoded word at the place is the chain's: chose chain": 10,
+  "decoded word at the place is the chain's: chose draft": 2,
+  "decoded word at the place is the chain's: chose no side": 2,
+  "decoded word at the place is the draft's: chose chain": 4,
+  "decoded word at the place is the draft's: chose draft": 3,
+  "decoded word at the place is the draft's: chose no side": 3
+ },
+ "endings, could share signs | q4_german | by the word at the place": {
+  "decoded word at the place is neither: chose chain": 6,
+  "decoded word at the place is neither: chose draft": 1,
+  "decoded word at the place is neither: chose no side": 6,
+  "decoded word at the place is the chain's: chose chain": 3,
+  "decoded word at the place is the chain's: chose draft": 1,
+  "decoded word at the place is the chain's: chose no side": 10,
+  "decoded word at the place is the draft's: chose chain": 4,
+  "decoded word at the place is the draft's: chose no side": 6
+ },
+ "endings, could share signs | q4_ink | by the word at the place": {
+  "decoded word at the place is neither: chose no side": 13,
+  "decoded word at the place is the chain's: chose no side": 14,
+  "decoded word at the place is the draft's: chose chain": 1,
+  "decoded word at the place is the draft's: chose draft": 1,
+  "decoded word at the place is the draft's: chose no side": 8
+ },
+ "endings, apart | at the place": {
+  "place resolved: the decoded word there is neither word": 11,
+  "place resolved: the decoded word there is the chain's": 9,
+  "place resolved: the decoded word there is the draft's": 3,
+  "the chain's word is in the decoded row: at the place": 9,
+  "the draft's word is in the decoded row: at the place": 3,
+  "the draft's word is in the decoded row: elsewhere on the row": 1
+ },
+ "endings, apart | the referee of H39 | by the word at the place": {
+  "decoded word at the place is neither: chose chain": 8,
+  "decoded word at the place is neither: chose draft": 3,
+  "decoded word at the place is the chain's: chose chain": 7,
+  "decoded word at the place is the chain's: chose draft": 1,
+  "decoded word at the place is the chain's: chose no side": 1,
+  "decoded word at the place is the draft's: chose chain": 1,
+  "decoded word at the place is the draft's: chose draft": 1,
+  "decoded word at the place is the draft's: chose no side": 1
+ },
+ "endings, apart | q4_german | by the word at the place": {
+  "decoded word at the place is neither: chose chain": 6,
+  "decoded word at the place is neither: chose draft": 1,
+  "decoded word at the place is neither: chose no side": 4,
+  "decoded word at the place is the chain's: chose chain": 3,
+  "decoded word at the place is the chain's: chose no side": 6,
+  "decoded word at the place is the draft's: chose chain": 2,
+  "decoded word at the place is the draft's: chose no side": 1
+ },
+ "endings, apart | q4_ink | by the word at the place": {
+  "decoded word at the place is neither: chose no side": 11,
+  "decoded word at the place is the chain's: chose chain": 1,
+  "decoded word at the place is the chain's: chose no side": 8,
+  "decoded word at the place is the draft's: chose no side": 3
+ },
+ "others | at the place": {
+  "place resolved: the decoded word there is neither word": 30,
+  "place resolved: the decoded word there is the chain's": 26,
+  "place resolved: the decoded word there is the draft's": 3,
+  "place unresolved": 3,
+  "the chain's word is in the decoded row: at the place": 26,
+  "the chain's word is in the decoded row: place unresolved": 1,
+  "the draft's word is in the decoded row: at the place": 3,
+  "the draft's word is in the decoded row: elsewhere on the row": 2
+ },
+ "others | the referee of H39 | by the word at the place": {
+  "decoded word at the place is neither: chose chain": 18,
+  "decoded word at the place is neither: chose draft": 8,
+  "decoded word at the place is neither: chose no side": 4,
+  "decoded word at the place is the chain's: chose chain": 21,
+  "decoded word at the place is the chain's: chose draft": 4,
+  "decoded word at the place is the chain's: chose no side": 1,
+  "decoded word at the place is the draft's: chose chain": 3
+ },
+ "others | q4_german | by the word at the place": {
+  "decoded word at the place is neither: chose chain": 15,
+  "decoded word at the place is neither: chose no side": 15,
+  "decoded word at the place is the chain's: chose chain": 9,
+  "decoded word at the place is the chain's: chose draft": 3,
+  "decoded word at the place is the chain's: chose no side": 14,
+  "decoded word at the place is the draft's: chose no side": 3
+ },
+ "others | q4_ink | by the word at the place": {
+  "decoded word at the place is neither: chose chain": 2,
+  "decoded word at the place is neither: chose no side": 28,
+  "decoded word at the place is the chain's: chose chain": 1,
+  "decoded word at the place is the chain's: chose draft": 2,
+  "decoded word at the place is the chain's: chose no side": 23,
+  "decoded word at the place is the draft's: chose no side": 3
  }
 }

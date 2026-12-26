@@ -16261,3 +16261,39 @@ moves by any of the three.
 * **Tests in a fresh checkout** (note 56-places).  A local clone ran 286 of 287: one test read labels built from
   the supplied files, which are not in git.  It now skips that part with a line saying so; 288 of 288 here and
   in the clone (with the caveat that the interpreter of this machine has `/project/src` on its path).
+
+## While the last reader of H62 works: two points of the adviser's notes closed (26 Dec 2026, 20:47 UTC)
+
+**Letter questions that show the same row** (note 52-letter-sites).  `scripts/ms1927/letters.py` puts two
+questions whose rows overlap into different judge folders wherever rows are printed as typed
+(`judge_folders`; blind packets are unchanged).  Test on invented rows in `tests/test_letters.py`.
+
+**A spelling on the row is not yet the word at the place** (notes 59-h39/occurrence and 71-layout, "For Alice on
+H39 and H55").  `scripts/h39_upstream.py` now says, for every located place, whether the row is located by a
+unique best line or by a tie (`tied`), and which decoded word stands *at the place*: the packet's row is aligned
+with the decoded row twice, once with each of the two words at the marked place; the place is resolved when both
+alignments pair it with the same decoded word (`position`).  Test on invented rows in
+`tests/test_h39_exchange.py`.  Run on the private packets with the same inputs as before; the script prints
+counts only.  The earlier tables are reproduced unchanged (checked key by key against the two published JSON
+files); the new ones are added to them.
+
+* Rows: 133 located, 129 by a unique best line, 4 by a tie; 2 not located.
+* Places (133 located): the decoded word at the place is the chain's at 49, the draft's at 16, neither word at
+  54; 14 unresolved.  Of the 56 places where the chain's word is somewhere in the decoded row it is at the place
+  at 49 and unresolved at 7; of the 23 with the draft's word, at the place 16, elsewhere on the row 3,
+  unresolved 4.  The bin "endings, could share signs" holds 11 of the 14 unresolved places.
+* The referee of H39, where the chain's word is at the place (49): chain 38, draft 7, no side 4.  Where it is not
+  (the draft's word or neither, 70 places): chain 40, draft 17.  The adviser's German arm at those 70: chain 33,
+  draft 2.
+
+So about half of the referee's choices of the chain's word are at places where the first reading already had
+that word at that place: there the choice is the reading's own history, not a second witness, as the adviser
+said.  At the other places the preference for the chain's word remains (40 to 17), so it is not only an echo of
+the first reading.  Whether it is an echo of what the later stages and the referee share as models, this cannot
+say; only a reader who is not one of those models can (the H55 sheet, which waits for a human reader).  The same
+two functions are to be applied to that sheet before it is scored.  Written up in
+`annotations/ms1927/exchange_h39/RESULTS_q4.md` (new section), aggregates only.
+
+Also for the loop: `scholar_loop.py` reads a section of open matters written as a list of points (the 1927 list
+has its section (b) in that form: 6 items; 1934: 8 items), and an argued item that names no page takes the pages
+of the result lines it cites.  Both tested; the seven folders of 1929/30 come out with the same units as before.
