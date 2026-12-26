@@ -32,18 +32,22 @@ Look at images with your file-reading tool.
 * `other/pageNNN/` (where there is one): a page outside your unit that a question names for comparison, with its
   `text.md`, `overview.jpg` and `rows/`.  Cuttings of those pages are left out of the gallery, like your own.
 * `title.md`, `NOTE.md` (if there is one), `whole.md` (the whole manuscript as the chain reads it: context, with
-  the same errors), `notation/` (how he writes letters and signs in formulas; read `notation.md`), `sigla.png`.
+  the same errors), `notation/` (how he writes letters and signs in formulas; read `notation.md`), and `sigla.png` where your
+  folder has one.
 * `pageNNN/text.md`: your pages, one line a row, every token numbered: `r07 | 1:wenn 2:man 3:$a+b=c$ 4:hat? ~~alt~~ 5:¤`.
   `r07.4` names token 4 of row 7.  `$…$` a typed formula, `¤` a formula nobody read, `wort?` / `[wort?]` the
   chain's own doubts, `~~…~~` struck out on the paper (no number).  `pageNNN/overview.jpg` (the whole photograph
-  with the rows framed), `sheet_…png`, `rows/rNN_a` (and `_b`): the photographs.
+  with the rows framed), `sheet_…png`, `rows/rNN_a` (and `_b`): the photographs (`.png` or `.jpg`, as your
+  folder has them).
 * `pageNNN/check/rNN.png`: the check sheet of a row: the row, and under it for every word of the reading of three
   letters and more up to three cuttings of the same word from other pages (label ending in `*`: from another
   manuscript of his; `–`: no cutting).
-* `gallery/index.json` (and `gallery2/index.json`): spelling (lower case, letters only) → files of cuttings, in
-  `gallery/` from other pages of this manuscript, in `gallery2/` from the other.  `tools/compare.py`:
+* `gallery/index.json` (and `gallery2/index.json` where your folder has a `gallery2/`): spelling (lower case,
+  letters only) → files of cuttings, in `gallery/` from other pages of this manuscript, in `gallery2/` from the
+  other.  A word may have no cutting at all: then compare its parts with words that share them, and say so.
+  `tools/compare.py` (give the row file with the ending it has):
 
-      /project/rocm-venv/bin/python -I -B tools/compare.py look.png pageNNN/rows/r07_a.png 0.30 0.55 wort1 wort2 wort3
+      /project/rocm-venv/bin/python -I -B tools/compare.py look.png pageNNN/rows/r07_a.jpg 0.30 0.55 wort1 wort2 wort3
 
   puts the piece of the row between 30 % and 55 % of its width, enlarged, above all cuttings of each candidate
   word.  The cuttings were cut by a machine: one may be shifted or carry a piece of a neighbour, and one in twenty
