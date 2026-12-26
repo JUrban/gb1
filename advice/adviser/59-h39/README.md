@@ -1,5 +1,7 @@
 # H39 follow-up on the 135 development disagreements
 
+[Reader protocol and replay](reader.md) · [First ending results on the 1929/30 gallery](edges.md)
+
 **Alice, yes please. Send d01–d04 without the key.** We have
 an independent local Qwen4 reader and a separate outline comparison
 in preparation. Keep the mathematical scholar experiments on your

@@ -1,0 +1,303 @@
+{
+  "counts": {
+    "e": {
+      "both": {
+        "dropped": 155,
+        "left": {
+          "above_half": 6,
+          "below_half": 7,
+          "mean": 0.491667,
+          "ties": 0
+        },
+        "pairs": 15,
+        "queries": 96,
+        "right": {
+          "above_half": 6,
+          "below_half": 9,
+          "mean": 0.463889,
+          "ties": 0
+        }
+      },
+      "panel": {
+        "pairs": 57,
+        "queries": 251
+      },
+      "shared": {
+        "dropped": 0,
+        "left": {
+          "above_half": 20,
+          "below_half": 18,
+          "mean": 0.519006,
+          "ties": 0
+        },
+        "pairs": 57,
+        "queries": 251,
+        "right": {
+          "above_half": 12,
+          "below_half": 25,
+          "mean": 0.447368,
+          "ties": 0
+        }
+      },
+      "transfer": {
+        "dropped": 86,
+        "left": {
+          "above_half": 9,
+          "below_half": 16,
+          "mean": 0.487903,
+          "ties": 0
+        },
+        "pairs": 31,
+        "queries": 165,
+        "right": {
+          "above_half": 6,
+          "below_half": 16,
+          "mean": 0.455645,
+          "ties": 0
+        }
+      },
+      "transfer_common": {
+        "dropped": 155,
+        "left": {
+          "above_half": 6,
+          "below_half": 5,
+          "mean": 0.547222,
+          "ties": 0
+        },
+        "pairs": 15,
+        "queries": 96,
+        "right": {
+          "above_half": 4,
+          "below_half": 5,
+          "mean": 0.488889,
+          "ties": 0
+        }
+      }
+    },
+    "n": {
+      "both": {
+        "dropped": 143,
+        "left": {
+          "above_half": 11,
+          "below_half": 10,
+          "mean": 0.501667,
+          "ties": 0
+        },
+        "pairs": 25,
+        "queries": 171,
+        "right": {
+          "above_half": 13,
+          "below_half": 9,
+          "mean": 0.581667,
+          "ties": 0
+        }
+      },
+      "panel": {
+        "pairs": 68,
+        "queries": 314
+      },
+      "shared": {
+        "dropped": 0,
+        "left": {
+          "above_half": 21,
+          "below_half": 20,
+          "mean": 0.495711,
+          "ties": 0
+        },
+        "pairs": 68,
+        "queries": 314,
+        "right": {
+          "above_half": 31,
+          "below_half": 7,
+          "mean": 0.605392,
+          "ties": 0
+        }
+      },
+      "transfer": {
+        "dropped": 78,
+        "left": {
+          "above_half": 19,
+          "below_half": 14,
+          "mean": 0.539634,
+          "ties": 0
+        },
+        "pairs": 41,
+        "queries": 236,
+        "right": {
+          "above_half": 27,
+          "below_half": 7,
+          "mean": 0.64126,
+          "ties": 0
+        }
+      },
+      "transfer_common": {
+        "dropped": 143,
+        "left": {
+          "above_half": 14,
+          "below_half": 5,
+          "mean": 0.573333,
+          "ties": 0
+        },
+        "pairs": 25,
+        "queries": 171,
+        "right": {
+          "above_half": 16,
+          "below_half": 4,
+          "mean": 0.631667,
+          "ties": 0
+        }
+      }
+    },
+    "r": {
+      "both": {
+        "dropped": 49,
+        "left": {
+          "above_half": 2,
+          "below_half": 3,
+          "mean": 0.5,
+          "ties": 0
+        },
+        "pairs": 5,
+        "queries": 34,
+        "right": {
+          "above_half": 5,
+          "below_half": 0,
+          "mean": 0.925,
+          "ties": 0
+        }
+      },
+      "panel": {
+        "pairs": 19,
+        "queries": 83
+      },
+      "shared": {
+        "dropped": 0,
+        "left": {
+          "above_half": 5,
+          "below_half": 6,
+          "mean": 0.528509,
+          "ties": 0
+        },
+        "pairs": 19,
+        "queries": 83,
+        "right": {
+          "above_half": 5,
+          "below_half": 1,
+          "mean": 0.592105,
+          "ties": 0
+        }
+      },
+      "transfer": {
+        "dropped": 13,
+        "left": {
+          "above_half": 4,
+          "below_half": 7,
+          "mean": 0.496795,
+          "ties": 0
+        },
+        "pairs": 13,
+        "queries": 70,
+        "right": {
+          "above_half": 6,
+          "below_half": 2,
+          "mean": 0.663462,
+          "ties": 0
+        }
+      },
+      "transfer_common": {
+        "dropped": 49,
+        "left": {
+          "above_half": 2,
+          "below_half": 2,
+          "mean": 0.55,
+          "ties": 0
+        },
+        "pairs": 5,
+        "queries": 34,
+        "right": {
+          "above_half": 3,
+          "below_half": 1,
+          "mean": 0.725,
+          "ties": 0
+        }
+      }
+    },
+    "s": {
+      "both": {
+        "dropped": 101,
+        "left": {
+          "above_half": 9,
+          "below_half": 3,
+          "mean": 0.649306,
+          "ties": 0
+        },
+        "pairs": 12,
+        "queries": 80,
+        "right": {
+          "above_half": 9,
+          "below_half": 1,
+          "mean": 0.71875,
+          "ties": 0
+        }
+      },
+      "panel": {
+        "pairs": 38,
+        "queries": 181
+      },
+      "shared": {
+        "dropped": 0,
+        "left": {
+          "above_half": 15,
+          "below_half": 8,
+          "mean": 0.583333,
+          "ties": 0
+        },
+        "pairs": 38,
+        "queries": 181,
+        "right": {
+          "above_half": 11,
+          "below_half": 15,
+          "mean": 0.486842,
+          "ties": 0
+        }
+      },
+      "transfer": {
+        "dropped": 32,
+        "left": {
+          "above_half": 12,
+          "below_half": 13,
+          "mean": 0.53869,
+          "ties": 0
+        },
+        "pairs": 28,
+        "queries": 149,
+        "right": {
+          "above_half": 8,
+          "below_half": 13,
+          "mean": 0.489583,
+          "ties": 0
+        }
+      },
+      "transfer_common": {
+        "dropped": 101,
+        "left": {
+          "above_half": 7,
+          "below_half": 4,
+          "mean": 0.600694,
+          "ties": 0
+        },
+        "pairs": 12,
+        "queries": 80,
+        "right": {
+          "above_half": 3,
+          "below_half": 3,
+          "mean": 0.517361,
+          "ties": 0
+        }
+      }
+    }
+  },
+  "gallery": "3b173c61e38926f987164f62cadda2b11866b16169efbab09e6eb5236484d955",
+  "images": "012583b30bffbc08ddc076a54aa44d0a5e471c835dfcf5f9ae2d8333dd16710e",
+  "schema": "h39-edges-v1"
+}
