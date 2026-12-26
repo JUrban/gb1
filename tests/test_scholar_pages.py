@@ -37,3 +37,13 @@ def test_formula_answers_are_read_with_their_numbers(tmp=None):
         open(f"{d}/expectations.tsv", "w", encoding="utf-8").write("F2\t$a+b$\tthe sum is meant\n")
         A = SP.formula_answers(d); assert [(q["n"], q["verdict"], q["cert"]) for q in A] == [(1, "keep", 95), (2, "change", 70)]
         assert SP.doubts(d) == [dict(n=2, expected="$a+b$", reason="the sum is meant")]
+
+
+def test_a_compound_divided_otherwise_is_one_place_and_no_unpaired_word():
+    import difference_kinds as DK
+    K, _ = DK.kinds("die grössenreihe ist stetig".split(), "die grössen reihe ist stetig".split())
+    assert dict(K) == {"division": 1}
+    K, _ = DK.kinds("von den axiomen der addition".split(), "vonden axiomen der addition".split())
+    assert dict(K) == {"division": 1}
+    K, _ = DK.kinds("wir zeigen nun dass es gilt".split(), "wir zeigten nun auch dass er gilt".split())
+    assert dict(K) == {"another form (same first four letters)": 1, "word only the reading has": 1, "another word": 1}

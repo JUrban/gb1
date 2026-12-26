@@ -1,0 +1,26 @@
+F1	keep	$\dots$	97	After 1 2 3 2 3 stand four dots on the line, nothing else.	The cycle 2 3 goes on; "and so on" is all that is needed.
+F2	keep	$n'$	98	A plain n with a separate slanting prime, underlined together with the word before it.	The function whose inverse 3) makes unique is the successor n'.
+F3	keep	$\dots -3', -2', -1' \; 0', 1', 2', 3' \dots,$	94	Dots, -3', -2', -1', then a wide gap without a comma, 0', 1', 2', 3', dots and a comma; minus signs and all seven primes are plain.	The second row without beginning is needed and is given; the comma I expected after -1' is not in the ink.
+F4	keep	$\dots$	97	After 4 and a comma stand five dots on the line.	The ordinary number row goes on without end.
+F5	keep	$a+b$	98	a, plus, and a b with a tall loop.	The sum is the example of a recursive definition.
+F6	keep	$a+1$	98	a, plus, and a 1 with an upstroke, no prime.	Start of the recursion, a+1.
+F7	keep	$a'$	98	a with a prime, then a full stop.	a+1 has to mean the successor of a.
+F8	keep	$a+n'$	98	a + n with the prime directly on the n, no bracket.	The recursion rule needs the successor in the second term.
+F9	keep	$(a+n)'$	98	Bracket round a+n, the prime stands outside and above the closing bracket.	The value has to be the successor of the whole sum.
+F10	keep	$a$	97	A single a at the start of the inserted row, closed bowl and foot stroke.	a is the fixed first term of the sum.
+F11	keep	$n$	97	A letter of two arches, the same as the n in r14; the m in r17 has three.	The induction starts with n = 1.
+F12	keep	$a+1$	98	a + 1 with a plain 1.	For n = 1 the sum a+1 is defined by the first rule.
+F13	keep	$a+m$	97	The letter after the plus has three arches, so m and not n.	The induction hypothesis is for m, which the next clause takes up.
+F14	keep	$k$	97	A k with tall stem and small loop.	k names the number after m and returns in r18 and r19.
+F15	keep	$m$	97	Three arches, the same letter as in a+m.	k is the successor of the m of the hypothesis.
+F16	keep	$(m')$	97	Bracket, m of three arches, prime inside the closing bracket.	Explains k as m'.
+F17	keep	$k$	97	The same k as in r17.	By 3) k determines its predecessor.
+F18	keep	$m$	97	Three arches, m.	The predecessor determined by k is m.
+F19	keep	$a+n'$	95	After the plus one sign is blotted out, then follows n of two arches with a prime; nothing legible is left under the blot.	The general rule is quoted, so n' is right here.
+F20	keep	$(a+n)'$	95	Bracket, a + n of two arches (a small dot after it), bracket, prime outside.	Other side of the general rule, the same n as in the formula before.
+F21	keep	$a+k$	97	a + k, the k with its tall stem.	The value sought is that for k = m'.
+F22	keep	$(a+m)'$	97	The letter after the plus has three arches; the prime stands outside the bracket.	The rule for n = m gives a+k = (a+m)'.
+F23	keep	$a \cdot 1$	97	a, dot on the line, 1.	Start of the recursion for the product.
+F24	keep	$a$	97	a with a full stop, no prime.	a times 1 has to be a.
+F25	keep	$a \cdot n'$	97	a, dot, n with the prime on the n.	The rule needs the successor as second factor.
+F26	keep	$a \cdot n + a$	97	a, dot, n, plus, a; no prime, and the last letter has the closed bowl of a.	a·n' = a·n + a, the added term is a as needed.

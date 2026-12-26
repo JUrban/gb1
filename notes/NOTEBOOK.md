@@ -12309,3 +12309,44 @@ that is not as the draft has it.
 C10_TL2), sums only.  *Rule:* 5 or more exact formulas gained net there: the stage goes on the notebook's pages
 with formulas, the cost stated before the first reader starts.  No net gain in A, or more broken than repaired
 in A or B: closed for the notebook's formulas, on a measurement.  Estimated cost of A 100 to 130 thousand tokens.
+
+## H30 result, step A: the reader keeps all 73 formulas of pages 6 and 7, and the seven that differ from the draft are not the reading's errors (26 Dec 2026, 05:49)
+
+One Opus reader (`sf_f01`; 93,195 tokens for both steps; 42 tool calls; no path outside its folder; argument
+unchanged after the photographs were issued; it joined its notes to the typed formulas with a small script of
+its own inside its folder and said so).  `scholar_pages.py fscore`:
+
+| | |
+|---|---|
+| step 1: formulas doubted before the ink | 1 of 73 (a comma), at a formula that is not as the draft has it |
+| decisions after the ink: keep / change / open | 73 / 0 / 0 |
+| kept: typed as the draft has it / otherwise | 63 / 10 |
+| draft's formulas symbol for symbol, before and after | 63 of 70 |
+
+*Against the registration.*  Two of the four formulas typed otherwise than the draft made exact: 0, **not met**;
+none of the 63 broken, met.  No net gain in step A: by the rule the reader is closed for the notebook's formulas
+and step B is not run.
+
+*What the seven are* (development pages; the scorer's list, the reader's notes and the mathematics, read by me).
+Three count as not read because the scorer did not pair them: the three laws at the head of page 7 stand in the
+reading, symbol for symbol.  One is typing: the draft has `-3^1` where the reading has the primes the ink
+shows.  One is a bracket round `m'` that the ink has.  One is the draft's single formula, which the reading
+has as two.  One differs in substance: where the reading has `a'+c=a'` the draft has `c'` on the right; the
+row says what `a'<a'` would mean and goes on "then `c+a'=a'`, `(c+a)'=a'`, `c+a=a`", which follows from the
+reading's formula and not from the draft's, and the reader saw the prime on the last a.  So on these two pages
+no formula of the reading is wrong that I can find, and "63 of 70" is a count of typing, pairing and one slip of
+the draft.  The same warning applies to the 130 of 160 on the held-back blocks, which I cannot read one by one.
+
+*What the word differences on the notebook are made of* (`scripts/ms1927/difference_kinds.py`, the nine
+development blocks, 2,195 words of the draft, 264 differences after the second pass): 77 another word, 72
+another form of the same word, 19 where one word contains the other, 14 places where the same ink is divided
+otherwise (grössen reihe and grössenreihe; with their unpaired halves 28 of the 264), 42 words only the reading
+has, 26 words of the draft without partner.  Another word at 77 of 2,195 is 3.5 in 100; on the blind folds of
+1929/30 it was 122 of 2,762, 4.4 in 100.  By that class the notebook is read no worse than the manuscript the
+recogniser was trained on; what makes its count higher is forms, division and the words only one side has.
+
+*Where this leaves the reader who follows the argument.*  Four tests since yesterday, one result: H27 (words,
+1929/30) 2 repaired of 63 differences, H28 (every word against cuttings) 1 of 63, H29 (words, notebook) 2 of
+96, H30 (formulas, notebook) 0 changed of 73 with nothing found wrong; no word or formula broken anywhere; 0.66
+million tokens.  The reader is sound and has almost nothing to do after the chain's own passes.  I do not run
+it over the notebook or the 1934 manuscript.

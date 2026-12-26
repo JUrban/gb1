@@ -1,5 +1,5 @@
 {
- "what": "Three tests of a reasoning reader for words: two on pages of 1929/30 the recogniser had not seen (8, 9, 41, 42), one on development pages of the 1927 notebook (2, 3, 8, 9). Not a stage of the chain: none met its registered expectation.",
+ "what": "Four tests of a reasoning reader after the chain's own passes: words on pages of 1929/30 the recogniser had not seen (W1, V1), words and formulas on development pages of the 1927 notebook (N1, N2). Not a stage of the chain: none met its registered expectation; no word or formula was broken in any of them.",
  "input_reading": "gb1 chain v3, blind fold reading: recogniser A1 fold models (CPU) -> text pass (claude-opus-5-6, no image) -> image pass (claude-opus-5-6, image and gallery)",
  "runs": {
   "W1": {
@@ -30,10 +30,22 @@
    "tokens": 194916,
    "result": "96 -> 94 words that differ from the working draft, of 883 (2 repaired, 0 broken)",
    "scoring": "scripts/ms1927/scholar_pages.py score"
+  },
+  "N2": {
+   "notebook": "H30",
+   "manuscript": "1927 notebook, development pages 6 and 7 (run LAY after the second pass)",
+   "object": "formulas",
+   "design": "argument and doubts without a photograph, frozen; then every formula in the ink with the collator's row images and the notation sheets; keep, change or open",
+   "brief": "config/scholar_formulas.md",
+   "reader": "claude-opus-5-6",
+   "sessions": 1,
+   "tokens": 93195,
+   "result": "73 formulas kept, none changed or left open; the draft's formulas symbol for symbol 63 of 70 before and after",
+   "scoring": "scripts/ms1927/scholar_pages.py fscore"
   }
  },
  "gallery": "word cuttings of 1929/30 from pages outside the fold, the six test pages and the four target pages",
  "scoring": "scripts/scholar_words.py score / kinds, against the expert transcription; changes at certainty 60 or more",
- "tokens_total": 562613,
+ "tokens_total": 655808,
  "not_in_this_folder": "photograph cuttings and packets (data/scholar/W1, V1; derived, not in git)"
 }

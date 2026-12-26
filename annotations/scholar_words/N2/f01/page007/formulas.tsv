@@ -1,0 +1,47 @@
+F1	keep	$a+(b+c)=(a+b)+c \quad (c)$	96	a+(b+c) = (a+b)+c with both pairs of brackets, at the right (c); the c has a hooked top.	Associativity goes through by induction on c.
+F2	keep	$1+a=a+1 \quad (a)$	97	After a blotted sign stands 1+a = a+1, at the right (a) with closed bowl.	Induction on a gives the start for commutativity.
+F3	keep	$a+b=b+a \quad (a)$	96	a+b = b+a, at the right a letter in brackets with bowl and foot, so (a) and not (b) or (c).	Induction on a goes through with the two laws before.
+F4	keep	$a\cdot(b+c)=a\cdot b+a\cdot c \quad (c)$	97	a·(b+c) = a·b+a·c, dots and plus signs distinct, at the right (c).	Distributivity by induction on c goes through.
+F5	keep	$a\cdot(b\cdot c)=(a\cdot b)\cdot c \quad (c)$	95	Dots in both brackets, no plus; the second closing bracket touches the dot before c; at the right a heavy (c).	Associativity of the product by induction on c, with the law before.
+F6	keep	$1\cdot a=a\cdot 1 \quad (a)$	97	1·a = a·1 with dots, at the right (a).	Start for commutativity of the product, induction on a.
+F7	keep	$a'b=a\cdot b+b \quad (b)$	96	Prime on the first a, no dot between a' and b; right side a·b+b; at the right (b) with tall loop.	Induction on b goes through and the added term must be b.
+F8	keep	$a\cdot b=b\cdot a \quad (a)$	97	a·b = b·a, at the right (a) with closed bowl.	Induction on a goes through with the two laws before.
+F9	keep	$(b+c)a=b\cdot a+c\cdot a$	96	(b+c)a without a dot, then b·a + c·a; the c is hooked and open.	Follows directly from distributivity and commutativity.
+F10	keep	$a$	97	Closed bowl and foot stroke, a.	a is the smaller number.
+F11	keep	$b$	97	Tall loop, b.	b is the greater number.
+F12	keep	$b$	97	Tall loop, b.	Converse way of speaking, b greater than a.
+F13	keep	$a$	97	Closed bowl, a.	Converse way of speaking, b greater than a.
+F14	keep	$c$	95	An open hook with a heavy top, c, as in a+c = b below.	The number c is the difference in a+c = b.
+F15	keep	$a+c=b$	97	a + c = b, the plus and the open c are plain.	The condition that defines a smaller than b.
+F16	keep	$a<b$	98	a, an open angle to the right, b; no stroke under the angle.	The notation introduced is a<b.
+F17	keep	$a<b$	97	a, angle, b.	First premise of transitivity.
+F18	keep	$b<c$	95	b, a flat heavy angle whose two strokes meet at the left, c; an equals sign would show two separate strokes.	Second premise, b<c.
+F19	keep	$a<c$	97	a, angle, hooked open c.	Conclusion of transitivity, a<c.
+F20	keep	$a<a$	97	a, angle, a; both letters have the closed bowl.	Irreflexivity, as page 8 repeats it.
+F21	keep	$1+c=c+1=c'$	96	1+c = c+1, a blotted sign, then = c with a separate prime.	1+c is the successor c', so it is not 1.
+F22	keep	$c'$	94	c with a short detached hook at its top and then one longer prime; the hook belongs to the letter, as in b<c in r17.	c' is the number said to differ from 1; a second prime would not fit the row before.
+F23	keep	$1<1$	97	1, angle, 1.	Start of the induction, not 1<1.
+F24	keep	$a<a$	97	After a struck-out piece stands a<a without primes.	Hypothesis of the induction step.
+F25	keep	$a'<a'$	97	A prime on each a, the angle between them.	The step goes to a'.
+F26	keep	$a'+c=a'$	97	Primes on the first and on the last a, none on the c.	What a'<a' would mean by the definition.
+F27	keep	$c+a'=a',\ (c+a)'=a'$	96	After a blotted a stands c+a' = a', comma, (c+a)' = a'; the prime of the second equation is outside the bracket.	Commutativity, then the rule for the sum.
+F28	keep	$c+a=a$	97	c+a = a without primes.	3) removes the primes on both sides.
+F29	keep	$a<a$	97	a, angle, a, full stop, no primes.	c+a = a says a<a, against the hypothesis.
+F30	keep	$n$	88	In the inserted loop a small letter of two arches with a heavy last stroke, close in shape to a shorthand sign.	"Induction on ..." needs the variable, and the sentence goes on with n.
+F31	keep	$n$	95	At the end of the row a letter of two arches, the n of page 6.	The sets considered are those that contain n.
+F32	keep	$a$	97	Closed bowl, a.	a is the divisor.
+F33	keep	$b$	97	Tall loop, b.	b is the number divided.
+F34	keep	$b$	97	Tall loop, b.	b is divisible by a.
+F35	keep	$a$	97	Closed bowl, a.	b is divisible by a.
+F36	keep	$a$	97	Closed bowl after the opening bracket, a.	a is the divisor of b.
+F37	keep	$b$	97	Tall loop before the closing bracket, b.	a is the divisor of b.
+F38	keep	$c$	95	An open hook with a heavy top, c.	c is the other factor in a·c = b.
+F39	keep	$a\cdot c=b$	97	a, a dot at half height, c, equals, b; no plus sign.	Divisibility is defined by the product, a·c = b.
+F40	keep	$a$	97	Closed bowl, a.	Reflexivity of divisibility.
+F41	keep	$a$	97	Closed bowl, a.	Reflexivity needs the same letter again.
+F42	keep	$a$	97	Closed bowl, a.	First premise, a divides b.
+F43	keep	$b$	97	Tall loop, b.	First premise, a divides b.
+F44	keep	$b$	97	Tall loop, b.	Second premise, b divides c.
+F45	keep	$c$	95	Open hook, c, followed by a small raised sign that belongs to the words.	Second premise, b divides c.
+F46	keep	$a$	96	Closed bowl, a.	Conclusion, a divides c.
+F47	keep	$c$	96	Open hook with a flat top stroke, c, full stop.	Conclusion, a divides c.

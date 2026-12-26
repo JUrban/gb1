@@ -1,0 +1,22 @@
+{
+ "counts": {
+  "formulas of the pages": 73,
+  "step 1: formulas doubted": 1,
+  "   not as the draft has it": 1,
+  "formulas answered": 73,
+  "decision: keep": 73,
+  "   keep: not as the draft has it": 10,
+  "   keep: typed as the draft has it": 63,
+  "draft formulas: n before": 70,
+  "draft formulas: n after": 70,
+  "draft formulas: exact before": 63,
+  "draft formulas: exact after": 63,
+  "draft formulas: unread before": 3,
+  "draft formulas: unread after": 3,
+  "draft formulas: wrong before": 65,
+  "draft formulas: wrong after": 65,
+  "draft formulas: symbols before": 318,
+  "draft formulas: symbols after": 318
+ },
+ "changes": []
+}
