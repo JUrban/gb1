@@ -138,9 +138,11 @@ def formula_support(c, group, content, links, rows):
             c[key + "_direct"] += j in links[i]
 
 
-def page(rows, dip):
+def page(rows, dip, *, first_only=False):
     """A frozen H34 input pair, no changes to the registered scorer or the readings."""
     layers = list(worker.LAYERS) if set(rows["layers"]) == set(worker.LAYERS) else []
+    if first_only:
+        layers = ["first"]
     official = worker.page(rows, dip, M, layers)
     ids, geometry, content = worker.bind(rows, dip, M)
     lines = {item["line"]: item for item in rows["lines"]}
@@ -158,7 +160,8 @@ def page(rows, dip):
             layout(result["layout"], lines[j]["layout"], regs, direct)
         if not layers:
             continue
-        formula_support(result["formula_marks"], g, content, links, lines)
+        if "final_ink" in layers:
+            formula_support(result["formula_marks"], g, content, links, lines)
         visible = [
             (w, links[i]) for i in g.regions for w in M.V.retain([content[i]])[0]
         ]
@@ -205,7 +208,7 @@ def page(rows, dip):
             )
         for key in ("components", "retained", "words", "matched", "mandatory"):
             require(result[tag][key] == official[tag][key], "word mismatch")
-    if layers:
+    if "final_ink" in layers:
         for key in (
             "components",
             "components_not_paired",
