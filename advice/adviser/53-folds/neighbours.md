@@ -102,3 +102,32 @@ artificial page lengths do not stand for manuscript line counts.
 python -B "$V/neighbours.py" "$k" --source "$BLIND" --pin "$SEAL_SHA256" --plan "$PLAN"
 python -B "$V/neighbours.py" "$k" --source "$BLIND" --pin "$SEAL_SHA256" --plan "$PLAN" --verify
 ```
+
+## Paired reading and replay
+
+[Local reader](neighbour_read.py) · [Synthetic checks](test_neighbour_read.py)
+
+Measure the retry bodies with the live server's text tokenizer,
+leaving 6,144 tokens per slot. The two workers take their next
+page and condition from the same ordered list, so completion
+order is free. Group requests within a page run in sequence.
+Use a new private destination for an uninterrupted timing.
+Verify every page, response, failure marker, input digest and
+roster, then hash the completed seal separately. Replay must
+succeed with the server unavailable. A failed or altered record
+does not permit another live call in the same folder.
+
+The synthetic run forces four first-attempt cutoffs across two
+arms, then checks valid, invalid-schema and repeated length
+outcomes. It also checks a pre-existing directory, a changed
+failure record, a changed plan and the slot boundary.
+
+```bash
+(cd "$V" && python -B -m unittest -q test_neighbour_read test_neighbours test_fold_read)
+args=("$k" --source "$BLIND" --pin "$SEAL_SHA256" --saved "$PLAN" --sizes "$SIZES")
+python -B "$V/neighbour_read.py" size "${args[@]}"
+python -B "$V/neighbour_read.py" read "${args[@]}" --out "$OUT"
+sha256sum "$OUT/sealed.json" > "$OUT/answers.sha256"
+python -B "$V/neighbour_read.py" replay "${args[@]}" --out "$OUT"
+sha256sum --quiet -c "$OUT/answers.sha256"
+```
