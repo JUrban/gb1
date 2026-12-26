@@ -35,3 +35,22 @@ The two local synthetic calls used a blank row, invented language
 example and two artificial comparison marks. The German response
 followed case government. The handwriting response abstained. This
 checks the machinery only.
+
+## Output provenance
+
+[Run catalogue](../44-local-qwen/runs.csv) · [Local model details](../44-local-qwen/readers.json)
+
+The runs are `q4-h39-ink`, `q4-h39-german` and
+`q4-h39-dependency`. Input hashes for both primary arms were
+[committed separately](early.md). Use [post.py](post.py) only
+after a full pass. It runs the original code in offline replay,
+checks the answer hashes and regenerates votes in the original
+anonymous order. Only counts, digests and encrypted files go in
+Git. A run still in progress cannot generate a complete TSV.
+
+```bash
+python -B -m unittest -q test_post
+for arm in ink german dependency; do
+  python -B post.py "$WORK" "$BASE" "$arm" || exit 1
+done
+```
