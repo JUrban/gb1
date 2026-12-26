@@ -1,0 +1,113 @@
+{
+  "fallbacks": {
+    "short": 0,
+    "full": 0
+  },
+  "counts": {
+    "substitution": 110,
+    "emitted": 123,
+    "scored": 65,
+    "collision": 2,
+    "undeclared": 10,
+    "scored_undeclared": 6,
+    "preferred_category_diff": 0,
+    "preferred_sure_diff": 0,
+    "reversed_category_diff": 2,
+    "reversed_sure_diff": 2,
+    "inserted": 13,
+    "deleted": 13
+  },
+  "coverage": {
+    "unsupported": {
+      "emitted": 86,
+      "unscored": 37,
+      "undeclared": 7,
+      "n": 44,
+      "hits": 22,
+      "short_kept": 34
+    },
+    "supported": {
+      "emitted": 37,
+      "unscored": 21,
+      "undeclared": 3,
+      "n": 15,
+      "hits": 12,
+      "short_kept": 0
+    }
+  },
+  "main": {
+    "n": 59,
+    "hits": 34,
+    "groups": {
+      "unsupported": {
+        "hits": 22,
+        "n": 44
+      },
+      "supported": {
+        "hits": 12,
+        "n": 15
+      }
+    },
+    "scores": {
+      "short": {
+        "mean": 0.423746,
+        "brier": 0.254988
+      },
+      "constant": {
+        "mean": 0.459016,
+        "brier": 0.257931
+      },
+      "raw": {
+        "mean": 0.662712,
+        "brier": 0.214661
+      },
+      "table": {
+        "mean": 0.611875,
+        "brier": 0.242253
+      }
+    },
+    "qualified": false,
+    "vs_constant": {
+      "saving": 0.002944,
+      "ci95": [
+        -0.017914,
+        0.026105
+      ],
+      "redraws": 0,
+      "pages_with_changes": 19
+    }
+  },
+  "anchored": {
+    "n": 31,
+    "hits": 23,
+    "groups": {
+      "unsupported": {
+        "hits": 17,
+        "n": 25
+      },
+      "supported": {
+        "hits": 6,
+        "n": 6
+      }
+    },
+    "scores": {
+      "short": {
+        "mean": 0.414997,
+        "brier": 0.287199
+      },
+      "constant": {
+        "mean": 0.459016,
+        "brier": 0.27151
+      },
+      "raw": {
+        "mean": 0.685484,
+        "brier": 0.178468
+      },
+      "table": {
+        "mean": 0.607058,
+        "brier": 0.217364
+      }
+    },
+    "qualified": false
+  }
+}

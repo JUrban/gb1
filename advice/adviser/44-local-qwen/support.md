@@ -87,3 +87,46 @@ python -B "$D/support.py" fit --data "$DATA" --pilot "$RUN" --later "$NEXT" \
 cmp "$D/support-fit.json" "$WORK/fit.json"
 python -B "$D/support.py" test --data "$DATA" --packet "$FOLD1" --out "$SHORT" --gpu "$FULL"
 ```
+
+## Result on fold 1
+
+The short reading supported 15 of 59 scored edits with a declared
+certainty. **12 of those 15 were correct**, compared with 22 of 44
+without support. This 30-point difference clears the descriptive
+threshold. The fixed probabilities did poorly. Across all 59 they
+predicted 42.37% correct against 57.63% observed. The difference
+exceeds the ten-point limit.
+
+| Prediction | Mean | Brier | Brier on 31 anchored edits |
+|---|---:|---:|---:|
+| Smoothed by support | .423746 | .254988 | .287199 |
+| Pooled constant | .459016 | .257931 | .271510 |
+| Raw stated certainty | .662712 | .214661 | .178468 |
+| Existing table | .611875 | .242253 | .217364 |
+
+Lower Brier is better. The saving against the constant was .002944,
+with a whole-page interval of −.017914 to .026105. Nineteen pages
+contributed cases. The smoothed rule lost against both the raw
+declaration and the table. On anchored edits, 6/6 supported and
+17/25 unsupported were correct. Most supported examples are outside
+that small subset.
+
+The long reader emitted 123 changed words, including 13 insertions,
+and deleted 13 others. Ten emitted changes lacked a declaration, six
+on scored rows. The unsupported group included 37 changes outside
+scored rows and the supported group 21. The short forward reader
+retained the entire optical line in 34 of 44 scored unsupported
+cases and zero of 15 supported. Neither reader fell back.
+
+**Do not use these fitted probabilities.** Both readings use the same weights. The variation across
+panels gives little reason to treat the two readings as independent confidence
+votes. The raw declarations did best here but performed differently
+on the earlier panels. Leave the existing confidence display alone.
+
+[Full counts](support-test.json) · [Packet verification fix](selective1.md#page-binding-correction-before-scores)
+
+The offline check used the corrected scorer. Its first isolated
+launch lacked the historical pilot archive and stopped while
+reproducing the fit. Restoring that exact archive from the same
+Git revision reproduced the original fit. Both test replays then
+gave byte-identical counts. No predictions or thresholds changed.
