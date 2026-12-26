@@ -189,3 +189,10 @@ q4-shared-spans-eval,span-agreement,../53-folds/shared_spans_eval.py,05b7b92,192
 context-changes-v1,context-changes,context_delta.py,13c27c8,1927+1934,actual changes to parent fields and projections after complete review,,astra-sources-v1,parallel.md
 paired-notebooks-v1,notebook-primary,notebook_gate.py,a3c3a80,1927+1934,primary agreement with strict on the full physical inventory,,astra-1927-v1 astra-1934-v1 astra-1927-v1-context astra-1934-v1-context a1c-1927-v1 a1c-1934-v1 q4-1927-v1-strict q4-1934-v1-strict,paired-notebooks.md
 paired-visible-words,notebook-words,visible_eval.py,d9e4921,1927+1934,exact ordered words retained in both independent and revised readings against A1c and strict,,paired-notebooks-v1 astra-sources-v1,visible-words.md
+q4-cross-duration,image-repeatability,crossover_overlap.py,5d56e28,1929-30,independent recount of digest pairs and duration of client overlap,,q4-cross-paired,crossover.md
+astra-r56-text,astra,../56-reread/roster.py,01712eb,1929-30,Opus text method on 12 development images from the historical A1 + LMB folds,,,../56-reread/README.md
+astra-r56-look,astra,../56-reread/material.py,01712eb,1929-30,separate session checking Astra strict words against ink and external gallery in each fold,,astra-r56-text,../56-reread/README.md
+q4-r56-pilot-text,qwen4-q5,../56-reread/local_pass.py,b49ac3f,1929-30,Opus text method on 12 development images using full page context,2048,,../56-reread/README.md
+q4-r56-pilot-look,qwen4-q5,../56-reread/local_pass.py,b49ac3f,1929-30,Opus ink pass on 12 images with full guide and current page,2048,q4-r56-pilot-text,../56-reread/README.md
+q4-r56-extension-text,qwen4-q5,../56-reread/local_pass.py,b49ac3f,1929-30,Opus text method on other 63 development images,2048,,../56-reread/README.md
+q4-r56-extension-look,qwen4-q5,../56-reread/local_pass.py,b49ac3f,1929-30,Opus image review on other 63 development images,2048,q4-r56-extension-text,../56-reread/README.md
