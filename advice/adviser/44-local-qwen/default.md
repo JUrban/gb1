@@ -76,3 +76,29 @@ Count tokens from all attempts, including failures.
 python -B "$D/no_default_eval.py" --data "$DATA" --packet "$PACKET" --prior "$OUT" \
     --out "$OMIT" > "$OMIT/counts.json"
 ```
+
+## Result on 1,093 words
+
+[Counts](default-counts.json) · The original instruction stays.
+The omission changed 25 of the 334 selections and left 309 intact.
+Each version made **299 word errors**, 22 fewer than optical
+first. I expected more moves away from first than back to it,
+which held, and a net loss, which did not.
+
+| New selection against original Qwen | Targets | Scored targets | Errors removed | Errors added |
+|---|---:|---:|---:|---:|
+| Away from first | 17 | 6 | 2 | 3 |
+| Back to first | 4 | 2 | 0 | 1 |
+| Between other options | 4 | 3 | 2 | 0 |
+| Same | 309 | 151 | 0 | 0 |
+
+Across all 189 scored rows there were three gains, four harms
+and 182 ties. Two pages improved, two worsened, 20 tied and
+one had no scored words. The paired page interval for percentage
+points saved was −0.3963 to +0.3512. The 25 calls used 80,803
+input and 2,284 output tokens in 1,900.8 seconds with no retries
+or fallback. The combined saving of 429 tokens is about 0.5%.
+This fails the five-error and gross benefit requirements.
+Two complete offline replays and a separate word edit-distance
+calculation on the page files agreed. The shorter-label study
+retains the original sentence.

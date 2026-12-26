@@ -2,7 +2,7 @@
 
 [Shorter labels](compact-labels.md) · All 5,603 numbered options preserved with 17–27% fewer prompt tokens. CPU accuracy check queued.
 
-[Third-word control](h25.md) · Does a reader choose a supplied word when neither matches the outline?
+[Third-word control](h25.md#paired-results-on-the-56-sheets) · Opus chose a word in 3 of 32 neither cases, Sol in 6. Raising the confidence threshold left too few correct choices on ordinary cases.
 
 [Shorter decoder lists](fewer.md#no-fixed-prefix-qualified) · Dropping the last alternatives missed the retention or token goal on at least one panel at every length.
 
@@ -18,7 +18,7 @@
 
 [Independent outline comparison](h19.md) · Separate the effect of showing the target from preferences due to the two words and examples alone.
 
-[Default instruction](default.md) · Test one sentence while keeping all nine options, labels and positions fixed.
+[Default instruction](default.md#result-on-1093-words) · Removing one sentence changed 25 choices, fixed four word errors and introduced four.
 
 [Nine alternatives](beam-diversity.md#result-on-the-25-development-pages) · Wider word coverage still cost two errors in the best available complete lines. Keep the existing ranking.
 

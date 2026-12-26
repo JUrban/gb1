@@ -135,3 +135,5 @@ q4-labels,qwen4-cpu-choice,labels_reader.py,22925d5,1929-30,forward whole-line c
 sol-h25,sol-outlines,h25_packet.py,ff35794,1929-30,independent context in a new 56-sheet address space,,,h25.md
 q4-labels-paired,labels-paired,labels_eval.py,4c126a4,1929-30,word changes and timing for reversible replacements with shorter labels,,a1-forward2 q4-forward2 q4-labels,compact-labels.md
 sol-h25-public,sol-export,h25_sol.py,4c126a4,1929-30,public four-field export at the 56 set N addresses,,sol-h25,h25.md
+opus-h25,opus-outlines,annotations/outline_judge/BRIEF.md,ec45db1,1929-30,three fresh judge folders in the third-word trial,,,h25.md
+h25-agreement,outline-agreement,h25_score.py,106693f,1929-30,paired third-word substitutions and exact repeats against both prior runs,,sol-h25-public opus-h25 h19-agreement h20-agreement,h25.md

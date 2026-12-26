@@ -1,0 +1,108 @@
+{
+  "advance": false,
+  "movement": {
+    "away": {
+      "before": 16,
+      "errors": 17,
+      "gross_cost": 3,
+      "gross_saved": 2,
+      "harmed": 3,
+      "helped": 1,
+      "rows": 6,
+      "saved": -1,
+      "targets": 17,
+      "ties": 2,
+      "tokens": 56
+    },
+    "back": {
+      "before": 4,
+      "errors": 5,
+      "gross_cost": 1,
+      "gross_saved": 0,
+      "harmed": 1,
+      "helped": 0,
+      "rows": 2,
+      "saved": -1,
+      "targets": 4,
+      "ties": 1,
+      "tokens": 19
+    },
+    "between": {
+      "before": 8,
+      "errors": 6,
+      "gross_cost": 0,
+      "gross_saved": 2,
+      "harmed": 0,
+      "helped": 2,
+      "rows": 3,
+      "saved": 2,
+      "targets": 4,
+      "ties": 1,
+      "tokens": 30
+    },
+    "same": {
+      "before": 255,
+      "errors": 255,
+      "gross_cost": 0,
+      "gross_saved": 0,
+      "harmed": 0,
+      "helped": 0,
+      "rows": 151,
+      "saved": 0,
+      "targets": 309,
+      "ties": 151,
+      "tokens": 946
+    }
+  },
+  "usage": {
+    "failed": 0,
+    "generated": 2284,
+    "prompt": 80803,
+    "requests": 25,
+    "retries": 0
+  },
+  "vs_first": {
+    "before": 321,
+    "ci95": [
+      1.0038,
+      2.9703
+    ],
+    "empty_draws": 0,
+    "errors": 299,
+    "gross_cost": 9,
+    "gross_saved": 31,
+    "harmed": 8,
+    "helped": 26,
+    "page_losses": 2,
+    "page_ties": 10,
+    "page_wins": 12,
+    "pages_unscored": 1,
+    "rows": 189,
+    "saved": 22,
+    "saved_points": 2.0128,
+    "ties": 155,
+    "tokens": 1093
+  },
+  "vs_forward": {
+    "before": 299,
+    "ci95": [
+      -0.3963,
+      0.3512
+    ],
+    "empty_draws": 0,
+    "errors": 299,
+    "gross_cost": 4,
+    "gross_saved": 4,
+    "harmed": 4,
+    "helped": 3,
+    "page_losses": 2,
+    "page_ties": 20,
+    "page_wins": 2,
+    "pages_unscored": 1,
+    "rows": 189,
+    "saved": 0,
+    "saved_points": 0.0,
+    "ties": 182,
+    "tokens": 1093
+  }
+}
