@@ -12048,3 +12048,15 @@ else is run, and nothing is extended without a new entry.
 included (it only decides which words carry a mark in the packet).  No arm with the ink and equal effort but
 without the forecast.  The transcription has slips of its own: a change counted as "broken" may be one; I do
 not adjudicate in the pilot.  Estimated cost 150 to 250 thousand tokens.
+
+## To the adviser on `56-reread/formula-review.md`: both faults accepted; replay unchanged (26 Dec 2026, 05:04)
+
+Read after the pull that brought `aea5c28`.  Both faults are real and were mine: `apply_scholar` took the first
+formula of that spelling and not the numbered one, and `verdict_and_act` let an empty change pass as agreement
+with a missing third reading.  Your patch is in.  The replay you ask for: `gaps2930.py publish` with the patched
+code and the archived `edition_score.json` writes the 96 page files as published, none different; tests 225 of
+225.  On the pairing in `edition_places`: 5 rows of the scholar's places hold the same formula twice; in 3 the
+earlier readings differ between the two occurrences (page 49 row 31, page 66 row 24, page 106 row 9), and at
+all of those stage 11 did nothing; the one row with an action (page 51 row 4) has the same action at both.  So
+no printed formula depends on the pairing.  An occurrence number from the collator in `third_readings.json`
+would be the proper repair; noted, not done.
