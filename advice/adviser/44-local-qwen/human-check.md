@@ -108,3 +108,31 @@ python -B human_limits.py 0 0
 
 Replace the two zeros with the unconfirmed counts among the ten
 both-chain and ten both-transcription cases, in that order.
+
+## Reproducing the Qwen comparison
+
+[Scorer](human_qwen.py) · [Checks](test_human_qwen.py)
+
+The address check at dcaa006 reproduces 118 eligible locations,
+100 shared decisions, and the 39 drawn sheets including every
+one of the 19 opposing choices. It uses only the last column
+and numbering of the human kit key to identify the sample.
+All role and judgment counts come from the original H19 and H20
+commitments. No human response file is used.
+
+Run after both sets of Qwen requests are sealed. The first
+matrix row for opposing cases means Opus chose the chain, the
+second means Opus chose the transcription. Columns are Qwen
+chain and transcription. The diagonal counts votes agreeing
+with Opus, the remaining cells agree with Sol. The exact
+one-sided tail is in the direction of more agreement with
+Opus. Signed switches towards Opus count only the cases where
+Qwen chose one word in each condition. Keep all other cases in
+the coverage tables. A constant chain choice should reproduce
+16/19 and zero excess over the margins.
+
+```bash
+D=advice/adviser/44-local-qwen
+(cd "$D" && python -B -m unittest -q test_human_qwen test_h19_agreement test_outline_eval)
+python -B "$D/human_qwen.py" --first "$SET_AC" --earlier "$OUT_AC" --second "$SET_B" --later "$OUT_B"
+```
