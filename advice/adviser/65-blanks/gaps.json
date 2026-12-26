@@ -1,0 +1,176 @@
+{
+  "panel": {
+    "boundaries": 3335,
+    "errors": 324,
+    "fixed_both": 1981,
+    "fixed_both_improvable": 17,
+    "fixed_eligible_improvable": 17,
+    "internal": 2339,
+    "internal_improvable": 39,
+    "joint_any": 51,
+    "opportunities": 67,
+    "rows": 540
+  },
+  "row_review": {
+    "0": {
+      "all_sites": 2,
+      "all_with_opportunity": 13,
+      "expected_gain": 1.694,
+      "expected_rows": 1.694,
+      "expected_sites": 2.025,
+      "gain": 1,
+      "gaps": 156,
+      "selected": 22,
+      "selected_with_opportunity": 1
+    },
+    "1": {
+      "all_sites": 11,
+      "all_with_opportunity": 19,
+      "expected_gain": 2.342,
+      "expected_rows": 1.684,
+      "expected_sites": 3.104,
+      "gain": 9,
+      "gaps": 149,
+      "selected": 20,
+      "selected_with_opportunity": 7
+    },
+    "2": {
+      "all_sites": 5,
+      "all_with_opportunity": 12,
+      "expected_gain": 1.208,
+      "expected_rows": 1.065,
+      "expected_sites": 1.974,
+      "gain": 2,
+      "gaps": 161,
+      "selected": 22,
+      "selected_with_opportunity": 2
+    },
+    "all": {
+      "all_sites": 18,
+      "all_with_opportunity": 44,
+      "expected_gain": 5.245,
+      "expected_rows": 4.444,
+      "expected_sites": 7.103,
+      "gain": 12,
+      "gaps": 466,
+      "selected": 64,
+      "selected_with_opportunity": 10
+    }
+  },
+  "rules": {
+    "fixed union": {
+      "benefit": 1,
+      "harm": 19,
+      "joint_any": 4,
+      "joint_offers": 1,
+      "locations": 26,
+      "net_unique": -18,
+      "neutral": 3,
+      "opportunities": 4,
+      "rotated_locations": 3.182,
+      "rotated_spellings": 1.0,
+      "spelling_hits": 1,
+      "unambiguous": 23
+    },
+    "optical": {
+      "benefit": 3,
+      "harm": 101,
+      "joint_any": 7,
+      "joint_offers": 4,
+      "locations": 116,
+      "net_unique": -101,
+      "neutral": 5,
+      "opportunities": 10,
+      "rotated_locations": 10.095,
+      "rotated_spellings": 3.333,
+      "spelling_hits": 5,
+      "unambiguous": 109
+    },
+    "same word in both": {
+      "benefit": 0,
+      "harm": 19,
+      "joint_any": 3,
+      "joint_offers": 1,
+      "locations": 23,
+      "net_unique": -19,
+      "neutral": 2,
+      "opportunities": 3,
+      "rotated_locations": 3.0,
+      "rotated_spellings": 1.0,
+      "spelling_hits": 1,
+      "unambiguous": 21
+    },
+    "text": {
+      "benefit": 1,
+      "harm": 31,
+      "joint_any": 6,
+      "joint_offers": 2,
+      "locations": 40,
+      "net_unique": -31,
+      "neutral": 6,
+      "opportunities": 7,
+      "rotated_locations": 5.182,
+      "rotated_spellings": 2.0,
+      "spelling_hits": 2,
+      "unambiguous": 38
+    },
+    "union": {
+      "benefit": 3,
+      "harm": 97,
+      "joint_any": 8,
+      "joint_offers": 4,
+      "locations": 121,
+      "net_unique": -96,
+      "neutral": 4,
+      "opportunities": 11,
+      "rotated_locations": 10.277,
+      "rotated_spellings": 3.333,
+      "spelling_hits": 5,
+      "unambiguous": 104
+    }
+  },
+  "union_by_fold": {
+    "0": {
+      "benefit": 0,
+      "harm": 32,
+      "joint_any": 1,
+      "joint_offers": 0,
+      "locations": 40,
+      "net_unique": -32,
+      "neutral": 0,
+      "opportunities": 2,
+      "rotated_locations": 1.0,
+      "rotated_spellings": 0.0,
+      "spelling_hits": 0,
+      "unambiguous": 32
+    },
+    "1": {
+      "benefit": 0,
+      "harm": 30,
+      "joint_any": 5,
+      "joint_offers": 2,
+      "locations": 38,
+      "net_unique": -30,
+      "neutral": 3,
+      "opportunities": 5,
+      "rotated_locations": 5.277,
+      "rotated_spellings": 2.0,
+      "spelling_hits": 2,
+      "unambiguous": 33
+    },
+    "2": {
+      "benefit": 3,
+      "harm": 35,
+      "joint_any": 2,
+      "joint_offers": 2,
+      "locations": 43,
+      "net_unique": -34,
+      "neutral": 1,
+      "opportunities": 4,
+      "rotated_locations": 4.0,
+      "rotated_spellings": 1.333,
+      "spelling_hits": 3,
+      "unambiguous": 39
+    }
+  }
+}
