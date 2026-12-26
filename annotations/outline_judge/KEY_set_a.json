@@ -1,0 +1,2041 @@
+[
+ {
+  "fold": 1,
+  "page": 8,
+  "row": 22,
+  "ref": "wahrheitsfunktion",
+  "hyp": "wahrheitsfunktion",
+  "sent": "ist dieselbe ____ wie",
+  "nth": 3,
+  "of": 4,
+  "kind": "control",
+  "decoy": "beschränken",
+  "cand": {
+   "A": "beschränken",
+   "B": "wahrheitsfunktion"
+  },
+  "role": {
+   "A": "decoy",
+   "B": "reading"
+  },
+  "id": "r0-01",
+  "ex": {
+   "A": [
+    "beschleunigen",
+    "denken",
+    "überblicken"
+   ],
+   "B": [
+    "wahrheitsfunktion",
+    "wahrheitsfunktion",
+    "wahrheitsfunktion"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 37,
+  "row": 3,
+  "ref": "anwendung",
+  "hyp": "anordnung",
+  "sent": "andere normalform die untersätze sind axiome . diese liegt in der ursprünglichen ____ vor",
+  "nth": 13,
+  "of": 14,
+  "kind": "reversed",
+  "cand": {
+   "A": "anordnung",
+   "B": "anwendung"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-01",
+  "ex": {
+   "A": [
+    "anordnung"
+   ],
+   "B": [
+    "anwendung",
+    "anwendung",
+    "anwendung"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 92,
+  "row": 17,
+  "ref": "nur",
+  "hyp": "können",
+  "sent": "anstelle der axiome ____ solche ohne freie variablen gesetzt werden",
+  "nth": 4,
+  "of": 10,
+  "kind": "reversed",
+  "cand": {
+   "A": "können",
+   "B": "nur"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r2-01",
+  "ex": {
+   "A": [
+    "können",
+    "können",
+    "können"
+   ],
+   "B": [
+    "nur",
+    "nur",
+    "nur"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 2,
+  "row": 13,
+  "ref": "wir",
+  "hyp": "werden",
+  "sent": "wir sie schlecht übersehen im gewöhnlichen gebrauch ____ durch das",
+  "nth": 8,
+  "of": 10,
+  "kind": "reversed",
+  "cand": {
+   "A": "werden",
+   "B": "wir"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r0-02",
+  "ex": {
+   "A": [
+    "werden",
+    "werden",
+    "werden"
+   ],
+   "B": [
+    "wir",
+    "wir",
+    "wir"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 43,
+  "row": 2,
+  "ref": "speziellen",
+  "hyp": "zu",
+  "sent": "nachträge wir ____ beweis so eingerichtet dass",
+  "nth": 3,
+  "of": 7,
+  "kind": "reversed",
+  "cand": {
+   "A": "zu",
+   "B": "speziellen"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-02",
+  "ex": {
+   "A": [
+    "zu",
+    "zu",
+    "zu"
+   ],
+   "B": [
+    "speziellen"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 43,
+  "row": 10,
+  "ref": "untersatz",
+  "hyp": "untersätze",
+  "sent": "man kann den goklenischen beweis so spezialisieren dass als ____",
+  "nth": 10,
+  "of": 10,
+  "kind": "reversed",
+  "cand": {
+   "A": "untersätze",
+   "B": "untersatz"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r2-02",
+  "ex": {
+   "A": [
+    "untersätze",
+    "untersätze"
+   ],
+   "B": [
+    "unterscheidung",
+    "unterschied",
+    "nachsatz",
+    "satz"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 2,
+  "row": 8,
+  "ref": "daraus",
+  "hyp": "uns",
+  "sent": "können nun kann ____ aber schon der vergleich mit der geometrie",
+  "nth": 4,
+  "of": 11,
+  "kind": "reversed",
+  "cand": {
+   "A": "uns",
+   "B": "daraus"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r0-03",
+  "ex": {
+   "A": [
+    "uns",
+    "uns",
+    "uns"
+   ],
+   "B": [
+    "daraus"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 84,
+  "row": 11,
+  "ref": "weil",
+  "hyp": "wo",
+  "sent": "variable in welcher ¤ als index vorkommt die variable eingesetzt werden ____ stets",
+  "nth": 12,
+  "of": 13,
+  "kind": "reversed",
+  "cand": {
+   "A": "wo",
+   "B": "weil"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-03",
+  "ex": {
+   "A": [
+    "wo"
+   ],
+   "B": [
+    "weil"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 87,
+  "row": 20,
+  "ref": "werden",
+  "hyp": "werden",
+  "sent": "zahlen angewendet ____",
+  "nth": 3,
+  "of": 3,
+  "kind": "control",
+  "decoy": "wird",
+  "cand": {
+   "A": "wird",
+   "B": "werden"
+  },
+  "role": {
+   "A": "decoy",
+   "B": "reading"
+  },
+  "id": "r2-03",
+  "ex": {
+   "A": [
+    "wird",
+    "wird",
+    "wird"
+   ],
+   "B": [
+    "werden",
+    "werden",
+    "werden"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 76,
+  "row": 15,
+  "ref": "äquivalenz",
+  "hyp": "äquivalenz",
+  "sent": "3 überführbarkeit ableitbarkeit der ____",
+  "nth": 5,
+  "of": 5,
+  "kind": "control",
+  "decoy": "den",
+  "cand": {
+   "A": "äquivalenz",
+   "B": "den"
+  },
+  "role": {
+   "A": "reading",
+   "B": "decoy"
+  },
+  "id": "r0-04",
+  "ex": {
+   "A": [
+    "äquivalenz",
+    "äquivalenz",
+    "äquivalenz"
+   ],
+   "B": [
+    "den",
+    "den",
+    "den"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 1,
+  "row": 2,
+  "ref": "behandeln",
+  "hyp": "soll",
+  "sent": "die disziplin von der die vorlesung handeln ____ wird als mathematische logik",
+  "nth": 8,
+  "of": 12,
+  "kind": "reversed",
+  "cand": {
+   "A": "soll",
+   "B": "behandeln"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-04",
+  "ex": {
+   "A": [
+    "soll",
+    "soll",
+    "soll"
+   ],
+   "B": [
+    "ausgangsformeln",
+    "einsetzungsregeln"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 10,
+  "row": 13,
+  "ref": "sowohl",
+  "hyp": "also",
+  "sent": "____ wie ¤",
+  "nth": 1,
+  "of": 3,
+  "kind": "reversed",
+  "cand": {
+   "A": "also",
+   "B": "sowohl"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r2-04",
+  "ex": {
+   "A": [
+    "also",
+    "also",
+    "also"
+   ],
+   "B": [
+    "sowohl"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 42,
+  "row": 8,
+  "ref": "distributiven",
+  "hyp": "distributiven",
+  "sent": "wert ¤ weglassen dann nämlich liefern die formeln des ____ gesetzes stets den",
+  "nth": 10,
+  "of": 13,
+  "kind": "control",
+  "decoy": "dieses",
+  "cand": {
+   "A": "dieses",
+   "B": "distributiven"
+  },
+  "role": {
+   "A": "decoy",
+   "B": "reading"
+  },
+  "id": "r0-05",
+  "ex": {
+   "A": [
+    "dieses",
+    "dieses",
+    "dieses"
+   ],
+   "B": [
+    "distanz",
+    "disjunktiven",
+    "konjunktiven"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 10,
+  "row": 8,
+  "ref": "sowie",
+  "hyp": "also",
+  "sent": "____ auch ¤",
+  "nth": 1,
+  "of": 3,
+  "kind": "reversed",
+  "cand": {
+   "A": "also",
+   "B": "sowie"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-05",
+  "ex": {
+   "A": [
+    "also",
+    "also",
+    "also"
+   ],
+   "B": [
+    "sowie"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 37,
+  "row": 15,
+  "ref": "den",
+  "hyp": "einen",
+  "sent": "aus einem anderen satz des systems durch ____ unmittelbaren schluss erhalten werden oder was dasselbe besagt wenn er",
+  "nth": 8,
+  "of": 18,
+  "kind": "reversed",
+  "cand": {
+   "A": "einen",
+   "B": "den"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r2-05",
+  "ex": {
+   "A": [
+    "einen",
+    "einen"
+   ],
+   "B": [
+    "den",
+    "den",
+    "den"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 17,
+  "row": 17,
+  "ref": "darunter",
+  "hyp": "darin",
+  "sent": "implikation als grundzeichen unser schema ____ kommt ¤ nicht vor",
+  "nth": 6,
+  "of": 10,
+  "kind": "reversed",
+  "cand": {
+   "A": "darin",
+   "B": "darunter"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r0-06",
+  "ex": {
+   "A": [
+    "darii"
+   ],
+   "B": [
+    "unter",
+    "hinter"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 123,
+  "row": 3,
+  "ref": "bildungen",
+  "hyp": "mannigfaltigen",
+  "sent": "____ bildungen",
+  "nth": 1,
+  "of": 2,
+  "kind": "reversed",
+  "cand": {
+   "A": "mannigfaltigen",
+   "B": "bildungen"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-06",
+  "ex": {
+   "A": [
+    "bisherigen",
+    "derjenigen"
+   ],
+   "B": [
+    "bilden",
+    "bemerkungen",
+    "bezeichnungen"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 42,
+  "row": 6,
+  "ref": "scheitert",
+  "hyp": "zeigt",
+  "sent": ", ____ sich wenn wir unsere wertung so modifizieren dass wir",
+  "nth": 2,
+  "of": 11,
+  "kind": "reversed",
+  "cand": {
+   "A": "scheitert",
+   "B": "zeigt"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r2-06",
+  "ex": {
+   "A": [
+    "schema",
+    "schemata",
+    "erweitert",
+    "ausprobiert"
+   ],
+   "B": [
+    "zeigen"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 16,
+  "row": 10,
+  "ref": "notwendigkeit",
+  "hyp": "entbehrlichkeit",
+  "sent": "____ der dritten formel ersetzbarkeit der drei letzten durch die eine",
+  "nth": 1,
+  "of": 11,
+  "kind": "reversed",
+  "cand": {
+   "A": "entbehrlichkeit",
+   "B": "notwendigkeit"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r0-07",
+  "ex": {
+   "A": [
+    "entbehrlichkeit"
+   ],
+   "B": [
+    "notwendig",
+    "notwendige",
+    "vollständigkeit",
+    "abhängigkeit"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 10,
+  "row": 17,
+  "ref": "sowie",
+  "hyp": "also",
+  "sent": "____ ¤",
+  "nth": 1,
+  "of": 2,
+  "kind": "reversed",
+  "cand": {
+   "A": "also",
+   "B": "sowie"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-07",
+  "ex": {
+   "A": [
+    "also",
+    "also",
+    "also"
+   ],
+   "B": [
+    "sowie"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 47,
+  "row": 2,
+  "ref": "suchen",
+  "hyp": "zusehen",
+  "sent": "¤ in betracht ziehen und ____ ob ein richtiger schluss herauskommt auf diese weise",
+  "nth": 6,
+  "of": 14,
+  "kind": "reversed",
+  "cand": {
+   "A": "suchen",
+   "B": "zusehen"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r2-07",
+  "ex": {
+   "A": [
+    "brauchen",
+    "allzeichen"
+   ],
+   "B": [
+    "hinzusehen",
+    "übersehen"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 96,
+  "row": 18,
+  "ref": "gebracht",
+  "hyp": "gebracht",
+  "sent": "so können sukzessive alle allzeichen hinter die seinszeichen ____ werden",
+  "nth": 9,
+  "of": 10,
+  "kind": "control",
+  "decoy": "gemacht",
+  "cand": {
+   "A": "gebracht",
+   "B": "gemacht"
+  },
+  "role": {
+   "A": "reading",
+   "B": "decoy"
+  },
+  "id": "r0-08",
+  "ex": {
+   "A": [
+    "gebracht"
+   ],
+   "B": [
+    "gemacht",
+    "gemacht"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 17,
+  "row": 18,
+  "ref": "eg",
+  "hyp": "irgend",
+  "sent": "man habe ____ zwei ausdrücke ¤",
+  "nth": 3,
+  "of": 6,
+  "kind": "reversed",
+  "cand": {
+   "A": "irgend",
+   "B": "eg"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-08",
+  "ex": {
+   "A": [
+    "entsprechend",
+    "gleichbedeutend"
+   ],
+   "B": [
+    "eg"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 120,
+  "row": 4,
+  "ref": "voriges",
+  "hyp": "früheres",
+  "sent": "wir können mit unser ____ problem ob jede allgemeingültige formel der ersten stufe",
+  "nth": 5,
+  "of": 13,
+  "kind": "reversed",
+  "cand": {
+   "A": "früheres",
+   "B": "voriges"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r2-08",
+  "ex": {
+   "A": [
+    "allgemeineres",
+    "unseres"
+   ],
+   "B": [
+    "zugehöriges",
+    "gleichzeitiges"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 79,
+  "row": 2,
+  "ref": "bindung",
+  "hyp": "bindung",
+  "sent": "zusammenstellung der regeln 1 ____ der freien variablen durch vorgesetzte zeichen",
+  "nth": 5,
+  "of": 11,
+  "kind": "control",
+  "decoy": "bildung",
+  "cand": {
+   "A": "bindung",
+   "B": "bildung"
+  },
+  "role": {
+   "A": "reading",
+   "B": "decoy"
+  },
+  "id": "r0-09",
+  "ex": {
+   "A": [
+    "binden",
+    "verbindung",
+    "anwendung"
+   ],
+   "B": [
+    "bilden",
+    "anwendung",
+    "unterscheidung"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 44,
+  "row": 29,
+  "ref": "forlg",
+  "hyp": "folgt",
+  "sent": "wenn aus dem ¤ sein das ¤ sein ____",
+  "nth": 9,
+  "of": 9,
+  "kind": "reversed",
+  "cand": {
+   "A": "forlg",
+   "B": "folgt"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r1-09",
+  "ex": {
+   "A": [],
+   "B": [
+    "folgt",
+    "folgt",
+    "folgt"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 17,
+  "row": 10,
+  "ref": "die",
+  "hyp": "die",
+  "sent": "die implikation einführt auch ____ schlussregel zeichnet die implikation aus",
+  "nth": 5,
+  "of": 10,
+  "kind": "control",
+  "decoy": "schluss",
+  "cand": {
+   "A": "die",
+   "B": "schluss"
+  },
+  "role": {
+   "A": "reading",
+   "B": "decoy"
+  },
+  "id": "r2-09",
+  "ex": {
+   "A": [
+    "die",
+    "die",
+    "die"
+   ],
+   "B": [
+    "schluss",
+    "schluss",
+    "schluss"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 2,
+  "row": 13,
+  "ref": "allgemeinen",
+  "hyp": "gewöhnlichen",
+  "sent": "wir sie schlecht übersehen im ____ gebrauch werden durch das",
+  "nth": 6,
+  "of": 10,
+  "kind": "reversed",
+  "cand": {
+   "A": "gewöhnlichen",
+   "B": "allgemeinen"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r0-10",
+  "ex": {
+   "A": [
+    "gewöhnlichen"
+   ],
+   "B": [
+    "allgemeinen"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 77,
+  "row": 2,
+  "ref": "zur",
+  "hyp": "für",
+  "sent": "beispiel ____ herstellung der normalform",
+  "nth": 2,
+  "of": 5,
+  "kind": "reversed",
+  "cand": {
+   "A": "zur",
+   "B": "für"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r1-10",
+  "ex": {
+   "A": [
+    "zur",
+    "zur",
+    "zur"
+   ],
+   "B": [
+    "für",
+    "für",
+    "für"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 51,
+  "row": 23,
+  "ref": "bedeutung",
+  "hyp": "bedeutung",
+  "sent": "seiner formalen ____ nach klarer",
+  "nth": 3,
+  "of": 5,
+  "kind": "control",
+  "decoy": "bedeutet",
+  "cand": {
+   "A": "bedeutung",
+   "B": "bedeutet"
+  },
+  "role": {
+   "A": "reading",
+   "B": "decoy"
+  },
+  "id": "r2-10",
+  "ex": {
+   "A": [
+    "bedeutung",
+    "bedeutung",
+    "bedeutung"
+   ],
+   "B": [
+    "bedeutung",
+    "gedeutet",
+    "lautet"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 92,
+  "row": 8,
+  "ref": "wenn",
+  "hyp": "wann",
+  "sent": "frage ____ eine formel identisch wahr logische funktion bzw menge",
+  "nth": 2,
+  "of": 10,
+  "kind": "reversed",
+  "cand": {
+   "A": "wenn",
+   "B": "wann"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r0-11",
+  "ex": {
+   "A": [
+    "wenn",
+    "wenn",
+    "wenn"
+   ],
+   "B": [
+    "ackermann",
+    "dann"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 37,
+  "row": 21,
+  "ref": "und",
+  "hyp": "aus",
+  "sent": "es sei zb ¤ ____ ¤ ableitbar wir ersetzen ¤ , ¤ durch",
+  "nth": 5,
+  "of": 13,
+  "kind": "reversed",
+  "cand": {
+   "A": "aus",
+   "B": "und"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-11",
+  "ex": {
+   "A": [
+    "aus",
+    "aus",
+    "aus"
+   ],
+   "B": [
+    "und",
+    "und",
+    "und"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 8,
+  "row": 5,
+  "ref": "zweiten",
+  "hyp": "zweiten",
+  "sent": "¤ im ____ feld wahr andere darstellung ¤ .",
+  "nth": 3,
+  "of": 9,
+  "kind": "control",
+  "decoy": "seiten",
+  "cand": {
+   "A": "seiten",
+   "B": "zweiten"
+  },
+  "role": {
+   "A": "decoy",
+   "B": "reading"
+  },
+  "id": "r2-11",
+  "ex": {
+   "A": [
+    "seiten",
+    "seiten"
+   ],
+   "B": [
+    "zweiten"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 51,
+  "row": 28,
+  "ref": "für",
+  "hyp": "für",
+  "sent": "in der mathematik bezeichnung für variable werte ____ variable funktionen dabei aber ist die zahl der argumente",
+  "nth": 8,
+  "of": 17,
+  "kind": "control",
+  "decoy": "die",
+  "cand": {
+   "A": "für",
+   "B": "die"
+  },
+  "role": {
+   "A": "reading",
+   "B": "decoy"
+  },
+  "id": "r0-12",
+  "ex": {
+   "A": [
+    "für",
+    "für",
+    "für"
+   ],
+   "B": [
+    "die",
+    "die",
+    "die"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 84,
+  "row": 12,
+  "ref": "da",
+  "hyp": "der",
+  "sent": "anstelle von ¤ ____ index 1 steht",
+  "nth": 4,
+  "of": 7,
+  "kind": "reversed",
+  "cand": {
+   "A": "da",
+   "B": "der"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r1-12",
+  "ex": {
+   "A": [
+    "da",
+    "da"
+   ],
+   "B": [
+    "der",
+    "der",
+    "der"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 37,
+  "row": 23,
+  "ref": "evident",
+  "hyp": "abundant",
+  "sent": "von unabhängigkeit ¤ ist hier ____ weil ¤ bereits",
+  "nth": 6,
+  "of": 9,
+  "kind": "reversed",
+  "cand": {
+   "A": "evident",
+   "B": "abundant"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r2-12",
+  "ex": {
+   "A": [
+    "argument",
+    "element"
+   ],
+   "B": []
+  }
+ },
+ {
+  "fold": 1,
+  "page": 51,
+  "row": 16,
+  "ref": "erwähnung",
+  "hyp": "warnung",
+  "sent": "____",
+  "nth": 1,
+  "of": 1,
+  "kind": "reversed",
+  "cand": {
+   "A": "warnung",
+   "B": "erwähnung"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r0-13",
+  "ex": {
+   "A": [
+    "entfernung",
+    "anordnung"
+   ],
+   "B": [
+    "ausdehnung",
+    "bezeichnung"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 2,
+  "row": 4,
+  "ref": "gegrüsst",
+  "hyp": "begrüsst",
+  "sent": "nicht allzu freudig ____ worden",
+  "nth": 4,
+  "of": 5,
+  "kind": "reversed",
+  "cand": {
+   "A": "gegrüsst",
+   "B": "begrüsst"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r1-13",
+  "ex": {
+   "A": [
+    "heisst",
+    "lässt"
+   ],
+   "B": [
+    "begriff",
+    "begriffs",
+    "heisst",
+    "lässt"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 9,
+  "row": 2,
+  "ref": "wahr",
+  "hyp": "wahr",
+  "sent": ", ob ein ausdruck immer den wert ____ habe",
+  "nth": 8,
+  "of": 9,
+  "kind": "control",
+  "decoy": "der",
+  "cand": {
+   "A": "wahr",
+   "B": "der"
+  },
+  "role": {
+   "A": "reading",
+   "B": "decoy"
+  },
+  "id": "r2-13",
+  "ex": {
+   "A": [
+    "wahr",
+    "wahr",
+    "wahr"
+   ],
+   "B": [
+    "der",
+    "der",
+    "der"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 8,
+  "row": 25,
+  "ref": "disjunktiven",
+  "hyp": "distributiven",
+  "sent": "ableitung des einen ____ gesetzes aus dem anderen",
+  "nth": 4,
+  "of": 8,
+  "kind": "reversed",
+  "cand": {
+   "A": "distributiven",
+   "B": "disjunktiven"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r0-14",
+  "ex": {
+   "A": [
+    "distributiven",
+    "distributiven"
+   ],
+   "B": [
+    "disjunktiven"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 9,
+  "row": 2,
+  "ref": "hat",
+  "hyp": "habe",
+  "sent": ", ob ein ausdruck immer den wert wahr ____",
+  "nth": 9,
+  "of": 9,
+  "kind": "reversed",
+  "cand": {
+   "A": "hat",
+   "B": "habe"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r1-14",
+  "ex": {
+   "A": [
+    "hat",
+    "hat",
+    "hat"
+   ],
+   "B": [
+    "habe",
+    "habe"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 16,
+  "row": 10,
+  "ref": "lauter",
+  "hyp": "letzten",
+  "sent": "entbehrlichkeit der dritten formel ersetzbarkeit der drei ____ durch die eine",
+  "nth": 8,
+  "of": 11,
+  "kind": "reversed",
+  "cand": {
+   "A": "lauter",
+   "B": "letzten"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r2-14",
+  "ex": {
+   "A": [
+    "lauter"
+   ],
+   "B": [
+    "abgeleiteten",
+    "abhängigkeiten"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 43,
+  "row": 10,
+  "ref": "gocklenischen",
+  "hyp": "goklenischen",
+  "sent": "man kann den ____ beweis so spezialisieren dass als untersätze",
+  "nth": 4,
+  "of": 10,
+  "kind": "reversed",
+  "cand": {
+   "A": "gocklenischen",
+   "B": "goklenischen"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r0-15",
+  "ex": {
+   "A": [
+    "algebraischen",
+    "identischen"
+   ],
+   "B": [
+    "algebraischen",
+    "identischen"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 1,
+  "row": 2,
+  "ref": "vorlesungen",
+  "hyp": "handeln",
+  "sent": "die disziplin von der die vorlesung ____ soll wird als mathematische logik",
+  "nth": 7,
+  "of": 12,
+  "kind": "reversed",
+  "cand": {
+   "A": "handeln",
+   "B": "vorlesungen"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-15",
+  "ex": {
+   "A": [
+    "ausgangsformeln",
+    "einsetzungsregeln"
+   ],
+   "B": [
+    "vorliegendes",
+    "bemerkungen",
+    "bezeichnungen"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 33,
+  "row": 14,
+  "ref": "vermehrung",
+  "hyp": "vermeidung",
+  "sent": "____ trivialer obersätze",
+  "nth": 1,
+  "of": 3,
+  "kind": "reversed",
+  "cand": {
+   "A": "vermehrung",
+   "B": "vermeidung"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r2-15",
+  "ex": {
+   "A": [
+    "umkehrung",
+    "durchführung"
+   ],
+   "B": [
+    "unterscheidung",
+    "abbildung"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 51,
+  "row": 23,
+  "ref": "formalen",
+  "hyp": "formalen",
+  "sent": "seiner ____ bedeutung nach klarer",
+  "nth": 2,
+  "of": 5,
+  "kind": "control",
+  "decoy": "formeln",
+  "cand": {
+   "A": "formeln",
+   "B": "formalen"
+  },
+  "role": {
+   "A": "decoy",
+   "B": "reading"
+  },
+  "id": "r0-16",
+  "ex": {
+   "A": [
+    "formeln",
+    "formeln",
+    "formeln"
+   ],
+   "B": [
+    "formalen"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 8,
+  "row": 4,
+  "ref": "nullgliedrige",
+  "hyp": "eingliedrige",
+  "sent": "¤ im ersten feld wahr tritt hier als ____ disjunktion auf",
+  "nth": 9,
+  "of": 11,
+  "kind": "reversed",
+  "cand": {
+   "A": "eingliedrige",
+   "B": "nullgliedrige"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-16",
+  "ex": {
+   "A": [
+    "eingehen",
+    "eingesetzt",
+    "zugehörige",
+    "allgemeingültige"
+   ],
+   "B": [
+    "zugehörige",
+    "allgemeingültige"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 8,
+  "row": 13,
+  "ref": "mit",
+  "hyp": "bei",
+  "sent": "ganz ebenso ____ drei variablen zugehöriges feld die darstellende wahrheitsfunktion",
+  "nth": 3,
+  "of": 10,
+  "kind": "reversed",
+  "cand": {
+   "A": "bei",
+   "B": "mit"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r2-16",
+  "ex": {
+   "A": [
+    "bei",
+    "bei",
+    "bei"
+   ],
+   "B": [
+    "mit",
+    "mit",
+    "mit"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 37,
+  "row": 19,
+  "ref": "evidenten",
+  "hyp": "inabundanten",
+  "sent": "____ sätzen",
+  "nth": 1,
+  "of": 2,
+  "kind": "reversed",
+  "cand": {
+   "A": "evidenten",
+   "B": "inabundanten"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r0-17",
+  "ex": {
+   "A": [
+    "abgeleiteten",
+    "abhängigkeiten"
+   ],
+   "B": [
+    "abgeleiteten",
+    "abhängigkeiten"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 2,
+  "row": 4,
+  "ref": "freundlich",
+  "hyp": "freudig",
+  "sent": "nicht allzu ____ begrüsst worden",
+  "nth": 3,
+  "of": 5,
+  "kind": "reversed",
+  "cand": {
+   "A": "freudig",
+   "B": "freundlich"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-17",
+  "ex": {
+   "A": [
+    "notwendig"
+   ],
+   "B": [
+    "endlich",
+    "selbstverständlich"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 123,
+  "row": 13,
+  "ref": "definierte",
+  "hyp": "definierte",
+  "sent": "variablen prädikaten - mit hilfe der identität ____ eigenschaften von prädikaten",
+  "nth": 8,
+  "of": 11,
+  "kind": "control",
+  "decoy": "erste",
+  "cand": {
+   "A": "erste",
+   "B": "definierte"
+  },
+  "role": {
+   "A": "decoy",
+   "B": "reading"
+  },
+  "id": "r2-17",
+  "ex": {
+   "A": [
+    "erste",
+    "erste"
+   ],
+   "B": [
+    "definition",
+    "variablenwerte",
+    "wahrheitswerte"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 43,
+  "row": 20,
+  "ref": "axiom",
+  "hyp": "zusammen",
+  "sent": "methode man nehme alle hinterglieder der axiome ____ dann hat man zunächst den trivialen satz",
+  "nth": 8,
+  "of": 15,
+  "kind": "reversed",
+  "cand": {
+   "A": "zusammen",
+   "B": "axiom"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r0-18",
+  "ex": {
+   "A": [
+    "zusammen",
+    "zusammen",
+    "zusammen"
+   ],
+   "B": [
+    "axiom",
+    "axiom"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 43,
+  "row": 2,
+  "ref": "angerichtet",
+  "hyp": "eingerichtet",
+  "sent": "nachträge wir zu beweis so ____ dass",
+  "nth": 6,
+  "of": 7,
+  "kind": "reversed",
+  "cand": {
+   "A": "angerichtet",
+   "B": "eingerichtet"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r1-18",
+  "ex": {
+   "A": [
+    "angegeben",
+    "angegebenen",
+    "abgeleitet",
+    "gedeutet"
+   ],
+   "B": [
+    "eingehen",
+    "eingesetzt",
+    "abgeleitet",
+    "gedeutet"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 41,
+  "row": 13,
+  "ref": "sowie",
+  "hyp": "und",
+  "sent": "____ die dazu duale ¤",
+  "nth": 1,
+  "of": 5,
+  "kind": "reversed",
+  "cand": {
+   "A": "sowie",
+   "B": "und"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r2-18",
+  "ex": {
+   "A": [
+    "sowie",
+    "sowie"
+   ],
+   "B": [
+    "und",
+    "und",
+    "und"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 92,
+  "row": 20,
+  "ref": "bezeichnung",
+  "hyp": "beziehung",
+  "sent": "duale ____ allgemeingültigkeit erfüllbarkeit problem der abhängigkeit ¤ problem der allgemeingültigkeit",
+  "nth": 2,
+  "of": 11,
+  "kind": "reversed",
+  "cand": {
+   "A": "beziehung",
+   "B": "bezeichnung"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r0-19",
+  "ex": {
+   "A": [
+    "beziehung",
+    "beziehung",
+    "beziehung"
+   ],
+   "B": [
+    "bezeichnung"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 10,
+  "row": 10,
+  "ref": "bzw",
+  "hyp": "disjunktiven",
+  "sent": "herstellung der ausgezeichneten konjunktiven ( bzw ____ ) normalform",
+  "nth": 7,
+  "of": 9,
+  "kind": "reversed",
+  "cand": {
+   "A": "disjunktiven",
+   "B": "bzw"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-19",
+  "ex": {
+   "A": [
+    "disjunktiven"
+   ],
+   "B": [
+    "bzw",
+    "bzw",
+    "bzw"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 37,
+  "row": 15,
+  "ref": "wird",
+  "hyp": "werden",
+  "sent": "aus einem anderen satz des systems durch einen unmittelbaren schluss erhalten ____ oder was dasselbe besagt wenn er",
+  "nth": 12,
+  "of": 18,
+  "kind": "reversed",
+  "cand": {
+   "A": "werden",
+   "B": "wird"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r2-19",
+  "ex": {
+   "A": [
+    "werden",
+    "werden",
+    "werden"
+   ],
+   "B": [
+    "wird",
+    "wird",
+    "wird"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 37,
+  "row": 21,
+  "ref": "bei",
+  "hyp": "zb",
+  "sent": "es sei ____ ¤ aus ¤ ableitbar wir ersetzen ¤ , ¤ durch",
+  "nth": 3,
+  "of": 13,
+  "kind": "reversed",
+  "cand": {
+   "A": "bei",
+   "B": "zb"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r0-20",
+  "ex": {
+   "A": [
+    "bei",
+    "bei",
+    "bei"
+   ],
+   "B": [
+    "zb",
+    "zb",
+    "zb"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 92,
+  "row": 12,
+  "ref": "komplementmenge",
+  "hyp": "komplementärmenge",
+  "sent": "aussage menge leer nicht leer ____ leer nicht leer",
+  "nth": 6,
+  "of": 9,
+  "kind": "reversed",
+  "cand": {
+   "A": "komplementärmenge",
+   "B": "komplementmenge"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r1-20",
+  "ex": {
+   "A": [
+    "komplementare",
+    "komplex",
+    "menge",
+    "teilmenge"
+   ],
+   "B": [
+    "komplementare",
+    "komplex",
+    "menge",
+    "teilmenge"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 92,
+  "row": 1,
+  "ref": "fall",
+  "hyp": "fälle",
+  "sent": "einfachste ____ des entscheidungsproblems . wir können immer annehmen dass die",
+  "nth": 2,
+  "of": 11,
+  "kind": "reversed",
+  "cand": {
+   "A": "fall",
+   "B": "fälle"
+  },
+  "role": {
+   "A": "reference",
+   "B": "reading"
+  },
+  "id": "r2-20",
+  "ex": {
+   "A": [
+    "fall",
+    "fall",
+    "fall"
+   ],
+   "B": [
+    "alle",
+    "argumentstelle"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 17,
+  "row": 13,
+  "ref": "nicod",
+  "hyp": "nicod",
+  "sent": "in der richtung des zusammendrängens formel von ____",
+  "nth": 8,
+  "of": 8,
+  "kind": "control",
+  "decoy": "wird",
+  "cand": {
+   "A": "wird",
+   "B": "nicod"
+  },
+  "role": {
+   "A": "decoy",
+   "B": "reading"
+  },
+  "id": "r0-21",
+  "ex": {
+   "A": [
+    "wird",
+    "wird",
+    "wird"
+   ],
+   "B": []
+  }
+ },
+ {
+  "fold": 2,
+  "page": 2,
+  "row": 2,
+  "ref": "worden",
+  "hyp": "worden",
+  "sent": "zu ende des vorigen jahrhunderts ist dieses ziel erreicht ____",
+  "nth": 10,
+  "of": 10,
+  "kind": "control",
+  "decoy": "werden",
+  "cand": {
+   "A": "werden",
+   "B": "worden"
+  },
+  "role": {
+   "A": "decoy",
+   "B": "reading"
+  },
+  "id": "r1-21",
+  "ex": {
+   "A": [
+    "werden",
+    "werden",
+    "werden"
+   ],
+   "B": [
+    "werden",
+    "würden"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 1,
+  "row": 5,
+  "ref": "gemacht",
+  "hyp": "gebracht",
+  "sent": "analogie zur theoretischen physik zum ausdruck ____ werden in der tat hat diese",
+  "nth": 7,
+  "of": 13,
+  "kind": "reversed",
+  "cand": {
+   "A": "gebracht",
+   "B": "gemacht"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r2-21",
+  "ex": {
+   "A": [
+    "gebracht",
+    "gebracht"
+   ],
+   "B": [
+    "gemachte",
+    "betracht",
+    "gebracht"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 43,
+  "row": 4,
+  "ref": "gocklenischen",
+  "hyp": "goklenischen",
+  "sent": "beim ____ beweis ergibt sich von selbst dass alle obersätze dasselbe hinterglied",
+  "nth": 2,
+  "of": 12,
+  "kind": "reversed",
+  "cand": {
+   "A": "goklenischen",
+   "B": "gocklenischen"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r0-22",
+  "ex": {
+   "A": [
+    "algebraischen",
+    "identischen"
+   ],
+   "B": [
+    "algebraischen",
+    "identischen"
+   ]
+  }
+ },
+ {
+  "fold": 1,
+  "page": 92,
+  "row": 12,
+  "ref": "leer",
+  "hyp": "leer",
+  "sent": "aussage menge leer nicht ____ komplementärmenge leer nicht leer",
+  "nth": 5,
+  "of": 9,
+  "kind": "control",
+  "decoy": "komplementare",
+  "cand": {
+   "A": "leer",
+   "B": "komplementare"
+  },
+  "role": {
+   "A": "reading",
+   "B": "decoy"
+  },
+  "id": "r1-22",
+  "ex": {
+   "A": [
+    "leere"
+   ],
+   "B": [
+    "komplementare"
+   ]
+  }
+ },
+ {
+  "fold": 2,
+  "page": 17,
+  "row": 7,
+  "ref": "von",
+  "hyp": "der",
+  "sent": "system von frege s 16 system ____ pr math",
+  "nth": 7,
+  "of": 9,
+  "kind": "reversed",
+  "cand": {
+   "A": "der",
+   "B": "von"
+  },
+  "role": {
+   "A": "reading",
+   "B": "reference"
+  },
+  "id": "r2-22",
+  "ex": {
+   "A": [
+    "der",
+    "der",
+    "der"
+   ],
+   "B": [
+    "von",
+    "von",
+    "von"
+   ]
+  }
+ }
+]

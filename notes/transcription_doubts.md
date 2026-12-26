@@ -337,28 +337,35 @@ stand further up in this file on other evidence; eight are new.  At 5 of the 50 
 transcription's word (the machine reading is wrong there), at 11 they disagree, the rest are undecided or
 below 75.  Sheets: `annotations/outline_judge/set_a`.
 
-| page | row | transcription | machine reading | outline alone | reader of the transcription's own text | above? |
-|---|---|---|---|---|---|---|
-| 1 | 5 | analogie zur theoretischen physik zum ausdruck gemacht wird. in der tat hat diese → **gemacht** | **gebracht** | 92 | 98: zum Ausdruck gebracht | yes |
-| 2 | 4 | nicht allzu freundlich gegrüsst worden. → **gegrüsst** | **begrüsst** | 82 | 93: Erfolg wird begrüsst | yes |
-| 2 | 8 | können. nun kann daraus aber schon der vergleich mit der geometrie → **daraus** | **uns** | 77 | 88: kann uns aber schon der Vergleich (lehren) | new |
-| 8 | 13 | ganz ebenso mit drei variablen zugehöriges feld die darstellende wahrheitsfunktion → **mit** | **bei** | 94 | 84: ganz ebenso bei drei Variablen | yes |
-| 8 | 25 | ableitung des einen disjunktiven gesetzes aus dem anderen. → **disjunktiven** | **distributiven** | 94 | 92: one distributive law from the other | yes |
-| 10 | 8 | sowie auch ¤ → **sowie** | **also** | 92 | 76: also auch is idiomatic, sowie auch less so | new |
-| 10 | 17 | sowie ¤ → **sowie** | **also** | 93 | 58: conclusion between formulas; weak | new |
-| 16 | 10 | notwendigkeit der dritten formel. ersetzbarkeit der drei lauter durch die eine → **notwendigkeit** | **entbehrlichkeit** | 96 | 62: fits replaceability of formulas by one | yes |
-| 17 | 7 | system von frege (s. 16) system von pr. math. → **von** | **der** | 93 | 72: der Principia Mathematica takes the article | yes |
-| 17 | 17 | implikation als grundzeichen, unser schema. darunter kommt ¤ nicht vor → **darunter** | **darin** | 85 | 72: im Schema: darin kommt nicht vor | yes |
-| 33 | 14 | vermehrung trivialer obersätze: → **vermehrung** | **vermeidung** | 90 | 72: trivial premisses are to be avoided | yes |
-| 37 | 19 | evidenten? sätzen. → **evidenten** | **inabundanten** | 90 | 60: technical term, abundant is used in the subject | yes |
-| 37 | 21 | es sei speziell bei? ¤ und ¤ ableitbar; wir ersetzen ¤ durch → **bei** | **zb** | 97 | 54: bei has no object that fits; weak | new |
-| 42 | 6 | , scheitert sich, wenn wir unsere wertung so modifizieren, dass wir → **scheitert** | **zeigt** | 85 | 95: zeigt sich, wenn wir | yes |
-| 43 | 2 | nachträge: wir speziellen beweis so angerichtet, dass → **angerichtet** | **eingerichtet** | 90 | 88: Beweis so eingerichtet, dass | yes |
-| 43 | 20 | methode man nehme alle hinterglieder der axiom??. dann hat man zunächst den trivialen satz → **axiom** | **zusammen** | 96 | 55: man nehme zusammen; der remains unexplained | yes |
-| 44 | 29 | wenn aus dem a sein das b sein forlg → **forlg** | **folgt** | 80 | 97: A is not a word | new |
-| 47 | 2 | a, e, i, o in betracht ziehen und zu suchen, ob ein richtiger schluss auskommt; auf diese  → **suchen** | **zusehen** | 92 | 66: zusehen, ob is idiomatic | new |
-| 84 | 12 | anstelle von ¤ da index 1 steht. → **da** | **der** | 86 | 87: der Index 1 steht: article and subject | yes |
-| 92 | 17 | an stelle der axiome nur solche ohne freie variablen gesetzt werden. → **nur** | **können** | 93 | 88: modal needed with gesetzt werden | new |
-| 92 | 20 | duale bezeichnung: allgemeingültigkeit, erfüllbarkeit. problem der abhängigkeit = problem  → **bezeichnung** | **beziehung** | 95 | 80: duality between validity and satisfiability is a relation | new |
+| page | row | transcription | machine reading | outline alone | reader of the transcription's own text | above? | independent reader (another make) |
+|---|---|---|---|---|---|---|---|
+| 1 | 5 | analogie zur theoretischen physik zum ausdruck gemacht wird. in der tat hat diese → **gemacht** | **gebracht** | 92 | 98: zum Ausdruck gebracht | yes | machine reading (99) |
+| 2 | 4 | nicht allzu freundlich gegrüsst worden. → **gegrüsst** | **begrüsst** | 82 | 93: Erfolg wird begrüsst | yes | machine reading (85) |
+| 2 | 8 | können. nun kann daraus aber schon der vergleich mit der geometrie → **daraus** | **uns** | 77 | 88: kann uns aber schon der Vergleich (lehren) | new | machine reading (83) |
+| 8 | 13 | ganz ebenso mit drei variablen zugehöriges feld die darstellende wahrheitsfunktion → **mit** | **bei** | 94 | 84: ganz ebenso bei drei Variablen | yes | machine reading (99) |
+| 8 | 25 | ableitung des einen disjunktiven gesetzes aus dem anderen. → **disjunktiven** | **distributiven** | 94 | 92: one distributive law from the other | yes | machine reading (96) |
+| 10 | 8 | sowie auch ¤ → **sowie** | **also** | 92 | 76: also auch is idiomatic, sowie auch less so | new | machine reading (99) |
+| 10 | 17 | sowie ¤ → **sowie** | **also** | 93 | 58: conclusion between formulas; weak | new | machine reading (99) |
+| 16 | 10 | notwendigkeit der dritten formel. ersetzbarkeit der drei lauter durch die eine → **notwendigkeit** | **entbehrlichkeit** | 96 | 62: fits replaceability of formulas by one | yes | machine reading (99) |
+| 17 | 7 | system von frege (s. 16) system von pr. math. → **von** | **der** | 93 | 72: der Principia Mathematica takes the article | yes | machine reading (98) |
+| 17 | 17 | implikation als grundzeichen, unser schema. darunter kommt ¤ nicht vor → **darunter** | **darin** | 85 | 72: im Schema: darin kommt nicht vor | yes | transcription (83) |
+| 33 | 14 | vermehrung trivialer obersätze: → **vermehrung** | **vermeidung** | 90 | 72: trivial premisses are to be avoided | yes | machine reading (92) |
+| 37 | 19 | evidenten? sätzen. → **evidenten** | **inabundanten** | 90 | 60: technical term, abundant is used in the subject | yes | transcription (72) |
+| 37 | 21 | es sei speziell bei? ¤ und ¤ ableitbar; wir ersetzen ¤ durch → **bei** | **zb** | 97 | 54: bei has no object that fits; weak | new | machine reading (99) |
+| 42 | 6 | , scheitert sich, wenn wir unsere wertung so modifizieren, dass wir → **scheitert** | **zeigt** | 85 | 95: zeigt sich, wenn wir | yes | machine reading (79) |
+| 43 | 2 | nachträge: wir speziellen beweis so angerichtet, dass → **angerichtet** | **eingerichtet** | 90 | 88: Beweis so eingerichtet, dass | yes | machine reading (99) |
+| 43 | 20 | methode man nehme alle hinterglieder der axiom??. dann hat man zunächst den trivialen satz → **axiom** | **zusammen** | 96 | 55: man nehme zusammen; der remains unexplained | yes | machine reading (99) |
+| 44 | 29 | wenn aus dem a sein das b sein forlg → **forlg** | **folgt** | 80 | 97: A is not a word | new | machine reading (99) |
+| 47 | 2 | a, e, i, o in betracht ziehen und zu suchen, ob ein richtiger schluss auskommt; auf diese  → **suchen** | **zusehen** | 92 | 66: zusehen, ob is idiomatic | new | machine reading (93) |
+| 84 | 12 | anstelle von ¤ da index 1 steht. → **da** | **der** | 86 | 87: der Index 1 steht: article and subject | yes | machine reading (89) |
+| 92 | 17 | an stelle der axiome nur solche ohne freie variablen gesetzt werden. → **nur** | **können** | 93 | 88: modal needed with gesetzt werden | new | machine reading (99) |
+| 92 | 20 | duale bezeichnung: allgemeingültigkeit, erfüllbarkeit. problem der abhängigkeit = problem  → **bezeichnung** | **beziehung** | 95 | 80: duality between validity and satisfiability is a relation | new | machine reading (97) |
 
 Both witnesses for the transcription's word (the machine reading in brackets): p. 8 row 4 nullgliedrige (eingliedrige); p. 9 row 2 hat (habe); p. 43 row 2 speziellen (zu); p. 51 row 16 erwähnung (warnung); p. 92 row 1 fall (fälle).
+
+*Added 26 December.*  The other worker's independent reader (gpt-6.2-sol, of another make than the chain and
+than the judge) answered the same sheets blind; its choice is the last column.  It passed its own test on the
+planted places (50 of 55 decided) and chose the machine reading at 19 of these 21 and at 33 of the 46
+differences it decided.  The two it gives to the transcription: page 17 row 17, and page 37 row 19, where the
+labelled outlines themselves come from this transcription's "evident" (see the Hertz comparison above).
+Over all 50 places the three witnesses agree on the machine reading at 23 and on the transcription's word at 4.

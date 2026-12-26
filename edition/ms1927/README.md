@@ -118,12 +118,13 @@ judge sees a single outline cut out of its row and labelled outlines of the two 
 other manuscript, and nothing typed.  At places with a known answer it was right at 63 of 66 on this
 notebook and at 55 of 58 on the 1929/30 manuscript, whichever kind of word was the true one.  At the 100
 places of the held-back blocks where this reading and the draft have two different words (endings apart)
-it chose this reading's word at 76 and the draft's at 13, and could not decide 11.  With its measured
-rates that makes this reading's word the right one at about 87 % of the decided places (79 to 100 %).
+it chose this reading's word at 76 and the draft's at 13, and could not decide 11.  Assuming that one of
+the two words is right and that its rates at the planted places hold at real differences too, that makes
+this reading's word the right one at about 87 % of the decided places (79 to 100 %).
 Its controls of a harder kind (the true word against the recogniser's own first word) were at 82 %, under
 the bar set beforehand, and both figures are given in `reports/ms1927.md` (section 2h, H19).  The judge
 is of the same make as this reading's own image stage, so a mistake tied to one outline could be shared;
-a reader of another make is checking the same kind of sheets.  The endings and the words that only one
+on the 1929/30 sheets a reader of another make, working blind, made the same choice at 37 of 43 places.  The endings and the words that only one
 side has are outside this test, so there is still no single error rate; but the word-for-word differences
 from the draft are for the most part the draft's.
 

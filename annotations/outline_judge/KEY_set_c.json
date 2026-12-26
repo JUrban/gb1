@@ -1,0 +1,1718 @@
+[
+{
+"fold": 1,
+"page": 10,
+"row": 14,
+"sent": "bei einer ausgezeichneten ____ bzw konjunktiven normal bilden die",
+"nth": 4,
+"of": 9,
+"kind": "h-true",
+"pair": [
+"disjunktiven",
+"bzw"
+],
+"true": "disjunktiven",
+"decoy": "bzw",
+"cand": {
+"A": "bzw",
+"B": "disjunktiven"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": true,
+"id": "p0-01"
+},
+{
+"fold": 2,
+"page": 83,
+"row": 1,
+"sent": "bei primformeln schreiben wir ____ ¤ usw",
+"nth": 5,
+"of": 7,
+"kind": "h-true",
+"pair": [
+"für",
+"zur"
+],
+"true": "für",
+"decoy": "zur",
+"cand": {
+"A": "zur",
+"B": "für"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-01"
+},
+{
+"fold": 2,
+"page": 1,
+"row": 17,
+"sent": "sollte eine art gesamtsymbolik der ____ gesetzlichen beziehungen liefern.",
+"nth": 6,
+"of": 9,
+"kind": "t-true",
+"pair": [
+"gewöhnlichen",
+"allgemeinen"
+],
+"true": "allgemeinen",
+"decoy": "gewöhnlichen",
+"cand": {
+"A": "gewöhnlichen",
+"B": "allgemeinen"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-01"
+},
+{
+"fold": 1,
+"page": 37,
+"row": 1,
+"sent": "hier sind die obersätze sämtlich axiome, die ____ entweder triviale sätze oder",
+"nth": 8,
+"of": 12,
+"kind": "h-true",
+"pair": [
+"untersätze",
+"untersatz"
+],
+"true": "untersätze",
+"decoy": "untersatz",
+"cand": {
+"A": "untersatz",
+"B": "untersätze"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-02"
+},
+{
+"fold": 2,
+"page": 16,
+"row": 2,
+"sent": "____ aus einigen.",
+"nth": 1,
+"of": 3,
+"kind": "h-true",
+"pair": [
+"formeln",
+"formulieren"
+],
+"true": "formeln",
+"decoy": "formulieren",
+"cand": {
+"A": "formeln",
+"B": "formulieren"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-02"
+},
+{
+"fold": 1,
+"page": 84,
+"row": 4,
+"sent": "es ergibt sich ____ jede im prädikatenkalkül ableitbare formel ist zweizählig",
+"nth": 4,
+"of": 11,
+"kind": "h-true",
+"pair": [
+"also",
+"sowie"
+],
+"true": "also",
+"decoy": "sowie",
+"cand": {
+"A": "also",
+"B": "sowie"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-02"
+},
+{
+"fold": 2,
+"page": 82,
+"row": 12,
+"sent": "heuristische überlegung: ____ wir die ausgangsformeln und schemata des prädikatenkalküls",
+"nth": 3,
+"of": 10,
+"kind": "t-true",
+"pair": [
+"der",
+"da"
+],
+"true": "da",
+"decoy": "der",
+"cand": {
+"A": "da",
+"B": "der"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-03"
+},
+{
+"fold": 2,
+"page": 42,
+"row": 19,
+"sent": "es besteht ____ in dieser hinsicht keine dualität.",
+"nth": 3,
+"of": 8,
+"kind": "h-true",
+"pair": [
+"also",
+"sowohl"
+],
+"true": "also",
+"decoy": "sowohl",
+"cand": {
+"A": "sowohl",
+"B": "also"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-03"
+},
+{
+"fold": 1,
+"page": 88,
+"row": 1,
+"sent": "es gibt also formeln, die ____ im endlichen allgemein gelten.",
+"nth": 6,
+"of": 10,
+"kind": "t-true",
+"pair": [
+"können",
+"nur"
+],
+"true": "nur",
+"decoy": "können",
+"cand": {
+"A": "können",
+"B": "nur"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-03"
+},
+{
+"fold": 2,
+"page": 41,
+"row": 4,
+"sent": "¤ nämlich man ____ ¤",
+"nth": 4,
+"of": 5,
+"kind": "t-true",
+"pair": [
+"habe",
+"hat"
+],
+"true": "hat",
+"decoy": "habe",
+"cand": {
+"A": "habe",
+"B": "hat"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-04"
+},
+{
+"fold": 2,
+"page": 18,
+"row": 2,
+"sent": "kann ____ ¤ wie ¤ abgeleitet werden.",
+"nth": 2,
+"of": 7,
+"kind": "t-true",
+"pair": [
+"also",
+"sowohl"
+],
+"true": "sowohl",
+"decoy": "also",
+"cand": {
+"A": "sowohl",
+"B": "also"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-04"
+},
+{
+"fold": 2,
+"page": 17,
+"row": 1,
+"sent": "bemerkung: ____ wir unsere regeln:",
+"nth": 2,
+"of": 5,
+"kind": "t-true",
+"pair": [
+"wann",
+"wenn"
+],
+"true": "wenn",
+"decoy": "wann",
+"cand": {
+"A": "wenn",
+"B": "wann"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-04"
+},
+{
+"fold": 2,
+"page": 120,
+"row": 5,
+"sent": "beweisbar ist dahin präzisieren: wenn eine formel der ersten stufe ____ keine freien",
+"nth": 11,
+"of": 13,
+"kind": "h-true",
+"pair": [
+"mit",
+"jetzt"
+],
+"true": "mit",
+"decoy": "jetzt",
+"cand": {
+"A": "mit",
+"B": "jetzt"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-05"
+},
+{
+"fold": 2,
+"page": 43,
+"row": 9,
+"sent": "während die ____ axiome sind.",
+"nth": 3,
+"of": 5,
+"kind": "h-true",
+"pair": [
+"untersätze",
+"untersatz"
+],
+"true": "untersätze",
+"decoy": "untersatz",
+"cand": {
+"A": "untersatz",
+"B": "untersätze"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-05"
+},
+{
+"fold": 2,
+"page": 1,
+"row": 16,
+"sent": "die logische zeichen-sprache zusammen ____ derjenigen der mathematik und physik",
+"nth": 5,
+"of": 10,
+"kind": "t-true",
+"pair": [
+"bei",
+"mit"
+],
+"true": "mit",
+"decoy": "bei",
+"cand": {
+"A": "mit",
+"B": "bei"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-05"
+},
+{
+"fold": 2,
+"page": 80,
+"row": 2,
+"sent": "____ auf theorien. beispiele.",
+"nth": 1,
+"of": 4,
+"kind": "t-true",
+"pair": [
+"anordnung",
+"anwendung"
+],
+"true": "anwendung",
+"decoy": "anordnung",
+"cand": {
+"A": "anordnung",
+"B": "anwendung"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-06"
+},
+{
+"fold": 1,
+"page": 47,
+"row": 1,
+"sent": "man kann nun ____ jedes schema in jede zeile einer der vier möglichkeiten",
+"nth": 4,
+"of": 13,
+"kind": "t-true",
+"pair": [
+"zb",
+"bei"
+],
+"true": "bei",
+"decoy": "zb",
+"cand": {
+"A": "zb",
+"B": "bei"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-06"
+},
+{
+"fold": 2,
+"page": 17,
+"row": 15,
+"sent": "hier ____ ¤ und ¤ eliminiert.",
+"nth": 2,
+"of": 6,
+"kind": "h-true",
+"pair": [
+"werden",
+"hat"
+],
+"true": "werden",
+"decoy": "hat",
+"cand": {
+"A": "hat",
+"B": "werden"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-06"
+},
+{
+"fold": 2,
+"page": 82,
+"row": 18,
+"sent": "worin ____ nun die „anwendung“ auf endliche individuenbereiche.",
+"nth": 2,
+"of": 8,
+"kind": "t-true",
+"pair": [
+"bestand",
+"besteht"
+],
+"true": "besteht",
+"decoy": "bestand",
+"cand": {
+"A": "bestand",
+"B": "besteht"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-07"
+},
+{
+"fold": 1,
+"page": 46,
+"row": 1,
+"sent": "um eine provisorische ____ zu haben, wollen wir schreiben",
+"nth": 4,
+"of": 9,
+"kind": "t-true",
+"pair": [
+"beziehung",
+"bezeichnung"
+],
+"true": "bezeichnung",
+"decoy": "beziehung",
+"cand": {
+"A": "beziehung",
+"B": "bezeichnung"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-07"
+},
+{
+"fold": 1,
+"page": 92,
+"row": 9,
+"sent": "wir bekommen so eine art elementare mengenlehre. aber auch mengen ____ paaren",
+"nth": 11,
+"of": 12,
+"kind": "t-true",
+"pair": [
+"der",
+"von"
+],
+"true": "von",
+"decoy": "der",
+"cand": {
+"A": "der",
+"B": "von"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-07"
+},
+{
+"fold": 1,
+"page": 44,
+"row": 19,
+"sent": "deutung unseres kalküls ____ prädikatenkalkül.",
+"nth": 4,
+"of": 5,
+"kind": "h-true",
+"pair": [
+"als",
+"alle"
+],
+"true": "als",
+"decoy": "alle",
+"cand": {
+"A": "als",
+"B": "alle"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-08"
+},
+{
+"fold": 1,
+"page": 87,
+"row": 27,
+"sent": "____ folgen ¤",
+"nth": 1,
+"of": 3,
+"kind": "t-true",
+"pair": [
+"werte",
+"also"
+],
+"true": "also",
+"decoy": "werte",
+"cand": {
+"A": "werte",
+"B": "also"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-08"
+},
+{
+"fold": 2,
+"page": 75,
+"row": 3,
+"sent": "anwendung auf mehrere folgenden allzeichen ____ seinszeichen.",
+"nth": 6,
+"of": 7,
+"kind": "t-true",
+"pair": [
+"disjunktiven",
+"bzw"
+],
+"true": "bzw",
+"decoy": "disjunktiven",
+"cand": {
+"A": "bzw",
+"B": "disjunktiven"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-08"
+},
+{
+"fold": 2,
+"page": 43,
+"row": 19,
+"sent": "es ____ abgeleitet werden ¤",
+"nth": 2,
+"of": 5,
+"kind": "h-true",
+"pair": [
+"soll",
+"behandeln"
+],
+"true": "soll",
+"decoy": "behandeln",
+"cand": {
+"A": "behandeln",
+"B": "soll"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-09"
+},
+{
+"fold": 1,
+"page": 8,
+"row": 14,
+"sent": "den wert „wahr“ ____",
+"nth": 4,
+"of": 4,
+"kind": "h-true",
+"pair": [
+"hat",
+"haben"
+],
+"true": "hat",
+"decoy": "haben",
+"cand": {
+"A": "haben",
+"B": "hat"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-09"
+},
+{
+"fold": 2,
+"page": 18,
+"row": 3,
+"sent": "nämlich man setzt für ¤ ein ¤ , ____ bekommt man",
+"nth": 9,
+"of": 11,
+"kind": "h-true",
+"pair": [
+"so",
+"si"
+],
+"true": "so",
+"decoy": "si",
+"cand": {
+"A": "si",
+"B": "so"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-09"
+},
+{
+"fold": 2,
+"page": 16,
+"row": 4,
+"sent": "ferner negation ____ als gegenteil",
+"nth": 3,
+"of": 5,
+"kind": "t-true",
+"pair": [
+"können",
+"nur"
+],
+"true": "nur",
+"decoy": "können",
+"cand": {
+"A": "nur",
+"B": "können"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-10"
+},
+{
+"fold": 2,
+"page": 16,
+"row": 6,
+"sent": "____ „begriffsschrift“ ¤",
+"nth": 1,
+"of": 3,
+"kind": "h-true",
+"pair": [
+"aus",
+"und"
+],
+"true": "aus",
+"decoy": "und",
+"cand": {
+"A": "und",
+"B": "aus"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-10"
+},
+{
+"fold": 2,
+"page": 120,
+"row": 1,
+"sent": "verallgemeinerung ____ fragestellung des entscheidungsproblems.",
+"nth": 2,
+"of": 5,
+"kind": "h-true",
+"pair": [
+"der",
+"da"
+],
+"true": "der",
+"decoy": "da",
+"cand": {
+"A": "da",
+"B": "der"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-10"
+},
+{
+"fold": 1,
+"page": 88,
+"row": 11,
+"sent": "¤ durchläuft die dinge des individuenbereichs. für jeden ____ ¤ entweder den wert",
+"nth": 9,
+"of": 13,
+"kind": "t-true",
+"pair": [
+"werden",
+"hat"
+],
+"true": "hat",
+"decoy": "werden",
+"cand": {
+"A": "hat",
+"B": "werden"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-11"
+},
+{
+"fold": 1,
+"page": 87,
+"row": 20,
+"sent": "zahlen angewendet ____",
+"nth": 3,
+"of": 3,
+"kind": "h-true",
+"pair": [
+"werden",
+"wird"
+],
+"true": "werden",
+"decoy": "wird",
+"cand": {
+"A": "werden",
+"B": "wird"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-11"
+},
+{
+"fold": 2,
+"page": 41,
+"row": 15,
+"sent": "____ wertung ¤ . der ausgezeichnete wert ist ¤ .",
+"nth": 1,
+"of": 10,
+"kind": "t-true",
+"pair": [
+"indem",
+"nämlich"
+],
+"true": "nämlich",
+"decoy": "indem",
+"cand": {
+"A": "nämlich",
+"B": "indem"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-11"
+},
+{
+"fold": 2,
+"page": 123,
+"row": 13,
+"sent": "variablen prädikate. mit hilfe ____ identität definierte eigenschaften von prädikate.",
+"nth": 5,
+"of": 10,
+"kind": "h-true",
+"pair": [
+"der",
+"da"
+],
+"true": "der",
+"decoy": "da",
+"cand": {
+"A": "da",
+"B": "der"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-12"
+},
+{
+"fold": 1,
+"page": 88,
+"row": 9,
+"sent": "was ist wert für ¤ ____ variable a? wertverlauf.",
+"nth": 6,
+"of": 9,
+"kind": "h-true",
+"pair": [
+"bei",
+"mit"
+],
+"true": "bei",
+"decoy": "mit",
+"cand": {
+"A": "mit",
+"B": "bei"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-12"
+},
+{
+"fold": 2,
+"page": 17,
+"row": 11,
+"sent": "(definition der implikation ____ konjunktion.)",
+"nth": 4,
+"of": 5,
+"kind": "t-true",
+"pair": [
+"aus",
+"und"
+],
+"true": "und",
+"decoy": "aus",
+"cand": {
+"A": "und",
+"B": "aus"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-12"
+},
+{
+"fold": 2,
+"page": 82,
+"row": 19,
+"sent": "____ zweizählige bereiche. 1, 2.",
+"nth": 1,
+"of": 5,
+"kind": "h-true",
+"pair": [
+"zb",
+"bei"
+],
+"true": "zb",
+"decoy": "bei",
+"cand": {
+"A": "zb",
+"B": "bei"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-13"
+},
+{
+"fold": 1,
+"page": 51,
+"row": 19,
+"sent": "____ daher können auch nicht beziehungen zwischen mehrere gegenstände dargestellt werden.",
+"nth": 1,
+"of": 11,
+"kind": "h-true",
+"pair": [
+"und",
+"sowie"
+],
+"true": "und",
+"decoy": "sowie",
+"cand": {
+"A": "und",
+"B": "sowie"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-13"
+},
+{
+"fold": 1,
+"page": 8,
+"row": 26,
+"sent": "übergang von der ____ zur konjunktiven normalform.",
+"nth": 4,
+"of": 7,
+"kind": "t-true",
+"pair": [
+"distributiven",
+"disjunktiven"
+],
+"true": "disjunktiven",
+"decoy": "distributiven",
+"cand": {
+"A": "disjunktiven",
+"B": "distributiven"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-13"
+},
+{
+"fold": 2,
+"page": 42,
+"row": 8,
+"sent": "wert ¤ weglassen. dann nämlich liefern die formeln des ____ gesetzes stets den",
+"nth": 10,
+"of": 13,
+"kind": "h-true",
+"pair": [
+"distributiven",
+"disjunktiven"
+],
+"true": "distributiven",
+"decoy": "disjunktiven",
+"cand": {
+"A": "disjunktiven",
+"B": "distributiven"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-14"
+},
+{
+"fold": 2,
+"page": 125,
+"row": 3,
+"sent": "begriff ____ „",
+"nth": 2,
+"of": 3,
+"kind": "h-true",
+"pair": [
+"der",
+"von"
+],
+"true": "der",
+"decoy": "von",
+"cand": {
+"A": "von",
+"B": "der"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-14"
+},
+{
+"fold": 1,
+"page": 44,
+"row": 32,
+"sent": "so ____ aus dem a sein das c sein.",
+"nth": 2,
+"of": 9,
+"kind": "h-true",
+"pair": [
+"folgt",
+"forlg"
+],
+"true": "folgt",
+"decoy": "forlg",
+"cand": {
+"A": "forlg",
+"B": "folgt"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-14"
+},
+{
+"fold": 1,
+"page": 84,
+"row": 8,
+"sent": "____ nicht ¤ - zählig identisch, also gewiss nicht ableitbar sind.",
+"nth": 1,
+"of": 11,
+"kind": "t-true",
+"pair": [
+"der",
+"die"
+],
+"true": "die",
+"decoy": "der",
+"cand": {
+"A": "der",
+"B": "die"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-15"
+},
+{
+"fold": 1,
+"page": 94,
+"row": 8,
+"sent": "mehr als ¤ - zähligen individuenbereich, so auch für ____ ¤ - zähligen.",
+"nth": 10,
+"of": 13,
+"kind": "h-true",
+"pair": [
+"einen",
+"den"
+],
+"true": "einen",
+"decoy": "den",
+"cand": {
+"A": "einen",
+"B": "den"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-15"
+},
+{
+"fold": 2,
+"page": 81,
+"row": 22,
+"sent": "allerdings für variablen ____ verschiedene argumentzahl verschiedene variablen.",
+"nth": 4,
+"of": 8,
+"kind": "t-true",
+"pair": [
+"bei",
+"mit"
+],
+"true": "mit",
+"decoy": "bei",
+"cand": {
+"A": "bei",
+"B": "mit"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-15"
+},
+{
+"fold": 1,
+"page": 88,
+"row": 5,
+"sent": "abgeleitet ____ kann. (gewissermassen ist hiermit ein nachweis für die möglichkeit des unendlichen",
+"nth": 2,
+"of": 13,
+"kind": "h-true",
+"pair": [
+"werden",
+"wir"
+],
+"true": "werden",
+"decoy": "wir",
+"cand": {
+"A": "werden",
+"B": "wir"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-16"
+},
+{
+"fold": 2,
+"page": 1,
+"row": 4,
+"sent": "hilbert ____ dafür die bezeichnung theoretische logik gebraucht, durch welche eine",
+"nth": 2,
+"of": 11,
+"kind": "t-true",
+"pair": [
+"werden",
+"hat"
+],
+"true": "hat",
+"decoy": "werden",
+"cand": {
+"A": "hat",
+"B": "werden"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-16"
+},
+{
+"fold": 2,
+"page": 41,
+"row": 14,
+"sent": "nicht mehr abgeleitet werden ____",
+"nth": 5,
+"of": 5,
+"kind": "h-true",
+"pair": [
+"können",
+"nur"
+],
+"true": "können",
+"decoy": "nur",
+"cand": {
+"A": "nur",
+"B": "können"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-16"
+},
+{
+"fold": 2,
+"page": 2,
+"row": 1,
+"sent": "und leibniz hatte bereits die ersten ansätze ____ durchführung gegeben.",
+"nth": 8,
+"of": 10,
+"kind": "t-true",
+"pair": [
+"für",
+"zur"
+],
+"true": "zur",
+"decoy": "für",
+"cand": {
+"A": "für",
+"B": "zur"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-17"
+},
+{
+"fold": 1,
+"page": 10,
+"row": 15,
+"sent": "komplementaren glieder ____ negation des gegebenen ausdrucks: zb",
+"nth": 3,
+"of": 8,
+"kind": "t-true",
+"pair": [
+"der",
+"die"
+],
+"true": "die",
+"decoy": "der",
+"cand": {
+"A": "der",
+"B": "die"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-17"
+},
+{
+"fold": 1,
+"page": 95,
+"row": 4,
+"sent": "jede formel ist deduktionsgleich mit einer solchen, ____ die vorne stehenden all-zeichen sämtlich",
+"nth": 8,
+"of": 13,
+"kind": "h-true",
+"pair": [
+"wo",
+"weil"
+],
+"true": "wo",
+"decoy": "weil",
+"cand": {
+"A": "weil",
+"B": "wo"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-17"
+},
+{
+"fold": 1,
+"page": 47,
+"row": 3,
+"sent": "erhält man ¤ ____",
+"nth": 4,
+"of": 4,
+"kind": "h-true",
+"pair": [
+"fälle",
+"fall"
+],
+"true": "fälle",
+"decoy": "fall",
+"cand": {
+"A": "fall",
+"B": "fälle"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-18"
+},
+{
+"fold": 2,
+"page": 122,
+"row": 7,
+"sent": "____ noch hinzu genommen ¤ , so haben wir unendlich - abzählbar -",
+"nth": 1,
+"of": 13,
+"kind": "t-true",
+"pair": [
+"werden",
+"wird"
+],
+"true": "wird",
+"decoy": "werden",
+"cand": {
+"A": "werden",
+"B": "wird"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-18"
+},
+{
+"fold": 2,
+"page": 123,
+"row": 6,
+"sent": "____ zwischen prädikate =.",
+"nth": 1,
+"of": 4,
+"kind": "h-true",
+"pair": [
+"beziehung",
+"bezeichnung"
+],
+"true": "beziehung",
+"decoy": "bezeichnung",
+"cand": {
+"A": "bezeichnung",
+"B": "beziehung"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-18"
+},
+{
+"fold": 1,
+"page": 84,
+"row": 6,
+"sent": "identisch ist, wenn ¤ ____ eine anzahl ist.",
+"nth": 5,
+"of": 8,
+"kind": "t-true",
+"pair": [
+"irgend",
+"eg"
+],
+"true": "eg",
+"decoy": "irgend",
+"cand": {
+"A": "irgend",
+"B": "eg"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": false,
+"chain_has_decoy": false,
+"id": "p0-19"
+},
+{
+"fold": 2,
+"page": 82,
+"row": 14,
+"sent": "so müssen ____ durch anwendung auf endliche individuenbereiche wieder formeln des aussagenkalküls",
+"nth": 3,
+"of": 12,
+"kind": "t-true",
+"pair": [
+"werden",
+"wir"
+],
+"true": "wir",
+"decoy": "werden",
+"cand": {
+"A": "wir",
+"B": "werden"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-19"
+},
+{
+"fold": 2,
+"page": 2,
+"row": 6,
+"sent": "die falsche vorstellung erwartung ____ dass man mit hilfe eines logischen",
+"nth": 5,
+"of": 11,
+"kind": "t-true",
+"pair": [
+"gebracht",
+"gemacht"
+],
+"true": "gemacht",
+"decoy": "gebracht",
+"cand": {
+"A": "gebracht",
+"B": "gemacht"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-19"
+},
+{
+"fold": 1,
+"page": 33,
+"row": 28,
+"sent": "ein trivialer satz, wir brauchen ihn also nicht durch ____ syllogismus abzuleiten.",
+"nth": 10,
+"of": 12,
+"kind": "t-true",
+"pair": [
+"einen",
+"den"
+],
+"true": "den",
+"decoy": "einen",
+"cand": {
+"A": "einen",
+"B": "den"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-20"
+},
+{
+"fold": 2,
+"page": 79,
+"row": 2,
+"sent": "zusammenstellung ____ regeln. 1) bindung der freien variablen durch vorgesetzte zeichen.",
+"nth": 2,
+"of": 11,
+"kind": "h-true",
+"pair": [
+"der",
+"von"
+],
+"true": "der",
+"decoy": "von",
+"cand": {
+"A": "der",
+"B": "von"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-20"
+},
+{
+"fold": 2,
+"page": 82,
+"row": 20,
+"sent": "¤ ____ ersetzt durch ¤",
+"nth": 2,
+"of": 5,
+"kind": "t-true",
+"pair": [
+"werden",
+"wird"
+],
+"true": "wird",
+"decoy": "werden",
+"cand": {
+"A": "werden",
+"B": "wird"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-20"
+},
+{
+"fold": 1,
+"page": 9,
+"row": 3,
+"sent": "frage der ____ von symbolen.",
+"nth": 3,
+"of": 5,
+"kind": "h-true",
+"pair": [
+"entbehrlichkeit",
+"notwendigkeit"
+],
+"true": "entbehrlichkeit",
+"decoy": "notwendigkeit",
+"cand": {
+"A": "notwendigkeit",
+"B": "entbehrlichkeit"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-21"
+},
+{
+"fold": 1,
+"page": 34,
+"row": 23,
+"sent": "wir einfach ____ verfahren:",
+"nth": 3,
+"of": 4,
+"kind": "h-true",
+"pair": [
+"so",
+"si"
+],
+"true": "so",
+"decoy": "si",
+"cand": {
+"A": "so",
+"B": "si"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-21"
+},
+{
+"fold": 1,
+"page": 51,
+"row": 20,
+"sent": "in der mathematik ____ wir immer mit solche beziehungen zu tun. bezeichnung: prädikat im",
+"nth": 4,
+"of": 14,
+"kind": "t-true",
+"pair": [
+"hat",
+"haben"
+],
+"true": "haben",
+"decoy": "hat",
+"cand": {
+"A": "hat",
+"B": "haben"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-21"
+},
+{
+"fold": 2,
+"page": 43,
+"row": 3,
+"sent": "____ untersätze dasselbe vorderglied haben wie der zu beweisende satz.",
+"nth": 1,
+"of": 10,
+"kind": "t-true",
+"pair": [
+"als",
+"alle"
+],
+"true": "alle",
+"decoy": "als",
+"cand": {
+"A": "als",
+"B": "alle"
+},
+"role": {
+"A": "decoy",
+"B": "true"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p0-22"
+},
+{
+"fold": 1,
+"page": 34,
+"row": 22,
+"sent": "lassen wir nun komplexe im nachsatz ____ so können",
+"nth": 7,
+"of": 9,
+"kind": "h-true",
+"pair": [
+"zu",
+"speziellen"
+],
+"true": "zu",
+"decoy": "speziellen",
+"cand": {
+"A": "zu",
+"B": "speziellen"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p1-22"
+},
+{
+"fold": 2,
+"page": 75,
+"row": 25,
+"sent": "herstellung ____ normalform. voranziehen der all und seinszeichen.",
+"nth": 2,
+"of": 8,
+"kind": "t-true",
+"pair": [
+"die",
+"der"
+],
+"true": "der",
+"decoy": "die",
+"cand": {
+"A": "der",
+"B": "die"
+},
+"role": {
+"A": "true",
+"B": "decoy"
+},
+"chain_has": true,
+"chain_has_decoy": false,
+"id": "p2-22"
+}
+]

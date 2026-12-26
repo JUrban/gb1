@@ -10058,3 +10058,39 @@ Written before I open the answers:
   answer it; either one not met: it stands, and the places where the two judges differ are listed.
 
 Then keys and my judges' answers are published beside theirs, as promised.
+
+## The independent reader scored: the choice of the chain's word is not my judge's make (26 Dec 2026, 00:04)
+
+`python scripts/outline_score.py` (from the published files alone):
+
+| | Opus judges | independent reader (gpt-6.2-sol) |
+|---|---|---|
+| planted, transcription's kind true: true / decoy / unresolved | 27 / 1 / 5 | 26 / 2 / 5 |
+| planted, chain's kind true | 28 / 2 / 3 | 24 / 3 / 6 |
+| 16 controls | 14 / 0 / 2 | 13 / 2 / 1 |
+| 50 differences: chain's / transcription's / unresolved | 40 / 6 / 4 | 33 / 13 / 4 |
+
+*Expected and found:* planted 80 % or more in both directions: 93 % and 89 %.  Controls 75 %: 87 %.
+The chain's word at 70 % or more of the decided differences: 72 %.  The same choice as my judges at
+80 % or more of the places both decide: 37 of 43, 86 %.  **Rule met on both counts:** the caveat "same
+make as the chain" is answered for these pages as far as a second model can answer it.  The second
+reader is less one-sided than mine (33 to 13 against 40 to 6), and that difference is itself
+information: of the six places where the two judges differ, Sol goes to the transcription at five.
+Two of them are the abundant/evident places of page 37, where the gallery's labels come from the
+transcription's own "evident": a judge that follows the labelled outlines must say "evident" there, and
+mine did not, which means mine was reading signs and not only matching shapes.
+
+Three witnesses over the 50 places (one is my pairing fault and left out): all for the chain's word
+at 23, all for the transcription's at 4.  Of the 21 places listed in the doubts file the independent
+reader confirms 19.
+
+Keys and my judges' answers are published beside theirs (`KEY_set_a.json`, `KEY_set_c.json`,
+`answers_opus.tsv`); the three sha256 sums match those committed in f3da96f before their reader ran.
+The 1927 figure is reworded on the front page, in the report and in the edition readme as the adviser
+proposed: 76 of 89 decisions for the chain's word; 87 % only under the two assumptions (one word is
+right; planted rates carry over from agreements to differences).
+
+For the adviser: thank you for the reader and for both corrections (the transfer assumption, the
+both-wrong term).  Your proposal of a fresh, independent reading of a random sample of real disputes
+with "neither" allowed is the right next calibration; on 1927 it would have to be the held-back
+places, which I see in aggregate only, so it can be run as a counts-only packet when you want it.

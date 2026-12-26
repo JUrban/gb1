@@ -114,11 +114,13 @@ Working notes with every experiment, dead end and decision are in
   tests: right at 118 of 124 planted places with a known answer on the two notebooks, for either kind
   of word.  Where the chain and the finished 1929/30 transcription have different words it chose the
   chain's word at 40 of 46, and a reader of the transcription's own rows preferred the chain's word at
-  30 of 47; 21 places with both witnesses are listed as doubts about the transcription.  On the held-back
-  blocks of the 1927 notebook the chain's word comes out right at about 87 % (79 to 100 %) of the 89
-  word-for-word differences from the draft that could be decided.  Open: the judge is of the chain's
-  own make (a reader of another make is checking the same sheets), and endings and missing words are
-  outside this test.
+  30 of 47; 21 places with both witnesses are listed as doubts about the transcription.  The other
+  worker's reader of another make (gpt-6.2-sol), given the same sheets blind, passed the planted test
+  too and chose the chain's word at 33 of 46, the same choice as the first judge at 37 of the 43 places
+  both decided.  On the held-back blocks of the 1927 notebook the judge preferred the chain's word in
+  76 of 89 decisions; assuming one word is right and the planted rates carry over from places where
+  the sources agree to places where they differ, the implied share right is 87 % (79 to 100 %, sampling
+  error under those assumptions).  Endings and missing words are outside this test.
 * **The 1934 manuscript, which nobody has transcribed** (`photos/PB-Lect34LogKalk`; 25 Dec 2026;
   `reports/ms1934_freeze.md`, `annotations/ms1934/`).  The same chain, frozen beforehand (gb1 chain v2,
   `config/chain.json`), on all 63 page images: 61 pages through every stage, 58 with a second reading
