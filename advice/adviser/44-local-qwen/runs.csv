@@ -159,3 +159,5 @@ q4-serial-2,qwen4-q5,serial_read.py,9511f00,1929-30,second single-caller pass wi
 q4-serial-paired,image-repeatability,serial_eval.py,39c72a8,1929-30,identical images and prompts on 48 presentations for two single and two concurrent passes,,q4-serial-1 q4-serial-2 q4-rival-image q4-control-image,serial.md
 a1c-images3,fold-images,../53-folds/fold_images.py,1d9f89e,1929-30,unlabelled original line images for fold 3,,,../53-folds/README.md
 a1c-images4,fold-images,../53-folds/fold_images.py,1d9f89e,1929-30,unlabelled original line images for fold 4,,,../53-folds/README.md
+q4-selective1-score-v2,selective1-score,selective1_eval.py,980050c,1929-30,fold 1 fixed half and all controls with direct packet verification,,q4-selective1-ranks q4-selective1-full q4-selective1-forward q4-selective1-reverse,selective1.md
+q4-support-test-v2,support-test,support.py,980050c,1929-30,fixed predictions on fold 1 strict edits using verified packets,,q4-support-fit q4-selective1-score-v2,support.md

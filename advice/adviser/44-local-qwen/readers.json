@@ -313,5 +313,17 @@
     "model": "frozen Qwen4 image choices",
     "protocol": "paired ternary picks and two-order editing decisions without a key",
     "inference": false
+  },
+  "selective1-score": {
+    "model": "frozen short and full Qwen4 choices",
+    "protocol": "comparison of fixed group ranks with verified input page hashes",
+    "inference": false,
+    "supersedes": "q4-selective1-score"
+  },
+  "support-test": {
+    "model": "frozen Qwen4 changes and whole-line choices",
+    "protocol": "fixed probabilities and fold 1 replay with verified input page hashes",
+    "inference": false,
+    "supersedes": "q4-support-test"
   }
 }
