@@ -215,3 +215,5 @@ astra-math-copy,astra,../56-reread/math_pass.py,0062072,1929-30,notation only fr
 astra-math-forecast,astra,../56-reread/math_pass.py,0062072,1929-30,crossed argument and word forecasts with and without early access to copied symbols,,astra-math-copy astra-f2-text astra-f2-look,../56-reread/math.md
 astra-math-return,astra,../56-reread/math_pass.py,0062072,1929-30,word decisions on both matched readings after seeing the original handwriting,,astra-math-forecast,../56-reread/math.md
 astra-math-score,opus-method-counts,../56-reread/math_eval.py,90573fd,1929-30,word error contrast for early versus later access to notation across four matched pages,,paired25-words astra-math-copy astra-math-forecast astra-math-return,../56-reread/math.md
+three12-words,opus-method-counts,../56-reread/three.py,234bb7d,1929-30,agreement over Opus on twelve pages and proposal bounds,,paired12-words,../56-reread/three.md
+three25-words,opus-method-counts,../56-reread/three.py,234bb7d,1929-30,agreement over Opus on all fold 2 pages and proposal bounds,,paired25-words,../56-reread/three.md

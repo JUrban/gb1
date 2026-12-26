@@ -42,3 +42,26 @@ on the same error. Count how often an accepted span is exactly
 the corresponding optical text when that correspondence is
 unambiguous. Record changes reverting a correction separately.
 This is a diagnostic only. It will not veto a change.
+
+## Reproduction
+
+[Scorer](three.py) · [Enumeration and retention tests](test_three.py)
+
+For a return to the optical text, require both surrounding anchors
+to be mandatory equal words in an alignment from Opus to the optical
+row, or the corresponding row boundaries. Evaluate each such
+reversion singly as well as counting the aggregate results. These
+single changes need not add up to the net effect over the whole row.
+
+The small enumeration checks all 343 triples of strings of length
+up to two over two tokens. For each of seven possible references
+compare the dynamic program with every permissible combination
+of complete alternatives. The tests also include repeated words,
+protection of the formula placeholder and a row in which two
+returns to the optical text have opposite effects.
+
+```bash
+python -B -m unittest -q test_three
+python -B three.py "$ROOT" "$PRIVATE" "$LEDGER" pilot
+python -B three.py "$ROOT" "$PRIVATE" "$LEDGER" fold2
+```
