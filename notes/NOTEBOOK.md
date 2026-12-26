@@ -15229,3 +15229,27 @@ its last message that it had used shell tools beside Python.  Nothing of another
 outside its folder was opened.  Cost: 328,048 Sonnet tokens.  The afternoon in all: Opus 75 readers,
 6,320,834 tokens; Sonnet 96 readers, 7,507,052; my two announcements together were 7.0 million Opus and 7.6
 million Sonnet.
+
+## H58 registered: a control for H56 and H57, the short time limit without the labels (26 Dec 2026, 16:27 UTC)
+
+**Why.**  Writing up H57 I see a second difference between its referees and those of H52 that I had not
+weighed: the prompt.  The referees of H52 were given 40 minutes and 70 tool calls; those of H56 and H57, to end
+by 17:00, were told to hand in within 15 minutes with 50 calls.  A referee in a hurry may mark less.  If so,
+the 3 marks of H57 are not the labels' doing, and, more important, **the second round of H56 looks better than
+it is**: its referees marked 6 steps where the first round's had marked 25, and they had the short prompt.
+
+**Design.**  One more draw on the four once-mended 1927 proofs (`mend_1927`, 16 marks): Sonnet referee, second
+brief, **no labels**, the prompt of H56 and H57 word for word without the clause on labels.  Three draws then
+stand on the same proofs: H52 (no labels, 40 minutes) 10 of 109 steps marked; H57 (labels, 15 minutes) 3 of
+118; this one (no labels, 15 minutes).  No joiners: the measure is the number of steps marked and the verdicts.
+
+**Expectation.**  I do not know; between 5 and 9.
+
+**Decision rule.**  7 or more steps marked: the short prompt is not what lowers the marks; H56 stands as
+written, and H57's reason (the labels, or the draw) stands.  4 or fewer: the short prompt, or the draw, gives
+as few marks as the labels did; H56 is then qualified in the notebook and the report (its count of settled
+proofs and the fall from 25 marks to 6 may owe part to a hurried referee), and nothing is concluded about the
+labels.  5 or 6: neither is concluded, and both entries get a sentence saying so.
+
+**Cost.**  Four Sonnet referees, about 0.33 million tokens; this takes the Sonnet total of the afternoon about
+0.25 million beyond the two amounts I announced, said here before the run.  Started before 16:40.
