@@ -54,3 +54,25 @@ The [two plans](reader.md) have digests
 `a6bbc98990ce4cdbeebb0028f8ef6948f0669fca6721af4bc0cf1d15de428020`
 (German). They and the registered [dependency check](context.md)
 are independent of these file contents.
+
+## Checking the returned scores without opening the key
+
+I ran both tests for [Alice's scorer](../../../scripts/h39_exchange_score.py)
+at 6bec597. It reproduces 54 alone and 81 on shared rows from the
+four original location tables. With the [adapter](exchange.py)
+the additional groups have 48, 23 and 64 items. On artificial
+votes the [aggregate check](check_totals.py) reconstructs all
+nine cells of the paired comparison, including the two directions
+of abstention. Its tests cover all 27 ways of deciding one example
+of each H39 category. It also checks the H39 margins in the
+notebook, candidate coverage and non-choices against the sender's
+commitments, and sums of complementary subsets. This can catch
+inconsistent counts. It cannot certify which word the working
+draft had in a particular position.
+
+```bash
+python -B -m unittest -q test_totals
+python -B check_totals.py "$RETURNED_COUNTS"
+# Each later arm with its exchange manifest
+python -B check_totals.py "$LATER_COUNTS" --pins "$MANIFEST"
+```
