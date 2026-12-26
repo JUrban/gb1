@@ -1,0 +1,302 @@
+{
+  "absence": {
+    "delayed": {
+      "best_high": 11,
+      "best_low": 11,
+      "beyond_draft": 4,
+      "beyond_strict": 5,
+      "draft_high": 12,
+      "draft_low": 12,
+      "dropped_after_strict": 0,
+      "dropped_from_draft": 4,
+      "ink_high": 12,
+      "ink_low": 12,
+      "shared_draft_ink": 8,
+      "strict_high": 7,
+      "strict_low": 7,
+      "total": 66
+    },
+    "immediate": {
+      "best_high": 16,
+      "best_low": 16,
+      "beyond_draft": 6,
+      "beyond_strict": 7,
+      "draft_high": 14,
+      "draft_low": 14,
+      "dropped_after_strict": 0,
+      "dropped_from_draft": 2,
+      "ink_high": 18,
+      "ink_low": 18,
+      "shared_draft_ink": 12,
+      "strict_high": 11,
+      "strict_low": 11,
+      "total": 66
+    }
+  },
+  "counts": {
+    "delayed": {
+      "best": {
+        "absent": {
+          "emitted": 31,
+          "high": 11,
+          "low": 11,
+          "reference": 66
+        },
+        "alternative": {
+          "emitted": 28,
+          "high": 20,
+          "low": 20,
+          "reference": 40
+        },
+        "first": {
+          "emitted": 530,
+          "high": 460,
+          "low": 460,
+          "reference": 479
+        },
+        "page": {
+          "emitted": 3,
+          "high": 0,
+          "low": 0,
+          "reference": 28
+        },
+        "raw": {
+          "emitted": 5,
+          "high": 2,
+          "low": 2,
+          "reference": 2
+        }
+      },
+      "draft": {
+        "absent": {
+          "emitted": 63,
+          "high": 12,
+          "low": 12,
+          "reference": 66
+        },
+        "alternative": {
+          "emitted": 35,
+          "high": 19,
+          "low": 19,
+          "reference": 40
+        },
+        "first": {
+          "emitted": 469,
+          "high": 423,
+          "low": 423,
+          "reference": 479
+        },
+        "page": {
+          "emitted": 17,
+          "high": 2,
+          "low": 2,
+          "reference": 28
+        },
+        "raw": {
+          "emitted": 14,
+          "high": 2,
+          "low": 2,
+          "reference": 2
+        }
+      },
+      "ink": {
+        "absent": {
+          "emitted": 26,
+          "high": 12,
+          "low": 12,
+          "reference": 66
+        },
+        "alternative": {
+          "emitted": 25,
+          "high": 18,
+          "low": 18,
+          "reference": 40
+        },
+        "first": {
+          "emitted": 537,
+          "high": 462,
+          "low": 462,
+          "reference": 479
+        },
+        "page": {
+          "emitted": 3,
+          "high": 0,
+          "low": 0,
+          "reference": 28
+        },
+        "raw": {
+          "emitted": 5,
+          "high": 2,
+          "low": 2,
+          "reference": 2
+        }
+      },
+      "strict": {
+        "absent": {
+          "emitted": 18,
+          "high": 7,
+          "low": 7,
+          "reference": 66
+        },
+        "alternative": {
+          "emitted": 25,
+          "high": 18,
+          "low": 18,
+          "reference": 40
+        },
+        "first": {
+          "emitted": 544,
+          "high": 465,
+          "low": 465,
+          "reference": 479
+        },
+        "page": {
+          "emitted": 2,
+          "high": 0,
+          "low": 0,
+          "reference": 28
+        },
+        "raw": {
+          "emitted": 5,
+          "high": 2,
+          "low": 2,
+          "reference": 2
+        }
+      }
+    },
+    "immediate": {
+      "best": {
+        "absent": {
+          "emitted": 27,
+          "high": 16,
+          "low": 16,
+          "reference": 66
+        },
+        "alternative": {
+          "emitted": 18,
+          "high": 14,
+          "low": 14,
+          "reference": 40
+        },
+        "first": {
+          "emitted": 544,
+          "high": 467,
+          "low": 467,
+          "reference": 479
+        },
+        "page": {
+          "emitted": 7,
+          "high": 0,
+          "low": 0,
+          "reference": 28
+        },
+        "raw": {
+          "emitted": 3,
+          "high": 1,
+          "low": 1,
+          "reference": 2
+        }
+      },
+      "draft": {
+        "absent": {
+          "emitted": 33,
+          "high": 14,
+          "low": 14,
+          "reference": 66
+        },
+        "alternative": {
+          "emitted": 15,
+          "high": 10,
+          "low": 10,
+          "reference": 40
+        },
+        "first": {
+          "emitted": 535,
+          "high": 462,
+          "low": 462,
+          "reference": 479
+        },
+        "page": {
+          "emitted": 11,
+          "high": 1,
+          "low": 1,
+          "reference": 28
+        },
+        "raw": {
+          "emitted": 2,
+          "high": 1,
+          "low": 1,
+          "reference": 2
+        }
+      },
+      "ink": {
+        "absent": {
+          "emitted": 28,
+          "high": 18,
+          "low": 18,
+          "reference": 66
+        },
+        "alternative": {
+          "emitted": 16,
+          "high": 14,
+          "low": 14,
+          "reference": 40
+        },
+        "first": {
+          "emitted": 545,
+          "high": 468,
+          "low": 468,
+          "reference": 479
+        },
+        "page": {
+          "emitted": 6,
+          "high": 1,
+          "low": 1,
+          "reference": 28
+        },
+        "raw": {
+          "emitted": 2,
+          "high": 1,
+          "low": 1,
+          "reference": 2
+        }
+      },
+      "strict": {
+        "absent": {
+          "emitted": 20,
+          "high": 11,
+          "low": 11,
+          "reference": 66
+        },
+        "alternative": {
+          "emitted": 15,
+          "high": 13,
+          "low": 13,
+          "reference": 40
+        },
+        "first": {
+          "emitted": 553,
+          "high": 468,
+          "low": 468,
+          "reference": 479
+        },
+        "page": {
+          "emitted": 5,
+          "high": 0,
+          "low": 0,
+          "reference": 28
+        },
+        "raw": {
+          "emitted": 2,
+          "high": 1,
+          "low": 1,
+          "reference": 2
+        }
+      }
+    }
+  },
+  "receipts": {
+    "lexical12-words": "182ccd7e0c460a30420236ebcd1a4a681876512947605ab17210a1561c5a51a1",
+    "passage12-words": "bab853888bcaa305591f72d225064c5068505ee80672979791121dfd177eb076"
+  }
+}

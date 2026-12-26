@@ -1,5 +1,7 @@
 # Read the passage before seeing the preferred optical wording
 
+[Results and lexical follow-up](passage-results.md) · 177 and 176 errors on 743 words.
+
 26 December, after the [conjecture audit](conjectures.md). Register
 the following comparison before making a new reader call. It uses
 the same twelve development pages. Do not select by earlier scores.
