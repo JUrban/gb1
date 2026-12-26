@@ -1,0 +1,408 @@
+{
+ "counts": {
+  "as handed in: proofs": 4,
+  "as handed in: proofs with 3 drafts": 3,
+  "as handed in: draft 0: marks": 16,
+  "as handed in: draft 0: marks joined to a line of the proof by words": 9,
+  "as handed in: draft 0: marked lines changed or gone in the next draft": 13,
+  "as handed in: draft 0: marks joined to a line of the proof by label": 5,
+  "as handed in: draft 0: marked lines that stand word for word in the next draft: follows": 1,
+  "as handed in: draft 1: marks": 18,
+  "as handed in: draft 1: marks joined to a line of the proof by words": 10,
+  "as handed in: draft 1: marks on a line new or changed in this draft": 6,
+  "as handed in: draft 1: marked lines changed or gone in the next draft": 13,
+  "as handed in: draft 1: marks joined to a line of the proof by label": 5,
+  "as handed in: draft 1: marks on a line that stood word for word in the draft before: passed there (a table line said yes)": 7,
+  "as handed in: draft 1: marked lines that stand word for word in the next draft: follows": 1,
+  "as handed in: draft 1: marked lines that stand word for word in the next draft: no table line joined to it": 1,
+  "as handed in: last draft: marks on a line that stood before and was marked in an earlier draft (an objection that stands)": 0,
+  "as handed in: last draft: marks on a line that stood before and was never marked before": 0,
+  "as handed in: last draft: marks on a line new or changed in it": 0,
+  "as handed in: proofs whose last draft has a mark on an unchanged line": 0,
+  "as handed in: proofs with 2 drafts": 1,
+  "as handed in: draft 0: marks not joined to a line": 2,
+  "as handed in: draft 1: marks not joined to a line": 3,
+  "as handed in: draft 1: marks on a line that stood word for word in the draft before: no table line spoke of it there": 2
+ },
+ "marks": {
+  "v07": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "1, If it ends, all is right",
+    "line": "**If it ends, all is right (by hand).** Expanded axioms are instances of B1&..&Bk -> Bi or its dual, identities stay identities, detachments stay detachments, the copies give the conjunction as on page 92.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "2, Is E2 the first?",
+    "line": "**Is E2 the first?** A single obstacle G -> (a)Ba with (a)Ba also inside G forces no circle if it stands there outside other quantifiers: the two can be split (K09, with one side letter). Nested occurrences with one obstacle are undecided.",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "3, Lemma 1, all cases covered",
+    "line": "**Lemma 1.** Each closed instance of a proved formula follows by propositional logic from finitely many formulas: (S) (Ex)B -> B(c); (K) B(t) -> (Ex)B; (N) quantifier-free formulas right for all numerals. *Proof* by induction on the proof. Detachment: unite the sets, other variables become 0. Rule for there-is: put c for the eigenvariable, add S. Equality axioms with quantified A: induction on A.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "3, Lemma 2, choice of c",
+    "line": "**Lemma 2.** Let N be numerical and follow from D. Then it follows from a D' of kind (N) only. *Step:* among the constants of highest rank n in D take c, named by (Ex)B, lying inside no other of rank n; let t1..tk be its terms in K, and D0 the rest.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "3, Lemma 2, 1",
+    "line": "1. Put B(c) for (Ex)B. D0 is unchanged, since only a formula of higher rank could contain (Ex)B. N follows from D0 and all B(ti) -> B(c).",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "3, Lemma 2, 3",
+    "line": "**Outcome.** The repair with lists is not enough: E2 below has two obstacles, and *no* finite lists make its starting formulas right. Yet the theorem is true for proofs without the induction schema (91 r11): the elimination below always ends. With induction the gap stays.",
+    "how": "words",
+    "stays": true,
+    "then": "follows"
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "3, Lemma 2, 5",
+    "line": "5. These are again S, K, N. No rank rises, and the other constants of rank n are unchanged: their number falls by 1. Induction on (n, number).",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "4, Induction",
+    "line": "- **Induction (92 r19-r25).** Lemma 1 has no case for it. By Goedel's second theorem no bound as simple as the thread length can work for induction with all formulas. Quantifier-free induction: not treated.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2_1927 (handed back)",
+    "label": "1 equality axioms",
+    "line": "- Equality axioms t=u -> (At -> Au). At and Au are one formula with two arguments, like Ka and Kb of an axiom, so by the definition above corresponding quantifiers in them are one and have the same list. After the expansion At and Au therefore differ only in having t for u. If t and u have different values, the premise is wrong and the formula right; if they have the same value, At and Au are both right or both wrong, and the formula is right (K14; with two different lists it can be wrong).",
+    "how": "words",
+    "stood_before": false,
+    "stood_from": 1,
+    "said_before": {},
+    "marked_earlier": false,
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2_1927 (handed back)",
+    "label": "E3",
+    "line": "**E3, no quantifier inside another**: D = (x) x' not 0, B = (x) x'' not 0, C = 0=0, with D & not-C -> B (uses D at a') and B & C -> D (uses B at y'), joined by an identity. Endless (K07). K08: the identities in E1-E3 identify no more than they must.",
+    "how": "label",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes"
+     ]
+    },
+    "marked_earlier": false,
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2_1927 (handed back)",
+    "label": "E6 A2,A3 told apart",
+    "line": "**Is E2 the first?** No. One obstacle and one quantifier axiom suffice, with one list for each quantifier and no quantifier inside another. **E6**: let Ba be a' not 0, A = (a)Ba, let F, E, N all be 0=0, and G = (F -> A) & ((F & E) v not-A).",
+    "how": "label",
+    "stood_before": false,
+    "stood_from": 1,
+    "said_before": {},
+    "marked_earlier": false,
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2_1927 (handed back)",
+    "label": "E6 A1 to A4 one, list never closes",
+    "line": "Fewer do not suffice: without a rule there is no eigenvariable, without a quantifier axiom no term goes into a list; in both cases there is no circle, and the procedure ends (section 1). E6 does not do what E2 does: Ba is right for every numeral, so A is right for any list, and all starting formulas of E6 are right for any lists (K17). Only in E2 is it shown that no finite lists can be right.",
+    "how": "label",
+    "stood_before": false,
+    "stood_from": 1,
+    "said_before": {},
+    "marked_earlier": false,
+    "stays": true,
+    "then": "follows"
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_1927_c",
+    "label": "1: definition of one quantifier",
+    "line": "Two quantifier signs are *one quantifier* if an inference forces it (cut formula of a detachment, same letter of an identity, Ka and Kb of an axiom). Each has a list of numerals; an empty list counts as {0}.",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes"
+     ]
+    },
+    "marked_earlier": false,
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_1927_c",
+    "label": "2: E6, A4 and A5 one",
+    "line": "K01-K21: `checks/run_all.py`; K01 checks all proofs by the rules alone (E6: K15).",
+    "how": "label",
+    "stood_before": false,
+    "stood_from": 1,
+    "said_before": {},
+    "marked_earlier": false,
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_1927_c",
+    "label": "2: E6, A3 and A4 one",
+    "line": "K01-K21: `checks/run_all.py`; K01 checks all proofs by the rules alone (E6: K15).",
+    "how": "label",
+    "stood_before": false,
+    "stood_from": 1,
+    "said_before": {},
+    "marked_earlier": false,
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_1927_lab",
+    "label": "3, Lemma 1, all cases covered / list of rules",
+    "line": "*All cases covered.* The calculus has starting formulas, putting in (formulas for formula letters, terms for free variables), renaming of bound variables, detachment and the two quantifier rules. Two of these are removed first.",
+    "how": "words",
+    "stood_before": false,
+    "stood_from": 1,
+    "said_before": {},
+    "marked_earlier": false,
+    "stays": true,
+    "then": "no table line joined to it"
+   }
+  ],
+  "v11": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "E, first point: both classes non-empty",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "E, first point: old magnitude between beta and c",
+    "line": "- *6a) and 6) give 6b).* Suppose c is new in an extension satisfying 1)–6a). It cuts the old magnitudes; both classes are non-empty by 6a). Let the old β generate this cut. By A, applied in the extension with an old α, an old magnitude lies strictly between β and c, against the choice of β (K18).",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "What rests on argument alone; 'only the last part of E presupposes the real numbers'",
+    "line": null,
+    "how": null
+   }
+  ],
+  "v15": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "What the program adds, K14 (V 2 depends on V 1)",
+    "line": "- V 2 depends on V 1: a line with infinitely small segments extends the real line (K14).",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2_1927 (handed back)",
+    "label": "V 2 (a)",
+    "line": "*(a) No new point on an old line.* Give the old points of the line their real parameters, with u a unit vector. Let P be new on it. Copying [0,1], V 1 gives old points on both sides of P. Let r be the least upper bound of the old points before P. Then P ≠ r; say P is after r (the other case is the mirror image). No old point lies between r and P, so r+1/n is after P for each n, and rP is smaller than [r, r+1/n]. By III 1 and III 3, k copies of rP from r do not pass r+k/n; n copies do not pass r+1. This contradicts V 1.",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes"
+     ]
+    },
+    "marked_earlier": false,
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2_1927 (handed back)",
+    "label": "V 2 (c)",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2_1927 (handed back)",
+    "label": "V 2 (d)",
+    "line": "*(d) No new lines or planes.* A line has two points, both old. A plane has a point Q; it shares lines with two suitable old planes through Q, giving three old non-collinear points. ∎",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes"
+     ]
+    },
+    "marked_earlier": false,
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_1927_c",
+    "label": "(a)",
+    "line": "*(a) No new point on an old line.* Give the old points of the line their real parameters, with u a unit vector. Let P be new on it. Copying [0,1], V 1 gives old points on both sides of P. Let r be the least upper bound of the old points before P. Then P ≠ r; say P is after r (the other case is the mirror image). No old point lies between r and P, so r+1/n is after P for each n, and rP is smaller than [r, r+1/n]. By III 1 and III 3, k copies of rP from r do not pass r+k/n; n copies do not pass r+1. This contradicts V 1.",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes"
+     ]
+    },
+    "marked_earlier": false,
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_1927_c",
+    "label": "(d)",
+    "line": "*(d) No new lines or planes.* A line has two points, both old. A plane has a point Q; it shares lines with two suitable old planes through Q, giving three old non-collinear points. ∎",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes"
+     ]
+    },
+    "marked_earlier": false,
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_1927_lab",
+    "label": "V 2 statement",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_1927_lab",
+    "label": "V 2 (d)",
+    "line": "*(d) No new lines or planes.* A line has two points, both old. A plane has a point Q; it shares lines with two suitable old planes through Q, giving three old non-collinear points. ∎",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes"
+     ]
+    },
+    "marked_earlier": false,
+    "stays": false
+   }
+  ],
+  "v16": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "A, first paragraph: exactly one solution (K01)",
+    "line": "f(a,1)=g(a), f(a,b')=h(a,b,f(a,b)) has exactly one solution: induction on b, since f(a,b) fixes f(a,b') (K01 for small cases). The sum has a+1=a', a+b'=(a+b)'; the product a·1=a, a·b'=a·b+a (K02).",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "A, second paragraph: a+b' needs the own value (K03)",
+    "line": "Both sources of values are needed (K03). A term in the successor alone is x+c or a constant. Hence a+b' cannot be had without the function's own value a+b, nor a·b' without + as an *earlier* function. \"Preceding functions\" must therefore be taken together with the function's own preceding value. \"In the recursion\" allows this; the words do not say it separately.",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "A, second paragraph: a.b' needs + as an earlier function (K03)",
+    "line": "Both sources of values are needed (K03). A term in the successor alone is x+c or a constant. Hence a+b' cannot be had without the function's own value a+b, nor a·b' without + as an *earlier* function. \"Preceding functions\" must therefore be taken together with the function's own preceding value. \"In the recursion\" allows this; the words do not say it separately.",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend_1927 (handed back)",
+    "label": "Outcome",
+    "line": "The note holds as read; no reading is at stake. A, B, C2–C4 are proved above, their calculations checked. C1 for irrationals rests on the cited theorem. No line of the table is cited, so none changes; a new line would be `stated, proof supplied by a reader`.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2_1927 (handed back)",
+    "label": "A: From b to b'",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2_1927 (handed back)",
+    "label": "B: step, witness near a_i (with d at least 1)",
+    "line": "- If |c−a_i| ≤ T/2 for some i, take d=b_i+(c−a_i). For any j: if |a_i−a_j| ≤ T, all differences agree; otherwise a_j is more than T/2 from c, and b_j from d. For j the base point this gives d ≥ 1.",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": []
+    },
+    "marked_earlier": false,
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2_1927 (handed back)",
+    "label": "Remains",
+    "line": "**Remains.** In r28 the words before the verb, as printed on page 50 of `whole.md`, do not construe; the mathematics does not depend on them. `text.md` lacks these rows.",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": []
+    },
+    "marked_earlier": false,
+    "stays": false
+   }
+  ]
+ }
+}

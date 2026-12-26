@@ -346,7 +346,7 @@ def main():
             rows.append(f"{x['reader']}\t{len(x.get('marks', []))}\t{'with a planted error' if x.get('planted') else 'as handed in'}\t{x.get('false_mark', '-')}")
         open(os.path.join(dst, "index.tsv"), "w", encoding="utf-8").write("\n".join(rows) + "\n")
         for f in sorted(os.listdir(os.path.join(HERE, md))):
-            if f.startswith("mendscore") and f.endswith(".json"):
+            if (f.startswith("mendscore") or f == "history.json") and f.endswith(".json"):        # history.json: every mark through the drafts (scholar_loop.py history)
                 shutil.copyfile(os.path.join(HERE, md, f), os.path.join(dst, f))
         prov(dst, manuscript=ms, stage="mend: the writer of a proof answers the steps its referee marked" + ("; control: one mark in each table is false (false.tsv), written by a claude-sonnet-5-6 reader" if false else ""),
              brief="config/scholar_mend.md" + (" (the false marks: config/scholar_falsemark.md)" if false else ""), registered_and_reported=entry, readers=len(rows) - 1,

@@ -9,6 +9,8 @@
  "as handed in: second referee on a step corrected: step not in the second table": 3,
  "as handed in: lines of mend.tsv for other steps": 2,
  "as handed in: second referee: marks on steps that had none": 0,
+ "as handed in: second referee: steps entered as neither yes nor no": 0,
+ "as handed in: weak programs by proof: a remark before, a remark after": 3,
  "as handed in: lines of mend.tsv: mended": 7,
  "as handed in: lines of mend.tsv, the result rests on the step: yes": 7,
  "as handed in: lines of mend.tsv: corrected": 5,

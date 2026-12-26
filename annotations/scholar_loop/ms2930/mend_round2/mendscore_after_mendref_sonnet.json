@@ -7,6 +7,8 @@
  "as handed in: second referee on a step mended: step not in the second table": 1,
  "as handed in: lines of mend.tsv for other steps": 0,
  "as handed in: second referee: marks on steps that had none": 1,
+ "as handed in: second referee: steps entered as neither yes nor no": 0,
+ "as handed in: weak programs by proof: no remark before, a remark after": 1,
  "as handed in: lines of mend.tsv: mended": 3,
  "as handed in: lines of mend.tsv, the result rests on the step: no": 1,
  "as handed in: second referee: stands": 2,
@@ -18,6 +20,7 @@
  "as handed in: second referee on a marked step: follows": 3,
  "as handed in: second referee on a step corrected: follows": 1,
  "as handed in: second referee on a step mended: follows": 2,
+ "as handed in: weak programs by proof: a remark before, a remark after": 2,
  "as handed in: lines of mend.tsv: corrected": 1,
  "as handed in: lines of mend.tsv, the result rests on the step: yes": 3,
  "as handed in: second referee: stands, with a gap": 1

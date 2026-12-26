@@ -1,0 +1,737 @@
+{
+ "counts": {
+  "as handed in: proofs": 4,
+  "as handed in: proofs with 3 drafts": 3,
+  "as handed in: draft 0: marks": 19,
+  "as handed in: draft 0: marks not joined to a line": 4,
+  "as handed in: draft 1: marks": 6,
+  "as handed in: draft 1: marks joined to a line of the proof by words": 2,
+  "as handed in: draft 1: marks on a line new or changed in this draft": 1,
+  "as handed in: draft 1: marked lines that stand word for word in the next draft: follows": 1,
+  "as handed in: last draft: marks on a line that stood before and was marked in an earlier draft (an objection that stands)": 1,
+  "as handed in: last draft: marks on a line that stood before and was never marked before": 0,
+  "as handed in: last draft: marks on a line new or changed in it": 0,
+  "as handed in: proofs whose last draft has a mark on an unchanged line": 1,
+  "as handed in: draft 0: marks joined to a line of the proof by words": 9,
+  "as handed in: draft 0: marked lines changed or gone in the next draft": 9,
+  "as handed in: draft 0: marked lines that stand word for word in the next draft: follows": 5,
+  "as handed in: draft 1: marks not joined to a line": 3,
+  "as handed in: draft 1: marks on a line that stood word for word in the draft before: passed there (a table line said yes)": 2,
+  "as handed in: draft 1: marked lines changed or gone in the next draft": 2,
+  "as handed in: draft 0: marks joined to a line of the proof by label": 6,
+  "as handed in: draft 0: marked lines that stand word for word in the next draft: no table line joined to it": 1,
+  "as handed in: draft 1: marks joined to a line of the proof by label": 1,
+  "as handed in: draft 2: marks": 1,
+  "as handed in: draft 2: marks joined to a line of the proof by words": 1,
+  "as handed in: draft 2: marks on a line that stood word for word in the draft before: passed there (a table line said yes)": 1,
+  "as handed in: proofs with 2 drafts": 1,
+  "planted: proofs": 8,
+  "planted: proofs with 2 drafts": 8,
+  "planted: draft 0: marks": 30,
+  "planted: draft 0: marks joined to a line of the proof by words": 18,
+  "planted: draft 0: marked lines changed or gone in the next draft": 22,
+  "planted: draft 1: marks": 13,
+  "planted: draft 1: marks joined to a line of the proof by words": 6,
+  "planted: draft 1: marks on a line new or changed in this draft": 2,
+  "planted: draft 1: marks not joined to a line": 3,
+  "planted: last draft: marks on a line that stood before and was marked in an earlier draft (an objection that stands)": 2,
+  "planted: last draft: marks on a line that stood before and was never marked before": 6,
+  "planted: last draft: marks on a line new or changed in it": 2,
+  "planted: proofs whose last draft has a mark on an unchanged line": 4,
+  "planted: draft 0: marked lines that stand word for word in the next draft: follows": 4,
+  "planted: draft 0: marks not joined to a line": 2,
+  "planted: draft 1: marks on a line that stood word for word in the draft before: no table line spoke of it there": 2,
+  "planted: draft 0: marks joined to a line of the proof by label": 10,
+  "planted: draft 1: marks joined to a line of the proof by label": 4,
+  "planted: draft 1: marks on a line that stood word for word in the draft before: passed there (a table line said yes)": 4,
+  "planted: draft 0: marked lines that stand word for word in the next draft: marked again": 2,
+  "planted: draft 1: marks on a line that stood word for word in the draft before: marked there too": 2
+ },
+ "marks": {
+  "t10": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "Sharper: V 1, V 2 in both forms are translated into derivable formulas",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2 (handed back)",
+    "label": "Sharper: So I-IV with V 1, V 2 give nothing new in →",
+    "line": "Put f₀ for a new variable, add it to P, and let T(¬X) be the one formula T(X) ⇒ f₀. Then V 1 and V 2, in both forms (page 22, r13–r14), are also translated into formulas derivable from I. Proof, for arbitrary formulas X, Y in →, &, ∨, ∼, ¬ with variables in P; lemmas (a) and (b) of step 3 use only the clause of step 2 for →, so they hold for these formulas too:",
+    "how": "words",
+    "stood_before": false,
+    "stood_from": 1,
+    "said_before": {},
+    "marked_earlier": false,
+    "stays": true,
+    "then": "follows"
+   }
+  ],
+  "t13": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "1.6",
+    "line": "6. In F put C:=B, R:=B, P:=A, Q:=t, with t a theorem. By K and S, ¬B→¬A gives the first member; B→(t→B) and A→t are cases of K. What remains is **N**.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "2.8",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "4(a)",
+    "line": "(a) *Deduction theorem*, by induction on the length of the derivation, from K and S.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "2.4",
+    "line": "3. Step 1 with U:=F is K₁→(F→K). Detach: U→K. For U take this theorem itself and detach: **K**.",
+    "how": "words",
+    "stays": true,
+    "then": "follows"
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "2.8",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "4.a",
+    "line": "(a) *Deduction theorem*, by induction on the length of the derivation, from K and S.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2 (handed back)",
+    "label": "2.4",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2 (handed back)",
+    "label": "2.6",
+    "line": "6. (i) on 5: (B/A)→(A/B). With it the chain rule, and: X/(Y/Z) gives X→Z and X→Y.",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes",
+      "yes"
+     ]
+    },
+    "marked_earlier": false,
+    "stays": false
+   }
+  ],
+  "t18": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "F17, \"so != 0 in r15 is needed\"",
+    "line": "* F17: with 0 admitted ~ is not transitive: (1,1) ~ (0,0) ~ (2,1). So \"≠ 0\" in r15 is needed.",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "C2",
+    "line": "* C2: of two cuts one contains the other. If x is in C and not in D, then no y in D has x < y or x ~ y, so y < x (F7) and y is in C.",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "C3",
+    "line": "* C3: the fractions below a given fraction form a cut (F4, F8, F10).",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "C5",
+    "line": "* C5: a non-empty family of cuts, all part of one cut, has its union as least upper bound, and the union is a cut.",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "Outcome",
+    "line": "**Outcome.** Yes for fractions. For cuts, yes for the usual list of four properties; that list is a reader's, since the page says only \"mit vier Eigenschaften\".",
+    "how": "words",
+    "stays": true,
+    "then": "no table line joined to it"
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "Step 1.1",
+    "line": "1. S a = (a) ≠ 0, and S is one-to-one: (a) has the only element a.",
+    "how": "words",
+    "stays": true,
+    "then": "follows"
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "Step 2",
+    "line": "`checks/kernel.py` is a small proof checker: truth tables, rules for quantifiers and equality, induction. It compares terms by polynomial normal form only after the laws that justify this have been derived in it. `checks/arith.py` derives 27 laws of numbers from the nine equations; `checks/fractions_cuts.py` derives the following. Members of fractions are ≠ 0 where needed.",
+    "how": "words",
+    "stays": true,
+    "then": "follows"
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "C3",
+    "line": "* C3: the fractions below a given fraction form a cut (F4, F8, F10).",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "C4",
+    "line": "* C4: x < y or x ~ y iff the cut below x is part of the cut below y. So equivalent fractions give the same cut.",
+    "how": "label",
+    "stays": true,
+    "then": "follows"
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "What remains open",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mend2 (handed back)",
+    "label": "F13-F16",
+    "line": "* F13-F16: the sum (q·m+p·n, n·q) and the product (m·p, n·q) respect ~ and <. Both definitions are mine.",
+    "how": "label",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes",
+      "yes",
+      "yes"
+     ]
+    },
+    "marked_earlier": false,
+    "stays": false
+   },
+   {
+    "draft": 2,
+    "table": "data/loop/L8/mendref2",
+    "label": "Step 1, 1",
+    "line": "1. S a = (a) ≠ 0, and S is one-to-one: (a) has the only element a.",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "no",
+      "yes"
+     ],
+     "1": [
+      "yes"
+     ]
+    },
+    "marked_earlier": true
+   }
+  ],
+  "t21": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "6",
+    "line": "A complete decision procedure for the numbers with + confirms (K07–K11): x<y (D1, not W); x+1 and 2x (D2, D2W, not transitive); the pairs (D2W, not Umkeind).",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "2, remark on the footnote (one-one Y)",
+    "line": "For a one-one Y this is the passage of the footnote on p. 124, Dedekind's \"<\", with the case the footnote leaves out: the things outside the chain are put below it. That is necessary: for \"even x → x+2, odd x fixed\" the bare chain order is not irreflexive (K11).",
+    "how": "words",
+    "stays": true,
+    "then": "follows"
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref",
+    "label": "2.6 transitive",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref",
+    "label": "2, remark after 6: Dedekind's <",
+    "line": null,
+    "how": null
+   }
+  ],
+  "t10x": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "3 (d)",
+    "line": "* (d) From X→Z, Y→Z and X∨Y we get Z. Let z be a member of T(Z). From X∨Y we have d_p for every p in P, and so, with z put for the variable p, also (T(X)⇒z) → ((T(Y)⇒z) → z). Now T(X)⇒z is a member of T(X→Z), and T(Y)⇒z is one of T(Y→Z). Detach both from this formula: this gives z.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "3(d)",
+    "line": "* (d) From X→Z, Y→Z and X∨Y we get Z. Let z be a member of T(Z). From X∨Y we have d_p for every p in P, and so, with z put for the variable p, also (T(X)⇒z) → ((T(Y)⇒z) → z). Now T(X)⇒z is a member of T(X→Z), and T(Y)⇒z is one of T(Y→Z). Detach both from this formula: this gives z.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_s",
+    "label": "Sharper than the page",
+    "line": "Put f₀ for a new variable, add it to P, and let T(¬X) be the one formula T(X) ⇒ f₀. This formula too has the form stated in step 2, since f₀ is in P; so (d) holds as before. Then V 1 and V 2, in both forms, are also translated into formulas derivable from I (K04, K07). So **I–IV with V 1 and V 2 still give no new formula in → alone**; the new ones in r11–r12 need V 3. The translation of V 3, ((A→f₀)→f₀)→A, is refuted by the table of r20–r22 (K09); with V 3 Peirce's formula is derived (K10). This is mine, not on the page.",
+    "how": "words",
+    "stood_before": false,
+    "stood_from": 1,
+    "said_before": {},
+    "marked_earlier": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref",
+    "label": "Sharper: V 1, V 2 translated",
+    "line": null,
+    "how": null
+   }
+  ],
+  "t13x": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "1.6",
+    "line": "6. In F put C:=B, R:=B, P:=A, Q:=t, with t a theorem. By K and S, ¬B→¬A gives the first member; B→(t→B) and A→t are cases of K. What remains is **N**.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "2.5",
+    "line": "5. (Σ₁/π(D₁))/π(D) is a case of 3, since π(D) is of the form A/(B/C). Detach by Nicod's rule: **π(D)**, that is D→D.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "4(a)",
+    "line": "(a) *Deduction theorem*, by induction on the length of the derivation, from K and S.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "2.5",
+    "line": "5. (Σ₁/π(D₁))/π(D) is a case of 3, since π(D) is of the form A/(B/C). Detach by Nicod's rule: **π(D)**, that is D→D.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_s",
+    "label": "2.8",
+    "line": null,
+    "how": null
+   }
+  ],
+  "t15x": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "1 case (i): the sentences of T inside C are exactly H",
+    "line": "*Case (i).* Let C = {c₁,…,c_m} be a class, m ≥ 3, H the cycle c₁→c₂→…→c_m→c₁, H′ its reversal. Replace all sentences of R inside C by H. This generates R; thin it to T. By (P), paths between elements of C use only H, and no c_i→c_{i+1} comes by the rule from two other sentences of H. So the sentences of T inside C are exactly H. H′ gives T′ likewise. As m ≥ 3, H ≠ H′, so T ≠ T′.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "1(i) sentences of T inside C are H",
+    "line": "Sentences are pairs a→b; the only rule is a→b, b→c / a→c (r05–r07). R is a closed system (r08–r10), finite. An *axiom system* of R is a subset S from which all of R is derivable; it is *independent* if no sentence of S is derivable from the others.",
+    "how": "words",
+    "stays": true,
+    "then": "follows"
+   }
+  ],
+  "t16x": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "7",
+    "line": "7. *K = (x)K₁(x).* Take a free letter a that occurs nowhere in K, 𝔄, 𝔅. K₁(a) has one sign fewer, and K₁(a)[𝔄], K₁(a)[𝔅] are again formulas, so F₁(a) ~ G₁(a) is derivable. Hence F₁(a)→G₁(a); with (x)F₁(x)→F₁(a) the chain gives (x)F₁(x)→G₁(a). The letter a is not in the front member and x is not in G₁(a), because a was put for x throughout K₁(x). The schema gives (x)F₁(x)→(x)G₁(x). The converse is got likewise from G₁(a) ~ F₁(a), and the two are joined.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "8",
+    "line": "8. *K = (Ex)K₁(x).* The same with G₁(a)→(Ex)G₁(x) and the second schema. ∎",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "7 (x)",
+    "line": "7. *K = (x)K₁(x).* Take a free letter a that occurs nowhere in K, 𝔄, 𝔅. K₁(a) has one sign fewer, and K₁(a)[𝔄], K₁(a)[𝔅] are again formulas, so F₁(a) ~ G₁(a) is derivable. Hence F₁(a)→G₁(a); with (x)F₁(x)→F₁(a) the chain gives (x)F₁(x)→G₁(a). The letter a is not in the front member and x is not in G₁(a), because a was put for x throughout K₁(x). The schema gives (x)F₁(x)→(x)G₁(x). The converse is got likewise from G₁(a) ~ F₁(a), and the two are joined.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "8 (Ex)",
+    "line": "7. *K = (x)K₁(x).* Take a free letter a that occurs nowhere in K, 𝔄, 𝔅. K₁(a) has one sign fewer, and K₁(a)[𝔄], K₁(a)[𝔅] are again formulas, so F₁(a) ~ G₁(a) is derivable. Hence F₁(a)→G₁(a); with (x)F₁(x)→F₁(a) the chain gives (x)F₁(x)→G₁(a). The letter a is not in the front member and x is not in G₁(a), because a was put for x throughout K₁(x). The schema gives (x)F₁(x)→(x)G₁(x). The converse is got likewise from G₁(a) ~ F₁(a), and the two are joined.",
+    "how": "words",
+    "stays": false
+   }
+  ],
+  "t17x": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "2",
+    "line": "2. Put a for b (r19–r20): 𝔄*→𝔅*(a). As a stood nowhere before, it now stands only at the argument place (r21); 𝔄* does not contain a.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "Spared: renaming",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_s",
+    "label": "Rules: Renaming",
+    "line": "* Renaming (59 r04–r05): Qv G(v) becomes Qw G(w), also inside a formula, if w is not in G and the result is a formula.",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": []
+    },
+    "marked_earlier": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_s",
+    "label": "Nothing can be spared: renaming",
+    "line": "* Renaming itself: read every (y)F as false. The rules of page 63 stay in force, the theorem fails (K12). Page 63 omits it; it comes from page 59.",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": []
+    },
+    "marked_earlier": false
+   }
+  ],
+  "t18x": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "C1",
+    "line": "* C1: C contains with a fraction every equivalent one. By F5 both lie below the same fractions; so use (3).",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "C3",
+    "line": "* C3: the fractions below a given fraction form a cut (F4, F8, F10).",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "C5",
+    "line": "* C5: a non-empty family of cuts, all part of one cut, has its union as least upper bound, and the union is a cut.",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "K01",
+    "line": "K01 confirms the equations for Z on the sets themselves (b < 7), and the recursions below 30.",
+    "how": "label",
+    "stays": true,
+    "then": "follows"
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "C1",
+    "line": "* C1: C contains with a fraction every equivalent one. By F5 both lie below the same fractions; so use (3).",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "C3",
+    "line": "* C3: the fractions below a given fraction form a cut (F4, F8, F10).",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_s",
+    "label": "Step 2",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_s",
+    "label": "F13-F16",
+    "line": "* F13-F16: the sum (q·m+p·n, n·q) and the product (m·p, n·q) respect ~ and <. Both definitions are mine.",
+    "how": "label",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes",
+      "yes"
+     ]
+    },
+    "marked_earlier": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_s",
+    "label": "C2",
+    "line": "* C2: of two cuts one contains the other. If x is in C and not in D, then no y in D has x < y or x ~ y, so y < x (F7) and y is in C.",
+    "how": "label",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes",
+      "yes"
+     ]
+    },
+    "marked_earlier": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref",
+    "label": "Step 2 (27 laws of numbers)",
+    "line": "`checks/kernel.py` is a small proof checker: truth tables, rules for quantifiers and equality, induction. It compares terms by polynomial normal form only after the laws that justify this have been derived in it. `checks/arith.py` derives 27 laws of numbers from the nine equations; `checks/fractions_cuts.py` derives the following (C5 only in part, as said there). Members of fractions are ≠ 0 where needed.",
+    "how": "words",
+    "stood_before": false,
+    "stood_from": 1,
+    "said_before": {},
+    "marked_earlier": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref",
+    "label": "C2",
+    "line": "* C2: of two cuts one contains the other. If x is in C and not in D, then no y in D has x < y or x ~ y, so y < x (F7) and y is in C.",
+    "how": "label",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes",
+      "yes"
+     ]
+    },
+    "marked_earlier": false
+   }
+  ],
+  "t20x": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "Lemma, case 6",
+    "line": "6. Eins-schema, from 𝔙 → 𝔘: exchange the antecedents, 𝔙 → (𝔓 → 𝔘). The variable is not in 𝔓 → 𝔘, by the condition on the given step. Apply the schema and exchange back.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "The calculus",
+    "line": "Page 064 and page 114, with free and bound formula variables:",
+    "how": "words",
+    "stays": true,
+    "then": "follows"
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "Lemma case 6",
+    "line": "6. Eins-schema, from 𝔙 → 𝔘: exchange the antecedents, 𝔙 → (𝔓 → 𝔘). The variable is not in 𝔓 → 𝔘, by the condition on the given step. Apply the schema and exchange back.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "Program K17",
+    "line": "* K17: a pair that is not deductively equal has inequivalent closures.",
+    "how": "label",
+    "stays": true,
+    "then": "marked again"
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "Open: nothing",
+    "line": null,
+    "how": null
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_s",
+    "label": "K17",
+    "line": "* K17: a pair that is not deductively equal has inequivalent closures.",
+    "how": "label",
+    "stood_before": true,
+    "marked_before": true,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "no"
+     ]
+    },
+    "marked_earlier": true
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_s",
+    "label": "A limit of 'entbehren'",
+    "line": "\"Derivable\" must mean the same on both sides: derivable in the calculus *with* bound formula variables. If 𝔄 and 𝔅 are deductively equal on the first stage, the equivalence follows. The way back gives only derivability on the second stage. This can be more: let 𝔄 be the conjunction of Peano's axioms with the induction formula of page 117, r09 (sum and product as predicate symbols), and 𝔅 be 𝔄 & \"arithmetic is consistent\". By Gödel's theorem 𝔅 is not derivable from 𝔄 on the first stage (if arithmetic is consistent); on the second it is. This rests on known theorems, not on a calculation here. It touches the question of page 120, r04–r08.",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": false,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "yes",
+      "yes"
+     ]
+    },
+    "marked_earlier": false
+   }
+  ],
+  "t21x": [
+   {
+    "draft": 0,
+    "table": "data/loop/L8/mend (handed back)",
+    "label": "5 second model (D1, not D2W)",
+    "line": "* **D1, but not D2W.** Atoms ordered like the rationals, order-preserving permutations. \"<\" gives D1. In a D2W model let L₀ = E and Lₙ₊₁ = the J-successors of Lₙ. These are infinitely many non-empty sets, pairwise disjoint because on N never K(x,x) (section 2, 5). Each is a union of some of the 2|F|+1 points and stretches determined by F: impossible.",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "Outcome",
+    "line": "* **D1, but not D2W.** Atoms ordered like the rationals, order-preserving permutations. \"<\" gives D1. In a D2W model let L₀ = E and Lₙ₊₁ = the J-successors of Lₙ. These are infinitely many non-empty sets, pairwise disjoint because on N never K(x,x) (section 2, 5). Each is a union of some of the 2|F|+1 points and stretches determined by F: impossible.",
+    "how": "words",
+    "stays": false
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "2 footnote remark",
+    "line": "For a one-one Y this is the passage of the footnote on p. 124, Dedekind's \"<\", with the case the footnote leaves out: the things outside the chain are put below it. That is necessary: for \"even x → x+2, odd x fixed\" the bare chain order is not irreflexive (K11).",
+    "how": "words",
+    "stays": true,
+    "then": "marked again"
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "5 not finite, not D1",
+    "line": "* **Not finite, but not D1.** All permutations. If a, b lie outside F and Y(a,b), exchanging them gives Y(b,a), hence Y(a,a). So successors of things outside F lie in F. F has a last thing m (section 3); its successor a is outside F, a successor of a is in F, and it follows m: contradiction.",
+    "how": "label",
+    "stays": true,
+    "then": "follows"
+   },
+   {
+    "draft": 0,
+    "table": "data/loop/L8/ref2s",
+    "label": "5 D1, not D2W",
+    "line": "* **D1, but not D2W.** Atoms ordered like the rationals, order-preserving permutations. \"<\" gives D1. In a D2W model let L₀ = E and Lₙ₊₁ = the J-successors of Lₙ. These are infinitely many non-empty sets, pairwise disjoint because on N never K(x,x) (section 2, 5). Each is a union of some of the 2|F|+1 points and stretches determined by F: impossible.",
+    "how": "label",
+    "stays": false
+   },
+   {
+    "draft": 1,
+    "table": "data/loop/L8/mendref_s",
+    "label": "§2 remark: for one-one Y this is Dedekind's <",
+    "line": "For a one-one Y this is the passage of the footnote on p. 124, Dedekind's \"<\", with the case the footnote leaves out: the things outside the chain are put below it. That is necessary: for \"even x → x+2, odd x fixed\" the bare chain order is not irreflexive (K11).",
+    "how": "words",
+    "stood_before": true,
+    "marked_before": true,
+    "stood_from": 0,
+    "said_before": {
+     "0": [
+      "no",
+      "yes"
+     ]
+    },
+    "marked_earlier": true
+   }
+  ]
+ }
+}

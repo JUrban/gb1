@@ -6,6 +6,8 @@
   "as handed in: checks of the first reader that test less than claimed": 5,
   "as handed in: steps listed": 113,
   "as handed in: steps said not to follow from what they cite": 16,
+  "as handed in: steps entered as neither yes nor no": 0,
+  "as handed in: steps whose claim is entered as not true": 3,
   "as handed in: the referees' own checks on my rerun: PASS": 63,
   "as handed in: the referees' own checks on my rerun: FAIL": 0,
   "as handed in: the statement is the page's: yes": 4,

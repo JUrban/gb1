@@ -15718,3 +15718,35 @@ word); 1934, by my own count of the same three conditions on the stored lists: 6
 On 1927 the key does not decide (one word against eleven symbols in one block, nothing for `stay`), and `stay`
 is a guess about what a collator meant by "after word 1" when word 1 goes elsewhere.  The adviser recommends
 asking at the ink for the flagged groups, not a global rule; my numbers say the same.  Registered next (H61).
+
+
+## The recount after the adviser's scoring correction: three counts move by one, no conclusion moves (26 Dec 2026, 19:12 UTC)
+
+`said_no` (a verdict is a mark only when it is the word *no*) is in since `006e4070`.  Every stored score file
+was made again (18 `refscore.json` with the checks rerun, 7 join scores, all `mendscore` variants; the old
+files kept aside and compared entry by entry, at every depth).  45 files compared.  What changed because of
+the rule:
+
+| | before | now |
+|---|---:|---:|
+| H54, Sonnet referee of the twelve once-mended 1929/30 proofs: steps marked | 15 of 280 | 14, and 1 entered as neither yes nor no |
+| of them on steps that had no mark (the join) | 14 | 13 |
+| H58, the 15-minute draw without labels on the four 1927 proofs | 6 of 120 | 5, and 1 neither |
+| H52, Sonnet referee of the nine once-mended 1934 proofs: steps marked | 15 | 14, and 1 neither |
+| of them on steps that had no mark (the join) | 12 | 11 |
+
+Four lines in 3,817 began with "not" (the adviser's count, mine agrees: 278 say *no*, 4 say *not decided* or
+*not a step*; one of the four is a copy).  Consequences, each checked against the rule it was registered with:
+
+* H54: nothing was decided by the count of new marks; the sentence in the report now says 13 and 14.
+* H58: the rule reads "5 or 6: neither is concluded".  It was 6 and is 5.  The three draws are 10, 5 and 3.
+* H52/H56: the marks of 1927 and 1934 after one round are 24, not 25.  The bound of H52 was on marks that come
+  back (5 of 35, unchanged) and that of H56 on marks that come back in round two (3, unchanged).  **One of the
+  15 lines handed back to the 1934 menders of round two was a *not decided*,** handed back as a mark because
+  the builder used the same test; its mender treated it as a mark.  The builder now hands back only *no*.
+* The other differences between old and new files are lines the scorer has gained since a file was written
+  (weak programs by proof; claims entered as not true; the new line for abstentions), not changed counts.
+
+`annotations/scholar_loop` is exported again (25 files differ: the score files, and two new `history.json`
+whose quoted lines all stand word for word in files already published: 57 lines for 1929/30, 29 for 1927).
+The report and the README carry the new numbers.  Tests 276 of 276.

@@ -41,7 +41,7 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Does the mending of 1929/30 hold before a referee of the other model? | Yes.  A Sonnet referee on the same twelve mended proofs marks none of the 8 planted steps again and 1 of the 22 marks, for another matter; it marks 14 steps that had none. | H54 |
 | Does a second round close what the first left? | Mostly, and not by the bound set beforehand.  Every mark of the referee of the once-mended proofs handed back, 29 in 10 proofs: all answered by a change, 240 checks pass, no proof is called *does not stand*; a new Sonnet referee lets 26 follow and marks 3 again, all in two proofs of 1934, and finds 4 new ones.  1929/30 and 1927: 0 of 14 come back, all six proofs settled.  The bound was 2 for the three manuscripts together, so two rounds are not made the standard and the tables stay. | H56 |
 | Can the join of two referees' tables be had without a reader? | By giving the referee the first table's labels, yes: all 16 marks of four proofs are found by the script (2 of 16 without the labels).  But those referees mark 3 steps where the ones without labels marked 10, and four proofs do not say whether that is the list or the draw.  Not adopted until a second draw without labels has been made. | H57 |
-| How far apart are two draws of one referee? | On the same four proofs three Sonnet draws mark 10, 6 and 3 steps (40 minutes; 15 minutes; 15 minutes with the labels).  By the rule set beforehand nothing is concluded about the time limit or the labels; differences of a few marks between arms of four proofs are inside the spread. | H58 |
+| How far apart are two draws of one referee? | On the same four proofs three Sonnet draws mark 10, 5 and 3 steps (40 minutes; 15 minutes; 15 minutes with the labels).  By the rule set beforehand nothing is concluded about the time limit or the labels; differences of a few marks between arms of four proofs are inside the spread. | H58 |
 | How many witnesses are several readings of a word? | One.  With both words on the table, a second Opus draw chooses as the first at 106 of 110 places and two Sonnet draws as each other at 66 of 70; Opus and Sonnet choose alike at 275 of 309, and Sonnet leaves four places in ten undecided.  An optical reader of another kind (the adviser's) leans the same way and meets a Claude reading at 164 of 239 places, little more than two readers with these leanings reach by chance. | H51 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
@@ -413,8 +413,9 @@ claim changed).  The nine real marks in the same tables were all mended.  So *me
 evidence that a mark was right, and *kept* is the more informative answer.
 *Under the other model (H54).*  A Sonnet referee on the same twelve mended proofs: *stands* 6, *with a gap* 6,
 *does not stand* 0; of the 22 steps marked before, 21 follow and 1 is marked again, for a matter the first mark
-had not raised; none of the eight planted steps is marked again; 14 marks fall on steps that had none (15 of
-280 steps marked in all).  Since referees name and cut steps in their own ways, "marked again" needs a **join**
+had not raised; none of the eight planted steps is marked again; 13 marks fall on steps that had none (14 of
+280 steps marked in all, and one line is entered as *not decided*, which the scorer had counted as a mark until
+26 Dec: the adviser's note 69).  Since referees name and cut steps in their own ways, "marked again" needs a **join**
 of the two tables: `mendjoin` asks a reader only which lines of the second table treat each marked step, and
 the scorer takes the mark from the table.  On two proofs (7 marks) a Sonnet joiner's lines were mine line for
 line; for 1929/30 the join in these counts is mine.
@@ -427,7 +428,7 @@ line; for 1929/30 the join in these counts is mine.
 | menders' checks on my rerun, PASS / FAIL | 78 / 0 | 148 / 0 |
 | Sonnet referee: *stands* / *with a gap* / *does not stand* | 1 / 3 / 0 | 4 / 5 / 0 |
 | the steps marked before: follow / marked again / not treated | 12 / 3 / 1 | 17 / 2 / 0 |
-| marks on steps that had none | 6 | 12 |
+| marks on steps that had none | 6 | 11 (and 1 line entered as neither yes nor no) |
 
 The rule set beforehand was: the mended proofs replace the proofs as handed in if none is called *does not
 stand* and at most 4 of the 35 marks are marked again.  Five are (four for the same matter).  **So for 1927 and
@@ -450,8 +451,8 @@ A proof is called *settled* in a round when its referee marks again none of the 
 
 The rule set beforehand allowed 2 marks to come back over the three manuscripts together; 3 do.  **So two
 rounds are not made the loop's standard, and the tables of 1927 and 1934 stay as they are.**  The counts by
-round are these: the referees' marks on the proofs of 1927 and 1934 are 35 before mending, 25 after one round, 6
-after two; on the true proofs of 1929/30 they are 9, 4, 1.  A round does not leave as much as it finds, and what
+round are these: the referees' marks on the proofs of 1927 and 1934 are 35 before mending, 24 after one round, 6
+after two (of the 15 lines handed back in 1934's second round one was a *not decided*, not a mark); on the true proofs of 1929/30 they are 9, 4, 1.  A round does not leave as much as it finds, and what
 is left after two rounds sits in two proofs of one manuscript.
 
 *The labels given to the referee (H57).*  `mendref --labels` hands the referee of a mended proof the labels of
@@ -464,9 +465,9 @@ count of marks that come back, so the option is built and tested as a join but *
 reader stays.
 
 *One referee's count is a draw (H58).*  The referees of H56 and H57 were told to hand in within 15 minutes, those
-of H52 had 40.  A further draw on the same four proofs, 15 minutes and no labels, marks 6 of 120 steps: so the
-three draws give 10, 6 and 3.  The rule set beforehand concludes nothing from a 6.  It does mean that the second
-round's fall of the marks (25 to 6) and its count of settled proofs may owe part to the shorter prompt or to the
+of H52 had 40.  A further draw on the same four proofs, 15 minutes and no labels, marks 5 of 120 steps and leaves one
+undecided: so the three draws give 10, 5 and 3.  The rule set beforehand concludes nothing from a 5 or a 6.  It does mean that the second
+round's fall of the marks (24 to 6) and its count of settled proofs may owe part to the shorter prompt or to the
 draw, and that a bound as fine as "at most 2 of 29 come back" asks more of one draw than it can give.
 Counted by proof the draws are closer: two of the four proofs are marked in all three, one in none, one in the
 first draw only, so on "does this proof have a marked step" the draws agree on 3, 3 and 4 of 4 proofs pair by
@@ -643,7 +644,7 @@ referees are a seventh of that and produce the only proofs that anyone but their
   marked again" and brings the new marks down to 4, but it missed the bound I had set for adopting it (3 marks
   came back, 2 were allowed), so the loop as adopted still makes one round.  The bound was one number for
   three manuscripts; the next registration should set it by proof (a proof is settled or it is not), use two
-  referee draws an arm (three draws on the same four proofs marked 10, 6 and 3 steps, H58), keep one prompt
+  referee draws an arm (three draws on the same four proofs marked 10, 5 and 3 steps, H58), keep one prompt
   across the rounds, and say what is done with a proof that is not settled after two rounds, which was not a
   third round of the same kind.
 * **Mending is judged inside the family.**  Stage 10 is measured by planted errors, false marks and new

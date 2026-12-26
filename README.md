@@ -244,7 +244,7 @@ Working notes with every experiment, dead end and decision are in
   22 marks comes back after mending; on 1927 and 1934 five of 35 do, and there the proofs stay as handed in.  A
   second round settles 8 of 10 proofs (26 of 29 marks; the three that come back are in two proofs of 1934),
   one mark more than the bound set for adopting it; three draws of one referee on the same four proofs
-  mark 10, 6 and 3 steps, so counts like these carry that much play.
+  mark 10, 5 and 3 steps, so counts like these carry that much play.
 
 ## Ground rules of the edition
 
