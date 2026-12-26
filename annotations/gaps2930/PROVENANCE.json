@@ -1,0 +1,835 @@
+{
+ "what": "The rows of the 1929/30 manuscript (ETH Hs 973:212) that the expert's transcription leaves out, after a second pass against the photographs: 1,310 rows (635 with shorthand, 675 with formulas only) on 96 pages read; 1,032 rows shown as read on 92 pages.",
+ "written": "2026-12-26",
+ "written_by": "scripts/gaps2930.py publish",
+ "code_commit": "4693545 (scripts/gaps2930.py, src/edition/machine.py, src/edition/build.py, src/formulas.py as of that commit)",
+ "chain": "gb1 chain v3, stages 8 (collation), 9 (second reading of the formulas) and 10 (third look at single letters), on top of the edition's reading of 25 December 2026 (stages 1 to 6: rows, recogniser A1, text pass, look-again pass; data/readings_a1c)",
+ "readers": {
+  "collator": "claude-opus-5-6",
+  "second_formula_reader": "claude-sonnet-5-6",
+  "letter_judge": "claude-opus-5-6",
+  "briefs": {
+   "collator": "config/collation.md with the section added by `gaps2930.py context`",
+   "second_formula_reader": "config/formula_reader.md",
+   "letter_judge": "config/letter_judge_blind.md"
+  }
+ },
+ "first_reading": {
+  "model": "A1 (models/f2_joint_a1_p1r6z_s1), then text pass and look-again pass of 25 Dec 2026",
+  "folder": "data/readings_a1c",
+  "hardware_for_this_pass": "none: the reading existed; no GPU"
+ },
+ "deviations_from_the_chain": [
+  "no editor stage (stage 7): the rows are scattered between transcribed rows; each page folder has context.tsv, the expert's transcription of the other rows of the page",
+  "packets of 5 to 11 pages and 71 to 93 rows (pilot: 5 pages each) where the chain's packet has two pages; the prompts of the two full waves add 'and give the last page the same care as the first'",
+  "config/formula_reader.md speaks of 'two pages'; the packets had more (one reader remarked on it)",
+  "hidden controls: on every page that is not a test page of the recogniser's evaluation up to two transcribed rows with a formula were given as if untranscribed (G1: 89 rows, 65 of them on the 57 pages read from G1; G2: 22 rows); they are left out of every published file",
+  "page 45, a test page of the recogniser's evaluation, is among the pages read; it has no controls"
+ ],
+ "starting_text": {
+  "first_half": "pilot and first wave, 57 pages (1 to 71 and 80 to 84): run folder data/gaps2930/G1, built from data/readings (the recogniser's reading of 23 Dec) BY MISTAKE instead of the edition's data/readings_a1c; the collators did not see the edition's words",
+  "second_half": "second wave, 39 pages (72 to 125 without 80 to 84): run folder data/gaps2930/G2, built from data/readings_a1c",
+  "handling": "first half: the edition keeps its words; formulas put at its formula marks by alignment (merge_row); a word the collator wrote otherwise marks the edition's word as doubtful.  Second half: the collator's changes of certainty 60 or more applied to the edition's reading (changes_from_certainty 60; a word plain from 80)",
+  "per_page": "the field starting_text of every pNNN.json"
+ },
+ "changes_from_certainty": 60,
+ "formula_printed_doubtful": "collator's certainty under 80, or the second reader typed a formula of four or more symbols otherwise (or none) and no third look settled it",
+ "tokens": {
+  "collation (claude-opus-5-6)": 3160399,
+  "formulas_second (claude-sonnet-5-6)": 2813257,
+  "letters_third (claude-opus-5-6)": 104569
+ },
+ "tokens_total": 6078225,
+ "measured": {
+  "report": "reports/gaps2930.md; notebook entries of 26 Dec 2026",
+  "lists": {
+   "first_half": "1,329 edit lines, 1,181 applied, 0 could not be placed",
+   "second_half": "636 edit lines, 613 applied, 0 could not be placed"
+  },
+  "two_formula_readings": {
+   "four_or_more_symbols": {
+    "same": 923,
+    "another": 98,
+    "none": 14
+   },
+   "one_to_three_symbols": {
+    "same": 359,
+    "another": 37,
+    "none": 38
+   },
+   "only_the_second_reader_has": 65,
+   "note": "control rows included"
+  },
+  "controls_formulas": {
+   "rows": 87,
+   "produced": 146,
+   "agreed_of_four_or_more_symbols": 80,
+   "symbol_for_symbol_as_the_transcription": 69,
+   "the_other_11_looked_at": "8 slips of the transcription (notes/transcription_doubts.md), 2 another way of typing the same ink, 1 against the readers (German or Latin capital)"
+  },
+  "controls_words": {
+   "first_half": "chain rows 34: 162 words, errors 16 -> 14 (one key per row: 0 saved, range 0 to +4); expert rows 31: 122 words, errors 0 -> 4",
+   "second_half": "chain rows 17: 100 words, errors 12 -> 12; expert rows 5: 29 words, errors 0 -> 0; no word changed on a control row"
+  },
+  "letters_third": {
+   "questions": 5,
+   "for_the_collator": 4,
+   "for_the_second_reader": 1,
+   "formulas_looked_at": 18,
+   "settled": 17,
+   "with_a_letter_changed": 8
+  },
+  "published": {
+   "rows_shown": 1032,
+   "formula_rows": 657,
+   "rows_with_shorthand": 375,
+   "formulas_typed": 1321,
+   "printed_doubtful": 147,
+   "marks_left_unread": 14,
+   "pages_with_rows": 92,
+   "first_half_merge": {
+    "formulas_at_a_mark_of_the_edition": 310,
+    "put_between_words": 36,
+    "marks_left": 13,
+    "words_of_the_edition_now_doubtful": 29,
+    "collator_words_that_are_the_edition_s": 294,
+    "collator_words_otherwise": 29
+   },
+   "second_half": {
+    "rows_with_the_collator_s_changes": 168,
+    "of_these_with_a_word_changed_struck_or_added": 31,
+    "kept_words": 1780,
+    "kept_words_without_their_class": 0
+   }
+  },
+  "nobody_has_checked_these_rows_against_the_manuscript": true
+ },
+ "reader_sessions": [
+  {
+   "reader": "pilot/c02",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    13,
+    14,
+    15,
+    16,
+    18
+   ],
+   "tokens": 153284,
+   "tool_calls": 108,
+   "paths_outside_its_folder": "none",
+   "session": "a428541e53c891a72",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "pilot/c16",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "tokens": 134098,
+   "tool_calls": 90,
+   "paths_outside_its_folder": "none",
+   "session": "a9ead6897c67987c1",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "pilot/f02",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    13,
+    14,
+    15,
+    16,
+    18
+   ],
+   "tokens": 154109,
+   "tool_calls": 108,
+   "paths_outside_its_folder": "none",
+   "session": "a53e553b8ab5099b9",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "pilot/f16",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    80,
+    81,
+    82,
+    83,
+    84
+   ],
+   "tokens": 134680,
+   "tool_calls": 102,
+   "paths_outside_its_folder": "none",
+   "session": "ae2bbe0ccd13a652c",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/c01",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    1,
+    6,
+    7,
+    8,
+    11,
+    12,
+    19,
+    20,
+    21,
+    22,
+    26
+   ],
+   "tokens": 239345,
+   "tool_calls": 183,
+   "paths_outside_its_folder": "none",
+   "session": "ae67590f153c11361",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/c02",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    27,
+    28,
+    29,
+    33,
+    34
+   ],
+   "tokens": 183614,
+   "tool_calls": 154,
+   "paths_outside_its_folder": "none",
+   "session": "a3db3f4dc44553daa",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/c03",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    35,
+    36,
+    37,
+    38
+   ],
+   "tokens": 129947,
+   "tool_calls": 83,
+   "paths_outside_its_folder": "none",
+   "session": "a31fda6302a78af1a",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/c04",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    39,
+    40,
+    41,
+    42,
+    44,
+    45,
+    46,
+    47
+   ],
+   "tokens": 215250,
+   "tool_calls": 179,
+   "paths_outside_its_folder": "none",
+   "session": "ac69f9202a65a7192",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/c05",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    48,
+    49,
+    50,
+    51
+   ],
+   "tokens": 167865,
+   "tool_calls": 101,
+   "paths_outside_its_folder": "none",
+   "session": "adae9967c0f9c559c",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/c06",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    54,
+    55,
+    56,
+    57,
+    58
+   ],
+   "tokens": 201196,
+   "tool_calls": 153,
+   "paths_outside_its_folder": "none",
+   "session": "a85731c9d30ae6f02",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/c07",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    59,
+    61,
+    62,
+    65,
+    66
+   ],
+   "tokens": 166728,
+   "tool_calls": 129,
+   "paths_outside_its_folder": "none",
+   "session": "a391e5784b792e49b",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/c08",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    67,
+    68,
+    69,
+    70,
+    71
+   ],
+   "tokens": 196321,
+   "tool_calls": 173,
+   "paths_outside_its_folder": "none",
+   "session": "abea5a337f243194e",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/f01",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    1,
+    6,
+    7,
+    8,
+    11,
+    12,
+    19,
+    20,
+    21,
+    22,
+    26
+   ],
+   "tokens": 229038,
+   "tool_calls": 173,
+   "paths_outside_its_folder": "none",
+   "session": "a546b83d720e27c4a",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/f02",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    27,
+    28,
+    29,
+    33,
+    34
+   ],
+   "tokens": 169260,
+   "tool_calls": 149,
+   "paths_outside_its_folder": "none",
+   "session": "a77843205b3d13754",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/f03",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    35,
+    36,
+    37,
+    38
+   ],
+   "tokens": 112935,
+   "tool_calls": 57,
+   "paths_outside_its_folder": "none",
+   "session": "a8e85ea4e1024459e",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/f04",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    39,
+    40,
+    41,
+    42,
+    44,
+    45,
+    46,
+    47
+   ],
+   "tokens": 185552,
+   "tool_calls": 153,
+   "paths_outside_its_folder": "none",
+   "session": "a8120b81443e1b708",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/f05",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    48,
+    49,
+    50,
+    51
+   ],
+   "tokens": 176516,
+   "tool_calls": 158,
+   "paths_outside_its_folder": "none",
+   "session": "a2de02b1719961084",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/f06",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    54,
+    55,
+    56,
+    57,
+    58
+   ],
+   "tokens": 151264,
+   "tool_calls": 93,
+   "paths_outside_its_folder": "none",
+   "session": "a833737dd8078b32e",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/f07",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    59,
+    61,
+    62,
+    65,
+    66
+   ],
+   "tokens": 153625,
+   "tool_calls": 118,
+   "paths_outside_its_folder": "none",
+   "session": "a007cbae1b0a2ddaf",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave1/f08",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    67,
+    68,
+    69,
+    70,
+    71
+   ],
+   "tokens": 163168,
+   "tool_calls": 116,
+   "paths_outside_its_folder": "none",
+   "session": "a978b0144bd733c1a",
+   "run_folder": "data/gaps2930/G1"
+  },
+  {
+   "reader": "wave2/c09",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    72,
+    73,
+    74,
+    75
+   ],
+   "tokens": 191127,
+   "tool_calls": 156,
+   "paths_outside_its_folder": "none",
+   "session": "a6bad30a2f7aefe49",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/c10",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    76,
+    77,
+    78,
+    79,
+    86
+   ],
+   "tokens": 183298,
+   "tool_calls": 161,
+   "paths_outside_its_folder": "none",
+   "session": "ade3011eb0f5ce78b",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/c11",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    87,
+    90,
+    92,
+    93,
+    94,
+    95
+   ],
+   "tokens": 176180,
+   "tool_calls": 148,
+   "paths_outside_its_folder": "none",
+   "session": "ac5cb31f70aeafda2",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/c12",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    96,
+    98,
+    99,
+    100,
+    101,
+    102
+   ],
+   "tokens": 199740,
+   "tool_calls": 170,
+   "paths_outside_its_folder": "none",
+   "session": "ac5798df893384efc",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/c13",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    103,
+    104,
+    105,
+    106,
+    107
+   ],
+   "tokens": 196590,
+   "tool_calls": 145,
+   "paths_outside_its_folder": "none",
+   "session": "acacaa17b897385da",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/c14",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    108,
+    109,
+    110,
+    111,
+    112,
+    114
+   ],
+   "tokens": 198793,
+   "tool_calls": 177,
+   "paths_outside_its_folder": "none",
+   "session": "aa3da5b21f73d7e35",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/c15",
+   "stage": "collation",
+   "model": "claude-opus-5-6",
+   "pages": [
+    115,
+    116,
+    120,
+    121,
+    122,
+    124,
+    125
+   ],
+   "tokens": 227023,
+   "tool_calls": 164,
+   "paths_outside_its_folder": "none",
+   "session": "a25e4dcab804ec256",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/f09",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    72,
+    73,
+    74,
+    75
+   ],
+   "tokens": 175489,
+   "tool_calls": 147,
+   "paths_outside_its_folder": "none",
+   "session": "ab0cbc7528bb4694e",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/f10",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    76,
+    77,
+    78,
+    79,
+    86
+   ],
+   "tokens": 155323,
+   "tool_calls": 128,
+   "paths_outside_its_folder": "none",
+   "session": "acb4ce347625ee797",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/f11",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    87,
+    90,
+    92,
+    93,
+    94,
+    95
+   ],
+   "tokens": 158507,
+   "tool_calls": 128,
+   "paths_outside_its_folder": "none",
+   "session": "aba6447ea113905c8",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/f12",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    96,
+    98,
+    99,
+    100,
+    101,
+    102
+   ],
+   "tokens": 143223,
+   "tool_calls": 107,
+   "paths_outside_its_folder": "none",
+   "session": "a8e9471fa06eac1bb",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/f13",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    103,
+    104,
+    105,
+    106,
+    107
+   ],
+   "tokens": 178024,
+   "tool_calls": 129,
+   "paths_outside_its_folder": "none",
+   "session": "aa4335e5a29a86ee2",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/f14",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    108,
+    109,
+    110,
+    111,
+    112,
+    114
+   ],
+   "tokens": 174665,
+   "tool_calls": 148,
+   "paths_outside_its_folder": "none",
+   "session": "a2438bc49a6844733",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "wave2/f15",
+   "stage": "formulas_second",
+   "model": "claude-sonnet-5-6",
+   "pages": [
+    115,
+    116,
+    120,
+    121,
+    122,
+    124,
+    125
+   ],
+   "tokens": 197879,
+   "tool_calls": 133,
+   "paths_outside_its_folder": "none",
+   "session": "a59a01a1d718372d1",
+   "run_folder": "data/gaps2930/G2"
+  },
+  {
+   "reader": "letters/j1",
+   "stage": "letters_third",
+   "model": "claude-opus-5-6",
+   "questions": [
+    1,
+    2,
+    3
+   ],
+   "tokens": 55415,
+   "tool_calls": 39,
+   "paths_outside_its_folder": "none",
+   "session": "a12a7d78443fc0ab8"
+  },
+  {
+   "reader": "letters/j2",
+   "stage": "letters_third",
+   "model": "claude-opus-5-6",
+   "questions": [
+    4,
+    5
+   ],
+   "tokens": 49154,
+   "tool_calls": 31,
+   "paths_outside_its_folder": "none",
+   "session": "a78f6e9c4ac5ba227"
+  }
+ ],
+ "files": {
+  "p001.json": "f4b6eb5e276185dff076b1a035fca629a781ef7de34b79a1130be3bff6e62c16",
+  "p006.json": "7f532d3c34d6d83d403a2163d2c5c59a7e5337bc171a4860750fabdedc3a09b5",
+  "p007.json": "feddc01681493f46e65b43da404881573352d6a9140294491003b6984ad67dc7",
+  "p008.json": "4daa210a12587c287ad52e733ec214f1c7fce9f0aab79246414e3b21cf609d9a",
+  "p011.json": "70a075327057aff32c937920e024310502d5dc7a9cf99875f0bef3e463677520",
+  "p012.json": "88f51a242747961650a5c91a0c8ed0e35978232b7a04e37e999b8bae8f2ff5e7",
+  "p013.json": "080b82cda842e7c01efbf0619aa4057f5497a889661c6f7d419f8345569de432",
+  "p014.json": "bb76f90d3c83def2962b72e8cd0c6b6c582624ce0ceff178c2fb296975dddef8",
+  "p015.json": "50d70f674e1ce5a57534a5d9d7d112ca290448fb938fd87ef0285cbe0aad3de2",
+  "p016.json": "01df0ee6b734e2e9af65f9e34c5303fbae1eb66f3ffc616d0315caca2218a89d",
+  "p018.json": "c5449ae570ee2f438587207d7a08d3e727d442151ba3e1e85020def3bd282fe4",
+  "p019.json": "9c8a7fd220bac69eef6a84c6fbc146d4db5b0b7107455c9504e019a97551ab5f",
+  "p020.json": "eb3cd63991134adef2a68d9b156fc59925f21712248c46e33e142df4e6ab0a42",
+  "p021.json": "94fdffe934d89ed86e578b07da2bd5e9033d9631b388f66ca52f0d9978065afe",
+  "p022.json": "b3ae4a8f7cc1d042ea786088e529fc01adacbbe2a2a409ead850ac6a0de58216",
+  "p026.json": "0b80e4a8bc11e79d07e6b2e11c42ac4733a528d923b07c69780df26255594ca6",
+  "p027.json": "0e509fc6882b63ef938a71d6718060da84f77afa43bfc3580a667ba6b6d47fbc",
+  "p028.json": "a87e1089a0d32eb07139b840a0a49495c763f24571106b5d4153142c7f33c90f",
+  "p029.json": "96cf21d93508444a5fdbaeda1448da5d9e7eab6bb5ed91a28357cc7fe515c4c7",
+  "p033.json": "f90b9ff81067e9365b157e9d8bc9ac5ad34906e26a3a769ad766724b6845fd30",
+  "p034.json": "f16fa4bf498b48bbb72ec7a6ec11e35cde42cfae581c12fe6ce911566b0a6b59",
+  "p035.json": "8143afbb992d77c015c03c88c571fe4b758c140490ca2d8cfa2236db787da7cf",
+  "p036.json": "a7e7843b78606406ee69b6cec7b3f87a6168973d7d397422514acef560885d45",
+  "p037.json": "edbccb340b580b1f153dc9080825ef41df3f685e8dc84fc87a27134c7f3225e7",
+  "p038.json": "5746eaa8a9632e964ae09414c866b5eecb9596e1b556c6ad1c546a8265a8d5d7",
+  "p039.json": "387ab9a6447f1bd5813fe7674d9b517d28dca8011551a8f5b7ddfb1a0cc51f88",
+  "p040.json": "467cf4d7d946f7c10ad637195dedbad5a0c4e8cae6f06b3103116cf4fe6985ad",
+  "p041.json": "661de568cd9ddba1c861e6a8aa531df99c39268cbc921afbcee053037bc03db8",
+  "p042.json": "32603c6030e729bf8f46cd89b43616b690f122edaf384530a7e5ba9940644d8a",
+  "p044.json": "7081a1915ba9303dea87d106050bae9cf7ffad5628433f46f05dc50c2055161b",
+  "p045.json": "021bdb7082e7dd1fda5777a20a02a45ba65ea2b65862c0d47c753e1b12ffd979",
+  "p046.json": "63c7c179d579ad86fbf6af5499492dc82617bec61a5628be5a4878d84d3b4c36",
+  "p047.json": "80fa20fe393e634cafbc8123e45369bce92eb069695e87d2339e34ffe0670e2f",
+  "p048.json": "5266f8274f7332c60d1cb751a2a83407b51415d3ea11f416542479dc8cfc75e9",
+  "p049.json": "2c9ca3b27d12b6b1782d3f0d3a4c092e7fe5f63d2896c7987a44c6f6ba9f711b",
+  "p050.json": "f70ef2ce81954edcda09156ef11ecb3730b4a2751d895d365910677f8cd157b5",
+  "p051.json": "37a005f17559506174a82a3df38884def1fceef802aaac2cfaada8329777e819",
+  "p054.json": "f30c90f2dcfe0ad69cd702abac0d5083689ce07b2e54ff60fe1e6279f560ed7d",
+  "p055.json": "105a215840d8a2c5513baf062709800f6debe18bb8769a9246ceed146d4e5f6f",
+  "p056.json": "718e6ab7cc0f008e3ce0b8e8da97a82ba42b97dfbb0433c2fb5634be54ae42d8",
+  "p057.json": "1ea1eefc31df9a8c451426ce0286acbe318d5f50eb2bcd0c1b4308e49bc6036c",
+  "p058.json": "7fa20c6a72c98e7138f32e1614b12552c1f7b547ce32501b5003de0f7d61d950",
+  "p059.json": "097a715d9c0d5ebbfcb44bf23afbf21d8963ef349ba4b4ccf6bf8a45f2ddcd6f",
+  "p061.json": "b23b240172342c31417631a2e35cbb625c1933797bebfdcb73ed6e17fc9c4e59",
+  "p062.json": "d67594c3e0804f8c837d948ff9c9847aea4ad515a07160a7cc985ffcb3d7dd5b",
+  "p065.json": "18e604f17231c1ed767455f1144f5cd625c0c657ae2bc6e4b7c9607fda5fd352",
+  "p066.json": "272862a0e83ca6a64ee406e76667afbe096cfea4d8fc038835d193b6310e15a1",
+  "p067.json": "7495db6b4c4312bd25886e8068da127729d134ca544a32c7354f77c6f0ca73ea",
+  "p068.json": "33b60aadac148a9d3e0ed5af11d956e52b8ed7785606211e46bdb3d443b4fdb1",
+  "p069.json": "bc7c28d73fe82e0b3b35c70b7e7f2bbfbe2fe339bccf19b3536c9d4dbe449e2e",
+  "p070.json": "dc3588081b56a41481dab6c6f39d73e28bfd746cdfe7b30e6ed7ffdc7ae5c464",
+  "p071.json": "aee7eeb244c1fe0e203b87c62f48be51757570fe140546fd65f6b3ee6f6cc89a",
+  "p072.json": "7a4a4cfe3776078ff70aa4bb0a011c66dbad017b379dd359ee6d11fee8e40ac9",
+  "p073.json": "c2e4e4edc8476311b7b6c48a77c2baf2ea0565e0b50a7231494b43d3b7a45798",
+  "p074.json": "10d08bb034a6c24bcd9e1fcc984ba53b981fdca58fbafe31b9e5c8edf7829308",
+  "p075.json": "7086c90ae5a5cb35a3cfe674b0592ca6cb94ab710971171ff5ed4a7773fe8221",
+  "p076.json": "fb67c268c5e0410b958eba3f5495279655a790642a4c430aa4b677eac02d16ae",
+  "p077.json": "be7ca91317bf18e1e1693a039bb810763504d49cdb81d1bd0910789982e10e56",
+  "p078.json": "6000c66ee785bb7afef8e9b626a2e85592f4220453ad85e441981680346b5bf4",
+  "p079.json": "896cba2cbe91a267bd573d151861c052e4f2dd4f4386ce9a72509000ad471ca2",
+  "p080.json": "dfb65132b5fbc736159e2738c232410d984d164baa5671a71caf3732341bfe09",
+  "p081.json": "583d1a9c6e664e313f27127c865c716290aea5c1b772964cb4308952bff71489",
+  "p082.json": "63bd8004aa10b8e54a397bf023512c75c2e28119daefbea2414cfe9cb4987d31",
+  "p083.json": "594caa49a70d2265684dc5a4dc304a5c91824f2aec4f3c8bbcc92d3ab2b790a5",
+  "p084.json": "19005af203bffb068fb854db3b619035e3ada02a03d126592603cb82ba6bd423",
+  "p086.json": "997baa1d3bcd7997fbf468d3576bc591dd804786194da5f05b3d4c46f23921a5",
+  "p087.json": "4a7b4fc27e5f59e31b87b095376a448e47145ea75bd58ce824dc9f0755d990fe",
+  "p090.json": "64c656976986dd73724b01f72289ace74132ae8b8b145308bb14faf7fa5aab61",
+  "p092.json": "3768add880805d853653005175d241b0da1294ce18f849f919d567e103e98ad4",
+  "p093.json": "1d56f9b41a1d2f7449d3ee58695b19d23125265bf0c0494524a026225a7acaae",
+  "p094.json": "ec39f82aa5349797f56efd8ddceb0c1b7d44ce97c33d51ccac41a4adec934d3f",
+  "p095.json": "3d265fc9f2a3b8e7fc4ebde301317c093f8e233c00bc232086c21c7f41fc156a",
+  "p096.json": "4acf14ec2da9ca37f08d80ee1729776088b0f9f2a268ac82e2727f582c08ba98",
+  "p098.json": "8b5f0ff41a0e3edc5d3565ef3900b85dc0722baa2564683c9665e179c7edc69c",
+  "p099.json": "d54cbf616411d7375eebf6d87701e10da40471bc937432ae06537697b2821082",
+  "p100.json": "1bc848d1335ea610532fbfad84b8113d359397818b224fa1af3d5e2593b7699c",
+  "p101.json": "7a01967b088cbaff084048833482c9e6a861a177ccd3868025f7dde7768bdc01",
+  "p102.json": "696d86ee6cdd083e7bdd08ddd3d2c344d2bb6f86030761c504f3e3edc0d24a42",
+  "p103.json": "c5b6352b2ca61461b4f0670e12ec3e3ca88f903e39633037a9429b11933180cb",
+  "p104.json": "ce5993ebd2c40a1e37e27522b27848dd8516338a482b998b598098244bca8fed",
+  "p105.json": "5abbbd9dccd585fd6125ad6635a55e8116d000cdceab67a78aa05881e6f4bab5",
+  "p106.json": "9e41a3b852dd53da5037a96b35eef4c69316a61e1605bbccacfa0766d9aa3c54",
+  "p107.json": "05248af689954b7d272abb9fa1ff9286d262c1e39e13a4c742fbd62d894495c0",
+  "p108.json": "01089e1e5ff71c82e8c3a728f3e64ec7fb625a5ebe2599de90ec7816a5007c59",
+  "p109.json": "f4c4db498f9f78728245e57013f2ecba6823b81a216fe339f8e24a8f3d42215f",
+  "p110.json": "d9c7e8559cbbc27b63c38c077ce1add5a82c010c19cdb7786c47db1f018f5b7a",
+  "p111.json": "a3c398610c5f40dad6f04acd137c856665824646e388bcf28bf9f0331626446a",
+  "p112.json": "86b1eafdaba1cab060410465824c8130ff2b835896c0c830f699161b165816bb",
+  "p114.json": "d9ef4d6af775699978efcc280b6be763f59574795dba6c84b7a82b67c5549f6a",
+  "p115.json": "4387345c57b89c8b61fac443fed6055796fa80141de65580cf075500dfa2334e",
+  "p116.json": "e3815edc38c5c8fb118d8df736a173dec51e5ad963fe6b19cb7236f02cd5247a",
+  "p120.json": "f2030491a4fc3ff0b32c167199c16b9c7c14b08a2e86208833891f3e525c0ada",
+  "p121.json": "153bb19b80dd8399ce46b9b3a3a3d111324c9a969c21ee5fbc5ebd49c476d17d",
+  "p122.json": "d4a69838bc9033f4fd2496fdc9d4e2b60ea969def396c30cf8c41008fa787545",
+  "p124.json": "5247a7977b5c9e85585ebe4478eac9be9cca2124042378df040777b218ded2f0",
+  "p125.json": "991823e85fc403202013f4f32378d058ff03807e07148b580995130fbc8bbf8c"
+ },
+ "answers": "answers/<batch>/<reader>/pageNNN.edits.tsv and notes.md (pilot, wave1, wave2); answers/letters/j1, j2 with KEY.json"
+}
