@@ -145,3 +145,31 @@ The two-slot reading took 2,440.0 seconds for 680 calls, with zero
 failures and no retries. Per-arm seconds in the report sum overlapping
 requests. All 680 answers and the older comparison replayed offline.
 No notebook or production reading changed.
+
+### Most of the variation involved abstention
+
+[Three-way recount](control_stability.py) · [Counts](control-stability.json) · [Tests](test_control_stability.py)
+
+I compared all 340 original image request hashes to the fresh
+ones. **All 340 were identical.** All displaced images changed
+the hash. Of 337 repeats with the same reported cache length, 95
+had a different answer. Cache length alone cannot account for
+the variation.
+
+| Pair of presentations | Different individual picks / 340 | Switched between the two words | One abstained | Different edit decisions / 170 |
+|---|---:|---:|---:|---:|
+| Original and repeat | 96 | 23 | 73 | 9 |
+| Original and displaced | 112 | 22 | 90 | 16 |
+| Repeat and displaced | 113 | 22 | 91 | 15 |
+
+All three presentations agreed 186 times. Only the displaced answer
+differed 58 times, only the original 41 and only the repeat 42.
+The other 13 had three different picks. The excess disagreements
+with a different strip are concentrated in abstention. This analysis
+was chosen after seeing the failed control. It does not isolate a
+cause for the large difference between identical submissions.
+
+```bash
+(cd "$D" && python -B -m unittest -q test_control_stability test_control_recount)
+python -B "$D/control_stability.py" --prior "$PICKS" --out "$CONTROL"
+```

@@ -1,0 +1,145 @@
+{
+  "individual": {
+    "n": 340,
+    "patterns": {
+      "only_old": 41,
+      "identical": 186,
+      "only_other": 58,
+      "only_again": 42,
+      "three_different": 13
+    },
+    "pairs": {
+      "old_again": {
+        "different": 96,
+        "by_run": [
+          13,
+          10,
+          4,
+          8,
+          40,
+          21
+        ],
+        "opposite": 23
+      },
+      "old_other": {
+        "different": 112,
+        "by_run": [
+          14,
+          14,
+          5,
+          13,
+          51,
+          15
+        ],
+        "opposite": 22
+      },
+      "again_other": {
+        "different": 113,
+        "by_run": [
+          12,
+          12,
+          7,
+          11,
+          49,
+          22
+        ],
+        "opposite": 22
+      }
+    }
+  },
+  "same_cache_length": {
+    "n": 337,
+    "patterns": {
+      "identical": 185,
+      "only_other": 57,
+      "only_old": 40,
+      "only_again": 42,
+      "three_different": 13
+    },
+    "pairs": {
+      "old_again": {
+        "different": 95,
+        "by_run": [
+          12,
+          10,
+          4,
+          8,
+          40,
+          21
+        ],
+        "opposite": 23
+      },
+      "old_other": {
+        "different": 110,
+        "by_run": [
+          13,
+          14,
+          5,
+          13,
+          51,
+          14
+        ],
+        "opposite": 22
+      },
+      "again_other": {
+        "different": 112,
+        "by_run": [
+          12,
+          12,
+          7,
+          11,
+          49,
+          21
+        ],
+        "opposite": 22
+      }
+    }
+  },
+  "edit": {
+    "n": 170,
+    "patterns": {
+      "identical": 150,
+      "only_old": 5,
+      "only_other": 11,
+      "only_again": 4
+    },
+    "pairs": {
+      "old_again": {
+        "different": 9,
+        "by_run": [
+          0,
+          1,
+          0,
+          0,
+          6,
+          2
+        ],
+        "opposite": 9
+      },
+      "old_other": {
+        "different": 16,
+        "by_run": [
+          1,
+          4,
+          1,
+          1,
+          9,
+          0
+        ],
+        "opposite": 16
+      },
+      "again_other": {
+        "different": 15,
+        "by_run": [
+          1,
+          3,
+          1,
+          1,
+          7,
+          2
+        ],
+        "opposite": 15
+      }
+    }
+  }
+}
