@@ -219,3 +219,9 @@ three12-words,opus-method-counts,../56-reread/three.py,234bb7d,1929-30,agreement
 three25-words,opus-method-counts,../56-reread/three.py,234bb7d,1929-30,agreement over Opus on all fold 2 pages and proposal bounds,,paired25-words,../56-reread/three.md
 guesses12-words,opus-method-counts,../56-reread/conjectures.py,99d610d,1929-30,strict and conjectural readings on the twelve matched pages for all three models,,paired12-words,../56-reread/conjectures.md
 guesses75-words,opus-method-counts,../56-reread/conjectures.py,99d610d,1929-30,strict and conjectural readings for Opus and Qwen4 on the full development panel,,paired75-words,../56-reread/conjectures.md
+q4-passage-delayed-draft,qwen4-q5,../56-reread/passage.py,95bc3c5,1929-30,provisional argument and tests with optical first delayed,2048,,../56-reread/passage.md
+q4-passage-delayed-text,qwen4-q5,../56-reread/passage.py,95bc3c5,1929-30,Opus text directions and provisional account with optical first delayed at reconstruction,2048,q4-passage-delayed-draft,../56-reread/passage.md
+q4-passage-delayed-look,qwen4-q5,../56-reread/passage.py,95bc3c5,1929-30,Opus image review with tests and optical first delayed at reconstruction,2048,q4-passage-delayed-draft q4-passage-delayed-text,../56-reread/passage.md
+q4-passage-immediate-draft,qwen4-q5,../56-reread/passage.py,95bc3c5,1929-30,provisional argument and tests with optical first immediate,2048,,../56-reread/passage.md
+q4-passage-immediate-text,qwen4-q5,../56-reread/passage.py,95bc3c5,1929-30,Opus text directions and provisional account with optical first immediate at reconstruction,2048,q4-passage-immediate-draft,../56-reread/passage.md
+q4-passage-immediate-look,qwen4-q5,../56-reread/passage.py,95bc3c5,1929-30,Opus image review with tests and optical first immediate at reconstruction,2048,q4-passage-immediate-draft q4-passage-immediate-text,../56-reread/passage.md

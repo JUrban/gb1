@@ -51,3 +51,35 @@ better than both optical and the eight alternatives. A row can help
 by mixing words already present separately. Report request failures
 and formula-marker count changes separately. Keep both versions
 regardless of outcome. Do not tune a selector on these results.
+
+## Reproduction
+
+The two reader runs are `q4-passage-delayed` and
+`q4-passage-immediate`, each with the suffixes `-draft`, `-text`
+and `-look`. The latter two always have the draft as a parent.
+Only the draft request changes its access to the first reading.
+All raw lines are shown. The draft targets are the 200 rows with
+a letter in raw. Later targets follow the earlier pilot rules,
+so their counts can differ. The draft uses no optical alternatives.
+A provisional interpretation is always explicitly called tentative.
+
+Use the same pinned gallery and server as the original pilot, with
+two fresh output folders below the private base and the data root
+pointing to the original development data. From this directory run
+
+```bash
+python -B -m unittest -q test_material test_local_pass test_passage
+for stage in draft text look; do
+  for arm in delayed immediate; do
+    for mode in prepare plan read replay; do
+      python -B passage.py "$DATA" "$BASE/r56" "$arm" "$stage" "$mode" || exit 1
+    done
+  done
+done
+```
+
+With a simulated server and unchanged text, both versions passed
+12 draft, 43 text and 73 image requests each and failed replay
+on deliberate removal of a cached draft. The original pilot
+answers still replay unchanged after factoring out the common
+runner. This tests the machinery only.
