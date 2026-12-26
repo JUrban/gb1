@@ -125,3 +125,6 @@ q4-h20-gallery-reverse,qwen4-q5,h20_read.py,d6cdc78,1929-30,set B example panels
 q4-h20-target-forward,qwen4-q5,h20_read.py,d6cdc78,1929-30,set B outline and example panels original order on all 81 items,0,,h20.md
 q4-h20-target-reverse,qwen4-q5,h20_read.py,d6cdc78,1929-30,set B outline and example panels swapped order on all 81 items,0,,h20.md
 q4-h19-paired,outline-target,outline_eval.py,a07f57c,1929-30,paired target and gallery effects on 132 development words,,q4-h19-gallery-forward q4-h19-gallery-reverse q4-h19-target-forward q4-h19-target-reverse,h19.md
+opus-h20,opus-outlines,annotations/outline_judge/BRIEF.md,01c3a03,1929-30,original four externally reported set B folders at 21 or 20 items each,,,h20.md
+h20-agreement,outline-agreement,h20_score.py,267b4bc,1929-30,paired comparison of the 81 remaining differences including printed cues and order,,sol-h20-public opus-h20 h20-headings,h20.md
+q4-h20-paired,outline-target,h20_qwen_eval.py,267b4bc,1929-30,paired outline and gallery effects on 81 development cases,,q4-h20-gallery-forward q4-h20-gallery-reverse q4-h20-target-forward q4-h20-target-reverse,h20.md

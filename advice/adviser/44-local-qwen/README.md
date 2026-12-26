@@ -1,5 +1,7 @@
 # Local Qwen4 reader
 
+[Second outline comparison](h20.md#replication-on-set-b) · Sol and Opus matched on 32 of 42 whole-word disputes both decided. Their margins, order and heading cues predict 56% agreement.
+
 [Shorter stretches](stretch.md#result-on-the-25-development-pages) · Two fewer word errors than whole-line selection with 77% more generation. Keep the whole-line reader.
 
 [Independent outline result](h19.md#for-alice-paired-result-at-the-actual-places) · Sol and Opus agree on 37 of 43 disputed words both decided. Their overall preferences alone predict 69% agreement.

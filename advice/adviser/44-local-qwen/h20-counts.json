@@ -1,0 +1,573 @@
+{
+  "all": {
+    "agreement": {
+      "common_decisions": {
+        "both_transcription": 16,
+        "common": 70,
+        "exact_upper": "9685/8287338004",
+        "excess": 0.251429,
+        "expected": 0.548571,
+        "matches": 56,
+        "observed": 0.8,
+        "table": [
+          [
+            40,
+            12
+          ],
+          [
+            2,
+            16
+          ]
+        ],
+        "upper": 1.17e-06
+      },
+      "coverage": [
+        [
+          40,
+          12,
+          2
+        ],
+        [
+          2,
+          16,
+          2
+        ],
+        [
+          3,
+          2,
+          2
+        ]
+      ],
+      "n": 81,
+      "order": [
+        "chain",
+        "transcription",
+        "undecided"
+      ]
+    },
+    "fair_tie_expectation": 42.0,
+    "heading": [
+      20,
+      17,
+      44
+    ],
+    "n": 81,
+    "sides": {
+      "opus": [
+        54,
+        20,
+        7
+      ],
+      "sol": [
+        45,
+        30,
+        6
+      ]
+    },
+    "where_heading_secondary": {
+      "opus": [
+        15,
+        1,
+        1
+      ],
+      "sol": [
+        11,
+        5,
+        1
+      ]
+    },
+    "where_heading_tied": {
+      "opus": [
+        26,
+        12,
+        6
+      ],
+      "sol": [
+        22,
+        18,
+        4
+      ]
+    }
+  },
+  "folds": {
+    "0": {
+      "agreement": {
+        "common_decisions": {
+          "both_transcription": 6,
+          "common": 26,
+          "exact_upper": "33/2990",
+          "excess": 0.233728,
+          "expected": 0.535503,
+          "matches": 20,
+          "observed": 0.769231,
+          "table": [
+            [
+              14,
+              5
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "upper": 0.01103679
+        },
+        "coverage": [
+          [
+            14,
+            5,
+            1
+          ],
+          [
+            1,
+            6,
+            1
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "n": 31,
+        "order": [
+          "chain",
+          "transcription",
+          "undecided"
+        ]
+      },
+      "fair_tie_expectation": 17.0,
+      "heading": [
+        9,
+        6,
+        16
+      ],
+      "n": 31,
+      "sides": {
+        "opus": [
+          20,
+          8,
+          3
+        ],
+        "sol": [
+          16,
+          13,
+          2
+        ]
+      },
+      "where_heading_secondary": {
+        "opus": [
+          4,
+          1,
+          1
+        ],
+        "sol": [
+          3,
+          2,
+          1
+        ]
+      },
+      "where_heading_tied": {
+        "opus": [
+          9,
+          5,
+          2
+        ],
+        "sol": [
+          6,
+          9,
+          1
+        ]
+      }
+    },
+    "1": {
+      "agreement": {
+        "common_decisions": {
+          "both_transcription": 5,
+          "common": 19,
+          "exact_upper": "7/323",
+          "excess": 0.249307,
+          "expected": 0.487535,
+          "matches": 14,
+          "observed": 0.736842,
+          "table": [
+            [
+              9,
+              5
+            ],
+            [
+              0,
+              5
+            ]
+          ],
+          "upper": 0.02167183
+        },
+        "coverage": [
+          [
+            9,
+            5,
+            1
+          ],
+          [
+            0,
+            5,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "n": 21,
+        "order": [
+          "chain",
+          "transcription",
+          "undecided"
+        ]
+      },
+      "fair_tie_expectation": 10.5,
+      "heading": [
+        5,
+        5,
+        11
+      ],
+      "n": 21,
+      "sides": {
+        "opus": [
+          15,
+          5,
+          1
+        ],
+        "sol": [
+          10,
+          10,
+          1
+        ]
+      },
+      "where_heading_secondary": {
+        "opus": [
+          5,
+          0,
+          0
+        ],
+        "sol": [
+          2,
+          3,
+          0
+        ]
+      },
+      "where_heading_tied": {
+        "opus": [
+          8,
+          2,
+          1
+        ],
+        "sol": [
+          7,
+          4,
+          0
+        ]
+      }
+    },
+    "2": {
+      "agreement": {
+        "common_decisions": {
+          "both_transcription": 5,
+          "common": 25,
+          "exact_upper": "1/460",
+          "excess": 0.2656,
+          "expected": 0.6144,
+          "matches": 22,
+          "observed": 0.88,
+          "table": [
+            [
+              17,
+              2
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "upper": 0.00217391
+        },
+        "coverage": [
+          [
+            17,
+            2,
+            0
+          ],
+          [
+            1,
+            5,
+            1
+          ],
+          [
+            1,
+            0,
+            2
+          ]
+        ],
+        "n": 29,
+        "order": [
+          "chain",
+          "transcription",
+          "undecided"
+        ]
+      },
+      "fair_tie_expectation": 14.5,
+      "heading": [
+        6,
+        6,
+        17
+      ],
+      "n": 29,
+      "sides": {
+        "opus": [
+          19,
+          7,
+          3
+        ],
+        "sol": [
+          19,
+          7,
+          3
+        ]
+      },
+      "where_heading_secondary": {
+        "opus": [
+          6,
+          0,
+          0
+        ],
+        "sol": [
+          6,
+          0,
+          0
+        ]
+      },
+      "where_heading_tied": {
+        "opus": [
+          9,
+          5,
+          3
+        ],
+        "sol": [
+          9,
+          5,
+          3
+        ]
+      }
+    }
+  },
+  "groups": {
+    "different": {
+      "agreement": {
+        "common_decisions": {
+          "both_transcription": 8,
+          "common": 42,
+          "exact_upper": "10462/3429937",
+          "excess": 0.199546,
+          "expected": 0.562358,
+          "matches": 32,
+          "observed": 0.761905,
+          "table": [
+            [
+              24,
+              8
+            ],
+            [
+              2,
+              8
+            ]
+          ],
+          "upper": 0.0030502
+        },
+        "coverage": [
+          [
+            24,
+            8,
+            1
+          ],
+          [
+            2,
+            8,
+            2
+          ],
+          [
+            2,
+            2,
+            2
+          ]
+        ],
+        "n": 51,
+        "order": [
+          "chain",
+          "transcription",
+          "undecided"
+        ]
+      },
+      "conditional": {
+        "assignments": 166486320,
+        "common": 42,
+        "exact_upper": "177/110110",
+        "excess": 0.197959,
+        "expected": 0.563946,
+        "matches": 32,
+        "strata": 6,
+        "upper": 0.00160748,
+        "variable": 31
+      },
+      "fair_tie_expectation": 25.5,
+      "heading": [
+        9,
+        9,
+        33
+      ],
+      "n": 51,
+      "sides": {
+        "opus": [
+          33,
+          12,
+          6
+        ],
+        "sol": [
+          28,
+          18,
+          5
+        ]
+      },
+      "where_heading_secondary": {
+        "opus": [
+          7,
+          1,
+          1
+        ],
+        "sol": [
+          4,
+          4,
+          1
+        ]
+      },
+      "where_heading_tied": {
+        "opus": [
+          19,
+          9,
+          5
+        ],
+        "sol": [
+          16,
+          13,
+          4
+        ]
+      }
+    },
+    "part": {
+      "agreement": {
+        "common_decisions": {
+          "both_transcription": 8,
+          "common": 28,
+          "exact_upper": "1/6279",
+          "excess": 0.326531,
+          "expected": 0.530612,
+          "matches": 24,
+          "observed": 0.857143,
+          "table": [
+            [
+              16,
+              4
+            ],
+            [
+              0,
+              8
+            ]
+          ],
+          "upper": 0.00015926
+        },
+        "coverage": [
+          [
+            16,
+            4,
+            1
+          ],
+          [
+            0,
+            8,
+            0
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        "n": 30,
+        "order": [
+          "chain",
+          "transcription",
+          "undecided"
+        ]
+      },
+      "conditional": {
+        "assignments": 20160,
+        "common": 28,
+        "exact_upper": "1/280",
+        "excess": 0.244048,
+        "expected": 0.613095,
+        "matches": 24,
+        "strata": 6,
+        "upper": 0.00357143,
+        "variable": 20
+      },
+      "fair_tie_expectation": 16.5,
+      "heading": [
+        11,
+        8,
+        11
+      ],
+      "n": 30,
+      "sides": {
+        "opus": [
+          21,
+          8,
+          1
+        ],
+        "sol": [
+          17,
+          12,
+          1
+        ]
+      },
+      "where_heading_secondary": {
+        "opus": [
+          8,
+          0,
+          0
+        ],
+        "sol": [
+          7,
+          1,
+          0
+        ]
+      },
+      "where_heading_tied": {
+        "opus": [
+          7,
+          3,
+          1
+        ],
+        "sol": [
+          6,
+          5,
+          0
+        ]
+      }
+    }
+  },
+  "predictions": {
+    "chain_sixty": true,
+    "less_coverage_part": false
+  },
+  "primary_pass": true
+}
