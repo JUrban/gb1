@@ -16668,3 +16668,12 @@ which is many for six answers; the referees are asked about each (the ninth colu
 
 Next: one Sonnet referee an answer (all six claim a hand proof), an Opus referee where the script rule calls
 one; the 1934 readers run in the other slot.
+
+## H62 on 1927: the referees' answer on statuses is applied line by line (26 Dec 2026, 21:41 UTC)
+
+Written before any amendment of the 1927 table is computed, with two of the six referee reports in (I have seen
+their verdict lines, not the table that would result).  The ninth column of the verdict line reads "yes" or
+"no: which line and which status".  As coded an hour ago, a "no" stopped every amendment the answer proposes.
+One referee now says "no" for one line of four and "right" for the other three.  So the scorer holds the
+lines a referee names, and every line of the answer when a "no" names none (tests added).  The rest of the
+rule is as registered: nothing is amended where a referee says "does not stand".

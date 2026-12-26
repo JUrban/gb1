@@ -1981,7 +1981,7 @@ def cmd_nextscore(a):
         each.append(dict(reader=x["reader"], kind=k, units=x["units"], verdict=verdict, certainty=cert, how=c[3], moved=len(moved), passed=ok, failed=bad, pairs=pairs, steps=steps))
     ref = {}                    # with --referee: what the referee of each reader's proof said (the proofs as handed in, not the planted ones)
     rfolders = a.referee.split(",") if a.referee else []        # several folders (one a referee model): every one must have a verdict
-    several = collections.defaultdict(list); wrong_status = set()
+    several = collections.defaultdict(list); wrong_status = collections.defaultdict(set); wrong_all = set()
     for rf in rfolders:
         for x in json.load(open(f"{rf}/readers/index.json")):
             d = f"{rf}/readers/{x['reader']}"
@@ -1990,8 +1990,12 @@ def cmd_nextscore(a):
             c = next(([y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f"{d}/referee.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3), [])
             if c:
                 v = c[0].lower().strip("`* "); c += ["-"] * 4
-                if x.get("brief") == "scholar_referee_argue.md" and argue_verdict_columns(c + ["-"] * 5)[2].lower().startswith("no"):
-                    wrong_status.add(x["of"])
+                ws = argue_verdict_columns(c + ["-"] * 5)[2] if x.get("brief") == "scholar_referee_argue.md" else ""
+                if ws.lower().startswith("no"):         # the lines the referee names are held; a "no" that names none holds every line of the answer
+                    named = set(re.findall(r"\b[RSX]\d{2,3}\b", ws))
+                    wrong_status[x["of"]] |= named
+                    if not named:
+                        wrong_all.add(x["of"])
                 several[x["of"]].append(("does not stand" if v.startswith("does not") else "stands, with a gap" if "gap" in v else "stands" if v.startswith("stands") else "another wording", c[3].lower()[:8]))
     worst = ["does not stand", "another wording", "stands, with a gap", "stands"]
     for r, vs in several.items():
@@ -2006,7 +2010,7 @@ def cmd_nextscore(a):
                        "a check fails or none ran on my rerun" if e["failed"] or not e["passed"] and e["kind"] != "argue" else      # an argument no program decides may have nothing to run
                        "no referee's verdict" if a.referee and e["reader"] not in ref else
                        "the referee does not let the proof stand" if a.referee and not ref[e["reader"]][0].startswith("stands") else
-                       "a referee calls a proposed status the wrong word" if e["reader"] in wrong_status else "no such line in the table" if i not in at else
+                       "a referee calls a proposed status the wrong word" if e["reader"] in wrong_all or i in wrong_status.get(e["reader"], ()) else "no such line in the table" if i not in at else
                        "another wording than the seven statuses" if st == "another wording" else "the line has that status already" if at[i][6].strip().lower() == st else "")
                 if why:
                     T[f"amendment not applied: {why}"] += 1

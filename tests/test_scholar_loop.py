@@ -317,6 +317,12 @@ def test_a_claim_no_program_decides_is_its_own_kind_and_its_table_of_steps_is_co
         assert "amendment applied" not in c and c["amendment not applied: a referee calls a proposed status the wrong word"] == 1
         assert SL.argue_verdict_columns("stands\t90\t-\tyes\t0\t2\tyes\tno: R1\tA sentence here.".split("\t")) == ("A sentence here.", "yes", "no: R1", True)
         assert SL.argue_verdict_columns("stands\t90\t-\tyes\t0\t2\tA sentence here.\tyes".split("\t")) == ("A sentence here.", "yes", "-", False)
+        rf9 = referee("rf", "stands\t90\t-\tyes\t0\t2\tfine\tyes\tno: R999 needs its condition; the others are right\n")    # another line is named: this one is amended
+        c, text = amended(f"{ra},{rf9}")
+        assert c["amendment applied"] == 1 and "amendment not applied: a referee calls a proposed status the wrong word" not in c
+        rg9 = referee("rg", "stands\t90\t-\tyes\t0\t2\tfine\tyes\tno\n")                 # a no that names no line holds every line
+        c, text = amended(f"{ra},{rg9}")
+        assert "amendment applied" not in c and c["amendment not applied: a referee calls a proposed status the wrong word"] == 1
         rd0 = referee("rd", "")                                                               # the second referee has not handed in
         c, text = amended(f"{ra},{rd0}")
         assert "amendment applied" not in c and c["amendment not applied: no referee's verdict"] == 1
