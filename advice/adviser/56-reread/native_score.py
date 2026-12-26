@@ -60,7 +60,7 @@ def count(total,ref,values,groups):
         _,lo,hi = bounds(tokens,words(value),set(missing))
         total[name+"_low"] += lo
         total[name+"_high"] += hi
-    return dict(words=len(ref.split()),measures={k:word_edits(ref,v) for k,v in values.items()})
+    return dict(words=len(ref.split()),absent=len(missing),measures={k:word_edits(ref,v) for k,v in values.items()})
 
 
 def report(rows):
@@ -70,10 +70,8 @@ def report(rows):
                 repeat_vs_previous=paired(rows,"previous","repeat"))
 
 
-def evaluate(root,base,ledger):
-    choices,counts,pins,sizes = gate(root,base,ledger)
+def collect(root,base,ledger,choices,sizes,observe=None):
     answer,receipts,previous = primary(root,base,ledger,"pilot")
-    pins.update(receipts)
     rows = {}
     subsets = {k:{} for k in ("reduced","unreduced","no_image")}
     total = Counter()
@@ -84,7 +82,7 @@ def evaluate(root,base,ledger):
         first = {f'{r["line"]:02d}':r.get("lm_text") or "" for r in original}
         strict,ink = two_pass(first,*prior)
         versions = dict(strict=strict,previous=ink)
-        for arm in ARMS:
+        for arm in choices:
             versions[arm] = two_pass(first,prior[0],choices[arm][p])[1]
         body = (root/f"data/cv/a1_lmb/p{p:03d}.json").read_bytes()
         check(digest(body)==pin)
@@ -98,13 +96,22 @@ def evaluate(root,base,ledger):
             values = {s:v[key] for s,v in versions.items()}
             if group=="no_image":
                 check(len(set(values.values()))==1)
+            if observe is not None:
+                observe(p,key,item["text"],values)
             check((p,j) not in rows)
             rows[p,j] = page[p,j] = subsets[group][p,j] = count(total,item["text"],values,groups[j])
-        aggregate = summary(page,NAMES)
+        aggregate = summary(page,versions)
         old = previous[str(p)]
         check(all(aggregate[k]==old[k] for k in ("rows","words")))
         for stage,name in [("strict","qwen_text"),("previous","qwen_ink")]:
             check(aggregate["metrics"][stage].get("errors",0)==old["errors"][name])
+    return rows,subsets,total,receipts
+
+
+def evaluate(root,base,ledger):
+    choices,counts,pins,sizes = gate(root,base,ledger)
+    rows,subsets,total,receipts = collect(root,base,ledger,choices,sizes)
+    pins.update(receipts)
     result = report(rows)
     check((len(rows),result["overall"]["words"],total["lexical"],total["absent"])==(146,743,615,66))
     return dict(**result,lexical=total,requests=counts,receipts=pins,

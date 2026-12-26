@@ -115,3 +115,52 @@ identities. The v2 runs check the exact triple of row key, text
 and image path, with a regression test that also rejects swapped
 images. The search, selection rules and decision threshold stay
 fixed.
+
+## The fixed-size replacement failed its coverage requirement
+
+Three renders with the packet fix were byte-identical. Two
+separate coverage scores matched. Run [search_grids.py](search_grids.py)
+at 3d5234f with root, study directory, ledger and new destination.
+Register the grids as ink-search-grids-v2. [search_coverage.py](search_coverage.py)
+takes the first three paths and returns the aggregate registered
+as ink-search-coverage-v2.
+
+| Reference occurrences | Original | Matched | Shifted |
+|---|---:|---:|---:|
+| First, 479 | 151 | 104 | 106 |
+| Alternative, 40 | 14 | 3 | 3 |
+| Raw only, 2 | 0 | 0 | 0 |
+| Elsewhere on page, 28 | 8 | 6 | 6 |
+| Missing from page, 66 | 1 | 4 | 0 |
+| Total, 615 | 174 | 117 | 115 |
+
+Both conditions changed 212 of the 433 cells across 73 grids.
+The three new exact matches came at the expense of 60 previously
+covered occurrences, including 47 in the first reading and 11
+among the alternatives. This rules out the proposed replacement
+before any generation. It would be premature to conclude that
+the visual matches themselves harm transcription.
+
+The search found a real difference **before** the six-cell limit.
+Of 30 retrievable occurrences missing from the page, the first
+1, 5, 10 and 30 proposals for the correct row contained 4, 10,
+14 and 18 respectively. For a different request on the same
+page the corresponding counts were 0, 1, 1 and 3. These are
+candidate counts, not recovered transcriptions.
+
+## Next comparison fixed before rendering
+
+Retain every original image byte and label. Add one separately
+labelled six-cell sheet. Cycle the rows of the request in order,
+taking the next highest distinct proposal for each, skipping
+all labels already displayed. Compare with the same construction
+from the shifted proposals. Keep the same original selection
+threshold, including no loss of overall coverage. Verify that
+neither new sheet can remove a previous example and that all
+73 complete requests fit. Test the original, matched and shifted
+conditions on the GPU only if these checks pass. Use the original
+field order and a fresh repeat. Compare word errors, spoiled
+exact rows, and exact recovery of the 66 missing occurrences
+against both controls. Include errors on rows without missing
+terms to detect distraction. Never substitute a proposal
+directly into the text.

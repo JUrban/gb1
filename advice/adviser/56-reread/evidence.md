@@ -38,3 +38,9 @@ repeat with the original pilot to show residual variation.
 If the grid test runs, report matched versus both shifted and repeat
 on the same full set. Measure recovery and harm even on rows with
 no missing terms. No per-page selection or changes to primary scores.
+
+The [replacement grid](ink_search.md) failed the overall coverage
+requirement. Use exactly two arms, 146 requests in all, for the
+order comparison. A simulated reader that respects the response
+schema and returns unchanged text passed all 146 requests,
+offline replay, 212 order checks per arm and score reconciliation.

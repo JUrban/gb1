@@ -36,9 +36,10 @@ def prepare(root,base,ledger):
     return dict(pipeline=VERSION,inputs=digest(raw),budget=BUDGET,context=sizes["context"],records=records)
 
 
-def execute(dest,plan,jobs,server):
-    checks = {a:Counter() for a in ARMS}
-    answers = {a:{p:{} for p in FIRST} for a in ARMS}
+def execute(dest,plan,jobs,server,arms=ARMS,version=VERSION):
+    orders = list(permutations(arms))
+    checks = {a:Counter() for a in arms}
+    answers = {a:{p:{} for p in FIRST} for a in arms}
     seen = set()
     if not server.replay:
         server.check()
@@ -49,7 +50,8 @@ def execute(dest,plan,jobs,server):
         p,targets,bodies,_ = job
         keys = [t.key for t in targets]
         check(record["page"]==p and record["rows"]==keys and
-              record["order"]==list(ORDERS[i%len(ORDERS)]))
+              record["order"]==list(orders[i%len(orders)]) and
+              set(record["pins"])==set(bodies)==set(arms))
         for key in keys:
             check((p,key) not in seen)
             seen.add((p,key))
@@ -60,12 +62,12 @@ def execute(dest,plan,jobs,server):
             answers[arm][p].update(rows)
             checks[arm][decision["status"]] += 1
     reports = {}
-    for arm in ARMS:
+    for arm in arms:
         outputs = {}
         for p in FIRST:
             f = dest/arm/f"answers/p{p:03d}.json"
             outputs[str(p)] = bind(f,dict(page=p,rows=answers[arm][p]),server.replay)
-        report = dict(arm=arm,pipeline=VERSION,plan=pin,outputs=outputs,counts=checks[arm])
+        report = dict(arm=arm,pipeline=version,plan=pin,outputs=outputs,counts=checks[arm])
         reports[arm] = bind(dest/arm/"sealed.json",report,server.replay)
     return bind(dest/"sealed.json",dict(plan=pin,arms=reports),server.replay),checks
 
