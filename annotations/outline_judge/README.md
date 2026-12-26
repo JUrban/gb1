@@ -42,6 +42,15 @@ two candidate words, one of them from the held-back working transcription, and t
 published or shown to a reader.  The folder is removed; commit b9f70e1 still contains it and should not be
 given to any reader.  A form without words is being discussed in the notebook.
 
+**`set_n` (26 December): a planted "neither"** (notebook H25; the design is the second worker's).  56 sheets in
+three folders, same form and pieces.  On 32 of them the two candidates and their labelled outlines are those of
+a real place of `set_a` or `set_b`, but the outline in the frame is a third word's, taken from a place on the
+same fold where chain and transcription agree, of about the same width; the right answer there is `neither`.
+The other 24 are ordinary planted places copied from `set_c`.  Which sheet is which is in the key, held back
+until an independent reader has answered or declined (sha256
+`3dc9765ee89b81508db253826dbfe8d3b81a1124b9b85b057cdec61764141fd0`).  1929/30 only, no test page, no gallery
+outline from the page of a replaced outline.
+
 **Results** (`python scripts/outline_score.py` prints them from the files here).  Two readers of different
 make judged every sheet blind: three Opus judges a set (`claude-opus-5-6`, 229,165 and 194,782 tokens, each in
 a folder of its own; `answers_opus.tsv`), and the other worker's independent reader (gpt-6.2-sol, their run
