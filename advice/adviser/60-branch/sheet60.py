@@ -63,7 +63,7 @@ def sources():
         yield PAIR[int(not name.startswith("zu"))], ink[y:v, x:u]
 
 
-def targets():
+def both():
     manifest = json.loads((ROOT / "annotations/pages_manifest.json").read_text())
     rows = json.loads((ROOT / "annotations/row_boxes.json").read_text())["pages"]
     entries = select()
@@ -82,11 +82,11 @@ def targets():
             area = np.s_[max(0, line.y0 - 2) : line.y1 + 2, x:u]
             keep = np.isin(seg["lab"][area], line.cc)
             near = cv2.dilate(keep.astype("uint8"), np.ones((5, 5), "uint8"))
-            out[key] = (p, name, ink[area] * near)
+            out[key] = (p, name, ink[area] * near, keep.astype("uint8") * 255)
     assert not entries
     cuttings = [out[key] for key in sorted(out)]
     random.Random(6035).shuffle(cuttings)
-    return cuttings
+    return [row[:3] for row in cuttings], [(p, w, b) for p, w, _, b in cuttings]
 
 
 def main_sign(ink, threshold):
@@ -101,7 +101,7 @@ def main_sign(ink, threshold):
     return (labels[y : y + h, x : x + w] == i), right, left
 
 
-def render(dest):
+def render(dest, items):
     if dest.resolve().is_relative_to(ROOT):
         raise ValueError("Choose a private path outside the repository")
     sheet = Image.new("L", (8 * 145, 10 * 145), 255)
@@ -120,8 +120,8 @@ def render(dest):
         sheet.paste(im, (x + (145 - im.width) // 2, y + 21 + (114 - im.height) // 2))
 
     for j, (name, ink) in enumerate(sources()):
-        put(j, ink, name)
-    for j, (_, _, ink) in enumerate(targets(), 1):
+        put(j, ink, name.replace("ä", "ae"))
+    for j, (_, _, ink) in enumerate(items, 1):
         put(7 + j, ink, f"{j:02}")
     sheet.save(dest)
 
@@ -130,4 +130,6 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("private_sheet", type=Path)
     cv2.setNumThreads(1)
-    render(ap.parse_args().private_sheet)
+    ap.add_argument("--components", action="store_true")
+    opts = ap.parse_args()
+    render(opts.private_sheet, both()[int(opts.components)])

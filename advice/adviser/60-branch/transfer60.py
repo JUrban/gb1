@@ -6,7 +6,8 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-from sheet60 import EXPECTED, PAIR, main_sign, sources, targets
+from cloze60 import cloze
+from sheet60 import EXPECTED, PAIR, both, main_sign, sources
 
 CUT = {"right": 0.1385, "left": 0.107, "1927": 0.0, "other_pages": 0.0}
 
@@ -113,10 +114,20 @@ def visual(items, decisions):
 
 def report():
     cv2.setNumThreads(1)
-    items = targets()
-    decisions = json.loads(Path(__file__).with_name("choices.json").read_text())
+    items, masks = both()
+    context = list(cloze())
+    assert sorted(i for i, _, _ in context) == list(range(1, len(items) + 1))
+    assert all(items[i - 1][1] == w for i, w, _ in context)
+
+    def decisions(stem):
+        return json.loads(Path(__file__).with_name(stem + ".json").read_text())
+
     return {
-        "visual": visual(items, decisions),
+        "visual": visual(items, decisions("choices")),
+        "components_visual": visual(masks, decisions("components")),
+        "context": visual(context, decisions("context")),
+        "combined": visual(context, decisions("combined")),
+        "components": evaluate(measurements(masks, 50)),
         "pages": len({p for p, _, _ in items}),
         "outlines": {
             w: [n, len({p for p, v, _ in items if v == w})] for w, n in EXPECTED.items()
