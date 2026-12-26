@@ -1,0 +1,2 @@
+r13.1	keep	$\mathfrak{A}(a) \to \mathfrak{B}(a)$	96	German A, arrow, German B with middle loop, a in both brackets.	Instance of the premiss (x)(A(x) -> B(x)) of r10.
+r13.2	keep	$\mathfrak{A}(a) \& \mathfrak{C}(a) \to \mathfrak{B}(a) \& \mathfrak{C}(a)$	96	The second and fourth letters are the open German C with a hook on top and no middle loop, the third is the looped B; arguments all a.	The left side returns in r15 and the right side is the left side of r14, so the chain goes through.

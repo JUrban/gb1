@@ -1,0 +1,6 @@
+r03.1	keep	$u v w r f k s \to s$	95	Seven separate letters u v w r f k s, arrow, s; the f crosses the inference line.	Tautology whose cut with g u v r -> s gives exactly r05.
+r06.1	keep	$k u v w \to r$	96	k, u, small v, w, arrow, and the r with the flat shoulder, as in r02 and r03.	Cutting it into r05 removes r and gives r08.
+r12.1	keep	$\to k$	92	Arrow and k; the row is only the right part of row 13.	Same ink as the end of g i -> k; k is what has to be replaced in r08.
+r13.1	keep	$g i \to k$	96	g with lower loop, i with a clear dot, arrow, k with a small right arm.	Replacing k by g i gives r14, a b c d f g i -> s.
+r15.1	keep	$h \to$	91	h with an arch and without the arm of the k, then the arrow; the row is only the middle part of row 16.	h appears in r17, so g h -> f is needed.
+r16.1	keep	$g h \to f$	96	g, h (arch, no arm), arrow, f with long shaft through the line.	Replacing f in r14 by g h gives r17, a b c d g h i -> s.

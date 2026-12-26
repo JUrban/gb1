@@ -1,0 +1,3 @@
+r03.1	keep	$\& (\gamma \vee - -) - \& (\zeta \vee \overline{A} \vee \overline{B} \vee \overline{C})$	88	Gamma with a lower loop, two dashes inside the bracket, one dash right after it, zeta with top hook and foot, and three separate bars over A, B, C.	The last factor of the conjunctive normal form belongs to phi(w,w,w) and needs all three bars; the letter matches r06.
+r06.1	keep	$\vdots$	93	Three dots one above the other between the lines of phi(f,w,f) and phi(w,w,w).	Omission of the intermediate value lines.
+r06.2	keep	$\varphi(w, w, w) = \zeta$	94	Three w's with commas and after the equals sign the same hooked and footed letter as in r03.	All arguments true gives the coefficient of the factor with all bars, which is zeta in r03.

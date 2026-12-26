@@ -1,0 +1,11 @@
+r13.1	keep	$\overline{S \to \overline{P}}$	88	S, arrow, P with its own short bar; above it a separate long stroke under the premise S -> \bar M.	Conclusion of P->M, S->\bar M; the long stroke is the rule of inference, not a negation, typed as an overline as the expert does on page 50 row 20.
+r13.2	keep	$\overline{+(S \& \overline{P})}$	87	+(S & P) with a short bar over P just below the right end of the long stroke, which starts over the bracket and thins out before P.	Conclusion of \bar M->\bar P, +(S & \bar M); the long stroke is the rule of inference typed as an overline.
+r17.1	keep	$\overline{+(S \& \overline{P})}$	88	+(S & P) with a short bar over P, and a separate long stroke under +(S & \bar M).	Conclusion of P->M, +(S & \bar M), type a o o; the long stroke is the rule of inference typed as an overline.
+r17.2	keep	$e a e$	96	Three separate letters e, a, e; the middle one is a closed a with a foot, unlike the looped e on either side.	Second of the four types of figure II (a e e, e a e, a o o, e i o).
+r25.1	keep	$\overline{S \to P}$	88	S, arrow, P with no short bar of its own; only the long stroke, thin and re-inked at its right end, well above the row.	M->P and \bar M->\bar S give S->P without a bar on P; the long stroke is the rule of inference typed as an overline.
+r29.1	keep	$\overline{+(S \& P)}$	86	+(S & P), no bar at P; the long stroke stands under +(M & S) of the row above.	Conclusion of M->P, +(M & S); the long stroke is the rule of inference typed as an overline.
+r29.2	keep	$+(M \& S)$	95	+(M & S) with no bar; the stroke below it belongs to the conclusion in row 30.	Second premise beside M->\bar P.
+r29.3	keep	$+(M \& P)$	95	+(M & P); nothing over the P.	Exchange of S and P in +(M & S); with M->S it gives +(S & P).
+r29.4	keep	$+(M \& \overline{P})$	95	+(M & P) with a clear short bar over P.	Same premise with \bar P for P; with M->S it gives +(S & \bar P) in row 32.
+r30.1	keep	$\overline{+(S \& \overline{P})}$	88	+(S & P) with a thick short bar over P, and a separate long stroke above.	Conclusion of M->\bar P, +(M & S); the long stroke is the rule of inference typed as an overline.
+r32.1	keep	$\overline{+(S \& \overline{P})}$	88	+(S & P) with a very thick short bar over P, and a separate long stroke under M->S.	Conclusion of +(M & \bar P), M->S; the long stroke is the rule of inference typed as an overline.

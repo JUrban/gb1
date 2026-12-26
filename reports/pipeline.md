@@ -79,6 +79,14 @@ for a reader without the photograph.  A first form that also showed the judge th
 answered its test from the typed rows alone (65 of 66).  The stage needs no transcription: the references are the
 manuscript's own formulas on which two readers agree.
 
+**Stage 11, a reader who follows the argument** (`scripts/scholar.py`, brief `config/scholar.md`; H26, 26 Dec 2026;
+run on the left-out rows of 1929/30 only).  One reader per page reads the whole page as text, writes down what it
+argues and what each formula has to say, then looks at the formulas in the photograph and answers keep, change or
+open.  A formula changes in print only where a blind reader had typed the same formula.  On 205 formulas of 53
+pages: 4 changed in print, 9 doubt marks resolved, none of the 45 control formulas touched; about 0.79 million
+tokens.  Its gains came from ink the line cutter had cut off a formula and from letters settled by the sense of the
+sentence.  `reports/gaps2930.md`, "A reader who follows the argument".
+
 **The probability of a word, and the doubt mark** (`scripts/newwords.py`, `reports/newwords.md`; 26 Dec 2026; no reader).
 Each word of the final reading has a probability from a table fitted on held-out folds: by where the word comes
 from and what the image reader did with it, and, since 26 Dec, by whether its spelling occurs in the transcription

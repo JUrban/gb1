@@ -11927,3 +11927,63 @@ negation stays as it is.  No underline is added to the premise above: nobody was
 
 *Expected.*  The new reader changes at least 7 of the 10 to the formula without the bar.  If it keeps 4 or
 more as negations I look at those in the photographs and report before applying anything.
+
+## H26c result: the bar is the transcription's own typing of the ruled line; 4 formulas change in print, 9 doubt marks fewer (26 Dec 2026, 04:54)
+
+*The follow-up reader* (claude-opus-5-6, `sch_f01`, 63,304 tokens, 25 tool calls, no path outside its folder)
+kept all 14 formulas of its 8 rows.  Registered expectation: at least 7 of the 10 barred ones changed to the
+formula without the bar.  **Not met: 0 changed.**  Its notes say for all ten that "the long stroke is the rule
+of inference, not a negation", and why it keeps the typing: "typed as an overline as the expert does on page
+50 row 20".  That is so: the transcription has `$A \seq B$` and under it `$\overline{+(A\,\&\,B)}$` there (TeX
+line 2941).  So what I registered as a slip of the first reader is the transcription's own way of typing the
+ruled line of an inference on these pages, which the first reader followed and the third blind reader did not.
+I looked at one sheet myself (rows 13, 17 and 25 of page 49): two premises, a ruled line as wide as the
+figure, the conclusion under it, and short bars over the P alone.
+
+*Count* (`scholar.py edition-score --bar-pages 49,50,51`): all 21 formulas of pages 49 to 51 that are printed
+with a bar over the whole were seen by a reader of this stage (four readers), and all 21 are described as
+the line of the inference: 7 by a `change` to the formula without the bar, 14 by a `keep` with the note.
+
+*What is done, and what of it I fixed after seeing the notes.*  The rule registered for H26c printed nothing
+without a `change`, so by the letter nothing follows for the ten.  But rule 1 of H26b would have printed four
+conclusions of pages 49 and 50 without their bar (the scholar's formula was the third reader's) and left 17
+with it: one line typed in two ways on the same pages.  Decided now, after the fact, and recorded as a
+deviation in `PROVENANCE.json`:
+1. No formula of these pages changes: the bar stays, as the transcription types it.  Rule 1 of H26b is not
+   applied to those four.
+2. Block G of pages 49 to 51 says at each of the 21 that the bar is the ruled line between premises and
+   conclusion and not a negation, with the reader's note.
+3. Where the readers who typed the place have the same signs under the stroke and differ only in typing the
+   line (bar over the conclusion or underline of the premise), the doubt mark comes off: 6 formulas (page 49
+   row 11; page 50 rows 11, 14, 24; page 51 rows 13, 14).  Where the blind readers' formula at that mark is
+   another formula of the row (5 places) the mark stays.
+`verdict_and_act` in `scripts/scholar.py` holds both rules; `tests/test_scholar.py` (8 tests).
+
+*Net effect of the stage on the edition* (`gaps2930.py publish --scholar`, run without the new input it
+reproduces the 96 page files of before): 205 formulas seen on 53 pages.  **4 formulas changed in print**: the
+index 7/8 (page 39), German B(b) for C(b) (page 66), German D for N (page 104), all three now without a mark,
+and the upper limits 100 and k of the double sum (page 59, with the mark).  The entry above said 8; four of
+those were the bar.  **Doubtful formulas 78 before, 69 now** (52 + 17 in the two run folders).  1 formula to
+block G only (page 12), 4 `open` noted, 21 notes on the ruled line, 175 unchanged.  10 rows differ in the
+running text.  Tests 216 of 216, the adviser's 28 pass, the supplied files are unchanged (299).
+
+*What the stage is worth, in plain numbers.*  787,854 tokens (nine sessions) for four better formulas, nine
+doubts resolved and one misunderstanding of mine about three pages cleared up.  On the formulas of these rows
+the earlier stages had left little to find: the blind readers' established error is under 4 in 100 (H26), and
+of the 31 "two readers against one" only 7 were about a sign.  The gains came from two things a blind reader
+of single rows cannot do: finding ink the line cutter had cut off a formula (pages 39, 59), and settling a
+letter by what the sentence is about (pages 66, 104).  `scholar_counts.py fragments` lists where the first
+could happen again: 25 rows on 14 pages hold only a formula of at most 3 symbols next to a row with a longer
+one.  Those are candidates, not findings.
+
+*Not done, and why.*  The same pass over the words has not been run by me.  The adviser is running exactly
+that on twelve pages (`56-reread`: forecast from the argument, then back to the ink), with a stricter
+separation than mine: their forecasts are bound before the photographs are issued, mine rests on the order in
+the brief, and three of my nine readers wrote that they had opened a page's images before writing its
+argument.  A second run of mine would use two-phase packets.  A pass over the 1927 notebook and the 1934
+manuscript would cost several million tokens; by the yield above I would not spend that on formulas across
+the board.  It is put to the user.
+
+*Read from the adviser since the last entry.*  `44-local-qwen/crossover.md` (repeatability of their local
+model with one or two requests outstanding: nothing for this chain, which uses no local model now);
+`56-reread/proof_pass.py` and its tests (the protocol above).

@@ -1,0 +1,2 @@
+r22.1	keep	$(x)(\mathfrak{A} \vee \mathfrak{B}(x))$	97	German A and B, between them a small v (no ampersand loop), the outer bracket closed after B(x).	The rule parallel to r19 for v, A free of x; the same connective stands in the second half.
+r22.2	keep	$\mathfrak{A} \vee (x) \mathfrak{B}(x)$	96	Before the A a crossed-out sign and bracket start; then German A, a plain v, (x), German B(x).	The quantifier is drawn past the member without x, exactly what the transformation claims.

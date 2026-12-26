@@ -1,0 +1,11 @@
+r11.1	change	$\overline{M} \to \overline{P}$	84	Short bars over M and P; the long stroke above runs close under P->M of r10 from edge to edge and is the inference line, while a negation bar would be a third stroke besides it.	Contraposition of P->M is M-bar->P-bar, as in the right column (r11.2); the negated whole would be false here.
+r11.2	keep	$\overline{M} \to \overline{P}$	97	Separate short bars over M and over P, nothing above them.	Contraposed major premiss of the second scheme.
+r16.1	keep	$+(S \& \overline{M})$	96	Plus sign, S & M in brackets with a bar over M only; the long line below is the inference line.	Minor premiss of a o o, as in r12.
+r16.2	keep	$a e e$	96	First letter a, then two looped e; the row below has e a e.	P->M is a, S->M-bar is e, S->P-bar is e.
+r16.3	change	$S \to \overline{P}$	84	Short bar over P, and above it a separate long stroke reaching beyond both ends of S->M-bar: the inference line; a negation bar over the whole would be one more stroke.	Conclusion of a e e is the e-sentence S->P-bar, not its negation.
+r24.1	keep	$\overline{M} \to \overline{S}$	96	Short bars over M and over S; the inference line lies below.	Contraposed S->M, which with M->P gives S->P.
+r24.2	keep	$M$	95	M without a bar before the sign for 'mit'.	Exchange of M with M-bar.
+r24.3	keep	$\overline{M}$	95	The second M has a bar over its right part.	Exchange of M with M-bar.
+r31.1	keep	$M \to S$	96	M -> S without bars, inference line below.	Minor premiss after exchange of S and P, with +(M&P).
+r31.2	keep	$M \to S$	96	M -> S without bars, inference line below; the bar on P belongs to the row beneath.	Same premiss with +(M&P-bar).
+r31.3	change	$+(S \& P)$	84	No bar over P; the only stroke above is the long line under M->S, the inference line, which does not cover the plus sign as a negation bar would have to.	Conclusion of +(M&P), M->S is +(S&P); its negation does not follow.

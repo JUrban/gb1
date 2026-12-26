@@ -1,0 +1,2 @@
+r22.1	keep	$A(a) \to (B \to A(a) \& B)$	98	Both arguments are a; one pair of large brackets, none round A(a) & B.	Identical formula A->(B->A&B), start of both derivations.
+r22.2	keep	$A(a) \to (B \to (Ex)(A(x) \& B))$	90	Free a in the first A; (Ex) and a bracket before the second A; "& B" is bent down along the margin and the final brackets are cramped at the edge.	Gives (Ex)A(x)&B -> (Ex)(A(x)&B) of r23; two closing brackets are needed.

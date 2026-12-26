@@ -341,6 +341,8 @@ def formula_doubt(t):
         return False
     if act in ("print the scholar's formula with the doubt mark", "set the doubt mark, the scholar's formula to block G"):
         return True
+    if act.endswith("printed without a doubt mark"):   # the bar over a conclusion is the ruled line of the inference and every reader has the same signs under it
+        return False
     th = t.get("third_reading") or {}
     if th.get("same_as") == "collator" and not th.get("kept"):            # a third, blind reader typed the collator's formula symbol for symbol
         return False                                                      # ("kept": a look at the photograph found a reason to keep the mark)
@@ -642,7 +644,8 @@ def cmd_publish(a):
             cnt[stt] += 1
             if ed["op"] != "keep" and start == EDITION:
                 table.append(f"| l{ed['row']:02d} | {C.WHAT.get(ed['op'], ed['op'])} | {cell(ed['where'])} | {cell(ed['text']) if ed['text'] else ''} | {ed['cert']} | {cell(ed['seen'])} | {stt} |")
-        B = dict(A, tokens=own)
+        was = lambda t: dict(t, text=t["scholar"]["was"]) if (t.get("scholar") or {}).get("was", t["text"]) != t["text"] else t
+        B = dict(A, tokens=[was(t) for t in own])       # the table of the second reading shows the first reader's formula, not the one a later stage printed
         if B.get("second_formula_reading"):
             sr = dict(B["second_formula_reading"]); extra = sr.get("formulas_only_the_second_reader_has") or []
             sr["formulas_only_the_second_reader_has"] = [x for x in extra if x.get("row") not in ctl]; B["second_formula_reading"] = sr
@@ -678,7 +681,14 @@ def cmd_publish(a):
                        "print the scholar's formula with the doubt mark": "this reader's formula, marked as doubtful (one blind reader typed the same)",
                        "set the doubt mark, the scholar's formula to block G": "the formula as before, now marked as doubtful",
                        "block G only": "the formula as before (no other reader typed this one)", "note in block G": "the formula as before (left open by this reader)"}
-                sl += [f"| l{lid:02d} | {cell(e['was'])} | {cell(e['formula'])} | {e['cert']} | {cell(e['note'])} | {now[e['act']]} |" for lid, e in told] + [""]
+                line = "the bar over it is the ruled line between premises and conclusion, typed in this way by the expert transcription as well (p. 50, l. 20); it is not a negation"
+                def now_(e):
+                    if e["act"].endswith("printed without a doubt mark"):
+                        return f"the formula as before, printed plain: {line}, and every reader has the same signs under it"
+                    if e["act"].startswith("the bar is the ruled line"):
+                        return f"the formula as before: {line}"
+                    return now[e["act"]]
+                sl += [f"| l{lid:02d} | {cell(e['was'])} | {cell(e['formula'])} | {e['cert']} | {cell(e['note'])} | {now_(e)} |" for lid, e in told] + [""]
         if any(r.get("english") for r in rows.values()):
             tl += [f"English of {', '.join('l' + k for k in sorted(rows) if rows[k].get('english'))} in block F: {getattr(a, 'english_by', '?')}, with the edition's translation guide "
                    "and its structural check (formulas, marks and doubt marks survive); these rows are new or changed in this pass and the edition's own translator has not seen them.", ""]

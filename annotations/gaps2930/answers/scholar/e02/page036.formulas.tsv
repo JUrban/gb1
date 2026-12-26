@@ -1,0 +1,3 @@
+r26.1	keep	$c d \to t$	98	Left column, clear c, d, arrow and a crossed t, the same shape as the t in st->v just below.	The given premise cd->t is needed with st->v and bcd->s to yield bcd->v; it agrees with r08 and r34.
+r26.2	keep	$a b c d \to d$	98	Right column, a b c d, arrow, then a clean round-bellied d with a plain stem and no cross-stroke.	Completes abcd->b, abcd->c, abcd->d, the three premises for bcd->s giving abcd->s.
+r32.1	keep	$a b c d \to d$	92	The last letter is thick and corrected: a d with round belly written together with a crossed stroke (a t); the d belly is dominant.	abcd->c and abcd->d are needed before cd->t to give abcd->t; a t here would anticipate the conclusion below the line.

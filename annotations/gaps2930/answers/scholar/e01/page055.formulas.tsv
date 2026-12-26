@@ -1,0 +1,9 @@
+r04.1	keep	$Zw(a,b,c) \to Zw(c,b,a)$	97	Letters a,b,c and c,b,a clear.	Symmetry of betweenness.
+r05.1	keep	$a \neq b \& b \neq c \& c \neq a \to \{Zw(b,a,c) \vee Zw(c,a,b)$	90	The first two letters in the first Zw are written over others and now read b, a; in the second Zw the comma after c is missing.	With r06 (abc, cba, acb, bca) just bac and cab are missing from the six orders.
+r07.1	keep	$a \neq b \& b \neq c \& c \neq a$	96	Three inequalities; the second sign is blotted but has the crossing stroke.	Premiss that the elements are distinct, as in (B).
+r09.1	keep	$Zw(a,b,c) \to a \neq b \& b \neq c \& c \neq a$	97	All letters and the crossed equality signs are clear.	Betweenness implies distinctness.
+r10.1	open	$a \neq b \& b \neq c \& c \neq d \& a \neq c \& a \neq d \& b \neq d$	60	The six inequalities stand in this order, but an S-shaped line runs under c/=d and over '& a/=c', the usual mark for exchanging two pieces.	Other reading, with the exchange carried out: $a \neq b \& b \neq c \& a \neq c \& c \neq d \& a \neq d \& b \neq d$, which puts the inequalities of a,b,c before those with d, as (9') separates them; for the typed form speaks the order in which the signs stand, and logically both are the same.
+r18.1	keep	$a \neq b \& b \neq c \& c \neq a \to \{Zw(b,a,c)$	97	b,a,c clear in the Zw.	With cba and acb in r19 each element is once in the middle.
+r22.1	keep	$Zw(a,b,c) \to \overline{Zw(a,c,b)}$	97	Long bar over the whole second Zw; letters a,c,b.	(C) without the premiss of distinctness.
+r24.1	keep	$\overline{Zw(a,b,a)}$	97	Bar over the whole; first and last letter both a.	With (A) and (C') this gives back (D).
+r25.1	keep	$a \neq d \& b \neq d \& c \neq d \to \{Zw(a,b,c)$	95	d with tall stem three times; the last letter in Zw is small and cramped, a c.	Only the inequalities with d are left, conclusion as in (9).

@@ -1,0 +1,6 @@
+r21.1	keep	$\mathfrak{S}_1: \Delta$	96	German S with hooked top, index a short single stroke 1, colon, closed triangle; no bar.	First case (acute, r16); the definition of S_1 as the premise of r21.2.
+r21.2	keep	$\mathfrak{S}_1 \to \mathfrak{T}$	97	German S with index 1, long arrow with head, crossed German T as in r11; no bars.	First conditional premise of the case distinction, matches r16.
+r22.1	keep	$\mathfrak{S}_2: \Delta$	96	German S, index 2 with flat foot, colon, triangle; the dot beside the S is a speck.	Second case (obtuse, r17), index 2 in step.
+r22.2	keep	$\mathfrak{S}_2 \to \mathfrak{T}$	97	German S with clear index 2, arrow, crossed German T; no bars.	Second conditional premise, matches r17 and the disjunction in r24.
+r23.1	keep	$\mathfrak{S}_3: \Delta$	96	German S, index a small open 3 curving to the right, colon, triangle.	Third case (right-angled, r18), index 3 in step.
+r23.2	keep	$\mathfrak{S}_3 \to \mathfrak{T}$	97	German S with the same small hooked 3 as index, arrow, crossed German T; no bars.	Third conditional premise, needed for the conclusion T in r24.

@@ -286,11 +286,73 @@ def edition_places(out, arm="d"):
     return places
 
 
+BAR_OFF = "the bar is the ruled line of the inference: formula as typed, printed without a doubt mark"
+BAR_NOTE = "the bar is the ruled line of the inference: formula and mark as before"
+
+
+def without_bar(tex):
+    """`$\overline{X}$` with the bar over the whole formula -> `$X$`; None for anything else (a barred single letter too)."""
+    m = re.fullmatch(r"\$\s*\\overline\{(.*)\}\s*\$", tex or "")
+    if not m:
+        return None
+    d = 0
+    for ch in m.group(1):
+        d += (ch == "{") - (ch == "}")
+        if d < 0:
+            return None
+    x = m.group(1).strip()
+    return None if d or len(x) < 2 or re.fullmatch(r"\\?[A-Za-z]+", x) else f"${x}$"
+
+
+def verdict_and_act(p, an, minimum=60, bar_pages=(), sy=None, line_noted=False):
+    """The registered rules (notebook H26b, H26c) for one formula: p = the place with the three earlier readings,
+    an = the scholar's answer {verdict, formula, cert}.  Returns (what the scholar did, what is done in print).
+    A formula changes in print only where a blind reader had typed the scholar's formula symbol for symbol (H26b),
+    or where, on the pages of the syllogisms, the scholar takes a bar over the whole formula for the ruled line of
+    the inference (H26c: every reader saw that stroke; the argument chooses what it is)."""
+    f1, f2, f3, fs = sy(p["first"]), sy(p["second"]), sy(p["third"]), sy(an["formula"])
+    if an["verdict"].startswith("open"):
+        v = "open"
+    elif not an["verdict"].startswith("change") or fs == f1 or an["cert"] < minimum:
+        v = "keeps the printed formula"
+    elif fs == f2 and fs == f3:
+        v = "changes to the formula of both other readers"
+    elif fs == f2:
+        v = "changes to the second reader's formula"
+    elif fs == f3:
+        v = "changes to the third reader's formula"
+    else:
+        v = "changes to a formula no reader typed"
+    changed = v.startswith("changes"); plain = without_bar(p["first"])
+    if p["page"] in bar_pages and plain and ((changed and fs == sy(plain)) or line_noted):
+        # H26c (rule fixed after the readers' notes were read; see the notebook): on the pages of the syllogisms a bar
+        # over a whole conclusion is the ruled line between premises and conclusion, typed so by the transcription
+        # itself (p. 50, l. 20).  It is another way of typing the same ink, so nothing changes in the formula.  The
+        # doubt mark comes off where every reader who typed the place has the same signs under the stroke.
+        alike = all(x in (f1, sy(plain)) for x in (f2, f3) if x is not None) and (f3 is not None or p["same_as"] == "never doubtful")
+        return ("says that the bar over the formula is the ruled line of the inference", BAR_OFF if alike else BAR_NOTE)
+    if changed and p["same_as"] in ("collator", "never doubtful"):
+        act = "set the doubt mark, the scholar's formula to block G"      # against two blind readings: the printed formula stays, with a mark
+    elif v == "changes to the formula of both other readers":
+        act = "print the scholar's formula, no mark"
+    elif v in ("changes to the second reader's formula", "changes to the third reader's formula"):
+        act = "print the scholar's formula with the doubt mark"
+    elif changed:
+        act = "block G only"
+    elif v == "open":
+        act = "note in block G"
+    else:
+        act = "nothing"
+    return v, act
+
+
 def cmd_edition_score(a):
     """The scholar's answers on the edition's rows against the three earlier readings of each formula.  Writes
-    OUT/edition_score.json: every formula with the scholar's verdict and what the registered rule does with it."""
+    OUT/edition_score.json: every formula with the scholar's verdict and what the registered rule does with it.
+    --bar-pages: pages where a bar over a whole formula is taken as the ruled line of an inference when the reader says so (H26c)."""
     import formula_check as FC
     sy = lambda t: tuple(FC.symbols(t) or ()) if t else None
+    bar_pages = tuple(int(x) for x in a.bar_pages.split(",")) if a.bar_pages else ()
     ans = read_answers([d for d in a.folders.split(",") if d]); T = collections.Counter(); out = []
     names = {"second": "second and third reader alike, the printed formula another", "collator": "third reader as the printed formula (mark taken off earlier)",
              "neither": "three readers, three formulas", "none": "third reader typed none", "never doubtful": "two readers alike from the start (control)"}
@@ -298,45 +360,24 @@ def cmd_edition_score(a):
         an = ans.get((p["page"], p["row"], p["n"])); cl = names[p["same_as"]]
         if an is None:
             T[(cl, "no answer")] += 1; continue
-        f1, f2, f3, fs = sy(p["first"]), sy(p["second"]), sy(p["third"]), sy(an["formula"])
-        if an["verdict"].startswith("open"):
-            v = "open"
-        elif not an["verdict"].startswith("change") or fs == f1 or an["cert"] < a.min:
-            v = "keeps the printed formula"
-        elif fs == f2 and fs == f3:
-            v = "changes to the formula of both other readers"
-        elif fs == f2:
-            v = "changes to the second reader's formula"
-        elif fs == f3:
-            v = "changes to the third reader's formula"
-        else:
-            v = "changes to a formula no reader typed"
-        # the registered rule (notebook H26b): a formula changes in print only when two independent looks at the ink agree on it
-        changed = v.startswith("changes")
-        if changed and p["same_as"] in ("collator", "never doubtful"):          # against two blind readings: the printed formula stays, with a mark
-            act = "set the doubt mark, the scholar's formula to block G"
-        elif v == "changes to the formula of both other readers":
-            act = "print the scholar's formula, no mark"
-        elif v in ("changes to the second reader's formula", "changes to the third reader's formula"):
-            act = "print the scholar's formula with the doubt mark"
-        elif changed:
-            act = "block G only"
-        elif v == "open":
-            act = "note in block G"
-        else:
-            act = "nothing"
+        # a `keep` that says in words that the stroke is the line (or rule) of the inference
+        noted = not an["verdict"].startswith(("change", "open")) and bool(re.search(r"inference line|rule of inference|line of the inference", an["note"]))
+        v, act = verdict_and_act(p, an, a.min, bar_pages, sy, line_noted=noted); answer = an["formula"]
+        if act in (BAR_OFF, BAR_NOTE):
+            answer = without_bar(p["first"])
         T[(cl, v)] += 1; T[(cl, "all")] += 1; T[("what is done", act)] += 1
-        out.append(dict(p, verdict=v, act=act, cert=an["cert"], answer=an["formula"], note=an["note"]))
+        out.append(dict(p, verdict=v, act=act, cert=an["cert"], answer=answer, note=an["note"]))
     for cl in names.values():
         if T[(cl, "all")] or T[(cl, "no answer")]:
             print(f"{cl:66s}", {k[1]: v for k, v in sorted(T.items()) if k[0] == cl})
     print({k[1]: v for k, v in sorted(T.items()) if k[0] == "what is done"})
-    json.dump(out, open(f"{a.out}/edition_score.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(out, open(a.save or f"{a.out}/edition_score.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
 def main():
     ap = argparse.ArgumentParser(); sub = ap.add_subparsers(dest="cmd", required=True)
-    p = sub.add_parser("edition-score"); p.add_argument("out"); p.add_argument("folders"); p.add_argument("--arm", default="d"); p.add_argument("--min", type=int, default=60); p.set_defaults(f=cmd_edition_score)
+    p = sub.add_parser("edition-score"); p.add_argument("out"); p.add_argument("folders"); p.add_argument("--arm", default="d"); p.add_argument("--min", type=int, default=60); p.add_argument("--bar-pages", help="pages where a bar over a whole formula may be the ruled line of an inference (H26c)")
+    p.add_argument("--save", help="write here in place of OUT/edition_score.json"); p.set_defaults(f=cmd_edition_score)
     p = sub.add_parser("places"); p.add_argument("out"); p.set_defaults(f=cmd_places)
     p = sub.add_parser("packets"); p.add_argument("out"); p.add_argument("--readers", type=int, default=4); p.add_argument("--arm", default="d"); p.add_argument("--no-ink", action="store_true")
     p.add_argument("--pages"); p.add_argument("--edition", action="store_true", help="rows of annotations/gaps2930 (the edition's machine-read rows) in place of the test rows")

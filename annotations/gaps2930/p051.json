@@ -96,18 +96,18 @@
   "13": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\overline{-(A)}$?]",
+   "text": "$\\overline{-(A)}$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": true
   },
   "14": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\overline{+ A}$?]",
+   "text": "$\\overline{+ A}$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": true
   }
@@ -138,6 +138,19 @@
   "| l12 | $+(A \\& B)$ | $+(A \\& B)$ | $- (A \\& B)$ | marked as doubtful |",
   "| l13 | $\\overline{-(A)}$ | $\\overline{-(A)}$ | $- (A)$ | marked as doubtful |",
   "| l14 | $\\overline{+ A}$ | $\\overline{+A}$ | $+ A$ | marked as doubtful |",
+  ""
+ ],
+ "scholar": [
+  "**A reader who followed the argument** (claude-opus-5-6; `scripts/scholar.py`, `config/scholar.md`).  A further reader was given the whole page as text, wrote down what the page argues and what each formula has to say for it, and then looked at the 8 formulas of the rows concerned in the photograph, without being shown the second or the third reading or told which formulas had been doubtful.  A formula changes in print only where this reader's formula is, symbol for symbol, one that a blind reader had typed; where this reader is against two readers who agree, the printed formula stays and carries a doubt mark.  On this page it kept 2 formulas as printed.  Where this table and the one above differ, this one says what is printed now.",
+  "",
+  "| row | formula before | this reader's formula | certainty | what it saw; what the argument needs | now |",
+  "|---|---|---|---|---|---|",
+  "| l04 | $\\overline{+(S \\& P)}$ | $+(S \\& P)$ | 89 | +(S & P) with no bar at P; the long stroke stands under +(S & M). \\| Conclusion of M->P, +(S & M); the long stroke is the rule of inference, typed as an overline as the expert does on page 50 row 20. | the formula as before, printed plain: the bar over it is the ruled line between premises and conclusion, typed in this way by the expert transcription as well (p. 50, l. 20); it is not a negation, and every reader has the same signs under it |",
+  "| l04 | $\\overline{+(S \\& P)}$ | $+(S \\& P)$ | 89 | +(S & P); no short bar over the P, only the long stroke under +(S & M). \\| Same conclusion from -(M & \\bar P), +(S & M); the long stroke is the rule of inference typed as an overline. | the formula as before, printed plain: the bar over it is the ruled line between premises and conclusion, typed in this way by the expert transcription as well (p. 50, l. 20); it is not a negation, and every reader has the same signs under it |",
+  "| l11 | $\\overline{+(A \\& \\overline{B})}$ | $+(A \\& \\overline{B})$ | 62 | Plus sign (retouched), short bar over B, and above it a separate long line that starts left of the sign and runs well past the bracket: an inference line under +(A), kept here as the overline the typist used for it; without that line the formula is $+(A \\& \\overline{B})$. \\| Conclusion of -(A & B), +(A) / +(A & not-B), which is valid; read as a negation bar the overline would make the inference false. | the formula as before: the bar over it is the ruled line between premises and conclusion, typed in this way by the expert transcription as well (p. 50, l. 20); it is not a negation |",
+  "| l12 | $\\overline{-(A \\& B)}$ | $-(A \\& B)$ | 62 | Minus, (A & B) without a bar on B; the heavy line above is drawn between -A and this formula, an inference line typed as an overline; without it the formula is $-(A \\& B)$. \\| Conclusion of -A / -(A & B); the overline is right only as the inference line, not as a negation. | the formula as before: the bar over it is the ruled line between premises and conclusion, typed in this way by the expert transcription as well (p. 50, l. 20); it is not a negation |",
+  "| l13 | $\\overline{-(A)}$ | $-(A)$ | 62 | Minus and (A); the line above lies under the premise -(A & not-B) and extends beyond the formula on both sides, an inference line typed as an overline; without it the formula is $-(A)$. \\| Conclusion of -(A & B), -(A & not-B) / -(A); a negated -(A) would be false here. | the formula as before, printed plain: the bar over it is the ruled line between premises and conclusion, typed in this way by the expert transcription as well (p. 50, l. 20); it is not a negation, and every reader has the same signs under it |",
+  "| l14 | $\\overline{+ A}$ | $+ A$ | 62 | Plus and a blotted A without brackets; the line above is the one under +(A & B), an inference line typed as an overline; without it the formula is $+ A$. \\| Conclusion of +(A & B) / +A; the overline is right only as the inference line. | the formula as before, printed plain: the bar over it is the ruled line between premises and conclusion, typed in this way by the expert transcription as well (p. 50, l. 20); it is not a negation, and every reader has the same signs under it |",
   ""
  ]
 }

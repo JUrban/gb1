@@ -19,7 +19,15 @@
   "third_formula_reader": "claude-sonnet-5-6",
   "translator_of_changed_rows": "claude-sonnet-5-6",
   "second_reader_of_transcribed_rows": "claude-opus-5-6",
-  "translator_after_class_changes": "claude-sonnet-5-6"
+  "translator_after_class_changes": "claude-sonnet-5-6",
+  "scholar": {
+   "model": "claude-opus-5-6",
+   "brief": "config/scholar.md",
+   "sessions": 9,
+   "what": "stage 11: one reader per page reads the whole page as text, writes down what the page argues and what each formula has to say for it (answers/scholar/<reader>/pageNNN.argument.md), then looks at the formulas of the rows given in the photograph and answers keep, change or open with what it saw and what the argument needs (pageNNN.formulas.tsv).  It sees the printed formula, not the second or third reading.",
+   "rows": "the 124 rows on 53 pages that held a formula doubtful after two readings (191 formulas, 45 of them never doubtful, as a control); follow-up: 8 rows of pages 49 to 51 (14 formulas)",
+   "rule": "notebook H26b and H26c; scripts/scholar.py verdict_and_act, tests/test_scholar.py"
+  }
  },
  "first_reading": {
   "model": "A1 (models/f2_joint_a1_p1r6z_s1), then text pass and look-again pass of 25 Dec 2026",
@@ -32,7 +40,8 @@
   "config/formula_reader.md speaks of 'two pages'; the packets had more (one reader remarked on it)",
   "hidden controls: on every page that is not a test page of the recogniser's evaluation up to two transcribed rows with a formula were given as if untranscribed (G1: 89 rows, 65 of them on the 57 pages read from G1; G2: 22 rows); they are left out of every published file",
   "page 45, a test page of the recogniser's evaluation, is among the pages read; it has no controls",
-  "8 formula lines of the collators that held a label, a struck part or quotation marks beside the formula came out of `collate.py apply` with broken marks; `gaps2930.py publish` types them again from the collator's line (repair_formula_lines); their formulas count as not compared with the second reading unless they had come through whole"
+  "8 formula lines of the collators that held a label, a struck part or quotation marks beside the formula came out of `collate.py apply` with broken marks; `gaps2930.py publish` types them again from the collator's line (repair_formula_lines); their formulas count as not compared with the second reading unless they had come through whole",
+  "stage 11 (scholar): rule 1 of H26b would have printed four conclusions on pages 49 and 50 without their bar; they keep it (H26c: the bar is the transcription's own way of typing the ruled line of an inference, p. 50 l. 20), and six doubt marks that came from typing that line in two ways are taken off.  The rule for the bar was fixed after the readers' notes had been read."
  ],
  "starting_text": {
   "first_half": "pilot and first wave, 57 pages (1 to 71 and 80 to 84): run folder data/gaps2930/G1, built from data/readings (the recogniser's reading of 23 Dec) BY MISTAKE instead of the edition's data/readings_a1c; the collators did not see the edition's words",
@@ -41,7 +50,7 @@
   "per_page": "the field starting_text of every pNNN.json"
  },
  "changes_from_certainty": 60,
- "formula_printed_doubtful": "collator's certainty under 80, or the second reader typed a formula of four or more symbols otherwise (or none) and no third look settled it; and the third reader did not type the collator's formula symbol for symbol (rule and check fixed in the notebook before the third reading; one formula, p110 row 16, keeps its mark after a look at the photograph: answers/third/kept_doubtful.json)",
+ "formula_printed_doubtful": "collator's certainty under 80, or the second reader typed a formula of four or more symbols otherwise (or none) and no third look settled it; and the third reader did not type the collator's formula symbol for symbol (rule and check fixed in the notebook before the third reading; one formula, p110 row 16, keeps its mark after a look at the photograph: answers/third/kept_doubtful.json); after stage 11: no mark where the scholar's formula is the one both blind readers typed (printed in place of the old one) or where the only difference between the readers was how the ruled line of an inference is typed; a mark where the scholar's formula is one blind reader's (printed) or where the scholar is against two readers who agree (not printed)",
  "tokens": {
   "collation (claude-opus-5-6)": 3160399,
   "formulas_second (claude-sonnet-5-6)": 2813257,
@@ -49,9 +58,10 @@
   "formulas_third (claude-sonnet-5-6)": 1152685,
   "english_of_changed_rows (claude-sonnet-5-6)": 36087,
   "transcribed_rows_second_reader (claude-opus-5-6)": 122514,
-  "english_after_class_changes (claude-sonnet-5-6)": 34462
+  "english_after_class_changes (claude-sonnet-5-6)": 34462,
+  "scholar (claude-opus-5-6)": 787854
  },
- "tokens_total": 7423973,
+ "tokens_total": 8211827,
  "measured": {
   "report": "reports/gaps2930.md; notebook entries of 26 Dec 2026",
   "lists": {
@@ -187,6 +197,20 @@
    },
    "list": "notes/transcription_doubts.md; annotations/gaps2930/transcription_formulas.json; block G of 29 pages",
    "the_transcription_is_not_changed": true
+  },
+  "scholar": {
+   "formulas": 205,
+   "what_is_done": {
+    "nothing": 175,
+    "note in block G": 4,
+    "the bar is the ruled line of the inference: formula and mark as before": 5,
+    "the bar is the ruled line of the inference: formula as typed, printed without a doubt mark": 16,
+    "print the scholar's formula, no mark": 3,
+    "print the scholar's formula with the doubt mark": 1,
+    "block G only": 1
+   },
+   "test_before_the_run": "notebook H26: 136 formulas of transcribed rows on 19 pages; none of 106 right formulas changed; 10 of 10 formulas left out of the typed row restored; of 2 real misreadings 1 repaired; the test held few real misreadings, so the repair rate of misread signs is not measured",
+   "limits": "a `keep` is not evidence (the reader saw the printed formula); no arm with the ink and equal effort but without the page's argument; nobody who reads the script has checked these formulas"
   }
  },
  "reader_sessions": [
@@ -999,6 +1023,161 @@
    "tool_calls": 6,
    "paths_outside_its_folder": "none",
    "session": "aaf4768bac5bdb423"
+  },
+  {
+   "reader": "e01",
+   "stage": "scholar",
+   "model": "claude-opus-5-6",
+   "pages": [
+    29,
+    42,
+    49,
+    55,
+    81,
+    110,
+    116
+   ],
+   "tokens": 93908,
+   "tool_calls": 24,
+   "paths_outside_its_folder": "a helper file of its own answers in the session's scratch folder",
+   "session": "a53c58496821732bb"
+  },
+  {
+   "reader": "e02",
+   "stage": "scholar",
+   "model": "claude-opus-5-6",
+   "pages": [
+    22,
+    36,
+    50,
+    76,
+    108,
+    109,
+    125
+   ],
+   "tokens": 94674,
+   "tool_calls": 29,
+   "paths_outside_its_folder": "a helper file of its own answers in the session's scratch folder",
+   "session": "a4e20947008faaa8a"
+  },
+  {
+   "reader": "e03",
+   "stage": "scholar",
+   "model": "claude-opus-5-6",
+   "pages": [
+    19,
+    21,
+    35,
+    72,
+    86,
+    105,
+    107
+   ],
+   "tokens": 91681,
+   "tool_calls": 23,
+   "paths_outside_its_folder": "none",
+   "session": "ae5db99b52f5179cf"
+  },
+  {
+   "reader": "e04",
+   "stage": "scholar",
+   "model": "claude-opus-5-6",
+   "pages": [
+    16,
+    20,
+    66,
+    70,
+    103,
+    106,
+    121
+   ],
+   "tokens": 97225,
+   "tool_calls": 41,
+   "paths_outside_its_folder": "none",
+   "session": "a806949ddf59f0c85"
+  },
+  {
+   "reader": "e05",
+   "stage": "scholar",
+   "model": "claude-opus-5-6",
+   "pages": [
+    12,
+    15,
+    44,
+    47,
+    61,
+    98,
+    101
+   ],
+   "tokens": 94341,
+   "tool_calls": 47,
+   "paths_outside_its_folder": "opened two old image files of the session's scratch folder (word cuttings, not of its pages); says it used neither",
+   "session": "a41d35fe6cfc478a8"
+  },
+  {
+   "reader": "e06",
+   "stage": "scholar",
+   "model": "claude-opus-5-6",
+   "pages": [
+    11,
+    46,
+    57,
+    58,
+    87,
+    96
+   ],
+   "tokens": 85230,
+   "tool_calls": 33,
+   "paths_outside_its_folder": "a montage of its own images in the session's scratch folder",
+   "session": "a26342258244721de"
+  },
+  {
+   "reader": "e07",
+   "stage": "scholar",
+   "model": "claude-opus-5-6",
+   "pages": [
+    38,
+    56,
+    78,
+    92,
+    104,
+    120
+   ],
+   "tokens": 83301,
+   "tool_calls": 25,
+   "paths_outside_its_folder": "none",
+   "session": "aadcdaa70ef285799"
+  },
+  {
+   "reader": "e08",
+   "stage": "scholar",
+   "model": "claude-opus-5-6",
+   "pages": [
+    13,
+    39,
+    51,
+    59,
+    82,
+    111
+   ],
+   "tokens": 84190,
+   "tool_calls": 38,
+   "paths_outside_its_folder": "none",
+   "session": "ab217cb3343681f80"
+  },
+  {
+   "reader": "f01",
+   "stage": "scholar_follow_up",
+   "model": "claude-opus-5-6",
+   "pages": [
+    49,
+    50,
+    51
+   ],
+   "tokens": 63304,
+   "tool_calls": 25,
+   "paths_outside_its_folder": "none",
+   "session": "af21e6cce606e8c56"
   }
  ],
  "files": {
@@ -1099,7 +1278,7 @@
   "p124.json": "4cb0d73903cde9e435b880a998515a31b70eaa03f6cf2fee696b39cd6c180ed2",
   "p125.json": "348d444db0ebdd3729fd157355efd441a4916e842a70f0cfeff39150956e362f"
  },
- "answers": "answers/<batch>/<reader>/pageNNN.edits.tsv and notes.md (pilot, wave1, wave2); answers/letters/j1, j2 with KEY.json; answers/third/t01..t05 (the third readers' lists; they also hold these readers' formulas for 241 transcribed rows, see the search for slips in the report), answers/third/rows.json (the rows given), third_readings.json (the three readings of every doubtful formula), kept_doubtful.json; answers/english/rows.tsv, english.tsv; answers/recheck/o01 (the second reader of the transcribed rows), answers/recheck/rows.json, looked_at.json; answers/third/differing.json; answers/english2/rows.tsv, english.tsv (26 rows translated again after 30 words changed between `[Wort?]` and the raised question mark; 25 of them are rows of transcription/machine_readings.tsv)",
+ "answers": "answers/<batch>/<reader>/pageNNN.edits.tsv and notes.md (pilot, wave1, wave2); answers/letters/j1, j2 with KEY.json; answers/third/t01..t05 (the third readers' lists; they also hold these readers' formulas for 241 transcribed rows, see the search for slips in the report), answers/third/rows.json (the rows given), third_readings.json (the three readings of every doubtful formula), kept_doubtful.json; answers/english/rows.tsv, english.tsv; answers/recheck/o01 (the second reader of the transcribed rows), answers/recheck/rows.json, looked_at.json; answers/third/differing.json; answers/english2/rows.tsv, english.tsv (26 rows translated again after 30 words changed between `[Wort?]` and the raised question mark; 25 of them are rows of transcription/machine_readings.tsv); answers/scholar/e01..e08 and f01 (stage 11: pageNNN.argument.md, pageNNN.formulas.tsv), index_e.json and index_f.json (which formula is which tag), edition_score.json (every formula with the three earlier readings, the scholar's verdict and what was done)",
  "word_probabilities": {
   "added": "2026-12-26, after the run (plan W7 in notes/NOTEBOOK.md; reports/newwords.md)",
   "what": "The probability of a word of these rows now depends on where the word comes from (as before) and on whether its spelling occurs in the transcription the readers' gallery was cut from (new / once / known). A word of class M under 0.80 is printed with a raised question mark. No word was changed.",

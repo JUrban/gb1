@@ -166,5 +166,9 @@
   "| l14 | $A_{r+1,1}, A_{r+1,2}, \\dots$ | $A_{r+1,1}$ | $A_{r+1,1}$ | marked as doubtful |",
   "| l14 | $A_{r+1,r+1}$ | $A_{r+1,2}, \\dots, A_{r+1,r+1}$ | $A_{r+1,2}, \\dots, A_{r+1,r+1}$ | marked as doubtful |",
   ""
+ ],
+ "scholar": [
+  "**A reader who followed the argument** (claude-opus-5-6; `scripts/scholar.py`, `config/scholar.md`).  A further reader was given the whole page as text, wrote down what the page argues and what each formula has to say for it, and then looked at the 4 formulas of the rows concerned in the photograph, without being shown the second or the third reading or told which formulas had been doubtful.  A formula changes in print only where this reader's formula is, symbol for symbol, one that a blind reader had typed; where this reader is against two readers who agree, the printed formula stays and carries a doubt mark.  On this page it kept 4 formulas as printed and changed none.",
+  ""
  ]
 }

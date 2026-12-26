@@ -1,0 +1,7 @@
+r20.1	keep	$M$	92	A plain M with nothing above it, between the words of the remark next to A v M / B v M.	A v M and B v M are both satisfied if M always holds, so M without a bar.
+r20.2	keep	$A \vee M \ +(B \& M)$	88	A v M above, +(B & M) below, no bar over either M.	Pair without a conclusion: a universally true M satisfies the first and leaves only that B is not empty.
+r20.3	keep	$+(A \& M) \ +(B \& M)$	88	After an inked-out sign +(A & M), below it +(B & M) and a full stop; no bars.	Two existential sentences with the same M give nothing about A and B; opposite signs of M follow separately in r22/r23.
+r20.4	keep	$M$	88	M without bar to the right of the brace, second line of the side remark.	The side remark names M beside M-bar: the cases carry over by exchanging the two.
+r20.5	keep	$\overline{M}$	90	Small M at the paper edge, written lower, with a clear bar.	Counterpart to the preceding M in the exchange of M and M-bar.
+r22.1	keep	$+(A \& M)$	90	Plus sign, bracket, A & M without bar; the A, B. before it belongs to the struck line.	First member of the pair with opposite signs of M that is completed by r23.1.
+r23.1	keep	$+(B \& \overline{M})$	94	Heavy bar directly over the M, B with its two bows.	With +(A & M) it gives only that there are two different things, a result not of the wanted form; needs M-bar.

@@ -1,0 +1,3 @@
+r13.1	keep	$0$	92	A thick, overwritten slanted 0.	Numbers from 0 to b.
+r13.2	keep	$b$	97	Looped b as in the formula of the same row.	Upper bound in the explanation of a <= b.
+r13.3	keep	$a < b \sim (a \leq b \& a \neq b)$	97	A wave after b; the first sign in the bracket has a lower stroke, the last is an equality sign struck through.	Definition of the strict order from <= .

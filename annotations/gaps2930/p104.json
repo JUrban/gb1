@@ -96,13 +96,13 @@
   "15": {
    "kind": "U",
    "how": "the edition's reading with the collator's changes",
-   "text": "eine Menge heißt „endliche Zahl“, wenn sie zu diesem<sup>?</sup> Durchschnitt gehört. [$\\mathfrak{N}$?].",
+   "text": "eine Menge heißt „endliche Zahl“, wenn sie zu diesem<sup>?</sup> Durchschnitt gehört. $\\mathfrak{D}$.",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "words_changed": false,
    "at_marks": [
-    null
+    "$\\mathfrak{D}$"
    ]
   },
   "16": {
@@ -201,6 +201,14 @@
   "| l18 | $A(0) \\& (x)(y)(A(x) \\& \\mathfrak{Z}(x) \\& (z)(z \\varepsilon y \\sim z = x) \\to A(y)$ | $A(0) \\& (x) (y) A(x) \\& \\mathfrak{Z}(x) \\& (z) (z \\varepsilon y \\sim z = x) \\to A(y)$ | $A(0) \\& (x)(y) A(x) \\& \\mathfrak{Z}(x) \\& (z)(z \\varepsilon y \\sim z = x) \\to A(y)$ | marked as doubtful |",
   "",
   "English of l16 in block F: claude-sonnet-5-6, with the edition's translation guide and its structural check (formulas, marks and doubt marks survive); these rows are new or changed in this pass and the edition's own translator has not seen them.",
+  ""
+ ],
+ "scholar": [
+  "**A reader who followed the argument** (claude-opus-5-6; `scripts/scholar.py`, `config/scholar.md`).  A further reader was given the whole page as text, wrote down what the page argues and what each formula has to say for it, and then looked at the 4 formulas of the rows concerned in the photograph, without being shown the second or the third reading or told which formulas had been doubtful.  A formula changes in print only where this reader's formula is, symbol for symbol, one that a blind reader had typed; where this reader is against two readers who agree, the printed formula stays and carries a doubt mark.  On this page it kept 3 formulas as printed.  Where this table and the one above differ, this one says what is printed now.",
+  "",
+  "| row | formula before | this reader's formula | certainty | what it saw; what the argument needs | now |",
+  "|---|---|---|---|---|---|",
+  "| l15 | $\\mathfrak{N}$ | $\\mathfrak{D}$ | 86 | After a v-shaped entry stroke the pen makes a tall closed loop curling back into a belly, like a script theta, and it is the same sign as in row 22; a German N would end in an open downstroke or arch without this loop. \\| The letter names the intersection (Durchschnitt) just described, and row 22 speaks of the elements of the same set, German D. | this reader's formula, printed plain (two blind readers typed the same) |",
   ""
  ]
 }

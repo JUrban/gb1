@@ -33,3 +33,27 @@ for page in (49, 50, 51):
 for k, v in T.items(): print(k, v)
 rows = {k: sorted(set(v)) for k, v in rows.items()}; print(rows)
 json.dump(rows, open("/project/data/scholar/P2_rows.json", "w"))
+
+
+def fragments():
+    """Rows of the published page files that hold nothing but one or two very short formulas (an index, a limit, a
+    single sign) next to a row with a longer formula: where the line cutter may have cut a piece off its formula
+    (pages 39 and 59 in H26b).  Candidates for a targeted pass, not findings."""
+    import glob
+    from formulas import fnorm
+    n = pages = 0; rows_all = 0
+    for f in sorted(glob.glob("/project/annotations/gaps2930/p[0-9]*.json")):
+        R = {int(k): v["text"] for k, v in json.load(open(f, encoding="utf-8"))["rows"].items()}; hit = 0
+        fs = {k: re.findall(r"\$[^$]*\$", re.sub(r"\[(\$[^$]*\$)\?\]", r"\1", t)) for k, t in R.items()}
+        size = {k: sum(len(fnorm(x) or ()) for x in v) for k, v in fs.items()}
+        for k, t in R.items():
+            rows_all += 1
+            rest = re.sub(r"\[?\$[^$]*\$\??\]?", "", t).strip(" .,;:")
+            if fs[k] and not rest and size[k] <= 3 and any(size.get(k + d, 0) >= 4 for d in (-2, -1, 1, 2)):
+                hit += 1
+        n += hit; pages += bool(hit)
+    print(f"rows that hold only a formula of at most 3 symbols next to a row with a longer formula: {n} on {pages} pages (of {rows_all} rows)")
+
+
+if len(sys.argv) > 1 and sys.argv[1] == "fragments":
+    fragments()

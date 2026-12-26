@@ -104,9 +104,9 @@
   "11": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\overline{+(S \\& \\overline{P})}$?]",
+   "text": "$\\overline{+(S \\& \\overline{P})}$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": true
   },
@@ -136,9 +136,9 @@
   "14": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\overline{+(S \\& P)}$?]",
+   "text": "$\\overline{+(S \\& P)}$",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "formulas_only": true
   },
@@ -202,12 +202,12 @@
   "24": {
    "kind": "U",
    "how": "the edition's words, formulas from the second pass",
-   "text": "[$\\overline{+(S \\& P)}$?] „bamalip<sup>?</sup>“.",
+   "text": "$\\overline{+(S \\& P)}$ „bamalip<sup>?</sup>“.",
    "formulas": 1,
-   "doubtful_formulas": 1,
+   "doubtful_formulas": 0,
    "marks_left": 0,
    "at_marks": [
-    null
+    "$\\overline{+(S \\& P)}$"
    ],
    "words_changed": false
   },
@@ -283,6 +283,18 @@
   "| l28 | $-(S \\& \\overline{M}), -(\\overline{M} \\& S \\& \\overline{P})$ | $-(M \\& \\overline{P})$ | $- (M \\& \\overline{P})$ | marked as doubtful |",
   "",
   "English of l05 in block F: claude-sonnet-5-6, with the edition's translation guide and its structural check (formulas, marks and doubt marks survive); these rows are new or changed in this pass and the edition's own translator has not seen them.",
+  ""
+ ],
+ "scholar": [
+  "**A reader who followed the argument** (claude-opus-5-6; `scripts/scholar.py`, `config/scholar.md`).  A further reader was given the whole page as text, wrote down what the page argues and what each formula has to say for it, and then looked at the 12 formulas of the rows concerned in the photograph, without being shown the second or the third reading or told which formulas had been doubtful.  A formula changes in print only where this reader's formula is, symbol for symbol, one that a blind reader had typed; where this reader is against two readers who agree, the printed formula stays and carries a doubt mark.  On this page it kept 7 formulas as printed.  Where this table and the one above differ, this one says what is printed now.",
+  "",
+  "| row | formula before | this reader's formula | certainty | what it saw; what the argument needs | now |",
+  "|---|---|---|---|---|---|",
+  "| l06 | $\\overline{S \\to P}$ | $S \\to P$ | 95 | The long stroke above is the ruled inference line under M-bar->S-bar, extending well past the formula on both sides; a negation of S->P would need its own bar below that line, and there is none. \\| P-bar->M-bar and M-bar->S-bar give S->P as conclusion; a negated S->P does not follow. | the formula as before: the bar over it is the ruled line between premises and conclusion, typed in this way by the expert transcription as well (p. 50, l. 20); it is not a negation |",
+  "| l07 | $\\overline{S \\to \\overline{P}}$ | $S \\to \\overline{P}$ | 89 | S, arrow, P with its own short bar; a separate long stroke above, under M->\\bar S. \\| Conclusion S->\\bar P of P->M, M->\\bar S, type a e e; the long stroke is the rule of inference, typed as an overline as the expert does in row 20. | the formula as before, printed plain: the bar over it is the ruled line between premises and conclusion, typed in this way by the expert transcription as well (p. 50, l. 20); it is not a negation, and every reader has the same signs under it |",
+  "| l11 | $\\overline{+(S \\& \\overline{P})}$ | $+(S \\& \\overline{P})$ | 94 | The long line belongs to the premises P->M-bar, +(M&S) as the ruled inference line and starts left of the plus; only P has its own short bar below it. A whole-formula bar would be a second long stroke. (The struck-out version to the left has the same shape.) \\| The mood is eio: the conclusion is the o-sentence +(S&P-bar), not its negation. | the formula as before, printed plain: the bar over it is the ruled line between premises and conclusion, typed in this way by the expert transcription as well (p. 50, l. 20); it is not a negation, and every reader has the same signs under it |",
+  "| l14 | $\\overline{+(S \\& P)}$ | $+(S \\& P)$ | 94 | One long ruled line under M->S and above the row; no second stroke over +(S&P) and no bar over P. \\| The mood is iai: +(P&M), M->S give the i-sentence +(S&P) unnegated. | the formula as before, printed plain: the bar over it is the ruled line between premises and conclusion, typed in this way by the expert transcription as well (p. 50, l. 20); it is not a negation, and every reader has the same signs under it |",
+  "| l24 | $\\overline{+(S \\& P)}$ | $+(S \\& P)$ | 95 | The stroke above is the inference line directly under M->S; the plus begins left of and below it, and nothing else lies over the formula. \\| Bamalip concludes with an i-sentence, and row 23 has just derived +(S&P) without a bar. | the formula as before, printed plain: the bar over it is the ruled line between premises and conclusion, typed in this way by the expert transcription as well (p. 50, l. 20); it is not a negation, and every reader has the same signs under it |",
   ""
  ]
 }

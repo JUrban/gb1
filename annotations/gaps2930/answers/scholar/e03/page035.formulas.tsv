@@ -1,0 +1,25 @@
+r11.1	keep	$A \to (B \to (E \to (F \to T)))$	98	A, B, E, F, T with three opening and three closing brackets; the stroke over F is the roof of the letter.	Translation of abef -> t.
+r11.2	keep	$\mathfrak{P}_1$	98	German P with crossed stem and index 1.	First premise, used for T in r19.
+r12.1	keep	$B \to (C \to (D \to S))$	98	B, C, looped D, S and two closing brackets.	Translation of bcd -> s.
+r12.2	keep	$\mathfrak{P}_2$	98	German P with index 2.	Second premise, used for S in r20.
+r12.3	keep	$A \to (B \to (C \to (D \to (E \to (F \to (U \to V))))))$	93	Squeezed at the margin; A, B, C, D, E, F, U are readable, V is cut by the edge, and the closing brackets run down the margin.	Translation of the conclusion abcdefu -> v, with six closing brackets needed.
+r13.1	keep	$A \to (B \to R)$	98	A, B, R with one pair of brackets.	Translation of ab -> r.
+r13.2	keep	$\mathfrak{P}_3$	98	German P with index 3.	Third premise, used for R in r21.
+r13.3	keep	$= \mathfrak{K}$	88	Equality sign, then a capital with round left bow, top hook and a leg to the right: a German K.	Name for the conclusion formula of r12, taken up in r24.
+r14.1	keep	$R \to (S \to (T \to (U \to V)))$	97	R, a corrected S (blot in its lower part), T with roof, U, V, three closing brackets.	Translation of rstu -> v.
+r14.2	keep	$\mathfrak{P}_4$	98	German P with index 4.	Fourth premise, used for V in r22.
+r15.1	keep	$A$	98	Clear plain A before the colon.	Single premise A, in the order A to F of the conclusion.
+r15.2	keep	$\mathfrak{P}_5$	98	German P with index 5.	Running number of the premise A, in agreement with r19 to r22.
+r15.3	keep	$B$	98	Clear plain B before the colon.	Single premise B, in the order A to F of the conclusion.
+r15.4	keep	$\mathfrak{P}_6$	98	German P with index 6.	Running number of the premise B, in agreement with r19 to r22.
+r15.5	keep	$C$	98	Clear plain C before the colon.	Single premise C, in the order A to F of the conclusion.
+r15.6	keep	$\mathfrak{P}_7$	98	German P with index 7.	Running number of the premise C, in agreement with r19 to r22.
+r15.7	keep	$D$	98	Clear plain D before the colon.	Single premise D, in the order A to F of the conclusion.
+r15.8	keep	$\mathfrak{P}_8$	98	German P with index 8.	Running number of the premise D, in agreement with r19 to r22.
+r15.9	keep	$E$	98	Clear plain E before the colon.	Single premise E, in the order A to F of the conclusion.
+r15.10	keep	$\mathfrak{P}_9$	98	German P with index 9.	Running number of the premise E, in agreement with r19 to r22.
+r15.11	keep	$F$	98	Clear plain F before the colon.	Single premise F, in the order A to F of the conclusion.
+r15.12	keep	$\mathfrak{P}_{10}$	98	German P with index 10.	Running number of the premise F, in agreement with r19 to r22.
+r16.1	keep	$U$	93	U of the same shape as in r14.	Last single premise, translation of u; plain like A to F.
+r16.2	keep	$\mathfrak{P}_{11}$	98	German P with two index strokes 11.	Eleventh premise, used for V in r22.
+r24.1	keep	$\mathfrak{P}_1 \to (\mathfrak{P}_2 \to (\mathfrak{P}_3 \to (\mathfrak{P}_4 \to \mathfrak{K})))$	85	Indices 1 to 4 and three closing brackets are clear; the last letter has the round left bow and top hook of the K in r13 but hardly shows its leg.	The remaining premises P5 to P11 with V make up K, so K is needed here; a German C is not defined on the page.

@@ -31,5 +31,6 @@
   "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 2 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 2.",
   ""
  ],
- "third": []
+ "third": [],
+ "scholar": []
 }

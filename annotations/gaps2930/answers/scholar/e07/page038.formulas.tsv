@@ -1,0 +1,5 @@
+r02.1	keep	$a_0 \to a_k$	98	a with small ring index 0, arrow, a with index k; then a colon.	a_0 implies every element, as in the diagram and row 12.
+r02.2	keep	$a_{k+1} \to a_k$	98	Index k+1 with a clear 1 (hook and downstroke), consequent index k.	Each element implies its predecessor; same formula in rows 14 and 20.
+r07.1	keep	$a_{k+n} \to a_k$	97	Last sign of the index is an n with two humps, not a 1 or an l.	Chain closure of a_{k+1} -> a_k; the note at the right of the brace has k, n = 1, 2, 3 ...
+r22.1	keep	$a_0 \dots a_{k-1} \to a_k$	92	a_0, dashes, a with an index k-1 written over and blotted, arrow, a_k; two short dashes stand above the row over a_0 and before the second a.	Generalises a_0 -> a_1, a_0 a_1 -> a_2; the short dashes above are continuation marks between the rows, a negation bar on a_0 would break the series.
+r22.2	keep	$k = 1, 2, \dots$	97	k = 1, 2, followed by a row of dots.	For k = 1 and 2 the scheme gives exactly rows 19 and 21.

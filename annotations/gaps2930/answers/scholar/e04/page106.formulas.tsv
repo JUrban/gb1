@@ -1,0 +1,2 @@
+r09.1	keep	$n$	93	At the head of the row a pointed small n, the same shape as the n of (n, f(n)) in r23.	The number up to which the function is to be defined; r22-r23 take it up as n.
+r09.2	keep	$n$	82	In the insertion above the brace, after the sign for "bis", a small crossed sign (it looks like a deleted x) runs into an n.	The domain must be the numbers up to the n just introduced; an x would be unbound here and belongs to the definition in r15.

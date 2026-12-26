@@ -1,0 +1,4 @@
+r04.1	keep	$A_{rs}$	94	A with index r and a second, overwritten letter with the hook and closed belly of his s, as in s = r+1 at the end of the row.	Some A_{rs} must be true because all A_{r1} ... A_{rr} are false; the s is then specialised to r+1.
+r04.2	keep	$s = r+1$	96	s with hook, equality sign, r+1 with full stop.	Without loss of generality s = r+1, whence A_{r,r+1} in r05.
+r14.1	keep	$A_{r+1,1}, A_{r+1,2}, \dots$	96	Indices r+1,1 and r+1,2 with commas, then two dashes for the continuation.	The row r+1 is false from the first place on; first index r+1 throughout, as the induction needs.
+r14.2	keep	$A_{r+1,r+1}$	96	Index r+1, comma, r+1, followed by the word for false.	Last member up to the diagonal: the induction claim for r+1.

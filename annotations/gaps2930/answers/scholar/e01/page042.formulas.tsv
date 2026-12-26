@@ -1,0 +1,4 @@
+r12.1	keep	$A = w, \ B = a$	96	A = w and B = a stand one below the other before a closing brace; the last letter is a closed a without the tall loop of b.	Substitution into II 3) that turns (A->B) into (w->a).
+r12.2	keep	$(w \to a) \to ((w \to b) \to (w \to a \& b))$	96	All signs clear: w, a, b with tall loop, & between a and b, a double bracket at the end.	Exactly II 3) of r10 with A=w, B=a, C=b.
+r13.1	keep	$C = b$	95	Looped C as in r10; the letter at the right is a tall looped b, not the small open c.	Value c is left out here, and r12.2 needs C=b.
+r13.2	keep	$a \to (b \to a \& b)$	95	A small blotted-out sign stands before the a after the second arrow; otherwise a -> (b -> a & b).	w->x = x reduces r12.2 to this, and a&b=f gives r14.

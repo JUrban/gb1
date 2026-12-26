@@ -1,0 +1,1 @@
+r16.1	keep	$= \{ 0 - A = 0$	88	An equals sign and a tall brace at the left, then 0 - A, then at the right a lower = 0 with a full stop.	Middle entry of Max{(A-B)-A, 0-A, 0} = 0, which the example A->(B->A) needs.

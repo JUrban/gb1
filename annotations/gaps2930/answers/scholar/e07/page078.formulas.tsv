@@ -1,0 +1,2 @@
+r06.1	keep	$(x)(A(x) \to B(x)) \to ((x) A(x) \to (x) B(x))$	98	Plain A and B with (x) in all three places and a large closing bracket after the last B(x).	Law derived in rows 8-14, whose last line is the same with premisses interchanged.
+r07.1	keep	$\to ((Ex) A(x) \to (Ex) B(x))$	97	E is clear in the first quantifier; the second (Ex) is written thickly over a correction but E and x are visible; two closing brackets.	Existential counterpart of row 6 with the same antecedent; valid only with (Ex) in both places.

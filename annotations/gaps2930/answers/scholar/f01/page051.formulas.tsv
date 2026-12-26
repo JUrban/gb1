@@ -1,0 +1,2 @@
+r04.1	keep	$\overline{+(S \& P)}$	89	+(S & P) with no bar at P; the long stroke stands under +(S & M).	Conclusion of M->P, +(S & M); the long stroke is the rule of inference, typed as an overline as the expert does on page 50 row 20.
+r04.2	keep	$\overline{+(S \& P)}$	89	+(S & P); no short bar over the P, only the long stroke under +(S & M).	Same conclusion from -(M & \bar P), +(S & M); the long stroke is the rule of inference typed as an overline.

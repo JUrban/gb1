@@ -50,7 +50,7 @@
   "09": {
    "kind": "F",
    "how": "formulas read from the photograph",
-   "text": "[$\\sum_{m=1} \\sum_{n=1} \\varphi(n,m)$?]",
+   "text": "[$\\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$?]",
    "formulas": 1,
    "doubtful_formulas": 1,
    "marks_left": 0,
@@ -208,6 +208,14 @@
   "|---|---|---|---|---|",
   "| l06 | $\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$ | $\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$ | $\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$ | printed plain |",
   "| l09 | $\\sum_{m=1} \\sum_{n=1} \\varphi(n,m)$ | $\\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$ | $= \\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$ | marked as doubtful |",
+  ""
+ ],
+ "scholar": [
+  "**A reader who followed the argument** (claude-opus-5-6; `scripts/scholar.py`, `config/scholar.md`).  A further reader was given the whole page as text, wrote down what the page argues and what each formula has to say for it, and then looked at the 2 formulas of the rows concerned in the photograph, without being shown the second or the third reading or told which formulas had been doubtful.  A formula changes in print only where this reader's formula is, symbol for symbol, one that a blind reader had typed; where this reader is against two readers who agree, the printed formula stays and carries a doubt mark.  On this page it kept 1 formulas as printed.  Where this table and the one above differ, this one says what is printed now.",
+  "",
+  "| row | formula before | this reader's formula | certainty | what it saw; what the argument needs | now |",
+  "|---|---|---|---|---|---|",
+  "| l09 | $\\sum_{m=1} \\sum_{n=1} \\varphi(n,m)$ | $\\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$ | 94 | \"100\" stands directly on the first sum sign and \"k\" directly on the second (they were cut off as row 07); had the sums been without upper limits there would be empty paper above them. \\| The equality with r06 needs m up to 100 and n up to k, exactly as in the ink. | this reader's formula, marked as doubtful (one blind reader typed the same) |",
   ""
  ]
 }

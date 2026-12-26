@@ -1,0 +1,2 @@
+r01.1	keep	$(x)A(x) \to A(a)$	96	Plain capital A with crossbar both times (unlike the German A in the row below), crossed x in the quantifier and argument, a closed a in the last bracket; no bars.	The axiom for the universal quantifier with formula variable A, whose reduction is given next.
+r01.2	keep	$A \to A$	97	Two plain capital A with an arrow between, no arguments, no bars, then a full stop.	Dropping quantifier and arguments from the axiom gives exactly this identical formula.
