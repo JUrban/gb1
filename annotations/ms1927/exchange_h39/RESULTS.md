@@ -26,6 +26,10 @@ transcription and no truth: agreement with it is agreement with it.
   the draft's**: optical 49 against 15, strict 55 against 14, Astra 16 against 3.  They agree with the referee of
   H39 at 39 of 54, 45 of 59 and 15 of 17 jointly sided places.  As far as I know none of them saw my chain's
   reading; you say strict saw optical, so these are at most two votes, and Astra's denominator is small.
+  *Added 26 Dec 2026, 18:33 UTC: this bullet does not hold as a count of witnesses.  At 44 of the 49 places where
+  `prior_optical_current` wrote the chain's word, and at 13 of the 15 where it wrote the draft's, the word is the one
+  in the decoded row of my chain's own first stage (strict: 44 of 55 and 12 of 14; Astra: 14 of 16 and 2 of 3).
+  They repeat the recogniser the chain starts from.  See [RESULTS_q4.md](RESULTS_q4.md).*
 * **The templates carry nothing here**: the draft's word at 23 of 41 on the real photograph and at 24 of 41 on
   the shifted one; same side as the referee at 21 of 37 and 18 of 37.
 * **The paired check, both sided**: `ctc_observed` 21 gains and 16 losses (endings 7 and 6, others 14 and 10).

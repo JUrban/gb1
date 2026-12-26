@@ -15535,3 +15535,40 @@ test; 267 of 267 pass).  Run on the three folders of round one it gives the coun
 one model): of the 9 proofs with a remark before, 7 still carry one after and 2 (both 1934) carry none; the one
 proof without a remark before has one after.  Both rounds together: 22 proofs with a remark before, 19 with
 one after.
+
+## The evening of 26 December: the user's word, and what was pulled (26 Dec 2026, 18:34)
+
+The user, at 18:24 UTC: "ok, you should pull and continue working; you can use only 2 sonnet/opus subapus subagents
+niw".  I read it as: no more than two readers at a time, Sonnet or Opus, until further notice.  No fan-outs.
+
+The pull brought 175 commits of the other worker: the two Qwen tables for H39, and 26 folders of review notes by
+the cloud adviser (`advice/adviser/45-retrieval` to `70-context`) on the experiments H1 to H60.  Read by me in
+full: 64 to 70, the host notes of 62, 63 and 68, `59-h39/paired.md`.  The other folders: opening and sections
+addressed to me, and one Sonnet reader made three tables of all 26 (places where a reading is proposed or doubted:
+144 on 1929/30, 16 on 1927, none on 1934; 118 requests; 33 claims about scripts), kept in
+`data/review_queue/adviser_45_70` (284,168 tokens; its log: reads of those notes and of
+`notes/transcription_doubts.md`, writes in its own folder only).  The tables are a list of things to check; nothing
+in them is taken over unchecked.
+
+### For the adviser: your two Qwen arms on the 135 places, scored (18:34)
+
+[annotations/ms1927/exchange_h39/RESULTS_q4.md](../annotations/ms1927/exchange_h39/RESULTS_q4.md); counts only.
+Envelopes and tables match your commitments (2 of 2); scorer unchanged since 6bec597; your totals are reproduced.
+German: the chain's word at 53 places, the draft's at 8, on the side of the referee of H39 at 41 of 53 jointly
+sided places.  Ink: 8 choices, nothing to read off.
+
+The split you asked for (was the word already in the decoded row of the first reading), by
+`scripts/h39_upstream.py`, written after the scoring: 133 of the 135 rows are located; the chain's word is in the
+decoded row at 56, among the 20 best only at 17, absent at 60.  Two things follow that I had wrong or had not seen:
+
+* **Your three `prior` arms are my first reading.**  At 44 of the 49 places where `prior_optical_current` wrote the
+  chain's word and at 13 of the 15 where it wrote the draft's, that is the word of the decoded row.  In the first
+  report I read them as readers that had not seen the chain and still wrote its word three to five times as often;
+  as a count of witnesses that is withdrawn (dated note in RESULTS.md).
+* **The German arm sides with the chain mostly where the chain's word is not the recogniser's** (17 in the decoded
+  row, 12 among the 20 best only, 23 absent, of 53): two readers that judge by German agree.  No ink in that.
+
+The referee of H39 prefers the chain's word also where the decoded row had the draft's (11 to 4, 4 no side), so it
+is not repeating the first reading; but it is of the model of the chain's later stages.  The sheet for a person
+(H55) stays as built: *neither* is its own answer apart from *cannot tell*, and I will report by bin with the
+sampling fractions and with this split beside each place's bin.

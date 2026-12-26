@@ -1,0 +1,286 @@
+{
+ "all | the first reading": {
+  "first reading, the chain's word: 20 best only; the draft's word: 20 best only": 1,
+  "first reading, the chain's word: 20 best only; the draft's word: absent": 7,
+  "first reading, the chain's word: 20 best only; the draft's word: decoded row": 9,
+  "first reading, the chain's word: absent; the draft's word: 20 best only": 1,
+  "first reading, the chain's word: absent; the draft's word: absent": 49,
+  "first reading, the chain's word: absent; the draft's word: decoded row": 10,
+  "first reading, the chain's word: decoded row; the draft's word: 20 best only": 9,
+  "first reading, the chain's word: decoded row; the draft's word: absent": 43,
+  "first reading, the chain's word: decoded row; the draft's word: decoded row": 4,
+  "row not located": 2
+ },
+ "all | the referee of H39": {
+  "chose chain": 86,
+  "chose chain: row not located": 2,
+  "chose chain: that word in the first reading: 20 best only": 13,
+  "chose chain: that word in the first reading: absent": 30,
+  "chose chain: that word in the first reading: decoded row": 41,
+  "chose draft": 27,
+  "chose draft: that word in the first reading: 20 best only": 1,
+  "chose draft: that word in the first reading: absent": 22,
+  "chose draft: that word in the first reading: decoded row": 4,
+  "chose no side": 22
+ },
+ "all | the referee of H39 | by the decoded row": {
+  "decoded row has both words: chose chain": 3,
+  "decoded row has both words: chose no side": 1,
+  "decoded row has neither word: chose chain": 32,
+  "decoded row has neither word: chose draft": 16,
+  "decoded row has neither word: chose no side": 10,
+  "decoded row has the chain's word: chose chain": 38,
+  "decoded row has the chain's word: chose draft": 7,
+  "decoded row has the chain's word: chose no side": 7,
+  "decoded row has the draft's word: chose chain": 11,
+  "decoded row has the draft's word: chose draft": 4,
+  "decoded row has the draft's word: chose no side": 4
+ },
+ "all | q4_german": {
+  "chose chain": 53,
+  "chose chain: row not located": 1,
+  "chose chain: that word in the first reading: 20 best only": 12,
+  "chose chain: that word in the first reading: absent": 23,
+  "chose chain: that word in the first reading: decoded row": 17,
+  "chose draft": 8,
+  "chose draft: that word in the first reading: 20 best only": 2,
+  "chose draft: that word in the first reading: absent": 5,
+  "chose draft: that word in the first reading: decoded row": 1,
+  "chose no side": 74
+ },
+ "all | q4_german | by the decoded row": {
+  "decoded row has both words: chose chain": 1,
+  "decoded row has both words: chose draft": 1,
+  "decoded row has both words: chose no side": 2,
+  "decoded row has neither word: chose chain": 26,
+  "decoded row has neither word: chose draft": 2,
+  "decoded row has neither word: chose no side": 30,
+  "decoded row has the chain's word: chose chain": 16,
+  "decoded row has the chain's word: chose draft": 5,
+  "decoded row has the chain's word: chose no side": 31,
+  "decoded row has the draft's word: chose chain": 9,
+  "decoded row has the draft's word: chose no side": 10
+ },
+ "all | q4_ink": {
+  "chose chain": 5,
+  "chose chain: that word in the first reading: 20 best only": 1,
+  "chose chain: that word in the first reading: absent": 2,
+  "chose chain: that word in the first reading: decoded row": 2,
+  "chose draft": 3,
+  "chose draft: that word in the first reading: 20 best only": 1,
+  "chose draft: that word in the first reading: absent": 1,
+  "chose draft: that word in the first reading: decoded row": 1,
+  "chose no side": 127
+ },
+ "all | q4_ink | by the decoded row": {
+  "decoded row has both words: chose chain": 1,
+  "decoded row has both words: chose no side": 3,
+  "decoded row has neither word: chose chain": 2,
+  "decoded row has neither word: chose no side": 56,
+  "decoded row has the chain's word: chose chain": 1,
+  "decoded row has the chain's word: chose draft": 2,
+  "decoded row has the chain's word: chose no side": 49,
+  "decoded row has the draft's word: chose chain": 1,
+  "decoded row has the draft's word: chose draft": 1,
+  "decoded row has the draft's word: chose no side": 17
+ },
+ "endings, could share signs | the first reading": {
+  "first reading, the chain's word: 20 best only; the draft's word: 20 best only": 1,
+  "first reading, the chain's word: 20 best only; the draft's word: absent": 2,
+  "first reading, the chain's word: 20 best only; the draft's word: decoded row": 6,
+  "first reading, the chain's word: absent; the draft's word: 20 best only": 1,
+  "first reading, the chain's word: absent; the draft's word: absent": 12,
+  "first reading, the chain's word: absent; the draft's word: decoded row": 6,
+  "first reading, the chain's word: decoded row; the draft's word: 20 best only": 5,
+  "first reading, the chain's word: decoded row; the draft's word: absent": 13,
+  "first reading, the chain's word: decoded row; the draft's word: decoded row": 2
+ },
+ "endings, could share signs | the referee of H39": {
+  "chose chain": 24,
+  "chose chain: that word in the first reading: 20 best only": 7,
+  "chose chain: that word in the first reading: absent": 5,
+  "chose chain: that word in the first reading: decoded row": 12,
+  "chose draft": 9,
+  "chose draft: that word in the first reading: 20 best only": 1,
+  "chose draft: that word in the first reading: absent": 5,
+  "chose draft: that word in the first reading: decoded row": 3,
+  "chose no side": 15
+ },
+ "endings, could share signs | the referee of H39 | by the decoded row": {
+  "decoded row has both words: chose chain": 1,
+  "decoded row has both words: chose no side": 1,
+  "decoded row has neither word: chose chain": 6,
+  "decoded row has neither word: chose draft": 4,
+  "decoded row has neither word: chose no side": 6,
+  "decoded row has the chain's word: chose chain": 11,
+  "decoded row has the chain's word: chose draft": 2,
+  "decoded row has the chain's word: chose no side": 5,
+  "decoded row has the draft's word: chose chain": 6,
+  "decoded row has the draft's word: chose draft": 3,
+  "decoded row has the draft's word: chose no side": 3
+ },
+ "endings, could share signs | q4_german": {
+  "chose chain": 16,
+  "chose chain: that word in the first reading: 20 best only": 7,
+  "chose chain: that word in the first reading: absent": 5,
+  "chose chain: that word in the first reading: decoded row": 4,
+  "chose draft": 4,
+  "chose draft: that word in the first reading: 20 best only": 1,
+  "chose draft: that word in the first reading: absent": 2,
+  "chose draft: that word in the first reading: decoded row": 1,
+  "chose no side": 28
+ },
+ "endings, could share signs | q4_german | by the decoded row": {
+  "decoded row has both words: chose draft": 1,
+  "decoded row has both words: chose no side": 1,
+  "decoded row has neither word: chose chain": 6,
+  "decoded row has neither word: chose draft": 1,
+  "decoded row has neither word: chose no side": 9,
+  "decoded row has the chain's word: chose chain": 4,
+  "decoded row has the chain's word: chose draft": 2,
+  "decoded row has the chain's word: chose no side": 12,
+  "decoded row has the draft's word: chose chain": 6,
+  "decoded row has the draft's word: chose no side": 6
+ },
+ "endings, could share signs | q4_ink": {
+  "chose chain": 1,
+  "chose chain: that word in the first reading: 20 best only": 1,
+  "chose draft": 1,
+  "chose draft: that word in the first reading: decoded row": 1,
+  "chose no side": 46
+ },
+ "endings, could share signs | q4_ink | by the decoded row": {
+  "decoded row has both words: chose no side": 2,
+  "decoded row has neither word: chose no side": 16,
+  "decoded row has the chain's word: chose no side": 18,
+  "decoded row has the draft's word: chose chain": 1,
+  "decoded row has the draft's word: chose draft": 1,
+  "decoded row has the draft's word: chose no side": 10
+ },
+ "endings, apart | the first reading": {
+  "first reading, the chain's word: 20 best only; the draft's word: absent": 2,
+  "first reading, the chain's word: 20 best only; the draft's word: decoded row": 2,
+  "first reading, the chain's word: absent; the draft's word: absent": 8,
+  "first reading, the chain's word: absent; the draft's word: decoded row": 2,
+  "first reading, the chain's word: decoded row; the draft's word: 20 best only": 1,
+  "first reading, the chain's word: decoded row; the draft's word: absent": 8
+ },
+ "endings, apart | the referee of H39": {
+  "chose chain": 16,
+  "chose chain: that word in the first reading: 20 best only": 2,
+  "chose chain: that word in the first reading: absent": 7,
+  "chose chain: that word in the first reading: decoded row": 7,
+  "chose draft": 5,
+  "chose draft: that word in the first reading: absent": 4,
+  "chose draft: that word in the first reading: decoded row": 1,
+  "chose no side": 2
+ },
+ "endings, apart | the referee of H39 | by the decoded row": {
+  "decoded row has neither word: chose chain": 7,
+  "decoded row has neither word: chose draft": 3,
+  "decoded row has the chain's word: chose chain": 7,
+  "decoded row has the chain's word: chose draft": 1,
+  "decoded row has the chain's word: chose no side": 1,
+  "decoded row has the draft's word: chose chain": 2,
+  "decoded row has the draft's word: chose draft": 1,
+  "decoded row has the draft's word: chose no side": 1
+ },
+ "endings, apart | q4_german": {
+  "chose chain": 11,
+  "chose chain: that word in the first reading: 20 best only": 3,
+  "chose chain: that word in the first reading: absent": 5,
+  "chose chain: that word in the first reading: decoded row": 3,
+  "chose draft": 1,
+  "chose draft: that word in the first reading: absent": 1,
+  "chose no side": 11
+ },
+ "endings, apart | q4_german | by the decoded row": {
+  "decoded row has neither word: chose chain": 5,
+  "decoded row has neither word: chose draft": 1,
+  "decoded row has neither word: chose no side": 4,
+  "decoded row has the chain's word: chose chain": 3,
+  "decoded row has the chain's word: chose no side": 6,
+  "decoded row has the draft's word: chose chain": 3,
+  "decoded row has the draft's word: chose no side": 1
+ },
+ "endings, apart | q4_ink": {
+  "chose chain": 1,
+  "chose chain: that word in the first reading: decoded row": 1,
+  "chose no side": 22
+ },
+ "endings, apart | q4_ink | by the decoded row": {
+  "decoded row has neither word: chose no side": 10,
+  "decoded row has the chain's word: chose chain": 1,
+  "decoded row has the chain's word: chose no side": 8,
+  "decoded row has the draft's word: chose no side": 4
+ },
+ "others | the first reading": {
+  "first reading, the chain's word: 20 best only; the draft's word: absent": 3,
+  "first reading, the chain's word: 20 best only; the draft's word: decoded row": 1,
+  "first reading, the chain's word: absent; the draft's word: absent": 29,
+  "first reading, the chain's word: absent; the draft's word: decoded row": 2,
+  "first reading, the chain's word: decoded row; the draft's word: 20 best only": 3,
+  "first reading, the chain's word: decoded row; the draft's word: absent": 22,
+  "first reading, the chain's word: decoded row; the draft's word: decoded row": 2,
+  "row not located": 2
+ },
+ "others | the referee of H39": {
+  "chose chain": 46,
+  "chose chain: row not located": 2,
+  "chose chain: that word in the first reading: 20 best only": 4,
+  "chose chain: that word in the first reading: absent": 18,
+  "chose chain: that word in the first reading: decoded row": 22,
+  "chose draft": 13,
+  "chose draft: that word in the first reading: absent": 13,
+  "chose no side": 5
+ },
+ "others | the referee of H39 | by the decoded row": {
+  "decoded row has both words: chose chain": 2,
+  "decoded row has neither word: chose chain": 19,
+  "decoded row has neither word: chose draft": 9,
+  "decoded row has neither word: chose no side": 4,
+  "decoded row has the chain's word: chose chain": 20,
+  "decoded row has the chain's word: chose draft": 4,
+  "decoded row has the chain's word: chose no side": 1,
+  "decoded row has the draft's word: chose chain": 3
+ },
+ "others | q4_german": {
+  "chose chain": 26,
+  "chose chain: row not located": 1,
+  "chose chain: that word in the first reading: 20 best only": 2,
+  "chose chain: that word in the first reading: absent": 13,
+  "chose chain: that word in the first reading: decoded row": 10,
+  "chose draft": 3,
+  "chose draft: that word in the first reading: 20 best only": 1,
+  "chose draft: that word in the first reading: absent": 2,
+  "chose no side": 35
+ },
+ "others | q4_german | by the decoded row": {
+  "decoded row has both words: chose chain": 1,
+  "decoded row has both words: chose no side": 1,
+  "decoded row has neither word: chose chain": 15,
+  "decoded row has neither word: chose no side": 17,
+  "decoded row has the chain's word: chose chain": 9,
+  "decoded row has the chain's word: chose draft": 3,
+  "decoded row has the chain's word: chose no side": 13,
+  "decoded row has the draft's word: chose no side": 3
+ },
+ "others | q4_ink": {
+  "chose chain": 3,
+  "chose chain: that word in the first reading: absent": 2,
+  "chose chain: that word in the first reading: decoded row": 1,
+  "chose draft": 2,
+  "chose draft: that word in the first reading: 20 best only": 1,
+  "chose draft: that word in the first reading: absent": 1,
+  "chose no side": 59
+ },
+ "others | q4_ink | by the decoded row": {
+  "decoded row has both words: chose chain": 1,
+  "decoded row has both words: chose no side": 1,
+  "decoded row has neither word: chose chain": 2,
+  "decoded row has neither word: chose no side": 30,
+  "decoded row has the chain's word: chose draft": 2,
+  "decoded row has the chain's word: chose no side": 23,
+  "decoded row has the draft's word: chose no side": 3
+ }
+}

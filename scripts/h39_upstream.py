@@ -1,0 +1,100 @@
+#!/usr/bin/env python
+"""At the 135 development places of H39: was the word already in the first reading (the recogniser's decoded row)?
+
+    h39_upstream.py KEY GROUPS READINGS TAR [TAR ...] [--votes DIR] [--out JSON]
+
+KEY       the private scoring table of scripts/h39_exchange_score.py (item, packet, draft side, H39 answer, ...).
+GROUPS    the sender's table item<TAB>group<TAB>production (the bins 48 / 23 / 64 of the first report).
+READINGS  the folder of the first reading of the 1927 development pages: PHOTOGRAPH.json, a list `lines`, each with
+          `lm_text` (recogniser A1 decoded with the word-level language model built without 1927) and `nbest`.
+TAR       the private packets (dNN/items.tsv: item, kind, word A, word B, row with the place marked; dNN/locations.tsv).
+--votes   decrypted tables of another reader's arms (NAME.tsv, item<TAB>vote): the same split for their choices.
+
+The adviser's request (advice/adviser/59-h39/paired.md, 68-witness/host.md): within each bin, say whether the decoded
+upstream word already matched the final choice, where the row can be located.  A choice of the chain's word at a
+place where the first reading already had that word is the reading's own history, not a second witness.
+
+Prints counts and nothing else: no item, no word, no side."""
+import argparse, collections, csv, io, json, os, re, sys, tarfile
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from h39_exchange_score import read_key, read_votes, towards, SIDES  # noqa: E402
+
+
+def norm(w):
+    return re.sub(r"[^a-zäöüß]", "", w.lower())
+
+
+def words(t):
+    return [x for x in (norm(w) for w in (t or "").split()) if x]
+
+
+def located(row_text, lines, r):
+    """The row of the packet is line r of the first reading when no other line of the photograph shares more words with it."""
+    ctx = collections.Counter(words(row_text.replace("⟦?⟧", " ")))
+    ov = [sum((ctx & collections.Counter(words(ln.get("lm_text")))).values()) for ln in lines]
+    return 0 <= r < len(lines) and ov[r] > 0 and ov[r] == max(ov)
+
+
+def upstream(item, lines, r):
+    """Which of the two words the first reading has on the row: in the decoded row, else among its 20 best."""
+    a, b = norm(item["A"]), norm(item["B"]); ln = lines[r]; top = set(words(ln.get("lm_text")))
+    nb = set(w for x in ln.get("nbest") or [] for w in words(x if isinstance(x, str) else x[0] if isinstance(x, (list, tuple)) else x.get("text", "")))
+    return {s: ("decoded row" if w in top else "20 best only" if w in nb else "absent") for s, w in (("A", a), ("B", b))}
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("key"); ap.add_argument("groups"); ap.add_argument("readings"); ap.add_argument("tars", nargs="+")
+    ap.add_argument("--votes"); ap.add_argument("--out"); a = ap.parse_args()
+    key = read_key(a.key); items, loc = {}, {}
+    for t in a.tars:
+        with tarfile.open(t) as tf:
+            for n in tf.getnames():
+                if n.endswith("items.tsv"):
+                    for x in csv.reader(io.StringIO(tf.extractfile(n).read().decode("utf-8")), delimiter="\t"):
+                        items[x[0]] = dict(A=x[2], B=x[3], row=x[4])
+                elif n.endswith("locations.tsv"):
+                    rows = list(csv.reader(io.StringIO(tf.extractfile(n).read().decode("utf-8")), delimiter="\t")); h = rows[0]
+                    for x in rows[1:]:
+                        loc[x[h.index("item")]] = (x[h.index("photograph")], int(re.sub(r"\D", "", x[h.index("row")])))
+    assert set(items) == set(key) == set(loc), "the packets are not the 135 items of the key"
+    g = list(csv.reader(open(a.groups, encoding="utf-8"), delimiter="\t"))
+    bins = {r[0]: ("others" if r[1] != "endings" else "endings, apart" if len(r) > 2 and r[2] == "apart" else "endings, could share signs") for r in g[1:]}
+    arms = collections.OrderedDict(); arms["the referee of H39"] = {i: k["h39"] for i, k in key.items()}
+    if a.votes:
+        for f in sorted(os.listdir(a.votes)):
+            if f.endswith(".tsv"):
+                arms[f[:-4]] = read_votes(os.path.join(a.votes, f), key)
+    cache = {}; T = collections.OrderedDict(); place = collections.Counter(); up = {}
+    for i, k in key.items():
+        ph, r = loc[i]
+        if ph not in cache:
+            f = os.path.join(a.readings, ph + ".json"); cache[ph] = json.load(open(f, encoding="utf-8"))["lines"] if os.path.exists(f) else None
+        lines = cache[ph]; ok = lines is not None and located(items[i]["row"], lines, r); place["row located in the first reading" if ok else "row not located"] += 1
+        if ok:
+            u = upstream(items[i], lines, r); chain = "B" if k["draft"] == "A" else "A"
+            up[i] = dict(chain=u[chain], draft=u[k["draft"]])
+    print(f"places: {len(key)}; " + "; ".join(f"{k} {v}" for k, v in sorted(place.items())))
+    for b in ("all", "endings, could share signs", "endings, apart", "others"):
+        sel = [i for i in key if b == "all" or bins.get(i) == b]
+        c = collections.Counter(f"first reading, the chain's word: {up[i]['chain']}; the draft's word: {up[i]['draft']}" if i in up else "row not located" for i in sel)
+        T[f"{b} | the first reading"] = dict(sorted(c.items())); print(f"{b} ({len(sel)}) | " + "; ".join(f"{k} {v}" for k, v in sorted(c.items())))
+        for arm, votes in arms.items():
+            c = collections.Counter()
+            for i in sel:
+                side = towards(votes[i], key[i]); c[f"chose {side}"] += 1
+                if side != "no side":
+                    c[f"chose {side}: " + ("row not located" if i not in up else f"that word in the first reading: {up[i][side]}")] += 1
+            T[f"{b} | {arm}"] = dict(sorted(c.items())); print(f"{b} | {arm}: " + "; ".join(f"{k} {v}" for k, v in sorted(c.items())))
+            x = collections.Counter()          # the other way round: by which of the two words the decoded row has
+            for i in sel:
+                if i in up:
+                    has = [w for w in ("chain", "draft") if up[i][w] == "decoded row"]
+                    x[f"decoded row has {'both words' if len(has) == 2 else 'the ' + has[0] + chr(39) + 's word' if has else 'neither word'}: chose {towards(votes[i], key[i])}"] += 1
+            T[f"{b} | {arm} | by the decoded row"] = dict(sorted(x.items())); print(f"{b} | {arm} | by the decoded row: " + "; ".join(f"{k} {v}" for k, v in sorted(x.items())))
+    if a.out:
+        json.dump(T, open(a.out, "w"), indent=1)
+
+
+if __name__ == "__main__":
+    main()
