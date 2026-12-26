@@ -59,3 +59,20 @@ python -B crossover.py read --packet "$PACKET" --out "$FRESH"
 sha256sum "$FRESH/frozen.json" "$FRESH/seal.json" > "$FRESH/answers.sha256"
 python -B crossover.py replay --packet "$PACKET" --out "$FRESH"
 ```
+
+## Score only after replay
+
+```sh
+python -B crossover_eval.py --packet "$PACKET" --out "$FRESH" > counts.json
+```
+
+The scorer checks the frozen schedule and both answer hashes.
+Overlap is measured around the local HTTP requests. It establishes
+client concurrency only. The rounds include local request preparation
+and saving. Simulation checks 512 separate responses, identical offline
+replay, a corrupted final cache, all four decision thresholds, a retry,
+missing overlap and a synthetic pattern of known changes.
+
+```sh
+python -B -m unittest -q test_crossover test_crossover_eval test_serial_read test_serial_eval
+```
