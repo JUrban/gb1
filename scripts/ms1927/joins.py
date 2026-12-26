@@ -201,6 +201,9 @@ def cmd_score(a):
         qual.append(bool(known) and dec >= a.need and wrong <= a.max_wrong and sure == 0)
         print(f"   reader {i + 1}  qualifies: {'yes' if qual[-1] else 'no'} (known places decided {dec}, need {a.need}; wrong {wrong}, at most {a.max_wrong}; wrong at {a.sure} or more {sure}, none allowed)")
     ok = all(qual) and len(readers) > 1
+    exc = sum(1 for v in known.values() if v)                # known places whose order is not the rule's: without several, a reader who always took the rule's order would pass
+    if known and exc < 2:
+        print(f"   NOTE  the known places hold {exc} whose order is not the rule's: this panel cannot tell a reader from one that always takes the rule's order (the adviser's note 73-joins)")
     for pid, k in sorted(key.items()):
         p = places[k["place"]]; picks = [order_of(pid, r.get(pid, ("?", 0, ""))[0]) for r in readers]; certs = [r.get(pid, ("?", 0, ""))[1] for r in readers]
         for i, (o, c) in enumerate(zip(picks, certs)):

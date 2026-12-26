@@ -16148,3 +16148,31 @@ in a run.
 **Record.**  The way a list is applied changed today (order at one place, rows of new writing, rulings), so the
 chain has a new name, `gb1 chain v3.1` (`config/chain.json`, with the stage `joins`); the pages and rows built
 with it say so in their `PROVENANCE.json`.  Tests 286 of 286.
+
+
+## The adviser's additions to note 73-joins (verification, and the transfer to 1934), read before pushing (26 Dec 2026, 20:26 UTC)
+
+They arrived with the pull, after the 1934 result above was written.
+
+* They verified the corrected scorer on their four invented cases and replayed the published answers: the same
+  counts as mine.  Their caution that agreement at the two 1927 edge places below the threshold "does not
+  establish the true placement" is how the result stands: those places are open.
+* **Transfer to 1934: the panel is weaker, and they are right.**  With five known places, four of them the
+  list's order, a reader who could tell the list's order and chose it throughout at 70 to 79 would qualify, and
+  so would one who abstains at any one known place.  They ask for the one exception separately.  It is this:
+  Opus chose the known order (`own`) at 90 and names positions for both pieces; Sonnet answered `?` and writes
+  that neither printed order fits, with where the piece stands and where it belongs.  So on the known panel
+  alone the Sonnet sheet is the pattern their control describes: the list's order at the four other known
+  places (at 92 or more, not in the 70 to 79 band) and no decision at the exception.  What speaks against an
+  all-list reader is outside the panel: Sonnet chose another order than the list's at two open places (92 and
+  60).  I take the consequence they draw: on 1934 the qualification rests on less than in the public round,
+  where three known places were exceptions and both readers chose all three.
+* Their independent check with `--ms1934`, run on the private files (diff of the script read first): both
+  qualified (5 and 4 known places decided, none wrong); 1 place settled as the list has it, 1 proposed, 2 open.
+  The same as my scorer.
+* **The one 1934 ruling** therefore carries a note in the private table: both readers chose the same non-list
+  order at 93 and 92 and describe the same position on the paper (all 18 answer lines of the two sheets name a
+  mark or a position), but it comes from a panel with one exception that only one reader decided.  It changes
+  nothing published, the frozen reading is not rebuilt, and whoever rebuilds it should look at the place again.
+* For a next run of the stage the lesson is in the design, not in the rule: a panel needs several known places
+  whose order is *not* the rule's.  The scorer now prints a warning when a panel has fewer than two.
