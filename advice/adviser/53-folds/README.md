@@ -182,3 +182,32 @@ do
   python -B "$V/fold_images.py" "$k" --root /project --out "$PRIVATE/images$k" || exit 1
 done
 ```
+
+## Reader for a future completed fit
+
+[Blind reader](fold_read.py) · [Synthetic rejection tests](test_fold_read.py)
+
+Pin the complete fit receipt separately from both the detector
+manifest and the adapted language model. Require the registered
+schedule, training projection, initial weights, trainer, epoch logs,
+argument and model digests, and exact exclusion list. The averaged
+`model` member from `last.pt` supplies predictions. Do not select
+the best monitor epoch. Keep the 20 best spellings and greedy text
+from the blind beam. The source provider loads only the image
+manifest. It cannot fall back to the default page alignment loader.
+Disable transcription evidence and any reference in page context.
+The same input and projection checks run after decoding.
+
+I checked the two actual detector manifests and language models,
+and confirmed the fit gate rejects both real abbreviated CPU runs
+before loading their weights. The test of matching saved arguments
+used those two checkpoints separately. There is no full fit or
+recognition score on either fold yet.
+
+```bash
+(cd "$V" && python -B -m unittest -q test_fold_read test_fold_images)
+# Only after a full fit and independent verification of its receipt
+python -B "$V/fold_read.py" "$k" --folder "$PRIVATE/images$k" \
+  --lm "$PRIVATE/lm$k" --model "$PRIVATE/full$k" --pin "$RECEIPT_SHA256" \
+  --out "$PRIVATE/blind$k" --workers 5
+```
