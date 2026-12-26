@@ -1,0 +1,172 @@
+{
+  "scores": {
+    "different": {
+      "both": {
+        "common": 16,
+        "common_net": 2,
+        "matrix": [
+          [
+            10,
+            0,
+            0,
+            3
+          ],
+          [
+            2,
+            4,
+            0,
+            5
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            11,
+            4,
+            0,
+            12
+          ]
+        ],
+        "n": 51,
+        "overall_net": 10
+      },
+      "failures": {},
+      "forward": {
+        "common": 49,
+        "common_net": 5,
+        "matrix": [
+          [
+            18,
+            7,
+            0,
+            0
+          ],
+          [
+            12,
+            12,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            0
+          ]
+        ],
+        "n": 51,
+        "overall_net": 6
+      },
+      "opposite_word": {
+        "gallery": 26,
+        "target": 19
+      },
+      "order": [
+        "primary",
+        "secondary",
+        "other",
+        "unresolved"
+      ]
+    },
+    "part": {
+      "both": {
+        "common": 20,
+        "common_net": 4,
+        "matrix": [
+          [
+            12,
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            4,
+            0,
+            2
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            1,
+            0,
+            5
+          ]
+        ],
+        "n": 30,
+        "overall_net": 6
+      },
+      "failures": {},
+      "forward": {
+        "common": 30,
+        "common_net": 5,
+        "matrix": [
+          [
+            15,
+            1,
+            0,
+            0
+          ],
+          [
+            6,
+            8,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ]
+        ],
+        "n": 30,
+        "overall_net": 5
+      },
+      "opposite_word": {
+        "gallery": 8,
+        "target": 7
+      },
+      "order": [
+        "primary",
+        "secondary",
+        "other",
+        "unresolved"
+      ]
+    }
+  },
+  "usage": {
+    "gallery": {
+      "generated": 1977,
+      "prompt": 129200,
+      "requests": 162,
+      "unique": 158
+    },
+    "target": {
+      "generated": 1963,
+      "prompt": 190112,
+      "requests": 162,
+      "unique": 162
+    }
+  }
+}
