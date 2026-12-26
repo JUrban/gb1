@@ -859,7 +859,7 @@ def cmd_third_doubts(a):
     import alignfmt
     import formula_check as FC
     from formulas import fnorm, macros_of, expand
-    lists, ED = third_lists(a.out, a.dirs); T = collections.Counter(); doubts = []
+    lists, ED = third_lists(a.out, a.dirs); T = collections.Counter(); doubts = []; three = []
     diff = {(r["name"], r["row"]): r for r in json.load(open(f"{a.src}/differing.json", encoding="utf-8"))}
     M = macros_of(open(f"{HERE}/PB-MathLog27-30.tex", encoding="utf-8").read())
     for r in json.load(open(f"{a.out}/third.json", encoding="utf-8")):
@@ -885,11 +885,14 @@ def cmd_third_doubts(a):
             T[("formulas the first reader typed otherwise", st)] += 1
             if st.startswith("both readers"):
                 doubts.append(dict(page=r["page"], row=lid, transcription=d["transcription"], first=d["third"], second=f[2]))
+            elif st == "three readings":                # neither reader has the transcription's formula, and they differ: open
+                three.append(dict(page=r["page"], row=lid, transcription=d["transcription"], first=d["third"], second=f[2]))
     judged = {(j["page"], j["row"]): j for j in json.load(open(a.judged, encoding="utf-8"))} if getattr(a, "judged", None) else {}
     for d in doubts:                                    # what a look at the place showed, where somebody looked (a hand-kept file)
         j = judged.get((d["page"], d["row"]), {})
         d["kind"] = j.get("kind", "not sorted"); d["seen"] = j.get("seen", ""); d["looked_at"] = bool(j.get("looked_at"))
     json.dump(doubts, open(f"{a.out}/doubts.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    json.dump(three, open(f"{a.out}/three_readings.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     if getattr(a, "dest", None):
         json.dump(dict(readers=a.by.split(","), rows_read=sum(1 for r in json.load(open(f"{a.src}/third.json", encoding="utf-8")) if r["kind"] == "transcribed"), places=doubts),
                   open(a.dest, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

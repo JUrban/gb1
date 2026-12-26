@@ -544,3 +544,17 @@ the transcription, about one in nine; on the hidden control rows of the second p
 were not read this way are the 18 that could not be scored, the six test pages, rows with struck or doubtful
 tokens or an unsure alignment, and the 87 earlier control rows.
 
+**6 more places where neither reader typed the transcription's formula and the two differ.**  I have not looked
+at them.  From the typed forms alone, five are the same signs typed three ways (the stroke of page 9 as a vertical
+bar or a slash; several formulas at one mark, of which the first reader typed only the first), and one is a
+letter read three ways (page 123 row 18).
+
+| page | row | transcription | first reader | second reader |
+|---|---|---|---|---|
+| 9 | 10 | `\overline{A}\lor \overline{B} A\, \vert \,B \overline{A}` | `\overline{A} \lor \overline{B}` | `\overline{A} \lor \overline{B} \quad A/B \quad \overline{A}` |
+| 9 | 11 | `A \vert B\, {\Big \vert} A \vert B` | `A \circ B` | `A/B \,\big/\, A/B` |
+| 9 | 12 | `A \vert A {\Big \vert} \,B \vert B` | `A/A / B/B` | `A/A \,\big/\, B/B` |
+| 9 | 13 | `A {\Big \vert} \,B \vert B` | `A / B/B` | `A \,\big/\, B/B` |
+| 81 | 18 | `{\it Zw}(x,y,z).{\it Kg}(x,y;u,v)` | `Zw(x,y,z)` | `Zw(x,y,z). \quad Kg(x,y;u,v)` |
+| 123 | 18 | `\sim F(x,y)\,A(x,y)` | `\sim \mathfrak{F}_{(x,y)} A(x,y)` | `\sim f_{(x,y)} A(x,y)` |
+

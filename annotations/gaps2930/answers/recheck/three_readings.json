@@ -1,0 +1,44 @@
+[
+ {
+  "page": 9,
+  "row": 10,
+  "transcription": "\\overline{A}\\lor \\overline{B} A\\, \\vert \\,B \\overline{A}",
+  "first": "$\\overline{A} \\lor \\overline{B}$",
+  "second": "$\\overline{A} \\lor \\overline{B} \\quad A/B \\quad \\overline{A}$"
+ },
+ {
+  "page": 9,
+  "row": 11,
+  "transcription": "A \\vert B\\, {\\Big \\vert} A \\vert B",
+  "first": "$A \\circ B$",
+  "second": "$A/B \\,\\big/\\, A/B$"
+ },
+ {
+  "page": 9,
+  "row": 12,
+  "transcription": "A \\vert A {\\Big \\vert} \\,B \\vert B",
+  "first": "$A/A / B/B$",
+  "second": "$A/A \\,\\big/\\, B/B$"
+ },
+ {
+  "page": 9,
+  "row": 13,
+  "transcription": "A {\\Big \\vert} \\,B \\vert B",
+  "first": "$A / B/B$",
+  "second": "$A \\,\\big/\\, B/B$"
+ },
+ {
+  "page": 81,
+  "row": 18,
+  "transcription": "{\\it Zw}(x,y,z).{\\it Kg}(x,y;u,v)",
+  "first": "$Zw(x,y,z)$",
+  "second": "$Zw(x,y,z). \\quad Kg(x,y;u,v)$"
+ },
+ {
+  "page": 123,
+  "row": 18,
+  "transcription": "\\sim F(x,y)\\,A(x,y)",
+  "first": "$\\sim \\mathfrak{F}_{(x,y)} A(x,y)$",
+  "second": "$\\sim f_{(x,y)} A(x,y)$"
+ }
+]
