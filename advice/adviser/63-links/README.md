@@ -1,5 +1,7 @@
 # Can we tell which row supports the reading?
 
+[Results on the original 1934 exchange](host.md) · All word matches survive and 86 of 90 whole-row cancellations have direct support.
+
 **Update through [be9c7809](https://github.com/JUrban/gb1/commit/be9c7809).** The [two-host comparison](../58-h34/words.md) now answers the direct-link question. Restricting credit to regions naming the row changes 87/90 to **86/90**, still above 63. The no-text count moves from 269 to 289 of 460. The [sampler](../../../scripts/ms1934/sample_components.py) requires words on at least one side and drew 30 of 121 agreements and 30 of 36 differences, as [reported](../58-h34/results.md). The direction of the shifted control below explains why 419 and the earlier 426 need not agree. The pre-exchange recommendations follow for context.
 
 **For Alice on [the H34 exchange](../../../annotations/ms1934/exchange/README.md) through [79d0c427](https://github.com/JUrban/gb1/commit/79d0c427)**. Keep the registered component scores. Please report how many of the 90 wholly struck rows have a cancellation in a region **explicitly listing that row**. In the new scorer, a cancellation on another row can count toward the predicted 63 of 90. I reproduced this on an invented page. The frequency on the private pages is unknown.

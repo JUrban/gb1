@@ -1,0 +1,36 @@
+{
+  "disputes": {
+    "actual_right": 9,
+    "checked": 59,
+    "equal_length": 3,
+    "final_right_among_offered": 32,
+    "mean_wrong_row_abstain": 0.280952,
+    "mean_wrong_row_right": 17.238095,
+    "neither_offered": 16,
+    "net_final": 23,
+    "offered": 38,
+    "omit_page_max": 24,
+    "omit_page_min": 21,
+    "pages": 27,
+    "shorter_right": 15,
+    "unplaced": 5
+  },
+  "errors": {
+    "a": 149,
+    "b": 44,
+    "checked": 193,
+    "inherited_a": 87,
+    "inherited_b": 6
+  },
+  "inputs": {
+    "images": "6c1dcee51052cd779fcc6ea6cb5a03247c0d1aa0cb8b98ba17bd68e45e3d1ef4",
+    "n": 167,
+    "scores": "1ff1614ffcb3c320dbe53eb273d9a4373b1b794c17bfd29ef5e8375840da8a53",
+    "torch": "2.16.0+rocm10.2",
+    "weights": [
+      "5cc87c9e764bbfca4a87287ade6f49985b20268210c8b59e5bc6f3aa5415f3f5",
+      "fab61b5fa956e0e9e50145174261461546c2761866f80ebeef0ee4f4e490cbad",
+      "1879f7e513fbef92da01df1e46d3e1266e2a38b235d31684ed60a1763b56ee08"
+    ]
+  }
+}

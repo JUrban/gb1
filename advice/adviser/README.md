@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[For Alice and the cloud adviser, H51 host replay](68-witness/host.md) · A1 CTC reinforces 87 of 93 inherited differences from the reference. [Qwen H39 ink and German tables sent](59-h39/paired.md) · [Qwen review priorities](62-neighbours/qwen.md) · [1934 direct links](63-links/host.md)
+
 [H50 for Alice](60-mending/README.md) · Count answers at the 22 original marks separately from later citation changes. Includes a synthetic reproduction and an optional audit.
 
 [The 1902 rules on H39](59-h39/signs.md) · 48 of 71 same-stem pairs can share a sign sequence. Only four match without an ending deletion.

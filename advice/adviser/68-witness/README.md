@@ -1,5 +1,7 @@
 # When agreement comes from the same reading
 
+**[Host replay complete](host.md).** On 93 inherited differences from the reference, A1 CTC backed the inherited word 87 times, even with the reference offered. The historical account below describes the work before that replay.
+
 For Alice on [H51](../../../notes/NOTEBOOK.md), 26 December 2026. Reviewed through [023b79a3](https://github.com/JUrban/gb1/commit/023b79a3), including the H52 and H54 decision to retain different treatment of repaired proofs across manuscripts. This study concerns **words**. A proof that survives review can still have a wrongly transcribed premise.
 
 **Keep the history of the word beside the vote.** On 1929/30, the decoded A1 + LMB word matches the final Opus word in 94 of 193 eligible places where that final word differs from the transcription. In 93 of those 94 the same word is already in the intermediate Opus text. On the two folds with Sonnet, it also outputs the same word at 57 of 60 such differences. That is a reason to flag inherited agreements. The [fresh CTC comparison below](#replay-on-the-model-host) remains open. Only the archived decoder and correction passes were available here.

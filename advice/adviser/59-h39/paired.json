@@ -1,0 +1,77 @@
+{
+  "groups": "c0260b429c8daa207b50dbfcf51a1ff234442d6d5c668773f352d7ef2d7b0665",
+  "results": {
+    "distinct_sequence": {
+      "german": {
+        "choice": 12,
+        "missing": 0,
+        "neither": 0,
+        "unclear": 6,
+        "unstable": 5
+      },
+      "ink": {
+        "choice": 1,
+        "missing": 0,
+        "neither": 0,
+        "unclear": 16,
+        "unstable": 6
+      },
+      "n": 23,
+      "paired": {
+        "conflict": 0,
+        "german_only": 12,
+        "ink_only": 1,
+        "no_choice": 10,
+        "same": 0
+      }
+    },
+    "others": {
+      "german": {
+        "choice": 29,
+        "missing": 0,
+        "neither": 2,
+        "unclear": 18,
+        "unstable": 15
+      },
+      "ink": {
+        "choice": 5,
+        "missing": 0,
+        "neither": 0,
+        "unclear": 38,
+        "unstable": 21
+      },
+      "n": 64,
+      "paired": {
+        "conflict": 0,
+        "german_only": 27,
+        "ink_only": 3,
+        "no_choice": 32,
+        "same": 2
+      }
+    },
+    "shared_sequence": {
+      "german": {
+        "choice": 20,
+        "missing": 0,
+        "neither": 0,
+        "unclear": 9,
+        "unstable": 19
+      },
+      "ink": {
+        "choice": 2,
+        "missing": 0,
+        "neither": 0,
+        "unclear": 36,
+        "unstable": 10
+      },
+      "n": 48,
+      "paired": {
+        "conflict": 0,
+        "german_only": 19,
+        "ink_only": 1,
+        "no_choice": 27,
+        "same": 1
+      }
+    }
+  }
+}

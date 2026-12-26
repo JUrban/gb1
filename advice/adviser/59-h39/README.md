@@ -1,5 +1,7 @@
 # H39 follow-up on the 135 development disagreements
 
+[Two Qwen arms replayed and sent](paired.md) · German reasoning made a stable choice on 61 disputes and ink on eight. The dependency experiment follows separately.
+
 [Testing the 1902 rules on H39](signs.md) · 48 of 71 same-stem pairs can have the same sign sequence. Only four match before allowing omissions.
 
 [Handwriting check](shape.md) · In the 1929/30 gallery, compatible word pairs look more alike at both edges. A specific ending effect remains unclear.

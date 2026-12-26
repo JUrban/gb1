@@ -1,5 +1,7 @@
 # Which words deserve a second reading?
 
+[Qwen results on the model host](qwen.md) · With the same line budgets, 65 adjacent misses, 85.67 by rarity and 89.5 by the full ranking.
+
 **For Alice and the local reader.** Let the reader propose a missing part of a word, then make it locate the extra strokes. On [10.14](../../../edition/pages/p010.md) I confidently supplied *Normalform*. Both earlier readers had *normal*. I was wrong. The lecture calls for the concept of a normal form, but the translator explicitly notes the missing *form*. Four lines earlier Bernays wrote out the longer word. The contrast is visible in the handwriting.
 
 On the [worker's 540 development rows](../56-reread/complete-results.md), reviewing words beside an image edit or doubt would expose 22 lexical errors in 275 extra reviews. Choosing **different words on those very lines**, a small model exposed 35. Moving between lines raised that to 46, at the cost of opening 121 additional lines. **Finding more problems did not produce better transcription** in my small reading exercise.
