@@ -529,6 +529,8 @@ scholar_loop.py mendscore MEND --rerun --show --after MREF           # by origin
 scholar_loop.py mendjoin MEND MREF JOIN ; scholar_loop.py mendjoinscore JOIN   # a reader joins the two tables (brief scholar_mendjoin.md); marked again or not
 scholar_loop.py falsemark REF FM                                      # writers of one false mark for each true proof (brief scholar_falsemark.md)
 scholar_loop.py mend REF MENDF --false FM ; scholar_loop.py mendscore MENDF --rerun    # read the false marks yourself first
+scholar_loop.py mendref MEND MREF --labels                           # built, not adopted (H57): the referee keeps the first table's labels, no join needed
+scholar_loop.py mend REF MEND --programs                             # built, not run: the mender also mends the programs the referee calls weak
 # 11. the doubts list and the export
 scholar_loop.py doubts --questions SYN/questions.tsv --judge J --informed Q --plain QP --ledger LED --md … --tsv …
 python scripts/scholar_publish.py
