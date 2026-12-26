@@ -29,7 +29,8 @@ unclosed here-document.
 2. For each marked formula: is it well formed as typed?  Does it say what the sentence around it says?  Do its
    letters, indices and brackets agree with the same formula elsewhere on the page?  Does the step of the
    derivation go through with it?
-3. Decide: `keep` (it can stand) or `change` (it cannot; give the formula the page needs, in full).  Do not change
+3. Decide: `keep` (it can stand), `change` (it cannot; give the formula the page needs, in full) or `open` (the
+   text does not settle it; give the typed formula and name the other reading in your note).  Do not change
    a formula because another would be more usual or more elegant: only where the page as it stands is wrong with
    it.  A writer can slip, and you cannot see the ink: give a low certainty where the text does not force the
    change.
@@ -41,7 +42,7 @@ Two ways of typing the same formula are not a change (`\to` or `\rightarrow`, sp
 
 `pageNNN/formulas.tsv`, tab-separated, one line for **every** numbered formula of the page, no header:
 
-    r12.1<TAB>keep or change<TAB>the formula (in $…$; with keep, as typed)<TAB>certainty<TAB>-<TAB>argument
+    r12.1<TAB>keep, change or open<TAB>the formula (in $…$; with keep and open, as typed)<TAB>certainty<TAB>-<TAB>argument
 
 * `certainty` 0 to 100: your probability that the formula in your line is what the manuscript has.
 * `argument`: what the page needs at this place and whether the formula gives it (one sentence).

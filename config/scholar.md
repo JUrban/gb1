@@ -40,7 +40,10 @@ helpers of your own (no sub-agents).  Never leave a command waiting for input; n
    something other than what was typed, look in the ink for exactly that sign.
 4. **Decide.**
    * `keep`: the formula as typed is what the ink has.
-   * `change`: the ink has another formula.  Give it in full.  A change needs ink: name the stroke you saw.
+   * `change`: the ink has another formula.  Give it in full.  A change needs ink: name the stroke you saw, and
+     say what you would have seen had the typed formula been right.
+   * `open`: ink and argument together do not settle it.  Give the typed formula, and in your note the other
+     reading and what speaks for each.  This is a full answer; do not force a decision.
 
 **The mathematics may choose between readings that the ink allows.  It may not put on the page what the ink does
 not show.**  Where the writer's hand leaves two signs open (his B and C, a and u, a bar that may be a stroke of the
@@ -55,7 +58,7 @@ Type in the style of the marked rows.  Formulas in the expert's rows may be type
 
 `pageNNN/formulas.tsv`, tab-separated, one line for **every** numbered formula of the page, no header:
 
-    r12.1<TAB>keep or change<TAB>the formula (in $…$; with keep, as typed)<TAB>certainty<TAB>ink<TAB>argument
+    r12.1<TAB>keep, change or open<TAB>the formula (in $…$; with keep and open, as typed)<TAB>certainty<TAB>ink<TAB>argument
 
 * `certainty` 0 to 100: your probability that the formula in your line is what Bernays wrote.
 * `ink`: what you saw at the place that decides (one sentence).

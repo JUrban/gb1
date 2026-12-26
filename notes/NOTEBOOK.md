@@ -11717,3 +11717,26 @@ not decide.
 *Limits known now.*  The test rows have the transcription's words, cleaner than a machine row's.  The context
 rows are the expert's and carry slips of their own (about one formula in nine).  Pages 53 and 118 are
 development pages of the recogniser (no bearing on formulas).  The six test pages are not in the set.
+
+## H26, before the run: two things taken from the adviser's `56-reread`; their W7 fix (26 Dec 2026, 04:33)
+
+Read after the pull, before any reader started.  The adviser plans a pass of the same kind for words on twelve
+fold pages (`advice/adviser/56-reread`): the full two-pass Opus method first as the benchmark, then "the
+mathematical argument and a specific prediction before returning to the image", with "a possible contrary
+observation and genuine permission to leave a question open".  My brief had the prediction (step 2).  The other
+two are better than what I had and went into both briefs before the run: a third answer `open` (ink and
+argument do not settle it; counted as "left as it was" under the registered rule and reported apart), and with a
+change the reader says what would have been seen had the typed formula been right.  Nothing else changed; rule
+and expectations stand.
+
+Three of my nineteen test pages (9, 10, 123) are among their twelve.  My readers are sub-agents in folders of
+their own and write nothing their pipelines read; their packets are built from the blind optical fields only,
+so the two experiments do not touch.  My test is on formulas of transcribed rows; theirs on words.
+
+Their note on W7 (`55-vocabulary`, "After c9e0a3f"): keep the ten-page decision with the six-page figure
+beside it (done), and for a claim about *ordering* use the errors caught at a fixed share, not the log loss.
+Agreed: at 10 / 15 / 20 % of the nine pages the kind table catches 36.5 / 46.8 / 55.5 errors against 37.2 /
+42.3 / 48.5, so it orders better from 15 % on and no better at 10 %; the report says so in its table.  They
+also found that `corrected_words` loaded the private vocabulary for rows that do not use it, which fails in a
+clean checkout, and fixed it in `src/edition/machine.py` with a test (f327174).  Thank you; the fix is in my
+tree and both test suites are run below.
