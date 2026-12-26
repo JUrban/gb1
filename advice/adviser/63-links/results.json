@@ -1,0 +1,243 @@
+{
+  "archive": {
+    "move_final": {
+      "after": 1746,
+      "before": 1893,
+      "gain": 0,
+      "loss": 147,
+      "matched": 1893,
+      "pairs": 167,
+      "tie": 20
+    },
+    "move_ref": {
+      "after": 1941,
+      "before": 2111,
+      "gain": 0,
+      "loss": 170,
+      "matched": 2111,
+      "pairs": 170,
+      "tie": 0
+    },
+    "ordered_final": {
+      "affected": 0,
+      "components": 206,
+      "direct": 1988,
+      "indirect_mandatory": 0,
+      "loss": 0,
+      "mandatory": 1984,
+      "matched": 1988,
+      "retained": 2216,
+      "words": 2169
+    },
+    "ordered_initial": {
+      "affected": 0,
+      "components": 206,
+      "direct": 1706,
+      "indirect_mandatory": 0,
+      "loss": 0,
+      "mandatory": 1703,
+      "matched": 1706,
+      "retained": 2216,
+      "words": 2172
+    },
+    "ordered_optical_to_ink": {
+      "gain_to_gain": 132,
+      "loss_to_loss": 8,
+      "tie_to_tie": 66
+    },
+    "ordered_strict": {
+      "affected": 0,
+      "components": 206,
+      "direct": 1916,
+      "indirect_mandatory": 0,
+      "loss": 0,
+      "mandatory": 1913,
+      "matched": 1916,
+      "retained": 2216,
+      "words": 2173
+    },
+    "pool": {
+      "archive": 540,
+      "pages": 51,
+      "pairs": 206,
+      "unpaired": 128
+    },
+    "reverse_final": {
+      "affected": 3,
+      "components": 206,
+      "direct": 1336,
+      "indirect_mandatory": 16,
+      "loss": 4,
+      "mandatory": 1229,
+      "matched": 1340,
+      "retained": 2216,
+      "words": 2169
+    },
+    "reverse_initial": {
+      "affected": 4,
+      "components": 206,
+      "direct": 1171,
+      "indirect_mandatory": 20,
+      "loss": 5,
+      "mandatory": 1091,
+      "matched": 1176,
+      "retained": 2216,
+      "words": 2172
+    },
+    "reverse_optical_to_ink": {
+      "gain_to_gain": 103,
+      "loss_to_loss": 5,
+      "loss_to_tie": 1,
+      "tie_to_gain": 1,
+      "tie_to_tie": 96
+    },
+    "reverse_strict": {
+      "affected": 5,
+      "components": 206,
+      "direct": 1299,
+      "indirect_mandatory": 22,
+      "loss": 6,
+      "mandatory": 1208,
+      "matched": 1305,
+      "retained": 2216,
+      "words": 2173
+    }
+  },
+  "invented": {
+    "joined_same_ordered": {
+      "cancelled": 1,
+      "direct_cancelled": 0,
+      "direct_pairs": 2,
+      "exact": 2,
+      "exact_direct": 2,
+      "formula_pairs": 2,
+      "words": 4,
+      "words_direct": 4,
+      "words_forced_indirect": 0
+    },
+    "joined_same_reverse": {
+      "cancelled": 1,
+      "direct_cancelled": 0,
+      "direct_pairs": 0,
+      "exact": 0,
+      "exact_direct": 0,
+      "formula_pairs": 2,
+      "words": 2,
+      "words_direct": 2,
+      "words_forced_indirect": 0
+    },
+    "joined_swapped_ordered": {
+      "cancelled": 1,
+      "direct_cancelled": 0,
+      "direct_pairs": 2,
+      "exact": 0,
+      "exact_direct": 0,
+      "formula_pairs": 2,
+      "words": 2,
+      "words_direct": 2,
+      "words_forced_indirect": 0
+    },
+    "joined_swapped_reverse": {
+      "cancelled": 1,
+      "direct_cancelled": 0,
+      "direct_pairs": 0,
+      "exact": 2,
+      "exact_direct": 0,
+      "formula_pairs": 2,
+      "words": 4,
+      "words_direct": 1,
+      "words_forced_indirect": 4
+    },
+    "separate_same_ordered": {
+      "cancelled": 0,
+      "direct_cancelled": 0,
+      "direct_pairs": 2,
+      "exact": 2,
+      "exact_direct": 2,
+      "formula_pairs": 2,
+      "words": 4,
+      "words_direct": 4,
+      "words_forced_indirect": 0
+    },
+    "separate_same_reverse": {
+      "cancelled": 0,
+      "direct_cancelled": 0,
+      "direct_pairs": 2,
+      "exact": 2,
+      "exact_direct": 2,
+      "formula_pairs": 2,
+      "words": 4,
+      "words_direct": 4,
+      "words_forced_indirect": 0
+    },
+    "separate_swapped_ordered": {
+      "cancelled": 0,
+      "direct_cancelled": 0,
+      "direct_pairs": 2,
+      "exact": 0,
+      "exact_direct": 0,
+      "formula_pairs": 2,
+      "words": 2,
+      "words_direct": 2,
+      "words_forced_indirect": 0
+    },
+    "separate_swapped_reverse": {
+      "cancelled": 0,
+      "direct_cancelled": 0,
+      "direct_pairs": 2,
+      "exact": 0,
+      "exact_direct": 0,
+      "formula_pairs": 2,
+      "words": 2,
+      "words_direct": 2,
+      "words_forced_indirect": 0
+    }
+  },
+  "inventory": {
+    "alice_61": {
+      "components": 1821,
+      "eligible": 518,
+      "literal": 289,
+      "many": 55,
+      "many_rows": 171,
+      "matched": 3371,
+      "max_indirect_cancellations": 116,
+      "min_wordless_literal": 241,
+      "pages": 61,
+      "retained": 4377,
+      "rows": 2204,
+      "shifted": 426,
+      "word_exact": 48
+    },
+    "all": {
+      "components": 1857,
+      "eligible": 526,
+      "literal": 295,
+      "many": 57,
+      "many_rows": 175,
+      "matched": 3404,
+      "max_indirect_cancellations": 118,
+      "min_wordless_literal": 247,
+      "pages": 63,
+      "retained": 4415,
+      "rows": 2263,
+      "shifted": 431,
+      "word_exact": 48
+    },
+    "outside_all_repeats": {
+      "components": 1546,
+      "eligible": 440,
+      "literal": 235,
+      "many": 44,
+      "many_rows": 149,
+      "matched": 3020,
+      "max_indirect_cancellations": 105,
+      "min_wordless_literal": 192,
+      "pages": 54,
+      "retained": 3905,
+      "rows": 1895,
+      "shifted": 371,
+      "word_exact": 43
+    }
+  }
+}
