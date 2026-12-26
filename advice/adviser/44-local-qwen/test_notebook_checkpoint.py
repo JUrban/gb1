@@ -1,7 +1,7 @@
 """Synthetic identifiers and digests only."""
 from unittest import TestCase
 
-from notebook_checkpoint import prefix, summary, order
+from notebook_checkpoint import initial_1934, prefix, summary, order
 
 
 class Prefix(TestCase):
@@ -14,6 +14,16 @@ class Prefix(TestCase):
         self.assertFalse(any("context" in k for k in names))
         with self.assertRaises(ValueError):
             prefix(order()[:-1])
+
+    def test_initial_scope(self):
+        names = initial_1934(order())
+        self.assertEqual(sum(map(len, names.values())), 317)
+        self.assertEqual(len(names), 6)
+        self.assertTrue(all("1927" not in k and "context" not in k for k in names))
+        self.assertEqual(names["astra-1934-v1"], names["q4-1934-v1-strict"])
+        self.assertEqual(names["a1c-1934-v1"][0], "settings")
+        with self.assertRaises(ValueError):
+            initial_1934(reversed(order()))
 
     def test_prefix_stability(self):
         units = {"run": ["A", "B"]}

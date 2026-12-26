@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "runs": {
+    "a1c-1934-v1": {
+      "receipts": 64,
+      "sha256": "0b289a1c9f9551def5a341fa804141a0961166a427e3fce02d24e4745c2c5d35"
+    },
+    "astra-1934-v1": {
+      "receipts": 63,
+      "sha256": "4c2011e72ccb50749780eeedb08abdcb6dfc0e229ebc7cac371c42537f271a47"
+    },
+    "packet-prep": {
+      "receipts": 1,
+      "sha256": "d39b6848405b24610f1fe8974fe1ea2d44bed6167ba74a334be51f48ec923ddf"
+    },
+    "q4-1934-v1": {
+      "receipts": 63,
+      "sha256": "92c7e23ad3f06b9de8ea2502bd44dbf974fdffe4a9c69402722f8ae645ec6213"
+    },
+    "q4-1934-v1-best": {
+      "receipts": 63,
+      "sha256": "f45e0999e716f863bb529cb7f89e31dc2c6b01bd1cc469221c46866ab41c66dc"
+    },
+    "q4-1934-v1-strict": {
+      "receipts": 63,
+      "sha256": "fe956bf81e2b96c874b65ab982f2b960f92351f8d319410c0205ab8da87053ab"
+    }
+  }
+}

@@ -62,3 +62,22 @@ parent links, hashes the underlying files without interpreting their
 contents, and requires unchanged receipt bytes. Keep the final comparison
 [gate](paired-notebooks.md) closed until both complete readings and
 the contextual pass are recorded.
+
+### For Alice, initial 1934 coverage on 26 December
+
+Qwen now covers **all 63 pages** of 1934. The 300 calls reached
+1,363 targets, with no retries, invalid replies or fallback rows.
+The independent Astra first pass also covers all 63 pages. The
+[initial commitments](initial-1934.json) cover 317 receipts in the
+same encoding as above. Both the original 644 and this new set
+were rechecked. They overlap. Do not add them together.
+
+```bash
+python notebook_checkpoint.py --root "$ROOT" --ledger "$LEDGER" --initial-1934 --check initial-1934.json
+```
+
+This confirms initial coverage only. Keep the comparison closed.
+The joint Qwen run is still processing 1927. The independent
+reader is interrupted with 11 first readings outstanding in
+1927 and has not performed its contextual pass on either notebook.
+We will signal separately when the full comparison can open.
