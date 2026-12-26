@@ -1,6 +1,6 @@
 # The scholar loop: meaning and ink, with a calculation between them
 
-*26 December 2026.  Experiments H35 to H56 of `notes/NOTEBOOK.md`.  Model of every reader: `claude-opus-5-6`,
+*26 December 2026.  Experiments H35 to H57 of `notes/NOTEBOOK.md`.  Model of every reader: `claude-opus-5-6`,
 run as a sub-agent with one folder, no network; from H49 on some readers are `claude-sonnet-5-6`, named where
 they are used.  Products: `annotations/scholar_loop/` (1927 notebook and
 1929/30 lecture; the 1934 manuscript stays private, counts only).*
@@ -40,6 +40,7 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Does mending carry over to the other two manuscripts? | Not in one round.  35 marked steps in 13 proofs: 34 answered by a change, 226 checks pass, none of the mended proofs is called *does not stand*; but a Sonnet referee marks 5 of the 35 again (4 for the same matter) and 18 steps that had no mark.  By the rule set beforehand (at most 4) the tables of 1927 and 1934 keep the proofs as handed in. | H52 |
 | Does the mending of 1929/30 hold before a referee of the other model? | Yes.  A Sonnet referee on the same twelve mended proofs marks none of the 8 planted steps again and 1 of the 22 marks, for another matter; it marks 14 steps that had none. | H54 |
 | Does a second round close what the first left? | Mostly, and not by the bound set beforehand.  Every mark of the referee of the once-mended proofs handed back, 29 in 10 proofs: all answered by a change, 240 checks pass, no proof is called *does not stand*; a new Sonnet referee lets 26 follow and marks 3 again, all in two proofs of 1934, and finds 4 new ones.  1929/30 and 1927: 0 of 14 come back, all six proofs settled.  The bound was 2 for the three manuscripts together, so two rounds are not made the standard and the tables stay. | H56 |
+| Can the join of two referees' tables be had without a reader? | By giving the referee the first table's labels, yes: all 16 marks of four proofs are found by the script (2 of 16 without the labels).  But those referees mark 3 steps where the ones without labels marked 10, and four proofs do not say whether that is the list or the draw.  Not adopted until a second draw without labels has been made. | H57 |
 | How many witnesses are several readings of a word? | One.  With both words on the table, a second Opus draw chooses as the first at 106 of 110 places and two Sonnet draws as each other at 66 of 70; Opus and Sonnet choose alike at 275 of 309, and Sonnet leaves four places in ten undecided.  An optical reader of another kind (the adviser's) leans the same way and meets a Claude reading at 164 of 239 places, little more than two readers with these leanings reach by chance. | H51 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
@@ -443,6 +444,15 @@ rounds are not made the loop's standard, and the tables of 1927 and 1934 stay as
 round are these: the referees' marks on the proofs of 1927 and 1934 are 35 before mending, 25 after one round, 6
 after two; on the true proofs of 1929/30 they are 9, 4, 1.  A round does not leave as much as it finds, and what
 is left after two rounds sits in two proofs of one manuscript.
+
+*The labels given to the referee (H57).*  `mendref --labels` hands the referee of a mended proof the labels of
+the first table, and nothing else of it, with the request to keep a label where the step is the same and to
+write `label / part` where it cuts a step.  On the four once-mended 1927 proofs the referees kept 87 of 94
+labels as one line and cut 7 into parts in that form, so the script finds all 16 marks (15 follow, 1 is marked
+again) and no joiner is needed.  They also marked only 3 of 118 steps, where the referees of H52 without the
+labels had marked 10 of 109 on the same proofs.  A referee made milder by a list of steps would flatter every
+count of marks that come back, so the option is built and tested as a join but **not adopted**: the join by a
+reader stays.
 *Not shown.*  Writer, referees and mender are of one family, and a second referee is one draw; the count of
 marks left is a count under that referee, not the number of weak steps left.  Nobody outside the family has
 read a mended proof.
@@ -543,20 +553,21 @@ Tokens as the completion notices count them (a lower bound on what is billed), `
 | second round: menders (H56) | 205,120 (3) | 222,408 (3) | 307,181 (4) |
 | second round: referees, **Sonnet** (H56) | 283,737 (3) | 270,962 (3) | 355,085 (4) |
 | second round: joiners, **Sonnet** (H56) | 110,951 (3) | 114,316 (3) | 152,857 (4) |
+| referees of the mended proofs with the labels given, **Sonnet** (H57) |  | 328,048 (4) |  |
 | false marks, the writers, **Sonnet** (H53) | 339,949 (8) |  |  |
 | false marks, the menders (H53) | 576,566 (8) |  |  |
 | word referees on the 135 places, a new draw (H51) |  | 714,195 (4) |  |
 | word referees on the 135 places, **Sonnet**, two draws (H51) |  | 1,187,177 (8) |  |
-| **sum** | 36,931,177 | 19,870,020 | 14,627,878 |
-| of it Sonnet | 3,368,399 | 2,091,698 | 1,718,907 |
+| **sum** | 36,931,177 | 20,198,068 | 14,627,878 |
+| of it Sonnet | 3,368,399 | 2,419,746 | 1,718,907 |
 
 Tokens (readers).  Not in the table:
 * the three whole-lecture readers, both versions: 633,268 (3)
 * second rounds on pages with a key (H36), masked reading (H37), pairs (H39), judges: 8,467,658 (45)
 * pilot folders set aside (fold pages of 1929/30, a ledger pilot): 1,965,945 (7)
 
-**All readers of the loop: 690, 82,495,946 tokens**: `claude-opus-5-6` 598 readers, 75,316,942; `claude-sonnet-5-6` 92 readers, 7,179,004.
-Of these, H49 to H56 (the afternoon of 26 December): `claude-opus-5-6` 75 readers, 6,320,834; `claude-sonnet-5-6` 92 readers, 7,179,004.
+**All readers of the loop: 694, 82,823,994 tokens**: `claude-opus-5-6` 598 readers, 75,316,942; `claude-sonnet-5-6` 96 readers, 7,507,052.
+Of these, H49 to H57 (the afternoon of 26 December): `claude-opus-5-6` 75 readers, 6,320,834; `claude-sonnet-5-6` 96 readers, 7,507,052.
 <!-- /tokens -->
 
 For a manuscript of 120 pages (30 units) the stages that are kept cost about: units 9.5 million, whole lecture
@@ -613,7 +624,9 @@ referees are a seventh of that and produce the only proofs that anyone but their
   kind.
 * **Mending is judged inside the family.**  Stage 10 is measured by planted errors, false marks and new
   referees, all of the same family as the writer.  The scorer finds a marked step in the new referee's table
-  only when the label is kept; where the referee splits the step, a person has to read the table.
+  only when the label is kept; where the referee names or cuts the step differently, a reader joins the two
+  tables (`mendjoin`).  Giving the referee the labels removes that need but may make it milder (H57); the
+  control, a second draw without labels on the same proofs, has not been run.
 * **A referee's verdict passes a true claim with a bad reason.**  See stage 9: the second brief's table of steps
   marks such steps (8 of 8 planted), its verdict line does not always (7 of 8), and the first brief's verdict
   catches half.  *Stands* does not mean "complete"; read `steps.tsv`.

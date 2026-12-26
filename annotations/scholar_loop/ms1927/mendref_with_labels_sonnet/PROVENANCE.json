@@ -1,0 +1,21 @@
+{
+ "pipeline": "scholar loop (meaning and ink, with calculation)",
+ "model": "claude-sonnet-5-6",
+ "harness": "Claude Code sub-agents, one folder a reader, no network",
+ "notebook": "notes/NOTEBOOK.md",
+ "report": "reports/scholar_loop.md",
+ "manuscript": "ms1927",
+ "stage": "referee: a second reader tries to break each proof of the agenda turn",
+ "brief": "config/scholar_referee2.md with config/scholar_referee_labels.md, on the mended proofs of mend/",
+ "registered_and_reported": "H57",
+ "readers": 4,
+ "readers_had": "the item, the pages with photographs, the first reader's answer, verdict and programs; not the other referees, not the record of a planted error",
+ "sources": [
+  "data/loop/L8/mendref_1927_lab"
+ ],
+ "tokens": {
+  "readers": 4,
+  "tokens": 328048,
+  "model": "claude-sonnet-5-6"
+ }
+}

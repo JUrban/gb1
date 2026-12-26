@@ -1,0 +1,33 @@
+0, outcome	yes	E2 (two obstacles) and section 3	yes
+1, one quantifier	yes	definition of the procedure	yes
+1, axiom	yes	definition of the procedure	yes
+1, obstacle	yes	92 r06-r15	yes
+1, if a list grows	yes	definition of the procedure	yes
+1, If it ends, all is right	yes	four kinds of starting formulas; joining of quantifiers; K14	yes (recursion equations count as quantifier-free axioms; At/Au count as Ka/Kb of an axiom)
+1, It ends if there is no circle	yes	acyclic order of lists; K02 for E0	yes
+2, E1	yes	one list per formula; K03, K04	yes
+2, E2	yes	the four starting formulas after expansion; K05, K06, K08	yes
+2, E2, lists for each value	yes	K13	yes (K13 checks hand-chosen sets, not the tree; redone by hand and J05)
+2, E3	yes	two rules and two axioms; K07, K08	yes
+2, Is E2 the first? / E6 is a proof	yes	identities (3),(7), one rule; K15	yes
+2, Is E2 the first? / one quantifier	yes	four countervaluations; K16	yes
+2, Is E2 the first? / list never closes	yes	(1) with a the eigenvariable; K15	yes
+2, Is E2 the first? / fewer do not suffice	yes	no rule or no axiom gives no circle; section 1	yes
+2, Is E2 the first? / difference from E2	yes	Ba right for every numeral; K17	yes
+3, rank and constants	yes	definition	yes
+3, Lemma 1, all cases covered / list of rules	no	calculus: starting formulas, putting in, renaming, detachment, two rules	no: the recursion schema and 1=0', 2=0'' of page 89 are not mentioned; their equations must be put among the quantifier-free axioms and the new function signs evaluated at the end
+3, Lemma 1, all cases covered / renaming	yes	formulas up to bound names	yes
+3, Lemma 1, all cases covered / putting in	yes	tree form 87-88, 91; new eigenvariables; K18	yes
+3, Lemma 1, starting formulas	yes	identities, K, N axioms	yes (for the axioms listed)
+3, Lemma 1, detachment	yes	induction hypothesis, other variables 0	yes
+3, Lemma 1, rule for there-is	yes	constant for eigenvariable, add S; all as not-there-is-not	yes
+3, Lemma 1, equality axioms	yes	induction on A	yes (step: S for one side, hypothesis, K for the other; prime case is N)
+3, Lemma 2, choice of c	yes	highest rank with a line, inside no other	yes
+3, Lemma 2, 1	yes	rank of other lines; substitution for an atom	yes
+3, Lemma 2, 2	yes	1	yes
+3, Lemma 2, 3	yes	1; replacing c uniformly	yes
+3, Lemma 2, 4	yes	2 and 3, cases on B(ti)	yes
+3, Lemma 2, 5	yes	ranks unchanged; choice of c; induction on (n, number)	yes
+3, End	yes	constants 0, compute terms, m detachments	yes (with recursive signs: evaluate innermost first)
+4, Induction	yes	Lemma 1 has no case for it	yes
+4, R214	yes	section 3 (without induction), section 2 (procedure)	yes, up to the recursion omission above

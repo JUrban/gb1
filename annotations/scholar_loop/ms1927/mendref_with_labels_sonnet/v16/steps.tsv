@@ -1,0 +1,33 @@
+The item / One note	yes	photos 055 r32 (opening bracket) and 108 r00-r01 (closing bracket)	yes
+What there is to show	yes	page's note; numbers from 1; three questions chosen by the reader	yes (a choice of questions, not a claim of the page)
+A, first paragraph: exactly one solution (K01) / at most one	yes	agreement at 1 and passed to b'; axiom 4	yes
+A, first paragraph: exactly one solution (K01) / least set, b=1	yes	least closed set of pairs; axiom 2	yes
+A, first paragraph: exactly one solution (K01) / least set, b to b'	yes	axiom 3; partner w of b; minimality	yes (axiom 2, used just above, keeps (b',z) off the first pair; not repeated)
+A, first paragraph: exactly one solution (K01) / conclusion	yes	axiom 4; construction of F	yes
+A, first paragraph: exactly one solution (K01) / without 2 or 3	yes	K12 finite systems	yes
+A, first paragraph: sum and product (K02)	yes	the two recursion equations; existence from A	yes
+A, second paragraph: a+b' needs the own value (K03) / tame closure	yes	bounds for variables, 1, successor, substitution, recursion without own value	yes
+A, second paragraph: a+b' needs the own value (K03) / a+b not tame	yes	a=b=C+2	yes
+A, second paragraph: a+b' needs the own value (K03) / need not be its own recursion	yes	P(a,1)=a'', P(a,b')=P(a,b)'	yes
+A, second paragraph: a.b' needs + as an earlier function (K03) / no successor term	yes	terms are x+c or c; four non-constant differences	yes (for the direct recursion of the product, which is what is claimed)
+A, second paragraph: a.b' needs + as an earlier function (K03) / + serves, not only one	yes	page's order; P and V with V(P(a.b,a))	yes
+A, second paragraph: preceding functions to be taken with the own value	yes	note names a+b; the sum paragraph; wording 'in the recursion'	yes (a reading of the wording, and said to be one)
+B, lemma, depth 0	yes	threshold 1 fixes x=y and Seq (K04)	yes
+B, lemma, step, c near some a_i	yes	d=b_i+(c-a_i); alike for T; base point	yes (d>=1 also uses b_i>=1, b being numbers: then b_i>T+1)
+B, lemma, step, c far from all	yes	d=max b+T	yes
+B, lemma, induction on q	yes	the answering move, threshold halved; symmetric in a and b	yes
+B, consequence 1	yes	lemma; K=10.2^q and the pairs of tuples	yes
+B, consequence 2: r positive and finite	yes	S(R): non-empty, some R false, third condition	yes
+B, consequence 2: R(x,y) exactly when x/y<r	yes	third and fourth condition of S(R)	yes
+B, consequence 2: like pairs on both sides of r	yes	lemma; pairs with x, y, |x-y| large	yes
+B, closing remark	yes	consequence 2; S(R) uses . and <	yes
+C1, rationals	yes	q.x<p.y by repeated addition; pair (x+p,y+q)	yes
+C1, irrationals not obtained	yes	Presburger elimination (standard, cited); multiples of moduli; cone	yes
+C2	yes	x.x<2.y.y; (3x+4y,2x+3y)	yes (< and + are at hand, or come from C4, which does not use C2)
+C3, moduli coprime	yes	v multiple of n!; a common prime divides (i-j)v	yes
+C3, some u leaves the remainders c_i	yes	coprime moduli (Chinese remainders), c_i<=v	yes
+C3, remainder is a formula in + and .	yes	stated; u=c or u=k.m+c with c<m	yes
+C3, f(a,b)=c expressed; induction on the construction	yes	u,v coding the values; earlier functions by induction	yes
+C3, remark on 1931	not decided	historical remark, no proof step	yes (nothing rests on it)
+C4	yes	both sides expand to (a+b)c=cc	yes
+Outcome	yes	A, B, C2-C4, rational half of C1; irrational half cited	yes

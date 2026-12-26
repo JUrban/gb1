@@ -1,0 +1,28 @@
+Outcome	yes	sections A-D	yes
+Conventions	yes	non-empty classes; 1-4 linear order; 6*; K01	yes
+A1	yes	6a, 6*, order, K02	yes
+A2	yes	6a; least number	yes
+A3, p=1	yes	A1, A2, K03	yes
+A3, p>1, and conclusion beta<p*alpha/m<gamma	yes	minimality of p, A1, A2, K04	yes
+B1	yes	6a, 6*, monotony, non-empty classes	yes
+B2	yes	6**, B1, cut property	yes
+B3, beta in I	yes	A, B2	yes
+B3, beta in II	yes	A, B2, mirrored	yes
+B, end (6) holds, not both)	yes	B3; A	yes
+B, remark (one alpha only; both steps fail without c)	yes	inspection of A, B; K10	yes
+C, without 6**)	yes	positive rationals, r^2<2	yes
+C, without 6a)	yes	lexicographic real pairs; K13 samples	yes
+C, without 6*)	yes	a+b*sqrt2; multiples; density	yes
+D, 6a)	yes	cut below some n*alpha; 5, K15	yes
+D, 6*)	yes	5, halving, 6, K16	yes
+D, 6**)	yes	extended cut, 6	yes
+E, first point: both classes non-empty / old parts	yes	old 1-5, 6a, 6; D (6*)	yes
+E, first point: both classes non-empty	yes	6a in extension, Conventions, old alpha/m	yes
+E, first point: old magnitude between beta and c	yes	6 in old system; A in extension with old parts	yes
+E, first point: old magnitude between beta and c / contradiction	yes	choice of beta	yes
+E, second point: f finite, positive, additive	yes	sup definition, 6a, greatest p,q	yes
+E, second point: 6) holds	yes	embedding, 6b, reals satisfy 6	yes
+E, summary of equivalences	yes	B, D, E	yes
+What rests on argument alone; 'only the last part of E presupposes the real numbers' / real numbers	yes	inspection: reals in C (no 6a) and E second point	yes
+What rests on argument alone; 'only the last part of E presupposes the real numbers' / argument alone	yes	list of unchecked passages	yes
+Table of results	not decided	lecture_v3 R023, R024; table not available	yes

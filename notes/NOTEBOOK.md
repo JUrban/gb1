@@ -15194,3 +15194,38 @@ fallback for marks the script does not find.  Otherwise the join stage stays as 
 
 **Cost.**  Four Sonnet referees, about 0.4 million tokens; with it the Sonnet total of the afternoon stays
 inside the two amounts I announced (6.0 and 1.6 million).  Started before 16:40; counts only (1927).
+
+## H57 result: with the labels given all 16 marks are found without a join, but the referees mark 3 steps where those without labels marked 10; by the rule the labels are not adopted (26 Dec 2026, 16:26 UTC)
+
+Four Sonnet referees (328,048 tokens), all handed in within four minutes; their own checks on my rerun PASS
+26, FAIL 0.  `mendscore --after` on the label join alone, no joiner.
+
+| on the four once-mended 1927 proofs, 16 marks | H52, no labels (join by a reader) | H57, labels given (join by the script) |
+|---|---:|---:|
+| marks found under their label by the script | 2 of 16 | **16 of 16** (9 as one line, 7 as parts) |
+| the marks handed back: follow / marked again / not treated | 12 / 3 / 1 | 15 / 1 / 0 |
+| marks on steps that had none | 6 | 2 |
+| steps listed | 109 | 118 |
+| of these marked | 10 | **3** |
+| *stands* / *with a gap* / *does not stand* | 1 / 3 / 0 | 2 / 2 / 0 |
+
+How the labels were used: 94 given; 87 kept as one line, 7 cut into parts in the form asked for, none
+missing; 114 of the 118 lines of the referees' tables stand under a label of the list or a part of one.
+
+**Against the expectations.**  At least 14 of 16 found by label: 16.  Between 6 and 14 steps marked: **3**,
+missed.  Between 1 and 5 of the 16 marked again: 1.
+
+**Decision.**  The rule asked for at least 14 found by label, and for 5 to 15 steps marked as the sign that the
+list does not change how a referee marks.  The first holds, the second does not.  **`mendref --labels` is
+not adopted; the join stage stays as it is.**  The option works as a join (nothing was lost, and the script
+needs no reader), but a referee that is handed a list of steps marked a third of what the referees without it
+marked on the same proofs, and I cannot tell from four proofs whether that is the list or the draw: no second
+draw without labels was made on these proofs.  That draw is the control this needs before the option is
+used, since a milder referee would make every count of "marked again" look better than it is.
+
+**The run itself.**  Three logs "outside paths: none".  The fourth referee read one file under `/home`: the
+harness had saved a long output of that reader's own command there, and the reader opened it; it also said in
+its last message that it had used shell tools beside Python.  Nothing of another reader or of the project
+outside its folder was opened.  Cost: 328,048 Sonnet tokens.  The afternoon in all: Opus 75 readers,
+6,320,834 tokens; Sonnet 96 readers, 7,507,052; my two announcements together were 7.0 million Opus and 7.6
+million Sonnet.

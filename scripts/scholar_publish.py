@@ -82,6 +82,7 @@ tokens, sources).
     mend_false_mark/       H53, the control of stage 10: each table holds one mark that is false (false.tsv)
     mend_round2/, mendref_round2_sonnet/     H56: a second round, on every mark the Sonnet referee of the mended
                            proof made (true proofs only), and a new Sonnet referee on what came back
+    mendref_with_labels_sonnet/    H57: the referee of a mended proof is given the labels of the first table
     ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
     ms2930/agenda_doubts.tsv                  what the readers of stage 8 entered at the ink
 
@@ -287,6 +288,7 @@ def main():
             ("ms1927", f"{D}/L8/mendref_1927", "mendref_sonnet", "H52", "config/scholar_referee2.md, on the mended proofs of mend/", SONNET),
             ("ms2930", f"{D}/L8/mendref2", "mendref_round2_sonnet", "H56", "config/scholar_referee2.md, on the proofs of mend_round2/", SONNET),
             ("ms1927", f"{D}/L8/mendref2_1927", "mendref_round2_sonnet", "H56", "config/scholar_referee2.md, on the proofs of mend_round2/", SONNET),
+            ("ms1927", f"{D}/L8/mendref_1927_lab", "mendref_with_labels_sonnet", "H57", "config/scholar_referee2.md with config/scholar_referee_labels.md, on the mended proofs of mend/", SONNET),
             ("ms2930", f"{D}/L6/referee/r2930", "referee", "H46", "config/scholar_referee.md (planted errors: config/scholar_flaw.md)"),
             ("ms1927", f"{D}/L6/referee/r1927", "referee", "H46", "config/scholar_referee.md"),
             ("ms2930", f"{D}/L7/ref2", "referee_second_brief", "H47", "config/scholar_referee2.md (planted errors: config/scholar_flaw_reason.md, and two of H46)"),

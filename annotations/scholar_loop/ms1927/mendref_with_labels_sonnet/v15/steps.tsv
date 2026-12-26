@@ -1,0 +1,24 @@
+Model	yes	definitions chosen by reader; c in (-1,1) by Lagrange (K10)	yes
+I Incidence	yes	K01-K04, linearity	yes (plane: only the plane axioms; four non-coplanar points exist only in space; uniqueness is routine linear algebra)
+II 1-3	yes	K05, K06	yes
+II 4 (Pasch)	yes	affine f, signs, K07	yes
+IV Parallels	yes	K12	yes (K12 computes pairs only; space follows by plane coordinates)
+III 1 Laying off a segment	yes	K08, square roots	yes
+III 2 Transitivity	yes	equality of numbers	yes
+III 3 Addition	yes	K09, B between A and C	yes (one routine line missing: no common inner point gives B between A and C)
+III 4 Laying off an angle	yes	K10, orthonormal e,f	yes
+III 5 Two sides and the included angle	yes	K11	yes
+V 1 (Archimedes)	yes	n|CD| exceeds |AB|; cut axiom for reals	yes
+Cuts	yes	parametrisation carries the order	yes
+V 2 statement	no	definition of V 2; extensions need only I-III and V 1	no: false for pairs (space over the pairs is a proper extension with all plane axioms); needs the plane condition that all points lie in one plane (or Pasch for every line), kept by the extension
+V 2 (a)	yes	V 1, III 1, III 3, least upper bound	yes (uses uniqueness of laying off and comparison of segments, standard from I-III)
+V 2 (b)	yes	Pasch, I 2, (a)	yes
+V 2 (c)	yes	old tetrahedron, I 7, (b)	yes for space; does not exist for pairs, where nothing replaces it
+V 2 (d)	yes	two points of a line; two suitable old planes	no for pairs: needs all points old (not shown there) and old planes; yes for space
+What the program adds, K13	yes	diagonal of unit square, K13	yes
+What the program adds, K14 (V 2 depends on V 1) / claim	yes	the model over K below	yes
+What the program adds, K14 (V 2 depends on V 1) / field	yes	series arithmetic, binomial root (K17)	yes
+What the program adds, K14 (V 2 depends on V 1) / I-III over K	yes	only ordered field and roots used	yes
+What the program adds, K14 (V 2 depends on V 1) / old relations	yes	t is a real quotient; roots unique	yes
+What the program adds, K14 (V 2 depends on V 1) / proper, no V 1	yes	1-nz positive	yes
+K15 sample	yes	states what rests on argument alone; K15 a sample	yes
