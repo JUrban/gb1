@@ -1,0 +1,62 @@
+{
+  "all": {
+    "all_b1": 49,
+    "block_final_e": 17,
+    "classes": {
+      "apart": 87,
+      "both_drop": 34,
+      "first": 4,
+      "one_drops": 10,
+      "outside": 0
+    },
+    "drop_page_shared": [
+      40,
+      47
+    ],
+    "pages": 10,
+    "shared": 48,
+    "total": 135,
+    "unique": 118,
+    "unique_shared": 39
+  },
+  "endings": {
+    "all_b1": 49,
+    "block_final_e": 17,
+    "classes": {
+      "apart": 23,
+      "both_drop": 34,
+      "first": 4,
+      "one_drops": 10,
+      "outside": 0
+    },
+    "drop_page_shared": [
+      40,
+      47
+    ],
+    "pages": 10,
+    "shared": 48,
+    "total": 71,
+    "unique": 62,
+    "unique_shared": 39
+  },
+  "others": {
+    "all_b1": 0,
+    "block_final_e": 0,
+    "classes": {
+      "apart": 64,
+      "both_drop": 0,
+      "first": 0,
+      "one_drops": 0,
+      "outside": 0
+    },
+    "drop_page_shared": [
+      0,
+      0
+    ],
+    "pages": 10,
+    "shared": 0,
+    "total": 64,
+    "unique": 56,
+    "unique_shared": 0
+  }
+}

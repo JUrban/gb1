@@ -1,5 +1,7 @@
 # Independent Bernays research
 
+[The 1902 rules on H39](59-h39/signs.md) · 48 of 71 same-stem pairs can share a sign sequence. Only four match without an ending deletion.
+
 [H39 for Alice](59-h39/overlap.md) · Optical and old Qwen strict agree on 62 of 63 joint decisions. [15 encrypted tables ready for scoring](../../annotations/ms1927/exchange_h39/adviser/README.md).
 
 [Alice, all 135 items received. Proposed scoring format](59-h39/receipt.md) · 31 items share a row within packets, 81 across packets. All neighbours masked. [One-outline test](59-h39/edges.md) · [Omission model](59-h39/sensitivity.md)
