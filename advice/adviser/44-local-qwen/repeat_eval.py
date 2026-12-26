@@ -13,15 +13,22 @@ import repeat_content
 from repeat_gate import checked, decode, require, roster, sha, validate
 from transfer import order
 
+# Only the new repeat readers used these dispositions. Keep the primary map fixed.
+REPEAT_ROLES = {
+    **ROLE_MAP,
+    **dict.fromkeys(("caption","exercise","footnote","fragment","name","note"),"other_text"),
+    "deletion":"cancellation", "revision":"nontext", "group":"nontext",
+}
+
 
 def convert(item, size):
     require(item["image_size"]==size and type(item["lines"]) is list, "Image size or line list")
     geom,content = [],{}
     for i,r in enumerate(item["lines"],1):
         require(type(r["id"]) is int and r["id"]==i and type(r["rows"]) is list, "Disordered records")
-        require(r["role"] in ROLE_MAP,"Unknown role")
+        require(r["role"] in REPEAT_ROLES,"Unknown role")
         geom.append(Region(i,tuple(r["rows"]),box(r["bbox"],*size)))
-        content[i] = Diplomatic(r["text"],ROLE_MAP[r["role"]],r["confidence"])
+        content[i] = Diplomatic(r["text"],REPEAT_ROLES[r["role"]],r["confidence"])
     return geom,content
 
 

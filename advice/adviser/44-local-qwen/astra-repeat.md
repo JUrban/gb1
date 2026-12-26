@@ -154,3 +154,20 @@ and an artificial page with a changed image size.
 python -B -m unittest -q test_repeat_gate test_repeat_content test_astra_repeat test_notebook_gate
 python -B repeat_eval.py --root "$ROOT" --base "$BASE_REL" --ledger "$LEDGER" --original "$PRIMARY"
 ```
+
+## Queue closed, 26 December
+
+129 of 179 repeat assignments, with 35, 32, 38 and 24 completed
+by the four sessions. That covers both six-page audits and four
+complete expansion groups. The other 37 readings are retained
+outside the pooled counts. Fifty assignments were unfilled.
+
+The first check withheld results. Among 3,797 repeat regions,
+67 had labels outside the original adapter. Before seeing any
+panel counts, extend the **repeat side only**. Caption, exercise,
+footnote, fragment, name and note denote text. The existing
+uncertainty exclusions still apply. Treat deletion as cancellation.
+Exclude group and revision as ambiguous using the nontext flag.
+Those last two labels occur outside the scored prefix. Keep
+unknown labels fatal. No changes to the earlier readings or to
+the primary comparison.

@@ -66,3 +66,14 @@ class Gate(unittest.TestCase):
         later["image_size"][0] += 1
         with self.assertRaisesRegex(ValueError,"size"):
             score.content("B001",pins,raw,sample.encoded(later))
+
+    def test_extra_roles_are_repeat_only(self):
+        for role,mapped in (("deletion","cancellation"),("exercise","other_text"),
+                            ("fragment","other_text"),("revision","nontext"),("group","nontext")):
+            line = dict(id=1,rows=[0],text="wort",role=role,confidence="medium",bbox=[1,1,3,3])
+            _,values = score.convert(dict(image_size=[4,4],lines=[line]),[4,4])
+            self.assertEqual(values[1].role,mapped)
+            self.assertNotIn(role,score.ROLE_MAP)
+        line["role"] = "unmapped"
+        with self.assertRaisesRegex(ValueError,"Unknown role"):
+            score.convert(dict(image_size=[4,4],lines=[line]),[4,4])
