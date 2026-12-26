@@ -1,0 +1,43 @@
+{
+  "boxes": 3456,
+  "empty_boxes": 1,
+  "groups": {
+    "all": {
+      "either": 46,
+      "emphasis": 41,
+      "note": 27,
+      "pages": 67,
+      "rows": 563
+    },
+    "flag": {
+      "either": 1,
+      "emphasis": 1,
+      "note": 1,
+      "pages": 1,
+      "rows": 1
+    },
+    "measurable": {
+      "either": 46,
+      "emphasis": 41,
+      "note": 27,
+      "pages": 67,
+      "rows": 563
+    },
+    "wide": {
+      "either": 26,
+      "emphasis": 25,
+      "note": 16,
+      "pages": 60,
+      "rows": 227
+    }
+  },
+  "hits": [
+    [
+      26,
+      4,
+      0
+    ]
+  ],
+  "pages": 67,
+  "pages_with_warning": 1
+}
