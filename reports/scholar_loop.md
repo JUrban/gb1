@@ -281,9 +281,10 @@ statement, conclusion and programs untouched; six more referees get these in fol
 | the referees' own checks on my rerun, PASS / FAIL | 163 / 0 | 97 / 0 | 116 / 0 |
 | planted errors found, at the planted step | 4 of 6 | | |
 
-The line on checks that test less than they say is each referee's own number and its sums are carried by single
-entries: on four mended 1929/30 proofs an Opus referee enters 0, 0, 0, 0 and a Sonnet referee 0, 1, 18, 0 (see
-"Weak programs are not handed back" below).  Read it by proof.
+The line on checks that test less than they say is each referee's own number, and referees do not count the
+same thing: one program that leaves 16 statements uncompared is entered as 1 by the Opus referee of this table
+and as 18 and 15 by two later Sonnet referees of the same proof (see "Weak programs are not handed back" below).
+The entries here are small (largest 2, 2 and 3); read the line by proof and do not compare its sums.
 
 The four that were found are steps that now claim something false; each referee refutes the step with a case of
 its own, and three add that the first reader's program does the right thing and so never tested the text.  The
@@ -648,8 +649,9 @@ referees are a seventh of that and produce the only proofs that anyone but their
   control, a second draw without labels on the same proofs, has not been run.
 * **Weak programs are not handed back.**  A referee is asked how many of the writer's checks test less than they
   say; the mender is handed the marked *steps* only.  In one proof of 1929/30 a dozen checks print `derived: …`
-  without comparing the statement (the table they are compared with has 10 labels); two Sonnet referees saw it,
-  the Opus referee of the same proof entered none, and it went through both rounds of mending untouched.  The
+  without comparing the statement (the table they are compared with has 10 labels).  Three of the proof's four
+  referees say so, the first of them before any mending (it read the uncompared statements itself and found them
+  right); the Opus referee of the once-mended proof does not.  It went through both rounds of mending untouched.  The
   change to try is built as `mend --programs` (`config/scholar_mend_programs.md`) and **has not been run**: it needs
   a planted control first (a check emptied on purpose, and a false complaint about a sound one).
 * **A referee's verdict passes a true claim with a bad reason.**  See stage 9: the second brief's table of steps

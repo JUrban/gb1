@@ -15410,3 +15410,23 @@ folder of t18 in my scratch area builds the task and scores "not handed in" as i
 seen this brief.**  Before it is used it needs what the steps had (H50, H53): a proof with a check emptied on
 purpose, to see that the mender repairs it, and a referee's false complaint about a sound check, to see that
 the mender keeps it.
+
+### Correction to "A gap in stage 10": an Opus referee had seen the uncompared statements first (26 Dec 2026, 16:46 UTC)
+
+I wrote above that the weakness in t18's program "was seen twice by Sonnet and not by Opus".  That is wrong as
+it stands; I had not looked at the first referee.  The four referees of that proof, in order:
+
+| referee | proof | says of the table of statements | its entry "checks that test less" |
+|---|---|---|---:|
+| Opus, H46 | as handed in | "writes out again only 10 of the 26 statements"; read the other 16 itself | 1 |
+| Opus, H50 | mended once | nothing | 0 |
+| Sonnet, H54 | mended once | 16 checks pass for any closed statement under the label; compared the 16 itself | 18 |
+| Sonnet, H56 | mended twice | 12 checks only test that the statement is closed | 15 |
+
+So three of four referees saw it, an Opus referee first, and it was in a referee's report **before the first
+round of mending**.  What stands: the mender was never asked to mend it and it is still there after two
+rounds, which is the gap.  What I take back: that this shows the cheaper model seeing what the dearer one does
+not; one Opus referee saw it and one did not.  What is added: the same finding is entered as 1 by one referee
+and as 16 by another, so the entries of that line do not count the same thing, and my note under the table of
+H46 in the report was wrong to speak of sums carried by single entries there (its entries are small: largest
+2, 2 and 3 in the three manuscripts, by script).  Report and memory note corrected in the same commit.
