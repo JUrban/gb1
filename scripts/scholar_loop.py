@@ -1532,6 +1532,7 @@ def main():
     p = sub.add_parser("refscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_refscore)
     p = sub.add_parser("mend"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--all", action="store_true", help="also proofs without a marked step")
     p.add_argument("--brief", default="scholar_mend.md"); p.add_argument("--false", dest="false", help="folder of falsemark: its tables with one false mark are handed to the menders")
+    p.add_argument("--programs", action="store_true", help="the mender is also asked to mend the programs the referee's report calls weak (programs.tsv)")
     p.set_defaults(f=cmd_mend)
     p = sub.add_parser("mendjoin"); p.add_argument("mend"); p.add_argument("mref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--brief", default="scholar_mendjoin.md"); p.set_defaults(f=cmd_mendjoin)
     p = sub.add_parser("mendjoinscore"); p.add_argument("dest"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_mendjoinscore)
@@ -2072,7 +2073,9 @@ def cmd_mend(a):
         if os.path.isdir(f"{src}/checks"):
             shutil.copytree(f"{src}/checks", f"{d}/referee/checks", symlinks=True)
         shutil.copy(os.path.join(cfg, a.brief), f"{d}/TASK.md")
-        out.append(dict(x, source=src, marks=[q[0] for q in marked], brief=a.brief, **({"false_mark": false_mark, "false_from": fm} if false_mark is not None else {})))
+        if getattr(a, "programs", False):             # a further duty: the programs the referee's report calls weak
+            open(f"{d}/TASK.md", "a", encoding="utf-8").write(open(os.path.join(cfg, "scholar_mend_programs.md"), encoding="utf-8").read()); T["with the duty on weak programs"] += 1
+        out.append(dict(x, source=src, marks=[q[0] for q in marked], brief=a.brief, **({"programs": True} if getattr(a, "programs", False) else {}), **({"false_mark": false_mark, "false_from": fm} if false_mark is not None else {})))
         T["folders for menders"] += 1; T["marked steps handed back"] += len(marked); T["folders with a false mark"] += false_mark is not None
         T["folders with a planted error"] += bool(x.get("planted"))
     json.dump(out, open(f"{a.dest}/readers/index.json", "w"), indent=1, ensure_ascii=False)
@@ -2206,6 +2209,19 @@ def cmd_mendjoinscore(a):
     json.dump(dict(T), open(f"{a.dest}/mendjoinscore.json", "w"), indent=1)
 
 
+def programs_answers(lines):
+    """The mender's programs.tsv (mend --programs): how many programs named by the referee are mended, reworded, kept.
+    A line `-` says the referee named none."""
+    T = collections.Counter()
+    for l in lines:
+        c = [y.strip() for y in l.rstrip("\n").split("\t")]
+        if not c[0] or c[0] == "-" and len(c) == 1:
+            continue
+        w = c[1].lower().strip("`* ") if len(c) > 1 else ""
+        T[next((k for k in ("mended", "reworded", "kept") if w.startswith(k)), "another wording")] += 1
+    return T
+
+
 def cmd_mendscore(a):
     """What the menders did with the marks: answers by kind, marks without an answer, their programs on a rerun; with
     --after, the marks of the second referees beside the marks handed back (--show prints the labels for the eye)."""
@@ -2225,6 +2241,11 @@ def cmd_mendscore(a):
             T[f"false mark: {k}"] += 1; T["false marks handed to a mender"] += 1
             for k2, v in mend_join([m for m in x["marks"] if match_label(x["false_mark"], [m])[0] is None], rows).items():
                 T[f"the real marks beside a false one: {k2}"] += v
+        if x.get("programs"):                         # mend --programs
+            T[f"{g}: proofs with the duty on weak programs"] += 1; T[f"{g}: programs.tsv handed in"] += os.path.exists(f"{d}/programs.tsv")
+            if os.path.exists(f"{d}/programs.tsv"):
+                for k, v in programs_answers(open(f"{d}/programs.tsv", encoding="utf-8", errors="replace")).items():
+                    T[f"{g}: programs the referee found weak: {k}"] += v
         for q in rows:
             k = next((k for k in kinds if q[1].lower().startswith(k)), "another wording"); T[f"{g}: lines of mend.tsv: {k}"] += 1
             if len(q) >= 4:

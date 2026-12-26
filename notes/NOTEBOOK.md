@@ -15399,3 +15399,14 @@ them is this construction, t18's own; the rest is ordinary code (a partial funct
 loop leaving a case out).  So the screen is no measure, and the weakness as found is one proof's, as the
 referees' entries by proof (0, 1, 18, 0) already said.  The gap in stage 10 stands as described: what a referee
 finds in the programs is not handed back.
+
+### `mend --programs`: the option for the gap above is built and not run (26 Dec 2026, 16:45 UTC)
+
+`scholar_loop.py mend REF DEST --programs` appends `config/scholar_mend_programs.md` to the mender's task: for
+each program the referee's report calls weak, mend it so that it would print FAIL on a false statement, or
+reword its line to what it tests and stop citing it; hand in `programs.tsv` (label, *mended* / *reworded* /
+*kept*, what it tests now).  `mendscore` counts those words.  Two tests; 266 of 266 pass; a dry run on the
+folder of t18 in my scratch area builds the task and scores "not handed in" as it should.  **No reader has
+seen this brief.**  Before it is used it needs what the steps had (H50, H53): a proof with a check emptied on
+purpose, to see that the mender repairs it, and a referee's false complaint about a sound check, to see that
+the mender keeps it.

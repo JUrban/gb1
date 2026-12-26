@@ -648,7 +648,8 @@ referees are a seventh of that and produce the only proofs that anyone but their
   say; the mender is handed the marked *steps* only.  In one proof of 1929/30 a dozen checks print `derived: …`
   without comparing the statement (the table they are compared with has 10 labels); two Sonnet referees saw it,
   the Opus referee of the same proof entered none, and it went through both rounds of mending untouched.  The
-  change to try, with a planted control, is in the notebook (26 Dec, "A gap in stage 10").
+  change to try is built as `mend --programs` (`config/scholar_mend_programs.md`) and **has not been run**: it needs
+  a planted control first (a check emptied on purpose, and a false complaint about a sound one).
 * **A referee's verdict passes a true claim with a bad reason.**  See stage 9: the second brief's table of steps
   marks such steps (8 of 8 planted), its verdict line does not always (7 of 8), and the first brief's verdict
   catches half.  *Stands* does not mean "complete"; read `steps.tsv`.

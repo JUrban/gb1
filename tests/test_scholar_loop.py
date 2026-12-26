@@ -199,3 +199,16 @@ def test_mend_join_reads_a_step_cut_into_parts_under_its_label():
     T = SL.mend_join(marks, rows, after)
     assert T["second referee on a marked step: marked again"] == 1 and T["second referee on a marked step: follows"] == 2
     assert T["marked steps found in the second table as parts (label / part)"] == 2 and "second referee on a marked step: step not in the second table" not in T
+
+
+def test_programs_answers_counts_the_menders_words_and_skips_the_empty_line():
+    T = SL.programs_answers(["K12\tmended\tcompares the statement\n", "K01\tReworded\tsays what it tests\n", "K36\tkept\tthe referee misreads the model\n",
+                             "K40\tfixed\t-\n", "K41\n", "-\n", "\n"])
+    assert T == {"mended": 1, "reworded": 1, "kept": 1, "another wording": 2}
+    assert SL.programs_answers(["-\n"]) == {}
+
+
+def test_the_brief_on_weak_programs_names_the_file_the_scorer_reads():
+    import os
+    brief = open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config", "scholar_mend_programs.md"), encoding="utf-8").read()
+    assert "programs.tsv" in brief and "mended; reworded; kept" in brief
