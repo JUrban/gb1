@@ -13774,3 +13774,104 @@ the ledger main run; 79 ledger readers 9.86 million by the log check (77 of 79 l
 flags are the slips the readers reported themselves: an output file under the scratch folder after a bare `cat`,
 and a command touching `/tmp/x` that the permission check stopped); two more ledger readers and three results
 readers are not yet counted.  Bound for today: 70 million.
+
+## H41 result: the calculation finds every planted error and a typing fault in the transcription on every second page; on the 1927 pages with a key it moves nothing (26 Dec 2026, 13:03)
+
+### What ran
+
+83 readers handed in a ledger: 11 control readers (1929/30, planted, bare folders) and 72 product readers
+(1929/30: 30; 1927: 27, which is d01 to d03, h01, h02, n01 to n22; 1934: 15; the pilots d02 and s07 count here).
+Departures from the registration are in the entry of 12:44 (h03 not run; the checker's warnings and the
+`OR_FIRST` switch for the last 27 readers).  Tokens by the completion notices (`S/token_groups.py`): control
+1,238,591; product 1929/30 3,754,410; 1927 3,264,429; 1934 2,198,876; the set-aside pilot 129,691.
+
+Tool logs, 84 readers checked (`S/g30full_check.py`): 82 with no path outside the reader's folder.  The two
+flags are slips the readers reported themselves: an output file that the tool wrote under the scratch folder
+after a bare `cat` (product c24), and a command that would have touched `/tmp/x` and was stopped by the
+permission check (s12).  Further slips in the readers' own reports, not visible as paths: a system `python3`
+called once (product c11), Python fed from standard input once (n04), a bare `cat` that left a command waiting
+(product c18, control c06).  None of these touched another reader's folder or the repository.
+
+### (a) The control
+
+26 plants, 26 restored, each with the original formula (entry of 12:59).  Expected 50 to 80 %.  The registered
+reason for expecting misses (a plant where the formula is "only mentioned") did not occur: a tautology that is
+written down in a lecture on logic is there *as* a tautology, and the readers tested each one.
+
+**What the control does not show.**  The plants are errors that break a truth table, by construction.  A misreading
+that leaves every claim true is invisible to the ledger, and (c) below shows that such misreadings exist.  And
+nearly every control reader says in `method.md` that it had looked at the page overview before computing, so
+"computed first, then read" was not kept; what was kept is that the entry rests on a failed calculation.
+
+### (b) The formula answers of the question round (H40), 1929/30
+
+`ledgerscore data/loop/L4/ledger/p2930`: on the formulas of `asked/` the ledgers say *required* 20, *allowed* 15,
+*contradicted* 1.  `scholar_loop.py doubts` (all 90 questions, 143 lines at the rows asked about, 135 of them on
+transcribed rows): of the 48 formula lines the calculation requires 23, allows 15, has no line for 9, and one
+carries all three marks from different ledger lines.  Expected: at most one in ten contradicted (met: 1 of 36),
+and more than half only allowed or not checkable (**not met**: more than half are required).  The question round's
+formula doubts are therefore better founded than I assumed: for 23 of them the transcription's formula makes a
+claim of the page false and the proposed one makes it true.  By the rule the one contradicted answer is
+withdrawn, the 23 carry the mark.
+
+Of the first reader's own formula decisions (all 30 units) the ledgers say: required 119, allowed 140,
+contradicted 11.  The eleven are withdrawn from the list of proposals.
+
+### (c) 1927, against the key
+
+`score1927` with the ledger's changes applied.  Development blocks (`data/loop/L4/ledger/d27`): word differences
+264 before and after; formula symbols wrong 202 before and after, formulas unread 14 before and after: **nothing
+moved**; the three ledgers hold 160 claims, 139 PASS, 2 FAIL (both faults on the paper), and no change.  Held-back
+blocks, sums only: blocks 12 to 21 word differences 143 and 143, formula symbols wrong 47 and 47; blocks 73 to 105
+word differences 85 and 85, formula symbols wrong 50 and 50.  Expected: 0 to 3 formulas gained on the development
+blocks, none lost.  Found: 0 gained, 0 lost.
+
+So where there is a key the ledger repaired nothing, although 19 formulas of the development blocks differ from
+the key (14 of them unread).  The differing formulas do not make a claim fail; the unread ones were left unread.
+That is the limit of the instrument, measured: **a PASS says that the formula as read is consistent with the
+page's claims, not that it is what the ink has.**  Two readers measured the same thing from the other side on
+their own pages: of 884 and 554 one-sign variants of their formulas the checks accept 35 and 72 (4 % and 13 %),
+and a 1934 reader reports 9 of 187.  H44 is the follow-up for the unread formulas.
+
+### (d) The ledgers
+
+| | claims | PASS | FAIL: holds with a change / fails on the paper / open | not checkable | my rerun prints the ledger's result |
+|---|---:|---:|---:|---:|---:|
+| 1929/30, product (30 units) | 1,741 | 1,506 | 94 / 46 / 7 | 88 | 1,653 of 1,653 |
+| 1929/30, control (11 units) | 541 | 452 | 59 / 11 / 0 | 19 | 522 of 522 |
+| 1927 (27 units) | 1,426 | 1,224 | 17 / 36 / 5 (and 1 marked "holds as read") | 143 | 1,283 of 1,283 |
+| 1934 (15 units) | 1,173 | 1,066 | 14 / 37 / 4 | 52 | 1,121 of 1,121 |
+
+(1927 is the sum of the four folders d27, h27, n20, n79 as `ledgerscore` prints them.)  4,881 claims, every
+checkable one reproduced by rerunning the reader's own program.  119 faults on the paper in the product ledgers:
+places where the ink is plain and the mathematics as written is wrong or incomplete (a slip of the pen, an
+unstated condition, a missing bracket, a claim too strong).  They are the raw material of H43.
+
+Changes entered (product): 1929/30: doubts on transcribed rows 79 formulas and 25 words, changes on machine-read
+rows 16 formulas and 9 words; 1927: 29 formulas and 26 words; 1934: 28 formulas and 10 words.  The readers say
+themselves that most of these repeat what the first reader had proposed and that their look at the ink was not
+independent of it; what the ledger adds is the column *required* or *allowed*.
+
+### (e) Doubts on formulas of the transcription that were not planted
+
+Expected: fewer than one a unit.  **Found: 26 in the 11 control units** (2.4 a unit, 44 pages), by readers who had
+no earlier proposal before them; for all 26 a ledger line fails with the formula as typed.  I read all 26 lines.
+Ten are tokens that are no formula as typed (a bracket without its partner, `A)r)`, `\o9r`).  The sixteen others are
+well-formed formulas that a truth table, a count or a small model refutes: an equivalence that ends in the wrong
+letter, an "and" axiom typed with "or", a maximum taken with the wrong second argument, an index `k+l` for `k+1`,
+a bar over a whole implication where the reader sees the inference stroke of the row above, a quantifier that
+binds a letter the formula does not contain.  The product readers of the same eleven units, who had the earlier
+proposals, wrote the same formula at 27 of the 32 tokens where both ledgers have a line.  I have not looked at
+the ink of these places and I am of the same family as the readers; what is established is that the typed
+formula cannot stand, and that two ledgers and (for many) two earlier readers propose the same repair.
+
+This changes what the transcription is for the formula rows: the expert's shorthand reading is good, the typing
+of the formulas has an error about every second page.  The transcription stays untouched; the doubts go to the
+list with the calculation beside them.
+
+### Against the decision rule
+
+Restored 50 % and more: **the ledger is a fixed stage for formula rows**, and a formula doubt may carry *required
+by calculation and shown in the ink*.  The second half of that mark is one family's testimony.  On pages without a
+transcription the ledger does not improve agreement with a key (c); its products there are the proofs, the faults
+on the paper and the column that separates required repairs from merely allowed ones.

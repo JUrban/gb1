@@ -702,6 +702,16 @@ def cmd_maskfscore(a):
                 except Exception:
                     pass
             d = dist(fnorm(body), fnorm(orig)) if res == "another formula" else 0
+            # a second count, made after the first reading of the results (the first stays as registered): the
+            # arrow under its two names is one sign; a hidden token that is no formula as typed, or only a brace
+            arrow = lambda z: re.sub(r"\\(to|rightarrow)(?![A-Za-z])", r"\\seq", z)
+            bal = lambda z: all(z.count(o) == z.count(c) for o, c in ("()", "[]")) and z.isascii() and not re.search(r"\\[A-Za-z]*\d[A-Za-z]", z)
+            letters = re.sub(r"\\[A-Za-z]+|[{}]", " ", re.sub(r"\\begin\{array\}\{[a-z]*\}", " ", orig))
+            keykind = "only a brace or a mark" if not re.search(r"[A-Za-z]", letters) else "not a formula as typed" if not bal(re.sub(r"\\[{}]", "", orig)) else "a formula as typed"
+            res2 = res if not (res == "another formula" and fnorm(arrow(body)) == fnorm(arrow(orig))) else "the same sign for sign"
+            T[f"second count | the hidden token is {keykind} | {res2}"] += 1; T[f"second count | {res2}"] += 1
+            if res2 != "nothing written" and cert is not None and keykind == "a formula as typed":
+                T[f"second count | the hidden token is a formula as typed | certainty " + ("95 and more" if cert >= 95 else "below 95") + f" | {res2}"] += 1
             T[res] += 1; T[f"{res} | " + ("stands elsewhere in the folder" if x.get("elsewhere") else "stands nowhere else")] += 1
             T[f"{res} | " + ("5 to 9 signs" if x["signs"] < 10 else "10 to 19 signs" if x["signs"] < 20 else "20 signs and more")] += 1
             if cert is not None and res != "nothing written":
@@ -711,7 +721,7 @@ def cmd_maskfscore(a):
                 T["another formula | " + ("one sign differs" if d == 1 else "two or three differ" if d <= 3 else "more differ")] += 1
             if got and got[0]["verdict"] == "open":
                 T["entered as open"] += 1
-            each.append(dict(x, reader=r, result=res, reading=new, certainty=cert, differ=d))
+            each.append(dict(x, reader=r, result=res, second=res2, keykind=keykind, reading=new, certainty=cert, differ=d))
     for k in sorted(T):
         print(f"{k}: {T[k]}")
     json.dump(dict(counts=dict(T), each=each), open(f"{a.out}/maskfscore.json", "w"), indent=1, ensure_ascii=False)
