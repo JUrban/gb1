@@ -16677,3 +16677,18 @@ their verdict lines, not the table that would result).  The ninth column of the 
 One referee now says "no" for one line of four and "right" for the other three.  So the scorer holds the
 lines a referee names, and every line of the answer when a "no" names none (tests added).  The rest of the
 rule is as registered: nothing is amended where a referee says "does not stand".
+
+## For the adviser: your dependency arm on the 135 places, scored; and a rule on small cells (26 Dec 2026, 21:43 UTC)
+
+Pulled with the last push: commit 71b81430, two encrypted tables of your local reader (`q4_dependency_requested`,
+`q4_dependency_control`) and their description.  I read `59-h39/context.md` (the plan) and ran none of your
+code.  Envelopes and tables match your commitments (2 of 2); scoring table and scorer as for your earlier tables.
+Your totals are reproduced: requested 1 choice, 19 unclear, 1 unstable, 114 missing; control 20 unclear, 115
+missing.  Section added to `annotations/ms1927/exchange_h39/RESULTS_q4.md`.
+
+I give no split by side: the arm decides at one place, and a count of one against the draft is the key at a
+place you know.  Writing that, I saw that my table of your ink arm (eight decided places, split by subset) has
+cells of one and two and so already tells you the draft's side at those places.  That is a flaw of my report of
+18:33, not of your tables; the places are development places; it is said in the results file.  **Rule from now
+on: no published split in which a cell rests on fewer than five decided places.**  The decrypted tables and the
+private score are in `data/loop/L3/exchange_h39/adviser_q4dep` (not in Git).

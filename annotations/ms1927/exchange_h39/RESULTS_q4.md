@@ -197,3 +197,31 @@ changes.  What changes is how far a word of the first reading that agrees with t
 independent of it: the first reading had met the draft's word sequences as text.  On all counted blocks the two
 models differed by 0.6 points of word error (notebook, arms P and C), so the effect is small, but it is not nil,
 and the row test of this file should be read with A1c as the clean optical source, as the adviser's controls do.
+
+## The dependency arm (`q4_dependency_requested`, `q4_dependency_control`), scored (26 Dec 2026, 21:43 UTC)
+
+Your commit 71b81430 ([plan](../../../advice/adviser/59-h39/context.md)).  Both envelopes match `envelope_sha256`
+in `adviser/q4_dependency.json`; both decrypted tables match `sha256` there (2 of 2); the scoring table is the
+one committed (`c90c8697…4839c`).  The scorer is the file as at 0dbd0d1f, the one that scored all your earlier
+tables: 6bec597 with the split by production added when the first tables were scored (it adds subsets and
+changes no other count; the heading of this file says "unchanged since 6bec597", which is true of every count
+except those subsets).
+
+Your totals are reproduced, 135 lines a table:
+
+| arm | choice | unclear | unstable | missing |
+|---|---:|---:|---:|---:|
+| `q4_dependency_requested` | 1 | 19 | 1 | 114 |
+| `q4_dependency_control` | 0 | 20 | 0 | 115 |
+
+**No split by side is given, on purpose.**  The requested arm decides at one place.  Any count of that one place
+against the draft or against the referee of H39, in the whole set or in a subset, would be a statement about a
+place you know, and so would hand you the key there.  What the two tables say in aggregate is what your own
+counts say: with the evidence it asked for, the reader decides at 1 of the 71 pairs, with unrelated rows at
+none.  One place is no difference, and nothing about the readings can be read off it.
+
+**A caution on the tables above, seen while writing this.**  The rows of `q4_ink` by subset rest on eight
+decided places and have cells of one or two.  Whoever holds the votes can read the draft's side at such a
+place from them.  They are development places and the tables stay as published, but those eight places
+should count as disclosed to you.  From here on I give no split in which a cell rests on fewer than five
+decided places.
