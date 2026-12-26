@@ -5,6 +5,9 @@ A reader of stage 8b ends its answer with one prediction about the ink ("this ou
 letter stands before ...").  This program turns such predictions, written down as a SPEC, into a packet for a
 judge who is told nothing of the argument and need not read the shorthand, and scores the judge's answers.
 
+    inkcheck.py spec OUT --pages DIR --readings DIR --pred FILE [FILE ...] [--span p110r19.18=435-495 ...]
+                                                  a SPEC from the readers' prediction.tsv: spans from the chain's word
+                                                  positions, filler rows and controls from the transcription
     inkcheck.py build SPEC DEST NAME [NAME ...]   one folder DEST/judges/NAME for each judge; DEST/key.json stays outside
     inkcheck.py score DEST [--show]               the judges' answers against DEST/key.json
 
@@ -13,7 +16,9 @@ SPEC (json): {"find": [task, ...], "signs": [row, ...]}
          "rows": [{"image": PATH, "partners": [[x0, x1], ...], "rivals": [[x0, x1], ...]}, ...]}
      partners: the outlines the prediction (or, for a control, the transcription) says are the target's word;
      rivals: outlines the prediction says the target is NOT to be paired with.
-  row:  {"id": "q1", "image": PATH, "expect": [{"sign": "A", "span": [x0, x1]}, ...], "absent": ["A", ...]}
+  row:  {"id": "q1", "image": PATH, "expect": [{"sign": "A", "span": [x0, x1] or null}, ...], "absent": ["A", ...],
+         "absent_at": [{"sign": "A", "span": [x0, x1]}, ...]}
+     absent: signs the whole row must not have (beyond the expected ones); absent_at: not at that place.
 The tasks are shuffled by the seed of the spec, and so are the rows of a task; the judge sees t01.., s01.. only.
 """
 import argparse, collections, json, os, random, re, shutil, sys
@@ -76,7 +81,7 @@ def cmd_build(a):
         key["find"][tid] = dict(id=t["id"], kind=t["kind"], rows={L: dict(partners=r.get("partners", []), rivals=r.get("rivals", [])) for L, r in zip("ABCDEF", rows)})
     srows = list(spec.get("signs", [])); rnd.shuffle(srows)
     for i, r in enumerate(srows, 1):
-        row_sheet(r["image"], f"{pk}/s{i:02d}.png"); key["signs"][f"s{i:02d}"] = dict(id=r["id"], expect=r.get("expect", []), absent=r.get("absent", []))
+        row_sheet(r["image"], f"{pk}/s{i:02d}.png"); key["signs"][f"s{i:02d}"] = dict(id=r["id"], expect=r.get("expect", []), absent=r.get("absent", []), absent_at=r.get("absent_at", []))
     shutil.copy(os.path.join(cfg, "inkcheck_judge.md"), f"{pk}/TASK.md")
     json.dump(key, open(f"{a.dest}/key.json", "w"), indent=1)
     for n in a.names:
@@ -113,7 +118,7 @@ def judge_find(task, best, lines):
         if r and s:
             listed["partner" if any(hits(s, tuple(p)) for p in r["partners"]) else "rival" if any(hits(s, tuple(p)) for p in r["rivals"]) else "another outline"] += 1
     if task["kind"] == "negative":
-        return ("right" if none else "wrong: an outline named where there is none"), listed
+        return ("right" if none else "wrong: an outline named where there is none" + (" (as same beginning)" if "beginning" in best[2].lower() else " (as same sign)" if "sign" in best[2].lower() else "")), listed
     return ("right" if not none and on("partners") else "rival" if not none and on("rivals") else "none named" if none else "another outline"), listed
 
 
@@ -125,11 +130,12 @@ def sign_of(s):
 
 def judge_signs(row, lines):
     """The signs a judge lists for a row against what is expected there and what must not be there:
-    (expected signs found, expected, signs of a kind the row must not have beyond the expected ones)."""
+    (expected signs found, expected, signs listed that must not stand in the row or at a place)."""
     got = [(sign_of(l[1]), span_of(l[2])) for l in lines if not re.match(r"none\b", l[1].lower())]
-    at = lambda g, s, e: g == e["sign"] and (s is None or hits(s, tuple(e["span"])))
+    at = lambda g, s, e: g == e["sign"] and (s is None or not e.get("span") or hits(s, tuple(e["span"])))
     found = sum(any(at(g, s, e) for g, s in got) for e in row["expect"])
-    extra = sum(g in row["absent"] and not any(at(g, s, e) for e in row["expect"]) for g, s in got)
+    extra = sum(g in row.get("absent", []) and not any(at(g, s, e) for e in row["expect"]) for g, s in got)
+    extra += sum(any(g == e["sign"] and s is not None and hits(s, tuple(e["span"])) for g, s in got) for e in row.get("absent_at", []))
     return found, len(row["expect"]), extra
 
 
@@ -155,8 +161,203 @@ def cmd_score(a):
     json.dump(out, open(f"{a.dest}/score.json", "w"), indent=1, ensure_ascii=False)
 
 
+# ---- a spec from the readers' prediction.tsv ----
+
+def norm(tok):
+    """A token of text.md as a bare word: `[Evidenz?]` -> evidenz; a formula -> the placeholder."""
+    if "$" in tok or tok.strip() == "¤":
+        return "¤"
+    t = re.sub(r"<sup>.*?</sup>|~~", "", tok)
+    return re.sub(r"[^a-zäöüß]", "", t.lower())
+
+
+def row_tokens(text_md):
+    """{row number: (layer or "", [token, ...])} from a page's text.md (`r18 | M | 1:geordnetes 2:Paar ...`)."""
+    out = {}
+    for l in open(text_md, encoding="utf-8", errors="replace"):
+        m = re.match(r"r(\d+)\s*\|\s*(?:([MT–-])\s*\|\s*)?(.*)$", l.rstrip("\n"))
+        if m and re.match(r"\s*1:", m.group(3)):
+            out[int(m.group(1))] = (m.group(2) or "", [t.strip() for t in re.split(r"(?:^|\s)\d+:", m.group(3)) if t.strip()])
+    return out
+
+
+def align_spans(tokens, spans):
+    """For every token the span of the recogniser's word it is aligned with, or None.  spans: [(word, x0, x1), ...]
+    in reading order.  A global alignment on the similarity of the bare words."""
+    import difflib
+    a = [norm(t) for t in tokens]; b = [norm(w) for w, _, _ in spans]; n, m = len(a), len(b); GAP = -0.25
+    sim = lambda x, y: (1.0 if x == y else difflib.SequenceMatcher(None, x, y).ratio() if x != "¤" and y != "¤" else 0.0) - 0.45
+    S = [[0.0] * (m + 1) for _ in range(n + 1)]
+    for i in range(1, n + 1):
+        S[i][0] = i * GAP
+    for j in range(1, m + 1):
+        S[0][j] = j * GAP
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            S[i][j] = max(S[i - 1][j - 1] + sim(a[i - 1], b[j - 1]), S[i - 1][j] + GAP, S[i][j - 1] + GAP)
+    out = [None] * n; i, j = n, m
+    while i > 0 and j > 0:
+        if abs(S[i][j] - (S[i - 1][j - 1] + sim(a[i - 1], b[j - 1]))) < 1e-9:
+            if sim(a[i - 1], b[j - 1]) > 0:
+                out[i - 1] = (spans[j - 1][1], spans[j - 1][2])
+            i -= 1; j -= 1
+        elif abs(S[i][j] - (S[i - 1][j] + GAP)) < 1e-9:
+            i -= 1
+        else:
+            j -= 1
+    return out
+
+
+class Pages:
+    """The page folders (rows/rNN_a.jpg, text.md) under a root, and the chain's reading with its word positions."""
+    def __init__(self, root, readings):
+        self.root, self.readings, self._t, self._s = root, readings, {}, {}
+
+    def folder(self, n):
+        import glob
+        d = sorted(glob.glob(f"{self.root}/*/page{n:03d}"))
+        assert d, f"no folder of page {n} under {self.root}"
+        return d[0]
+
+    def image(self, n, r):
+        return f"{self.folder(n)}/rows/r{r:02d}_a.jpg"
+
+    def tokens(self, n):
+        if n not in self._t:
+            self._t[n] = row_tokens(f"{self.folder(n)}/text.md")
+        return self._t[n]
+
+    def spans(self, n, r):
+        """The span of every token of the row in the pixels of its row image (None where the recogniser has no word for it)."""
+        if (n, r) not in self._s:
+            from PIL import Image
+            toks = self.tokens(n).get(r, ("", []))[1]; out = [None] * len(toks); f = f"{self.readings}/p{n:03d}.json"
+            if toks and os.path.exists(f) and os.path.exists(self.image(n, r)):
+                line = next((l for l in json.load(open(f, encoding="utf-8"))["lines"] if l.get("line") == r), None)
+                if line and line.get("spans") and line.get("w"):
+                    k = Image.open(self.image(n, r)).size[0] / line["w"]
+                    out = [None if s is None else snap(self.image(n, r), [round(s[0] * k), round(s[1] * k)]) for s in align_spans(toks, [(w, x0, x1) for w, x0, x1, *_ in line["spans"]])]
+            self._s[(n, r)] = out
+        return self._s[(n, r)]
+
+
+def snap(image, span, reach=40, gap=5):
+    """The span with each edge moved to the nearest column without ink, if one lies within `reach` pixels (the
+    recogniser's word positions cut into outlines now and then).  Ink: pixels clearly darker than the paper."""
+    from PIL import Image
+    im = Image.open(image).convert("L"); w, h = im.size; px = im.load()
+    cols = [sorted(px[x, y] for y in range(h // 5, 4 * h // 5)) for x in range(w)]
+    paper = sorted(c[len(c) // 2] for c in cols)[w // 2]; inked = [c[len(c) // 20] < paper - 45 for c in cols]      # the darkest twentieth of a column
+    blank = [all(not inked[j] for j in range(max(0, x - gap // 2), min(w, x + gap // 2 + 1))) for x in range(w)]
+    def edge(x):
+        x = max(0, min(w - 1, x))
+        for d in range(reach + 1):
+            for y in (x - d, x + d):
+                if 0 <= y < w and blank[y]:
+                    return y
+        return x
+    a, b = edge(span[0]), edge(span[1])
+    return [a, b] if b - a >= 12 else list(span)
+
+
+def place_of(s):
+    """`p098 r18.6` -> (98, 18, 6); `p038 r11.9-11` -> (38, 11, 9, 11); the token is optional."""
+    m = re.search(r"p\.?\s*0*(\d+)\s*,?\s*r0*(\d+)(?:\.(\d+)(?:\s*[-–]\s*(\d+))?)?", s)
+    return None if not m else tuple(int(x) for x in m.groups() if x is not None)
+
+
+def cmd_spec(a):
+    P = Pages(a.pages, a.readings); rnd = random.Random(a.seed); find, signs, need = [], [], []
+    given = {k.replace(" ", "").lower(): [int(x) for x in v.split("-")] for k, v in (x.split("=") for x in a.span or [])}
+
+    def span(pl):                       # the span of a place: given by hand, else the union of its tokens' spans
+        key = f"p{pl[0]}r{pl[1]}" + (f".{pl[2]}" if len(pl) > 2 else "")
+        if key in given:
+            return given[key]
+        ss = [s for s in P.spans(pl[0], pl[1])[pl[2] - 1:(pl[3] if len(pl) > 3 else pl[2])] if s] if len(pl) > 2 else []
+        if not ss:
+            need.append(key); return None
+        return [min(s[0] for s in ss), max(s[1] for s in ss)]
+
+    word = lambda pl: norm(P.tokens(pl[0])[pl[1]][1][pl[2] - 1]) if len(pl) > 2 else ""
+    has = lambda n, r, stems: any(w[:len(st)] == st for w in map(norm, P.tokens(n)[r][1]) for st in stems if st)
+    row = lambda n, r, **kw: dict(page=n, row=r, image=P.image(n, r), partners=kw.get("partners", []), rivals=kw.get("rivals", []))
+
+    def fillers(n, near, stems, k, taken):      # rows of the page without a word that begins like the target's
+        rows = [r for r in sorted(P.tokens(n), key=lambda r: abs(r - near)) if (n, r) not in taken and len(P.tokens(n)[r][1]) >= 3 and not has(n, r, stems) and os.path.exists(P.image(n, r))]
+        return rows[:k]
+
+    pages = set()
+    for f in a.pred:
+        for l in open(f, encoding="utf-8", errors="replace"):
+            c = [x.strip() for x in l.rstrip("\n").split("\t")]
+            if len(c) < 3 or not c[0]:
+                continue
+            kind = c[0].lower(); pl = place_of(c[1]); name = f"{os.path.basename(os.path.dirname(os.path.abspath(f)))}: {c[0]}: {c[1]} / {c[2]}" + (f" / not {c[3]}" if len(c) > 3 and c[3] not in ("-", "") else "")
+            assert pl, f"no place in {c[1]!r}"
+            pages.add(pl[0])
+            if kind.startswith("same"):
+                pa = place_of(c[2]); ri = place_of(c[3]) if len(c) > 3 else None
+                assert pa, f"no place in {c[2]!r}"
+                pages.add(pa[0]); stems = [word(pl)[:3], word(pa)[:3]]; taken = {(pa[0], pa[1]), (pl[0], pl[1])}
+                rows = [dict(row(pa[0], pa[1]), partners=[span(pa)])]
+                if ri:
+                    taken.add((ri[0], ri[1])); rows.append(dict(row(ri[0], ri[1]), rivals=[span(ri)]))
+                rows += [row(pa[0], r) for r in fillers(pa[0], pa[1], stems, 3 - len(rows), taken)]
+                find.append(dict(id=name, kind="test", target=dict(page=pl[0], row=pl[1], image=P.image(pl[0], pl[1]), span=span(pl)), rows=rows))
+            else:                                   # sign stands / sign absent, at a token
+                sg = c[2].strip("`$ "); sp = span(pl); toks = P.spans(pl[0], pl[1]); words = [norm(t) for t in P.tokens(pl[0])[pl[1]][1]]
+                before = max([s[1] for s, w in list(zip(toks, words))[:pl[2] - 1] if s and w not in ("", "¤")] or [0]) if len(pl) > 2 else 0
+                zone = None if sp is None else [min(before, sp[0]), sp[1]]          # from the end of the last word before it (a formula or a dash between them belongs to the zone) to its own end
+                signs.append(dict(id=name, page=pl[0], row=pl[1], image=P.image(pl[0], pl[1]), expect=[dict(sign=sg, span=zone)] if "stands" in kind else [], absent=[], absent_at=[dict(sign=sg, span=zone)] if "absent" in kind else []))
+    # controls from the transcription of the same pages: a long word that stands in two rows, and one that stands in one
+    occ = collections.defaultdict(list)
+    for n in sorted(pages):
+        for r, (layer, toks) in P.tokens(n).items():
+            for k, t in enumerate(toks, 1):
+                w = norm(t)
+                if len(w) >= 8 and P.spans(n, r)[k - 1] and "?" not in t and "[" not in t:
+                    occ[w].append((n, r, k))
+    used = {(t["target"]["page"], t["target"]["row"]) for t in find}
+    twice = sorted(w for w, o in occ.items() if len({(n, r) for n, r, _ in o}) >= 2); once = sorted(w for w, o in occ.items() if len(o) == 1)
+    rnd.shuffle(twice); rnd.shuffle(once)
+    for w in twice:
+        if sum(t["kind"] == "positive" for t in find) >= a.controls:
+            break
+        (n, r, k), rest = occ[w][0], [o for o in occ[w][1:] if (o[0], o[1]) != occ[w][0][:2]]
+        if (n, r) in used or not rest:
+            continue
+        n2, r2 = rest[0][:2]; fill = fillers(n2, r2, [w[:3]], 2, {(n, r), (n2, r2)})
+        if len(fill) < 2:
+            continue
+        find.append(dict(id=f"control: '{w}' of p{n} r{r} again in p{n2} r{r2}", kind="positive", target=dict(page=n, row=r, image=P.image(n, r), span=P.spans(n, r)[k - 1]),
+                         rows=[dict(row(n2, r2), partners=[P.spans(n2, r2)[o[2] - 1] for o in rest if o[:2] == (n2, r2)])] + [row(n2, x) for x in fill]))
+    for w in once:
+        if sum(t["kind"] == "negative" for t in find) >= a.controls:
+            break
+        n, r, k = occ[w][0]; other = [m for m in sorted(pages) if m != n] or [n]
+        fill = fillers(other[0], r, [w[:3]], 3, {(n, r)})
+        if (n, r) in used or len(fill) < 3:
+            continue
+        find.append(dict(id=f"control: '{w}' of p{n} r{r}; no word of the three rows begins with '{w[:3]}'", kind="negative", target=dict(page=n, row=r, image=P.image(n, r), span=P.spans(n, r)[k - 1]), rows=[row(other[0], x) for x in fill]))
+    for n in sorted(pages):                         # rows for the signs: the single letters of the formulas of a row, without places
+        for r, (layer, toks) in sorted(P.tokens(n).items()):
+            if sum(x.get("control") for x in signs if x.get("control")) >= a.controls + 1 or any((x["page"], x["row"]) == (n, r) for x in signs):
+                continue
+            letters = [ch for t in toks if "$" in t for ch in re.findall(r"(?<![\\A-Za-z])[A-Za-z](?![A-Za-z])", t)]
+            if 2 <= len(letters) <= 6 and os.path.exists(P.image(n, r)):
+                signs.append(dict(id=f"control: p{n} r{r}, letters of its formulas", page=n, row=r, image=P.image(n, r), expect=[dict(sign=ch, span=None) for ch in letters], absent=[], control=1))
+    assert not need, "no word position for " + ", ".join(need) + ": give each as --span " + need[0] + "=FROM-TO"
+    assert not os.path.exists(a.out), f"{a.out} exists"
+    json.dump(dict(seed=a.seed, note="built by inkcheck.py spec from " + ", ".join(a.pred), find=find, signs=signs), open(a.out, "w"), indent=1, ensure_ascii=False)
+    print(f"tasks: {len(find)} ({', '.join(f'{k} {v}' for k, v in sorted(collections.Counter(t['kind'] for t in find).items()))}); rows for signs: {len(signs)}")
+
+
 def main():
     ap = argparse.ArgumentParser(); sub = ap.add_subparsers(dest="cmd", required=True)
+    p = sub.add_parser("spec"); p.add_argument("out"); p.add_argument("--pages", required=True); p.add_argument("--readings", required=True); p.add_argument("--pred", nargs="+", required=True)
+    p.add_argument("--span", action="append", help="a place whose position the chain does not have, as p110r19.18=435-495"); p.add_argument("--seed", type=int, default=0); p.add_argument("--controls", type=int, default=2)
+    p.set_defaults(f=cmd_spec)
     p = sub.add_parser("build"); p.add_argument("spec"); p.add_argument("dest"); p.add_argument("names", nargs="+"); p.set_defaults(f=cmd_build)
     p = sub.add_parser("score"); p.add_argument("dest"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_score)
     a = ap.parse_args(); a.f(a)

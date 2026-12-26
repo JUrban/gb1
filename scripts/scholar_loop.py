@@ -1573,6 +1573,7 @@ def main():
     p.add_argument("--labels", action="store_true", help="give the referee the labels of the first table (labels.tsv) to keep: then mendscore --after needs no join"); p.set_defaults(f=cmd_mendref)
     p = sub.add_parser("mendscore"); p.add_argument("mend"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true")
     p.add_argument("--after", help="the folder of the second referees (mendref)"); p.set_defaults(f=cmd_mendscore)
+    p = sub.add_parser("refsplit"); p.add_argument("answers"); p.add_argument("ref"); p.add_argument("--steps", default="steps.tsv"); p.set_defaults(f=cmd_refsplit)
     p = sub.add_parser("ledgerscore"); p.add_argument("out"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_ledgerscore)
     p = sub.add_parser("history"); p.add_argument("mend", nargs="+"); p.add_argument("--last"); p.add_argument("--also", action="append"); p.add_argument("--show", action="store_true")
     p.add_argument("--out"); p.set_defaults(f=cmd_history)
@@ -2338,6 +2339,37 @@ def mend_join(marks, rows, after_steps=None):
         T["second referee: marks on steps that had none"] = sum(said_no(q[3]) and match_label(q[0], marks)[0] is None for q in after_steps)
         T["second referee: steps entered as neither yes nor no"] = sum(said_neither(q[3]) for q in after_steps)
     return T
+
+
+def ref_split(reader_steps, referee_steps):
+    """One answer: the referee's objections ("does not follow from exactly what it cites") by the reader's source of
+    the step.  Both arguments are lists of rows; the join is on the label.  The adviser's note 77."""
+    T = collections.Counter(); rf = {q[0].strip(): q + [""] * 5 for q in referee_steps if q and re.match(r"S\d", q[0].strip())}
+    for r in reader_steps:
+        if len(r) < 4 or not re.match(r"S\d", r[0].strip()):
+            continue
+        q = rf.get(r[0].strip())
+        if q is None:
+            T["steps of the reader's table without a line of the referee"] += 1; continue
+        by = step_source(r[3]); T[f"{by}: steps"] += 1; T[f"{by}: objected"] += said_no(q[3]); T[f"{by}: claim entered as not true"] += said_no(q[1])
+        if by == "on the page":
+            loc = q[4].lower().strip("`* "); loc = "yes" if loc.startswith("yes") else "in part" if loc.startswith("in part") else "no" if loc.startswith("no") else "not said"
+            T[f"on the page, where the reader says: {loc}"] += 1; T[f"on the page, where the reader says: {loc}, objected"] += said_no(q[3])
+    return T
+
+
+def cmd_refsplit(a):
+    """refsplit ANSWERS REF: over the answers REF's referees read, their objections by the reader's source of the step.
+    ANSWERS/readers/NAME holds the reader's table (--steps, default steps.tsv; steps_v2.tsv after mending)."""
+    T = collections.Counter(); rows = lambda p: [[y.strip() for y in l.rstrip("\n").split("\t")] for l in open(p, encoding="utf-8", errors="replace")] if os.path.exists(p) else None
+    for x in json.load(open(f"{a.ref}/readers/index.json")):
+        rd = next((r for r in (rows(f"{a.answers}/readers/{n}/{a.steps}") for n in (x.get("of"), x["reader"]) if n) if r is not None), None); rf = rows(f"{a.ref}/readers/{x['reader']}/steps.tsv")
+        if rd is None or rf is None or not os.path.exists(f"{a.ref}/readers/{x['reader']}/done.txt"):
+            T["answers left out (no table of the reader or of the referee)"] += 1; continue
+        T["answers"] += 1; T.update(ref_split(rd, rf))
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    json.dump(dict(T), open(f"{a.ref}/refsplit.json", "w"), indent=1)
 
 
 def step_source(t):

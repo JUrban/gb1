@@ -507,8 +507,13 @@ shorthand sign for a capital C; the Sonnet judge also lists shorthand strokes as
 the Opus judge one stray digit.  No judge lists an A that the key does not have.
 *Limits.*  Three predictions: the procedure exists and can fail (a wrong partner, a rival, `none` are all
 possible answers), a rate it is not.  The spans of targets and partners were set by eye by someone who knew
-the predictions; the judges did not.  Not yet built from `prediction.tsv` by program: the page folders have no
-positions of single outlines.  Cost: 244,859 tokens for both judges.
+the predictions; the judges did not.  Since then `inkcheck.py spec` builds the packet from the readers'
+`prediction.tsv`: the place of a token comes from the word positions the recogniser left with the chain's
+reading (aligned with the tokens of the page text and moved to the nearest gap in the ink), filler rows and
+controls from the transcription of the same pages; a token the recogniser has no word for (a later insertion)
+needs its span by hand.  On the three predictions of H64 the program's spans name the same outlines as mine
+in four of four places, and its positive control was right on inspection; no judge has run on a packet built
+this way yet.  Negative controls are chosen by word, so they bound the false alarms for *same sign* only.  Cost: 244,859 tokens for both judges.
 Files: `annotations/scholar_loop/ms2930/inkcheck/h64/` (spec, key, the judges' answers, score, provenance).
 
 ### Stage 9: the referee, and its control (H46 to H48)
@@ -777,7 +782,8 @@ scholar_loop.py nextscore ARG --rerun --amend RES --referee REFA,REFB [--hold R0
 python scripts/scholar_publish_argue.py ARG DEST --manuscript … --entry … --tokens TOKENS.json --referee opus=REFA=opus --referee sonnet=REFB=sonnet
 # 8c. the blind check of what an answer says the ink must show (brief config/inkcheck_judge.md): SPEC names the
 #     target outline, the rows to search and controls; the key stays outside the judges' folders
-python scripts/inkcheck.py build SPEC CHECK j_sonnet j_opus ; python scripts/inkcheck.py score CHECK --show
+python scripts/inkcheck.py spec SPEC --pages LED/readers --readings data/readings_a1c --pred ARG/readers/*/prediction.tsv [--span p110r19.18=435-495]
+python scripts/inkcheck.py build SPEC CHECK j_sonnet j_opus ; python scripts/inkcheck.py score CHECK --show      # look at the tNN_target.png of the packet before any judge runs
 # 9. two referees for each proof (one Opus, one Sonnet: build REF twice), with planted errors as the control
 #    (briefs scholar_referee2.md, scholar_flaw_reason.md)
 scholar_loop.py referee NEXT REF --brief scholar_referee2.md --flawbrief scholar_flaw_reason.md --flaw NAME,NAME,…            # folders for referees, and for writers of an error

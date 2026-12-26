@@ -17233,3 +17233,20 @@ the cause, the notebook gives less on the cited rows than the reader took; in be
 the menders' judgement, checked only by a second referee.  The adviser's matched control (one matter of
 1929/30 argued on the archived machine reading of its rows) stays the test of cause and is not replaced by
 this.  H53's caution holds: *mended* is no evidence that a mark was right.
+
+## Stage 8c can be built from `prediction.tsv`; `refsplit` (26 Dec 2026, 23:19 UTC)
+
+While the first menders of H65 ran.  (1) The chain's reading keeps, for every line, the recogniser's words
+with their positions (`data/readings_a1c/pNNN.json`, `spans`).  `inkcheck.py spec` aligns the tokens of a
+page text with those words, scales to the row image, moves each edge to the nearest gap in the ink within 40
+pixels, and writes the spec: the test task of a `same sign` or `same beginning` line (partner row, rival
+row, filler rows without a word that begins like the target's), the zone of a `sign stands` / `sign absent`
+line (from the end of the last word before the place to the end of the place), two positive and two negative
+controls from words of eight letters or more on the same pages, and rows for signs from the letters of their
+formulas.  Tried on the three H63 predictions written as lines by hand: the program's spans hit mine in 4 of
+4 places (target of P1, target, partner and rival of P3); the one token without a position is the bracketed
+insertion of p. 110 r19, which the recogniser never saw, and the program stops and asks for it
+(`--span p110r19.18=435-495`).  A positive control it chose I looked at: the bracket stands on the word.
+No judge has run on such a packet.  (2) `scholar_loop.py refsplit ANSWERS REF` prints the referee's
+objections by the reader's source of the step; on the three manuscripts it gives the table above to the
+step (0/45, 1/7, 4/53; 14/55, 3/9, 8/57; 4/90, 1/12, 9/72).  Tests 315 of 315.

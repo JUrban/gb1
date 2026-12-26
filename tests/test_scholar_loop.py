@@ -397,3 +397,11 @@ def test_where_the_missing_condition_was_found_is_counted_by_the_readers_source(
     assert T["marked steps on the page: ink reads otherwise"] == 1 and T["marked steps on the page: condition another place of the notebook"] == 1
     assert T["another place of the notebook named with page and row"] == 1 and T["marked steps supplied: kept"] == 1 and T["marked steps on the page: condition same rows"] == 1
     assert SL.mend_where(["S1"], [["S1", "mended", "x", "yes", "-"]], "/nonexistent") == {}
+
+
+def test_objections_by_the_readers_source():
+    rd = [["S1", "p010 r02", "x", "on the page", "-", "program"], ["S2", "-", "y", "supplied", "-", "hand"], ["S3", "p011 r01", "z", "On the page (read anew)", "-", "hand"], ["S4", "-", "w", "from the lecture (p005 r03)", "-", "hand"]]
+    rf = [["S1", "yes", "r02", "no: the row gives less", "yes"], ["S2", "no", "-", "yes", "-"], ["S3", "yes", "r01", "yes", "in part"]]
+    T = SL.ref_split(rd, rf)
+    assert T["on the page: steps"] == 2 and T["on the page: objected"] == 1 and T["supplied: claim entered as not true"] == 1 and T["supplied: objected"] == 0
+    assert T["on the page, where the reader says: yes, objected"] == 1 and T["on the page, where the reader says: in part"] == 1 and T["steps of the reader's table without a line of the referee"] == 1
