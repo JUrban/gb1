@@ -202,3 +202,23 @@ two sizing passes before generation. Require the exact same
 sizes at generation and complete replay before [scoring](sheet_score.py).
 Use a separate receipt for each condition. Keep all private
 material outside version control.
+
+### Real token counts and replay preflight
+
+All requests fit the same 16,384-token local server. Two runs of
+the input counter agreed byte for byte. Peak includes a full
+retry with the 2,048 reasoning budget and 4,096 answer tokens.
+
+| 73 requests per condition | Input tokens | Peak total |
+|---|---:|---:|
+| Original | 189,899 | 9,198 |
+| Matched addition | 204,142 | 9,392 |
+| Shifted addition | 204,137 | 9,392 |
+
+Use revision 78a4758. The size report is sheet12-fit. Separate
+replies under q4-sheet12-repeat, q4-sheet12-matched and
+q4-sheet12-shifted feed sheet12-words. A simulated reader
+returned unchanged text across all 219 requests and replayed
+offline. Scoring reconciled every pilot page and split the
+743 words into rows with and without missing vocabulary.
+The accuracy comparison awaits live generation.
