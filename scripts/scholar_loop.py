@@ -1533,6 +1533,8 @@ def main():
     p = sub.add_parser("mend"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--all", action="store_true", help="also proofs without a marked step")
     p.add_argument("--brief", default="scholar_mend.md"); p.add_argument("--false", dest="false", help="folder of falsemark: its tables with one false mark are handed to the menders")
     p.set_defaults(f=cmd_mend)
+    p = sub.add_parser("mendjoin"); p.add_argument("mend"); p.add_argument("mref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--brief", default="scholar_mendjoin.md"); p.set_defaults(f=cmd_mendjoin)
+    p = sub.add_parser("mendjoinscore"); p.add_argument("dest"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_mendjoinscore)
     p = sub.add_parser("falsemark"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--brief", default="scholar_falsemark.md"); p.set_defaults(f=cmd_falsemark)
     p = sub.add_parser("mendref"); p.add_argument("mend"); p.add_argument("dest"); p.add_argument("--brief", default="scholar_referee2.md"); p.set_defaults(f=cmd_mendref)
     p = sub.add_parser("mendscore"); p.add_argument("mend"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true")
@@ -2140,6 +2142,60 @@ def mend_join(marks, rows, after_steps=None):
     if after_steps is not None:
         T["second referee: marks on steps that had none"] = sum(q[3].lower().startswith("no") and match_label(q[0], marks)[0] is None for q in after_steps)
     return T
+
+
+def cmd_mendjoin(a):
+    """mendjoin MEND MREF DEST: a folder for a reader who finds, for every step the first referee marked, the lines of
+    the second referee's table that treat it (the two referees name steps in their own ways, so labels do not join)."""
+    cfg = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "config"); out = []
+    only = set(a.only.split(",")) if a.only else None
+    for x in json.load(open(f"{a.mend}/readers/index.json")):
+        m = f"{a.mend}/readers/{x['reader']}"; r = f"{a.mref}/readers/{x['reader']}"
+        if (only and x["reader"] not in only) or not all(os.path.exists(f) for f in (f"{m}/done.txt", f"{m}/mend.tsv", f"{m}/answer_v2.md", f"{r}/done.txt", f"{r}/steps.tsv")):
+            continue
+        d = f"{a.dest}/readers/{x['reader']}"; os.makedirs(d)
+        for src, name in ((f"{m}/referee/steps.tsv", "first_steps.tsv"), (f"{m}/mend.tsv", "mend.tsv"), (f"{m}/answer_v2.md", "answer_v2.md"), (f"{r}/steps.tsv", "second_steps.tsv")):
+            shutil.copy(src, f"{d}/{name}")
+        shutil.copy(os.path.join(cfg, a.brief), f"{d}/TASK.md")
+        out.append(dict(reader=x["reader"], marks=x["marks"], planted=bool(x.get("planted")), false_mark=x.get("false_mark"), mend=a.mend, mref=a.mref))
+    json.dump(out, open(f"{a.dest}/readers/index.json", "w"), indent=1); print(f"folders for joiners: {len(out)}; marked steps to join: {sum(len(x['marks']) for x in out)}")
+
+
+def join_counts(marks, rows, second):
+    """Counts for one proof.  marks: labels the first referee marked; rows: lines of join.tsv; second: (labels, marked labels) of the second table."""
+    T = collections.Counter(); labels, marked = second; hit = set()
+    for mk in marks:
+        lab, _ = match_label(mk, [q[0] for q in rows]); T["marks handed back"] += 1
+        if lab is None:
+            T["marks without a line in join.tsv"] += 1; continue
+        q = next(q for q in rows if q[0].strip() == lab) + ["", "", ""]; named = [] if q[1].strip() in ("-", "") else [s.strip() for s in q[1].split(" | ")]
+        found = [n for n in named if n in labels]; T["lines named that are not in the second table"] += len(named) - len(found)
+        again = any(n in marked for n in found); hit.update(n for n in found if n in marked)
+        said = q[2].strip().lower()
+        kind = "not treated" if not found else "marked again" if again else "follows"       # the table decides; the joiner's word is compared with it
+        T[f"second referee on a step marked before: {kind}"] += 1; T["the joiner's word differs from the table"] += kind != said
+        if kind == "marked again":
+            T[f"marked again: {q[3].strip().lower() or '-'}"] += 1
+    T["second referee: marks on steps marked before"] = len(hit); T["second referee: marks on steps that had none"] = len(set(marked) - hit)
+    return T
+
+
+def cmd_mendjoinscore(a):
+    T = collections.Counter()
+    for x in json.load(open(f"{a.dest}/readers/index.json")):
+        d = f"{a.dest}/readers/{x['reader']}"; g = "planted" if x["planted"] else "as handed in"
+        if not os.path.exists(f"{d}/done.txt") or not os.path.exists(f"{d}/join.tsv"):
+            T[f"{g}: not handed in"] += 1; continue
+        rows = [l.rstrip("\n").split("\t") for l in open(f"{d}/join.tsv", encoding="utf-8") if l.strip() and not l.startswith("#")]
+        st, mk = _steps(f"{d}/second_steps.tsv"); t = join_counts(x["marks"], rows, ([q[0].strip() for q in st], [q[0].strip() for q in mk]))
+        if a.show:
+            print(f"   {x['reader']}: " + "; ".join(f"{k} {v}" for k, v in sorted(t.items()) if v))
+        for k, v in t.items():
+            T[f"{g}: {k}"] += v
+        T[f"{g}: proofs"] += 1
+    for k in sorted(T):
+        print(f"{k}: {T[k]}")
+    json.dump(dict(T), open(f"{a.dest}/mendjoinscore.json", "w"), indent=1)
 
 
 def cmd_mendscore(a):

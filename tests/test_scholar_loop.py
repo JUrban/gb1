@@ -179,3 +179,14 @@ def test_falsemark_folder_and_mend_with_the_false_table():
         x = json.load(open(f"{tmp}/mend/readers/index.json"))[0]; d = f"{tmp}/mend/readers/t1"
         assert x["marks"] == ["2"] and x["false_mark"] == "2" and "no: also needs" in open(f"{d}/referee/steps.tsv").read() and open(f"{d}/referee/report.md").read() == "fine; but 2"
         assert not os.path.exists(f"{d}/false.tsv") and not any("false" in f for f in os.listdir(d) + os.listdir(f"{d}/referee"))   # nothing tells the mender
+
+
+def test_join_counts_takes_the_table_over_the_joiners_word():
+    marks = ["2", "5 (a)", "7"]
+    rows = [["2", "II first | II second", "follows", "-"], ["5 (a)", "V a", "marked again", "same matter"], ["7", "-", "not treated", "-"]]
+    second = (["I", "II first", "II second", "V a", "VI"], ["II second", "V a", "VI"])       # the joiner overlooked the mark on "II second"
+    t = SL.join_counts(marks, rows, second)
+    assert t["second referee on a step marked before: marked again"] == 2 and t["second referee on a step marked before: not treated"] == 1
+    assert t["the joiner's word differs from the table"] == 1 and t["marked again: same matter"] == 1
+    assert t["second referee: marks on steps marked before"] == 2 and t["second referee: marks on steps that had none"] == 1
+    assert SL.join_counts(["9"], [["9", "nine | ten", "follows", "-"]], (["nine"], []))["lines named that are not in the second table"] == 1

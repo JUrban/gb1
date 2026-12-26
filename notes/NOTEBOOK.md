@@ -14918,3 +14918,24 @@ of the two answers and is passed on to the next referee.
 **With H50, what the control changes.**  In H50 all 22 marks were taken as right; here, with the same brief,
 6 of 8 wrong ones were refused.  So the 22 of 22 is not a writer that mends whatever is marked.  It does not
 show that all 22 were right: two of them could be of the terse kind.
+
+## H52 and H54, a departure before any result is read: "marked again" needs a join that labels do not give (26 Dec 2026, 15:37 UTC)
+
+The first count for the four 1927 proofs came back with 14 of 16 marked steps "not in the second table": the
+Sonnet referees cut and name the steps in their own way, and the scorer joins on labels.  (In H50 the Opus
+referees kept half the labels and I read the other half myself; for 1927 and 1934 I do not read the tables.)
+So the measure "of the marks, how many are marked again" cannot be taken by the scorer as it is, and the 10
+marks the Sonnet referees made there are all counted as "on steps that had none", which is not known.
+
+**What I add.**  A join stage: `scholar_loop.py mendjoin MEND MREF DEST` gives a reader (Sonnet, brief
+`config/scholar_mendjoin.md`) the first referee's table, `mend.tsv`, the mended proof and the second
+referee's table, and asks only which lines of the second table treat each step the first referee marked.
+`mendjoinscore` then takes *marked again* from the second table itself (a named line whose fourth column
+begins with "no"), not from the joiner's word, and counts where the two differ.  A test covers the count.
+
+**Check of the joiner.**  For four of the twelve proofs of H54 (t13, t13x, t18, t18x: 13 of the 22 marks) I
+make the join myself from the tables and compare; the other eight proofs of H54 I join myself only.
+
+**The expectations and decision rules of H52 and H54 stand as registered**; "marked again" in them is read as
+*marked again, same matter or another* on the lines that treat the step, which is the harder reading for the
+stage.  Cost: 17 joiners, about 0.4 million Sonnet tokens.

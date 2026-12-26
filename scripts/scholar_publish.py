@@ -14,6 +14,7 @@ import json, os, shutil, subprocess, sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEST = os.environ.get("SCHOLAR_PUBLISH_DEST") or os.path.join(HERE, "annotations", "scholar_loop")      # the variable: a trial run elsewhere
 MODEL = "claude-opus-5-6"
+SONNET = "claude-sonnet-5-6"
 D = "data/loop"
 
 # (manuscript, stage folder, [source OUT folders], brief, notebook entry, what the readers had, extra flag)
@@ -73,10 +74,18 @@ tokens, sources).
     referee_second_brief/  H47, H48: the brief that tests every step against what it cites (steps.tsv); for 1929/30
                            on errors made to order (folders ending in x) and on the proofs as handed in
     referee_first_brief_on_the_same_plants/     H47: the first brief on the same errors
+    referee_third_brief/   H49: a brief with a fifth column (does the result rest on the step); not adopted
+    referee_second_brief_sonnet/   H49: the second brief with claude-sonnet-5-6 as the referee, on the same proofs
+    mend/                  stage 10 (H50, H52): the writer answers each marked step (mend.tsv: mended, corrected,
+                           struck, kept), the proof after it (answer_v2.md), the table it was given
+    mendref/, mendref_sonnet/      the mended proofs before a new referee (H50: Opus; H52, H54: Sonnet)
+    mend_false_mark/       H53, the control of stage 10: each table holds one mark that is false (false.tsv)
     ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
     ms2930/agenda_doubts.tsv                  what the readers of stage 8 entered at the ink
 
-**How to read these files.**  Everything here is the work of readers of one family (`claude-opus-5-6`).  A reading
+**How to read these files.**  Everything here is the work of readers of one family (`claude-opus-5-6`; in the
+folders whose name ends in `_sonnet`, and for the writers of the false marks, `claude-sonnet-5-6`; each
+PROVENANCE.json names the model).  A reading
 "shown in the ink" is that family's testimony and no more; the 1929/30 transcription is never changed, and every
 proposal on a transcribed row is a doubt for an expert to judge.  A proof "supplied by a reader" or "proved by
 hand" in `ledger/` and `results/` has been checked by nobody but its writer, apart from the calculations its
@@ -92,8 +101,8 @@ The 1934 manuscript went through the same stages; its files are not published, o
 
 
 def prov(folder, **kw):
-    kw = dict(pipeline="scholar loop (meaning and ink, with calculation)", model=MODEL, harness="Claude Code sub-agents, one folder a reader, no network",
-              notebook="notes/NOTEBOOK.md", report="reports/scholar_loop.md", **kw)
+    kw = {**dict(pipeline="scholar loop (meaning and ink, with calculation)", model=MODEL, harness="Claude Code sub-agents, one folder a reader, no network",
+                 notebook="notes/NOTEBOOK.md", report="reports/scholar_loop.md"), **kw}
     json.dump(kw, open(os.path.join(folder, "PROVENANCE.json"), "w"), indent=1, ensure_ascii=False)
 
 
@@ -268,7 +277,12 @@ def main():
         prov(dst, manuscript=ms, stage="next: one reader for each open matter of the table of results", brief="config/scholar_next.md", registered_and_reported="H45",
              readers=len(rows) - 1, readers_had="the item with the lines of the tables it cites, the ledger readers' folders of at most two units (pages, photographs, first reader, ledger, programs), the account, a checker",
              sources=[nx], tokens=tokens.get(f"{ms}/next", "see the notebook"))
-    for ms, rf, name, entry, brief in (                                                           # the referees of the proofs of the agenda turn
+    for ms, rf, name, entry, brief, *mod in (                                                     # the referees of the proofs of the agenda turn
+            ("ms2930", f"{D}/L8/ref3", "referee_third_brief", "H49", "config/scholar_referee3.md (the plants of referee_second_brief); not adopted"),
+            ("ms2930", f"{D}/L8/ref2s", "referee_second_brief_sonnet", "H49", "config/scholar_referee2.md (the plants of referee_second_brief)", SONNET),
+            ("ms2930", f"{D}/L8/mendref", "mendref", "H50", "config/scholar_referee2.md, on the mended proofs of mend/"),
+            ("ms2930", f"{D}/L8/mendref_s", "mendref_sonnet", "H54", "config/scholar_referee2.md, on the mended proofs of mend/", SONNET),
+            ("ms1927", f"{D}/L8/mendref_1927", "mendref_sonnet", "H52", "config/scholar_referee2.md, on the mended proofs of mend/", SONNET),
             ("ms2930", f"{D}/L6/referee/r2930", "referee", "H46", "config/scholar_referee.md (planted errors: config/scholar_flaw.md)"),
             ("ms1927", f"{D}/L6/referee/r1927", "referee", "H46", "config/scholar_referee.md"),
             ("ms2930", f"{D}/L7/ref2", "referee_second_brief", "H47", "config/scholar_referee2.md (planted errors: config/scholar_flaw_reason.md, and two of H46)"),
@@ -300,7 +314,35 @@ def main():
         prov(dst, manuscript=ms, stage="referee: a second reader tries to break each proof of the agenda turn", brief=brief,
              registered_and_reported=entry, readers=len(rows) - 1,
              readers_had="the item, the pages with photographs, the first reader's answer, verdict and programs; not the other referees, not the record of a planted error",
-             sources=[rf], tokens=tokens.get(f"{ms}/referee", "see the notebook") if name == "referee" else tokens.get(f"{ms}/referee_second_brief", "see the notebook"))
+             sources=[rf], model=mod[0] if mod else MODEL, tokens=tokens.get(f"{ms}/{name}", tokens.get(f"{ms}/referee_second_brief", "see the notebook")))
+    for ms, md, name, entry, false in (                                                           # stage 10: the menders, and their control
+            ("ms2930", f"{D}/L8/mend", "mend", "H50", None), ("ms1927", f"{D}/L8/mend_1927", "mend", "H52", None),
+            ("ms2930", f"{D}/L8/mend_false", "mend_false_mark", "H53", f"{D}/L8/falsemark")):
+        idx = os.path.join(HERE, md, "readers", "index.json")
+        if not os.path.exists(idx):
+            continue
+        dst = os.path.join(DEST, ms, name); os.makedirs(dst, exist_ok=True)
+        rows = ["# mender, marked steps handed back, the proof it was given (as handed in; with a planted error), the step with the false mark (control)"]
+        for x in json.load(open(idx)):
+            rd = os.path.join(HERE, md, "readers", x["reader"]); d2 = os.path.join(dst, x["reader"]); os.makedirs(d2, exist_ok=True)
+            for f, g in (("answer_v2.md", "answer_v2.md"), ("mend.tsv", "mend.tsv"), ("done.txt", "done.txt"), ("referee/steps.tsv", "referee_steps.tsv"), ("referee/report.md", "referee_report.md")):
+                if os.path.exists(os.path.join(rd, f)):
+                    shutil.copyfile(os.path.join(rd, f), os.path.join(d2, g))
+            ck = os.path.join(rd, "checks")
+            for f in sorted(os.listdir(ck)) if os.path.isdir(ck) else []:
+                if f.endswith((".py", ".txt")) and os.path.getsize(os.path.join(ck, f)) < 200_000:
+                    os.makedirs(os.path.join(d2, "checks"), exist_ok=True); shutil.copyfile(os.path.join(ck, f), os.path.join(d2, "checks", f))
+            if false and os.path.exists(os.path.join(HERE, false, "false", x["reader"], "false.tsv")):   # which mark is the false one, and why it is wrong
+                shutil.copyfile(os.path.join(HERE, false, "false", x["reader"], "false.tsv"), os.path.join(d2, "false.tsv"))
+            rows.append(f"{x['reader']}\t{len(x.get('marks', []))}\t{'with a planted error' if x.get('planted') else 'as handed in'}\t{x.get('false_mark', '-')}")
+        open(os.path.join(dst, "index.tsv"), "w", encoding="utf-8").write("\n".join(rows) + "\n")
+        for f in sorted(os.listdir(os.path.join(HERE, md))):
+            if f.startswith("mendscore") and f.endswith(".json"):
+                shutil.copyfile(os.path.join(HERE, md, f), os.path.join(dst, f))
+        prov(dst, manuscript=ms, stage="mend: the writer of a proof answers the steps its referee marked" + ("; control: one mark in each table is false (false.tsv), written by a claude-sonnet-5-6 reader" if false else ""),
+             brief="config/scholar_mend.md" + (" (the false marks: config/scholar_falsemark.md)" if false else ""), registered_and_reported=entry, readers=len(rows) - 1,
+             readers_had="the item, the pages, the proof as handed in with its programs, the referee's table of steps and report (here as referee_steps.tsv, referee_report.md); not the record of a planted error or of a false mark",
+             sources=[md], tokens=tokens.get(f"{ms}/mend" if not false else f"{ms}/false_mark_menders", "see the notebook"))
     doubts_tables(os.path.join(DEST, "ms2930"), env)
     open(os.path.join(DEST, "README.md"), "w", encoding="utf-8").write(README)
     n = sum(len(fs) for _, _, fs in os.walk(DEST)); size = sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(DEST) for f in fs)
