@@ -269,6 +269,21 @@
     "protocol": "decoder prefix counts and choice retention on three panels",
     "inference": false
   },
+  "fold-inputs": {
+    "model": "1929-30 training projection with fold and reserved pages excluded",
+    "protocol": "hand labels and training-only crops and text blocks",
+    "inference": false
+  },
+  "adapted-fold": {
+    "model": "adapted trigram without the 1927 source",
+    "protocol": "external vocabulary plus permitted 1929-30 blocks",
+    "inference": false
+  },
+  "fold-train-smoke": {
+    "model": "A1-style optical recogniser initialized from p1_fh_r6z_s1 last",
+    "protocol": "two nominal steps per epoch for two CPU epochs without 1927",
+    "inference": false
+  },
   "choice-support": {
     "model": "frozen Qwen4 changes and whole-line choices",
     "protocol": "token support under all optimal alignments and two smoothed rates",

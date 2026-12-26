@@ -146,3 +146,8 @@ q4-position-bottom,qwen4-cpu-choice,position.py,87f6a32,1929-30,reversed display
 q4-position-paired,choice-position,position_eval.py,456de76,1929-30,word costs and switching by order and number,,q4-choice-forward q4-choice-reverse q4-position-top q4-position-bottom q4-choice-both,position.md
 q4-support-fit,choice-support,support.py,488292e,1929-30,strict edits with and without forward support on pilot and fold 0,,q4-confidence-refit q4-choice-forward q4-choice-reverse q4-choice-both,support.md
 q4-support-test,choice-support,support.py,488292e,1929-30,fixed predictions on fold 1 strict edits,,q4-support-fit q4-selective1-score,support.md
+a1c-projection3,fold-inputs,../53-folds/project_fold.py,a21ec53,1929-30,training projection excluding fold 3 and reserved pages,,,../53-folds/README.md
+a1c-projection4,fold-inputs,../53-folds/project_fold.py,a21ec53,1929-30,training projection excluding fold 4 and reserved pages,,,../53-folds/README.md
+a1c-lm3,adapted-fold,../53-folds/fold_lm.py,f70b08a,1929-30,adapted fold 3 language model without 1927,,a1c-projection3,../53-folds/README.md
+a1c-lm4,adapted-fold,../53-folds/fold_lm.py,f70b08a,1929-30,adapted fold 4 language model without 1927,,a1c-projection4,../53-folds/README.md
+a1c-cpu-smoke3,fold-train-smoke,../53-folds/fold_train.py,f70b08a,1929-30,small CPU checkpoint test only on fold 3 training data,,a1c-projection3,../53-folds/README.md
