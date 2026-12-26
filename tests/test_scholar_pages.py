@@ -47,3 +47,12 @@ def test_a_compound_divided_otherwise_is_one_place_and_no_unpaired_word():
     assert dict(K) == {"division": 1}
     K, _ = DK.kinds("wir zeigen nun dass es gilt".split(), "wir zeigten nun auch dass er gilt".split())
     assert dict(K) == {"another form (same first four letters)": 1, "word only the reading has": 1, "another word": 1}
+
+
+def test_two_forms_of_one_word_are_told_from_two_words():
+    sys.path.insert(0, os.path.join(HERE, "scripts"))
+    import frames_second_word as FS
+    assert FS.same_stem("formel", "formeln") and FS.same_stem("zeigt", "zeigte") and FS.same_stem("mengen", "menge") and FS.same_stem("ersetzen", "ersetzt")
+    assert not FS.same_stem("beweis", "bewegung") and not FS.same_stem("der", "den") and not FS.same_stem("satz", "satz") and not FS.same_stem("zeigt", "folgt")
+    q = dict(x="mengen", y="menge", in_lex=True, support=0.01, alts=[("mengen", 0.5), ("menge", 0.01)])
+    assert FS.best_form(q) == ("mengen", 50.0) and dict(FS.rule([q], 10)) == {"changed": 1, "mended": 1} and not FS.rule([q], 100)

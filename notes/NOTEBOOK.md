@@ -12393,3 +12393,31 @@ the notebook's development blocks) only if on both folds, at the other fold's R,
 one broken and at least 12 in all.  (a) decides whether a sheet of candidates for a judge is worth building: yes
 if the transcription's word is among the ten best at 30 % or more of the other-word places with the reading's
 own limits; the cost of such a judge is then stated before anything is run.
+
+## H31 result: the frames propose the other word at 29 % of the places and cannot decide an ending (26 Dec 2026, 06:02)
+
+`scripts/frames_second_word.py` (CPU, no reader): folds 0 and 1, 349 scored rows, 1,825 letter words of the
+finished reading with a partner in the transcription; the reading's own word limits.
+
+| | fold 0 | fold 1 | both |
+|---|---|---|---|
+| right words | 853 | 836 | 1,689 |
+| of them, the reading's word is the optically best of the lexicon | 662 | 690 | 1,352 = 80 % |
+| another word | 34 | 49 | 83 |
+| the transcription's word among the best 1 / 5 / 10 / 30 | 1 / 3 / 9 / 10 | 4 / 12 / 15 / 17 | 5 / 15 / **24** / 27 |
+| another form | 31 | 22 | 53 |
+| the transcription's form among the best 1 / 5 / 10 | 10 / 26 / 26 | 2 / 18 / 20 | 12 / **44** / 46 |
+| ending rule, at the R of the other fold: mended / broken | 1 / 9 | 0 / 8 | **1 / 17** |
+
+*Against the registration.*  (a) Another word among the ten best: 25 to 35 % expected, 24 of 83 = 29 %; the bar
+for building a sheet of candidates was 30 %: **just under, not built**.  Another form among the five best: 60 to
+75 % expected, 83 % found.  (b) Endings: 10 to 20 mended at 1 broken for 2 expected; **1 mended and 17 broken**.
+At no R on either fold does the rule mend as many as a quarter of what it breaks (at R = 1: 11 mended, 122
+broken).  Closed.
+
+*What it says.*  At one right word in five the recogniser scores another lexicon word higher than the right
+one, and at right words it prefers another ending far more often than at wrong ones: its frames carry less about
+the ending than the text and image readers already used.  That is H18 again, now for endings.  As a proposer the
+frames hold more than the stored alternatives did (29 % against 12 % for other words), but a judge would have to
+look at ten candidates at every doubtful word to gain a quarter of the other-word places, about 1 word in 100;
+with the judges' measured false choices on words that are neither (3 and 6 of 32) that does not pay.
