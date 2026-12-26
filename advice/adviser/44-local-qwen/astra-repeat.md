@@ -74,3 +74,26 @@ analysis. Preserve the two directions of agreement and disagreement
 with the fixed strict local answers on the same components. Report
 the coverage loss and conditional counts for each notebook. Keep
 the three transcriptions separate even where all agree.
+
+## Assignment check
+
+The [planner](astra_repeat.py) fixes the possible queues before
+the first repeat. It recreates the prior contextual access sets
+from the actual assigned group boundaries and neighbours. Match
+the repeated 1934 views first within each sheet to distinct sessions.
+Then assign each expansion group with at most five slots per reader,
+using deterministic augmenting paths. Within each expansion queue
+use the same ID ranking. The planned totals including the six double
+readings are 45, 44, 44 and 46. These are upper limits.
+
+The compact sorted-key JSON of the ten assignment tables has SHA-256
+`a2fb51befba39d9c9d01cd3c5a88097e62de2daf0153077a017946fca696f9a9`.
+All 16 private assignment copies and their prior access sets match
+the schedule. The [checks](test_astra_repeat.py) cover selection,
+exposure, additional neighbours and 256 small assignment problems
+against enumeration. No reading is needed for either check.
+
+```bash
+python -B astra_repeat.py --check-issued "$PRIVATE"
+python -B -m unittest -q test_astra_repeat test_context_sources
+```
