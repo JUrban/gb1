@@ -1,0 +1,77 @@
+119 pages, 2497 rows, 2140 manuscript and 3652 book windows
+Principia p.144 *10·22   ∀ ∧   separate iff merged
+Principia p.145 *10·42   ∃ ∨   separate iff merged
+Principia p.145 *10·5   ∃ ∧   merged implies separate
+Principia p.147 *10·22   ∀ ∧   merged iff separate
+Principia p.154 *10·41   ∀ ∨   separate implies merged
+Principia p.154 *10·42   ∃ ∨   separate iff merged
+Principia p.155 *10·5   ∃ ∧   merged implies separate
+agenda	manuscript	books
+g01	123:r05–08 | 118:r10–13 | 38:r15–19	Principia p.503 | Principia p.341 | Principia p.29
+g02	106:r15–21 | 24:r23–26 | 88:r02–05	Russell p.87 | Dedekind §64 | Principia p.316
+g03	100:r09–13 | 88:r01–04 | 82:r15–18	Couturat §28 | Dedekind §63 | Dedekind §119
+g04	100:r18–21 | 72:r04–07 | 28:r05–08	Principia p.10 | Principia p.9 | Russell p.180
+g05	43:r07–10 | 24:r16–19 | 37:r18–21	Frege §82 | Principia p.338 | Russell p.92
+g06	17:r04–07 | 31:r09–12 | 37:r21–24	Russell p.192 | Couturat §3 | Dedekind §26
+g07	95:r02–06 | 98:r07–10	Principia p.156 | Principia p.538 | Principia p.273
+follow	092.3	Possible merge of existential signs on p.93 r20–21	74:r25–28 | 76:r24–27 | 93:r20–23
+follow	096.2	Possible merge of existential signs on p.98 r03–04	74:r25–28 | 76:r24–27 | 93:r20–23
+follow	096.4	Possible merge of existential signs on p.98 r03–04	74:r25–28 | 76:r24–27 | 93:r20–23
+follow	096.5	Possible merge of existential signs on p.98 r03–04	74:r25–28 | 76:r24–27 | 93:r20–23
+follow	097.1	Possible merge of existential signs on p.98 r03–04	74:r25–28 | 76:r24–27 | 93:r20–23
+follow	097.4	Possible merge of existential signs on p.98 r03–04	74:r25–28 | 76:r24–27 | 93:r20–23
+follow	097.5	Possible merge of existential signs on p.98 r03–04	74:r25–28 | 76:r24–27 | 93:r20–23
+{'stops': 641, 'law_cards': 19, 'with_ms': 614, 'with_books': 632}
+item	supplied	also implicit	with MS	with books	with translated terms
+g01	9	2	11	11	5
+g02	9	1	9	10	2
+g03	3	7	10	10	1
+g04	10	3	13	13	1
+g05	11	2	10	13	4
+g06	11	9	17	20	0
+g07	8	4	10	12	4
+page	row	cited	near	local	ask	mix*
+4	6	50	-	1	1	1
+10	13	68	-	-	-	-
+11	19	60	-	-	-	-
+17	17	1	-	-	6	-
+17	18	84	-	-	-	-
+18	16	17	1	-	-	2
+21	12	22	2	3	8	5
+21	10	24	6	8	8	-
+28	6	21	-	5	5	-
+28	20	24	6	6	6	-
+31	22	32	2	-	-	4
+32	28	33	2	1	1	1
+32	5	30	3	-	-	6
+33	14	32	1	1	1	1
+38	22	39	2	1	2	3
+41	9	40	1	1	1	1
+41	24	42	2	-	-	4
+49	1	47	3	1	10	3
+49	21	47	3	7	2	4
+66	17	62	6	-	-	-
+71	3	70	1	6	3	2
+79	16	115	-	1	1	1
+80	20	81	2	1	1	1
+95	5	97	4	1	1	1
+97	20	74	-	-	-	-
+106	12	104	3	-	-	6
+124	7	122	3	3	3	5
+sample	n	method	1	3	10
+all	27	near	4	15	19
+all	27	local	9	11	16
+all	27	ask	7	11	17
+all	27	mix*	7	11	18
+gap>4	8	near	0	0	0
+gap>4	8	local	2	2	3
+gap>4	8	ask	2	2	4
+gap>4	8	mix*	2	2	2
+1 {'cases': 8, 'schema false': 1, 'merge error': 0, 'swapped error': 0, 'and error': 2, '98 false': 0, '98 error': 0}
+2 {'cases': 64, 'schema false': 3, 'merge error': 0, 'swapped error': 0, 'and error': 24, '98 false': 0, '98 error': 0}
+3 {'cases': 512, 'schema false': 7, 'merge error': 0, 'swapped error': 0, 'and error': 182, '98 false': 0, '98 error': 0}
+4 {'cases': 4096, 'schema false': 15, 'merge error': 0, 'swapped error': 0, 'and error': 1200, '98 false': 0, '98 error': 0}
+E | domain 2 {'merged only': 0, 'separate only': 0}
+E & domain 2 {'merged only': 0, 'separate only': 2}
+U | domain 2 {'merged only': 2, 'separate only': 0}
+U & domain 2 {'merged only': 0, 'separate only': 0}
