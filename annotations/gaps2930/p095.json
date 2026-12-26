@@ -1,0 +1,151 @@
+{
+ "page": 95,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "08": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(\\mathfrak{A}(x) \\to A(x)) \\to (x) A(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "deduktionsgleich mit $(x) \\mathfrak{A}(x)$.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x) \\mathfrak{A}(x)$"
+   ]
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "nämlich $(x)(\\mathfrak{A}(x) \\to A(x)) \\to ((x) \\mathfrak{A}(x) \\to (x) A(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x)(\\mathfrak{A}(x) \\to A(x)) \\to ((x) \\mathfrak{A}(x) \\to (x) A(x))$"
+   ]
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(x) \\mathfrak{A}(x)$ die gewünschte Formel. andrerseits erhalten wir aus dieser $(x) \\mathfrak{A}(x)$,",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x) \\mathfrak{A}(x)$",
+    "$(x) \\mathfrak{A}(x)$"
+   ]
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(\\mathfrak{A}(x) \\to A(x)) \\to (x) A(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "für $A(c)$ Einsetzen $\\mathfrak{A}(c)$, weil $(x)(\\mathfrak{A}(x) \\to \\mathfrak{A}(x))$ ableitbar ist.",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A(c)$",
+    "$\\mathfrak{A}(c)$",
+    "$(x)(\\mathfrak{A}(x) \\to \\mathfrak{A}(x))$"
+   ]
+  },
+  "19": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "ebenso ergibt sich, dass [eine?] Formel",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "21": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(u)(v) \\mathfrak{A}(x,u,v)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "23": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(u)(v)(\\mathfrak{A}(x,u,v) \\to A(x,u,v))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "24": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (Ex)(u)(v) A(x,u,v)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "25": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "vorausgesetzt, dass die Formelvariable $A$ [mit?] drei Argumenten nicht in $\\mathfrak{A}(x,u,v)$ vorkommt.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A$",
+    "$\\mathfrak{A}(x,u,v)$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l08 | formula read | 1 | $(x)(\\mathfrak{A}(x) \\to A(x)) \\to (x) A(x)$ | 94 | German A first, then Latin A twice | applied |",
+  "| l10 | formula read | 3 | $(x) \\mathfrak{A}(x)$ | 94 | German A | applied |",
+  "| l12 | formula read | 2 | $(x)(\\mathfrak{A}(x) \\to A(x)) \\to ((x) \\mathfrak{A}(x) \\to (x) A(x))$ | 92 | German and Latin A alternate | applied |",
+  "| l15 | formula read | 1 | $(x) \\mathfrak{A}(x)$ | 93 | German A | applied |",
+  "| l15 | formula read | 10 | $(x) \\mathfrak{A}(x)$ | 93 | German A | applied |",
+  "| l17 | formula read | 1 | $(x)(\\mathfrak{A}(x) \\to A(x)) \\to (x) A(x)$ | 93 | as in r08 | applied |",
+  "| l18 | formula read | 2 | $A(c)$ | 80 | Latin A; the letter in the bracket is a small c with a thick head; a blot before the A is cancelled | applied |",
+  "| l18 | formula read | 4 | $\\mathfrak{A}(c)$ | 80 | German A, same small letter in the bracket | applied |",
+  "| l18 | formula read | 7 | $(x)(\\mathfrak{A}(x) \\to \\mathfrak{A}(x))$ | 88 | both letters are the German one | applied |",
+  "| l19 | read differently | 5 | eine | 70 | short level dash above a blotted-out sign; the dash is the sign for this word, the blot the cancelled article | applied |",
+  "| l21 | formula read | 1 | $(Ex)(u)(v) \\mathfrak{A}(x,u,v)$ | 92 | y in the second place struck out, u written above it | applied |",
+  "| l23 | formula read | 1 | $(x)(u)(v)(\\mathfrak{A}(x,u,v) \\to A(x,u,v))$ | 93 | German, then Latin A | applied |",
+  "| l24 | formula read | 1 | $\\to (Ex)(u)(v) A(x,u,v)$ | 93 | begins with the arrow, continues r23; comma at the end | applied |",
+  "| l25 | formula read | 5 | $A$ | 92 | Latin A | applied |",
+  "| l25 | formula read | 11 | $\\mathfrak{A}(x,u,v)$ | 92 | German A | applied |"
+ ],
+ "counts": {
+  "applied": 15
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 13 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 13.",
+  ""
+ ]
+}

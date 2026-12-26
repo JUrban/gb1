@@ -1,0 +1,16 @@
+r13	formula	1	${\rm Max}:$	92	longhand Max with colon, above the braced lines
+r14	formula	1	$(A - B) - A$	95	first line inside the brace; a long flat bracket is drawn over (A - B)
+r16	formula	1	$= \{ 0 - A = 0$	65	equals sign, large brace, second line 0 - A, then = 0 and full stop; the first line inside the brace is the row r14; a sign left of the brace is blotted out
+r17	formula	1	$0$	88	single zero below 0 - A, third line under the brace
+r19	replace	2	setzt	82	one short outline, the same as setzt in N3; no ending
+r19	formula	4	$A = \frac{1}{2}, B = 1$	96	clear; after the next word a blotted out sign
+r20	formula	1	$(A \to (A \to B)) \to (A \to B) = (1 - \frac{1}{2}) - ((1 - \frac{1}{2}) - \frac{1}{2})$	95	last bracket at the edge of the frame
+r21	formula	1	$= \frac{1}{2} - 0 = \frac{1}{2} \neq 0$	96	clear
+r22	formula	1	$((A \to B) \to ((B \to C) \to (A \to C))$	85	large first bracket, drawn over twice, is not closed in this row; it is closed at the end of r26 and encloses the whole remark
+r23	formula	3	$(B \to C) \to (A \to C)$	95	before hat a letter A is struck out
+r24	formula	3	$(C - A) - (C - B) = B - A$	95	clear
+r25	formula	8	$B \geq C \geq A$	90	under the second sign the equality strokes are added below
+r26	formula	1	$C - A$	95	full stop after it
+r26	replace	6	gesamte	50	short sign and outline before ausdruck; reading is no word
+r26	insert	after 8	da	88	comma, then the small looped sign for da, before the last formula
+r26	formula	9	$B - A \geq C - A$	94	full stop and closing bracket after it

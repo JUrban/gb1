@@ -1,0 +1,24 @@
+r07	insert	after 0	„	70	two short strokes at the left margin of the row, ditto mark under "von" of the row above
+r07	formula	1	$\mathfrak{A}(a,b) \to \mathfrak{B}(a,b)$	93	German hand A, long arrow, looped B
+r08	formula	2	$(Ex)(y) \mathfrak{A}(x,y) \to (Ex)(y) \mathfrak{B}(x,y)$	94	one line; first E is overwritten and thick
+r09	formula	1	$A(a) \sim \overline{\overline{A(a)}}$	85	Latin A with cross stroke; two bars over the whole right side
+r11	move	1-2	after r10:1	88	signs stand low right after the first word of r10, before the long second word
+r12	formula	1	$(x) A(x) \sim (x) \overline{\overline{A}}(x)$	84	two short bars over the second A only
+r12	formula	4	$(Ex)$	95	bracket, E, x
+r14	formula	1	$\mathfrak{A}(a,b,c) : (x)(y)(z) \mathfrak{A}(x,y,z)$	90	two formulas with a colon between them
+r16	formula	1	$(x)(y) \mathfrak{A}(x,y)$	95	before the word outline
+r16	formula	4	$(y)(x) \mathfrak{A}(x,y)$	94	end of row
+r18	move	1-2	after r17:1	88	signs stand low right after the first word of r17, before the second
+r19	formula	1	$(x)(\mathfrak{A} \to \mathfrak{B}(x))$	95	start of row
+r19	formula	4	$\mathfrak{A} \to (x) \mathfrak{B}(x)$	95	end of row
+r22	formula	1	$(x)(\mathfrak{A} \vee \mathfrak{B}(x))$	95	start of row
+r22	insert	after 2	in $\mathfrak{A} \vee (x) \mathfrak{B}(x)$	93	small sign as in r19, a crossed-out sign, then the formula
+r24	move	1-2	after r23:2	86	signs stand low right after the second word of r23, before its last outline
+r26	formula	2	$(x)(\mathfrak{A}(x) \& \mathfrak{B}(x))$	94	after the colon
+r26	formula	5	$(x) \mathfrak{A}(x) \& (x) \mathfrak{B}(x)$	94	end of row, slightly raised
+r27	formula	1	$(Ex)(\mathfrak{A}(x) \vee \mathfrak{B}(x))$	94	left part of the row
+r27	insert	after 1	„ „ $(Ex) \mathfrak{A}(x) \vee (Ex) \mathfrak{B}(x)$	88	two ditto marks under the words of r26, then a second formula; first E overwritten
+r28	formula	1	$\overline{(x)} \mathfrak{A}(x)$	92	bar over the quantifier only
+r28	formula	4	$(Ex) \overline{\mathfrak{A}(x)}$	92	bar over the letter with its argument
+r29	formula	1	$\overline{(Ex)} \mathfrak{A}(x)$	92	bar over the quantifier only
+r29	insert	after 1	„ „ $(x) \overline{\mathfrak{A}(x)}$	88	two ditto marks under the words of r28, then a second formula with bar

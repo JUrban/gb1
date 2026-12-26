@@ -1,0 +1,269 @@
+{
+ "page": 74,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(A(x) \\& B(x)) \\sim ((x) A(x) \\& (x) B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A(a) \\& B(a) \\to A(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(A(x) \\& B(x)) \\to (x) A(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "ebenso $(x)(A(x) \\& B(x)) \\to (x) B(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x)(A(x) \\& B(x)) \\to (x) B(x)$"
+   ]
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(x)(A(x) \\& B(x)) \\to (x) A(x) \\& (x) B(x)$ (also [unterableitung?]",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x)(A(x) \\& B(x)) \\to (x) A(x) \\& (x) B(x)$"
+   ]
+  },
+  "13": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A(a) \\to (B(a) \\to (A(a) \\& B(a)))$ einfacher:",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A(a) \\to (B(a) \\to (A(a) \\& B(a)))$"
+   ]
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x) A(x) \\to A(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x) A(x) \\to A(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x) A(x) \\to (B(a) \\to A(a) \\& B(a))$ $(x) B(x) \\to B(a)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$B(a) \\to ((x) A(x) \\to A(a) \\& B(a))$ $(x) A(x) \\& (x) B(x)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to A(a) \\& B(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "19": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x) B(x) \\to B(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "20": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (x)(A(x) \\& B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "22": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x) B(x) \\to ((x) A(x) \\to A a \\& B a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "23": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$\\to (x) A(x) \\to (x)(A(x) \\& B(x))$ diese [ist?] [ableitbar.?]",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\to (x) A(x) \\to (x)(A(x) \\& B(x))$"
+   ]
+  },
+  "24": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x) A(x) \\& (x) B(x) \\to (x)(A(x) \\& B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "25": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A(a) \\vee B(a) \\to (Ex) A(x) \\vee (Ex) B(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "26": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(A(x) \\vee B(x)) \\to (Ex) A(x) \\vee (Ex) B(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "27": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A(a) \\to A(a) \\vee B(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "28": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex) A(x) \\to (Ex)(A(x) \\vee B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "29": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex) B(x) \\to (Ex)(A(x) \\vee B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "30": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex) A(x) \\vee (Ex) B(x) \\to (Ex)(A(x) \\vee B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "34": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "die Formeln gelten nicht, wenn $(x)$ mit $\\vee$ $(Ex)$ mit $\\&$ zusammengenommen werden.",
+   "formulas": 4,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l06 | formula read | 1 | $(x)(A(x) \\& B(x)) \\sim ((x) A(x) \\& (x) B(x))$ | 94 | second (x) after the & small and cramped | applied |",
+  "| l07 | formula read | 1 | $A(a) \\& B(a) \\to A(a)$ | 94 | a (x) at the beginning of the line is crossed out and left out | applied |",
+  "| l09 | formula read | 1 | $(x)(A(x) \\& B(x)) \\to (x) A(x)$ | 94 | middle line of the frame; the lines above and below are r07, r10 and r11; brace at the right | applied |",
+  "| l10 | formula read | 2 | $(x)(A(x) \\& B(x)) \\to (x) B(x)$ | 94 | clear; long line underneath | applied |",
+  "| l11 | formula read | 1 | $(x)(A(x) \\& B(x)) \\to (x) A(x) \\& (x) B(x)$ | 94 | below the line | applied |",
+  "| l13 | formula read | 1 | $A(a) \\to (B(a) \\to (A(a) \\& B(a)))$ | 93 | the & is written over a blot | applied |",
+  "| l14 | formula read | 1 | $(x) A(x) \\to A(a)$ | 88 | right-hand column, small and thick | applied |",
+  "| l15 | formula read | 1 | $(x) A(x) \\to A(a)$ | 94 | left column; line underneath | applied |",
+  "| l16 | formula read | 1 | $(x) A(x) \\to (B(a) \\to A(a) \\& B(a))$ | 94 | left of the dividing curve | applied |",
+  "| l16 | added | after 1 | $(x) B(x) \\to B(a)$ | 88 | right-hand column, same height, right of the dividing curve; continues r14 | applied |",
+  "| l17 | formula read | 1 | $B(a) \\to ((x) A(x) \\to A(a) \\& B(a))$ | 93 | the frame covers many lines; this is the one line of the left column that has no frame of its own, between r16 and r19 | applied |",
+  "| l17 | added | after 1 | $(x) A(x) \\& (x) B(x)$ | 84 | right-hand column at the same height, right of the dividing curve; goes on in r18; the second (x) is written over | applied |",
+  "| l18 | formula read | 1 | $\\to A(a) \\& B(a)$ | 88 | right-hand column, begins with the arrow | applied |",
+  "| l19 | formula read | 1 | $(x) B(x) \\to B(a)$ | 94 | clear; line underneath | applied |",
+  "| l20 | formula read | 1 | $\\to (x)(A(x) \\& B(x))$ | 86 | right-hand column; the arrow stands left of the frame, on the dividing curve (seen in r17_b) | applied |",
+  "| l22 | formula read | 1 | $(x) B(x) \\to ((x) A(x) \\to A a \\& B a)$ | 92 | the last two a are written without brackets | applied |",
+  "| l23 | formula read | 1 | $\\to (x) A(x) \\to (x)(A(x) \\& B(x))$ | 93 | begins with an arrow, under r22; the x in the first A(x) is written over | applied |",
+  "| l23 | read differently | 4 | ? | 30 | right-hand column: the last outline begins with a tall looped sign like the third sign of r08, not with the dot and hook that the word has elsewhere (page 72 r10); not read | doubt only, not applied |",
+  "| l24 | formula read | 1 | $(x) A(x) \\& (x) B(x) \\to (x)(A(x) \\& B(x))$ | 94 | clear | applied |",
+  "| l25 | formula read | 1 | $A(a) \\vee B(a) \\to (Ex) A(x) \\vee (Ex) B(x)$ | 94 | (x) A(x) at the left is crossed out with two lines and left out | applied |",
+  "| l26 | formula read | 1 | $(Ex)(A(x) \\vee B(x)) \\to (Ex) A(x) \\vee (Ex) B(x)$ | 94 | clear | applied |",
+  "| l27 | formula read | 1 | $A(a) \\to A(a) \\vee B(a)$ | 94 | large angular opening bracket before it; it closes at the end of r30 and is not part of the formula | applied |",
+  "| l28 | formula read | 1 | $(Ex) A(x) \\to (Ex)(A(x) \\vee B(x))$ | 94 | the line between r27 and r29; the others in the frame have their own frames | applied |",
+  "| l29 | formula read | 1 | $(Ex) B(x) \\to (Ex)(A(x) \\vee B(x))$ | 93 | the last B is drawn almost like a D | applied |",
+  "| l30 | formula read | 1 | $(Ex) A(x) \\vee (Ex) B(x) \\to (Ex)(A(x) \\vee B(x))$ | 94 | angular closing bracket after it belongs to the one at r27 | applied |",
+  "| l33 | moved | 1-2 | after r31:2 | 85 | the two outlines stand below the line; a stroke above them runs up into the gap between words 2 and 3 of r31 | applied |",
+  "| l31 | moved | 7-8 | after r34:10 | 40 | boxed words at the right; the line closing the box runs down to the end of r34 | doubt only, not applied |",
+  "| l32 | moved | 1 | after r34:10 | 40 | last word of the same box, see r31 words 7-8 | doubt only, not applied |",
+  "| l34 | formula read | 6 | $(x)$ | 94 | clear | applied |",
+  "| l34 | formula read | 8 | $\\vee$ | 93 | after a blotted-out sign | applied |",
+  "| l34 | added | after 8 | $(Ex)$ mit $\\&$ | 93 | after a comma: (Ex), the same outline as word 7, and &, before the outline of word 9 | applied |"
+ ],
+ "counts": {
+  "applied": 28,
+  "doubt only, not applied": 3
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 25 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 25.",
+  ""
+ ]
+}

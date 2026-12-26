@@ -1,0 +1,224 @@
+{
+ "page": 93,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(y)(A(x,y) \\& B(x) \\to A(x,y))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A(1,2) \\& B(1) \\to A(1,2)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "05": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A_{12} \\& B_1 \\to A_{12}$ identisch wahr.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A_{12} \\& B_1 \\to A_{12}$"
+   ]
+  },
+  "06": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A(a,b) \\& B(a) \\to A(a,b)$ usw.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A(a,b) \\& B(a) \\to A(a,b)$"
+   ]
+  },
+  "08": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex) A(x) \\to (x) A(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x) \\overline{A(x)} \\vee (y) A(y)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(y)(\\overline{A(x)} \\vee A(y))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$\\overline{A_1} \\vee A_2$ ist nicht identisch wahr.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\overline{A_1} \\vee A_2$"
+   ]
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$\\Phi(1)$ wahr, $\\Phi(2)$ falsch.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\Phi(1)$",
+    "$\\Phi(2)$"
+   ]
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(Ey) \\mathfrak{A}(x,y)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$\\mathfrak{A}(1,1)$ muss identisch wahr sein.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\mathfrak{A}(1,1)$"
+   ]
+  },
+  "17": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "[dann?] wahr ist auch $(x) \\mathfrak{A}(x,x)$ identisch wahr, also auch",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x) \\mathfrak{A}(x,x)$"
+   ]
+  },
+  "18": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(Ex) \\mathfrak{A}(x,x)$ und erst Recht $(Ex)(Ey) \\mathfrak{A}(x,y)$.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(Ex) \\mathfrak{A}(x,x)$",
+    "$(Ex)(Ey) \\mathfrak{A}(x,y)$"
+   ]
+  },
+  "19": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Beispiel: $(Ex)(Ey)(\\overline{A(x)} \\vee A(y))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(Ex)(Ey)(\\overline{A(x)} \\vee A(y))$"
+   ]
+  },
+  "20": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "was überführbar ist in $(Ex) \\overline{A(x)} \\vee (Ey) A(y)$,",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(Ex) \\overline{A(x)} \\vee (Ey) A(y)$"
+   ]
+  },
+  "21": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "in $\\overline{(x)} A(x) \\vee (Ex) A(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\overline{(x)} A(x) \\vee (Ex) A(x)$"
+   ]
+  },
+  "23": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x) A(x) \\to (Ex) A(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l03 | formula read | 1 | $(x)(y)(A(x,y) \\& B(x) \\to A(x,y))$ | 82 | after B a comma and y are scribbled out; between the & and B a blotted stroke | applied |",
+  "| l04 | formula read | 1 | $A(1,2) \\& B(1) \\to A(1,2)$ | 94 | clear | applied |",
+  "| l05 | formula read | 1 | $A_{12} \\& B_1 \\to A_{12}$ | 94 | indices 12, 1, 12 | applied |",
+  "| l06 | formula read | 1 | $A(a,b) \\& B(a) \\to A(a,b)$ | 93 | clear, thin ink | applied |",
+  "| l08 | formula read | 1 | $(Ex) A(x) \\to (x) A(x)$ | 95 | clear | applied |",
+  "| l09 | formula read | 1 | $(x) \\overline{A(x)} \\vee (y) A(y)$ | 94 | bar over the first A(x) | applied |",
+  "| l10 | formula read | 1 | $(x)(y)(\\overline{A(x)} \\vee A(y))$ | 94 | bar over A(x) inside the bracket | applied |",
+  "| l11 | formula read | 1 | $\\overline{A_1} \\vee A_2$ | 93 | bar over the first letter, indices 1 and 2 | applied |",
+  "| l12 | formula read | 1 | $\\Phi(1)$ | 90 | Greek Phi, 1 in brackets | applied |",
+  "| l12 | formula read | 3 | $\\Phi(2)$ | 90 | Greek Phi, 2 in brackets; the A with index above it is struck out | applied |",
+  "| l13 | formula read | 1 | $(Ex)(Ey) \\mathfrak{A}(x,y)$ | 94 | German A | applied |",
+  "| l16 | added | after 0 | auch | 25 | a thick overwritten sign (hook and loop) before the formula, like the sign for this word in r17, perhaps cancelled | doubt only, not applied |",
+  "| l16 | formula read | 1 | $\\mathfrak{A}(1,1)$ | 94 | German A | applied |",
+  "| l17 | formula read | 5 | $(x) \\mathfrak{A}(x,x)$ | 93 | German A | applied |",
+  "| l18 | formula read | 1 | $(Ex) \\mathfrak{A}(x,x)$ | 94 | German A | applied |",
+  "| l18 | formula read | 5 | $(Ex)(Ey) \\mathfrak{A}(x,y)$ | 94 | German A | applied |",
+  "| l19 | formula read | 2 | $(Ex)(Ey)(\\overline{A(x)} \\vee A(y))$ | 93 | a letter before the large bracket is scribbled out | applied |",
+  "| l20 | formula read | 5 | $(Ex) \\overline{A(x)} \\vee (Ey) A(y)$ | 94 | bar over A(x) only | applied |",
+  "| l21 | formula read | 2 | $\\overline{(x)} A(x) \\vee (Ex) A(x)$ | 93 | bar over (x) only | applied |",
+  "| l22 | moved | 1 | after r21:0 | 80 | the word stands at the left on the same line as r21, before its first sign | applied |",
+  "| l23 | formula read | 1 | $(x) A(x) \\to (Ex) A(x)$ | 94 | clear | applied |"
+ ],
+ "counts": {
+  "applied": 20,
+  "doubt only, not applied": 1
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 19 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 19.",
+  ""
+ ]
+}

@@ -1,0 +1,19 @@
+r02	formula	1	$M \to P$	95	
+r02	insert	after 1	$-(M \& \overline{P})$	94	right column
+r04	formula	1	$\overline{+(S \& P)}$	82	left column, inference line above
+r04	insert	after 1	$\overline{+(S \& P)}$	82	right column, inference line above
+r05	formula	1	$-(M \& S \& \overline{P})$	94	
+r06	delete	1		88	(M & S & P-bar) v (M & S & P), struck through with one long line: cancelled formula
+r07	delete	1		90	+ M, struck out
+r08	formula	1	$-(A \& B)$	93	
+r08	insert	after 1	$-(A \& B)$	93	right column
+r09	formula	1	$+(A)$	92	inference line below, typed with r11
+r10	formula	1	$-A$	88	inference line below, typed with r12
+r11	formula	1	$\overline{+(A \& \overline{B})}$	82	left column conclusion, inference line above
+r11	insert	after 1	$-(A \& \overline{B})$	90	right column, above its inference line
+r12	formula	1	$\overline{-(A \& B)}$	80	inference line above
+r12	insert	after 1	$+(A \& B)$	90	inference line below
+r13	formula	1	$\overline{-(A)}$	80	inference line above; the large closing parenthesis belongs to the shorthand text
+r14	formula	1	$\overline{+A}$	80	inference line above
+r21	formula	3	$<(x, y)$	92	
+r21	formula	6	$x < y$	95	

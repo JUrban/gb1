@@ -1,0 +1,22 @@
+r02	formula	1	$(x) (y) (z)$	92	the whole formula is struck out
+r05	insert	after 0	$A(a,b) \vee \overline{A(a,b)}$	95	formula without mark at the row start
+r05	formula	3	$A \vee \overline{A}$	93	
+r06	formula	1	$(y) (A(a,y) \vee \overline{A(a,y)})$	95	
+r07	formula	1	$(x) (y) (A(x,y) \vee \overline{A(x,y)})$	95	
+r08	formula	2	$(x) (y) (A(x,y) \to (B(x) \to A(x,y)))$	90	
+r09	formula	1	$(x) (y) (z) (A(x) \to (B(y,z) \to A(x)))$	90	
+r10	formula	1	$(x) (y) (z) A(x,y,z) \to (y) (z) A(a,y,z)$	90	last z written over another letter
+r11	formula	1	$(y) (z) A(a,y,z) \to (z) A(a,b,z)$	94	
+r12	formula	1	$(z) A(a,b,z) \to A(a,b,c)$	95	
+r14	formula	1	$(x) (y) (z) A(x,y,z) \to A(a,b,c)$	95	
+r15	formula	1	$\to (x) A(x,b,c)$	90	both x written over another letter
+r16	formula	1	$\to (z) (x) A(x,b,z)$	95	
+r17	formula	1	$\to (y) (z) (x) A(x,y,z)$	95	
+r22	formula	1	$(x) \mathfrak{A}(x) \to \mathfrak{A}(a)$	92	
+r23	formula	1	$\mathfrak{B}(a) \to (Ex) \mathfrak{B}(x)$	90	the frame also shows the left formula of r22 again, typed there
+r24	formula	1	$(x) \mathfrak{A}(x) \to \mathfrak{B}(a)$	90	
+r24	insert	after 1	$\mathfrak{A}(a) \to (Ex) \mathfrak{B}(x)$	88	right column, outside the frame
+r25	formula	1	$(x) \mathfrak{A}(x) \to (x) \mathfrak{B}(x)$	90	
+r25	insert	after 1	$(Ex) \mathfrak{A}(x) \to (Ex) \mathfrak{B}(x)$	88	right column, outside the frame
+r26	formula	2	$a$	88	
+r26	formula	13	$x$	88	

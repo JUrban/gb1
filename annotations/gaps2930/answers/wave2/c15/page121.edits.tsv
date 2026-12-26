@@ -1,0 +1,19 @@
+r04	formula	1	$\& (x) \overline{Y(x,x)}$	88	addition above r05, looped in, pointer to the place before the second & of r05
+r04	struck	1		88	level lines through it
+r05	formula	1	$(X)(EY)[(x)(y)(X(x,y) \to Y(x,y)) \& Trans(Y)]$	88	main line of the frame
+r05	struck	1		93	two long lines through the whole row
+r06	formula	1	$(x) \overline{X(x,x)} \to$	85	the frame catches only the end; the addition below r05, looped in with a pointer to the place after (X)
+r06	struck	1		86	level line through it, struck with r05
+r07	formula	1	$\mathfrak{F}(Y)$	65	hook at the right top and cross-stroke, in the manner of the German letters on the sheets; Latin F not excluded; written again above the same thing struck out, as name over the brace
+r11	formula	1	$(EY)[(x)(Ey) Y(x,y) \& (x)(y)(z)(Y(x,y) \& Y(x,z) \to y = z)]$	80	the end runs off the photograph: z is half cut, of the closing brackets only a foot is visible
+r14	formula	1	$(x)(EY)[\mathfrak{F}(Y) \& (z)(Y(0,z) \to z = x)$	74	F as in r07; (z) squeezed in; the 0 has a small stroke at the top; the equality sign is run together
+r15	formula	1	$\& (y)(z)(u)(v)(Y(y,u) \& Y(z,v)$	92	the line below it with a hook only separates it from r16
+r16	formula	1	$\& Sq(y,z) \to Sq(u,v))]$	72	S with loop, q with long straight tail
+r17	new	after r16:1	~~? definition:~~	40	two outlines above r18, in the frame of r19 (r17 is only a sliver); the first not read; crossed by the slanting strokes that cancel r18 and r19
+r18	formula	1	$(X)\{(Y)[(x)(Y(x) \to X(x)) \& (Ex) \overline{Y(x)}$	84	the X after the arrow is written over another letter; a blotted-out sign at the end
+r18	struck	1		82	row of slanting parallel strokes through this row and the next
+r19	formula	1	$\to (Ex)(\overline{Y(x)} \& X(x))] \to (x) X(x) \}$	86	the line below r18 in the large frame; the lower lines of the frame are r20 and r21
+r19	struck	1		80	same slanting strokes; they reach as far as the second arrow
+r20	formula	1	$Umk. eind.(Y) \& (x)(Ey) Y(x,y)$	90	written above the struck part of r21; a line leads it in before the & (Ex) of r21
+r21	formula	1	$(EY)( \& (Ex)\{(y) \overline{Y(y,x)} \& (Z)[Z(x) \&$	66	after (EY) one line strikes out \mathfrak{F}_(x,y)(Y(x,y)) & \mathfrak{F}_(x,y)(Y(y,x)); r20 above takes its place; the opening bracket is run into the struck letter, the brace is uncertain
+r22	formula	1	$\& (u)(v)(Z(u) \& Y(u,v) \to Z(v)) \to (w) Z(w)]$	85	the end lies at the edge of the photograph; a further closing brace could be cut off

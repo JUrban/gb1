@@ -1,0 +1,9 @@
+r08	formula	3	$A$	92	Latin script A
+r09	formula	1	$\mathfrak{A} \to (X) \mathfrak{B}(X)$	92	
+r10	formula	4	$\mathfrak{A} \to (X) \mathfrak{B}(X)$	92	
+r10	formula	7	$\mathfrak{A} \to \mathfrak{B}(A)$	90	argument taken as Latin A
+r12	formula	4	$\mathfrak{A}(A)$	90	argument taken as Latin A
+r13	formula	1	$(X) \mathfrak{A}(X) \to (X) \mathfrak{A}(X)$	92	struck letter before the arrow left out
+r14	formula	4	$(X) \mathfrak{A}(X) \to \mathfrak{A}(A)$	92	
+r15	formula	5	$(EX) \mathfrak{A}(X) \to (EX) \mathfrak{A}(X)$	88	second opening bracket runs into the E
+r16	formula	1	$\mathfrak{A}(A) \to (EX) \mathfrak{A}(X)$	93	

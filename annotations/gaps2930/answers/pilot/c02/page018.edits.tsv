@@ -1,0 +1,27 @@
+r01	formula	4	$A \to (B \to A)$	96	Latin letters as on the sheets
+r02	formula	3	$\mathfrak{A}$	95	German A as in r03 and r04
+r02	formula	5	$\mathfrak{B}$	95	German B as in r04
+r08	formula	4	$A \to (B \to A)$	96	Latin letters
+r09	formula	1	$C \to (A \to (B \to A))$,	95	Latin letters, comma at the end
+r10	formula	5	$A$	96	Latin A after für
+r10	formula	7	$A \to (B \to A)$	96	Latin letters
+r10	formula	10	$B$	96	Latin B after the second für
+r10	insert	after 11	setzen $C$	88	after the wave for ein stands a separate outline, the same as setzt in r03, then a Latin C before the comma
+r11	formula	3	$(A \to (B \to A)) \to \{C \to (A \to (B \to A))\}$	95	curly brackets around the second part
+r12	replace	8	angewendet	85	wave (an), short stroke (ge), then the long outline with rising end
+r12	replace	9	zu	82	long stroke with loop as the sign for zu, not the small sign for die
+r13	replace	1	setzen	80	same outline as setzt in r03 and the second part of einsetzen in r10
+r13	replace	4	in der	84	joined sign as in page013 r12 (in der tat), not the small sign for die
+r13	formula	6	$C \to (A \to (B \to A))$	95	Latin letters
+r14	formula	2	$C$	95	Latin C
+r14	formula	4	$B$	95	Latin B
+r14	insert	after 4	ein: $\mathfrak{A}$, und setzen wir für $A$ ein: $\mathfrak{B}$	87	half the row is missing in the reading: wave, colon, German A, comma, und, für, Latin A, wave, colon, German B; setzen wir is written small above, a slanting line leads it in between und and für
+r15	formula	1	$\mathfrak{A} \to (\mathfrak{B} \to (\mathfrak{A} \to \mathfrak{B}))$	95	German letters
+r16	formula	6	$\mathfrak{A} \to \mathfrak{B}$	95	German letters
+r16	replace	8	$\mathfrak{U}$	90	the German U of r03 (notation N3), not a word
+r16	formula	10	$F$	55	single capital F with a curl at the foot, apparently the name of a formula; could not tell Latin from German
+r17	formula	1	$\{\mathfrak{A} \to (\mathfrak{B} \to (\mathfrak{A} \to \mathfrak{B}))\} \to (\mathfrak{A} \to \mathfrak{B})$	94	curly brackets, the closing one written into the round ones
+r18	replace	3	liefert	88	tall outline with foot, the same as in r07 after the same words; the sign for in is small
+r18	formula	4	$\mathfrak{A} \to \mathfrak{B}$	95	German letters
+r18	formula	8	$\mathfrak{A}$	94	German A after da
+r18	formula	13	$\mathfrak{B}$	94	German B before the full stop

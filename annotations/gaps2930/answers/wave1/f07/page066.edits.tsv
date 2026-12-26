@@ -1,0 +1,17 @@
+r06	formula	2	$\mathfrak{A} \sim \mathfrak{B}, \mathfrak{A} \sim \mathfrak{C}; \mathfrak{B} \sim \mathfrak{C}$	93	
+r13	formula	1	$(x) A(x) \to A(b)$	75	letter in last bracket is tall and looped: b, could be c; Latin A
+r16	formula	4	$a$	65	letter after the slanted stroke, among struck writing
+r17	insert	after 1	$\mathfrak{B}(b)$	70	no mark; in the bracketed addition under the struck line
+r18	formula	5	$a$	80	
+r19	formula	4	$b$	85	
+r19	formula	6	$a$	85	blotted a
+r20	formula	1	$\mathfrak{A}^* \to \mathfrak{B}^*(a)$	94	
+r21	formula	1	$a$	85	
+r22	formula	1	$\mathfrak{A}^* \to (x) \mathfrak{B}^*(x)$	85	struck out
+r24	insert	after 0	$\mathfrak{B}^*(a)$	75	no mark; in the bracketed addition below the line, (a) set low
+r24	insert	after 1	$x$	60	no mark; small x in the first line, may be what was read as word 2
+r24	insert	after 2	$y$	60	no mark; y in the first line, may be in what was read as word 3
+r24	formula	6	$x$	85	
+r24	formula	8	$\mathfrak{B}^*$	85	
+r25	formula	1	$\mathfrak{A}^* \to (x) \mathfrak{B}^{**}(x)$	93	
+r25	delete	3		75	page reference S. 62. in text, then an end sign; no formula

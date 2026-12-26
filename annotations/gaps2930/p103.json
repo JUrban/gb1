@@ -1,0 +1,141 @@
+{
+ "page": 103,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "04": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "entweder [$\\mathfrak{A} \\to \\mathfrak{F}$?] oder [$\\mathfrak{A} \\to \\overline{\\mathfrak{F}}$?] allgemeingültig ist.",
+   "formulas": 2,
+   "doubtful_formulas": 2,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    null,
+    null
+   ]
+  },
+  "09": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Element Beziehung [$a \\varepsilon b, a = b$?].",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    null
+   ]
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a = a$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Prädikate, zB $a \\neq a$.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$a \\neq a$"
+   ]
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a = b \\& a = c \\to b = c$ $a = b \\& a \\varepsilon c \\to b \\varepsilon c$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$b = c \\& a \\varepsilon b \\to a \\varepsilon c$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Menge $(a)$ „¤“.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(a)$"
+   ]
+  },
+  "20": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(y)(y \\varepsilon x \\sim y \\varepsilon a \\& A(y))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "22": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(x \\varepsilon a) \\to (Ex)(y)[(y \\varepsilon x) \\sim (u)(u \\varepsilon a \\to y \\varepsilon u)]$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "24": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex) A(x) \\to (Ex)(y)[(y \\varepsilon x) \\sim (u)(A(u) \\to y \\varepsilon u)]$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l04 | formula read | 2 | $\\mathfrak{A} \\to \\mathfrak{F}$ | 75 | round German A, arrow, looped letter with cross-bar and flag, read as German F | applied |",
+  "| l04 | formula read | 4 | $\\mathfrak{A} \\to \\overline{\\mathfrak{F}}$ | 75 | same two letters, bar above the second | applied |",
+  "| l09 | formula read | 3 | $a \\varepsilon b, a = b$ | 92 | two formulas with a comma between | applied |",
+  "| l10 | formula read | 1 | $a = a$ | 95 | second a blotted | applied |",
+  "| l11 | formula read | 3 | $a \\neq a$ | 95 | equals sign crossed through | applied |",
+  "| l12 | formula read | 1 | $a = b \\& a = c \\to b = c$ | 93 | upper of the two lines in the frame | applied |",
+  "| l12 | added | after 1 | $a = b \\& a \\varepsilon c \\to b \\varepsilon c$ | 92 | second line in the same frame; epsilon written over an equals sign at the end | applied |",
+  "| l13 | formula read | 1 | $b = c \\& a \\varepsilon b \\to a \\varepsilon c$ | 90 | first letter heavily blotted, tall loop of b visible | applied |",
+  "| l15 | formula read | 2 | $(a)$ | 95 | a in round brackets | applied |",
+  "| l15 | formula read | 3 | $M + (a)$ | 55 | between quotation marks; capital M with initial loop as in the Latin A of this page; could not tell for certain whether Latin or German | doubt only, not applied |",
+  "| l20 | formula read | 1 | $(Ex)(y)(y \\varepsilon x \\sim y \\varepsilon a \\& A(y))$ | 93 | clear; capital A in the Latin script with cross-bar | applied |",
+  "| l21 | added | after r21:0 | existenz | 35 | outline at the left margin before the row, outside the frame and seen only on the overview; the word itself is uncertain | doubt only, not applied |",
+  "| l22 | formula read | 1 | $(Ex)(x \\varepsilon a) \\to (Ex)(y)[(y \\varepsilon x) \\sim (u)(u \\varepsilon a \\to y \\varepsilon u)]$ | 92 | clear | applied |",
+  "| l24 | formula read | 1 | $(Ex) A(x) \\to (Ex)(y)[(y \\varepsilon x) \\sim (u)(A(u) \\to y \\varepsilon u)]$ | 88 | the first bracket (Ex) lies left of the frame, visible on the overview at the lower edge of the page | applied |"
+ ],
+ "counts": {
+  "applied": 12,
+  "doubt only, not applied": 2
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 8 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 7; the other 1 are printed as doubtful in the running text, and the second reading is given here.  2 formulas only the second reader has are listed below the table.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l09 | $a \\varepsilon b, a = b$ | $a \\varepsilon b$ |",
+  "",
+  "Only in the second reading: l09 $a = b$; l15 $M + (a)$.",
+  ""
+ ]
+}

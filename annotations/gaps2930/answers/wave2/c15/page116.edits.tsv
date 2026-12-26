@@ -1,0 +1,22 @@
+r02	formula	1	$X(b))$	88	written above the struck end of r03; a second, larger closing bracket follows
+r02	move	1	after r03:1	85	stands directly above the scribbled-out last term of r03 and replaces it
+r03	formula	1	$a = b \to (X) (X(a) \to$	88	a bracketed sign struck out at the beginning; the last term after the arrow is struck out and replaced by r02 above it
+r04	formula	1	$a = b \to (X)$	90	first line in the large frame; the other lines in the frame are r05 to r08
+r04	struck	1		92	two level lines through the whole formula; the thinner third line is the shaft of the arrow that runs down the left margin to r10
+r05	formula	1	$[a = b \to (A(a) \to A(b))$	93	large opening square bracket at the left, closed in r09
+r06	formula	1	$\to (\overline{A(b)} \to \overline{A(a)})$	94	bars over the whole terms; the arrow head at the right belongs to the line coming from r15
+r07	formula	2	$A(c)$	90	Latin A, c in brackets
+r07	formula	4	$\overline{A(c)}$	90	same with a bar over the whole
+r08	formula	1	$a = b \to (X) (X(b) \to X(a))$	92	b and a written over other letters
+r09	formula	1	$\to (X) (X(a) \sim X(b))]$	93	large closing square bracket at the end
+r10	formula	1	$(X)(X(a) \to X(b)) \to (A(a) \to A(b))$	91	last line but three in the large frame; both inner arrows are written above blotted-out signs
+r11	formula	1	$A(a) \to$	85	Latin A
+r11	struck	1		88	line through A(a) running into the arrow; an abandoned beginning
+r12	formula	2	$A(c)$	92	Latin A
+r12	formula	4	$a = c$	93	c with hook, then semicolon
+r13	formula	1	$(X) (X(a) \to X(b)) \to (a = a \to a = b)$	92	first arrow thickened over another sign; a blot after a = a
+r14	formula	4	$(X)(X(a) \to X(b)) \to a = b$	94	
+r15	formula	2	$a = b \sim (X) (X(a) \to X(b))$	94	line from the end of the formula runs up the right margin to r06
+r17	formula	1	$a = a, \quad a = b \& a = c \to b = c$	92	two formulas separated by a comma and a gap
+r18	formula	11	$a = b \to (A(a) \to A(b))$	88	written small at the end of the row
+r19	formula	6	$A$	93	Latin A, underlined with the words before it; the blot after it is struck out

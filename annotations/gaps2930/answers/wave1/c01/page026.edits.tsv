@@ -1,0 +1,22 @@
+r01	formula	3	$A \to \overline{\overline{A}}$	95	two bars
+r01	formula	7	$(A \to B) \to (\overline{B} \to \overline{A})$	93	bars over the last two letters
+r01	move	5-7	after r02:1	55	stands at the right of a closing brace that takes in r01 and the formula of r02; goes on with zur verfügung hat
+r02	formula	1	$(A \to \overline{A}) \to \overline{A}$	95	bars over the second and third A
+r15	delete	1		50	the frame only repeats the right end (B \to A) of the formula in r16
+r16	formula	2	$\underline{(\overline{A} \to \overline{B}) \to (B \to A)}$	92	whole formula, its right end also framed as r15; line under it
+r17	insert	after 4	$\overline{B} \to (B \to A)$, ~~$B \to$~~	92	formula after the colon, then B and an arrow scored out
+r19	replace	1	daraus	80	da with the sign for aus hanging from it
+r19	replace	3	einsetzung	87	wavy ein at the start of the outline
+r19	formula	4	$\overline{\overline{A}} \to (\overline{A} \to \overline{\overline{\overline{A}}})$	92	two bars, one bar, three bars
+r20	formula	1	$\underline{(\overline{A} \to \overline{\overline{\overline{A}}}) \to (\overline{\overline{A}} \to A)}$	92	one bar, three bars, two bars, none; line under it
+r22	formula	1	$\overline{\overline{A}} \to (\overline{\overline{A}} \to A)$	94	two bars each
+r23	formula	1	$\underline{(\overline{\overline{A}} \to (\overline{\overline{A}} \to A)) \to (\overline{\overline{A}} \to A)}$	93	two bars each; line under it
+r25	formula	1	$\overline{\overline{A}} \to A$	92	two bars, upper one at the edge of the frame
+r26	replace	3	daraus	80	same outline as at the start of r19
+r26	formula	4	$\overline{\overline{\overline{A}}} \to \overline{A}$	88	three bars, partly run together
+r27	formula	1	$\underline{(\overline{\overline{\overline{A}}} \to \overline{A}) \to (A \to \overline{\overline{A}})}$	92	three bars, one bar, none, two bars; line under it
+r29	formula	1	$A \to \overline{\overline{A}}$	94	two bars
+r30	formula	1	$(A \to B) \to (\overline{\overline{A}} \to \overline{\overline{B}})$	94	two bars each
+r30	replace	5	I 4)	90	Roman numeral I and 4) : number of an axiom
+r31	formula	1	$\underline{(\overline{\overline{A}} \to \overline{\overline{B}}) \to (\overline{B} \to \overline{A})}$	93	two bars each, then one each; line under it
+r33	formula	1	$(A \to B) \to (\overline{B} \to \overline{A})$	93	lower edge cut by the frame

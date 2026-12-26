@@ -1,0 +1,56 @@
+{
+ "page": 100,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "02": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "nun etwa $\\Phi(a,b,c), \\Psi(a,b), X(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\Phi(a,b,c), \\Psi(a,b), X(a)$"
+   ]
+  },
+  "04": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Funktionen $\\Phi_1(k,l,m), \\Psi_1(k,l), X_1(k)$, so dass",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\Phi_1(k,l,m), \\Psi_1(k,l), X_1(k)$"
+   ]
+  },
+  "08": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$\\Phi_1, \\Psi_1, X_1$ unsere Formel für den Bereich der Zahlen erfüllt wird.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\Phi_1, \\Psi_1, X_1$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l02 | formula read | 3 | $\\Phi(a,b,c), \\Psi(a,b), X(a)$ | 87 | a struck small sign after Psi(a,b); third letter a capital chi, typed X | applied |",
+  "| l04 | formula read | 2 | $\\Phi_1(k,l,m), \\Psi_1(k,l), X_1(k)$ | 88 | index 1 at each letter; capital chi typed X | applied |",
+  "| l08 | formula read | 1 | $\\Phi_1, \\Psi_1, X_1$ | 90 | index 1 at each letter | applied |"
+ ],
+ "counts": {
+  "applied": 3
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 3 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 3.",
+  ""
+ ]
+}

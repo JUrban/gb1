@@ -1,0 +1,21 @@
+r05	formula	1	$(Ey) (\mathfrak{A}(a,y) \vee \mathfrak{B}(a,y)) \sim ((Ey) \mathfrak{A}(a,y) \vee (Ey) \mathfrak{B}(a,y))$	93	
+r06	formula	1	$(Ex) (Ey) (\mathfrak{A}(x,y) \vee \mathfrak{B}(x,y)) \sim (Ex) ((Ey) \mathfrak{A}(x,y) \vee (Ey) \mathfrak{B}(x,y))$	92	
+r07	formula	1	$\sim ((Ex) (Ey) \mathfrak{A}(x,y) \vee (Ex) (Ey) \mathfrak{B}(x,y))$	94	full stop after it left out
+r10	formula	1	$\overline{(x)} \overline{A(x)} \to (Ex) A(x)$	75	end runs to the page edge; a bar over the last A(x) cannot be excluded
+r11	formula	1	$A(a) \to (Ex) A(x)$	95	
+r11	insert	after 1	$\overline{(x)} \overline{\overline{A(x)}} \to (Ex) \overline{A(x)}$	80	small right column, second line
+r12	formula	1	$\overline{(Ex)} A(x) \to \overline{A(a)}$	92	label (1b) or (1a) before it not typed
+r12	insert	after 1	$\overline{(x)} A(x) \to (Ex) \overline{A(x)}$	80	right column, third line; crossed sign before and label (2b) under it not typed
+r13	formula	1	$\to (x) \overline{A(x)}$	94	
+r14	formula	1	$(x) A(x) \to A(a)$	94	labels (1a), (1b) to the right are item numbers, not typed
+r15	formula	1	$\overline{A(a)} \to \overline{(x)} A(x)$	93	
+r15	insert	after 1	$\overline{(Ex)} A(x) \sim (x) \overline{A(x)}$	85	small right column
+r16	formula	1	$(Ex) \overline{A(x)} \to \overline{(x)} A(x)$	93	labels (2a), (2b) not typed
+r17	formula	2	$(x) A(x) \to \overline{(Ex)} \overline{A(x)}$	91	arrow drawn in the margin is no part of it
+r17	insert	after 2	$\overline{(x)} A(x) \sim (Ex) \overline{A(x)}$	89	right column
+r18	formula	1	$(x) \overline{A(x)} \to \overline{(Ex)} \overline{\overline{A}}(x)$	88	double bar seems to cover the letter A only
+r19	formula	1	$\to \overline{(Ex)} A(x)$	91	label (1b) and crossed sign at the left not typed
+r20	formula	2	$A(a) \sim \overline{\overline{A}}(a)$	91	
+r21	formula	1	$(Ex) A(x) \sim (Ex) \overline{\overline{A}}(x)$	91	
+r22	formula	1	$\overline{(Ex)} A(x) \sim \overline{(Ex)} \overline{\overline{A}}(x)$	90	full stop and closing bracket of the text bracket left out
+r24	formula	1	$\sim (Ex) (y) \overline{\mathfrak{A}(x,y)}$	94	

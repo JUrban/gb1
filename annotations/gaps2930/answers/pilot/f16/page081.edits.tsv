@@ -1,0 +1,9 @@
+r03	formula	1	$\alpha(a,r,b)\,\&\,\alpha(b,s,c) \to (Ez)\alpha(a,z,c)$	97	
+r06	formula	1	$(Ex)\alpha(a,x,b)\,\&\,(Ey)\alpha(b,y,c) \to (Ez)\alpha(a,z,c)$	96	
+r09	formula	3	${\it Pu}(x), {\it Gr}(x). {\it Inc}(x,y)$	88	last letter of Inc is retraced and looks like t (Int)
+r10	formula	1	$x=y$	95	small addition above the struck line r11; not itself struck
+r11	formula	1	$(x)(y)({\it Pu}(x)\,\&\,{\it Pu}(y) \to (Ez)\{{\it Gr}(z)\,\&$	80	whole line struck through; a first cancelled Pu(x) before the valid one left out; in (Ez) a blotted letter like y before z
+r12	formula	1	${\it Inc}(x,z)\})$	72	struck through, continuation of r11; heavily crossed, closing brace and large bracket
+r15	formula	1	$(z)(u)$	95	insertion above r16 with a caret
+r20	formula	4	$\mathfrak{A}$	88	German A
+r20	formula	6	$\overline{\mathfrak{A}}$	88	German A with bar

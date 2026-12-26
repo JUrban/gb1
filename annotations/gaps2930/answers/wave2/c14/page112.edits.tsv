@@ -1,0 +1,14 @@
+r02	formula	1	$a = b \to (x) (a \varepsilon x \to b \varepsilon x)$	87	a blotted-out sign before the second arrow left out
+r02	struck	1		93	one line through the whole row
+r03	formula	1	$a = b \to$	90	breaks off after the arrow
+r03	struck	1		90	one line through the whole row
+r04	formula	1	$a = b \& a \varepsilon c \to b \varepsilon c$	95	read sign for sign
+r05	formula	1	$a = b \& a \eta c \to b \eta c$	94	read sign for sign
+r07	formula	1	$m$	93	Latin small m, comma after it
+r07	formula	2	$n$	93	Latin small n
+r10	formula	6	$((x,y),z)$	94	read sign for sign
+r10	formula	11	$(x,(y,z))$	93	read sign for sign
+r13	formula	1	$a$	94	small a
+r13	formula	10	$a$	94	small a
+r18	formula	2	$c$	92	c with a hook, as in the formulas of r04 and r05
+r18	formula	7	$c$	92	c with a hook, as word 2

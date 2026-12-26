@@ -1,0 +1,6 @@
+r02	formula	1	$((A \to B) \to C) \to (\overline{A} \to C)$	92	a letter and an arrow scored out before it
+r04	formula	1	$(\overline{A} \to C) \to [(B \to C) \to ((A \to B) \to C)]$	95	clear
+r07	formula	1	$A \to (\overline{A} \to B)$	78	own content, second line under the brace; the upper line in the frame is the formula of r06
+r08	formula	1	$(\overline{A} \to A) \to A$	95	clear
+r13	formula	3	$A \to (B \to A)$	96	clear
+r16	formula	5	$\to$	95	arrow

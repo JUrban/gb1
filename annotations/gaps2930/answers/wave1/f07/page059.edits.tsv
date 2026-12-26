@@ -1,0 +1,19 @@
+r02	formula	4	$\mathfrak{A}(a)$	95	
+r02	formula	6	$(x) \mathfrak{A}(x)$	95	
+r02	formula	10	$A \lor \overline{A}$	93	Latin A; bar over second only
+r06	formula	1	$\sum_{n=1}^{k} \varphi(n,1) + \dots + \sum_{n=1}^{k} \varphi(n,100)$	92	
+r07	delete	1		85	upper limits 100 and k of the sums in r09, cut off as a frame of their own
+r08	formula	1	$=$	85	small double stroke left of the double sum of r09
+r09	formula	1	$\sum_{m=1}^{100} \sum_{n=1}^{k} \varphi(n,m)$	93	blot at the end of the first sum bar ignored
+r10	formula	1	$\sum_{n} \sum_{n} \varphi(n,n)$	80	lower indices have a long tail; could be \eta
+r12	formula	1	$\sum_{n} \sum_{n} (n+2n)^{n}$	85	indices under both sums read n
+r14	formula	2	$\sum_{n} \sum_{m} (n+2m)^{n}$	93	
+r15	formula	2	$\sum_{n} \sum_{m} (n+2m)^{m}$	93	
+r17	formula	1	$(x)(x)(\mathfrak{A}(x) \lor \mathfrak{B}(x,x))$	88	a struck sign before the \lor is left out
+r19	formula	3	$(x)(y)(\mathfrak{A}(x) \lor \mathfrak{B}(x,y))$	93	
+r20	formula	3	$(x)(y)(\mathfrak{A}(x) \lor \mathfrak{B}(y,x))$	93	
+r21	formula	3	$(x)(y)(\mathfrak{A}(x) \lor \mathfrak{B}(y,y))$	93	
+r22	formula	2	$\mathfrak{A}(x)$	92	
+r24	formula	5	$(x) \mathfrak{A}(x)$	93	
+r24	formula	11	$\mathfrak{A}$	70	small cramped letter; could be \mathfrak{U}
+r25	formula	3	$\Pi(\mathfrak{A})$	75	letter in brackets could be small a

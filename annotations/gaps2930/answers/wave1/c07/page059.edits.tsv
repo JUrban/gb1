@@ -1,0 +1,32 @@
+r02	formula	4	$\mathfrak{A}(a)$	92	German A as on the notation sheet, (a)
+r02	formula	6	$(x)\mathfrak{A}(x)$	92	(x), German A, (x)
+r02	formula	10	$A \vee \overline{A}$	92	two Latin script A with v, bar over the second
+r03	replace	3	wieder	75	E-shaped sign (c with a notch), not the plain c of wir; the same sign stands in page062 r15
+r03	insert	after 5	kann	25	last outline is c with an added hook, larger than the plain c of werden; perhaps two words joined
+r06	replace	1	analog $\sum_{n=1}^{k} \varphi(n,1) + \dots + \sum_{n=1}^{k} \varphi(n,100)$	65	two dots and one outline before the formula, the reading has only its end; formula sure (90): two sums with k above, n=1 below
+r07	formula	1	$100$ $k$	80	only the upper limits of the two sums of r09: 100 over the first, k over the second
+r08	formula	1	$=$	93	equals sign alone, before the sums of r09
+r09	formula	1	$\sum_{m=1} \sum_{n=1} \varphi(n,m)$	85	two sums; their upper limits 100 and k stand in frame r07
+r10	formula	1	$\sum_{n} \sum_{n} \varphi(n,n)$	93	n under both sums, (n,n)
+r10	insert	after 1	ist	35	short separate stroke falling to the right, high in the line, between formula and last word
+r10	replace	2	sinnlos	55	one long outline: s loop, n strokes, long joining line, end loop; not just an ending
+r11	replace	1-2	zweideutigkeiten:	75	two joined parts of one word, then a colon
+r12	formula	1	$\sum_{n} \sum_{n} (n+2n)^n$	92	n under both sums, exponent n
+r14	replace	1	bedeuten	55	b with loop and a long rising t stroke with end hook; bei in r16 has no loop
+r14	formula	2	$\sum_{n} \sum_{m} (n+2m)^n$	93	n and m under the sums, exponent n
+r15	formula	2	$\sum_{n} \sum_{m} (n+2m)^m$	92	exponent has three strokes: m
+r17	formula	1	$(x)(x)(\mathfrak{A}(x) \vee \mathfrak{B}(x,x))$	93	a blotted-out sign before the v
+r18	replace	1	entweder	40	one outline, n-stroke and rising stroke with a crossbar
+r19	replace	1	steht	35	one complete outline beginning with the looped st stroke, before the stroke for
+r19	formula	3	$(x)(y)(\mathfrak{A}(x) \vee \mathfrak{B}(x,y))$	93	clear
+r20	formula	3	$(x)(y)(\mathfrak{A}(x) \vee \mathfrak{B}(y,x))$	93	clear
+r21	formula	3	$(x)(y)(\mathfrak{A}(x) \vee \mathfrak{B}(y,y))$	93	clear, full stop after it
+r22	formula	2	$\mathfrak{A}(x)$	93	clear
+r23	replace	3	ausdruck,	65	underlined word in quotation marks; there is an outline part before druck
+r24	replace	1-4	unselbständiger bestandteil.	60	outlines: selb-, st-er, be-st, teil with dot; the st stroke stands twice
+r24	formula	5	$(x)\mathfrak{A}(x)$	93	clear
+r24	formula	11	$\mathfrak{A}$	88	German A at the end of the row
+r25	insert	after 0	$\Pi(\mathfrak{A})$	88	capital Pi with (German A) at the head of the row, before the first word
+r25	formula	3	$x$	45	small cross after symbole; could also be the sign for ueber as in r24
+r27	replace	1	ferner	45	long tail and small waves, the same outline as the ferner of page066 r15
+r27	insert	after 1	?	50	line below, tied in by a curved enclosing stroke: about three outlines I cannot read; a short tick above the line as well

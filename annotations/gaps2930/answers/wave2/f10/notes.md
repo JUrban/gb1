@@ -1,0 +1,6 @@
+- page086 bottom line (below r24, no frame, no enlargement): a struck A_{k n_k} and then about "A_32 . A_21 ..." read from the reduced overview only; very uncertain.
+- page086 r02 and r21 are cut or repeated frames (delete lines); the formulas are typed at r03 and r22.
+- Struck formulas in listed rows (page078 r09; page086 r15 tail, r18, r19) are typed and marked as struck in the last column; drop them if struck text is not wanted.
+- page076 r09 is small and crowded (argument a or x; reach of the double bar).
+- page076 r27, r29 and page078 r07 carry two formulas on one mark: second one is an insert line.
+- FORMULAS.md speaks of two pages; all five pages were done.

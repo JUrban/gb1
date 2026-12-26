@@ -1,0 +1,18 @@
+r01	formula	1	$Zw(a,b,c) \& Zw(b,a,d) \to Zw(c,a,d)$	90	the line above the first Z taken as the heading underline of r00, not a bar
+r02	formula	1	$Zw(a,b,c) \to Zw(c,b,a)$	96	
+r03	formula	1	$Zw(b,a,d) \to Zw(d,a,b)$	96	
+r09	delete	1		75	whole row struck out (d=, Zw(c,b,a) ->)
+r10	formula	1	$c = d \to (Zw(c,b,a) \to Zw(d,b,a))$	94	
+r12	formula	1	$Zw(d,b,a) \to \overline{Zw(d,a,b)}$	90	bar is the line framed as r11
+r13	formula	1	$\underline{c = d \& Zw(c,b,a) \to Zw(d,b,a)}$	65	long line below (framed r14) taken as inference line
+r15	formula	1	$c = d \& Zw(c,b,a) \to \overline{Zw(d,a,b)}$	93	
+r16	formula	1	$Zw(d,a,b) \to c \neq d \vee \overline{Zw(c,b,a)}$	93	
+r17	formula	1	$Zw(d,a,b) \to (Zw(c,b,a) \to c \neq d)$	95	
+r18	formula	1	$Zw(c,b,a) \& Zw(d,a,b) \to c \neq d$	85	closing bracket of first Zw runs into &
+r19	formula	7	$c$	65	single sign before the bracket; could be shorthand
+r19	formula	9	$d$	65	
+r19	formula	11	$(9)$	55	could be (9')
+r20	formula	1	$Zw(a,b,c) \& Zw(b,a,d) \to a \neq b \& a \neq c \& b \neq c$	88	last letter cut at the edge
+r21	formula	1	$\& a \neq d \& b \neq d \& c \neq d$	93	
+r22	formula	1	$Zw(a,b,c) \to \overline{Zw(b,a,c)}$	72	hook between Zw and (b,a,c); wavy line above the bar not typed
+r23	delete	1		60	struck-out line (a≠b & ... Zw(b,a,d) -> Zw); rest of frame is the r22 formula

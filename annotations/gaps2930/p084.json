@@ -1,0 +1,34 @@
+{
+ "page": 84,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (x)A(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to A_1 \\& A_2$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [],
+ "counts": {
+  "applied": 2
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 2 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 2.",
+  ""
+ ]
+}

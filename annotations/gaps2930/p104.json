@@ -1,0 +1,192 @@
+{
+ "page": 104,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "03": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(u)(A(u) \\to y \\varepsilon u)$ so dass man erhält:",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(u)(A(u) \\to y \\varepsilon u)$"
+   ]
+  },
+  "04": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "und die Formel [benutzen:?] [$(Ex)(y)[y \\varepsilon x \\sim y \\varepsilon a \\& (u)(A(u)$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    null
+   ]
+  },
+  "05": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$\\to y \\varepsilon u)]$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A(a) \\to [b \\varepsilon a \\& (u)(A(u) \\to b \\varepsilon u)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\sim (u)(A(u) \\to b \\varepsilon u)]$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)\\{(Ey)((z) \\overline{y \\varepsilon z} \\& y \\varepsilon x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\& (y)(y \\varepsilon x \\to (Ez)[(u)(u \\varepsilon z \\sim u = y) \\& (z \\varepsilon x)])\\}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$0,$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(0), \\dots$ Durchschnitt aller Mengen von dieser Eigenschaft.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(0), \\dots$"
+   ]
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "eine Menge heißt „endliche Zahl“, wenn sie zu diesem Durchschnitt gehört. [$\\mathfrak{N}$?].",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    null
+   ]
+  },
+  "16": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "„nächstfolgende von $a$: „ $(a)$“.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(a) \\neq 0$ $(a) = (b) \\to a = b$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$A(0) \\& (x)(y)(A(x) \\& \\mathfrak{Z}(x) \\& (z)(z \\varepsilon y \\sim z = x) \\to A(y)$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "19": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "20": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(\\mathfrak{Z}(a) \\to A(a))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l03 | formula read | 1 | $(u)(A(u) \\to y \\varepsilon u)$ | 94 | clear | applied |",
+  "| l04 | formula read | 5 | $(Ex)(y)[y \\varepsilon x \\sim y \\varepsilon a \\& (u)(A(u)$ | 85 | E and a blotted; goes on in r05, where the end of this line is caught again | applied |",
+  "| l05 | formula read | 1 | $\\to y \\varepsilon u)]$ | 80 | continuation under the line, tied by a drawn line; closing round and square bracket at the page edge; the upper half of the frame repeats the end of r04 | applied |",
+  "| l06 | formula read | 1 | $A(a) \\to [b \\varepsilon a \\& (u)(A(u) \\to b \\varepsilon u)$ | 85 | both b are corrected out of y (tail crossed through) | applied |",
+  "| l07 | formula read | 1 | $\\sim (u)(A(u) \\to b \\varepsilon u)]$ | 93 | continuation of r06 | applied |",
+  "| l10 | formula read | 1 | $(Ex)\\{(Ey)((z) \\overline{y \\varepsilon z} \\& y \\varepsilon x)$ | 82 | (Ey) blotted; bar over y eps z; curly bracket closes in r11 | applied |",
+  "| l11 | formula read | 1 | $\\& (y)(y \\varepsilon x \\to (Ez)[(u)(u \\varepsilon z \\sim u = y) \\& (z \\varepsilon x)])\\}$ | 86 | the u of the quantifier blotted; closing brackets round, square, round, curly | applied |",
+  "| l13 | formula read | 1 | $0,$ | 80 | zero and comma; the row goes on in r14 | applied |",
+  "| l14 | formula read | 1 | $(0), \\dots$ | 88 | zero in brackets, comma, dots | applied |",
+  "| l14 | added | after 7 | $\\mathfrak{E}$ | 40 | small blotted sign above the last word with an insertion line hooking down behind it; perhaps a German letter | doubt only, not applied |",
+  "| l15 | formula read | 12 | $\\mathfrak{N}$ | 65 | letter alone at the right end, above the line, same sign as in r22; looks like a German N; may belong to the end of r14 | applied |",
+  "| l16 | formula read | 3 | $a$ | 95 | clear; a struck a= stands at the head of the row | applied |",
+  "| l16 | formula read | 5 | $(a)$ | 95 | between quotation marks | applied |",
+  "| l17 | formula read | 1 | $(a) \\neq 0$ | 94 | clear | applied |",
+  "| l17 | added | after 1 | $(a) = (b) \\to a = b$ | 92 | second formula in the row; last letter open at the foot | applied |",
+  "| l18 | formula read | 1 | $A(0) \\& (x)(y)(A(x) \\& \\mathfrak{Z}(x) \\& (z)(z \\varepsilon y \\sim z = x) \\to A(y)$ | 68 | (y) added above; long slanting stroke before A(x) taken as opening bracket, no closing one seen; \\& Z(x) added below with an insertion line; a blotted quantifier before (z) | applied |",
+  "| l19 | formula read | 1 | $\\to$ | 95 | long arrow alone | applied |",
+  "| l20 | formula read | 1 | $(\\mathfrak{Z}(a) \\to A(a))$ | 82 | first letter a German z with a loop below | applied |"
+ ],
+ "counts": {
+  "applied": 17,
+  "doubt only, not applied": 1
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 12 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 9; the other 3 are printed as doubtful in the running text, and the second reading is given here.  1 formulas only the second reader has are listed below the table.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l04 | $(Ex)(y)[y \\varepsilon x \\sim y \\varepsilon a \\& (u)(A(u)$ | $(Ex) (y) [y \\varepsilon x \\sim y \\varepsilon a$ |",
+  "| l05 | $\\to y \\varepsilon u)]$ | $\\& (u) (A(u) \\to y \\varepsilon u)]$ |",
+  "| l18 | $A(0) \\& (x)(y)(A(x) \\& \\mathfrak{Z}(x) \\& (z)(z \\varepsilon y \\sim z = x) \\to A(y)$ | $A(0) \\& (x) (y) A(x) \\& \\mathfrak{Z}(x) \\& (z) (z \\varepsilon y \\sim z = x) \\to A(y)$ |",
+  "",
+  "Only in the second reading: l14 $\\mathfrak{F}$.",
+  ""
+ ]
+}

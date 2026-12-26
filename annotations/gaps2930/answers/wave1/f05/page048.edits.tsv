@@ -1,0 +1,41 @@
+r02	formula	1	$A \vee M$	92	
+r02	insert	after 1	$A \vee M$	85	third column; a struck letter between A and v; second column (A v M-bar) is struck out and left out
+r02	insert	after 1	$A \vee \overline{M}$	90	fourth column
+r03	formula	1	$B \vee \overline{M}$	90	second line, first column; the struck second column left out
+r03	insert	after 1	$+(B \& \overline{M})$	85	leading sign is a small cross
+r03	insert	after 1	$+(B \& M)$	88	
+r04	formula	8	$A$	92	
+r04	formula	10	$B$	92	sign between A and B taken as the word mit
+r05	formula	12	$M$	92	
+r05	insert	after 13	$\overline{M}$	90	formula after mit, no mark
+r07	formula	1	$M \to B$	92	M \to A-bar and B at the left are struck out and left out
+r07	insert	after 1	$M \to A$	92	
+r08	delete	1		85	B and a dash, struck through: cancelled formula
+r09	formula	1	$\overline{A} \to M$	92	dots under A and M not typed
+r09	insert	after 1	$+(B \& M)$	90	
+r10	formula	6	$P$	88	
+r10	formula	8	$B$	88	long slant stroke between P and B is the word fuer
+r10	insert	after 9	$S$ für $\overline{A}$	70	S, long slant stroke, A-bar; may belong directly after word 8; alternative S / \overline{A}
+r11	formula	1	$M \to P$	95	
+r11	formula	8	$P$ für $A$	65	long slant stroke read as fuer as in r10; alternative $P / A$
+r11	formula	10	$S$ für $B$	65	alternative $S / B$
+r12	formula	1	$S \to M$	92	inference line below, typed with r13
+r13	formula	1	$\overline{S \to P}$	80	the line above is the inference line
+r14	insert	after 0	$M \to P$	88	left column; the parenthesis after the brace holds shorthand, not a formula
+r14	insert	after 1	$M \to P$	88	right column
+r15	formula	1	$+(S \& M)$	88	left, under M \to P
+r15	insert	after 1	$S \& M \to S \& P$	90	right column
+r16	formula	1	$\overline{+(S \& P)}$	72	M before P is blotted out with heavy strokes; inference line above
+r16	insert	after 1	$+(S \& M)$	90	right column
+r18	formula	1	$\overline{S \& P}$	82	inference line above
+r22	insert	after 0	$M$	80	line above r22 in no frame: M durch M-bar, P .. P-bar, S .. S-bar; joining signs are shorthand
+r22	insert	after 0	$\overline{M}$	80	no frame
+r22	insert	after 0	$P$	80	no frame
+r22	insert	after 0	$\overline{P}$	80	no frame
+r22	insert	after 0	$S$	80	no frame
+r22	insert	after 0	$\overline{S}$	80	no frame
+r22	formula	12	$A$	92	
+r22	formula	14	$B$	92	
+r22	formula	16	$S$ und $P$	85	S, und sign, P
+r23	insert	after 3	$P$	82	formula without mark
+r23	insert	after 4	$S$	82	formula without mark

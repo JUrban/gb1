@@ -1,0 +1,13 @@
+r02	formula	1	$((A \to D) \,\&\, (B \to D) \,\&\, (C \to D)$	95	first line of a formula that runs on into r03; scribbled-out sign at the end left out
+r03	formula	1	$\,\&\, (A \lor B \lor C)) \to D$	90	two closing brackets after C, the second a long stroke
+r04	formula	1	$(\overline{A} \lor D) \,\&\, \dots$	95	
+r05	formula	1	$((\overline{A} \,\&\, \overline{B} \,\&\, \overline{C}) \lor D) \,\&\, A \lor B \lor C \to D$	96	
+r06	formula	1	$(\overline{A \lor B \lor C} \,\&\, (A \lor B \lor C)) \lor (D \,\&\, (A \lor B \lor C))$	90	middle letter under the long bar has a weak waist and looks like D; typed B
+r07	formula	1	$\to D$	97	
+r08	formula	1	$D \,\&\, (A \lor B \lor C) \to D$	97	
+r10	delete	1		70	no formula: two curved arrows with the longhand words "Importation." and "Exportation." (between the two formulas of the row below)
+r12	formula	4	$\overline{A} \lor \overline{B} \lor C$	96	
+r13	formula	3	$(A \to B) \,\&\, \overline{B} \to \overline{A}$	96	
+r14	formula	2	$(A \to B) \to (\overline{B} \to \overline{A})$	95	
+r15	formula	2	$(A \to D) \,\&\, (B \to D) \,\&\, (C \to D) \,\&\, (A \lor B \lor C) \to D$	95	
+r16	formula	2	$(A \to D) \,\&\, (B \to D) \,\&\, (C \to D) \to (A \lor B \lor C \to D)$	93	last bracket at the edge of the frame

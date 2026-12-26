@@ -1,0 +1,19 @@
+r02	formula	4	$a$	82	
+r04	formula	3	$a + n$	90	written above a struck n + a
+r04	formula	12	$n$	88	
+r05	formula	4	$(n, f(n))$	90	
+r05	formula	7	$a$	85	
+r05	formula	9	$\mathfrak{A}$	88	
+r07	formula	5	$\mathfrak{A} (x, y, z) : z = y + b$	87	b overwritten
+r08	formula	3	$a$	90	
+r08	formula	6	$0$	85	struck sign before it, word written beneath
+r08	formula	13	$b \cdot n$	82	b overwritten
+r12	formula	1	$a \leq b$	93	
+r12	formula	5	$a$	92	
+r13	formula	1	$0$	82	heavy blot-like 0
+r13	formula	3	$b$	90	
+r13	formula	6	$a < b \sim (a \leq b \& a \neq b)$	93	
+r15	formula	6	$\neq 0$	88	
+r16	formula	5	$(m, n) < (p, q)$	93	
+r17	formula	3	$q \cdot m < p \cdot n$	93	
+r18	formula	4	$q \cdot m = p \cdot n$	93	

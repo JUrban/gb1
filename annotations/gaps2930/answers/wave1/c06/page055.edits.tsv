@@ -1,0 +1,38 @@
+r02	struck	1		90	bracketed capital, apparently (A), scribbled over
+r03	formula	1	$Zw(a,b,c)$	97	read sign for sign
+r03	formula	2	$b$	97	single letter after the opening quotation mark
+r03	formula	5	$a$	97	read sign for sign
+r03	formula	7	$c$	97	read sign for sign
+r04	insert	after 0	(A)	92	label in round brackets at the left margin
+r04	formula	1	$Zw(a,b,c) \to Zw(c,b,a)$	96	read sign for sign
+r05	insert	after 0	(B)	92	label in round brackets at the left margin
+r05	formula	1	$a \neq b \& b \neq c \& c \neq a \to \{Zw(b,a,c) \vee Zw(c,a,b)$	85	first two arguments of the first Zw are written over and thick; b,a,c is the most likely final state
+r06	formula	1	$\vee Zw(a,b,c) \vee Zw(c,b,a) \vee Zw(a,c,b) \vee Zw(b,c,a)\}$	93	read sign for sign
+r07	insert	after 0	(C)	92	label in round brackets at the left margin
+r07	formula	1	$a \neq b \& b \neq c \& c \neq a$	96	read sign for sign
+r08	formula	1	$\to (Zw(a,b,c) \to \overline{Zw(a,c,b)})$	95	read sign for sign
+r09	insert	after 0	(D)	92	label in round brackets at the left margin
+r09	formula	1	$Zw(a,b,c) \to a \neq b \& b \neq c \& c \neq a$	96	read sign for sign
+r10	insert	after 0	(9)	88	label in round brackets at the left margin
+r10	formula	1	$a \neq b \& b \neq c \& c \neq d \& a \neq c \& a \neq d \& b \neq d$	85	in the order of the ink; one S-shaped loop runs under "c = d (crossed)" and over "& a = c (crossed)", probably a sign to exchange the two
+r11	formula	1	$\to \{Zw(a,b,c) \to (Zw(a,b,d) \vee Zw(d,b,c))\}$	90	closing brackets crowded at the page edge
+r12	replace	1	dazu:	80	"da" loop with the long z stroke, colon after it
+r12	replace	2	axiome	80	long outline, the same as the first part of the first outline of r01
+r12	replace	3	der gleichheit	65	small looped sign "der", then a separate long outline with a tail through the underline
+r12	insert	after 3	$a = a$	95	formula at the right end of the row; the line below it belongs to r13
+r13	formula	1	$a = b \to (a = c \to b = c)$	96	read sign for sign
+r14	formula	1	$a = b \to (Zw(a,c,d) \to Zw(b,c,d))$	95	read sign for sign
+r15	formula	1	$a = b \to (Zw(c,a,d) \to Zw(c,b,d))$	95	read sign for sign
+r18	insert	after 0	(B')	92	label in round brackets at the left margin
+r18	formula	1	$a \neq b \& b \neq c \& c \neq a \to \{Zw(b,a,c)$	95	read sign for sign
+r19	formula	1	$\vee Zw(c,b,a) \vee Zw(a,c,b)\}$	95	read sign for sign
+r20	delete	1		80	the frame holds only the stroke of the label (C') of r22
+r21	delete	1		60	the frame repeats the right end of r22, barred Zw(a,c,b); given there
+r22	insert	after 0	(C')	92	label in round brackets at the left margin
+r22	formula	1	$Zw(a,b,c) \to \overline{Zw(a,c,b)}$	95	read sign for sign
+r23	delete	1		75	the frame holds only the bar over the formula of r24
+r24	insert	after 0	(D')	92	label in round brackets at the left margin
+r24	formula	1	$\overline{Zw(a,b,a)}$	95	read sign for sign
+r25	insert	after 0	(9')	88	label in round brackets at the left margin
+r25	formula	1	$a \neq d \& b \neq d \& c \neq d \to \{Zw(a,b,c)$	94	read sign for sign
+r26	formula	1	$\to (Zw(a,b,d) \vee Zw(d,b,c))\}$	95	read sign for sign

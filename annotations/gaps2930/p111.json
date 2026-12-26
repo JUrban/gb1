@@ -1,0 +1,202 @@
+{
+ "page": 111,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "00": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Beziehung des „zusammengehörens“ eines $A$ Dinges mit einem $\\Gamma$ - Dinge.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A$",
+    "$\\Gamma$"
+   ]
+  },
+  "01": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "IV.",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "03": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "1) wenn alle Elemente einer Menge $m$ (eines $\\Gamma$ - Dinges) zu einem und demselben $A$ Ding",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$m$",
+    "$\\Gamma$",
+    "$A$"
+   ]
+  },
+  "04": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "die $\\varepsilon$ - Beziehung hat, so gehört zu $m$ ein $A$ - Ding $a$, sodass",
+   "formulas": 4,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\varepsilon$",
+    "$m$",
+    "$A$",
+    "$a$"
+   ]
+  },
+  "05": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x) (x \\eta m \\sim x \\varepsilon a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "08": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "~~[$(Ex) (y) A(x) \\& (y)$?]~~",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\Gamma(m) \\& (Ex) [A(x) \\& (y) (y \\eta m \\to y \\varepsilon x)]$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$\\to (Ex) [A(x) \\& (y) (y \\eta m \\sim y \\varepsilon x)]$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "zu einem $A$ - Dinge $a$ die $\\varepsilon$ - Beziehung haben, und tritt jedes dieser Dinge",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "14": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "ebenfalls ein $A$ - Ding $b$, sodass die Dinge des nachbereichs gerade diejenigen Dinge sind,",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "welche zu $b$ in der $\\varepsilon$ - Beziehung stehen.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$b$",
+    "$\\varepsilon$"
+   ]
+  },
+  "18": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "nachträge. 1) ausschaltung der $B$ - Dinge. „das Paar“ $(x,y)$ wird erklärt",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$B$",
+    "$(x,y)$"
+   ]
+  },
+  "20": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "als die Menge $((x),(0,(y)))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$((x),(0,(y)))$"
+   ]
+  },
+  "22": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a = b \\sim A(a) \\& A(b) \\& (x) (x \\varepsilon a \\sim x \\varepsilon b)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l00 | formula read | 5 | $A$ | 95 | plain A | applied |",
+  "| l00 | formula read | 9 | $\\Gamma$ | 95 | Greek gamma, dash | applied |",
+  "| l01 | read differently | 1 | IV. | 90 | Roman number of the section, with a full stop, line above it | applied |",
+  "| l01 | moved | 1 | after r00:0 | 80 | the number stands at the left margin at the head of the line of r00 | applied |",
+  "| l03 | formula read | 7 | $m$ | 88 | m above blotted-out letters | applied |",
+  "| l03 | formula read | 9 | $\\Gamma$ | 95 | Greek gamma | applied |",
+  "| l03 | formula read | 16 | $A$ | 90 | A above a blotted-out letter | applied |",
+  "| l04 | formula read | 2 | $\\varepsilon$ | 94 | epsilon, dash | applied |",
+  "| l04 | formula read | 9 | $m$ | 91 | m above a crossed-out letter | applied |",
+  "| l04 | formula read | 11 | $A$ | 95 | plain A, dash | applied |",
+  "| l04 | formula read | 14 | $a$ | 94 | small a | applied |",
+  "| l05 | formula read | 1 | $(x) (x \\eta m \\sim x \\varepsilon a)$ | 93 | a blotted-out letter before m left out | applied |",
+  "| l08 | formula read | 1 | $(Ex) (y) A(x) \\& (y)$ | 75 | the first (y) is blotted; the whole row carries a strike-out line | applied |",
+  "| l08 | struck out on the paper | 1 |  | 92 | one long line through the whole row and a second curved one | applied |",
+  "| l09 | formula read | 1 | $\\Gamma(m) \\& (Ex) [A(x) \\& (y) (y \\eta m \\to y \\varepsilon x)]$ | 93 | read sign for sign | applied |",
+  "| l10 | formula read | 1 | $\\to (Ex) [A(x) \\& (y) (y \\eta m \\sim y \\varepsilon x)]$ | 90 | A(x) & stands above the line and is brought in after the square bracket; the bracket after Ex runs together with the square one | applied |",
+  "| l12 | formula read | 3 | $A$ | 93 | plain A after a blotted-out letter | applied |",
+  "| l12 | formula read | 5 | $a$ | 93 | small a | applied |",
+  "| l12 | formula read | 7 | $\\varepsilon$ | 93 | epsilon, dash | applied |",
+  "| l14 | formula read | 3 | $A$ | 95 | plain A | applied |",
+  "| l14 | formula read | 6 | $b$ | 94 | small b | applied |",
+  "| l15 | formula read | 3 | $b$ | 94 | small b | applied |",
+  "| l15 | formula read | 6 | $\\varepsilon$ | 94 | epsilon, dash | applied |",
+  "| l18 | formula read | 5 | $B$ | 95 | plain B, dash | applied |",
+  "| l18 | formula read | 10 | $(x,y)$ | 94 | read sign for sign | applied |",
+  "| l20 | formula read | 4 | $((x),(0,(y)))$ | 92 | read sign for sign | applied |",
+  "| l22 | formula read | 1 | $a = b \\sim A(a) \\& A(b) \\& (x) (x \\varepsilon a \\sim x \\varepsilon b)$ | 89 | read sign for sign; the (x) is squeezed, the next x is written over a blot | applied |"
+ ],
+ "counts": {
+  "applied": 27
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 6 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 5; the other 1 are printed as doubtful in the running text, and the second reading is given here.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l10 | $\\to (Ex) [A(x) \\& (y) (y \\eta m \\sim y \\varepsilon x)]$ | $\\to (Ex [ A(x) \\& (y) (y \\eta m \\sim y \\varepsilon x) ]$ |",
+  ""
+ ]
+}

@@ -1,0 +1,41 @@
+r03	formula	1	$r s \to u$	94	clear longhand, read sign for sign
+r04	formula	1	$a b \to r$ $s t \to v$	92	left column; right column
+r05	formula	1	$b c d \to s$	94	clear longhand, read sign for sign
+r06	formula	1	$u v \to w$	94	clear longhand, read sign for sign
+r08	formula	1	$c d \to t$	94	clear longhand, read sign for sign
+r09	formula	1	$r s t \to w$	94	clear longhand, read sign for sign
+r10	formula	1	$r s t \to w$	94	clear longhand, read sign for sign
+r12	formula	1	$a b c d \to w$	94	clear longhand, read sign for sign
+r13	insert	after 0	?	60	a shorthand sign like a 6 with a flag at the top, left of the formula; belongs with the sign in r15
+r13	formula	1	$a b \to r$	93	clear longhand, read sign for sign
+r14	formula	1	$a b c d \to a$	94	clear longhand, read sign for sign
+r15	insert	after 0	?	60	one tall shorthand stroke with a loop at the foot, directly before the sign at the start of r13
+r16	formula	1	$a b c d \to b$	94	clear longhand, read sign for sign
+r17	formula	1	$b c d \to s$	94	clear longhand, read sign for sign
+r18	formula	1	$a b \to r$	94	clear longhand, read sign for sign
+r19	formula	1	$r s \to u$	94	clear longhand, read sign for sign
+r21	formula	1	$a b c d \to r$	94	clear longhand, read sign for sign
+r22	formula	1	$a b c d \to u$	94	clear longhand, read sign for sign
+r23	formula	1	$a b c d \to b$	94	clear longhand, read sign for sign
+r24	formula	1	$b c d \to s$	94	clear longhand, read sign for sign
+r25	formula	1	$a b c d \to c$	94	clear longhand, read sign for sign
+r26	formula	1	$c d \to t$ $a b c d \to d$	75	the frame spans the whole derivation; only these two formulas (left and right column, between r25 and r27) have no row of their own
+r27	formula	1	$s t \to v$	94	clear longhand, read sign for sign
+r28	formula	1	$b c d \to s$	94	clear longhand, read sign for sign
+r30	formula	1	$b c d \to v$ $a b c d \to s$	92	left column; right column
+r31	formula	1	$a b c d \to u$ $a b c d \to c$	92	left column; right column
+r32	formula	1	$a b c d \to d$	75	last letter overwritten: d and t on top of each other
+r33	formula	1	$b c d \to v$	94	clear longhand, read sign for sign
+r34	formula	1	$c d \to t$	94	clear longhand, read sign for sign
+r36	formula	1	$u v \to w$ $a b c d \to t$	92	left column; right column
+r38	formula	1	$a b c d \to w$	92	left column
+r38	insert	after 1	$a b c d \to s$	35	right column; the frame cuts off the last letter, and the same formula stands complete in r39, where it is given
+r39	formula	1	$a b c d \to s$ $s t \to v$	88	upper line, above the inference line
+r39	insert	after 1	~~$a b c d \to r$~~	60	lower line, struck through with one stroke; last letter blotted, r or t
+r40	formula	1	$a b c d \to v$	94	clear longhand, read sign for sign
+r41	formula	1	$a b c d \to r$	94	upper line of the frame; the lower line is r42
+r42	formula	1	$a b c d \to s$ $r s \to u$	93	both on one line above the inference line
+r43	formula	1	$a b c d \to u$	94	under the inference line
+r44	delete	1		55	the frame holds only the first letters a b c of the formula already given whole in r43
+r45	formula	1	$a b c d \to v$ $u v \to w$	93	both on one line above the inference line
+r45	new	after r45:1	$a b c d \to w$ .	90	last line at the foot of the page, below the inference line, outside the frames (overview)

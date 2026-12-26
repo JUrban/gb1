@@ -1,0 +1,18 @@
+r01	formula	1	$k u v w \to r$	92	the whole line is struck through
+r02	formula	1	$g u v r \to s$	95	
+r03	formula	1	$\underline{u v w r f k s \to s}$	88	rule line drawn below
+r05	formula	1	$g u v w r f k \to s$	95	
+r06	formula	1	$\underline{k u v w \to r}$	92	rule line drawn below
+r08	formula	1	$g u v w f k \to s$	95	
+r09	formula	1	$a b c \to u$	96	
+r10	formula	1	$c d \to v$	96	
+r11	formula	1	$d f \to w$	96	
+r12	delete	1		90	no separate formula: the arrow and k belong to the r13 line
+r13	formula	1	$\underline{g i \to k}$	92	rule line drawn below
+r14	formula	1	$a b c d f g i \to s$	95	
+r15	delete	1		90	no separate formula: h and the arrow belong to the r16 line
+r16	formula	1	$\underline{g h \to f}$	92	rule line drawn below
+r17	formula	1	$a b c d g h i \to s$	95	
+r31	formula	1	$A \& C \to B \& C$	95	stands under a rule line below A to B
+r31	formula	6	$B$	94	followed by a wavy sign that is shorthand, not a bar
+r31	formula	9	$C$	93	followed by the same wavy sign

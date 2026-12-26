@@ -1,0 +1,88 @@
+{
+ "page": 68,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(A \\to (Ex)B(x)) \\to (Ex)(A \\to B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$B(a) \\to (A \\to B(a))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(A \\to B(a)) \\to (Ex)(A \\to B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$B(a) \\to (Ex)(A \\to B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "19": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)B(x) \\to (Ex)(A \\to B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "20": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{A} \\to (A \\to B(a))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "21": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{A} \\to (Ex)(A \\to B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "22": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{A} \\vee (Ex)B(x) \\to (Ex)(A \\to B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [],
+ "counts": {
+  "applied": 9
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 8 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 8.",
+  ""
+ ]
+}

@@ -1,0 +1,34 @@
+r05	formula	1	$a b e f \to t$	95	clear longhand, read sign for sign
+r06	formula	1	$b c d \to s$	96	clear longhand, read sign for sign
+r07	formula	1	$a b \to r$	96	clear longhand, read sign for sign
+r08	formula	1	$r s t u \to v$	95	clear longhand, read sign for sign
+r10	formula	1	$a b c d e f u \to v$	95	under the long inference line
+r11	formula	1	$A \to (B \to (E \to (F \to T)))$ : $\mathfrak{P}_1$	90	Latin capitals; colon, then looped German P with crossbar and index 1
+r12	formula	1	$B \to (C \to (D \to S))$ $\mathfrak{P}_2$	90	Latin capitals; at a distance the German P with index 2
+r12	insert	after 1	$A \to (B \to (C \to (D \to (E \to (F \to (U \to V))))))$	82	second formula at the right edge of the row; V and the six closing brackets run down the margin, outside the frame (overview)
+r13	formula	1	$A \to (B \to R)$ $\mathfrak{P}_3$	90	Latin capitals, German P with index 3
+r13	insert	after 1	$= \mathfrak{K}$ .	65	at the right, continues the long formula of r12: equals sign and a German capital with loop and top flag, taken as K; the letter is not certain
+r14	formula	1	$R \to (S \to (T \to (U \to V)))$ $\mathfrak{P}_4$	88	S is blotted by a correction; three closing brackets
+r15	formula	1	$A$ : $\mathfrak{P}_5$ , $B$ : $\mathfrak{P}_6$ , $C$ : $\mathfrak{P}_7$ , $D$ : $\mathfrak{P}_8$ , $E$ : $\mathfrak{P}_9$ , $F$ : $\mathfrak{P}_{10}$	90	list of letters with colon and German P, indices 5 to 10
+r16	formula	1	$U$ : $\mathfrak{P}_{11}$	90	U, colon, German P with index 11
+r17	replace	1	aus	70	small s-shaped sign, the same as before the lists of P in r19-r22
+r17	formula	2	$\mathfrak{P}_1, \dots, \mathfrak{P}_{11}$	92	German P index 1, comma, dashes, comma, German P index 11
+r17	replace	4	$V$	80	the last sign is the longhand capital V with its wavy entry stroke, as in r14, r22 and r23
+r18	replace	1	ohne	55	a long flat bowl open at the top, a full outline of its own, not a letter n
+r19	replace	5	erhält	45	short outline ending in a tall stroke, no ending visible
+r19	formula	7	$T$	93	Latin T
+r19	replace	8	aus	82	s-shaped sign, same sign and place as in r20 and r21
+r19	formula	9	$\mathfrak{P}_1, \mathfrak{P}_5, \mathfrak{P}_6, \mathfrak{P}_9, \mathfrak{P}_{10}$	90	German P with indices
+r20	replace	2	$S$	88	longhand capital S with loop and foot, as in r12 and r22
+r20	formula	4	$\mathfrak{P}_2, \mathfrak{P}_7, \mathfrak{P}_8, \mathfrak{P}_9$	90	German P with indices; the comma after 8 is a dot-like stroke
+r21	formula	2	$R$	94	Latin R
+r21	formula	4	$\mathfrak{P}_3, \mathfrak{P}_5, \mathfrak{P}_6$	90	German P with indices
+r22	replace	1	und schliesslich	62	two separate outlines: a small s-shaped sign, a gap, then the long outline
+r22	replace	2	$V$	85	longhand capital V with wavy entry stroke, same as in r14 and r23
+r22	formula	4	$\mathfrak{P}_4, R, S, T, \mathfrak{P}_{11}$	90	German P index 4, Latin R, S, T, German P index 11; the full stop follows
+r23	formula	3	$\mathfrak{P}_1 \to (\mathfrak{P}_2 \to \dots \to (\mathfrak{P}_{11} \to V))$	88	four dashes for the dots; two closing brackets
+r24	replace	4	form	80	long arc from below the line ending in a small 2-shaped foot; the same outline is form at page 37 r22
+r24	insert	after 4	$\mathfrak{P}_1 \to (\mathfrak{P}_2 \to (\mathfrak{P}_3 \to (\mathfrak{P}_4 \to \mathfrak{K})))$	75	formula follows the arc-shaped word; last letter as at the right of r13, taken as German K, not certain
+r24	insert	after 4	eine evidente implikationsformel	78	after the formula: short dash, then two outlines as at the head of r04, underlined; the last runs beyond the frame; its full stop is r25
+r25	new	after r25:1	~~$\{A \to (B \to (E \to (F \to T)))  \to ((B \to (C \to (D \to S))) \to [(A \to (B \to R)) \to (R \to (S \to (T \to (U \to V))))])\}$~~	35	two lines at the foot of the page, heavily struck through; outside the frames, read from the overview only, brackets uncertain
+r26	formula	1	$\to$	55	the frame holds only one arrow, part of the struck formula at the foot of the page

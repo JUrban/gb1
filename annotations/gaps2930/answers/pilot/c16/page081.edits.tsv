@@ -1,0 +1,18 @@
+r02	replace	3	umformung	88	u/m-hook, long rising stroke with bow, ending -ung hanging below; same outline as in page084 rows 17 and 20
+r03	formula	1	$\alpha(a,r,b) \& \alpha(b,s,c) \to (Ez)\alpha(a,z,c)$	97	clear longhand
+r04	replace	6-7	für das	50	low sign is a slanting stroke with an e joined at its foot ('für das' written together); the small sign after it (flat stroke with e) may belong to the next word
+r04	struck	12		55	last outline is a heavy scribble of loops drawn over itself, ending in a small s; looks cancelled, the word is begun anew in the next row
+r06	formula	1	$(Ex)\alpha(a,x,b) \& (Ey)\alpha(b,y,c) \to (Ez)\alpha(a,z,c)$	97	clear longhand, point at the end
+r07	replace	1	das kommutative	85	e-sign 'das' after the bracket, then separately k-m-t with long looped end as on page080 row 8
+r07	replace	2	gesetz	78	small tick plus 'setz', same outline as on page080 rows 7 and 8
+r07	replace	3	wird	72	single small c-sign, underlined with the next words
+r07	replace	5	gebraucht	75	small tick (ge-) low on the line, then a small sign above it; bracket closes after the point
+r09	formula	3	${\it Pu}(x), {\it Gr}(x). {\it Inc}(x,y)$	90	three longhand predicates; last letter of the third written over
+r10	formula	1	$x = y$	85	small addition above row 11; the y stands just outside the frame; not struck out itself
+r11	formula	1	$(x)(y)({\it Pu}(x) \& {\it Pu}(y) \to (Ez)\{{\it Gr}(z) \&$	82	a blotted-out P(x) after the big bracket; after E a blotted-out y before z
+r11	struck	1		92	one long horizontal line through the whole row
+r12	formula	1	${\it Inc}(x,z)\})$	82	end of the formula of row 11, last letter of the predicate written over
+r12	struck	1		92	two horizontal lines through it, continuing the strike-out of row 11
+r15	formula	1	$(z)(u)$	72	between rows 14 and 16, encircled from below with a hook pointing into row 16 after (x)(y); the Pu(x) in the frame is row 14's
+r20	formula	4	$\mathfrak{A}$	88	German capital as in N3, N6
+r20	formula	6	$\overline{\mathfrak{A}}$	88	same letter with bar

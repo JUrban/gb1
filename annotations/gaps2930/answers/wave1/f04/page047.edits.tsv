@@ -1,0 +1,25 @@
+r03	insert	after 2	$4 \cdot 4^3 = 256$	95	no mark: words 3-7 of the reading are this formula
+r06	delete	1		85	no separate formula: it is the P written above a struck letter in r07 (word 5 there)
+r07	insert	after 2	$S$	75	Latin capital before the sign for und; the reading seems to have it as word 3 (w)
+r07	formula	5	$P$	92	P written above a struck M
+r08	insert	after 11	$\to$	72	arrow in quotation marks near the end of the bracket at the right
+r10	formula	1	$A M, M B$	55	struck through by long lines; a v between the letters may be hidden under the strike
+r11	formula	1	$\overline{A} \vee M, A \vee \overline{M}, \overline{A} \vee \overline{M}$	95	
+r12	formula	8	$A \vee M$	93	a tall closing bracket follows, not included
+r13	formula	1	$+(A \& M), +(A \& \overline{M}), +(\overline{A} \& M), +(\overline{A} \& \overline{M})$	92	last term small and crowded
+r14	formula	12	$A$	95	
+r14	formula	14	$B$	95	
+r15	formula	6	$A$	87	the sign between A and A-bar is taken as the word mit (as in the reading), it could be a large v
+r15	formula	8	$\overline{A}$	90	
+r15	formula	12	$B$	87	
+r15	formula	14	$\overline{B}$	90	
+r16	formula	1	$A \vee M, A \vee \overline{M}, +(A \& M), +(A \& \overline{M})$	96	
+r17	formula	1	$B \vee M, B \vee \overline{M}, +(B \& M), +(B \& \overline{M})$	96	
+r19	formula	1	$A \vee M, B \vee M$	88	two lines one above the other; frames r19 and r20 cover the same block
+r20	formula	3	$M$	82	
+r20	formula	6	$\{ A \vee M, +(B \& M) \quad +(A \& M), +(B \& M) \}$	72	big bracketed block of two columns, column by column; no bar seen over any M; a struck sign before +(A & M) left out
+r20	insert	after 6	$M$	70	right of the block, among shorthand on the second small line
+r20	insert	after 6	$\overline{M}$	68	after that M and a shorthand sign, at the right edge
+r22	formula	1	$A, B$	82	the +(A & M) right of it is taken with r23
+r23	formula	1	$+(A \& M), +(B \& \overline{M})$	88	two lines one above the other, the first also framed in r22; no bar seen over the first M
+r23	formula	7	$a$	40	small letter among shorthand after aber nicht; could be A or \mathfrak{A}

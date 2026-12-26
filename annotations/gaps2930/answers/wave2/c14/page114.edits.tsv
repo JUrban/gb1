@@ -1,0 +1,9 @@
+r08	formula	3	$A$	93	Latin script A
+r09	formula	1	$\mathfrak{A} \to (X) \mathfrak{B}(X)$	92	German A and B as on the sheets; X is a large capital
+r10	formula	4	$\mathfrak{A} \to (X) \mathfrak{B}(X)$	92	as r09
+r10	formula	7	$\mathfrak{A} \to \mathfrak{B}(A)$	91	German A and B, in the bracket Latin script A
+r12	formula	4	$\mathfrak{A}(A)$	92	German A, in the bracket Latin script A
+r13	formula	1	$(X) \mathfrak{A}(X) \to (X) \mathfrak{A}(X)$	91	a blotted-out sign before the arrow left out
+r14	formula	4	$(X) \mathfrak{A}(X) \to \mathfrak{A}(A)$	92	German A twice, in the last bracket Latin script A
+r15	formula	5	$(EX) \mathfrak{A}(X) \to (EX) \mathfrak{A}(X)$	91	read sign for sign
+r16	formula	1	$\mathfrak{A}(A) \to (EX) \mathfrak{A}(X)$	92	read sign for sign

@@ -1,0 +1,7 @@
+r05	formula	1	$K_{x,y}(a, b; A(x,y))$	82	first letter could be \mathfrak{K} or another capital; overwritten
+r06	formula	1	$\sim (X)\{X(a) \& (u)(v)(X(u) \& A(u,v) \to X(v))$	93	continues in r07
+r07	formula	1	$\to X(b)\}$	95	
+r09	formula	1	$(EY)(Ex)(Eind_{u,v} Y(u,v) \& (y) K_{u,v}(x,y; Y(u,v)))$	80	subscript of Eind and arguments of first Y overwritten (x,y changed to u,v); E of Eind and K could be German
+r13	formula	1	$M(A) \to M(B)$	60	M(A) lies left of the frame; struck N(..) after the arrow omitted; the line sits inside the block crossed by a large X
+r14	formula	1	$A(a) \to B(a), \overline{A(a)} \to \overline{B(a)}$	92	two formulas under one mark; the diagonal through \overline{A(a)} is the tail of the large cross
+r15	formula	1	$(x)(A(x) \sim B(x))$	96	

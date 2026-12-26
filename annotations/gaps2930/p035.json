@@ -1,0 +1,218 @@
+{
+ "page": 35,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "05": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b e f \\to t$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$b c d \\to s$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b \\to r$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "08": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$r s t u \\to v$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d e f u \\to v$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$A \\to (B \\to (E \\to (F \\to T)))$?]: $\\mathfrak{P}_1$",
+   "formulas": 2,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$B \\to (C \\to (D \\to S))$?] $\\mathfrak{P}_2$ $A \\to (B \\to (C \\to (D \\to (E \\to (F \\to (U \\to V))))))$",
+   "formulas": 3,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$A \\to (B \\to R)$?] $\\mathfrak{P}_3$ [$= \\mathfrak{K}$?].",
+   "formulas": 3,
+   "doubtful_formulas": 2,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$R \\to (S \\to (T \\to (U \\to V)))$?] $\\mathfrak{P}_4$",
+   "formulas": 2,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A$: $\\mathfrak{P}_5$, $B$: $\\mathfrak{P}_6$, $C$: $\\mathfrak{P}_7$, $D$: $\\mathfrak{P}_8$, $E$: $\\mathfrak{P}_9$, $F$: [$\\mathfrak{P}_{10}$?]",
+   "formulas": 12,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$U$: [$\\mathfrak{P}_{11}$?]",
+   "formulas": 2,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "17": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "aus $\\mathfrak{P}_1, \\dots, \\mathfrak{P}_{11}$ ist $V$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{P}_1, \\dots, \\mathfrak{P}_{11}$",
+    "$V$"
+   ],
+   "words_changed": false
+  },
+  "19": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "schlussschemas ableitbar. nämlich man erhält zunächst $T$ aus $\\mathfrak{P}_1, \\mathfrak{P}_5, \\mathfrak{P}_6, \\mathfrak{P}_9, \\mathfrak{P}_{10}$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$T$",
+    "$\\mathfrak{P}_1, \\mathfrak{P}_5, \\mathfrak{P}_6, \\mathfrak{P}_9, \\mathfrak{P}_{10}$"
+   ],
+   "words_changed": false
+  },
+  "20": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "dann $S$ aus $\\mathfrak{P}_2, \\mathfrak{P}_7, \\mathfrak{P}_8, \\mathfrak{P}_9$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$S$",
+    "$\\mathfrak{P}_2, \\mathfrak{P}_7, \\mathfrak{P}_8, \\mathfrak{P}_9$"
+   ],
+   "words_changed": false
+  },
+  "21": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "dann $R$ aus $\\mathfrak{P}_3, \\mathfrak{P}_5, \\mathfrak{P}_6$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$R$",
+    "$\\mathfrak{P}_3, \\mathfrak{P}_5, \\mathfrak{P}_6$"
+   ],
+   "words_changed": false
+  },
+  "22": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "und schließlich $V$ aus $\\mathfrak{P}_4, R, S, T, \\mathfrak{P}_{11}$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$V$",
+    "$\\mathfrak{P}_4, R, S, T, \\mathfrak{P}_{11}$"
+   ],
+   "words_changed": false
+  },
+  "23": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "somit ist $\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to \\dots \\to (\\mathfrak{P}_{11} \\to V))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to \\dots \\to (\\mathfrak{P}_{11} \\to V))$"
+   ],
+   "words_changed": false
+  },
+  "24": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "d.h. die [Formel?] [$\\mathfrak{P}_1 \\to (\\mathfrak{P}_2 \\to (\\mathfrak{P}_3 \\to (\\mathfrak{P}_4 \\to \\mathfrak{K})))$?] eine [eigentliche?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "at_marks": [
+    null
+   ],
+   "words_changed": false
+  }
+ },
+ "differences": [
+  "| l24 | Formel | form | 80 |",
+  "| l24 | (no word) | evidente | 78 |",
+  "| l24 | eigentliche | implikationsformel | 78 |"
+ ],
+ "collation": [],
+ "counts": {
+  "applied": 30,
+  "doubt only, not applied": 4
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 19 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 13; the other 6 are printed as doubtful in the running text, and the second reading is given here.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l11 | $A \\to (B \\to (E \\to (F \\to T)))$ | $A \\to (B \\to (E \\to (F \\to T))) : \\mathfrak{P}_1$ |",
+  "| l12 | $B \\to (C \\to (D \\to S))$ | $B \\to (C \\to (D \\to S)) \\quad \\mathfrak{P}_2$ |",
+  "| l13 | $A \\to (B \\to R)$ | $A \\to (B \\to R) \\quad \\mathfrak{P}_3$ |",
+  "| l14 | $R \\to (S \\to (T \\to (U \\to V)))$ | $R \\to (S \\to (T \\to (U \\to V))) \\quad \\mathfrak{P}_4$ |",
+  "| l15 | $\\mathfrak{P}_{10}$ | no formula typed at this place |",
+  "| l16 | $\\mathfrak{P}_{11}$ | no formula typed at this place |",
+  ""
+ ]
+}

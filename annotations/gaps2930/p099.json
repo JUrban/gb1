@@ -1,0 +1,124 @@
+{
+ "page": 99,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$u_{111}, v_{111}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "08": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "ist $u_{111} \\neq 1$, so bezeichnen wir es mit $2$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$u_{111} \\neq 1$",
+    "$2$"
+   ]
+  },
+  "09": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "ist $v_{111} \\neq 1$ und $\\neq u_{111}$, so bezeichnen wir es mit der kleinsten",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$v_{111} \\neq 1$",
+    "$\\neq u_{111}$"
+   ]
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "noch nicht zur Benennung gebrauchten Zahl, also mit $2$ oder mit $3$.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "nehmen wir an $u_{111}$ sei $2$, $v_{111}$ sei $3$.",
+   "formulas": 4,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "17": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "die Formel drei zählig erfüllbar wäre. es mögen die Zahlen $4$ bis $k$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$4$",
+    "$k$"
+   ]
+  },
+  "18": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "gebraucht werden. nun betrachten wir die Tripel von 11 4 bis $k k k$.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$k k k$"
+   ]
+  },
+  "21": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Benennung gebraucht werden, weil sonst die Formel $k$ - zählig identisch wäre.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$k$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l04 | formula read | 1 | $u_{111}, v_{111}$ | 93 | indices 1 1 1 below the line | applied |",
+  "| l08 | formula read | 2 | $u_{111} \\neq 1$ | 93 | crossed equality sign | applied |",
+  "| l08 | formula read | 9 | $2$ | 93 | figure 2 | applied |",
+  "| l09 | formula read | 2 | $v_{111} \\neq 1$ | 93 | crossed equality sign | applied |",
+  "| l09 | formula read | 4 | $\\neq u_{111}$ | 93 | no letter before the sign | applied |",
+  "| l10 | formula read | 9 | $2$ | 93 | figure 2 | applied |",
+  "| l10 | formula read | 12 | $3$ | 93 | figure 3 | applied |",
+  "| l11 | formula read | 4 | $u_{111}$ | 92 | letter with index 1 1 1 | applied |",
+  "| l11 | formula read | 6 | $2$ | 93 | figure 2 | applied |",
+  "| l11 | formula read | 8 | $v_{111}$ | 92 | letter with index 1 1 1 | applied |",
+  "| l11 | formula read | 10 | $3$ | 93 | figure 3 | applied |",
+  "| l17 | formula read | 11 | $4$ | 93 | figure 4 | applied |",
+  "| l17 | formula read | 13 | $k$ | 90 | letter k at the line end | applied |",
+  "| l18 | formula read | 12 | $k k k$ | 90 | three times k, side by side, no commas | applied |",
+  "| l21 | formula read | 8 | $k$ | 92 | letter k before the word | applied |"
+ ],
+ "counts": {
+  "applied": 15
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 6 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 6.",
+  ""
+ ]
+}

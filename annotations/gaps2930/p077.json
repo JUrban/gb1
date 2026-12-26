@@ -1,0 +1,140 @@
+{
+ "page": 77,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(Ey) \\mathfrak{B}(x,y) \\to (Ex)(z) \\mathfrak{C}(x,z)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(y) \\overline{\\mathfrak{B}(x,y)} \\vee (Ex)(z) \\mathfrak{C}(x,z)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(y) \\overline{\\mathfrak{B}(x,y)} \\vee (Eu)(z) \\mathfrak{C}(u,z)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(y)(Eu)(z)(\\overline{\\mathfrak{B}(x,y)} \\vee \\mathfrak{C}(u,z))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(Ex)$ vor $(y)$ und dass $(Eu)$ vor $(z)$ steht.",
+   "formulas": 4,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(Ex)$",
+    "$(y)$",
+    "$(Eu)$",
+    "$(z)$"
+   ]
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)((y) \\overline{\\mathfrak{B}(x,y)} \\vee (z) \\mathfrak{C}(x,z))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(Ex)(y)(z)(\\overline{\\mathfrak{B}(x,y)} \\vee \\mathfrak{C}(x,z))$ hier kann evtl auch wieder die",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(Ex)(y)(z)(\\overline{\\mathfrak{B}(x,y)} \\vee \\mathfrak{C}(x,z))$"
+   ]
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(y) A(x,y) \\to (y)(Ex) A(x,y)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(y) A(a,y) \\to (y)(Ex) A(x,y)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "und [dieses?] folgt ohne weiteres aus",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "19": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A(a,b) \\to (Ex) A(x,b)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l03 | formula read | 1 | $(x)(Ey) \\mathfrak{B}(x,y) \\to (Ex)(z) \\mathfrak{C}(x,z)$ | 92 | B with loop, C with hook at the top as in N4 | applied |",
+  "| l04 | formula read | 1 | $(Ex)(y) \\overline{\\mathfrak{B}(x,y)} \\vee (Ex)(z) \\mathfrak{C}(x,z)$ | 92 | bar over B(x,y) | applied |",
+  "| l06 | formula read | 1 | $(Ex)(y) \\overline{\\mathfrak{B}(x,y)} \\vee (Eu)(z) \\mathfrak{C}(u,z)$ | 92 | bar over B(x,y); second variable u | applied |",
+  "| l07 | formula read | 1 | $(Ex)(y)(Eu)(z)(\\overline{\\mathfrak{B}(x,y)} \\vee \\mathfrak{C}(u,z))$ | 92 | large outer brackets | applied |",
+  "| l09 | formula read | 1 | $(Ex)$ | 95 | start of row | applied |",
+  "| l09 | formula read | 3 | $(y)$ | 95 | after the third outline | applied |",
+  "| l09 | formula read | 6 | $(Eu)$ | 94 | variable u | applied |",
+  "| l09 | formula read | 8 | $(z)$ | 95 | before the last word | applied |",
+  "| l11 | formula read | 1 | $(Ex)((y) \\overline{\\mathfrak{B}(x,y)} \\vee (z) \\mathfrak{C}(x,z))$ | 92 | large outer brackets | applied |",
+  "| l12 | formula read | 1 | $(Ex)(y)(z)(\\overline{\\mathfrak{B}(x,y)} \\vee \\mathfrak{C}(x,z))$ | 90 | an arrow is struck out and v written above it | applied |",
+  "| l15 | formula read | 1 | $(Ex)(y) A(x,y) \\to (y)(Ex) A(x,y)$ | 91 | Latin A; the prefix after the arrow is blacked out and (y)(Ex) written above with a line to the place | applied |",
+  "| l17 | formula read | 1 | $(y) A(a,y) \\to (y)(Ex) A(x,y)$ | 92 | second (y) written over another letter | applied |",
+  "| l18 | read differently | 2 | dieses | 60 | the sign for \"diese\" ends in a small closed loop, as the s in \"seins\"/\"beides\" on page 76 | applied |",
+  "| l19 | formula read | 1 | $A(a,b) \\to (Ex) A(x,b)$ | 85 | first argument of the second A struck out, x written above; b overwritten | applied |"
+ ],
+ "counts": {
+  "applied": 14
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 11 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 11.",
+  ""
+ ]
+}

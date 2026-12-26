@@ -1,0 +1,29 @@
+r02	delete	1		60	the frame cuts out the last letter with its bar of the line r03; it is given there
+r03	formula	1	$\overline{A_{11}} \& \overline{A_{22}} \dots \& \overline{A_{kk}}$	88	two dots only and no & before them; last bar lies in the frame of r02
+r04	formula	1	$\& (\overline{A_{12}} \vee \overline{A_{23}} \vee A_{13})$	92	no bar over the third A
+r05	formula	1	$\& (\overline{A_{13}} \vee \overline{A_{32}} \vee A_{12})$	78	first index digit written over another one: 1 over 2, or 2 over 1
+r07	formula	1	$\vdots$	75	dots one below the other, a further one above the frame
+r09	formula	1	$\& \overline{A_{12}} \vee \overline{A_{21}} \vee A_{11}$	92	no brackets
+r09	new	after r09:1	$\vdots$	55	three dots one below the other between r09 and r10, in no frame
+r10	formula	1	$\to (\overline{A_{11}} \& \overline{A_{12}} \& \dots \& \overline{A_{1k}})$	92	row starts with the arrow
+r11	formula	1	$\vee (\overline{A_{21}} \& \overline{A_{22}} \& \dots \& \overline{A_{2k}})$	92	row starts with v
+r12	formula	1	$\vdots$	75	dots one below the other, going on above the v of r13
+r13	formula	1	$\vee (\overline{A_{k1}} \& \overline{A_{k2}} \& \dots \& \overline{A_{kk}})$	92	the dots above the v belong to r12
+r15	formula	1	$A_{1 n_1}$	90	index 1 followed by n with index 1
+r15	insert	after 2	~~$A_{2 n_2}, \dots, A_{k n_k}$~~	60	one long line runs through this part from the second A to the end: struck out
+r16	formula	1	$n_1 \neq 1$	92	small, below r15, with a curved line leading to it
+r18	formula	1	$A_{n_2, n_3} \quad n_2 \neq n_1, 1$	82	two formulas with a gap; an arrow from the struck row above points to the second
+r18	struck	1		88	one long line through the row
+r19	formula	1	$n_3 \neq n_2, n_1, 1$	88	above the end of r20
+r19	struck	1		88	one long line through the formula
+r20	formula	8	$n_1 = 2$	94	end of row
+r21	delete	1		62	the frame cuts out only the letter A; its index 12 stands in r22, where the formula is given
+r22	formula	1	$A_{12}$	90	the letter lies in the frame of r21, the index in this one
+r22	formula	3	$A_{21}$	86	second index digit is a blot
+r23	formula	1	$A_{2 n_2}$	92	start of row
+r23	formula	3	$n_2 \neq 1, 2$	93	after the semicolon
+r23	formula	8	$= 3$	93	end of row, no letter before =
+r24	formula	1	$A_{23}$	90	start of row
+r24	formula	3	$A_{3 n_3}$	90	n overwritten
+r24	formula	5	$n_3 \neq 3, 2, 1$	93	before the last word
+r24	new	after r24:6	$A_{32}, A_{31}$ falsch.	50	last line at the lower edge of the page, in no frame and partly cut off; a struck part with A_{k n_k} stands before it

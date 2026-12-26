@@ -1,0 +1,117 @@
+{
+ "page": 96,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "01": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{A}(x,u,v)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(u)(v)(Ey)(Ez)(w) \\mathfrak{B}(x,u,v,y,z,w)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "05": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(u)(v)((Ey)(Ez)(w) \\mathfrak{B}(x,u,v,y,z,w) \\to A(x,u,v))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (Ex)(u)(v) A(x,u,v)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "08": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(\\mathfrak{B}(x,\\dots,w) \\& \\overline{A(x,u,v)})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\vee (Ex)(u_1)(v_1) A(x,u_1,v_1)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(u_1)(v_1)((\\mathfrak{B}(\\dots w) \\& \\overline{A(\\dots)}) \\vee A(x,u_1,v_1))$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(Ey)(u)(v)(Ez)(w) \\mathfrak{B}(x,u,v,y,z,w)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(Ey)(Eu)(Ev)(Ez)(w)(u_1)(v_1)\\{(\\mathfrak{B}(x,u,v,y,z,w)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\& \\overline{A(x,y,u,v)}) \\vee (A  x,y,u_1,v_1)\\}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l01 | formula read | 1 | $\\mathfrak{A}(x,u,v)$ | 88 | German-hand A, then (x, u, v); a brace below it spans the later part of the formula in r03 | applied |",
+  "| l03 | formula read | 1 | $(Ex)(u)(v)(Ey)(Ez)(w) \\mathfrak{B}(x,u,v,y,z,w)$ | 90 | one blotted-out letter before the B | applied |",
+  "| l05 | formula read | 1 | $(x)(u)(v)((Ey)(Ez)(w) \\mathfrak{B}(x,u,v,y,z,w) \\to A(x,u,v))$ | 90 | large outer bracket; script (Latin) A after the arrow | applied |",
+  "| l06 | formula read | 1 | $\\to (Ex)(u)(v) A(x,u,v)$ | 92 | arrow at the beginning continues r05; Latin A | applied |",
+  "| l08 | formula read | 1 | $(Ex)(Eu)(Ev)(Ey)(Ez)(w)(\\mathfrak{B}(x,\\dots,w) \\& \\overline{A(x,u,v)})$ | 90 | bar over the whole A(x,u,v); u in (Eu) faint | applied |",
+  "| l09 | formula read | 1 | $\\vee (Ex)(u_1)(v_1) A(x,u_1,v_1)$ | 90 | a loop-like pen mark above (v_1) not read as a sign of the formula | applied |",
+  "| l10 | formula read | 1 | $(Ex)(Eu)(Ev)(Ey)(Ez)(w)(u_1)(v_1)((\\mathfrak{B}(\\dots w) \\& \\overline{A(\\dots)}) \\vee A(x,u_1,v_1))$ | 75 | end squeezed at the page edge and blotted: u_1 overwritten, cut off by the frame; only one closing bracket is clear (in the overview), the second is assumed | applied |",
+  "| l12 | formula read | 1 | $(Ex)(Ey)(u)(v)(Ez)(w) \\mathfrak{B}(x,u,v,y,z,w)$ | 90 | blot corrected into the bracket before Ez | applied |",
+  "| l14 | formula read | 1 | $(Ex)(Ey)(Eu)(Ev)(Ez)(w)(u_1)(v_1)\\{(\\mathfrak{B}(x,u,v,y,z,w)$ | 87 | u in (Eu) overwritten; brace and round bracket stay open, closed in r17 | applied |",
+  "| l17 | formula read | 1 | $\\& \\overline{A(x,y,u,v)}) \\vee (A  x,y,u_1,v_1)\\}$ | 87 | the second bracket stands before the A, none after it; brace of r14 closes at the edge | applied |"
+ ],
+ "counts": {
+  "applied": 10
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 10 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 10.",
+  ""
+ ]
+}

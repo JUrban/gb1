@@ -427,11 +427,30 @@ to the outline readers: where only related words could be shown, the outline rea
 Both outline readers for the transcription's word, 13 places (the machine reading in brackets; it is wrong there unless noted): p. 1 row 10 besteht (bestand) [text reader: machine reading]; p. 4 row 18 übersetzungen (die); p. 5 row 5 engsten (lauten); p. 5 row 11 literatur (natur); p. 8 row 19 speziellen (zu); p. 9 row 9 sheffersches (sheffers); p. 16 row 11 später (zuletzt); p. 42 row 1 nämlich (indem); p. 42 row 19 besteht (steht); p. 51 row 15 schlussweise (schluss) [text reader: machine reading]; p. 60 row 22 eins (seins) [text reader: machine reading]; p. 104 row 8 hinüber (hinaus) [text reader: machine reading]; p. 125 row 11 urleitungsformeln (formeln) [text reader: machine reading].
 
 
-## A formula (26 Dec 2026)
+## Formulas (26 Dec 2026)
 
-Found by the hidden controls of the second pass over the untranscribed rows (`scripts/gaps2930.py`): a transcribed row was
-given to two formula readers as if it were untranscribed.
+Found by the hidden controls of the second pass over the untranscribed rows (`scripts/gaps2930.py`, `reports/gaps2930.md`):
+transcribed rows were given to two formula readers as if they were untranscribed, and every formula of four or more symbols
+that both readers typed alike and that is not the transcription's was looked at in the photograph by me.  On the 65 control
+rows of the first 57 pages that was 11 formulas of 69.  The transcription is not changed.  In eight the ink has what the
+readers typed:
 
 | page | row | transcription | both readers, independently | photograph |
 |---|---|---|---|---|
+| 6 | 15 | `(\,\&\,B) \lor (A \,\&\,C)` | `(A \& C) \vee (B \& C)` | (A & C) ∨ (B & C), after "(A ∨ B) & C gleichbedeutend mit" |
+| 7 | 7 | `B\,\&\,C\,\&\,A ﬂor D)` (mistyped) | `B \& C \& (A \vee D)` | … & C & (A ∨ D) |
+| 26 | 2 | `(A \seq \overline{A}) \seq \overline{A})` (a bracket too many) | `(A \to \overline{A}) \to \overline{A}` | (A → Ā) → Ā |
+| 33 | 27 | `a\,b\, \seq r` at the second formula of the row | `a b c \to r` | the row has "ab → r" and later "abc → r" |
+| 38 | 14 | `a_{k+l} \seq a_k` (letter l) | `a_{k+1} \to a_k` | the index sign is the same as the 1 of "k = 1, 2, …" in the same row |
+| 40 | 25 | `… ((C \lor C \seq A) \seq A))\}` | `… ((C \to A) \to A)) \}` | ((C → A) → A))} |
+| 51 | 21 | `(x,y)` | `<(x,y)` | a sign < stands before (x, y) |
 | 83 | 6 | `A,B,A_1,A_2,B_2` | `A, B, A_1, B_1, B_2` | the fourth item is a B with index 1; the row runs A, B, A₁, B₁, B₂ and a sign for "usw." |
+
+Two more differ only in how a sign is typed and are not doubts: page 42 row 22 (the ink has a dash before q where the
+transcription types the sign of negation; a blot stands before the dash) and page 44 row 31 (the transcription types the
+line of an inference as a bar over the formula, the readers as a line under the row above).  The eleventh is page 68
+row 1: the transcription types the capital as German (`\frA`), both readers as Latin; I count it against the readers.
+The transcription types the same letter form as a Latin capital on page 7 row 7, so the two alphabets of this hand are
+not typed one way throughout.
+
+On the 22 control rows of the other 39 pages all 11 agreed formulas of four or more symbols are the transcription's.

@@ -1,0 +1,21 @@
+r02	formula	6	$A(y)$	95	Latin A with cross-bar
+r03	formula	1	$(u)(A(u) \to y \varepsilon u)$	94	clear
+r04	formula	5	$(Ex)(y)[y \varepsilon x \sim y \varepsilon a \& (u)(A(u)$	85	E and a blotted; goes on in r05, where the end of this line is caught again
+r05	formula	1	$\to y \varepsilon u)]$	80	continuation under the line, tied by a drawn line; closing round and square bracket at the page edge; the upper half of the frame repeats the end of r04
+r06	formula	1	$A(a) \to [b \varepsilon a \& (u)(A(u) \to b \varepsilon u)$	85	both b are corrected out of y (tail crossed through)
+r07	formula	1	$\sim (u)(A(u) \to b \varepsilon u)]$	93	continuation of r06
+r10	formula	1	$(Ex)\{(Ey)((z) \overline{y \varepsilon z} \& y \varepsilon x)$	82	(Ey) blotted; bar over y eps z; curly bracket closes in r11
+r11	formula	1	$\& (y)(y \varepsilon x \to (Ez)[(u)(u \varepsilon z \sim u = y) \& (z \varepsilon x)])\}$	86	the u of the quantifier blotted; closing brackets round, square, round, curly
+r13	formula	1	$0,$	80	zero and comma; the row goes on in r14
+r14	formula	1	$(0), \dots$	88	zero in brackets, comma, dots
+r14	insert	after 7	$\mathfrak{E}$	40	small blotted sign above the last word with an insertion line hooking down behind it; perhaps a German letter
+r15	formula	12	$\mathfrak{N}$	65	letter alone at the right end, above the line, same sign as in r22; looks like a German N; may belong to the end of r14
+r16	formula	3	$a$	95	clear; a struck a= stands at the head of the row
+r16	formula	5	$(a)$	95	between quotation marks
+r17	formula	1	$(a) \neq 0$	94	clear
+r17	insert	after 1	$(a) = (b) \to a = b$	92	second formula in the row; last letter open at the foot
+r18	formula	1	$A(0) \& (x)(y)(A(x) \& \mathfrak{Z}(x) \& (z)(z \varepsilon y \sim z = x) \to A(y)$	68	(y) added above; long slanting stroke before A(x) taken as opening bracket, no closing one seen; \& Z(x) added below with an insertion line; a blotted quantifier before (z)
+r19	formula	1	$\to$	95	long arrow alone
+r20	formula	1	$(\mathfrak{Z}(a) \to A(a))$	82	first letter a German z with a loop below
+r22	formula	9	$\mathfrak{N}$	65	same sign as at the end of r15
+r22	formula	13	$A$	92	Latin A with cross-bar

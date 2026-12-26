@@ -1,0 +1,222 @@
+{
+ "page": 86,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{A_{11}} \\& \\overline{A_{22}} \\dots \\& \\overline{A_{kk}}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\& (\\overline{A_{12}} \\vee \\overline{A_{23}} \\vee A_{13})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "05": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$\\& (\\overline{A_{13}} \\vee \\overline{A_{32}} \\vee A_{12})$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$\\vdots$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\& \\overline{A_{12}} \\vee \\overline{A_{21}} \\vee A_{11}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (\\overline{A_{11}} \\& \\overline{A_{12}} \\& \\dots \\& \\overline{A_{1k}})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\vee (\\overline{A_{21}} \\& \\overline{A_{22}} \\& \\dots \\& \\overline{A_{2k}})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$\\vdots$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\vee (\\overline{A_{k1}} \\& \\overline{A_{k2}} \\& \\dots \\& \\overline{A_{kk}})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A_{1 n_1}$ wahr, ~~[$A_{2 n_2}, \\dots, A_{k n_k}$?]~~",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A_{1 n_1}$"
+   ]
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$n_1 \\neq 1$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "~~$A_{n_2, n_3} \\quad n_2 \\neq n_1, 1$~~",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "19": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "~~$n_3 \\neq n_2, n_1, 1$~~",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "20": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "ohne Beschränkung der Allgemeinheit konnte ich annehmen $n_1 = 2$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$n_1 = 2$"
+   ]
+  },
+  "22": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A_{12}$ wahr $A_{21}$ falsch",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A_{12}$",
+    "$A_{21}$"
+   ]
+  },
+  "23": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A_{2 n_2}$ [wahr;?] $n_2 \\neq 1, 2$ ohne Beschränkung der Allgemeinheit $= 3$",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A_{2 n_2}$",
+    "$n_2 \\neq 1, 2$",
+    "$= 3$"
+   ]
+  },
+  "24": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A_{23}$ wahr. $A_{3 n_3}$ wahr. $n_3 \\neq 3, 2, 1$ usw.",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A_{23}$",
+    "$A_{3 n_3}$",
+    "$n_3 \\neq 3, 2, 1$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l02 | taken out | 1 |  | 60 | the frame cuts out the last letter with its bar of the line r03; it is given there | applied |",
+  "| l03 | formula read | 1 | $\\overline{A_{11}} \\& \\overline{A_{22}} \\dots \\& \\overline{A_{kk}}$ | 88 | two dots only and no & before them; last bar lies in the frame of r02 | applied |",
+  "| l04 | formula read | 1 | $\\& (\\overline{A_{12}} \\vee \\overline{A_{23}} \\vee A_{13})$ | 92 | no bar over the third A | applied |",
+  "| l05 | formula read | 1 | $\\& (\\overline{A_{13}} \\vee \\overline{A_{32}} \\vee A_{12})$ | 78 | first index digit written over another one: 1 over 2, or 2 over 1 | applied |",
+  "| l07 | formula read | 1 | $\\vdots$ | 75 | dots one below the other, a further one above the frame | applied |",
+  "| l09 | formula read | 1 | $\\& \\overline{A_{12}} \\vee \\overline{A_{21}} \\vee A_{11}$ | 92 | no brackets | applied |",
+  "| l09 | added | after r09:1 | $\\vdots$ | 55 | three dots one below the other between r09 and r10, in no frame | doubt only, not applied |",
+  "| l10 | formula read | 1 | $\\to (\\overline{A_{11}} \\& \\overline{A_{12}} \\& \\dots \\& \\overline{A_{1k}})$ | 92 | row starts with the arrow | applied |",
+  "| l11 | formula read | 1 | $\\vee (\\overline{A_{21}} \\& \\overline{A_{22}} \\& \\dots \\& \\overline{A_{2k}})$ | 92 | row starts with v | applied |",
+  "| l12 | formula read | 1 | $\\vdots$ | 75 | dots one below the other, going on above the v of r13 | applied |",
+  "| l13 | formula read | 1 | $\\vee (\\overline{A_{k1}} \\& \\overline{A_{k2}} \\& \\dots \\& \\overline{A_{kk}})$ | 92 | the dots above the v belong to r12 | applied |",
+  "| l15 | formula read | 1 | $A_{1 n_1}$ | 90 | index 1 followed by n with index 1 | applied |",
+  "| l15 | added | after 2 | ~~$A_{2 n_2}, \\dots, A_{k n_k}$~~ | 60 | one long line runs through this part from the second A to the end: struck out | applied |",
+  "| l16 | formula read | 1 | $n_1 \\neq 1$ | 92 | small, below r15, with a curved line leading to it | applied |",
+  "| l18 | formula read | 1 | $A_{n_2, n_3} \\quad n_2 \\neq n_1, 1$ | 82 | two formulas with a gap; an arrow from the struck row above points to the second | applied |",
+  "| l18 | struck out on the paper | 1 |  | 88 | one long line through the row | applied |",
+  "| l19 | formula read | 1 | $n_3 \\neq n_2, n_1, 1$ | 88 | above the end of r20 | applied |",
+  "| l19 | struck out on the paper | 1 |  | 88 | one long line through the formula | applied |",
+  "| l20 | formula read | 8 | $n_1 = 2$ | 94 | end of row | applied |",
+  "| l21 | taken out | 1 |  | 62 | the frame cuts out only the letter A; its index 12 stands in r22, where the formula is given | applied |",
+  "| l22 | formula read | 1 | $A_{12}$ | 90 | the letter lies in the frame of r21, the index in this one | applied |",
+  "| l22 | formula read | 3 | $A_{21}$ | 86 | second index digit is a blot | applied |",
+  "| l23 | formula read | 1 | $A_{2 n_2}$ | 92 | start of row | applied |",
+  "| l23 | formula read | 3 | $n_2 \\neq 1, 2$ | 93 | after the semicolon | applied |",
+  "| l23 | formula read | 8 | $= 3$ | 93 | end of row, no letter before = | applied |",
+  "| l24 | formula read | 1 | $A_{23}$ | 90 | start of row | applied |",
+  "| l24 | formula read | 3 | $A_{3 n_3}$ | 90 | n overwritten | applied |",
+  "| l24 | formula read | 5 | $n_3 \\neq 3, 2, 1$ | 93 | before the last word | applied |",
+  "| l24 | added | after r24:6 | $A_{32}, A_{31}$ falsch. | 50 | last line at the lower edge of the page, in no frame and partly cut off; a struck part with A_{k n_k} stands before it | doubt only, not applied |"
+ ],
+ "counts": {
+  "applied": 27,
+  "doubt only, not applied": 2
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 17 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 17.  5 formulas only the second reader has are listed below the table.",
+  "",
+  "Only in the second reading: l09 $\\vdots$; l15 $A_{2 n_2}, \\dots, A_{k n_k}$; l18 $A_{n_2, n_3} \\quad n_2 \\neq n_1, 1$; l19 $n_3 \\neq n_2, n_1, 1$; l24 $A_{32} \\cdot A_{21}$.",
+  ""
+ ]
+}

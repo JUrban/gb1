@@ -21,6 +21,18 @@ Working notes with every experiment, dead end and decision are in
 * The expert transcription covers about 70 % of the shorthand lines.  All of it
   is placed on the manuscript lines by hand (`reports/alignment.md`),
   normalized, translated and reviewed (`reports/translation_review.md`).
+* **26 Dec 2026: the rows the expert left out, read a second time against the photographs**
+  (`reports/gaps2930.md`).  The transcription leaves 1,310 rows out: 635 with shorthand, where the pages had a
+  machine reading with every formula as a mark `¤`, and 675 that hold formulas only, where they had nothing.
+  Two readers typed the formulas of all of them independently from the row photographs (the later stages of the
+  chain, which had only been run on the 1927 notebook): 1,321 formulas now stand on 92 pages, 147 of them
+  marked `[$…$?]` because a reader was unsure or the two typed differently.  On 87 transcribed rows hidden
+  among the work, 80 formulas of four or more symbols were typed alike by both readers; 69 are the
+  transcription's symbol for symbol, and of the other 11, looked at in the photographs, 8 are slips of the
+  transcription (`notes/transcription_doubts.md`), 2 another way of typing the same ink and 1 a reader's miss.
+  The same pass's changes to the *words* are not shown to help on the controls and are marked as one reader's.
+  Nobody has checked these rows against the manuscript.  5.97 million reader tokens and 0.10 million for a third
+  look at letters; no GPU.
 * **Does another training target help?  No** (`reports/probe_targets.md`): small readers on frozen features of
   another hand's recogniser, asked for a written-form key in place of the spelling, do not learn Bernays's hand
   from fewer lines and name fewer of the unseen words (spelling 16 %, consonant key 11 %); what moves unseen
@@ -241,6 +253,7 @@ notes/NOTEBOOK.md            lab notebook
 notes/alignment_findings.md  what the line alignment showed: untranscribed text, places where ink and transcription differ
 notes/transcription_doubts.md  doubts about the expert transcription raised by the translation review
 transcription/machine_readings.tsv   machine proposals for the untranscribed lines: reading, classes, alternatives, English
+annotations/gaps2930/                 the untranscribed rows after the second pass against the photographs (per page), readers' answers, PROVENANCE.json
 annotations/review/          brief and verdicts of the visual review of machine readings
 annotations/row_boxes.json   the row boxes behind every page.row number (2,954 rows); `scripts/row_boxes.py check` compares an installation with them
 annotations/examine/         lines whose wording is in question, and alternative wordings to weigh (reports/conjectures.md, doubtful_words.md)

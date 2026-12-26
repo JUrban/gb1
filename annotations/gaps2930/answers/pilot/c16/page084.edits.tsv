@@ -1,0 +1,5 @@
+r09	formula	4	$(k+1)$	96	longhand in brackets before the hyphen
+r09	formula	10	$k$	95	longhand k before the hyphen
+r14	formula	1	$\to (x)A(x)$	93	between arrow and (x) a struck-out (Ex)
+r16	formula	1	$\to A_1 \& A_2$	96	row begins with the arrow
+r18	formula	2	$B_2 \sim B_1$	96	Latin capitals with indices, comma after

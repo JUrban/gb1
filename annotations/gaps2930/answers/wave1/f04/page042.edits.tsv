@@ -1,0 +1,10 @@
+r01	formula	4	$\overline{w} = f, \overline{f} = w, \overline{a} = b, \overline{b} = c, \overline{c} = a$	95	
+r12	formula	1	$A = w, B = a, C = b$	92	three lines joined by a brace; the third line is framed in r13
+r12	formula	6	$(w \to a) \to ((w \to b) \to (w \to a \& b))$	88	the second opening bracket looks like a brace over or beside a round bracket
+r13	formula	1	$a \to (b \to a \& b)$	90	a crossed sign stands before the last a; C = b of this frame is put with r12
+r14	formula	1	$a \to (b \to f) = a \to f = f$	94	first f heavily overwritten
+r15	formula	6	$(B \to A) \to ((C \to A) \to (B \vee C \to A))$	91	first A overwritten; double bracket before C written close together
+r16	formula	5	$A = f, B = a, C = b$	94	a struck word follows
+r17	formula	2	$(a \to f) \to ((b \to f) \to (a \vee b \to f))$	95	
+r18	formula	1	$= f \to (f \to (w \to f)) = f \to (f \to f) = f \to w = w$	93	
+r22	formula	3	$\sim (p \& -q)$	92	a blotted-out letter between & and the minus sign

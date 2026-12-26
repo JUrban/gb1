@@ -1,0 +1,7 @@
+r01	formula	8	$(Ex)(y)$	92	prefix only, no letter after it
+r06	formula	1	$A(x,x), A(y,y), B(x,x), B(y,y)$	92	Latin script A and B
+r10	formula	1	$(Ex)(y)(A(x,x) \vee \overline{A(y,y)} \vee A(x,y) \vee \overline{A(y,x)}$	90	large bracket stays open, closed in r11
+r11	formula	1	$\& B(x,x) \vee \overline{B(y,y)} \vee A(x,y) \vee \overline{A(y,x)})$	75	third and fourth letter overwritten: thin B under a darker A with cross stroke; read as A
+r14	formula	1	$[(Ex)(Ey)(A(x) \& A(y) \& x \neq y) \to (z) A(z)]$	72	blacked-out sign after (Ey); (z) written above the line with a stroke down to its place before A(z); perhaps a further round bracket before the final ]
+r16	move	1-2	after r15:0	85	outline at the left margin on the same line, left of the first outline of r15
+r17	formula	1	$(x)(Ey)(A(x) \& A(y) \to x = y)$	92	a struck A(y) before the large bracket

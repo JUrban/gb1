@@ -1,0 +1,16 @@
+r03	formula	1	$A_{r1}, A_{r2}, \dots A_{r,r}$	88	A read as Latin script; index letter r (looks like v)
+r03	formula	3	$r < k$	95	
+r04	formula	1	$A_{r\sigma}$	85	second index sigma, could be a 6
+r04	formula	8	$\sigma = r+1$	90	
+r05	formula	1	$A_{rr+1}$	90	no comma seen
+r06	formula	1	$A_{r+1,r}$	92	
+r07	formula	1	$A_{r+1,r-1}$	90	
+r09	formula	1	$\overline{A_{r+1,r-1}} \vee \overline{A_{r-1,r}} \vee A_{r+1,r}$	88	plus/minus in indices small
+r11	formula	5	$A_{r+1,r}$	92	
+r13	formula	1	$A_{r+1,r-2}$	90	
+r13	formula	5	$A_{r+1,r-1}$	88	
+r14	formula	4	$A_{r+1,1}$	90	split of the list between the two marks is a choice
+r14	formula	6	$A_{r+1,2}, \dots, A_{r+1,r+1}$	88	
+r15	formula	4	$A_{k,1}, \dots, A_{kk}$	90	
+r22	formula	1	$(x) \overline{<(x,x)}$	93	bar from over < to the closing bracket
+r27	formula	3	$(Ex)(y) \overline{<(x,y)}$	92	bar runs over < and (x,y)

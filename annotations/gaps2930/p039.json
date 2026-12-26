@@ -1,0 +1,63 @@
+{
+ "page": 39,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "10": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "[betreffenden?] $a_k$ zur [Ding?] gehören und die für $k \\geq 6$ sind auch erfüllt, weil",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$a_k$",
+    "$k \\geq 6$"
+   ],
+   "words_changed": false
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "$a_{\\frac{p}{q}} \\to a_{\\frac{p'}{q'}}$ für $\\frac{p}{q} < \\frac{p'}{q'}$ [also?] zB",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$a_{\\frac{3}{4}} \\to a$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\frac{7}{8}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [
+  "| l10 | betreffenden | betreffende | 85 |"
+ ],
+ "collation": [],
+ "counts": {
+  "applied": 11,
+  "doubt only, not applied": 1
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 3 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 2; the other 1 are printed as doubtful in the running text, and the second reading is given here.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l17 | $a_{\\frac{3}{4}} \\to a$ | $a_{\\frac{3}{4}} \\to a_{\\frac{7}{8}}$ |",
+  ""
+ ]
+}

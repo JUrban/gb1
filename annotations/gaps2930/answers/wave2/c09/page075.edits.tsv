@@ -1,0 +1,26 @@
+r05	formula	1	$(Ey)(\mathfrak{A}(a,y) \vee \mathfrak{B}(a,y)) \sim ((Ey) \mathfrak{A}(a,y) \vee (Ey) \mathfrak{B}(a,y))$	93	German hand, clear
+r06	formula	1	$(Ex)(Ey)(\mathfrak{A}(x,y) \vee \mathfrak{B}(x,y)) \sim (Ex)((Ey) \mathfrak{A}(x,y) \vee (Ey) \mathfrak{B}(x,y))$	92	the x in the second A(x,y) is written over another letter
+r07	formula	1	$\sim ((Ex)(Ey) \mathfrak{A}(x,y) \vee (Ex)(Ey) \mathfrak{B}(x,y))$	93	continues r06; full stop at the end
+r10	formula	1	$\overline{(x)} \overline{A(x)} \to (Ex) A(x)$	84	right-hand column, top line; Latin script; bars over (x) and over A(x); the last A(x) runs off the page edge
+r11	formula	1	$A(a) \to (Ex) A(x)$	95	left column
+r11	insert	after 1	$\overline{(x)} \overline{\overline{A(x)}} \to (Ex) \overline{A(x)}$	86	right-hand column, second line, right of the slanting arrow; two bars over the first A(x)
+r12	formula	1	$\overline{(Ex)} A(x) \to \overline{A(a)}$	93	second line of the left column
+r12	insert	after 0	(1a)	88	number at the left margin before the formula; the letter is written over
+r12	insert	after 1	(2b) $\overline{(x)} A(x) \to (Ex) \overline{A(x)}$	82	right-hand column, third line, with a blotted reference mark before it; the number stands under the beginning of the formula, its letter is blotted
+r13	formula	1	$\to (x) \overline{A(x)}$	94	continues r12; from its end a slanting arrow leads to r10
+r14	formula	1	$(x) A(x) \to A(a)$	95	left column
+r14	insert	after 1	(1a), (1b)	94	right-hand column, before the two outlines of words 2 and 3
+r15	formula	1	$\overline{A(a)} \to \overline{(x)} A(x)$	94	left column
+r15	insert	after 1	$\overline{(Ex)} A(x) \sim (x) \overline{A(x)}$	91	right-hand column, below the words of r14; the (x) after ~ is cramped; bar over the last A(x)
+r16	formula	1	$(Ex) \overline{A(x)} \to \overline{(x)} A(x)$	94	left column
+r16	insert	after 0	(2a)	94	number before the formula
+r16	insert	after 1	(2a), (2b)	93	right-hand column, before the two outlines of words 2 and 3
+r17	formula	2	$(x) A(x) \to \overline{(Ex)} \overline{A(x)}$	94	left column
+r17	insert	after 2	$\overline{(x)} A(x) \sim (Ex) \overline{A(x)}$	90	right-hand column, below the words of r16; the last A(x) is small, with a bar
+r18	formula	1	$(x) \overline{A(x)} \to \overline{(Ex)} \overline{\overline{A}}(x)$	92	two short bars over the last A only; thick double arrow at the margin
+r19	formula	1	$\to \overline{(Ex)} A(x)$	94	continues r18, begins with the arrow
+r19	insert	after 0	(1b)	93	number at the left margin, under a small reference mark like the one in r12
+r20	formula	2	$A(a) \sim \overline{\overline{A}}(a)$	91	two short bars over the second A; the letter in the last bracket is written over
+r21	formula	1	$(Ex) A(x) \sim (Ex) \overline{\overline{A}}(x)$	93	two short bars over the second A
+r22	formula	1	$\overline{(Ex)} A(x) \sim \overline{(Ex)} \overline{\overline{A}}(x)$	92	bars over both (Ex), two short bars over the second A; the closing round bracket belongs to the one opened in r20
+r24	formula	1	$\sim (Ex)(y) \overline{\mathfrak{A}(x,y)}$	93	German hand; bar over the whole of A(x,y)

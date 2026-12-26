@@ -1,0 +1,11 @@
+r01	formula	6	$A(1), B(2), B(1,2)$	95	Latin A, B
+r06	formula	1	$A, B, A_1, B_1, B_2$	94	
+r06	formula	3	$\dots$	80	dots, middle one drawn as a short wavy stroke
+r08	formula	1	$((y)A(1,y) \lor (y)A(2,y)) \to ((Ex)A(x,1)\,\&\,(Ex)A(x,2))$	85	right edge cut by the frame; final closing bracket barely visible
+r09	formula	1	$(A_{11}\,\&\,A_{12}) \lor (A_{21}\,\&\,A_{22}) \to (A_{11} \lor A_{21})\,\&\,(A_{12} \lor A_{22})$	85	end cut by the frame; last index 22 and closing bracket partly visible
+r11	formula	1	$\overline{(x)} A(x) \sim (Ex)\overline{A(x)}$	96	first bar over (x) only
+r12	formula	1	$\overline{A_1\,\&\,A_2} \sim \overline{A_1} \lor \overline{A_2}$	97	
+r13	formula	1	$(x)(A \lor B(x)) \sim A \lor (x)B(x)$	96	
+r14	formula	1	$(A \lor B_1)\,\&\,(A \lor B_2) \sim A \lor (B_1\,\&\,B_2)$	94	one formula; the reading splits it at the ~ sign
+r14	delete	2		85	word 'ein' is the ~ sign inside the formula
+r14	delete	3		90	second mark is the right half of the same formula

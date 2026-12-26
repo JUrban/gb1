@@ -1,0 +1,11 @@
+r01	formula	1	$a \neq b \& \dots \& Zw(b,a,d)$	92	
+r02	formula	1	$\to Zw(b,a,c) \vee Zw(c,a,d)$	95	
+r03	formula	1	$a \neq b \& \dots \& Zw b,a,d) \& \overline{Zw(b,a,c)} \to Zw(c,a,d)$	75	no opening bracket seen after second Zw (may be merged with b)
+r04	formula	1	$Zw(a,b,c) \& Zw(b,a,d) \to Zw(c,a,d)$	95	
+r11	formula	6	$A, A(\;), A(\;,\;)$	85	the following 9.52 / S.52 is a page reference, not typed
+r15	formula	5	$A(a)$	92	
+r17	formula	1	$a = b \to (a = c \to b = c)$	96	
+r18	formula	1	$A(r) \ : \ Zw(r,c,d)$	70	variable r could be x
+r19	formula	1	$a = b \to (Zw(a,c,d) \to Zw(b,c,d))$	94	
+r20	formula	1	$A(r) \ : \ Zw(c,r,d)$	70	variable r could be x
+r21	formula	1	$a = b \to (Zw(c,a,d) \to Zw(c,b,d))$	94	

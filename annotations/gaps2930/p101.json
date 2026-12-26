@@ -1,0 +1,62 @@
+{
+ "page": 101,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(y)(A(x,x) \\vee \\overline{A(y,y)} \\vee A(x,y) \\vee \\overline{A(y,x)}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$\\& B(x,x) \\vee \\overline{B(y,y)} \\vee A(x,y) \\vee \\overline{A(y,x)})$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$[(Ex)(Ey)(A(x) \\& A(y) \\& x \\neq y) \\to (z) A(z)]$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(Ey)(A(x) \\& A(y) \\to x = y)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l10 | formula read | 1 | $(Ex)(y)(A(x,x) \\vee \\overline{A(y,y)} \\vee A(x,y) \\vee \\overline{A(y,x)}$ | 90 | large bracket stays open, closed in r11 | applied |",
+  "| l11 | formula read | 1 | $\\& B(x,x) \\vee \\overline{B(y,y)} \\vee A(x,y) \\vee \\overline{A(y,x)})$ | 75 | third and fourth letter overwritten: thin B under a darker A with cross stroke; read as A | applied |",
+  "| l14 | formula read | 1 | $[(Ex)(Ey)(A(x) \\& A(y) \\& x \\neq y) \\to (z) A(z)]$ | 72 | blacked-out sign after (Ey); (z) written above the line with a stroke down to its place before A(z); perhaps a further round bracket before the final ] | applied |",
+  "| l16 | moved | 1-2 | after r15:0 | 85 | outline at the left margin on the same line, left of the first outline of r15 | applied |",
+  "| l17 | formula read | 1 | $(x)(Ey)(A(x) \\& A(y) \\to x = y)$ | 92 | a struck A(y) before the large bracket | applied |"
+ ],
+ "counts": {
+  "applied": 5
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 4 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 3; the other 1 are printed as doubtful in the running text, and the second reading is given here.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l11 | $\\& B(x,x) \\vee \\overline{B(y,y)} \\vee A(x,y) \\vee \\overline{A(y,x)})$ | $\\& B(x,x) \\lor \\overline{B(y,y)} \\lor B(x,y) \\lor \\overline{B(y,x)}).$ |",
+  ""
+ ]
+}

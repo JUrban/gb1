@@ -1,0 +1,11 @@
+r02	formula	1	$a_0 \to a_k : \quad a_{k+1} \to a_k$	94	two implications with a colon between and a wide gap
+r03	formula	3	$k = 1, 2, 3, \dots$	97	
+r07	formula	1	$a_{k+n} \to a_k$	95	preceded by the item number 1), which is text and not in the formula
+r13	formula	2	$a_0 \to a_{k+l}, a_{k+l} \to a_k$	90	index letter taken as l; the second one is blotted
+r14	formula	8	$a_{k+1} \to a_k$	95	
+r14	insert	after 8	$k = 1, 2, \dots$	94	
+r19	formula	1	$a_0 \to a_1$	97	
+r20	formula	1	$a_{k+1} \to a_k$	97	
+r21	formula	1	$a_0 a_1 \to a_2$	95	
+r22	formula	2	$a_0 \dots a_{k-1} \to a_k$	82	k-1 small and blotted; short strokes over the first a and over the dots not typed (could be bars)
+r22	insert	after 2	$k = 1, 2, \dots$	92	a sign between a_k and this (looks like shorthand) is not typed

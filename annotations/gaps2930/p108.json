@@ -1,0 +1,108 @@
+{
+ "page": 108,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x) [x \\varepsilon a \\to (Ey) ((z) A(x,z) \\sim z = y)]$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (Eu) (v) [v \\varepsilon u \\sim (Ew) (w \\varepsilon a \\& A(w,v))]$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "scheiden die „mengen- Dinge“; diese sind $A$ - Dinge",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "21": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a = a, \\quad a = b \\& a = c \\to b = c$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "22": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A(a) \\& A(b) \\to \\{ a = b \\sim (x) (a \\varepsilon x \\sim b \\varepsilon x)$ $a \\varepsilon b \\to A(a) \\& A(b)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "23": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a = b \\sim (x) (x \\varepsilon a \\sim x \\varepsilon b)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "24": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "existenzaxiome: 1) [$(Ex) (A(x) \\& (y) (A(y) \\to \\overline{y \\varepsilon x}))$?]: „ $0$“.",
+   "formulas": 2,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "26": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "2) Hinzunahme eines Dinges „ $a + (b)$“.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l03 | formula read | 1 | $(x) [x \\varepsilon a \\to (Ey) ((z) A(x,z) \\sim z = y)]$ | 90 | read sign for sign; a blotted-out letter stands between the arrow and (Ey), left out; A is the Latin script capital | applied |",
+  "| l04 | formula read | 1 | $\\to (Eu) (v) [v \\varepsilon u \\sim (Ew) (w \\varepsilon a \\& A(w,v))]$ | 90 | read sign for sign, continues r03; Latin script A | applied |",
+  "| l16 | formula read | 7 | $A$ | 93 | plain A, no dash visible | applied |",
+  "| l21 | formula read | 1 | $a = a, \\quad a = b \\& a = c \\to b = c$ | 90 | two formulas divided by a comma; the last c lies partly outside the frame, seen in the overview | applied |",
+  "| l22 | formula read | 1 | $A(a) \\& A(b) \\to \\{ a = b \\sim (x) (a \\varepsilon x \\sim b \\varepsilon x)$ $a \\varepsilon b \\to A(a) \\& A(b)$ | 80 | small addition at the left margin with a brace that takes in this line and r23; at the right, boxed off by a corner line, a second formula | applied |",
+  "| l23 | formula read | 1 | $a = b \\sim (x) (x \\varepsilon a \\sim x \\varepsilon b)$ | 93 | second line of the brace of r22 | applied |",
+  "| l24 | formula read | 3 | $(Ex) (A(x) \\& (y) (A(y) \\to \\overline{y \\varepsilon x}))$ | 85 | main line (Ex)(y)(bar over y eps x); A(x) & and A(y) -> are written below and brought in by curved lines after (Ex) and before y | applied |",
+  "| l24 | formula read | 5 | $0$ | 88 | zero with a small tail, in quotation marks | applied |",
+  "| l25 | taken out | 1 |  | 65 | only a piece of the small addition A(x) & below r24; it is read inside the formula of r24 | applied |",
+  "| l26 | formula read | 5 | $a + (b)$ | 88 | b written over a blot | applied |"
+ ],
+ "counts": {
+  "applied": 10
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 8 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 7; the other 1 are printed as doubtful in the running text, and the second reading is given here.  1 formulas only the second reader has are listed below the table.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l24 | $(Ex) (A(x) \\& (y) (A(y) \\to \\overline{y \\varepsilon x}))$ | $(Ex) (y) (\\overline{y \\varepsilon x})$ |",
+  "",
+  "Only in the second reading: l25 $A(x) \\& A(y) \\to$.",
+  ""
+ ]
+}

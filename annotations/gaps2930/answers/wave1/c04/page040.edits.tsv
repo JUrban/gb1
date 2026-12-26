@@ -1,0 +1,11 @@
+r02	formula	1	$a_0 \to a_1$	96	longhand formula at the left
+r02	insert	after 1	(nur	30	bracket, then one short wavy outline ending in a raised thick dot; there is a word here, its reading is a guess
+r02	insert	after 1	1)	88	figure 1 and closing bracket
+r03	formula	1	$a_0 a_1 \to a_{\frac{1}{2}} , \ a_{\frac{1}{2}} \to a_1$	96	two formulas separated by a comma
+r04	formula	1	$a_0 a_{\frac{1}{2}} \to a_{\frac{1}{4}} , \ a_{\frac{1}{4}} \to a_{\frac{1}{2}} , \ a_{\frac{1}{2}} a_1 \to a_{\frac{3}{4}} , \ a_{\frac{3}{4}} \to a_1$	95	four formulas with commas
+r06	formula	1	$a_0 a_{\frac{1}{4}} \to a_{\frac{1}{8}} , \ a_{\frac{1}{8}} \to a_{\frac{1}{4}} , \ a_{\frac{1}{4}} a_{\frac{1}{2}} \to a_{\frac{3}{8}} , \ a_{\frac{3}{8}} \to a_{\frac{1}{2}}$	93	four formulas with commas
+r07	formula	1	$a_{\frac{1}{2}} a_{\frac{3}{4}} \to a_{\frac{5}{8}} , \ a_{\frac{5}{8}} \to a_{\frac{3}{4}} , \ a_{\frac{3}{4}} a_1 \to a_{\frac{7}{8}} , \ a_{\frac{7}{8}} \to a_1$	90	four formulas; the lower figures 4 and 8 are partly blotted
+r08	formula	1	$\dots$	50	one long dash followed by short dashes, a sign for and so on
+r16	formula	1	$A \to A \vee B$	92	longhand in Latin script, under the crossing-out lines
+r16	struck	1		85	two long diagonal lines and several upright strokes cross out the whole block at the left, this formula included
+r25	formula	5	$B \vee C \to \{ (B \to A) \to ((C \to A) \to A)) \}$	80	curly brace written over the first bracket; two closing brackets before the closing brace

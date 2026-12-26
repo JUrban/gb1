@@ -1,0 +1,14 @@
+r08	formula	1	$(x) (\mathfrak{A}(x) \to A(x)) \to (x) A(x)$	95	
+r10	formula	3	$(x) \mathfrak{A}(x)$	96	
+r12	formula	2	$(x) (\mathfrak{A}(x) \to A(x)) \to ((x) \mathfrak{A}(x) \to (x) A(x))$	92	
+r15	formula	1	$(x) \mathfrak{A}(x)$	95	
+r15	formula	10	$(x) \mathfrak{A}(x)$	95	
+r17	formula	1	$(x) (\mathfrak{A}(x) \to A(x)) \to (x) A(x)$	94	
+r18	formula	2	$A(c)$	85	argument c could be a; cancelled stroke before A left out
+r18	formula	4	$\mathfrak{A}(c)$	85	argument c could be a
+r18	formula	7	$(x) (\mathfrak{A}(x) \to \mathfrak{A}(x))$	92	
+r21	formula	1	$(Ex)(u)(v) \mathfrak{A}(x,u,v)$	94	u written above a struck y
+r23	formula	1	$(x)(u)(v) (\mathfrak{A}(x,u,v) \to A(x,u,v))$	95	
+r24	formula	1	$\to (Ex)(u)(v) A(x,u,v)$	96	
+r25	formula	5	$A$	90	
+r25	formula	11	$\mathfrak{A}(x,u,v)$	92	

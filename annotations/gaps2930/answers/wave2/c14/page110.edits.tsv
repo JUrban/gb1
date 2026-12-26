@@ -1,0 +1,27 @@
+r01	formula	2	$\Gamma$	95	Greek gamma, dash
+r01	formula	13	$B$	95	plain B, dash
+r05	formula	8	$(x,x)$	95	read sign for sign
+r05	formula	11	$x$	94	x; the letters after the word 12 are struck out and stand again in r06
+r06	formula	1	$A$	95	plain A
+r06	formula	4	$B$	95	plain B, dash
+r07	formula	8	$(x,y)$	95	read sign for sign
+r07	formula	11	$x \varepsilon y$	94	read sign for sign
+r10	formula	8	$m$	92	Latin small m
+r10	formula	10	$n$	92	Latin small n
+r11	formula	8	$m$	92	Latin small m
+r11	formula	12	$n$	92	Latin small n
+r12	formula	7	$((x,y),z)$	94	read sign for sign
+r12	formula	14	$(x,z)$	94	read sign for sign
+r13	formula	5	$(y,z)$	95	read sign for sign
+r14	formula	7	$((x,y),z)$	93	read sign for sign
+r14	formula	12	$m$	90	m written above a crossed-out letter
+r15	formula	6	$((x,y),z)$	94	read sign for sign
+r15	formula	9	$(x,z)$	93	read sign for sign; after it struck signs, replaced by the words above
+r15	formula	12	$m$	90	m written above a blotted-out letter
+r16	insert	after 1	?	25	a heavily overwritten sign between words 1 and 2, probably cancelled by the writer
+r16	formula	8	$(y,z)$	94	read sign for sign
+r16	formula	11	$m$	70	a letter written over a blot; the same place in r15 has a clear m
+r18	formula	15	$A$	94	plain A
+r19	move	1	after r18:0	75	the number stands at the margin between the two rows, directly under the blotted-out number at the head of r18, and replaces it
+r19	formula	13	$(x,y)$	94	read sign for sign
+r19	formula	16	$y \varepsilon x$	93	read sign for sign

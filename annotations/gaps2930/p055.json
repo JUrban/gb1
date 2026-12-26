@@ -1,0 +1,193 @@
+{
+ "page": 55,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "04": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "(A) [$Zw(a,b,c) \\to Zw(c,b,a)$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "05": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "(B) [$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c) \\vee Zw(c,a,b)$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\vee Zw(a,b,c) \\vee Zw(c,b,a) \\vee Zw(a,c,b) \\vee Zw(b,c,a)\\}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "(C) [$a \\neq b \\& b \\neq c \\& c \\neq a$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "08": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (Zw(a,b,c) \\to \\overline{Zw(a,c,b)})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "(D) [$Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "(9) [$a \\neq b \\& b \\neq c \\& c \\neq d \\& a \\neq c \\& a \\neq d \\& b \\neq d$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to \\{Zw(a,b,c) \\to (Zw(a,b,d) \\vee Zw(d,b,c))\\}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "dazu: Axiome der Gleichheit $a = a$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$a = a$"
+   ],
+   "words_changed": false
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a = b \\to (a = c \\to b = c)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a = b \\to (Zw(a,c,d) \\to Zw(b,c,d))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a = b \\to (Zw(c,a,d) \\to Zw(c,b,d))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "(B') [$a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c)$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "19": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\vee Zw(c,b,a) \\vee Zw(a,c,b)\\}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "22": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "(C') [$Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "24": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "(D') [$\\overline{Zw(a,b,a)}$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "25": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "(9') [$a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a,b,c)$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "26": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (Zw(a,b,d) \\vee Zw(d,b,c))\\}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [],
+ "counts": {
+  "applied": 34
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 17 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 8; the other 9 are printed as doubtful in the running text, and the second reading is given here.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l04 | $Zw(a,b,c) \\to Zw(c,b,a)$ | $(A) \\quad Zw(a,b,c) \\to Zw(c,b,a)$ |",
+  "| l05 | $a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c) \\vee Zw(c,a,b)$ | $(B) \\quad a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{ Zw(b,a,c) \\vee Zw(ca,b)$ |",
+  "| l07 | $a \\neq b \\& b \\neq c \\& c \\neq a$ | $(C) \\quad a \\neq b \\& b \\neq c \\& c \\neq a$ |",
+  "| l09 | $Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$ | $(D) \\quad Zw(a,b,c) \\to a \\neq b \\& b \\neq c \\& c \\neq a$ |",
+  "| l10 | $a \\neq b \\& b \\neq c \\& c \\neq d \\& a \\neq c \\& a \\neq d \\& b \\neq d$ | $(9) \\quad a \\neq b \\& b \\neq c \\& a \\neq c \\& c \\neq d \\& a \\neq d \\& b \\neq d$ |",
+  "| l18 | $a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{Zw(b,a,c)$ | $(B') \\quad a \\neq b \\& b \\neq c \\& c \\neq a \\to \\{ Zw(b,a,c)$ |",
+  "| l22 | $Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$ | $(C') \\quad Zw(a,b,c) \\to \\overline{Zw(a,c,b)}$ |",
+  "| l24 | $\\overline{Zw(a,b,a)}$ | $(D') \\quad \\overline{Zw(a,b,a)}$ |",
+  "| l25 | $a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{Zw(a,b,c)$ | $(9') \\quad a \\neq d \\& b \\neq d \\& c \\neq d \\to \\{ Zw(a,b,c)$ |",
+  ""
+ ]
+}

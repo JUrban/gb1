@@ -11126,3 +11126,100 @@ stand, as controls of the word changes they do not speak for these pages.
 *Expected for the merge on the first 57 pages:* in the rows where both readings have the same
 number of formula marks every formula finds its mark; in the others some formulas have to be
 placed between words by the alignment, and I will report how many.
+
+## The untranscribed rows of 1929/30 after the second pass: all 96 pages done, 1,321 formulas typed, and what the controls say (26 Dec 2026, 02:37)
+
+Every figure below is printed by a script (`scripts/gaps2930.py score` and `publish`,
+`scripts/ms1927/formula_check.py`, `scripts/ms1927/letters.py`, the tool-log check).
+
+*Readers.*  34 readers in three batches, each in its own folder, every tool log clean
+("outside paths: none"): 17 collators (`claude-opus-5-6`) and 17 second formula readers
+(`claude-sonnet-5-6`).  Tokens: pilot 287,382 + 288,789; first wave 1,500,266 + 1,341,358;
+second wave 1,372,751 + 1,183,110; together 3,160,399 Opus and 2,813,257 Sonnet, 5,973,656.
+Two blind letter judges (Opus) for the third look: 104,569.  My estimate before the run was
+3.4 M + 3.4 M; the pilot's pages and the letter judges are on top of it.
+
+*Lists.*  First half (pilot and first wave, 57 pages): 1,329 edit lines, 1,181 applied, none
+that could not be placed.  Second half (39 pages): 636 edit lines, 613 applied, none that could
+not be placed.
+
+*Two readings of every formula.*
+
+| | formulas of the collator | second reader the same | another | none | only the second reader has |
+|---|---|---|---|---|---|
+| first half, 1-3 symbols | 292 | 221 | 33 | 38 | |
+| first half, 4-10 | 373 | 330 | 36 | 7 | |
+| first half, 11+ | 262 | 231 | 27 | 4 | 39 |
+| second half, 1-3 | 142 | 138 | 4 | 0 | |
+| second half, 4-10 | 120 | 106 | 11 | 3 | |
+| second half, 11+ | 280 | 256 | 24 | 0 | 26 |
+
+*Hidden controls, formulas* (transcribed rows given as if untranscribed; counted over what the
+readers produced, as the adviser's note 54-gaps asked).  First half, 65 control rows: 115
+formulas produced; agreed formulas of four or more symbols 69, symbol for symbol as the
+transcription 58.  Second half, 22 control rows: 31 produced; agreed of four or more symbols
+11, as the transcription 11.  Together 80, as the transcription 69 (86.3 %) before anybody
+looks.  I looked at all 11 others in the photographs: in 8 the ink has what the readers typed
+and the transcription has a slip (a letter or sign left out, a bracket too many, a garbled
+command, A with index 2 for B with index 1, l for 1; listed in `notes/transcription_doubts.md` with what the photograph shows); 2
+are another way of typing the same ink (a dash where the transcription types the negation
+sign, the line of an inference); 1 is a capital that the transcription types as German and
+both readers as Latin (page 68 row 1), which I count against the readers, though the
+transcription types the same letter form as Latin on page 7.  So 79 of 80 agreed formulas of
+four or more symbols hold after looking.  *Registered rule:* at least 85 % of the agreed
+formulas right, so agreed formulas are printed plain.  Met after looking (79 of 80); before
+looking it is 86.3 % over both halves and 84.1 % on the first half alone.  Short formulas (one
+to three symbols, not compared by the chain's rule): both readers alike 55, as the
+transcription 48, differing 2, at a place where the transcription has no formula 5.
+
+*Hidden controls, words.*  First half: rows with the chain's blind reading 34, 162 words,
+errors 16 before the second pass and 14 after; rows with the expert's own words 31, 122 words,
+0 before and 4 after.  The adviser asked for the range under one key per row (their note on
+paired word bounds): chain rows, words saved 0 with the row's own key, 0 at worst and 4 at
+best when unplaced neighbouring words of the transcription are let into the key; expert rows
+-4 under every key.  Second half: chain rows 17, 100 words, 12 errors before and 12 after;
+expert rows 5, 29 words, 0 and 0; the collators changed no word on any control row, so the
+range is 0 under every key.  *Registered rule for the second half* (errors after not above
+errors before, then the collators' word changes are taken): met, 12 and 12.  It is met without
+any evidence of a gain: on these controls the collators neither repaired one of the chain's 12
+errors nor broke a right word.  The changes are printed, each with its certainty in block G,
+and the report says plainly that they are one reader's and unmeasured.
+
+*Something the mistake with the starting text shows.*  On the first 57 pages the collator
+worked from the older reading and never saw the edition's words.  Where that reader wrote a
+word of their own at a place the alignment pairs with a word of the edition, it is the
+edition's word in 294 places and another word in 29 (91.0 % the same).  That is two readings
+arriving at the same word from different starting texts, at the places where the old reading
+was worth changing; it is not a figure against a key.  (The equal counts "294 rows merged" and
+"294 words" are a coincidence: the 294 words lie in 153 rows.)
+
+*Third look at letters* (`letters.py`, blind Opus judges): 5 questions on 4 pages; 4 went to
+the collator and 1 to the second reader; 18 formulas looked at, 17 settled, 8 with a letter
+changed.  Doubtful formulas in print went from 111 to 103 on the first half and from 53 to 44
+on the second.
+
+*What the edition's pages have now* (`annotations/gaps2930/p*.json`, 96 pages, 92 with rows
+shown; built with `src/edition/build.py --readings=readings_a1c`): 1,032 rows without
+transcription are shown as read in the second pass, 657 formula rows and 375 rows with
+shorthand; 1,321 formulas typed in 978 rows, 147 of them printed `[$…$?]` (a reader unsure, or
+two readers typed a formula of four or more symbols differently), 14 formula marks left
+unread.  Of the rows with shorthand, 204 keep the edition's words with the formulas put at
+their marks (first half; 310 formulas at a mark of the edition, 36 put between words by the
+alignment, 13 marks left; 29 words of the edition now printed as doubtful because the
+collator wrote another word, both listed), 168 are the edition's reading with the collator's
+changes (second half; a word changed, struck or added in 31 rows), and 3 are rows the edition
+had no proposal for.  20 formula rows also carry words that the collator read.  221 rows with shorthand had no formula
+and no change and stay as they were; 6 rows the chain found without ink stay as they are; 12
+rows with a formula mark and nothing read stay as they are.  The English of block F keeps the
+translation of the row's words and gets the typed formulas where they fit the marks one to
+one; rows whose words changed lose their English until the translation is run again.
+
+*Limits.*  Nobody has checked a row against the manuscript.  The controls are transcribed rows,
+which the expert may have found easier than the ones left out.  Agreement of two readers is
+not truth: both can read a blot the same wrong way, and 1 of 80 control formulas was that.
+Struck-out formulas, additions inside formulas and second columns are where the readers'
+notes report trouble; those notes are kept with the answers.
+
+*Tests.*  `tests/test_gaps2930.py` (alignment, merge, doubt marks, English of a row), 194 of
+194 pass.
+

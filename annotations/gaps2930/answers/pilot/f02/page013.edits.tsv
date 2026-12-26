@@ -1,0 +1,12 @@
+r11	formula	1	$\mathfrak{S} \to \mathfrak{T}, \overline{\mathfrak{T}}$	95	
+r11	formula	8	$\overline{\mathfrak{S}}$	95	
+r12	formula	5	$(A \to B) \,\&\, \overline{B} \to \overline{A}$	96	
+r21	formula	1	$\mathfrak{S}_1 : \triangle$	90	
+r21	formula	3	$\mathfrak{S}_1 \to \mathfrak{T}$	95	
+r22	formula	1	$\mathfrak{S}_2 : \triangle$	90	
+r22	formula	5	$\mathfrak{S}_2 \to \mathfrak{T}$	95	
+r23	formula	1	$\mathfrak{S}_3 : \triangle$	90	
+r23	formula	4	$\mathfrak{S}_3 \to \mathfrak{T}$	95	
+r24	formula	1	$\mathfrak{T}$	95	followed by a colon
+r24	insert	after 5	$\triangle$	85	triangle with no mark, before the outline for schneiden
+r24	formula	10	$\frac{\mathfrak{S}_1 \lor \mathfrak{S}_2 \lor \mathfrak{S}_3}{\mathfrak{T}}$	95	written as a rule with a long line

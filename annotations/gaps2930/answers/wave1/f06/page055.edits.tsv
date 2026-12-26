@@ -1,0 +1,26 @@
+r02	delete	1		65	struck-out label (A)
+r03	formula	1	$Zw(a,b,c)$	95	
+r03	formula	2	$b$	92	
+r03	formula	5	$a$	92	
+r03	formula	7	$c$	92	
+r04	formula	1	$(A) \quad Zw(a,b,c) \to Zw(c,b,a)$	93	
+r05	formula	1	$(B) \quad a \neq b \& b \neq c \& c \neq a \to \{ Zw(b,a,c) \vee Zw(ca,b)$	78	second letter of first Zw thick/overwritten; no comma seen between c and a
+r06	formula	1	$\vee Zw(a,b,c) \vee Zw(c,b,a) \vee Zw(a,c,b) \vee Zw(b,c,a) \}$	90	
+r07	formula	1	$(C) \quad a \neq b \& b \neq c \& c \neq a$	85	label letter C has a tick
+r08	formula	1	$\to (Zw(a,b,c) \to \overline{Zw(a,c,b)})$	95	
+r09	formula	1	$(D) \quad Zw(a,b,c) \to a \neq b \& b \neq c \& c \neq a$	94	
+r10	formula	1	$(9) \quad a \neq b \& b \neq c \& a \neq c \& c \neq d \& a \neq d \& b \neq d$	55	S-shaped transposition line swaps c≠d and a≠c; applied (as written: c≠d first)
+r11	formula	1	$\to \{ Zw(a,b,c) \to (Zw(a,b,d) \vee Zw(d,b,c)) \}$	90	
+r12	insert	after 3	$a = a$	94	
+r13	formula	1	$a = b \to (a = c \to b = c)$	95	
+r14	formula	1	$a = b \to (Zw(a,c,d) \to Zw(b,c,d))$	93	
+r15	formula	1	$a = b \to (Zw(c,a,d) \to Zw(c,b,d))$	93	
+r18	formula	1	$(B') \quad a \neq b \& b \neq c \& c \neq a \to \{ Zw(b,a,c)$	92	
+r19	formula	1	$\vee Zw(c,b,a) \vee Zw(a,c,b) \}$	94	
+r20	delete	1		85	only the prime of the label (C') in r22
+r21	delete	1		70	repeated frame: the barred part of the r22 line, typed there
+r22	formula	1	$(C') \quad Zw(a,b,c) \to \overline{Zw(a,c,b)}$	82	includes the part framed as r21
+r23	delete	1		70	repeated frame: the bar of the r24 formula
+r24	formula	1	$(D') \quad \overline{Zw(a,b,a)}$	88	includes the bar framed as r23
+r25	formula	1	$(9') \quad a \neq d \& b \neq d \& c \neq d \to \{ Zw(a,b,c)$	90	
+r26	formula	1	$\to (Zw(a,b,d) \vee Zw(d,b,c)) \}$	92	

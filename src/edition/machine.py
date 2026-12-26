@@ -309,6 +309,35 @@ def english(path=None):
     return {(int(r["page"]), int(r["line"])): r.get("english", "") for r in csv.DictReader(open(path, encoding="utf-8"), delimiter="\t") if r.get("english")}
 
 
+def second_pass(page: int, sub: str):
+    """annotations/gaps2930/pNNN.json (scripts/gaps2930.py publish): the rows without a transcription after the
+    chain's second pass against the photograph (formulas typed by two readers), or None.  The file names the reading
+    its words belong to; with another reading the page is built without it."""
+    p = f"{ROOT}/annotations/gaps2930/p{page:03d}.json"
+    if not os.path.exists(p):
+        return None
+    j = json.load(open(p, encoding="utf-8"))
+    if j.get("words_from") != sub:
+        return None
+    j["rows"] = {int(k): v for k, v in j["rows"].items()}
+    return j
+
+
+def second_pass_english(r, old):
+    """English for a row after the second pass.  A row of formulas alone needs none and is repeated.  A row with words
+    keeps the translation made of those words, with the typed formulas at its marks where they fit one to one; if the
+    second pass changed a word the old translation no longer holds and nothing is given."""
+    if r["kind"] == "F" or r.get("formulas_only"):
+        return r["text"] if r.get("formulas_only") else None
+    if not old or r.get("words_changed"):
+        return None
+    at = r.get("at_marks")
+    if at and old.count("¤") == len(at):
+        parts = old.split("¤")
+        return "".join(x + (f or "¤") for x, f in zip(parts, at)) + parts[-1]
+    return old
+
+
 def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub="readings", held_out=False, en=None):
     """kinds: {line: 'T' | 'U' | 'F' | 'X'}.  Returns None when the page has not been read, else
     dict(d={line: [markdown lines]}, e=[...], f=[...], g=[...], n_prop=int)."""
@@ -320,8 +349,25 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
     cal = calibration()
     D, E, Fb, G = {}, [], [], []
     props, emptied = {}, {}
-    for lid in sorted(lines):
-        if kinds.get(lid) != "U":
+    sp = second_pass(page, sub)
+    sp_rows = sp["rows"] if sp else {}
+    for lid in sorted(set(lines) | set(sp_rows)):
+        if lid in sp_rows and kinds.get(lid) in ("U", "F"):
+            r = sp_rows[lid]
+            what = ("formulas read from the photograph by two readers" if r["how"] == "formulas read from the photograph" else
+                    "read from the photograph in a second pass, formulas by two readers and words by one" if r["how"].startswith("formulas") else
+                    "machine proposal after a second pass against the photograph")
+            D[lid] = [f"  \n  <sub>{what} (not part of the transcription): {r['text']}</sub>"]
+            E.append(f"- l{lid:02d}: {r['text']}")
+            t = second_pass_english(r, (en or {}).get((page, lid)))
+            if t:
+                Fb.append(f"- l{lid:02d}: {t}")
+            if kinds[lid] == "U" and lid in lines:
+                pr = proposal(lines[lid], cal, page)
+                if pr is not None:
+                    props[lid] = pr                # the word table of block G shows the reading before the second pass
+            continue
+        if kinds.get(lid) != "U" or lid not in lines:
             continue
         em = (lines[lid].get("corrected") or {}).get("emptied")
         if em:                                     # the image reader found no text of this line's own
@@ -396,6 +442,35 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
             cell = lambda t: (t or "").replace("|", "/").replace("\n", " ").strip()
             G.append(f"| l{lid:02d} | {cell(em.get('was'))} | {cell(em.get('seen'))} |")
         G.append("")
+    if sp:
+        c = sp.get("counts") or {}
+        nf = sum(r["formulas"] for r in sp_rows.values()); nd = sum(r["doubtful_formulas"] for r in sp_rows.values())
+        nm = sum(r["marks_left"] for r in sp_rows.values())
+        G.append(f"**Second pass against the photograph** (`reports/gaps2930.md`, `annotations/gaps2930/`).  {len(sp_rows)} row{'s' if len(sp_rows) != 1 else ''} of this page "
+                 "without transcription "
+                 f"{'are' if len(sp_rows) != 1 else 'is'} shown above as read in a second pass.  A reader went through all rows without transcription with the enlarged photograph of each row, "
+                 "the notation sheets and the expert's transcription of the other rows of the page as context, and typed every formula; a "
+                 f"second reader typed the formulas again without seeing the first.  {nf} formulas typed, {nd} of them printed `[$…$?]` "
+                 "because the first reader was unsure or the second typed a formula of four or more symbols otherwise"
+                 + (f"; {nm} formula mark{'s' if nm != 1 else ''} left unread" if nm else "") + ".  Nobody has checked these rows against the manuscript.\n")
+        if sp.get("starting_text") != sp.get("words_from"):
+            G.append("The words of the rows with shorthand are the reading of the table above, unchanged.  The first reader of this pass worked "
+                     "from an older machine reading of these rows and did not see the words printed here; the formulas were put at the formula "
+                     "marks of the printed reading by aligning the two.  Where that reader wrote another word than the one printed, the "
+                     "printed word is marked as doubtful and both are listed:\n" if sp.get("differences") else
+                     "The words of the rows with shorthand are the reading of the table above, unchanged.  The first reader of this pass worked "
+                     "from an older machine reading of these rows and did not see the words printed here; the formulas were put at the formula "
+                     "marks of the printed reading by aligning the two.\n")
+            if sp.get("differences"):
+                G += ["| row | printed | the reader of the second pass | certainty |", "|---|---|---|---|"] + sp["differences"] + [""]
+        else:
+            G.append(f"The first reader of this pass also checked the words of the reading in the table above: {c.get('applied', 0)} changes "
+                     f"applied (formulas included), {c.get('doubt only, not applied', 0)} below certainty 60 listed and not applied.  A word from "
+                     "that reader is printed plain from certainty 80 and as `[Wort?]` below.  The word numbers in the list are those of the "
+                     "reading in the table above.\n")
+            if sp.get("collation"):
+                G += ["| row | what | where | text | certainty | what the reader saw | |", "|---|---|---|---|---|---|---|"] + sp["collation"] + [""]
+        G += sp.get("second") or []
     # evidence for the expert transcription
     n_w = n_1 = 0
     weak = []
@@ -417,4 +492,6 @@ def page_report(page: int, kinds: dict, bank: Bank | None = None, ridx=None, sub
             for lid, x in weak[:40]:
                 G.append(f"| l{lid:02d} | {cased(x['word'])} | {x['rank']} | {', '.join(f'{cased(a)} {q:.2f}' for a, q in x['better'])} |")
             G.append("")
-    return dict(d=D, e=E, f=Fb, g=G, n_prop=len(props), props=props, model=model)
+    return dict(d=D, e=E, f=Fb, g=G, n_prop=len(props), props=props, model=model,
+                second_pass=dict(rows=sum(r["formulas"] > 0 for r in sp_rows.values()), formulas=sum(r["formulas"] for r in sp_rows.values()),
+                                 doubtful=sum(r["doubtful_formulas"] for r in sp_rows.values())) if sp else None)

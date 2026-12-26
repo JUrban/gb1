@@ -1,0 +1,14 @@
+r00	formula	1	$A(x), B(x,y)$	90	Latin script A and B
+r02	formula	1	$\mathfrak{A}(A, B, =)$	88	German-hand A outside, Latin A and B inside, equality sign as third
+r03	formula	2	$\mathfrak{A}(A, B, J)$	85	third letter a Latin capital I or J, typed J
+r04	formula	1	$\& (x) J(x,x) \& (x)(y)(z)(J(x,y) \& \dots)$	86	strokes and a dot after the second &
+r05	formula	1	$\& (x)(y)(A(x) \& J(x,y) \to A(y))$	88	a struck sign before the arrow; last A thickened
+r06	formula	1	$\& (x)(y)(z)(B(x,y) \& J(y,z) \to B(x,z))$	87	J and the first letter in its bracket overwritten
+r07	formula	1	$\& (x)(y)(z)(B(x,z) \& J(x,y) \to B(y,z))$	89	as written
+r09	formula	3	$a,b$	92	written above the line, stroke down to this place
+r10	formula	6	$J(a,b)$	88	letter runs into the bracket
+r11	formula	9	$(x) J(x,x)$	88	as written
+r12	formula	1	$\& (x)(y)(P(x) \& J(x,y)$	86	bracket and P overwritten; large bracket closed in r13
+r13	formula	2	$\to P(y))$	90	end of the formula of r12, upper right in the frame
+r13	move	2	after r12:1	85	stands above and to the right of word 1, directly under the end of r12, whose open bracket it closes
+r18	formula	6	$\mathfrak{F}, \overline{\mathfrak{F}}$	88	same letter twice, bar over the second

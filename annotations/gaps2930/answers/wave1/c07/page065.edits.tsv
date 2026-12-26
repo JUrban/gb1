@@ -1,0 +1,9 @@
+r05	formula	4	$\mathfrak{A} \& \mathfrak{B}$, $\mathfrak{A} \vee \mathfrak{B}$. $\overline{\overline{A}}$	90	three formulas in a row; two bars over the last letter, which is a Latin script A
+r05	formula	7	$A$	91	Latin script A
+r11	formula	4	$\mathfrak{A} \to \mathfrak{B}$	93	clear
+r11	formula	6	$\overline{\mathfrak{A}} \vee \mathfrak{B}$	93	bar over the A only
+r12	insert	after 0	~~von~~	70	the sign for von before the formula, under the same strike-out lines
+r12	formula	1	$\mathfrak{A} \to \mathfrak{B}$	90	legible under two strike-out lines
+r12	struck	1		93	two long lines through the whole row
+r26	replace	1	~~4) hinzu~~	60	no formula: number 4) and the beginning of a word as at 6) and II 1), all struck out
+r26	struck	1		85	several lines through the whole row

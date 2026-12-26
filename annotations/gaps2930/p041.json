@@ -1,0 +1,81 @@
+{
+ "page": 41,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$x \\to x = f \\to x = w$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "für $x \\neq y, \\ x \\neq f$ ist $x \\to y = y$.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$x \\neq y, \\ x \\neq f$",
+    "$x \\to y = y$"
+   ],
+   "words_changed": false
+  },
+  "19": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "(insbesondere stets $x \\to w = w , \\ w \\to x = x$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$x \\to w = w , \\ w \\to x = x$"
+   ],
+   "words_changed": false
+  },
+  "20": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$w \\& x = x \\vee f = x \\& x = x \\vee x = x$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "21": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$f \\& x = f , \\ w \\vee x = w$ kommutativ.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$f \\& x = f , \\ w \\vee x = w$"
+   ],
+   "words_changed": false
+  },
+  "22": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "für $x, y = a, b, c$ $x \\neq y$ ist $x \\& y = f$ $x \\vee y = w$.",
+   "formulas": 4,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  }
+ },
+ "differences": [],
+ "collation": [],
+ "counts": {
+  "applied": 14
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 9 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 9.",
+  ""
+ ]
+}

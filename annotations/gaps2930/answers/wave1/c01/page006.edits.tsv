@@ -1,0 +1,13 @@
+r02	insert	after 0	~~? : „wenn jedes pferd 5 füsse hat, so haben zwei pferde~~	72	whole row under one strike-out line; same outlines as r06; first outline (before the colon) not read; "jedes" blotted, a crossed-out correction above it, dots below
+r03	replace	1	~~wenn ?~~	65	sign for wenn and a scribbled-out small sign, strike-out line through both; no formula
+r04	replace	1-2	11	92	two numerals 1 1, then the outline füsse and a closing quotation mark
+r06	replace	1	„wenn jedes pferd 5	88	quotation mark, wenn, jedes, pferd, numeral 5 before füsse
+r06	replace	4	so	88	sign for so after the comma
+r06	replace	5-6	haben zwei pferde 8	85	haben, zwei, pferde, numeral 8 before the last füsse
+r06	struck	1-7		90	one long strike-out line through the whole row up to the 8
+r10	formula	3	$\&, \vee$	95	& comma v
+r10	formula	5	$A \& (B \& C)$	93	A & (B & C), Latin script
+r10	formula	9	$(A \& B) \& C$	92	(A & B) & C, squeezed at the margin
+r10	move	5-10	after r11:8	30	line under this statement runs down to a caret after the end of r11; it may only be a separating line
+r15	formula	1	$(A \vee B) \& C$	96	clear
+r15	formula	5	$(A \& C) \vee (B \& C)$	96	clear

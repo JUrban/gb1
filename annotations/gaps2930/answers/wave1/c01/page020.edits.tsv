@@ -1,0 +1,23 @@
+r00	formula	1	$\{(C \to (D \to C)) \to (\mathfrak{F} \to (\mathfrak{V} \to \mathfrak{F}))\} \to (\mathfrak{U} \to (\mathfrak{V} \to \mathfrak{F}))$	88	clear; page number 20 stands in the corner
+r01	replace	3	liefert	60	l-f with a foot that carries the ending
+r01	insert	after 4	$\mathfrak{U} \to (\mathfrak{V} \to \mathfrak{F})$	87	formula after the colon
+r02	replace	2	daraus	75	da with the sign for aus hanging from it
+r03	replace	1	$\mathfrak{C} \to (\mathfrak{C} \to \mathfrak{F})$	87	formula before und, no sign for von
+r03	replace	4	zweimalige	60	outline beginning with zwei
+r03	insert	after 5	des	75	small raised sign before the last outline
+r03	replace	6	schlussschemas	60	ending carried on beyond the form in r01
+r04	formula	3	$\mathfrak{F}$	85	crossed stem with hook
+r05	replace	3	$\mathfrak{G}$	85	letter G, as on page019
+r05	replace	4	gestattet	65	same outline as on page019 r02, r04
+r05	formula	9	$\mathfrak{F}$	85	crossed stem with hook
+r05	formula	11	$A \to (B \to A)$	95	clear
+r06	replace	4	ableitung	82	dot for ab before leitung, as in r05
+r06	formula	6	$\mathfrak{A}$ und von $\mathfrak{B}$	87	sign after A blotted out, und von written above and tied in, then B
+r13	formula	1	$(A \to B) \sim (\overline{A} \vee B)$ ~~? von $A \sim B$ durch $A$~~	82	after the formula two outlines, then an open brace, A ~ B durch A, all struck out
+r14	formula	1	$(A \sim B) \to (\overline{A} \sim \overline{B})$ ~~$A \to B$ durch $\overline{A} \vee B$~~	85	the second part, at the right, struck out; it belongs to the struck part of r13
+r15	formula	1	$(A \sim B) \to ((A \& C) \sim (B \& C))$ $(A \vee \overline{A}) \vee B$	88	second formula at the right, behind a vertical dividing line
+r16	formula	1	$\to ((C \& A) \sim (C \& B))$ $A \to (B \to A \& B)$	82	own content; the upper line of the frame is r15, the lower r17; second formula behind the dividing line
+r17	formula	3	$\vee$	95	v
+r17	insert	after 4	und	88	small sign for und between the comma and für
+r17	formula	6	$\to$	95	arrow
+r18	formula	1	$((A \to B) \& (B \to A)) \to (A \sim B)$	95	clear

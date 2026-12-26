@@ -1,0 +1,13 @@
+r13	formula	1	${\rm Max}:$	85	label above the braced expression, underlined by a long stroke
+r14	formula	1	$(A - B) - A$	90	upper line of the brace; the long stroke above it is the underline of Max
+r16	formula	1	$= \{ \; 0 - A \quad = 0$	60	equals sign, large left brace, lower line 0 - A, then = 0; upper line is typed at r14; a struck sign left of the brace omitted
+r17	formula	1	$0$	85	small zero under 0 - A
+r19	formula	4	$A = \frac{1}{2}, B = 1$	94	
+r20	formula	1	$(A \to (A \to B)) \to (A \to B) = (1 - \frac{1}{2}) - ((1 - \frac{1}{2}) - \frac{1}{2})$	92	
+r21	formula	1	$= \frac{1}{2} - 0 = \frac{1}{2} \neq 0$	94	
+r22	formula	1	$((A \to B) \to ((B \to C) \to (A \to C))$	80	5 opening and 4 closing brackets as seen; the big first bracket has no partner
+r23	formula	3	$(B \to C) \to (A \to C)$	85	a letter A with a heavy stroke through it (apparently struck) and a dot stands before the hat sign; not typed
+r24	formula	3	$(C - A) - (C - B) = B - A$	92	
+r25	formula	8	$B \geq C \geq A$	88	the second sign is > with = written beneath
+r26	formula	1	$C - A$	93	
+r26	formula	9	$B - A \geq C - A$	92	

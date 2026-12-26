@@ -1,0 +1,25 @@
+r05	formula	1	$a b e f \to t$	95	
+r06	formula	1	$b c d \to s$	95	
+r07	formula	1	$a b \to r$	96	
+r08	formula	1	$r s t u \to v$	95	
+r10	formula	1	$a b c d e f u \to v$	94	long inference line above (frame r09)
+r11	formula	1	$A \to (B \to (E \to (F \to T))) : \mathfrak{P}_1$	75	premise letter taken as German P; could be lower-case p; top strokes of F and T taken as part of the letters
+r12	formula	1	$B \to (C \to (D \to S)) \quad \mathfrak{P}_2$	75	premise letter taken as German P; could be lower-case p
+r12	insert	after 1	$A \to (B \to (C \to (D \to (E \to (F \to (U \to V))))))$	55	small script at the right; closing brackets are a bunch of strokes running down into r13, counted 6 (could be 7); V at the frame edge
+r13	formula	1	$A \to (B \to R) \quad \mathfrak{P}_3$	77	premise letter taken as German P; could be lower-case p
+r13	insert	after 1	$= \mathfrak{K}$	65	stands under the long formula of r12 and continues it; letter could be another German capital or plain R
+r14	formula	1	$R \to (S \to (T \to (U \to V))) \quad \mathfrak{P}_4$	76	S is blotted; premise letter taken as German P; could be lower-case p
+r15	formula	1	$A : \mathfrak{P}_5, B : \mathfrak{P}_6, C : \mathfrak{P}_7, D : \mathfrak{P}_8, E : \mathfrak{P}_9, F : \mathfrak{P}_{10}$	76	premise letter taken as German P; could be lower-case p
+r16	formula	1	$U : \mathfrak{P}_{11}$	78	premise letter taken as German P; could be lower-case p
+r17	formula	2	$\mathfrak{P}_1, \dots, \mathfrak{P}_{11}$	76	premise letter taken as German P; could be lower-case p
+r19	formula	7	$T$	92	
+r19	formula	9	$\mathfrak{P}_1, \mathfrak{P}_5, \mathfrak{P}_6, \mathfrak{P}_9, \mathfrak{P}_{10}$	60	fourth index small, 9 or 3; premise letter taken as German P; could be lower-case p
+r20	insert	after 1	$S$	85	letter has no mark; the reading's word 2 (e) seems to be this letter
+r20	formula	4	$\mathfrak{P}_2, \mathfrak{P}_7, \mathfrak{P}_8, \mathfrak{P}_9$	68	last index looks like 9; premise letter taken as German P; could be lower-case p
+r21	formula	2	$R$	92	
+r21	formula	4	$\mathfrak{P}_3, \mathfrak{P}_5, \mathfrak{P}_6$	75	premise letter taken as German P; could be lower-case p
+r22	insert	after 1	$V$	82	letter has no mark; the reading's word 2 (ip) seems to be this letter
+r22	formula	4	$\mathfrak{P}_4, R, S, T, \mathfrak{P}_{11}$	76	premise letter taken as German P; could be lower-case p
+r23	formula	3	$\mathfrak{P}_1 \to (\mathfrak{P}_2 \to \dots \to (\mathfrak{P}_{11} \to V))$	76	premise letter taken as German P; could be lower-case p
+r24	insert	after 4	$\mathfrak{P}_1 \to (\mathfrak{P}_2 \to (\mathfrak{P}_3 \to (\mathfrak{P}_4 \to \mathfrak{K})))$	55	last letter unclear: K as in r13, could be \mathfrak{L} or \alpha; premise letter taken as German P; could be lower-case p
+r26	delete	1		85	a single arrow that belongs to the struck-out formula at the foot of the page

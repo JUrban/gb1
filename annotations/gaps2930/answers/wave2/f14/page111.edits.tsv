@@ -1,0 +1,25 @@
+r00	formula	5	$A$	95	
+r00	formula	9	$\Gamma$	95	
+r01	delete	1		80	section numeral IV with a bar over it (heading text), not a formula
+r03	formula	7	$m$	92	m written above a struck letter
+r03	formula	9	$\Gamma$	93	
+r03	formula	16	$A$	92	A written above a struck letter
+r04	formula	2	$\varepsilon$	93	
+r04	formula	9	$m$	92	m written above a struck letter
+r04	formula	11	$A$	95	
+r04	formula	14	$a$	95	
+r05	formula	1	$(x) (x \eta m \sim x \varepsilon a)$	93	struck letter before m left out
+r08	delete	1		75	the whole formula is struck through; it reads (Ex) [struck (y)] A(x) & (y)
+r09	formula	1	$\Gamma(m) \& (Ex) [ A(x) \& (y) (y \eta m \to y \varepsilon x) ]$	93	
+r10	formula	1	$\to (Ex [ A(x) \& (y) (y \eta m \sim y \varepsilon x) ]$	60	no separate closing bracket seen after Ex (may be merged with the square bracket: (Ex)[ ); A(x)& written above; square bracket overwritten
+r12	formula	3	$A$	93	
+r12	formula	5	$a$	93	
+r12	formula	7	$\varepsilon$	93	
+r14	formula	3	$A$	94	
+r14	formula	6	$b$	94	
+r15	formula	3	$b$	85	
+r15	formula	6	$\varepsilon$	92	
+r18	formula	5	$B$	95	
+r18	formula	10	$(x, y)$	92	
+r20	formula	4	$((x), (0, (y)))$	88	0 could be the letter o
+r22	formula	1	$a = b \sim A(a) \& A(b) \& (x) (x \varepsilon a \sim x \varepsilon b)$	92	long stroke at the left taken as not part of the formula

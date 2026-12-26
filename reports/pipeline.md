@@ -33,6 +33,12 @@ pages take about twenty minutes when the readers of a stage work side by side (f
 
 **Name and record.**  This chain is `gb1 chain v3` (v2, stages 1 to 9, read the 1927 notebook and the 1934 manuscript; v3 adds stage 10, the third look at single letters, 25 Dec 2026); its stages, models and briefs are written down in `config/chain.json`.  Every folder of results carries a `PROVENANCE.json` (`scripts/provenance.py`): the chain, the commit of the code, each stage's model, readers and tokens, and the stages every page went through, so that results of other chains and models can be compared with these later.
 
+**26 Dec 2026: stages 8 to 10 on the rows of the 1929/30 manuscript that have no transcription**
+(`reports/gaps2930.md`, `scripts/gaps2930.py`).  The rows are scattered between transcribed ones, so there is no
+editor stage; the reader gets the expert's transcription of the other rows of the page as context, and
+transcribed rows hidden among the work serve as controls.  1,321 formulas typed on 92 pages at about 63,000
+reader tokens a page; of 80 control formulas of four or more symbols that both readers typed alike, 79 hold.
+
 **What each part is worth** was measured on a notebook the recogniser has no page of (the 1927 notebook,
 pages 1-10, 2,209 words, before the layout step existed; `reports/ms1927.md`, sections 2a and 3b):
 

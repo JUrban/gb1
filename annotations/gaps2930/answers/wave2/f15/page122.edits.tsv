@@ -1,0 +1,11 @@
+r02	formula	1	$(EY)[(x) \overline{Y(x,x)} \& Trans_{x,y} Y(x,y)$	92	struck (x)(y) before Trans omitted
+r03	formula	1	$\& (x)(y)(x = y \lor Y(x,y) \lor Y(y,x))$	95	
+r04	formula	1	$\& (U)(V)[(x)(U(x) \sim \overline{V(x)}) \& (Ex)U(x) \& (Ex)V(x)$	88	blotted sign after (x) omitted; U, V could be \mathfrak{U}, \mathfrak{V}
+r05	formula	1	$\& (x)(y)(U(x) \& V(y) \to Y(x,y)) \& (x)(y)(V(x) \& Y(x,y) \to V(y))$	90	
+r06	formula	1	$\to (Ex)(y)(Y(x,y) \sim V(y)) \& (Ey)(x)(Y(x,y) \sim U(x))]$	93	
+r07	formula	4	$(x)(Ey)Y(x,y)$	95	
+r11	formula	1	$(EY)(F_{x,y} Y(x,y) \& F_{(x,y)} Y(y,x)$	50	whole block r11-r15 is crossed out by a large X; (EY)( lies left of the frame, bracket maybe [; struck tail \& (x)\overline{Y(x,y)} omitted
+r12	formula	1	$\& (U)(V)[$	50	inside the crossed-out block; long hooked line above is a separator
+r13	formula	1	$(Ex)U(x) \& (Ex)V(x) \& (x)(U(x) \sim \overline{V(x)})$	50	inside the crossed-out block; last bracket maybe ]
+r14	delete	1		80	line struck through and replaced by r15: -> (Ex)(Ey){Y(x,y) & [(U(x) & V(y)) v (V(x) & U(y))]}]
+r15	formula	1	$\to (Ex(Ey)\{Y(x,y) \& [(U(x) \& V(y)) \lor (V(x) \& U(y))]\}])$	48	inside the crossed-out block; no bracket closing (Ex; the inner square/curly shapes are hard to tell apart

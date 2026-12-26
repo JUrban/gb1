@@ -1,0 +1,12 @@
+r02	formula	1	$((x)(M(x) \to P(x)) \& (Ex)(S(x) \& M(x))) \to (Ex)(S(x) \& P(x))$	87	Latin script M, P, S; a struck sign before the first &; end squeezed
+r03	formula	2	$(Ex)(M(x) \& \overline{P(x)}) \vee (x)(\overline{S(x)} \vee \overline{M(x)}) \vee (Ex)(S(x) \& P(x))$	87	a struck (x) before it; end squeezed and blotted
+r04	formula	1	$(x)(Ey)\{\overline{S(x)} \vee \overline{M(x)} \vee (M(y) \& \overline{P(y)}) \vee (S(y) \& P(y))\}$	90	bars over S(x), M(x), P(y)
+r05	formula	1	$\overline{S} \vee \overline{M} \vee (M \& \overline{P}) \vee (S \& P)$	92	letters without arguments
+r06	formula	1	$\overline{S} \vee \overline{M} \vee ((M \vee S) \& (\overline{P} \vee S) \& (M \vee P))$	92	lower line of the frame; the upper one is r05
+r12	move	1-6	after r10:2	88	a line under r10 with a point rising behind the comma after word 2 encloses this addition
+r13	move	1	after r10:2	85	end of the same addition (follows r12), inside the enclosing line of r11
+r14	formula	2	$\mathfrak{A}(x,y,z,u,v)$	88	German-hand A
+r14	move	1-2	after r18:4	85	the addition begins with a large V; the same V stands in r18 after word 4
+r16	move	7-10	after r18:4	85	second line of the boxed addition of r14 (after r14:2), cut off from r16 by a line; mark V in r18
+r17	formula	7	$x,y,z$	93	three letters with commas
+r18	formula	3	$u,v$	93	two letters

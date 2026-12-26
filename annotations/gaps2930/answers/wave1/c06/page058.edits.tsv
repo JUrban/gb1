@@ -1,0 +1,41 @@
+r04	formula	1	$\mathfrak{A}(a) \to \mathfrak{B}$	93	before it a struck formula, script A(a) -> A
+r05	insert	after 0	$a$	95	letter a at the start of the row
+r05	formula	3	$\mathfrak{B}$	95	read sign for sign
+r06	replace	3	irgend	50	short outline i-r with downstroke before "ein"
+r06	insert	after 4	$a$	95	single letter a, wide gap before the formula
+r06	formula	5	$\mathfrak{A}(a)$	95	read sign for sign
+r06	formula	9	$\mathfrak{B}$	95	read sign for sign
+r07	formula	1	$\mathfrak{A}(a) \to \mathfrak{B}(a)$	95	a small sign after the formula is scribbled out
+r08	insert	after 3	$a$	93	single letter a, wide gap before the formula
+r08	formula	4	$\mathfrak{A}a$	80	no brackets visible round the a
+r08	insert	after 7	für dasselbe	40	underlined outline set low before the letter a ("für" stroke with a da/dann-like sign); reading of the second part a guess
+r08	formula	8	$a$	92	letter a, underlined together with the outline before it
+r08	formula	10	$\mathfrak{B}(a)$	94	read sign for sign
+r09	delete	1		60	the frame repeats the underlined words in the middle of r08 (outline and letter a)
+r10	formula	1	$\overline{\mathfrak{A}(a)}$	95	read sign for sign
+r10	formula	6	$a$	95	read sign for sign
+r10	formula	8	$\mathfrak{A}(a)$	95	read sign for sign
+r11	replace	1	?	45	outline joined at its foot to the b-shaped sign of r13, one word together with the prefix stroke there; not read
+r11	move	1	after r13:1	70	written over the line, joined to the sign that follows "einsetzung" in r13
+r12	replace	5	denn	35	the da-loop with long end stroke, as after the comma in r02
+r13	replace	1	einsetzung	75	whole outline with the wavy "ein" stroke stands in the frame (its left part is also in r12)
+r14	formula	3	$(x)\mathfrak{A}(x)$	95	read sign for sign
+r14	replace	4	einsetzung:	55	wavy "ein" stroke and the setz-sign as in r13, colon after it
+r14	formula	6	$\mathfrak{A}(a)$	95	read sign for sign
+r14	delete	8		70	no formula: a sign, probably "durch", written over and blotted out; comma after it
+r15	replace	1	begriffs	75	outline of two parts one above the other at the right of the boxed margin note, as r10 on page 57; the lower left of the frame is r16
+r15	move	1	after r14:2	60	part of the boxed margin note that begins with r14 words 1-2
+r16	replace	1	formel.	80	complete outline with full stop, underlined
+r17	formula	1	$(x)\mathfrak{A}(x)$	95	read sign for sign
+r18	replace	1	vermeidung	65	outline in the margin note, no r after m; tail -ung
+r18	move	3-7	after r14:9	85	these words stand right of the box line, on the writing line that continues the end of r14 and goes on in r17
+r19	replace	1	kollision!	55	third line of the margin note: k-o-l and long ending, exclamation mark
+r19	insert	after 1	s. 59	80	last line of the margin note: a double-barred reference mark, then S. 59
+r20	formula	1	$\mathfrak{A}(a) \to \mathfrak{B}(a)$	95	the figures at the left edge belong to r19
+r21	formula	3	$(x)\mathfrak{A}(x) \to (x)\mathfrak{B}(x)$	93	the second (x) squeezed in after the arrow
+r22	insert	after 3	$A \& B \to A$	92	script letters, after the colon
+r23	formula	1	$(x)A(x) \to A(a)$	95	script A
+r24	formula	1	$\mathfrak{A} \to \mathfrak{B}(a) \qquad \mathfrak{U} \to \mathfrak{V} \to \mathfrak{B}(a)$	65	two formulas side by side; in the right one the first letter is open at the top, taken as German U, the second is blotted, taken as German V
+r25	formula	1	$\mathfrak{A} \to (x)\mathfrak{B}(x) \qquad \mathfrak{U} \& \mathfrak{V} \to \mathfrak{B}(a)$	68	two formulas side by side; letters U, V as in r24; small dashes above them
+r26	formula	1	$\mathfrak{U} \& \mathfrak{V} \to (x)\mathfrak{B}(x)$	72	letters as in r24; blotted x
+r27	formula	1	$\mathfrak{U} \to (\mathfrak{V} \to (x)\mathfrak{B}(x))$	72	letters as in r24

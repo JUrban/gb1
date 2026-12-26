@@ -1,0 +1,12 @@
+r06	formula	1	$(X)(\mathfrak{A}(X) \& \mathfrak{B}(X)) \sim (X)(\mathfrak{A}(X) \& X \mathfrak{B}(X))$	85	whole row; German-hand A and B; the X after the second & stands without brackets (loose reading: (X)); a scribbled-out sign at the left margin is not part of it
+r07	delete	9		60	only a short level dash after the full stop, as long as a separating dash between headings; hardly the word
+r10	formula	1	$(X) \mathfrak{A}(X)$	92	capital X with tall stem, German-hand A
+r10	formula	5	$\mathfrak{A}(A)$	92	outer letter German hand, letter in the brackets Latin with cross-stroke
+r11	formula	1	$\mathfrak{A}(A(a))$	93	outer A German hand, inner A Latin
+r11	formula	3	$(x) \mathfrak{A}(A(x))$	93	small x; outer A German hand, inner A Latin
+r12	formula	1	$(X)(x) \mathfrak{A}(X(x))$	93	capital X tall, then small x
+r13	formula	3	$A \to A$	95	two Latin A with arrow
+r13	formula	7	$(X)(x)(X(x) \to X(x))$	94	capital X tall, small x
+r14	formula	5	$\mathfrak{A} A(a)$	85	after a blotted-out sign: German-hand A, then Latin A(a); no outer brackets on the paper
+r14	formula	8	$(X) \mathfrak{A}(X(a))$	90	second X written over another sign
+r15	formula	3	$(x)(X) \mathfrak{A}(X(x))$	94	small x first, then capital X

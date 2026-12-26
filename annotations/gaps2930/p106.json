@@ -1,0 +1,178 @@
+{
+ "page": 106,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "04": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "was heißt „der Wert von $b$ für $x$ ist $y$“",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$b$",
+    "$x$",
+    "$y$"
+   ]
+  },
+  "05": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "(Schreibweise $b(x) = y$ $(Ez)(z \\varepsilon b \\& \\Phi(x, y, z))$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": null
+  },
+  "06": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "oder auch $(u)(z)(z \\varepsilon b \\& \\Phi(x, u, z) \\to u = y)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(u)(z)(z \\varepsilon b \\& \\Phi(x, u, z) \\to u = y)$"
+   ]
+  },
+  "07": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Sätze: wenn $\\mathfrak{A}(x, y, z)$ eine Aussage ist, die bei festem $x, y$,",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "08": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "die Zahlen sind, für eine und nur eine Zahl $z$ erfüllt ist und wenn $a$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$z$",
+    "$a$"
+   ]
+  },
+  "09": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$n$ eine Zahl ist, so gibt es eine Funktion, die im Bereich der Zahlen bis [$n$?] definiert ist,",
+   "formulas": 2,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$n$",
+    null
+   ]
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "die für $0$ den Wert $a$ hat und für alle $y$, wo noch $(y)$ zum",
+   "formulas": 4,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Definitionsbereich gehört, die Bedingung erfüllt, dass für die zu $y$ und $(y)$ die",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$y$",
+    "$(y)$"
+   ]
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "zugehörigen Funktionswerte $f(y), f((y))$ in der Beziehung [stehen:?] $\\mathfrak{A}(y, f(y), f((y)))$.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$f(y), f((y))$",
+    "$\\mathfrak{A}(y, f(y), f((y)))$"
+   ]
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Definition von „Zahl bis $x$“: „¤ gehört als Element zu",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "17": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$x$ und zugleich mit $y$ jedes Element von $y$ enthalten“",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$x$",
+    "$y$",
+    "$y$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l04 | formula read | 6 | $b$ | 95 | clear | applied |",
+  "| l04 | formula read | 8 | $x$ | 95 | clear | applied |",
+  "| l04 | formula read | 10 | $y$ | 95 | clear | applied |",
+  "| l05 | formula read | 2 | $b(x) = y$ | 92 | followed by a point and the closing bracket | applied |",
+  "| l05 | added | after 2 | $(Ez)(z \\varepsilon b \\& \\Phi(x, y, z))$ | 92 | second formula in the row, after the closed bracket | applied |",
+  "| l06 | formula read | 3 | $(u)(z)(z \\varepsilon b \\& \\Phi(x, u, z) \\to u = y)$ | 93 | a small struck sign stands before it | applied |",
+  "| l07 | formula read | 3 | $\\mathfrak{A}(x, y, z)$ | 92 | round German A | applied |",
+  "| l07 | formula read | 10 | $x, y$ | 93 | clear | applied |",
+  "| l08 | formula read | 10 | $z$ | 93 | clear | applied |",
+  "| l08 | formula read | 15 | $a$ | 88 | clear | applied |",
+  "| l08 | added | after 15 | ? | 50 | thick blotted small sign after the a, at the end of the row; not read, perhaps cancelled | doubt only, not applied |",
+  "| l09 | formula read | 1 | $n$ | 90 | first sign of the third line inside the large frame | applied |",
+  "| l09 | formula read | 16 | $n$ | 65 | small, in the addition above the line, blotted | applied |",
+  "| l10 | formula read | 3 | $0$ | 88 | zero with a flag at the top | applied |",
+  "| l10 | formula read | 6 | $a$ | 93 | clear | applied |",
+  "| l10 | formula read | 11 | $y$ | 94 | clear | applied |",
+  "| l10 | formula read | 14 | $(y)$ | 93 | y in round brackets | applied |",
+  "| l11 | formula read | 10 | $y$ | 94 | clear | applied |",
+  "| l11 | formula read | 12 | $(y)$ | 92 | y in round brackets | applied |",
+  "| l12 | formula read | 3 | $f(y), f((y))$ | 87 | f blotted; the second with double brackets | applied |",
+  "| l12 | formula read | 8 | $\\mathfrak{A}(y, f(y), f((y)))$ | 87 | German A; brackets partly run together | applied |",
+  "| l15 | formula read | 5 | $x$ | 93 | before the closing quotation mark | applied |",
+  "| l15 | formula read | 6 | $n$ | 45 | blotted, corrected letter after the opening quotation mark; n is a guess from the last strokes | doubt only, not applied |",
+  "| l17 | formula read | 1 | $x$ | 94 | clear | applied |",
+  "| l17 | formula read | 5 | $y$ | 80 | written over another letter | applied |",
+  "| l17 | formula read | 9 | $y$ | 94 | clear | applied |"
+ ],
+ "counts": {
+  "applied": 24,
+  "doubt only, not applied": 2
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 6 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 6.  1 formulas only the second reader has are listed below the table.",
+  "",
+  "Only in the second reading: l15 $u$.",
+  ""
+ ]
+}

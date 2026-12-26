@@ -1,0 +1,33 @@
+r06	formula	2	$\mathfrak{A} \sim \mathfrak{B}$, $\mathfrak{A} \sim \mathfrak{C}$; $\mathfrak{B} \sim \mathfrak{C}$.	91	three formulas, comma, semicolon, full stop
+r11	replace	5	aus	75	small s-shaped sign with thick foot; a blotted-out word before it
+r13	formula	1	$(x) A(x) \to A(b)$	90	last letter a looped b
+r16	replace	1	vor	75	rising stroke with hook, then a dot: the whole sign for vor
+r16	insert	after 1	wir setzen	70	small c, then a word written above a struck-out one (same outline as the first of r19)
+r16	replace	2	dann	85	the sign for dann, as in r18 and r24
+r16	formula	4	$a$	90	longhand a and comma
+r16	replace	5	sich	50	complete sign above the line; the text under it is struck out
+r16	insert	after 5	?	45	two more outlines above the line after it, a small one and a longer one; the line below them is struck out
+r17	insert	after 0	$y$ kommt nicht in $C(b)$	65	y, kommt as in r21, stroke for nicht, in, letter with (b); the letter is drawn like the Latin C of page061 r20, without the left foot of the German B, but B may be meant
+r17	replace	1	vor	75	rising stroke with hook at the end of the enclosed line
+r17	move	1	after r16:1	40	the enclosing line round this addition starts at a hook after the first word of r16 (its inserted words go with it)
+r18	replace	1	eine sonst nicht	60	three separate outlines: dash, longer word, slanting stroke; struck-out words at the left margin
+r18	replace	4	etwa	75	the sign for etwa
+r18	formula	5	$c$	85	small c with hook
+r18	insert	after 5	ein	85	wavy stroke after the c, before the comma
+r19	replace	1	setzen	55	complete outline
+r19	replace	2	wir	75	plain small c, as the last sign of the row
+r19	formula	4	$b$	92	longhand b
+r19	formula	6	$a$	91	longhand a, full stop
+r20	formula	1	$\mathfrak{A}^* \to \mathfrak{B}^*(a)$	93	clear
+r21	formula	1	$a$	93	longhand a
+r21	insert	after 7	~~so bekommen wir~~	55	outlines after the full stop, all under one strike-out line
+r22	formula	1	$\mathfrak{A}^* \to (x)\mathfrak{B}^*(x)$	90	legible under the strike-out lines
+r22	struck	1		93	two lines through the whole formula
+r23	replace	2	vertauschen	75	same outline as the word for exchanging on page062 r16
+r23	insert	after 3	innerhalb $\mathfrak{B}^*(a)$	75	written below the line (in frame r24) and enclosed by a line that starts between the third and fourth word; a struck-out word before it
+r24	replace	1-3	umbenennung $x$ mit $y$.	72	one long outline, longhand x, a short sign, longhand y, full stop; the short sign is the least sure
+r24	replace	4	dann	82	the sign for dann
+r24	formula	6	$x$	90	longhand x
+r24	formula	8	$\mathfrak{B}^*$	91	B with a star, end of row
+r25	formula	1	$\mathfrak{A}^* \to (x)\mathfrak{B}^{**}(x)$	92	two stars on the B
+r25	replace	3	s. 62.	90	S. 62. and a reference mark (slanting stroke with two bars), the same mark as at the head of page062 r15

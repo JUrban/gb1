@@ -330,7 +330,7 @@ def cmd_score(a):
 
 
 def formula_doubt(t):
-    """A formula from the second pass is printed `[$…$ ?]`: the collator's certainty is under 80, or a second reader
+    """A formula from the second pass is printed `[$…$?]`: the collator's certainty is under 80, or a second reader
     typed a formula of four or more symbols otherwise (or none) and no third look settled it.  The chain's rule."""
     import collate as C
     x = t["text"]
@@ -343,7 +343,7 @@ def formula_doubt(t):
 def row_text(tokens, words):
     """One row after the second pass, in the markup of the edition's machine proposals: a word of the earlier
     reading keeps its class (`[Wort?]` doubtful, `⟨Wort?⟩` very doubtful), a word from the collator is plain from
-    certainty 80 and `[Wort?]` below, a formula is `$…$`, or `[$…$ ?]` when the collator was unsure of it or a
+    certainty 80 and `[Wort?]` below, a formula is `$…$`, or `[$…$?]` when the collator was unsure of it or a
     second reader typed a formula of four or more symbols otherwise; struck text stands as ~~…~~."""
     import itertools
     import collate as C
@@ -359,7 +359,7 @@ def row_text(tokens, words):
             if x.startswith("$"):
                 piece = f"[{x} ?]" if formula_doubt(t) else x
             elif not x.strip("?.,;:!()"):
-                piece = "⟨…⟩"
+                piece = "⟨…⟩" if "?" in x else x            # a sign seen and not read; a bare full stop is a full stop
             else:
                 piece = machine.cased(x) if sure else f"[{machine.cased(x)}?]"
         else:
@@ -376,9 +376,102 @@ def row_text(tokens, words):
     return join_punctuation(" ".join(runs))
 
 
+NORM = lambda x: x.lower().strip(".,;:!?()[]„“\"'»«-")
+EDITION = "readings_a1c"          # the reading the edition's pages are built from (the chain of 25 Dec)
+
+
+def chain_words(page, lid, cache={}):
+    """The edition's own reading of a row without transcription: ("ok", words with their classes), ("no ink", None)
+    where the chain's image reader found no text of the row's own, ("none", None) where it has no proposal."""
+    from edition import machine
+    if page not in cache:
+        got = machine.load_page(page, EDITION); cache[page] = got[0] if got else {}
+    l = cache[page].get(lid)
+    if l is None:
+        return "none", None
+    if (l.get("corrected") or {}).get("emptied"):
+        return "no ink", None
+    if machine.proposal(l, machine.calibration(), page) is None:
+        return "none", None
+    return "ok", machine.words_of(l, machine.calibration(), page, untranscribed=True)
+
+
+def align_rows(E, Q):
+    """Monotone alignment of two rows given as lists of ("m",) (a formula place) or ("w", word): pairs (i | None, j | None).
+    A formula place pairs only with a formula place, a word only with a word (equal 0, different 1); a word left over
+    costs 1, a formula place 1.5."""
+    n, m = len(E), len(Q); gap = lambda x: 1.5 if x[0] == "m" else 1.0
+    D = [[0.0] * (m + 1) for _ in range(n + 1)]; B = [[None] * (m + 1) for _ in range(n + 1)]
+    for i in range(1, n + 1):
+        D[i][0] = D[i - 1][0] + gap(E[i - 1]); B[i][0] = "d"
+    for j in range(1, m + 1):
+        D[0][j] = D[0][j - 1] + gap(Q[j - 1]); B[0][j] = "i"
+    for i in range(1, n + 1):
+        for j in range(1, m + 1):
+            e, q = E[i - 1], Q[j - 1]
+            sub = (0.0 if e[0] == "m" or e[1] == q[1] else 1.0) if e[0] == q[0] else 9.0
+            D[i][j], B[i][j] = min((D[i - 1][j - 1] + sub, "s"), (D[i - 1][j] + gap(e), "d"), (D[i][j - 1] + gap(q), "i"), key=lambda x: (x[0], "sdi".index(x[1])))
+    out, i, j = [], n, m
+    while i or j:
+        b = B[i][j]
+        if b == "s":
+            out.append((i - 1, j - 1)); i -= 1; j -= 1
+        elif b == "d":
+            out.append((i - 1, None)); i -= 1
+        else:
+            out.append((None, j - 1)); j -= 1
+    return out[::-1]
+
+
+def merge_row(words, toks):
+    """A row with shorthand whose packet started from another reading than the edition's: the edition's words stay,
+    the formulas of the second pass go to the edition's formula marks by an alignment of the two rows.  A formula the
+    edition has no mark for is put between the words where the alignment has it.  Where the collator, who never saw
+    the edition's word, wrote another word, the edition's word is printed as doubtful and the place is listed."""
+    from edition import machine
+    from ms1927.running_text import join_punctuation
+    live = [t for t in toks if not t["struck"] and (t["text"].startswith("$") or t["text"] == "¤" or NORM(t["text"]))]
+    ei = [k for k, w in enumerate(words) if w["tok"] == "¤" or NORM(w["tok"])]
+    E = [("m",) if words[k]["tok"] == "¤" else ("w", NORM(words[k]["tok"])) for k in ei]
+    Q = [("m",) if t["text"].startswith("$") or t["text"] == "¤" else ("w", NORM(t["text"])) for t in live]
+    pieces, diffs, at_marks = {}, [], []; before = collections.defaultdict(list); st = collections.Counter(); last = -1
+    for i, j in align_rows(E, Q):
+        t = live[j] if j is not None else None
+        if i is None:
+            if t["text"].startswith("$"):
+                before[last + 1].append(f"[{t['text']} ?]" if formula_doubt(t) else t["text"]); st["formulas put between words"] += 1
+                st["formulas"] += 1; st["doubtful formulas"] += formula_doubt(t)
+            elif t.get("cert") is not None:
+                diffs.append(("", t["text"], t["cert"]))                         # a word only the second pass has
+            continue
+        k = ei[i]; w = words[k]; last = k
+        if w["tok"] == "¤":
+            if t is not None and t["text"].startswith("$"):
+                pieces[k] = f"[{t['text']} ?]" if formula_doubt(t) else t["text"]; at_marks.append(None if formula_doubt(t) else t["text"])
+                st["formulas at a mark of the edition"] += 1; st["formulas"] += 1; st["doubtful formulas"] += formula_doubt(t)
+            else:
+                pieces[k] = "¤"; at_marks.append(None); st["marks left"] += 1
+            continue
+        if t is not None and t.get("cert") is not None and not t["text"].startswith("$"):
+            if NORM(t["text"]) == NORM(w["tok"]):
+                st["words the collator wrote that are the edition's"] += 1
+            else:
+                diffs.append((machine.cased(w["tok"]), t["text"], t["cert"])); st["words the collator wrote otherwise"] += 1
+                if w["cls"] in ("H", "M"):
+                    pieces[k] = f"[{machine.cased(w['tok'])}?]"; st["words of the edition now printed as doubtful"] += 1
+    out = []
+    for k, w in enumerate(words):
+        out += before.get(k, [])
+        out.append(pieces.get(k) or machine.markup([w]))
+    out += before.get(len(words), [])
+    return join_punctuation(" ".join(out)), st, diffs, at_marks
+
+
 def cmd_publish(a):
-    """APPLIED (collate.py apply, then formula_check.py and letters.py) -> OUT/pNNN.json for the edition builder: the
-    rows without transcription as the second pass left them.  Control rows are left out everywhere."""
+    """APPLIED (collate.py apply, then formula_check.py and letters.py) -> DEST/pNNN.json for the edition builder: the
+    rows without transcription after the second pass.  Control rows are left out everywhere.  Rows with shorthand keep
+    the edition's words where the packet started from another reading (`merge_row`); where it started from the
+    edition's reading the collator's changes apply to it as in the chain (`row_text`)."""
     import collate as C
     from edition.build import image_formulas, line_kinds, page_data
     from edition import machine
@@ -389,48 +482,83 @@ def cmd_publish(a):
     os.makedirs(a.dest, exist_ok=True); T = collections.Counter()
     cell = lambda x: str(x).replace("|", "\\|").replace("\n", " ")
     for s in json.load(open(f"{a.out}/summary.json")):
-        page, name = s["page"], s["name"]; p = f"{a.applied}/{name}.json"
+        page, name = s["page"], s["name"]; p = f"{a.applied}/{name}.json"; start = s.get("starting_text", "readings")
         if not os.path.exists(p):
             continue
         A = json.load(open(p, encoding="utf-8"))
         if not A.get("collated"):
             continue
         d = page_data(page, man); kinds = line_kinds(d, image_formulas(page))
-        # Only the original G1 summaries predate starting_text. Word indices and
-        # confidence classes must refer to the same reading used to make the packet.
-        lines = (machine.load_page(page, s.get("starting_text", "readings")) or ({}, ""))[0]
-        ctl = controls.get(name, set()); rows = {}
+        # The words of a row and their confidence classes come from one reading (`chain_words`): the edition's.  For a
+        # packet that started from it (starting_text) that is also the reading the collator's word numbers refer to;
+        # for the first run folder, which started from the older reading, the rows are merged (`merge_row`).
+        ctl = controls.get(name, set()); rows = {}; differences = []
         own = [t for t in A["tokens"] if (t.get("pg") or name) == name and t["row"] not in ctl]
         for lid in sorted({t["row"] for t in own}):
             if kinds.get(lid) not in ("U", "F"):
                 continue
-            toks = [t for t in own if t["row"] == lid]
-            words = machine.words_of(lines[lid], None, page, untranscribed=True) if kinds[lid] == "U" and lid in lines else []
-            live = [t for t in toks if not t["struck"]]
+            toks = [t for t in own if t["row"] == lid]; live = [t for t in toks if not t["struck"]]
             fs = [t for t in live if t["text"].startswith("$")]
-            doubt = [t for t in fs if formula_doubt(t)]
-            rows[f"{lid:02d}"] = dict(kind=kinds[lid], text=row_text(toks, words), formulas=len(fs), doubtful_formulas=len(doubt),
-                                      marks_left=sum("¤" in t["text"] for t in live),
-                                      words_from_the_collator=sum(1 for t in live if t.get("cert") is not None and not t["text"].startswith("$") and t["text"].strip("?.,;:!()")))
-        table, cnt = [], collections.Counter()
-        skipped = set(A.get("not_applicable") or [])
+            state, words = chain_words(page, lid) if kinds[lid] == "U" else ("formula row", None)
+            r = dict(kind=kinds[lid])
+            if state == "no ink":                       # the edition says so and gives no proposal; nothing is put there
+                T["rows the chain found without ink of their own: left as they are"] += 1
+                T["   of these, rows where the second pass typed a formula"] += bool(fs)
+                continue
+            if state == "ok" and start != EDITION:
+                text, st, diffs, at = merge_row(words, toks)
+                r.update(how="the edition's words, formulas from the second pass", text=text, formulas=st["formulas"], doubtful_formulas=st["doubtful formulas"],
+                         marks_left=st["marks left"], at_marks=at if not st["formulas put between words"] else None, words_changed=False)
+                differences += [f"| l{lid:02d} | {cell(x) or '(no word)'} | {cell(y)} | {c} |" for x, y, c in diffs]
+                for k, v in st.items():
+                    T[k] += v
+                T["rows merged"] += 1; T["   with every formula at a mark of the edition"] += not st["formulas put between words"] and not st["marks left"]
+                if not st["formulas"] and not st["marks left"] and not st["words of the edition now printed as doubtful"]:
+                    T["   without a formula and without a doubt: the edition's row stays as it is"] += 1; continue
+            elif state == "ok":
+                assert sum(len(w["tok"].split()) for w in words) == len(words), (page, lid)
+                changed = any(t.get("cert") is not None and not t["text"].startswith("$") for t in toks) or any(t["struck"] and t.get("cert") is None for t in toks) \
+                          or [NORM(t["text"]) for t in live if t.get("cert") is None and t["text"] != "¤"] != [NORM(w["tok"]) for w in words if w["tok"] != "¤"]
+                marks = [t for t in live if t["text"].startswith("$") or t["text"] == "¤"]
+                fits = not changed and len(marks) == sum(w["tok"] == "¤" for w in words)
+                r.update(how="the edition's reading with the collator's changes", text=row_text(toks, words), formulas=len(fs), doubtful_formulas=sum(map(formula_doubt, fs)),
+                         marks_left=sum(t["text"] == "¤" for t in live), words_changed=bool(changed),
+                         at_marks=[None if t["text"] == "¤" or formula_doubt(t) else t["text"] for t in marks] if fits else None)
+                T["rows with the collator's changes on the edition's reading"] += 1; T["   of these with a word changed, struck or added"] += bool(changed)
+                T["   words kept from the edition's reading"] += sum(t.get("cert") is None and t["text"] != "¤" and not t.get("fragment_of") for t in toks)
+                T["   of these not the edition's word of that number, so printed without its class"] += sum(
+                    t.get("cert") is None and t["text"] != "¤" and not t.get("fragment_of") and not (t.get("k") and 0 < t["k"] <= len(words) and words[t["k"] - 1]["tok"] == t["text"]) for t in toks)
+                if not changed and not fs and not r["marks_left"]:
+                    T["   without a formula and unchanged: the edition's row stays as it is"] += 1; continue
+            else:                                       # formula rows, and rows where the chain has marks only or nothing
+                keep = [t for t in toks if t.get("cert") is not None or t["text"] == "¤" or t["text"].startswith("$")]
+                only = all(t["text"].startswith("$") or t["text"] == "¤" or not NORM(t["text"]) for t in keep)
+                if not any(t["text"].startswith("$") or t.get("cert") is not None for t in keep):
+                    T["rows with a formula mark and nothing read: left as they are"] += 1; continue
+                r.update(how="formulas read from the photograph" if only else "formulas and words read from the photograph", text=row_text(keep, []), formulas=len(fs),
+                         doubtful_formulas=sum(map(formula_doubt, fs)), marks_left=sum(t["text"] == "¤" for t in live), formulas_only=only)
+                T["formula rows" if only else "rows without a proposal of the edition where the second pass read words"] += 1
+            if not r["text"].strip():
+                T["rows left empty by the second pass (struck or moved): not shown"] += 1; continue
+            rows[f"{lid:02d}"] = r
+            T["rows"] += 1; T["formulas typed"] += r["formulas"]; T["   printed as doubtful"] += r["doubtful_formulas"]; T["marks left unread"] += r["marks_left"]
+        table, cnt = [], collections.Counter(); skipped = set(A.get("not_applicable") or [])
         for ed in A.get("edits") or []:
             if ed["row"] in ctl:
                 continue
-            st = "left as it was" if ed["op"] == "keep" else "could not be placed" if ed["src"] in skipped else "doubt only, not applied" if ed["cert"] < A.get("min_certainty", 60) else "applied"
-            cnt[st] += 1
-            if ed["op"] != "keep":
-                table.append(f"| l{ed['row']:02d} | {C.WHAT.get(ed['op'], ed['op'])} | {cell(ed['where'])} | {cell(ed['text']) if ed['text'] else ''} | {ed['cert']} | {cell(ed['seen'])} | {st} |")
+            stt = "left as it was" if ed["op"] == "keep" else "could not be placed" if ed["src"] in skipped else "doubt only, not applied" if ed["cert"] < A.get("min_certainty", 60) else "applied"
+            cnt[stt] += 1
+            if ed["op"] != "keep" and start == EDITION:
+                table.append(f"| l{ed['row']:02d} | {C.WHAT.get(ed['op'], ed['op'])} | {cell(ed['where'])} | {cell(ed['text']) if ed['text'] else ''} | {ed['cert']} | {cell(ed['seen'])} | {stt} |")
         B = dict(A, tokens=own)
         if B.get("second_formula_reading"):
             sr = dict(B["second_formula_reading"]); extra = sr.get("formulas_only_the_second_reader_has") or []
             sr["formulas_only_the_second_reader_has"] = [x for x in extra if x.get("row") not in ctl]; B["second_formula_reading"] = sr
-        second = C.second_reading_section(B)
-        json.dump(dict(page=page, rows=rows, collation=table, counts=dict(cnt), second=second), open(f"{a.dest}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-        T["pages"] += 1; T["rows"] += len(rows); T["formulas"] += sum(r["formulas"] for r in rows.values()); T["doubtful formulas"] += sum(r["doubtful_formulas"] for r in rows.values())
-        T["marks left"] += sum(r["marks_left"] for r in rows.values()); T["words from the collator"] += sum(r["words_from_the_collator"] for r in rows.values())
-        T["rows U"] += sum(r["kind"] == "U" for r in rows.values()); T["rows F"] += sum(r["kind"] == "F" for r in rows.values())
-    print(dict(T))
+        json.dump(dict(page=page, words_from=EDITION, starting_text=start, rows=rows, differences=differences, collation=table, counts=dict(cnt),
+                       second=C.second_reading_section(B)), open(f"{a.dest}/{name}.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+        T["pages"] += 1
+    for k, v in T.items():
+        print(f"{k}: {v}")
 
 
 def main():

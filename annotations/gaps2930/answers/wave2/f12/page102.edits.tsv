@@ -1,0 +1,13 @@
+r00	formula	1	$A(x), B(x,y)$	92	A could be \mathfrak{A}
+r02	formula	1	$\mathfrak{A}(A,B,=)$	88	first letter German hand, inner ones Latin
+r03	formula	2	$\mathfrak{A}(A,B,I)$	75	third letter could be J (same script shape)
+r04	formula	1	$\& (x) I(x,x) \& (x)(y)(z)(I(x,y) \& \dots)$	85	I could be J
+r05	formula	1	$\& (x)(y)(A(x) \& I(x,y) \to A(y))$	86	struck sign before the arrow left out; I could be J
+r06	formula	1	$\& (x)(y)(z)(B(x,y) \& I(y,z) \to B(x,z))$	87	second I written over something; I could be J
+r07	formula	1	$\& (x)(y)(z)(B(x,z) \& I(x,y) \to B(y,z))$	89	I could be J
+r09	formula	3	$a,b$	90	written above the line with a slanting stroke
+r10	formula	6	$I(a,b)$	80	I could be J
+r11	formula	9	$(x) I(x,x)$	87	I could be J
+r12	formula	1	$\& (x)(y)(P(x) \& I(x,y)$	83	continues at the right of r13; I could be J
+r13	formula	2	$\to P(y))$	94	
+r18	formula	6	$\mathfrak{F}, \overline{\mathfrak{F}}$	88	

@@ -1,0 +1,9 @@
+r03	formula	1	$a_0 \dots a_{k-1} \to a_k$	95	dots written as four dashes
+r03	formula	5	$a_0 \dots a_{k-1}$	95	
+r06	formula	1	$a_0 a_1 a_2 a_3 a_4 \to a_5$	95	
+r10	formula	2	$a_k$	92	small raised a with index k
+r10	formula	9	$k \geq 6$	90	sign drawn with a double bar under the angle
+r16	formula	1	$a_{\frac{p}{q}} \to a_{\frac{p'}{q'}}$	93	
+r16	insert	after 1	$\frac{p}{q} < \frac{p'}{q'}$	93	stands after a long slanting shorthand stroke; words follow it
+r17	formula	1	$a_{\frac{3}{4}} \to a_{\frac{7}{8}}$	93	index 7/8 of the second a is framed as r18
+r18	delete	1		92	no separate formula: it is the index 7/8 of the last a in r17

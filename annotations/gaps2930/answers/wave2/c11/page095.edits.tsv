@@ -1,0 +1,15 @@
+r08	formula	1	$(x)(\mathfrak{A}(x) \to A(x)) \to (x) A(x)$	94	German A first, then Latin A twice
+r10	formula	3	$(x) \mathfrak{A}(x)$	94	German A
+r12	formula	2	$(x)(\mathfrak{A}(x) \to A(x)) \to ((x) \mathfrak{A}(x) \to (x) A(x))$	92	German and Latin A alternate
+r15	formula	1	$(x) \mathfrak{A}(x)$	93	German A
+r15	formula	10	$(x) \mathfrak{A}(x)$	93	German A
+r17	formula	1	$(x)(\mathfrak{A}(x) \to A(x)) \to (x) A(x)$	93	as in r08
+r18	formula	2	$A(c)$	80	Latin A; the letter in the bracket is a small c with a thick head; a blot before the A is cancelled
+r18	formula	4	$\mathfrak{A}(c)$	80	German A, same small letter in the bracket
+r18	formula	7	$(x)(\mathfrak{A}(x) \to \mathfrak{A}(x))$	88	both letters are the German one
+r19	replace	5	eine	70	short level dash above a blotted-out sign; the dash is the sign for this word, the blot the cancelled article
+r21	formula	1	$(Ex)(u)(v) \mathfrak{A}(x,u,v)$	92	y in the second place struck out, u written above it
+r23	formula	1	$(x)(u)(v)(\mathfrak{A}(x,u,v) \to A(x,u,v))$	93	German, then Latin A
+r24	formula	1	$\to (Ex)(u)(v) A(x,u,v)$	93	begins with the arrow, continues r23; comma at the end
+r25	formula	5	$A$	92	Latin A
+r25	formula	11	$\mathfrak{A}(x,u,v)$	92	German A

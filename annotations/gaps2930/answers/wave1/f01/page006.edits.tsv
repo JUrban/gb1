@@ -1,0 +1,6 @@
+r03	delete	1		85	struck-out shorthand, no formula
+r10	formula	3	$\&, \lor$	95	
+r10	formula	5	$A\,\&\,(B\,\&\,C)$	92	small writing; arc underneath is a placing mark
+r10	formula	9	$(A\,\&\,B)\,\&\,C$	92	small writing at right edge
+r15	formula	1	$(A \lor B)\,\&\,C$	97	
+r15	formula	5	$(A\,\&\,C) \lor (B\,\&\,C)$	97	

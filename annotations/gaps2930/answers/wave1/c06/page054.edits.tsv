@@ -1,0 +1,21 @@
+r06	formula	3	$\mathfrak{A} \sim \mathfrak{B}$	95	German A, tilde, German B, as sheet N6
+r06	formula	5	$\overline{\mathfrak{A}} \sim \overline{\mathfrak{B}}$	95	separate bars over each letter
+r07	formula	1	$\mathfrak{A} \sim \overline{\mathfrak{B}}$	95	bar over second letter only; a ditto mark stands before it at the left
+r07	formula	3	$\overline{\mathfrak{A}} \sim \mathfrak{B}$	95	bar over first letter only
+r14	replace	1	für die	65	slanting stroke with the small looped sign attached at its foot; same shape as "für die" at the start of r00
+r14	insert	after 1	darstellung	30	second, longer outline to the right ending in the down-curved -ung tail; the word itself is a guess
+r14	move	1	after r15:3	85	the V-shaped caret with a long arm under the added words points between the third outline of r15 and the following one
+r15	insert	after 3	zunächst	50	outline directly right of the caret: long descending z stroke with a small n hook at mid-height, no word for it
+r15	replace	5-6	wegzulassen,	50	last long outline of the underlined stretch, partly corrected, ending like "weglassen" in r00; comma follows. A small sign before the word "formel..." is scribbled out
+r15	replace	8	entsteht	45	last outline of the row, the reading has only its beginning
+r16	move	1	after r15:4	75	the frame r16 is the enlarged middle of the writing line r15: the outline stands right after the small sign "die" and the scribbled-out sign, before the last underlined outline
+r17	replace	2	neuer	25	n-stroke with hook and thick downstroke; could be "nur" or "neuer"
+r18	replace	1	zb	45	long looped z stroke followed by a separate small b-like sign
+r18	insert	after 1	für die	60	slanting stroke ending below the line in a small looped sign, same shape as "für die" in r00
+r18	insert	after 2	der	55	small looped sign with thick foot between the "theorie" outline and the next long loop
+r18	replace	3-4	zwischenbeziehung	75	large looped sign plus outline with -ung tail, the same two shapes as at the end of r01 of page 55
+r19	insert	after 0	huntington,	97	name in longhand at the start of the row, comma after it
+r19	replace	1	bei der	55	b-stroke running on into the small looped sign
+r19	replace	3	?	50	long high outline at the right end of the row, not the small sign "es"; not read
+r19	insert	after 3	?	60	separate outline at the start of the second line in the frame (s/tz shape with looped descender)
+r20	replace	1	ausgeschlossen wird	45	small s sign and prefix stroke (partly cut by the frame, see r19), long outline, then a separate raised c-shaped sign "wird"

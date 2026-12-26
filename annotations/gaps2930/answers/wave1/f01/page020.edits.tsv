@@ -1,0 +1,18 @@
+r00	formula	1	$\{(C \to (D \to C)) \to (F \to (\mathfrak{V} \to F))\} \to (\mathfrak{U} \to (\mathfrak{V} \to F))$	92	U V could be plain
+r01	insert	after 4	$\mathfrak{U} \to (\mathfrak{V} \to F)$	90	
+r03	insert	after 0	$L \to (L \to F)$	85	L could be \mathfrak{C}; word 1 may have no outline of its own
+r04	formula	3	$F$	92	
+r05	insert	after 2	$G$	65	
+r05	formula	9	$F$	90	
+r05	formula	11	$A \to (B \to A)$	96	
+r06	formula	6	$\mathfrak{A}$	85	
+r06	insert	after 6	$\mathfrak{B}$	80	after the und-von written above a blot
+r13	formula	1	$(A \to B) \sim (\overline{A} \lor B)$	97	struck formulas to the right left out
+r14	formula	1	$(A \sim B) \to (\overline{A} \sim \overline{B})$	96	
+r15	formula	1	$(A \sim B) \to ((A\,\&\,C) \sim (B\,\&\,C))$	94	
+r15	insert	after 1	$(A \lor \overline{A}) \lor B$	88	right column behind a slanting line; bar over the second A
+r16	formula	1	$\to ((C\,\&\,A) \sim (C\,\&\,B))$	93	second line under r15
+r16	insert	after 1	$A \to (B \to A\,\&\,B)$	95	right column
+r17	formula	3	$\lor$	95	
+r17	formula	6	$\to$	97	
+r18	formula	1	$((A \to B)\,\&\,(B \to A)) \to (A \sim B)$	97	

@@ -1,0 +1,14 @@
+r04	formula	2	$\mathfrak{A} \to \mathfrak{F}$	75	round German A, arrow, looped letter with cross-bar and flag, read as German F
+r04	formula	4	$\mathfrak{A} \to \overline{\mathfrak{F}}$	75	same two letters, bar above the second
+r09	formula	3	$a \varepsilon b, a = b$	92	two formulas with a comma between
+r10	formula	1	$a = a$	95	second a blotted
+r11	formula	3	$a \neq a$	95	equals sign crossed through
+r12	formula	1	$a = b \& a = c \to b = c$	93	upper of the two lines in the frame
+r12	insert	after 1	$a = b \& a \varepsilon c \to b \varepsilon c$	92	second line in the same frame; epsilon written over an equals sign at the end
+r13	formula	1	$b = c \& a \varepsilon b \to a \varepsilon c$	90	first letter heavily blotted, tall loop of b visible
+r15	formula	2	$(a)$	95	a in round brackets
+r15	formula	3	$M + (a)$	55	between quotation marks; capital M with initial loop as in the Latin A of this page; could not tell for certain whether Latin or German
+r20	formula	1	$(Ex)(y)(y \varepsilon x \sim y \varepsilon a \& A(y))$	93	clear; capital A in the Latin script with cross-bar
+r21	new	after r21:0	existenz	35	outline at the left margin before the row, outside the frame and seen only on the overview; the word itself is uncertain
+r22	formula	1	$(Ex)(x \varepsilon a) \to (Ex)(y)[(y \varepsilon x) \sim (u)(u \varepsilon a \to y \varepsilon u)]$	92	clear
+r24	formula	1	$(Ex) A(x) \to (Ex)(y)[(y \varepsilon x) \sim (u)(A(u) \to y \varepsilon u)]$	88	the first bracket (Ex) lies left of the frame, visible on the overview at the lower edge of the page

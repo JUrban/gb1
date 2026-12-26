@@ -1,0 +1,7 @@
+r05	formula	4	$\mathfrak{A} \& \mathfrak{B}, \mathfrak{A} \lor \mathfrak{B}$	93	
+r05	insert	after 4	$\overline{\overline{A}}$	92	no mark; Latin A with two bars
+r05	formula	7	$A$	92	Latin A
+r11	formula	4	$\mathfrak{A} \to \mathfrak{B}$	95	
+r11	formula	6	$\overline{\mathfrak{A}} \lor \mathfrak{B}$	94	
+r12	formula	1	$\mathfrak{A} \to \mathfrak{B}$	80	the whole row is struck out twice
+r26	delete	1		90	struck-out item number and shorthand, no formula

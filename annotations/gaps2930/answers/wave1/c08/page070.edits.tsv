@@ -1,0 +1,26 @@
+r01	formula	1	$\mathfrak{A}(a,b,c) \to \mathfrak{B}(a,b,c)$	95	clear
+r02	replace	4	mögen	60	flat bowl (m sign) standing alone after variablen
+r02	replace	8	argumentstellen	45	plural by the preceding den; ending slight
+r02	insert	after 9	$x, y, z$ mögen	75	longhand x,y,z after the comma, then the same flat bowl as word 4, before nicht
+r03	replace	4-5	zunächst	45	one outline only: zu loop with a small wave at its foot
+r03	replace	6	übergehen	68	same outline as page 67 r05; follows können
+r04	formula	1	$(x)\mathfrak{A}(x,b,c) \to x$	75	legible under the line; x written over in the argument, last sign after the arrow uncertain
+r04	struck	1		94	a thick line runs through the whole row
+r05	formula	1	$(z)\mathfrak{A}(a,b,z) \to (z)\mathfrak{B}(a,b,z)$	95	clear
+r06	replace	2	da	80	e-loop with foot, same sign as in r08 at the left
+r06	insert	after 3	wir	45	small raised hook between the two zu-like strokes
+r07	formula	1	$(Ey)(z)\mathfrak{A}(a,y,z) \to (Ey)(z)\mathfrak{B}(a,y,z)$	95	clear
+r08	insert	after 0	von da zu:	85	three small signs and a colon at the left, before the formula
+r08	formula	1	$(x)(Ey)(z)\mathfrak{A}(x,y,z) \to (x)(Ey)(z)\mathfrak{B}(x,y,z)$	95	clear; the upper line in the frame is r07
+r11	insert	after 3	$\mathfrak{A}(a,b,c) \sim \mathfrak{B}(a,b,c)$	95	formula at the right half of the row
+r14	formula	1	$(x)(Ey)(z)\mathfrak{A}(x,y,z) \sim (x)(Ey)(z)\mathfrak{B}(x,y,z)$	95	clear
+r15	replace	1	identische	60	same outline as identische in r12
+r15	move	1	after r16:4	85	written above r16, an insertion bracket opens under it before the outline of word 5
+r16	replace	5	umformungen	72	long outline, same as umformung in r17 with an added ending below
+r17	struck	4		80	a scribbled-out blot, no formula
+r17	replace	11	?	25	long outline beginning with a crossed stroke, ending in a wave, then a question mark; not read
+r18	replace	3	haben	72	hook followed by the wir sign
+r18	replace	7	heisst	75	same two signs as das heisst in r16
+r19	replace	4	zusammen	72	zu-type stroke with small loop after sachlich, before mit
+r19	struck	10		85	about three small words with two lines drawn through them, no formula
+r19	insert	after 12	lässt	70	small l-like outline at the line end after begriff

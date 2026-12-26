@@ -1,0 +1,15 @@
+r03	formula	1	$a_0 \dots a_{k-1} \to a_k$	96	longhand at the row start, dots, index k-1, arrow
+r03	formula	5	$a_0 \dots a_{k-1}$	96	longhand at the row end, index k-1, no arrow
+r06	formula	1	$a_0 a_1 a_2 a_3 a_4 \to a_5$	96	five a with indices 0 to 4, arrow, a with index 5
+r10	replace	1	betreffende	85	tall outline with a y-shaped part above and a small loop part below, the same outline the expert reads as betreffenden on page 45 r04
+r10	formula	2	$a_k$	96	a with index k
+r10	replace	3	zur	45	zu stroke with a small hook at the end, same sign as in r02 (read zur) and r04 (read dieser); not the plain sign for der
+r10	formula	9	$k \geq 6$	93	k, greater sign with bars below, 6
+r10	delete	10		85	no outline between the formula and the sign for sind; the i seems to be a leftover of the formula
+r16	formula	1	$a_{\frac{p}{q}} \to a_{\frac{p'}{q'}}$	95	a with a fraction as index, arrow, a with fraction p' over q'
+r16	insert	after 1	für	85	long slanting stroke after the formula
+r16	insert	after 1	$\frac{p}{q} < \frac{p'}{q'}$	95	two fractions with a less sign
+r16	insert	after 1	also	70	loop with a long sweep to the right, after the formula
+r16	insert	after 1	zb	85	zu stroke and small b hook at the row end
+r17	formula	1	$a_{\frac{3}{4}} \to a$	92	a with index 3/4, arrow, a; the index 7/8 of the second a is framed separately as r18
+r18	formula	1	$\frac{7}{8}$	88	fraction, 7 with cross-stroke over 8; it is the index of the last a of r17

@@ -1,0 +1,15 @@
+r11	formula	1	$\mathfrak{S} \to \mathfrak{T}, \overline{\mathfrak{T}}$	93	German S as in r08, arrow, German T; comma; T under a bar
+r11	formula	8	$\overline{\mathfrak{S}}$	94	S under a bar, then full stop
+r12	formula	5	$(A \to B) \& \overline{B} \to \overline{A}$	97	Latin letters, bars over the second B and the last A
+r21	formula	1	$\mathfrak{S}_1: \Delta$	93	S with index 1, colon, small triangle
+r21	replace	3	spitzwinklig $\mathfrak{S}_1 \to \mathfrak{T}$	92	same outline as spitzwinklig in r16 and r19; at the right S_1, arrow, T
+r22	formula	1	$\mathfrak{S}_2: \Delta$	93	S with index 2, colon, small triangle
+r22	replace	3-4	stumpfwinklig	90	one outline, the same as in r17 (first part, then the winklig part as in r21 and r23)
+r22	formula	5	$\mathfrak{S}_2 \to \mathfrak{T}$	94	S with index 2, arrow, T
+r23	formula	1	$\mathfrak{S}_3: \Delta$	92	S with index 3 (small open hook), colon, small triangle
+r23	formula	4	$\mathfrak{S}_3 \to \mathfrak{T}$	94	S with index 3, arrow, T
+r24	formula	1	$\mathfrak{T}:$	92	German T and colon
+r24	replace	5	dreiecks	80	outline like Dreieck in r16 to r19, directly before the triangle sign; the genitive is only from the preceding des
+r24	insert	after 5	$\Delta$	92	small triangle between word 5 and schneiden
+r24	replace	8-9	in einem punkt	85	one joined outline with a long hook below the line, the same as at the end of r16 and r20
+r24	formula	10	$\frac{\mathfrak{S}_1 \vee \mathfrak{S}_2 \vee \mathfrak{S}_3}{\mathfrak{T}}$	92	three S with indices joined by vee over a horizontal rule, T under it

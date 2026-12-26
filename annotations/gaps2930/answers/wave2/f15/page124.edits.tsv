@@ -1,0 +1,14 @@
+r01	formula	1	$Ord A(x,y) = (x) \overline{A(x,x)} \& Trans_{x,y} A(x,y)$	85	Ord lies left of the frame; small blot before A omitted; a lone \& stands below the line, not typed
+r02	formula	1	$\mathfrak{S}(B, C; A)$	70	first letter like the German S of the sheets; could be another capital (F, J)
+r03	formula	1	$B$	92	struck sign before it omitted
+r03	formula	2	$C$	92	
+r03	formula	8	$A$	93	
+r05	formula	1	$\& (x)(y)(x = y \lor A(x,y) \lor A(y,x))$	88	A written heavily over Y both times
+r06	formula	1	$\sim Ord_{x,y} A(x,y) \& (Ex) B(x) \& (Ex) C(x) \& (x)(B(x) \sim \overline{C(x)})$	87	r05 is inserted at the notch after A(x,y); last bracket at the right edge
+r07	formula	1	$\& (x)(y)(B(x) \& C(y) \to A(x,y)) \& (x)(y)(C(x) \& A(x,y)$	90	continues in r08
+r08	formula	1	$\to C(y))$	95	
+r10	formula	1	$(EY)[Ord_{x,y} Y(x,y) \& (x)(Ey) Y(x,y)]$	92	first Y overwritten
+r12	formula	1	$(EY)(Umkeind_{x,y} Y(x,y) \& (x)(Ey) Y(x,y)$	88	Umkeind written as one word
+r13	formula	1	$\& (Ey)(x) \overline{Y(x,y)})$	93	circled cross after it is a reference mark, not typed
+r17	formula	2	$(x)(y)(u)(v)(Y(x,u) \& Y(y,u) \& Y(v,x) \to Y(v,y))$	92	
+r23	formula	1	$<$	80	sign between the quotation marks

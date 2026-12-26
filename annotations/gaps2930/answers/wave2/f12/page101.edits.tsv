@@ -1,0 +1,6 @@
+r01	formula	8	$(Ex)(y)$	94	
+r06	formula	1	$A(x,x), A(y,y), B(x,x), B(y,y)$	92	A and B taken as Latin script (A could be \mathfrak{A})
+r10	formula	1	$(Ex)(y)(A(x,x) \lor \overline{A(y,y)} \lor A(x,y) \lor \overline{A(y,x)}$	90	outer bracket stays open and closes in r11; A could be \mathfrak{A}
+r11	formula	1	$\& B(x,x) \lor \overline{B(y,y)} \lor B(x,y) \lor \overline{B(y,x)}).$	82	third and fourth letters are written over (A and B on top of each other), B taken as the correction
+r14	formula	1	$[(Ex)(Ey)(A(x) \& A(y) \& x \neq y) \to (z) A(z)]$	85	(z) added above the line; a blotted-out group after (Ey) left out
+r17	formula	1	$(x)(Ey)(A(x) \& A(y) \to x = y)$	92	struck A(y) before the bracket left out; A could be \mathfrak{A}

@@ -1,0 +1,159 @@
+{
+ "page": 87,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "03": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A_{r1}, A_{r2}, \\dots A_{r,r}$ falsch. $r < k$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A_{r1}, A_{r2}, \\dots A_{r,r}$",
+    "$r < k$"
+   ]
+  },
+  "04": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "[$A_{rs}$?] wahr. ohne Beschränkung der Allgemeinheit sei [$s = r+1$?]",
+   "formulas": 2,
+   "doubtful_formulas": 2,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    null,
+    null
+   ]
+  },
+  "05": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A_{r\\,r+1}$ wahr. nun ergibt sich",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A_{r\\,r+1}$"
+   ]
+  },
+  "06": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A_{r+1,r}$ falsch",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A_{r+1,r}$"
+   ]
+  },
+  "07": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A_{r+1,r-1}$ falsch; denn sonst hätten wir, da",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A_{r+1,r-1}$"
+   ]
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{A_{r+1,r-1}} \\vee \\overline{A_{r-1,r}} \\vee A_{r+1,r}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": ", die Konsequenz, dass $A_{r+1,r}$ wahr wäre.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A_{r+1,r}$"
+   ]
+  },
+  "13": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A_{r+1,r-2}$ falsch, weil sonst $A_{r+1,r-1}$ wahr sein müsste usw.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A_{r+1,r-2}$",
+    "$A_{r+1,r-1}$"
+   ]
+  },
+  "14": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "wir finden also [$A_{r+1,1}, A_{r+1,2}, \\dots$?], [$A_{r+1,r+1}$?] falsch.",
+   "formulas": 2,
+   "doubtful_formulas": 2,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    null,
+    null
+   ]
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "endlich ergibt sich: $A_{k,1}, \\dots, A_{kk}$ falsch, entgegen unserer Annahme.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A_{k,1}, \\dots, A_{kk}$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l03 | formula read | 1 | $A_{r1}, A_{r2}, \\dots A_{r,r}$ | 92 | Latin script A three times; indices r1, r2, then dots, then r,r with comma | applied |",
+  "| l03 | formula read | 3 | $r < k$ | 90 | r, angle, k (k thickly written), full stop | applied |",
+  "| l04 | formula read | 1 | $A_{rs}$ | 85 | index r followed by a thickened s | applied |",
+  "| l04 | formula read | 8 | $s = r+1$ | 90 | s, equals sign, r+1, full stop | applied |",
+  "| l05 | formula read | 1 | $A_{r\\,r+1}$ | 90 | index r and r+1, no comma visible; the blot after \"wahr.\" is struck out | applied |",
+  "| l06 | formula read | 1 | $A_{r+1,r}$ | 93 | index r+1, comma, r | applied |",
+  "| l07 | formula read | 1 | $A_{r+1,r-1}$ | 93 | index r+1, comma, r-1; the bar below belongs to r09 | applied |",
+  "| l09 | formula read | 1 | $\\overline{A_{r+1,r-1}} \\vee \\overline{A_{r-1,r}} \\vee A_{r+1,r}$ | 90 | long bars over the first two members (frame r08), none over the third; second index has a minus | applied |",
+  "| l11 | formula read | 5 | $A_{r+1,r}$ | 93 | index r+1, comma, r | applied |",
+  "| l13 | formula read | 1 | $A_{r+1,r-2}$ | 92 | index r+1, comma, r-2 | applied |",
+  "| l13 | formula read | 5 | $A_{r+1,r-1}$ | 90 | index r+1, comma, r-1 | applied |",
+  "| l14 | formula read | 4 | $A_{r+1,1}, A_{r+1,2}, \\dots$ | 90 | two members with indices r+1,1 and r+1,2, then dashes for dots | applied |",
+  "| l14 | formula read | 6 | $A_{r+1,r+1}$ | 92 | index r+1, comma, r+1 | applied |",
+  "| l15 | formula read | 4 | $A_{k,1}, \\dots, A_{kk}$ | 92 | index k,1, dots, then index kk without comma; the sign before \"endlich\" is struck out | applied |"
+ ],
+ "counts": {
+  "applied": 14
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 13 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 9; the other 4 are printed as doubtful in the running text, and the second reading is given here.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l04 | $A_{rs}$ | $A_{r\\sigma}$ |",
+  "| l04 | $s = r+1$ | $\\sigma = r+1$ |",
+  "| l14 | $A_{r+1,1}, A_{r+1,2}, \\dots$ | $A_{r+1,1}$ |",
+  "| l14 | $A_{r+1,r+1}$ | $A_{r+1,2}, \\dots, A_{r+1,r+1}$ |",
+  ""
+ ]
+}

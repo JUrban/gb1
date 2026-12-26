@@ -1,0 +1,10 @@
+r01	formula	1	$\mathfrak{A}(x,u,v)$	85	small line above, tied by a caret stroke; letter is the German-hand A
+r03	formula	1	$(Ex)(u)(v)(Ey)(Ez)(w) \mathfrak{B}(x,u,v,y,z,w)$	92	a crossed-out stroke before B left out
+r05	formula	1	$(x)(u)(v)((Ey)(Ez)(w) \mathfrak{B}(x,u,v,y,z,w) \to A(x,u,v))$	88	A looks like the Latin-script A of the sheets (could be \mathfrak{A}); B looks German
+r06	formula	1	$\to (Ex)(u)(v) A(x,u,v)$	88	A could be \mathfrak{A}
+r08	formula	1	$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(\mathfrak{B}(x,\dots,w) \& \overline{A(x,u,v)})$	88	bar reaches from A to the end of its arguments; A could be \mathfrak{A}
+r09	formula	1	$\lor (Ex)(u_1)(v_1) A(x,u_1,v_1)$	87	a large caret-like mark above (u_1)(v_1) not typed
+r10	formula	1	$(Ex)(Eu)(Ev)(Ey)(Ez)(w)(u_1)(v_1)((\mathfrak{B}(\dots w) \& \overline{A(\dots)}) \lor A(x,u_1,v_1))$	75	doubled outer bracket is heavy; the end runs downhill and the last bracket is at the frame edge
+r12	formula	1	$(Ex)(Ey)(u)(v)(Ez)(w) \mathfrak{B}(x,u,v,y,z,w)$	93	a crossed-out stroke before (Ez) left out
+r14	formula	1	$(Ex)(Ey)(Eu)(Ev)(Ez)(w)(u_1)(v_1) \{ (\mathfrak{B}(x,u,v,y,z,w)$	85	brace and round bracket crowded before B
+r17	formula	1	$\& \overline{A(x,y,u,v)}) \lor (A x,y,u_1,v_1) \}$	82	no bracket seen after the second A; A could be \mathfrak{A}

@@ -1,0 +1,31 @@
+r06	formula	1	$(x)(A(x) \& B(x)) \sim ((x) A(x) \& (x) B(x))$	94	second (x) after the & small and cramped
+r07	formula	1	$A(a) \& B(a) \to A(a)$	94	a (x) at the beginning of the line is crossed out and left out
+r09	formula	1	$(x)(A(x) \& B(x)) \to (x) A(x)$	94	middle line of the frame; the lines above and below are r07, r10 and r11; brace at the right
+r10	formula	2	$(x)(A(x) \& B(x)) \to (x) B(x)$	94	clear; long line underneath
+r11	formula	1	$(x)(A(x) \& B(x)) \to (x) A(x) \& (x) B(x)$	94	below the line
+r13	formula	1	$A(a) \to (B(a) \to (A(a) \& B(a)))$	93	the & is written over a blot
+r14	formula	1	$(x) A(x) \to A(a)$	88	right-hand column, small and thick
+r15	formula	1	$(x) A(x) \to A(a)$	94	left column; line underneath
+r16	formula	1	$(x) A(x) \to (B(a) \to A(a) \& B(a))$	94	left of the dividing curve
+r16	insert	after 1	$(x) B(x) \to B(a)$	88	right-hand column, same height, right of the dividing curve; continues r14
+r17	formula	1	$B(a) \to ((x) A(x) \to A(a) \& B(a))$	93	the frame covers many lines; this is the one line of the left column that has no frame of its own, between r16 and r19
+r17	insert	after 1	$(x) A(x) \& (x) B(x)$	84	right-hand column at the same height, right of the dividing curve; goes on in r18; the second (x) is written over
+r18	formula	1	$\to A(a) \& B(a)$	88	right-hand column, begins with the arrow
+r19	formula	1	$(x) B(x) \to B(a)$	94	clear; line underneath
+r20	formula	1	$\to (x)(A(x) \& B(x))$	86	right-hand column; the arrow stands left of the frame, on the dividing curve (seen in r17_b)
+r22	formula	1	$(x) B(x) \to ((x) A(x) \to A a \& B a)$	92	the last two a are written without brackets
+r23	formula	1	$\to (x) A(x) \to (x)(A(x) \& B(x))$	93	begins with an arrow, under r22; the x in the first A(x) is written over
+r23	replace	4	?	30	right-hand column: the last outline begins with a tall looped sign like the third sign of r08, not with the dot and hook that the word has elsewhere (page 72 r10); not read
+r24	formula	1	$(x) A(x) \& (x) B(x) \to (x)(A(x) \& B(x))$	94	clear
+r25	formula	1	$A(a) \vee B(a) \to (Ex) A(x) \vee (Ex) B(x)$	94	(x) A(x) at the left is crossed out with two lines and left out
+r26	formula	1	$(Ex)(A(x) \vee B(x)) \to (Ex) A(x) \vee (Ex) B(x)$	94	clear
+r27	formula	1	$A(a) \to A(a) \vee B(a)$	94	large angular opening bracket before it; it closes at the end of r30 and is not part of the formula
+r28	formula	1	$(Ex) A(x) \to (Ex)(A(x) \vee B(x))$	94	the line between r27 and r29; the others in the frame have their own frames
+r29	formula	1	$(Ex) B(x) \to (Ex)(A(x) \vee B(x))$	93	the last B is drawn almost like a D
+r30	formula	1	$(Ex) A(x) \vee (Ex) B(x) \to (Ex)(A(x) \vee B(x))$	94	angular closing bracket after it belongs to the one at r27
+r33	move	1-2	after r31:2	85	the two outlines stand below the line; a stroke above them runs up into the gap between words 2 and 3 of r31
+r31	move	7-8	after r34:10	40	boxed words at the right; the line closing the box runs down to the end of r34
+r32	move	1	after r34:10	40	last word of the same box, see r31 words 7-8
+r34	formula	6	$(x)$	94	clear
+r34	formula	8	$\vee$	93	after a blotted-out sign
+r34	insert	after 8	$(Ex)$ mit $\&$	93	after a comma: (Ex), the same outline as word 7, and &, before the outline of word 9

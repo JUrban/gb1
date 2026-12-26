@@ -1,0 +1,15 @@
+r02	formula	1	$(\alpha \vee A \vee B \vee C) \& (\beta \vee A \vee \overline{B} \vee C)$	95	alpha and beta, bar over the second B; a small sign above the alpha is scribbled out
+r03	formula	1	$\& (\gamma \vee - -) - \& (\zeta \vee \overline{A} \vee \overline{B} \vee \overline{C})$	87	two dashes in the first bracket, a short dash after it; zeta, bars over all three letters
+r04	formula	1	$\varphi(f, f, f) = \alpha$	92	the letter before phi is struck out
+r05	formula	1	$\varphi(f, w, f) = \beta$	92	second line of the braced group (the top line in the frame is r04); large closing brace to the right of all lines
+r05	replace	6	in der	70	same joined sign as at the head of page013 r12 (in der tat), longer than the simple sign for der
+r06	formula	1	$\vdots$ $\varphi(w, w, w) = \zeta$	90	three dots one below the other, then the last line of the braced group
+r06	replace	7	mit dem	45	the sign for mit carries a small hook at its upper right end, like in dem on page018 r10; suspicion only
+r07	insert	after 0	„$f$“	82	a letter f as in r04 and r05 between two small double marks (low before, high after), before the last outline
+r08	formula	1	$\varphi(A, B, C) : \psi_1(B, C) \vee A \& \psi_2(B, C) \vee \overline{A}$	92	a sign before the colon is scribbled out; no brackets around the two disjunctions
+r09	formula	1	$\varphi(f, B, C) = \psi_1(B, C)$	94	f written against the opening bracket
+r10	formula	1	$\varphi(w, B, C) = \psi_2(B, C)$	95	as written
+r15	formula	1	$(A \to B) \to (\overline{B} \to \overline{A})$	96	Latin letters, two bars
+r16	formula	1	$(\mathfrak{S} \to \mathfrak{T}) \to (\overline{\mathfrak{T}} \to \overline{\mathfrak{S}})$	95	German S and T, two bars
+r17	formula	1	$\frac{\mathfrak{S} \to \mathfrak{T}}{\overline{\mathfrak{T}} \to \overline{\mathfrak{S}}}$	94	horizontal rule between the two lines
+r18	formula	1	$\frac{\overline{\mathfrak{T}}}{\overline{\mathfrak{S}}}$.	94	horizontal rule, both letters barred, full stop

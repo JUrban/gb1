@@ -1,0 +1,73 @@
+{
+ "page": 83,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "08": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$((y)A(1,y) \\vee (y)A(2,y)) \\to ((Ex)A(x,1) \\& (Ex)A(x,2))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(A_{11} \\& A_{12}) \\vee (A_{21} \\& A_{22}) \\to (A_{11} \\vee A_{21}) \\& (A_{12} \\vee A_{22})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{(x)}A(x) \\sim (Ex)\\overline{A(x)}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{A_1 \\& A_2} \\sim \\overline{A_1} \\vee \\overline{A_2}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(A \\vee B(x)) \\sim A \\vee (x)B(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$(A \\vee B_1) \\& (A \\vee B_2) \\sim A \\vee (B_1 \\& B_2)$ usw.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(A \\vee B_1) \\& (A \\vee B_2) \\sim A \\vee (B_1 \\& B_2)$"
+   ],
+   "words_changed": false
+  }
+ },
+ "differences": [],
+ "collation": [],
+ "counts": {
+  "applied": 7
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 6 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 6.",
+  ""
+ ]
+}

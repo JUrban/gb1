@@ -1,0 +1,8 @@
+r02	formula	1	$a_0 \to a_1$	96	the bracket after it holds shorthand and a 1, not typed
+r03	formula	1	$a_0 a_1 \to a_{\frac{1}{2}}, a_{\frac{1}{2}} \to a_1$	96	
+r04	formula	1	$a_0 a_{\frac{1}{2}} \to a_{\frac{1}{4}}, a_{\frac{1}{4}} \to a_{\frac{1}{2}}, a_{\frac{1}{2}} a_1 \to a_{\frac{3}{4}}, a_{\frac{3}{4}} \to a_1$	94	small fraction indices
+r06	formula	1	$a_0 a_{\frac{1}{4}} \to a_{\frac{1}{8}}, a_{\frac{1}{8}} \to a_{\frac{1}{4}}, a_{\frac{1}{4}} a_{\frac{1}{2}} \to a_{\frac{3}{8}}, a_{\frac{3}{8}} \to a_{\frac{1}{2}}$	92	small fraction indices
+r07	formula	1	$a_{\frac{1}{2}} a_{\frac{3}{4}} \to a_{\frac{5}{8}}, a_{\frac{5}{8}} \to a_{\frac{3}{4}}, a_{\frac{3}{4}} a_1 \to a_{\frac{7}{8}}, a_{\frac{7}{8}} \to a_1$	85	denominators 4 and 8 are blotted and alike, esp. the second index of the first pair (4 or 8)
+r08	delete	1		90	not a formula: a long dash followed by short dashes (and so on)
+r16	formula	1	$A \to A \vee B$	88	struck through by the large crosses; a further A v B below it, struck by two horizontal lines, not typed
+r25	formula	5	$B \vee C \to \{(B \to A) \to ((C \to A) \to A))\}$	78	the brace before B seems written over or together with a round bracket; closing brackets typed as on paper

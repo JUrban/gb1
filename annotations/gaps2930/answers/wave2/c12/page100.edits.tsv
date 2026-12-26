@@ -1,0 +1,6 @@
+r02	formula	3	$\Phi(a,b,c), \Psi(a,b), X(a)$	87	a struck small sign after Psi(a,b); third letter a capital chi, typed X
+r04	formula	2	$\Phi_1(k,l,m), \Psi_1(k,l), X_1(k)$	88	index 1 at each letter; capital chi typed X
+r08	formula	1	$\Phi_1, \Psi_1, X_1$	90	index 1 at each letter
+r17	formula	8	$P, Q, \dots, T$	90	Latin letters
+r18	formula	4	$k$	92	letter k, full stop after it; a blotted sign before the next word
+r18	formula	8	$\Phi, \Psi, \dots, \Omega$	92	Greek capitals

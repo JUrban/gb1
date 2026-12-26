@@ -1,0 +1,335 @@
+{
+ "page": 36,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$r s \\to u$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b \\to r$ $s t \\to v$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "05": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$b c d \\to s$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$u v \\to w$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "08": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$c d \\to t$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$r s t \\to w$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$r s t \\to w$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to w$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "13": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "dessen $a b \\to r$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$a b \\to r$"
+   ],
+   "words_changed": false
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to a$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to b$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$b c d \\to s$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b \\to r$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "19": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$r s \\to u$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "21": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to r$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "22": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to u$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "23": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to b$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "24": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$b c d \\to s$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "25": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to c$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "26": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$c d \\to t$?] [$a b c d \\to d$?]",
+   "formulas": 2,
+   "doubtful_formulas": 2,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "27": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$s t \\to v$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "28": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$b c d \\to s$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "30": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$b c d \\to v$ $a b c d \\to s$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "31": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to u$ $a b c d \\to c$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "32": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$a b c d \\to d$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "33": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$b c d \\to v$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "34": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$c d \\to t$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "36": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$u v \\to w$ $a b c d \\to t$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "38": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to w$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "39": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to s$ $s t \\to v$ ~~[$a b c d \\to r$?]~~",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "40": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to v$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "41": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to r$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "42": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to s$ $r s \\to u$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "43": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to u$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "45": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a b c d \\to v$ $u v \\to w$ $a b c d \\to w$.",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [],
+ "counts": {
+  "applied": 39,
+  "doubt only, not applied": 2
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 44 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 44.",
+  ""
+ ]
+}

@@ -1,0 +1,14 @@
+r02	formula	1	$a_0 \to a_k$ : $a_{k+1} \to a_k$	92	two formulas, a colon after the first
+r03	formula	3	$k = 1, 2, 3, \dots$	94	six dashes at the end
+r07	formula	1	1) $a_{k+n} \to a_k$	88	number with bracket, then the formula; index n blotted
+r13	formula	2	$a_0 \to a_{k+l}, a_{k+l} \to a_k$	88	l in the second index is blotted
+r14	replace	3	also	55	loop with a long tail rising to the right, as in the sample of also; the outline read allein on page 35 r18 has a wavy falling tail
+r14	formula	8	$a_{k+1} \to a_k$	93	clear longhand, read sign for sign
+r14	insert	after 8	$k = 1, 2, \dots$	92	at the right edge, slanting down, after the formula
+r19	formula	1	$a_0 \to a_1$	95	clear longhand, read sign for sign
+r20	formula	1	$a_{k+1} \to a_k$	94	clear longhand, read sign for sign
+r21	formula	1	$a_0 a_1 \to a_2$	88	the first index is blotted, taken as 0
+r22	delete	1		70	nothing stands before the formula; the row begins with a_0
+r22	formula	2	$a_0 \dots a_{k-1} \to a_k$	72	the second index is overwritten after k; short dashes stand above a_0 and above the end of the dots, not typed
+r22	insert	after 2	usw	30	one shorthand sign after the formula: an s or 8-shaped loop running into an arch; word uncertain
+r22	insert	after 2	$k = 1, 2, \dots$	92	at the right, under the formula of r20, four dots

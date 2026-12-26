@@ -1,0 +1,114 @@
+{
+ "page": 114,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "08": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "und kommt $A$ nur an der Argumentstelle vor, so können wir die Formel",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A$"
+   ]
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{A} \\to (X) \\mathfrak{B}(X)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "aufstellen. Umkehrung: aus $\\mathfrak{A} \\to (X) \\mathfrak{B}(X)$ können wir $\\mathfrak{A} \\to \\mathfrak{B}(A)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\mathfrak{A} \\to (X) \\mathfrak{B}(X)$",
+    "$\\mathfrak{A} \\to \\mathfrak{B}(A)$"
+   ]
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "nächste Anwendung: ist $\\mathfrak{A}(A)$ eine Formel, so haben wir",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\mathfrak{A}(A)$"
+   ]
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(X) \\mathfrak{A}(X) \\to (X) \\mathfrak{A}(X)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "hieraus entnehmen wir: $(X) \\mathfrak{A}(X) \\to \\mathfrak{A}(A)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(X) \\mathfrak{A}(X) \\to \\mathfrak{A}(A)$"
+   ]
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "ebenso entnehmen wir aus $(EX) \\mathfrak{A}(X) \\to (EX) \\mathfrak{A}(X)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(EX) \\mathfrak{A}(X) \\to (EX) \\mathfrak{A}(X)$"
+   ]
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{A}(A) \\to (EX) \\mathfrak{A}(X)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l08 | formula read | 3 | $A$ | 93 | Latin script A | applied |",
+  "| l09 | formula read | 1 | $\\mathfrak{A} \\to (X) \\mathfrak{B}(X)$ | 92 | German A and B as on the sheets; X is a large capital | applied |",
+  "| l10 | formula read | 4 | $\\mathfrak{A} \\to (X) \\mathfrak{B}(X)$ | 92 | as r09 | applied |",
+  "| l10 | formula read | 7 | $\\mathfrak{A} \\to \\mathfrak{B}(A)$ | 91 | German A and B, in the bracket Latin script A | applied |",
+  "| l12 | formula read | 4 | $\\mathfrak{A}(A)$ | 92 | German A, in the bracket Latin script A | applied |",
+  "| l13 | formula read | 1 | $(X) \\mathfrak{A}(X) \\to (X) \\mathfrak{A}(X)$ | 91 | a blotted-out sign before the arrow left out | applied |",
+  "| l14 | formula read | 4 | $(X) \\mathfrak{A}(X) \\to \\mathfrak{A}(A)$ | 92 | German A twice, in the last bracket Latin script A | applied |",
+  "| l15 | formula read | 5 | $(EX) \\mathfrak{A}(X) \\to (EX) \\mathfrak{A}(X)$ | 91 | read sign for sign | applied |",
+  "| l16 | formula read | 1 | $\\mathfrak{A}(A) \\to (EX) \\mathfrak{A}(X)$ | 92 | read sign for sign | applied |"
+ ],
+ "counts": {
+  "applied": 9
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 8 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 8.",
+  ""
+ ]
+}

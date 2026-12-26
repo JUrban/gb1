@@ -1,0 +1,71 @@
+{
+ "page": 82,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "01": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "[$(x)A(x) \\to A(a)$?] geht über in [$A \\to A$?].",
+   "formulas": 2,
+   "doubtful_formulas": 2,
+   "marks_left": 0,
+   "at_marks": [
+    null,
+    null
+   ],
+   "words_changed": false
+  },
+  "02": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$\\mathfrak{A} \\to \\mathfrak{B}(a)$ überhaupt keine Veränderung. man erhält also nur",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{A} \\to \\mathfrak{B}(a)$"
+   ],
+   "words_changed": false
+  },
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{A} \\to (x)\\mathfrak{B}(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)A(x) \\vee \\overline{A(a)}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)A(x) \\vee (x)(\\overline{A(x)} \\vee B(x)) \\vee (x)(\\overline{A(x)} \\vee \\overline{B(x)})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [
+  "| l09 | (no word) | ist | 82 |"
+ ],
+ "collation": [],
+ "counts": {
+  "applied": 10,
+  "doubt only, not applied": 2
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 5 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 5.",
+  ""
+ ]
+}

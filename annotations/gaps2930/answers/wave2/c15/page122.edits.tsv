@@ -1,0 +1,16 @@
+r02	formula	1	$(EY)[(x) \overline{Y(x,x)} \& Trans_{x,y} Y(x,y)$	90	two bracketed variables before Trans are struck out
+r03	formula	1	$\& (x)(y)(x = y \vee Y(x,y) \vee Y(y,x))$	93	
+r04	formula	1	$\& (U)(V)[(x)(U(x) \sim \overline{V(x)}) \& (Ex) U(x) \& (Ex) V(x)$	82	U drawn like the U of the longhand abbreviation Umk., so typed plain; the German U of the sheets looks alike; blot after (x)
+r05	formula	1	$\& (x)(y)(U(x) \& V(y) \to Y(x,y)) \& (x)(y)(V(x) \& Y(x,y) \to V(y))$	82	letters as in r04; the last V(y) written over something
+r06	formula	1	$\to (Ex)(y)(Y(x,y) \sim V(y)) \& (Ey)(x)(Y(x,y) \sim U(x))]$	83	letters as in r04
+r07	formula	4	$(x)(Ey) Y(x,y)$	95	
+r11	formula	1	$(EY)(\mathfrak{F}_{xy} Y(x,y) \& \mathfrak{F}_{(x,y)} Y(y,x)$	66	the beginning (EY)( stands left of the frame; the last term, & (x) and a barred Y, is scribbled out; F as on page 121
+r11	struck	1		85	a large cross over r11 to r15 cancels the whole formula
+r12	formula	1	$\& (U)(V)$	82	letters as in r04; line above leads from the end of r11 to this row
+r12	struck	1		78	inside the large cross over r11 to r15
+r13	formula	1	$[(Ex) U(x) \& (Ex) V(x) \& (x)(U(x) \sim \overline{V(x)})$	83	letters as in r04
+r13	struck	1		85	both arms of the large cross go through it
+r14	formula	1	$\to (Ex)(Ey)\{Y(x,y) \& [(U(x) \& V(y)) \vee (V(x) \& U(y))]\}$	70	the frame holds only the middle of the line, which begins at the left with the arrow; closing brackets scribbled over
+r14	struck	1		93	long level lines through the whole line, written anew in r15
+r15	formula	1	$\to (Ex)(Ey)\{Y(x,y) \& \{(U(x) \& V(y)) \vee (V(x) \& U(y))\}\}])$	76	the bracket after Ex is run together with the next one; the kind of the inner brackets is not certain
+r15	struck	1		85	both arms of the large cross go through it

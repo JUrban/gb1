@@ -1,0 +1,55 @@
+r01	formula	2	$a, e, i, o$	95	
+r03	formula	1	$\overline{M} \to P$	93	
+r04	formula	4	$P$	90	
+r04	formula	6	$\overline{P}$	90	
+r04	insert	after 9	$a, a, a$	92	at the right end; roman I at the left is item numbering; struck writing left out
+r06	formula	1	$e, a, e$	94	
+r07	insert	after 5	$P$	80	no mark; small two-stroke sign between P and P-bar is shorthand (or an =, alternative $P = \overline{P}$)
+r07	insert	after 5	$\overline{P}$	80	no mark
+r07	insert	after 8	$a i i$	90	at the right end
+r08	formula	1	$e i o$	93	
+r10	formula	1	$P \to M$	90	inference line below, typed with r11; struck formula at the left left out
+r11	formula	1	$\overline{\overline{M} \to \overline{P}}$	75	upper bar is the inference line
+r11	insert	after 1	$\overline{M} \to \overline{P}$	92	right column
+r12	formula	1	$S \to \overline{M}$	92	inference line below
+r12	insert	after 1	$+(S \& \overline{M})$	90	right column; inference line below
+r13	formula	1	$\overline{S \to \overline{P}}$	80	upper bar over everything is the inference line
+r13	insert	after 1	$\overline{+(S \& \overline{P})}$	80	right column, inference line above
+r14	formula	4	$P \to M$	93	
+r14	insert	after 4	$P \to M$	90	right column
+r15	formula	1	$S \to \overline{M}$	92	
+r16	formula	1	$+(S \& \overline{M})$	88	right column
+r16	insert	after 1	$\overline{S \to \overline{P}}$	80	left column, inference line above
+r16	insert	after 1	$a e e$	93	far right
+r17	formula	1	$\overline{+(S \& \overline{P})}$	80	inference line above
+r17	formula	2	$e a e$	94	
+r18	formula	1	$a o o$	93	
+r19	formula	4	$M$	85	
+r19	insert	after 4	$\overline{M}$	85	after a short shorthand sign (read as word 5)
+r19	formula	11	$e i o$	93	
+r20	insert	after 4	$S$	75	S before the mit sign; the word b in the reading is probably this S
+r20	formula	7	$P$	92	
+r21	insert	after 3	$(\overline{P} \to S)$	92	formula without mark at the right
+r22	delete	1		80	roman numeral III with bars, item number, not a formula
+r23	delete	1		80	same numeral III caught by a second frame
+r24	formula	1	$M \to P$	92	
+r24	insert	after 1	$\overline{M} \to \overline{S}$	88	second premise; brace at the right
+r24	formula	9	$M$	92	
+r24	formula	11	$\overline{M}$	92	
+r25	formula	1	$\overline{S \to P}$	82	inference line above
+r26	formula	1	$M \to P$	94	
+r27	formula	2	$+(M \& S)$	85	opening bracket written over something; inference line below
+r27	formula	6	$P$	90	
+r27	formula	8	$\overline{P}$	90	
+r28	formula	1	$M \to \overline{P}$	93	
+r28	formula	4	$S$	90	
+r28	formula	6	$P$	90	
+r29	formula	1	$\overline{+(S \& P)}$	80	inference line above
+r29	insert	after 1	$+(M \& S)$	88	underlined by the inference line
+r29	insert	after 1	$+(M \& P)$	85	
+r29	insert	after 1	$+(M \& \overline{P})$	88	
+r30	formula	1	$\overline{+(S \& \overline{P})}$	80	inference line above
+r31	formula	1	$M \to S$	90	middle column
+r31	insert	after 1	$\overline{+(S \& P)}$	80	inference line above
+r31	insert	after 1	$M \to S$	90	right column
+r32	formula	1	$\overline{+(S \& \overline{P})}$	80	inference line above

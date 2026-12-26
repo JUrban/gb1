@@ -1,0 +1,169 @@
+{
+ "page": 102,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "00": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A(x), B(x,y)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "02": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$\\mathfrak{A}(A, B, =)$ erfüllbar. dann auch",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\mathfrak{A}(A, B, =)$"
+   ]
+  },
+  "03": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "erfüllbar $\\mathfrak{A}(A, B, I)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\mathfrak{A}(A, B, I)$"
+   ]
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\& (x) I(x,x) \\& (x)(y)(z)(I(x,y) \\& \\dots)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "05": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\& (x)(y)(A(x) \\& I(x,y) \\to A(y))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\& (x)(y)(z)(B(x,y) \\& I(y,z) \\to B(x,z))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\& (x)(y)(z)(B(x,z) \\& I(x,y) \\to B(y,z))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "zwei Individuen $a,b$ zur selben Klasse gehören,",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$a,b$"
+   ]
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "dann und nur dann wenn $I(a,b)$ den Wert wahr hat.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$I(a,b)$"
+   ]
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Frage: warum geht es nicht, einfach die Formel $(x) I(x,x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x) I(x,x)$"
+   ]
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\& (x)(y)(P(x) \\& I(x,y)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "13": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$\\to P(y))$ hinzuzunehmen?",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\to P(y))$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l00 | formula read | 1 | $A(x), B(x,y)$ | 90 | Latin script A and B | applied |",
+  "| l02 | formula read | 1 | $\\mathfrak{A}(A, B, =)$ | 88 | German-hand A outside, Latin A and B inside, equality sign as third | applied |",
+  "| l03 | formula read | 2 | $\\mathfrak{A}(A, B, J)$ | 85 | third letter a Latin capital I or J, typed J | applied |",
+  "| l04 | formula read | 1 | $\\& (x) J(x,x) \\& (x)(y)(z)(J(x,y) \\& \\dots)$ | 86 | strokes and a dot after the second & | applied |",
+  "| l05 | formula read | 1 | $\\& (x)(y)(A(x) \\& J(x,y) \\to A(y))$ | 88 | a struck sign before the arrow; last A thickened | applied |",
+  "| l06 | formula read | 1 | $\\& (x)(y)(z)(B(x,y) \\& J(y,z) \\to B(x,z))$ | 87 | J and the first letter in its bracket overwritten | applied |",
+  "| l07 | formula read | 1 | $\\& (x)(y)(z)(B(x,z) \\& J(x,y) \\to B(y,z))$ | 89 | as written | applied |",
+  "| l09 | formula read | 3 | $a,b$ | 92 | written above the line, stroke down to this place | applied |",
+  "| l10 | formula read | 6 | $J(a,b)$ | 88 | letter runs into the bracket | applied |",
+  "| l11 | formula read | 9 | $(x) J(x,x)$ | 88 | as written | applied |",
+  "| l12 | formula read | 1 | $\\& (x)(y)(P(x) \\& J(x,y)$ | 86 | bracket and P overwritten; large bracket closed in r13 | applied |",
+  "| l13 | formula read | 2 | $\\to P(y))$ | 90 | end of the formula of r12, upper right in the frame | applied |",
+  "| l13 | moved | 2 | after r12:1 | 85 | stands above and to the right of word 1, directly under the end of r12, whose open bracket it closes | applied |"
+ ],
+ "counts": {
+  "applied": 13
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 11 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 3; of the other 8, 8 differ only in a letter that a third look settled (below) and are printed plain, 0 are printed as doubtful in the running text; the second reading is given here.",
+  "",
+  "| row | first reading | second reading | third look at one letter |",
+  "|---|---|---|---|",
+  "| l03 | $\\mathfrak{A}(A, B, J)$ | $\\mathfrak{A}(A,B,I)$ | `J` or `I`: `I`, printed so; no other difference |",
+  "| l04 | $\\& (x) J(x,x) \\& (x)(y)(z)(J(x,y) \\& \\dots)$ | $\\& (x) I(x,x) \\& (x)(y)(z)(I(x,y) \\& \\dots)$ | `J` or `I`: `I`, printed so; no other difference |",
+  "| l05 | $\\& (x)(y)(A(x) \\& J(x,y) \\to A(y))$ | $\\& (x)(y)(A(x) \\& I(x,y) \\to A(y))$ | `J` or `I`: `I`, printed so; no other difference |",
+  "| l06 | $\\& (x)(y)(z)(B(x,y) \\& J(y,z) \\to B(x,z))$ | $\\& (x)(y)(z)(B(x,y) \\& I(y,z) \\to B(x,z))$ | `J` or `I`: `I`, printed so; no other difference |",
+  "| l07 | $\\& (x)(y)(z)(B(x,z) \\& J(x,y) \\to B(y,z))$ | $\\& (x)(y)(z)(B(x,z) \\& I(x,y) \\to B(y,z))$ | `J` or `I`: `I`, printed so; no other difference |",
+  "| l10 | $J(a,b)$ | $I(a,b)$ | `J` or `I`: `I`, printed so; no other difference |",
+  "| l11 | $(x) J(x,x)$ | $(x) I(x,x)$ | `J` or `I`: `I`, printed so; no other difference |",
+  "| l12 | $\\& (x)(y)(P(x) \\& J(x,y)$ | $\\& (x)(y)(P(x) \\& I(x,y)$ | `J` or `I`: `I`, printed so; no other difference |",
+  "",
+  "*Third look* (claude-opus-5-6; `scripts/ms1927/letters.py`): the two readings have `J` and `I` at 9 places of this page.  A judge was shown the photographs of 8 rows and nothing typed about them, the two candidates without being told whose they are, and rows of other pages where both readers typed each (0 for `J`, 3 for `I`).  Verdict: `I` in 8 of 8 rows; the letter is printed so.",
+  ""
+ ]
+}

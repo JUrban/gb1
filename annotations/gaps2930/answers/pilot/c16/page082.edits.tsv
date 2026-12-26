@@ -1,0 +1,19 @@
+r01	insert	after 0	$(x)A(x) \to A(a)$ geht über in $A \to A$	72	whole row passed over: Latin A formulas; between them three signs: a looped outline (geht?), a small cross stroke (über), a small z-sign (in)
+r02	insert	after 0	$\mathfrak{A} \to \mathfrak{B}(a)$	88	upper of two formulas set one above the other at the left; a written over; German letters
+r02	replace	1	ergibt	25	small bow with a cross stroke, standing at mid-height right of the two formulas; word uncertain
+r02	replace	3	veränderung	55	r-n-d with the ending -ung
+r03	formula	1	$\mathfrak{A} \to (x)\mathfrak{B}(x)$	88	lower of the two formulas; stands before the words of row 2
+r03	move	1	after r02:0	60	written directly under the first formula at the left, both to the left of the words of row 2; follows the formula inserted there
+r04	replace	9	tragweite	60	long outline t-r-g-w-t with rising end, then point and closing square bracket
+r07	formula	1	$(x)A(x) \vee \overline{A(a)}$	95	bar over the whole A(a)
+r09	insert	after 0	ist	82	small z-shaped sign at the left above the row (frame r08), same as at the start of row 11
+r09	replace	1	einzählig	70	same ending as the other 'zählig' outlines of the page, no further ending
+r09	replace	2	aber nicht	93	two signs: the angle 'aber' and the long slanting stroke 'nicht', as in row 11
+r10	formula	1	$(x)A(x) \vee (x)(\overline{A(x)} \vee B(x)) \vee (x)(\overline{A(x)} \vee \overline{B(x)})$	95	Latin letters, three separate bars
+r20	formula	1	$(x)\mathfrak{A}(x)$	82	capital written over, German form as in the row below
+r20	formula	5	$\mathfrak{A}(1) \& \mathfrak{A}(2)$	92	German capitals
+r22	formula	2	$(y)\mathfrak{A}(y)$	90	German capital
+r22	formula	5	$\mathfrak{A}(a)$	92	German capital
+r22	formula	9	$\mathfrak{A}(1)$	92	German capital, 1 written over
+r22	formula	11	$\mathfrak{A}(2)$	90	German capital, 2 written over
+r22	insert	after 11	gesetzt werden	78	next line below, cut by the lower edge of the frame: small tick plus 'setz', then the raised c-sign and a point

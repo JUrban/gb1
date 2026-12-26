@@ -1,0 +1,14 @@
+r14	formula	1	$A(a) \& B \to A(a)$	92	a crossed-out (x) stands before it
+r15	formula	1	$(x) (A(x) \& B) \to (x) A(x)$	93	
+r17	formula	1	$A(a) \& B \to B$	94	large curved stroke at the right is no formula
+r18	formula	3	$(Ex)$	95	
+r19	formula	1	$(x) (A(x) \& B) \to B$	93	
+r21	formula	1	$(x) (A(x) \& B) \to (x) A(x) \& B$	94	
+r22	formula	1	$A(a) \to (B \to A(a) \& B)$	90	
+r22	insert	after 1	$A(a) \to (B \to (Ex) (A(x) \& B))$	70	end runs down the margin: number of closing brackets uncertain; x in A(x) could be a
+r23	formula	1	$(x) A(x) \to A(a)$	92	
+r23	insert	after 1	$(Ex) A(x) \& B \to (Ex) (A(x) \& B)$	68	conclusion stands on a second line under a curved stroke, taken as a divider and not a bar over it
+r25	formula	1	$(x) A(x) \to B \to (A(a) \& B)$	88	long line above is the inference line
+r26	formula	1	$(x) A(x) \to B \to (x) (A(x) \& B)$	92	
+r27	formula	1	$(x) A(x) \& B \to (x) (A(x) \& B)$	94	
+r28	formula	3	$(x) (A(x) \& B) \sim (x) A(x) \& B$	95	

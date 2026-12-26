@@ -1,0 +1,27 @@
+r03	formula	2	$a+b=c$	97	longhand a + b = c after the first outline
+r03	formula	4	$\alpha(a,b,c)$	96	Greek alpha (written over) and bracket with a, b, c after the point
+r04	insert	after 0	$a<c$	93	longhand a < c in quotation marks at the row's start, before the outline framed as r05
+r04	formula	2	$(Ex)\alpha(a,x,c)$	95	(Ex) with alpha tight behind its bracket, then a, x, c
+r05	replace	1	definiert	40	large outline: small loop at the foot, long rising stroke, hook at the top; much too large for the small sign 'der'; exact word uncertain
+r05	move	1	after r04:0	80	frame r05 lies inside r04, between the quoted formula a<c (inserted there) and the sign 'durch'; the word follows that formula
+r06	formula	1	$\alpha(a,b,c) \& \alpha(c,d,r) \& \alpha(b,d,s)$	90	after d a small blotted-out letter; third argument of the middle alpha corrected, struck, r written above it
+r07	insert	after 0	$\to \alpha(a,s,r)$	93	second line in the frame, left of the two outlines; the lines above and below belong to r06, r08, r09
+r07	replace	1-2	assoziatives gesetz	82	two outlines right of the formula: a-s-z with the long f-like end and loop, then small tick plus 'setz'
+r08	insert	after 0	$\alpha(a,b,c) \to \alpha(b,a,c)$	96	longhand formula fills the left two thirds of the row
+r08	replace	1	kommutatives gesetz	82	two outlines: k-m-t with the same long looped end as in the row above, then small tick plus 'setz'
+r09	formula	1	$(x)(y)(Ez)\alpha(x,y,z)$	97	clear longhand
+r10	formula	1	$a<b \& b<c \to a<c$	97	clear longhand, point at the end
+r11	formula	1	$(Ex)\alpha(a,x,b) \& (Ey)\alpha(b,y,c)$	97	clear longhand
+r12	formula	1	$\to (Ez)\alpha(a,z,c)$	97	row begins with the arrow
+r13	formula	1	$\alpha(a,r,b) \& \alpha(b,s,c) \& \alpha(r,s,d)$	94	both b written over
+r14	formula	1	$\to \alpha(a,d,c)$	97	row begins with the arrow
+r15	formula	1	$\alpha(r,s,d) \to \{\alpha(a,r,b) \& \alpha(b,s,c)$	96	curly bracket opened after the arrow, closed in the next row
+r16	formula	1	$\to \alpha(a,d,c)\}$	96	row begins with the arrow, ends with the curly bracket
+r17	replace	1	beiderseits	45	long outline: b with long connecting stroke, loop, small round, high rising end; longer than 'bereits'
+r17	formula	2	$d$	92	single longhand d
+r17	replace	3	binden	50	b-stroke, loop, small n-ending; followed by 'durch (Ez)'
+r17	formula	5	$(Ez)$	96	clear longhand
+r18	formula	1	$(Ez)\alpha(r,s,z)$	96	clear longhand
+r18	formula	4	$(x)(y)(Ez)\alpha(x,y,z)$	92	variable after E is a blotted correction, read as z
+r19	replace	4	das	78	the sign 'durch' has an e-shaped loop joined to its foot, i.e. 'durch das'; no flat 'den' stroke
+r20	formula	1	$(Ez)(\alpha(a,r,b) \& \alpha(b,s,c) \to \alpha(a,z,c))$	96	clear longhand

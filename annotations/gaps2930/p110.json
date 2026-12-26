@@ -1,0 +1,208 @@
+{
+ "page": 110,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "01": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "für $\\Gamma$ - Dinge werden im folgenden immer „ Menge“ für $B$ - Dinge „Paar“ gesagt.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\Gamma$",
+    "$B$"
+   ]
+  },
+  "05": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "3) es gibt die Menge aller Paare $(x,x)$, wo $x$ die",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x,x)$",
+    "$x$"
+   ]
+  },
+  "06": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$A$ und die $B$ - Dinge durchläuft.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A$",
+    "$B$"
+   ]
+  },
+  "07": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "4) es gibt die Menge aller Paare $(x,y)$, wo $x \\varepsilon y$.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x,y)$",
+    "$x \\varepsilon y$"
+   ]
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": ", Menge der vertauschten Paare.) 6) sind $m$ und $n$ Mengen, so gibt es die Menge",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$m$",
+    "$n$"
+   ]
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "aller Paare, wo das erste Element zu $m$, das zweite zu $n$ gehört.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "7) zu jeder Menge von Paaren $((x,y),z)$ gibt es die Menge der Paare $(x,z)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$((x,y),z)$",
+    "$(x,z)$"
+   ]
+  },
+  "13": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "sowie die der Paare $(y,z)$.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(y,z)$"
+   ]
+  },
+  "14": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "[8)?] zu jeder Menge von Paaren $((x,y),z)$ und [irgend?] einer Menge $m$ von Paaren",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$((x,y),z)$",
+    "$m$"
+   ]
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "gibt es die Menge derjenigen $((x,y),z)$, wo $(x,z)$ Element von $m$ ist",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$((x,y),z)$",
+    "$(x,z)$",
+    "$m$"
+   ]
+  },
+  "16": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "sowie die Menge derjenigen „, wo $(y,z)$ Element von [$m$?] ist.",
+   "formulas": 2,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(y,z)$",
+    null
+   ]
+  },
+  "18": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "es gibt eine Menge von Paaren, wo als erste Elemente alle von 0 verschiedenen $A$ - Dinge",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "19": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "9) auftreten, und zwar jedes nur einmal, und wo für jedes Paar $(x,y)$ die Beziehung $y \\varepsilon x$ besteht. [(Auswahl!)?]",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x,y)$",
+    "$y \\varepsilon x$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l01 | formula read | 2 | $\\Gamma$ | 95 | Greek gamma, dash | applied |",
+  "| l01 | formula read | 13 | $B$ | 95 | plain B, dash | applied |",
+  "| l05 | formula read | 8 | $(x,x)$ | 95 | read sign for sign | applied |",
+  "| l05 | formula read | 11 | $x$ | 94 | x; the letters after the word 12 are struck out and stand again in r06 | applied |",
+  "| l06 | formula read | 1 | $A$ | 95 | plain A | applied |",
+  "| l06 | formula read | 4 | $B$ | 95 | plain B, dash | applied |",
+  "| l07 | formula read | 8 | $(x,y)$ | 95 | read sign for sign | applied |",
+  "| l07 | formula read | 11 | $x \\varepsilon y$ | 94 | read sign for sign | applied |",
+  "| l10 | formula read | 8 | $m$ | 92 | Latin small m | applied |",
+  "| l10 | formula read | 10 | $n$ | 92 | Latin small n | applied |",
+  "| l11 | formula read | 8 | $m$ | 92 | Latin small m | applied |",
+  "| l11 | formula read | 12 | $n$ | 92 | Latin small n | applied |",
+  "| l12 | formula read | 7 | $((x,y),z)$ | 94 | read sign for sign | applied |",
+  "| l12 | formula read | 14 | $(x,z)$ | 94 | read sign for sign | applied |",
+  "| l13 | formula read | 5 | $(y,z)$ | 95 | read sign for sign | applied |",
+  "| l14 | formula read | 7 | $((x,y),z)$ | 93 | read sign for sign | applied |",
+  "| l14 | formula read | 12 | $m$ | 90 | m written above a crossed-out letter | applied |",
+  "| l15 | formula read | 6 | $((x,y),z)$ | 94 | read sign for sign | applied |",
+  "| l15 | formula read | 9 | $(x,z)$ | 93 | read sign for sign; after it struck signs, replaced by the words above | applied |",
+  "| l15 | formula read | 12 | $m$ | 90 | m written above a blotted-out letter | applied |",
+  "| l16 | added | after 1 | ? | 25 | a heavily overwritten sign between words 1 and 2, probably cancelled by the writer | doubt only, not applied |",
+  "| l16 | formula read | 8 | $(y,z)$ | 94 | read sign for sign | applied |",
+  "| l16 | formula read | 11 | $m$ | 70 | a letter written over a blot; the same place in r15 has a clear m | applied |",
+  "| l18 | formula read | 15 | $A$ | 94 | plain A | applied |",
+  "| l19 | moved | 1 | after r18:0 | 75 | the number stands at the margin between the two rows, directly under the blotted-out number at the head of r18, and replaces it | applied |",
+  "| l19 | formula read | 13 | $(x,y)$ | 94 | read sign for sign | applied |",
+  "| l19 | formula read | 16 | $y \\varepsilon x$ | 93 | read sign for sign | applied |"
+ ],
+ "counts": {
+  "applied": 26,
+  "doubt only, not applied": 1
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 10 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 10.",
+  ""
+ ]
+}

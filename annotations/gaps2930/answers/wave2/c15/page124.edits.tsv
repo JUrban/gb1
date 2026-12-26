@@ -1,0 +1,17 @@
+r01	formula	1	$Ord A(x,y) = (x) \overline{A(x,x)} \& Trans_{xy} A(x,y)$	85	Ord stands left of the frame; after it a blotted-out sign
+r01	insert	after 1	$\&$	45	single & alone below the (x), an abandoned beginning of the next line
+r02	formula	1	$\mathfrak{S}(B, C; A)$	88	first letter as the German S on the sheets, the others Latin
+r03	formula	1	$B$	90	glued to the opening bracket and quotation mark; a struck word stands before it
+r03	formula	2	$C$	90	Latin C
+r03	replace	6	für die	40	a slanting stroke down with a second hooked sign below it, not the usual y-shaped sign for the word read
+r03	formula	8	$A$	92	Latin A before the closing quotation mark
+r05	formula	1	$\& (x)(y)(x = y \vee A(x,y) \vee A(y,x))$	87	the upper line in the frame, an addition led in with a pointer after A(x,y) in r06; both A thickly written over Y; the lower line is r06
+r06	formula	1	$\sim Ord_{x,y} A(x,y) \& (Ex) B(x) \& (Ex) C(x) \& (x)(B(x) \sim \overline{C(x)})$	86	the addition r05 belongs after A(x,y); the last bracket is cut by the edge of the photograph
+r07	formula	1	$\& (x)(y)(B(x) \& C(y) \to A(x,y)) \& (x)(y)(C(x) \& A(x,y)$	90	continued in r08
+r08	formula	1	$\to C(y))$	93	
+r10	formula	1	$(EY)[Ord_{x,y} Y(x,y) \& (x)(Ey) Y(x,y)]$	93	index below Ord; the first Y after it written over another letter
+r12	formula	1	$(EY)(Umkeind_{x,y} Y(x,y) \& (x)(Ey) Y(x,y)$	92	
+r13	formula	1	$\& (Ey)(x) \overline{Y(x,y)})$	92	the cross in a circle after it is a reference mark, repeated at r18
+r17	formula	2	$(x)(y)(u)(v)(Y(x,u) \& Y(y,u) \& Y(v,x) \to Y(v,y))$	92	
+r21	insert	after 0	~~?~~	25	a scribbled-out outline under a line that leads to the word above; nothing valid in the frame except a sign that belongs to r20
+r23	formula	1	$<$	93	the sign alone between quotation marks

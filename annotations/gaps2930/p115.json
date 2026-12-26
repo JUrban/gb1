@@ -1,0 +1,127 @@
+{
+ "page": 115,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(X)(\\mathfrak{A}(X) \\& \\mathfrak{B}(X)) \\sim (X)(\\mathfrak{A}(X) \\& X \\mathfrak{B}(X))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "entsprechend für das Seinszeichen bei der Disjunktion. Bildung der Negation.",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(X) \\mathfrak{A}(X)$ daraus erhält man $\\mathfrak{A}(A)$ daraus durch Einsetzung",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(X) \\mathfrak{A}(X)$",
+    "$\\mathfrak{A}(A)$"
+   ]
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$\\mathfrak{A}(A(a))$ hieraus $(x) \\mathfrak{A}(A(x))$ und daraus",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\mathfrak{A}(A(a))$",
+    "$(x) \\mathfrak{A}(A(x))$"
+   ]
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(X)(x) \\mathfrak{A}(X(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "13": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "zB aus $A \\to A$ erhält man so $(X)(x)(X(x) \\to X(x))$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A \\to A$",
+    "$(X)(x)(X(x) \\to X(x))$"
+   ]
+  },
+  "14": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "man kann aber aus $\\mathfrak{A} A(a)$ auch zunächst $(X) \\mathfrak{A}(X(a))$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\mathfrak{A} A(a)$",
+    "$(X) \\mathfrak{A}(X(a))$"
+   ]
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "und daraus $(x)(X) \\mathfrak{A}(X(x))$ ableiten. es gilt die Vertauschbarkeit aufeinanderfolgender",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x)(X) \\mathfrak{A}(X(x))$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l06 | formula read | 1 | $(X)(\\mathfrak{A}(X) \\& \\mathfrak{B}(X)) \\sim (X)(\\mathfrak{A}(X) \\& X \\mathfrak{B}(X))$ | 85 | whole row; German-hand A and B; the X after the second & stands without brackets (loose reading: (X)); a scribbled-out sign at the left margin is not part of it | applied |",
+  "| l07 | taken out | 9 |  | 60 | only a short level dash after the full stop, as long as a separating dash between headings; hardly the word | applied |",
+  "| l10 | formula read | 1 | $(X) \\mathfrak{A}(X)$ | 92 | capital X with tall stem, German-hand A | applied |",
+  "| l10 | formula read | 5 | $\\mathfrak{A}(A)$ | 92 | outer letter German hand, letter in the brackets Latin with cross-stroke | applied |",
+  "| l11 | formula read | 1 | $\\mathfrak{A}(A(a))$ | 93 | outer A German hand, inner A Latin | applied |",
+  "| l11 | formula read | 3 | $(x) \\mathfrak{A}(A(x))$ | 93 | small x; outer A German hand, inner A Latin | applied |",
+  "| l12 | formula read | 1 | $(X)(x) \\mathfrak{A}(X(x))$ | 93 | capital X tall, then small x | applied |",
+  "| l13 | formula read | 3 | $A \\to A$ | 95 | two Latin A with arrow | applied |",
+  "| l13 | formula read | 7 | $(X)(x)(X(x) \\to X(x))$ | 94 | capital X tall, small x | applied |",
+  "| l14 | formula read | 5 | $\\mathfrak{A} A(a)$ | 85 | after a blotted-out sign: German-hand A, then Latin A(a); no outer brackets on the paper | applied |",
+  "| l14 | formula read | 8 | $(X) \\mathfrak{A}(X(a))$ | 90 | second X written over another sign | applied |",
+  "| l15 | formula read | 3 | $(x)(X) \\mathfrak{A}(X(x))$ | 94 | small x first, then capital X | applied |"
+ ],
+ "counts": {
+  "applied": 12
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 10 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 9; of the other 1, 1 differ only in a letter that a third look settled (below) and are printed plain, 0 are printed as doubtful in the running text; the second reading is given here.",
+  "",
+  "| row | first reading | second reading | third look at one letter |",
+  "|---|---|---|---|",
+  "| l06 | $(X)(\\mathfrak{A}(X) \\& \\mathfrak{B}(X)) \\sim (X)(\\mathfrak{A}(X) \\& X \\mathfrak{B}(X))$ | $(x)(\\mathfrak{A}(x) \\& \\mathfrak{B}(x)) \\sim (x)(\\mathfrak{A}(x) \\& x \\mathfrak{B}(x))$ | `X` or `x`: `X`; no other difference |",
+  "",
+  "*Third look* (claude-opus-5-6; `scripts/ms1927/letters.py`): the two readings have `X` and `x` at 7 places of this page.  A judge was shown the photographs of 1 rows and nothing typed about them, the two candidates without being told whose they are, and rows of other pages where both readers typed each (3 for `X`, 3 for `x`).  Verdict: `X` in 1 of 1 rows; the letter is printed so.",
+  ""
+ ]
+}

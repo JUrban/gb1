@@ -1,0 +1,14 @@
+r01	formula	1	$a \neq b \& \dots \& Zw(b,a,d)$	95	read sign for sign
+r02	formula	1	$\to Zw(b,a,c) \vee Zw(c,a,d)$	96	read sign for sign
+r03	formula	1	$a \neq b \& \dots \& Zw(b,a,d) \& \overline{Zw(b,a,c)} \to Zw(c,a,d)$	94	read sign for sign
+r04	formula	1	$Zw(a,b,c) \& Zw(b,a,d) \to Zw(c,a,d)$	96	read sign for sign
+r05	replace	2	?	45	long outline of several joined signs with a high loop near the end; far more than the word of the reading, not read
+r11	formula	6	$A, A(\ ), A(\ ,\ )$	90	script A three times, with empty brackets, the last with a comma in them
+r11	insert	after 6	s. 52	75	page reference "S. 52" at the right end; the S looks like a 9
+r15	formula	5	$A(a)$	95	script A
+r15	replace	7	einstellige	40	begins with the wavy "ein" stroke, then s-t and l; no n-t-r visible
+r17	formula	1	$a = b \to (a = c \to b = c)$	96	read sign for sign
+r18	formula	1	$A(r) \ : \ Zw(r,c,d)$	92	script A; the argument letter is an r-like sign as in r16
+r19	formula	1	$a = b \to (Zw(a,c,d) \to Zw(b,c,d))$	96	read sign for sign
+r20	formula	1	$A(r) \ : \ Zw(c,r,d)$	92	as r18
+r21	formula	1	$a = b \to (Zw(c,a,d) \to Zw(c,b,d))$	96	read sign for sign

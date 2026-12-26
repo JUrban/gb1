@@ -1,0 +1,11 @@
+r02	formula	7	$\mathfrak{S} _1$	94	
+r03	formula	1	$\mathfrak{A} (\mathfrak{S} _1, \dots, \mathfrak{S} _n) \,\&\, \mathfrak{B} (\mathfrak{S} _1 \dots \mathfrak{S} _n) \,\&\, -$	88	
+r04	formula	1	$- - \,\&\, \mathfrak{K} (\mathfrak{S} _1 \dots \mathfrak{S} _n) \to \mathfrak{S} _1$	80	\mathfrak{K} could be \mathfrak{C}; two dashes of unequal length
+r07	formula	1	$\mathfrak{A} (A_1 \dots A_n) \,\&\, \dots \,\&\, \mathfrak{K} (A_1 \dots A_n) \to A_1$	75	indices n look like 2; \mathfrak{K} could be \mathfrak{C}
+r09	delete	1		65	shorthand word written above the struck one (looks like the sign for falsch), no formula
+r10	delete	9		60	struck-out / shorthand sign, no formula
+r11	formula	1	$\mathfrak{S} _1$	92	
+r11	formula	6	$\mathfrak{A} ( \dots ), \dots, \mathfrak{K} ( \dots )$	82	\mathfrak{K} could be \mathfrak{C}
+r13	formula	1	$\underline{ \mathfrak{S} _1 = {\rm falsch} }$ $\mathfrak{S} _2 \dots$	55	falsch is the shorthand sign; the line under the first entry crosses it
+r14	formula	4	$\mathfrak{A} , \mathfrak{B} , \dots, \mathfrak{K}$	85	\mathfrak{K} could be \mathfrak{C}
+r15	formula	1	$\mathfrak{S} _n = -$	60	index may be 2; small dashes above are not typed

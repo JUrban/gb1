@@ -1,0 +1,11 @@
+r01	formula	3	$(x) A(x) \to (Ex) A(x)$	92	Latin-hand A
+r08	formula	3	$(x) (A(x) \to B(x)) \to (Ex) B(x)$	92	
+r14	formula	1	$(A \to (Ex) B(x)) \to (Ex) (A \to B(x))$	85	first (Ex) written above the line with an insertion stroke before B
+r15	formula	1	$B(a) \to (A \to B(a))$	93	a small struck blot at the far left not typed
+r16	formula	1	$(A \to B(a)) \to (Ex) (A \to B(x))$	93	
+r17	delete	1		95	the long inference line, no formula
+r18	formula	1	$B(a) \to (Ex) (A \to B(x))$	92	
+r19	formula	1	$(Ex) B(x) \to (Ex) (A \to B(x))$	93	
+r20	formula	1	$\overline{A} \to (A \to B(a))$	93	
+r21	formula	1	$\overline{A} \to (Ex) (A \to B(x))$	92	
+r22	formula	1	$\overline{A} \vee (Ex) B(x) \to (Ex) (A \to B(x))$	80	right part lies outside the frame at the page foot, seen only in the overview

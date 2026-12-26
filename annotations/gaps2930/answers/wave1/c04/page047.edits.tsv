@@ -1,0 +1,60 @@
+r03	replace	3-7	$4 \cdot 4^3 = 256$	95	figures: 4, raised dot, 4 with a small raised 3, equals sign, 256
+r04	replace	2	zeigt	80	z with long sweep and a final up stroke
+r04	replace	4	dass	70	small e sign, the same for das and dass
+r04	replace	5	15	95	figures 1 and 5 plainly written
+r04	replace	6	fälle	75	same outline as in r03
+r05	replace	9	19 fälle	93	figures 1 and 9, then the outline of r03
+r06	formula	1	$P$	94	Latin P above the struck M of r07
+r06	move	1	after r07:5	88	the P stands directly above the crossed-out M as its correction
+r07	replace	1-2	übersicht:	35	one struck outline at the margin, then a single outline before the colon
+r07	formula	3	$S$	92	Latin S as on page 46 r25
+r07	formula	5	$M$	80	Latin M under a cross
+r07	struck	5		88	M crossed out, replaced by the P above
+r07	replace	6	wollen	75	dash with thick dot as in page 46 r01, not the looped sign for soll
+r08	replace	6	ankommen	55	ending does not show the t of ankommt
+r08	replace	7	aus	75	small s sign, the sign for aus or und
+r08	replace	8	zwei	75	one sign written above a crossed-out outline, begins as zweierlei on page 42 r20
+r08	insert	after 9	(?	60	opening bracket at the right and one outline before the next two signs
+r08	insert	after 11	„$\to$“!)	88	low quotation mark, arrow, high quotation mark, exclamation mark, closing bracket
+r10	formula	1	$A M, \ M B$	88	two letter pairs, no sign between the letters
+r10	struck	1		90	several long horizontal lines through both pairs
+r11	formula	1	$\overline{A} \vee M , \ A \vee \overline{M} , \ \overline{A} \vee \overline{M}$	95	three formulas, going on from the end of r12
+r12	replace	2	denen	72	small wave sign longer than den; not the arch of können
+r12	replace	4	erste	55	e of the ending may be the last loop
+r12	formula	8	$A \vee M$	95	longhand, then the end of the enclosing line
+r13	replace	1	bzw.:	75	the y-shaped sign for bzw and a colon
+r13	insert	after 1	$+(A \& M) , \ +(A \& \overline{M}) , \ +(\overline{A} \& M) , \ +(\overline{A} \& \overline{M})$	92	four formulas, the last one squeezed in at the edge
+r14	replace	1	hat	40	short hook, may be hat or haben
+r14	formula	12	$A$	95	Latin A
+r14	formula	14	$B$	95	Latin B
+r14	replace	15	zu gewinnen	82	zu prefix as in page 40 r25, then ge-w-n as in gewinnung on page 46 r10; much longer than wenn
+r15	formula	6	$A$	95	Latin A
+r15	formula	8	$\overline{A}$	95	A with bar
+r15	replace	9	gleich	75	one short outline with a high end stroke
+r15	replace	10	behandeln,	68	next outline, b with hook and final loop
+r15	formula	12	$B$	95	Latin B
+r15	formula	14	$\overline{B}$	95	B with bar
+r16	formula	1	$A \vee M , \ A \vee \overline{M} , \ +(A \& M) , \ +(A \& \overline{M})$	95	four formulas with commas
+r17	formula	1	$B \vee M , \ B \vee \overline{M} , \ +(B \& M) , \ +(B \& \overline{M})$	95	four formulas with commas
+r18	replace	5	16	95	figures 1 and 6
+r18	replace	6	kombinationen	85	long outline starting with the k arch
+r18	replace	7	zu betrachten.	75	zu prefix and the outline of betracht as in r02
+r19	formula	1	$A \vee M \ B \vee M$	85	two lines one above the other at the left; the rest of the frame is the same writing as r20
+r20	insert	after 0	ist	75	small raised sign before erfüllt
+r20	replace	1	erfüllt,	80	same outline as erfüllt on page 39 r09, followed by a comma
+r20	formula	3	$M$	94	Latin M
+r20	replace	4	stets erfüllt	82	two outlines: small loop with tall looped stroke, then the outline of word 1
+r20	insert	after 4	ist	78	small raised sign before the brace
+r20	insert	after 4	$A \vee M \ +(B \& M)$	88	two lines inside the large brace
+r20	insert	after 4	$+(A \& M) \ +(B \& M)$	88	second pair inside the brace, a blotted sign before the first plus
+r20	insert	after 4	?	55	small outline right of the brace, upper line
+r20	insert	after 4	ersetzung	60	second outline right of the brace, like ersetzung on page 40 r15
+r20	formula	6	$M$	92	Latin M right of the brace, lower line
+r20	insert	after 6	durch	75	looped sign between M and M with bar
+r20	insert	after 6	$\overline{M}$	88	M with bar squeezed in at the edge
+r21	delete	1		60	the frame holds only the comma after erfüllt of r20
+r22	formula	1	$+(A \& M)$	90	longhand at the right of the frame
+r22	insert	after 0	~~$A, B$~~	40	A, B at the left of the frame, end of a struck-out line that begins left of the frame
+r23	formula	1	$+(B \& \overline{M})$	94	second line under the formula of r22
+r23	delete	7		55	no longhand formula between nicht and the word before formel, only one shorthand outline
+r23	replace	9	gewünschte	45	begins with ge-w and has a long down loop and a tall end stroke

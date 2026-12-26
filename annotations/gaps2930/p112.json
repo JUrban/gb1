@@ -1,0 +1,86 @@
+{
+ "page": 112,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "02": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "~~$a = b \\to (x) (a \\varepsilon x \\to b \\varepsilon x)$~~",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "~~$a = b \\to$~~",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a = b \\& a \\varepsilon c \\to b \\varepsilon c$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "05": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a = b \\& a \\eta c \\to b \\eta c$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$m$, $n$ mit Hilfe des durchschnittes und Restmenge herstellen.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "es gibt zu einer Menge $((x,y),z)$ stets die Menge der $(x,(y,z))$.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$((x,y),z)$",
+    "$(x,(y,z))$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l02 | formula read | 1 | $a = b \\to (x) (a \\varepsilon x \\to b \\varepsilon x)$ | 87 | a blotted-out sign before the second arrow left out | applied |",
+  "| l02 | struck out on the paper | 1 |  | 93 | one line through the whole row | applied |",
+  "| l03 | formula read | 1 | $a = b \\to$ | 90 | breaks off after the arrow | applied |",
+  "| l03 | struck out on the paper | 1 |  | 90 | one line through the whole row | applied |",
+  "| l04 | formula read | 1 | $a = b \\& a \\varepsilon c \\to b \\varepsilon c$ | 95 | read sign for sign | applied |",
+  "| l05 | formula read | 1 | $a = b \\& a \\eta c \\to b \\eta c$ | 94 | read sign for sign | applied |",
+  "| l07 | formula read | 1 | $m$ | 93 | Latin small m, comma after it | applied |",
+  "| l07 | formula read | 2 | $n$ | 93 | Latin small n | applied |",
+  "| l10 | formula read | 6 | $((x,y),z)$ | 94 | read sign for sign | applied |",
+  "| l10 | formula read | 11 | $(x,(y,z))$ | 93 | read sign for sign | applied |"
+ ],
+ "counts": {
+  "applied": 10
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 4 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 4.",
+  ""
+ ]
+}

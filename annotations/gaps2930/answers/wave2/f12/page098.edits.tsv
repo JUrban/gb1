@@ -1,0 +1,8 @@
+r02	formula	1	$((x)(M(x) \to P(x)) \& (Ex)(S(x) \& M(x))) \to (Ex)(S(x) \& P(x))$	85	a struck stroke before & left out; end crowded; letters taken as Latin
+r03	formula	2	$(Ex)(M(x) \& \overline{P(x)}) \lor (x)(\overline{S(x)} \lor \overline{M(x)}) \lor (Ex)(S(x) \& P(x))$	88	struck (x) at the start left out; end crowded
+r04	formula	1	$(x)(Ey)\{ \overline{S(x)} \lor \overline{M(x)} \lor (M(y) \& \overline{P(y)}) \lor (S(y) \& P(y) \}$	72	only one round bracket seen after the last y, so the last group is left open
+r05	formula	1	$\overline{S} \lor \overline{M} \lor (M \& \overline{P}) \lor (S \& P)$	95	
+r06	formula	1	$\overline{S} \lor \overline{M} \lor ((M \lor S) \& (\overline{P} \lor S) \& (M \lor P))$	94	
+r14	formula	2	$\mathfrak{A}(x,y,z,u,v)$	80	only the letter and arguments; the V and small sign before it taken as shorthand
+r17	formula	7	$x,y,z$	95	
+r18	formula	3	$u,v$	95	

@@ -1,0 +1,243 @@
+{
+ "page": 19,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "02": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "Aufgabe eine Formel zu finden, welche $\\mathfrak{A}$ und $\\mathfrak{B}$ abzuleiten gestattet",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{A}$",
+    "$\\mathfrak{B}$"
+   ],
+   "words_changed": false
+  },
+  "03": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "zurückgeführt auf diejenige, eine Formel zu finden, welche $\\mathfrak{F}$ und $A \\to (B \\to A)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{F}$",
+    "$A \\to (B \\to A)$"
+   ],
+   "words_changed": false
+  },
+  "05": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "es seien [$~~$?] [$C, D, \\mathfrak{U}, \\mathfrak{V}$?] [$ ?] Variable, die nicht in $\\mathfrak{F}$ vorkommen.",
+   "formulas": 4,
+   "doubtful_formulas": 3,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "06": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "wir bilden: $\\{(C \\to (D \\to C)) \\to (\\mathfrak{F} \\to \\mathfrak{V})\\} \\to (\\mathfrak{U} \\to \\mathfrak{V})$: [„¤“?]",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\{(C \\to (D \\to C)) \\to (\\mathfrak{F} \\to \\mathfrak{V})\\} \\to (\\mathfrak{U} \\to \\mathfrak{V})$"
+   ],
+   "words_changed": false
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "$~~$ A \\to (B \\to A) \\to$~~$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "08": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "Einsetzung [$\\mathfrak{F}$?] für [$D$?] ¤, [$C$?] für [$\\mathfrak{V}$?] [ergibt:?]",
+   "formulas": 4,
+   "doubtful_formulas": 4,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\{(C \\to (\\mathfrak{F} \\to C)) \\to (\\mathfrak{F} \\to C)\\} \\to (\\mathfrak{U} \\to C)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "weitere Einsetzung von $\\mathfrak{C}$ für $C$: $\\mathfrak{C}$ zur Abkürzung für $C \\to (D \\to C)$, ergibt",
+   "formulas": 4,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{C}$",
+    "$C$",
+    "$\\mathfrak{C}$",
+    "$C \\to (D \\to C)$"
+   ],
+   "words_changed": false
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\{(\\mathfrak{C} \\to (\\mathfrak{F} \\to \\mathfrak{C})) \\to (\\mathfrak{F} \\to \\mathfrak{C})\\} \\to (\\mathfrak{U} \\to \\mathfrak{C})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "sich [aus?] ¤ [durch?]",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 1,
+   "at_marks": [
+    null
+   ],
+   "words_changed": false
+  },
+  "13": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "andrerseits ergibt $\\mathfrak{G}$ die Einsetzung von $\\mathfrak{C}$ für $\\mathfrak{V}$ und von $\\mathfrak{F}$ für $\\mathfrak{U}$ die Formel",
+   "formulas": 5,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(\\mathfrak{C} \\to (\\mathfrak{F} \\to \\mathfrak{C})) \\to (\\mathfrak{F} \\to \\mathfrak{C})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "wir erhalten daher nach dem Schlußschema: $\\mathfrak{U} \\to \\mathfrak{C}$.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{U} \\to \\mathfrak{C}$"
+   ],
+   "words_changed": false
+  },
+  "16": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "hier kann nun für $\\mathfrak{U}$ eingesetzt werden $\\mathfrak{G}$, und so bekommen wir $\\mathfrak{C}$ ¤, d.h.",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "17": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$C \\to (D \\to C)$ und damit $A \\to (B \\to A)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$C \\to (D \\to C)$",
+    "$A \\to (B \\to A)$"
+   ],
+   "words_changed": false
+  },
+  "18": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "außerdem [auch:?] $\\mathfrak{U} \\to (A \\to (B \\to A))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{U} \\to (A \\to (B \\to A))$"
+   ],
+   "words_changed": false
+  },
+  "19": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "hieraus durch Einsetzung: $(C \\to (D \\to C)) \\to (\\mathfrak{F} \\to (\\mathfrak{V} \\to \\mathfrak{F}))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(C \\to (D \\to C)) \\to (\\mathfrak{F} \\to (\\mathfrak{V} \\to \\mathfrak{F}))$"
+   ],
+   "words_changed": false
+  },
+  "20": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "in $\\mathfrak{G}$ werde für $\\mathfrak{V}$ eingesetzt $(\\mathfrak{V} \\to \\mathfrak{F})$, so bekommen wir:",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{G}$",
+    "$\\mathfrak{V}$",
+    "$(\\mathfrak{V} \\to \\mathfrak{F})$"
+   ],
+   "words_changed": false
+  }
+ },
+ "differences": [
+  "| l05 | (no word) | A$~~ | 78 |",
+  "| l06 | „¤“ | „$\\mathfrak{G}$“ | 82 |",
+  "| l12 | aus | die | 78 |",
+  "| l12 | durch | formel | 78 |",
+  "| l13 | (no word) | sich | 82 |",
+  "| l13 | (no word) | aus | 82 |",
+  "| l13 | (no word) | durch | 82 |"
+ ],
+ "collation": [],
+ "counts": {
+  "applied": 49,
+  "doubt only, not applied": 3
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 12 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 6; of the other 6, 6 differ only in a letter that a third look settled (below) and are printed plain, 0 are printed as doubtful in the running text; the second reading is given here.  2 formulas only the second reader has are listed below the table.",
+  "",
+  "| row | first reading | second reading | third look at one letter |",
+  "|---|---|---|---|",
+  "| l06 | $\\{(C \\to (D \\to C)) \\to (\\mathfrak{F} \\to \\mathfrak{V})\\} \\to (\\mathfrak{U} \\to \\mathfrak{V})$ | $\\{(C \\to (D \\to C)) \\to (F \\to \\mathfrak{V})\\} \\to (\\mathfrak{U} \\to \\mathfrak{V})$ | `\\mathfrak{F}` or `F`: `\\mathfrak{F}`; no other difference |",
+  "| l09 | $\\{(C \\to (\\mathfrak{F} \\to C)) \\to (\\mathfrak{F} \\to C)\\} \\to (\\mathfrak{U} \\to C)$ | $\\{(C \\to (F \\to C)) \\to (F \\to C)\\} \\to (\\mathfrak{U} \\to C)$ | `\\mathfrak{F}` or `F`: `\\mathfrak{F}`; no other difference |",
+  "| l11 | $\\{(\\mathfrak{C} \\to (\\mathfrak{F} \\to \\mathfrak{C})) \\to (\\mathfrak{F} \\to \\mathfrak{C})\\} \\to (\\mathfrak{U} \\to \\mathfrak{C})$ | $\\{(L \\to (F \\to L)) \\to (F \\to L)\\} \\to (\\mathfrak{U} \\to L)$ | `\\mathfrak{C}` or `L`: `\\mathfrak{C}`; `\\mathfrak{F}` or `F`: `\\mathfrak{F}`; no other difference |",
+  "| l14 | $(\\mathfrak{C} \\to (\\mathfrak{F} \\to \\mathfrak{C})) \\to (\\mathfrak{F} \\to \\mathfrak{C})$ | $(L \\to (F \\to L)) \\to (F \\to L)$ | `\\mathfrak{C}` or `L`: `\\mathfrak{C}`; `\\mathfrak{F}` or `F`: `\\mathfrak{F}`; no other difference |",
+  "| l19 | $(C \\to (D \\to C)) \\to (\\mathfrak{F} \\to (\\mathfrak{V} \\to \\mathfrak{F}))$ | $(C \\to (D \\to C)) \\to (F \\to (\\mathfrak{V} \\to F))$ | `\\mathfrak{F}` or `F`: `\\mathfrak{F}`; no other difference |",
+  "| l20 | $(\\mathfrak{V} \\to \\mathfrak{F})$ | $(\\mathfrak{V} \\to F)$ | `\\mathfrak{F}` or `F`: `\\mathfrak{F}`; no other difference |",
+  "",
+  "*Third look* (claude-opus-5-6; `scripts/ms1927/letters.py`): the two readings have `\\mathfrak{C}` and `L` at 7 places of this page.  A judge was shown the photographs of 2 rows and nothing typed about them, the two candidates without being told whose they are, and rows of other pages where both readers typed each (3 for `\\mathfrak{C}`, 0 for `L`).  Verdict: `\\mathfrak{C}` in 2 of 2 rows; the letter is printed so.",
+  "*Third look* (claude-opus-5-6; `scripts/ms1927/letters.py`): the two readings have `\\mathfrak{F}` and `F` at 10 places of this page.  A judge was shown the photographs of 6 rows and nothing typed about them, the two candidates without being told whose they are, and rows of other pages where both readers typed each (2 for `\\mathfrak{F}`, 1 for `F`).  Verdict: `\\mathfrak{F}` in 6 of 6 rows; the letter is printed so.",
+  "",
+  "Only in the second reading: l06 $G$; l07 $A \\to (B \\to A) \\to$.",
+  ""
+ ]
+}

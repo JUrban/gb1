@@ -1,0 +1,25 @@
+r01	formula	1	$ab \to r$	90	a blotted struck letter between b and the arrow omitted
+r02	formula	1	$bcd \to s$	97	
+r03	formula	1	$rs \to w$	88	r could be x
+r05	formula	1	$abcd \to w$	97	
+r07	formula	1	$abcd \to a$	97	
+r08	formula	1	$abcd \to b$	97	
+r09	formula	1	$ab \to r$	92	
+r11	formula	1	$abcd \to r$	93	
+r12	formula	1	$abcd \to b$	95	
+r13	formula	1	$abcd \to c$	97	
+r14	formula	1	$abcd \to d$	97	
+r15	formula	1	$bcd \to s$	97	
+r17	formula	1	$abcd \to s$	97	
+r18	formula	1	$abcd \to r$	93	
+r19	formula	1	$rs \to w$	90	r could be x
+r21	formula	1	$abcd \to w$	96	
+r24	formula	1	$abcd \to a$	96	
+r25	formula	1	$abcd \to b$	96	
+r27	formula	1	$abcd \to ab$	90	a struck letter after ab omitted
+r27	insert	after 1	$ab \to r$	92	second formula on the same line, to the right
+r28	formula	1	$abcd \to r$	93	struck writing to the left (ending in abcd and a double arrow) not typed
+r29	formula	4	$abcd \to s$	96	
+r31	formula	1	$abcd \to rs$	92	
+r32	formula	1	$rs \to w$	92	
+r34	formula	1	$abcd \to w$	96	

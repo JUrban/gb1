@@ -1,0 +1,11 @@
+r01	formula	3	$(x)A(x) \to (Ex)A(x)$	95	clear, Latin A
+r08	formula	3	$(x)(A(x) \to B(x)) \to (Ex)B(x)$	95	clear, Latin letters
+r14	formula	1	$(A \to (Ex)B(x)) \to (Ex)(A \to B(x))$	93	(Ex) written above, its bracket line leads to before the first B
+r15	formula	1	$B(a) \to (A \to B(a))$	94	a blotted sign at the left margin, struck
+r16	formula	1	$(A \to B(a)) \to (Ex)(A \to B(x))$	95	clear, long rule below
+r17	delete	1		80	frame holds only the horizontal rule under r16; the signs in it are parts of r16 and r18
+r18	formula	1	$B(a) \to (Ex)(A \to B(x))$	95	clear
+r19	formula	1	$(Ex)B(x) \to (Ex)(A \to B(x))$	95	clear
+r20	formula	1	$\overline{A} \to (A \to B(a))$	95	bar over the first A
+r21	formula	1	$\overline{A} \to (Ex)(A \to B(x))$	95	bar over the first A
+r22	formula	1	$\overline{A} \vee (Ex)B(x) \to (Ex)(A \to B(x))$	88	frame cuts off after (E; the rest is read from the overview, lower edge of page cuts the signs

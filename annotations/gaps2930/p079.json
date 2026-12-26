@@ -1,0 +1,60 @@
+{
+ "page": 79,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{A}(a,b)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(Ey) \\mathfrak{A}(x,y)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(y) \\mathfrak{A}(x,y)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "08": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "zu $\\mathfrak{A}(a,b)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\mathfrak{A}(a,b)$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l03 | formula read | 1 | $\\mathfrak{A}(a,b)$ | 94 | German hand A | applied |",
+  "| l04 | formula read | 1 | $(x)(Ey) \\mathfrak{A}(x,y)$ | 93 | a blacked-out sign to the upper left; upper line belongs to r03 | applied |",
+  "| l07 | formula read | 1 | $(x)(y) \\mathfrak{A}(x,y)$ | 93 | no E in the second bracket | applied |",
+  "| l08 | formula read | 2 | $\\mathfrak{A}(a,b)$ | 94 | after the first word | applied |"
+ ],
+ "counts": {
+  "applied": 4
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 4 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 4.",
+  ""
+ ]
+}

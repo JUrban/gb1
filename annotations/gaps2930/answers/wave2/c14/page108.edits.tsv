@@ -1,0 +1,14 @@
+r03	formula	1	$(x) [x \varepsilon a \to (Ey) ((z) A(x,z) \sim z = y)]$	90	read sign for sign; a blotted-out letter stands between the arrow and (Ey), left out; A is the Latin script capital
+r04	formula	1	$\to (Eu) (v) [v \varepsilon u \sim (Ew) (w \varepsilon a \& A(w,v))]$	90	read sign for sign, continues r03; Latin script A
+r12	formula	3	$B$	95	plain upright B before the dash
+r12	formula	8	$\Gamma$	95	two strokes, Greek capital gamma, dash after it
+r13	formula	7	$A$	95	plain A, no dash
+r13	formula	11	$B$	95	plain B, no dash
+r16	formula	7	$A$	93	plain A, no dash visible
+r21	formula	1	$a = a, \quad a = b \& a = c \to b = c$	90	two formulas divided by a comma; the last c lies partly outside the frame, seen in the overview
+r22	formula	1	$A(a) \& A(b) \to \{ a = b \sim (x) (a \varepsilon x \sim b \varepsilon x)$ $a \varepsilon b \to A(a) \& A(b)$	80	small addition at the left margin with a brace that takes in this line and r23; at the right, boxed off by a corner line, a second formula
+r23	formula	1	$a = b \sim (x) (x \varepsilon a \sim x \varepsilon b)$	93	second line of the brace of r22
+r24	formula	3	$(Ex) (A(x) \& (y) (A(y) \to \overline{y \varepsilon x}))$	85	main line (Ex)(y)(bar over y eps x); A(x) & and A(y) -> are written below and brought in by curved lines after (Ex) and before y
+r24	formula	5	$0$	88	zero with a small tail, in quotation marks
+r25	delete	1		65	only a piece of the small addition A(x) & below r24; it is read inside the formula of r24
+r26	formula	5	$a + (b)$	88	b written over a blot

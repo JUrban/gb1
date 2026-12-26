@@ -1,0 +1,17 @@
+r01	formula	1	$\overline{\overline{A}}$	90	end of the line of r02 (A \to double-barred A), only this letter is in the frame
+r03	formula	1	$\overline{A} \to (A \to \overline{B})$	95	
+r04	formula	1	$(A \to \overline{A}) \to (A \to (A \to \overline{B}))$	93	the line in no other frame, between r03 and r05
+r05	formula	1	$A \to (A \to B) \to (A \to \overline{B})$	92	no bar over the first B; rule drawn underneath
+r06	formula	1	$(A \to \overline{A}) \to (A \to \overline{B})$	95	
+r07	formula	1	$A \to \overline{A} \to$	55	struck out; after the second arrow an overwritten blotted letter (A/B), left untyped; the double bar at right belongs to r08
+r08	formula	1	$(A \to \overline{B}) \to (\overline{\overline{B}} \to \overline{A})$	92	
+r09	formula	1	$(A \to \overline{A}) \to (\overline{\overline{B}} \to \overline{A})$	93	
+r10	formula	1	$(\overline{\overline{B}} \to \overline{A}) \to ((B \to \overline{\overline{B}}) \to (B \to \overline{A}))$	55	struck out; bars over first B and A merge with the strike line (first B may have only one bar); a blotted struck letter before (B \to ...) omitted
+r11	formula	1	$(B \to \overline{\overline{B}})$	65	struck out; bars over second B hard to separate from the strokes through it. The long formula in this frame is typed at r10
+r12	formula	1	$(A \to \overline{A}) \to ((B \to \overline{\overline{B}}) \to (B \to \overline{A}))$	92	crossed by diagonal lines
+r14	formula	1	$(A \to \overline{A}) \to (B \to \overline{A})$	93	
+r16	formula	1	$\overline{\overline{B}} \to ((A \to \overline{A}) \to \overline{A})$	82	letter after the inner arrow is overwritten (A over B or the reverse)
+r17	formula	1	$B \to \overline{\overline{B}}$	96	
+r19	formula	1	$B \to ((A \to \overline{A}) \to \overline{A})$	95	
+r20	formula	2	$B$	90	
+r20	formula	4	$(A \to \overline{\overline{A}})$	94	

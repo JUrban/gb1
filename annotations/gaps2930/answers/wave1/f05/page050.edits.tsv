@@ -1,0 +1,38 @@
+r00	formula	1	$a i i$	95	
+r02	formula	1	$e i o$	95	
+r03	formula	1	$i a i$	95	
+r04	formula	1	$o a o$	95	
+r05	formula	1	$\overline{P} \to \overline{M}$	93	roman IV with bar at the left is item numbering
+r05	insert	after 1	$P \to M$	93	right column
+r06	formula	5	$\overline{M} \to \overline{S}$	90	left column, under P-bar \to M-bar; inference line below
+r06	insert	after 5	$\overline{S \to P}$	80	left conclusion, inference line above
+r06	insert	after 5	$M \to \overline{S}$	90	right column; inference line below
+r07	formula	1	$\overline{S \to \overline{P}}$	80	upper bar over everything is the inference line
+r08	insert	after 10	$a e e$	95	at the right end, after a colon
+r09	formula	3	$P \to \overline{M}$	90	right column; the left block (P \to M, two + lines) is struck out and left out
+r10	formula	1	$+(M \& S)$	90	inference line below; struck block left out
+r11	formula	1	$\overline{+(S \& \overline{P})}$	80	inference line above; the left +(S & P-bar) is struck
+r12	formula	5	$S$ und $P$	80	und sign between S and P
+r12	insert	after 5	$+(P \& M)$	88	struck + P & M-bar at the right left out
+r13	formula	1	$M \to S$	80	signs before M and after S are crossed out (probably + ( and ))
+r13	insert	after 1	$\overline{+(S \& P)}$	82	inference line above
+r14	delete	1		90	frame holds only the end '& P)' of the formula in r13
+r15	insert	after 1	$P, M, S$	90	inside the opening parenthesis
+r16	insert	after 10	$e i o$	93	at the right end
+r17	formula	1	$i a i$	93	the first i stands just left of the frame
+r22	formula	1	$P \to M$	75	line above M \to S, in the frame of r21 but not in its transcription; P may have a bar (likelier only the letter's hook)
+r22	insert	after 1	$M \to S$	90	
+r22	formula	4	$P \to S$	92	
+r22	formula	9	$+(P \& S)$	88	
+r23	formula	4	$+(S \& P)$	90	
+r23	formula	8	$P \to M$	90	stacked scheme at the right; the word bamalip in quotes is text
+r23	insert	after 8	$M \to S$	90	
+r23	insert	after 8	$\overline{+(S \& P)}$	78	inference line above
+r26	formula	8	$A \to B$	93	
+r26	insert	after 8	$-(A \& \overline{B})$	92	after a colon
+r27	delete	2		75	block MP, SM, SP crossed out (with the word barbara written slantwise beside it); not a valid formula
+r28	formula	1	$-(M \& \overline{P})$	82	a letter (S) struck out after M
+r28	insert	after 1	$-(M \& S \& \overline{P})$	88	
+r28	insert	after 1	$-(S \& \overline{M})$	90	second line
+r28	insert	after 1	$-(\overline{M} \& S \& \overline{P})$	88	
+r28	insert	after 1	$-(S \& \overline{P})$	92	after the brace

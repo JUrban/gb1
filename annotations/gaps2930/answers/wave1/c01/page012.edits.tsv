@@ -1,0 +1,27 @@
+r02	formula	7	$\mathfrak{S}_1$	94	German S with index 1
+r03	formula	1	$\mathfrak{A}(\mathfrak{S}_1, \dots, \mathfrak{S}_n) \& \mathfrak{B}(\mathfrak{S}_1 \dots \mathfrak{S}_n) \& -$	90	ends with & and a dash, goes on in r04
+r04	formula	1	$- - \& \mathfrak{K}(\mathfrak{S}_1 \dots \mathfrak{S}_n) \to \mathfrak{S}_1$	85	dashes, then & K(...); the letter is a German K rather than C
+r05	replace	1	muss	50	ring larger and lower than the usual es, same sign as the last one of r06
+r05	replace	2	jedenfalls	80	same outline as jedenfalls on page011 r09, r10
+r05	replace	8	zwar	75	long z-stroke with r-hook after und, as in "und zwar"
+r05	replace	11	davon	72	da joined with the sign for von
+r06	insert	after 4	muss	65	single ring below the line after also, no word for it
+r07	formula	1	$\mathfrak{A}(A_1 \dots A_n) \& \dots \& \mathfrak{K}(A_1 \dots A_n) \to A_1$	88	Latin A with indices inside the German letters
+r09	replace	1	falschheit	75	shorthand, f-stroke with falsch and the ending heit, as on page011 r07; no formula
+r09	move	1	after r10:9	75	written above the scored-out outline in r10, tied to it by a line
+r10	replace	9	~~? ?~~	75	two outlines after die, both scored out; shorthand, no formula
+r10	replace	10	von	88	sign for von
+r11	formula	1	$\mathfrak{S}_1$	92	German S with index 1
+r11	formula	6	$\mathfrak{A}(\dots), \dots, \mathfrak{K}(\dots)$	87	A(...), ..., K(...)
+r12	replace	1	verträglich	45	short outline as in the reading, ending unclear
+r12	insert	after 1	wäre	45	short thick upright stroke between the first outline and so, no word for it
+r12	replace	3	?	45	raised outline, ring with a crossed end stroke; plainly not a bare s
+r12	replace	6	kombination	90	outline as read, word misspelt
+r13	formula	1	$\underline{\mathfrak{S}_1 = \text{falsch}}$ $\mathfrak{S}_2 \dots$	80	falsch is the shorthand outline; line under it; below S_2 and two dots
+r14	delete	1		55	no outline for zu, only the large closing brace that spans r13 to r15
+r14	formula	4	$\mathfrak{A}, \mathfrak{B}, \dots, \mathfrak{K}$	87	A, B, ..., K
+r14	insert	after 4	den	80	small raised dash before wert
+r15	formula	1	$\mathfrak{S}_n = \dots$	70	S_n =, then a small raised dash; brace after it
+r15	replace	3	erteilt	40	outline of a doubled h-like stroke after wahr
+r15	replace	8	widerspruch	75	long outline w-d-spr between im and mit
+r15	replace	10	unserer	55	u-sign with small r-hook

@@ -1,0 +1,174 @@
+{
+ "page": 76,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[„?] $\\mathfrak{A}(a,b) \\to \\mathfrak{B}(a,b)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "08": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "zu $(Ex)(y) \\mathfrak{A}(x,y) \\to (Ex)(y) \\mathfrak{B}(x,y)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(Ex)(y) \\mathfrak{A}(x,y) \\to (Ex)(y) \\mathfrak{B}(x,y)$"
+   ]
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A(a) \\sim \\overline{\\overline{A(a)}}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(x) A(x) \\sim (x) \\overline{\\overline{A}}(x)$, ebenso für $(Ex)$.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{A}(a,b,c) : (x)(y)(z) \\mathfrak{A}(x,y,z)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(x)(y) \\mathfrak{A}(x,y)$ überführbar in $(y)(x) \\mathfrak{A}(x,y)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x)(y) \\mathfrak{A}(x,y)$",
+    "$(y)(x) \\mathfrak{A}(x,y)$"
+   ]
+  },
+  "19": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(x)(\\mathfrak{A} \\to \\mathfrak{B}(x))$ überführbar in $\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x)(\\mathfrak{A} \\to \\mathfrak{B}(x))$",
+    "$\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$"
+   ]
+  },
+  "22": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(x)(\\mathfrak{A} \\vee \\mathfrak{B}(x))$ überführbar in [$\\mathfrak{A} \\vee (x) \\mathfrak{B}(x)$?]",
+   "formulas": 2,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "26": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "ferner: $(x)(\\mathfrak{A}(x) \\& \\mathfrak{B}(x))$ überführbar in $(x) \\mathfrak{A}(x) \\& (x) \\mathfrak{B}(x)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(x)(\\mathfrak{A}(x) \\& \\mathfrak{B}(x))$",
+    "$(x) \\mathfrak{A}(x) \\& (x) \\mathfrak{B}(x)$"
+   ]
+  },
+  "27": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(\\mathfrak{A}(x) \\vee \\mathfrak{B}(x))$ „ „ $(Ex) \\mathfrak{A}(x) \\vee (Ex) \\mathfrak{B}(x)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "28": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$\\overline{(x)} \\mathfrak{A}(x)$ überführbar in $(Ex) \\overline{\\mathfrak{A}(x)}$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\overline{(x)} \\mathfrak{A}(x)$",
+    "$(Ex) \\overline{\\mathfrak{A}(x)}$"
+   ]
+  },
+  "29": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{(Ex)} \\mathfrak{A}(x)$ „ „ $(x) \\overline{\\mathfrak{A}(x)}$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l07 | added | after 0 | „ | 70 | two short strokes at the left margin of the row, ditto mark under \"von\" of the row above | applied |",
+  "| l07 | formula read | 1 | $\\mathfrak{A}(a,b) \\to \\mathfrak{B}(a,b)$ | 93 | German hand A, long arrow, looped B | applied |",
+  "| l08 | formula read | 2 | $(Ex)(y) \\mathfrak{A}(x,y) \\to (Ex)(y) \\mathfrak{B}(x,y)$ | 94 | one line; first E is overwritten and thick | applied |",
+  "| l09 | formula read | 1 | $A(a) \\sim \\overline{\\overline{A(a)}}$ | 85 | Latin A with cross stroke; two bars over the whole right side | applied |",
+  "| l11 | moved | 1-2 | after r10:1 | 88 | signs stand low right after the first word of r10, before the long second word | applied |",
+  "| l12 | formula read | 1 | $(x) A(x) \\sim (x) \\overline{\\overline{A}}(x)$ | 84 | two short bars over the second A only | applied |",
+  "| l12 | formula read | 4 | $(Ex)$ | 95 | bracket, E, x | applied |",
+  "| l14 | formula read | 1 | $\\mathfrak{A}(a,b,c) : (x)(y)(z) \\mathfrak{A}(x,y,z)$ | 90 | two formulas with a colon between them | applied |",
+  "| l16 | formula read | 1 | $(x)(y) \\mathfrak{A}(x,y)$ | 95 | before the word outline | applied |",
+  "| l16 | formula read | 4 | $(y)(x) \\mathfrak{A}(x,y)$ | 94 | end of row | applied |",
+  "| l18 | moved | 1-2 | after r17:1 | 88 | signs stand low right after the first word of r17, before the second | applied |",
+  "| l19 | formula read | 1 | $(x)(\\mathfrak{A} \\to \\mathfrak{B}(x))$ | 95 | start of row | applied |",
+  "| l19 | formula read | 4 | $\\mathfrak{A} \\to (x) \\mathfrak{B}(x)$ | 95 | end of row | applied |",
+  "| l22 | formula read | 1 | $(x)(\\mathfrak{A} \\vee \\mathfrak{B}(x))$ | 95 | start of row | applied |",
+  "| l22 | added | after 2 | in $\\mathfrak{A} \\vee (x) \\mathfrak{B}(x)$ | 93 | small sign as in r19, a crossed-out sign, then the formula | applied |",
+  "| l24 | moved | 1-2 | after r23:2 | 86 | signs stand low right after the second word of r23, before its last outline | applied |",
+  "| l26 | formula read | 2 | $(x)(\\mathfrak{A}(x) \\& \\mathfrak{B}(x))$ | 94 | after the colon | applied |",
+  "| l26 | formula read | 5 | $(x) \\mathfrak{A}(x) \\& (x) \\mathfrak{B}(x)$ | 94 | end of row, slightly raised | applied |",
+  "| l27 | formula read | 1 | $(Ex)(\\mathfrak{A}(x) \\vee \\mathfrak{B}(x))$ | 94 | left part of the row | applied |",
+  "| l27 | added | after 1 | „ „ $(Ex) \\mathfrak{A}(x) \\vee (Ex) \\mathfrak{B}(x)$ | 88 | two ditto marks under the words of r26, then a second formula; first E overwritten | applied |",
+  "| l28 | formula read | 1 | $\\overline{(x)} \\mathfrak{A}(x)$ | 92 | bar over the quantifier only | applied |",
+  "| l28 | formula read | 4 | $(Ex) \\overline{\\mathfrak{A}(x)}$ | 92 | bar over the letter with its argument | applied |",
+  "| l29 | formula read | 1 | $\\overline{(Ex)} \\mathfrak{A}(x)$ | 92 | bar over the quantifier only | applied |",
+  "| l29 | added | after 1 | „ „ $(x) \\overline{\\mathfrak{A}(x)}$ | 88 | two ditto marks under the words of r28, then a second formula with bar | applied |"
+ ],
+ "counts": {
+  "applied": 24
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 20 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 19; the other 1 are printed as doubtful in the running text, and the second reading is given here.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l22 | $\\mathfrak{A} \\vee (x) \\mathfrak{B}(x)$ | no formula typed at this place |",
+  ""
+ ]
+}

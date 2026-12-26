@@ -1,0 +1,73 @@
+{
+ "page": 81,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\alpha(a,r,b) \\& \\alpha(b,s,c) \\to (Ez)\\alpha(a,z,c)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)\\alpha(a,x,b) \\& (Ey)\\alpha(b,y,c) \\to (Ez)\\alpha(a,z,c)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$x = y$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "~~$(x)(y)({\\it Pu}(x) \\& {\\it Pu}(y) \\to (Ez)\\{{\\it Gr}(z) \\&$~~",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "~~${\\it Inc}(x,z)\\})$~~",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$(z)(u)$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [],
+ "counts": {
+  "applied": 13,
+  "doubt only, not applied": 2
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 3 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 3.  2 formulas only the second reader has are listed below the table.",
+  "",
+  "Only in the second reading: l11 $(x)(y)({\\it Pu}(x)\\,\\&\\,{\\it Pu}(y) \\to (Ez)\\{{\\it Gr}(z)\\,\\&$; l12 ${\\it Inc}(x,z)\\})$.",
+  ""
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "page": 71,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "06": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "kommt $\\mathfrak{A}$ an einer Sinne des Aussagenkalküls",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{A}$"
+   ],
+   "words_changed": false
+  },
+  "07": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "oder mehreren stellen in $\\mathfrak{S}$ vor, und entsteht",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{S}$"
+   ],
+   "words_changed": false
+  },
+  "08": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$\\mathfrak{T}$ aus $\\mathfrak{S}$ ¤, indem überall $\\mathfrak{A}$ durch $\\mathfrak{B}$ ersetzt wird, so ist $\\mathfrak{S}$ in $\\mathfrak{T}$ überführbar.",
+   "formulas": 6,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "09": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "nämlich $\\mathfrak{A} \\& \\mathfrak{C}$ ist überführbar in $\\mathfrak{B} \\& \\mathfrak{C}$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{A} \\& \\mathfrak{C}$",
+    "$\\mathfrak{B} \\& \\mathfrak{C}$"
+   ],
+   "words_changed": false
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{A} \\vee \\mathfrak{C}$ \" \" \" $\\mathfrak{B} \\vee \\mathfrak{C}$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{\\mathfrak{A}}$ \" \" \" $\\overline{\\mathfrak{B}}$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "[in?]",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [],
+   "words_changed": false
+  },
+  "13": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$\\mathfrak{A}(a)$ überführbar in $\\mathfrak{B}(a)$, so auch",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{A}(a)$",
+    "$\\mathfrak{B}(a)$"
+   ],
+   "words_changed": false
+  },
+  "14": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$(x)\\mathfrak{A}(x)$ in $(x)\\mathfrak{B}(x)$.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(x)\\mathfrak{A}(x)$",
+    "$(x)\\mathfrak{B}(x)$"
+   ],
+   "words_changed": false
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "wenn $\\mathfrak{A}$ in $\\mathfrak{B}$ überführbar ist, so kann aus $\\mathfrak{A}$ abgeleitet werden $\\mathfrak{B}$ aus $\\mathfrak{B}$",
+   "formulas": 5,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{A}$",
+    "$\\mathfrak{B}$",
+    "$\\mathfrak{A}$",
+    "$\\mathfrak{B}$",
+    "$\\mathfrak{B}$"
+   ],
+   "words_changed": false
+  },
+  "16": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "auch $\\mathfrak{A}$. doch können wir hieraus nicht",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{A}$"
+   ],
+   "words_changed": false
+  },
+  "18": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "von $A(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$A(a)$"
+   ],
+   "words_changed": false
+  },
+  "19": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "können wir zu $(x)A(x)$ und von da [zurückgelangen.?]",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(x)A(x)$"
+   ],
+   "words_changed": false
+  },
+  "20": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "aber $(x)A(x) \\sim A(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(x)A(x) \\sim A(a)$"
+   ],
+   "words_changed": false
+  },
+  "22": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A(a) \\to (x)A(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "25": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "bereits Unterschied im Aussagenkalkül. aus $A$ ableitbar $\\overline{A}$ (Einsetzung),",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$A$",
+    "$\\overline{A}$"
+   ],
+   "words_changed": false
+  },
+  "26": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "aus $\\overline{A}$ aus $A$. aber $A \\sim \\overline{A}$ nicht ableitbar.",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\overline{A}$",
+    "$A$",
+    "$A \\sim \\overline{A}$"
+   ],
+   "words_changed": false
+  }
+ },
+ "differences": [
+  "| l05 | (no word) | sinne | 65 |",
+  "| l05 | (no word) | des | 65 |",
+  "| l05 | (no word) | aussagenkalküls | 65 |",
+  "| l12 | in | ist | 72 |",
+  "| l19 | zurückgelangen. | gelangen. | 60 |"
+ ],
+ "collation": [],
+ "counts": {
+  "applied": 45,
+  "doubt only, not applied": 5
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 9 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 9.",
+  ""
+ ]
+}

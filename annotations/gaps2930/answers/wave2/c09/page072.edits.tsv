@@ -1,0 +1,14 @@
+r14	formula	1	$A(a) \& B \to A(a)$	93	Latin script letters; a (x) at the beginning of the line is crossed out and left out here
+r15	formula	1	$(x)(A(x) \& B) \to (x) A(x)$	96	clear; curve at the right end ties this row to r19
+r17	formula	1	$A(a) \& B \to B$	96	middle line of the frame; the lines above and below are r15 and r19
+r18	formula	3	$(Ex)$	96	after the two shorthand signs, below r16; big brace on the left
+r19	formula	1	$(x)(A(x) \& B) \to B$	96	clear; line drawn underneath
+r21	formula	1	$(x)(A(x) \& B) \to (x) A(x) \& B$	96	clear
+r22	formula	1	$A(a) \to (B \to A(a) \& B)$	95	left of the dividing line
+r22	insert	after 1	$A(a) \to (B \to (Ex)(A(x) \& B))$	70	second formula right of the dividing line, crammed at the page edge; "& B" and the closing bracket run down the edge; variable in the last A( ) blurred, x or a; number of closing brackets not certain
+r23	formula	1	$(x) A(x) \to A(a)$	95	left column, line drawn underneath
+r23	insert	after 1	$(Ex) A(x) \& B \to (Ex)(A(x) \& B)$	88	right of the dividing line; the part after the arrow stands one line lower, under a hooked line, at the height of r25
+r25	formula	1	$(x) A(x) \to B \to (A(a) \& B)$	93	bracket stands only before A(a), none before the first B; the formula at the right edge of this frame is the end of the right-hand one given in r23
+r26	formula	1	$(x) A(x) \to B \to (x)(A(x) \& B)$	94	clear; no bracket before the first B
+r27	formula	1	$(x) A(x) \& B \to (x)(A(x) \& B)$	95	clear
+r28	formula	3	$(x)(A(x) \& B) \sim (x) A(x) \& B$	95	clear

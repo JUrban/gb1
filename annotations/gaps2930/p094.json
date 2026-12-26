@@ -1,0 +1,156 @@
+{
+ "page": 94,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "02": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(y)(Eu)(Ev)(Ew) \\mathfrak{A}(x,y,u,v,w)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "wenn die Dinge ¤ gesetzt werden.",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 1,
+   "words_changed": false,
+   "at_marks": [
+    null
+   ]
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{A}(1,2,1,1,1) \\vee \\mathfrak{A}(1,2,2,2,2)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\vee \\mathfrak{A}(1,2,1,2,2) \\vee \\mathfrak{A}(1,2\\ 2,1,2) \\vee \\mathfrak{A}(1,2,2,2,1)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\vee \\mathfrak{A}(1,2,1,1,2) \\vee \\mathfrak{A}(1,2,1,2\\ 1) \\vee \\mathfrak{A}(1,2,2,1,1)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{A}(a,b,a,b,a) \\to (Eu)(Ev)(Ew) \\mathfrak{A}(a,b,u,v,w)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Eu)(Ev)(Ew) \\mathfrak{A}(a,b,u,v,w)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "nun Bindung der Variablen $a, b$ durch Allzeichen.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$a, b$"
+   ]
+  },
+  "20": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(y) A(x,y) \\to (x) A(x,x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "21": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "rechts Umbenennung von $x$ in $z$.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$x$",
+    "$z$"
+   ]
+  },
+  "23": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(z)(Ex)(Ey)(\\overline{A(x,y)} \\vee A(z,z))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "24": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$\\overline{A(1,1)} \\vee A(1,1)$ die Formel ist daher allgemeingültig.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\overline{A(1,1)} \\vee A(1,1)$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l02 | formula read | 1 | $(x)(y)(Eu)(Ev)(Ew) \\mathfrak{A}(x,y,u,v,w)$ | 94 | German A, five arguments | applied |",
+  "| l04 | formula read | 4 | $\\mathfrak{A}$ | 35 | one letter, oval with right stem, German A or a small a | doubt only, not applied |",
+  "| l04 | added | after 4 | ? | 45 | after the letter a blotted sign on the line with a looped sign with long upstroke above it, then a small wavy sign; not read | doubt only, not applied |",
+  "| l05 | moved | 1 | after r04:4 | 85 | the word stands in the line of r04, in the gap before \"gesetzt\" | applied |",
+  "| l10 | formula read | 1 | $\\mathfrak{A}(1,2,1,1,1) \\vee \\mathfrak{A}(1,2,2,2,2)$ | 93 | a sign before the third place is blotted out | applied |",
+  "| l11 | formula read | 1 | $\\vee \\mathfrak{A}(1,2,1,2,2) \\vee \\mathfrak{A}(1,2\\ 2,1,2) \\vee \\mathfrak{A}(1,2,2,2,1)$ | 88 | begins with the or-sign; in the second member no comma between the two 2 | applied |",
+  "| l12 | formula read | 1 | $\\vee \\mathfrak{A}(1,2,1,1,2) \\vee \\mathfrak{A}(1,2,1,2\\ 1) \\vee \\mathfrak{A}(1,2,2,1,1)$ | 88 | begins with the or-sign; a cancelled stroke before the third place; no comma before the last 1 of the second member | applied |",
+  "| l13 | formula read | 1 | $\\mathfrak{A}(a,b,a,b,a) \\to (Eu)(Ev)(Ew) \\mathfrak{A}(a,b,u,v,w)$ | 92 | the end runs down at the margin | applied |",
+  "| l15 | formula read | 1 | $(Eu)(Ev)(Ew) \\mathfrak{A}(a,b,u,v,w)$ | 94 | clear | applied |",
+  "| l16 | formula read | 5 | $a, b$ | 92 | two small letters with comma | applied |",
+  "| l20 | formula read | 1 | $(x)(y) A(x,y) \\to (x) A(x,x)$ | 85 | after the arrow a sign is scribbled over the opening bracket of (x) | applied |",
+  "| l21 | formula read | 4 | $x$ | 90 | small x | applied |",
+  "| l21 | formula read | 6 | $z$ | 85 | z like a 2, compare z in r23 | applied |",
+  "| l23 | formula read | 1 | $(z)(Ex)(Ey)(\\overline{A(x,y)} \\vee A(z,z))$ | 93 | bar over A(x,y) | applied |",
+  "| l24 | formula read | 1 | $\\overline{A(1,1)} \\vee A(1,1)$ | 94 | bar over the first member | applied |"
+ ],
+ "counts": {
+  "applied": 13,
+  "doubt only, not applied": 2
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 9 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 9.  1 formulas only the second reader has are listed below the table.",
+  "",
+  "Only in the second reading: l04 $a, b$.",
+  ""
+ ]
+}

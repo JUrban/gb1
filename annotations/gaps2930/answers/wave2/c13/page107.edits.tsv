@@ -1,0 +1,20 @@
+r02	formula	4	$a$	92	clear
+r04	formula	3	$a + n$	94	written above a struck n + a
+r04	formula	12	$n$	92	clear
+r05	formula	4	$(n, f(n))$	91	f blotted
+r05	formula	7	$a$	94	clear
+r05	formula	9	$\mathfrak{A}$	93	round German A
+r07	formula	5	$\mathfrak{A}(x, y, z) : z = y + b$	80	last letter blotted, b written over another letter
+r08	formula	3	$a$	93	clear; struck signs behind it
+r08	formula	6	$0$	92	zero
+r08	formula	13	$b \cdot n$	80	first letter blotted, b written over another letter
+r12	formula	1	$a \leq b$	92	the sign has two bars below
+r12	formula	5	$a$	94	clear
+r13	formula	1	$0$	78	blotted zero
+r13	formula	3	$b$	94	clear
+r13	formula	6	$a < b \sim (a \leq b \& a \neq b)$	92	clear
+r14	replace	1	eigenschaften.	45	small hook at the foot of the long stroke, as in the last word of r19, not as in the singular elsewhere
+r15	formula	6	$\neq 0$	94	clear
+r16	formula	5	$(m, n) < (p, q)$	94	clear
+r17	formula	3	$q \cdot m < p \cdot n$	94	clear
+r18	formula	4	$q \cdot m = p \cdot n$	94	clear

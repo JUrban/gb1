@@ -1,0 +1,9 @@
+r05	formula	1	$\mathfrak{K}_{x,y}(a,b; A(x,y))$	88	K as in r09, German hand, partly written over; index below it; A Latin
+r06	formula	1	$\sim (X)\{X(a) \& (u)(v)(X(u) \& A(u,v) \to X(v))$	93	the index at the top left belongs to r05
+r07	formula	1	$\to X(b)\}$	95	
+r09	formula	1	$(EY)(Ex)(Eind_{u,v} Y(u,v) \& (y) \mathfrak{K}_{u,v}(x,y; Y(u,v)))$	82	u,v written above struck x,y in the first Y; the index of Eind is corrected and hard to read
+r13	formula	1	$M(A) \to M(B)$	72	M(A) stands left of the frame; a struck term after the arrow; M could be meant as a German letter
+r13	struck	1		50	lies between the right arms of the large cross that cancels r12; one arm goes through M(A)
+r14	formula	1	$A(a) \to B(a), \overline{A(a)} \to \overline{B(a)}$	92	
+r14	struck	1		35	the end of one arm of the cross over r12 runs through the second A(a); probably only the tail of the stroke
+r15	formula	1	$(x)(A(x) \sim B(x))$	94	below the cross, not struck

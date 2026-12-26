@@ -1,0 +1,13 @@
+r04	delete	1		80	struck-out insertion, not to be typed: & (x) \overline{Y(x,x)}
+r05	delete	1		85	struck-out formula: (X)(EY)[(x)(y)(X(x,y) -> Y(x,y)) & Trans(Y)]. with struck insertion (x) \overline{X(x,x)} ->
+r06	delete	1		85	repeated frame on part of the struck insertion in r05
+r07	formula	1	$F(Y)$	75	script F, could be \mathfrak{F}; written above a struck F(Y)
+r11	formula	1	$(EY)[(x)(Ey) Y(x,y) \& (x)(y)(z)(Y(x,y) \& Y(x,z) \to y = z$	88	runs off the right edge; closing brackets not visible
+r14	formula	1	$(x)(EY)[F(Y) \& (z)(Y(0,z) \to z = x)$	82	bracket after (z) overwritten, maybe [ or {; F could be \mathfrak{F}
+r15	formula	1	$\& (y)(z)(u)(v)(Y(y,u) \& Y(z,v)$	93	long line under it is a separator, not typed
+r16	formula	1	$\& Sq(y,z) \to Sq(u,v))]$	88	Sq: initial capital with loop
+r18	formula	1	$(X)\{(Y)[(x)(Y(x) \to X(x)) \& (Ex) \overline{Y(x)}$	65	crossed by diagonal strokes, probably cancelled; X(x) overwritten; blot at end omitted
+r19	formula	1	$\to (Ex)(\overline{Y(x)} \& X(x))] \to (x) X(x)\}$	65	crossed by diagonal strokes, probably cancelled
+r20	formula	1	$\text{Umk. eind.}(Y) \& (x)(Ey) Y(x,y)$	85	insertion above r21 replacing its struck part
+r21	formula	1	$(EY) \& (Ex)\{(y) \overline{Y(y,x)} \& (Z)[Z(x) \&$	70	struck part after (EY) omitted (replaced by r20); brace after (Ex) faint in the overlap
+r22	formula	1	$\& (u)(v)(Z(u) \& Y(u,v) \to Z(v)) \to (w)Z(w)]$	87	final bracket at the page edge

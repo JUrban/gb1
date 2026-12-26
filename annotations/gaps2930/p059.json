@@ -1,0 +1,204 @@
+{
+ "page": 59,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "02": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "der Übergang von $\\mathfrak{A}(a)$ zu $(x)\\mathfrak{A}(x)$ durch vorsetzen von $A \\vee \\overline{A}$,",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{A}(a)$",
+    "$(x)\\mathfrak{A}(x)$",
+    "$A \\vee \\overline{A}$"
+   ],
+   "words_changed": false
+  },
+  "06": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "[Analogie?] [$\\sum_{n=1}^{k} \\varphi(n,1) + \\dots + \\sum_{n=1}^{k} \\varphi(n,100)$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "at_marks": [
+    null
+   ],
+   "words_changed": false
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$100$ $k$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "08": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$=$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$\\sum_{m=1} \\sum_{n=1} \\varphi(n,m)$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$\\sum_{n} \\sum_{n} \\varphi(n,n)$ wäre sinnlos.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\sum_{n} \\sum_{n} \\varphi(n,n)$"
+   ],
+   "words_changed": false
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\sum_{n} \\sum_{n} (n+2n)^n$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "bedeuten $\\sum_{n} \\sum_{m} (n+2m)^n$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\sum_{n} \\sum_{m} (n+2m)^n$"
+   ],
+   "words_changed": false
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "oder $\\sum_{n} \\sum_{m} (n+2m)^m$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\sum_{n} \\sum_{m} (n+2m)^m$"
+   ],
+   "words_changed": false
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(x)(\\mathfrak{A}(x) \\vee \\mathfrak{B}(x,x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "19": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "[stehen?] für $(x)(y)(\\mathfrak{A}(x) \\vee \\mathfrak{B}(x,y))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(x)(y)(\\mathfrak{A}(x) \\vee \\mathfrak{B}(x,y))$"
+   ],
+   "words_changed": false
+  },
+  "20": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "oder für $(x)(y)(\\mathfrak{A}(x) \\vee \\mathfrak{B}(y,x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(x)(y)(\\mathfrak{A}(x) \\vee \\mathfrak{B}(y,x))$"
+   ],
+   "words_changed": false
+  },
+  "21": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "oder für $(x)(y)(\\mathfrak{A}(x) \\vee \\mathfrak{B}(y,y))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(x)(y)(\\mathfrak{A}(x) \\vee \\mathfrak{B}(y,y))$"
+   ],
+   "words_changed": false
+  },
+  "22": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "Bemerkung: $\\mathfrak{A}(x)$ für sich ist",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{A}(x)$"
+   ],
+   "words_changed": false
+  },
+  "24": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "[unselbstständiger?] Bestandteil. $(x)\\mathfrak{A}(x)$ eigentlich nur eine Aussage über $\\mathfrak{A}$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(x)\\mathfrak{A}(x)$",
+    "$\\mathfrak{A}$"
+   ],
+   "words_changed": false
+  },
+  "25": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": ". $\\Pi(\\mathfrak{A})$ dieses Symbol würde aber keine Einsetzung gestatten bei",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\Pi(\\mathfrak{A})$"
+   ],
+   "words_changed": false
+  }
+ },
+ "differences": [
+  "| l06 | Analogie | analog | 65 |",
+  "| l24 | unselbstständiger | unselbständiger | 60 |"
+ ],
+ "collation": [],
+ "counts": {
+  "applied": 23,
+  "doubt only, not applied": 9
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 16 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 15; the other 1 are printed as doubtful in the running text, and the second reading is given here.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l09 | $\\sum_{m=1} \\sum_{n=1} \\varphi(n,m)$ | $\\sum_{m=1}^{100} \\sum_{n=1}^{k} \\varphi(n,m)$ |",
+  ""
+ ]
+}

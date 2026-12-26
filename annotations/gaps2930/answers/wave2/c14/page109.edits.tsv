@@ -1,0 +1,23 @@
+r02	formula	2	$Pt(a)$	93	P, t, (a)
+r02	formula	4	$Vg(a)$	90	V, g, (a)
+r03	formula	9	$(a) = 0 + (a)$	93	read sign for sign
+r04	insert	after 0	5)	92	number 5) at the start of the row
+r04	formula	1	$(Ex) [A(x) \& 0 \varepsilon x \& (y) (A(y) \& y \varepsilon x \to (y) \varepsilon x)]$	87	A(x) & and A(y) & stand below the line and are brought in by curved lines before 0 and before y; a blotted-out sign after the arrow left out
+r05	delete	1		70	this is the small addition A(y) & below r04; it is read inside the formula of r04
+r10	formula	1	$z$	93	z after the opening quotation mark
+r10	formula	6	$x$	95	x
+r10	formula	9	$y$	95	y
+r12	formula	1	$\Phi(a,b,c) \& \Phi(a',b',c) \to a = a' \& b = b'$	93	read sign for sign; the last b is written over a blot
+r17	formula	1	$\Phi(a,b,c) \to [(A(a) \vee B(a)) \& (A(b) \vee B(b)) \& B(c)]$	93	read sign for sign
+r18	formula	1	$(x) (y) ((A(x) \vee B(x) \& A(y) \vee B(y)) \to (Ez) \Phi(x,y,z))$	91	read sign for sign; no brackets round the two disjunctions
+r19	formula	1	$\Phi(a,b,c) \& \Phi(a,b,c') \to c = c'$	93	read sign for sign
+r20	formula	1	$\Phi(a,b,c) \& a = a' \to \Phi(a',b,c)$	91	first of three small lines behind a brace
+r21	formula	2	$=$	93	equality sign in quotation marks
+r21	formula	4	$A$	94	plain A
+r21	formula	6	$B$	94	plain B, no dash
+r21	formula	8	$\Phi(a,b,c) \& b = b' \to \Phi(a,b',c)$	86	middle line behind the brace; the stroke at the first b is blotted out; the lines above and below it are r20 and r23
+r23	formula	1	$\Phi(a,b,c) \& c = c' \to \Phi(a,b,c')$	85	third line behind the brace; the second Phi is blotted and no opening bracket can be told from it
+r27	formula	1	$a \eta b \to (A(a) \vee B(a)) \& \Gamma(b)$	92	read sign for sign
+r28	formula	1	$\Gamma$	94	Greek gamma after the opening bracket
+r28	move	1	after r29:10	85	small addition in brackets above r29; the line under it runs down to the gap after the word 10, before the comma
+r29	formula	4	$A$	95	plain A, dash after it

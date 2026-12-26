@@ -1,0 +1,17 @@
+r02	formula	1	$(x)(y)(Eu)(Ev)(Ew) \mathfrak{A}(x,y,u,v,w)$	96	
+r04	formula	4	$a, b$	65	second letter is overwritten with a blot; read as b
+r08	formula	3	$k$	94	
+r08	formula	10	$k$	94	
+r09	formula	2	$\dots$	80	the mark glued to word 2 is the dots of the list 1, 2, ..., k
+r09	formula	3	$k$	94	
+r10	formula	1	$\mathfrak{A}(1,2,1,1,1) \vee \mathfrak{A}(1,2,2,2,2)$	94	cancelled blot before the third argument left out
+r11	formula	1	$\vee \mathfrak{A}(1,2,1,2,2) \vee \mathfrak{A}(1,2 \, 2,1,2) \vee \mathfrak{A}(1,2,2,2,1)$	86	no comma seen after the second argument of the middle term; last term cramped
+r12	formula	1	$\vee \mathfrak{A}(1,2,1,1,2) \vee \mathfrak{A}(1,2,1,2 \, 1) \vee \mathfrak{A}(1,2,2,1,1)$	86	no comma before the last argument of the middle term; stray stroke before third argument of first term
+r13	formula	1	$\mathfrak{A}(a,b,a,b,a) \to (Eu)(Ev)(Ew) \mathfrak{A}(a,b,u,v,w)$	95	
+r15	formula	1	$(Eu)(Ev)(Ew) \mathfrak{A}(a,b,u,v,w)$	96	
+r16	formula	5	$a, b$	90	
+r20	formula	1	$(x)(y) A(x,y) \to (x) A(x,x)$	92	cancelled stroke before (x) on the right left out
+r21	formula	4	$x$	93	
+r21	formula	6	$z$	92	
+r23	formula	1	$(z)(Ex)(Ey)(\overline{A(x,y)} \vee A(z,z))$	95	
+r24	formula	1	$\overline{A(1,1)} \vee A(1,1)$	96	

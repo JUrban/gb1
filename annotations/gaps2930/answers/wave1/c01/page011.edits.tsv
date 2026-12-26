@@ -1,0 +1,4 @@
+r02	formula	1	$\overline{A} \vee B$	96	bar over A
+r04	formula	5	$A \& \overline{B}$	96	bar over B only
+r15	formula	1	$\mathfrak{B}(- - -)$ $\vdots$	75	own content: B ( - - - ), below it dots going down, large closing brace at the right; the line above it in the frame is r14
+r16	formula	1	$\mathfrak{K}(---)$	65	German K (loop, stem with hook, foot) ( long dash ); not the shape of the C with hook on the sheets, same letter as on page012

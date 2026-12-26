@@ -1,0 +1,8 @@
+r07	formula	2	$(A \to (B \to C)) \to (B \to (A \to C))$	95	middle line of the frame; the lines above and below are r06 and r08
+r11	formula	1	$(\overline{B} \to \overline{A}) \to (A \to B)$	95	bars over the first two letters; a large closing brace follows before the words
+r17	formula	1	$(A / B / C) / \{(D / (D / D)) / (E / B / (A / E / A / E))\}$	88	slanting strokes of different length: long after the first bracket, middle between the larger parts, short inside; no further brackets
+r18	formula	1	$\overline{A \vee A} \vee A$	93	left part of the frame, one bar over the first two letters; right of the dividing line begins the formula of r19
+r19	formula	1	$\{(A \to (B \to A)) \to [((\overline{C} \to (Q \to \overline{P})) \to \{(C \to (Q \to R)) \to ((P \to Q) \to (P \to R))\}) \to T]\} \to$	80	two lines right of the dividing line; the letter typed Q looks like Cl; goes on in r22
+r20	formula	1	$\overline{A} \vee (B \vee A)$ $\overline{A \vee B} \vee (B \vee A)$	92	two formulas one below the other in the frame
+r21	formula	1	$\overline{\overline{A} \vee B} \vee (\overline{C \vee A} \vee (C \vee B))$	86	A has its own bar under the long one; the part from the second v on lies right of the frame (seen in overview and at the foot of r19), its lower edge is cut by the page end
+r22	formula	1	$\to (U \to T)$	85	frame holds only the bracket and the start of U; the rest seen in overview and at the foot of r19; end of the formula of r19

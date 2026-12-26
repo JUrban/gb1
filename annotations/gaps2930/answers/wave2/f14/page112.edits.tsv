@@ -1,0 +1,12 @@
+r02	delete	1		70	whole formula struck through; it reads a = b \to (x) (a \varepsilon x [struck letter] \to b \varepsilon x)
+r03	delete	1		70	struck through; it reads a = b \to
+r04	formula	1	$a = b \& a \varepsilon c \to b \varepsilon c$	96	
+r05	formula	1	$a = b \& a \eta c \to b \eta c$	96	
+r07	formula	1	$m$	94	
+r07	formula	2	$n$	94	
+r10	formula	6	$((x, y), z)$	94	
+r10	formula	11	$(x, (y, z))$	94	
+r13	formula	1	$a$	95	
+r13	formula	10	$a$	95	
+r18	formula	2	$c$	92	
+r18	formula	7	$c$	92	

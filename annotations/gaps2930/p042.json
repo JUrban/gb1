@@ -1,0 +1,98 @@
+{
+ "page": 42,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "12": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "[$A = w, \\ B = a$?], so bekommen wir: $(w \\to a) \\to ((w \\to b) \\to (w \\to a \\& b))$",
+   "formulas": 2,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "at_marks": [
+    null,
+    "$(w \\to a) \\to ((w \\to b) \\to (w \\to a \\& b))$"
+   ],
+   "words_changed": false
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$C = b$ [$a \\to (b \\to a \\& b)$?]",
+   "formulas": 2,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a \\to (b \\to f) = a \\to f = f$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "man beachte, dass die Formel $(B \\to A) \\to ((C \\to A) \\to (B \\vee C \\to A))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(B \\to A) \\to ((C \\to A) \\to (B \\vee C \\to A))$"
+   ],
+   "words_changed": false
+  },
+  "16": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "bei der entsprechenden Einsetzung $A = f, \\ B = a, \\ C = b$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$A = f, \\ B = a, \\ C = b$"
+   ],
+   "words_changed": false
+  },
+  "17": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "ergibt: $(a \\to f) \\to ((b \\to f) \\to (a \\vee b \\to f))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(a \\to f) \\to ((b \\to f) \\to (a \\vee b \\to f))$"
+   ],
+   "words_changed": false
+  },
+  "18": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$= f \\to (f \\to (w \\to f)) = f \\to (f \\to f) = f \\to w = w$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [],
+ "counts": {
+  "applied": 12,
+  "doubt only, not applied": 1
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 8 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 6; the other 2 are printed as doubtful in the running text, and the second reading is given here.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l12 | $A = w, \\ B = a$ | $A = w, B = a, C = b$ |",
+  "| l13 | $a \\to (b \\to a \\& b)$ | no formula typed at this place |",
+  ""
+ ]
+}

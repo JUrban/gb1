@@ -1,0 +1,24 @@
+r01	formula	7	$a$	85	single small a
+r05	formula	2	$\mathfrak{B}(a)$	92	a struck letter stands before it
+r05	formula	4	$(x) \mathfrak{B}(x)$	92	
+r05	insert	after 6	$a$	85	a at the end of the row, after falls
+r06	formula	6	$x$	90	
+r06	formula	9	$\mathfrak{B}(a)$	90	
+r07	formula	3	$b, y$	70	first letter a looped b, could be German b or C
+r09	formula	5	$(x) \mathfrak{A}(x)$	92	
+r09	formula	7	$(y) \mathfrak{A}(y)$	92	
+r09	formula	9	$\mathfrak{A}(a)$	92	
+r10	formula	4	$(x) A(x) \to A(a)$	85	Latin-hand A here, unlike the German A of the rows around
+r11	formula	3	$\mathfrak{A}(a)$	92	a struck letter and a stand before it, not typed
+r11	formula	5	$(Ex) \mathfrak{A}(x)$	92	
+r11	formula	8	$x$	90	
+r11	formula	11	$\mathfrak{A}(a)$	80	small and cramped at the edge
+r12	formula	6	$a$	90	
+r13	formula	3	$\mathfrak{B} \to \mathfrak{A}(a)$	93	
+r13	formula	5	$\mathfrak{B} \to (Ex) \mathfrak{A}(x)$	93	
+r14	formula	5	$x$	85	
+r14	formula	9	$\mathfrak{A}(a)$	90	a small E-like sign above the row before nur is not typed
+r19	formula	1	$\mathfrak{A}(a) \to (Ex) \mathfrak{A}(x)$	93	
+r19	insert	after 1	$(x) \mathfrak{A}(x) \to \mathfrak{A}(a)$	92	second formula of the row
+r20	formula	1	$(Ex) \mathfrak{A}(x) \to \mathfrak{A}(a)$	80	crossed by slanting strokes and wavy underline; letters partly hidden
+r20	insert	after 1	$\mathfrak{A}(a) \to (x) \mathfrak{A}(x)$	75	second formula, also crossed by strokes

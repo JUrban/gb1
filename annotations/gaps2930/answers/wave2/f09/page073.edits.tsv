@@ -1,0 +1,19 @@
+r02	formula	1	$(x) (B \to A(x)) \to (B \to A(a))$	95	
+r03	formula	1	$(x) (B \to A(x)) \to (B \to (x) A(x))$	95	
+r04	formula	1	$(x) A(x) \to A(a)$	88	a slanted crossed sign stands before it (cross or reference mark), not typed
+r05	formula	1	$(B \to (x) A(x)) \to (B \to A(a))$	95	
+r06	formula	1	$\to (x) (B \to A(x))$	95	begins with the arrow
+r07	formula	1	$(x) (B \to A(x)) \sim (B \to (x) A(x))$	94	a struck-out sign after the tilde is left out
+r08	formula	1	$(x) (B \vee A(x)) \sim (B \vee (x) A(x))$	95	
+r10	formula	2	$(Ex)$	96	
+r11	formula	1	$(Ex) (B \vee A(x)) \sim (B \vee (Ex) A(x))$	95	brace after it is no part of the formula
+r13	formula	1	$(Ex) (B \to A(x)) \sim (B \to (Ex) A(x))$	95	
+r14	formula	5	$x$	88	struck blot follows
+r15	formula	1	$(x) (Ey) (z) (\mathfrak{A}(x) \& \mathfrak{B}(y,z) \& \mathfrak{C})$	93	dotted line under (z), not typed
+r16	formula	1	$(z) (\mathfrak{A}(a) \& \mathfrak{B}(b,z) \& \mathfrak{C})$	92	
+r17	formula	1	$\sim (\mathfrak{A}(a) \& (z) \mathfrak{B}(b,z) \& \mathfrak{C})$	92	struck-out sign before (z) left out
+r18	formula	1	$(Ey) (z) (\mathfrak{A}(a) \& \mathfrak{B}(y,z) \& \mathfrak{C})$	91	struck-out sign at the start left out
+r19	formula	1	$\sim (Ey) (\mathfrak{A}(a) \& (z) \mathfrak{B}(y,z) \& \mathfrak{C})$	93	
+r20	formula	1	$\sim (\mathfrak{A}(a) \& (Ey) (z) \mathfrak{B}(y,z) \& \mathfrak{C})$	93	
+r21	formula	1	$(x) (Ey) (z) (\mathfrak{A}(x) \& \mathfrak{B}(y,z) \& \mathfrak{C}) \sim (x) (\mathfrak{A}(x) \& (Ey) (z) \mathfrak{B}(y,z) \& \mathfrak{C})$	90	small and crowded
+r22	formula	1	$\sim (x) \mathfrak{A}(x) \& (Ey) (z) \mathfrak{B}(y,z) \& \mathfrak{C}$	91	

@@ -1,0 +1,42 @@
+r01	insert	after 3	für das	80	framed as r02: long slanting stroke (für) with e-loop at its foot (das), between schema and allzeichen
+r01	insert	after 5	die bedingung	80	small words above the line, a bracket line runs from them down to the place before word 6
+r01	replace	6	hinzu	70	sign for in/hin joined to the zu loop, inside the bracket of the addition; not statt
+r01	insert	after 6	dass für	65	after the comma small open e/c sign, then thick slanting stroke, before the letter a
+r01	formula	7	$a$	93	single longhand a
+r01	replace	9	mehrere	50	mehr sign with a longer ending
+r01	replace	10-11	vorder-	75	one outline at the line end (f/v stroke with loop), same beginning as vorderglied in r03; glieder follows in r03
+r03	replace	2	stehen	50	st-sign followed by raised können; no t visible
+r03	replace	6	dass	60	e sign after the comma, dass/das have the same sign
+r03	replace	7-8	überhaupt	70	only one outline (crossed über-sign with h curve) between das and kein
+r03	replace	13	braucht	35	small thick raised s-hook before the colon, not the long loop of auch
+r04	replace	2	können	88	raised double wave, same sign as können in r03; the blot after it is struck out
+r05	formula	2	$\mathfrak{B}(a)$	93	a struck letter stands before it
+r05	formula	4	$(x)\mathfrak{B}(x)$	95	clear
+r05	replace	5	übergehen	60	ending curls round at the end, unlike übergang; same outline as page 70 r03
+r05	insert	after 6	$a$	92	longhand a at the line end after falls
+r06	formula	6	$x$	94	x directly before the slanting stroke of nicht
+r06	formula	9	$\mathfrak{B}(a)$	94	clear
+r07	formula	3	$b, y$	92	longhand b, y followed by exclamation mark
+r08	replace	9	ohne weitere	35	two separate underlined signs: a flat bowl, then a small w-like sign; cannot be one word
+r09	replace	2	heisst	60	small hook, same pair of signs as das heisst on page 70 r16 and r18
+r09	formula	5	$(x)\mathfrak{A}(x)$	95	clear
+r09	formula	7	$(y)\mathfrak{A}(y)$	95	clear
+r09	formula	9	$\mathfrak{A}(a)$	94	clear
+r10	formula	4	$(x)A(x) \to A(a)$	94	A in the Latin script with cross stroke
+r11	formula	3	$\mathfrak{A}(a)$	93	a struck Latin A a stands before it
+r11	formula	5	$(Ex)\mathfrak{A}(x)$	95	clear
+r11	formula	8	$x$	94	x before nicht
+r11	formula	11	$\mathfrak{A}(a)$	88	argument a blurred
+r12	replace	1	vorkommt	75	ends like vorkommt in r06, without the extra wave of vorkommen in r14
+r12	insert	after 1	(keine	85	opening bracket and long flat arch with hook before voraussetzung
+r12	replace	3	über das	60	crossed über-sign joined to an e-loop, not der
+r12	replace	4	auftreten	50	same outline as auftreten on page 70 r02
+r12	formula	6	$a$	92	longhand a, exclamation mark and closing bracket follow
+r13	formula	3	$\mathfrak{B} \to \mathfrak{A}(a)$	95	clear
+r13	formula	5	$\mathfrak{B} \to (Ex)\mathfrak{A}(x)$	95	clear
+r14	formula	5	$x$	94	x after the colon
+r14	formula	9	$\mathfrak{A}(a)$	92	argument a blurred
+r19	formula	1	$\mathfrak{A}(a) \to (Ex)\mathfrak{A}(x)$, $(x)\mathfrak{A}(x) \to \mathfrak{A}(a)$	94	two formulas separated by a comma
+r20	insert	after 0	aber nicht:	92	angle sign (aber), slanting stroke (nicht), colon before the first formula
+r20	formula	1	$(Ex)\mathfrak{A}(x) \to \mathfrak{A}(a)$ $\mathfrak{A}(a) \to (x)\mathfrak{A}(x)$	90	two formulas side by side, slanting strokes drawn through both, wavy line under both
+r20	struck	1		30	several slanting strokes through both formulas; may only mark them as not valid

@@ -1,0 +1,151 @@
+{
+ "page": 26,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "16": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "aus $\\underline{(\\overline{A} \\to \\overline{B}) \\to (B \\to A)}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\underline{(\\overline{A} \\to \\overline{B}) \\to (B \\to A)}$"
+   ],
+   "words_changed": false
+  },
+  "17": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "leitet man zunächst ab: $\\overline{B} \\to (B \\to A)$,",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\overline{B} \\to (B \\to A)$"
+   ],
+   "words_changed": false
+  },
+  "19": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "daraus durch Einsetzung: $\\overline{\\overline{A}} \\to (\\overline{A} \\to \\overline{\\overline{\\overline{A}}})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\overline{\\overline{A}} \\to (\\overline{A} \\to \\overline{\\overline{\\overline{A}}})$"
+   ],
+   "words_changed": false
+  },
+  "20": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\underline{(\\overline{A} \\to \\overline{\\overline{\\overline{A}}}) \\to (\\overline{\\overline{A}} \\to A)}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "22": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{\\overline{A}} \\to (\\overline{\\overline{A}} \\to A)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "23": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\underline{(\\overline{\\overline{A}} \\to (\\overline{\\overline{A}} \\to A)) \\to (\\overline{\\overline{A}} \\to A)}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "25": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{\\overline{A}} \\to A$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "26": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "durch Einsetzung daraus $\\overline{\\overline{\\overline{A}}} \\to \\overline{A}$.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\overline{\\overline{\\overline{A}}} \\to \\overline{A}$"
+   ],
+   "words_changed": false
+  },
+  "27": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\underline{(\\overline{\\overline{\\overline{A}}} \\to \\overline{A}) \\to (A \\to \\overline{\\overline{A}})}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "29": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A \\to \\overline{\\overline{A}}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "30": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$(A \\to B) \\to (\\overline{\\overline{A}} \\to \\overline{\\overline{B}})$ mit Hilfe von i 4).",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(A \\to B) \\to (\\overline{\\overline{A}} \\to \\overline{\\overline{B}})$"
+   ],
+   "words_changed": false
+  },
+  "31": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\underline{(\\overline{\\overline{A}} \\to \\overline{\\overline{B}}) \\to (\\overline{B} \\to \\overline{A})}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "33": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(A \\to B) \\to (\\overline{B} \\to \\overline{A})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [],
+ "counts": {
+  "doubt only, not applied": 1,
+  "applied": 17
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 13 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 13.  1 formulas only the second reader has are listed below the table.",
+  "",
+  "Only in the second reading: l30 ${\\rm I} \\ 4)$.",
+  ""
+ ]
+}

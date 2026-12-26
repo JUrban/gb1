@@ -1,0 +1,15 @@
+r03	formula	1	$(x) [ x \varepsilon a \to (Ey) ( (z) A(x, z) \sim z = y ) ]$	90	a struck letter after the arrow is left out; A looks Latin (plain)
+r04	formula	1	$\to (Eu) (v) [ v \varepsilon u \sim (Ew) (w \varepsilon a \& A(w, v)) ]$	92	A Latin (plain)
+r12	formula	3	$B$	95	
+r12	formula	8	$\Gamma$	95	
+r13	formula	7	$A$	95	
+r13	formula	11	$B$	95	
+r16	formula	7	$A$	95	
+r21	formula	1	$a = a \quad , \quad a = b \& a = c \to b = c$	92	
+r22	formula	1	$A(a) \& A(b) \to \{ a = b \sim (x) (a \varepsilon x \sim b \varepsilon x)$	85	the brace spans this line and r23
+r22	insert	after 1	$a \varepsilon b \to A(a) \& A(b)$	80	at the right, set off by a corner line (left side and top)
+r23	formula	1	$a = b \sim (x) (x \varepsilon a \sim x \varepsilon b)$	92	second line under the brace of r22
+r24	formula	3	$(Ex) (y) (\overline{y \varepsilon x})$	80	closing brackets and reach of the bar; curved tie line below to r25
+r24	formula	5	$0$	75	sign with a flick on top; could be a letter o
+r25	formula	1	$A(x) \& A(y) \to$	80	small addition under r24, tied by a curved line; a bracket before the first A may be part of that line
+r26	formula	5	$a + (b)$	85	b is overwritten

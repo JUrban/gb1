@@ -1,0 +1,15 @@
+r01	formula	4	$\overline{w} = f, \ \overline{f} = w , \ \overline{a} = b, \ \overline{b} = c, \ \overline{c} = a$	95	five equations, each left side with a bar
+r12	formula	1	$A = w, \ B = a$	85	two lines one above the other, brace to the right embracing also the line of r13
+r12	replace	4	bekommen	65	b with arch and hook, ending as in page 41 r06
+r12	replace	5	wir	80	single small raised c sign
+r12	formula	6	$(w \to a) \to ((w \to b) \to (w \to a \& b))$	95	formula after the colon
+r13	formula	1	$C = b$	85	third line inside the brace; the b is a loop with a foot
+r13	insert	after 1	$a \to (b \to a \& b)$	94	at the right in the same frame; one blotted sign after the second arrow
+r14	formula	1	$a \to (b \to f) = a \to f = f$	95	chain of equations with a full stop
+r15	replace	2	beachte	50	short outline with a high arch at the end, could be beachte
+r15	replace	3	dass	70	small e sign, same for das and dass; the sign for die follows
+r15	formula	6	$(B \to A) \to ((C \to A) \to (B \vee C \to A))$	94	Latin script; the brackets before C run together
+r16	formula	5	$A = f, \ B = a, \ C = b$	95	three equations, then one struck-out outline at the row end
+r17	formula	2	$(a \to f) \to ((b \to f) \to (a \vee b \to f))$	95	formula after the colon
+r18	formula	1	$= f \to (f \to (w \to f)) = f \to (f \to f) = f \to w = w$	95	chain starting with an equals sign
+r22	formula	3	$\sim (p \& -q)$	94	wave sign before the bracket, one blotted sign after the ampersand

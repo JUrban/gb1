@@ -1,0 +1,195 @@
+{
+ "page": 69,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "02": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "~~$(x)(y)(z)$~~",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "05": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$A(a,b) \\vee \\overline{A(a,b)}$ (Einsetzung in $A \\vee \\overline{A}$)",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$A(a,b) \\vee \\overline{A(a,b)}$",
+    "$A \\vee \\overline{A}$"
+   ],
+   "words_changed": false
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(y)(A(a,y) \\vee \\overline{A(a,y)})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(y)(A(x,y) \\vee \\overline{A(x,y)})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "08": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "ebenso $(x)(y)(A(x,y) \\to (B(x) \\to A(x,y)))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(x)(y)(A(x,y) \\to (B(x) \\to A(x,y)))$"
+   ],
+   "words_changed": false
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(y)(z)(A(x) \\to (B(y,z) \\to A(x)))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "Vertauschung: $(x)(y)(z)A(x,y,z) \\to (y)(z)A(a,y,z)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(x)(y)(z)A(x,y,z) \\to (y)(z)A(a,y,z)$"
+   ],
+   "words_changed": false
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(y)(z)A(a,y,z) \\to (z)A(a,b,z)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(z)A(a,b,z) \\to A(a,b,c)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(y)(z)A(x,y,z) \\to A(a,b,c)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (x)A(x,b,c)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (z)(x)A(x,b,z)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (y)(z)(x)A(x,y,z)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "22": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)\\mathfrak{A}(x) \\to \\mathfrak{A}(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "23": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{B}(a) \\to (Ex)\\mathfrak{B}(x)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "24": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)\\mathfrak{A}(x) \\to \\mathfrak{B}(a)$ $\\mathfrak{A}(a) \\to (Ex)\\mathfrak{B}(x)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "25": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)\\mathfrak{A}(x) \\to (x)\\mathfrak{B}(x)$ $(Ex)\\mathfrak{A}(x) \\to (Ex)\\mathfrak{B}(x)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "26": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "Voraussetzung $a$ kommt in der Ausgangsformel nur an den argumentstellen vor, und $x$ kommt darin nicht vor.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$a$",
+    "$x$"
+   ],
+   "words_changed": false
+  }
+ },
+ "differences": [],
+ "collation": [],
+ "counts": {
+  "applied": 25,
+  "doubt only, not applied": 2
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 19 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 19.  1 formulas only the second reader has are listed below the table.",
+  "",
+  "Only in the second reading: l02 $(x) (y) (z)$.",
+  ""
+ ]
+}

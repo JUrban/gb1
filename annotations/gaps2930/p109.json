@@ -1,0 +1,186 @@
+{
+ "page": 109,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "02": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "3) $Pt(a)$ 4) $Vg(a)$ (Menge der Teilmengen, Vereinigungsmenge",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$Pt(a)$",
+    "$Vg(a)$"
+   ]
+  },
+  "03": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "als mengen- Dinge.) (Folgerung aus 2): Existenz von $(a) = 0 + (a)$.)",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(a) = 0 + (a)$"
+   ]
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "5) [$(Ex) [A(x) \\& 0 \\varepsilon x \\& (y) (A(y) \\& y \\varepsilon x \\to (y) \\varepsilon x)]$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "„ $z$ ist das Paar, welches $x$ als erstes, $y$ als zweites Element hat“.",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\Phi(a,b,c) \\& \\Phi(a',b',c) \\to a = a' \\& b = b'$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\Phi(a,b,c) \\to [(A(a) \\vee B(a)) \\& (A(b) \\vee B(b)) \\& B(c)]$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x) (y) ((A(x) \\vee B(x) \\& A(y) \\vee B(y)) \\to (Ez) \\Phi(x,y,z))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "19": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\Phi(a,b,c) \\& \\Phi(a,b,c') \\to c = c'$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "20": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$\\Phi(a,b,c) \\& a = a' \\to \\Phi(a',b,c)$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "21": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Identität „ $=$“ für $A$ und $B$ - Dinge. $\\Phi(a,b,c) \\& b = b' \\to \\Phi(a,b',c)$",
+   "formulas": 4,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "23": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\Phi(a,b,c) \\& c = c' \\to \\Phi(a,b,c')$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "27": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a \\eta b \\to (A(a) \\vee B(a)) \\& \\Gamma(b)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "28": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "( $\\Gamma$ -dinge",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "29": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "1) zu jedem $A$ - Dinge gibt es eine Menge, welche dieses Ding als einziges",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$A$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l02 | formula read | 2 | $Pt(a)$ | 93 | P, t, (a) | applied |",
+  "| l02 | formula read | 4 | $Vg(a)$ | 90 | V, g, (a) | applied |",
+  "| l03 | formula read | 9 | $(a) = 0 + (a)$ | 93 | read sign for sign | applied |",
+  "| l04 | added | after 0 | 5) | 92 | number 5) at the start of the row | applied |",
+  "| l04 | formula read | 1 | $(Ex) [A(x) \\& 0 \\varepsilon x \\& (y) (A(y) \\& y \\varepsilon x \\to (y) \\varepsilon x)]$ | 87 | A(x) & and A(y) & stand below the line and are brought in by curved lines before 0 and before y; a blotted-out sign after the arrow left out | applied |",
+  "| l05 | taken out | 1 |  | 70 | this is the small addition A(y) & below r04; it is read inside the formula of r04 | applied |",
+  "| l10 | formula read | 1 | $z$ | 93 | z after the opening quotation mark | applied |",
+  "| l10 | formula read | 6 | $x$ | 95 | x | applied |",
+  "| l10 | formula read | 9 | $y$ | 95 | y | applied |",
+  "| l12 | formula read | 1 | $\\Phi(a,b,c) \\& \\Phi(a',b',c) \\to a = a' \\& b = b'$ | 93 | read sign for sign; the last b is written over a blot | applied |",
+  "| l17 | formula read | 1 | $\\Phi(a,b,c) \\to [(A(a) \\vee B(a)) \\& (A(b) \\vee B(b)) \\& B(c)]$ | 93 | read sign for sign | applied |",
+  "| l18 | formula read | 1 | $(x) (y) ((A(x) \\vee B(x) \\& A(y) \\vee B(y)) \\to (Ez) \\Phi(x,y,z))$ | 91 | read sign for sign; no brackets round the two disjunctions | applied |",
+  "| l19 | formula read | 1 | $\\Phi(a,b,c) \\& \\Phi(a,b,c') \\to c = c'$ | 93 | read sign for sign | applied |",
+  "| l20 | formula read | 1 | $\\Phi(a,b,c) \\& a = a' \\to \\Phi(a',b,c)$ | 91 | first of three small lines behind a brace | applied |",
+  "| l21 | formula read | 2 | $=$ | 93 | equality sign in quotation marks | applied |",
+  "| l21 | formula read | 4 | $A$ | 94 | plain A | applied |",
+  "| l21 | formula read | 6 | $B$ | 94 | plain B, no dash | applied |",
+  "| l21 | formula read | 8 | $\\Phi(a,b,c) \\& b = b' \\to \\Phi(a,b',c)$ | 86 | middle line behind the brace; the stroke at the first b is blotted out; the lines above and below it are r20 and r23 | applied |",
+  "| l23 | formula read | 1 | $\\Phi(a,b,c) \\& c = c' \\to \\Phi(a,b,c')$ | 85 | third line behind the brace; the second Phi is blotted and no opening bracket can be told from it | applied |",
+  "| l27 | formula read | 1 | $a \\eta b \\to (A(a) \\vee B(a)) \\& \\Gamma(b)$ | 92 | read sign for sign | applied |",
+  "| l28 | formula read | 1 | $\\Gamma$ | 94 | Greek gamma after the opening bracket | applied |",
+  "| l28 | moved | 1 | after r29:10 | 85 | small addition in brackets above r29; the line under it runs down to the gap after the word 10, before the comma | applied |",
+  "| l29 | formula read | 4 | $A$ | 95 | plain A, dash after it | applied |"
+ ],
+ "counts": {
+  "applied": 23
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 12 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 10; the other 2 are printed as doubtful in the running text, and the second reading is given here.  2 formulas only the second reader has are listed below the table.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l04 | $(Ex) [A(x) \\& 0 \\varepsilon x \\& (y) (A(y) \\& y \\varepsilon x \\to (y) \\varepsilon x)]$ | $(Ex) [ 0 \\varepsilon x \\& (y) (y \\varepsilon x \\to y + (y) \\varepsilon x) ]$ |",
+  "| l20 | $\\Phi(a,b,c) \\& a = a' \\to \\Phi(a',b,c)$ | $\\{ \\Phi(a, b, c) \\& a = a' \\to \\Phi(a', b, c)$ |",
+  "",
+  "Only in the second reading: l04 $A(x) \\&$; l05 $A(y) \\&$.",
+  ""
+ ]
+}

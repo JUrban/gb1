@@ -1,0 +1,27 @@
+r00	formula	5	$A$	95	plain A
+r00	formula	9	$\Gamma$	95	Greek gamma, dash
+r01	replace	1	IV.	90	Roman number of the section, with a full stop, line above it
+r01	move	1	after r00:0	80	the number stands at the left margin at the head of the line of r00
+r03	formula	7	$m$	88	m above blotted-out letters
+r03	formula	9	$\Gamma$	95	Greek gamma
+r03	formula	16	$A$	90	A above a blotted-out letter
+r04	formula	2	$\varepsilon$	94	epsilon, dash
+r04	formula	9	$m$	91	m above a crossed-out letter
+r04	formula	11	$A$	95	plain A, dash
+r04	formula	14	$a$	94	small a
+r05	formula	1	$(x) (x \eta m \sim x \varepsilon a)$	93	a blotted-out letter before m left out
+r08	formula	1	$(Ex) (y) A(x) \& (y)$	75	the first (y) is blotted; the whole row carries a strike-out line
+r08	struck	1		92	one long line through the whole row and a second curved one
+r09	formula	1	$\Gamma(m) \& (Ex) [A(x) \& (y) (y \eta m \to y \varepsilon x)]$	93	read sign for sign
+r10	formula	1	$\to (Ex) [A(x) \& (y) (y \eta m \sim y \varepsilon x)]$	90	A(x) & stands above the line and is brought in after the square bracket; the bracket after Ex runs together with the square one
+r12	formula	3	$A$	93	plain A after a blotted-out letter
+r12	formula	5	$a$	93	small a
+r12	formula	7	$\varepsilon$	93	epsilon, dash
+r14	formula	3	$A$	95	plain A
+r14	formula	6	$b$	94	small b
+r15	formula	3	$b$	94	small b
+r15	formula	6	$\varepsilon$	94	epsilon, dash
+r18	formula	5	$B$	95	plain B, dash
+r18	formula	10	$(x,y)$	94	read sign for sign
+r20	formula	4	$((x),(0,(y)))$	92	read sign for sign
+r22	formula	1	$a = b \sim A(a) \& A(b) \& (x) (x \varepsilon a \sim x \varepsilon b)$	89	read sign for sign; the (x) is squeezed, the next x is written over a blot

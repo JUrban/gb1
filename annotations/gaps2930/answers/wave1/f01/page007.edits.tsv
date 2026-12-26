@@ -1,0 +1,4 @@
+r04	formula	1	$\&\,\underline{(D \lor B)}\,\&\,\underline{(D \lor C)}$	95	continuation of the row above; D may be German \mathfrak{D}
+r07	formula	4	$B\,\&\,C\,\&\,(A \lor D)$	96	
+r18	formula	1	$(A\,\&\,B) \lor (\overline{A}\,\&\,\overline{B})$	97	
+r18	formula	2	$A, B$	90	written small above the line, over an underline

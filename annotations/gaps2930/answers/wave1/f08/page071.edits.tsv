@@ -1,0 +1,37 @@
+r02	formula	1	$\mathfrak{A}$	93	
+r02	formula	4	$\mathfrak{B}$	93	
+r02	formula	7	$\mathfrak{A} \sim \mathfrak{B}$	95	
+r06	formula	2	$\mathfrak{A}$	93	
+r07	insert	after 2	$\mathfrak{S}$	65	German letter after the in sign, S or T
+r08	formula	1	$\mathfrak{T}$	85	crossed 7-like letter
+r08	formula	3	$\mathfrak{S}$	75	the low stroke after it taken as a comma, could be index 1
+r08	formula	7	$\mathfrak{A}$	93	
+r08	formula	9	$\mathfrak{B}$	92	
+r08	insert	after 13	$\mathfrak{S}$	75	no mark; the in sign stands between this and the next letter
+r08	insert	after 13	$\mathfrak{T}$	80	no mark; before the überführbar sign
+r09	formula	3	$\mathfrak{A} \& \mathfrak{C}$	90	
+r09	insert	after 4	$\mathfrak{B} \& \mathfrak{C}$	90	no mark, right end of the row
+r10	formula	1	$\mathfrak{A} \vee \mathfrak{C}$	95	
+r10	insert	after 1	$\mathfrak{B} \vee \mathfrak{C}$	95	after the ditto marks
+r11	formula	1	$\overline{\mathfrak{A}}$	95	
+r11	insert	after 1	$\overline{\mathfrak{B}}$	95	after the ditto marks
+r13	formula	1	$\mathfrak{A}(a)$	95	
+r13	formula	4	$\mathfrak{B}(a)$	95	
+r14	formula	1	$(x) \mathfrak{A}(x)$	95	
+r14	insert	after 1	$(x) \mathfrak{B}(x)$	95	after the in sign
+r15	formula	2	$\mathfrak{A}$	93	
+r15	insert	after 2	$\mathfrak{B}$	88	no mark, after the in sign
+r15	formula	8	$\mathfrak{A}$	93	
+r15	insert	after 10	$\mathfrak{B}$	80	no mark, before a struck blot
+r15	insert	after 11	$\mathfrak{B}$	85	no mark, row end
+r16	formula	2	$\mathfrak{A}$	92	
+r18	formula	2	$A(a)$	88	Latin-hand A from here on
+r19	formula	4	$(x) A(x)$	93	
+r20	formula	1	$(x) A(x) \sim A(a)$	95	
+r22	formula	1	$A(a) \to (x) A(x)$	95	
+r24	delete	1		75	a small struck mark and a dot, no formula
+r25	formula	6	$A$	93	
+r25	formula	8	$\overline{A}$	93	
+r26	formula	2	$\overline{A}$	93	
+r26	formula	4	$A$	93	
+r26	formula	6	$A \sim \overline{A}$	95	

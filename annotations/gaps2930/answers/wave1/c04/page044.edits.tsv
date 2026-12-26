@@ -1,0 +1,19 @@
+r01	formula	1	$k u v w \to r$	90	longhand letters under a strike-out line
+r01	struck	1		95	one long line, doubled at the right, through the whole formula
+r02	formula	1	$g u v r \to s$	94	small letters, arrow
+r03	formula	1	$u v w r f k s \to s$	94	small letters, arrow
+r05	formula	1	$g u v w r f k \to s$	95	small letters, arrow
+r06	formula	1	$k u v w \to r$	94	small letters, arrow, a line drawn below
+r08	formula	1	$g u v w f k \to s$	95	small letters, arrow
+r09	formula	1	$a b c \to u$	95	small letters, arrow
+r10	formula	1	$c d \to v$	95	small letters, arrow
+r11	formula	1	$d f \to w$	95	small letters, arrow
+r12	formula	1	$\to k$	75	only the right part of the formula of r13, framed a second time
+r13	formula	1	$g i \to k$	94	g, i with dot, arrow, k; a line drawn below
+r14	formula	1	$a b c d f g i \to s$	95	small letters, arrow
+r15	formula	1	$h \to$	75	only the middle part of the formula of r16, framed a second time
+r16	formula	1	$g h \to f$	94	g, h, arrow, f; a line drawn below
+r17	formula	1	$a b c d g h i \to s$	95	small letters, arrow
+r31	formula	1	$A \& C \to B \& C$	95	at the left, below a line; it belongs to the formula column of r30, not to the sentence at the right
+r31	formula	6	$B$	95	Latin B before the sign for sein
+r31	formula	9	$C$	94	Latin C before the sign for sein

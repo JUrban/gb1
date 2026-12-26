@@ -1,0 +1,26 @@
+r04	formula	6	$b$	95	clear
+r04	formula	8	$x$	95	clear
+r04	formula	10	$y$	95	clear
+r05	formula	2	$b(x) = y$	92	followed by a point and the closing bracket
+r05	insert	after 2	$(Ez)(z \varepsilon b \& \Phi(x, y, z))$	92	second formula in the row, after the closed bracket
+r06	formula	3	$(u)(z)(z \varepsilon b \& \Phi(x, u, z) \to u = y)$	93	a small struck sign stands before it
+r07	formula	3	$\mathfrak{A}(x, y, z)$	92	round German A
+r07	formula	10	$x, y$	93	clear
+r08	formula	10	$z$	93	clear
+r08	formula	15	$a$	88	clear
+r08	insert	after 15	?	50	thick blotted small sign after the a, at the end of the row; not read, perhaps cancelled
+r09	formula	1	$n$	90	first sign of the third line inside the large frame
+r09	formula	16	$n$	65	small, in the addition above the line, blotted
+r10	formula	3	$0$	88	zero with a flag at the top
+r10	formula	6	$a$	93	clear
+r10	formula	11	$y$	94	clear
+r10	formula	14	$(y)$	93	y in round brackets
+r11	formula	10	$y$	94	clear
+r11	formula	12	$(y)$	92	y in round brackets
+r12	formula	3	$f(y), f((y))$	87	f blotted; the second with double brackets
+r12	formula	8	$\mathfrak{A}(y, f(y), f((y)))$	87	German A; brackets partly run together
+r15	formula	5	$x$	93	before the closing quotation mark
+r15	formula	6	$n$	45	blotted, corrected letter after the opening quotation mark; n is a guess from the last strokes
+r17	formula	1	$x$	94	clear
+r17	formula	5	$y$	80	written over another letter
+r17	formula	9	$y$	94	clear

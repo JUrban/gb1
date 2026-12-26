@@ -1,0 +1,16 @@
+r02	formula	1	$((A \to D) \& (B \to D) \& (C \to D)$	94	double opening bracket, only one closed here; the scribble at the end is struck out; goes on in r03
+r03	formula	1	$\& (A \vee B \vee C)) \to D$	94	two closing brackets, the outer one opened in r02
+r04	formula	1	$(\overline{A} \vee D) \& \dots$	91	bar over A; three dashes and a point after the and-sign
+r05	formula	1	$((\overline{A} \& \overline{B} \& \overline{C}) \vee D) \& A \vee B \vee C \to D$	95	three single bars; no brackets around the second A v B v C
+r06	formula	1	$(\overline{A \vee B \vee C} \& (A \vee B \vee C)) \vee (D \& (A \vee B \vee C))$	95	one long bar over the first three letters
+r07	formula	1	$\to D$	96	long arrow and D, end of the formula of r06
+r08	formula	1	$D \& (A \vee B \vee C) \to D$.	95	as written, full stop at the end
+r10	replace	1	importat. exportat.	88	two words in longhand one above the other, no formula; curved arrows at the left and right of each point down to the two formulas of r11
+r12	formula	4	$\overline{A} \vee \overline{B} \vee C$	96	bars over A and B only
+r13	formula	3	$(A \to B) \& \overline{B} \to \overline{A}$	96	bars over the second B and the last A
+r14	formula	2	$(A \to B) \to (\overline{B} \to \overline{A})$	96	bars over the second B and the last A
+r15	replace	1	statt	85	loop at the foot with a long straight upstroke, the same sign as word 2 of r13; so has a hook bent to the right
+r15	formula	2	$(A \to D) \& (B \to D) \& (C \to D) \& (A \vee B \vee C) \to D$	94	first B written over another letter; no outer brackets
+r16	formula	2	$(A \to D) \& (B \to D) \& (C \to D) \to (A \vee B \vee C \to D)$	94	last bracket at the edge of the paper
+r17	replace	1	beidemal	35	outline goes on after beide with a further loop; suspicion only
+r17	replace	5	umkehrung	60	underlined single outline ending in the descending loop that -ung has in Einsetzung (page015 r14); qualen has no such ending

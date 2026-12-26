@@ -1,0 +1,19 @@
+r02	formula	1	$X(b)$	90	written above the struck end of r03, replaces it
+r03	formula	1	$a = b \to (X) (X(a) \to )$	75	the term after the arrow is struck out; its replacement X(b) stands above (r02); struck (x) at the start omitted
+r04	delete	1		80	struck-out formula a = b -> (X), cancelled by lines
+r05	formula	1	$[ a = b \to (A(a) \to A(b))$	90	large opening square bracket, closed in r09
+r06	formula	1	$\to (\overline{A(b)} \to \overline{A(a)})$	93	
+r07	formula	2	$A(c)$	92	
+r07	formula	4	$\overline{A(c)}$	92	
+r08	formula	1	$a = b \to (X) (X(b) \to X(a))$	90	b and a overwritten
+r09	formula	1	$\to (X) (X(a) \sim X(b))]$	90	closing square bracket
+r10	formula	1	$(X) (X(a) \to X(b)) \to (A(a) \to A(b))$	88	both inner arrows written over a blotted earlier sign
+r11	delete	1		85	struck-out A(a) -> (or A(c) ->)
+r12	formula	2	$A(c)$	92	
+r12	formula	4	$a = c$	93	
+r13	formula	1	$(X) (X(a) \to X(b)) \to (a = a \to a = b)$	90	blotted sign before the inner arrow omitted
+r14	formula	4	$(X)(X(a) \to X(b)) \to a = b$	93	
+r15	formula	2	$a = b \sim (X) (X(a) \to X(b))$	93	trailing stroke is the move line
+r17	formula	1	$a = a, a = b \& a = c \to b = c$	92	two formulas under one mark
+r18	formula	11	$a = b \to (A(a) \to A(b))$	85	very small writing
+r19	formula	6	$A$	80	followed by a blotted sign

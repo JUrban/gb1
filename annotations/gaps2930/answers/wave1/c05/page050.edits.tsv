@@ -1,0 +1,53 @@
+r00	formula	1	$a i i$	92	right end of the frame; the rest is the page number and the top of r01
+r02	formula	1	$e i o$	95	three vowels
+r03	formula	1	$i a i$	95	three vowels
+r04	formula	1	$o a o$	92	three vowels, full stop
+r05	formula	1	IV. $\overline{P} \to \overline{M}$ $P \to M$	90	Roman numeral IV, then two formulas
+r06	insert	after 0	erste	80	separate outline before "schlussweise", the same as word 1 of page 49 r05
+r06	insert	after 1	$\overline{M} \to \overline{S}$ $\overline{S \to P}$	82	left scheme: second line and, under the inference line, conclusion; then the brace
+r06	replace	2-4	dies gibt:	40	two signs like those after the brace in page 49 r24 (diese gibt), colon and a blot
+r06	formula	5	$M \to \overline{S}$	92	right scheme, second line; conclusion is r07
+r07	formula	1	$\overline{S \to \overline{P}}$	80	under the inference line
+r08	replace	3	nichts	35	sign has a loop before the slanting stroke; the words before "hier" are struck out
+r08	replace	5	vertauscht	65	same outline as in page 49 r19 and r28, not the zu-stroke
+r08	replace	8	haben	70	single hook of haben, then colon
+r08	replace	9-10	$a e e$	92	three vowels a, e, e after the colon, no words
+r09	replace	1	zweite	60	outline with the final t-stroke, as word 2 of page 48 r05
+r09	formula	3	$P \to \overline{M}$	82	right formula; the left column (P -> M, bar over M scratched out) is cancelled by diagonal strokes through r09 to r11
+r10	formula	1	$+(M \& S)$	85	right column; left column +(S & M-bar) struck out
+r11	formula	1	$\overline{+(S \& \overline{P})}$	78	right column under the inference line; left column +(S & P-bar) struck out
+r12	replace	3	vertauschung	80	same outline as word 7 of page 49 r24
+r12	formula	5	$S$	92	S after "von"
+r12	insert	after 5	und $P$: $+(P \& M)$	90	und-sign, P, colon, formula; at the right end + P & M-bar is struck out
+r13	formula	1	$M \to S$	85	brackets round it are cancelled; the conclusion in the lower half of the frame is given at r14
+r14	formula	1	$\overline{+(S \& P)}$	75	frame cuts off + (S ; the whole stands under the inference line of r13
+r15	insert	after 1	$P, M, S$	93	three letters after the opening bracket
+r15	replace	2	?	30	small raised sign after S, not the sign of "der"
+r15	replace	8	ersetzt	65	same outline as word 1 of page 48 r22 and word 9 of page 49 r27
+r16	replace	1	wir bekommen	80	sign of "wir" (read as a bracket), then "bekommen"
+r16	replace	7-8	beiden	78	one outline
+r16	replace	9	möglichkeiten	72	same long outline as in r00/r01
+r16	replace	10	$e i o$	85	no word sign, three vowels
+r17	formula	1	$i a i$	88	the first i lies in the frame of r16
+r22	formula	1	$M \to S$	93	second premise under P -> M of r21
+r22	formula	4	$P \to S$	93	then comma
+r22	replace	5	daraus	60	loop with the s-hook of "aus"
+r22	delete	8		70	only the plus sign of the formula
+r22	formula	9	$+(P \& S)$	92	S written over a blot
+r23	replace	2	auch	80	sign of "auch"
+r23	delete	3		72	only the plus sign of the formula
+r23	formula	4	$+(S \& P)$	93	then comma
+r23	replace	6	so bekommt	70	signs of "so" and "bekommen" written close together
+r23	formula	8	$P \to M$ $M \to S$	90	two premises, inference line below
+r24	insert	after 0	$\overline{+(S \& P)}$	80	conclusion under the inference line
+r24	replace	1	„bamalip“.	92	longhand, in quotation marks
+r25	insert	after 0	? von	60	underlined heading, left part lies in the frame of r26: one unread outline (theorie?, lehre?) and the sign of "von"
+r25	replace	1	brentano	50	name in shorthand, more than "brent" at the end
+r26	replace	5	negative	55	outline begins with n-g; "genitiv" does not fit
+r26	replace	6-7	existentialsätze	35	outline before "sätze" is longer than the sign of "so"
+r26	formula	8	$A \to B$: $-(A \& \overline{B})$	92	colon between the two formulas
+r27	insert	after 0	barbara	50	longhand, written slantwise down the margin and partly blotted; beside it a scheme M P / S M / S P, scribbled over
+r27	insert	after 0	wird	45	small raised c-sign after the brace, before "so"
+r27	insert	after 1	?	50	short outline between "so" and the formula
+r27	formula	2	$-(M \& \overline{P}), -(M \& S \& \overline{P})$	88	first line; a blotted letter after the first M is cancelled
+r28	formula	1	$-(S \& \overline{M}), -(\overline{M} \& S \& \overline{P})$ $-(S \& \overline{P})$	90	second line, then brace over both lines and the result

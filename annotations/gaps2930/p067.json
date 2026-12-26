@@ -1,0 +1,145 @@
+{
+ "page": 67,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "01": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "bei dem Schema Allzeichen kommt die [Bemerkung?] hinzu, dass [statt?] $a$ auch mehrere vorder",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$a$"
+   ],
+   "words_changed": false
+  },
+  "05": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "von $\\mathfrak{B}(a)$ zu $(x)\\mathfrak{B}(x)$ übergehen, falls $a$",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{B}(a)$",
+    "$(x)\\mathfrak{B}(x)$",
+    "$a$"
+   ],
+   "words_changed": false
+  },
+  "06": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "nur an der Argumentstelle und $x$ nicht in $\\mathfrak{B}(a)$ vorkommt.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$x$",
+    "$\\mathfrak{B}(a)$"
+   ],
+   "words_changed": false
+  },
+  "07": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "(ebenso mit $b, y$!)",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$b, y$"
+   ],
+   "words_changed": false
+  },
+  "09": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "das heißt Übergang von $(x)\\mathfrak{A}(x)$, bzw $(y)\\mathfrak{A}(y)$ zu $\\mathfrak{A}(a)$.",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(x)\\mathfrak{A}(x)$",
+    "$(y)\\mathfrak{A}(y)$",
+    "$\\mathfrak{A}(a)$"
+   ],
+   "words_changed": false
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "nämlich Einsetzung in $(x)A(x) \\to A(a)$ und Anwendung des schlussschemas.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(x)A(x) \\to A(a)$"
+   ],
+   "words_changed": false
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "Übergang von $\\mathfrak{A}(a)$ zu $(Ex)\\mathfrak{A}(x)$, falls $x$ nicht in $\\mathfrak{A}(a)$",
+   "formulas": 4,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{A}(a)$",
+    "$(Ex)\\mathfrak{A}(x)$",
+    "$x$",
+    "$\\mathfrak{A}(a)$"
+   ],
+   "words_changed": false
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "vorkommt, (keine Voraussetzung über das auftreten von $a$!)",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$a$"
+   ],
+   "words_changed": false
+  },
+  "19": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{A}(a) \\to (Ex)\\mathfrak{A}(x)$, $(x)\\mathfrak{A}(x) \\to \\mathfrak{A}(a)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "20": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "aber nicht: $(Ex)\\mathfrak{A}(x) \\to \\mathfrak{A}(a)$ $\\mathfrak{A}(a) \\to (x)\\mathfrak{A}(x)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  }
+ },
+ "differences": [
+  "| l01 | (no word) | für | 80 |",
+  "| l01 | (no word) | das | 80 |",
+  "| l01 | Bemerkung | bedingung | 80 |",
+  "| l01 | statt | für | 65 |"
+ ],
+ "collation": [],
+ "counts": {
+  "applied": 32,
+  "doubt only, not applied": 6
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 14 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 14.",
+  ""
+ ]
+}

@@ -1,0 +1,53 @@
+r02	formula	1	$\mathfrak{A}$	95	clear
+r02	formula	4	$\mathfrak{B}$	95	clear
+r02	formula	7	$\mathfrak{A} \sim \mathfrak{B}$	95	clear
+r05	replace	1	als bestandteil im sinne des aussagenkalküls	65	words written above the line, across the frames r05 and r06: als, bestandteil, im, sinne, des, aussagenkalküls; the blot at the left is struck
+r05	move	1	after r07:3	72	a line under the addition runs right and down to a caret behind vor in r07
+r06	formula	2	$\mathfrak{A}$	94	clear
+r06	replace	3	an	75	small wave sign after the letter
+r06	replace	4	einer	68	raised double wave with thick hook; the other outlines in this frame belong to the addition above
+r07	insert	after 2	stellen in $\mathfrak{S}$	85	outline as in argumentstelle, small in, then the letter; letter as S on the notation sheet
+r07	replace	5	entsteht	72	joined beginning before the st-sign
+r08	formula	1	$\mathfrak{T}$	88	letter as T on the notation sheet
+r08	formula	3	$\mathfrak{S}$	92	as in r07
+r08	formula	7	$\mathfrak{A}$	94	clear
+r08	formula	9	$\mathfrak{B}$	94	clear
+r08	replace	11	wird	65	single raised c hook
+r08	insert	after 13	$\mathfrak{S}$ in $\mathfrak{T}$	90	two letters with small in between ist and the last word
+r08	replace	14	überführbar.	92	same outline as in r02
+r09	struck	1		55	all writing left of nämlich is crossed out by two lines, it is longer than one word
+r09	formula	3	$\mathfrak{A} \& \mathfrak{C}$	93	second letter as C on the notation sheet
+r09	insert	after 3	ist überführbar	82	raised small sign, then the überführbar outline, written over; a blotted sign between
+r09	insert	after 4	$\mathfrak{B} \& \mathfrak{C}$	93	at the line end after in
+r10	formula	1	$\mathfrak{A} \vee \mathfrak{C}$ " " " $\mathfrak{B} \vee \mathfrak{C}$	92	three ditto marks between the formulas, for ist überführbar in
+r11	formula	1	$\overline{\mathfrak{A}}$ " " " $\overline{\mathfrak{B}}$	92	bars over both letters, three ditto marks between
+r12	replace	1	ist	72	raised sign before the row r13; starts the sentence, in has a flatter shape
+r13	formula	1	$\mathfrak{A}(a)$	94	clear
+r13	formula	4	$\mathfrak{B}(a)$	94	clear
+r14	formula	1	$(x)\mathfrak{A}(x)$	94	clear
+r14	insert	after 1	in $(x)\mathfrak{B}(x)$	93	small in and second formula
+r15	formula	2	$\mathfrak{A}$	94	clear
+r15	insert	after 2	in $\mathfrak{B}$	92	small in and letter before überführbar
+r15	formula	8	$\mathfrak{A}$	94	clear
+r15	insert	after 10	$\mathfrak{B}$	90	letter directly after werden, a struck blot follows it
+r15	insert	after 11	$\mathfrak{B}$	92	letter at the line end
+r16	formula	2	$\mathfrak{A}$	93	clear, full stop follows
+r16	replace	3	doch	50	large round sign like noch, with an e-loop inside
+r16	replace	4	können	82	raised double wave, same sign as können on page 67 r03 and r04
+r17	replace	4	zurückschliessen.	50	outline begins with the zurück sign of r19
+r17	insert	after 4	zb	75	two signs after the full stop: zu loop and small b hook
+r18	formula	2	$A(a)$	95	Latin A
+r19	replace	1	können	82	raised double wave before wir
+r19	formula	4	$(x)A(x)$	95	Latin A
+r19	replace	9	gelangen.	60	g/l stroke with n wave at the end; no participle form visible
+r20	insert	after 0	aber	92	angle sign at the left
+r20	formula	1	$(x)A(x) \sim A(a)$	95	clear
+r21	replace	3	da	55	e-loop with foot, as da in r19
+r21	replace	5	ja	60	as ja on the sheet of signs
+r22	formula	1	$A(a) \to (x)A(x)$	95	clear
+r24	replace	1	wäre.	25	a small blotted crossed sign and a full stop, no formula
+r25	formula	6	$A$	95	Latin A
+r25	formula	8	$\overline{A}$	95	bar over A
+r26	formula	2	$\overline{A}$	95	bar over A
+r26	formula	4	$A$	95	no bar
+r26	formula	6	$A \sim \overline{A}$	95	bar over the second A

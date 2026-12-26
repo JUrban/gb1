@@ -1,0 +1,216 @@
+{
+ "page": 73,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "02": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(B \\to A(x)) \\to (B \\to A(a))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(B \\to A(x)) \\to (B \\to (x) A(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x) A(x) \\to A(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "05": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(B \\to (x) A(x)) \\to (B \\to A(a))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (x)(B \\to A(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(B \\to A(x)) \\sim (B \\to (x) A(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "08": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(B \\vee A(x)) \\sim (B \\vee (x) A(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "für $(Ex)$ beweist man zunächst",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(Ex)$"
+   ]
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$(Ex)(B \\vee A(x)) \\sim (B \\vee (Ex) A(x))$ Aufgabe!",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(Ex)(B \\vee A(x)) \\sim (B \\vee (Ex) A(x))$"
+   ]
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(B \\to A(x)) \\sim (B \\to (Ex) A(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Anwendung durch Einsetzung. statt $x$ auch andere gebundene Variable!",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$x$"
+   ]
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(Ey)(z)(\\mathfrak{A}(x) \\& \\mathfrak{B}(y,z) \\& \\mathfrak{C})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(z)(\\mathfrak{A}(a) \\& \\mathfrak{B}(b,z) \\& \\mathfrak{C})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\sim (\\mathfrak{A}(a) \\& (z) \\mathfrak{B}(b,z) \\& \\mathfrak{C})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ey)(z)(\\mathfrak{A}(a) \\& \\mathfrak{B}(y,z) \\& \\mathfrak{C})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "19": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\sim (Ey)(\\mathfrak{A}(a) \\& (z) \\mathfrak{B}(y,z) \\& \\mathfrak{C})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "20": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\sim (\\mathfrak{A}(a) \\& (Ey)(z) \\mathfrak{B}(y,z) \\& \\mathfrak{C})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "21": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(Ey)(z)(\\mathfrak{A}(x) \\& \\mathfrak{B}(y,z) \\& \\mathfrak{C}) \\sim (x)(\\mathfrak{A}(x) \\& (Ey)(z) \\mathfrak{B}(y,z) \\& \\mathfrak{C})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "22": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\sim (x) \\mathfrak{A}(x) \\& (Ey)(z) \\mathfrak{B}(y,z) \\& \\mathfrak{C}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l02 | formula read | 1 | $(x)(B \\to A(x)) \\to (B \\to A(a))$ | 95 | Latin script letters, clear | applied |",
+  "| l03 | formula read | 1 | $(x)(B \\to A(x)) \\to (B \\to (x) A(x))$ | 95 | clear | applied |",
+  "| l04 | formula read | 1 | $(x) A(x) \\to A(a)$ | 93 | a blotted sign at the left before the formula is left out | applied |",
+  "| l05 | formula read | 1 | $(B \\to (x) A(x)) \\to (B \\to A(a))$ | 95 | clear | applied |",
+  "| l06 | formula read | 1 | $\\to (x)(B \\to A(x))$ | 95 | continues r05, begins with the arrow | applied |",
+  "| l07 | formula read | 1 | $(x)(B \\to A(x)) \\sim (B \\to (x) A(x))$ | 94 | after the ~ a small (x) is blotted out | applied |",
+  "| l08 | formula read | 1 | $(x)(B \\vee A(x)) \\sim (B \\vee (x) A(x))$ | 95 | clear | applied |",
+  "| l10 | formula read | 2 | $(Ex)$ | 96 | clear | applied |",
+  "| l11 | formula read | 1 | $(Ex)(B \\vee A(x)) \\sim (B \\vee (Ex) A(x))$ | 95 | clear; closing brace after it, before the word | applied |",
+  "| l13 | formula read | 1 | $(Ex)(B \\to A(x)) \\sim (B \\to (Ex) A(x))$ | 95 | clear | applied |",
+  "| l14 | formula read | 5 | $x$ | 88 | small x-shaped cross after the outline of word 4; the sign after it is blotted out | applied |",
+  "| l15 | formula read | 1 | $(x)(Ey)(z)(\\mathfrak{A}(x) \\& \\mathfrak{B}(y,z) \\& \\mathfrak{C})$ | 93 | German hand from here on; dots under (z) and one dot above it | applied |",
+  "| l16 | formula read | 1 | $(z)(\\mathfrak{A}(a) \\& \\mathfrak{B}(b,z) \\& \\mathfrak{C})$ | 93 | clear | applied |",
+  "| l17 | formula read | 1 | $\\sim (\\mathfrak{A}(a) \\& (z) \\mathfrak{B}(b,z) \\& \\mathfrak{C})$ | 92 | a letter after the first & is blotted out | applied |",
+  "| l18 | formula read | 1 | $(Ey)(z)(\\mathfrak{A}(a) \\& \\mathfrak{B}(y,z) \\& \\mathfrak{C})$ | 92 | blot before (Ey); strokes at the far left belong to the opposite page | applied |",
+  "| l19 | formula read | 1 | $\\sim (Ey)(\\mathfrak{A}(a) \\& (z) \\mathfrak{B}(y,z) \\& \\mathfrak{C})$ | 93 | clear | applied |",
+  "| l20 | formula read | 1 | $\\sim (\\mathfrak{A}(a) \\& (Ey)(z) \\mathfrak{B}(y,z) \\& \\mathfrak{C})$ | 92 | the ~ stands just left of the frame (seen in r21_a and the overview) | applied |",
+  "| l21 | formula read | 1 | $(x)(Ey)(z)(\\mathfrak{A}(x) \\& \\mathfrak{B}(y,z) \\& \\mathfrak{C}) \\sim (x)(\\mathfrak{A}(x) \\& (Ey)(z) \\mathfrak{B}(y,z) \\& \\mathfrak{C})$ | 92 | middle line of the frame; the lines above and below are r20 and r22 | applied |",
+  "| l22 | formula read | 1 | $\\sim (x) \\mathfrak{A}(x) \\& (Ey)(z) \\mathfrak{B}(y,z) \\& \\mathfrak{C}$ | 92 | no outer brackets; full stop at the end | applied |"
+ ],
+ "counts": {
+  "applied": 19
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 18 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 18.",
+  ""
+ ]
+}

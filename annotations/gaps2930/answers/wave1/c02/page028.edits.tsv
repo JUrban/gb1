@@ -1,0 +1,33 @@
+r04	formula	6	$A \to (B \to A)$	96	clear
+r05	replace	8	III	92	three strokes between top and bottom line
+r05	replace	9	verloren	50	outline ends in a hooked stroke upwards; reading has a fragment
+r05	replace	10	gehen	45	outline ends in a wide open bow, not a t-stroke; full stop after it
+r06	replace	3	III	92	three strokes between top and bottom line
+r06	replace	7	betrachteten	35	one long outline with several up and down strokes, longer than the reading
+r06	insert	after 9	I	88	Roman one with top and bottom line after the last sign, then full stop
+r07	replace	2	wir	60	small open bow, the same sign as word 9 of this row
+r07	replace	1	ersetzen	35	follows from the sign after it; ending of the outline not clear
+r07	formula	3	$\overline{A} \lor B$	96	bar over A
+r07	formula	5	$A \to B$	97	clear
+r07	replace	10	aus III	65	an outline is blotted out, two slanting strokes point to a small s-shaped sign (aus) above it; then the Roman three and a full stop; no formula here
+r08	formula	1	$\overline{A} \to (A \to B)$	97	clear
+r09	formula	1	$B \to (A \to B)$	97	clear
+r10	formula	1	$(\overline{A} \to C) \to [(B \to C) \to ((A \to B) \to C)]$	95	square brackets outside; C is the looped letter as in N5
+r11	formula	1	$((A \to B) \to C) \to (\overline{A} \to C)$	94	B overwritten
+r12	formula	1	$((A \to B) \to C) \to (B \to C)$	96	clear
+r14	insert	after 0	$A \to A \circ B$	88	formula left of the brace, before the words; the connective is a small round o with a short stroke to the right; a blotted mark at the margin
+r15	formula	1	$B \to A \circ B$	90	same small round connective
+r16	formula	1	$(A \to C) \to (B \to C) \to (A \circ B \to C)$	88	a sign after the first bracket is blotted out, first arrow overwritten; no further brackets on the paper
+r16	formula	5	$\lor$	88	v-shaped sign after the sign for für, full stop after it
+r17	replace	1-3	bei der verknüpfung in einem kalkül	30	boxed note at the right margin, two lines: after the double-crossed reference stroke a small sign, a long outline (the same as the insertion in r21), a small sign, a small sign above the line, a last outline beginning with the k-bow; reading of the outlines uncertain
+r17	move	1-3	after r22:2	55	the box begins with a slanting stroke with two short cross strokes; the same mark stands at the end of r22
+r18	formula	4	$A \lor B \to A \circ B$	92	the last B lies outside the frame, in r17 and r19
+r19	formula	1	$A \circ B \to A \lor B$	90	second line in this frame; the first line is the formula of r18
+r19	delete	2-4		65	these stand for the boxed note at the right, which is row r17
+r20	formula	3	$A \circ (A \to B)$	92	small round connective
+r20	formula	8	$A \lor (A \to B)$	95	v-shaped connective
+r21	replace	4	verknüpfungen	35	two outlines after the hyphen are blotted out, one long outline is written above them between slanting strokes
+r21	insert	after 4	diesen	30	short outline between the blotted place and the word formeln
+r21	replace	7	sind	72	small sign with a loop at the right, as in the sigla for sind, not da
+r21	insert	after 9	?	50	after the last long outline a slanting stroke like a bracket and a small looped sign on a line (like alle)
+r22	insert	after 2	?	35	slanting stroke with two short cross strokes: the mark that calls the boxed note r17

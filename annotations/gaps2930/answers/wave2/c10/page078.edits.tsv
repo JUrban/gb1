@@ -1,0 +1,19 @@
+r02	formula	1	$(x)(y) A(x,y) \to (x) A(x,x)$	94	(y) squeezed in
+r03	formula	1	$(x)(y) A(x,y) \to A(a,b)$	95	one line
+r04	formula	1	$\to A(a,a)$	95	row starts with the arrow
+r05	formula	1	$\to (x) A(x,x)$	95	row starts with the arrow
+r06	formula	1	$(x)(A(x) \to B(x)) \to ((x) A(x) \to (x) B(x))$	93	whole upper line; its right part is also in the frame of r07
+r07	formula	1	$\to ((Ex) A(x) \to (Ex) B(x))$	86	lower line of the frame; the upper line belongs to r06; second (Ex) overwritten
+r08	formula	1	$(x)(A(x) \to B(x)) \to (A(a) \to B(a))$	93	lower line of the frame
+r09	formula	1	$A(a) \to (x) A(x$	85	breaks off after x
+r09	struck	1		93	one long line through the whole row
+r10	formula	1	$A(a) \to ((x)(A(x) \to B(x)) \to B(a))$	93	lower line of the frame
+r11	formula	1	$(x) A(x) \to A(a)$	95	above the long horizontal line
+r13	formula	1	$(x) A(x) \to ((x)(A(x) \to B(x)) \to B(a))$	93	below the long horizontal line
+r14	formula	1	$\to ((x)(A(x) \to B(x)) \to (x) B(x))$	93	row starts with the arrow
+r17	formula	1	$(x)(A(x) \to B(x)) \& (x)(B(x) \to C(x))$	93	C as in N5
+r18	formula	1	$\to (x)(A(x) \to C(x))$	94	row starts with the arrow
+r19	formula	1	$(x)(A(x) \to B(x)) \& (Ex)(A(x) \& C(x))$	93	one line
+r20	formula	1	$\to (Ex)(B(x) \& C(x))$	94	row starts with the arrow
+r21	formula	1	$(x)(A(x) \to B) \sim ((Ex) A(x) \to B)$	90	a thick dot before the ~, taken as a chance dot
+r22	formula	1	$(Ex)(A(x) \to B) \sim ((x) A(x) \to B)$	91	a blacked-out sign before (Ex)

@@ -1,0 +1,51 @@
+r02	formula	1	$A \vee M$ $A \vee M$ $A \vee \overline{M}$	85	four columns; the second, A v M-bar, is hatched out together with the line below and is left out here; in the third a blotted letter after A is cancelled
+r03	formula	1	$B \vee \overline{M}$ $+(B \& \overline{M})$ $+(B \& M)$	85	lower line of the same columns (upper line belongs to r02); second column B v M hatched out and left out
+r04	replace	4	daraus	60	loop with the s-hook of "aus" at its foot, not the plain sign of "der"
+r04	replace	6	vertauschung	65	same outline (Z-form with final g-stroke) as word 7 of page 49 r24, read "vertauschung" there
+r04	formula	8	$A$	93	Latin script A
+r04	formula	10	$B$	93	Latin script B
+r05	replace	10	vertauschung	65	same outline as in r04 and page 49 r24
+r05	formula	12	$M$	93	Latin script M
+r05	insert	after 13	$\overline{M}$	93	M with bar after the sign of "mit", before the full stop
+r06	replace	4	wesentlich	45	no separate ending seen after the raised t-stroke
+r06	replace	5	verschieden	35	last outline g/6/2 with raised hook; not the outline of "zusammen"; before it a long word (schlussfiguren?) and two small signs are struck out
+r07	formula	1	$M \to B$ $M \to A$	85	left formula M -> A-bar is struck through and left out
+r08	formula	1	$B -$	60	B with a dash, crossed by the strike-out stroke coming from r07
+r08	struck	1		80	strike-out stroke runs through the B
+r09	formula	1	$\overline{A} \to M$ $+(B \& M)$	93	two formulas, left and right
+r10	replace	5	ersten	55	outline has the long upstroke of an inflected form; before "setzen" a small sign is struck out
+r10	formula	6	$P$	93	Latin script P
+r10	formula	8	$B$	93	Latin script B
+r10	insert	after 9	$S$ für $\overline{A}$,	90	after the comma: S, long slanting stroke (für), A with bar, comma
+r11	formula	1	$M \to P$	93	left column; the S -> M below belongs to r12
+r11	replace	2	setzen	80	same outline as word 1 of r10
+r11	delete	7		70	no comma between "zweiten" and P
+r11	formula	8	$P$	93	Latin script P
+r11	insert	after 8	für $A$	90	long slanting stroke (für), then A
+r11	formula	10	$S$	93	S after the sign of "und"
+r11	insert	after 10	für $B$	90	slanting stroke, then B
+r12	formula	1	$S \to M$	93	left column, inference line below
+r12	replace	3	sich	90	sign of "sich", then colon
+r13	formula	1	$\overline{S \to P}$	80	S -> P under the long inference line, typed as an overline
+r14	insert	after 0	$M \to P$	92	left column, first line, before the brace
+r14	replace	1	(beweis):	25	a word in brackets followed by a colon; cannot be read for certain, "formalisen" does not fit so short an outline
+r14	insert	after 1	$M \to P$	92	right column, first line, after the colon
+r15	formula	1	$+(S \& M)$ $S \& M \to S \& P$	92	middle line left (inference line below it) and right
+r16	formula	1	$\overline{+(S \& P)}$ $+(S \& M)$	85	left under the inference line, a blotted M before P is cancelled; right with inference line below
+r18	formula	1	$\overline{S \& P}$	80	under the inference line; no plus sign and no brackets; full stop
+r22	new	after r21:2	es kann $M$ durch $\overline{M}$, $P$ durch $\overline{P}$, $S$ durch $\overline{S}$	82	writing to the right of r21, above r22, in no frame; continues with "ersetzt werden" in r22
+r22	replace	9-10	zuordnung	60	zu-stroke, then short outline ending in the ng-stroke
+r22	formula	12	$A$	93	Latin script A
+r22	formula	14	$B$	93	Latin script B
+r22	formula	16	$S$	93	S after the zu-stroke
+r22	insert	after 16	und $P$	93	small und-sign, then P, comma
+r23	replace	1	also	55	loop with long flat tail, sign of "also"; not the sign of "so"
+r23	insert	after 3	$P$	93	P after "noch"
+r23	replace	5	$S$	90	the letter S as in r22, not a word sign
+r23	replace	8	vertauschen	55	same stem as the outline of "vertauschung" (r04), with ending -en; full stop follows
+r23	replace	9	ferner	80	same outline as word 3 of r22; an underlined sentence starts here
+r23	insert	after 11	prämissen vertauschung der	70	three outlines without word: the one read "prämissen" in r24, the one of "vertauschung" (r04), small sign "der"
+r24	replace	1	?	35	long outline, underlined together with "bedingung"; not the und-sign
+r24	replace	7	schlusssatz	50	no genitive ending seen
+r24	insert	after 7	soll	60	small flat loop between "schlusssatz" and the dash of "eine"; the same sign begins the struck passage "soll ... der vier" after word 4
+r24	insert	after 8	der	80	small sign "der" between the dash of "eine" and "vier"

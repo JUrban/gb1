@@ -1,0 +1,10 @@
+r02	formula	1	$A$	88	A written above, tied by a line to the crossed-out C of r03, which it replaces
+r03	formula	1	$A \to (B \to A)$	78	last letter C crossed out, A written above it (frame r02)
+r04	formula	1	$(A \to (A \to B)) \to (A \to B)$	96	clear
+r06	formula	1	$(B \to C) \to ((A \to B) \to (A \to C))$	95	clear
+r07	formula	2	$A \& B \to A$	96	clear
+r07	formula	4	$A \to A \vee B$	95	clear
+r14	formula	1	$(A \to \overline{A}) \to \overline{A}$	95	bars over the second and third A
+r14	replace	3	oder	85	sign for oder
+r14	replace	4	auch	87	sign for auch, a hook and a long loop
+r14	formula	5	$A \to \overline{\overline{A}}$	95	two bars

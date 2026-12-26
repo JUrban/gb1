@@ -1,0 +1,163 @@
+{
+ "page": 107,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "04": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "dann ist $a + n$ dasjenige Ding, welches als zweites Element zusammen mit $n$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$a + n$",
+    "$n$"
+   ]
+  },
+  "05": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "in einem Paar $(n, f(n))$ (für dieses $a$ und $\\mathfrak{A}$ auftritt.",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(n, f(n))$",
+    "$a$",
+    "$\\mathfrak{A}$"
+   ]
+  },
+  "07": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "wählen wir nun für $\\mathfrak{A}(x, y, z) : z = y + b$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$\\mathfrak{A}(x, y, z) : z = y + b$"
+   ]
+  },
+  "08": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "und für $a$ die Zahl $0$, so bekommen wir die Funktion $b \\cdot n$",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$a$",
+    "$0$",
+    "$b \\cdot n$"
+   ]
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "$a \\leq b$. Abkürzung für $a$ kommt unter den Zahlen von",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$a \\leq b$",
+    "$a$"
+   ]
+  },
+  "13": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "[$0$?] bis $b$ vor. $a < b \\sim (a \\leq b \\& a \\neq b)$",
+   "formulas": 3,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    null,
+    "$b$",
+    "$a < b \\sim (a \\leq b \\& a \\neq b)$"
+   ]
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Brüche. geordnete Paare von Zahlen $\\neq 0$.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": true,
+   "at_marks": null
+  },
+  "16": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Beziehung kleiner für Brüche. $(m, n) < (p, q)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$(m, n) < (p, q)$"
+   ]
+  },
+  "17": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Abkürzung für $q \\cdot m < p \\cdot n$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$q \\cdot m < p \\cdot n$"
+   ]
+  },
+  "18": {
+   "kind": "U",
+   "how": "the edition's reading with the collator's changes",
+   "text": "Gleichwertigkeit von Brüchen: $q \\cdot m = p \\cdot n$ usw.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "words_changed": false,
+   "at_marks": [
+    "$q \\cdot m = p \\cdot n$"
+   ]
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l04 | formula read | 3 | $a + n$ | 94 | written above a struck n + a | applied |",
+  "| l04 | formula read | 12 | $n$ | 92 | clear | applied |",
+  "| l05 | formula read | 4 | $(n, f(n))$ | 91 | f blotted | applied |",
+  "| l05 | formula read | 7 | $a$ | 94 | clear | applied |",
+  "| l05 | formula read | 9 | $\\mathfrak{A}$ | 93 | round German A | applied |",
+  "| l07 | formula read | 5 | $\\mathfrak{A}(x, y, z) : z = y + b$ | 80 | last letter blotted, b written over another letter | applied |",
+  "| l08 | formula read | 3 | $a$ | 93 | clear; struck signs behind it | applied |",
+  "| l08 | formula read | 6 | $0$ | 92 | zero | applied |",
+  "| l08 | formula read | 13 | $b \\cdot n$ | 80 | first letter blotted, b written over another letter | applied |",
+  "| l12 | formula read | 1 | $a \\leq b$ | 92 | the sign has two bars below | applied |",
+  "| l12 | formula read | 5 | $a$ | 94 | clear | applied |",
+  "| l13 | formula read | 1 | $0$ | 78 | blotted zero | applied |",
+  "| l13 | formula read | 3 | $b$ | 94 | clear | applied |",
+  "| l13 | formula read | 6 | $a < b \\sim (a \\leq b \\& a \\neq b)$ | 92 | clear | applied |",
+  "| l14 | read differently | 1 | eigenschaften. | 45 | small hook at the foot of the long stroke, as in the last word of r19, not as in the singular elsewhere | doubt only, not applied |",
+  "| l15 | formula read | 6 | $\\neq 0$ | 94 | clear | applied |",
+  "| l16 | formula read | 5 | $(m, n) < (p, q)$ | 94 | clear | applied |",
+  "| l17 | formula read | 3 | $q \\cdot m < p \\cdot n$ | 94 | clear | applied |",
+  "| l18 | formula read | 4 | $q \\cdot m = p \\cdot n$ | 94 | clear | applied |"
+ ],
+ "counts": {
+  "applied": 18,
+  "doubt only, not applied": 1
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 6 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 6.",
+  ""
+ ]
+}

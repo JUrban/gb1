@@ -1,0 +1,22 @@
+r02	formula	2	$Pt(a)$	92	
+r02	formula	4	$Vg(a)$	90	
+r03	formula	9	$(a) = 0 + (a)$	88	0 could be the letter o
+r04	formula	1	$(Ex) [ 0 \varepsilon x \& (y) (y \varepsilon x \to y + (y) \varepsilon x) ]$	82	heavily overwritten letter before + read as y; the small additions below are typed separately (here and r05)
+r04	insert	after 1	$A(x) \&$	85	written below, with a tie line under 0 eps x: belongs before it
+r05	formula	1	$A(y) \&$	90	belongs before y eps x of r04
+r10	formula	1	$z$	92	
+r10	formula	6	$x$	92	
+r10	formula	9	$y$	92	
+r12	formula	1	$\Phi(a, b, c) \& \Phi(a', b', c) \to a = a' \& b = b'$	92	
+r17	formula	1	$\Phi(a, b, c) \to [ (A(a) \vee B(a)) \& (A(b) \vee B(b)) \& B(c) ]$	92	line above Phi taken as part of the large curve, not a bar
+r18	formula	1	$(x) (y) ( (A(x) \vee B(x) \& A(y) \vee B(y)) \to (Ez) \Phi(x, y, z) )$	87	
+r19	formula	1	$\Phi(a, b, c) \& \Phi(a, b, c') \to c = c'$	93	
+r20	formula	1	$\{ \Phi(a, b, c) \& a = a' \to \Phi(a', b, c)$	87	brace spans r20, r21 (word 8) and r23
+r21	formula	2	$=$	95	
+r21	formula	4	$A$	95	
+r21	formula	6	$B$	95	
+r21	formula	8	$\Phi(a, b, c) \& b = b' \to \Phi(a, b', c)$	78	blot above first b; a small mark like x or z after the last bracket left out
+r23	formula	1	$\Phi(a, b, c) \& c = c' \to \Phi(a, b, c')$	82	Phi after the arrow overwritten
+r27	formula	1	$a \eta b \to (A(a) \vee B(a)) \& \Gamma(b)$	92	
+r28	formula	1	$\Gamma$	95	
+r29	formula	4	$A$	95	

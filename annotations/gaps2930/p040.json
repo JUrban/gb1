@@ -1,0 +1,76 @@
+{
+ "page": 40,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "02": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$a_0 \\to a_1$ [(Nenner?] 1)",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$a_0 \\to a_1$"
+   ],
+   "words_changed": false
+  },
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a_0 a_1 \\to a_{\\frac{1}{2}} , \\ a_{\\frac{1}{2}} \\to a_1$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a_0 a_{\\frac{1}{2}} \\to a_{\\frac{1}{4}} , \\ a_{\\frac{1}{4}} \\to a_{\\frac{1}{2}} , \\ a_{\\frac{1}{2}} a_1 \\to a_{\\frac{3}{4}} , \\ a_{\\frac{3}{4}} \\to a_1$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a_0 a_{\\frac{1}{4}} \\to a_{\\frac{1}{8}} , \\ a_{\\frac{1}{8}} \\to a_{\\frac{1}{4}} , \\ a_{\\frac{1}{4}} a_{\\frac{1}{2}} \\to a_{\\frac{3}{8}} , \\ a_{\\frac{3}{8}} \\to a_{\\frac{1}{2}}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a_{\\frac{1}{2}} a_{\\frac{3}{4}} \\to a_{\\frac{5}{8}} , \\ a_{\\frac{5}{8}} \\to a_{\\frac{3}{4}} , \\ a_{\\frac{3}{4}} a_1 \\to a_{\\frac{7}{8}} , \\ a_{\\frac{7}{8}} \\to a_1$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "~~$A \\to A \\vee B$~~",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [],
+ "counts": {
+  "applied": 8,
+  "doubt only, not applied": 2
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 5 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 5.  1 formulas only the second reader has are listed below the table.",
+  "",
+  "Only in the second reading: l16 $A \\to A \\vee B$.",
+  ""
+ ]
+}

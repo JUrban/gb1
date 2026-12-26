@@ -1,0 +1,169 @@
+{
+ "page": 80,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "04": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$a<c$ „¤“ durch $(Ex)\\alpha(a,x,c)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\alpha(a,b,c) \\& \\alpha(c,d,r) \\& \\alpha(b,d,s)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$\\to \\alpha(a,s,r)$ assoziatives [Gesetzes?]",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\to \\alpha(a,s,r)$"
+   ],
+   "words_changed": false
+  },
+  "08": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$\\alpha(a,b,c) \\to \\alpha(b,a,c)$ kommutatives Gesetz",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\alpha(a,b,c) \\to \\alpha(b,a,c)$"
+   ],
+   "words_changed": false
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(y)(Ez)\\alpha(x,y,z)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a<b \\& b<c \\to a<c$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)\\alpha(a,x,b) \\& (Ey)\\alpha(b,y,c)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to (Ez)\\alpha(a,z,c)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\alpha(a,r,b) \\& \\alpha(b,s,c) \\& \\alpha(r,s,d)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to \\alpha(a,d,c)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\alpha(r,s,d) \\to \\{\\alpha(a,r,b) \\& \\alpha(b,s,c)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to \\alpha(a,d,c)\\}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "17": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "beiderseits $d$ binden durch $(Ez)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$d$",
+    "$(Ez)$"
+   ],
+   "words_changed": false
+  },
+  "18": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$(Ez)\\alpha(r,s,z)$ wird aus $(x)(y)(Ez)\\alpha(x,y,z)$ erhalten.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(Ez)\\alpha(r,s,z)$",
+    "$(x)(y)(Ez)\\alpha(x,y,z)$"
+   ],
+   "words_changed": false
+  },
+  "20": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ez)(\\alpha(a,r,b) \\& \\alpha(b,s,c) \\to \\alpha(a,z,c))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [
+  "| l07 | Gesetzes | gesetz | 82 |"
+ ],
+ "collation": [],
+ "counts": {
+  "applied": 22,
+  "doubt only, not applied": 3
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 16 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 16.",
+  ""
+ ]
+}

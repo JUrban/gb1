@@ -1,0 +1,11 @@
+r06	formula	1	$(x)(\mathfrak{A}(x) \& \mathfrak{B}(x)) \sim (x)(\mathfrak{A}(x) \& x \mathfrak{B}(x))$	60	right side: after \& only a single x before B, no brackets round it seen (perhaps (x) run together); bracket before the last x faint; crossed-out sign left of the formula not typed
+r10	formula	1	$(X) \mathfrak{A}(X)$	92	
+r10	formula	5	$\mathfrak{A}(A)$	92	
+r11	formula	1	$\mathfrak{A}(A(a))$	93	
+r11	formula	3	$(x) \mathfrak{A}(A(x))$	93	
+r12	formula	1	$(X)(x) \mathfrak{A}(X(x))$	92	
+r13	formula	3	$A \to A$	94	
+r13	formula	7	$(X)(x)(X(x) \to X(x))$	92	
+r14	formula	5	$\mathfrak{A} A(a)$	65	no big bracket after A seen; a small crossed blot before the German A taken as a correction
+r14	formula	8	$(X) \mathfrak{A}(X(a))$	88	second X overwritten
+r15	formula	3	$(x)(X) \mathfrak{A}(X(x))$	93	

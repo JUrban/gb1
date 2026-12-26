@@ -283,7 +283,8 @@ def build_page(page: int, manifest: dict, readings: dict | None = None, ctx: dic
         if fns:
             L.append("Footnotes of the transcriber: " + "; ".join("{Ed.: " + re.sub(r"\\ed[lr]\\?", "", f["t"]).strip() + "} (after “" + render(toks, range(max(0, f["at"] - 3), f["at"])) + "”)" for f in fns) + "\n")
         if mr and mr["e"]:
-            L.append("Machine proposals for the untranscribed lines (see block G; `[Wort?]` doubtful, `⟨Wort?⟩` very doubtful, `¤` a formula):\n")
+            L.append("Machine proposals for the untranscribed lines (see block G; `[Wort?]` doubtful, `⟨Wort?⟩` very doubtful, `¤` a formula "
+                     "not read, `$…$` a formula typed by the chain's second pass, `[$…$?]` one of which a reader was unsure or which two readers typed differently):\n")
             L += mr["e"] + [""]
         L.append("## F. English translation\n")
         if en_path and os.path.exists(en_path):
@@ -298,7 +299,8 @@ def build_page(page: int, manifest: dict, readings: dict | None = None, ctx: dic
     else:
         L.append("No expert transcription.\n")
         if mr and mr["e"]:
-            L.append("Machine proposals (see block G; `[Wort?]` doubtful, `⟨Wort?⟩` very doubtful, `¤` a formula):\n")
+            L.append("Machine proposals (see block G; `[Wort?]` doubtful, `⟨Wort?⟩` very doubtful, `¤` a formula not read, `$…$` a formula "
+                     "typed by the chain's second pass, `[$…$?]` one of which a reader was unsure or which two readers typed differently):\n")
             L += mr["e"] + [""]
         L.append("## F. English translation\n")
         if not (mr and mr["f"]):
@@ -356,14 +358,18 @@ def main():
         b = d["block"]
         state = ("no expert transcription" if b is None or not any(t["k"] in ("w", "m") for t in b["tokens"])
                  else "transcribed" if not cnt["U"] and not cnt["F"] else "transcribed with gaps")
+        sp = (mr or {}).get("second_pass")
         index.append(f"| [{pg}](pages/p{pg:03d}.md) | {state} | {cnt['T']} | {cnt['U']} | {cnt['F']} | {mr['n_prop'] if mr else ''} | "
-                     + " ".join(f"{c} {cls[c]}" for c in "HMLU" if cls.get(c)) + " |")
+                     + " ".join(f"{c} {cls[c]}" for c in "HMLU" if cls.get(c)) + " | "
+                     + (f"{sp['formulas']}" + (f" ({sp['doubtful']} doubtful)" if sp["doubtful"] else "") + f" in {sp['rows']} row{'s' if sp['rows'] != 1 else ''}" if sp and sp["rows"] else "") + " |")
     if len(pages) == len(manifest):
         head = ["# Hs 973:212 — index of pages\n",
                 "Lines: with transcription (T), shorthand without transcription (U), formula lines outside the transcription (F). "
                 "Machine proposals exist for U lines only; their words are counted by confidence class "
-                "(H ≥ 0.90, M ≥ 0.60, L ≥ 0.30, U < 0.30; see `reports/calibration.md`).\n",
-                "| page | state | T | U | F | lines with a machine proposal | proposal words by class |", "|---|---|---|---|---|---|---|"]
+                "(H ≥ 0.90, M ≥ 0.60, L ≥ 0.30, U < 0.30; see `reports/calibration.md`).  The last column counts the formulas that the "
+                "chain's second pass typed in rows without transcription, U and F alike, from the photograph (two readers; "
+                "`reports/gaps2930.md`); *doubtful* are those the two readers did not type alike or the first was unsure of.\n",
+                "| page | state | T | U | F | lines with a machine proposal | proposal words by class | formulas typed in rows without transcription |", "|---|---|---|---|---|---|---|---|"]
         open(f"{ROOT}/edition/index.md", "w", encoding="utf-8").write("\n".join(head + index) + "\n")
         fj = f"{ROOT}/edition/facsimile/p{pg:03d}.jpg"
         if not os.path.exists(fj):

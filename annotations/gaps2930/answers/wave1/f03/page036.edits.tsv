@@ -1,0 +1,45 @@
+r03	formula	1	$r s \to u$	96	
+r04	formula	1	$a b \to r$	96	
+r04	insert	after 1	$s t \to v$	95	second formula, right column
+r05	formula	1	$b c d \to s$	96	
+r06	formula	1	$u v \to w$	96	
+r08	formula	1	$c d \to t$	96	
+r09	formula	1	$r s t \to w$	96	
+r10	formula	1	$r s t \to w$	96	
+r12	formula	1	$a b c d \to w$	96	
+r13	formula	1	$a b \to r$	90	the figure 5 before it is not typed (looks like an item number)
+r14	formula	1	$a b c d \to a$	96	
+r16	formula	1	$a b c d \to b$	96	
+r17	formula	1	$b c d \to s$	96	
+r18	formula	1	$a b \to r$	96	
+r19	formula	1	$r s \to u$	96	
+r21	formula	1	$a b c d \to r$	96	
+r22	formula	1	$a b c d \to u$	96	
+r23	formula	1	$a b c d \to b$	96	
+r24	formula	1	$b c d \to s$	96	
+r25	formula	1	$a b c d \to c$	96	
+r26	formula	1	$c d \to t$	88	large frame; this line has no frame of its own
+r26	insert	after 1	$a b c d \to d$	88	right column below r25; no frame of its own
+r27	formula	1	$s t \to v$	96	
+r28	formula	1	$b c d \to s$	96	
+r30	formula	1	$b c d \to v$	96	
+r30	insert	after 1	$a b c d \to s$	93	right column
+r31	formula	1	$a b c d \to u$	96	
+r31	insert	after 1	$a b c d \to c$	93	right column
+r32	formula	1	$a b c d \to d$	88	last d heavy, looks overwritten
+r33	formula	1	$b c d \to v$	96	
+r34	formula	1	$c d \to t$	96	
+r36	formula	1	$u v \to w$	96	
+r36	insert	after 1	$a b c d \to t$	93	right column
+r38	formula	1	$a b c d \to w$	95	the right-hand formula in this frame is typed under r39
+r39	formula	1	$a b c d \to s$	94	the struck line abcd to r below is left out
+r39	insert	after 1	$s t \to v$	95	second formula in this frame
+r40	formula	1	$a b c d \to v$	96	
+r41	formula	1	$a b c d \to r$	96	
+r42	formula	1	$a b c d \to s$	96	
+r42	insert	after 1	$r s \to u$	95	second formula in this frame
+r43	formula	1	$a b c d \to u$	93	
+r44	delete	1		80	frame holds only the start (abc) of the line already typed under r43
+r45	formula	1	$a b c d \to v$	96	
+r45	insert	after 1	$u v \to w$	95	second formula in this frame
+r45	insert	after 1	$a b c d \to w.$	92	last line under the rule, below the frame

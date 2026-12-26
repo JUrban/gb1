@@ -1,0 +1,28 @@
+r01	formula	1	$a b \to r$	82	a third letter after b is blotted out; the page number lies in the same frame
+r02	formula	1	$b c d \to s$	96	clear
+r03	formula	1	$r s \to w$	95	clear
+r05	formula	1	$a b c d \to w$	96	below the rule
+r06	replace	1	stattdessen	45	two outlines and a colon: a tall stroke with a loop at the foot, then the loop with a wave at the top that ends lassen in r22
+r07	formula	1	$a b c d \to a$	96	clear
+r08	formula	1	$a b c d \to b$	96	clear
+r09	formula	1	$a b \to r$	96	clear
+r11	formula	1	$a b c d \to r$	95	below the rule
+r12	formula	1	$a b c d \to b$	94	last letter b with a longer end stroke
+r13	formula	1	$a b c d \to c$	96	clear
+r14	formula	1	$a b c d \to d$	96	clear
+r15	formula	1	$b c d \to s$	95	clear
+r17	formula	1	$a b c d \to s$	95	below the rule
+r18	formula	1	$a b c d \to r$	95	clear
+r19	formula	1	$r s \to w$	95	clear
+r21	formula	1	$a b c d \to w$	95	below the rule
+r24	formula	1	$a b c d \to a$	95	clear
+r25	formula	1	$a b c d \to b$	95	clear
+r27	formula	1	$a b c d \to a b$	92	below the rule; a sign after the last b is blotted out
+r27	insert	after 1	$a b \to r$	92	second formula at the right of the same row
+r28	formula	1	$a b c d \to r$	94	right part of the row, not struck
+r28	insert	after 0	~~? bekommen wir $a b c d \to$~~	35	left part of the row, struck through with one long line; first outline not read
+r29	replace	1	ebenso	50	a loop with an arch to the right like the sign for so, with a stroke before it; not the small sign for es as in page028 r18
+r29	formula	4	$a b c d \to s$	95	clear
+r31	formula	1	$a b c d \to r s$	95	below the rule
+r32	formula	1	$r s \to w$	95	clear
+r34	formula	1	$a b c d \to w$	95	below the rule, full stop after it

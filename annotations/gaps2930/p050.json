@@ -1,0 +1,261 @@
+{
+ "page": 50,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "00": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$a i i$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "02": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$e i o$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$i a i$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$o a o$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "05": {
+   "kind": "F",
+   "how": "formulas and words read from the photograph",
+   "text": "$IV. $ \\overline{P} \\to \\overline{M}$ $P \\to M$ $",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": false
+  },
+  "06": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "erste Schlussweise: [$\\overline{M} \\to \\overline{S}$?] [$\\overline{S \\to P}$?] dies gibt: [$M \\to \\overline{S}$?]",
+   "formulas": 3,
+   "doubtful_formulas": 3,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{S \\to \\overline{P}}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "08": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "hier kann nichts mehr vertauscht [werden!?] wir haben: $a e e$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$a e e$"
+   ],
+   "words_changed": false
+  },
+  "09": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "zweite Schlussweise $P \\to \\overline{M}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$P \\to \\overline{M}$"
+   ],
+   "words_changed": false
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$+(M \\& S)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$\\overline{+(S \\& \\overline{P})}$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "oder durch Vertauschung von $S$ und $P$ ¤: $+(P \\& M)$",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$M \\to S$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$\\overline{+(S \\& P)}$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "( $P, M, S$ [dürfen?] hier nicht durch ihre Negation ersetzt werden, weil jedes einmal [vorne?] steht.)",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$P, M, S$"
+   ],
+   "words_changed": false
+  },
+  "16": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "wir bekommen auf diese Weise noch die beiden Möglichkeiten $e i o$.",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$e i o$"
+   ],
+   "words_changed": false
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$i a i$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "22": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$M \\to S$ liefert zunächst $P \\to S$ ¤, daraus ergibt sich $+(P \\& S)$ und",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "23": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "damit auch $+(S \\& P)$, so bekommt man $P \\to M$ $M \\to S$",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "24": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "[$\\overline{+(S \\& P)}$?] „bamalip“.",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "at_marks": [
+    null
+   ],
+   "words_changed": false
+  },
+  "26": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "Methode von: allgemeine Sätze als negative Existenz Sätze $A \\to B$ $-(A \\& \\overline{B})$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "27": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "Barbara wird so abgeleitet [$-(M \\& \\overline{P}), -(M \\& S \\& \\overline{P})$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "at_marks": [
+    null
+   ],
+   "words_changed": false
+  },
+  "28": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$-(S \\& \\overline{M}), -(\\overline{M} \\& S \\& \\overline{P})$?] $-(S \\& \\overline{P})$",
+   "formulas": 2,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [
+  "| l25 | (no word) | von | 60 |"
+ ],
+ "collation": [],
+ "counts": {
+  "applied": 44,
+  "doubt only, not applied": 9
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 16 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 9; the other 7 are printed as doubtful in the running text, and the second reading is given here.  6 formulas only the second reader has are listed below the table.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l06 | $\\overline{M} \\to \\overline{S}$ | $\\overline{S \\to P}$ |",
+  "| l06 | $\\overline{S \\to P}$ | $M \\to \\overline{S}$ |",
+  "| l06 | $M \\to \\overline{S}$ | $\\overline{M} \\to \\overline{S}$ |",
+  "| l14 | $\\overline{+(S \\& P)}$ | no formula typed at this place |",
+  "| l24 | $\\overline{+(S \\& P)}$ | no formula typed at this place |",
+  "| l27 | $-(M \\& \\overline{P}), -(M \\& S \\& \\overline{P})$ | no formula typed at this place |",
+  "| l28 | $-(S \\& \\overline{M}), -(\\overline{M} \\& S \\& \\overline{P})$ | $-(M \\& \\overline{P})$ |",
+  "",
+  "Only in the second reading: l13 $\\overline{+(S \\& P)}$; l22 $M \\to S$; l23 $\\overline{+(S \\& P)}$; l28 $-(M \\& S \\& \\overline{P})$; l28 $-(S \\& \\overline{M})$; l28 $-(\\overline{M} \\& S \\& \\overline{P})$.",
+  ""
+ ]
+}

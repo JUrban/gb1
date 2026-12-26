@@ -1,0 +1,17 @@
+r06	formula	1	$\mathfrak{A} \to (\mathfrak{A}' \to \mathfrak{B} \& \mathfrak{C})$	94	German hand as in r04 and r05 above
+r13	replace	1	sowie	60	the so sign run together with a long slanting stroke, not the small s of und
+r13	formula	5	$(p \vee q) \& (p \vee r) \to p \vee (q \& r)$	96	longhand formula, small letters
+r17	formula	1	$x \to x = f \to x = w$	94	f written over an earlier letter
+r18	formula	2	$x \neq y, \ x \neq f$	94	two inequalities; f written over an earlier letter
+r18	formula	4	$x \to y = y$	96	arrow thickened, over an earlier sign
+r19	replace	1	(insbesondere	82	opening bracket and the same outline as at the beginning of r10
+r19	insert	after 1	stets	85	small loop with a tall stroke ending in a loop, as in page 42 r08
+r19	formula	2	$x \to w = w , \ w \to x = x$	95	two equations with a comma, then closing bracket
+r20	formula	1	$w \& x = x \vee f = x \& x = x \vee x = x$	95	chain of equations; f written over an earlier letter
+r21	insert	after 0	$f \& x = f , \ w \vee x = w$	95	two equations before the word, without a mark in the reading
+r21	replace	1	kommutativ.	72	long outline, arch plus several signs and a long down stroke, longer than kommt
+r22	formula	2	$x, y = a, b, c$	95	longhand list
+r22	replace	3	;	85	only a semicolon stands here, no sign for und
+r22	formula	4	$x \neq y$	93	x, crossed equals sign, y
+r22	formula	6	$x \& y = f$	94	longhand equation
+r22	formula	8	$x \vee y = w$	95	longhand equation

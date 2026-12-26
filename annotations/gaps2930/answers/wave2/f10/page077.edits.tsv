@@ -1,0 +1,13 @@
+r03	formula	1	$(x)(Ey) \mathfrak{B}(x,y) \to (Ex)(z) \mathfrak{C}(x,z)$	93	
+r04	formula	1	$(Ex)(y) \overline{\mathfrak{B}(x,y)} \vee (Ex)(z) \mathfrak{C}(x,z)$	93	
+r06	formula	1	$(Ex)(y) \overline{\mathfrak{B}(x,y)} \vee (Eu)(z) \mathfrak{C}(u,z)$	93	
+r07	formula	1	$(Ex)(y)(Eu)(z) (\overline{\mathfrak{B}(x,y)} \vee \mathfrak{C}(u,z))$	93	
+r09	formula	1	$(Ex)$	97	
+r09	formula	3	$(y)$	97	
+r09	formula	6	$(Eu)$	95	
+r09	formula	8	$(z)$	97	
+r11	formula	1	$(Ex) ((y) \overline{\mathfrak{B}(x,y)} \vee (z) \mathfrak{C}(x,z))$	93	
+r12	formula	1	$(Ex)(y)(z) (\overline{\mathfrak{B}(x,y)} \vee \mathfrak{C}(x,z))$	90	a struck sign (arrow) with v written above it
+r15	formula	1	$(Ex)(y) A(x,y) \to (y)(Ex) A(x,y)$	90	(y)(Ex) written above a struck (x)(Ey); Latin A
+r17	formula	1	$(y) A(a,y) \to (y)(Ex) A(x,y)$	92	
+r19	formula	1	$A(a,b) \to (Ex) A(x,b)$	85	x written above a struck letter (probably a) in the last A

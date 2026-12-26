@@ -1,0 +1,6 @@
+r02	formula	1	$((A \to B) \to C) \to (\overline{A} \to C)$	95	a struck sign and arrow in front left out
+r04	formula	1	$(\overline{A} \to C) \to [(B \to C) \to ((A \to B) \to C)]$	95	
+r07	formula	1	$A \to (\overline{A} \to B)$	80	frame also covers the line above, which the context row holds
+r08	formula	1	$(\overline{A} \to A) \to A$	96	
+r13	formula	3	$A \to (B \to A)$	97	
+r16	formula	5	$\to$	97	

@@ -1,0 +1,16 @@
+r03	formula	1	$A_{r1}, A_{r2}, \dots A_{r,r}$	92	Latin script A three times; indices r1, r2, then dots, then r,r with comma
+r03	formula	3	$r < k$	90	r, angle, k (k thickly written), full stop
+r04	formula	1	$A_{rs}$	85	index r followed by a thickened s
+r04	formula	8	$s = r+1$	90	s, equals sign, r+1, full stop
+r05	formula	1	$A_{r\,r+1}$	90	index r and r+1, no comma visible; the blot after "wahr." is struck out
+r06	formula	1	$A_{r+1,r}$	93	index r+1, comma, r
+r07	formula	1	$A_{r+1,r-1}$	93	index r+1, comma, r-1; the bar below belongs to r09
+r09	formula	1	$\overline{A_{r+1,r-1}} \vee \overline{A_{r-1,r}} \vee A_{r+1,r}$	90	long bars over the first two members (frame r08), none over the third; second index has a minus
+r11	formula	5	$A_{r+1,r}$	93	index r+1, comma, r
+r13	formula	1	$A_{r+1,r-2}$	92	index r+1, comma, r-2
+r13	formula	5	$A_{r+1,r-1}$	90	index r+1, comma, r-1
+r14	formula	4	$A_{r+1,1}, A_{r+1,2}, \dots$	90	two members with indices r+1,1 and r+1,2, then dashes for dots
+r14	formula	6	$A_{r+1,r+1}$	92	index r+1, comma, r+1
+r15	formula	4	$A_{k,1}, \dots, A_{kk}$	92	index k,1, dots, then index kk without comma; the sign before "endlich" is struck out
+r22	formula	1	$(x) \overline{<(x,x)}$	92	bar from the angle to the closing bracket
+r27	formula	3	$(Ex)(y) \overline{<(x,y)}$	93	bar (frame r26) over the angle and its bracket

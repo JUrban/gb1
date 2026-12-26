@@ -1,0 +1,19 @@
+r03	formula	1	$(x)(y)(A(x,y) \& B(x) \to A(x,y))$	80	line through the & may be a cancellation; blot after B(x is a corrected stretch, typed as closing bracket
+r04	formula	1	$A(1,2) \& B(1) \to A(1,2)$	97	
+r05	formula	1	$A_{12} \& B_1 \to A_{12}$	96	
+r06	formula	1	$A(a,b) \& B(a) \to A(a,b)$	95	
+r08	formula	1	$(Ex) A(x) \to (x) A(x)$	96	
+r09	formula	1	$(x) \overline{A(x)} \vee (y) A(y)$	94	
+r10	formula	1	$(x)(y) (\overline{A(x)} \vee A(y))$	95	
+r11	formula	1	$\overline{A_1} \vee A_2$	94	
+r12	formula	1	$\Phi(1)$	92	
+r12	formula	3	$\Phi(2)$	90	struck letters above it left out
+r13	formula	1	$(Ex)(Ey) \mathfrak{A}(x,y)$	95	
+r16	formula	1	$\mathfrak{A}(1,1)$	94	cancelled blot before it left out
+r17	formula	5	$(x) \mathfrak{A}(x,x)$	95	
+r18	formula	1	$(Ex) \mathfrak{A}(x,x)$	95	
+r18	formula	5	$(Ex)(Ey) \mathfrak{A}(x,y)$	95	
+r19	formula	2	$(Ex)(Ey) (\overline{A(x)} \vee A(y))$	93	cancelled blot before the bracket left out
+r20	formula	5	$(Ex) \overline{A(x)} \vee (Ey) A(y)$	94	
+r21	formula	2	$\overline{(x)} A(x) \vee (Ex) A(x)$	95	
+r23	formula	1	$(x) A(x) \to (Ex) A(x)$	96	

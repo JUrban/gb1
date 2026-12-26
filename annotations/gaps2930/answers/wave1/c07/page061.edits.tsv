@@ -1,0 +1,24 @@
+r03	formula	1	$(x)(\mathfrak{A}(x) \to \mathfrak{B}(x))$	88	German A written over another letter
+r04	formula	1	$(x)(\mathfrak{B}(x) \to \mathfrak{C}(x))$	92	clear
+r05	replace	1	daraus	60	da loop with an added s-shaped end
+r05	insert	after 3	ab $\mathfrak{A}(a) \to \mathfrak{B}(a)$	85	one small outline (same as the last one in r12), then the formula, for which the reading has no mark
+r06	formula	1	$\mathfrak{B}(a) \to \mathfrak{C}(a)$	93	clear
+r07	replace	1	daraus	60	same outline as the first of r05
+r07	replace	3	kettenschluss	85	same outline as kettenschluss in r15 and on page066 r05
+r07	insert	after 2	den	25	the outline of durch has an extra foot at the end, perhaps a joined article
+r08	formula	1	$\mathfrak{A}(a) \to \mathfrak{C}(a)$	93	clear
+r09	formula	3	$(x)(\mathfrak{A}(x) \to \mathfrak{C}(x))$	93	clear
+r10	formula	1	$(x)(\mathfrak{A}(x) \to \mathfrak{B}(x))$	93	clear
+r11	formula	1	$(Ex)(\mathfrak{A}(x) \& \mathfrak{C}(x))$	82	last letter corrected, C written over B; blotted sign at the head of the row
+r12	replace	7	ab	80	complete small outline, the same as after wir in r05
+r13	formula	1	$\mathfrak{A}(a) \to \mathfrak{B}(a)$, $\mathfrak{A}(a) \& \mathfrak{C}(a) \to \mathfrak{B}(a) \& \mathfrak{C}(a)$	92	two formulas parted by a comma
+r14	formula	1	$\mathfrak{B}(a) \& \mathfrak{C}(a) \to (Ex)(\mathfrak{B}(x) \& \mathfrak{C}(x))$	93	clear
+r15	replace	2-3	kettenschluss	85	one joined outline; a struck (Ex) stands before the article
+r15	replace	4	liefert:	30	one outline with a long stroke and foot, then a colon; the word itself is not sure
+r15	formula	5	$\mathfrak{A}(a) \& \mathfrak{C}(a) \to (Ex)(\mathfrak{B}(x) \& \mathfrak{C}(x))$	91	first (a) corrected
+r16	formula	1	$(Ex)(\mathfrak{A}(x) \& \mathfrak{C}(x)) \to (Ex)(\mathfrak{B}(x) \& \mathfrak{C} x))$	88	the opening bracket after the last C is missing on the paper
+r17	replace	3	nun	60	small two-step sign, not the arch of kann
+r17	insert	after 4	?	40	small raised c after nach, no word for it in the reading
+r17	formula	6	$(Ex)(\mathfrak{B}(x) \& \mathfrak{C}(x)).$	90	crowded at the margin, full stop
+r20	formula	1	$(x)(A(x) \to B(x)) \& (x)(B(x) \to C(x)) \to (x)(A(x) \to C(x))$	92	Latin script letters here
+r21	formula	1	$(x)(A(x) \to B(x)) \& (Ex)(A(x) \& C(x)) \to (Ex)(B(x) \& C(x)).$	92	Latin script letters, full stop

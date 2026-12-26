@@ -1,0 +1,17 @@
+r02	formula	1	$M \to P$ $-(M \& \overline{P})$	93	two columns
+r04	formula	1	$\overline{+(S \& P)}$ $\overline{+(S \& P)}$	80	both under inference lines, typed as overlines
+r05	formula	1	$-(M \& S \& \overline{P})$	95	minus sign before the bracket, bar over P
+r06	formula	1	$(M \& S \& \overline{P}) \vee (M \& S \& P)$	90	legible under the strike-out line
+r06	struck	1		88	one horizontal line through the whole row
+r07	formula	1	$+ M$	65	cancelled letters, M not certain
+r07	struck	1		88	scribbled out
+r07	insert	after 1	(? schlüsse:	50	opening bracket in this frame, the two outlines to its right lie in the frame of r12: one unread (einfachste?), one like "schluss" in page 50 r19; colon
+r08	formula	1	$-(A \& B)$ $-(A \& B)$	93	two columns; no bar over either B
+r09	formula	1	$+(A)$	92	A in brackets
+r10	formula	1	$-A$	85	the minus sign lies just left of the frame
+r11	formula	1	$-(A \& \overline{B})$ $\overline{+(A \& \overline{B})}$	80	right column second line; left column under the inference line; +(A) belongs to r09, -(A) to r13
+r12	formula	1	$\overline{-(A \& B)}$, $+(A \& B)$	78	inside the drawn loop: first conclusion under its line, comma, second premise; -A is r10, +A is r14
+r13	formula	1	$\overline{-(A)}$	78	under the inference line; full stop and closing bracket follow
+r14	formula	1	$\overline{+ A}$	78	under the inference line, A written thick
+r21	formula	3	$<(x,y)$	94	relation sign before the bracket
+r21	formula	6	$x < y$	95	then full stop

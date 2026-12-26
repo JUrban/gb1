@@ -1,0 +1,21 @@
+r03	formula	1	$c d \to v$	95	last letter as the v of r04
+r04	formula	1	$p q u v \to w$	95	clear
+r06	formula	1	$a b c d p q \to w$	96	below the rule
+r07	formula	1	$a b \to u$	95	clear
+r08	formula	1	$c d \to v$	95	clear
+r09	formula	1	$p q \to p$	96	clear
+r10	formula	1	$p q \to q$	96	clear
+r11	formula	1	$p q u v \to w$	95	clear
+r13	formula	1	$a b c d p q \to w$	95	below the rule, full stop after it
+r15	formula	1	$a b \to r$	94	clear
+r16	formula	1	$b c \to s$	94	clear
+r17	formula	1	$r s \to r$	92	last letter has the shape of the first one, not w
+r19	formula	1	$a b c \to r$	95	below the rule
+r20	formula	1	$a b c \to r$	93	a blotted sign before it; what follows is struck out
+r20	insert	after 1	~~r und $a b \to r$ c~~	30	right half of the row, struck through with one line; first sign overwritten and uncertain
+r21	formula	6	$a b c \to a$	96	clear
+r22	formula	1	$a b c \to b$	96	clear
+r23	formula	1	$a b \to r$	95	clear
+r25	formula	1	$a b c \to r$	95	below the rule
+r27	formula	2	$a b \to r$	95	clear
+r27	formula	9	$a b c \to r$	94	clear

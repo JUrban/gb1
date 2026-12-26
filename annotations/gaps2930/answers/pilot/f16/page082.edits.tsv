@@ -1,0 +1,12 @@
+r01	insert	after 0	$(x)A(x) \to A(a)$	92	no mark; A in the Latin script
+r01	insert	after 0	$A \to A$	80	after a sign like V) or D and 'x =' which I took for shorthand words, not formula; if formula, it would read x = A \to A
+r02	insert	after 0	$\mathfrak{A} \to \mathfrak{B}(a)$	90	upper of two stacked formulas; (a) is retraced
+r03	formula	1	$\mathfrak{A} \to (x)\mathfrak{B}(x)$	82	first letter open at top, could be \mathfrak{U}
+r07	formula	1	$(x)A(x) \lor \overline{A(a)}$	94	Latin A; bar over A(a)
+r10	formula	1	$(x)A(x) \lor (x)(\overline{A(x)} \lor B(x)) \lor (x)(\overline{A(x)} \lor \overline{B(x)})$	95	separate bars over A(x) and B(x) in the last bracket
+r20	formula	1	$(x)\mathfrak{A}(x)$	92	
+r20	formula	5	$\mathfrak{A}(1)\,\&\,\mathfrak{A}(2)$	92	
+r22	formula	2	$(y)\mathfrak{A}(y)$	92	
+r22	formula	5	$\mathfrak{A}(a)$	93	
+r22	formula	9	$\mathfrak{A}(1)$	93	
+r22	formula	11	$\mathfrak{A}(2)$	93	

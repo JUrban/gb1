@@ -1,0 +1,12 @@
+r06	formula	1	$\mathfrak{A} \to (\mathfrak{A}' \to \mathfrak{B} \& \mathfrak{C})$	95	German letters as in the rows above
+r13	formula	5	$(p \vee q) \& (p \vee r) \to p \vee (q \& r)$	96	
+r17	formula	1	$x \to x = f \to x = w$	94	the f is written over another letter
+r18	formula	2	$x \neq y, x \neq f$	94	the f is heavily overwritten
+r18	formula	4	$x \to y = y$	96	
+r19	formula	2	$x \to w = w, w \to x = x$	94	a closing bracket follows that ends the bracket opened before the first word; not included
+r20	formula	1	$w \& x = x \vee f = x \& x = x \vee x = x$	93	first f overwritten
+r21	insert	after 0	$f \& x = f, w \vee x = w$	93	first f overwritten; no mark in the reading
+r22	formula	2	$x, y = a, b, c$	93	
+r22	formula	4	$x \neq y$	94	
+r22	formula	6	$x \& y = f$	94	
+r22	formula	8	$x \vee y = w$	94	

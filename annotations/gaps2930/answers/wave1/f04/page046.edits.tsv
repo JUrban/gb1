@@ -1,0 +1,18 @@
+r02	formula	1	$+(A)$	96	
+r02	formula	6	$A$	96	
+r03	formula	1	$+(A)$	96	
+r03	formula	6	$\overline{A}$	96	
+r03	formula	14	$A$	93	
+r06	insert	after 0	$A \to B$	94	formula at the left of the row, without a mark
+r07	formula	1	$\underline{+(A)}$	90	the rule line below it lies in the frame of r08
+r08	formula	1	$+(B)$	92	below the rule line
+r12	insert	after 0	$a \mid e \mid i \mid o$	55	square of the four judgement letters: a and e above, i and o below, divided by a cross of lines, with a brace
+r15	delete	1		85	not a formula: a shorthand outline crossed out
+r16	formula	1	$\underline{A \to B} \mid \underline{A \to \overline{B}}$	88	two-column scheme: rule line below and a slanting divider
+r17	formula	1	$+(A \& B) \mid +(A \& \overline{B})$	92	lower half of the scheme, the divider runs between
+r22	formula	1	$I$	80	roman numeral heading of a figure, with bars; may count as text
+r23	formula	1	$IV$	80	roman numeral heading with a bar above
+r24	insert	after 0	$II \quad III$	65	numeral headings of the second and third columns, above the letters
+r24	formula	1	$M P \quad P M \quad M P \quad P M$	90	a struck letter before the last P M is left out
+r25	formula	1	$\underline{S M} \quad \underline{S M} \quad \underline{M S} \quad \underline{M S}$	90	the last M is written over another letter
+r26	formula	1	$S P \quad S P \quad S P \quad S P$	94	

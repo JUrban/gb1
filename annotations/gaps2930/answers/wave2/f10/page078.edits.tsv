@@ -1,0 +1,19 @@
+r02	formula	1	$(x)(y) A(x,y) \to (x) A(x,x)$	93	last x faint
+r03	formula	1	$(x)(y) A(x,y) \to A(a,b)$	96	
+r04	formula	1	$\to A(a,a)$	96	
+r05	formula	1	$\to (x) A(x,x)$	96	
+r06	formula	1	$(x) (A(x) \to B(x))$	95	
+r07	formula	1	$\to ((x) A(x) \to (x) B(x))$	94	upper of two lines in the frame
+r07	insert	after 1	$\to ((Ex) A(x) \to (Ex) B(x))$	90	second line under it; the second (Ex) is overwritten
+r08	formula	1	$(x) (A(x) \to B(x)) \to (A(a) \to B(a))$	94	
+r09	formula	1	$A(a) \to (x) A(x$	75	the whole line is struck through; breaks off without closing bracket
+r10	formula	1	$A(a) \to ((x) (A(x) \to B(x)) \to B(a))$	94	
+r11	formula	1	$(x) A(x) \to A(a)$	96	
+r13	formula	1	$(x) A(x) \to ((x) (A(x) \to B(x)) \to B(a))$	93	
+r14	formula	1	$\to ((x) (A(x) \to B(x)) \to (x) B(x))$	93	
+r17	formula	1	$(x) (A(x) \to B(x)) \& (x) (B(x) \to C(x))$	93	Latin C
+r18	formula	1	$\to (x) (A(x) \to C(x))$	94	
+r19	formula	1	$(x) (A(x) \to B(x)) \& (Ex) (A(x) \& C(x))$	93	
+r20	formula	1	$\to (Ex) (B(x) \& C(x))$	94	
+r21	formula	1	$(x) (A(x) \to B) \sim ((Ex) A(x) \to B)$	92	a stray dot before the tilde left out
+r22	formula	1	$(Ex) (A(x) \to B) \sim ((x) A(x) \to B)$	92	struck blot before the first bracket left out

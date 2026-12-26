@@ -1,0 +1,52 @@
+r02	replace	1-2	aufgabe	60	one joined outline beginning with auf, hanging below the line, after die in r01
+r02	replace	5	zu finden	60	crossed long stroke and find-, same as in r03
+r02	formula	7	$\mathfrak{A}$ und $\mathfrak{B}$	90	German A, sign for und, German B
+r02	replace	8	abzuleiten	85	dot for ab, zu-stroke, leit; same outline as r04
+r02	replace	9	gestattet	65	same outline as the last one of r04
+r03	replace	1-2	zurückgeführt	60	z-stroke with r-hook and ge-führt with t-stroke
+r03	replace	7-8	zu finden	60	same outline as in r02
+r03	formula	10	$\mathfrak{F}$	80	crossed stem with hook at the top, German manner
+r03	formula	12	$A \to (B \to A)$	95	clear
+r04	replace	2	gestattet	65	same outline as at the end of r02
+r05	replace	2	seien	65	long rising stroke with n-hook, not the flat sign for ein
+r05	formula	3	~~$A$~~ $C, D, \mathfrak{U}, \mathfrak{V}$	78	scored-out A first; U has the shape typed German on the sheets, V could also be Latin
+r06	replace	2	bilden	50	b-ild without a visible t
+r06	insert	after 2	$\{(C \to (D \to C)) \to (\mathfrak{F} \to \mathfrak{V})\} \to (\mathfrak{U} \to \mathfrak{V})$ : „$\mathfrak{G}$“	82	formula after the colon, then G in quotation marks as its name
+r07	formula	1	~~$A \to (B \to A) \to$~~	93	whole formula scored out
+r08	replace	2-6	$\mathfrak{F}$ für $D$, ~~$C \to (D \to C)$~~ $C$ für $\mathfrak{V}$ ~~, $\mathfrak{F}, \mathfrak{U}$~~	78	F / D, scored-out formula with a crossed-out letter below it, C written above in its place, / V, then F, U scored out; the long strokes are für
+r09	formula	1	$\{(C \to (\mathfrak{F} \to C)) \to (\mathfrak{F} \to C)\} \to (\mathfrak{U} \to C)$	88	clear; first C written over another letter
+r10	replace	2	einsetzung	85	same outline as in r08, with the wavy ein at the start
+r10	formula	4	$\mathfrak{C}$	85	L-like letter with hook, typed German C on the sheets
+r10	formula	6	$C$ : $\mathfrak{C}$	85	C, colon, German C
+r10	insert	after 7	abkürzung	80	dot and k-rz-ung outline between zur and für
+r10	formula	9	$C \to (D \to C)$	94	clear
+r11	formula	1	$\{(\mathfrak{C} \to (\mathfrak{F} \to \mathfrak{C})) \to (\mathfrak{F} \to \mathfrak{C})\} \to (\mathfrak{U} \to \mathfrak{C})$	88	clear
+r12	replace	1	~~in $\mathfrak{G}$~~ die formel	78	the frame repeats r11 and r13; its own writing is at the right end: a scored-out insertion and die formel
+r12	move	1	after r13:13	78	stands on the line of r13 as its end
+r13	replace	2	ergibt	80	same outline as ergibt in r08, r10
+r13	insert	after 2	sich aus $\mathfrak{G}$ durch	82	written above, tied by a line to the place after ergibt
+r13	replace	4	einsetzung	85	same outline as in r08
+r13	formula	6	$\mathfrak{C}$	85	L-like letter with hook
+r13	replace	8	$\mathfrak{V}$	82	letter V, not a word
+r13	formula	11	$\mathfrak{F}$	85	crossed stem with hook
+r13	formula	13	$\mathfrak{U}$	85	letter U
+r14	formula	1	$(\mathfrak{C} \to (\mathfrak{F} \to \mathfrak{C})) \to (\mathfrak{F} \to \mathfrak{C})$	87	in the last bracket F written above a scored-out letter (U?)
+r15	replace	3	daher	35	da joined with an angle; not the sign for oder
+r15	formula	7	$\mathfrak{U} \to \mathfrak{C}$	88	clear
+r16	formula	5	$\mathfrak{U}$	85	letter U; the glued letters are the start of the next outline
+r16	formula	8	$\mathfrak{G}$	82	letter G
+r16	replace	13	$\mathfrak{C}$	87	L-like letter with hook, not the sign for von
+r16	insert	after 13	d.h.	55	two small signs after the comma at the end of the row
+r17	formula	1	$C \to (D \to C)$	95	clear
+r17	replace	3	damit	70	da joined with the sign for mit
+r17	formula	4	$A \to (B \to A)$	95	clear
+r18	insert	after 0	~~? ? ? ?~~	75	a scored-out sign at the margin and about three outlines under one strike-out line (nun kann ... werden?)
+r18	formula	4	$\mathfrak{U} \to (A \to (B \to A))$	90	clear
+r19	replace	1	hieraus	60	sign for hier joined with aus
+r19	replace	3	einsetzung	85	same outline as in r08
+r19	formula	4	$(C \to (D \to C)) \to (\mathfrak{F} \to (\mathfrak{V} \to \mathfrak{F}))$	87	clear
+r20	replace	2	$\mathfrak{G}$	85	letter G, as in r16
+r20	formula	5	$\mathfrak{V}$	82	letter V
+r20	replace	6-7	eingesetzt	85	ein and gesetzt, as in r16
+r20	formula	8	$(\mathfrak{V} \to \mathfrak{F})$	87	in round brackets
+r05	formula	10	$\mathfrak{F}$	85	crossed stem with hook, before vorkommen

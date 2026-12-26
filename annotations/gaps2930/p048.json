@@ -1,0 +1,205 @@
+{
+ "page": 48,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "02": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A \\vee M$ $A \\vee M$ $A \\vee \\overline{M}$",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$B \\vee \\overline{M}$ $+(B \\& \\overline{M})$ $+(B \\& M)$",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "und drei, die daraus durch Vertauschung von $A$ mit $B$ entstehen.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$A$",
+    "$B$"
+   ],
+   "words_changed": false
+  },
+  "05": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "der zweite und dritte Fall unterscheiden sich nur durch Vertauschung von $M$ [mit?] $\\overline{M}$ [¤.?] so",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$M \\to B$ $M \\to A$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "08": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "~~[$B -$?]~~",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{A} \\to M$ $+(B \\& M)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "setzen wir in der ersten $P$ für $B$ ¤, $S$ für $\\overline{A}$, so bekommen wir",
+   "formulas": 4,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$M \\to P$ setzen wir in der zweiten $P$ für $A$ und $S$ für $B$ ¤, so",
+   "formulas": 5,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "12": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$S \\to M$ ergibt sich:",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$S \\to M$"
+   ],
+   "words_changed": false
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{S \\to P}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "$M \\to P$ Formalisierung: $M \\to P$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$M \\to P$",
+    "$M \\to P$"
+   ],
+   "words_changed": false
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$+(S \\& M)$ $S \\& M \\to S \\& P$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{+(S \\& P)}$ $+(S \\& M)$",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\overline{S \\& P}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "22": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "ersetzt werden; ferner hatten wir ja eine beliebige Zuordnung von $A$ und $B$ zu $S$ $P$",
+   "formulas": 4,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  },
+  "23": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "also können noch $P$ und $S$ ihre Rollen vertauschen. ferner in jeder [Prämisse?] Vertauschung der Glieder.",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$P$",
+    "$S$"
+   ],
+   "words_changed": false
+  },
+  "24": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "einschränkende Bedingungen: die Prämissen und der schlusssatz [muss?] eine der vier",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [],
+   "words_changed": false
+  }
+ },
+ "differences": [
+  "| l22 | (no word) | und | 93 |",
+  "| l23 | Prämisse | prämissen | 70 |",
+  "| l24 | muss | soll | 60 |"
+ ],
+ "collation": [],
+ "counts": {
+  "applied": 43,
+  "doubt only, not applied": 8
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 12 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 12.  6 formulas only the second reader has are listed below the table.",
+  "",
+  "Only in the second reading: l22 $M$; l22 $\\overline{M}$; l22 $P$; l22 $\\overline{P}$; l22 $S$; l22 $\\overline{S}$.",
+  ""
+ ]
+}

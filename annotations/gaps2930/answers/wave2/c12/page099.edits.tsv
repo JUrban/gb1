@@ -1,0 +1,15 @@
+r04	formula	1	$u_{111}, v_{111}$	93	indices 1 1 1 below the line
+r08	formula	2	$u_{111} \neq 1$	93	crossed equality sign
+r08	formula	9	$2$	93	figure 2
+r09	formula	2	$v_{111} \neq 1$	93	crossed equality sign
+r09	formula	4	$\neq u_{111}$	93	no letter before the sign
+r10	formula	9	$2$	93	figure 2
+r10	formula	12	$3$	93	figure 3
+r11	formula	4	$u_{111}$	92	letter with index 1 1 1
+r11	formula	6	$2$	93	figure 2
+r11	formula	8	$v_{111}$	92	letter with index 1 1 1
+r11	formula	10	$3$	93	figure 3
+r17	formula	11	$4$	93	figure 4
+r17	formula	13	$k$	90	letter k at the line end
+r18	formula	12	$k k k$	90	three times k, side by side, no commas
+r21	formula	8	$k$	92	letter k before the word

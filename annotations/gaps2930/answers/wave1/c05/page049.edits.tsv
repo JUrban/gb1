@@ -1,0 +1,63 @@
+r01	formula	2	$a, e, i, o$	95	four vowels with commas
+r01	replace	3	haben	35	single hook, can stand for hat or haben
+r03	formula	1	$\overline{M} \to P$	95	bar over M only
+r03	insert	after 3	nicht	82	separate slanting stroke before "zulässig"
+r04	struck	2-4		75	raised word, P and the sign after it carry a horizontal strike-out line; a word after "I." is struck as well
+r04	formula	4	$P$	80	the struck P
+r04	formula	6	$P$	93	P after the slanting stroke (für)
+r04	insert	after 7	$\overline{P}$	95	P with bar between "kann" and "genommen"
+r04	insert	after 9	$a, a, a$	95	at the right end of the row
+r05	replace	2	schlussweise	75	same outline as word 3 of r07
+r05	move	1-2	after r04:1	65	branching line (caret) drawn from behind "I." and the struck word down to these words
+r06	formula	1	$e, a, e$	95	three vowels
+r07	replace	1	in der	55	sign with the initial stroke of "in", as in rows 10 and 11 of page 48
+r07	insert	after 6	$P$ in $\overline{P}$	90	P, small sign "in", P with bar
+r07	replace	7	abgeändert	70	spelling of the same outline
+r07	insert	after 8	$a i i$	95	at the right end
+r08	formula	1	$e i o$	95	three vowels
+r10	formula	1	$P \to M$	90	right formula, inference line below; the left one, P-bar -> M, is scribbled out and left out (as is P -> M in r09 before "anwendung")
+r11	formula	1	$\overline{\overline{M} \to \overline{P}}$ $\overline{M} \to \overline{P}$	75	left one under the inference line of r10, right one without line
+r12	formula	1	$S \to \overline{M}$ $+(S \& \overline{M})$	93	both with inference line below
+r13	formula	1	$\overline{S \to \overline{P}}$ $\overline{+(S \& \overline{P})}$	80	both under inference lines, typed as overlines
+r14	formula	4	$P \to M$ $P \to M$	93	two columns
+r15	formula	1	$S \to \overline{M}$	93	inference line below
+r16	formula	1	$+(S \& \overline{M})$ $a e e$ $\overline{S \to \overline{P}}$	80	the frame also holds S -> M-bar (r15) and the line of r17; dot above the a is a speck
+r17	formula	1	$\overline{+(S \& \overline{P})}$	85	under the inference line
+r17	formula	2	$e a e$	95	right end
+r18	formula	1	$a o o$	88	second and third letter are o with a thick end
+r19	formula	4	$M$	93	M after "nur"
+r19	insert	after 4	und $\overline{M}$	50	blotted small sign (und, or in), then M with bar; the M-bar is certain
+r19	replace	5	vertauscht	65	same stem as the outline of "vertauschung" in r20
+r19	delete	10		70	after the sign of "so" only the three vowels follow
+r19	formula	11	$e i o$	93	three vowels at the right end
+r20	struck	1		60	at the margin stands a scribbled-out numeral III with a full stop, no word "in"
+r20	replace	3	vertauschung	85	same outline as word 7 of r24
+r20	replace	5	$S$	90	the letter S, as in the formulas
+r20	formula	7	$P$	93	Latin script P
+r20	replace	10	angängig	75	umlaut missing in the reading
+r20	replace	16	den	35	short raised dash, could also be "den"
+r21	replace	1	vier	35	overwritten zigzag with raised r-hook; possibly wholly cancelled
+r21	replace	2	formen	55	same outline as word 1 of r01
+r21	replace	3	herauskommt	35	the outline starts with an extra sign before "kommt"
+r21	insert	after 3	$(\overline{P} \to S)$	95	in brackets at the end of the row
+r22	replace	1	iii.	85	Roman numeral III between two lines, full stop
+r23	formula	1	$M \to P$	93	right of the lower part of the numeral of r22
+r24	formula	1	$\overline{M} \to \overline{S}$	92	second line of the scheme (first line is r23, third r25), then a brace
+r24	delete	2		60	between the brace and "diese gibt" there is no further outline; the brace seems to have been read as a word
+r24	formula	9	$M$	93	Latin script M
+r24	formula	11	$\overline{M}$	95	M with bar
+r24	replace	13-14	zulässige	82	one outline, the same as "zulässig" in r03
+r25	formula	1	$\overline{S \to P}$	80	under the inference line
+r26	formula	1	$M \to P$	93	upper left formula, also in the frame of r27
+r27	delete	1		60	no outline, only the plus sign of the formula
+r27	formula	2	$+(M \& S)$	92	inference line below; a blot at the opening bracket
+r27	formula	6	$P$	93	before it three signs struck out (auch S mit ...)
+r27	formula	8	$\overline{P}$	95	P with bar
+r28	formula	1	$M \to \overline{P}$	93	bar over P only
+r28	formula	4	$S$	93	S after "kann"
+r28	formula	6	$P$	93	P after "mit"
+r28	replace	7	vertauscht	65	same outline as word 5 of r19
+r29	formula	1	$\overline{+(S \& P)}$ $+(M \& S)$ $+(M \& P)$ $+(M \& \overline{P})$	82	four formulas; the first is the conclusion under the line of r27
+r30	formula	1	$\overline{+(S \& \overline{P})}$	82	under the inference line
+r31	formula	1	$M \to S$ $M \to S$ $\overline{+(S \& P)}$	78	middle and right column, then the middle conclusion under its line; left formula belongs to r30, lower right to r32
+r32	formula	1	$\overline{+(S \& \overline{P})}$	82	under the inference line

@@ -1,0 +1,14 @@
+r04	formula	2	$\mathfrak{A} \to \mathfrak{F}$	80	F could be plain F; small tick on top
+r04	formula	4	$\mathfrak{A} \to \overline{\mathfrak{F}}$	82	bar over F only
+r09	formula	3	$a \varepsilon b$	93	
+r09	insert	after 3	$a = b$	90	second formula after the comma, same mark
+r10	formula	1	$a = a$	93	
+r11	formula	3	$a \neq a$	92	
+r12	formula	1	$a = b \& a = c \to b = c$	92	large bracket to the left is not typed
+r12	insert	after 1	$a = b \& a \varepsilon c \to b \varepsilon c$	90	second line in the same frame
+r13	formula	1	$b = c \& a \varepsilon b \to a \varepsilon c$	90	first b blotted (overwritten)
+r15	formula	2	$(a)$	92	
+r15	formula	3	$M + (a)$	55	M may be \mathfrak{M}; sign after it may be t rather than +
+r20	formula	1	$(Ex) (y) (y \varepsilon x \sim y \varepsilon a \& A(y))$	88	A could be \mathfrak{A}
+r22	formula	1	$(Ex) (x \varepsilon a) \to (Ex) (y) [(y \varepsilon x) \sim (u) (u \varepsilon a \to y \varepsilon u)]$	90	
+r24	formula	1	$(Ex) A(x) \to (Ex) (y) [(y \varepsilon x) \sim (u) (A(u) \to y \varepsilon u)]$	85	start cut at page foot; A could be \mathfrak{A}

@@ -1,0 +1,10 @@
+r01	formula	1	$\mathfrak{A}(a,b,c) \to \mathfrak{B}(a,b,c)$	95	
+r02	insert	after 9	$x,y,z$	88	formula without mark, small, before the nicht sign
+r04	formula	1	$(x) \mathfrak{A}(a,b,c) \to x$	65	whole line struck; the last sign after the arrow is heavily struck, x or (x
+r05	formula	1	$(z) \mathfrak{A}(a,b,z) \to (z) \mathfrak{B}(a,b,z)$	95	
+r07	formula	1	$(Ey) (z) \mathfrak{A}(a,y,z) \to (Ey) (z) \mathfrak{B}(a,y,z)$	95	
+r08	formula	1	$(x) (Ey) (z) \mathfrak{A}(x,y,z) \to (x) (Ey) (z) \mathfrak{B}(x,y,z)$	95	
+r11	insert	after 3	$\mathfrak{A}(a,b,c) \sim \mathfrak{B}(a,b,c)$	95	formula without mark at the right of the row
+r14	formula	1	$(x) (Ey) (z) \mathfrak{A}(x,y,z) \sim (x) (Ey) (z) \mathfrak{B}(x,y,z)$	95	
+r17	delete	4		80	a struck-out blot after aber, no formula
+r19	delete	10		80	struck-out shorthand after the full stop, no formula

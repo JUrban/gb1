@@ -1,0 +1,17 @@
+r04	formula	6	$A \to (B \to A)$	96	
+r07	formula	3	$\overline{A} \lor B$	95	
+r07	formula	5	$A \to B$	96	
+r07	delete	10		50	large V-shaped insertion stroke with a small sign above it, then barred Roman III: a counting number, not a formula (could be read as Roman VIII)
+r08	formula	1	$\overline{A} \to (A \to B)$	96	
+r09	formula	1	$B \to (A \to B)$	96	
+r10	formula	1	$(\overline{A} \to C) \to [(B \to C) \to ((A \to B) \to C)]$	90	C could be \mathfrak{C}
+r11	formula	1	$((A \to B) \to C) \to (\overline{A} \to C)$	90	the first B is overwritten
+r12	formula	1	$((A \to B) \to C) \to (B \to C)$	93	
+r14	insert	after 0	$A \to A \circ B$	85	first line of the braced pair; a struck sign stands before it; the connective is a small o with a tail
+r15	formula	1	$B \to A \circ B$	88	connective is a small o with a tail (\circ or letter o)
+r16	formula	1	$(A \to C) \to (B \to C) \to (A \circ B \to C)$	85	arrow in first bracket heavily overwritten; a struck blot before the second arrow omitted
+r16	formula	5	$\lor$	70	the single v after fuer, the disjunction sign
+r18	formula	4	$A \lor B \to A \circ B$	90	the last B falls in the r17 frame
+r19	formula	1	$A \circ B \to A \lor B$	92	second line of the frame; the first is typed at r18
+r20	formula	3	$A \circ (A \to B)$	92	
+r20	formula	8	$A \lor (A \to B)$	95	

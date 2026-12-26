@@ -1,0 +1,19 @@
+r07	formula	1	$\mathfrak{A}(a,b) \to \mathfrak{B}(a,b)$	93	ditto mark at left not included
+r08	formula	2	$(Ex)(y) \mathfrak{A}(x,y) \to (Ex)(y) \mathfrak{B}(x,y)$	93	
+r09	formula	1	$A(a) \sim \overline{\overline{A(a)}}$	75	small and crowded; double bar over the right A(a); argument a (or x); Latin A
+r12	formula	1	$(x) A(x) \sim (x) \overline{\overline{A}}(x)$	85	double bar over the second A only
+r12	formula	4	$(Ex)$	95	
+r14	formula	1	$\mathfrak{A}(a,b,c) : (x)(y)(z) \mathfrak{A}(x,y,z)$	93	colon between the two parts
+r16	formula	1	$(x)(y) \mathfrak{A}(x,y)$	96	
+r16	formula	4	$(y)(x) \mathfrak{A}(x,y)$	95	
+r19	formula	1	$(x) (\mathfrak{A} \to \mathfrak{B}(x))$	95	
+r19	formula	4	$\mathfrak{A} \to (x) \mathfrak{B}(x)$	92	B could be C
+r22	formula	1	$(x) (\mathfrak{A} \vee \mathfrak{B}(x))$	95	
+r26	formula	2	$(x) (\mathfrak{A}(x) \& \mathfrak{B}(x))$	94	
+r26	formula	5	$(x) \mathfrak{A}(x) \& (x) \mathfrak{B}(x)$	92	
+r27	formula	1	$(Ex) (\mathfrak{A}(x) \vee \mathfrak{B}(x))$	92	one mark for two formulas; ditto marks follow
+r27	insert	after 1	$(Ex) \mathfrak{A}(x) \vee (Ex) \mathfrak{B}(x)$	90	right of the ditto marks; first E overwritten
+r28	formula	1	$\overline{(x)} \mathfrak{A}(x)$	93	bar over (x) only
+r28	formula	4	$(Ex) \overline{\mathfrak{A}(x)}$	94	bar over A(x)
+r29	formula	1	$\overline{(Ex)} \mathfrak{A}(x)$	92	bar over (Ex) only; one mark for two formulas
+r29	insert	after 1	$(x) \overline{\mathfrak{A}(x)}$	92	right of the ditto marks

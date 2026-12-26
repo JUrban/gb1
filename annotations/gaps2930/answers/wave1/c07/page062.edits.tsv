@@ -1,0 +1,21 @@
+r02	formula	1	$(x)(y) A(x,y) \to (y) A(a,y)$	92	Latin script A; the (y) after the arrow is corrected
+r03	formula	1	$\underline{(y) A(a,y) \to A(a,b)}$	88	a line is drawn under the row, as under a schema
+r04	delete	1		70	the frame holds only the line under r03 and the lower part of the formula of r03; no writing of its own
+r05	formula	1	$(x)(y) A(x,y) \to A(a,b)$	93	clear
+r06	formula	1	$\to (x) A(x,b)$	93	row begins with the arrow
+r07	formula	1	$\to (x) A(x,a)$	93	row begins with the arrow
+r08	formula	1	$\to (y) A(y,a)$	93	row begins with the arrow
+r09	formula	1	$\to (x)(y) A(y,x)$	93	row begins with the arrow
+r10	insert	after 0	nun	55	small two-step sign before the first word of the reading
+r10	formula	4	$x$	93	clear
+r10	replace	6	$z$	92	a longhand z, no word sign
+r10	formula	9	$y$	93	clear
+r10	formula	11	$x$	93	clear
+r10	replace	15	$z$	92	a longhand z
+r10	insert	after 16	$y$.	93	longhand y and full stop at the end of the row
+r12	formula	1	$(x)(y) A(x,y) \to (y)(x) A(x,y)$	93	clear
+r15	formula	4	$a$	93	longhand a
+r15	formula	6	$c$	85	small c with a hook, as the letter c on page066 r18
+r15	replace	8	und innerhalb	85	two separate outlines with a blotted-out sign between them
+r15	formula	9	$(x)\mathfrak{B}(x)$	88	two blotted stars above the B are struck out
+r19	formula	7	$x$	93	clear

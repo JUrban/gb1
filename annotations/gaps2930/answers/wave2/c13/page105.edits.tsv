@@ -1,0 +1,23 @@
+r05	formula	6	$\Phi$	85	circle with slanting stroke, no feet; between quotation marks
+r05	formula	9	$\varepsilon$	94	between quotation marks
+r05	formula	11	$=$	94	between quotation marks
+r06	formula	3	$\Phi(a, b, c)$	94	a small struck sign stands before it
+r08	formula	1	$a$	95	clear
+r08	formula	3	$b$	95	clear
+r08	formula	10	$c$	95	clear
+r09	formula	1	$(x)(y)[(Ez) \Phi(x, y, z) \& (u)(v)(\Phi(x, y, u) \& \Phi(x, y, v)$	90	some x blotted; goes on in r10
+r10	formula	1	$\to u = v)]$	95	clear
+r11	formula	1	$(x) \Phi(x, y, z) \& ($	55	struck line; first bracket blotted, a slanting stroke at the end
+r11	struck	1		93	two strike-out lines through the whole row
+r12	formula	1	$\Phi(a, b, c) \& \Phi(d, e, c) \to a = d \& b = c$	75	e written above a cancelled b; the last letter has the shape of c, not of e
+r13	formula	1	$\Phi(a, b, c) \& \Phi(a, d, c) \to b = d$	90	struck line, well legible
+r13	struck	1		95	strike-out line through the whole row
+r14	formula	1	$(Ex)(y)[y \varepsilon x \sim (Eu)(Ev)(u \varepsilon a \& v \varepsilon a \& \Phi(u, v, y))]$	93	clear
+r15	formula	12	$a$	94	clear
+r16	formula	3	$b$	94	clear
+r17	formula	1	$(Ex)\{(y)[y \varepsilon b \to (Eu)(Ev)(u \varepsilon x \& v \varepsilon x \& \Phi(u, v, y))]$	88	arrow written above a struck sign
+r18	formula	1	$\& (u)(u \varepsilon x \to (Ev)(Ey) \Phi(u, v, y) \& y \varepsilon b)\}$	72	blotted quantifier after the first \&; the last bracket is cut by the page edge, seems curly
+r19	formula	1	$(x)(y)(u)(v)(w)(x \varepsilon b \& y \varepsilon b$	75	struck line; a blotted letter after the large bracket
+r19	struck	1		95	strike-out lines through the whole row
+r20	formula	1	$\& (x)(y)(u)(v)(w)(x \varepsilon b \& y \varepsilon b \& \Phi(u, v, x) \& \Phi(u, w, y)$	92	goes on in r21
+r21	formula	1	$\to x = y)$	95	clear

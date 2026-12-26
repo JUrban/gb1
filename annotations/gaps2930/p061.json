@@ -1,0 +1,182 @@
+{
+ "page": 61,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "03": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(\\mathfrak{A}(x) \\to \\mathfrak{B}(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "04": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(\\mathfrak{B}(x) \\to \\mathfrak{C}(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "05": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "[da?] leiten wir ab $\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$"
+   ],
+   "words_changed": false
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{B}(a) \\to \\mathfrak{C}(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "[da?] durch den Kettenschluss",
+   "formulas": 0,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [],
+   "words_changed": false
+  },
+  "08": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{A}(a) \\to \\mathfrak{C}(a)$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "und weiter $(x)(\\mathfrak{A}(x) \\to \\mathfrak{C}(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(x)(\\mathfrak{A}(x) \\to \\mathfrak{C}(x))$"
+   ],
+   "words_changed": false
+  },
+  "10": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(\\mathfrak{A}(x) \\to \\mathfrak{B}(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "11": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(\\mathfrak{A}(x) \\& \\mathfrak{C}(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$?], [$\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$?]",
+   "formulas": 2,
+   "doubtful_formulas": 2,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{B}(a) \\& \\mathfrak{C}(a) \\to (Ex)(\\mathfrak{B}(x) \\& \\mathfrak{C}(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "der Kettenschluss liefert: $\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to (Ex)(\\mathfrak{B}(x) \\& \\mathfrak{C}(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to (Ex)(\\mathfrak{B}(x) \\& \\mathfrak{C}(x))$"
+   ],
+   "words_changed": false
+  },
+  "16": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(Ex)(\\mathfrak{A}(x) \\& \\mathfrak{C}(x)) \\to (Ex)(\\mathfrak{B}(x) \\& \\mathfrak{C} x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "17": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "und erhalten nun nach Schlußschema $(Ex)(\\mathfrak{B}(x) \\& \\mathfrak{C}(x)).$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(Ex)(\\mathfrak{B}(x) \\& \\mathfrak{C}(x)).$"
+   ],
+   "words_changed": false
+  },
+  "20": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(A(x) \\to B(x)) \\& (x)(B(x) \\to C(x)) \\to (x)(A(x) \\to C(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "21": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(A(x) \\to B(x)) \\& (Ex)(A(x) \\& C(x)) \\to (Ex)(B(x) \\& C(x)).$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [
+  "| l05 | da | daraus | 60 |",
+  "| l07 | da | daraus | 60 |"
+ ],
+ "collation": [],
+ "counts": {
+  "applied": 21,
+  "doubt only, not applied": 3
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 16 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 14; the other 2 are printed as doubtful in the running text, and the second reading is given here.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l13 | $\\mathfrak{A}(a) \\to \\mathfrak{B}(a)$ | $\\mathfrak{A}(a) \\to \\mathfrak{B}(a), \\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$ |",
+  "| l13 | $\\mathfrak{A}(a) \\& \\mathfrak{C}(a) \\to \\mathfrak{B}(a) \\& \\mathfrak{C}(a)$ | no formula typed at this place |",
+  ""
+ ]
+}

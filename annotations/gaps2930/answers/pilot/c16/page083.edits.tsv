@@ -1,0 +1,10 @@
+r01	formula	6	$A(1), B(2), B(1,2)$	95	Latin capitals
+r06	formula	1	$A, B, A_1, B_1, B_2$	95	Latin capitals with indices
+r06	formula	3	$\dots$	80	dots after the sign 'usw'
+r08	formula	1	$((y)A(1,y) \vee (y)A(2,y)) \to ((Ex)A(x,1) \& (Ex)A(x,2))$	88	closing brackets run into the page edge
+r09	formula	1	$(A_{11} \& A_{12}) \vee (A_{21} \& A_{22}) \to (A_{11} \vee A_{21}) \& (A_{12} \vee A_{22})$	92	last index and bracket squeezed at the page edge
+r11	formula	1	$\overline{(x)}A(x) \sim (Ex)\overline{A(x)}$	92	first bar only over (x), second over A(x)
+r12	formula	1	$\overline{A_1 \& A_2} \sim \overline{A_1} \vee \overline{A_2}$	95	one long bar at the left, two short ones at the right
+r13	formula	1	$(x)(A \vee B(x)) \sim A \vee (x)B(x)$	96	clear longhand
+r14	formula	1	$(A \vee B_1) \& (A \vee B_2) \sim A \vee (B_1 \& B_2)$	95	one formula through the whole row
+r14	delete	2-3		90	the wavy stroke read as a word is the sign of equivalence inside the formula; the second mark is the formula's right side, given at word 1

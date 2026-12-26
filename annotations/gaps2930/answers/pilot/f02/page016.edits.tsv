@@ -1,0 +1,9 @@
+r07	formula	2	$(A \to (B \to C)) \to (B \to (A \to C))$	95	formula to the right of 1879; the long curve beside it only sets off the reference
+r11	formula	1	$(\overline{B} \to \overline{A}) \to (A \to B)$	96	
+r17	formula	1	$(A | B | C) | \{ (D | (D | D)) | (E | B | (A | E | A | E)) \}$	85	strokes of different heights all typed |; E is written like an epsilon
+r18	formula	1	$\overline{A \lor A} \lor A$	96	
+r19	formula	1	$\{ (A \to (B \to A)) \to [(((\overline{C} \to (Q \to \overline{P})) \to \{ (C \to (Q \to R)) \to ((P \to Q) \to (P \to R)) \}) \to T] \} \to$	55	two written lines; after [ there are two or three opening brackets (third is a short stroke); closers after first-line R are at the edge of the photograph; the long curve before { is a grouping brace
+r20	formula	1	$\overline{A} \lor (B \lor A)$	93	
+r20	insert	after 1	$\overline{A \lor B} \lor (B \lor A)$	85	second line in the same frame; first B in the bracket has a weak waist and looks like D
+r21	formula	1	$\overline{\overline{A} \lor B} \lor (\overline{C \lor A} \lor (C \lor B))$	75	the frame holds only the start; rest read below the neighbouring row images, cut at the bottom; short extra bar on the first A under the long bar is the doubtful point
+r22	formula	1	$\to (U \to T)$	85	continuation of r19; frame shows only the first letter, rest read from the r19 images

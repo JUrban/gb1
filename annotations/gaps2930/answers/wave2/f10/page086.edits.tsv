@@ -1,0 +1,27 @@
+r02	delete	1		85	repeated frame: the last term A_kk of the line in r03
+r03	formula	1	$\overline{A_{11}} \& \overline{A_{22}} \dots \& \overline{A_{kk}}$	94	
+r04	formula	1	$\& (\overline{A_{12}} \vee \overline{A_{23}} \vee A_{13})$	95	
+r05	formula	1	$\& (\overline{A_{13}} \vee \overline{A_{32}} \vee A_{12})$	90	the 1 of the first index is overwritten
+r07	formula	1	$\vdots$	70	vertical continuation dots
+r09	formula	1	$\& \overline{A_{12}} \vee \overline{A_{21}} \vee A_{11}$	95	no brackets on the paper
+r09	insert	after 1	$\vdots$	60	column of dots below the line, in no frame
+r10	formula	1	$\to (\overline{A_{11}} \& \overline{A_{12}} \& \dots \& \overline{A_{1k}})$	94	
+r11	formula	1	$\vee (\overline{A_{21}} \& \overline{A_{22}} \& \dots \& \overline{A_{2k}})$	92	second index could be read 12
+r12	formula	1	$\vdots$	70	vertical continuation dots
+r13	formula	1	$\vee (\overline{A_{k1}} \& \overline{A_{k2}} \& \dots \& \overline{A_{kk}})$	94	
+r15	formula	1	$A_{1 n_1}$	90	index letter n (could be u)
+r15	insert	after 2	$A_{2 n_2}, \dots, A_{k n_k}$	70	struck through by a long line
+r16	formula	1	$n_1 \neq 1$	90	
+r18	formula	1	$A_{n_2, n_3} \quad n_2 \neq n_1, 1$	75	all struck through; n_1 overwritten; an arrow from the line above points here
+r19	formula	1	$n_3 \neq n_2, n_1, 1$	80	struck through
+r20	formula	8	$n_1 = 2$	90	
+r21	delete	1		75	frame holds only the capital A of A_12 in r22
+r22	formula	1	$A_{12}$	90	the A stands in the frame of r21
+r22	formula	3	$A_{21}$	80	second index faint
+r23	formula	1	$A_{2 n_2}$	90	
+r23	formula	3	$n_2 \neq 1, 2$	93	
+r23	formula	8	$= 3$	85	only = 3 written, no letter before it
+r24	formula	1	$A_{23}$	92	
+r24	formula	3	$A_{3 n_3}$	90	
+r24	formula	5	$n_3 \neq 3, 2, 1$	93	
+r24	insert	after 6	$A_{32} \cdot A_{21}$	20	bottom line below the frame, seen only in the reduced overview

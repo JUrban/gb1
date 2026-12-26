@@ -1,0 +1,14 @@
+r04	formula	1	$r s \to u$	97	
+r05	formula	1	$s t \to v$	97	
+r06	formula	1	$u v \to w$	95	small, above the long rule
+r07	formula	1	$r s t \to w$	97	
+r08	formula	1	$a b \to r$	97	
+r09	formula	1	$b c d \to s$	95	last s heavy
+r10	formula	1	$c d \to t$	97	
+r21	formula	4	$A$	97	
+r21	formula	6	$B$	97	
+r21	formula	10	$A$	96	
+r21	formula	12	$B$	96	
+r22	formula	1	$A$	96	
+r22	formula	4	$A$	95	a small blotted stroke before the sign ahead of it is not typed
+r22	formula	7	$B$	95	

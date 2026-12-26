@@ -1,0 +1,14 @@
+r03	formula	1	$(x)(Ey) \mathfrak{B}(x,y) \to (Ex)(z) \mathfrak{C}(x,z)$	92	B with loop, C with hook at the top as in N4
+r04	formula	1	$(Ex)(y) \overline{\mathfrak{B}(x,y)} \vee (Ex)(z) \mathfrak{C}(x,z)$	92	bar over B(x,y)
+r06	formula	1	$(Ex)(y) \overline{\mathfrak{B}(x,y)} \vee (Eu)(z) \mathfrak{C}(u,z)$	92	bar over B(x,y); second variable u
+r07	formula	1	$(Ex)(y)(Eu)(z)(\overline{\mathfrak{B}(x,y)} \vee \mathfrak{C}(u,z))$	92	large outer brackets
+r09	formula	1	$(Ex)$	95	start of row
+r09	formula	3	$(y)$	95	after the third outline
+r09	formula	6	$(Eu)$	94	variable u
+r09	formula	8	$(z)$	95	before the last word
+r11	formula	1	$(Ex)((y) \overline{\mathfrak{B}(x,y)} \vee (z) \mathfrak{C}(x,z))$	92	large outer brackets
+r12	formula	1	$(Ex)(y)(z)(\overline{\mathfrak{B}(x,y)} \vee \mathfrak{C}(x,z))$	90	an arrow is struck out and v written above it
+r15	formula	1	$(Ex)(y) A(x,y) \to (y)(Ex) A(x,y)$	91	Latin A; the prefix after the arrow is blacked out and (y)(Ex) written above with a line to the place
+r17	formula	1	$(y) A(a,y) \to (y)(Ex) A(x,y)$	92	second (y) written over another letter
+r18	replace	2	dieses	60	the sign for "diese" ends in a small closed loop, as the s in "seins"/"beides" on page 76
+r19	formula	1	$A(a,b) \to (Ex) A(x,b)$	85	first argument of the second A struck out, x written above; b overwritten

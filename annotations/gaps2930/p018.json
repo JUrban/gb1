@@ -1,0 +1,140 @@
+{
+ "page": 18,
+ "words_from": "readings_a1c",
+ "starting_text": "readings",
+ "rows": {
+  "08": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "und der Formel $A \\to (B \\to A)$ erhalten wir ferner",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$A \\to (B \\to A)$"
+   ],
+   "words_changed": false
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$C \\to (A \\to (B \\to A))$,",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "10": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "indem wir für $A$ Einsetzen $A \\to (B \\to A)$ und für $B$ [Einsetzen?] $C$,",
+   "formulas": 4,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$A$",
+    "$A \\to (B \\to A)$",
+    "$B$",
+    "$C$"
+   ],
+   "words_changed": false
+  },
+  "11": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "ergibt sich $(A \\to (B \\to A)) \\to \\{C \\to (A \\to (B \\to A))\\}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$(A \\to (B \\to A)) \\to \\{C \\to (A \\to (B \\to A))\\}$"
+   ],
+   "words_changed": false
+  },
+  "13": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "setzen wir nun in [die?] Formel $C \\to (A \\to (B \\to A))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$C \\to (A \\to (B \\to A))$"
+   ],
+   "words_changed": false
+  },
+  "14": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "für $C$ und $B$ ein: $\\mathfrak{A}$, und setzen wir für $A$ ein: $\\mathfrak{B}$, so ergibt sich",
+   "formulas": 5,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": [
+    "$C$",
+    "$B$",
+    "$\\mathfrak{A}$",
+    "$A$",
+    "$\\mathfrak{B}$"
+   ],
+   "words_changed": false
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\mathfrak{A} \\to (\\mathfrak{B} \\to (\\mathfrak{A} \\to \\mathfrak{B}))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "16": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "andrerseits ergibt die Einsetzung von $\\mathfrak{A} \\to \\mathfrak{B}$ für $\\mathfrak{U}$ in ¤ die Formel",
+   "formulas": 2,
+   "doubtful_formulas": 0,
+   "marks_left": 1,
+   "at_marks": [
+    "$\\mathfrak{A} \\to \\mathfrak{B}$",
+    "$\\mathfrak{U}$",
+    null
+   ],
+   "words_changed": false
+  },
+  "17": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\{\\mathfrak{A} \\to (\\mathfrak{B} \\to (\\mathfrak{A} \\to \\mathfrak{B}))\\} \\to (\\mathfrak{A} \\to \\mathfrak{B})$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "18": {
+   "kind": "U",
+   "how": "the edition's words, formulas from the second pass",
+   "text": "das Schlußschema liefert $\\mathfrak{A} \\to \\mathfrak{B}$, und da $\\mathfrak{A}$ schon abgeleitet ist, auch $\\mathfrak{B}$ ¤.",
+   "formulas": 3,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "at_marks": null,
+   "words_changed": false
+  }
+ },
+ "differences": [
+  "| l10 | Einsetzen | setzen | 88 |",
+  "| l13 | die | der | 84 |"
+ ],
+ "collation": [],
+ "counts": {
+  "applied": 23,
+  "doubt only, not applied": 1
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 7 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 7.  1 formulas only the second reader has are listed below the table.",
+  "",
+  "Only in the second reading: l16 $\\mathfrak{U}$.",
+  ""
+ ]
+}

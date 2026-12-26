@@ -1,0 +1,4 @@
+r04	formula	1	$\& \underline{(D \vee B)} \& \underline{(D \vee C)}$	93	continuation of r03, begins with &; both brackets underlined
+r07	formula	4	$B \& C \& (A \vee D)$	96	clear
+r18	formula	1	$(A \& B) \vee (\overline{A} \& \overline{B})$	96	bars over A and B in the second bracket
+r18	formula	2	$A, B$	92	A, B written above, tied by a line to the place after the opening quotation mark

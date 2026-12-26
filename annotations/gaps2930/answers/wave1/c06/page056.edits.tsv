@@ -1,0 +1,18 @@
+r01	formula	1	$Zw(a,b,c) \& Zw(b,a,d) \to Zw(c,a,d)$	94	the line over the first Z is the underline of the words above
+r02	formula	1	$Zw(a,b,c) \to Zw(c,b,a)$	97	read sign for sign
+r03	formula	1	$Zw(b,a,d) \to Zw(d,a,b)$	97	read sign for sign
+r09	struck	1		95	a letter (d) scribbled out, then Zw(c,b,a) and arrow with two lines drawn through
+r10	formula	1	$c = d \to (Zw(c,b,a) \to Zw(d,b,a))$	96	read sign for sign
+r12	formula	1	$Zw(d,b,a) \to \overline{Zw(d,a,b)}$	95	the bar lies at the upper edge (own frame r11)
+r13	formula	1	$c = d \& Zw(c,b,a) \to Zw(d,b,a)$	96	long inference line below
+r15	formula	1	$c = d \& Zw(c,b,a) \to \overline{Zw(d,a,b)}$	96	read sign for sign
+r16	formula	1	$Zw(d,a,b) \to c \neq d \vee \overline{Zw(c,b,a)}$	96	read sign for sign
+r17	formula	1	$Zw(d,a,b) \to (Zw(c,b,a) \to c \neq d)$	96	read sign for sign
+r18	formula	1	$Zw(c,b,a) \& Zw(d,a,b) \to c \neq d$	96	read sign for sign
+r19	formula	7	$c$	96	read sign for sign
+r19	formula	9	$d$	96	read sign for sign
+r19	formula	11	$(9')$	90	9 with a stroke in round brackets, then the closing bracket of the remark and a colon
+r20	formula	1	$Zw(a,b,c) \& Zw(b,a,d) \to a \neq b \& a \neq c \& b \neq c$	93	last letter small and closed, read c
+r21	formula	1	$\& a \neq d \& b \neq d \& c \neq d$	95	read sign for sign
+r22	formula	1	$Zw(a,b,c) \to \overline{Zw(b,a,c)}$	88	thick bar; the wavy line above it separates it from r21; the struck line below belongs to r23
+r23	struck	1		93	a = b (crossed) & ..... & Zw(b,a,d) -> Zw, one line drawn through the whole; the upper line in the frame is r22

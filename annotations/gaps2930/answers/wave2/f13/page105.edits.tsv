@@ -1,0 +1,20 @@
+r05	formula	6	$\Phi$	90	
+r05	formula	9	$\varepsilon$	92	
+r05	formula	11	$=$	95	
+r06	formula	3	$\Phi (a, b, c)$	92	top and bottom strokes of Phi read as serifs, not a bar
+r08	formula	1	$a$	93	
+r08	formula	3	$b$	93	
+r08	formula	10	$c$	93	
+r09	formula	1	$(x) (y) [(Ez) \Phi (x, y, z) \& (u) (v) (\Phi (x, y, u) \& \Phi (x, y, v)$	85	first x in Phi(x,y,z) blotted
+r10	formula	1	$\to u = v)]$	93	
+r11	formula	1	$(x) \Phi (x, y, z) \&$	55	struck out on the paper; first (x) blotted; a last stroke like t not typed
+r12	formula	1	$\Phi (a, b, c) \& \Phi (d, e, c) \to a = d \& b = c$	72	e written above a struck b; last letter may be e
+r13	formula	1	$\Phi (a, b, c) \& \Phi (a, d, c) \to b = d$	80	struck out on the paper
+r14	formula	1	$(Ex) (y) [y \varepsilon x \sim (Eu) (Ev) (u \varepsilon a \& v \varepsilon a \& \Phi (u, v, y))]$	92	
+r15	formula	12	$a$	90	
+r16	formula	3	$b$	88	
+r17	formula	1	$(Ex) \{ (y) [y \varepsilon b \to (Eu) (Ev) (u \varepsilon x \& v \varepsilon x \& \Phi (u, v, y))]$	85	arrow written over a struck sign
+r18	formula	1	$\& (u) (u \varepsilon x \to (Ev) (Ey) \Phi (u, v, y) \& y \varepsilon b) \}$	82	struck letters after the first \& omitted
+r19	formula	1	$(x) (y) (u) (v) (w) (x \varepsilon b \& y \varepsilon b$	55	struck out on the paper; blotted letter before x
+r20	formula	1	$\& (x) (y) (u) (v) (w) (x \varepsilon b \& y \varepsilon b \& \Phi (u, v, x) \& \Phi (u, w, y)$	90	
+r21	formula	1	$\to x = y)$	95	

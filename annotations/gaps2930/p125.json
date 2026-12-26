@@ -1,0 +1,95 @@
+{
+ "page": 125,
+ "words_from": "readings_a1c",
+ "starting_text": "readings_a1c",
+ "rows": {
+  "05": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$\\mathfrak{K}_{x,y}(a,b; A(x,y))$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "06": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\sim (X)\\{X(a) \\& (u)(v)(X(u) \\& A(u,v) \\to X(v))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "07": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$\\to X(b)\\}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "09": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$(EY)(Ex)(Eind_{u,v} Y(u,v) \\& (y) \\mathfrak{K}_{u,v}(x,y; Y(u,v)))$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "13": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "[$M(A) \\to M(B)$?]",
+   "formulas": 1,
+   "doubtful_formulas": 1,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "14": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$A(a) \\to B(a), \\overline{A(a)} \\to \\overline{B(a)}$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  },
+  "15": {
+   "kind": "F",
+   "how": "formulas read from the photograph",
+   "text": "$(x)(A(x) \\sim B(x))$",
+   "formulas": 1,
+   "doubtful_formulas": 0,
+   "marks_left": 0,
+   "formulas_only": true
+  }
+ },
+ "differences": [],
+ "collation": [
+  "| l05 | formula read | 1 | $\\mathfrak{K}_{x,y}(a,b; A(x,y))$ | 88 | K as in r09, German hand, partly written over; index below it; A Latin | applied |",
+  "| l06 | formula read | 1 | $\\sim (X)\\{X(a) \\& (u)(v)(X(u) \\& A(u,v) \\to X(v))$ | 93 | the index at the top left belongs to r05 | applied |",
+  "| l07 | formula read | 1 | $\\to X(b)\\}$ | 95 |  | applied |",
+  "| l09 | formula read | 1 | $(EY)(Ex)(Eind_{u,v} Y(u,v) \\& (y) \\mathfrak{K}_{u,v}(x,y; Y(u,v)))$ | 82 | u,v written above struck x,y in the first Y; the index of Eind is corrected and hard to read | applied |",
+  "| l13 | formula read | 1 | $M(A) \\to M(B)$ | 72 | M(A) stands left of the frame; a struck term after the arrow; M could be meant as a German letter | applied |",
+  "| l13 | struck out on the paper | 1 |  | 50 | lies between the right arms of the large cross that cancels r12; one arm goes through M(A) | doubt only, not applied |",
+  "| l14 | formula read | 1 | $A(a) \\to B(a), \\overline{A(a)} \\to \\overline{B(a)}$ | 92 |  | applied |",
+  "| l14 | struck out on the paper | 1 |  | 35 | the end of one arm of the cross over r12 runs through the second A(a); probably only the tail of the stroke | doubt only, not applied |",
+  "| l15 | formula read | 1 | $(x)(A(x) \\sim B(x))$ | 94 | below the cross, not struck | applied |"
+ ],
+ "counts": {
+  "applied": 7,
+  "doubt only, not applied": 2
+ },
+ "second": [
+  "**The formulas, read a second time** (claude-sonnet-5-6; `scripts/ms1927/formula_check.py`, `config/formula_reader.md`).  A second reader typed every formula of this page from the photograph without seeing the reading above.  Of the 7 formulas of 4 or more symbols the two readings are the same, symbol for symbol, at 5; the other 2 are printed as doubtful in the running text, and the second reading is given here.",
+  "",
+  "| row | first reading (printed) | second reading |",
+  "|---|---|---|",
+  "| l05 | $\\mathfrak{K}_{x,y}(a,b; A(x,y))$ | $K_{x,y}(a, b; A(x,y))$ |",
+  "| l09 | $(EY)(Ex)(Eind_{u,v} Y(u,v) \\& (y) \\mathfrak{K}_{u,v}(x,y; Y(u,v)))$ | $(EY)(Ex)(Eind_{u,v} Y(u,v) \\& (y) K_{u,v}(x,y; Y(u,v)))$ |",
+  ""
+ ]
+}

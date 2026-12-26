@@ -1,0 +1,37 @@
+r02	formula	7	$\mathfrak{A}$	80	followed by the shorthand sign for und and then B
+r02	insert	after 7	$\mathfrak{B}$	75	second letter after und
+r03	formula	10	$F$	90	
+r03	formula	12	$A \to (B \to A)$	96	
+r05	formula	3	$C, D, \mathfrak{U}, \mathfrak{V}$	80	a struck letter before C is left out; U V could be plain
+r05	formula	10	$F$	90	
+r06	insert	after 2	$\{(C \to (D \to C)) \to (F \to \mathfrak{V})\} \to (\mathfrak{U} \to \mathfrak{V})$	88	U V could be plain
+r06	insert	after 2	$G$	75	name of the formula, in quotation marks after a colon
+r07	formula	1	$A \to (B \to A) \to$	60	struck through on the paper
+r08	insert	after 1	$F$	80	
+r08	insert	after 4	$D$	80	
+r08	insert	after 5	$C$	75	written above a scribbled-out formula
+r08	insert	after 6	$\mathfrak{V}$	70	position among the words uncertain
+r09	formula	1	$\{(C \to (F \to C)) \to (F \to C)\} \to (\mathfrak{U} \to C)$	92	
+r10	formula	4	$L$	75	L could be \mathfrak{C}
+r10	formula	6	$C$	90	
+r10	insert	after 6	$L$	70	second L after the colon
+r10	formula	9	$C \to (D \to C)$	93	
+r11	formula	1	$\{(L \to (F \to L)) \to (F \to L)\} \to (\mathfrak{U} \to L)$	85	L could be \mathfrak{C}
+r12	delete	1		80	second frame on the same line as r11, formula given there
+r13	insert	after 2	$G$	40	G inside the addition written above the line
+r13	formula	6	$L$	80	
+r13	insert	after 7	$\mathfrak{V}$	70	letter where the reading has den
+r13	formula	11	$F$	88	
+r13	formula	13	$\mathfrak{U}$	85	
+r14	formula	1	$(L \to (F \to L)) \to (F \to L)$	88	F written above a struck U
+r15	formula	7	$\mathfrak{U} \to L$	85	
+r16	formula	5	$\mathfrak{U}$	80	
+r16	formula	8	$G$	80	
+r16	insert	after 13	$L$	75	
+r17	formula	1	$C \to (D \to C)$	96	
+r17	formula	4	$A \to (B \to A)$	97	
+r18	formula	4	$\mathfrak{U} \to (A \to (B \to A))$	92	
+r19	formula	4	$(C \to (D \to C)) \to (F \to (\mathfrak{V} \to F))$	93	
+r20	insert	after 1	$G$	60	
+r20	formula	5	$\mathfrak{V}$	80	
+r20	formula	8	$(\mathfrak{V} \to F)$	88	
