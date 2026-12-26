@@ -16,6 +16,15 @@
     "model": "f2_joint_a1_p1r6z_s1/last.pt",
     "weights_sha256": "c67dabb185ad91430f88cf9f21435f4e78b06514c3a4dfc0342d760f704ff319"
   },
+  "a1-pilot-ctc": {
+    "model": "A1 cross-validation models for development folds 0, 1, 2",
+    "weights_sha256_by_fold": [
+      "5cc87c9e764bbfca4a87287ade6f49985b20268210c8b59e5bc6f3aa5415f3f5",
+      "fab61b5fa956e0e9e50145174261461546c2761866f80ebeef0ee4f4e490cbad",
+      "1879f7e513fbef92da01df1e46d3e1266e2a38b235d31684ed60a1763b56ee08"
+    ],
+    "protocol": "Single grayscale line per forward pass, CPU float32, full-line CTC sums in float64 on gallery placements"
+  },
   "a1-fold0": {
     "model": "cv/a1_f0/last.pt",
     "language_model": "cv/lmb_f0",
