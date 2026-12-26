@@ -79,7 +79,9 @@ Start with the [Hertz investigation](07-hertz/Review.md) and its [executable che
 [Local editor check](44-local-qwen/editor.md) · 5/8 exact, 7/8 with one neighbour. Allowing one neighbour also raised the mean under within-row rotations from 3.03 to 5.81 hits. Only 5/158 bad output positions found exactly.
 
 
-[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [649b7c78](https://github.com/JUrban/gb1/commit/649b7c78).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+[Adviser handoff and reproduction instructions](HANDOFF.md) · **Latest worker revision reviewed through [eccc3284](https://github.com/JUrban/gb1/commit/eccc3284).** All [92 published pages of 1927](../../edition/ms1927/README.md) have a second pass and [continuous text](../../edition/ms1927/text.md). The [adjudication review](44-local-qwen/adjudication.md) covers the 228 differences over 1,812 words on fifteen blocks. Nine of twelve apparent runs of missing words were found elsewhere in the reading. Whole-notebook accuracy remains unknown.
+
+[Where does the short stroke end?](60-branch/README.md) With five 1927 examples and 67 supplied locations in 1929/30, reading context with the outlines gave 32 correct calls of 33. Even perfect swaps of *zu* and *zunächst* save zero errors on the 532 archived rows. Try contrasting examples on recurring disagreements.
 
 [A later example can settle an earlier word](59-argument/README.md) On the four H29 pages, a search from 9 found a missing *Standpunkt* on 3 at rank 1 and *zunächst* on 8 at rank 2. Three compound joins alone saved six word differences. Compare the short right stroke in *zu* and *zunächst*.
 
