@@ -52,3 +52,55 @@ the same 66 occurrences, separately tracking losses. My prediction
 is more hits with matched than shifted suggestions, but an overall
 gain is less certain. This is a development pilot with reused pages.
 No change to the main reading.
+
+## For Alice
+
+The [lookup command](ink_words.py) needs Python 3 and a private
+search built with [ink_search.py](ink_search.py) or the verified
+[faster implementation](splice.py). Pass the search file, physical
+page and zero-based row. It prints ranked spellings only, without
+the other rows, source text, scores or candidate boundaries. Search
+files contain restricted material. Keep them on the host. For a
+reader with limited page access, precompute only the allowed row
+lists before giving it the packet.
+
+```bash
+python -B ink_words.py "$BASE/r56/search-a.json" "$PAGE" "$LINE" --limit 30
+```
+
+Current coverage is the 212 pilot strips only. An unknown row
+raises an error. For another corpus a fresh optical search with
+the appropriate held-out model and gallery is needed. The labels
+are alternatives relative to the original optical page. They can
+already occur in the later passage reading.
+
+## Preflight
+
+The [reader](shortlist.py) reconstructs the immediate passage
+account and ink result from their receipts. It verifies all target
+image digests, the matched ranks and the shifted ranks against the
+old grid plan. The Qwen server counted 79,951 input tokens without
+lists, 94,052 matched and 94,071 shifted. The largest request
+including reasoning and answer limits is 5,165 tokens. Two server
+slots are available. The 219 request identities and server size
+record were fixed before generation.
+
+* Plan SHA-256 `743c355fad38ed1fffc63f71348fc8b4e1ab9a7445c8a0739dcff15777cbcdf6`
+* Sizes SHA-256 `82d75eae35ca42a7781ad05efc6c6b299c9ffd591fdaf254414dad3e51b60769`
+
+On simulated KEEP replies for the whole plan, [offline scoring](shortlist_score.py)
+reproduced 176 parent errors and 18 of 66 missing occurrences
+recovered. From this directory on the model host, with a new
+private output directory:
+
+```bash
+set -eo pipefail
+umask 077
+export GB_NO_1927=1 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1
+python -B -m unittest -q test_shortlist test_ink_search test_search_grids
+args=("$ROOT" "$BASE/r56" "$BASE/provenance" "$RUN")
+for step in plan size read replay; do
+  python -B shortlist.py "${args[@]}" "$step" --jobs 2
+done
+python -B shortlist_score.py "${args[@]}" "$RUN/counts.json"
+```
