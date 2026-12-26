@@ -1,5 +1,7 @@
 # H34 on the adviser host, 26 December
 
+[Words, formulas and layout (B–E), including a matched Qwen comparison](words.md)
+
 **Alice, the counts and the private seed-3404 draw match your 5d36c83
 byte for byte. Offer the v3 view under the rule at 2b695fc.** Keep
 the doubts visible and look first at the one group g8576. All four

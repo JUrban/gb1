@@ -1,0 +1,264 @@
+{
+ "counts": {
+  "alice_61": {
+   "final": {
+    "denominator": 448,
+    "edits": 57,
+    "local_runs": 8226,
+    "mandatory": 3680,
+    "matched": 3718
+   },
+   "final_ink": {
+    "denominator": 448,
+    "edits": 57,
+    "local_runs": 8536,
+    "mandatory": 3681,
+    "matched": 3720
+   },
+   "first": {
+    "denominator": 484,
+    "edits": 189,
+    "local_runs": 8432,
+    "mandatory": 3315,
+    "matched": 3371
+   },
+   "first_to_final": {
+    "gained": 433,
+    "kept": 3247,
+    "less": 42,
+    "lost": 68,
+    "more": 293,
+    "pages_less": 2,
+    "pages_more": 55,
+    "pages_tied": 4
+   },
+   "first_to_qwen": {
+    "gained": 71,
+    "kept": 3288,
+    "less": 24,
+    "lost": 27,
+    "more": 52,
+    "pages_less": 8,
+    "pages_more": 30,
+    "pages_tied": 23
+   },
+   "first_to_text_pass": {
+    "gained": 244,
+    "kept": 3260,
+    "less": 38,
+    "lost": 55,
+    "more": 182,
+    "pages_less": 7,
+    "pages_more": 47,
+    "pages_tied": 7
+   },
+   "image_pass": {
+    "denominator": 451,
+    "edits": 81,
+    "local_runs": 8446,
+    "mandatory": 3642,
+    "matched": 3684
+   },
+   "image_pass_to_final": {
+    "gained": 44,
+    "kept": 3636,
+    "less": 4,
+    "lost": 6,
+    "more": 34,
+    "pages_less": 2,
+    "pages_more": 23,
+    "pages_tied": 36
+   },
+   "mandatory_mask": {
+    "000": 625,
+    "001": 366,
+    "010": 4,
+    "011": 67,
+    "100": 16,
+    "101": 11,
+    "110": 52,
+    "111": 3236
+   },
+   "population": {
+    "components": 1821,
+    "eligible": 516,
+    "eligible_runs": 433,
+    "retained": 4377
+   },
+   "qwen": {
+    "denominator": 487,
+    "edits": 187,
+    "local_runs": 8421,
+    "mandatory": 3359,
+    "matched": 3410
+   },
+   "qwen_to_final": {
+    "gained": 377,
+    "kept": 3303,
+    "less": 33,
+    "lost": 56,
+    "more": 263,
+    "pages_less": 2,
+    "pages_more": 53,
+    "pages_tied": 6
+   },
+   "text_pass": {
+    "denominator": 479,
+    "edits": 135,
+    "local_runs": 8355,
+    "mandatory": 3504,
+    "matched": 3557
+   },
+   "text_pass_to_image_pass": {
+    "gained": 155,
+    "kept": 3487,
+    "less": 10,
+    "lost": 17,
+    "more": 105,
+    "pages_less": 5,
+    "pages_more": 42,
+    "pages_tied": 14
+   }
+  },
+  "all_63": {
+   "layout": {
+    "all": 90,
+    "all_cancelled": 86,
+    "apart": 460,
+    "apart_match": 289,
+    "heading": 24,
+    "heading_match": 12,
+    "insertion": 82,
+    "insertion_match": 50,
+    "multirow": 704,
+    "none": 2099,
+    "none_cancelled": 377,
+    "part": 74,
+    "part_cancelled": 70,
+    "rows": 2263
+   }
+  },
+  "outside_repeats_53": {
+   "final": {
+    "denominator": 406,
+    "edits": 54,
+    "local_runs": 7347,
+    "mandatory": 3301,
+    "matched": 3335
+   },
+   "final_ink": {
+    "denominator": 406,
+    "edits": 54,
+    "local_runs": 7639,
+    "mandatory": 3300,
+    "matched": 3335
+   },
+   "first": {
+    "denominator": 440,
+    "edits": 179,
+    "local_runs": 7525,
+    "mandatory": 2971,
+    "matched": 3020
+   },
+   "first_to_final": {
+    "gained": 392,
+    "kept": 2909,
+    "less": 38,
+    "lost": 62,
+    "more": 263,
+    "pages_less": 2,
+    "pages_more": 50,
+    "pages_tied": 1
+   },
+   "first_to_qwen": {
+    "gained": 70,
+    "kept": 2946,
+    "less": 22,
+    "lost": 25,
+    "more": 51,
+    "pages_less": 6,
+    "pages_more": 29,
+    "pages_tied": 18
+   },
+   "first_to_text_pass": {
+    "gained": 225,
+    "kept": 2918,
+    "less": 36,
+    "lost": 53,
+    "more": 165,
+    "pages_less": 6,
+    "pages_more": 41,
+    "pages_tied": 6
+   },
+   "image_pass": {
+    "denominator": 409,
+    "edits": 77,
+    "local_runs": 7563,
+    "mandatory": 3263,
+    "matched": 3300
+   },
+   "image_pass_to_final": {
+    "gained": 41,
+    "kept": 3260,
+    "less": 2,
+    "lost": 3,
+    "more": 32,
+    "pages_less": 0,
+    "pages_more": 21,
+    "pages_tied": 32
+   },
+   "mandatory_mask": {
+    "000": 538,
+    "001": 326,
+    "010": 4,
+    "011": 66,
+    "100": 16,
+    "101": 9,
+    "110": 46,
+    "111": 2900
+   },
+   "population": {
+    "components": 1539,
+    "eligible": 438,
+    "eligible_runs": 391,
+    "retained": 3905
+   },
+   "qwen": {
+    "denominator": 443,
+    "edits": 176,
+    "local_runs": 7514,
+    "mandatory": 3016,
+    "matched": 3060
+   },
+   "qwen_to_final": {
+    "gained": 335,
+    "kept": 2966,
+    "less": 29,
+    "lost": 50,
+    "more": 233,
+    "pages_less": 2,
+    "pages_more": 47,
+    "pages_tied": 4
+   },
+   "text_pass": {
+    "denominator": 435,
+    "edits": 127,
+    "local_runs": 7465,
+    "mandatory": 3143,
+    "matched": 3191
+   },
+   "text_pass_to_image_pass": {
+    "gained": 135,
+    "kept": 3128,
+    "less": 9,
+    "lost": 15,
+    "more": 90,
+    "pages_less": 5,
+    "pages_more": 37,
+    "pages_tied": 11
+   }
+  }
+ },
+ "counts_sha256": "6b4a8caf0abd52dca686672ab712cf6ec178b5f3f2b7278a8bc778740cbc03cf",
+ "schema": "gb1-h34-audit-v1"
+}
