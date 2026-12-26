@@ -269,6 +269,11 @@
     "protocol": "decoder prefix counts and choice retention on three panels",
     "inference": false
   },
+  "fold-images": {
+    "model": "none",
+    "protocol": "image-only projection of fixed detector rows for blind reading",
+    "inference": false
+  },
   "fold-inputs": {
     "model": "1929-30 training projection with fold and reserved pages excluded",
     "protocol": "hand labels and training-only crops and text blocks",

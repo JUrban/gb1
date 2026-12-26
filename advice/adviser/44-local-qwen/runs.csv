@@ -157,3 +157,5 @@ q4-control-recount,image-repeatability,control_stability.py,2844a25,1929-30,unch
 q4-serial-1,qwen4-q5,serial_read.py,9511f00,1929-30,first single-caller pass with both orders over 24 selected contests,256,q4-near,serial.md
 q4-serial-2,qwen4-q5,serial_read.py,9511f00,1929-30,second single-caller pass with both orders over 24 selected contests,256,q4-near,serial.md
 q4-serial-paired,image-repeatability,serial_eval.py,39c72a8,1929-30,identical images and prompts on 48 presentations for two single and two concurrent passes,,q4-serial-1 q4-serial-2 q4-rival-image q4-control-image,serial.md
+a1c-images3,fold-images,../53-folds/fold_images.py,1d9f89e,1929-30,unlabelled original line images for fold 3,,,../53-folds/README.md
+a1c-images4,fold-images,../53-folds/fold_images.py,1d9f89e,1929-30,unlabelled original line images for fold 4,,,../53-folds/README.md
