@@ -1,0 +1,51 @@
+{
+  "all_live_centres": {
+    "complex": 7,
+    "delete": 43,
+    "keep": 232,
+    "replacement_changes_form": 9,
+    "replacement_preserves_form": 5,
+    "struck": 26,
+    "unjudged": 7395
+  },
+  "proposals": {
+    "both2": {
+      "agrees": {
+        "keep": 1,
+        "unjudged": 42
+      },
+      "differs": {
+        "keep": 2,
+        "unjudged": 80
+      }
+    },
+    "both3": {
+      "agrees": {
+        "keep": 1,
+        "unjudged": 15
+      },
+      "differs": {
+        "unjudged": 8
+      }
+    },
+    "left": {
+      "agrees": {
+        "keep": 1,
+        "unjudged": 10
+      },
+      "differs": {
+        "unjudged": 25
+      }
+    },
+    "right": {
+      "agrees": {
+        "keep": 1,
+        "unjudged": 11
+      },
+      "differs": {
+        "keep": 1,
+        "unjudged": 17
+      }
+    }
+  }
+}

@@ -1,0 +1,297 @@
+{
+  "excluded_pairs": [
+    [
+      51,
+      47
+    ],
+    [
+      52,
+      47
+    ],
+    [
+      55,
+      50
+    ],
+    [
+      58,
+      57
+    ],
+    [
+      108,
+      50
+    ],
+    [
+      110,
+      61
+    ]
+  ],
+  "pages": 35,
+  "tests": {
+    "2+2": {
+      "after_excluding_transfer_pairs": {
+        "draft": 1,
+        "live": 9
+      },
+      "draft": {
+        "also_struck_here": 1,
+        "at_empty_gap": 0,
+        "locations": [
+          {
+            "after": "41.12.8",
+            "also_struck": [
+              "41.11.1"
+            ],
+            "before": "41.12.6",
+            "donors": [
+              "38.11.2"
+            ]
+          }
+        ],
+        "multiple_spellings": 0,
+        "proposals": 1
+      },
+      "live": {
+        "also_struck_here": 1,
+        "at_empty_gap": 5,
+        "locations": [
+          {
+            "after": "41.14.21",
+            "also_struck": [],
+            "before": "41.14.19",
+            "donors": [
+              "39.5.9"
+            ]
+          },
+          {
+            "after": "46.17.10",
+            "also_struck": [],
+            "before": "46.17.9",
+            "donors": [
+              "53.13.7"
+            ]
+          },
+          {
+            "after": "46.17.19",
+            "also_struck": [],
+            "before": "46.17.18",
+            "donors": [
+              "53.13.7"
+            ]
+          },
+          {
+            "after": "57.0.11",
+            "also_struck": [],
+            "before": "57.0.9",
+            "donors": [
+              "59.13.17"
+            ]
+          },
+          {
+            "after": "59.13.18",
+            "also_struck": [],
+            "before": "59.13.16",
+            "donors": [
+              "57.0.11"
+            ]
+          },
+          {
+            "after": "61.14.24",
+            "also_struck": [
+              "61.8.1"
+            ],
+            "before": "61.14.23",
+            "donors": [
+              "110.16.1"
+            ]
+          },
+          {
+            "after": "64.12.2",
+            "also_struck": [],
+            "before": "64.11.14",
+            "donors": [
+              "65.8.9"
+            ]
+          },
+          {
+            "after": "65.8.11",
+            "also_struck": [],
+            "before": "65.8.9",
+            "donors": [
+              "64.12.1"
+            ]
+          },
+          {
+            "after": "66.21.12",
+            "also_struck": [],
+            "before": "66.21.11",
+            "donors": [
+              "61.4.3"
+            ]
+          },
+          {
+            "after": "69.7.12",
+            "also_struck": [],
+            "before": "69.7.11",
+            "donors": [
+              "68.12.11"
+            ]
+          }
+        ],
+        "multiple_spellings": 0,
+        "proposals": 10
+      },
+      "regions": {
+        "empty": 5629,
+        "one": 5347
+      }
+    },
+    "2+3": {
+      "after_excluding_transfer_pairs": {
+        "draft": 0,
+        "live": 2
+      },
+      "draft": {
+        "also_struck_here": 0,
+        "at_empty_gap": 0,
+        "locations": [],
+        "multiple_spellings": 0,
+        "proposals": 0
+      },
+      "live": {
+        "also_struck_here": 1,
+        "at_empty_gap": 1,
+        "locations": [
+          {
+            "after": "61.14.24",
+            "also_struck": [
+              "61.8.1"
+            ],
+            "before": "61.14.23",
+            "donors": [
+              "110.16.1"
+            ]
+          },
+          {
+            "after": "64.12.2",
+            "also_struck": [],
+            "before": "64.11.14",
+            "donors": [
+              "65.8.9"
+            ]
+          },
+          {
+            "after": "65.8.11",
+            "also_struck": [],
+            "before": "65.8.9",
+            "donors": [
+              "64.12.1"
+            ]
+          }
+        ],
+        "multiple_spellings": 0,
+        "proposals": 3
+      },
+      "regions": {
+        "empty": 5347,
+        "one": 5096
+      }
+    },
+    "3+2": {
+      "after_excluding_transfer_pairs": {
+        "draft": 1,
+        "live": 2
+      },
+      "draft": {
+        "also_struck_here": 1,
+        "at_empty_gap": 0,
+        "locations": [
+          {
+            "after": "41.12.8",
+            "also_struck": [
+              "41.11.1"
+            ],
+            "before": "41.12.6",
+            "donors": [
+              "38.11.2"
+            ]
+          }
+        ],
+        "multiple_spellings": 0,
+        "proposals": 1
+      },
+      "live": {
+        "also_struck_here": 1,
+        "at_empty_gap": 2,
+        "locations": [
+          {
+            "after": "41.14.21",
+            "also_struck": [],
+            "before": "41.14.19",
+            "donors": [
+              "39.5.9"
+            ]
+          },
+          {
+            "after": "61.14.24",
+            "also_struck": [
+              "61.8.1"
+            ],
+            "before": "61.14.23",
+            "donors": [
+              "110.16.1"
+            ]
+          },
+          {
+            "after": "69.7.12",
+            "also_struck": [],
+            "before": "69.7.11",
+            "donors": [
+              "68.12.11"
+            ]
+          }
+        ],
+        "multiple_spellings": 0,
+        "proposals": 3
+      },
+      "regions": {
+        "empty": 5347,
+        "one": 5096
+      }
+    },
+    "3+3": {
+      "after_excluding_transfer_pairs": {
+        "draft": 0,
+        "live": 0
+      },
+      "draft": {
+        "also_struck_here": 0,
+        "at_empty_gap": 0,
+        "locations": [],
+        "multiple_spellings": 0,
+        "proposals": 0
+      },
+      "live": {
+        "also_struck_here": 1,
+        "at_empty_gap": 1,
+        "locations": [
+          {
+            "after": "61.14.24",
+            "also_struck": [
+              "61.8.1"
+            ],
+            "before": "61.14.23",
+            "donors": [
+              "110.16.1"
+            ]
+          }
+        ],
+        "multiple_spellings": 0,
+        "proposals": 1
+      },
+      "regions": {
+        "empty": 5096,
+        "one": 4873
+      }
+    }
+  }
+}
