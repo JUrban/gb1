@@ -106,6 +106,19 @@ Working notes with every experiment, dead end and decision are in
   given with every estimate: about one word in six wrong on transcribed passages, about one in four
   when everything the editors left out is counted too.  The confidence marks promised 88.5 % right on
   those fifteen blocks and 88.6 % were.
+* **Whose word is right where the reading and a transcription differ?** (night of 25 Dec 2026;
+  `reports/ms1927.md` section 2h, `annotations/outline_judge/`, `notes/transcription_doubts.md`).
+  Judges who were shown the typed row turned out to follow the sentence (a reader without the
+  photograph gave the same verdicts), and the error estimate built on them is withdrawn.  A judge
+  shown **one outline and labelled outlines of the two candidate words, nothing else**, passed its
+  tests: right at 118 of 124 planted places with a known answer on the two notebooks, for either kind
+  of word.  Where the chain and the finished 1929/30 transcription have different words it chose the
+  chain's word at 40 of 46, and a reader of the transcription's own rows preferred the chain's word at
+  30 of 47; 21 places with both witnesses are listed as doubts about the transcription.  On the held-back
+  blocks of the 1927 notebook the chain's word comes out right at about 87 % (79 to 100 %) of the 89
+  word-for-word differences from the draft that could be decided.  Open: the judge is of the chain's
+  own make (a reader of another make is checking the same sheets), and endings and missing words are
+  outside this test.
 * **The 1934 manuscript, which nobody has transcribed** (`photos/PB-Lect34LogKalk`; 25 Dec 2026;
   `reports/ms1934_freeze.md`, `annotations/ms1934/`).  The same chain, frozen beforehand (gb1 chain v2,
   `config/chain.json`), on all 63 page images: 61 pages through every stage, 58 with a second reading
