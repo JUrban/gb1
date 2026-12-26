@@ -278,3 +278,17 @@ accuracy or substitute for the primary comparison.
 python -B -m unittest -q test_context_delta test_context_sources test_context_record
 python -B context_delta.py --root "$ROOT" --base "$BASE_REL" --ledger "$LEDGER"
 ```
+
+### Both notebooks complete on 26 December
+
+At 03:49:40 UTC the private ledger held all 173 contextual
+readings, 110 for 1927 and 63 for 1934. The checks at 03:50 UTC
+produced [the same ten digests](complete-notebooks.json) twice
+for 1,041 receipts, including the three shared batch records.
+The 868 receipts in [the first commitment](initial-both.json)
+still match. This closes collection for the primary comparison
+before computing agreement. The extra readings remain separate.
+
+```bash
+python -B notebook_checkpoint.py --root "$ROOT" --ledger "$LEDGER" --complete --check complete-notebooks.json
+```
