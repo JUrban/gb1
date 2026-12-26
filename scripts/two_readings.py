@@ -33,7 +33,9 @@ apart; both stay visible.  Nothing here says which reading is right.
 `key` writes the places of class "another word" (with --forms also "same stem") whose word in FIRST has a row
 address, as items for `scripts/outline_sheets.py run KEY.json OUT`: the row, the place in it, the two words on
 sides A and B drawn at random, and `role` saying which side is whose (the key is for the evaluator; the
-sheets carry no names).  --planted N adds N places where both readings have the same word, shown against the
+sheets carry no names).  Only pairs that stand in every alignment of least cost are written: where two
+alignments are equally good, which word faces which is the program's choice, and such pairs are counted and
+withheld.  --planted N adds N places where both readings have the same word, shown against the
 other word of a real dispute, for both kinds of word in turn, no place of the paper twice.  Such a place is an
 agreement control: without a reference the agreed word is not known to be right.
 
@@ -138,44 +140,82 @@ def trace(a: list[str], b: list[str]):
     return ops[::-1]
 
 
+BIG = 10 ** 6
+
+
+def steps_from(a, b, i, j):
+    """Every step the alignment may take from (i, j): (kind, i1, j1, cost).  An edit costs BIG, an equal position
+    or a join earns 1: least edits first, then the most equal positions and joins."""
+    n, m = len(a), len(b)
+    if i < n and j < m:
+        eq = a[i] == b[j]
+        yield ("=" if eq else "S", i + 1, j + 1, -1 if eq else BIG)
+        if not eq and is_word(a[i]) and is_word(b[j]):
+            for k in (2, 3):
+                if i + k <= n and all(map(is_word, a[i:i + k])) and "".join(a[i:i + k]) == b[j]:
+                    yield ("J", i + k, j + 1, -1)
+                if j + k <= m and all(map(is_word, b[j:j + k])) and "".join(b[j:j + k]) == a[i]:
+                    yield ("J", i + 1, j + k, -1)
+    if i < n:
+        yield ("D", i + 1, j, BIG)
+    if j < m:
+        yield ("I", i, j + 1, BIG)
+
+
 def align(a: list[str], b: list[str]):
     """One monotone alignment of the two sequences -> steps (kind, i0, i1, j0, j1) that cover a[i0:i1] and b[j0:j1]
     and partition both sequences in order.  Kinds: = (equal), S (one against one), D (only a), I (only b),
     J (two or three words on one side that are, written together, the one word of the other side).  Least number
     of S, D and I; among those, the most equal positions and joins."""
-    n, m, BIG, INF = len(a), len(b), 10 ** 6, float("inf")
+    n, m, INF = len(a), len(b), float("inf")
     D = [[INF] * (m + 1) for _ in range(n + 1)]
     back = [[None] * (m + 1) for _ in range(n + 1)]
     D[0][0] = 0
-
-    def relax(i, j, c, step):
-        if c < D[i][j]:
-            D[i][j] = c; back[i][j] = step
-
     for i in range(n + 1):
-        Di = D[i]
         for j in range(m + 1):
-            d = Di[j]
+            d = D[i][j]
             if d == INF:
                 continue
-            if i < n and j < m:
-                eq = a[i] == b[j]
-                relax(i + 1, j + 1, d + (-1 if eq else BIG), ("=" if eq else "S", i, i + 1, j, j + 1))
-                if is_word(a[i]) and is_word(b[j]) and not eq:
-                    for k in (2, 3):
-                        if i + k <= n and len(b[j]) > len(a[i]) and all(map(is_word, a[i:i + k])) and "".join(a[i:i + k]) == b[j]:
-                            relax(i + k, j + 1, d - 1, ("J", i, i + k, j, j + 1))
-                        if j + k <= m and len(a[i]) > len(b[j]) and all(map(is_word, b[j:j + k])) and "".join(b[j:j + k]) == a[i]:
-                            relax(i + 1, j + k, d - 1, ("J", i, i + 1, j, j + k))
-            if i < n:
-                relax(i + 1, j, d + BIG, ("D", i, i + 1, j, j))
-            if j < m:
-                relax(i, j + 1, d + BIG, ("I", i, i, j, j + 1))
+            for kind, i1, j1, c in steps_from(a, b, i, j):
+                if d + c < D[i1][j1]:
+                    D[i1][j1] = d + c; back[i1][j1] = (kind, i, i1, j, j1)
     steps, i, j = [], n, m
     while (i, j) != (0, 0):
         st = back[i][j]
         steps.append(st); i, j = st[1], st[3]
     return steps[::-1]
+
+
+def forced(a: list[str], b: list[str]):
+    """The steps (i0, i1, j0, j1) that lie on EVERY alignment of least cost.  Where two alignments are equally good
+    ('gelb blau' against 'rot': either word may face 'rot'), which word stands against which is the program's
+    choice and not a finding; such a pair must not go to a judge as if it were one place.  (The second worker's
+    point and method, advice/adviser/52-merge: count the best paths before and after each step.)"""
+    n, m, INF = len(a), len(b), float("inf")
+    best = [[INF] * (m + 1) for _ in range(n + 1)]
+    after = [[0] * (m + 1) for _ in range(n + 1)]
+    tight = {}
+    best[n][m], after[n][m] = 0, 1
+    for i in range(n, -1, -1):
+        for j in range(m, -1, -1):
+            if (i, j) == (n, m):
+                continue
+            opts = [(c + best[i1][j1], i1, j1) for _, i1, j1, c in steps_from(a, b, i, j)]
+            best[i][j] = min(o[0] for o in opts)
+            tight[(i, j)] = [(i1, j1) for c, i1, j1 in opts if c == best[i][j]]
+            after[i][j] = sum(after[i1][j1] for i1, j1 in tight[(i, j)])
+    before = collections.Counter({(0, 0): 1})
+    must, total = set(), after[0][0]
+    for i in range(n + 1):
+        for j in range(m + 1):
+            u = before[(i, j)]
+            if not u:
+                continue
+            for i1, j1 in tight.get((i, j), ()):
+                if u * after[i1][j1] == total:
+                    must.add((i, i1, j, j1))
+                before[(i1, j1)] += u
+    return must
 
 
 def pair_class(x: str, y: str) -> str:
@@ -253,7 +293,8 @@ def compare(first, second, names, keep_struck=False):
         wb = [t["core"] for t in B if is_word(t["core"])]
         dist = sum(op != "=" for op, _, _ in trace(wa, wb))
         ra, rb = runs_of(A), runs_of(B)
-        pages.append(dict(name=n, A=A, B=B, rows=rows, classes=cl, struck=left + left_b, words_first=len(wa), words_second=len(wb), distance=dist,
+        pages.append(dict(name=n, A=A, B=B, rows=rows, classes=cl, forced=forced([t["core"] for t in A], [t["core"] for t in B]),
+                          struck=left + left_b, words_first=len(wa), words_second=len(wb), distance=dist,
                           runs_distance=sum(op != "=" for op, _, _ in trace(ra, rb)), runs_longer=max(len(ra), len(rb))))
     return pages
 
@@ -278,6 +319,9 @@ def report(pages, per_page=False):
         lines.append(f"word edit distance over the longer sequence, summed over pages: {d} / {longer} = {100 * d / max(1, longer):.1f} %")
         rd, rl = sum(p["runs_distance"] for p in pages), sum(p["runs_longer"] for p in pages)
         lines.append(f"the same over letter-or-digit runs (a hyphenated word is two): {rd} / {rl} = {100 * rd / max(1, rl):.1f} %")
+    tied = collections.Counter(c for p in pages for c, i0, i1, j0, j1 in p["classes"] if c in (DIFF, PART, STEM) and (i0, i1, j0, j1) not in p["forced"])
+    lines.append("pairs whose partner depends on a tie of the alignment (counted above, not sent to a judge): "
+                 + (", ".join(f"{v} of {T[c]} '{c}'" for c, v in tied.items()) or "none"))
     if per_page:
         for p in pages:
             t = collections.Counter(c[0] for c in p["classes"])
@@ -291,10 +335,13 @@ def build_key(pages, run, per_judge=20, seed=34, planted=0, forms=False):
     want = {DIFF: "different", PART: "part"}
     if forms:
         want[STEM] = "stem"
-    items, pairs, agree = [], [], collections.defaultdict(list)
+    items, pairs, agree, withheld = [], [], collections.defaultdict(list), collections.Counter()
     for p in pages:
         for c, i0, i1, j0, j1 in p["classes"]:
             if i1 - i0 != 1 or j1 - j0 != 1 or p["A"][i0]["addr"] is None:
+                continue
+            if (i0, i1, j0, j1) not in p["forced"]:               # which word faces which depends on a tie: not one place
+                withheld[want.get(c, "agreement" if c == SAME else None)] += 1
                 continue
             pg, row, idx = p["A"][i0]["addr"]
             toks = list(p["rows"][(pg, row)])
@@ -334,6 +381,7 @@ def build_key(pages, run, per_judge=20, seed=34, planted=0, forms=False):
     nj = max(1, -(-len(allit) // per_judge))
     for n, it in enumerate(allit):
         it["id"] = f"j{n % nj}-{n // nj + 1:02d}"
+    build_key.withheld = {k: v for k, v in withheld.items() if k}
     return allit
 
 
@@ -364,7 +412,8 @@ def main(argv=None):
     with open(a.out, "w", encoding="utf-8") as f:
         json.dump(K, f, indent=0, ensure_ascii=False)
     kinds = collections.Counter(it["kind"] for it in K)
-    print(f"key: {len(K)} places in {len({it['id'].split('-')[0] for it in K})} packets | " + ", ".join(f"{k} {v}" for k, v in sorted(kinds.items())))
+    print(f"key: {len(K)} places in {len({it['id'].split('-')[0] for it in K})} packets | " + ", ".join(f"{k} {v}" for k, v in sorted(kinds.items()))
+          + " | withheld because the pairing depends on a tie of the alignment: " + (", ".join(f"{k} {v}" for k, v in sorted(build_key.withheld.items())) or "none"))
     return 0
 
 

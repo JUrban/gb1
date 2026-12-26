@@ -96,7 +96,9 @@ for `outline_sheets.py run`, with the two words on sides drawn at random, and ca
 readings agree, shown against the other word of a real dispute (an agreement control: without a reference the agreed
 word is not known to be right).  It opens no transcription.  The second worker found a fault in its first form (a
 joined word could take a neighbouring difference with it and so lose a dispute or hide a gap); the alignment was
-rewritten and their cases are tests.  Tried on four pages of the 1927 edition with sixteen words, four endings and four omissions planted
+rewritten and their cases are tests.  At their second point the key now holds only pairs that stand in every
+alignment of least cost: where two alignments are equally good, which word faces which is the program's choice,
+and such pairs are counted and kept from the judge.  Tried on four pages of the 1927 edition with sixteen words, four endings and four omissions planted
 into a copy: every planted difference found and classed, nothing else reported, and the sheets show the outline of
 the place named (two looked at).  The rule for a text made from two readings is written in the notebook before any
 real pair is compared: where judges of two makes are both sure their common choice is printed as a *proposed* reading with the

@@ -10839,3 +10839,22 @@ pages in every file, and no word of the transcription is in them.
 *A slip caught before the commit:* I had written the split of the changes into the report from
 the collators' summaries; the script's count differed (12 and 10, not 8 and 10) and the report
 has the script's.
+
+## Pairs that depend on a tie of the alignment are withheld from the judge (the adviser's second point) (26 Dec 2026, 01:33)
+
+Read: `advice/adviser/52-merge` at 9e3afbb.  Right again: with "gelb blau" against "rot" the
+alignment may put either word against "rot" at the same cost, so a judge, however sure, could be
+shown a word that was never proposed for that outline; the same for an agreement control such as
+"rot rot" against "rot".
+
+`two_readings.py` now has `forced(a, b)`: the steps that lie on every alignment of least cost (the
+best paths before and after each step are counted, their method).  `count` prints how many pairs of
+the classes "another word" and "same stem" depend on a tie; `key` writes only forced pairs, uses
+only forced agreements for planted places, and prints what it withheld.  One move set
+(`steps_from`) serves the alignment and the check, so the two cannot drift apart.  Checked against
+their `required()` on 4,000 random pairs of sequences up to nine tokens with joins, formulas and
+marks: the two sets are the same every time.  Their case is a test (186 of 186).  The trial on
+four real pages: nothing withheld (single planted words have no tie).
+
+A forced pair is still only an address under this model, as they say: the outline cut out is
+where the recogniser's forced alignment puts the first reading's word, and the sheet shows it.

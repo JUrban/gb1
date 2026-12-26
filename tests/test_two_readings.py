@@ -130,3 +130,15 @@ def test_planted_places_show_a_word_both_have_against_the_other_word_of_a_disput
         assert {it["words"]["agreed"], it["words"]["other"]} == {"vorige", "frühere"}
     assert len({it["id"] for it in K}) == len(K)
     assert len({(it["page"], tuple(it["addr"]), it["index"]) for it in pl}) == len(pl)          # no place of the paper twice
+
+
+def test_a_pair_that_depends_on_a_tie_of_the_alignment_is_not_sent_to_a_judge():
+    # the second worker's case: 'gelb blau' against 'rot' -- either word may face 'rot'
+    with tempfile.TemporaryDirectory() as d:
+        lists(d + "/a", "P1", (1, "das gelb blau haus und rot rot ende"), (2, "eine vorige regel"))
+        plain(d + "/b", "P1", "das rot haus und rot ende eine frühere regel")
+        pages = T.compare(d + "/a", d + "/b", ["P1"])
+        K = T.build_key(pages, "/run", seed=2, planted=5)
+    assert [it["words"] for it in K if it["kind"] == "different"] == [dict(first="vorige", second="frühere")]
+    assert T.build_key.withheld.get("different") == 1 and T.build_key.withheld.get("agreement") == 1      # gelb|blau against rot; rot rot against rot
+    assert T.forced(["vor", "haus", "tür", "endet"], ["nach", "haustür", "beginnt"]) == {(0, 1, 0, 1), (1, 3, 1, 2), (3, 4, 2, 3)}
