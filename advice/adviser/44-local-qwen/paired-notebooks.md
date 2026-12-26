@@ -465,3 +465,5 @@ ancillary may exclude some writing. The dictionary is fixed for
 every occurrence and unknown labels still stop the comparison.
 Synthetic tests cover role-only flags, redundant brackets and all
 twelve labels.
+
+[The full paired results](paired-results.md) are available for both notebooks.
