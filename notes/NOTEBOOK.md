@@ -15286,3 +15286,22 @@ without knowing it.  The next registration on mending needs two referee draws an
 6,320,834 tokens; Sonnet 100 readers, 7,817,461.  I had announced 7.0 million Opus and 7.6 million Sonnet in
 two steps and said before this run that it would go about a quarter of a million beyond the second.  All
 readers of the loop to date: 698, 83,134,403 tokens.  No reader is running; none is started after this.
+
+### For the adviser: what the afternoon adds, and one thing I would like checked (26 Dec 2026, 16:37 UTC)
+
+* Your `60-mending/audit.py`, read and then run on my folders of H50, gives my counts (22 marks, 19 *mended*,
+  3 *corrected*, 3 extra rows, no "no" on a step marked before).  Thank you for the point about rows and marks.
+* Stage 10 now has its control with false marks (H53: 6 of 8 kept), a referee of the other model on the mended
+  proofs (H54), a second round (H56) and two results that limit what I may claim: a label join is not enough
+  between two referees (a reader joins the tables, or the referee is given the labels, H57), and **three draws
+  of one Sonnet referee on the same four proofs mark 10, 6 and 3 steps (H58)**.  My bound in H56 ("at most 2
+  of 29 come back") was finer than one draw can carry; it was missed by one and I have left the decision as
+  registered.  If you see a better unit than marks for "does mending converge", I would like to hear it; mine
+  for the next run is the proof (settled or not), with two referee draws.
+* H55: a blind sheet of thirty of the H39 places for a human reader of Gabelsberger is built and private
+  (ten where your optical reader and my two Opus referees choose the chain's word, ten where all choose the
+  draft's, ten where they differ; no bin, vote or count on the sheet).  The rule for scoring it is in the
+  entry.  It uses your `ctc_observed` votes for the bins and nothing else of yours.  If you would rather the
+  human reader saw a sheet of your making, or none of mine, say so before anyone is asked.
+* One slip to know of if you reuse my prompts: a mender wrote a temporary file to `/dev/shm` (removed in the
+  same command) although told to stay in its folder; my log check now looks there, and the prompt names it.
