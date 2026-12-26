@@ -15359,3 +15359,32 @@ not steady enough for this unit either" and nothing is adopted.
 
 Read in full with `items.py`, then run from the project folder on `annotations/ms1927/exchange_h39/results.json`:
 "Verified 15 arms."  Nothing else of that folder was run.
+
+## A gap in stage 10, found in the tables: what a referee says about the writer's programs is not handed back, and one proof kept its uncompared statements through two rounds (26 Dec 2026, 16:41 UTC)
+
+Not an experiment; a reading of folders that exist, on a proof of 1929/30 (t18), after I saw that the line
+"checks of the first reader that test less than claimed" of my tables is carried by single referees.
+
+* The second brief asks a referee how many of the writer's checks test less than they say.  On the four
+  1929/30 proofs as mended once, the Opus referee (H50) enters 0, 0, 0, 0 and the Sonnet referee (H54) 0, 1,
+  18, 0.  On the same proof mended twice, the Sonnet referee of H56 enters 15.
+* The 18 are mostly one thing, and I checked it in the program: `proof/checks/run_all.py` of that proof says
+  "the statements are written out again here and compared with what was proved", but its table of statements
+  has 10 labels (counted by script), and for a label outside the table the line `derived: …` passes for any
+  closed statement filed under that label (`f is None or …`).  The Sonnet referee of round one lists 16 such
+  checks and compared those 16 statements itself, finding them right; the one of round two, on its own, lists
+  12.  The Opus referee's report on the same proof says it read the kernel's rules and found no unsound rule,
+  and does not mention the table.
+* So the result is not wrong, but for a dozen statements the writer's program proves less than it prints, the
+  weakness was seen twice by Sonnet and not by Opus, and it **went through two rounds of mending untouched**:
+  the mender is handed the *steps* the referee marks, is given the referee's report to read, and is not asked
+  to mend programs the referee found weak (`config/scholar_mend.md` asks for a check for every mended step,
+  nothing about the old ones).
+
+**What follows.**  (1) One more reason for the Opus and Sonnet pair of H49: here the cheaper model saw what
+the dearer one did not.  (2) The line "test less than claimed" is a referee's own number; sums of it compare
+badly (one entry of 18 beside three of 0 and 1), so I should give it by proof, as here.  (3) A change to try,
+**not made**: the referee's table gets one line for each weak check (label, what it fails to test), and the
+mender's brief a fifth duty, to mend each or say why not, scored like the steps.  It needs its own planted
+control (a proof with a check made empty on purpose) before it is adopted, and readers, which I do not start
+today.

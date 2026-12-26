@@ -640,6 +640,11 @@ referees are a seventh of that and produce the only proofs that anyone but their
   only when the label is kept; where the referee names or cuts the step differently, a reader joins the two
   tables (`mendjoin`).  Giving the referee the labels removes that need but may make it milder (H57); the
   control, a second draw without labels on the same proofs, has not been run.
+* **Weak programs are not handed back.**  A referee is asked how many of the writer's checks test less than they
+  say; the mender is handed the marked *steps* only.  In one proof of 1929/30 a dozen checks print `derived: …`
+  without comparing the statement (the table they are compared with has 10 labels); two Sonnet referees saw it,
+  the Opus referee of the same proof entered none, and it went through both rounds of mending untouched.  The
+  change to try, with a planted control, is in the notebook (26 Dec, "A gap in stage 10").
 * **A referee's verdict passes a true claim with a bad reason.**  See stage 9: the second brief's table of steps
   marks such steps (8 of 8 planted), its verdict line does not always (7 of 8), and the first brief's verdict
   catches half.  *Stands* does not mean "complete"; read `steps.tsv`.
