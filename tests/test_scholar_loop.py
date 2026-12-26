@@ -383,3 +383,17 @@ def test_a_no_holds_the_lines_it_objects_to_and_not_those_it_confirms():
     assert f("no: R050 is right but R051 is not") == {"R050", "R051"}          # a word of objection in the clause: both held
     assert f("no") == set()                                                     # names none: the caller holds every line
 
+
+
+def test_where_the_missing_condition_was_found_is_counted_by_the_readers_source():
+    import tempfile
+    with tempfile.TemporaryDirectory(dir=os.path.dirname(os.path.abspath(__file__))) as d:
+        open(f"{d}/steps.tsv", "w").write("S1\tp010 r02\tx\ton the page\t-\tprogram\nS2\t-\ty\tsupplied\t-\thand\nS3\tp011 r01\tz\ton the page (read anew)\t-\thand\n")
+        rows = [["S1", "mended", "cites r05 too", "yes", "K03", "the letters differ", "as reported", "page: p061 r12"],
+                ["S2", "kept", "the referee misreads", "no", "-", "-", "no rows", "-"],
+                ["S3", "corrected", "the row has another sign", "yes", "K04", "the sign", "reads otherwise", "same rows"]]
+        T = SL.mend_where(["S1", "S2", "S3", "S9"], rows, f"{d}/steps.tsv")
+    assert T["marks with the eight columns"] == 3 and T["marked steps on the page"] == 2 and T["marked steps supplied"] == 1
+    assert T["marked steps on the page: ink reads otherwise"] == 1 and T["marked steps on the page: condition another place of the notebook"] == 1
+    assert T["another place of the notebook named with page and row"] == 1 and T["marked steps supplied: kept"] == 1 and T["marked steps on the page: condition same rows"] == 1
+    assert SL.mend_where(["S1"], [["S1", "mended", "x", "yes", "-"]], "/nonexistent") == {}

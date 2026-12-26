@@ -17180,3 +17180,56 @@ the line on p. 40 rows 12–13 gains the check.  Published: `annotations/scholar
 1929/30 rebuilt from `ledger/p2930` is byte-identical to the one H63 used.  (`ledger/c2930` holds the
 planted texts of the control and must not be used for a rows file: my first comparison took it and differed
 in 26 rows, all plants.)  Tests 311 of 311.
+
+## H65 registered: the marked steps of the 1927 answers go back to a mender who must say where the missing thing was found (26 Dec 2026, 23:13 UTC)
+
+**Why.**  On the 1927 notebook the referees object to one step in four of those the readers report *from the
+page* (14 of 55; 1929/30: 0 of 45; 1934: 4 of 90; the adviser's note 77 and my join above).  Two explanations
+are open: the page was misread on the cited rows, or the notebook says less on those rows than the reader took
+from them.  A keyed test cannot decide it (the key covers 2 of the 14 steps).  The loop's own way to find out is
+to send each marked step back with the adviser's question, *what would have to be true for the inference to
+follow*, and a fixed order of places to look: the ink of the cited rows, another place where the notebook makes
+the argument, the account of the lecture, the mender's own argument.  It is also the stage the argued kind
+still lacks: stage 10 (the mender) was built and measured for proofs with programs only.
+
+**Design.**  `scholar_loop.py mend data/loop/L11/argue_ref_1927/sonnet data/loop/L11/mend_argue/r1927
+--brief scholar_mend_argue.md --search ROWS1927`, built with `GB_NO_1927=1`: five folders (g01, g02, g03,
+g05, g06; g04 has no mark), 25 marked steps (14 on the page, 3 from the lecture, 8 supplied).  New brief
+`config/scholar_mend_argue.md`: before looking anywhere the mender writes the missing condition of every mark
+into `first.md`; then looks in the fixed order; hands in the answer again (`answer_v2.md`, `steps_v2.tsv`,
+`verdict_v2.tsv`), and `mend.tsv` with three new columns: the missing condition; the ink of the cited rows
+looked at again (`as reported`, `reads otherwise`, `cannot tell`, `no rows`); where the condition was
+found (`same rows`, `page: …`, `lecture account`, `supplied`).  Readings that change go into
+`changes_v2.tsv` whether or not they help the step; the brief repeats the rule that the argument may choose
+between readings the ink allows and may not put on the page what the ink does not show.  The menders have the
+search tool of H63 over the rows of the notebook as our chain read them (110 pages, 2,699 rows, built by
+`searchcorpus` from the four ledger folders the readers' units came from; `search_rows` reads their page
+texts since today); the tool runs once `first.md` exists (`config/scholar_search/MENDER.md` gives the
+adviser's fallback: search from the last row that reads cleanly, open the best hit, read either side).
+Menders: Opus, as the readers were.  Then `mendref … --brief scholar_referee_argue.md`: a second referee
+(Sonnet, as the first) reads the mended answer with its mended table, sees neither the first referee's files
+nor `mend.tsv`, and has the search tool to open rows a step cites (the first referees had none: a difference
+to keep in mind for "marked again").  At most two agents at a time.  I see this round by counts only, as I
+did H62 on this notebook; prompts end with the sentence that forbids quoting the manuscript.
+
+**Measures** (`mendscore --rerun --after`, the new function `mend_where`, and my join of the second
+referees' tables with `steps_v2.tsv`): answers by kind; for the marked steps, by the reader's source, the ink
+column and the where-found column; search calls and whether `first.md` preceded them; lines of
+`changes_v2.tsv` that are new; the second referees' verdicts, marks on the 25 steps again, marks on steps
+that had none, and the objections by the reader's source to set beside 14 of 55, 3 of 9, 8 of 57.
+
+**Expectation.**  All five hand in; at least 22 of the 25 marks carry the three new columns.  *Kept*: at most
+4.  For the 14 marks on page steps: the ink *reads otherwise* for 2 to 5; the condition found at another place
+of the notebook, named with page and row, for at least 3; *supplied* for at least 5 (the largest group).  The
+search is called by all five.  Second referees: no *does not stand*; marked again at most 4 of 25; objections
+on page steps at most 6.  I expect some new marks on steps that had none (in H54 a Sonnet referee put 13 on
+280 steps).
+
+**Decision rule.**  The brief becomes the mender of stage 8b (entered in the report as stage 10b) if at least
+20 of the 25 marks are answered with the three columns and the second referees mark at most 5 of them again.
+The diagnosis of the 1927 gap is read from the ink column of the page-step marks: 7 or more *reads otherwise*
+of 14: the reading is the main cause, and those rows go to a re-reading round; 2 or fewer: the reading is not
+the cause, the notebook gives less on the cited rows than the reader took; in between: both, said so.  This is
+the menders' judgement, checked only by a second referee.  The adviser's matched control (one matter of
+1929/30 argued on the archived machine reading of its rows) stays the test of cause and is not replaced by
+this.  H53's caution holds: *mended* is no evidence that a mark was right.

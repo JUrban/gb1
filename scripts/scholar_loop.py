@@ -1564,6 +1564,7 @@ def main():
     p = sub.add_parser("mend"); p.add_argument("ref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--all", action="store_true", help="also proofs without a marked step")
     p.add_argument("--brief", default="scholar_mend.md"); p.add_argument("--false", dest="false", help="folder of falsemark: its tables with one false mark are handed to the menders")
     p.add_argument("--programs", action="store_true", help="the mender is also asked to mend the programs the referee's report calls weak (programs.tsv)")
+    p.add_argument("--search", help="rows file of the whole manuscript (searchcorpus): the mender gets the search tool, which runs once first.md is written (H65)")
     p.set_defaults(f=cmd_mend)
     p = sub.add_parser("mendjoin"); p.add_argument("mend"); p.add_argument("mref"); p.add_argument("dest"); p.add_argument("--only"); p.add_argument("--brief", default="scholar_mendjoin.md"); p.set_defaults(f=cmd_mendjoin)
     p = sub.add_parser("mendjoinscore"); p.add_argument("dest"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_mendjoinscore)
@@ -2245,7 +2246,13 @@ def cmd_mend(a):
         shutil.copy(os.path.join(cfg, a.brief), f"{d}/TASK.md")
         if getattr(a, "programs", False):             # a further duty: the programs the referee's report calls weak
             open(f"{d}/TASK.md", "a", encoding="utf-8").write(open(os.path.join(cfg, "scholar_mend_programs.md"), encoding="utf-8").read()); T["with the duty on weak programs"] += 1
-        out.append(dict(x, source=src, marks=[q[0] for q in marked], brief=a.brief, **({"programs": True} if getattr(a, "programs", False) else {}), **({"false_mark": false_mark, "false_from": fm} if false_mark is not None else {})))
+        if getattr(a, "search", None):                # H65: the missing condition of a marked step is looked for in the rest of the manuscript
+            shutil.copy(os.path.join(cfg, "scholar_search", "search.py"), f"{d}/tools/search.py")
+            open(f"{d}/tools/lecture_rows.bin", "wb").write(zlib.compress(open(a.search, "rb").read(), 9))
+            open(f"{d}/tools/NEED_FIRST", "w").write("the search runs once first.md is written\n")
+            open(f"{d}/TASK.md", "a", encoding="utf-8").write(open(os.path.join(cfg, "scholar_search", "MENDER.md"), encoding="utf-8").read()); T["with the search tool"] += 1
+        out.append(dict(x, source=src, marks=[q[0] for q in marked], brief=a.brief, **({"programs": True} if getattr(a, "programs", False) else {}), **({"search": True} if getattr(a, "search", None) else {}),
+                        **({"false_mark": false_mark, "false_from": fm} if false_mark is not None else {})))
         T["folders for menders"] += 1; T["marked steps handed back"] += len(marked); T["folders with a false mark"] += false_mark is not None
         T["folders with a planted error"] += bool(x.get("planted"))
     json.dump(out, open(f"{a.dest}/readers/index.json", "w"), indent=1, ensure_ascii=False)
@@ -2268,9 +2275,16 @@ def cmd_mendref(a):
             if os.path.isdir(f"{src}/{f}"):
                 shutil.copytree(f"{src}/{f}", f"{d}/{f}", symlinks=True)
         shutil.copy(f"{src}/answer_v2.md", f"{d}/proof/answer.md")
+        for f in ("steps", "verdict", "changes"):             # an argued answer (stage 8b) is mended with its table, verdict line and readings
+            if os.path.exists(f"{src}/{f}_v2.tsv"):
+                shutil.copy(f"{src}/{f}_v2.tsv", f"{d}/proof/{f}.tsv"); T[f"with the mender's {f}"] += 1
         if os.path.exists(f"{src}/checks/run_all.py"):        # the mender's programs replace the first reader's
             shutil.rmtree(f"{d}/proof/checks", ignore_errors=True); shutil.copytree(f"{src}/checks", f"{d}/proof/checks", symlinks=True); T["with the mender's programs"] += 1
         shutil.copy(os.path.join(cfg, a.brief), f"{d}/TASK.md")
+        if os.path.exists(f"{d}/tools/search.py"):            # the mender had the search: the referee can open the rows a step cites
+            if os.path.exists(f"{d}/tools/NEED_FIRST"):
+                os.remove(f"{d}/tools/NEED_FIRST")
+            open(f"{d}/TASK.md", "a", encoding="utf-8").write(open(os.path.join(cfg, "scholar_search", "REFEREE_MEND.md"), encoding="utf-8").read()); T["with the search tool"] += 1
         if getattr(a, "labels", False):                       # the labels of the table the mender was given, and no other column of it
             st, _ = _steps(f"{src}/referee/steps.tsv")
             open(f"{d}/labels.tsv", "w", encoding="utf-8").write("".join(q[0].strip() + "\n" for q in st))
@@ -2323,6 +2337,32 @@ def mend_join(marks, rows, after_steps=None):
     if after_steps is not None:
         T["second referee: marks on steps that had none"] = sum(said_no(q[3]) and match_label(q[0], marks)[0] is None for q in after_steps)
         T["second referee: steps entered as neither yes nor no"] = sum(said_neither(q[3]) for q in after_steps)
+    return T
+
+
+def step_source(t):
+    """The reader's column "where it is from" as one of three words."""
+    t = t.lower().strip()
+    return "on the page" if t.startswith("on the page") else "from the lecture" if t.startswith("from the lecture") else "supplied" if t.startswith("supplied") else "another wording"
+
+
+def mend_where(marks, rows, steps_file):
+    """Counts over the marked steps of an argued answer (mend.tsv of eight columns, brief scholar_mend_argue.md): what the
+    mender says of the ink of the cited rows and where the missing condition was found, by the reader's source of the step."""
+    T = collections.Counter()
+    src = {r[0].strip(): step_source(r[3]) for r in (l.rstrip("\n").split("\t") for l in open(steps_file, encoding="utf-8", errors="replace")) if len(r) >= 4} if os.path.exists(steps_file) else {}
+    for m in marks:
+        lab, _ = match_label(m, [q[0] for q in rows]); q = next((q for q in rows if q[0].strip() == lab), None) if lab is not None else None
+        if q is None or len(q) < 8:
+            continue
+        by = src.get(match_label(m, list(src))[0] or "", "not in the reader's table")
+        ink = next((w for w in ("as reported", "reads otherwise", "cannot tell", "no rows") if q[6].lower().strip("`* ").startswith(w)), "another wording")
+        w8 = q[7].lower().strip("`* ")
+        where = "same rows" if w8.startswith("same rows") else "another place of the notebook" if w8.startswith("page") else "lecture account" if w8.startswith("lecture") else "supplied" if w8.startswith("supplied") else "-" if w8 in ("-", "") else "another wording"
+        kind = next((k for k in ("mended", "corrected", "struck", "kept") if q[1].lower().startswith(k)), "another wording")
+        T["marks with the eight columns"] += 1; T[f"marked steps {by}"] += 1
+        T[f"marked steps {by}: ink {ink}"] += 1; T[f"marked steps {by}: condition {where}"] += 1; T[f"marked steps {by}: {kind}"] += 1
+        T[f"another place of the notebook named with page and row"] += where == "another place of the notebook" and bool(re.search(r"p\.?\s*\d+\s*,?\s*r\d+", q[7]))
     return T
 
 
@@ -2547,6 +2587,17 @@ def cmd_mendscore(a):
             k = next((k for k in kinds if q[1].lower().startswith(k)), "another wording"); T[f"{g}: lines of mend.tsv: {k}"] += 1
             if len(q) >= 4:
                 T[f"{g}: lines of mend.tsv, the result rests on the step: {q[3].lower()[:3]}"] += 1
+        for k2, v in mend_where(x["marks"], rows, f"{d}/proof/steps.tsv").items():      # H65: mend.tsv of eight columns
+            T[f"{g}: {k2}"] += v
+        if x.get("search"):
+            log = [l.rstrip("\n").split("\t") for l in open(f"{d}/search_log.tsv", encoding="utf-8", errors="replace")] if os.path.exists(f"{d}/search_log.tsv") else []
+            T[f"{g}: search: menders with the tool"] += 1; T[f"{g}: search: menders who called it"] += bool([l for l in log if l[0] != "refused"]); T[f"{g}: search: menders with first.md"] += os.path.exists(f"{d}/first.md")
+            for l in log:
+                T[f"{g}: search: calls: {l[0]}"] += 1
+            T[f"{g}: search: menders whose first.md changed between searches"] += len({l[5] for l in log if len(l) > 5 and l[0] != "refused" and l[5]}) > 1
+        if os.path.exists(f"{d}/changes_v2.tsv") and os.path.exists(f"{d}/proof/changes.tsv"):     # readings the mender added or changed
+            rd = lambda p: {tuple(y.strip() for y in l.rstrip("\n").split("\t")[:4]) for l in open(p, encoding="utf-8", errors="replace") if l.count("\t") >= 3}
+            T[f"{g}: lines of changes_v2.tsv that are not in the reader's changes.tsv"] += len(rd(f"{d}/changes_v2.tsv") - rd(f"{d}/proof/changes.tsv"))
         if a.rerun and os.path.exists(f"{d}/checks/run_all.py"):
             try:
                 o = subprocess.run([sys.executable, "-I", "-B", "checks/run_all.py"], cwd=d, capture_output=True, text=True, timeout=180).stdout
