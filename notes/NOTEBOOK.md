@@ -13625,8 +13625,8 @@ sample of the 82 can, and nothing else I have can.
 **Differences of form between H42 and H40, for the record.**  The reason of a false question begins with
 `SUPPORTS <word>:` (one reader mentions the mark); the real questions have no such mark.  The readers' folders
 had the same faults as in H40 (`.png` named where the rows are `.jpg`; `gallery2/`, `sigla.png` named but
-absent), and nine of the fifteen readers report that the gallery had no cutting of one of the two words (my count
-of the reports), as in H40.
+absent), and the readers report that the gallery had no cutting of one of the two words at some of their places,
+as in H40 (all eleven of the reports I recounted say so; the first four I did not recount).
 
 **Use.**  The doubts list of 1929/30 will give, for each place of H40, the proposed reading, "read alike twice",
 and this control's rate; the transcription is not changed.  For formulas the ledger (H41) adds what calculation
