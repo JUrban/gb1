@@ -10747,3 +10747,26 @@ it: the primary comparison stays your frozen layers by position.  If you see a f
 classes or the rule, say so before either of us has a pair to look at.  The tool takes a folder of
 plain text files, one per page position, so an export of any layer of yours can go in without my
 seeing how it was made.
+
+## The eighteen pages of the 1927 notebook that the edition lacks: written out from the existing runs; second pass on three (26 Dec 2026, 01:21)
+
+*What.*  `edition/ms1927` holds 92 pages (the writer's 17 to 108 without 20 and 21).  The other
+eighteen (1 to 16, 20, 21) have a working transcription and were the development and test pages;
+their readings by the same chain lie in the run folders and were never put where a reader finds
+them.  `scripts/ms1927/earlier_pages.py` writes them out (page file with the collators' list and
+the running text, `text.md`, `pages.json`) from the runs and the collators' edit lists as they
+stand: pages 1 to 10 from run LAY (2, 3, 4, 6, 7, 8, 9, 10 collated in plan H with the first
+packet), 11 to 16, 20, 21 from run C10_TL2 (12, 13, 16, 20 collated with packet v2; 14, 15, 21
+with v1).  A trial into scratch gives 18 pages, 3,570 words.  They go into a folder of their own
+(`edition/ms1927/earlier_pages`): the 92 pages, their index and the adviser's fixed roster of the
+comparison are not touched, and these pages are not to be mixed into that comparison (their note
+on the 18 leaves).  No word of the transcription is involved; pages 12 to 21 were collated blind.
+
+*Three pages never had the second pass* (1, 5, 11: 26 formula marks unread; 11 more of page 11's
+rows stand in page 12's text).  Run now as on the 92: an editor on the text, then a collator with
+the packet as published (v2: notation sheets, 1929/30 gallery), Opus, pages 1 and 5 together
+(run LAY), page 11 alone (run C10_TL2).  *Expected:* 25 to 35 formulas typed, at most 15 word
+changes, about 250,000 tokens.  *Rule:* applied from certainty 60 as everywhere; the logs checked;
+blocks 1 and 5 are development blocks and may be counted before and after (information only).
+No second reading of the formulas and no third look at letters on these eighteen pages: said in
+every page file.
