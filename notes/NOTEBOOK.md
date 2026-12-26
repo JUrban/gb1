@@ -16452,3 +16452,33 @@ below 80.
 stages of 1927 were; 1934: private) and change no reading of the edition.  (3) If fewer than ten of the fourteen
 hand in a table with every step anchored or marked as supplied and passing checks, the kind `argue` is marked in
 the report as tested on an expert transcription only.
+
+## While the referees of H62 work: two more script points from the review list (26 Dec 2026, 21:05 UTC)
+
+**`scripts/outline_sheets.py`.**  (1) `examples_shown.json` and `gallery_files.json` counted the labelled
+outlines that were *found* for a candidate; an outline that would have crossed the right edge of the sheet is
+left off, so the count could be larger than what a judge saw.  Now the count is taken where the outline is
+pasted.  The sheets themselves are unchanged; I have not recounted the old runs (the script reads rows through
+the recogniser), so where a result was split by "examples shown" the split may be off by the outlines dropped at
+the edge.  (2) The script removed its output folder at the start.  It now refuses a folder that exists and
+removes nothing.  Compiles; not run again.
+
+**Hidden formulas (H44): "stands elsewhere in the folder".**  The builder counted the bare string of the hidden
+formula anywhere in the text the reader could see, which counts a short formula wherever its letters occur and
+inside longer formulas.  New function `stands_elsewhere` (tested): the formulas of the text are what stands
+between dollar signs, compared without blanks; a formula of its own and a part of a longer one are counted
+apart.  The registered count stays in the stored files; the exact one is added (the stored files keep every
+earlier line and all entries; checked key by key).  For the 48 hidden formulas:
+
+| arm | result | registered count: elsewhere / nowhere | exact: as a formula of its own / only inside a longer one / nowhere |
+|---|---|---|---|
+| with the checker | the same sign for sign (29) | 4 / 25 | 3 / 3 / 23 |
+| with the checker | another formula (19) | 3 / 16 | 1 / 2 / 16 |
+| without | the same sign for sign (30) | 5 / 25 | 4 / 3 / 23 |
+| without | another formula (17) | 2 / 15 | 0 / 2 / 15 |
+| without | nothing written (1) | 0 / 1 | 0 / 0 / 1 |
+
+So 23 of the 29 and 23 of the 30 formulas that came back sign for sign stand nowhere else in the reader's folder
+as a formula, alone or inside another: they were not copied.  The conclusion of H44 is unchanged.  A slip of mine
+on the way: the new code used `glob`, which the script did not import; the test did not reach that line, the
+run did, and the import is added.
