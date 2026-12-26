@@ -14084,3 +14084,179 @@ hand" stays "checked by its writer only".
 and a writer may fail to make a real error (that is why I read them).  The referees are of the same family as
 the provers; what makes them a different kind of witness is the task and their own programs, not their make.
 About 46 readers, 3 to 4 million tokens.
+
+## H43b result: the faults on the paper are found again by a second results reader; the list of results is not the same list (26 Dec 2026, 13:39)
+
+A second reader made the table of results of 1929/30 from a folder built again by the same command, without the
+first one's output (`data/loop/L5/results/r2930b`; 179,666 tokens, 53 tool calls, log: outside paths none).
+`resultscore` on it and `resultscompare` of the two:
+
+| | first reader | second reader |
+|---|---|---|
+| results | 294 | 198 |
+| proved on the page / with a repair | 104 / 89 | 48 / 77 |
+| stated, proof supplied by a reader | 73 | 50 |
+| tested only / not checked | 8 / 2 | 4 / 5 |
+| fails as written / left open | 11 / 7 | 10 / 4 |
+| ledger lines cited | 1,629 | 317 |
+| statements in checker syntax (all read) | 138 | 89 |
+| faults on the paper | 55 | 53 |
+| of these, the other table has them too | 53 | 52 |
+| corrections of the account | 22 | 38 |
+| matters across units (agree) | 70 (64) | 47 (37) |
+| own checks, PASS | 109 | 97 |
+
+**Against the registration.**  Expected: results between 220 and 370, and at least 60 % of each table's faults in
+the other.  The second table has 198 results, below the band; the faults agree far above it (53 of 55 and 52 of
+53).  The decision rule (less than half found twice: publish the faults as "found by one reader") does not
+apply: the faults are published as the table has them, and `resultscompare.json` beside the second table says
+which three are in one table only.
+
+**What this shows and what it does not.**  (1) *How finely a lecture is cut into results is the reader's choice.*
+Of the 30 units both tables name alone, 9 have counts that differ by more than half of the larger; the first
+reader also files 48 results under names of several units, the second under other such names (78 names in all).
+Both cover the same pages (115 and 112 pages named, 112 in common).  The shares differ with the cut: the first
+reader calls 104 results proved on the page without a repair, the second 48, with nearly the same number of
+repairs (89, 77).  A count of "results proved" is therefore not a measure to compare across readers; the status
+of a named result is.  (2) *The faults are a function of the ledgers.*  Both readers start from the same digest
+of the units' FAIL lines, and the match is lenient (the same page and a common row, or the same page where one
+names no row).  The agreement says that a results reader does not lose or invent faults on the way from the
+ledgers to the table; it is not a second finding of the faults.  The independent evidence for them remains H41
+(planted errors found, 26 of 26).  (3) The second reader makes more corrections of the account (38 to 22), 17 of
+them under the verdict "right and can be sharpened", which only its brief offered: not like for like.
+
+**Deviations.**  The second reader's brief is the mended one (four traps named; the added verdict).  Its
+`TASK.md` allows 100 minutes and my message said 90.  It notes that the units' own checks cannot be rerun inside
+a results folder (page texts are not copied there): true, by design, and now said in the report.
+
+## H45 result: every open matter of the tables comes back settled; none comes back refuted (26 Dec 2026, 13:53)
+
+54 readers, one for each item that `nextturn … --broad 5` built from the three `open_v3.md` (1929/30: 8 ink and 13
+compute; 1927: 6 and 10; 1934: 6 and 11).  All handed in.  `nextscore … --rerun --amend`, and my count from its
+`nextscore.json` where the line says so:
+
+| | 1929/30 | 1927 | 1934 | all |
+|---|---:|---:|---:|---:|
+| compute items | 13 | 10 | 11 | 34 |
+| verdict *proved* (a program checks a derivation, or is complete) | 5 | 5 | 2 | 12 |
+| verdict *proved by hand* (steps computed, the general argument in prose) | 8 | 5 | 9 | 22 |
+| verdict *refuted*, *partly*, *not reached* | 0 | 0 | 0 | 0 |
+| certainty 95 and more | 13 | 9 | 10 | 32 |
+| their checks on my rerun, PASS / FAIL | 242 / 0 | 163 / 0 | 168 / 0 | 573 / 0 |
+| items that name a result line whose status changes | 6 | 5 | 7 | 18 |
+| result lines named | 6 | 10 | 10 | 26 |
+| ink items | 8 | 6 | 6 | 20 |
+| *one reading* / *two readings stand* / *not legible* | 7 / 1 / 0 | 6 / 0 / 0 | 5 / 0 / 1 | 18 / 1 / 1 |
+| one reading at certainty 85 and more | 6 | 5 | 4 | 15 |
+| tokens entered by ink items: change / doubt / open / keep | 4 / 4 / 1 / 0 | 2 / 2 / 1 / 1 | 5 / 0 / 2 / 11 | |
+| tokens of the readers | 1,986,699 | 1,616,989 | 1,609,835 | 5,213,523 |
+
+Logs: 53 of 54 "outside paths: none"; the one flagged line (w09) names `/tmp.py`, which does not exist: a
+string in a command, no file.
+
+**Against the registration.**  Expected: 40 to 60 % of the compute items proved or refuted with the rerun
+reproducing; found: 34 of 34, no check failing.  Expected: a third change a status; found: 18 of 34.  Expected:
+about half of the ink items one reading at 85 or more; found: 15 of 20.  Expected: at least two items refuted;
+found: **none**.  Three of four expectations were too low and one was wrong.
+
+**The decision rule** (a third or more proved or refuted with every check passing) makes the agenda turn the
+last stage of the loop: `nextturn`, brief `config/scholar_next.md`, `nextscore --rerun --amend`.  Ink items change
+no table; what they enter goes to the doubts list as "asked from the table of results".
+
+**How to read "34 of 34".**  It is not what a hard agenda looks like.  (1) The items were open because the
+readers before ran out of budget, not because the matters are deep: the mathematics is that of an introductory
+lecture, and a reader with one question and fifty minutes does what a reader with four pages and forty claims
+could not.  (2) No reader says *partly* or *not reached*, and 32 of 34 give 95 or more: a family that is this
+sure of itself needs a check from outside the writer.  That is H46, below.  (3) Several "proved" items in fact
+establish that the page's sentence fails and prove a sharpened one (the cycle theorem of p. 31; the count of
+dependent axioms on p. 22; replacement on p. 71 with two unwritten conditions): the verdict line calls that
+*proved* because the item asked for the sharp form.  The table keeps "fails as written" for the page's sentence.
+
+**What came out, 1929/30** (public pages; every line is one reader's, see H46 for the referee):
+p. 22: each of the sixteen axioms is independent of its own and the preceding groups, by tables written out;
+the page's "only one dependence" fails, and the ink item reads the row as "auch nur eine Abhängigkeit", so the
+count is a fault on the paper and not of the reading.  p. 24: a formula in the implication sign alone that
+follows from groups I to IV follows from group I (a translation into lists of implication formulas).  p. 26: the
+last step follows without the third axiom of group I (a derivation of 98 lines, each checked).  p. 28: both
+halves of the independence remark, by a three-valued table.  p. 16: the long formula alone and Nicod's alone each
+give every identical formula.  p. 20: the thirteen formulas are independent of one another.  p. 31: the sharp
+cycle theorem for every finite number of elements.  p. 66 and 71: the two metatheorems for all formulas, with
+the conditions that the page does not write.  p. 107: the laws of fractions and cuts from nine equations.
+p. 111/112: separation from replacement.  p. 118: deductive equality.  p. 120/124: the definitions of "finite"
+compared in every domain.
+
+**Departures.**  (a) For 1927 and 1934 `ITEM.md` cited no result lines (the tables of those manuscripts use ids
+my parser did not find in the agenda) and the tables were not in the folder; readers took result numbers from
+the account.  Of 20 lines so named, 4 had the status already; one amendment of 1927 lowers a line from "proved
+on the page" to "proof supplied by a reader", which may be a wrongly taken number (I do not read 1927 tables
+line by line).  The builder now copies `tables/`.  (b) The rows of 1927 and 1934 carry no T or M mark although
+the brief said they do; brief mended, `keep` allowed and counted.  (c) One reader (t19) had its last command
+declined by the permission check of the harness, reported that, and handed in after a second message from me
+that asked for ordinary file writes and nothing a run had not printed (23 minutes in all).  (d) One reader
+(t01) reports an oversized output stored by the harness outside its folder; it did not open it.
+
+## H46 result: referees let 29 of 34 proofs stand, find no counterexample, and catch 4 of 6 planted errors (26 Dec 2026, 13:53)
+
+40 referees (34 on the proofs as handed in, 6 on proofs of 1929/30 with one step changed by a writer), 6
+writers.  `refscore --rerun --show`:
+
+| | 1929/30 | 1927 | 1934 | all |
+|---|---:|---:|---:|---:|
+| proofs as handed in | 13 | 10 | 11 | 34 |
+| *stands* | 11 | 9 | 9 | 29 |
+| *stands, with a gap* | 2 | 1 | 2 | 5 |
+| *does not stand* | 0 | 0 | 0 | 0 |
+| the statement proved is the page's: yes / in part | 11 / 2 | 9 / 1 | 9 / 2 | 29 / 5 |
+| checks of the first reader that test less than they say | 11 | 13 | 11 | 35 |
+| the referees' own checks on my rerun, PASS / FAIL | 163 / 0 | 97 / 0 | 116 / 0 | 376 / 0 |
+| tokens (referees; writers) | 1,535,768; 216,613 | 903,065 | 892,581 | 3,548,027 |
+
+**The control.**  Planted errors found (the referee does not say *stands*): **4 of 6**, and in all four the step
+named is the planted one (t10x, t15x, t16x, t17x; `planted at [2] … names [3(d)]` is the same place: the changed
+clause of step 2 first bites in 3(d)).  Not found: t13x and t18x, both *stands*.  The four true counterparts of
+the found ones are all called *stands*; no true proof is called *does not stand*.  Logs of all 46 agents:
+outside paths none.
+
+I read the six `flaw.tsv` before scoring.  All six are real: the changed step does not follow, and the writer
+gives a case against it.  They are of two kinds, and the kinds separate the result exactly.
+*Found (4 of 4):* the changed step now **claims something false** (a list too short, so a lemma fails for a third
+variable; "T contains a→c"; a new letter that may occur in the formulas; a letter not replaced).  Each referee
+refutes the step with a case of its own (a model on three points; the closure of a↔b, a→d→c; a formula with a
+letter not displayed; `P(a) → P(b) ∨ ¬P(b)`), and three of the four add that the first reader's program does the
+right thing and so never tested the text.
+*Missed (2 of 2):* the changed step **claims something true for a reason that does not give it** ("a case of 3,
+since the formula has that form" without the condition on the other formula; "use (3)" where (4) is needed).
+The lemma still holds, every program still passes, the referee's own search finds nothing against it, and the
+referee does not ask whether the reason given is a reason.
+
+**Against the registration.**  Found 4 to 6 expected, step named in at least 3: met at the lower end (4; 4).
+*Stands* for 60 to 85 % expected: 29 of 34, at the upper edge.  *Does not stand* at most three: none.  "In part
+the page's" for a quarter: 5 of 34, fewer.
+
+**Decision, by the rule.**  Four found: the referee is the closing stage.  `nextscore --amend RES --referee REF`
+now changes a result line only where a referee lets the proof stand, and writes both readers and the referee's
+verdict beside the line: 22 amendments (1929/30: 6; 1927: 9; 1934: 7), 19 with *stands*, 3 with a named gap; 4
+lines had the status already.
+
+**What a referee's word is worth, then.**  (1) *A named step with a case against it* is strong evidence: 4 of 4
+on planted errors, and none raised against a true counterpart.  (2) *Stands* is weaker than it sounds: two of
+six wrong proofs got it.  It says that the statement survives an independent search for counterexamples and
+that no step claims a falsehood the referee could exhibit; it does not say that every reason given is
+sufficient.  (3) *Stands* against *stands, with a gap* is not a reproducible line: for two proofs the referee of
+the true text names a gap at a place (a proviso of the deduction theorem; the least upper bound for any family)
+which the referee of the planted text, reading the same sentence, lets pass or files as a remark.  (4) Not one
+of 34 statements was refuted by 376 independent checks.  With (1) that is the best evidence this project has
+that the proofs supplied by readers prove true statements; it is not evidence that each proof is complete.
+(5) The first readers' programs claim more than they test about once a proof (35 lines in 34 proofs), and
+several referees found the program and the prose doing different things.  The brief of the agenda turn should
+ask for a line in `answer.md` for every check saying which sentence of the proof it tests.
+
+**For the next run.**  A referee brief that asks, step by step, "from which earlier lines and by which rule",
+and has the referee write the missing-premise test (delete the cited reason: does the step still follow from
+what is cited?), aims at the kind that was missed.  Six plants are few; the two kinds were not planned, so "4 of
+4 and 0 of 2" is an observation to test with plants made to order, not a rate.
+
+**Departures.**  As copied under `proof/`, the first reader's `run_all.py` did not find `tools/` and `units/`;
+nearly every referee ran it with the path set and changed no file.  The builder now links them (done before
+the last folder, t19, was built; its prompt also carried one more sentence on writing only what a run printed).
+The control is on 1929/30 only.

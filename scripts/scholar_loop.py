@@ -1527,7 +1527,7 @@ def main():
     p = sub.add_parser("nextturn"); p.add_argument("res"); p.add_argument("dest"); p.add_argument("--ledgers", required=True); p.add_argument("--prefix", default="t")
     p.add_argument("--maxunits", type=int, default=2); p.add_argument("--broad", type=int, default=8); p.add_argument("--max-ink", type=int, default=99); p.add_argument("--max-compute", type=int, default=99)
     p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_nextturn)
-    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.set_defaults(f=cmd_nextscore)
+    p = sub.add_parser("nextscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--amend", help="the results reader's folder: write DEST/results_amended.tsv"); p.add_argument("--referee", help="the referees' folder: amend only where a referee lets the proof stand"); p.set_defaults(f=cmd_nextscore)
     p = sub.add_parser("referee"); p.add_argument("next"); p.add_argument("dest"); p.add_argument("--flaw"); p.add_argument("--planted", action="store_true"); p.set_defaults(f=cmd_referee)
     p = sub.add_parser("refscore"); p.add_argument("dest"); p.add_argument("--rerun", action="store_true"); p.add_argument("--show", action="store_true"); p.set_defaults(f=cmd_refscore)
     p = sub.add_parser("ledgerscore"); p.add_argument("out"); p.add_argument("--rerun", action="store_true"); p.set_defaults(f=cmd_ledgerscore)
@@ -1908,18 +1908,33 @@ def cmd_nextscore(a):
             ok = len(re.findall(r"(?m)^\S+\s+PASS\b", o)); bad = len(re.findall(r"(?m)^\S+\s+FAIL\b", o))
             T[f"{k}: checks on my rerun: PASS"] += ok; T[f"{k}: checks on my rerun: FAIL"] += bad; T[f"{k}: readers whose rerun prints no line"] += (ok + bad == 0)
         each.append(dict(reader=x["reader"], kind=k, units=x["units"], verdict=verdict, certainty=cert, how=c[3], moved=len(moved), passed=ok, failed=bad, pairs=pairs))
+    ref = {}                    # with --referee: what the referee of each reader's proof said (the proofs as handed in, not the planted ones)
+    if a.referee:
+        for x in json.load(open(f"{a.referee}/readers/index.json")):
+            d = f"{a.referee}/readers/{x['reader']}"
+            if x["planted"] or not os.path.exists(f"{d}/done.txt") or not os.path.exists(f"{d}/referee.tsv"):
+                continue
+            c = next(([y.strip() for y in l.rstrip("\n").split("\t")] for l in open(f"{d}/referee.tsv", encoding="utf-8", errors="replace") if l.count("\t") >= 3), [])
+            if c:
+                v = c[0].lower().strip("`* "); c += ["-"] * 4
+                ref[x["of"]] = ("does not stand" if v.startswith("does not") else "stands, with a gap" if "gap" in v else "stands" if v.startswith("stands") else "another wording", c[3].lower()[:8])
     if a.amend:                 # the table of results with the status changes of the compute items whose checks all pass on the rerun
         rows = [l.rstrip("\n").split("\t") for l in open(f"{a.amend}/results.tsv", encoding="utf-8", errors="replace")]
         at = {r[0].strip(): r for r in rows if len(r) >= 7}; new = {}
         for e in each:
             for i, st in e["pairs"]:
                 why = ("an ink item" if e["kind"] != "compute" else "the verdict is not a proof or a refutation" if not e["verdict"].startswith(("proved", "refuted")) else
-                       "a check fails or none ran on my rerun" if e["failed"] or not e["passed"] else "no such line in the table" if i not in at else
+                       "a check fails or none ran on my rerun" if e["failed"] or not e["passed"] else
+                       "no referee's verdict" if a.referee and e["reader"] not in ref else
+                       "the referee does not let the proof stand" if a.referee and not ref[e["reader"]][0].startswith("stands") else "no such line in the table" if i not in at else
                        "another wording than the seven statuses" if st == "another wording" else "the line has that status already" if at[i][6].strip().lower() == st else "")
                 if why:
                     T[f"amendment not applied: {why}"] += 1
                 else:
-                    T["amendment applied"] += 1; T[f"amendment applied: {at[i][6].strip().lower()} -> {st}"] += 1; new[i] = (st, f"{e['reader']} ({e['verdict']})")
+                    T["amendment applied"] += 1; T[f"amendment applied: {at[i][6].strip().lower()} -> {st}"] += 1
+                    new[i] = (st, f"{e['reader']} ({e['verdict']})" + (f"; referee: {ref[e['reader']][0]}, the statement is the page's: {ref[e['reader']][1]}" if a.referee else ""))
+                    if a.referee:
+                        T[f"amendment applied, the referee: {ref[e['reader']][0]}"] += 1
         with open(f"{a.dest}/results_amended.tsv", "w", encoding="utf-8") as f:
             for r in rows:
                 st, by = new.get(r[0].strip(), ("-", "-")) if len(r) >= 7 else ("-", "-")
@@ -1954,6 +1969,9 @@ def cmd_referee(a):
             if os.path.exists(f"{src}/{f}"):
                 shutil.copy(f"{src}/{f}", f"{d}/proof/{f}")
         shutil.copytree(f"{src}/checks", f"{d}/proof/checks", ignore=shutil.ignore_patterns("__pycache__"))
+        for f in ("units", "tools", "tables"):      # the first reader's programs look for these beside checks/
+            if os.path.isdir(f"{d}/{f}"):
+                os.symlink(f"../{f}", f"{d}/proof/{f}")
         for f in sorted(os.listdir(src)):           # helper files the first reader left at the top of its folder
             if f.endswith((".py", ".txt", ".json", ".png")) and f != "done.txt" and os.path.getsize(f"{src}/{f}") < 3_000_000:
                 shutil.copy(f"{src}/{f}", f"{d}/proof/{f}")
@@ -1972,6 +1990,8 @@ def cmd_referee(a):
             if x["reader"] in flaw and os.path.exists(f"{fw}/answer_flawed.md") and not os.path.isdir(f"{a.dest}/readers/{x['reader']}x"):
                 d = f"{a.dest}/readers/{x['reader']}x"; build(x, d, "scholar_referee.md"); shutil.copy(f"{fw}/answer_flawed.md", f"{d}/proof/answer.md")
                 out.append(dict(reader=x["reader"] + "x", of=x["reader"], verdict=v, planted=True)); T["referee folders with a planted error"] += 1
+            continue
+        if os.path.isdir(f"{a.dest}/readers/{x['reader']}"):        # built in an earlier call
             continue
         if x["reader"] in flaw:
             d = f"{a.dest}/flaw/{x['reader']}"; build(x, d, "scholar_flaw.md"); T["folders for writers of a planted error"] += 1

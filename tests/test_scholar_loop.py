@@ -103,3 +103,48 @@ def test_checker_binding_order_switch():
     finally:
         lg.OR_FIRST = False
     assert lg.valid_upto("P(a) -> all x. P(x)", 2) is not None
+
+
+def _agenda_folder(d):
+    """One compute reader of the agenda turn with a proof by hand, a passing check and a claim on line R001."""
+    import json
+    rd = os.path.join(d, "next", "readers", "t01"); os.makedirs(os.path.join(rd, "checks"))
+    json.dump([dict(reader="t01", kind="compute", section="c", number=1, units=["c01"], pages=[3], cited=["R001"])],
+              open(os.path.join(d, "next", "readers", "index.json"), "w"))
+    w = lambda f, t: open(os.path.join(rd, f), "w", encoding="utf-8").write(t)
+    w("answer.md", "Statement.\n\n1. A step.\n2. Another step.\n"); w("done.txt", "proved by hand\n")
+    w("verdict.tsv", "compute\tproved by hand\t97\thand proof, steps computed\tR001: stated, proof supplied by a reader; R999: fails as written\t-\t1\ta sentence\n")
+    w("checks/run_all.py", "print('K01 PASS the step')\n")
+    res = os.path.join(d, "res"); os.makedirs(res)
+    open(os.path.join(res, "results.tsv"), "w", encoding="utf-8").write("R001\tc01\t3\tr04\ttheorem\tthe statement\tstated, tested only\tL01\t-\n")
+    return os.path.join(d, "next"), res
+
+
+def test_referee_folders_planted_control_and_amendment_by_a_proof_that_stands():
+    import argparse, json
+    with tempfile.TemporaryDirectory() as d:
+        nx, res = _agenda_folder(d); rf = os.path.join(d, "ref"); NS = argparse.Namespace
+        SL.cmd_referee(NS(next=nx, dest=rf, flaw="t01", planted=False))
+        assert os.path.exists(os.path.join(rf, "readers", "t01", "proof", "answer.md")) and os.path.exists(os.path.join(rf, "flaw", "t01", "TASK.md"))
+        open(os.path.join(rf, "flaw", "t01", "answer_flawed.md"), "w").write("Statement.\n\n1. A step.\n2. A wrong step.\n")
+        open(os.path.join(rf, "flaw", "t01", "flaw.tsv"), "w").write("2\tAnother step.\tA wrong step.\tit does not follow\n")
+        SL.cmd_referee(NS(next=nx, dest=rf, flaw="t01", planted=True))
+        assert "wrong step" in open(os.path.join(rf, "readers", "t01x", "proof", "answer.md")).read()
+        assert "wrong step" not in open(os.path.join(rf, "readers", "t01", "proof", "answer.md")).read()
+        assert json.load(open(os.path.join(rf, "planted.json"))) == ["t01x"]
+        assert not os.path.exists(os.path.join(rf, "readers", "t01x", "flaw.tsv"))         # the record of the error is not in a referee's folder
+        for name, line in (("t01", "stands\t96\t-\tyes\t0\t1\tfine\n"), ("t01x", "stands, with a gap\t90\tstep 2\tyes\t0\t1\tstep 2 does not follow\n")):
+            open(os.path.join(rf, "readers", name, "referee.tsv"), "w").write(line); open(os.path.join(rf, "readers", name, "done.txt"), "w").write("x\n")
+        SL.cmd_refscore(NS(dest=rf, rerun=False, show=False))
+        c = json.load(open(os.path.join(rf, "refscore.json")))["counts"]
+        assert c["planted: found (the referee does not say stands)"] == 1 and c["as handed in: stands"] == 1
+        SL.cmd_nextscore(NS(dest=nx, rerun=True, amend=res, referee=rf))
+        row = open(os.path.join(nx, "results_amended.tsv"), encoding="utf-8").read().rstrip("\n").split("\t")
+        assert row[-2] == "stated, proof supplied by a reader" and "referee: stands" in row[-1]
+        c = json.load(open(os.path.join(nx, "nextscore.json")))["counts"]
+        assert c["amendment applied"] == 1 and c["amendment not applied: no such line in the table"] == 1
+        open(os.path.join(rf, "readers", "t01", "referee.tsv"), "w").write("does not stand\t90\tstep 1\tyes\t0\t1\tno\n")
+        SL.cmd_nextscore(NS(dest=nx, rerun=True, amend=res, referee=rf))
+        c = json.load(open(os.path.join(nx, "nextscore.json")))["counts"]
+        assert "amendment applied" not in c and c["amendment not applied: the referee does not let the proof stand"] == 2
+        assert open(os.path.join(nx, "results_amended.tsv"), encoding="utf-8").read().rstrip("\n").split("\t")[-2] == "-"

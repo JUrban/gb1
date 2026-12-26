@@ -1,0 +1,127 @@
+{
+ "ms2930/units": {
+  "readers": 30,
+  "tokens": 9474808
+ },
+ "ms2930/questions_informed": {
+  "readers": 30,
+  "tokens": 2478762
+ },
+ "ms2930/questions_plain": {
+  "readers": 30,
+  "tokens": 2583179
+ },
+ "ms2930/false_questions": {
+  "readers": 30,
+  "tokens": 1648403
+ },
+ "ms2930/ledger": {
+  "readers": 30,
+  "tokens": 3754410
+ },
+ "ms2930/ledger_control": {
+  "readers": 11,
+  "tokens": 1238591
+ },
+ "ms2930/unread_ledger": {
+  "readers": 12,
+  "tokens": 1377304
+ },
+ "ms2930/unread_plain": {
+  "readers": 12,
+  "tokens": 690159
+ },
+ "ms2930/results": {
+  "readers": 1,
+  "tokens": 143688
+ },
+ "ms2930/results_second": {
+  "readers": 1,
+  "tokens": 179666
+ },
+ "ms2930/next": {
+  "readers": 21,
+  "tokens": 1986699
+ },
+ "ms1927/units": {
+  "readers": 28,
+  "tokens": 7548314
+ },
+ "ms1927/questions_informed": {
+  "readers": 14,
+  "tokens": 1132702
+ },
+ "ms1927/questions_plain": {
+  "readers": 14,
+  "tokens": 1225294
+ },
+ "ms1927/ledger": {
+  "readers": 27,
+  "tokens": 3264429
+ },
+ "ms1927/results": {
+  "readers": 1,
+  "tokens": 364684
+ },
+ "ms1927/next": {
+  "readers": 16,
+  "tokens": 1616989
+ },
+ "ms1934/units": {
+  "readers": 15,
+  "tokens": 4251002
+ },
+ "ms1934/questions_informed": {
+  "readers": 12,
+  "tokens": 1031562
+ },
+ "ms1934/questions_plain": {
+  "readers": 12,
+  "tokens": 1044821
+ },
+ "ms1934/ledger": {
+  "readers": 15,
+  "tokens": 2198876
+ },
+ "ms1934/results": {
+  "readers": 1,
+  "tokens": 134758
+ },
+ "ms1934/next": {
+  "readers": 17,
+  "tokens": 1609835
+ },
+ "ms2930/referee": {
+  "readers": 19,
+  "tokens": 1535768
+ },
+ "ms2930/referee, writers of the planted errors": {
+  "readers": 6,
+  "tokens": 216613
+ },
+ "ms1927/referee": {
+  "readers": 10,
+  "tokens": 903065
+ },
+ "ms1934/referee": {
+  "readers": 11,
+  "tokens": 892581
+ },
+ "the three whole-lecture readers, both versions": {
+  "readers": 3,
+  "tokens": 633268
+ },
+ "second rounds on pages with a key (H36), masked reading (H37), pairs (H39), judges": {
+  "readers": 45,
+  "tokens": 8467658
+ },
+ "pilot folders set aside (fold pages of 1929/30, a ledger pilot)": {
+  "readers": 7,
+  "tokens": 1965945
+ },
+ "all readers of the loop": {
+  "readers": 481,
+  "tokens": 65593833
+ },
+ "note": "tokens as the completion notices of the readers count them: a lower bound on what is billed; model claude-opus-5-6"
+}
