@@ -12,6 +12,7 @@ import numpy as np
 
 from boundary59 import clear_pairs, cost
 from choices59 import CHOICES, GAPS, SECONDARY
+from division59 import ordered
 from paired59 import changes
 from score59 import PAGES, apply, key, machine, pieces, sites
 from search59 import density, locate, peaks, surface
@@ -95,6 +96,13 @@ class Boundaries(TestCase):
             self.assertRaises(RuntimeError),
         ):
             key()
+
+    def test_order(self):
+        r = ["der", "hausbau", "hier"]
+        for phrase, n in [("haus bau", 1), ("bau haus", 0), ("haus haus", 0)]:
+            h = ["der", *phrase.split(), "hier"]
+            self.assertEqual(ordered(r, h), n)
+            self.assertEqual(ordered(h, r), n)
 
     def test_control(self):
         a = saved("score")
