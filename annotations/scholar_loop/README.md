@@ -23,10 +23,18 @@ tokens, sources).
     referee_second_brief/  H47, H48: the brief that tests every step against what it cites (steps.tsv); for 1929/30
                            on errors made to order (folders ending in x) and on the proofs as handed in
     referee_first_brief_on_the_same_plants/     H47: the first brief on the same errors
+    referee_third_brief/   H49: a brief with a fifth column (does the result rest on the step); not adopted
+    referee_second_brief_sonnet/   H49: the second brief with claude-sonnet-5-6 as the referee, on the same proofs
+    mend/                  stage 10 (H50, H52): the writer answers each marked step (mend.tsv: mended, corrected,
+                           struck, kept), the proof after it (answer_v2.md), the table it was given
+    mendref/, mendref_sonnet/      the mended proofs before a new referee (H50: Opus; H52, H54: Sonnet)
+    mend_false_mark/       H53, the control of stage 10: each table holds one mark that is false (false.tsv)
     ms2930/doubts.md, formula_doubts.tsv      the doubts on the transcription, with the calculation beside them
     ms2930/agenda_doubts.tsv                  what the readers of stage 8 entered at the ink
 
-**How to read these files.**  Everything here is the work of readers of one family (`claude-opus-5-6`).  A reading
+**How to read these files.**  Everything here is the work of readers of one family (`claude-opus-5-6`; in the
+folders whose name ends in `_sonnet`, and for the writers of the false marks, `claude-sonnet-5-6`; each
+PROVENANCE.json names the model).  A reading
 "shown in the ink" is that family's testimony and no more; the 1929/30 transcription is never changed, and every
 proposal on a transcribed row is a doubt for an expert to judge.  A proof "supplied by a reader" or "proved by
 hand" in `ledger/` and `results/` has been checked by nobody but its writer, apart from the calculations its

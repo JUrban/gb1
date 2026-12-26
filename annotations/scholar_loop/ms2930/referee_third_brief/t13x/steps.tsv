@@ -1,0 +1,24 @@
+1.1	yes	G with T:=K; the brace is K with A:=K, B:=F	yes	yes
+1.2	yes	G with A:=K, B:=F, T:=K	yes	yes
+1.3	yes	steps 1 and 2, substitution, detachment	yes	yes
+1.4	yes	K (step 3) twice, G with T:=W->F	yes	yes
+1.5	yes	F (step 4) with C:=P, case of K	yes	yes
+1.6	yes	F with C:=B, R:=B, P:=A, Q:=t; K, S; t a theorem	yes (loose word: A->t is not itself a case of K for every t, but follows from K and the theorem t by one detachment, both named)	yes
+2.1	yes	the axiom, detached	yes	yes
+2.2	yes	rule (i) on the axiom, then rule (i) again	yes	yes
+2.3	yes	rule (ii) on the axiom; pi(D) has the form A/(B/C)	yes	yes
+2.4	yes	3 with P:=(A/(B/C))/(Sigma_1/pi(D_1)), then (ii); Sigma_1 any formula	yes	yes
+2.5	no	3, because pi(D) has the form A/(B/C); then 4 and Nicod's rule	no: 3 gives the line only for Sigma_1 := (E/D)/((D/E)/(D/E)), but Sigma_1 was left any formula in 4 (false for a false Sigma_1); the choice is allowed by 4 and must be named; pi(D) then follows	yes
+2.6	yes	(i) on 5; chain rule	yes	yes
+2.7	yes	the axiom by 6; C:=B, E:=not-C, exchange (the swap of 6)	yes	yes
+2.8	yes	nothing for the three stroke lemmas (so 5-7); his third by 5 for not-A, exchanged	yes (derivations not written out; they need only 5 and 6, see J06)	yes
+2.9	yes	Lukasiewicz's three and section 3	yes	yes
+3 Lukasiewicz	yes	program K06, chain of lemmas named	yes (by the printed derivation)	yes
+3 Whitehead-Russell	yes	K a case of r20; program K07	yes (by the printed derivation)	no
+4(a)	yes	induction on the length, from K and S	no: needs the proviso that no letter of a hypothesis is substituted for, and (Nicod) that detachment is used only for X->Y; the derivations of (b)-(d) meet both, since they use instances of theorems and detachment of X->Y only	yes
+4(b)	yes	lemmas derived by program from K, S, N and the lemmas on stroke and v (K08-K12)	yes	yes
+4(c)	yes	(b), induction on the structure of the formula	yes	yes
+4(d)	yes	(c), (a), (X->f)->((not-X->f)->f)	yes	yes
+4 procedure carried out	yes	programs K13-K18	yes	no
+4 converse	yes	program K19	yes	no
+What follows	yes	the page as read; memory for the origin of the formula	yes	no

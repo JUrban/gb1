@@ -1,0 +1,23 @@
+Item (D1, D2, D2W)	yes	p.120 r10-r15, p.124 r10-r17 (photographs and text)	yes
+Outcome	yes	sections 1-5	yes (domains non-empty, as usual)
+§1 D2→D2W	yes	one-oneness gives x=y; identity replaces y for x	yes
+§2.1 ≡	yes	definition of ≡; W used both ways	yes
+§2.2 J	yes	definition of J, §2.1	yes
+§2.3 K	yes	definition of K; properties put for Z	yes
+§2.4 E, N	yes	definitions	yes
+§2.5 no K(x,x) on N	yes	induction; §2.3, §2.2	yes (uses that K respects ≡, unstated; it follows from §2.2 and §2.3)
+§2.6 the order <	yes	§2.5, closure of N, transitivity of K, totality, E inhabited (third clause)	yes
+§2 remark: for one-one Y this is Dedekind's <	no	§2.6 and the footnote p.124	no: needs exactly one thing that is no value; for x→x+2 the order has 0<3, which no chain of 0 gives
+§3 D1→not finite	yes	induction over finite sets; irreflexive, transitive; §1, §2	yes
+§4 not finite→D2	yes	countable choice; concatenate, shift along the sequence	yes
+§5 setup (permutation models, transfer)	yes	finite supports; Jech-Sochor, cited	yes (standard, cited)
+§5 not finite, not D1	yes	exchange of a, b; §3 on F; transitivity	yes (needs F non-empty before §3; follows from totality and the sentence before, not said)
+§5 D1, not D2W: set-up and L0, Ln	yes	ordered atoms; <; §2 definitions	yes
+§5 no Ln empty	yes	third and second clause of D2W; §2.2	yes
+§5 each Ln closed under ≡	yes	definition of ≡; §2.2	yes
+§5 Lm, Ln disjoint	yes	induction on m; definition of J; J(x,u)&J(y,u)→x≡y; closure	yes
+§5 contradiction	yes	invariance under Fix(F); 2|F|+1 orbits	yes
+§5 D2W, not D2	yes	pairs of atoms; supports of f	yes
+§5 So W really weakens	yes	the model before	yes
+§6 rule-given structures	yes	decision procedure K07-K11	yes (agrees with my brute force on windows)
+Status (R277-R279)	yes	sections 1-5, the ink	yes

@@ -1,0 +1,4 @@
+F17, "so != 0 in r15 is needed"	mended	the example for (0,0) (F3 fails); r17 and "no number is < 0" for (0,n) (F10 fails) and for (m,0) (F9 fails)	no	K32
+C2	mended	(3) for D, C1 for D, F7, (3) for C	yes	K33
+C3	mended	(1) F10; (2) F1 with F7; (3) F4; (4) F8 and the law that a sum whose first term is != 0 is != 0	yes	K34
+C5	mended	for any family, by hand: (1), (3), (4) for the cuts K of the family, (2) for the bound D, each K part of D, family not empty, definition of the union; the program only for numbered families	yes	K35, K36

@@ -1,0 +1,14 @@
+0	yes	F and G are the same formula; F ~ F (reflexivity, K01 list)	yes
+1	yes	the premise; individual substitution in a derived formula (p. 63 r13)	yes
+2	yes	F1 ~ G1 (induction), p. 71 r11, detachment	yes
+3	yes	r09 twice, commutativity of & twice, transitivity, F1~G1 and F2~G2	yes
+4	yes	as step 3 with r10 and commutativity of v	yes
+5	yes	p. 65 r11, cases 2 and 4, then back (symmetry, transitivity from the K01 list)	yes
+6	yes	p. 65 r13, constructions of cases 5 and 3 (they use only the members' equivalences, so the larger size of the unfolded formula does no harm)	yes
+7	yes	induction for K1(a) with new a; split, axiom (x)F(x)->F(a), chain, first schema with its two conditions; converse; join	yes
+8	yes	axiom F(a)->(Ex)F(x), chain, second schema, converse, join	yes
+exhaustion and new letter	yes	p. 63 r17-r21 (formation of formulas); unlimited supply of free letters	yes
+propositional calculus alone (p. 65)	yes	16 two-place truth functions, induction	yes
+condition 1	yes	S = A, T = B	yes
+condition 2	yes	(Ey)R(y,a) ~ (Ex)R(x,a) behind (x); formation rule; p. 69 r26, p. 70 r02	yes
+condition 3	yes	two-element countermodel (K16)	yes

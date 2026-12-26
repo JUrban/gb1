@@ -1,0 +1,14 @@
+0	yes	F and G are the same formula; F ~ F identical	yes	yes
+1	yes	the premise; insertion for free individual letters (p. 63 r13)	yes	yes
+2	yes	induction hypothesis F1~G1; p. 71 r11; detachment	yes	yes
+3	yes	F1~G1, p. 71 r09, commutativity, transitivity	yes (third link uses the induction hypothesis F2~G2, which the induction gives but the line does not name)	yes
+4	yes	the same with p. 71 r10	yes (F2~G2 as in 3)	yes
+5	yes	p. 65 r11, cases 2 and 4	yes	yes
+6	yes	p. 65 r13, cases 5 and 3	yes	yes
+7	yes	induction hypothesis for K1(a), new letter a, axiom (x)F(x)->F(a), chain, schema; 'x is not in G1(a), because a was put for x throughout K1(x)'	no: the reason clears x from K1 only, not from B (K1(x)=H(x), B=(Ex)R(x,a)); needed: K[B] (for the converse K[A]) is a formula, p. 63 r21, which is a hypothesis of the theorem	yes
+8	yes	the same as 7, with F(a)->(Ex)F(x) and the second schema	no: inherits the reason of 7; needed: K[A] and K[B] are formulas (hypothesis of the theorem)	yes
+Rests on my argument alone	yes	p. 63 r17-r21; formulas are finite	yes	yes
+The propositional calculus alone (p. 65)	yes	K02, the same induction; K03	yes	no
+Condition 1	yes	S = A, T = B (K13)	yes	no
+Condition 2	yes	example (Ey)R(y,a) ~ (Ex)R(x,a) behind (x) (K14); p. 69 r26, p. 70 r02; renaming (K15)	yes	no
+Condition 3	yes	counterexample with two things (K16)	yes	no

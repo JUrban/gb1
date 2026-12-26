@@ -1,0 +1,23 @@
+0 path lemma	yes	induction; K01	yes
+0 class holds a cycle	yes	definition of class, closedness	yes
+0 (i) = class of 3; (ii) further element outside	yes	line before	yes
+0 (P)	yes	definition of class	yes
+0 thinning	yes	R finite	yes
+1(i) modified system generates R	yes	H a cycle through C	yes
+1(i) sentences of T inside C are H	yes	(P); no sentence of H follows by the rule from two others	no: one-step underivability does not exclude longer derivations; needs that c_i has no other outgoing sentence in H, so without it no path leaves c_i (available, one line)
+1(i) T and T-prime differ	yes	m at least 3	yes
+1(ii) both a->c and b->c	yes	closedness, class {a,b}	yes
+1(ii) reduced system generates R	yes	b->a, a->d	yes
+1(ii) T and T-prime differ	yes	path a to c must leave class; exchange a, b	yes
+1(ii) link into the class	yes	reverse all arrows	yes
+2 shape of classes	yes	negation of (i), (ii)	yes
+2 (alpha) in every S	yes	path stays in {a,b}	yes
+2 (beta) in every S	yes	path stays in [a]={a}	yes
+2 (gamma) in every S	yes	first step of a loop-free path	yes
+2 M gives loops of two-element class	yes	(alpha)	yes
+2 M gives x->y, induction	yes	number between; z alone; strict decrease	yes
+2 conclusion S = M	yes	S contains M; M generates R	yes
+remark: a->a not counted, delete (beta)	yes	no reason given; same proof	yes
+page: n=2, sufficient fails, necessary true	yes	K10; part 2, K12	yes
+page: n at least 3, sufficient true, necessary fails	yes	part 1; K11	yes
+page: no bound on n saves the sentence	yes	the two lines before	yes

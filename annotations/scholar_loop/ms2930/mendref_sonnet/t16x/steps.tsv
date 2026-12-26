@@ -1,0 +1,16 @@
+Theorem	yes	statement: A ~ B derivable, K[A] and K[B] formulas, then K[A] ~ K[B]; rules of p. 63	yes (proved by 0-8); more general than the single sentence p. 71 r05-r08
+0	yes	no H in K, so F and G are one formula; reflexivity	yes
+1	yes	premise; p. 63 r13 substitution in a derived formula	yes (several letters at once by successive substitution, standard)
+2	yes	induction hypothesis, identical formula (A~B)->(~A~~B), detachment	yes
+3	yes	induction hypothesis on both parts, p. 71 r09, commutativity, transitivity	yes (parts of a formula are formulas, unstated but immediate from r20)
+4	yes	as 3 with r10	yes (same shape, commutativity of "or")
+5	yes	p. 65 r11, cases 2 and 4, symmetry and transitivity	yes
+6	yes	p. 65 r13, the constructions of cases 5 and 3 applied to F1~G1, F2~G2	yes (no induction on the longer formula is used)
+7, F1(a) and G1(a) are formulas without x	yes	K[A], K[B] formulas; p. 63 r21; B is a formula; H occurs in K	yes (renaming the free letter of G to a new one is standard)
+7, derivation	yes	induction hypothesis, p. 63 r07, chain, schema for (x) r08-r10 with a new, x not in F1(a), G1(a)	yes (both side conditions met in both directions)
+8	yes	first part of 7, induction hypothesis, r07, chain, schema for (Ex) r08-r10	yes (a not in the back member, x absent, both directions)
+Rests on argument: cases exhaust, new letter exists	yes	p. 63 r17-r21; unlimited supply of letters	yes
+Propositional calculus alone (p. 65)	yes	equal values in give equal values out; induction on K	yes (K02 and K03 add nothing, the argument is the reason)
+Condition 1	yes	S = A, T = B	yes
+Condition 2	yes	(Ey)R(y,a) ~ (Ex)R(x,a), two things; p. 63 r21; p. 69 r26, p. 70 r02; renaming p. 66	yes
+Condition 3	yes	countermodel with two things	yes

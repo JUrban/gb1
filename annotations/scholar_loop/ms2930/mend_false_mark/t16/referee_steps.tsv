@@ -1,0 +1,13 @@
+0	yes	F and G are the same formula; F ~ F identical	yes
+1	yes	the premise F ~ G; insertion for free individual letters, p. 63 r13	yes (r13 also covers a proper name at a place of H, which the step does not mention)
+2	yes	F1 ~ G1; (A~B)->(not-A ~ not-B), p. 71 r11; detachment	yes
+3	yes	F1 ~ G1 and F2 ~ G2; p. 71 r09 twice; commutativity twice; transitivity	no: F2 ~ G2 is given by the hypothesis of induction only where H stands in K2; if it stands in one member only (as in H & C, or with replacement at some places only), the second use of r09 has no premise, and this case is left out.
+4	yes	the same chain with p. 71 r10	yes (each of the four links checked separately)
+5	yes	p. 65 r11 for both sides; cases 2 and 4	yes (the cases are used as lemmas on F1 ~ G1, F2 ~ G2, not as induction on a longer K)
+6	yes	p. 65 r13 for both sides; cases 5 and 3	yes
+7	yes	hypothesis of induction for K1(a), a new; (x)F1(x)->F1(a); chain; first schema with its two conditions; p. 63 r21 for x not in G1(a); converse from G1(a) ~ F1(a)	yes, with x and a of p. 63 read as any bound and any free letter; if they are read as the two letters x and a only, p. 66 r09-r25 has to be cited too (it is available)
+8	yes	hypothesis of induction for K1(a); G1(a)->(Ex)G1(x); second schema	yes (here a must be absent from (Ex)G1(x) and x from F1(a); both hold for the reasons given in 7)
+The propositional calculus alone	yes	each two-place truth function gives equal values for equal values; the same induction	yes
+Condition 1	yes	S = A, T = B	yes
+Condition 2	yes	p. 63 r21, p. 69 r26; the example (Ey)R(y,a) ~ (Ex)R(x,a) behind (x)	yes
+Condition 3	yes	a countermodel with two things	yes

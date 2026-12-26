@@ -1,0 +1,15 @@
+Calculus	yes	pages 064 (I-III) and 114	no: page 064 is not among the pages (held back); the rules are on page 063 (I-III) and 114, renaming is in neither list here (case 8 treats it)
+Lemma (statement and induction)	yes	induction on the lines of the derivation; cases 1-8	yes
+1	yes	G_i -> (P -> G_i) identical, detach	yes
+2	yes	P -> P identical	yes
+3	yes	distribution formula, two detachments	yes
+4	yes	same substitution in P -> G_j; P has no free variable	yes
+5	yes	importation, all-schema (variable in neither U nor closed P), exportation	yes
+6	yes	exchange of antecedents, ex-schema, exchange back	yes
+7	yes	importation or exchange, then converse rule of page 114	yes
+8	yes	rename in the part G; rename a clashing variable of P beforehand	yes
+Theorem (=>)	yes	drop all-signs (basic formula, converse rule), derive B, bind, lemma with cl A closed, both directions	yes
+Theorem (<=)	yes	bind A to cl A, detach cl B from the equivalence, drop to B; likewise back	yes
+What the program confirms	yes	runs K01-K17; exhaustiveness, induction, case 8 left to the argument	yes
+A limit (r15)	yes	Goedel's theorem and second-stage proof of consistency, known theorems, not given; side remark outside the item	no: A must also contain the recursion equations for sum and product, and the second-stage consistency proof is only cited
+Reading (r17.1)	not decided	the ink shows a tall loop like b of page 117 r19	yes

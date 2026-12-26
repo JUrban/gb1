@@ -1,0 +1,20 @@
+Statement (context, Theorem)	yes	pp. 65, 71; hypotheses A~B derivable, K[A] and K[B] formulas (p. 63 r17-r21)	yes
+All places or some	yes	places left alone belong to K	yes
+Preamble (13 identical formulas)	yes	list in calculus.py, K01	yes
+0 (no H in K)	yes	F and G are one formula; F~F	yes
+1 (K is H)	yes	premise; substitution for free letters, p. 63 r13, in a derived formula	yes
+2 (not)	yes	induction, (A~B)->(~A~~B), detachment	yes
+3 (and)	yes	induction, p. 71 r09, commutativity, transitivity	yes
+4 (or)	yes	as 3 with p. 71 r10 (and commutativity of or)	yes
+5 (imp)	yes	p. 65 r11, constructions of cases 2 and 4, then back (symmetry, transitivity)	yes
+6 (iff)	yes	p. 65 r13, constructions of cases 5 and 3 applied to F1~G1, F2~G2	yes
+7 (x)	yes	new letter a, induction, schema (x)A(x)->A(a) and rule of p. 63; 'x not in G1(a) because a was put for x in K1'	no: x not in G1(a) needs 'K[B] is a formula' (a theorem hypothesis; B=(Ex)R(x,a) refutes the stated reason); a bound letter other than the x of p. 63 r07-r09 needs renaming (p. 66) or a schematic reading of p. 63
+8 (Ex)	yes	as 7 with G1(a)->(Ex)G1(x) and the second schema	no: the same two premises as in 7 (both available)
+Rests (cases exhaust formulas, new letter exists)	yes	p. 63 r17-r21, author's argument	yes
+Propositional calculus alone (p. 65)	yes	16 truth functions preserve equal values (K02); induction; K03	yes (by truth-functionality itself; K02 and K03 cannot fail and add nothing)
+What the program did (counts, spoiled derivations refused)	yes	run of calculus.py and run_all.py, K04-K12	yes (a test only, as stated)
+Condition 1 (A~B needed; not written in r05-r09)	yes	S=A, T=B (K13); reading of r05-r09	yes
+Condition 2 (T must be a formula)	yes	(Ey)R(y,a), (Ex)R(x,a) behind (x) (K14); p. 69 r26, p. 70 r02; rename (K15)	yes
+Condition 3 (rule for provable equivalences only)	yes	two-element countermodel (K16)	yes
+Status (R150, R168; lecture_v3 line 167)	yes	the preceding sections and pp. 65, 71	yes
+Open (nothing in the mathematics; struck passage unread)	yes	the preceding sections	yes

@@ -1,0 +1,18 @@
+0	yes	I 1 and distribution from I 2, I 3, I 4 (K01)	yes	yes
+1	yes	carrying substitutions back to the axioms	yes	yes
+2 (definition of T)	yes	definition, recursion on the formula	yes	yes
+2 (T(X) is X for X in -> alone)	yes	induction on X	yes	yes
+2 (members have the form c1,...,ck => p)	yes	induction on X	yes	yes
+3 (a)	yes	deduction theorem (0), for each member of T(Y)	yes	yes
+3 (b)	yes	detachment, definition of T(X->Y)	yes	yes
+3 (c)	yes	detachment, then removal of the two premises (0)	yes	yes
+3 (d)	yes	d_p for every p in P, z put for the variable p, two detachments	no: p may occur in T(X), T(Y), and X v Y is a premise, in which one may not substitute; needed: d_q for the last variable q of z = c1,...,ck => q, with c1,...,ck as premises and the deduction theorem; available from 0 and 2	yes
+4 (I 1-4)	yes	(a), (b), premises used as the formula says	yes	yes
+4 (II 1, II 2, IV 1, IV 2)	yes	the lists are parts of T(X&Y), T(X~Y)	yes	yes
+4 (II 3, IV 3)	yes	the two lists put together	yes	yes
+4 (III 1, III 2)	yes	(c)	yes	yes
+4 (III 3)	yes	(d)	yes	yes
+5	yes	(b), step 4, T(F) = F from step 2	yes	yes
+Sharper than the page (V 1, V 2 add nothing)	yes	T(not X) = T(X) => f0; K04, K07; the main proof	no: it takes over step 3 (d); follows once (d) is mended	no
+Sharper than the page (V 3 is needed)	yes	the line before, K09, K10	yes	no
+Readings (r12.1 is A~B, r05 fourth line)	yes	the ink; K11	yes	yes

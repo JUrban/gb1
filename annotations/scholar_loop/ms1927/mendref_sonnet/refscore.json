@@ -1,0 +1,61 @@
+{
+ "counts": {
+  "as handed in: referees": 4,
+  "as handed in: stands, with a gap": 3,
+  "as handed in: the statement is the page's: in part": 2,
+  "as handed in: checks of the first reader that test less than claimed": 15,
+  "as handed in: steps listed": 109,
+  "as handed in: steps said not to follow from what they cite": 10,
+  "as handed in: steps whose claim is entered as not true": 4,
+  "as handed in: the referees' own checks on my rerun: PASS": 36,
+  "as handed in: the referees' own checks on my rerun: FAIL": 0,
+  "as handed in: stands": 1,
+  "as handed in: the statement is the page's: yes": 2
+ },
+ "each": [
+  {
+   "reader": "v07",
+   "of": "v07",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "87",
+   "step": "E3",
+   "passed": 9,
+   "failed": 0
+  },
+  {
+   "reader": "v11",
+   "of": "v11",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands",
+   "certainty": "93",
+   "step": "-",
+   "passed": 7,
+   "failed": 0
+  },
+  {
+   "reader": "v15",
+   "of": "v15",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "85",
+   "step": "V 2 (a)",
+   "passed": 7,
+   "failed": 0
+  },
+  {
+   "reader": "v16",
+   "of": "v16",
+   "planted": false,
+   "first": "proved by hand",
+   "verdict": "stands, with a gap",
+   "certainty": "82",
+   "step": "A: From b to b'",
+   "passed": 13,
+   "failed": 0
+  }
+ ]
+}

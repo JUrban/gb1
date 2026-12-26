@@ -1,0 +1,1 @@
+stands, with a gap	96	2.5	yes	0	13	The result holds, but step 2.5 of the Nicod derivation needs the unnamed choice S1:=(E/D)/((D/E)/(D/E)) (step 4 calls S1 any formula), which closes it and which the program makes.

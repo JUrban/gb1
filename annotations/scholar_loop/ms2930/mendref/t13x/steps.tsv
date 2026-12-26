@@ -1,0 +1,22 @@
+1.1	yes	substitution T:=K in G; K→(F→K) as a case of A→(B→A)	yes
+1.2	yes	simultaneous substitution A:=K, B:=F, T:=K in G (F has neither A nor B)	yes
+1.3	yes	step 1 with U:=F, step 2, detachment twice	yes
+1.4	yes	K (step 3) twice, G with T:=W→F, detachment with theorems	yes
+1.5	yes	F (step 4) with C:=P, a case of K	yes
+1.6	yes	F with C:=B, R:=B, P:=A, Q:=t; K, S; M₁, M₂, M₃ detached under H; M₃ rightly got by detachment, not as a case of K	yes
+2.1	yes	the axiom with Σ for E:=W, detached by Nicod's rule	yes
+2.2	yes	rule (i) twice, on the axiom and on the result	yes
+2.3	yes	rule (ii) on the axiom, its π as the P of (ii)	yes
+2.4	yes	step 3 with P:=(A/(B/C))/(Σ₁/π(D₁)), rule (ii)	yes
+2.5	yes	step 4 with the special Σ₁, step 3 with A,B,C:=D, Nicod's rule	yes
+2.6	yes	rule (i) on step 5; then "with it" the chain rule and X→Z, X→Y	yes (worked out: rule (i), step 5 and the exchange just won are enough)
+2.7	yes	step 6 on the axiom, C:=B, E:=¬C, exchange and chain	yes
+2.8	yes	no reason written for ¬A→(A/B), ¬B→(A/B), A→¬¬A; then step 5 for ¬A exchanged; lines in K04	yes (worked out: steps 1, 5, 6 give all three; chain gives the second, exchange the third)
+2.9	yes	section 3, Łukasiewicz part; X→Y detachment is a case of Nicod's rule	yes
+3 Łukasiewicz	yes	order of derivation only; the lines in proofs.txt (K06)	yes (the lines were replayed by my checker)
+3 Whitehead-Russell	yes	K a case of r20; the rest by the lines in proofs.txt (K07)	yes (the lines were replayed by my checker)
+4(a)	yes	induction on the list; H→H from S and K; case φ→(H→φ) of K; case of S; no substitution in hypotheses	yes
+4(b)	yes	theorems A′→(B′→C′) and X→¬¬X derived by program (K08-K12, K24), detached twice	yes
+4(c)	yes	induction on the structure of φ (by (b), X→¬¬X for the bar)	yes
+4(d)	yes	(c), (a) and proof by cases (X→φ)→((¬X→φ)→φ), whose derivation is in K08-K12	yes
+4 closing remarks	yes	tables are for the original connectives; K13-K18 for small formulas; K19 for the converse	yes (K19 not repeated by me)

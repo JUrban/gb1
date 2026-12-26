@@ -1,0 +1,20 @@
+Model	yes	definitions (line, plane, between, congruence); Lagrange, K10, for -1<c<1	yes
+I Incidence	yes	K01, linearity, K03, K02, K04	yes, with the definition of a line from the model: K01 computes two points on one line for pairs only; for triples the direction must be a multiple of B-A by definition (J06)
+II 1-3	yes	K05, K06	yes
+II 4 (Pasch)	yes	affine f, zero exactly on a; signs; K07	yes
+IV Parallels	yes	K12	yes, with coordinates in the common plane (K12 has two coordinates only; J08); that the parallel misses a is clear, since P is not on a
+III 1 Laying off a segment	yes	distance formula, square roots of positive reals, K08	yes
+III 2 Transitivity	yes	equality of numbers	yes
+III 3 Addition	yes	K09	yes
+III 4 Laying off an angle	yes	orthonormal e, f; K10	yes
+III 5 Two sides and the included angle	yes	two identities, K11	yes
+V 1 (Archimedes)	yes	Archimedes for the reals	yes
+Cuts	yes	the parametrisation carries the order	yes
+V 2 statement	yes	(a)-(d)	yes for triples; for pairs only if the extension is read as plane geometry (I 1-3, one plane): otherwise triples extend pairs (J11); the restriction is not written
+V 2 (a)	yes	V 1, III 1, III 3, least upper bound	yes (comparison of segments also uses III 2 and the linear order from II, both available)
+V 2 (b)	yes	Pasch, (a), I 2	yes
+V 2 (c)	yes	I 7, (b), (a)	yes (that P is not on AB is (a))
+V 2 (d)	yes	two "suitable" old planes through Q, no reason given	yes, since of three old planes with only Q in common two always give different lines (J12)
+What the program adds, K13	yes	x^2=2 has no rational root	yes
+What the program adds, K14 (V 2 depends on V 1)	yes	a single line with infinitely small segments extends the real line	no: a line alone satisfies neither I 3 nor Pasch nor III 4-5; needed is an extension of the whole model satisfying I-III, for instance the coordinate model over an ordered field with infinitely small elements and square roots; not in answer.md, supplied in report.md
+K15 sample	yes	rotated triangles	yes (declared a sample)

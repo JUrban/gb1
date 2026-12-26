@@ -1,0 +1,26 @@
+Head: D1, D2, D2W	yes	pages 120 r10-r15, 124 r10-r17	yes (D1 on p. 124 is Ord as 124 r01 defines it, without connexity; Umkeind is 123 r16, one-one in both directions)
+Head: the ink	yes	the two photographs	yes
+Outcome	yes	sections 1-5	yes (domains non-empty, as in the calculus)
+§1	yes	Y(x,u), Y(y,u) give x=y, so Y(v,x) gives Y(v,y)	yes
+§2 preface	yes	steps 1-6; only second-stage predicates	yes
+§2.1	yes	definition of ≡; W (used both ways round)	yes
+§2.2	yes	definition of J; step 1	yes
+§2.3	yes	chain definition; K(x,.) put for Z; step 2	yes (the induction behind the last sentence is not written; its predicate is in derivation.py)
+§2.4	yes	definitions of E, N	yes
+§2.5	yes	induction on N; steps 2, 3	yes (uses that K does not change under ≡ in either argument, not stated; it follows from 2 and 3)
+§2.6	yes	step 5, N closed under K, seriality of Y, E non-empty from the third clause of D2W	yes
+§2 remark (footnote of p. 124)	not decided	footnote (r19, r21 unread); K11	yes for the need of some provision outside the chain (K11); what the footnote leaves out cannot be settled with words unread; nothing rests on it
+§3	yes	induction over finite sets; irreflexive, transitive, serial	yes (domain non-empty, not said; standard)
+§4	yes	countable choice on one-one n-sequences	yes
+§5 preface	yes	permutation models; Jech-Sochor	yes (cited theorem; the statements are boundable)
+§5 not finite, not D1	yes	exchange of a, b; section 3 on F	yes (F is non-empty because the things outside F have their successors in F)
+§5 D1, not D2W	yes	levels L_n; step 2; orbits of the order automorphisms	yes (L_n closed under ≡ is what step 2 gives)
+§5 D2W, not D2	yes	pairs; support F of f	yes (f(F) in F and f(P) in P by invariance; reasons compressed to "then")
+§5 So W weakens	yes	the model just given	yes
+§6 preface	yes	K07-K09, K15	yes
+§6 x<y	yes	explicit counterexample 1,0,2,0	yes
+§6 x+1 and 2x	yes	one-one, total, a non-value; counterexamples to transitivity	yes
+§6 pairs	yes	common successor means same pair; 0 and 1 both joined to 2	yes
+§6 K10, K11, K16	yes	programs, K16 on numbers below 40	yes
+Status	yes	sections 1-4; ink of 120 r14-r15, 124 r17	yes
+Resting on argument alone; Open	yes	derivation.py	yes

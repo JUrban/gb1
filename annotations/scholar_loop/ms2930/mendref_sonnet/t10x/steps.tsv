@@ -1,0 +1,11 @@
+0	yes	I 1; distribution formula from I 2, I 3, I 4 (K01)	yes
+1	yes	substitutions carried back to the axioms	yes
+2	yes	definition of T; induction on X	yes
+3(a)	yes	deduction theorem, member by member	yes
+3(b)	yes	detachment along the members of T(X)	yes
+3(c)	yes	detachment from the two premises, then deduction theorem	yes
+3(d)	yes	step 2 (form of z, d_p in T(X v Y)), detachment, step 0	yes
+4	yes	lemmas (a)-(d) and concatenation of lists	yes
+5	yes	lemma (b), step 4; step 2 for the last line F	yes
+Sharper than the page	yes	T of a bar as -> f0; step 2; samples K04, K07 for V 1, V 2; table K09; derivation K10	no: the argument that every instance of V 1 and V 2 translates into derivable formulas is not given, only samples (closed in report.md)
+Readings	yes	the ink of page 22 r12 and r05/r06; derivation K11	yes

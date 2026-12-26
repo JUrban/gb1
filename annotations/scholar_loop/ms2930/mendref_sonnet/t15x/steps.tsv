@@ -1,0 +1,20 @@
+Outcome	yes	the proof below; complete listing up to 5 (with a->a counted the reader's listing stops at 4, mine reaches 5)	yes
+Statement	yes	page r05-r10 (rule, closed system); 'independent' added, openly (K13)	yes
+0 Preliminaries (paths)	yes	induction; K01	yes
+Classes [a]; cycle lies in a class; class of m>=2 carries a cycle through all; (i), (ii) restated	yes	closedness of R	yes
+(P)	yes	otherwise the outside element would be in the class	yes
+Thinning	yes	finiteness of R	yes
+1 Case (i)	yes	(P), 0, only one sentence of H starts at c_i, thinning adds nothing, m>=3	yes
+1 Case (ii), without (i)	yes	b->a, a->d recover b->d; a path from a to c leaves the class; symmetry a/b	yes
+1 Case (ii), link from c into the class	yes	reversal of all arrows (closure and axiom systems reverse)	yes
+2 Set-up and M	yes	failure of (i) and (ii)	yes
+2 (alpha) in every S	yes	path stays in {a,b} (P)	yes
+2 (beta) in every S	yes	[a]={a}, (P)	yes
+2 (gamma) in every S	yes	first step of a loop-free path; definition of 'between'	yes
+2 M generates R	yes	(alpha) for two-classes; induction on number of elements between, (gamma) as base	yes
+2 Conclusion S=M	yes	every axiom system contains M; independence	yes
+Remark: a->a not counted	yes	delete (beta); the line deriving a->a, b->b is then void	yes
+Checks	yes	K04-K09, K14-K16	yes
+Page's sentence: n=2 allowed	yes	K10, part 2, K12	yes
+Page's sentence: n>=3 demanded	yes	part 1; K11	yes
+Open: whether independent systems were meant	yes	page r11, r13 do not say it	yes

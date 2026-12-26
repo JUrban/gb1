@@ -1,0 +1,4 @@
+1.6	corrected	F with C:=B, R:=B, P:=A, Q:=t; K, S and detachment under H = ~B->~A; the theorem t. A->t is no longer called a case of K: it is t->(A->t) detached with t	yes	K21
+2.5	mended	step 4 with Sigma_1 := (E/D)/((D/E)/(D/E)); step 3 with A,B,C:=D and D_1 for the D of its pi (the minor premise); Nicod's rule	yes	K22
+4(a)	corrected	claim restated: lists of hypotheses, ready-made theorems and the step X, X->Y : Y only (no substitution in hypotheses; for Nicod only Y=Z); K, S, H->H from them; induction on the length with its three cases	yes	K23
+4(b)	mended	not marked by the referee; changed because of 4(a): the four cases are theorems A'->(B'->C') (K08-K12), detached twice, so "follows" has the sense of 4(a)	yes	K24

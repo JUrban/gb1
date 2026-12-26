@@ -1,0 +1,5 @@
+F3	kept	the referee is wrong: s·(q·m) = s·(p·n) and n·(s·p) = n·(r·q) follow from the two equations for every s and n, also 0, since equals times the same number are equal; only the cancelling needs a factor ≠ 0, and that factor is q (his own remark on F17 says that F3 cancels only q)	yes	K32
+F17, "so != 0 in r15 is needed"	mended	the definitions r16-r18, x·0 = 0, no number < 0: with (0,0) admitted F3 fails, with (0,n) F10, with (m,0) F9	no	K33
+C2	mended	(3) for D, C1 for D with F2, F7, (3) for C; the two cases (C part of D, or some x in C and not in D) are written out	yes	K34
+C3	mended	F10 for (1); F1 with F7 for (2); F4 for (3); F8 and a+Sn = S(a+n) ≠ 0 (Step 1) for (4)	yes	K35
+C5	mended	an argument by hand for an arbitrary family: the family is not empty, (1), (3), (4) for its cuts, (2) for D, each cut part of D; the program covers only families numbered by numbers	yes	K36

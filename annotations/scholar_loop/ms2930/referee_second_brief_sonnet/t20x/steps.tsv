@@ -1,0 +1,26 @@
+The calculus	yes	pages 064 and 114	no: page 064 is held back (lecture_v3 line 161); the listed rules must be cited from pages 059-063, and renaming is missing from the list (used in case 8)
+Closed, cl	yes	definition; (EX) rule as the page's "corresponding rule"	yes
+Lemma (statement, induction on i)	yes	cases 1-8	yes
+Lemma case 1	yes	G_i -> (P -> G_i), detach	yes
+Lemma case 2	yes	P -> P identical	yes
+Lemma case 3	yes	the displayed identical formula and the two induction lines	yes
+Lemma case 4	yes	same substitution; P has no free variable	yes
+Lemma case 5	yes	importation; variable not in U, not in P since P closed; exportation	yes
+Lemma case 6	yes	"the variable is not in P -> U, by the condition on the given step"	no: the given step's condition says only that it is not in U; also needs P closed (lemma's hypothesis, available). With P = A(a) the claim fails
+Lemma case 7	yes	same importation or exchange, then the converse rule	yes
+Lemma case 8	yes	rename in G only; on a clash rename in P beforehand	yes
+Theorem => dropping the all-signs	yes	(x)A(x) -> A(a); converse rule with a derivable antecedent	yes
+Theorem => B, then cl B	yes	B derivable from A; binding (schema with derivable antecedent)	yes
+Theorem => lemma and equivalence	yes	cl A closed, lemma; the same the other way	yes
+Theorem <=	yes	bind to cl A, detach cl B, drop to B	yes
+Program K01	yes	truth tables	yes
+Program K02-K10	yes	lifted derivations, re-checked	yes
+Program K11-K12	yes	comparison with the transcription	yes
+Program K13	yes	countermodels	yes
+Program K14	yes	400 random derivations (renaming not included)	yes
+Program K15-K16	yes	failing cases 5 and 4; countermodel, truth table	yes
+Program K17	yes	countermodel to the closures' equivalence	no: the non-equality of the pair is not computed; it needs consistency (A not derivable from an identical formula)
+Limit: first stage to equivalence, way back only second stage	yes	the theorem	yes
+Limit: Goedel example	yes	known theorems (incompleteness; second-order comprehension), Peano consistent	yes
+Reading r17.1	not decided	the ink; proof indifferent	yes
+Open: nothing	no	none	no: case 6 should name that P is closed

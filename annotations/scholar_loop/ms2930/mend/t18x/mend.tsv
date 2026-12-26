@@ -1,0 +1,3 @@
+C1	mended	property (4) for a z in C above x; F5 for y < z; property (3)	yes	K32, K33
+C3	mended	F10 for (1); F7 (u is not below u) for (2); F4 for (3); F8 for (4)	yes	K34, K35
+C5	mended	definition of the union of any non-empty set of cuts; (1)-(4) for the member K; (2) for the bound D; the program's numbered families (K27) no longer carry the step	yes	K36, K37

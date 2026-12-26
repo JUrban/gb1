@@ -18,6 +18,7 @@
  ],
  "tokens": {
   "readers": 14,
-  "tokens": 1225294
+  "tokens": 1225294,
+  "model": "claude-opus-5-6"
  }
 }

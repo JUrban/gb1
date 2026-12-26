@@ -1,0 +1,21 @@
+{
+ "pipeline": "scholar loop (meaning and ink, with calculation)",
+ "model": "claude-opus-5-6",
+ "harness": "Claude Code sub-agents, one folder a reader, no network",
+ "notebook": "notes/NOTEBOOK.md",
+ "report": "reports/scholar_loop.md",
+ "manuscript": "ms2930",
+ "stage": "mend: the writer of a proof answers the steps its referee marked",
+ "brief": "config/scholar_mend.md",
+ "registered_and_reported": "H50",
+ "readers": 12,
+ "readers_had": "the item, the pages, the proof as handed in with its programs, the referee's table of steps and report (here as referee_steps.tsv, referee_report.md); not the record of a planted error or of a false mark",
+ "sources": [
+  "data/loop/L8/mend"
+ ],
+ "tokens": {
+  "readers": 12,
+  "tokens": 843812,
+  "model": "claude-opus-5-6"
+ }
+}

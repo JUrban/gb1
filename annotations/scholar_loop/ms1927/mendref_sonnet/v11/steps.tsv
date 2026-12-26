@@ -1,0 +1,24 @@
+Conventions	yes	axioms 1-4; K01	yes (the non-empty classes are a stated reading, not an axiom)
+A1	yes	6a, K02; 6*) for the part	yes
+A2	yes	6a, least number	yes
+A3	yes	K03, K04	yes
+B1	yes	6a, parts by 6*), K06	yes
+B2	yes	6**), K07	yes
+B3 (beta in I)	yes	A, step 2, K08	yes
+B3 (beta in II)	yes	A, step 2, K09	yes (the mirrored argument goes through)
+B (not both)	yes	A, K11	yes
+B (one alpha; need of c)	yes	K08-K10	yes
+C (without 6**)	yes	positive rationals, one cut, K12	yes
+C (without 6a)	yes	lexicographic pairs of reals, K13	yes (the argument for 6**) is one clause; it suffices)
+C (without 6*)	yes	whole a+b*sqrt2, K14	yes
+D (6a)	yes	the cut below multiples, K15	yes (argument compressed)
+D (6*)	yes	5), halving, the cut of parts, K16	yes (the smallness must be taken strict; one more halving gives it)
+D (6**)	yes	extended cut, 6), K17 and K24	yes
+E (meaning of extend)	yes	definition	yes
+E1 (classes of c)	yes	D (6*), 6a in the extension, K20; remark K21	yes (presumes at least one old magnitude)
+E1 (contradiction)	yes	6), construction A, K22, K18	yes
+E2	yes	6a, two bounds, K19, 6b)	yes (the transport of the reals to an extension is standard and not written)
+E (equivalences)	yes	B, D, E1, E2	yes (presumes at least one magnitude)
+E (where reals are used)	yes	survey of C, E, K23	yes
+What rests on argument	not decided	list by the reader	yes (the list omits that 6**) in the models of C is argued only)
+Table of results	not decided	lecture_v3.md, rows R023, R024	yes (advice, not a step; the table is not in the folder)

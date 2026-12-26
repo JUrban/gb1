@@ -1,0 +1,11 @@
+0	yes	I 1 given; distribution from I 2, I 3, I 4 (K01)	yes
+1	yes	standard: substitutions pushed back to the axioms	yes
+2	yes	the definition of T; induction on X (P finite, nonempty, holds all variables)	yes
+3(a)	yes	deduction theorem (step 0), member by member	yes
+3(b)	yes	definition of T(X→Y); detachment	yes
+3(c)	yes	definition of T(X∨Y); detachment, deduction theorem	yes
+3(d)	yes	T(X→Z), T(Y→Z), d_p in T(X∨Y); head p of z lies in P (step 2)	yes
+4	yes	(a), (b) for I; list inclusion (with (a)) for II 1-2, IV 1-2; joined lists for II 3, IV 3; (c), (d) for III	yes
+5	yes	(b) line by line; step 4; T(F)=F (step 2)	yes
+Sharper than the page	yes	T(¬X)=T(X)⇒f0 (K04, K07); table of r20-r22 (K09); K10	yes
+Readings	yes	r12.1 with C plus IV gives A→C (K11); the ink of r12 and of r05 line four	yes

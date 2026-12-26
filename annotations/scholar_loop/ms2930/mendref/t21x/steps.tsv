@@ -1,0 +1,22 @@
+outcome	yes	sections 1-5 together	yes
+1	yes	x = y by Umkeind, identity	yes
+2.1	yes	W, definition of same predecessors	yes
+2.2	yes	definition of J, 2.1	yes
+2.3	yes	definition of K; K(x,.) put for Z	yes (the property to be put for Z in the last clause is only in the program)
+2.4	yes	definitions of E and N	yes
+2.5	yes	induction along N; 2.2, 2.3	yes (tacit: K(x,.) is closed under same predecessors, which 2.2 and 2.3 give)
+2.6	yes	2.5; N closed under K; second and third clause of D2W	yes (also uses 2.3, K transitive)
+2, remark on the footnote	yes	example even x -> x+2, odd x fixed	yes for the need of the case; that the footnote omits it is said with r19 and r21 unread
+3	yes	induction over finite sets, Y irreflexive and transitive; sections 1 and 2	yes
+4	yes	countable choice of one n-sequence for each n	yes
+5, first model	yes	exchange of two atoms outside F; last thing of F by section 3	yes (F is not empty, since successors of outside things lie in it)
+5, second model: < gives D1	yes	order of the rationals	yes
+5, second model: no L_n is empty	yes	second and third clause of D2W; 2.2	yes
+5, second model: L_n closed under same predecessors	yes	definition of E; 2.2	yes
+5, second model: L_m and L_n disjoint	yes	induction on m; 2.2 (with W); closure of L_m; definitions of E and J	yes
+5, second model: contradiction	yes	L_n defined from Y alone; 2|F|+1 points and stretches; the lines before	yes
+5, third model: D2W holds	yes	the rule of the relation	yes
+5, third model: D2 fails	yes	invariance under exchanges within pairs outside F	yes (reasons left short: what fixes the argument fixes the value; f one-one, F finite)
+5, transfer to sets without atoms	yes	Jech-Sochor, cited	yes (standard theorem)
+6	yes	decision procedure, K07-K11	yes (that 2x is not transitive is not in the program; 1, 2, 4 shows it)
+status	yes	ink of 120 r14-r15 and 124 r17	yes

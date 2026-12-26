@@ -1,0 +1,30 @@
+1.1	yes	substitution T:=K in G; form of K	yes
+1.2	yes	substitution in G (A:=K, B:=F, T:=K at once; F has no A, B)	yes
+1.3	yes	1.1 with U:=F, 1.2, detachment twice	yes
+1.4	yes	K, G with T:=W→F, detachment	yes
+1.5	yes	F with C:=P, a case of K	yes
+1.6	yes	F with C:=B, R:=B, P:=A, Q:=t; K, S; t a theorem	yes
+2.1	yes	the axiom, Nicod's rule	yes
+2.2	yes	rule (i) on the axiom, then (i) on the result, detached with V/(P/W)	yes
+2.3	yes	rule (ii) on the axiom, outer π in the place of P	yes
+2.4	yes	3 with a new P, rule (ii)	yes (Σ on the right must be read as the Σ of the new P, i.e. A:=A/(B/C), B:=Σ₁; with the letters of the abbreviation the line is not identical)
+2.5	yes	3 with A, B, C:=D; 4; Nicod's rule	yes
+2.6	yes	(i) on 5; "with it" the chain rule, X→Y, X→Z	yes (from 5, (i) and the swap; the lines are not written out in the text, see report)
+2.7	yes	the axiom, X→Z of 6; C:=B, E:=¬C; "exchange"	yes ("exchange" has to be the swap of 6, carried under the arrow by (i) and the chain rule)
+2.8 (swap)	yes	(B/A)→(A/B) of 6, detachment	yes
+2.8 first	yes	5 for A/B, swap, X→Y and X→Z of 6	yes
+2.8 second	yes	5 for ¬¬A, swap, (i) with W:=A, π(A)	yes
+2.8 third	yes	chain rule, A→¬¬A, a case of ¬A→(A/B)	yes
+2.8 fourth	yes	π(¬A) swapped	yes
+2.9	yes	his three, section 3	yes
+3 Łukasiewicz	yes	K06 and proofs.txt	yes (intermediate formulas only named in the text; the lines are in proofs.txt)
+3 Whitehead-Russell	yes	r20 with B:=¬B; K07 and proofs.txt	yes (as above)
+4(a) sense	yes	definition of derivation from premises; the rule	yes
+4(a) Z is H	yes	K, S	yes
+4(a) Z premise or theorem	yes	a case of K, detachment	yes
+4(a) Z by detachment	yes	induction hypothesis, a case of S, two detachments	yes
+4(b)	yes	K08-K12 (lemmas derived by program)	yes
+4(c)	yes	induction on structure, (b), X→¬¬X	yes
+4(d)	yes	(c), (a), (X→φ)→((¬X→φ)→φ)	yes
+4 original signs	yes	(b) done for the stroke itself, and for ∨ and the bar	yes
+4 converse (K19)	yes	the long formula is identical; completeness of K, S, N	yes

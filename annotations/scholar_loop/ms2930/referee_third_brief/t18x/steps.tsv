@@ -1,0 +1,30 @@
+Step 1, 1	yes	(a) has the only element a	yes	yes
+Step 1, 2	yes	recursion theorem of page 106 with z=(y), z=y+b; its proof in units/c26/proofs.md, 2	yes	yes
+Step 1, 3, Z(0)={0}	yes	{0} is such a set (0 has no element), each such set contains 0	yes	yes
+Step 1, 3, Z(Sb)=Z(b)+{Sb}	yes	right side closed, the only element of Sb is b; a closed set with Sb contains b	yes	yes
+Step 1, 3, a<=0 and a<=Sb	yes	the two equations for Z and r12, r13	yes	yes
+Step 1, 4	yes	definition of a<b, r13	yes	yes
+Step 2 (27 laws of numbers)	yes	derivation by arith.py from the nine equations, with induction as a rule of the checker	yes	yes
+F1	yes	derivation by program	yes	yes
+F2	yes	derivation by program	yes	yes
+F3	yes	the chain q(sm)=s(pn)=n(rq)=q(rn), cancelling q != 0	yes	yes
+F4	yes	derivation by program	yes	yes
+F5	yes	derivation by program	yes	yes
+F6	yes	derivation by program	yes	yes
+F7	yes	derivation by program	yes	yes
+F8	yes	derivation by program	yes	yes
+F9	yes	derivation by program	yes	yes
+F10	yes	derivation by program	yes	yes
+F11	yes	derivation by program	yes	yes
+F12	yes	derivation by program	yes	yes
+F13	yes	derivation by program, reader's own definition of the sum	yes	no
+F14	yes	derivation by program, reader's own definition of the sum	yes	no
+F15	yes	derivation by program, reader's own definition of the product	yes	no
+F16	yes	derivation by program, reader's own definition of the product	yes	no
+F17	yes	the example (1,1), (0,0), (2,1)	yes	no
+C1	yes	F5 (both lie below the same fractions) and property (3)	no: property (4) is also needed, to have a member of C above the given one; it is available, C being a cut	yes
+C2	yes	F7, for x in C and not in D	no: C1 (for D) and (3) are also needed to exclude x~y and x<y with y in D; both are available once C1 is mended	yes
+C3	yes	F4, F8, F10	no: property (2) also needs that a fraction is not below itself, from F1 with F7; available	yes
+C4	yes	no reason in the text; derivation by program (from F4, F6, F7)	yes	yes
+C5	yes	no reason in the text; derivation by program	yes	yes
+C6	yes	four example sets, each with one property missing	yes	no

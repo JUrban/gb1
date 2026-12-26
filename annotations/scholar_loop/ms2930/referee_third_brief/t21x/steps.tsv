@@ -1,0 +1,18 @@
+1 (D2 -> D2W)	yes	one-oneness, identity	yes	yes
+2.1	yes	W, used for (x,y) and (y,x)	yes	yes
+2.2	yes	definition of J; 2.1	yes	yes
+2.3	yes	definition of K; K(x,.) and "last link" put for Z	yes (the last-link part also uses 2.2)	yes
+2.4	yes	definition of E and N	yes	yes
+2.5	yes	2.3 and 2.2, induction along N	yes	yes
+2.6	yes	2.5; N closed under K; totality; E not empty	yes	yes
+2, closing remark (footnote p. 124, outside things below)	yes	K11 (even x to x+2, odd x fixed)	yes, as: the bare chain order can fail; that this very repair is forced is not shown	no
+3 (D1 -> not finite)	yes	induction over finite sets; irreflexive, transitive	yes	yes
+3, last sentence (D2, D2W not finite)	yes	sections 1 and 2	yes (with section 3)	yes
+4 (not finite -> D2)	yes	countable choice	yes	yes
+4, last sentence (dependent choice more than needed)	yes	the proof just given	yes	no
+5, preamble (transfer)	yes	Jech-Sochor, cited	yes, a standard theorem	yes
+5, first bullet (not finite, not D1)	yes	exchange of two atoms; section 3	yes	yes
+5, second bullet (D1, not D2W)	yes	levels pairwise disjoint "because on N never K(x,x) (section 2, 5)"	no: needs 2.2 (J-predecessors of one thing are equivalent) and that levels are closed under equivalence; both available from W	yes
+5, third bullet (D2W, not D2)	yes	exchange within pairs; f one-one; finite F	yes	yes
+5, conclusion (W really weakens the demand)	yes	third bullet	yes	no
+6	yes	decision procedure, K07-K11	yes (K08 leaves transitivity of 2x untested; 1,2,4 settles it)	yes

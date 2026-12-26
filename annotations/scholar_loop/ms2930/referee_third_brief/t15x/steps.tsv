@@ -1,0 +1,23 @@
+0, path = derivable	yes	induction (K01 for 4 elements)	yes	yes
+0, classes, cycles and (i)/(ii)	yes	definition of [a], R closed	yes	yes
+0, (P)	yes	otherwise the outside element would belong to the class	yes	yes
+0, thinning	yes	R is finite	yes	yes
+1, Case (i): R with H inside C generates R	yes	H is a cycle through all of C	yes	yes
+1, Case (i): paths between elements of C use only H	yes	(P)	yes	yes
+1, Case (i): the sentences of T inside C are exactly H	yes	(P), and: no c_i->c_{i+1} comes by the rule from two other sentences of H	no: excludes only one application of the rule to two members of H, not longer derivations; needed: c_i->c_{i+1} is the only sentence of H that starts at c_i, so without it no path leaves c_i (available from the definition of H)	yes
+1, Case (i): H' likewise, H not= H', T not= T'	yes	the same argument for H'; m >= 3	yes (once the line before is repaired)	yes
+1, Case (ii): a->c or b->c, then both	yes	{a,b} is a class, R closed	yes	yes
+1, Case (ii): dropped b->d are recovered	yes	b->a, a->d	yes	yes
+1, Case (ii): T has no link from b, but one from a	yes	a path from a to c must leave the class	yes	yes
+1, Case (ii): exchange of a and b, T' not= T	yes	symmetry	yes	yes
+1, Case (ii): link into the class	yes	reversal of all arrows	yes	yes
+2, form of the classes	yes	neither (i) nor (ii) holds	yes	yes
+2, (alpha)	yes	the path stays in {a,b}: (P) or no link outside	yes	yes
+2, (beta)	yes	the path stays in [a] = {a}: (P)	yes	yes
+2, (gamma)	yes	first step x->z of a path without z->z; nothing between	yes	yes
+2, M generates R: a->a, b->b	yes	(alpha)	yes	yes
+2, M generates R: induction on the number between	yes	(gamma); w->z->y; y and z not in one class; z not between x and z	yes	yes
+2, Conclusion	yes	every axiom system contains M; M generates R	yes	yes
+2, a->a not counted: delete (beta)	yes	nothing (remark)	yes	no
+The page's sentence, n = 2 allowed	yes	K10; part 2, K12	yes	no
+The page's sentence, n >= 3 demanded	yes	part 1; K11	yes	no

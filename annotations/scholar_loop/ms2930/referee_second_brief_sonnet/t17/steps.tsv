@@ -1,0 +1,30 @@
+Rules: Schema	yes	63 r08-r10, r21	yes
+Rules: Free letter for free letter	yes	63 r13	yes (r13 gives the substitution; that the line must be a proved formula is the usual reading of a rule of substitution)
+Rules: Renaming	yes	59 r04-r05	no: those rows are only the heading; the conditions (w not in G, also inside a formula) rest on 59 r17-r21, 62 r10, 62 r15 (innerhalb); declared as a rule, and only fresh or absent letters are used
+Rules: Formula	yes	63 r21	yes
+Lemma 1	yes	induction on F	yes (G(e) from the formula G(a0) needs the lemma for single places, routine; J05)
+Lemma 2 (statement, atom)	yes	x bound, not in an atom	yes
+Lemma 2 (connective)	yes	parts one after the other	yes
+Lemma 2 (Qw, w not x)	yes	hypothesis on G(e), e new; y not in F	yes
+Lemma 2 (Qx)	yes	formula concept: x not otherwise in G; y not in F	yes
+Lemma 2 (inside a larger formula)	yes	no enclosing quantifier binds x or y	yes
+1	yes	66 r16, r18; Lemma 1	yes
+2	yes	r19-r21; b only at the argument place; step 1 (a absent)	yes (c is new, hence also not b)
+3	yes	y not in B(b); Lemma 2	yes
+4	yes	schema, conditions from steps 2 and 3	yes
+5	yes	62 r15; c new	yes
+6	yes	62 r10, r15-r17; z new; Lemma 2 for y to x	yes (Lemma 2 applied to (z)B'(z), which lacks x)
+Being-sign	yes	same steps with the other schema	yes (hypothesis is to be read for B(b) -> A: b not in A)
+Other letters: b with x	yes	steps 1, 2, 4, 5; x not in B(b)	yes
+Other letters: a with y	yes	steps 3, 4, 6	yes
+Program: K01-K02	yes	hand-written letter table	yes (a model of the steps; steps act letter by letter)
+Program: K03-K04 (complete within stated bounds)	no	K03 enumeration	no: K03 has only an existential inner quantifier and only or, not
+Program: K05	yes	samples, several orders	yes
+Spared: b also in A or elsewhere	yes	K06, K07	yes
+Spared: y in B(b)	yes	K08	yes
+Spared: step 1	yes	K09	yes
+Spared: step 3 (row 22)	yes	K10	yes (restates the side condition of the schema)
+Spared: third letter	yes	K11; example with nested x, y	yes (for nested x, y)
+Spared: renaming	yes	K12, every (y)F read as false	no: K12 does not check the axioms under that reading; they do stay true (J09) and substitution commutes with it
+Ink and status	not decided	ledger entries, r15, r16, r24 looked at	yes (words taken over, said so; I did not re-read the shorthand)
+R154 note and nothing remains open	yes	the proof above	yes

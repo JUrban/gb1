@@ -1,0 +1,30 @@
+1 procedure: one quantifier	yes	definition by forced identifications	yes: read as open list; rule premise-conclusion and At/Au must be listed too
+1 lists, obstacle, begin again	yes	rules of page 92 r06-r15	yes: a stipulation
+1 quantifier axioms	yes	lists closed, expansion is a conjunction instance	yes
+1 identities	yes	one letter, same quantifiers, same lists	yes
+1 equality axioms	yes	the definition above, like Ka and Kb	no: the definition names no At/Au pair; it must be added (programs build it in)
+1 axioms without quantifiers	yes	right for all numerals	yes (recursion equations also belong here, not listed)
+1 detachments and copies	yes	page 92 conjunction	yes
+1 It ends if no circle	yes	lists finite one after another	yes
+E1	yes	one list per formula, C(a') into list	yes
+E2	yes	lines 1 and 3 need x+1 and y+1 in Y	yes
+E3	no	identity, K07, K08 identify no more than must	no: C and end formula are both 0=0, then the identity allows a D place told apart and the lists close; needs an end formula other than C
+E6 lines (1)-(8)	yes	axiom, rule, identities	yes
+E6 A2,A3 told apart	no	(3) is no identity, assignment with F right and E wrong	no: F and E are the same formula 0=0; needs three different right formulas
+E6 A1,A2 told apart	yes	(3) is no identity, F,E right	yes
+E6 A4,A5 and A3	yes	(7) is no identity, F,N wrong	yes (F and N are the same formula, both wrong)
+E6 A1 to A4 one, list never closes	no	the two splittings above and (1)	no: A1,A2 apart from A3,A4 is admissible as written and the lists close; true after distinct F,E,N
+2 Fewer do not suffice; only E2 refutes all lists	yes	no eigenvariable or no term, so no circle	yes
+3 constants and rank	yes	definition	yes
+Lemma 1 statement and renaming	yes	bound names identified	yes
+Lemma 1 putting in	yes	move up to the starting formulas, new eigenvariables	yes (renaming is meant above the rule only)
+Lemma 1 base cases, detachment, rules	yes	S, K, N; c for the eigenvariable	yes
+Lemma 1 equality axioms	yes	induction on A	yes (both directions needed in the induction, available)
+Lemma 2 choice of c	yes	highest rank with a line, maximal in names	yes
+Lemma 2 (1)	yes	replace (Ex)B by B(c), rank	yes
+Lemma 2 (2)	yes	not B(t) gives B(t)->B(c)	yes
+Lemma 2 (3)	yes	1 and substitution of t for c also in names	yes
+Lemma 2 (4)	yes	cases	yes
+Lemma 2 (5)	yes	S,K,N preserved, count falls, induction on (n, number)	yes
+3 End	yes	0 for constants, compute, m detachments	yes
+4 remaining, R214 split	yes	sections 2 and 3	yes: without induction only, by another method than the page procedure

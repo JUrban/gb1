@@ -1,0 +1,15 @@
+Lemma, case 1	yes	G is a basic formula; G -> (P -> G); detachment	yes
+Lemma, case 2	yes	P -> P is identical	yes
+Lemma, case 3	yes	induction hypothesis for U and U -> G; the identical formula named	yes
+Lemma, case 4	yes	induction hypothesis; P has no free variable, so substitution leaves it	yes
+Lemma, case 5	yes	importation; variable not in U (given step) and not in P (P closed); all-schema; exportation	yes
+Lemma, case 6	yes	exchange; variable not in U (given step) and not in P (P closed); Eins-schema; exchange back	yes
+Lemma, case 7	yes	importation or exchange, then the converse rule of page 114, which has no condition on P	yes
+Lemma, case 8	yes	renaming in the part G only; P renamed beforehand in case of a clash	yes
+Lemma, conclusion (induction, cases exhaustive)	yes	cases 1-8 against the list of rules	yes
+Theorem (=>), cl A gives A	yes	(x)A(x) -> A(a); converse rule with a derivable antecedent, detached	yes
+Theorem (=>), cl A gives cl B	yes	derivation of B from A appended; binding	yes
+Theorem (=>), cl A -> cl B	yes	the lemma, cl A being closed	yes
+Theorem (=>), cl B -> cl A and the equivalence	yes	the same with A and B exchanged; conjunction of the two implications	yes
+Theorem (<=)	yes	bind A to cl A, detach cl B by the equivalence, drop to B; likewise back	yes
+A limit of the claim (side remark)	yes	first-stage derivations are second-stage ones; Goedel's theorem; 'known theorems'	yes

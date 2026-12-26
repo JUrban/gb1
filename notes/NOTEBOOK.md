@@ -14939,3 +14939,92 @@ make the join myself from the tables and compare; the other eight proofs of H54 
 **The expectations and decision rules of H52 and H54 stand as registered**; "marked again" in them is read as
 *marked again, same matter or another* on the lines that treat the step, which is the harder reading for the
 stage.  Cost: 17 joiners, about 0.4 million Sonnet tokens.
+
+## H52 result: on the 1927 and 1934 proofs 34 of 35 marks are answered by a change, and a Sonnet referee marks 5 of them again; by the rule the mended proofs do not replace the proofs as handed in (26 Dec 2026, 15:50 UTC)
+
+Thirteen menders (Opus; 1927: 322,633 tokens, 1934: 630,994), thirteen Sonnet referees with the second brief on
+what came back (369,375 and 879,377), thirteen joiners (Sonnet; 149,868 and 331,588).  Tool logs: all "outside
+paths: none".  `mendscore` and `mendjoinscore`; counts only for both manuscripts.
+
+| | 1927 (4 proofs) | 1934 (9 proofs) | both |
+|---|---:|---:|---:|
+| marks handed back | 16 | 19 | 35 |
+| answered *mended* / *corrected* / *struck* / *kept* | 11 / 4 / 1 / 0 | 16 / 3 / 0 / 0 | 27 / 7 / 1 / 0 |
+| lines of `mend.tsv` for other steps | 1 | 4 | 5 |
+| menders' checks on my rerun, PASS / FAIL | 78 / 0 | 148 / 0 | 226 / 0 |
+| Sonnet referee: *stands* / *with a gap* / *does not stand* | 1 / 3 / 0 | 4 / 5 / 0 | 5 / 8 / 0 |
+| Sonnet referee: steps listed | 109 | 226 | 335 |
+| of these marked | 10 | 15 | 25 |
+| the steps marked before: follow / marked again / not treated | 12 / 3 / 1 | 17 / 2 / 0 | 29 / 5 / 1 |
+| marked again: the same matter / another matter | 3 / 0 | 1 / 1 | 4 / 1 |
+| marks on steps that had none | 6 | 12 | 18 |
+| the referees' own checks on my rerun, PASS / FAIL | 36 / 0 | 70 / 0 | 106 / 0 |
+
+(The join of a marked step to the lines of the second table is the joiner's; whether a line is marked is
+taken from the table.  In no line did the joiner's word differ from the table.  The step "not treated" is in
+the proof that has the one *struck*.  Two marks are sometimes on two lines of one step: 4 marked lines on 3
+steps in 1927, 3 on 2 in 1934.)
+
+**Against the expectations.**  At least 28 of 35 mended or corrected: 34.  At most 4 kept: 0.  Menders' checks
+pass in at least 12 of 13 folders: in all 13.  The Sonnet referees mark at most 15 steps: **25**, missed.  At
+most 2 of the 35 marked again: **5**, missed.  No *does not stand*: none.  *With a gap* in at most 4 of 13:
+**8**, missed (it was 11 of 14 before mending).
+
+**Decision.**  The rule: the mended proofs replace the proofs as handed in if none is called *does not stand*
+and at most 4 of the 35 marks are marked again.  It is 5.  **The stage does not carry over as it is: the
+tables of results of 1927 and 1934 keep the proofs as handed in, with their marks**; the mended proofs and
+the second reports are kept beside them (private for 1934).  I registered the harder reading (the same matter
+or another) before any result; with "the same matter" alone it would be 4 and inside the rule, and I do not
+take that way out.
+
+**What it shows beside H50 and H54.**  On the same kind of count, 1929/30 has 0 of 22 marked again under an
+Opus referee and 1 of 22 under a Sonnet referee (H54 below); 1927 and 1934 have 5 of 35 under a Sonnet
+referee.  So the difference lies more in the manuscripts than in the model of the referee: their proofs are
+longer, carry more marks to begin with (one of 1927 had eight), and four of the five marks that come back
+are in two proofs.  One round of mending is not enough there; the loop as built makes one round.  A second
+round on the 5 + 18 marks is the obvious next run and is not run today.
+
+## H54 result: a Sonnet referee on the twelve mended proofs of 1929/30 marks none of the eight planted steps again and one of the 22 marks, for another matter (26 Dec 2026, 15:50 UTC)
+
+Twelve Sonnet referees, second brief (1,153,067 tokens); tool logs "outside paths: none"; their checks on my
+rerun PASS 114, FAIL 0.  The join is mine for all twelve proofs, made from the labels of the two tables (on
+1929/30 the Sonnet referees keep most labels); two joiners (72,926 tokens) made it independently for t13
+and t18, the 7 marks: **their lines are mine, line for line**.
+
+| | 4 true proofs | 8 planted proofs | all |
+|---|---:|---:|---:|
+| *stands* / *with a gap* / *does not stand* | 1 / 3 / 0 | 5 / 3 / 0 | 6 / 6 / 0 |
+| steps listed | 103 | 177 | 280 |
+| of these marked | 4 | 11 | 15 |
+| the steps marked before: follow / marked again | 8 / 1 | 13 / 0 | 21 / 1 |
+| marks on steps that had none | 3 | 11 | 14 |
+
+The one "marked again" (t10) is on the sentence that draws the conclusion from the mended step, for a matter
+the first mark did not raise; I entered it as treating the step, which is the harder reading.  Among the 14
+new marks are the slip in step 2.4 of t13 again (now with the verdict *with a gap*), C2 and the step on the
+laws of numbers in t18x (both also marked by the Opus second referee), and the remark on Dedekind's order
+in t21x (marked by the Opus second referee in t21).
+
+**Against the expectations.**  12 to 30 marks: 15.  At most 3 of the 22 marked again: 1.  At most 1 of the 8
+planted steps: 0.  No *does not stand*: none.  *With a gap* in at most 4: **6**, missed: the Sonnet referee
+names a gap where it has marked a step that had no mark before.
+
+**Decision.**  The rule qualifies H50 if the Sonnet referee marks again 5 or more of the 22 or 2 or more of the
+8 planted steps.  It marks 1 and 0.  **H50 stands as written**, now under referees of both models: after
+mending, 0 and 1 of 22 marks come back, and none of the eight planted errors.
+
+## The afternoon in one place: stages 9 and 10 as they now stand, and what they cost (26 Dec 2026, 15:50 UTC)
+
+* **Stage 9** is two referees, one Opus and one Sonnet, each with the second brief (H49).  A third brief was
+  tried and is not kept.
+* **Stage 10** is the mender (H50), adopted for 1929/30 and standing under a second model (H54) and under a
+  control with false marks (H53: 6 of 8 kept).  On 1927 and 1934 one round leaves 5 of 35 marks standing
+  again and by its rule does not replace the proofs (H52).
+* **A join** is needed between two referees' tables (`mendjoin`); a reader makes it, the table decides the
+  count, and on two proofs it agreed with mine line for line.  Better would be to give the second referee the
+  first table's labels without its marks; not tried.
+* **Words** (H51): Claude draws repeat each other; the optical reader of the adviser is the second witness.
+* **Cost of the afternoon**, as the completion notices count (`config/scholar_loop_tokens.json`): Opus 65
+  readers, 5,586,125 tokens; Sonnet 72 readers, 5,891,096 tokens.  I had told the notebook at most 6 million
+  of each.  All readers of the loop to date: 660, 80,473,329 tokens.  A mender costs about 72 thousand tokens
+  (25 of them), a Sonnet referee of a mended proof about 96 thousand (25), a joiner about 37 thousand (15).

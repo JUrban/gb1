@@ -1,0 +1,24 @@
+1.1	yes	substitution T:=K in G; the brace is an instance of K	yes	yes
+1.2	yes	substitution in G (A:=K, B:=F, T:=K); A, B do not occur in F	yes	yes
+1.3	yes	steps 1 and 2, detachment twice	yes	yes
+1.4	yes	K, G with T:=W->F, detachment	yes	yes
+1.5	yes	F with C:=P; first member a case of K	yes	yes
+1.6	yes	F with C:=B, R:=B, P:=A, Q:=t; K and S	yes (wording: A->t is not a case of K for every theorem t, but K gives t->(A->t) and t is detached; the program does this)	yes
+2.1	yes	the axiom, detached	yes	yes
+2.2	yes	rule (i) on the axiom, then on its result	yes	yes
+2.3	yes	rule (ii) on the axiom, its pi taken as P	yes	yes
+2.4	yes	step 3 for the longer P, rule (ii); the last Sigma is that of the longer P	yes	yes
+2.5	yes	case of 3 with A, B, C := D; Nicod's rule on 4	yes	yes
+2.6	yes	rule (i) on 5	yes	yes
+2.7	yes	the axiom, step 6 (X/(Y/Z) gives X->Z), exchange	yes	yes
+2.8	yes	nothing named for the first three, so steps 5 and 6; then chain rule	yes	yes
+2.9	yes	Lukasiewicz's three and section 3	yes	yes
+3 (Lukasiewicz)	yes	list of intermediate formulas, program K06	yes (by the program's lines, which I replayed)	yes
+3 (Whitehead and Russell)	yes	the four formulas, program K07	yes (by the program's lines, which I replayed)	no
+4(a)	no	induction on the length of the derivation, from K and S	no: needs the condition that nothing is substituted in a line depending on the hypothesis, and in Nicod's system that such lines are detached only by X/(Z/Z) (or the theorem (A/(B/C))->(A->C)); neither is named, both can be had	yes
+4(b)	yes	lemmas derived by program in each system (K08-K12)	yes	yes
+4(c)	yes	induction on the structure, (b) and X->~~X	yes	yes
+4(d)	yes	(c), (a), (X->f)->((~X->f)->f)	yes, with (a) in its restricted form	yes
+4, remark on the original signs	yes	(b) is stated for the stroke itself, for v and the bar	yes	yes
+4, remark on the procedure run	yes	programs K13-K18	yes	no
+4, converse	yes	program K19	yes	no

@@ -1,0 +1,27 @@
+head	yes	rules: substitution, detachment, Nicod's rule (R043); abbreviations	yes
+1.0	yes	G read as {K->(F->T)}->(U->T); K,S,N as Frege's two and r11	yes
+1.1	yes	G with T:=K; the brace is an instance of A->(B->A)	yes
+1.2	yes	G with A:=K, B:=F, T:=K	yes
+1.3	yes	1.1 with U:=F, 1.2, detachment, then self-application	yes
+1.4	yes	K, G with T:=W->F, theorems for U and W	yes
+1.5	yes	F with C:=P; instance of K; detachment	yes
+1.6	yes	F with C,R:=B, P:=A, Q:=t a theorem; K and S; A->t "case of K"	yes, but only on choosing t = A->A; for another theorem t (e.g. K) A->t is not a case of K and needs t plus one detachment
+2.1	yes	axiom with A,B,C,E := X,Y,Z,W; Nicod's rule	yes
+2.2	yes	(i) on the axiom, (i) again	yes
+2.3	yes	(ii) on the axiom with pi as the P of (ii)	yes
+2.4	no	3 with P:=(A/(B/C))/(S1/pi(D1)), then (ii)	no: that instance yields S with A:=A/(B/C), B:=S1, not the printed S; the printed formula is not identical
+2.5	yes	a case of 3 for S1; Nicod's rule with 4	yes with 4 mended (the rule keeps only pi(D), so S is irrelevant); not from 4 as printed, which is false
+2.6	yes	(i) on 5 gives the swap; chain rule and projections	yes (projections need further swaps, not written; they go through)
+2.7	yes	axiom, 6; C:=B, E:=~C and swaps	yes
+2.8	yes	three stroke lemmas with no reason given; 5 exchanged for the third	no: ~A->(A/B) and ~B->(A/B) need the identity on A/B, 6 and a swap; A->~~A needs a derivation (program has it, K04)
+2.9	yes	his three, by section 3	yes (rests on section 3 and proofs.txt)
+3.Luk	yes	sequence of theorems named; lines in proofs.txt	yes (proofs.txt replayed by me)
+3.WR	yes	K from r20; exchange law from the four; then S, N; proofs.txt	yes (proofs.txt replayed by me)
+3.file	yes	all proofs of K,S,N are in checks/proofs.txt	yes (no check of the first reader reads the file; mine does)
+4.a	yes	induction on length of derivation, K and S	no: needs that hypothetical derivations never substitute into hypotheses (not said); in Nicod also that they use only plain detachment
+4.b	yes	table lemmas and X->~~X, derived by program K08-K12	yes (by program)
+4.c	yes	induction on structure from (b)	yes
+4.d	yes	(a) and (X->phi)->((~X->phi)->phi), letters removed one by one	yes (cases formula is among the K08-K12 lemmas)
+4.signs	yes	the connectives of Nicod and WR are the original ones	yes
+4.program	yes	procedure run, K13-K18	yes
+4.converse	yes	long formula from K,S,N, K19	yes

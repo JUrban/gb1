@@ -1,0 +1,16 @@
+Statement	yes	page 24 r05-r08, r11; page 22 r02-r12 with r05.1, r12.1 corrected	yes
+0 Tools	yes	I 1; the distribution formula from I 2, I 3, I 4 (K01)	yes (X→X comes from I 1 and distribution; only detachment is allowed below premises, no substitution)
+1 Preparation	yes	standard: substitutions carried back to the axioms	yes
+2 Translation (T; pure formulas unchanged; members end in a variable of P)	yes	definition of T, induction on X	yes
+3 (a)	yes	deduction theorem (step 0), for each member of T(Y)	yes
+3 (b)	yes	definition of T(X→Y), detachment	yes
+3 (c)	yes	detachment from T(X)⇒p, then removal of the two premises (step 0)	yes
+3 (d)	yes	d_p for every p in P, "and so, with z put for the variable p"; T(X)⇒z in T(X→Z), T(Y)⇒z in T(Y→Z)	no: d_p is here a premise, and substitution into a premise is not allowed (nor covered by step 0); p may also occur in T(X), T(Y). Needed: z has the form c₁,…,cₖ⇒p with p in P (step 2, available, not cited), then d_p for this p, with c₁…cₖ as premises removed at the end
+4 Axioms I 1-I 4	yes	(a), (b)	yes
+4 Axioms II 1, II 2, IV 1, IV 2	yes	T of the parts are sections of the list	yes (with (a))
+4 Axioms II 3, IV 3	yes	the two lists put together	yes (with (a), (b))
+4 Axioms III 1, III 2	yes	(c)	yes (with (a))
+4 Axiom III 3	yes	(d)	yes from the statement of (d) (with (a)); it inherits the fault in the argument for (d)
+5 Detachment, conclusion	yes	(b); step 4 for the axioms; T(F) = F from step 2	yes
+Sharper than the page (V 1, V 2)	yes	T(¬X) = T(X)⇒f₀, f₀ in P; K04, K07, K09, K10	yes (once (d) is mended; the members of T(¬X) also end in a variable of P)
+Readings (r12.1, r05)	yes	K11 and the ink	yes

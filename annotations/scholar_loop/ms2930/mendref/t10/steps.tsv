@@ -1,0 +1,20 @@
+0	yes	I 1 and the distribution formula, itself from I 2, I 3, I 4 (K01)	yes (the case of the premise itself, X→X, comes from I 1 and I 2, both in group I)
+1	yes	substitutions carried back to the axioms; finitely many variables	yes (standard; the last line stays F because all instances are renamed along with it)
+2	yes	recursive definition of T; induction on X for "pure formulas unchanged" and "every member ends in a p of P"	yes for formulas in →, &, ∨, ∼ (no clause for the bar here; no axiom of I–IV contains one, and the clause comes under "Sharper")
+3(a)	yes	deduction theorem (0), clause for →	yes
+3(b)	yes	detachment, clause for →	yes
+3(c)	yes	detachment from T(X)⇒p or T(Y)⇒p, premises removed (0), clause for ∨	yes
+3(d)	yes	z = c₁,…,cₖ⇒p with p in P (2), so d_p is a member of T(X∨Y); detachment; (0)	yes (p in P is needed: without it the lemma fails, J09; step 2 supplies it)
+4, I 1–4	yes	(a), (b)	yes
+4, II 1, II 2, IV 1, IV 2	yes	the members wanted are parts of the list	yes (with (a) understood, as for I)
+4, II 3, IV 3	yes	put the two lists together	yes (with (a), and (b) for II 3, understood)
+4, III 1, III 2	yes	(c)	yes (then (a))
+4, III 3	yes	(d)	yes (then (a) three times)
+5	yes	(b), step 4, T(F) = F from step 2	yes (induction on the lines)
+Sharper, V 1	yes	T(X→Y), T(Y)⇒f₀, T(X) as premises; (b); deduction theorem; (a) twice	yes (all three premises are named and used; without T(X→Y) it would fail, J11)
+Sharper, V 2	yes	T(X)⇒(T(X)⇒f₀) and T(X) as premises; detachment twice; (0); (a)	yes
+Sharper, V 2 second form	yes	T(X) and T(X)⇒f₀ as premises; detachment; (0); (a)	yes
+Sharper, "So I–IV with V 1 and V 2 …"	yes	the three lines before it and steps 2–5 with f₀ added to P	yes, if steps 2–4 are read again for the enlarged T and P: only (a), (b) are said to carry over; (c), (d) do too, since the new member T(X)⇒f₀ ends in f₀, which is in P (J08, J10)
+Sharper, V 3 is needed	yes	the table of r20–r22 (K09), Peirce's formula derived (K10)	yes
+Readings, r12.1	yes	the ink; I and IV with A∼C give A→C (K11)	yes (put A for B, then IV 1)
+Readings, r05	yes	the ink	yes

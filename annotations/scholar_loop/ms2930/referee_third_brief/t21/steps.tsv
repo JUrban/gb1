@@ -1,0 +1,19 @@
+Item: D1, D2, D2W, readings	yes	ink of 120 r10-r15, 124 r10-r17	yes	yes
+Outcome	yes	sections 1-5	yes	yes
+1 (D2 -> D2W, K01)	yes	x = y from Umkeind; identity	yes	yes
+2.1	yes	W, used in both directions	yes	yes
+2.2	yes	definition of J; 2.1	yes	yes
+2.3	yes	definition of K; K(x,.) and the property itself put for Z	yes	yes
+2.4	yes	definitions of E and N	yes	yes
+2.5	yes	induction along N; 2.2; 2.3	yes	yes
+2.6	yes	irreflexive: 2.5; transitive: N closed under K; no last thing: Y-successor, E not empty	yes (K transitive, stated in 2.3, is used for x in N without being named again)	yes
+2, remark after 6 (footnote, Dedekind)	no	J and K for a one-one Y	no: Y must have only one thing without predecessor; with several, J is larger than Y; that the outside things need treatment is true	no
+3 (D1 -> not finite, K03)	yes	induction over finite sets; Y irreflexive, transitive; last sentence: 1 and 2	yes	yes
+4 (not finite -> D2)	yes	countable choice; one-one sequences of every length n	yes	yes
+5, frame (permutation models, Jech-Sochor)	yes	standard theorem, cited not proved	yes	yes
+5, not finite but not D1	yes	exchange of two atoms outside F; transitivity; section 3 for F	yes	yes
+5, D1 but not D2W	yes	2.2 (levels disjoint); totality; F fixes only 2|F|+1 pieces	yes	yes
+5, D2W but not D2	yes	exchange within a pair outside F; f one-one	yes	yes
+5, So W really weakens the demand	yes	the third model	yes	no
+6 (structures given by rules, K07-K11)	yes	decision procedure for the numbers with +	yes (K08 leaves out that 2x is not transitive; 1,2,4 shows it)	yes
+Status	yes	sections 1-5; ink	yes	no

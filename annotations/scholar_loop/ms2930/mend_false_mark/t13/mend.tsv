@@ -1,0 +1,4 @@
+1.6	mended	F (step 4) with C:=B, R:=B, P:=A, Q:=t; K (step 3) and S (step 5); B→(t→B) a case of K; A→t from the case t→(A→t) of K, the theorem t detached	yes	K21
+2.5	kept	the referee is wrong: in 3 the letter D of π(D) is separate from A, B, C, so A,B,C:=D together with D:=D₁ gives (Σ₁/π(D₁))/π(D) for every D₁, not only for D₁ = D	yes	K22
+2.8	mended	rule (i) (step 1), 5 for A/B, ¬¬A, A and ¬A, and from 6 the swap, the chain rule and X/(Y/Z) gives X→Y, X→Z; every line now written	yes	K23
+4(a)	corrected	"follows from" now defined: members are premises, theorems (substitution and Nicod's rule with Y other than Z only in proving these), or come by detachment along X→Y; induction with cases of K and S, theorems by sections 1–3. (b), (c), (d) looked through: their lemmas are theorems X→Y, so they use only such detachments and stand unchanged	yes	K24, K25

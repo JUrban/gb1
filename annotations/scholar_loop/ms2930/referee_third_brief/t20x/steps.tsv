@@ -1,0 +1,22 @@
+The calculus	yes	pages 064 and 114	yes	yes
+Lemma, set-up (induction on i)	yes	the derivation G1..Gn	yes	yes
+Lemma case 1	yes	identical formula G -> (P -> G), detachment	yes	yes
+Lemma case 2	yes	P -> P is identical	yes	yes
+Lemma case 3	yes	the two earlier lines and an identical formula	yes	yes
+Lemma case 4	yes	P has no free variable, so substitution leaves it as it is	yes	yes
+Lemma case 5	yes	importation; variable not in U (given step) and not in P (P closed); exportation	yes	yes
+Lemma case 6	yes	exchange of antecedents; variable not in P -> U "by the condition on the given step"	no: that condition only keeps the variable out of U; that it is not in P needs the Lemma's hypothesis that P is closed, which is available but not named here	yes
+Lemma case 7	yes	importation or exchange, then the converse rule, which has no condition	yes	yes
+Lemma case 8	yes	renaming in the part G; renaming in P beforehand	yes	yes
+Theorem (=>)	yes	dropping the all-signs, the given derivation, binding, the Lemma for the closed clA; the same with A and B exchanged	yes	yes
+Theorem (<=)	yes	binding, detachment from the equivalence, dropping	yes	yes
+K01	yes	truth tables of the seven formulas	yes	no
+K02-K10	yes	built derivations, re-checked by the rules, for nine pairs	yes	no
+K11, K12	yes	comparison with r20.1 and r18.2 for sample formulas	yes	no
+K13	yes	countermodels in at most 2 things	yes	no
+K14	yes	400 random derivations lifted and re-checked	yes	no
+K15, K16	yes	open premises A(a) and A	yes	no
+K17	yes	one pair, countermodel in 1 thing	yes	no
+What rests on the argument alone	yes	the program has nameless bound variables	yes	no
+A limit of the claim "entbehren" (r15)	yes	Goedel's theorem and "known theorems"	yes	no
+Reading (r17.1)	not decided	shape of the letter compared with page 117, r19	yes	no

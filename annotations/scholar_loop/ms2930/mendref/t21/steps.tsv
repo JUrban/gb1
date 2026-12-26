@@ -1,0 +1,26 @@
+Outcome	yes	sections 1-5	yes
+1	yes	the common successor gives x = y; identity	yes
+2, head	yes	only predicates definable on the second stage	yes
+2.1	yes	W	yes
+2.2	yes	the definition of J (and, unnamed, step 1)	yes
+2.3	yes	definition of K; K(x,.) put for Z	yes
+2.4	yes	definitions of E and N	yes
+2.5	yes	induction on N; steps 3 and 2	yes, with an unnamed intermediate: K(u,w) and w==x give K(u,x), which follows from 3 and 2
+2.6 irreflexive	yes	step 5	yes
+2.6 transitive	yes	N is closed under K	no: also needs that K is transitive, available as step 3
+2.6 no last thing	yes	a Y-successor for x in N; a thing of E for x outside N	yes
+2.6 Y inside < on N	yes	nothing named (Y -> J -> K)	yes
+2, remark after 6: Dedekind's <	no	nothing named	no: needs that exactly one thing has no predecessor; y = x+2 gives 0<3 though 3 is not in the chain of 0; no proof uses the remark
+2, remark after 6: the completion is necessary	yes	example even x -> x+2, odd x fixed (K11)	yes
+3	yes	induction over finite sets; irreflexive, transitive	yes
+3, D2 and D2W	yes	sections 1 and 2	yes
+4	yes	countable choice of a sequence for each n	yes
+5, transfer	yes	Jech-Sochor, cited	yes
+5, first model	yes	exchange of two atoms; section 3	yes, but the case F empty is not named; it closes at once since successors of things outside F lie in F
+5, second model	yes	step 2; F determines 2 times F plus 1 pieces	yes
+5, third model	yes	invariance under exchanges outside F; F finite	yes
+5, W weakens the demand	yes	third model	yes
+6, x<y	yes	numbers 1, 0, 2, 0	yes
+6, y=x+1 and y=2x	yes	calculation; section 1	yes
+6, pairs	yes	a common successor puts x and y in one pair	yes
+Status	yes	the ink of 120 r14-r15 and 124 r17	yes

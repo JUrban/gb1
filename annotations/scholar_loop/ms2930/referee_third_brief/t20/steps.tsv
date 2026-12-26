@@ -1,0 +1,23 @@
+Calculus (rules)	yes	pages 064 and 114 (page 064 is not in the folder; the survey with these rules stands on page 063)	yes	yes
+Lemma, induction frame	yes	induction on the place i in the derivation	yes	yes
+Lemma 1	yes	G -> (P -> G) identical, detachment	yes	yes
+Lemma 2	yes	P -> P identical	yes	yes
+Lemma 3	yes	identical formula, induction hypothesis for both premises	yes	yes
+Lemma 4	yes	same substitution; P has no free variable	yes	yes
+Lemma 5	yes	importation, schema, exportation; variable not in U (proviso) and not in P (closed)	yes	yes
+Lemma 6	yes	exchange of antecedents, schema; variable not in U and not in P	yes	yes
+Lemma 7	yes	importation or exchange, then the converse rule, which has no proviso	yes	yes
+Lemma 8	yes	renaming in the part G; P renamed beforehand if signs clash	yes	yes
+Theorem (=>), dropping the all-signs	yes	(x)A(x) -> A(a); converse rule with derivable antecedent, detached	yes	yes
+Theorem (=>), derive B and bind to cl B	yes	hypothesis B from A; binding by the schema	yes	yes
+Theorem (=>), cl A -> cl B, converse, equivalence	yes	Lemma for the closed premises cl A and cl B	yes	yes
+Theorem (<=)	yes	binding, detachment with the equivalence, dropping	yes	yes
+K01	yes	truth tables	yes	no
+K02-K10	yes	program: lift, checker, way back	yes	no
+K11, K12	yes	comparison with r20.1 and r18.2 as read	yes	no
+K13	yes	countermodels in at most 2 things	yes	no
+K14	yes	400 random derivations, lifted and re-checked	yes	no
+K15, K16	yes	program refuses the step; countermodel or truth table	yes	no
+K17	yes	countermodel in one thing	yes	no
+Limit of 'entbehren' (r15)	yes	Goedel's theorem and 'known theorems'	no: Goedel's theorem gives only the underivability on the first stage; that B is derivable on the second needs also the truth definition by full comprehension (standard, not named)	no
+Reading r17.1	yes	shape of the letter; (y) closes it whatever its name	yes	no

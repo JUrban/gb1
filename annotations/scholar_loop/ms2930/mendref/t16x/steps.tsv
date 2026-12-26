@@ -1,0 +1,13 @@
+0	yes	F and G are the same formula; F ~ F (instance of A ~ A)	yes
+1	yes	the premise F ~ G; p. 63 r13, free letters t for a1..an, the premise being derived	yes
+2	yes	F1 ~ G1 (induction hypothesis for K1); p. 71 r11 and detachment	yes
+3	yes	F1 ~ G1; r09 twice; commutativity; transitivity	yes (the third link uses F2 ~ G2, the induction hypothesis for K2, which is available but not named; K1, K2 give formulas by p. 63 r20)
+4	yes	the same with r10	yes (as in 3, with commutativity of v; the case is really similar)
+5	yes	p. 65 r11, then cases 2 and 4, then back	yes
+6	yes	p. 65 r13, cases 5 and 3	yes
+7	yes	K[A], K[B] formulas (hypothesis), p. 63 r21, a new; induction hypothesis for K1(a); p. 63 r07, chain, schema for (x) r08-r10	yes (x, as everywhere there, standing for any bound letter)
+8	yes	first part of 7 with (Ex) in r21; induction hypothesis; p. 63 r07, chain, second schema r08-r10	yes (same remark)
+The propositional calculus alone (p. 65)	yes	equal values in give equal values out for each truth function; the same induction	yes
+Condition 1	yes	S = A, T = B (K13)	yes
+Condition 2	yes	(Ey)R(y,a) ~ (Ex)R(x,a) behind (x), refuted by two things (K14); p. 69 r26, p. 70 r02	yes
+Condition 3	yes	the implication behind (x) is refuted by two things (K16)	yes

@@ -1,0 +1,1 @@
+1 case (i): the sentences of T inside C are exactly H	mended	c_i->c_{i+1} in R and T generates R; 0 (path lemma): a path in T from c_i to c_{i+1}; (P): it uses only H; only one sentence of H starts at c_i, so it is the first step; thinning adds nothing	yes	K14, K15, K16

@@ -1,0 +1,22 @@
+Statement	yes	page 24 r05-r11; page 22 r02-r12 with the readings recorded at r05.1 and r12.1	yes: the statement of the page (rules as on page 23 r18: substitution, detachment)
+0	yes	I 1; distribution from I 2, I 3, I 4 (K01)	yes: X->X, also needed, comes from I 1 and I 2; I rechecked both derivations line by line
+1	yes	(nothing) substitutions carried back to the axioms	yes: standard; the calculus has only axioms, substitution and detachment
+2, the lists T(X)	yes	definition by induction on X	yes for formulas in ->, &, v, ~; no clause for a barred part put into an axiom of I-IV; the clause needed is given under "Sharper" (T(-X) = T(X)=>f0, f0 in P)
+2, T(X) = X for pure X	yes	induction on X	yes
+2, form c1..ck => p, p in P	yes	induction on X	yes: every clause keeps the last letter of a member or, for v, ends in p of P
+3 (a)	yes	deduction theorem (step 0)	yes: T(X->Y) is by definition the T(X)=>y
+3 (b)	yes	detachment, definition of T(X->Y)	yes
+3 (c)	yes	detachment from T(X)=>p, T(Y)=>p; step 0	yes: for every p in P, so for every member of T(XvY)
+3 (d), choice of p and d_p	yes	step 2: form of z; T(XvY) has d_p for every p in P	yes
+3 (d), T(X)=>p and T(Y)=>p	yes	T(X), T(X)=>z, c1..ck; step 0; likewise Y	yes: the case of Y is really the same
+3 (d), p and then z	yes	d_p, the two formulas just obtained; step 0	yes
+4, I 1-4	yes	(a), (b)	yes
+4, II 1, II 2, IV 1, IV 2	yes	the lists are parts of the list of the premise	yes, with (a), named at the head of the step, to pass to the implication
+4, II 3, IV 3	yes	the two lists put together	yes, with (a): T(X->Y&Z) is exactly T(X->Y) followed by T(X->Z)
+4, III 1, III 2	yes	(c)	yes, with (a)
+4, III 3	yes	(d)	yes, with (a) three times
+5	yes	(b); for the last line step 2 (T(F) = F)	yes, together with step 4 for the axiom lines
+Sharper: (d) with f0	yes	the form of step 2, f0 in P	yes
+Sharper: V 1, V 2 translated	yes	K04, K07	no: these are samples (99 formulas, 91 derivations); needed is one line by (a) and (b) (from T(X->Y), T(Y)=>f0, T(X) detach f0; for V 2 use T(X) twice), which the proof has available; not part of the page's statement
+Sharper: V 3 is needed	yes	the preceding claim; K09, K10	yes, once the preceding line is supplied
+Readings: r12.1 is B	yes	the ink; K11	yes: the overview of page 22 shows B; with C, A->C follows from IV and I

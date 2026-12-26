@@ -1,0 +1,27 @@
+Outcome	yes	definitions of page 107; cuts on a reader's list of four properties	no: also needs induction over numbers and that 0 has no elements (pages 104-105); for cuts the reader's list
+Step 1.1	yes	(a) has the only element a	no: one-to-one follows; (a) != 0 also needs that 0 has no element
+Step 1.2	yes	recursion theorem of page 106 with z=(y), z=y+b; proof in units/c26/proofs.md 2	yes (that proof itself uses induction and page 105)
+Step 1.3	yes	106 r15-r17: Z(x) is the least set with x closed under elements	yes
+Step 1.3 Z(0)	yes	{0} is closed and every such set contains 0	yes (0 has no element, as in 1.1)
+Step 1.3 Z(Sb)	yes	right side is closed and contains Sb; closed set with Sb contains b	yes
+Step 1.3 order	yes	the two equations for Z and r12: a<=b is a in Z(b)	yes
+Step 1.4	yes	definition on r13	yes
+K01 remark	yes	K01	yes for Z on the sets; no for the recursions: K01 compares Python arithmetic with itself
+Step 2	yes	nine equations; checker with truth tables, quantifiers, equality, induction	no: the nine equations alone do not give the 27 laws (model in J09); needs induction, which answer.md names as a checker rule but neither derives nor cites from a page
+F1-F3	yes	q(sm)=s(pn)=n(rq)=q(rn), cancel q != 0	yes (cancellation is among the 27 laws)
+F4-F6	yes	no reason given; arith laws and program	yes
+F7	yes	program (trichotomy of numbers)	yes
+F8	yes	program	yes
+F9-F11	yes	program	yes
+F12	yes	program; = of pairs is read off the components	yes
+F13-F16	yes	program; reader's definitions of sum and product	yes; program treats the first argument only (second by commutativity) and that sum and product are fractions is not said (true, J05)
+F17	yes	(1,1)~(0,0)~(2,1)	yes
+Cuts, the list	yes	a reader's list; page says only "vier Eigenschaften"	yes as an assumption
+C1	yes	(4), F5, (3)	yes
+C2	yes	F7; previous line C1 for y~x	yes (needs C1 and (3), both at hand)
+C3	yes	F4, F8, F10	no: property (2), not every fraction is in C, needs F7 (irreflexivity: the fraction itself is not below itself)
+C4	yes	nothing cited; program uses F4, F6, F7	no from the line before alone: needs F4, F6, F7, all proved above
+C5	yes	program; union of the family	yes
+C6	yes	four example sets	yes
+The ink	yes	K04 and the outline of r19	yes (K04 is a constant comparison; the exchange argument itself is right)
+What remains open	yes	reader's statement of limits	no: induction is not listed there

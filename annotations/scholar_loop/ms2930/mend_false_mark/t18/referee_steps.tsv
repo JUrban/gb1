@@ -1,0 +1,34 @@
+Step 1.1	yes	(a) has the only element a	yes
+Step 1.2	yes	recursion theorem of page 106 with z=(y) and z=y+b; its proof in proofs.md 2	yes
+Step 1.3 Z(0)	yes	definition of Z(x): {0} is such a set, each such set contains 0	yes
+Step 1.3 Z(Sb)	yes	definition of Z(x): closed set containing Sb; each such set includes Z(b)	yes
+Step 1.3 a<=0, a<=Sb	yes	the two equations for Z	yes
+Step 1.4	yes	definition of a<b, r13	yes
+Step 2, 27 laws of numbers	yes	program arith.py from the nine equations	yes (with induction, named as a rule of the checker; it stands on page 104)
+F1	yes	program	yes
+F2	yes	program	yes
+F3	yes	multiply by s and n, cancel q != 0	no: multiplying the two equations by s and n and then cancelling q also needs s != 0 and n != 0 (else the products no longer carry the equations); the step cites only q != 0
+F4	yes	program	yes
+F5	yes	program	yes
+F6	yes	program	yes
+F7	yes	program (trichotomy of numbers)	yes
+F8	yes	program	yes
+F9	yes	program	yes
+F10	yes	program	yes
+F11	yes	program	yes
+F12	yes	program	yes
+F13	yes	program	yes for the first summand; for both at once also: the sum commutes, its members are != 0, F3 (available)
+F14	yes	program	yes for the first summand; for both at once also: the sum commutes, F4-F6 (available)
+F15	yes	program	yes for the first factor; for both at once also: the product commutes, its members are != 0, F3 (available)
+F16	yes	program	yes for the first factor; for both at once also: the product commutes, F4-F6 (available)
+F17	yes	the example (1,1) ~ (0,0) ~ (2,1)	yes for the failure of transitivity
+F17, "so != 0 in r15 is needed"	yes	the same example	no: it excludes only (0,0); that the first member must be != 0 needs another reason, e.g. F10 (no least fraction)
+C1	yes	(4), F5, (3)	yes
+C2	yes	F7	no: also (3) for D, C1 for D and (3) for C (all available, used in the program)
+C3	yes	F4, F8, F10	no: property (2) also needs that the fraction is not below itself, F1 with F7 (available, used in the program)
+C4	yes	program	yes
+C4, equivalent fractions give the same cut	yes	C4 in both directions	yes (with F2)
+C5	yes	program (family K_i, i a number)	no: the program covers only families numbered by numbers; an arbitrary family needs its own argument, which is easy and given in report.md
+C6	yes	the four example sets, program	yes
+The ink, p and q exchanged	yes	(1,2) would lie below itself (K04)	yes
+The ink, "vier" in r19	yes	the sense: "vor" is impossible before "Eigenschaften"	yes

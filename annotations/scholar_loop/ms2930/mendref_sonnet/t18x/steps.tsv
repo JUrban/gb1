@@ -1,0 +1,31 @@
+What the page gives	yes	r03-r08, r12-r13, r15-r19 of page 107	yes
+Step 1.1	yes	S a = (a); (a) has the only element a (and 0 = empty set, page 104, not restated)	yes
+Step 1.2	yes	recursion theorem of page 106, proof taken from units/c26/proofs.md 2	yes
+Step 1.3	yes	definition of Z(x) as intersection of closed sets (106 r15-r17); existence of one closed set containing x is tacit (the set of numbers)	yes
+Step 1.4	yes	definition of a<b (r13)	yes
+Step 2	yes	the nine equations of Step 1 plus the checker's rules, among them induction	no: induction on the numbers is needed and is neither among the nine nor derived (J05 gives a model of the nine where 0+n=n fails); available from page 104 r19-r23 with separation
+F1	yes	program derivation	yes
+F2	yes	program derivation	yes
+F3	yes	ring laws and cancellation of q != 0	yes
+F4-F6	yes	program derivation	yes
+F7	yes	program derivation (trichotomy of numbers)	yes
+F8	yes	program derivation	yes
+F9-F11	yes	program derivation	yes
+F12	yes	program derivation	yes
+F13-F16	yes	program derivation of respect in the FIRST argument only	no: the second argument needs that sum and product of pairs are commutative (true at once from a+b=b+a, a.b=b.a)
+F17	yes	the pairs (1,1),(0,0),(2,1)	yes for non-transitivity; 'so != 0 is needed' is shown only against (0,0): with numerators 0 and second members != 0, ~ stays transitive
+C1	yes	(4), F5, (3)	yes
+C2	yes	F7	no: also (3) for D and C1 for D (so that no y in D has x<y or x~y) and (3) for C; all available and used by the program
+C3 (1)	yes	F10	yes
+C3 (2)	yes	F7 for u and u	yes
+C3 (3)	yes	F4	yes
+C3 (4)	yes	F8 (the middle pair has members != 0)	yes
+C4	yes	program derivation (F4, F6, F7)	yes
+C5 (1)	yes	F has a member K; (1) for K	yes
+C5 (2)	yes	(2) for D and K part of D	yes
+C5 (3)	yes	(3) for K	yes
+C5 (4)	yes	(4) for K	yes
+C5 bounds	yes	definition of the union	yes
+C6	yes	four example sets, derived by the program	yes
+The ink	yes	r16-r18 as read; sense decides 'vier'	yes
+What remains open	yes	honest list, but induction is missing from it	yes

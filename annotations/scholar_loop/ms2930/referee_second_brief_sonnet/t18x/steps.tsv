@@ -1,0 +1,25 @@
+Page	yes	rows r03-r08, r12, r13, r15-r19	yes
+1.1	yes	(a) has the only element a; 0 has no element	yes (page 104 also states (a)!=0 outright, not named here)
+1.2	yes	recursion theorem 106 r07-r12; proofs.md 2	yes
+1.3	yes	definition of Z(x), 106 r15-r17	yes
+1.4	yes	definition of a<b, r13	yes
+K01	yes	run of K01	no: K01 tests Z on sets; its recursions part only tests Python integer arithmetic
+Step2-checker	yes	kernel.py, arith.py: 27 laws from the nine formulas	yes, with induction as a rule of the checker; its source (page 104) is not named in answer.md
+F1-F3	yes	product chain, cancel q!=0; program	yes
+F4-F6	yes	program derivation	yes
+F7	yes	program derivation	yes
+F8	yes	program derivation	yes
+F9-F11	yes	program derivation	yes
+F12	yes	program derivation	yes
+F13-F16	yes	program derivation; definitions of sum and product are the reader's	yes (program varies first argument only; second by symmetry; closure not stated)
+F17	yes	(1,1)~(0,0)~(2,1)	yes (shows only that (0,0) must be excluded)
+C1	yes	F5 and property (3)	no: property (4) is needed, to get a member of C above the given one
+C2	yes	F7; cut properties	yes (uses C1 and (3) of D, not named)
+C3	yes	F4, F8, F10	no: irreflexivity (F7) is needed for property (2), not all fractions
+C4	yes	no reason in text; program derivation	yes
+C5	yes	no reason in text; program derivation	yes
+C6	yes	four example sets; program	yes
+Ink-r16-r18	yes	with p and q exchanged (1,2) lies below itself	yes
+Ink-r19	not decided	sense: vor makes no sense before Eigenschaften	yes (a reading, argued from sense)
+Open	yes	what is not settled	yes
+Table	yes	the outcomes above	yes, once C1 and C3 are mended

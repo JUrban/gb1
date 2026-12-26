@@ -1,0 +1,32 @@
+Step 1.1	yes	(a) has the only element a; 0 has none	yes	yes
+Step 1.2	yes	recursion theorem of page 106, proof in units/c26/proofs.md 2, with z=(y) and z=y+b	yes	yes
+Step 1.3 Z(0)={0}	yes	definition of Z(x) as intersection (106 r15-r17)	yes	yes
+Step 1.3 Z(Sb)=Z(b)+{Sb}	yes	the only element of Sb is b; Z(b) is closed, being an intersection of closed sets	yes	yes
+Step 1.3 a<=0, a<=Sb	yes	the two equations for Z and r12, r13	yes	yes
+Step 1.4	yes	definition r13	yes	yes
+K01	yes	computation on sets (b<7), recursions below 30	yes	no
+Step 2, 27 laws of numbers	yes	derivation by program from the nine equations and induction (page 104); 23 are in arith.py, 4 in fractions_cuts.py	yes	yes
+F1	yes	derivation K06	yes	yes
+F2	yes	derivation K07	yes	yes
+F3	yes	the chain of four equal products, cancelling q!=0	yes	yes
+F4	yes	derivation K09	yes	yes
+F5	yes	derivation K10	yes	yes
+F6	yes	derivation K11	yes	yes
+F7	yes	derivation K12	yes	yes
+F8	yes	derivation K13	yes	yes
+F9	yes	derivation K14	yes	yes
+F10	yes	derivation K15	yes	yes
+F11	yes	derivation K16	yes	yes
+F12	yes	derivation K17	yes	yes
+F13	yes	derivation K18; the definition of the sum is the reader's	yes	no
+F14	yes	derivation K19; the definition of the sum is the reader's	yes	no
+F15	yes	derivation K20; the definition of the product is the reader's	yes	no
+F16	yes	derivation K21; the definition of the product is the reader's	yes	no
+F17	yes	the triple (1,1), (0,0), (2,1)	yes	no
+C1	yes	(4), F5, (3); derivation K23	yes	yes
+C2	yes	F7, and that C and D are cuts: (3), and C1 for D, both used without being named; derivation K24	yes	yes
+C3	yes	derivation K25, with the bracket F4, F8, F10	yes (from the derivation; the bracket alone does not give property (2), for which x not< x is needed, from F7 with F1, available)	yes
+C4	yes	derivation K26 (F4, F6 one way, F7 the other); last sentence by F2	yes	yes
+C5	yes	derivation K27	yes	yes
+C6	yes	the four sets named; derivations K28-K31	yes	no
+The ink	yes	sense of r16-r19; K04 for p and q exchanged (photograph of the rows not in the folder)	yes	no

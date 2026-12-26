@@ -1,0 +1,26 @@
+The calculus	yes	pages 064 and 114	yes: the list is what the proof needs; but page 064 is held back and not in the folder, the survey available is page 063 (no renaming, no identity axioms there), so the attribution is loose
+Closed / cl	yes	definition	yes
+Lemma (statement)	yes	induction over the lines, cases 1-8	yes
+Lemma 1	yes	identical formula G -> (P -> G), detachment	yes
+Lemma 2	yes	P -> P identical	yes
+Lemma 3	yes	the named identical formula, induction lines, two detachments	yes
+Lemma 4	yes	P has no free variable; same substitution in P -> Gj	yes
+Lemma 5	yes	importation, variable not in U (rule) nor in P (closed), all-schema, exportation	yes
+Lemma 6	yes	exchange of antecedents, variable not in U nor in P, Eins-schema, exchange back	yes
+Lemma 7	yes	importation or exchange, then the page 114 rule; no condition on P	yes (undoing the importation or exchange afterwards is left implicit; a condition 'A not in the antecedent', if the page has one, is met because P is closed)
+Lemma 8	yes	renaming in the part G only	yes
+Theorem (=>)	yes	drop all-signs (basic formula (x)A(x) -> A(a); converse rule with derivable antecedent), given derivation, bind, lemma with closed cl A, both ways	yes
+Theorem (<=)	yes	bind to cl A, detach cl B from the equivalence, drop; likewise back	yes
+K01	yes	truth tables	yes
+K02-K10	yes	nine pairs, lifted derivations checked line by line, and back	yes
+K11, K12	yes	comparison with r20 and r18.2	yes, for the two chosen pairs, as stated
+K13	yes	countermodels in at most 2 things	yes
+K14	yes	400 random derivations lifted and re-checked	yes (the extra remark in the output, 79 results also true, is vacuous for 64 of them: premise false in 1 and 2 things)
+K15, K16	yes	open premise, forced lifting fails, countermodel	yes
+K17	yes	countermodel to the equivalence of the closures	no: the program does not test that A and A v not-A are not deductively equal; that needs the consistency of the calculus (A not derivable)
+K18, K19	yes	open premise, case 6 refused, countermodel	yes
+K20	yes	900 triples, case 6 alone	yes, within 1 and 2 things
+On my argument alone	yes	exhaustiveness, induction, case 8	yes
+A limit of 'entbehren'	yes	Goedel; Peano axioms with page 117 induction, sum and product as predicate symbols	no: the defining axioms of sum and product (recursion, existence, uniqueness) must be in A; page 117 gives only Sq and the text names none. With them it follows from known theorems. A side remark, not used by the proof
+Reading (r17.1)	not decided	shape of the last letter in the ink	not decided (a doubt, not used by the proof)
+Open: nothing	yes	the two directions above	yes

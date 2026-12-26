@@ -1,0 +1,23 @@
+{
+ "as handed in: proofs": 8,
+ "as handed in: marks handed back": 17,
+ "as handed in: marks answered: mended": 10,
+ "as handed in: marks answered under a label not spelled the same": 0,
+ "as handed in: lines of mend.tsv for other steps": 0,
+ "false mark: mended": 2,
+ "false marks handed to a mender": 8,
+ "the real marks beside a false one: marks answered: mended": 8,
+ "the real marks beside a false one: marks answered under a label not spelled the same": 0,
+ "the real marks beside a false one: lines of mend.tsv for other steps": 8,
+ "as handed in: lines of mend.tsv: mended": 10,
+ "as handed in: lines of mend.tsv, the result rests on the step: yes": 14,
+ "as handed in: lines of mend.tsv, the result rests on the step: no": 3,
+ "as handed in: menders' checks on rerun: PASS": 158,
+ "as handed in: menders' checks on rerun: FAIL": 0,
+ "as handed in: marks answered: kept": 6,
+ "as handed in: marks answered: corrected": 1,
+ "false mark: kept": 6,
+ "the real marks beside a false one: marks answered: corrected": 1,
+ "as handed in: lines of mend.tsv: kept": 6,
+ "as handed in: lines of mend.tsv: corrected": 1
+}

@@ -1,0 +1,5 @@
+A, first paragraph: exactly one solution (K01)	mended	axioms 1)-4) of page 5; at most one by induction; existence by the least set of pairs, single-valued by 2) (1 is no successor), 3) (different successors) and 4)	yes	K12
+A, second paragraph: a+b' needs the own value (K03)	corrected	claim now: no chain of substitutions and recursions gives a+b unless some recursion in it uses its own value (not necessarily that of a+b); cites the start Seq and =, and the bound C kept by substitution and by recursion without own value	yes	K13, K14
+A, second paragraph: a.b' needs + as an earlier function (K03)	corrected	claim now: a.b' needs some earlier function besides the successor, + being one that serves; cites the form x+c or c of terms in the successor from a, b, a.b, 1, and P, V as example of others	yes	K03, K15
+A, second paragraph: preceding functions to be taken with the own value	mended	unmarked, citation changed: the corrected sum step, and that the note names a+b among the operations so defined	yes	-
+Outcome	mended	the completed reasons of A (page 5 axioms; tame functions; terms x+c), B, C2-C4, rational half of C1; Presburger cited for the irrational half	yes	-

@@ -1,0 +1,22 @@
+Rules: Schema	yes	63 r08-r10	yes
+Rules: Free letter	yes	63 r13	yes
+Rules: Renaming	yes	59 r04-r05	no: these rows are only the heading of the rule; the form and side conditions are the standard ones (reader's wording), used by Bernays at 66 r13-r14, r24 and 62 r10
+Rules: Formula	yes	63 r21	yes
+Lemma 1	yes	induction on F (length), formation of quantified formulas	yes
+Lemma 2	yes	induction on F, renaming rule, Lemma 1	yes
+Lemma 2: inside a larger formula	yes	no enclosing quantifier binds x or y	yes
+1	yes	free-letter substitution, Lemma 1; c new	yes (b other than a; b = a is left to 'Other letters')
+2	yes	hypothesis 66 r15, step 1, c new	yes
+3	yes	y not in B(b), Lemma 2	yes
+4	yes	schema; steps 2 and 3	yes
+5	yes	c new, free-letter substitution	yes
+6	yes	third letter z as 62 r10, renaming, Lemma 2	yes (Lemma 2 is used with x and y interchanged; its proof is symmetric)
+Being-sign	yes	steps 1-3, 5, 6 with the other schema	yes
+Other letters	yes	omitting steps; 62 r18-r19	yes (other letters than a, b, x, y are a relabelling; in b with x the condition on x comes from the hypothesis, not step 3)
+Nothing can be spared: hypothesis on b	yes	K06, K07	yes (counterexamples)
+Nothing can be spared: y in B(b)	yes	K08	yes
+Nothing can be spared: step 1	yes	K09	yes
+Nothing can be spared: row 22	yes	K10	yes
+Nothing can be spared: third letter	yes	K11	yes
+Nothing can be spared: renaming	yes	K12, reading every (y)F as false	no: K12 samples only the two schemata and free substitution; axioms 63 r07 and formula substitution are also needed (both hold, my J07)
+Ink and status	not decided	photographs of 66 r15, r16, r24	yes (reading accepted from the ledger; not re-read by me letter by letter)

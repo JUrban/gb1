@@ -1,0 +1,31 @@
+Statement (rule, closed, axiom system, independent)	yes	r05-r10 of page 31; "independent" said to be added (K13)	yes
+0, derivable = path	yes	induction	yes (also when a->a may not be written: shorten the path to one without repeated elements)
+0, classes and (i)	yes	definition of [a], R closed	yes
+0, (ii) without (i): further element lies outside {a,b}	yes	(i) fails	yes
+(P)	yes	otherwise the outside element would belong to the class (R closed, S part of R)	yes
+0, thinning to an independent system	yes	R finite	yes
+1(i), R with H inside C generates R	yes	H is a cycle through all of C	yes
+1(i), paths between elements of C use only H	yes	(P), and only H was left inside C	yes
+1(i), a path in T leads from c_i to c_{i+1}, all in H	yes	c_i->c_{i+1} in R, T generates R, 0, the line before	yes
+1(i), the path begins with c_i->c_{i+1}, so this is in T	yes	only one sentence of H starts at c_i	yes
+1(i), T inside C is exactly H; H' likewise	yes	the line before, and thinning adds nothing	yes (H' is again a cycle through all of C)
+1(i), H differs from H', so T differs from T'	yes	m >= 3	yes
+1(ii), a->c or b->c in R, then both	yes	a->b, b->a, R closed	yes
+1(ii), dropping all b->d still generates R	yes	b->a, a->d	yes (a->d is in R by the line before, with d for c, and is not dropped)
+1(ii), T has a sentence from a to the outside, none from b	yes	a path from a to c must leave the class; those from b were dropped	yes
+1(ii), T' by exchange, T' differs from T	yes	symmetry of a and b	yes
+1(ii), link into the class: reverse all arrows	yes	duality	yes (the rule, closure, classes and independence are unchanged by reversal)
+2, classes of one or two, a two-element class unlinked	yes	(i) and (ii) fail	yes
+2, S contains (alpha)	yes	a path from a to b stays in {a,b}	yes
+2, S contains (beta)	yes	a path from a to a stays in [a] = {a}	yes
+2, S contains (gamma)	yes	first step x->z, z different from x; if z is not y, z lies between	yes (the rest of the path gives z->y in R)
+2, M gives a->a, b->b in a two-element class	yes	(alpha)	yes
+2, induction: z between is alone in its class	yes	z has links	yes (a two-element class has none to the outside)
+2, induction: w between x and z is between x and y	yes	w->z->y; w = y would put y and z in one class	yes
+2, induction: fewer elements between, likewise for z and y	yes	z is between x and y but not between x and z	yes (the second half is the mirror image: w = x would put x and z in one class)
+2, induction: M yields x->y	yes	induction hypothesis for x->z and z->y	yes
+2, M is independent	yes	every axiom system contains M; M generates R	yes
+2, S = M	yes	S contains M; a further member is derivable from M	yes
+Remark: a->a not counted, delete (beta)	yes	none given	yes (0 holds in this form too; J02, J06)
+Page's sentence, n = 2 allowed	yes	K10; part 2	yes
+Page's sentence, n >= 3 demanded	yes	part 1; K11	yes, with the a_i taken as different, as in (i); if repetitions count, a,b,a,b is a cycle with n = 4 and the sufficient half fails instead

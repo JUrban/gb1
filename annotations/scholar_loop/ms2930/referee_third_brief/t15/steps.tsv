@@ -1,0 +1,26 @@
+0, path lemma	yes	induction on the derivation; the Kettenschluss	yes	yes
+0, (i) = some class has 3 or more elements	yes	definition of class; R closed	yes	yes
+0, further element in (ii) lies outside {a,b}	yes	(i) fails	yes	yes
+0, (P)	yes	definition of class; R closed	yes	yes
+0, thinning to an independent system	yes	R finite	yes	yes
+1 (i), R with the class replaced by H generates R	yes	H is a cycle through the whole class (line before)	yes	yes
+1 (i), sentences of T inside C are exactly H	yes	(P); H without one arrow does not join its ends	yes	yes
+1 (i), T differs from T'	yes	m >= 3, so H differs from H'	yes	yes
+1 (ii), if a->c or b->c then both	yes	R closed, a<->b	yes	yes
+1 (ii), dropped sentences are recovered	yes	b->a, a->d (a->d in R by the line before)	yes	yes
+1 (ii), T has a sentence from a to the outside, none from b	yes	a path from a to c must leave the class	yes	yes
+1 (ii), exchange gives T' differing from T	yes	symmetry of a and b; line before	yes	yes
+1 (ii), link into the class	yes	reversal of all arrows (rule and condition are symmetric)	yes	yes
+2, classes have one or two elements, pairs have no outside link	yes	neither (i) nor (ii)	yes	yes
+2 (alpha), a->b in every S	yes	path stays in {a,b}	yes	yes
+2 (beta), a->a in every S	yes	path stays in [a] = {a}, by (P)	yes	yes
+2 (gamma), x->y in every S	yes	first step of a path without z->z; nothing between	yes	yes
+2, M generates: loops of a two-element class	yes	(alpha)	yes	yes
+2, M generates: count 0	yes	(gamma)	yes	yes
+2, M generates: z is alone in its class	yes	z has links; pairs have no outside link	yes	yes
+2, M generates: fewer elements between x,z and z,y	yes	w->z->y; z alone in its class; z not between x and z	yes	yes
+2, M generates: x->y	yes	induction hypothesis for x->z and z->y	yes	yes
+2, conclusion: M independent, S = M	yes	every axiom system contains M; M generates R	yes	yes
+2, remark: a->a not counted, delete (beta)	yes	the proof before it	yes	no
+The page's sentence, n = 2 allowed	yes	K10; part 2 and K12	yes	no
+The page's sentence, n >= 3 demanded	yes	part 1; K11	yes	no

@@ -1,0 +1,3 @@
+1.6	mended	F with C:=B, R:=B, P:=A, Q:=t; K and S (steps 3, 5); A->t now from t->(A->t), a case of K, with the theorem t detached	yes	K21
+2.8	mended	cases of 5 (pi of A/B, not-not-A, A, not-A); rule (i) of 1; from 6 the swap, X->Y, X->Z and the chain rule; each formula written out	yes	K22, K23
+4(a)	corrected	K and S, with "derivation from premises" now defined: premises, theorems, detachment along Y->Z only (no substitution in premises; of Nicod's rule only the case Y, Y/(Z/Z)); (b)-(d) use only such derivations and go through unchanged	yes	K24, K25, K26

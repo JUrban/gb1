@@ -1,0 +1,1 @@
+stands, with a gap	85	2.5	yes	0	14	Both formulas do yield every identical formula, but section 2 step 5 calls (Sigma_1/pi)/pi a case of 3 for a Sigma_1 left arbitrary in step 4, which is false; it needs the unnamed choice Sigma_1 := (E/D)/((D/E)/(D/E)), with which the proof closes.

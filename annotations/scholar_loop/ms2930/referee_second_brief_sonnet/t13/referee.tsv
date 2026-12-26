@@ -1,0 +1,1 @@
+stands, with a gap	96	2.4	yes	0	15	The completeness result is right for all four systems (all proofs of K, S, N replayed), but step 2.4 prints a formula that is not identical (its Sigma must be Sigma with A:=A/(B/C), B:=Sigma1, as the program does), and the deduction theorem 4.a omits its condition on substitution.

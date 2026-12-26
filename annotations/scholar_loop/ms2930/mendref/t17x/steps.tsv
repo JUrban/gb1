@@ -1,0 +1,15 @@
+Rules used	yes	63 r08-r10, r13, r21; 59 r04-r05	yes
+Lemma 1	yes	induction on F; G(e) with a new free e	yes
+Lemma 2, atom	yes	x is bound, so not in a formula without quantifier	yes
+Lemma 2, connective	yes	induction hypothesis for each part	yes
+Lemma 2, Qw G(w), w≠x	yes	y not in F, so w≠y; induction hypothesis for G(e); w put back	yes
+Lemma 2, Qx G(x)	yes	formula concept (x not again in G); y not in F	yes
+Lemma 2, inside a larger formula	yes	no enclosing quantifier binds x or y	yes
+1	yes	66 r16, r18; Lemma 1; c new	yes
+2	yes	hypothesis of the theorem (66 r15); step 1; c new, so not b	yes
+3	yes	y not in 𝔅(b); Lemma 2	yes
+4	yes	schema; steps 2 and 3	yes
+5	yes	62 r15; c new	yes
+6	yes	62 r15-r16; z new; Lemma 2 with x absent; y then absent	yes
+Being-sign	yes	same steps, other schema; 1-3, 5, 6 independent of side and quantifier	yes
+Other letters	yes	62 r18-r19; steps 1, 2, 4, 5 or 3, 4, 6	yes

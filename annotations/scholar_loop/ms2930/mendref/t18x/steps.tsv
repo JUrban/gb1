@@ -1,0 +1,29 @@
+Step 1.1	yes	(a) has the only element a	yes
+Step 1.2	yes	recursion theorem of page 106 with z = (y) and z = y + b; proof in proofs.md 2	yes
+Step 1.3, Z(0) = {0}	yes	{0} is a closed set containing 0; each such set contains 0	yes
+Step 1.3, Z(Sb) = Z(b) + {Sb}	yes	the only element of Sb is b, in Z(b); a closed set with Sb contains b	yes (that Z(b) is itself closed is unsaid, immediate from its definition as an intersection)
+Step 1.3, a <= 0 and a <= Sb	yes	the two equations for Z	yes
+Step 1.4	yes	definition r13	yes
+Step 2 (27 laws of numbers)	yes	"from the nine equations", by program	no: complete induction is also needed; it is a rule of the program and stands on page 104 r19-r23, so it is available, but it is not listed among the premises
+F1-F2	yes	program (K06, K07)	yes
+F3	yes	chain of products, cancel q != 0	yes
+F4-F6	yes	program (K09-K11)	yes
+F7	yes	program (K12)	yes
+F8	yes	program (K13)	yes
+F9-F11	yes	program (K14-K16)	yes
+F12	yes	program (K17)	yes
+F13-F16	yes	program (K18-K21); reader's own sum and product	yes
+F17	yes	(1,1)~(0,0)~(2,1)	yes for "the condition cannot simply be dropped"; for transitivity alone excluding (0,0) is enough
+C1	yes	(4), F5, (3)	yes
+C2	yes	x in C, not in D; F7	no: also (3) for D (no x < y), C1 for D (no x ~ y) and (3) for C (y in C); all available, C1 stands just above
+C3 (1)	yes	F10	yes
+C3 (2)	yes	F7 for u and u	yes
+C3 (3)	yes	F4	yes
+C3 (4)	yes	F8	yes
+C4	yes	program (K26); "so" for equivalent fractions	yes (the last sentence also uses F2)
+C5 (1)	yes	family not empty, (1) for K	yes
+C5 (2)	yes	(2) for D, K part of D	yes
+C5 (3)	yes	(3) for K	yes
+C5 (4)	yes	(4) for K	yes
+C5 upper bound, least	yes	definition of U	yes
+C6	yes	four named sets; program (K28-K31)	yes

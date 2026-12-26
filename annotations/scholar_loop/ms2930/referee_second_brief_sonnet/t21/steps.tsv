@@ -1,0 +1,20 @@
+Statement (D1, D2, D2W)	yes	p.120 r10-r15, p.124 r10-r17	yes
+Outcome	yes	sections 1-5	yes
+1	yes	one-oneness, identity	yes
+2.1	yes	W, both ways round	yes
+2.2	yes	definition of J, step 1	yes
+2.3	yes	definition of K as least closed property	yes
+2.4	yes	definitions of E, N (closure under J understood)	yes
+2.5	yes	induction, steps 2 and 3	yes (K(u,w), w equivalent to x, needs K unchanged in its second place; it follows from 3 and J-invariance; program step K5)
+2.6	yes	step 5, N closed under K, totality, a thing without predecessor	yes
+2, remark on the footnote (one-one Y)	no	comparison with Dedekind's "<"	no: true only with one thing without predecessor; with two, E is one class, J differs from Y and chains are interleaved (J04). Side remark, nothing rests on it
+2, remark on even/odd (K11)	yes	K11	yes
+3	yes	induction over finite sets, irreflexivity, transitivity; steps 1-2	yes
+4	yes	countable choice	yes
+5, method	yes	finite-support permutation models; Jech-Sochor	yes (transfer is cited, not proved; standard)
+5, not finite but not D1	yes	all permutations, transposition, section 3	yes
+5, D1 but not D2W	yes	ordered atoms, layers L_n, step 2	yes (closure of each L_n under equivalence, from J-invariance, is left unsaid)
+5, D2W but not D2	yes	pairs of atoms, support made of whole pairs	yes
+5, W weakens the demand	yes	the three models	yes
+6	yes	Presburger decision, K07-K11	yes for the claim (K08 tests transitivity for x+1 only; K10 takes the order as given by hand)
+Status	yes	sections 1-6	yes

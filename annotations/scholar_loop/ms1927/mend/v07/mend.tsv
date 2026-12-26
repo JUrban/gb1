@@ -1,0 +1,8 @@
+1, If it ends, all is right	mended	adds the equality axioms: At and Au are Ka and Kb of an axiom, so by the definition of one quantifier they have the same lists; cases t, u of different or of the same value; and the quantifier-free axioms	no	K14
+2, Is E2 the first?	corrected	old claim false and taken out (K09 no longer cited); now: no, E6 with one rule and one quantifier axiom does not end; cites the three valuations against finer identities, the definition of the lists, and "It ends if there is no circle" for minimality	no	K15, K16, K17
+3, Lemma 1, all cases covered	mended	the rules of the calculus; tree of 87-88, 91 r11-r12; putting in moved up to the starting formulas with new eigenvariables; renamed bound variables count as the same formula	yes	K18
+3, Lemma 2, choice of c	mended	n and c run over the constants that have a line S or K in D; none has one: D is of kind N only	yes	K19
+3, Lemma 2, 1	mended	choice of n as highest rank of all lines S, K; D0 has no line of c; B has lower rank than (Ex)B	yes	K19
+3, Lemma 2, 3	mended	step 1 (not step 2) and: B(c) gives every B(ti) -> B(c); c is not in B	yes	K20
+3, Lemma 2, 5	mended	choice of c (inside no other of rank n that has a line); the number counts constants that have a line	yes	K21
+4, Induction	struck	the sentence on Goedel's second theorem is taken out; what stays is that Lemma 1 has no case for the induction schema	no	-

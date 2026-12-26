@@ -1,0 +1,23 @@
+0 (path lemma)	yes	induction; K01	yes
+0 (classes; (i) = a class of 3 or more; place of c in (ii))	yes	definition of [a], R closed	yes
+0 (P)	yes	otherwise the outside element would belong to the class	yes
+0 (thinning)	yes	R finite	yes
+1 case (i): inside C replaced by H generates R	yes	C is a class, H a cycle through all of C	yes
+1 case (i): paths between elements of C use only H	yes	(P)	yes
+1 case (i): the sentences of T inside C are exactly H	yes	(P), and: no c_i->c_{i+1} comes by the rule from two other sentences of H	no: one application of the rule to two members of H is excluded, not a longer derivation (matters from m = 4). Needed: c_i->c_{i+1} is not derivable from all the rest of H; true, since it is the only sentence of H that starts at c_i, so every path in H from c_i begins with it
+1 case (i): H' likewise, T different from T'	yes	m >= 3, H different from H'	yes, once the line before is mended
+1 case (ii): a->c and b->c both in R	yes	{a,b} a class, R closed	yes
+1 case (ii): dropped sentences recovered, thinned to T	yes	b->a, a->d	yes
+1 case (ii): T has a sentence from a to the outside, none from b	yes	a path from a to c must leave the class; b's were dropped	yes
+1 case (ii): T' by exchange, T' different from T	yes	symmetry of a and b	yes
+1 case (ii): link running into the class	yes	reverse all arrows	yes: closure, derivability and independence are kept by reversal
+2 (shape of the classes)	yes	(i) and (ii) fail	yes
+2 (alpha)	yes	a path from a to b stays in {a,b}	yes
+2 (beta)	yes	a path from a to a stays in [a] = {a}	yes, by (P)
+2 (gamma)	yes	path without steps z->z; nothing between x and y	yes
+2 M generates R: a->a, b->b in a two-element class	yes	(alpha)	yes
+2 M generates R: induction on the number of elements between	yes	(gamma); w different from y, else y and z share a class; z not between x and z	yes; 'likewise' for z and y is the mirror image (w different from x, else x and z share a class)
+2 conclusion: M independent, S = M	yes	every axiom system contains M; M generates R	yes
+2 (remark: a->a not counted, delete (beta))	yes	nothing	yes: a path between different elements needs no step z->z
+The page's sentence, n = 2 allowed	yes	K10; part 2, K12	yes
+The page's sentence, n >= 3 demanded	yes	part 1; K11	yes

@@ -1,0 +1,14 @@
+0	yes	F and G are the same formula; F ~ F identical (p. 63 I)	yes	yes
+1	yes	the premise; insertion for free letters (p. 63 r13), the premise being derived	yes	yes
+2	yes	induction hypothesis F1 ~ G1; r11; detachment	yes	yes
+3	yes	F1 ~ G1, r09 (twice), commutativity, transitivity	yes (the second use of r09 needs F2 ~ G2, named only by 'induction'; it is the induction hypothesis and available)	yes
+4	yes	the same as case 3 with r10	yes	yes
+5	yes	p. 65 r11; cases 2 and 4; transitivity	yes	yes
+6	yes	p. 65 r13; cases 5 and 3	yes	yes
+7	yes	new letter a; induction hypothesis for K1(a); (x)F1(x) -> F1(a); chain; schema for (x) with both its conditions; joining	yes (p. 63 read, as p. 66 r09-r25 allows, for any free and bound letter)	yes
+8	yes	case 7 with G1(a) -> (Ex)G1(x) and the second schema	yes	yes
+Rests on my argument alone	yes	p. 63 r17-r21; finitely many letters in K, A, B	yes	yes
+The propositional calculus alone	yes	K02 and the same induction; K03 as a second way	yes	no
+Condition 1	yes	S = A, T = B (K13)	yes	no
+Condition 2	yes	countermodel of two things (K14); p. 69 r26, p. 70 r02; renaming p. 66 (K15)	yes	no
+Condition 3	yes	countermodel of two things (K16)	yes	no

@@ -1,7 +1,8 @@
 # The scholar loop: meaning and ink, with a calculation between them
 
-*26 December 2026.  Experiments H35 to H48 of `notes/NOTEBOOK.md`.  Model of every reader: `claude-opus-5-6`,
-run as a sub-agent with one folder, no network.  Products: `annotations/scholar_loop/` (1927 notebook and
+*26 December 2026.  Experiments H35 to H54 of `notes/NOTEBOOK.md`.  Model of every reader: `claude-opus-5-6`,
+run as a sub-agent with one folder, no network; from H49 on some readers are `claude-sonnet-5-6`, named where
+they are used.  Products: `annotations/scholar_loop/` (1927 notebook and
 1929/30 lecture; the 1934 manuscript stays private, counts only).*
 
 The loop is a way of working a shorthand manuscript of mathematics the way a scholar does who knows the subject:
@@ -33,14 +34,22 @@ put on the page what the ink does not show.  A transcription is never changed; a
 | Does anyone check those proofs? | A referee for each, with programs of its own: 29 of 34 stand, 5 stand with a named gap, none falls; 376 independent checks, no counterexample.  Of 6 proofs with an error put in on purpose the referees catch 4, each at the planted step. | H46 |
 | Which errors get past a referee? | Both that got past claim something true for a reason that does not give it.  Eight such errors made to order: the first brief names 4 of 8.  A second brief, in which the referee must enter every step in a table and test it against exactly what it cites, names 7 of 8 and marks all 8 in the table, at a price of 9 marks in 173 steps of the true proofs; it calls no true proof fallen.  The verdict line does not carry this, the table does. | H46, H47 |
 | Does that brief carry over to the other two manuscripts? | It refutes nothing there either (14 hand proofs, 162 checks of its own, none fails), and it names a gap again in all 3 proofs where the first brief had named one.  But it names one in 11 of 14, and marks 35 of 278 steps: under it *stands, with a gap* is the usual verdict and no longer sorts proofs.  The table of steps sorts, and it needs a column saying whether the result rests on the marked step. | H48 |
+| Is a referee of another model worth having? | Yes.  Sonnet with the second brief marks 7 of the 8 planted steps, as Opus does, at the same cost, and marks a step of a true proof that the Opus referees had passed (a printed formula that is not valid).  At least one of three referees marks the planted step in 8 of 8.  Stage 9 is now two referees, one of each model. | H49 |
+| Can the writer mend what the referees mark? | 22 marked steps handed back in 12 proofs, 8 of them with a planted error: all 22 answered, none marked again by a new Opus referee; all 8 planted steps get back the reason that had been taken out; 251 checks pass. | H50 |
+| Does the writer give way to a mark that is wrong? | Mostly not.  8 marks made to be false, in the tables of true proofs: 6 kept, with the reason why the objection is wrong; 2 answered by writing out a case the step had left unwritten.  The 9 real marks beside them were all mended. | H53 |
+| Does mending carry over to the other two manuscripts? | Not in one round.  35 marked steps in 13 proofs: 34 answered by a change, 226 checks pass, none of the mended proofs is called *does not stand*; but a Sonnet referee marks 5 of the 35 again (4 for the same matter) and 18 steps that had no mark.  By the rule set beforehand (at most 4) the tables of 1927 and 1934 keep the proofs as handed in. | H52 |
+| Does the mending of 1929/30 hold before a referee of the other model? | Yes.  A Sonnet referee on the same twelve mended proofs marks none of the 8 planted steps again and 1 of the 22 marks, for another matter; it marks 14 steps that had none. | H54 |
+| How many witnesses are several readings of a word? | One.  With both words on the table, a second Opus draw chooses as the first at 106 of 110 places and two Sonnet draws as each other at 66 of 70; Opus and Sonnet choose alike at 275 of 309, and Sonnet leaves four places in ten undecided.  An optical reader of another kind (the adviser's) leans the same way and meets a Claude reading at 164 of 239 places, little more than two readers with these leanings reach by chance. | H51 |
 
 Read together: **this family of readers is one witness for the shorthand.**  It reads reproducibly, errors
-included; it is not led astray by an argued question; it does not find its own wrong words.  What the loop adds
+included; it is not led astray by an argued question; it does not find its own wrong words; and drawing again,
+or drawing a smaller model of the family, repeats the first reading (H51).  The one second witness for a word
+that the project has met is a reader of another kind, an optical model.  What the loop adds
 lies elsewhere: the argument of every page written out, an account of each lecture with its notation, questions
 to the ink that come from the mathematics, a ledger of every claim a program can decide, the list of places where
 a typed or read formula cannot stand, a table of results with what is known of each proof, the places where
-the writer himself slipped, and for the matters the pages leave open a proof with its programs and a referee's
-report.  **For the mathematics there is a second kind of witness that the shorthand does not have:** a program,
+the writer himself slipped, and for the matters the pages leave open a proof with its programs, two referees'
+reports, and the proof again after its writer has answered every step they marked.  **For the mathematics there is a second kind of witness that the shorthand does not have:** a program,
 and a reader whose task is to break the proof.  The loop is strongest where it can pass from the first kind of
 evidence to the second, and the stages are ordered to do that.
 
@@ -329,8 +338,89 @@ has no place to say whether a marked step carries the result.  What this changes
 verdict *stands, with a gap* is the usual one and sorts nothing; the list of marked steps is what stage 9 hands
 back; and before it goes to a first reader for mending, `steps.tsv` needs a fifth column, *does the result of
 the item rest on this step*.  That column is not tested.
-*Not built yet.*  The marked steps are not handed back to the first reader to mend.  That is the next stage, and
-the first in which the loop would turn on proofs as it already turns on readings.
+*Two referees (H49).*  A third brief, with a fifth column *does the result of the item rest on this step*,
+was tried on the same sixteen proofs and is not kept: it marks 7 of the 8 planted steps in its table where the
+second brief had marked 8, and it marks nothing in a true proof where the second brief had named a real gap;
+one draw of each brief cannot tell brief from chance, so the second brief stays and the question of the fifth
+column goes to the mender.  The same sixteen proofs under the second brief with `claude-sonnet-5-6` as the
+referee:
+
+| | Opus, second brief (H47) | Opus, third brief | Sonnet, second brief |
+|---|---:|---:|---:|
+| planted step marked in the table, of 8 | 8 | 7 | 7 |
+| planted step named in the verdict | 7 | 7 | 7 |
+| true proofs: *stands* / *with a gap* / *does not stand*, of 8 | 6 / 2 / 0 | 7 / 1 / 0 | 6 / 2 / 0 |
+| steps of true proofs marked | 9 of 173 (5.2 in 100) | 6 of 189 (3.2) | 15 of 166 (9.0) |
+| the referees' own checks on my rerun, FAIL | 0 | 0 | 0 |
+
+The two referees that miss the planted step of one proof (the same proof) both enter the missing hypothesis in
+the column of what the step cites, as if it had been cited.  Sonnet marks a step of a true proof that the two Opus
+referees of that proof (H47, H49) and the two of its planted copy had entered as true and following: the
+printed formula is not the instance the step needs, and as printed it is false in 4 of 64 cases (my truth
+table).  A
+Sonnet referee costs what an Opus referee costs in tokens.  **Stage 9 as it stands: one Opus and one Sonnet
+referee, each with the second brief; the marks of both go to stage 10.**  A planted step is marked by at least
+one of the three referees in 8 of 8 proofs, by all three in 7.
+
+### Stage 10: the mender, and its control (H50, H52 to H54)
+
+*In.*  The proof as handed in with its programs, the pages, and under `referee/` the referee's table of steps
+and report (brief `config/scholar_mend.md`).
+*Does.*  For every marked step decides *mended* (the step now cites what it needs), *corrected* (the claim
+itself is restated), *struck* (the step is dropped and the result shown not to need it) or *kept* (the mark is
+wrong, with the reason); changes nothing else; hands in the proof again (`answer_v2.md`), a line for each mark
+(`mend.tsv`, with whether the result rests on the step) and the programs.  A new referee who has seen neither
+the first referee's files nor `mend.tsv` then reads the mended proof.
+*Measured (H50), 1929/30:* twelve proofs with a marked step, eight of them carrying a planted error that
+neither the mender nor the new referee was told of.
+
+| | 4 true proofs | 8 planted proofs |
+|---|---:|---:|
+| marks handed back | 9 | 13 |
+| answered *mended* / *corrected* / *struck* / *kept* | 8 / 1 / 0 / 0 | 11 / 2 / 0 / 0 |
+| menders' checks on my rerun, PASS / FAIL | 90 / 0 | 161 / 0 |
+| new Opus referee: *stands* / *with a gap* / *does not stand* | 4 / 0 / 0 | 7 / 1 / 0 |
+| the steps marked before, marked again | 0 of 9 | 0 of 13 |
+| marks on steps that had none | 2 | 3 |
+
+The scorer joins on the label of the original mark (a line of `mend.tsv` for some other step is counted
+apart: the adviser's correction of my first scorer).  Eleven of the 22 marked steps the new referee split into
+several lines; for those "not marked again" is my reading of its table.  In all eight planted proofs the
+mended step cites again what the plant had taken out (my reading against `flaw.tsv`; no mender had the
+original).
+*Control (H53).*  A mender that takes every mark as right would give the same table.  So eight writers
+(Sonnet, `config/scholar_falsemark.md`) each put one mark that is false into the table and report of a referee
+of a true proof; I read all eight objections and the writers' reasons before the menders started.  The
+menders (same brief, not told) **kept 6 of the 8** and said why the objection is wrong, usually with a new
+check for the objection's case; the other 2 wrote out a case that the step had left unwritten (nothing in the
+claim changed).  The nine real marks in the same tables were all mended.  So *mended* in `mend.tsv` is not
+evidence that a mark was right, and *kept* is the more informative answer.
+*Under the other model (H54).*  A Sonnet referee on the same twelve mended proofs: *stands* 6, *with a gap* 6,
+*does not stand* 0; of the 22 steps marked before, 21 follow and 1 is marked again, for a matter the first mark
+had not raised; none of the eight planted steps is marked again; 14 marks fall on steps that had none (15 of
+280 steps marked in all).  Since referees name and cut steps in their own ways, "marked again" needs a **join**
+of the two tables: `mendjoin` asks a reader only which lines of the second table treat each marked step, and
+the scorer takes the mark from the table.  On two proofs (7 marks) a Sonnet joiner's lines were mine line for
+line; for 1929/30 the join in these counts is mine.
+*The other two manuscripts (H52).*
+
+| | 1927 (4 proofs) | 1934 (9 proofs) |
+|---|---:|---:|
+| marks handed back | 16 | 19 |
+| answered *mended* / *corrected* / *struck* / *kept* | 11 / 4 / 1 / 0 | 16 / 3 / 0 / 0 |
+| menders' checks on my rerun, PASS / FAIL | 78 / 0 | 148 / 0 |
+| Sonnet referee: *stands* / *with a gap* / *does not stand* | 1 / 3 / 0 | 4 / 5 / 0 |
+| the steps marked before: follow / marked again / not treated | 12 / 3 / 1 | 17 / 2 / 0 |
+| marks on steps that had none | 6 | 12 |
+
+The rule set beforehand was: the mended proofs replace the proofs as handed in if none is called *does not
+stand* and at most 4 of the 35 marks are marked again.  Five are (four for the same matter).  **So for 1927 and
+1934 the tables of results keep the proofs as handed in, with their marks.**  These proofs are longer and
+carried more marks to begin with; one round of mending is not enough for them, and the loop as built makes one
+round.
+*Not shown.*  Writer, referees and mender are of one family, and a second referee is one draw; the count of
+marks left is a count under that referee, not the number of weak steps left.  Nobody outside the family has
+read a mended proof.
 
 ### Hidden formulas (H44)
 
@@ -376,12 +466,20 @@ scholar_loop.py results SYN RES --ledgers LED ; scholar_loop.py resultscore RES
 scholar_loop.py results SYN RES2 --ledgers LED ; scholar_loop.py resultscompare RES RES2
 # 8. the agenda turn: one reader for each open matter of RES/open_v3.md (brief config/scholar_next.md)
 scholar_loop.py nextturn RES NEXT --ledgers LED --broad 5
-# 9. a referee for each proof, with planted errors as the control (briefs scholar_referee2.md, scholar_flaw_reason.md)
+# 9. two referees for each proof (one Opus, one Sonnet: build REF twice), with planted errors as the control
+#    (briefs scholar_referee2.md, scholar_flaw_reason.md)
 scholar_loop.py referee NEXT REF --brief scholar_referee2.md --flawbrief scholar_flaw_reason.md --flaw NAME,NAME,…            # folders for referees, and for writers of an error
 scholar_loop.py referee NEXT REF --brief scholar_referee2.md --flaw NAME,NAME,… --planted  # after the writers: referees for the changed proofs
 scholar_loop.py refscore REF --rerun --show
 scholar_loop.py nextscore NEXT --rerun --amend RES --referee REF     # NEXT/results_amended.tsv
-# 10. the doubts list and the export
+# 10. the marked steps back to the writer, a new referee on what comes back, the join, and the control with false marks
+scholar_loop.py mend REF MEND                                         # one mender for each proof with a marked step (brief scholar_mend.md)
+scholar_loop.py mendref MEND MREF                                     # folders for new referees (second brief), without the first referee's files
+scholar_loop.py mendscore MEND --rerun --show --after MREF           # by original mark: answered how; verdicts and marks of the new referee
+scholar_loop.py mendjoin MEND MREF JOIN ; scholar_loop.py mendjoinscore JOIN   # a reader joins the two tables (brief scholar_mendjoin.md); marked again or not
+scholar_loop.py falsemark REF FM                                      # writers of one false mark for each true proof (brief scholar_falsemark.md)
+scholar_loop.py mend REF MENDF --false FM ; scholar_loop.py mendscore MENDF --rerun    # read the false marks yourself first
+# 11. the doubts list and the export
 scholar_loop.py doubts --questions SYN/questions.tsv --judge J --informed Q --plain QP --ledger LED --md … --tsv …
 python scripts/scholar_publish.py
 ```
@@ -411,27 +509,45 @@ Tokens as the completion notices count them (a lower bound on what is billed), `
 | referees | 1,535,768 (19) | 903,065 (10) | 892,581 (11) |
 | writers of the planted errors | 216,613 (6) |  |  |
 | referees, second brief (1929/30: with its writers, its plants and the first brief beside it) | 2,131,305 (28) | 463,609 (5) | 807,361 (9) |
-| **sum** | 29,439,355 | 16,519,086 | 11,970,796 |
+| referees, third brief (H49; not adopted) | 1,357,562 (16) |  |  |
+| referees, second brief, **Sonnet** (H49) | 1,407,769 (16) |  |  |
+| menders (H50, H52) | 843,812 (12) | 322,633 (4) | 630,994 (9) |
+| referees of the mended proofs (H50) | 1,140,363 (12) |  |  |
+| referees of the mended proofs, **Sonnet** (H52, H54) | 1,153,067 (12) | 369,375 (4) | 879,377 (9) |
+| joiners of the two referees' tables, **Sonnet** (H52, H54) | 72,926 (2) | 149,868 (4) | 331,588 (9) |
+| false marks, the writers, **Sonnet** (H53) | 339,949 (8) |  |  |
+| false marks, the menders (H53) | 576,566 (8) |  |  |
+| word referees on the 135 places, a new draw (H51) |  | 714,195 (4) |  |
+| word referees on the 135 places, **Sonnet**, two draws (H51) |  | 1,187,177 (8) |  |
+| **sum** | 36,331,369 | 19,262,334 | 13,812,755 |
+| of it Sonnet | 2,973,711 | 1,706,420 | 1,210,965 |
 
 Tokens (readers).  Not in the table:
 * the three whole-lecture readers, both versions: 633,268 (3)
 * second rounds on pages with a key (H36), masked reading (H37), pairs (H39), judges: 8,467,658 (45)
 * pilot folders set aside (fold pages of 1929/30, a ledger pilot): 1,965,945 (7)
 
-**All readers of the loop: 523, 68,996,108 tokens.**
+**All readers of the loop: 660, 80,473,329 tokens**: `claude-opus-5-6` 588 readers, 74,582,233; `claude-sonnet-5-6` 72 readers, 5,891,096.
+Of these, H49 to H54 (the afternoon of 26 December): `claude-opus-5-6` 65 readers, 5,586,125; `claude-sonnet-5-6` 72 readers, 5,891,096.
 <!-- /tokens -->
 
 For a manuscript of 120 pages (30 units) the stages that are kept cost about: units 9.5 million, whole lecture
 0.2, questions in two arms 5.1, false-question control 1.6, ledger 3.8, ledger control 1.2, results 0.15 to
 0.4, agenda turn 2.0, referees with their control 1.8: about 25 million tokens (a referee of the second brief costs
-what one of the first costs).  The agenda turn and the
+what one of the first costs).  Stage 9 with its second referee and stage 10 add, for each proof that gets a
+mark: a Sonnet referee (about 88 thousand tokens), a mender (about 72 thousand), a referee of the mended
+proof (about 96 thousand) and, where the two tables have to be joined, a joiner (about 37 thousand).  The agenda turn and the
 referees are a seventh of that and produce the only proofs that anyone but their writer has read.
 
 ## 5. Known flaws, and what the next run should change
 
 * **One witness.**  Everything a reader "shows in the ink" is the testimony of one family.  The marks say so
-  (*read alike twice*; *required by calculation and shown in the ink*).  A sample of the marked places should go
-  to someone who reads the script.
+  (*read alike twice*; *required by calculation and shown in the ink*).  H51 measured it at 135 places of 1927:
+  a second draw, and two draws of the smaller model, repeat the first (kappa 0.65 to 0.90), while an optical
+  reader of another kind agrees little above chance (0.15 to 0.25) although it leans the same way.  So a vote
+  among Claude readings buys nothing, and the test that is missing is an expert's verdict on about thirty
+  places: some where the two kinds agree on the chain's word, some where they agree on the draft's, some
+  where they part.
 * **Words.**  No stage repairs words measurably.  Of the 135 places of the 1927 development blocks where the
   chain's word and the working draft's stand one for one, 71 are the same stem with another ending, which the
   shorthand often does not write at all; that is a question of grammar and not of reading, and no stage here
@@ -457,6 +573,16 @@ referees are a seventh of that and produce the only proofs that anyone but their
 * **Nothing comes back refuted or unfinished.**  34 of 34 open matters "proved", 32 at 95 or more.  The matters
   were easy, and the family is sure of itself; both are true.  A harder agenda (the items naming many pages,
   which were left out) would show which weighs more.
+* **One referee is a sample.**  The same sixteen proofs under three referees (H47, H49) get different marks:
+  each misses things another finds, and one planted step is passed by two of three.  Stage 9 therefore runs
+  two referees of different models and takes the marks of both; "no mark" from one referee is weak evidence.
+* **One round of mending.**  On 1927 and 1934 five of 35 marks come back and 18 new ones are made (H52).  The
+  loop has no second round, and no rule for when to stop: a referee of this family marks about one step in
+  ten or twenty of any proof it is given, so "no mark left" is not a state the loop will reach.  The stopping
+  rule has to be about marks that come back, not about marks.
+* **Mending is judged inside the family.**  Stage 10 is measured by planted errors, false marks and new
+  referees, all of the same family as the writer.  The scorer finds a marked step in the new referee's table
+  only when the label is kept; where the referee splits the step, a person has to read the table.
 * **A referee's verdict passes a true claim with a bad reason.**  See stage 9: the second brief's table of steps
   marks such steps (8 of 8 planted), its verdict line does not always (7 of 8), and the first brief's verdict
   catches half.  *Stands* does not mean "complete"; read `steps.tsv`.
@@ -479,5 +605,11 @@ referees are a seventh of that and produce the only proofs that anyone but their
   `PROVENANCE.json`; `ms2930/doubts.md`: the doubts on the transcription with the calculation beside them;
   `next/` the proofs of the agenda turn with `results_amended.tsv`; `referee/` the referees' reports, and in the
   folders ending in `x` the proof with the planted error and `flaw.tsv`; `referee_second_brief/` the same for the
-  second brief, with `steps.tsv`; `ms2930/agenda_doubts.tsv` what the readers of stage 8 entered at the ink.
-* `notes/NOTEBOOK.md`, entries H35 to H48: registration and result of every experiment, with the departures.
+  second brief, with `steps.tsv`; `referee_second_brief_sonnet/`, `referee_third_brief/` (H49); `mend/` the
+  mended proofs with `mend.tsv` and the table each mender was given, `mendref/` and `mendref_sonnet/` the new
+  referees on them, `mend_false_mark/` the control with `false.tsv`; `ms2930/agenda_doubts.tsv` what the readers
+  of stage 8 entered at the ink.
+* `annotations/ms1927/exchange_h39/`: the exchange with the adviser on the 135 places of H39 (encrypted items,
+  the scorer's commitment, `RESULTS.md` with counts only); `scripts/h39_exchange_score.py`,
+  `scripts/h39_witnesses.py`.
+* `notes/NOTEBOOK.md`, entries H35 to H54: registration and result of every experiment, with the departures.

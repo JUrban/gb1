@@ -1,0 +1,2 @@
+1. Preparation	mended	induction on the lines of the given derivation, claimed for every substitution s; cases axiom, detachment (s(Y->X) is sY->sX), substitution (s after t is again a substitution, hypothesis for Y); this covers a substitution on a detached line	yes	K12, K13
+Sharper: V 1, V 2 in both forms are translated into derivable formulas	mended	general argument for any X, Y: T(not X) = T(X)=>f0 (definition just before), deduction theorem of step 0, lemmas 3(a), 3(b); the computed cases only illustrate it	no	K14 (also K04, K07)

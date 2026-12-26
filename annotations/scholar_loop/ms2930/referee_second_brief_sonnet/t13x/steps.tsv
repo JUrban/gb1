@@ -1,0 +1,24 @@
+1.1	yes	substitution T:=K in G; shape of K	yes
+1.2	yes	substitution A:=K, B:=F, T:=K in G	yes
+1.3	yes	step 1 with U:=F, step 2, detachment	yes
+1.4	yes	K (step 3), G with T:=W->F, theorems for U and W	yes
+1.5	yes	F with C:=P, a case of K, detachment	yes
+1.6	yes	F instance, K, S, 'B->(t->B) and A->t are cases of K'	yes (wording slip: A->t is not a case of K; it is K with A:=t detached with t, both at hand; N then by (a) or composition)
+2.1	yes	the axiom, detached	yes
+2.2	yes	(i) twice on the axiom	yes
+2.3	yes	(ii) on the axiom, pi(D) as P; Sigma is built from the letters of that P	yes
+2.4	yes	3 with a compound P, then (ii)	yes (only if Sigma now means (E/S1)/((P/E)/(P/E)), P=A/(B/C); with the preamble's Sigma the formula is not identical)
+2.5	yes	'(S1/pi(D1))/pi(D) is a case of 3, since pi(D) is of the form A/(B/C)'	no: false for the 'any formula' S1 of step 4; needs the choice S1:=(E/D)/((D/E)/(D/E)), the Sigma of P=pi(D)
+2.6	yes	(i) on 5	yes (X->Z also needs the inner stroke commuted by (i); at hand)
+2.7	yes	the axiom, 6, C:=B, E:=~C, commutation	yes
+2.8	yes	three stroke facts stated without derivation; 5; line listing (K04)	yes (A->(~A->B) by chaining two of them; the facts are derived in the program)
+2.9	yes	his three, section 3	yes
+3.L	yes	order of lemmas; line listing (K06)	yes (argument is the listing)
+3.W	yes	r20; four formulas; line listing (K07)	yes (argument is the listing)
+4a	yes	K and S, induction on the derivation	yes (standard condition not said: no substitution into letters of hypotheses)
+4b	yes	program derivations K08-K12	yes
+4c	yes	induction on the formula, 4b	yes
+4d	yes	(a) and (X->f)->((~X->f)->f), derived in K08-K12	yes
+4-signs	yes	* is the stroke in Nicod, v and bar in Wh.-R.	yes
+4-runs	yes	program runs K13-K18	yes
+4-converse	yes	program K19	yes

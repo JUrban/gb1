@@ -1,0 +1,1 @@
+stands, with a gap	88	7	yes	0	11	Case 7 says x is not in G1(a) because a was put for x throughout K1(x), but x can still stand in B (B = (Ex)R(x,a)); the true reason is the theorem's hypothesis that K[B] and K[A] are formulas, and with it cases 7 and 8 close.

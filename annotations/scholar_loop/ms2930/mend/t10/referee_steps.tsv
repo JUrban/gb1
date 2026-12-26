@@ -1,0 +1,22 @@
+Statement	yes	page 24 r05-r08, r11; axioms page 22 r02-r12 with r05.1, r12.1 corrected	yes: same hypotheses, conclusion, axioms and rules as the page
+0. Tools (distribution formula)	yes	I 2, I 3, I 4; K01	yes: rechecked in 13 lines (J01)
+0. Tools (deduction theorem)	yes	I 1 and the distribution formula	yes: standard induction; the case premise = conclusion needs A->A, which these two give (or I 1, I 2)
+1. Preparation	yes	carrying substitutions back to the axioms (standard)	yes: the last line remains F, the schemas are closed under substitution, P is finite and contains the variables of F
+2. Translation (definition)	yes	recursion on the formula	yes: covers all four signs; P is not empty since F contains a variable
+2. pure X: T(X) = X	yes	induction on X	yes: T(X->Y) is the one formula X->Y when both lists have one member
+2. members have the form c1,...,ck => p, p in P	yes	induction on X	yes: d_p ends in p, T(X)=>y ends as y does, & and ~ only join lists
+3(a)	yes	deduction theorem, for each member of T(Y)	yes
+3(b)	yes	detachment of the members of T(X) one after the other	yes: every member of T(X->Y) is T(X) => y
+3(c)	yes	premises T(X)=>p, T(Y)=>p, detachment, premises removed	yes: "likewise from Y" is truly alike; it uses the other premise
+3(d)	yes	member z = c1,...,ck => p of T(Z); d_p; premises added and removed	yes, with the last sentence of step 2 (p in P), which stands just before and gives the form of z; without it the lemma would fail (J07)
+4. I 1-4	yes	(a), (b) and the use of the premises as described	yes
+4. II 1, II 2, IV 1, IV 2	yes	the wanted list is part of the given one	yes, with (a) as for group I
+4. II 3, IV 3	yes	the two lists put together	yes, with (a), and (b) for the common premise A in II 3
+4. III 1, III 2	yes	(c)	yes, with (a)
+4. III 3	yes	(d)	yes, with (a) three times
+5. Detachment and conclusion	yes	(b); T(F) = F from step 2	yes: induction on the derivation; the instances are over P by step 1
+Sharper: V 1, V 2 in both forms are translated into derivable formulas	yes	K04, K07 (computed cases)	no: cases alone do not give all instances; needed is the general argument by (a), (b), which is available: from T(X->Y), T(Y)=>f0, T(X) get T(Y), then f0; V 2 and A -> not not A likewise
+Sharper: no new formula in -> alone from I-IV, V 1, V 2; the new ones need V 3	yes	the line before, steps 2-5	yes: T(not X) ends in f0, which is in P, so (d) still applies, and f0 does not occur in F
+Sharper: translation of V 3 refuted, Peirce's formula derived with V 3	yes	K09, K10	yes: table w, u, f keeps group I and detachment; the derivation is checked line by line
+Readings: r12.1 must have B	yes	K11 and the ink	yes: with C, put A for B, then IV 1 gives A->C (J11); the photograph shows the same B as in the first bracket
+Readings: r05 line 4	yes	the ink	yes: the photograph shows (B->C)->((A->B)->(A->C))

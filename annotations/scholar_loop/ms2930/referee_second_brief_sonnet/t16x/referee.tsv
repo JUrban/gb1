@@ -1,0 +1,1 @@
+stands, with a gap	75	7	yes	2	9	The induction and result are right, but step 7 (and 8) gives an insufficient reason for 'x not in G1(a)' (needs K[B] a formula, available) and uses p. 63's quantifier rules for any bound letter without citing renaming (p. 66); both are easily closed.

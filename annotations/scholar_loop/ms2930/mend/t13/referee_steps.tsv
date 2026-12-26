@@ -1,0 +1,24 @@
+1.1	yes	G with T:=K	yes
+1.2	yes	G with K1 for K (A:=K, B:=F), T:=K	yes
+1.3	yes	step 1 with U:=F, step 2, detachment; then U:= the theorem itself	yes
+1.4	yes	K, detachment, G with T:=W->F	yes
+1.5	yes	F with C:=P, K	yes
+1.6	yes	F with C:=B, R:=B, P:=A, Q:=t; K and S; 'B->(t->B) and A->t are cases of K'	no: A->t is not a case of K for every theorem t (t := K fails); it needs the case t->(A->t) and detachment of t; available at once
+1 (line counts)	yes	K03	yes
+2.1	yes	the axiom, detached	yes
+2.2	yes	(i) on the axiom, (i) again, detachment	yes
+2.3	yes	(ii) on the axiom	yes
+2.4	yes	3 with P := (A/(B/C))/(S1/pi(D1)), and (ii)	yes
+2.5	yes	4, and 3 with A,B,C:=D; Nicod's rule	yes
+2.6	yes	(i) on 5; 'with it' chain rule and X->Z, X->Y	yes (with (i) and 5; the short way is not written out, K04 has the lines)
+2.7	yes	6 on the axiom; C:=B, E:=not-C; exchange	yes ('exchange' must mean the swap A/B -> B/A of 6, not exchange of premises)
+2.8	yes	nothing for the first three formulas; 5 for not-A for the last	no: the first three do not come from 7 alone; they need 5 and 6 (pi(A/B) swapped, then X->Y, X->Z), which the proof has; K04 has the lines
+2.9	yes	section 3, first part	yes
+3 Lukasiewicz	yes	K06 (order of the lemmas only)	yes (by the line proofs, rechecked)
+3 Whitehead and Russell	yes	r20, K07	yes (by the line proofs, rechecked)
+4(a)	no	induction on the length of the derivation, from K and S	no: with substitution among the rules it is false (from A comes B, not A->B), so substitution must be kept to theorems; and for Nicod's rule K and S do not give the detachment case, which needs (X/(Y/Z))->(X->Z) or a restriction to detachment along X->Y. Neither is said; the restriction is available and enough
+4(b)	yes	K08-K12	yes (Nicod's rechecked by own code)
+4(c)	yes	(b), X->not-not-X, induction on the structure	yes
+4(d)	yes	(a), (c), proof by cases	yes, once (a) is restricted as said
+4 (after the box)	yes	the connective of (b) is the system's own; K13-K18	yes
+4 (converse)	yes	K19	yes

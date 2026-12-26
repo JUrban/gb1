@@ -1,0 +1,2 @@
+7	mended	x is not in G1(a), F1(a) because K[B], K[A] are formulas (hypothesis of the theorem; p. 63 r21) and A, B are formulas; a is new; induction hypothesis for K1(a); p. 63 r07; chain; schema for (x), p. 63 r08-r10	yes	K17, K18, K19
+8	mended	first part of 7 for (Ex) (hypothesis: K[A], K[B] formulas; p. 63 r21): x not in F1(a) for the one half, not in G1(a) for the converse; a is new; induction hypothesis; p. 63 r07; chain; second schema, p. 63 r08-r10	yes	K17, K18, K19

@@ -1,0 +1,1 @@
+stands, with a gap	97	3 (d)	yes	0	10	The result is right, but 3 (d) puts z for p in d_p, where p may occur in T(X), T(Y) and X v Y is a premise; it is closed by using d_q for the last variable q of z, as the first reader's program in fact does.

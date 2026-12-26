@@ -1,139 +1,272 @@
 {
  "ms2930/units": {
   "readers": 30,
-  "tokens": 9474808
+  "tokens": 9474808,
+  "model": "claude-opus-5-6"
  },
  "ms2930/questions_informed": {
   "readers": 30,
-  "tokens": 2478762
+  "tokens": 2478762,
+  "model": "claude-opus-5-6"
  },
  "ms2930/questions_plain": {
   "readers": 30,
-  "tokens": 2583179
+  "tokens": 2583179,
+  "model": "claude-opus-5-6"
  },
  "ms2930/false_questions": {
   "readers": 30,
-  "tokens": 1648403
+  "tokens": 1648403,
+  "model": "claude-opus-5-6"
  },
  "ms2930/ledger": {
   "readers": 30,
-  "tokens": 3754410
+  "tokens": 3754410,
+  "model": "claude-opus-5-6"
  },
  "ms2930/ledger_control": {
   "readers": 11,
-  "tokens": 1238591
+  "tokens": 1238591,
+  "model": "claude-opus-5-6"
  },
  "ms2930/unread_ledger": {
   "readers": 12,
-  "tokens": 1377304
+  "tokens": 1377304,
+  "model": "claude-opus-5-6"
  },
  "ms2930/unread_plain": {
   "readers": 12,
-  "tokens": 690159
+  "tokens": 690159,
+  "model": "claude-opus-5-6"
  },
  "ms2930/results": {
   "readers": 1,
-  "tokens": 143688
+  "tokens": 143688,
+  "model": "claude-opus-5-6"
  },
  "ms2930/results_second": {
   "readers": 1,
-  "tokens": 179666
+  "tokens": 179666,
+  "model": "claude-opus-5-6"
  },
  "ms2930/next": {
   "readers": 21,
-  "tokens": 1986699
+  "tokens": 1986699,
+  "model": "claude-opus-5-6"
  },
  "ms1927/units": {
   "readers": 28,
-  "tokens": 7548314
+  "tokens": 7548314,
+  "model": "claude-opus-5-6"
  },
  "ms1927/questions_informed": {
   "readers": 14,
-  "tokens": 1132702
+  "tokens": 1132702,
+  "model": "claude-opus-5-6"
  },
  "ms1927/questions_plain": {
   "readers": 14,
-  "tokens": 1225294
+  "tokens": 1225294,
+  "model": "claude-opus-5-6"
  },
  "ms1927/ledger": {
   "readers": 27,
-  "tokens": 3264429
+  "tokens": 3264429,
+  "model": "claude-opus-5-6"
  },
  "ms1927/results": {
   "readers": 1,
-  "tokens": 364684
+  "tokens": 364684,
+  "model": "claude-opus-5-6"
  },
  "ms1927/next": {
   "readers": 16,
-  "tokens": 1616989
+  "tokens": 1616989,
+  "model": "claude-opus-5-6"
  },
  "ms1934/units": {
   "readers": 15,
-  "tokens": 4251002
+  "tokens": 4251002,
+  "model": "claude-opus-5-6"
  },
  "ms1934/questions_informed": {
   "readers": 12,
-  "tokens": 1031562
+  "tokens": 1031562,
+  "model": "claude-opus-5-6"
  },
  "ms1934/questions_plain": {
   "readers": 12,
-  "tokens": 1044821
+  "tokens": 1044821,
+  "model": "claude-opus-5-6"
  },
  "ms1934/ledger": {
   "readers": 15,
-  "tokens": 2198876
+  "tokens": 2198876,
+  "model": "claude-opus-5-6"
  },
  "ms1934/results": {
   "readers": 1,
-  "tokens": 134758
+  "tokens": 134758,
+  "model": "claude-opus-5-6"
  },
  "ms1934/next": {
   "readers": 17,
-  "tokens": 1609835
+  "tokens": 1609835,
+  "model": "claude-opus-5-6"
  },
  "ms2930/referee": {
   "readers": 19,
-  "tokens": 1535768
+  "tokens": 1535768,
+  "model": "claude-opus-5-6"
  },
  "ms2930/referee, writers of the planted errors": {
   "readers": 6,
-  "tokens": 216613
+  "tokens": 216613,
+  "model": "claude-opus-5-6"
  },
  "ms1927/referee": {
   "readers": 10,
-  "tokens": 903065
+  "tokens": 903065,
+  "model": "claude-opus-5-6"
  },
  "ms1934/referee": {
   "readers": 11,
-  "tokens": 892581
+  "tokens": 892581,
+  "model": "claude-opus-5-6"
  },
  "ms2930/referee_second_brief": {
   "readers": 28,
-  "tokens": 2131305
+  "tokens": 2131305,
+  "model": "claude-opus-5-6"
  },
  "ms1927/referee_second_brief": {
   "readers": 5,
-  "tokens": 463609
+  "tokens": 463609,
+  "model": "claude-opus-5-6"
  },
  "ms1934/referee_second_brief": {
   "readers": 9,
-  "tokens": 807361
+  "tokens": 807361,
+  "model": "claude-opus-5-6"
+ },
+ "ms2930/referee_third_brief": {
+  "readers": 16,
+  "tokens": 1357562,
+  "model": "claude-opus-5-6"
+ },
+ "ms2930/referee_second_brief_sonnet": {
+  "readers": 16,
+  "tokens": 1407769,
+  "model": "claude-sonnet-5-6"
+ },
+ "ms2930/mend": {
+  "readers": 12,
+  "tokens": 843812,
+  "model": "claude-opus-5-6"
+ },
+ "ms1927/mend": {
+  "readers": 4,
+  "tokens": 322633,
+  "model": "claude-opus-5-6"
+ },
+ "ms1934/mend": {
+  "readers": 9,
+  "tokens": 630994,
+  "model": "claude-opus-5-6"
+ },
+ "ms2930/mendref": {
+  "readers": 12,
+  "tokens": 1140363,
+  "model": "claude-opus-5-6"
+ },
+ "ms2930/mendref_sonnet": {
+  "readers": 12,
+  "tokens": 1153067,
+  "model": "claude-sonnet-5-6"
+ },
+ "ms1927/mendref_sonnet": {
+  "readers": 4,
+  "tokens": 369375,
+  "model": "claude-sonnet-5-6"
+ },
+ "ms1934/mendref_sonnet": {
+  "readers": 9,
+  "tokens": 879377,
+  "model": "claude-sonnet-5-6"
+ },
+ "ms2930/false_mark_writers": {
+  "readers": 8,
+  "tokens": 339949,
+  "model": "claude-sonnet-5-6"
+ },
+ "ms2930/false_mark_menders": {
+  "readers": 8,
+  "tokens": 576566,
+  "model": "claude-opus-5-6"
+ },
+ "ms2930/mend_join": {
+  "readers": 2,
+  "tokens": 72926,
+  "model": "claude-sonnet-5-6"
+ },
+ "ms1927/mend_join": {
+  "readers": 4,
+  "tokens": 149868,
+  "model": "claude-sonnet-5-6"
+ },
+ "ms1934/mend_join": {
+  "readers": 9,
+  "tokens": 331588,
+  "model": "claude-sonnet-5-6"
+ },
+ "ms1927/word_referees_opus": {
+  "readers": 4,
+  "tokens": 714195,
+  "model": "claude-opus-5-6"
+ },
+ "ms1927/word_referees_sonnet": {
+  "readers": 8,
+  "tokens": 1187177,
+  "model": "claude-sonnet-5-6"
  },
  "the three whole-lecture readers, both versions": {
   "readers": 3,
-  "tokens": 633268
+  "tokens": 633268,
+  "model": "claude-opus-5-6"
  },
  "second rounds on pages with a key (H36), masked reading (H37), pairs (H39), judges": {
   "readers": 45,
-  "tokens": 8467658
+  "tokens": 8467658,
+  "model": "claude-opus-5-6"
  },
  "pilot folders set aside (fold pages of 1929/30, a ledger pilot)": {
   "readers": 7,
-  "tokens": 1965945
+  "tokens": 1965945,
+  "model": "claude-opus-5-6"
  },
  "all readers of the loop": {
-  "readers": 523,
-  "tokens": 68996108
+  "readers": 660,
+  "tokens": 80473329
  },
- "note": "tokens as the completion notices of the readers count them: a lower bound on what is billed; model claude-opus-5-6"
+ "by model": {
+  "claude-opus-5-6": {
+   "readers": 588,
+   "tokens": 74582233
+  },
+  "claude-sonnet-5-6": {
+   "readers": 72,
+   "tokens": 5891096
+  }
+ },
+ "afternoon of 26 December (H49 to H54)": {
+  "claude-opus-5-6": {
+   "readers": 65,
+   "tokens": 5586125
+  },
+  "claude-sonnet-5-6": {
+   "readers": 72,
+   "tokens": 5891096
+  }
+ },
+ "note": "tokens as the completion notices of the readers count them: a lower bound on what is billed; the model of each group is in its entry"
 }

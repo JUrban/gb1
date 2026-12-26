@@ -1,0 +1,28 @@
+Setup (rules, abbreviations, K S N)	yes	page r17-r22 and R043 for Nicod's rule	yes
+1.1	yes	G with T:=K; the brace is a case of K's form	yes
+1.2	yes	G with A:=K, B:=F, T:=K	yes
+1.3	yes	step 1 with U:=F, detached with step 2; then U:=the theorem	yes
+1.4	yes	K, then G with T:=W->F, then theorems for U, W	yes
+1.5	yes	F with C:=P; first member a case of K	yes
+1.6	yes	F with C,B,P,Q substituted; K; S under H	yes
+1 (line counts)	yes	K03, K21	yes
+2.1	yes	the axiom, detached by his rule	yes
+2.2	yes	(i) on the axiom, then (i) again	yes
+2.3	yes	(ii) on the axiom	yes
+2.4	yes	3 with a new P, then (ii)	yes (the Sigma written there must be that of the new P, (E/S1)/((P/E)/(P/E)); with Sigma as defined at the head of section 2 the formula is not identical)
+2.5	yes	cases of 4 and 3, detached by Nicod's rule	yes
+2.6	yes	(i) on 5; chain rule; X->Z, X->Y "with it"	yes (terse; derivation reconstructed, J06)
+2.7	yes	axiom, C:=B, E:=not C, exchange	yes (also the chain rule of 6, used to compose under A->B)
+2.8	yes	nothing for the three stroke theorems; "hence" for Luk's second; 5 for the third	no: the first three need identity, exchange and X->Z of 5-6, no argument in the prose; derivations are in checks/proofs.txt and rebuilt in J06
+2.9	yes	his three, as section 3	yes
+2 (line counts)	yes	K04, K05	yes
+3 Lukasiewicz	yes	order of derivation; lines in proofs.txt (K06)	yes (the argument is the listed lines; replayed, J02)
+3 Whitehead-Russell	yes	r20 case; four formulas; lines in proofs.txt (K07)	yes (replayed, J02)
+4(a) deduction theorem	yes	induction on the list; K and S	yes
+4(a) no hypotheses, theorem	yes	detachment is a rule of each system	yes
+4(b)	yes	program-derived A'->(B'->C') and X->not not X, detached twice	yes
+4(c)	yes	induction on phi using (b)	yes
+4(d)	yes	(a) and the proof-by-cases theorem (K08-K12)	yes
+4 original signs	yes	stroke resp. or and bar are the connectives of (b)	yes
+4 program runs	yes	K13-K18	yes
+4 converse (long formula from K S N)	yes	K19	yes

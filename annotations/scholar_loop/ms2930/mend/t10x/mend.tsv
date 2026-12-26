@@ -1,0 +1,2 @@
+3 (d)	mended	step 2: z is c₁,…,cₖ ⇒ p with p in P; d_p, unchanged, for this one p, a member of T(X∨Y); T(X)⇒z in T(X→Z), T(Y)⇒z in T(Y→Z); detachment; step 0 to remove T(X), T(Y) and c₁,…,cₖ	yes	K12, K13, K14
+Sharper than the page (V 1, V 2)	mended	not marked, changed because (d) now cites step 2: added that T(¬X) = T(X)⇒f₀ has the form of step 2 as f₀ is in P	no	K15, K12

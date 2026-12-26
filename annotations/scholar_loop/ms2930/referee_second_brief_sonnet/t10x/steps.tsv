@@ -1,0 +1,12 @@
+0	yes	I 1; distribution formula from I 2, I 3, I 4 (K01)	yes
+1	yes	substitutions carried back to the axioms	yes (bars in substituted formulas, for which T has no clause, must first be replaced by new variables)
+2	yes	definition of T; induction on X	yes
+3(a)	yes	deduction theorem for each member of T(Y)	yes
+3(b)	yes	detachment of the members of T(X); definition of T(X->Y)	yes
+3(c)	yes	detachment from T(X)=>p, T(Y)=>p, then removal of these premises	yes
+3(d)	yes	d_p from X or Y, with z put for the variable p; members of T(X->Z), T(Y->Z)	no: substitution into a premise, also changing p inside T(X), T(Y); needed: z = c1..ck=>q with q in P, use d_q with premises c1..ck and discharge
+4	yes	lemmas (a)-(d); parts and concatenation of lists	yes (II and IV also need (a); III 3 rests on 3(d) as repaired)
+5	yes	lemma (b), and step 4 line by line	yes
+Sharper	yes	T(not X) = T(X)=>f0; table of r20-r22; K04, K07, K09, K10	yes (given 3(d) as repaired)
+Readings	yes	ink of r12.1 and r05; K11	yes
+Open	yes	no proof on page 24; page 25 held back	yes

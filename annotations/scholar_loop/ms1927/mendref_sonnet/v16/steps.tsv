@@ -1,0 +1,32 @@
+The item	yes	page rows 055 r28-r32, 108 r00-r01; whole.md	yes
+One note	yes	brackets on the two photographs; n21 notes section 5 item 2	yes
+What there is to show	yes	page 47 (numbers from 1), page 51 (extension)	yes
+A: four axioms, a fixed	yes	page 5 axioms 1-4	yes
+A: At most one	yes	axiom 4	yes
+A: At least one (definition of F)	yes	least closed set of pairs	yes
+A: b=1	yes	axiom 2	yes
+A: From b to b'	yes	axiom 3 and leastness of F	no: also axiom 2 (b' is not 1), else (b',z) may be (1,g(a)), which cannot be removed; axiom available
+A: By 4)	yes	axiom 4 and the two cases	yes
+A: Without 2) or 3); sum and product	yes	K12, K02; the two recursions	yes
+A: Both sources of values are needed	yes	the two paragraphs that follow	yes
+A: tame, variables 1 successor	yes	definition of tame	yes
+A: tame, substitution	yes	definition of tame	yes
+A: tame, recursion without own value	yes	bounds of g and h	yes
+A: no chain gives a+b without own value; P	yes	three closure rules, a=b=C+2; K14	yes
+A: earlier function needed for product	yes	form x+c or c; four differences not constant; P and V; K03, K15	yes
+A: Preceding functions include own value	yes	the sum paragraph and the words of the note	yes
+B: Lemma and definition of alike	yes	proved below	yes
+B: Depth 0	yes	threshold 1; K04	yes
+B: step, witness near a_i (with d at least 1)	yes	differences to d; d at least 1 from the base point	no: distance from 1 alone allows d below 1; needs also b_i at least 1 and b_i-1 above T (available)
+B: step, witness far	yes	d = greatest b + T	yes
+B: alike for T/2, induction on q	yes	the two cases; K04; symmetry of alike (unsaid)	yes
+B: Consequence 1	yes	Lemma with K=10*2^q; K05	yes
+B: Consequence 2	yes	S(R) conditions of page 50 and Lemma; K06	yes
+B: addition not a convenience	yes	Consequence 2 and form of S(R)	yes
+C1: rationals obtained	yes	q.x<p.y, mediant; K07	yes
+C1: irrationals not obtained	yes	Presburger elimination (cited), points at multiples of the moduli	yes
+C2	yes	x.x<2.y.y, step (3x+4y, 2x+3y); K07	yes
+C3	yes	coprime moduli, remainders, induction; K09, K10	yes
+C4	yes	expansion of both sides; K11	yes
+Outcome	yes	sections A to C	yes
+Remains	no	whole.md page 50; text.md	no: 055 rows are lacking, but 108 r01 is in text.md

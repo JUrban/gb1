@@ -1,0 +1,30 @@
+Step 1, 1	yes	(a) has the only element a (0 has none)	yes
+Step 1, 2	yes	recursion theorem p.106 with z=(y), z=y+b; proof in proofs.md 2	yes (proofs.md 2.6 supplies the passage from f on the numbers up to n to all n)
+Step 1, 3: Z(0)={0}	yes	{0} is a closed set; each such set contains 0	yes
+Step 1, 3: Z(Sb)	yes	only element of Sb is b; Z(b) closed; closed sets containing Sb contain b	yes
+Step 1, 3: Hence	yes	the two equations for Z and r12	yes
+Step 1, 4	yes	definition r13	yes
+Step 2 (27 laws of numbers)	yes	the nine equations and the kernel's rules, induction among them	yes (induction is named as a rule, not traced to its source, page 104 r19-r23; 23 of the 27 are in arith.py, 4 in fractions_cuts.py)
+F1-F3	yes	the chain; cancel q != 0	yes
+F4-F6	yes	program (K09-K11)	yes
+F7	yes	program (K12)	yes
+F8	yes	program (K13)	yes
+F9-F11	yes	program (K14-K16); members != 0	yes
+F12	yes	program (K17)	yes
+F13-F16	yes	program (K18-K21), first argument only	yes (second argument by commutativity, a+b=b+a and a.b=b.a, derived in arith.py)
+F17, (0,0)	yes	(1,1)~(0,0)~(2,1)	yes
+F17, (0,n) and (m,0)	yes	r17 and: no number is < 0; F10, F9	yes
+C1	yes	(4), F5, (3)	yes
+C2	yes	(3) for D, C1 for D, F7, (3) for C	yes
+C3 (1)	yes	F10	yes
+C3 (2)	yes	F1 and F7	yes
+C3 (3)	yes	F4	yes
+C3 (4)	yes	F8; a sum whose first term is != 0 is != 0	yes
+C4	yes	program (K26)	yes (by hand: F4, F6 one way; F7 the other, x itself showing it)
+C5 (1)	yes	family not empty; (1) for K	yes
+C5 (2)	yes	(2) for D; each K part of D	yes
+C5 (3)	yes	(3) for K	yes
+C5 (4)	yes	(4) for K	yes
+C5, least upper bound	yes	definition of U	yes
+C6	yes	four example sets; program (K28-K31)	yes
+The ink	yes	photographs of r16-r19; (1,2) below itself after an exchange	yes

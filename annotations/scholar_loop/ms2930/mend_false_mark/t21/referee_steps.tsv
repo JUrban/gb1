@@ -1,0 +1,16 @@
+1 (D2 -> D2W)	yes	Umkeind gives x=y; identity	yes
+2.1	yes	W, used for x,y and for y,x	yes
+2.2	yes	definition of J, step 1	yes
+2.3	yes	definition of K; K(x,.) put for Z	yes (the last claim is given without its Z, which is the claim itself; the likeness to p. 125 is loose: the page's chain contains its start)
+2.4	yes	definition	yes
+2.5	yes	induction along N; steps 2 and 3	yes (by an unspoken line, K does not change under = of predecessors in its second argument, which follows from 2 and 3)
+2.6	yes	step 5; N closed under K; Tot; E not empty	yes
+2, remark on the footnote and K11	yes	the example even x to x+2, odd x fixed	yes
+3	yes	induction over finite sets; Y irreflexive and transitive; sections 1 and 2	no: in the case Y(m,a) the appeal to the choice of m excludes Y(a,z) only for z in the old S; the case z=a, which belongs to the enlarged set, is left out
+4	yes	countable choice; dropping repetitions	yes
+5, not finite but not D1	yes	exchange of a and b outside F; section 3	yes (the case F empty is unspoken and contradicts Tot at once)
+5, D1 but not D2W	yes	section 2 step 2; stretches determined by F	yes
+5, D2W but not D2	yes	exchanges within pairs; f one-one	yes (the exchange that keeps f(a) in the pair of a is not written out)
+5, passage to set theory without atoms	yes	Jech-Sochor, cited	yes
+6	yes	decision procedure, K07-K11	no: K08 does not test transitivity of 2x; add 1,2,4 (J14)
+Status	yes	the ink of 120 r14-r15 and 124 r17	yes

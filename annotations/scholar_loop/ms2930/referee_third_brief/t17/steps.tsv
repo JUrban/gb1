@@ -1,0 +1,28 @@
+Rules used: schema	yes	63 r08-r10; x not in B(a) from 63 r21	yes	yes
+Rules used: free letter for free letter	yes	63 r13	yes	yes
+Rules used: renaming	yes	59 r04-r05, used as in 62 r10 and 66 r23-r24	yes	yes
+Rules used: formula, no letter bound twice	yes	63 r21 (read: no quantifier inside another with the same letter)	yes	yes
+Lemma 1	yes	induction on F; G(e) with a new e	yes	yes
+Lemma 2, atom	yes	a bound letter does not stand free in a formula	yes	yes
+Lemma 2, connective	yes	induction hypothesis for the parts	yes	yes
+Lemma 2, Qw G(w), w not x	yes	y not in F; induction hypothesis for G(e), e new	yes	yes
+Lemma 2, Qx G(x)	yes	formula concept; y not in F; one renaming	yes	yes
+Lemma 2, inside a larger formula	yes	no enclosing quantifier binds x or y	yes	yes
+1	yes	66 r16, r18; Lemma 1; c new	yes	yes
+2	yes	66 r19-r21; b only at the argument place; a nowhere after 1	yes	yes
+3	yes	y not in B(b); Lemma 2	yes	yes
+4	yes	schema; conditions from 2 and 3	yes	yes
+5	yes	62 r15; c was new	yes	yes
+6	yes	62 r15-r16, r10; z new; Lemma 2 with x now absent; y then absent	yes	yes
+Being-sign	yes	62 r20; same steps, other schema	yes	yes
+Other letters	yes	62 r18-r19; steps 1, 2, 4, 5 or 3, 4, 6	yes	no
+Program: K01-K02	yes	finite letter table	yes	no
+Program: K03-K04	no	K03 called complete within stated bounds	no: the list has no all-sign inside another quantifier and no and/implies in B, and the printed line does not say so	no
+Program: K05	yes	samples, several orders	yes	no
+Spared: b also in A or elsewhere in B	yes	K06, K07	yes	no
+Spared: y in B(b)	yes	K08, formula concept	yes	no
+Spared: step 1	yes	K09	yes	no
+Spared: step 3	yes	K10	yes	no
+Spared: third letter in step 6	yes	K11	yes	no
+Spared: renaming itself	yes	K12, reading every (y)F as false	no: K12 tests the schemata and free letters only; also needed: detachment, formula for formula variable and the initial formulas survive the reading (they do, J10)	no
+Ink and status	yes	66 r15, r16, r24 in the photograph	yes	no

@@ -1,0 +1,22 @@
+Statement	yes	r05-r10, K13; independent added	yes (a statement; it is the corrected form R080, not the page sentence; K13 shows the added word is needed)
+0 derivability	yes	induction; K01	yes (both inductions are standard; K01 is only the 4-element case)
+0 classes and (i)	yes	closure of R under the rule	yes
+0 (i) fails: further element outside	yes	definition of class	yes
+0 (P)	yes	definition of class	yes
+0 thinning	yes	finiteness of R	yes
+1 case (i)	yes	H, H-reversed, thinning, (P), m>=3	yes
+1 case (ii) outgoing link	yes	b->a, a->d recover b->d; path must leave the class	yes
+1 case (ii) incoming link	yes	reverse all arrows	yes (the rule and the hypotheses are self-dual)
+2 classes	yes	negation of (i) and (ii)	yes
+2 definition of M	yes	definition	yes
+2 (alpha)	yes	(P) and 0 derivability	yes
+2 (beta)	yes	(P), [a]={a}	yes
+2 (gamma)	yes	path without loop steps; nothing between	yes (x differs from y, so a path remains)
+2 M generates R: two-element classes	yes	(alpha)	yes
+2 M generates R: induction	yes	number of elements between; no links to 2-classes	yes
+2 Conclusion	yes	every axiom system contains M; M generates R	yes
+2 remark a->a not counted	yes	delete (beta)	yes (in 0, use a shortest path so that no intermediate sentence is a->a; not said)
+Checks	yes	run_all.py K01-K09	yes (samples are called samples)
+Page sentence n=2 allowed	yes	K10, part 2, K12	yes
+Page sentence n>=3	yes	part 1, K11	yes
+Page sentence: R080 fails as written; open question	yes	the two lines before	yes

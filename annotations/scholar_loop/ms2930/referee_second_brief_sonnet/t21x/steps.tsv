@@ -1,0 +1,19 @@
+Outcome	yes	sections 1-5	no: rests on the step "5 D1-not-D2W", whose stated reason is too weak (closed in report)
+1	yes	Umkeind gives x = y; identity	yes
+2 intro	yes	no identity, choice; second-stage predicates	yes
+2.1	yes	W (both ways round)	yes
+2.2	yes	2.1, definition of J	yes
+2.3	yes	definition of K; K(x,.) put for Z	yes (last sentence: induction with a stated property, routine, not written)
+2.4	yes	definitions of E, N	yes
+2.5	yes	induction on N; 2.3, 2.2	yes (uses K unchanged under equivalence in both places: not stated, follows from 2.2 and 2.3 in two lines)
+2.6	yes	2.5; N closed under K	yes (under the section's hypothesis D2W; "anything in E" needs E non-empty, its third clause, not named)
+2 footnote remark	not decided	K11; footnote of p. 124	no: that the footnote leaves out a case cannot be said while r19, r21 are unread; the K11 example itself is right
+3	yes	induction over finite sets; sections 1, 2	yes (domain non-empty, as usual)
+4	yes	countable choice; not finite	yes
+5 intro	yes	permutation models; Jech-Sochor	yes (cited theorem, boundable statements)
+5 not finite, not D1	yes	all permutations; section 3	no: F empty has no last thing; that case is immediate (a successor would lie in F)
+5 D1, not D2W	yes	"on N never K(x,x)" gives disjoint L_n	no: needs also J(x,u)&J(y,u) -> x equiv y (2.2), L_n closed under equivalence, E has no J-predecessor; all available
+5 D2W, not D2	yes	supports of whole pairs; f one-one function	yes (Umkeind includes single-valuedness, p. 123 r16)
+So W weakens	yes	section 5	yes
+6	yes	decision procedure K07-K11	yes (K10 tests a hand-typed order)
+Status	yes	pages show W; no proof on the pages	yes

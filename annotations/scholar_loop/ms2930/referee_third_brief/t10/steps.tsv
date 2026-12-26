@@ -1,0 +1,23 @@
+Statement	yes	page 24 r05-r08, r11; axioms page 22 r02-r12	yes (it is the page's: all of II, III, IV together, substitution and detachment, conclusion in -> alone)	yes
+0 (distribution)	yes	I 2, I 3, I 4 (K01)	yes	yes
+0 (deduction theorem)	yes	I 1 and distribution	yes (A->A comes from the same two)	yes
+0 (his theorem of page 23, with arbitrary premises)	yes	page 23	yes (an aside)	no
+1	yes	carrying substitutions back to the axioms; P finite	yes (standard; F keeps its form as last line)	yes
+2 (definition of T)	yes	definition, recursion on X	yes (P is not empty, so no list is empty)	yes
+2 (T(X) is X for X in -> alone)	yes	induction on X	yes	yes
+2 (every member is c1,...,ck => p, p in P)	yes	the definition; every formula in -> alone ends in a variable, here one of P	yes	yes
+3 (a)	yes	deduction theorem, each member of T(Y)	yes	yes
+3 (b)	yes	detachment of the members of T(X)	yes	yes
+3 (c)	yes	premises T(X)=>p, T(Y)=>p, detachment, removal (step 0)	yes	yes
+3 (d)	yes	premises c1..ck, detachment from d_p, removal	yes (that d_p is there needs p in P: the last sentence of step 2, stated in the proof)	yes
+4 (I 1-4)	yes	(a), (b)	yes	yes
+4 (II 1, II 2, IV 1, IV 2)	yes	parts of the list	yes (with (a) for the outer arrow, named at the head of the step's first case)	yes
+4 (II 3, IV 3)	yes	the two lists put together	yes (with (a), (b) again)	yes
+4 (III 1, III 2)	yes	(c)	yes (with (a) for the outer arrow)	yes
+4 (III 3)	yes	(d)	yes (with (a) for the three outer arrows)	yes
+5 (detachment; the last line is F)	yes	(b); step 4 and T(F)=F from step 2	yes	yes
+Sharper (V 1, V 2 in both forms translate into formulas derivable from I)	yes	K04, K07	no: these are finite samples; needed are (a) and (b) with T(not X) = T(X->f0), which the proof has available	no
+Sharper (I-IV with V 1, V 2 give no new formula in ->; new ones need V 3)	yes	the line before, and steps 0-5	yes	no
+Sharper (translation of V 3 refuted; Peirce's formula derived with V 3)	yes	table of r20-r22 (K09); derivation (K10)	yes	no
+Readings (r12.1 with C would give A->C)	yes	IV with I (K11)	yes (B:=A)	no
+Readings (r12.1 has B, r05 fourth line is (B->C)->((A->B)->(A->C)))	yes	the photograph	yes (seen on the overview and on the row picture)	yes

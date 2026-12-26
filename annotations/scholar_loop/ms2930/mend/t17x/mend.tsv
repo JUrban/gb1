@@ -1,0 +1,2 @@
+2	mended	hypothesis of the theorem (66 r15): b stands in Φ₀ only at the argument place, so not in 𝔄; step 1: only a was changed, c is new and so not b, a stands nowhere	yes	K13
+What the program confirms, K03	corrected	no marked step, no proof step: the bounds of K03 are now given in full (connectives only or/not, inner quantifier only (Ex)), as the referee's report notes; printed line of K03 likewise	no	K03
