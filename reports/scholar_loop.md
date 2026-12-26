@@ -691,4 +691,14 @@ referees are a seventh of that and produce the only proofs that anyone but their
 * `annotations/ms1927/exchange_h39/`: the exchange with the adviser on the 135 places of H39 (encrypted items,
   the scorer's commitment, `RESULTS.md` with counts only); `scripts/h39_exchange_score.py`,
   `scripts/h39_witnesses.py`.
-* `notes/NOTEBOOK.md`, entries H35 to H54: registration and result of every experiment, with the departures.
+* `notes/NOTEBOOK.md`, entries H35 to H60: registration and result of every experiment, with the departures.
+
+## 7. Ready to run next
+
+Three things are prepared and wait for a word; none needs new code.
+
+| what | it answers | needs | notebook |
+|---|---|---|---|
+| The blind sheet of thirty places | whether, where Claude and the optical reader disagree on a word, a person reading the shorthand sides with one of them; the first human measure of the word readings | a reader of Gabelsberger; no model | H55 |
+| Mending counted by proof | whether a second round leaves more proofs without a mark, with two referee draws a version under one prompt | 30 Sonnet referees, about 2.7 million tokens | H59 |
+| The mender asked about weak programs, with planted controls | whether `mend --programs` repairs an emptied check and keeps a falsely accused one | 12 writers and 25 menders in Opus, 25 referees in Sonnet; about 2.6 and 2.3 million tokens | H60 |
